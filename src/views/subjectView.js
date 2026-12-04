@@ -28,7 +28,15 @@ import {
   LESSONS_3EME_SVT_PLAN,
   LESSONS_3EME_ANGLAIS_PLAN,
   LESSONS_3EME_HISTOIRE_PLAN,
-  LESSONS_3EME_GEO_PLAN
+  LESSONS_3EME_GEO_PLAN,
+  LESSONS_2NDE_MATHS_PLAN,
+  LESSONS_2NDE_FRANCAIS_PLAN,
+  LESSONS_2NDE_ANGLAIS_PLAN,
+  LESSONS_2NDE_HISTOIRE_PLAN,
+  LESSONS_2NDE_GEO_PLAN,
+  LESSONS_2NDE_PC_PLAN,
+  LESSONS_2NDE_SVT_PLAN,
+  LESSONS_2NDE_ECONOMIE_PLAN
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 
@@ -89,6 +97,14 @@ export function renderSubjectView(store, classId, subjectId) {
   const is3emeAnglais = cls.id === '3eme' && subj.id === 'anglais';
   const is3emeHistoire = cls.id === '3eme' && subj.id === 'histoire';
   const is3emeGeo = cls.id === '3eme' && subj.id === 'geographie';
+  const is2ndeMaths = cls.id === 'seconde' && subj.id === 'mathematiques';
+  const is2ndeFrancais = cls.id === 'seconde' && subj.id === 'francais';
+  const is2ndeAnglais = cls.id === 'seconde' && subj.id === 'anglais';
+  const is2ndeHistoire = cls.id === 'seconde' && subj.id === 'histoire';
+  const is2ndeGeo = cls.id === 'seconde' && subj.id === 'geographie';
+  const is2ndePc = cls.id === 'seconde' && subj.id === 'physique-chimie';
+  const is2ndeSvt = cls.id === 'seconde' && subj.id === 'svt';
+  const is2ndeEconomie = cls.id === 'seconde' && subj.id === 'economie';
   const activePlan = is6emeMaths
     ? LESSONS_6EME_MATHS_PLAN
     : is6emeFrancais
@@ -141,6 +157,22 @@ export function renderSubjectView(store, classId, subjectId) {
     ? LESSONS_3EME_HISTOIRE_PLAN
     : is3emeGeo
     ? LESSONS_3EME_GEO_PLAN
+    : is2ndeMaths
+    ? LESSONS_2NDE_MATHS_PLAN
+    : is2ndeFrancais
+    ? LESSONS_2NDE_FRANCAIS_PLAN
+    : is2ndeAnglais
+    ? LESSONS_2NDE_ANGLAIS_PLAN
+    : is2ndeHistoire
+    ? LESSONS_2NDE_HISTOIRE_PLAN
+    : is2ndeGeo
+    ? LESSONS_2NDE_GEO_PLAN
+    : is2ndePc
+    ? LESSONS_2NDE_PC_PLAN
+    : is2ndeSvt
+    ? LESSONS_2NDE_SVT_PLAN
+    : is2ndeEconomie
+    ? LESSONS_2NDE_ECONOMIE_PLAN
     : null;
 
   return `

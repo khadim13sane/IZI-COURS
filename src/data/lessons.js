@@ -53,6 +53,21 @@ import { LESSONS_3EME_ANGLAIS_PART2 } from './lessons-3eme-anglais-part2.js';
 import { LESSONS_3EME_HISTOIRE_PART1 } from './lessons-3eme-histoire-part1.js';
 import { LESSONS_3EME_HISTOIRE_PART2 } from './lessons-3eme-histoire-part2.js';
 import { LESSONS_3EME_GEO } from './lessons-3eme-geo.js';
+import { LESSONS_2NDE_MATHS_PART1 } from './lessons-2nde-maths-part1.js';
+import { LESSONS_2NDE_MATHS_PART2 } from './lessons-2nde-maths-part2.js';
+import { LESSONS_2NDE_FRANCAIS_PART1 } from './lessons-2nde-francais-part1.js';
+import { LESSONS_2NDE_FRANCAIS_PART2 } from './lessons-2nde-francais-part2.js';
+import { LESSONS_2NDE_ANGLAIS_PART1 } from './lessons-2nde-anglais-part1.js';
+import { LESSONS_2NDE_ANGLAIS_PART2 } from './lessons-2nde-anglais-part2.js';
+import { LESSONS_2NDE_HISTOIRE_PART1 } from './lessons-2nde-histoire-part1.js';
+import { LESSONS_2NDE_HISTOIRE_PART2 } from './lessons-2nde-histoire-part2.js';
+import { LESSONS_2NDE_GEO_PART1 } from './lessons-2nde-geo-part1.js';
+import { LESSONS_2NDE_GEO_PART2 } from './lessons-2nde-geo-part2.js';
+import { LESSONS_2NDE_PC_PART1 } from './lessons-2nde-pc-part1.js';
+import { LESSONS_2NDE_PC_PART2 } from './lessons-2nde-pc-part2.js';
+import { LESSONS_2NDE_SVT } from './lessons-2nde-svt.js';
+import { LESSONS_2NDE_ECONOMIE_PART1 } from './lessons-2nde-economie-part1.js';
+import { LESSONS_2NDE_ECONOMIE_PART2 } from './lessons-2nde-economie-part2.js';
 
 export const INITIAL_LESSONS = [
   /* ============================================================================
@@ -1077,6 +1092,21 @@ export const INITIAL_LESSONS = [
   ...LESSONS_3EME_HISTOIRE_PART1,
   ...LESSONS_3EME_HISTOIRE_PART2,
   ...LESSONS_3EME_GEO,
+  ...LESSONS_2NDE_MATHS_PART1,
+  ...LESSONS_2NDE_MATHS_PART2,
+  ...LESSONS_2NDE_FRANCAIS_PART1,
+  ...LESSONS_2NDE_FRANCAIS_PART2,
+  ...LESSONS_2NDE_ANGLAIS_PART1,
+  ...LESSONS_2NDE_ANGLAIS_PART2,
+  ...LESSONS_2NDE_HISTOIRE_PART1,
+  ...LESSONS_2NDE_HISTOIRE_PART2,
+  ...LESSONS_2NDE_GEO_PART1,
+  ...LESSONS_2NDE_GEO_PART2,
+  ...LESSONS_2NDE_PC_PART1,
+  ...LESSONS_2NDE_PC_PART2,
+  ...LESSONS_2NDE_SVT,
+  ...LESSONS_2NDE_ECONOMIE_PART1,
+  ...LESSONS_2NDE_ECONOMIE_PART2,
 
   {
     id: '3eme-maths-thales',

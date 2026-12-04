@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v22';
+const CACHE_NAME = 'daraji-cache-v23';
 const ASSETS = [
   './',
   './index.html',
@@ -67,6 +67,21 @@ const ASSETS = [
   './src/data/lessons-3eme-histoire-part1.js',
   './src/data/lessons-3eme-histoire-part2.js',
   './src/data/lessons-3eme-geo.js',
+  './src/data/lessons-2nde-maths-part1.js',
+  './src/data/lessons-2nde-maths-part2.js',
+  './src/data/lessons-2nde-francais-part1.js',
+  './src/data/lessons-2nde-francais-part2.js',
+  './src/data/lessons-2nde-anglais-part1.js',
+  './src/data/lessons-2nde-anglais-part2.js',
+  './src/data/lessons-2nde-histoire-part1.js',
+  './src/data/lessons-2nde-histoire-part2.js',
+  './src/data/lessons-2nde-geo-part1.js',
+  './src/data/lessons-2nde-geo-part2.js',
+  './src/data/lessons-2nde-pc-part1.js',
+  './src/data/lessons-2nde-pc-part2.js',
+  './src/data/lessons-2nde-svt.js',
+  './src/data/lessons-2nde-economie-part1.js',
+  './src/data/lessons-2nde-economie-part2.js',
   './src/utils/dom.js',
   './src/utils/offline.js',
   './src/components/header.js',
