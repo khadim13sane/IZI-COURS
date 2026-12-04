@@ -1,0 +1,303 @@
+import {
+  INITIAL_CLASSES,
+  INITIAL_SUBJECTS,
+  INITIAL_FEATURED,
+  RESOURCE_CATEGORIES
+} from '../data/curriculum.js';
+import { INITIAL_LESSONS } from '../data/lessons.js';
+
+const STORAGE_KEY = 'daraji_app_state_v1';
+
+function cloneData(value) {
+  return JSON.parse(JSON.stringify(value));
+}
+
+function createDefaultState() {
+  return {
+    profile: {
+      firstName: 'Awa',
+      lastName: 'Ndiaye',
+      school: 'Lycée / Collège de démonstration (Dakar)',
+      classId: '3eme',
+      examGoal: 'BFEM — Mention Très Bien'
+    },
+    completedLessons: [],
+    favorites: ['3eme-maths-thales'],
+    offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
+    quizScores: {},
+    classes: cloneData(INITIAL_CLASSES),
+    subjects: cloneData(INITIAL_SUBJECTS),
+    lessons: cloneData(INITIAL_LESSONS),
+    featured: cloneData(INITIAL_FEATURED),
+    assistantHistory: [
+      {
+        role: 'bot',
+        text: 'Bonjour ! Je suis l’assistant d’étude Daraji. Pose-moi une question sur une leçon, un théorème, une méthode de dissertation ou un exercice de révision.'
+      }
+    ]
+  };
+}
+
+class DarajiStore {
+  constructor() {
+    this.state = this.load();
+    this.listeners = new Set();
+  }
+
+  load() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return createDefaultState();
+      const parsed = JSON.parse(raw);
+      const base = createDefaultState();
+      const mergedSubjects = (parsed.subjects || base.subjects).map((subj) => {
+        const baseMatch = base.subjects.find((b) => b.id === subj.id);
+        return {
+          ...subj,
+          iconKey: subj.iconKey || baseMatch?.iconKey || 'book'
+        };
+      });
+      const mergedLessons = [...(parsed.lessons || [])];
+      base.lessons.forEach((baseLesson) => {
+        if (!mergedLessons.some((l) => l.id === baseLesson.id)) {
+          mergedLessons.push(baseLesson);
+        }
+      });
+      return {
+        ...base,
+        ...parsed,
+        classes: base.classes,
+        subjects: mergedSubjects,
+        lessons: mergedLessons,
+        profile: { ...base.profile, ...(parsed.profile || {}) }
+      };
+    } catch {
+      return createDefaultState();
+    }
+  }
+
+  save() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+    } catch {
+      // Ignore quota errors in constrained environments
+    }
+    this.listeners.forEach((cb) => cb(this.state));
+  }
+
+  subscribe(cb) {
+    this.listeners.add(cb);
+    return () => this.listeners.delete(cb);
+  }
+
+  getState() {
+    return this.state;
+  }
+
+  getCategories() {
+    return RESOURCE_CATEGORIES;
+  }
+
+  getClassById(id) {
+    return this.state.classes.find((c) => c.id === id);
+  }
+
+  getSubjectById(id) {
+    return this.state.subjects.find((s) => s.id === id);
+  }
+
+  getCategoryById(id) {
+    return RESOURCE_CATEGORIES.find((cat) => cat.id === id);
+  }
+
+  getLessonById(id) {
+    return this.state.lessons.find((l) => l.id === id);
+  }
+
+  lessonHasCategory(lesson, categoryId) {
+    if (!categoryId) return true;
+    if (lesson.categoryId === categoryId) return true;
+    // Un cours complet rédigé alimente aussi les catégories Exercices, TD, Fiches et Quiz
+    if (lesson.categoryId === 'cours') {
+      if (categoryId === 'exercices') return Boolean(lesson.exercises?.length);
+      if (categoryId === 'td') return Boolean(lesson.exercises?.length || lesson.sections?.length);
+      if (categoryId === 'fiches') return Boolean(lesson.memo?.length || lesson.lexicon?.length);
+      if (categoryId === 'quiz') return Boolean(lesson.quiz?.length);
+    }
+    return false;
+  }
+
+  getLessonsByFilter({ classId, subjectId, categoryId, query, tag } = {}) {
+    const q = (query || '').trim().toLowerCase();
+    return this.state.lessons.filter((lesson) => {
+      if (classId && lesson.classId !== classId) return false;
+      if (subjectId && lesson.subjectId !== subjectId) return false;
+      if (categoryId && !this.lessonHasCategory(lesson, categoryId)) return false;
+      if (tag && !(lesson.tags || []).includes(tag)) return false;
+      if (q) {
+        const cls = this.getClassById(lesson.classId)?.name || '';
+        const subj = this.getSubjectById(lesson.subjectId)?.name || '';
+        const cat = this.getCategoryById(lesson.categoryId)?.name || '';
+        const haystack = [
+          lesson.title,
+          lesson.description,
+          lesson.chapter,
+          lesson.part || '',
+          cls,
+          subj,
+          cat,
+          ...(lesson.tags || [])
+        ]
+          .join(' ')
+          .toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  /**
+   * Compte les ressources disponibles pour une classe/matière/catégorie.
+   */
+  countResources(classId, subjectId, categoryId) {
+    return this.state.lessons.filter(
+      (l) =>
+        (!classId || l.classId === classId) &&
+        (!subjectId || l.subjectId === subjectId) &&
+        (!categoryId || this.lessonHasCategory(l, categoryId))
+    ).length;
+  }
+
+  getProgressStats(classId = null) {
+    const scope = classId
+      ? this.state.lessons.filter((l) => l.classId === classId)
+      : this.state.lessons;
+    const total = scope.length || 1;
+    const completed = scope.filter((l) => this.state.completedLessons.includes(l.id)).length;
+    return {
+      completed,
+      total: scope.length,
+      percent: Math.round((completed / total) * 100)
+    };
+  }
+
+  toggleCompleted(lessonId) {
+    const idx = this.state.completedLessons.indexOf(lessonId);
+    const added = idx === -1;
+    if (added) {
+      this.state.completedLessons.push(lessonId);
+    } else {
+      this.state.completedLessons.splice(idx, 1);
+    }
+    this.save();
+    return added;
+  }
+
+  toggleFavorite(lessonId) {
+    const idx = this.state.favorites.indexOf(lessonId);
+    const added = idx === -1;
+    if (added) {
+      this.state.favorites.push(lessonId);
+    } else {
+      this.state.favorites.splice(idx, 1);
+    }
+    this.save();
+    return added;
+  }
+
+  toggleOffline(lessonId) {
+    const idx = this.state.offlineIds.indexOf(lessonId);
+    const added = idx === -1;
+    if (added) {
+      this.state.offlineIds.push(lessonId);
+    } else {
+      this.state.offlineIds.splice(idx, 1);
+    }
+    this.save();
+    return added;
+  }
+
+  saveQuizScore(lessonId, score, total) {
+    this.state.quizScores[lessonId] = {
+      score,
+      total,
+      updatedAt: new Date().toISOString()
+    };
+    this.save();
+  }
+
+  updateProfile(patch) {
+    this.state.profile = { ...this.state.profile, ...patch };
+    this.save();
+  }
+
+  addAssistantMessage(role, text) {
+    this.state.assistantHistory.push({ role, text });
+    if (this.state.assistantHistory.length > 30) {
+      this.state.assistantHistory = this.state.assistantHistory.slice(-30);
+    }
+    this.save();
+  }
+
+  /* Opérations d'administration */
+  upsertClass(cls) {
+    const idx = this.state.classes.findIndex((c) => c.id === cls.id);
+    if (idx >= 0) {
+      this.state.classes[idx] = { ...this.state.classes[idx], ...cls };
+    } else {
+      this.state.classes.push(cls);
+    }
+    this.save();
+  }
+
+  upsertSubject(subject) {
+    const idx = this.state.subjects.findIndex((s) => s.id === subject.id);
+    if (idx >= 0) {
+      this.state.subjects[idx] = { ...this.state.subjects[idx], ...subject };
+    } else {
+      this.state.subjects.push(subject);
+    }
+    this.save();
+  }
+
+  upsertLesson(lesson) {
+    const idx = this.state.lessons.findIndex((l) => l.id === lesson.id);
+    if (idx >= 0) {
+      this.state.lessons[idx] = { ...this.state.lessons[idx], ...lesson };
+    } else {
+      this.state.lessons.unshift(lesson);
+    }
+    this.save();
+  }
+
+  deleteLesson(lessonId) {
+    this.state.lessons = this.state.lessons.filter((l) => l.id !== lessonId);
+    this.save();
+  }
+
+  upsertFeatured(item) {
+    const idx = this.state.featured.findIndex((f) => f.id === item.id);
+    if (idx >= 0) {
+      this.state.featured[idx] = { ...this.state.featured[idx], ...item };
+    } else {
+      this.state.featured.unshift(item);
+    }
+    this.save();
+  }
+
+  deleteFeatured(id) {
+    this.state.featured = this.state.featured.filter((f) => f.id !== id);
+    this.save();
+  }
+
+  resetDemoData() {
+    const fresh = createDefaultState();
+    this.state = {
+      ...fresh,
+      profile: this.state.profile
+    };
+    this.save();
+  }
+}
+
+export const store = new DarajiStore();

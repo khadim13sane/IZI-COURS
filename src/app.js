@@ -1,0 +1,196 @@
+import { store } from './state/store.js';
+import { renderHeader, bindHeaderEvents } from './components/header.js';
+import { renderBottomNav } from './components/bottomNav.js';
+import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
+import { renderHomeView, bindHomeEvents } from './views/homeView.js';
+import { renderClassView, bindClassView } from './views/classView.js';
+import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
+import { renderCategoryView, bindCategoryView } from './views/categoryView.js';
+import { renderLessonView, bindLessonView } from './views/lessonView.js';
+import { renderSearchView, bindSearchView } from './views/searchView.js';
+import { renderAccountView, bindAccountView } from './views/accountView.js';
+import { renderAdminView, bindAdminView } from './views/adminView.js';
+import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
+import { registerOfflineWorker } from './utils/offline.js';
+import { showToast } from './components/toast.js';
+
+let isOnline = navigator.onLine;
+let currentLessonId = null;
+
+function parseHash() {
+  const raw = window.location.hash.replace(/^#/, '') || '/';
+  const [pathPart, queryPart] = raw.split('?');
+  const path = pathPart.startsWith('/') ? pathPart : `/${pathPart}`;
+  const segments = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const params = Object.fromEntries(new URLSearchParams(queryPart || ''));
+  return { path, segments, params };
+}
+
+function renderFooter() {
+  return `
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="stack-sm">
+            <strong style="font-size:1.25rem;color:#FFFFFF;">Daraji</strong>
+            <p style="font-size:0.9rem;color:#D8D2EE;">
+              Plateforme éducative francophone dédiée aux collégiens et lycéens du Sénégal : cours, exercices corrigés, quiz et préparation au BFEM et au Baccalauréat.
+            </p>
+            <p style="font-size:0.82rem;color:#FFB4A8;">
+              Note : Tous les contenus affichés dans cette version sont des exemples fictifs de démonstration.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Rubriques</h3>
+            <ul class="footer-links">
+              <li><a href="#/">Accueil</a></li>
+              <li><a href="#/classe/3eme">Collège · 3ème (BFEM)</a></li>
+              <li><a href="#/classe/terminale">Lycée · Terminale (Bac)</a></li>
+              <li><a href="#/recherche?cat=quiz">Quiz interactifs</a></li>
+              <li><a href="#/recherche?tag=orientation">Orientation &amp; Concours</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Outils &amp; Espace</h3>
+            <ul class="footer-links">
+              <li><a href="#/compte">Mon compte élève</a></li>
+              <li><a href="#/suivi">Tableau de suivi &amp; sources</a></li>
+              <li><a href="#/recherche">Rechercher une ressource</a></li>
+              <li><a href="#/admin">Administration des contenus</a></li>
+              <li><a href="#/lecon/6eme-maths-01-nombres-decimaux">Lot 1 · 6ème Maths (Leçon 1)</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Réseaux &amp; Informations</h3>
+            <ul class="footer-links">
+              <li><a href="#/recherche?tag=actualite">Actualités expliquées</a></li>
+              <li><a href="#/" data-social="YouTube">YouTube Daraji (démo)</a></li>
+              <li><a href="#/" data-social="Instagram">Instagram @daraji.sn (démo)</a></li>
+              <li><a href="#/" data-legal="mentions">Mentions légales &amp; confidentialité</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Daraji — Projet éducatif Sénégal (Prototype de démonstration).</span>
+          <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
+        </div>
+      </div>
+    </footer>
+  `;
+}
+
+function navigate(hash) {
+  if (window.location.hash === hash) {
+    renderApp();
+  } else {
+    window.location.hash = hash;
+  }
+}
+
+function renderApp() {
+  const root = document.getElementById('app');
+  if (!root) return;
+
+  const { path, segments, params } = parseHash();
+  currentLessonId = segments[0] === 'lecon' ? segments[1] : null;
+
+  let mainHtml = '';
+  let bindMain = () => {};
+
+  if (segments.length === 0) {
+    mainHtml = renderHomeView(store);
+    bindMain = (c) => bindHomeEvents(c);
+  } else if (segments[0] === 'classe' && segments.length === 2) {
+    const classId = segments[1];
+    mainHtml = renderClassView(store, classId);
+    bindMain = (c) => bindClassView(c, store, classId);
+  } else if (segments[0] === 'classe' && segments.length === 3) {
+    const [, classId, subjectId] = segments;
+    mainHtml = renderSubjectView(store, classId, subjectId);
+    bindMain = (c) => bindSubjectView(c, store, classId, subjectId);
+  } else if (segments[0] === 'classe' && segments.length >= 4) {
+    const [, classId, subjectId, categoryId] = segments;
+    mainHtml = renderCategoryView(store, classId, subjectId, categoryId);
+    bindMain = (c) => bindCategoryView(c, store, classId, subjectId, categoryId);
+  } else if (segments[0] === 'lecon' && segments[1]) {
+    const lessonId = segments[1];
+    mainHtml = renderLessonView(store, lessonId);
+    bindMain = (c) => {
+      bindLessonView(c, store, lessonId);
+      const vue = params.vue;
+      const targetId =
+        vue === 'exercices' || vue === 'td'
+          ? 'bloc-exercices'
+          : vue === 'quiz'
+          ? 'bloc-quiz'
+          : vue === 'fiches'
+          ? 'bloc-memo'
+          : null;
+      if (targetId) {
+        window.setTimeout(() => {
+          document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+      }
+    };
+  } else if (segments[0] === 'recherche') {
+    mainHtml = renderSearchView(store, params);
+    bindMain = (c) => bindSearchView(c, navigate);
+  } else if (segments[0] === 'compte') {
+    mainHtml = renderAccountView(store);
+    bindMain = (c) => bindAccountView(c, store, renderApp);
+  } else if (segments[0] === 'admin') {
+    mainHtml = renderAdminView(store);
+    bindMain = (c) => bindAdminView(c, store, renderApp);
+  } else if (segments[0] === 'suivi') {
+    mainHtml = renderTrackerView(store);
+    bindMain = (c) => bindTrackerView(c, renderApp);
+  } else {
+    mainHtml = renderHomeView(store);
+    bindMain = (c) => bindHomeEvents(c);
+  }
+
+  root.innerHTML = `
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    ${renderHeader(store, path + (window.location.hash.includes('?') ? '?' + window.location.hash.split('?')[1] : ''), isOnline)}
+    <main id="main-content" class="site-main" tabindex="-1">
+      ${mainHtml}
+    </main>
+    ${renderFooter()}
+    ${renderBottomNav(store, window.location.hash || '#/')}
+    ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen))}
+  `;
+
+  bindHeaderEvents(root, store, navigate);
+  bindMain(root);
+  bindAssistantEvents(root, store, () => currentLessonId);
+
+  root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (el.dataset.social) {
+        showToast(`Lien ${el.dataset.social} illustratif (version démo Daraji).`);
+      } else {
+        showToast('Daraji Démo : aucune donnée personnelle n’est envoyée à un serveur externe.');
+      }
+    });
+  });
+
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+window.addEventListener('hashchange', renderApp);
+window.addEventListener('DOMContentLoaded', () => {
+  registerOfflineWorker((online) => {
+    isOnline = online;
+    const badge = document.querySelector('.demo-banner .badge');
+    if (badge) {
+      badge.className = `badge ${online ? 'badge-violet' : 'badge-coral'}`;
+      badge.textContent = online ? 'En ligne · Cache prêt' : 'Mode hors connexion actif';
+    }
+  });
+  renderApp();
+});

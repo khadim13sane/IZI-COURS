@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44" fill="none" role="img" aria-label="Logo Daraji">
+  <!-- Marque temporaire simple et géométrique pour Daraji (Indigo & corail) -->
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#1E1B4B"/>
+  <!-- Degrés stylisés en lavande et corail doux ("Daraji" = marches/degrés du savoir) -->
+  <path d="M11 28C11 26.8954 11.8954 26 13 26H19V31H13C11.8954 31 11 30.1046 11 29V28Z" fill="#F6F4FB"/>
+  <path d="M14 21C14 19.8954 14.8954 19 16 19H24V24H16C14.8954 24 14 23.1046 14 22V21Z" fill="#B9AEF2"/>
+  <path d="M17 14C17 12.8954 17.8954 12 19 12H29V17H19C17.8954 17 17 16.1046 17 15V14Z" fill="#EE6F5D"/>
+  <circle cx="29" cy="27" r="3.2" fill="#EE6F5D"/>
+  <!-- Typographie de marque -->
+  <text x="48" y="28" fill="#1E1B4B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em">Daraji</text>
+  <text x="49" y="38" fill="#4C3DB5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.08em">COLLÈGE &amp; LYCÉE · SN</text>
+</svg>

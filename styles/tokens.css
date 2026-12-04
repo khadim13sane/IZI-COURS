@@ -1,0 +1,61 @@
+:root {
+  /* Palette Daraji : Thème clair « Indigo & corail » */
+  --bg-lavender: #F6F4FB;
+  --bg-lavender-soft: #EFEBF9;
+  --bg-lavender-muted: #E6E0F6;
+  --bg-surface: #FFFFFF;
+
+  /* Bleu indigo profond (titres, textes importants, navigation) */
+  --indigo-950: #151238;
+  --indigo-900: #1E1B4B;
+  --indigo-700: #312C6E;
+  --indigo-500: #57518F;
+  --indigo-200: #D8D2EE;
+  --indigo-100: #EAE6F7;
+
+  /* Violets plus clairs (icônes, badges, repères de navigation) */
+  --violet-700: #4C3DB5;
+  --violet-600: #6352CE;
+  --violet-500: #7E6FE0;
+  --violet-100: #EDE9FE;
+  --violet-50: #F4F1FD;
+
+  /* Corail doux (boutons principaux, liens d'action, mise en évidence) */
+  --coral-800: #992A1E;
+  --coral-700: #AE3728;
+  --coral-600: #C94635;
+  --coral-500: #EE6F5D;
+  --coral-100: #FDECE9;
+  --coral-50: #FFF5F3;
+
+  /* Sémantique accessible */
+  --success-700: #1E6B52;
+  --success-100: #E5F6EF;
+  --danger-700: #A32828;
+  --danger-100: #FDEAEA;
+  --info-700: #3148A3;
+  --info-100: #EAEFFF;
+
+  /* Typographie */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Rayons */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Ombres discrètes */
+  --shadow-xs: 0 1px 3px rgba(30, 27, 75, 0.05);
+  --shadow-sm: 0 4px 14px rgba(30, 27, 75, 0.06);
+  --shadow-md: 0 10px 26px rgba(30, 27, 75, 0.08);
+  --shadow-lg: 0 16px 38px rgba(30, 27, 75, 0.12);
+
+  /* Tailles & espacements */
+  --container-max: 1200px;
+  --header-height: 72px;
+  --bottom-nav-height: 68px;
+  --reader-scale: 1;
+}
