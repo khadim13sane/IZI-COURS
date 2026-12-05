@@ -675,6 +675,11 @@ export const LESSONS_5EME_MATHS_PART1 = [
             type: 'methode',
             title: 'Calculer S = (-5) - (-9) + (-3) - (+4)',
             body: 'On transforme : S = (-5) + (+9) + (-3) + (-4). On regroupe : positifs = +9 ; négatifs = (-5) + (-3) + (-4) = -12. Donc S = 9 - 12 = -3.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Entre deux nombres négatifs, l’ordre est inversé par rapport aux positifs : -2 > -7 (car -2 est plus proche de 0 sur la droite graduée).\n2) Ne confonds pas « opposé » (on change le signe : l’opposé de -4 est +4) et « soustraction » : soustraire (-9), c’est ajouter (+9) !'
           }
         ]
       }

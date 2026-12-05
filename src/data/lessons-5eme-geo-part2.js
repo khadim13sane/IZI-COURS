@@ -61,6 +61,9 @@ export const LESSONS_5EME_GEO_PART2 = [
       {
         id: 'sec-1',
         title: '1. Cultures vivrières et cultures commerciales',
+        paragraphs: [
+          'L’agriculture sénégalaise associe deux grandes orientations : les cultures vivrières, destinées d’abord à nourrir les familles (mil, sorgho, maïs, riz, niébé, manioc), et les cultures commerciales ou industrielles, vendues sur les marchés locaux ou transformées et exportées (arachide, coton, canne à sucre, maraîchage).'
+        ],
         table: {
           headers: ['Catégorie', 'Principales cultures', 'Zones principales'],
           rows: [
@@ -74,14 +77,21 @@ export const LESSONS_5EME_GEO_PART2 = [
         id: 'sec-2',
         title: '2. Une agriculture encore très dépendante des pluies',
         paragraphs: [
-          'L’agriculture emploie près de la moitié des actifs, mais elle reste majoritairement pluviale et familiale, exposée aux caprices de l’hivernage, aux criquets, à l’appauvrissement des sols et au manque de matériel motorisé.'
+          'L’agriculture emploie près de la moitié des actifs du pays, mais elle reste majoritairement pluviale (dépendant de l’hivernage de juin à octobre) et familiale. Elle est donc vulnérable aux irrégularités des pluies, aux criquets pèlerins, à l’appauvrissement et à la salinisation des sols, ainsi qu’au manque de matériel motorisé et de stockage.'
         ]
       },
       {
         id: 'sec-3',
-        title: '3. Voies de modernisation',
+        title: '3. Voies de modernisation et souveraineté alimentaire',
         paragraphs: [
-          'La maîtrise de l’eau (irrigation dans la vallée du fleuve et l’Anambé), la sélection de semences adaptées, l’équipement agricole et le développement du maraîchage visent à atteindre la souveraineté alimentaire, notamment sur le riz et l’oignon.'
+          'Pour sécuriser les récoltes, l’État et les producteurs misent sur la maîtrise de l’eau (grands périmètres irrigués de la vallée du fleuve Sénégal et du bassin de l’Anambé permettant jusqu’à deux récoltes de riz par an), la diffusion de semences sélectionnées, le compostage organique et l’essor du maraîchage dans les Niayes.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas culture vivrière (pour se nourrir, comme le mil ou le riz) et culture de rente/industrielle (pour vendre ou transformer, comme le coton ou l’arachide).\n2) L’agriculture irriguée (vallée du fleuve, Anambé) ne dépend pas uniquement de la pluie d’hivernage, contrairement à l’agriculture pluviale.'
+          }
         ]
       }
     ],

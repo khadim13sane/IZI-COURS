@@ -209,6 +209,11 @@ export const LESSONS_5EME_MATHS_PART2 = [
             type: 'methode',
             title: 'Rédiger une démonstration de parallélisme',
             body: '1. Citer les deux angles et préciser leur position (alternes-internes ou correspondants). 2. Constater qu’ils ont la même mesure. 3. Conclure que les droites sont parallèles.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas angles complémentaires (somme = 90°) et supplémentaires (somme = 180°).\n2) Des angles alternes-internes ne sont égaux QUE si les deux droites coupées par la sécante sont parallèles !'
           }
         ]
       }
@@ -345,6 +350,11 @@ export const LESSONS_5EME_MATHS_PART2 = [
             type: 'exemple',
             title: 'Calcul d’aire',
             body: 'Un panneau en forme de parallélogramme a une base de 8 cm et une hauteur relative à cette base de 4,5 cm. Son aire vaut 8 × 4,5 = 36 cm².'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Pour calculer l’aire, ne multiplie JAMAIS deux côtés consécutifs : il faut multiplier une base par sa hauteur PERPENDICULAIRE !\n2) Attention à l’ordre des lettres : pour le parallélogramme ABCD, les diagonales sont [AC] et [BD], et non [AB] et [CD].'
           }
         ]
       }

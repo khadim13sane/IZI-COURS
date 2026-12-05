@@ -167,9 +167,16 @@ export const LESSONS_5EME_ANGLAIS_PART3 = [
       },
       {
         id: 'sec-3',
-        title: '3. Portrait complet',
+        title: '3. Portrait complet et erreurs à éviter',
         paragraphs: [
-          '« Mr. Sow is a tall man who always wears glasses. He is very patient and his classes sound interesting. »'
+          'Pour faire un portrait vivant d’un professeur, d’un parent ou d’un lieu, on combine l’apparence physique, le caractère, une proposition relative (who / which) et une impression sensorielle : « Mr. Sow is a tall man who always wears glasses. He is very patient and his English classes sound interesting. At break time, the mango juice from the school canteen tastes fresh and sweet! »'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) N’utilise pas « who » pour un objet ou un lieu, ni « which » pour une personne : « The girl who… » / « The market which… ».\n2) Après look, sound, smell, taste, feel, on met toujours un ADJECTIF (pas un adverbe) : « It smells good! » (et pas *well).'
+          }
         ]
       }
     ],

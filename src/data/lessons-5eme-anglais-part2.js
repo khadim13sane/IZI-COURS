@@ -30,12 +30,16 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
         id: 'sec-1',
         title: '1. Expressing likes and dislikes (V-ing)',
         paragraphs: [
-          'Après les verbes de goût (like, love, enjoy, prefer, don’t like, hate), un autre verbe se met généralement en -ing : « I love playing football », « Awa enjoys reading comics », « He hates waking up early ».'
+          'Après les verbes de goût (like, love, enjoy, prefer, don’t like, hate), un autre verbe se met généralement en -ing : « I love playing football », « Awa enjoys reading comics », « He hates waking up early ».',
+          'Pour poser une question sur les goûts d’un camarade : « What do you like doing after school? — I like playing basketball with my friends during the navétanes. »'
         ]
       },
       {
         id: 'sec-2',
         title: '2. Play, go or do?',
+        paragraphs: [
+          'En anglais, on ne traduit pas « faire du sport » toujours de la même façon : le verbe change selon le type d’activité (jeu de balle, activité de déplacement en -ing, ou sport individuel / art martial).'
+        ],
         table: {
           headers: ['Verbe', 'Quand l’utiliser ?', 'Exemples'],
           rows: [
@@ -49,7 +53,14 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
         id: 'sec-3',
         title: '3. Expressing ability with can / can’t',
         paragraphs: [
-          'Can (savoir faire / pouvoir) est invariable : « Can you swim? — Yes, I can, but I can’t play tennis. »'
+          'Can (savoir faire / pouvoir) est un modal invariable : il ne prend jamais de -s à la 3e personne et est suivi de la base verbale sans « to » : « Can you swim? — Yes, I can, but I can’t play tennis. »'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne dis pas *« I like play football » : après like/love/hate, utilise le gérondif (-ing) → « I like playing football ».\n2) Pour la lutte traditionnelle sénégalaise (wrestling), on emploie « do wrestling » (pas *play).'
+          }
         ]
       }
     ],
@@ -172,9 +183,10 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
       },
       {
         id: 'sec-3',
-        title: '3. Exemples en contexte',
+        title: '3. Exemples en contexte (en classe à Kaolack)',
         paragraphs: [
-          '« Is this blue pen yours, Lamine? — No, it isn’t mine. Ask Fatou, maybe it’s hers. »'
+          'À la fin du cours, les élèves rangent leurs affaires et vérifient à qui appartient chaque objet oublié : « Whose blue pen is this? Is it yours, Lamine? — No, it isn’t mine. Ask Fatou, maybe it’s hers! — Yes, it’s Fatou’s pen! »',
+          'Retiens bien la règle : le déterminant possessif (my, your, his, her, our, their) est toujours suivi d’un nom, alors que le pronom possessif (mine, yours, his, hers, ours, theirs) remplace le nom et s’emploie seul.'
         ]
       }
     ],
@@ -653,7 +665,14 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
         id: 'sec-3',
         title: '3. Comparing Dakar and a village',
         paragraphs: [
-          '« Dakar is noisier and more crowded than a village, but it has better schools and bigger hospitals. The village is the most peaceful place to spend the holidays! »'
+          'Pour rédiger un petit paragraphe comparatif en contrôle, on oppose les avantages et les inconvénients des deux lieux à l’aide des comparatifs et des superlatifs : « Dakar is noisier and more crowded than a village, but it has better schools and bigger hospitals. On the other hand, my grandfather’s village is cleaner, quieter and the most peaceful place to spend the holidays! »'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne mélange jamais « more » et « -er » en même temps : on écrit « bigger than » (jamais *more bigger than).\n2) N’oublie pas l’article « the » devant tout superlatif : « the biggest city », « the most peaceful place ».'
+          }
         ]
       }
     ],
