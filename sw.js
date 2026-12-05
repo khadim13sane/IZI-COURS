@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v24';
+const CACHE_NAME = 'daraji-cache-v25';
 const ASSETS = [
   './',
   './index.html',
@@ -99,6 +99,22 @@ const ASSETS = [
   './src/data/lessons-1ere-svt-part2.js',
   './src/data/lessons-1ere-pc-part1.js',
   './src/data/lessons-1ere-pc-part2.js',
+  './src/data/lessons-tle-philo-part1.js',
+  './src/data/lessons-tle-philo-part2.js',
+  './src/data/lessons-tle-francais-part1.js',
+  './src/data/lessons-tle-francais-part2.js',
+  './src/data/lessons-tle-anglais-part1.js',
+  './src/data/lessons-tle-anglais-part2.js',
+  './src/data/lessons-tle-histoire-part1.js',
+  './src/data/lessons-tle-histoire-part2.js',
+  './src/data/lessons-tle-geo-part1.js',
+  './src/data/lessons-tle-geo-part2.js',
+  './src/data/lessons-tle-maths-part1.js',
+  './src/data/lessons-tle-maths-part2.js',
+  './src/data/lessons-tle-svt-part1.js',
+  './src/data/lessons-tle-svt-part2.js',
+  './src/data/lessons-tle-pc-part1.js',
+  './src/data/lessons-tle-pc-part2.js',
   './src/utils/dom.js',
   './src/utils/offline.js',
   './src/components/header.js',

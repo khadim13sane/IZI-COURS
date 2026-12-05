@@ -85,6 +85,22 @@ import { LESSONS_1ERE_SVT_PART1 } from './lessons-1ere-svt-part1.js';
 import { LESSONS_1ERE_SVT_PART2 } from './lessons-1ere-svt-part2.js';
 import { LESSONS_1ERE_PC_PART1 } from './lessons-1ere-pc-part1.js';
 import { LESSONS_1ERE_PC_PART2 } from './lessons-1ere-pc-part2.js';
+import { LESSONS_TLE_PHILO_PART1 } from './lessons-tle-philo-part1.js';
+import { LESSONS_TLE_PHILO_PART2 } from './lessons-tle-philo-part2.js';
+import { LESSONS_TLE_FRANCAIS_PART1 } from './lessons-tle-francais-part1.js';
+import { LESSONS_TLE_FRANCAIS_PART2 } from './lessons-tle-francais-part2.js';
+import { LESSONS_TLE_ANGLAIS_PART1 } from './lessons-tle-anglais-part1.js';
+import { LESSONS_TLE_ANGLAIS_PART2 } from './lessons-tle-anglais-part2.js';
+import { LESSONS_TLE_HISTOIRE_PART1 } from './lessons-tle-histoire-part1.js';
+import { LESSONS_TLE_HISTOIRE_PART2 } from './lessons-tle-histoire-part2.js';
+import { LESSONS_TLE_GEO_PART1 } from './lessons-tle-geo-part1.js';
+import { LESSONS_TLE_GEO_PART2 } from './lessons-tle-geo-part2.js';
+import { LESSONS_TLE_MATHS_PART1 } from './lessons-tle-maths-part1.js';
+import { LESSONS_TLE_MATHS_PART2 } from './lessons-tle-maths-part2.js';
+import { LESSONS_TLE_SVT_PART1 } from './lessons-tle-svt-part1.js';
+import { LESSONS_TLE_SVT_PART2 } from './lessons-tle-svt-part2.js';
+import { LESSONS_TLE_PC_PART1 } from './lessons-tle-pc-part1.js';
+import { LESSONS_TLE_PC_PART2 } from './lessons-tle-pc-part2.js';
 
 export const INITIAL_LESSONS = [
   /* ============================================================================
@@ -1141,6 +1157,22 @@ export const INITIAL_LESSONS = [
   ...LESSONS_1ERE_SVT_PART2,
   ...LESSONS_1ERE_PC_PART1,
   ...LESSONS_1ERE_PC_PART2,
+  ...LESSONS_TLE_PHILO_PART1,
+  ...LESSONS_TLE_PHILO_PART2,
+  ...LESSONS_TLE_FRANCAIS_PART1,
+  ...LESSONS_TLE_FRANCAIS_PART2,
+  ...LESSONS_TLE_ANGLAIS_PART1,
+  ...LESSONS_TLE_ANGLAIS_PART2,
+  ...LESSONS_TLE_HISTOIRE_PART1,
+  ...LESSONS_TLE_HISTOIRE_PART2,
+  ...LESSONS_TLE_GEO_PART1,
+  ...LESSONS_TLE_GEO_PART2,
+  ...LESSONS_TLE_MATHS_PART1,
+  ...LESSONS_TLE_MATHS_PART2,
+  ...LESSONS_TLE_SVT_PART1,
+  ...LESSONS_TLE_SVT_PART2,
+  ...LESSONS_TLE_PC_PART1,
+  ...LESSONS_TLE_PC_PART2,
 
   {
     id: '3eme-maths-thales',

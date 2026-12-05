@@ -45,7 +45,15 @@ import {
   LESSONS_1ERE_GEO_PLAN,
   LESSONS_1ERE_MATHS_PLAN,
   LESSONS_1ERE_SVT_PLAN,
-  LESSONS_1ERE_PC_PLAN
+  LESSONS_1ERE_PC_PLAN,
+  LESSONS_TLE_PHILO_PLAN,
+  LESSONS_TLE_FRANCAIS_PLAN,
+  LESSONS_TLE_ANGLAIS_PLAN,
+  LESSONS_TLE_HISTOIRE_PLAN,
+  LESSONS_TLE_GEO_PLAN,
+  LESSONS_TLE_MATHS_PLAN,
+  LESSONS_TLE_SVT_PLAN,
+  LESSONS_TLE_PC_PLAN
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 
@@ -123,6 +131,14 @@ export function renderSubjectView(store, classId, subjectId) {
   const is1ereMaths = cls.id === 'premiere' && subj.id === 'mathematiques';
   const is1ereSvt = cls.id === 'premiere' && subj.id === 'svt';
   const is1erePc = cls.id === 'premiere' && subj.id === 'physique-chimie';
+  const isTlePhilo = cls.id === 'terminale' && subj.id === 'philosophie';
+  const isTleFrancais = cls.id === 'terminale' && subj.id === 'francais';
+  const isTleAnglais = cls.id === 'terminale' && subj.id === 'anglais';
+  const isTleHistoire = cls.id === 'terminale' && subj.id === 'histoire';
+  const isTleGeo = cls.id === 'terminale' && subj.id === 'geographie';
+  const isTleMaths = cls.id === 'terminale' && subj.id === 'mathematiques';
+  const isTleSvt = cls.id === 'terminale' && subj.id === 'svt';
+  const isTlePc = cls.id === 'terminale' && subj.id === 'physique-chimie';
   const activePlan = is6emeMaths
     ? LESSONS_6EME_MATHS_PLAN
     : is6emeFrancais
@@ -209,6 +225,22 @@ export function renderSubjectView(store, classId, subjectId) {
     ? LESSONS_1ERE_SVT_PLAN
     : is1erePc
     ? LESSONS_1ERE_PC_PLAN
+    : isTlePhilo
+    ? LESSONS_TLE_PHILO_PLAN
+    : isTleFrancais
+    ? LESSONS_TLE_FRANCAIS_PLAN
+    : isTleAnglais
+    ? LESSONS_TLE_ANGLAIS_PLAN
+    : isTleHistoire
+    ? LESSONS_TLE_HISTOIRE_PLAN
+    : isTleGeo
+    ? LESSONS_TLE_GEO_PLAN
+    : isTleMaths
+    ? LESSONS_TLE_MATHS_PLAN
+    : isTleSvt
+    ? LESSONS_TLE_SVT_PLAN
+    : isTlePc
+    ? LESSONS_TLE_PC_PLAN
     : null;
 
   return `

@@ -77,14 +77,14 @@ export const CURRICULUM_SOURCES_CATALOG = [
   { classId: 'premiere', subjectId: 'economie', series: 'Série L2', samacoursUrl: 'https://samacours.com/programmes/premiere/economie', officialDocTitle: 'Curriculum d’économie générale, classe de Première L2', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: 'Concerne spécifiquement la série L2.', totalPlannedLessons: 25, completedCount: 25, status: 'Terminé' },
 
   // Terminale
-  { classId: 'terminale', subjectId: 'mathematiques', series: 'Séries L, S1-S3, S2-S4 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/mathematiques', officialDocTitle: 'Programmes de mathématiques des classes de Terminale (L, S1-S3, S2-S4)', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 1, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'philosophie', series: 'Séries L, S (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/philosophie', officialDocTitle: 'Programme de philosophie, Terminale — transition 2006-2007 et 2007-2008', docYear: '2006-2008', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 1, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'francais', series: 'Séries L, S', samacoursUrl: 'https://samacours.com/programmes/terminale/francais', officialDocTitle: 'Nouveaux programmes de français — Enseignement secondaire général', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'anglais', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/anglais', officialDocTitle: 'Programmes de LV anglais, enseignement moyen et secondaire', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'histoire', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/histoire', officialDocTitle: 'Programme d’histoire (classes de la 6ème à la Terminale)', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'geographie', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/geographie', officialDocTitle: 'Programme de géographie de l’enseignement moyen et secondaire', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'physique-chimie', series: 'Séries L2, S1-S2 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/sciences', officialDocTitle: 'Programme de sciences physiques des classes de Terminale S1, S2 et L2', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' },
-  { classId: 'terminale', subjectId: 'svt', series: 'Séries S2, S1, L2 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/svt', officialDocTitle: 'Programmes de Sciences de la Vie et de la Terre du second cycle', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: null, completedCount: 0, status: 'À rédiger' }
+  { classId: 'terminale', subjectId: 'mathematiques', series: 'Séries L, S1-S3, S2-S4 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/mathematiques', officialDocTitle: 'Programmes de mathématiques des classes de Terminale (L, S1-S3, S2-S4)', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 20, completedCount: 20, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'philosophie', series: 'Séries L, S (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/philosophie', officialDocTitle: 'Programme de philosophie, Terminale — transition 2006-2007 et 2007-2008', docYear: '2006-2008', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 17, completedCount: 17, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'francais', series: 'Séries L, S', samacoursUrl: 'https://samacours.com/programmes/terminale/francais', officialDocTitle: 'Nouveaux programmes de français — Enseignement secondaire général', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 15, completedCount: 15, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'anglais', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/anglais', officialDocTitle: 'Programmes de LV anglais, enseignement moyen et secondaire', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 23, completedCount: 23, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'histoire', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/histoire', officialDocTitle: 'Programme d’histoire (classes de la 6ème à la Terminale)', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 19, completedCount: 19, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'geographie', series: 'Tronc commun', samacoursUrl: 'https://samacours.com/programmes/terminale/geographie', officialDocTitle: 'Programme de géographie de l’enseignement moyen et secondaire', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 18, completedCount: 18, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'physique-chimie', series: 'Séries L2, S1-S2 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/sciences', officialDocTitle: 'Programme de sciences physiques des classes de Terminale S1, S2 et L2', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 28, completedCount: 28, status: 'Terminé' },
+  { classId: 'terminale', subjectId: 'svt', series: 'Séries S2, S1, L2 (séparées)', samacoursUrl: 'https://samacours.com/programmes/terminale/svt', officialDocTitle: 'Programmes de Sciences de la Vie et de la Terre du second cycle', docYear: 'Non daté', verificationStatus: 'Vérifiée', discrepancyNote: '', totalPlannedLessons: 30, completedCount: 30, status: 'Terminé' }
 ];
 
 /**
@@ -1001,4 +1001,199 @@ export const LESSONS_1ERE_PC_PLAN = [
   { order: 22, part: 'Physique-Chimie — Première', title: 'L’électrolyse : aspect qualitatif et loi de Faraday', duration: '45 min', status: 'terminée', lessonId: '1ere-pc-22-electrolyse-faraday', note: 'Rédigé' },
   { order: 23, part: 'Physique-Chimie — Première', title: 'Oxydoréduction par voie sèche et corrosion des métaux', duration: '35 min', status: 'terminée', lessonId: '1ere-pc-23-voie-seche-corrosion', note: 'Rédigé' },
   { order: 24, part: 'Physique-Chimie — Première', title: 'Phosphates, engrais chimiques et matières plastiques', duration: '40 min', status: 'terminée', lessonId: '1ere-pc-24-phosphates-engrais-plastiques', note: 'Rédigé' }
+];
+
+
+export const LESSONS_TLE_PHILO_PLAN = [
+  { order: 1, part: 'Philosophie — Terminale', title: 'Les origines et la spécificité de la réflexion philosophique', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-01-origines-specificite', note: 'Rédigé' },
+  { order: 2, part: 'Philosophie — Terminale', title: 'Les grandes interrogations philosophiques', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-02-grandes-interrogations', note: 'Rédigé' },
+  { order: 3, part: 'Philosophie — Terminale', title: 'Enjeux, finalités et perspectives philosophiques', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-03-enjeux-finalites', note: 'Rédigé' },
+  { order: 4, part: 'Philosophie — Terminale', title: 'L’idée d’une philosophie africaine', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-04-philosophie-africaine', note: 'Rédigé' },
+  { order: 5, part: 'Philosophie — Terminale', title: 'Nature et culture', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-05-nature-culture', note: 'Rédigé' },
+  { order: 6, part: 'Philosophie — Terminale', title: 'Individu et société', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-06-individu-societe', note: 'Rédigé' },
+  { order: 7, part: 'Philosophie — Terminale', title: 'Conscience et inconscient', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-07-conscience-inconscient', note: 'Rédigé' },
+  { order: 8, part: 'Philosophie — Terminale', title: 'La liberté', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-08-liberte', note: 'Rédigé' },
+  { order: 9, part: 'Philosophie — Terminale', title: 'L’État : souveraineté, justice et légitimité', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-09-etat', note: 'Rédigé' },
+  { order: 10, part: 'Philosophie — Terminale', title: 'L’émergence de la pensée scientifique', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-10-emergence-pensee-scientifique', note: 'Rédigé' },
+  { order: 11, part: 'Philosophie — Terminale', title: 'Les différents types de sciences', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-11-differents-types-sciences', note: 'Rédigé' },
+  { order: 12, part: 'Philosophie — Terminale', title: 'Science et technique', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-12-science-technique', note: 'Rédigé' },
+  { order: 13, part: 'Philosophie — Terminale', title: 'La représentation artistique', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-13-representation-artistique', note: 'Rédigé' },
+  { order: 14, part: 'Philosophie — Terminale', title: 'Formes et fonctions de l’art', duration: '40 min', status: 'terminée', lessonId: 'tle-philo-14-formes-fonctions-art', note: 'Rédigé' },
+  { order: 15, part: 'Philosophie — Terminale', title: 'Œuvre : Descartes, Discours de la méthode', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-15-descartes-discours', note: 'Rédigé' },
+  { order: 16, part: 'Philosophie — Terminale', title: 'Œuvre : Platon, Ménon', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-16-platon-menon', note: 'Rédigé' },
+  { order: 17, part: 'Philosophie — Terminale', title: 'Méthodologie du Bac : dissertation et commentaire de texte', duration: '45 min', status: 'terminée', lessonId: 'tle-philo-17-methodologie-bac', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_FRANCAIS_PLAN = [
+  { order: 1, part: 'Français — Terminale', title: 'Le surréalisme : principes et poétique', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-01-surrealisme', note: 'Rédigé' },
+  { order: 2, part: 'Français — Terminale', title: 'Esthétique des genres : la poésie (française et africaine)', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-02-poesie-oeuvres', note: 'Rédigé' },
+  { order: 3, part: 'Français — Terminale', title: 'Esthétique des genres : le roman (français et africain)', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-03-roman-oeuvres', note: 'Rédigé' },
+  { order: 4, part: 'Français — Terminale', title: 'Esthétique des genres : le théâtre (français et africain)', duration: '40 min', status: 'terminée', lessonId: 'tle-fr-04-theatre-oeuvres', note: 'Rédigé' },
+  { order: 5, part: 'Français — Terminale', title: 'Le texte argumentatif : thèses, arguments et stratégies', duration: '40 min', status: 'terminée', lessonId: 'tle-fr-05-texte-argumentatif', note: 'Rédigé' },
+  { order: 6, part: 'Français — Terminale', title: 'Les ressources de la langue et du style', duration: '40 min', status: 'terminée', lessonId: 'tle-fr-06-langue-et-style', note: 'Rédigé' },
+  { order: 7, part: 'Français — Terminale', title: 'Lire une œuvre intégrale : fiche et compte rendu de lecture', duration: '35 min', status: 'terminée', lessonId: 'tle-fr-07-oeuvre-integrale', note: 'Rédigé' },
+  { order: 8, part: 'Français — Terminale', title: 'Le texte suivi de questions', duration: '35 min', status: 'terminée', lessonId: 'tle-fr-08-texte-suivi-questions', note: 'Rédigé' },
+  { order: 9, part: 'Français — Terminale', title: 'L’écriture d’invention : pastiche et parodie', duration: '35 min', status: 'terminée', lessonId: 'tle-fr-09-ecriture-invention', note: 'Rédigé' },
+  { order: 10, part: 'Français — Terminale', title: 'Méthodologie du Bac : le résumé de texte', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-10-resume', note: 'Rédigé' },
+  { order: 11, part: 'Français — Terminale', title: 'Méthodologie du Bac : dissertation et discussion', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-11-dissertation-discussion', note: 'Rédigé' },
+  { order: 12, part: 'Français — Terminale', title: 'Commentaire suivi et commentaire composé', duration: '45 min', status: 'terminée', lessonId: 'tle-fr-12-commentaire-compose', note: 'Rédigé' },
+  { order: 13, part: 'Français — Terminale', title: 'La synthèse de documents', duration: '40 min', status: 'terminée', lessonId: 'tle-fr-13-synthese-documents', note: 'Rédigé' },
+  { order: 14, part: 'Français — Terminale', title: 'Le compte rendu et le rapport', duration: '35 min', status: 'terminée', lessonId: 'tle-fr-14-compte-rendu-rapport', note: 'Rédigé' },
+  { order: 15, part: 'Français — Terminale', title: 'La correspondance : lettre administrative et lettre de motivation', duration: '35 min', status: 'terminée', lessonId: 'tle-fr-15-correspondance', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_ANGLAIS_PLAN = [
+  { order: 1, part: 'Anglais — Terminale', title: 'Mastering English Tenses: Present, Past, Perfect and Future', duration: '45 min', status: 'terminée', lessonId: 'tle-ang-01-tenses-review', note: 'Rédigé' },
+  { order: 2, part: 'Anglais — Terminale', title: 'Modal Auxiliaries in Present and Past', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-02-modals', note: 'Rédigé' },
+  { order: 3, part: 'Anglais — Terminale', title: 'Passive Voice and Active Voice', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-03-passive-active', note: 'Rédigé' },
+  { order: 4, part: 'Anglais — Terminale', title: 'Direct and Indirect (Reported) Speech', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-04-reported-speech', note: 'Rédigé' },
+  { order: 5, part: 'Anglais — Terminale', title: 'Conditionals: Zero, First, Second, Third and Mixed', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-05-conditionals', note: 'Rédigé' },
+  { order: 6, part: 'Anglais — Terminale', title: 'Imperative, Infinitive, -ing Form, Had Better & Would Rather', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-06-infinitive-ing-preference', note: 'Rédigé' },
+  { order: 7, part: 'Anglais — Terminale', title: 'Relative Clauses', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-07-relative-clauses', note: 'Rédigé' },
+  { order: 8, part: 'Anglais — Terminale', title: 'Articles: Indefinite, Definite and Zero Article', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-08-articles', note: 'Rédigé' },
+  { order: 9, part: 'Anglais — Terminale', title: 'Nouns, Pronouns and Quantifiers', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-09-nouns-pronouns', note: 'Rédigé' },
+  { order: 10, part: 'Anglais — Terminale', title: 'Adjectives: Order, Comparison, Intensifiers and -ed/-ing', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-10-adjectives', note: 'Rédigé' },
+  { order: 11, part: 'Anglais — Terminale', title: 'Adverbs: Position, Order and Emphasis', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-11-adverbs', note: 'Rédigé' },
+  { order: 12, part: 'Anglais — Terminale', title: 'Conjunctions, Linking Adverbs and Subordination', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-12-conjunctions-linkers', note: 'Rédigé' },
+  { order: 13, part: 'Anglais — Terminale', title: 'Word Building: Prefixes and Suffixes', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-13-prefixes-suffixes', note: 'Rédigé' },
+  { order: 14, part: 'Anglais — Terminale', title: 'Prepositions and Phrasal Verbs Consolidation', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-14-prepositions-phrasals', note: 'Rédigé' },
+  { order: 15, part: 'Anglais — Terminale', title: 'Theme: Trade, Professions and Occupations', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-15-trade-professions', note: 'Rédigé' },
+  { order: 16, part: 'Anglais — Terminale', title: 'Theme: Free Time and Entertainment', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-16-free-time-entertainment', note: 'Rédigé' },
+  { order: 17, part: 'Anglais — Terminale', title: 'Theme: Economy and Sustainable Development', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-17-economy-development', note: 'Rédigé' },
+  { order: 18, part: 'Anglais — Terminale', title: 'Theme: Health, Welfare and Environment', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-18-health-welfare-environment', note: 'Rédigé' },
+  { order: 19, part: 'Anglais — Terminale', title: 'Theme: Events and Social Changes', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-19-events-changes', note: 'Rédigé' },
+  { order: 20, part: 'Anglais — Terminale', title: 'Theme: Cultural Heritage and Identity', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-20-cultural-heritage', note: 'Rédigé' },
+  { order: 21, part: 'Anglais — Terminale', title: 'Theme: Science and Technology', duration: '40 min', status: 'terminée', lessonId: 'tle-ang-21-science-technology', note: 'Rédigé' },
+  { order: 22, part: 'Anglais — Terminale', title: 'Theme: Information and Communication', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-22-information-communication', note: 'Rédigé' },
+  { order: 23, part: 'Anglais — Terminale', title: 'Theme: Education and Lifelong Learning', duration: '35 min', status: 'terminée', lessonId: 'tle-ang-23-education', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_HISTOIRE_PLAN = [
+  { order: 1, part: 'Histoire — Terminale', title: 'Les conséquences de la Seconde Guerre mondiale et les règlements du conflit', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-01-consequences-2nde-gm', note: 'Rédigé' },
+  { order: 2, part: 'Histoire — Terminale', title: 'Les relations Est-Ouest : la Guerre froide (1947-1991)', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-02-relations-est-ouest', note: 'Rédigé' },
+  { order: 3, part: 'Histoire — Terminale', title: 'La Chine de 1945 aux années 1990', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-03-chine-1945-1990', note: 'Rédigé' },
+  { order: 4, part: 'Histoire — Terminale', title: 'Les causes générales de la décolonisation', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-04-causes-decolonisation', note: 'Rédigé' },
+  { order: 5, part: 'Histoire — Terminale', title: 'Les formes de la décolonisation', duration: '35 min', status: 'terminée', lessonId: 'tle-hist-05-formes-decolonisation', note: 'Rédigé' },
+  { order: 6, part: 'Histoire — Terminale', title: 'La décolonisation en Asie : Inde et Indochine', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-06-asie-inde-indochine', note: 'Rédigé' },
+  { order: 7, part: 'Histoire — Terminale', title: 'Proche-Orient : question palestinienne et guerres israélo-arabes', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-07-proche-orient-palestine', note: 'Rédigé' },
+  { order: 8, part: 'Histoire — Terminale', title: 'La décolonisation au Maghreb : l’Algérie (1954-1962)', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-08-maghreb-algerie', note: 'Rédigé' },
+  { order: 9, part: 'Histoire — Terminale', title: 'Décolonisation en Afrique noire : Gold Coast, Sénégal, Guinée-Bissau, Angola', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-09-afrique-noire', note: 'Rédigé' },
+  { order: 10, part: 'Histoire — Terminale', title: 'Introduction à l’étude des civilisations', duration: '35 min', status: 'terminée', lessonId: 'tle-hist-10-concept-civilisation', note: 'Rédigé' },
+  { order: 11, part: 'Histoire — Terminale', title: 'Civilisations négro-africaines : cadre géographique et histoire', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-11-negro-africain-cadre-histoire', note: 'Rédigé' },
+  { order: 12, part: 'Histoire — Terminale', title: 'Organisation sociale, politique et économique négro-africaine', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-12-negro-africain-organisation', note: 'Rédigé' },
+  { order: 13, part: 'Histoire — Terminale', title: 'Les religions traditionnelles africaines', duration: '35 min', status: 'terminée', lessonId: 'tle-hist-13-religions-traditionnelles', note: 'Rédigé' },
+  { order: 14, part: 'Histoire — Terminale', title: 'L’évolution du monde négro-africain', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-14-evolution-monde-negro-africain', note: 'Rédigé' },
+  { order: 15, part: 'Histoire — Terminale', title: 'La naissance de l’islam : Arabie préislamique et Mouhammad (PSL)', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-15-naissance-islam', note: 'Rédigé' },
+  { order: 16, part: 'Histoire — Terminale', title: 'Le Coran et les fondements de l’islam', duration: '35 min', status: 'terminée', lessonId: 'tle-hist-16-coran-fondements', note: 'Rédigé' },
+  { order: 17, part: 'Histoire — Terminale', title: 'Expansion et organisation du monde musulman', duration: '45 min', status: 'terminée', lessonId: 'tle-hist-17-expansion-organisation', note: 'Rédigé' },
+  { order: 18, part: 'Histoire — Terminale', title: 'La culture musulmane : pensée, sciences et arts', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-18-culture-musulmane', note: 'Rédigé' },
+  { order: 19, part: 'Histoire — Terminale', title: 'Unité et diversité du monde musulman', duration: '40 min', status: 'terminée', lessonId: 'tle-hist-19-unite-diversite-islam', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_GEO_PLAN = [
+  { order: 1, part: 'Géographie — Terminale', title: 'Le système-monde : des espaces interdépendants', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-01-systeme-monde', note: 'Rédigé' },
+  { order: 2, part: 'Géographie — Terminale', title: 'L’espace nord-américain : atouts et handicaps naturels', duration: '35 min', status: 'terminée', lessonId: 'tle-geo-02-amerique-nord-nature', note: 'Rédigé' },
+  { order: 3, part: 'Géographie — Terminale', title: 'L’espace nord-américain : populations, villes et sociétés', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-03-amerique-nord-populations', note: 'Rédigé' },
+  { order: 4, part: 'Géographie — Terminale', title: 'La construction de l’espace économique nord-américain', duration: '35 min', status: 'terminée', lessonId: 'tle-geo-04-construction-economique-alena', note: 'Rédigé' },
+  { order: 5, part: 'Géographie — Terminale', title: 'Le modèle économique américain : puissance et fragilités', duration: '45 min', status: 'terminée', lessonId: 'tle-geo-05-modele-americain', note: 'Rédigé' },
+  { order: 6, part: 'Géographie — Terminale', title: 'L’espace européen : milieux naturels et populations', duration: '35 min', status: 'terminée', lessonId: 'tle-geo-06-europe-milieux-populations', note: 'Rédigé' },
+  { order: 7, part: 'Géographie — Terminale', title: 'La construction européenne : réalités et perspectives', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-07-construction-europeenne', note: 'Rédigé' },
+  { order: 8, part: 'Géographie — Terminale', title: 'Étude économique comparée : France et Allemagne', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-08-france-allemagne', note: 'Rédigé' },
+  { order: 9, part: 'Géographie — Terminale', title: 'L’Asie-Pacifique : facteurs d’émergence et limites', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-09-asie-pacifique-emergence', note: 'Rédigé' },
+  { order: 10, part: 'Géographie — Terminale', title: 'Le modèle économique japonais : puissance et défis', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-10-modele-japonais', note: 'Rédigé' },
+  { order: 11, part: 'Géographie — Terminale', title: 'La Chine : les problèmes démographiques', duration: '35 min', status: 'terminée', lessonId: 'tle-geo-11-chine-demographie', note: 'Rédigé' },
+  { order: 12, part: 'Géographie — Terminale', title: 'La Chine : modèle de développement économique et social', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-12-chine-developpement', note: 'Rédigé' },
+  { order: 13, part: 'Géographie — Terminale', title: 'L’Amérique latine : milieux naturels et populations', duration: '35 min', status: 'terminée', lessonId: 'tle-geo-13-amerique-latine-milieux-pop', note: 'Rédigé' },
+  { order: 14, part: 'Géographie — Terminale', title: 'Le Brésil : une puissance émergente du Tiers-Monde', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-14-bresil', note: 'Rédigé' },
+  { order: 15, part: 'Géographie — Terminale', title: 'L’Afrique : problèmes et perspectives de développement', duration: '45 min', status: 'terminée', lessonId: 'tle-geo-15-afrique-problemes-perspectives', note: 'Rédigé' },
+  { order: 16, part: 'Géographie — Terminale', title: 'Le Sénégal : milieux naturels et populations', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-16-senegal-milieux-pop', note: 'Rédigé' },
+  { order: 17, part: 'Géographie — Terminale', title: 'Le Sénégal : la question de l’eau', duration: '40 min', status: 'terminée', lessonId: 'tle-geo-17-senegal-eau', note: 'Rédigé' },
+  { order: 18, part: 'Géographie — Terminale', title: 'Le Sénégal : problèmes économiques et politiques de développement', duration: '45 min', status: 'terminée', lessonId: 'tle-geo-18-senegal-economie-politiques', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_MATHS_PLAN = [
+  { order: 1, part: 'Mathématiques — Terminale', title: 'Limites, continuité, TVI et bijection réciproque', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-01-limites-continuite-bijection', note: 'Rédigé' },
+  { order: 2, part: 'Mathématiques — Terminale', title: 'Dérivabilité, inégalité des accroissements finis et études', duration: '40 min', status: 'terminée', lessonId: 'tle-maths-02-derivabilite-taf', note: 'Rédigé' },
+  { order: 3, part: 'Mathématiques — Terminale', title: 'Primitives et reconnaissance de formes usuelles', duration: '40 min', status: 'terminée', lessonId: 'tle-maths-03-primitives-tableau', note: 'Rédigé' },
+  { order: 4, part: 'Mathématiques — Terminale', title: 'La fonction logarithme népérien (ln)', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-04-logarithme-neperien', note: 'Rédigé' },
+  { order: 5, part: 'Mathématiques — Terminale', title: 'Fonction exponentielle et fonctions puissances', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-05-exponentielle-puissances', note: 'Rédigé' },
+  { order: 6, part: 'Mathématiques — Terminale', title: 'Calcul intégral : primitives, IPP et aires', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-06-calcul-integral', note: 'Rédigé' },
+  { order: 7, part: 'Mathématiques — Terminale', title: 'Suites numériques : convergence, adjacentes et récurrence', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-07-suites-numeriques', note: 'Rédigé' },
+  { order: 8, part: 'Mathématiques — Terminale', title: 'Équations différentielles linéaires', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-08-equations-differentielles', note: 'Rédigé' },
+  { order: 9, part: 'Mathématiques — Terminale', title: 'Statistiques à deux variables et ajustement linéaire', duration: '35 min', status: 'terminée', lessonId: 'tle-maths-09-statistiques-doubles', note: 'Rédigé' },
+  { order: 10, part: 'Mathématiques — Terminale', title: 'Probabilités et probabilités conditionnelles', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-10-probabilites-conditionnelles', note: 'Rédigé' },
+  { order: 11, part: 'Mathématiques — Terminale', title: 'Variables aléatoires et loi binomiale', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-11-variables-aleatoires-binomiale', note: 'Rédigé' },
+  { order: 12, part: 'Mathématiques — Terminale', title: 'Nombres complexes (1) : forme algébrique et géométrie', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-12-complexes-algebrique', note: 'Rédigé' },
+  { order: 13, part: 'Mathématiques — Terminale', title: 'Nombres complexes (2) : argument et forme exponentielle', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-13-complexes-exponentielle', note: 'Rédigé' },
+  { order: 14, part: 'Mathématiques — Terminale', title: 'Nombres complexes, racines n-ièmes et géométrie', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-14-complexes-geometrie', note: 'Rédigé' },
+  { order: 15, part: 'Mathématiques — Terminale', title: 'Arithmétique (1) : divisibilité et congruences', duration: '40 min', status: 'terminée', lessonId: 'tle-maths-15-arithmetique-congruences', note: 'Rédigé' },
+  { order: 16, part: 'Mathématiques — Terminale', title: 'Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-16-arithmetique-bezout-gauss', note: 'Rédigé' },
+  { order: 17, part: 'Mathématiques — Terminale', title: 'Calculs barycentriques et géométrie dans l’espace', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-17-espace-vectoriel', note: 'Rédigé' },
+  { order: 18, part: 'Mathématiques — Terminale', title: 'Géométrie plane : isométries et similitudes', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-18-isometries-similitudes', note: 'Rédigé' },
+  { order: 19, part: 'Mathématiques — Terminale', title: 'Courbes paramétrées dans le plan', duration: '40 min', status: 'terminée', lessonId: 'tle-maths-19-courbes-parametrees', note: 'Rédigé' },
+  { order: 20, part: 'Mathématiques — Terminale', title: 'Les coniques : parabole, ellipse et hyperbole', duration: '45 min', status: 'terminée', lessonId: 'tle-maths-20-coniques', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_SVT_PLAN = [
+  { order: 1, part: 'SVT — Terminale', title: 'Organisation de l’encéphale', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-01-encephale', note: 'Rédigé' },
+  { order: 2, part: 'SVT — Terminale', title: 'Organisation de la moelle épinière', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-02-moelle-epiniere', note: 'Rédigé' },
+  { order: 3, part: 'SVT — Terminale', title: 'Structure du tissu nerveux', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-03-tissu-nerveux', note: 'Rédigé' },
+  { order: 4, part: 'SVT — Terminale', title: 'Propriétés du tissu nerveux : excitabilité et conductibilité', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-04-proprietes-tissu-nerveux', note: 'Rédigé' },
+  { order: 5, part: 'SVT — Terminale', title: 'Phénomènes électriques de l’influx nerveux', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-05-phenomenes-electriques', note: 'Rédigé' },
+  { order: 6, part: 'SVT — Terminale', title: 'Conduction de l’influx nerveux', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-06-conduction-influx', note: 'Rédigé' },
+  { order: 7, part: 'SVT — Terminale', title: 'Notion de synapse et transmission synaptique', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-07-synapse', note: 'Rédigé' },
+  { order: 8, part: 'SVT — Terminale', title: 'Les mouvements involontaires ou réflexes', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-08-reflexes', note: 'Rédigé' },
+  { order: 9, part: 'SVT — Terminale', title: 'Les mouvements volontaires ou spontanés', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-09-mouvements-volontaires', note: 'Rédigé' },
+  { order: 10, part: 'SVT — Terminale', title: 'Structure du muscle strié squelettique', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-10-structure-muscle', note: 'Rédigé' },
+  { order: 11, part: 'SVT — Terminale', title: 'Fonctionnement du muscle squelettique', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-11-fonctionnement-muscle', note: 'Rédigé' },
+  { order: 12, part: 'SVT — Terminale', title: 'L’automatisme cardiaque', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-12-automatisme-cardiaque', note: 'Rédigé' },
+  { order: 13, part: 'SVT — Terminale', title: 'Activité cardiaque et régulation de la pression artérielle', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-13-pression-arterielle', note: 'Rédigé' },
+  { order: 14, part: 'SVT — Terminale', title: 'Composition et rôles du milieu intérieur', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-14-milieu-interieur', note: 'Rédigé' },
+  { order: 15, part: 'SVT — Terminale', title: 'Régulation de la constance du milieu intérieur : homéostasie', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-15-homeostasie', note: 'Rédigé' },
+  { order: 16, part: 'SVT — Terminale', title: 'La régulation de la glycémie', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-16-regulation-glycemie', note: 'Rédigé' },
+  { order: 17, part: 'SVT — Terminale', title: 'Le système immunitaire : soi, non-soi, organes et cellules', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-17-systeme-immunitaire', note: 'Rédigé' },
+  { order: 18, part: 'SVT — Terminale', title: 'La réponse immunitaire : innée et adaptative', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-18-reponse-immunitaire', note: 'Rédigé' },
+  { order: 19, part: 'SVT — Terminale', title: 'Dysfonctionnement du système immunitaire : l’infection au VIH/sida', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-19-vih-sida', note: 'Rédigé' },
+  { order: 20, part: 'SVT — Terminale', title: 'Aides à la réponse immunitaire', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-20-aides-immunite', note: 'Rédigé' },
+  { order: 21, part: 'SVT — Terminale', title: 'Organes reproducteurs, gamètes et gamétogenèse', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-21-gametogenese', note: 'Rédigé' },
+  { order: 22, part: 'SVT — Terminale', title: 'La fécondation et les aides médicales à la procréation', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-22-fecondation', note: 'Rédigé' },
+  { order: 23, part: 'SVT — Terminale', title: 'Régulation du fonctionnement des appareils reproducteurs', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-23-regulation-reproduction', note: 'Rédigé' },
+  { order: 24, part: 'SVT — Terminale', title: 'Gestation (grossesse) et accouchement', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-24-gestation-accouchement', note: 'Rédigé' },
+  { order: 25, part: 'SVT — Terminale', title: 'La lactation : montée laiteuse et entretien', duration: '30 min', status: 'terminée', lessonId: 'tle-svt-25-lactation', note: 'Rédigé' },
+  { order: 26, part: 'SVT — Terminale', title: 'Quelques méthodes contraceptives', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-26-contraception', note: 'Rédigé' },
+  { order: 27, part: 'SVT — Terminale', title: 'Reproduction des spermaphytes (plantes à fleurs)', duration: '40 min', status: 'terminée', lessonId: 'tle-svt-27-spermaphytes', note: 'Rédigé' },
+  { order: 28, part: 'SVT — Terminale', title: 'Lois statistiques de la transmission des caractères héréditaires', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-28-genetique-mendelienne', note: 'Rédigé' },
+  { order: 29, part: 'SVT — Terminale', title: 'Hérédité chez l’espèce humaine', duration: '45 min', status: 'terminée', lessonId: 'tle-svt-29-heredite-humaine', note: 'Rédigé' },
+  { order: 30, part: 'SVT — Terminale', title: 'Les biotechnologies et le génie génétique', duration: '35 min', status: 'terminée', lessonId: 'tle-svt-30-biotechnologies', note: 'Rédigé' }
+];
+
+export const LESSONS_TLE_PC_PLAN = [
+  { order: 1, part: 'Physique-Chimie — Terminale', title: 'Cinématique du point', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-01-cinematique-point', note: 'Rédigé' },
+  { order: 2, part: 'Physique-Chimie — Terminale', title: 'Bases de la dynamique : lois de Newton', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-02-bases-dynamique', note: 'Rédigé' },
+  { order: 3, part: 'Physique-Chimie — Terminale', title: 'Applications des bases de la dynamique', duration: '55 min', status: 'terminée', lessonId: 'tle-pc-03-applications-dynamique', note: 'Rédigé' },
+  { order: 4, part: 'Physique-Chimie — Terminale', title: 'Gravitation universelle et satellites', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-04-gravitation', note: 'Rédigé' },
+  { order: 5, part: 'Physique-Chimie — Terminale', title: 'Généralités sur les champs magnétiques', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-05-champs-magnetiques', note: 'Rédigé' },
+  { order: 6, part: 'Physique-Chimie — Terminale', title: 'Mouvement d’une particule chargée dans B uniforme', duration: '55 min', status: 'terminée', lessonId: 'tle-pc-06-force-lorentz', note: 'Rédigé' },
+  { order: 7, part: 'Physique-Chimie — Terminale', title: 'Loi de Laplace et applications', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-07-laplace', note: 'Rédigé' },
+  { order: 8, part: 'Physique-Chimie — Terminale', title: 'Induction magnétique et dipôle (R, L)', duration: '55 min', status: 'terminée', lessonId: 'tle-pc-08-induction-rl', note: 'Rédigé' },
+  { order: 9, part: 'Physique-Chimie — Terminale', title: 'Étude du dipôle (R, C)', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-09-dipole-rc', note: 'Rédigé' },
+  { order: 10, part: 'Physique-Chimie — Terminale', title: 'Oscillations électriques libres et forcées', duration: '60 min', status: 'terminée', lessonId: 'tle-pc-10-oscillations-electriques', note: 'Rédigé' },
+  { order: 11, part: 'Physique-Chimie — Terminale', title: 'Oscillations mécaniques libres', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-11-oscillations-mecaniques', note: 'Rédigé' },
+  { order: 12, part: 'Physique-Chimie — Terminale', title: 'Interférences lumineuses : fentes d’Young', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-12-interferences-lumineuses', note: 'Rédigé' },
+  { order: 13, part: 'Physique-Chimie — Terminale', title: 'Effet photoélectrique et dualité onde-corpuscule', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-13-effet-photoelectrique', note: 'Rédigé' },
+  { order: 14, part: 'Physique-Chimie — Terminale', title: 'Niveaux d’énergie de l’atome et spectres', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-14-niveaux-energie', note: 'Rédigé' },
+  { order: 15, part: 'Physique-Chimie — Terminale', title: 'Réactions nucléaires : radioactivité, fission et fusion', duration: '60 min', status: 'terminée', lessonId: 'tle-pc-15-reactions-nucleaires', note: 'Rédigé' },
+  { order: 16, part: 'Physique-Chimie — Terminale', title: 'Les alcools', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-16-alcools', note: 'Rédigé' },
+  { order: 17, part: 'Physique-Chimie — Terminale', title: 'Les amines', duration: '40 min', status: 'terminée', lessonId: 'tle-pc-17-amines', note: 'Rédigé' },
+  { order: 18, part: 'Physique-Chimie — Terminale', title: 'Acides carboxyliques et dérivés', duration: '60 min', status: 'terminée', lessonId: 'tle-pc-18-acides-carboxyliques-derives', note: 'Rédigé' },
+  { order: 19, part: 'Physique-Chimie — Terminale', title: 'Cinétique chimique', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-19-cinetique-chimique', note: 'Rédigé' },
+  { order: 20, part: 'Physique-Chimie — Terminale', title: 'Autoprotolyse de l’eau, pH et indicateurs colorés', duration: '40 min', status: 'terminée', lessonId: 'tle-pc-20-autoprotolyse-ph', note: 'Rédigé' },
+  { order: 21, part: 'Physique-Chimie — Terminale', title: 'Acide fort, base forte et dosage', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-21-acide-fort-base-forte', note: 'Rédigé' },
+  { order: 22, part: 'Physique-Chimie — Terminale', title: 'Acides et bases faibles, Ka et pKa', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-22-acides-bases-faibles', note: 'Rédigé' },
+  { order: 23, part: 'Physique-Chimie — Terminale', title: 'Réaction acide faible / base forte et effet tampon', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-23-dosage-faible-tampon', note: 'Rédigé' },
+  { order: 24, part: 'Physique-Chimie — Terminale', title: 'Les acides alpha-aminés et stéréochimie', duration: '50 min', status: 'terminée', lessonId: 'tle-pc-24-acides-amines-stereochimie', note: 'Rédigé' },
+  { order: 25, part: 'Physique-Chimie — Terminale', title: 'Production, transport et utilisation de l’énergie électrique', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-25-l2-energie-electrique', note: 'Rédigé' },
+  { order: 26, part: 'Physique-Chimie — Terminale', title: 'Matières plastiques et textiles', duration: '40 min', status: 'terminée', lessonId: 'tle-pc-26-l2-plastiques-textiles', note: 'Rédigé' },
+  { order: 27, part: 'Physique-Chimie — Terminale', title: 'Savons, lessives, antiseptiques et désinfectants', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-27-l2-savons-antiseptiques', note: 'Rédigé' },
+  { order: 28, part: 'Physique-Chimie — Terminale', title: 'Pollution de l’air et de l’eau', duration: '45 min', status: 'terminée', lessonId: 'tle-pc-28-l2-pollution-air-eau', note: 'Rédigé' }
 ];
