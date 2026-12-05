@@ -36,7 +36,16 @@ import {
   LESSONS_2NDE_GEO_PLAN,
   LESSONS_2NDE_PC_PLAN,
   LESSONS_2NDE_SVT_PLAN,
-  LESSONS_2NDE_ECONOMIE_PLAN
+  LESSONS_2NDE_ECONOMIE_PLAN,
+  LESSONS_1ERE_PHILO_PLAN,
+  LESSONS_1ERE_FRANCAIS_PLAN,
+  LESSONS_1ERE_ANGLAIS_PLAN,
+  LESSONS_1ERE_ECONOMIE_PLAN,
+  LESSONS_1ERE_HISTOIRE_PLAN,
+  LESSONS_1ERE_GEO_PLAN,
+  LESSONS_1ERE_MATHS_PLAN,
+  LESSONS_1ERE_SVT_PLAN,
+  LESSONS_1ERE_PC_PLAN
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 
@@ -105,6 +114,15 @@ export function renderSubjectView(store, classId, subjectId) {
   const is2ndePc = cls.id === 'seconde' && subj.id === 'physique-chimie';
   const is2ndeSvt = cls.id === 'seconde' && subj.id === 'svt';
   const is2ndeEconomie = cls.id === 'seconde' && subj.id === 'economie';
+  const is1erePhilo = cls.id === 'premiere' && subj.id === 'philosophie';
+  const is1ereFrancais = cls.id === 'premiere' && subj.id === 'francais';
+  const is1ereAnglais = cls.id === 'premiere' && subj.id === 'anglais';
+  const is1ereEconomie = cls.id === 'premiere' && subj.id === 'economie';
+  const is1ereHistoire = cls.id === 'premiere' && subj.id === 'histoire';
+  const is1ereGeo = cls.id === 'premiere' && subj.id === 'geographie';
+  const is1ereMaths = cls.id === 'premiere' && subj.id === 'mathematiques';
+  const is1ereSvt = cls.id === 'premiere' && subj.id === 'svt';
+  const is1erePc = cls.id === 'premiere' && subj.id === 'physique-chimie';
   const activePlan = is6emeMaths
     ? LESSONS_6EME_MATHS_PLAN
     : is6emeFrancais
@@ -173,6 +191,24 @@ export function renderSubjectView(store, classId, subjectId) {
     ? LESSONS_2NDE_SVT_PLAN
     : is2ndeEconomie
     ? LESSONS_2NDE_ECONOMIE_PLAN
+    : is1erePhilo
+    ? LESSONS_1ERE_PHILO_PLAN
+    : is1ereFrancais
+    ? LESSONS_1ERE_FRANCAIS_PLAN
+    : is1ereAnglais
+    ? LESSONS_1ERE_ANGLAIS_PLAN
+    : is1ereEconomie
+    ? LESSONS_1ERE_ECONOMIE_PLAN
+    : is1ereHistoire
+    ? LESSONS_1ERE_HISTOIRE_PLAN
+    : is1ereGeo
+    ? LESSONS_1ERE_GEO_PLAN
+    : is1ereMaths
+    ? LESSONS_1ERE_MATHS_PLAN
+    : is1ereSvt
+    ? LESSONS_1ERE_SVT_PLAN
+    : is1erePc
+    ? LESSONS_1ERE_PC_PLAN
     : null;
 
   return `

@@ -68,6 +68,23 @@ import { LESSONS_2NDE_PC_PART2 } from './lessons-2nde-pc-part2.js';
 import { LESSONS_2NDE_SVT } from './lessons-2nde-svt.js';
 import { LESSONS_2NDE_ECONOMIE_PART1 } from './lessons-2nde-economie-part1.js';
 import { LESSONS_2NDE_ECONOMIE_PART2 } from './lessons-2nde-economie-part2.js';
+import { LESSONS_1ERE_PHILO } from './lessons-1ere-philo.js';
+import { LESSONS_1ERE_FRANCAIS_PART1 } from './lessons-1ere-francais-part1.js';
+import { LESSONS_1ERE_FRANCAIS_PART2 } from './lessons-1ere-francais-part2.js';
+import { LESSONS_1ERE_ANGLAIS_PART1 } from './lessons-1ere-anglais-part1.js';
+import { LESSONS_1ERE_ANGLAIS_PART2 } from './lessons-1ere-anglais-part2.js';
+import { LESSONS_1ERE_ECONOMIE_PART1 } from './lessons-1ere-economie-part1.js';
+import { LESSONS_1ERE_ECONOMIE_PART2 } from './lessons-1ere-economie-part2.js';
+import { LESSONS_1ERE_HISTOIRE_PART1 } from './lessons-1ere-histoire-part1.js';
+import { LESSONS_1ERE_HISTOIRE_PART2 } from './lessons-1ere-histoire-part2.js';
+import { LESSONS_1ERE_GEO_PART1 } from './lessons-1ere-geo-part1.js';
+import { LESSONS_1ERE_GEO_PART2 } from './lessons-1ere-geo-part2.js';
+import { LESSONS_1ERE_MATHS_PART1 } from './lessons-1ere-maths-part1.js';
+import { LESSONS_1ERE_MATHS_PART2 } from './lessons-1ere-maths-part2.js';
+import { LESSONS_1ERE_SVT_PART1 } from './lessons-1ere-svt-part1.js';
+import { LESSONS_1ERE_SVT_PART2 } from './lessons-1ere-svt-part2.js';
+import { LESSONS_1ERE_PC_PART1 } from './lessons-1ere-pc-part1.js';
+import { LESSONS_1ERE_PC_PART2 } from './lessons-1ere-pc-part2.js';
 
 export const INITIAL_LESSONS = [
   /* ============================================================================
@@ -1107,6 +1124,23 @@ export const INITIAL_LESSONS = [
   ...LESSONS_2NDE_SVT,
   ...LESSONS_2NDE_ECONOMIE_PART1,
   ...LESSONS_2NDE_ECONOMIE_PART2,
+  ...LESSONS_1ERE_PHILO,
+  ...LESSONS_1ERE_FRANCAIS_PART1,
+  ...LESSONS_1ERE_FRANCAIS_PART2,
+  ...LESSONS_1ERE_ANGLAIS_PART1,
+  ...LESSONS_1ERE_ANGLAIS_PART2,
+  ...LESSONS_1ERE_ECONOMIE_PART1,
+  ...LESSONS_1ERE_ECONOMIE_PART2,
+  ...LESSONS_1ERE_HISTOIRE_PART1,
+  ...LESSONS_1ERE_HISTOIRE_PART2,
+  ...LESSONS_1ERE_GEO_PART1,
+  ...LESSONS_1ERE_GEO_PART2,
+  ...LESSONS_1ERE_MATHS_PART1,
+  ...LESSONS_1ERE_MATHS_PART2,
+  ...LESSONS_1ERE_SVT_PART1,
+  ...LESSONS_1ERE_SVT_PART2,
+  ...LESSONS_1ERE_PC_PART1,
+  ...LESSONS_1ERE_PC_PART2,
 
   {
     id: '3eme-maths-thales',
