@@ -19,9 +19,32 @@ export const LESSONS_3EME_MATHS_PART1 = [
     objectives: ['Calculer et simplifier des expressions avec des racines carrées.', 'Écrire sous la forme a√b et rendre rationnel un dénominateur.', 'Résoudre x² = a selon le signe de a.'],
     prerequisites: ['Carrés parfaits et identités remarquables (4ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Définition et propriétés', formula: '(√a)² = a (a ≥ 0)  |  √(a²) = |a|  |  √(ab) = √a · √b  |  √(a/b) = √a / √b', paragraphs: ['Pour a ≥ 0, √a est l’unique nombre positif dont le carré vaut a. Attention : en général √(a + b) ≠ √a + √b !'] },
-      { id: 'sec-2', title: '2. Simplifier a√b et rendre rationnel un dénominateur', paragraphs: ['On extrait les carrés parfaits : √75 = √(25×3) = 5√3. Pour supprimer un radical au dénominateur, on multiplie haut et bas par √b ou par l’expression conjuguée (ex. : pour √5 - 2, on multiplie par √5 + 2).'] },
-      { id: 'sec-3', title: '3. Équation x² = a', paragraphs: ['Si a > 0, deux solutions : √a et -√a. Si a = 0, une solution : 0. Si a < 0, aucune solution réelle.'] }
+      {
+        id: 'sec-1',
+        title: '1. Définition et propriétés opératoires',
+        formula: '(√a)² = a (a ≥ 0)  |  √(a²) = |a|  |  √(ab) = √a · √b  |  √(a/b) = √a / √b',
+        paragraphs: [
+          'Pour tout nombre réel positif ou nul a (a ≥ 0), la racine carrée √a est l’unique nombre positif dont le carré vaut a. Un nombre strictement négatif n’a jamais de racine carrée dans l’ensemble des réels.',
+          'Les propriétés multiplicatives permettent de regrouper ou de séparer les radicaux sous une même racine : √(a × b) = √a × √b et √(a / b) = √a / √b (avec b > 0). En revanche, il n’existe aucune règle simple pour √(a + b).'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Simplifier a√b et rendre rationnel un dénominateur',
+        paragraphs: [
+          'Pour écrire √N sous la forme a√b (où b est le plus petit entier possible), on décompose N en produit contenant le plus grand carré parfait possible (4, 9, 16, 25, 36, 49, 64, 81, 100...). Par exemple, √75 = √(25 × 3) = 5√3 et √72 = √(36 × 2) = 6√2.',
+          'Pour supprimer un radical au dénominateur d’une fraction, on multiplie numérateur et dénominateur par √b (si le dénominateur est k√b) ou par l’expression conjuguée (pour √5 − 2, le conjugué est √5 + 2, afin d’utiliser (A − B)(A + B) = A² − B²).'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Résolution de x² = a et comparaison',
+        paragraphs: [
+          'Pour résoudre x² = a : si a > 0, l’équation admet deux solutions opposées √a et −√a ; si a = 0, une unique solution 0 ; si a < 0, aucune solution réelle.',
+          'Pour comparer deux nombres positifs comportant des racines carrées (comme 3√5 et 2√11), on compare leurs carrés : (3√5)² = 45 et (2√11)² = 44, donc 3√5 > 2√11.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Écrire √(9 + 16) = √9 + √16 = 7 alors que √25 = 5 : la racine carrée ne se distribue jamais sur l’addition ou la soustraction ! 2) Oublier la valeur absolue dans √(a²) = |a| : par exemple √((-5)²) = 5 et non -5.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Simplifier √48 :', options: ['4√3', '3√4', '16√3', '2√12'], correctIndex: 0, explanation: '√48 = √(16×3) = 4√3.' },
@@ -49,9 +72,32 @@ export const LESSONS_3EME_MATHS_PART1 = [
     prerequisites: ['Applications linéaires f(x) = ax (4ème).'],
     diagram: 'cartesianGrid',
     sections: [
-      { id: 'sec-1', title: '1. Définition et coefficient directeur', formula: 'f(x) = ax + b   |   a = (f(x2) - f(x1)) / (x2 - x1)', paragraphs: ['a est le coefficient directeur (pente) et b est l’ordonnée à l’origine f(0). Si a > 0, f est croissante ; si a < 0, f est décroissante ; si a = 0, f est constante.'] },
-      { id: 'sec-2', title: '2. Représentation graphique', paragraphs: ['La courbe de f(x) = ax + b est une droite passant par (0 ; b). Pour b = 0, elle passe par l’origine (linéaire).'] },
-      { id: 'sec-3', title: '3. Applications affines par intervalles', paragraphs: ['Une fonction contenant une valeur absolue (ex. : g(x) = |x - 2| + 1) s’écrit sans barres selon les intervalles : pour x ≥ 2, g(x) = x - 1 ; pour x ≤ 2, g(x) = -x + 3.'] }
+      {
+        id: 'sec-1',
+        title: '1. Définition, coefficient directeur et sens de variation',
+        formula: 'f(x) = ax + b   |   a = (f(x2) - f(x1)) / (x2 - x1)',
+        paragraphs: [
+          'Une application affine f associe à tout réel x le nombre f(x) = ax + b, où a est le coefficient directeur (pente) et b est l’ordonnée à l’origine (image de 0, soit f(0) = b). Lorsque b = 0, f(x) = ax est une application linéaire.',
+          'Le sens de variation dépend uniquement du signe de a : si a > 0, f est strictement croissante ; si a < 0, f est strictement décroissante ; si a = 0, f est constante. Exemple : si f(1) = 4 et f(3) = 10, alors a = (10 − 4)/(3 − 1) = 3, puis 4 = 3(1) + b donne b = 1.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Représentation graphique dans un repère',
+        paragraphs: [
+          'Dans un repère du plan, la représentation graphique de f(x) = ax + b est une droite passant par le point (0 ; b). Pour la tracer avec précision, il suffit de choisir deux valeurs simples de x, de calculer leurs images et de relier les deux points obtenus.',
+          'Par exemple, le coût d’un forfait téléphonique au Sénégal comprenant 2 000 FCFA d’abonnement fixe puis 100 FCFA par heure se modélise par C(x) = 100x + 2 000.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Applications affines par intervalles',
+        paragraphs: [
+          'Une fonction comportant une valeur absolue, telle que g(x) = |x − 2| + 1, s’écrit sans barres de valeur absolue selon les intervalles déterminés par la valeur qui annule l’intérieur (ici x = 2).',
+          'Pour x ≥ 2, x − 2 ≥ 0 donc g(x) = (x − 2) + 1 = x − 1 (demi-droite croissante). Pour x ≤ 2, x − 2 ≤ 0 donc g(x) = −(x − 2) + 1 = −x + 3 (demi-droite décroissante).'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Inverser le numérateur et le dénominateur dans le calcul de a = (f(x2) − f(x1)) / (x2 − x1), ou mélanger l’ordre des points entre le haut et le bas. 2) Oublier de changer tous les signes lorsqu’on enlève la valeur absolue sur l’intervalle où l’expression est négative.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Soit f(x) = -3x + 5. Quel est son sens de variation ?', options: ['Croissante', 'Décroissante (car a = -3 < 0)', 'Constante', 'Nulle'], correctIndex: 1, explanation: 'a = -3 < 0 → fonction affine décroissante.' },
@@ -78,9 +124,31 @@ export const LESSONS_3EME_MATHS_PART1 = [
     objectives: ['Résoudre |ax + b| = c et |ax + b| ≤ c.', 'Factoriser pour résoudre des équations de degré 2.', 'Dresser un tableau de signes pour résoudre une inéquation-produit.'],
     prerequisites: ['Factorisation et inéquations du 1er degré (4ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Équations et inéquations avec valeur absolue', paragraphs: ['Pour c > 0 : |X| = c ↔ X = c ou X = -c. De même, |X| ≤ c ↔ -c ≤ X ≤ c.'] },
-      { id: 'sec-2', title: '2. Équations se ramenant au produit nul', paragraphs: ['On passe tout d’un côté pour obtenir « Expression = 0 », on factorise (facteur commun ou identité remarquable a² - b²), puis on applique A × B = 0.'] },
-      { id: 'sec-3', title: '3. Signe de ax + b et inéquation-produit', paragraphs: ['ax + b s’annule en -b/a ; il a le signe de a à droite de -b/a et le signe contraire à gauche. On multiplie les signes dans un tableau pour résoudre (ax + b)(cx + d) ≥ 0.'] }
+      {
+        id: 'sec-1',
+        title: '1. Équations et inéquations avec valeur absolue',
+        paragraphs: [
+          'La valeur absolue |X| représente la distance entre X et 0 sur la droite graduée : elle est donc toujours positive ou nulle. Pour tout réel c > 0, l’équation |X| = c équivaut à deux cas : X = c ou X = −c (si c < 0, il n’y a aucune solution).',
+          'De même, l’inéquation |X| ≤ c (avec c ≥ 0) signifie que −c ≤ X ≤ c, tandis que |X| ≥ c signifie que X ≤ −c ou X ≥ c. Exemple : |x − 4| = 3 donne x − 4 = 3 (x = 7) ou x − 4 = −3 (x = 1).'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Équations se ramenant au produit nul',
+        paragraphs: [
+          'Pour résoudre une équation du second degré au programme de 3ème, on rassemble tous les termes dans le premier membre pour obtenir « Expression = 0 », puis on factorise à l’aide d’un facteur commun ou de l’identité remarquable A² − B² = (A − B)(A + B).',
+          'On applique ensuite la propriété du produit nul : A × B = 0 équivaut à A = 0 ou B = 0. Exemple : (x − 1)² − 9 = 0 se factorise en (x − 1 − 3)(x − 1 + 3) = (x − 4)(x + 2) = 0, d’où S = {−2 ; 4}.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Signe de ax + b et inéquation-produit',
+        paragraphs: [
+          'L’expression affine ax + b (avec a ≠ 0) s’annule en x = −b/a. Elle est du signe de a à droite de −b/a (pour x > −b/a) et du signe contraire de a à gauche (pour x < −b/a).',
+          'Pour résoudre une inéquation-produit du type (ax + b)(cx + d) ≥ 0, on place les deux racines dans l’ordre croissant sur la première ligne d’un tableau de signes, on remplit le signe de chaque facteur, puis on applique la règle des signes d’un produit sur la dernière ligne.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Développer une équation comme (2x + 1)(x − 3) = 0 au lieu de la laisser factorisée : on perd l’accès immédiat au produit nul ! 2) Oublier de changer le sens de l’inégalité lorsqu’on divise ou multiplie par un nombre négatif. 3) Mal ordonner les deux racines dans le tableau de signes.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Quelles sont les solutions de |x - 4| = 3 ?', options: ['7 seulement', '1 et 7', '-1 et 7', 'Aucune'], correctIndex: 1, explanation: 'x - 4 = 3 → 7 ; x - 4 = -3 → 1.' },
@@ -107,9 +175,31 @@ export const LESSONS_3EME_MATHS_PART1 = [
     objectives: ['Résoudre un système par substitution, par combinaison linéaire et graphiquement.', 'Mettre un problème à deux inconnues en système et le résoudre.'],
     prerequisites: ['Équations du 1er degré et droites dans un repère.'],
     sections: [
-      { id: 'sec-1', title: '1. Méthode par substitution', paragraphs: ['On isole une inconnue dans une équation (par exemple x = 10 - y) et on la remplace dans l’autre équation pour trouver y, puis x.'] },
-      { id: 'sec-2', title: '2. Méthode par combinaison linéaire (addition)', paragraphs: ['On multiplie chaque équation par un nombre convenable pour que les coefficients de x (ou de y) deviennent opposés, puis on additionne membre à membre pour éliminer cette inconnue.'] },
-      { id: 'sec-3', title: '3. Interprétation graphique', paragraphs: ['Chaque équation ax + by = c représente une droite : le couple solution (x ; y) correspond aux coordonnées du point d’intersection des deux droites.'] }
+      {
+        id: 'sec-1',
+        title: '1. Méthode par substitution',
+        paragraphs: [
+          'La méthode par substitution est particulièrement efficace lorsqu’une des deux inconnues a pour coefficient 1 ou −1 dans l’une des équations.',
+          'On isole cette inconnue en fonction de l’autre (par exemple y = 2x − 1), puis on remplace y par (2x − 1) dans la deuxième équation pour obtenir une équation à une seule inconnue x. Une fois x trouvé, on calcule y et on note le couple solution S = {(x ; y)}.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Méthode par combinaison linéaire (addition)',
+        paragraphs: [
+          'Lorsque les coefficients sont différents de 1, la méthode par combinaison évite les fractions : on multiplie chaque équation par un nombre bien choisi afin que les coefficients de x (ou de y) deviennent opposés, puis on additionne les deux équations membre à membre pour éliminer cette inconnue.',
+          'Exemple concret : au marché de Kaolack, 2 cahiers et 1 stylo coûtent 900 FCFA (2c + s = 900), tandis que 1 cahier et 1 stylo coûtent 550 FCFA (c + s = 550). En soustrayant la seconde de la première, s disparaît et il reste c = 350 FCFA, puis s = 200 FCFA.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Interprétation graphique',
+        paragraphs: [
+          'Chaque équation ax + by = c (avec a et b non tous deux nuls) représente une droite dans le plan muni d’un repère. Résoudre graphiquement le système revient à tracer les deux droites et lire les coordonnées (x ; y) de leur point d’intersection.',
+          'Si les deux droites sont strictement parallèles, le système n’a aucune solution ; si elles sont confondues, il admet une infinité de solutions.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier de multiplier tous les termes d’une équation (y compris le second membre après le signe =) lors d’une combinaison linéaire. 2) Confondre l’ordre du couple solution (x ; y) : toujours mettre x en premier et y en second, et vérifier le couple dans les deux équations de départ.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Résoudre { x + y = 10 ; x - y = 4 } :', options: ['(7 ; 3)', '(6 ; 4)', '(3 ; 7)', '(8 ; 2)'], correctIndex: 0, explanation: 'Par addition : 2x = 14 → x = 7, donc y = 3.' },

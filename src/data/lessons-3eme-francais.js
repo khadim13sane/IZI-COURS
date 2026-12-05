@@ -107,9 +107,33 @@ export const LESSONS_3EME_FRANCAIS = [
     objectives: ['Analyser un mot en contexte (polysémie, famille, formation).', 'Identifier des figures de style avancées utiles au BFEM (oxymore, métonymie, périphrase, ironie).'],
     prerequisites: ['Vocabulaire et style (4ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Polysémie et champs sémantiques', paragraphs: ['Un mot polysémique possède plusieurs sens selon le contexte (« pièce » de théâtre, « pièce » d’une maison, « pièce » de monnaie). L’ensemble des sens d’un mot forme son champ sémantique (à ne pas confondre avec le champ lexical d’un thème).'] },
-      { id: 'sec-2', title: '2. Figures de style de 3ème', table: { headers: ['Figure', 'Définition', 'Exemple'], rows: [['Oxymore', 'Allie deux mots contraires dans un même groupe', '« Cette obscure clarté » (Corneille)'], ['Métonymie', 'Désigne un tout par une partie ou le contenu par le contenant', '« Boire un verre » ; « Dakar a salué la victoire »'], ['Périphrase', 'Remplace un mot par une expression descriptive', '« La ville tricentenaire » (Saint-Louis) ; « Le roi des animaux »'], ['Ironie (antiphrase)', 'Dit le contraire de ce que l’on pense pour se moquer ou critiquer', '« Quel beau travail ! » (devant une copie vide)']] } },
-      { id: 'sec-3', title: '3. Enrichir son expression écrite', paragraphs: ['Pour réussir la dissertation et le commentaire, on remplace les mots passe-partout (faire, chose, dire, bon) par des termes précis et nuancés.'] }
+      {
+        id: 'sec-1',
+        title: '1. Polysémie et champs sémantiques',
+        paragraphs: [
+          'Un mot polysémique possède plusieurs sens selon le contexte dans lequel il est employé. Par exemple, le nom « pièce » désigne aussi bien une pièce de théâtre qu’une pièce de monnaie, une pièce d’une maison ou une pièce détachée.',
+          'L’ensemble des sens que peut prendre un même mot constitue son champ sémantique. Il ne faut pas le confondre avec le champ lexical, qui regroupe plusieurs mots différents se rapportant à un même thème (par exemple le champ lexical de la mer : pirogue, vague, pêcheur, houle, filet).'
+        ],
+        callouts: [{ type: 'astuce', title: 'Exemple contextualisé', body: 'Dans la phrase « Le fleuve Sénégal sort de son lit à Podor », le mot « lit » n’est pas employé au sens propre de meuble, mais au sens figuré de chenal naturel d’un cours d’eau.' }]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Figures de style de 3ème',
+        paragraphs: [
+          'En classe de 3ème, l’analyse littéraire demande de repérer et d’interpréter avec précision les figures d’opposition, de substitution et d’amplification pour expliquer l’effet produit sur le lecteur.',
+          'Au BFEM, il ne suffit jamais de nommer une figure de style : il faut citer l’expression exacte entre guillemets et expliquer son sens ou l’intention de l’auteur (ironie, insistance, image poétique).'
+        ],
+        table: { headers: ['Figure', 'Définition', 'Exemple'], rows: [['Oxymore', 'Allie deux mots contraires dans un même groupe', '« Cette obscure clarté » (Corneille)'], ['Métonymie', 'Désigne un tout par une partie ou le contenu par le contenant', '« Boire un verre » ; « Dakar a salué la victoire »'], ['Périphrase', 'Remplace un mot par une expression descriptive', '« La ville tricentenaire » (Saint-Louis) ; « Le roi des animaux »'], ['Ironie (antiphrase)', 'Dit le contraire de ce que l’on pense pour se moquer ou critiquer', '« Quel beau travail ! » (devant une copie vide)']] }
+      },
+      {
+        id: 'sec-3',
+        title: '3. Enrichir son expression écrite',
+        paragraphs: [
+          'Pour réussir la dissertation et le commentaire, on remplace les mots passe-partout (faire, chose, dire, bon, mettre) par des termes précis, soutenus et nuancés adaptés au contexte.',
+          'On veille également à varier les niveaux de langue (familier, courant, soutenu) et à utiliser des connecteurs logiques justes (toutefois, par conséquent, en outre) pour structurer sa pensée avec clarté.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Confondre champ lexical (plusieurs mots d’un thème) et champ sémantique (plusieurs sens d’un même mot). 2) Confondre métaphore (ressemblance implicite) et métonymie (lien logique de contiguïté, ex. : le contenant pour le contenu). 3) Employer des mots familiers dans un devoir de BFEM.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Quelle figure de style unit deux termes contradictoires comme « un silence assourdissant » ?', options: ['Une périphrase', 'Un oxymore', 'Une métonymie', 'Une anaphore'], correctIndex: 1, explanation: 'Silence + assourdissant côte à côte = oxymore.' },
@@ -194,9 +218,33 @@ export const LESSONS_3EME_FRANCAIS = [
     objectives: ['Distinguer un sujet appelant un plan dialectique (thèse/antithèse) d’un sujet thématique/analytique.', 'Rédiger une introduction et une conclusion modèles de niveau BFEM.', 'Argumenter avec rigueur en s’appuyant sur la littérature et l’expérience sociale.'],
     prerequisites: ['Initiation à l’argumentation (4ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Choisir le bon plan selon la consigne', table: { headers: ['Consigne du sujet', 'Type de plan adapté'], rows: [['« Partagez-vous cet avis ? », « Discutez cette affirmation », « Dans quelle mesure... ? »', 'Plan dialectique : I. Thèse (ce qui est vrai) / II. Antithèse (limites, point de vue opposé) / (III. Synthèse)'], ['« Quels sont les avantages et les dangers de... ? »', 'Plan comparatif en 2 parties : I. Avantages / II. Dangers ou limites'], ['« Montrez que... », « Quelles sont les causes et solutions de... ? »', 'Plan analytique / thématique : I. Causes / II. Conséquences / III. Solutions']] } },
-      { id: 'sec-2', title: '2. L’introduction et la conclusion', paragraphs: ['Introduction : 1) Amorce générale (constat ou citation) ; 2) Rappel/reformulation du sujet ; 3) Problématique (question claire) ; 4) Annonce du plan.', 'Conclusion : 1) Bilan des parties répondant à la problématique ; 2) Ouverture pertinente.'] },
-      { id: 'sec-3', title: '3. Soigner le développement', paragraphs: ['Sauter des lignes entre introduction, parties et conclusion ; faire des alinéas ; ménager une phrase de transition entre la Partie I et la Partie II ; illustrer chaque argument par un exemple précis (œuvre étudiée, fait de société sénégalais).'] }
+      {
+        id: 'sec-1',
+        title: '1. Choisir le bon plan selon la consigne',
+        paragraphs: [
+          'La première étape au brouillon consiste à analyser attentivement les mots-clés du sujet et la consigne pour dégager le problème posé sans faire de hors-sujet.',
+          'Selon la formulation de la question, on choisit un plan dialectique, comparatif ou analytique afin d’organiser ses arguments de manière progressive et équilibrée.'
+        ],
+        table: { headers: ['Consigne du sujet', 'Type de plan adapté'], rows: [['« Partagez-vous cet avis ? », « Discutez cette affirmation », « Dans quelle mesure... ? »', 'Plan dialectique : I. Thèse (ce qui est vrai) / II. Antithèse (limites, point de vue opposé) / (III. Synthèse)'], ['« Quels sont les avantages et les dangers de... ? »', 'Plan comparatif en 2 parties : I. Avantages / II. Dangers ou limites'], ['« Montrez que... », « Quelles sont les causes et solutions de... ? »', 'Plan analytique / thématique : I. Causes / II. Conséquences / III. Solutions']] }
+      },
+      {
+        id: 'sec-2',
+        title: '2. L’introduction et la conclusion',
+        paragraphs: [
+          'Introduction : 1) Amorce générale (constat, fait culturel ou citation pertinente) ; 2) Rappel ou reformulation fidèle du sujet ; 3) Problématique formulée sous forme de question claire ; 4) Annonce nette du plan sans lourdeur.',
+          'Conclusion : 1) Bilan synthétique des parties répondant directement à la problématique ; 2) Ouverture pertinente vers un enjeu plus large, sans jamais introduire de nouvel argument oublié dans le développement.'
+        ],
+        callouts: [{ type: 'astuce', title: 'Exemple d’ouverture réussie', body: 'Sur un sujet portant sur l’éducation numérique au Sénégal : « À l’heure où les plateformes éducatives comme Daraji facilitent l’accès au savoir dans toutes les régions, il reste essentiel de former les élèves à l’esprit critique. »' }]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Soigner le développement',
+        paragraphs: [
+          'Chaque paragraphe argumentatif suit une structure rigoureuse : une idée directrice annoncée clairement, une explication logique et un exemple précis tiré des œuvres au programme (ex. : Une si longue lettre de Mariama Bâ, Sous l’orage de Seydou Badian) ou de la société sénégalaise.',
+          'Sur la copie, il faut sauter des lignes entre l’introduction, les grandes parties et la conclusion, marquer les alinéas au début de chaque paragraphe et rédiger une phrase de transition entre les parties.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Donner son avis personnel (« je pense que ») dès l’introduction avant d’avoir débattu. 2) Rédiger une simple liste d’exemples sans idée directrice ni explication. 3) Oublier les transitions entre la thèse et l’antithèse. 4) Raconter le résumé d’un roman au lieu de l’utiliser comme preuve d’un argument.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Quel plan appelle la question « Partagez-vous cette opinion ? » ?', options: ['Un plan dialectique (Thèse / Antithèse / Synthèse)', 'Un récit chronologique', 'Une lettre administrative', 'Un portrait'], correctIndex: 0, explanation: 'On examine le bien-fondé de l’opinion puis ses limites/nuances.' },

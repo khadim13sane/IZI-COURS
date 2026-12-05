@@ -19,8 +19,31 @@ export const LESSONS_3EME_SVT_PART2 = [
     objectives: ['Distinguer les organes lymphoïdes primaires (production/maturation) et secondaires (lieu de rencontre avec les antigènes).', 'Expliquer pourquoi les ganglions gonflent lors d’une infection.'],
     prerequisites: ['Cellules immunitaires (lymphocytes B, T, phagocytes).'],
     sections: [
-      { id: 'sec-1', title: '1. Organes lymphoïdes centraux (primaires)', paragraphs: ['Toutes les cellules immunitaires naissent dans la moelle osseuse rouge des os. Les lymphocytes B y terminent leur maturation, tandis que les lymphocytes T migrent vers le thymus pour devenir matures.'] },
-      { id: 'sec-2', title: '2. Organes lymphoïdes périphériques (secondaires)', paragraphs: ['Les ganglions lymphatiques (cou, aisselles, aine), la rate et les amygdales stockent les lymphocytes et filtrent la lymphe ou le sang : c’est là que les lymphocytes rencontrent les antigènes et se multiplient (d’où le gonflement des ganglions lors d’une angine ou plaie infectée).'] }
+      {
+        id: 'sec-1',
+        title: '1. Organes lymphoïdes centraux (primaires)',
+        paragraphs: [
+          'Toutes les cellules du système immunitaire (leucocytes : phagocytes et lymphocytes) naissent à partir de cellules souches dans la moelle osseuse rouge des os plats et des os longs.',
+          'Les lymphocytes B achèvent leur maturation directement dans la moelle osseuse, tandis que les lymphocytes T migrent par le sang vers le thymus (organe situé derrière le sternum) pour y devenir capables de reconnaître les antigènes.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Organes lymphoïdes périphériques (secondaires)',
+        paragraphs: [
+          'Une fois matures, les lymphocytes circulent dans le sang et la lymphe et s’accumulent dans les organes lymphoïdes périphériques : ganglions lymphatiques (cou, aisselles, aine), rate, amygdales et plaques de Peyer de l’intestin.',
+          'C’est dans ces organes que les lymphocytes rencontrent les antigènes transportés par la lymphe ou le sang et se multiplient activement. Ce phénomène explique pourquoi les ganglions du cou gonflent et deviennent sensibles lors d’une angine ou d’une plaie infectée.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Coopération cellulaire et bilan',
+        paragraphs: [
+          'Pour assurer une défense efficace, les macrophages présentent l’antigène aux lymphocytes T auxiliaires (LT4), qui stimulent ensuite la multiplication des lymphocytes B (producteurs d’anticorps) et des lymphocytes T tueurs (LT8).',
+          'En cas de déficience de la moelle osseuse ou du thymus (ou d’infection par le VIH qui détruit les LT4), l’ensemble du système immunitaire est affaibli.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Croire que les lymphocytes T naissent dans le thymus : ils naissent dans la moelle osseuse rouge et deviennent seulement matures dans le thymus. 2) Confondre les ganglions (lieux de rencontre et de défense) avec la moelle osseuse (lieu de production).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Où sont produites toutes les cellules sanguines et immunitaires ?', options: ['Dans la rate', 'Dans la moelle osseuse rouge', 'Dans les reins', 'Dans le foie adulte'], correctIndex: 1, explanation: 'La moelle osseuse rouge est le lieu de naissance des cellules du sang et de l’immunité.' },
@@ -47,8 +70,32 @@ export const LESSONS_3EME_SVT_PART2 = [
     objectives: ['Expliquer le mécanisme d’agglutination (antigène + anticorps correspondant).', 'Déterminer le groupe sanguin ABO et Rhésus à partir d’un test sur lame.', 'Appliquer les règles de compatibilité lors d’une transfusion sanguine.'],
     prerequisites: ['Spécificité antigène-anticorps.'],
     sections: [
-      { id: 'sec-1', title: '1. Le système ABO et le facteur Rhésus', table: { headers: ['Groupe', 'Antigène sur les hématies', 'Anticorps dans le plasma'], rows: [['A', 'A', 'anti-B'], ['B', 'B', 'anti-A'], ['AB', 'A et B', 'Aucun (receveur universel ABO)'], ['O', 'Aucun', 'anti-A et anti-B (donneur universel ABO)']] } },
-      { id: 'sec-2', title: '2. Test d’agglutination et règle de transfusion', paragraphs: ['Si l’on met en contact des hématies A avec du sérum anti-A, les hématies s’agglutinent en amas !', 'Règle d’or de transfusion : les hématies du DONNEUR ne doivent JAMAIS être agglutinées par les anticorps du RECEVEUR. Ainsi, O− est donneur universel et AB+ est receveur universel.'] }
+      {
+        id: 'sec-1',
+        title: '1. Le système ABO et le facteur Rhésus',
+        paragraphs: [
+          'Les groupes sanguins du système ABO constituent un exemple concret de spécificité immunologique : selon notre patrimoine génétique, nos globules rouges (hématies) portent à leur surface des antigènes A, B, les deux (AB) ou aucun (O).',
+          'Le facteur Rhésus correspond à la présence (Rh+) ou l’absence (Rh−) d’un autre antigène membranaire appelé antigène D.'
+        ],
+        table: { headers: ['Groupe', 'Antigène sur les hématies', 'Anticorps dans le plasma'], rows: [['A', 'A', 'anti-B'], ['B', 'B', 'anti-A'], ['AB', 'A et B', 'Aucun (receveur universel ABO)'], ['O', 'Aucun', 'anti-A et anti-B (donneur universel ABO)']] }
+      },
+      {
+        id: 'sec-2',
+        title: '2. Test d’agglutination au laboratoire',
+        paragraphs: [
+          'Pour déterminer le groupe sanguin d’un patient au centre de transfusion sanguine (CNTS), on dépose trois gouttes de son sang sur une lame et on ajoute respectivement du sérum-test anti-A, anti-B et anti-AB.',
+          'Si les hématies s’agglutinent en petits amas visibles avec le sérum anti-A uniquement, le sang possède l’antigène A : le sujet est de groupe A. Si aucune goutte ne s’agglutine, le sujet est de groupe O.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Règle d’or de la transfusion sanguine',
+        paragraphs: [
+          'Lors d’une transfusion sanguine, les hématies du DONNEUR ne doivent JAMAIS être agglutinées par les anticorps (agglutinines) présents dans le plasma du RECEVEUR.',
+          'Par conséquent, le groupe O− (sans antigènes A, B ni D) est donneur universel en situation d’urgence, tandis que le groupe AB+ (sans anticorps anti-A, anti-B ni anti-D) est receveur universel.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier que le sang du groupe O contient bien des anticorps anti-A et anti-B dans son plasma : il peut donner à tous (en culot globulaire), mais il ne peut recevoir que du groupe O ! 2) Inverser la règle en vérifiant les anticorps du donneur au lieu des anticorps du receveur.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Un sang s’agglutine avec le sérum anti-A, pas avec anti-B, et s’agglutine avec anti-Rh. Quel est ce groupe ?', options: ['A−', 'A+', 'B+', 'AB+'], correctIndex: 1, explanation: 'Anti-A positif → A ; anti-Rh positif → Rh+ → A+.' },
@@ -75,8 +122,32 @@ export const LESSONS_3EME_SVT_PART2 = [
     objectives: ['Comparer vaccination et sérothérapie sur tous les critères (but, durée, principe).', 'Expliquer l’intérêt des rappels vaccinaux et de la sérovaccination en urgence (ex. : tétanos).'],
     prerequisites: ['Réponse immunitaire et mémoire immunitaire.'],
     sections: [
-      { id: 'sec-1', title: '1. Vaccination vs Sérothérapie', table: { headers: ['Critère', 'Vaccination', 'Sérothérapie'], rows: [['But', 'Préventif (avant la maladie)', 'Curatif (en urgence, déjà contaminé)'], ['Contenu injecté', 'Microbes tués, atténués ou anatoxines (antigènes)', 'Sérum contenant des anticorps tout prêts'], ['Action', 'Lente à s’installer (1-2 semaines) mais durable (mémoire)', 'Immédiate mais passagère (quelques semaines)'], ['Immunité', 'Active (l’organisme fabrique ses anticorps)', 'Passive (anticorps reçus de l’extérieur)']] } },
-      { id: 'sec-2', title: '2. Rappels et sérovaccination', paragraphs: ['Les rappels vaccinaux réactivent les lymphocytes mémoires pour maintenir un taux élevé d’anticorps. En cas de plaie à risque tétanique chez un non-vacciné, on pratique la sérovaccination : sérum (protection immédiate) + vaccin (protection durable).'] }
+      {
+        id: 'sec-1',
+        title: '1. Vaccination et sérothérapie',
+        paragraphs: [
+          'La médecine aide le système immunitaire grâce à deux techniques complémentaires : la vaccination (préventive) et la sérothérapie (curative).',
+          'Au Sénégal, le Programme Élargi de Vaccination (PEV) protège dès la naissance contre des maladies graves comme la tuberculose (BCG), la poliomyélite, la rougeole, l’hépatite B ou le tétanos.'
+        ],
+        table: { headers: ['Critère', 'Vaccination', 'Sérothérapie'], rows: [['But', 'Préventif (avant la maladie)', 'Curatif (en urgence, déjà contaminé)'], ['Contenu injecté', 'Microbes tués, atténués ou anatoxines (antigènes)', 'Sérum contenant des anticorps tout prêts'], ['Action', 'Lente à s’installer (1-2 semaines) mais durable (mémoire)', 'Immédiate mais passagère (quelques semaines)'], ['Immunité', 'Active (l’organisme fabrique ses anticorps)', 'Passive (anticorps reçus de l’extérieur)']] }
+      },
+      {
+        id: 'sec-2',
+        title: '2. Rappels vaccinaux et sérovaccination',
+        paragraphs: [
+          'Les rappels vaccinaux consistent à réinjecter le même antigène à intervalles réguliers : les lymphocytes mémoires réagissent alors beaucoup plus vite et produisent une grande quantité d’anticorps pour prolonger la protection.',
+          'Lorsqu’une personne non vaccinée se blesse avec un objet rouillé (risque de tétanos), le médecin pratique une sérovaccination : il injecte un sérum antitétanique (protection immédiate) et commence en même temps la vaccination (protection durable).'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Antibiothérapie et asepsie',
+        paragraphs: [
+          'En complément, l’antibiothérapie utilise des antibiotiques pour détruire ou stopper uniquement les bactéries (et jamais les virus comme ceux de la grippe ou du sida).',
+          'L’asepsie (stérilisation du matériel médical, lavage des mains) empêche l’entrée des microbes, tandis que l’antisepsie (alcool, Bétadine sur une plaie) élimine les microbes déjà présents localement.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Confondre vaccin (injection d’antigènes, immunité active durable) et sérum (injection d’anticorps, immunité passive immédiate mais courte). 2) Croire qu’un antibiotique soigne une infection virale.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Quelle méthode apporte immédiatement des anticorps tout prêts à un malade ?', options: ['La vaccination', 'La sérothérapie', 'L’asepsie', 'La phagocytose'], correctIndex: 1, explanation: 'Le sérum apporte des anticorps immédiats (immunité passive).' },
@@ -133,8 +204,32 @@ export const LESSONS_3EME_SVT_PART2 = [
     prerequisites: ['Séismes et structure interne du globe (4ème).'],
     diagram: 'volcanoEarthStructure',
     sections: [
-      { id: 'sec-1', title: '1. De Wegener (1912) à la tectonique des plaques', paragraphs: ['Alfred Wegener observa l’emboîtement des côtes de l’Afrique et de l’Amérique du Sud, ainsi que des fossiles (Mésosaure) et des roches identiques des deux côtés de l’Atlantique : il proposa l’existence d’un supercontinent ancien, la Pangée.', 'Aujourd’hui, on sait que la lithosphère rigide est découpée en une douzaine de plaques qui se déplacent de quelques cm/an sur l’asthénosphère ductile grâce aux courants de convection internes.'] },
-      { id: 'sec-2', title: '2. Les mouvements aux frontières des plaques', table: { headers: ['Mouvement', 'Zone géologique', 'Conséquences'], rows: [['Divergence (écartement)', 'Dorsales médio-océaniques (ex. : Atlantique)', 'Création de croûte océanique (basalte), élargissement de l’océan'], ['Convergence (rapprochement)', 'Fosses de subduction (ex. : Andes) ou collision (Himalaya)', 'Disparition de lithosphère, volcans explosifs, séismes, chaînes de montagnes']] } }
+      {
+        id: 'sec-1',
+        title: '1. De la dérive des continents (Wegener) à la tectonique des plaques',
+        paragraphs: [
+          'En 1912, Alfred Wegener observa la complémentarité géométrique des côtes de l’Afrique de l’Ouest et de l’Amérique du Sud, ainsi que la présence de fossiles identiques (Mésosaure) et de roches anciennes similaires de part et d’autre de l’océan Atlantique.',
+          'Il en conclut que ces continents formaient autrefois un supercontinent unique appelé la Pangée. Aujourd’hui, on sait que la lithosphère rigide est découpée en une douzaine de plaques qui se déplacent de quelques centimètres par an sur l’asthénosphère ductile.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Les mouvements aux frontières des plaques',
+        paragraphs: [
+          'Le moteur du déplacement des plaques provient des courants de convection lents dans le manteau terrestre, alimentés par la chaleur interne de la Terre.',
+          'Les volcans, les séismes et les grandes chaînes de montagnes ne sont pas répartis au hasard : ils se concentrent principalement le long des frontières entre les plaques lithosphériques.'
+        ],
+        table: { headers: ['Mouvement', 'Zone géologique', 'Conséquences'], rows: [['Divergence (écartement)', 'Dorsales médio-océaniques (ex. : Atlantique)', 'Création de croûte océanique (basalte), élargissement de l’océan'], ['Convergence (rapprochement)', 'Fosses de subduction (ex. : Andes) ou collision (Himalaya)', 'Disparition de lithosphère, volcans explosifs, séismes, chaînes de montagnes']] }
+      },
+      {
+        id: 'sec-3',
+        title: '3. Conséquences géologiques majeures',
+        paragraphs: [
+          'Au niveau des dorsales océaniques (divergence), le magma basaltique remonte et forme un nouveau plancher océanique qui écarte progressivement l’Afrique de l’Amérique du Sud.',
+          'Au niveau des zones de convergence, une plaque océanique plus dense plonge sous une autre plaque (subduction), ou deux plaques continentales s’affrontent (collision) pour soulever de hautes chaînes de montagnes.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Confondre lithosphère (croûte + manteau supérieur rigide, qui forme les plaques) et croûte seule. 2) Croire que les plaques flottent sur un océan de magma liquide : l’asthénosphère est solide mais déformable (ductile).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Comment Wegener a-t-il appelé le supercontinent unique qui existait il y a environ 250 millions d’années ?', options: ['La Pangée', 'Le Rift', 'L’Atlantide', 'La dorsale'], correctIndex: 0, explanation: 'La Pangée s’est fragmentée pour donner les continents actuels.' },
@@ -218,9 +313,32 @@ export const LESSONS_3EME_SVT_PART2 = [
     objectives: ['Appliquer les principes de chronologie relative sur une coupe géologique simple.', 'Distinguer fossile stratigraphique (datation) et fossile de faciès (milieu ancien).', 'Distinguer datation relative (ordre) et datation absolue (âge chiffré).'],
     prerequisites: ['Fossiles et strates sédimentaires (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Les quatre principes de la chronologie relative', table: { headers: ['Principe', 'Énoncé'], rows: [['Superposition', 'Dans une série non déformée, toute couche est plus récente que celle qu’elle recouvre'], ['Continuité', 'Une même couche a le même âge sur toute son étendue'], ['Recoupement', 'Tout événement (faille, filon magmatique, plissement) qui recoupe une couche est plus récent qu’elle'], ['Identité paléontologique', 'Deux couches contenant les mêmes fossiles stratigraphiques ont le même âge']] } },
-      { id: 'sec-2', title: '2. Fossiles stratigraphiques et grandes ères', paragraphs: ['Un bon fossile stratigraphique (ex. : trilobites au Primaire, ammonites au Secondaire) a vécu peu de temps mais sur une vaste aire géographique. L’histoire de la Terre (~4,6 milliards d’années) se divise en Précambrien, Primaire (Paléozoïque), Secondaire (Mésozoïque), Tertiaire et Quaternaire (Cénozoïque).'] },
-      { id: 'sec-3', title: '3. Datation absolue', paragraphs: ['La mesure de la désintégration d’éléments radioactifs (carbone 14 pour les restes récents, uranium-plomb pour les roches très anciennes) donne un âge chiffré en années.'] }
+      {
+        id: 'sec-1',
+        title: '1. Les quatre principes de la chronologie relative',
+        paragraphs: [
+          'La chronologie relative permet de classer des couches de roches sédimentaires ou des événements géologiques du plus ancien au plus récent, sans connaître leur âge chiffré exact.',
+          'Pour reconstituer l’histoire géologique d’une région (comme le bassin sédimentaire sénégalo-mauritanien), le géologue s’appuie sur quatre principes fondamentaux.'
+        ],
+        table: { headers: ['Principe', 'Énoncé'], rows: [['Superposition', 'Dans une série non déformée, toute couche est plus récente que celle qu’elle recouvre'], ['Continuité', 'Une même couche a le même âge sur toute son étendue'], ['Recoupement', 'Tout événement (faille, filon magmatique, plissement) qui recoupe une couche est plus récent qu’elle'], ['Identité paléontologique', 'Deux couches contenant les mêmes fossiles stratigraphiques ont le même âge']] }
+      },
+      {
+        id: 'sec-2',
+        title: '2. Fossiles stratigraphiques et grandes ères',
+        paragraphs: [
+          'Un bon fossile stratigraphique (comme les trilobites au Primaire ou les ammonites au Secondaire) correspond à une espèce ayant évolué rapidement (courte durée d’existence géologique) mais ayant occupé une vaste aire géographique.',
+          'L’histoire de la Terre, âgée d’environ 4,6 milliards d’années, est divisée en grandes ères séparées par des crises biologiques : Précambrien, Primaire (Paléozoïque), Secondaire (Mésozoïque), Tertiaire et Quaternaire (Cénozoïque).'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. La datation absolue (radiochronologie)',
+        paragraphs: [
+          'La datation absolue permet de déterminer l’âge chiffré en années d’une roche ou d’un fossile en mesurant la décroissance d’isotopes radioactifs naturels qu’ils contiennent.',
+          'On utilise le carbone 14 pour dater des restes organiques récents (moins de 50 000 ans, comme d’anciens amas coquilliers du littoral sénégalais) et l’uranium-plomb ou le potassium-argon pour les roches volcaniques très anciennes.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Confondre chronologie relative (ordre plus ancien / plus récent) et datation absolue (âge chiffré en millions d’années). 2) Confondre fossile stratigraphique (sert à dater une couche) et fossile de faciès (renseigne sur le milieu de dépôt ancien, ex. : corail).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Une couche B repose horizontalement sur une couche A non renversée. Laquelle est la plus récente ?', options: ['La couche A', 'La couche B', 'Elles ont exactement le même âge', 'On ne peut pas savoir'], correctIndex: 1, explanation: 'Par superposition, la couche supérieure B est plus récente que A.' },

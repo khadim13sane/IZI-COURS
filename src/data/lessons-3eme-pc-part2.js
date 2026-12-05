@@ -19,9 +19,33 @@ export const LESSONS_3EME_PC_PART2 = [
     objectives: ['Calculer concentration massique C_m = m / V et concentration molaire C = n / V (et relier C_m = C × M).', 'Préparer une solution par dissolution ou par dilution (conservation de la quantité de matière).'],
     prerequisites: ['Mole et masse molaire M (4ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Concentrations massique et molaire', formula: 'C_m = m / V (g/L)  |  C = n / V (mol/L)  |  C_m = C × M', paragraphs: ['Une solution aqueuse est obtenue en dissolvant un soluté dans de l’eau (solvant). Attention : V est toujours le volume total de la solution en LITRES (L) !'] },
-      { id: 'sec-2', title: '2. Préparer par dilution', formula: 'n_initiale = n_finale   ↔   C1 × V1 = C2 × V2', paragraphs: ['Diluer une solution consiste à lui ajouter de l’eau pure : la quantité de matière de soluté ne change pas, donc C1·V1 = C2·V2.'] },
-      { id: 'sec-3', title: '3. Saturation', paragraphs: ['Au-delà d’une masse maximale (solubilité), le soluté ne se dissout plus : la solution est saturée.'] }
+      {
+        id: 'sec-1',
+        title: '1. Concentrations massique et molaire',
+        formula: 'C_m = m / V (g/L)  |  C = n / V (mol/L)  |  C_m = C × M',
+        paragraphs: [
+          'Une solution aqueuse est un mélange homogène obtenu en dissolvant un soluté (sel, sucre, soude) dans de l’eau, appelée solvant. La concentration massique C_m indique la masse m de soluté dissoute par litre de solution.',
+          'La concentration molaire C indique la quantité de matière n (en moles) par litre de solution. Exemple : si l’on dissout 11,7 g de sel NaCl (M = 58,5 g/mol) dans de l’eau pour obtenir V = 0,5 L de solution, alors n = 11,7 / 58,5 = 0,2 mol, C = 0,2 / 0,5 = 0,4 mol/L et C_m = 11,7 / 0,5 = 23,4 g/L.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Préparer une solution par dilution',
+        formula: 'n_initiale = n_finale   ↔   C1 × V1 = C2 × V2',
+        paragraphs: [
+          'Diluer une solution mère consiste à lui ajouter de l’eau distillée : le volume augmente et la concentration diminue, mais la quantité de matière n de soluté dissous ne change pas.',
+          'Exemple : pour préparer V2 = 250 mL de solution fille à C2 = 0,2 mol/L à partir d’une solution mère à C1 = 1 mol/L, il faut prélever un volume V1 = (C2 × V2) / C1 = (0,2 × 250) / 1 = 50 mL puis compléter avec de l’eau jusqu’à 250 mL.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Solubilité et saturation',
+        paragraphs: [
+          'À une température donnée, on ne peut pas dissoudre une quantité infinie de soluté dans un même volume d’eau : au-delà de la limite de solubilité, l’excès reste solide au fond du récipient et la solution est dite saturée.',
+          'Une élévation de température augmente généralement la solubilité des solides (exemple : le sucre se dissout beaucoup mieux dans l’attaya chaud que dans l’eau glacée).'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier de convertir le volume V en litres (L) pour calculer C_m ou C (rappel : 200 mL = 0,2 L). 2) Confondre dilution (ajout de solvant, n constant) et dissolution (ajout de soluté solide dans un solvant).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'On dissout 10 g de sel dans de l’eau pour obtenir 500 mL (0,5 L) de solution. Quelle est la concentration massique C_m ?', options: ['5 g/L', '20 g/L', '50 g/L', '0,02 g/L'], correctIndex: 1, explanation: 'C_m = 10 / 0,5 = 20 g/L.' },
@@ -106,9 +130,32 @@ export const LESSONS_3EME_PC_PART2 = [
     objectives: ['Identifier la formule générale et le nom des premiers alcanes, alcènes et alcynes.', 'Écrire et équilibrer l’équation de combustion complète d’un alcane.', 'Expliquer les dangers d’une combustion incomplète (monoxyde de carbone CO).'],
     prerequisites: ['Équations-bilans et atomes C, H, O.'],
     sections: [
-      { id: 'sec-1', title: '1. Les familles d’hydrocarbures (C et H uniquement)', table: { headers: ['Famille', 'Formule générale', 'Exemples'], rows: [['Alcanes (saturés)', 'C_n H_(2n+2)', 'Méthane (CH₄), Éthane (C₂H₆), Propane (C₃H₈), Butane (C₄H₁₀)'], ['Alcènes (1 double liaison)', 'C_n H_(2n)', 'Éthylène / éthène (C₂H₄)'], ['Alcynes (1 triple liaison)', 'C_n H_(2n-2)', 'Acétylène / éthyne (C₂H₂)']] } },
-      { id: 'sec-2', title: '2. Combustion complète des hydrocarbures', paragraphs: ['En présence de suffisamment de dioxygène (flamme bleue), la combustion complète produit uniquement du dioxyde de carbone (trouble l’eau de chaux) et de l’eau :', 'CH₄ + 2 O₂ → CO₂ + 2 H₂O   |   2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.'] },
-      { id: 'sec-3', title: '3. Danger de la combustion incomplète', paragraphs: ['Si l’aération est insuffisante (flamme jaune fuligineuse), il se forme du carbone noir (suie) et du monoxyde de carbone (CO), gaz inodore et mortel ! Il faut donc toujours aérer les cuisines utilisant gaz butane ou fourneau.'] }
+      {
+        id: 'sec-1',
+        title: '1. Les familles d’hydrocarbures (C et H uniquement)',
+        paragraphs: [
+          'Un hydrocarbure est un composé organique dont les molécules ne contiennent que des atomes de carbone (C) et d’hydrogène (H). On les classe en trois grandes familles selon les liaisons entre atomes de carbone.',
+          'Les alcanes (liaisons simples) sont dits saturés, tandis que les alcènes (une double liaison C=C) et les alcynes (une triple liaison C≡C) sont insaturés.'
+        ],
+        table: { headers: ['Famille', 'Formule générale', 'Exemples'], rows: [['Alcanes (saturés)', 'C_n H_(2n+2)', 'Méthane (CH₄), Éthane (C₂H₆), Propane (C₃H₈), Butane (C₄H₁₀)'], ['Alcènes (1 double liaison)', 'C_n H_(2n)', 'Éthylène / éthène (C₂H₄)'], ['Alcynes (1 triple liaison)', 'C_n H_(2n-2)', 'Acétylène / éthyne (C₂H₂)']] }
+      },
+      {
+        id: 'sec-2',
+        title: '2. Combustion complète des hydrocarbures',
+        paragraphs: [
+          'En présence d’un excès de dioxygène (O₂), la flamme d’un brûleur à gaz butane est bleue et très chaude : la combustion est complète et produit uniquement du dioxyde de carbone (CO₂, qui trouble l’eau de chaux) et de la vapeur d’eau (H₂O).',
+          'Équations-bilans équilibrées à connaître : CH₄ + 2 O₂ → CO₂ + 2 H₂O  |  2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O. On équilibre toujours les atomes dans l’ordre C, puis H, puis O.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Danger de la combustion incomplète',
+        paragraphs: [
+          'Lorsque l’arrivée d’air est insuffisante (virole fermée ou pièce mal aérée), la flamme devient jaune et éclairante : la combustion est incomplète et dégage du carbone noir (suie qui noircit les marmites) ainsi que du monoxyde de carbone (CO).',
+          'Le monoxyde de carbone est un gaz incolore, inodore et mortel qui bloque le transport du dioxygène dans le sang : il est impératif de toujours bien ventiler les cuisines utilisant le gaz butane ou un fourneau à charbon.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier de multiplier par 2 l’équation du butane (C₄H₁₀) pour éviter un coefficient fractionnaire devant O₂. 2) Confondre CO₂ (gaz à effet de serre non toxique à faible dose, trouble l’eau de chaux) et CO (gaz mortel issu de la combustion incomplète).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Quelle est la formule brute du butane (alcane à 4 carbones) ?', options: ['C₄H₈', 'C₄H₁₀', 'C₄H₆', 'C₃H₈'], correctIndex: 1, explanation: 'Pour n = 4 : C₄ H_(2×4+2) = C₄H₁₀.' },

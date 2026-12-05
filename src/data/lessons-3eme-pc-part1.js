@@ -107,9 +107,34 @@ export const LESSONS_3EME_PC_PART1 = [
     objectives: ['Calculer le travail d’une force W = F × d et le travail du poids W = ± m·g·h.', 'Distinguer travail moteur, travail résistant et travail nul.', 'Calculer une puissance mécanique P = W / t ou P = F × v.'],
     prerequisites: ['Forces et poids P = m·g.'],
     sections: [
-      { id: 'sec-1', title: '1. Travail d’une force constante (en Joules J)', formula: 'W = F × d   (W en J, F en N, d en m)', paragraphs: ['Une force qui déplace son point d’application dans sa direction fournit un travail : moteur si F est dans le sens du mouvement (W > 0), résistant si elle s’oppose au mouvement (W < 0), nul si F est perpendiculaire au déplacement (ex. : le poids lors d’un trajet horizontal !).'] },
-      { id: 'sec-2', title: '2. Travail du poids', formula: 'W(P) = m × g × h   (descente : moteur +mgh ; montée : résistant -mgh)', paragraphs: ['Le travail du poids ne dépend que de la dénivellation verticale h entre le départ et l’arrivée, pas du chemin suivi.'] },
-      { id: 'sec-3', title: '3. Puissance mécanique (en Watts W)', formula: 'P = W / t = F × v   (P en W, t en s, v en m/s)  |  1 kW = 1 000 W', paragraphs: ['La puissance mesure la rapidité avec laquelle un travail est effectué.'] }
+      {
+        id: 'sec-1',
+        title: '1. Travail d’une force constante (en Joules J)',
+        formula: 'W = F × d   (W en J, F en N, d en m)',
+        paragraphs: [
+          'Une force constante F qui déplace son point d’application d’une distance d dans sa direction fournit un travail mécanique exprimé en joules (J).',
+          'Ce travail est moteur lorsque F agit dans le sens du mouvement (W > 0), résistant lorsqu’elle s’oppose au mouvement comme les forces de frottement (W < 0), et nul lorsque F est perpendiculaire au déplacement (par exemple le poids d’une charrette sur une route horizontale).'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Travail du poids',
+        formula: 'W(P) = m × g × h   (descente : moteur +mgh ; montée : résistant -mgh)',
+        paragraphs: [
+          'Le travail du poids d’un corps de masse m (en kg) ne dépend que de la dénivellation verticale h (en m) entre le point de départ et le point d’arrivée, et absolument pas du chemin suivi (pente douce ou escalier raide).',
+          'Exemple résolu : un élève de masse m = 50 kg monte au 2e étage d’un lycée à Thiès situé à h = 6 m de hauteur (g = 10 N/kg). Le travail de son poids est résistant : W(P) = −m × g × h = −50 × 10 × 6 = −3 000 J.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Puissance mécanique (en Watts W)',
+        formula: 'P = W / t = F × v   (P en W, t en s, v en m/s)  |  1 kW = 1 000 W',
+        paragraphs: [
+          'La puissance mécanique mesure la rapidité avec laquelle un travail est effectué : plus la durée t est courte pour accomplir un même travail W, plus la puissance P est élevée.',
+          'Exemple : si une poulie soulève un seau d’eau de poids 150 N d’un puits de 8 m en 10 s, le travail moteur fourni par l’opérateur vaut W = 150 × 8 = 1 200 J et sa puissance est P = 1 200 / 10 = 120 W.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier de convertir les distances en mètres (m) ou le temps en secondes (s) avant de calculer W ou P. 2) Confondre masse (en kg) et poids (P = m × g en N). 3) Croire que le poids travaille lors d’un déplacement parfaitement horizontal.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Un ouvrier pousse une caisse avec une force horizontale F = 150 N sur 4 m. Quel est le travail fourni ?', options: ['37,5 J', '600 J', '154 J', '0 J'], correctIndex: 1, explanation: 'W = 150 × 4 = 600 J.' },
@@ -166,9 +191,33 @@ export const LESSONS_3EME_PC_PART1 = [
     objectives: ['Appliquer la loi d’Ohm U = R × I et tracer/exploiter la caractéristique U(I).', 'Calculer la résistance équivalente en série et en dérivation.'],
     prerequisites: ['Mesures de U (V) et I (A).'],
     sections: [
-      { id: 'sec-1', title: '1. Loi d’Ohm : U = R × I', formula: 'U = R × I   (U en V, R en Ω, I en A)', paragraphs: ['Aux bornes d’un conducteur ohmique de résistance R, la tension U est proportionnelle à l’intensité I. Sa courbe caractéristique U = f(I) est une droite passant par l’origine, de pente égale à R.'] },
-      { id: 'sec-2', title: '2. Association en série et en dérivation', formula: 'Série : R_eq = R1 + R2   |   Dérivation : 1/R_eq = 1/R1 + 1/R2  (soit R_eq = R1·R2 / (R1 + R2))', paragraphs: ['En série, la résistance équivalente augmente ; en dérivation, elle est toujours plus petite que la plus petite des résistances !'] },
-      { id: 'sec-3', title: '3. Influence de R dans un circuit', paragraphs: ['Plus R est grande à tension constante, plus l’intensité I = U / R diminue : les résistors servent à limiter le courant pour protéger les composants (LED...).'] }
+      {
+        id: 'sec-1',
+        title: '1. Loi d’Ohm : U = R × I',
+        formula: 'U = R × I   (U en V, R en Ω, I en A)',
+        paragraphs: [
+          'Aux bornes d’un conducteur ohmique (résistor) de résistance R, la tension U est proportionnelle à l’intensité I du courant qui le traverse.',
+          'Sa courbe caractéristique U = f(I) est une droite passant par l’origine O(0 ; 0) du repère : le coefficient directeur (pente) de cette droite est égal à la résistance R exprimée en ohms (Ω).'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Association en série et en dérivation',
+        formula: 'Série : R_eq = R1 + R2   |   Dérivation : 1/R_eq = 1/R1 + 1/R2  (soit R_eq = R1·R2 / (R1 + R2))',
+        paragraphs: [
+          'Lorsque deux résistors sont branchés en série, leurs résistances s’additionnent : la résistance équivalente R_eq est toujours plus grande que chacune des résistances prises séparément.',
+          'En dérivation (parallèle), le courant dispose de plusieurs chemins : la résistance équivalente R_eq est toujours inférieure à la plus petite des résistances. Exemple : R1 = 30 Ω et R2 = 60 Ω en dérivation donnent R_eq = (30 × 60) / (30 + 60) = 20 Ω.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Influence de R dans un circuit et pont diviseur',
+        paragraphs: [
+          'Plus la résistance R d’un circuit est grande à tension constante, plus l’intensité I = U / R diminue : les résistors servent donc à limiter l’intensité pour protéger les composants fragiles comme les DEL (LED).',
+          'Exemple de calcul : sous une tension U = 12 V, un résistor de R = 240 Ω est traversé par un courant I = U / R = 12 / 240 = 0,05 A = 50 mA.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Laisser I en milliampères (mA) dans U = R × I : il faut toujours convertir I en ampères (A), par exemple 50 mA = 0,05 A. 2) En dérivation, écrire R_eq = R1 + R2 ou oublier d’inverser 1/R_eq à la fin du calcul.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Un résistor R = 50 Ω est parcouru par I = 0,2 A. Quelle est la tension U à ses bornes ?', options: ['250 V', '10 V', '0,004 V', '50,2 V'], correctIndex: 1, explanation: 'U = R × I = 50 × 0,2 = 10 V.' },
@@ -195,9 +244,33 @@ export const LESSONS_3EME_PC_PART1 = [
     objectives: ['Calculer une énergie électrique E = P × t en joules et en wattheures/kWh (facture Senelec).', 'Calculer le rendement énergétique η d’un appareil ou d’un système.'],
     prerequisites: ['Travail, puissance et loi d’Ohm.'],
     sections: [
-      { id: 'sec-1', title: '1. Puissance et énergie électrique', formula: 'E = P × t   (J = W × s ; Wh = W × h ; 1 kWh = 3 600 000 J)', paragraphs: ['Un appareil de puissance P = U × I consomme pendant la durée t une énergie E = U × I × t. Sur les compteurs (Senelec), on mesure en kilowattheures (kWh).'] },
-      { id: 'sec-2', title: '2. Effet Joule et énergie mécanique', paragraphs: ['Dans un conducteur ohmique, l’énergie électrique se transforme intégralement en chaleur (effet Joule) : E = R × I² × t (utile pour fer à repasser, chauffe-eau ; perte dans les câbles).'] },
-      { id: 'sec-3', title: '3. Rendement d’une conversion', formula: 'η = E_utile / E_reçue = P_utile / P_reçue   (toujours < 1 ou < 100 %)', paragraphs: ['Aucune machine n’a un rendement de 100 % à cause des pertes thermiques ou de frottements.'] }
+      {
+        id: 'sec-1',
+        title: '1. Puissance et énergie électrique',
+        formula: 'E = P × t   (J = W × s ; Wh = W × h ; 1 kWh = 3 600 000 J)',
+        paragraphs: [
+          'Un appareil électrique fonctionnant sous une tension efficace U et traversé par un courant I reçoit une puissance P = U × I (en régime continu ou pour un appareil purement thermique). Pendant une durée t, il consomme une énergie E = P × t = U × I × t.',
+          'Sur les compteurs domestiques (comme ceux de la Senelec au Sénégal), l’énergie est facturée en kilowattheures (kWh). Exemple : un climatiseur de 1,5 kW fonctionnant pendant 4 heures consomme E = 1,5 × 4 = 6 kWh.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Effet Joule et énergie thermique',
+        paragraphs: [
+          'Dans un conducteur ohmique de résistance R, toute l’énergie électrique reçue se transforme en chaleur (effet Joule) selon la relation E = R × I² × t.',
+          'Cet effet est utile dans un fer à repasser, un réchaud électrique ou une bouilloire, mais constitue une perte d’énergie indésirable dans les câbles de transport électrique ou les moteurs.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Rendement d’une conversion énergétique',
+        formula: 'η = E_utile / E_reçue = P_utile / P_reçue   (toujours < 1 ou < 100 %)',
+        paragraphs: [
+          'Lorsqu’un moteur, une lampe ou une pompe solaire convertit l’énergie reçue, une fraction est toujours perdue sous forme de chaleur ou de frottements : le rendement η est donc toujours inférieur à 1 (ou à 100 %).',
+          'Exemple : si une motopompe reçoit 1 000 W et fournit une puissance mécanique utile de 800 W pour irriguer un champ aux Niayes, son rendement vaut η = 800 / 1 000 = 0,80 = 80 %.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Mélanger les unités : pour obtenir E en joules (J), P doit être en watts (W) et t en secondes (s) ; pour obtenir E en kWh, P doit être en kW et t en heures (h). 2) Trouver un rendement supérieur à 100 % en inversant E_reçue et E_utile.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Un fer à repasser de puissance 1 500 W (1,5 kW) fonctionne pendant 2 heures. Quelle énergie consomme-t-il en kWh ?', options: ['3 000 kWh', '3 kWh', '0,75 kWh', '1,5 kWh'], correctIndex: 1, explanation: 'E = 1,5 kW × 2 h = 3 kWh.' },

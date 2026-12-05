@@ -20,9 +20,32 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Droite des milieux (4ème) et produit en croix.'],
     diagram: 'thalesTriangle',
     sections: [
-      { id: 'sec-1', title: '1. Théorème direct de Thalès', formula: 'AM / AB = AN / AC = MN / BC', paragraphs: ['Soient (BM) et (CN) deux droites sécantes en A. Si (MN) est parallèle à (BC), alors AM / AB = AN / AC = MN / BC (valable en configuration triangle comme en configuration papillon).'] },
-      { id: 'sec-2', title: '2. Réciproque et contraposée', paragraphs: ['Si les points A, M, B et A, N, C sont alignés dans le même ordre et que AM / AB = AN / AC, alors (MN) // (BC). Si AM / AB ≠ AN / AC, alors (MN) et (BC) ne sont pas parallèles (contraposée).'] },
-      { id: 'sec-3', title: '3. Construction : partager un segment en n parts égales', paragraphs: ['On trace une demi-droite auxiliaire, on reporte n longueurs égales au compas puis on utilise des parallèles d’après Thalès.'] }
+      {
+        id: 'sec-1',
+        title: '1. Théorème direct de Thalès',
+        formula: 'AM / AB = AN / AC = MN / BC',
+        paragraphs: [
+          'Soient (BM) et (CN) deux droites sécantes en A. Si les droites (MN) et (BC) sont parallèles, alors les longueurs des côtés des triangles AMN et ABC sont proportionnelles : AM / AB = AN / AC = MN / BC.',
+          'Ce théorème est valable aussi bien lorsque M ∈ [AB] et N ∈ [AC] (configuration emboîtée du triangle) que lorsque A est situé entre M et B et entre N et C (configuration papillon). Exemple : si AM = 3 cm, AB = 9 cm et BC = 12 cm, alors MN / 12 = 3 / 9 = 1 / 3, d’où MN = 4 cm.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Réciproque et contraposée du théorème de Thalès',
+        paragraphs: [
+          'La réciproque sert à démontrer que deux droites sont parallèles : si les points A, M, B d’une part et A, N, C d’autre part sont alignés dans le même ordre, et si AM / AB = AN / AC (en valeurs exactes, sans arrondi), alors (MN) // (BC).',
+          'À l’inverse, la contraposée sert à prouver que deux droites ne sont pas parallèles : si AM / AB ≠ AN / AC, alors (MN) et (BC) sont sécantes.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Construction : partager un segment en n parts égales',
+        paragraphs: [
+          'Pour partager un segment [AB] en n parts égales sans règle graduée, on trace une demi-droite auxiliaire [Ax) non alignée avec (AB), on y reporte au compas n segments consécutifs de même longueur jusqu’au point C_n, puis on trace (C_n B) et ses parallèles passant par les points intermédiaires.',
+          'D’après le théorème de Thalès, les intersections obtenues sur [AB] découpent exactement ce segment en n parties égales.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Dans la réciproque, comparer deux rapports avec des valeurs décimales arrondies (ex. : 0,67 = 0,67) : il faut toujours utiliser des fractions simplifiées ou les produits en croix exacts ! 2) Oublier de préciser que les points sont alignés dans le même ordre avant de conclure au parallélisme.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Dans ABC, M ∈ [AB], N ∈ [AC] et (MN) // (BC). AM = 3, AB = 9, BC = 12. Que vaut MN ?', options: ['4', '36', '6', '3'], correctIndex: 0, explanation: 'MN / 12 = 3 / 9 = 1/3 → MN = 4.' },
@@ -50,9 +73,34 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Théorème de Pythagore (4ème).'],
     diagram: 'trigTriangle',
     sections: [
-      { id: 'sec-1', title: '1. Définitions (SOH-CAH-TOA)', formula: 'cos(C) = adj / hyp  |  sin(C) = opp / hyp  |  tan(C) = opp / adj', paragraphs: ['Pour un angle aigu α d’un triangle rectangle, cos α et sin α sont toujours compris entre 0 et 1.'] },
-      { id: 'sec-2', title: '2. Relations fondamentales', formula: 'cos²α + sin²α = 1   |   tan α = sin α / cos α   |   Si α + β = 90°, sin α = cos β', paragraphs: ['Deux angles complémentaires échangent leur sinus et leur cosinus !'] },
-      { id: 'sec-3', title: '3. Valeurs remarquables (30°, 45°, 60°)', table: { headers: ['Angle α', '30°', '45°', '60°'], rows: [['sin α', '1/2', '√2 / 2', '√3 / 2'], ['cos α', '√3 / 2', '√2 / 2', '1/2'], ['tan α', '√3 / 3', '1', '√3']] } }
+      {
+        id: 'sec-1',
+        title: '1. Définitions dans le triangle rectangle (SOH-CAH-TOA)',
+        formula: 'cos(C) = adj / hyp  |  sin(C) = opp / hyp  |  tan(C) = opp / adj',
+        paragraphs: [
+          'Dans un triangle rectangle, l’hypoténuse est toujours le côté opposé à l’angle droit (le plus long). Pour un angle aigu α, on distingue le côté adjacent (qui forme l’angle α avec l’hypoténuse) et le côté opposé (situé en face de α).',
+          'Comme l’hypoténuse est plus grande que les deux autres côtés, le sinus et le cosinus d’un angle aigu sont toujours compris strictement entre 0 et 1. Exemple : dans ABC rectangle en A, si BC = 10 cm et mes(C) = 30°, alors AB = BC × sin(30°) = 10 × 0,5 = 5 cm.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Relations fondamentales et angles complémentaires',
+        formula: 'cos²α + sin²α = 1   |   tan α = sin α / cos α   |   Si α + β = 90°, sin α = cos β',
+        paragraphs: [
+          'La relation cos²α + sin²α = 1 découle directement du théorème de Pythagore et permet de calculer sin α connaissant cos α (ou inversement) sans connaître les longueurs du triangle.',
+          'Par ailleurs, deux angles aigus complémentaires (α + β = 90°) échangent leur sinus et leur cosinus : par exemple, sin(30°) = cos(60°) = 1/2.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Valeurs remarquables (30°, 45°, 60°)',
+        paragraphs: [
+          'Au BFEM, les valeurs exactes des angles remarquables 30°, 45° et 60° doivent être connues par cœur pour répondre sans calculatrice et conserver des racines carrées exactes.',
+          'Le tableau ci-dessous résume ces valeurs indispensables pour résoudre rapidement les exercices de trigonométrie.'
+        ],
+        table: { headers: ['Angle α', '30°', '45°', '60°'], rows: [['sin α', '1/2', '√2 / 2', '√3 / 2'], ['cos α', '√3 / 2', '√2 / 2', '1/2'], ['tan α', '√3 / 3', '1', '√3']] },
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Appliquer cos, sin ou tan dans un triangle qui n’est pas rectangle ! Il faut toujours justifier d’abord que le triangle est rectangle. 2) Confondre côté adjacent et côté opposé en changeant d’angle aigu. 3) Utiliser la calculatrice en mode radians au lieu de degrés (DEG).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Dans ABC rectangle en A, sin(B) vaut :', options: ['AB / BC', 'AC / BC', 'AC / AB', 'BC / AC'], correctIndex: 1, explanation: 'sin(B) = côté opposé AC / hypoténuse BC.' },
@@ -80,9 +128,32 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Angles et triangle inscrit dans un demi-cercle (4ème).'],
     diagram: 'inscribedAngle',
     sections: [
-      { id: 'sec-1', title: '1. Angle inscrit et angle au centre associé', formula: 'mes(AOB) = 2 × mes(AMB)', paragraphs: ['Un angle inscrit AMB a son sommet M sur le cercle et ses côtés coupent le cercle en A et B. L’angle au centre AOB (sommet au centre O) intercepte le même arc AB et mesure le double de l’angle inscrit.'] },
-      { id: 'sec-2', title: '2. Deux conséquences majeures', paragraphs: ['1) Deux angles inscrits interceptant le même arc ont la même mesure (mes(AMB) = mes(ANB)).\n2) Si [AB] est un diamètre, AOB = 180°, donc AMB = 90° (on retrouve le triangle rectangle !).'] },
-      { id: 'sec-3', title: '3. Quadrilatère inscrit dans un cercle', paragraphs: ['Dans un quadrilatère ABCD inscrit dans un cercle, les angles opposés sont supplémentaires : mes(A) + mes(C) = 180°.'] }
+      {
+        id: 'sec-1',
+        title: '1. Angle inscrit et angle au centre associé',
+        formula: 'mes(AOB) = 2 × mes(AMB)',
+        paragraphs: [
+          'Sur un cercle de centre O, un angle inscrit AMB a son sommet M sur le cercle et ses côtés [MA) et [MB) coupent le cercle en A et B. L’angle au centre AOB (dont le sommet est le centre O) intercepte le même arc AB et est appelé angle au centre associé.',
+          'Théorème fondamental : dans un cercle, la mesure d’un angle au centre est le double de celle de tout angle inscrit interceptant le même arc. Exemple : si mes(AMB) = 38°, alors mes(AOB) = 2 × 38° = 76°.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Deux conséquences majeures sur le cercle',
+        paragraphs: [
+          '1) Deux angles inscrits qui interceptent le même arc AB ont exactement la même mesure : mes(AMB) = mes(ANB) = (1/2) mes(AOB), car ils valent tous deux la moitié du même angle au centre.',
+          '2) Cas particulier du diamètre : si [AB] est un diamètre du cercle, l’angle au centre plat mesure 180°, donc tout angle inscrit AMB vaut 180° / 2 = 90° : le triangle ABM est rectangle en M.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Quadrilatère inscrit dans un cercle',
+        paragraphs: [
+          'Lorsque quatre points A, B, C, D appartiennent à un même cercle dans cet ordre, le quadrilatère ABCD est dit inscriptible et ses angles opposés sont supplémentaires : mes(A) + mes(C) = 180° et mes(B) + mes(D) = 180°.',
+          'Exemple : si mes(A) = 72°, alors l’angle opposé C mesure 180° − 72° = 108°.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Appliquer mes(AOB) = 2 × mes(AMB) à deux angles qui n’interceptent pas le même arc (bien vérifier si M est sur le grand arc ou sur le petit arc AB). 2) Confondre le facteur 2 : c’est toujours l’angle au centre qui est le double de l’angle inscrit, jamais l’inverse !' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Sur un cercle de centre O, l’angle inscrit AMB mesure 38°. Combien mesure l’angle au centre AOB ?', options: ['19°', '38°', '76°', '142°'], correctIndex: 2, explanation: 'AOB = 2 × 38° = 76°.' },
@@ -110,9 +181,32 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Translation, égalité de vecteurs et Chasles (4ème).'],
     diagram: 'vectorTranslation',
     sections: [
-      { id: 'sec-1', title: '1. Produit d’un vecteur par un nombre réel k', paragraphs: ['Soit k ≠ 0. Le vecteur k·vect(AB) a la même direction que vect(AB), le même sens si k > 0 (sens contraire si k < 0), et pour longueur |k| × AB.'] },
-      { id: 'sec-2', title: '2. Vecteurs colinéaires : parallélisme et alignement', formula: 'vect(CD) = k · vect(AB)  ↔  (AB) // (CD)   |   vect(AC) = k · vect(AB)  ↔  A, B, C alignés', paragraphs: ['Deux vecteurs non nuls sont colinéaires s’ils ont la même direction (l’un est un multiple de l’autre).'] },
-      { id: 'sec-3', title: '3. Traduction vectorielle du milieu et du centre de gravité', paragraphs: ['I milieu de [AB] ↔ vect(AB) = 2 vect(AI) ↔ vect(IA) + vect(IB) = vect(0).'] }
+      {
+        id: 'sec-1',
+        title: '1. Produit d’un vecteur par un nombre réel k',
+        paragraphs: [
+          'Soit k un nombre réel non nul et vect(AB) un vecteur non nul. Le vecteur k·vect(AB) possède toujours la même direction que vect(AB), le même sens si k > 0 (ou le sens contraire si k < 0), et pour norme (longueur) |k| × AB.',
+          'Exemple : si AB = 6 cm et vect(CD) = −0,5 vect(AB), alors les droites (CD) et (AB) sont parallèles, vect(CD) est de sens opposé à vect(AB), et la longueur CD vaut |−0,5| × 6 = 3 cm.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Vecteurs colinéaires : parallélisme et alignement',
+        formula: 'vect(CD) = k · vect(AB)  ↔  (AB) // (CD)   |   vect(AC) = k · vect(AB)  ↔  A, B, C alignés',
+        paragraphs: [
+          'Deux vecteurs non nuls sont colinéaires s’ils ont la même direction, c’est-à-dire s’il existe un réel k tel que vect(v) = k·vect(u). Le vecteur nul vect(0) est colinéaire à tout vecteur.',
+          'Cette notion est l’outil roi pour démontrer en géométrie vectorielle que deux droites (AB) et (CD) sont parallèles, ou que trois points A, B, C sont alignés (deux vecteurs colinéaires ayant un point commun A).'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Traduction vectorielle du milieu et calculs avec Chasles',
+        paragraphs: [
+          'Dire que I est le milieu du segment [AB] équivaut à écrire vect(AB) = 2 vect(AI), ou encore vect(IA) + vect(IB) = vect(0).',
+          'En combinant la relation de Chasles (vect(AB) + vect(BC) = vect(AC)) et la distributivité k(vect(u) + vect(v)) = k·vect(u) + k·vect(v), on démontre facilement la propriété de la droite des milieux : vect(IJ) = (1/2) vect(BC).'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Donner une longueur négative lorsque k < 0 (une longueur est toujours positive : |k| × AB). 2) Confondre égalité vectorielle vect(AB) = vect(DC) (parallélogramme ABCD, attention à l’ordre des lettres !) et égalité de longueurs AB = DC.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Si vect(EF) = -3 vect(AB), alors les droites (EF) et (AB) sont :', options: ['Perpendiculaires', 'Parallèles', 'Sécantes à 60°', 'Confondues'], correctIndex: 1, explanation: 'vect(EF) et vect(AB) sont colinéaires → droites parallèles.' },
@@ -140,9 +234,32 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Symétries (6e/5e), translation et rotation (4e).'],
     diagram: 'centralSymmetry',
     sections: [
-      { id: 'sec-1', title: '1. Les quatre isométries du collège', paragraphs: ['Symétrie orthogonale (axe d), symétrie centrale (centre O), translation (vecteur u) et rotation (centre O, angle α) sont des isométries : elles conservent les longueurs, les angles, le parallélisme, l’alignement et les aires.'] },
-      { id: 'sec-2', title: '2. Enchaîner deux transformations (composées)', table: { headers: ['Transformations enchaînées', 'Transformation résultante'], rows: [['Translation(u) suivie de Translation(v)', 'Translation de vecteur u + v'], ['Symétrie centrale(I) suivie de Symétrie centrale(J)', 'Translation de vecteur 2·vect(IJ)'], ['Symétrie axiale(d1) suivie de Symétrie axiale(d2) avec d1 // d2', 'Translation orthogonale de vecteur 2·vect(HH’)'], ['Symétrie axiale(d1) suivie de Symétrie axiale(d2) sécantes en O', 'Rotation de centre O et d’angle 2·(d1, d2)']] } },
-      { id: 'sec-3', title: '3. Méthode d’identification sur figure', paragraphs: ['Pour reconnaître une transformation, on compare l’orientation et la position de la figure image (glissée → translation ; retournée → symétrie axiale ; demi-tour → symétrie centrale ; tournée → rotation).'] }
+      {
+        id: 'sec-1',
+        title: '1. Les quatre isométries du collège',
+        paragraphs: [
+          'Une isométrie est une transformation géométrique du plan qui conserve toutes les longueurs. Les quatre transformations étudiées au collège — symétrie orthogonale (d’axe d), symétrie centrale (de centre O), translation (de vecteur u) et rotation (de centre O et d’angle α) — sont toutes des isométries.',
+          'Par conséquent, elles conservent aussi l’alignement des points, le parallélisme, la perpendicularité, les mesures d’angles géométriques et les aires des figures.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Enchaîner deux transformations (composées)',
+        paragraphs: [
+          'En 3ème, on étudie le résultat obtenu lorsqu’on applique successivement deux transformations (composée). En particulier, deux symétries centrales successives de centres I puis J équivalent à une translation de vecteur 2·vect(IJ).',
+          'Le tableau suivant récapitule les composées au programme du BFEM, très utilisées dans les exercices de géométrie.'
+        ],
+        table: { headers: ['Transformations enchaînées', 'Transformation résultante'], rows: [['Translation(u) suivie de Translation(v)', 'Translation de vecteur u + v'], ['Symétrie centrale(I) suivie de Symétrie centrale(J)', 'Translation de vecteur 2·vect(IJ)'], ['Symétrie axiale(d1) suivie de Symétrie axiale(d2) avec d1 // d2', 'Translation orthogonale de vecteur 2·vect(HH’)'], ['Symétrie axiale(d1) suivie de Symétrie axiale(d2) sécantes en O', 'Rotation de centre O et d’angle 2·(d1, d2)']] }
+      },
+      {
+        id: 'sec-3',
+        title: '3. Méthode d’identification sur figure',
+        paragraphs: [
+          'Pour reconnaître une transformation sur une figure ou un pavage (comme les motifs géométriques des tissus ou mosaïques), on observe d’abord l’orientation et la position de la figure image.',
+          'Si la figure a simplement glissé sans tourner, c’est une translation ; si elle est retournée comme dans un miroir, c’est une symétrie axiale ; si elle a fait un demi-tour (180°), c’est une symétrie centrale ; si elle a tourné d’un autre angle autour d’un point fixe, c’est une rotation.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier le facteur 2 dans la composée de deux symétries (translation de vecteur 2·vect(IJ), rotation d’angle double). 2) Confondre symétrie centrale (demi-tour qui conserve l’orientation) et symétrie axiale (effet miroir qui retourne la figure).' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'La composée de deux symétries centrales de centres distincts I et J est :', options: ['Une symétrie centrale', 'Une translation de vecteur 2·vect(IJ)', 'Une rotation de 90°', 'Une symétrie axiale'], correctIndex: 1, explanation: 'S_J o S_I = translation de vecteur 2·vect(IJ).' },
@@ -170,9 +287,33 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Repère du plan, Pythagore et applications affines.'],
     diagram: 'cartesianGrid',
     sections: [
-      { id: 'sec-1', title: '1. Vecteur, milieu et distance en repère orthonormé', formula: 'vect(AB) (xB - xA ; yB - yA)  |  I((xA+xB)/2 ; (yA+yB)/2)  |  AB = √((xB-xA)² + (yB-yA)²)', paragraphs: ['Ces trois formules sont indispensables dans tous les exercices de géométrie analytique au BFEM !'] },
-      { id: 'sec-2', title: '2. Colinéarité et orthogonalité analytiques', formula: 'Colinéaires : x·y’ - x’·y = 0   |   Orthogonaux : x·x’ + y·y’ = 0', paragraphs: ['Pour deux vecteurs vect(u)(x ; y) et vect(v)(x’ ; y’) : xy’ - x’y = 0 prouve le parallélisme ou l’alignement ; xx’ + yy’ = 0 prouve la perpendicularité.'] },
-      { id: 'sec-3', title: '3. Équations de droites', paragraphs: ['Une droite non verticale a pour équation y = mx + p (avec m = (yB - yA)/(xB - xA)). Deux droites sont parallèles si m = m’ ; elles sont perpendiculaires si m × m’ = -1.'] }
+      {
+        id: 'sec-1',
+        title: '1. Vecteur, milieu et distance en repère orthonormé',
+        formula: 'vect(AB) (xB - xA ; yB - yA)  |  I((xA+xB)/2 ; (yA+yB)/2)  |  AB = √((xB-xA)² + (yB-yA)²)',
+        paragraphs: [
+          'Dans un repère (O, I, J), les coordonnées du vecteur vect(AB) s’obtiennent en soustrayant les coordonnées du point de départ A à celles du point d’arrivée B : (xB − xA ; yB − yA). Le milieu I de [AB] a pour coordonnées la moyenne des abscisses et la moyenne des ordonnées.',
+          'La formule de la distance AB = √((xB − xA)² + (yB − yA)²) n’est valable que dans un repère orthonormé. Exemple : pour A(1 ; −2) et B(5 ; 1), vect(AB) a pour coordonnées (4 ; 3) et AB = √(4² + 3²) = √25 = 5.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Colinéarité et orthogonalité analytiques',
+        formula: 'Colinéaires : x·y’ - x’·y = 0   |   Orthogonaux : x·x’ + y·y’ = 0',
+        paragraphs: [
+          'Soient deux vecteurs vect(u)(x ; y) et vect(v)(x’ ; y’). Ils sont colinéaires (même direction, donc droites parallèles ou points alignés) si et seulement si leur déterminant est nul : x·y’ − x’·y = 0.',
+          'En repère orthonormé, ils sont orthogonaux (directions perpendiculaires) si et seulement si x·x’ + y·y’ = 0. Par exemple, vect(u)(3 ; −2) et vect(v)(4 ; 6) vérifient 3×4 + (−2)×6 = 0 : ils sont orthogonaux.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Équations réduites de droites',
+        paragraphs: [
+          'Toute droite non parallèle à l’axe des ordonnées admet une équation réduite de la forme y = mx + p, où m = (yB − yA) / (xB − xA) est le coefficient directeur et p l’ordonnée à l’origine (une droite verticale a pour équation x = k).',
+          'Deux droites d’équations y = mx + p et y = m’x + p’ sont parallèles si et seulement si m = m’, et perpendiculaires (en repère orthonormé) si et seulement si m × m’ = −1.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Calculer (xA − xB ; yA − yB) au lieu de (xB − xA ; yB − yA) pour vect(AB) : on obtient le vecteur opposé vect(BA). 2) Confondre les deux critères analytiques : xy’ − x’y = 0 teste la colinéarité, tandis que xx’ + yy’ = 0 teste l’orthogonalité.' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'Soient A(1 ; -2) et B(5 ; 1). Quelles sont les coordonnées de vect(AB) ?', options: ['(4 ; 3)', '(6 ; -1)', '(-4 ; -3)', '(3 ; 4)'], correctIndex: 0, explanation: '(5 - 1 ; 1 - (-2)) = (4 ; 3).' },
@@ -200,9 +341,32 @@ export const LESSONS_3EME_MATHS_PART2 = [
     prerequisites: ['Pyramide, cône (4ème) et théorème de Thalès.'],
     diagram: 'solids3d',
     sections: [
-      { id: 'sec-1', title: '1. Section d’une pyramide ou d’un cône parallèlement à la base', paragraphs: ['Couper une pyramide ou un cône par un plan parallèle à sa base donne une figure de même nature (polygone semblable ou disque) qui est une réduction de la base à l’échelle k = h’ / h (avec 0 < k < 1).'] },
-      { id: 'sec-2', title: '2. Effet d’une réduction / agrandissement de rapport k', formula: 'Longueurs × k   |   Aires × k²   |   Volumes × k³', paragraphs: ['Si on multiplie toutes les dimensions d’un solide par k, son aire est multipliée par k² et son volume est multiplié par k³ !'] },
-      { id: 'sec-3', title: '3. Volume du tronc de cône ou de pyramide', paragraphs: ['Le tronc restant après avoir retiré le petit solide du sommet a pour volume : V_tronc = V_grand - V_petit = V_grand × (1 - k³).'] }
+      {
+        id: 'sec-1',
+        title: '1. Section d’une pyramide ou d’un cône parallèlement à la base',
+        paragraphs: [
+          'Lorsqu’on coupe une pyramide ou un cône de révolution par un plan parallèle à sa base, la section obtenue est une figure de même nature que la base (polygone semblable pour la pyramide, disque pour le cône).',
+          'Le petit solide situé du côté du sommet est une réduction du solide initial à l’échelle k = h’ / h = SO’ / SO (avec 0 < k < 1), où h’ est la hauteur du petit solide et h la hauteur totale.'
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Effet d’une réduction ou d’un agrandissement de rapport k',
+        formula: 'Longueurs × k   |   Aires × k²   |   Volumes × k³',
+        paragraphs: [
+          'Si toutes les dimensions d’un solide sont multipliées par un rapport k (réduction si 0 < k < 1, agrandissement si k > 1), alors toutes les aires sont multipliées par k² et les volumes sont multipliés par k³.',
+          'Exemple : si un cône de volume 81 cm³ est coupé au tiers de sa hauteur depuis le sommet (k = 1/3), le volume du petit cône vaut V_petit = 81 × (1/3)³ = 81 / 27 = 3 cm³.'
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Volume du tronc de cône ou de pyramide',
+        paragraphs: [
+          'En retirant la petite pyramide (ou le petit cône) du sommet, la partie inférieure restante forme un tronc de pyramide (ou un tronc de cône, qui modélise par exemple un seau ou un mortier traditionnel).',
+          'Son volume se calcule simplement par différence : V_tronc = V_grand − V_petit = V_grand × (1 − k³). Dans l’exemple précédent, V_tronc = 81 − 3 = 78 cm³.'
+        ],
+        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Multiplier le volume par k au lieu de k³ (ou l’aire par k au lieu de k²). 2) Calculer k avec la hauteur du tronc (h − h’) au lieu de la hauteur h’ du petit cône issu du sommet : on mesure toujours h’ depuis le sommet !' }]
+      }
     ],
     quiz: [
       { id: 'q1', question: 'On coupe une pyramide à mi-hauteur parallèlement à sa base (k = 1/2). Par combien est multiplié le volume de la petite pyramide ?', options: ['1/2', '1/4', '1/8', '1/6'], correctIndex: 2, explanation: 'Les volumes sont multipliés par k³ = (1/2)³ = 1/8.' },

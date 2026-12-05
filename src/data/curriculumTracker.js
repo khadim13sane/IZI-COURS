@@ -490,29 +490,29 @@ export const LESSONS_4EME_GEO_PLAN = [
 ];
 
 export const LESSONS_3EME_MATHS_PLAN = [
-  { order: 1, part: 'Partie 1 : Activités numériques', title: 'Racine carrée', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-01-racine-carree', note: 'Rédigé' },
-  { order: 2, part: 'Partie 1 : Activités numériques', title: 'Applications affines et applications affines par intervalles', duration: '10 h', status: 'terminée', lessonId: '3eme-maths-02-applications-affines', note: 'Rédigé' },
-  { order: 3, part: 'Partie 1 : Activités numériques', title: 'Équations et inéquations à une inconnue', duration: '10 h', status: 'terminée', lessonId: '3eme-maths-03-equations-inequations', note: 'Rédigé' },
-  { order: 4, part: 'Partie 1 : Activités numériques', title: 'Équations et système d’équations à deux inconnues', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-04-systemes-equations', note: 'Rédigé' },
+  { order: 1, part: 'Partie 1 : Activités numériques', title: 'Racine carrée', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-01-racine-carree', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/mathematiques/racine-carr%C3%A9e-3e, consulté le 2026-12-05)' },
+  { order: 2, part: 'Partie 1 : Activités numériques', title: 'Applications affines et applications affines par intervalles', duration: '10 h', status: 'terminée', lessonId: '3eme-maths-02-applications-affines', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 3, part: 'Partie 1 : Activités numériques', title: 'Équations et inéquations à une inconnue', duration: '10 h', status: 'terminée', lessonId: '3eme-maths-03-equations-inequations', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/mathematiques/%C3%A9quation-et-in%C3%A9quation-%C3%A0-une-seule-inconnue-3e, consulté le 2026-12-05)' },
+  { order: 4, part: 'Partie 1 : Activités numériques', title: 'Équations et système d’équations à deux inconnues', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-04-systemes-equations', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
   { order: 5, part: 'Partie 1 : Activités numériques', title: 'Inéquations et système d’inéquations à deux inconnues', duration: '4 h', status: 'terminée', lessonId: '3eme-maths-05-systemes-inequations', note: 'Rédigé' },
   { order: 6, part: 'Partie 1 : Activités numériques', title: 'Statistiques', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-06-statistiques', note: 'Rédigé' },
-  { order: 7, part: 'Partie 2 : Activités géométriques', title: 'Théorème de Thalès', duration: '9 h', status: 'terminée', lessonId: '3eme-maths-07-thales', note: 'Rédigé' },
-  { order: 8, part: 'Partie 2 : Activités géométriques', title: 'Relations trigonométriques dans un triangle rectangle', duration: '7 h', status: 'terminée', lessonId: '3eme-maths-08-trigonometrie', note: 'Rédigé' },
-  { order: 9, part: 'Partie 2 : Activités géométriques', title: 'Angle inscrit', duration: '6 h', status: 'terminée', lessonId: '3eme-maths-09-angle-inscrit', note: 'Rédigé' },
-  { order: 10, part: 'Partie 2 : Activités géométriques', title: 'Vecteurs', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-10-vecteurs', note: 'Rédigé' },
-  { order: 11, part: 'Partie 2 : Activités géométriques', title: 'Transformations du plan', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-11-transformations', note: 'Rédigé' },
-  { order: 12, part: 'Partie 2 : Activités géométriques', title: 'Repérage dans le plan', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-12-reperage', note: 'Rédigé' },
-  { order: 13, part: 'Partie 2 : Activités géométriques', title: 'Géométrie dans l’espace', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-13-geometrie-espace', note: 'Rédigé' }
+  { order: 7, part: 'Partie 2 : Activités géométriques', title: 'Théorème de Thalès', duration: '9 h', status: 'terminée', lessonId: '3eme-maths-07-thales', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 8, part: 'Partie 2 : Activités géométriques', title: 'Relations trigonométriques dans un triangle rectangle', duration: '7 h', status: 'terminée', lessonId: '3eme-maths-08-trigonometrie', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 9, part: 'Partie 2 : Activités géométriques', title: 'Angle inscrit', duration: '6 h', status: 'terminée', lessonId: '3eme-maths-09-angle-inscrit', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 10, part: 'Partie 2 : Activités géométriques', title: 'Vecteurs', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-10-vecteurs', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 11, part: 'Partie 2 : Activités géométriques', title: 'Transformations du plan', duration: '8 h', status: 'terminée', lessonId: '3eme-maths-11-transformations', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 12, part: 'Partie 2 : Activités géométriques', title: 'Repérage dans le plan', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-12-reperage', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
+  { order: 13, part: 'Partie 2 : Activités géométriques', title: 'Géométrie dans l’espace', duration: '12 h', status: 'terminée', lessonId: '3eme-maths-13-geometrie-espace', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' }
 ];
 
 export const LESSONS_3EME_FRANCAIS_PLAN = [
   { order: 1, part: 'Partie 1 : Étude de la langue', title: 'La phrase simple, la phrase complexe et la subordination', duration: '8 h', status: 'terminée', lessonId: '3eme-fr-01-phrase-subordination', note: 'Rédigé' },
   { order: 2, part: 'Partie 1 : Étude de la langue', title: 'Le verbe : modes, temps et voix', duration: '6 h', status: 'terminée', lessonId: '3eme-fr-02-verbe-modes-voix', note: 'Rédigé' },
   { order: 3, part: 'Partie 1 : Étude de la langue', title: 'Les accords et l’orthographe', duration: '6 h', status: 'terminée', lessonId: '3eme-fr-03-accords-orthographe', note: 'Rédigé' },
-  { order: 4, part: 'Partie 1 : Étude de la langue', title: 'Le lexique', duration: '6 h', status: 'terminée', lessonId: '3eme-fr-04-lexique', note: 'Rédigé' },
+  { order: 4, part: 'Partie 1 : Étude de la langue', title: 'Le lexique', duration: '6 h', status: 'terminée', lessonId: '3eme-fr-04-lexique', note: 'Enrichi et vérifié (référentiel Daraji 3e, consulté le 2026-12-05)' },
   { order: 5, part: 'Partie 2 : Lecture', title: 'Lire une œuvre intégrale', duration: '12 h', status: 'terminée', lessonId: '3eme-fr-05-oeuvre-integrale', note: 'Rédigé' },
   { order: 6, part: 'Partie 3 : Expression écrite', title: 'Résumer et discuter un texte argumentatif', duration: '8 h', status: 'terminée', lessonId: '3eme-fr-06-resumer-discuter', note: 'Rédigé' },
-  { order: 7, part: 'Partie 3 : Expression écrite', title: 'La dissertation', duration: '10 h', status: 'terminée', lessonId: '3eme-fr-07-dissertation', note: 'Rédigé' },
+  { order: 7, part: 'Partie 3 : Expression écrite', title: 'La dissertation', duration: '10 h', status: 'terminée', lessonId: '3eme-fr-07-dissertation', note: 'Enrichi et vérifié (référentiel Daraji 3e, consulté le 2026-12-05)' },
   { order: 8, part: 'Partie 3 : Expression écrite', title: 'Le commentaire composé', duration: '10 h', status: 'terminée', lessonId: '3eme-fr-08-commentaire-compose', note: 'Rédigé' }
 ];
 
@@ -520,14 +520,14 @@ export const LESSONS_3EME_PC_PLAN = [
   { order: 1, part: 'Partie 1 : Physique — Optique', title: 'P1. Lentilles minces', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-01-lentilles-minces', note: 'Rédigé' },
   { order: 2, part: 'Partie 1 : Physique — Optique', title: 'P2. Dispersion de la lumière blanche', duration: '2 h', status: 'terminée', lessonId: '3eme-pc-02-dispersion-lumiere', note: 'Rédigé' },
   { order: 3, part: 'Partie 2 : Physique — Mécanique', title: 'P3. Forces', duration: '3 h', status: 'terminée', lessonId: '3eme-pc-03-forces', note: 'Rédigé' },
-  { order: 4, part: 'Partie 2 : Physique — Mécanique', title: 'P4. Travail et puissance mécaniques', duration: '3 h', status: 'terminée', lessonId: '3eme-pc-04-travail-puissance', note: 'Rédigé' },
+  { order: 4, part: 'Partie 2 : Physique — Mécanique', title: 'P4. Travail et puissance mécaniques', duration: '3 h', status: 'terminée', lessonId: '3eme-pc-04-travail-puissance', note: 'Enrichi et vérifié (référentiel Daraji 3e, absent du catalogue Sunudaara 3e consulté le 2026-12-05)' },
   { order: 5, part: 'Partie 3 : Physique — Électricité', title: 'P5. Électrisation par frottement, le courant électrique', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-05-electrisation-courant', note: 'Rédigé' },
-  { order: 6, part: 'Partie 3 : Physique — Électricité', title: 'P6. Résistance électrique', duration: '6 h', status: 'terminée', lessonId: '3eme-pc-06-resistance-electrique', note: 'Rédigé' },
-  { order: 7, part: 'Partie 4 : Physique — Énergie', title: 'P7. Énergie et rendement', duration: '2 h', status: 'terminée', lessonId: '3eme-pc-07-energie-rendement', note: 'Rédigé' },
-  { order: 8, part: 'Partie 5 : Chimie', title: 'C1. Solutions aqueuses', duration: '6 h', status: 'terminée', lessonId: '3eme-pc-08-solutions-aqueuses', note: 'Rédigé' },
+  { order: 6, part: 'Partie 3 : Physique — Électricité', title: 'P6. Résistance électrique', duration: '6 h', status: 'terminée', lessonId: '3eme-pc-06-resistance-electrique', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/physique_chimie/la-r%C3%A9sistance-%C3%A9lectrique-3e, consulté le 2026-12-05)' },
+  { order: 7, part: 'Partie 4 : Physique — Énergie', title: 'P7. Énergie et rendement', duration: '2 h', status: 'terminée', lessonId: '3eme-pc-07-energie-rendement', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/physique_chimie/energie-et-rendement-3e, consulté le 2026-12-05)' },
+  { order: 8, part: 'Partie 5 : Chimie', title: 'C1. Solutions aqueuses', duration: '6 h', status: 'terminée', lessonId: '3eme-pc-08-solutions-aqueuses', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/physique_chimie/notions-de-solutions-3e, consulté le 2026-12-05)' },
   { order: 9, part: 'Partie 5 : Chimie', title: 'C2. Acides et bases', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-09-acides-bases', note: 'Rédigé' },
   { order: 10, part: 'Partie 5 : Chimie', title: 'C3. Propriétés chimiques des métaux usuels (Al, Zn, Fe, Pb, Cu)', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-10-metaux-usuels', note: 'Rédigé' },
-  { order: 11, part: 'Partie 5 : Chimie', title: 'C4. Les hydrocarbures', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-11-hydrocarbures', note: 'Rédigé' }
+  { order: 11, part: 'Partie 5 : Chimie', title: 'C4. Les hydrocarbures', duration: '4 h', status: 'terminée', lessonId: '3eme-pc-11-hydrocarbures', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/physique_chimie/les-hydrocarbures-3e, consulté le 2026-12-05)' }
 ];
 
 export const LESSONS_3EME_SVT_PLAN = [
@@ -538,14 +538,14 @@ export const LESSONS_3EME_SVT_PLAN = [
   { order: 5, part: 'Partie 2 : Thème II — Fonctions de nutrition', title: 'La fermentation, un autre moyen de se procurer de l’énergie', duration: '2 h', status: 'terminée', lessonId: '3eme-svt-05-fermentation', note: 'Rédigé' },
   { order: 6, part: 'Partie 2 : Thème II — Fonctions de nutrition', title: 'Le rôle du rein dans l’excrétion urinaire et la régulation du milieu intérieur', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-06-excretion-rein', note: 'Rédigé' },
   { order: 7, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'L’immunité et la réponse immunitaire', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-07-reponse-immunitaire', note: 'Rédigé' },
-  { order: 8, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Le système immunitaire', duration: '2 h', status: 'terminée', lessonId: '3eme-svt-08-systeme-immunitaire', note: 'Rédigé' },
-  { order: 9, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Un autre exemple de spécificité immunologique : les groupes sanguins', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-09-groupes-sanguins', note: 'Rédigé' },
-  { order: 10, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Aide à l’immunité', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-10-aide-immunite', note: 'Rédigé' },
+  { order: 8, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Le système immunitaire', duration: '2 h', status: 'terminée', lessonId: '3eme-svt-08-systeme-immunitaire', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/svt/l%E2%80%99immunit%C3%A9-et-la-r%C3%A9ponse-immunitaire-3e, consulté le 2026-12-05)' },
+  { order: 9, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Un autre exemple de spécificité immunologique : les groupes sanguins', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-09-groupes-sanguins', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/svt/un-autre-exemple-de-sp%C3%A9cificit%C3%A9-immunologique-les-groupes-sanguins-3e, consulté le 2026-12-05)' },
+  { order: 10, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Aide à l’immunité', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-10-aide-immunite', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/node/472, consulté le 2026-12-05)' },
   { order: 11, part: 'Partie 3 : Thème III — Immunité et VIH/sida', title: 'Dysfonctionnement du système immunitaire : cas de l’infection au VIH/sida', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-11-vih-sida', note: 'Rédigé' },
-  { order: 12, part: 'Partie 4 : Thème IV — Tectonique des plaques', title: 'La tectonique des plaques', duration: '6 h', status: 'terminée', lessonId: '3eme-svt-12-tectonique-plaques', note: 'Rédigé' },
+  { order: 12, part: 'Partie 4 : Thème IV — Tectonique des plaques', title: 'La tectonique des plaques', duration: '6 h', status: 'terminée', lessonId: '3eme-svt-12-tectonique-plaques', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/node/474, consulté le 2026-12-05)' },
   { order: 13, part: 'Partie 4 : Thème IV — Tectonique des plaques', title: 'La formation des roches métamorphiques', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-13-roches-metamorphiques', note: 'Rédigé' },
   { order: 14, part: 'Partie 5 : Thème V — Le cycle des roches', title: 'Le cycle des roches', duration: '2 h', status: 'terminée', lessonId: '3eme-svt-14-cycle-roches', note: 'Rédigé' },
-  { order: 15, part: 'Partie 6 : Thème VI — La chronologie', title: 'La chronologie en géologie', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-15-chronologie-geologie', note: 'Rédigé' }
+  { order: 15, part: 'Partie 6 : Thème VI — La chronologie', title: 'La chronologie en géologie', duration: '4 h', status: 'terminée', lessonId: '3eme-svt-15-chronologie-geologie', note: 'Enrichi et vérifié (Sunudaara : https://sunudaara.com/node/478, consulté le 2026-12-05)' }
 ];
 
 export const LESSONS_3EME_ANGLAIS_PLAN = [
