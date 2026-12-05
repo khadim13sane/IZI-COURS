@@ -18,9 +18,9 @@ export const LESSONS_4EME_ANGLAIS_PART2 = [
     objectives: ['Utiliser le past perfect (had + P.P.) pour marquer une action antérieure dans le passé.', 'Enchaîner un récit avec Once upon a time, suddenly, meanwhile, finally.'],
     prerequisites: ['Simple past et past continuous (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. The past perfect: had + past participle', paragraphs: ['Quand on raconte une histoire au passé, le past perfect exprime ce qui s’est passé AVANT l’événement principal : « When the prince arrived, the dragon had already disappeared. »'] },
-      { id: 'sec-2', title: '2. Sequencing words in stories', paragraphs: ['Once upon a time... (Il était une fois), One day, First, Then, Suddenly (tout à coup), Meanwhile (pendant ce temps), Finally / In the end.'] },
-      { id: 'sec-3', title: '3. Mini-tale example', paragraphs: ['« The villagers were sleeping when a bright star fell from the sky. Nobody had ever seen such a light before! »'] }
+      { id: 'sec-1', title: '1. The past perfect: had + past participle', paragraphs: ['Quand on raconte une histoire ou un conte au passé, le past perfect (had + participe passé) exprime ce qui s’est passé AVANT l’événement principal : « When the prince arrived, the dragon had already disappeared. » Autre exemple : « Fatou couldn’t enter because she had lost her key. »'] },
+      { id: 'sec-2', title: '2. Sequencing words in stories', paragraphs: ['Pour rendre un récit vivant et bien structuré du début à la fin, on utilise des connecteurs chronologiques : Once upon a time… (Il était une fois), One day, First, Then, Suddenly (tout à coup), Meanwhile (pendant ce temps), Finally / In the end.'] },
+      { id: 'sec-3', title: '3. Mini-tale example', paragraphs: ['« The villagers were sleeping peacefully when a bright star fell from the sky. Nobody had ever seen such a wonderful light before! »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Ne confonds pas le simple past (événement qui fait avancer le récit) et le past perfect (événement antérieur : « had already + P.P. »).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Compléter : « When we reached the station, the train ... already left. »', options: ['has', 'had', 'was', 'did'], correctIndex: 1, explanation: 'Action antérieure à un moment passé (« reached ») → past perfect « had left ».' },
@@ -47,9 +47,9 @@ export const LESSONS_4EME_ANGLAIS_PART2 = [
     objectives: ['Parler de son métier rêvé et justifier son choix.', 'Comprendre et simuler des questions simples d’entretien d’embauche.'],
     prerequisites: ['Vocabulaire des métiers (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Modern and traditional careers', paragraphs: ['Engineer, computer programmer, nurse, doctor, lawyer, journalist, accountant, farmer, carpenter, electrician, entrepreneur.'] },
-      { id: 'sec-2', title: '2. Qualities and skills', paragraphs: ['Employers look for people who are punctual (ponctuel), reliable (fiable), polite, creative and good at teamwork (travail d’équipe).'] },
-      { id: 'sec-3', title: '3. At a job interview', paragraphs: ['Interviewer: « Why do you want this job? What are your strengths? » Candidate: « I am hardworking and I have good computer skills. »'] }
+      { id: 'sec-1', title: '1. Modern and traditional careers', paragraphs: ['Pour parler des métiers modernes et traditionnels au Sénégal : engineer (ingénieur), computer programmer, nurse, doctor, lawyer (avocat), journalist, accountant (comptable), farmer, carpenter (menuisier), electrician, entrepreneur.'] },
+      { id: 'sec-2', title: '2. Qualities and skills', paragraphs: ['Lors d’un recrutement, les employeurs recherchent des candidats qui sont punctual (ponctuels), reliable (fiables), polite, creative, hardworking et capables de travailler en équipe (good at teamwork).'] },
+      { id: 'sec-3', title: '3. At a job interview', paragraphs: ['Exemple d’échange en entretien : Interviewer: « Why do you want this job and what are your main skills? » Candidate: « I am hardworking, I speak French and English, and I have good computer skills. »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Après « would like », on met toujours « to » + base verbale : « I would like to become an engineer » (jamais *I would like become).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Que signifie « punctual » ?', options: ['Paresseux', 'Ponctuel (à l’heure)', 'Timide', 'Riche'], correctIndex: 1, explanation: 'Punctual = qui arrive à l’heure.' },
@@ -76,9 +76,9 @@ export const LESSONS_4EME_ANGLAIS_PART2 = [
     objectives: ['Comprendre les abréviations et informations d’une offre d’emploi.', 'Structurer une lettre de candidature formelle (Dear Sir/Madam, Yours faithfully).', 'Décrire une hausse ou une baisse sur un graphique (increase, decrease).'],
     prerequisites: ['Règles de la lettre formelle.'],
     sections: [
-      { id: 'sec-1', title: '1. Reading job advertisements (ads)', paragraphs: ['Une annonce précise : Job title (poste), Requirements (exigences : experience, languages, diploma), Salary, Deadline (date limite) et Contact.'] },
-      { id: 'sec-2', title: '2. Writing an application letter', paragraphs: ['Formule d’appel : « Dear Sir or Madam, » (si nom inconnu) → Formule finale : « Yours faithfully, ». Si le nom est connu (« Dear Mr. Diop, ») → « Yours sincerely, ».'] },
-      { id: 'sec-3', title: '3. Describing charts and graphs', paragraphs: ['To go up / increase / rise (augmenter) ; to go down / decrease / fall (diminuer) ; to remain stable (rester stable).'] }
+      { id: 'sec-1', title: '1. Reading job advertisements (ads)', paragraphs: ['Une petite annonce d’emploi précise toujours : Job title (intitulé du poste), Requirements (exigences : experience, languages, diploma), Salary (salaire), Deadline (date limite de candidature) et Contact.'] },
+      { id: 'sec-2', title: '2. Writing an application letter', paragraphs: ['Une lettre formelle de motivation obéit à des formules strictes : si le destinataire est inconnu, on commence par « Dear Sir or Madam, » et on termine par « Yours faithfully, ». Si on connaît son nom (« Dear Mr. Diop, »), on termine par « Yours sincerely, ».'] },
+      { id: 'sec-3', title: '3. Describing charts and graphs', paragraphs: ['Pour commenter l’évolution de chiffres sur un graphique : to go up / increase / rise (augmenter) ; to go down / decrease / fall (diminuer) ; to remain stable (rester stable).'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Ne termine jamais une lettre commençant par « Dear Sir or Madam, » par *« Love, » ou *« Yours sincerely, » : utilise « Yours faithfully, ».\n2) Pour postuler à un emploi : « to apply for a job » (préposition FOR).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Si une lettre formelle commence par « Dear Sir or Madam, », comment la termine-t-on ?', options: ['Love,', 'Yours faithfully,', 'Bye!', 'See you soon,'], correctIndex: 1, explanation: 'Sir/Madam (nom inconnu) → Yours faithfully.' },
@@ -134,9 +134,9 @@ export const LESSONS_4EME_ANGLAIS_PART2 = [
     objectives: ['Nommer les grandes valeurs morales et civiques en anglais.', 'Rédiger une courte biographie d’un héros ou d’une héroïne au simple past.'],
     prerequisites: ['Simple past des verbes réguliers et irréguliers.'],
     sections: [
-      { id: 'sec-1', title: '1. Essential moral values', paragraphs: ['Honesty (honnêteté), courage (bravery), solidarity (solidarité), tolerance, justice, loyalty and hard work build a peaceful society.'] },
-      { id: 'sec-2', title: '2. Heroes of African history', paragraphs: ['Lat Dior Ngoné Latyr Diop fought bravely to defend Cayor. Aline Sitoé Diatta inspired resistance and unity in Casamance. Nelson Mandela fought against apartheid in South Africa and promoted reconciliation.'] },
-      { id: 'sec-3', title: '3. Writing a biography', paragraphs: ['On utilise le simple past et des repères temporels : « He/She was born in... He/She fought for... He/She became a symbol of... »'] }
+      { id: 'sec-1', title: '1. Essential moral values', paragraphs: ['Les valeurs morales et civiques comme honesty (honnêteté), courage (bravery), solidarity (solidarité), tolerance, justice, loyalty et hard work sont indispensables pour bâtir une société juste et pacifique.'] },
+      { id: 'sec-2', title: '2. Heroes of African history', paragraphs: ['L’histoire africaine et sénégalaise offre de grands exemples : Lat Dior Ngoné Latyr Diop fought bravely to defend Cayor ; Aline Sitoé Diatta inspired resistance and unity in Casamance ; Nelson Mandela fought against apartheid in South Africa and promoted reconciliation.'] },
+      { id: 'sec-3', title: '3. Writing a biography', paragraphs: ['Pour rédiger une courte biographie au passé, on emploie le simple past et des repères datés : « He/She was born in… He/She fought for… He/She became a symbol of freedom and dignity. »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Attention aux prétérits irréguliers fréquents dans les biographies : fight → fought, lead → led, become → became, win → won.' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Que signifie « bravery » ?', options: ['La lâcheté', 'Le courage / la bravoure', 'La paresse', 'L’avarice'], correctIndex: 1, explanation: 'Bravery (de brave) = courage.' },

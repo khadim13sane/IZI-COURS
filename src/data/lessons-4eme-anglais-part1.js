@@ -19,8 +19,8 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     prerequisites: ['Verbes be, have got et présent simple (5ème).'],
     sections: [
       { id: 'sec-1', title: '1. Introducing yourself in detail', paragraphs: ['En 4ème, on enrichit sa présentation avec le lieu de naissance, la famille, les loisirs et les traits de caractère : « My name is Mariama Diallo. I am 14 years old and I was born in Kaolack. I am hardworking, friendly and curious. »'] },
-      { id: 'sec-2', title: '2. Asking personal questions', paragraphs: ['Questions utiles : « Where were you born? », « What are you like? » (caractère), « What do you look like? » (physique), « What are your hobbies? ».'] },
-      { id: 'sec-3', title: '3. Filling in an ID form', paragraphs: ['First name (prénom), Surname (nom de famille), Date of birth, Nationality, Address, Occupation (Student).'] }
+      { id: 'sec-2', title: '2. Asking personal questions', paragraphs: ['Pour faire connaissance avec un nouvel élève ou un correspondant : « Where were you born? », « What are you like? » (caractère : cheerful, patient, shy), « What do you look like? » (physique : tall, slim, dark hair), « What are your hobbies? ».'] },
+      { id: 'sec-3', title: '3. Filling in an ID form', paragraphs: ['Sur une fiche d’identité officielle en anglais, on renseigne : First name (prénom), Surname (nom de famille), Date of birth (date de naissance), Nationality (Senegalese), Address et Occupation (Student).'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Ne confonds pas « What is he like? » (son caractère) et « What does he look like? » (son apparence physique).\n2) Pour la date de naissance, on emploie toujours le prétérit : « I was born in 2012 » (jamais *I am born).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Que demande la question « What is your brother like? » ?', options: ['À quoi ressemble-t-il physiquement ?', 'Quel est son caractère ?', 'Qu’aime-t-il manger ?', 'Où habite-t-il ?'], correctIndex: 1, explanation: '« be like » interroge sur la personnalité ; « look like » sur le physique.' },
@@ -47,9 +47,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Choisir le temps exact selon les marqueurs de temps (always, now, yesterday, ever/for/since).'],
     prerequisites: ['Temps étudiés en 6ème et 5ème.'],
     sections: [
-      { id: 'sec-1', title: '1. Present simple vs Present continuous', paragraphs: ['Present simple = habitudes (usually, every day) ; Present continuous = action en cours (now, at the moment) ou futur proche organisé.'] },
-      { id: 'sec-2', title: '2. Simple past vs Present perfect', paragraphs: ['Simple past = action passée et datée/terminée (yesterday, in 2022, ago). Present perfect (have/has + P.P.) = expérience de vie sans date (ever, never) ou action passée liée au présent (for, since, already, yet).'] },
-      { id: 'sec-3', title: '3. Tableau récapitulatif des marqueurs', table: { headers: ['Temps', 'Marqueurs clés', 'Exemple'], rows: [['Present simple', 'always, never, every day', 'She walks to school.'], ['Present continuous', 'now, Look!, right now', 'She is walking now.'], ['Simple past', 'yesterday, last year, ago', 'She walked yesterday.'], ['Present perfect', 'ever, never, for, since, yet', 'She has lived here for 5 years.']] } }
+      { id: 'sec-1', title: '1. Present simple vs Present continuous', paragraphs: ['Le present simple exprime les habitudes, vérités générales et emplois du temps (usually, always, every day : « Awa takes the bus every morning »). Le present continuous (am/is/are + V-ing) exprime une action en train de se dérouler maintenant (now, Look!, at the moment : « Look! The bus is coming! »).'] },
+      { id: 'sec-2', title: '2. Simple past vs Present perfect', paragraphs: ['Le simple past exprime une action passée datée et terminée (yesterday, in 2022, two years ago : « We went to Saint-Louis two years ago »). Le present perfect (have/has + participe passé) exprime une expérience de vie sans date précise (ever, never) ou une action commencée dans le passé qui continue dans le présent (for + durée, since + point de départ).'] },
+      { id: 'sec-3', title: '3. Tableau récapitulatif des marqueurs', table: { headers: ['Temps', 'Marqueurs clés', 'Exemple'], rows: [['Present simple', 'always, never, every day', 'She walks to school.'], ['Present continuous', 'now, Look!, right now', 'She is walking now.'], ['Simple past', 'yesterday, last year, ago', 'She walked yesterday.'], ['Present perfect', 'ever, never, for, since, yet', 'She has lived here for 5 years.']] }, callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Ne confonds pas « for » (durée : for 3 years) et « since » (point de départ : since 2021).\n2) Avec « ago » ou « yesterday », n’emploie JAMAIS le present perfect : utilise toujours le simple past !' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Compléter : « We ... to Saint-Louis two years ago. »', options: ['have gone', 'went', 'go', 'are going'], correctIndex: 1, explanation: '« two years ago » date l’action dans le passé → simple past « went ».' },
@@ -76,9 +76,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Décrire les liens familiaux et la maison.', 'Utiliser les formules de politesse pour accueillir, offrir et répondre (Would you like...?, Help yourself, Thank you so much).'],
     prerequisites: ['Vocabulaire de base de la famille (6ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Extended family and household chores', paragraphs: ['Au Sénégal, la famille élargie (extended family) inclut grandparents, uncles, aunts, cousins, nephews and nieces. À la maison, chacun aide : sweeping the yard, washing the dishes, fetching water, cooking dinner.'] },
-      { id: 'sec-2', title: '2. Welcoming guests politely (Teranga)', paragraphs: ['« Welcome! Please come in and have a seat! », « Would you like some cold water or bissap? — Yes, please, that’s very kind of you. / No, thank you, I’m fine. »'] },
-      { id: 'sec-3', title: '3. Asking politely and apologizing', paragraphs: ['« Excuse me, could you pass the salt, please? », « I’m sorry I’m late. — That’s all right / Never mind. »'] }
+      { id: 'sec-1', title: '1. Extended family and household chores', paragraphs: ['Au Sénégal, la famille élargie (extended family) inclut grandparents, uncles, aunts, cousins, nephews (neveux) et nieces (nièces). À la maison, chacun participe aux tâches ménagères : sweeping the courtyard (balayer la cour), washing the dishes, fetching water, cooking dinner.'] },
+      { id: 'sec-2', title: '2. Welcoming guests politely (Teranga)', paragraphs: ['Pour accueillir un invité avec chaleur (Teranga) : « Welcome! Please come in and have a seat! », « Would you like some cold water or bissap? — Yes, please, that’s very kind of you. / No, thank you, I’m fine. »'] },
+      { id: 'sec-3', title: '3. Asking politely and apologizing', paragraphs: ['Pour demander un service ou s’excuser avec tact : « Excuse me, could you pass the salt, please? », « I’m sorry I’m late. — That’s all right / Never mind. »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Ne dis jamais *« Do you want…? » à un invité ou un adulte : utilise la formule polie « Would you like…? ».' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Comment proposer poliment à boire à un invité ?', options: ['Drink this!', 'Would you like something to drink?', 'You must drink.', 'What do you want?'], correctIndex: 1, explanation: '« Would you like...? » est la formule polie par excellence.' },
@@ -105,9 +105,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Nommer les problèmes urbains courants.', 'Employer too much, too many et (not) enough pour critiquer ou proposer des améliorations.'],
     prerequisites: ['Noms dénombrables et indénombrables (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Major urban problems', paragraphs: ['In big cities like Dakar, people often face traffic jams (embouteillages), air and noise pollution, overcrowding (surpeuplement), rubbish in some streets and high rents.'] },
-      { id: 'sec-2', title: '2. Too much, too many, not enough', paragraphs: ['Too many + dénombrable pluriel (« There are too many cars »). Too much + indénombrable (« There is too much noise / rubbish »). Not enough + nom (« There aren’t enough parks / buses »).'] },
-      { id: 'sec-3', title: '3. Suggesting solutions', paragraphs: ['« We should use public transport like the TER and BRT, plant more trees and build wider roads. »'] }
+      { id: 'sec-1', title: '1. Major urban problems', paragraphs: ['In big cities like Dakar, people often face traffic jams (embouteillages), air and noise pollution, overcrowding (surpeuplement), rubbish in some streets, unemployment and high rents.'] },
+      { id: 'sec-2', title: '2. Too much, too many, not enough', paragraphs: ['Pour exprimer un excès ou un manque : on emploie « too many » devant un nom dénombrable pluriel (« There are too many cars »), « too much » devant un nom indénombrable (« There is too much noise / rubbish »), et « not enough » pour un manque (« There aren’t enough parks / buses »).'] },
+      { id: 'sec-3', title: '3. Suggesting solutions', paragraphs: ['Pour proposer des solutions concrètes : « We should use public transport like the TER and BRT, recycle plastic waste, plant more trees and build wider roads. »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Attention : « traffic », « pollution », « noise » et « rubbish » sont indénombrables en anglais : on dit « too much traffic », jamais *too many traffics !' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Compléter : « There are ... cars in the city centre. »', options: ['too much', 'too many', 'enough many', 'much'], correctIndex: 1, explanation: '« cars » est dénombrable pluriel → « too many ».' },
@@ -134,9 +134,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Identifier les principaux services d’une ville et leur utilité.', 'Parler de ses projets du week-end avec be going to et le présent continu.'],
     prerequisites: ['Prépositions de lieu et futur proche (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Places and services in town', paragraphs: ['Town hall (mairie), post office (poste), police station, clinic / hospital, pharmacy, library, supermarket, stadium, train station.'] },
-      { id: 'sec-2', title: '2. Making plans and invitations', paragraphs: ['« What are you doing this Saturday? — I am visiting the museum with my classmates. Would you like to join us? — Yes, I’d love to! »'] },
-      { id: 'sec-3', title: '3. Linking places to actions', paragraphs: ['« You go to a library to borrow books, and to a town hall to get an ID paper. »'] }
+      { id: 'sec-1', title: '1. Places and services in town', paragraphs: ['Dans une grande ville sénégalaise, on retrouve des lieux et services indispensables : town hall (mairie), post office (poste), police station, clinic / hospital, pharmacy, library (bibliothèque), bookshop (librairie), supermarket, stadium et train station.'] },
+      { id: 'sec-2', title: '2. Making plans and invitations', paragraphs: ['Pour organiser une sortie ou accepter une invitation : « What are you doing this Saturday? — I am visiting the museum with my classmates. Would you like to join us? — Yes, I’d love to! Let’s meet at 3 p.m. »'] },
+      { id: 'sec-3', title: '3. Linking places to actions', paragraphs: ['Pour expliquer à quoi sert chaque lieu, on utilise « to + base verbale » (but) : « You go to a library to borrow books, to a pharmacy to buy medicine, and to a town hall to get an ID paper. »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Faux ami classique : « library » = bibliothèque (où l’on emprunte des livres) ; « bookshop » = librairie (où l’on achète des livres).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Où va-t-on pour emprunter des livres gratuitement ?', options: ['A bookshop', 'A library', 'A bakery', 'A town hall'], correctIndex: 1, explanation: 'Library = bibliothèque (faux ami : bookshop = librairie).' },
@@ -163,9 +163,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Décrire les activités agricoles, pastorales et halieutiques d’un village.', 'Parler de la protection de la nature et des saisons au village.'],
     prerequisites: ['Vocabulaire comparatif ville/village (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Farming and rural activities', paragraphs: ['In Senegalese villages, farmers grow millet, rice, maize, peanuts and vegetables during the rainy season. Shepherds look after cattle and goats, while coastal villagers go fishing in colourful pirogues.'] },
-      { id: 'sec-2', title: '2. Protecting the village environment', paragraphs: ['Villagers plant trees (reforestation) to stop desertification, protect wells and avoid bush fires.'] },
-      { id: 'sec-3', title: '3. Passive and active descriptions', paragraphs: ['« Millet is grown in the fields and fresh fish is sold at the weekly market (louma). »'] }
+      { id: 'sec-1', title: '1. Farming and rural activities', paragraphs: ['In Senegalese villages, farmers grow millet, rice, maize, peanuts and vegetables during the rainy season (hivernage). Shepherds look after cattle and goats, while coastal villagers go fishing in colourful pirogues or sell goods at the weekly market (louma).'] },
+      { id: 'sec-2', title: '2. Protecting the village environment', paragraphs: ['To protect nature and ensure good harvests, villagers plant trees (reforestation) to stop desertification, keep wells clean, save water and avoid dangerous bush fires.'] },
+      { id: 'sec-3', title: '3. Passive and active descriptions', paragraphs: ['On peut décrire les productions rurales à la voix active (« Farmers grow millet ») ou passive (« Millet is grown in the fields and fresh fish is sold at the louma »).'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'Accord sujet-verbe au passif : « Millet is grown » (singulier), mais « Peanuts are grown » (pluriel).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Que signifie « rainy season » au Sénégal ?', options: ['La saison sèche', 'L’hivernage (saison des pluies)', 'L’hiver neigeux', 'La sécheresse'], correctIndex: 1, explanation: 'Rainy season = saison des pluies / hivernage.' },
@@ -192,9 +192,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Expliquer les raisons de l’exode rural en anglais.', 'Exprimer une opinion personnelle et nuancer son accord ou désaccord.'],
     prerequisites: ['Thème de la ville et du village.'],
     sections: [
-      { id: 'sec-1', title: '1. Why do young people leave villages?', paragraphs: ['During the dry season, many young people move to cities to look for jobs, earn money or continue their studies. However, cities can be expensive and overcrowded.'] },
-      { id: 'sec-2', title: '2. Giving your opinion', paragraphs: ['In my opinion, ... / I think that ... / As far as I am concerned, ... / It seems to me that ...'] },
-      { id: 'sec-3', title: '3. Agreeing and disagreeing politely', paragraphs: ['Agree: « I totally agree with you. / That’s true. » Disagree: « I’m sorry, I don’t agree. / I see your point, but... »'] }
+      { id: 'sec-1', title: '1. Why do young people leave villages?', paragraphs: ['During the dry season, because of the lack of jobs or higher schools, many young people move to cities like Dakar to look for work, earn money or continue their studies. However, cities can be expensive, noisy and overcrowded.'] },
+      { id: 'sec-2', title: '2. Giving your opinion', paragraphs: ['Pour exprimer clairement ton point de vue dans un débat ou une rédaction : « In my opinion, … », « I think that … », « As far as I am concerned, … », « It seems to me that … ».'] },
+      { id: 'sec-3', title: '3. Agreeing and disagreeing politely', paragraphs: ['Pour approuver : « I totally agree with you. / That’s true. / I couldn’t agree more. » Pour nuancer ou refuser poliment : « I’m sorry, I don’t agree. / I see your point, but… »'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: 'En anglais, « agree » est un verbe : on dit « I agree » (et JAMAIS *I am agree) et « I don’t agree » (jamais *I am not agree).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Quelle expression sert à donner son avis ?', options: ['In my opinion...', 'Good morning!', 'Excuse me, where is...', 'How much is...'], correctIndex: 0, explanation: '« In my opinion » = À mon avis.' },
@@ -221,9 +221,9 @@ export const LESSONS_4EME_ANGLAIS_PART1 = [
     objectives: ['Utiliser can / could / will be able to pour la capacité au présent, passé et futur.', 'Demander, accorder ou refuser une permission poliment (May I / Could I).'],
     prerequisites: ['Modal can / can’t (5ème).'],
     sections: [
-      { id: 'sec-1', title: '1. Ability: can, could, be able to', paragraphs: ['Présent : can (« I can send an email »). Passé : could / was able to (« When I was six, I couldn’t swim »). Futur : will be able to (« Next year, we will be able to speak better English » — jamais « will can » !).'] },
-      { id: 'sec-2', title: '2. Asking for permission', paragraphs: ['Informel : « Can I borrow your phone? » Poli : « Could I open the window? » Très poli : « May I leave the room, please? »'] },
-      { id: 'sec-3', title: '3. Travel and modern communication', paragraphs: ['Train, coach, ferry, plane, boarding pass, luggage ; smartphone, text message, video call, internet connection.'] }
+      { id: 'sec-1', title: '1. Ability: can, could, be able to', paragraphs: ['Pour exprimer la capacité : au présent, on emploie can (« I can send an email ») ; au passé, could ou was/were able to (« When I was six, I couldn’t swim ») ; au futur, on utilise obligatoirement will be able to (« Next year, we will be able to speak better English »).'] },
+      { id: 'sec-2', title: '2. Asking for permission', paragraphs: ['Selon la personne à qui l’on s’adresse : familier entre amis (« Can I borrow your phone? »), poli (« Could I open the window? »), très poli/formel avec un adulte ou un professeur (« May I leave the room, please? »).'] },
+      { id: 'sec-3', title: '3. Travel and modern communication', paragraphs: ['Vocabulaire essentiel : train, coach, ferry, plane, boarding pass (carte d’embarquement), luggage (bagages) ; smartphone, text message, video call, internet connection.'], callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) N’écris JAMAIS *« will can » : au futur, remplace toujours par « will be able to ».\n2) « Luggage » (bagages) et « information » sont toujours singuliers en anglais (jamais *luggages).' }] }
     ],
     quiz: [
       { id: 'q1', question: 'Compléter au futur : « Next year, Awa ... drive a car. »', options: ['will can', 'will be able to', 'can will', 'could'], correctIndex: 1, explanation: 'On n’enchaîne jamais will + can : on utilise « will be able to ».' },

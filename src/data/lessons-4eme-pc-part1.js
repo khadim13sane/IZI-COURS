@@ -115,6 +115,9 @@ export const LESSONS_4EME_PC_PART1 = [
       {
         id: 'sec-1',
         title: '1. Grandeurs, unités SI et instruments',
+        paragraphs: [
+          'En physique-chimie comme dans la vie courante (peser du riz au marché, chronométrer une course de 100 m, mesurer la taille d’un élève), on exprime chaque grandeur mesurable dans une unité légale du Système International (SI) afin que tous les scientifiques utilisent les mêmes repères.'
+        ],
         table: {
           headers: ['Grandeur', 'Unité SI (symbole)', 'Instrument de mesure'],
           rows: [
@@ -129,15 +132,22 @@ export const LESSONS_4EME_PC_PART1 = [
         id: 'sec-2',
         title: '2. Mesurer un volume liquide ou solide',
         paragraphs: [
-          'Pour lire un volume dans une éprouvette graduée posée à plat, on place l’œil bien à l’horizontale au niveau du bas du ménisque (courbure de la surface du liquide).',
-          'Pour un solide de forme irrégulière (un caillou), on utilise le déplacement d’eau : on mesure V1 (eau seule), on immerge le solide et on lit V2 ; le volume du solide vaut V = V2 - V1.'
+          'Pour lire un volume dans une éprouvette graduée posée à plat sur la paillasse, on place l’œil bien à l’horizontale au niveau du bas du ménisque (la petite courbure creuse de la surface du liquide).',
+          'Pour un solide de forme irrégulière (un caillou ou un boulon qui ne réagit pas avec l’eau), on utilise la méthode par déplacement d’eau : on lit le volume initial V1, on immerge doucement le solide et on lit V2 ; le volume du solide vaut V = V2 - V1.'
         ]
       },
       {
         id: 'sec-3',
-        title: '3. Précision et conversions utiles',
+        title: '3. Précision, incertitudes et conversions utiles',
         paragraphs: [
-          'Toute mesure comporte une petite incertitude liée à l’instrument. Rappel : 1 L = 1 dm³ = 1 000 cm³ = 1 000 mL, donc 1 cm³ = 1 mL.'
+          'Aucune mesure expérimentale n’est infiniment précise : la précision dépend des graduations de l’instrument et de la lecture de l’expérimentateur. Retiens par cœur les équivalences entre volumes et capacités : 1 L = 1 dm³ = 1 000 cm³ = 1 000 mL, donc 1 cm³ = 1 mL.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne lis jamais l’éprouvette en la tenant penchée dans la main ni en regardant par-dessus (erreur de parallaxe).\n2) Ne confonds pas le millilitre (mL) et le mètre cube (m³) : 1 m³ = 1 000 L = 1 000 000 mL !'
+          }
         ]
       }
     ],
@@ -198,7 +208,14 @@ export const LESSONS_4EME_PC_PART1 = [
         title: '3. Densité par rapport à l’eau et flottabilité',
         paragraphs: [
           'La densité d’un solide ou d’un liquide par rapport à l’eau est le nombre sans unité d = ρ / ρ_eau (numériquement égale à ρ exprimée en g/cm³).',
-          'Si d < 1 (comme l’huile ou le bois sec), le corps flotte sur l’eau. Si d > 1 (fer, pierre), le corps coule.'
+          'En comparant d à 1, on prévoit le comportement dans l’eau : si d < 1 (comme l’huile d’arachide d = 0,92 ou le bois sec), le corps flotte ; si d > 1 (fer d = 7,8, pierre), le corps coule au fond.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Avant de diviser m par V, vérifie la cohérence des unités : g ÷ cm³ donne des g/cm³ ; kg ÷ m³ donne des kg/m³.\n2) La densité d n’a PAS d’unité !'
+          }
         ]
       }
     ],
@@ -250,7 +267,7 @@ export const LESSONS_4EME_PC_PART1 = [
         id: 'sec-2',
         title: '2. Caractéristiques du vecteur poids',
         paragraphs: [
-          'Le poids est une force modélisée par un vecteur vect(P) : point d’application = centre de gravité G du corps ; direction = verticale du lieu ; sens = du haut vers le bas (vers le centre de la Terre) ; intensité = valeur P en newtons mesurée au dynamomètre.'
+          'Le poids d’un objet (par exemple une mangue suspendue à un fil) est une force exercée par la Terre et modélisée par un vecteur vect(P) possédant quatre caractéristiques précises : point d’application = centre de gravité G du corps ; direction = verticale du lieu ; sens = du haut vers le bas (vers le centre de la Terre) ; intensité = valeur P en newtons (N) mesurée au dynamomètre.'
         ]
       },
       {
@@ -258,7 +275,14 @@ export const LESSONS_4EME_PC_PART1 = [
         title: '3. Relation P = m × g',
         formula: 'P = m × g   (P en N, m en kg, g en N/kg ; sur Terre g ≈ 9,8 N/kg ou 10 N/kg)',
         paragraphs: [
-          'En un lieu donné, le poids est proportionnel à la masse : P = m × g, où g est l’intensité de la pesanteur.'
+          'En un lieu donné, le poids est proportionnel à la masse : P = m × g, où g est l’intensité de la pesanteur (environ 9,8 N/kg à Dakar, soit 6 fois plus que sur la Lune où g_L = 1,6 N/kg).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Dans la formule P = m × g, la masse m doit IMPÉRATIVEMENT être convertie en kilogrammes (kg) ! Si m = 450 g, écris m = 0,45 kg avant de multiplier par g.\n2) Ne dis jamais « mon poids est de 50 kg » en physique : 50 kg est ta MASSE !'
+          }
         ]
       }
     ],

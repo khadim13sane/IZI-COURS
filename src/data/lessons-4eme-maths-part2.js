@@ -25,14 +25,18 @@ export const LESSONS_4EME_MATHS_PART2 = [
     sections: [
       {
         id: 'sec-1',
-        title: '1. Distance d’un point à une droite',
+        title: '1. Distance d’un point à une droite et entre deux parallèles',
         paragraphs: [
-          'Soit (d) une droite et A un point. Si H est le pied de la perpendiculaire à (d) passant par A, alors pour tout autre point M de (d), AH < AM. La longueur AH est appelée la distance du point A à la droite (d).'
+          'Soit (d) une droite et A un point extérieur à (d). Pour aller de A à la droite (d), le chemin le plus court est toujours perpendiculaire à (d) : si H est le pied de la perpendiculaire à (d) passant par A, alors pour tout autre point M de (d), AH < AM. La longueur AH est appelée la distance du point A à la droite (d).',
+          'De même, la distance entre deux droites parallèles (d1) et (d2) est la longueur constante d’un segment perpendiculaire aux deux droites (comme l’écartement entre deux rails parallèles).'
         ]
       },
       {
         id: 'sec-2',
         title: '2. Positions relatives d’une droite (d) et d’un cercle C(O ; r)',
+        paragraphs: [
+          'Pour connaître sans hésitation le nombre de points d’intersection entre une droite (d) et un cercle C(O ; r), on compare la distance d du centre O à la droite (d) avec le rayon r du cercle.'
+        ],
         table: {
           headers: ['Condition (d = distance de O à (d))', 'Position relative', 'Nombre de points communs'],
           rows: [
@@ -44,9 +48,16 @@ export const LESSONS_4EME_MATHS_PART2 = [
       },
       {
         id: 'sec-3',
-        title: '3. Médiatrice et régionnement du plan',
+        title: '3. Médiatrice, régionnement du plan et erreurs à éviter',
         paragraphs: [
-          'La médiatrice d’un segment [AB] partage le plan en deux demi-plans : tout point situé du côté de A est plus proche de A que de B (MA < MB).'
+          'La médiatrice (Δ) d’un segment [AB] partage le plan en deux demi-plans : tout point M situé du côté de A est strictement plus proche de A que de B (MA < MB), tout point sur (Δ) vérifie MA = MB, et tout point du côté de B vérifie MB < MA.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) La distance d’un point à une droite n’est pas une longueur oblique quelconque : c’est obligatoirement la longueur PERPENDICULAIRE AH.\n2) Pour tracer la tangente en un point T du cercle, trace d’abord le rayon [OT], puis la perpendiculaire à (OT) passant par T.'
+          }
         ]
       }
     ],

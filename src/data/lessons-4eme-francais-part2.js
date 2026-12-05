@@ -45,9 +45,17 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
       },
       {
         id: 'sec-3',
-        title: '3. Accord avec le présentatif c’est... qui',
+        title: '3. Accord avec le présentatif c’est... qui et erreurs fréquentes',
         paragraphs: [
-          'Attention : après « C’est ... qui », le verbe s’accorde avec le mot mis en relief : « C’est moi qui viens », « Ce sont eux qui partent » (ou « C’est eux qui partent » à l’oral courant, mais l’accord au pluriel avec ce sont est soutenu).'
+          'Après « C’est ... qui », le verbe de la proposition subordonnée relative s’accorde toujours en personne et en nombre avec l’antécédent mis en relief : « C’est moi qui viens », « C’est toi qui as raison », « Ce sont eux qui partent » (à l’écrit soutenu, on emploie « ce sont » devant un nom ou pronom pluriel).',
+          'Dans une rédaction, la mise en relief permet d’insister sur une information importante sans alourdir le style.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas « C’est … qui » (pour mettre en relief le SUJET) et « C’est … que » (pour mettre en relief un COMPLÉMENT : COD, COI ou CC).\n2) N’accorde pas le verbe à la 3e personne du singulier après « C’est moi qui… » : on écrit « C’est moi qui suis » (jamais *qui est).'
+          }
         ]
       }
     ],
