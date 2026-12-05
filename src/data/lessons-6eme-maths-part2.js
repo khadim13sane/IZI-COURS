@@ -690,24 +690,45 @@ export const LESSONS_6EME_MATHS_SUITE = [
         title: '1. Définition, vocabulaire et construction au compas',
         diagram: 'circleParts',
         paragraphs: [
-          'Si tu plantes un piquet O dans la cour du collège avec une ficelle tendue de longueur R, l’extrémité de la ficelle trace un cercle : tous les points du cercle sont exactement à la même distance R du centre O.'
+          'Si tu plantes un piquet O dans la cour du collège à Thiès ou Kaolack avec une ficelle tendue de longueur R = 3 m, la trace laissée par l’autre extrémité forme un cercle : tous les points du tracé sont exactement à la même distance R du piquet O.',
+          'On note C(O ; R) le cercle de centre O et de rayon R. Pour le construire sur cahier, on utilise le compas : la pointe sèche se place sur O et l’écartement entre la pointe sèche et la mine vaut exactement R.'
         ],
         formula: 'Diamètre D = 2 × R   |   Périmètre P = 2 × π × R = π × D (avec π ≈ 3,14)',
+        table: {
+          headers: ['Terme géométrique', 'Définition', 'Exemple sur C(O ; R)'],
+          rows: [
+            ['Rayon', 'Segment reliant le centre O à un point du cercle (ou sa longueur R)', '[OA], [OB] avec OA = R'],
+            ['Corde', 'Segment dont les deux extrémités sont sur le cercle', '[EF] avec E ∈ C et F ∈ C'],
+            ['Diamètre', 'Corde qui passe par le centre O (c’est la plus grande corde)', '[AB] avec O ∈ [AB] et AB = 2R'],
+            ['Arc de cercle', 'Portion de cercle comprise entre deux points du cercle', 'Arc EF noté ⌢EF'],
+            ['Disque', 'Surface intérieure délimitée par le cercle (bord compris)', 'Points M tels que OM ≤ R']
+          ]
+        },
         callouts: [
           {
-            type: 'definition',
-            title: 'Définition — Cercle, corde, diamètre et disque',
-            body: '• Le cercle C(O ; R) de centre O et de rayon R est l’ensemble des points M situés à la distance R de O (OM = R).\n• Une corde est un segment reliant deux points du cercle.\n• Un diamètre est une corde qui passe par le centre O ; sa longueur vaut 2 × R.\n• Le disque est l’intérieur du cercle (OM ≤ R).'
-          },
-          {
             type: 'methode',
-            title: 'Méthode — Consigne de construction au compas',
-            body: 'Pour tracer le cercle de centre O et de diamètre 6 cm :\n1) Calcule d’abord le rayon : R = 6 ÷ 2 = 3 cm.\n2) Prends un écartement de compas de 3 cm sur la règle graduée.\n3) Pique la pointe sèche sur O et trace le cercle sans changer l’écartement.'
+            title: 'Méthode — Construction au compas à partir du diamètre',
+            body: 'Pour tracer le cercle de centre O et de diamètre 7 cm :\n1) Calcule d’abord le rayon : R = 7 ÷ 2 = 3,5 cm.\n2) Prends un écartement de compas de 3,5 cm sur la règle graduée.\n3) Pique la pointe sèche sur O et trace le cercle d’un seul mouvement sans modifier l’écartement.'
           },
           {
             type: 'attention',
-            title: 'Attention — Erreur fréquente',
-            body: 'Ne confonds pas rayon et diamètre ! Si l’énoncé donne un diamètre de 8 cm, règle ton compas à 4 cm, pas à 8 cm !'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas rayon et diamètre : si l’énoncé donne un diamètre de 8 cm, règle ton compas à 4 cm, jamais à 8 cm !\n2) Ne confonds pas cercle (la ligne courbe, qui a un périmètre) et disque (la surface pleine, qui a une aire).'
+          }
+        ]
+      },
+      {
+        id: 'sec-6m12-pos-perimetre',
+        title: '2. Position d’un point et périmètre du cercle',
+        paragraphs: [
+          'Soit un cercle C(O ; R) et un point M du plan. On compare simplement la distance OM au rayon R : si OM < R, le point M est à l’intérieur du cercle ; si OM = R, le point M appartient au cercle (M ∈ C) ; si OM > R, le point M est à l’extérieur du cercle.',
+          'Le périmètre (ou circonférence) d’un cercle est proportionnel à son diamètre : P = π × D = 2 × π × R, avec π ≈ 3,14.'
+        ],
+        callouts: [
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Arrosage d’un jardin circulaire',
+            body: 'Un jardin circulaire à Niayes a un diamètre D = 12 m. Un robinet est placé au centre O, un arbre A est à 4,5 m de O et une clôture passe à 6 m de O.\n1) Le rayon vaut R = 12 ÷ 2 = 6 m.\n2) Comme OA = 4,5 m < 6 m, l’arbre A est à l’intérieur du jardin. La clôture (à 6 m) est exactement sur le bord du cercle.\n3) Longueur du grillage : P = π × D ≈ 3,14 × 12 = 37,68 m.'
           }
         ]
       }

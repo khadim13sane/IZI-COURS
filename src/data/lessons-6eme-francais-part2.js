@@ -185,13 +185,19 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
         id: 'sec-6f8-gn',
         title: '2. Le groupe nominal (GN) et ses constituants',
         paragraphs: [
-          'Dans la phrase « Le jeune élève attentif lit un livre passionnant », « Le jeune élève attentif » est un groupe nominal dont le mot principal (noyau) est le nom « élève ».'
+          'Une phrase simple se découpe en deux grands blocs : le groupe nominal sujet (GNS, qui fait l’action ou dont on parle) et le groupe verbal (GV, le verbe et ses compléments). Dans la phrase « Le jeune élève attentif lit un livre passionnant », « Le jeune élève attentif » est un groupe nominal dont le mot principal (noyau) est le nom « élève ».',
+          'Pour enrichir un groupe nominal minimal (Déterminant + Nom), on ajoute des expansions : un adjectif qualificatif (« un grand cahier ») ou un complément du nom introduit par une préposition (« un cahier de mathématiques »).'
         ],
         callouts: [
           {
             type: 'propriete',
             title: 'Composition du groupe nominal',
             body: '• Groupe nominal minimal = Déterminant + Nom (ex. « un livre », « cette école »).\n• Groupe nominal étendu = Déterminant + Nom + Adjectif(s) ou complément du nom (ex. « un grand livre d’histoire »).\n• Le pronom personnel (je, tu, il, elle, nous, vous, ils, elles, le, la, lui…) remplace souvent un GN pour éviter les répétitions.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'À la forme négative, à l’oral on oublie parfois « ne » ou « n’ », mais à l’écrit il est OBLIGATOIRE : on écrit « Il ne vient pas » (jamais « Il vient pas »).'
           }
         ]
       }
@@ -291,7 +297,8 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
         id: 'sec-6f9-comp',
         title: '1. Verbes d’action / d’état et compléments du verbe',
         paragraphs: [
-          'Un verbe d’action (courir, écrire, offrir) exprime ce que fait le sujet. Un verbe d’état (être, sembler, paraître, devenir, rester, demeurer) exprime comment est le sujet et introduit un attribut du sujet.'
+          'Dans une phrase, le verbe est le noyau du groupe verbal. Un verbe d’action (courir, écrire, offrir) exprime ce que fait le sujet et peut être complété par un COD ou un COI. Un verbe d’état (être, sembler, paraître, devenir, rester, demeurer) exprime comment est le sujet et introduit un attribut du sujet.',
+          'Les compléments essentiels (COD, COI) ne peuvent généralement ni être déplacés ni supprimés, contrairement aux compléments circonstanciels (temps, lieu) qui précisent le cadre de l’action.'
         ],
         table: {
           headers: ['Fonction', 'Comment la repérer ?', 'Exemple'],
@@ -302,6 +309,20 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
             ['Complément circonstanciel (CC)', 'Temps (Quand ?) ou Lieu (Où ?) ; supprimable et déplaçable', '**Ce matin**, elle travaille **au calme**.']
           ]
         },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas COD et attribut du sujet ! Dans « Awa devient médecin », « médecin » suit le verbe d’état « devient » et désigne la même personne que « Awa » : c’est un attribut du sujet, pas un COD.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6f9-relier',
+        title: '2. Relier deux phrases : juxtaposition et coordination',
+        paragraphs: [
+          'Pour éviter une suite de phrases trop courtes et hachées dans une rédaction, on relie deux propositions indépendantes soit par la ponctuation (juxtaposition), soit par un mot de liaison (coordination) qui exprime la cause, la conséquence, l’addition ou l’opposition.'
+        ],
         callouts: [
           {
             type: 'methode',
@@ -427,13 +448,19 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
         id: 'sec-6f10-modes',
         title: '2. Temps de l’indicatif et autres modes (impératif, conditionnel, subjonctif)',
         paragraphs: [
-          'L’indicatif exprime des faits réels (présent, passé, futur). D’autres modes expriment une nuance particulière :'
+          'L’indicatif est le mode de la réalité et de la certitude : il situe l’action dans le présent (il lit), le passé (imparfait, passé composé, passé simple : il lisait, il a lu, il lut) ou le futur (futur simple : il lira).',
+          'Pour ne pas se tromper en conjugaison, on repère d’abord le radical du verbe et l’auxiliaire utilisé aux temps composés (être ou avoir + participe passé).'
         ],
         callouts: [
           {
             type: 'propriete',
             title: 'Valeurs des principaux modes',
             body: '• Impératif présent : ordre ou conseil, sans pronom sujet (« Finis ton devoir ! », « Écoutons ! » ; pas de -s à la 2e personne du singulier des verbes en -er : « Chante ! »).\n• Conditionnel présent : souhait, politesse ou fait soumis à une condition (« J’aimerais visiter Gorée. »).\n• Subjonctif présent : souhait, doute ou obligation après « il faut que » (« Il faut que tu viennes à l’heure. »).'
+          },
+          {
+            type: 'exemple',
+            title: 'Exemple comparé — Même verbe « chanter »',
+            body: '• Indicatif présent : Tu chantes bien.\n• Impératif présent : Chante ! (sans -s)\n• Futur simple : Tu chanteras demain.\n• Conditionnel présent : Tu chanterais si tu avais le micro.'
           }
         ]
       }
@@ -526,18 +553,24 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     sections: [
       {
         id: 'sec-6f11-accords',
-        title: '1. Les accords essentiels',
+        title: '1. Les accords essentiels dans le GN et avec le verbe',
         paragraphs: [
-          'En français, les mots d’une même chaîne s’accordent en genre (masculin/féminin) et en nombre (singulier/pluriel).'
+          'En français, les mots d’une même chaîne s’accordent en genre (masculin/féminin) et en nombre (singulier/pluriel). La relecture attentive d’une dictée ou d’une rédaction consiste d’abord à vérifier ces accords : tracer une flèche mentale du nom noyau vers ses adjectifs, puis du sujet vers son verbe.',
+          'Quand le sujet est inversé ou séparé du verbe par un complément (« Les cahiers de ma petite sœur sont neufs »), on cherche toujours « Qui est-ce qui ? » pour ne pas accorder le verbe avec le mot le plus proche.'
         ],
         callouts: [
           {
             type: 'propriete',
             title: 'Règles d’or des accords',
             body: '• Dans le GN : le déterminant, le nom et l’adjectif portent la même marque de genre et de nombre (« des mangues sucrées »).\n• Sujet-verbe : le verbe s’accorde toujours avec son sujet, même si un pronom ou un complément est intercalé (« Les élèves de 6ème travaillent sérieusement »).\n• Participe passé : avec « être », il s’accorde avec le sujet (« Elles sont arrivées ») ; avec « avoir », il ne s’accorde JAMAIS avec le sujet (« Elles ont lu »).'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'N’écris jamais *« elles ont mangées » : avec l’auxiliaire avoir (« ont »), le participe passé ne s’accorde pas avec le sujet (« elles ») ! On écrit « elles ont mangé ».'
           }
         ]
-      },
+      },,
       {
         id: 'sec-6f11-homophones',
         title: '2. Méthode pour distinguer les homophones grammaticaux',
@@ -668,13 +701,19 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
         id: 'sec-6f12-dico',
         title: '2. Sens des mots et utilisation du dictionnaire',
         paragraphs: [
-          'Un mot peut avoir plusieurs sens selon le contexte (polysémie). Un article de dictionnaire indique dans l’ordre : l’orthographe, la classe grammaticale (n.m., v., adj.), les différents sens numérotés et des exemples d’emploi.'
+          'Un mot peut avoir plusieurs sens selon le contexte (polysémie) : par exemple, « feuille » peut désigner la feuille d’un baobab ou une feuille de cahier. Un article de dictionnaire indique dans l’ordre : l’orthographe, la classe grammaticale (n.m., v., adj.), les différents sens numérotés et des exemples d’emploi.',
+          'Pour enrichir son expression écrite, on cherche des synonymes (mots de sens proche) et des antonymes (mots de sens contraire), en veillant à ce qu’ils appartiennent toujours à la même classe grammaticale que le mot de départ.'
         ],
         callouts: [
           {
             type: 'exemple',
             title: 'Synonymes et antonymes',
             body: '• Synonymes (sens proche, même classe grammaticale) : courageux / brave ; rapide / véloce.\n• Antonymes (sens contraire) : courageux / peureux ; possible / impossible (souvent formé avec les préfixes in-, im-, dé-, mal-).'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas une famille de mots (mots qui ont le même radical ET un lien de sens, comme mer / marin / maritime) avec des mots qui se ressemblent seulement par le son (mer / mère / mercredi).'
           }
         ]
       }

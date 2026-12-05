@@ -33,21 +33,41 @@ export const LESSONS_6EME_SVT = [
         id: 'sec-6s1-comp',
         title: '1. Vivant et non-vivant autour de nous',
         paragraphs: [
-          'Lors d’une sortie dans le jardin du collège ou près d’une mare au Sénégal, on observe des baobabs, des manguiers, des lézards, des oiseaux, mais aussi du sable, de l’eau, des cailloux et de l’air.',
-          'Tout environnement associe deux grands ensembles : les êtres vivants et les éléments minéraux (non vivants) qui forment le milieu physique.'
+          'Lors d’une sortie dans la cour du collège ou près d’une mare au Sénégal (comme au parc de Hann ou au Technopole de Dakar), on observe des baobabs, des manguiers, des lézards, des oiseaux, mais aussi du sable, de l’eau, des cailloux et de l’air.',
+          'Tout environnement associe deux grands ensembles en interaction : les êtres vivants (la faune = animaux, la flore = végétaux, ainsi que les micro-organismes) et les éléments minéraux (non vivants) qui forment le milieu physique.'
         ],
         table: {
           headers: ['Composante', 'Exemples observés', 'Critères de reconnaissance'],
           rows: [
             ['Êtres vivants (animaux, végétaux, micro-organismes)', 'Chèvre, margouillat, manguier, herbe', 'Naissent, se nourrissent, respirent, grandissent, se reproduisent et meurent'],
-            ['Milieu physique (non-vivant)', 'Eau, air, sol, roches, lumière, température', 'Ne respirent pas, ne se reproduisent pas']
+            ['Milieu physique (non-vivant)', 'Eau, air, sol, roches, lumière, température', 'Ne respirent pas, ne grandissent pas, ne se reproduisent pas']
           ]
         },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne classe pas un arbre dans le non-vivant sous prétexte qu’il ne marche pas : un végétal respire, se nourrit, grandit et se reproduit, c’est donc un être vivant !\n2) Le sol contient des racines et de petits animaux, mais la terre minérale (sable, cailloux) appartient au milieu physique.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s1-sortie',
+        title: '2. Observer sur le terrain : couches du sol et herbier',
+        paragraphs: [
+          'En observant une coupe de terrain dans un jardin, on distingue souvent trois niveaux : la couche superficielle sombre et riche en débris végétaux (litière et terre arable), une couche intermédiaire plus claire, et le sous-sol rocheux en profondeur.',
+          'Pour conserver et étudier les végétaux récoltés lors d’une sortie écologique sans détruire la plante entière, on réalise un herbier.'
+        ],
         callouts: [
           {
             type: 'methode',
             title: 'Méthode — Réaliser un herbier en sortie de terrain',
             body: '1) Récolte une feuille ou un petit rameau sans abîmer la plante.\n2) Fais-le sécher à plat entre deux feuilles de papier journal sous un livre lourd pendant une semaine.\n3) Colle-le sur une fiche cartonnée en notant : nom de la plante, lieu et date de récolte.'
+          },
+          {
+            type: 'exemple',
+            title: 'Exemple d’observation — Sortie près d’un marigot',
+            body: 'Au bord d’un marigot en Casamance, on relève : eau douce et vase (milieu physique) ; palétuviers et nénuphars (flore) ; crabes violonistes, tilapias et hérons (faune).'
           }
         ]
       }
@@ -95,7 +115,8 @@ export const LESSONS_6EME_SVT = [
         id: 'sec-6s2-class',
         title: '1. Classification simple des animaux et des végétaux',
         paragraphs: [
-          'Pour s’y retrouver parmi des millions d’espèces, les biologistes classent les êtres vivants selon des caractères communs.'
+          'Pour s’y retrouver parmi des millions d’espèces, les biologistes classent les êtres vivants selon des caractères communs observables (présence d’une colonne vertébrale, de poils, de plumes, de fleurs ou de graines).',
+          'Chez les végétaux, on distingue les plantes à fleurs (qui produisent des graines, comme le manguier, le mil ou l’arachide) des plantes sans fleurs (qui se reproduisent par des spores, comme les fougères, les mousses et les algues).'
         ],
         table: {
           headers: ['Grand groupe', 'Critère principal', 'Exemples'],
@@ -107,9 +128,24 @@ export const LESSONS_6EME_SVT = [
         },
         callouts: [
           {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) La chauve-souris vole, mais ce n’est PAS un oiseau : elle a des poils et allaite ses petits, c’est un mammifère.\n2) Le dauphin et la baleine vivent dans l’eau, mais ce sont des mammifères (ils respirent l’air avec des poumons et allaitent), pas des poissons.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s2-repart',
+        title: '2. Répartition des êtres vivants et expérience simple',
+        paragraphs: [
+          'Les êtres vivants ne sont pas répartis au hasard sur la Terre ni au Sénégal : leur présence dépend des facteurs du milieu physique (eau/humidité, lumière, température, nature du sol).',
+          'En classe, on peut tester facilement l’influence d’un facteur avec une boîte à choix : on place des cloportes ou des vers de terre au milieu d’une boîte dont une moitié est sèche et éclairée, et l’autre moitié est humide et sombre. Au bout de quelques minutes, ils se regroupent du côté humide et sombre.'
+        ],
+        callouts: [
+          {
             type: 'propriete',
-            title: 'Facteurs de répartition',
-            body: 'Les êtres vivants ne se répartissent pas au hasard : ils choisissent un milieu où la lumière, l’humidité (eau), la température et la nature du sol leur conviennent (ex. les palétuviers dans les eaux saumâtres de Casamance ; les acacias en zone sèche du Ferlo).'
+            title: 'Exemple au Sénégal — Nord sec vs Sud humide',
+            body: 'Au Ferlo (climat sahélien sec), on trouve des acacias adaptés à la sécheresse ; en Casamance (climat plus pluvieux), la forêt est dense et les palétuviers peuplent les eaux saumâtres des bolongs.'
           }
         ]
       }
@@ -158,7 +194,8 @@ export const LESSONS_6EME_SVT = [
         title: '1. Relations entre êtres vivants et chaînes alimentaires',
         diagram: 'foodChain',
         paragraphs: [
-          'Dans une chaîne alimentaire, chaque flèche signifie « est mangé par ». Le premier maillon est toujours un végétal vert (producteur).'
+          'Dans un même milieu (savane du Niokolo-Koba, champ de mil ou mare), les êtres vivants dépendent les uns des autres pour se nourrir, se protéger ou se reproduire.',
+          'Une chaîne alimentaire représente qui mange qui : chaque flèche (→) signifie « est mangé par ». Le premier maillon est toujours un végétal chlorophyllien (producteur), suivi d’un végétarien (consommateur 1), puis de carnivores (consommateurs 2, 3…).'
         ],
         formula: 'Herbe (producteur) → Criquet (consommateur 1) → Lézard (consommateur 2) → Rapace',
         table: {
@@ -169,7 +206,22 @@ export const LESSONS_6EME_SVT = [
             ['Commensalisme', 'Un profite sans nuire à l’autre', 'Le pique-bœuf qui mange les insectes près du troupeau'],
             ['Symbiose', 'Bénéfice réciproque obligatoire', 'Bactéries fixatrices d’azote sur les racines d’arachide']
           ]
-        }
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'N’inverse pas le sens des flèches dans une chaîne alimentaire ! La flèche A → B ne veut pas dire « A mange B », mais « A est mangé par B » (elle indique le trajet de la nourriture).'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s3-homme',
+        title: '2. Réseaux alimentaires et actions de l’Homme',
+        paragraphs: [
+          'Dans la nature, plusieurs chaînes alimentaires se croisent et forment un réseau alimentaire (trophique). Si un maillon disparaît (par exemple les grenouilles d’une mare), les insectes pullulent et les hérons manquent de nourriture.',
+          'L’Homme agit sur ces équilibres : négativement par les feux de brousse, la déforestation ou la pollution plastique des plages ; positivement par le reboisement (Grande Muraille Verte), le tri des déchets et la protection des parcs nationaux (Djoudj, Niokolo-Koba).'
+        ]
       }
     ],
     quiz: [
@@ -213,21 +265,36 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s4-exp',
-        title: '1. Expériences et conditions de la photosynthèse',
+        title: '1. Conditions de production de matière organique (photosynthèse)',
         paragraphs: [
-          'Les plantes vertes possèdent un pigment vert appelé chlorophylle. Grâce à la lumière, leurs feuilles utilisent l’eau et les sels minéraux (puisés par les racines) ainsi que le dioxyde de carbone (CO₂ de l’air) pour fabriquer de la matière organique (amidon) et rejeter du dioxygène (O₂).'
+          'Contrairement aux animaux qui doivent manger d’autres êtres vivants, les plantes vertes fabriquent elles-mêmes leur nourriture (matière organique comme l’amidon) : elles sont dites autotrophes et jouent le rôle de producteurs à la base des chaînes alimentaires.',
+          'Grâce au pigment vert de leurs feuilles (la chlorophylle) et à la lumière du soleil, elles transforment l’eau et les sels minéraux (puisés dans le sol par les racines) ainsi que le dioxyde de carbone (CO₂ absorbé dans l’air) en matière organique, tout en rejetant du dioxygène (O₂).'
         ],
         formula: 'Eau + Sels minéraux + CO₂  —(Lumière + Chlorophylle)→  Matière organique (amidon) + O₂',
         callouts: [
           {
-            type: 'exemple',
-            title: 'Expérience témoin à l’eau iodée',
-            body: 'On place un cache noir sur la moitié d’une feuille exposée au soleil pendant quelques heures, puis on la décolore et on verse de l’eau iodée (jaune-brun).\n• Observation : la partie éclairée devient bleu-violet foncé (présence d’amidon) ; la partie cachée reste jaune (pas d’amidon).\n• Conclusion : la lumière est indispensable à la production d’amidon.'
-          },
-          {
             type: 'definition',
             title: 'Autotrophie et hétérotrophie',
             body: '• Autotrophe : être vivant (plante verte) capable de fabriquer sa propre matière organique à partir d’éléments uniquement minéraux.\n• Hétérotrophe : être vivant (animal, champignon) qui doit consommer la matière organique d’autres êtres vivants.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s4-protocoles',
+        title: '2. Expériences de mise en évidence et interprétation',
+        paragraphs: [
+          'Pour prouver scientifiquement qu’un facteur (lumière, eau, CO₂ ou chlorophylle) est indispensable, on réalise toujours deux montages identiques : un montage témoin (qui possède tous les facteurs) et un montage test où l’on supprime un seul facteur.'
+        ],
+        callouts: [
+          {
+            type: 'exemple',
+            title: 'Expérience témoin à l’eau iodée (rôle de la lumière)',
+            body: 'On place un cache noir sur la moitié d’une feuille exposée au soleil pendant quelques heures, puis on la décolore à l’alcool chaud et on verse de l’eau iodée (jaune-brun).\n• Observation : la partie éclairée devient bleu-violet foncé (présence d’amidon) ; la partie cachée reste jaune (pas d’amidon).\n• Conclusion : la lumière est indispensable à la fabrication d’amidon.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Les plantes vertes ne « mangent » pas de terre : elles absorbent de l’eau et des sels minéraux dissous par les poils absorbants des racines.\n2) Ne confonds pas le gaz absorbé pour la photosynthèse (CO₂) et le gaz rejeté à la lumière (O₂).'
           }
         ]
       }
@@ -273,9 +340,10 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s5-tech',
-        title: '1. Améliorer les récoltes et l’élevage',
+        title: '1. Améliorer les récoltes agricoles',
         paragraphs: [
-          'Pour nourrir une population croissante, les agriculteurs et éleveurs cherchent à augmenter le rendement (quantité produite par hectare ou par animal) tout en préservant les sols.'
+          'Au Sénégal, les rendements de l’agriculture pluviale traditionnelle restent parfois faibles lorsque les pluies sont irrégulières ou que les sols s’appauvrissent. Pour augmenter le rendement (quantité récoltée par hectare) tout en protégeant la terre, on agit sur l’eau, les sels minéraux et le choix des semences.',
+          'L’usage raisonné des engrais (fumier, compost organique ou engrais minéraux NPK), l’irrigation en saison sèche (Niayes, vallée du fleuve Sénégal), la jachère et la rotation des cultures (alterner mil et arachide) permettent de maintenir la fertilité du sol.'
         ],
         table: {
           headers: ['Technique', 'Action sur la plante ou l’animal', 'Exemple au Sénégal'],
@@ -286,6 +354,20 @@ export const LESSONS_6EME_SVT = [
             ['Élevage moderne', 'Soins vétérinaires, alimentation équilibrée, sélection', 'Fermes laitières et aviculture autour de Dakar']
           ]
         }
+      },
+      {
+        id: 'sec-6s5-elevage',
+        title: '2. Élevage traditionnel vs élevage moderne et précautions',
+        paragraphs: [
+          'Dans l’élevage extensif traditionnel, les troupeaux parcourent de longues distances à la recherche d’herbe et d’eau, ce qui donne souvent des animaux maigres et exposés aux maladies. Dans l’élevage intensif ou semi-intensif moderne, les animaux reçoivent un abri propre, des vaccins, une ration alimentaire équilibrée et sont sélectionnés pour leur production (lait, viande, œufs).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes et précautions écologiques',
+            body: '1) Trop d’engrais chimiques ne donne pas de meilleures récoltes : cela brûle les racines et pollue les nappes d’eau.\n2) Le compost et le fumier naturel nourrissent la plante tout en améliorant la structure du sol.'
+          }
+        ]
       }
     ],
     quiz: [
@@ -331,7 +413,8 @@ export const LESSONS_6EME_SVT = [
         id: 'sec-6s6-adapt',
         title: '1. Des organes adaptés à chaque milieu de vie',
         paragraphs: [
-          'Pour chercher leur nourriture ou fuir un danger, les animaux se déplacent. Leurs membres possèdent des formes adaptées au milieu où ils vivent : appui solide sur la terre, grande surface pour pousser l’eau ou l’air.'
+          'Pour chercher leur nourriture, fuir un prédateur ou retrouver un partenaire, les animaux se déplacent. Chaque espèce possède des organes locomoteurs dont la forme et la taille sont adaptées à son milieu : appui sur le sol ferme, appui sur l’eau ou appui sur l’air.',
+          'Par exemple, le thiof possède un corps fuselé et des nageoires souples pour fendre l’eau, le pélican a de grandes ailes portantes et des pattes palmées, tandis que la gazelle a de longues pattes musclées terminées par des sabots pour courir vite.'
         ],
         table: {
           headers: ['Milieu', 'Modes de déplacement', 'Adaptations observées'],
@@ -340,12 +423,20 @@ export const LESSONS_6EME_SVT = [
             ['Aquatique', 'Nage', 'Corps fuselé hydrodynamique, nageoires (poisson) ou pattes palmées (canard, grenouille)'],
             ['Aérien', 'Vol (battu ou plané)', 'Ailes larges et légères (plumes de l’oiseau, membrane de la chauve-souris), os creux légers']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6s6-mecanisme',
+        title: '2. Rôle des os, des articulations, des muscles et du système nerveux',
+        paragraphs: [
+          'Un déplacement n’est pas dû au hasard : le système nerveux (cerveau et nerfs) commande les muscles. Lorsqu’un muscle se contracte (il se raccourcit et durcit), il tire sur les os grâce aux tendons et fait pivoter le membre autour d’une articulation (comme la charnière d’une porte).',
+          'Sur un membre en flexion (comme ton bras qui se plie), deux muscles travaillent en sens inverse (muscles antagonistes) : quand le biceps se contracte, le triceps se relâche.'
+        ],
         callouts: [
           {
-            type: 'propriete',
-            title: 'Comment se produit un mouvement ?',
-            body: 'Chez les vertébrés, les muscles se contractent et tirent sur les os qui pivotent au niveau des articulations.'
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Un muscle ne « pousse » jamais un os : il ne peut que tirer en se contractant ! C’est pourquoi il faut toujours deux muscles opposés pour plier puis tendre un membre.'
           }
         ]
       }
@@ -394,7 +485,8 @@ export const LESSONS_6EME_SVT = [
         title: '1. La cellule : l’unité de base du vivant',
         diagram: 'cellSchema',
         paragraphs: [
-          'En observant au microscope un morceau de peau d’oignon ou un frottis buccal, on découvre que tous les êtres vivants sont formés de minuscules « briques » microscopiques appelées cellules.'
+          'En observant au microscope optique un fin morceau de peau interne d’oignon coloré à l’eau iodée ou un frottis de l’intérieur de la joue, on découvre que tous les êtres vivants sont constitués de minuscules « briques » appelées cellules.',
+          'Les êtres vivants formés d’une seule cellule sont dits unicellulaires (bactéries, levures, amibes) ; ceux formés de milliards de cellules sont dits pluricellulaires (baobab, manguier, élève, poisson).'
         ],
         table: {
           headers: ['Élément de la cellule', 'Cellule animale', 'Cellule végétale (ex. oignon)'],
@@ -403,12 +495,25 @@ export const LESSONS_6EME_SVT = [
             ['Cytoplasme', 'Oui', 'Oui (avec grande vacuole)'],
             ['Noyau', 'Oui', 'Oui']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6s7-div',
+        title: '2. Microscope et multiplication des cellules',
+        paragraphs: [
+          'Un microscope optique grossit l’image grâce à deux lentilles : l’oculaire (où l’on place l’œil) et l’objectif (près de la lame). Le grossissement total vaut : Grossissement oculaire × Grossissement objectif.',
+          'Une cellule ne naît pas de rien : elle provient toujours de la division d’une cellule mère qui donne deux cellules filles. C’est ainsi qu’un être vivant grandit ou cicatrise une blessure.'
+        ],
         callouts: [
           {
             type: 'definition',
             title: 'Division binaire et bourgeonnement',
-            body: 'Une cellule mère se divise pour donner deux cellules filles : c’est la division cellulaire.\n• Chez certains êtres unicellulaires (bactéries, amibe), la cellule se coupe en deux parts égales (division binaire).\n• Chez la levure de boulanger, une petite bosse (bourgeon) grandit puis se détache (bourgeonnement).'
+            body: '• Division binaire : chez les bactéries et l’amibe, la cellule mère s’allonge puis se coupe en deux cellules filles identiques.\n• Bourgeonnement : chez la levure de boulanger, une petite bosse (bourgeon) apparaît sur la cellule mère, grandit et se détache.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne règle jamais la mise au point en descendant brutalement l’objectif vers la lame : tu risques de casser la lamelle !\n2) Le grossissement total se calcule par une MULTIPLICATION (oculaire × objectif), pas une addition.'
           }
         ]
       }
@@ -454,9 +559,24 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s8-germ',
-        title: '1. La graine et la multiplication végétative',
+        title: '1. La graine et les conditions de la germination',
         paragraphs: [
-          'Pour obtenir un nouveau plant de niébé ou d’arachide, on sème une graine. Mais pour le manioc ou la patate douce, les cultivateurs plantent directement un morceau de tige : c’est la multiplication végétative (reproduction sans graine).'
+          'Si l’on ouvre avec précaution une graine de niébé (haricot) trempée dans l’eau pendant une nuit, on observe trois parties : une enveloppe protectrice (le tégument), deux grosses réserves nutritives (les cotylédons) et une miniature de plante (la plantule ou embryon).',
+          'Pour passer de la vie ralentie à une jeune plante (germination), la graine doit être saine et trouver trois conditions extérieures indispensables : de l’eau (humidité), du dioxygène (air) et une température convenable. La lumière n’est pas nécessaire au tout début de la germination, mais elle devient indispensable dès l’apparition des premières feuilles vertes.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Une graine noyée sous trop d’eau ne germe pas (elle pourrit) car elle manque de dioxygène (air) !\n2) Au tout début, la jeune pousse se nourrit des réserves des cotylédons, pas encore de la photosynthèse.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s8-vegetative',
+        title: '2. La multiplication végétative (obtenir une plante sans graine)',
+        paragraphs: [
+          'Chez certaines espèces cultivées au Sénégal (manioc, patate douce, oignon, canne à sucre), les agriculteurs produisent de nouvelles plantes directement à partir d’un organe végétatif (tige, racine, bulbe ou tubercule) : c’est la multiplication végétative. Elle est rapide et donne des plantes exactement identiques à la plante mère.'
         ],
         table: {
           headers: ['Technique', 'Principe', 'Exemple courant au Sénégal'],
@@ -510,9 +630,10 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s9-palu',
-        title: '1. Agent responsable, transmission et prévention',
+        title: '1. Manifestations, agent pathogène et vecteur',
         paragraphs: [
-          'Le paludisme est une maladie fréquente, notamment pendant et après l’hivernage (saison des pluies). Il se manifeste par une forte fièvre, des frissons, des maux de tête, de la fatigue et parfois des vomissements.'
+          'Le paludisme est une maladie parasitaire fréquente au Sénégal, particulièrement pendant et juste après l’hivernage (saison des pluies), lorsque les mares et flaques d’eau favorisent la reproduction des moustiques.',
+          'Il se manifeste par une forte fièvre, des frissons, des sueurs, des maux de tête intenses, des courbatures et parfois des vomissements. Dès ces signes, il faut consulter un poste de santé pour réaliser un Test de Diagnostic Rapide (TDR) et suivre le traitement prescrit jusqu’au bout.'
         ],
         table: {
           headers: ['Élément clé', 'À retenir'],
@@ -526,9 +647,17 @@ export const LESSONS_6EME_SVT = [
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Ne pas confondre agent et vecteur',
-            body: 'Le moustique anophèle femelle n’est pas le microbe : il est le VECTEUR qui transmet le parasite Plasmodium d’une personne malade à une personne saine.'
+            title: 'Erreurs fréquentes — Ne pas confondre agent et vecteur',
+            body: '1) Le moustique anophèle femelle n’est pas le microbe : il est le VECTEUR qui transmet le parasite Plasmodium d’une personne malade à une personne saine.\n2) Le paludisme ne s’attrape pas en mangeant des mangues vertes ni par le soleil : il est toujours transmis par la piqûre d’un anophèle infecté.'
           }
+        ]
+      },
+      {
+        id: 'sec-6s9-prev',
+        title: '2. Cycle de transmission et moyens de lutte',
+        paragraphs: [
+          'Lorsqu’un anophèle femelle pique une personne porteuse du Plasmodium, il aspire le parasite avec le sang, puis l’injecte plus tard à une personne saine lors d’une nouvelle piqûre.',
+          'Pour briser cette chaîne, la lutte combine deux niveaux : se protéger des piqûres la nuit (moustiquaire imprégnée d’insecticide à longue durée d’action, MILDA) et détruire les gîtes larvaires (vider les vieux pneus, boîtes, soucoupes et curer les caniveaux).'
         ]
       }
     ],
@@ -573,15 +702,28 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s10-asc',
-        title: '1. Contamination et prévention de l’ascaridiase',
+        title: '1. L’agent pathogène et ses symptômes',
         paragraphs: [
-          'L’ascaridiase est une maladie parasitaire causée par un ver rond appelé ascaris qui vit dans l’intestin grêle de l’Homme. Elle provoque des douleurs abdominales, des troubles digestifs, une perte d’appétit et parfois un retard de croissance chez l’enfant.'
+          'L’ascaridiase est une maladie parasitaire fréquente causée par un ver rond blanc-rosé appelé ascaris (Ascaris lumbricoides) qui vit dans l’intestin grêle de l’Homme.',
+          'Elle provoque des maux de ventre, des nausées, une perte d’appétit, une fatigue générale et, chez les jeunes enfants non traités, un retard de croissance ou de prise de poids.'
+        ]
+      },
+      {
+        id: 'sec-6s10-cycle',
+        title: '2. Voie de contamination (péril fécal) et prévention',
+        paragraphs: [
+          'Les vers adultes présents dans l’intestin pondent des milliers d’œufs microscopiques évacués dans les selles. Si les selles souillent la terre, les mains ou l’eau d’arrosage, les œufs se retrouvent sur des fruits, des légumes crus ou sous les ongles et sont avalés : c’est la contamination par voie digestive.'
         ],
         callouts: [
           {
             type: 'methode',
-            title: 'Cycle et règles d’hygiène préventive',
-            body: 'Les œufs microscopiques d’ascaris sont rejetés dans les selles et contaminent le sol, l’eau ou les légumes crus.\n• Prévention : se laver les mains au savon avant de manger et après les toilettes ; bien laver les fruits et légumes ; boire de l’eau potable ; utiliser des latrines et faire un déparasitage médical régulier.'
+            title: 'Règles d’hygiène préventive',
+            body: '• Se laver les mains à l’eau propre et au savon avant chaque repas et après les toilettes.\n• Laver soigneusement (et désinfecter si besoin) les fruits et légumes consommés crus.\n• Utiliser des latrines propres et boire de l’eau potable.\n• Effectuer un déparasitage médical régulier prescrit au centre de santé.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'On n’attrape pas l’ascaridiase en mangeant trop de sucre ! Ce sont uniquement les œufs microscopiques d’ascaris avalés avec des mains ou des aliments souillés qui provoquent la maladie.'
           }
         ]
       }
@@ -627,20 +769,30 @@ export const LESSONS_6EME_SVT = [
     sections: [
       {
         id: 'sec-6s11-chol',
-        title: '1. Une urgence liée à l’eau : symptômes, traitement et prévention',
+        title: '1. Agent responsable, symptômes et urgence vitale',
         paragraphs: [
-          'Le choléra est une maladie infectieuse très contagieuse due à une bactérie appelée vibrion cholérique. Il provoque des diarrhées liquides très abondantes (« eau de riz ») et des vomissements entraînant une déshydratation grave en quelques heures.'
+          'Le choléra est une maladie infectieuse très contagieuse due à une bactérie microscopique appelée vibrion cholérique (Vibrio cholerae). Elle se transmet par voie digestive en buvant une eau contaminée ou en mangeant des aliments souillés par des mains sales ou des mouches.',
+          'Elle se manifeste brutalement par des diarrhées aqueuses très abondantes (aspect « eau de riz ») et des vomissements répétés, qui font perdre en quelques heures plusieurs litres d’eau et de sels minéraux (déshydratation aiguë).'
         ],
         callouts: [
           {
             type: 'attention',
             title: 'Urgence vitale — Réhydrater immédiatement',
-            body: 'Le plus grand danger du choléra est la perte rapide d’eau et de sels minéraux : il faut donner immédiatement des sels de réhydratation orale (SRO) et conduire le malade d’urgence au centre de santé.'
-          },
+            body: 'Le danger mortel du choléra est la déshydratation rapide : il faut faire boire immédiatement des Sels de Réhydratation Orale (SRO) et conduire le malade d’urgence au centre de santé.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6s11-prev',
+        title: '2. Mesures d’hygiène et prévention collective',
+        paragraphs: [
+          'La lutte contre le choléra repose avant tout sur l’assainissement et l’hygiène quotidienne : boire uniquement de l’eau potable (eau du robinet, eau bouillie ou traitée à l’eau de Javel selon le dosage sanitaire), se laver les mains au savon, bien cuire les aliments et les protéger des mouches, et utiliser des latrines.'
+        ],
+        callouts: [
           {
-            type: 'methode',
-            title: 'Prévention du choléra',
-            body: 'Boire de l’eau potable (ou traitée par ébullition / eau de Javel dosée), se laver les mains au savon, protéger les aliments des mouches et cuire les aliments.'
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne donne jamais d’anti-diarrhéique sans avis médical et n’attends pas que la fièvre apparaisse (le choléra donne souvent peu ou pas de fièvre) : la priorité absolue est de réhydrater et de consulter.'
           }
         ]
       }
@@ -688,8 +840,8 @@ export const LESSONS_6EME_SVT = [
         id: 'sec-6s12-roches',
         title: '1. Éléments du paysage, roches et érosion',
         paragraphs: [
-          'Entre les falaises volcaniques des Mamelles à Dakar, les dunes de sable du littoral, les plateaux de Thiès et les collines de Kédougou, les paysages du Sénégal sont variés.',
-          'Cette diversité dépend de la nature des roches du sous-sol et de l’action de l’eau et du vent (érosion) qui sculptent le relief au fil du temps.'
+          'Entre les falaises volcaniques des Mamelles à Dakar, les dunes de sable du littoral, les plateaux latéritiques de Thiès et les collines de Kédougou, les paysages du Sénégal sont très variés. Tout paysage associe cinq éléments : le relief, les affleurements rocheux, l’eau, la végétation et les aménagements humains.',
+          'Cette diversité s’explique par les propriétés des roches du sous-sol et par l’action continue des agents d’érosion (pluie, cours d’eau, vagues et vent) qui usent, transportent et déposent les débris rocheux.'
         ],
         table: {
           headers: ['Propriété de la roche', 'Exemple', 'Effet sur le paysage'],
@@ -698,12 +850,25 @@ export const LESSONS_6EME_SVT = [
             ['Roche meuble', 'Sable, argile sèche', 'Facilement emportée par le vent ou le ruissellement (dunes, ravines)'],
             ['Perméable / Imperméable', 'Sable (perméable) / Argile (imperméable)', 'L’eau s’infiltre dans le sable mais stagne ou ruisselle sur l’argile']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6s12-carte',
+        title: '2. Lire le relief sur une carte : les courbes de niveau',
+        paragraphs: [
+          'Pour représenter les collines et les vallées sur une feuille plate (carte topographique), les géographes et géologues utilisent des courbes de niveau, qui relient tous les points situés exactement à la même altitude.',
+          'En comparant l’écartement entre deux courbes voisines, on déduit la pente du terrain : si les courbes sont très rapprochées, la pente est raide (falaise ou colline escarpée) ; si elles sont très espacées, le terrain est presque plat (plaine).'
+        ],
         callouts: [
           {
             type: 'definition',
             title: 'Définition — Courbes de niveau',
-            body: 'Sur une carte topographique, une courbe de niveau relie tous les points situés à la même altitude. Plus les courbes sont serrées, plus la pente est forte ; plus elles sont espacées, plus le terrain est plat.'
+            body: 'Sur une carte topographique, une courbe de niveau relie tous les points situés à la même altitude. L’écart d’altitude constant entre deux courbes successives s’appelle l’équidistance.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas une roche « meuble » (dont les grains ne sont pas soudés, comme le sable) avec une roche « perméable » (qui laisse traverser l’eau). Même si le sable est les deux, l’argile sèche est tendre mais devient imperméable une fois humide !'
           }
         ]
       }

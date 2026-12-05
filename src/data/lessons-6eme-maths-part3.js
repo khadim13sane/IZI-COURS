@@ -36,21 +36,27 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     sections: [
       {
         id: 'sec-6m13-def',
-        title: '1. Droites sécantes, perpendiculaires et parallèles',
+        title: '1. Droites perpendiculaires, parallèles et médiatrice',
         diagram: 'perpParallel',
         paragraphs: [
-          'Sur les fenêtres d’une salle de classe, les barreaux verticaux sont parallèles entre eux et perpendiculaires aux barreaux horizontaux.'
+          'Sur les fenêtres d’une salle de classe ou sur les rails du TER Dakar-Diamniadio, on observe deux situations géométriques essentielles : des droites qui gardent toujours le même écartement (parallèles) et des droites qui se coupent à angle droit (perpendiculaires).',
+          'Par un point donné du plan, il passe une et une seule droite perpendiculaire à une droite donnée (d), et une et une seule droite parallèle à (d).'
         ],
         callouts: [
           {
             type: 'definition',
             title: 'Définitions et notations',
-            body: '• Deux droites perpendiculaires se coupent en formant un angle droit (90°) ; on note (d1) ⊥ (d2).\n• Deux droites parallèles sont deux droites qui n’ont aucun point commun (ou qui sont confondues) ; on note (d1) // (d2).\n• La médiatrice d’un segment [AB] est la droite qui passe par le milieu de [AB] et qui est perpendiculaire à (AB).'
+            body: '• Deux droites perpendiculaires se coupent en formant un angle droit (90°) ; on note (d1) ⊥ (d2).\n• Deux droites parallèles sont deux droites qui n’ont aucun point commun (ou qui sont confondues) ; on note (d1) // (d2).\n• La médiatrice d’un segment [AB] est la droite qui passe par le milieu de [AB] et qui est perpendiculaire à (AB). Tout point de la médiatrice est équidistant de A et de B.'
           },
           {
             type: 'methode',
-            title: 'Consignes de construction (règle et équerre)',
-            body: '• Perpendiculaire passant par A à (d) : pose un côté de l’angle droit de l’équerre le long de (d), fais glisser jusqu’à ce que l’autre côté touche A, puis trace la droite et code l’angle droit.\n• Parallèle passant par A à (d) : pose l’équerre contre (d), appuie la règle contre l’autre côté de l’angle droit (rail), fais glisser l’équerre le long de la règle jusqu’à A, puis trace.'
+            title: 'Construction à l’équerre et au compas',
+            body: '• Perpendiculaire passant par A à (d) avec l’équerre : pose un côté de l’angle droit de l’équerre le long de (d), glisse jusqu’à ce que l’autre côté passe par A, trace et code l’angle droit.\n• Médiatrice (ou perpendiculaire) au compas : pique en A puis en B avec le même écartement (plus grand que la moitié de AB) pour tracer deux arcs qui se coupent en I et J ; la droite (IJ) est la médiatrice de [AB].\n• Parallèle passant par A à (d) : cale l’équerre sur (d), appuie la règle contre l’autre côté (rail fixe), fais glisser l’équerre le long de la règle jusqu’à A, puis trace.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas les symboles ⊥ (perpendiculaire) et // (parallèle).\n2) En traçant une parallèle par glissement, ne laisse pas bouger la règle qui sert de rail.\n3) N’oublie jamais de coder l’angle droit (petit carré) ni les longueurs égales sur le dessin.'
           }
         ]
       },
@@ -58,7 +64,7 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         id: 'sec-6m13-props',
         title: '2. Trois propriétés essentielles pour démontrer',
         paragraphs: [
-          'En géométrie, on ne se contente pas de « voir » sur le dessin : on justifie avec une propriété du cours.'
+          'En géométrie de 6ème, on ne justifie jamais une réponse par « ça se voit sur la figure ». On utilise les données de l’énoncé et une propriété précise du cours.'
         ],
         callouts: [
           {
@@ -68,8 +74,8 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
           },
           {
             type: 'exemple',
-            title: 'Exemple de démonstration rédigée',
-            body: 'On sait que (d1) ⊥ (d) et (d2) ⊥ (d). Que peut-on dire de (d1) et (d2) ?\nRéponse : Comme (d1) et (d2) sont toutes les deux perpendiculaires à la même droite (d), d’après la propriété 1, les droites (d1) et (d2) sont parallèles : (d1) // (d2).'
+            title: 'Exemple résolu — Raisonnement étape par étape',
+            body: 'On sait que (d1) ⊥ (d) et (d2) ⊥ (d). Que peut-on dire de (d1) et (d2) ?\n• Je sais que : (d1) ⊥ (d) et (d2) ⊥ (d).\n• Or : si deux droites sont perpendiculaires à une même troisième droite, alors elles sont parallèles entre elles.\n• Conclusion : (d1) // (d2).'
           }
         ]
       }
@@ -162,10 +168,11 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     sections: [
       {
         id: 'sec-6m14-def',
-        title: '1. Définition et construction par pliage / équerre',
+        title: '1. Définition et construction du symétrique d’une figure',
         diagram: 'symmetryAxis',
         paragraphs: [
-          'Quand on plie une feuille de papier le long d’une droite (d), deux figures symétriques par rapport à (d) se superposent exactement.'
+          'Quand on plie une feuille de papier le long d’une droite (d), deux motifs symétriques par rapport à (d) se superposent exactement, comme les deux ailes d’un papillon ou les motifs symétriques d’un pagne tissé.',
+          'Pour construire le symétrique d’un segment [AB], d’un triangle ABC ou d’un cercle C(O ; R) par rapport à (d), il suffit de construire le symétrique de ses points clés (extrémités A et B, sommets A, B, C, ou centre O) puis de relier ou de retracer le cercle de même rayon R.'
         ],
         callouts: [
           {
@@ -176,7 +183,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
           {
             type: 'methode',
             title: 'Méthode de construction (équerre + compas)',
-            body: '1) Trace la demi-droite perpendiculaire à (d) passant par A ; elle coupe (d) en H.\n2) Au compas (ou à la règle), reporte la longueur AH de l’autre côté de (d) sur cette perpendiculaire : on obtient A’ tel que HA’ = HA.'
+            body: '1) Trace la demi-droite perpendiculaire à (d) passant par A ; elle coupe (d) en H.\n2) Au compas (ou à la règle), reporte la longueur AH de l’autre côté de (d) sur cette perpendiculaire : on obtient A’ tel que HA’ = HA.\n3) Code l’angle droit en H et les deux longueurs égales [AH] et [HA’].'
+          },
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Symétrique d’un cercle',
+            body: 'Soit le cercle C(O ; 3 cm) et une droite (d) ne passant pas par O.\nPour tracer son symétrique C’ :\n1) On construit le symétrique O’ du centre O par rapport à (d).\n2) Comme la symétrie conserve les longueurs, C’ est le cercle de centre O’ et de même rayon 3 cm.'
           }
         ]
       },
@@ -184,18 +196,24 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         id: 'sec-6m14-props',
         title: '2. Propriétés de conservation et axes de symétrie',
         paragraphs: [
-          'La symétrie orthogonale ne déforme pas les figures : elle conserve toutes les mesures géométriques.'
+          'La symétrie orthogonale ne déforme jamais les figures : elle conserve toutes les mesures géométriques (longueurs, angles, alignement, parallélisme, périmètres et aires).'
         ],
+        table: {
+          headers: ['Figure usuelle', 'Nombre d’axes de symétrie', 'Description des axes'],
+          rows: [
+            ['Segment [AB]', '2', 'La médiatrice de [AB] et la droite (AB)'],
+            ['Triangle isocèle', '1', 'La médiatrice de la base (passe par le sommet principal)'],
+            ['Triangle équilatéral', '3', 'Les 3 médiatrices de ses côtés'],
+            ['Rectangle (non carré)', '2', 'Les 2 médiatrices des côtés opposés'],
+            ['Carré', '4', 'Les 2 médiatrices des côtés et les 2 diagonales'],
+            ['Cercle', 'Une infinité', 'Toutes les droites passant par le centre O']
+          ]
+        },
         callouts: [
           {
-            type: 'propriete',
-            title: 'Propriétés de conservation',
-            body: 'La symétrie orthogonale conserve :\n• l’alignement des points ;\n• les longueurs (si [A’B’] est le symétrique de [AB], alors A’B’ = AB) ;\n• les mesures des angles et le parallélisme ;\n• les aires.'
-          },
-          {
             type: 'attention',
-            title: 'Attention — Erreur fréquente',
-            body: 'La symétrie par rapport à une droite oblique ne consiste pas à « décaler horizontalement » le point : le segment [AA’] doit TOUJOURS être perpendiculaire à l’axe (d) !'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Si l’axe (d) est oblique (penché), ne décale pas le point horizontalement : le segment [AA’] doit TOUJOURS être perpendiculaire à (d) !\n2) Les diagonales d’un rectangle non carré ne sont PAS des axes de symétrie (essaie par pliage : les coins ne coïncident pas).'
           }
         ]
       }
@@ -288,17 +306,18 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     sections: [
       {
         id: 'sec-6m15-nature',
-        title: '1. Vocabulaire et classification des angles',
+        title: '1. Vocabulaire, notation et classification des angles',
         diagram: 'anglesTypes',
         paragraphs: [
-          'Un angle est formé par deux demi-droites de même origine, appelée le sommet de l’angle. Dans la notation AÔB (ou ∠AOB), la lettre du milieu O désigne toujours le sommet.'
+          'Quand on ouvre une paire de ciseaux, les deux lames forment un angle dont le sommet est la vis centrale. Plus on ouvre les lames, plus la mesure de l’angle augmente, quelle que soit la longueur des lames.',
+          'Un angle est formé par deux demi-droites [OA) et [OB) de même origine O, appelée le sommet. Dans la notation AÔB (ou BÔA), la lettre du milieu O désigne toujours le sommet.'
         ],
         table: {
           headers: ['Nature de l’angle', 'Mesure en degrés', 'Exemple'],
           rows: [
             ['Angle nul', '0°', 'Les deux demi-droites sont confondues'],
             ['Angle aigu', 'Entre 0° et 90°', '35° ; 60° ; 89°'],
-            ['Angle droit', '90°', 'Angle d’une équerre'],
+            ['Angle droit', '90°', 'Angle d’une équerre (90° = 100 gr)'],
             ['Angle obtus', 'Entre 90° et 180°', '110° ; 135°'],
             ['Angle plat', '180°', 'Les deux côtés forment une droite']
           ]
@@ -307,12 +326,32 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
           {
             type: 'methode',
             title: 'Méthode — Utiliser le rapporteur sans se tromper de graduation',
-            body: '1) Place le centre du rapporteur exactement sur le sommet O.\n2) Aligne le 0° d’une graduation sur le premier côté [OA).\n3) Suis CETTE MÊME graduation (de 0° vers 10°, 20°…) jusqu’au second côté [OB). Vérifie toujours à l’œil si l’angle est aigu (< 90°) ou obtus (> 90°).'
+            body: '1) Place le centre (viseur) du rapporteur exactement sur le sommet O.\n2) Aligne le 0° d’une graduation sur le premier côté [OA).\n3) Suis CETTE MÊME graduation (0°, 10°, 20°…) jusqu’au second côté [OB).\n4) Contrôle à l’œil : si l’angle est aigu, la mesure doit être inférieure à 90° ; s’il est obtus, elle doit être supérieure à 90°.'
           },
           {
-            type: 'definition',
-            title: 'Définition — Bissectrice d’un angle',
-            body: 'La bissectrice d’un angle est la demi-droite qui partage cet angle en deux angles adjacents de même mesure. Si AÔB = 70°, sa bissectrice [OC) forme deux angles de 35° chacun.'
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Lire la mauvaise échelle du rapporteur (par exemple lire 130° au lieu de 50° pour un angle aigu).\n2) Oublier que la lettre centrale désigne le sommet : l’angle ABC a pour sommet B, et non A.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6m15-bissectrice',
+        title: '2. Bissectrice d’un angle et angles particuliers',
+        paragraphs: [
+          'La bissectrice d’un angle est la demi-droite issue du sommet qui partage cet angle en deux angles adjacents de même mesure. Deux angles sont adjacents s’ils ont le même sommet, un côté commun et sont situés de part et d’autre de ce côté commun.',
+          'On peut tracer la bissectrice soit au rapporteur (en divisant la mesure par 2), soit uniquement au compas et à la règle.'
+        ],
+        callouts: [
+          {
+            type: 'methode',
+            title: 'Méthode — Tracer la bissectrice au compas',
+            body: '1) Pique en O (sommet) et trace un arc qui coupe les deux côtés en A et B (OA = OB).\n2) En gardant un écartement suffisant, pique en A puis en B pour tracer deux arcs à l’intérieur de l’angle ; ils se coupent en I.\n3) Trace la demi-droite [OI) : c’est la bissectrice de AÔB.'
+          },
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Calculer avec une bissectrice',
+            body: 'Soit un angle obtus MÔN = 124° et sa bissectrice [OP).\n1) Quelle est la mesure de MÔP ? → MÔP = 124° ÷ 2 = 62°.\n2) Quelle est la nature de MÔP ? → Comme 62° < 90°, MÔP est un angle aigu.'
           }
         ]
       }
@@ -410,7 +449,8 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         id: 'sec-6m16-triangles',
         title: '1. Les triangles et leurs particularités',
         paragraphs: [
-          'Un polygone est une figure fermée limitée par des segments appelés côtés. Un polygone à 3 côtés est un triangle ; à 4 côtés, un quadrilatère.'
+          'Dans l’architecture de nos maisons ou sur les ponts métalliques, le triangle est la forme la plus solide : c’est un polygone à 3 côtés et 3 sommets. Un polygone est une figure plane fermée délimitée par des segments appelés côtés.',
+          'Pour nommer un polygone, on cite ses sommets à la suite en tournant toujours dans le même sens autour de la figure (par exemple ABCD, jamais ACBD si C et B ne se suivent pas).'
         ],
         table: {
           headers: ['Triangle particulier', 'Propriété caractéristique', 'Remarque'],
@@ -433,7 +473,8 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: '2. Quadrilatères usuels et périmètres',
         diagram: 'polygonsSet',
         paragraphs: [
-          'Attention à l’ordre des sommets quand on nomme un quadrilatère ABCD : on tourne toujours autour de la figure dans le même sens !'
+          'Un polygone à 4 côtés est un quadrilatère. Pour comparer le rectangle, le losange, le carré et le parallélogramme, on observe à la fois leurs côtés, leurs angles et leurs diagonales.',
+          'Le périmètre d’un polygone est la somme des longueurs de tous ses côtés.'
         ],
         formula: 'Périmètre rectangle = 2 × (L + l)   |   Périmètre carré = 4 × c',
         callouts: [
@@ -441,6 +482,16 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
             type: 'propriete',
             title: 'Propriétés des quadrilatères',
             body: '• Parallélogramme : côtés opposés parallèles et de même longueur ; diagonales qui se coupent en leur milieu.\n• Rectangle : 4 angles droits ; diagonales de même longueur se coupant en leur milieu.\n• Losange : 4 côtés de même longueur ; diagonales perpendiculaires se coupant en leur milieu.\n• Carré : à la fois rectangle ET losange (4 angles droits et 4 côtés égaux).'
+          },
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Retrouver une dimension à partir du périmètre',
+            body: 'Une cour d’école rectangulaire a un périmètre P = 90 m et une longueur L = 28 m. Quelle est sa largeur l ?\n1) Le demi-périmètre vaut L + l = 90 ÷ 2 = 45 m.\n2) Donc l = 45 − 28 = 17 m. Vérification : 2 × (28 + 17) = 2 × 45 = 90 m.'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas losange et carré : un losange a 4 côtés égaux mais n’a pas forcément d’angles droits.\n2) Pour retrouver la largeur d’un rectangle à partir du périmètre, divise d’abord le périmètre par 2 avant de soustraire la longueur !'
           }
         ]
       }
@@ -532,10 +583,34 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     ],
     sections: [
       {
-        id: 'sec-6m17-formules',
-        title: '1. Unités d’aire et formules à connaître',
+        id: 'sec-6m17-unites',
+        title: '1. Notion d’aire et conversions d’unités',
         paragraphs: [
-          'En agriculture au Sénégal, on mesure souvent la surface d’un champ en hectares (ha) : 1 ha = 1 hm² = 10 000 m². Attention : pour les unités d’aire, on décale la virgule de 2 rangs par unité (et non d’un seul rang).'
+          'L’aire d’une figure mesure l’étendue de sa surface intérieure, à ne pas confondre avec son périmètre (la longueur du contour). L’unité principale est le mètre carré (m²), c’est-à-dire l’aire d’un carré de 1 m de côté.',
+          'En agriculture au Sénégal (par exemple pour les rizières de la vallée du fleuve), on utilise l’hectare (ha) et l’are (a) : 1 ha = 1 hm² = 10 000 m² et 1 a = 1 dam² = 100 m². Dans le tableau des aires, chaque unité comporte deux colonnes : on décale donc la virgule de 2 rangs par saut d’unité.'
+        ],
+        table: {
+          headers: ['Unité', 'Équivalence en m²', 'Exemple concret'],
+          rows: [
+            ['1 km²', '1 000 000 m² (100 ha)', 'Surface d’un quartier ou d’une commune'],
+            ['1 hm² = 1 ha (hectare)', '10 000 m²', 'Un grand champ agricole (100 m × 100 m)'],
+            ['1 dam² = 1 a (are)', '100 m²', 'Une petite parcelle (10 m × 10 m)'],
+            ['1 m²', '1 m² = 100 dm² = 10 000 cm²', 'Surface d’une grande table']
+          ]
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) 1 m² = 100 dm² = 10 000 cm² (deux zéros par saut d’unité, pas un seul !).\n2) Avant de multiplier deux longueurs pour calculer une aire, vérifie toujours qu’elles sont exprimées dans la MÊME unité.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6m17-formules',
+        title: '2. Formules d’aire des figures usuelles',
+        paragraphs: [
+          'Pour calculer l’aire d’une figure complexe, on la découpe en figures simples (rectangles, carrés, triangles) dont on additionne les aires.'
         ],
         table: {
           headers: ['Figure', 'Formule d’aire', 'Exemple'],
@@ -548,9 +623,9 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         },
         callouts: [
           {
-            type: 'attention',
-            title: 'Attention — Deux erreurs classiques',
-            body: '1) 1 m² = 100 dm² = 10 000 cm² (deux zéros par saut d’unité !).\n2) Avant de multiplier deux longueurs pour calculer une aire, vérifie qu’elles sont exprimées dans la MÊME unité.'
+            type: 'exemple',
+            title: 'Exemple résolu — Parcelle composée',
+            body: 'Un jardin maraîcher est formé d’un rectangle de 40 m sur 25 m prolongé par un triangle rectangle dont les côtés perpendiculaires mesurent 25 m et 12 m.\n• Aire du rectangle : A1 = 40 × 25 = 1 000 m².\n• Aire du triangle : A2 = (25 × 12) ÷ 2 = 150 m².\n• Aire totale : A = 1 000 + 150 = 1 150 m² (soit 11,5 ares).'
           }
         ]
       }
@@ -643,10 +718,11 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     sections: [
       {
         id: 'sec-6m18-solides',
-        title: '1. Solides usuels, patrons et volumes',
+        title: '1. Solides usuels et patrons',
         diagram: 'solids3d',
         paragraphs: [
-          'Une boîte de craies (pavé droit), un dé à jouer (cube) ou un fût d’eau (cylindre) sont des solides à trois dimensions : longueur, largeur et hauteur.'
+          'Une boîte de craies (pavé droit), un dé à jouer (cube) ou un fût d’eau (cylindre) sont des solides à trois dimensions : longueur, largeur et hauteur. Contrairement aux figures planes, ils occupent un volume dans l’espace.',
+          'Le patron d’un solide est un dessin à plat qui, une fois découpé et plié selon les arêtes, permet de reconstituer exactement le solide. Le patron d’un cube comporte 6 carrés identiques ; celui d’un cylindre comporte 2 disques de base identiques et 1 rectangle dont la longueur égale le périmètre du cercle de base (2 × π × R).'
         ],
         table: {
           headers: ['Solide', 'Description', 'Formule de volume'],
@@ -656,12 +732,27 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
             ['Cylindre (rayon R, hauteur h)', '2 disques de base parallèles + surface latérale', 'V = π × R² × h']
           ]
         },
-        formula: '1 dm³ = 1 L   |   1 m³ = 1 000 dm³ = 1 000 L',
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Unités de volume',
-            body: 'Dans le tableau des unités de volume, chaque unité comporte 3 chiffres (1 m³ = 1 000 dm³ = 1 000 000 cm³). Retiens surtout l’équivalence très utile : 1 dm³ = 1 litre !'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Dans un patron de cube, ne place pas les 6 carrés n’importe comment : deux faces opposées ne doivent pas se chevaucher au pliage.\n2) Pour calculer un volume, exprime toujours L, l et h dans la MÊME unité avant de multiplier !'
+          }
+        ]
+      },
+      {
+        id: 'sec-6m18-volumes',
+        title: '2. Calcul de volumes et conversions (m³, dm³, L)',
+        paragraphs: [
+          'Le volume mesure la place occupée par un solide. L’unité principale est le mètre cube (m³). Dans le tableau des volumes, chaque unité comporte 3 colonnes : 1 m³ = 1 000 dm³ = 1 000 000 cm³.',
+          'Pour les liquides et les capacités, on utilise l’équivalence fondamentale : 1 dm³ = 1 litre (L) et 1 m³ = 1 000 L.'
+        ],
+        formula: '1 dm³ = 1 L   |   1 m³ = 1 000 dm³ = 1 000 L',
+        callouts: [
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Réservoir d’eau scolaire',
+            body: 'Un château d’eau cylindrique de rayon R = 1 m et de hauteur h = 2,5 m alimente une école.\n• Volume en m³ : V = π × R² × h ≈ 3,14 × 1 × 1 × 2,5 = 7,85 m³.\n• Capacité en litres : 7,85 × 1 000 = 7 850 litres.'
           }
         ]
       }
@@ -753,11 +844,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     ],
     sections: [
       {
-        id: 'sec-6m19-globe',
-        title: '1. Sphère, parallèles, méridiens et coordonnées géographiques',
+        id: 'sec-6m19-sphere-boule',
+        title: '1. Sphère, boule et grands repères du globe',
         diagram: 'globeCoords',
         paragraphs: [
-          'La Terre est modélisée par une sphère. Pour repérer exactement une ville comme Dakar, Saint-Louis ou Tambacounda sur le globe, on utilise un quadrillage formé de cercles : les parallèles et les méridiens.'
+          'Un ballon de football vide modélise une sphère (seulement l’enveloppe extérieure), tandis qu’une orange pleine modélise une boule (l’enveloppe et tout l’intérieur). La sphère de centre O et de rayon R est l’ensemble des points M de l’espace tels que OM = R.',
+          'La Terre est modélisée par une sphère tournant autour de l’axe reliant le pôle Nord (N) au pôle Sud (S). À mi-chemin entre les deux pôles se trouve un grand cercle appelé l’Équateur, qui partage le globe en hémisphère Nord et hémisphère Sud.'
         ],
         table: {
           headers: ['Repère sur le globe', 'Origine (0°)', 'Direction / Mesure'],
@@ -768,14 +860,24 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         },
         callouts: [
           {
-            type: 'exemple',
-            title: 'Exemple au Sénégal — Coordonnées approchées de Dakar',
-            body: 'Dakar se situe dans l’hémisphère Nord et à l’Ouest du méridien de Greenwich : environ 14,7° Nord et 17,4° Ouest.\nLe Sénégal est donc entièrement situé entre les latitudes Nord (environ 12° N à 16,7° N) et les longitudes Ouest (environ 11,3° O à 17,5° O).'
-          },
-          {
             type: 'attention',
-            title: 'Attention — Ne pas confondre',
-            body: '• Un parallèle est un cercle parallèle à l’équateur : il donne la LATITUDE (Nord ou Sud).\n• Un méridien est un demi-cercle reliant le pôle Nord au pôle Sud : il donne la LONGITUDE (Est ou Ouest).'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Un parallèle est un cercle parallèle à l’équateur : il mesure la LATITUDE (Nord ou Sud).\n2) Un méridien est un demi-cercle reliant le pôle Nord au pôle Sud : il mesure la LONGITUDE (Est ou Ouest).\n3) On écrit toujours la latitude en premier, puis la longitude.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6m19-coordonnees',
+        title: '2. Lire et placer des coordonnées géographiques au Sénégal',
+        paragraphs: [
+          'Pour repérer précisément un port, un aéroport ou une ville comme Dakar, Saint-Louis ou Ziguinchor sur une carte ou un GPS, on donne deux nombres appelés coordonnées géographiques : sa latitude (degré Nord ou Sud) et sa longitude (degré Est ou Ouest).',
+          'Tout le Sénégal se trouve au nord de l’Équateur (hémisphère Nord) et à l’ouest du méridien de Greenwich.'
+        ],
+        callouts: [
+          {
+            type: 'exemple',
+            title: 'Exemple résolu — Situer Dakar et Saint-Louis',
+            body: '• Dakar : environ 14,7° N ; 17,4° O.\n• Saint-Louis : environ 16,0° N ; 16,5° O.\nOn remarque que Saint-Louis a une latitude plus grande (16,0° N > 14,7° N) : elle est donc située plus au Nord que Dakar.'
           }
         ]
       }

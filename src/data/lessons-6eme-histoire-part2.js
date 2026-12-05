@@ -36,6 +36,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
           'En Asie occidentale, dans une région fertile en forme de croissant (le Croissant fertile), deux grands fleuves — le Tigre et l’Euphrate — favorisent l’agriculture irriguée dès l’Antiquité : c’est la Mésopotamie (actuel Irak).',
           'Vers 3 300 av. J.-C., les Sumériens inventent l’écriture cunéiforme (en forme de coins, gravée sur des tablettes d’argile). Plus tard, le roi de Babylone Hammourabi fait graver l’un des plus anciens codes de lois écrits de l’histoire (Code d’Hammourabi).'
         ]
+      },
+      {
+        id: 'sec-6h13-soc',
+        title: '2. Cités-États, ziggourats et vie quotidienne en Mésopotamie',
+        paragraphs: [
+          'La Mésopotamie est divisée en cités-États rivales (Ur, Uruk, Lagash, Babylone) dirigées chacune par un roi qui rend la justice et entretient les canaux d’irrigation. Au cœur de la ville se dresse la ziggourat, immense temple à étages dédié au dieu protecteur de la cité.',
+          'Les astronomes et mathématiciens mésopotamiens nous ont légué la division du cercle en 360 degrés et de l’heure en 60 minutes.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas les hiéroglyphes (Égypte, sur papyrus) avec l’écriture cunéiforme (Mésopotamie, sur tablettes d’argile).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -82,6 +97,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
         paragraphs: [
           'Située sur la côte orientale de la Méditerranée (région de Canaan / Palestine), cette terre étroite relie l’Afrique (Égypte) à l’Asie (Mésopotamie).',
           'Deux héritages essentiels en sont issus : les Phéniciens (au nord, sur la côte) diffusent le premier alphabet simple de 22 lettres (ancêtre de nos alphabets actuels), et les Hébreux développent le judaïsme, première grande religion monothéiste (croyance en un Dieu unique), autour de Jérusalem.'
+        ]
+      },
+      {
+        id: 'sec-6h14-hebreux',
+        title: '2. L’histoire des Hébreux et l’impact de l’alphabet phénicien',
+        paragraphs: [
+          'Vers le Xe siècle av. J.-C., sous les rois David et Salomon, Jérusalem devient la capitale politique et religieuse des Hébreux avec la construction du premier Temple. Les textes sacrés et les récits historiques sont rassemblés dans la Bible hébraïque (Torah).',
+          'Parallèlement, les cités phéniciennes (Tyr, Sidon, Byblos) sillonnent la Méditerranée et transmettent aux Grecs leur alphabet de 22 consonnes, rendant la lecture et l’écriture beaucoup plus accessibles.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas polythéisme (plusieurs dieux, comme en Égypte ou en Mésopotamie) et monothéisme (un seul Dieu, chez les Hébreux).'
+          }
         ]
       }
     ],
@@ -137,6 +167,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
             ['Islam', 'Le Coran', 'La mosquée']
           ]
         }
+      },
+      {
+        id: 'sec-6h15-dialogue',
+        title: '2. Méthode d’enquête et valeurs communes',
+        paragraphs: [
+          'Pour mener une enquête sérieuse en classe, on formule une question précise, on interroge des documents fiables (cartes, frises, textes reconnus) et on compare les points de vue avec objectivité.',
+          'Les trois religions monothéistes partagent la foi en un Dieu unique créateur, la référence au patriarche Abraham (Ibrahim) et des valeurs morales communes (justice, solidarité, respect d’autrui), très vivantes dans la société sénégalaise.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'En histoire, on étudie les religions de façon objective en distinguant les faits datés (lieux, textes, monuments) des croyances propres à chaque communauté.'
+          }
+        ]
       }
     ],
     quiz: [
@@ -185,6 +230,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
           'En Grèce antique, le relief montagneux sépare les plaines : les Grecs ne forment pas un seul royaume uni, mais des centaines de cités indépendantes (Athènes, Sparte, Thèbes, Corinthe) ayant chacune leurs lois et leur armée. Ils parlent toutefois la même langue et partagent les mêmes dieux et fêtes (Jeux olympiques).',
           'À l’époque classique (Ve siècle av. J.-C.), Athènes invente la démocratie (le pouvoir aux citoyens) tandis que Sparte privilégie la discipline militaire. Au IVe siècle av. J.-C., Alexandre le Grand conquiert un immense empire jusqu’en Égypte et en Inde : c’est l’époque hellénistique.'
         ]
+      },
+      {
+        id: 'sec-6h16-periodes',
+        title: '2. Les trois grandes périodes et la démocratie athénienne',
+        paragraphs: [
+          'On divise l’histoire grecque antique en trois époques : archaïque (VIIIe–VIe s. av. J.-C., formation des cités et colonies), classique (Ve–IVe s. av. J.-C., apogée d’Athènes) et hellénistique (323–30 av. J.-C., royaumes issus des conquêtes d’Alexandre le Grand).',
+          'À Athènes, les citoyens se réunissent sur la colline de la Pnyx (l’Ecclésia) pour voter les lois. Toutefois, cette démocratie reste limitée : les femmes, les étrangers (métèques) et les esclaves ne sont pas citoyens.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Dans la démocratie athénienne antique, tout le monde ne votait pas : seuls les hommes libres nés de père et de mère athéniens étaient citoyens !'
+          }
+        ]
       }
     ],
     quiz: [
@@ -231,6 +291,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
         paragraphs: [
           'Les Grecs vénéraient de nombreux dieux (polythéisme) censés vivre sur le mont Olympe : Zeus (roi des dieux), Athéna (sagesse et protectrice d’Athènes), Poséidon (mer), Apollon (arts et lumière). Tous les quatre ans, une trêve sacrée arrêtait les guerres pour célébrer les Jeux olympiques à Olympie.',
           'La Grèce a aussi posé les bases du théâtre (tragédie et comédie), de la philosophie (recherche de la sagesse par la raison avec Socrate, Platon, Aristote) et des sciences démonstratives (Pythagore, Thalès, Euclide, Archimède, Hippocrate).'
+        ]
+      },
+      {
+        id: 'sec-6h17-arts',
+        title: '2. Héritage architectural et vie culturelle',
+        paragraphs: [
+          'Sur l’Acropole d’Athènes se dresse le Parthénon, temple de marbre dédié à Athéna, symbole de l’architecture grecque à colonnes (styles dorique, ionique et corinthien).',
+          'En outre, les grands poèmes d’Homère (l’Iliade et l’Odyssée) et la méthode scientifique fondée sur la démonstration et l’observation (Hippocrate en médecine) influencent encore le monde actuel.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Les Jeux olympiques antiques avaient d’abord un caractère religieux en l’honneur de Zeus à Olympie, et imposaient une trêve sacrée entre les cités grecques.'
+          }
         ]
       }
     ],
@@ -280,6 +355,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
           'Selon la légende, Rome est fondée en 753 av. J.-C. par Romulus sur les bords du Tibre, en Italie. D’abord gouvernée par des rois (Royauté), Rome devient une République en 509 av. J.-C. : le pouvoir est exercé par le Sénat et des magistrats élus (les consuls).',
           'Grâce à ses légions disciplinées, Rome conquiert toute l’Italie, bat Carthage et domine tout le bassin méditerranéen. Après les guerres civiles et l’assassinat de Jules César, son fils adoptif Auguste devient le premier empereur en 27 av. J.-C. : c’est le début de l’Empire romain.'
         ]
+      },
+      {
+        id: 'sec-6h18-institutions',
+        title: '2. L’organisation politique : de la République à l’Empire',
+        paragraphs: [
+          'Sous la République (509–27 av. J.-C.), les citoyens élisent des magistrats (dont deux consuls qui dirigent l’armée pour un an), mais le Sénat détient le véritable pouvoir politique et financier.',
+          'Sous l’Empire, Auguste et ses successeurs concentrent tous les pouvoirs (commandement suprême des armées, lois, justice, religion), tout en conservant les apparences des anciennes institutions républicaines.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Jules César a été dictateur à vie sous la fin de la République, mais il n’a jamais porté le titre d’empereur : le premier empereur romain est Auguste en 27 av. J.-C. !'
+          }
+        ]
       }
     ],
     quiz: [
@@ -326,6 +416,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
         paragraphs: [
           'Pendant deux siècles (Ier et IIe siècles ap. J.-C.), l’Empire connaît la « Pax Romana » : la paix intérieure favorise le commerce sur un immense réseau de routes pavées (« tous les chemins mènent à Rome »).',
           'Les provinces — notamment en Afrique du Nord (Volubilis, Timgad, El Jem) — adoptent peu à peu la langue latine, le droit romain et le mode de vie urbain (forum, thermes, aqueducs apportant l’eau, amphithéâtres). C’est la romanisation.'
+        ]
+      },
+      {
+        id: 'sec-6h19-citoyennete',
+        title: '2. Citoyenneté romaine et vie dans les provinces africaines',
+        paragraphs: [
+          'En 212 ap. J.-C., l’édit de Caracalla accorde la citoyenneté romaine à tous les hommes libres de l’Empire, renforçant l’unité juridique et politique autour du droit romain.',
+          'En Afrique du Nord romaine, de grandes cités comme Carthage reconstruite, Leptis Magna ou Timgad prospèrent grâce au blé et à l’huile d’olive, et donnent à Rome des écrivains, des juristes et même un empereur (Septime Sévère).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'La romanisation ne supprime pas toutes les cultures locales : les populations d’Afrique du Nord adoptent le latin et les monuments romains tout en conservant souvent leurs langues et traditions locales.'
+          }
         ]
       }
     ],
@@ -375,6 +480,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
           'Né en Palestine au Ier siècle autour de l’enseignement de Jésus de Nazareth, le christianisme est une religion monothéiste prêchant l’amour du prochain et le salut. Les apôtres (comme Pierre et Paul) le diffusent le long des routes et ports de l’Empire romain.',
           'Refusant d’adorer l’empereur comme un dieu, les premiers chrétiens sont parfois persécutés. Mais en 313, l’empereur Constantin autorise le christianisme (édit de Milan). En 392, Théodose en fait la religion officielle de l’Empire romain.'
         ]
+      },
+      {
+        id: 'sec-6h20-eglise',
+        title: '2. Organisation des communautés et rôle de l’Afrique romaine',
+        paragraphs: [
+          'Les communautés chrétiennes s’organisent dans les villes autour d’un évêque et se réunissent dans des basiliques pour lire les Évangiles (Nouveau Testament). En Afrique du Nord, des penseurs majeurs comme saint Augustin, évêque d’Hippone, marquent durablement la pensée chrétienne.',
+          'À partir du IVe siècle, l’Église joue un rôle central dans la société et la culture de tout le monde méditerranéen.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas l’édit de Milan en 313 (qui autorise la liberté de culte) et la décision de Théodose en 392 (qui fait du christianisme la seule religion officielle).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -423,6 +543,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
         paragraphs: [
           'En 395, l’immense Empire romain est divisé en deux : l’Empire romain d’Occident (capitale Rome/Ravenne) et l’Empire romain d’Orient (capitale Constantinople, qui survivra encore mille ans).',
           'Affaibli par des crises politiques et économiques, l’Empire d’Occident subit les migrations et invasions de peuples venus de l’Est (Wisigoths, Francs, Huns, Vandales). Les Vandales traversent même la Méditerranée et fondent un royaume en Afrique du Nord (Carthage). En 476 ap. J.-C., le dernier empereur d’Occident est déposé : cette date marque la fin de l’Antiquité et le début du Moyen Âge.'
+        ]
+      },
+      {
+        id: 'sec-6h21-bilan',
+        title: '2. Bilan : un monde méditerranéen transformé',
+        paragraphs: [
+          'Si Rome perd son autorité politique en Occident au profit de royaumes germaniques (Francs en Gaule, Wisigoths en Espagne, Vandales en Afrique du Nord), l’héritage romain ne disparaît pas : le latin évolue vers nos langues modernes et le christianisme reste solidement implanté.',
+          'De son côté, l’Empire romain d’Orient (Empire byzantin) conserve sa capitale Constantinople jusqu’en 1453.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'En 476, ce n’est PAS tout l’Empire romain qui disparaît : seul l’Empire d’Occident s’effondre, tandis que l’Empire romain d’Orient survit encore près de 1 000 ans.'
+          }
         ]
       }
     ],
@@ -476,6 +611,21 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
             type: 'methode',
             title: 'Les 4 étapes d’un exposé réussi',
             body: '1) Chercher : lire son manuel, un livre du CDI ou des fiches fiables et noter ses sources.\n2) Organiser : faire un plan court (Introduction → 2 ou 3 idées → Conclusion).\n3) Illustrer : préparer une grande carte, une frise chronologique ou 2 images légendées.\n4) Présenter à l’oral : parler fort et calmement, regarder ses camarades et expliquer les mots difficiles.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6h22-grille',
+        title: '2. Exemple de plan et critères d’évaluation orale',
+        paragraphs: [
+          'Un bon exposé de 6ème dure environ 5 à 8 minutes et suit un plan clair : une introduction qui présente le sujet et sa localisation (où ? quand ?), deux parties illustrées par des exemples datés, et une conclusion qui résume l’essentiel.',
+          'À la fin, on répond calmement aux questions de la classe et on cite les livres ou sites utilisés.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'N’écris pas de longs paragraphes sur ta fiche pour les lire mot à mot tête baissée : note seulement des mots-clés, des dates et des noms propres pour garder le contact avec tes camarades.'
           }
         ]
       }

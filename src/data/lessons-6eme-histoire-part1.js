@@ -52,6 +52,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             body: '• Si l’année finit par 00 (ex. 1900), le siècle est le nombre des centaines : 19e siècle.\n• Sinon, prends le nombre des centaines et ajoute 1 : en 2026 → 20 + 1 = 21e siècle ; en 1960 → 19 + 1 = 20e siècle.'
           }
         ]
+      },
+      {
+        id: 'sec-6h1-frise',
+        title: '2. Lire une frise chronologique et distinguer faits et hypothèses',
+        paragraphs: [
+          'Sur une frise chronologique, le temps s’écoule de gauche à droite : les dates avant Jésus-Christ (av. J.-C.) décroissent jusqu’à l’an 1 (exemple : 3 000 av. J.-C. est plus ancien que 500 av. J.-C.), puis les dates après J.-C. augmentent.',
+          'L’historien croise plusieurs sources pour distinguer un fait établi (prouvé par des archives ou des fouilles datées) d’une légende ou d’une hypothèse qui reste à confirmer.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Avant J.-C., plus le nombre est grand, plus la date est ancienne : 1 500 av. J.-C. est AVANT 800 av. J.-C. !\n2) L’année 1900 appartient au XIXe siècle (et non au XXe siècle, qui commence en 1901).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -107,6 +122,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             ['Protohistoire (Âge des métaux)', 'Transition avant l’écriture locale', 'Travail du cuivre, du bronze, puis du fer']
           ]
         }
+      },
+      {
+        id: 'sec-6h2-revolution',
+        title: '2. Du mode de vie nomade au village néolithique',
+        paragraphs: [
+          'Pendant le Paléolithique, les groupes humains sont nomades : ils suivent le gibier et récoltent des fruits sauvages tout en s’abritant sous des grottes ou des campements légers. La maîtrise du feu (cuisson, chauffage, protection) constitue un progrès décisif.',
+          'Au Néolithique, en cultivant des céréales et en domestiquant des animaux, l’Homme devient producteur de sa nourriture et s’installe durablement dans des villages (sédentarisation). La protohistoire fait ensuite le lien grâce à la métallurgie du cuivre, du bronze et du fer.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas Paléolithique (pierre taillée par éclats, vie nomade) et Néolithique (pierre polie, agriculture, élevage, villages sédentaires).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -160,6 +190,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             type: 'retenir',
             title: 'À retenir',
             body: 'L’Afrique est le continent où l’humanité est apparue et s’est d’abord développée avant de peupler les autres continents.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6h3-tech',
+        title: '2. Outils, art rupestre et transformations du Néolithique africain',
+        paragraphs: [
+          'Les archéologues datent les couches de terrain où se trouvent les outils (galets aménagés de l’Oldowayen, bifaces de l’Acheuléen) afin de reconstituer les progrès techniques sans inventer de récits.',
+          'Entre 8 000 et 3 000 av. J.-C., le Sahara humide abrite des pêcheurs, des éleveurs de bovins et des agriculteurs qui modèlent la céramique et gravent des scènes de vie sur les rochers (Tassili, Ennedi).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Le Sahara n’a pas toujours été un désert : les peintures rupestres de troupeaux et de girafes sont des preuves matérielles d’un Sahara autrefois humide et verdoyant.'
           }
         ]
       }
@@ -217,6 +262,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             ['Tumulus (mbanaar)', 'Centre et Nord du Sénégal', 'Tertres de terre recouvrant des tombes anciennes']
           ]
         }
+      },
+      {
+        id: 'sec-6h4-patrimoine',
+        title: '2. Ce que révèlent ces vestiges sur les sociétés anciennes',
+        paragraphs: [
+          'La présence d’outils en fer, de perles, de poteries décorées et de tombes monumentales sous les cercles mégalithiques de Sénégambie prouve l’existence de sociétés déjà hiérarchisées, dotées d’artisans spécialisés et de rites funéraires organisés il y a plus de mille ans.',
+          'Classés au patrimoine mondial de l’UNESCO, les sites de Sine Ngayène et de Wanar, tout comme les amas coquilliers du Saloum, doivent être protégés contre le pillage et les dégradations.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Les amas coquilliers du Saloum ne sont pas de simples tas naturels déposés par la mer : ce sont des constructions humaines accumulées pendant des siècles autour d’habitats et de sépultures.'
+          }
+        ]
       }
     ],
     quiz: [
@@ -269,6 +329,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             type: 'methode',
             title: 'Plan d’un compte rendu de visite',
             body: '1) Présentation : date, lieu visité, nom du guide ou du professeur.\n2) Objets ou vestiges observés : nature, matière (pierre, terre cuite, fer), époque estimée, provenance.\n3) Ce que j’ai appris et apprécié : lien avec la leçon d’histoire.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6h5-grille',
+        title: '2. Grille d’observation et attitude sur le terrain',
+        paragraphs: [
+          'Sur un site préhistorique (comme Tiémassas ou Sine Ngayène) ou dans une salle de musée, chaque objet porte une étiquette indiquant sa provenance, son matériau et sa datation approximative.',
+          'Observer en silence, poser des questions précises au conservateur ou au guide et ne jamais ramasser ni déplacer un vestige sans autorisation permet de préserver le patrimoine pour les générations futures.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Un compte rendu de visite n’est pas une liste de courses : il faut décrire précisément au moins un ou deux objets vus et expliquer ce qu’ils nous apprennent sur le passé.'
           }
         ]
       }
@@ -327,6 +402,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             ['Nouvel Empire', 'v. 1550 – 1070 av. J.-C.', 'Apogée militaire et culturelle (Hatchepsout, Toutânkhamon, Ramsès II)']
           ]
         }
+      },
+      {
+        id: 'sec-6h6-espace',
+        title: '2. Maîtriser les crues du Nil et organiser le royaume',
+        paragraphs: [
+          'Les paysans égyptiens creusent des canaux d’irrigation et utilisent le chadouf (balancier à seau) pour arroser les terres même lorsque le niveau du Nil baisse.',
+          'Entre les trois grands empires, l’Égypte connaît des périodes de troubles (« périodes intermédiaires ») mais l’unité du royaume autour du Nil assure à cette civilisation africaine près de trois millénaires d’histoire.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Sur la carte, la Haute-Égypte est au SUD et la Basse-Égypte est au NORD (delta), car le Nil coule du sud vers le nord !'
+          }
+        ]
       }
     ],
     quiz: [
@@ -382,6 +472,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             body: 'Les Égyptiens ont développé le calendrier solaire de 365 jours, l’arpentage (géométrie pour retracer les champs après la crue du Nil) et des connaissances avancées en médecine.'
           }
         ]
+      },
+      {
+        id: 'sec-6h7-au-dela',
+        title: '2. Culte des morts, jugement de l’âme et pyramide sociale',
+        paragraphs: [
+          'Selon la croyance égyptienne, après la mort, l’âme est jugée devant Osiris lors de la pesée du cœur face à la plume de Maât (déesse de la vérité et de la justice). Pour accéder à la vie éternelle, le corps doit être conservé par la momification et déposé dans un tombeau (mastaba, pyramide ou hypogée dans la Vallée des Rois).',
+          'La société reste très inégalitaire : une minorité instruite (prêtres, hauts fonctionnaires, scribes) encadre le travail des paysans qui cultivent la terre et participent aux grands chantiers royaux pendant la saison des crues.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Les hiéroglyphes ne servaient pas seulement à décorer : c’était une véritable écriture combinant signes-images et signes-sons, déchiffrée en 1822 grâce à la pierre de Rosette.'
+          }
+        ]
       }
     ],
     quiz: [
@@ -429,6 +534,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
         paragraphs: [
           'Au sud de l’Égypte (entre la 1re et la 6e cataracte du Nil, dans l’actuel Soudan) s’est développée la brillante civilisation de Nubie, aussi appelée royaume de Koush. Riche en or, en ivoire, en ébène et en bétail, la Nubie a entretenu à la fois des échanges commerciaux et des rivalités avec l’Égypte.',
           'Au VIIIe siècle av. J.-C., les rois nubiens de Napata (comme Piânkhy et Taharqa) conquièrent l’Égypte et forment la XXVe dynastie (« pharaons noirs »). Plus tard, la capitale se déplace à Méroé, qui devient un grand centre de fabrication du fer et développe sa propre écriture méroïtique.'
+        ]
+      },
+      {
+        id: 'sec-6h8-meroe',
+        title: '2. Originalité de la civilisation méroïtique et héritage',
+        paragraphs: [
+          'Si la Nubie emprunte d’abord certains modèles à l’Égypte (pyramides plus étroites et pointues, culte d’Amon), elle affirme son identité propre à Méroé : culte du dieu lion Apédémak, rôle politique exceptionnel des reines mères (les Candaces) et maîtrise précoce de la sidérurgie.',
+          'Les nombreux vestiges de hauts-fourneaux retrouvés autour de Méroé témoignent de l’importance du fer pour l’agriculture, l’artisanat et l’armement.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'La Nubie n’était pas une simple province soumise à l’Égypte : à plusieurs reprises, et notamment sous la XXVe dynastie, ce sont les rois de Koush qui ont dirigé l’Égypte entière !'
+          }
         ]
       }
     ],
@@ -478,6 +598,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
           'Dans les hauts plateaux de la Corne de l’Afrique, le royaume d’Axoum s’épanouit du Ier au VIIe siècle de notre ère. Grâce au port d’Adoulis sur la mer Rouge, Axoum commerce avec l’Égypte, le monde méditerranéen, l’Arabie et l’Inde (ivoire, or, encens).',
           'Preuve de sa puissance, Axoum frappe sa propre monnaie en or, argent et bronze, élève de grandes stèles sculptées en pierre et utilise l’écriture guèze. Au IVe siècle, le roi Ezana adopte le christianisme comme religion officielle du royaume.'
         ]
+      },
+      {
+        id: 'sec-6h9-heritage',
+        title: '2. Rayonnement religieux, écriture et monuments d’Axoum',
+        paragraphs: [
+          'Sous l’impulsion du roi Ezana au IVe siècle, le christianisme s’enracine durablement dans les hauts plateaux éthiopiens, donnant naissance à une tradition culturelle et religieuse originale qui marque encore l’Éthiopie moderne.',
+          'Les inscriptions royales gravées en guèze, en sabéen et en grec sur les stèles d’Axoum montrent l’ouverture de ce royaume africain aux échanges internationaux entre mer Rouge, vallée du Nil et océan Indien.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas Axoum (en Éthiopie/Érythrée, sur la mer Rouge, christianisé au IVe siècle) avec la Nubie de Méroé (au Soudan, le long du Nil).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -526,6 +661,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
           'Malgré la désertification progressive du Sahara, l’Afrique du Nord-Est (Égypte, Nubie, Éthiopie) est restée reliée à l’Afrique centrale et occidentale par la vallée du Nil, les oasis et les pistes caravanières.',
           'Des hommes ont migré, des produits ont circulé (or, ivoire, sel, tissus, objets en métal) et des techniques essentielles comme la métallurgie du fer (Nok au Nigeria, Méroé au Soudan) et certaines pratiques agricoles et culturelles se sont diffusées.'
         ]
+      },
+      {
+        id: 'sec-6h10-preuves',
+        title: '2. Des parentés culturelles et techniques prouvées par l’archéologie',
+        paragraphs: [
+          'L’introduction du dromadaire dans le Sahara à la fin de l’Antiquité accélère encore les échanges caravaniers entre l’Afrique du Nord, la vallée du Nil et l’Afrique de l’Ouest.',
+          'Sur le plan culturel, de nombreux chercheurs soulignent les échanges anciens entre la vallée du Nil et le reste du continent (techniques agricoles, travail des métaux, traditions artistiques), tout en distinguant toujours les faits attestés par l’archéologie des hypothèses encore discutées.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Le désert du Sahara n’a jamais été un mur infranchissable : les oasis, les pistes et la vallée du Nil ont toujours permis aux hommes, aux biens et aux savoirs de circuler.'
+          }
+        ]
       }
     ],
     quiz: [
@@ -573,6 +723,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
         paragraphs: [
           'Fondée vers 814 av. J.-C. par des navigateurs phéniciens menés selon la légende par la princesse Élissa (Didon), Carthage devient la plus grande puissance maritime et marchande de la Méditerranée occidentale. Ses navigateurs explorent même la côte atlantique de l’Afrique (périple d’Hannon).',
           'Sa richesse provoque la rivalité de Rome : trois guerres (« guerres puniques ») opposent les deux cités. Malgré les exploits du général carthaginois Hannibal, Rome l’emporte et détruit Carthage en 146 av. J.-C.'
+        ]
+      },
+      {
+        id: 'sec-6h11-soc',
+        title: '2. Organisation de Carthage et bilan des guerres puniques',
+        paragraphs: [
+          'Carthage est une république marchande dirigée par deux magistrats annuels (les suffètes) et un Sénat composé de riches armateurs et négociants. Ses ports (militaire et commercial) abritaient une puissante flotte de guerre et de commerce.',
+          'Après la destruction de 146 av. J.-C., Rome transforme le territoire carthaginois en province d’Afrique (« Africa »), qui devient l’un des principaux greniers à blé et à huile d’olive de l’Empire romain.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne confonds pas 814 av. J.-C. (fondation de Carthage) et 146 av. J.-C. (sa destruction par Rome). Comme ce sont des dates avant J.-C., 814 est bien plus ancien que 146.'
+          }
         ]
       }
     ],
@@ -626,6 +791,21 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
             type: 'methode',
             title: 'Méthode d’analyse de document',
             body: '1) PRÉSENTER : Nature du document (texte, photo de monument, carte), auteur, date, sujet.\n2) ANALYSER / DÉCRIRE : Relever les éléments importants (mots-clés du texte ou détails de l’image).\n3) EXPLIQUER : Relier ces observations au cours pour montrer ce que le document nous apprend sur l’époque.'
+          }
+        ]
+      },
+      {
+        id: 'sec-6h12-exemple',
+        title: '2. Exemple guidé : analyser un texte sur le Nil',
+        paragraphs: [
+          'Soit l’extrait d’Hérodote (Ve siècle av. J.-C.) : « Quand le Nil déborde, seules les villes émergent au-dessus de l’eau, semblables à des îles. »',
+          '• Présentation : extrait d’un récit de voyage historique écrit par le Grec Hérodote au Ve siècle av. J.-C. sur l’Égypte.\n• Analyse et explication : le texte décrit la crue annuelle du Nil qui inonde la vallée ; c’est cette eau et le limon fertile qui assurent les récoltes égyptiennes.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'En contrôle d’histoire, ne recopie jamais des phrases entières du texte pour répondre à une question : reformule l’idée avec tes propres mots ou cite seulement quelques mots entre guillemets !'
           }
         ]
       }

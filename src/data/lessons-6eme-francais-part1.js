@@ -313,7 +313,7 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
         id: 'sec-6f3-temps',
         title: '1. Les temps du récit au passé : imparfait et passé simple',
         paragraphs: [
-          'Lorsqu’on raconte une histoire au passé, deux temps jouent un rôle complémentaire. L’imparfait peint le décor et les actions qui durent ; le passé simple fait avancer l’action par des événements soudains ou achevés.'
+          'Quand tu racontes une sortie scolaire à l’île de Gorée ou un match de quartier, tu produis un texte narratif. Lorsqu’on raconte au passé, deux temps se complètent : l’imparfait peint le décor et les actions qui durent, tandis que le passé simple fait avancer l’histoire par des actions brèves et soudaines.'
         ],
         table: {
           headers: ['Temps du récit', 'Valeurs principales', 'Exemple'],
@@ -330,8 +330,23 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
           },
           {
             type: 'attention',
-            title: 'Attention — Erreur fréquente',
-            body: 'Ne mélange pas sans raison le présent et le passé dans le même paragraphe : si ton récit commence au passé (imparfait / passé simple ou passé composé), garde le passé jusqu’à la fin !'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne mélange pas sans raison le présent et le passé dans le même paragraphe : si ton récit commence au passé, garde le passé jusqu’à la fin !\n2) Attention aux terminaisons du passé simple à la 3e personne du singulier : -a (1er groupe : il sauta), -it (2e/3e groupe : il finit, il prit), -ut (il courut).'
+          }
+        ]
+      },
+      {
+        id: 'sec-6f3-point-de-vue',
+        title: '2. Le narrateur et le point de vue dans le récit',
+        paragraphs: [
+          'Avant d’écrire un récit, il faut choisir qui raconte : si le narrateur est un personnage de l’histoire (« je » ou « nous »), le récit est mené à la 1re personne ; si le narrateur est extérieur à l’histoire (« il », « elle », « ils »), le récit est à la 3e personne.',
+          'Pour réussir une rédaction narrative en 6ème, on suit la progression : situation initiale (qui ? où ? quand ? à l’imparfait) → événement déclencheur (« Soudain… » au passé simple) → péripéties → dénouement.'
+        ],
+        callouts: [
+          {
+            type: 'exemple',
+            title: 'Exemple guidé — Mini-récit cohérent',
+            body: '« Ce matin-là, la cour du collège bruissait de rires (imparfait : décor). Tout à coup, la cloche retentit et les élèves se rangèrent en silence (passé simple : action brève). »'
           }
         ]
       }
@@ -556,7 +571,7 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
         id: 'sec-6f5-structure',
         title: '1. Les six éléments obligatoires d’une lettre personnelle',
         paragraphs: [
-          'Même à l’ère des messages rapides sur téléphone, savoir rédiger une vraie lettre reste indispensable. Une lettre personnelle obéit à une mise en page précise qui facilite la lecture.'
+          'Même à l’ère des messages rapides sur téléphone, savoir rédiger une vraie lettre reste indispensable. Une lettre personnelle obéit à une mise en page précise qui facilite la lecture et montre du respect au destinataire.'
         ],
         table: {
           headers: ['Élément', 'Place sur la page', 'Exemple'],
@@ -571,14 +586,24 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
         },
         callouts: [
           {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) N’écris pas « Cher ami » sans virgule et sans retour à la ligne.\n2) N’oublie pas de demander des nouvelles de ton correspondant avant de parler uniquement de toi !\n3) Sur l’enveloppe, ne confonds pas le recto (destinataire + timbre) et le verso (expéditeur).'
+          }
+        ]
+      },
+      {
+        id: 'sec-6f5-enveloppe',
+        title: '2. Rédiger le corps de la lettre et préparer l’enveloppe',
+        paragraphs: [
+          'Le corps de la lettre s’organise en trois petits paragraphes clairs (avec un alinéa au début de chacun) : d’abord les salutations et la raison de la lettre, ensuite les nouvelles ou le récit demandé, enfin les questions au correspondant avant la formule de prise de congé.',
+          'Le ton doit s’adapter au destinataire : familier ou courant avec un camarade (« Salut Moussa, comment vas-tu ? »), plus respectueux avec un oncle, une grand-mère ou un professeur (« Cher Oncle, j’espère que vous vous portez bien… »).'
+        ],
+        callouts: [
+          {
             type: 'methode',
             title: 'Méthode — Rédiger l’enveloppe',
             body: '• Sur le recto (face avant) : écris en bas à droite l’adresse complète du destinataire (Prénom Nom, Rue/Quartier, Ville, Pays) et colle le timbre en haut à droite.\n• Au verso (ou en haut à gauche) : indique le nom et l’adresse de l’expéditeur.'
-          },
-          {
-            type: 'attention',
-            title: 'Attention — Erreurs fréquentes',
-            body: '1) N’écris pas « Cher ami » sans virgule et sans retour à la ligne.\n2) N’oublie pas de demander des nouvelles de ton correspondant avant de parler uniquement de toi !'
           }
         ]
       }
@@ -676,9 +701,9 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     sections: [
       {
         id: 'sec-6f6-vers',
-        title: '1. Vers, strophes et rimes',
+        title: '1. Vers, strophes et dispositions de rimes',
         paragraphs: [
-          'Dans un texte en prose (un roman, une lettre), les phrases vont jusqu’au bout de la ligne. Dans un poème en vers, le poète revient à la ligne après chaque vers, groupe les vers en strophes et joue sur la musique des mots grâce aux rimes.'
+          'Dans un texte en prose (un roman, un article ou une lettre), les phrases vont jusqu’au bout de la ligne. Dans un poème en vers, le poète revient à la ligne après chaque vers, regroupe les vers en strophes (tercet = 3 vers, quatrain = 4 vers) et crée une musique grâce aux rimes et au rythme.'
         ],
         table: {
           headers: ['Disposition des rimes', 'Schéma', 'Nom'],
@@ -690,14 +715,28 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
         },
         callouts: [
           {
+            type: 'exemple',
+            title: 'Exemple original de quatrain (4 vers)',
+            body: 'Sous le grand baobab où s’endort la chaleur, (A)\nLe vent du soir murmure une douce chanson, (B)\nEt les oiseaux dorés s’envolent sans frayeur, (A)\nPour saluer la nuit qui couvre la maison. (B)\n→ Ce poème forme une strophe de 4 vers (un quatrain) avec des rimes croisées (ABAB).'
+          }
+        ]
+      },
+      {
+        id: 'sec-6f6-images',
+        title: '2. Images poétiques, rythme et récitation',
+        paragraphs: [
+          'Le poète utilise souvent les mots au sens figuré et emploie des comparaisons (avec « comme », « tel », « semblable à ») pour faire voir et ressentir une émotion. Pour bien réciter un poème, on articule clairement, on respecte la ponctuation (pauses) et on ne coupe pas une phrase en plein milieu sans raison.'
+        ],
+        callouts: [
+          {
             type: 'definition',
             title: 'Définition — Sens propre et sens figuré',
             body: '• Au sens propre, un mot a son sens habituel et concret (« Il regarde le soleil brillant »).\n• Au sens figuré, le mot crée une image poétique (« Un soleil de joie brille dans son cœur »).'
           },
           {
-            type: 'exemple',
-            title: 'Exemple original de quatrain (4 vers)',
-            body: 'Sous le grand baobab où s’endort la chaleur, (A)\nLe vent du soir murmure une douce chanson, (B)\nEt les oiseaux dorés s’envolent sans frayeur, (A)\nPour saluer la nuit qui couvre la maison. (B)\n→ Ce poème forme une strophe de 4 vers (un quatrain) avec des rimes croisées (ABAB).'
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas un vers (une ligne du poème) et une phrase : une seule phrase peut s’étendre sur 2 ou 3 vers !\n2) Pour la récitation, ne récite pas « comme un robot » en marquant un arrêt brutal à chaque fin de vers s’il n’y a pas de virgule ou de point.'
           }
         ]
       }

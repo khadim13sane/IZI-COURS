@@ -31,9 +31,9 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a4-jobs',
-        title: '1. Métiers courants et présent simple à la 3e personne',
+        title: '1. Vocabulaire des métiers et articles a / an',
         paragraphs: [
-          'En anglais, on met toujours l’article a (devant un son consonne) ou an (devant un son voyelle) devant un nom de métier au singulier : « She is a teacher », « He is an engineer ».'
+          'Pour parler des professions autour de nous (à l’école, à l’hôpital, au marché ou au port de pêche), l’anglais exige presque toujours un article devant le nom de métier au singulier : a devant un son consonne (« She is a teacher ») et an devant un son voyelle (« He is an engineer »).'
         ],
         table: {
           headers: ['Métier (anglais)', 'Traduction', 'Action au présent simple (he/she)'],
@@ -43,12 +43,20 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['a tailor / a baker', 'un tailleur / un boulanger', 'She makes dresses. / He bakes bread.'],
             ['a driver / a doctor', 'un chauffeur / un médecin', 'He drives a bus. / She works in a hospital.']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6a4-present',
+        title: '2. Présent simple à la 3e personne et questions (What does he/she do?)',
+        paragraphs: [
+          'Pour demander la profession de quelqu’un, on pose la question : « What does your father do? » ou « What is your mother’s job? ».',
+          'Dans la réponse à la 3e personne du singulier (he, she, it), le verbe au présent simple prend un -s ou -es.'
+        ],
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Règle du -s à he / she / it',
-            body: 'Au présent simple, avec he, she ou it, le verbe prend -s (works, drives) ou -es après -ch, -sh, -s, -o, -x (teaches, catches, goes). À la question : « What does she do? » (et pas *do).'
+            title: 'Erreurs fréquentes — Règle du -s à he / she / it',
+            body: '1) Avec he, she ou it, le verbe prend -s (works, drives) ou -es après -ch, -sh, -s, -o, -x (teaches, catches, goes).\n2) N’oublie pas l’article a/an : on ne dit pas *« He is doctor », mais « He is a doctor ».'
           }
         ]
       }
@@ -94,9 +102,10 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a5-time',
-        title: '1. Dire l’heure et utiliser at, on, in',
+        title: '1. Demander et dire l’heure en anglais',
         paragraphs: [
-          'Pour demander l’heure, on dit « What time is it? ». Pour l’heure pile : « It’s eight o’clock ». Pour les minutes de 1 à 30 après l’heure, on utilise « past » ; pour les minutes avant l’heure suivante, on utilise « to ».'
+          'Pour demander l’heure, on dit « What time is it? ». Pour l’heure pile : « It’s eight o’clock ». Pour les minutes de 1 à 30 après l’heure, on utilise « past » (quarter past = et quart ; half past = et demie) ; pour les minutes avant l’heure suivante, on utilise « to » (quarter to = moins le quart).',
+          'En anglais courant, on utilise souvent le système sur 12 heures suivi de a.m. (matin) ou p.m. (après-midi et soir).'
         ],
         table: {
           headers: ['Heure / Temps', 'En anglais', 'Préposition'],
@@ -106,12 +115,19 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['Lundi / 4 avril', 'Monday / April 4th (ou the 4th of April)', 'on Monday / on April 4th'],
             ['Octobre / 2026', 'October / 2026', 'in October / in 2026']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6a5-dates',
+        title: '2. Jours, mois, dates et prépositions at, on, in',
+        paragraphs: [
+          'Pour situer un événement dans l’emploi du temps du collège ou dans l’année, on choisit la préposition selon la durée : at devant une heure précise (at 7:30), on devant un jour ou une date complète (on Monday, on April 4th), et in devant un mois, une saison ou une année (in October, in 2026).'
+        ],
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Majuscules obligatoires',
-            body: 'En anglais, les jours (Monday, Tuesday…) et les mois (January, February…) prennent TOUJOURS une majuscule !'
+            title: 'Erreurs fréquentes — Majuscules et prépositions',
+            body: '1) Les jours (Monday, Tuesday…) et les mois (January, February…) prennent TOUJOURS une majuscule !\n2) Attention à « quarter to ten » : c’est 9 h 45 (un quart d’heure avant 10 h), et non 10 h 15 !'
           }
         ]
       }
@@ -157,10 +173,10 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a6-fam',
-        title: '1. La famille, have got et le génitif ’s',
+        title: '1. Vocabulaire de la famille et emploi de have got / has got',
         paragraphs: [
-          'Pour dire ce qu’on possède ou parler de sa famille, on utilise have got (I/you/we/they have got) ou has got (he/she/it has got).',
-          'Pour indiquer un lien de parenté, on utilise le génitif : « Moussa’s sister » signifie « la sœur de Moussa » (on inverse l’ordre par rapport au français !).'
+          'Pour présenter sa famille élargie (parents, brother, sister, grandfather, grandmother, uncle, aunt, cousin) et dire combien de frères et sœurs on a, on emploie have got (avec I, you, we, they) ou has got (avec he, she, it).',
+          'À l’oral comme dans les exercices, la forme contractée est très courante : I’ve got, she’s got, we haven’t got, he hasn’t got.'
         ],
         table: {
           headers: ['Forme', 'I / You / We / They', 'He / She / It'],
@@ -170,6 +186,20 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['Interrogatif', 'Have you got a brother? — Yes, I have. / No, I haven’t.', 'Has she got an uncle? — Yes, she has.']
           ]
         }
+      },
+      {
+        id: 'sec-6a6-genitive',
+        title: '2. Exprimer la parenté avec le génitif (’s)',
+        paragraphs: [
+          'Pour dire « la sœur de Moussa » ou « le sac d’Awa », l’anglais utilise le génitif : on place le possesseur en premier suivi de ’s, puis le nom sans article (« Moussa’s sister », « Awa’s bag »).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) N’inverse pas l’ordre du génitif : « le père de Fatou » se dit « Fatou’s father » (et jamais *the father of Fatou’s).\n2) Dans les réponses courtes à « Have you got…? », on répond « Yes, I have. » (sans répéter « got »).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -213,9 +243,10 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a7-there',
-        title: '1. Décrire sa maison avec there is / there are',
+        title: '1. Pièces de la maison et structure there is / there are',
         paragraphs: [
-          'Pour dire « il y a » en anglais, on utilise There is devant un nom singulier et There are devant un nom pluriel.'
+          'Pour présenter une maison sénégalaise (a courtyard, a living room, bedrooms, a kitchen, a bathroom) et énumérer ce qui s’y trouve, on utilise « There is » devant un nom singulier et « There are » devant un nom pluriel.',
+          'Pour demander le nombre de pièces ou de meubles, on pose la question : « How many bedrooms are there in your house? ».'
         ],
         table: {
           headers: ['Structure', 'Singulier', 'Pluriel'],
@@ -225,6 +256,21 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['Question', 'Is there a courtyard? — Yes, there is.', 'How many rooms are there? — There are five.']
           ]
         }
+      },
+      {
+        id: 'sec-6a7-prep',
+        title: '2. Situer les meubles dans une pièce',
+        paragraphs: [
+          'Pour décrire sa chambre ou son salon avec précision, on combine there is / there are avec les prépositions de lieu : next to (à côté de), between (entre), in front of (devant) et behind (derrière).',
+          'Exemple : « In my bedroom, there is a bed next to the window, and there is a small desk in front of the bed. »'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas « There is / There are » (il y a) avec « They are » (ils/elles sont).\n2) Avec « How many…? », le nom qui suit est TOUJOURS au pluriel : « How many chairs are there? ».'
+          }
+        ]
       }
     ],
     quiz: [
@@ -268,10 +314,17 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a8-food',
-        title: '1. Exprimer ses goûts et employer some / any',
+        title: '1. Aliments, boissons et expression des goûts (like / love / don’t like)',
         paragraphs: [
-          'Pour dire ce qu’on aime manger au petit-déjeuner (breakfast), au déjeuner (lunch) ou au dîner (dinner) : « I like rice and fish, but I don’t like cold milk. »',
-          'Pour parler d’une quantité indéterminée (« du », « de la », « des »), on emploie some dans une phrase affirmative et any dans une phrase négative ou une question.'
+          'Pour parler des trois repas de la journée (breakfast = petit-déjeuner, lunch = déjeuner, dinner = dîner) et dire ce qu’on aime manger ou boire au Sénégal (rice, fish, mangoes, bissap juice, bread, tea), on utilise I like / I love / I don’t like.',
+          'À la 3e personne du singulier, n’oublie pas le -s : « Fatou likes mangoes, but she doesn’t like milk. » À la question : « Do you like oranges? — Yes, I do. / No, I don’t. »'
+        ]
+      },
+      {
+        id: 'sec-6a8-some-any',
+        title: '2. Quantité indéterminée : some et any',
+        paragraphs: [
+          'Pour traduire « du », « de la », « des » devant un aliment, l’anglais distingue le type de phrase : on emploie some dans une phrase affirmative (et dans une offre polie) et any dans une phrase négative ou une question.'
         ],
         table: {
           headers: ['Mot', 'Emploi', 'Exemple'],
@@ -279,7 +332,14 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['some', 'Phrase affirmative (et offre polie)', 'There is some water. / Would you like some tea?'],
             ['any', 'Phrase négative et question', 'We haven’t got any mangoes. / Is there any bread?']
           ]
-        }
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne mets jamais « some » dans une phrase négative : on dit « I don’t want any sugar » (et non *some sugar).\n2) Devant un nom indénombrable (water, rice, milk, bread, sugar), on ne met jamais -s au pluriel ni « a ».'
+          }
+        ]
       }
     ],
     quiz: [
@@ -323,9 +383,10 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a9-freq',
-        title: '1. Présent simple des habitudes et adverbes de fréquence',
+        title: '1. Raconter sa journée habituelle au présent simple',
         paragraphs: [
-          'Le présent simple sert à exprimer les habitudes de tous les jours. L’adverbe de fréquence se place AVANT le verbe principal (mais APRÈS le verbe to be) : « I always do my homework », « He is never late ».'
+          'Le présent simple sert à décrire les actions habituelles d’une journée d’élève : « I get up at 6:30, I have breakfast, I go to school at 7:30, I do my homework in the evening and I go to bed at 9:30. »',
+          'Pour poser une question ou former la négation au présent simple, on utilise les auxiliaires do / don’t (I, you, we, they) et does / doesn’t (he, she, it). Après doesn’t ou does, le verbe principal perd son -s !'
         ],
         table: {
           headers: ['Adverbe de fréquence', 'Sens', 'Exemple'],
@@ -336,6 +397,21 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
             ['never (0 %)', 'jamais (verbe positif !)', 'He never eats sweets.']
           ]
         }
+      },
+      {
+        id: 'sec-6a9-place',
+        title: '2. Placer les adverbes de fréquence et relier avec and / but',
+        paragraphs: [
+          'L’adverbe de fréquence (always, usually, often, sometimes, never) se place AVANT le verbe principal (« I always do my homework »), mais APRÈS le verbe to be (« He is never late »).',
+          'Pour relier deux idées, on utilise « and » (et) pour ajouter une information et « but » (mais) pour marquer une opposition.'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Avec « never » (jamais), le verbe reste à la forme affirmative : « He never arrives late » (et jamais *He doesn’t never arrive).\n2) Avec doesn’t : « She doesn’t walk » (sans -s à walk !).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -379,16 +455,23 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     sections: [
       {
         id: 'sec-6a10-desc',
-        title: '1. Adjectifs invariables et comparatifs',
+        title: '1. Parties du corps, vêtements et place de l’adjectif',
         paragraphs: [
-          'En anglais, l’adjectif se place TOUJOURS avant le nom et ne prend JAMAIS de -s au pluriel : « white shoes » (des chaussures blanches, jamais *whites shoes).',
-          'Pour comparer deux personnes : adjectif court (1 syllabe) → adjectif + -er + than (« Moussa is taller than Ali ») ; adjectif long → more + adjectif + than (« This dress is more expensive than that shirt »).'
+          'Pour décrire physiquement un camarade (hair = cheveux, eyes = yeux, nose = nez, tall/short = grand/petit) et ses vêtements (shirt, dress, trousers, shoes, boubou), on utilise to be pour la taille/l’aspect (« He is tall ») et have got pour les traits (« She has got black eyes »).',
+          'Règle d’or : en anglais, l’adjectif qualificatif se place TOUJOURS avant le nom et ne prend JAMAIS de -s au pluriel : « white shoes » (des chaussures blanches, jamais *whites shoes).'
+        ]
+      },
+      {
+        id: 'sec-6a10-comp',
+        title: '2. Comparer deux personnes ou deux objets',
+        paragraphs: [
+          'Pour comparer deux éléments en anglais, on observe la longueur de l’adjectif : si l’adjectif est court (1 syllabe), on ajoute -er + than (« Moussa is taller than Ali ») ; si l’adjectif est long (2 syllabes ou plus), on met more + adjectif + than (« This dress is more expensive than that shirt »).'
         ],
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Comparatifs irréguliers',
-            body: '• good → better than (meilleur que)\n• bad → worse than (pire que)\n• big → bigger than (on double le g final).'
+            title: 'Erreurs fréquentes — Comparatifs irréguliers et adjectifs',
+            body: '• good → better than (meilleur que, jamais *gooder)\n• bad → worse than (pire que)\n• big → bigger than (on double la consonne finale)\n• N’oublie pas que « hair » (les cheveux) est singulier en anglais : « Her hair is black ».'
           }
         ]
       }

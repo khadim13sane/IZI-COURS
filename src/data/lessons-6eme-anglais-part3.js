@@ -31,18 +31,33 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     sections: [
       {
         id: 'sec-6a11-ing',
-        title: '1. Be + -ing : l’action en train de se dérouler',
+        title: '1. Former et utiliser Be + V-ing (action en cours)',
         paragraphs: [
-          'Quand on regarde par la fenêtre ou qu’on décrit une photo, on emploie le présent continu : « Look! The pupils are playing football right now. »'
+          'Quand on regarde par la fenêtre de la classe ou qu’on décrit une photo, on emploie le présent continu pour parler d’une action en train de se dérouler maintenant : « Look! The pupils are playing football right now. »',
+          'Attention à l’orthographe de certains verbes en -ing : on supprime le -e final muet (write → writing, come → coming) et on double la consonne finale des verbes courts consonne-voyelle-consonne (run → running, sit → sitting).'
         ],
-        formula: 'Sujet + am / is / are + Base verbale-ing   |   Négatif : am not / isn’t / aren’t + V-ing',
+        formula: 'Sujet + am / is / are + Base verbale-ing   |   Négatif : am not / isn’t / aren’t + V-ing'
+      },
+      {
+        id: 'sec-6a11-diff',
+        title: '2. Choisir entre présent simple et présent continu',
+        paragraphs: [
+          'Il ne faut pas confondre ce que l’on fait par habitude (présent simple avec always, often, every day) et ce que l’on est en train de faire au moment où l’on parle (présent continu avec now, right now, at the moment, Look!).'
+        ],
         table: {
           headers: ['Présent simple (habitude)', 'Présent continu (en ce moment)'],
           rows: [
             ['Every day, Awa walks to school.', 'Today, Awa is taking the bus.'],
             ['Mots-clés : always, often, every day', 'Mots-clés : now, at the moment, Look!']
           ]
-        }
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) N’oublie jamais l’auxiliaire am / is / are devant V-ing : on ne dit pas *« He playing », mais « He is playing ».\n2) À la forme négative ou interrogative, on utilise be, pas do : « Are they reading? » (et jamais *Do they reading?).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -86,15 +101,30 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     sections: [
       {
         id: 'sec-6a12-shop',
-        title: '1. Dialogue au marché et emploi de How much / How many',
+        title: '1. Demander un article et son prix au marché',
         paragraphs: [
-          'Pour demander le prix, on utilise toujours How much is it? (singulier) ou How much are they? (pluriel). Pour compter des objets précis, on utilise How many.'
+          'Pour acheter des fruits, des légumes ou des fournitures scolaires, on utilise des formules polies : « Can I have…, please? » (Puis-je avoir… ?) ou « I’d like…, please » (Je voudrais…).',
+          'Pour demander le prix, on utilise toujours « How much is it? » (au singulier) ou « How much are they? » (au pluriel).'
         ],
         callouts: [
           {
             type: 'exemple',
             title: 'Dialogue original (au marché de Sandaga)',
             body: 'Seller : Good morning! Can I help you?\nFatou : Yes, please. I’d like two kilos of mangoes. How much are they?\nSeller : They are 1,500 CFA francs.\nFatou : Here you are. Thank you!\nSeller : You’re welcome!'
+          }
+        ]
+      },
+      {
+        id: 'sec-6a12-much-many',
+        title: '2. Distinguer How much et How many',
+        paragraphs: [
+          'Pour poser une question sur la quantité : on emploie « How much » devant un nom indénombrable (water, rice, milk, sugar, money) ou pour le prix ; on emploie « How many » devant un nom pluriel que l’on peut compter (oranges, pens, notebooks).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne dis jamais *« How many is it? » pour un prix : un prix se demande toujours avec « How much… ? ».\n2) Après « How many », le nom est toujours au pluriel : « How many bananas do you want? ».'
           }
         ]
       }
@@ -140,10 +170,10 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     sections: [
       {
         id: 'sec-6a13-weather',
-        title: '1. La météo, les saisons et les sensations',
+        title: '1. La météo et les deux saisons au Sénégal',
         paragraphs: [
-          'Au Sénégal, l’année compte deux grandes saisons : la saison sèche (the dry season, de novembre à mai) et la saison des pluies / hivernage (the rainy season, de juin à octobre).',
-          'Attention : en français on dit « J’ai faim / J’ai chaud », mais en anglais on utilise to be (être) : « I am hungry », « I am thirsty », « I am hot », « I am cold ».'
+          'Pour demander le temps qu’il fait, on pose la question : « What’s the weather like today? ». On répond avec « It’s + adjectif » (It’s sunny, hot, warm, cloudy, windy, cold) ou « It’s raining » (il pleut en ce moment).',
+          'Au Sénégal, l’année compte deux grandes saisons : la saison sèche (the dry season, de novembre à mai, souvent chaude et ensoleillée) et la saison des pluies / hivernage (the rainy season, de juin à octobre).'
         ],
         table: {
           headers: ['Expression météo / sensation', 'Traduction'],
@@ -154,6 +184,20 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
             ['I’m hungry / I’m thirsty / I’m tired.', 'J’ai faim / J’ai soif / Je suis fatigué(e).']
           ]
         }
+      },
+      {
+        id: 'sec-6a13-feelings',
+        title: '2. Exprimer ses sensations avec to be',
+        paragraphs: [
+          'En français, on utilise le verbe « avoir » pour la faim, la soif, le chaud ou le froid. En anglais, on utilise TOUJOURS le verbe to be (être) suivi d’un adjectif : « I am hungry », « I am thirsty », « I am hot », « I am cold », « I am tired ».'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: 'Ne traduis jamais mot à mot du français *« I have hungry » ou *« I have cold » : dis toujours « I am hungry » et « I am cold » !'
+          }
+        ]
       }
     ],
     quiz: [
@@ -197,9 +241,10 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     sections: [
       {
         id: 'sec-6a14-mod',
-        title: '1. Modaux (can, may, must) et vocabulaire de la santé',
+        title: '1. Vocabulaire de la santé et règles des modaux',
         paragraphs: [
-          'Les auxiliaires modaux (can, may, must) ne prennent JAMAIS de -s à la 3e personne et sont suivis directement du verbe sans « to » : « He must see a doctor » (et jamais *He musts to see).'
+          'Chez l’infirmier ou le médecin, pour dire où l’on a mal, on utilise « I have a + douleur » : a headache (mal de tête), a stomachache (mal de ventre), a fever (de la fièvre), a cough (une toux).',
+          'Les auxiliaires modaux (can, may, must) servent à exprimer ce qu’on peut faire, la permission ou l’obligation. Ils sont totalement invariables : ils ne prennent jamais de -s à he/she/it et sont suivis directement du verbe sans « to ».'
         ],
         table: {
           headers: ['Modal', 'Sens', 'Exemple'],
@@ -209,6 +254,20 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
             ['must / mustn’t', 'obligation / interdiction stricte', 'You must wash your hands. / You mustn’t drink dirty water.']
           ]
         }
+      },
+      {
+        id: 'sec-6a14-usage',
+        title: '2. Conseils d’hygiène et formules polies en classe',
+        paragraphs: [
+          'À l’école, on emploie « May I…? » pour demander poliment au professeur (« May I come in, please? ») et « must / mustn’t » pour les règles de santé et de vie scolaire (« We must sleep under a mosquito net », « You mustn’t throw rubbish in the yard »).'
+        ],
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne mets jamais « to » après can, may ou must : on dit « He must see a doctor » (et jamais *He must to see).\n2) Ne mets jamais de -s à un modal : « She can speak English » (jamais *She cans).'
+          }
+        ]
       }
     ],
     quiz: [
@@ -252,9 +311,10 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     sections: [
       {
         id: 'sec-6a15-past',
-        title: '1. Raconter un événement passé (yesterday, last weekend)',
+        title: '1. Raconter un événement passé : was/were et verbes réguliers/irréguliers',
         paragraphs: [
-          'Pour raconter ce qu’on a fait hier (yesterday) ou le week-end dernier (last weekend), on utilise le prétérit simple.'
+          'Pour raconter ce qu’on a fait hier (yesterday), la semaine dernière (last week) ou le week-end dernier (last weekend), on utilise le prétérit simple.',
+          'Le verbe to be donne was (I, he, she, it) ou were (you, we, they). Les verbes réguliers prennent -ed à la forme affirmative (play → played, visit → visited), tandis que les verbes irréguliers ont une forme propre à mémoriser (go → went, have → had, see → saw, do → did, eat → ate).'
         ],
         table: {
           headers: ['Verbe', 'Prétérit affirmatif', 'Négatif / Question'],
@@ -263,11 +323,18 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
             ['Verbes réguliers (play, visit, watch)', 'played, visited, watched (+ -ed)', 'didn’t play · Did you play?'],
             ['Verbes irréguliers (go, have, see)', 'went, had, saw', 'didn’t go · Did you go?']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6a15-neg',
+        title: '2. Forme négative et interrogative avec did / didn’t',
+        paragraphs: [
+          'Aux formes négative et interrogative (pour tous les verbes sauf to be), l’auxiliaire did porte déjà la marque du passé. Le verbe principal revient donc obligatoirement à sa base verbale (sans -ed et sans forme irrégulière).'
+        ],
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Après did / didn’t, le verbe reste à la base !',
+            title: 'Erreurs fréquentes — Après did / didn’t, base verbale !',
             body: 'On écrit : « I didn’t go to the beach » (et JAMAIS *I didn’t went) et « Did you watch the match? » (et JAMAIS *Did you watched).'
           }
         ]
@@ -316,7 +383,15 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
         id: 'sec-6a16-fut',
         title: '1. Exprimer ses projets avec be going to',
         paragraphs: [
-          'Pour parler de ce qu’on a décidé de faire demain (tomorrow) ou pendant les prochaines vacances (next holidays), on utilise am / is / are + going to + base verbale : « Next month, we are going to visit Gorée Island! »'
+          'Pour parler de ce qu’on a décidé de faire demain (tomorrow), ce week-end ou pendant les prochaines vacances (next holidays), on utilise la structure : Sujet + am / is / are + going to + base verbale.',
+          'Exemple : « Next month, our class is going to visit Gorée Island! » Pour poser une question : « Are you going to travel to Saint-Louis? ».'
+        ]
+      },
+      {
+        id: 'sec-6a16-linkers',
+        title: '2. Organiser ses idées avec les mots de liaison et offrir poliment',
+        paragraphs: [
+          'Pour rendre un paragraphe fluide en anglais, on ordonne les actions dans le temps (First, Next, Then, Finally) et on relie les phrases avec des connecteurs logiques (and = et, but = mais, so = donc, because = parce que).'
         ],
         table: {
           headers: ['Connecteur / Formule', 'Rôle', 'Exemple'],
@@ -325,7 +400,14 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
             ['and / but / so / because', 'Relier (et / mais / donc / car)', 'I am happy because we are going to have a party!'],
             ['Would you like some juice?', 'Proposer / Inviter poliment', 'Yes, please! / No, thank you.']
           ]
-        }
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) N’oublie jamais l’auxiliaire am / is / are devant « going to » : « She is going to cook » (jamais *She going to cook).\n2) Ne confonds pas « because » (cause : parce que) et « so » (conséquence : donc).'
+          }
+        ]
       }
     ],
     quiz: [

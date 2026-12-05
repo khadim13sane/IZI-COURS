@@ -56,9 +56,10 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
       },
       {
         id: 'sec-6a1-grammar',
-        title: '2. Le verbe to be au présent et les adjectifs possessifs',
+        title: '2. Le verbe to be au présent, les adjectifs possessifs et l’alphabet',
         paragraphs: [
-          'En anglais, il ne faut jamais oublier le pronom sujet devant le verbe (I am, you are, he/she is…). Les adjectifs possessifs s’accordent avec le possesseur (his pour un garçon, her pour une fille).'
+          'En anglais, il ne faut jamais oublier le pronom sujet devant le verbe (I am, you are, he/she is…). Les adjectifs possessifs s’accordent avec le possesseur (his pour un garçon, her pour une fille) et non avec l’objet possédé.',
+          'Pour épeler un prénom sénégalais (A-W-A, M-O-U-S-S-A), entraîne-toi à bien prononcer les voyelles anglaises qui prêtent à confusion : A [eɪ], E [iː], I [aɪ], O [əʊ], U [juː].'
         ],
         table: {
           headers: ['Pronom sujet', 'To be (forme pleine / contractée)', 'Adjectif possessif'],
@@ -68,7 +69,14 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
             ['He / She / It', 'He is (He’s) / She is (She’s) / It is (It’s)', 'his (son/sa à lui) / her (son/sa à elle) / its'],
             ['We / They', 'We are (We’re) / They are (They’re)', 'our (notre) / their (leur)']
           ]
-        }
+        },
+        callouts: [
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Ne confonds pas « Good evening! » (pour saluer le soir) et « Good night! » (uniquement pour souhaiter bonne nuit avant de dormir).\n2) Le pronom « I » (je) prend TOUJOURS une majuscule en anglais, même au milieu d’une phrase !'
+          }
+        ]
       }
     ],
     quiz: [
@@ -112,9 +120,10 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
     sections: [
       {
         id: 'sec-6a2-vocab',
-        title: '1. Objets de la classe, consignes et prépositions',
+        title: '1. Objets de la classe, couleurs et consignes',
         paragraphs: [
-          'En classe, le professeur donne des consignes rapides en anglais : « Stand up! » (Levez-vous !), « Sit down! » (Asseyez-vous !), « Open your books! » (Ouvrez vos livres !), « Listen! » (Écoutez !).'
+          'En classe de 6ème, le professeur donne les consignes directement en anglais à l’impératif : « Stand up! » (Levez-vous !), « Sit down! » (Asseyez-vous !), « Open your books! » (Ouvrez vos livres !), « Listen! » (Écoutez !).',
+          'Pour décrire un objet par sa couleur, l’adjectif se place toujours avant le nom : « a blue pen », « a red bag », « a green ruler ».'
         ],
         table: {
           headers: ['Mot / Expression', 'Traduction', 'Exemple'],
@@ -124,12 +133,24 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
             ['a desk / a chair / the board', 'un bureau / une chaise / le tableau', 'Look at the board!'],
             ['on / in / under', 'sur / dans / sous', 'The book is on the desk. The pen is in the bag.']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6a2-grammar',
+        title: '2. Démonstratifs (this/that/these/those) et prépositions de lieu',
+        paragraphs: [
+          'Pour montrer un objet de la classe, on choisit le démonstratif selon la distance (proche ou éloigné) et le nombre (singulier ou pluriel). Pour situer cet objet, on utilise les prépositions in (dans), on (sur) et under (sous).'
+        ],
         callouts: [
           {
             type: 'propriete',
             title: 'Démonstratifs : proche ou éloigné ?',
             body: '• Proche (ici) : this (singulier : this book) / these (pluriel : these books).\n• Éloigné (là-bas) : that (singulier : that door) / those (pluriel : those chairs).'
+          },
+          {
+            type: 'attention',
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) À l’impératif négatif (interdiction), on ajoute « Don’t » devant le verbe : « Don’t talk! » (Ne parlez pas !).\n2) Ne confonds pas « book » (livre) et « notebook » (cahier) !'
           }
         ]
       }
@@ -175,10 +196,10 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
     sections: [
       {
         id: 'sec-6a3-nums',
-        title: '1. Nombres, téléphone et origine',
+        title: '1. Nombres cardinaux, ordinaux et téléphone',
         paragraphs: [
-          'En anglais, pour donner son âge, on utilise TOUJOURS le verbe to be (être) et non have (avoir) : « I am eleven years old » (et jamais *I have 11 years).',
-          'Pour un numéro de téléphone, on lit les chiffres un par un (0 se lit « oh » ou « zero »).'
+          'Les nombres de 13 à 19 se terminent par -teen (thirteen, fourteen, fifteen…), tandis que les dizaines se terminent par -ty (twenty, thirty, forty, fifty…). Pour donner un numéro de téléphone, on lit les chiffres un par un (0 se lit « oh » ou « zero »).',
+          'Les nombres ordinaux servent à indiquer un rang ou une date : 1st (first), 2nd (second), 3rd (third), puis on ajoute -th (4th fourth, 5th fifth, 6th sixth…).'
         ],
         table: {
           headers: ['Question', 'Réponse modèle'],
@@ -188,12 +209,20 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
             ['Where do you live?', 'I live in Dakar / Saint-Louis.'],
             ['What is your phone number?', 'It is 77 412 30 05.']
           ]
-        },
+        }
+      },
+      {
+        id: 'sec-6a3-origin',
+        title: '2. Dire son âge, son pays et sa nationalité',
+        paragraphs: [
+          'En anglais, pour donner son âge, on utilise TOUJOURS le verbe to be (être) et non have (avoir) : « I am eleven years old » (et jamais *I have 11 years).',
+          'Pour parler de son origine : « Where are you from? — I am from Senegal, I am Senegalese. »'
+        ],
         callouts: [
           {
             type: 'attention',
-            title: 'Attention — Erreur fréquente',
-            body: 'Les noms de pays ET les nationalités prennent toujours une MAJUSCULE en anglais : Senegal, Senegalese, Mali, Malian, France, French, England, English.'
+            title: 'Erreurs fréquentes à éviter',
+            body: '1) Les noms de pays ET les nationalités prennent toujours une MAJUSCULE en anglais : Senegal, Senegalese, Mali, Malian, France, French, England, English.\n2) Ne dis jamais « I have 12 years » : dis toujours « I am 12 years old ».'
           }
         ]
       }
