@@ -18,7 +18,101 @@ const SUBJECT_ICON_CHOICES = [
   { key: 'philosophy', label: 'Philosophie' }
 ];
 
+const ADMIN_STORAGE_KEY = 'daraji_is_admin';
+let memoryAdminFlag = false;
+
+export function getExpectedAdminPin() {
+  if (typeof window !== 'undefined' && window.__DARAJI_ADMIN_PIN) {
+    return String(window.__DARAJI_ADMIN_PIN);
+  }
+  try {
+    if (typeof import.meta !== 'undefined' && import.meta.env?.VITE_ADMIN_PIN) {
+      return String(import.meta.env.VITE_ADMIN_PIN);
+    }
+  } catch {
+    // ignore env lookup errors
+  }
+  return '2026';
+}
+
+export function isAdminMode() {
+  if (memoryAdminFlag) return true;
+  try {
+    if (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(ADMIN_STORAGE_KEY) === '1') {
+      return true;
+    }
+  } catch {
+    // ignore
+  }
+  try {
+    if (typeof localStorage !== 'undefined' && localStorage.getItem(ADMIN_STORAGE_KEY) === '1') {
+      return true;
+    }
+  } catch {
+    // ignore
+  }
+  return false;
+}
+
+export function setAdminMode(active) {
+  memoryAdminFlag = Boolean(active);
+  const val = active ? '1' : '';
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      if (active) sessionStorage.setItem(ADMIN_STORAGE_KEY, val);
+      else sessionStorage.removeItem(ADMIN_STORAGE_KEY);
+    }
+  } catch {
+    // ignore
+  }
+  try {
+    if (typeof localStorage !== 'undefined') {
+      if (active) localStorage.setItem(ADMIN_STORAGE_KEY, val);
+      else localStorage.removeItem(ADMIN_STORAGE_KEY);
+    }
+  } catch {
+    // ignore
+  }
+}
+
 export function renderAdminView(store) {
+  if (!isAdminMode()) {
+    return `
+      <div class="container">
+        ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }])}
+        <section class="section" style="padding-top:1.5rem;">
+          <article class="card stack-md" id="admin-pin-card" style="max-width:440px;margin:0 auto;">
+            <div class="cluster">
+              <span class="badge badge-violet">Accès réservé</span>
+            </div>
+            <h1>Espace Administration</h1>
+            <p class="muted" style="font-size:0.92rem;">
+              Entre le code PIN administrateur pour gérer les contenus et la section « À la une ».
+            </p>
+            <form id="admin-pin-form" class="stack-sm">
+              <div class="form-field">
+                <label for="admin-pin-input">Code PIN</label>
+                <input
+                  id="admin-pin-input"
+                  type="password"
+                  inputmode="numeric"
+                  class="input"
+                  required
+                  placeholder="Code PIN..."
+                  autocomplete="off"
+                />
+              </div>
+              <div class="cluster">
+                <button type="submit" id="admin-pin-submit" class="btn btn-primary">Déverrouiller</button>
+                <a href="#/" class="btn btn-outline btn-sm">Retour à l’accueil</a>
+              </div>
+            </form>
+          </article>
+        </section>
+      </div>
+    `;
+  }
+
   const state = store.getState();
   const categories = store.getCategories();
   const editingLesson = editingLessonId ? store.getLessonById(editingLessonId) : null;
@@ -33,7 +127,10 @@ export function renderAdminView(store) {
             <h1>Interface d’administration (Démo locale)</h1>
             <p class="muted">Ajoute et modifie les classes, matières, leçons, documents, quiz et contenus « À la une ». Les modifications sont sauvegardées dans ton navigateur.</p>
           </div>
-          <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser les données démo</button>
+          <div class="cluster">
+            <button type="button" id="admin-logout-btn" class="btn btn-outline btn-sm">Quitter mode Admin</button>
+            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser les données démo</button>
+          </div>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Sections d'administration">
@@ -295,6 +392,30 @@ export function renderAdminView(store) {
 }
 
 export function bindAdminView(container, store, rerender) {
+  const pinForm = container.querySelector('#admin-pin-form');
+  if (pinForm) {
+    pinForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = container.querySelector('#admin-pin-input');
+      const val = (input?.value || '').trim();
+      if (val && val === getExpectedAdminPin()) {
+        setAdminMode(true);
+        showToast('Mode Admin activé sur ce navigateur.');
+        rerender();
+      } else {
+        showToast('Code PIN incorrect.');
+        input?.focus();
+      }
+    });
+    return;
+  }
+
+  container.querySelector('#admin-logout-btn')?.addEventListener('click', () => {
+    setAdminMode(false);
+    showToast('Mode Admin quitté.');
+    rerender();
+  });
+
   container.querySelectorAll('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeAdminTab = btn.dataset.adminTab;

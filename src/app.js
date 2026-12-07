@@ -12,7 +12,7 @@ import { renderCategoryView, bindCategoryView } from './views/categoryView.js';
 import { renderLessonView, bindLessonView } from './views/lessonView.js';
 import { renderSearchView, bindSearchView } from './views/searchView.js';
 import { renderAccountView, bindAccountView } from './views/accountView.js';
-import { renderAdminView, bindAdminView } from './views/adminView.js';
+import { renderAdminView, bindAdminView, isAdminMode } from './views/adminView.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
@@ -70,8 +70,8 @@ function renderFooter() {
               <li><a href="#/prof">Espace Prof · Donner un devoir</a></li>
               <li><a href="#/suivi">Tableau de suivi &amp; sources</a></li>
               <li><a href="#/recherche">Rechercher une ressource</a></li>
-              <li><a href="#/admin">Administration des contenus</a></li>
-              <li><a href="#/lecon/6eme-maths-01-nombres-decimaux">Lot 1 · 6ème Maths (Leçon 1)</a></li>
+              ${isAdminMode() ? '<li><a href="#/admin">Administration des contenus</a></li>' : ''}
+              <li><a href="#/lecon/6eme-maths-01-nombres-decimaux">6ème Maths · Leçon 1</a></li>
             </ul>
           </div>
 
@@ -251,6 +251,12 @@ window.addEventListener('beforeinstallprompt', (e) => {
 });
 
 window.addEventListener('hashchange', renderApp);
+window.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.shiftKey && String(e.key || '').toLowerCase() === 'a') {
+    e.preventDefault();
+    navigate('#/admin');
+  }
+});
 window.addEventListener('DOMContentLoaded', () => {
   applyTheme(getActiveTheme());
   document.documentElement.dataset.dataSaver = store.getState().dataSaver ? '1' : '0';

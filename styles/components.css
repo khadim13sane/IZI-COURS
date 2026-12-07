@@ -3158,6 +3158,18 @@
   flex-shrink: 0;
 }
 
+:root[data-theme="dark"] .featured-open-btn {
+  background: #252154;
+  border: 1.5px solid var(--coral-400, #f4725e);
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .featured-open-btn:hover {
+  background: var(--coral-500, #ee6f5d);
+  border-color: var(--coral-500, #ee6f5d);
+  color: #ffffff;
+}
+
 .assistant-mobile-only {
   display: none;
 }

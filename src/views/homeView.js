@@ -3,6 +3,84 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
+import { isAdminMode } from './adminView.js';
+import { ANNALES_PAPERS } from '../data/annales.js';
+
+function cleanFeaturedTag(tag) {
+  return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
+}
+
+function buildFeaturedCardsForClass(store, classId, rawFeatured) {
+  const cls = store.getClassById(classId);
+  const clsName = cls?.name || classId;
+  const classLessons = store.getLessonsByFilter({ classId });
+
+  const matchedPinned = (rawFeatured || [])
+    .filter((item) => {
+      const lesson = item.lessonId ? store.getLessonById(item.lessonId) : null;
+      return lesson ? lesson.classId === classId : false;
+    })
+    .map((item) => ({
+      ...item,
+      tag: cleanFeaturedTag(item.tag),
+      href: item.href || `#/lecon/${encodeURIComponent(item.lessonId)}`
+    }));
+
+  const cards = matchedPinned.slice(0, 3);
+  const usedLessonIds = new Set(cards.map((c) => c.lessonId).filter(Boolean));
+
+  // Fallback varié (1 TD, 1 Annale, 1 Quiz) si la classe n'a pas encore 3 éléments épinglés
+  if (cards.length < 3) {
+    const tdLesson = classLessons.find((l) => l.exercises?.length && !usedLessonIds.has(l.id)) || classLessons[0];
+    if (tdLesson) {
+      usedLessonIds.add(tdLesson.id);
+      const subjName = store.getSubjectById(tdLesson.subjectId)?.name || tdLesson.subjectId;
+      cards.push({
+        id: `fallback-td-${tdLesson.id}`,
+        tag: `TD · ${clsName} ${subjName}`,
+        title: `TD : ${tdLesson.title}`,
+        description: 'Exercices guidés et problèmes de synthèse imprimables avec corrigés détaillés.',
+        image: './assets/images/offline-study.jpg',
+        imageAlt: `Travaux dirigés ${tdLesson.title}`,
+        href: `#/td/${encodeURIComponent(tdLesson.id)}`
+      });
+    }
+  }
+
+  if (cards.length < 3) {
+    const examType = classId === 'terminale' || classId === 'tle' || classId === '1ere' ? 'Baccalauréat' : 'BFEM';
+    const annale = ANNALES_PAPERS.find((p) => p.exam === examType) || ANNALES_PAPERS[0];
+    if (annale) {
+      cards.push({
+        id: `fallback-annale-${annale.id}`,
+        tag: `Annale · ${annale.exam} ${annale.year}`,
+        title: annale.title,
+        description: annale.description,
+        image: './assets/images/exam-prep.jpg',
+        imageAlt: annale.title,
+        href: `#/annales/${encodeURIComponent(annale.id)}`
+      });
+    }
+  }
+
+  if (cards.length < 3) {
+    const quizLesson = classLessons.find((l) => l.quiz?.length && !usedLessonIds.has(l.id)) || classLessons.find((l) => l.quiz?.length);
+    if (quizLesson) {
+      const subjName = store.getSubjectById(quizLesson.subjectId)?.name || quizLesson.subjectId;
+      cards.push({
+        id: `fallback-quiz-${quizLesson.id}`,
+        tag: `Quiz · ${clsName} ${subjName}`,
+        title: `Quiz rapide : ${quizLesson.title}`,
+        description: `${quizLesson.quiz.length} questions d'auto-évaluation pour tester tes réflexes.`,
+        image: './assets/images/hero-students.jpg',
+        imageAlt: `Quiz ${quizLesson.title}`,
+        href: `#/lecon/${encodeURIComponent(quizLesson.id)}?vue=quiz`
+      });
+    }
+  }
+
+  return cards.slice(0, 3);
+}
 
 function getExamCountdownInfo(classId) {
   if (classId !== '3eme' && classId !== 'terminale') return null;
@@ -379,13 +457,17 @@ export function renderHomeView(store) {
         <div class="section-header section-header-row">
           <div>
             <h2>À la une</h2>
-            <p class="muted">Sélection de leçons et d’exercices disponibles dans le prototype.</p>
+            <p class="muted">Les incontournables pour progresser cette semaine — sélection pour ta classe de ${escapeHtml(activeClass?.name || '3ème')}.</p>
           </div>
-          <a href="#/admin" class="btn btn-outline btn-sm">Gérer « À la une » (Admin)</a>
+          ${
+            isAdminMode()
+              ? `<a href="#/admin" id="home-manage-featured-btn" class="btn btn-outline btn-sm">Gérer « À la une »</a>`
+              : ''
+          }
         </div>
 
         <div class="grid grid-3">
-          ${featured
+          ${buildFeaturedCardsForClass(store, activeClass?.id || '3eme', featured)
             .map(
               (item) => `
               <article class="card card-interactive">
@@ -397,7 +479,7 @@ export function renderHomeView(store) {
                 </div>
                 <h3>${escapeHtml(item.title)}</h3>
                 <p style="font-size:0.92rem;color:var(--indigo-700);flex:1;">${escapeHtml(item.description)}</p>
-                <a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-indigo">Ouvrir la ressource</a>
+                <a href="${escapeHtml(item.href)}" class="btn btn-indigo featured-open-btn">Ouvrir la ressource</a>
               </article>
             `
             )
