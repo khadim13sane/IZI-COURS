@@ -266,7 +266,8 @@
 
 /* Pied de page */
 .site-footer {
-  background-color: var(--indigo-900);
+  background-color: var(--surface-ink);
+  border-top: 2px solid var(--gold-500);
   color: #EAE6F7;
   padding-block: 2.75rem 5.5rem;
   margin-top: 2rem;
