@@ -70,7 +70,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     /* Thème sombre « Nuit indigo & doré » */
     --bg-lavender: #0F0D21;
     --bg-lavender-soft: #171430;
@@ -117,4 +117,52 @@
     --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.38);
     --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.45);
   }
+}
+
+:root[data-theme="dark"] {
+  /* Thème sombre forcé manuellement */
+  --bg-lavender: #0F0D21;
+  --bg-lavender-soft: #171430;
+  --bg-lavender-muted: #211D42;
+  --bg-surface: #1B1838;
+  --header-bg: rgba(15, 13, 33, 0.92);
+  --hero-bg: linear-gradient(145deg, #1B1838 0%, #14112B 100%);
+  --surface-ink: #25204F;
+  --surface-ink-hover: #322C6B;
+
+  --indigo-950: #F8F7FC;
+  --indigo-900: #F2F0FA;
+  --indigo-700: #D5D0EA;
+  --indigo-500: #ABA4CC;
+  --indigo-200: #332E5C;
+  --indigo-100: #28244A;
+
+  --violet-700: #C8BFFF;
+  --violet-600: #9E8FF5;
+  --violet-500: #8675E8;
+  --violet-100: #292354;
+  --violet-50: #211C45;
+
+  --coral-800: #FFD0C9;
+  --coral-700: #E56352;
+  --coral-600: #D45140;
+  --coral-500: #F28474;
+  --coral-100: #3B1F24;
+  --coral-50: #2C171B;
+
+  --gold-700: #F2CA78;
+  --gold-500: #E5B85B;
+  --gold-100: #332914;
+
+  --success-700: #7CE0B8;
+  --success-100: #143328;
+  --danger-700: #F79B9B;
+  --danger-100: #3B1A1E;
+  --info-700: #9CB4FF;
+  --info-100: #1A2447;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.45);
 }

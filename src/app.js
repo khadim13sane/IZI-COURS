@@ -1,5 +1,5 @@
 import { store } from './state/store.js';
-import { renderHeader, bindHeaderEvents } from './components/header.js';
+import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme } from './components/header.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
@@ -198,6 +198,7 @@ function renderApp() {
 
 window.addEventListener('hashchange', renderApp);
 window.addEventListener('DOMContentLoaded', () => {
+  applyTheme(getActiveTheme());
   registerOfflineWorker((online) => {
     isOnline = online;
     const badge = document.querySelector('.demo-banner .badge');

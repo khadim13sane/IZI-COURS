@@ -1,9 +1,36 @@
 import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 
+export function getActiveTheme() {
+  try {
+    const saved = localStorage.getItem('daraji:theme');
+    if (saved === 'dark' || saved === 'light') return saved;
+  } catch {
+    // ignore storage errors
+  }
+  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
+  }
+  return 'light';
+}
+
+export function applyTheme(theme) {
+  const next = theme === 'dark' ? 'dark' : 'light';
+  if (typeof document !== 'undefined') {
+    document.documentElement.dataset.theme = next;
+  }
+  try {
+    localStorage.setItem('daraji:theme', next);
+  } catch {
+    // ignore storage errors
+  }
+  return next;
+}
+
 export function renderHeader(store, currentRoute, isOnline) {
   const { profile } = store.getState();
   const activeClassHref = `#/classe/${encodeURIComponent(profile.classId || '3eme')}`;
+  const isDark = getActiveTheme() === 'dark';
 
   return `
     <div class="demo-banner" role="note">
@@ -15,7 +42,17 @@ export function renderHeader(store, currentRoute, isOnline) {
     <header class="site-header">
       <div class="container header-inner">
         <a href="#/" class="brand-link" aria-label="Accueil Daraji">
-          <img src="./assets/logo-daraji.svg" alt="Daraji — Collège et Lycée Sénégal" class="brand-logo" width="164" height="39" />
+          <svg class="brand-emblem" width="38" height="38" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="39" height="39" rx="11" fill="#1E1B4B" stroke="var(--gold-500)" stroke-width="1.4"/>
+            <rect x="8.5" y="27" width="12" height="4.8" rx="2.4" fill="#F7F5FC"/>
+            <rect x="12.5" y="19.5" width="15" height="4.8" rx="2.4" fill="#E5B85B"/>
+            <rect x="16.5" y="12" width="16" height="4.8" rx="2.4" fill="#EE6F5D"/>
+            <circle cx="29.5" cy="26.5" r="2.8" fill="#E5B85B"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Daraji</span>
+            <span class="brand-sub">COLLÈGE &amp; LYCÉE · SN</span>
+          </span>
         </a>
 
         <nav class="header-nav-links" aria-label="Navigation principale">
@@ -43,6 +80,17 @@ export function renderHeader(store, currentRoute, isOnline) {
         </form>
 
         <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="btn btn-outline btn-sm"
+            aria-label="${isDark ? 'Passer au thème clair' : 'Passer au thème sombre'}"
+            aria-pressed="${isDark ? 'true' : 'false'}"
+            title="Changer de thème (Clair / Sombre)"
+          >
+            ${renderIcon(isDark ? 'sun' : 'moon', { size: 16 })}
+            <span class="theme-toggle-label">${isDark ? 'Clair' : 'Sombre'}</span>
+          </button>
           <a href="#/compte" class="btn btn-outline btn-sm" aria-label="Accéder au compte élève de ${escapeHtml(profile.firstName)}">
             ${renderIcon('user', { size: 17 })}
             <span>${escapeHtml(profile.firstName)} · ${escapeHtml(store.getClassById(profile.classId)?.name || '3ème')}</span>
@@ -54,6 +102,15 @@ export function renderHeader(store, currentRoute, isOnline) {
 }
 
 export function bindHeaderEvents(root, store, navigate) {
+  const themeBtn = root.querySelector('#theme-toggle-btn');
+  themeBtn?.addEventListener('click', () => {
+    const next = applyTheme(getActiveTheme() === 'dark' ? 'light' : 'dark');
+    const isDark = next === 'dark';
+    themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', isDark ? 'Passer au thème clair' : 'Passer au thème sombre');
+    themeBtn.innerHTML = `${renderIcon(isDark ? 'sun' : 'moon', { size: 16 })}<span class="theme-toggle-label">${isDark ? 'Clair' : 'Sombre'}</span>`;
+  });
+
   const form = root.querySelector('#global-search-form');
   const input = root.querySelector('#global-search-input');
   const dropdown = root.querySelector('#header-search-dropdown');
