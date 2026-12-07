@@ -65,6 +65,41 @@ export function renderHomeView(store) {
       </div>
     </section>
 
+    <div class="home-ticker" role="region" aria-label="Parcours et fonctionnalités Daraji">
+      <div class="ticker-viewport" tabindex="0">
+        <div class="ticker-track">
+          <ul class="ticker-group">
+            <li class="ticker-item">Choisis ta classe</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+            <li class="ticker-item">Retrouve tes matières</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+            <li class="ticker-item">Avance leçon par leçon</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+            <li class="ticker-item">Entraîne-toi avec des exercices corrigés</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+            <li class="ticker-item">Vérifie avec les quiz</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+            <li class="ticker-item">Révise même hors connexion</li>
+            <li class="ticker-sep" aria-hidden="true">·</li>
+          </ul>
+          <ul class="ticker-group" aria-hidden="true">
+            <li class="ticker-item">Choisis ta classe</li>
+            <li class="ticker-sep">·</li>
+            <li class="ticker-item">Retrouve tes matières</li>
+            <li class="ticker-sep">·</li>
+            <li class="ticker-item">Avance leçon par leçon</li>
+            <li class="ticker-sep">·</li>
+            <li class="ticker-item">Entraîne-toi avec des exercices corrigés</li>
+            <li class="ticker-sep">·</li>
+            <li class="ticker-item">Vérifie avec les quiz</li>
+            <li class="ticker-sep">·</li>
+            <li class="ticker-item">Révise même hors connexion</li>
+            <li class="ticker-sep">·</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
     <section class="section" id="bloc-parcours" tabindex="-1" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
       <div class="container">
         <div class="section-header section-header-row">
