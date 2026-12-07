@@ -15,6 +15,7 @@ import { renderAccountView, bindAccountView } from './views/accountView.js';
 import { renderAdminView, bindAdminView } from './views/adminView.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
+import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
 import { renderChallengeView, bindChallengeView } from './views/challengeView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import { showToast } from './components/toast.js';
@@ -176,6 +177,9 @@ function renderApp() {
   } else if (segments[0] === 'annales') {
     mainHtml = renderAnnalesListView();
     bindMain = (c) => bindAnnalesView(c, renderApp, null);
+  } else if (segments[0] === 'examen-blanc') {
+    mainHtml = renderMockExamView(store, params);
+    bindMain = (c) => bindMockExamView(c, store, params, renderApp);
   } else if (segments[0] === 'defi') {
     mainHtml = renderChallengeView(store, params);
     bindMain = (c) => bindChallengeView(c, store, params);

@@ -2256,6 +2256,71 @@
   font-size: 1.2rem;
 }
 
+/* Mode Examen Blanc Chronométré */
+.mock-format-card.is-selected {
+  border-color: var(--violet-600);
+  background: var(--bg-lavender-soft);
+  box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.16);
+}
+
+.mock-exam-topbar {
+  position: sticky;
+  top: 68px;
+  z-index: 25;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--surface-card, #ffffff);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.mock-exam-topbar.is-warning {
+  border-color: var(--coral-500);
+}
+
+.mock-exam-alert-5min {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: rgba(244, 114, 94, 0.12);
+  border: 1px solid rgba(244, 114, 94, 0.45);
+  color: var(--indigo-900);
+  font-size: 0.92rem;
+}
+
+.mock-exam-answer {
+  width: 100%;
+  resize: vertical;
+  min-height: 82px;
+  font-family: inherit;
+}
+
+.mock-exam-draft-preview {
+  display: block;
+  max-width: 280px;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.mock-exam-scorecard {
+  border-top: 4px solid var(--violet-600);
+}
+
+.mock-exam-tips-card {
+  padding: 0.9rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--indigo-200);
+  font-size: 0.92rem;
+}
+
 :root[data-data-saver="1"] * {
   animation: none !important;
   transition: none !important;

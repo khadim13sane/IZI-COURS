@@ -28,6 +28,7 @@ function createDefaultState() {
     favorites: ['3eme-maths-thales'],
     offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
     quizScores: {},
+    mockExams: [],
     xp: 0,
     dataSaver: false,
     classes: cloneData(INITIAL_CLASSES),
@@ -74,6 +75,7 @@ class DarajiStore {
         classes: base.classes,
         subjects: mergedSubjects,
         lessons: mergedLessons,
+        mockExams: Array.isArray(parsed.mockExams) ? parsed.mockExams : [],
         profile: { ...base.profile, ...(parsed.profile || {}) }
       };
     } catch {
@@ -269,6 +271,29 @@ class DarajiStore {
     this.state.quizScores[lessonId] = entry;
     this.save();
     return entry;
+  }
+
+  saveMockExamResult(entry) {
+    if (!Array.isArray(this.state.mockExams)) {
+      this.state.mockExams = [];
+    }
+    const existingIdx = entry.id ? this.state.mockExams.findIndex((item) => item.id === entry.id) : -1;
+    const record = {
+      ...entry,
+      id: entry.id || `exam-${Date.now()}`,
+      updatedAt: new Date().toISOString(),
+      createdAt: entry.createdAt || new Date().toISOString()
+    };
+    if (existingIdx >= 0) {
+      this.state.mockExams[existingIdx] = record;
+    } else {
+      this.state.mockExams.unshift(record);
+      if (this.state.mockExams.length > 50) {
+        this.state.mockExams = this.state.mockExams.slice(0, 50);
+      }
+    }
+    this.save();
+    return record;
   }
 
   updateProfile(patch) {

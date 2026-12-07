@@ -6,7 +6,7 @@ import { escapeHtml } from '../utils/dom.js';
 let trackerClassFilter = '';
 
 export function renderTrackerView(store) {
-  const { classes } = store.getState();
+  const { classes, mockExams = [] } = store.getState();
 
   const filteredCatalog = trackerClassFilter
     ? CURRICULUM_SOURCES_CATALOG.filter((row) => row.classId === trackerClassFilter)
@@ -69,6 +69,64 @@ export function renderTrackerView(store) {
             </div>
           </div>
         </div>
+
+        <article class="card" id="tracker-mock-exams" style="margin-bottom:1.75rem;">
+          <div class="cluster" style="justify-content:space-between;margin-bottom:0.75rem;">
+            <div>
+              <h2>Examens Blancs réalisés (BFEM &amp; BAC)</h2>
+              <p class="muted" style="font-size:0.9rem;">
+                Historique de tes simulations chronométrées avec note sur 20 et mention.
+              </p>
+            </div>
+            <a href="#/examen-blanc" class="btn btn-primary btn-sm">Nouvel examen blanc</a>
+          </div>
+          ${
+            mockExams.length
+              ? `<div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Examen</th>
+                        <th scope="col">Matière</th>
+                        <th scope="col">Format</th>
+                        <th scope="col">Note</th>
+                        <th scope="col">Mention</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      ${mockExams
+                        .map((item) => {
+                          const dateStr = item.createdAt
+                            ? new Date(item.createdAt).toLocaleDateString('fr-FR', {
+                                day: '2-digit',
+                                month: 'short',
+                                year: 'numeric'
+                              })
+                            : '';
+                          const badgeClass = item.badge === 'BFEM' ? 'badge-violet' : 'badge-coral';
+                          return `
+                            <tr>
+                              <td><span class="badge ${badgeClass}">${escapeHtml(item.badge || item.exam)}</span></td>
+                              <td><strong>${escapeHtml(item.subjectLabel)}</strong></td>
+                              <td style="font-size:0.86rem;">${escapeHtml(item.formatLabel)}</td>
+                              <td><strong>${Number(item.scoreOutOf20 || 0).toFixed(1).replace('.', ',')} / 20</strong></td>
+                              <td><span class="badge badge-indigo">${escapeHtml(item.mention || '—')}</span></td>
+                              <td style="font-size:0.85rem;">${escapeHtml(dateStr)}</td>
+                              <td>
+                                <a href="#/examen-blanc?paper=${encodeURIComponent(item.paperId)}" class="btn btn-outline btn-sm">Refaire</a>
+                              </td>
+                            </tr>
+                          `;
+                        })
+                        .join('')}
+                    </tbody>
+                  </table>
+                </div>`
+              : `<p class="muted" style="font-size:0.9rem;">Aucun examen blanc enregistré pour le moment. Lance ton premier entraînement chronométré depuis l’onglet Annales.</p>`
+          }
+        </article>
 
         <article class="card" style="margin-bottom:1.75rem;">
           <div class="cluster" style="justify-content:space-between;">

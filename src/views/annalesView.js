@@ -63,6 +63,26 @@ export function renderAnnalesListView() {
           <a href="#/classe/3eme" class="btn btn-outline btn-sm">Cours de 3ème</a>
         </div>
 
+        <div class="card" id="annales-mock-exam-banner" style="margin-bottom:1.25rem;border:1.5px solid rgba(109, 40, 217, 0.25);">
+          <div class="cluster" style="justify-content:space-between;align-items:center;">
+            <div class="stack-sm" style="gap:0.35rem;">
+              <div class="cluster">
+                <span class="badge badge-violet">BFEM · 3ème</span>
+                <span class="badge badge-coral">BAC · Terminale</span>
+                <span class="badge badge-indigo">Nouveau</span>
+              </div>
+              <h2 style="font-size:1.2rem;margin:0;">Mode Examen Blanc Chronométré</h2>
+              <p class="muted" style="font-size:0.9rem;margin:0;">
+                Choisis une matière, un format (20 min Express ou Conditions réelles), rédige ou photographie ton brouillon sans voir la correction, puis obtiens ta note sur 20 façon correcteur officiel.
+              </p>
+            </div>
+            <a href="#/examen-blanc" class="btn btn-primary" id="annales-launch-mock-exam">
+              ${renderIcon('play', { size: 17 })}
+              <span>Lancer un Examen Blanc</span>
+            </a>
+          </div>
+        </div>
+
         <div class="card card-lavender" style="margin-bottom:1.5rem;">
           <div class="grid grid-3">
             <div class="form-field">
@@ -121,9 +141,14 @@ export function renderAnnalesListView() {
                       <span>Barème : <strong>${paper.totalPoints} pts</strong></span>
                       <span>${paper.exercises.length} exercice${paper.exercises.length > 1 ? 's' : ''}</span>
                     </div>
-                    <a href="#/annales/${encodeURIComponent(paper.id)}" class="btn btn-primary">
-                      Ouvrir le sujet complet
-                    </a>
+                    <div class="cluster">
+                      <a href="#/annales/${encodeURIComponent(paper.id)}" class="btn btn-primary" style="flex:1;">
+                        Ouvrir le sujet complet
+                      </a>
+                      <a href="#/examen-blanc?paper=${encodeURIComponent(paper.id)}" class="btn btn-outline btn-sm">
+                        Examen blanc
+                      </a>
+                    </div>
                   </article>
                 `
                   )
