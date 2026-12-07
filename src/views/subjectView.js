@@ -317,7 +317,7 @@ export function renderSubjectView(store, classId, subjectId) {
                       const bestT = qStat?.bestTotal ?? qStat?.total;
                       const isDone = item.lessonId ? completedLessons.includes(item.lessonId) : false;
                       const isInProgress = !isDone && Boolean(qStat);
-                      const statusLabel = isDone ? '✓ Terminé' : isInProgress ? 'En cours' : 'À faire';
+                      const statusLabel = isDone ? `${renderIcon('check', { size: 13 })} Terminé` : isInProgress ? 'En cours' : 'À faire';
                       const statusClass = isDone ? 'badge-success' : isInProgress ? 'badge-coral' : 'badge-indigo';
                       const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
                       return `

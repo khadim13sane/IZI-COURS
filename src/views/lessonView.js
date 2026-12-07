@@ -386,7 +386,7 @@ export function renderLessonView(store, lessonId) {
                 </div>
                 <button type="button" class="btn ${isDone ? 'btn-soft' : 'btn-primary'}" id="complete-bottom-btn" aria-pressed="${isDone}">
                   ${renderIcon('check', { size: 16 })}
-                  <span>${isDone ? '✓ Leçon terminée' : 'Marquer comme terminé ✓'}</span>
+                  <span>${isDone ? 'Leçon terminée' : 'Marquer comme terminé'}</span>
                 </button>
               </div>
               ${
@@ -479,7 +479,7 @@ export function bindLessonView(container, store, lessonId) {
     }
     if (completeBottomBtn) {
       completeBottomBtn.className = `btn ${added ? 'btn-soft' : 'btn-primary'}`;
-      completeBottomBtn.innerHTML = `${renderIcon('check', { size: 16 })} <span>${added ? '✓ Leçon terminée' : 'Marquer comme terminé ✓'}</span>`;
+      completeBottomBtn.innerHTML = `${renderIcon('check', { size: 16 })} <span>${added ? 'Leçon terminée' : 'Marquer comme terminé'}</span>`;
       completeBottomBtn.setAttribute('aria-pressed', String(added));
     }
   };

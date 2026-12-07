@@ -308,7 +308,7 @@ export function formatFormulaBox(formulaText) {
   const raw = String(formulaText ?? '').trim();
   if (!raw) return '';
   const items = raw
-    .split(/\s*\|\s*/)
+    .split(/\s+\|\s+/)
     .map((s) => s.trim())
     .filter(Boolean);
   return items
