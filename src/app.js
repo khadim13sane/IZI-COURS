@@ -12,6 +12,7 @@ import { renderSearchView, bindSearchView } from './views/searchView.js';
 import { renderAccountView, bindAccountView } from './views/accountView.js';
 import { renderAdminView, bindAdminView } from './views/adminView.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
+import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import { showToast } from './components/toast.js';
 
@@ -160,6 +161,13 @@ function renderApp() {
   } else if (segments[0] === 'suivi') {
     mainHtml = renderTrackerView(store);
     bindMain = (c) => bindTrackerView(c, renderApp);
+  } else if (segments[0] === 'annales' && segments[1]) {
+    const paperId = segments[1];
+    mainHtml = renderAnnaleDetailView(paperId);
+    bindMain = (c) => bindAnnalesView(c, renderApp, paperId);
+  } else if (segments[0] === 'annales') {
+    mainHtml = renderAnnalesListView();
+    bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);

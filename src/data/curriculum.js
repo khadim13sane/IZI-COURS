@@ -203,9 +203,9 @@ export const RESOURCE_CATEGORIES = [
 export const HOME_RESOURCE_HUBS = [
   {
     id: 'examens',
-    title: 'Examens (BFEM, Bac & Concours)',
-    description: 'Sujets blancs, barèmes et méthodes de gestion du temps le jour J.',
-    filterType: 'category:annales',
+    title: 'Annales BFEM & Bac',
+    description: 'Sujets complets datés, barèmes sur 20, chronomètre et corrigés détaillés.',
+    filterType: 'route:annales',
     iconKey: 'graduation'
   },
   {
