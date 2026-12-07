@@ -173,6 +173,7 @@ function replaceLatexCommandsRecursive(escaped) {
 
   // Remplacements de symboles LaTeX courants
   res = res
+    .replace(/\{,\}/g, ',')
     .replace(/\\left\s*\(/g, '<span class="math-paren">(</span>')
     .replace(/\\right\s*\)/g, '<span class="math-paren">)</span>')
     .replace(/\\left\s*\[/g, '<span class="math-paren">[</span>')

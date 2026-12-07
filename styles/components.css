@@ -1155,12 +1155,33 @@
 }
 
 .math-inline {
-  font-family: Georgia, 'Times New Roman', Cambria, serif;
-  font-size: 1.06em;
-  color: var(--indigo-900);
-  padding: 0.06em 0.24em;
-  border-radius: 4px;
-  background: var(--bg-lavender-soft);
+  font-family: inherit;
+  font-size: 1em;
+  font-style: normal;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  background: transparent !important;
+}
+
+.math-inline .katex,
+.td-paper .math-inline,
+.td-paper .katex,
+.lesson-paper .math-inline,
+.lesson-paper .katex {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  font-size: 1em;
+  font-style: normal;
+}
+
+.td-paper .katex .mord.text,
+.td-paper .katex .mord:not(.mathnormal),
+.lesson-paper .katex .mord.text,
+.lesson-paper .katex .mord:not(.mathnormal) {
+  font-style: normal;
 }
 
 .math-fn {
@@ -1171,9 +1192,9 @@
 }
 
 .math-text {
-  font-family: var(--font-sans);
+  font-family: inherit;
   font-style: normal;
-  font-size: 0.9em;
+  font-size: 1em;
 }
 
 .math-cal {
