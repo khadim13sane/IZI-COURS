@@ -2227,6 +2227,35 @@
   }
 }
 
+/* Défi WhatsApp entre amis */
+.btn-whatsapp {
+  background-color: #15803D;
+  color: #FFFFFF;
+  border-color: #15803D;
+}
+
+.btn-whatsapp:hover {
+  background-color: #166534;
+  border-color: #166534;
+  color: #FFFFFF;
+}
+
+.challenge-hero-card {
+  border-top: 4px solid var(--coral-500);
+}
+
+.challenge-versus-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  padding: 1rem 1.2rem;
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--indigo-200);
+  border-radius: var(--radius-md);
+  font-size: 1.2rem;
+}
+
 :root[data-data-saver="1"] * {
   animation: none !important;
   transition: none !important;

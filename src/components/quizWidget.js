@@ -3,7 +3,7 @@ import { formatMathInline } from '../utils/mathFormat.js';
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
 
-function buildQuestionPool(lesson, store, maxCount) {
+export function buildQuestionPool(lesson, store, maxCount) {
   const base = (lesson.quiz || []).map((q, idx) => ({
     ...q,
     topicLabel: lesson.chapter || lesson.title,
@@ -213,6 +213,28 @@ export function bindQuizWidget(container, lesson, store) {
     const xpEarned = correct * 10 + (correct === total ? 20 : 0);
     const saved = store.saveQuizScore(lesson.id, correct, total);
 
+    const challengerName = store.getState().profile?.firstName || 'Un ami';
+    const challengeCount = Math.min(5, total);
+    let challengeCorrect = 0;
+    for (let i = 0; i < challengeCount; i += 1) {
+      if (answers.get(i)?.isRight) challengeCorrect += 1;
+    }
+    const base =
+      typeof window !== 'undefined' && window.location
+        ? `${window.location.origin}${window.location.pathname}`
+        : 'https://izi-cours.vercel.app/';
+    const challengeQuery = new URLSearchParams({
+      classe: lesson.classId,
+      matiere: lesson.subjectId,
+      lecon: lesson.id,
+      challenger: challengerName,
+      score: String(challengeCorrect),
+      total: String(challengeCount),
+      ids: Array.from({ length: challengeCount }, (_, i) => i).join(',')
+    });
+    const challengeUrl = `${base}#/defi?${challengeQuery.toString()}`;
+    const waText = `${challengerName} a fait ${challengeCorrect}/${challengeCount} sur « ${lesson.title} » sur Daraji ! Peux-tu le battre en 1 min sans rien télécharger ? ${challengeUrl}`;
+
     if (bestBadge && saved) {
       bestBadge.className = 'badge badge-success';
       bestBadge.textContent = `Meilleur score : ${saved.bestScore} / ${saved.bestTotal}`;
@@ -263,6 +285,16 @@ export function bindQuizWidget(container, lesson, store) {
         }
 
         <div class="cluster" style="margin-top:0.75rem;">
+          <a
+            href="https://wa.me/?text=${encodeURIComponent(waText)}"
+            target="_blank"
+            rel="noopener"
+            id="quiz-challenge-wa-btn"
+            class="btn btn-whatsapp btn-sm"
+          >
+            ${renderIcon('share', { size: 15 })}
+            <span>Défier un ami sur WhatsApp</span>
+          </a>
           <button type="button" id="quiz-reset-btn" class="btn btn-outline btn-sm">Refaire le quiz</button>
           <a href="#bloc-exercices" id="quiz-to-exercises-btn" class="btn btn-primary btn-sm">Passer aux exercices corrigés</a>
         </div>
