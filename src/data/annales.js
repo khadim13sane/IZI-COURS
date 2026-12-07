@@ -5,6 +5,7 @@
 
 import { ANNALES_BFEM_ARCHIVE } from './annales-bfem.js';
 import { ANNALES_BFEM_PC_ARCHIVE } from './annales-bfem-pc.js';
+import { ANNALES_BFEM_FR_ARCHIVE } from './annales-bfem-fr.js';
 import { ANNALES_BAC_ARCHIVE } from './annales-bac.js';
 import { ANNALES_BAC_PC_ARCHIVE } from './annales-bac-pc.js';
 
@@ -204,6 +205,7 @@ export const ANNALES_PAPERS = [
   ...ANNALES_2025,
   ...ANNALES_BFEM_ARCHIVE,
   ...ANNALES_BFEM_PC_ARCHIVE,
+  ...ANNALES_BFEM_FR_ARCHIVE,
   ...ANNALES_BAC_ARCHIVE,
   ...ANNALES_BAC_PC_ARCHIVE
 ];

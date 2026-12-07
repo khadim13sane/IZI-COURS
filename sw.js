@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v37';
+const CACHE_NAME = 'daraji-cache-v38';
 const ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,7 @@ const ASSETS = [
   './src/data/annales.js',
   './src/data/annales-bfem.js',
   './src/data/annales-bfem-pc.js',
+  './src/data/annales-bfem-fr.js',
   './src/data/annales-bac.js',
   './src/data/annales-bac-pc.js',
   './src/data/lessons.js',
