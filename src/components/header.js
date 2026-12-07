@@ -130,9 +130,9 @@ export function renderHeader(store, currentRoute, isOnline) {
             ${renderIcon(isDark ? 'sun' : 'moon', { size: 16 })}
             <span class="theme-toggle-label">${isDark ? 'Clair' : 'Sombre'}</span>
           </button>
-          <a href="#/compte" class="btn btn-outline btn-sm" aria-label="Accéder au compte élève de ${escapeHtml(profile.firstName)}">
+          <a href="#/compte" class="btn btn-outline btn-sm header-profile-btn" aria-label="Accéder au compte élève de ${escapeHtml(profile.firstName)}">
             ${renderIcon('user', { size: 17 })}
-            <span>${escapeHtml(profile.firstName)} · ${escapeHtml(store.getClassById(profile.classId)?.name || '3ème')}</span>
+            <span>${escapeHtml(profile.firstName)} · ${escapeHtml(profile.seriesLabel || store.getClassById(profile.classId)?.name || '3ème')}</span>
           </a>
         </div>
       </div>

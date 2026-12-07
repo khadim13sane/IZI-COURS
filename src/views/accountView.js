@@ -45,7 +45,10 @@ export function renderAccountView(store) {
             <h1>Mon espace élève</h1>
             <p class="muted">Suis ta progression, gère tes favoris et tes ressources enregistrées hors connexion.</p>
           </div>
-          <a href="#/admin" class="btn btn-outline btn-sm">Accéder à l’administration</a>
+          <div class="cluster">
+            <button type="button" id="reopen-onboarding-btn" class="btn btn-soft btn-sm">Changer de classe / objectif</button>
+            <a href="#/admin" class="btn btn-outline btn-sm">Accéder à l’administration</a>
+          </div>
         </div>
 
         <div class="grid grid-3" style="margin-bottom:1.5rem;">
@@ -267,5 +270,12 @@ export function bindAccountView(container, store, rerender) {
     } catch {
       showToast(txt);
     }
+  });
+
+  container.querySelector('#reopen-onboarding-btn')?.addEventListener('click', () => {
+    if (typeof window !== 'undefined') {
+      window.__darajiForceOnboarding = true;
+    }
+    rerender();
   });
 }

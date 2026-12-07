@@ -3,9 +3,32 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { escapeHtml } from '../utils/dom.js';
 
+function getExamCountdownInfo(classId) {
+  if (classId !== '3eme' && classId !== 'terminale') return null;
+  const now = new Date();
+  const isBfem = classId === '3eme';
+  const month = isBfem ? 6 : 6; // juillet (0-indexed = 6)
+  const day = isBfem ? 15 : 1;
+  let target = new Date(now.getFullYear(), month, day);
+  if (target <= now) {
+    target = new Date(now.getFullYear() + 1, month, day);
+  }
+  const daysLeft = Math.max(1, Math.ceil((target - now) / (1000 * 60 * 60 * 24)));
+  return {
+    examName: isBfem ? 'BFEM' : 'BAC',
+    daysLeft,
+    targetYear: target.getFullYear()
+  };
+}
+
 export function renderHomeView(store) {
   const state = store.getState();
-  const { classes, subjects, featured, offlineIds } = state;
+  const { classes, subjects, featured, offlineIds, profile } = state;
+  const activeClass = store.getClassById(profile?.classId || '3eme') || classes[0];
+  const activeSubjects = (activeClass?.subjects || [])
+    .map((sid) => store.getSubjectById(sid))
+    .filter(Boolean);
+  const countdown = getExamCountdownInfo(activeClass?.id);
 
   return `
     <section class="hero-section">
@@ -76,6 +99,36 @@ export function renderHomeView(store) {
             ${renderIcon('download', { size: 15 })}
             <span>Installer Daraji sur mon téléphone</span>
           </button>
+        </div>
+
+        <div class="my-class-strip" id="my-class-strip">
+          <div class="my-class-subjects">
+            <div class="cluster" style="justify-content:space-between;">
+              <strong>Ma classe : ${escapeHtml(profile?.seriesLabel || activeClass?.name || '3ème')} — Tes matières</strong>
+              <a href="#/classe/${encodeURIComponent(activeClass?.id || '3eme')}" class="btn btn-outline btn-sm">Tout voir</a>
+            </div>
+            <div class="cluster" style="margin-top:0.55rem;">
+              ${activeSubjects
+                .map(
+                  (subj) => `
+                <a href="#/classe/${encodeURIComponent(activeClass.id)}/${encodeURIComponent(subj.id)}" class="btn btn-soft btn-sm">
+                  ${escapeHtml(subj.name)}
+                </a>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+          ${
+            countdown
+              ? `<div class="exam-countdown-card" id="exam-countdown-card">
+                  <span class="badge badge-coral">Compte à rebours ${countdown.examName}</span>
+                  <strong style="font-size:1.35rem;color:var(--indigo-900);">${countdown.daysLeft} jours restants</strong>
+                  <span class="muted" style="font-size:0.78rem;">Session ${countdown.targetYear} (date indicative)</span>
+                  <a href="#/annales" class="btn btn-primary btn-sm" style="margin-top:0.2rem;">S’entraîner sur les annales</a>
+                </div>`
+              : ''
+          }
         </div>
       </div>
     </section>

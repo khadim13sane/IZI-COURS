@@ -19,7 +19,10 @@ function createDefaultState() {
       lastName: 'Ndiaye',
       school: 'Lycée / Collège de démonstration (Dakar)',
       classId: '3eme',
-      examGoal: 'BFEM — Mention Très Bien'
+      seriesId: '',
+      seriesLabel: '3ème',
+      examGoal: 'BFEM — Mention Très Bien',
+      onboardingDone: false
     },
     completedLessons: [],
     favorites: ['3eme-maths-thales'],

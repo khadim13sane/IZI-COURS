@@ -4,6 +4,7 @@ import { clearAnimatedHeadline } from './components/animatedHeadline.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
+import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderClassView, bindClassView } from './views/classView.js';
 import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
@@ -185,12 +186,14 @@ function renderApp() {
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
     ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen))}
+    ${renderOnboardingModal(store)}
   `;
 
   bindHeaderEvents(root, store, navigate);
   bindMain(root);
   bindBackToTop(root);
   bindAssistantEvents(root, store, () => currentLessonId);
+  bindOnboardingModal(root, store, renderApp);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
     el.addEventListener('click', (e) => {
