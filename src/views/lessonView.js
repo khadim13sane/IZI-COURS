@@ -5,6 +5,94 @@ import { renderDiagram } from '../components/diagrams.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
+import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
+
+const DEFAULT_EXERCISES_PER_PAGE = 10;
+const exerciseUiStateByLesson = new Map();
+
+function getExerciseUiState(lesson) {
+  const key = lesson.id;
+  if (!exerciseUiStateByLesson.has(key)) {
+    exerciseUiStateByLesson.set(key, {
+      page: 1,
+      expanded: new Set()
+    });
+  }
+  return exerciseUiStateByLesson.get(key);
+}
+
+function getExercisesPerPage(lesson) {
+  const configured = Number(lesson.exercisesPerPage);
+  return configured > 0 ? configured : DEFAULT_EXERCISES_PER_PAGE;
+}
+
+function formatExerciseHeading(ex, globalIdx) {
+  const title = String(ex.title || '').trim();
+  const num = globalIdx + 1;
+  if (!title) return `Exercice ${num}`;
+  if (/^Exercice\s+\d+/i.test(title)) return title;
+  return `Exercice ${num} : ${title}`;
+}
+
+function renderExerciseCardsHtml(exercises, startIdx, expandedSet) {
+  return exercises
+    .map((ex, offset) => {
+      const globalIdx = startIdx + offset;
+      const isExpanded = expandedSet.has(globalIdx);
+      return `
+        <article class="exercise-card" data-exercise-index="${globalIdx}">
+          <h3>${escapeHtml(formatExerciseHeading(ex, globalIdx))}</h3>
+          <div class="exercise-statement" style="margin-top:0.45rem;">${formatExerciseContent(ex.statement)}</div>
+          <button
+            type="button"
+            class="btn btn-outline btn-sm toggle-solution-btn"
+            data-target="solution-${globalIdx}"
+            data-exercise-index="${globalIdx}"
+            aria-expanded="${isExpanded ? 'true' : 'false'}"
+            style="margin-top:0.75rem;"
+          >
+            ${isExpanded ? 'Masquer la correction' : 'Afficher la correction détaillée'}
+          </button>
+          <div id="solution-${globalIdx}" class="solution-box" ${isExpanded ? '' : 'hidden'}>
+            <strong>Correction pas à pas :</strong>
+            <div class="exercise-solution" style="margin-top:0.35rem;">${formatExerciseContent(ex.solution)}</div>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+}
+
+function renderPaginationBar(position, currentPage, totalPages, totalItems, pageSize) {
+  if (totalPages <= 1) return '';
+  const startNum = (currentPage - 1) * pageSize + 1;
+  const endNum = Math.min(currentPage * pageSize, totalItems);
+  return `
+    <nav class="exercise-pagination" data-pagination-pos="${position}" aria-label="Pagination des exercices (${position === 'top' ? 'haut' : 'bas'})">
+      <span class="exercise-pagination-info" aria-live="polite">
+        Page ${currentPage} sur ${totalPages} · Exercices ${startNum} à ${endNum} sur ${totalItems}
+      </span>
+      <div class="exercise-pagination-controls">
+        <button
+          type="button"
+          class="btn btn-outline btn-sm exercise-page-prev"
+          ${currentPage <= 1 ? 'disabled' : ''}
+          aria-label="Page précédente d’exercices"
+        >
+          Précédent
+        </button>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm exercise-page-next"
+          ${currentPage >= totalPages ? 'disabled' : ''}
+          aria-label="Page suivante d’exercices"
+        >
+          Suivant
+        </button>
+      </div>
+    </nav>
+  `;
+}
 
 export function renderLessonView(store, lessonId) {
   const lesson = store.getLessonById(lessonId);
@@ -176,7 +264,7 @@ export function renderLessonView(store, lessonId) {
                 <div class="stack-sm" style="margin-top:0.75rem;">
                   ${(sec.paragraphs || []).map((p) => `<p>${nl2br(p)}</p>`).join('')}
                 </div>
-                ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formule clé">${escapeHtml(sec.formula)}</div>` : ''}
+                ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formule clé">${formatMathInline(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}
                 ${
                   sec.table
@@ -210,38 +298,26 @@ export function renderLessonView(store, lessonId) {
                 : ''
             }
 
-            ${
-              lesson.exercises?.length
-                ? `<section class="lesson-section" id="bloc-exercices">
+            ${(() => {
+              const allExercises = lesson.exercises || [];
+              if (!allExercises.length) return '';
+              const pageSize = getExercisesPerPage(lesson);
+              const totalPages = Math.max(1, Math.ceil(allExercises.length / pageSize));
+              const exUi = getExerciseUiState(lesson);
+              if (exUi.page > totalPages) exUi.page = totalPages;
+              const startIdx = (exUi.page - 1) * pageSize;
+              const visibleExercises = allExercises.slice(startIdx, startIdx + pageSize);
+              return `<section class="lesson-section" id="bloc-exercices">
                     <h2 class="cluster" style="gap:0.5rem;">${renderIcon('exercises', { size: 22 })} <span>Exercices avec corrections détaillées</span></h2>
-                    <div style="margin-top:0.85rem;">
-                      ${lesson.exercises
-                        .map(
-                          (ex, idx) => `
-                        <article class="exercise-card">
-                          <h3>${escapeHtml(ex.title)}</h3>
-                          <p style="margin-top:0.45rem;">${nl2br(ex.statement)}</p>
-                          <button
-                            type="button"
-                            class="btn btn-outline btn-sm toggle-solution-btn"
-                            data-target="solution-${idx}"
-                            aria-expanded="false"
-                            style="margin-top:0.75rem;"
-                          >
-                            Afficher la correction détaillée
-                          </button>
-                          <div id="solution-${idx}" class="solution-box" hidden>
-                            <strong>Correction pas à pas :</strong>
-                            <p style="margin-top:0.35rem;">${nl2br(ex.solution)}</p>
-                          </div>
-                        </article>
-                      `
-                        )
-                        .join('')}
+                    <div id="exercises-section-body" style="margin-top:0.85rem;">
+                      ${renderPaginationBar('top', exUi.page, totalPages, allExercises.length, pageSize)}
+                      <div id="exercises-list">
+                        ${renderExerciseCardsHtml(visibleExercises, startIdx, exUi.expanded)}
+                      </div>
+                      ${renderPaginationBar('bottom', exUi.page, totalPages, allExercises.length, pageSize)}
                     </div>
-                  </section>`
-                : ''
-            }
+                  </section>`;
+            })()}
 
             <section class="lesson-section" id="bloc-memo">
               <h2 class="cluster" style="gap:0.5rem;">${renderIcon('fiches', { size: 22 })} <span>Fiche mémo &amp; Lexique</span></h2>
@@ -364,16 +440,60 @@ export function bindLessonView(container, store, lessonId) {
     });
   });
 
-  container.querySelectorAll('.toggle-solution-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const box = container.querySelector(`#${btn.dataset.target}`);
-      if (!box) return;
-      const hidden = box.hidden;
-      box.hidden = !hidden;
-      btn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
-      btn.textContent = hidden ? 'Masquer la correction' : 'Afficher la correction détaillée';
+  const exercisesSection = container.querySelector('#bloc-exercices');
+  const exercisesBody = container.querySelector('#exercises-section-body');
+  if (exercisesSection && exercisesBody && lesson.exercises?.length) {
+    const allExercises = lesson.exercises;
+    const pageSize = getExercisesPerPage(lesson);
+    const totalPages = Math.max(1, Math.ceil(allExercises.length / pageSize));
+    const exUi = getExerciseUiState(lesson);
+
+    const renderExercisesPage = (scrollToList = false) => {
+      const startIdx = (exUi.page - 1) * pageSize;
+      const visible = allExercises.slice(startIdx, startIdx + pageSize);
+      exercisesBody.innerHTML = `
+        ${renderPaginationBar('top', exUi.page, totalPages, allExercises.length, pageSize)}
+        <div id="exercises-list">
+          ${renderExerciseCardsHtml(visible, startIdx, exUi.expanded)}
+        </div>
+        ${renderPaginationBar('bottom', exUi.page, totalPages, allExercises.length, pageSize)}
+      `;
+      if (scrollToList) {
+        exercisesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+
+    exercisesBody.addEventListener('click', (e) => {
+      const solBtn = e.target.closest('.toggle-solution-btn');
+      if (solBtn) {
+        const box = exercisesBody.querySelector(`#${solBtn.dataset.target}`);
+        if (!box) return;
+        const hidden = box.hidden;
+        box.hidden = !hidden;
+        const idx = Number(solBtn.dataset.exerciseIndex);
+        if (Number.isFinite(idx)) {
+          if (hidden) exUi.expanded.add(idx);
+          else exUi.expanded.delete(idx);
+        }
+        solBtn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+        solBtn.textContent = hidden ? 'Masquer la correction' : 'Afficher la correction détaillée';
+        return;
+      }
+
+      const prevBtn = e.target.closest('.exercise-page-prev');
+      if (prevBtn && exUi.page > 1) {
+        exUi.page -= 1;
+        renderExercisesPage(true);
+        return;
+      }
+
+      const nextBtn = e.target.closest('.exercise-page-next');
+      if (nextBtn && exUi.page < totalPages) {
+        exUi.page += 1;
+        renderExercisesPage(true);
+      }
     });
-  });
+  }
 
   container.querySelector('#lesson-ask-assistant-btn')?.addEventListener('click', () => {
     document.getElementById('assistant-fab')?.click();

@@ -1,6 +1,7 @@
 import { store } from './state/store.js';
 import { renderHeader, bindHeaderEvents } from './components/header.js';
 import { renderBottomNav } from './components/bottomNav.js';
+import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderClassView, bindClassView } from './views/classView.js';
@@ -161,11 +162,13 @@ function renderApp() {
     </main>
     ${renderFooter()}
     ${renderBottomNav(store, window.location.hash || '#/')}
+    ${renderBackToTop()}
     ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen))}
   `;
 
   bindHeaderEvents(root, store, navigate);
   bindMain(root);
+  bindBackToTop(root);
   bindAssistantEvents(root, store, () => currentLessonId);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {

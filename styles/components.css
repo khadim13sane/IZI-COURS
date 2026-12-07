@@ -854,6 +854,160 @@
   max-width: 340px;
 }
 
+/* Expressions mathématiques lisibles & accessibles */
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0.12em 0.2em;
+  line-height: 1.15;
+  font-size: 0.92em;
+}
+
+.math-frac-num,
+.math-frac-den {
+  display: block;
+  text-align: center;
+  padding: 0 0.22em;
+  white-space: nowrap;
+}
+
+.math-frac-bar {
+  display: block;
+  width: 100%;
+  min-width: 1.1em;
+  height: 1.5px;
+  background: currentColor;
+  margin: 0.12em 0;
+}
+
+.math-sqrt {
+  display: inline-flex;
+  align-items: stretch;
+  vertical-align: baseline;
+  margin: 0 0.08em;
+}
+
+.math-sqrt-sign {
+  font-weight: 700;
+  line-height: 1.05;
+  padding-right: 0.04em;
+  user-select: none;
+}
+
+.math-sqrt-radicand {
+  display: inline-flex;
+  align-items: center;
+  border-top: 1.5px solid currentColor;
+  padding: 0.06em 0.18em 0 0.1em;
+}
+
+.math-thin-space {
+  display: inline-block;
+  width: 0.18em;
+}
+
+.math-space {
+  display: inline-block;
+  width: 0.9em;
+}
+
+.math-space-wide {
+  display: inline-block;
+  width: 1.8em;
+}
+
+.math-block {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.6rem 0.85rem;
+  margin: 0.6rem 0;
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--indigo-100);
+  border-radius: var(--radius-sm);
+  line-height: 1.95;
+  font-size: 1.03em;
+}
+
+.exercise-line {
+  margin: 0.38rem 0;
+  line-height: 1.85;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Pagination des séries d'exercices */
+.exercise-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.95rem;
+  margin: 0.9rem 0;
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--indigo-100);
+  border-radius: var(--radius-md);
+}
+
+.exercise-pagination-info {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--indigo-900);
+}
+
+.exercise-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Bouton fixe Retour en haut */
+.back-to-top-btn {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(var(--bottom-nav-height) + 4.85rem);
+  z-index: 930;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  border: 1.5px solid var(--indigo-200);
+  box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease;
+}
+
+.back-to-top-btn.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top-btn:hover,
+.back-to-top-btn:focus-visible {
+  background: var(--bg-lavender);
+  border-color: var(--indigo-500);
+}
+
+@media (min-width: 900px) {
+  .back-to-top-btn {
+    right: 1.75rem;
+    bottom: 5.75rem;
+  }
+}
+
 [hidden] {
   display: none !important;
 }

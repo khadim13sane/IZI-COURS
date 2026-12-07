@@ -1,0 +1,201 @@
+/**
+ * Formateur mathématique léger, accessible et hors-ligne pour Daraji.
+ * Gère les fractions empilées (numérateur / barre horizontale / dénominateur),
+ * les racines carrées avec barre supérieure, les exposants, les indices et les blocs d'équations.
+ */
+
+import { escapeHtml } from './dom.js';
+
+function findMatchingBrace(str, openIndex) {
+  let depth = 0;
+  for (let i = openIndex; i < str.length; i += 1) {
+    if (str[i] === '{') depth += 1;
+    else if (str[i] === '}') {
+      depth -= 1;
+      if (depth === 0) return i;
+    }
+  }
+  return -1;
+}
+
+function stripTagsForAria(html) {
+  return String(html || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function replaceLatexCommand(input, cmd, renderFn) {
+  let out = '';
+  let i = 0;
+  const token = `\\${cmd}{`;
+  while (i < input.length) {
+    const idx = input.indexOf(token, i);
+    if (idx === -1) {
+      out += input.slice(i);
+      break;
+    }
+    out += input.slice(i, idx);
+    const firstOpen = idx + token.length - 1;
+    const firstClose = findMatchingBrace(input, firstOpen);
+    if (firstClose === -1) {
+      out += input.slice(idx);
+      break;
+    }
+    const arg1 = input.slice(firstOpen + 1, firstClose);
+    if (cmd === 'frac') {
+      let secondStart = firstClose + 1;
+      while (secondStart < input.length && input[secondStart] === ' ') secondStart += 1;
+      if (input[secondStart] === '{') {
+        const secondClose = findMatchingBrace(input, secondStart);
+        if (secondClose !== -1) {
+          const arg2 = input.slice(secondStart + 1, secondClose);
+          out += renderFn(arg1, arg2);
+          i = secondClose + 1;
+          continue;
+        }
+      }
+      out += input.slice(idx, firstClose + 1);
+      i = firstClose + 1;
+    } else {
+      out += renderFn(arg1);
+      i = firstClose + 1;
+    }
+  }
+  return out;
+}
+
+function replaceLatexCommandsRecursive(escaped) {
+  let res = escaped;
+  // Remplacements simples de symboles LaTeX
+  res = res
+    .replace(/\\left\s*\(/g, '<span class="math-paren">(</span>')
+    .replace(/\\right\s*\)/g, '<span class="math-paren">)</span>')
+    .replace(/\\left\s*\[/g, '<span class="math-paren">[</span>')
+    .replace(/\\right\s*\]/g, '<span class="math-paren">]</span>')
+    .replace(/\\qquad/g, '<span class="math-space-wide" aria-hidden="true"></span>')
+    .replace(/\\quad/g, '<span class="math-space" aria-hidden="true"></span>')
+    .replace(/\\,/g, '<span class="math-thin-space" aria-hidden="true"></span>')
+    .replace(/\\times/g, '×')
+    .replace(/\\div/g, '÷')
+    .replace(/\\cdot/g, '·')
+    .replace(/\\le(?![a-zA-Z])/g, '≤')
+    .replace(/\\ge(?![a-zA-Z])/g, '≥')
+    .replace(/\\neq/g, '≠')
+    .replace(/\\approx/g, '≈')
+    .replace(/\\pm/g, '±')
+    .replace(/\\infty/g, '∞')
+    .replace(/\\leftrightarrow/g, '↔')
+    .replace(/\\rightarrow|\\to(?![a-zA-Z])/g, '→')
+    .replace(/\\text\{([^{}]*)\}/g, '$1');
+
+  // Jusqu'à 3 passes pour imbrications (ex. \frac{\sqrt{3}}{2})
+  for (let pass = 0; pass < 3; pass += 1) {
+    const prev = res;
+    res = replaceLatexCommand(res, 'frac', (num, den) => {
+      const innerNum = replaceLatexCommandsRecursive(num);
+      const innerDen = replaceLatexCommandsRecursive(den);
+      const aria = `${stripTagsForAria(innerNum)} sur ${stripTagsForAria(innerDen)}`;
+      return `<span class="math-frac" role="math" aria-label="${escapeHtml(aria)}"><span class="math-frac-num">${innerNum}</span><span class="math-frac-bar" aria-hidden="true"></span><span class="math-frac-den">${innerDen}</span></span>`;
+    });
+    res = replaceLatexCommand(res, 'sqrt', (rad) => {
+      const innerRad = replaceLatexCommandsRecursive(rad);
+      const aria = `racine carrée de ${stripTagsForAria(innerRad)}`;
+      return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${innerRad}</span></span>`;
+    });
+    if (res === prev) break;
+  }
+
+  // Exposants et indices LaTeX ou simples : x^{2n}, x^2, R_{eq}, R_1
+  res = res.replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>');
+  res = res.replace(/\^([0-9a-zA-Z+-])/g, '<sup>$1</sup>');
+  res = res.replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
+  res = res.replace(/([A-Za-z0-9])_([0-9a-zA-Z]+)/g, '$1<sub>$2</sub>');
+
+  return res;
+}
+
+function formatPlainMath(escaped) {
+  let res = replaceLatexCommandsRecursive(escaped);
+
+  // Racines carrées simples déjà écrites avec √(...) ou √nombre (hors balises déjà créées)
+  res = res.replace(/√\(([^()<>]+)\)/g, (_, inner) => {
+    const aria = `racine carrée de ${stripTagsForAria(inner)}`;
+    return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${inner}</span></span>`;
+  });
+  res = res.replace(/√(\d+(?:[.,]\d+)?|[a-zA-Z])(?![a-zA-Z0-9])/g, (_, inner) => {
+    const aria = `racine carrée de ${inner}`;
+    return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${inner}</span></span>`;
+  });
+
+  // Fractions numériques simples a/b (évite dates 05/12/2026, URLs, unités km/h)
+  res = res.replace(
+    /(^|[^\wÀ-ÿ/.-])(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)(?![0-9/.-])/g,
+    (_, prefix, num, den) => {
+      const aria = `${num} sur ${den}`;
+      return `${prefix}<span class="math-frac" role="math" aria-label="${escapeHtml(aria)}"><span class="math-frac-num">${num}</span><span class="math-frac-bar" aria-hidden="true"></span><span class="math-frac-den">${den}</span></span>`;
+    }
+  );
+
+  return res;
+}
+
+/**
+ * Formate un segment de texte contenant éventuellement des expressions LaTeX inline
+ * (\( ... \) ou $ ... $) ou des expressions mathématiques simples (a/b, √a, x^2).
+ */
+export function formatMathInline(text) {
+  const raw = String(text ?? '');
+  const escaped = escapeHtml(raw);
+  // Retire les délimiteurs inline \( ... \) et $...$ sans casser les prix (ex. 2 000 $)
+  const normalized = escaped
+    .replace(/\\\((.+?)\\\)/g, '$1')
+    .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, '$1');
+  return formatPlainMath(normalized);
+}
+
+/**
+ * Formate un texte multi-lignes d'exercice ou de correction :
+ * - blocs \[ ... \] et $$ ... $$ affichés en bloc centré lisible sur mobile
+ * - chaque ligne ou étape séparée clairement
+ */
+export function formatExerciseContent(text) {
+  const raw = String(text ?? '').trim();
+  if (!raw) return '';
+
+  // Extraire d'abord les blocs \[ ... \] ou $$ ... $$ même multi-lignes
+  const blockPattern = /\\\[([\s\S]*?)\\\]|\$\$([\s\S]*?)\$\$/g;
+  const parts = [];
+  let lastIndex = 0;
+  let match;
+
+  while ((match = blockPattern.exec(raw)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push({ type: 'text', value: raw.slice(lastIndex, match.index) });
+    }
+    const expr = (match[1] ?? match[2] ?? '').trim();
+    if (expr) {
+      parts.push({ type: 'block', value: expr });
+    }
+    lastIndex = match.index + match[0].length;
+  }
+  if (lastIndex < raw.length) {
+    parts.push({ type: 'text', value: raw.slice(lastIndex) });
+  }
+
+  return parts
+    .map((part) => {
+      if (part.type === 'block') {
+        const formatted = formatMathInline(part.value);
+        return `<div class="math-block" role="math" aria-label="${escapeHtml(part.value)}">${formatted}</div>`;
+      }
+      const lines = part.value
+        .split('\n')
+        .map((line) => line.trim())
+        .filter(Boolean);
+      return lines
+        .map((line) => `<p class="exercise-line">${formatMathInline(line)}</p>`)
+        .join('');
+    })
+    .join('');
+}

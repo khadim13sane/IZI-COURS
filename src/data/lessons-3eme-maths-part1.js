@@ -53,9 +53,90 @@ export const LESSONS_3EME_MATHS_PART1 = [
       { id: 'q4', question: 'Rendre rationnel le dénominateur de 6 / √3 :', options: ['2√3', '6√3', '3√2', '2'], correctIndex: 0, explanation: '6√3 / 3 = 2√3.' }
     ],
     exercises: [
-      { id: 'ex1', title: 'Exercice 1 : Réduire une somme', statement: 'Écrire sous la forme a√2 : A = 3√8 - 5√18 + √50.', solution: 'A = 3(2√2) - 5(3√2) + 5√2 = (6 - 15 + 5)√2 = -4√2.' },
-      { id: 'ex2', title: 'Exercice 2 : Expression conjuguée', statement: 'Écrire sans radical au dénominateur : B = 3 / (√5 - √2).', solution: 'B = 3(√5 + √2) / ((√5)² - (√2)²) = 3(√5 + √2) / 3 = √5 + √2.' },
-      { id: 'ex3', title: 'Exercice 3 : Comparer', statement: 'Comparer 3√5 et 2√11.', solution: '(3√5)² = 45 et (2√11)² = 44. Comme 45 > 44 et les nombres sont positifs, 3√5 > 2√11.' }
+      {
+        id: 'ex1',
+        title: 'Exercice 1 : Réduire une somme de radicaux',
+        statement: 'Écrire sous la forme a√2 :\n\\[A = 3\\sqrt{8} - 5\\sqrt{18} + \\sqrt{50}\\]',
+        solution: 'On extrait les carrés parfaits de chaque radical :\n\\[\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}\\]\n\\[\\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}\\]\n\\[\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\]\nOn remplace dans A :\n\\[A = 3(2\\sqrt{2}) - 5(3\\sqrt{2}) + 5\\sqrt{2} = (6 - 15 + 5)\\sqrt{2} = -4\\sqrt{2}\\]'
+      },
+      {
+        id: 'ex2',
+        title: 'Exercice 2 : Supprimer un radical au dénominateur',
+        statement: 'Écrire sans radical au dénominateur :\n\\[B = \\frac{3}{\\sqrt{5} - \\sqrt{2}}\\]',
+        solution: 'On multiplie le numérateur et le dénominateur par l’expression conjuguée \\(\\sqrt{5} + \\sqrt{2}\\) :\n\\[B = \\frac{3(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5} - \\sqrt{2})(\\sqrt{5} + \\sqrt{2})}\\]\n\\[B = \\frac{3(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5})^2 - (\\sqrt{2})^2} = \\frac{3(\\sqrt{5} + \\sqrt{2})}{5 - 2} = \\sqrt{5} + \\sqrt{2}\\]'
+      },
+      {
+        id: 'ex3',
+        title: 'Exercice 3 : Comparer deux nombres avec radicaux',
+        statement: 'Comparer les deux nombres positifs \\(3\\sqrt{5}\\) et \\(2\\sqrt{11}\\).',
+        solution: 'On calcule le carré de chaque nombre positif :\n\\[(3\\sqrt{5})^2 = 9 \\times 5 = 45\\]\n\\[(2\\sqrt{11})^2 = 4 \\times 11 = 44\\]\nComme \\(45 > 44\\) et que les deux nombres sont positifs, on conclut : \\(3\\sqrt{5} > 2\\sqrt{11}\\).'
+      },
+      {
+        id: 'ex4',
+        title: 'Exercice 4 : Calculer des quotients écrits en fractions',
+        statement: 'Calculer les quatre quotients suivants :\n\\[\\frac{14,7}{7} \\qquad \\frac{123}{8} \\qquad \\frac{154}{11} \\qquad \\frac{18,75}{7,5}\\]',
+        solution: 'On effectue chaque division étape par étape :\n\\[\\frac{14,7}{7} = 2,1\\]\n\\[\\frac{123}{8} = 15,375\\]\n\\[\\frac{154}{11} = 14\\]\n\\[\\frac{18,75}{7,5} = \\frac{187,5}{75} = 2,5\\]'
+      },
+      {
+        id: 'ex5',
+        title: 'Exercice 5 : Somme de racines carrées de fractions',
+        statement: 'Calculer et simplifier :\n\\[C = \\sqrt{\\frac{49}{16}} + \\sqrt{\\frac{25}{4}}\\]',
+        solution: 'On utilise \\(\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}\\) :\n\\[C = \\frac{\\sqrt{49}}{\\sqrt{16}} + \\frac{\\sqrt{25}}{\\sqrt{4}} = \\frac{7}{4} + \\frac{5}{2}\\]\nOn met au même dénominateur 4 :\n\\[C = \\frac{7}{4} + \\frac{10}{4} = \\frac{17}{4}\\]'
+      },
+      {
+        id: 'ex6',
+        title: 'Exercice 6 : Développer un carré simple',
+        statement: 'Développer et réduire :\n\\[f(x) = (3x + 2)^2\\]',
+        solution: 'On applique l’identité remarquable \\((a + b)^2 = a^2 + 2ab + b^2\\) avec \\(a = 3x\\) et \\(b = 2\\) :\n\\[f(x) = (3x)^2 + 2 \\times 3x \\times 2 + 2^2\\]\n\\[f(x) = 9x^2 + 12x + 4\\]'
+      },
+      {
+        id: 'ex7',
+        title: 'Exercice 7 : Développer avec une racine carrée',
+        statement: 'Développer et réduire :\n\\[g(x) = (2\\sqrt{3}\\,x - 3)^2\\]',
+        solution: 'On applique \\((a - b)^2 = a^2 - 2ab + b^2\\) avec \\(a = 2\\sqrt{3}\\,x\\) et \\(b = 3\\) :\n\\[g(x) = (2\\sqrt{3}\\,x)^2 - 2 \\times 2\\sqrt{3}\\,x \\times 3 + 3^2\\]\n\\[g(x) = 12x^2 - 12\\sqrt{3}\\,x + 9\\]'
+      },
+      {
+        id: 'ex8',
+        title: 'Exercice 8 : Produit de conjugués avec radicaux',
+        statement: 'Développer et réduire :\n\\[h(x) = (2\\sqrt{3}\\,x - 2\\sqrt{7})(2\\sqrt{3}\\,x + 2\\sqrt{7})\\]',
+        solution: 'On reconnaît \\((a - b)(a + b) = a^2 - b^2\\) :\n\\[h(x) = (2\\sqrt{3}\\,x)^2 - (2\\sqrt{7})^2\\]\n\\[h(x) = 4 \\times 3 x^2 - 4 \\times 7 = 12x^2 - 28\\]'
+      },
+      {
+        id: 'ex9',
+        title: 'Exercice 9 : Identité remarquable avec fractions (différence)',
+        statement: 'Développer et réduire :\n\\[r(x) = \\left(\\frac{2}{3}x - \\frac{3}{2}\\right)^2\\]',
+        solution: 'On utilise \\((a - b)^2 = a^2 - 2ab + b^2\\) :\n\\[r(x) = \\left(\\frac{2}{3}x\\right)^2 - 2 \\times \\frac{2}{3}x \\times \\frac{3}{2} + \\left(\\frac{3}{2}\\right)^2\\]\n\\[r(x) = \\frac{4}{9}x^2 - 2x + \\frac{9}{4}\\]'
+      },
+      {
+        id: 'ex10',
+        title: 'Exercice 10 : Identité remarquable avec fractions (somme)',
+        statement: 'Développer et réduire :\n\\[s(x) = \\left(\\frac{3}{2} + \\frac{5}{3}x\\right)^2\\]',
+        solution: 'On utilise \\((a + b)^2 = a^2 + 2ab + b^2\\) et on ordonne selon les puissances de \\(x\\) :\n\\[s(x) = \\left(\\frac{5}{3}x\\right)^2 + 2 \\times \\frac{3}{2} \\times \\frac{5}{3}x + \\left(\\frac{3}{2}\\right)^2\\]\n\\[s(x) = \\frac{25}{9}x^2 + 5x + \\frac{9}{4}\\]'
+      },
+      {
+        id: 'ex11',
+        title: 'Exercice 11 : Différence de deux carrés avec fractions',
+        statement: 'Développer et réduire :\n\\[t(x) = \\left(-\\frac{4}{3}x - \\frac{3}{2}\\right)\\left(-\\frac{4}{3}x + \\frac{3}{2}\\right)\\]',
+        solution: 'On applique \\((a - b)(a + b) = a^2 - b^2\\) avec \\(a = -\\frac{4}{3}x\\) et \\(b = \\frac{3}{2}\\) :\n\\[t(x) = \\left(-\\frac{4}{3}x\\right)^2 - \\left(\\frac{3}{2}\\right)^2\\]\n\\[t(x) = \\frac{16}{9}x^2 - \\frac{9}{4}\\]'
+      },
+      {
+        id: 'ex12',
+        title: 'Exercice 12 : Résoudre des équations de la forme x² = a',
+        statement: 'Résoudre dans les réels :\n1) \\(x^2 = \\frac{25}{9}\\)\n2) \\(x^2 + 4 = 0\\)',
+        solution: '1) Comme \\(\\frac{25}{9} > 0\\), l’équation admet deux solutions opposées :\n\\[x = \\sqrt{\\frac{25}{9}} = \\frac{5}{3} \\qquad \\text{ou} \\qquad x = -\\frac{5}{3}\\]\n2) \\(x^2 + 4 = 0\\) équivaut à \\(x^2 = -4\\). Comme un carré est toujours positif ou nul, cette équation n’a aucune solution réelle.'
+      },
+      {
+        id: 'ex13',
+        title: 'Exercice 13 : Problème géométrique (terrain à Thiès)',
+        statement: 'Un jardin carré à Thiès a une aire de 75 m². Calculer la valeur exacte de son côté \\(c\\), puis son périmètre \\(P\\) sous la forme \\(a\\sqrt{3}\\).',
+        solution: 'L’aire d’un carré vaut \\(c^2 = 75\\), avec \\(c > 0\\) :\n\\[c = \\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\text{ m}\\]\nLe périmètre vaut donc :\n\\[P = 4 \\times c = 4 \\times 5\\sqrt{3} = 20\\sqrt{3}\\text{ m}\\]'
+      },
+      {
+        id: 'ex14',
+        title: 'Exercice 14 : Simplifier un quotient de radicaux',
+        statement: 'Simplifier au maximum l’expression :\n\\[D = \\frac{\\sqrt{48} + \\sqrt{12}}{\\sqrt{3}}\\]',
+        solution: 'On simplifie d’abord le numérateur en fonction de \\(\\sqrt{3}\\) :\n\\[\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3} \\qquad \\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}\\]\nOn remplace et on simplifie par \\(\\sqrt{3}\\) :\n\\[D = \\frac{4\\sqrt{3} + 2\\sqrt{3}}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{\\sqrt{3}} = 6\\]'
+      }
     ],
     memo: ['√(ab) = √a·√b ; √(a²) = |a| ; jamais √(a+b) = √a + √b.', 'Dénominateur √a - b → multiplier par le conjugué √a + b.'],
     lexicon: [{ term: 'Expression conjuguée', def: 'Pour a + b, son conjugué est a - b (utile avec les radicaux grâce à a² - b²).' }]
