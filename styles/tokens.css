@@ -1,32 +1,41 @@
 :root {
-  /* Palette Daraji : Thème clair « Indigo & corail » */
-  --bg-lavender: #F6F4FB;
-  --bg-lavender-soft: #EFEBF9;
-  --bg-lavender-muted: #E6E0F6;
+  /* Palette Daraji : Thème clair « Indigo, corail & or doux » */
+  --bg-lavender: #F7F5FC;
+  --bg-lavender-soft: #EFEBF8;
+  --bg-lavender-muted: #E5DFF5;
   --bg-surface: #FFFFFF;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --hero-bg: linear-gradient(145deg, #FFFFFF 0%, #F2EEFA 100%);
+  --surface-ink: #1E1B4B;
+  --surface-ink-hover: #312C6E;
 
   /* Bleu indigo profond (titres, textes importants, navigation) */
   --indigo-950: #151238;
   --indigo-900: #1E1B4B;
-  --indigo-700: #312C6E;
-  --indigo-500: #57518F;
+  --indigo-700: #332E6E;
+  --indigo-500: #5B5591;
   --indigo-200: #D8D2EE;
   --indigo-100: #EAE6F7;
 
-  /* Violets plus clairs (icônes, badges, repères de navigation) */
+  /* Violets éditoriaux (icônes, badges, repères de navigation) */
   --violet-700: #4C3DB5;
   --violet-600: #6352CE;
   --violet-500: #7E6FE0;
   --violet-100: #EDE9FE;
   --violet-50: #F4F1FD;
 
-  /* Corail doux (boutons principaux, liens d'action, mise en évidence) */
+  /* Corail chaleureux (actions principales) */
   --coral-800: #992A1E;
-  --coral-700: #AE3728;
+  --coral-700: #B03627;
   --coral-600: #C94635;
   --coral-500: #EE6F5D;
   --coral-100: #FDECE9;
   --coral-50: #FFF5F3;
+
+  /* Or sénégalais discret (accents éditoriaux) */
+  --gold-700: #8C5A0B;
+  --gold-500: #D49B35;
+  --gold-100: #FDF3DF;
 
   /* Sémantique accessible */
   --success-700: #1E6B52;
@@ -36,26 +45,76 @@
   --info-700: #3148A3;
   --info-100: #EAEFFF;
 
-  /* Typographie */
-  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  /* Typographie (2 familles maximum) */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Rayons */
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 18px;
-  --radius-xl: 24px;
+  /* Rayons unifiés */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
   --radius-full: 999px;
 
-  /* Ombres discrètes */
-  --shadow-xs: 0 1px 3px rgba(30, 27, 75, 0.05);
-  --shadow-sm: 0 4px 14px rgba(30, 27, 75, 0.06);
-  --shadow-md: 0 10px 26px rgba(30, 27, 75, 0.08);
-  --shadow-lg: 0 16px 38px rgba(30, 27, 75, 0.12);
+  /* Ombres légères et éditoriales */
+  --shadow-xs: 0 1px 2px rgba(30, 27, 75, 0.04);
+  --shadow-sm: 0 4px 12px rgba(30, 27, 75, 0.05);
+  --shadow-md: 0 8px 22px rgba(30, 27, 75, 0.07);
+  --shadow-lg: 0 14px 32px rgba(30, 27, 75, 0.1);
 
   /* Tailles & espacements */
-  --container-max: 1200px;
+  --container-max: 1180px;
   --header-height: 72px;
   --bottom-nav-height: 68px;
   --reader-scale: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Thème sombre « Nuit indigo & doré » */
+    --bg-lavender: #0F0D21;
+    --bg-lavender-soft: #171430;
+    --bg-lavender-muted: #211D42;
+    --bg-surface: #1B1838;
+    --header-bg: rgba(15, 13, 33, 0.92);
+    --hero-bg: linear-gradient(145deg, #1B1838 0%, #14112B 100%);
+    --surface-ink: #25204F;
+    --surface-ink-hover: #322C6B;
+
+    --indigo-950: #F8F7FC;
+    --indigo-900: #F2F0FA;
+    --indigo-700: #D5D0EA;
+    --indigo-500: #ABA4CC;
+    --indigo-200: #332E5C;
+    --indigo-100: #28244A;
+
+    --violet-700: #C8BFFF;
+    --violet-600: #9E8FF5;
+    --violet-500: #8675E8;
+    --violet-100: #292354;
+    --violet-50: #211C45;
+
+    --coral-800: #FFD0C9;
+    --coral-700: #E56352;
+    --coral-600: #D45140;
+    --coral-500: #F28474;
+    --coral-100: #3B1F24;
+    --coral-50: #2C171B;
+
+    --gold-700: #F2CA78;
+    --gold-500: #E5B85B;
+    --gold-100: #332914;
+
+    --success-700: #7CE0B8;
+    --success-100: #143328;
+    --danger-700: #F79B9B;
+    --danger-100: #3B1A1E;
+    --info-700: #9CB4FF;
+    --info-100: #1A2447;
+
+    --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
+    --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.32);
+    --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.38);
+    --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.45);
+  }
 }
