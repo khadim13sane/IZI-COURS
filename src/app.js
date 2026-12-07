@@ -1,6 +1,7 @@
 import { store } from './state/store.js';
 import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme } from './components/header.js';
 import { clearAnimatedHeadline } from './components/animatedHeadline.js';
+import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
@@ -101,6 +102,7 @@ function navigate(hash) {
 
 function renderApp() {
   clearAnimatedHeadline();
+  stopLessonAudio();
   const root = document.getElementById('app');
   if (!root) return;
 

@@ -2321,6 +2321,82 @@
   font-size: 0.92rem;
 }
 
+/* Mode Écoute Audio Leçon */
+.lesson-audio-bar {
+  margin-top: 1rem;
+  padding: 0.9rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--indigo-200);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.lesson-audio-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.lesson-audio-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: var(--violet-600);
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.lesson-audio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.lesson-audio-progress-wrap {
+  flex: 1;
+  min-width: 140px;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.lesson-audio-progress-track {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(109, 40, 217, 0.16);
+  overflow: hidden;
+}
+
+.lesson-audio-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--violet-600);
+  transition: width 0.25s ease;
+}
+
+.lesson-audio-time {
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--indigo-700);
+  white-space: nowrap;
+}
+
+.is-audio-reading {
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.35);
+  background: rgba(109, 40, 217, 0.04);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
 :root[data-data-saver="1"] * {
   animation: none !important;
   transition: none !important;

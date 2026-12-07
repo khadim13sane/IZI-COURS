@@ -2,6 +2,7 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderCalloutBox } from '../components/calloutBox.js';
 import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
 import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
+import { renderLessonAudioPlayer, bindLessonAudioPlayer } from '../components/lessonAudioPlayer.js';
 import { renderDiagram } from '../components/diagrams.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
@@ -210,7 +211,7 @@ export function renderLessonView(store, lessonId) {
           </div>
 
           <article class="lesson-paper" id="lesson-paper">
-            <header class="stack-sm">
+            <header class="stack-sm" id="lesson-paper-header">
               <div class="cluster">
                 <span class="badge badge-violet">${escapeHtml(cls?.name || lesson.classId)}</span>
                 <span class="badge badge-indigo">${escapeHtml(subj?.name || lesson.subjectId)}</span>
@@ -230,6 +231,8 @@ export function renderLessonView(store, lessonId) {
                 <a href="#bloc-flashcards" class="btn btn-soft btn-sm" data-toc-target="bloc-flashcards">Flashcards · Révision Express</a>
               </div>
             </header>
+
+            ${renderLessonAudioPlayer(lesson)}
 
             ${
               lesson.videoSummary
@@ -425,6 +428,7 @@ export function bindLessonView(container, store, lessonId) {
 
   bindQuizWidget(container, lesson, store);
   bindFlashcardsWidget(container, lesson, store);
+  bindLessonAudioPlayer(container, lesson);
 
   container.querySelectorAll('[data-toc-target]').forEach((link) => {
     link.addEventListener('click', (e) => {
