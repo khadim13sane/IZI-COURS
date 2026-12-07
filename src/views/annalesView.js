@@ -6,6 +6,7 @@ import { formatExerciseContent } from '../utils/mathFormat.js';
 
 let examFilter = '';
 let subjectFilter = '';
+let yearFilter = '';
 let activeTimerId = null;
 
 function clearExamTimer() {
@@ -30,10 +31,12 @@ export function renderAnnalesListView() {
   const filtered = ANNALES_PAPERS.filter((paper) => {
     if (examFilter && paper.exam !== examFilter) return false;
     if (subjectFilter && paper.subjectId !== subjectFilter) return false;
+    if (yearFilter && String(paper.year) !== String(yearFilter)) return false;
     return true;
-  });
+  }).sort((a, b) => b.year - a.year || a.exam.localeCompare(b.exam));
 
   const subjects = [...new Map(ANNALES_PAPERS.map((p) => [p.subjectId, p.subjectLabel])).entries()];
+  const years = [...new Set(ANNALES_PAPERS.map((p) => p.year))].sort((a, b) => b - a);
 
   return `
     <div class="container">
@@ -41,7 +44,7 @@ export function renderAnnalesListView() {
         [{ label: 'Accueil', href: '#/' }, { label: 'Annales BFEM & Bac' }],
         {
           title: 'Daraji — Annales BFEM & Baccalauréat',
-          text: 'Sujets types complets et corrigés détaillés sur Daraji'
+          text: 'Sujets types complets (2020–2025) et corrigés détaillés sur Daraji'
         }
       )}
 
@@ -49,19 +52,19 @@ export function renderAnnalesListView() {
         <div class="section-header section-header-row">
           <div>
             <div class="cluster" style="margin-bottom:0.4rem;">
-              <span class="badge badge-violet">Sujets types d’entraînement</span>
-              <span class="badge badge-coral">Barème sur 20 points</span>
+              <span class="badge badge-violet">Sessions 2020 à 2025</span>
+              <span class="badge badge-coral">Sujet complet + correction en bas</span>
             </div>
             <h1>Annales BFEM &amp; Baccalauréat</h1>
             <p class="muted">
-              Entraîne-toi sur des épreuves complètes datées avec fractions empilées, radicaux lisibles, chronomètre et corrigés détaillés étape par étape.
+              Chaque fiche présente d’abord l’épreuve complète (tous les exercices et le barème sur 20 points), puis la correction détaillée regroupée en bas de page.
             </p>
           </div>
           <a href="#/classe/3eme" class="btn btn-outline btn-sm">Cours de 3ème</a>
         </div>
 
         <div class="card card-lavender" style="margin-bottom:1.5rem;">
-          <div class="grid grid-2">
+          <div class="grid grid-3">
             <div class="form-field">
               <label for="annale-exam-filter">Examen</label>
               <select id="annale-exam-filter" class="select">
@@ -78,6 +81,18 @@ export function renderAnnalesListView() {
                   .map(
                     ([id, label]) =>
                       `<option value="${escapeHtml(id)}" ${subjectFilter === id ? 'selected' : ''}>${escapeHtml(label)}</option>`
+                  )
+                  .join('')}
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="annale-year-filter">Année</label>
+              <select id="annale-year-filter" class="select">
+                <option value="">Toutes les années (2020–2025)</option>
+                ${years
+                  .map(
+                    (y) =>
+                      `<option value="${y}" ${String(yearFilter) === String(y) ? 'selected' : ''}>Session ${y}</option>`
                   )
                   .join('')}
               </select>
@@ -99,7 +114,7 @@ export function renderAnnalesListView() {
                       </div>
                       <span class="badge badge-success">${escapeHtml(paper.statusLabel)}</span>
                     </div>
-                    <h2 style="font-size:1.22rem;">${escapeHtml(paper.title)}</h2>
+                    <h2 style="font-size:1.2rem;">${escapeHtml(paper.title)}</h2>
                     <p class="muted" style="font-size:0.93rem;flex:1;">${escapeHtml(paper.description)}</p>
                     <div class="cluster" style="justify-content:space-between;font-size:0.85rem;color:var(--indigo-500);">
                       <span>Durée : <strong>${escapeHtml(paper.durationLabel)}</strong></span>
@@ -107,7 +122,7 @@ export function renderAnnalesListView() {
                       <span>${paper.exercises.length} exercice${paper.exercises.length > 1 ? 's' : ''}</span>
                     </div>
                     <a href="#/annales/${encodeURIComponent(paper.id)}" class="btn btn-primary">
-                      Ouvrir le sujet et le corrigé
+                      Ouvrir le sujet complet
                     </a>
                   </article>
                 `
@@ -177,38 +192,54 @@ export function renderAnnaleDetailView(paperId) {
           </div>
 
           <div class="cluster">
-            <button type="button" id="annale-toggle-all" class="btn btn-soft btn-sm" aria-pressed="false">
-              Tout afficher les corrigés
-            </button>
-            <a href="#/annales" class="btn btn-outline btn-sm">Autres sujets</a>
+            <a href="#bloc-correction-annale" id="annale-jump-solution" class="btn btn-soft btn-sm">Aller à la correction en bas</a>
+            <a href="#/annales" class="btn btn-outline btn-sm">Tous les sujets (2020–2025)</a>
           </div>
         </header>
 
-        <section class="lesson-section" id="annale-exercises-list">
-          <h2 class="cluster" style="gap:0.5rem;">${renderIcon('exercises', { size: 22 })} <span>Épreuve &amp; Corrigés détaillés</span></h2>
+        <section class="lesson-section" id="annale-sujet-complet">
+          <h2 class="cluster" style="gap:0.5rem;">${renderIcon('exercises', { size: 22 })} <span>Sujet complet</span></h2>
+          <p class="muted" style="margin-top:0.35rem;">Traite l’ensemble des exercices ci-dessous au brouillon avant de consulter la correction en bas de page.</p>
           <div style="margin-top:0.9rem;">
             ${paper.exercises
               .map(
-                (ex, idx) => `
+                (ex) => `
               <article class="exercise-card">
                 <div class="cluster" style="justify-content:space-between;">
                   <h3>${escapeHtml(ex.title)}</h3>
                   <span class="badge badge-indigo">${ex.points} pt${ex.points > 1 ? 's' : ''}</span>
                 </div>
                 <div class="exercise-statement" style="margin-top:0.55rem;">${formatExerciseContent(ex.statement)}</div>
-                <button
-                  type="button"
-                  class="btn btn-outline btn-sm annale-toggle-sol"
-                  data-target="annale-sol-${idx}"
-                  aria-expanded="false"
-                  style="margin-top:0.8rem;"
-                >
-                  Afficher le corrigé détaillé
-                </button>
-                <div id="annale-sol-${idx}" class="solution-box" hidden>
-                  <strong>Corrigé détaillé :</strong>
-                  <div class="exercise-solution" style="margin-top:0.4rem;">${formatExerciseContent(ex.solution)}</div>
+              </article>
+            `
+              )
+              .join('')}
+          </div>
+        </section>
+
+        <section class="lesson-section" id="bloc-correction-annale">
+          <div class="cluster" style="justify-content:space-between;">
+            <h2 class="cluster" style="gap:0.5rem;">${renderIcon('check', { size: 22 })} <span>Correction complète du sujet</span></h2>
+            <button
+              type="button"
+              id="annale-toggle-correction"
+              class="btn btn-primary btn-sm"
+              aria-expanded="false"
+            >
+              Afficher la correction complète
+            </button>
+          </div>
+
+          <div id="annale-correction-body" hidden style="margin-top:1rem;">
+            ${paper.exercises
+              .map(
+                (ex) => `
+              <article class="solution-box" style="margin-bottom:1rem;">
+                <div class="cluster" style="justify-content:space-between;">
+                  <strong>Correction — ${escapeHtml(ex.title)}</strong>
+                  <span class="badge badge-violet">${ex.points} pt${ex.points > 1 ? 's' : ''}</span>
                 </div>
+                <div class="exercise-solution" style="margin-top:0.5rem;">${formatExerciseContent(ex.solution)}</div>
               </article>
             `
               )
@@ -223,11 +254,12 @@ export function renderAnnaleDetailView(paperId) {
 export function bindAnnalesView(container, rerender, paperId = null) {
   bindBreadcrumbShare(container, {
     title: 'Daraji — Annales BFEM & Bac',
-    text: 'Sujets types datés et corrigés sur Daraji'
+    text: 'Sujets complets (2020–2025) et corrigés sur Daraji'
   });
 
   const examSel = container.querySelector('#annale-exam-filter');
   const subjSel = container.querySelector('#annale-subject-filter');
+  const yearSel = container.querySelector('#annale-year-filter');
   const resetBtn = container.querySelector('#annale-reset-filters');
 
   examSel?.addEventListener('change', (e) => {
@@ -238,9 +270,14 @@ export function bindAnnalesView(container, rerender, paperId = null) {
     subjectFilter = e.target.value;
     rerender();
   });
+  yearSel?.addEventListener('change', (e) => {
+    yearFilter = e.target.value;
+    rerender();
+  });
   resetBtn?.addEventListener('click', () => {
     examFilter = '';
     subjectFilter = '';
+    yearFilter = '';
     rerender();
   });
 
@@ -281,29 +318,27 @@ export function bindAnnalesView(container, rerender, paperId = null) {
     });
   }
 
-  const solBtns = container.querySelectorAll('.annale-toggle-sol');
-  solBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const box = container.querySelector(`#${btn.dataset.target}`);
-      if (!box) return;
-      const hidden = box.hidden;
-      box.hidden = !hidden;
-      btn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
-      btn.textContent = hidden ? 'Masquer le corrigé' : 'Afficher le corrigé détaillé';
-    });
+  const toggleCorrectionBtn = container.querySelector('#annale-toggle-correction');
+  const correctionBody = container.querySelector('#annale-correction-body');
+  const jumpBtn = container.querySelector('#annale-jump-solution');
+
+  toggleCorrectionBtn?.addEventListener('click', () => {
+    if (!correctionBody) return;
+    const hidden = correctionBody.hidden;
+    correctionBody.hidden = !hidden;
+    toggleCorrectionBtn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+    toggleCorrectionBtn.textContent = hidden ? 'Masquer la correction' : 'Afficher la correction complète';
   });
 
-  const toggleAllBtn = container.querySelector('#annale-toggle-all');
-  toggleAllBtn?.addEventListener('click', () => {
-    const showAll = toggleAllBtn.getAttribute('aria-pressed') !== 'true';
-    toggleAllBtn.setAttribute('aria-pressed', showAll ? 'true' : 'false');
-    toggleAllBtn.textContent = showAll ? 'Tout masquer les corrigés' : 'Tout afficher les corrigés';
-    solBtns.forEach((btn) => {
-      const box = container.querySelector(`#${btn.dataset.target}`);
-      if (!box) return;
-      box.hidden = !showAll;
-      btn.setAttribute('aria-expanded', showAll ? 'true' : 'false');
-      btn.textContent = showAll ? 'Masquer le corrigé' : 'Afficher le corrigé détaillé';
-    });
+  jumpBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    if (correctionBody && correctionBody.hidden) {
+      correctionBody.hidden = false;
+      if (toggleCorrectionBtn) {
+        toggleCorrectionBtn.setAttribute('aria-expanded', 'true');
+        toggleCorrectionBtn.textContent = 'Masquer la correction';
+      }
+    }
+    container.querySelector('#bloc-correction-annale')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 }

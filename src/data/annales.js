@@ -3,7 +3,10 @@
  * Sujets originaux datés et vérifiés (calculs, signes et barèmes sur 20 points).
  */
 
-export const ANNALES_PAPERS = [
+import { ANNALES_BFEM_ARCHIVE } from './annales-bfem.js';
+import { ANNALES_BAC_ARCHIVE } from './annales-bac.js';
+
+const ANNALES_2025 = [
   {
     id: 'bfem-maths-2025-entrainement',
     exam: 'BFEM',
@@ -193,4 +196,10 @@ export const ANNALES_PAPERS = [
       }
     ]
   }
+];
+
+export const ANNALES_PAPERS = [
+  ...ANNALES_2025,
+  ...ANNALES_BFEM_ARCHIVE,
+  ...ANNALES_BAC_ARCHIVE
 ];
