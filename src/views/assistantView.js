@@ -31,7 +31,6 @@ export function loadRecentThreads() {
 
 function saveRecentThreads(threads) {
   try {
-    // Les photos d'exercices ne sont jamais conservées en localStorage
     const sanitized = threads.map((t) => ({
       ...t,
       messages: (t.messages || []).map(({ role, text }) => ({ role, text }))
@@ -65,7 +64,8 @@ function consumeCredit() {
 }
 
 let activeThreadId = null;
-let sessionPhotoImages = new Map(); // En mémoire uniquement (non persisté)
+let coachMode = true;
+const sessionPhotoImages = new Map();
 
 function formatRelativeAge(ts) {
   const mins = Math.max(1, Math.floor((Date.now() - Number(ts || Date.now())) / 60000));
@@ -74,14 +74,20 @@ function formatRelativeAge(ts) {
   return `Il y a ${hrs} h`;
 }
 
-export function renderAssistantPageView(store) {
+export function renderAssistantPageView(store, params = {}) {
   const { profile } = store.getState();
   const firstName = (profile?.firstName || 'Élève').trim() || 'Élève';
+  const ctx = buildAssistantContext(store, {
+    lessonId: params.lecon || null,
+    classId: params.classe || null,
+    subjectId: params.matiere || null
+  });
   const threads = loadRecentThreads();
   const activeThread = threads.find((t) => t.id === activeThreadId) || null;
   const messages = activeThread?.messages || [];
   const credits = getRemainingCredits();
   const creditPct = Math.round((credits / MAX_FREE_CREDITS) * 100);
+  const prefillPrompt = params.prompt || '';
 
   return `
     <div class="assistant-page-wrap">
@@ -141,12 +147,17 @@ export function renderAssistantPageView(store) {
                   ${renderIcon('sparkles', { size: 18 })}
                 </div>
                 <div style="min-width:0;">
-                  <strong class="assistant-kora-name">Kora · Ton assistant d’étude Daraji</strong>
-                  <div class="assistant-kora-sub">Collège &amp; Lycée · Sénégal</div>
+                  <strong class="assistant-kora-name">Assistant Daraji</strong>
+                  <div class="assistant-kora-sub">Ton tuteur d’étude IA</div>
                 </div>
               </div>
 
-              <div class="cluster">
+              <div class="cluster" style="flex-wrap:wrap;">
+                <span class="assistant-context-badge" id="assistant-context-badge">${escapeHtml(ctx.badgeLabel)}</span>
+                <label class="assistant-coach-toggle" style="margin:0;">
+                  <input type="checkbox" id="assistant-page-coach-toggle" ${coachMode ? 'checked' : ''} />
+                  <span>Mode Coach</span>
+                </label>
                 <div class="assistant-credits-box" aria-label="Crédits restants">
                   <span class="assistant-credits-label" id="assistant-credits-label">${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}</span>
                   <div class="assistant-credits-track">
@@ -170,21 +181,27 @@ export function renderAssistantPageView(store) {
                       </p>
 
                       <div class="assistant-welcome-pills" role="group" aria-label="Suggestions rapides">
-                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Explique-moi une leçon simplement, étape par étape.">
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Explique plus simplement la leçon">
                           ${renderIcon('book', { size: 17 })}
                           <span>Expliquer une leçon</span>
                         </button>
                         <button type="button" class="assistant-welcome-pill" data-welcome-action="photo">
                           ${renderIcon('camera', { size: 17 })}
-                          <span>Résoudre un exercice en photo</span>
+                          <span>Résoudre en photo</span>
                         </button>
-                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Donne-moi une méthode claire pour réussir ce type d’exercice.">
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Donne-moi un indice (sans la réponse) et une méthode claire">
                           ${renderIcon('compass', { size: 17 })}
                           <span>Une méthode</span>
                         </button>
-                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Fais-moi réviser avec un quiz ou un exercice type examen.">
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Donne un exercice type examen pour me faire réviser">
                           ${renderIcon('exercises', { size: 17 })}
                           <span>Me faire réviser</span>
+                        </button>
+                      </div>
+
+                      <div class="cluster" style="justify-content:center;margin-top:0.2rem;">
+                        <button type="button" class="btn btn-outline btn-sm" data-welcome-prompt="Explique en wolof">
+                          Expliquer en wolof
                         </button>
                       </div>
 
@@ -203,6 +220,17 @@ export function renderAssistantPageView(store) {
                     </div>`
               }
             </div>
+
+            ${
+              messages.length > 0
+                ? `<div class="assistant-suggestions" id="assistant-quick-chips" role="group" aria-label="Actions rapides" style="padding:0.45rem 1.15rem 0;">
+                    <button type="button" class="btn btn-outline btn-sm assistant-chip" data-welcome-prompt="Explique plus simplement">Expliquer simplement</button>
+                    <button type="button" class="btn btn-outline btn-sm assistant-chip" data-welcome-prompt="Explique en wolof">Expliquer en wolof</button>
+                    <button type="button" class="btn btn-outline btn-sm assistant-chip" data-welcome-prompt="Donne-moi un indice (sans la réponse)">Donner un indice</button>
+                    <button type="button" class="btn btn-outline btn-sm assistant-chip" data-welcome-prompt="Donne un exercice type examen">Exercice type examen</button>
+                  </div>`
+                : ''
+            }
 
             <div id="assistant-page-photo-preview" class="assistant-photo-preview" hidden>
               <img id="assistant-page-photo-thumb" src="" alt="Aperçu de l’exercice" />
@@ -227,6 +255,7 @@ export function renderAssistantPageView(store) {
                   id="assistant-page-input"
                   class="assistant-page-input"
                   placeholder="Écris ta question..."
+                  value="${escapeHtml(prefillPrompt)}"
                   autocomplete="off"
                 />
                 <button type="submit" id="assistant-page-submit" class="btn btn-primary assistant-send-btn" aria-label="Envoyer">
@@ -244,11 +273,12 @@ export function renderAssistantPageView(store) {
   `;
 }
 
-export function bindAssistantPageView(container, store, rerender) {
+export function bindAssistantPageView(container, store, params = {}, rerender = () => {}) {
   const sidebar = container.querySelector('#assistant-sidebar');
   const historyToggle = container.querySelector('#assistant-history-toggle');
   const sidebarClose = container.querySelector('#assistant-sidebar-close');
   const newChatBtn = container.querySelector('#assistant-new-chat-btn');
+  const coachToggle = container.querySelector('#assistant-page-coach-toggle');
   const form = container.querySelector('#assistant-page-form');
   const input = container.querySelector('#assistant-page-input');
   const photoBtn = container.querySelector('#assistant-page-photo-btn');
@@ -260,12 +290,19 @@ export function bindAssistantPageView(container, store, rerender) {
 
   let pendingImageUrl = '';
 
-  historyToggle?.addEventListener('click', () => {
-    sidebar?.classList.add('is-open');
+  const ctx = buildAssistantContext(store, {
+    lessonId: params.lecon || null,
+    classId: params.classe || null,
+    subjectId: params.matiere || null
   });
-  sidebarClose?.addEventListener('click', () => {
-    sidebar?.classList.remove('is-open');
+
+  coachToggle?.addEventListener('change', () => {
+    coachMode = Boolean(coachToggle.checked);
+    showToast(coachMode ? 'Mode Coach activé (indices étape par étape).' : 'Mode Réponse directe activé.');
   });
+
+  historyToggle?.addEventListener('click', () => sidebar?.classList.add('is-open'));
+  sidebarClose?.addEventListener('click', () => sidebar?.classList.remove('is-open'));
 
   newChatBtn?.addEventListener('click', () => {
     activeThreadId = null;
@@ -306,9 +343,8 @@ export function bindAssistantPageView(container, store, rerender) {
       sessionPhotoImages.set(`${thread.id}:${userMsgIdx}`, imageUrl);
     }
 
-    const ctx = buildAssistantContext(store, {});
     const reply = generateAssistantReply(userText, store, ctx, {
-      coachMode: true,
+      coachMode,
       hasImage: Boolean(imageUrl)
     });
     thread.messages.push({ role: 'bot', text: reply });
@@ -327,9 +363,7 @@ export function bindAssistantPageView(container, store, rerender) {
   });
 
   container.querySelectorAll('[data-welcome-action="photo"]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      photoInput?.click();
-    });
+    btn.addEventListener('click', () => photoInput?.click());
   });
 
   photoBtn?.addEventListener('click', () => photoInput?.click());

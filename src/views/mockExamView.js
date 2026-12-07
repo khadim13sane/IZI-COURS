@@ -751,17 +751,9 @@ export function bindMockExamView(container, store, params = {}, rerender = () =>
     });
 
     container.querySelector('#mock-exam-ai-btn')?.addEventListener('click', () => {
-      const fab = document.getElementById('assistant-fab');
-      const input = document.getElementById('assistant-input');
       const { scoreOutOf20, mention } = computeScoreSummary(paper, activeSession.scores);
-      if (fab && !window.__darajiAssistantOpen) {
-        fab.click();
-      }
-      if (input) {
-        input.value = `Je viens de terminer l'examen blanc "${paper.title}" avec une estimation de ${scoreOutOf20}/20 (${mention.label}). Peux-tu me donner des conseils pour gagner plus de points ?`;
-        input.focus();
-      }
-      showToast('Assistant Daraji ouvert avec le bilan de ton examen blanc.');
+      const prompt = `Je viens de terminer l'examen blanc "${paper.title}" avec une estimation de ${scoreOutOf20}/20 (${mention.label}). Peux-tu me donner des conseils pour gagner plus de points ?`;
+      window.location.hash = `#/assistant?prompt=${encodeURIComponent(prompt)}`;
     });
 
     container.querySelector('#mock-exam-restart-btn')?.addEventListener('click', () => {

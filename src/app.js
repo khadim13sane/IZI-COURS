@@ -4,7 +4,6 @@ import { clearAnimatedHeadline } from './components/animatedHeadline.js';
 import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
-import { renderAssistantShell, bindAssistantEvents } from './components/assistantDrawer.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderClassView, bindClassView } from './views/classView.js';
@@ -200,8 +199,8 @@ function renderApp() {
     mainHtml = renderTdView(store, tdId);
     bindMain = (c) => bindTdView(c, store, tdId);
   } else if (segments[0] === 'assistant') {
-    mainHtml = renderAssistantPageView(store);
-    bindMain = (c) => bindAssistantPageView(c, store, renderApp);
+    mainHtml = renderAssistantPageView(store, params);
+    bindMain = (c) => bindAssistantPageView(c, store, params, renderApp);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);
@@ -216,22 +215,20 @@ function renderApp() {
     ${renderFooter()}
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
-    ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen), {
-      lessonId: currentLessonId,
-      classId: currentClassId,
-      subjectId: currentSubjectId
-    })}
     ${renderOnboardingModal(store)}
   `;
 
   bindHeaderEvents(root, store, navigate);
+  root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {
+    const queryParts = [];
+    if (currentLessonId) queryParts.push(`lecon=${encodeURIComponent(currentLessonId)}`);
+    if (currentClassId) queryParts.push(`classe=${encodeURIComponent(currentClassId)}`);
+    if (currentSubjectId) queryParts.push(`matiere=${encodeURIComponent(currentSubjectId)}`);
+    const suffix = queryParts.length ? `?${queryParts.join('&')}` : '';
+    navigate(`#/assistant${suffix}`);
+  });
   bindMain(root);
   bindBackToTop(root);
-  bindAssistantEvents(root, store, () => ({
-    lessonId: currentLessonId,
-    classId: currentClassId,
-    subjectId: currentSubjectId
-  }));
   bindOnboardingModal(root, store, renderApp);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {

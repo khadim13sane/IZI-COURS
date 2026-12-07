@@ -88,7 +88,6 @@ export function renderHeader(store, currentRoute, isOnline) {
           <a href="#/?ancre=bloc-tarifs" class="header-nav-link ${currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
           <a href="#/?ancre=bloc-faq" class="header-nav-link ${currentRoute.includes('bloc-faq') ? 'is-active' : ''}">FAQ</a>
           <a href="#/suivi" class="header-nav-link ${currentRoute.startsWith('/suivi') ? 'is-active' : ''}">Suivi</a>
-          <a href="#/assistant" class="header-nav-link ${currentRoute.startsWith('/assistant') ? 'is-active' : ''}">Kora IA</a>
         </nav>
 
         <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur Daraji">
@@ -112,13 +111,11 @@ export function renderHeader(store, currentRoute, isOnline) {
             type="button"
             id="header-assistant-btn"
             class="btn btn-soft btn-sm"
-            aria-label="Ouvrir l’assistant d’étude Daraji"
-            aria-expanded="${assistantOpen ? 'true' : 'false'}"
-            aria-controls="assistant-drawer"
-            title="Assistant Daraji"
+            aria-label="Ouvrir l’Assistant Daraji"
+            title="Assistant Daraji — Ton tuteur d’étude IA"
           >
             ${renderIcon('sparkles', { size: 16 })}
-            <span class="assistant-btn-label">Assistant</span>
+            <span class="assistant-btn-label">Assistant Daraji</span>
           </button>
           <button
             type="button"
