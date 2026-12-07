@@ -27,18 +27,35 @@ export function applyTheme(theme) {
   return next;
 }
 
+function isDemoBannerDismissed() {
+  try {
+    return localStorage.getItem('daraji:demoBannerDismissed') === '1';
+  } catch {
+    return false;
+  }
+}
+
 export function renderHeader(store, currentRoute, isOnline) {
   const { profile } = store.getState();
   const activeClassHref = `#/classe/${encodeURIComponent(profile.classId || '3eme')}`;
   const isDark = getActiveTheme() === 'dark';
+  const bannerHidden = isDemoBannerDismissed();
+  const assistantOpen = typeof window !== 'undefined' && Boolean(window.__darajiAssistantOpen);
 
   return `
-    <div class="demo-banner" role="note">
-      <strong>Plateforme de démonstration Daraji</strong> — Les cours, sujets et référentiels présentés sont des exemples fictifs illustratifs, distincts des documents officiels.
-      <span class="badge ${isOnline ? 'badge-violet' : 'badge-coral'}" style="margin-left:0.5rem;">
-        ${isOnline ? 'En ligne · Cache prêt' : 'Mode hors connexion actif'}
-      </span>
-    </div>
+    ${
+      bannerHidden
+        ? ''
+        : `<div class="demo-banner" id="demo-banner" role="note">
+            <span class="demo-banner-text">
+              <strong>Daraji</strong> · Prototype éducatif ·
+              <span class="badge ${isOnline ? 'badge-violet' : 'badge-coral'}">
+                ${isOnline ? 'En ligne' : 'Hors connexion'}
+              </span>
+            </span>
+            <button type="button" id="dismiss-demo-banner" class="demo-banner-close" aria-label="Fermer le bandeau d’information" title="Fermer">×</button>
+          </div>`
+    }
     <header class="site-header">
       <div class="container header-inner">
         <a href="#/" class="brand-link" aria-label="Accueil Daraji">
@@ -68,12 +85,12 @@ export function renderHeader(store, currentRoute, isOnline) {
           <span class="header-search-icon" aria-hidden="true">
             ${renderIcon('search', { size: 18 })}
           </span>
-          <label for="global-search-input" class="sr-only">Rechercher un cours, un quiz, une vidéo…</label>
+          <label for="global-search-input" class="sr-only">Rechercher un cours, un quiz...</label>
           <input
             id="global-search-input"
             type="search"
             class="header-search-input"
-            placeholder="Rechercher un cours, un quiz, une vidéo…"
+            placeholder="Rechercher un cours, un quiz..."
             autocomplete="off"
           />
           <button type="submit" class="header-search-submit" aria-label="Lancer la recherche">OK</button>
@@ -81,6 +98,18 @@ export function renderHeader(store, currentRoute, isOnline) {
         </form>
 
         <div class="header-actions">
+          <button
+            type="button"
+            id="header-assistant-btn"
+            class="btn btn-soft btn-sm"
+            aria-label="Ouvrir l’assistant d’étude Daraji"
+            aria-expanded="${assistantOpen ? 'true' : 'false'}"
+            aria-controls="assistant-drawer"
+            title="Assistant Daraji"
+          >
+            ${renderIcon('sparkles', { size: 16 })}
+            <span class="assistant-btn-label">Assistant</span>
+          </button>
           <button
             type="button"
             id="theme-toggle-btn"
@@ -103,6 +132,16 @@ export function renderHeader(store, currentRoute, isOnline) {
 }
 
 export function bindHeaderEvents(root, store, navigate) {
+  const dismissBtn = root.querySelector('#dismiss-demo-banner');
+  dismissBtn?.addEventListener('click', () => {
+    try {
+      localStorage.setItem('daraji:demoBannerDismissed', '1');
+    } catch {
+      // ignore storage errors
+    }
+    root.querySelector('#demo-banner')?.remove();
+  });
+
   const themeBtn = root.querySelector('#theme-toggle-btn');
   themeBtn?.addEventListener('click', () => {
     const next = applyTheme(getActiveTheme() === 'dark' ? 'light' : 'dark');

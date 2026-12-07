@@ -274,7 +274,30 @@
   color: var(--indigo-500);
 }
 
-/* Cartes de classe */
+.class-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.65rem;
+  font-size: 0.82rem;
+}
+
+.class-meta-row span {
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .assistant-btn-label,
+  .theme-toggle-label {
+    display: none;
+  }
+
+  .header-actions .btn-sm {
+    padding-inline: 0.6rem;
+    min-width: 40px;
+  }
+}
 .class-card {
   position: relative;
   justify-content: space-between;
@@ -651,41 +674,11 @@
   border-left: 4px solid var(--violet-600);
 }
 
-/* Bouton flottant Assistant Daraji */
-.assistant-fab {
-  position: fixed;
-  right: 1rem;
-  bottom: calc(var(--bottom-nav-height) + 0.9rem);
-  z-index: 940;
-  border-radius: var(--radius-full);
-  background: var(--surface-ink);
-  color: #FFFFFF;
-  min-height: 52px;
-  padding: 0.65rem 1.2rem;
-  box-shadow: var(--shadow-lg);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  font-weight: 700;
-  cursor: pointer;
-  border: 2px solid var(--coral-500);
-}
-
-.assistant-fab:hover {
-  background: var(--indigo-700);
-}
-
-@media (min-width: 900px) {
-  .assistant-fab {
-    right: 1.75rem;
-    bottom: 1.75rem;
-  }
-}
-
+/* Panneau Assistant Daraji (ouvert depuis le header) */
 .assistant-drawer {
   position: fixed;
   right: 1rem;
-  bottom: calc(var(--bottom-nav-height) + 4.75rem);
+  bottom: calc(var(--bottom-nav-height) + 0.75rem);
   width: min(410px, calc(100vw - 2rem));
   max-height: min(560px, calc(100vh - 9rem));
   background: var(--bg-surface);
@@ -1104,7 +1097,7 @@
 .back-to-top-btn {
   position: fixed;
   right: 1rem;
-  bottom: calc(var(--bottom-nav-height) + 4.85rem);
+  bottom: calc(var(--bottom-nav-height) + 1rem);
   z-index: 930;
   width: 44px;
   height: 44px;
@@ -1138,7 +1131,7 @@
 @media (min-width: 900px) {
   .back-to-top-btn {
     right: 1.75rem;
-    bottom: 5.75rem;
+    bottom: 1.75rem;
   }
 }
 

@@ -155,7 +155,6 @@ export function renderLessonView(store, lessonId) {
               ${renderIcon('list', { size: 17 })}
               <span>Sommaire</span>
             </strong>
-            <span class="badge badge-demo">Démo</span>
           </div>
           <ul class="toc-list">
             ${tocItems
@@ -168,11 +167,6 @@ export function renderLessonView(store, lessonId) {
               )
               .join('')}
           </ul>
-          <hr style="border:none;border-top:1px solid var(--indigo-100);margin:1rem 0;" />
-          <button type="button" class="btn btn-soft btn-sm" id="lesson-ask-assistant-btn" style="width:100%;">
-            ${renderIcon('sparkles', { size: 16 })}
-            <span>Demander à l’assistant</span>
-          </button>
         </aside>
 
         <div>
@@ -495,7 +489,5 @@ export function bindLessonView(container, store, lessonId) {
     });
   }
 
-  container.querySelector('#lesson-ask-assistant-btn')?.addEventListener('click', () => {
-    document.getElementById('assistant-fab')?.click();
-  });
+  // Fin de bindLessonView
 }

@@ -30,7 +30,7 @@ export function bindBackToTop(root) {
 
   const updateVisibility = () => {
     const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
-    const visible = scrollTop > 160;
+    const visible = scrollTop > 400;
     btn.classList.toggle('is-visible', visible);
     btn.setAttribute('aria-hidden', visible ? 'false' : 'true');
     btn.tabIndex = visible ? 0 : -1;

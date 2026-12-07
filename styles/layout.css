@@ -209,7 +209,7 @@
 /* Main */
 .site-main {
   flex: 1;
-  padding-bottom: calc(var(--bottom-nav-height) + 2rem);
+  padding-bottom: calc(var(--bottom-nav-height) + 3.25rem);
 }
 
 @media (min-width: 900px) {

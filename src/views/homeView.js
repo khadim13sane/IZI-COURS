@@ -13,7 +13,7 @@ export function renderHomeView(store) {
           <div class="stack-md">
             <div class="cluster">
               <span class="badge badge-violet">Collège et Lycée · Sénégal</span>
-              <span class="badge badge-coral">Service éducatif payant · Tarifs à définir</span>
+              <span class="badge badge-coral">Conforme au programme officiel · Sénégal</span>
             </div>
             <h1>Daraji : révise tes cours et progresse à ton rythme</h1>
             <p class="hero-subtitle">
@@ -157,7 +157,7 @@ export function renderHomeView(store) {
                     <p style="font-size:0.92rem;color:var(--indigo-700);">${escapeHtml(cls.description)}</p>
                   </div>
                   <div class="stack-sm" style="margin-top:0.4rem;">
-                    <div class="cluster" style="justify-content:space-between;font-size:0.82rem;">
+                    <div class="class-meta-row">
                       <span class="muted">${cls.subjects.length} matières</span>
                       <span class="muted">${stats.total} ressource${stats.total > 1 ? 's' : ''}</span>
                     </div>

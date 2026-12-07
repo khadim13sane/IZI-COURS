@@ -35,17 +35,6 @@ export function renderAssistantShell(store, isOpen) {
   const { assistantHistory } = store.getState();
 
   return `
-    <button
-      type="button"
-      id="assistant-fab"
-      class="assistant-fab"
-      aria-expanded="${isOpen ? 'true' : 'false'}"
-      aria-controls="assistant-drawer"
-    >
-      ${renderIcon('sparkles', { size: 18 })}
-      <span>Assistant Daraji</span>
-    </button>
-
     <section
       id="assistant-drawer"
       class="assistant-drawer"
@@ -91,18 +80,18 @@ export function renderAssistantShell(store, isOpen) {
 }
 
 export function bindAssistantEvents(root, store, getCurrentLessonId) {
-  const fab = root.querySelector('#assistant-fab');
+  const triggerBtn = root.querySelector('#header-assistant-btn');
   const drawer = root.querySelector('#assistant-drawer');
   const closeBtn = root.querySelector('#assistant-close-btn');
   const form = root.querySelector('#assistant-form');
   const input = root.querySelector('#assistant-input');
   const messagesEl = root.querySelector('#assistant-messages');
 
-  if (!fab || !drawer) return;
+  if (!drawer) return;
 
   const setOpen = (open) => {
     drawer.hidden = !open;
-    fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+    triggerBtn?.setAttribute('aria-expanded', open ? 'true' : 'false');
     window.__darajiAssistantOpen = open;
     if (open && messagesEl) {
       messagesEl.scrollTop = messagesEl.scrollHeight;
@@ -110,7 +99,7 @@ export function bindAssistantEvents(root, store, getCurrentLessonId) {
     }
   };
 
-  fab.addEventListener('click', () => setOpen(drawer.hidden));
+  triggerBtn?.addEventListener('click', () => setOpen(drawer.hidden));
   closeBtn?.addEventListener('click', () => setOpen(false));
 
   const submitQuestion = (text) => {
