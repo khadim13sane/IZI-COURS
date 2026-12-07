@@ -20,6 +20,7 @@ import { renderChallengeView, bindChallengeView } from './views/challengeView.js
 import { renderTeacherView, bindTeacherView, renderAssignmentView, bindAssignmentView } from './views/teacherView.js';
 import { renderTdView, bindTdView } from './views/tdView.js';
 import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
+import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import { showToast } from './components/toast.js';
 
@@ -201,6 +202,9 @@ function renderApp() {
   } else if (segments[0] === 'assistant') {
     mainHtml = renderAssistantPageView(store, params);
     bindMain = (c) => bindAssistantPageView(c, store, params, renderApp);
+  } else if (segments[0] === 'methodo') {
+    mainHtml = renderMethodoView(store, params);
+    bindMain = (c) => bindMethodoView(c, store, renderApp);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);

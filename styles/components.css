@@ -3170,6 +3170,56 @@
   color: #ffffff;
 }
 
+/* Module Méthodo & Dissertations */
+.methodo-step-box {
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.methodo-step-box ul {
+  margin: 0.35rem 0 0 1.15rem;
+  padding: 0;
+}
+
+.methodo-plan-col {
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+
+.methodo-plan-col ul {
+  margin: 0.4rem 0 0 1.1rem;
+  padding: 0;
+}
+
+.methodo-transition-highlight {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(238, 111, 93, 0.1);
+  border-left: 3px solid var(--coral-500);
+  font-style: italic;
+}
+
+.methodo-quote-text {
+  margin: 0.25rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--violet-600);
+  background: var(--bg-lavender-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
 .assistant-mobile-only {
   display: none;
 }

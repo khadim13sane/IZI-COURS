@@ -32,7 +32,10 @@ export function renderSearchView(store, params = {}) {
             <h1>Rechercher &amp; filtrer les ressources</h1>
             <p class="muted">Explore les cours, exercices corrigés, annales BFEM/Bac, dissertations, actualités et guides d’orientation.</p>
           </div>
-          <a href="#/prof" class="btn btn-outline btn-sm" id="resources-prof-link">Espace Prof · Donner un devoir</a>
+          <div class="cluster">
+            <a href="#/methodo" class="btn btn-primary btn-sm" id="resources-methodo-link">Méthodo &amp; Dissertations</a>
+            <a href="#/prof" class="btn btn-outline btn-sm" id="resources-prof-link">Espace Prof · Donner un devoir</a>
+          </div>
         </div>
 
         <form id="search-filter-form" class="card card-lavender" style="margin-bottom:1.5rem;">

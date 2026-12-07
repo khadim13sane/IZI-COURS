@@ -48,6 +48,26 @@ export function renderClassView(store, classId) {
         </div>
       </section>
 
+      ${
+        cls.id === '3eme' || cls.id === 'premiere' || cls.id === 'terminale'
+          ? `<section class="card" id="class-methodo-banner" style="margin-top:0.9rem;border:1.5px solid rgba(109, 40, 217, 0.25);">
+              <div class="cluster" style="justify-content:space-between;align-items:center;">
+                <div class="stack-sm" style="gap:0.25rem;">
+                  <div class="cluster">
+                    <span class="badge badge-violet">${escapeHtml(cls.name)}</span>
+                    <span class="badge badge-coral">BFEM &amp; Bac</span>
+                  </div>
+                  <strong style="font-size:1.05rem;">Méthodo &amp; Dissertations (${escapeHtml(cls.name)})</strong>
+                  <p class="muted" style="font-size:0.88rem;margin:0;">
+                    Fiches pas à pas (dissertation, commentaire composé, résumé), sujets corrigés et banque de citations.
+                  </p>
+                </div>
+                <a href="#/methodo" class="btn btn-primary btn-sm" id="class-open-methodo-btn">Ouvrir Méthodo &amp; Dissertations</a>
+              </div>
+            </section>`
+          : ''
+      }
+
       <section class="section">
         <div class="section-header section-header-row">
           <div>
