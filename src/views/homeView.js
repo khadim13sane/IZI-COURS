@@ -12,19 +12,16 @@ export function renderHomeView(store) {
         <div class="hero-card">
           <div class="stack-md">
             <div class="cluster">
-              <span class="badge badge-violet">Ressources adaptées au programme sénégalais</span>
-              <span class="badge badge-demo">Aperçu démo</span>
+              <span class="badge badge-violet">Collège et Lycée · Sénégal</span>
+              <span class="badge badge-coral">Service éducatif payant · Tarifs à définir</span>
             </div>
-            <h1>Tes cours et révisions au même endroit</h1>
+            <h1>Daraji : révise tes cours et progresse à ton rythme</h1>
             <p class="hero-subtitle">
-              Daraji accompagne les élèves du collège et du lycée au Sénégal, de la 6ème à la Terminale :
-              manuels clairs, exercices corrigés, quiz rapides et préparation ciblée au BFEM, au Baccalauréat et aux concours.
+              Retrouve tes leçons de la 6ème à la Terminale, des exercices corrigés étape par étape et des quiz d’entraînement dans un espace clair, adapté au mobile et enrichi progressivement.
             </p>
             <div class="hero-actions">
-              <a href="#choisis-ta-classe" class="btn btn-primary" id="cta-choose-class">Choisir ma classe</a>
-              <a href="#/recherche?tag=bac" class="btn btn-coral">Voir les annales du Bac</a>
-              <a href="#/recherche?cat=cours" class="btn btn-outline">Trouver un cours</a>
-              <a href="#/classe/3eme" class="btn btn-soft">Préparer le BFEM</a>
+              <a href="#choisis-ta-classe" class="btn btn-primary" id="cta-choose-class">Choisir une classe</a>
+              <a href="#bloc-parcours" class="btn btn-outline" id="cta-discover-journey">Découvrir le parcours</a>
             </div>
           </div>
 
@@ -36,13 +33,13 @@ export function renderHomeView(store) {
               height="600"
             />
             <div class="hero-media-caption">
-              <span>Lot 1 (6ème · Maths) : Nombres décimaux arithmétiques</span>
-              <a href="#/lecon/6eme-maths-01-nombres-decimaux" class="btn btn-primary btn-sm">Ouvrir</a>
+              <span>Aperçu · 3ème Maths : Racine carrée (14 exercices corrigés)</span>
+              <a href="#/lecon/3eme-maths-01-racine-carree" class="btn btn-primary btn-sm">Ouvrir la leçon</a>
             </div>
           </div>
         </div>
 
-        <div class="stats-strip" aria-label="Indicateurs de la plateforme">
+        <div class="stats-strip" aria-label="Repères de la plateforme">
           <div class="stat-card">
             <div class="stat-icon" aria-hidden="true">${renderIcon('school', { size: 22 })}</div>
             <div>
@@ -54,16 +51,48 @@ export function renderHomeView(store) {
             <div class="stat-icon" aria-hidden="true">${renderIcon('books', { size: 22 })}</div>
             <div>
               <div class="stat-value">${subjects.length} matières</div>
-              <div class="stat-label">Adaptées à chaque niveau</div>
+              <div class="stat-label">Cours intégrés progressivement</div>
             </div>
           </div>
           <div class="stat-card">
             <div class="stat-icon" aria-hidden="true">${renderIcon('wifi', { size: 22 })}</div>
             <div>
-              <div class="stat-value">Accès hors connexion</div>
-              <div class="stat-label">${offlineIds.length} ressource${offlineIds.length > 1 ? 's' : ''} prête${offlineIds.length > 1 ? 's' : ''} sans réseau</div>
+              <div class="stat-value">Lecture hors ligne</div>
+              <div class="stat-label">${offlineIds.length} ressource${offlineIds.length > 1 ? 's' : ''} enregistrée${offlineIds.length > 1 ? 's' : ''}</div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bloc-parcours" tabindex="-1" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Ton parcours en 3 étapes</h2>
+            <p class="muted">Une méthode simple pour réviser sans te perdre. Les contenus sont ajoutés et vérifiés progressivement.</p>
+          </div>
+          <a href="#/suivi" class="btn btn-soft btn-sm">Voir l’avancement des cours</a>
+        </div>
+
+        <div class="grid grid-3 journey-grid">
+          <article class="card journey-step">
+            <span class="journey-step-num" aria-hidden="true">1</span>
+            <h3>Choisir sa classe et sa matière</h3>
+            <p class="muted">Sélectionne ton niveau (de la 6ème à la Terminale) puis la matière que tu veux réviser.</p>
+          </article>
+
+          <article class="card journey-step">
+            <span class="journey-step-num" aria-hidden="true">2</span>
+            <h3>Comprendre la leçon</h3>
+            <p class="muted">Lis l’essentiel du cours, les formules clés et les méthodes expliquées étape par étape.</p>
+          </article>
+
+          <article class="card journey-step">
+            <span class="journey-step-num" aria-hidden="true">3</span>
+            <h3>S’entraîner</h3>
+            <p class="muted">Vérifie ta compréhension avec le quiz rapide et les exercices corrigés détaillés.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -73,9 +102,9 @@ export function renderHomeView(store) {
         <div class="section-header section-header-row">
           <div>
             <h2>Choisis ta classe</h2>
-            <p class="muted">Sélectionne ton niveau pour accéder aux matières, leçons et révisions correspondantes.</p>
+            <p class="muted">Accède aux matières et aux ressources disponibles pour ton niveau.</p>
           </div>
-          <a href="#/classe/3eme" class="btn btn-soft btn-sm">Exemple complet : 3ème (BFEM)</a>
+          <a href="#/classe/3eme" class="btn btn-soft btn-sm">Ouvrir la classe de 3ème</a>
         </div>
 
         <div class="grid grid-4">
@@ -95,10 +124,10 @@ export function renderHomeView(store) {
                   <div class="stack-sm" style="margin-top:0.4rem;">
                     <div class="cluster" style="justify-content:space-between;font-size:0.82rem;">
                       <span class="muted">${cls.subjects.length} matières</span>
-                      <span class="muted">${stats.total} fiche${stats.total > 1 ? 's' : ''} démo</span>
+                      <span class="muted">${stats.total} ressource${stats.total > 1 ? 's' : ''}</span>
                     </div>
-                    <a href="#/classe/${encodeURIComponent(cls.id)}" class="btn btn-primary" aria-label="Explorer la classe de ${escapeHtml(cls.name)}">
-                      Explorer
+                    <a href="#/classe/${encodeURIComponent(cls.id)}" class="btn btn-primary" aria-label="Voir les matières de ${escapeHtml(cls.name)}">
+                      Voir les matières
                     </a>
                   </div>
                 </article>
@@ -109,11 +138,11 @@ export function renderHomeView(store) {
       </div>
     </section>
 
-    <section class="section" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
+    <section class="section" id="bloc-ressources" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
       <div class="container">
         <div class="section-header">
           <h2>Ressources pour réviser efficacement</h2>
-          <p class="muted">Accède directement aux examens, quiz, exercices corrigés et guides pratiques.</p>
+          <p class="muted">Accède directement aux cours, exercices corrigés, quiz et fiches pratiques.</p>
         </div>
 
         <div class="grid grid-3">
@@ -139,12 +168,89 @@ export function renderHomeView(store) {
       </div>
     </section>
 
+    <section class="section" id="bloc-tarifs" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <div class="cluster">
+            <span class="badge badge-coral">Service payant</span>
+            <span class="badge badge-indigo">Tarifs en cours de finalisation</span>
+          </div>
+          <h2>Tarifs et accès à Daraji</h2>
+          <p class="muted">Daraji est un service éducatif payant. Les formules exactes et leurs montants seront publiés dès leur validation définitive.</p>
+        </div>
+
+        <article class="card pricing-card">
+          <div class="pricing-card-header">
+            <div class="stack-sm">
+              <h3>Accès complet Daraji</h3>
+              <p class="muted">Formule(s) officielle(s) en préparation pour les élèves du collège et du lycée.</p>
+            </div>
+            <div class="pricing-price-box">
+              <span class="pricing-amount">Tarif à définir</span>
+              <span class="muted" style="font-size:0.85rem;">Durée à définir</span>
+            </div>
+          </div>
+
+          <div class="pricing-meta-grid">
+            <div class="pricing-meta-item">
+              <strong>Statut du service</strong>
+              <span>Service payant (accès par abonnement).</span>
+            </div>
+            <div class="pricing-meta-item">
+              <strong>Durée d’accès</strong>
+              <span>Durée à définir selon les formules retenues.</span>
+            </div>
+            <div class="pricing-meta-item">
+              <strong>Ressources incluses</strong>
+              <span>Leçons progressives, exercices corrigés étape par étape, quiz et fiches mémo (périmètre exact à confirmer).</span>
+            </div>
+          </div>
+
+          <div class="cluster" style="margin-top:0.5rem;">
+            <a href="#choisis-ta-classe" class="btn btn-primary" data-scroll-target="choisis-ta-classe">Choisir une classe</a>
+            <a href="#bloc-faq" class="btn btn-outline" data-scroll-target="bloc-faq">Lire les questions fréquentes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="bloc-faq" tabindex="-1" style="background:var(--bg-lavender-soft);border-block:1px solid var(--indigo-100);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Questions fréquentes (FAQ)</h2>
+          <p class="muted">Les réponses essentielles sur les classes couvertes, la disponibilité des cours, la navigation et les tarifs.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="card faq-item" open>
+            <summary>Quelles classes sont couvertes sur Daraji ?</summary>
+            <p class="muted">Daraji couvre le collège et le lycée au Sénégal, de la 6ème à la Terminale (6ème, 5ème, 4ème, 3ème, Seconde, Première et Terminale).</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary>Tous les cours et exercices sont-ils déjà disponibles ?</summary>
+            <p class="muted">Non : les leçons, exercices corrigés et quiz sont intégrés et vérifiés progressivement. Tu peux consulter l’état d’avancement réel par classe et par matière dans la rubrique « Suivi &amp; Sources ».</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary>Comment naviguer facilement sur ordinateur et sur téléphone ?</summary>
+            <p class="muted">Depuis l’accueil, clique sur « Choisir une classe », utilise la barre de recherche en haut de l’écran ou sers-toi de la barre de navigation rapide en bas sur téléphone (Ma classe, Ressources, Tarifs, Compte).</p>
+          </details>
+
+          <details class="card faq-item">
+            <summary>Comment fonctionnent les tarifs de Daraji ?</summary>
+            <p class="muted">Daraji est un service payant. Les montants, durées et formules d’abonnement n’ont pas encore été arrêtés : ils sont affichés comme « Tarif à définir » en attendant leur confirmation officielle.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <div class="section-header section-header-row">
           <div>
             <h2>À la une</h2>
-            <p class="muted">Fiches, recueils d’exercices et guides de préparation (exemples fictifs de démonstration).</p>
+            <p class="muted">Sélection de leçons et d’exercices disponibles dans le prototype.</p>
           </div>
           <a href="#/admin" class="btn btn-outline btn-sm">Gérer « À la une » (Admin)</a>
         </div>
@@ -162,7 +268,7 @@ export function renderHomeView(store) {
                 </div>
                 <h3>${escapeHtml(item.title)}</h3>
                 <p style="font-size:0.92rem;color:var(--indigo-700);flex:1;">${escapeHtml(item.description)}</p>
-                <a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-indigo">Consulter la ressource</a>
+                <a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-indigo">Ouvrir la ressource</a>
               </article>
             `
             )
@@ -174,13 +280,30 @@ export function renderHomeView(store) {
 }
 
 export function bindHomeEvents(container) {
-  const chooseBtn = container.querySelector('#cta-choose-class');
-  const target = container.querySelector('#choisis-ta-classe');
-  if (chooseBtn && target) {
-    chooseBtn.addEventListener('click', (e) => {
+  const scrollButtons = [
+    { trigger: '#cta-choose-class', target: '#choisis-ta-classe' },
+    { trigger: '#cta-discover-journey', target: '#bloc-parcours' }
+  ];
+
+  scrollButtons.forEach(({ trigger, target }) => {
+    const btn = container.querySelector(trigger);
+    const el = container.querySelector(target);
+    if (btn && el) {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.focus({ preventScroll: true });
+      });
+    }
+  });
+
+  container.querySelectorAll('[data-scroll-target]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const target = container.querySelector(`#${link.dataset.scrollTarget}`);
+      if (!target) return;
       e.preventDefault();
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       target.focus({ preventScroll: true });
     });
-  }
+  });
 }

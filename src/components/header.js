@@ -20,9 +20,10 @@ export function renderHeader(store, currentRoute, isOnline) {
 
         <nav class="header-nav-links" aria-label="Navigation principale">
           <a href="${activeClassHref}" class="header-nav-link ${currentRoute.startsWith('/classe') ? 'is-active' : ''}">Ma classe</a>
-          <a href="#/suivi" class="header-nav-link ${currentRoute.startsWith('/suivi') ? 'is-active' : ''}">Suivi &amp; Sources</a>
           <a href="#/recherche" class="header-nav-link ${currentRoute.startsWith('/recherche') ? 'is-active' : ''}">Ressources</a>
-          <a href="#/admin" class="header-nav-link ${currentRoute.startsWith('/admin') ? 'is-active' : ''}">Admin</a>
+          <a href="#/?ancre=bloc-tarifs" class="header-nav-link ${currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
+          <a href="#/?ancre=bloc-faq" class="header-nav-link ${currentRoute.includes('bloc-faq') ? 'is-active' : ''}">FAQ</a>
+          <a href="#/suivi" class="header-nav-link ${currentRoute.startsWith('/suivi') ? 'is-active' : ''}">Suivi &amp; Sources</a>
         </nav>
 
         <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur Daraji">

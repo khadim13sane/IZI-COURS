@@ -4,9 +4,9 @@ export function renderBottomNav(store, currentRoute) {
   const classId = store.getState().profile.classId || '3eme';
   const items = [
     { label: 'Ma classe', href: `#/classe/${encodeURIComponent(classId)}`, match: '/classe', iconKey: 'graduation' },
-    { label: 'Manuels', href: '#/recherche?cat=cours', match: 'cat=cours', iconKey: 'book' },
-    { label: 'Vidéos', href: '#/recherche?cat=videos', match: 'cat=videos', iconKey: 'video' },
-    { label: 'Révisions', href: '#/recherche?cat=fiches', match: 'cat=fiches', iconKey: 'checkSquare' },
+    { label: 'Ressources', href: '#/recherche', match: '/recherche', iconKey: 'book' },
+    { label: 'Tarifs', href: '#/?ancre=bloc-tarifs', match: 'bloc-tarifs', iconKey: 'tag' },
+    { label: 'FAQ', href: '#/?ancre=bloc-faq', match: 'bloc-faq', iconKey: 'philosophy' },
     { label: 'Compte', href: '#/compte', match: '/compte', iconKey: 'user' }
   ];
 

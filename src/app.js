@@ -104,7 +104,18 @@ function renderApp() {
 
   if (segments.length === 0) {
     mainHtml = renderHomeView(store);
-    bindMain = (c) => bindHomeEvents(c);
+    bindMain = (c) => {
+      bindHomeEvents(c);
+      if (params.ancre) {
+        window.setTimeout(() => {
+          const target = document.getElementById(params.ancre);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.focus({ preventScroll: true });
+          }
+        }, 60);
+      }
+    };
   } else if (segments[0] === 'classe' && segments.length === 2) {
     const classId = segments[1];
     mainHtml = renderClassView(store, classId);

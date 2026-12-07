@@ -1010,6 +1010,115 @@
   }
 }
 
+/* Parcours, Tarifs et FAQ (Accueil) */
+.journey-step {
+  position: relative;
+  gap: 0.5rem;
+}
+
+.journey-step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  background: var(--indigo-900);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+  border: 2px solid var(--coral-500);
+}
+
+.pricing-card {
+  border: 1.5px solid var(--indigo-200);
+  gap: 1.15rem;
+}
+
+.pricing-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--indigo-100);
+}
+
+.pricing-price-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--bg-lavender);
+  border: 1px solid var(--indigo-200);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 1rem;
+}
+
+.pricing-amount {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--indigo-900);
+}
+
+.pricing-meta-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+@media (min-width: 720px) {
+  .pricing-meta-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pricing-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  background: var(--bg-lavender-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 0.95rem;
+  font-size: 0.92rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  padding: 0.9rem 1.1rem;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--indigo-900);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--coral-700);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item p {
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+}
+
 [hidden] {
   display: none !important;
 }
