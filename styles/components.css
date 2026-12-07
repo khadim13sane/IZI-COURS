@@ -1997,6 +1997,91 @@
   border-left: 4px solid var(--coral-500);
 }
 
+/* Flashcards Révision Express (Flip 3D) */
+.flashcards-engine {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.flashcard-scene {
+  perspective: 1000px;
+  max-width: 560px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.flashcard-card {
+  position: relative;
+  width: 100%;
+  min-height: 210px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  text-align: center;
+}
+
+.flashcard-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 1.5px solid var(--indigo-200);
+  box-shadow: var(--shadow-sm);
+  overflow-y: auto;
+}
+
+.flashcard-front {
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+}
+
+.flashcard-back {
+  background: var(--bg-lavender-soft);
+  color: var(--indigo-900);
+  border-color: var(--coral-500);
+  transform: rotateY(180deg);
+}
+
+.flashcard-text {
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.flashcards-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  max-width: 560px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.flashcards-actions .btn {
+  flex: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flashcard-card {
+    transition: none;
+  }
+}
+
 [hidden] {
   display: none !important;
 }

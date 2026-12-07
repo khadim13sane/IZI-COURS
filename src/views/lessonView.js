@@ -1,6 +1,7 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderCalloutBox } from '../components/calloutBox.js';
 import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
+import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
 import { renderDiagram } from '../components/diagrams.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
@@ -129,7 +130,8 @@ export function renderLessonView(store, lessonId) {
     ...(lesson.sections || []).map((sec) => ({ id: sec.id, label: sec.title })),
     ...(lesson.quiz?.length ? [{ id: 'bloc-quiz', label: 'Quiz d’auto-évaluation' }] : []),
     ...(lesson.exercises?.length ? [{ id: 'bloc-exercices', label: 'Exercices corrigés' }] : []),
-    { id: 'bloc-memo', label: 'Fiche mémo & lexique' }
+    { id: 'bloc-memo', label: 'Fiche mémo & lexique' },
+    { id: 'bloc-flashcards', label: 'Flashcards · Révision Express' }
   ];
 
   return `
@@ -224,6 +226,7 @@ export function renderLessonView(store, lessonId) {
                 ${lesson.exercises?.length ? `<a href="#bloc-exercices" class="btn btn-outline btn-sm" data-toc-target="bloc-exercices">Exercices (${lesson.exercises.length})</a>` : ''}
                 ${lesson.quiz?.length ? `<a href="#bloc-quiz" class="btn btn-outline btn-sm" data-toc-target="bloc-quiz">Quiz (${lesson.quiz.length})</a>` : ''}
                 <a href="#bloc-memo" class="btn btn-outline btn-sm" data-toc-target="bloc-memo">Fiche mémo &amp; lexique</a>
+                <a href="#bloc-flashcards" class="btn btn-soft btn-sm" data-toc-target="bloc-flashcards">Flashcards · Révision Express</a>
               </div>
             </header>
 
@@ -354,6 +357,9 @@ export function renderLessonView(store, lessonId) {
                       .map((m) => `<li>${escapeHtml(m)}</li>`)
                       .join('')}
                   </ul>
+                  <a href="#bloc-flashcards" class="btn btn-primary btn-sm" data-toc-target="bloc-flashcards" style="margin-top:0.85rem;align-self:flex-start;">
+                    Lancer la révision express
+                  </a>
                 </div>
 
                 <div class="card card-lavender">
@@ -377,6 +383,8 @@ export function renderLessonView(store, lessonId) {
                 </div>
               </div>
             </section>
+
+            ${renderFlashcardsSection(lesson)}
 
             <section class="lesson-footer-nav" aria-label="Validation et leçon suivante">
               <div class="lesson-complete-bar">
@@ -415,6 +423,7 @@ export function bindLessonView(container, store, lessonId) {
   });
 
   bindQuizWidget(container, lesson, store);
+  bindFlashcardsWidget(container, lesson, store);
 
   container.querySelectorAll('[data-toc-target]').forEach((link) => {
     link.addEventListener('click', (e) => {

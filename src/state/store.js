@@ -28,6 +28,7 @@ function createDefaultState() {
     favorites: ['3eme-maths-thales'],
     offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
     quizScores: {},
+    xp: 0,
     classes: cloneData(INITIAL_CLASSES),
     subjects: cloneData(INITIAL_SUBJECTS),
     lessons: cloneData(INITIAL_LESSONS),
@@ -218,6 +219,13 @@ class DarajiStore {
     }
     this.save();
     return added;
+  }
+
+  addXp(points) {
+    const amount = Number(points) || 0;
+    this.state.xp = (Number(this.state.xp) || 0) + amount;
+    this.save();
+    return this.state.xp;
   }
 
   saveQuizScore(lessonId, score, total) {
