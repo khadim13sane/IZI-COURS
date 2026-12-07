@@ -8,6 +8,8 @@
  * - Séparation Énoncés / Corrigés (Série A et Série B)
  */
 
+import { TD_FOLDER_DOCUMENTS } from './td/index.js';
+
 export const CURATED_TD_DOCUMENTS = [
   {
     id: '3eme-maths-01-racine-carree',
@@ -174,7 +176,51 @@ export function buildTdFromLesson(store, lesson) {
   };
 }
 
+function normalizeFolderTd(raw) {
+  const corrA = new Map((raw.corrigesA || []).map((c) => [c.numero, (c.reponses || []).join('\n')]));
+  const corrB = new Map((raw.corrigesB || []).map((c) => [c.numero, (c.reponses || []).join('\n')]));
+
+  const mapEx = (ex, corrMap) => ({
+    num: ex.numero,
+    theme: ex.theme || `Exercice ${ex.numero}`,
+    difficulty: ex.niveau || 1,
+    bareme: ex.bareme || '',
+    context: ex.enonce || '',
+    questions: ex.questions || [],
+    solution: corrMap.get(ex.numero) || 'Corrigé disponible prochainement.'
+  });
+
+  const partA = (raw.partieA || []).map((ex) => mapEx(ex, corrA));
+  const partB = (raw.partieB || []).map((ex) => mapEx(ex, corrB));
+
+  return {
+    id: raw.lessonId || raw.id,
+    tdId: raw.id,
+    lessonId: raw.lessonId || raw.id,
+    classId: raw.classId || '6eme',
+    classLabel: raw.classe || '6ème',
+    subjectId: raw.subjectId || 'mathematiques',
+    subjectLabel: String(raw.matiere || 'Mathématiques').toUpperCase(),
+    title: `TD n° ${raw.leconNumero || 1} — ${raw.leconTitre || ''}`,
+    duration: raw.duration || '1 h 30',
+    howToUse: raw.intro || '',
+    summaryTable: {
+      partA: `Exercices guidés (${partA.length} exercice${partA.length > 1 ? 's' : ''})`,
+      partB: `Problèmes de synthèse (${partB.length} problème${partB.length > 1 ? 's' : ''})`
+    },
+    rappels: raw.rappels || [],
+    methode: raw.methode || [],
+    partATitle: 'Exercices guidés — Application et méthode',
+    partAExercises: partA,
+    partBTitle: 'Problèmes de synthèse — Contexte sénégalais',
+    partBExercises: partB
+  };
+}
+
 export function getTdDocument(store, tdId) {
+  const folderMatch = TD_FOLDER_DOCUMENTS.find((d) => d.id === tdId || d.lessonId === tdId);
+  if (folderMatch) return normalizeFolderTd(folderMatch);
+
   const curated = CURATED_TD_DOCUMENTS.find((d) => d.id === tdId || d.lessonId === tdId);
   if (curated) return curated;
 

@@ -27,7 +27,7 @@ function renderExerciseCard(ex) {
     <article class="td-exercise-card" id="td-ex-${ex.num}">
       <div class="td-exercise-head">
         <span class="td-exercise-badge">
-          EXERCICE ${ex.num} · ${escapeHtml(ex.theme)} · <span aria-label="Niveau ${ex.difficulty} sur 3">${renderStarsHtml(ex.difficulty)}</span>
+          EXERCICE ${ex.num} · ${escapeHtml(ex.theme)} · <span aria-label="Niveau ${ex.difficulty} sur 3">${renderStarsHtml(ex.difficulty)}</span>${ex.bareme ? ` · ${escapeHtml(ex.bareme)}` : ''}
         </span>
         <a href="#td-sol-${ex.num}" class="btn btn-outline btn-sm td-jump-btn" data-td-jump="td-sol-${ex.num}">
           Voir le corrigé

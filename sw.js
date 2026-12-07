@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v56';
+const CACHE_NAME = 'daraji-cache-v57';
 const ASSETS = [
   './',
   './index.html',
@@ -23,6 +23,10 @@ const ASSETS = [
   './src/data/curriculumTracker.js',
   './src/data/annales.js',
   './src/data/tdData.js',
+  './src/data/td/index.js',
+  './src/data/td/td-6eme-maths-01-nombres-decimaux.js',
+  './src/data/td/td-6eme-maths-02-addition-decimaux.js',
+  './src/data/td/td-6eme-maths-03-soustraction-decimaux.js',
   './src/data/annales-bfem.js',
   './src/data/annales-bfem-pc.js',
   './src/data/annales-bfem-fr.js',
