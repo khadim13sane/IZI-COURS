@@ -20,6 +20,7 @@ import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
 import { renderChallengeView, bindChallengeView } from './views/challengeView.js';
 import { renderTeacherView, bindTeacherView, renderAssignmentView, bindAssignmentView } from './views/teacherView.js';
 import { renderTdView, bindTdView } from './views/tdView.js';
+import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import { showToast } from './components/toast.js';
 
@@ -198,6 +199,9 @@ function renderApp() {
     const tdId = segments[1] || '3eme-maths-01-racine-carree';
     mainHtml = renderTdView(store, tdId);
     bindMain = (c) => bindTdView(c, store, tdId);
+  } else if (segments[0] === 'assistant') {
+    mainHtml = renderAssistantPageView(store);
+    bindMain = (c) => bindAssistantPageView(c, store, renderApp);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);

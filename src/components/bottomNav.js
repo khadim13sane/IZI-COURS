@@ -6,7 +6,7 @@ export function renderBottomNav(store, currentRoute) {
     { label: 'Ma classe', href: `#/classe/${encodeURIComponent(classId)}`, match: '/classe', iconKey: 'graduation' },
     { label: 'Annales', href: '#/annales', match: '/annales', iconKey: 'exercises' },
     { label: 'Ressources', href: '#/recherche', match: '/recherche', iconKey: 'book' },
-    { label: 'Tarifs', href: '#/?ancre=bloc-tarifs', match: 'bloc-tarifs', iconKey: 'tag' },
+    { label: 'Assistant', href: '#/assistant', match: '/assistant', iconKey: 'sparkles' },
     { label: 'Compte', href: '#/compte', match: '/compte', iconKey: 'user' }
   ];
 

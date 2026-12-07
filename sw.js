@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v55';
+const CACHE_NAME = 'daraji-cache-v56';
 const ASSETS = [
   './',
   './index.html',
@@ -154,7 +154,8 @@ const ASSETS = [
   './src/views/mockExamView.js',
   './src/views/challengeView.js',
   './src/views/teacherView.js',
-  './src/views/tdView.js'
+  './src/views/tdView.js',
+  './src/views/assistantView.js'
 ];
 
 self.addEventListener('install', (event) => {

@@ -28,7 +28,7 @@ export function buildAssistantContext(store, routeInfo = {}) {
   };
 }
 
-function generateAssistantReply(question, store, ctx, { coachMode = true, hasImage = false } = {}) {
+export function generateAssistantReply(question, store, ctx, { coachMode = true, hasImage = false } = {}) {
   const q = question.toLowerCase();
   const lesson = ctx?.lesson;
   const chapterName = lesson?.title || ctx?.subjectName || ctx?.className || 'ton programme';
@@ -92,7 +92,7 @@ function generateAssistantReply(question, store, ctx, { coachMode = true, hasIma
     : `Assistant Daraji (${ctx.className}) prêt : ouvre une leçon pour obtenir une aide ciblée sur ton chapitre.`;
 }
 
-function renderMessageBubble(msg) {
+export function renderMessageBubble(msg) {
   const isUser = msg.role === 'user';
   const imgHtml = msg.imageDataUrl
     ? `<img src="${escapeHtml(msg.imageDataUrl)}" alt="Photo d’exercice envoyée" class="chat-bubble-img" />`
@@ -131,9 +131,12 @@ export function renderAssistantShell(store, isOpen, routeInfo = {}) {
             <span>Mode Coach (indices étape par étape)</span>
           </label>
         </div>
-        <button type="button" id="assistant-close-btn" class="assistant-close-btn" aria-label="Fermer l'assistant">
-          ${renderIcon('close', { size: 17 })}
-        </button>
+        <div class="cluster" style="gap:0.35rem;">
+          <a href="#/assistant" class="btn btn-outline btn-sm" style="font-size:0.75rem;padding:0.25rem 0.55rem;">Plein écran</a>
+          <button type="button" id="assistant-close-btn" class="assistant-close-btn" aria-label="Fermer l'assistant">
+            ${renderIcon('close', { size: 17 })}
+          </button>
+        </div>
       </header>
 
       <div class="assistant-messages" id="assistant-messages">

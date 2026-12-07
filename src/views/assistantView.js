@@ -1,0 +1,368 @@
+import {
+  buildAssistantContext,
+  generateAssistantReply,
+  renderMessageBubble
+} from '../components/assistantDrawer.js';
+import { renderIcon } from '../components/icons.js';
+import { showToast } from '../components/toast.js';
+import { escapeHtml } from '../utils/dom.js';
+
+const THREADS_KEY = 'daraji_assistant_threads_v1';
+const CREDITS_KEY = 'daraji_assistant_credits_v1';
+const TTL_24H_MS = 24 * 60 * 60 * 1000;
+const MAX_FREE_CREDITS = 20;
+
+export function loadRecentThreads() {
+  try {
+    const raw = localStorage.getItem(THREADS_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    const now = Date.now();
+    const valid = parsed.filter((t) => t && t.id && now - Number(t.updatedAt || t.createdAt || 0) < TTL_24H_MS);
+    if (valid.length !== parsed.length) {
+      localStorage.setItem(THREADS_KEY, JSON.stringify(valid));
+    }
+    return valid.sort((a, b) => Number(b.updatedAt || 0) - Number(a.updatedAt || 0));
+  } catch {
+    return [];
+  }
+}
+
+function saveRecentThreads(threads) {
+  try {
+    // Les photos d'exercices ne sont jamais conservées en localStorage
+    const sanitized = threads.map((t) => ({
+      ...t,
+      messages: (t.messages || []).map(({ role, text }) => ({ role, text }))
+    }));
+    localStorage.setItem(THREADS_KEY, JSON.stringify(sanitized.slice(0, 20)));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function getRemainingCredits() {
+  try {
+    const raw = localStorage.getItem(CREDITS_KEY);
+    if (raw === null) return MAX_FREE_CREDITS;
+    const n = Number(raw);
+    return Number.isFinite(n) ? Math.max(0, Math.min(MAX_FREE_CREDITS, n)) : MAX_FREE_CREDITS;
+  } catch {
+    return MAX_FREE_CREDITS;
+  }
+}
+
+function consumeCredit() {
+  const current = getRemainingCredits();
+  const next = Math.max(0, current - 1);
+  try {
+    localStorage.setItem(CREDITS_KEY, String(next));
+  } catch {
+    // ignore
+  }
+  return next;
+}
+
+let activeThreadId = null;
+let sessionPhotoImages = new Map(); // En mémoire uniquement (non persisté)
+
+function formatRelativeAge(ts) {
+  const mins = Math.max(1, Math.floor((Date.now() - Number(ts || Date.now())) / 60000));
+  if (mins < 60) return `Il y a ${mins} min`;
+  const hrs = Math.floor(mins / 60);
+  return `Il y a ${hrs} h`;
+}
+
+export function renderAssistantPageView(store) {
+  const { profile } = store.getState();
+  const firstName = (profile?.firstName || 'Élève').trim() || 'Élève';
+  const threads = loadRecentThreads();
+  const activeThread = threads.find((t) => t.id === activeThreadId) || null;
+  const messages = activeThread?.messages || [];
+  const credits = getRemainingCredits();
+  const creditPct = Math.round((credits / MAX_FREE_CREDITS) * 100);
+
+  return `
+    <div class="assistant-page-wrap">
+      <div class="container">
+        <div class="assistant-page-layout" id="assistant-page-layout">
+          <aside class="assistant-sidebar" id="assistant-sidebar" aria-label="Historique des discussions (24 h)">
+            <div class="assistant-sidebar-head">
+              <strong style="font-size:0.95rem;">Tes discussions (24 h)</strong>
+              <button type="button" id="assistant-sidebar-close" class="btn btn-outline btn-sm assistant-mobile-only" aria-label="Fermer l’historique">
+                ${renderIcon('close', { size: 15 })}
+              </button>
+            </div>
+
+            <button type="button" id="assistant-new-chat-btn" class="assistant-new-chat-btn">
+              + Nouvelle discussion
+            </button>
+
+            <div class="assistant-threads-list" id="assistant-threads-list">
+              ${
+                threads.length
+                  ? threads
+                      .map(
+                        (t) => `
+                        <button
+                          type="button"
+                          class="assistant-thread-item ${activeThread?.id === t.id ? 'is-active' : ''}"
+                          data-thread-id="${escapeHtml(t.id)}"
+                        >
+                          <span class="assistant-thread-title">${escapeHtml(t.title || 'Discussion')}</span>
+                          <span class="assistant-thread-meta">${escapeHtml(formatRelativeAge(t.updatedAt))} · ${(t.messages || []).length} msg</span>
+                        </button>
+                      `
+                      )
+                      .join('')
+                  : `<p class="muted" style="font-size:0.84rem;padding:0.5rem 0.25rem;">Aucune discussion récente. Pose ta première question à droite.</p>`
+              }
+            </div>
+
+            <p class="assistant-privacy-note">
+              Tes discussions restent sur cet appareil pendant 24 h, puis disparaissent. Les photos d’exercices ne sont pas conservées.
+            </p>
+          </aside>
+
+          <section class="assistant-main-pane" id="assistant-main" aria-label="Espace de conversation">
+            <header class="assistant-page-header">
+              <div class="cluster" style="min-width:0;">
+                <button
+                  type="button"
+                  id="assistant-history-toggle"
+                  class="btn btn-outline btn-sm assistant-mobile-only"
+                  aria-label="Ouvrir l’historique des discussions"
+                >
+                  ${renderIcon('list', { size: 16 })}
+                  <span>24 h</span>
+                </button>
+                <div class="assistant-kora-avatar" aria-hidden="true">
+                  ${renderIcon('sparkles', { size: 18 })}
+                </div>
+                <div style="min-width:0;">
+                  <strong class="assistant-kora-name">Kora · Ton assistant d’étude Daraji</strong>
+                  <div class="assistant-kora-sub">Collège &amp; Lycée · Sénégal</div>
+                </div>
+              </div>
+
+              <div class="cluster">
+                <div class="assistant-credits-box" aria-label="Crédits restants">
+                  <span class="assistant-credits-label" id="assistant-credits-label">${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}</span>
+                  <div class="assistant-credits-track">
+                    <div class="assistant-credits-fill" id="assistant-credits-fill" style="width:${creditPct}%;"></div>
+                  </div>
+                </div>
+                <a href="#/?ancre=bloc-tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>
+              </div>
+            </header>
+
+            <div class="assistant-page-body" id="assistant-page-body">
+              ${
+                messages.length === 0
+                  ? `<div class="assistant-welcome" id="assistant-welcome">
+                      <div class="assistant-welcome-badge" aria-hidden="true">
+                        ${renderIcon('sparkles', { size: 28 })}
+                      </div>
+                      <h1>Bonjour ${escapeHtml(firstName)} !</h1>
+                      <p class="assistant-welcome-sub">
+                        Je suis ton assistant d’étude Daraji. Je t’aide à comprendre tes cours et à résoudre tes exercices, étape par étape. Écris ta question ou prends en photo ton exercice.
+                      </p>
+
+                      <div class="assistant-welcome-pills" role="group" aria-label="Suggestions rapides">
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Explique-moi une leçon simplement, étape par étape.">
+                          ${renderIcon('book', { size: 17 })}
+                          <span>Expliquer une leçon</span>
+                        </button>
+                        <button type="button" class="assistant-welcome-pill" data-welcome-action="photo">
+                          ${renderIcon('camera', { size: 17 })}
+                          <span>Résoudre un exercice en photo</span>
+                        </button>
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Donne-moi une méthode claire pour réussir ce type d’exercice.">
+                          ${renderIcon('compass', { size: 17 })}
+                          <span>Une méthode</span>
+                        </button>
+                        <button type="button" class="assistant-welcome-pill" data-welcome-prompt="Fais-moi réviser avec un quiz ou un exercice type examen.">
+                          ${renderIcon('exercises', { size: 17 })}
+                          <span>Me faire réviser</span>
+                        </button>
+                      </div>
+
+                      <p class="assistant-photo-tip">
+                        ${renderIcon('lightbulb', { size: 15 })}
+                        <span>Pour une bonne photo : bien éclairée, droite, texte lisible, un seul exercice à la fois.</span>
+                      </p>
+                    </div>`
+                  : `<div class="assistant-page-messages" id="assistant-page-messages">
+                      ${messages
+                        .map((msg, idx) => {
+                          const memImg = activeThread ? sessionPhotoImages.get(`${activeThread.id}:${idx}`) : '';
+                          return renderMessageBubble(memImg ? { ...msg, imageDataUrl: memImg } : msg);
+                        })
+                        .join('')}
+                    </div>`
+              }
+            </div>
+
+            <div id="assistant-page-photo-preview" class="assistant-photo-preview" hidden>
+              <img id="assistant-page-photo-thumb" src="" alt="Aperçu de l’exercice" />
+              <span class="muted" style="font-size:0.82rem;flex:1;">Photo prête (non conservée après fermeture)</span>
+              <button type="button" id="assistant-page-photo-clear" class="btn btn-outline btn-sm" aria-label="Retirer la photo">×</button>
+            </div>
+
+            <footer class="assistant-page-footer">
+              <form id="assistant-page-form" class="assistant-page-form">
+                <input type="file" id="assistant-page-photo-input" accept="image/*" capture="environment" hidden />
+                <button
+                  type="button"
+                  id="assistant-page-photo-btn"
+                  class="assistant-photo-square-btn"
+                  aria-label="Prendre en photo un exercice"
+                  title="Prendre en photo un exercice"
+                >
+                  ${renderIcon('camera', { size: 19 })}
+                </button>
+                <input
+                  type="text"
+                  id="assistant-page-input"
+                  class="assistant-page-input"
+                  placeholder="Écris ta question..."
+                  autocomplete="off"
+                />
+                <button type="submit" id="assistant-page-submit" class="btn btn-primary assistant-send-btn" aria-label="Envoyer">
+                  ${renderIcon('arrowUp', { size: 18 })}
+                </button>
+              </form>
+              <p class="assistant-disclaimer">
+                L’assistant est une IA : il peut se tromper. Vérifie avec ton professeur pour tes devoirs notés.
+              </p>
+            </footer>
+          </section>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+export function bindAssistantPageView(container, store, rerender) {
+  const sidebar = container.querySelector('#assistant-sidebar');
+  const historyToggle = container.querySelector('#assistant-history-toggle');
+  const sidebarClose = container.querySelector('#assistant-sidebar-close');
+  const newChatBtn = container.querySelector('#assistant-new-chat-btn');
+  const form = container.querySelector('#assistant-page-form');
+  const input = container.querySelector('#assistant-page-input');
+  const photoBtn = container.querySelector('#assistant-page-photo-btn');
+  const photoInput = container.querySelector('#assistant-page-photo-input');
+  const photoPreview = container.querySelector('#assistant-page-photo-preview');
+  const photoThumb = container.querySelector('#assistant-page-photo-thumb');
+  const photoClear = container.querySelector('#assistant-page-photo-clear');
+  const bodyEl = container.querySelector('#assistant-page-body');
+
+  let pendingImageUrl = '';
+
+  historyToggle?.addEventListener('click', () => {
+    sidebar?.classList.add('is-open');
+  });
+  sidebarClose?.addEventListener('click', () => {
+    sidebar?.classList.remove('is-open');
+  });
+
+  newChatBtn?.addEventListener('click', () => {
+    activeThreadId = null;
+    sidebar?.classList.remove('is-open');
+    rerender();
+  });
+
+  container.querySelectorAll('[data-thread-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeThreadId = btn.dataset.threadId;
+      sidebar?.classList.remove('is-open');
+      rerender();
+    });
+  });
+
+  const sendPrompt = (rawText, imageUrl = '') => {
+    const clean = (rawText || '').trim();
+    if (!clean && !imageUrl) return;
+
+    const threads = loadRecentThreads();
+    let thread = threads.find((t) => t.id === activeThreadId);
+    if (!thread) {
+      thread = {
+        id: `thr-${Date.now().toString(36)}`,
+        title: (clean || 'Exercice en photo').slice(0, 46),
+        createdAt: Date.now(),
+        updatedAt: Date.now(),
+        messages: []
+      };
+      threads.unshift(thread);
+      activeThreadId = thread.id;
+    }
+
+    const userMsgIdx = thread.messages.length;
+    const userText = clean || 'Voici la photo de mon exercice : peux-tu m’aider à le résoudre ?';
+    thread.messages.push({ role: 'user', text: userText });
+    if (imageUrl) {
+      sessionPhotoImages.set(`${thread.id}:${userMsgIdx}`, imageUrl);
+    }
+
+    const ctx = buildAssistantContext(store, {});
+    const reply = generateAssistantReply(userText, store, ctx, {
+      coachMode: true,
+      hasImage: Boolean(imageUrl)
+    });
+    thread.messages.push({ role: 'bot', text: reply });
+    thread.updatedAt = Date.now();
+
+    saveRecentThreads(threads);
+    consumeCredit();
+    pendingImageUrl = '';
+    rerender();
+  };
+
+  container.querySelectorAll('[data-welcome-prompt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      sendPrompt(btn.dataset.welcomePrompt);
+    });
+  });
+
+  container.querySelectorAll('[data-welcome-action="photo"]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      photoInput?.click();
+    });
+  });
+
+  photoBtn?.addEventListener('click', () => photoInput?.click());
+
+  photoInput?.addEventListener('change', () => {
+    const file = photoInput.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      pendingImageUrl = String(reader.result || '');
+      if (photoThumb) photoThumb.src = pendingImageUrl;
+      if (photoPreview) photoPreview.hidden = false;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  photoClear?.addEventListener('click', () => {
+    pendingImageUrl = '';
+    if (photoInput) photoInput.value = '';
+    if (photoPreview) photoPreview.hidden = true;
+  });
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const val = input?.value || '';
+    if (!val.trim() && !pendingImageUrl) {
+      showToast('Écris une question ou ajoute une photo d’exercice.');
+      return;
+    }
+    sendPrompt(val, pendingImageUrl);
+  });
+
+  if (bodyEl) {
+    bodyEl.scrollTop = bodyEl.scrollHeight;
+  }
+}

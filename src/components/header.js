@@ -88,6 +88,7 @@ export function renderHeader(store, currentRoute, isOnline) {
           <a href="#/?ancre=bloc-tarifs" class="header-nav-link ${currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
           <a href="#/?ancre=bloc-faq" class="header-nav-link ${currentRoute.includes('bloc-faq') ? 'is-active' : ''}">FAQ</a>
           <a href="#/suivi" class="header-nav-link ${currentRoute.startsWith('/suivi') ? 'is-active' : ''}">Suivi</a>
+          <a href="#/assistant" class="header-nav-link ${currentRoute.startsWith('/assistant') ? 'is-active' : ''}">Kora IA</a>
         </nav>
 
         <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur Daraji">
