@@ -1,5 +1,6 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon, hasIcon } from '../components/icons.js';
+import { showToast } from '../components/toast.js';
 import { SERIES_BY_CLASS_SUBJECT } from '../data/curriculum.js';
 import {
   CURRICULUM_SOURCES_CATALOG,
@@ -57,7 +58,27 @@ import {
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 
-function renderSubjectLessonCard(item, { quizScores, completedLessons }) {
+const WEEKLY_HOURS_BY_SUBJECT = {
+  mathematiques: '5 h par semaine',
+  francais: '4 h par semaine',
+  'physique-chimie': '4 h par semaine',
+  svt: '3 h par semaine',
+  anglais: '3 h par semaine',
+  histoire: '2 h par semaine',
+  geographie: '2 h par semaine',
+  philosophie: '4 h par semaine',
+  economie: '4 h par semaine'
+};
+
+const RESOURCE_CARD_CONFIG = [
+  { id: 'cours', label: 'Cours', iconKey: 'book', tone: 'tone-violet' },
+  { id: 'exercices', label: 'Exercices', iconKey: 'exercises', tone: 'tone-blue' },
+  { id: 'td', label: 'TD', iconKey: 'td', tone: 'tone-teal' },
+  { id: 'fiches', label: 'Fiches mémo', iconKey: 'fiches', tone: 'tone-amber' },
+  { id: 'quiz', label: 'Quiz', iconKey: 'quiz', tone: 'tone-coral' }
+];
+
+function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) {
   const qStat = item.lessonId ? quizScores[item.lessonId] : null;
   const bestS = qStat?.bestScore ?? qStat?.score;
   const bestT = qStat?.bestTotal ?? qStat?.total;
@@ -67,12 +88,22 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons }) {
   const statusClass = isDone ? 'badge-success' : isInProgress ? 'badge-coral' : 'badge-indigo';
   const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
 
+  const lesson = item.lessonId ? store.getLessonById(item.lessonId) : null;
+  const subtitle = lesson?.description || item.part || '';
+  const quizCount = lesson?.quiz?.length || 0;
+
   return `
-    <div class="subject-lesson-row">
+    <article class="subject-lesson-row">
       <div class="subject-lesson-top">
-        <div class="subject-lesson-info">
-          <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
-          <strong class="subject-lesson-title">${escapeHtml(item.title)}</strong>
+        <div class="subject-lesson-left">
+          <span class="subject-lesson-num-badge" aria-hidden="true">${item.order}</span>
+          <div class="subject-lesson-info">
+            <div class="cluster" style="gap:0.45rem;">
+              <strong class="subject-lesson-title">${escapeHtml(item.title)}</strong>
+              <span class="badge badge-indigo" style="font-size:0.74rem;">${escapeHtml(item.duration)}</span>
+            </div>
+            ${subtitle ? `<p class="subject-lesson-sub">${escapeHtml(subtitle)}</p>` : ''}
+          </div>
         </div>
         <div class="subject-lesson-actions">
           <span class="badge ${statusClass}">${statusLabel}</span>
@@ -81,18 +112,69 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons }) {
               ? `<span class="badge badge-violet">Quiz : ${bestS}/${bestT}</span>`
               : ''
           }
-          ${
-            item.lessonId
-              ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
-              : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
-          }
         </div>
       </div>
+
+      ${
+        item.lessonId
+          ? `<div class="subject-lesson-pills">
+              <a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Lire le cours</a>
+              <a href="#/lecon/${encodeURIComponent(item.lessonId)}?vue=exercices" class="btn btn-outline btn-sm">Exercices</a>
+              <a href="#/td/${encodeURIComponent(item.lessonId)}" class="btn btn-outline btn-sm">TD</a>
+              <a href="#/lecon/${encodeURIComponent(item.lessonId)}?vue=fiches" class="btn btn-outline btn-sm">Fiche</a>
+              <a href="#/lecon/${encodeURIComponent(item.lessonId)}?vue=quiz" class="btn btn-soft btn-sm">Quiz${quizCount ? ` (${quizCount})` : ''}</a>
+            </div>`
+          : `<div class="subject-lesson-pills"><span class="badge badge-demo">${escapeHtml(item.status || 'À venir')}</span></div>`
+      }
+
       <div class="lesson-mini-progress" aria-label="Progression : ${progressPct}%">
         <div class="lesson-mini-progress-fill" style="width:${progressPct}%;"></div>
       </div>
-    </div>
+    </article>
   `;
+}
+
+function groupLessonsByPart(planItems, fallbackLessons) {
+  const source = planItems && planItems.length
+    ? planItems
+    : fallbackLessons.map((l, idx) => ({
+        order: idx + 1,
+        part: l.part || l.chapter || 'Programme officiel',
+        title: l.title,
+        duration: l.duration || '45 min',
+        lessonId: l.id,
+        status: 'terminée'
+      }));
+
+  const groups = new Map();
+  source.forEach((item) => {
+    const partName = item.part || 'Programme officiel';
+    if (!groups.has(partName)) {
+      groups.set(partName, []);
+    }
+    groups.get(partName).push(item);
+  });
+  return [...groups.entries()];
+}
+
+function collectSubjectSkills(store, classId, subjectId, subj) {
+  const lessons = store.getLessonsByFilter({ classId, subjectId });
+  const skills = [];
+  lessons.forEach((l) => {
+    (l.objectives || []).forEach((obj) => {
+      if (skills.length < 6 && !skills.includes(obj)) {
+        skills.push(obj);
+      }
+    });
+  });
+  if (!skills.length) {
+    skills.push(
+      `Maîtriser les notions fondamentales de ${subj.name}.`,
+      'Appliquer les méthodes vues en cours sur des exercices guidés.',
+      'Réussir les évaluations et devoirs chronométrés de l’année.'
+    );
+  }
+  return skills;
 }
 
 export function renderSubjectView(store, classId, subjectId) {
@@ -284,6 +366,12 @@ export function renderSubjectView(store, classId, subjectId) {
     ? LESSONS_TLE_PC_PLAN
     : null;
 
+  const fallbackLessons = store.getLessonsByFilter({ classId: cls.id, subjectId: subj.id });
+  const groupedParts = groupLessonsByPart(activePlan, fallbackLessons);
+  const totalLessonCount = activePlan ? activePlan.length : fallbackLessons.length;
+  const weeklyHours = WEEKLY_HOURS_BY_SUBJECT[subj.id] || '3 h par semaine';
+  const skillsList = collectSubjectSkills(store, cls.id, subj.id, subj);
+
   return `
     <div class="container">
       ${renderBreadcrumb(
@@ -298,28 +386,41 @@ export function renderSubjectView(store, classId, subjectId) {
         }
       )}
 
-      <section class="card card-lavender" style="margin-top:0.5rem;">
-        <div class="cluster">
-          <span class="subject-icon-box" style="width:52px;height:52px;" aria-hidden="true">${renderIcon(subjIconKey, { size: 26 })}</span>
-          <div class="stack-sm">
-            <div class="cluster">
-              <span class="badge badge-violet">${escapeHtml(cls.name)}</span>
-              <span class="badge badge-indigo">${totalSubjectDocs} ressource${totalSubjectDocs > 1 ? 's' : ''} rédigée${totalSubjectDocs > 1 ? 's' : ''}</span>
-              ${
-                sourceMeta
-                  ? `<span class="badge ${sourceMeta.verificationStatus === 'Vérifiée' ? 'badge-success' : 'badge-coral'}">Source : ${escapeHtml(sourceMeta.verificationStatus)}</span>`
-                  : ''
-              }
+      <section class="card card-lavender subject-hero-banner" style="margin-top:0.5rem;">
+        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
+          <div class="cluster">
+            <span class="subject-icon-box" style="width:52px;height:52px;" aria-hidden="true">${renderIcon(subjIconKey, { size: 26 })}</span>
+            <div class="stack-sm">
+              <div class="cluster">
+                <span class="badge badge-violet">${escapeHtml(cls.name)}</span>
+                <span class="badge badge-indigo">${escapeHtml(weeklyHours)}</span>
+                <span class="badge badge-indigo">${totalLessonCount} leçon${totalLessonCount > 1 ? 's' : ''}</span>
+                ${
+                  sourceMeta
+                    ? `<span class="badge ${sourceMeta.verificationStatus === 'Vérifiée' ? 'badge-success' : 'badge-coral'}">Source : ${escapeHtml(sourceMeta.verificationStatus)}</span>`
+                    : ''
+                }
+              </div>
+              <h1>${escapeHtml(subj.name)} — ${escapeHtml(cls.name)}</h1>
+              <p class="muted">${escapeHtml(subj.summary)}</p>
             </div>
-            <h1>${escapeHtml(subj.name)} — ${escapeHtml(cls.name)}</h1>
-            <p class="muted">${escapeHtml(subj.summary)}</p>
+          </div>
+
+          <div class="cluster" id="subject-share-bar">
+            <button type="button" id="subject-share-wa-btn" class="btn btn-whatsapp btn-sm">
+              ${renderIcon('share', { size: 15 })}
+              <span>WhatsApp</span>
+            </button>
+            <button type="button" id="subject-copy-link-btn" class="btn btn-outline btn-sm">
+              Copier le lien
+            </button>
           </div>
         </div>
 
         ${
           seriesList.length
             ? `<div class="cluster" style="margin-top:0.4rem;">
-                <strong style="font-size:0.88rem;">Séries concernées (chapitres séparés) :</strong>
+                <strong style="font-size:0.88rem;">Séries concernées :</strong>
                 ${seriesList.map((sr) => `<span class="badge badge-coral">Série ${escapeHtml(sr)}</span>`).join('')}
               </div>`
             : ''
@@ -336,62 +437,65 @@ export function renderSubjectView(store, classId, subjectId) {
         }
       </section>
 
-      ${
-        activePlan
-          ? `<section class="section" style="padding-bottom:0.5rem;">
-              <div class="card">
-                <div class="cluster" style="justify-content:space-between;">
-                  <div>
-                    <h2>Progression officielle — ${escapeHtml(cls.name)} ${escapeHtml(subj.name)} (${activePlan.length} leçons)</h2>
-                    <p class="muted" style="font-size:0.9rem;">Toutes les ${activePlan.length} leçons sont rédigées de manière originale pour Daraji.</p>
-                  </div>
-                  <a href="#/suivi" class="btn btn-outline btn-sm">Voir le suivi complet</a>
+      <section class="section" style="padding-bottom:0.5rem;">
+        <div class="subject-resource-grid" id="subject-resource-grid">
+          ${RESOURCE_CARD_CONFIG.map((cfg) => {
+            const count = store.countResources(cls.id, subj.id, cfg.id);
+            return `
+              <a
+                href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/${encodeURIComponent(cfg.id)}"
+                class="subject-resource-card ${cfg.tone}"
+                data-resource-card="${cfg.id}"
+              >
+                <div class="cluster" style="justify-content:space-between;width:100%;">
+                  <span class="subject-resource-icon" aria-hidden="true">${renderIcon(cfg.iconKey, { size: 20 })}</span>
+                  <span class="badge badge-indigo">${count}</span>
                 </div>
-                <div class="grid grid-2">
-                  ${activePlan
-                    .map((item) => renderSubjectLessonCard(item, { quizScores, completedLessons }))
+                <strong>${escapeHtml(cfg.label)}</strong>
+              </a>
+            `;
+          }).join('')}
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0.75rem;">
+        <div class="subject-main-layout">
+          <div class="stack-md">
+            <h2 style="font-size:1.1rem;margin:0;color:var(--indigo-700);">Progression officielle — ${escapeHtml(cls.name)} ${escapeHtml(subj.name)} (${totalLessonCount} leçons)</h2>
+            ${groupedParts
+              .map(
+                ([partName, items], partIdx) => `
+              <section class="card subject-part-group" data-part-index="${partIdx}">
+                <div class="cluster" style="justify-content:space-between;margin-bottom:0.75rem;">
+                  <h2 style="font-size:1.18rem;margin:0;">${escapeHtml(partName)}</h2>
+                  <span class="badge badge-violet">${items.length} chapitre${items.length > 1 ? 's' : ''}</span>
+                </div>
+                <div class="stack-sm">
+                  ${items
+                    .map((item) => renderSubjectLessonCard(item, { quizScores, completedLessons, store }))
                     .join('')}
                 </div>
-              </div>
-            </section>`
-          : ''
-      }
-
-      <section class="section">
-        <div class="section-header section-header-row">
-          <div>
-            <h2>Catégories de ressources</h2>
-            <p class="muted">Choisis le type de support dont tu as besoin pour ce chapitre.</p>
+              </section>
+            `
+              )
+              .join('')}
           </div>
-          <a href="#/recherche?class=${encodeURIComponent(cls.id)}&subject=${encodeURIComponent(subj.id)}" class="btn btn-outline btn-sm">
-            Filtrer dans ${escapeHtml(subj.name)}
-          </a>
-        </div>
 
-        <div class="grid grid-3">
-          ${visibleCategories
-            .map((cat) => {
-              const count = store.countResources(cls.id, subj.id, cat.id);
-              return `
-                <article class="card card-interactive">
-                  <div class="cluster" style="justify-content:space-between;">
-                    <span class="subject-icon-box" aria-hidden="true">${renderIcon(cat.iconKey, { size: 20 })}</span>
-                    <span class="badge ${count > 0 ? 'badge-coral' : 'badge-demo'}">
-                      ${count} document${count > 1 ? 's' : ''}
-                    </span>
-                  </div>
-                  <h3>${escapeHtml(cat.name)}</h3>
-                  <p style="font-size:0.9rem;color:var(--indigo-700);flex:1;">${escapeHtml(cat.description)}</p>
-                  <a
-                    href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/${encodeURIComponent(cat.id)}"
-                    class="btn ${count > 0 ? 'btn-primary' : 'btn-outline'}"
-                  >
-                    Voir les documents
-                  </a>
-                </article>
-              `;
-            })
-            .join('')}
+          <aside class="subject-skills-aside" id="subject-skills-aside" aria-label="Compétences officielles de l’année">
+            <div class="card card-lavender stack-sm">
+              <div class="cluster">
+                ${renderIcon('target', { size: 20 })}
+                <h2 style="font-size:1.05rem;margin:0;">Ce que tu dois savoir faire</h2>
+              </div>
+              <p class="muted" style="font-size:0.86rem;">
+                Compétences clés du programme officiel de ${escapeHtml(cls.name)} en ${escapeHtml(subj.name)} :
+              </p>
+              <ul class="subject-skills-list">
+                ${skillsList.map((sk) => `<li>${escapeHtml(sk)}</li>`).join('')}
+              </ul>
+              <a href="#/suivi" class="btn btn-outline btn-sm" style="margin-top:0.4rem;">Voir le tableau de suivi</a>
+            </div>
+          </aside>
         </div>
       </section>
     </div>
@@ -405,6 +509,24 @@ export function bindSubjectView(container, store, classId, subjectId) {
     bindBreadcrumbShare(container, {
       title: `Daraji — ${subj.name} (${cls.name})`,
       text: `Catégories de ressources en ${subj.name} pour la ${cls.name}`
+    });
+
+    container.querySelector('#subject-share-wa-btn')?.addEventListener('click', () => {
+      const url = typeof window !== 'undefined' ? window.location.href : '';
+      const msg = `Programme de ${subj.name} (${cls.name}) sur Daraji : cours, exercices, TD et quiz gratuits. ${url}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    container.querySelector('#subject-copy-link-btn')?.addEventListener('click', () => {
+      const url = typeof window !== 'undefined' ? window.location.href : '';
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(url).then(
+          () => showToast('Lien de la matière copié !'),
+          () => showToast('Lien prêt à être copié.')
+        );
+      } else {
+        showToast('Lien prêt à être copié.');
+      }
     });
   }
 }
