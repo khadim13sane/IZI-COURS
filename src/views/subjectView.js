@@ -57,6 +57,44 @@ import {
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
 
+function renderSubjectLessonCard(item, { quizScores, completedLessons }) {
+  const qStat = item.lessonId ? quizScores[item.lessonId] : null;
+  const bestS = qStat?.bestScore ?? qStat?.score;
+  const bestT = qStat?.bestTotal ?? qStat?.total;
+  const isDone = item.lessonId ? completedLessons.includes(item.lessonId) : false;
+  const isInProgress = !isDone && Boolean(qStat);
+  const statusLabel = isDone ? `${renderIcon('check', { size: 13 })} Terminé` : isInProgress ? 'En cours' : 'À faire';
+  const statusClass = isDone ? 'badge-success' : isInProgress ? 'badge-coral' : 'badge-indigo';
+  const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
+
+  return `
+    <div class="subject-lesson-row">
+      <div class="subject-lesson-top">
+        <div class="subject-lesson-info">
+          <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
+          <strong class="subject-lesson-title">${escapeHtml(item.title)}</strong>
+        </div>
+        <div class="subject-lesson-actions">
+          <span class="badge ${statusClass}">${statusLabel}</span>
+          ${
+            bestS !== undefined && bestT
+              ? `<span class="badge badge-violet">Quiz : ${bestS}/${bestT}</span>`
+              : ''
+          }
+          ${
+            item.lessonId
+              ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
+              : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
+          }
+        </div>
+      </div>
+      <div class="lesson-mini-progress" aria-label="Progression : ${progressPct}%">
+        <div class="lesson-mini-progress-fill" style="width:${progressPct}%;"></div>
+      </div>
+    </div>
+  `;
+}
+
 export function renderSubjectView(store, classId, subjectId) {
   const cls = store.getClassById(classId);
   const subj = store.getSubjectById(subjectId);
@@ -311,42 +349,7 @@ export function renderSubjectView(store, classId, subjectId) {
                 </div>
                 <div class="grid grid-2">
                   ${activePlan
-                    .map((item) => {
-                      const qStat = item.lessonId ? quizScores[item.lessonId] : null;
-                      const bestS = qStat?.bestScore ?? qStat?.score;
-                      const bestT = qStat?.bestTotal ?? qStat?.total;
-                      const isDone = item.lessonId ? completedLessons.includes(item.lessonId) : false;
-                      const isInProgress = !isDone && Boolean(qStat);
-                      const statusLabel = isDone ? `${renderIcon('check', { size: 13 })} Terminé` : isInProgress ? 'En cours' : 'À faire';
-                      const statusClass = isDone ? 'badge-success' : isInProgress ? 'badge-coral' : 'badge-indigo';
-                      const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
-                      return `
-                    <div class="subject-lesson-row">
-                      <div class="subject-lesson-top">
-                        <div>
-                          <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
-                          <strong>${escapeHtml(item.title)}</strong>
-                        </div>
-                        <div class="cluster">
-                          <span class="badge ${statusClass}">${statusLabel}</span>
-                          ${
-                            bestS !== undefined && bestT
-                              ? `<span class="badge badge-violet">Quiz : ${bestS}/${bestT}</span>`
-                              : ''
-                          }
-                          ${
-                            item.lessonId
-                              ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
-                              : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
-                          }
-                        </div>
-                      </div>
-                      <div class="lesson-mini-progress" aria-label="Progression : ${progressPct}%">
-                        <div class="lesson-mini-progress-fill" style="width:${progressPct}%;"></div>
-                      </div>
-                    </div>
-                  `;
-                    })
+                    .map((item) => renderSubjectLessonCard(item, { quizScores, completedLessons }))
                     .join('')}
                 </div>
               </div>

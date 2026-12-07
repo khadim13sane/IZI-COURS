@@ -1599,21 +1599,40 @@
 }
 
 .subject-lesson-row {
+  height: 100%;
   border: 1px solid var(--indigo-100);
   border-radius: var(--radius-sm);
   padding: 0.9rem;
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
+  justify-content: space-between;
+  gap: 0.75rem;
   background: var(--bg-surface);
 }
 
 .subject-lesson-top {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: space-between;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.75rem 1rem;
+}
+
+.subject-lesson-info {
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.subject-lesson-title {
+  display: block;
+  overflow-wrap: break-word;
+}
+
+.subject-lesson-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .lesson-mini-progress {
