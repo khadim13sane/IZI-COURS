@@ -74,7 +74,7 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
                         <h2>${escapeHtml(doc.title)}</h2>
                         <p style="color:var(--indigo-700);flex:1;">${escapeHtml(doc.description)}</p>
                         <div class="cluster">
-                          <a href="#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}" class="btn btn-primary">
+                          <a href="${categoryId === 'td' ? `#/td/${encodeURIComponent(doc.id)}` : `#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}`}" class="btn btn-primary">
                             ${categoryId === 'exercices' ? 'Ouvrir les exercices' : categoryId === 'quiz' ? 'Faire le quiz' : categoryId === 'fiches' ? 'Lire la fiche mémo' : categoryId === 'td' ? 'Ouvrir le TD' : 'Ouvrir la leçon'}
                           </a>
                           <a href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}" class="btn btn-outline btn-sm">Autres catégories</a>

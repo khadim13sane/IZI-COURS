@@ -228,6 +228,7 @@ export function renderLessonView(store, lessonId) {
                 ${lesson.exercises?.length ? `<a href="#bloc-exercices" class="btn btn-outline btn-sm" data-toc-target="bloc-exercices">Exercices (${lesson.exercises.length})</a>` : ''}
                 ${lesson.quiz?.length ? `<a href="#bloc-quiz" class="btn btn-outline btn-sm" data-toc-target="bloc-quiz">Quiz (${lesson.quiz.length})</a>` : ''}
                 <a href="#bloc-memo" class="btn btn-outline btn-sm" data-toc-target="bloc-memo">Fiche mémo &amp; lexique</a>
+                <a href="#/td/${encodeURIComponent(lesson.id)}" class="btn btn-outline btn-sm" id="lesson-open-td-btn">TD imprimable</a>
                 <a href="#bloc-flashcards" class="btn btn-soft btn-sm" data-toc-target="bloc-flashcards">Flashcards · Révision Express</a>
               </div>
             </header>

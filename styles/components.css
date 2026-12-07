@@ -2397,6 +2397,362 @@
   transition: box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
+/* =========================================================
+   Module TD (Travaux Dirigés) — Page de manuel académique
+   ========================================================= */
+.td-reader-shell.is-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow-y: auto;
+  background: #e9edf3;
+  padding: 1rem;
+}
+
+.td-toolbar {
+  position: sticky;
+  top: 66px;
+  z-index: 25;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.7rem 0.95rem;
+  margin-bottom: 1rem;
+  background: var(--surface-card, #ffffff);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.td-workbook-stage {
+  padding: 1.25rem 0.75rem 2.5rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-lavender-soft);
+}
+
+.td-workbook-stage.is-paper-mode {
+  background: #edf0f5;
+}
+
+.td-paper {
+  --td-scale: 1;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2.25rem 2.4rem;
+  background: var(--surface-card, #ffffff);
+  color: var(--indigo-900);
+  border-radius: 6px;
+  border: 1px solid #d7dfec;
+  box-shadow: 0 12px 32px rgba(15, 41, 74, 0.1);
+  font-size: calc(1rem * var(--td-scale));
+}
+
+.td-workbook-stage.is-paper-mode .td-paper {
+  background: #ffffff;
+  color: #132238;
+  border-color: #d7dfec;
+}
+
+@media (max-width: 640px) {
+  .td-paper {
+    padding: 1.35rem 1.05rem;
+  }
+}
+
+.td-doc-header {
+  border-bottom: 2px solid #0f294a;
+  padding-bottom: 1rem;
+  margin-bottom: 1.35rem;
+}
+
+.td-doc-overline {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #5b21b6;
+  margin-bottom: 0.35rem;
+}
+
+.td-doc-title {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.65em;
+  line-height: 1.2;
+  color: #0f294a;
+  margin: 0 0 0.45rem;
+}
+
+.td-doc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.88em;
+  color: #475569;
+}
+
+.td-section-heading {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.08em;
+  color: #0f294a;
+  margin: 0 0 0.5rem;
+}
+
+.td-serif-body,
+.td-serif-list,
+.td-exercise-context,
+.td-question-line,
+.td-solution-body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  line-height: 1.65;
+}
+
+.td-serif-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.td-summary-table,
+.td-legend-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.65rem;
+  font-size: 0.9em;
+}
+
+.td-summary-table th,
+.td-summary-table td,
+.td-legend-table td {
+  border: 1px solid #cbd5e1;
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+}
+
+.td-summary-table th {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  background: #0f294a;
+  color: #ffffff;
+  font-size: 0.85em;
+}
+
+.td-stars-cell {
+  width: 72px;
+  font-weight: 700;
+  color: #b45309;
+  text-align: center !important;
+  white-space: nowrap;
+}
+
+.td-box {
+  position: relative;
+  margin-top: 1.25rem;
+  padding: 1.15rem 1.1rem 0.9rem;
+  border-radius: 6px;
+}
+
+.td-box-rappels {
+  border: 2px solid #0f294a;
+  background: #f8fafc;
+}
+
+.td-box-methode {
+  border: 1px solid #c4b5fd;
+  background: #f5f3ff;
+}
+
+.td-box-tag {
+  position: absolute;
+  top: -0.65rem;
+  left: 0.85rem;
+  padding: 0.15rem 0.6rem;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  color: #ffffff;
+}
+
+.td-tag-navy {
+  background: #0f294a;
+}
+
+.td-tag-indigo {
+  background: #4f46e5;
+}
+
+.td-legend-block {
+  margin-top: 1.15rem;
+}
+
+.td-legend-title {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.92em;
+  color: #0f294a;
+  margin: 0;
+}
+
+.td-toc-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  margin: 1.25rem 0;
+  padding: 0.65rem 0.9rem;
+  background: #f1f5f9;
+  border-radius: 6px;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.86em;
+}
+
+.td-toc-inline a {
+  color: #1d4ed8;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.td-toc-inline a:hover {
+  text-decoration: underline;
+}
+
+.td-section-wrap {
+  margin-top: 1.5rem;
+}
+
+.td-part-header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #0f294a;
+}
+
+.td-part-letter {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: #0f294a;
+  color: #ffffff;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.45rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.td-part-overline {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #5b21b6;
+}
+
+.td-part-title {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.22em;
+  color: #0f294a;
+  margin: 0.1rem 0 0;
+}
+
+.td-exercise-card {
+  padding: 1rem 1.1rem;
+  background: #f0f6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+}
+
+.td-solution-card {
+  padding: 1rem 1.1rem;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0f294a;
+  border-radius: 6px;
+}
+
+.td-exercise-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.td-exercise-badge,
+.td-solution-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  background: #0f294a;
+  color: #ffffff;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.td-solution-badge {
+  background: #334155;
+}
+
+.td-exercise-context {
+  margin: 0 0 0.5rem;
+  color: #1e293b;
+}
+
+.td-question-line {
+  margin: 0.25rem 0;
+  color: #0f172a;
+}
+
+.td-divider {
+  border: 0;
+  border-top: 2px dashed #94a3b8;
+  margin: 2rem 0 1.25rem;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .bottom-nav,
+  .assistant-fab,
+  .assistant-drawer,
+  .back-to-top-btn,
+  .breadcrumb,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  .td-workbook-stage {
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  .td-paper {
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    color: #000000 !important;
+  }
+
+  .td-exercise-card,
+  .td-solution-card,
+  .td-box {
+    break-inside: avoid;
+  }
+
+  .td-solutions-half {
+    page-break-before: always;
+  }
+}
+
 :root[data-data-saver="1"] * {
   animation: none !important;
   transition: none !important;
