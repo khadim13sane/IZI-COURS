@@ -62,6 +62,20 @@ export function renderHomeView(store) {
             </div>
           </div>
         </div>
+
+        <div class="pwa-install-banner" id="pwa-install-banner">
+          <div class="cluster" style="gap:0.75rem;">
+            <span class="stat-icon" style="width:38px;height:38px;" aria-hidden="true">${renderIcon('download', { size: 18 })}</span>
+            <div>
+              <strong style="display:block;font-size:0.95rem;">Révise même sans connexion internet</strong>
+              <span class="muted" style="font-size:0.84rem;" id="pwa-install-hint">Installe l’application légère Daraji sur ton écran d’accueil.</span>
+            </div>
+          </div>
+          <button type="button" id="pwa-install-btn" class="btn btn-soft btn-sm">
+            ${renderIcon('download', { size: 15 })}
+            <span>Installer Daraji sur mon téléphone</span>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -207,45 +221,78 @@ export function renderHomeView(store) {
       <div class="container">
         <div class="section-header">
           <div class="cluster">
-            <span class="badge badge-coral">Service payant</span>
-            <span class="badge badge-indigo">Tarifs en cours de finalisation</span>
+            <span class="badge badge-violet">Offres adaptées au Sénégal</span>
+            <span class="badge badge-coral">Sans renouvellement automatique</span>
           </div>
-          <h2>Tarifs et accès à Daraji</h2>
-          <p class="muted">Daraji est un service éducatif payant. Les formules exactes et leurs montants seront publiés dès leur validation définitive.</p>
+          <h2>Tarifs simples en FCFA</h2>
+          <p class="muted">Commence gratuitement, ou active le Pass Daraji par Wave ou Orange Money uniquement quand tu en as besoin.</p>
         </div>
 
-        <article class="card pricing-card">
-          <div class="pricing-card-header">
+        <div class="grid grid-2 pricing-grid">
+          <article class="card pricing-card">
+            <div class="pricing-card-header">
+              <div class="stack-sm">
+                <span class="badge badge-indigo" style="align-self:flex-start;">Découverte</span>
+                <h3>Gratuit</h3>
+                <p class="muted">Pour découvrir Daraji et réviser l’essentiel.</p>
+              </div>
+              <div class="pricing-price-box">
+                <span class="pricing-amount">0 FCFA</span>
+                <span class="muted" style="font-size:0.82rem;">Accès libre</span>
+              </div>
+            </div>
+
+            <ul class="pricing-features">
+              <li>Accès aux cours essentiels (6ème à Terminale)</li>
+              <li>Fiches mémo et lexique de chapitre</li>
+              <li>1 quiz rapide (5 questions) par chapitre</li>
+              <li>Mode hors-ligne limité (fiches sélectionnées)</li>
+            </ul>
+
+            <a href="#choisis-ta-classe" class="btn btn-outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
+          </article>
+
+          <article class="card pricing-card pricing-card-featured">
+            <div class="pricing-card-header">
+              <div class="stack-sm">
+                <span class="badge badge-coral" style="align-self:flex-start;">Recommandé · BFEM &amp; Bac</span>
+                <h3>Pass Daraji</h3>
+                <p class="muted">Tout débloquer sans engagement ni renouvellement automatique.</p>
+              </div>
+              <div class="pricing-price-box">
+                <span class="pricing-amount" id="pass-price-display">2 000 FCFA</span>
+                <span class="muted" style="font-size:0.82rem;" id="pass-period-display">par mois · sans renouvellement auto</span>
+              </div>
+            </div>
+
+            <div class="cluster" role="group" aria-label="Choisir la durée du Pass Daraji">
+              <button type="button" class="tab-btn is-active pass-duration-btn" data-price="2 000 FCFA" data-period="par mois · sans renouvellement auto" aria-pressed="true">2 000 F / mois</button>
+              <button type="button" class="tab-btn pass-duration-btn" data-price="5 000 FCFA" data-period="par trimestre · sans renouvellement auto" aria-pressed="false">5 000 F / trimestre</button>
+              <button type="button" class="tab-btn pass-duration-btn" data-price="15 000 FCFA" data-period="par an · sans renouvellement auto" aria-pressed="false">15 000 F / an</button>
+            </div>
+
+            <ul class="pricing-features">
+              <li>Tous les exercices corrigés pas à pas</li>
+              <li>Quiz complets illimités (15 questions + suivi)</li>
+              <li>Toutes les annales BFEM &amp; Bac (2020–2025)</li>
+              <li>Assistant d’étude Daraji illimité</li>
+              <li>Téléchargement hors-ligne illimité</li>
+            </ul>
+
             <div class="stack-sm">
-              <h3>Accès complet Daraji</h3>
-              <p class="muted">Formule(s) officielle(s) en préparation pour les élèves du collège et du lycée.</p>
+              <div class="payment-badges">
+                <span class="payment-pill payment-pill-wave">Wave</span>
+                <span class="payment-pill payment-pill-om">Orange Money</span>
+                <span class="muted" style="font-size:0.8rem;">Paiement mobile sécurisé</span>
+              </div>
+              <div class="cluster">
+                <button type="button" class="btn btn-primary btn-sm pass-pay-btn" data-provider="Wave">Activer via Wave</button>
+                <button type="button" class="btn btn-coral btn-sm pass-pay-btn" data-provider="Orange Money">Activer via Orange Money</button>
+              </div>
+              <div id="pass-payment-feedback" class="callout callout-astuce" hidden style="margin-block:0.25rem 0;"></div>
             </div>
-            <div class="pricing-price-box">
-              <span class="pricing-amount">À renseigner</span>
-              <span class="muted" style="font-size:0.85rem;">Durée : à renseigner</span>
-            </div>
-          </div>
-
-          <div class="pricing-meta-grid">
-            <div class="pricing-meta-item">
-              <strong>Prix et durée</strong>
-              <span>À renseigner (aucun montant ni abonnement définitif arrêté pour l’instant).</span>
-            </div>
-            <div class="pricing-meta-item">
-              <strong>Contenus inclus</strong>
-              <span>Leçons progressives, exercices corrigés étape par étape, quiz et fiches mémo (périmètre exact à confirmer).</span>
-            </div>
-            <div class="pricing-meta-item">
-              <strong>Modalités de paiement</strong>
-              <span>À renseigner (aucune transaction simulée tant que les comptes de paiement ne sont pas configurés).</span>
-            </div>
-          </div>
-
-          <div class="cluster" style="margin-top:0.5rem;">
-            <a href="#choisis-ta-classe" class="btn btn-primary" data-scroll-target="choisis-ta-classe">Choisir une classe</a>
-            <a href="#bloc-faq" class="btn btn-outline" data-scroll-target="bloc-faq">Lire les questions fréquentes</a>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -340,5 +387,57 @@ export function bindHomeEvents(container) {
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       target.focus({ preventScroll: true });
     });
+  });
+
+  // Sélecteur de durée Pass Daraji + demande de paiement Wave / Orange Money (mode aperçu)
+  const priceEl = container.querySelector('#pass-price-display');
+  const periodEl = container.querySelector('#pass-period-display');
+  const payFeedback = container.querySelector('#pass-payment-feedback');
+  let selectedPrice = '2 000 FCFA';
+  let selectedPeriod = 'par mois · sans renouvellement auto';
+
+  container.querySelectorAll('.pass-duration-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedPrice = btn.dataset.price || '2 000 FCFA';
+      selectedPeriod = btn.dataset.period || '';
+      if (priceEl) priceEl.textContent = selectedPrice;
+      if (periodEl) periodEl.textContent = selectedPeriod;
+      container.querySelectorAll('.pass-duration-btn').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    });
+  });
+
+  container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const provider = btn.dataset.provider || 'Wave';
+      if (payFeedback) {
+        payFeedback.hidden = false;
+        payFeedback.innerHTML = `<strong>Demande ${provider} (${selectedPrice})</strong> : En mode aperçu, aucune transaction réelle n’est débitée. Lors de l’activation marchande, tu recevras un lien de paiement ${provider} unique (sans renouvellement automatique).`;
+      }
+    });
+  });
+
+  // Installation PWA sur téléphone
+  const installBtn = container.querySelector('#pwa-install-btn');
+  const installHint = container.querySelector('#pwa-install-hint');
+  installBtn?.addEventListener('click', async () => {
+    const deferred = typeof window !== 'undefined' ? window.__darajiInstallPrompt : null;
+    if (deferred?.prompt) {
+      deferred.prompt();
+      try {
+        await deferred.userChoice;
+      } catch {
+        // ignore
+      }
+      window.__darajiInstallPrompt = null;
+      return;
+    }
+    if (installHint) {
+      installHint.textContent =
+        'Sur iPhone (Safari) : appuie sur Partager puis « Sur l’écran d’accueil ». Sur Android (Chrome) : menu ⋮ puis « Installer l’application ».';
+    }
   });
 }

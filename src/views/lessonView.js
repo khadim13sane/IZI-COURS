@@ -188,9 +188,9 @@ export function renderLessonView(store, lessonId) {
             </div>
 
             <div class="cluster">
-              <button type="button" class="btn ${isOffline ? 'btn-primary' : 'btn-outline'} btn-sm" id="offline-toggle-btn" aria-pressed="${isOffline}">
-                ${renderIcon('download', { size: 15 })}
-                <span>${isOffline ? 'Enregistré hors ligne' : 'Hors connexion'}</span>
+              <button type="button" class="btn ${isOffline ? 'btn-soft' : 'btn-outline'} btn-sm" id="offline-toggle-btn" aria-pressed="${isOffline}">
+                ${renderIcon(isOffline ? 'check' : 'download', { size: 15 })}
+                <span>${isOffline ? 'Disponible hors ligne' : 'Enregistrer hors ligne'}</span>
               </button>
               <button type="button" class="btn ${isFav ? 'btn-coral' : 'btn-outline'} btn-sm" id="favorite-toggle-btn" aria-pressed="${isFav}">
                 ${renderIcon('star', { size: 15, filled: isFav })}
@@ -454,10 +454,10 @@ export function bindLessonView(container, store, lessonId) {
   const offlineBtn = container.querySelector('#offline-toggle-btn');
   offlineBtn?.addEventListener('click', () => {
     const added = store.toggleOffline(lesson.id);
-    offlineBtn.className = `btn ${added ? 'btn-primary' : 'btn-outline'} btn-sm`;
-    offlineBtn.innerHTML = `${renderIcon('download', { size: 15 })} <span>${added ? 'Enregistré hors ligne' : 'Hors connexion'}</span>`;
+    offlineBtn.className = `btn ${added ? 'btn-soft' : 'btn-outline'} btn-sm`;
+    offlineBtn.innerHTML = `${renderIcon(added ? 'check' : 'download', { size: 15 })} <span>${added ? 'Disponible hors ligne' : 'Enregistrer hors ligne'}</span>`;
     offlineBtn.setAttribute('aria-pressed', String(added));
-    showToast(added ? 'Leçon enregistrée pour la lecture hors connexion.' : 'Leçon retirée du stockage hors connexion.');
+    showToast(added ? 'Leçon disponible hors ligne.' : 'Leçon retirée du stockage hors ligne.');
   });
 
   const favBtn = container.querySelector('#favorite-toggle-btn');

@@ -16,6 +16,22 @@ export function renderAccountView(store) {
     .map(([id, data]) => ({ lesson: store.getLessonById(id), ...data }))
     .filter((entry) => entry.lesson);
 
+  const quizAvgPercent = quizEntries.length
+    ? Math.round(
+        quizEntries.reduce((acc, q) => {
+          const s = q.bestScore ?? q.score ?? 0;
+          const t = q.bestTotal ?? q.total ?? 1;
+          return acc + (t > 0 ? (s / t) * 100 : 0);
+        }, 0) / quizEntries.length
+      )
+    : 0;
+  const activeDaysCount = new Set(
+    quizEntries
+      .map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : null))
+      .filter(Boolean)
+  ).size;
+  const parentSummaryText = `Bilan Daraji de ${profile.firstName} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
+
   return `
     <div class="container">
       ${renderBreadcrumb(
@@ -159,6 +175,47 @@ export function renderAccountView(store) {
             }
           </section>
         </div>
+
+        <article class="card card-lavender" id="espace-parent-preview" style="margin-top:1.5rem;">
+          <div class="cluster" style="justify-content:space-between;">
+            <div class="cluster" style="gap:0.5rem;">
+              ${renderIcon('school', { size: 20 })}
+              <h2>Espace Parent (bientôt · aperçu)</h2>
+            </div>
+            <span class="badge badge-violet">Réassurance famille</span>
+          </div>
+          <p class="muted" style="font-size:0.92rem;">
+            Partage en un clic un résumé clair des progrès de l’élève sur WhatsApp avec ses parents ou son tuteur.
+          </p>
+          <div class="quiz-summary-stats">
+            <div class="quiz-stat-pill">
+              <span class="muted">Leçons terminées</span>
+              <strong>${completedLessons.length}</strong>
+            </div>
+            <div class="quiz-stat-pill">
+              <span class="muted">Moyenne aux quiz</span>
+              <strong>${quizEntries.length ? `${quizAvgPercent}%` : '—'}</strong>
+            </div>
+            <div class="quiz-stat-pill">
+              <span class="muted">Jours actifs enregistrés</span>
+              <strong>${activeDaysCount} jour${activeDaysCount > 1 ? 's' : ''}</strong>
+            </div>
+          </div>
+          <div class="cluster">
+            <a
+              href="https://wa.me/?text=${encodeURIComponent(parentSummaryText)}"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary btn-sm"
+              id="parent-whatsapp-share"
+            >
+              Partager le bilan sur WhatsApp
+            </a>
+            <button type="button" id="parent-copy-summary" class="btn btn-outline btn-sm" data-summary="${escapeHtml(parentSummaryText)}">
+              Copier le résumé
+            </button>
+          </div>
+        </article>
       </section>
     </div>
   `;
@@ -199,5 +256,16 @@ export function bindAccountView(container, store, rerender) {
       showToast('Retiré du stockage hors connexion.');
       rerender();
     });
+  });
+
+  const copySummaryBtn = container.querySelector('#parent-copy-summary');
+  copySummaryBtn?.addEventListener('click', async () => {
+    const txt = copySummaryBtn.dataset.summary || '';
+    try {
+      await navigator.clipboard.writeText(txt);
+      showToast('Résumé parent copié, prêt à coller sur WhatsApp !');
+    } catch {
+      showToast(txt);
+    }
   });
 }

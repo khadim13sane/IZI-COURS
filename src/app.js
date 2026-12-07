@@ -204,6 +204,11 @@ function renderApp() {
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  window.__darajiInstallPrompt = e;
+});
+
 window.addEventListener('hashchange', renderApp);
 window.addEventListener('DOMContentLoaded', () => {
   applyTheme(getActiveTheme());
