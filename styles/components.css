@@ -885,22 +885,24 @@
 .math-sqrt {
   display: inline-flex;
   align-items: stretch;
-  vertical-align: baseline;
-  margin: 0 0.08em;
+  vertical-align: middle;
+  margin: 0.08em 0.14em;
 }
 
-.math-sqrt-sign {
-  font-weight: 700;
-  line-height: 1.05;
-  padding-right: 0.04em;
-  user-select: none;
+.math-sqrt-svg {
+  width: 0.72em;
+  height: auto;
+  flex-shrink: 0;
+  display: block;
+  overflow: visible;
 }
 
 .math-sqrt-radicand {
   display: inline-flex;
   align-items: center;
-  border-top: 1.5px solid currentColor;
-  padding: 0.06em 0.18em 0 0.1em;
+  border-top: 1.75px solid currentColor;
+  padding: 0.16em 0.24em 0.04em 0.12em;
+  line-height: 1.2;
 }
 
 .math-thin-space {
@@ -977,8 +979,8 @@
   border-radius: var(--radius-full);
   background: var(--bg-surface);
   color: var(--indigo-900);
-  border: 1.5px solid var(--indigo-200);
-  box-shadow: var(--shadow-md);
+  border: 2px solid var(--indigo-600);
+  box-shadow: 0 6px 20px rgba(30, 27, 75, 0.22);
   display: inline-flex;
   align-items: center;
   justify-content: center;

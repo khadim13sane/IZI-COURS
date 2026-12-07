@@ -24,11 +24,13 @@ export function bindBackToTop(root) {
 
   if (activeScrollHandler) {
     window.removeEventListener('scroll', activeScrollHandler);
+    document.removeEventListener('scroll', activeScrollHandler);
     activeScrollHandler = null;
   }
 
   const updateVisibility = () => {
-    const visible = window.scrollY > 300;
+    const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+    const visible = scrollTop > 160;
     btn.classList.toggle('is-visible', visible);
     btn.setAttribute('aria-hidden', visible ? 'false' : 'true');
     btn.tabIndex = visible ? 0 : -1;
@@ -36,6 +38,7 @@ export function bindBackToTop(root) {
 
   activeScrollHandler = updateVisibility;
   window.addEventListener('scroll', activeScrollHandler, { passive: true });
+  document.addEventListener('scroll', activeScrollHandler, { passive: true });
   updateVisibility();
 
   btn.addEventListener('click', () => {

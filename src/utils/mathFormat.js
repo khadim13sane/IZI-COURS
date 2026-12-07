@@ -65,6 +65,15 @@ function replaceLatexCommand(input, cmd, renderFn) {
   return out;
 }
 
+const SQRT_SVG =
+  '<svg class="math-sqrt-svg" viewBox="0 0 14 24" preserveAspectRatio="none" aria-hidden="true">' +
+  '<path d="M 1 13.5 L 4 11.5 L 7.5 22 L 13.8 1.2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>' +
+  '</svg>';
+
+function renderSqrtHtml(innerHtml, ariaText) {
+  return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(ariaText)}">${SQRT_SVG}<span class="math-sqrt-radicand">${innerHtml}</span></span>`;
+}
+
 function replaceLatexCommandsRecursive(escaped) {
   let res = escaped;
   // Remplacements simples de symboles LaTeX
@@ -101,7 +110,7 @@ function replaceLatexCommandsRecursive(escaped) {
     res = replaceLatexCommand(res, 'sqrt', (rad) => {
       const innerRad = replaceLatexCommandsRecursive(rad);
       const aria = `racine carrée de ${stripTagsForAria(innerRad)}`;
-      return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${innerRad}</span></span>`;
+      return renderSqrtHtml(innerRad, aria);
     });
     if (res === prev) break;
   }
@@ -118,14 +127,14 @@ function replaceLatexCommandsRecursive(escaped) {
 function formatPlainMath(escaped) {
   let res = replaceLatexCommandsRecursive(escaped);
 
-  // Racines carrées simples déjà écrites avec √(...) ou √nombre (hors balises déjà créées)
-  res = res.replace(/√\(([^()<>]+)\)/g, (_, inner) => {
+  // Racines carrées simples déjà écrites avec √(...) (y compris 1 niveau de parenthèses imbriquées comme √((-5)²)) ou √nombre
+  res = res.replace(/√\(([^<>()]+(?:\([^<>()]*\)[^<>()]*)*)\)/g, (_, inner) => {
     const aria = `racine carrée de ${stripTagsForAria(inner)}`;
-    return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${inner}</span></span>`;
+    return renderSqrtHtml(inner, aria);
   });
   res = res.replace(/√(\d+(?:[.,]\d+)?|[a-zA-Z])(?![a-zA-Z0-9])/g, (_, inner) => {
     const aria = `racine carrée de ${inner}`;
-    return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(aria)}"><span class="math-sqrt-sign" aria-hidden="true">&radic;</span><span class="math-sqrt-radicand">${inner}</span></span>`;
+    return renderSqrtHtml(inner, aria);
   });
 
   // Fractions numériques simples a/b (évite dates 05/12/2026, URLs, unités km/h)
