@@ -5,6 +5,64 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, shareCurrentPage } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 
+const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
+const memoryTdProgress = new Map();
+
+export function loadTdProgress(tdKey) {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem(TD_PROGRESS_STORAGE_KEY);
+      if (raw) {
+        const all = JSON.parse(raw);
+        if (all && all[tdKey]) {
+          return {
+            completed: Array.isArray(all[tdKey].completed) ? all[tdKey].completed : [],
+            drafts: all[tdKey].drafts && typeof all[tdKey].drafts === 'object' ? all[tdKey].drafts : {}
+          };
+        }
+      }
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return memoryTdProgress.get(tdKey) || { completed: [], drafts: {} };
+}
+
+export function saveTdProgress(tdKey, data) {
+  const clean = {
+    completed: [...new Set((data.completed || []).map(Number))],
+    drafts: data.drafts || {}
+  };
+  memoryTdProgress.set(tdKey, clean);
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem(TD_PROGRESS_STORAGE_KEY);
+      const all = raw ? JSON.parse(raw) : {};
+      all[tdKey] = clean;
+      localStorage.setItem(TD_PROGRESS_STORAGE_KEY, JSON.stringify(all));
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return clean;
+}
+
+export function resetTdProgress(tdKey) {
+  const empty = { completed: [], drafts: {} };
+  memoryTdProgress.set(tdKey, empty);
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem(TD_PROGRESS_STORAGE_KEY);
+      const all = raw ? JSON.parse(raw) : {};
+      delete all[tdKey];
+      localStorage.setItem(TD_PROGRESS_STORAGE_KEY, JSON.stringify(all));
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return empty;
+}
+
 function renderStarsHtml(level) {
   const count = Math.min(3, Math.max(1, Number(level) || 1));
   return '&#9733;'.repeat(count);
@@ -22,33 +80,157 @@ function renderPartHeader(letter, subjectLabel, classLabel, title, anchorId) {
   `;
 }
 
-function renderExerciseCard(ex) {
+function renderExerciseCard(ex, progress) {
+  const isDone = progress.completed.includes(Number(ex.num));
+  const draft = progress.drafts?.[ex.num] || { text: '', onPaper: false, photoName: '' };
+
   return `
-    <article class="td-exercise-card" id="td-ex-${ex.num}">
+    <article class="td-exercise-card ${isDone ? 'is-completed' : ''}" id="td-ex-${ex.num}" data-td-ex="${ex.num}">
       <div class="td-exercise-head">
         <span class="td-exercise-badge">
           EXERCICE ${ex.num} · ${escapeHtml(ex.theme)} · <span aria-label="Niveau ${ex.difficulty} sur 3">${renderStarsHtml(ex.difficulty)}</span>${ex.bareme ? ` · ${escapeHtml(ex.bareme)}` : ''}
         </span>
-        <a href="#td-sol-${ex.num}" class="btn btn-outline btn-sm td-jump-btn" data-td-jump="td-sol-${ex.num}">
-          Voir le corrigé
-        </a>
+        <div class="cluster no-print">
+          ${
+            isDone
+              ? `<span class="badge badge-success">${renderIcon('check', { size: 13 })} Traité</span>`
+              : ''
+          }
+        </div>
       </div>
+
       ${ex.context ? `<p class="td-exercise-context">${formatMathInline(ex.context)}</p>` : ''}
       <div class="td-exercise-questions">
         ${(ex.questions || [])
           .map((q) => `<div class="td-question-line">${formatMathInline(q)}</div>`)
           .join('')}
       </div>
+
+      <div class="td-exercise-footer no-print">
+        ${
+          isDone
+            ? `<div class="cluster" style="justify-content:space-between;">
+                <div class="cluster">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-sm"
+                    data-td-inline-sol-toggle="${ex.num}"
+                    aria-expanded="false"
+                  >
+                    Voir le corrigé détaillé
+                  </button>
+                  <a href="#td-sol-${ex.num}" class="btn btn-outline btn-sm td-jump-btn" data-td-jump="td-sol-${ex.num}">
+                    Aller au corrigé en bas
+                  </a>
+                </div>
+                ${
+                  draft.text || draft.onPaper
+                    ? `<span class="muted" style="font-size:0.8rem;">${draft.onPaper ? 'Brouillon papier validé' : 'Démarche enregistrée'}</span>`
+                    : ''
+                }
+              </div>
+              <div class="td-inline-solution" id="td-inline-sol-${ex.num}" hidden>
+                <strong>Corrigé détaillé — Exercice ${ex.num} :</strong>
+                <div class="td-solution-body" style="margin-top:0.35rem;">
+                  ${formatExerciseContent(ex.solution)}
+                </div>
+              </div>`
+            : `<div class="cluster">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  data-td-finish-toggle="${ex.num}"
+                  aria-expanded="false"
+                >
+                  ${renderIcon('check', { size: 14 })}
+                  <span>J’ai terminé cet exercice</span>
+                </button>
+              </div>
+              <div class="td-effort-panel" id="td-effort-panel-${ex.num}" hidden>
+                <div class="stack-sm">
+                  <label for="td-effort-text-${ex.num}" style="font-size:0.86rem;font-weight:700;">
+                    Confirme ton travail pour débloquer le corrigé :
+                  </label>
+                  <textarea
+                    id="td-effort-text-${ex.num}"
+                    class="input"
+                    rows="2"
+                    data-td-effort-text="${ex.num}"
+                    placeholder="Note ton résultat ou ta méthode avant de voir le corrigé..."
+                  >${escapeHtml(draft.text || '')}</textarea>
+                  <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;">
+                    <label class="cluster" style="font-size:0.85rem;cursor:pointer;">
+                      <input
+                        type="checkbox"
+                        data-td-effort-paper="${ex.num}"
+                        ${draft.onPaper ? 'checked' : ''}
+                      />
+                      <span>J’ai rédigé mon brouillon sur papier</span>
+                    </label>
+                    <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                      ${renderIcon('camera', { size: 14 })}
+                      <span>Photo brouillon</span>
+                      <input
+                        type="file"
+                        accept="image/*"
+                        capture="environment"
+                        data-td-effort-photo="${ex.num}"
+                        hidden
+                      />
+                    </label>
+                  </div>
+                  <div class="cluster">
+                    <button
+                      type="button"
+                      class="btn btn-primary btn-sm"
+                      data-td-validate="${ex.num}"
+                    >
+                      ${renderIcon('unlock', { size: 14 })}
+                      <span>Valider et débloquer le corrigé (+5 XP)</span>
+                    </button>
+                  </div>
+                </div>
+              </div>`
+        }
+      </div>
     </article>
   `;
 }
 
-function renderSolutionCard(ex) {
+function renderSolutionCard(ex, progress) {
+  const isUnlocked = progress.completed.includes(Number(ex.num));
+
+  if (!isUnlocked) {
+    return `
+      <article class="td-solution-locked-card no-print" id="td-sol-${ex.num}" data-td-locked-sol="${ex.num}">
+        <div class="td-exercise-head">
+          <span class="td-solution-badge">
+            ${renderIcon('lock', { size: 13 })}
+            <span>CORRIGÉ EXERCICE ${ex.num} · VERROUILLÉ</span>
+          </span>
+          <a href="#td-ex-${ex.num}" class="btn btn-outline btn-sm td-jump-btn" data-td-jump="td-ex-${ex.num}">
+            Aller à l’exercice ${ex.num}
+          </a>
+        </div>
+        <div class="td-blur-placeholder" aria-hidden="true">
+          Termine d’abord l’exercice ${ex.num} pour débloquer son corrigé détaillé et vérifier ta démarche étape par étape.
+        </div>
+        <p class="td-locked-caption">
+          ${renderIcon('lock', { size: 15 })}
+          <span>Termine d’abord l’exercice ${ex.num} pour débloquer son corrigé</span>
+        </p>
+      </article>
+    `;
+  }
+
   return `
-    <article class="td-solution-card" id="td-sol-${ex.num}">
+    <article class="td-solution-card" id="td-sol-${ex.num}" data-td-unlocked-sol="${ex.num}">
       <div class="td-exercise-head">
-        <span class="td-solution-badge">CORRIGÉ EXERCICE ${ex.num} · ${escapeHtml(ex.theme)}</span>
-        <a href="#td-ex-${ex.num}" class="btn btn-outline btn-sm td-jump-btn" data-td-jump="td-ex-${ex.num}">
+        <span class="td-solution-badge">
+          ${renderIcon('unlock', { size: 13 })}
+          <span>CORRIGÉ EXERCICE ${ex.num} · ${escapeHtml(ex.theme)}</span>
+        </span>
+        <a href="#td-ex-${ex.num}" class="btn btn-outline btn-sm td-jump-btn no-print" data-td-jump="td-ex-${ex.num}">
           Revenir à l’énoncé
         </a>
       </div>
@@ -74,6 +256,12 @@ export function renderTdView(store, tdId) {
 
   const state = store.getState();
   const isOffline = state.offlineIds.includes(td.id);
+  const tdKey = td.tdId || td.id;
+  const progress = loadTdProgress(tdKey);
+  const allExercises = [...(td.partAExercises || []), ...(td.partBExercises || [])];
+  const totalCount = allExercises.length;
+  const doneCount = allExercises.filter((ex) => progress.completed.includes(Number(ex.num))).length;
+  const progressPct = totalCount > 0 ? Math.round((doneCount / totalCount) * 100) : 0;
 
   return `
     <div class="container" id="td-reader-root">
@@ -121,8 +309,37 @@ export function renderTdView(store, tdId) {
           </div>
         </div>
 
+        <div class="card no-print" id="td-print-options-panel" hidden style="margin-bottom:1rem;border:1.5px solid var(--violet-600);">
+          <div class="cluster" style="justify-content:space-between;">
+            <strong>Options d’impression PDF :</strong>
+            <button type="button" id="td-print-close" class="btn btn-outline btn-sm" aria-label="Fermer">×</button>
+          </div>
+          <div class="cluster" style="margin-top:0.5rem;">
+            <button type="button" id="td-print-statements-only" class="btn btn-primary btn-sm">
+              Énoncés seuls (pour travailler sur papier)
+            </button>
+            <button type="button" id="td-print-with-unlocked" class="btn btn-outline btn-sm">
+              Énoncés + Corrigés déjà débloqués
+            </button>
+          </div>
+        </div>
+
         <div class="td-workbook-stage is-paper-mode" id="td-workbook-stage">
-          <article class="td-paper" id="td-paper">
+          <article class="td-paper td-print-hide-solutions" id="td-paper">
+            <div class="td-progress-banner no-print" id="td-progress-banner">
+              <div class="cluster" style="justify-content:space-between;">
+                <strong id="td-progress-text" style="font-size:0.9rem;">
+                  Progression : ${doneCount} / ${totalCount} exercices traités · Corrigés débloqués : ${doneCount} / ${totalCount}
+                </strong>
+                <button type="button" id="td-reset-progress-btn" class="btn btn-outline btn-sm" style="font-size:0.78rem;">
+                  Réinitialiser ce TD
+                </button>
+              </div>
+              <div class="progress-track" style="margin-top:0.45rem;">
+                <div class="progress-fill" id="td-progress-fill" style="width:${progressPct}%;"></div>
+              </div>
+            </div>
+
             <header class="td-doc-header">
               <div class="td-doc-overline">DARAJI · CAHIER DE TRAVAUX DIRIGÉS · ${escapeHtml(td.subjectLabel)} · ${escapeHtml(td.classLabel)}</div>
               <h1 class="td-doc-title">${escapeHtml(td.title)}</h1>
@@ -199,7 +416,7 @@ export function renderTdView(store, tdId) {
             <section class="td-section-wrap">
               ${renderPartHeader('A', td.subjectLabel, td.classLabel, td.partATitle, 'td-partie-a')}
               <div class="stack-md">
-                ${(td.partAExercises || []).map(renderExerciseCard).join('')}
+                ${(td.partAExercises || []).map((ex) => renderExerciseCard(ex, progress)).join('')}
               </div>
             </section>
 
@@ -207,28 +424,30 @@ export function renderTdView(store, tdId) {
               ${renderPartHeader('B', td.subjectLabel, td.classLabel, td.partBTitle, 'td-partie-b')}
               <div class="stack-md">
                 ${(td.partBExercises || []).length
-                  ? td.partBExercises.map(renderExerciseCard).join('')
+                  ? td.partBExercises.map((ex) => renderExerciseCard(ex, progress)).join('')
                   : '<p class="td-serif-body muted">Aucun problème de synthèse supplémentaire pour ce chapitre.</p>'}
               </div>
             </section>
 
             <hr class="td-divider" />
 
-            <section class="td-section-wrap td-solutions-half">
-              ${renderPartHeader('A', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série A', 'td-corriges-a')}
-              <div class="stack-md">
-                ${(td.partAExercises || []).map(renderSolutionCard).join('')}
-              </div>
-            </section>
+            <div id="td-solutions-section">
+              <section class="td-section-wrap td-solutions-half">
+                ${renderPartHeader('A', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série A', 'td-corriges-a')}
+                <div class="stack-md">
+                  ${(td.partAExercises || []).map((ex) => renderSolutionCard(ex, progress)).join('')}
+                </div>
+              </section>
 
-            <section class="td-section-wrap">
-              ${renderPartHeader('B', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série B', 'td-corriges-b')}
-              <div class="stack-md">
-                ${(td.partBExercises || []).length
-                  ? td.partBExercises.map(renderSolutionCard).join('')
-                  : '<p class="td-serif-body muted">Aucun corrigé Série B pour ce chapitre.</p>'}
-              </div>
-            </section>
+              <section class="td-section-wrap">
+                ${renderPartHeader('B', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série B', 'td-corriges-b')}
+                <div class="stack-md">
+                  ${(td.partBExercises || []).length
+                    ? td.partBExercises.map((ex) => renderSolutionCard(ex, progress)).join('')
+                    : '<p class="td-serif-body muted">Aucun corrigé Série B pour ce chapitre.</p>'}
+                </div>
+              </section>
+            </div>
           </article>
         </div>
       </div>
@@ -236,9 +455,11 @@ export function renderTdView(store, tdId) {
   `;
 }
 
-export function bindTdView(container, store, tdId) {
+export function bindTdView(container, store, tdId, rerender = () => {}) {
   const td = getTdDocument(store, tdId);
   if (!td) return;
+
+  const tdKey = td.tdId || td.id;
 
   bindBreadcrumbShare(container, {
     title: `Daraji — ${td.title}`,
@@ -282,7 +503,21 @@ export function bindTdView(container, store, tdId) {
       : `${renderIcon('maximize', { size: 15 })} <span>Plein écran</span>`;
   });
 
+  const printOptionsPanel = container.querySelector('#td-print-options-panel');
   container.querySelector('#td-print-btn')?.addEventListener('click', () => {
+    if (printOptionsPanel) printOptionsPanel.hidden = !printOptionsPanel.hidden;
+  });
+  container.querySelector('#td-print-close')?.addEventListener('click', () => {
+    if (printOptionsPanel) printOptionsPanel.hidden = true;
+  });
+  container.querySelector('#td-print-statements-only')?.addEventListener('click', () => {
+    paper?.classList.add('td-print-hide-solutions');
+    if (printOptionsPanel) printOptionsPanel.hidden = true;
+    window.print();
+  });
+  container.querySelector('#td-print-with-unlocked')?.addEventListener('click', () => {
+    paper?.classList.remove('td-print-hide-solutions');
+    if (printOptionsPanel) printOptionsPanel.hidden = true;
     window.print();
   });
 
@@ -308,6 +543,98 @@ export function bindTdView(container, store, tdId) {
       const msg = `${td.title} (${td.classLabel}) sur Daraji : ${window.location.href}`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     }
+  });
+
+  container.querySelector('#td-reset-progress-btn')?.addEventListener('click', () => {
+    resetTdProgress(tdKey);
+    showToast('Progression du TD réinitialisée.');
+    rerender();
+  });
+
+  // Ouvrir le volet d'effort sur un exercice
+  container.querySelectorAll('[data-td-finish-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const num = btn.dataset.tdFinishToggle;
+      const panel = container.querySelector(`#td-effort-panel-${num}`);
+      if (!panel) return;
+      const willOpen = panel.hidden;
+      panel.hidden = !willOpen;
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+  });
+
+  // Sauvegarder le brouillon texte au fil de la saisie
+  container.querySelectorAll('[data-td-effort-text]').forEach((textarea) => {
+    textarea.addEventListener('input', () => {
+      const num = Number(textarea.dataset.tdEffortText);
+      const prog = loadTdProgress(tdKey);
+      prog.drafts[num] = { ...(prog.drafts[num] || {}), text: textarea.value };
+      saveTdProgress(tdKey, prog);
+    });
+  });
+
+  container.querySelectorAll('[data-td-effort-paper]').forEach((cb) => {
+    cb.addEventListener('change', () => {
+      const num = Number(cb.dataset.tdEffortPaper);
+      const prog = loadTdProgress(tdKey);
+      prog.drafts[num] = { ...(prog.drafts[num] || {}), onPaper: Boolean(cb.checked) };
+      saveTdProgress(tdKey, prog);
+    });
+  });
+
+  container.querySelectorAll('[data-td-effort-photo]').forEach((input) => {
+    input.addEventListener('change', () => {
+      const file = input.files?.[0];
+      if (!file) return;
+      const num = Number(input.dataset.tdEffortPhoto);
+      const prog = loadTdProgress(tdKey);
+      prog.drafts[num] = { ...(prog.drafts[num] || {}), photoName: file.name, onPaper: true };
+      saveTdProgress(tdKey, prog);
+      showToast(`Brouillon photo « ${file.name} » joint.`);
+    });
+  });
+
+  // Valider et débloquer le corrigé de cet exercice uniquement
+  container.querySelectorAll('[data-td-validate]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const num = Number(btn.dataset.tdValidate);
+      const textVal = (container.querySelector(`#td-effort-text-${num}`)?.value || '').trim();
+      const paperChecked = Boolean(container.querySelector(`[data-td-effort-paper="${num}"]`)?.checked);
+      const prog = loadTdProgress(tdKey);
+      const hasPhoto = Boolean(prog.drafts?.[num]?.photoName);
+
+      if (!textVal && !paperChecked && !hasPhoto) {
+        showToast('Note ton résultat ou coche « J’ai rédigé mon brouillon sur papier ».');
+        return;
+      }
+
+      const wasDone = prog.completed.includes(num);
+      prog.drafts[num] = {
+        ...(prog.drafts[num] || {}),
+        text: textVal,
+        onPaper: paperChecked || hasPhoto
+      };
+      if (!wasDone) {
+        prog.completed.push(num);
+        store.addXp(5);
+      }
+      saveTdProgress(tdKey, prog);
+      showToast(`Exercice ${num} validé ! +5 XP · Corrigé débloqué.`);
+      rerender();
+    });
+  });
+
+  // Déplier le corrigé détaillé directement sous l'exercice validé
+  container.querySelectorAll('[data-td-inline-sol-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const num = btn.dataset.tdInlineSolToggle;
+      const box = container.querySelector(`#td-inline-sol-${num}`);
+      if (!box) return;
+      const willShow = box.hidden;
+      box.hidden = !willShow;
+      btn.setAttribute('aria-expanded', willShow ? 'true' : 'false');
+      btn.textContent = willShow ? 'Masquer le corrigé détaillé' : 'Voir le corrigé détaillé';
+    });
   });
 
   container.querySelectorAll('[data-td-jump]').forEach((link) => {

@@ -198,7 +198,7 @@ function renderApp() {
   } else if (segments[0] === 'td') {
     const tdId = segments[1] || '3eme-maths-01-racine-carree';
     mainHtml = renderTdView(store, tdId);
-    bindMain = (c) => bindTdView(c, store, tdId);
+    bindMain = (c) => bindTdView(c, store, tdId, renderApp);
   } else if (segments[0] === 'assistant') {
     mainHtml = renderAssistantPageView(store, params);
     bindMain = (c) => bindAssistantPageView(c, store, params, renderApp);

@@ -3220,6 +3220,73 @@
   line-height: 1.55;
 }
 
+/* Verrouillage pédagogique des corrigés TD */
+.td-progress-banner {
+  margin-bottom: 1.15rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+.td-exercise-footer {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #bfdbfe;
+}
+
+.td-effort-panel {
+  margin-top: 0.7rem;
+  padding: 0.85rem;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.td-inline-solution {
+  margin-top: 0.75rem;
+  padding: 0.85rem;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #15803d;
+}
+
+.td-solution-locked-card {
+  padding: 1rem 1.1rem;
+  background: #f8fafc;
+  border: 1px dashed #94a3b8;
+  border-radius: 6px;
+}
+
+.td-blur-placeholder {
+  filter: blur(5px);
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+  color: #64748b;
+  font-family: Georgia, 'Times New Roman', serif;
+  margin: 0.5rem 0;
+}
+
+.td-locked-caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.25rem 0 0;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #0f294a;
+}
+
+@media print {
+  .td-print-hide-solutions #td-solutions-section,
+  .td-print-hide-solutions .td-divider {
+    display: none !important;
+  }
+}
+
 .assistant-mobile-only {
   display: none;
 }
