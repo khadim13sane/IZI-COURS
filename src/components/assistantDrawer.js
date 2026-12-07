@@ -112,6 +112,7 @@ export function renderAssistantShell(store, isOpen, routeInfo = {}) {
   const coachMode = typeof window !== 'undefined' && window.__darajiCoachMode !== undefined
     ? Boolean(window.__darajiCoachMode)
     : true;
+  const collapseChips = assistantHistory.length > 2;
 
   return `
     <section
@@ -123,15 +124,15 @@ export function renderAssistantShell(store, isOpen, routeInfo = {}) {
     >
       <header class="assistant-header">
         <div class="stack-sm" style="gap:0.25rem;min-width:0;">
-          <strong style="display:block;font-size:0.98rem;">Assistant d’étude Daraji</strong>
+          <strong class="assistant-title">Assistant d’étude Daraji</strong>
           <span class="assistant-context-badge" id="assistant-context-badge">${escapeHtml(ctx.badgeLabel)}</span>
           <label class="assistant-coach-toggle">
             <input type="checkbox" id="assistant-coach-toggle" ${coachMode ? 'checked' : ''} />
             <span>Mode Coach (indices étape par étape)</span>
           </label>
         </div>
-        <button type="button" id="assistant-close-btn" class="btn btn-sm" style="background:rgba(255,255,255,0.14);color:#FFF;flex-shrink:0;" aria-label="Fermer l'assistant">
-          ${renderIcon('close', { size: 16 })}
+        <button type="button" id="assistant-close-btn" class="assistant-close-btn" aria-label="Fermer l'assistant">
+          ${renderIcon('close', { size: 17 })}
         </button>
       </header>
 
@@ -139,11 +140,21 @@ export function renderAssistantShell(store, isOpen, routeInfo = {}) {
         ${assistantHistory.map((msg) => renderMessageBubble(msg)).join('')}
       </div>
 
-      <div class="assistant-suggestions" role="group" aria-label="Actions rapides">
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique plus simplement">Explique plus simplement</button>
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne un exercice type examen">Donne un exercice type examen</button>
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique en wolof">Explique en wolof</button>
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne-moi un indice (sans la réponse)">Donne-moi un indice (sans la réponse)</button>
+      ${
+        collapseChips
+          ? `<div class="assistant-chips-bar">
+              <button type="button" id="assistant-toggle-chips" class="assistant-chips-toggle" aria-expanded="false">
+                Actions rapides ▾
+              </button>
+            </div>`
+          : ''
+      }
+
+      <div class="assistant-suggestions" id="assistant-suggestions" role="group" aria-label="Actions rapides" ${collapseChips ? 'hidden' : ''}>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique plus simplement">Expliquer simplement</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne un exercice type examen">Exercice type examen</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique en wolof">Expliquer en wolof</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne-moi un indice (sans la réponse)">Donner un indice</button>
       </div>
 
       <div id="assistant-photo-preview" class="assistant-photo-preview" hidden>
@@ -158,7 +169,7 @@ export function renderAssistantShell(store, isOpen, routeInfo = {}) {
           ${renderIcon('camera', { size: 17 })}
         </button>
         <label for="assistant-input" class="sr-only">Pose ta question à l'assistant Daraji</label>
-        <input id="assistant-input" class="assistant-input" type="text" placeholder="Pose ta question ou demande un indice…" />
+        <input id="assistant-input" class="assistant-input" type="text" placeholder="Pose ta question..." />
         <button type="submit" class="btn btn-primary btn-sm">Envoyer</button>
       </form>
     </section>
@@ -196,6 +207,16 @@ export function bindAssistantEvents(root, store, getRouteInfo) {
 
   triggerBtn?.addEventListener('click', () => setOpen(drawer.hidden));
   closeBtn?.addEventListener('click', () => setOpen(false));
+
+  const toggleChipsBtn = root.querySelector('#assistant-toggle-chips');
+  const suggestionsBox = root.querySelector('#assistant-suggestions');
+  toggleChipsBtn?.addEventListener('click', () => {
+    if (!suggestionsBox) return;
+    const willOpen = suggestionsBox.hidden;
+    suggestionsBox.hidden = !willOpen;
+    toggleChipsBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    toggleChipsBtn.textContent = willOpen ? 'Masquer actions rapides ▴' : 'Actions rapides ▾';
+  });
 
   coachToggle?.addEventListener('change', () => {
     coachMode = coachToggle.checked;
