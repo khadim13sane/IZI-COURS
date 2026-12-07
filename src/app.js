@@ -20,6 +20,8 @@ import { showToast } from './components/toast.js';
 
 let isOnline = navigator.onLine;
 let currentLessonId = null;
+let currentClassId = null;
+let currentSubjectId = null;
 
 function parseHash() {
   const raw = window.location.hash.replace(/^#/, '') || '/';
@@ -102,6 +104,8 @@ function renderApp() {
 
   const { path, segments, params } = parseHash();
   currentLessonId = segments[0] === 'lecon' ? segments[1] : null;
+  currentClassId = segments[0] === 'classe' ? segments[1] : null;
+  currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;
 
   let mainHtml = '';
   let bindMain = () => {};
@@ -185,14 +189,22 @@ function renderApp() {
     ${renderFooter()}
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
-    ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen))}
+    ${renderAssistantShell(store, Boolean(window.__darajiAssistantOpen), {
+      lessonId: currentLessonId,
+      classId: currentClassId,
+      subjectId: currentSubjectId
+    })}
     ${renderOnboardingModal(store)}
   `;
 
   bindHeaderEvents(root, store, navigate);
   bindMain(root);
   bindBackToTop(root);
-  bindAssistantEvents(root, store, () => currentLessonId);
+  bindAssistantEvents(root, store, () => ({
+    lessonId: currentLessonId,
+    classId: currentClassId,
+    subjectId: currentSubjectId
+  }));
   bindOnboardingModal(root, store, renderApp);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {

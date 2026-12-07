@@ -1,38 +1,117 @@
 import { escapeHtml } from '../utils/dom.js';
+import { formatExerciseContent } from '../utils/mathFormat.js';
 import { renderIcon } from './icons.js';
 
-function generateAssistantReply(question, store, currentLessonId) {
+export function buildAssistantContext(store, routeInfo = {}) {
+  const { lessonId, classId, subjectId } = routeInfo;
+  const profile = store.getState().profile || {};
+  const lesson = lessonId ? store.getLessonById(lessonId) : null;
+  const activeClassId = lesson?.classId || classId || profile.classId || '3eme';
+  const activeSubjectId = lesson?.subjectId || subjectId || '';
+  const cls = store.getClassById(activeClassId);
+  const subj = activeSubjectId ? store.getSubjectById(activeSubjectId) : null;
+
+  let badgeLabel = `Contexte : ${cls?.name || '3ème'}`;
+  if (lesson) {
+    badgeLabel = `Contexte : ${lesson.title} (${cls?.name || activeClassId})`;
+  } else if (subj) {
+    badgeLabel = `Contexte : ${subj.name} (${cls?.name || activeClassId})`;
+  }
+
+  return {
+    lesson,
+    classId: activeClassId,
+    className: cls?.name || activeClassId,
+    subjectId: activeSubjectId,
+    subjectName: subj?.name || '',
+    badgeLabel
+  };
+}
+
+function generateAssistantReply(question, store, ctx, { coachMode = true, hasImage = false } = {}) {
   const q = question.toLowerCase();
-  const lesson = currentLessonId ? store.getLessonById(currentLessonId) : null;
+  const lesson = ctx?.lesson;
+  const chapterName = lesson?.title || ctx?.subjectName || ctx?.className || 'ton programme';
+
+  if (hasImage) {
+    return coachMode
+      ? `J’ai bien reçu la photo de ton exercice sur « ${chapterName} » ! (La lecture automatique d’image nécessitera une IA distante.) Pour qu’on le résolve ensemble étape par étape : recopie la première ligne ou dis-moi ce que l’énoncé demande de calculer en premier.`
+      : `Photo reçue pour « ${chapterName} ». La lecture automatique d’image sera activée avec le serveur IA : en attendant, tape la question ou la formule clé pour obtenir le corrigé détaillé.`;
+  }
+
+  if (q.includes('wolof')) {
+    if (lesson) {
+      return `Naka mu ngi ci « ${lesson.title} » (${ctx.className}) : Xoolal bu baax liñu la laaj ci njëlbéen gi, jëfandikool formule bi ci cours bi (ex. ${lesson.sections?.[0]?.formula || 'méthode du chapitre'}), te nga seet ndax sa unité yi dañu yem. Bëgg nga ma jox la ab misaal ?`;
+    }
+    return 'Naka ! Ci Daraji, soo bëggee jàng bu baax : tànnal sa classe, jàngal cours bi ndank-ndank, te nga jéemaat exercices yi ak quiz bi. Ban chapitre nga bëgg ñu waxtaane ci wolof ?';
+  }
+
+  if (q.includes('plus simplement') || q.includes('simple')) {
+    if (lesson) {
+      return coachMode
+        ? `En mots simples pour « ${lesson.title} » : retiens d’abord l’idée centrale — ${lesson.description} Avant de continuer, quelle notion te semble encore floue dans ce chapitre ?`
+        : `En résumé simple sur « ${lesson.title} » :\n${lesson.description}\nAstuce clé : ${lesson.memo?.[0] || 'Relis l’exemple résolu avant de passer aux exercices.'}`;
+    }
+    return 'Pour comprendre simplement : découpe toujours la leçon en 3 morceaux — 1) la définition, 2) la formule ou règle, 3) un petit exemple chiffré.';
+  }
+
+  if (q.includes('exercice type examen') || q.includes('examen')) {
+    if (lesson && lesson.exercises?.length) {
+      const ex = lesson.exercises[0];
+      return coachMode
+        ? `Voici un entraînement type examen sur « ${lesson.title} » :\n${ex.statement}\nÉtape 1 : quelle formule ou propriété du cours vas-tu utiliser en premier ?`
+        : `Exercice type sur « ${lesson.title} » :\n${ex.statement}\nCorrection :\n${ex.solution}`;
+    }
+    return 'Astuce examen (BFEM / Bac) : va dans la rubrique « Annales » pour traiter un sujet complet de 2020 à 2025 sur 20 points avec le chronomètre !';
+  }
+
+  if (q.includes('indice') || q.includes('sans la réponse')) {
+    if (lesson) {
+      const formulaHint = lesson.sections?.find((s) => s.formula)?.formula;
+      return `Indice sans te donner la réponse sur « ${lesson.title} » : relis les données de l’énoncé, vérifie les unités${
+        formulaHint ? `, puis appuie-toi sur la relation : \\(${formulaHint.split('|')[0].trim()}\\)` : ''
+      }. Quelle est la première étape que tu proposes ?`;
+    }
+    return 'Indice méthode : identifie d’abord ce qui est connu dans l’énoncé, puis écris la formule reliant ces données à l’inconnue.';
+  }
 
   if (q.includes('thalès') || q.includes('thales')) {
-    return 'Pour le théorème de Thalès : 1) vérifie l’alignement des points depuis le sommet commun ; 2) vérifie le parallélisme des deux droites ; 3) écris AM/AB = AN/AC = MN/BC en gardant toujours le petit triangle en haut. Tu veux qu’on fasse l’exercice 1 ensemble ?';
-  }
-  if (q.includes('bfem')) {
-    return 'Pour bien préparer le BFEM (3ème) : commence par les fiches de révision et les sujets blancs de Mathématiques et de Français. Enregistre tes leçons clés pour les relire hors connexion le soir.';
-  }
-  if (q.includes('bac') || q.includes('dissertation') || q.includes('philo')) {
-    return 'Pour la dissertation au Bac (Philosophie ou Français) : une introduction réussie suit 4 temps — amorce, définition des termes du sujet, formulation du problème (tension), et annonce du plan en 2 ou 3 parties.';
-  }
-  if (q.includes('indice') || q.includes('exercice') || q.includes('aide')) {
-    if (lesson && lesson.exercises?.length) {
-      return `Sur « ${lesson.title} », commence par relire les données chiffrées de « ${lesson.exercises[0].title} », écris la formule ou propriété adaptée au brouillon, puis vérifie avec la correction détaillée en bas de page.`;
-    }
-    return 'Astuce méthode : souligne les mots-clés de l’énoncé, note ce que l’on cherche et écris la propriété du cours correspondante avant tout calcul.';
-  }
-  if (q.includes('hors') || q.includes('connexion') || q.includes('offline')) {
-    return 'Dans n’importe quelle leçon, clique sur le bouton « Hors connexion » dans la barre du lecteur. La ressource sera gardée dans ton espace élève et accessible même sans réseau.';
+    return coachMode
+      ? 'Mode Coach (Thalès) : avant de calculer, deux conditions doivent être réunies. Peux-tu me citer laquelle concerne les droites, et écrire le rapport \\(\\frac{AM}{AB} = \\frac{AN}{AC}\\) ?'
+      : 'Théorème de Thalès : si \\((MN) // (BC)\\) avec A, M, B et A, N, C alignés, alors \\(\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}\\).';
   }
 
   if (lesson) {
-    return `Nous sommes sur la fiche « ${lesson.title} » (${lesson.chapter}). Je te conseille de vérifier les objectifs en haut de page, puis de tester tes acquis avec le quiz d’auto-évaluation. Pose-moi une question précise sur une étape ou une formule !`;
+    return coachMode
+      ? `Mode Coach actif sur « ${lesson.title} » (${ctx.className}) : dis-moi à quelle étape tu bloques (définition, formule ou calcul) et je te guiderai avec une question courte à la fois.`
+      : `Sur « ${lesson.title} » (${ctx.className}), consulte les formules clés de la fiche puis teste-toi avec le quiz interactif en bas de leçon.`;
   }
 
-  return 'Je suis l’assistant Daraji (mode démonstration pédagogique). Tu peux me demander une méthode (Thalès, dissertation, mise en équation), un conseil pour le BFEM ou le Bac, ou de l’aide sur un exercice.';
+  return coachMode
+    ? `Mode Coach actif (${ctx.className}) : pose-moi une question sur un chapitre ou clique sur une action rapide ci-dessous, je te guiderai étape par étape.`
+    : `Assistant Daraji (${ctx.className}) prêt : ouvre une leçon pour obtenir une aide ciblée sur ton chapitre.`;
 }
 
-export function renderAssistantShell(store, isOpen) {
+function renderMessageBubble(msg) {
+  const isUser = msg.role === 'user';
+  const imgHtml = msg.imageDataUrl
+    ? `<img src="${escapeHtml(msg.imageDataUrl)}" alt="Photo d’exercice envoyée" class="chat-bubble-img" />`
+    : '';
+  const bodyHtml = isUser ? escapeHtml(msg.text) : formatExerciseContent(msg.text);
+  return `
+    <div class="chat-bubble ${isUser ? 'chat-bubble-user' : 'chat-bubble-bot'}">
+      ${imgHtml}
+      <div class="chat-bubble-content">${bodyHtml}</div>
+    </div>
+  `;
+}
+
+export function renderAssistantShell(store, isOpen, routeInfo = {}) {
   const { assistantHistory } = store.getState();
+  const ctx = buildAssistantContext(store, routeInfo);
+  const coachMode = typeof window !== 'undefined' && window.__darajiCoachMode !== undefined
+    ? Boolean(window.__darajiCoachMode)
+    : true;
 
   return `
     <section
@@ -43,51 +122,67 @@ export function renderAssistantShell(store, isOpen) {
       ${isOpen ? '' : 'hidden'}
     >
       <header class="assistant-header">
-        <div>
+        <div class="stack-sm" style="gap:0.25rem;min-width:0;">
           <strong style="display:block;font-size:0.98rem;">Assistant d’étude Daraji</strong>
-          <span style="font-size:0.78rem;color:#FFB4A8;">Aide méthodologique (démo locale)</span>
+          <span class="assistant-context-badge" id="assistant-context-badge">${escapeHtml(ctx.badgeLabel)}</span>
+          <label class="assistant-coach-toggle">
+            <input type="checkbox" id="assistant-coach-toggle" ${coachMode ? 'checked' : ''} />
+            <span>Mode Coach (indices étape par étape)</span>
+          </label>
         </div>
-        <button type="button" id="assistant-close-btn" class="btn btn-sm" style="background:rgba(255,255,255,0.14);color:#FFF;" aria-label="Fermer l'assistant">
+        <button type="button" id="assistant-close-btn" class="btn btn-sm" style="background:rgba(255,255,255,0.14);color:#FFF;flex-shrink:0;" aria-label="Fermer l'assistant">
           ${renderIcon('close', { size: 16 })}
         </button>
       </header>
 
       <div class="assistant-messages" id="assistant-messages">
-        ${assistantHistory
-          .map(
-            (msg) => `
-            <div class="chat-bubble ${msg.role === 'user' ? 'chat-bubble-user' : 'chat-bubble-bot'}">
-              ${escapeHtml(msg.text)}
-            </div>
-          `
-          )
-          .join('')}
+        ${assistantHistory.map((msg) => renderMessageBubble(msg)).join('')}
       </div>
 
-      <div class="assistant-suggestions">
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique-moi le théorème de Thalès">Thalès</button>
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne-moi un indice pour l'exercice">Indice exercice</button>
-        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Comment préparer le BFEM ?">Préparer le BFEM</button>
+      <div class="assistant-suggestions" role="group" aria-label="Actions rapides">
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique plus simplement">Explique plus simplement</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne un exercice type examen">Donne un exercice type examen</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Explique en wolof">Explique en wolof</button>
+        <button type="button" class="btn btn-outline btn-sm assistant-chip" data-prompt="Donne-moi un indice (sans la réponse)">Donne-moi un indice (sans la réponse)</button>
+      </div>
+
+      <div id="assistant-photo-preview" class="assistant-photo-preview" hidden>
+        <img id="assistant-photo-thumb" src="" alt="Aperçu de l’exercice" />
+        <span class="muted" style="font-size:0.8rem;flex:1;">Photo prête à l’envoi</span>
+        <button type="button" id="assistant-photo-clear" class="btn btn-outline btn-sm" aria-label="Retirer la photo">×</button>
       </div>
 
       <form id="assistant-form" class="assistant-form">
+        <input type="file" id="assistant-photo-input" accept="image/*" capture="environment" hidden />
+        <button type="button" id="assistant-photo-btn" class="btn btn-outline btn-sm" aria-label="Importer ou photographier un exercice" title="Prendre en photo un exercice">
+          ${renderIcon('camera', { size: 17 })}
+        </button>
         <label for="assistant-input" class="sr-only">Pose ta question à l'assistant Daraji</label>
-        <input id="assistant-input" class="assistant-input" type="text" placeholder="Pose ta question ou demande un indice…" required />
+        <input id="assistant-input" class="assistant-input" type="text" placeholder="Pose ta question ou demande un indice…" />
         <button type="submit" class="btn btn-primary btn-sm">Envoyer</button>
       </form>
     </section>
   `;
 }
 
-export function bindAssistantEvents(root, store, getCurrentLessonId) {
+export function bindAssistantEvents(root, store, getRouteInfo) {
   const triggerBtn = root.querySelector('#header-assistant-btn');
   const drawer = root.querySelector('#assistant-drawer');
   const closeBtn = root.querySelector('#assistant-close-btn');
+  const coachToggle = root.querySelector('#assistant-coach-toggle');
   const form = root.querySelector('#assistant-form');
   const input = root.querySelector('#assistant-input');
   const messagesEl = root.querySelector('#assistant-messages');
+  const photoInput = root.querySelector('#assistant-photo-input');
+  const photoBtn = root.querySelector('#assistant-photo-btn');
+  const photoPreview = root.querySelector('#assistant-photo-preview');
+  const photoThumb = root.querySelector('#assistant-photo-thumb');
+  const photoClear = root.querySelector('#assistant-photo-clear');
 
   if (!drawer) return;
+
+  let pendingImageUrl = '';
+  let coachMode = coachToggle ? coachToggle.checked : true;
 
   const setOpen = (open) => {
     drawer.hidden = !open;
@@ -102,24 +197,59 @@ export function bindAssistantEvents(root, store, getCurrentLessonId) {
   triggerBtn?.addEventListener('click', () => setOpen(drawer.hidden));
   closeBtn?.addEventListener('click', () => setOpen(false));
 
+  coachToggle?.addEventListener('change', () => {
+    coachMode = coachToggle.checked;
+    window.__darajiCoachMode = coachMode;
+  });
+
+  photoBtn?.addEventListener('click', () => photoInput?.click());
+  photoInput?.addEventListener('change', () => {
+    const file = photoInput.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      pendingImageUrl = String(reader.result || '');
+      if (photoThumb) photoThumb.src = pendingImageUrl;
+      if (photoPreview) photoPreview.hidden = !pendingImageUrl;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  photoClear?.addEventListener('click', () => {
+    pendingImageUrl = '';
+    if (photoInput) photoInput.value = '';
+    if (photoThumb) photoThumb.src = '';
+    if (photoPreview) photoPreview.hidden = true;
+  });
+
   const submitQuestion = (text) => {
-    const clean = text.trim();
-    if (!clean) return;
-    store.addAssistantMessage('user', clean);
-    const reply = generateAssistantReply(clean, store, getCurrentLessonId());
+    const clean = String(text || '').trim();
+    const hasImage = Boolean(pendingImageUrl);
+    if (!clean && !hasImage) return;
+
+    const routeInfo = typeof getRouteInfo === 'function' ? getRouteInfo() : { lessonId: getRouteInfo };
+    const ctx = buildAssistantContext(store, routeInfo);
+    const userMsg = clean || 'Voici la photo de mon exercice.';
+
+    store.addAssistantMessage('user', userMsg);
+    const reply = generateAssistantReply(userMsg, store, ctx, { coachMode, hasImage });
     store.addAssistantMessage('bot', reply);
 
     const { assistantHistory } = store.getState();
     messagesEl.innerHTML = assistantHistory
-      .map(
-        (msg) => `
-        <div class="chat-bubble ${msg.role === 'user' ? 'chat-bubble-user' : 'chat-bubble-bot'}">
-          ${escapeHtml(msg.text)}
-        </div>
-      `
-      )
+      .map((msg, idx) => {
+        if (hasImage && idx === assistantHistory.length - 2) {
+          return renderMessageBubble({ ...msg, imageDataUrl: pendingImageUrl });
+        }
+        return renderMessageBubble(msg);
+      })
       .join('');
     messagesEl.scrollTop = messagesEl.scrollHeight;
+
+    pendingImageUrl = '';
+    if (photoInput) photoInput.value = '';
+    if (photoThumb) photoThumb.src = '';
+    if (photoPreview) photoPreview.hidden = true;
   };
 
   form?.addEventListener('submit', (e) => {
