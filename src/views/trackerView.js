@@ -181,6 +181,72 @@ export function renderTrackerView(store) {
             </table>
           </div>
         </article>
+
+        <article class="card" style="margin-top:1.75rem;">
+          <div class="stack-sm">
+            <h2>3. Feuille de route produit &amp; statut des fonctionnalités</h2>
+            <p class="muted" style="font-size:0.9rem;">
+              Transparence sur ce qui fonctionne réellement aujourd’hui (stockage local dans le navigateur), ce qui est en maquette/démo et ce qui reste en préparation. Les données des élèves mineurs devront être strictement protégées avant toute ouverture de comptes distants.
+            </p>
+          </div>
+          <div class="table-wrap" style="margin-top:0.85rem;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Étape / Fonction</th>
+                  <th scope="col">Besoin élève</th>
+                  <th scope="col">Données &amp; accès</th>
+                  <th scope="col">Coût d’exploitation</th>
+                  <th scope="col">Statut</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Parcours de cours, maths &amp; exercices</strong></td>
+                  <td>Naviguer de la 6e à la Terminale, lire formules/fractions, paginer les séries.</td>
+                  <td>Catalogue statique JS vérifié, accès libre local.</td>
+                  <td>Hébergement statique minimal.</td>
+                  <td><span class="badge badge-success">Fonctionnel</span></td>
+                </tr>
+                <tr>
+                  <td><strong>1. Suivi personnel &amp; objectifs</strong></td>
+                  <td>Sauvegarder progression, favoris et objectifs de révision.</td>
+                  <td>Actuellement en <code>localStorage</code> uniquement (pas de sync cloud).</td>
+                  <td>Nul en local ; base de données nécessaire pour multi-appareils.</td>
+                  <td><span class="badge badge-violet">Démo locale</span></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Quiz, séries &amp; récompenses</strong></td>
+                  <td>S’auto-évaluer et maintenir la régularité.</td>
+                  <td>Scores de quiz enregistrés localement ; récompenses avancées à concevoir.</td>
+                  <td>Faible (calcul client).</td>
+                  <td><span class="badge badge-violet">Partiel · En préparation</span></td>
+                </tr>
+                <tr>
+                  <td><strong>3. Formules payantes</strong></td>
+                  <td>Accéder aux offres d’abonnement claires.</td>
+                  <td>Grille tarifaire, durée, moyens de paiement et droits d’accès à configurer.</td>
+                  <td>Passerelle de paiement + gestion abonnements.</td>
+                  <td><span class="badge badge-coral">En préparation (à renseigner)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>4. Espaces Parents, Enseignants &amp; Établissements</strong></td>
+                  <td>Suivre la progression et encadrer les classes.</td>
+                  <td>Comptes vérifiés, contrôle parental et protection des données des mineurs obligatoires.</td>
+                  <td>Backend sécurisé, authentification et support.</td>
+                  <td><span class="badge badge-coral">En préparation</span></td>
+                </tr>
+                <tr>
+                  <td><strong>5. Hors-ligne avancé, outils scientifiques, IA &amp; langues nationales</strong></td>
+                  <td>Réviser sans réseau, manipuler des outils et poser des questions.</td>
+                  <td>Cache PWA actif ; assistant actuel limité aux réponses locales ; audio/IA à sourcer.</td>
+                  <td>Élevé (modèles IA, stockage audio et maintenance éditoriale).</td>
+                  <td><span class="badge badge-coral">En préparation</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
       </section>
     </div>
   `;

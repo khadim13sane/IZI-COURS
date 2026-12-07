@@ -221,23 +221,23 @@ export function renderHomeView(store) {
               <p class="muted">Formule(s) officielle(s) en préparation pour les élèves du collège et du lycée.</p>
             </div>
             <div class="pricing-price-box">
-              <span class="pricing-amount">Tarif à définir</span>
-              <span class="muted" style="font-size:0.85rem;">Durée à définir</span>
+              <span class="pricing-amount">À renseigner</span>
+              <span class="muted" style="font-size:0.85rem;">Durée : à renseigner</span>
             </div>
           </div>
 
           <div class="pricing-meta-grid">
             <div class="pricing-meta-item">
-              <strong>Statut du service</strong>
-              <span>Service payant (accès par abonnement).</span>
+              <strong>Prix et durée</strong>
+              <span>À renseigner (aucun montant ni abonnement définitif arrêté pour l’instant).</span>
             </div>
             <div class="pricing-meta-item">
-              <strong>Durée d’accès</strong>
-              <span>Durée à définir selon les formules retenues.</span>
-            </div>
-            <div class="pricing-meta-item">
-              <strong>Ressources incluses</strong>
+              <strong>Contenus inclus</strong>
               <span>Leçons progressives, exercices corrigés étape par étape, quiz et fiches mémo (périmètre exact à confirmer).</span>
+            </div>
+            <div class="pricing-meta-item">
+              <strong>Modalités de paiement</strong>
+              <span>À renseigner (aucune transaction simulée tant que les comptes de paiement ne sont pas configurés).</span>
             </div>
           </div>
 
