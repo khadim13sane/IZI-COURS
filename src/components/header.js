@@ -111,6 +111,7 @@ export function renderHeader(store, currentRoute, isOnline) {
             type="button"
             id="header-assistant-btn"
             class="btn btn-soft btn-sm"
+            style="white-space:nowrap;"
             aria-label="Ouvrir l’Assistant Daraji"
             title="Assistant Daraji — Ton tuteur d’étude IA"
           >
