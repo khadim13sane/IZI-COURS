@@ -926,18 +926,149 @@
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 0.6rem 0.85rem;
-  margin: 0.6rem 0;
+  padding: 0.78rem 1.05rem;
+  margin: 0.75rem 0;
   background: var(--bg-lavender-soft);
-  border: 1px solid var(--indigo-100);
+  border: 1px solid var(--indigo-200);
+  border-left: 4px solid var(--violet-600);
   border-radius: var(--radius-sm);
-  line-height: 1.95;
-  font-size: 1.03em;
+  line-height: 2.05;
+  font-family: Georgia, 'Times New Roman', Cambria, serif;
+  font-size: 1.14em;
+  color: var(--indigo-900);
+  letter-spacing: 0.01em;
+}
+
+.math-inline {
+  font-family: Georgia, 'Times New Roman', Cambria, serif;
+  font-size: 1.06em;
+  color: var(--indigo-900);
+  padding: 0.06em 0.24em;
+  border-radius: 4px;
+  background: var(--bg-lavender-soft);
+}
+
+.math-fn {
+  font-family: Georgia, 'Times New Roman', Cambria, serif;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.math-text {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.9em;
+}
+
+.math-cal {
+  font-family: Georgia, 'Times New Roman', cursive, serif;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.math-bb {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 800;
+}
+
+.math-lim {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.05;
+  margin: 0 0.25em;
+}
+
+.math-lim-word {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.math-lim-sub {
+  font-size: 0.72em;
+  white-space: nowrap;
+  margin-top: 0.12em;
+}
+
+.math-int {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 0.16em;
+}
+
+.math-int-sign {
+  font-size: 1.55em;
+  line-height: 1;
+  font-weight: 400;
+  margin-right: 0.08em;
+}
+
+.math-int-limits {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 0.68em;
+  line-height: 1.05;
+  min-height: 2.1em;
+}
+
+.math-int-upper {
+  align-self: flex-start;
+}
+
+.math-int-lower {
+  align-self: flex-start;
+}
+
+.math-overline {
+  display: inline-block;
+  border-top: 1.5px solid currentColor;
+  padding-top: 0.06em;
+  line-height: 1.1;
+}
+
+.math-vec {
+  position: relative;
+  display: inline-block;
+  padding-top: 0.32em;
+  line-height: 1.1;
+}
+
+.math-vec::before {
+  content: '→';
+  position: absolute;
+  top: -0.22em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.75em;
+  font-style: normal;
+  line-height: 1;
+}
+
+.math-hat {
+  position: relative;
+  display: inline-block;
+  padding-top: 0.28em;
+  line-height: 1.1;
+}
+
+.math-hat::before {
+  content: '^';
+  position: absolute;
+  top: -0.2em;
+  left: 50%;
+  transform: translateX(-50%) scaleX(1.6);
+  font-size: 0.8em;
+  font-style: normal;
+  line-height: 1;
 }
 
 .exercise-line {
-  margin: 0.38rem 0;
-  line-height: 1.85;
+  margin: 0.45rem 0;
+  line-height: 1.9;
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;

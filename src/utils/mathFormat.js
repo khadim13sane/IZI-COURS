@@ -1,7 +1,7 @@
 /**
  * Formateur mathématique léger, accessible et hors-ligne pour Daraji.
- * Gère les fractions empilées (numérateur / barre horizontale / dénominateur),
- * les racines carrées avec barre supérieure, les exposants, les indices et les blocs d'équations.
+ * Rendu type « feuille d'examen » : fractions empilées, radicaux SVG extensibles,
+ * intégrales et limites empilées, vecteurs fléchés, chapeaux d'angles, lettres grecques et fonctions nettes.
  */
 
 import { escapeHtml } from './dom.js';
@@ -74,17 +74,100 @@ function renderSqrtHtml(innerHtml, ariaText) {
   return `<span class="math-sqrt" role="math" aria-label="${escapeHtml(ariaText)}">${SQRT_SVG}<span class="math-sqrt-radicand">${innerHtml}</span></span>`;
 }
 
+function renderIntegralLimits(raw) {
+  // Gère \int_{a}^{b} ou \int_a^b (avec accolades éventuelles sur la borne supérieure/inférieure)
+  let out = '';
+  let i = 0;
+  while (i < raw.length) {
+    const idx = raw.indexOf('\\int', i);
+    if (idx === -1) {
+      out += raw.slice(i);
+      break;
+    }
+    out += raw.slice(i, idx);
+    let pos = idx + 4;
+    let lower = '';
+    let upper = '';
+
+    const readBound = () => {
+      while (pos < raw.length && raw[pos] === ' ') pos += 1;
+      if (raw[pos] === '{') {
+        const end = findMatchingBrace(raw, pos);
+        if (end !== -1) {
+          const val = raw.slice(pos + 1, end);
+          pos = end + 1;
+          return val;
+        }
+      }
+      if (pos < raw.length) {
+        const ch = raw[pos];
+        pos += 1;
+        return ch;
+      }
+      return '';
+    };
+
+    for (let k = 0; k < 2; k += 1) {
+      while (pos < raw.length && raw[pos] === ' ') pos += 1;
+      if (raw[pos] === '_') {
+        pos += 1;
+        lower = readBound();
+      } else if (raw[pos] === '^') {
+        pos += 1;
+        upper = readBound();
+      } else {
+        break;
+      }
+    }
+
+    if (lower || upper) {
+      const lowerHtml = lower ? replaceLatexCommandsRecursive(lower) : '';
+      const upperHtml = upper ? replaceLatexCommandsRecursive(upper) : '';
+      out += `<span class="math-int"><span class="math-int-sign" aria-hidden="true">&int;</span><span class="math-int-limits"><span class="math-int-upper">${upperHtml}</span><span class="math-int-lower">${lowerHtml}</span></span></span>`;
+    } else {
+      out += '<span class="math-int-sign" aria-hidden="true">&int;</span>';
+    }
+    i = pos;
+  }
+  return out;
+}
+
 function replaceLatexCommandsRecursive(escaped) {
   let res = escaped;
-  // Remplacements simples de symboles LaTeX
+
+  // Intégrales avec bornes (\int_0^1, \int_0^{\frac{\pi}{2}})
+  res = renderIntegralLimits(res);
+
+  // Limites empilées (\lim_{n \to +\infty})
+  res = replaceLatexCommand(res, 'lim_', (sub) => {
+    const innerSub = replaceLatexCommandsRecursive(sub);
+    return `<span class="math-lim"><span class="math-lim-word">lim</span><span class="math-lim-sub">${innerSub}</span></span>`;
+  });
+
+  // Accents et décorations mathématiques
+  res = replaceLatexCommand(res, 'overrightarrow', (arg) => `<span class="math-vec">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'vec', (arg) => `<span class="math-vec">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'widehat', (arg) => `<span class="math-hat">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'overline', (arg) => `<span class="math-overline">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'mathcal', (arg) => `<span class="math-cal">${arg}</span>`);
+  res = replaceLatexCommand(res, 'mathbb', (arg) => {
+    const map = { R: 'ℝ', N: 'ℕ', Z: 'ℤ', Q: 'ℚ', C: 'ℂ' };
+    return `<span class="math-bb">${map[arg] || arg}</span>`;
+  });
+  res = replaceLatexCommand(res, 'text', (arg) => `<span class="math-text">${arg}</span>`);
+
+  // Remplacements de symboles LaTeX courants
   res = res
     .replace(/\\left\s*\(/g, '<span class="math-paren">(</span>')
     .replace(/\\right\s*\)/g, '<span class="math-paren">)</span>')
     .replace(/\\left\s*\[/g, '<span class="math-paren">[</span>')
     .replace(/\\right\s*\]/g, '<span class="math-paren">]</span>')
+    .replace(/\\left\s*\|/g, '<span class="math-paren">|</span>')
+    .replace(/\\right\s*\|/g, '<span class="math-paren">|</span>')
     .replace(/\\qquad/g, '<span class="math-space-wide" aria-hidden="true"></span>')
     .replace(/\\quad/g, '<span class="math-space" aria-hidden="true"></span>')
     .replace(/\\,/g, '<span class="math-thin-space" aria-hidden="true"></span>')
+    .replace(/\\ /g, ' ')
     .replace(/\\times/g, '×')
     .replace(/\\div/g, '÷')
     .replace(/\\cdot/g, '·')
@@ -94,9 +177,26 @@ function replaceLatexCommandsRecursive(escaped) {
     .replace(/\\approx/g, '≈')
     .replace(/\\pm/g, '±')
     .replace(/\\infty/g, '∞')
+    .replace(/\\iff/g, '⇔')
+    .replace(/\\Rightarrow/g, '⇒')
+    .replace(/\\rightleftharpoons/g, '⇌')
     .replace(/\\leftrightarrow/g, '↔')
     .replace(/\\rightarrow|\\to(?![a-zA-Z])/g, '→')
-    .replace(/\\text\{([^{}]*)\}/g, '$1');
+    .replace(/\\perp/g, '⊥')
+    .replace(/\\cap/g, '∩')
+    .replace(/\\in(?![a-zA-Z])/g, '∈')
+    .replace(/\\circ/g, '°')
+    .replace(/\\Delta(?![a-zA-Z])/g, 'Δ')
+    .replace(/\\Omega(?![a-zA-Z])/g, 'Ω')
+    .replace(/\\alpha(?![a-zA-Z])/g, 'α')
+    .replace(/\\delta(?![a-zA-Z])/g, 'δ')
+    .replace(/\\eta(?![a-zA-Z])/g, 'η')
+    .replace(/\\mu(?![a-zA-Z])/g, 'µ')
+    .replace(/\\nu(?![a-zA-Z])/g, 'ν')
+    .replace(/\\omega(?![a-zA-Z])/g, 'ω')
+    .replace(/\\pi(?![a-zA-Z])/g, 'π')
+    .replace(/\\tau(?![a-zA-Z])/g, 'τ')
+    .replace(/\\(cos|sin|tan|ln|log|arg|lim)(?![a-zA-Z])/g, '<span class="math-fn">$1</span>');
 
   // Jusqu'à 3 passes pour imbrications (ex. \frac{\sqrt{3}}{2})
   for (let pass = 0; pass < 3; pass += 1) {
@@ -116,10 +216,10 @@ function replaceLatexCommandsRecursive(escaped) {
   }
 
   // Exposants et indices LaTeX ou simples : x^{2n}, x^2, R_{eq}, R_1
-  res = res.replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>');
+  res = res.replace(/\^\{([^{}]+)\}/g, (_, exp) => `<sup>${replaceLatexCommandsRecursive(exp)}</sup>`);
   res = res.replace(/\^([0-9a-zA-Z+-])/g, '<sup>$1</sup>');
-  res = res.replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
-  res = res.replace(/([A-Za-z0-9])_([0-9a-zA-Z]+)/g, '$1<sub>$2</sub>');
+  res = res.replace(/_\{([^{}]+)\}/g, (_, sub) => `<sub>${replaceLatexCommandsRecursive(sub)}</sub>`);
+  res = res.replace(/([A-Za-z0-9\)])_([0-9a-zA-Z]+)/g, '$1<sub>$2</sub>');
 
   return res;
 }
@@ -156,23 +256,27 @@ function formatPlainMath(escaped) {
 export function formatMathInline(text) {
   const raw = String(text ?? '');
   const escaped = escapeHtml(raw);
-  // Retire les délimiteurs inline \( ... \) et $...$ sans casser les prix (ex. 2 000 $)
   const normalized = escaped
-    .replace(/\\\((.+?)\\\)/g, '$1')
-    .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, '$1');
-  return formatPlainMath(normalized);
+    .replace(/\\\((.+?)\\\)/g, (_, expr) => `<span class="math-inline">${formatPlainMath(expr)}</span>`)
+    .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, (_, expr) => `<span class="math-inline">${formatPlainMath(expr)}</span>`);
+  // Traite aussi les expressions simples restantes hors spans déjà construits
+  if (!normalized.includes('class="math-inline"')) {
+    return formatPlainMath(normalized);
+  }
+  return normalized.replace(/(^|<\/span>)([^<]+)(?=<span class="math-inline">|$)/g, (_, lead, chunk) => {
+    return `${lead}${formatPlainMath(chunk)}`;
+  });
 }
 
 /**
  * Formate un texte multi-lignes d'exercice ou de correction :
- * - blocs \[ ... \] et $$ ... $$ affichés en bloc centré lisible sur mobile
+ * - blocs \[ ... \] et $$ ... $$ affichés comme sur une feuille d'examen
  * - chaque ligne ou étape séparée clairement
  */
 export function formatExerciseContent(text) {
   const raw = String(text ?? '').trim();
   if (!raw) return '';
 
-  // Extraire d'abord les blocs \[ ... \] ou $$ ... $$ même multi-lignes
   const blockPattern = /\\\[([\s\S]*?)\\\]|\$\$([\s\S]*?)\$\$/g;
   const parts = [];
   let lastIndex = 0;
@@ -195,7 +299,7 @@ export function formatExerciseContent(text) {
   return parts
     .map((part) => {
       if (part.type === 'block') {
-        const formatted = formatMathInline(part.value);
+        const formatted = formatPlainMath(escapeHtml(part.value));
         return `<div class="math-block" role="math" aria-label="${escapeHtml(part.value)}">${formatted}</div>`;
       }
       const lines = part.value
