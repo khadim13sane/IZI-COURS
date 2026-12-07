@@ -29,6 +29,7 @@ function createDefaultState() {
     offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
     quizScores: {},
     xp: 0,
+    dataSaver: false,
     classes: cloneData(INITIAL_CLASSES),
     subjects: cloneData(INITIAL_SUBJECTS),
     lessons: cloneData(INITIAL_LESSONS),
@@ -219,6 +220,30 @@ class DarajiStore {
     }
     this.save();
     return added;
+  }
+
+  clearOffline() {
+    this.state.offlineIds = [];
+    this.save();
+  }
+
+  toggleDataSaver() {
+    this.state.dataSaver = !this.state.dataSaver;
+    if (typeof document !== 'undefined') {
+      document.documentElement.dataset.dataSaver = this.state.dataSaver ? '1' : '0';
+    }
+    this.save();
+    return this.state.dataSaver;
+  }
+
+  estimateLessonKb(lesson) {
+    if (!lesson) return 0;
+    try {
+      const bytes = JSON.stringify(lesson).length;
+      return Math.max(4, Math.round(bytes / 1024));
+    } catch {
+      return 12;
+    }
   }
 
   addXp(points) {

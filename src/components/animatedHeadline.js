@@ -36,7 +36,9 @@ export function bindAnimatedHeadline(container, { id = 'hero-animated-headline',
   const prefersReduced =
     typeof window !== 'undefined' &&
     window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  if (prefersReduced) return;
+  const isDataSaver =
+    typeof document !== 'undefined' && document.documentElement.dataset.dataSaver === '1';
+  if (prefersReduced || isDataSaver) return;
 
   let phrases = DEFAULT_PHRASES;
   try {

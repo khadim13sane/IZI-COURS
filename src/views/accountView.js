@@ -1,4 +1,5 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
+import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
@@ -12,6 +13,8 @@ export function renderAccountView(store) {
 
   const favLessons = favorites.map((id) => store.getLessonById(id)).filter(Boolean);
   const offlineLessons = offlineIds.map((id) => store.getLessonById(id)).filter(Boolean);
+  const totalOfflineKb = offlineLessons.reduce((sum, l) => sum + store.estimateLessonKb(l), 0);
+  const isDataSaver = Boolean(state.dataSaver);
   const quizEntries = Object.entries(quizScores)
     .map(([id, data]) => ({ lesson: store.getLessonById(id), ...data }))
     .filter((entry) => entry.lesson);
@@ -159,7 +162,10 @@ export function renderAccountView(store) {
           </section>
 
           <section class="card">
-            <h2 class="cluster" style="gap:0.5rem;">${renderIcon('download', { size: 20 })} <span>Contenus disponibles hors connexion</span></h2>
+            <div class="cluster" style="justify-content:space-between;">
+              <h2 class="cluster" style="gap:0.5rem;">${renderIcon('download', { size: 20 })} <span>Stockage hors ligne</span></h2>
+              <span class="badge badge-indigo">Total : ~${totalOfflineKb} Ko</span>
+            </div>
             ${
               offlineLessons.length
                 ? `<div class="stack-sm">
@@ -167,17 +173,31 @@ export function renderAccountView(store) {
                       .map(
                         (l) => `
                         <div class="cluster" style="justify-content:space-between;padding:0.65rem;border:1px solid var(--indigo-100);border-radius:var(--radius-sm);">
-                          <a href="#/lecon/${encodeURIComponent(l.id)}" style="font-weight:700;">${escapeHtml(l.title)}</a>
+                          <div style="min-width:0;flex:1;">
+                            <a href="#/lecon/${encodeURIComponent(l.id)}" style="font-weight:700;display:block;">${escapeHtml(l.title)}</a>
+                            <span class="muted" style="font-size:0.78rem;">~${store.estimateLessonKb(l)} Ko</span>
+                          </div>
                           <button type="button" class="btn btn-outline btn-sm remove-offline-btn" data-id="${escapeHtml(l.id)}">Supprimer</button>
                         </div>
                       `
                       )
                       .join('')}
+                    <button type="button" id="clear-all-offline-btn" class="btn btn-danger btn-sm" style="align-self:flex-start;">Tout nettoyer</button>
                   </div>`
                 : `<p class="muted">Aucune leçon enregistrée hors connexion.</p>`
             }
+            <hr style="border:none;border-top:1px solid var(--indigo-100);margin:0.5rem 0;" />
+            <label class="cluster" style="justify-content:space-between;cursor:pointer;">
+              <span>
+                <strong style="display:block;font-size:0.92rem;">Mode Économiseur de data (3G)</strong>
+                <span class="muted" style="font-size:0.82rem;">Désactive les animations et le préchargement média sur petites connexions.</span>
+              </span>
+              <input type="checkbox" id="data-saver-toggle" ${isDataSaver ? 'checked' : ''} style="width:20px;height:20px;accent-color:var(--coral-600);" />
+            </label>
           </section>
         </div>
+
+        ${renderPwaInstallCard()}
 
         <article class="card card-lavender" id="espace-parent-preview" style="margin-top:1.5rem;">
           <div class="cluster" style="justify-content:space-between;">
@@ -277,5 +297,18 @@ export function bindAccountView(container, store, rerender) {
       window.__darajiForceOnboarding = true;
     }
     rerender();
+  });
+
+  bindPwaInstallCard(container);
+
+  container.querySelector('#clear-all-offline-btn')?.addEventListener('click', () => {
+    store.clearOffline();
+    showToast('Stockage hors ligne nettoyé.');
+    rerender();
+  });
+
+  container.querySelector('#data-saver-toggle')?.addEventListener('change', () => {
+    const active = store.toggleDataSaver();
+    showToast(active ? 'Mode Économiseur de data activé.' : 'Mode Économiseur de data désactivé.');
   });
 }

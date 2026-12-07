@@ -229,6 +229,7 @@ window.addEventListener('beforeinstallprompt', (e) => {
 window.addEventListener('hashchange', renderApp);
 window.addEventListener('DOMContentLoaded', () => {
   applyTheme(getActiveTheme());
+  document.documentElement.dataset.dataSaver = store.getState().dataSaver ? '1' : '0';
   registerOfflineWorker((online) => {
     isOnline = online;
     const badge = document.querySelector('.demo-banner .badge');

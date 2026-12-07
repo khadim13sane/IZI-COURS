@@ -1,6 +1,7 @@
 import { HOME_RESOURCE_HUBS } from '../data/curriculum.js';
 import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
+import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
 
 function getExamCountdownInfo(classId) {
@@ -29,6 +30,10 @@ export function renderHomeView(store) {
     .map((sid) => store.getSubjectById(sid))
     .filter(Boolean);
   const countdown = getExamCountdownInfo(activeClass?.id);
+  const offlineKb = (offlineIds || []).reduce(
+    (sum, id) => sum + store.estimateLessonKb(store.getLessonById(id)),
+    0
+  );
 
   return `
     <section class="hero-section">
@@ -78,28 +83,16 @@ export function renderHomeView(store) {
               <div class="stat-label">Cours intégrés progressivement</div>
             </div>
           </div>
-          <div class="stat-card">
+          <a href="#/compte" class="stat-card" style="text-decoration:none;">
             <div class="stat-icon" aria-hidden="true">${renderIcon('wifi', { size: 22 })}</div>
             <div>
               <div class="stat-value">Lecture hors ligne</div>
-              <div class="stat-label">${offlineIds.length} ressource${offlineIds.length > 1 ? 's' : ''} enregistrée${offlineIds.length > 1 ? 's' : ''}</div>
+              <div class="stat-label">${offlineIds.length} ressource${offlineIds.length > 1 ? 's' : ''} · ~${offlineKb} Ko</div>
             </div>
-          </div>
+          </a>
         </div>
 
-        <div class="pwa-install-banner" id="pwa-install-banner">
-          <div class="cluster" style="gap:0.75rem;">
-            <span class="stat-icon" style="width:38px;height:38px;" aria-hidden="true">${renderIcon('download', { size: 18 })}</span>
-            <div>
-              <strong style="display:block;font-size:0.95rem;">Révise même sans connexion internet</strong>
-              <span class="muted" style="font-size:0.84rem;" id="pwa-install-hint">Installe l’application légère Daraji sur ton écran d’accueil.</span>
-            </div>
-          </div>
-          <button type="button" id="pwa-install-btn" class="btn btn-soft btn-sm">
-            ${renderIcon('download', { size: 15 })}
-            <span>Installer Daraji sur mon téléphone</span>
-          </button>
-        </div>
+        ${renderPwaInstallCard()}
 
         <div class="my-class-strip" id="my-class-strip">
           <div class="my-class-subjects">
@@ -417,6 +410,7 @@ export function renderHomeView(store) {
 
 export function bindHomeEvents(container) {
   bindAnimatedHeadline(container, { startDelayMs: 250 });
+  bindPwaInstallCard(container);
 
   const scrollButtons = [
     { trigger: '#cta-choose-class', target: '#choisis-ta-classe' },
@@ -476,24 +470,5 @@ export function bindHomeEvents(container) {
     });
   });
 
-  // Installation PWA sur téléphone
-  const installBtn = container.querySelector('#pwa-install-btn');
-  const installHint = container.querySelector('#pwa-install-hint');
-  installBtn?.addEventListener('click', async () => {
-    const deferred = typeof window !== 'undefined' ? window.__darajiInstallPrompt : null;
-    if (deferred?.prompt) {
-      deferred.prompt();
-      try {
-        await deferred.userChoice;
-      } catch {
-        // ignore
-      }
-      window.__darajiInstallPrompt = null;
-      return;
-    }
-    if (installHint) {
-      installHint.textContent =
-        'Sur iPhone (Safari) : appuie sur Partager puis « Sur l’écran d’accueil ». Sur Android (Chrome) : menu ⋮ puis « Installer l’application ».';
-    }
-  });
+  // Fin bindHomeEvents
 }

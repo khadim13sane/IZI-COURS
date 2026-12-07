@@ -117,6 +117,7 @@ export function renderLessonView(store, lessonId) {
   const isDone = state.completedLessons.includes(lesson.id);
   const isFav = state.favorites.includes(lesson.id);
   const isOffline = state.offlineIds.includes(lesson.id);
+  const lessonKb = store.estimateLessonKb(lesson);
   const savedScore = state.quizScores[lesson.id];
 
   const subjectLessons = store.getLessonsByFilter({ classId: lesson.classId, subjectId: lesson.subjectId });
@@ -192,7 +193,7 @@ export function renderLessonView(store, lessonId) {
             <div class="cluster">
               <button type="button" class="btn ${isOffline ? 'btn-soft' : 'btn-outline'} btn-sm" id="offline-toggle-btn" aria-pressed="${isOffline}">
                 ${renderIcon(isOffline ? 'check' : 'download', { size: 15 })}
-                <span>${isOffline ? 'Disponible hors ligne' : 'Enregistrer hors ligne'}</span>
+                <span>${isOffline ? 'Disponible hors ligne' : `Enregistrer hors ligne (~${lessonKb} Ko)`}</span>
               </button>
               <button type="button" class="btn ${isFav ? 'btn-coral' : 'btn-outline'} btn-sm" id="favorite-toggle-btn" aria-pressed="${isFav}">
                 ${renderIcon('star', { size: 15, filled: isFav })}
@@ -461,12 +462,13 @@ export function bindLessonView(container, store, lessonId) {
   });
 
   const offlineBtn = container.querySelector('#offline-toggle-btn');
+  const lessonKb = store.estimateLessonKb(lesson);
   offlineBtn?.addEventListener('click', () => {
     const added = store.toggleOffline(lesson.id);
     offlineBtn.className = `btn ${added ? 'btn-soft' : 'btn-outline'} btn-sm`;
-    offlineBtn.innerHTML = `${renderIcon(added ? 'check' : 'download', { size: 15 })} <span>${added ? 'Disponible hors ligne' : 'Enregistrer hors ligne'}</span>`;
+    offlineBtn.innerHTML = `${renderIcon(added ? 'check' : 'download', { size: 15 })} <span>${added ? 'Disponible hors ligne' : `Enregistrer hors ligne (~${lessonKb} Ko)`}</span>`;
     offlineBtn.setAttribute('aria-pressed', String(added));
-    showToast(added ? 'Leçon disponible hors ligne.' : 'Leçon retirée du stockage hors ligne.');
+    showToast(added ? `Leçon disponible hors ligne (~${lessonKb} Ko).` : 'Leçon retirée du stockage hors ligne.');
   });
 
   const favBtn = container.querySelector('#favorite-toggle-btn');
