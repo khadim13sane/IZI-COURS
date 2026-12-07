@@ -18,6 +18,7 @@ import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
 import { renderChallengeView, bindChallengeView } from './views/challengeView.js';
+import { renderTeacherView, bindTeacherView, renderAssignmentView, bindAssignmentView } from './views/teacherView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import { showToast } from './components/toast.js';
 
@@ -65,6 +66,7 @@ function renderFooter() {
             <h3 class="footer-title">Outils &amp; Espace</h3>
             <ul class="footer-links">
               <li><a href="#/compte">Mon compte élève</a></li>
+              <li><a href="#/prof">Espace Prof · Donner un devoir</a></li>
               <li><a href="#/suivi">Tableau de suivi &amp; sources</a></li>
               <li><a href="#/recherche">Rechercher une ressource</a></li>
               <li><a href="#/admin">Administration des contenus</a></li>
@@ -185,6 +187,12 @@ function renderApp() {
   } else if (segments[0] === 'defi') {
     mainHtml = renderChallengeView(store, params);
     bindMain = (c) => bindChallengeView(c, store, params);
+  } else if (segments[0] === 'prof') {
+    mainHtml = renderTeacherView(store, params);
+    bindMain = (c) => bindTeacherView(c, store, params, renderApp);
+  } else if (segments[0] === 'devoir') {
+    mainHtml = renderAssignmentView(store, params);
+    bindMain = (c) => bindAssignmentView(c, store, params);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);

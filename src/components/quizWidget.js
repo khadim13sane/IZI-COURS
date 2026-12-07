@@ -107,11 +107,14 @@ export function renderQuizWidget(lesson, savedScore, store = null) {
               : ''
           }
         </div>
-        ${
-          bestScore !== undefined && bestTotal
-            ? `<span class="badge badge-success" id="quiz-best-badge">Meilleur score : ${bestScore} / ${bestTotal}</span>`
-            : `<span class="badge badge-violet" id="quiz-best-badge">${quickPool.length} question${quickPool.length > 1 ? 's' : ''}</span>`
-        }
+        <div class="cluster">
+          ${
+            bestScore !== undefined && bestTotal
+              ? `<span class="badge badge-success" id="quiz-best-badge">Meilleur score : ${bestScore} / ${bestTotal}</span>`
+              : `<span class="badge badge-violet" id="quiz-best-badge">${quickPool.length} question${quickPool.length > 1 ? 's' : ''}</span>`
+          }
+          <a href="#/prof?lecon=${encodeURIComponent(lesson.id)}" class="btn btn-outline btn-sm" id="quiz-assign-class-btn">Assigner à ma classe</a>
+        </div>
       </div>
 
       <div class="quiz-progress-panel" aria-live="polite">

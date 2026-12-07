@@ -29,6 +29,7 @@ function createDefaultState() {
     offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
     quizScores: {},
     mockExams: [],
+    teacherAssignments: [],
     xp: 0,
     dataSaver: false,
     classes: cloneData(INITIAL_CLASSES),
@@ -76,6 +77,7 @@ class DarajiStore {
         subjects: mergedSubjects,
         lessons: mergedLessons,
         mockExams: Array.isArray(parsed.mockExams) ? parsed.mockExams : [],
+        teacherAssignments: Array.isArray(parsed.teacherAssignments) ? parsed.teacherAssignments : [],
         profile: { ...base.profile, ...(parsed.profile || {}) }
       };
     } catch {
@@ -294,6 +296,50 @@ class DarajiStore {
     }
     this.save();
     return record;
+  }
+
+  saveTeacherAssignment(assignment) {
+    if (!Array.isArray(this.state.teacherAssignments)) {
+      this.state.teacherAssignments = [];
+    }
+    const record = {
+      ...assignment,
+      id: assignment.id || `dev-${Date.now().toString(36)}`,
+      submissions: Array.isArray(assignment.submissions) ? assignment.submissions : [],
+      createdAt: assignment.createdAt || new Date().toISOString()
+    };
+    this.state.teacherAssignments.unshift(record);
+    if (this.state.teacherAssignments.length > 50) {
+      this.state.teacherAssignments = this.state.teacherAssignments.slice(0, 50);
+    }
+    this.save();
+    return record;
+  }
+
+  recordAssignmentSubmission(assignmentMeta, submission) {
+    if (!Array.isArray(this.state.teacherAssignments)) {
+      this.state.teacherAssignments = [];
+    }
+    let target = this.state.teacherAssignments.find((a) => a.id === assignmentMeta.id);
+    if (!target) {
+      target = {
+        ...assignmentMeta,
+        submissions: [],
+        createdAt: new Date().toISOString()
+      };
+      this.state.teacherAssignments.unshift(target);
+    }
+    const already = target.submissions.some(
+      (s) => s.studentName.trim().toLowerCase() === submission.studentName.trim().toLowerCase()
+    );
+    if (!already) {
+      target.submissions.push({
+        ...submission,
+        submittedAt: new Date().toISOString()
+      });
+      this.save();
+    }
+    return target;
   }
 
   updateProfile(patch) {
