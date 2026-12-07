@@ -73,6 +73,7 @@ export function renderSubjectView(store, classId, subjectId) {
   }
 
   const categories = store.getCategories();
+  const quizScores = store.getState().quizScores || {};
   const visibleCategories = categories.filter((cat) => {
     if (cat.id !== 'videos') return true;
     const count = store.countResources(cls.id, subj.id, 'videos');
@@ -308,21 +309,31 @@ export function renderSubjectView(store, classId, subjectId) {
                 </div>
                 <div class="grid grid-2">
                   ${activePlan
-                    .map(
-                      (item) => `
-                    <div style="border:1px solid var(--indigo-100);border-radius:var(--radius-sm);padding:0.85rem;display:flex;justify-content:space-between;align-items:center;gap:0.75rem;">
+                    .map((item) => {
+                      const qStat = item.lessonId ? quizScores[item.lessonId] : null;
+                      const bestS = qStat?.bestScore ?? qStat?.score;
+                      const bestT = qStat?.bestTotal ?? qStat?.total;
+                      return `
+                    <div style="border:1px solid var(--indigo-100);border-radius:var(--radius-sm);padding:0.85rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
                       <div>
                         <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
                         <strong>${escapeHtml(item.title)}</strong>
                       </div>
-                      ${
-                        item.lessonId
-                          ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
-                          : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
-                      }
+                      <div class="cluster">
+                        ${
+                          bestS !== undefined && bestT
+                            ? `<span class="badge badge-success">Quiz : ${bestS}/${bestT}</span>`
+                            : ''
+                        }
+                        ${
+                          item.lessonId
+                            ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
+                            : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
+                        }
+                      </div>
                     </div>
-                  `
-                    )
+                  `;
+                    })
                     .join('')}
                 </div>
               </div>

@@ -57,11 +57,14 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
                     const isDone = state.completedLessons.includes(doc.id);
                     const isFav = state.favorites.includes(doc.id);
                     const isOffline = state.offlineIds.includes(doc.id);
+                    const qStat = state.quizScores?.[doc.id];
+                    const bestS = qStat?.bestScore ?? qStat?.score;
+                    const bestT = qStat?.bestTotal ?? qStat?.total;
                     return `
                       <article class="card card-interactive">
                         <div class="cluster" style="justify-content:space-between;">
-                          <span class="badge badge-demo">Exemple démo</span>
                           <div class="cluster">
+                            ${bestS !== undefined && bestT ? `<span class="badge badge-success">Meilleur quiz : ${bestS}/${bestT}</span>` : ''}
                             ${isDone ? `<span class="badge badge-success">${renderIcon('check', { size: 13 })} Terminé</span>` : ''}
                             ${isOffline ? `<span class="badge badge-indigo">${renderIcon('download', { size: 13 })} Hors ligne</span>` : ''}
                             ${isFav ? `<span class="badge badge-coral">${renderIcon('star', { size: 13, filled: true })} Favori</span>` : ''}

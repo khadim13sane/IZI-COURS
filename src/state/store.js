@@ -218,12 +218,21 @@ class DarajiStore {
   }
 
   saveQuizScore(lessonId, score, total) {
-    this.state.quizScores[lessonId] = {
+    const prev = this.state.quizScores[lessonId];
+    const prevRatio = prev && prev.bestTotal ? (prev.bestScore ?? prev.score ?? 0) / prev.bestTotal : -1;
+    const nextRatio = total > 0 ? score / total : 0;
+    const keepPrev = prev && prevRatio > nextRatio;
+
+    const entry = {
       score,
       total,
+      bestScore: keepPrev ? prev.bestScore ?? prev.score : score,
+      bestTotal: keepPrev ? prev.bestTotal ?? prev.total : total,
       updatedAt: new Date().toISOString()
     };
+    this.state.quizScores[lessonId] = entry;
     this.save();
+    return entry;
   }
 
   updateProfile(patch) {

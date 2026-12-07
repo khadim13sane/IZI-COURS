@@ -287,7 +287,7 @@ export function renderLessonView(store, lessonId) {
                 ? `<section class="lesson-section" id="bloc-quiz">
                     <h2 class="cluster" style="gap:0.5rem;">${renderIcon('quiz', { size: 22 })} <span>Quiz d’auto-évaluation</span></h2>
                     <p class="muted" style="margin-bottom:0.9rem;">Vérifie ta compréhension immédiatement avec le corrigé commenté.</p>
-                    ${renderQuizWidget(lesson, savedScore)}
+                    ${renderQuizWidget(lesson, savedScore, store)}
                   </section>`
                 : ''
             }
