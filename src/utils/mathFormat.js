@@ -128,7 +128,7 @@ function formatPlainMath(escaped) {
   let res = replaceLatexCommandsRecursive(escaped);
 
   // Racines carrées simples déjà écrites avec √(...) (y compris 1 niveau de parenthèses imbriquées comme √((-5)²)) ou √nombre
-  res = res.replace(/√\(([^<>()]+(?:\([^<>()]*\)[^<>()]*)*)\)/g, (_, inner) => {
+  res = res.replace(/√\(([^<>()]*(?:\([^<>()]*\)[^<>()]*)*)\)/g, (_, inner) => {
     const aria = `racine carrée de ${stripTagsForAria(inner)}`;
     return renderSqrtHtml(inner, aria);
   });
