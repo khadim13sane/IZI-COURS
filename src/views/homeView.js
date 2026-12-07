@@ -1,5 +1,6 @@
 import { HOME_RESOURCE_HUBS } from '../data/curriculum.js';
 import { renderIcon } from '../components/icons.js';
+import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { escapeHtml } from '../utils/dom.js';
 
 export function renderHomeView(store) {
@@ -15,7 +16,7 @@ export function renderHomeView(store) {
               <span class="badge badge-violet">Collège et Lycée · Sénégal</span>
               <span class="badge badge-coral">Conforme au programme officiel · Sénégal</span>
             </div>
-            <h1>Daraji : révise tes cours et progresse à ton rythme</h1>
+            ${renderAnimatedHeadline()}
             <p class="hero-subtitle">
               Retrouve tes leçons de la 6ème à la Terminale, des exercices corrigés étape par étape et des quiz d’entraînement dans un espace clair, adapté au mobile et enrichi progressivement.
             </p>
@@ -362,6 +363,8 @@ export function renderHomeView(store) {
 }
 
 export function bindHomeEvents(container) {
+  bindAnimatedHeadline(container, { startDelayMs: 250 });
+
   const scrollButtons = [
     { trigger: '#cta-choose-class', target: '#choisis-ta-classe' },
     { trigger: '#cta-discover-journey', target: '#bloc-parcours' }

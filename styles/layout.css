@@ -31,6 +31,115 @@
 .brand-emblem {
   flex-shrink: 0;
   display: block;
+  transform-origin: center;
+}
+
+.brand-emblem.is-animating {
+  animation: darajiFrameIn 350ms cubic-bezier(0.22, 1.25, 0.36, 1) both;
+}
+
+.brand-emblem.is-animating .brand-bar-1 {
+  animation: darajiBarSlide 380ms cubic-bezier(0.22, 1.28, 0.36, 1) 80ms both;
+}
+
+.brand-emblem.is-animating .brand-bar-2 {
+  animation: darajiBarSlide 380ms cubic-bezier(0.22, 1.28, 0.36, 1) 160ms both;
+}
+
+.brand-emblem.is-animating .brand-bar-3 {
+  animation: darajiBarSlide 380ms cubic-bezier(0.22, 1.28, 0.36, 1) 240ms both;
+}
+
+.brand-emblem.is-animating .brand-dot {
+  animation: darajiDotPop 320ms cubic-bezier(0.22, 1.28, 0.36, 1) 320ms both;
+}
+
+.brand-shimmer {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.brand-emblem.is-animating .brand-shimmer {
+  animation: darajiShimmer 680ms ease-out 420ms 1 both;
+}
+
+.brand-link:hover .brand-shimmer,
+.brand-link.is-tapped .brand-shimmer {
+  animation: darajiShimmer 650ms ease-out 0ms 1 both;
+}
+
+.brand-link.is-tapped .brand-emblem {
+  animation: darajiLogoTap 340ms cubic-bezier(0.22, 1.25, 0.36, 1);
+}
+
+@keyframes darajiFrameIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes darajiBarSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes darajiDotPop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes darajiShimmer {
+  0% {
+    opacity: 0;
+    transform: translateX(-16px) skewX(-22deg);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(64px) skewX(-22deg);
+  }
+}
+
+@keyframes darajiLogoTap {
+  0% {
+    transform: scale(0.95);
+  }
+  55% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-emblem.is-animating,
+  .brand-emblem.is-animating .brand-bar,
+  .brand-emblem.is-animating .brand-dot,
+  .brand-emblem.is-animating .brand-shimmer,
+  .brand-link:hover .brand-shimmer,
+  .brand-link.is-tapped .brand-emblem {
+    animation: none !important;
+  }
 }
 
 .brand-text {
