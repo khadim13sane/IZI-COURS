@@ -5,7 +5,7 @@ import { renderDiagram } from '../components/diagrams.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
-import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
+import { formatMathInline, formatExerciseContent, formatFormulaBox } from '../utils/mathFormat.js';
 
 const DEFAULT_EXERCISES_PER_PAGE = 10;
 const exerciseUiStateByLesson = new Map();
@@ -118,6 +118,12 @@ export function renderLessonView(store, lessonId) {
   const isOffline = state.offlineIds.includes(lesson.id);
   const savedScore = state.quizScores[lesson.id];
 
+  const subjectLessons = store.getLessonsByFilter({ classId: lesson.classId, subjectId: lesson.subjectId });
+  const chapterPos = subjectLessons.findIndex((l) => l.id === lesson.id);
+  const chapterNum = chapterPos >= 0 ? chapterPos + 1 : 1;
+  const totalSubjectChapters = subjectLessons.length || 1;
+  const nextLesson = chapterPos >= 0 && chapterPos + 1 < subjectLessons.length ? subjectLessons[chapterPos + 1] : null;
+
   const tocItems = [
     { id: 'bloc-objectifs', label: 'Objectifs & prérequis' },
     ...(lesson.sections || []).map((sec) => ({ id: sec.id, label: sec.title })),
@@ -208,7 +214,9 @@ export function renderLessonView(store, lessonId) {
                 <span class="badge badge-coral">${escapeHtml(cat?.name || lesson.categoryId)}</span>
                 <span class="badge badge-demo">Contenu fictif de démonstration</span>
               </div>
-              <p class="muted" style="font-weight:700;font-size:0.9rem;">${escapeHtml(lesson.chapter)} · Durée estimée : ${escapeHtml(lesson.duration || '25 min')}</p>
+              <p class="muted" style="font-weight:700;font-size:0.9rem;">
+                Chapitre ${chapterNum} / ${totalSubjectChapters} · Programme officiel ${escapeHtml(cls?.name || lesson.classId)} · ${escapeHtml(lesson.duration || '25 min')}
+              </p>
               <h1>${escapeHtml(lesson.title)}</h1>
               <p style="font-size:1.05em;color:var(--indigo-700);">${escapeHtml(lesson.description)}</p>
               <div class="cluster" style="margin-top:0.4rem;" role="navigation" aria-label="Ressources liées à cette leçon">
@@ -255,10 +263,33 @@ export function renderLessonView(store, lessonId) {
                 (sec) => `
               <section class="lesson-section" id="${escapeHtml(sec.id)}">
                 <h2>${escapeHtml(sec.title)}</h2>
+                ${
+                  sec.video?.url
+                    ? `<div class="section-video-wrap">
+                        <div class="cluster" style="justify-content:space-between;margin-bottom:0.45rem;">
+                          <strong class="cluster" style="font-size:0.88rem;gap:0.4rem;">${renderIcon('video', { size: 16 })} <span>${escapeHtml(sec.video.title || 'Capsule vidéo du chapitre')}</span></strong>
+                          ${sec.video.duration ? `<span class="badge badge-violet">${escapeHtml(sec.video.duration)}</span>` : ''}
+                        </div>
+                        ${
+                          /youtube\.com|youtu\.be/i.test(sec.video.url)
+                            ? `<div class="video-frame-16x9"><iframe src="${escapeHtml(sec.video.url)}" title="${escapeHtml(sec.video.title || sec.title)}" loading="lazy" allowfullscreen></iframe></div>`
+                            : `<video class="section-video-player" controls preload="metadata" src="${escapeHtml(sec.video.url)}"></video>`
+                        }
+                      </div>`
+                    : ''
+                }
+                ${
+                  sec.image?.src
+                    ? `<figure class="section-figure">
+                        <img src="${escapeHtml(sec.image.src)}" alt="${escapeHtml(sec.image.alt || sec.title)}" loading="lazy" />
+                        ${sec.image.caption ? `<figcaption class="muted">${escapeHtml(sec.image.caption)}</figcaption>` : ''}
+                      </figure>`
+                    : ''
+                }
                 <div class="stack-sm" style="margin-top:0.75rem;">
                   ${(sec.paragraphs || []).map((p) => `<p>${nl2br(p)}</p>`).join('')}
                 </div>
-                ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formule clé">${formatMathInline(sec.formula)}</div>` : ''}
+                ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}
                 ${
                   sec.table
@@ -346,6 +377,27 @@ export function renderLessonView(store, lessonId) {
                 </div>
               </div>
             </section>
+
+            <section class="lesson-footer-nav" aria-label="Validation et leçon suivante">
+              <div class="lesson-complete-bar">
+                <div>
+                  <strong>Tu as fini ce chapitre ?</strong>
+                  <p class="muted" style="font-size:0.88rem;">Enregistre ta progression pour suivre ton avancement dans le programme.</p>
+                </div>
+                <button type="button" class="btn ${isDone ? 'btn-soft' : 'btn-primary'}" id="complete-bottom-btn" aria-pressed="${isDone}">
+                  ${renderIcon('check', { size: 16 })}
+                  <span>${isDone ? '✓ Leçon terminée' : 'Marquer comme terminé ✓'}</span>
+                </button>
+              </div>
+              ${
+                nextLesson
+                  ? `<a href="#/lecon/${encodeURIComponent(nextLesson.id)}" class="card card-interactive next-lesson-card">
+                      <span class="muted" style="font-size:0.8rem;font-weight:700;">Chapitre suivant (${chapterNum + 1} / ${totalSubjectChapters})</span>
+                      <strong style="font-size:1.05rem;color:var(--indigo-900);">Leçon suivante → ${escapeHtml(nextLesson.title)}</strong>
+                    </a>`
+                  : ''
+              }
+            </section>
           </article>
         </div>
       </div>
@@ -418,13 +470,26 @@ export function bindLessonView(container, store, lessonId) {
   });
 
   const completeBtn = container.querySelector('#complete-toggle-btn');
-  completeBtn?.addEventListener('click', () => {
+  const completeBottomBtn = container.querySelector('#complete-bottom-btn');
+  const syncCompleteButtons = (added) => {
+    if (completeBtn) {
+      completeBtn.className = `btn ${added ? 'btn-soft' : 'btn-indigo'} btn-sm`;
+      completeBtn.innerHTML = `${renderIcon('check', { size: 15 })} <span>${added ? 'Terminé' : 'Marquer terminé'}</span>`;
+      completeBtn.setAttribute('aria-pressed', String(added));
+    }
+    if (completeBottomBtn) {
+      completeBottomBtn.className = `btn ${added ? 'btn-soft' : 'btn-primary'}`;
+      completeBottomBtn.innerHTML = `${renderIcon('check', { size: 16 })} <span>${added ? '✓ Leçon terminée' : 'Marquer comme terminé ✓'}</span>`;
+      completeBottomBtn.setAttribute('aria-pressed', String(added));
+    }
+  };
+  const handleToggleComplete = () => {
     const added = store.toggleCompleted(lesson.id);
-    completeBtn.className = `btn ${added ? 'btn-soft' : 'btn-indigo'} btn-sm`;
-    completeBtn.innerHTML = `${renderIcon('check', { size: 15 })} <span>${added ? 'Terminé' : 'Marquer terminé'}</span>`;
-    completeBtn.setAttribute('aria-pressed', String(added));
+    syncCompleteButtons(added);
     showToast(added ? 'Bravo ! Leçon marquée comme terminée.' : 'Statut « terminé » retiré.');
-  });
+  };
+  completeBtn?.addEventListener('click', handleToggleComplete);
+  completeBottomBtn?.addEventListener('click', handleToggleComplete);
 
   container.querySelector('#lesson-share-btn')?.addEventListener('click', () => {
     shareCurrentPage({

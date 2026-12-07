@@ -73,7 +73,9 @@ export function renderSubjectView(store, classId, subjectId) {
   }
 
   const categories = store.getCategories();
-  const quizScores = store.getState().quizScores || {};
+  const state = store.getState();
+  const quizScores = state.quizScores || {};
+  const completedLessons = state.completedLessons || [];
   const visibleCategories = categories.filter((cat) => {
     if (cat.id !== 'videos') return true;
     const count = store.countResources(cls.id, subj.id, 'videos');
@@ -313,23 +315,34 @@ export function renderSubjectView(store, classId, subjectId) {
                       const qStat = item.lessonId ? quizScores[item.lessonId] : null;
                       const bestS = qStat?.bestScore ?? qStat?.score;
                       const bestT = qStat?.bestTotal ?? qStat?.total;
+                      const isDone = item.lessonId ? completedLessons.includes(item.lessonId) : false;
+                      const isInProgress = !isDone && Boolean(qStat);
+                      const statusLabel = isDone ? '✓ Terminé' : isInProgress ? 'En cours' : 'À faire';
+                      const statusClass = isDone ? 'badge-success' : isInProgress ? 'badge-coral' : 'badge-indigo';
+                      const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
                       return `
-                    <div style="border:1px solid var(--indigo-100);border-radius:var(--radius-sm);padding:0.85rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
-                      <div>
-                        <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
-                        <strong>${escapeHtml(item.title)}</strong>
+                    <div class="subject-lesson-row">
+                      <div class="subject-lesson-top">
+                        <div>
+                          <div class="muted" style="font-size:0.8rem;font-weight:700;">Leçon ${item.order} · ${escapeHtml(item.duration)}</div>
+                          <strong>${escapeHtml(item.title)}</strong>
+                        </div>
+                        <div class="cluster">
+                          <span class="badge ${statusClass}">${statusLabel}</span>
+                          ${
+                            bestS !== undefined && bestT
+                              ? `<span class="badge badge-violet">Quiz : ${bestS}/${bestT}</span>`
+                              : ''
+                          }
+                          ${
+                            item.lessonId
+                              ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
+                              : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
+                          }
+                        </div>
                       </div>
-                      <div class="cluster">
-                        ${
-                          bestS !== undefined && bestT
-                            ? `<span class="badge badge-success">Quiz : ${bestS}/${bestT}</span>`
-                            : ''
-                        }
-                        ${
-                          item.lessonId
-                            ? `<a href="#/lecon/${encodeURIComponent(item.lessonId)}" class="btn btn-primary btn-sm">Ouvrir</a>`
-                            : `<span class="badge badge-demo">${escapeHtml(item.status)}</span>`
-                        }
+                      <div class="lesson-mini-progress" aria-label="Progression : ${progressPct}%">
+                        <div class="lesson-mini-progress-fill" style="width:${progressPct}%;"></div>
                       </div>
                     </div>
                   `;

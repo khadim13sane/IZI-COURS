@@ -1,10 +1,25 @@
 /**
- * Formateur mathématique léger, accessible et hors-ligne pour Daraji.
- * Rendu type « feuille d'examen » : fractions empilées, radicaux SVG extensibles,
- * intégrales et limites empilées, vecteurs fléchés, chapeaux d'angles, lettres grecques et fonctions nettes.
+ * Formateur mathématique hybride (KaTeX si disponible + moteur hors-ligne Daraji).
+ * Gère les fractions empilées, radicaux SVG extensibles, intégrales, limites,
+ * vecteurs, lettres grecques et formules sur lignes séparées sans coupure.
  */
 
 import { escapeHtml } from './dom.js';
+
+function tryRenderKatex(latex, displayMode = false) {
+  if (typeof window !== 'undefined' && window.katex?.renderToString) {
+    try {
+      return window.katex.renderToString(latex, {
+        displayMode,
+        throwOnError: false,
+        strict: false
+      });
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
 
 function findMatchingBrace(str, openIndex) {
   let depth = 0;
@@ -257,15 +272,48 @@ export function formatMathInline(text) {
   const raw = String(text ?? '');
   const escaped = escapeHtml(raw);
   const normalized = escaped
-    .replace(/\\\((.+?)\\\)/g, (_, expr) => `<span class="math-inline">${formatPlainMath(expr)}</span>`)
-    .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, (_, expr) => `<span class="math-inline">${formatPlainMath(expr)}</span>`);
-  // Traite aussi les expressions simples restantes hors spans déjà construits
+    .replace(/\\\((.+?)\\\)/g, (_, expr) => {
+      const rawExpr = expr
+        .replace(/&amp;/g, '&')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'");
+      const katexHtml = tryRenderKatex(rawExpr, false);
+      return `<span class="math-inline">${katexHtml || formatPlainMath(expr)}</span>`;
+    })
+    .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, (_, expr) => {
+      const rawExpr = expr
+        .replace(/&amp;/g, '&')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'");
+      const katexHtml = tryRenderKatex(rawExpr, false);
+      return `<span class="math-inline">${katexHtml || formatPlainMath(expr)}</span>`;
+    });
   if (!normalized.includes('class="math-inline"')) {
     return formatPlainMath(normalized);
   }
   return normalized.replace(/(^|<\/span>)([^<]+)(?=<span class="math-inline">|$)/g, (_, lead, chunk) => {
     return `${lead}${formatPlainMath(chunk)}`;
   });
+}
+
+/**
+ * Formate un encadré de formules clés (ex. "a | b | c") en plaçant chaque
+ * formule sur sa propre ligne non coupée, défilable horizontalement sur mobile.
+ */
+export function formatFormulaBox(formulaText) {
+  const raw = String(formulaText ?? '').trim();
+  if (!raw) return '';
+  const items = raw
+    .split(/\s*\|\s*/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return items
+    .map((item) => `<div class="formula-item">${formatMathInline(item)}</div>`)
+    .join('');
 }
 
 /**
@@ -299,7 +347,8 @@ export function formatExerciseContent(text) {
   return parts
     .map((part) => {
       if (part.type === 'block') {
-        const formatted = formatPlainMath(escapeHtml(part.value));
+        const katexHtml = tryRenderKatex(part.value, true);
+        const formatted = katexHtml || formatPlainMath(escapeHtml(part.value));
         return `<div class="math-block" role="math" aria-label="${escapeHtml(part.value)}">${formatted}</div>`;
       }
       const lines = part.value
