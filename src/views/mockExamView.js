@@ -2,7 +2,7 @@ import { ANNALES_PAPERS } from '../data/annales.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
-import { escapeHtml } from '../utils/dom.js';
+import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { formatExerciseContent } from '../utils/mathFormat.js';
 
 let mockExamTimerId = null;
@@ -350,8 +350,8 @@ function renderRunningPhase(session, paper) {
                   </div>
 
                   ${
-                    resp.photoDataUrl
-                      ? `<img src="${resp.photoDataUrl}" alt="Photo du brouillon pour l'exercice ${idx + 1}" class="mock-exam-draft-preview" />`
+                    sanitizeImageDataUrl(resp.photoDataUrl)
+                      ? `<img src="${escapeHtml(sanitizeImageDataUrl(resp.photoDataUrl))}" alt="Photo du brouillon pour l'exercice ${idx + 1}" class="mock-exam-draft-preview" />`
                       : ''
                   }
                 </div>
@@ -442,7 +442,7 @@ function renderReviewPhase(session, paper) {
                     ? `<div class="callout callout-info" style="font-size:0.9rem;">
                         <strong>Ta copie :</strong>
                         ${resp.text ? `<div style="margin-top:0.3rem;white-space:pre-wrap;">${escapeHtml(resp.text)}</div>` : ''}
-                        ${resp.photoDataUrl ? `<img src="${resp.photoDataUrl}" alt="Brouillon exercice ${idx + 1}" class="mock-exam-draft-preview" style="margin-top:0.5rem;" />` : ''}
+                        ${sanitizeImageDataUrl(resp.photoDataUrl) ? `<img src="${escapeHtml(sanitizeImageDataUrl(resp.photoDataUrl))}" alt="Brouillon exercice ${idx + 1}" class="mock-exam-draft-preview" style="margin-top:0.5rem;" />` : ''}
                       </div>`
                     : ''
                 }
@@ -687,12 +687,23 @@ export function bindMockExamView(container, store, params = {}, rerender = () =>
       input.addEventListener('change', () => {
         const file = input.files?.[0];
         if (!file) return;
+        const check = validateImageFile(file);
+        if (!check.ok) {
+          input.value = '';
+          showToast(check.error);
+          return;
+        }
         const exId = input.dataset.exPhoto;
         const reader = new FileReader();
         reader.onload = () => {
+          const safeUrl = sanitizeImageDataUrl(String(reader.result || ''));
+          if (!safeUrl) {
+            showToast('Image invalide.');
+            return;
+          }
           activeSession.responses[exId] = {
             ...(activeSession.responses[exId] || {}),
-            photoDataUrl: String(reader.result || ''),
+            photoDataUrl: safeUrl,
             photoName: file.name
           };
           rerender();

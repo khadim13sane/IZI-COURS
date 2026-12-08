@@ -18,34 +18,55 @@ const SUBJECT_ICON_CHOICES = [
   { key: 'philosophy', label: 'Philosophie' }
 ];
 
-const ADMIN_STORAGE_KEY = 'daraji_is_admin';
-let memoryAdminFlag = false;
+const ADMIN_SESSION_KEY = 'daraji_admin_session_v2';
+const ADMIN_PIN_HASH_KEY = 'daraji_admin_pin_hash_v1';
+const MAX_PIN_ATTEMPTS = 5;
+const LOCKOUT_MS = 30 * 1000;
 
-export function getExpectedAdminPin() {
-  if (typeof window !== 'undefined' && window.__DARAJI_ADMIN_PIN) {
-    return String(window.__DARAJI_ADMIN_PIN);
-  }
+let memoryAdminFlag = false;
+let failedPinAttempts = 0;
+let pinLockedUntil = 0;
+
+function getStoredPinHash() {
   try {
-    if (typeof import.meta !== 'undefined' && import.meta.env?.VITE_ADMIN_PIN) {
-      return String(import.meta.env.VITE_ADMIN_PIN);
+    if (typeof localStorage !== 'undefined') {
+      return localStorage.getItem(ADMIN_PIN_HASH_KEY) || '';
     }
   } catch {
-    // ignore env lookup errors
+    // ignore
   }
-  return '2026';
+  return '';
+}
+
+function saveStoredPinHash(hash) {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(ADMIN_PIN_HASH_KEY, hash);
+    }
+  } catch {
+    // ignore
+  }
+}
+
+export async function hashAdminPin(pin) {
+  const salted = `daraji-admin-salt-v1:${String(pin || '')}`;
+  if (typeof crypto !== 'undefined' && crypto.subtle && typeof TextEncoder !== 'undefined') {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(salted));
+    return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  // Fallback déterministe si WebCrypto est indisponible (environnement de test)
+  let h = 2166136261;
+  for (let i = 0; i < salted.length; i += 1) {
+    h ^= salted.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return `fnv1a:${(h >>> 0).toString(16)}`;
 }
 
 export function isAdminMode() {
   if (memoryAdminFlag) return true;
   try {
-    if (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(ADMIN_STORAGE_KEY) === '1') {
-      return true;
-    }
-  } catch {
-    // ignore
-  }
-  try {
-    if (typeof localStorage !== 'undefined' && localStorage.getItem(ADMIN_STORAGE_KEY) === '1') {
+    if (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(ADMIN_SESSION_KEY) === '1') {
       return true;
     }
   } catch {
@@ -56,19 +77,14 @@ export function isAdminMode() {
 
 export function setAdminMode(active) {
   memoryAdminFlag = Boolean(active);
-  const val = active ? '1' : '';
   try {
     if (typeof sessionStorage !== 'undefined') {
-      if (active) sessionStorage.setItem(ADMIN_STORAGE_KEY, val);
-      else sessionStorage.removeItem(ADMIN_STORAGE_KEY);
+      if (active) sessionStorage.setItem(ADMIN_SESSION_KEY, '1');
+      else sessionStorage.removeItem(ADMIN_SESSION_KEY);
     }
-  } catch {
-    // ignore
-  }
-  try {
+    // Nettoyage de l'ancienne clé localStorage non sécurisée
     if (typeof localStorage !== 'undefined') {
-      if (active) localStorage.setItem(ADMIN_STORAGE_KEY, val);
-      else localStorage.removeItem(ADMIN_STORAGE_KEY);
+      localStorage.removeItem('daraji_is_admin');
     }
   } catch {
     // ignore
@@ -77,6 +93,10 @@ export function setAdminMode(active) {
 
 export function renderAdminView(store) {
   if (!isAdminMode()) {
+    const hasBackendAuth = Boolean(typeof window !== 'undefined' && window.__DARAJI_ADMIN_AUTH_URL);
+    const hasLocalPin = Boolean(getStoredPinHash());
+    const isSetupMode = !hasBackendAuth && !hasLocalPin;
+
     return `
       <div class="container">
         ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }])}
@@ -85,17 +105,21 @@ export function renderAdminView(store) {
             <div class="cluster">
               <span class="badge badge-violet">Accès réservé</span>
             </div>
-            <h1>Espace Administration</h1>
+            <h1>${isSetupMode ? 'Configurer le PIN Admin local' : 'Espace Administration'}</h1>
             <p class="muted" style="font-size:0.92rem;">
-              Entre le code PIN administrateur pour gérer les contenus et la section « À la une ».
+              ${
+                isSetupMode
+                  ? 'Aucun PIN n’est codé en dur. Définis ton code PIN personnel (6 caractères minimum) pour verrouiller cet espace sur ce navigateur.'
+                  : 'Entre ton code PIN administrateur pour gérer les contenus et la section « À la une ».'
+              }
             </p>
-            <form id="admin-pin-form" class="stack-sm">
+            <form id="admin-pin-form" data-mode="${isSetupMode ? 'setup' : 'login'}" class="stack-sm">
               <div class="form-field">
-                <label for="admin-pin-input">Code PIN</label>
+                <label for="admin-pin-input">${isSetupMode ? 'Nouveau code PIN (6+ caractères)' : 'Code PIN'}</label>
                 <input
                   id="admin-pin-input"
                   type="password"
-                  inputmode="numeric"
+                  minlength="6"
                   class="input"
                   required
                   placeholder="Code PIN..."
@@ -103,7 +127,9 @@ export function renderAdminView(store) {
                 />
               </div>
               <div class="cluster">
-                <button type="submit" id="admin-pin-submit" class="btn btn-primary">Déverrouiller</button>
+                <button type="submit" id="admin-pin-submit" class="btn btn-primary">
+                  ${isSetupMode ? 'Enregistrer et ouvrir' : 'Déverrouiller'}
+                </button>
                 <a href="#/" class="btn btn-outline btn-sm">Retour à l’accueil</a>
               </div>
             </form>
@@ -394,17 +420,75 @@ export function renderAdminView(store) {
 export function bindAdminView(container, store, rerender) {
   const pinForm = container.querySelector('#admin-pin-form');
   if (pinForm) {
-    pinForm.addEventListener('submit', (e) => {
+    pinForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const now = Date.now();
+      if (now < pinLockedUntil) {
+        const secs = Math.ceil((pinLockedUntil - now) / 1000);
+        showToast(`Trop d’essais. Réessaie dans ${secs} s.`);
+        return;
+      }
+
       const input = container.querySelector('#admin-pin-input');
       const val = (input?.value || '').trim();
-      if (val && val === getExpectedAdminPin()) {
-        setAdminMode(true);
-        showToast('Mode Admin activé sur ce navigateur.');
-        rerender();
-      } else {
-        showToast('Code PIN incorrect.');
+      if (val.length < 6) {
+        showToast('Le code PIN doit contenir au moins 6 caractères.');
         input?.focus();
+        return;
+      }
+
+      const mode = pinForm.dataset.mode;
+      const backendUrl = typeof window !== 'undefined' ? window.__DARAJI_ADMIN_AUTH_URL : '';
+
+      if (backendUrl) {
+        try {
+          const res = await fetch(backendUrl, {
+            method: 'POST',
+            credentials: 'include',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ pin: val })
+          });
+          if (res.ok) {
+            failedPinAttempts = 0;
+            setAdminMode(true);
+            showToast('Session Admin activée.');
+            rerender();
+            return;
+          }
+        } catch {
+          showToast('Service d’authentification indisponible.');
+          return;
+        }
+      } else if (mode === 'setup') {
+        const hashed = await hashAdminPin(val);
+        saveStoredPinHash(hashed);
+        failedPinAttempts = 0;
+        setAdminMode(true);
+        showToast('PIN Admin enregistré (session active pour cet onglet).');
+        rerender();
+        return;
+      } else {
+        const hashed = await hashAdminPin(val);
+        if (hashed && hashed === getStoredPinHash()) {
+          failedPinAttempts = 0;
+          setAdminMode(true);
+          showToast('Mode Admin activé pour cette session.');
+          rerender();
+          return;
+        }
+      }
+
+      failedPinAttempts += 1;
+      if (failedPinAttempts >= MAX_PIN_ATTEMPTS) {
+        pinLockedUntil = Date.now() + LOCKOUT_MS;
+        failedPinAttempts = 0;
+        showToast('Trop de tentatives échouées. Verrouillé pendant 30 s.');
+      } else {
+        showToast(`Code PIN incorrect (${MAX_PIN_ATTEMPTS - failedPinAttempts} essai(s) restant(s)).`);
+      }
+      if (input) {
+        input.value = '';
+        input.focus();
       }
     });
     return;

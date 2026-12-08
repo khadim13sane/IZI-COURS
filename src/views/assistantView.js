@@ -5,7 +5,7 @@ import {
 } from '../components/assistantDrawer.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
-import { escapeHtml } from '../utils/dom.js';
+import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 
 const THREADS_KEY = 'daraji_assistant_threads_v1';
 const CREDITS_KEY = 'daraji_assistant_credits_v1';
@@ -371,9 +371,20 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
   photoInput?.addEventListener('change', () => {
     const file = photoInput.files?.[0];
     if (!file) return;
+    const check = validateImageFile(file);
+    if (!check.ok) {
+      photoInput.value = '';
+      showToast(check.error);
+      return;
+    }
     const reader = new FileReader();
     reader.onload = () => {
-      pendingImageUrl = String(reader.result || '');
+      const safeUrl = sanitizeImageDataUrl(String(reader.result || ''));
+      if (!safeUrl) {
+        showToast('Image invalide.');
+        return;
+      }
+      pendingImageUrl = safeUrl;
       if (photoThumb) photoThumb.src = pendingImageUrl;
       if (photoPreview) photoPreview.hidden = false;
     };

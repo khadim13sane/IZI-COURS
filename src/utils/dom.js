@@ -15,6 +15,28 @@ export function nl2br(value) {
   return escapeHtml(value).replace(/\n/g, '<br>');
 }
 
+const ALLOWED_IMAGE_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
+const MAX_IMAGE_FILE_BYTES = 5 * 1024 * 1024; // 5 Mo
+
+export function validateImageFile(file) {
+  if (!file) return { ok: false, error: 'Aucun fichier sélectionné.' };
+  if (!ALLOWED_IMAGE_MIME_TYPES.has(file.type)) {
+    return { ok: false, error: 'Format non autorisé. Utilise une image JPEG, PNG ou WebP.' };
+  }
+  if (Number(file.size) > MAX_IMAGE_FILE_BYTES) {
+    return { ok: false, error: 'Image trop lourde (maximum 5 Mo).' };
+  }
+  return { ok: true, error: '' };
+}
+
+export function sanitizeImageDataUrl(url) {
+  const raw = String(url || '');
+  if (/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/i.test(raw)) {
+    return raw;
+  }
+  return '';
+}
+
 export async function shareCurrentPage({ title, text, url, onSuccess }) {
   const shareUrl = url || window.location.href;
   const shareTitle = title || 'Daraji — Ressource scolaire';

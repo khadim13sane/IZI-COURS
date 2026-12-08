@@ -2,7 +2,7 @@ import { getTdDocument } from '../data/tdData.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
-import { escapeHtml, shareCurrentPage } from '../utils/dom.js';
+import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 
 const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
@@ -586,6 +586,12 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
     input.addEventListener('change', () => {
       const file = input.files?.[0];
       if (!file) return;
+      const check = validateImageFile(file);
+      if (!check.ok) {
+        input.value = '';
+        showToast(check.error);
+        return;
+      }
       const num = Number(input.dataset.tdEffortPhoto);
       const prog = loadTdProgress(tdKey);
       prog.drafts[num] = { ...(prog.drafts[num] || {}), photoName: file.name, onPaper: true };
