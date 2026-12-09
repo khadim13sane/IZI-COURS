@@ -7,6 +7,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { getAccessToken } from '../lib/supabase.js';
+import { isAdminBypassActive } from './adminView.js';
 
 const THREADS_KEY = 'daraji_assistant_threads_v1';
 const CREDITS_KEY = 'daraji_assistant_credits_v1';
@@ -86,8 +87,9 @@ export function renderAssistantPageView(store, params = {}) {
   const threads = loadRecentThreads();
   const activeThread = threads.find((t) => t.id === activeThreadId) || null;
   const messages = activeThread?.messages || [];
-  const credits = getRemainingCredits();
-  const creditPct = Math.round((credits / MAX_FREE_CREDITS) * 100);
+  const adminUnlimited = isAdminBypassActive();
+  const credits = adminUnlimited ? MAX_FREE_CREDITS : getRemainingCredits();
+  const creditPct = adminUnlimited ? 100 : Math.round((credits / MAX_FREE_CREDITS) * 100);
   const prefillPrompt = params.prompt || '';
 
   return `
@@ -160,12 +162,16 @@ export function renderAssistantPageView(store, params = {}) {
                   <span>Mode Coach</span>
                 </label>
                 <div class="assistant-credits-box" aria-label="Crédits restants">
-                  <span class="assistant-credits-label" id="assistant-credits-label">${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}</span>
+                  <span class="assistant-credits-label" id="assistant-credits-label">${adminUnlimited ? 'Mode Admin · Illimité' : `${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}`}</span>
                   <div class="assistant-credits-track">
                     <div class="assistant-credits-fill" id="assistant-credits-fill" style="width:${creditPct}%;"></div>
                   </div>
                 </div>
-                <a href="#/?ancre=bloc-tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>
+                ${
+                  adminUnlimited
+                    ? '<span class="badge badge-violet">Pass Admin</span>'
+                    : '<a href="#/?ancre=bloc-tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>'
+                }
               </div>
             </header>
 
@@ -384,7 +390,9 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
         coachMode,
         hasImage: Boolean(imageUrl)
       });
-      consumeCredit();
+      if (!isAdminBypassActive()) {
+        consumeCredit();
+      }
     }
 
     thread.messages.push({ role: 'bot', text: reply });

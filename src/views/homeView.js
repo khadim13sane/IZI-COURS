@@ -3,7 +3,7 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
-import { isAdminMode } from './adminView.js';
+import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { getAccessToken } from '../lib/supabase.js';
 
@@ -381,7 +381,10 @@ export function renderHomeView(store) {
           <article class="card pricing-card pricing-card-featured">
             <div class="pricing-card-header">
               <div class="stack-sm">
-                <span class="badge badge-coral" style="align-self:flex-start;">Recommandé · BFEM &amp; Bac</span>
+                <div class="cluster">
+                  <span class="badge badge-coral" style="align-self:flex-start;">Recommandé · BFEM &amp; Bac</span>
+                  ${isAdminBypassActive() ? '<span class="badge badge-success">Actif (Mode Admin)</span>' : ''}
+                </div>
                 <h3>Pass Daraji</h3>
                 <p class="muted">Tout débloquer sans engagement ni renouvellement automatique.</p>
               </div>

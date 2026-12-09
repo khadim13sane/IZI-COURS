@@ -9,6 +9,7 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
+import { isAdminBypassActive } from './adminView.js';
 
 const ANNALES_DISS_STORAGE_KEY = 'daraji_annales_diss_v1';
 let memoryAnnalesDissState = {};
@@ -343,7 +344,8 @@ function renderQuotesTab(classQuotes) {
 function renderAnnaleDetailCard(item, classMeta) {
   const savedAll = loadAnnalesDissState();
   const saved = savedAll[item.id] || { unlocked: false, draft: '', onPaper: false };
-  const isUnlocked = Boolean(saved.unlocked);
+  const adminBypass = isAdminBypassActive();
+  const isUnlocked = Boolean(saved.unlocked) || adminBypass;
 
   return `
     <div class="stack-md" id="annale-diss-detail" data-annale-id="${escapeHtml(item.id)}">
@@ -631,7 +633,7 @@ function renderAnnalesDissTab(classAnnales, classMeta) {
       <div class="grid grid-2" id="methodo-annales-grid">
         ${filtered
           .map((item) => {
-            const isUnlocked = Boolean(savedAll[item.id]?.unlocked);
+            const isUnlocked = Boolean(savedAll[item.id]?.unlocked) || isAdminBypassActive();
             return `
               <article class="card card-interactive stack-sm" data-annale-card="${escapeHtml(item.id)}">
                 <div class="cluster" style="justify-content:space-between;">

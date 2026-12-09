@@ -19,13 +19,27 @@ const SUBJECT_ICON_CHOICES = [
 ];
 
 const ADMIN_SESSION_KEY = 'daraji_admin_session_v2';
+const ADMIN_UNLOCK_ALL_KEY = 'daraji_admin_unlock_all_v1';
 const ADMIN_PIN_HASH_KEY = 'daraji_admin_pin_hash_v1';
+const DEFAULT_LOCAL_ADMIN_PIN = '2026';
 const MAX_PIN_ATTEMPTS = 5;
 const LOCKOUT_MS = 30 * 1000;
 
 let memoryAdminFlag = false;
+let memoryUnlockAllFlag = true;
 let failedPinAttempts = 0;
 let pinLockedUntil = 0;
+
+function getEnvConfiguredPin() {
+  try {
+    if (typeof window !== 'undefined' && window.__DARAJI_ADMIN_PIN) {
+      return String(window.__DARAJI_ADMIN_PIN).trim();
+    }
+  } catch {
+    // ignore
+  }
+  return '';
+}
 
 function getStoredPinHash() {
   try {
@@ -75,12 +89,51 @@ export function isAdminMode() {
   return false;
 }
 
-export function setAdminMode(active) {
-  memoryAdminFlag = Boolean(active);
+export function isAdminUnlockAll() {
+  if (!isAdminMode()) return false;
   try {
     if (typeof sessionStorage !== 'undefined') {
-      if (active) sessionStorage.setItem(ADMIN_SESSION_KEY, '1');
-      else sessionStorage.removeItem(ADMIN_SESSION_KEY);
+      const stored = sessionStorage.getItem(ADMIN_UNLOCK_ALL_KEY);
+      if (stored === '0') return false;
+      if (stored === '1') return true;
+    }
+  } catch {
+    // ignore
+  }
+  return memoryUnlockAllFlag;
+}
+
+export function setAdminUnlockAll(enabled) {
+  memoryUnlockAllFlag = Boolean(enabled);
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(ADMIN_UNLOCK_ALL_KEY, memoryUnlockAllFlag ? '1' : '0');
+    }
+  } catch {
+    // ignore
+  }
+}
+
+export function isAdminBypassActive() {
+  return isAdminMode() && isAdminUnlockAll();
+}
+
+export function setAdminMode(active) {
+  memoryAdminFlag = Boolean(active);
+  if (active) {
+    memoryUnlockAllFlag = true;
+  }
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      if (active) {
+        sessionStorage.setItem(ADMIN_SESSION_KEY, '1');
+        if (sessionStorage.getItem(ADMIN_UNLOCK_ALL_KEY) === null) {
+          sessionStorage.setItem(ADMIN_UNLOCK_ALL_KEY, '1');
+        }
+      } else {
+        sessionStorage.removeItem(ADMIN_SESSION_KEY);
+        sessionStorage.removeItem(ADMIN_UNLOCK_ALL_KEY);
+      }
     }
     // Nettoyage de l'ancienne clé localStorage non sécurisée
     if (typeof localStorage !== 'undefined') {
@@ -94,41 +147,38 @@ export function setAdminMode(active) {
 export function renderAdminView(store) {
   if (!isAdminMode()) {
     const hasBackendAuth = Boolean(typeof window !== 'undefined' && window.__DARAJI_ADMIN_AUTH_URL);
+    const hasEnvPin = Boolean(getEnvConfiguredPin());
     const hasLocalPin = Boolean(getStoredPinHash());
-    const isSetupMode = !hasBackendAuth && !hasLocalPin;
 
     return `
       <div class="container">
         ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }])}
         <section class="section" style="padding-top:1.5rem;">
           <article class="card stack-md" id="admin-pin-card" style="max-width:440px;margin:0 auto;">
-            <div class="cluster">
-              <span class="badge badge-violet">Accès réservé</span>
+            <div class="cluster" style="justify-content:space-between;">
+              <span class="badge badge-violet">Accès Fondateur</span>
+              <span class="muted" style="font-size:0.78rem;">Raccourci : Cmd/Ctrl+Shift+A</span>
             </div>
-            <h1>${isSetupMode ? 'Configurer le PIN Admin local' : 'Espace Administration'}</h1>
-            <p class="muted" style="font-size:0.92rem;">
-              ${
-                isSetupMode
-                  ? 'Aucun PIN n’est codé en dur. Définis ton code PIN personnel (6 caractères minimum) pour verrouiller cet espace sur ce navigateur.'
-                  : 'Entre ton code PIN administrateur pour gérer les contenus et la section « À la une ».'
-              }
+            <h1 style="margin:0;">Espace Administration</h1>
+            <p class="muted" style="font-size:0.92rem;margin:0;">
+              Entre ton code PIN administrateur pour activer le Mode Admin sans restriction, gérer « À la une » et relire tous les corrigés.
             </p>
-            <form id="admin-pin-form" data-mode="${isSetupMode ? 'setup' : 'login'}" class="stack-sm">
+            <form id="admin-pin-form" data-mode="${hasBackendAuth ? 'backend' : hasEnvPin ? 'env' : hasLocalPin ? 'local' : 'default'}" class="stack-sm">
               <div class="form-field">
-                <label for="admin-pin-input">${isSetupMode ? 'Nouveau code PIN (6+ caractères)' : 'Code PIN'}</label>
+                <label for="admin-pin-input">Code PIN Admin</label>
                 <input
                   id="admin-pin-input"
                   type="password"
-                  minlength="6"
+                  minlength="4"
                   class="input"
                   required
-                  placeholder="Code PIN..."
+                  placeholder="Entre ton code PIN..."
                   autocomplete="off"
                 />
               </div>
               <div class="cluster">
                 <button type="submit" id="admin-pin-submit" class="btn btn-primary">
-                  ${isSetupMode ? 'Enregistrer et ouvrir' : 'Déverrouiller'}
+                  Déverrouiller
                 </button>
                 <a href="#/" class="btn btn-outline btn-sm">Retour à l’accueil</a>
               </div>
@@ -150,14 +200,26 @@ export function renderAdminView(store) {
       <section class="section" style="padding-top:0.75rem;">
         <div class="section-header section-header-row">
           <div>
-            <h1>Interface d’administration (Démo locale)</h1>
-            <p class="muted">Ajoute et modifie les classes, matières, leçons, documents, quiz et contenus « À la une ». Les modifications sont sauvegardées dans ton navigateur.</p>
+            <h1>Tableau de bord Admin</h1>
+            <p class="muted">Gère les classes, matières, leçons, quiz et « À la une ». Avec « Tout débloquer : ON », tous les corrigés de TD, annales de dissertation et quotas IA sont accessibles sans restriction.</p>
           </div>
           <div class="cluster">
+            <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm">
+              Tout débloquer : ${isAdminUnlockAll() ? 'ON' : 'OFF'}
+            </button>
+            <button type="button" id="admin-change-pin-btn" class="btn btn-outline btn-sm">Changer mon PIN</button>
             <button type="button" id="admin-logout-btn" class="btn btn-outline btn-sm">Quitter mode Admin</button>
-            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser les données démo</button>
+            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser démo</button>
           </div>
         </div>
+
+        <form id="admin-change-pin-form" class="card stack-sm" hidden style="max-width:440px;margin-bottom:1rem;">
+          <strong>Définir un nouveau code PIN local (4+ caractères)</strong>
+          <div class="cluster">
+            <input id="admin-new-pin-input" type="password" minlength="4" class="input" required placeholder="Nouveau code PIN..." autocomplete="off" style="flex:1;" />
+            <button type="submit" class="btn btn-primary btn-sm">Enregistrer</button>
+          </div>
+        </form>
 
         <div class="tabs" role="tablist" aria-label="Sections d'administration">
           <button type="button" class="tab-btn ${activeAdminTab === 'lessons' ? 'is-active' : ''}" data-admin-tab="lessons">Leçons &amp; Documents</button>
@@ -431,14 +493,15 @@ export function bindAdminView(container, store, rerender) {
 
       const input = container.querySelector('#admin-pin-input');
       const val = (input?.value || '').trim();
-      if (val.length < 6) {
-        showToast('Le code PIN doit contenir au moins 6 caractères.');
+      if (val.length < 4) {
+        showToast('Le code PIN doit contenir au moins 4 caractères.');
         input?.focus();
         return;
       }
 
-      const mode = pinForm.dataset.mode;
       const backendUrl = typeof window !== 'undefined' ? window.__DARAJI_ADMIN_AUTH_URL : '';
+      const envPin = getEnvConfiguredPin();
+      const storedHash = getStoredPinHash();
 
       if (backendUrl) {
         try {
@@ -451,7 +514,7 @@ export function bindAdminView(container, store, rerender) {
           if (res.ok) {
             failedPinAttempts = 0;
             setAdminMode(true);
-            showToast('Session Admin activée.');
+            showToast('Mode Admin sans restriction activé.');
             rerender();
             return;
           }
@@ -459,23 +522,29 @@ export function bindAdminView(container, store, rerender) {
           showToast('Service d’authentification indisponible.');
           return;
         }
-      } else if (mode === 'setup') {
-        const hashed = await hashAdminPin(val);
-        saveStoredPinHash(hashed);
-        failedPinAttempts = 0;
-        setAdminMode(true);
-        showToast('PIN Admin enregistré (session active pour cet onglet).');
-        rerender();
-        return;
-      } else {
-        const hashed = await hashAdminPin(val);
-        if (hashed && hashed === getStoredPinHash()) {
+      } else if (envPin) {
+        if (val === envPin) {
           failedPinAttempts = 0;
           setAdminMode(true);
-          showToast('Mode Admin activé pour cette session.');
+          showToast('Mode Admin sans restriction activé.');
           rerender();
           return;
         }
+      } else if (storedHash) {
+        const hashed = await hashAdminPin(val);
+        if (hashed && hashed === storedHash) {
+          failedPinAttempts = 0;
+          setAdminMode(true);
+          showToast('Mode Admin sans restriction activé.');
+          rerender();
+          return;
+        }
+      } else if (val === DEFAULT_LOCAL_ADMIN_PIN) {
+        failedPinAttempts = 0;
+        setAdminMode(true);
+        showToast('Mode Admin sans restriction activé (PIN par défaut).');
+        rerender();
+        return;
       }
 
       failedPinAttempts += 1;
@@ -493,6 +562,34 @@ export function bindAdminView(container, store, rerender) {
     });
     return;
   }
+
+  container.querySelector('#admin-dash-unlock-toggle')?.addEventListener('click', () => {
+    const next = !isAdminUnlockAll();
+    setAdminUnlockAll(next);
+    showToast(next ? 'Tout débloquer : ON (corrigés et quotas ouverts).' : 'Tout débloquer : OFF (vue élève standard).');
+    rerender();
+  });
+
+  container.querySelector('#admin-change-pin-btn')?.addEventListener('click', () => {
+    const f = container.querySelector('#admin-change-pin-form');
+    if (f) f.hidden = !f.hidden;
+  });
+
+  container.querySelector('#admin-change-pin-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const inp = container.querySelector('#admin-new-pin-input');
+    const newPin = (inp?.value || '').trim();
+    if (newPin.length < 4) {
+      showToast('Le nouveau PIN doit contenir au moins 4 caractères.');
+      return;
+    }
+    const hashed = await hashAdminPin(newPin);
+    saveStoredPinHash(hashed);
+    if (inp) inp.value = '';
+    const f = container.querySelector('#admin-change-pin-form');
+    if (f) f.hidden = true;
+    showToast('Nouveau code PIN Admin enregistré sur ce navigateur.');
+  });
 
   container.querySelector('#admin-logout-btn')?.addEventListener('click', () => {
     setAdminMode(false);

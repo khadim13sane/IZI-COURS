@@ -4,6 +4,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
+import { isAdminBypassActive } from './adminView.js';
 
 const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
 const memoryTdProgress = new Map();
@@ -81,7 +82,8 @@ function renderPartHeader(letter, subjectLabel, classLabel, title, anchorId) {
 }
 
 function renderExerciseCard(ex, progress) {
-  const isDone = progress.completed.includes(Number(ex.num));
+  const adminBypass = isAdminBypassActive();
+  const isDone = progress.completed.includes(Number(ex.num)) || adminBypass;
   const draft = progress.drafts?.[ex.num] || { text: '', onPaper: false, photoName: '' };
 
   return `
@@ -92,9 +94,11 @@ function renderExerciseCard(ex, progress) {
         </span>
         <div class="cluster no-print">
           ${
-            isDone
+            progress.completed.includes(Number(ex.num))
               ? `<span class="badge badge-success">${renderIcon('check', { size: 13 })} Traité</span>`
-              : ''
+              : adminBypass
+                ? `<span class="badge badge-violet">${renderIcon('shield', { size: 12 })} Mode Admin</span>`
+                : ''
           }
         </div>
       </div>
@@ -198,7 +202,7 @@ function renderExerciseCard(ex, progress) {
 }
 
 function renderSolutionCard(ex, progress) {
-  const isUnlocked = progress.completed.includes(Number(ex.num));
+  const isUnlocked = progress.completed.includes(Number(ex.num)) || isAdminBypassActive();
 
   if (!isUnlocked) {
     return `

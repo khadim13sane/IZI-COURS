@@ -12,7 +12,15 @@ import { renderCategoryView, bindCategoryView } from './views/categoryView.js';
 import { renderLessonView, bindLessonView } from './views/lessonView.js';
 import { renderSearchView, bindSearchView } from './views/searchView.js';
 import { renderAccountView, bindAccountView } from './views/accountView.js';
-import { renderAdminView, bindAdminView, isAdminMode } from './views/adminView.js';
+import {
+  renderAdminView,
+  bindAdminView,
+  isAdminMode,
+  setAdminMode,
+  isAdminUnlockAll,
+  setAdminUnlockAll
+} from './views/adminView.js';
+import { renderIcon } from './components/icons.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
@@ -37,6 +45,35 @@ function parseHash() {
   const segments = path.split('/').filter(Boolean).map(decodeURIComponent);
   const params = Object.fromEntries(new URLSearchParams(queryPart || ''));
   return { path, segments, params };
+}
+
+function renderAdminBar() {
+  if (!isAdminMode()) return '';
+  const unlockOn = isAdminUnlockAll();
+  return `
+    <div class="admin-persistent-bar no-print" id="admin-persistent-bar" role="region" aria-label="Barre Mode Admin">
+      <div class="container admin-bar-inner">
+        <span class="admin-bar-status">
+          ${renderIcon('shield', { size: 14 })}
+          <strong>Mode Admin actif</strong>
+        </span>
+        <div class="admin-bar-actions">
+          <a href="#/admin" class="admin-bar-btn">Tableau de bord Admin</a>
+          <button
+            type="button"
+            id="admin-bar-unlock-toggle"
+            class="admin-bar-btn ${unlockOn ? 'is-on' : ''}"
+            aria-pressed="${unlockOn ? 'true' : 'false'}"
+          >
+            Tout débloquer : ${unlockOn ? 'ON' : 'OFF'}
+          </button>
+          <button type="button" id="admin-bar-logout-btn" class="admin-bar-btn admin-bar-btn-exit">
+            Quitter
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
 }
 
 function renderFooter() {
@@ -86,8 +123,11 @@ function renderFooter() {
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 Daraji — Plateforme éducative · Sénégal.</span>
-          <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
+          <span id="footer-copyright-admin" title="Double-clic : accès fondateur" style="cursor:default;user-select:none;">© 2026 Daraji — Plateforme éducative · Sénégal.</span>
+          <span class="cluster" style="gap:0.75rem;">
+            <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
+            <a href="#/admin" id="footer-admin-link" class="footer-admin-link">Admin</a>
+          </span>
         </div>
       </div>
     </footer>
@@ -210,6 +250,7 @@ function renderApp() {
 
   root.innerHTML = `
     <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    ${renderAdminBar()}
     ${renderHeader(store, path + (window.location.hash.includes('?') ? '?' + window.location.hash.split('?')[1] : ''), isOnline)}
     <main id="main-content" class="site-main" tabindex="-1">
       ${mainHtml}
@@ -219,6 +260,23 @@ function renderApp() {
     ${renderBackToTop()}
     ${renderOnboardingModal(store)}
   `;
+
+  root.querySelector('#admin-bar-unlock-toggle')?.addEventListener('click', () => {
+    const next = !isAdminUnlockAll();
+    setAdminUnlockAll(next);
+    showToast(next ? 'Mode Admin · Tout débloquer : ON' : 'Mode Admin · Tout débloquer : OFF (aperçu élève)');
+    renderApp();
+  });
+
+  root.querySelector('#admin-bar-logout-btn')?.addEventListener('click', () => {
+    setAdminMode(false);
+    showToast('Mode Admin quitté.');
+    renderApp();
+  });
+
+  root.querySelector('#footer-copyright-admin')?.addEventListener('dblclick', () => {
+    navigate('#/admin');
+  });
 
   bindHeaderEvents(root, store, navigate);
   root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {
@@ -260,6 +318,9 @@ window.addEventListener('keydown', (e) => {
   }
 });
 window.addEventListener('DOMContentLoaded', () => {
+  if (window.location.pathname === '/admin' && !window.location.hash) {
+    window.history.replaceState(null, '', '/#/admin');
+  }
   applyTheme(getActiveTheme());
   document.documentElement.dataset.dataSaver = store.getState().dataSaver ? '1' : '0';
   registerOfflineWorker((online) => {
