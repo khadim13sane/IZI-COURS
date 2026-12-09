@@ -14,7 +14,6 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Phrase emphatique', 'Mise en relief', 'Apposition', 'Fonctions'],
     objectives: [
       'Combiner les types et les formes de phrases (dont la forme emphatique).',
@@ -90,7 +89,6 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Circonstancielles', 'Cause / Conséquence', 'Discours indirect', 'Concordance'],
     objectives: [
       'Identifier et exprimer les principales nuances circonstancielles (temps, cause, conséquence, but, condition, opposition).',
@@ -161,7 +159,6 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Modes verbaux', 'Aspects', 'Subjonctif', 'Gérondif'],
     objectives: [
       'Distinguer les modes personnels et les modes impersonnels du verbe.',
@@ -225,7 +222,6 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Orthographe', 'Pronominaux', 'Homophones', 'Double genre'],
     objectives: [
       'Accorder correctement le participe passé des verbes pronominaux.',
@@ -295,7 +291,6 @@ export const LESSONS_4EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Étymologie', 'Connotation', 'Antithèse', 'Anaphore'],
     objectives: [
       'Comprendre la formation des mots (préfixes, suffixes, racines grecques et latines, emprunts).',

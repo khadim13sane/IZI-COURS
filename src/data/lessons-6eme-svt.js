@@ -1,7 +1,7 @@
 /**
  * 6ème SVT — Programme complet (Lots 1 à 4 : Leçons 1 à 12).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/svt) et Programme SVT CEM 2008.
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ * et Programme SVT CEM 2008.
  */
 
 export const LESSONS_6EME_SVT = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_SVT = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'environnement'],
     objectives: [
       'Distinguer les composantes vivantes (faune, flore) et non vivantes (milieu physique) d’un environnement.',
@@ -102,7 +101,6 @@ export const LESSONS_6EME_SVT = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'classification'],
     objectives: [
       'Classer les animaux en vertébrés (5 classes) et invertébrés.',
@@ -180,7 +178,6 @@ export const LESSONS_6EME_SVT = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'ecologie'],
     objectives: [
       'Identifier les principales relations alimentaires (chaîne alimentaire : producteur, consommateurs).',
@@ -254,7 +251,6 @@ export const LESSONS_6EME_SVT = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'photosynthese'],
     objectives: [
       'Citer les conditions nécessaires à la fabrication d’amidon (matière organique) par les plantes vertes.',
@@ -329,7 +325,6 @@ export const LESSONS_6EME_SVT = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'agriculture'],
     objectives: [
       'Comparer les méthodes traditionnelles et modernes d’élevage et de culture au Sénégal.',
@@ -400,7 +395,6 @@ export const LESSONS_6EME_SVT = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'deplacement'],
     objectives: [
       'Décrire les modes de déplacement en milieu terrestre (marche, course, saut, reptation), aquatique (nage) et aérien (vol).',
@@ -471,7 +465,6 @@ export const LESSONS_6EME_SVT = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'cellule'],
     objectives: [
       'Connaître les parties essentielles d’un microscope optique.',
@@ -548,7 +541,6 @@ export const LESSONS_6EME_SVT = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'germination'],
     objectives: [
       'Décrire les parties d’une graine (tégument, cotylédons, plantule/embryon).',
@@ -619,7 +611,6 @@ export const LESSONS_6EME_SVT = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'sante'],
     objectives: [
       'Connaître les principaux symptômes du paludisme et l’importance d’un diagnostic rapide (TDR).',
@@ -691,7 +682,6 @@ export const LESSONS_6EME_SVT = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'sante'],
     objectives: [
       'Connaître l’agent responsable de l’ascaridiase (Ascaris lumbricoides) et ses symptômes.',
@@ -758,7 +748,6 @@ export const LESSONS_6EME_SVT = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'sante'],
     objectives: [
       'Reconnaître les signes d’alerte du choléra (diarrhées aqueuses abondantes, vomissements, déshydratation rapide).',
@@ -827,7 +816,6 @@ export const LESSONS_6EME_SVT = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/svt',
     tags: ['6eme', 'svt', 'geologie', 'paysages'],
     objectives: [
       'Identifier les composantes d’un paysage (relief, cours d’eau, affleurements rocheux, végétation, aménagements humains).',

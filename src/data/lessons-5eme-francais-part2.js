@@ -14,7 +14,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Groupe nominal', 'Déterminants', 'Pronoms', 'Degrés de l’adjectif'],
     objectives: [
       'Identifier le nom noyau, les déterminants et les expansions du groupe nominal.',
@@ -149,7 +148,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Transitivité', 'COD / COI', 'Voix passive', 'Formes de phrase'],
     objectives: [
       'Distinguer un verbe transitif direct, transitif indirect, intransitif et attributif.',
@@ -284,7 +282,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Phrase complexe', 'Juxtaposition', 'Coordination', 'Subordination'],
     objectives: [
       'Compter les verbes conjugués pour distinguer phrase simple et phrase complexe.',
@@ -419,7 +416,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Conjugaison', 'Indicatif', 'Valeurs des temps', 'Conditionnel', 'Subjonctif'],
     objectives: [
       'Conjuguer correctement les verbes des trois groupes aux temps simples et composés de l’indicatif.',
@@ -547,7 +543,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Orthographe', 'Participe passé', 'Homophones', 'Accords'],
     objectives: [
       'Accorder correctement le participe passé employé avec « être » et avec « avoir ».',
@@ -674,7 +669,6 @@ export const LESSONS_5EME_FRANCAIS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Vocabulaire', 'Registres de langue', 'Champ lexical', 'Figures de style'],
     objectives: [
       'Adapter le registre de langue (familier, courant, soutenu) à la situation de communication.',

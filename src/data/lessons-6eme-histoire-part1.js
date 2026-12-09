@@ -1,7 +1,7 @@
 /**
  * 6ème Histoire — Parties 1 et 2 (Leçons 1 à 12).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/histoire) et Guide d'usage MEN (oct. 2012).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ * et Guide d'usage MEN (oct. 2012).
  */
 
 export const LESSONS_6EME_HISTOIRE_PART1 = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'methodologie'],
     objectives: [
       'Définir l’histoire et comprendre son utilité pour le présent et l’avenir.',
@@ -99,7 +98,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'prehistoire'],
     objectives: [
       'Situer la préhistoire avant l’invention de l’écriture (vers 3 000 av. J.-C.).',
@@ -169,7 +167,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'afrique'],
     objectives: [
       'Comprendre pourquoi l’Afrique est appelée le « berceau de l’humanité ».',
@@ -239,7 +236,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'senegal'],
     objectives: [
       'Localiser les principaux sites préhistoriques du Sénégal (presqu’île du Cap-Vert, Tiémassas, vallée de la Falémé).',
@@ -309,7 +305,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'methode', 'activite'],
     objectives: [
       'Préparer une grille d’observation avant de visiter un musée ou un site historique.',
@@ -378,7 +373,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'egypte'],
     objectives: [
       'Situer l’Égypte antique au nord-est de l’Afrique et expliquer le rôle vital du Nil et de ses crues.',
@@ -449,7 +443,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'egypte'],
     objectives: [
       'Décrire la pyramide sociale de l’Égypte antique (pharaon, prêtres/nobles, scribes, artisans, paysans).',
@@ -519,7 +512,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'afrique', 'nubie'],
     objectives: [
       'Situer la Nubie (royaume de Koush) au sud de l’Égypte, le long du Nil (actuel Soudan).',
@@ -582,7 +574,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'afrique', 'axoum'],
     objectives: [
       'Localiser le royaume d’Axoum dans la Corne de l’Afrique (Éthiopie/Érythrée actuelles) près de la mer Rouge.',
@@ -645,7 +636,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'afrique'],
     objectives: [
       'Montrer que l’Égypte, la Nubie et l’Afrique intérieure n’étaient pas isolées les unes des autres.',
@@ -708,7 +698,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'afrique', 'carthage'],
     objectives: [
       'Situer Carthage sur la côte de l’actuelle Tunisie et rappeler sa fondation vers 814 av. J.-C. par les Phéniciens (reine Didon / Élissa).',
@@ -771,7 +760,6 @@ export const LESSONS_6EME_HISTOIRE_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'methode', 'activite'],
     objectives: [
       'Présenter un document historique (nature, auteur, date, contexte, thème).',

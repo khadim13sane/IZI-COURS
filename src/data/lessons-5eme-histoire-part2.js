@@ -30,7 +30,6 @@ function buildHistoryLesson({
     duration,
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/histoire',
     tags,
     objectives,
     prerequisites,

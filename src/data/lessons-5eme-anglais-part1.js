@@ -14,7 +14,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Back to school', 'Wh- questions', 'be / have got', 'Presentations'],
     objectives: [
       'Se présenter et présenter un ami (nom, âge, classe, ville, goûts).',
@@ -151,7 +150,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Present simple', 'Present continuous', 'Routine', 'Adverbs of frequency'],
     objectives: [
       'Décrire sa routine quotidienne avec le présent simple et les adverbes de fréquence.',
@@ -273,7 +271,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Countable / Uncountable', 'How much / How many', 'Some / Any', 'Food'],
     objectives: [
       'Distinguer les noms dénombrables (bananas, eggs) et indénombrables (rice, water, sugar).',
@@ -399,7 +396,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Modals', 'Must / Mustn’t', 'Have to', 'School rules'],
     objectives: [
       'Exprimer une obligation ou une règle avec must et have to.',
@@ -524,7 +520,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Future', 'Will', 'Going to', 'Present continuous'],
     objectives: [
       'Utiliser will / won’t pour une prédiction ou une décision prise sur le moment.',
@@ -642,7 +637,6 @@ export const LESSONS_5EME_ANGLAIS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Health', 'Body parts', 'Should / Shouldn’t', 'Advice'],
     objectives: [
       'Nommer les principales parties du corps et décrire un malaise (I have got a headache / a fever).',

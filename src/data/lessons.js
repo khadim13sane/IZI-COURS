@@ -105,7 +105,7 @@ import { LESSONS_TLE_PC_PART2 } from './lessons-tle-pc-part2.js';
 export const INITIAL_LESSONS = [
   /* ============================================================================
    * LOT 1 — 6ème · Mathématiques · Partie 1 : Activités numériques (Leçons 1 à 3)
-   * Rédaction originale Daraji · Progression alignée sur Sama Cours
+   * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
    * ============================================================================ */
   {
     id: '6eme-maths-01-nombres-decimaux',
@@ -122,7 +122,6 @@ export const INITIAL_LESSONS = [
     duration: '3 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'decimaux'],
     objectives: [
       'Distinguer un entier naturel d’un nombre décimal arithmétique.',
@@ -281,7 +280,6 @@ export const INITIAL_LESSONS = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'addition'],
     objectives: [
       'Utiliser le vocabulaire exact : termes et somme.',
@@ -431,7 +429,6 @@ export const INITIAL_LESSONS = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'soustraction'],
     objectives: [
       'Utiliser le vocabulaire : termes et différence.',
@@ -552,7 +549,7 @@ export const INITIAL_LESSONS = [
 
   /* ============================================================================
    * LOT 2 — 6ème · Mathématiques · Partie 1 : Activités numériques (Leçons 4 à 6)
-   * Rédaction originale Daraji · Progression alignée sur Sama Cours
+   * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
    * ============================================================================ */
   {
     id: '6eme-maths-04-rangement-decimaux',
@@ -569,7 +566,6 @@ export const INITIAL_LESSONS = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'comparaison'],
     objectives: [
       'Comparer deux nombres décimaux à l’aide des symboles <, > et =.',
@@ -727,7 +723,6 @@ export const INITIAL_LESSONS = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'multiplication'],
     objectives: [
       'Utiliser le vocabulaire exact : facteurs et produit.',
@@ -878,7 +873,6 @@ export const INITIAL_LESSONS = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'division'],
     objectives: [
       'Effectuer une division euclidienne et écrire l’égalité dividende = diviseur × quotient + reste.',

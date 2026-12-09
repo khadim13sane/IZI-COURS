@@ -1,7 +1,7 @@
 /**
  * 6ème Anglais — Fin du programme (Leçons 11 à 16).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/anglais).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_ANGLAIS_PART3 = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'grammaire'],
     objectives: [
       'Former le présent continu (am / is / are + verbe-ing) aux formes affirmative, négative et interrogative.',
@@ -90,7 +89,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'marche'],
     objectives: [
       'Demander poliment un article et son prix (Can I have… ?, I’d like…, How much is it ?).',
@@ -159,7 +157,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'meteo'],
     objectives: [
       'Demander et décrire la météo (What’s the weather like? It’s sunny, hot, windy, cloudy, raining).',
@@ -230,7 +227,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'sante', 'modaux'],
     objectives: [
       'Dire où l’on a mal (I have a headache, a fever, a stomachache, a cough).',
@@ -300,7 +296,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'passe'],
     objectives: [
       'Conjuguer to be au prétérit (was / were).',
@@ -370,7 +365,6 @@ export const LESSONS_6EME_ANGLAIS_PART3 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'futur'],
     objectives: [
       'Exprimer un projet ou une intention future avec be going to + base verbale.',

@@ -14,7 +14,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Nouvelle', 'Fantastique', 'Chute', 'Surnaturel'],
     objectives: [
       'Identifier les traits d’une nouvelle : brièveté, peu de personnages, unité d’action et chute.',
@@ -79,7 +78,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Roman', 'Œuvre intégrale', 'Narration', 'Personnages'],
     objectives: [
       'Comprendre les spécificités du roman (récit long, intrigue ramifiée, évolution des personnages).',
@@ -147,7 +145,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Poésie', 'Versification', 'Rimes', 'Sonorités'],
     objectives: [
       'Compter les syllabes d’un vers (règle du -e muet) et identifier les principaux mètres (octosyllabe, alexandrin).',
@@ -223,7 +220,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Fait divers', 'Journal', 'Compte rendu', 'Information'],
     objectives: [
       'Structurer un article ou un fait divers (titre accrocheur, chapeau, corps, règle du QQOQCP).',
@@ -286,7 +282,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Récit enrichi', 'Description', 'Dialogue', 'Cohérence'],
     objectives: [
       'Intégrer harmonieusement une description et un dialogue au cœur d’un récit.',
@@ -348,7 +343,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Lettre administrative', 'Demande officielle', 'Registre soutenu', 'Objet'],
     objectives: [
       'Maîtriser la disposition normalisée d’une lettre administrative ou officielle.',
@@ -411,7 +405,6 @@ export const LESSONS_4EME_FRANCAIS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/francais',
     tags: ['Argumentation', 'Thèse', 'Connecteurs logiques', 'Paragraphe'],
     objectives: [
       'Distinguer clairement une thèse (opinion défendue), un argument (preuve/raison) et un exemple (illustration).',

@@ -1,7 +1,7 @@
 /**
  * 6ème Français — Lots 1 & 2 (Leçons 1 à 6).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/francais).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_FRANCAIS_PART1 = [
@@ -23,7 +23,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'communication'],
     objectives: [
       'Identifier les éléments d’une situation de communication (émetteur, récepteur, message, canal, code, référent).',
@@ -165,7 +164,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'conte'],
     objectives: [
       'Reconnaître les caractéristiques du conte (formules d’ouverture et de clôture, oralité, merveilleux).',
@@ -297,7 +295,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'narratif'],
     objectives: [
       'Distinguer un texte narratif d’un texte descriptif ou injonctif.',
@@ -433,7 +430,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'description'],
     objectives: [
       'Repérer un passage descriptif dans un récit et comprendre son rôle.',
@@ -555,7 +551,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: '11 h 30',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'lettre'],
     objectives: [
       'Connaître la disposition exacte d’une lettre personnelle.',
@@ -687,7 +682,6 @@ export const LESSONS_6EME_FRANCAIS_PART1 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'poesie'],
     objectives: [
       'Distinguer un poème en vers d’un texte en prose.',

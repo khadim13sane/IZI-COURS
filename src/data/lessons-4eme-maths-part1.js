@@ -14,7 +14,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '14 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Rationnels', 'Inverse', 'Division de fractions', 'Puissances'],
     objectives: [
       'Définir un nombre rationnel a/b (a ∈ Z, b ∈ Z*) et simplifier les écritures.',
@@ -88,7 +87,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Calcul littéral', 'Développement', 'Factorisation', 'Identités remarquables'],
     objectives: [
       'Réduire une expression algébrique en regroupant les termes semblables.',
@@ -160,7 +158,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Équations', '1er degré', 'Produit nul', 'Problèmes'],
     objectives: [
       'Résoudre toute équation du premier degré à une inconnue dans Q.',
@@ -231,7 +228,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Inéquations', 'Inégalités', 'Droite graduée', 'Systèmes'],
     objectives: [
       'Résoudre une inéquation du 1er degré à une inconnue en respectant le sens de l’inégalité.',
@@ -302,7 +298,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Application linéaire', 'Coefficient', 'Droite', 'Proportionnalité'],
     objectives: [
       'Reconnaître une application linéaire f(x) = ax et déterminer son coefficient a.',
@@ -367,7 +362,6 @@ export const LESSONS_4EME_MATHS_PART1 = [
     duration: '7 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Statistiques', 'Effectif', 'Fréquence', 'Moyenne', 'Diagrammes'],
     objectives: [
       'Organiser des données brutes en tableau d’effectifs et calculer les fréquences.',

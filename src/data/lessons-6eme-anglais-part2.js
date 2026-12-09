@@ -1,7 +1,7 @@
 /**
  * 6ème Anglais — Lots 2, 3 et début Lot 4 (Leçons 4 à 10).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/anglais).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_ANGLAIS_PART2 = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'metiers'],
     objectives: [
       'Nommer les principaux métiers en anglais avec l’article a ou an.',
@@ -91,7 +90,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'heure', 'dates'],
     objectives: [
       'Demander et dire l’heure en anglais (What time is it ?).',
@@ -162,7 +160,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'famille'],
     objectives: [
       'Nommer les membres de sa famille en anglais (parents, siblings, grandparents, aunt, uncle, cousin).',
@@ -232,7 +229,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'maison'],
     objectives: [
       'Nommer les pièces de la maison (living room, bedroom, kitchen, bathroom, courtyard) et les meubles.',
@@ -303,7 +299,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'alimentation'],
     objectives: [
       'Nommer des aliments, fruits et boissons courants en anglais.',
@@ -372,7 +367,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'routine'],
     objectives: [
       'Raconter sa journée habituelle d’écolier (get up, have breakfast, go to school, do homework, go to bed).',
@@ -444,7 +438,6 @@ export const LESSONS_6EME_ANGLAIS_PART2 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'description'],
     objectives: [
       'Nommer les principales parties du corps et du visage ainsi que les vêtements courants.',

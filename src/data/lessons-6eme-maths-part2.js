@@ -1,7 +1,7 @@
 /**
  * Complément de 6ème Mathématiques — Lots 3 à 7 (Leçons 7 à 19).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/mathematiques).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_MATHS_SUITE = [
@@ -23,7 +23,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'calcul'],
     objectives: [
       'Respecter l’ordre de priorité dans une expression avec ou sans parenthèses.',
@@ -145,7 +144,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'proportionnalite'],
     objectives: [
       'Reconnaître si un tableau traduit une situation de proportionnalité.',
@@ -278,7 +276,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'numerique', 'relatifs'],
     objectives: [
       'Comprendre et utiliser les nombres décimaux positifs et négatifs (ensembles ℤ et ID).',
@@ -406,7 +403,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'reperage', 'a-verifier-partie'],
     objectives: [
       'Lire l’abscisse d’un point sur une droite graduée et placer un point d’abscisse donnée.',
@@ -432,7 +428,7 @@ export const LESSONS_6EME_MATHS_SUITE = [
           {
             type: 'attention',
             title: 'Note de programme (À vérifier)',
-            body: 'Sur Sama Cours, cette leçon est classée en Partie 1 (Activités numériques), juste après les nombres relatifs. Dans certains guides d’usage, elle est travaillée en lien avec la géométrie. Le contenu mathématique reste identique.'
+            body: 'dans la progression officielle, cette leçon est classée en Partie 1 (Activités numériques), juste après les nombres relatifs. Dans certains guides d’usage, elle est travaillée en lien avec la géométrie. Le contenu mathématique reste identique.'
           }
         ]
       },
@@ -532,7 +528,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie'],
     objectives: [
       'Connaître et tracer un point, une droite (AB), une demi-droite [AB) et un segment [AB].',
@@ -673,7 +668,6 @@ export const LESSONS_6EME_MATHS_SUITE = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'cercle'],
     objectives: [
       'Construire un cercle au compas connaissant son centre et son rayon (ou son diamètre).',

@@ -14,7 +14,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '7 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Distance point-droite', 'Tangente', 'Cercle', 'Médiatrice'],
     objectives: [
       'Définir et mesurer la distance d’un point A à une droite (d) via le projeté orthogonal H.',
@@ -92,7 +91,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '5 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Droite des milieux', 'Triangle', 'Parallélisme', 'Milieu'],
     objectives: [
       'Appliquer le théorème direct des milieux pour prouver un parallélisme et calculer une longueur.',
@@ -154,7 +152,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '7 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Bissectrice', 'Cercle inscrit', 'Médiane', 'Centre de gravité'],
     objectives: [
       'Construire les bissectrices d’un triangle et tracer le cercle inscrit.',
@@ -225,7 +222,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Pythagore', 'Triangle rectangle', 'Cercle circonscrit', 'Hypoténuse'],
     objectives: [
       'Utiliser la propriété de l’angle droit inscrit dans un demi-cercle et la médiane relative à l’hypoténuse.',
@@ -290,7 +286,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Vecteurs', 'Translation', 'Chasles', 'Parallélogramme'],
     objectives: [
       'Construire l’image d’une figure par une translation donnée.',
@@ -357,7 +352,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Rotation', 'Polygone régulier', 'Hexagone', 'Angle au centre'],
     objectives: [
       'Construire l’image d’un point et d’une figure par une rotation (centre O, angle α, sens).',
@@ -431,7 +425,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Projection orthogonale', 'Milieu', 'Perpendicularité'],
     objectives: [
       'Construire le projeté orthogonal d’un point M sur une droite (d).',
@@ -495,7 +488,6 @@ export const LESSONS_4EME_MATHS_PART2 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/mathematiques',
     tags: ['Pyramide', 'Cône de révolution', 'Perspective cavalière', 'Volume'],
     objectives: [
       'Décrire les positions relatives de droites et de plans dans l’espace.',

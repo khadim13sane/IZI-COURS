@@ -30,7 +30,6 @@ function buildPcLesson({
     duration,
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/sciences',
     tags,
     objectives,
     prerequisites,

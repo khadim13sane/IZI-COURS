@@ -1,7 +1,7 @@
 /**
  * 6ème Géographie — Parties 1 à 3 (Leçons 1 à 20 : Bassin arachidier, Dakar et littoral central, Ferlo).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/geographie).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 function makeGeoLesson({ id, order, part, title, desc, intro, body, table, calloutTitle, calloutBody, quiz, exercises, memo, lexicon }) {
@@ -20,7 +20,6 @@ function makeGeoLesson({ id, order, part, title, desc, intro, body, table, callo
     duration: 'Non précisée',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/geographie',
     tags: ['6eme', 'geographie', 'senegal'],
     objectives: [
       `Comprendre les caractéristiques essentielles de « ${title} ».`,

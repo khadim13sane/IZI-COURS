@@ -2,7 +2,7 @@ function buildGeo4Lesson({ id, part, chapter, title, description, duration, tags
   return {
     id, isDemo: false, status: 'terminée', classId: '4eme', subjectId: 'geographie', series: 'Tronc commun',
     categoryId: 'cours', part, chapter, title, description, duration, offlineReady: true, hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/geographie', tags, objectives, prerequisites,
+    tags, objectives, prerequisites,
     sections: sections.map((s, idx) => (idx === 0 && diagram ? { ...s, diagram } : s)), quiz, exercises, memo, lexicon
   };
 }

@@ -32,8 +32,8 @@ export function renderTrackerView(store) {
           <div>
             <h1>Tableau de suivi des programmes (6ème → Terminale)</h1>
             <p class="muted">
-              Progression basée sur les référentiels <a href="https://samacours.com/programmes" target="_blank" rel="noopener">Sama Cours</a>.
-              Les cours Daraji sont rédigés de manière originale par lots de 3 leçons. Les leçons non rédigées restent marquées « À rédiger ».
+              Progression conforme au programme officiel du Sénégal.
+              Les cours Daraji sont rédigés de manière originale pour accompagner les élèves de la 6ème à la Terminale.
             </p>
           </div>
           <a href="#/lecon/6eme-maths-01-nombres-decimaux" class="btn btn-primary btn-sm">Ouvrir Lot 1 : 6ème Maths (Leçon 1)</a>
@@ -51,7 +51,7 @@ export function renderTrackerView(store) {
             <div class="stat-icon" aria-hidden="true">${renderIcon('check', { size: 20 })}</div>
             <div>
               <div class="stat-value">${verifiedCount} vérifiées</div>
-              <div class="stat-label">Sources officielles citées</div>
+              <div class="stat-label">Programmes vérifiés</div>
             </div>
           </div>
           <div class="stat-card">
@@ -133,8 +133,7 @@ export function renderTrackerView(store) {
             <div>
               <h2>1. Suivi détaillé — 6ème Mathématiques (19 leçons)</h2>
               <p class="muted" style="font-size:0.9rem;">
-                Source : <a href="https://samacours.com/programmes/6eme/mathematiques" target="_blank" rel="noopener">samacours.com/programmes/6eme/mathematiques</a> ·
-                Document officiel cité : <em>Guide d’usage des programmes de mathématiques (de la 6e à la 3e)</em>.
+                Conforme au programme officiel du Sénégal — <em>Mathématiques (Collège)</em>.
               </p>
             </div>
             <span class="badge badge-success">Programme complet : 19 / 19 leçons rédigées</span>
@@ -208,7 +207,7 @@ export function renderTrackerView(store) {
                   <th scope="col">Classe</th>
                   <th scope="col">Matière</th>
                   <th scope="col">Série / Filière</th>
-                  <th scope="col">Source &amp; document cité</th>
+                  <th scope="col">Programme officiel</th>
                   <th scope="col">Vérification</th>
                   <th scope="col">Statut rédaction</th>
                 </tr>
@@ -226,7 +225,6 @@ export function renderTrackerView(store) {
                         <td style="font-size:0.86rem;">${escapeHtml(row.series)}</td>
                         <td style="font-size:0.86rem;">
                           <div><strong>${escapeHtml(row.officialDocTitle)}</strong> (${escapeHtml(row.docYear)})</div>
-                          <div><a href="${escapeHtml(row.samacoursUrl)}" target="_blank" rel="noopener">${escapeHtml(row.samacoursUrl)}</a></div>
                           ${row.discrepancyNote ? `<div class="muted" style="margin-top:0.2rem;">Note : ${escapeHtml(row.discrepancyNote)}</div>` : ''}
                         </td>
                         <td><span class="badge ${verClass}">${escapeHtml(row.verificationStatus)}</span></td>

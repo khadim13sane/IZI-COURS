@@ -14,7 +14,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Puissances', 'Exposant', 'Priorités opératoires', 'Calcul numérique'],
     objectives: [
       'Écrire un produit de facteurs égaux sous la forme d’une puissance a^n.',
@@ -174,7 +173,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Division euclidienne', 'Nombres premiers', 'PGCD', 'PPCM'],
     objectives: [
       'Effectuer une division euclidienne et écrire l’égalité a = b × q + r avec r < b.',
@@ -331,7 +329,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Fractions', 'Simplification', 'Dénominateur commun', 'Opérations'],
     objectives: [
       'Simplifier une fraction jusqu’à la rendre irréductible à l’aide du PGCD ou des critères de divisibilité.',
@@ -471,7 +468,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Proportionnalité', 'Pourcentage', 'Échelle', 'Vitesse moyenne'],
     objectives: [
       'Reconnaître une situation de proportionnalité et calculer le coefficient de proportionnalité.',
@@ -618,7 +614,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Nombres relatifs', 'Droite graduée', 'Opposé', 'Somme algébrique'],
     objectives: [
       'Placer et lire l’abscisse d’un point sur une droite graduée.',
@@ -760,7 +755,6 @@ export const LESSONS_5EME_MATHS_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Repère du plan', 'Coordonnées', 'Graphique', 'Proportionnalité'],
     objectives: [
       'Lire et placer les coordonnées (abscisse ; ordonnée) d’un point dans un repère.',

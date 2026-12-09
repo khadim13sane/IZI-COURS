@@ -14,7 +14,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Cadre de vie', 'Hygiène', 'Déchets', 'Écocitoyenneté'],
     objectives: [
       'Identifier les composantes d’un cadre de vie sain en milieu urbain et rural.',
@@ -138,7 +137,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Pollution', 'Air', 'Eau', 'Santé', 'Écosystèmes'],
     objectives: [
       'Distinguer les pollutions de l’air, de l’eau, des sols et la pollution sonore.',
@@ -255,7 +253,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Régimes alimentaires', 'Denture', 'Adaptation', 'Tube digestif'],
     objectives: [
       'Classer les animaux selon leur régime alimentaire (phytophage, zoophage, omnivore).',
@@ -372,7 +369,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Nutrition humaine', 'Ration équilibrée', 'Malnutrition', 'Kwashiorkor'],
     objectives: [
       'Classer les aliments selon leurs constituants et leurs rôles (bâtisseurs, énergétiques, protecteurs).',
@@ -497,7 +493,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Respiration', 'Poumons', 'Branchies', 'Trachées', 'Adaptation'],
     objectives: [
       'Définir la respiration comme un échange gazeux (entrée d’O₂, rejet de CO₂).',
@@ -613,7 +608,6 @@ export const LESSONS_5EME_SVT_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Reproduction animale', 'Fécondation', 'Ovipare / Vivipare', 'Métamorphose'],
     objectives: [
       'Identifier les cellules reproductrices (spermatozoïde et ovule) et définir la fécondation.',

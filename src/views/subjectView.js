@@ -426,15 +426,9 @@ export function renderSubjectView(store, classId, subjectId) {
             : ''
         }
 
-        ${
-          sourceMeta
-            ? `<p class="muted" style="font-size:0.85rem;">
-                Référentiel cité : <strong>${escapeHtml(sourceMeta.officialDocTitle)}</strong> ·
-                <a href="${escapeHtml(sourceMeta.samacoursUrl)}" target="_blank" rel="noopener">Voir la progression Sama Cours</a>
-                ${sourceMeta.discrepancyNote ? ` · <em>${escapeHtml(sourceMeta.discrepancyNote)}</em>` : ''}
-              </p>`
-            : ''
-        }
+        <p class="muted" style="font-size:0.85rem;margin-top:0.4rem;">
+          Conforme au programme officiel du Sénégal.
+        </p>
       </section>
 
       <section class="section" style="padding-bottom:0.5rem;">

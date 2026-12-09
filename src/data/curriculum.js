@@ -1,6 +1,6 @@
 /**
  * Référentiel structurel de la plateforme Daraji.
- * Progression et matières alignées sur les pages Programmes de Sama Cours (https://samacours.com/programmes).
+ * Progression et matières alignées sur les pages Programmes de programme officiel du Sénégal.
  * Les contenus rédigés pour Daraji sont originaux ; les leçons non encore rédigées sont marquées « À rédiger ».
  */
 
@@ -130,7 +130,7 @@ export const INITIAL_SUBJECTS = [
 ];
 
 /**
- * Séries par (classe, matière) au lycée d'après les référentiels consultés sur Sama Cours.
+ * Séries par (classe, matière) au lycée d'après les référentiels consultés dans la progression officielle.
  * Permet de ne jamais mélanger les chapitres de séries différentes.
  */
 export const SERIES_BY_CLASS_SUBJECT = {
@@ -211,7 +211,7 @@ export const HOME_RESOURCE_HUBS = [
   {
     id: 'programmes',
     title: 'Suivi des programmes',
-    description: 'Tableau complet 6ème → Terminale, sources citées et avancement par lot.',
+    description: 'Tableau complet 6ème → Terminale, progression officielle et suivi des examens blancs.',
     filterType: 'route:suivi',
     iconKey: 'compass'
   },

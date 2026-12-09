@@ -2,7 +2,7 @@ function buildM3Lesson({ id, part, chapter, title, description, duration, tags, 
   return {
     id, isDemo: false, status: 'terminée', classId: '3eme', subjectId: 'mathematiques', series: 'Tronc commun (BFEM)',
     categoryId: 'cours', part, chapter, title, description, duration, offlineReady: true, hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/3eme/mathematiques', tags, objectives, prerequisites,
+    tags, objectives, prerequisites,
     sections: sections.map((s, idx) => (idx === 0 && diagram ? { ...s, diagram } : s)), quiz, exercises, memo, lexicon
   };
 }

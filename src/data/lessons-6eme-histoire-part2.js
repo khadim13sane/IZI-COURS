@@ -1,7 +1,7 @@
 /**
  * 6ème Histoire — Parties 3 et 4 (Leçons 13 à 22).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/histoire) et Guide d'usage MEN (oct. 2012).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ * et Guide d'usage MEN (oct. 2012).
  */
 
 export const LESSONS_6EME_HISTOIRE_PART2 = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'mesopotamie'],
     objectives: [
       'Localiser la Mésopotamie (« pays entre deux fleuves » : Tigre et Euphrate, actuel Irak) dans le Croissant fertile.',
@@ -83,7 +82,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'palestine'],
     objectives: [
       'Situer la Palestine / région du Levant entre la mer Méditerranée, le Jourdain, l’Égypte et la Mésopotamie.',
@@ -145,7 +143,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: 'Non précisée',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'methode', 'activite'],
     objectives: [
       'Mener une courte enquête documentaire (poser des questions, croiser des sources fiables).',
@@ -214,7 +211,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'grece'],
     objectives: [
       'Situer la Grèce antique (péninsule montagneuse et îles de la mer Égée) et expliquer pourquoi les Grecs deviennent marins et commerçants.',
@@ -277,7 +273,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'grece'],
     objectives: [
       'Connaître les principaux dieux grecs (Zeus, Athéna, Poséidon, Apollon) et la signification des Jeux olympiques.',
@@ -339,7 +334,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'rome'],
     objectives: [
       'Connaître les trois régimes politiques successifs de Rome : Royauté, République, Empire.',
@@ -402,7 +396,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'rome'],
     objectives: [
       'Expliquer ce qu’est la « Pax Romana » (paix romaine) et la romanisation des provinces (dont l’Afrique romaine).',
@@ -464,7 +457,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'christianisme'],
     objectives: [
       'Situer la naissance du christianisme au Ier siècle en Palestine romaine.',
@@ -527,7 +519,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'antiquite'],
     objectives: [
       'Comprendre l’affaiblissement de l’Empire romain et son partage en deux en 395 (Occident et Orient).',
@@ -591,7 +582,6 @@ export const LESSONS_6EME_HISTOIRE_PART2 = [
     duration: '1 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/histoire',
     tags: ['6eme', 'histoire', 'methode', 'activite'],
     objectives: [
       'Choisir un thème précis de 6ème et rassembler des informations fiables.',

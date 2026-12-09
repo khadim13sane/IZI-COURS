@@ -14,7 +14,6 @@ export const LESSONS_5EME_ANGLAIS_PART3 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Directions', 'Time', 'Timetables', 'Prepositions of place'],
     objectives: [
       'Dire l’heure et lire un emploi du temps ou un horaire de transport.',
@@ -132,7 +131,6 @@ export const LESSONS_5EME_ANGLAIS_PART3 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Relative pronouns', 'Who / Which / That', 'Senses', 'Descriptions'],
     objectives: [
       'Relier deux phrases simples à l’aide des pronoms relatifs who, which et that.',
@@ -254,7 +252,6 @@ export const LESSONS_5EME_ANGLAIS_PART3 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['First conditional', 'If + present / will', 'Polite requests', 'Could you'],
     objectives: [
       'Construire des phrases au first conditional pour exprimer une conséquence probable.',
@@ -370,7 +367,6 @@ export const LESSONS_5EME_ANGLAIS_PART3 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Reported speech', 'Say / Tell', 'Pronouns', 'Orders'],
     objectives: [
       'Distinguer say (sans COD de personne) et tell (suivi d’une personne : tell me/him).',

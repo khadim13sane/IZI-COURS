@@ -14,7 +14,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Plantes à fleurs', 'Pollinisation', 'Fécondation', 'Graine et fruit'],
     objectives: [
       'Identifier les pièces protectrices (sépales, pétales) et reproductrices (étamines, pistil) d’une fleur.',
@@ -133,7 +132,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Plantes sans fleurs', 'Spores', 'Fougères', 'Multiplication végétative'],
     objectives: [
       'Citer des exemples de plantes sans fleurs (fougères, mousses, algues).',
@@ -248,7 +246,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Sol', 'Humus', 'Perméabilité', 'Faune du sol'],
     objectives: [
       'Identifier les constituants d’un sol par décantation dans l’eau et par observation (sable, argile, humus, eau, air).',
@@ -363,7 +360,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Genèse du sol', 'Roche mère', 'Érosion', 'Protection des sols'],
     objectives: [
       'Décrire les grandes étapes de la formation d’un sol à partir d’une roche mère.',
@@ -473,7 +469,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Roches sédimentaires', 'Érosion', 'Sédimentation', 'Fossiles'],
     objectives: [
       'Décrire les 4 étapes de formation d’une roche sédimentaire (érosion, transport, dépôt, diagenèse).',
@@ -589,7 +584,6 @@ export const LESSONS_5EME_SVT_PART2 = [
     duration: '2 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/svt',
     tags: ['Ressources minières', 'Phosphates', 'Calcaire', 'Gestion durable'],
     objectives: [
       'Citer les principales utilisations des roches sédimentaires dans la vie quotidienne et l’industrie sénégalaise.',

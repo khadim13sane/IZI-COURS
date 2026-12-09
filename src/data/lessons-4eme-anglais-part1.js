@@ -2,7 +2,7 @@ function buildEn4Lesson({ id, part, chapter, title, description, duration, tags,
   return {
     id, isDemo: false, status: 'terminée', classId: '4eme', subjectId: 'anglais', series: 'Tronc commun',
     categoryId: 'cours', part, chapter, title, description, duration, offlineReady: true, hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/4eme/anglais', tags, objectives, prerequisites, sections, quiz, exercises, memo, lexicon
+    tags, objectives, prerequisites, sections, quiz, exercises, memo, lexicon
   };
 }
 

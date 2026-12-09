@@ -30,7 +30,6 @@ function buildGeoLesson({
     duration,
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/geographie',
     tags,
     objectives,
     prerequisites,

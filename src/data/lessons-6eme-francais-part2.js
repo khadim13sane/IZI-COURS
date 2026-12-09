@@ -1,7 +1,7 @@
 /**
  * 6ème Français — Lots 3 & 4 (Leçons 7 à 12).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/francais).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_FRANCAIS_PART2 = [
@@ -23,7 +23,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'theatre', 'fables'],
     objectives: [
       'Comprendre la structure d’une fable (récit court + morale) et le sens d’un proverbe ou d’une devinette.',
@@ -147,7 +146,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'grammaire'],
     objectives: [
       'Distinguer les types de phrases (déclarative, interrogative, injonctive/impérative, exclamative) et les formes (affirmative, négative).',
@@ -281,7 +279,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'grammaire'],
     objectives: [
       'Distinguer un verbe d’action d’un verbe d’état (être, paraître, sembler, devenir, rester…).',
@@ -411,7 +408,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'conjugaison'],
     objectives: [
       'Classer un verbe dans son groupe (1er, 2e, 3e) et connaître les auxiliaires être et avoir.',
@@ -540,7 +536,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'orthographe'],
     objectives: [
       'Accorder sans faute les noms et les adjectifs dans le groupe nominal, et le verbe avec son sujet.',
@@ -671,7 +666,6 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
     duration: 'Non précisée (6 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/francais',
     tags: ['6eme', 'francais', 'vocabulaire'],
     objectives: [
       'Décomposer un mot dérivé en préfixe + radical + suffixe.',

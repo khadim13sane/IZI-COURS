@@ -1,7 +1,7 @@
 /**
  * Complément de 6ème Mathématiques — Lots 5 à 7 (Leçons 13 à 19).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/mathematiques).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_MATHS_GEOM_FIN = [
@@ -23,7 +23,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'droites'],
     objectives: [
       'Reconnaître et tracer deux droites perpendiculaires (⊥) ou parallèles (//) à la règle et à l’équerre.',
@@ -155,7 +154,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'symetrie'],
     objectives: [
       'Construire le symétrique d’un point, d’un segment, d’une droite ou d’un cercle par rapport à une droite (d).',
@@ -293,7 +291,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'angles'],
     objectives: [
       'Nommer un angle (sommet et côtés) et connaître les différents types d’angles.',
@@ -434,7 +431,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'polygones'],
     objectives: [
       'Reconnaître et construire les triangles particuliers (rectangle, isocèle, équilatéral).',
@@ -571,7 +567,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'aires'],
     objectives: [
       'Distinguer le périmètre (contour) et l’aire (surface intérieure).',
@@ -705,7 +700,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'espace'],
     objectives: [
       'Décrire un pavé droit, un cube et un cylindre (faces, arêtes, sommets, bases).',
@@ -832,7 +826,6 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/mathematiques',
     tags: ['6eme', 'geometrie', 'sphere'],
     objectives: [
       'Distinguer une sphère (surface) d’une boule (volume).',

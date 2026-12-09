@@ -14,7 +14,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Sports', 'Hobbies', 'Like + V-ing', 'Can / Can’t'],
     objectives: [
       'Exprimer ses goûts avec like, love, enjoy, hate suivis d’un nom ou d’un verbe en -ing.',
@@ -139,7 +138,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Whose', 'Genitive ’s', 'Possessives', 'Pronouns'],
     objectives: [
       'Demander à qui appartient un objet avec Whose.',
@@ -265,7 +263,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Jobs', 'Passive voice', 'Made of / Made in', 'Processes'],
     objectives: [
       'Nommer des métiers courants et décrire ce que fait chaque professionnel.',
@@ -382,7 +379,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Present perfect', 'Ever / Never', 'Life experiences', 'Participle'],
     objectives: [
       'Former le present perfect aux formes affirmative, négative et interrogative.',
@@ -506,7 +502,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Simple past', 'Past continuous', 'Storytelling', 'When / While'],
     objectives: [
       'Conjuguer le simple past (régulier en -ed, irréguliers, did/didn’t) pour les actions achevées.',
@@ -623,7 +618,6 @@ export const LESSONS_5EME_ANGLAIS_PART2 = [
     duration: '4 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/anglais',
     tags: ['Comparative', 'Superlative', 'Town vs Village', 'Adjectives'],
     objectives: [
       'Décrire la vie en ville et la vie au village avec un vocabulaire précis.',

@@ -14,7 +14,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Symétrie centrale', 'Milieu', 'Centre de symétrie', 'Conservation'],
     objectives: [
       'Construire le symétrique d’un point, d’un segment, d’une droite et d’un cercle par rapport à un point O.',
@@ -153,7 +152,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Angles', 'Opposés par le sommet', 'Alternes-internes', 'Correspondants'],
     objectives: [
       'Reconnaître deux angles adjacents, complémentaires, supplémentaires ou opposés par le sommet.',
@@ -293,7 +291,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Parallélogramme', 'Diagonales', 'Côtés opposés', 'Aire'],
     objectives: [
       'Connaître et utiliser la définition et les propriétés d’un parallélogramme.',
@@ -435,7 +432,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '12 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Triangles', 'Inégalité triangulaire', 'Médiatrice', 'Cercle circonscrit'],
     objectives: [
       'Utiliser la somme des angles d’un triangle (180°) et les propriétés des triangles particuliers.',
@@ -574,7 +570,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Rectangle', 'Losange', 'Carré', 'Trapèze'],
     objectives: [
       'Reconnaître un rectangle, un losange, un carré et un trapèze grâce à leurs propriétés.',
@@ -718,7 +713,6 @@ export const LESSONS_5EME_MATHS_PART2 = [
     duration: '7 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/mathematiques',
     tags: ['Prisme droit', 'Cylindre', 'Patron', 'Aire latérale', 'Volume'],
     objectives: [
       'Décrire un prisme droit et un cylindre de révolution, et reconnaître leur patron.',

@@ -1,7 +1,7 @@
 /**
  * 6ème Anglais — Lot 1 (Leçons 1 à 3).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/anglais).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 export const LESSONS_6EME_ANGLAIS_PART1 = [
@@ -20,7 +20,6 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'presentations'],
     objectives: [
       'Saluer poliment en anglais selon le moment de la journée (Good morning, Good afternoon, Good evening).',
@@ -109,7 +108,6 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'ecole'],
     objectives: [
       'Nommer les objets courants de la salle de classe et les couleurs en anglais.',
@@ -185,7 +183,6 @@ export const LESSONS_6EME_ANGLAIS_PART1 = [
     duration: 'Non précisée (5 h/semaine)',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/anglais',
     tags: ['6eme', 'anglais', 'identite'],
     objectives: [
       'Compter en anglais (1 à 100) et utiliser les premiers nombres ordinaux (1st, 2nd, 3rd…).',

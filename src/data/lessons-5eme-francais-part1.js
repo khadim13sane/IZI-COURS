@@ -14,7 +14,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Théâtre', 'Comédie', 'Didascalies', 'Comique'],
     objectives: [
       'Distinguer les répliques, tirades, monologues, apartés et didascalies dans un texte de théâtre.',
@@ -157,7 +156,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '10 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Épopée', 'Soundjata', 'Mythe', 'Légende', 'Griot'],
     objectives: [
       'Distinguer l’épopée, le mythe et la légende par leurs fonctions et leurs personnages.',
@@ -292,7 +290,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Description', 'Portrait', 'Point de vue', 'Figures de style'],
     objectives: [
       'Organiser une description de lieu à l’aide de repères spatiaux précis.',
@@ -427,7 +424,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '8 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Récit', 'Dialogue', 'Ponctuation', 'Verbes introducteurs'],
     objectives: [
       'Structurer un récit complet selon les cinq étapes du schéma narratif.',
@@ -563,7 +559,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Lettre', 'Correspondance', 'Politesse', 'Message court'],
     objectives: [
       'Connaître la mise en page d’une lettre familière et d’une lettre de demande simple.',
@@ -698,7 +693,6 @@ export const LESSONS_5EME_FRANCAIS_PART1 = [
     duration: '6 h',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/5eme/francais',
     tags: ['Exposé', 'Débat', 'Argumentation', 'Recherche documentaire'],
     objectives: [
       'Utiliser efficacement un dictionnaire, une encyclopédie ou un sommaire pour trouver une information.',

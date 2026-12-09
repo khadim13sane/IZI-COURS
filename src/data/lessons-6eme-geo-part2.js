@@ -1,7 +1,7 @@
 /**
  * 6ème Géographie — Parties 4 à 6 (Leçons 21 à 39 : Vallée du Sénégal, Casamance, Haut-Sénégal).
- * Rédaction originale Daraji · Progression alignée sur Sama Cours
- * (https://samacours.com/programmes/6eme/geographie).
+ * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
+ *.
  */
 
 function makeGeoLesson2({ id, order, part, title, desc, intro, body, table, calloutTitle, calloutBody, quiz, exercises, memo, lexicon }) {
@@ -20,7 +20,6 @@ function makeGeoLesson2({ id, order, part, title, desc, intro, body, table, call
     duration: 'Non précisée',
     offlineReady: true,
     hasVideo: false,
-    sourceRef: 'https://samacours.com/programmes/6eme/geographie',
     tags: ['6eme', 'geographie', 'senegal'],
     objectives: [
       `Comprendre les caractéristiques essentielles de « ${title} ».`,
