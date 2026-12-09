@@ -5,6 +5,7 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 import { isAdminBypassActive } from './adminView.js';
+import { scheduleCloudSync } from '../lib/supabase.js';
 
 const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
 const memoryTdProgress = new Map();
@@ -629,6 +630,7 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
         store.addXp(5);
       }
       saveTdProgress(tdKey, prog);
+      scheduleCloudSync(store);
       showToast(`Exercice ${num} validé ! +5 XP · Corrigé débloqué.`);
       rerender();
     });

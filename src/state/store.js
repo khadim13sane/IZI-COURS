@@ -92,6 +92,69 @@ class DarajiStore {
       // Ignore quota errors in constrained environments
     }
     this.listeners.forEach((cb) => cb(this.state));
+    if (typeof this.cloudSyncHandler === 'function') {
+      this.cloudSyncHandler(this);
+    }
+  }
+
+  setCloudSyncHandler(fn) {
+    this.cloudSyncHandler = typeof fn === 'function' ? fn : null;
+  }
+
+  hydrateFromCloud({ profile, lessonRows = [] } = {}) {
+    if (profile && typeof profile === 'object') {
+      this.state.profile = {
+        ...this.state.profile,
+        firstName: profile.first_name || this.state.profile.firstName,
+        lastName: profile.last_name || this.state.profile.lastName,
+        school: profile.school || this.state.profile.school,
+        classId: profile.class_id || this.state.profile.classId,
+        seriesId: profile.series_id || this.state.profile.seriesId,
+        seriesLabel: profile.series_label || this.state.profile.seriesLabel,
+        examGoal: profile.exam_goal || this.state.profile.examGoal
+      };
+      if (typeof profile.xp === 'number') {
+        this.state.xp = Math.max(Number(this.state.xp) || 0, profile.xp);
+      }
+      if (typeof profile.data_saver === 'boolean') {
+        this.state.dataSaver = profile.data_saver;
+      }
+    }
+
+    if (Array.isArray(lessonRows) && lessonRows.length > 0) {
+      const completedSet = new Set(this.state.completedLessons || []);
+      const favSet = new Set(this.state.favorites || []);
+      const quizScores = { ...(this.state.quizScores || {}) };
+
+      for (const row of lessonRows) {
+        if (!row?.lesson_id) continue;
+        if (row.completed) completedSet.add(row.lesson_id);
+        if (row.is_favorite) favSet.add(row.lesson_id);
+        if (typeof row.best_quiz_score === 'number' && typeof row.best_quiz_total === 'number' && row.best_quiz_total > 0) {
+          const prev = quizScores[row.lesson_id];
+          const prevBest = prev ? Number(prev.bestScore ?? prev.score ?? 0) : -1;
+          if (row.best_quiz_score >= prevBest) {
+            quizScores[row.lesson_id] = {
+              score: row.best_quiz_score,
+              total: row.best_quiz_total,
+              bestScore: row.best_quiz_score,
+              bestTotal: row.best_quiz_total
+            };
+          }
+        }
+      }
+
+      this.state.completedLessons = [...completedSet];
+      this.state.favorites = [...favSet];
+      this.state.quizScores = quizScores;
+    }
+
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+    } catch {
+      // ignore
+    }
+    this.listeners.forEach((cb) => cb(this.state));
   }
 
   subscribe(cb) {

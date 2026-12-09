@@ -4,6 +4,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { formatExerciseContent } from '../utils/mathFormat.js';
+import { saveMockExamResultCloud } from '../lib/supabase.js';
 
 let mockExamTimerId = null;
 
@@ -543,6 +544,15 @@ function persistMockExamToStore(store, session, paper) {
     }))
   });
   session.savedRecordId = record.id;
+  saveMockExamResultCloud({
+    examLevel: examBadgeLabel(paper.exam),
+    subject: paper.subjectLabel || paper.subjectId,
+    format: session.format,
+    scoreOn20: scoreOutOf20,
+    mention: mention.label,
+    durationSeconds: elapsedSeconds,
+    details: { paperId: paper.id, paperTitle: paper.title }
+  }).catch(() => null);
 }
 
 export function bindMockExamView(container, store, params = {}, rerender = () => {}) {

@@ -10,6 +10,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminBypassActive } from './adminView.js';
+import { scheduleCloudSync } from '../lib/supabase.js';
 
 const ANNALES_DISS_STORAGE_KEY = 'daraji_annales_diss_v1';
 let memoryAnnalesDissState = {};
@@ -883,6 +884,7 @@ export function bindMethodoView(container, store, rerender = () => {}) {
         onPaper,
         unlocked: true
       });
+      scheduleCloudSync(store);
       showToast('Correction débloquée ! +15 XP ajoutés à ta progression.');
       rerender();
     });

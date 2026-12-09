@@ -5,7 +5,7 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAccessToken } from '../lib/supabase.js';
+import { getAccessToken, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -16,10 +16,13 @@ function buildFeaturedCardsForClass(store, classId, rawFeatured) {
   const clsName = cls?.name || classId;
   const classLessons = store.getLessonsByFilter({ classId });
 
-  const matchedPinned = (rawFeatured || [])
+  const cloudFeat = getCachedCloudFeatured();
+  const mergedRawFeatured = Array.isArray(cloudFeat) && cloudFeat.length ? [...cloudFeat, ...(rawFeatured || [])] : (rawFeatured || []);
+
+  const matchedPinned = mergedRawFeatured
     .filter((item) => {
       const lesson = item.lessonId ? store.getLessonById(item.lessonId) : null;
-      return lesson ? lesson.classId === classId : false;
+      return lesson ? lesson.classId === classId : item.classId === classId;
     })
     .map((item) => ({
       ...item,
@@ -383,7 +386,13 @@ export function renderHomeView(store) {
               <div class="stack-sm">
                 <div class="cluster">
                   <span class="badge badge-coral" style="align-self:flex-start;">Recommandé · BFEM &amp; Bac</span>
-                  ${isAdminBypassActive() ? '<span class="badge badge-success">Actif (Mode Admin)</span>' : ''}
+                  ${
+                    isAdminBypassActive()
+                      ? '<span class="badge badge-success">Actif (Mode Admin)</span>'
+                      : isCloudPassActive()
+                        ? '<span class="badge badge-success">Pass Daraji actif</span>'
+                        : ''
+                  }
                 </div>
                 <h3>Pass Daraji</h3>
                 <p class="muted">Tout débloquer sans engagement ni renouvellement automatique.</p>

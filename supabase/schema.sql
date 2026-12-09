@@ -261,3 +261,149 @@ create policy "featured_admin_delete"
   using (
     exists (select 1 from public.profiles p where p.user_id = (select auth.uid()) and p.role = 'admin')
   );
+
+-- ----------------------------------------------------------------------------
+-- 7. TRIGGER AUTO-PROFIL & TABLES FULL-STACK (Dissertations, Examens, Devoirs)
+-- ----------------------------------------------------------------------------
+create or replace function public.handle_new_user()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  insert into public.profiles (user_id, first_name, role)
+  values (new.id, coalesce(new.raw_user_meta_data ->> 'first_name', ''), 'student')
+  on conflict (user_id) do nothing;
+  return new;
+end;
+$$;
+
+revoke all on function public.handle_new_user() from public, anon, authenticated;
+
+drop trigger if exists on_auth_user_created on auth.users;
+create trigger on_auth_user_created
+  after insert on auth.users
+  for each row execute function public.handle_new_user();
+
+create table if not exists public.dissertation_progress (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  annale_id text not null,
+  unlocked boolean not null default false,
+  draft text not null default '',
+  on_paper boolean not null default false,
+  updated_at timestamptz not null default now(),
+  unique (user_id, annale_id)
+);
+
+drop trigger if exists trg_dissertation_progress_updated_at on public.dissertation_progress;
+create trigger trg_dissertation_progress_updated_at
+  before update on public.dissertation_progress
+  for each row execute function public.set_updated_at();
+
+alter table public.dissertation_progress enable row level security;
+
+create policy "dissertation_progress_select_own"
+  on public.dissertation_progress for select to authenticated
+  using ((select auth.uid()) = user_id);
+
+create policy "dissertation_progress_insert_own"
+  on public.dissertation_progress for insert to authenticated
+  with check ((select auth.uid()) = user_id);
+
+create policy "dissertation_progress_update_own"
+  on public.dissertation_progress for update to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+create policy "dissertation_progress_delete_own"
+  on public.dissertation_progress for delete to authenticated
+  using ((select auth.uid()) = user_id);
+
+create table if not exists public.mock_exam_results (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  exam_level text not null default 'BFEM',
+  subject text not null,
+  format text not null default 'express',
+  score_on_20 numeric(4,2) not null check (score_on_20 >= 0 and score_on_20 <= 20),
+  mention text not null default '',
+  duration_seconds integer not null default 0 check (duration_seconds >= 0),
+  details jsonb not null default '{}'::jsonb,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists idx_mock_exam_results_user on public.mock_exam_results(user_id, created_at desc);
+
+alter table public.mock_exam_results enable row level security;
+
+create policy "mock_exam_results_select_own"
+  on public.mock_exam_results for select to authenticated
+  using ((select auth.uid()) = user_id);
+
+create policy "mock_exam_results_insert_own"
+  on public.mock_exam_results for insert to authenticated
+  with check ((select auth.uid()) = user_id);
+
+create policy "mock_exam_results_delete_own"
+  on public.mock_exam_results for delete to authenticated
+  using ((select auth.uid()) = user_id);
+
+create table if not exists public.teacher_assignments (
+  id uuid primary key default gen_random_uuid(),
+  code text not null unique,
+  teacher_user_id uuid references auth.users(id) on delete set null,
+  teacher_name text not null,
+  class_name text not null,
+  class_id text not null,
+  subject_id text not null,
+  lesson_ids text[] not null default '{}',
+  question_count integer not null default 5 check (question_count between 1 and 30),
+  due_date text not null default '',
+  created_at timestamptz not null default now()
+);
+
+alter table public.teacher_assignments enable row level security;
+
+create policy "teacher_assignments_select_by_code"
+  on public.teacher_assignments for select to anon, authenticated
+  using (true);
+
+create policy "teacher_assignments_insert_valid"
+  on public.teacher_assignments for insert to anon, authenticated
+  with check (
+    char_length(trim(teacher_name)) >= 2
+    and char_length(trim(code)) >= 4
+    and (teacher_user_id is null or teacher_user_id = (select auth.uid()))
+  );
+
+create policy "teacher_assignments_delete_own"
+  on public.teacher_assignments for delete to authenticated
+  using ((select auth.uid()) = teacher_user_id);
+
+create table if not exists public.assignment_submissions (
+  id uuid primary key default gen_random_uuid(),
+  assignment_id uuid not null references public.teacher_assignments(id) on delete cascade,
+  student_user_id uuid references auth.users(id) on delete set null,
+  student_name text not null,
+  score integer not null check (score >= 0),
+  total integer not null check (total > 0 and score <= total),
+  missed_questions text[] not null default '{}',
+  submitted_at timestamptz not null default now()
+);
+
+create index if not exists idx_assignment_submissions_assignment on public.assignment_submissions(assignment_id, submitted_at desc);
+
+alter table public.assignment_submissions enable row level security;
+
+create policy "assignment_submissions_select_all"
+  on public.assignment_submissions for select to anon, authenticated
+  using (true);
+
+create policy "assignment_submissions_insert_valid"
+  on public.assignment_submissions for insert to anon, authenticated
+  with check (
+    char_length(trim(student_name)) >= 2
+    and (student_user_id is null or student_user_id = (select auth.uid()))
+  );

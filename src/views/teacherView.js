@@ -4,6 +4,11 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline } from '../utils/mathFormat.js';
+import {
+  createCloudAssignment,
+  submitCloudAssignment,
+  fetchCloudSubmissionsByCodes
+} from '../lib/supabase.js';
 
 function encodeQuery(params) {
   return Object.entries(params)
@@ -423,8 +428,18 @@ export function bindTeacherView(container, store, params = {}, rerender = () => 
       questionCount: draftTeacherState.questionCount,
       deadline: draftTeacherState.deadline
     });
+    createCloudAssignment({
+      code: record.id,
+      teacherName,
+      className,
+      classId: draftTeacherState.classId,
+      subjectId: draftTeacherState.subjectId,
+      lessonIds: [...draftTeacherState.lessonIds],
+      questionCount: draftTeacherState.questionCount,
+      dueDate: draftTeacherState.deadline
+    }).catch(() => null);
     draftTeacherState.lastCreated = record;
-    showToast('Devoir créé ! Partagez le lien sur le groupe WhatsApp.');
+    showToast('Devoir créé et synchronisé ! Partagez le lien sur le groupe WhatsApp.');
     rerender();
   });
 
@@ -450,6 +465,37 @@ export function bindTeacherView(container, store, params = {}, rerender = () => 
       showToast('Lien prêt à être copié.');
     }
   });
+  // Charger en arrière-plan les copies élèves synchronisées depuis Supabase
+  const existingAssignments = store.getTeacherAssignments();
+  const assignmentCodes = existingAssignments.map((a) => a.id).filter(Boolean);
+  if (assignmentCodes.length > 0 && !container.dataset.cloudSubsLoaded) {
+    container.dataset.cloudSubsLoaded = '1';
+    fetchCloudSubmissionsByCodes(assignmentCodes)
+      .then((byCode) => {
+        let added = 0;
+        for (const a of existingAssignments) {
+          const cloudSubs = byCode[a.id] || [];
+          const existingKeys = new Set(
+            (a.submissions || []).map((s) => `${s.studentName}|${s.score}|${s.total}`)
+          );
+          for (const cs of cloudSubs) {
+            const key = `${cs.studentName}|${cs.score}|${cs.total}`;
+            if (!existingKeys.has(key)) {
+              store.recordAssignmentSubmission(a, {
+                studentName: cs.studentName,
+                score: cs.score,
+                total: cs.total,
+                wrongQuestions: cs.missedQuestions || []
+              });
+              existingKeys.add(key);
+              added += 1;
+            }
+          }
+        }
+        if (added > 0) rerender();
+      })
+      .catch(() => null);
+  }
 }
 
 /* =========================================================
@@ -687,6 +733,14 @@ export function bindAssignmentView(container, store, params = {}) {
             wrongQuestions
           }
         );
+
+        submitCloudAssignment({
+          code: assignmentId,
+          studentName,
+          score,
+          total: questions.length,
+          missedQuestions: wrongQuestions
+        }).catch(() => null);
 
         if (resultCard) {
           resultCard.hidden = false;

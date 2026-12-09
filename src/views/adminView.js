@@ -1,6 +1,7 @@
 import { renderBreadcrumb } from '../components/breadcrumb.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
+import { fetchCloudAdminStats, saveCloudFeaturedItem } from '../lib/supabase.js';
 
 let activeAdminTab = 'lessons';
 let editingLessonId = '';
@@ -220,6 +221,15 @@ export function renderAdminView(store) {
             <button type="submit" class="btn btn-primary btn-sm">Enregistrer</button>
           </div>
         </form>
+
+        <div class="card card-lavender" id="admin-cloud-stats-bar" style="margin-bottom:1rem;padding:0.85rem 1rem;">
+          <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;gap:0.65rem;">
+            <span class="badge badge-violet">Supabase Full-Stack · Live</span>
+            <span class="muted" id="admin-cloud-stats-text" style="font-size:0.86rem;">
+              Chargement des statistiques Supabase...
+            </span>
+          </div>
+        </div>
 
         <div class="tabs" role="tablist" aria-label="Sections d'administration">
           <button type="button" class="tab-btn ${activeAdminTab === 'lessons' ? 'is-active' : ''}" data-admin-tab="lessons">Leçons &amp; Documents</button>
@@ -563,6 +573,21 @@ export function bindAdminView(container, store, rerender) {
     return;
   }
 
+  const cloudStatsEl = container.querySelector('#admin-cloud-stats-text');
+  if (cloudStatsEl) {
+    fetchCloudAdminStats()
+      .then((stats) => {
+        if (!stats) {
+          cloudStatsEl.textContent = 'Mode hors ligne (synchronisation automatique dès retour réseau).';
+          return;
+        }
+        cloudStatsEl.textContent = `Base connectée · ${stats.featuredCount} carte(s) À la une · ${stats.assignmentsCount} devoir(s) prof · ${stats.submissionsCount} copie(s) élève${stats.userEmail ? ` · Compte : ${stats.userEmail}` : ''}`;
+      })
+      .catch(() => {
+        cloudStatsEl.textContent = 'Mode hors ligne.';
+      });
+  }
+
   container.querySelector('#admin-dash-unlock-toggle')?.addEventListener('click', () => {
     const next = !isAdminUnlockAll();
     setAdminUnlockAll(next);
@@ -710,16 +735,21 @@ export function bindAdminView(container, store, rerender) {
   featForm?.addEventListener('submit', (e) => {
     e.preventDefault();
     const fd = new FormData(featForm);
-    store.upsertFeatured({
+    const lessonId = String(fd.get('lessonId'));
+    const lesson = store.getLessonById(lessonId);
+    const payload = {
       id: `feat-${Date.now().toString(36)}`,
+      classId: lesson?.classId || '3eme',
       tag: String(fd.get('tag')).trim(),
       title: String(fd.get('title')).trim(),
       description: String(fd.get('description')).trim(),
       image: './assets/images/exam-prep.jpg',
       imageAlt: 'Illustration de révision scolaire Daraji',
-      lessonId: String(fd.get('lessonId'))
-    });
-    showToast('Ajouté à « À la une » !');
+      lessonId
+    };
+    store.upsertFeatured(payload);
+    saveCloudFeaturedItem(payload).catch(() => null);
+    showToast('Ajouté à « À la une » (local + Supabase) !');
     rerender();
   });
 

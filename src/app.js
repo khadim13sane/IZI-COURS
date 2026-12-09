@@ -30,7 +30,12 @@ import { renderTdView, bindTdView } from './views/tdView.js';
 import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
 import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
-import { initSupabase, syncLocalToSupabase } from './lib/supabase.js';
+import {
+  initSupabase,
+  syncLocalToSupabase,
+  scheduleCloudSync,
+  fetchCloudFeaturedItems
+} from './lib/supabase.js';
 import { showToast } from './components/toast.js';
 
 let isOnline = navigator.onLine;
@@ -331,9 +336,21 @@ function bootApp() {
       badge.textContent = online ? 'En ligne · Cache prêt' : 'Mode hors connexion actif';
     }
   });
+  store.setCloudSyncHandler(() => scheduleCloudSync(store));
   renderApp();
   initSupabase()
-    .then((client) => (client ? syncLocalToSupabase(store) : null))
+    .then(async (client) => {
+      if (!client) return null;
+      const [cloudFeatured, syncRes] = await Promise.all([
+        fetchCloudFeaturedItems().catch(() => null),
+        syncLocalToSupabase(store).catch(() => null)
+      ]);
+      const currentHash = window.location.hash || '#/';
+      if ((syncRes?.pulledProfile || (cloudFeatured && cloudFeatured.length)) && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
+        renderApp();
+      }
+      return client;
+    })
     .catch(() => null);
 }
 
