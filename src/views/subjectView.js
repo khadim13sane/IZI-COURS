@@ -2,6 +2,7 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon, hasIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { SERIES_BY_CLASS_SUBJECT } from '../data/curriculum.js';
+import { METHODO_CLASSES } from '../data/methodoData.js';
 import {
   CURRICULUM_SOURCES_CATALOG,
   LESSONS_6EME_MATHS_PLAN,
@@ -431,25 +432,25 @@ export function renderSubjectView(store, classId, subjectId) {
         </p>
       </section>
 
-      ${
-        subj.id === 'francais' && (cls.id === '3eme' || cls.id === 'premiere' || cls.id === 'terminale')
-          ? `<section class="card" id="subject-methodo-banner" style="margin-top:0.9rem;border:1.5px solid rgba(109, 40, 217, 0.25);">
-              <div class="cluster" style="justify-content:space-between;align-items:center;">
-                <div class="stack-sm" style="gap:0.25rem;">
-                  <div class="cluster">
-                    <span class="badge badge-violet">${escapeHtml(cls.name)}</span>
-                    <span class="badge badge-coral">BFEM &amp; Bac</span>
-                  </div>
-                  <strong style="font-size:1.05rem;">Méthodo &amp; Dissertations (${escapeHtml(cls.name)})</strong>
-                  <p class="muted" style="font-size:0.88rem;margin:0;">
-                    Fiches pas à pas (dissertation, commentaire composé, résumé), sujets corrigés et banque de citations.
-                  </p>
-                </div>
-                <a href="#/methodo" class="btn btn-primary btn-sm" id="subject-open-methodo-btn">Ouvrir Méthodo &amp; Dissertations</a>
+      ${(() => {
+        const methodoMeta = subj.id === 'francais' ? METHODO_CLASSES.find((m) => m.id === cls.id) : null;
+        if (!methodoMeta) return '';
+        return `<section class="card" id="subject-methodo-banner" style="margin-top:0.9rem;border:1.5px solid rgba(109, 40, 217, 0.25);">
+          <div class="cluster" style="justify-content:space-between;align-items:center;">
+            <div class="stack-sm" style="gap:0.25rem;">
+              <div class="cluster">
+                <span class="badge badge-violet">${escapeHtml(methodoMeta.label)}</span>
+                <span class="badge badge-coral">${escapeHtml(methodoMeta.examBadge)}</span>
               </div>
-            </section>`
-          : ''
-      }
+              <strong style="font-size:1.05rem;">Méthodo &amp; Dissertations (${escapeHtml(methodoMeta.label)})</strong>
+              <p class="muted" style="font-size:0.88rem;margin:0;">
+                ${escapeHtml(methodoMeta.subtitle)}
+              </p>
+            </div>
+            <a href="#/methodo?classe=${encodeURIComponent(methodoMeta.id)}" class="btn btn-primary btn-sm" id="subject-open-methodo-btn">Ouvrir Méthodo &amp; Dissertations</a>
+          </div>
+        </section>`;
+      })()}
 
       <section class="section" style="padding-bottom:0.5rem;">
         <div class="subject-resource-grid" id="subject-resource-grid">

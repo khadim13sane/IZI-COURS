@@ -1,4 +1,5 @@
 import {
+  METHODO_CLASSES,
   METHODO_GUIDES,
   CORRECTED_DISSERTATIONS,
   QUOTES_BANK
@@ -8,21 +9,36 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 
+let activeClassId = '';
 let activeTab = 'guides'; // 'guides' | 'dissertations' | 'quotes'
 let dissSubjectFilter = '';
 let dissThemeFilter = '';
 let quoteMovementFilter = '';
 let quoteThemeFilter = '';
 
-function buildAssistantPlanPrompt(diss) {
-  return `Sujet de dissertation (${diss.subject}) : "${diss.title}". Peux-tu m'aider étape par étape à évaluer ma problématique et mon plan détaillé pour ce sujet ?`;
+export function normalizeMethodoClass(raw) {
+  const val = String(raw || '').trim().toLowerCase();
+  if (val === '3eme' || val === '3e') return '3eme';
+  if (val === 'seconde' || val === '2nde' || val === '2de') return 'seconde';
+  if (val === 'premiere' || val === '1ere' || val === '1re') return 'premiere';
+  if (val === 'terminale' || val === 'tle') return 'terminale';
+  return '';
 }
 
-function renderGuidesTab() {
+function getClassMeta(classId) {
+  return METHODO_CLASSES.find((c) => c.id === classId) || METHODO_CLASSES[0];
+}
+
+function buildAssistantPlanPrompt(diss, classMeta) {
+  return `Sujet (${classMeta.label} · ${diss.subject}) : "${diss.title}". Peux-tu m'aider étape par étape à évaluer ma problématique et mon plan détaillé pour ce sujet ?`;
+}
+
+function renderGuidesTab(guides) {
   return `
     <div class="grid grid-2" id="methodo-guides-grid">
-      ${METHODO_GUIDES.map(
-        (g) => `
+      ${guides
+        .map(
+          (g) => `
         <article class="card stack-sm" data-guide-id="${escapeHtml(g.id)}">
           <div class="cluster" style="justify-content:space-between;">
             <div class="cluster">
@@ -63,16 +79,20 @@ function renderGuidesTab() {
           </div>
         </article>
       `
-      ).join('')}
+        )
+        .join('')}
     </div>
   `;
 }
 
-function renderDissertationsTab() {
-  const subjects = [...new Set(CORRECTED_DISSERTATIONS.map((d) => d.subject))];
-  const themes = [...new Set(CORRECTED_DISSERTATIONS.map((d) => d.theme))];
+function renderDissertationsTab(classDissertations, classMeta) {
+  const subjects = [...new Set(classDissertations.map((d) => d.subject))];
+  const themes = [...new Set(classDissertations.map((d) => d.theme))];
 
-  const filtered = CORRECTED_DISSERTATIONS.filter((d) => {
+  if (dissSubjectFilter && !subjects.includes(dissSubjectFilter)) dissSubjectFilter = '';
+  if (dissThemeFilter && !themes.includes(dissThemeFilter)) dissThemeFilter = '';
+
+  const filtered = classDissertations.filter((d) => {
     if (dissSubjectFilter && d.subject !== dissSubjectFilter) return false;
     if (dissThemeFilter && d.theme !== dissThemeFilter) return false;
     return true;
@@ -81,23 +101,27 @@ function renderDissertationsTab() {
   return `
     <div class="stack-md">
       <div class="card card-lavender">
-        <div class="grid grid-2">
+        <div class="grid ${subjects.length > 1 ? 'grid-2' : 'grid-1'}">
+          ${
+            subjects.length > 1
+              ? `<div class="form-field">
+                  <label for="methodo-diss-subject">Matière</label>
+                  <select id="methodo-diss-subject" class="select">
+                    <option value="">Toutes les matières (${classDissertations.length})</option>
+                    ${subjects
+                      .map(
+                        (s) =>
+                          `<option value="${escapeHtml(s)}" ${dissSubjectFilter === s ? 'selected' : ''}>${escapeHtml(s)}</option>`
+                      )
+                      .join('')}
+                  </select>
+                </div>`
+              : ''
+          }
           <div class="form-field">
-            <label for="methodo-diss-subject">Matière</label>
-            <select id="methodo-diss-subject" class="select">
-              <option value="">Toutes les matières (${CORRECTED_DISSERTATIONS.length})</option>
-              ${subjects
-                .map(
-                  (s) =>
-                    `<option value="${escapeHtml(s)}" ${dissSubjectFilter === s ? 'selected' : ''}>${escapeHtml(s)}</option>`
-                )
-                .join('')}
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="methodo-diss-theme">Thème</label>
+            <label for="methodo-diss-theme">Thème (${escapeHtml(classMeta.label)})</label>
             <select id="methodo-diss-theme" class="select">
-              <option value="">Tous les thèmes</option>
+              <option value="">Tous les thèmes (${classDissertations.length})</option>
               ${themes
                 .map(
                   (t) =>
@@ -114,14 +138,14 @@ function renderDissertationsTab() {
           ? `<div class="stack-md" id="methodo-dissertations-list">
               ${filtered
                 .map((d) => {
-                  const aiPrompt = buildAssistantPlanPrompt(d);
+                  const aiPrompt = buildAssistantPlanPrompt(d, classMeta);
                   return `
                   <article class="card stack-md" data-diss-id="${escapeHtml(d.id)}">
                     <div class="cluster" style="justify-content:space-between;">
                       <div class="cluster">
                         <span class="badge ${d.subject === 'Philosophie' ? 'badge-coral' : 'badge-violet'}">${escapeHtml(d.subject)}</span>
                         <span class="badge badge-indigo">${escapeHtml(d.theme)}</span>
-                        <span class="badge badge-success">${escapeHtml(d.level)}</span>
+                        <span class="badge badge-success">${escapeHtml(classMeta.label)} · ${escapeHtml(classMeta.examBadge)}</span>
                       </div>
                       <a
                         href="#/assistant?prompt=${encodeURIComponent(aiPrompt)}"
@@ -144,7 +168,7 @@ function renderDissertationsTab() {
 
                     <div class="stack-sm">
                       <h3 style="font-size:1rem;margin:0;">Plan détaillé</h3>
-                      <div class="grid grid-3" style="gap:0.75rem;">
+                      <div class="grid ${d.plan.length === 2 ? 'grid-2' : 'grid-3'}" style="gap:0.75rem;">
                         ${d.plan
                           .map(
                             (p) => `
@@ -170,7 +194,7 @@ function renderDissertationsTab() {
                         </div>
                         <p><strong>Extrait rédigé :</strong> ${escapeHtml(d.modelEssay.bodyExcerpt)}</p>
                         <div class="methodo-transition-highlight">
-                          <span class="badge badge-coral">Transition II → III</span>
+                          <span class="badge badge-coral">Transition</span>
                           <span>${escapeHtml(d.modelEssay.transition2)}</span>
                         </div>
                         <p><strong>Conclusion :</strong> ${escapeHtml(d.modelEssay.conclusion)}</p>
@@ -182,18 +206,21 @@ function renderDissertationsTab() {
                 .join('')}
             </div>`
           : `<div class="card">
-              <p class="muted">Aucune dissertation ne correspond à ces filtres.</p>
+              <p class="muted">Aucun sujet ne correspond à ces filtres.</p>
             </div>`
       }
     </div>
   `;
 }
 
-function renderQuotesTab() {
-  const movements = [...new Set(QUOTES_BANK.map((q) => q.movement))];
-  const themes = [...new Set(QUOTES_BANK.map((q) => q.theme))];
+function renderQuotesTab(classQuotes) {
+  const movements = [...new Set(classQuotes.map((q) => q.movement))];
+  const themes = [...new Set(classQuotes.map((q) => q.theme))];
 
-  const filtered = QUOTES_BANK.filter((q) => {
+  if (quoteMovementFilter && !movements.includes(quoteMovementFilter)) quoteMovementFilter = '';
+  if (quoteThemeFilter && !themes.includes(quoteThemeFilter)) quoteThemeFilter = '';
+
+  const filtered = classQuotes.filter((q) => {
     if (quoteMovementFilter && q.movement !== quoteMovementFilter) return false;
     if (quoteThemeFilter && q.theme !== quoteThemeFilter) return false;
     return true;
@@ -204,9 +231,9 @@ function renderQuotesTab() {
       <div class="card card-lavender">
         <div class="grid grid-2">
           <div class="form-field">
-            <label for="methodo-quote-movement">Courant littéraire / philosophique</label>
+            <label for="methodo-quote-movement">Courant</label>
             <select id="methodo-quote-movement" class="select">
-              <option value="">Tous les courants (${QUOTES_BANK.length})</option>
+              <option value="">Tous les courants (${classQuotes.length})</option>
               ${movements
                 .map(
                   (m) =>
@@ -268,21 +295,34 @@ function renderQuotesTab() {
 }
 
 export function renderMethodoView(store, params = {}) {
+  const fromParam = normalizeMethodoClass(params.classe);
+  if (fromParam) {
+    activeClassId = fromParam;
+  } else if (!activeClassId) {
+    const profileClass = normalizeMethodoClass(store.getState().profile?.classId);
+    activeClassId = profileClass || '3eme';
+  }
+
   if (params.tab && ['guides', 'dissertations', 'quotes'].includes(params.tab)) {
     activeTab = params.tab;
   }
+
+  const classMeta = getClassMeta(activeClassId);
+  const classGuides = METHODO_GUIDES.filter((g) => g.classes.includes(activeClassId));
+  const classDissertations = CORRECTED_DISSERTATIONS.filter((d) => d.classes.includes(activeClassId));
+  const classQuotes = QUOTES_BANK.filter((q) => q.classes.includes(activeClassId));
 
   return `
     <div class="container">
       ${renderBreadcrumb(
         [
           { label: 'Accueil', href: '#/' },
-          { label: 'Ressources', href: '#/recherche' },
-          { label: 'Méthodo & Dissertations' }
+          { label: classMeta.label, href: `#/classe/${encodeURIComponent(classMeta.id)}/francais` },
+          { label: `Méthodo & Dissertations (${classMeta.label})` }
         ],
         {
-          title: 'Daraji — Méthodo & Dissertations',
-          text: 'Savoir-faire, dissertations corrigées et banque de citations (3ème, 1ère, Terminale).'
+          title: `Daraji — Méthodo & Dissertations (${classMeta.label})`,
+          text: classMeta.subtitle
         }
       )}
 
@@ -290,38 +330,52 @@ export function renderMethodoView(store, params = {}) {
         <div class="section-header section-header-row">
           <div>
             <div class="cluster" style="margin-bottom:0.4rem;">
-              <span class="badge badge-violet">3ème · 1ère · Terminale</span>
-              <span class="badge badge-coral">BFEM &amp; Baccalauréat</span>
+              <span class="badge badge-violet">${escapeHtml(classMeta.label)}</span>
+              <span class="badge badge-coral">${escapeHtml(classMeta.examBadge)}</span>
             </div>
-            <h1>Méthodo &amp; Dissertations</h1>
-            <p class="muted">
-              Maîtrise les épreuves littéraires et philosophiques avec nos fiches méthodes pas à pas, dissertations corrigées et citations prêtes à citer.
-            </p>
+            <h1>Méthodo &amp; Dissertations (${escapeHtml(classMeta.label)})</h1>
+            <p class="muted">${escapeHtml(classMeta.subtitle)}</p>
           </div>
-          <a href="#/assistant?prompt=${encodeURIComponent('Aide-moi à construire une problématique et un plan de dissertation étape par étape.')}" class="btn btn-primary btn-sm" id="methodo-top-ai-btn">
+          <a href="#/assistant?prompt=${encodeURIComponent(`Aide-moi en ${classMeta.label} à construire ma problématique et mon plan de dissertation étape par étape.`)}" class="btn btn-primary btn-sm" id="methodo-top-ai-btn">
             ${renderIcon('sparkles', { size: 16 })}
             <span>Faire corriger mon plan par l’Assistant</span>
           </a>
         </div>
 
+        <div class="cluster" id="methodo-class-tabs" role="group" aria-label="Choisir le niveau de classe" style="margin-bottom:1rem;">
+          <span class="muted" style="font-size:0.85rem;font-weight:700;">Niveau :</span>
+          ${METHODO_CLASSES.map(
+            (c) => `
+            <button
+              type="button"
+              class="btn btn-sm ${c.id === activeClassId ? 'btn-primary' : 'btn-outline'}"
+              data-methodo-class="${escapeHtml(c.id)}"
+              aria-pressed="${c.id === activeClassId ? 'true' : 'false'}"
+            >
+              ${escapeHtml(c.label)}
+            </button>
+          `
+          ).join('')}
+        </div>
+
         <div class="tabs" role="tablist" aria-label="Sections Méthodo et Dissertations" style="margin-bottom:1.25rem;">
           <button type="button" class="tab-btn ${activeTab === 'guides' ? 'is-active' : ''}" data-methodo-tab="guides">
-            Savoir-faire (Méthodes)
+            Savoir-faire (${classGuides.length})
           </button>
           <button type="button" class="tab-btn ${activeTab === 'dissertations' ? 'is-active' : ''}" data-methodo-tab="dissertations">
-            Dissertations corrigées (${CORRECTED_DISSERTATIONS.length})
+            Sujets corrigés (${classDissertations.length})
           </button>
           <button type="button" class="tab-btn ${activeTab === 'quotes' ? 'is-active' : ''}" data-methodo-tab="quotes">
-            Banque de citations &amp; auteurs (${QUOTES_BANK.length})
+            Citations &amp; auteurs (${classQuotes.length})
           </button>
         </div>
 
         ${
           activeTab === 'guides'
-            ? renderGuidesTab()
+            ? renderGuidesTab(classGuides)
             : activeTab === 'dissertations'
-            ? renderDissertationsTab()
-            : renderQuotesTab()
+            ? renderDissertationsTab(classDissertations, classMeta)
+            : renderQuotesTab(classQuotes)
         }
       </section>
     </div>
@@ -331,7 +385,22 @@ export function renderMethodoView(store, params = {}) {
 export function bindMethodoView(container, store, rerender = () => {}) {
   bindBreadcrumbShare(container, {
     title: 'Daraji — Méthodo & Dissertations',
-    text: 'Méthodes de dissertation, sujets corrigés et citations sur Daraji'
+    text: 'Méthodes, sujets corrigés et citations par classe sur Daraji'
+  });
+
+  container.querySelectorAll('[data-methodo-class]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeClassId = btn.dataset.methodoClass;
+      dissSubjectFilter = '';
+      dissThemeFilter = '';
+      quoteMovementFilter = '';
+      quoteThemeFilter = '';
+      if (typeof window !== 'undefined') {
+        window.location.hash = `#/methodo?classe=${encodeURIComponent(activeClassId)}&tab=${encodeURIComponent(activeTab)}`;
+      } else {
+        rerender();
+      }
+    });
   });
 
   container.querySelectorAll('[data-methodo-tab]').forEach((btn) => {
