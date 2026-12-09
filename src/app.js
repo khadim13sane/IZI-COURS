@@ -317,7 +317,7 @@ window.addEventListener('keydown', (e) => {
     navigate('#/admin');
   }
 });
-window.addEventListener('DOMContentLoaded', () => {
+function bootApp() {
   if (window.location.pathname === '/admin' && !window.location.hash) {
     window.history.replaceState(null, '', '/#/admin');
   }
@@ -335,4 +335,10 @@ window.addEventListener('DOMContentLoaded', () => {
   initSupabase()
     .then((client) => (client ? syncLocalToSupabase(store) : null))
     .catch(() => null);
-});
+}
+
+if (document.readyState === 'loading') {
+  window.addEventListener('DOMContentLoaded', bootApp, { once: true });
+} else {
+  bootApp();
+}
