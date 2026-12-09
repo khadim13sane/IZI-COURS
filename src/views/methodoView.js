@@ -432,55 +432,143 @@ function renderAnnaleDetailCard(item, classMeta) {
                   <span>Termine d’abord ton plan ou ton brouillon pour débloquer la correction</span>
                 </p>
               </article>`
-            : `<article class="card stack-md" id="annale-diss-unlocked-card" style="border-left:4px solid #15803d;">
-                <div class="cluster" style="justify-content:space-between;">
-                  <h3 style="font-size:1.15rem;margin:0;">Correction détaillée — ${escapeHtml(item.session)}</h3>
+            : `<article class="card stack-lg methodo-unlocked-correction" id="annale-diss-unlocked-card">
+                <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+                  <div>
+                    <h3 style="font-size:1.22rem;margin:0;">Correction officielle modèle — ${escapeHtml(item.session)}</h3>
+                    <p class="muted" style="margin:0.2rem 0 0;font-size:0.86rem;">
+                      ${escapeHtml(classMeta.label)} · ${escapeHtml(item.examBadge)} · ${escapeHtml(item.matiere)} · Barème ${escapeHtml(item.bareme)}
+                    </p>
+                  </div>
                   <span class="badge badge-success">${renderIcon('unlock', { size: 13 })} Débloquée</span>
                 </div>
 
-                <div class="methodo-step-box">
-                  <strong>1. Analyse du sujet</strong>
-                  <p style="margin:0.35rem 0 0;">${escapeHtml(item.corrige.analyse)}</p>
-                </div>
+                <!-- 1) Analyse du sujet (Travail au brouillon) -->
+                <section class="methodo-corr-section stack-sm" aria-label="Analyse du sujet">
+                  <h4 class="methodo-corr-heading">1. Analyse du sujet (Travail au brouillon)</h4>
 
-                <div class="callout callout-info">
-                  <strong>2. Problématique :</strong> ${escapeHtml(item.corrige.problematique)}
-                </div>
-
-                <div class="stack-sm">
-                  <strong>3. Plan détaillé</strong>
-                  <div class="grid ${item.corrige.plan.length === 2 ? 'grid-2' : 'grid-3'}" style="gap:0.75rem;">
-                    ${item.corrige.plan
-                      .map(
-                        (p) => `
-                      <div class="methodo-plan-col">
-                        <strong>${escapeHtml(p.part)}</strong>
-                        <ul>
-                          ${p.subparts.map((sp) => `<li>${escapeHtml(sp)}</li>`).join('')}
-                        </ul>
-                      </div>
-                    `
-                      )
-                      .join('')}
+                  <div class="methodo-step-box stack-sm">
+                    <strong>Définition des mots-clés</strong>
+                    <dl class="methodo-keywords-grid">
+                      ${(item.corrige.analyseBrouillon?.motsCles || [])
+                        .map(
+                          (kw) => `
+                        <div class="methodo-keyword-item">
+                          <dt>${escapeHtml(kw.terme)}</dt>
+                          <dd>${escapeHtml(kw.definition)}</dd>
+                        </div>
+                      `
+                        )
+                        .join('')}
+                    </dl>
                   </div>
-                </div>
 
-                <div class="methodo-step-box">
-                  <strong>4. Introduction modèle</strong>
-                  <p style="margin:0.35rem 0 0;line-height:1.6;">${escapeHtml(item.corrige.introductionModele)}</p>
-                </div>
+                  <div class="methodo-step-box">
+                    <strong>Reformulation du problème posé</strong>
+                    <p class="methodo-essay-prose" style="margin:0.35rem 0 0;">${escapeHtml(item.corrige.analyseBrouillon?.reformulation || '')}</p>
+                  </div>
 
-                <div class="methodo-step-box">
-                  <strong>5. Conclusion modèle</strong>
-                  <p style="margin:0.35rem 0 0;line-height:1.6;">${escapeHtml(item.corrige.conclusionModele)}</p>
-                </div>
+                  <div class="methodo-traps-box">
+                    <strong>Hors-sujets fréquents à éviter le jour de l’examen</strong>
+                    <ul>
+                      ${(item.corrige.analyseBrouillon?.horsSujets || [])
+                        .map((trap) => `<li>${escapeHtml(trap)}</li>`)
+                        .join('')}
+                    </ul>
+                  </div>
 
-                <div class="methodo-step-box">
-                  <strong>6. Citations utiles</strong>
-                  <ul>
-                    ${(item.corrige.citationsUtiles || []).map((c) => `<li>${escapeHtml(c)}</li>`).join('')}
-                  </ul>
-                </div>
+                  <div class="callout callout-info">
+                    <strong>Problématique retenue :</strong> ${escapeHtml(item.corrige.analyseBrouillon?.problematique || '')}
+                  </div>
+                </section>
+
+                <!-- 2) Introduction intégralement rédigée -->
+                <section class="methodo-corr-section stack-sm" aria-label="Introduction rédigée">
+                  <h4 class="methodo-corr-heading">2. Introduction intégralement rédigée</h4>
+                  <div class="methodo-prose-card">
+                    <p class="methodo-essay-prose">${escapeHtml(item.corrige.introductionRedigee || '')}</p>
+                  </div>
+                </section>
+
+                <!-- 3) Développement détaillé et rédigé -->
+                <section class="methodo-corr-section stack-md" aria-label="Développement détaillé et rédigé">
+                  <h4 class="methodo-corr-heading">3. Développement détaillé et rédigé</h4>
+                  ${(item.corrige.developpement || [])
+                    .map(
+                      (part) => `
+                    <div class="methodo-part-block stack-sm">
+                      <h5 class="methodo-part-title">${escapeHtml(part.titre)}</h5>
+                      ${(part.sousParties || [])
+                        .map(
+                          (sp) => `
+                        <div class="methodo-subpart-block">
+                          <h6 class="methodo-subpart-title">${escapeHtml(sp.titre)}</h6>
+                          <p class="methodo-essay-prose">${escapeHtml(sp.redaction)}</p>
+                        </div>
+                      `
+                        )
+                        .join('')}
+                      ${
+                        part.transition
+                          ? `<div class="methodo-transition-box">
+                              <span class="methodo-transition-label">Transition</span>
+                              <p class="methodo-essay-prose" style="margin:0.2rem 0 0;">${escapeHtml(part.transition)}</p>
+                            </div>`
+                          : ''
+                      }
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </section>
+
+                <!-- 4) Conclusion intégralement rédigée -->
+                <section class="methodo-corr-section stack-sm" aria-label="Conclusion rédigée">
+                  <h4 class="methodo-corr-heading">4. Conclusion intégralement rédigée</h4>
+                  <div class="methodo-prose-card">
+                    <p class="methodo-essay-prose">${escapeHtml(item.corrige.conclusionRedigee || '')}</p>
+                  </div>
+                </section>
+
+                <!-- 5) Grille du correcteur (Barème /20) -->
+                <section class="methodo-corr-section stack-sm" aria-label="Grille du correcteur">
+                  <h4 class="methodo-corr-heading">5. Grille du correcteur (Barème indicatif sur 20)</h4>
+                  <div class="methodo-rubric-wrap">
+                    <table class="methodo-rubric-table">
+                      <thead>
+                        <tr>
+                          <th>Critère d’évaluation</th>
+                          <th style="width:76px;text-align:center;">Barème</th>
+                          <th>Attendus du correcteur</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        ${(item.corrige.grilleCorrecteur || [])
+                          .map(
+                            (row) => `
+                          <tr>
+                            <td><strong>${escapeHtml(row.critere)}</strong></td>
+                            <td style="text-align:center;"><span class="badge badge-info">${escapeHtml(row.points)}</span></td>
+                            <td>${escapeHtml(row.detail)}</td>
+                          </tr>
+                        `
+                          )
+                          .join('')}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+
+                ${
+                  (item.corrige.citationsUtiles || []).length
+                    ? `<div class="methodo-step-box">
+                        <strong>Citations utiles à retenir</strong>
+                        <ul style="margin:0.4rem 0 0;padding-left:1.2rem;">
+                          ${item.corrige.citationsUtiles.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}
+                        </ul>
+                      </div>`
+                    : ''
+                }
               </article>`
         }
       </section>

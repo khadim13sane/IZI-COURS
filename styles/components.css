@@ -3477,6 +3477,210 @@
   transition: none !important;
 }
 
+/* =========================================================
+   Corrections approfondies d'annales de dissertation (BFEM/BAC)
+   ========================================================= */
+.methodo-unlocked-correction {
+  border-left: 4px solid #15803d;
+  padding: 1.5rem;
+}
+
+.methodo-corr-section {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.methodo-corr-heading {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ink-900);
+  letter-spacing: -0.01em;
+}
+
+.methodo-prose-card {
+  background: var(--surface-alt, #f8fafc);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.2rem;
+}
+
+.methodo-essay-prose {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--ink-900);
+  text-align: justify;
+}
+
+.methodo-keywords-grid {
+  margin: 0.4rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+}
+
+.methodo-keyword-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.8rem;
+}
+
+.methodo-keyword-item dt {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--violet-700, #4f46e5);
+  margin-bottom: 0.2rem;
+}
+
+.methodo-keyword-item dd {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink-700);
+}
+
+.methodo-traps-box {
+  background: rgba(234, 88, 12, 0.08);
+  border: 1px solid rgba(234, 88, 12, 0.28);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  font-size: 0.9rem;
+}
+
+.methodo-traps-box ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.methodo-part-block {
+  background: var(--surface-alt, #f8fafc);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.2rem;
+}
+
+.methodo-part-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--violet-700, #4338ca);
+}
+
+.methodo-subpart-block {
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.methodo-subpart-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.methodo-transition-box {
+  margin-top: 0.35rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: rgba(99, 102, 241, 0.08);
+  border-left: 3px solid var(--violet-600, #4f46e5);
+}
+
+.methodo-transition-label {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--violet-700, #4338ca);
+}
+
+.methodo-rubric-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.methodo-rubric-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.methodo-rubric-table th,
+.methodo-rubric-table td {
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.methodo-rubric-table th {
+  background: var(--surface-alt, #f1f5f9);
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.methodo-rubric-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+:root[data-theme="dark"] .methodo-prose-card,
+:root[data-theme="dark"] .methodo-part-block {
+  background: #171430;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .methodo-essay-prose,
+:root[data-theme="dark"] .methodo-corr-heading,
+:root[data-theme="dark"] .methodo-subpart-title {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .methodo-part-title,
+:root[data-theme="dark"] .methodo-keyword-item dt,
+:root[data-theme="dark"] .methodo-transition-label {
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .methodo-keyword-item {
+  background: #121026;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+:root[data-theme="dark"] .methodo-keyword-item dd {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .methodo-traps-box {
+  background: rgba(234, 88, 12, 0.16);
+  border-color: rgba(251, 146, 60, 0.35);
+  color: #ffedd5;
+}
+
+:root[data-theme="dark"] .methodo-transition-box {
+  background: rgba(139, 92, 246, 0.14);
+  border-left-color: #a78bfa;
+}
+
+:root[data-theme="dark"] .methodo-rubric-table th {
+  background: #1e1a3d;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .methodo-rubric-table td {
+  color: #e2e8f0;
+}
+
 [hidden] {
   display: none !important;
 }
