@@ -1,5 +1,6 @@
 import { renderIcon } from './icons.js';
 import { escapeHtml } from '../utils/dom.js';
+import { openAuthModal } from './authModal.js';
 
 export const ONBOARDING_CLASS_OPTIONS = [
   { id: '6eme', classId: '6eme', seriesId: '', label: '6ème', shortLabel: '6ème', cycle: 'Collège' },
@@ -129,7 +130,10 @@ export function renderOnboardingModal(store) {
             </div>
           </div>
 
-          <div class="cluster" style="justify-content:flex-end;">
+          <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+            <button type="button" id="onboarding-login-link" class="btn btn-outline btn-sm">
+              J’ai déjà un compte
+            </button>
             <button type="button" id="onboarding-next-btn" class="btn btn-primary">Continuer →</button>
           </div>
         </div>
@@ -242,6 +246,14 @@ export function bindOnboardingModal(root, store, rerender) {
     if (step2) step2.hidden = true;
     if (step1) step1.hidden = false;
     if (stepBadge) stepBadge.textContent = 'Étape 1 / 2';
+  });
+
+  modal.querySelector('#onboarding-login-link')?.addEventListener('click', () => {
+    closeAndPersist(false);
+    openAuthModal({
+      title: 'Content de te revoir sur Daraji !',
+      subtitle: 'Connecte-toi avec Google ou ton email pour retrouver ta classe, tes XP et ta progression.'
+    });
   });
 
   modal.querySelector('#onboarding-skip-btn')?.addEventListener('click', () => closeAndPersist(false));

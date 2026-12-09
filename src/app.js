@@ -5,6 +5,7 @@ import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
+import { renderAuthModal, bindAuthModal } from './components/authModal.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderClassView, bindClassView } from './views/classView.js';
 import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
@@ -34,7 +35,8 @@ import {
   initSupabase,
   syncLocalToSupabase,
   scheduleCloudSync,
-  fetchCloudFeaturedItems
+  fetchCloudFeaturedItems,
+  onSupabaseAuthChange
 } from './lib/supabase.js';
 import { showToast } from './components/toast.js';
 
@@ -264,6 +266,7 @@ function renderApp() {
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
     ${renderOnboardingModal(store)}
+    ${renderAuthModal(store)}
   `;
 
   root.querySelector('#admin-bar-unlock-toggle')?.addEventListener('click', () => {
@@ -295,6 +298,7 @@ function renderApp() {
   bindMain(root);
   bindBackToTop(root);
   bindOnboardingModal(root, store, renderApp);
+  bindAuthModal(root, store, renderApp);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
     el.addEventListener('click', (e) => {
@@ -337,6 +341,13 @@ function bootApp() {
     }
   });
   store.setCloudSyncHandler(() => scheduleCloudSync(store));
+  onSupabaseAuthChange((event, user) => {
+    if (event === 'SIGNED_IN' && user) {
+      syncLocalToSupabase(store)
+        .then(() => renderApp())
+        .catch(() => null);
+    }
+  });
   renderApp();
   initSupabase()
     .then(async (client) => {

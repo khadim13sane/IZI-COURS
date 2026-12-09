@@ -2,6 +2,11 @@ import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline } from '../utils/mathFormat.js';
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
+import {
+  openAuthModal,
+  shouldShowSoftQuizPrompt,
+  dismissSoftQuizPrompt48h
+} from './authModal.js';
 
 export function buildQuestionPool(lesson, store, maxCount) {
   const base = (lesson.quiz || []).map((q, idx) => ({
@@ -301,7 +306,37 @@ export function bindQuizWidget(container, lesson, store) {
           <button type="button" id="quiz-reset-btn" class="btn btn-outline btn-sm">Refaire le quiz</button>
           <a href="#bloc-exercices" id="quiz-to-exercises-btn" class="btn btn-primary btn-sm">Passer aux exercices corrigés</a>
         </div>
+
+        ${
+          shouldShowSoftQuizPrompt()
+            ? `<div class="soft-auth-quiz-card" id="quiz-soft-auth-card">
+                <div class="stack-sm">
+                  <strong>Bravo ${correct} / ${total} ! Connecte-toi avec Google pour sauvegarder ton score, tes XP et ta série</strong>
+                  <span class="muted" style="font-size:0.84rem;">Tes progrès en mode invité seront transférés automatiquement sans rien perdre.</span>
+                </div>
+                <div class="cluster" style="margin-top:0.65rem;flex-wrap:wrap;">
+                  <button type="button" id="quiz-soft-auth-connect-btn" class="btn btn-primary btn-sm">
+                    Continuer avec Google
+                  </button>
+                  <button type="button" id="quiz-soft-auth-later-btn" class="btn btn-outline btn-sm">
+                    Plus tard
+                  </button>
+                </div>
+              </div>`
+            : ''
+        }
       `;
+      summaryEl.querySelector('#quiz-soft-auth-connect-btn')?.addEventListener('click', () => {
+        openAuthModal({
+          title: `Bravo ${correct} / ${total} ! Sauvegarde tes progrès`,
+          subtitle: 'Connecte-toi avec Google en 1 clic pour conserver ton score, tes XP et ta série sur tous tes téléphones.'
+        });
+      });
+      summaryEl.querySelector('#quiz-soft-auth-later-btn')?.addEventListener('click', () => {
+        dismissSoftQuizPrompt48h();
+        summaryEl.querySelector('#quiz-soft-auth-card')?.remove();
+        showToast('Compris ! On ne te le redemandera pas avant 48 h.');
+      });
       summaryEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 

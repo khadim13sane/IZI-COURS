@@ -1,5 +1,7 @@
 import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
+import { getCurrentUser } from '../lib/supabase.js';
+import { openAuthModal } from './authModal.js';
 
 export function getActiveTheme() {
   try {
@@ -133,6 +135,19 @@ export function renderHeader(store, currentRoute, isOnline) {
             ${renderIcon('user', { size: 17 })}
             <span>${escapeHtml(profile.firstName)} · ${escapeHtml(profile.seriesLabel || store.getClassById(profile.classId)?.name || '3ème')}</span>
           </a>
+          ${
+            !getCurrentUser()
+              ? `<button
+                  type="button"
+                  id="header-auth-btn"
+                  class="btn btn-primary btn-sm"
+                  style="white-space:nowrap;"
+                  aria-label="Se connecter à Daraji"
+                >
+                  Se connecter
+                </button>`
+              : ''
+          }
         </div>
       </div>
     </header>
@@ -159,6 +174,10 @@ export function bindHeaderEvents(root, store, navigate) {
       // ignore storage errors
     }
     root.querySelector('#demo-banner')?.remove();
+  });
+
+  root.querySelector('#header-auth-btn')?.addEventListener('click', () => {
+    openAuthModal();
   });
 
   const themeBtn = root.querySelector('#theme-toggle-btn');

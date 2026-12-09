@@ -5,7 +5,8 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAccessToken, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
+import { getAccessToken, getCurrentUser, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
+import { openAuthModal } from '../components/authModal.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -558,6 +559,15 @@ export function bindHomeEvents(container) {
   container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const providerLabel = btn.dataset.provider || 'Wave';
+      if (!getCurrentUser()) {
+        openAuthModal({
+          requiredForPass: true,
+          title: `Connecte-toi pour activer le Pass Daraji (${providerLabel})`,
+          subtitle: 'La connexion est nécessaire pour lier ton paiement Wave / Orange Money à ton compte et retrouver ton Pass sur tous tes appareils.',
+          onSuccess: () => btn.click()
+        });
+        return;
+      }
       const providerKey = providerLabel.toLowerCase().includes('orange') ? 'orange_money' : 'wave';
       const planKey = selectedPrice.includes('15')
         ? 'annual'

@@ -25,6 +25,12 @@ let currentSessionUser = null;
 let cachedActivePass = null;
 let cachedCloudFeatured = null;
 let syncDebounceTimer = null;
+const authListeners = new Set();
+
+export function onSupabaseAuthChange(cb) {
+  if (typeof cb === 'function') authListeners.add(cb);
+  return () => authListeners.delete(cb);
+}
 
 function isBrowserOnline() {
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
@@ -89,13 +95,20 @@ export async function initSupabase() {
       if (currentSessionUser) {
         await refreshActiveSubscription();
       }
-      supabaseClient.auth.onAuthStateChange((_event, session) => {
+      supabaseClient.auth.onAuthStateChange((event, session) => {
         currentSessionUser = session?.user || null;
         if (currentSessionUser) {
           refreshActiveSubscription().catch(() => null);
         } else {
           cachedActivePass = null;
         }
+        authListeners.forEach((cb) => {
+          try {
+            cb(event, currentSessionUser);
+          } catch {
+            // ignore listener error
+          }
+        });
       });
       return supabaseClient;
     } catch {
@@ -136,6 +149,26 @@ export async function getAccessToken() {
   } catch {
     return '';
   }
+}
+
+export async function signInWithGoogle() {
+  const client = await initSupabase();
+  if (!client) {
+    return { ok: false, error: 'Connexion Google indisponible hors ligne.' };
+  }
+  const redirectTo =
+    typeof window !== 'undefined' && window.location
+      ? `${window.location.origin}${window.location.pathname}${window.location.hash || '#/'}`
+      : undefined;
+  const { data, error } = await client.auth.signInWithOAuth({
+    provider: 'google',
+    options: {
+      redirectTo,
+      queryParams: { prompt: 'select_account' }
+    }
+  });
+  if (error) return { ok: false, error: error.message };
+  return { ok: true, url: data?.url || '' };
 }
 
 export async function signUpWithEmail(email, password, firstName = '') {
