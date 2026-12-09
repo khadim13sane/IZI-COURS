@@ -1,14 +1,15 @@
 -- ============================================================================
 -- Daraji — Schéma Supabase (PostgreSQL + Row Level Security strict)
--- Exécuter dans le SQL Editor de Supabase (Projet > SQL Editor > New query)
+-- Optimisé selon les bonnes pratiques Supabase (search_path, initplan, index)
 -- ============================================================================
 
 create extension if not exists "pgcrypto";
 
--- Fonction utilitaire updated_at
+-- Fonction utilitaire updated_at (search_path figé pour la sécurité)
 create or replace function public.set_updated_at()
 returns trigger
 language plpgsql
+set search_path = ''
 as $$
 begin
   new.updated_at = now();
@@ -35,6 +36,7 @@ create table if not exists public.profiles (
   updated_at timestamptz not null default now()
 );
 
+drop trigger if exists trg_profiles_updated_at on public.profiles;
 create trigger trg_profiles_updated_at
   before update on public.profiles
   for each row execute function public.set_updated_at();
@@ -43,16 +45,22 @@ alter table public.profiles enable row level security;
 
 create policy "profiles_select_own"
   on public.profiles for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 create policy "profiles_insert_own"
   on public.profiles for insert
-  with check (auth.uid() = user_id and role = 'student');
+  to authenticated
+  with check ((select auth.uid()) = user_id and role = 'student');
 
 create policy "profiles_update_own"
   on public.profiles for update
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id and role = (select p.role from public.profiles p where p.user_id = auth.uid()));
+  to authenticated
+  using ((select auth.uid()) = user_id)
+  with check (
+    (select auth.uid()) = user_id
+    and role = (select p.role from public.profiles p where p.user_id = (select auth.uid()))
+  );
 
 -- ----------------------------------------------------------------------------
 -- 2. LESSON_PROGRESS (leçons terminées, favoris, meilleurs scores quiz)
@@ -69,8 +77,7 @@ create table if not exists public.lesson_progress (
   unique (user_id, lesson_id)
 );
 
-create index if not exists idx_lesson_progress_user on public.lesson_progress(user_id);
-
+drop trigger if exists trg_lesson_progress_updated_at on public.lesson_progress;
 create trigger trg_lesson_progress_updated_at
   before update on public.lesson_progress
   for each row execute function public.set_updated_at();
@@ -79,20 +86,24 @@ alter table public.lesson_progress enable row level security;
 
 create policy "lesson_progress_select_own"
   on public.lesson_progress for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 create policy "lesson_progress_insert_own"
   on public.lesson_progress for insert
-  with check (auth.uid() = user_id);
+  to authenticated
+  with check ((select auth.uid()) = user_id);
 
 create policy "lesson_progress_update_own"
   on public.lesson_progress for update
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 create policy "lesson_progress_delete_own"
   on public.lesson_progress for delete
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- ----------------------------------------------------------------------------
 -- 3. TD_PROGRESS (exercices TD traités et corrigés débloqués)
@@ -107,8 +118,7 @@ create table if not exists public.td_progress (
   unique (user_id, td_id)
 );
 
-create index if not exists idx_td_progress_user on public.td_progress(user_id);
-
+drop trigger if exists trg_td_progress_updated_at on public.td_progress;
 create trigger trg_td_progress_updated_at
   before update on public.td_progress
   for each row execute function public.set_updated_at();
@@ -117,20 +127,24 @@ alter table public.td_progress enable row level security;
 
 create policy "td_progress_select_own"
   on public.td_progress for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 create policy "td_progress_insert_own"
   on public.td_progress for insert
-  with check (auth.uid() = user_id);
+  to authenticated
+  with check ((select auth.uid()) = user_id);
 
 create policy "td_progress_update_own"
   on public.td_progress for update
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 create policy "td_progress_delete_own"
   on public.td_progress for delete
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- ----------------------------------------------------------------------------
 -- 4. SUBSCRIPTIONS (Pass Daraji — Wave & Orange Money, sans renouvellement auto)
@@ -152,6 +166,7 @@ create table if not exists public.subscriptions (
 
 create index if not exists idx_subscriptions_user_status on public.subscriptions(user_id, status);
 
+drop trigger if exists trg_subscriptions_updated_at on public.subscriptions;
 create trigger trg_subscriptions_updated_at
   before update on public.subscriptions
   for each row execute function public.set_updated_at();
@@ -160,7 +175,8 @@ alter table public.subscriptions enable row level security;
 
 create policy "subscriptions_select_own"
   on public.subscriptions for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- Aucune policy INSERT/UPDATE/DELETE pour les utilisateurs finaux :
 -- seul le backend Vercel (SUPABASE_SERVICE_ROLE_KEY) peut créer/activer un abonnement.
@@ -178,8 +194,7 @@ create table if not exists public.ai_usage_daily (
   unique (user_id, usage_date)
 );
 
-create index if not exists idx_ai_usage_user_date on public.ai_usage_daily(user_id, usage_date);
-
+drop trigger if exists trg_ai_usage_updated_at on public.ai_usage_daily;
 create trigger trg_ai_usage_updated_at
   before update on public.ai_usage_daily
   for each row execute function public.set_updated_at();
@@ -188,7 +203,8 @@ alter table public.ai_usage_daily enable row level security;
 
 create policy "ai_usage_select_own"
   on public.ai_usage_daily for select
-  using (auth.uid() = user_id);
+  to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- ----------------------------------------------------------------------------
 -- 6. FEATURED_ITEMS (Section "À la une" filtrable par classe)
@@ -210,6 +226,7 @@ create table if not exists public.featured_items (
 
 create index if not exists idx_featured_class_active on public.featured_items(class_id, is_active, display_order);
 
+drop trigger if exists trg_featured_items_updated_at on public.featured_items;
 create trigger trg_featured_items_updated_at
   before update on public.featured_items
   for each row execute function public.set_updated_at();
@@ -218,25 +235,29 @@ alter table public.featured_items enable row level security;
 
 create policy "featured_select_public"
   on public.featured_items for select
+  to anon, authenticated
   using (is_active = true);
 
 create policy "featured_admin_insert"
   on public.featured_items for insert
+  to authenticated
   with check (
-    exists (select 1 from public.profiles p where p.user_id = auth.uid() and p.role = 'admin')
+    exists (select 1 from public.profiles p where p.user_id = (select auth.uid()) and p.role = 'admin')
   );
 
 create policy "featured_admin_update"
   on public.featured_items for update
+  to authenticated
   using (
-    exists (select 1 from public.profiles p where p.user_id = auth.uid() and p.role = 'admin')
+    exists (select 1 from public.profiles p where p.user_id = (select auth.uid()) and p.role = 'admin')
   )
   with check (
-    exists (select 1 from public.profiles p where p.user_id = auth.uid() and p.role = 'admin')
+    exists (select 1 from public.profiles p where p.user_id = (select auth.uid()) and p.role = 'admin')
   );
 
 create policy "featured_admin_delete"
   on public.featured_items for delete
+  to authenticated
   using (
-    exists (select 1 from public.profiles p where p.user_id = auth.uid() and p.role = 'admin')
+    exists (select 1 from public.profiles p where p.user_id = (select auth.uid()) and p.role = 'admin')
   );
