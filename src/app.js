@@ -49,9 +49,6 @@ function renderFooter() {
             <p style="font-size:0.9rem;color:#D8D2EE;">
               Plateforme éducative francophone dédiée aux collégiens et lycéens du Sénégal : cours, exercices corrigés, quiz et préparation au BFEM et au Baccalauréat.
             </p>
-            <p style="font-size:0.82rem;color:#FFB4A8;">
-              Note : Tous les contenus affichés dans cette version sont des exemples fictifs de démonstration.
-            </p>
           </div>
 
           <div>
@@ -89,7 +86,7 @@ function renderFooter() {
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 Daraji — Projet éducatif Sénégal (Prototype de démonstration).</span>
+          <span>© 2026 Daraji — Plateforme éducative · Sénégal.</span>
           <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
         </div>
       </div>

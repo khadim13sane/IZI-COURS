@@ -216,7 +216,6 @@ export function renderLessonView(store, lessonId) {
                 <span class="badge badge-violet">${escapeHtml(cls?.name || lesson.classId)}</span>
                 <span class="badge badge-indigo">${escapeHtml(subj?.name || lesson.subjectId)}</span>
                 <span class="badge badge-coral">${escapeHtml(cat?.name || lesson.categoryId)}</span>
-                <span class="badge badge-demo">Contenu fictif de démonstration</span>
               </div>
               <p class="muted" style="font-weight:700;font-size:0.9rem;">
                 Chapitre ${chapterNum} / ${totalSubjectChapters} · Programme officiel ${escapeHtml(cls?.name || lesson.classId)} · ${escapeHtml(lesson.duration || '25 min')}
