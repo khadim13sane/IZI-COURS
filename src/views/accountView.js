@@ -3,6 +3,14 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
+import { isAdminMode } from './adminView.js';
+import {
+  getCurrentUser,
+  signInWithEmail,
+  signUpWithEmail,
+  signOutCloud,
+  syncLocalToSupabase
+} from '../lib/supabase.js';
 
 export function renderAccountView(store) {
   const state = store.getState();
@@ -50,9 +58,59 @@ export function renderAccountView(store) {
           </div>
           <div class="cluster">
             <button type="button" id="reopen-onboarding-btn" class="btn btn-soft btn-sm">Changer de classe / objectif</button>
-            <a href="#/admin" class="btn btn-outline btn-sm">Accéder à l’administration</a>
+            ${isAdminMode() ? '<a href="#/admin" class="btn btn-outline btn-sm">Accéder à l’administration</a>' : ''}
           </div>
         </div>
+
+        <article class="card" id="cloud-auth-card" style="margin-bottom:1.5rem;border:1.5px solid rgba(109, 40, 217, 0.2);">
+          ${(() => {
+            const cloudUser = getCurrentUser();
+            if (cloudUser) {
+              return `
+                <div class="cluster" style="justify-content:space-between;align-items:center;">
+                  <div class="stack-sm" style="gap:0.2rem;">
+                    <div class="cluster">
+                      <span class="badge badge-success">Synchronisation Cloud active</span>
+                    </div>
+                    <strong>Connecté : ${escapeHtml(cloudUser.email || 'Compte Daraji')}</strong>
+                    <p class="muted" style="font-size:0.86rem;margin:0;">
+                      Tes cours terminés, scores de quiz et TD débloqués sont sauvegardés sur ton compte.
+                    </p>
+                  </div>
+                  <div class="cluster">
+                    <button type="button" id="cloud-sync-now-btn" class="btn btn-soft btn-sm">Synchroniser maintenant</button>
+                    <button type="button" id="cloud-signout-btn" class="btn btn-outline btn-sm">Déconnexion</button>
+                  </div>
+                </div>
+              `;
+            }
+            return `
+              <div class="stack-sm">
+                <div class="cluster" style="justify-content:space-between;">
+                  <strong>Sauvegarde Cloud (optionnelle)</strong>
+                  <span class="badge badge-indigo">Mode invité hors ligne actif</span>
+                </div>
+                <p class="muted" style="font-size:0.88rem;margin:0;">
+                  Connecte-toi ou crée un compte pour retrouver ta progression et ton Pass Daraji sur tous tes téléphones. Tes données locales seront fusionnées automatiquement.
+                </p>
+                <form id="cloud-auth-form" class="grid grid-3" style="margin-top:0.4rem;align-items:end;">
+                  <div class="form-field">
+                    <label for="cloud-email">Email</label>
+                    <input id="cloud-email" name="email" type="email" class="input" required placeholder="eleve@exemple.sn" />
+                  </div>
+                  <div class="form-field">
+                    <label for="cloud-password">Mot de passe</label>
+                    <input id="cloud-password" name="password" type="password" minlength="6" class="input" required placeholder="6 caractères min." />
+                  </div>
+                  <div class="cluster">
+                    <button type="submit" data-auth-action="signin" class="btn btn-primary btn-sm">Connexion</button>
+                    <button type="button" id="cloud-signup-btn" class="btn btn-outline btn-sm">Créer un compte</button>
+                  </div>
+                </form>
+              </div>
+            `;
+          })()}
+        </article>
 
         <div class="grid grid-3" style="margin-bottom:1.5rem;">
           <div class="stat-card">
@@ -310,5 +368,48 @@ export function bindAccountView(container, store, rerender) {
   container.querySelector('#data-saver-toggle')?.addEventListener('change', () => {
     const active = store.toggleDataSaver();
     showToast(active ? 'Mode Économiseur de data activé.' : 'Mode Économiseur de data désactivé.');
+  });
+
+  const authForm = container.querySelector('#cloud-auth-form');
+  authForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = String(authForm.querySelector('#cloud-email')?.value || '').trim();
+    const password = String(authForm.querySelector('#cloud-password')?.value || '');
+    const res = await signInWithEmail(email, password);
+    if (!res.ok) {
+      showToast(res.error || 'Connexion impossible.');
+      return;
+    }
+    await syncLocalToSupabase(store);
+    showToast('Connecté ! Progression locale synchronisée.');
+    rerender();
+  });
+
+  container.querySelector('#cloud-signup-btn')?.addEventListener('click', async () => {
+    const email = String(container.querySelector('#cloud-email')?.value || '').trim();
+    const password = String(container.querySelector('#cloud-password')?.value || '');
+    if (!email || password.length < 6) {
+      showToast('Entre un email valide et un mot de passe (6 caractères min.).');
+      return;
+    }
+    const res = await signUpWithEmail(email, password);
+    if (!res.ok) {
+      showToast(res.error || 'Inscription impossible.');
+      return;
+    }
+    await syncLocalToSupabase(store);
+    showToast('Compte créé ! Vérifie ta boîte mail si demandé.');
+    rerender();
+  });
+
+  container.querySelector('#cloud-sync-now-btn')?.addEventListener('click', async () => {
+    const res = await syncLocalToSupabase(store);
+    showToast(res.synced ? 'Progression synchronisée sur le Cloud !' : 'Synchronisation indisponible hors connexion.');
+  });
+
+  container.querySelector('#cloud-signout-btn')?.addEventListener('click', async () => {
+    await signOutCloud();
+    showToast('Déconnecté (mode invité local actif).');
+    rerender();
   });
 }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v64';
+const CACHE_NAME = 'daraji-cache-v65';
 const ASSETS = [
   './',
   './index.html',
@@ -135,6 +135,7 @@ const ASSETS = [
   './src/data/lessons-tle-pc-part2.js',
   './src/utils/dom.js',
   './src/utils/offline.js',
+  './src/lib/supabase.js',
   './src/components/header.js',
   './src/components/bottomNav.js',
   './src/components/breadcrumb.js',
@@ -182,6 +183,12 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  try {
+    const reqUrl = new URL(event.request.url);
+    if (reqUrl.pathname.startsWith('/api/')) return;
+  } catch {
+    // ignore URL parse error
+  }
   event.respondWith(
     fetch(event.request)
       .then((response) => {

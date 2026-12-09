@@ -22,6 +22,7 @@ import { renderTdView, bindTdView } from './views/tdView.js';
 import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
 import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
+import { initSupabase, syncLocalToSupabase } from './lib/supabase.js';
 import { showToast } from './components/toast.js';
 
 let isOnline = navigator.onLine;
@@ -273,4 +274,7 @@ window.addEventListener('DOMContentLoaded', () => {
     }
   });
   renderApp();
+  initSupabase()
+    .then((client) => (client ? syncLocalToSupabase(store) : null))
+    .catch(() => null);
 });

@@ -5,6 +5,7 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { getAccessToken } from '../lib/supabase.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -543,11 +544,48 @@ export function bindHomeEvents(container) {
   });
 
   container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const provider = btn.dataset.provider || 'Wave';
+    btn.addEventListener('click', async () => {
+      const providerLabel = btn.dataset.provider || 'Wave';
+      const providerKey = providerLabel.toLowerCase().includes('orange') ? 'orange_money' : 'wave';
+      const planKey = selectedPrice.includes('15')
+        ? 'annual'
+        : selectedPrice.includes('5')
+        ? 'quarterly'
+        : 'monthly';
+
       if (payFeedback) {
         payFeedback.hidden = false;
-        payFeedback.innerHTML = `<strong>Demande ${provider} (${selectedPrice})</strong> : En mode aperçu, aucune transaction réelle n’est débitée. Lors de l’activation marchande, tu recevras un lien de paiement ${provider} unique (sans renouvellement automatique).`;
+        payFeedback.textContent = `Préparation de la demande ${providerLabel} (${selectedPrice})...`;
+      }
+
+      if (typeof fetch === 'function' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
+        try {
+          const token = await getAccessToken();
+          const headers = { 'Content-Type': 'application/json' };
+          if (token) headers.Authorization = `Bearer ${token}`;
+          const res = await fetch('/api/payment-checkout', {
+            method: 'POST',
+            headers,
+            body: JSON.stringify({ provider: providerKey, plan: planKey })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data.mode === 'live' && data.checkoutUrl) {
+              window.location.href = data.checkoutUrl;
+              return;
+            }
+            if (payFeedback && data.message) {
+              payFeedback.textContent = data.message;
+              return;
+            }
+          }
+        } catch {
+          // Repli propre en mode statique local / hors ligne
+        }
+      }
+
+      if (payFeedback) {
+        payFeedback.innerHTML = `<strong>Demande ${escapeHtml(providerLabel)} (${escapeHtml(selectedPrice)})</strong> : En mode aperçu, aucune transaction réelle n’est débitée. Lors de l’activation marchande, tu recevras un lien de paiement ${escapeHtml(providerLabel)} unique (sans renouvellement automatique).`;
       }
     });
   });

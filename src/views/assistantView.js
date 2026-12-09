@@ -6,6 +6,7 @@ import {
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
+import { getAccessToken } from '../lib/supabase.js';
 
 const THREADS_KEY = 'daraji_assistant_threads_v1';
 const CREDITS_KEY = 'daraji_assistant_credits_v1';
@@ -318,7 +319,7 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
     });
   });
 
-  const sendPrompt = (rawText, imageUrl = '') => {
+  const sendPrompt = async (rawText, imageUrl = '') => {
     const clean = (rawText || '').trim();
     if (!clean && !imageUrl) return;
 
@@ -343,15 +344,53 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
       sessionPhotoImages.set(`${thread.id}:${userMsgIdx}`, imageUrl);
     }
 
-    const reply = generateAssistantReply(userText, store, ctx, {
-      coachMode,
-      hasImage: Boolean(imageUrl)
-    });
+    let reply = '';
+    if (typeof fetch === 'function' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
+      try {
+        const token = await getAccessToken();
+        const headers = { 'Content-Type': 'application/json' };
+        if (token) headers.Authorization = `Bearer ${token}`;
+        const res = await fetch('/api/ai-chat', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            message: userText,
+            coachMode,
+            contextLabel: ctx.badgeLabel
+          })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data?.reply) reply = String(data.reply);
+          if (typeof data?.remaining === 'number') {
+            try {
+              localStorage.setItem(CREDITS_KEY, String(data.remaining));
+            } catch {
+              // ignore
+            }
+          }
+        } else if (res.status === 429) {
+          const errData = await res.json().catch(() => ({}));
+          showToast(errData.error || 'Quota journalier atteint.');
+          return;
+        }
+      } catch {
+        // Repli transparent vers le moteur local hors ligne / statique
+      }
+    }
+
+    if (!reply) {
+      reply = generateAssistantReply(userText, store, ctx, {
+        coachMode,
+        hasImage: Boolean(imageUrl)
+      });
+      consumeCredit();
+    }
+
     thread.messages.push({ role: 'bot', text: reply });
     thread.updatedAt = Date.now();
 
     saveRecentThreads(threads);
-    consumeCredit();
     pendingImageUrl = '';
     rerender();
   };
