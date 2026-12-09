@@ -4,13 +4,59 @@ import {
   CORRECTED_DISSERTATIONS,
   QUOTES_BANK
 } from '../data/methodoData.js';
+import { ANNALES_DISSERTATIONS } from '../data/annalesDissertations.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 
+const ANNALES_DISS_STORAGE_KEY = 'daraji_annales_diss_v1';
+let memoryAnnalesDissState = {};
+
+export function loadAnnalesDissState() {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem(ANNALES_DISS_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') return parsed;
+      }
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return memoryAnnalesDissState;
+}
+
+export function saveAnnaleDissState(annaleId, entry) {
+  const all = { ...loadAnnalesDissState(), [annaleId]: entry };
+  memoryAnnalesDissState = all;
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(ANNALES_DISS_STORAGE_KEY, JSON.stringify(all));
+    }
+  } catch {
+    // ignore
+  }
+  return all;
+}
+
+export function resetAnnalesDissState() {
+  memoryAnnalesDissState = {};
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.removeItem(ANNALES_DISS_STORAGE_KEY);
+    }
+  } catch {
+    // ignore
+  }
+}
+
 let activeClassId = '';
-let activeTab = 'guides'; // 'guides' | 'dissertations' | 'quotes'
+let activeTab = 'guides'; // 'guides' | 'dissertations' | 'quotes' | 'annales'
+let activeAnnaleId = '';
+let annaleYearFilter = '';
+let annaleSubjectFilter = '';
 let dissSubjectFilter = '';
 let dissThemeFilter = '';
 let quoteMovementFilter = '';
@@ -294,23 +340,268 @@ function renderQuotesTab(classQuotes) {
   `;
 }
 
+function renderAnnaleDetailCard(item, classMeta) {
+  const savedAll = loadAnnalesDissState();
+  const saved = savedAll[item.id] || { unlocked: false, draft: '', onPaper: false };
+  const isUnlocked = Boolean(saved.unlocked);
+
+  return `
+    <div class="stack-md" id="annale-diss-detail" data-annale-id="${escapeHtml(item.id)}">
+      <div class="cluster">
+        <button type="button" id="annale-diss-back-btn" class="btn btn-outline btn-sm">
+          ← Tous les sujets (2020 – 2025)
+        </button>
+      </div>
+
+      <article class="card stack-sm" id="annale-diss-statement-card">
+        <div class="cluster" style="justify-content:space-between;">
+          <div class="cluster">
+            <span class="badge ${item.classe === '3eme' ? 'badge-violet' : 'badge-coral'}">${escapeHtml(classMeta.label)} · ${escapeHtml(item.examBadge)}</span>
+            <span class="badge badge-indigo">${escapeHtml(item.matiere)}</span>
+            <span class="badge badge-indigo">${escapeHtml(item.session)}</span>
+            <span class="badge badge-indigo">${escapeHtml(item.theme)}</span>
+          </div>
+          <div class="cluster" style="font-size:0.84rem;">
+            <span class="badge badge-success">Durée : ${escapeHtml(item.duree)}</span>
+            <span class="badge badge-violet">Barème : ${escapeHtml(item.bareme)}</span>
+          </div>
+        </div>
+
+        <h2 style="font-size:1.3rem;margin:0.35rem 0 0.25rem;">${escapeHtml(item.titre)}</h2>
+        <div class="callout callout-info" style="font-size:0.98rem;line-height:1.65;">
+          <strong>Énoncé du sujet :</strong>
+          <p style="margin:0.45rem 0 0;">${escapeHtml(item.enonce)}</p>
+        </div>
+        <p class="muted" style="font-size:0.88rem;margin:0;">
+          <strong>Consignes :</strong> ${escapeHtml(item.consignes)}
+        </p>
+      </article>
+
+      <article class="card stack-sm" id="annale-diss-effort-card">
+        <div class="cluster" style="justify-content:space-between;">
+          <h3 style="font-size:1.05rem;margin:0;">Ton brouillon / plan avant correction</h3>
+          ${isUnlocked ? `<span class="badge badge-success">${renderIcon('check', { size: 13 })} Corrigé débloqué</span>` : '<span class="badge badge-indigo">+15 XP au déblocage</span>'}
+        </div>
+
+        <div class="form-field">
+          <label for="annale-diss-draft-text">Note ta problématique et tes 2 ou 3 grandes parties</label>
+          <textarea
+            id="annale-diss-draft-text"
+            class="input"
+            rows="4"
+            placeholder="Ex. Problématique : ... / Partie I : ... / Partie II : ..."
+          >${escapeHtml(saved.draft || '')}</textarea>
+        </div>
+
+        <label class="cluster" style="font-size:0.88rem;cursor:pointer;">
+          <input type="checkbox" id="annale-diss-paper-cb" ${saved.onPaper ? 'checked' : ''} />
+          <span>J’ai rédigé mon plan / ma dissertation sur papier</span>
+        </label>
+
+        <div class="cluster" style="margin-top:0.35rem;">
+          ${
+            !isUnlocked
+              ? `<button type="button" id="annale-diss-unlock-btn" class="btn btn-primary btn-sm">
+                  ${renderIcon('unlock', { size: 15 })}
+                  <span>J’ai terminé mon essai → Débloquer la correction (+15 XP)</span>
+                </button>`
+              : ''
+          }
+          <button type="button" id="annale-diss-ai-btn" class="btn btn-soft btn-sm">
+            ${renderIcon('sparkles', { size: 15 })}
+            <span>Faire évaluer mon plan par l’Assistant Daraji</span>
+          </button>
+        </div>
+      </article>
+
+      <section id="annale-diss-solution-box">
+        ${
+          !isUnlocked
+            ? `<article class="td-solution-locked-card" id="annale-diss-locked-card">
+                <div class="td-exercise-head">
+                  <span class="td-solution-badge">
+                    ${renderIcon('lock', { size: 13 })}
+                    <span>CORRECTION DÉTAILLÉE · VERROUILLÉE</span>
+                  </span>
+                </div>
+                <div class="td-blur-placeholder" aria-hidden="true">
+                  Analyse du sujet, problématique rédigée, plan détaillé en parties et sous-parties, introduction et conclusion modèles ainsi que les citations utiles pour réussir le jour de l’épreuve.
+                </div>
+                <p class="td-locked-caption">
+                  ${renderIcon('lock', { size: 15 })}
+                  <span>Termine d’abord ton plan ou ton brouillon pour débloquer la correction</span>
+                </p>
+              </article>`
+            : `<article class="card stack-md" id="annale-diss-unlocked-card" style="border-left:4px solid #15803d;">
+                <div class="cluster" style="justify-content:space-between;">
+                  <h3 style="font-size:1.15rem;margin:0;">Correction détaillée — ${escapeHtml(item.session)}</h3>
+                  <span class="badge badge-success">${renderIcon('unlock', { size: 13 })} Débloquée</span>
+                </div>
+
+                <div class="methodo-step-box">
+                  <strong>1. Analyse du sujet</strong>
+                  <p style="margin:0.35rem 0 0;">${escapeHtml(item.corrige.analyse)}</p>
+                </div>
+
+                <div class="callout callout-info">
+                  <strong>2. Problématique :</strong> ${escapeHtml(item.corrige.problematique)}
+                </div>
+
+                <div class="stack-sm">
+                  <strong>3. Plan détaillé</strong>
+                  <div class="grid ${item.corrige.plan.length === 2 ? 'grid-2' : 'grid-3'}" style="gap:0.75rem;">
+                    ${item.corrige.plan
+                      .map(
+                        (p) => `
+                      <div class="methodo-plan-col">
+                        <strong>${escapeHtml(p.part)}</strong>
+                        <ul>
+                          ${p.subparts.map((sp) => `<li>${escapeHtml(sp)}</li>`).join('')}
+                        </ul>
+                      </div>
+                    `
+                      )
+                      .join('')}
+                  </div>
+                </div>
+
+                <div class="methodo-step-box">
+                  <strong>4. Introduction modèle</strong>
+                  <p style="margin:0.35rem 0 0;line-height:1.6;">${escapeHtml(item.corrige.introductionModele)}</p>
+                </div>
+
+                <div class="methodo-step-box">
+                  <strong>5. Conclusion modèle</strong>
+                  <p style="margin:0.35rem 0 0;line-height:1.6;">${escapeHtml(item.corrige.conclusionModele)}</p>
+                </div>
+
+                <div class="methodo-step-box">
+                  <strong>6. Citations utiles</strong>
+                  <ul>
+                    ${(item.corrige.citationsUtiles || []).map((c) => `<li>${escapeHtml(c)}</li>`).join('')}
+                  </ul>
+                </div>
+              </article>`
+        }
+      </section>
+    </div>
+  `;
+}
+
+function renderAnnalesDissTab(classAnnales, classMeta) {
+  if (activeAnnaleId) {
+    const selected = classAnnales.find((a) => a.id === activeAnnaleId);
+    if (selected) return renderAnnaleDetailCard(selected, classMeta);
+    activeAnnaleId = '';
+  }
+
+  const years = ['2025', '2024', '2023', '2022', '2021', '2020'];
+  const subjects = [...new Set(classAnnales.map((a) => a.matiere))];
+  if (annaleSubjectFilter && !subjects.includes(annaleSubjectFilter)) annaleSubjectFilter = '';
+
+  const filtered = classAnnales.filter((a) => {
+    if (annaleYearFilter && String(a.annee) !== String(annaleYearFilter)) return false;
+    if (annaleSubjectFilter && a.matiere !== annaleSubjectFilter) return false;
+    return true;
+  });
+
+  const savedAll = loadAnnalesDissState();
+
+  return `
+    <div class="stack-md" id="methodo-annales-section">
+      <div class="card card-lavender stack-sm">
+        <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;">
+          <div class="cluster" role="group" aria-label="Filtrer par année">
+            <span class="muted" style="font-size:0.84rem;font-weight:700;">Session :</span>
+            <button type="button" class="btn btn-sm ${annaleYearFilter === '' ? 'btn-primary' : 'btn-outline'}" data-annale-year="">Toutes</button>
+            ${years
+              .map(
+                (y) =>
+                  `<button type="button" class="btn btn-sm ${annaleYearFilter === y ? 'btn-primary' : 'btn-outline'}" data-annale-year="${y}">${y}</button>`
+              )
+              .join('')}
+          </div>
+          ${
+            subjects.length > 1
+              ? `<div class="cluster">
+                  <label for="annale-diss-subject" class="sr-only">Matière</label>
+                  <select id="annale-diss-subject" class="select" style="min-width:160px;">
+                    <option value="">Toutes matières</option>
+                    ${subjects
+                      .map(
+                        (s) =>
+                          `<option value="${escapeHtml(s)}" ${annaleSubjectFilter === s ? 'selected' : ''}>${escapeHtml(s)}</option>`
+                      )
+                      .join('')}
+                  </select>
+                </div>`
+              : ''
+          }
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="methodo-annales-grid">
+        ${filtered
+          .map((item) => {
+            const isUnlocked = Boolean(savedAll[item.id]?.unlocked);
+            return `
+              <article class="card card-interactive stack-sm" data-annale-card="${escapeHtml(item.id)}">
+                <div class="cluster" style="justify-content:space-between;">
+                  <div class="cluster">
+                    <span class="badge ${item.classe === '3eme' ? 'badge-violet' : 'badge-coral'}">${escapeHtml(classMeta.label)} · ${escapeHtml(item.examBadge)}</span>
+                    <span class="badge badge-indigo">${escapeHtml(item.session)}</span>
+                    <span class="badge badge-indigo">${escapeHtml(item.matiere)}</span>
+                  </div>
+                  ${
+                    isUnlocked
+                      ? `<span class="badge badge-success">${renderIcon('unlock', { size: 12 })} Débloqué</span>`
+                      : `<span class="badge badge-demo">${renderIcon('lock', { size: 12 })} Corrigé verrouillé</span>`
+                  }
+                </div>
+                <h2 style="font-size:1.12rem;margin:0.15rem 0;">${escapeHtml(item.titre)}</h2>
+                <p class="muted" style="font-size:0.88rem;flex:1;">Thème : <strong>${escapeHtml(item.theme)}</strong> · Durée : ${escapeHtml(item.duree)} · ${escapeHtml(item.bareme)}</p>
+                <button type="button" class="btn btn-primary btn-sm" data-annale-diss-open="${escapeHtml(item.id)}">
+                  Ouvrir le sujet (sans corrigé visible)
+                </button>
+              </article>
+            `;
+          })
+          .join('')}
+      </div>
+    </div>
+  `;
+}
+
 export function renderMethodoView(store, params = {}) {
   const fromParam = normalizeMethodoClass(params.classe);
   if (fromParam) {
+    if (fromParam !== activeClassId) {
+      activeAnnaleId = '';
+    }
     activeClassId = fromParam;
   } else if (!activeClassId) {
     const profileClass = normalizeMethodoClass(store.getState().profile?.classId);
     activeClassId = profileClass || '3eme';
   }
 
-  if (params.tab && ['guides', 'dissertations', 'quotes'].includes(params.tab)) {
+  const hasAnnales = activeClassId === '3eme' || activeClassId === 'terminale';
+
+  if (params.tab && ['guides', 'dissertations', 'quotes', 'annales'].includes(params.tab)) {
     activeTab = params.tab;
+  }
+  if (!hasAnnales && activeTab === 'annales') {
+    activeTab = 'guides';
+  }
+  if (params.annale && hasAnnales) {
+    activeTab = 'annales';
+    activeAnnaleId = params.annale;
   }
 
   const classMeta = getClassMeta(activeClassId);
   const classGuides = METHODO_GUIDES.filter((g) => g.classes.includes(activeClassId));
   const classDissertations = CORRECTED_DISSERTATIONS.filter((d) => d.classes.includes(activeClassId));
   const classQuotes = QUOTES_BANK.filter((q) => q.classes.includes(activeClassId));
+  const classAnnales = ANNALES_DISSERTATIONS.filter((a) => a.classe === activeClassId);
 
   return `
     <div class="container">
@@ -365,6 +656,13 @@ export function renderMethodoView(store, params = {}) {
           <button type="button" class="tab-btn ${activeTab === 'dissertations' ? 'is-active' : ''}" data-methodo-tab="dissertations">
             Sujets corrigés (${classDissertations.length})
           </button>
+          ${
+            hasAnnales
+              ? `<button type="button" class="tab-btn ${activeTab === 'annales' ? 'is-active' : ''}" data-methodo-tab="annales">
+                  Annales de dissertation (2020–2025)
+                </button>`
+              : ''
+          }
           <button type="button" class="tab-btn ${activeTab === 'quotes' ? 'is-active' : ''}" data-methodo-tab="quotes">
             Citations &amp; auteurs (${classQuotes.length})
           </button>
@@ -375,6 +673,8 @@ export function renderMethodoView(store, params = {}) {
             ? renderGuidesTab(classGuides)
             : activeTab === 'dissertations'
             ? renderDissertationsTab(classDissertations, classMeta)
+            : activeTab === 'annales' && hasAnnales
+            ? renderAnnalesDissTab(classAnnales, classMeta)
             : renderQuotesTab(classQuotes)
         }
       </section>
@@ -385,12 +685,15 @@ export function renderMethodoView(store, params = {}) {
 export function bindMethodoView(container, store, rerender = () => {}) {
   bindBreadcrumbShare(container, {
     title: 'Daraji — Méthodo & Dissertations',
-    text: 'Méthodes, sujets corrigés et citations par classe sur Daraji'
+    text: 'Méthodes, sujets corrigés, annales 2020-2025 et citations par classe sur Daraji'
   });
 
   container.querySelectorAll('[data-methodo-class]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeClassId = btn.dataset.methodoClass;
+      activeAnnaleId = '';
+      annaleYearFilter = '';
+      annaleSubjectFilter = '';
       dissSubjectFilter = '';
       dissThemeFilter = '';
       quoteMovementFilter = '';
@@ -406,6 +709,7 @@ export function bindMethodoView(container, store, rerender = () => {}) {
   container.querySelectorAll('[data-methodo-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeTab = btn.dataset.methodoTab;
+      activeAnnaleId = '';
       rerender();
     });
   });
@@ -429,6 +733,79 @@ export function bindMethodoView(container, store, rerender = () => {}) {
     quoteThemeFilter = e.target.value;
     rerender();
   });
+
+  container.querySelectorAll('[data-annale-year]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      annaleYearFilter = btn.dataset.annaleYear;
+      rerender();
+    });
+  });
+
+  container.querySelector('#annale-diss-subject')?.addEventListener('change', (e) => {
+    annaleSubjectFilter = e.target.value;
+    rerender();
+  });
+
+  container.querySelectorAll('[data-annale-diss-open]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeAnnaleId = btn.dataset.annaleDissOpen;
+      rerender();
+    });
+  });
+
+  container.querySelector('#annale-diss-back-btn')?.addEventListener('click', () => {
+    activeAnnaleId = '';
+    rerender();
+  });
+
+  const detailRoot = container.querySelector('#annale-diss-detail');
+  if (detailRoot) {
+    const annaleId = detailRoot.dataset.annaleId;
+    const item = ANNALES_DISSERTATIONS.find((a) => a.id === annaleId);
+    const draftEl = container.querySelector('#annale-diss-draft-text');
+    const paperCb = container.querySelector('#annale-diss-paper-cb');
+
+    draftEl?.addEventListener('input', () => {
+      const prev = loadAnnalesDissState()[annaleId] || {};
+      saveAnnaleDissState(annaleId, { ...prev, draft: draftEl.value });
+    });
+
+    paperCb?.addEventListener('change', () => {
+      const prev = loadAnnalesDissState()[annaleId] || {};
+      saveAnnaleDissState(annaleId, { ...prev, onPaper: Boolean(paperCb.checked) });
+    });
+
+    container.querySelector('#annale-diss-unlock-btn')?.addEventListener('click', () => {
+      const draftVal = (draftEl?.value || '').trim();
+      const onPaper = Boolean(paperCb?.checked);
+      if (!draftVal && !onPaper) {
+        showToast('Note ta problématique / ton plan ou coche « J’ai rédigé sur papier ».');
+        draftEl?.focus();
+        return;
+      }
+      const prev = loadAnnalesDissState()[annaleId] || {};
+      if (!prev.unlocked) {
+        store.addXp(15);
+      }
+      saveAnnaleDissState(annaleId, {
+        ...prev,
+        draft: draftVal,
+        onPaper,
+        unlocked: true
+      });
+      showToast('Correction débloquée ! +15 XP ajoutés à ta progression.');
+      rerender();
+    });
+
+    container.querySelector('#annale-diss-ai-btn')?.addEventListener('click', () => {
+      if (!item) return;
+      const draftVal = (draftEl?.value || '').trim();
+      const prompt = draftVal
+        ? `Évalue mon plan pour le sujet ${item.examBadge} ${item.annee} (${item.matiere}) "${item.titre}". Voici mon brouillon : ${draftVal}`
+        : `Aide-moi étape par étape à construire la problématique et le plan pour le sujet ${item.examBadge} ${item.annee} (${item.matiere}) : "${item.titre}".`;
+      window.location.hash = `#/assistant?prompt=${encodeURIComponent(prompt)}`;
+    });
+  }
 
   container.querySelectorAll('[data-copy-quote]').forEach((btn) => {
     btn.addEventListener('click', () => {
