@@ -1420,11 +1420,11 @@
 .ld-stat-title {
   margin: 0;
   font-family: var(--ld-font-display);
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 900;
   font-style: italic;
   color: var(--ld-navy);
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
 }
 
 .ld-stat-desc {
@@ -1558,4 +1558,619 @@
 
 :root[data-theme="dark"] .ld-float-badge-sub {
   color: #475569;
+}
+
+/* ==========================================================================
+   Formules KaTeX dans CoursePreviewModal (propres, 1 formule par ligne)
+   ========================================================================== */
+.ld-formula-sheet {
+  background: var(--ld-white);
+  border: 1px solid var(--ld-border);
+  border-radius: var(--ld-radius-md);
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ld-formula-line {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ld-navy);
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--ld-border-subtle);
+}
+
+.ld-formula-line:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.ld-formula-sheet .katex,
+.ld-formula-sheet .math-inline,
+.ld-modal-essential-text .katex,
+.ld-modal-essential-text .math-inline {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* ==========================================================================
+   Section Couverture complète des programmes (Carte lavande + Mockup mobile)
+   ========================================================================== */
+.ld-showcase-card {
+  background: #ECE7FA;
+  border: 1px solid #D8CEF2;
+  border-radius: 28px;
+  padding: 28px 20px;
+  box-shadow: var(--ld-shadow-card);
+}
+
+@media (min-width: 768px) {
+  .ld-showcase-card {
+    padding: 44px 42px;
+  }
+}
+
+:root[data-theme="dark"] .ld-showcase-card {
+  background: #1C183A;
+  border-color: rgba(196, 181, 253, 0.22);
+}
+
+.ld-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .ld-showcase-grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+    gap: 40px;
+  }
+}
+
+.ld-showcase-title {
+  margin: 0;
+  font-family: var(--ld-font-display);
+  font-size: 28px;
+  line-height: 1.18;
+  font-weight: 400;
+  color: var(--ld-navy);
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 768px) {
+  .ld-showcase-title {
+    font-size: 38px;
+  }
+}
+
+.ld-showcase-title strong {
+  font-weight: 800;
+  color: var(--ld-navy);
+}
+
+.ld-showcase-sub {
+  margin: 10px 0 22px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ld-ink-muted);
+}
+
+.ld-subject-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .ld-subject-tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (min-width: 1180px) {
+  .ld-subject-tiles {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+.ld-subject-tile {
+  background: var(--ld-white);
+  border: 1px solid var(--ld-border-subtle);
+  border-radius: 16px;
+  padding: 14px 10px;
+  text-decoration: none;
+  color: var(--ld-navy);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(13, 36, 77, 0.06);
+  transition: transform 160ms var(--ld-ease-state), box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.ld-subject-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--ld-terracotta);
+  box-shadow: 0 10px 22px rgba(13, 36, 77, 0.12);
+}
+
+.ld-subject-tile-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.ld-subject-tile-label {
+  font-family: var(--ld-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.ld-tone--blue { background: #E0ECFF; color: #1D4ED8; }
+.ld-tone--coral { background: #FFEDE9; color: #C2410C; }
+.ld-tone--violet { background: #EDE9FE; color: #6D28D9; }
+.ld-tone--green { background: #DCFCE7; color: #15803D; }
+.ld-tone--amber { background: #FEF3C7; color: #B45309; }
+.ld-tone--teal { background: #CCFBF1; color: #0F766E; }
+.ld-tone--indigo { background: #E0E7FF; color: #4338CA; }
+.ld-tone--rose { background: #FFE4E6; color: #BE123C; }
+.ld-tone--gold { background: #FDF3DF; color: #8C5A0B; }
+.ld-tone--navy { background: #E2E8F0; color: #0F172A; }
+
+.ld-showcase-more {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--ld-ink-muted);
+}
+
+/* Mockup Smartphone moderne */
+.ld-showcase-right {
+  display: flex;
+  justify-content: center;
+}
+
+.ld-phone-frame {
+  width: 100%;
+  max-width: 300px;
+  background: #0F1117;
+  border-radius: 36px;
+  padding: 12px;
+  box-shadow: 0 24px 48px -12px rgba(13, 36, 77, 0.34);
+  border: 2px solid #2A2E3B;
+  position: relative;
+}
+
+.ld-phone-notch {
+  width: 96px;
+  height: 18px;
+  background: #0F1117;
+  border-radius: 0 0 14px 14px;
+  margin: 0 auto -10px;
+  position: relative;
+  z-index: 2;
+}
+
+.ld-phone-screen {
+  background: #F7F5FC;
+  color: #0D244D;
+  border-radius: 26px;
+  padding: 18px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ld-phone-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ld-phone-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFFFFF;
+  border: 1px solid #D8D2EE;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 11px;
+  color: #64748B;
+}
+
+.ld-phone-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: #FFEDE9;
+  color: #C2410C;
+  border-radius: 999px;
+  padding: 5px 8px;
+  font-family: var(--ld-font-display);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ld-phone-selector {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border: 1px solid #D8D2EE;
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-family: var(--ld-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  color: #0D244D;
+}
+
+.ld-phone-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ld-phone-mini-tile {
+  background: #FFFFFF;
+  border: 1px solid #E5DFF5;
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--ld-font-display);
+  font-size: 11px;
+  font-weight: 700;
+  color: #0D244D;
+}
+
+.ld-phone-mini-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.ld-phone-pass-box {
+  background: #081B4B;
+  color: #FFFFFF;
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ld-phone-pass-title {
+  font-family: var(--ld-font-display);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #FDE4B8;
+}
+
+.ld-phone-pass-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.ld-phone-pass-pill {
+  font-family: var(--ld-font-display);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   Bannière « Daraji+ · Pass Daraji » (Carte bleu nuit découpée façon dossier)
+   ========================================================================== */
+.ld-pass-banner-section {
+  padding-top: 64px;
+  padding-bottom: 12px;
+}
+
+.ld-pass-folder {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ld-pass-tab {
+  display: inline-flex;
+  align-items: baseline;
+  background: #06142E;
+  padding: 12px 26px 10px;
+  border-radius: 20px 20px 0 0;
+  font-family: var(--ld-font-display);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ld-pass-tab-brand {
+  color: #FFFFFF;
+}
+
+.ld-pass-tab-plus {
+  color: #E04F33;
+  margin-left: 2px;
+}
+
+.ld-pass-body {
+  width: 100%;
+  background: #06142E;
+  color: #FFFFFF;
+  border-radius: 0 28px 28px 28px;
+  padding: 32px 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 22px 48px -16px rgba(6, 20, 46, 0.48);
+}
+
+@media (min-width: 768px) {
+  .ld-pass-body {
+    padding: 44px 48px;
+  }
+}
+
+.ld-pass-pattern {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 34px);
+  gap: 14px;
+  color: rgba(224, 79, 51, 0.22);
+  font-family: var(--ld-font-display);
+  font-size: 24px;
+  font-weight: 800;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ld-pass-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 760px;
+}
+
+.ld-pass-overline {
+  margin: 0;
+  font-family: var(--ld-font-display);
+  font-size: 16px;
+  font-weight: 400;
+  color: #CBD5E1;
+}
+
+.ld-pass-title {
+  margin: -8px 0 0;
+  font-family: var(--ld-font-display);
+  font-size: 28px;
+  line-height: 1.16;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+@media (min-width: 768px) {
+  .ld-pass-title {
+    font-size: 38px;
+  }
+}
+
+.ld-pass-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ld-pass-outline-pill {
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #F8FAFC;
+  font-family: var(--ld-font-display);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.ld-pass-exams-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ld-pass-coral-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #E04F33;
+  color: #FFFFFF;
+  font-family: var(--ld-font-display);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.ld-pass-cta-wrap {
+  padding-top: 6px;
+}
+
+.ld-pass-subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: #FFFFFF;
+  color: #06142E;
+  text-decoration: none;
+  font-family: var(--ld-font-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 8px 8px 8px 22px;
+  border-radius: 999px;
+  transition: transform 180ms var(--ld-ease-state), box-shadow 200ms ease;
+}
+
+.ld-pass-subscribe-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  color: #06142E;
+}
+
+.ld-pass-subscribe-btn:active {
+  transform: scale(0.97);
+}
+
+.ld-pass-subscribe-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #E04F33;
+  color: #FFFFFF;
+  transition: transform 180ms var(--ld-ease-state);
+}
+
+.ld-pass-subscribe-btn:hover .ld-pass-subscribe-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================================================
+   Grand Footer structuré 5 colonnes (#081B4B · 100 % Sénégal · Zéro Admin)
+   ========================================================================== */
+.ld-footer-navy {
+  background: #081B4B;
+  color: #FFFFFF;
+  border-radius: 32px 32px 0 0;
+  padding: 52px 0 32px;
+  margin-top: 24px;
+}
+
+.ld-footer-brand-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 30px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+@media (min-width: 768px) {
+  .ld-footer-brand-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.ld-brand-name--inverse {
+  color: #FFFFFF;
+}
+
+.ld-brand-sub--inverse {
+  color: #FDE4B8;
+}
+
+.ld-footer-tagline {
+  margin: 0;
+  font-size: 14px;
+  color: #CBD5E1;
+  max-width: 48ch;
+}
+
+.ld-footer-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+@media (min-width: 768px) {
+  .ld-footer-columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .ld-footer-columns {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.ld-footer-col-title {
+  margin: 0 0 12px;
+  font-family: var(--ld-font-display);
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #E04F33;
+}
+
+.ld-footer-col-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ld-footer-col-link {
+  color: #F1F5F9;
+  font-size: 13.5px;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.ld-footer-col-link:hover {
+  color: #E9994F;
+  text-decoration: underline;
+}
+
+.ld-footer-bottom-bar {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #94A3B8;
+}
+
+@media (min-width: 768px) {
+  .ld-footer-bottom-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
 }

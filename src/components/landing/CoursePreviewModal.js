@@ -1,4 +1,12 @@
 import { renderLandingBadge, renderLandingButton, renderLandingIcon } from './ui.js';
+import { formatMathInline } from '../../utils/mathFormat.js';
+
+const PREVIEW_FORMULAS = [
+  '$(\\sqrt{a})^2 = a \\quad (a \\ge 0)$',
+  '$\\sqrt{a^2} = |a|$',
+  '$\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$',
+  '$\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}} \\quad (b > 0)$'
+];
 
 export function renderCoursePreviewModal() {
   return `
@@ -13,8 +21,8 @@ export function renderCoursePreviewModal() {
       <div class="ld-modal-card">
         <div class="ld-modal-header-band">
           <div>
-            ${renderLandingBadge({ text: '3ème · BFEM · Mathématiques', variant: 'terracotta' })}
-            <h3 id="ld-modal-title" class="ld-card-title">Théorème de Thalès &amp; configurations</h3>
+            ${renderLandingBadge({ text: '3ème · BFEM · Mathématiques · Racine carrée', variant: 'terracotta' })}
+            <h3 id="ld-modal-title" class="ld-card-title">Définition et propriétés opératoires</h3>
           </div>
           <button
             type="button"
@@ -27,21 +35,24 @@ export function renderCoursePreviewModal() {
         </div>
 
         <div class="ld-modal-essential-box">
-          <span class="ld-modal-essential-label">L’essentiel en 30 secondes</span>
+          <span class="ld-modal-essential-label">Rappel essentiel</span>
           <p class="ld-modal-essential-text">
-            Dans un triangle ABC, si M ∈ [AB], N ∈ [AC] et <strong>(MN) // (BC)</strong>, alors les longueurs sont proportionnelles :
-            <strong>AM / AB = AN / AC = MN / BC</strong>.
+            ${formatMathInline('Pour tout nombre réel $a \\ge 0$, $\\sqrt{a}$ est l’unique nombre positif dont le carré vaut $a$. Attention : en général $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$ !')}
           </p>
         </div>
 
+        <div class="ld-formula-sheet" aria-label="Propriétés opératoires de la racine carrée">
+          ${PREVIEW_FORMULAS.map((f) => `<div class="ld-formula-line">${formatMathInline(f)}</div>`).join('')}
+        </div>
+
         <p class="ld-card-body">
-          <strong>Mini-quiz (+20 XP) :</strong> On donne AM = 4 cm, AB = 10 cm et AC = 15 cm avec (MN) // (BC). Quelle est la longueur AN ?
+          <strong>Mini-quiz (+20 XP) :</strong> ${formatMathInline('Que vaut $\\sqrt{16 + 9}$ ?')}
         </p>
 
         <div class="ld-quiz-options">
-          <button type="button" data-ld-answer="wrong" class="ld-quiz-opt">4,5 cm</button>
-          <button type="button" data-ld-answer="correct" class="ld-quiz-opt">6 cm</button>
-          <button type="button" data-ld-answer="wrong" class="ld-quiz-opt">7,5 cm</button>
+          <button type="button" data-ld-answer="correct" class="ld-quiz-opt">5</button>
+          <button type="button" data-ld-answer="wrong" class="ld-quiz-opt">7</button>
+          <button type="button" data-ld-answer="wrong" class="ld-quiz-opt">25</button>
         </div>
 
         <div id="ld-quiz-feedback" class="ld-quiz-feedback" hidden></div>
@@ -95,11 +106,11 @@ export function bindCoursePreviewModal(container) {
       if (isCorrect) {
         feedback.classList.add('ld-quiz-feedback--success');
         feedback.innerHTML =
-          '<strong>Bravo ! +20 XP</strong> — AN = (4 × 15) / 10 = <strong>6 cm</strong>. Tu maîtrises le rapport de Thalès !';
+          '<strong>Bravo ! +20 XP</strong> — On calcule d’abord la somme sous le radical : √(16 + 9) = √25 = <strong>5</strong> (et non √16 + √9 = 7).';
       } else {
         feedback.classList.add('ld-quiz-feedback--error');
         feedback.innerHTML =
-          '<strong>Pas tout à fait.</strong> Pose le rapport AM / AB = AN / AC avant de calculer.';
+          '<strong>Pas tout à fait.</strong> Attention au piège classique : √(a + b) ≠ √a + √b ! Calcule d’abord 16 + 9 = 25, puis prends la racine carrée.';
       }
     });
   });
