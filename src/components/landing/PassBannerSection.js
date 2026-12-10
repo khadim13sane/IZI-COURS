@@ -21,7 +21,7 @@ export function renderPassBannerSection({ ctaHref = '#tarifs', scrollTarget = 't
       <div class="ld-container">
         <div class="ld-pass-folder ld-pass-folder--centered ld-reveal">
           <div class="ld-pass-tab ld-pass-tab--hero">
-            ${renderBrandLogo({ variant: 'horizontal', compact: true, inverse: true, height: 46 })}
+            ${renderBrandLogo({ variant: 'horizontal', compact: false, inverse: true, sizeVariant: 'lg', height: 46 })}
             <span class="ld-pass-tab-plus">+</span>
           </div>
 

@@ -1,7 +1,7 @@
 /**
  * Composant réutilisable BrandLogo — Logo officiel DaradjiSN
  * Variantes :
- *  - 'horizontal' : 7 barres corail -> doré + DaradjiSN (+ sous-titre masquable via compact)
+ *  - 'horizontal' : SVG pur des 7 barres corail -> doré (viewBox="0 0 185 150") + texte HTML/CSS net
  *  - 'icon'       : carré arrondi bleu nuit (#14173A) + 7 barres + SN doré en bas à droite
  */
 import { escapeHtml } from '../utils/dom.js';
@@ -12,7 +12,8 @@ export function renderBrandLogo({
   variant = 'horizontal',
   compact = false,
   inverse = false,
-  height = 38,
+  sizeVariant = 'header',
+  height = 36,
   size = 40,
   className = ''
 } = {}) {
@@ -60,23 +61,22 @@ export function renderBrandLogo({
     `;
   }
 
-  const h = Number(height) || 38;
-  const viewBox = compact ? '0 0 560 156' : '0 0 640 180';
-  const aspect = compact ? 560 / 156 : 640 / 180;
-  const w = Math.round(h * aspect);
-  const cls = [
-    'brand-logo-svg',
-    inverse ? 'brand-logo-svg--inverse' : '',
+  const h = Number(height) || 36;
+  const w = Math.round(h * (185 / 150));
+  const lockupCls = [
+    'brand-logo-lockup',
+    inverse ? 'brand-logo-lockup--inverse' : '',
+    sizeVariant === 'lg' ? 'brand-logo-lockup--lg' : '',
     className
   ]
     .filter(Boolean)
     .join(' ');
 
   return `
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" width="${w}" height="${h}" class="${escapeHtml(cls)}" aria-hidden="true">
-      ${defs}
-      <g transform="translate(12, ${compact ? '6' : '15'})">
-        <g transform="translate(8, 5)">
+    <span class="${escapeHtml(lockupCls)}">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 150" width="${w}" height="${h}" class="brand-logo-bars" aria-hidden="true">
+        ${defs}
+        <g transform="translate(1, 2)">
           <rect x="0" y="0" width="135" height="15.5" rx="7.75" fill="url(#${coralId})" />
           <rect x="18" y="21.5" width="144" height="15.5" rx="7.75" fill="url(#${orangeId})" />
           <rect x="36" y="43" width="140" height="15.5" rx="7.75" fill="url(#${goldId})" />
@@ -85,17 +85,13 @@ export function renderBrandLogo({
           <rect x="18" y="107.5" width="144" height="15.5" rx="7.75" fill="url(#${orangeId})" />
           <rect x="0" y="129" width="135" height="15.5" rx="7.75" fill="url(#${coralId})" />
         </g>
-        <g transform="translate(210, ${compact ? '98' : '88'})">
-          <text x="0" y="0" font-family="Sora, Plus Jakarta Sans, sans-serif" font-weight="800" font-size="56" letter-spacing="-1.5">
-            <tspan fill="currentColor">Daradji</tspan><tspan fill="#EAA835">SN</tspan>
-          </text>
-          ${
-            compact
-              ? ''
-              : `<text x="2" y="28" font-family="Sora, Plus Jakarta Sans, sans-serif" font-weight="600" font-size="14" letter-spacing="3.5" fill="currentColor" opacity="0.72">6e À LA TERMINALE · COLLÈGE &amp; LYCÉE</text>`
-          }
-        </g>
-      </g>
-    </svg>
+      </svg>
+      <span class="brand-logo-text">
+        <span class="brand-logo-wordmark">
+          <span class="brand-logo-name">Daradji</span><span class="brand-logo-sn">SN</span>
+        </span>
+        ${compact ? '' : '<span class="brand-logo-subtitle">6e À LA TERMINALE · COLLÈGE &amp; LYCÉE</span>'}
+      </span>
+    </span>
   `;
 }

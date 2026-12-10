@@ -553,26 +553,102 @@
   height: 20px;
 }
 
-/* Logo officiel DaradjiSN — currentColor Mode Clair (#1A1D42) / Mode Sombre (#FFFFFF) */
-.brand-logo-svg {
+/* Logo officiel DaradjiSN — Icône 7 barres SVG + Texte HTML/CSS net & contrasté */
+.brand-logo-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-logo-bars,
+.brand-logo-icon {
   display: block;
-  color: #1A1D42;
   flex-shrink: 0;
 }
 
 .brand-logo-icon {
-  display: block;
-  flex-shrink: 0;
   border-radius: 10px;
 }
 
-:root[data-theme="dark"] .brand-logo-svg,
-.brand-logo-svg--inverse {
+.brand-logo-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.brand-logo-wordmark {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+@media (min-width: 768px) {
+  .brand-logo-wordmark {
+    font-size: 23px;
+  }
+}
+
+.brand-logo-name {
+  color: #1A1D42;
+}
+
+.brand-logo-sn {
+  color: #EAA835;
+}
+
+.brand-logo-subtitle {
+  margin-top: 3px;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1E293B;
+  opacity: 1;
+  line-height: 1.1;
+}
+
+.brand-logo-lockup--lg .brand-logo-wordmark {
+  font-size: 26px;
+}
+
+.brand-logo-lockup--lg .brand-logo-subtitle {
+  font-size: 13.5px;
+  margin-top: 4px;
+}
+
+:root[data-theme="dark"] .brand-logo-name,
+.brand-logo-lockup--inverse .brand-logo-name {
   color: #FFFFFF;
 }
 
+:root[data-theme="dark"] .brand-logo-subtitle,
+.brand-logo-lockup--inverse .brand-logo-subtitle {
+  color: #E2E8F0;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .brand-logo-svg {
+  :root:not([data-theme="light"]) .brand-logo-name {
     color: #FFFFFF;
+  }
+  :root:not([data-theme="light"]) .brand-logo-subtitle {
+    color: #E2E8F0;
+  }
+}
+
+@media (max-width: 440px) {
+  .brand-logo-lockup {
+    gap: 8px;
+  }
+  .brand-logo-wordmark {
+    font-size: 18px;
+  }
+  .brand-logo-subtitle {
+    font-size: 9.5px;
+    letter-spacing: 0.02em;
   }
 }
