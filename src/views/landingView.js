@@ -11,6 +11,9 @@ import { renderPricingSection } from '../components/landing/PricingSection.js';
 import { renderFinalCtaSection } from '../components/landing/FinalCtaSection.js';
 import { renderLandingFooter } from '../components/landing/LandingFooter.js';
 import { renderCoursePreviewModal, bindCoursePreviewModal } from '../components/landing/CoursePreviewModal.js';
+import { renderDarajiLogoSvg } from '../components/landing/ui.js';
+import { hasActivePass } from '../lib/passAccess.js';
+import { openPassPaywallModal } from '../components/passPaywallModal.js';
 
 export function renderLandingView(store) {
   return `
@@ -30,6 +33,17 @@ export function renderLandingView(store) {
       </main>
       ${renderLandingFooter()}
       ${renderCoursePreviewModal()}
+      <button
+        type="button"
+        id="ld-ai-fab"
+        class="ld-ai-fab"
+        aria-label="Ouvrir l’Assistant Daraji · IA"
+        title="Assistant Daraji · IA"
+      >
+        <span class="ld-ai-fab-tooltip" aria-hidden="true">Assistant Daraji · IA</span>
+        ${renderDarajiLogoSvg(36)}
+        <span class="ld-ai-fab-dot" aria-hidden="true">IA</span>
+      </button>
     </div>
   `;
 }
@@ -39,4 +53,12 @@ export function bindLandingView(container) {
   bindHeroSection(container);
   bindStatsPwaSection(container);
   bindCoursePreviewModal(container);
+
+  container.querySelector('#ld-ai-fab')?.addEventListener('click', () => {
+    if (!hasActivePass()) {
+      openPassPaywallModal({ feature: 'l’Assistant IA Daraji' });
+      return;
+    }
+    window.location.hash = '#/assistant';
+  });
 }

@@ -50,6 +50,34 @@ export function renderDarajiLogoSvg(size = 38) {
   `;
 }
 
+/**
+ * Badges logos SVG officiels Wave (#1DC4FF) et Orange Money (#FF6600)
+ */
+export function renderWaveBadgeSvg() {
+  return `
+    <span class="ld-pay-badge ld-pay-badge--wave" aria-label="Paiement par Wave">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" fill="#FFFFFF" fill-opacity="0.22"/>
+        <path d="M5.5 13.2c1.4-2.8 2.8-2.8 4.2 0s2.8 2.8 4.2 0 2.8-2.8 4.6 0" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Wave</span>
+    </span>
+  `;
+}
+
+export function renderOrangeMoneyBadgeSvg() {
+  return `
+    <span class="ld-pay-badge ld-pay-badge--om" aria-label="Paiement par Orange Money">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" fill="#111111" fill-opacity="0.22"/>
+        <path d="M7 9h9m0 0-2.5-2.5M16 9l-2.5 2.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M17 15H8m0 0 2.5-2.5M8 15l2.5 2.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Orange Money</span>
+    </span>
+  `;
+}
+
 export function renderLandingIcon(name, size = 20, className = '') {
   const paths = LANDING_ICONS[name] || LANDING_ICONS.book;
   const cls = className ? ` class="${escapeHtml(className)}"` : '';

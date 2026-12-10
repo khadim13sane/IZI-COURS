@@ -7,6 +7,7 @@ import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { getAccessToken, getCurrentUser, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
 import { openAuthModal } from '../components/authModal.js';
+import { renderWaveBadgeSvg, renderOrangeMoneyBadgeSvg } from '../components/landing/ui.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -411,7 +412,8 @@ export function renderHomeView(store) {
             </div>
 
             <ul class="pricing-features">
-              <li>Tous les exercices corrigés pas à pas</li>
+              <li><strong>Navigation 100 % sans publicité (Zéro pub)</strong></li>
+              <li>Tous les exercices et TD corrigés pas à pas</li>
               <li>Quiz complets illimités (15 questions + suivi)</li>
               <li>Toutes les annales BFEM &amp; Bac (2020–2025)</li>
               <li>Assistant d’étude Daraji illimité</li>
@@ -420,8 +422,8 @@ export function renderHomeView(store) {
 
             <div class="stack-sm">
               <div class="payment-badges">
-                <span class="payment-pill payment-pill-wave">Wave</span>
-                <span class="payment-pill payment-pill-om">Orange Money</span>
+                ${renderWaveBadgeSvg()}
+                ${renderOrangeMoneyBadgeSvg()}
                 <span class="muted" style="font-size:0.8rem;">Paiement mobile sécurisé</span>
               </div>
               <div class="cluster">

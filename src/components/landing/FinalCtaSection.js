@@ -10,7 +10,7 @@ export function renderFinalCtaSection(store) {
             Prêt à faire passer ta moyenne au niveau supérieur ?
           </h2>
           <p class="ld-final-cta-sub">
-            Gratuit pour commencer · Zéro pub · Conçu pour le Sénégal
+            Gratuit pour commencer · Ultra-léger (&lt; 5 Mo) · Conçu pour le Sénégal
           </p>
           <div>
             ${renderLandingButton({

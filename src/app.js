@@ -177,6 +177,7 @@ function renderApp() {
       ${renderAdminBar()}
       ${renderLandingView(store)}
       ${renderAuthModal(store)}
+      ${renderPassPaywallModal()}
     `;
     root.querySelector('#admin-bar-unlock-toggle')?.addEventListener('click', () => {
       const next = !isAdminUnlockAll();
@@ -194,6 +195,7 @@ function renderApp() {
     });
     bindLandingView(root);
     bindAuthModal(root, store, renderApp);
+    bindPassPaywallModal(root);
     window.scrollTo({ top: 0, behavior: 'instant' });
     return;
   }

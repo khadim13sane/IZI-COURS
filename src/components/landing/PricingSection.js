@@ -1,4 +1,4 @@
-import { renderSectionHeader } from './ui.js';
+import { renderOrangeMoneyBadgeSvg, renderSectionHeader, renderWaveBadgeSvg } from './ui.js';
 import { renderPricingCard } from './cards.js';
 
 export function renderPricingSection(store) {
@@ -16,7 +16,8 @@ export function renderPricingSection(store) {
         'Accès aux cours essentiels (6ème → Terminale)',
         'Fiches mémo de révision',
         '1 quiz rapide par chapitre',
-        'Mode hors-ligne limité'
+        'Mode hors-ligne limité',
+        'Accès libre avec publicités discrètes'
       ],
       ctaLabel: 'Commencer gratuitement',
       ctaHref: `#/classe/${activeClassId}`,
@@ -32,6 +33,7 @@ export function renderPricingSection(store) {
       highlighted: true,
       checkTone: 'terracotta',
       features: [
+        'Navigation 100 % sans publicité (Zéro pub)',
         'Tous les TD et exercices corrigés',
         'Quiz complets illimités & annales 2020–2025',
         'Assistant IA d’étude (français & wolof)',
@@ -52,6 +54,7 @@ export function renderPricingSection(store) {
       highlighted: false,
       checkTone: 'success',
       features: [
+        'Navigation 100 % sans publicité (Zéro pub)',
         'Tout le Pass Daraji pour toute l’année',
         'Accès prioritaire aux examens blancs',
         'Sans renouvellement automatique'
@@ -79,14 +82,8 @@ export function renderPricingSection(store) {
         <div class="ld-trust-strip ld-reveal">
           <span>Paiements locaux 100 % sécurisés, <strong>sans renouvellement automatique</strong> :</span>
           <div class="ld-payment-pills">
-            <span class="ld-payment-pill">
-              <span class="ld-dot--navy" aria-hidden="true"></span>
-              <span>Wave</span>
-            </span>
-            <span class="ld-payment-pill">
-              <span class="ld-dot--terracotta" aria-hidden="true"></span>
-              <span>Orange Money</span>
-            </span>
+            ${renderWaveBadgeSvg()}
+            ${renderOrangeMoneyBadgeSvg()}
           </div>
         </div>
       </div>

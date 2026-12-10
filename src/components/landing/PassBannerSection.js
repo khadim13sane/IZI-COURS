@@ -7,7 +7,8 @@ const INCLUDED_PILLS = [
   'FICHES MÉMO',
   'ANNALES BFEM & BAC',
   'ASSISTANT IA',
-  'HORS-LIGNE'
+  'HORS-LIGNE',
+  'ZÉRO PUB'
 ];
 
 const EXAM_BADGES = ['BFEM', 'BAC', 'EXAMENS'];
@@ -26,12 +27,6 @@ export function renderPassBannerSection({ ctaHref = '#tarifs', scrollTarget = 't
           </div>
 
           <div class="ld-pass-body ld-pass-body--centered">
-            <div class="ld-pass-pattern" aria-hidden="true">
-              <span>+</span><span>+</span><span>+</span><span>+</span>
-              <span>+</span><span>+</span><span>+</span><span>+</span>
-              <span>+</span><span>+</span><span>+</span><span>+</span>
-            </div>
-
             <div class="ld-pass-content ld-pass-content--centered">
               <p class="ld-pass-overline">L’abonnement tout-en-un</p>
               <h2 class="ld-pass-title">Accès illimité aux contenus</h2>

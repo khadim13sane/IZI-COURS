@@ -2294,3 +2294,112 @@
 .ld-btn-try-chapter:active {
   transform: scale(0.97);
 }
+
+/* ==========================================================================
+   Raffinement PassBanner (marges ajustées), Logos Wave/OM & FAB Assistant IA
+   ========================================================================== */
+.ld-pass-folder--centered {
+  max-width: 980px;
+}
+
+.ld-pass-body--centered {
+  padding: 36px 24px 38px;
+}
+
+@media (min-width: 768px) {
+  .ld-pass-body--centered {
+    padding: 42px 44px 44px;
+  }
+}
+
+/* Badges officiels Wave (#1DC4FF) & Orange Money (#FF6600) */
+.ld-pay-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-family: var(--ld-font-display);
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #FFFFFF;
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.25);
+}
+
+.ld-pay-badge--wave {
+  background: #1DC4FF;
+  color: #FFFFFF;
+}
+
+.ld-pay-badge--om {
+  background: #FF6600;
+  color: #FFFFFF;
+}
+
+/* Bouton flottant Assistant IA (Logo Daraji) en bas à droite de la Landing */
+.ld-ai-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 80;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2px solid #E5B85B;
+  background: #1E1B4B;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 14px 32px -6px rgba(13, 36, 77, 0.42);
+  transition: transform 180ms var(--ld-ease-state), box-shadow 180ms ease;
+}
+
+.ld-ai-fab:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 18px 36px -6px rgba(217, 74, 43, 0.45);
+}
+
+.ld-ai-fab:active {
+  transform: scale(0.96);
+}
+
+.ld-ai-fab-dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #D94A2B;
+  color: #FFFFFF;
+  font-family: var(--ld-font-display);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: 2px solid #FFFFFF;
+  line-height: 1.1;
+}
+
+.ld-ai-fab-tooltip {
+  position: absolute;
+  right: 68px;
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background: #0D244D;
+  color: #FFFFFF;
+  font-family: var(--ld-font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 8px 20px rgba(13, 36, 77, 0.25);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.ld-ai-fab:hover .ld-ai-fab-tooltip,
+.ld-ai-fab:focus-visible .ld-ai-fab-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}

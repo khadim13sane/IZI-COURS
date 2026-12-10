@@ -6,7 +6,7 @@ export function renderPwaInstallCard() {
       <div class="cluster" style="gap:0.75rem;">
         <span class="stat-icon" style="width:38px;height:38px;" aria-hidden="true">${renderIcon('download', { size: 18 })}</span>
         <div>
-          <strong style="display:block;font-size:0.95rem;">Installer Daraji sur ton téléphone (&lt; 5 Mo · 0 pub)</strong>
+          <strong style="display:block;font-size:0.95rem;">Installer Daraji sur ton téléphone (&lt; 5 Mo · rapide en 3G)</strong>
           <span class="muted" style="font-size:0.84rem;" id="pwa-install-hint">Ultra-léger, rapide en 3G et utilisable hors connexion.</span>
         </div>
       </div>

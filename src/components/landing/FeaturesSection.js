@@ -32,11 +32,11 @@ const FEATURES = [
   {
     icon: 'shieldCheck',
     iconTone: 'success',
-    badge: '< 5 Mo · Zéro pub',
+    badge: '< 5 Mo · Hors-ligne',
     badgeVariant: 'success',
     title: 'Ultra-léger, hors-ligne & Suivi Parent',
     description:
-      'Moins de 5 Mo sur le téléphone, zéro publicité et révisions accessibles sans connexion. Chaque dimanche, un bilan clair est partageable avec les parents sur WhatsApp.'
+      'Moins de 5 Mo sur le téléphone, ultra-rapide en 3G et révisions accessibles sans connexion. Chaque dimanche, un bilan clair est partageable avec les parents sur WhatsApp.'
   }
 ];
 

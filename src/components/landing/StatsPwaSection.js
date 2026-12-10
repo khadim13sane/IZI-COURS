@@ -23,7 +23,7 @@ export function renderStatsPwaSection() {
         <div class="ld-pwa-bar ld-reveal">
           <div class="ld-pwa-copy">
             <span class="ld-pwa-icon" aria-hidden="true">${renderLandingIcon('download', 19)}</span>
-            <span>Installer Daraji sur ton téléphone (&lt; 5 Mo · 0 pub)</span>
+            <span>Installer Daraji sur ton téléphone (&lt; 5 Mo · rapide en 3G)</span>
           </div>
           ${renderLandingButton({
             label: 'Installer',
