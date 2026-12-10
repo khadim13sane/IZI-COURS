@@ -67,7 +67,7 @@ export function renderClassView(store, classId) {
                   <div class="cluster" style="justify-content:space-between;">
                     <span class="subject-icon-box" aria-hidden="true">${renderIcon(iconKey, { size: 22 })}</span>
                     <span class="badge ${count > 0 ? 'badge-violet' : 'badge-demo'}">
-                      ${count} document${count > 1 ? 's' : ''} démo
+                      ${count} ressource${count > 1 ? 's' : ''}
                     </span>
                   </div>
                   <h3>${escapeHtml(subj.name)}</h3>

@@ -1,138 +1,75 @@
 import { renderLandingBadge, renderLandingButton, renderLandingIcon } from './ui.js';
-
-const MOCKUP_LEVELS = {
-  '3eme': {
-    countdown: 'J-62 BFEM',
-    xp: '1 420 XP · Série 7j',
-    barClass: 'ld-progress-fill--74',
-    barValue: 74,
-    subject: 'Mathématiques · Chapitre 4',
-    title: 'Théorème de Thalès & configurations',
-    exo: 'TD n°2 : Soit ABC un triangle avec (MN) // (BC). Calculer AN sachant AM = 4 cm, AB = 10 cm et AC = 15 cm.',
-    solution:
-      '<strong>Corrigé :</strong> D’après Thalès, AM/AB = AN/AC ⇒ 4/10 = AN/15 ⇒ <strong>AN = 6 cm</strong>.'
-  },
-  tle: {
-    countdown: 'J-48 BAC S2',
-    xp: '2 180 XP · Série 12j',
-    barClass: 'ld-progress-fill--86',
-    barValue: 86,
-    subject: 'Physique-Chimie · Annale 2024',
-    title: 'Cinétique chimique & temps de demi-réaction',
-    exo: 'Exercice 1 (BAC S2) : Déterminer t1/2 graphiquement puis calculer la vitesse volumique à t = 10 min.',
-    solution:
-      '<strong>Corrigé :</strong> À t1/2, [A] = [A]0 / 2, soit <strong>t1/2 = 14 min</strong>. La tangente donne v = 3,2 × 10⁻³ mol·L⁻¹·min⁻¹.'
-  }
-};
+import { renderPwaInstallCard, bindPwaInstallCard } from '../pwaInstall.js';
 
 export function renderHeroSection(store) {
-  const activeClassId = store.getState().profile?.classId || '3eme';
-  const initial = MOCKUP_LEVELS['3eme'];
+  const state = store.getState();
+  const classCount = (state.classes || []).length || 7;
+  const subjectCount = (state.subjects || []).length || 9;
+  const offlineCount = Math.max(2, (state.offlineLessonIds || []).length);
+  const offlineKb = offlineCount * 5 + 1;
 
   return `
     <section class="ld-hero">
-      <div class="ld-container ld-hero-grid">
-        <div class="ld-hero-copy">
-          ${renderLandingBadge({
-            text: 'Collège & Lycée · Sénégal · Programme officiel',
-            variant: 'status',
-            dot: true
-          })}
-
-          <h1 class="ld-hero-title">
-            <span class="ld-hero-title-light">Réussis ton</span>
-            <span class="ld-hero-title-accent">BFEM et ton BAC</span>
-            <span class="ld-hero-title-bold">sans te perdre dans tes révisions</span>
-          </h1>
-
-          <p class="ld-hero-sub">
-            Cours clairs conformes au programme du Sénégal, TD à corrigés verrouillés, quiz interactifs et assistant IA — même hors connexion et sans publicité.
-          </p>
-
-          <ul class="ld-check-list" aria-label="Points forts Daraji">
-            <li class="ld-check-item">
-              <span class="ld-check-icon" aria-hidden="true">${renderLandingIcon('check', 15)}</span>
-              <span><strong class="ld-check-strong">6ème à Terminale</strong> (séries S1, S2, L1, L2, G)</span>
-            </li>
-            <li class="ld-check-item">
-              <span class="ld-check-icon" aria-hidden="true">${renderLandingIcon('check', 15)}</span>
-              <span><strong class="ld-check-strong">&lt; 5 Mo hors-ligne</strong> · zéro pub · suivi parent WhatsApp</span>
-            </li>
-          </ul>
-
-          <div class="ld-hero-ctas">
-            ${renderLandingButton({
-              label: 'Commencer gratuitement',
-              href: `#/classe/${activeClassId}`,
-              variant: 'cta-hero',
-              iconRight: 'arrowRight',
-              attrs: 'id="ld-hero-cta-primary"'
+      <div class="ld-container">
+        <div class="ld-hero-grid">
+          <div class="ld-hero-copy">
+            ${renderLandingBadge({
+              text: 'Collège & Lycée · Sénégal · Programme officiel',
+              variant: 'status',
+              dot: true
             })}
-            ${renderLandingButton({
-              label: 'Voir un aperçu de cours',
-              variant: 'secondary',
-              iconLeft: 'play',
-              attrs: 'data-open-preview'
-            })}
+
+            <h1 class="ld-hero-title">
+              <span class="ld-hero-title-light">Réussis ton</span>
+              <span class="ld-hero-title-accent">BFEM et ton BAC</span>
+              <span class="ld-hero-title-bold">sans te perdre dans tes révisions</span>
+            </h1>
+
+            <p class="ld-hero-sub">
+              Retrouve tes leçons de la 6ème à la Terminale, des exercices corrigés étape par étape et des quiz d’entraînement dans un espace clair, adapté au mobile et enrichi progressivement.
+            </p>
+
+            <div class="ld-hero-ctas">
+              ${renderLandingButton({
+                label: 'Choisir une classe',
+                href: '#/app?ancre=choisis-ta-classe',
+                variant: 'cta-hero',
+                iconRight: 'arrowRight',
+                attrs: 'id="ld-hero-cta-primary"'
+              })}
+              ${renderLandingButton({
+                label: 'Découvrir le parcours',
+                href: '#methode',
+                variant: 'secondary',
+                attrs: 'data-ld-scroll="methode"'
+              })}
+            </div>
           </div>
-        </div>
 
-        <div class="ld-mockup-wrap">
-          <div class="ld-mockup-frame">
+          <div class="ld-hero-visual-wrap">
             <div class="ld-float-badge ld-float-badge--top">
               ${renderLandingIcon('wifiOff', 15)}
               <span>PWA · 4,2 Mo · Hors-ligne</span>
             </div>
 
-            <div class="ld-mockup-card">
-              <div class="ld-mockup-topbar">
-                <div class="ld-level-tabs" role="tablist" aria-label="Choisir un aperçu de niveau">
-                  <button type="button" class="ld-level-tab is-active" data-ld-level="3eme" aria-selected="true">3ème · BFEM</button>
-                  <button type="button" class="ld-level-tab" data-ld-level="tle" aria-selected="false">Tle S2 · BAC</button>
+            <div class="ld-hero-photo-frame">
+              <img
+                src="./assets/images/hero-students.jpg"
+                alt="Deux élèves sénégalais révisant leurs cours ensemble sur Daraji"
+                class="ld-hero-photo"
+                loading="eager"
+              />
+              <div class="ld-hero-floating-card">
+                <div class="ld-hero-floating-meta">
+                  <span class="ld-td-subject">Aperçu · 3ème Maths</span>
+                  <strong class="ld-hero-floating-title">Racine carrée (14 exercices corrigés)</strong>
                 </div>
-                <span class="ld-badge ld-badge--gold" id="ld-mockup-countdown">${initial.countdown}</span>
-              </div>
-
-              <div class="ld-xp-box">
-                <div class="ld-xp-row">
-                  <span class="ld-xp-label">Progression hebdo</span>
-                  <span class="ld-xp-value" id="ld-mockup-xp">${initial.xp}</span>
-                </div>
-                <div
-                  class="ld-progress-track"
-                  id="ld-mockup-track"
-                  role="progressbar"
-                  aria-valuenow="${initial.barValue}"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                  aria-label="Progression du chapitre"
-                >
-                  <div class="ld-progress-fill ${initial.barClass}" id="ld-mockup-bar"></div>
-                </div>
-              </div>
-
-              <div class="ld-td-preview">
-                <div class="ld-td-head">
-                  <div>
-                    <span class="ld-td-subject" id="ld-mockup-subject">${initial.subject}</span>
-                    <h2 class="ld-td-title" id="ld-mockup-title">${initial.title}</h2>
-                  </div>
-                  ${renderLandingBadge({ text: 'Hors-ligne', variant: 'success' })}
-                </div>
-
-                <p class="ld-td-exo" id="ld-mockup-exo">${initial.exo}</p>
-
-                <div class="ld-td-actions">
-                  <button type="button" class="ld-unlock-pill" id="ld-mockup-unlock-btn" aria-expanded="false">
-                    ${renderLandingIcon('lock', 14)}
-                    <span id="ld-mockup-unlock-label">Corrigé verrouillé (chercher d’abord)</span>
-                  </button>
-                  <button type="button" class="ld-text-link" data-open-preview>Tester le quiz →</button>
-                </div>
-
-                <div class="ld-td-solution" id="ld-mockup-solution" hidden>
-                  ${initial.solution}
-                </div>
+                ${renderLandingButton({
+                  label: 'Ouvrir la leçon',
+                  href: '#/lecon/3eme-maths-01-racine-carree',
+                  variant: 'primary',
+                  className: 'ld-btn--coral-sm'
+                })}
               </div>
             </div>
 
@@ -145,62 +82,32 @@ export function renderHeroSection(store) {
             </div>
           </div>
         </div>
+
+        <!-- 3 cartes statistiques sous le Hero -->
+        <div class="ld-stats-grid ld-reveal">
+          <article class="ld-stat-card">
+            <span class="ld-stat-value">${classCount} classes</span>
+            <span class="ld-stat-label">De la 6ème à la Terminale</span>
+          </article>
+          <article class="ld-stat-card">
+            <span class="ld-stat-value">${subjectCount} matières</span>
+            <span class="ld-stat-label">Cours intégrés progressivement</span>
+          </article>
+          <article class="ld-stat-card">
+            <span class="ld-stat-value">Lecture hors ligne</span>
+            <span class="ld-stat-label">${offlineCount} ressources · ~${offlineKb} Ko</span>
+          </article>
+        </div>
+
+        <!-- Bannière d'installation PWA -->
+        <div class="ld-pwa-wrap ld-reveal">
+          ${renderPwaInstallCard({ compact: false })}
+        </div>
       </div>
     </section>
   `;
 }
 
 export function bindHeroSection(container) {
-  const tabs = container.querySelectorAll('[data-ld-level]');
-  const countdownEl = container.querySelector('#ld-mockup-countdown');
-  const xpEl = container.querySelector('#ld-mockup-xp');
-  const barEl = container.querySelector('#ld-mockup-bar');
-  const trackEl = container.querySelector('#ld-mockup-track');
-  const subjectEl = container.querySelector('#ld-mockup-subject');
-  const titleEl = container.querySelector('#ld-mockup-title');
-  const exoEl = container.querySelector('#ld-mockup-exo');
-  const solEl = container.querySelector('#ld-mockup-solution');
-  const unlockBtn = container.querySelector('#ld-mockup-unlock-btn');
-  const unlockLabel = container.querySelector('#ld-mockup-unlock-label');
-
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const key = tab.dataset.ldLevel;
-      const data = MOCKUP_LEVELS[key];
-      if (!data) return;
-
-      tabs.forEach((t) => {
-        const active = t === tab;
-        t.classList.toggle('is-active', active);
-        t.setAttribute('aria-selected', String(active));
-      });
-
-      if (countdownEl) countdownEl.textContent = data.countdown;
-      if (xpEl) xpEl.textContent = data.xp;
-      if (barEl) {
-        barEl.classList.remove('ld-progress-fill--74', 'ld-progress-fill--86');
-        barEl.classList.add(data.barClass);
-      }
-      trackEl?.setAttribute('aria-valuenow', String(data.barValue));
-      if (subjectEl) subjectEl.textContent = data.subject;
-      if (titleEl) titleEl.textContent = data.title;
-      if (exoEl) exoEl.textContent = data.exo;
-      if (solEl) {
-        solEl.innerHTML = data.solution;
-        solEl.hidden = true;
-      }
-      if (unlockLabel) unlockLabel.textContent = 'Corrigé verrouillé (chercher d’abord)';
-      unlockBtn?.setAttribute('aria-expanded', 'false');
-    });
-  });
-
-  unlockBtn?.addEventListener('click', () => {
-    if (!solEl) return;
-    const willShow = solEl.hidden;
-    solEl.hidden = !willShow;
-    if (unlockLabel) {
-      unlockLabel.textContent = willShow ? 'Masquer le corrigé' : 'Corrigé verrouillé (chercher d’abord)';
-    }
-    unlockBtn.setAttribute('aria-expanded', String(willShow));
-  });
+  bindPwaInstallCard(container);
 }

@@ -26,6 +26,21 @@ export function renderLandingIcon(name, size = 20, className = '') {
 }
 
 /**
+ * Vrai logo vectoriel Daraji (identique à l'application)
+ */
+export function renderDarajiLogoSvg(size = 38) {
+  return `
+    <svg class="ld-daraji-emblem" width="${Number(size)}" height="${Number(size)}" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+      <rect x="1.5" y="1.5" width="39" height="39" rx="11" fill="#1E1B4B" stroke="#D49B35" stroke-width="1.4"/>
+      <rect x="8.5" y="27" width="12" height="4.8" rx="2.4" fill="#F7F5FC"/>
+      <rect x="12.5" y="19.5" width="15" height="4.8" rx="2.4" fill="#E5B85B"/>
+      <rect x="16.5" y="12" width="16" height="4.8" rx="2.4" fill="#EE6F5D"/>
+      <circle cx="29.5" cy="26.5" r="2.8" fill="#E5B85B"/>
+    </svg>
+  `;
+}
+
+/**
  * Composant réutilisable Button (variantes : primary, secondary, cta-hero, ghost)
  */
 export function renderLandingButton({

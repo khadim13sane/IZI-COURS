@@ -1,6 +1,6 @@
 import { renderLandingHeader, bindLandingHeader } from '../components/landing/LandingHeader.js';
 import { renderHeroSection, bindHeroSection } from '../components/landing/HeroSection.js';
-import { renderProblemSection } from '../components/landing/ProblemSection.js';
+import { renderProblemSection, bindProblemSection } from '../components/landing/ProblemSection.js';
 import { renderFeaturesSection } from '../components/landing/FeaturesSection.js';
 import { renderHowItWorksSection } from '../components/landing/HowItWorksSection.js';
 import { renderTestimonialsSection } from '../components/landing/TestimonialsSection.js';
@@ -56,5 +56,6 @@ export function bindLandingView(container) {
   ensureLandingStyles();
   bindLandingHeader(container);
   bindHeroSection(container);
+  bindProblemSection(container);
   bindCoursePreviewModal(container);
 }

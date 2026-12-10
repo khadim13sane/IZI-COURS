@@ -51,7 +51,7 @@ export function renderHeader(store, currentRoute, isOnline) {
         ? ''
         : `<div class="demo-banner" id="demo-banner" role="note">
             <span class="demo-banner-text">
-              <strong>Daraji</strong> · Prototype éducatif ·
+              <strong>Daraji</strong> · Collège &amp; Lycée · Sénégal ·
               <span class="badge ${isOnline ? 'badge-violet' : 'badge-coral'}">
                 ${isOnline ? 'En ligne' : 'Hors connexion'}
               </span>
@@ -118,7 +118,7 @@ export function renderHeader(store, currentRoute, isOnline) {
             title="Assistant Daraji — Ton tuteur d’étude IA"
           >
             ${renderIcon('sparkles', { size: 16 })}
-            <span class="assistant-btn-label">Assistant Daraji</span>
+            <span class="assistant-btn-label">Assistant</span>
           </button>
           <button
             type="button"
