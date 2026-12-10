@@ -12,7 +12,8 @@ const INCLUDED_PILLS = [
 
 const EXAM_BADGES = ['BFEM', 'BAC', 'EXAMENS'];
 
-export function renderPassBannerSection() {
+export function renderPassBannerSection({ ctaHref = '#tarifs', scrollTarget = 'tarifs' } = {}) {
+  const scrollAttr = scrollTarget ? ` data-ld-scroll="${scrollTarget}"` : '';
   return `
     <section class="ld-pass-banner-section" aria-label="Présentation Pass Daraji+">
       <div class="ld-container">
@@ -44,7 +45,7 @@ export function renderPassBannerSection() {
               </div>
 
               <div class="ld-pass-cta-wrap">
-                <a href="#tarifs" class="ld-pass-subscribe-btn" data-ld-scroll="tarifs">
+                <a href="${ctaHref}" class="ld-pass-subscribe-btn"${scrollAttr}>
                   <span>S’ABONNER</span>
                   <span class="ld-pass-subscribe-arrow" aria-hidden="true">
                     ${renderLandingIcon('arrowUpRight', 18)}

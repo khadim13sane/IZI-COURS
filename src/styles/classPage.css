@@ -435,3 +435,31 @@
     transition: none !important;
   }
 }
+
+/* Espacement propre pour PassBannerSection en bas des pages Classe */
+.cp-pass-banner-wrap {
+  margin-top: 12px;
+  margin-bottom: 48px;
+}
+
+.cp-pass-banner-wrap .ld-pass-banner-section {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.cp-active-pass-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #DCFCE7;
+  color: #14532D;
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+:root[data-theme="dark"] .cp-active-pass-pill {
+  background: rgba(22, 101, 52, 0.28);
+  color: #BBF7D0;
+}

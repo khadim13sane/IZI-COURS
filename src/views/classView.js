@@ -1,6 +1,9 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon, hasIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
+import { renderPassBannerSection } from '../components/landing/PassBannerSection.js';
+import { isCloudPassActive } from '../lib/supabase.js';
+import { isAdminMode } from './adminView.js';
 
 const CLASS_HERO_CONFIG = {
   '6eme': {
@@ -250,6 +253,19 @@ export function renderClassView(store, classId) {
           </div>
         </div>
       </section>
+
+      <div class="cp-pass-banner-wrap">
+        ${
+          isCloudPassActive() && !isAdminMode()
+            ? `<div class="container">
+                <div class="cp-active-pass-pill" id="cp-active-pass-badge">
+                  ${renderIcon('check', { size: 15 })}
+                  <span>Pass Daraji actif — Accès illimité à tous tes cours, TD et Assistant IA</span>
+                </div>
+              </div>`
+            : renderPassBannerSection({ ctaHref: '#/tarifs', scrollTarget: '' })
+        }
+      </div>
     </div>
   `;
 }
