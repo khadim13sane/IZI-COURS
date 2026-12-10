@@ -161,30 +161,46 @@ function renderApp() {
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
   currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;
 
+  const isLandingRoute = segments.length === 0 && !params.ancre;
+
+  if (isLandingRoute) {
+    root.innerHTML = `
+      <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+      ${renderAdminBar()}
+      ${renderLandingView(store)}
+      ${renderAuthModal(store)}
+    `;
+    root.querySelector('#admin-bar-unlock-toggle')?.addEventListener('click', () => {
+      const next = !isAdminUnlockAll();
+      setAdminUnlockAll(next);
+      showToast(next ? 'Mode Admin · Tout débloquer : ON' : 'Mode Admin · Tout débloquer : OFF (aperçu élève)');
+      renderApp();
+    });
+    root.querySelector('#admin-bar-logout-btn')?.addEventListener('click', () => {
+      setAdminMode(false);
+      showToast('Mode Admin quitté.');
+      renderApp();
+    });
+    root.querySelector('#footer-copyright-admin')?.addEventListener('dblclick', () => {
+      navigate('#/admin');
+    });
+    bindLandingView(root);
+    bindAuthModal(root, store, renderApp);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    return;
+  }
+
   let mainHtml = '';
   let bindMain = () => {};
 
-  if (segments.length === 0 || segments[0] === 'landing') {
-    mainHtml = renderLandingView(store);
-    bindMain = (c) => {
-      bindLandingView(c, store);
-      if (params.ancre) {
-        window.setTimeout(() => {
-          const target = document.getElementById(params.ancre);
-          if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            target.focus({ preventScroll: true });
-          }
-        }, 60);
-      }
-    };
-  } else if (segments[0] === 'explorer' || segments[0] === 'accueil') {
+  if (segments.length === 0 || segments[0] === 'app' || segments[0] === 'tarifs') {
+    const targetAncre = segments[0] === 'tarifs' ? 'bloc-tarifs' : params.ancre || '';
     mainHtml = renderHomeView(store);
     bindMain = (c) => {
       bindHomeEvents(c);
-      if (params.ancre) {
+      if (targetAncre) {
         window.setTimeout(() => {
-          const target = document.getElementById(params.ancre);
+          const target = document.getElementById(targetAncre);
           if (target) {
             target.scrollIntoView({ behavior: 'smooth', block: 'start' });
             target.focus({ preventScroll: true });

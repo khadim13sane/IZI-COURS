@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Daraji Landing — Design Tokens (Palette éditoriale Sénégal)
+   ========================================================================== */
+:root {
+  /* Couleurs éditoriales */
+  --ld-cream: #FAF7F2;
+  --ld-cream-low: #F5F1EA;
+  --ld-sand: #F2EDE4;
+  --ld-sand-mid: #EFE9DF;
+  --ld-sand-high: #E6DFD3;
+  --ld-sand-highest: #DDD5C7;
+  --ld-white: #FFFFFF;
+
+  --ld-navy-deep: #000F2E;
+  --ld-navy: #0D244D;
+  --ld-navy-soft: #1A2F59;
+  --ld-navy-inverse: #B2C6F8;
+  --ld-ink-muted: #44464F;
+
+  --ld-terracotta: #B6240E;
+  --ld-terracotta-bright: #DA3E25;
+  --ld-terracotta-soft: #FFEDE9;
+  --ld-on-terracotta-soft: #660800;
+
+  --ld-gold: #E9994F;
+  --ld-gold-soft: #FFDCC1;
+  --ld-on-gold-soft: #2E1500;
+
+  --ld-success: #166534;
+  --ld-success-soft: #DCFCE7;
+  --ld-on-success-soft: #14532D;
+
+  --ld-border: #D5CFC4;
+  --ld-border-subtle: rgba(213, 207, 196, 0.55);
+
+  /* Typographie */
+  --ld-font-display: 'Sora', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --ld-font-body: 'ABeeZee', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Rayons */
+  --ld-radius-sm: 8px;
+  --ld-radius-md: 16px;
+  --ld-radius-lg: 24px;
+  --ld-radius-xl: 32px;
+  --ld-radius-pill: 9999px;
+
+  /* Ombres */
+  --ld-shadow-sm: 0 2px 6px rgba(13, 36, 77, 0.08);
+  --ld-shadow-pill: 0 10px 30px -8px rgba(13, 36, 77, 0.12), 0 2px 8px -2px rgba(13, 36, 77, 0.05);
+  --ld-shadow-card: 0 18px 44px -16px rgba(13, 36, 77, 0.12), 0 4px 12px -4px rgba(13, 36, 77, 0.05);
+  --ld-shadow-float: 0 14px 28px -8px rgba(13, 36, 77, 0.16);
+  --ld-shadow-header-scroll: 0 10px 28px -12px rgba(13, 36, 77, 0.14);
+
+  /* Transitions */
+  --ld-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ld-ease-state: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Daraji Landing — Keyframes & Micro-animations
+   ========================================================================== */
+@keyframes ldHeaderEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ldFloatSlow {
+  0%, 100% {
+    transform: translateY(0) rotate(var(--ld-float-rot, 0deg));
+  }
+  50% {
+    transform: translateY(-7px) rotate(var(--ld-float-rot, 0deg));
+  }
+}
+
+@keyframes ldShimmerSweep {
+  0% {
+    transform: translateX(-130%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes ldFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ld-header {
+  animation: ldHeaderEnter 420ms var(--ld-ease-out) both;
+}
+
+.ld-float-badge {
+  animation: ldFloatSlow 5.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.ld-float-badge--top {
+  --ld-float-rot: 2deg;
+  animation-delay: 0s;
+}
+
+.ld-float-badge--bottom {
+  --ld-float-rot: -2deg;
+  animation-delay: -2.4s;
+}
+
+/* CTA principal du Hero : élévation, halo lumineux, flèche glissante, shimmer et clic physique */
+.ld-btn--cta-hero {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 190ms var(--ld-ease-state),
+    box-shadow 220ms var(--ld-ease-state),
+    background-color 180ms ease;
+}
+
+.ld-btn--cta-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.24) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-130%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.ld-btn--cta-hero .ld-btn-arrow {
+  transition: transform 200ms var(--ld-ease-state);
+}
+
+.ld-btn--cta-hero:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 32px -8px rgba(13, 36, 77, 0.34),
+    0 0 0 4px rgba(182, 36, 14, 0.14);
+}
+
+.ld-btn--cta-hero:hover::after {
+  animation: ldShimmerSweep 720ms var(--ld-ease-out);
+}
+
+.ld-btn--cta-hero:hover .ld-btn-arrow {
+  transform: translateX(4px);
+}
+
+.ld-btn--cta-hero:active {
+  transform: scale(0.97) translateY(0);
+  transition-duration: 90ms;
+  box-shadow: 0 4px 12px -4px rgba(13, 36, 77, 0.28);
+}
+
+.ld-reveal {
+  animation: ldFadeUp 460ms var(--ld-ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ld-header,
+  .ld-float-badge,
+  .ld-reveal,
+  .ld-btn--cta-hero::after {
+    animation: none !important;
+  }
+
+  .ld-btn--cta-hero,
+  .ld-btn--cta-hero .ld-btn-arrow,
+  .ld-mobile-drawer,
+  .ld-burger-line {
+    transition: none !important;
+    transform: none !important;
+  }
+}
