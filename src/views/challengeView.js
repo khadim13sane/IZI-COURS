@@ -36,7 +36,7 @@ export function buildChallengeUrl(lesson, { challenger, score, total, indices })
   const base =
     typeof window !== 'undefined' && window.location
       ? `${window.location.origin}${window.location.pathname}`
-      : 'https://izi-cours.vercel.app/';
+      : 'https://daradjisn.vercel.app/';
   const query = new URLSearchParams({
     classe: lesson.classId,
     matiere: lesson.subjectId,
