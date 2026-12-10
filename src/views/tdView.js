@@ -6,6 +6,8 @@ import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 import { isAdminBypassActive } from './adminView.js';
 import { scheduleCloudSync } from '../lib/supabase.js';
+import { hasActivePass } from '../lib/passAccess.js';
+import { openPassPaywallModal } from '../components/passPaywallModal.js';
 
 const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
 const memoryTdProgress = new Map();
@@ -608,6 +610,10 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
   // Valider et débloquer le corrigé de cet exercice uniquement
   container.querySelectorAll('[data-td-validate]').forEach((btn) => {
     btn.addEventListener('click', () => {
+      if (!hasActivePass()) {
+        openPassPaywallModal({ feature: 'les corrigés détaillés de tous les TD' });
+        return;
+      }
       const num = Number(btn.dataset.tdValidate);
       const textVal = (container.querySelector(`#td-effort-text-${num}`)?.value || '').trim();
       const paperChecked = Boolean(container.querySelector(`[data-td-effort-paper="${num}"]`)?.checked);

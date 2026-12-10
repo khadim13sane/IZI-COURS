@@ -8,6 +8,7 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { getAccessToken, isCloudPassActive } from '../lib/supabase.js';
 import { isAdminBypassActive } from './adminView.js';
+import { hasActivePass } from '../lib/passAccess.js';
 
 const THREADS_KEY = 'daraji_assistant_threads_v1';
 const CREDITS_KEY = 'daraji_assistant_credits_v1';
@@ -77,6 +78,26 @@ function formatRelativeAge(ts) {
 }
 
 export function renderAssistantPageView(store, params = {}) {
+  if (!hasActivePass()) {
+    return `
+      <div class="container section">
+        <article class="card stack-md" id="assistant-pass-gate" style="max-width:560px;margin:2rem auto;text-align:center;">
+          <div class="cluster" style="justify-content:center;">
+            <span class="badge badge-coral">${renderIcon('lock', { size: 14 })} Réservé au Pass Daraji</span>
+          </div>
+          <h1 style="margin:0;">Assistant Daraji (Coach IA)</h1>
+          <p class="muted" style="margin:0;line-height:1.6;">
+            Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> par Wave ou Orange Money) pour débloquer l’Assistant IA (explications étape par étape en français et wolof, photo d’exercice) et tous les corrigés de TD.
+          </p>
+          <div class="cluster" style="justify-content:center;flex-wrap:wrap;margin-top:0.5rem;">
+            <a href="#/tarifs" class="btn btn-primary">Activer mon Pass Daraji (Wave / Orange Money) →</a>
+            <a href="#/app" class="btn btn-outline btn-sm">Retour aux cours gratuits</a>
+          </div>
+        </article>
+      </div>
+    `;
+  }
+
   const { profile } = store.getState();
   const firstName = (profile?.firstName || 'Élève').trim() || 'Élève';
   const ctx = buildAssistantContext(store, {

@@ -2174,3 +2174,123 @@
     justify-content: space-between;
   }
 }
+
+/* ==========================================================================
+   PassBannerSection centrée, grand logo 52px & pilules 14-15px + Bouton Essayer
+   ========================================================================== */
+.ld-pass-folder--centered {
+  max-width: 1152px;
+  margin-inline: auto;
+  align-items: center;
+}
+
+.ld-pass-tab--hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 32px 12px;
+  border-radius: 24px 24px 0 0;
+  font-size: 30px;
+}
+
+.ld-pass-tab-text {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.ld-pass-body--centered {
+  border-radius: 28px;
+  padding: 44px 24px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .ld-pass-body--centered {
+    padding: 58px 56px;
+  }
+}
+
+.ld-pass-content--centered {
+  align-items: center;
+  margin-inline: auto;
+  max-width: 920px;
+  gap: 20px;
+}
+
+.ld-pass-pills-row--centered,
+.ld-pass-exams-row--centered {
+  justify-content: center;
+  gap: 10px;
+}
+
+.ld-pass-body--centered .ld-pass-outline-pill {
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-color: rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ld-pass-body--centered .ld-pass-coral-pill {
+  font-size: 14.5px;
+  font-weight: 800;
+  padding: 9px 20px;
+}
+
+/* Bouton pilule premium « Essayer un chapitre gratuit » avec rondelle corail */
+.ld-btn-try-chapter {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 8px 7px 20px;
+  border-radius: 999px;
+  background: var(--ld-white);
+  color: var(--ld-navy);
+  border: 1.5px solid var(--ld-border);
+  font-family: var(--ld-font-display);
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: var(--ld-shadow-sm);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 170ms var(--ld-ease-state),
+    box-shadow 180ms ease;
+}
+
+.ld-btn-try-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #D94A2B;
+  color: #FFFFFF;
+  flex-shrink: 0;
+  transition: background-color 180ms ease, transform 180ms var(--ld-ease-state);
+}
+
+.ld-btn-try-arrow {
+  transition: transform 180ms var(--ld-ease-state);
+}
+
+.ld-btn-try-chapter:hover {
+  background: var(--ld-terracotta-soft);
+  border-color: #D94A2B;
+  box-shadow: 0 10px 22px -10px rgba(217, 74, 43, 0.35);
+}
+
+.ld-btn-try-chapter:hover .ld-btn-try-circle {
+  background: #B6240E;
+}
+
+.ld-btn-try-chapter:hover .ld-btn-try-arrow {
+  transform: translateX(2px);
+}
+
+.ld-btn-try-chapter:active {
+  transform: scale(0.97);
+}

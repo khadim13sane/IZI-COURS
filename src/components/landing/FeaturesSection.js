@@ -1,4 +1,4 @@
-import { renderLandingButton, renderSectionHeader } from './ui.js';
+import { renderLandingIcon, renderSectionHeader } from './ui.js';
 import { renderFeatureCard } from './cards.js';
 
 const FEATURES = [
@@ -41,12 +41,14 @@ const FEATURES = [
 ];
 
 export function renderFeaturesSection() {
-  const actionBtn = renderLandingButton({
-    label: 'Essayer un chapitre gratuit',
-    variant: 'ghost',
-    iconRight: 'arrowRight',
-    attrs: 'data-open-preview'
-  });
+  const actionBtn = `
+    <button type="button" class="ld-btn-try-chapter" data-open-preview>
+      <span>Essayer un chapitre gratuit</span>
+      <span class="ld-btn-try-circle" aria-hidden="true">
+        ${renderLandingIcon('arrowRight', 16, 'ld-btn-try-arrow')}
+      </span>
+    </button>
+  `;
 
   return `
     <section id="fonctionnalites" class="ld-section">

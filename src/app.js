@@ -6,6 +6,12 @@ import { renderBottomNav } from './components/bottomNav.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
 import { renderAuthModal, bindAuthModal } from './components/authModal.js';
+import {
+  renderPassPaywallModal,
+  bindPassPaywallModal,
+  openPassPaywallModal
+} from './components/passPaywallModal.js';
+import { hasActivePass } from './lib/passAccess.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { clearLandingHeroTimer } from './components/landing/HeroSection.js';
@@ -300,6 +306,7 @@ function renderApp() {
     ${renderBackToTop()}
     ${renderOnboardingModal(store)}
     ${renderAuthModal(store)}
+    ${renderPassPaywallModal()}
   `;
 
   root.querySelector('#admin-bar-unlock-toggle')?.addEventListener('click', () => {
@@ -321,6 +328,10 @@ function renderApp() {
 
   bindHeaderEvents(root, store, navigate);
   root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {
+    if (!hasActivePass()) {
+      openPassPaywallModal({ feature: 'l’Assistant IA Daraji' });
+      return;
+    }
     const queryParts = [];
     if (currentLessonId) queryParts.push(`lecon=${encodeURIComponent(currentLessonId)}`);
     if (currentClassId) queryParts.push(`classe=${encodeURIComponent(currentClassId)}`);
@@ -332,6 +343,7 @@ function renderApp() {
   bindBackToTop(root);
   bindOnboardingModal(root, store, renderApp);
   bindAuthModal(root, store, renderApp);
+  bindPassPaywallModal(root);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
     el.addEventListener('click', (e) => {

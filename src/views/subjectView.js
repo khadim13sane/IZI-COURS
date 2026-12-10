@@ -72,12 +72,23 @@ const WEEKLY_HOURS_BY_SUBJECT = {
 };
 
 const RESOURCE_CARD_CONFIG = [
-  { id: 'cours', label: 'Cours', iconKey: 'book', tone: 'tone-violet' },
-  { id: 'exercices', label: 'Exercices', iconKey: 'exercises', tone: 'tone-blue' },
-  { id: 'td', label: 'TD', iconKey: 'td', tone: 'tone-teal' },
-  { id: 'fiches', label: 'Fiches mémo', iconKey: 'fiches', tone: 'tone-amber' },
-  { id: 'quiz', label: 'Quiz', iconKey: 'quiz', tone: 'tone-coral' }
+  { id: 'cours', label: 'Cours', tone: 'tone-blue' },
+  { id: 'exercices', label: 'Exercices', tone: 'tone-green' },
+  { id: 'td', label: 'TD', tone: 'tone-coral' },
+  { id: 'fiches', label: 'Fiches mémo', tone: 'tone-gold' },
+  { id: 'quiz', label: 'Quiz', tone: 'tone-violet' }
 ];
+
+function renderResourceIllustrationSvg(id) {
+  const svgs = {
+    cours: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a3 3 0 0 1 3 3v14.5a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 16V5.5Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a3 3 0 0 0-3 3v14.5a2 2 0 0 1 2-2h7.5A2.5 2.5 0 0 0 22 16V5.5Z" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="1.8"/><path d="M6 8h3M15 8h3M15 11.5h3" stroke="#1E40AF" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+    exercices: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/><path d="M8 9h8M8 13h5" stroke="#166534" stroke-width="1.8" stroke-linecap="round"/><path d="m14.5 16.5 1.5 1.5 3-3.5" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    td: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="3" fill="#FFEDE9" stroke="#C2410C" stroke-width="1.8"/><path d="M8 2.5h8v3H8z" fill="#FDBA74" stroke="#C2410C" stroke-width="1.6"/><path d="M8 10h8M8 14h6" stroke="#9A3412" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+    fiches: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4Z" fill="#FEF3C7" stroke="#A16207" stroke-width="1.8"/><path d="M14 2v5h5" stroke="#A16207" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h4" stroke="#854D0E" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+    quiz: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.8"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 .5c0 1.7-2.5 2.2-2.5 3.8" stroke="#5B21B6" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1" fill="#5B21B6"/></svg>`
+  };
+  return svgs[id] || svgs.cours;
+}
 
 function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) {
   const qStat = item.lessonId ? quizScores[item.lessonId] : null;
@@ -94,7 +105,7 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
   const quizCount = lesson?.quiz?.length || 0;
 
   return `
-    <article class="subject-lesson-row">
+    <article class="subject-lesson-row" ${item.lessonId ? `data-lesson-href="#/lecon/${encodeURIComponent(item.lessonId)}"` : ''}>
       <div class="subject-lesson-top">
         <div class="subject-lesson-left">
           <span class="subject-lesson-num-badge" aria-hidden="true">${item.order}</span>
@@ -463,7 +474,7 @@ export function renderSubjectView(store, classId, subjectId) {
                 data-resource-card="${cfg.id}"
               >
                 <div class="cluster" style="justify-content:space-between;width:100%;">
-                  <span class="subject-resource-icon" aria-hidden="true">${renderIcon(cfg.iconKey, { size: 20 })}</span>
+                  <span class="subject-resource-icon subject-resource-icon--${cfg.id}" aria-hidden="true">${renderResourceIllustrationSvg(cfg.id)}</span>
                   <span class="badge badge-indigo">${count}</span>
                 </div>
                 <strong>${escapeHtml(cfg.label)}</strong>
@@ -544,4 +555,12 @@ export function bindSubjectView(container, store, classId, subjectId) {
       }
     });
   }
+
+  container.querySelectorAll('.subject-lesson-row[data-lesson-href]').forEach((row) => {
+    row.addEventListener('click', (e) => {
+      if (e.target.closest('a, button')) return;
+      const href = row.dataset.lessonHref;
+      if (href) window.location.hash = href;
+    });
+  });
 }

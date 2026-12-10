@@ -3861,3 +3861,89 @@
 [hidden] {
   display: none !important;
 }
+
+/* ==========================================================================
+   Pages Matières : icônes illustrées pastel & :hover très réactif sur leçons
+   ========================================================================== */
+.subject-resource-icon--cours {
+  background: #EFF6FF !important;
+  border: 1px solid #BFDBFE;
+}
+.subject-resource-icon--exercices {
+  background: #F0FDF4 !important;
+  border: 1px solid #BBF7D0;
+}
+.subject-resource-icon--td {
+  background: #FFF7ED !important;
+  border: 1px solid #FED7AA;
+}
+.subject-resource-icon--fiches {
+  background: #FEFCE8 !important;
+  border: 1px solid #FDE68A;
+}
+.subject-resource-icon--quiz {
+  background: #F5F3FF !important;
+  border: 1px solid #DDD6FE;
+}
+
+.subject-resource-card.tone-green {
+  background: linear-gradient(145deg, #FFFFFF 0%, #F0FDF4 100%);
+}
+.subject-resource-card.tone-gold {
+  background: linear-gradient(145deg, #FFFFFF 0%, #FEFCE8 100%);
+}
+
+:root[data-theme="dark"] .subject-resource-card.tone-green,
+:root[data-theme="dark"] .subject-resource-card.tone-gold {
+  background: #1B1838;
+}
+
+/* Effet :hover très clair et réactif sur chaque leçon (Partie 1, Partie 2…) */
+.subject-lesson-row {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.subject-lesson-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, #D94A2B 0%, #6352CE 100%);
+  transform: scaleY(0);
+  transform-origin: center;
+  transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.subject-lesson-row:hover {
+  transform: translateX(4px);
+  background-color: #FFF8F5;
+  border-color: #D94A2B;
+  box-shadow: 0 12px 26px -12px rgba(13, 36, 77, 0.2);
+}
+
+.subject-lesson-row:hover::before {
+  transform: scaleY(1);
+}
+
+.subject-lesson-row:hover .subject-lesson-title {
+  color: #D94A2B;
+}
+
+:root[data-theme="dark"] .subject-lesson-row:hover {
+  background-color: #241F4A;
+  border-color: #EE6F5D;
+  box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.55);
+}
+
+:root[data-theme="dark"] .subject-lesson-row:hover .subject-lesson-title {
+  color: #FF9A85;
+}
