@@ -140,15 +140,40 @@ export function renderHeader(store, currentRoute, isOnline) {
               ? `<button
                   type="button"
                   id="header-auth-btn"
-                  class="btn btn-primary btn-sm"
-                  style="white-space:nowrap;"
+                  class="btn btn-primary btn-sm header-auth-btn"
                   aria-label="Se connecter à Daraji"
                 >
                   Se connecter
                 </button>`
               : ''
           }
+          <button
+            type="button"
+            id="header-mobile-menu-btn"
+            class="btn btn-outline btn-sm header-mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="header-mobile-drawer"
+            aria-label="Ouvrir le menu de navigation"
+          >
+            ${renderIcon('menu', { size: 18 })}
+          </button>
         </div>
+      </div>
+
+      <div id="header-mobile-drawer" class="header-mobile-drawer" hidden>
+        <nav class="container header-mobile-nav" aria-label="Navigation mobile">
+          <a href="${activeClassHref}" class="header-mobile-link ${currentRoute.startsWith('/classe') ? 'is-active' : ''}">Ma classe</a>
+          <a href="#/annales" class="header-mobile-link ${currentRoute.startsWith('/annales') ? 'is-active' : ''}">Annales</a>
+          <a href="#/recherche" class="header-mobile-link ${currentRoute.startsWith('/recherche') ? 'is-active' : ''}">Ressources</a>
+          <a href="#/?ancre=bloc-tarifs" class="header-mobile-link ${currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
+          <a href="#/?ancre=bloc-faq" class="header-mobile-link ${currentRoute.includes('bloc-faq') ? 'is-active' : ''}">FAQ</a>
+          <a href="#/suivi" class="header-mobile-link ${currentRoute.startsWith('/suivi') ? 'is-active' : ''}">Suivi</a>
+          ${
+            !getCurrentUser()
+              ? `<button type="button" id="header-mobile-auth-btn" class="btn btn-primary btn-sm header-mobile-auth-btn">Se connecter / Créer un compte</button>`
+              : ''
+          }
+        </nav>
       </div>
     </header>
   `;
@@ -179,6 +204,30 @@ export function bindHeaderEvents(root, store, navigate) {
   root.querySelector('#header-auth-btn')?.addEventListener('click', () => {
     openAuthModal();
   });
+
+  const mobileMenuBtn = root.querySelector('#header-mobile-menu-btn');
+  const mobileDrawer = root.querySelector('#header-mobile-drawer');
+  if (mobileMenuBtn && mobileDrawer) {
+    mobileMenuBtn.addEventListener('click', () => {
+      const nextOpen = mobileDrawer.hidden;
+      mobileDrawer.hidden = !nextOpen;
+      mobileMenuBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+      mobileMenuBtn.innerHTML = renderIcon(nextOpen ? 'close' : 'menu', { size: 18 });
+    });
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileDrawer.hidden = true;
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.innerHTML = renderIcon('menu', { size: 18 });
+      });
+    });
+    mobileDrawer.querySelector('#header-mobile-auth-btn')?.addEventListener('click', () => {
+      mobileDrawer.hidden = true;
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      mobileMenuBtn.innerHTML = renderIcon('menu', { size: 18 });
+      openAuthModal();
+    });
+  }
 
   const themeBtn = root.querySelector('#theme-toggle-btn');
   themeBtn?.addEventListener('click', () => {

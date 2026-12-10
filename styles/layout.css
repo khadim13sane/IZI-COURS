@@ -529,3 +529,114 @@
   width: 20px;
   height: 20px;
 }
+
+/* =========================================================
+   Header responsive drawer & micro-animations
+   ========================================================= */
+.header-auth-btn {
+  white-space: nowrap;
+}
+
+.header-nav-link {
+  position: relative;
+  transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.header-nav-link:hover {
+  transform: translateY(-1px);
+}
+
+.header-mobile-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem;
+  min-width: 38px;
+  min-height: 38px;
+}
+
+@media (min-width: 1080px) {
+  .header-mobile-menu-btn,
+  .header-mobile-drawer {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-auth-btn {
+    display: none;
+  }
+}
+
+.header-mobile-drawer {
+  border-top: 1px solid var(--indigo-100);
+  background: var(--surface, #ffffff);
+  box-shadow: 0 14px 32px rgba(13, 36, 77, 0.12);
+  animation: headerDrawerSlide 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.header-mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.75rem;
+  padding-bottom: 1rem;
+}
+
+.header-mobile-link {
+  display: flex;
+  align-items: center;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  color: var(--indigo-900);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.header-mobile-link:hover,
+.header-mobile-link.is-active {
+  background: var(--indigo-50);
+  color: var(--violet-700);
+}
+
+.header-mobile-auth-btn {
+  margin-top: 0.4rem;
+  width: 100%;
+  justify-content: center;
+}
+
+:root[data-theme="dark"] .header-mobile-drawer {
+  background: #141229;
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .header-mobile-link {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .header-mobile-link:hover,
+:root[data-theme="dark"] .header-mobile-link.is-active {
+  background: rgba(139, 92, 246, 0.18);
+  color: #ffffff;
+}
+
+@keyframes headerDrawerSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-mobile-drawer,
+  .header-nav-link {
+    animation: none !important;
+    transition: none !important;
+  }
+}

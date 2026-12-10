@@ -7,6 +7,7 @@ import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
 import { renderAuthModal, bindAuthModal } from './components/authModal.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
+import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { renderClassView, bindClassView } from './views/classView.js';
 import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
 import { renderCategoryView, bindCategoryView } from './views/categoryView.js';
@@ -163,7 +164,21 @@ function renderApp() {
   let mainHtml = '';
   let bindMain = () => {};
 
-  if (segments.length === 0) {
+  if (segments.length === 0 || segments[0] === 'landing') {
+    mainHtml = renderLandingView(store);
+    bindMain = (c) => {
+      bindLandingView(c, store);
+      if (params.ancre) {
+        window.setTimeout(() => {
+          const target = document.getElementById(params.ancre);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.focus({ preventScroll: true });
+          }
+        }, 60);
+      }
+    };
+  } else if (segments[0] === 'explorer' || segments[0] === 'accueil') {
     mainHtml = renderHomeView(store);
     bindMain = (c) => {
       bindHomeEvents(c);
