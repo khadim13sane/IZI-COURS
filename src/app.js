@@ -30,6 +30,7 @@ import {
   setAdminUnlockAll
 } from './views/adminView.js';
 import { renderIcon } from './components/icons.js';
+import { renderBrandLogo } from './components/brandLogo.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
@@ -97,7 +98,7 @@ function renderFooter() {
       <div class="container">
         <div class="footer-grid">
           <div class="stack-sm">
-            <strong style="font-size:1.25rem;color:#FFFFFF;">Daraji</strong>
+            ${renderBrandLogo({ variant: 'horizontal', compact: true, inverse: true, height: 34 })}
             <p style="font-size:0.9rem;color:#D8D2EE;">
               Plateforme éducative francophone dédiée aux collégiens et lycéens du Sénégal : cours, exercices corrigés, quiz et préparation au BFEM et au Baccalauréat.
             </p>

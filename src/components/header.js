@@ -2,6 +2,7 @@ import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 import { getCurrentUser } from '../lib/supabase.js';
 import { openAuthModal } from './authModal.js';
+import { renderBrandLogo } from './brandLogo.js';
 
 export function getActiveTheme() {
   try {
@@ -61,26 +62,8 @@ export function renderHeader(store, currentRoute, isOnline) {
     }
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#/" class="brand-link" id="brand-logo-link" aria-label="Accueil Daraji">
-          <svg class="brand-emblem ${animateLogo ? 'is-animating' : ''}" width="38" height="38" viewBox="0 0 42 42" fill="none" aria-hidden="true">
-            <defs>
-              <clipPath id="brand-emblem-clip">
-                <rect x="1.5" y="1.5" width="39" height="39" rx="11"/>
-              </clipPath>
-            </defs>
-            <rect class="brand-frame" x="1.5" y="1.5" width="39" height="39" rx="11" fill="#1E1B4B" stroke="var(--gold-500)" stroke-width="1.4"/>
-            <g clip-path="url(#brand-emblem-clip)">
-              <rect class="brand-bar brand-bar-1" x="8.5" y="27" width="12" height="4.8" rx="2.4" fill="#F7F5FC"/>
-              <rect class="brand-bar brand-bar-2" x="12.5" y="19.5" width="15" height="4.8" rx="2.4" fill="#E5B85B"/>
-              <rect class="brand-bar brand-bar-3" x="16.5" y="12" width="16" height="4.8" rx="2.4" fill="#EE6F5D"/>
-              <circle class="brand-dot" cx="29.5" cy="26.5" r="2.8" fill="#E5B85B"/>
-              <rect class="brand-shimmer" x="-20" y="0" width="14" height="46" fill="rgba(229, 184, 91, 0.24)" transform="skewX(-22)"/>
-            </g>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-name">Daraji</span>
-            <span class="brand-sub">COLLÈGE &amp; LYCÉE · SN</span>
-          </span>
+        <a href="#/" class="brand-link" id="brand-logo-link" aria-label="Accueil DaradjiSN">
+          ${renderBrandLogo({ variant: 'horizontal', compact: true, height: 34 })}
         </a>
 
         <nav class="header-nav-links" aria-label="Navigation principale">

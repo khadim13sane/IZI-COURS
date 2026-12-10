@@ -1,4 +1,5 @@
 import { escapeHtml } from '../../utils/dom.js';
+import { renderBrandLogo } from '../brandLogo.js';
 
 const LANDING_ICONS = {
   book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h5"/>',
@@ -35,19 +36,10 @@ const LANDING_ICONS = {
 };
 
 /**
- * Vrai Logo officiel Daraji (carré arrondi bleu nuit bordé doré + 3 barres + point)
+ * Logo officiel DaradjiSN (délègue au composant central BrandLogo)
  */
-export function renderDarajiLogoSvg(size = 38) {
-  const s = Number(size) || 38;
-  return `
-    <svg class="brand-emblem" width="${s}" height="${s}" viewBox="0 0 42 42" fill="none" aria-hidden="true">
-      <rect x="1.5" y="1.5" width="39" height="39" rx="11" fill="#1E1B4B" stroke="#E5B85B" stroke-width="1.5"/>
-      <rect x="8.5" y="27" width="12" height="4.8" rx="2.4" fill="#F7F5FC"/>
-      <rect x="12.5" y="19.5" width="15" height="4.8" rx="2.4" fill="#E5B85B"/>
-      <rect x="16.5" y="12" width="16" height="4.8" rx="2.4" fill="#EE6F5D"/>
-      <circle cx="29.5" cy="26.5" r="2.8" fill="#E5B85B"/>
-    </svg>
-  `;
+export function renderDarajiLogoSvg(size = 40) {
+  return renderBrandLogo({ variant: 'icon', size });
 }
 
 /**

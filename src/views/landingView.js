@@ -41,7 +41,7 @@ export function renderLandingView(store) {
         title="Assistant Daraji · IA"
       >
         <span class="ld-ai-fab-tooltip" aria-hidden="true">Assistant Daraji · IA</span>
-        ${renderDarajiLogoSvg(36)}
+        ${renderDarajiLogoSvg(44)}
         <span class="ld-ai-fab-dot" aria-hidden="true">IA</span>
       </button>
     </div>

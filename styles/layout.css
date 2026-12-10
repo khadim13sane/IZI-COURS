@@ -552,3 +552,27 @@
   width: 20px;
   height: 20px;
 }
+
+/* Logo officiel DaradjiSN — currentColor Mode Clair (#1A1D42) / Mode Sombre (#FFFFFF) */
+.brand-logo-svg {
+  display: block;
+  color: #1A1D42;
+  flex-shrink: 0;
+}
+
+.brand-logo-icon {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+:root[data-theme="dark"] .brand-logo-svg,
+.brand-logo-svg--inverse {
+  color: #FFFFFF;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-logo-svg {
+    color: #FFFFFF;
+  }
+}

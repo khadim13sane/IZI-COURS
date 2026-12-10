@@ -1,5 +1,5 @@
 import { escapeHtml } from '../../utils/dom.js';
-import { renderDarajiLogoSvg } from './ui.js';
+import { renderBrandLogo } from '../brandLogo.js';
 
 const FOOTER_COLUMNS = [
   {
@@ -62,12 +62,8 @@ export function renderLandingFooter() {
     <footer class="ld-footer-navy">
       <div class="ld-container">
         <div class="ld-footer-brand-row">
-          <a href="#/" class="ld-brand ld-brand--inverse" aria-label="Accueil Daraji">
-            ${renderDarajiLogoSvg(36)}
-            <span class="ld-brand-copy">
-              <span class="ld-brand-name ld-brand-name--inverse">Daraji</span>
-              <span class="ld-brand-sub ld-brand-sub--inverse">COLLÈGE &amp; LYCÉE · SN</span>
-            </span>
+          <a href="#/" class="ld-brand ld-brand--inverse" aria-label="Accueil DaradjiSN">
+            ${renderBrandLogo({ variant: 'horizontal', compact: false, inverse: true, height: 42 })}
           </a>
           <p class="ld-footer-tagline">
             Plateforme éducative sénégalaise, conforme aux programmes officiels du MEN (6ème → Terminale).

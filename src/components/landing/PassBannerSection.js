@@ -1,4 +1,5 @@
-import { renderDarajiLogoSvg, renderLandingIcon } from './ui.js';
+import { renderLandingIcon } from './ui.js';
+import { renderBrandLogo } from '../brandLogo.js';
 
 const INCLUDED_PILLS = [
   'COURS COMPLETS',
@@ -20,10 +21,8 @@ export function renderPassBannerSection({ ctaHref = '#tarifs', scrollTarget = 't
       <div class="ld-container">
         <div class="ld-pass-folder ld-pass-folder--centered ld-reveal">
           <div class="ld-pass-tab ld-pass-tab--hero">
-            ${renderDarajiLogoSvg(52)}
-            <span class="ld-pass-tab-text">
-              <span class="ld-pass-tab-brand">Daraji</span><span class="ld-pass-tab-plus">+</span>
-            </span>
+            ${renderBrandLogo({ variant: 'horizontal', compact: true, inverse: true, height: 46 })}
+            <span class="ld-pass-tab-plus">+</span>
           </div>
 
           <div class="ld-pass-body ld-pass-body--centered">

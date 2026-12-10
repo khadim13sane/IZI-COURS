@@ -1,4 +1,5 @@
-import { renderDarajiLogoSvg, renderLandingButton } from './ui.js';
+import { renderLandingButton } from './ui.js';
+import { renderBrandLogo } from '../brandLogo.js';
 import { getCurrentUser } from '../../lib/supabase.js';
 import { openAuthModal } from '../authModal.js';
 
@@ -17,12 +18,8 @@ export function renderLandingHeader(store) {
   return `
     <header class="ld-header" id="ld-header">
       <div class="ld-container ld-header-inner">
-        <a href="#/" class="ld-brand" aria-label="Accueil Daraji">
-          ${renderDarajiLogoSvg(38)}
-          <span class="ld-brand-copy">
-            <span class="ld-brand-name">Daraji</span>
-            <span class="ld-brand-sub">COLLÈGE &amp; LYCÉE · SN</span>
-          </span>
+        <a href="#/" class="ld-brand" aria-label="Accueil DaradjiSN">
+          ${renderBrandLogo({ variant: 'horizontal', compact: false, height: 40 })}
         </a>
 
         <nav class="ld-pill-nav" aria-label="Navigation principale">
