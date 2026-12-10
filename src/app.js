@@ -8,6 +8,7 @@ import { renderOnboardingModal, bindOnboardingModal } from './components/onboard
 import { renderAuthModal, bindAuthModal } from './components/authModal.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
+import { clearLandingHeroTimer } from './components/landing/HeroSection.js';
 import { renderClassView, bindClassView } from './views/classView.js';
 import { renderSubjectView, bindSubjectView } from './views/subjectView.js';
 import { renderCategoryView, bindCategoryView } from './views/categoryView.js';
@@ -152,6 +153,7 @@ function navigate(hash) {
 
 function renderApp() {
   clearAnimatedHeadline();
+  clearLandingHeroTimer();
   stopLessonAudio();
   const root = document.getElementById('app');
   if (!root) return;

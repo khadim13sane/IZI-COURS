@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { href: '#fonctionnalites', label: 'Fonctionnalités' },
   { href: '#methode', label: 'Méthode' },
   { href: '#tarifs', label: 'Tarifs FCFA' },
-  { href: '#temoignages', label: 'Avis' }
+  { href: '#temoignages', label: 'Témoignages' }
 ];
 
 export function renderLandingHeader(store) {
@@ -33,7 +33,7 @@ export function renderLandingHeader(store) {
 
         <div class="ld-header-actions">
           ${renderLandingButton({
-            label: 'Aperçu de cours',
+            label: 'Aperçu',
             variant: 'ghost',
             className: 'ld-desktop-only-btn',
             attrs: 'data-open-preview'
@@ -117,6 +117,7 @@ export function bindLandingHeader(container) {
     burgerBtn.setAttribute('aria-expanded', String(willOpen));
   });
 
+  // Scroll fluide sur ancres internes sans casser le routeur hash (#/)
   container.querySelectorAll('[data-ld-scroll]').forEach((link) => {
     link.addEventListener('click', (e) => {
       const targetId = link.dataset.ldScroll;
@@ -138,6 +139,7 @@ export function bindLandingHeader(container) {
     openAuthModal();
   });
 
+  // Flou + ombre au scroll (nettoyé proprement si on change de vue)
   if (typeof window !== 'undefined' && header) {
     if (window.__ldScrollHandler) {
       window.removeEventListener('scroll', window.__ldScrollHandler);

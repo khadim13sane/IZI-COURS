@@ -12,7 +12,7 @@ export function renderLandingFooter() {
               <span class="ld-brand-sub">COLLÈGE &amp; LYCÉE · SN</span>
             </span>
           </a>
-          <p class="ld-author-role" id="footer-copyright-admin" title="© 2026 Daraji">
+          <p class="ld-author-role" id="footer-copyright-admin">
             © 2026 Daraji — Conçu avec fierté au Sénégal (SN)
           </p>
         </div>

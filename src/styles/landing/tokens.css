@@ -2,28 +2,36 @@
    Daraji Landing — Design Tokens unifiés avec l'Application (Clair & Sombre)
    ========================================================================== */
 :root {
-  /* Mode Clair unifié (lavande/blanc clair, bleu nuit #151330, corail #D94A2B) */
-  --ld-cream: var(--bg-lavender, #F7F5FC);
-  --ld-cream-low: var(--bg-lavender-soft, #EFEBF8);
-  --ld-sand: var(--bg-lavender-muted, #E5DFF5);
+  /* Palette unifiée Mode Clair : lavande très clair, bleu nuit, corail & or */
+  --ld-cream: #F7F5FC;
+  --ld-cream-low: #EFEBF8;
+  --ld-sand: #E8E2F4;
   --ld-sand-mid: #EAE6F7;
-  --ld-sand-high: #DDD5F2;
-  --ld-sand-highest: #CFC5EB;
-  --ld-white: var(--bg-surface, #FFFFFF);
+  --ld-sand-high: #DDD7F0;
+  --ld-sand-highest: #D0C8E8;
+  --ld-white: #FFFFFF;
 
-  --ld-navy-deep: #0E0C24;
-  --ld-navy: #151330;
-  --ld-navy-soft: #25204F;
-  --ld-navy-inverse: #D5D0EA;
-  --ld-ink-muted: #4C4775;
+  --ld-navy-deep: #0B1B3B;
+  --ld-navy: #0D244D;
+  --ld-navy-app: #151330;
+  --ld-navy-soft: #1E1B4B;
+  --ld-navy-inverse: #D8D2EE;
+  --ld-ink-muted: #334155;
+  --ld-ink-strong: #0F172A;
 
   --ld-terracotta: #D94A2B;
   --ld-terracotta-bright: #EE6F5D;
-  --ld-terracotta-hover: #B83B1F;
+  --ld-terracotta-dark: #B6240E;
   --ld-terracotta-soft: #FDECE9;
-  --ld-on-terracotta-soft: #8A2411;
+  --ld-on-terracotta-soft: #7A1A0D;
+  --ld-gradient-coral-gold: linear-gradient(95deg, #D94A2B 0%, #E9994F 100%);
 
-  --ld-gold: #D49B35;
+  --ld-lavender-pill: #EDE9FE;
+  --ld-on-lavender-pill: #3B2D96;
+  --ld-peach-pill: #FFEDE6;
+  --ld-on-peach-pill: #8A2C16;
+
+  --ld-gold: #E9994F;
   --ld-gold-soft: #FDF3DF;
   --ld-on-gold-soft: #5C3A06;
 
@@ -31,69 +39,60 @@
   --ld-success-soft: #DCFCE7;
   --ld-on-success-soft: #14532D;
 
-  --ld-border: var(--indigo-200, #D8D2EE);
-  --ld-border-subtle: rgba(216, 210, 238, 0.7);
-  --ld-header-bg: rgba(247, 245, 252, 0.94);
-  --ld-header-scroll-bg: rgba(247, 245, 252, 0.88);
-  --ld-step-section-bg: #151330;
+  --ld-border: #D8D2EE;
+  --ld-border-subtle: rgba(216, 210, 238, 0.72);
 
-  /* Typographie */
+  /* Typographie unifiée */
   --ld-font-display: 'Sora', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --ld-font-body: 'ABeeZee', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --ld-font-body: 'Plus Jakarta Sans', 'ABeeZee', system-ui, -apple-system, sans-serif;
 
   /* Rayons */
   --ld-radius-sm: 8px;
-  --ld-radius-md: 16px;
-  --ld-radius-lg: 24px;
-  --ld-radius-xl: 32px;
+  --ld-radius-md: 14px;
+  --ld-radius-lg: 20px;
+  --ld-radius-xl: 28px;
   --ld-radius-pill: 9999px;
 
   /* Ombres */
-  --ld-shadow-sm: 0 2px 6px rgba(21, 19, 48, 0.08);
-  --ld-shadow-pill: 0 10px 30px -8px rgba(21, 19, 48, 0.14), 0 2px 8px -2px rgba(21, 19, 48, 0.06);
-  --ld-shadow-card: 0 18px 44px -16px rgba(21, 19, 48, 0.12), 0 4px 12px -4px rgba(21, 19, 48, 0.05);
-  --ld-shadow-float: 0 14px 28px -8px rgba(21, 19, 48, 0.18);
-  --ld-shadow-header-scroll: 0 10px 28px -12px rgba(21, 19, 48, 0.16);
+  --ld-shadow-sm: 0 2px 8px rgba(13, 36, 77, 0.08);
+  --ld-shadow-pill: 0 10px 28px -8px rgba(13, 36, 77, 0.14), 0 2px 8px -2px rgba(13, 36, 77, 0.06);
+  --ld-shadow-card: 0 16px 40px -16px rgba(13, 36, 77, 0.14), 0 4px 12px -4px rgba(13, 36, 77, 0.06);
+  --ld-shadow-float: 0 14px 28px -8px rgba(13, 36, 77, 0.18);
+  --ld-shadow-header-scroll: 0 10px 28px -12px rgba(13, 36, 77, 0.15);
 
   /* Transitions */
   --ld-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ld-ease-state: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Mode Sombre unifié (#141229 profond, cartes #1D1A3B, corail #D94A2B) */
-:root[data-theme="dark"] {
+/* Mode Sombre unifié (#141229 / #151330) */
+:root[data-theme="dark"] .landing-page {
   --ld-cream: #141229;
-  --ld-cream-low: #1B1836;
-  --ld-sand: #242048;
-  --ld-sand-mid: #28244D;
-  --ld-sand-high: #322D5E;
-  --ld-sand-highest: #3E3870;
-  --ld-white: #1D1A3B;
+  --ld-cream-low: #1B1838;
+  --ld-sand: #211D42;
+  --ld-sand-mid: #26224C;
+  --ld-sand-high: #2E295A;
+  --ld-sand-highest: #363066;
+  --ld-white: #1C1938;
 
-  --ld-navy-deep: #F8F7FC;
-  --ld-navy: #F5F3FC;
-  --ld-navy-soft: #D5D0EA;
-  --ld-navy-inverse: #D5D0EA;
-  --ld-ink-muted: #B8B2D8;
+  --ld-navy-deep: #F8FAFC;
+  --ld-navy: #F2F0FA;
+  --ld-navy-soft: #E2E8F0;
+  --ld-ink-muted: #CBD5E1;
+  --ld-ink-strong: #F8FAFC;
 
-  --ld-terracotta: #D94A2B;
-  --ld-terracotta-bright: #EE6F5D;
-  --ld-terracotta-hover: #E85A3B;
-  --ld-terracotta-soft: rgba(217, 74, 43, 0.18);
-  --ld-on-terracotta-soft: #FFB4A5;
+  --ld-lavender-pill: #292354;
+  --ld-on-lavender-pill: #D5CCFF;
+  --ld-peach-pill: rgba(217, 74, 43, 0.2);
+  --ld-on-peach-pill: #FFCABD;
 
-  --ld-gold-soft: rgba(212, 155, 53, 0.2);
-  --ld-on-gold-soft: #FDE68A;
+  --ld-terracotta-soft: rgba(217, 74, 43, 0.2);
+  --ld-on-terracotta-soft: #FFCABD;
+  --ld-gold-soft: rgba(233, 153, 79, 0.2);
+  --ld-on-gold-soft: #FDE4B8;
+  --ld-success-soft: rgba(22, 101, 52, 0.28);
+  --ld-on-success-soft: #BBF7D0;
 
-  --ld-success-soft: rgba(34, 197, 94, 0.16);
-  --ld-on-success-soft: #86EFAC;
-
-  --ld-border: rgba(255, 255, 255, 0.13);
-  --ld-border-subtle: rgba(255, 255, 255, 0.09);
-  --ld-header-bg: rgba(20, 18, 41, 0.94);
-  --ld-header-scroll-bg: rgba(20, 18, 41, 0.88);
-  --ld-step-section-bg: #100E22;
-
-  --ld-shadow-card: 0 18px 44px -16px rgba(0, 0, 0, 0.48), 0 4px 12px -4px rgba(0, 0, 0, 0.3);
-  --ld-shadow-float: 0 16px 32px -8px rgba(0, 0, 0, 0.55);
+  --ld-border: rgba(255, 255, 255, 0.14);
+  --ld-border-subtle: rgba(255, 255, 255, 0.1);
 }

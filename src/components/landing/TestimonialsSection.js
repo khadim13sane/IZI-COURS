@@ -29,6 +29,14 @@ const TESTIMONIALS = [
 ];
 
 export function renderTestimonialsSection() {
+  const primaryCards = TESTIMONIALS.map(
+    (t) => `<div class="ld-marquee-item">${renderTestimonialCard(t)}</div>`
+  ).join('');
+  const clonedCards = TESTIMONIALS.map(
+    (t) =>
+      `<div class="ld-marquee-item ld-marquee-item--clone" aria-hidden="true">${renderTestimonialCard(t)}</div>`
+  ).join('');
+
   return `
     <section id="temoignages" class="ld-section ld-section--alt">
       <div class="ld-container">
@@ -37,8 +45,11 @@ export function renderTestimonialsSection() {
           subtitle:
             'De Dakar à Saint-Louis en passant par Thiès, des milliers d’élèves révisent chaque soir avec Daraji.'
         })}
-        <div class="ld-grid ld-grid--3">
-          ${TESTIMONIALS.map((t) => renderTestimonialCard(t)).join('')}
+        <div class="ld-marquee" aria-label="Témoignages élèves et parents">
+          <div class="ld-marquee-track ld-marquee-track--slow">
+            ${primaryCards}
+            ${clonedCards}
+          </div>
         </div>
       </div>
     </section>

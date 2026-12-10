@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Daraji Landing — Keyframes & Micro-animations
+   Daraji Landing — Keyframes, Micro-animations & Boucles Carrousels
    ========================================================================== */
 @keyframes ldHeaderEnter {
   from {
@@ -41,6 +41,35 @@
   }
 }
 
+@keyframes ldMarqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ldCursorBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes ldPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 .ld-header {
   animation: ldHeaderEnter 420ms var(--ld-ease-out) both;
 }
@@ -78,7 +107,7 @@
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.24) 50%,
+    rgba(255, 255, 255, 0.28) 50%,
     rgba(255, 255, 255, 0) 100%
   );
   transform: translateX(-130%) skewX(-20deg);
@@ -92,8 +121,8 @@
 .ld-btn--cta-hero:hover {
   transform: translateY(-2px);
   box-shadow:
-    0 14px 32px -8px rgba(13, 36, 77, 0.34),
-    0 0 0 4px rgba(182, 36, 14, 0.14);
+    0 14px 32px -8px rgba(217, 74, 43, 0.42),
+    0 0 0 4px rgba(217, 74, 43, 0.18);
 }
 
 .ld-btn--cta-hero:hover::after {
@@ -107,19 +136,87 @@
 .ld-btn--cta-hero:active {
   transform: scale(0.97) translateY(0);
   transition-duration: 90ms;
-  box-shadow: 0 4px 12px -4px rgba(13, 36, 77, 0.28);
+  box-shadow: 0 4px 12px -4px rgba(217, 74, 43, 0.34);
 }
 
 .ld-reveal {
   animation: ldFadeUp 460ms var(--ld-ease-out) both;
 }
 
+.ld-hero-cursor {
+  display: inline-block;
+  width: 2.5px;
+  height: 0.92em;
+  margin-left: 3px;
+  vertical-align: -0.08em;
+  background: #D94A2B;
+  border-radius: 2px;
+  animation: ldCursorBlink 900ms steps(2, start) infinite;
+}
+
+/* Carrousel infini fluide (Problèmes & Témoignages) avec pause au survol */
+.ld-marquee {
+  position: relative;
+  overflow: hidden;
+  padding-block: 8px 16px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+}
+
+.ld-marquee-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: ldMarqueeScroll 34s linear infinite;
+}
+
+.ld-marquee-track--slow {
+  animation-duration: 42s;
+}
+
+.ld-marquee:hover .ld-marquee-track,
+.ld-marquee:focus-within .ld-marquee-track {
+  animation-play-state: paused;
+}
+
+.ld-marquee-item {
+  width: 310px;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .ld-marquee-item {
+    width: 365px;
+  }
+}
+
+.ld-quiz-feedback {
+  animation: ldPopIn 220ms var(--ld-ease-out) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ld-header,
   .ld-float-badge,
   .ld-reveal,
-  .ld-btn--cta-hero::after {
+  .ld-btn--cta-hero::after,
+  .ld-hero-cursor,
+  .ld-marquee-track,
+  .ld-quiz-feedback {
     animation: none !important;
+  }
+
+  .ld-marquee {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .ld-marquee-track {
+    width: auto;
+  }
+
+  .ld-marquee-item--clone {
+    display: none;
   }
 
   .ld-btn--cta-hero,

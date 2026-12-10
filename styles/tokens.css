@@ -10,8 +10,8 @@
   --surface-ink-hover: #312C6E;
 
   /* Bleu indigo profond (titres, textes importants, navigation) */
-  --indigo-950: #151330;
-  --indigo-900: #151330;
+  --indigo-950: #151238;
+  --indigo-900: #1E1B4B;
   --indigo-700: #332E6E;
   --indigo-500: #5B5591;
   --indigo-200: #D8D2EE;
@@ -24,29 +24,30 @@
   --violet-100: #EDE9FE;
   --violet-50: #F4F1FD;
 
-  /* Corail / Terracotta unifié (actions principales App + Landing) */
+  /* Corail chaleureux (actions principales — unifié Landing & App) */
   --coral-800: #992A1E;
-  --coral-700: #B83B1F;
+  --coral-700: #B6240E;
   --coral-600: #D94A2B;
   --coral-500: #EE6F5D;
   --coral-100: #FDECE9;
   --coral-50: #FFF5F3;
+  --gradient-coral-gold: linear-gradient(95deg, #D94A2B 0%, #E9994F 100%);
 
   /* Or sénégalais discret (accents éditoriaux) */
   --gold-700: #8C5A0B;
-  --gold-500: #D49B35;
+  --gold-500: #E9994F;
   --gold-100: #FDF3DF;
 
   /* Sémantique accessible */
-  --success-700: #1E6B52;
-  --success-100: #E5F6EF;
+  --success-700: #166534;
+  --success-100: #DCFCE7;
   --danger-700: #A32828;
   --danger-100: #FDEAEA;
   --info-700: #3148A3;
   --info-100: #EAEFFF;
 
-  /* Typographie (2 familles maximum) */
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Typographie (Sora / Plus Jakarta Sans unifiée) */
+  --font-sans: 'Plus Jakarta Sans', 'Sora', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Rayons unifiés */
@@ -57,10 +58,10 @@
   --radius-full: 999px;
 
   /* Ombres légères et éditoriales */
-  --shadow-xs: 0 1px 2px rgba(30, 27, 75, 0.04);
-  --shadow-sm: 0 4px 12px rgba(30, 27, 75, 0.05);
-  --shadow-md: 0 8px 22px rgba(30, 27, 75, 0.07);
-  --shadow-lg: 0 14px 32px rgba(30, 27, 75, 0.1);
+  --shadow-xs: 0 1px 2px rgba(13, 36, 77, 0.04);
+  --shadow-sm: 0 4px 12px rgba(13, 36, 77, 0.05);
+  --shadow-md: 0 8px 22px rgba(13, 36, 77, 0.07);
+  --shadow-lg: 0 14px 32px rgba(13, 36, 77, 0.1);
 
   /* Tailles & espacements */
   --container-max: 1280px;
@@ -71,13 +72,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    /* Thème sombre unifié « Bleu nuit profond #141229 & corail #D94A2B » */
-    --bg-lavender: #141229;
-    --bg-lavender-soft: #1B1836;
-    --bg-lavender-muted: #242048;
-    --bg-surface: #1D1A3B;
-    --header-bg: rgba(20, 18, 41, 0.94);
-    --hero-bg: linear-gradient(145deg, #1D1A3B 0%, #141229 100%);
+    /* Thème sombre « Nuit indigo & doré » */
+    --bg-lavender: #0F0D21;
+    --bg-lavender-soft: #171430;
+    --bg-lavender-muted: #211D42;
+    --bg-surface: #1B1838;
+    --header-bg: rgba(15, 13, 33, 0.92);
+    --hero-bg: linear-gradient(145deg, #1B1838 0%, #14112B 100%);
     --surface-ink: #25204F;
     --surface-ink-hover: #322C6B;
 
@@ -120,18 +121,18 @@
 }
 
 :root[data-theme="dark"] {
-  /* Thème sombre forcé manuellement (#141229 + corail #D94A2B) */
-  --bg-lavender: #141229;
-  --bg-lavender-soft: #1B1836;
-  --bg-lavender-muted: #242048;
-  --bg-surface: #1D1A3B;
-  --header-bg: rgba(20, 18, 41, 0.94);
-  --hero-bg: linear-gradient(145deg, #1D1A3B 0%, #141229 100%);
+  /* Thème sombre forcé manuellement */
+  --bg-lavender: #0F0D21;
+  --bg-lavender-soft: #171430;
+  --bg-lavender-muted: #211D42;
+  --bg-surface: #1B1838;
+  --header-bg: rgba(15, 13, 33, 0.92);
+  --hero-bg: linear-gradient(145deg, #1B1838 0%, #14112B 100%);
   --surface-ink: #25204F;
   --surface-ink-hover: #322C6B;
 
   --indigo-950: #F8F7FC;
-  --indigo-900: #F5F3FC;
+  --indigo-900: #F2F0FA;
   --indigo-700: #D5D0EA;
   --indigo-500: #ABA4CC;
   --indigo-200: #332E5C;
@@ -144,9 +145,9 @@
   --violet-50: #211C45;
 
   --coral-800: #FFD0C9;
-  --coral-700: #E85A3B;
-  --coral-600: #D94A2B;
-  --coral-500: #EE6F5D;
+  --coral-700: #E56352;
+  --coral-600: #D45140;
+  --coral-500: #F28474;
   --coral-100: #3B1F24;
   --coral-50: #2C171B;
 
