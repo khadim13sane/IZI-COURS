@@ -1,0 +1,437 @@
+/* ==========================================================================
+   Daraji — Page Classe moderne (6ème -> Terminale · Light & Dark Mode)
+   ========================================================================== */
+@keyframes cpFloatSlow {
+  0%, 100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-4deg);
+  }
+}
+
+.cp-page {
+  width: 100%;
+}
+
+/* ---------- Grand Hero en dégradé doux ---------- */
+.cp-hero {
+  background: linear-gradient(180deg, #C7B9FF 0%, #EDE7FF 55%, #FAF8FF 100%);
+  padding: 16px 0 40px;
+  border-bottom: 1px solid rgba(99, 82, 206, 0.14);
+}
+
+:root[data-theme="dark"] .cp-hero {
+  background: linear-gradient(180deg, #271F5E 0%, #161333 60%, #0F0D24 100%);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.cp-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+@media (min-width: 900px) {
+  .cp-hero {
+    padding: 20px 0 52px;
+  }
+  .cp-hero-grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+    gap: 36px;
+  }
+}
+
+.cp-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.cp-hero-title {
+  margin: 0;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 28px;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  color: #0D244D;
+}
+
+@media (min-width: 768px) {
+  .cp-hero-title {
+    font-size: 40px;
+    line-height: 1.14;
+  }
+}
+
+:root[data-theme="dark"] .cp-hero-title {
+  color: #F8FAFC;
+}
+
+.cp-hero-title-light {
+  font-weight: 400;
+}
+
+.cp-hero-title-bold {
+  font-weight: 800;
+}
+
+.cp-hero-sub {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #1E293B;
+  max-width: 58ch;
+}
+
+:root[data-theme="dark"] .cp-hero-sub {
+  color: #CBD5E1;
+}
+
+/* Pilule compacte de progression */
+.cp-progress-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(99, 82, 206, 0.22);
+  border-radius: 999px;
+  padding: 8px 16px;
+  box-shadow: 0 6px 18px rgba(13, 36, 77, 0.08);
+}
+
+:root[data-theme="dark"] .cp-progress-pill {
+  background: rgba(26, 23, 54, 0.9);
+  border-color: rgba(196, 181, 253, 0.24);
+}
+
+.cp-progress-text {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0D244D;
+  white-space: nowrap;
+}
+
+:root[data-theme="dark"] .cp-progress-text {
+  color: #F1F5F9;
+}
+
+.cp-progress-bar-wrap {
+  width: 110px;
+  height: 8px;
+  border-radius: 999px;
+  background: #E2DCF7;
+  overflow: hidden;
+}
+
+:root[data-theme="dark"] .cp-progress-bar-wrap {
+  background: #2C2754;
+}
+
+.cp-progress-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #D94A2B 0%, #E9994F 100%);
+  width: var(--cp-pct, 0%);
+  transition: width 320ms ease;
+}
+
+/* Sticker typographique géant (6e, 5e, 4e, 3e, 2de, 1re, Tle) */
+.cp-hero-sticker-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cp-sticker-svg {
+  width: 185px;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 18px 26px rgba(13, 36, 77, 0.22));
+  animation: cpFloatSlow 5.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (min-width: 900px) {
+  .cp-sticker-svg {
+    width: 240px;
+  }
+}
+
+.cp-sticker-text {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 900;
+  font-size: 92px;
+  fill: #E04F33;
+  stroke: #FFFFFF;
+  stroke-width: 16px;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+  letter-spacing: -0.04em;
+}
+
+/* ---------- Section « ↓ TOUTES LES MATIÈRES » ---------- */
+.cp-subjects-section {
+  padding: 36px 0 64px;
+}
+
+.cp-subjects-head {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 720px) {
+  .cp-subjects-head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.cp-subjects-heading {
+  margin: 0;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0D244D;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+:root[data-theme="dark"] .cp-subjects-heading {
+  color: #E2E8F0;
+}
+
+.cp-search-form {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+}
+
+.cp-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748B;
+  pointer-events: none;
+  display: inline-flex;
+}
+
+.cp-search-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 14px 0 36px;
+  border-radius: 999px;
+  border: 1.5px solid var(--indigo-200, #D8D2EE);
+  background: var(--bg-surface, #FFFFFF);
+  color: var(--indigo-900, #0D244D);
+  font-size: 13.5px;
+}
+
+.cp-search-input:focus {
+  outline: none;
+  border-color: #D94A2B;
+  box-shadow: 0 0 0 3px rgba(217, 74, 43, 0.14);
+}
+
+/* Sélecteur de série Lycée (2nde, 1ère, Terminale) */
+.cp-series-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cp-series-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--indigo-700, #334155);
+  margin-right: 4px;
+}
+
+.cp-series-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--indigo-200, #D8D2EE);
+  background: var(--bg-surface, #FFFFFF);
+  color: var(--indigo-900, #0D244D);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.cp-series-pill.is-active {
+  background: #0D244D;
+  border-color: #0D244D;
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .cp-series-pill {
+  background: #1A1736;
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #E2E8F0;
+}
+
+:root[data-theme="dark"] .cp-series-pill.is-active {
+  background: #D94A2B;
+  border-color: #D94A2B;
+  color: #FFFFFF;
+}
+
+/* Grille responsive 1 -> 2 -> 4 colonnes de cartes pilules */
+.cp-subjects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .cp-subjects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .cp-subjects-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.cp-subject-pill-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #FFFFFF;
+  border: 1.5px solid #E5DFF5;
+  box-shadow: 0 8px 22px -10px rgba(13, 36, 77, 0.12);
+  text-decoration: none;
+  color: #0D244D;
+  transition:
+    transform 170ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 180ms ease,
+    border-color 170ms ease;
+}
+
+.cp-subject-pill-card:hover {
+  transform: translateY(-3px);
+  border-color: #D94A2B;
+  box-shadow: 0 16px 30px -12px rgba(13, 36, 77, 0.2);
+  text-decoration: none;
+}
+
+.cp-subject-pill-card:active {
+  transform: scale(0.98) translateY(0);
+}
+
+:root[data-theme="dark"] .cp-subject-pill-card {
+  background: #1A1736;
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #F8FAFC;
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .cp-subject-pill-card:hover {
+  border-color: #EE6F5D;
+}
+
+/* 1re carte mise en avant Daraji+ */
+.cp-subject-pill-card--featured {
+  background: linear-gradient(135deg, #151330 0%, #26205A 100%);
+  border-color: rgba(233, 153, 79, 0.45);
+  color: #FFFFFF;
+}
+
+.cp-subject-pill-card--featured .cp-subject-name {
+  color: #FFFFFF;
+}
+
+.cp-subject-pill-card--featured .cp-subject-meta {
+  color: #FDE4B8;
+}
+
+.cp-subject-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+.cp-tone--featured { background: rgba(224, 79, 51, 0.22); color: #FDE4B8; }
+.cp-tone--mathematiques { background: #E0ECFF; color: #1D4ED8; }
+.cp-tone--francais { background: #FFEDE9; color: #C2410C; }
+.cp-tone--physique-chimie { background: #EDE9FE; color: #6D28D9; }
+.cp-tone--svt { background: #DCFCE7; color: #15803D; }
+.cp-tone--histoire { background: #FEF3C7; color: #B45309; }
+.cp-tone--geographie { background: #CCFBF1; color: #0F766E; }
+.cp-tone--anglais { background: #E0E7FF; color: #4338CA; }
+.cp-tone--philosophie { background: #FFE4E6; color: #BE123C; }
+.cp-tone--economie { background: #FDF3DF; color: #8C5A0B; }
+.cp-tone--default { background: #EDE9FE; color: #4C3DB5; }
+
+.cp-subject-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cp-subject-name {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  color: #0D244D;
+}
+
+:root[data-theme="dark"] .cp-subject-name {
+  color: #F8FAFC;
+}
+
+.cp-subject-meta {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #475569;
+}
+
+:root[data-theme="dark"] .cp-subject-meta {
+  color: #CBD5E1;
+}
+
+.cp-empty-search {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--bg-surface, #FFFFFF);
+  border: 1px solid var(--indigo-100, #E5DFF5);
+  text-align: center;
+  font-size: 14px;
+  color: var(--indigo-700, #475569);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-sticker-svg {
+    animation: none !important;
+  }
+  .cp-subject-pill-card {
+    transition: none !important;
+  }
+}
