@@ -201,17 +201,25 @@
   transform: translateY(-3.5px) rotate(-45deg);
 }
 
+.landing-page .hidden {
+  display: none !important;
+}
+
 /* Tiroir mobile fluide */
 .ld-mobile-drawer {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 260ms var(--ld-ease-out);
+  visibility: hidden;
+  pointer-events: none;
+  transition: grid-template-rows 260ms var(--ld-ease-out), visibility 260ms ease;
   background: var(--ld-white);
   border-top: 1px solid transparent;
 }
 
 .ld-mobile-drawer.is-open {
   grid-template-rows: 1fr;
+  visibility: visible;
+  pointer-events: auto;
   border-top-color: var(--ld-border-subtle);
 }
 

@@ -9,7 +9,31 @@ import { renderFinalCtaSection } from '../components/landing/FinalCtaSection.js'
 import { renderLandingFooter } from '../components/landing/LandingFooter.js';
 import { renderCoursePreviewModal, bindCoursePreviewModal } from '../components/landing/CoursePreviewModal.js';
 
+const LANDING_STYLESHEETS = [
+  './src/styles/landing/tokens.css',
+  './src/styles/landing/landing.css',
+  './src/styles/landing/animations.css'
+];
+
+export function ensureLandingStyles() {
+  if (typeof document === 'undefined' || !document.head) return;
+  for (const href of LANDING_STYLESHEETS) {
+    const cleanPath = href.replace(/^\.\//, '');
+    const alreadyLoaded = [...document.querySelectorAll('link[rel="stylesheet"]')].some((lnk) =>
+      String(lnk.getAttribute('href') || '').includes(cleanPath)
+    );
+    if (!alreadyLoaded) {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = href;
+      link.dataset.darajiLandingCss = '1';
+      document.head.appendChild(link);
+    }
+  }
+}
+
 export function renderLandingView(store) {
+  ensureLandingStyles();
   return `
     <div class="landing-page" id="daraji-landing-page">
       ${renderLandingHeader(store)}
@@ -29,6 +53,7 @@ export function renderLandingView(store) {
 }
 
 export function bindLandingView(container) {
+  ensureLandingStyles();
   bindLandingHeader(container);
   bindHeroSection(container);
   bindCoursePreviewModal(container);
