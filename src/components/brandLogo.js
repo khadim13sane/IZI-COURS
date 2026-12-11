@@ -90,7 +90,7 @@ export function renderBrandLogo({
         <span class="brand-logo-wordmark">
           <span class="brand-logo-name">Daradji</span><span class="brand-logo-sn">SN</span>
         </span>
-        ${compact ? '' : '<span class="brand-logo-subtitle">6e À LA TERMINALE · COLLÈGE &amp; LYCÉE</span>'}
+        ${compact ? '' : '<span class="brand-logo-subtitle">COLLÈGE &amp; LYCÉE</span>'}
       </span>
     </span>
   `;
