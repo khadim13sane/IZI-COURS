@@ -4543,6 +4543,44 @@
 .lesson-paper.is-paper-mode .data-table td {
   background: #FFFFFF !important;
   border-color: #E2E8F0 !important;
+  color: #1E293B !important;
+}
+
+.lesson-paper.is-paper-mode .math-block,
+.lesson-paper.is-paper-mode .callout,
+.lesson-paper.is-paper-mode .solution-box,
+.lesson-paper.is-paper-mode .quiz-card,
+.lesson-paper.is-paper-mode .audio-player-bar {
+  background: #F8FAFC !important;
+  border-color: #CBD5E1 !important;
+  color: #111827 !important;
+}
+
+.lesson-paper.is-paper-mode .quiz-option,
+.lesson-paper.is-paper-mode .diagnostic-opt,
+.lesson-paper.is-paper-mode .btn-outline {
+  background: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+.lesson-paper.is-paper-mode .quiz-option:hover,
+.lesson-paper.is-paper-mode .diagnostic-opt:hover {
+  background: #EEF2FF !important;
+  border-color: #6352CE !important;
+}
+
+.lesson-paper.is-paper-mode strong,
+.lesson-paper.is-paper-mode summary,
+.lesson-paper.is-paper-mode label {
+  color: #111827 !important;
+}
+
+.lesson-paper.is-paper-mode .ped-box-tag,
+.lesson-paper.is-paper-mode .btn-primary,
+.lesson-paper.is-paper-mode .btn-coral,
+.lesson-paper.is-paper-mode .btn-indigo {
+  color: #FFFFFF !important;
 }
 
 /* =========================================================

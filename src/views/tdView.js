@@ -302,9 +302,6 @@ export function renderTdView(store, tdId) {
             <button type="button" class="btn btn-outline btn-sm" id="td-zoom-out" aria-label="Réduire le zoom">−</button>
             <span class="badge badge-indigo" id="td-zoom-label" aria-live="polite">100 %</span>
             <button type="button" class="btn btn-outline btn-sm" id="td-zoom-in" aria-label="Agrandir le zoom">+</button>
-            <button type="button" class="btn btn-soft btn-sm" id="td-paper-toggle" aria-pressed="true">
-              Mode Papier
-            </button>
             <button type="button" class="btn btn-outline btn-sm" id="td-fullscreen-btn" aria-pressed="false">
               ${renderIcon('maximize', { size: 15 })}
               <span>Plein écran</span>
@@ -489,15 +486,6 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
   container.querySelector('#td-zoom-out')?.addEventListener('click', () => {
     scale = Math.max(0.8, +(scale - 0.1).toFixed(1));
     applyZoom();
-  });
-
-  const stage = container.querySelector('#td-workbook-stage');
-  const paperToggleBtn = container.querySelector('#td-paper-toggle');
-  paperToggleBtn?.addEventListener('click', () => {
-    const active = stage?.classList.toggle('is-paper-mode');
-    paperToggleBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    paperToggleBtn.className = `btn ${active ? 'btn-soft' : 'btn-outline'} btn-sm`;
-    paperToggleBtn.textContent = active ? 'Mode Papier' : 'Mode Adaptatif';
   });
 
   const shell = container.querySelector('#td-reader-shell');

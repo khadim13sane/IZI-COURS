@@ -161,22 +161,6 @@ function renderDiagnosticQuizBlock(lesson) {
   `;
 }
 
-function isLessonPaperModePreferred() {
-  try {
-    return localStorage.getItem('daraji:lessonPaperMode') === '1';
-  } catch {
-    return false;
-  }
-}
-
-function setLessonPaperModePreferred(active) {
-  try {
-    localStorage.setItem('daraji:lessonPaperMode', active ? '1' : '0');
-  } catch {
-    // ignore storage errors
-  }
-}
-
 function renderSubsectionFormula(formules) {
   if (!formules) return '';
   if (Array.isArray(formules)) {
@@ -549,7 +533,6 @@ export function renderLessonView(store, lessonId) {
   const isDone = state.completedLessons.includes(lesson.id);
   const isFav = state.favorites.includes(lesson.id);
   const isOffline = state.offlineIds.includes(lesson.id);
-  const isPaperMode = isLessonPaperModePreferred();
   const lessonKb = store.estimateLessonKb(lesson);
   const savedScore = state.quizScores[lesson.id];
 
@@ -642,16 +625,6 @@ export function renderLessonView(store, lessonId) {
                 ${renderIcon('maximize', { size: 15 })}
                 <span>Plein écran</span>
               </button>
-              <button
-                type="button"
-                class="btn ${isPaperMode ? 'btn-soft' : 'btn-outline'} btn-sm"
-                id="lesson-paper-mode-btn"
-                aria-pressed="${isPaperMode ? 'true' : 'false'}"
-                title="Basculer entre le thème de l’application et la feuille blanche façon manuel"
-              >
-                ${renderIcon('book', { size: 15 })}
-                <span>Mode Papier</span>
-              </button>
             </div>
 
             <div class="cluster">
@@ -673,7 +646,7 @@ export function renderLessonView(store, lessonId) {
             </div>
           </div>
 
-          <article class="lesson-paper ${isPaperMode ? 'is-paper-mode' : ''}" id="lesson-paper">
+          <article class="lesson-paper is-paper-mode" id="lesson-paper">
             <header class="stack-sm" id="lesson-paper-header">
               <div class="cluster">
                 <span class="badge badge-violet">${escapeHtml(cls?.name || lesson.classId)}</span>
@@ -1066,16 +1039,6 @@ export function bindLessonView(container, store, lessonId) {
     fsBtn.innerHTML = active
       ? `${renderIcon('minimize', { size: 15 })} <span>Quitter plein écran</span>`
       : `${renderIcon('maximize', { size: 15 })} <span>Plein écran</span>`;
-  });
-
-  const paperModeBtn = container.querySelector('#lesson-paper-mode-btn');
-  paperModeBtn?.addEventListener('click', () => {
-    if (!paper) return;
-    const active = paper.classList.toggle('is-paper-mode');
-    setLessonPaperModePreferred(active);
-    paperModeBtn.className = `btn ${active ? 'btn-soft' : 'btn-outline'} btn-sm`;
-    paperModeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    showToast(active ? 'Mode Papier (manuel) activé.' : 'Mode Papier désactivé.');
   });
 
   const offlineBtn = container.querySelector('#offline-toggle-btn');

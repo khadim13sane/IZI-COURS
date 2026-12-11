@@ -33,23 +33,6 @@ function formatChrono(seconds) {
   return `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
 }
 
-function getPaperModePref() {
-  try {
-    const saved = localStorage.getItem('daraji:annalePaperMode');
-    return saved === null ? true : saved === '1'; // Mode Papier activé par défaut
-  } catch {
-    return true;
-  }
-}
-
-function setPaperModePref(active) {
-  try {
-    localStorage.setItem('daraji:annalePaperMode', active ? '1' : '0');
-  } catch {
-    // ignore storage errors
-  }
-}
-
 function isAnnaleUnlocked(paperId) {
   try {
     return localStorage.getItem(`daraji:annaleUnlocked:${paperId}`) === '1';
@@ -268,7 +251,6 @@ export function renderAnnalesReader(paperId) {
   const classLabel = classId === '3eme' ? '3ème' : 'Terminale';
   const subjectSlug = normalizeSubjectKey(paper.subjectSlug || paper.subjectId);
   const { prev, next } = getAdjacentAnnales(ANNALES_PAPERS, paper);
-  const isPaperMode = getPaperModePref();
   const isOffline = isAnnaleOffline(paper.id);
   const adminBypass = isAdminBypassActive();
   const userHasPass = hasActivePass();
@@ -336,11 +318,6 @@ export function renderAnnalesReader(paperId) {
           </div>
 
           <div class="ar-toolbar" role="region" aria-label="Outils du lecteur d’annales">
-            <button type="button" class="btn ${isPaperMode ? 'btn-soft' : 'btn-outline'} btn-sm" id="ar-paper-toggle" aria-pressed="${isPaperMode ? 'true' : 'false'}">
-              ${renderIcon('book', { size: 14 })}
-              <span>${isPaperMode ? 'Mode Papier' : 'Mode Sombre'}</span>
-            </button>
-
             <div class="ar-chrono-group">
               <button type="button" class="btn btn-primary btn-sm" id="ar-chrono-toggle">
                 ${renderIcon('clock', { size: 14 })}
@@ -372,8 +349,8 @@ export function renderAnnalesReader(paperId) {
           </div>
         </div>
 
-        <!-- Feuille d'examen (Mode Papier par défaut) -->
-        <article class="ar-sheet ${isPaperMode ? 'is-paper-mode' : ''}" id="ar-sheet">
+        <!-- Feuille d'examen (Mode Papier permanent) -->
+        <article class="ar-sheet is-paper-mode" id="ar-sheet">
           <!-- Zone B : Page de garde / En-tête officiel -->
           <header class="ar-cover">
             <p class="ar-overline">DaradjiSN · Annales officielles du Sénégal</p>
@@ -492,17 +469,6 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       root.querySelectorAll('[data-ar-scroll]').forEach((a) => a.classList.toggle('is-active', a === lnk));
     });
-  });
-
-  // Toggle Mode Papier / Mode Sombre
-  const paperBtn = root.querySelector('#ar-paper-toggle');
-  paperBtn?.addEventListener('click', () => {
-    const active = sheet.classList.toggle('is-paper-mode');
-    setPaperModePref(active);
-    paperBtn.className = `btn ${active ? 'btn-soft' : 'btn-outline'} btn-sm`;
-    paperBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    const span = paperBtn.querySelector('span');
-    if (span) span.textContent = active ? 'Mode Papier' : 'Mode Sombre';
   });
 
   // Zoom (- / 100 % / +)
