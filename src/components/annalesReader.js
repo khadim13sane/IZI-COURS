@@ -301,11 +301,17 @@ export function renderAnnalesReader(paperId) {
           }
         )}
 
-        <!-- Pastille flottante discrète du chrono (uniquement quand Mode Examen est actif) -->
-        <div class="ar-floating-chrono" id="ar-floating-chrono" hidden role="status" aria-live="off">
-          <span class="ar-floating-chrono-icon">${renderIcon('clock', { size: 14 })}</span>
-          <span class="ar-floating-chrono-time" id="ar-floating-chrono-time">${formatChrono((paper.durationMinutes || 120) * 60)}</span>
-          <button type="button" class="ar-floating-chrono-btn" id="ar-floating-chrono-pause" aria-label="Mettre en pause ou reprendre le chrono">Pause</button>
+        <!-- HUD flottant discret en haut à droite (chrono si Mode Examen actif + Quitter en Plein écran uniquement) -->
+        <div class="ar-floating-hud" aria-label="Contrôles flottants discrets">
+          <div class="ar-floating-chrono" id="ar-floating-chrono" hidden role="status" aria-live="off">
+            <span class="ar-floating-chrono-icon">${renderIcon('clock', { size: 14 })}</span>
+            <span class="ar-floating-chrono-time" id="ar-floating-chrono-time">${formatChrono((paper.durationMinutes || 120) * 60)}</span>
+            <button type="button" class="ar-floating-chrono-btn" id="ar-floating-chrono-pause" aria-label="Mettre en pause ou reprendre le chrono">Pause</button>
+          </div>
+          <button type="button" class="ar-floating-fs-exit" id="ar-floating-fs-exit" aria-label="Quitter le mode plein écran">
+            ${renderIcon('close', { size: 14 })}
+            <span>Quitter</span>
+          </button>
         </div>
 
         <!-- Zone A : Barre supérieure & outils de lecture (statique en haut du sujet) -->
@@ -515,14 +521,23 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     applyZoom();
   });
 
-  // Plein écran
+  // Plein écran (barre d'outils toujours statique + bouton flottant discret "Quitter" en haut à droite)
   const fsBtn = root.querySelector('#ar-fullscreen-btn');
+  const floatingFsExit = root.querySelector('#ar-floating-fs-exit');
+  const setFullscreenState = (active) => {
+    root.classList.toggle('is-fullscreen', active);
+    if (fsBtn) {
+      fsBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      fsBtn.innerHTML = active
+        ? `${renderIcon('minimize', { size: 14 })} <span>Quitter</span>`
+        : `${renderIcon('maximize', { size: 14 })} <span>Plein écran</span>`;
+    }
+  };
   fsBtn?.addEventListener('click', () => {
-    const active = root.classList.toggle('is-fullscreen');
-    fsBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    fsBtn.innerHTML = active
-      ? `${renderIcon('minimize', { size: 14 })} <span>Quitter</span>`
-      : `${renderIcon('maximize', { size: 14 })} <span>Plein écran</span>`;
+    setFullscreenState(!root.classList.contains('is-fullscreen'));
+  });
+  floatingFsExit?.addEventListener('click', () => {
+    setFullscreenState(false);
   });
 
   // Hors ligne
