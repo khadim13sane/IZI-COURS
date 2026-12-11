@@ -1,108 +1,265 @@
 export const LESSONS_3EME_HISTOIRE_PART1 = [
   {
     id: '3eme-hist-01-decouvertes-mutations',
+    template: 'humanities',
     classId: '3eme',
     subjectId: 'histoire',
+    part: 'Partie 1 : La révolution industrielle et ses conséquences',
+    chapter: 'Leçon 1 : Découvertes scientifiques et mutations économiques',
     title: 'Les découvertes scientifiques et les mutations économiques',
-    subtitle: 'Électricité, pétrole, chimie, acier : les moteurs de la deuxième révolution industrielle (1850-1914).',
+    subtitle:
+      'Entre 1850 et 1914, l’alliance entre la science de laboratoire et l’industrie bouleverse les énergies, les transports, les méthodes de travail et l’économie mondiale.',
+    description:
+      'Entre 1850 et 1914, l’alliance entre la science de laboratoire et l’industrie bouleverse les énergies, les transports, les méthodes de travail et l’économie mondiale.',
     duration: '2 h',
     difficulty: 'Intermédiaire',
     objectives: [
-      'Identifier les nouvelles sources d’énergie et les secteurs clés de la 2e révolution industrielle',
-      'Expliquer le lien étroit entre recherche scientifique, laboratoire et usine',
-      'Analyser l’essor des transports, des télécommunications et du travail à la chaîne'
+      'Identifier les grandes avancées scientifiques, les nouvelles sources d’énergie (électricité, pétrole) et les secteurs phares de la deuxième révolution industrielle.',
+      'Expliquer comment la révolution des transports, des télécommunications et des méthodes de production (taylorisme, fordisme) transforme l’économie mondiale.',
+      'Comprendre le lien direct entre l’essor industriel européen, la recherche de matières premières et l’expansion coloniale en Afrique.'
     ],
-    memo: [
-      '1re révolution (charbon, vapeur, textile) -> 2e révolution (1850-1914 : électricité, pétrole, acier, chimie).',
-      'Forte alliance science-industrie : brevets, laboratoires, ingénieurs.',
-      'Taylorisme (OST) et fordisme (chaîne de montage) décuplent la productivité.'
+    introduction: [
+      'À partir du milieu du XIXe siècle, l’Europe occidentale, les États-Unis et bientôt le Japon entrent dans une nouvelle phase d’industrialisation appelée la deuxième révolution industrielle (1850–1914). Contrairement à la première révolution industrielle du XVIIIe siècle, qui reposait surtout sur le charbon, la machine à vapeur et l’ingéniosité d’artisans praticiens, cette nouvelle vague s’appuie sur un lien étroit et permanent entre la recherche scientifique en laboratoire et la production industrielle.',
+      'En quelques décennies, de nouvelles énergies, de nouveaux matériaux, des moyens de transport rapides et des méthodes inédites d’organisation du travail redessinent non seulement les économies européennes et américaines, mais aussi leurs relations avec le reste du monde, notamment le continent africain.'
     ],
+    problematique:
+      'Comment les découvertes scientifiques et techniques de la seconde moitié du XIXe siècle ont-elles profondément transformé les modes de production, les échanges et l’équilibre économique mondial ?',
     sections: [
       {
-        title: '1. Nouvelles énergies et innovations scientifiques',
-        body: [
-          'À partir du milieu du XIXe siècle, l’Europe occidentale, les États-Unis et bientôt le Japon entrent dans la deuxième révolution industrielle. Contrairement à la première, souvent portée par des artisans ingénieux, celle-ci repose sur des découvertes scientifiques issues de laboratoires.',
-          'L’électricité (dynamo de Gramme, ampoule d’Edison, transport à haute tension) et le pétrole (moteur à explosion de Daimler et Benz, moteur Diesel) complètent puis concurrencent le charbon. L’acier (procédé Bessemer) remplace le fer dans les rails, les ponts et les navires, tandis que l’industrie chimique produit engrais, colorants, médicaments (aspirine) et explosifs.'
+        id: 'sec-1',
+        title: 'I. L’essor des découvertes scientifiques et techniques (1850–1914)',
+        paragraphs: [
+          'Entre 1850 et 1914, les États et les grandes entreprises investissent massivement dans les universités, les laboratoires et les brevets. Les découvertes en physique, en chimie et en biologie trouvent des applications industrielles quasi immédiates.'
         ],
-        table: {
-          headers: ['Domaine', 'Innovations clés', 'Impact économique'],
-          rows: [
-            ['Énergie', 'Électricité, pétrole, moteur à explosion', 'Éclairage urbain, moteurs rapides, automobile'],
-            ['Métallurgie & Chimie', 'Acier Bessemer, engrais, synthèses', 'Gratte-ciel, navires, hausse des rendements'],
-            ['Transports', 'Chemin de fer transcontinental, paquebot, avion', 'Baisse des coûts et temps de trajet'],
-            ['Télécommunications', 'Télégraphe, téléphone (Bell), TSF (Marconi)', 'Circulation instantanée des cours et ordres']
-          ]
-        }
-      },
-      {
-        title: '2. Révolution des transports et mondialisation des échanges',
-        body: [
-          'Le développement des réseaux ferroviaires, l’ouverture des canaux de Suez (1869) et de Panama (1914), ainsi que les navires à coque d’acier et à hélice réduisent considérablement le coût du fret. Les denrées tropicales et les matières premières circulent massivement vers les ports européens, reliant les économies d’Afrique, d’Asie et d’Amérique au marché mondial.'
+        subsections: [
+          {
+            numero: 'A.',
+            titre: 'De nouvelles sources d’énergie : électricité et pétrole',
+            contenu: [
+              'Si le charbon demeure indispensable, deux nouvelles énergies plus souples et plus puissantes s’imposent progressivement. L’électricité, produite grâce à la dynamo de Zénobe Gramme (1869) et transportable sur de longues distances par courant alternatif, éclaire les villes (lampe à incandescence de Thomas Edison en 1879) et alimente des moteurs compacts dans les ateliers.',
+              'Parallèlement, le forage du premier puits de pétrole en Pennsylvanie (1859) ouvre l’ère des hydrocarbures. Le pétrole raffiné donne l’essence et le gazole, qui permettent l’invention du moteur à explosion (Daimler et Benz, 1885) puis du moteur Diesel (1893), à l’origine de l’automobile et de l’aviation.'
+            ]
+          },
+          {
+            numero: 'B.',
+            titre: 'La révolution des matériaux : l’âge de l’acier et de la chimie',
+            contenu: [
+              'En sidérurgie, la mise au point du convertisseur Bessemer (1856) puis des procédés Martin et Thomas permet de fabriquer en grande quantité un acier résistant, souple et beaucoup moins coûteux que le fer. L’acier devient le matériau roi des chemins de fer, des ponts métalliques, des grands paquebots et des premiers gratte-ciel.',
+              'Dans le même temps, l’industrie chimique connaît un essor spectaculaire, en particulier en Allemagne : elle fabrique des engrais synthétiques qui augmentent les rendements agricoles, des colorants artificiels pour le textile, des explosifs (dynamite d’Alfred Nobel, 1867) et des médicaments industriels comme l’aspirine.'
+            ]
+          },
+          {
+            numero: 'C.',
+            titre: 'Les progrès de la médecine et de la biologie',
+            contenu: [
+              'Les sciences de la vie connaissent une véritable révolution. En découvrant le rôle des microbes dans les maladies infectieuses, le Français Louis Pasteur met au point la pasteurisation et le vaccin contre la rage (1885), tandis que l’Allemand Robert Koch identifie le bacille de la tuberculose (1882).',
+              'L’usage de la quinine contre le paludisme, la découverte des rayons X par Wilhelm Röntgen (1895) et les progrès de l’asepsie font reculer la mortalité en Europe. Ces progrès médicaux facilitent aussi la pénétration européenne à l’intérieur du continent africain, jusque-là redouté pour les fièvres tropicales.'
+            ]
+          },
+          {
+            numero: 'D.',
+            titre: 'L’alliance décisive entre laboratoire, ingénieur et brevet',
+            contenu: [
+              'Désormais, l’innovation ne dépend plus du hasard : elle est planifiée par des équipes d’ingénieurs et de chercheurs salariés par les firmes industrielles. Le dépôt de brevets protège juridiquement les inventions et assure des revenus durables aux entreprises capables de financer la recherche.'
+            ]
+          }
+        ],
+        chronologie: [
+          { annee: '1856', evenement: 'Procédé Bessemer : fabrication industrielle et peu coûteuse de l’acier.' },
+          { annee: '1859', evenement: 'Premier forage pétrolier commercial aux États-Unis (Pennsylvanie).' },
+          { annee: '1869', evenement: 'Inauguration du canal de Suez et mise au point de la dynamo de Gramme.' },
+          { annee: '1876', evenement: 'Invention du téléphone par Alexander Graham Bell.' },
+          { annee: '1879', evenement: 'Lampe à incandescence pratique mise au point par Thomas Edison.' },
+          { annee: '1885', evenement: 'Vaccin antirabique de Louis Pasteur et premiers moteurs automobiles (Benz/Daimler).' },
+          { annee: '1895', evenement: 'Découverte des rayons X (Röntgen) et premières projections du cinématographe (frères Lumière).' },
+          { annee: '1903', evenement: 'Premier vol motorisé d’un avion par les frères Wright.' },
+          { annee: '1913', evenement: 'Généralisation du travail à la chaîne dans les usines Ford aux États-Unis.' }
+        ],
+        notions: [
+          { terme: 'Deuxième révolution industrielle', definition: 'Période de 1850 à 1914 marquée par l’électricité, le pétrole, l’acier, la chimie et l’union étroite entre science et industrie.' },
+          { terme: 'Brevet d’invention', definition: 'Titre juridique officiel garantissant à un inventeur ou à une entreprise le monopole temporaire d’exploitation de sa découverte.' }
         ]
       },
       {
-        title: '3. Nouvelles méthodes de production : taylorisme et fordisme',
-        body: [
-          'Pour produire plus vite et à moindre coût, l’ingénieur américain Frederick Taylor met au point l’Organisation Scientifique du Travail (OST) : décomposition des gestes, chronométrage et séparation entre conception et exécution. Henry Ford perfectionne ce système dans ses usines automobiles en introduisant le travail à la chaîne et la standardisation des pièces.'
+        id: 'sec-2',
+        title: 'II. Les profondes mutations économiques et organisationnelles',
+        paragraphs: [
+          'Ces innovations scientifiques déclenchent une transformation radicale de l’économie : on produit plus vite, en plus grande série, dans des entreprises plus vastes, et l’on échange à l’échelle de la planète entière.'
         ],
-        callout: {
-          type: 'info',
-          title: 'Repère méthodologique BFEM',
-          text: 'Dans un sujet sur la 2e révolution industrielle, distinguez toujours les causes scientifiques (laboratoires, brevets) des conséquences économiques (production de masse, baisse des prix, essor des échanges).'
-        }
+        subsections: [
+          {
+            numero: 'A.',
+            titre: 'La révolution des transports et le rétrécissement du monde',
+            contenu: [
+              'Les réseaux ferrés se densifient en Europe, traversent l’Amérique du Nord (premier transcontinental en 1869) et commencent à être construits dans les colonies africaines (comme la ligne Dakar–Saint-Louis inaugurée en 1885 au Sénégal) afin d’acheminer les matières premières vers les ports.',
+              'Sur mer, les grands navires à vapeur à coque d’acier et à hélice remplacent la voile. Le percement des canaux de Suez (1869) et de Panama (1914) raccourcit considérablement les routes maritimes et fait chuter les coûts du fret, permettant l’importation massive de produits agricoles et miniers.'
+            ]
+          },
+          {
+            numero: 'B.',
+            titre: 'L’essor des télécommunications et la mondialisation des échanges',
+            contenu: [
+              'Les câbles télégraphiques sous-marins, le téléphone (Bell, 1876) et la télégraphie sans fil ou TSF (Marconi, fin XIXe siècle) permettent de transmettre en quelques minutes les prix des marchandises, les commandes commerciales et les ordres boursiers d’un continent à l’autre.',
+              'Les économies locales sont désormais reliées à un marché mondial unifié dominé par l’Europe occidentale et les États-Unis, où la concurrence devient de plus en plus vive.'
+            ]
+          },
+          {
+            numero: 'C.',
+            titre: 'De nouvelles méthodes de travail : taylorisme et fordisme',
+            contenu: [
+              'Pour abaisser les coûts et produire en masse, l’ingénieur américain Frederick Winslow Taylor élabore l’Organisation Scientifique du Travail (OST) : chaque tâche est découpée en gestes élémentaires, chronométrés et strictement encadrés, séparant totalement ceux qui conçoivent (ingénieurs) de ceux qui exécutent (ouvriers).',
+              'En 1913, l’industriel Henry Ford applique le taylorisme à l’automobile en y ajoutant la standardisation des pièces et le tapis roulant (travail à la chaîne). Ce système, appelé fordisme, multiplie la productivité et rend des biens comme la Ford T accessibles à un large public, mais rend le travail ouvrier très répétitif et pénible.'
+            ]
+          },
+          {
+            numero: 'D.',
+            titre: 'La concentration des entreprises et la montée du capitalisme financier',
+            contenu: [
+              'Construire une aciérie, une ligne ferroviaire ou une usine chimique demande des capitaux immenses qu’un entrepreneur isolé ne possède plus. Les entreprises familiales se transforment alors en sociétés anonymes (SA) réunissant l’épargne de nombreux actionnaires via la Bourse.',
+              'Les banques d’affaires jouent un rôle central en finançant les géants industriels, qui se regroupent par concentration horizontale (fusion de concurrents) ou verticale (contrôle de toute la filière, de la mine au produit fini) pour former des trusts et des cartels.'
+            ]
+          }
+        ],
+        aBienComprendre: [
+          'Enjeu majeur pour le BFEM : la deuxième révolution industrielle ne concerne pas seulement l’Europe ! En démultipliant la capacité de production des usines européennes, elle crée un besoin pressant de matières premières bon marché (arachide, caoutchouc, coton, minerais) et de nouveaux débouchés commerciaux.',
+          'C’est précisément cette double exigence économique — combinée aux nouveaux moyens de transport (paquebots, chemins de fer) et de médecine (quinine) — qui va accélérer la ruée impérialiste et la colonisation de l’Afrique à partir des années 1880.'
+        ]
       }
+    ],
+    conclusion: {
+      synthese:
+        'Entre 1850 et 1914, la synergie entre découvertes scientifiques, nouvelles énergies (électricité, pétrole), révolution des transports et rationalisation du travail (taylorisme, fordisme) propulse l’Europe occidentale et les États-Unis dans l’ère de la production de masse et du capitalisme financier.',
+      transition:
+        'Cependant, cette croissance spectaculaire bouleverse profondément la société en creusant l’écart entre bourgeoisie et classe ouvrière, tout en poussant les puissances industrielles à se disputer le partage du monde : c’est ce que nous étudierons dans la leçon suivante.'
+    },
+    vocabulaire: [
+      { mot: 'Deuxième révolution industrielle', sens: 'Vague d’industrialisation (1850–1914) fondée sur l’électricité, le pétrole, l’acier, la chimie et la recherche en laboratoire.' },
+      { mot: 'OST (Taylorisme)', sens: 'Organisation Scientifique du Travail théorisée par F. Taylor : division stricte des tâches, chronométrage et séparation conception/exécution.' },
+      { mot: 'Fordisme', sens: 'Méthode industrielle associant le taylorisme, la standardisation des pièces et le travail à la chaîne (tapis roulant).' },
+      { mot: 'Société anonyme (SA)', sens: 'Grande entreprise dont le capital est divisé en actions achetées par de nombreux épargnants en Bourse.' },
+      { mot: 'Concentration industrielle', sens: 'Regroupement d’entreprises (horizontale ou verticale) pour réduire la concurrence et dominer un marché.' },
+      { mot: 'Productivité', sens: 'Quantité de biens produits par travailleur ou par heure de travail.' },
+      { mot: 'TSF', sens: 'Télégraphie Sans Fil (ancêtre de la radio), permettant la communication à distance par ondes électromagnétiques.' },
+      { mot: 'Brevet', sens: 'Titre juridique protégeant une invention industrielle contre la copie non autorisée.' }
+    ],
+    memo: [
+      '1re révolution (charbon, vapeur, textile) → 2e révolution (1850–1914 : électricité, pétrole, acier, chimie).',
+      'Alliance étroite science-industrie : laboratoires, ingénieurs et brevets.',
+      'Révolution des transports (chemins de fer, Suez 1869, Panama 1914) et télécommunications (téléphone, TSF).',
+      'Taylorisme (OST) + fordisme (travail à la chaîne) → production de masse et hausse de la productivité.',
+      'Capitalisme financier : sociétés anonymes (SA), banques d’affaires, trusts et cartels.'
     ],
     exercises: [
       {
         id: 'ex-3e-hist-01-1',
         title: 'Exercice 1 : Comparer les deux révolutions industrielles',
-        prompt: 'Citez deux différences majeures entre la 1re et la 2e révolution industrielle (énergies et rôle de la science).',
-        solution: '1) Énergies : charbon/vapeur pour la 1re ; électricité et pétrole pour la 2e. 2) Science : inventions empiriques au XVIIIe siècle contre recherche scientifique systématique en laboratoire au XIXe.'
+        statement: 'Indiquez deux différences majeures entre la 1re révolution industrielle (XVIIIe siècle) et la 2e révolution industrielle (1850–1914) en vous appuyant sur les sources d’énergie et le rôle de la science.',
+        solution: '1) Sources d’énergie : charbon et vapeur pour la 1re révolution ; électricité et pétrole (en plus du charbon) pour la 2e.\n2) Rôle de la science : la 1re reposait surtout sur des artisans autodidactes, alors que la 2e s’appuie sur la recherche scientifique systématique en laboratoire, les ingénieurs et les brevets.'
       },
       {
         id: 'ex-3e-hist-01-2',
-        title: 'Exercice 2 : Comprendre le taylorisme',
-        prompt: 'Expliquez en deux phrases le principe de l’OST et ses effets sur la production.',
-        solution: 'L’OST divise le travail en tâches simples et chronométrées afin d’éliminer les gestes inutiles. Elle augmente fortement la productivité et abaisse le coût unitaire des objets.'
+        title: 'Exercice 2 : Distinguer taylorisme et fordisme',
+        statement: 'Expliquez clairement la différence et le lien entre le taylorisme (OST) et le fordisme.',
+        solution: 'Le taylorisme (F. Taylor) organise le travail de manière scientifique en découpant les tâches en gestes simples et chronométrés. Le fordisme (H. Ford, 1913) reprend ces principes et y ajoute le travail à la chaîne (tapis roulant) ainsi que la standardisation des pièces pour produire en masse à bas coût.'
       },
       {
         id: 'ex-3e-hist-01-3',
-        title: 'Exercice 3 : Transports et échanges',
-        prompt: 'Pourquoi l’ouverture du canal de Suez en 1869 a-t-elle bouleversé le commerce mondial ?',
-        solution: 'Elle a évité le contournement de toute l’Afrique par le cap de Bonne-Espérance, raccourcissant de plusieurs semaines la route maritime entre l’Europe et l’Asie.'
+        title: 'Exercice 3 : Transports et ouverture sur l’Afrique',
+        statement: 'Pourquoi l’ouverture du canal de Suez (1869) et la construction de chemins de fer en Afrique (ex. Dakar–Saint-Louis en 1885) sont-elles liées aux mutations économiques du XIXe siècle ?',
+        solution: 'Le canal de Suez raccourcit considérablement la route maritime entre l’Europe et l’Asie sans contourner l’Afrique. En Afrique, les chemins de fer construits par les puissances européennes servent à évacuer rapidement les matières premières (comme l’arachide au Sénégal) vers les ports d’exportation pour alimenter les usines européennes.'
+      },
+      {
+        id: 'ex-3e-hist-01-4',
+        title: 'Exercice 4 : Question de synthèse type BFEM',
+        statement: 'Expliquez en un paragraphe structuré comment les progrès scientifiques et techniques de 1850–1914 ont préparé l’expansion coloniale européenne.',
+        solution: 'La 2e révolution industrielle a permis aux usines européennes de produire en masse, créant un besoin urgent de matières premières tropicales et de nouveaux marchés. En parallèle, les progrès des transports (paquebots à vapeur, chemins de fer), des télécommunications (câbles, TSF), de l’armement en acier et de la médecine (quinine contre le paludisme) ont donné aux puissances européennes les moyens techniques de conquérir et d’exploiter l’intérieur du continent africain.'
       }
     ],
     quiz: [
       {
+        id: 'q1',
         question: 'Quelles sont les deux nouvelles sources d’énergie emblématiques de la 2e révolution industrielle ?',
         options: ['Le bois et le vent', 'Le charbon et la tourbe', 'L’électricité et le pétrole', 'L’énergie nucléaire et le gaz'],
         correctIndex: 2,
-        explanation: 'L’électricité et le pétrole caractérisent la deuxième révolution industrielle (1850-1914).'
+        explanation: 'L’électricité et le pétrole caractérisent la deuxième révolution industrielle (1850–1914).'
       },
       {
+        id: 'q2',
         question: 'Qui a théorisé l’Organisation Scientifique du Travail (OST) ?',
-        options: ['Henry Ford', 'Frederick Taylor', 'Thomas Edison', 'Louis Pasteur'],
+        options: ['Henry Ford', 'Frederick Winslow Taylor', 'Thomas Edison', 'Louis Pasteur'],
         correctIndex: 1,
-        explanation: 'Frederick Taylor a conçu l’OST (taylorisme), ensuite combinée à la chaîne de montage par Henry Ford.'
+        explanation: 'Frederick Taylor a conçu l’OST (taylorisme), ensuite combinée au travail à la chaîne par Henry Ford.'
       },
       {
-        question: 'Quel procédé a permis la production de masse de l’acier ?',
+        id: 'q3',
+        question: 'Quel procédé (1856) a permis la production de masse et peu coûteuse de l’acier ?',
         options: ['Le procédé Bessemer', 'La machine à vapeur de Watt', 'Le métier Jacquard', 'La pile Volta'],
         correctIndex: 0,
         explanation: 'Le convertisseur Bessemer (1856) a abaissé le coût et accéléré la fabrication de l’acier.'
       },
       {
-        question: 'Quelle invention a permis de transmettre des messages sans fil ?',
-        options: ['La locomotive', 'La TSF (radiotélégraphie)', 'Le canal de Suez', 'Le haut-fourneau'],
+        id: 'q4',
+        question: 'Quelle invention a permis de transmettre des messages à distance sans câble ?',
+        options: ['La locomotive', 'La TSF (télégraphie sans fil)', 'Le canal de Suez', 'Le haut-fourneau'],
         correctIndex: 1,
-        explanation: 'La TSF (télégraphie sans fil) développée par Marconi a révolutionné les communications maritimes et mondiales.'
+        explanation: 'La TSF développée par Marconi a révolutionné les communications maritimes et mondiales.'
+      },
+      {
+        id: 'q5',
+        question: 'En quelle année le canal de Suez a-t-il été inauguré ?',
+        options: ['1856', '1869', '1885', '1914'],
+        correctIndex: 1,
+        explanation: 'Le canal de Suez a été inauguré en 1869 (et celui de Panama en 1914).'
+      },
+      {
+        id: 'q6',
+        question: 'Qu’apporte concrètement le fordisme en plus du taylorisme ?',
+        options: ['Le travail artisanal', 'Le travail à la chaîne (tapis roulant) et la standardisation', 'La suppression des usines', 'Le charbon de bois'],
+        correctIndex: 1,
+        explanation: 'Henry Ford introduit en 1913 le travail à la chaîne et la standardisation des pièces.'
+      },
+      {
+        id: 'q7',
+        question: 'Quel savant français a découvert le vaccin contre la rage en 1885 ?',
+        options: ['Robert Koch', 'Louis Pasteur', 'Wilhelm Röntgen', 'Zénobe Gramme'],
+        correctIndex: 1,
+        explanation: 'Louis Pasteur a mis au point le vaccin antirabique en 1885 et démontré le rôle des microbes.'
+      },
+      {
+        id: 'q8',
+        question: 'Quelle ligne ferroviaire est inaugurée au Sénégal dès 1885 ?',
+        options: ['Dakar–Abidjan', 'Dakar–Saint-Louis', 'Thiès–Ziguinchor', 'Saint-Louis–Bamako'],
+        correctIndex: 1,
+        explanation: 'La ligne Dakar–Saint-Louis (1885) est l’une des plus anciennes voies ferrées d’Afrique de l’Ouest.'
+      },
+      {
+        id: 'q9',
+        question: 'Quelle forme juridique permet de réunir d’immenses capitaux grâce à la vente d’actions en Bourse ?',
+        options: ['L’atelier artisanal', 'La société anonyme (SA)', 'La corporation médiévale', 'Le troc'],
+        correctIndex: 1,
+        explanation: 'Les sociétés anonymes (SA) financent les grandes infrastructures et usines grâce aux actionnaires.'
+      },
+      {
+        id: 'q10',
+        question: 'Quel médicament a facilité la pénétration européenne à l’intérieur de l’Afrique au XIXe siècle ?',
+        options: ['La pénicilline', 'La quinine (contre le paludisme)', 'L’insuline', 'La vitamine C'],
+        correctIndex: 1,
+        explanation: 'L’extraction industrielle de la quinine a permis de lutter contre le paludisme.'
       }
     ],
     lexicon: [
-      { term: 'Taylorisme', definition: 'Organisation Scientifique du Travail fondée sur la division extrême et le chronométrage des tâches.' },
-      { term: 'Fordisme', definition: 'Système combinant travail à la chaîne, standardisation et hausse relative des salaires pour stimuler la consommation.' },
-      { term: 'Brevet', definition: 'Titre juridique protégeant une invention industrielle contre la copie.' },
-      { term: 'Productivité', definition: 'Quantité produite par travailleur ou par heure de travail.' }
+      { term: 'Taylorisme (OST)', def: 'Organisation Scientifique du Travail fondée sur la division extrême et le chronométrage des tâches.' },
+      { term: 'Fordisme', def: 'Système combinant travail à la chaîne, standardisation et production de masse.' },
+      { term: 'Brevet', def: 'Titre juridique protégeant une invention industrielle contre la copie.' },
+      { term: 'Productivité', def: 'Quantité produite par travailleur ou par heure de travail.' }
+    ],
+    flashcards: [
+      { tag: 'Énergies', front: 'Quelles sont les 2 nouvelles énergies phares de la 2e révolution industrielle (1850–1914) ?', back: 'L’électricité (dynamo de Gramme, ampoule d’Edison) et le pétrole (moteur à explosion et Diesel).' },
+      { tag: 'Dates clés', front: 'Que se passe-t-il en 1856, 1869 et 1885 ?', back: '1856 : acier Bessemer ; 1869 : canal de Suez & dynamo ; 1885 : vaccin de Pasteur, moteur automobile et chemin de fer Dakar–Saint-Louis.' },
+      { tag: 'Organisation', front: 'Quelle est la différence entre taylorisme et fordisme ?', back: 'Taylorisme = division et chronométrage des tâches (OST) ; Fordisme = taylorisme + travail à la chaîne (tapis roulant) et standardisation.' },
+      { tag: 'Capitalisme', front: 'Pourquoi les entreprises familiales deviennent-elles des sociétés anonymes (SA) ?', back: 'Parce que les aciéries, usines chimiques et chemins de fer exigent des capitaux colossaux réunis par actions en Bourse et par les banques d’affaires.' },
+      { tag: 'Lien Afrique', front: 'Quel est le lien entre la 2e révolution industrielle et la colonisation de l’Afrique ?', back: 'Besoin de matières premières (arachide, caoutchouc, minerais) + débouchés commerciaux, facilités par les paquebots, chemins de fer et la quinine.' },
+      { tag: 'Télécoms', front: 'Quelles inventions accélèrent la mondialisation des échanges au XIXe siècle ?', back: 'Les câbles télégraphiques sous-marins, le téléphone (Bell, 1876) et la TSF (Marconi).' }
     ]
   },
   {

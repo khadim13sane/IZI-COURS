@@ -344,6 +344,141 @@ function renderErreursFrequentes(erreurs) {
   });
 }
 
+function renderChronologieBox(items) {
+  if (!Array.isArray(items) || !items.length) return '';
+  const bodyHtml = `
+    <ul class="ped-timeline">
+      ${items
+        .map((it) => {
+          const annee = it.annee || it.date || '';
+          const ev = it.evenement || it.event || it.texte || '';
+          return `<li><strong class="ped-timeline-year">${escapeHtml(annee)}</strong><span>${formatMathInline(ev)}</span></li>`;
+        })
+        .join('')}
+    </ul>
+  `;
+  return renderPedagogicalBox({ type: 'chronologie', label: 'REPÈRES CHRONOLOGIQUES', bodyHtml });
+}
+
+function renderNotionsBox(items) {
+  if (!Array.isArray(items) || !items.length) return '';
+  const bodyHtml = `
+    <dl class="ped-notions-list">
+      ${items
+        .map((n) => {
+          const term = n.terme || n.mot || n.term || '';
+          const def = n.definition || n.sens || n.def || '';
+          return `<div class="ped-notion-item"><dt>${escapeHtml(term)}</dt><dd>${formatMathInline(def)}</dd></div>`;
+        })
+        .join('')}
+    </dl>
+  `;
+  return renderPedagogicalBox({ type: 'notion', label: 'NOTIONS CLÉS', bodyHtml });
+}
+
+function renderComprendreBox(value) {
+  if (!value) return '';
+  const items = Array.isArray(value) ? value.filter(Boolean) : [String(value)];
+  if (!items.length) return '';
+  return renderPedagogicalBox({
+    type: 'comprendre',
+    label: 'À BIEN COMPRENDRE',
+    title: 'Enjeu clé pour le BFEM / BAC',
+    bodyHtml: `<div class="stack-sm">${items.map((p) => `<p style="margin:0;">${formatMathInline(p)}</p>`).join('')}</div>`
+  });
+}
+
+function renderIntroductionAndProblematique(lesson) {
+  const introItems = Array.isArray(lesson.introduction)
+    ? lesson.introduction.filter(Boolean)
+    : lesson.introduction
+      ? [String(lesson.introduction)]
+      : [];
+  const prob = lesson.problematique ? String(lesson.problematique).trim() : '';
+  if (!introItems.length && !prob) return '';
+
+  return `
+    ${
+      introItems.length
+        ? `<section class="lesson-section" id="bloc-introduction">
+            <h2 class="cluster" style="gap:0.5rem;">${renderIcon('book', { size: 21 })} <span>Introduction</span></h2>
+            <div class="stack-sm lesson-prose" style="margin-top:0.75rem;">
+              ${introItems.map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
+            </div>
+          </section>`
+        : ''
+    }
+    ${
+      prob
+        ? `<section class="lesson-section" id="bloc-problematique" style="padding-top:0.4rem;">
+            ${renderPedagogicalBox({
+              type: 'problematique',
+              label: 'PROBLÉMATIQUE',
+              title: 'Question directrice de la leçon',
+              bodyHtml: `<p class="ped-problematique-text">${formatMathInline(prob)}</p>`
+            })}
+          </section>`
+        : ''
+    }
+  `;
+}
+
+function renderConclusionBlock(lesson) {
+  if (!lesson.conclusion) return '';
+  const isObj = typeof lesson.conclusion === 'object' && !Array.isArray(lesson.conclusion);
+  const synthese = isObj
+    ? Array.isArray(lesson.conclusion.synthese)
+      ? lesson.conclusion.synthese
+      : [lesson.conclusion.synthese].filter(Boolean)
+    : Array.isArray(lesson.conclusion)
+      ? lesson.conclusion
+      : [String(lesson.conclusion)];
+  const transition = isObj && lesson.conclusion.transition ? String(lesson.conclusion.transition) : '';
+  if (!synthese.length && !transition) return '';
+
+  return `
+    <section class="lesson-section" id="bloc-conclusion">
+      <h2 class="cluster" style="gap:0.5rem;">${renderIcon('compass', { size: 21 })} <span>Conclusion</span></h2>
+      <div class="lesson-conclusion-card stack-sm" style="margin-top:0.75rem;">
+        ${synthese.map((p) => `<p style="margin:0;">${formatMathInline(p)}</p>`).join('')}
+        ${transition ? `<p class="lesson-transition-line"><strong>Transition :</strong> ${formatMathInline(transition)}</p>` : ''}
+      </div>
+    </section>
+  `;
+}
+
+function renderVocabulaireTableBlock(lesson) {
+  const rows = Array.isArray(lesson.vocabulaire) ? lesson.vocabulaire.filter((r) => r && (r.mot || r.term)) : [];
+  if (!rows.length) return '';
+  return `
+    <section class="lesson-section" id="bloc-vocabulaire">
+      <h2 class="cluster" style="gap:0.5rem;">${renderIcon('books', { size: 21 })} <span>Vocabulaire essentiel</span></h2>
+      <div class="table-wrap" style="margin-top:0.8rem;">
+        <table class="data-table vocab-table">
+          <thead>
+            <tr>
+              <th scope="col" style="width:28%;">Mot / Notion</th>
+              <th scope="col">Sens / Définition</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                (r) => `
+              <tr>
+                <td><strong>${escapeHtml(r.mot || r.term)}</strong></td>
+                <td>${formatMathInline(r.sens || r.def || r.definition || '')}</td>
+              </tr>
+            `
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  `;
+}
+
 function renderSubsectionsHtml(sec) {
   const subs = Array.isArray(sec.subsections) ? sec.subsections : [];
   if (!subs.length) return '';
@@ -378,6 +513,9 @@ function renderSubsectionsHtml(sec) {
               ${renderExempleResolu(sub.exempleResolu)}
               ${(Array.isArray(sub.exemplesResolus) ? sub.exemplesResolus : []).map((ex) => renderExempleResolu(ex)).join('')}
               ${renderMethodeBox(sub.methode)}
+              ${renderChronologieBox(sub.chronologie)}
+              ${renderNotionsBox(sub.notions)}
+              ${renderComprendreBox(sub.aBienComprendre)}
               ${renderRemarqueBox(sub.remarque)}
               ${renderErreursFrequentes(sub.erreursFrequentes ?? sub.attention)}
               ${(sub.callouts || []).map((c) => renderCalloutBox(c)).join('')}
@@ -421,12 +559,16 @@ export function renderLessonView(store, lessonId) {
   const totalSubjectChapters = subjectLessons.length || 1;
   const nextLesson = chapterPos >= 0 && chapterPos + 1 < subjectLessons.length ? subjectLessons[chapterPos + 1] : null;
 
+  const isHumanitiesTemplate = Boolean(
+    lesson.template === 'humanities' || lesson.introduction || lesson.problematique || lesson.conclusion || lesson.vocabulaire?.length
+  );
   const hasDiagnostic = Array.isArray(lesson.diagnosticQuiz) && lesson.diagnosticQuiz.length > 0;
   const sectionTocItems = [];
-  (lesson.sections || []).forEach((sec) => {
-    sectionTocItems.push({ id: sec.id, label: sec.title, level: 1 });
+  (lesson.sections || []).forEach((sec, secIdx) => {
+    const secId = sec.id || `sec-${secIdx + 1}`;
+    sectionTocItems.push({ id: secId, label: sec.title, level: 1 });
     (sec.subsections || []).forEach((sub, subIdx) => {
-      const subId = sub.id || `${sec.id}-sub-${subIdx + 1}`;
+      const subId = sub.id || `${secId}-sub-${subIdx + 1}`;
       const num = sub.numero ? `${String(sub.numero).trim()} ` : '';
       const subTitle = String(sub.titre || sub.title || `Partie ${subIdx + 1}`).trim();
       sectionTocItems.push({ id: subId, label: `${num}${subTitle}`, level: 2 });
@@ -434,9 +576,13 @@ export function renderLessonView(store, lessonId) {
   });
 
   const tocItems = [
-    { id: 'bloc-objectifs', label: 'Objectifs & prérequis', level: 1 },
+    { id: 'bloc-objectifs', label: isHumanitiesTemplate ? 'Ce que tu vas apprendre' : 'Objectifs & prérequis', level: 1 },
+    ...(lesson.introduction ? [{ id: 'bloc-introduction', label: 'Introduction', level: 1 }] : []),
+    ...(lesson.problematique ? [{ id: 'bloc-problematique', label: 'Problématique', level: 1 }] : []),
     ...(hasDiagnostic ? [{ id: 'bloc-diagnostic', label: 'Petit test de départ', level: 1 }] : []),
     ...sectionTocItems,
+    ...(lesson.conclusion ? [{ id: 'bloc-conclusion', label: 'Conclusion', level: 1 }] : []),
+    ...(lesson.vocabulaire?.length ? [{ id: 'bloc-vocabulaire', label: 'Vocabulaire', level: 1 }] : []),
     ...(lesson.quiz?.length ? [{ id: 'bloc-quiz', label: 'Quiz d’auto-évaluation', level: 1 }] : []),
     ...(lesson.exercises?.length ? [{ id: 'bloc-exercices', label: 'Exercices corrigés', level: 1 }] : []),
     { id: 'bloc-memo', label: 'Fiche mémo & lexique', level: 1 },
@@ -547,6 +693,7 @@ export function renderLessonView(store, lessonId) {
                 <a href="#/td/${encodeURIComponent(lesson.id)}" class="btn btn-outline btn-sm" id="lesson-open-td-btn">TD imprimable</a>
                 <a href="#/assistant?lecon=${encodeURIComponent(lesson.id)}" class="btn btn-outline btn-sm" id="lesson-ask-assistant-btn">Demander à l’assistant</a>
                 <a href="#bloc-flashcards" class="btn btn-soft btn-sm" data-toc-target="bloc-flashcards">Flashcards · Révision Express</a>
+                ${nextLesson ? `<a href="#/lecon/${encodeURIComponent(nextLesson.id)}" class="btn btn-outline btn-sm">Leçon suivante →</a>` : ''}
               </div>
             </header>
 
@@ -562,33 +709,46 @@ export function renderLessonView(store, lessonId) {
             }
 
             <section class="lesson-section" id="bloc-objectifs">
-              <h2 class="cluster" style="gap:0.5rem;">${renderIcon('target', { size: 22 })} <span>Objectifs &amp; Prérequis</span></h2>
-              <div class="grid grid-2" style="margin-top:0.85rem;">
-                <div class="card card-lavender">
-                  <h3>À la fin de cette leçon, je sais :</h3>
-                  <ul style="margin:0;padding-left:1.2rem;">
-                    ${(lesson.objectives || ['Comprendre les notions clés du chapitre.'])
-                      .map((o) => `<li>${formatMathInline(o)}</li>`)
-                      .join('')}
-                  </ul>
-                </div>
-                <div class="card card-lavender">
-                  <h3>Prérequis conseillés :</h3>
-                  <ul style="margin:0;padding-left:1.2rem;">
-                    ${(lesson.prerequisites || ['Notions du niveau précédent.'])
-                      .map((p) => `<li>${formatMathInline(p)}</li>`)
-                      .join('')}
-                  </ul>
-                </div>
-              </div>
+              ${
+                isHumanitiesTemplate
+                  ? `<div class="card card-lavender">
+                      <h2 class="cluster" style="gap:0.5rem;margin-top:0;">${renderIcon('target', { size: 21 })} <span>Ce que tu vas apprendre</span></h2>
+                      <ul style="margin:0.5rem 0 0;padding-left:1.25rem;">
+                        ${(lesson.objectives || ['Comprendre les enjeux clés de la leçon.'])
+                          .map((o) => `<li>${formatMathInline(o)}</li>`)
+                          .join('')}
+                      </ul>
+                    </div>`
+                  : `<h2 class="cluster" style="gap:0.5rem;">${renderIcon('target', { size: 22 })} <span>Objectifs &amp; Prérequis</span></h2>
+                    <div class="grid grid-2" style="margin-top:0.85rem;">
+                      <div class="card card-lavender">
+                        <h3>À la fin de cette leçon, je sais :</h3>
+                        <ul style="margin:0;padding-left:1.2rem;">
+                          ${(lesson.objectives || ['Comprendre les notions clés du chapitre.'])
+                            .map((o) => `<li>${formatMathInline(o)}</li>`)
+                            .join('')}
+                        </ul>
+                      </div>
+                      <div class="card card-lavender">
+                        <h3>Prérequis conseillés :</h3>
+                        <ul style="margin:0;padding-left:1.2rem;">
+                          ${(lesson.prerequisites || ['Notions du niveau précédent.'])
+                            .map((p) => `<li>${formatMathInline(p)}</li>`)
+                            .join('')}
+                        </ul>
+                      </div>
+                    </div>`
+              }
             </section>
+
+            ${renderIntroductionAndProblematique(lesson)}
 
             ${renderDiagnosticQuizBlock(lesson)}
 
             ${(lesson.sections || [])
               .map(
-                (sec) => `
-              <section class="lesson-section" id="${escapeHtml(sec.id)}">
+                (sec, secIdx) => `
+              <section class="lesson-section" id="${escapeHtml(sec.id || `sec-${secIdx + 1}`)}">
                 <h2>${escapeHtml(sec.title)}</h2>
                 ${
                   sec.video?.url
@@ -614,7 +774,7 @@ export function renderLessonView(store, lessonId) {
                     : ''
                 }
                 <div class="stack-sm" style="margin-top:0.75rem;">
-                  ${(sec.paragraphs || []).map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
+                  ${(sec.paragraphs || sec.body || []).map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
                 </div>
                 ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}
@@ -634,12 +794,19 @@ export function renderLessonView(store, lessonId) {
                       </div>`
                     : ''
                 }
-                ${renderSubsectionsHtml(sec)}
-                ${(sec.callouts || []).map((c) => renderCalloutBox(c)).join('')}
+                ${renderSubsectionsHtml({ ...sec, id: sec.id || `sec-${secIdx + 1}` })}
+                ${renderChronologieBox(sec.chronologie)}
+                ${renderNotionsBox(sec.notions)}
+                ${renderComprendreBox(sec.aBienComprendre)}
+                ${(sec.callouts || (sec.callout ? [sec.callout] : [])).map((c) => renderCalloutBox(c)).join('')}
               </section>
             `
               )
               .join('')}
+
+            ${renderConclusionBlock(lesson)}
+
+            ${renderVocabulaireTableBlock(lesson)}
 
             ${
               lesson.quiz?.length

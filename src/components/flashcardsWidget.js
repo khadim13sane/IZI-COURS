@@ -17,6 +17,19 @@ export function buildFlashcardsForLesson(lesson) {
 
   const cards = [];
 
+  (lesson.vocabulaire || []).forEach((entry, idx) => {
+    const mot = entry.mot || entry.term || '';
+    const sens = entry.sens || entry.def || entry.definition || '';
+    if (mot && sens) {
+      cards.push({
+        id: `voc-${idx}`,
+        tag: 'Vocabulaire',
+        front: `Définis la notion : « ${mot} »`,
+        back: sens
+      });
+    }
+  });
+
   (lesson.lexicon || []).forEach((entry, idx) => {
     const def = entry.def || entry.definition || '';
     if (entry.term && def) {

@@ -17,7 +17,11 @@ const DEFAULT_LABELS = {
   demonstration: 'DÉMONSTRATION',
   methode: 'MÉTHODE',
   exemple: 'EXEMPLE RÉSOLU',
-  attention: 'ATTENTION'
+  attention: 'ATTENTION',
+  chronologie: 'REPÈRES CHRONOLOGIQUES',
+  notion: 'NOTIONS CLÉS',
+  comprendre: 'À BIEN COMPRENDRE',
+  problematique: 'PROBLÉMATIQUE'
 };
 
 function resolveVariant(type) {
@@ -25,6 +29,10 @@ function resolveVariant(type) {
   if (key === 'methode') return 'methode';
   if (key === 'exemple') return 'exemple';
   if (key === 'attention' || key === 'piege') return 'attention';
+  if (key === 'chronologie') return 'chronologie';
+  if (key === 'notion') return 'notion';
+  if (key === 'comprendre') return 'comprendre';
+  if (key === 'problematique') return 'problematique';
   return 'regle';
 }
 
