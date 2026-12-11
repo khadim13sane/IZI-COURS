@@ -301,7 +301,14 @@ export function renderAnnalesReader(paperId) {
           }
         )}
 
-        <!-- Zone A : Barre supérieure & outils de lecture (sticky) -->
+        <!-- Pastille flottante discrète du chrono (uniquement quand Mode Examen est actif) -->
+        <div class="ar-floating-chrono" id="ar-floating-chrono" hidden role="status" aria-live="off">
+          <span class="ar-floating-chrono-icon">${renderIcon('clock', { size: 14 })}</span>
+          <span class="ar-floating-chrono-time" id="ar-floating-chrono-time">${formatChrono((paper.durationMinutes || 120) * 60)}</span>
+          <button type="button" class="ar-floating-chrono-btn" id="ar-floating-chrono-pause" aria-label="Mettre en pause ou reprendre le chrono">Pause</button>
+        </div>
+
+        <!-- Zone A : Barre supérieure & outils de lecture (statique en haut du sujet) -->
         <div class="ar-sticky-bar" id="ar-sticky-bar">
           <div class="ar-session-nav">
             <a href="#/annales" class="btn btn-outline btn-sm">
@@ -535,21 +542,34 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   });
 
-  // Chrono Mode Examen (compte à rebours pause / reset)
+  // Chrono Mode Examen (compte à rebours pause / reset + pastille flottante discrète)
   const totalSec = Number(root.dataset.durationSec) || 7200;
   let remainingSec = totalSec;
   let running = false;
   const chronoBtn = root.querySelector('#ar-chrono-toggle');
   const chronoLabel = root.querySelector('#ar-chrono-label');
   const chronoReset = root.querySelector('#ar-chrono-reset');
+  const floatingChrono = root.querySelector('#ar-floating-chrono');
+  const floatingTime = root.querySelector('#ar-floating-chrono-time');
+  const floatingPause = root.querySelector('#ar-floating-chrono-pause');
 
   const syncChronoLabel = () => {
+    const formatted = formatChrono(remainingSec);
     if (chronoLabel) {
-      chronoLabel.textContent = running ? `Pause · ${formatChrono(remainingSec)}` : `Reprendre · ${formatChrono(remainingSec)}`;
+      chronoLabel.textContent = running ? `Pause · ${formatted}` : `Reprendre · ${formatted}`;
+    }
+    if (floatingTime) {
+      floatingTime.textContent = formatted;
+    }
+    if (floatingPause) {
+      floatingPause.textContent = running ? 'Pause' : 'Reprendre';
+    }
+    if (floatingChrono) {
+      floatingChrono.classList.toggle('is-warning', remainingSec > 0 && remainingSec <= 300);
     }
   };
 
-  chronoBtn?.addEventListener('click', () => {
+  const toggleChrono = () => {
     if (running) {
       clearAnnaleExamTimer();
       running = false;
@@ -558,6 +578,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     }
     running = true;
     if (chronoReset) chronoReset.hidden = false;
+    if (floatingChrono) floatingChrono.hidden = false;
     syncChronoLabel();
     activeAnnaleTimerId = window.setInterval(() => {
       if (!document.body.contains(root)) {
@@ -572,16 +593,21 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       if (remainingSec <= 0) {
         clearAnnaleExamTimer();
         running = false;
+        syncChronoLabel();
         showToast('Temps écoulé ! Tu peux maintenant débloquer le corrigé.');
       }
     }, 1000);
-  });
+  };
+
+  chronoBtn?.addEventListener('click', toggleChrono);
+  floatingPause?.addEventListener('click', toggleChrono);
 
   chronoReset?.addEventListener('click', () => {
     clearAnnaleExamTimer();
     running = false;
     remainingSec = totalSec;
     chronoReset.hidden = true;
+    if (floatingChrono) floatingChrono.hidden = true;
     const durShort = formatChrono(totalSec).slice(0, 5).replace(':', 'h');
     if (chronoLabel) chronoLabel.textContent = `Mode Examen (${durShort})`;
   });
