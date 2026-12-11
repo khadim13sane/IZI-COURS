@@ -42,7 +42,7 @@ const FOOTER_COLUMNS = [
       { label: 'TD & Exercices corrigés', href: '#/td/6eme-maths-01-nombres-decimaux' },
       { label: 'Quiz interactifs', href: '#/recherche?cat=quiz' },
       { label: 'Méthodo & Dissertations', href: '#/methodo' },
-      { label: 'Assistant Daraji (IA)', href: '#/assistant' },
+      { label: 'Assistant Daradji (IA)', href: '#/assistant' },
       { label: 'Espace Prof · Devoirs', href: '#/prof' }
     ]
   },

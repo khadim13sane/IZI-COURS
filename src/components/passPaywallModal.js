@@ -26,7 +26,7 @@ function renderPaywallInner() {
         </div>
 
         <ul class="pricing-features" style="margin:0;">
-          <li>Assistant Daraji IA (explications étape par étape en français et wolof)</li>
+          <li>Assistant Daradji IA (explications étape par étape en français et wolof)</li>
           <li>Tous les corrigés détaillés de TD (6ème → Terminale)</li>
           <li>Toutes les annales BFEM &amp; BAC 2020–2025 + zéro publicité</li>
         </ul>

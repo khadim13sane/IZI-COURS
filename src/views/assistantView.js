@@ -85,7 +85,7 @@ export function renderAssistantPageView(store, params = {}) {
           <div class="cluster" style="justify-content:center;">
             <span class="badge badge-coral">${renderIcon('lock', { size: 14 })} Réservé au Pass Daraji</span>
           </div>
-          <h1 style="margin:0;">Assistant Daraji (Coach IA)</h1>
+          <h1 style="margin:0;">Assistant Daradji (Coach IA)</h1>
           <p class="muted" style="margin:0;line-height:1.6;">
             Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> par Wave ou Orange Money) pour débloquer l’Assistant IA (explications étape par étape en français et wolof, photo d’exercice) et tous les corrigés de TD.
           </p>
@@ -173,7 +173,7 @@ export function renderAssistantPageView(store, params = {}) {
                   ${renderIcon('sparkles', { size: 18 })}
                 </div>
                 <div style="min-width:0;">
-                  <strong class="assistant-kora-name">Assistant Daraji</strong>
+                  <strong class="assistant-kora-name">Assistant Daradji</strong>
                   <div class="assistant-kora-sub">Ton tuteur d’étude IA</div>
                 </div>
               </div>

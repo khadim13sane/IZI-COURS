@@ -332,7 +332,7 @@ function renderApp() {
   bindHeaderEvents(root, store, navigate);
   root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {
     if (!hasActivePass()) {
-      openPassPaywallModal({ feature: 'l’Assistant IA Daraji' });
+      openPassPaywallModal({ feature: 'l’Assistant Daradji' });
       return;
     }
     const queryParts = [];

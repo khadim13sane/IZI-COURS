@@ -416,7 +416,7 @@ export function renderHomeView(store) {
               <li>Tous les exercices et TD corrigés pas à pas</li>
               <li>Quiz complets illimités (15 questions + suivi)</li>
               <li>Toutes les annales BFEM &amp; Bac (2020–2025)</li>
-              <li>Assistant d’étude Daraji illimité</li>
+              <li>Assistant d’étude Daradji illimité</li>
               <li>Téléchargement hors-ligne illimité</li>
             </ul>
 

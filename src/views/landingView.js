@@ -37,10 +37,10 @@ export function renderLandingView(store) {
         type="button"
         id="ld-ai-fab"
         class="ld-ai-fab"
-        aria-label="Ouvrir l’Assistant Daraji · IA"
-        title="Assistant Daraji · IA"
+        aria-label="Ouvrir l’Assistant Daradji · IA"
+        title="Assistant Daradji · IA"
       >
-        <span class="ld-ai-fab-tooltip" aria-hidden="true">Assistant Daraji · IA</span>
+        <span class="ld-ai-fab-tooltip" aria-hidden="true">Assistant Daradji · IA</span>
         ${renderDarajiLogoSvg(44)}
         <span class="ld-ai-fab-dot" aria-hidden="true">IA</span>
       </button>
@@ -56,7 +56,7 @@ export function bindLandingView(container) {
 
   container.querySelector('#ld-ai-fab')?.addEventListener('click', () => {
     if (!hasActivePass()) {
-      openPassPaywallModal({ feature: 'l’Assistant IA Daraji' });
+      openPassPaywallModal({ feature: 'l’Assistant Daradji' });
       return;
     }
     window.location.hash = '#/assistant';

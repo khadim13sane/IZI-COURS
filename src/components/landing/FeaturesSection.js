@@ -25,7 +25,7 @@ const FEATURES = [
     iconTone: 'gold',
     badge: 'Français & Wolof',
     badgeVariant: 'gold',
-    title: 'Assistant Daraji (Coach IA)',
+    title: 'Assistant Daradji (Coach IA)',
     description:
       'Bloqué sur un exercice ? Prends une photo ou pose ta question : l’assistant t’explique la méthode étape par étape, en français clair ou en wolof.'
   },

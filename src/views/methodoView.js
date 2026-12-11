@@ -412,7 +412,7 @@ function renderAnnaleDetailCard(item, classMeta) {
           }
           <button type="button" id="annale-diss-ai-btn" class="btn btn-soft btn-sm">
             ${renderIcon('sparkles', { size: 15 })}
-            <span>Faire évaluer mon plan par l’Assistant Daraji</span>
+            <span>Faire évaluer mon plan par l’Assistant Daradji</span>
           </button>
         </div>
       </article>

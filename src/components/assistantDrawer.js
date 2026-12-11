@@ -88,7 +88,7 @@ export function generateAssistantReply(question, store, ctx, { coachMode = true,
 
   return coachMode
     ? `Mode Coach actif (${ctx.className}) : pose-moi une question sur un chapitre ou clique sur une action rapide ci-dessous, je te guiderai étape par étape.`
-    : `Assistant Daraji (${ctx.className}) prêt : ouvre une leçon pour obtenir une aide ciblée sur ton chapitre.`;
+    : `Assistant Daradji (${ctx.className}) prêt : ouvre une leçon pour obtenir une aide ciblée sur ton chapitre.`;
 }
 
 export function renderMessageBubble(msg) {

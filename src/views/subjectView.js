@@ -58,6 +58,7 @@ import {
   LESSONS_TLE_PC_PLAN
 } from '../data/curriculumTracker.js';
 import { escapeHtml } from '../utils/dom.js';
+import { formatMathInline } from '../utils/mathFormat.js';
 
 const WEEKLY_HOURS_BY_SUBJECT = {
   mathematiques: '5 h par semaine',
@@ -102,7 +103,7 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
 
   const lesson = item.lessonId ? store.getLessonById(item.lessonId) : null;
   const subtitle = lesson?.description || item.part || '';
-  const quizCount = lesson?.quiz?.length || 0;
+  const quizCount = Array.isArray(lesson?.quiz) ? lesson.quiz.filter((q) => q && q.question).length : 0;
 
   return `
     <article class="subject-lesson-row" ${item.lessonId ? `data-lesson-href="#/lecon/${encodeURIComponent(item.lessonId)}"` : ''}>
@@ -114,7 +115,7 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
               <strong class="subject-lesson-title">${escapeHtml(item.title)}</strong>
               <span class="badge badge-indigo" style="font-size:0.74rem;">${escapeHtml(item.duration)}</span>
             </div>
-            ${subtitle ? `<p class="subject-lesson-sub">${escapeHtml(subtitle)}</p>` : ''}
+            ${subtitle ? `<p class="subject-lesson-sub">${formatMathInline(subtitle)}</p>` : ''}
           </div>
         </div>
         <div class="subject-lesson-actions">
@@ -169,7 +170,22 @@ function groupLessonsByPart(planItems, fallbackLessons) {
   return [...groups.entries()];
 }
 
+const OFFICIAL_SKILLS_BY_CLASS_SUBJECT = {
+  '3eme:mathematiques': [
+    'Calculer avec les racines carrées et résoudre x² = a.',
+    'Étudier les applications affines et résoudre équations, inéquations et systèmes.',
+    'Exploiter une série statistique (effectifs cumulés, moyenne, médiane).',
+    'Appliquer le théorème de Thalès, la trigonométrie et les angles inscrits.',
+    'Utiliser les vecteurs, les transformations et le repérage dans le plan.',
+    'Calculer sections, aires et volumes en géométrie dans l’espace.'
+  ]
+};
+
 function collectSubjectSkills(store, classId, subjectId, subj) {
+  const curated = OFFICIAL_SKILLS_BY_CLASS_SUBJECT[`${classId}:${subjectId}`];
+  if (curated && curated.length) {
+    return curated;
+  }
   const lessons = store.getLessonsByFilter({ classId, subjectId });
   const skills = [];
   lessons.forEach((l) => {

@@ -78,12 +78,12 @@ export function renderHeader(store, currentRoute, isOnline) {
           <span class="header-search-icon" aria-hidden="true">
             ${renderIcon('search', { size: 18 })}
           </span>
-          <label for="global-search-input" class="sr-only">Rechercher un cours, un quiz...</label>
+          <label for="global-search-input" class="sr-only">Rechercher...</label>
           <input
             id="global-search-input"
             type="search"
             class="header-search-input"
-            placeholder="Rechercher un cours, un quiz..."
+            placeholder="Rechercher..."
             autocomplete="off"
           />
           <button type="submit" class="header-search-submit" aria-label="Lancer la recherche">OK</button>
@@ -96,11 +96,11 @@ export function renderHeader(store, currentRoute, isOnline) {
             id="header-assistant-btn"
             class="btn btn-soft btn-sm"
             style="white-space:nowrap;"
-            aria-label="Ouvrir l’Assistant Daraji"
-            title="Assistant Daraji — Ton tuteur d’étude IA"
+            aria-label="Ouvrir l’Assistant Daradji"
+            title="Assistant Daradji — Ton tuteur d’étude IA"
           >
             ${renderIcon('sparkles', { size: 16 })}
-            <span class="assistant-btn-label">Assistant Daraji</span>
+            <span class="assistant-btn-label">Assistant Daradji</span>
           </button>
           <button
             type="button"

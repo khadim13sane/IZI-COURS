@@ -92,7 +92,8 @@ export function renderQuizWidget(lesson, savedScore, store = null) {
     return `<p class="muted">Aucun quiz d’auto-évaluation n’est encore associé à cette fiche.</p>`;
   }
 
-  const quickPool = buildQuestionPool(lesson, store, 5);
+  const quickCount = baseQuestions.length;
+  const quickPool = buildQuestionPool(lesson, store, quickCount);
   const fullPool = buildQuestionPool(lesson, store, 15);
   const bestScore = savedScore?.bestScore ?? savedScore?.score;
   const bestTotal = savedScore?.bestTotal ?? savedScore?.total;
@@ -146,7 +147,8 @@ export function bindQuizWidget(container, lesson, store) {
   if (!widget || !lesson.quiz?.length) return;
 
   let currentMode = 'quick';
-  let activeQuestions = buildQuestionPool(lesson, store, 5);
+  const quickCount = lesson.quiz.length;
+  let activeQuestions = buildQuestionPool(lesson, store, quickCount);
   let answers = new Map();
   let startedAt = Date.now();
 
@@ -180,7 +182,7 @@ export function bindQuizWidget(container, lesson, store) {
 
   const resetSession = (mode) => {
     currentMode = mode;
-    activeQuestions = buildQuestionPool(lesson, store, mode === 'full' ? 15 : 5);
+    activeQuestions = buildQuestionPool(lesson, store, mode === 'full' ? 15 : quickCount);
     answers = new Map();
     startedAt = Date.now();
     if (questionsEl) {
