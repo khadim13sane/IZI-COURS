@@ -1688,7 +1688,6 @@
   border: 1px solid var(--ld-border-subtle);
   border-radius: 16px;
   padding: 14px 10px;
-  text-decoration: none;
   color: var(--ld-navy);
   display: flex;
   flex-direction: column;
@@ -1697,13 +1696,8 @@
   text-align: center;
   gap: 8px;
   box-shadow: 0 4px 12px rgba(13, 36, 77, 0.06);
-  transition: transform 160ms var(--ld-ease-state), box-shadow 160ms ease, border-color 160ms ease;
-}
-
-.ld-subject-tile:hover {
-  transform: translateY(-2px);
-  border-color: var(--ld-terracotta);
-  box-shadow: 0 10px 22px rgba(13, 36, 77, 0.12);
+  cursor: default;
+  user-select: none;
 }
 
 .ld-subject-tile-icon {
