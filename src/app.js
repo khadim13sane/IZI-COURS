@@ -174,11 +174,7 @@ function renderApp() {
   const isLandingRoute = segments.length === 0 && !params.ancre;
 
   if (isLandingRoute) {
-    if (sidebarContext) {
-    mainHtml = renderClassSidebarShell(store, sidebarContext, mainHtml);
-  }
-
-  root.innerHTML = `
+    root.innerHTML = `
       <a href="#main-content" class="skip-link">Aller au contenu principal</a>
       ${renderAdminBar()}
       ${renderLandingView(store)}

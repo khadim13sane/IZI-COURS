@@ -4,8 +4,10 @@
  * - Pass Daraji : Assistant IA Daraji, corrigés détaillés de tous les TD, zéro pub.
  * - Mode Admin : accès total sans restriction.
  */
-import { isAdminMode } from '../views/adminView.js';
+import { isAdminMode, isAdminBypassActive } from '../views/adminView.js';
 import { isCloudPassActive } from './supabase.js';
+
+export { isAdminBypassActive };
 
 export function hasActivePass() {
   return Boolean(isAdminMode() || isCloudPassActive());
