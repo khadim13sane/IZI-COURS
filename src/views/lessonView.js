@@ -96,6 +96,216 @@ function renderPaginationBar(position, currentPage, totalPages, totalItems, page
   `;
 }
 
+function renderDiagnosticQuizBlock(lesson) {
+  const questions = Array.isArray(lesson.diagnosticQuiz)
+    ? lesson.diagnosticQuiz.filter((q) => q && q.question && Array.isArray(q.options) && q.options.length)
+    : [];
+  if (!questions.length) return '';
+
+  return `
+    <section class="lesson-section" id="bloc-diagnostic">
+      <details class="diagnostic-card" id="diagnostic-quiz-details" open>
+        <summary class="diagnostic-summary">
+          <span class="diagnostic-summary-left">
+            <span class="diagnostic-icon-badge" aria-hidden="true">${renderIcon('sparkles', { size: 17 })}</span>
+            <span>
+              <strong class="diagnostic-title">Petit test de départ (${questions.length} question${questions.length > 1 ? 's' : ''} · 1 min)</strong>
+              <span class="diagnostic-subtitle">Vérifie tes bases avant de commencer le chapitre.</span>
+            </span>
+          </span>
+          <span class="diagnostic-summary-right">
+            <span class="badge badge-indigo" id="diagnostic-score-badge" aria-live="polite">0 / ${questions.length}</span>
+          </span>
+        </summary>
+
+        <div class="diagnostic-body" id="diagnostic-quiz-body" data-total="${questions.length}">
+          <div class="diagnostic-questions">
+            ${questions
+              .map(
+                (q, qIdx) => `
+              <div class="diagnostic-q-card" data-diag-index="${qIdx}" data-correct="${Number(q.correctIndex ?? 0)}">
+                <p class="diagnostic-q-text">
+                  <span class="diagnostic-q-num">Q${qIdx + 1}.</span> ${formatMathInline(q.question)}
+                </p>
+                <div class="diagnostic-options" role="group" aria-label="Choix pour la question ${qIdx + 1}">
+                  ${q.options
+                    .map(
+                      (opt, oIdx) => `
+                    <button
+                      type="button"
+                      class="diagnostic-opt-btn"
+                      data-diag-q="${qIdx}"
+                      data-diag-opt="${oIdx}"
+                    >
+                      <span class="diagnostic-opt-letter" aria-hidden="true">${String.fromCharCode(65 + oIdx)}</span>
+                      <span>${formatMathInline(opt)}</span>
+                    </button>
+                  `
+                    )
+                    .join('')}
+                </div>
+                <div class="diagnostic-feedback" id="diag-fb-${qIdx}" hidden></div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+          <div class="diagnostic-footer" id="diagnostic-footer" hidden>
+            <span id="diagnostic-result-msg"></span>
+            <button type="button" class="btn btn-outline btn-sm" id="diagnostic-reset-btn">Recommencer</button>
+          </div>
+        </div>
+      </details>
+    </section>
+  `;
+}
+
+function renderSubsectionFormula(formules) {
+  if (!formules) return '';
+  if (Array.isArray(formules)) {
+    const clean = formules.filter(Boolean);
+    if (!clean.length) return '';
+    return `
+      <div class="formula-box textbook-formula-list" role="region" aria-label="Formules clés">
+        ${clean.map((f) => `<div class="textbook-formula-item">${formatFormulaBox(String(f))}</div>`).join('')}
+      </div>
+    `;
+  }
+  return `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(String(formules))}</div>`;
+}
+
+function renderSubsectionTable(tbl) {
+  if (!tbl || !Array.isArray(tbl.headers) || !Array.isArray(tbl.rows)) return '';
+  return `
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>${tbl.headers.map((h) => `<th scope="col">${formatMathInline(h)}</th>`).join('')}</tr>
+        </thead>
+        <tbody>
+          ${tbl.rows
+            .map((row) => `<tr>${row.map((cell) => `<td>${formatMathInline(cell)}</td>`).join('')}</tr>`)
+            .join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+function renderExempleResolu(ex) {
+  if (!ex) return '';
+  if (typeof ex === 'string') {
+    return `
+      <div class="textbook-box textbook-box--example">
+        <div class="textbook-box-head">${renderIcon('check', { size: 16 })} <span>Exemple résolu pas à pas</span></div>
+        <div class="textbook-box-body">${formatExerciseContent(ex)}</div>
+      </div>
+    `;
+  }
+  const title = ex.titre || ex.title || 'Exemple résolu pas à pas';
+  const steps = Array.isArray(ex.etapes) ? ex.etapes : Array.isArray(ex.steps) ? ex.steps : [];
+  return `
+    <div class="textbook-box textbook-box--example">
+      <div class="textbook-box-head">${renderIcon('check', { size: 16 })} <span>${escapeHtml(title)}</span></div>
+      <div class="textbook-box-body stack-sm">
+        ${ex.enonce ? `<p class="textbook-example-enonce"><strong>Énoncé :</strong> ${formatMathInline(ex.enonce)}</p>` : ''}
+        ${
+          steps.length
+            ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>`
+            : ''
+        }
+        ${ex.solution ? `<div><strong>Solution :</strong> ${formatExerciseContent(ex.solution)}</div>` : ''}
+        ${ex.conclusion ? `<p class="textbook-example-conclusion"><strong>Conclusion :</strong> ${formatMathInline(ex.conclusion)}</p>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderMethodeBox(methode) {
+  if (!methode) return '';
+  if (typeof methode === 'string') {
+    return `
+      <div class="textbook-box textbook-box--method">
+        <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>Méthode</span></div>
+        <div class="textbook-box-body"><p>${formatMathInline(methode)}</p></div>
+      </div>
+    `;
+  }
+  if (Array.isArray(methode)) {
+    const clean = methode.filter(Boolean);
+    if (!clean.length) return '';
+    return `
+      <div class="textbook-box textbook-box--method">
+        <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>Méthode pas à pas</span></div>
+        <div class="textbook-box-body">
+          <ol class="textbook-steps-list">${clean.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>
+        </div>
+      </div>
+    `;
+  }
+  const title = methode.titre || methode.title || 'Méthode';
+  const steps = Array.isArray(methode.etapes) ? methode.etapes : Array.isArray(methode.steps) ? methode.steps : [];
+  return `
+    <div class="textbook-box textbook-box--method">
+      <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>${escapeHtml(title)}</span></div>
+      <div class="textbook-box-body stack-sm">
+        ${methode.texte ? `<p>${formatMathInline(methode.texte)}</p>` : ''}
+        ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderErreursFrequentes(erreurs) {
+  if (!erreurs) return '';
+  const body = Array.isArray(erreurs) ? erreurs.filter(Boolean).join('\n') : String(erreurs);
+  if (!body.trim()) return '';
+  return renderCalloutBox({
+    type: 'attention',
+    title: 'Erreurs fréquentes à éviter',
+    body
+  });
+}
+
+function renderSubsectionsHtml(sec) {
+  const subs = Array.isArray(sec.subsections) ? sec.subsections : [];
+  if (!subs.length) return '';
+  return `
+    <div class="lesson-subsections">
+      ${subs
+        .map((sub, idx) => {
+          const subId = sub.id || `${sec.id}-sub-${idx + 1}`;
+          const num = sub.numero ? String(sub.numero).trim() : '';
+          const title = String(sub.titre || sub.title || '').trim();
+          const rawContent = sub.contenu ?? sub.paragraphs ?? [];
+          const paragraphs = Array.isArray(rawContent) ? rawContent : rawContent ? [rawContent] : [];
+          return `
+            <div class="lesson-subsection" id="${escapeHtml(subId)}">
+              <h3 class="lesson-subsection-title">
+                ${num ? `<span class="lesson-subsection-num">${escapeHtml(num)}</span>` : ''}
+                <span>${formatMathInline(title)}</span>
+              </h3>
+              ${
+                paragraphs.length
+                  ? `<div class="stack-sm lesson-subsection-content">
+                      ${paragraphs.map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
+                    </div>`
+                  : ''
+              }
+              ${renderSubsectionFormula(sub.formules ?? sub.formula)}
+              ${renderSubsectionTable(sub.tableau ?? sub.table)}
+              ${renderExempleResolu(sub.exempleResolu)}
+              ${renderMethodeBox(sub.methode)}
+              ${renderErreursFrequentes(sub.erreursFrequentes)}
+              ${(sub.callouts || []).map((c) => renderCalloutBox(c)).join('')}
+            </div>
+          `;
+        })
+        .join('')}
+    </div>
+  `;
+}
+
 export function renderLessonView(store, lessonId) {
   const lesson = store.getLessonById(lessonId);
   if (!lesson) {
@@ -127,13 +337,26 @@ export function renderLessonView(store, lessonId) {
   const totalSubjectChapters = subjectLessons.length || 1;
   const nextLesson = chapterPos >= 0 && chapterPos + 1 < subjectLessons.length ? subjectLessons[chapterPos + 1] : null;
 
+  const hasDiagnostic = Array.isArray(lesson.diagnosticQuiz) && lesson.diagnosticQuiz.length > 0;
+  const sectionTocItems = [];
+  (lesson.sections || []).forEach((sec) => {
+    sectionTocItems.push({ id: sec.id, label: sec.title, level: 1 });
+    (sec.subsections || []).forEach((sub, subIdx) => {
+      const subId = sub.id || `${sec.id}-sub-${subIdx + 1}`;
+      const num = sub.numero ? `${String(sub.numero).trim()} ` : '';
+      const subTitle = String(sub.titre || sub.title || `Partie ${subIdx + 1}`).trim();
+      sectionTocItems.push({ id: subId, label: `${num}${subTitle}`, level: 2 });
+    });
+  });
+
   const tocItems = [
-    { id: 'bloc-objectifs', label: 'Objectifs & prérequis' },
-    ...(lesson.sections || []).map((sec) => ({ id: sec.id, label: sec.title })),
-    ...(lesson.quiz?.length ? [{ id: 'bloc-quiz', label: 'Quiz d’auto-évaluation' }] : []),
-    ...(lesson.exercises?.length ? [{ id: 'bloc-exercices', label: 'Exercices corrigés' }] : []),
-    { id: 'bloc-memo', label: 'Fiche mémo & lexique' },
-    { id: 'bloc-flashcards', label: 'Flashcards · Révision Express' }
+    { id: 'bloc-objectifs', label: 'Objectifs & prérequis', level: 1 },
+    ...(hasDiagnostic ? [{ id: 'bloc-diagnostic', label: 'Petit test de départ', level: 1 }] : []),
+    ...sectionTocItems,
+    ...(lesson.quiz?.length ? [{ id: 'bloc-quiz', label: 'Quiz d’auto-évaluation', level: 1 }] : []),
+    ...(lesson.exercises?.length ? [{ id: 'bloc-exercices', label: 'Exercices corrigés', level: 1 }] : []),
+    { id: 'bloc-memo', label: 'Fiche mémo & lexique', level: 1 },
+    { id: 'bloc-flashcards', label: 'Flashcards · Révision Express', level: 1 }
   ];
 
   return `
@@ -166,12 +389,12 @@ export function renderLessonView(store, lessonId) {
               <span>Sommaire</span>
             </strong>
           </div>
-          <ul class="toc-list">
+          <ul class="toc-list" id="lesson-toc-list">
             ${tocItems
               .map(
-                (item) => `
-                <li>
-                  <a href="#${escapeHtml(item.id)}" class="toc-link" data-toc-target="${escapeHtml(item.id)}">${escapeHtml(item.label)}</a>
+                (item, idx) => `
+                <li class="${item.level === 2 ? 'toc-item--sub' : 'toc-item'}">
+                  <a href="#${escapeHtml(item.id)}" class="toc-link ${item.level === 2 ? 'toc-link--sub' : ''} ${idx === 0 ? 'is-active' : ''}" data-toc-target="${escapeHtml(item.id)}">${escapeHtml(item.label)}</a>
                 </li>
               `
               )
@@ -221,7 +444,7 @@ export function renderLessonView(store, lessonId) {
                 Chapitre ${chapterNum} / ${totalSubjectChapters} · Programme officiel ${escapeHtml(cls?.name || lesson.classId)} · ${escapeHtml(lesson.duration || '25 min')}
               </p>
               <h1>${escapeHtml(lesson.title)}</h1>
-              <p style="font-size:1.05em;color:var(--indigo-700);">${escapeHtml(lesson.description)}</p>
+              <p style="font-size:1.05em;color:var(--indigo-700);">${formatMathInline(lesson.description)}</p>
               <div class="cluster" style="margin-top:0.4rem;" role="navigation" aria-label="Ressources liées à cette leçon">
                 <a href="#bloc-objectifs" class="btn btn-soft btn-sm" data-toc-target="bloc-objectifs">Cours</a>
                 ${lesson.exercises?.length ? `<a href="#bloc-exercices" class="btn btn-outline btn-sm" data-toc-target="bloc-exercices">Exercices (${lesson.exercises.length})</a>` : ''}
@@ -251,7 +474,7 @@ export function renderLessonView(store, lessonId) {
                   <h3>À la fin de cette leçon, je sais :</h3>
                   <ul style="margin:0;padding-left:1.2rem;">
                     ${(lesson.objectives || ['Comprendre les notions clés du chapitre.'])
-                      .map((o) => `<li>${escapeHtml(o)}</li>`)
+                      .map((o) => `<li>${formatMathInline(o)}</li>`)
                       .join('')}
                   </ul>
                 </div>
@@ -259,12 +482,14 @@ export function renderLessonView(store, lessonId) {
                   <h3>Prérequis conseillés :</h3>
                   <ul style="margin:0;padding-left:1.2rem;">
                     ${(lesson.prerequisites || ['Notions du niveau précédent.'])
-                      .map((p) => `<li>${escapeHtml(p)}</li>`)
+                      .map((p) => `<li>${formatMathInline(p)}</li>`)
                       .join('')}
                   </ul>
                 </div>
               </div>
             </section>
+
+            ${renderDiagnosticQuizBlock(lesson)}
 
             ${(lesson.sections || [])
               .map(
@@ -295,7 +520,7 @@ export function renderLessonView(store, lessonId) {
                     : ''
                 }
                 <div class="stack-sm" style="margin-top:0.75rem;">
-                  ${(sec.paragraphs || []).map((p) => `<p>${nl2br(p)}</p>`).join('')}
+                  ${(sec.paragraphs || []).map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
                 </div>
                 ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}
@@ -304,17 +529,18 @@ export function renderLessonView(store, lessonId) {
                     ? `<div class="table-wrap">
                         <table class="data-table">
                           <thead>
-                            <tr>${sec.table.headers.map((h) => `<th scope="col">${escapeHtml(h)}</th>`).join('')}</tr>
+                            <tr>${sec.table.headers.map((h) => `<th scope="col">${formatMathInline(h)}</th>`).join('')}</tr>
                           </thead>
                           <tbody>
                             ${sec.table.rows
-                              .map((row) => `<tr>${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`)
+                              .map((row) => `<tr>${row.map((cell) => `<td>${formatMathInline(cell)}</td>`).join('')}</tr>`)
                               .join('')}
                           </tbody>
                         </table>
                       </div>`
                     : ''
                 }
+                ${renderSubsectionsHtml(sec)}
                 ${(sec.callouts || []).map((c) => renderCalloutBox(c)).join('')}
               </section>
             `
@@ -434,10 +660,125 @@ export function bindLessonView(container, store, lessonId) {
   container.querySelectorAll('[data-toc-target]').forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      const target = document.getElementById(link.dataset.tocTarget);
-      target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const targetId = link.dataset.tocTarget;
+      const target = document.getElementById(targetId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setActiveTocLink(targetId);
+      }
     });
   });
+
+  // Surbrillance dynamique de la section / sous-section active dans le Sommaire sticky
+  const tocLinks = [...container.querySelectorAll('#lesson-toc-list .toc-link[data-toc-target]')];
+  const setActiveTocLink = (activeId) => {
+    tocLinks.forEach((lnk) => {
+      const isMatch = lnk.dataset.tocTarget === activeId;
+      lnk.classList.toggle('is-active', isMatch);
+      if (isMatch) lnk.setAttribute('aria-current', 'location');
+      else lnk.removeAttribute('aria-current');
+    });
+  };
+
+  if (typeof IntersectionObserver !== 'undefined' && tocLinks.length) {
+    const observedEls = tocLinks
+      .map((lnk) => document.getElementById(lnk.dataset.tocTarget))
+      .filter(Boolean);
+    const tocListEl = container.querySelector('#lesson-toc-list');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (tocListEl && !document.body.contains(tocListEl)) {
+          observer.disconnect();
+          return;
+        }
+        const visible = entries
+          .filter((en) => en.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) {
+          setActiveTocLink(visible[0].target.id);
+        }
+      },
+      { rootMargin: '-12% 0px -68% 0px', threshold: 0.01 }
+    );
+    observedEls.forEach((el) => observer.observe(el));
+  }
+
+  // Interaction du Petit test de départ (diagnosticQuiz)
+  const diagBody = container.querySelector('#diagnostic-quiz-body');
+  if (diagBody && Array.isArray(lesson.diagnosticQuiz) && lesson.diagnosticQuiz.length) {
+    const diagQuestions = lesson.diagnosticQuiz.filter((q) => q && q.question && Array.isArray(q.options) && q.options.length);
+    const diagAnswers = new Map();
+    const scoreBadge = container.querySelector('#diagnostic-score-badge');
+    const diagFooter = container.querySelector('#diagnostic-footer');
+    const diagResultMsg = container.querySelector('#diagnostic-result-msg');
+    const diagResetBtn = container.querySelector('#diagnostic-reset-btn');
+
+    const syncDiagScore = () => {
+      let ok = 0;
+      diagAnswers.forEach((isOk) => {
+        if (isOk) ok += 1;
+      });
+      if (scoreBadge) {
+        scoreBadge.textContent = `${ok} / ${diagQuestions.length}`;
+        scoreBadge.className = `badge ${diagAnswers.size === diagQuestions.length ? (ok === diagQuestions.length ? 'badge-success' : 'badge-coral') : 'badge-indigo'}`;
+      }
+      if (diagFooter && diagResultMsg) {
+        if (diagAnswers.size === diagQuestions.length) {
+          diagFooter.hidden = false;
+          diagResultMsg.textContent =
+            ok === diagQuestions.length
+              ? `Parfait (${ok}/${diagQuestions.length}) ! Tu maîtrises les prérequis, tu peux attaquer le cours.`
+              : `Score : ${ok}/${diagQuestions.length}. Relis les rappels ci-dessous avant d’avancer.`;
+        } else {
+          diagFooter.hidden = true;
+        }
+      }
+    };
+
+    diagBody.addEventListener('click', (e) => {
+      const btn = e.target.closest('.diagnostic-opt-btn');
+      if (!btn) return;
+      const qIdx = Number(btn.dataset.diagQ);
+      const optIdx = Number(btn.dataset.diagOpt);
+      if (!Number.isFinite(qIdx) || diagAnswers.has(qIdx)) return;
+
+      const q = diagQuestions[qIdx];
+      const correctIdx = Number(q?.correctIndex ?? 0);
+      const isRight = optIdx === correctIdx;
+      diagAnswers.set(qIdx, isRight);
+
+      const qCard = diagBody.querySelector(`.diagnostic-q-card[data-diag-index="${qIdx}"]`);
+      qCard?.querySelectorAll('.diagnostic-opt-btn').forEach((b) => {
+        const idx = Number(b.dataset.diagOpt);
+        b.disabled = true;
+        if (idx === correctIdx) b.classList.add('is-correct');
+        else if (idx === optIdx && !isRight) b.classList.add('is-wrong');
+      });
+
+      const fb = diagBody.querySelector(`#diag-fb-${qIdx}`);
+      if (fb) {
+        fb.hidden = false;
+        fb.className = `diagnostic-feedback ${isRight ? 'is-correct' : 'is-wrong'}`;
+        const detail = q?.explanation || q?.feedback || '';
+        fb.innerHTML = `<strong>${isRight ? 'Bien joué !' : 'À revoir :'}</strong> ${detail ? formatMathInline(detail) : isRight ? 'Tu as le bon réflexe.' : `La bonne réponse était ${String.fromCharCode(65 + correctIdx)}.`}`;
+      }
+
+      syncDiagScore();
+    });
+
+    diagResetBtn?.addEventListener('click', () => {
+      diagAnswers.clear();
+      diagBody.querySelectorAll('.diagnostic-opt-btn').forEach((b) => {
+        b.disabled = false;
+        b.classList.remove('is-correct', 'is-wrong');
+      });
+      diagBody.querySelectorAll('.diagnostic-feedback').forEach((fb) => {
+        fb.hidden = true;
+        fb.innerHTML = '';
+      });
+      syncDiagScore();
+    });
+  }
 
   let scale = 1;
   const paper = container.querySelector('#lesson-paper');

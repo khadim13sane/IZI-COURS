@@ -3947,3 +3947,326 @@
 :root[data-theme="dark"] .subject-lesson-row:hover .subject-lesson-title {
   color: #FF9A85;
 }
+
+/* =========================================================
+   Manuel scolaire LessonView : Sommaire arborescent,
+   Petit test de départ (diagnosticQuiz) & Sous-sections (1.1, 1.2)
+   ========================================================= */
+@media (min-width: 960px) {
+  .lesson-toc {
+    max-height: calc(100vh - var(--header-height) - 2rem);
+    overflow-y: auto;
+  }
+}
+
+.toc-link {
+  border-left: 2px solid transparent;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.toc-link.is-active {
+  background: var(--violet-50);
+  color: var(--violet-700);
+  border-left-color: #D94A2B;
+  font-weight: 700;
+}
+
+.toc-item--sub {
+  margin-left: 0.65rem;
+}
+
+.toc-link--sub {
+  font-size: 0.82rem;
+  padding: 0.32rem 0.6rem;
+  color: var(--indigo-500);
+  border-left: 2px solid var(--indigo-100);
+}
+
+.toc-link--sub:hover,
+.toc-link--sub.is-active {
+  color: var(--violet-700);
+  border-left-color: #D94A2B;
+}
+
+/* Petit test de départ (diagnosticQuiz) */
+.diagnostic-card {
+  background: var(--bg-lavender-soft);
+  border: 1.5px solid var(--indigo-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.diagnostic-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.diagnostic-summary::-webkit-details-marker {
+  display: none;
+}
+
+.diagnostic-summary-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.diagnostic-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--coral-100);
+  color: var(--coral-700);
+  flex-shrink: 0;
+}
+
+.diagnostic-title {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--heading-color, var(--indigo-950));
+}
+
+.diagnostic-subtitle {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--text-muted, var(--indigo-700));
+  margin-top: 2px;
+}
+
+.diagnostic-summary-right {
+  flex-shrink: 0;
+}
+
+.diagnostic-body {
+  padding: 0 1.15rem 1.15rem;
+  border-top: 1px solid var(--indigo-100);
+}
+
+.diagnostic-questions {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.95rem;
+}
+
+.diagnostic-q-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--indigo-100);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+}
+
+.diagnostic-q-text {
+  margin: 0 0 0.65rem;
+  font-weight: 600;
+  color: var(--heading-color, var(--indigo-900));
+  font-size: 0.94rem;
+}
+
+.diagnostic-q-num {
+  color: #D94A2B;
+  font-weight: 800;
+  margin-right: 0.25rem;
+}
+
+.diagnostic-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.diagnostic-opt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--indigo-200);
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.diagnostic-opt-btn:hover:not(:disabled) {
+  border-color: var(--violet-600);
+  background: var(--violet-50);
+}
+
+.diagnostic-opt-btn.is-correct {
+  border-color: #16A34A;
+  background: var(--success-100);
+  color: var(--success-700);
+}
+
+.diagnostic-opt-btn.is-wrong {
+  border-color: #DC2626;
+  background: var(--danger-100);
+  color: var(--danger-700);
+}
+
+.diagnostic-opt-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--bg-lavender-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.diagnostic-feedback {
+  margin-top: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.diagnostic-feedback.is-correct {
+  background: var(--success-100);
+  color: var(--success-700);
+}
+
+.diagnostic-feedback.is-wrong {
+  background: var(--danger-100);
+  color: var(--danger-700);
+}
+
+.diagnostic-footer {
+  margin-top: 0.9rem;
+  padding-top: 0.8rem;
+  border-top: 1px dashed var(--indigo-200);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--heading-color, var(--indigo-900));
+}
+
+/* Hiérarchie Sous-sections (1.1, 1.2, 1.3) */
+.lesson-subsections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.lesson-subsection {
+  padding-top: 1rem;
+  border-top: 1px solid var(--indigo-100);
+  scroll-margin-top: calc(var(--header-height) + 1.25rem);
+}
+
+.lesson-subsection-title {
+  margin: 0 0 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--heading-color, var(--indigo-950));
+}
+
+.lesson-subsection-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.16rem 0.55rem;
+  border-radius: 8px;
+  background: var(--violet-100);
+  color: var(--violet-700);
+  font-size: 0.84rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.lesson-subsection-content p {
+  margin: 0;
+  line-height: 1.68;
+}
+
+.textbook-formula-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.textbook-formula-item {
+  padding-bottom: 0.45rem;
+  border-bottom: 1px dashed var(--indigo-200);
+}
+
+.textbook-formula-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* Encadrés pédagogiques : Exemple résolu & Méthode */
+.textbook-box {
+  margin-top: 0.9rem;
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.1rem;
+  border: 1px solid var(--indigo-100);
+}
+
+.textbook-box--example {
+  background: var(--success-100);
+  border-left: 4px solid #16A34A;
+}
+
+.textbook-box--method {
+  background: var(--violet-50);
+  border-left: 4px solid var(--violet-600);
+}
+
+.textbook-box-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 800;
+  font-size: 0.92rem;
+  margin-bottom: 0.55rem;
+  color: var(--heading-color, var(--indigo-950));
+}
+
+.textbook-box--example .textbook-box-head {
+  color: var(--success-700);
+}
+
+.textbook-box--method .textbook-box-head {
+  color: var(--violet-700);
+}
+
+.textbook-box-body {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--indigo-900);
+}
+
+.textbook-steps-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.textbook-example-enonce,
+.textbook-example-conclusion {
+  margin: 0;
+}
