@@ -4174,26 +4174,34 @@
 }
 
 .lesson-subsection-title {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.7rem;
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 0.55rem;
-  font-size: 1.12rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 1.15rem;
   font-weight: 800;
-  color: var(--heading-color, var(--indigo-950));
+  line-height: 1.3;
 }
 
 .lesson-subsection-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.16rem 0.55rem;
-  border-radius: 8px;
-  background: var(--violet-100);
-  color: var(--violet-700);
-  font-size: 0.84rem;
-  font-weight: 800;
+  color: #E04F33;
+  font-weight: 900;
+  font-size: 1.08rem;
+  letter-spacing: -0.01em;
   flex-shrink: 0;
+}
+
+.lesson-subsection-title-text {
+  color: #0D244D;
+}
+
+:root[data-theme="dark"] .lesson-subsection-title-text {
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .lesson-subsection-num {
+  color: #F59E0B;
 }
 
 .lesson-subsection-content p {
@@ -4287,4 +4295,237 @@
 .textbook-example-enonce,
 .textbook-example-conclusion {
   margin: 0;
+}
+
+/* =========================================================
+   Encadrés pédagogiques à 4 codes couleurs (<PedagogicalBox>)
+   ========================================================= */
+.ped-box {
+  margin-top: 1rem;
+  border-radius: 14px;
+  padding: 1rem 1.15rem 1.05rem;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ped-box-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ped-box-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.62rem;
+  border-radius: 6px;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  line-height: 1.25;
+}
+
+.ped-box-title {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #0D244D;
+}
+
+:root[data-theme="dark"] .ped-box-title {
+  color: #FFFFFF;
+}
+
+.ped-box-body {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #1E293B;
+}
+
+:root[data-theme="dark"] .ped-box-body {
+  color: #E2E8F0;
+}
+
+.ped-box-body .katex,
+.ped-box-body .math-inline,
+.lesson-subsection-content .katex,
+.lesson-subsection-content .math-inline {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+.ped-box-verify {
+  margin: 0.25rem 0 0;
+  padding-top: 0.45rem;
+  border-top: 1px dashed rgba(194, 120, 3, 0.35);
+  font-weight: 700;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.ped-verify-check {
+  display: inline-flex;
+  align-items: center;
+  color: #15803D;
+}
+
+:root[data-theme="dark"] .ped-verify-check {
+  color: #4ADE80;
+}
+
+/* Variante 1 : RÈGLE / DÉFINITION / PROPRIÉTÉ (Turquoise) */
+.ped-box--regle {
+  background: #E6F7F5;
+  border-color: #99E2D8;
+}
+
+.ped-box--regle .ped-box-tag {
+  background: #0F766E;
+}
+
+:root[data-theme="dark"] .ped-box--regle {
+  background: #0F2E2E;
+  border-color: rgba(20, 184, 166, 0.32);
+}
+
+/* Variante 2 : MÉTHODE (Lavande / Violet) */
+.ped-box--methode {
+  background: #F3F0FF;
+  border-color: #D8CCF8;
+}
+
+.ped-box--methode .ped-box-tag {
+  background: #6D4CC2;
+}
+
+:root[data-theme="dark"] .ped-box--methode {
+  background: #211A3D;
+  border-color: rgba(139, 92, 246, 0.32);
+}
+
+/* Variante 3 : EXEMPLE RÉSOLU (Crème doré / Ambre) */
+.ped-box--exemple {
+  background: #FEF6E4;
+  border-color: #F6D99C;
+}
+
+.ped-box--exemple .ped-box-tag {
+  background: #C27803;
+}
+
+:root[data-theme="dark"] .ped-box--exemple {
+  background: #2B2111;
+  border-color: rgba(245, 158, 11, 0.32);
+}
+
+/* Variante 4 : ATTENTION / PIÈGE (Rose pâle + bordure gauche rouge) */
+.ped-box--attention {
+  background: #FDECEC;
+  border-color: #F5C2C2;
+  border-left: 3px solid #B91C1C;
+}
+
+.ped-box--attention .ped-box-tag {
+  background: #B91C1C;
+}
+
+:root[data-theme="dark"] .ped-box--attention {
+  background: #311518;
+  border-color: rgba(239, 68, 68, 0.28);
+  border-left: 3px solid #EF4444;
+}
+
+/* =========================================================
+   Mode Papier / Manuel sur LessonView (.lesson-paper.is-paper-mode)
+   ========================================================= */
+.lesson-paper.is-paper-mode {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.28) !important;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.lesson-paper.is-paper-mode h1,
+.lesson-paper.is-paper-mode h2,
+.lesson-paper.is-paper-mode h3,
+.lesson-paper.is-paper-mode .lesson-subsection-title-text,
+.lesson-paper.is-paper-mode .ped-box-title {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: #0D244D !important;
+}
+
+.lesson-paper.is-paper-mode .lesson-subsection-num {
+  color: #D97706 !important;
+}
+
+.lesson-paper.is-paper-mode p,
+.lesson-paper.is-paper-mode li,
+.lesson-paper.is-paper-mode td,
+.lesson-paper.is-paper-mode .ped-box-body {
+  color: #1E293B !important;
+}
+
+.lesson-paper.is-paper-mode .muted {
+  color: #475569 !important;
+}
+
+.lesson-paper.is-paper-mode .card,
+.lesson-paper.is-paper-mode .card-lavender,
+.lesson-paper.is-paper-mode .diagnostic-card,
+.lesson-paper.is-paper-mode .diagnostic-q-card,
+.lesson-paper.is-paper-mode .exercise-card {
+  background: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+.lesson-paper.is-paper-mode .ped-box--regle {
+  background: #E6F7F5 !important;
+  border-color: #99E2D8 !important;
+}
+
+.lesson-paper.is-paper-mode .ped-box--methode {
+  background: #F3F0FF !important;
+  border-color: #D8CCF8 !important;
+}
+
+.lesson-paper.is-paper-mode .ped-box--exemple {
+  background: #FEF6E4 !important;
+  border-color: #F6D99C !important;
+}
+
+.lesson-paper.is-paper-mode .ped-box--attention {
+  background: #FDECEC !important;
+  border-color: #F5C2C2 !important;
+  border-left: 3px solid #B91C1C !important;
+}
+
+.lesson-paper.is-paper-mode .katex,
+.lesson-paper.is-paper-mode .math-inline,
+.lesson-paper.is-paper-mode code {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+.lesson-paper.is-paper-mode .data-table th {
+  background: #EEF2FF !important;
+  color: #0D244D !important;
+}
+
+.lesson-paper.is-paper-mode .data-table td {
+  background: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
 }

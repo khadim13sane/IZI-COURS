@@ -1,5 +1,6 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderCalloutBox } from '../components/calloutBox.js';
+import { renderPedagogicalBox } from '../components/pedagogicalBox.js';
 import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
 import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
 import { renderLessonAudioPlayer, bindLessonAudioPlayer } from '../components/lessonAudioPlayer.js';
@@ -160,18 +161,49 @@ function renderDiagnosticQuizBlock(lesson) {
   `;
 }
 
+function isLessonPaperModePreferred() {
+  try {
+    return localStorage.getItem('daraji:lessonPaperMode') === '1';
+  } catch {
+    return false;
+  }
+}
+
+function setLessonPaperModePreferred(active) {
+  try {
+    localStorage.setItem('daraji:lessonPaperMode', active ? '1' : '0');
+  } catch {
+    // ignore storage errors
+  }
+}
+
 function renderSubsectionFormula(formules) {
   if (!formules) return '';
   if (Array.isArray(formules)) {
     const clean = formules.filter(Boolean);
     if (!clean.length) return '';
-    return `
-      <div class="formula-box textbook-formula-list" role="region" aria-label="Formules clés">
-        ${clean.map((f) => `<div class="textbook-formula-item">${formatFormulaBox(String(f))}</div>`).join('')}
-      </div>
-    `;
+    return renderPedagogicalBox({
+      type: 'regle',
+      label: 'PROPRIÉTÉ · FORMULES',
+      bodyHtml: `<div class="textbook-formula-list">${clean.map((f) => `<div class="textbook-formula-item">${formatFormulaBox(String(f))}</div>`).join('')}</div>`
+    });
   }
-  return `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(String(formules))}</div>`;
+  return renderPedagogicalBox({
+    type: 'regle',
+    label: 'PROPRIÉTÉ · FORMULE',
+    bodyHtml: `<div class="textbook-formula-item">${formatFormulaBox(String(formules))}</div>`
+  });
+}
+
+function renderRegleOrDefinitionBox(value, label = 'RÈGLE') {
+  if (!value) return '';
+  const items = Array.isArray(value) ? value.filter(Boolean) : [String(value)];
+  if (!items.length) return '';
+  return renderPedagogicalBox({
+    type: 'regle',
+    label,
+    bodyHtml: `<div class="stack-sm">${items.map((item) => `<p style="margin:0;">${formatMathInline(item)}</p>`).join('')}</div>`
+  });
 }
 
 function renderSubsectionTable(tbl) {
@@ -195,113 +227,120 @@ function renderSubsectionTable(tbl) {
 function renderExempleResolu(ex) {
   if (!ex) return '';
   if (typeof ex === 'string') {
-    return `
-      <div class="textbook-box textbook-box--example">
-        <div class="textbook-box-head">${renderIcon('check', { size: 16 })} <span>Exemple résolu pas à pas</span></div>
-        <div class="textbook-box-body">${formatExerciseContent(ex)}</div>
-      </div>
-    `;
+    return renderPedagogicalBox({
+      type: 'exemple',
+      label: 'EXEMPLE RÉSOLU',
+      bodyHtml: `<div>${formatExerciseContent(ex)}</div>`
+    });
   }
-  const title = ex.titre || ex.title || 'Exemple résolu pas à pas';
+  const title = ex.titre || ex.title || '';
   const steps = Array.isArray(ex.etapes) ? ex.etapes : Array.isArray(ex.steps) ? ex.steps : [];
-  return `
-    <div class="textbook-box textbook-box--example">
-      <div class="textbook-box-head">${renderIcon('check', { size: 16 })} <span>${escapeHtml(title)}</span></div>
-      <div class="textbook-box-body stack-sm">
-        ${ex.enonce ? `<p class="textbook-example-enonce"><strong>Énoncé :</strong> ${formatMathInline(ex.enonce)}</p>` : ''}
-        ${
-          steps.length
-            ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>`
-            : ''
-        }
-        ${ex.solution ? `<div><strong>Solution :</strong> ${formatExerciseContent(ex.solution)}</div>` : ''}
-        ${ex.conclusion ? `<p class="textbook-example-conclusion"><strong>Conclusion :</strong> ${formatMathInline(ex.conclusion)}</p>` : ''}
-      </div>
+  const verificationText = ex.verification || ex.conclusion || '';
+  const bodyHtml = `
+    <div class="stack-sm">
+      ${ex.enonce ? `<p class="textbook-example-enonce"><strong>Énoncé :</strong> ${formatMathInline(ex.enonce)}</p>` : ''}
+      ${
+        steps.length
+          ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>`
+          : ''
+      }
+      ${ex.solution ? `<div><strong>Solution :</strong> ${formatExerciseContent(ex.solution)}</div>` : ''}
+      ${
+        verificationText
+          ? `<p class="ped-box-verify"><strong>${ex.verification ? 'Vérification' : 'Conclusion'} :</strong> ${formatMathInline(verificationText)} <span class="ped-verify-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span></p>`
+          : ''
+      }
     </div>
   `;
+  return renderPedagogicalBox({
+    type: 'exemple',
+    label: 'EXEMPLE RÉSOLU',
+    title,
+    bodyHtml
+  });
 }
 
 function renderMethodeBox(methode) {
   if (!methode) return '';
   if (typeof methode === 'string') {
-    return `
-      <div class="textbook-box textbook-box--method">
-        <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>Méthode</span></div>
-        <div class="textbook-box-body"><p>${formatMathInline(methode)}</p></div>
-      </div>
-    `;
+    return renderPedagogicalBox({
+      type: 'methode',
+      label: 'MÉTHODE',
+      bodyHtml: `<p style="margin:0;">${formatMathInline(methode)}</p>`
+    });
   }
   if (Array.isArray(methode)) {
     const clean = methode.filter(Boolean);
     if (!clean.length) return '';
-    return `
-      <div class="textbook-box textbook-box--method">
-        <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>Méthode pas à pas</span></div>
-        <div class="textbook-box-body">
-          <ol class="textbook-steps-list">${clean.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>
-        </div>
-      </div>
-    `;
+    return renderPedagogicalBox({
+      type: 'methode',
+      label: 'MÉTHODE',
+      title: 'Étapes à suivre',
+      bodyHtml: `<ol class="textbook-steps-list">${clean.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>`
+    });
   }
-  const title = methode.titre || methode.title || 'Méthode';
+  const title = methode.titre || methode.title || '';
   const steps = Array.isArray(methode.etapes) ? methode.etapes : Array.isArray(methode.steps) ? methode.steps : [];
-  return `
-    <div class="textbook-box textbook-box--method">
-      <div class="textbook-box-head">${renderIcon('compass', { size: 16 })} <span>${escapeHtml(title)}</span></div>
-      <div class="textbook-box-body stack-sm">
-        ${methode.texte ? `<p>${formatMathInline(methode.texte)}</p>` : ''}
-        ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
-      </div>
+  const bodyHtml = `
+    <div class="stack-sm">
+      ${methode.texte ? `<p style="margin:0;">${formatMathInline(methode.texte)}</p>` : ''}
+      ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
     </div>
   `;
+  return renderPedagogicalBox({
+    type: 'methode',
+    label: 'MÉTHODE',
+    title,
+    bodyHtml
+  });
 }
 
 function renderDemonstrationBox(demo) {
   if (!demo) return '';
   if (typeof demo === 'string') {
-    return `
-      <div class="textbook-box textbook-box--proof">
-        <div class="textbook-box-head">${renderIcon('book', { size: 16 })} <span>Démonstration</span></div>
-        <div class="textbook-box-body"><p>${formatMathInline(demo)}</p></div>
-      </div>
-    `;
+    return renderPedagogicalBox({
+      type: 'regle',
+      label: 'DÉMONSTRATION',
+      bodyHtml: `<p style="margin:0;">${formatMathInline(demo)}</p>`
+    });
   }
-  const title = demo.titre || demo.title || 'Démonstration';
+  const title = demo.titre || demo.title || '';
   const steps = Array.isArray(demo.etapes) ? demo.etapes : Array.isArray(demo.steps) ? demo.steps : [];
-  return `
-    <div class="textbook-box textbook-box--proof">
-      <div class="textbook-box-head">${renderIcon('book', { size: 16 })} <span>${escapeHtml(title)}</span></div>
-      <div class="textbook-box-body stack-sm">
-        ${demo.texte ? `<p>${formatMathInline(demo.texte)}</p>` : ''}
-        ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
-        ${demo.conclusion ? `<p class="textbook-example-conclusion"><strong>CQFD :</strong> ${formatMathInline(demo.conclusion)}</p>` : ''}
-      </div>
+  const bodyHtml = `
+    <div class="stack-sm">
+      ${demo.texte ? `<p style="margin:0;">${formatMathInline(demo.texte)}</p>` : ''}
+      ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
+      ${demo.conclusion ? `<p class="ped-box-verify"><strong>CQFD :</strong> ${formatMathInline(demo.conclusion)} <span class="ped-verify-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span></p>` : ''}
     </div>
   `;
+  return renderPedagogicalBox({
+    type: 'regle',
+    label: 'DÉMONSTRATION',
+    title,
+    bodyHtml
+  });
 }
 
 function renderRemarqueBox(rem) {
   if (!rem) return '';
   const items = Array.isArray(rem) ? rem.filter(Boolean) : [String(rem)];
   if (!items.length) return '';
-  return `
-    <div class="textbook-box textbook-box--note">
-      <div class="textbook-box-head">${renderIcon('info', { size: 16 })} <span>Remarque importante</span></div>
-      <div class="textbook-box-body stack-sm">
-        ${items.map((r) => `<p style="margin:0;">${formatMathInline(r)}</p>`).join('')}
-      </div>
-    </div>
-  `;
+  return renderPedagogicalBox({
+    type: 'regle',
+    label: 'REMARQUE',
+    bodyHtml: `<div class="stack-sm">${items.map((r) => `<p style="margin:0;">${formatMathInline(r)}</p>`).join('')}</div>`
+  });
 }
 
 function renderErreursFrequentes(erreurs) {
   if (!erreurs) return '';
-  const body = Array.isArray(erreurs) ? erreurs.filter(Boolean).join('\n') : String(erreurs);
-  if (!body.trim()) return '';
-  return renderCalloutBox({
+  const items = Array.isArray(erreurs) ? erreurs.filter(Boolean) : [String(erreurs)];
+  if (!items.length) return '';
+  return renderPedagogicalBox({
     type: 'attention',
+    label: 'ATTENTION · PIÈGE',
     title: 'Erreurs fréquentes à éviter',
-    body
+    bodyHtml: `<div class="stack-sm">${items.map((it) => `<p style="margin:0;">${formatMathInline(it)}</p>`).join('')}</div>`
   });
 }
 
@@ -321,7 +360,7 @@ function renderSubsectionsHtml(sec) {
             <div class="lesson-subsection" id="${escapeHtml(subId)}">
               <h3 class="lesson-subsection-title">
                 ${num ? `<span class="lesson-subsection-num">${escapeHtml(num)}</span>` : ''}
-                <span>${formatMathInline(title)}</span>
+                <span class="lesson-subsection-title-text">${formatMathInline(title)}</span>
               </h3>
               ${
                 paragraphs.length
@@ -330,6 +369,9 @@ function renderSubsectionsHtml(sec) {
                     </div>`
                   : ''
               }
+              ${renderRegleOrDefinitionBox(sub.definition, 'DÉFINITION')}
+              ${renderRegleOrDefinitionBox(sub.regle, 'RÈGLE')}
+              ${renderRegleOrDefinitionBox(sub.propriete, 'PROPRIÉTÉ')}
               ${renderSubsectionFormula(sub.formules ?? sub.formula)}
               ${renderDemonstrationBox(sub.demonstration)}
               ${renderSubsectionTable(sub.tableau ?? sub.table)}
@@ -337,7 +379,7 @@ function renderSubsectionsHtml(sec) {
               ${(Array.isArray(sub.exemplesResolus) ? sub.exemplesResolus : []).map((ex) => renderExempleResolu(ex)).join('')}
               ${renderMethodeBox(sub.methode)}
               ${renderRemarqueBox(sub.remarque)}
-              ${renderErreursFrequentes(sub.erreursFrequentes)}
+              ${renderErreursFrequentes(sub.erreursFrequentes ?? sub.attention)}
               ${(sub.callouts || []).map((c) => renderCalloutBox(c)).join('')}
             </div>
           `;
@@ -369,6 +411,7 @@ export function renderLessonView(store, lessonId) {
   const isDone = state.completedLessons.includes(lesson.id);
   const isFav = state.favorites.includes(lesson.id);
   const isOffline = state.offlineIds.includes(lesson.id);
+  const isPaperMode = isLessonPaperModePreferred();
   const lessonKb = store.estimateLessonKb(lesson);
   const savedScore = state.quizScores[lesson.id];
 
@@ -453,6 +496,16 @@ export function renderLessonView(store, lessonId) {
                 ${renderIcon('maximize', { size: 15 })}
                 <span>Plein écran</span>
               </button>
+              <button
+                type="button"
+                class="btn ${isPaperMode ? 'btn-soft' : 'btn-outline'} btn-sm"
+                id="lesson-paper-mode-btn"
+                aria-pressed="${isPaperMode ? 'true' : 'false'}"
+                title="Basculer entre le thème de l’application et la feuille blanche façon manuel"
+              >
+                ${renderIcon('book', { size: 15 })}
+                <span>Mode Papier</span>
+              </button>
             </div>
 
             <div class="cluster">
@@ -474,7 +527,7 @@ export function renderLessonView(store, lessonId) {
             </div>
           </div>
 
-          <article class="lesson-paper" id="lesson-paper">
+          <article class="lesson-paper ${isPaperMode ? 'is-paper-mode' : ''}" id="lesson-paper">
             <header class="stack-sm" id="lesson-paper-header">
               <div class="cluster">
                 <span class="badge badge-violet">${escapeHtml(cls?.name || lesson.classId)}</span>
@@ -846,6 +899,16 @@ export function bindLessonView(container, store, lessonId) {
     fsBtn.innerHTML = active
       ? `${renderIcon('minimize', { size: 15 })} <span>Quitter plein écran</span>`
       : `${renderIcon('maximize', { size: 15 })} <span>Plein écran</span>`;
+  });
+
+  const paperModeBtn = container.querySelector('#lesson-paper-mode-btn');
+  paperModeBtn?.addEventListener('click', () => {
+    if (!paper) return;
+    const active = paper.classList.toggle('is-paper-mode');
+    setLessonPaperModePreferred(active);
+    paperModeBtn.className = `btn ${active ? 'btn-soft' : 'btn-outline'} btn-sm`;
+    paperModeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    showToast(active ? 'Mode Papier (manuel) activé.' : 'Mode Papier désactivé.');
   });
 
   const offlineBtn = container.querySelector('#offline-toggle-btn');

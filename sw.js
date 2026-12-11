@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v95';
+const CACHE_NAME = 'daraji-cache-v96';
 const ASSETS = [
   './',
   './index.html',
@@ -20,6 +20,7 @@ const ASSETS = [
   './src/utils/dom.js',
   './src/utils/mathFormat.js',
   './src/components/brandLogo.js',
+  './src/components/pedagogicalBox.js',
   './src/components/backToTop.js',
   './src/components/animatedHeadline.js',
   './src/components/onboardingModal.js',
