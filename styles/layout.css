@@ -3,6 +3,8 @@
   position: sticky;
   top: 0;
   z-index: 900;
+  width: 100%;
+  max-width: 100%;
   background-color: var(--header-bg);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--indigo-100);
@@ -341,6 +343,10 @@
 /* Main */
 .site-main {
   flex: 1;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
   padding-bottom: calc(var(--bottom-nav-height) + 3.25rem);
 }
 

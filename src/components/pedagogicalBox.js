@@ -9,6 +9,7 @@
  *  - 'attention' : ATTENTION / PIÈGE (rouge brique #B91C1C)
  */
 import { escapeHtml } from '../utils/dom.js';
+import { formatMathInline } from '../utils/mathFormat.js';
 
 const DEFAULT_LABELS = {
   regle: 'RÈGLE',
@@ -45,7 +46,7 @@ export function renderPedagogicalBox({ type = 'regle', label = '', title = '', b
     <div class="ped-box ped-box--${variant}" role="region" aria-label="${escapeHtml(title || tagText)}">
       <div class="ped-box-header">
         <span class="ped-box-tag">${escapeHtml(tagText)}</span>
-        ${title ? `<strong class="ped-box-title">${escapeHtml(title)}</strong>` : ''}
+        ${title ? `<strong class="ped-box-title">${formatMathInline(title)}</strong>` : ''}
       </div>
       <div class="ped-box-body">
         ${bodyHtml}

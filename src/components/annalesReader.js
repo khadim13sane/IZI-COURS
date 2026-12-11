@@ -356,7 +356,6 @@ export function renderAnnalesReader(paperId) {
               ${renderIcon('share', { size: 14 })}
               <span>WhatsApp</span>
             </button>
-            <button type="button" class="btn btn-outline btn-sm" id="ar-copy-link-btn">Copier</button>
           </div>
         </div>
 
@@ -529,23 +528,11 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     showToast(saved ? 'Annale enregistrée pour lecture hors ligne.' : 'Annale retirée du cache hors ligne.');
   });
 
-  // Partage WhatsApp & Copier le lien
+  // Partage WhatsApp
   root.querySelector('#ar-share-wa-btn')?.addEventListener('click', () => {
     const url = typeof window !== 'undefined' ? window.location.href : '';
     const msg = `Annales officielles ${paper?.exam || ''} ${paper?.year || ''} (${paper?.subjectLabel || ''}) sur DaradjiSN : ${url}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-  });
-
-  root.querySelector('#ar-copy-link-btn')?.addEventListener('click', () => {
-    const url = typeof window !== 'undefined' ? window.location.href : '';
-    if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(url).then(
-        () => showToast('Lien de l’annale copié !'),
-        () => showToast('Lien prêt à être copié.')
-      );
-    } else {
-      showToast('Lien prêt à être copié.');
-    }
   });
 
   // Chrono Mode Examen (compte à rebours pause / reset)
