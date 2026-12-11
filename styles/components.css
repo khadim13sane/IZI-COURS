@@ -4709,3 +4709,529 @@
   background: #F8FAFC !important;
   border-color: #CBD5E1 !important;
 }
+
+/* =========================================================
+   Barre latérale de navigation par classe (<ClassSidebar />)
+   Desktop 260px sticky + repliable | Mobile (< 1024px) tiroir glissant
+   ========================================================= */
+.class-workspace-shell {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  min-height: calc(100vh - var(--header-height));
+  position: relative;
+}
+
+.class-workspace-shell.is-sidebar-collapsed {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.class-workspace-shell.is-sidebar-collapsed .class-sidebar {
+  display: none;
+}
+
+.class-workspace-main {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Quand ClassSidebar est présente sur une page Leçon, ne pas empiler 2 colonnes latérales */
+.class-workspace-shell .lesson-shell {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.class-workspace-shell .lesson-toc {
+  display: none !important;
+}
+
+.class-sidebar {
+  position: sticky;
+  top: var(--header-height);
+  height: calc(100vh - var(--header-height));
+  overflow-y: auto;
+  background: #F4F2FA;
+  border-right: 1px solid var(--indigo-200);
+  display: flex;
+  flex-direction: column;
+  z-index: 30;
+}
+
+:root[data-theme="dark"] .class-sidebar {
+  background: #0E0D20;
+  border-right-color: rgba(255, 255, 255, 0.1);
+}
+
+.cs-header {
+  padding: 1.15rem 1rem 0.9rem;
+  border-bottom: 1px solid var(--indigo-200);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+:root[data-theme="dark"] .cs-header {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.cs-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cs-class-title {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #D94A2B;
+  line-height: 1.1;
+}
+
+:root[data-theme="dark"] .cs-class-title {
+  color: #EAA835;
+}
+
+.cs-all-class-link {
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--indigo-700);
+  text-decoration: none;
+}
+
+.cs-all-class-link:hover {
+  color: #D94A2B;
+  text-decoration: underline;
+}
+
+:root[data-theme="dark"] .cs-all-class-link {
+  color: #94A3B8;
+}
+
+:root[data-theme="dark"] .cs-all-class-link:hover {
+  color: #EAA835;
+}
+
+.cs-collapse-btn,
+.cs-mobile-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--indigo-200);
+  background: transparent;
+  color: var(--indigo-700);
+  cursor: pointer;
+}
+
+.cs-collapse-btn:hover,
+.cs-mobile-close-btn:hover {
+  background: var(--violet-50);
+  color: #D94A2B;
+}
+
+:root[data-theme="dark"] .cs-collapse-btn,
+:root[data-theme="dark"] .cs-mobile-close-btn {
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #CBD5E1;
+}
+
+.cs-mobile-close-btn {
+  display: none;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+/* Sélecteur 2 onglets sur page Leçon (Matières | Plan du cours) */
+.cs-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--indigo-100);
+}
+
+:root[data-theme="dark"] .cs-tabs {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.cs-tab-btn {
+  padding: 0.42rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--indigo-700);
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.cs-tab-btn.is-active {
+  background: #FFFFFF;
+  color: #0D244D;
+  border-color: var(--indigo-200);
+  box-shadow: 0 2px 6px rgba(13, 36, 77, 0.08);
+}
+
+:root[data-theme="dark"] .cs-tab-btn {
+  color: #94A3B8;
+}
+
+:root[data-theme="dark"] .cs-tab-btn.is-active {
+  background: rgba(234, 168, 53, 0.16);
+  color: #FDE4B8;
+  border-color: rgba(234, 168, 53, 0.35);
+}
+
+.cs-body {
+  padding: 0.65rem 0.65rem 2rem;
+  flex: 1;
+}
+
+/* Accordéon des matières */
+.cs-subject-group {
+  margin-bottom: 0.25rem;
+}
+
+.cs-subject-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.65rem;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #0D244D;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.cs-subject-trigger:hover {
+  background: rgba(99, 82, 206, 0.08);
+}
+
+.cs-subject-trigger.is-active {
+  color: #D94A2B;
+}
+
+:root[data-theme="dark"] .cs-subject-trigger {
+  color: #E2E8F0;
+}
+
+:root[data-theme="dark"] .cs-subject-trigger:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+:root[data-theme="dark"] .cs-subject-trigger.is-active {
+  color: #EAA835;
+}
+
+.cs-subject-trigger-left {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.cs-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cs-subject-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cs-chevron {
+  display: inline-flex;
+  color: var(--indigo-500);
+  transition: transform 180ms ease;
+  flex-shrink: 0;
+}
+
+.cs-subject-group.is-open .cs-chevron {
+  transform: rotate(90deg);
+}
+
+/* Sous-rubriques reliées par un filet vertical */
+.cs-sublinks-wrap {
+  padding-left: 0.95rem;
+  margin-top: 0.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.cs-sublinks {
+  list-style: none;
+  margin: 0;
+  padding: 0.15rem 0 0.15rem 0.65rem;
+  border-left: 1.5px solid var(--indigo-200);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+:root[data-theme="dark"] .cs-sublinks {
+  border-left-color: rgba(255, 255, 255, 0.14);
+}
+
+.cs-sublink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 0.6rem;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: #334155;
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.cs-sublink:hover {
+  background: rgba(99, 82, 206, 0.08);
+  color: #0D244D;
+  text-decoration: none;
+}
+
+.cs-sublink.is-current {
+  background: rgba(217, 74, 43, 0.1);
+  border-left-color: #D94A2B;
+  color: #B6240E;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .cs-sublink {
+  color: #CBD5E1;
+}
+
+:root[data-theme="dark"] .cs-sublink:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+}
+
+:root[data-theme="dark"] .cs-sublink.is-current {
+  background: rgba(234, 168, 53, 0.14);
+  border-left-color: #EAA835;
+  color: #FDE4B8;
+}
+
+/* Onglet Plan du cours */
+.cs-plan-section {
+  margin-bottom: 1.15rem;
+}
+
+.cs-plan-heading {
+  margin: 0 0 0.45rem;
+  padding-inline: 0.45rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--indigo-500);
+}
+
+.cs-outline-list,
+.cs-chapters-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.cs-outline-item--sub {
+  margin-left: 0.65rem;
+}
+
+.cs-outline-link,
+.cs-chapter-link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.36rem 0.55rem;
+  border-radius: 7px;
+  border-left: 2.5px solid transparent;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: #334155;
+  text-decoration: none;
+}
+
+.cs-outline-link--sub {
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+.cs-outline-link:hover,
+.cs-chapter-link:hover {
+  background: rgba(99, 82, 206, 0.08);
+  color: #0D244D;
+  text-decoration: none;
+}
+
+.cs-outline-link.is-active,
+.cs-chapter-link.is-current {
+  background: rgba(217, 74, 43, 0.1);
+  border-left-color: #D94A2B;
+  color: #B6240E;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .cs-outline-link,
+:root[data-theme="dark"] .cs-chapter-link {
+  color: #CBD5E1;
+}
+
+:root[data-theme="dark"] .cs-outline-link--sub {
+  color: #94A3B8;
+}
+
+:root[data-theme="dark"] .cs-outline-link.is-active,
+:root[data-theme="dark"] .cs-chapter-link.is-current {
+  background: rgba(234, 168, 53, 0.14);
+  border-left-color: #EAA835;
+  color: #FDE4B8;
+}
+
+.cs-chapter-num {
+  font-weight: 800;
+  color: #D94A2B;
+  flex-shrink: 0;
+}
+
+:root[data-theme="dark"] .cs-chapter-num {
+  color: #EAA835;
+}
+
+.cs-chapters-section {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--indigo-100);
+}
+
+:root[data-theme="dark"] .cs-chapters-section {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Bouton discret pour déplier sur desktop quand repliée */
+.cs-desktop-expand-btn {
+  display: none;
+}
+
+.class-workspace-shell.is-sidebar-collapsed .cs-desktop-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  position: fixed;
+  left: 14px;
+  top: calc(var(--header-height) + 14px);
+  z-index: 40;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--indigo-200);
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+}
+
+/* Barre mobile (< 1024px) & tiroir glissant */
+.cs-mobile-topbar {
+  display: none;
+}
+
+.cs-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  background: rgba(6, 12, 30, 0.62);
+  backdrop-filter: blur(2px);
+}
+
+.cs-backdrop[hidden] {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .class-workspace-shell,
+  .class-workspace-shell.is-sidebar-collapsed {
+    display: block;
+  }
+
+  .class-workspace-shell.is-sidebar-collapsed .cs-desktop-expand-btn {
+    display: none;
+  }
+
+  .cs-mobile-topbar {
+    display: flex;
+    align-items: center;
+    padding: 0.65rem 1rem 0;
+  }
+
+  .cs-mobile-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.95rem;
+    border-radius: 10px;
+    border: 1.5px solid var(--indigo-200);
+    background: var(--bg-surface);
+    color: var(--indigo-900);
+    font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+  }
+
+  .class-sidebar,
+  .class-workspace-shell.is-sidebar-collapsed .class-sidebar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(290px, 84vw);
+    height: 100vh;
+    z-index: 100;
+    transform: translateX(-105%);
+    transition: transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.42);
+  }
+
+  .class-sidebar.is-mobile-open {
+    transform: translateX(0);
+  }
+
+  .cs-collapse-btn {
+    display: none;
+  }
+
+  .cs-mobile-close-btn {
+    display: inline-flex;
+  }
+}
+
+body.cs-drawer-locked {
+  overflow: hidden;
+}

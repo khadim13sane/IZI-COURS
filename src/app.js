@@ -3,6 +3,7 @@ import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme } from './co
 import { clearAnimatedHeadline } from './components/animatedHeadline.js';
 import { stopLessonAudio } from './components/lessonAudioPlayer.js';
 import { renderBottomNav } from './components/bottomNav.js';
+import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
 import { renderAuthModal, bindAuthModal } from './components/authModal.js';
@@ -173,7 +174,11 @@ function renderApp() {
   const isLandingRoute = segments.length === 0 && !params.ancre;
 
   if (isLandingRoute) {
-    root.innerHTML = `
+    if (sidebarContext) {
+    mainHtml = renderClassSidebarShell(store, sidebarContext, mainHtml);
+  }
+
+  root.innerHTML = `
       <a href="#main-content" class="skip-link">Aller au contenu principal</a>
       ${renderAdminBar()}
       ${renderLandingView(store)}
@@ -203,6 +208,7 @@ function renderApp() {
 
   let mainHtml = '';
   let bindMain = () => {};
+  let sidebarContext = null;
 
   if (segments.length === 0 || segments[0] === 'app' || segments[0] === 'tarifs') {
     const targetAncre = segments[0] === 'tarifs' ? 'bloc-tarifs' : params.ancre || '';
@@ -225,14 +231,23 @@ function renderApp() {
     bindMain = (c) => bindClassView(c, store, classId);
   } else if (segments[0] === 'classe' && segments.length === 3) {
     const [, classId, subjectId] = segments;
+    sidebarContext = { classId, subjectId, activeSection: 'cours' };
     mainHtml = renderSubjectView(store, classId, subjectId);
     bindMain = (c) => bindSubjectView(c, store, classId, subjectId);
   } else if (segments[0] === 'classe' && segments.length >= 4) {
     const [, classId, subjectId, categoryId] = segments;
+    sidebarContext = { classId, subjectId, activeSection: categoryId };
     mainHtml = renderCategoryView(store, classId, subjectId, categoryId);
     bindMain = (c) => bindCategoryView(c, store, classId, subjectId, categoryId);
   } else if (segments[0] === 'lecon' && segments[1]) {
     const lessonId = segments[1];
+    const activeLesson = store.getLessonById(lessonId);
+    sidebarContext = {
+      classId: activeLesson?.classId || store.getState().profile?.classId || '3eme',
+      subjectId: activeLesson?.subjectId || '',
+      activeSection: 'cours',
+      lessonId
+    };
     mainHtml = renderLessonView(store, lessonId);
     bindMain = (c) => {
       bindLessonView(c, store, lessonId);
@@ -265,9 +280,11 @@ function renderApp() {
     bindMain = (c) => bindTrackerView(c, renderApp);
   } else if (segments[0] === 'annales' && segments[1]) {
     const paperId = segments[1];
+    sidebarContext = { classId: store.getState().profile?.classId || '3eme', subjectId: '', activeSection: 'annales' };
     mainHtml = renderAnnaleDetailView(paperId);
     bindMain = (c) => bindAnnalesView(c, renderApp, paperId);
   } else if (segments[0] === 'annales') {
+    sidebarContext = { classId: store.getState().profile?.classId || '3eme', subjectId: '', activeSection: 'annales' };
     mainHtml = renderAnnalesListView();
     bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'examen-blanc') {
@@ -284,17 +301,32 @@ function renderApp() {
     bindMain = (c) => bindAssignmentView(c, store, params);
   } else if (segments[0] === 'td') {
     const tdId = segments[1] || '3eme-maths-01-racine-carree';
+    const tdLesson = store.getLessonById(tdId);
+    sidebarContext = {
+      classId: tdLesson?.classId || store.getState().profile?.classId || '3eme',
+      subjectId: tdLesson?.subjectId || 'mathematiques',
+      activeSection: 'td'
+    };
     mainHtml = renderTdView(store, tdId);
     bindMain = (c) => bindTdView(c, store, tdId, renderApp);
   } else if (segments[0] === 'assistant') {
     mainHtml = renderAssistantPageView(store, params);
     bindMain = (c) => bindAssistantPageView(c, store, params, renderApp);
   } else if (segments[0] === 'methodo') {
+    sidebarContext = {
+      classId: params.classe || store.getState().profile?.classId || '3eme',
+      subjectId: 'francais',
+      activeSection: 'methodo'
+    };
     mainHtml = renderMethodoView(store, params);
     bindMain = (c) => bindMethodoView(c, store, renderApp);
   } else {
     mainHtml = renderHomeView(store);
     bindMain = (c) => bindHomeEvents(c);
+  }
+
+  if (sidebarContext) {
+    mainHtml = renderClassSidebarShell(store, sidebarContext, mainHtml);
   }
 
   root.innerHTML = `
@@ -343,6 +375,9 @@ function renderApp() {
     navigate(`#/assistant${suffix}`);
   });
   bindMain(root);
+  if (sidebarContext) {
+    bindClassSidebar(root);
+  }
   bindBackToTop(root);
   bindOnboardingModal(root, store, renderApp);
   bindAuthModal(root, store, renderApp);
