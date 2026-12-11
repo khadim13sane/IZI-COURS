@@ -10,6 +10,8 @@
   --surface-ink-hover: #312C6E;
 
   /* Bleu indigo profond (titres, textes importants, navigation) */
+  --heading-color: #0D244D;
+  --text-muted: #334155;
   --indigo-950: #151238;
   --indigo-900: #1E1B4B;
   --indigo-700: #332E6E;
@@ -82,6 +84,8 @@
     --surface-ink: #25204F;
     --surface-ink-hover: #322C6B;
 
+    --heading-color: #FFFFFF;
+    --text-muted: #CBD5E1;
     --indigo-950: #F8F7FC;
     --indigo-900: #F2F0FA;
     --indigo-700: #D5D0EA;
@@ -137,6 +141,9 @@
   --indigo-500: #ABA4CC;
   --indigo-200: #332E5C;
   --indigo-100: #28244A;
+
+  --heading-color: #FFFFFF;
+  --text-muted: #CBD5E1;
 
   --violet-700: #C8BFFF;
   --violet-600: #9E8FF5;

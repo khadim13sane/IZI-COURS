@@ -12,6 +12,7 @@
 
 .cp-page {
   width: 100%;
+  overflow-x: clip;
 }
 
 /* ---------- Grand Hero en dégradé doux ---------- */
@@ -54,21 +55,10 @@
 .cp-hero-title {
   margin: 0;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 28px;
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
   line-height: 1.16;
   letter-spacing: -0.025em;
-  color: #0D244D;
-}
-
-@media (min-width: 768px) {
-  .cp-hero-title {
-    font-size: 40px;
-    line-height: 1.14;
-  }
-}
-
-:root[data-theme="dark"] .cp-hero-title {
-  color: #F8FAFC;
+  color: var(--heading-color, #0D244D);
 }
 
 .cp-hero-title-light {
@@ -83,12 +73,8 @@
   margin: 0;
   font-size: 15.5px;
   line-height: 1.6;
-  color: #1E293B;
+  color: var(--text-muted, #334155);
   max-width: 58ch;
-}
-
-:root[data-theme="dark"] .cp-hero-sub {
-  color: #CBD5E1;
 }
 
 /* Pilule compacte de progression */
@@ -112,7 +98,7 @@
 .cp-progress-text {
   font-size: 13px;
   font-weight: 700;
-  color: #0D244D;
+  color: var(--heading-color, #0D244D);
   white-space: nowrap;
 }
 
@@ -201,7 +187,7 @@
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #0D244D;
+  color: var(--heading-color, #0D244D);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -399,21 +385,13 @@
   letter-spacing: 0.02em;
   text-transform: uppercase;
   line-height: 1.25;
-  color: #0D244D;
-}
-
-:root[data-theme="dark"] .cp-subject-name {
-  color: #F8FAFC;
+  color: var(--heading-color, #0D244D);
 }
 
 .cp-subject-meta {
   font-size: 12.5px;
   font-weight: 500;
-  color: #475569;
-}
-
-:root[data-theme="dark"] .cp-subject-meta {
-  color: #CBD5E1;
+  color: var(--text-muted, #475569);
 }
 
 .cp-empty-search {

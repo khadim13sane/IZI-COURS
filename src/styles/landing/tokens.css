@@ -2,6 +2,11 @@
    Daraji Landing — Design Tokens unifiés avec l'Application (Clair & Sombre)
    ========================================================================== */
 :root {
+  /* Variables dynamiques globales de contraste */
+  --heading-color: #0D244D;
+  --text-muted: #334155;
+  --ld-pure-white: #FFFFFF;
+
   /* Palette unifiée Mode Clair : lavande très clair, bleu nuit, corail & or */
   --ld-cream: #F7F5FC;
   --ld-cream-low: #EFEBF8;
@@ -65,8 +70,13 @@
   --ld-ease-state: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Mode Sombre unifié (#141229 / #151330) */
-:root[data-theme="dark"] .landing-page {
+/* Mode Sombre unifié (#141229 / #151330 — titres blanc pur #FFFFFF) */
+:root[data-theme="dark"] .landing-page,
+.dark .landing-page {
+  --heading-color: #FFFFFF;
+  --text-muted: #CBD5E1;
+  --ld-pure-white: #FFFFFF;
+
   --ld-cream: #141229;
   --ld-cream-low: #1B1838;
   --ld-sand: #211D42;
@@ -75,24 +85,46 @@
   --ld-sand-highest: #363066;
   --ld-white: #1C1938;
 
-  --ld-navy-deep: #F8FAFC;
-  --ld-navy: #F2F0FA;
+  --ld-navy-deep: #FFFFFF;
+  --ld-navy: #FFFFFF;
   --ld-navy-soft: #E2E8F0;
   --ld-ink-muted: #CBD5E1;
-  --ld-ink-strong: #F8FAFC;
+  --ld-ink-strong: #FFFFFF;
 
   --ld-lavender-pill: #292354;
-  --ld-on-lavender-pill: #D5CCFF;
-  --ld-peach-pill: rgba(217, 74, 43, 0.2);
+  --ld-on-lavender-pill: #DDD6FE;
+  --ld-peach-pill: rgba(217, 74, 43, 0.22);
   --ld-on-peach-pill: #FFCABD;
 
-  --ld-terracotta-soft: rgba(217, 74, 43, 0.2);
+  --ld-terracotta-soft: rgba(217, 74, 43, 0.22);
   --ld-on-terracotta-soft: #FFCABD;
-  --ld-gold-soft: rgba(233, 153, 79, 0.2);
+  --ld-gold-soft: rgba(233, 153, 79, 0.22);
   --ld-on-gold-soft: #FDE4B8;
-  --ld-success-soft: rgba(22, 101, 52, 0.28);
+  --ld-success-soft: rgba(22, 101, 52, 0.3);
   --ld-on-success-soft: #BBF7D0;
 
   --ld-border: rgba(255, 255, 255, 0.14);
   --ld-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .landing-page {
+    --heading-color: #FFFFFF;
+    --text-muted: #CBD5E1;
+    --ld-pure-white: #FFFFFF;
+    --ld-cream: #141229;
+    --ld-cream-low: #1B1838;
+    --ld-sand: #211D42;
+    --ld-sand-mid: #26224C;
+    --ld-sand-high: #2E295A;
+    --ld-sand-highest: #363066;
+    --ld-white: #1C1938;
+    --ld-navy-deep: #FFFFFF;
+    --ld-navy: #FFFFFF;
+    --ld-navy-soft: #E2E8F0;
+    --ld-ink-muted: #CBD5E1;
+    --ld-ink-strong: #FFFFFF;
+    --ld-border: rgba(255, 255, 255, 0.14);
+    --ld-border-subtle: rgba(255, 255, 255, 0.1);
+  }
 }
