@@ -256,6 +256,44 @@ function renderMethodeBox(methode) {
   `;
 }
 
+function renderDemonstrationBox(demo) {
+  if (!demo) return '';
+  if (typeof demo === 'string') {
+    return `
+      <div class="textbook-box textbook-box--proof">
+        <div class="textbook-box-head">${renderIcon('book', { size: 16 })} <span>Démonstration</span></div>
+        <div class="textbook-box-body"><p>${formatMathInline(demo)}</p></div>
+      </div>
+    `;
+  }
+  const title = demo.titre || demo.title || 'Démonstration';
+  const steps = Array.isArray(demo.etapes) ? demo.etapes : Array.isArray(demo.steps) ? demo.steps : [];
+  return `
+    <div class="textbook-box textbook-box--proof">
+      <div class="textbook-box-head">${renderIcon('book', { size: 16 })} <span>${escapeHtml(title)}</span></div>
+      <div class="textbook-box-body stack-sm">
+        ${demo.texte ? `<p>${formatMathInline(demo.texte)}</p>` : ''}
+        ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
+        ${demo.conclusion ? `<p class="textbook-example-conclusion"><strong>CQFD :</strong> ${formatMathInline(demo.conclusion)}</p>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderRemarqueBox(rem) {
+  if (!rem) return '';
+  const items = Array.isArray(rem) ? rem.filter(Boolean) : [String(rem)];
+  if (!items.length) return '';
+  return `
+    <div class="textbook-box textbook-box--note">
+      <div class="textbook-box-head">${renderIcon('info', { size: 16 })} <span>Remarque importante</span></div>
+      <div class="textbook-box-body stack-sm">
+        ${items.map((r) => `<p style="margin:0;">${formatMathInline(r)}</p>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
 function renderErreursFrequentes(erreurs) {
   if (!erreurs) return '';
   const body = Array.isArray(erreurs) ? erreurs.filter(Boolean).join('\n') : String(erreurs);
@@ -293,9 +331,12 @@ function renderSubsectionsHtml(sec) {
                   : ''
               }
               ${renderSubsectionFormula(sub.formules ?? sub.formula)}
+              ${renderDemonstrationBox(sub.demonstration)}
               ${renderSubsectionTable(sub.tableau ?? sub.table)}
               ${renderExempleResolu(sub.exempleResolu)}
+              ${(Array.isArray(sub.exemplesResolus) ? sub.exemplesResolus : []).map((ex) => renderExempleResolu(ex)).join('')}
               ${renderMethodeBox(sub.methode)}
+              ${renderRemarqueBox(sub.remarque)}
               ${renderErreursFrequentes(sub.erreursFrequentes)}
               ${(sub.callouts || []).map((c) => renderCalloutBox(c)).join('')}
             </div>

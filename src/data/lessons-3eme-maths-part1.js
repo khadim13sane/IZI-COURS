@@ -52,19 +52,19 @@ export const LESSONS_3EME_MATHS_PART1 = [
     chapter: 'Chapitre 1 : Racine carrée',
     title: 'Racine carrée',
     description:
-      'Définition de $\\sqrt{a}$ ($a \\ge 0$), propriétés opératoires ($\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$), simplification $a\\sqrt{b}$, suppression du radical au dénominateur (expression conjuguée), comparaison et résolution de $x^2 = a$.',
+      'Définition de $\\sqrt{a}$ ($a \\ge 0$), distinction $(\\sqrt{a})^2 = a$ et $\\sqrt{a^2} = |a|$, démonstrations des propriétés opératoires, simplification $a\\sqrt{b}$, expression conjuguée, encadrement et résolution de $x^2 = a$.',
     duration: '12 h',
-    tags: ['Racine carrée', 'Radicaux', 'Conjugué', 'BFEM'],
+    tags: ['Racine carrée', 'Radicaux', 'Conjugué', 'Encadrement', 'BFEM'],
     objectives: [
-      'Définir la racine carrée d’un nombre positif et connaître son domaine d’existence ($a \\ge 0$).',
-      'Appliquer les propriétés opératoires pour simplifier et réduire une expression sous la forme $a\\sqrt{b}$.',
-      'Rendre rationnel un dénominateur contenant un radical à l’aide de $\\sqrt{b}$ ou de l’expression conjuguée.',
-      'Comparer deux nombres comportant des radicaux et résoudre l’équation $x^2 = a$ selon le signe de $a$.'
+      'Définir la racine carrée d’un nombre positif, connaître son domaine d’existence ($a \\ge 0$) et distinguer $(\\sqrt{a})^2 = a$ de $\\sqrt{a^2} = |a|$.',
+      'Démontrer et appliquer les propriétés multiplicatives ($\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$, $\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$) pour simplifier et réduire sous la forme $a\\sqrt{b}$.',
+      'Développer, factoriser et rendre rationnel un dénominateur à l’aide de $\\sqrt{b}$ ou de l’expression conjuguée.',
+      'Comparer deux réels comportant des radicaux, encadrer une expression irrationnelle et résoudre $x^2 = a$ selon le signe de $a$.'
     ],
     prerequisites: [
       'Carrés parfaits de $1^2$ à $15^2$ ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225$).',
       'Identités remarquables de 4ème : $(a+b)^2$, $(a-b)^2$ et $(a-b)(a+b) = a^2 - b^2$.',
-      'Règles de calcul sur les fractions et les puissances.'
+      'Règles de calcul sur les fractions, les puissances et les inégalités (signe négatif).'
     ],
     diagnosticQuiz: [
       {
@@ -92,43 +92,84 @@ export const LESSONS_3EME_MATHS_PART1 = [
     sections: [
       {
         id: 'sec-1',
-        title: '1. Définition et condition d’existence',
+        title: '1. Définition, vocabulaire et propriétés fondamentales',
         paragraphs: [
-          'En géométrie comme en algèbre, on cherche souvent la longueur du côté d’un carré connaissant son aire. C’est précisément le rôle de la racine carrée.'
+          'En géométrie, lorsqu’un carré a un côté de longueur $c$, son aire vaut $A = c^2$. Réciproquement, si l’on connaît l’aire d’un carré — par exemple $2\\text{ m}^2$ ou $75\\text{ m}^2$ —, comment exprimer la longueur exacte de son côté ? Les nombres entiers et les fractions ne suffisent plus : c’est pour répondre à ce problème que l’on introduit la racine carrée.'
         ],
         subsections: [
           {
             numero: '1.1',
-            titre: 'Définition de $\\sqrt{a}$ et domaine d’existence',
+            titre: 'Définition de $\\sqrt{a}$ et condition d’existence',
             contenu: [
               'Soit $a$ un nombre réel positif ou nul ($a \\ge 0$). On appelle racine carrée de $a$, notée $\\sqrt{a}$, l’unique nombre réel positif ou nul dont le carré est égal à $a$.',
-              'Le symbole $\\sqrt{\\phantom{x}}$ s’appelle le radical, et le nombre $a$ placé dessous s’appelle le radicande. Un nombre strictement négatif n’a jamais de racine carrée réelle (par exemple, $\\sqrt{-9}$ n’existe pas dans $\\mathbb{R}$).'
+              'Le symbole $\\sqrt{\\phantom{x}}$ s’appelle le radical, et le nombre $a$ placé sous le radical s’appelle le radicande. Comme le carré de tout nombre réel est positif ou nul ($x^2 \\ge 0$), un nombre strictement négatif n’admet jamais de racine carrée dans $\\mathbb{R}$ : par exemple, $\\sqrt{-9}$ n’a aucun sens réel.',
+              'Cas particuliers immédiats à connaître par cœur : $\\sqrt{0} = 0$ et $\\sqrt{1} = 1$. Plus généralement, lorsque $a = n^2$ ($n \\in \\mathbb{N}$), on dit que $a$ est un carré parfait et $\\sqrt{a} = n$.'
             ],
             formules: [
               '\\text{Pour } a \\ge 0 : \\quad \\sqrt{a} \\ge 0 \\quad \\text{et} \\quad (\\sqrt{a})^2 = a'
             ],
             tableau: {
-              headers: ['Carré parfait $a$', '$0$', '$1$', '$4$', '$9$', '$16$', '$25$', '$36$', '$49$', '$64$', '$81$', '$100$', '$121$', '$144$'],
-              rows: [['Racine $\\sqrt{a}$', '$0$', '$1$', '$2$', '$3$', '$4$', '$5$', '$6$', '$7$', '$8$', '$9$', '$10$', '$11$', '$12$']]
-            }
+              headers: ['$n$', '$0$', '$1$', '$2$', '$3$', '$4$', '$5$', '$6$', '$7$', '$8$', '$9$', '$10$', '$11$', '$12$', '$13$', '$14$', '$15$'],
+              rows: [
+                ['Carré parfait $n^2$', '$0$', '$1$', '$4$', '$9$', '$16$', '$25$', '$36$', '$49$', '$64$', '$81$', '$100$', '$121$', '$144$', '$169$', '$196$', '$225$'],
+                ['Racine $\\sqrt{n^2}$', '$0$', '$1$', '$2$', '$3$', '$4$', '$5$', '$6$', '$7$', '$8$', '$9$', '$10$', '$11$', '$12$', '$13$', '$14$', '$15$']
+              ]
+            },
+            remarque: 'Attention à la condition d’existence sur une expression littérale : $\\sqrt{x - 3}$ existe si et seulement si $x - 3 \\ge 0$, c’est-à-dire $x \\ge 3$.'
           },
           {
             numero: '1.2',
-            titre: 'Racine carrée d’un carré : $\\sqrt{a^2} = |a|$',
+            titre: 'Distinguer $(\\sqrt{a})^2 = a$ et $\\sqrt{a^2} = |a|$',
             contenu: [
-              'Quel que soit le nombre réel $a$ (positif ou négatif), son carré $a^2$ est toujours positif ou nul, donc $\\sqrt{a^2}$ existe toujours et est positif ou nul.',
-              'Ainsi, $\\sqrt{a^2} = |a|$ : cela vaut $a$ si $a \\ge 0$, et $-a$ si $a < 0$.'
+              'Beaucoup d’élèves confondent ces deux formules très proches. Dans $(\\sqrt{a})^2 = a$, le nombre $a$ doit nécessairement être positif ou nul pour que $\\sqrt{a}$ existe.',
+              'Dans $\\sqrt{a^2}$, au contraire, $a$ peut être quelconque (positif, nul ou négatif) car $a^2$ est toujours positif ou nul. Mais comme une racine carrée est par définition toujours positive ou nulle, $\\sqrt{a^2}$ ne vaut pas toujours $a$ : il vaut la valeur absolue $|a|$.'
             ],
-            formules: ['\\sqrt{a^2} = |a| = \\begin{cases} a & \\text{si } a \\ge 0 \\\\ -a & \\text{si } a < 0 \\end{cases}'],
-            exempleResolu: {
-              titre: 'Exemple résolu pas à pas : calculer $\\sqrt{a^2}$ sans piège de signe',
-              enonce: 'Calculer $E = \\sqrt{(-6)^2}$ et $F = \\sqrt{(2 - \\sqrt{5})^2}$.',
+            formules: [
+              '\\sqrt{a^2} = |a| = \\begin{cases} a & \\text{si } a \\ge 0 \\\\ -a & \\text{si } a < 0 \\end{cases}'
+            ],
+            demonstration: {
+              titre: 'Justification rigoureuse de $\\sqrt{a^2} = |a|$',
               etapes: [
-                'Pour $E$ : $(-6)^2 = 36$, donc $E = \\sqrt{36} = 6 = |-6|$.',
-                'Pour $F$ : on compare $2$ et $\\sqrt{5}$ en élevant au carré : $2^2 = 4$ et $(\\sqrt{5})^2 = 5$. Comme $4 < 5$, on a $2 < \\sqrt{5}$, donc $2 - \\sqrt{5} < 0$.',
-                'Par suite, $F = |2 - \\sqrt{5}| = -(2 - \\sqrt{5}) = \\sqrt{5} - 2$.'
+                'Si $a \\ge 0$, alors $a$ est un nombre positif ou nul dont le carré vaut $a^2$ : par définition, $\\sqrt{a^2} = a = |a|$.',
+                'Si $a < 0$, alors $-a > 0$ et $(-a)^2 = a^2$ : l’unique nombre positif dont le carré vaut $a^2$ est donc $-a = |a|$.'
               ],
-              conclusion: '$E = 6$ et $F = \\sqrt{5} - 2$ (les deux résultats sont bien positifs).'
+              conclusion: 'Pour tout nombre réel $a$ (positif ou négatif), $\\sqrt{a^2} = |a|$.'
+            },
+            exemplesResolus: [
+              {
+                titre: 'Exemple 1 (Direct) : calculs avec des nombres négatifs',
+                enonce: 'Calculer $E_1 = \\sqrt{(-6)^2}$ et $E_2 = \\sqrt{(-\\frac{3}{4})^2}$.',
+                etapes: [
+                  '$E_1 = |-6| = 6$ (vérification : $(-6)^2 = 36$ et $\\sqrt{36} = 6$).',
+                  '$E_2 = |-\\frac{3}{4}| = \\frac{3}{4}$.'
+                ],
+                conclusion: '$E_1 = 6$ et $E_2 = \\frac{3}{4}$.'
+              },
+              {
+                titre: 'Exemple 2 (Piège BFEM) : racine carrée d’un carré d’expression',
+                enonce: 'Écrire sans radical $F_1 = \\sqrt{(2 - \\sqrt{5})^2}$ et $F_2 = \\sqrt{(3 - 2\\sqrt{2})^2}$.',
+                etapes: [
+                  'Pour $F_1$ : on compare $2$ et $\\sqrt{5}$ en élevant au carré : $2^2 = 4$ et $(\\sqrt{5})^2 = 5$. Comme $4 < 5$, $2 < \\sqrt{5}$, donc $2 - \\sqrt{5} < 0$. Ainsi $F_1 = |2 - \\sqrt{5}| = -(2 - \\sqrt{5}) = \\sqrt{5} - 2$.',
+                  'Pour $F_2$ : $3^2 = 9$ et $(2\\sqrt{2})^2 = 8$, donc $3 > 2\\sqrt{2}$, d’où $3 - 2\\sqrt{2} > 0$. Ainsi $F_2 = |3 - 2\\sqrt{2}| = 3 - 2\\sqrt{2}$.'
+                ],
+                conclusion: '$F_1 = \\sqrt{5} - 2$ et $F_2 = 3 - 2\\sqrt{2}$ (deux résultats bien positifs).'
+              }
+            ]
+          },
+          {
+            numero: '1.3',
+            titre: 'Nombres rationnels, irrationnels et valeurs exactes',
+            contenu: [
+              'Lorsque $a$ n’est pas le carré d’un nombre rationnel (par exemple $2, 3, 5, 7, 10$), le nombre $\\sqrt{a}$ est un nombre irrationnel : son écriture décimale est infinie et non périodique.',
+              'Au BFEM, on conserve toujours la valeur exacte (avec le symbole $\\sqrt{\\phantom{x}}$) tout au long des calculs. On ne passe à une valeur décimale approchée qu’à la toute dernière ligne si l’énoncé le demande explicitement.'
+            ],
+            tableau: {
+              headers: ['Valeur exacte', 'Approximation à $10^{-3}$ près', 'Encadrement au centième'],
+              rows: [
+                ['$\\sqrt{2}$', '$1,414$', '$1,41 < \\sqrt{2} < 1,42$'],
+                ['$\\sqrt{3}$', '$1,732$', '$1,73 < \\sqrt{3} < 1,74$'],
+                ['$\\sqrt{5}$', '$2,236$', '$2,23 < \\sqrt{5} < 2,24$']
+              ]
             }
           }
         ]
@@ -137,128 +178,215 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-2',
         title: '2. Propriétés opératoires sur les radicaux',
         paragraphs: [
-          'Les racines carrées se combinent très bien avec la multiplication et la division, mais jamais directement avec l’addition ou la soustraction.'
+          'Les radicaux obéissent à des règles précises : ils se combinent naturellement avec la multiplication et la division, mais jamais directement avec l’addition ou la soustraction.'
         ],
         subsections: [
           {
             numero: '2.1',
-            titre: 'Produit et quotient de racines carrées',
+            titre: 'Racine carrée d’un produit : $\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$',
             contenu: [
-              'Pour tous nombres réels positifs $a \\ge 0$ et $b \\ge 0$, la racine carrée d’un produit est égale au produit des racines carrées.',
-              'De même, pour $a \\ge 0$ et $b > 0$, la racine carrée d’un quotient est égale au quotient des racines carrées.'
+              'Pour tous nombres réels positifs $a \\ge 0$ et $b \\ge 0$, la racine carrée du produit est égale au produit des racines carrées. Cette règle s’étend à un produit de trois facteurs ou plus : $\\sqrt{a \\times b \\times c} = \\sqrt{a}\\sqrt{b}\\sqrt{c}$.'
             ],
-            formules: [
-              '\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b} \\quad (a \\ge 0,\\; b \\ge 0)',
-              '\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}} \\quad (a \\ge 0,\\; b > 0)'
-            ],
-            exempleResolu: {
-              titre: 'Exemple résolu pas à pas : produit et quotient',
-              enonce: 'Calculer $P = \\sqrt{2} \\times \\sqrt{18}$ et $Q = \\sqrt{\\frac{49}{16}}$.',
+            formules: ['\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b} \\qquad (a \\ge 0,\\; b \\ge 0)'],
+            demonstration: {
+              titre: 'Démonstration de $\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$',
               etapes: [
-                '$P = \\sqrt{2 \\times 18} = \\sqrt{36} = 6$.',
-                '$Q = \\frac{\\sqrt{49}}{\\sqrt{16}} = \\frac{7}{4} = 1,75$.'
+                'Comme $a \\ge 0$ et $b \\ge 0$, les deux nombres $\\sqrt{a}$ et $\\sqrt{b}$ existent et sont positifs, donc leur produit $\\sqrt{a} \\times \\sqrt{b}$ est positif ou nul.',
+                'Calculons le carré de ce produit : $(\\sqrt{a} \\times \\sqrt{b})^2 = (\\sqrt{a})^2 \\times (\\sqrt{b})^2 = a \\times b$.',
+                'Or $\\sqrt{a \\times b}$ est l’unique nombre positif ou nul dont le carré vaut $a \\times b$.'
               ],
-              conclusion: '$P = 6$ et $Q = \\frac{7}{4}$.'
+              conclusion: '$\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$.'
+            },
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : utiliser la règle dans les deux sens',
+              enonce: 'Calculer $P_1 = \\sqrt{2} \\times \\sqrt{18}$ et $P_2 = \\sqrt{25 \\times 9 \\times 4}$.',
+              etapes: [
+                'Sens « regrouper » : $P_1 = \\sqrt{2 \\times 18} = \\sqrt{36} = 6$.',
+                'Sens « séparer » : $P_2 = \\sqrt{25} \\times \\sqrt{9} \\times \\sqrt{4} = 5 \\times 3 \\times 2 = 30$.'
+              ],
+              conclusion: '$P_1 = 6$ et $P_2 = 30$.'
             }
           },
           {
             numero: '2.2',
-            titre: 'Somme et différence : ce qui est interdit',
+            titre: 'Racine carrée d’un quotient : $\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$',
             contenu: [
-              'En général, pour $a > 0$ et $b > 0$, $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$ et $\\sqrt{a - b} \\neq \\sqrt{a} - \\sqrt{b}$.',
-              'Contre-exemple classique au BFEM : $\\sqrt{9 + 16} = \\sqrt{25} = 5$, alors que $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7 \\neq 5$.'
+              'Pour tout réel $a \\ge 0$ et tout réel strictement positif $b > 0$, la racine carrée du quotient est égale au quotient des racines carrées.',
+              'Cette propriété est particulièrement pratique pour calculer la racine carrée d’un nombre décimal en le transformant d’abord en fraction décimale.'
             ],
+            formules: ['\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}} \\qquad (a \\ge 0,\\; b > 0)'],
+            demonstration: {
+              titre: 'Démonstration de $\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$',
+              etapes: [
+                'Pour $a \\ge 0$ et $b > 0$, le quotient $\\frac{\\sqrt{a}}{\\sqrt{b}}$ est bien défini (car $\\sqrt{b} > 0$) et positif ou nul.',
+                'Élevons-le au carré : $\\left(\\frac{\\sqrt{a}}{\\sqrt{b}}\\right)^2 = \\frac{(\\sqrt{a})^2}{(\\sqrt{b})^2} = \\frac{a}{b}$.'
+              ],
+              conclusion: 'Par unicité de la racine carrée positive, $\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$.'
+            },
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : fractions et nombres décimaux',
+              enonce: 'Calculer $Q_1 = \\sqrt{\\frac{49}{16}}$, $Q_2 = \\frac{\\sqrt{75}}{\\sqrt{3}}$ et $Q_3 = \\sqrt{0,36}$.',
+              etapes: [
+                '$Q_1 = \\frac{\\sqrt{49}}{\\sqrt{16}} = \\frac{7}{4} = 1,75$.',
+                '$Q_2 = \\sqrt{\\frac{75}{3}} = \\sqrt{25} = 5$.',
+                '$Q_3 = \\sqrt{\\frac{36}{100}} = \\frac{\\sqrt{36}}{\\sqrt{100}} = \\frac{6}{10} = 0,6$.'
+              ],
+              conclusion: '$Q_1 = \\frac{7}{4}$, $Q_2 = 5$ et $Q_3 = 0,6$.'
+            }
+          },
+          {
+            numero: '2.3',
+            titre: 'Somme et différence : pourquoi $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$',
+            contenu: [
+              'Pour tous nombres réels strictement positifs $a > 0$ et $b > 0$, on a toujours $\\sqrt{a + b} < \\sqrt{a} + \\sqrt{b}$. La racine carrée ne se distribue JAMAIS sur une addition ni sur une soustraction.'
+            ],
+            demonstration: {
+              titre: 'Preuve par les carrés',
+              etapes: [
+                'Comparons les carrés des deux nombres positifs $\\sqrt{a + b}$ et $\\sqrt{a} + \\sqrt{b}$.',
+                '$(\\sqrt{a + b})^2 = a + b$.',
+                '$(\\sqrt{a} + \\sqrt{b})^2 = (\\sqrt{a})^2 + 2\\sqrt{a}\\sqrt{b} + (\\sqrt{b})^2 = a + b + 2\\sqrt{ab}$.',
+                'Comme $a > 0$ et $b > 0$, on a $2\\sqrt{ab} > 0$, donc $a + b < a + b + 2\\sqrt{ab}$.'
+              ],
+              conclusion: 'Pour $a > 0$ et $b > 0$, $\\sqrt{a + b} < \\sqrt{a} + \\sqrt{b}$ (ils ne sont jamais égaux).'
+            },
             erreursFrequentes: [
-              '1) Écrire $\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 7$ au lieu de calculer d’abord sous le radical ($\\sqrt{25} = 5$).',
-              '2) Additionner des radicaux différents comme $\\sqrt{2} + \\sqrt{3} = \\sqrt{5}$ (faux : on ne peut regrouper que des termes ayant le même radical).'
+              '1) Écrire $\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 7$ au lieu de calculer d’abord sous le radical : $\\sqrt{25} = 5$.',
+              '2) Écrire $\\sqrt{2} + \\sqrt{3} = \\sqrt{5}$ : on ne peut additionner que des termes ayant le même radical (comme $2\\sqrt{3} + 5\\sqrt{3} = 7\\sqrt{3}$).'
             ]
           }
         ]
       },
       {
         id: 'sec-3',
-        title: '3. Simplifier $a\\sqrt{b}$ et rendre rationnel un dénominateur',
+        title: '3. Simplifier $a\\sqrt{b}$, développer et rendre rationnel un dénominateur',
         paragraphs: [
-          'C’est le savoir-faire le plus évalué dans l’exercice 1 du BFEM au Sénégal.'
+          'Cette partie regroupe les techniques algébriques les plus évaluées dans les sujets du BFEM au Sénégal.'
         ],
         subsections: [
           {
             numero: '3.1',
-            titre: 'Écrire sous la forme $a\\sqrt{b}$ et réduire une somme',
+            titre: 'Écrire sous la forme $a\\sqrt{b}$ et réduire une somme algébrique',
             contenu: [
-              'Pour simplifier $\\sqrt{N}$ sous la forme $a\\sqrt{b}$ (avec $b$ entier naturel le plus petit possible), on décompose $N$ en produit faisant apparaître le plus grand carré parfait possible.',
-              'Une fois tous les radicaux ramenés au même radical $\\sqrt{b}$, on factorise par $\\sqrt{b}$ exactement comme avec une lettre $x$.'
+              'Simplifier $\\sqrt{N}$ sous la forme $a\\sqrt{b}$ consiste à extraire le plus grand carré parfait qui divise $N$, afin que l’entier $b$ restant sous le radical soit le plus petit possible.',
+              'Lorsque $N$ est grand, on peut décomposer $N$ en produit de facteurs premiers : chaque paire de facteurs identiques sort du radical (ex. $180 = 2^2 \\times 3^2 \\times 5 = 6^2 \\times 5$, donc $\\sqrt{180} = 6\\sqrt{5}$).'
             ],
             methode: [
-              'Repérer le radical cible $\\sqrt{b}$ (souvent donné dans l’énoncé, ex. $\\sqrt{2}$ ou $\\sqrt{3}$).',
-              'Diviser chaque radicande par $b$ pour faire apparaître un carré parfait ($4, 9, 16, 25, 36\\dots$).',
-              'Appliquer $\\sqrt{k^2 \\times b} = k\\sqrt{b}$, puis réduire les coefficients devant $\\sqrt{b}$.'
+              'Repérer le radical commun $\\sqrt{b}$ (souvent indiqué dans la consigne, ex. « sous la forme $a\\sqrt{2}$ »).',
+              'Diviser chaque radicande par $b$ pour faire apparaître un carré parfait ($4, 9, 16, 25, 36, 49, 64, 81, 100\\dots$).',
+              'Appliquer $\\sqrt{k^2 \\times b} = k\\sqrt{b}$, puis factoriser par $\\sqrt{b}$ pour additionner/soustraire les coefficients.'
             ],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : réduire une somme (type BFEM)',
-              enonce: 'Écrire $A = 3\\sqrt{8} - 5\\sqrt{18} + \\sqrt{50}$ sous la forme $a\\sqrt{2}$.',
+              titre: 'Exemple résolu pas à pas : somme de radicaux (sujet BFEM)',
+              enonce: 'Écrire $A = 3\\sqrt{8} - 5\\sqrt{18} + \\sqrt{50} + 2\\sqrt{32}$ sous la forme $a\\sqrt{2}$.',
               etapes: [
                 '$\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$.',
                 '$\\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}$.',
                 '$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$.',
-                '$A = 3(2\\sqrt{2}) - 5(3\\sqrt{2}) + 5\\sqrt{2} = (6 - 15 + 5)\\sqrt{2} = -4\\sqrt{2}$.'
+                '$\\sqrt{32} = \\sqrt{16 \\times 2} = 4\\sqrt{2}$.',
+                '$A = 3(2\\sqrt{2}) - 5(3\\sqrt{2}) + 5\\sqrt{2} + 2(4\\sqrt{2}) = (6 - 15 + 5 + 8)\\sqrt{2} = 4\\sqrt{2}$.'
               ],
-              conclusion: '$A = -4\\sqrt{2}$.'
+              conclusion: '$A = 4\\sqrt{2}$.'
             }
           },
           {
             numero: '3.2',
-            titre: 'Supprimer un radical au dénominateur (expression conjuguée)',
+            titre: 'Développer, réduire et reconnaître un carré sous un radical',
             contenu: [
-              'Cas 1 — Dénominateur de la forme $k\\sqrt{b}$ : on multiplie le numérateur et le dénominateur par $\\sqrt{b}$.',
-              'Cas 2 — Dénominateur de la forme $u + \\sqrt{v}$ ou $\\sqrt{u} - \\sqrt{v}$ : on multiplie le numérateur et le dénominateur par son expression conjuguée (obtenue en changeant le signe entre les deux termes) pour appliquer $(A - B)(A + B) = A^2 - B^2$.'
+              'Les trois identités remarquables s’appliquent intégralement avec les racines carrées. En sens inverse, savoir reconnaître un carré parfait $(u \\pm v)^2$ permet de simplifier une double racine comme $\\sqrt{7 + 4\\sqrt{3}}$ (classique pour viser la mention au BFEM).'
             ],
             formules: [
-              '\\frac{c}{\\sqrt{b}} = \\frac{c\\sqrt{b}}{b} \\qquad \\text{et} \\qquad (\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b'
+              '(\\sqrt{a} + \\sqrt{b})^2 = a + b + 2\\sqrt{ab}',
+              '(\\sqrt{a} - \\sqrt{b})^2 = a + b - 2\\sqrt{ab}',
+              '(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b'
             ],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : expression conjuguée',
-              enonce: 'Rendre rationnel le dénominateur de $B = \\frac{6}{\\sqrt{5} - \\sqrt{2}}$.',
+              titre: 'Exemple résolu pas à pas : calcul du carré puis double radical (Mention BFEM)',
+              enonce: '1) Développer $(2 + \\sqrt{3})^2$. 2) En déduire une écriture simple de $M = \\sqrt{7 + 4\\sqrt{3}}$.',
               etapes: [
-                'L’expression conjuguée de $\\sqrt{5} - \\sqrt{2}$ est $\\sqrt{5} + \\sqrt{2}$.',
-                '$B = \\frac{6(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5} - \\sqrt{2})(\\sqrt{5} + \\sqrt{2})} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{5 - 2} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{3}$.',
-                'On simplifie par $3$ : $B = 2(\\sqrt{5} + \\sqrt{2}) = 2\\sqrt{5} + 2\\sqrt{2}$.'
+                '$(2 + \\sqrt{3})^2 = 2^2 + 2 \\times 2 \\times \\sqrt{3} + (\\sqrt{3})^2 = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$.',
+                'On remplace dans $M$ : $M = \\sqrt{(2 + \\sqrt{3})^2} = |2 + \\sqrt{3}|$.',
+                'Comme $2 + \\sqrt{3} > 0$, on obtient directement $M = 2 + \\sqrt{3}$.'
               ],
-              conclusion: '$B = 2\\sqrt{5} + 2\\sqrt{2}$.'
+              conclusion: '$M = 2 + \\sqrt{3}$.'
             }
+          },
+          {
+            numero: '3.3',
+            titre: 'Rendre rationnel un dénominateur (expression conjuguée)',
+            contenu: [
+              'Rendre rationnel le dénominateur d’une fraction signifie transformer son écriture afin qu’aucun radical ne figure plus au dénominateur, sans changer la valeur de la fraction.',
+              'Cas 1 — Dénominateur simple $k\\sqrt{b}$ : on multiplie numérateur et dénominateur par $\\sqrt{b}$.',
+              'Cas 2 — Dénominateur binôme $u - \\sqrt{v}$, $u + \\sqrt{v}$ ou $\\sqrt{u} \\pm \\sqrt{v}$ : on multiplie numérateur et dénominateur par son expression conjuguée pour faire apparaître $(A - B)(A + B) = A^2 - B^2$, ce qui élimine tous les radicaux au dénominateur.'
+            ],
+            formules: [
+              '\\frac{c}{\\sqrt{b}} = \\frac{c\\sqrt{b}}{b} \\qquad ; \\qquad \\frac{c}{\\sqrt{a} - \\sqrt{b}} = \\frac{c(\\sqrt{a} + \\sqrt{b})}{a - b}'
+            ],
+            exemplesResolus: [
+              {
+                titre: 'Exemple 1 : fraction avec expression conjuguée',
+                enonce: 'Rendre rationnel le dénominateur de $B = \\frac{6}{\\sqrt{5} - \\sqrt{2}}$.',
+                etapes: [
+                  'Le conjugué de $\\sqrt{5} - \\sqrt{2}$ est $\\sqrt{5} + \\sqrt{2}$.',
+                  '$B = \\frac{6(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5} - \\sqrt{2})(\\sqrt{5} + \\sqrt{2})} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{5 - 2} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{3}$.',
+                  'On simplifie par $3$ : $B = 2\\sqrt{5} + 2\\sqrt{2}$.'
+                ],
+                conclusion: '$B = 2\\sqrt{5} + 2\\sqrt{2}$.'
+              },
+              {
+                titre: 'Exemple 2 (Classique BFEM) : somme de deux inverses conjugués',
+                enonce: 'Montrer que $S = \\frac{1}{\\sqrt{3} - \\sqrt{2}} + \\frac{1}{\\sqrt{3} + \\sqrt{2}}$ est égal à $2\\sqrt{3}$.',
+                etapes: [
+                  'On met au même dénominateur $(\\sqrt{3} - \\sqrt{2})(\\sqrt{3} + \\sqrt{2}) = 3 - 2 = 1$.',
+                  '$S = \\frac{(\\sqrt{3} + \\sqrt{2}) + (\\sqrt{3} - \\sqrt{2})}{1} = 2\\sqrt{3}$.'
+                ],
+                conclusion: '$S = 2\\sqrt{3}$.'
+              }
+            ]
           }
         ]
       },
       {
         id: 'sec-4',
-        title: '4. Comparaison et résolution de l’équation $x^2 = a$',
+        title: '4. Comparaison, encadrement et résolution de $x^2 = a$',
         paragraphs: [
-          'Les racines carrées permettent de comparer des grandeurs exactes et de résoudre les équations simples du second degré.'
+          'Les propriétés d’ordre permettent de comparer sans calculatrice deux réels contenant des radicaux, d’encadrer une expression irrationnelle et de résoudre les équations du type $x^2 = a$.'
         ],
         subsections: [
           {
             numero: '4.1',
-            titre: 'Comparer deux nombres comportant des racines carrées',
+            titre: 'Comparer deux réels avec radicaux et encadrer une expression',
             contenu: [
-              'Deux nombres réels positifs sont rangés dans le même ordre que leurs carrés : pour $x \\ge 0$ et $y \\ge 0$, $x < y \\iff x^2 < y^2$.',
-              'Attention : si les deux nombres sont négatifs, leurs carrés sont rangés dans l’ordre inverse !'
+              'Règle de comparaison : deux nombres réels positifs sont rangés dans le même ordre que leurs carrés ($0 \\le x < y \\iff x^2 < y^2$). En revanche, deux nombres négatifs sont rangés dans l’ordre inverse de leurs carrés.',
+              'Règle d’encadrement (très fréquente au BFEM) : lorsqu’on multiplie un encadrement par un nombre négatif, il faut inverser le sens des inégalités (et donc échanger les bornes) !'
             ],
-            exempleResolu: {
-              titre: 'Exemple résolu pas à pas : comparer $3\\sqrt{5}$ et $2\\sqrt{11}$',
-              enonce: 'Comparer sans calculatrice les deux nombres positifs $3\\sqrt{5}$ et $2\\sqrt{11}$.',
-              etapes: [
-                '$(3\\sqrt{5})^2 = 3^2 \\times 5 = 9 \\times 5 = 45$.',
-                '$(2\\sqrt{11})^2 = 2^2 \\times 11 = 4 \\times 11 = 44$.',
-                'Comme $45 > 44$ et que $3\\sqrt{5} > 0$ et $2\\sqrt{11} > 0$, on en déduit $3\\sqrt{5} > 2\\sqrt{11}$.'
-              ],
-              conclusion: '$3\\sqrt{5} > 2\\sqrt{11}$.'
-            }
+            exemplesResolus: [
+              {
+                titre: 'Exemple 1 : comparer $3\\sqrt{5}$ et $2\\sqrt{11}$',
+                enonce: 'Comparer sans calculatrice $3\\sqrt{5}$ et $2\\sqrt{11}$.',
+                etapes: [
+                  'Les deux nombres sont positifs. On calcule leurs carrés : $(3\\sqrt{5})^2 = 9 \\times 5 = 45$ et $(2\\sqrt{11})^2 = 4 \\times 11 = 44$.',
+                  'Comme $45 > 44$, on conclut $3\\sqrt{5} > 2\\sqrt{11}$.'
+                ],
+                conclusion: '$3\\sqrt{5} > 2\\sqrt{11}$.'
+              },
+              {
+                titre: 'Exemple 2 (Classique BFEM Sénégal) : encadrement avec signe moins',
+                enonce: 'Sachant que $1,732 < \\sqrt{3} < 1,733$, donner un encadrement de $X = 5 - 2\\sqrt{3}$ à $10^{-2}$ près.',
+                etapes: [
+                  'On multiplie par $-2 < 0$ (le sens des inégalités change !) : $-2 \\times 1,733 < -2\\sqrt{3} < -2 \\times 1,732$, soit $-3,466 < -2\\sqrt{3} < -3,464$.',
+                  'On ajoute $5$ à chaque membre : $5 - 3,466 < 5 - 2\\sqrt{3} < 5 - 3,464$, soit $1,534 < X < 1,536$.',
+                  'À $10^{-2}$ près (au centième), on arrondit par défaut à gauche et par excès à droite : $1,53 < X < 1,54$.'
+                ],
+                conclusion: '$1,53 < 5 - 2\\sqrt{3} < 1,54$.'
+              }
+            ]
           },
           {
             numero: '4.2',
-            titre: 'Résolution de l’équation $x^2 = a$',
+            titre: 'Résolution de l’équation $x^2 = a$ et équations associées',
             contenu: [
-              'Le nombre de solutions réelles de l’équation $x^2 = a$ dépend uniquement du signe de $a$ :'
+              'Résoudre $x^2 = a$ dans $\\mathbb{R}$ revient à chercher tous les réels dont le carré vaut $a$. On distingue trois cas selon le signe de $a$. On ramène aussi facilement à cette forme des équations comme $3x^2 - 12 = 0$ ou $(x - 1)^2 = 5$.'
             ],
             tableau: {
               headers: ['Signe de $a$', 'Nombre de solutions', 'Ensemble des solutions $S$'],
@@ -269,18 +397,18 @@ export const LESSONS_3EME_MATHS_PART1 = [
               ]
             },
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : jardin carré à Thiès',
-              enonce: 'À Thiès, un jardin carré a une aire de $75\\text{ m}^2$. Calculer la valeur exacte de son côté $c$ sous la forme $a\\sqrt{3}$.',
+              titre: 'Exemple résolu pas à pas : terrain maraîcher à Thiès et clôture en FCFA',
+              enonce: 'À Thiès, un jardin carré a une aire de $75\\text{ m}^2$. 1) Calculer son côté exact $c$ sous la forme $a\\sqrt{3}$. 2) Le grillage coûte $2\\,500\\text{ FCFA}$ le mètre. Estimer le coût de la clôture (avec $\\sqrt{3} \\approx 1,73$).',
               etapes: [
-                'L’aire vaut $c^2 = 75$. L’équation $c^2 = 75$ a deux solutions réelles : $\\sqrt{75}$ et $-\\sqrt{75}$.',
-                'Comme une longueur est strictement positive ($c > 0$), on retient uniquement $c = \\sqrt{75}$.',
-                'On simplifie : $c = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\text{ m}$.'
+                '1) $c^2 = 75$ donne $c = \\sqrt{75}$ ou $c = -\\sqrt{75}$. Comme une longueur est strictement positive, $c = \\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\text{ m}$.',
+                '2) Le périmètre vaut $P = 4c = 20\\sqrt{3}\\text{ m} \\approx 20 \\times 1,73 = 34,6\\text{ m}$ (soit $35\\text{ m}$ de grillage à acheter).',
+                'Coût estimé : $35 \\times 2\\,500 = 87\\,500\\text{ FCFA}$.'
               ],
-              conclusion: 'Le côté du jardin mesure exactement $5\\sqrt{3}\\text{ m}$ (soit environ $8,66\\text{ m}$).'
+              conclusion: 'Le côté mesure exactement $5\\sqrt{3}\\text{ m}$ et la clôture coûte environ $87\\,500\\text{ FCFA}$.'
             },
             erreursFrequentes: [
-              '1) Oublier la solution négative $-\\sqrt{a}$ lorsqu’on résout $x^2 = a$ dans $\\mathbb{R}$ (ex. $x^2 = 9$ donne $S = \\{-3 \\,;\\, 3\\}$, pas seulement $3$).',
-              '2) Écrire $x = \\sqrt{-4} = -2$ pour $x^2 = -4$, alors qu’un carré ne peut jamais être négatif ($S = \\varnothing$).'
+              '1) Oublier la solution négative $-\\sqrt{a}$ lorsqu’on résout $x^2 = a$ dans $\\mathbb{R}$ (ex. $x^2 = 9$ donne $S = \\{-3 ; 3\\}$).',
+              '2) Oublier de retourner les inégalités dans un encadrement lorsqu’on multiplie par un nombre négatif.'
             ]
           }
         ]
@@ -298,14 +426,17 @@ export const LESSONS_3EME_MATHS_PART1 = [
       { id: 'q9', question: 'Calculer $(\\sqrt{5} - 2)(\\sqrt{5} + 2)$ :', options: ['$1$', '$3$', '$9$', '$\\sqrt{5}$'], correctIndex: 0, explanation: '$(\\sqrt{5})^2 - 2^2 = 5 - 4 = 1$.' },
       { id: 'q10', question: 'Quel est le plus grand nombre entre $2\\sqrt{7}$ et $3\\sqrt{3}$ ?', options: ['$3\\sqrt{3}$', '$2\\sqrt{7}$', 'Ils sont égaux', 'Impossible à savoir'], correctIndex: 1, explanation: '$(2\\sqrt{7})^2 = 28$ et $(3\\sqrt{3})^2 = 27$. Comme $28 > 27$, $2\\sqrt{7} > 3\\sqrt{3}$.' },
       { id: 'q11', question: 'Combien de solutions réelles possède l’équation $x^2 + 9 = 0$ ?', options: ['$2$', '$1$', '$0$ (aucune)', '$3$'], correctIndex: 2, explanation: '$x^2 = -9 < 0$, or un carré est toujours positif ou nul : $S = \\varnothing$.' },
-      { id: 'q12', question: 'Simplifier $\\sqrt{\\frac{81}{25}}$ :', options: ['$\\frac{9}{25}$', '$\\frac{81}{5}$', '$\\frac{9}{5}$', '$\\frac{3}{5}$'], correctIndex: 2, explanation: '$\\frac{\\sqrt{81}}{\\sqrt{25}} = \\frac{9}{5}$.' }
+      { id: 'q12', question: 'Simplifier $\\sqrt{\\frac{81}{25}}$ :', options: ['$\\frac{9}{25}$', '$\\frac{81}{5}$', '$\\frac{9}{5}$', '$\\frac{3}{5}$'], correctIndex: 2, explanation: '$\\frac{\\sqrt{81}}{\\sqrt{25}} = \\frac{9}{5}$.' },
+      { id: 'q13', question: 'Que vaut $\\sqrt{0,36}$ ?', options: ['$0,06$', '$0,6$', '$6$', '$0,18$'], correctIndex: 1, explanation: '$\\sqrt{0,36} = \\sqrt{\\frac{36}{100}} = \\frac{6}{10} = 0,6$.' },
+      { id: 'q14', question: 'Pour quelles valeurs de $x$ l’expression $\\sqrt{x - 3}$ existe-t-elle ?', options: ['$x \\ge 0$', '$x \\ge 3$', '$x > -3$', 'Tout réel $x$'], correctIndex: 1, explanation: 'Il faut que le radicande soit positif ou nul : $x - 3 \\ge 0 \\iff x \\ge 3$.' },
+      { id: 'q15', question: 'Simplifier $\\sqrt{(2 - \\sqrt{5})^2}$ :', options: ['$2 - \\sqrt{5}$', '$\\sqrt{5} - 2$', '$2 + \\sqrt{5}$', '$9$'], correctIndex: 1, explanation: 'Comme $2 < \\sqrt{5}$, $2 - \\sqrt{5} < 0$, donc $|2 - \\sqrt{5}| = \\sqrt{5} - 2$.' }
     ],
     exercises: [
       {
         id: 'ex1',
         title: 'Exercice 1 : Réduire une somme de radicaux (type BFEM)',
         statement: 'Écrire sous la forme $a\\sqrt{2}$ :\n\\[A = 3\\sqrt{8} - 5\\sqrt{18} + \\sqrt{50}\\]',
-        solution: 'On extrait les carrés parfaits de chaque radical :\n\\[\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}\\]\n\\[\\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}\\]\n\\[\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\]\nOn remplace dans $A$ :\n\\[A = 3(2\\sqrt{2}) - 5(3\\sqrt{2}) + 5\\sqrt{2} = (6 - 15 + 5)\\sqrt{2} = -4\\sqrt{2}\\]'
+        solution: 'On extrait les carrés parfaits de chaque radical :\n\\[\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}, \\quad \\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}, \\quad \\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\]\\nOn remplace dans $A$ :\n\\[A = 3(2\\sqrt{2}) - 5(3\\sqrt{2}) + 5\\sqrt{2} = (6 - 15 + 5)\\sqrt{2} = -4\\sqrt{2}\\]'
       },
       {
         id: 'ex2',
@@ -323,13 +454,19 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'ex4',
         title: 'Exercice 4 : Comparaison et valeur absolue',
         statement: '1) Comparer $4\\sqrt{3}$ et $5\\sqrt{2}$.\n2) En déduire une écriture sans radical de $F = \\sqrt{(4\\sqrt{3} - 5\\sqrt{2})^2}$.',
-        solution: '1) On calcule les carrés des deux nombres positifs :\n\\[(4\\sqrt{3})^2 = 16 \\times 3 = 48 \\qquad \\text{et} \\qquad (5\\sqrt{2})^2 = 25 \\times 2 = 50\\]\nComme $48 < 50$, on a $4\\sqrt{3} < 5\\sqrt{2}$, donc $4\\sqrt{3} - 5\\sqrt{2} < 0$.\n2) Par définition, $F = |4\\sqrt{3} - 5\\sqrt{2}| = -(4\\sqrt{3} - 5\\sqrt{2}) = 5\\sqrt{2} - 4\\sqrt{3}$.'
+        solution: '1) On calcule les carrés des deux nombres positifs :\n\\[(4\\sqrt{3})^2 = 16 \\times 3 = 48 \\qquad \\text{et} \\qquad (5\\sqrt{2})^2 = 25 \\times 2 = 50\\]\\nComme $48 < 50$, on a $4\\sqrt{3} < 5\\sqrt{2}$, donc $4\\sqrt{3} - 5\\sqrt{2} < 0$.\n2) Par définition, $F = |4\\sqrt{3} - 5\\sqrt{2}| = -(4\\sqrt{3} - 5\\sqrt{2}) = 5\\sqrt{2} - 4\\sqrt{3}$.'
       },
       {
         id: 'ex5',
         title: 'Exercice 5 : Problème BFEM — Terrain maraîcher à Thiès',
         statement: 'Un champ carré à Thiès a une aire de $75\\text{ m}^2$.\n1) Calculer la valeur exacte de son côté $c$ sous la forme $a\\sqrt{3}$.\n2) Calculer son périmètre $P$ sous la forme $k\\sqrt{3}$, puis en donner une valeur approchée au mètre près (on prendra $\\sqrt{3} \\approx 1,73$).',
-        solution: '1) $c^2 = 75$ avec $c > 0$, donc :\n\\[c = \\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\text{ m}\\]\n2) Le périmètre vaut :\n\\[P = 4 \\times c = 4 \\times 5\\sqrt{3} = 20\\sqrt{3}\\text{ m}\\]\nValeur approchée : $P \\approx 20 \\times 1,73 = 34,6\\text{ m}$, soit environ $35\\text{ m}$ de clôture.'
+        solution: '1) $c^2 = 75$ avec $c > 0$, donc :\n\\[c = \\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\text{ m}\\]\n2) Le périmètre vaut :\n\\[P = 4 \\times c = 4 \\times 5\\sqrt{3} = 20\\sqrt{3}\\text{ m}\\]\\nValeur approchée : $P \\approx 20 \\times 1,73 = 34,6\\text{ m}$, soit environ $35\\text{ m}$ de clôture.'
+      },
+      {
+        id: 'ex6',
+        title: 'Exercice 6 : Sujet complet type BFEM (inverse, double radical et encadrement)',
+        statement: 'On donne $a = 2 - \\sqrt{3}$ et $b = \\frac{1}{2 + \\sqrt{3}}$.\n1) Montrer que $a = b$.\n2) Calculer $a^2$ puis en déduire la valeur exacte de $K = \\sqrt{7 - 4\\sqrt{3}}$.\n3) Sachant que $1,732 < \\sqrt{3} < 1,733$, encadrer $a$ à $10^{-2}$ près.',
+        solution: '1) On rend rationnel le dénominateur de $b$ en multipliant par $2 - \\sqrt{3}$ :\n\\[b = \\frac{2 - \\sqrt{3}}{(2 + \\sqrt{3})(2 - \\sqrt{3})} = \\frac{2 - \\sqrt{3}}{4 - 3} = 2 - \\sqrt{3} = a\\]\n2) $a^2 = (2 - \\sqrt{3})^2 = 4 - 4\\sqrt{3} + 3 = 7 - 4\\sqrt{3}$. Comme $2 > \\sqrt{3}$, $2 - \\sqrt{3} > 0$, donc :\n\\[K = \\sqrt{(2 - \\sqrt{3})^2} = |2 - \\sqrt{3}| = 2 - \\sqrt{3}\\]\n3) $-1,733 < -\\sqrt{3} < -1,732 \\implies 0,267 < 2 - \\sqrt{3} < 0,268$. À $10^{-2}$ près : $0,26 < a < 0,27$.'
       }
     ],
     memo: [
@@ -361,18 +498,18 @@ export const LESSONS_3EME_MATHS_PART1 = [
     chapter: 'Chapitre 2 : Applications affines',
     title: 'Applications affines et applications affines par intervalles',
     description:
-      'Définition $f(x) = ax + b$, sens de variation selon le signe de $a$, détermination de $a$ et $b$ à partir de deux images, représentation graphique et applications affines par intervalles ($|ax + b|$).',
+      'Définition $f(x) = ax + b$, images et antécédents, démonstration du sens de variation et du taux d’accroissement, représentation graphique, problèmes de tarifs et applications affines par intervalles ($|ax + b|$).',
     duration: '10 h',
     tags: ['Application affine', 'Coefficient directeur', 'Ordonnée à l’origine', 'Intervalles', 'BFEM'],
     objectives: [
-      'Reconnaître une application affine $f(x) = ax + b$, identifier son coefficient directeur $a$ et son ordonnée à l’origine $b$.',
-      'Déterminer l’expression d’une application affine connaissant deux nombres et leurs images.',
-      'Étudier le sens de variation d’une application affine et tracer sa droite représentative dans un repère.',
-      'Exprimer une fonction comportant une valeur absolue (ex. $|ax + b|$) comme application affine par intervalles.'
+      'Reconnaître une application affine $f(x) = ax + b$, identifier son coefficient directeur $a$, son ordonnée à l’origine $b$, et calculer images et antécédents.',
+      'Démontrer et utiliser le sens de variation d’une application affine ainsi que la formule $a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$.',
+      'Tracer la droite représentative dans un repère et résoudre graphiquement des problèmes de comparaison de tarifs.',
+      'Exprimer une fonction comportant une ou plusieurs valeurs absolues comme application affine par intervalles.'
     ],
     prerequisites: [
       'Applications linéaires $f(x) = ax$ et proportionnalité (4ème).',
-      'Repérage d’un point dans le plan $(O, I, J)$ et lecture graphique.',
+      'Repérage d’un point dans le plan $(O, I, J)$ et lecture de coordonnées.',
       'Valeur absolue d’un nombre réel : $|u| = u$ si $u \\ge 0$, et $|u| = -u$ si $u \\le 0$.'
     ],
     diagnosticQuiz: [
@@ -404,42 +541,69 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-1',
         title: '1. Définition, vocabulaire et sens de variation',
         paragraphs: [
-          'Les applications affines modélisent toutes les situations où une grandeur varie de façon régulière à partir d’une valeur initiale fixe (abonnement + coût unitaire, température, distance parcourue à vitesse constante).'
+          'Les applications affines modélisent toutes les situations où une grandeur évolue de façon régulière à partir d’une valeur initiale fixe : abonnement mensuel + coût par unité, salaire fixe + commission par vente, distance parcourue à vitesse constante.'
         ],
         subsections: [
           {
             numero: '1.1',
-            titre: 'Définition de $f(x) = ax + b$ et cas particuliers',
+            titre: 'Définition de $f(x) = ax + b$, cas particuliers et reconnaissance',
             contenu: [
-              'Soient $a$ et $b$ deux nombres réels donnés. L’application $f$ qui à tout nombre réel $x$ associe le nombre $f(x) = ax + b$ s’appelle une application affine.',
-              'Le nombre $a$ est appelé coefficient directeur (ou pente) ; le nombre $b = f(0)$ est appelé ordonnée à l’origine.'
+              'Soient $a$ et $b$ deux nombres réels fixés. L’application $f$ qui à tout nombre réel $x$ associe le réel $f(x) = ax + b$ est appelée application affine.',
+              'Le nombre $a$ est le coefficient directeur (ou pente) ; le nombre $b = f(0)$ est l’ordonnée à l’origine. Attention à ne pas confondre : $h(x) = \\frac{3x - 1}{2} = \\frac{3}{2}x - \\frac{1}{2}$ EST une application affine, tandis que $p(x) = x^2 + 1$ et $q(x) = \\frac{2}{x} + 3$ ne sont PAS affines.'
             ],
-            formules: ['f(x) = ax + b \\qquad \\text{avec } a,\\, b \\in \\mathbb{R}'],
+            formules: ['f(x) = ax + b \\qquad (a,\\, b \\in \\mathbb{R})'],
             tableau: {
               headers: ['Cas particulier', 'Expression', 'Nom', 'Représentation graphique'],
               rows: [
                 ['$b = 0$', '$f(x) = ax$', 'Application linéaire', 'Droite passant par l’origine $O(0;0)$'],
-                ['$a = 0$', '$f(x) = b$', 'Application constante', 'Droite horizontale (parallèle à l’axe des abscisses)'],
-                ['$a \\neq 0$ et $b \\neq 0$', '$f(x) = ax + b$', 'Application affine générale', 'Droite oblique passant par $(0 ; b)$']
+                ['$a = 0$', '$f(x) = b$', 'Application constante', 'Droite horizontale parallèle à l’axe des abscisses'],
+                ['$a \\neq 0$ et $b \\neq 0$', '$f(x) = ax + b$', 'Application affine générale', 'Droite oblique coupant l’axe des ordonnées en $(0 ; b)$']
               ]
             }
           },
           {
             numero: '1.2',
-            titre: 'Sens de variation selon le signe de $a$',
+            titre: 'Calcul d’images et recherche d’antécédents',
             contenu: [
-              'Le sens de variation d’une application affine $f(x) = ax + b$ dépend uniquement du signe de son coefficient directeur $a$ (jamais de $b$).',
-              'Si $a > 0$, $f$ est strictement croissante (elle conserve l’ordre : $x_1 < x_2 \\implies f(x_1) < f(x_2)$). Si $a < 0$, $f$ est strictement décroissante (elle inverse l’ordre : $x_1 < x_2 \\implies f(x_1) > f(x_2)$). Si $a = 0$, $f$ est constante.'
+              'Calculer l’image d’un nombre $x_0$ consiste à remplacer $x$ par $x_0$ dans $ax + b$.',
+              'Chercher l’antécédent d’un nombre $y_0$ consiste à résoudre l’équation du 1er degré $ax + b = y_0$ (lorsque $a \\neq 0$, cet antécédent est unique et vaut $x = \\frac{y_0 - b}{a}$).'
             ],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : étudier le sens de variation',
-              enonce: 'Déterminer le sens de variation de $f(x) = -2x + 5$ puis comparer $f(\\sqrt{3})$ et $f(2)$ sans les calculer.',
+              titre: 'Exemple résolu pas à pas : images et antécédents avec fractions et radicaux',
+              enonce: 'Soit $f(x) = -\\frac{2}{3}x + 4$. 1) Calculer $f(6)$ et $f(3\\sqrt{2})$. 2) Déterminer l’antécédent de $-2$.',
+              etapes: [
+                '1) $f(6) = -\\frac{2}{3}(6) + 4 = -4 + 4 = 0$ ; $f(3\\sqrt{2}) = -\\frac{2}{3}(3\\sqrt{2}) + 4 = 4 - 2\\sqrt{2}$.',
+                '2) On résout $-\\frac{2}{3}x + 4 = -2 \\implies -\\frac{2}{3}x = -6 \\implies x = -6 \\times (-\\frac{3}{2}) = 9$.'
+              ],
+              conclusion: '$f(6) = 0$, $f(3\\sqrt{2}) = 4 - 2\\sqrt{2}$ et l’antécédent de $-2$ est $9$.'
+            }
+          },
+          {
+            numero: '1.3',
+            titre: 'Sens de variation : théorème et démonstration',
+            contenu: [
+              'Le sens de variation d’une application affine $f(x) = ax + b$ dépend uniquement du signe de $a$ (jamais de $b$).',
+              'Si $a > 0$, $f$ est strictement croissante (conserve l’ordre) ; si $a < 0$, $f$ est strictement décroissante (inverse l’ordre) ; si $a = 0$, $f$ est constante.'
+            ],
+            demonstration: {
+              titre: 'Démonstration du sens de variation',
+              etapes: [
+                'Soient deux réels $x_1$ et $x_2$ tels que $x_1 < x_2$, donc $x_2 - x_1 > 0$.',
+                'Calculons la différence $f(x_2) - f(x_1) = (ax_2 + b) - (ax_1 + b) = a(x_2 - x_1)$.',
+                'Si $a > 0$, le produit $a(x_2 - x_1)$ est strictement positif, donc $f(x_1) < f(x_2)$ ($f$ est croissante).',
+                'Si $a < 0$, le produit $a(x_2 - x_1)$ est strictement négatif, donc $f(x_1) > f(x_2)$ ($f$ est décroissante).'
+              ],
+              conclusion: 'Le signe de $a$ détermine entièrement le sens de variation de $f$.'
+            },
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : comparer deux images sans les calculer',
+              enonce: 'Soit $f(x) = -2x + 5$. Comparer $f(\\sqrt{3})$ et $f(2)$ sans les calculer.',
               etapes: [
                 'Ici $a = -2 < 0$, donc $f$ est strictement décroissante sur $\\mathbb{R}$.',
                 'On compare $\\sqrt{3}$ et $2$ : $(\\sqrt{3})^2 = 3 < 4 = 2^2$, donc $\\sqrt{3} < 2$.',
                 'Comme $f$ est décroissante, elle inverse l’ordre : $f(\\sqrt{3}) > f(2)$.'
               ],
-              conclusion: '$f$ est strictement décroissante et $f(\\sqrt{3}) > f(2)$.'
+              conclusion: '$f(\\sqrt{3}) > f(2)$.'
             }
           }
         ]
@@ -448,74 +612,84 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-2',
         title: '2. Déterminer l’expression d’une application affine',
         paragraphs: [
-          'Deux nombres distincts et leurs images suffisent pour retrouver de manière unique les réels $a$ et $b$ d’une application affine.'
+          'Deux nombres distincts et leurs images (ou deux points de sa droite représentative) suffisent à déterminer de façon unique une application affine.'
         ],
         subsections: [
           {
             numero: '2.1',
-            titre: 'Calcul du coefficient directeur $a$',
+            titre: 'Formule du taux d’accroissement $a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$',
             contenu: [
-              'Pour toute application affine $f(x) = ax + b$ et tous réels distincts $x_1 \\neq x_2$, l’accroissement des images est proportionnel à l’accroissement des antécédents :'
+              'L’accroissement des images $f(x_2) - f(x_1)$ est proportionnel à l’accroissement des antécédents $x_2 - x_1$, et le coefficient de proportionnalité est précisément $a$.'
             ],
             formules: ['a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1} \\qquad (x_1 \\neq x_2)'],
+            demonstration: {
+              titre: 'Démonstration de la formule de $a$',
+              etapes: [
+                'Par définition, $f(x_2) = ax_2 + b$ et $f(x_1) = ax_1 + b$.',
+                'En soustrayant membre à membre, $b$ s’élimine : $f(x_2) - f(x_1) = a(x_2 - x_1)$.',
+                'Comme $x_1 \\neq x_2$, on peut diviser par $(x_2 - x_1) \\neq 0$.'
+              ],
+              conclusion: '$a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$.'
+            },
             methode: [
-              'Calculer d’abord $a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ en gardant le même ordre des points au numérateur et au dénominateur.',
-              'Remplacer $a$ dans l’une des deux égalités (ex. $f(x_1) = a x_1 + b$) pour trouver $b$.',
-              'Vérifier avec le second point que $a x_2 + b$ redonne bien $f(x_2)$.'
+              'Calculer $a = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ en respectant le même ordre des indices en haut et en bas.',
+              'Calculer $b$ en remplaçant $a$ dans l’une des deux égalités : $b = f(x_1) - a x_1$.',
+              'Vérifier systématiquement avec le second point que $a x_2 + b = f(x_2)$.'
             ]
           },
           {
             numero: '2.2',
-            titre: 'Calcul de $b$ et vérification complète',
+            titre: 'Calcul complet de $f(x)$ et lecture graphique de $a$ et $b$',
             contenu: [
-              'Une fois $a$ connu, on obtient directement $b = f(x_1) - a x_1$.'
+              'Graphiquement, $b$ se lit directement à l’intersection de la droite avec l’axe vertical des ordonnées, et $a$ s’obtient en choisissant deux points à coordonnées entières sur la droite : $a = \\frac{\\Delta y}{\\Delta x}$ (déplacement vertical divisé par déplacement horizontal).'
             ],
             exempleResolu: {
               titre: 'Exemple résolu pas à pas : retrouver $f(x)$ à partir de deux images',
               enonce: 'Déterminer l’application affine $f$ telle que $f(-1) = 5$ et $f(2) = -4$.',
               etapes: [
                 'Calcul de $a$ : $a = \\frac{f(2) - f(-1)}{2 - (-1)} = \\frac{-4 - 5}{2 + 1} = \\frac{-9}{3} = -3$.',
-                'Calcul de $b$ à l’aide de $f(-1) = 5$ : $-3 \\times (-1) + b = 5 \\implies 3 + b = 5 \\implies b = 2$.',
+                'Calcul de $b$ avec $f(-1) = 5$ : $-3 \\times (-1) + b = 5 \\implies 3 + b = 5 \\implies b = 2$.',
                 'Vérification avec $x = 2$ : $f(2) = -3(2) + 2 = -6 + 2 = -4$ (exact !).'
               ],
-              conclusion: 'L’application affine cherchée est $f(x) = -3x + 2$.'
+              conclusion: '$f(x) = -3x + 2$.'
             },
             erreursFrequentes: [
-              '1) Inverser la fraction en écrivant $\\frac{x_2 - x_1}{f(x_2) - f(x_1)}$ (les images $f(x)$ sont toujours au numérateur !).',
-              '2) Oublier les parenthèses autour d’un nombre négatif : $2 - (-1) = 2 + 1 = 3$, et non $2 - 1 = 1$.'
+              '1) Inverser la fraction en écrivant $\\frac{x_2 - x_1}{f(x_2) - f(x_1)}$ (les images $f(x)$ sont toujours au numérateur).',
+              '2) Oublier les parenthèses sur un négatif : $2 - (-1) = 3$, et non $1$.'
             ]
           }
         ]
       },
       {
         id: 'sec-3',
-        title: '3. Représentation graphique et problèmes de tarifs',
+        title: '3. Représentation graphique, position relative et modélisation',
         paragraphs: [
-          'Dans un repère, la représentation graphique de $f(x) = ax + b$ est une droite. Elle permet de comparer visuellement deux offres ou deux situations concrètes.'
+          'La représentation graphique transforme les équations et inéquations en intersections et positions relatives de droites, un outil très apprécié dans les problèmes concrets du BFEM.'
         ],
         subsections: [
           {
             numero: '3.1',
-            titre: 'Tracer la droite représentative',
+            titre: 'Tracer la droite $(D)$, appartenance d’un point et parallélisme',
             contenu: [
-              'Pour tracer la droite $(D)$ d’équation $y = ax + b$, il suffit de placer deux points (un troisième sert de vérification). On choisit souvent $x = 0$ qui donne immédiatement le point $(0 ; b)$, puis une seconde valeur simple de $x$.'
+              'La représentation graphique de $f(x) = ax + b$ est la droite $(D)$ d’équation $y = ax + b$. Un point $M(x_M ; y_M)$ appartient à $(D)$ si et seulement si $y_M = a x_M + b$.',
+              'Deux droites d’équations $y = ax + b$ et $y = a’x + b’$ sont parallèles si et seulement si elles ont le même coefficient directeur ($a = a’$). Si $a \\neq a’$, elles sont sécantes en un unique point.'
             ]
           },
           {
             numero: '3.2',
-            titre: 'Modélisation et comparaison de tarifs (type BFEM)',
+            titre: 'Résolution graphique de $f(x) = g(x)$ et $f(x) < g(x)$ (problème de tarifs)',
             contenu: [
-              'Lorsque deux tarifs sont modélisés par deux applications affines $C_A(x)$ et $C_B(x)$, le point d’intersection de leurs droites correspond à la valeur de $x$ pour laquelle les deux tarifs reviennent exactement au même prix.'
+              'L’abscisse du point d’intersection des droites représentant $f$ et $g$ est la solution de l’équation $f(x) = g(x)$. Les solutions de $f(x) < g(x)$ sont les abscisses où la droite de $f$ est située strictement EN DESSOUS de celle de $g$.'
             ],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : forfaits Internet à Dakar',
-              enonce: 'Un cybercafé à Dakar propose deux formules : Tarif A : $1\\,500\\text{ FCFA}$ de carte mensuelle puis $100\\text{ FCFA}$ par heure ; Tarif B : $250\\text{ FCFA}$ par heure sans abonnement. Pour combien d’heures les deux tarifs sont-ils égaux ?',
+              titre: 'Exemple résolu pas à pas : forfaits Internet à Dakar (FCFA)',
+              enonce: 'Un cybercafé à Dakar propose deux formules : Tarif A : $1\\,500\\text{ FCFA}$ d’abonnement mensuel puis $100\\text{ FCFA}$ par heure ; Tarif B : $250\\text{ FCFA}$ par heure sans abonnement. 1) Exprimer $C_A(x)$ et $C_B(x)$. 2) Déterminer le tarif le plus avantageux selon le nombre d’heures $x$.',
               etapes: [
-                'On exprime les deux coûts pour $x$ heures : $C_A(x) = 100x + 1\\,500$ et $C_B(x) = 250x$.',
-                'On résout $C_A(x) = C_B(x)$ : $100x + 1\\,500 = 250x \\implies 1\\,500 = 150x \\implies x = \\frac{1\\,500}{150} = 10$.',
-                'Pour $x = 10\\text{ h}$, les deux tarifs coûtent $250 \\times 10 = 2\\,500\\text{ FCFA}$.'
+                '1) $C_A(x) = 100x + 1\\,500$ (application affine) et $C_B(x) = 250x$ (application linéaire).',
+                '2) Intersection : $C_A(x) = C_B(x) \\iff 100x + 1\\,500 = 250x \\iff 150x = 1\\,500 \\iff x = 10\\text{ h}$ (coût commun : $2\\,500\\text{ FCFA}$).',
+                '3) Étude de $C_A(x) < C_B(x)$ : $100x + 1\\,500 < 250x \\iff x > 10$.'
               ],
-              conclusion: 'Les deux tarifs sont égaux pour $10\\text{ heures}$ ($2\\,500\\text{ FCFA}$). Au-delà de $10\\text{ h}$, le Tarif A est plus avantageux.'
+              conclusion: 'Pour moins de $10\\text{ h}$, le Tarif B est moins cher ; pour $10\\text{ h}$, les deux tarifs sont égaux ($2\\,500\\text{ FCFA}$) ; au-delà de $10\\text{ h}$, le Tarif A est plus avantageux.'
             }
           }
         ]
@@ -524,31 +698,45 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-4',
         title: '4. Applications affines par intervalles',
         paragraphs: [
-          'Une application affine par intervalles coïncide avec différentes expressions affines selon l’intervalle dans lequel se trouve $x$. Le cas le plus fréquent en 3ème est celui des fonctions contenant une valeur absolue.'
+          'Une application affine par intervalles s’exprime par plusieurs formules affines différentes selon l’intervalle de $x$. En 3ème, on rencontre surtout les fonctions comportant une ou deux valeurs absolues.'
         ],
         subsections: [
           {
             numero: '4.1',
             titre: 'Écrire $|ax + b|$ sans barres de valeur absolue',
             contenu: [
-              'Pour supprimer les barres de valeur absolue dans $|ax + b|$, on cherche d’abord la valeur charnière $x_0 = -\\frac{b}{a}$ qui annule $ax + b$, puis on distingue les deux intervalles selon le signe de $ax + b$.'
+              'On cherche d’abord la valeur charnière $x_0 = -\\frac{b}{a}$ qui annule l’intérieur de la valeur absolue, puis on applique $|u| = u$ là où $u \\ge 0$ et $|u| = -u$ là où $u \\le 0$.'
             ],
-            formules: [
-              '|u| = u \\;\\text{ si } u \\ge 0 \\qquad ; \\qquad |u| = -u \\;\\text{ si } u \\le 0'
-            ],
+            formules: ['|u| = u \\;\\text{ si } u \\ge 0 \\qquad ; \\qquad |u| = -u \\;\\text{ si } u \\le 0'],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : exprimer $g(x) = |x - 2| + 1$ par intervalles',
-              enonce: 'Écrire $g(x) = |x - 2| + 1$ sans symbole de valeur absolue.',
+              titre: 'Exemple résolu pas à pas : étudier $g(x) = |x - 2| + 1$',
+              enonce: 'Écrire $g(x) = |x - 2| + 1$ sans valeur absolue et préciser ses variations.',
               etapes: [
-                'L’expression $x - 2$ s’annule pour $x = 2$.',
-                'Sur $[2 ; +\\infty[$ ($x \\ge 2$) : $x - 2 \\ge 0$, donc $|x - 2| = x - 2$, d’où $g(x) = (x - 2) + 1 = x - 1$.',
-                'Sur $]-\\infty ; 2]$ ($x \\le 2$) : $x - 2 \\le 0$, donc $|x - 2| = -(x - 2) = -x + 2$, d’où $g(x) = -x + 2 + 1 = -x + 3$.'
+                '$x - 2 = 0 \\iff x = 2$.',
+                'Sur $[2 ; +\\infty[$ ($x \\ge 2$) : $x - 2 \\ge 0$, donc $g(x) = (x - 2) + 1 = x - 1$ (croissante, $a = 1 > 0$).',
+                'Sur $]-\\infty ; 2]$ ($x \\le 2$) : $x - 2 \\le 0$, donc $g(x) = -(x - 2) + 1 = -x + 3$ (décroissante, $a = -1 < 0$).'
               ],
-              conclusion: '$g$ est décroissante sur $]-\\infty ; 2]$ ($g(x) = -x + 3$) puis croissante sur $[2 ; +\\infty[$ ($g(x) = x - 1$), avec un sommet en $(2 ; 1)$.'
+              conclusion: 'La courbe de $g$ est formée de deux demi-droites en « V » se rejoignant au sommet $S(2 ; 1)$.'
+            }
+          },
+          {
+            numero: '4.2',
+            titre: 'Somme de deux valeurs absolues (classique BFEM)',
+            contenu: [
+              'Lorsqu’une fonction contient deux valeurs absolues (ex. $k(x) = |x + 1| + |x - 3|$), les deux valeurs charnières découpent la droite réelle en trois intervalles. Un tableau récapitulatif évite toute erreur de signe.'
+            ],
+            tableau: {
+              headers: ['Intervalle de $x$', '$]-\\infty ; -1]$', '$[-1 ; 3]$', '$[3 ; +\\infty[$'],
+              rows: [
+                ['$|x + 1|$', '$-x - 1$', '$x + 1$', '$x + 1$'],
+                ['$|x - 3|$', '$-x + 3$', '$-x + 3$', '$x - 3$'],
+                ['$k(x) = |x+1| + |x-3|$', '$-2x + 2$', '$4$ (constante)', '$2x - 2$']
+              ]
             },
+            remarque: 'Vérification de continuité aux bornes : en $x = -1$, $-2(-1) + 2 = 4$ ; en $x = 3$, $2(3) - 2 = 4$. Les raccords coïncident parfaitement !',
             erreursFrequentes: [
-              '1) Oublier de distribuer le signe moins sur tous les termes quand $u \\le 0$ : $-(x - 2) = -x + 2$ (et non $-x - 2$).',
-              '2) Prolonger une demi-droite au-delà de son intervalle de définition sur le graphique.'
+              '1) Oublier de changer TOUS les signes en retirant les barres sur l’intervalle négatif : $-(x - 3) = -x + 3$ (et non $-x - 3$).',
+              '2) Ne pas vérifier que les expressions coïncident aux valeurs charnières.'
             ]
           }
         ]
@@ -566,14 +754,17 @@ export const LESSONS_3EME_MATHS_PART1 = [
       { id: 'q9', question: 'Si $f$ est strictement croissante et $x_1 < x_2$, alors :', options: ['$f(x_1) > f(x_2)$', '$f(x_1) < f(x_2)$', '$f(x_1) = f(x_2)$', '$f(x_1) + f(x_2) = 0$'], correctIndex: 1, explanation: 'Une fonction croissante conserve l’ordre.' },
       { id: 'q10', question: 'Le point $M(2 ; 7)$ appartient-il à la droite d’équation $y = 3x + 1$ ?', options: ['Oui, car $3(2) + 1 = 7$', 'Non, car $3(2) + 1 = 6$', 'Oui, car $2 + 7 = 9$', 'Non'], correctIndex: 0, explanation: 'Pour $x = 2$, $y = 3 \\times 2 + 1 = 7$ : le point $M$ appartient bien à la droite.' },
       { id: 'q11', question: 'Pour quelle valeur de $x$ l’expression $|2x - 6|$ change-t-elle d’écriture ?', options: ['$x = 6$', '$x = 2$', '$x = 3$', '$x = -3$'], correctIndex: 2, explanation: '$2x - 6 = 0 \\iff x = 3$.' },
-      { id: 'q12', question: 'Deux droites représentant $f(x) = 3x + 1$ et $g(x) = 3x - 4$ sont :', options: ['Perpendiculaires', 'Parallèles', 'Confondues', 'Sécantes à l’origine'], correctIndex: 1, explanation: 'Elles ont le même coefficient directeur $a = 3$ et des ordonnées à l’origine différentes : elles sont parallèles.' }
+      { id: 'q12', question: 'Deux droites représentant $f(x) = 3x + 1$ et $g(x) = 3x - 4$ sont :', options: ['Perpendiculaires', 'Parallèles', 'Confondues', 'Sécantes à l’origine'], correctIndex: 1, explanation: 'Elles ont le même coefficient directeur $a = 3$ et des ordonnées à l’origine différentes : elles sont parallèles.' },
+      { id: 'q13', question: 'La fonction $h(x) = \\frac{3x - 1}{2}$ est-elle affine ?', options: ['Non, à cause de la fraction', 'Oui, avec $a = \\frac{3}{2}$ et $b = -\\frac{1}{2}$', 'Oui, avec $a = 3$ et $b = -1$', 'Non, elle est constante'], correctIndex: 1, explanation: '$\\frac{3x - 1}{2} = \\frac{3}{2}x - \\frac{1}{2}$ est bien de la forme $ax + b$.' },
+      { id: 'q14', question: 'Pour $k(x) = |x + 1| + |x - 3|$, que vaut $k(x)$ sur $[-1 ; 3]$ ?', options: ['$2x - 2$', '$-2x + 2$', '$4$', '$0$'], correctIndex: 2, explanation: 'Sur $[-1 ; 3]$, $(x + 1) + (3 - x) = 4$ (fonction constante).' },
+      { id: 'q15', question: 'Si $f$ est décroissante et $f(1) = 5$, que peut-on dire de $f(4)$ ?', options: ['$f(4) > 5$', '$f(4) < 5$', '$f(4) = 5$', 'Impossible à savoir'], correctIndex: 1, explanation: 'Comme $1 < 4$ et $f$ décroissante, $f(1) > f(4)$, donc $f(4) < 5$.' }
     ],
     exercises: [
       {
         id: 'ex1',
         title: 'Exercice 1 : Déterminer une application affine (type BFEM)',
         statement: 'Déterminer l’application affine $f$ telle que $f(-1) = 5$ et $f(2) = -4$, puis préciser son sens de variation et calculer $f(0)$ et l’antécédent de $-10$.',
-        solution: '1) Coefficient directeur :\n\\[a = \\frac{f(2) - f(-1)}{2 - (-1)} = \\frac{-4 - 5}{3} = -3\\]\n2) Ordonnée à l’origine : $f(-1) = 5 \\implies -3(-1) + b = 5 \\implies 3 + b = 5 \\implies b = 2$.\nDonc $f(x) = -3x + 2$.\n3) Comme $a = -3 < 0$, $f$ est strictement décroissante.\n4) $f(0) = 2$. Antécédent de $-10$ : $-3x + 2 = -10 \\implies -3x = -12 \\implies x = 4$.'
+        solution: '1) Coefficient directeur :\n\\[a = \\frac{f(2) - f(-1)}{2 - (-1)} = \\frac{-4 - 5}{3} = -3\\]\n2) Ordonnée à l’origine : $f(-1) = 5 \\implies -3(-1) + b = 5 \\implies 3 + b = 5 \\implies b = 2$.\\nDonc $f(x) = -3x + 2$.\n3) Comme $a = -3 < 0$, $f$ est strictement décroissante.\n4) $f(0) = 2$. Antécédent de $-10$ : $-3x + 2 = -10 \\implies -3x = -12 \\implies x = 4$.'
       },
       {
         id: 'ex2',
@@ -585,7 +776,7 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'ex3',
         title: 'Exercice 3 : Somme de deux valeurs absolues (niveau BFEM)',
         statement: 'Écrire la fonction $k(x) = |x + 1| + |x - 3|$ comme application affine par intervalles sur chacun des trois intervalles $]-\\infty ; -1]$, $[-1 ; 3]$ et $[3 ; +\\infty[$.',
-        solution: 'Les valeurs charnières sont $x = -1$ et $x = 3$ :\n- Sur $]-\\infty ; -1]$ : $x + 1 \\le 0$ et $x - 3 \\le 0$, donc $k(x) = -(x+1) - (x-3) = -2x + 2$.\n- Sur $[-1 ; 3]$ : $x + 1 \\ge 0$ et $x - 3 \\le 0$, donc $k(x) = (x+1) - (x-3) = 4$ (constante !).\n- Sur $[3 ; +\\infty[$ : $x + 1 \\ge 0$ et $x - 3 \\ge 0$, donc $k(x) = (x+1) + (x-3) = 2x - 2$.'
+        solution: 'Les valeurs charnières sont $x = -1$ et $x = 3$ :\n- Sur $]-\\infty ; -1]$ : $x + 1 \\le 0$ et $x - 3 \\le 0$, donc $k(x) = -(x+1) - (x-3) = -2x + 2$.\n- Sur $[-1 ; 3]$ : $x + 1 \\ge 0$ et $x - 3 \\le 0$, donc $k(x) = (x+1) - (x-3) = 4$ (constante).\n- Sur $[3 ; +\\infty[$ : $x + 1 \\ge 0$ et $x - 3 \\ge 0$, donc $k(x) = (x+1) + (x-3) = 2x - 2$.'
       },
       {
         id: 'ex4',
@@ -597,7 +788,13 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'ex5',
         title: 'Exercice 5 : Lecture et équation de droite',
         statement: 'Une droite $(D)$ passe par $A(0 ; -2)$ et $B(4 ; 6)$.\n1) Déterminer l’application affine $f$ représentée par $(D)$.\n2) Le point $C(-2 ; -6)$ appartient-il à $(D)$ ?',
-        solution: '1) Comme $A(0 ; -2) \\in (D)$, on lit immédiatement $b = -2$.\nPuis $a = \\frac{6 - (-2)}{4 - 0} = \\frac{8}{4} = 2$. Donc $f(x) = 2x - 2$.\n2) On calcule $f(-2) = 2(-2) - 2 = -4 - 2 = -6$. Comme $f(-2) = y_C$, le point $C$ appartient bien à $(D)$.'
+        solution: '1) Comme $A(0 ; -2) \\in (D)$, on lit immédiatement $b = -2$.\\nPuis $a = \\frac{6 - (-2)}{4 - 0} = \\frac{8}{4} = 2$. Donc $f(x) = 2x - 2$.\n2) On calcule $f(-2) = 2(-2) - 2 = -4 - 2 = -6$. Comme $f(-2) = y_C$, le point $C$ appartient bien à $(D)$.'
+      },
+      {
+        id: 'ex6',
+        title: 'Exercice 6 : Sujet complet type BFEM — Bibliothèque de Saint-Louis',
+        statement: 'Une bibliothèque à Saint-Louis propose deux tarifs annuels :\n- Tarif 1 : $500\\text{ FCFA}$ par livre emprunté.\n- Tarif 2 : cotisation fixe de $3\\,000\\text{ FCFA}$ puis $200\\text{ FCFA}$ par livre.\n1) Exprimer $f(x)$ (Tarif 1) et $g(x)$ (Tarif 2) pour $x$ livres empruntés.\n2) Calculer le nombre de livres pour lequel les deux tarifs sont égaux, puis le prix correspondant.\n3) Aïssatou dispose de $6\\,000\\text{ FCFA}$. Quel tarif lui permet d’emprunter le plus grand nombre de livres ?',
+        solution: '1) $f(x) = 500x$ et $g(x) = 200x + 3\\,000$.\n2) $f(x) = g(x) \\iff 500x = 200x + 3\\,000 \\iff 300x = 3\\,000 \\iff x = 10$ livres. Prix commun : $500 \\times 10 = 5\\,000\\text{ FCFA}$.\n3) Avec $6\\,000\\text{ FCFA}$ :\n- Tarif 1 : $500x = 6\\,000 \\implies x = 12$ livres.\n- Tarif 2 : $200x + 3\\,000 = 6\\,000 \\implies 200x = 3\\,000 \\implies x = 15$ livres.\\nLe Tarif 2 lui permet d’emprunter $15$ livres (soit $3$ livres de plus).'
       }
     ],
     memo: [
@@ -629,19 +826,19 @@ export const LESSONS_3EME_MATHS_PART1 = [
     chapter: 'Chapitre 3 : Équations et inéquations (1 inconnue)',
     title: 'Équations et inéquations à une inconnue',
     description:
-      'Équations et inéquations avec valeur absolue ($|ax + b| = c$, $|ax + b| \\le c$), équations se ramenant au produit nul après factorisation, et inéquations-produits $(ax + b)(cx + d) \\ge 0$ par tableau de signes.',
+      'Équations et inéquations avec valeur absolue ($|ax + b| = c$, $|A| = |B|$, $|ax + b| \\le c$), équations se ramenant au produit nul après factorisation, tableaux de signes complets et mise en équation de problèmes BFEM.',
     duration: '10 h',
     tags: ['Équations', 'Valeur absolue', 'Produit nul', 'Tableau de signes', 'BFEM'],
     objectives: [
-      'Résoudre une équation $|ax + b| = c$ et une inéquation $|ax + b| \\le c$ ou $|ax + b| \\ge c$.',
-      'Factoriser une expression (facteur commun ou $A^2 - B^2$) pour résoudre une équation-produit $A \\times B = 0$.',
-      'Déterminer le signe de l’expression affine $ax + b$ selon les valeurs de $x$.',
-      'Dresser un tableau de signes complet pour résoudre une inéquation-produit $(ax + b)(cx + d) \\ge 0$ (ou $\\le, >, <$).'
+      'Résoudre une équation $|ax + b| = c$ ou $|A| = |B|$, ainsi que les inéquations $|ax + b| \\le c$ et $|ax + b| \\ge c$.',
+      'Factoriser une expression (facteur commun apparent ou caché, $A^2 - B^2$) pour résoudre une équation-produit $A \\times B = 0$.',
+      'Démontrer le signe de $ax + b$ et dresser un tableau de signes complet pour résoudre une inéquation-produit.',
+      'Mettre en équation ou en inéquation un problème concret et rédiger la conclusion avec l’unité.'
     ],
     prerequisites: [
       'Résolution d’équations et d’inéquations du 1er degré (4ème).',
       'Factorisation par facteur commun et identités remarquables ($A^2 - B^2 = (A - B)(A + B)$).',
-      'Règle des signes d’un produit de deux nombres réels.'
+      'Règle des signes d’un produit de deux nombres réels et notation des intervalles.'
     ],
     diagnosticQuiz: [
       {
@@ -671,53 +868,66 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-1',
         title: '1. Équations et inéquations avec valeur absolue',
         paragraphs: [
-          'Sur une droite graduée, la valeur absolue $|X|$ mesure la distance entre le nombre $X$ et $0$. Elle est donc toujours positive ou nulle.'
+          'Sur une droite graduée, la valeur absolue $|x - a|$ mesure la distance entre le point d’abscisse $x$ et le point d’abscisse $a$. En particulier, $|X|$ est la distance entre $X$ et $0$ : elle est donc toujours positive ou nulle.'
         ],
         subsections: [
           {
             numero: '1.1',
-            titre: 'Résolution de l’équation $|ax + b| = c$',
+            titre: 'Résolution des équations $|ax + b| = c$ et $|A| = |B|$',
             contenu: [
-              'Soit $c$ un nombre réel. Le nombre de solutions de $|X| = c$ dépend du signe de $c$ :'
+              'Soit $c$ un réel. Le nombre de solutions de $|X| = c$ dépend du signe de $c$. Par ailleurs, deux nombres ont la même valeur absolue si et seulement s’ils sont égaux ou opposés : $|A| = |B| \\iff A = B$ ou $A = -B$.'
             ],
+            formules: ['|A| = |B| \\iff A = B \\;\\text{ ou }\\; A = -B'],
             tableau: {
-              headers: ['Cas sur $c$', 'Traduction équivalente', 'Conclusion'],
+              headers: ['Cas sur $c$', 'Traduction équivalente de $|X| = c$', 'Conclusion'],
               rows: [
                 ['$c > 0$', '$X = c$ ou $X = -c$', 'Deux équations du 1er degré à résoudre'],
                 ['$c = 0$', '$X = 0$', 'Une seule équation à résoudre'],
                 ['$c < 0$', 'Impossible (car $|X| \\ge 0$)', '$S = \\varnothing$']
               ]
             },
-            exempleResolu: {
-              titre: 'Exemple résolu pas à pas : résoudre $|2x - 1| = 5$',
-              enonce: 'Résoudre dans $\\mathbb{R}$ l’équation $|2x - 1| = 5$.',
-              etapes: [
-                'Comme $5 > 0$, on a deux cas : $2x - 1 = 5$ ou $2x - 1 = -5$.',
-                'Cas 1 : $2x = 6 \\implies x = 3$.',
-                'Cas 2 : $2x = -4 \\implies x = -2$.'
-              ],
-              conclusion: '$S = \\{-2 \\,;\\, 3\\}$.'
-            }
+            exemplesResolus: [
+              {
+                titre: 'Exemple 1 : résoudre $|2x - 1| = 5$',
+                enonce: 'Résoudre dans $\\mathbb{R}$ l’équation $|2x - 1| = 5$.',
+                etapes: [
+                  'Comme $5 > 0$, on résout deux équations : $2x - 1 = 5$ ou $2x - 1 = -5$.',
+                  'Cas 1 : $2x = 6 \\implies x = 3$.',
+                  'Cas 2 : $2x = -4 \\implies x = -2$.'
+                ],
+                conclusion: '$S = \\{-2 \\,;\\, 3\\}$.'
+              },
+              {
+                titre: 'Exemple 2 (Classique BFEM) : résoudre $|2x - 3| = |x + 1|$',
+                enonce: 'Résoudre dans $\\mathbb{R}$ l’équation $|2x - 3| = |x + 1|$.',
+                etapes: [
+                  'On applique $|A| = |B| \\iff A = B$ ou $A = -B$.',
+                  'Cas 1 : $2x - 3 = x + 1 \\implies x = 4$.',
+                  'Cas 2 : $2x - 3 = -(x + 1) \\implies 2x - 3 = -x - 1 \\implies 3x = 2 \\implies x = \\frac{2}{3}$.'
+                ],
+                conclusion: '$S = \\left\\{\\frac{2}{3} \\,;\\, 4\\right\\}$.'
+              }
+            ]
           },
           {
             numero: '1.2',
             titre: 'Résolution des inéquations $|ax + b| \\le c$ et $|ax + b| \\ge c$',
             contenu: [
-              'Pour tout réel $c \\ge 0$, l’inéquation $|X| \\le c$ signifie que la distance à zéro est inférieure ou égale à $c$, soit $-c \\le X \\le c$.',
-              'À l’inverse, $|X| \\ge c$ signifie que $X \\le -c$ ou $X \\ge c$ (réunion de deux intervalles).'
+              'Pour tout réel $c \\ge 0$, l’inéquation $|X| \\le c$ signifie que $X$ reste à une distance au plus égale à $c$ de $0$, soit $-c \\le X \\le c$ (un segment/intervalle borné).',
+              'À l’inverse, $|X| \\ge c$ signifie que $X$ est à une distance au moins égale à $c$ de $0$, soit $X \\le -c$ ou $X \\ge c$ (réunion de deux demi-droites).'
             ],
             formules: [
               '|X| \\le c \\iff -c \\le X \\le c \\qquad (c \\ge 0)',
               '|X| \\ge c \\iff X \\le -c \\;\\text{ ou }\\; X \\ge c \\qquad (c \\ge 0)'
             ],
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : résoudre $|x - 2| \\le 5$',
-              enonce: 'Résoudre dans $\\mathbb{R}$ l’inéquation $|x - 2| \\le 5$.',
+              titre: 'Exemple résolu pas à pas : résoudre $|x - 2| \\le 5$ et $|2x + 1| > 3$',
+              enonce: 'Résoudre dans $\\mathbb{R}$ : 1) $|x - 2| \\le 5$ ; 2) $|2x + 1| > 3$.',
               etapes: [
-                '$|x - 2| \\le 5 \\iff -5 \\le x - 2 \\le 5$.',
-                'On ajoute $2$ aux trois membres : $-5 + 2 \\le x \\le 5 + 2$, soit $-3 \\le x \\le 7$.'
+                '1) $|x - 2| \\le 5 \\iff -5 \\le x - 2 \\le 5 \\iff -3 \\le x \\le 7$, d’où $S_1 = [-3 ; 7]$.',
+                '2) $|2x + 1| > 3 \\iff 2x + 1 < -3$ ou $2x + 1 > 3 \\iff 2x < -4$ ou $2x > 2 \\iff x < -2$ ou $x > 1$.'
               ],
-              conclusion: '$S = [-3 \\,;\\, 7]$.'
+              conclusion: '$S_1 = [-3 ; 7]$ et $S_2 = ]-\\infty ; -2[ \\cup ]1 ; +\\infty[$.'
             }
           }
         ]
@@ -726,41 +936,54 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-2',
         title: '2. Équations se ramenant au produit nul',
         paragraphs: [
-          'En 3ème, on ne développe pas une équation de degré 2 : on la ramène à zéro puis on la factorise pour appliquer la règle du produit nul.'
+          'En 3ème, on ne résout pas une équation du 2nd degré en la développant : on passe tout dans le premier membre pour obtenir $= 0$, puis on factorise afin d’appliquer la règle du produit nul.'
         ],
         subsections: [
           {
             numero: '2.1',
-            titre: 'Propriété du produit nul',
+            titre: 'Propriété du produit nul et piège du second membre non nul',
             contenu: [
-              'Un produit de facteurs est nul si et seulement si l’un au moins de ses facteurs est nul.'
+              'Un produit de facteurs est nul si et seulement si l’un au moins de ses facteurs est nul : $A \\times B = 0 \\iff A = 0$ ou $B = 0$.',
+              'Attention : cette règle ne fonctionne QUE si le second membre vaut $0$ ! Par exemple, $(x - 1)(x + 2) = 4$ ne signifie absolument pas $x - 1 = 4$ ou $x + 2 = 4$.'
             ],
             formules: ['A \\times B = 0 \\iff A = 0 \\;\\text{ ou }\\; B = 0']
           },
           {
             numero: '2.2',
-            titre: 'Factoriser avant de résoudre (facteur commun ou $A^2 - B^2$)',
+            titre: 'Stratégies de factorisation au BFEM (facteur commun ou $A^2 - B^2$)',
             contenu: [
-              'Lorsque l’équation n’est pas encore factorisée, on passe tous les termes dans le premier membre pour obtenir $= 0$, puis on repère soit un facteur commun, soit une différence de deux carrés $A^2 - B^2 = (A - B)(A + B)$.'
+              'Trois cas reviennent presque systématiquement au BFEM : le facteur commun apparent (ex. $(3x - 2)$), le facteur commun caché (ex. $2x - 6 = 2(x - 3)$ ou $3 - x = -(x - 3)$), et la différence de deux carrés $A^2 - B^2 = (A - B)(A + B)$.'
             ],
             methode: [
-              'Regrouper tous les termes à gauche pour avoir $\\dots = 0$.',
-              'Factoriser l’expression (facteur commun ou $A^2 - B^2$).',
-              'Appliquer $A \\times B = 0 \\iff A = 0$ ou $B = 0$ et écrire l’ensemble $S$.'
+              'Rassembler tous les termes dans le premier membre pour obtenir $\\dots = 0$.',
+              'Chercher d’abord un facteur commun (apparent ou caché), sinon vérifier si l’expression est de la forme $A^2 - B^2$.',
+              'Appliquer $A \\times B = 0 \\iff A = 0$ ou $B = 0$ et conclure par l’ensemble $S$.'
             ],
-            exempleResolu: {
-              titre: 'Exemple résolu pas à pas : équation avec $A^2 - B^2$ (type BFEM)',
-              enonce: 'Résoudre dans $\\mathbb{R}$ : $(2x + 1)^2 - (x - 3)^2 = 0$.',
-              etapes: [
-                'On reconnaît $A^2 - B^2$ avec $A = 2x + 1$ et $B = x - 3$.',
-                'Factorisation : $[(2x + 1) - (x - 3)][(2x + 1) + (x - 3)] = (2x + 1 - x + 3)(3x - 2) = (x + 4)(3x - 2) = 0$.',
-                'Produit nul : $x + 4 = 0 \\implies x = -4$, ou $3x - 2 = 0 \\implies x = \\frac{2}{3}$.'
-              ],
-              conclusion: '$S = \\left\\{-4 \\,;\\, \\frac{2}{3}\\right\\}$.'
-            },
+            exemplesResolus: [
+              {
+                titre: 'Exemple 1 (Identité $A^2 - B^2$) : $(2x + 1)^2 - (x - 3)^2 = 0$',
+                enonce: 'Résoudre dans $\\mathbb{R}$ : $(2x + 1)^2 - (x - 3)^2 = 0$.',
+                etapes: [
+                  'On reconnaît $A^2 - B^2$ avec $A = 2x + 1$ et $B = x - 3$.',
+                  'Factorisation : $[(2x + 1) - (x - 3)][(2x + 1) + (x - 3)] = (x + 4)(3x - 2) = 0$.',
+                  'Produit nul : $x + 4 = 0 \\implies x = -4$, ou $3x - 2 = 0 \\implies x = \\frac{2}{3}$.'
+                ],
+                conclusion: '$S = \\left\\{-4 \\,;\\, \\frac{2}{3}\\right\\}$.'
+              },
+              {
+                titre: 'Exemple 2 (Facteur commun caché) : $(x - 3)(2x + 1) + (6 - 2x) = 0$',
+                enonce: 'Résoudre dans $\\mathbb{R}$ : $(x - 3)(2x + 1) + (6 - 2x) = 0$.',
+                etapes: [
+                  'On remarque que $6 - 2x = -2(x - 3)$, ce qui fait apparaître le facteur commun $(x - 3)$.',
+                  'Factorisation : $(x - 3)[(2x + 1) - 2] = (x - 3)(2x - 1) = 0$.',
+                  'Produit nul : $x = 3$ ou $x = \\frac{1}{2}$.'
+                ],
+                conclusion: '$S = \\left\\{\\frac{1}{2} \\,;\\, 3\\right\\}$.'
+              }
+            ],
             erreursFrequentes: [
-              '1) Développer $(2x + 1)(x - 3) = 0$ : on obtient $2x^2 - 5x - 3 = 0$, qu’on ne sait pas résoudre directement en 3ème !',
-              '2) Oublier de changer les signes après un moins devant une parenthèse : $-(x - 3) = -x + 3$.'
+              '1) Développer $(2x + 1)(x - 3) = 0$ au lieu d’utiliser directement le produit nul.',
+              '2) Oublier de changer tous les signes après un moins devant une parenthèse : $-(x - 3) = -x + 3$.'
             ]
           }
         ]
@@ -769,15 +992,24 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'sec-3',
         title: '3. Signe de $ax + b$ et inéquations-produits',
         paragraphs: [
-          'Le tableau de signes est un outil incontournable du BFEM et du lycée pour résoudre les inéquations faisant intervenir un produit de facteurs affines.'
+          'Le tableau de signes est la méthode universelle pour résoudre toute inéquation-produit en 3ème et au lycée.'
         ],
         subsections: [
           {
             numero: '3.1',
-            titre: 'Signe de l’expression affine $ax + b$ ($a \\neq 0$)',
+            titre: 'Étude et démonstration du signe de $ax + b$ ($a \\neq 0$)',
             contenu: [
-              'L’expression $ax + b$ ($a \\neq 0$) s’annule pour la racine $x_0 = -\\frac{b}{a}$. Elle est toujours du signe de $a$ à droite de $x_0$ (pour $x > x_0$) et du signe contraire de $a$ à gauche de $x_0$ (pour $x < x_0$).'
+              'L’expression affine $ax + b$ ($a \\neq 0$) s’annule en un unique nombre appelé racine : $x_0 = -\\frac{b}{a}$. Elle est toujours du signe de $a$ à droite de $x_0$ (pour $x > x_0$) et du signe contraire de $a$ à gauche de $x_0$ (pour $x < x_0$).'
             ],
+            demonstration: {
+              titre: 'Justification du signe de $ax + b$',
+              etapes: [
+                'Cherchons quand $ax + b > 0 \\iff ax > -b$.',
+                'Si $a > 0$ : on divise par $a > 0$ sans changer le sens, donc $ax + b > 0 \\iff x > -\\frac{b}{a}$ (positif à droite).',
+                'Si $a < 0$ : on divise par $a < 0$ en changeant le sens, donc $ax + b > 0 \\iff x < -\\frac{b}{a}$ (positif à gauche, négatif à droite).'
+              ],
+              conclusion: 'Dans tous les cas, $ax + b$ porte le signe de $a$ à droite de sa racine $-\\frac{b}{a}$.'
+            },
             tableau: {
               headers: ['$x$', '$-\\infty$', '$-\\frac{b}{a}$', '$+\\infty$'],
               rows: [['Signe de $ax + b$', 'Signe de $-a$', '$0$', 'Signe de $a$']]
@@ -785,25 +1017,81 @@ export const LESSONS_3EME_MATHS_PART1 = [
           },
           {
             numero: '3.2',
-            titre: 'Résoudre $(ax + b)(cx + d) \\ge 0$ par tableau de signes',
+            titre: 'Résoudre $(ax + b)(cx + d) \\ge 0$ par tableau de signes complet',
             contenu: [
-              'Pour résoudre une inéquation-produit, on compare toujours à $0$, on cherche les deux racines, on les range par ordre croissant dans le tableau, puis on applique la règle des signes d’un produit ($+ \\times + = +$, $+ \\times - = -$, $- \\times - = +$).'
+              'On range toujours les racines par ordre croissant sur la première ligne du tableau, on remplit une ligne par facteur, puis on applique la règle des signes sur la ligne du produit.'
             ],
+            tableau: {
+              headers: ['$x$', '$-\\infty$', '$-1$', '$2$', '$+\\infty$'],
+              rows: [
+                ['$-2x + 4$ ($a = -2 < 0$)', '$+$', '$+$', '$0$', '$-$'],
+                ['$x + 1$ ($a = 1 > 0$)', '$-$', '$0$', '$+$', '$+$'],
+                ['$(-2x + 4)(x + 1)$', '$-$', '$0$', '$0$', '$-$ (positif sur $]-1 ; 2[$)']
+              ]
+            },
             exempleResolu: {
-              titre: 'Exemple résolu pas à pas : inéquation-produit avec coefficient négatif',
+              titre: 'Exemple résolu pas à pas : inéquation-produit issue du tableau ci-dessus',
               enonce: 'Résoudre dans $\\mathbb{R}$ : $(-2x + 4)(x + 1) > 0$.',
               etapes: [
-                'Racines : $-2x + 4 = 0 \\implies x = 2$ ; $x + 1 = 0 \\implies x = -1$. On range dans l’ordre croissant : $-1 < 2$.',
-                'Signe de $-2x + 4$ ($a = -2 < 0$) : positif avant $2$, nul en $2$, négatif après $2$.',
-                'Signe de $x + 1$ ($a = 1 > 0$) : négatif avant $-1$, nul en $-1$, positif après $-1$.',
-                'Produit $(-2x + 4)(x + 1)$ : négatif sur $]-\\infty ; -1[$, positif sur $]-1 ; 2[$, négatif sur $]2 ; +\\infty[$.'
+                'Racines : $-2x + 4 = 0 \\implies x = 2$ ; $x + 1 = 0 \\implies x = -1$. Ordre croissant : $-1 < 2$.',
+                'À la lecture de la dernière ligne du tableau, le produit est strictement positif uniquement entre $-1$ et $2$.',
+                'Comme l’inégalité est stricte ($> 0$), on exclut les racines $-1$ et $2$ (crochets ouverts).'
               ],
-              conclusion: 'Comme l’inégalité est stricte ($> 0$), on exclut les bornes : $S = ]-1 \\,;\\, 2[$.'
+              conclusion: '$S = ]-1 \\,;\\, 2[$.'
+            }
+          },
+          {
+            numero: '3.3',
+            titre: 'Inéquations se ramenant à un produit après factorisation',
+            contenu: [
+              'Si l’inéquation est de la forme $x^2 - 9 \\le 0$ ou $(2x - 1)^2 - (x + 2)^2 \\ge 0$, on factorise d’abord (comme pour une équation-produit) pour obtenir un produit de facteurs affines, puis on dresse le tableau de signes.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : résoudre $x^2 - 9 \\le 0$',
+              enonce: 'Résoudre dans $\\mathbb{R}$ l’inéquation $x^2 - 9 \\le 0$.',
+              etapes: [
+                'On factorise : $x^2 - 9 = (x - 3)(x + 3) \\le 0$.',
+                'Les racines sont $-3$ et $3$. Les deux facteurs ont un coefficient directeur positif ($+1$), donc le produit est négatif ou nul entre les racines.'
+              ],
+              conclusion: '$S = [-3 \\,;\\, 3]$.'
             },
             erreursFrequentes: [
-              '1) Placer les deux racines dans le mauvais ordre sur la ligne de $x$ (toujours ranger de la plus petite à la plus grande !).',
-              '2) Se tromper de crochets : inclus $[a ; b]$ pour $\\ge 0$ ou $\\le 0$, exclus $]a ; b[$ pour $> 0$ ou $< 0$.'
+              '1) Placer les deux racines dans le mauvais ordre dans le tableau de signes.',
+              '2) Confondre crochets fermés ($[a ; b]$ pour $\\le, \\ge$) et crochets ouverts ($]a ; b[$ pour $<, >$).'
             ]
+          }
+        ]
+      },
+      {
+        id: 'sec-4',
+        title: '4. Mise en équation et résolution de problèmes (BFEM)',
+        paragraphs: [
+          'La mise en équation ou en inéquation permet de résoudre des problèmes concrets d’âges, de géométrie ou de budget en FCFA.'
+        ],
+        subsections: [
+          {
+            numero: '4.1',
+            titre: 'Méthode rigoureuse en 4 étapes et application concrète',
+            contenu: [
+              'Une rédaction complète au BFEM doit toujours comporter quatre étapes distinctes : choix de l’inconnue, traduction en équation/inéquation, résolution algébrique, puis vérification et phrase-réponse avec unité.'
+            ],
+            methode: [
+              'Choisir et nommer clairement l’inconnue $x$ (avec son unité).',
+              'Traduire les phrases de l’énoncé en une équation ou une inéquation.',
+              'Résoudre proprement l’équation ou l’inéquation.',
+              'Vérifier la vraisemblance du résultat (entier positif si on compte des objets) et rédiger une phrase-réponse.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : budget de fournitures à Kaolack (FCFA)',
+              enonce: 'Moussa dispose de $5\\,000\\text{ FCFA}$ pour acheter un livre à $2\\,600\\text{ FCFA}$ et $x$ cahiers à $350\\text{ FCFA}$ pièce. Quel nombre maximal de cahiers peut-il acheter ?',
+              etapes: [
+                'Choix de l’inconnue : soit $x \\in \\mathbb{N}$ le nombre de cahiers achetés.',
+                'Mise en inéquation : $2\\,600 + 350x \\le 5\\,000$.',
+                'Résolution : $350x \\le 2\\,400 \\implies x \\le \\frac{2\\,400}{350} = \\frac{48}{7} \\approx 6,85$.',
+                'Interprétation : le plus grand entier inférieur ou égal à $6,85$ est $6$. Vérification : $2\\,600 + 6 \\times 350 = 4\\,700\\text{ FCFA} \\le 5\\,000\\text{ FCFA}$.'
+              ],
+              conclusion: 'Moussa peut acheter au maximum $6$ cahiers (et il lui restera $300\\text{ FCFA}$).'
+            }
           }
         ]
       }
@@ -820,12 +1108,15 @@ export const LESSONS_3EME_MATHS_PART1 = [
       { id: 'q9', question: 'Résoudre $x^2 - 5x = 0$ :', options: ['$x = 5$ seulement', '$S = \\{0 ; 5\\}$', '$S = \\{-5 ; 5\\}$', '$S = \\varnothing$'], correctIndex: 1, explanation: 'On factorise : $x(x - 5) = 0 \\implies x = 0$ ou $x = 5$.' },
       { id: 'q10', question: 'Résoudre $|x + 1| = 0$ :', options: ['$S = \\{1\\}$', '$S = \\{-1\\}$', '$S = \\{-1 ; 1\\}$', '$S = \\varnothing$'], correctIndex: 1, explanation: '$|X| = 0 \\iff X = 0$, donc $x + 1 = 0 \\implies x = -1$.' },
       { id: 'q11', question: 'L’inéquation $|x| \\ge 3$ a pour ensemble solution :', options: ['$[-3 ; 3]$', '$]-\\infty ; -3] \\cup [3 ; +\\infty[$', '$[3 ; +\\infty[$', '$]-3 ; 3[$'], correctIndex: 1, explanation: 'La distance à zéro est au moins $3$ : $x \\le -3$ ou $x \\ge 3$.' },
-      { id: 'q12', question: 'Dans un tableau de signes pour $(x - 5)(x + 2) > 0$, quels crochets utilise-t-on aux racines ?', options: ['Crochets fermés', 'Crochets ouverts (racines exclues)', 'Aucun crochet', 'Seulement $-2$ inclus'], correctIndex: 1, explanation: 'L’inégalité est stricte ($> 0$), donc les valeurs qui annulent le produit sont exclues.' }
+      { id: 'q12', question: 'Dans $(x - 5)(x + 2) > 0$, quels crochets utilise-t-on aux racines ?', options: ['Crochets fermés', 'Crochets ouverts (racines exclues)', 'Aucun crochet', 'Seulement $-2$ inclus'], correctIndex: 1, explanation: 'L’inégalité est stricte ($> 0$), donc les valeurs qui annulent le produit sont exclues.' },
+      { id: 'q13', question: 'À quoi équivaut $|A| = |B|$ ?', options: ['$A = B$ seulement', '$A = B$ ou $A = -B$', '$A + B = 0$ seulement', '$A = 0$ et $B = 0$'], correctIndex: 1, explanation: 'Deux réels ont la même valeur absolue s’ils sont égaux ou opposés.' },
+      { id: 'q14', question: 'Résoudre $x^2 - 9 \\le 0$ :', options: ['$[-3 ; 3]$', '$[0 ; 9]$', '$]-\\infty ; 3]$', '$[-9 ; 9]$'], correctIndex: 0, explanation: '$(x - 3)(x + 3) \\le 0 \\implies x \\in [-3 ; 3]$.' },
+      { id: 'q15', question: 'Peut-on déduire de $(x - 1)(x + 2) = 4$ que $x - 1 = 4$ ou $x + 2 = 4$ ?', options: ['Oui', 'Non, la règle du produit nul ne vaut que pour $= 0$', 'Oui si $x > 0$', 'Seulement pour $x$ entier'], correctIndex: 1, explanation: 'La règle du produit nul ne s’applique jamais avec un second membre différent de $0$.' }
     ],
     exercises: [
       {
         id: 'ex1',
-        title: 'Exercice 1 : Équations avec valeur absolue',
+        title: 'Exercice 1 : Équations et inéquations avec valeur absolue',
         statement: 'Résoudre dans $\\mathbb{R}$ :\n1) $|2x - 1| = 5$\n2) $|3x + 4| = -2$\n3) $|x - 3| \\le 4$',
         solution: '1) $2x - 1 = 5 \\implies x = 3$, ou $2x - 1 = -5 \\implies x = -2$. Donc $S = \\{-2 ; 3\\}$.\n2) $-2 < 0$, or une valeur absolue est toujours positive ou nulle : $S = \\varnothing$.\n3) $-4 \\le x - 3 \\le 4 \\implies -1 \\le x \\le 7$. Donc $S = [-1 ; 7]$.'
       },
@@ -833,31 +1124,37 @@ export const LESSONS_3EME_MATHS_PART1 = [
         id: 'ex2',
         title: 'Exercice 2 : Factoriser par $A^2 - B^2$ puis résoudre (type BFEM)',
         statement: 'Résoudre dans $\\mathbb{R}$ l’équation :\n\\[(2x + 1)^2 - (x - 3)^2 = 0\\]',
-        solution: 'On factorise à l’aide de $A^2 - B^2 = (A - B)(A + B)$ :\n\\[\\big((2x + 1) - (x - 3)\\big)\\big((2x + 1) + (x - 3)\\big) = 0\\]\n\\[(x + 4)(3x - 2) = 0\\]\nPar le produit nul : $x + 4 = 0 \\implies x = -4$, ou $3x - 2 = 0 \\implies x = \\frac{2}{3}$.\nDonc $S = \\left\\{-4 \\,;\\, \\frac{2}{3}\\right\\}$.'
+        solution: 'On factorise à l’aide de $A^2 - B^2 = (A - B)(A + B)$ :\n\\[\\big((2x + 1) - (x - 3)\\big)\\big((2x + 1) + (x - 3)\\big) = 0\\]\n\\[(x + 4)(3x - 2) = 0\\]\\nPar le produit nul : $x + 4 = 0 \\implies x = -4$, ou $3x - 2 = 0 \\implies x = \\frac{2}{3}$.\\nDonc $S = \\left\\{-4 \\,;\\, \\frac{2}{3}\\right\\}$.'
       },
       {
         id: 'ex3',
         title: 'Exercice 3 : Factoriser par facteur commun',
         statement: 'Résoudre dans $\\mathbb{R}$ :\n\\[(3x - 2)(x + 5) - (3x - 2)(2x - 1) = 0\\]',
-        solution: 'On factorise par $(3x - 2)$ :\n\\[(3x - 2)\\big[(x + 5) - (2x - 1)\\big] = 0\\]\n\\[(3x - 2)(-x + 6) = 0\\]\nProduit nul : $3x - 2 = 0 \\implies x = \\frac{2}{3}$, ou $-x + 6 = 0 \\implies x = 6$.\nDonc $S = \\left\\{\\frac{2}{3} \\,;\\, 6\\right\\}$.'
+        solution: 'On factorise par $(3x - 2)$ :\n\\[(3x - 2)\\big[(x + 5) - (2x - 1)\\big] = 0\\]\n\\[(3x - 2)(-x + 6) = 0\\]\\nProduit nul : $3x - 2 = 0 \\implies x = \\frac{2}{3}$, ou $-x + 6 = 0 \\implies x = 6$.\\nDonc $S = \\left\\{\\frac{2}{3} \\,;\\, 6\\right\\}$.'
       },
       {
         id: 'ex4',
         title: 'Exercice 4 : Inéquation-produit par tableau de signes',
         statement: 'Résoudre dans $\\mathbb{R}$ les deux inéquations :\n1) $(x - 2)(x + 3) \\le 0$\n2) $(-2x + 4)(x + 1) > 0$',
-        solution: '1) Racines $-3$ et $2$. $x - 2$ et $x + 3$ ont des coefficients directeurs positifs, donc le produit est positif à l’extérieur des racines et négatif entre $-3$ et $2$.\nAinsi $S_1 = [-3 ; 2]$.\n2) Racines $-1$ et $2$. $-2x + 4$ est positif avant $2$ et négatif après $2$ ; $x + 1$ est négatif avant $-1$ et positif après $-1$.\nLe produit est strictement positif entre $-1$ et $2$ : $S_2 = ]-1 ; 2[$.'
+        solution: '1) Racines $-3$ et $2$. $x - 2$ et $x + 3$ ont des coefficients directeurs positifs, donc le produit est négatif ou nul entre $-3$ et $2$ : $S_1 = [-3 ; 2]$.\n2) Racines $-1$ et $2$. $-2x + 4$ est positif avant $2$ et négatif après $2$ ; $x + 1$ est négatif avant $-1$ et positif après $-1$. Le produit est strictement positif entre $-1$ et $2$ : $S_2 = ]-1 ; 2[$.'
       },
       {
         id: 'ex5',
         title: 'Exercice 5 : Problème concret — Budget de fournitures à Kaolack',
         statement: 'Moussa dispose de $5\\,000\\text{ FCFA}$ pour acheter un livre de maths à $2\\,600\\text{ FCFA}$ et $x$ cahiers à $350\\text{ FCFA}$ l’unité.\n1) Traduire la contrainte de budget par une inéquation.\n2) Quel nombre maximal de cahiers peut-il acheter ?',
-        solution: '1) La dépense totale vaut $2\\,600 + 350x$. Elle ne doit pas dépasser $5\\,000\\text{ FCFA}$ :\n\\[2\\,600 + 350x \\le 5\\,000\\]\n2) On résout : $350x \\le 2\\,400 \\implies x \\le \\frac{2\\,400}{350} = \\frac{48}{7} \\approx 6,85$.\nComme $x$ est un entier, Moussa peut acheter au maximum $6$ cahiers (dépense : $2\\,600 + 6 \\times 350 = 4\\,700\\text{ FCFA}$, il lui reste $300\\text{ FCFA}$).'
+        solution: '1) $2\\,600 + 350x \\le 5\\,000$.\n2) $350x \\le 2\\,400 \\implies x \\le \\frac{48}{7} \\approx 6,85$.\\nMoussa peut acheter au maximum $6$ cahiers (dépense : $4\\,700\\text{ FCFA}$, reste $300\\text{ FCFA}$).'
+      },
+      {
+        id: 'ex6',
+        title: 'Exercice 6 : Sujet complet type BFEM — Expression algébrique $E(x)$',
+        statement: 'On considère l’expression $E(x) = (2x - 3)^2 - (x + 1)^2$.\n1) Développer et réduire $E(x)$.\n2) Factoriser $E(x)$.\n3) Résoudre l’équation $E(x) = 0$ puis l’inéquation $E(x) \\le 0$.',
+        solution: '1) $E(x) = (4x^2 - 12x + 9) - (x^2 + 2x + 1) = 3x^2 - 14x + 8$.\n2) $E(x) = [(2x - 3) - (x + 1)][(2x - 3) + (x + 1)] = (x - 4)(3x - 2)$.\n3) Équation $E(x) = 0$ : $x - 4 = 0 \\implies x = 4$ ou $3x - 2 = 0 \\implies x = \\frac{2}{3}$, donc $S = \\left\\{\\frac{2}{3} ; 4\\right\\}$.\\nInéquation $(x - 4)(3x - 2) \\le 0$ : racines $\\frac{2}{3} < 4$, deux coefficients directeurs positifs, donc produit négatif ou nul entre les racines : $S’ = \\left[\\frac{2}{3} \\,;\\, 4\\right]$.'
       }
     ],
     memo: [
-      '$|X| = c$ ($c > 0$) $\\iff X = c$ ou $X = -c$. Si $c < 0$, $S = \\varnothing$.',
+      '$|X| = c$ ($c > 0$) $\\iff X = c$ ou $X = -c$ ; $|A| = |B| \\iff A = B$ ou $A = -B$.',
       '$|X| \\le c \\iff -c \\le X \\le c$ ; $|X| \\ge c \\iff X \\le -c$ ou $X \\ge c$ (pour $c \\ge 0$).',
-      'Produit nul : $A \\times B = 0 \\iff A = 0$ ou $B = 0$ (toujours factoriser avant !).',
+      'Produit nul : $A \\times B = 0 \\iff A = 0$ ou $B = 0$ (toujours factoriser avant, jamais développer !).',
       'Dans un tableau de signes, $ax + b$ est du signe de $a$ à droite de sa racine $-\\frac{b}{a}$.',
       'Diviser ou multiplier une inéquation par un nombre négatif inverse le sens de l’inégalité.'
     ],

@@ -4235,6 +4235,16 @@
   border-left: 4px solid var(--violet-600);
 }
 
+.textbook-box--proof {
+  background: var(--bg-lavender-soft);
+  border-left: 4px solid var(--indigo-700);
+}
+
+.textbook-box--note {
+  background: var(--info-100);
+  border-left: 4px solid var(--info-700);
+}
+
 .textbook-box-head {
   display: inline-flex;
   align-items: center;
@@ -4251,6 +4261,14 @@
 
 .textbook-box--method .textbook-box-head {
   color: var(--violet-700);
+}
+
+.textbook-box--proof .textbook-box-head {
+  color: var(--heading-color, var(--indigo-900));
+}
+
+.textbook-box--note .textbook-box-head {
+  color: var(--info-700);
 }
 
 .textbook-box-body {
