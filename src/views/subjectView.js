@@ -435,6 +435,17 @@ export function renderSubjectView(store, classId, subjectId) {
           </div>
 
           <div class="cluster" id="subject-share-bar">
+            ${
+              cls.id === '3eme' || cls.id === 'terminale'
+                ? `<a
+                    href="#/annales?exam=${encodeURIComponent(cls.id === '3eme' ? 'BFEM' : 'Baccalauréat')}&matiere=${encodeURIComponent(subj.id)}"
+                    class="btn btn-primary btn-sm"
+                  >
+                    ${renderIcon('books', { size: 15 })}
+                    <span>Annales ${cls.id === '3eme' ? 'BFEM' : 'BAC'}</span>
+                  </a>`
+                : ''
+            }
             <button type="button" id="subject-share-wa-btn" class="btn btn-whatsapp btn-sm">
               ${renderIcon('share', { size: 15 })}
               <span>WhatsApp</span>

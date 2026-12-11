@@ -3,6 +3,7 @@
  * Sujets originaux datés et vérifiés (calculs, signes et barèmes sur 20 points).
  */
 
+import { MODULAR_ANNALES } from './annales/index.js';
 import { ANNALES_BFEM_ARCHIVE } from './annales-bfem.js';
 import { ANNALES_BFEM_PC_ARCHIVE } from './annales-bfem-pc.js';
 import { ANNALES_BFEM_FR_ARCHIVE } from './annales-bfem-fr.js';
@@ -202,6 +203,7 @@ const ANNALES_2025 = [
 ];
 
 export const ANNALES_PAPERS = [
+  ...MODULAR_ANNALES,
   ...ANNALES_2025,
   ...ANNALES_BFEM_ARCHIVE,
   ...ANNALES_BFEM_PC_ARCHIVE,

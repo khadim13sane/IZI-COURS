@@ -137,11 +137,12 @@ export function renderClassSidebarShell(store, context, mainHtml) {
       ];
 
       if (isExamClass) {
+        const examParam = cls.id === '3eme' ? 'BFEM' : 'Baccalauréat';
         subLinks.push({
           key: 'annales',
           icon: 'books',
           label: `Annales${annalesCount ? ` (${annalesCount})` : ''}`,
-          href: '#/annales'
+          href: `#/annales?exam=${encodeURIComponent(examParam)}&matiere=${encodeURIComponent(subj.id)}`
         });
       }
 
