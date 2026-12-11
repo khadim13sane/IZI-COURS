@@ -1179,109 +1179,651 @@ export const LESSONS_3EME_MATHS_PART1 = [
     part: 'Partie 1 : Activités numériques',
     chapter: 'Chapitre 4 : Systèmes d’équations (2 inconnues)',
     title: 'Équations et système d’équations à deux inconnues',
-    description: 'Équation ax + by + c = 0 (droite du plan), résolution algébrique d’un système de 2 équations à 2 inconnues (substitution, combinaison linéaire), méthode graphique et problèmes.',
+    description:
+      'Équation $ax + by + c = 0$ et sa droite représentative, résolution algébrique d’un système par substitution et par combinaison linéaire, interprétation graphique (droites sécantes, parallèles, confondues) et problèmes BFEM.',
     duration: '8 h',
-    tags: ['Système d’équations', 'Substitution', 'Combinaison', 'BFEM'],
-    objectives: ['Résoudre un système par substitution, par combinaison linéaire et graphiquement.', 'Mettre un problème à deux inconnues en système et le résoudre.'],
-    prerequisites: ['Équations du 1er degré et droites dans un repère.'],
+    tags: ['Système d’équations', 'Substitution', 'Combinaison', 'Droites', 'BFEM'],
+    objectives: [
+      'Vérifier si un couple $(x ; y)$ est solution d’une équation $ax + by + c = 0$ et représenter l’ensemble de ses solutions par une droite.',
+      'Résoudre un système de deux équations à deux inconnues par substitution et par combinaison linéaire.',
+      'Résoudre graphiquement un système et interpréter le nombre de solutions (droites sécantes, parallèles ou confondues).',
+      'Mettre un problème concret à deux inconnues en système et rédiger la réponse avec unités.'
+    ],
+    prerequisites: [
+      'Résolution d’équations du 1er degré à une inconnue.',
+      'Applications affines et tracé d’une droite dans un repère $(O, I, J)$.'
+    ],
+    diagnosticQuiz: [
+      {
+        id: 'dq1',
+        question: 'Le couple $(2 ; 3)$ vérifie-t-il l’équation $2x + y = 7$ ?',
+        options: ['Oui, car $2(2) + 3 = 7$', 'Non, car $2(2) + 3 = 5$', 'Seulement pour $x$', 'Non'],
+        correctIndex: 0,
+        explanation: 'On remplace $x$ par $2$ et $y$ par $3$ : $2 \\times 2 + 3 = 4 + 3 = 7$.'
+      },
+      {
+        id: 'dq2',
+        question: 'Si $x + 2y = 10$, comment exprimer $x$ en fonction de $y$ ?',
+        options: ['$x = 10 + 2y$', '$x = 10 - 2y$', '$x = 5 - y$', '$x = 2y - 10$'],
+        correctIndex: 1,
+        explanation: 'On soustrait $2y$ aux deux membres : $x = 10 - 2y$.'
+      },
+      {
+        id: 'dq3',
+        question: 'Si on multiplie toute l’équation $3x - y = 5$ par $2$, on obtient :',
+        options: ['$6x - y = 10$', '$6x - 2y = 5$', '$6x - 2y = 10$', '$3x - 2y = 10$'],
+        correctIndex: 2,
+        explanation: 'Il faut multiplier CHAQUE terme des deux membres par $2$ : $6x - 2y = 10$.'
+      }
+    ],
     sections: [
       {
         id: 'sec-1',
-        title: '1. Méthode par substitution',
+        title: '1. Équation du 1er degré à deux inconnues',
         paragraphs: [
-          'La méthode par substitution est particulièrement efficace lorsqu’une des deux inconnues a pour coefficient 1 ou −1 dans l’une des équations.',
-          'On isole cette inconnue en fonction de l’autre (par exemple y = 2x − 1), puis on remplace y par (2x − 1) dans la deuxième équation pour obtenir une équation à une seule inconnue x. Une fois x trouvé, on calcule y et on note le couple solution S = {(x ; y)}.'
+          'Une seule équation à deux inconnues $x$ et $y$ possède une infinité de couples solutions : il faut connaître une seconde condition pour fixer un couple unique.'
+        ],
+        subsections: [
+          {
+            numero: '1.1',
+            titre: 'Définition et couples solutions',
+            contenu: [
+              'Une équation du premier degré à deux inconnues $x$ et $y$ est une équation de la forme $ax + by + c = 0$ (ou $ax + by = d$), où $a, b, c$ sont des réels donnés avec $(a, b) \\neq (0, 0)$.',
+              'Un couple ordonné $(x_0 ; y_0)$ est solution de cette équation si l’égalité $a x_0 + b y_0 + c = 0$ est vraie. Attention : l’ordre compte ! En général, si $(2 ; 3)$ est solution, $(3 ; 2)$ ne l’est pas.'
+            ],
+            formules: ['ax + by + c = 0 \\qquad \\text{avec } (a,\\, b) \\neq (0,\\, 0)']
+          },
+          {
+            numero: '1.2',
+            titre: 'Représentation graphique par une droite',
+            contenu: [
+              'Dans un repère du plan, l’ensemble des points $M(x ; y)$ dont les coordonnées vérifient $ax + by + c = 0$ est une droite $(D)$.',
+              'Si $b \\neq 0$, on peut isoler $y$ pour écrire l’équation réduite $y = mx + p$ et choisir deux valeurs simples de $x$ pour tracer $(D)$.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : trouver deux points d’une droite',
+              enonce: 'Déterminer deux couples solutions de $2x + y - 4 = 0$ afin de tracer sa droite $(D)$.',
+              etapes: [
+                'On isole $y$ : $y = -2x + 4$.',
+                'Pour $x = 0$ : $y = 4$, d’où le point $A(0 ; 4)$.',
+                'Pour $x = 2$ : $y = -2(2) + 4 = 0$, d’où le point $B(2 ; 0)$.'
+              ],
+              conclusion: 'La droite $(D)$ passe par $A(0 ; 4)$ et $B(2 ; 0)$.'
+            }
+          }
         ]
       },
       {
         id: 'sec-2',
-        title: '2. Méthode par combinaison linéaire (addition)',
+        title: '2. Résoudre un système par substitution',
         paragraphs: [
-          'Lorsque les coefficients sont différents de 1, la méthode par combinaison évite les fractions : on multiplie chaque équation par un nombre bien choisi afin que les coefficients de x (ou de y) deviennent opposés, puis on additionne les deux équations membre à membre pour éliminer cette inconnue.',
-          'Exemple concret : au marché de Kaolack, 2 cahiers et 1 stylo coûtent 900 FCFA (2c + s = 900), tandis que 1 cahier et 1 stylo coûtent 550 FCFA (c + s = 550). En soustrayant la seconde de la première, s disparaît et il reste c = 350 FCFA, puis s = 200 FCFA.'
+          'Un système de deux équations à deux inconnues s’écrit entre accolades : on cherche tous les couples $(x ; y)$ qui vérifient SIMULTANÉMENT les deux équations.'
+        ],
+        subsections: [
+          {
+            numero: '2.1',
+            titre: 'Principe de la méthode par substitution',
+            contenu: [
+              'La méthode par substitution est idéale dès qu’une inconnue a pour coefficient $1$ ou $-1$ dans l’une des deux équations (aucune fraction n’apparaît !).'
+            ],
+            methode: [
+              'Exprimer l’inconnue de coefficient $1$ ou $-1$ en fonction de l’autre dans la première équation.',
+              'Remplacer (substituer) cette expression entre parenthèses dans la seconde équation : on obtient une équation à une seule inconnue.',
+              'Résoudre cette équation, puis reporter la valeur trouvée dans l’expression isolée à l’étape 1.',
+              'Vérifier le couple $(x ; y)$ dans les deux équations initiales et conclure : $S = \\{(x ; y)\\}$.'
+            ]
+          },
+          {
+            numero: '2.2',
+            titre: 'Application complète par substitution',
+            contenu: [
+              'Appliquons rigoureusement les quatre étapes sur un système type BFEM.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : substitution',
+              enonce: 'Résoudre dans $\\mathbb{R}^2$ le système : $\\begin{cases} 2x - y = 1 \\quad (E_1) \\\\ 3x + 2y = 12 \\quad (E_2) \\end{cases}$.',
+              etapes: [
+                'De $(E_1)$, on isole $y$ (coefficient $-1$) : $y = 2x - 1$.',
+                'On remplace $y$ par $(2x - 1)$ dans $(E_2)$ : $3x + 2(2x - 1) = 12 \\implies 3x + 4x - 2 = 12 \\implies 7x = 14 \\implies x = 2$.',
+                'On calcule $y$ : $y = 2(2) - 1 = 3$.',
+                'Vérification : $2(2) - 3 = 1$ (vrai) et $3(2) + 2(3) = 6 + 6 = 12$ (vrai).'
+              ],
+              conclusion: '$S = \\{(2 ; 3)\\}$.'
+            }
+          }
         ]
       },
       {
         id: 'sec-3',
-        title: '3. Interprétation graphique',
+        title: '3. Méthode par combinaison linéaire et résolution graphique',
         paragraphs: [
-          'Chaque équation ax + by = c (avec a et b non tous deux nuls) représente une droite dans le plan muni d’un repère. Résoudre graphiquement le système revient à tracer les deux droites et lire les coordonnées (x ; y) de leur point d’intersection.',
-          'Si les deux droites sont strictement parallèles, le système n’a aucune solution ; si elles sont confondues, il admet une infinité de solutions.'
+          'Lorsque aucun coefficient ne vaut $1$ ou $-1$, la combinaison linéaire évite les calculs de fractions et reste très rapide.'
         ],
-        callouts: [{ type: 'attention', title: 'Erreurs fréquentes à éviter', body: '1) Oublier de multiplier tous les termes d’une équation (y compris le second membre après le signe =) lors d’une combinaison linéaire. 2) Confondre l’ordre du couple solution (x ; y) : toujours mettre x en premier et y en second, et vérifier le couple dans les deux équations de départ.' }]
+        subsections: [
+          {
+            numero: '3.1',
+            titre: 'La méthode par combinaison linéaire (addition)',
+            contenu: [
+              'Elle consiste à multiplier chaque équation par un nombre non nul bien choisi afin que les coefficients d’une même inconnue deviennent opposés, puis à additionner les deux équations membre à membre pour faire disparaître cette inconnue.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : éliminer $y$ par combinaison',
+              enonce: 'Résoudre dans $\\mathbb{R}^2$ : $\\begin{cases} 2x + 3y = 13 \\quad (E_1) \\\\ 5x - 2y = 4 \\quad (E_2) \\end{cases}$.',
+              etapes: [
+                'Pour éliminer $y$, on multiplie $(E_1)$ par $2$ et $(E_2)$ par $3$ : $\\begin{cases} 4x + 6y = 26 \\\\ 15x - 6y = 12 \\end{cases}$.',
+                'On additionne membre à membre : $(4x + 15x) + (6y - 6y) = 26 + 12 \\implies 19x = 38 \\implies x = 2$.',
+                'On remplace $x = 2$ dans $(E_1)$ : $2(2) + 3y = 13 \\implies 3y = 9 \\implies y = 3$.',
+                'Vérification dans $(E_2)$ : $5(2) - 2(3) = 10 - 6 = 4$ (exact !).'
+              ],
+              conclusion: '$S = \\{(2 ; 3)\\}$.'
+            },
+            erreursFrequentes: [
+              '1) Oublier de multiplier le second membre (après le signe $=$) lorsqu’on multiplie une équation.',
+              '2) Inverser l’ordre du couple solution : toujours écrire $(x ; y)$ dans cet ordre.'
+            ]
+          },
+          {
+            numero: '3.2',
+            titre: 'Interprétation graphique et nombre de solutions',
+            contenu: [
+              'Résoudre graphiquement un système revient à tracer les deux droites $(D_1)$ et $(D_2)$ associées aux deux équations et à chercher leurs points communs.'
+            ],
+            tableau: {
+              headers: ['Position des droites $(D_1)$ et $(D_2)$', 'Condition sur les pentes', 'Nombre de solutions du système'],
+              rows: [
+                ['Droites sécantes en un point $I(x_0 ; y_0)$', '$m_1 \\neq m_2$', '1 couple solution unique : $S = \\{(x_0 ; y_0)\\}$'],
+                ['Droites strictement parallèles', '$m_1 = m_2$ et $p_1 \\neq p_2$', 'Aucune solution : $S = \\varnothing$'],
+                ['Droites confondues', '$m_1 = m_2$ et $p_1 = p_2$', 'Infinité de solutions (tous les points de la droite)']
+              ]
+            }
+          }
+        ]
+      },
+      {
+        id: 'sec-4',
+        title: '4. Mise en système de problèmes (type BFEM Sénégal)',
+        paragraphs: [
+          'Au BFEM, l’exercice sur les systèmes est très souvent accompagné d’un problème concret d’achats au marché, de billets ou de géométrie.'
+        ],
+        subsections: [
+          {
+            numero: '4.1',
+            titre: 'Problème complet au marché Sandaga (Dakar)',
+            contenu: [
+              'Il faut toujours nommer clairement les deux inconnues $x$ et $y$ (avec leurs unités), écrire le système, le résoudre, puis répondre par une phrase en vérifiant la cohérence.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : mangues et bananes au marché Sandaga',
+              enonce: 'Au marché Sandaga, Fatou achète $3\\text{ kg}$ de mangues et $2\\text{ kg}$ de bananes pour $3\\,400\\text{ FCFA}$. Moussa achète au même prix $2\\text{ kg}$ de mangues et $5\\text{ kg}$ de bananes pour $4\\,100\\text{ FCFA}$. Trouver le prix d’un kilogramme de chaque fruit.',
+              etapes: [
+                'Soient $x$ le prix d’$1\\text{ kg}$ de mangues et $y$ le prix d’$1\\text{ kg}$ de bananes (en FCFA).',
+                'Système : $\\begin{cases} 3x + 2y = 3\\,400 \\quad (E_1) \\\\ 2x + 5y = 4\\,100 \\quad (E_2) \\end{cases}$.',
+                'On élimine $x$ : $2(E_1) - 3(E_2)$ donne $(6x + 4y) - (6x + 15y) = 6\\,800 - 12\\,300 \\implies -11y = -5\\,500 \\implies y = 500$.',
+                'On remplace dans $(E_1)$ : $3x + 2(500) = 3\\,400 \\implies 3x = 2\\,400 \\implies x = 800$.'
+              ],
+              conclusion: 'Le kilogramme de mangues coûte $800\\text{ FCFA}$ et celui de bananes coûte $500\\text{ FCFA}$.'
+            }
+          }
+        ]
       }
     ],
     quiz: [
-      { id: 'q1', question: 'Résoudre { x + y = 10 ; x - y = 4 } :', options: ['(7 ; 3)', '(6 ; 4)', '(3 ; 7)', '(8 ; 2)'], correctIndex: 0, explanation: 'Par addition : 2x = 14 → x = 7, donc y = 3.' },
-      { id: 'q2', question: 'Le couple (2 ; -1) est-il solution de 3x + 2y = 4 ?', options: ['Oui', 'Non', 'Seulement pour x', 'On ne peut pas savoir'], correctIndex: 0, explanation: '3(2) + 2(-1) = 6 - 2 = 4 : oui !' },
-      { id: 'q3', question: 'Graphiquement, deux droites strictement parallèles correspondent à un système ayant :', options: ['Une solution unique', 'Aucune solution', 'Une infinité de solutions', 'Deux solutions'], correctIndex: 1, explanation: 'Pas de point d’intersection → aucune solution.' },
-      { id: 'q4', question: '2 cahiers et 1 stylo coûtent 900 FCFA ; 1 cahier et 1 stylo coûtent 550 FCFA. Prix d’un cahier ?', options: ['350 FCFA', '200 FCFA', '450 FCFA', '300 FCFA'], correctIndex: 0, explanation: 'Par soustraction : 1 cahier = 900 - 550 = 350 FCFA.' }
+      { id: 'q1', question: 'Résoudre $\\begin{cases} x + y = 10 \\\\ x - y = 4 \\end{cases}$ :', options: ['$(7 ; 3)$', '$(6 ; 4)$', '$(3 ; 7)$', '$(8 ; 2)$'], correctIndex: 0, explanation: 'Par addition : $2x = 14 \\implies x = 7$, donc $y = 3$.' },
+      { id: 'q2', question: 'Le couple $(2 ; -1)$ est-il solution de $3x + 2y = 4$ ?', options: ['Oui', 'Non', 'Seulement pour $x$', 'Impossible à savoir'], correctIndex: 0, explanation: '$3(2) + 2(-1) = 6 - 2 = 4$ : oui.' },
+      { id: 'q3', question: 'Graphiquement, deux droites strictement parallèles correspondent à un système ayant :', options: ['Une solution unique', 'Aucune solution ($S = \\varnothing$)', 'Une infinité de solutions', 'Deux solutions'], correctIndex: 1, explanation: 'Pas de point d’intersection $\\implies$ aucune solution.' },
+      { id: 'q4', question: '$2$ cahiers et $1$ stylo coûtent $900\\text{ FCFA}$ ; $1$ cahier et $1$ stylo coûtent $550\\text{ FCFA}$. Prix d’un cahier ?', options: ['$350\\text{ FCFA}$', '$200\\text{ FCFA}$', '$450\\text{ FCFA}$', '$300\\text{ FCFA}$'], correctIndex: 0, explanation: 'Par soustraction : $1$ cahier $= 900 - 550 = 350\\text{ FCFA}$.' },
+      { id: 'q5', question: 'Si $2x + y = 9$ et $x = 3$, que vaut $y$ ?', options: ['$6$', '$3$', '$-3$', '$15$'], correctIndex: 1, explanation: '$6 + y = 9 \\implies y = 3$.' },
+      { id: 'q6', question: 'Pour éliminer $y$ dans $\\begin{cases} 3x + 2y = 8 \\\\ x - y = 1 \\end{cases}$, par quoi multiplie-t-on la 2e équation ?', options: ['Par $2$', 'Par $3$', 'Par $-1$', 'Par $8$'], correctIndex: 0, explanation: 'En multipliant par $2$, on obtient $-2y$, opposé de $+2y$.' },
+      { id: 'q7', question: 'Le couple $(1 ; 4)$ est solution de $\\begin{cases} x + y = 5 \\\\ 2x - y = -2 \\end{cases}$ ?', options: ['Oui', 'Non', 'Seulement de la 1re', 'Seulement de la 2e'], correctIndex: 0, explanation: '$1 + 4 = 5$ et $2(1) - 4 = -2$ : les deux équations sont vérifiées.' },
+      { id: 'q8', question: 'Si deux équations d’un système représentent la même droite, le système admet :', options: ['$0$ solution', '$1$ solution', 'Une infinité de solutions', '$2$ solutions'], correctIndex: 2, explanation: 'Tous les points de la droite sont solutions.' },
+      { id: 'q9', question: 'Quelle méthode est la plus rapide pour $\\begin{cases} y = 3x - 2 \\\\ 2x + y = 8 \\end{cases}$ ?', options: ['Substitution', 'Tableau de signes', 'Théorème de Thalès', 'Moyenne pondérée'], correctIndex: 0, explanation: '$y$ est déjà isolé : on substitue directement dans la 2e équation.' },
+      { id: 'q10', question: 'Dans $\\begin{cases} y = 3x - 2 \\\\ 2x + y = 8 \\end{cases}$, que vaut $x$ ?', options: ['$1$', '$2$', '$3$', '$4$'], correctIndex: 1, explanation: '$2x + (3x - 2) = 8 \\implies 5x = 10 \\implies x = 2$.' },
+      { id: 'q11', question: 'Résoudre $\\begin{cases} 2x + y = 5 \\\\ 2x + y = 9 \\end{cases}$ :', options: ['$S = \\{(2 ; 1)\\}$', '$S = \\varnothing$', 'Infinité de solutions', '$S = \\{(0 ; 5)\\}$'], correctIndex: 1, explanation: '$2x + y$ ne peut pas valoir simultanément $5$ et $9$ (droites strictement parallèles).' },
+      { id: 'q12', question: 'Si $p + m = 20$ et $2p + 4m = 56$, combien vaut $m$ ?', options: ['$12$', '$8$', '$10$', '$6$'], correctIndex: 1, explanation: 'On divise la 2e par $2$ : $p + 2m = 28$. Par soustraction, $m = 28 - 20 = 8$.' },
+      { id: 'q13', question: 'Quelle est l’équation réduite associée à $4x + 2y = 6$ ?', options: ['$y = 2x + 3$', '$y = -2x + 3$', '$y = -4x + 6$', '$y = 2x - 3$'], correctIndex: 1, explanation: '$2y = -4x + 6 \\implies y = -2x + 3$.' },
+      { id: 'q14', question: 'Le point d’intersection des droites $y = x + 1$ et $y = -x + 5$ a pour coordonnées :', options: ['$(2 ; 3)$', '$(3 ; 2)$', '$(1 ; 4)$', '$(4 ; 1)$'], correctIndex: 0, explanation: '$x + 1 = -x + 5 \\implies 2x = 4 \\implies x = 2$, puis $y = 3$.' },
+      { id: 'q15', question: 'Une équation $ax + by = c$ (avec $a, b$ non tous nuls) possède :', options: ['Une seule solution', 'Deux solutions', 'Une infinité de couples solutions', 'Aucune solution'], correctIndex: 2, explanation: 'Tous les points de la droite associée sont des couples solutions.' }
     ],
     exercises: [
-      { id: 'ex1', title: 'Exercice 1 : Substitution', statement: 'Résoudre { y = 2x - 1 ; 3x + y = 14 }.', solution: '3x + (2x - 1) = 14 → 5x = 15 → x = 3 ; y = 5. S = {(3 ; 5)}.' },
-      { id: 'ex2', title: 'Exercice 2 : Combinaison', statement: 'Résoudre { 2x + 3y = 13 ; 4x - 3y = 5 }.', solution: 'Addition : 6x = 18 → x = 3 ; 6 + 3y = 13 → y = 7/3. S = {(3 ; 7/3)}.' },
-      { id: 'ex3', title: 'Exercice 3 : Problème BFEM', statement: 'Dans une cour, on compte 20 têtes et 56 pattes (poules et moutons). Combien y a-t-il de poules et de moutons ?', solution: 'p + m = 20 et 2p + 4m = 56 → p + 2m = 28 → m = 8 moutons et p = 12 poules.' }
+      { id: 'ex1', title: 'Exercice 1 : Résolution par substitution', statement: 'Résoudre dans $\\mathbb{R}^2$ : $\\begin{cases} y = 2x - 1 \\\\ 3x + y = 14 \\end{cases}$.', solution: 'On remplace $y$ dans la 2e équation :\n\\[3x + (2x - 1) = 14 \\implies 5x = 15 \\implies x = 3\\]\\nPuis $y = 2(3) - 1 = 5$. Vérification : $3(3) + 5 = 14$. Donc $S = \\{(3 ; 5)\\}$.' },
+      { id: 'ex2', title: 'Exercice 2 : Résolution par combinaison linéaire', statement: 'Résoudre dans $\\mathbb{R}^2$ : $\\begin{cases} 2x + 3y = 13 \\\\ 4x - 3y = 5 \\end{cases}$.', solution: 'En additionnant les deux équations, $+3y$ et $-3y$ s’annulent :\n\\[6x = 18 \\implies x = 3\\]\\nDans la 1re équation : $2(3) + 3y = 13 \\implies 3y = 7 \\implies y = \\frac{7}{3}$. Donc $S = \\left\\{\\left(3 ; \\frac{7}{3}\\right)\\right\\}$.' },
+      { id: 'ex3', title: 'Exercice 3 : Combinaison avec double multiplication', statement: 'Résoudre dans $\\mathbb{R}^2$ : $\\begin{cases} 3x + 4y = 18 \\\\ 2x - 3y = -5 \\end{cases}$.', solution: 'On multiplie la 1re par $3$ et la 2e par $4$ :\n\\[\\begin{cases} 9x + 12y = 54 \\\\ 8x - 12y = -20 \\end{cases}\\]En additionnant : $17x = 34 \\implies x = 2$. Puis $3(2) + 4y = 18 \\implies 4y = 12 \\implies y = 3$. $S = \\{(2 ; 3)\\}$.' },
+      { id: 'ex4', title: 'Exercice 4 : Résolution graphique', statement: 'Résoudre graphiquement et vérifier par le calcul : $\\begin{cases} x + y = 6 \\\\ y = 2x \\end{cases}$.', solution: 'Droite $(D_1) : y = -x + 6$ passe par $(0 ; 6)$ et $(6 ; 0)$. Droite $(D_2) : y = 2x$ passe par $(0 ; 0)$ et $(2 ; 4)$.\\nPoint commun : $(2 ; 4)$. Vérification : $2 + 4 = 6$ et $4 = 2(2)$. $S = \\{(2 ; 4)\\}$.' },
+      { id: 'ex5', title: 'Exercice 5 : Problème classique — Têtes et pattes', statement: 'Dans une cour à Louga, on compte $20$ animaux (poules et moutons) et $56$ pattes au total. Combien y a-t-il de poules et de moutons ?', solution: 'Soient $p$ le nombre de poules et $m$ le nombre de moutons :\n\\[\\begin{cases} p + m = 20 \\\\ 2p + 4m = 56 \\end{cases} \\iff \\begin{cases} p + m = 20 \\\\ p + 2m = 28 \\end{cases}\\]Par soustraction : $m = 8$, puis $p = 20 - 8 = 12$. Il y a $12$ poules et $8$ moutons.' },
+      { id: 'ex6', title: 'Exercice 6 : Sujet complet type BFEM — Billets en FCFA', statement: 'Aliou règle une facture de $29\\,000\\text{ FCFA}$ avec exactement $10$ billets, composés uniquement de billets de $2\\,000\\text{ FCFA}$ et de billets de $5\\,000\\text{ FCFA}$.\n1) Mettre ce problème en système.\n2) Déterminer le nombre de billets de chaque sorte.', solution: '1) Soient $x$ le nombre de billets de $2\\,000\\text{ F}$ et $y$ le nombre de billets de $5\\,000\\text{ F}$ :\n\\[\\begin{cases} x + y = 10 \\\\ 2\\,000x + 5\\,000y = 29\\,000 \\end{cases} \\iff \\begin{cases} x + y = 10 \\\\ 2x + 5y = 29 \\end{cases}\\]2) De la 1re : $x = 10 - y$. On substitue : $2(10 - y) + 5y = 29 \\implies 20 + 3y = 29 \\implies 3y = 9 \\implies y = 3$, puis $x = 7$.\\nAliou a utilisé $7$ billets de $2\\,000\\text{ FCFA}$ et $3$ billets de $5\\,000\\text{ FCFA}$ (vérification : $14\\,000 + 15\\,000 = 29\\,000\\text{ FCFA}$).' }
     ],
-    memo: ['Substitution (isoler une inconnue) ou Combinaison (éliminer par addition).', 'Graphique = intersection de deux droites.'],
-    lexicon: [{ term: 'Couple solution', def: 'Paire ordonnée (x ; y) vérifiant simultanément les deux équations du système.' }]
+    memo: [
+      'Substitution : isoler une inconnue de coefficient $1$ ou $-1$, puis remplacer dans l’autre équation.',
+      'Combinaison linéaire : multiplier chaque équation (tous les termes !) pour obtenir des coefficients opposés puis additionner.',
+      'Graphiquement : $1$ solution $\\iff$ droites sécantes ; $0$ solution $\\iff$ droites strictement parallèles ; infinité $\\iff$ confondues.',
+      'Toujours vérifier le couple $(x ; y)$ dans les DEUX équations de départ.'
+    ],
+    lexicon: [
+      { term: 'Couple solution', def: 'Paire ordonnée $(x ; y)$ vérifiant simultanément les deux équations du système.' },
+      { term: 'Substitution', def: 'Méthode consistant à exprimer une inconnue en fonction de l’autre puis à la remplacer dans la seconde équation.' },
+      { term: 'Combinaison linéaire', def: 'Méthode consistant à additionner des multiples des deux équations pour éliminer une inconnue.' },
+      { term: 'Système impossible', def: 'Système sans aucune solution ($S = \\varnothing$), correspondant à deux droites strictement parallèles.' },
+      { term: 'Système indéterminé', def: 'Système possédant une infinité de solutions (deux droites confondues).' }
+    ],
+    flashcards: [
+      { tag: 'Méthode', front: 'Quand privilégier la méthode par substitution ?', back: 'Dès qu’une inconnue a pour coefficient $1$ ou $-1$ dans l’une des deux équations (zéro fraction).' },
+      { tag: 'Piège BFEM', front: 'Quelle est l’erreur la plus fréquente en combinaison linéaire ?', back: 'Oublier de multiplier le nombre après le signe $=$ (le second membre) lorsqu’on multiplie une équation.' },
+      { tag: 'Graphique', front: 'Que représente graphiquement la solution unique d’un système ?', back: 'Les coordonnées $(x ; y)$ du point d’intersection des deux droites.' },
+      { tag: 'Cas particulier', front: 'Quand un système n’a-t-il aucune solution ?', back: 'Lorsque les deux droites associées sont strictement parallèles (même pente, ordonnées à l’origine différentes).' },
+      { tag: 'Notation', front: 'Comment écrire correctement l’ensemble solution d’un système ?', back: 'Sous forme d’un ensemble contenant le couple ordonné : $S = \\{(x ; y)\\}$ ($x$ toujours en premier).' },
+      { tag: 'Vérification', front: 'Comment être sûr à 100 % de sa solution au BFEM ?', back: 'En remplaçant $x$ et $y$ par les valeurs trouvées dans les DEUX équations de départ.' }
+    ]
   }),
   buildM3Lesson({
     id: '3eme-maths-05-systemes-inequations',
     part: 'Partie 1 : Activités numériques',
     chapter: 'Chapitre 5 : Systèmes d’inéquations (2 inconnues)',
     title: 'Inéquations et système d’inéquations à deux inconnues',
-    description: 'Régionnement du plan par une droite ax + by + c = 0, résolution graphique d’une inéquation et d’un système d’inéquations à deux inconnues par demi-plans.',
+    description:
+      'Régionnement du plan par une droite frontière $ax + by + c = 0$, méthode du point-test, inclusion ou exclusion de la frontière, résolution graphique d’un système de contraintes par hachurage et problèmes en FCFA.',
     duration: '4 h',
-    tags: ['Demi-plan', 'Régionnement', 'Système d’inéquations', 'Graphique'],
-    objectives: ['Représenter graphiquement les solutions de ax + by + c ≤ 0 dans un repère.', 'Déterminer le polygone ou la région solution d’un système d’inéquations (en hachurant les zones non solutions).'],
-    prerequisites: ['Tracer une droite dans un repère.'],
+    tags: ['Demi-plan', 'Régionnement', 'Point-test', 'Système d’inéquations', 'BFEM'],
+    objectives: [
+      'Vérifier algébriquement si un point $M(x ; y)$ est solution d’une inéquation ou d’un système d’inéquations à deux inconnues.',
+      'Représenter graphiquement l’ensemble des solutions de $ax + by + c \\le 0$ (ou $<, \\ge, >$) par un demi-plan.',
+      'Déterminer la région solution d’un système d’inéquations en hachurant les zones qui ne conviennent pas.',
+      'Traduire un problème de contraintes de budget ou de production en système d’inéquations.'
+    ],
+    prerequisites: [
+      'Tracer une droite d’équation $ax + by + c = 0$ dans un repère.',
+      'Signes d’inégalités larges ($\\le, \\ge$) et strictes ($<, >$).'
+    ],
+    diagnosticQuiz: [
+      {
+        id: 'dq1',
+        question: 'Le point $O(0 ; 0)$ vérifie-t-il l’inéquation $2x - 3y + 5 \\ge 0$ ?',
+        options: ['Oui, car $5 \\ge 0$', 'Non', 'Seulement si $x = 1$', 'On ne peut pas savoir'],
+        correctIndex: 0,
+        explanation: 'En remplaçant $x = 0$ et $y = 0$, on obtient $5 \\ge 0$, qui est vrai.'
+      },
+      {
+        id: 'dq2',
+        question: 'Le point $A(3 ; 2)$ appartient-il à la droite d’équation $x + y - 5 = 0$ ?',
+        options: ['Oui, car $3 + 2 - 5 = 0$', 'Non', 'Seulement si $x > 0$', 'Impossible'],
+        correctIndex: 0,
+        explanation: '$3 + 2 - 5 = 0$ : le point $A$ est bien sur la droite.'
+      },
+      {
+        id: 'dq3',
+        question: 'Dans un repère, quelle zone correspond à $x \\ge 0$ et $y \\ge 0$ ?',
+        options: ['Le 1er quadrant (en haut à droite)', 'Tout le plan', 'Le bas à gauche', 'Uniquement l’axe des abscisses'],
+        correctIndex: 0,
+        explanation: 'Abscisses positives ($x \\ge 0$) et ordonnées positives ($y \\ge 0$) forment le 1er quadrant.'
+      }
+    ],
     diagram: 'cartesianGrid',
     sections: [
-      { id: 'sec-1', title: '1. Demi-plans et point-test', paragraphs: ['Une droite (D) : ax + by + c = 0 partage le plan en deux demi-plans. Pour savoir lequel vérifie ax + by + c ≤ 0, on teste un point hors de (D), souvent l’origine O(0 ; 0) : si O vérifie l’inéquation, on garde le demi-plan contenant O et on hachure l’autre !'] },
-      { id: 'sec-2', title: '2. Système de plusieurs inéquations', paragraphs: ['On trace chaque droite frontière et on hachure à chaque fois la région qui NE convient PAS. La zone restée blanche (non hachurée) est l’ensemble des solutions du système.'] },
-      { id: 'sec-3', title: '3. Application concrète (contraintes)', paragraphs: ['Ces systèmes modélisent des contraintes de budget ou de production (ex. : x ≥ 0, y ≥ 0, 2x + y ≤ 10).'] }
+      {
+        id: 'sec-1',
+        title: '1. Inéquation à deux inconnues et demi-plans',
+        paragraphs: [
+          'Alors qu’une équation $ax + by + c = 0$ définit une droite, une inéquation $ax + by + c \\le 0$ définit toute une moitié du plan appelée demi-plan.'
+        ],
+        subsections: [
+          {
+            numero: '1.1',
+            titre: 'La droite frontière et le partage du plan',
+            contenu: [
+              'Toute droite $(D)$ d’équation $ax + by + c = 0$ partage le plan en deux demi-plans ouverts $(P_1)$ et $(P_2)$ : dans l’un, l’expression $ax + by + c$ est strictement positive ($> 0$) ; dans l’autre, elle est strictement négative ($< 0$) ; sur $(D)$, elle est nulle ($= 0$).',
+              'Si l’inégalité est large ($\\le$ ou $\\ge$), la droite frontière $(D)$ fait partie des solutions (on la trace en trait plein). Si l’inégalité est stricte ($<$ ou $>$), la droite frontière est exclue (on la trace en pointillés).'
+            ],
+            tableau: {
+              headers: ['Type d’inégalité', 'Droite frontière $(D)$', 'Tracé conventionnel'],
+              rows: [
+                ['Large : $\\le$ ou $\\ge$', 'Incluse dans les solutions', 'Trait plein'],
+                ['Stricte : $<$ ou $>$', 'Exclue des solutions', 'Trait en pointillés']
+              ]
+            }
+          },
+          {
+            numero: '1.2',
+            titre: 'Méthode du point-test et règle du hachurage',
+            contenu: [
+              'Pour savoir quel demi-plan est solution, on choisit un point-test qui N’APPARTIENT PAS à la droite frontière $(D)$. Le plus rapide est l’origine $O(0 ; 0)$ dès que $c \\neq 0$. Si $(D)$ passe par $O(0 ; 0)$, on teste un autre point simple comme $A(1 ; 0)$ ou $B(0 ; 1)$.'
+            ],
+            methode: [
+              'Tracer la droite frontière $(D) : ax + by + c = 0$ (trait plein si $\\le/\\ge$, pointillés si $</>$).',
+              'Choisir un point-test hors de $(D)$ (souvent $O(0 ; 0)$) et remplacer ses coordonnées dans l’inéquation.',
+              'Si l’inégalité est VRAIE, le demi-plan contenant le point-test est solution : on hachure l’AUTRE demi-plan.',
+              'Si l’inégalité est FAUSSE, on hachure le demi-plan contenant le point-test.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : représenter $2x - y + 4 \\ge 0$',
+              enonce: 'Déterminer graphiquement le demi-plan solution de $2x - y + 4 \\ge 0$.',
+              etapes: [
+                'Droite frontière $(D) : y = 2x + 4$. Elle passe par $A(0 ; 4)$ et $B(-2 ; 0)$ (trait plein car $\\ge$).',
+                'On teste $O(0 ; 0)$ (hors de $(D)$) : $2(0) - 0 + 4 = 4 \\ge 0$ (VRAI).',
+                'Le demi-plan solution est donc celui qui contient l’origine $O(0 ; 0)$ : on laisse cette zone blanche et on hachure l’autre côté.'
+              ],
+              conclusion: 'La zone solution est le demi-plan fermé de frontière $(D)$ contenant $O(0 ; 0)$.'
+            },
+            erreursFrequentes: [
+              '1) Tester l’origine $O(0 ; 0)$ alors que la droite passe par $O$ (ex. $y - 2x \\le 0$) : il faut alors tester $A(1 ; 0)$ ou $B(0 ; 1)$.',
+              '2) Oublier d’indiquer sur la copie une légende claire (« Zone non hachurée = ensemble des solutions »).'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Système de deux inéquations et région solution',
+        paragraphs: [
+          'Un système d’inéquations combine plusieurs conditions simultanées : un point $M(x ; y)$ est solution s’il appartient à l’intersection de tous les demi-plans solutions.'
+        ],
+        subsections: [
+          {
+            numero: '2.1',
+            titre: 'Déterminer la région solution par hachurages successifs',
+            contenu: [
+              'Pourquoi hachure-t-on ce qui NE convient PAS ? Parce qu’avec 2, 3 ou 4 inéquations, superposer des hachures sur la zone solution deviendrait illisible. En éliminant (hachurant) à chaque étape la zone interdite, la région restée parfaitement blanche à la fin est l’ensemble exact des solutions !'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : système de 2 inéquations',
+              enonce: 'Décrire la résolution graphique de $\\begin{cases} x + y - 4 \\le 0 \\\\ y - x \\ge 0 \\end{cases}$.',
+              etapes: [
+                'Inéquation 1 : droite $(D_1) : y = -x + 4$ passant par $(0 ; 4)$ et $(4 ; 0)$. Test de $O(0 ; 0)$ : $-4 \\le 0$ (vrai) $\\implies$ on hachure au-dessus de $(D_1)$.',
+                'Inéquation 2 : droite $(D_2) : y = x$ passant par $(0 ; 0)$ et $(2 ; 2)$. Comme $O \\in (D_2)$, on teste $A(1 ; 0)$ : $0 - 1 = -1 \\ge 0$ (faux) $\\implies$ on hachure le demi-plan contenant $A$ (en dessous de $(D_2)$).',
+                'Vérification d’un point de la zone blanche, par exemple $M(1 ; 2)$ : $1 + 2 - 4 = -1 \\le 0$ (vrai) et $2 - 1 = 1 \\ge 0$ (vrai).'
+              ],
+              conclusion: 'La région solution est le secteur angulaire laissé blanc (bordé par les demi-droites issues du point d’intersection $I(2 ; 2)$).'
+            }
+          }
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Application concrète : gestion de contraintes (BFEM)',
+        paragraphs: [
+          'Les systèmes d’inéquations modélisent les contraintes de production, de temps ou de budget dans les activités économiques.'
+        ],
+        subsections: [
+          {
+            numero: '3.1',
+            titre: 'Problème de l’atelier de couture à Dakar',
+            contenu: [
+              'Lorsque $x$ et $y$ représentent des quantités d’objets (vêtements, cahiers, sacs), on ajoute toujours les deux contraintes implicites $x \\ge 0$ et $y \\ge 0$ (on travaille dans le 1er quadrant) et les solutions réalisables sont les points à coordonnées entières de la zone blanche.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : atelier de couture à Dakar',
+              enonce: 'Un tailleur à Dakar confectionne $x$ boubous ($3\\text{ m}$ de tissu et $2\\text{ h}$ de travail chacun) et $y$ chemises ($2\\text{ m}$ de tissu et $1\\text{ h}$ de travail chacune). Il dispose de $18\\text{ m}$ de tissu et de $10\\text{ h}$ de travail. 1) Écrire le système de contraintes. 2) Peut-il coudre $4$ boubous et $2$ chemises ? Et $5$ boubous et $1$ chemise ?',
+              etapes: [
+                '1) Contrainte tissu : $3x + 2y \\le 18$. Contrainte temps : $2x + y \\le 10$. Contraintes de positivité : $x \\ge 0$ et $y \\ge 0$.',
+                '2) Test de $(4 ; 2)$ : tissu $3(4) + 2(2) = 16 \\le 18$ (vrai) ; temps $2(4) + 2 = 10 \\le 10$ (vrai) $\\implies$ OUI, réalisable !',
+                'Test de $(5 ; 1)$ : tissu $3(5) + 2(1) = 17 \\le 18$ (vrai) ; temps $2(5) + 1 = 11 > 10$ (faux) $\\implies$ NON, manque de temps.'
+              ],
+              conclusion: 'Le couple $(4 ; 2)$ est solution du système, tandis que $(5 ; 1)$ ne l’est pas.'
+            }
+          }
+        ]
+      }
     ],
     quiz: [
-      { id: 'q1', question: 'Le point O(0 ; 0) est-il solution de 2x - 3y + 5 ≥ 0 ?', options: ['Oui (car 5 ≥ 0)', 'Non', 'Seulement si x = 1', 'Impossible'], correctIndex: 0, explanation: 'En remplaçant x=0, y=0, on obtient 5 ≥ 0, qui est vrai.' },
-      { id: 'q2', question: 'Le point A(3 ; 2) est-il solution de x + y < 4 ?', options: ['Oui', 'Non (car 3 + 2 = 5 ≥ 4)', 'Si x = 0', 'Toujours'], correctIndex: 1, explanation: '5 < 4 est faux.' },
-      { id: 'q3', question: 'Dans la méthode usuelle au BFEM, que représente la zone laissée non hachurée ?', options: ['Les points interdits', 'L’ensemble des couples (x ; y) solutions du système', 'Une erreur de tracé', 'L’axe des abscisses'], correctIndex: 1, explanation: 'On hachure ce qui ne convient pas pour garder la zone solution bien lisible en blanc.' },
-      { id: 'q4', question: 'Que signifie graphiquement la contrainte x ≥ 0 et y ≥ 0 ?', options: ['On travaille uniquement dans le 1er quadrant (haut droite)', 'Tout le plan', 'Sous l’axe des abscisses', 'Sur une seule droite'], correctIndex: 0, explanation: 'Abscisse et ordonnée positives = 1er quadrant.' }
+      { id: 'q1', question: 'Le point $O(0 ; 0)$ est-il solution de $2x - 3y + 5 \\ge 0$ ?', options: ['Oui (car $5 \\ge 0$)', 'Non', 'Seulement si $x = 1$', 'Impossible'], correctIndex: 0, explanation: 'En remplaçant $x=0, y=0$, on obtient $5 \\ge 0$, qui est vrai.' },
+      { id: 'q2', question: 'Le point $A(3 ; 2)$ est-il solution de $x + y < 4$ ?', options: ['Oui', 'Non (car $3 + 2 = 5 \\ge 4$)', 'Si $x = 0$', 'Toujours'], correctIndex: 1, explanation: '$5 < 4$ est faux.' },
+      { id: 'q3', question: 'Dans la méthode usuelle au BFEM, que représente la zone laissée non hachurée ?', options: ['Les points interdits', 'L’ensemble des couples $(x ; y)$ solutions du système', 'Une erreur de tracé', 'L’axe des abscisses'], correctIndex: 1, explanation: 'On hachure ce qui ne convient pas pour garder la zone solution lisible en blanc.' },
+      { id: 'q4', question: 'Que signifie graphiquement $x \\ge 0$ et $y \\ge 0$ ?', options: ['1er quadrant (haut droite)', 'Tout le plan', 'Sous l’axe des abscisses', 'Sur une seule droite'], correctIndex: 0, explanation: 'Abscisse et ordonnée positives = 1er quadrant.' },
+      { id: 'q5', question: 'Pour $2x + y - 6 < 0$, la droite frontière $2x + y - 6 = 0$ est tracée en :', options: ['Trait plein', 'Pointillés (exclue)', 'Rouge épais', 'Cercle'], correctIndex: 1, explanation: 'Inégalité stricte ($<$) $\\implies$ la frontière ne fait pas partie des solutions.' },
+      { id: 'q6', question: 'Peut-on utiliser $O(0 ; 0)$ comme point-test pour l’inéquation $y - 3x \\ge 0$ ?', options: ['Oui', 'Non, car $O$ appartient à la droite frontière', 'Oui toujours', 'Seulement si $x > 0$'], correctIndex: 1, explanation: 'Pour $(0 ; 0)$, $0 - 3(0) = 0$ : $O$ est sur la droite, il faut tester un point extérieur comme $(1 ; 0)$.' },
+      { id: 'q7', question: 'Le point $B(1 ; 0)$ est-il solution de $y - 3x \\ge 0$ ?', options: ['Oui', 'Non, car $-3 \\ge 0$ est faux', 'Oui car $1 > 0$', 'Impossible'], correctIndex: 1, explanation: '$0 - 3(1) = -3$, qui n’est pas $\\ge 0$.' },
+      { id: 'q8', question: 'Parmi ces points, lequel vérifie $x + 2y \\le 6$ ?', options: ['$(4 ; 2)$', '$(2 ; 2)$', '$(5 ; 1)$', '$(0 ; 4)$'], correctIndex: 1, explanation: '$2 + 2(2) = 6 \\le 6$ (vrai).' },
+      { id: 'q9', question: 'Quel demi-plan vérifie $y \\ge 3$ ?', options: ['Au-dessus de la droite horizontale $y = 3$', 'En dessous de $y = 3$', 'À droite de $x = 3$', 'À gauche de $x = 3$'], correctIndex: 0, explanation: 'Les ordonnées supérieures ou égales à $3$ sont au-dessus de la droite $y = 3$.' },
+      { id: 'q10', question: 'Un élève achète $x$ cahiers à $300\\text{ F}$ et $y$ stylos à $100\\text{ F}$ avec au plus $1\\,500\\text{ F}$. Quelle inéquation ?', options: ['$300x + 100y \\ge 1\\,500$', '$300x + 100y \\le 1\\,500$', '$x + y \\le 1\\,500$', '$3x + y = 15$'], correctIndex: 1, explanation: '« Au plus » signifie $\\le$ : $300x + 100y \\le 1\\,500$ (soit $3x + y \\le 15$).' },
+      { id: 'q11', question: 'Si un point vérifie la 1re inéquation mais pas la 2e, est-il solution du système ?', options: ['Oui', 'Non, il doit vérifier TOUTES les inéquations', 'Seulement s’il est entier', 'Oui si $x = 0$'], correctIndex: 1, explanation: 'La solution d’un système est l’intersection de tous les demi-plans solutions.' },
+      { id: 'q12', question: 'Le point $(2 ; 1)$ est-il solution de $\\begin{cases} x + y \\le 4 \\\\ x - y \\ge 0 \\end{cases}$ ?', options: ['Oui', 'Non', 'Seulement la 1re', 'Seulement la 2e'], correctIndex: 0, explanation: '$2 + 1 = 3 \\le 4$ et $2 - 1 = 1 \\ge 0$ : les deux sont vraies.' },
+      { id: 'q13', question: 'Que représente $x < 2$ graphiquement ?', options: ['Le demi-plan ouvert à gauche de la verticale $x = 2$', 'À droite de $x = 2$', 'Au-dessus de $y = 2$', 'Un point'], correctIndex: 0, explanation: 'Abscisses strictement inférieures à $2$ : à gauche de $x = 2$ (frontière en pointillés).' },
+      { id: 'q14', question: 'Pour $3x + 2y \\le 18$, quelle est l’ordonnée du point de la frontière d’abscisse $0$ ?', options: ['$6$', '$9$', '$18$', '$3$'], correctIndex: 1, explanation: '$2y = 18 \\implies y = 9$, point $(0 ; 9)$.' },
+      { id: 'q15', question: 'Pour $3x + 2y \\le 18$, quelle est l’abscisse du point de la frontière d’ordonnée $0$ ?', options: ['$9$', '$6$', '$18$', '$2$'], correctIndex: 1, explanation: '$3x = 18 \\implies x = 6$, point $(6 ; 0)$.' }
     ],
     exercises: [
-      { id: 'ex1', title: 'Exercice 1 : Tester des points', statement: 'Parmi (0 ; 0), (2 ; 3) et (4 ; -1), lesquels sont solutions de 2x + y - 5 ≤ 0 ?', solution: '(0 ; 0) → -5 ≤ 0 (oui). (2 ; 3) → 4+3-5 = 2 ≤ 0 (non). (4 ; -1) → 8-1-5 = 2 ≤ 0 (non).' },
-      { id: 'ex2', title: 'Exercice 2 : Demi-plan', statement: 'Décrire la méthode pour représenter graphiquement y ≥ 2x - 1.', solution: 'Tracer la droite (D) : y = 2x - 1 passant par (0 ; -1) et (1 ; 1). Tester O(0 ; 0) : 0 ≥ -1 est vrai, donc on garde le demi-plan contenant O (au-dessus de D) et on hachure le dessous.' },
-      { id: 'ex3', title: 'Exercice 3 : Contrainte', statement: 'Un élève achète x cahiers à 300 F et y stylos à 100 F avec au maximum 1 500 F. Traduire par une inéquation.', solution: '300x + 100y ≤ 1 500 (soit 3x + y ≤ 15), avec x ≥ 0, y ≥ 0.' }
+      { id: 'ex1', title: 'Exercice 1 : Tester des points', statement: 'Parmi $O(0 ; 0)$, $A(2 ; 3)$, $B(1 ; 2)$ et $C(4 ; -1)$, lesquels sont solutions de $2x + y - 5 \\le 0$ ?', solution: '- $O(0 ; 0)$ : $-5 \\le 0$ (oui).\n- $A(2 ; 3)$ : $4 + 3 - 5 = 2 \\le 0$ (non).\n- $B(1 ; 2)$ : $2 + 2 - 5 = -1 \\le 0$ (oui).\n- $C(4 ; -1)$ : $8 - 1 - 5 = 2 \\le 0$ (non).' },
+      { id: 'ex2', title: 'Exercice 2 : Représenter un demi-plan', statement: 'Décrire la construction graphique de l’ensemble des solutions de $y \\ge 2x - 1$.', solution: '1) Tracer en trait plein la droite $(D) : y = 2x - 1$ passant par $(0 ; -1)$ et $(1 ; 1)$.\n2) Tester $O(0 ; 0)$ : $0 \\ge -1$ est vrai.\n3) On garde en blanc le demi-plan contenant $O$ (au-dessus de $(D)$) et on hachure le demi-plan inférieur.' },
+      { id: 'ex3', title: 'Exercice 3 : Droite passant par l’origine', statement: 'Déterminer le demi-plan solution de $2x - y > 0$.', solution: 'Droite frontière $(D) : y = 2x$ tracée en pointillés (inégalité stricte), passant par $(0 ; 0)$ et $(1 ; 2)$.\\nOn teste $A(1 ; 0)$ hors de $(D)$ : $2(1) - 0 = 2 > 0$ (vrai). La zone solution est le demi-plan ouvert contenant $A(1 ; 0)$ (en dessous de $(D)$).' },
+      { id: 'ex4', title: 'Exercice 4 : Système de deux inéquations', statement: 'Résoudre graphiquement (en décrivant les droites et les hachurages) : $\\begin{cases} x + y \\le 5 \\\\ 2x - y \\ge 1 \\end{cases}$.', solution: '- $(D_1) : y = -x + 5$ passe par $(0 ; 5)$ et $(5 ; 0)$. $O(0 ; 0)$ vérifie $0 \\le 5$ $\\implies$ on hachure au-dessus de $(D_1)$.\n- $(D_2) : y = 2x - 1$ passe par $(0 ; -1)$ et $(2 ; 3)$. $O(0 ; 0)$ donne $0 \\ge 1$ (faux) $\\implies$ on hachure le côté contenant $O$ (au-dessus de $(D_2)$).\n- Point d’intersection : $I(2 ; 3)$. La zone solution est la région restée blanche.' },
+      { id: 'ex5', title: 'Exercice 5 : Contraintes d’achats scolaires (FCFA)', statement: 'Un élève achète $x$ cahiers à $300\\text{ FCFA}$ et $y$ stylos à $100\\text{ FCFA}$ avec un budget maximal de $1\\,500\\text{ FCFA}$ et souhaite au moins $6$ articles au total.\n1) Traduire par un système d’inéquations.\n2) Le choix $(3 ; 4)$ convient-il ?', solution: '1) $\\begin{cases} 300x + 100y \\le 1\\,500 \\\\ x + y \\ge 6 \\\\ x \\ge 0,\\; y \\ge 0 \\end{cases} \\iff \\begin{cases} 3x + y \\le 15 \\\\ x + y \\ge 6 \\\\ x \\ge 0,\\; y \\ge 0 \\end{cases}$.\n2) Pour $(3 ; 4)$ : $3(3) + 4 = 13 \\le 15$ (vrai) et $3 + 4 = 7 \\ge 6$ (vrai). Oui, il dépense $1\\,300\\text{ FCFA}$ pour $7$ articles.' },
+      { id: 'ex6', title: 'Exercice 6 : Sujet complet type BFEM — Atelier de couture à Dakar', statement: 'Un atelier dispose de $18\\text{ m}$ de tissu et $10\\text{ h}$ pour coudre $x$ boubous ($3\\text{ m}$, $2\\text{ h}$) et $y$ chemises ($2\\text{ m}$, $1\\text{ h}$).\n1) Écrire le système de contraintes.\n2) Sachant qu’un boubou rapporte $5\\,000\\text{ FCFA}$ et une chemise $3\\,000\\text{ FCFA}$, calculer le bénéfice pour les couples solutions $(4 ; 2)$, $(2 ; 6)$ et $(0 ; 9)$, puis indiquer le plus rentable.', solution: '1) $3x + 2y \\le 18$, $2x + y \\le 10$, $x \\ge 0$, $y \\ge 0$.\n2) Vérification et bénéfice $B = 5\\,000x + 3\\,000y$ :\n- $(4 ; 2)$ : $16 \\le 18$, $10 \\le 10$ (valide) $\\implies B = 20\\,000 + 6\\,000 = 26\\,000\\text{ FCFA}$.\n- $(2 ; 6)$ : $18 \\le 18$, $10 \\le 10$ (valide) $\\implies B = 10\\,000 + 18\\,000 = 28\\,000\\text{ FCFA}$.\n- $(0 ; 9)$ : $18 \\le 18$, $9 \\le 10$ (valide) $\\implies B = 27\\,000\\text{ FCFA}$.\\nLe couple $(2 ; 6)$ ($2$ boubous et $6$ chemises) est le plus rentable avec $28\\,000\\text{ FCFA}$.' }
     ],
-    memo: ['Tracer la droite frontière + tester un point (souvent O(0 ; 0)).', 'Hachurer les zones qui ne conviennent pas → la zone blanche est solution.'],
-    lexicon: [{ term: 'Point-test', def: 'Point choisi hors de la droite frontière pour déterminer quel demi-plan vérifie une inéquation.' }]
+    memo: [
+      'Une droite $ax + by + c = 0$ partage le plan en deux demi-plans.',
+      'Frontière en trait plein si $\\le$ ou $\\ge$ ; en pointillés si $<$ ou $>$.',
+      'Point-test hors de la droite (souvent $O(0 ; 0)$) : on hachure toujours la zone qui NE convient PAS.',
+      'La zone laissée blanche est l’ensemble des solutions du système.'
+    ],
+    lexicon: [
+      { term: 'Droite frontière', def: 'Droite d’équation $ax + by + c = 0$ séparant les deux demi-plans associés à une inéquation.' },
+      { term: 'Demi-plan', def: 'Chacune des deux régions du plan délimitées par une droite.' },
+      { term: 'Point-test', def: 'Point choisi hors de la droite frontière pour déterminer quel demi-plan vérifie l’inéquation.' },
+      { term: 'Région solution', def: 'Zone laissée non hachurée correspondant à l’intersection des demi-plans solutions.' },
+      { term: 'Contraintes de positivité', def: 'Conditions $x \\ge 0$ et $y \\ge 0$ limitant l’étude au premier quadrant.' }
+    ],
+    flashcards: [
+      { tag: 'Tracé', front: 'Quand trace-t-on la droite frontière en pointillés ?', back: 'Lorsque l’inégalité est stricte ($<$ ou $>$), car les points de la droite ne sont pas solutions.' },
+      { tag: 'Méthode', front: 'Que faire si le point-test $O(0 ; 0)$ vérifie l’inéquation ?', back: 'On garde le demi-plan contenant $O(0 ; 0)$ en blanc et on hachure l’autre demi-plan.' },
+      { tag: 'Piège BFEM', front: 'Que faire si la droite frontière passe par l’origine $O(0 ; 0)$ ?', back: 'On ne peut pas tester $O(0 ; 0)$ : on teste un autre point simple hors de la droite, comme $A(1 ; 0)$ ou $B(0 ; 1)$.' },
+      { tag: 'Système', front: 'Quelle zone représente l’ensemble solution d’un système de 3 inéquations ?', back: 'La zone restée entièrement blanche (non hachurée), intersection des 3 demi-plans solutions.' },
+      { tag: 'Quadrant', front: 'Que signifient les contraintes $x \\ge 0$ et $y \\ge 0$ ?', back: 'On élimine tout sauf le 1er quadrant (en haut à droite du repère).' },
+      { tag: 'Vérification', front: 'Comment vérifier qu’un point $M(x ; y)$ appartient à la région solution ?', back: 'En vérifiant que ses coordonnées rendent VRAIES toutes les inéquations du système.' }
+    ]
   }),
   buildM3Lesson({
     id: '3eme-maths-06-statistiques',
     part: 'Partie 1 : Activités numériques',
     chapter: 'Chapitre 6 : Statistiques',
     title: 'Statistiques',
-    description: 'Séries regroupées en classes d’égale amplitude, centre de classe, effectifs et fréquences cumulées (ECC/ECD, FCC/FCD), moyenne, classe modale, médiane et histogramme / polygone des effectifs cumulés.',
+    description:
+      'Vocabulaire statistique, regroupement en classes d’égale amplitude, effectifs et fréquences cumulés (ECC/ECD, FCC/FCD), diagrammes (bâtons, histogramme, circulaire, polygone des ECC), moyenne, classe modale, médiane et étendue.',
     duration: '8 h',
-    tags: ['Classes', 'Médiane', 'Effectifs cumulés', 'Histogramme', 'BFEM'],
-    objectives: ['Organiser une série continue en classes, calculer les centres et les effectifs/fréquences cumulés.', 'Calculer la moyenne, identifier la classe modale et déterminer la médiane (graphiquement ou par calcul).', 'Tracer un histogramme et le polygone des effectifs cumulés croissants.'],
-    prerequisites: ['Statistiques de 4ème (effectifs, fréquences, moyenne).'],
+    tags: ['Statistiques', 'Classes', 'ECC', 'Médiane', 'Histogramme', 'BFEM'],
+    objectives: [
+      'Organiser une série statistique en classes d’égale amplitude et calculer centres de classes, effectifs cumulés (ECC/ECD) et fréquences cumulées.',
+      'Représenter une série par un histogramme, un diagramme circulaire (angles en degrés) et le polygone des effectifs cumulés croissants.',
+      'Calculer la moyenne, déterminer la classe modale et l’étendue d’une série.',
+      'Déterminer la médiane d’une série (discrète ou regroupée en classes, graphiquement et par interpolation linéaire).'
+    ],
+    prerequisites: [
+      'Effectifs, fréquences, pourcentages et moyenne simple (4ème).',
+      'Proportionnalité et mesure d’angles au rapporteur ($360^\\circ$).'
+    ],
+    diagnosticQuiz: [
+      {
+        id: 'dq1',
+        question: 'Dans une classe de $40$ élèves, $12$ ont eu la moyenne en maths. Quelle est la fréquence en pourcentage ?',
+        options: ['$12\\%$', '$25\\%$', '$30\\%$', '$40\\%$'],
+        correctIndex: 2,
+        explanation: '$\\frac{12}{40} = 0,3 = 30\\%$.'
+      },
+      {
+        id: 'dq2',
+        question: 'Quel est le centre de l’intervalle $[10 ; 14[$ ?',
+        options: ['$10$', '$12$', '$14$', '$4$'],
+        correctIndex: 1,
+        explanation: 'Centre $= \\frac{10 + 14}{2} = 12$.'
+      },
+      {
+        id: 'dq3',
+        question: 'Quelle est la moyenne des notes $8$, $12$ et $16$ ?',
+        options: ['$11$', '$12$', '$13$', '$14$'],
+        correctIndex: 1,
+        explanation: '$\\frac{8 + 12 + 16}{3} = \\frac{36}{3} = 12$.'
+      }
+    ],
     sections: [
-      { id: 'sec-1', title: '1. Regroupement en classes et effectifs cumulés', paragraphs: ['Quand les valeurs sont nombreuses, on les regroupe en classes [a ; b[ d’amplitude b - a et de centre (a + b)/2.', 'L’effectif cumulé croissant (ECC) d’une classe s’obtient en additionnant son effectif à ceux des classes précédentes.'] },
-      { id: 'sec-2', title: '2. Moyenne, classe modale et médiane', paragraphs: ['La moyenne d’une série en classes se calcule en utilisant les centres de classes : x̄ = Σ(centre × effectif) / N.', 'La médiane M partage la série ordonnée en deux groupes de même effectif (50 % en dessous, 50 % au-dessus). Graphiquement, elle se lit sur le polygone des ECC à l’ordonnée N / 2 (ou 50 % sur les FCC).'] },
-      { id: 'sec-3', title: '3. Représentations graphiques', paragraphs: ['L’histogramme représente les classes par des rectangles accolés (aires proportionnelles aux effectifs).'] }
+      {
+        id: 'sec-1',
+        title: '1. Vocabulaire statistique et effectifs cumulés',
+        paragraphs: [
+          'La statistique permet de recueillir, organiser et analyser des données chiffrées sur un groupe (notes d’un collège, âges, tailles, récoltes). Lorsque les valeurs sont nombreuses, on les regroupe en classes.'
+        ],
+        subsections: [
+          {
+            numero: '1.1',
+            titre: 'Population, caractère, classes et centres de classes',
+            contenu: [
+              'La population est l’ensemble étudié (ex. les $40$ élèves d’une classe de 3ème à Saint-Louis) ; chaque élément est un individu. La grandeur observée est le caractère (qualitatif comme la couleur, ou quantitatif comme la note ou la taille).',
+              'Pour une série regroupée en classes $[a ; b[$ : l’amplitude vaut $b - a$ et le centre de classe vaut $c_i = \\frac{a + b}{2}$. L’effectif total $N$ est la somme de tous les effectifs $n_i$.'
+            ],
+            formules: ['\\text{Amplitude de } [a ; b[ = b - a \\qquad ; \\qquad \\text{Centre } c_i = \\frac{a + b}{2}']
+          },
+          {
+            numero: '1.2',
+            titre: 'Effectifs cumulés croissants (ECC) et décroissants (ECD)',
+            contenu: [
+              'L’effectif cumulé croissant (ECC) d’une classe est la somme de son effectif et de tous les effectifs des classes qui la précèdent : il indique combien d’individus ont une valeur STRICTEMENT INFÉRIEURE à la borne supérieure de la classe.',
+              'L’effectif cumulé décroissant (ECD) indique combien d’individus ont une valeur SUPÉRIEURE OU ÉGALE à la borne inférieure de la classe.'
+            ],
+            tableau: {
+              headers: ['Notes sur 20', '$[0 ; 5[$', '$[5 ; 10[$', '$[10 ; 15[$', '$[15 ; 20[$', 'Total'],
+              rows: [
+                ['Effectif $n_i$', '$4$', '$12$', '$16$', '$8$', '$N = 40$'],
+                ['Centre $c_i$', '$2,5$', '$7,5$', '$12,5$', '$17,5$', '—'],
+                ['ECC', '$4$', '$16$', '$32$', '$40$', '—'],
+                ['ECD', '$40$', '$36$', '$24$', '$8$', '—'],
+                ['Fréquence $f_i$ ($\\%$)', '$10\\%$', '$30\\%$', '$40\\%$', '$20\\%$', '$100\\%$'],
+                ['Angle circulaire', '$36^\\circ$', '$108^\\circ$', '$144^\\circ$', '$72^\\circ$', '$360^\\circ$']
+              ]
+            },
+            remarque: 'Lecture du tableau : $\\text{ECC}([5;10[) = 16$ signifie que $16$ élèves ont une note strictement inférieure à $10/20$. $\\text{ECD}([10;15[) = 24$ signifie que $24$ élèves ont au moins $10/20$.'
+          }
+        ]
+      },
+      {
+        id: 'sec-2',
+        title: '2. Fréquences et représentations graphiques',
+        paragraphs: [
+          'Un graphique bien construit permet de lire instantanément la répartition d’une série statistique.'
+        ],
+        subsections: [
+          {
+            numero: '2.1',
+            titre: 'Fréquences, fréquences cumulées et diagramme circulaire',
+            contenu: [
+              'La fréquence d’une valeur ou d’une classe est $f_i = \\frac{n_i}{N}$ (comprise entre $0$ et $1$, ou exprimée en pourcentage $f_i \\times 100\\%$). La somme de toutes les fréquences vaut toujours exactement $1$ (ou $100\\%$).',
+              'Dans un diagramme circulaire, la mesure de l’angle au centre de chaque secteur est proportionnelle à son effectif : $\\theta_i = f_i \\times 360^\\circ = \\frac{n_i}{N} \\times 360^\\circ$.'
+            ],
+            formules: ['f_i = \\frac{n_i}{N} \\qquad ; \\qquad \\sum f_i = 1 \\qquad ; \\qquad \\theta_i = \\frac{n_i}{N} \\times 360^\\circ']
+          },
+          {
+            numero: '2.2',
+            titre: 'Diagramme en bâtons, histogramme et polygone des ECC',
+            contenu: [
+              '- Diagramme en bâtons : utilisé pour un caractère quantitatif discret (notes entières, nombre d’enfants).',
+              '- Histogramme : utilisé pour une série regroupée en classes. Les rectangles sont accolés et, lorsque les classes ont la même amplitude, leurs hauteurs sont proportionnelles aux effectifs.',
+              '- Polygone des ECC : on place les points $(\\text{borne supérieure} ; \\text{ECC})$ en partant de $(\\text{borne inférieure de la 1re classe} ; 0)$, puis on relie par des segments. Il sert à lire graphiquement la médiane.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-3',
+        title: '3. Paramètres de position et de dispersion (Moyenne, Médiane, Mode, Étendue)',
+        paragraphs: [
+          'Les paramètres résument toute une série statistique en quelques nombres clés très demandés au BFEM.'
+        ],
+        subsections: [
+          {
+            numero: '3.1',
+            titre: 'Moyenne arithmétique et moyenne pondérée (cas des classes)',
+            contenu: [
+              'Pour une série regroupée en classes, on remplace chaque classe par son centre $c_i$ et on calcule la moyenne pondérée par les effectifs $n_i$ :'
+            ],
+            formules: ['\\bar{x} = \\frac{n_1 c_1 + n_2 c_2 + \\dots + n_k c_k}{N} = \\frac{\\sum n_i c_i}{N}'],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : moyenne des $40$ élèves de Saint-Louis',
+              enonce: 'À partir du tableau de la partie 1.2, calculer la note moyenne $\\bar{x}$ de la classe.',
+              etapes: [
+                'On calcule chaque produit $n_i c_i$ : $4 \\times 2,5 = 10$ ; $12 \\times 7,5 = 90$ ; $16 \\times 12,5 = 200$ ; $8 \\times 17,5 = 140$.',
+                'Somme totale : $10 + 90 + 200 + 140 = 440$.',
+                'On divise par l’effectif total $N = 40$ : $\\bar{x} = \\frac{440}{40} = 11$.'
+              ],
+              conclusion: 'La note moyenne de la classe est de $11/20$.'
+            }
+          },
+          {
+            numero: '3.2',
+            titre: 'Médiane (série discrète et série en classes par interpolation)',
+            contenu: [
+              'La médiane $M_e$ partage la série ordonnée en deux groupes de même effectif : au moins $50\\%$ des valeurs sont inférieures ou égales à $M_e$, et au moins $50\\%$ sont supérieures ou égales à $M_e$.',
+              'Cas discret (valeurs rangées par ordre croissant) : si $N$ est impair, $M_e$ est la valeur de rang $\\frac{N+1}{2}$ ; si $N$ est pair, $M_e$ est la demi-somme des valeurs de rangs $\\frac{N}{2}$ et $\\frac{N}{2} + 1$.',
+              'Cas en classes (type BFEM) : la classe médiane est la première classe dont l’ECC atteint ou dépasse $\\frac{N}{2}$. On peut lire $M_e$ sur le polygone des ECC à l’ordonnée $\\frac{N}{2}$, ou la calculer précisément par interpolation linéaire (Thalès) :'
+            ],
+            formules: ['M_e = a + \\frac{\\frac{N}{2} - \\text{ECC}_{\\text{précédent}}}{n_{\\text{médiane}}} \\times (b - a)'],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : classe médiane et calcul exact de la médiane',
+              enonce: 'Déterminer la classe médiane puis calculer la médiane $M_e$ de la série des $40$ élèves.',
+              etapes: [
+                'Demi-effectif : $\\frac{N}{2} = \\frac{40}{2} = 20$.',
+                'On repère $20$ dans la ligne des ECC : $\\text{ECC}([5;10[) = 16 < 20 \\le 32 = \\text{ECC}([10;15[)$. La classe médiane est donc $[10 ; 15[$ (d’effectif $16$ et d’amplitude $5$).',
+                'Interpolation linéaire : $M_e = 10 + \\frac{20 - 16}{16} \\times 5 = 10 + \\frac{4}{16} \\times 5 = 10 + 1,25 = 11,25$.'
+              ],
+              conclusion: 'La médiane vaut $M_e = 11,25/20$ (la moitié des élèves ont moins de $11,25$ et l’autre moitié plus de $11,25$).'
+            }
+          },
+          {
+            numero: '3.3',
+            titre: 'Mode, classe modale et étendue',
+            contenu: [
+              '- Mode / classe modale : valeur (ou classe, à amplitudes égales) qui a le plus grand effectif. Dans notre exemple, la classe modale est $[10 ; 15[$ (effectif maximal $16$).',
+              '- Étendue : différence entre la plus grande et la plus petite valeur de la série ($\\text{Étendue} = x_{\\max} - x_{\\min}$). Elle mesure la dispersion.'
+            ],
+            erreursFrequentes: [
+              '1) Oublier de ranger les valeurs par ordre croissant avant de chercher la médiane d’une série discrète.',
+              '2) Confondre l’effectif maximal ($16$) avec la classe modale ($[10 ; 15[$) : la classe modale est un intervalle, pas un effectif !',
+              '3) Diviser par le nombre de classes ($4$) au lieu de l’effectif total ($N = 40$) lors du calcul de la moyenne.'
+            ]
+          }
+        ]
+      }
     ],
     quiz: [
-      { id: 'q1', question: 'Quel est le centre de la classe [10 ; 14[ ?', options: ['10', '12', '14', '4'], correctIndex: 1, explanation: '(10 + 14) / 2 = 12.' },
-      { id: 'q2', question: 'Dans une série de 60 élèves, à quel effectif cumulé croissant lit-on la médiane ?', options: ['15', '30 (N / 2)', '60', '45'], correctIndex: 1, explanation: 'La médiane correspond à N / 2 = 60 / 2 = 30.' },
+      { id: 'q1', question: 'Quel est le centre de la classe $[10 ; 14[$ ?', options: ['$10$', '$12$', '$14$', '$4$'], correctIndex: 1, explanation: '$\\frac{10 + 14}{2} = 12$.' },
+      { id: 'q2', question: 'Dans une série de $60$ élèves, à quel effectif cumulé croissant lit-on la médiane ?', options: ['$15$', '$30$ ($N / 2$)', '$60$', '$45$'], correctIndex: 1, explanation: 'La médiane correspond à $\\frac{N}{2} = \\frac{60}{2} = 30$.' },
       { id: 'q3', question: 'Comment appelle-t-on la classe ayant le plus grand effectif (à amplitudes égales) ?', options: ['La classe médiane', 'La classe modale', 'La moyenne', 'L’amplitude'], correctIndex: 1, explanation: 'C’est la classe modale.' },
-      { id: 'q4', question: 'Quelle est la médiane de la série ordonnée : 7 ; 9 ; 11 ; 14 ; 18 ?', options: ['9', '11', '11,8', '14'], correctIndex: 1, explanation: 'Valeur centrale (3e sur 5) = 11.' }
+      { id: 'q4', question: 'Quelle est la médiane de la série ordonnée : $7 ; 9 ; 11 ; 14 ; 18$ ?', options: ['$9$', '$11$', '$11,8$', '$14$'], correctIndex: 1, explanation: 'Valeur centrale ($3^\\text{e}$ sur $5$) $= 11$.' },
+      { id: 'q5', question: 'Quelle est la médiane de la série ordonnée : $4 ; 6 ; 10 ; 14$ ?', options: ['$6$', '$8$', '$10$', '$8,5$'], correctIndex: 1, explanation: '$N = 4$ (pair) : moyenne des $2^\\text{e}$ et $3^\\text{e}$ valeurs $\\frac{6 + 10}{2} = 8$.' },
+      { id: 'q6', question: 'Quelle est l’étendue de la série $7 ; 9 ; 11 ; 14 ; 18$ ?', options: ['$11$', '$18$', '$7$', '$25$'], correctIndex: 0, explanation: '$\\text{Étendue} = 18 - 7 = 11$.' },
+      { id: 'q7', question: 'Quelle est l’amplitude de la classe $[15 ; 20[$ ?', options: ['$17,5$', '$5$', '$20$', '$35$'], correctIndex: 1, explanation: 'Amplitude $= 20 - 15 = 5$.' },
+      { id: 'q8', question: 'La somme de toutes les fréquences d’une série statistique vaut toujours :', options: ['$N$', '$1$ (ou $100\\%$)', '$360$', '$0$'], correctIndex: 1, explanation: '$\\sum f_i = \\frac{\\sum n_i}{N} = \\frac{N}{N} = 1$.' },
+      { id: 'q9', question: 'Dans un diagramme circulaire, quel angle correspond à une fréquence de $25\\%$ ?', options: ['$25^\\circ$', '$45^\\circ$', '$90^\\circ$', '$180^\\circ$'], correctIndex: 2, explanation: '$0,25 \\times 360^\\circ = 90^\\circ$.' },
+      { id: 'q10', question: 'Si les effectifs de $3$ classes sont $5$, $12$ et $8$, quel est le 2e ECC ?', options: ['$12$', '$17$', '$25$', '$5$'], correctIndex: 1, explanation: '$\\text{ECC}_2 = 5 + 12 = 17$.' },
+      { id: 'q11', question: 'Pour tracer le polygone des ECC, on place en abscisse de chaque point :', options: ['Le centre de classe', 'La borne supérieure de chaque classe', 'L’effectif', 'La fréquence'], correctIndex: 1, explanation: 'Chaque ECC correspond au nombre d’individus en dessous de la borne supérieure.' },
+      { id: 'q12', question: 'Dans une série de $40$ élèves, $16$ ont moins de $10/20$. Combien ont au moins $10/20$ ?', options: ['$16$', '$24$', '$40$', '$20$'], correctIndex: 1, explanation: '$40 - 16 = 24$ élèves (c’est l’ECD).' },
+      { id: 'q13', question: 'Quel graphique utilise des rectangles accolés pour des classes ?', options: ['Le diagramme circulaire', 'L’histogramme', 'Le diagramme en bâtons', 'Le nuage de points'], correctIndex: 1, explanation: 'Les séries continues en classes se représentent par un histogramme.' },
+      { id: 'q14', question: 'Si la moyenne de $4$ notes est $12$, quelle est la somme de ces $4$ notes ?', options: ['$3$', '$16$', '$48$', '$36$'], correctIndex: 2, explanation: '$\\text{Somme} = 4 \\times 12 = 48$.' },
+      { id: 'q15', question: 'Le premier ECC d’une série est toujours égal à :', options: ['$0$', 'L’effectif de la 1re classe', '$N$', '$N/2$'], correctIndex: 1, explanation: 'Il cumule uniquement l’effectif de la première classe.' }
     ],
     exercises: [
-      { id: 'ex1', title: 'Exercice 1 : Tableau en classes', statement: 'Notes sur 20 : [0;5[ (eff. 4), [5;10[ (eff. 12), [10;15[ (eff. 16), [15;20[ (eff. 8). Calculer N, les ECC, la classe modale et la moyenne.', solution: 'N = 40. ECC : 4 ; 16 ; 32 ; 40. Classe modale : [10;15[. Centres : 2,5 ; 7,5 ; 12,5 ; 17,5. Moyenne = (10 + 90 + 200 + 140) / 40 = 440 / 40 = 11.' },
-      { id: 'ex2', title: 'Exercice 2 : Classe médiane', statement: 'Dans l’exercice précédent (N = 40), dans quelle classe se trouve la médiane ?', solution: 'N/2 = 20. Comme ECC([5;10[) = 16 < 20 ≤ 32 = ECC([10;15[), la médiane appartient à [10 ; 15[.' },
-      { id: 'ex3', title: 'Exercice 3 : Interpolation', statement: 'Estimer la médiane dans [10 ; 15[ pour l’exercice 1.', solution: 'M ≈ 10 + (20 - 16) / (32 - 16) × 5 = 10 + 4/16 × 5 = 11,25.' }
+      { id: 'ex1', title: 'Exercice 1 : Tableau statistique complet en classes', statement: 'Notes sur $20$ d’une classe : $[0;5[$ (eff. $4$), $[5;10[$ (eff. $12$), $[10;15[$ (eff. $16$), $[15;20[$ (eff. $8$).\\nCalculer $N$, les ECC, les fréquences en $\\%$, la classe modale et la moyenne $\\bar{x}$.', solution: '$N = 4 + 12 + 16 + 8 = 40$.\\nECC : $4 ; 16 ; 32 ; 40$. Fréquences : $10\\% ; 30\\% ; 40\\% ; 20\\%$.\\nClasse modale : $[10 ; 15[$ (effectif maximal $16$).\\nCentres : $2,5 ; 7,5 ; 12,5 ; 17,5$.\\nMoyenne : $\\bar{x} = \\frac{4(2,5) + 12(7,5) + 16(12,5) + 8(17,5)}{40} = \\frac{440}{40} = 11$.' },
+      { id: 'ex2', title: 'Exercice 2 : Classe médiane et interpolation linéaire', statement: 'Pour la série de l’exercice 1 ($N = 40$), déterminer la classe médiane puis calculer la médiane $M_e$.', solution: '$\\frac{N}{2} = 20$. Comme $16 < 20 \\le 32$, la classe médiane est $[10 ; 15[$.\\nInterpolation : $M_e = 10 + \\frac{20 - 16}{16} \\times 5 = 10 + 1,25 = 11,25$.' },
+      { id: 'ex3', title: 'Exercice 3 : Série discrète (médiane, moyenne, étendue)', statement: 'Voici les notes de $8$ élèves en SVT : $14 ; 8 ; 12 ; 16 ; 10 ; 12 ; 9 ; 15$. Calculer la moyenne, la médiane et l’étendue.', solution: '1) On ordonne : $8 ; 9 ; 10 ; 12 ; 12 ; 14 ; 15 ; 16$.\n2) Moyenne : $\\bar{x} = \\frac{96}{8} = 12$.\n3) $N = 8$ (pair) : moyenne des $4^\\text{e}$ et $5^\\text{e}$ valeurs $\\implies M_e = \\frac{12 + 12}{2} = 12$.\n4) Étendue : $16 - 8 = 8$.' },
+      { id: 'ex4', title: 'Exercice 4 : Diagramme circulaire (angles)', statement: 'Sur $50$ élèves interrogés sur leur sport préféré : $25$ football, $15$ basket, $10$ lutte sénégalaise. Calculer les fréquences en $\\%$ et les angles du diagramme circulaire.', solution: '- Football : $\\frac{25}{50} = 50\\% \\implies 180^\\circ$.\n- Basket : $\\frac{15}{50} = 30\\% \\implies 108^\\circ$.\n- Lutte : $\\frac{10}{50} = 20\\% \\implies 72^\\circ$.\\nVérification : $180^\\circ + 108^\\circ + 72^\\circ = 360^\\circ$.' },
+      { id: 'ex5', title: 'Exercice 5 : Retrouver une note manquante', statement: 'Fatou a obtenu $11$, $14$ et $13$ à ses trois premiers devoirs de maths. Quelle note $x$ doit-elle obtenir au 4e devoir pour avoir exactement $13$ de moyenne ?', solution: '$\\frac{11 + 14 + 13 + x}{4} = 13 \\implies 38 + x = 52 \\implies x = 14$. Elle doit obtenir $14/20$.' },
+      { id: 'ex6', title: 'Exercice 6 : Sujet complet type BFEM — Âges d’un club sportif à Ziguinchor', statement: 'Les âges des $50$ membres d’un club sportif à Ziguinchor sont répartis ainsi : $[12;16[$ ($10$), $[16;20[$ ($20$), $[20;24[$ ($15$), $[24;28[$ ($5$).\n1) Quelle est la population et le caractère étudié ?\n2) Dresser la ligne des ECC et trouver le pourcentage de membres ayant moins de $20$ ans.\n3) Calculer l’âge moyen $\\bar{x}$ et la médiane $M_e$.', solution: '1) Population : les $50$ membres du club. Caractère : l’âge (quantitatif continu).\n2) ECC : $10 ; 30 ; 45 ; 50$. Membres de moins de $20$ ans : $30$, soit $\\frac{30}{50} = 60\\%$.\n3) Centres : $14 ; 18 ; 22 ; 26$. Moyenne : $\\bar{x} = \\frac{10(14) + 20(18) + 15(22) + 5(26)}{50} = \\frac{140 + 360 + 330 + 130}{50} = \\frac{960}{50} = 19,2\\text{ ans}$.\\nMédiane : $\\frac{N}{2} = 25 \\in [16 ; 20[$ (car $10 < 25 \\le 30$). $M_e = 16 + \\frac{25 - 10}{20} \\times 4 = 16 + 3 = 19\\text{ ans}$.' }
     ],
-    memo: ['Centre de [a ; b[ = (a + b) / 2 ; Moyenne = Σ(centre × eff) / N.', 'Médiane : partage la série en 50 % / 50 % (ECC = N / 2).'],
-    lexicon: [{ term: 'Médiane', def: 'Valeur qui partage une série statistique ordonnée en deux moitiés d’égal effectif.' }]
+    memo: [
+      'Centre de $[a ; b[$ $= \\frac{a + b}{2}$ ; Amplitude $= b - a$.',
+      'Moyenne en classes : $\\bar{x} = \\frac{\\sum n_i c_i}{N}$ (diviser par l’effectif total $N$, pas par le nombre de classes).',
+      'Médiane : partage la série en $50\\% / 50\\%$ (ECC $= \\frac{N}{2}$).',
+      'Diagramme circulaire : angle $\\theta_i = \\frac{n_i}{N} \\times 360^\\circ$.',
+      'Classe modale = classe d’effectif maximal (à amplitudes égales) ; Étendue $= x_{\\max} - x_{\\min}$.'
+    ],
+    lexicon: [
+      { term: 'Effectif cumulé croissant (ECC)', def: 'Somme des effectifs jusqu’à une classe donnée (nombre d’individus sous sa borne supérieure).' },
+      { term: 'Fréquence', def: 'Quotient $f_i = \\frac{n_i}{N}$ compris entre $0$ et $1$ (ou en pourcentage).' },
+      { term: 'Classe modale', def: 'Classe possédant le plus grand effectif (pour des classes de même amplitude).' },
+      { term: 'Médiane', def: 'Valeur qui partage une série statistique ordonnée en deux moitiés d’égal effectif.' },
+      { term: 'Histogramme', def: 'Représentation graphique d’une série en classes par des rectangles accolés.' }
+    ],
+    flashcards: [
+      { tag: 'Formule', front: 'Comment calcule-t-on le centre d’une classe $[a ; b[$ ?', back: '$c = \\frac{a + b}{2}$. Exemple : centre de $[10 ; 15[$ $= 12,5$.' },
+      { tag: 'Moyenne', front: 'Comment calculer la moyenne d’une série regroupée en classes ?', back: '$\\bar{x} = \\frac{\\sum (n_i \\times c_i)}{N}$ en utilisant les centres de classes $c_i$ et l’effectif total $N$.' },
+      { tag: 'Médiane', front: 'Comment repérer la classe médiane dans un tableau d’ECC ?', back: 'C’est la première classe dont l’ECC est supérieur ou égal à $\\frac{N}{2}$.' },
+      { tag: 'Interpolation', front: 'Quelle est la formule d’interpolation linéaire pour la médiane dans $[a ; b[$ ?', back: '$M_e = a + \\frac{\\frac{N}{2} - \\text{ECC}_{\\text{précédent}}}{n_{\\text{médiane}}} \\times (b - a)$.' },
+      { tag: 'Diagramme', front: 'Comment calculer l’angle d’un secteur dans un diagramme circulaire ?', back: '$\\theta = \\frac{n_i}{N} \\times 360^\\circ = f_i \\times 360^\\circ$.' },
+      { tag: 'Piège BFEM', front: 'Quelle erreur éviter avant de chercher la médiane d’une série discrète ?', back: 'Toujours ranger d’abord toutes les valeurs par ordre croissant !' }
+    ]
   })
 ];
