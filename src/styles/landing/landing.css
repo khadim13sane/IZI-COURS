@@ -170,12 +170,12 @@
   white-space: nowrap;
 }
 
-.ld-desktop-only-btn {
+.ld-header-actions .ld-desktop-only-btn {
   display: none;
 }
 
-@media (min-width: 640px) {
-  .ld-desktop-only-btn {
+@media (min-width: 1024px) {
+  .ld-header-actions .ld-desktop-only-btn {
     display: inline-flex;
   }
 }
@@ -1517,6 +1517,34 @@
 
 :root[data-theme="dark"] .ld-mockup-card {
   background: #FFFFFF;
+  color: #0D244D;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-xp-box {
+  background: #F4F1FA;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-progress-track {
+  background: #E2DCF5;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-badge--gold {
+  background: #FDF3DF;
+  color: #7A4B00;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-badge--success {
+  background: #DCFCE7;
+  color: #14532D;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-level-tab:not(.is-active) {
+  background: #F1EEF9;
+  color: #334155;
+}
+
+:root[data-theme="dark"] .ld-mockup-card .ld-unlock-pill {
+  background: #F1EEF9;
   color: #0D244D;
 }
 
