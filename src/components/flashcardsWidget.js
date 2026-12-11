@@ -4,6 +4,17 @@ import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
 
 export function buildFlashcardsForLesson(lesson) {
+  if (Array.isArray(lesson.flashcards) && lesson.flashcards.length) {
+    return lesson.flashcards
+      .map((fc, idx) => ({
+        id: fc.id || `fc-${idx}`,
+        tag: fc.tag || 'Révision Express',
+        front: fc.front || fc.recto || '',
+        back: fc.back || fc.verso || ''
+      }))
+      .filter((c) => c.front && c.back);
+  }
+
   const cards = [];
 
   (lesson.lexicon || []).forEach((entry, idx) => {
