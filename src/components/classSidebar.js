@@ -2,7 +2,7 @@
  * Composant réutilisable ClassSidebar — Barre latérale de navigation par classe
  * (6ème -> Terminale) sur toutes les pages internes : Matière, Leçon, TD, Exercices, Fiches, Annales.
  * - Largeur 260px sticky sur desktop avec défilement interne + bouton replier/déplier
- * - Sélecteur 2 onglets sur page Leçon : "Matières" | "Plan du cours"
+ * - Accordéon des matières de la classe
  * - Tiroir glissant (drawer) sur mobile (< 1024px) via "Menu de la classe ([Classe])"
  */
 import { escapeHtml } from '../utils/dom.js';
@@ -38,38 +38,6 @@ function setSidebarCollapsedPref(collapsed) {
   }
 }
 
-function buildLessonOutlineItems(lesson) {
-  if (!lesson) return [];
-  const isHum = Boolean(
-    lesson.template === 'humanities' || lesson.introduction || lesson.problematique || lesson.conclusion || lesson.vocabulaire?.length
-  );
-  const items = [
-    { id: 'bloc-objectifs', label: isHum ? 'Ce que tu vas apprendre' : 'Objectifs & prérequis', level: 1 }
-  ];
-  if (lesson.introduction) items.push({ id: 'bloc-introduction', label: 'Introduction', level: 1 });
-  if (lesson.problematique) items.push({ id: 'bloc-problematique', label: 'Problématique', level: 1 });
-  if (Array.isArray(lesson.diagnosticQuiz) && lesson.diagnosticQuiz.length) {
-    items.push({ id: 'bloc-diagnostic', label: 'Petit test de départ', level: 1 });
-  }
-  (lesson.sections || []).forEach((sec, secIdx) => {
-    const secId = sec.id || `sec-${secIdx + 1}`;
-    items.push({ id: secId, label: sec.title, level: 1 });
-    (sec.subsections || []).forEach((sub, subIdx) => {
-      const subId = sub.id || `${secId}-sub-${subIdx + 1}`;
-      const num = sub.numero ? `${String(sub.numero).trim()} ` : '';
-      const subTitle = String(sub.titre || sub.title || `Partie ${subIdx + 1}`).trim();
-      items.push({ id: subId, label: `${num}${subTitle}`, level: 2 });
-    });
-  });
-  if (lesson.conclusion) items.push({ id: 'bloc-conclusion', label: 'Conclusion', level: 1 });
-  if (lesson.vocabulaire?.length) items.push({ id: 'bloc-vocabulaire', label: 'Vocabulaire', level: 1 });
-  if (lesson.quiz?.length) items.push({ id: 'bloc-quiz', label: 'Quiz d’auto-évaluation', level: 1 });
-  if (lesson.exercises?.length) items.push({ id: 'bloc-exercices', label: 'Exercices corrigés', level: 1 });
-  items.push({ id: 'bloc-memo', label: 'Fiche mémo & lexique', level: 1 });
-  items.push({ id: 'bloc-flashcards', label: 'Flashcards', level: 1 });
-  return items;
-}
-
 function countAnnalesForClassSubject(classId, subjectId) {
   if (classId !== '3eme' && classId !== 'terminale') return 0;
   const targetExam = classId === '3eme' ? 'BFEM' : 'BAC';
@@ -88,8 +56,6 @@ export function renderClassSidebarShell(store, context, mainHtml) {
 
   const activeSubjectId = context.subjectId || '';
   const activeSection = context.activeSection || 'cours'; // 'cours' | 'exercices' | 'td' | 'fiches' | 'annales' | 'methodo'
-  const lesson = context.lessonId ? store.getLessonById(context.lessonId) : null;
-  const isLessonMode = Boolean(lesson);
   const isCollapsed = isSidebarCollapsedPref();
   const isExamClass = cls.id === '3eme' || cls.id === 'terminale';
   const hasMethodoClass = METHODO_CLASSES.some((m) => m.id === cls.id);
@@ -191,59 +157,6 @@ export function renderClassSidebarShell(store, context, mainHtml) {
     })
     .join('');
 
-  // Onglet "Plan du cours" (uniquement quand on est dans une leçon)
-  let lessonPlanHtml = '';
-  if (isLessonMode) {
-    const outlineItems = buildLessonOutlineItems(lesson);
-    const siblingLessons = store.getLessonsByFilter({ classId: lesson.classId, subjectId: lesson.subjectId });
-    lessonPlanHtml = `
-      <div class="cs-plan-section">
-        <p class="cs-plan-heading">Sommaire du chapitre</p>
-        <ul class="cs-outline-list" id="cs-lesson-outline">
-          ${outlineItems
-            .map(
-              (item, idx) => `
-            <li class="${item.level === 2 ? 'cs-outline-item--sub' : ''}">
-              <a
-                href="#${escapeHtml(item.id)}"
-                class="cs-outline-link ${item.level === 2 ? 'cs-outline-link--sub' : ''} ${idx === 0 ? 'is-active' : ''}"
-                data-toc-target="${escapeHtml(item.id)}"
-              >
-                ${escapeHtml(item.label)}
-              </a>
-            </li>
-          `
-            )
-            .join('')}
-        </ul>
-      </div>
-      ${
-        siblingLessons.length > 1
-          ? `<div class="cs-plan-section cs-chapters-section">
-              <p class="cs-plan-heading">Chapitres de la matière (${siblingLessons.length})</p>
-              <ul class="cs-chapters-list">
-                ${siblingLessons
-                  .map(
-                    (l, idx) => `
-                  <li>
-                    <a
-                      href="#/lecon/${encodeURIComponent(l.id)}"
-                      class="cs-chapter-link ${l.id === lesson.id ? 'is-current' : ''}"
-                    >
-                      <span class="cs-chapter-num">${idx + 1}.</span>
-                      <span>${escapeHtml(l.title)}</span>
-                    </a>
-                  </li>
-                `
-                  )
-                  .join('')}
-              </ul>
-            </div>`
-          : ''
-      }
-    `;
-  }
-
   return `
     <div class="class-workspace-shell ${isCollapsed ? 'is-sidebar-collapsed' : ''}" id="class-workspace-shell">
       <!-- Barre mobile (< 1024px) -->
@@ -283,26 +196,10 @@ export function renderClassSidebarShell(store, context, mainHtml) {
           <a href="#/classe/${encodeURIComponent(cls.id)}" class="cs-all-class-link">Voir toute la classe</a>
         </div>
 
-        ${
-          isLessonMode
-            ? `<div class="cs-tabs" role="tablist" aria-label="Navigation latérale">
-                <button type="button" class="cs-tab-btn" role="tab" aria-selected="false" data-cs-tab="matieres">Matières</button>
-                <button type="button" class="cs-tab-btn is-active" role="tab" aria-selected="true" data-cs-tab="plan">Plan du cours</button>
-              </div>`
-            : ''
-        }
-
         <div class="cs-body">
-          <div class="cs-panel" data-cs-panel="matieres" ${isLessonMode ? 'hidden' : ''}>
+          <div class="cs-panel" data-cs-panel="matieres">
             ${subjectAccordionHtml}
           </div>
-          ${
-            isLessonMode
-              ? `<div class="cs-panel" data-cs-panel="plan">
-                  ${lessonPlanHtml}
-                </div>`
-              : ''
-          }
         </div>
       </aside>
 
@@ -396,63 +293,4 @@ export function bindClassSidebar(root) {
       trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
     });
   });
-
-  // Sélecteur 2 onglets (Matières | Plan du cours)
-  const tabBtns = [...sidebar.querySelectorAll('[data-cs-tab]')];
-  const panels = [...sidebar.querySelectorAll('[data-cs-panel]')];
-  tabBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const target = btn.dataset.csTab;
-      tabBtns.forEach((b) => {
-        const active = b.dataset.csTab === target;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-selected', active ? 'true' : 'false');
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.csPanel !== target;
-      });
-    });
-  });
-
-  // Scroll fluide + surbrillance active pour le Plan du cours dans la sidebar
-  const outlineLinks = [...sidebar.querySelectorAll('#cs-lesson-outline .cs-outline-link[data-toc-target]')];
-  const setActiveOutline = (activeId) => {
-    outlineLinks.forEach((lnk) => {
-      const match = lnk.dataset.tocTarget === activeId;
-      lnk.classList.toggle('is-active', match);
-    });
-  };
-
-  outlineLinks.forEach((lnk) => {
-    lnk.addEventListener('click', (e) => {
-      e.preventDefault();
-      const targetId = lnk.dataset.tocTarget;
-      const target = document.getElementById(targetId);
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        setActiveOutline(targetId);
-      }
-    });
-  });
-
-  if (typeof IntersectionObserver !== 'undefined' && outlineLinks.length) {
-    const observed = outlineLinks.map((l) => document.getElementById(l.dataset.tocTarget)).filter(Boolean);
-    const outlineEl = sidebar.querySelector('#cs-lesson-outline');
-    const obs = new IntersectionObserver(
-      (entries) => {
-        if (outlineEl && !document.body.contains(outlineEl)) {
-          obs.disconnect();
-          return;
-        }
-        const visible = entries
-          .filter((en) => en.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible.length) {
-          setActiveOutline(visible[0].target.id);
-        }
-      },
-      { rootMargin: '-12% 0px -68% 0px', threshold: 0.01 }
-    );
-    observed.forEach((el) => obs.observe(el));
-  }
 }
