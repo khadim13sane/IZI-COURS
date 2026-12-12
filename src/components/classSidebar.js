@@ -9,6 +9,7 @@ import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 import { METHODO_CLASSES } from '../data/methodoData.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
+import { normalizeSubjectKey } from '../data/annales/index.js';
 
 const SUBJECT_DOT_COLORS = {
   francais: '#E04F33',
@@ -40,11 +41,12 @@ function setSidebarCollapsedPref(collapsed) {
 
 function countAnnalesForClassSubject(classId, subjectId) {
   if (classId !== '3eme' && classId !== 'terminale') return 0;
-  const targetExam = classId === '3eme' ? 'BFEM' : 'BAC';
+  const targetExam = classId === '3eme' ? 'BFEM' : 'Baccalauréat';
+  const normTarget = normalizeSubjectKey(subjectId);
   return (ANNALES_PAPERS || []).filter(
     (p) =>
-      String(p.exam || '').toUpperCase() === targetExam &&
-      (!subjectId || p.subjectId === subjectId)
+      String(p.exam || '').toUpperCase() === targetExam.toUpperCase() &&
+      (!subjectId || normalizeSubjectKey(p.subjectSlug || p.subjectId) === normTarget)
   ).length;
 }
 

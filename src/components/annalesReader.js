@@ -85,15 +85,192 @@ function renderDataTableHtml(tbl) {
   `;
 }
 
+function detectExamType(paper) {
+  if (paper?.typeEpreuve) return paper.typeEpreuve;
+  const slug = normalizeSubjectKey(paper?.subjectSlug || paper?.subjectId);
+  if (slug === 'svt') return 'svt';
+  if (slug === 'francais' || slug === 'histoire' || slug === 'geographie' || slug === 'histoire-geo' || slug === 'philosophie') {
+    return 'lettres_sh';
+  }
+  if (slug === 'anglais' || slug === 'espagnol' || slug === 'arabe') return 'langues';
+  return 'sciences';
+}
+
+function renderPaperSupportText(paper, typeEpreuve) {
+  if (typeEpreuve === 'langues' && paper.readingText) {
+    const rt = paper.readingText;
+    return `
+      <div class="ar-reading-box">
+        <div class="ar-reading-head">
+          <span class="ar-reading-kicker">TEXTE SUPPORT · READING PASSAGE</span>
+          ${rt.title ? `<h3>${escapeHtml(rt.title)}</h3>` : ''}
+        </div>
+        <div class="ar-reading-paragraphs">
+          ${(rt.paragraphs || [])
+            .map(
+              (p, i) => `
+            <p class="ar-reading-para">
+              <span class="ar-para-num">[${i + 1}]</span>
+              <span>${escapeHtml(p)}</span>
+            </p>
+          `
+            )
+            .join('')}
+        </div>
+        ${rt.source ? `<p class="ar-reading-source">— ${escapeHtml(rt.source)}</p>` : ''}
+      </div>
+    `;
+  }
+  if (typeEpreuve === 'lettres_sh' && paper.supportText) {
+    const st = paper.supportText;
+    return `
+      <blockquote class="ar-quote-box">
+        ${st.kicker ? `<span class="ar-reading-kicker">${escapeHtml(st.kicker)}</span>` : ''}
+        ${st.title ? `<h3>${escapeHtml(st.title)}</h3>` : ''}
+        ${(st.paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+        ${st.author || st.source ? `<footer class="ar-quote-footer">— ${escapeHtml([st.author, st.source].filter(Boolean).join(', '))}</footer>` : ''}
+      </blockquote>
+    `;
+  }
+  return '';
+}
+
+function renderDocumentsListHtml(docs) {
+  if (!Array.isArray(docs) || !docs.length) return '';
+  return `
+    <div class="ar-docs-stack">
+      ${docs
+        .map(
+          (doc, i) => `
+        <div class="ar-doc-card">
+          <div class="ar-doc-head">
+            <span class="ar-doc-badge">${escapeHtml(doc.label || `Document ${i + 1}`)}</span>
+            ${doc.title ? `<strong>${escapeHtml(doc.title)}</strong>` : ''}
+          </div>
+          ${doc.text ? `<p class="ar-doc-text">${formatMathInline(doc.text)}</p>` : ''}
+          ${renderDataTableHtml(doc.dataTable)}
+          ${
+            doc.figureSvg
+              ? `<figure class="ar-figure">
+                  <div class="ar-figure-canvas">${doc.figureSvg}</div>
+                  ${doc.figureCaption ? `<figcaption class="ar-figure-caption">${formatMathInline(doc.figureCaption)}</figcaption>` : ''}
+                </figure>`
+              : ''
+          }
+          ${doc.source ? `<p class="ar-doc-source">Source : ${escapeHtml(doc.source)}</p>` : ''}
+        </div>
+      `
+        )
+        .join('')}
+    </div>
+  `;
+}
+
+function renderDissertationCorrectionHtml(dc) {
+  if (!dc) return '';
+  return `
+    <div class="ar-diss-blocks">
+      ${
+        dc.analyse
+          ? `<div class="ar-diss-block ar-diss-block--analyse">
+              <h4>1. Analyse du sujet &amp; définition des termes clés</h4>
+              ${Array.isArray(dc.analyse.motsCles) && dc.analyse.motsCles.length ? `<ul class="ar-diss-list">${dc.analyse.motsCles.map((m) => `<li><strong>${escapeHtml(m.terme)} :</strong> ${escapeHtml(m.definition)}</li>`).join('')}</ul>` : ''}
+              ${dc.analyse.reformulation ? `<p><strong>Reformulation :</strong> ${escapeHtml(dc.analyse.reformulation)}</p>` : ''}
+              ${dc.analyse.horsSujet ? `<p class="ar-diss-warn"><strong>Hors-sujet à éviter :</strong> ${escapeHtml(dc.analyse.horsSujet)}</p>` : ''}
+            </div>`
+          : ''
+      }
+      ${
+        dc.problematique
+          ? `<div class="ar-diss-block ar-diss-block--prob">
+              <h4>2. Problématique</h4>
+              <p class="ar-diss-prob-text">${escapeHtml(dc.problematique)}</p>
+            </div>`
+          : ''
+      }
+      ${
+        dc.introduction
+          ? `<div class="ar-diss-block">
+              <h4>3. Introduction entièrement rédigée</h4>
+              <p class="ar-diss-prose">${escapeHtml(dc.introduction)}</p>
+            </div>`
+          : ''
+      }
+      ${
+        Array.isArray(dc.plan) && dc.plan.length
+          ? `<div class="ar-diss-block">
+              <h4>4. Plan détaillé &amp; développement argumenté</h4>
+              <div class="ar-diss-plan">
+                ${dc.plan
+                  .map(
+                    (part) => `
+                  <div class="ar-diss-part">
+                    <h5>${escapeHtml(part.titre)}</h5>
+                    ${(part.sousParties || [])
+                      .map(
+                        (sp) => `
+                      <div class="ar-diss-subpart">
+                        <p><strong>${escapeHtml(sp.titre)}</strong></p>
+                        <p>${escapeHtml(sp.developpement)}</p>
+                        ${sp.exemple ? `<p class="ar-diss-example"><em>Exemple / Référence :</em> ${escapeHtml(sp.exemple)}</p>` : ''}
+                      </div>
+                    `
+                      )
+                      .join('')}
+                    ${part.transition ? `<div class="ar-diss-transition"><strong>Transition :</strong> ${escapeHtml(part.transition)}</div>` : ''}
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </div>`
+          : ''
+      }
+      ${
+        dc.conclusion
+          ? `<div class="ar-diss-block">
+              <h4>5. Conclusion entièrement rédigée</h4>
+              <p class="ar-diss-prose">${escapeHtml(dc.conclusion)}</p>
+            </div>`
+          : ''
+      }
+      ${
+        dc.baremeCorrecteur
+          ? `<div class="ar-diss-block ar-diss-block--bareme">
+              <h4>6. Barème &amp; points clés attendus par le correcteur</h4>
+              ${Array.isArray(dc.baremeCorrecteur) ? `<ul class="ar-diss-list">${dc.baremeCorrecteur.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>` : `<p>${escapeHtml(dc.baremeCorrecteur)}</p>`}
+            </div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
 function renderSubjectExerciseBlock(ex, idx) {
   return `
     <article class="ar-exercise-card" id="ar-exo-${idx + 1}">
+      ${ex.partLabel ? `<span class="ar-part-tag">${escapeHtml(ex.partLabel)}</span>` : ''}
       <div class="ar-exercise-head">
         <h3>${escapeHtml(ex.title)}</h3>
-        <span class="ar-points-badge">${escapeHtml(String(ex.points || 0))} point${Number(ex.points) > 1 ? 's' : ''}</span>
+        <div class="ar-exercise-badges">
+          ${ex.wordCount ? `<span class="ar-meta-pill">${escapeHtml(ex.wordCount)}</span>` : ''}
+          ${ex.points ? `<span class="ar-points-badge">${escapeHtml(String(ex.points))} point${Number(ex.points) > 1 ? 's' : ''}</span>` : ''}
+        </div>
       </div>
 
       ${ex.intro ? `<p class="ar-exercise-intro">${formatMathInline(ex.intro)}</p>` : ''}
+
+      ${
+        ex.quoteBox
+          ? `<blockquote class="ar-quote-box ar-quote-box--inline">
+              ${ex.quoteBox.title ? `<h4>${escapeHtml(ex.quoteBox.title)}</h4>` : ''}
+              ${(ex.quoteBox.paragraphs || [ex.quoteBox.text]).filter(Boolean).map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+              ${ex.quoteBox.author ? `<footer class="ar-quote-footer">— ${escapeHtml(ex.quoteBox.author)}</footer>` : ''}
+            </blockquote>`
+          : ''
+      }
+
+      ${renderDocumentsListHtml(ex.documents)}
 
       ${
         ex.figureSvg
@@ -140,6 +317,39 @@ function renderSubjectExerciseBlock(ex, idx) {
       ${renderDataTableHtml(ex.dataTable)}
 
       ${
+        Array.isArray(ex.parts) && ex.parts.length
+          ? `<div class="ar-subparts-stack">
+              ${ex.parts
+                .map(
+                  (pt) => `
+                <div class="ar-subpart-block">
+                  ${pt.title ? `<h4 class="ar-subpart-title">${escapeHtml(pt.title)}</h4>` : ''}
+                  ${pt.intro ? `<p class="ar-exercise-intro">${formatMathInline(pt.intro)}</p>` : ''}
+                  ${
+                    Array.isArray(pt.questions) && pt.questions.length
+                      ? `<ol class="ar-question-list">
+                          ${pt.questions
+                            .map(
+                              (q) => `
+                            <li class="ar-question-item">
+                              <span class="ar-question-text">${formatMathInline(q.text || q)}</span>
+                              ${q.bareme ? `<span class="ar-q-bareme">(${escapeHtml(q.bareme)})</span>` : ''}
+                            </li>
+                          `
+                            )
+                            .join('')}
+                        </ol>`
+                      : ''
+                  }
+                </div>
+              `
+                )
+                .join('')}
+            </div>`
+          : ''
+      }
+
+      ${
         Array.isArray(ex.questions) && ex.questions.length
           ? `<ol class="ar-question-list">
               ${ex.questions
@@ -171,7 +381,7 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
     <article class="ar-solution-card" id="ar-sol-${idx + 1}">
       <div class="ar-exercise-head">
         <h3>Corrigé — ${escapeHtml(ex.title)}</h3>
-        <span class="ar-points-badge ar-points-badge--sol">${escapeHtml(String(ex.points || 0))} pts</span>
+        ${ex.points ? `<span class="ar-points-badge ar-points-badge--sol">${escapeHtml(String(ex.points))} pts</span>` : ''}
       </div>
 
       ${
@@ -205,6 +415,17 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
 
       ${renderDataTableHtml(ex.solutionTable)}
 
+      ${renderDissertationCorrectionHtml(ex.dissertationCorrection)}
+
+      ${
+        ex.docInterpretation
+          ? `<div class="ar-svt-box">
+              <strong>Interprétation des documents :</strong>
+              <p>${formatMathInline(ex.docInterpretation)}</p>
+            </div>`
+          : ''
+      }
+
       ${
         Array.isArray(ex.solutionSteps) && ex.solutionSteps.length
           ? `<ol class="ar-solution-steps">
@@ -213,7 +434,41 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
           : ''
       }
 
+      ${
+        Array.isArray(ex.grammarNotes) && ex.grammarNotes.length
+          ? `<div class="ar-svt-box">
+              <strong>Règles de grammaire rappelées :</strong>
+              <ul class="ar-diss-list">${ex.grammarNotes.map((g) => `<li>${escapeHtml(g)}</li>`).join('')}</ul>
+            </div>`
+          : ''
+      }
+
+      ${
+        Array.isArray(ex.modelEssays) && ex.modelEssays.length
+          ? `<div class="ar-essays-stack">
+              ${ex.modelEssays
+                .map(
+                  (me) => `
+                <div class="ar-model-essay">
+                  <h4>${escapeHtml(me.title)}</h4>
+                  ${(me.paragraphs || [me.text]).filter(Boolean).map((p) => `<p class="ar-diss-prose">${escapeHtml(p)}</p>`).join('')}
+                </div>
+              `
+                )
+                .join('')}
+            </div>`
+          : ''
+      }
+
       ${ex.solution ? `<div class="ar-statement-body">${formatExerciseContent(ex.solution)}</div>` : ''}
+
+      ${
+        ex.synthesisBox
+          ? `<div class="ar-final-result-box">
+              <strong>Synthèse / Schéma bilan :</strong> ${formatMathInline(ex.synthesisBox)}
+            </div>`
+          : ''
+      }
 
       ${
         ex.finalResult
@@ -226,7 +481,7 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
       <div class="ar-solution-footer">
         <a href="${assistantHref}" class="btn btn-outline btn-sm ar-ask-ai-btn" data-ar-ask-ai="1">
           ${renderIcon('sparkles', { size: 14 })}
-          <span>Demander une explication à Assistant Daradji</span>
+          <span>Expliquer avec Assistant Daradji</span>
         </a>
       </div>
     </article>
@@ -257,13 +512,12 @@ export function renderAnnalesReader(paperId) {
   const canUnlockFreely = adminBypass || Boolean(paper.isFree) || userHasPass;
   const showCorrection = adminBypass || (canUnlockFreely && isAnnaleUnlocked(paper.id));
 
+  const typeEpreuve = detectExamType(paper);
   const sessionMeta = paper.sessionLabel || 'Session normale · 1er groupe';
   const coeffText = paper.coefficient ? `Coefficient ${paper.coefficient}` : paper.exam === 'BFEM' ? 'Coefficient 3' : 'Coefficient 5';
   const sourceText =
     paper.sourceNotice ||
-    (paper.exam === 'BFEM'
-      ? 'Sujet officiel — Direction des Examens et Concours (DEXCO / Sénégal)'
-      : 'Sujet officiel — Office du Baccalauréat du Sénégal');
+    'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)';
   const durationBtnLabel = formatChrono((paper.durationMinutes || 120) * 60).slice(0, 5).replace(':', 'h');
 
   return `
@@ -357,6 +611,7 @@ export function renderAnnalesReader(paperId) {
             <h1 class="ar-title">${escapeHtml(paper.title)}</h1>
             <div class="ar-meta-badges">
               <span class="ar-meta-pill ar-meta-pill--accent">${escapeHtml(sessionMeta)}</span>
+              ${paper.series ? `<span class="ar-meta-pill">${escapeHtml(paper.series)}</span>` : ''}
               <span class="ar-meta-pill">Durée : ${escapeHtml(paper.durationLabel || '2 heures')}</span>
               <span class="ar-meta-pill">${escapeHtml(coeffText)}</span>
               <span class="ar-meta-pill">Noté sur ${paper.totalPoints || 20}</span>
@@ -385,6 +640,8 @@ export function renderAnnalesReader(paperId) {
                 <h2>Sujet officiel — ${escapeHtml(paper.exam)} ${paper.year} (${escapeHtml(paper.subjectLabel)})</h2>
               </div>
             </div>
+
+            ${renderPaperSupportText(paper, typeEpreuve)}
 
             <div class="ar-exercises-stack">
               ${(paper.exercises || []).map((ex, idx) => renderSubjectExerciseBlock(ex, idx)).join('')}

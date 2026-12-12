@@ -5944,3 +5944,293 @@ body.cs-drawer-locked {
     padding: 0.6rem 0.7rem;
   }
 }
+
+/* =========================================================
+   AnnalesReader — 4 formats officiels (Sciences, SVT, Lettres/SH, Langues)
+   & Sélecteurs Session / Série BAC
+   ========================================================= */
+.ar-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.ar-filter-label {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--indigo-700);
+}
+
+.ar-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.ar-filter-pill {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--indigo-200);
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.ar-filter-pill:hover {
+  border-color: #D94A2B;
+  color: #D94A2B;
+}
+
+.ar-filter-pill.is-active {
+  background: #0D244D;
+  border-color: #0D244D;
+  color: #FFFFFF;
+}
+
+.ar-part-tag {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  padding: 0.18rem 0.6rem;
+  border-radius: 6px;
+  background: #EEF2FF;
+  color: #3730A3;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ar-exercise-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.ar-reading-box,
+.ar-quote-box {
+  margin: 0 0 1.25rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: 14px;
+  background: #FEF9F2;
+  border: 1px solid #F3D9B5;
+  border-left: 4px solid #D97706;
+  color: #1E293B;
+}
+
+.ar-quote-box--inline {
+  margin: 0.75rem 0 1rem;
+  background: #FFFFFF;
+}
+
+.ar-reading-kicker {
+  display: block;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  color: #B45309;
+  margin-bottom: 0.3rem;
+}
+
+.ar-reading-head h3,
+.ar-quote-box h3,
+.ar-quote-box h4 {
+  margin: 0 0 0.65rem;
+  color: #0D244D !important;
+}
+
+.ar-reading-para {
+  display: flex;
+  gap: 0.55rem;
+  margin: 0 0 0.65rem;
+  line-height: 1.7;
+}
+
+.ar-para-num {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #B45309;
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+.ar-reading-source,
+.ar-quote-footer,
+.ar-doc-source {
+  margin: 0.5rem 0 0;
+  font-size: 0.82rem;
+  font-style: italic;
+  color: #475569 !important;
+}
+
+.ar-docs-stack,
+.ar-subparts-stack,
+.ar-diss-blocks,
+.ar-essays-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 0.85rem 0;
+}
+
+.ar-doc-card {
+  padding: 0.95rem 1.05rem;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+}
+
+.ar-doc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.ar-doc-badge {
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: #0F766E;
+  color: #FFFFFF;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.ar-subpart-title {
+  margin: 0 0 0.45rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.96rem;
+  color: #0D244D !important;
+}
+
+.ar-diss-block {
+  padding: 0.95rem 1.1rem;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+}
+
+.ar-diss-block h4 {
+  margin: 0 0 0.55rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.95rem;
+  color: #0D244D !important;
+}
+
+.ar-diss-block--prob {
+  background: #F3F0FF;
+  border-color: #D8CCF8;
+}
+
+.ar-diss-prob-text {
+  margin: 0;
+  font-weight: 700;
+  color: #3B0764 !important;
+}
+
+.ar-diss-block--bareme {
+  background: #E6F7F5;
+  border-color: #99E2D8;
+}
+
+.ar-diss-list {
+  margin: 0.25rem 0 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ar-diss-warn {
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background: #FDECEC;
+  border-left: 3px solid #B91C1C;
+  font-size: 0.9rem;
+}
+
+.ar-diss-prose {
+  margin: 0 0 0.6rem;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.ar-diss-part {
+  margin-bottom: 0.85rem;
+}
+
+.ar-diss-part h5 {
+  margin: 0 0 0.45rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.92rem;
+  color: #B6240E !important;
+}
+
+.ar-diss-subpart {
+  padding-left: 0.75rem;
+  border-left: 2px solid #CBD5E1;
+  margin-bottom: 0.55rem;
+}
+
+.ar-diss-subpart p {
+  margin: 0 0 0.3rem;
+}
+
+.ar-diss-example {
+  font-size: 0.9rem;
+  color: #334155 !important;
+}
+
+.ar-diss-transition {
+  margin-top: 0.5rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 8px;
+  background: #FEF6E4;
+  border-left: 3px solid #D97706;
+  font-size: 0.9rem;
+}
+
+.ar-svt-box {
+  margin: 0.75rem 0;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  background: #E6F7F5;
+  border: 1px solid #99E2D8;
+}
+
+.ar-svt-box strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #0F766E !important;
+}
+
+.ar-svt-box p {
+  margin: 0;
+}
+
+.ar-model-essay {
+  padding: 0.95rem 1.1rem;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #6352CE;
+}
+
+.ar-model-essay h4 {
+  margin: 0 0 0.55rem;
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.95rem;
+  color: #0D244D !important;
+}

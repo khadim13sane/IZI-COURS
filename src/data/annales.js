@@ -3,7 +3,7 @@
  * Sujets originaux datés et vérifiés (calculs, signes et barèmes sur 20 points).
  */
 
-import { MODULAR_ANNALES } from './annales/index.js';
+import { MODULAR_ANNALES, normalizeAnnalePaper } from './annales/index.js';
 import { ANNALES_BFEM_ARCHIVE } from './annales-bfem.js';
 import { ANNALES_BFEM_PC_ARCHIVE } from './annales-bfem-pc.js';
 import { ANNALES_BFEM_FR_ARCHIVE } from './annales-bfem-fr.js';
@@ -210,4 +210,4 @@ export const ANNALES_PAPERS = [
   ...ANNALES_BFEM_FR_ARCHIVE,
   ...ANNALES_BAC_ARCHIVE,
   ...ANNALES_BAC_PC_ARCHIVE
-];
+].map(normalizeAnnalePaper);
