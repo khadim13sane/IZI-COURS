@@ -209,8 +209,7 @@ const RAW_ANNALES = [
       p.id !== 'bfem-maths-2025-entrainement' &&
       p.id !== 'bfem-pc-2025-entrainement' &&
       p.id !== 'bac-s2-maths-2025-entrainement'
-  ),
-  ...ANNALES_BAC_PC_ARCHIVE
+  )
 ];
 
 export const ANNALES_PAPERS = RAW_ANNALES.map(normalizeAnnalePaper);
