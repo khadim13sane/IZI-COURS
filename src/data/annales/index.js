@@ -91,9 +91,10 @@ export function getAdjacentAnnales(allPapers, currentPaper) {
       if (p.id === currentPaper.id) return false;
       if (p.exam !== currentPaper.exam) return false;
       if (normalizeSubjectKey(p.subjectSlug || p.subjectId) !== curSubj) return false;
-      if (primarySeries) {
+      if (currentPaper.exam === 'Baccalauréat' && curCodes.length > 0) {
         const pCodes = Array.isArray(p.seriesCodes) ? p.seriesCodes : [];
-        return pCodes.includes(primarySeries);
+        if (primarySeries) return pCodes.includes(primarySeries);
+        return curCodes.some((c) => pCodes.includes(c));
       }
       return true;
     })

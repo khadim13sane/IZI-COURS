@@ -208,7 +208,8 @@ const RAW_ANNALES = [
     (p) =>
       p.id !== 'bfem-maths-2025-entrainement' &&
       p.id !== 'bfem-pc-2025-entrainement' &&
-      p.id !== 'bac-s2-maths-2025-entrainement'
+      p.id !== 'bac-s2-maths-2025-entrainement' &&
+      p.id !== 'bac-l-francais-2025-entrainement'
   )
 ];
 

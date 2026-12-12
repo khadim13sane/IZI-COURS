@@ -17,6 +17,8 @@ import { BAC_S_TRONC_LETTRES } from './bac-s-tronc-lettres-2025-2023.js';
 import { BAC_S_TRONC_ANGLAIS } from './bac-s-tronc-anglais-2025-2023.js';
 import { BAC_L_PHILO_2024_2022 } from './bac-l-philo-2024-2022.js';
 import { BAC_L_PHILO_2021_2020 } from './bac-l-philo-2021-2020.js';
+import { BAC_L_FRANCAIS_2025_2023 } from './bac-l-francais-2025-2023.js';
+import { BAC_L_FRANCAIS_2022_2020 } from './bac-l-francais-2022-2020.js';
 
 export const BAC_S1_MATHS_2025 = {
   id: 'bac-s1-maths-2025-officiel',
@@ -717,6 +719,8 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_PHILO_2025,
   ...BAC_L_PHILO_2024_2022,
   ...BAC_L_PHILO_2021_2020,
+  ...BAC_L_FRANCAIS_2025_2023,
+  ...BAC_L_FRANCAIS_2022_2020,
   BAC_L_HG_2025,
   BAC_ANGLAIS_2025,
   BAC_G_ECO_2025
