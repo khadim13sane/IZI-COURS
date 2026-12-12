@@ -11,6 +11,8 @@ import { BFEM_MATHS_2024, BFEM_MATHS_2023, BFEM_MATHS_2022 } from './bfem-maths-
 import { BFEM_MATHS_2021, BFEM_MATHS_2020 } from './bfem-maths-2021-2020.js';
 import { BFEM_PC_2025, BFEM_PC_2024, BFEM_PC_2023 } from './bfem-pc-2025-2023.js';
 import { BFEM_PC_2022, BFEM_PC_2021, BFEM_PC_2020 } from './bfem-pc-2022-2020.js';
+import { BFEM_SVT_2024, BFEM_SVT_2023, BFEM_SVT_2022 } from './bfem-svt-2024-2022.js';
+import { BFEM_SVT_2021, BFEM_SVT_2020 } from './bfem-svt-2021-2020.js';
 
 export const BFEM_SVT_2025 = {
   id: 'bfem-svt-2025-officiel',
@@ -26,8 +28,8 @@ export const BFEM_SVT_2025 = {
   sessionLabel: 'Session normale · 1er groupe',
   statusLabel: 'Sujet officiel · Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2025',
-  durationMinutes: 120,
-  durationLabel: '2 h 00',
+  durationMinutes: 90,
+  durationLabel: '1 h 30',
   coefficient: 2,
   totalPoints: 20,
   isFree: true,
@@ -372,6 +374,11 @@ export const BFEM_STRUCTURED_PAPERS = [
   BFEM_PC_2021,
   BFEM_PC_2020,
   BFEM_SVT_2025,
+  BFEM_SVT_2024,
+  BFEM_SVT_2023,
+  BFEM_SVT_2022,
+  BFEM_SVT_2021,
+  BFEM_SVT_2020,
   BFEM_HG_2025,
   BFEM_ANGLAIS_2025
 ];
