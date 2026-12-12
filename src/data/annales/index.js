@@ -83,13 +83,20 @@ export function normalizeAnnalePaper(paper) {
 export function getAdjacentAnnales(allPapers, currentPaper) {
   if (!currentPaper) return { prev: null, next: null };
   const curSubj = normalizeSubjectKey(currentPaper.subjectSlug || currentPaper.subjectId);
+  const curCodes = Array.isArray(currentPaper.seriesCodes) ? currentPaper.seriesCodes : [];
+  const primarySeries = currentPaper.exam === 'Baccalauréat' && curCodes.length === 1 ? curCodes[0] : '';
+
   const sameSeries = allPapers
-    .filter(
-      (p) =>
-        p.id !== currentPaper.id &&
-        p.exam === currentPaper.exam &&
-        normalizeSubjectKey(p.subjectSlug || p.subjectId) === curSubj
-    )
+    .filter((p) => {
+      if (p.id === currentPaper.id) return false;
+      if (p.exam !== currentPaper.exam) return false;
+      if (normalizeSubjectKey(p.subjectSlug || p.subjectId) !== curSubj) return false;
+      if (primarySeries) {
+        const pCodes = Array.isArray(p.seriesCodes) ? p.seriesCodes : [];
+        return pCodes.includes(primarySeries);
+      }
+      return true;
+    })
     .sort((a, b) => a.year - b.year);
 
   const prev = [...sameSeries].reverse().find((p) => p.year < currentPaper.year) || null;

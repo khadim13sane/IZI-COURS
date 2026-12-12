@@ -7,6 +7,9 @@
  *  - langues (Anglais L1/L2/S2)
  */
 
+import { BAC_S2_MATHS_PAPERS } from './bac-s2-maths-2025-2020.js';
+import { BAC_S1_MATHS_ARCHIVE } from './bac-s1-maths-2024-2020.js';
+
 export const BAC_S1_MATHS_2025 = {
   id: 'bac-s1-maths-2025-officiel',
   exam: 'Baccalauréat',
@@ -23,7 +26,7 @@ export const BAC_S1_MATHS_2025 = {
   title: 'Annales du BAC S1 — Mathématiques · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
-  coefficient: 5,
+  coefficient: 8,
   totalPoints: 20,
   isFree: true,
   sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
@@ -648,7 +651,7 @@ export const BAC_G_ECO_2025 = {
   title: 'Annales du BAC G — Économie & Gestion · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
-  coefficient: 5,
+  coefficient: 8,
   totalPoints: 20,
   isFree: false,
   sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
@@ -693,7 +696,9 @@ export const BAC_G_ECO_2025 = {
 };
 
 export const BAC_STRUCTURED_PAPERS = [
+  ...BAC_S2_MATHS_PAPERS,
   BAC_S1_MATHS_2025,
+  ...BAC_S1_MATHS_ARCHIVE,
   BAC_S2_SVT_2025,
   BAC_PHILO_2025,
   BAC_L_HG_2025,
