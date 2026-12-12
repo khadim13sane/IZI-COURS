@@ -62,7 +62,7 @@ export const LESSONS_3EME_MATHS_PART1 = [
       'Comparer deux réels comportant des radicaux, encadrer une expression irrationnelle et résoudre $x^2 = a$ selon le signe de $a$.'
     ],
     prerequisites: [
-      'Carrés parfaits de $1^2$ à $15^2$ ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225$).',
+      'Carrés parfaits de $1^2$ à $15^2$ (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225).',
       'Identités remarquables de 4ème : $(a+b)^2$, $(a-b)^2$ et $(a-b)(a+b) = a^2 - b^2$.',
       'Règles de calcul sur les fractions, les puissances et les inégalités (signe négatif).'
     ],
@@ -479,7 +479,7 @@ export const LESSONS_3EME_MATHS_PART1 = [
     lexicon: [
       { term: 'Radical', def: 'Symbole $\\sqrt{\\phantom{x}}$ désignant la racine carrée positive.' },
       { term: 'Radicande', def: 'Nombre ou expression positif placé sous le symbole radical.' },
-      { term: 'Carré parfait', def: 'Entier égal au carré d’un autre entier ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100\\dots$).' },
+      { term: 'Carré parfait', def: 'Entier égal au carré d’un autre entier (1, 4, 9, 16, 25, 36, 49, 64, 81, 100…).' },
       { term: 'Expression conjuguée', def: 'Pour $u - v$, son conjugué est $u + v$ ; leur produit vaut $u^2 - v^2$, ce qui supprime les radicaux.' },
       { term: 'Rendre rationnel un dénominateur', def: 'Transformer une fraction pour qu’aucune racine carrée ne figure plus au dénominateur.' }
     ],

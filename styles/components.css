@@ -5220,7 +5220,7 @@
 .cs-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 95;
+  z-index: 1200;
   background: rgba(6, 12, 30, 0.62);
   backdrop-filter: blur(2px);
 }
@@ -5272,12 +5272,15 @@
     top: 0;
     left: 0;
     bottom: 0;
-    width: min(290px, 84vw);
+    width: min(300px, 86vw);
     height: 100vh;
-    z-index: 100;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow-y: auto;
+    z-index: 1201;
     transform: translateX(-105%);
     transition: transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
-    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.42);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.48);
   }
 
   .class-sidebar.is-mobile-open {
@@ -5290,11 +5293,112 @@
 
   .cs-mobile-close-btn {
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
   }
 }
 
 body.cs-drawer-locked {
   overflow: hidden;
+  touch-action: none;
+}
+
+/* =========================================================
+   Responsive Mobile 375px–430px & Sécurité KaTeX (zéro coupure)
+   ========================================================= */
+.katex-display,
+.math-block {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.td-exercise-badge {
+  white-space: normal;
+  line-height: 1.45;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.td-exercise-badge .katex {
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 0.75rem;
+  }
+
+  .card,
+  .lesson-paper-sheet,
+  .td-paper,
+  .td-exercise-card,
+  .pedagogical-box,
+  .ar-sheet,
+  .exercise-card,
+  .subject-lesson-row,
+  .subject-part-group {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+
+  .card,
+  .lesson-paper-sheet,
+  .td-paper,
+  .ar-sheet,
+  .exercise-card {
+    padding: 0.9rem 0.85rem;
+  }
+
+  .td-exercise-card,
+  .pedagogical-box,
+  .subject-lesson-row {
+    padding: 0.8rem 0.75rem;
+  }
+
+  .lesson-paper-sheet p,
+  .lesson-paper-sheet li,
+  .card p,
+  .card li,
+  .td-question-line,
+  .exercise-line,
+  .subject-lesson-sub,
+  .subject-lesson-title {
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    max-width: 100%;
+  }
+
+  .lesson-paper-sheet ul,
+  .lesson-paper-sheet ol,
+  .card ul,
+  .card ol {
+    padding-left: 1.15rem;
+  }
+
+  .back-to-top-btn {
+    width: 38px;
+    height: 38px;
+    right: 0.65rem;
+    bottom: 4.85rem;
+    opacity: 0.88;
+  }
 }
 
 /* =========================================================

@@ -273,31 +273,34 @@ function formatPlainMath(escaped) {
 export function formatMathInline(text) {
   const raw = String(text ?? '');
   const escaped = escapeHtml(raw);
+  const decodeEntities = (expr) =>
+    expr
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'");
   const normalized = escaped
+    .replace(/\\\[([\s\S]+?)\\\]/g, (_, expr) => {
+      const katexHtml = tryRenderKatex(decodeEntities(expr), true);
+      return `<span class="math-block" role="math">${katexHtml || formatPlainMath(expr)}</span>`;
+    })
+    .replace(/\$\$([\s\S]+?)\$\$/g, (_, expr) => {
+      const katexHtml = tryRenderKatex(decodeEntities(expr), true);
+      return `<span class="math-block" role="math">${katexHtml || formatPlainMath(expr)}</span>`;
+    })
     .replace(/\\\((.+?)\\\)/g, (_, expr) => {
-      const rawExpr = expr
-        .replace(/&amp;/g, '&')
-        .replace(/&lt;/g, '<')
-        .replace(/&gt;/g, '>')
-        .replace(/&quot;/g, '"')
-        .replace(/&#39;/g, "'");
-      const katexHtml = tryRenderKatex(rawExpr, false);
+      const katexHtml = tryRenderKatex(decodeEntities(expr), false);
       return `<span class="math-inline">${katexHtml || formatPlainMath(expr)}</span>`;
     })
     .replace(/\$([^\s$][^$]*?[^\s$]|\S)\$/g, (_, expr) => {
-      const rawExpr = expr
-        .replace(/&amp;/g, '&')
-        .replace(/&lt;/g, '<')
-        .replace(/&gt;/g, '>')
-        .replace(/&quot;/g, '"')
-        .replace(/&#39;/g, "'");
-      const katexHtml = tryRenderKatex(rawExpr, false);
+      const katexHtml = tryRenderKatex(decodeEntities(expr), false);
       return `<span class="math-inline">${katexHtml || formatPlainMath(expr)}</span>`;
     });
-  if (!normalized.includes('class="math-inline"')) {
+  if (!normalized.includes('class="math-inline"') && !normalized.includes('class="math-block"')) {
     return formatPlainMath(normalized);
   }
-  return normalized.replace(/(^|<\/span>)([^<]+)(?=<span class="math-inline">|$)/g, (_, lead, chunk) => {
+  return normalized.replace(/(^|<\/span>)([^<]+)(?=<span class="math-(?:inline|block)"|$)/g, (_, lead, chunk) => {
     return `${lead}${formatPlainMath(chunk)}`;
   });
 }
@@ -362,4 +365,39 @@ export function formatExerciseContent(text) {
         .join('');
     })
     .join('');
+}
+
+const KATEX_AUTO_RENDER_OPTIONS = {
+  delimiters: [
+    { left: '$$', right: '$$', display: true },
+    { left: '\\[', right: '\\]', display: true },
+    { left: '$', right: '$', display: false },
+    { left: '\\(', right: '\\)', display: false }
+  ],
+  throwOnError: false,
+  strict: false,
+  ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+};
+
+/**
+ * Balaye un conteneur DOM après chaque rendu pour convertir toute expression
+ * LaTeX restante ($$...$$, \[...\], $...$, \(...\)) via KaTeX auto-render.
+ */
+export function renderAllMath(rootElement) {
+  if (typeof window === 'undefined' || !rootElement) return;
+  const run = () => {
+    if (typeof window.renderMathInElement === 'function') {
+      try {
+        window.renderMathInElement(rootElement, KATEX_AUTO_RENDER_OPTIONS);
+      } catch {
+        // ignore KaTeX auto-render edge error
+      }
+      return true;
+    }
+    return false;
+  };
+  if (!run()) {
+    // Si auto-render.min.js (defer) est encore en cours de chargement au 1er rendu
+    window.addEventListener('load', () => run(), { once: true });
+  }
 }

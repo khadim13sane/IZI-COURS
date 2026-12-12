@@ -43,7 +43,7 @@ function renderExerciseCardsHtml(exercises, startIdx, expandedSet) {
       const isExpanded = expandedSet.has(globalIdx);
       return `
         <article class="exercise-card" data-exercise-index="${globalIdx}">
-          <h3>${escapeHtml(formatExerciseHeading(ex, globalIdx))}</h3>
+          <h3>${formatMathInline(formatExerciseHeading(ex, globalIdx))}</h3>
           <div class="exercise-statement" style="margin-top:0.45rem;">${formatExerciseContent(ex.statement)}</div>
           <button
             type="button"

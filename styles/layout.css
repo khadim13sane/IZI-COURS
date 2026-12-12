@@ -18,6 +18,13 @@
   padding-block: 0.75rem;
 }
 
+@media (max-width: 768px) {
+  .header-inner {
+    gap: 0.4rem 0.55rem;
+    padding-block: 0.42rem;
+  }
+}
+
 .brand-link {
   display: inline-flex;
   align-items: center;

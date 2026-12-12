@@ -84,16 +84,23 @@ function renderPartHeader(letter, subjectLabel, classLabel, title, anchorId) {
   `;
 }
 
+function cleanExerciseTheme(ex) {
+  const raw = String(ex.theme || '').trim();
+  const stripped = raw.replace(/^Exercice\s*\d+\s*[:·\-–—]\s*/i, '').trim();
+  return stripped || raw;
+}
+
 function renderExerciseCard(ex, progress) {
   const adminBypass = isAdminBypassActive();
   const isDone = progress.completed.includes(Number(ex.num)) || adminBypass;
   const draft = progress.drafts?.[ex.num] || { text: '', onPaper: false, photoName: '' };
+  const themeClean = cleanExerciseTheme(ex);
 
   return `
     <article class="td-exercise-card ${isDone ? 'is-completed' : ''}" id="td-ex-${ex.num}" data-td-ex="${ex.num}">
       <div class="td-exercise-head">
         <span class="td-exercise-badge">
-          EXERCICE ${ex.num} · ${escapeHtml(ex.theme)} · <span aria-label="Niveau ${ex.difficulty} sur 3">${renderStarsHtml(ex.difficulty)}</span>${ex.bareme ? ` · ${escapeHtml(ex.bareme)}` : ''}
+          EXERCICE ${ex.num} · ${formatMathInline(themeClean)} · <span aria-label="Niveau ${ex.difficulty} sur 3">${renderStarsHtml(ex.difficulty)}</span>${ex.bareme ? ` · ${escapeHtml(ex.bareme)}` : ''}
         </span>
         <div class="cluster no-print">
           ${
@@ -109,7 +116,7 @@ function renderExerciseCard(ex, progress) {
       ${ex.context ? `<p class="td-exercise-context">${formatMathInline(ex.context)}</p>` : ''}
       <div class="td-exercise-questions">
         ${(ex.questions || [])
-          .map((q) => `<div class="td-question-line">${formatMathInline(q)}</div>`)
+          .map((q) => `<div class="td-question-line">${formatExerciseContent(q)}</div>`)
           .join('')}
       </div>
 
@@ -235,7 +242,7 @@ function renderSolutionCard(ex, progress) {
       <div class="td-exercise-head">
         <span class="td-solution-badge">
           ${renderIcon('unlock', { size: 13 })}
-          <span>CORRIGÉ EXERCICE ${ex.num} · ${escapeHtml(ex.theme)}</span>
+          <span>CORRIGÉ EXERCICE ${ex.num} · ${formatMathInline(cleanExerciseTheme(ex))}</span>
         </span>
         <a href="#td-ex-${ex.num}" class="btn btn-outline btn-sm td-jump-btn no-print" data-td-jump="td-ex-${ex.num}">
           Revenir à l’énoncé

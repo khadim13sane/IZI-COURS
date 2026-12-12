@@ -112,7 +112,7 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
           <span class="subject-lesson-num-badge" aria-hidden="true">${item.order}</span>
           <div class="subject-lesson-info">
             <div class="cluster" style="gap:0.45rem;">
-              <strong class="subject-lesson-title">${escapeHtml(item.title)}</strong>
+              <strong class="subject-lesson-title">${formatMathInline(item.title)}</strong>
               <span class="badge badge-indigo" style="font-size:0.74rem;">${escapeHtml(item.duration)}</span>
             </div>
             ${subtitle ? `<p class="subject-lesson-sub">${formatMathInline(subtitle)}</p>` : ''}
@@ -450,9 +450,6 @@ export function renderSubjectView(store, classId, subjectId) {
               ${renderIcon('share', { size: 15 })}
               <span>WhatsApp</span>
             </button>
-            <button type="button" id="subject-copy-link-btn" class="btn btn-outline btn-sm">
-              Copier le lien
-            </button>
           </div>
         </div>
 
@@ -544,7 +541,7 @@ export function renderSubjectView(store, classId, subjectId) {
                 Compétences clés du programme officiel de ${escapeHtml(cls.name)} en ${escapeHtml(subj.name)} :
               </p>
               <ul class="subject-skills-list">
-                ${skillsList.map((sk) => `<li>${escapeHtml(sk)}</li>`).join('')}
+                ${skillsList.map((sk) => `<li>${formatMathInline(sk)}</li>`).join('')}
               </ul>
               <a href="#/suivi" class="btn btn-outline btn-sm" style="margin-top:0.4rem;">Voir le tableau de suivi</a>
             </div>
@@ -568,18 +565,6 @@ export function bindSubjectView(container, store, classId, subjectId) {
       const url = typeof window !== 'undefined' ? window.location.href : '';
       const msg = `Programme de ${subj.name} (${cls.name}) sur Daraji : cours, exercices, TD et quiz gratuits. ${url}`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-    });
-
-    container.querySelector('#subject-copy-link-btn')?.addEventListener('click', () => {
-      const url = typeof window !== 'undefined' ? window.location.href : '';
-      if (navigator.clipboard?.writeText) {
-        navigator.clipboard.writeText(url).then(
-          () => showToast('Lien de la matière copié !'),
-          () => showToast('Lien prêt à être copié.')
-        );
-      } else {
-        showToast('Lien prêt à être copié.');
-      }
     });
   }
 

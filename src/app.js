@@ -1,4 +1,5 @@
 import { store } from './state/store.js';
+import { renderAllMath } from './utils/mathFormat.js';
 import { renderHeader, bindHeaderEvents, getActiveTheme, applyTheme } from './components/header.js';
 import { clearAnimatedHeadline } from './components/animatedHeadline.js';
 import { stopLessonAudio } from './components/lessonAudioPlayer.js';
@@ -378,6 +379,7 @@ function renderApp() {
   bindOnboardingModal(root, store, renderApp);
   bindAuthModal(root, store, renderApp);
   bindPassPaywallModal(root);
+  renderAllMath(root);
 
   root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
     el.addEventListener('click', (e) => {
