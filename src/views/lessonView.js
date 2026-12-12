@@ -3,7 +3,6 @@ import { renderCalloutBox } from '../components/calloutBox.js';
 import { renderPedagogicalBox } from '../components/pedagogicalBox.js';
 import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
 import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
-import { renderLessonAudioPlayer, bindLessonAudioPlayer } from '../components/lessonAudioPlayer.js';
 import { renderDiagram } from '../components/diagrams.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
@@ -670,8 +669,6 @@ export function renderLessonView(store, lessonId) {
               </div>
             </header>
 
-            ${renderLessonAudioPlayer(lesson)}
-
             ${
               lesson.videoSummary
                 ? `<div class="callout callout-exemple" style="margin-top:1.25rem;">
@@ -889,7 +886,6 @@ export function bindLessonView(container, store, lessonId) {
 
   bindQuizWidget(container, lesson, store);
   bindFlashcardsWidget(container, lesson, store);
-  bindLessonAudioPlayer(container, lesson);
 
   container.querySelectorAll('[data-toc-target]').forEach((link) => {
     link.addEventListener('click', (e) => {

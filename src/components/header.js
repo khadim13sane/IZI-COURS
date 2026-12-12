@@ -4,28 +4,29 @@ import { getCurrentUser } from '../lib/supabase.js';
 import { openAuthModal } from './authModal.js';
 import { renderBrandLogo } from './brandLogo.js';
 
+const THEME_STORAGE_KEY = 'daraji:theme:v2';
+
 export function getActiveTheme() {
   try {
-    const saved = localStorage.getItem('daraji:theme');
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
     if (saved === 'dark' || saved === 'light') return saved;
   } catch {
     // ignore storage errors
   }
-  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
-    return 'dark';
-  }
   return 'light';
 }
 
-export function applyTheme(theme) {
+export function applyTheme(theme, { persist = true } = {}) {
   const next = theme === 'dark' ? 'dark' : 'light';
   if (typeof document !== 'undefined') {
     document.documentElement.dataset.theme = next;
   }
-  try {
-    localStorage.setItem('daraji:theme', next);
-  } catch {
-    // ignore storage errors
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      // ignore storage errors
+    }
   }
   return next;
 }

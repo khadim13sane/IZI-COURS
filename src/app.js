@@ -409,7 +409,7 @@ function bootApp() {
   if (window.location.pathname === '/admin' && !window.location.hash) {
     window.history.replaceState(null, '', '/#/admin');
   }
-  applyTheme(getActiveTheme());
+  applyTheme(getActiveTheme(), { persist: false });
   document.documentElement.dataset.dataSaver = store.getState().dataSaver ? '1' : '0';
   registerOfflineWorker((online) => {
     isOnline = online;
