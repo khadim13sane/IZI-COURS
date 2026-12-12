@@ -202,12 +202,13 @@ const ANNALES_2025 = [
   }
 ];
 
-export const ANNALES_PAPERS = [
+const RAW_ANNALES = [
   ...MODULAR_ANNALES,
-  ...ANNALES_2025,
-  ...ANNALES_BFEM_ARCHIVE,
+  ...ANNALES_2025.filter((p) => p.id !== 'bfem-maths-2025-entrainement'),
   ...ANNALES_BFEM_PC_ARCHIVE,
   ...ANNALES_BFEM_FR_ARCHIVE,
   ...ANNALES_BAC_ARCHIVE,
   ...ANNALES_BAC_PC_ARCHIVE
-].map(normalizeAnnalePaper);
+];
+
+export const ANNALES_PAPERS = RAW_ANNALES.map(normalizeAnnalePaper);
