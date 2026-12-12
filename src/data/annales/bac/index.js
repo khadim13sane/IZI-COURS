@@ -11,6 +11,8 @@ import { BAC_S2_MATHS_PAPERS } from './bac-s2-maths-2025-2020.js';
 import { BAC_S1_MATHS_ARCHIVE } from './bac-s1-maths-2024-2020.js';
 import { BAC_S2_PC_PAPERS } from './bac-s2-pc-2025-2020.js';
 import { BAC_S1_PC_PAPERS } from './bac-s1-pc-2025-2020.js';
+import { BAC_S2_SVT_ARCHIVE } from './bac-s2-svt-2024-2020.js';
+import { BAC_S1_SVT_PAPERS } from './bac-s1-svt-2025-2020.js';
 
 export const BAC_S1_MATHS_2025 = {
   id: 'bac-s1-maths-2025-officiel',
@@ -704,6 +706,8 @@ export const BAC_STRUCTURED_PAPERS = [
   ...BAC_S2_PC_PAPERS,
   ...BAC_S1_PC_PAPERS,
   BAC_S2_SVT_2025,
+  ...BAC_S2_SVT_ARCHIVE,
+  ...BAC_S1_SVT_PAPERS,
   BAC_PHILO_2025,
   BAC_L_HG_2025,
   BAC_ANGLAIS_2025,
