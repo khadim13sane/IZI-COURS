@@ -9,6 +9,8 @@
 import { BFEM_MATHS_2025 } from '../bfem-maths-2025.js';
 import { BFEM_MATHS_2024, BFEM_MATHS_2023, BFEM_MATHS_2022 } from './bfem-maths-2024-2022.js';
 import { BFEM_MATHS_2021, BFEM_MATHS_2020 } from './bfem-maths-2021-2020.js';
+import { BFEM_PC_2025, BFEM_PC_2024, BFEM_PC_2023 } from './bfem-pc-2025-2023.js';
+import { BFEM_PC_2022, BFEM_PC_2021, BFEM_PC_2020 } from './bfem-pc-2022-2020.js';
 
 export const BFEM_SVT_2025 = {
   id: 'bfem-svt-2025-officiel',
@@ -363,6 +365,12 @@ export const BFEM_STRUCTURED_PAPERS = [
   BFEM_MATHS_2022,
   BFEM_MATHS_2021,
   BFEM_MATHS_2020,
+  BFEM_PC_2025,
+  BFEM_PC_2024,
+  BFEM_PC_2023,
+  BFEM_PC_2022,
+  BFEM_PC_2021,
+  BFEM_PC_2020,
   BFEM_SVT_2025,
   BFEM_HG_2025,
   BFEM_ANGLAIS_2025
