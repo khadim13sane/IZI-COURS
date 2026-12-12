@@ -13,6 +13,8 @@ import { BFEM_PC_2025, BFEM_PC_2024, BFEM_PC_2023 } from './bfem-pc-2025-2023.js
 import { BFEM_PC_2022, BFEM_PC_2021, BFEM_PC_2020 } from './bfem-pc-2022-2020.js';
 import { BFEM_SVT_2024, BFEM_SVT_2023, BFEM_SVT_2022 } from './bfem-svt-2024-2022.js';
 import { BFEM_SVT_2021, BFEM_SVT_2020 } from './bfem-svt-2021-2020.js';
+import { BFEM_FR_2025, BFEM_FR_2024, BFEM_FR_2023 } from './bfem-fr-2025-2023.js';
+import { BFEM_FR_2022, BFEM_FR_2021, BFEM_FR_2020 } from './bfem-fr-2022-2020.js';
 
 export const BFEM_SVT_2025 = {
   id: 'bfem-svt-2025-officiel',
@@ -379,6 +381,12 @@ export const BFEM_STRUCTURED_PAPERS = [
   BFEM_SVT_2022,
   BFEM_SVT_2021,
   BFEM_SVT_2020,
+  BFEM_FR_2025,
+  BFEM_FR_2024,
+  BFEM_FR_2023,
+  BFEM_FR_2022,
+  BFEM_FR_2021,
+  BFEM_FR_2020,
   BFEM_HG_2025,
   BFEM_ANGLAIS_2025
 ];

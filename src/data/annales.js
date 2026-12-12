@@ -205,7 +205,6 @@ const ANNALES_2025 = [
 const RAW_ANNALES = [
   ...MODULAR_ANNALES,
   ...ANNALES_2025.filter((p) => p.id !== 'bfem-maths-2025-entrainement' && p.id !== 'bfem-pc-2025-entrainement'),
-  ...ANNALES_BFEM_FR_ARCHIVE,
   ...ANNALES_BAC_ARCHIVE,
   ...ANNALES_BAC_PC_ARCHIVE
 ];
