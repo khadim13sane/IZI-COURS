@@ -13,6 +13,8 @@ import { BAC_S2_PC_PAPERS } from './bac-s2-pc-2025-2020.js';
 import { BAC_S1_PC_PAPERS } from './bac-s1-pc-2025-2020.js';
 import { BAC_S2_SVT_ARCHIVE } from './bac-s2-svt-2024-2020.js';
 import { BAC_S1_SVT_PAPERS } from './bac-s1-svt-2025-2020.js';
+import { BAC_S_TRONC_LETTRES } from './bac-s-tronc-lettres-2025-2023.js';
+import { BAC_S_TRONC_ANGLAIS } from './bac-s-tronc-anglais-2025-2023.js';
 
 export const BAC_S1_MATHS_2025 = {
   id: 'bac-s1-maths-2025-officiel',
@@ -192,12 +194,12 @@ export const BAC_PHILO_2025 = {
   subjectSlug: 'philosophie',
   subjectLabel: 'Philosophie',
   typeEpreuve: 'lettres_sh',
-  series: 'Terminale L1 / L2 / S1 / S2 / G',
-  seriesCodes: ['L1', 'L2', 'S1', 'S2', 'G'],
+  series: 'Terminale L1 / L2',
+  seriesCodes: ['L1', 'L2'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
   statusLabel: 'Sujet officiel · Corrigé détaillé',
-  title: 'Annales du BAC — Philosophie · Session 2025',
+  title: 'Annales du BAC L1/L2 — Philosophie · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
   coefficient: 6,
@@ -553,12 +555,12 @@ export const BAC_ANGLAIS_2025 = {
   subjectSlug: 'anglais',
   subjectLabel: 'Anglais',
   typeEpreuve: 'langues',
-  series: 'Terminale L1 / L2 / S2',
-  seriesCodes: ['L1', 'L2', 'S2'],
+  series: 'Terminale L1 / L2',
+  seriesCodes: ['L1', 'L2'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
   statusLabel: 'Sujet officiel · Corrigé détaillé',
-  title: 'Annales du BAC — Anglais (LV1) · Session 2025',
+  title: 'Annales du BAC L1/L2 — Anglais (LV1) · Session 2025',
   durationMinutes: 180,
   durationLabel: '3 h 00',
   coefficient: 4,
@@ -708,6 +710,8 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_S2_SVT_2025,
   ...BAC_S2_SVT_ARCHIVE,
   ...BAC_S1_SVT_PAPERS,
+  ...BAC_S_TRONC_LETTRES,
+  ...BAC_S_TRONC_ANGLAIS,
   BAC_PHILO_2025,
   BAC_L_HG_2025,
   BAC_ANGLAIS_2025,
