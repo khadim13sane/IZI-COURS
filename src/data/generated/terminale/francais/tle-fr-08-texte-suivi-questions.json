@@ -1,0 +1,238 @@
+{
+  "id": "tle-fr-08-texte-suivi-questions",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Le texte suivi de questions",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Répondre avec précision et en phrases rédigées aux questions de compréhension",
+    "Expliquer le sens d un mot ou d une expression selon son contexte précis",
+    "Rédiger une réponse argumentée claire à la question de réflexion finale"
+  ],
+  "prerequis": [
+    "Maîtrise des techniques de lecture méthodique et analytique",
+    "Connaissance des grands mouvements littéraires et des enjeux de civilisation",
+    "Aptitude à la rédaction de paragraphes argumentés"
+  ],
+  "sections": [
+    {
+      "titre": "1. Approche globale et analyse des questions de compréhension",
+      "explication_complete": [
+        "L épreuve du texte suivi de questions constitue la première partie de l examen du baccalauréat en français. Elle évalue l aptitude du candidat à lire attentivement un texte littéraire ou argumentatif, à en saisir la structure et à restituer les informations textuelles avec rigueur et concision.",
+        "La première étape indispensable avant toute rédaction consiste en une lecture active et stratifiée du texte support. Cette lecture doit être doublée d un survol attentif du questionnaire afin d identifier les grands axes d évaluation : repérage d informations explicites, analyse implicite et interprétation contextuelle."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La stratégie des trois lectures",
+          "contenu": "Effectuez une première lecture rapide pour saisir le thème général et la tonalité. Procédez à une deuxième lecture minutieuse crayon en main pour souligner les connecteurs logiques, les champs lexicaux dominants et les articulations du texte. Enfin, lisez l ensemble des questions pour relier chaque interrogation à une portion précise du corpus textuel."
+        },
+        {
+          "type": "REGLE",
+          "titre": "L exigence de la rédaction complète",
+          "contenu": "Il est strictement proscrit de répondre aux questions sous forme de notes, de tirets ou de phrases nominales tronquées, sauf mention explicite contraire. Chaque réponse doit constituer un énoncé syntaxiquement autonome, reprenant les termes de la question pour ancrer le propos."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. L analyse lexicale et sémantique en contexte",
+      "explication_complete": [
+        "L une des difficultés majeures de cette épreuve réside dans l explication de mots ou d expressions. Le correcteur n attend pas une définition de dictionnaire abstraite ou décontextualisée, mais bien la mise en lumière de la valeur sémique que revêt le terme à l intérieur précis du texte proposé.",
+        "Pour réussir cette sous-épreuve, le candidat doit observer la nature grammaticale du mot, son étymologie apparente si elle éclaire son sens, mais surtout son voisinage syntaxique et sémantique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Traitement d un terme polysémique",
+          "contenu": "Face à l expression 'cette liberté pesante' extraite d un réquisitoire contre l exil, il convient d expliquer que le qualificatif 'pesante' ne relève pas de la masse physique, mais métaphorique, traduisant le fardeau psychologique et la responsabilité morale qu implique l affranchissement des traditions.",
+          "conclusion": "L explication contextuelle prime toujours sur le sens premier du dictionnaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les pièges du contresens sémantique",
+          "contenu": "Ne confondez jamais le sens dénoté d un mot avec sa connotation littéraire dans le texte. Un terme apparemment neutre peut se charger d une ironie mordante ou d une gravité pathétique selon le projet de l auteur."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La question de réflexion finale et l argumentation",
+      "explication_complete": [
+        "Couronnement de l exercice, la question de réflexion invite le candidat à prendre position par rapport à une problématique soulevée par le texte. Elle exige une mini-dissertation condensée comportant une introduction partielle, un développement argumenté illustré par des exemples précis et une conclusion synthétique.",
+        "La pertinence des arguments doit s appuyer sur la culture littéraire, historique et philosophique acquise tout au long du cycle secondaire, tout en maintenant un lien constant avec le texte d origine."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure de la réponse argumentée",
+          "contenu": "La réponse doit s articuler en trois mouvements : 1) Affirmation de la thèse ou de la position adoptée. 2) Justification par des arguments logiques étayés d exemples culturels ou textuels. 3) Bilan intermédiaire confirmant la portée de la réflexion."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Soigner la présentation, la correction linguistique et la gestion du temps",
+      "explication_complete": [
+        "La qualité intrinséque d une copie s évalue également à l aune de sa présentation matérielle et de sa correction grammaticale et orthographique. Un devoir truffé de ratures, manquant d alinéas ou présentant des fautes d accord rédhibitoires perd de sa force persuasive.",
+        "La gestion du temps est un facteur clé de réussite : il est conseillé de consacrer un quart du temps imparti à la lecture et au brouillon, et le reste à la rédaction soignée et à la relecture minutieuse."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Le chronogramme de l épreuve",
+          "contenu": "Sur une durée globale de deux heures, prévoyez 30 minutes pour l analyse du texte et la formulation des réponses au brouillon, 1 heure et 15 minutes pour la rédaction propre sur la copie, et 15 minutes indispensables pour la relecture orthographique."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérage des informations explicites et reformulation",
+      "enonce": "À partir d un extrait d œuvre sénégalaise abordant l exode rural vers Dakar, relevez les trois causes économiques majeures mentionnées par l auteur et reformulez-les en une seule phrase rédigée.",
+      "corrige_etapes": [
+        "Étape 1 : Localiser dans le texte les paragraphes traitant des motivations du départ des campagnes.",
+        "Étape 2 : Extraire les éléments bruts : la récurrence des sécheresses, la paupérisation des sols agricoles et l illusion d un eldorado urbain.",
+        "Étape 3 : Rédiger la réponse en assemblant ces éléments sous une forme synthétique et correcte : 'Les causes économiques du départ résident dans la dégradation des conditions agraires due aux aléas climatiques, l effondrement des revenus ruraux et l attrait exercé par le miroir aux alouettes de la capitale.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Explication de texte et contextualisation lexicale",
+      "enonce": "Dans un texte argumentatif, l auteur qualifie l engagement intellectuel de 'sacerdoce incommodant'. Expliquez cette expression en tenant compte du contexte de contestation politique à Saint-Louis.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le terme 'sacerdoce' en dégageant l idée de don de soi, de mission sacrée et de sacrifice au service d une communauté.",
+        "Étape 2 : Analyser l adjectif 'incommodant' qui renvoie à la gêne, aux tracasseries policières et aux persécutions subies par l opposant politique.",
+        "Étape 3 : Synthétiser l ensemble : l expression désigne la mission exigeante et douloureuse de l intellectuel qui choisit de dire la vérité au pouvoir au péril de sa tranquillité personnelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Rédaction d une réponse argumentée sur la tradition et la modernité",
+      "enonce": "Face au dilemme de la déculturation évoqué dans le corpus textuel, rédigez une réponse argumentative d une quinzaine de lignes démontrant si la jeunesse africaine peut concilier héritage culturel et exigences technologiques mondiales.",
+      "corrige_etapes": [
+        "Étape 1 : Poser clairement la problématique de la double appartenance de la jeunesse entre enracinement et ouverture.",
+        "Étape 2 : Avancer l argument selon lequel les technologies de l information ne détruisent pas l identité si elles sont domestiquées par les valeurs de solidarité et de sagesse ancestrale.",
+        "Étape 3 : Conclure en affirmant que la modernité réussie est une synthèse originale et non une aliénation mimétique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Épreuve complète de synthèse et de réflexion",
+      "enonce": "Traitez le sujet type bac portant sur un texte engagé : après avoir identifié la thèse principale de l auteur, expliquez le champ lexical de la souffrance et rédigez un paragraphe argumenté sur la légitimité de l art engagé en Afrique.",
+      "corrige_etapes": [
+        "Étape 1 : Restitution fidèle de la thèse centrale par une citation courte et encadrée.",
+        "Étape 2 : Relevé rigoureux des termes pathétiques et analyse de leur impact émotionnel sur le lecteur.",
+        "Étape 3 : Rédaction de la réflexion finale en articulant l art à la fonction sociale de veille citoyenne."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle doit être la forme générale d une réponse à une question de compréhension ?",
+      "options": [
+        "Une liste de mots clés",
+        "Une phrase nominale courte",
+        "Une phrase rédigée syntaxiquement complète",
+        "Un résumé global sans ponctuation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les correcteurs exigent des phrases rédigées et complètes qui reprennent les termes de la question."
+    },
+    {
+      "question": "Comment doit-on expliquer un mot selon son contexte ?",
+      "options": [
+        "En recopiant la première définition du dictionnaire",
+        "En analysant sa valeur précise et sa fonction dans le texte étudié",
+        "En inventant un sens métaphorique personnel",
+        "En ignorant la nature grammaticale du mot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le contexte prime : le mot prend sa signification pleine en fonction de son environnement textuel."
+    },
+    {
+      "question": "Que doit contenir principalement la question de réflexion finale ?",
+      "options": [
+        "Un simple avis personnel sans argumentation",
+        "Une redite du texte d origine",
+        "Une mini-dissertation structurée avec thèse, arguments et exemples",
+        "Une biographie détaillée de l auteur"
+      ],
+      "correctIndex": 2,
+      "explanation": "La question de réflexion évalue l aptitude à argumenter de manière méthodique et structurée."
+    },
+    {
+      "question": "Quel est le principal piège à éviter lors de la lecture du texte support ?",
+      "options": [
+        "La lecture active et sélective",
+        "La lecture superficielle menant à des contresens",
+        "Le repérage des connecteurs logiques",
+        "L observation de la structure des paragraphes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une lecture superficielle conduit inévitablement à des erreurs d interprétation lors du traitement des questions."
+    },
+    {
+      "question": "Quelle est la durée conseillée pour la relecture à la fin de l épreuve ?",
+      "options": [
+        "Aucune minute",
+        "Une heure entière",
+        "Environ 10 à 15 minutes",
+        "La moitié du temps global"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un quart d heure de relecture permet de corriger les fautes d orthographe et d inattention."
+    }
+  ],
+  "fiche_memo": [
+    "Toujours lire le questionnaire avant d entamer la seconde lecture approfondie du texte.",
+    "Bannir les réponses sous forme de tirets ou de notes de brouillon.",
+    "Justifier toute explication de mot par des indices précis prélevés dans le texte.",
+    "Structurer la question de réflexion en trois temps : affirmation, argumentation, conclusion.",
+    "Soigner l écriture, la présentation et veiller à l absence de ratures excessives.",
+    "Gérer rigoureusement son temps entre l analyse, la rédaction et la relecture finale."
+  ],
+  "lexique": [
+    {
+      "terme": "Explicite",
+      "definition": "Qui est clairement exprimé et formulé de manière manifeste dans le texte."
+    },
+    {
+      "terme": "Implicite",
+      "definition": "Ce qui est suggéré ou sous-entendu sans être formellement dit."
+    },
+    {
+      "terme": "Contexte",
+      "definition": "Ensemble des éléments environnants (linguistiques ou historiques) qui éclairent le sens d un énoncé."
+    },
+    {
+      "terme": "Argumentation",
+      "definition": "Ensemble de raisons et d arguments ordonnés pour convaincre ou persuader un auditoire ou un lecteur."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble de mots qui, dans un texte, se rapportent à une même idée ou à un même thème."
+    },
+    {
+      "terme": "Synthèse",
+      "definition": "Opération intellectuelle consistant à rassembler des éléments divers en un tout cohérent et concis."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Méthodologie approfondie de l épreuve du texte suivi de questions en classe de terminale littéraire et scientifique."
+}

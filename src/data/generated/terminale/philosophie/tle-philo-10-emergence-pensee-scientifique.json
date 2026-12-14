@@ -1,0 +1,250 @@
+{
+  "id": "tle-philo-10-emergence-pensee-scientifique",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "L’émergence de la pensée scientifique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Comprendre la notion d'obstacle et de rupture épistémologique selon Gaston Bachelard",
+    "Expliquer la révolution scientifique moderne à travers la mathématisation et l'expérimentation",
+    "Analyser la falsifiabilité comme critère de scientificité selon Karl Popper",
+    "Distinguer la démarche hypothético-déductive du dogmatisme empiriste"
+  ],
+  "prerequis": [
+    "Notion de vérité et de certitude",
+    "Distinction entre doxa (opinion) et épistémè (science)",
+    "Rôle de la raison et des sens dans la connaissance"
+  ],
+  "sections": [
+    {
+      "titre": "1. Rupture avec le sens commun et révolution galiléenne",
+      "explication_complete": [
+        "L'émergence de la pensée scientifique ne constitue pas le prolongement naturel ou l'affinage progressif de la connaissance empirique ordinaire. Bien au contraire, elle suppose une rupture radicale avec ce que Gaston Bachelard nomme le 'sens commun' ou la 'connaissance première'. Le sens commun est tissé d'intuitions immédiates, d'images utilitaires et de préjugés ancrés dans la perception sensible. Pour Bachelard, 'l'esprit scientifique doit se constituer contre la nature, contre le désir d'image, contre le fait coloré et immédiat'. C'est dire que la science commence là où l'évidence sensible est récusée et mise en question.",
+        "Historiquement, cette rupture s'incarne dans la révolution galiléenne au XVIIe siècle, qui bascule la vision du monde d'un cosmos clos et qualitatif (aristotélicien) à un univers infini, géométrisé et mécaniste. Galilée énonce cette idée fondamentale selon laquelle 'le grand livre de la nature est écrit en langue mathématique'. Dès lors, expliquer un phénomène ne consiste plus à chercher une essence ou une finalité cachée, mais à traduire les relations physiques en équations rigoureuses. La chute des corps, par exemple, n'est plus comprise par la tendance naturelle des objets lourds à rejoindre le centre de la terre, mais par une loi cinématique précise reliant l'espace parcouru au carré du temps écoulé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La rupture épistémologique",
+          "contenu": "La science ne progresse pas par accumulation linéaire de savoirs, mais par rectifications successives et ruptures avec les évidences premières."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser un texte épistémologique",
+          "contenu": "Identifier la thèse adverse (le sens commun ou l'empirisme naif), repérer le moment de la rupture (le concept ou l'instrument) et expliciter la nouvelle rationalité mise en place."
+        }
+      ],
+      "formules": [
+        "e = 1/2 g t^2 (Loi de la chute des corps de Galilée)"
+      ]
+    },
+    {
+      "titre": "2. Mathématisation et expérimentation moderne",
+      "explication_complete": [
+        "La science moderne ne se réduit ni à la pure spéculation abstraite coupée du réel, ni à l'enregistrement passif des faits par les sens. Elle articule indissociablement la raison mathématique et l'expérimentation méthodique. L'expérience scientifique, contrairement à l'observation quotidienne, est toujours une 'question posée à la nature' façonnée et guidée par la théorie. Comme l'affirme Kant dans la préface de la Critique de la raison pure, 'la raison ne voit que ce qu'elle produit selon ses propres plans' et elle doit contraindre la nature à répondre à ses questions.",
+        "Cette démarche implique un va-et-vient constant entre le concept et le fait. Le savant élabore un modèle hypothétique formalisé mathématiquement, puis il construit un dispositif expérimental pour tester la validité de ce modèle. L'instrument de mesure prolonge et corrige l'organe sensoriel. Ainsi, à l'Université Cheikh Anta Diop de Dakar ou dans les grands laboratoires internationaux, la recherche physique ou biomédicale moderne montre que le fait scientifique est toujours construit, objectivé et mesuré par le truchement de la technique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le thermomètre et la température",
+          "contenu": "La sensation chaude ou froide est subjective. L'utilisation du thermomètre représente une objectivation scientifique de la chaleur par une échelle mathématique conventionnelle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre observation et expérimentation",
+          "contenu": "Observer consiste à regarder passivement ce qui se passe. Expérimenter, c'est provoquer artificiellement un phénomène pour isoler des variables et tester une hypothèse."
+        }
+      ]
+    },
+    {
+      "titre": "3. Falsifiabilité et progrès scientifique selon Karl Popper",
+      "explication_complete": [
+        "L'un des problèmes majeurs de l'épistémologie contemporaine est le critère de démarcation entre la science et la pseudo-science (ou la métaphysique). Longtemps, le positivisme logique a soutenu qu'une proposition est scientifique si elle peut être vérifiée par l'expérience (principe de vérification). Karl Popper s'oppose radicalement à cette conception en montrant qu'aucune accumulation d'observations ne peut logiquement prouver la vérité définitive d'une loi universelle (problème de l'induction).",
+        "Pour Popper, le véritable critère de scientificité est la falsifiabilité (ou réfutabilité). Une théorie est scientifique non pas si elle peut être vérifiée à l'infini, mais si elle formule des prévisions audacieuses qui s'exposent au risque d'être contredites par les faits. Si un test empirique contredit la théorie, celle-ci est falsifiée et doit être abandonnée ou amendée. Le progrès scientifique réside donc dans ce processus d'élimination des erreurs : la science progresse par conjectures et réfutations, s'approchant de la vérité sans jamais pouvoir affirmer dogmatiquement qu'elle la détient de manière absolue."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le critère de Popper",
+          "contenu": "Une théorie qui ne peut être réfutée par aucune observation concevable n'est pas scientifique. La non-réfutable n'est pas vraie, elle est vide de contenu empirique."
+        }
+      ]
+    },
+    {
+      "titre": "4. La démarche hypothético-déductive",
+      "explication_complete": [
+        "La science contemporaine utilise principalement la méthode hypothético-déductive. Contrairement à l'induction baconienne qui prétendait induire des lois générales à partir de l'accumulation pure des faits, la méthode hypothético-déductive part de l'esprit pour aller vers le réel. Le chercheur face à un problème formule une hypothèse théorique, en déduit logiquement des conséquences observables, puis soumet ces dernières à l'épreuve de l'expérimentation.",
+        "Cette démarche montre la suprématie de la créativité rationnelle dans la science. Les concepts fondamentaux de la physique moderne (les courbures de l'espace-temps d'Einstein, les quanta de Planck) ne découlent d'aucune observation sensible immédiate ; ils sont des créations de l'esprit humain validées par leur fécondité explicative et prédictive. La science apparaît ainsi comme une œuvre de la raison humaine en dialogue rigoureux avec l'expérience."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les étapes de la démarche hypothético-déductive",
+          "contenu": "1. Position du problème. 2. Formulation de l'hypothèse. 3. Déduction des conséquences. 4. Test expérimental et conclusion."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "La distinction entre opinion et science",
+      "enonce": "Un agriculteur de la région de Thiès affirme que la pluie dépend des offrandes faites aux génies de la terre. Un agronome soutient que la pluie est le résultat de phénomènes météorologiques mesurables (pression, évaporation, masses d'air). Analysez cette situation à la lumière de la notion de rupture épistémologique.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier le discours de l'agriculteur comme relevant du sens commun, de la croyance ou de la doxa, fondé sur des explications causales magico-religieuses.",
+        "Étape 2 : Identifier le discours de l'agronome comme relevant de la pensée scientifique, qui cherche des relations universelles et mesurables.",
+        "Étape 3 : Montrer que passer de la première explication à la seconde exige une rupture épistémologique, c'est-à-dire l'abandon des représentations imaginaires au profit de concepts physiques et rationnels."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'induction et ses limites selon Popper",
+      "enonce": "On observe à Dakar que le soleil s'est levé à l'est chaque jour depuis des millénaires. Peut-on en déduire avec une certitude absolue qu'il se lèvera encore demain ? Discutez cette question en vous appuyant sur la critique poppérienne de l'induction.",
+      "corrige_etapes": [
+        "Étape 1 : Définir l'induction comme le procédé logique consistant à généraliser à partir d'un nombre fini d'observations particulières.",
+        "Étape 2 : Exposer la limite logique de l'induction : le nombre d'observations passées, aussi grand soit-il, ne garantit pas logiquement l'occurrence future.",
+        "Étape 3 : Conclure avec Karl Popper que la science ne repose pas sur la certitude inductive, mais sur des hypothèses falsifiables constamment soumises à l'épreuve."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Sujet : 'La science moderne détruit-elle le mystère de la nature ou en révèle-t-elle la véritable rationalité ?' Rédigez le plan détaillé de cette dissertation.",
+      "corrige_etapes": [
+        "Étape 1 : Introduction amenant le sujet par la désacralisation de la nature opérée par Galilée et Descartes, posant le problème de la valeur de la science et annonçant le plan.",
+        "Étape 2 : Première partie : La science comme démystification. Elle chasse les esprits et les finalités cachées pour objectiver le réel en quantités mesurables.",
+        "Étape 3 : Deuxième partie : La science ne détruit pas le mystère, elle le déplace et l'approfondit. Plus la science progresse, plus elle découvre la complexité abyssale de l'univers (physique quantique, astrophysique).",
+        "Étape 4 : Troisième partie : Synthèse montrant que le véritable émerveillement scientifique n'est plus contemplatif et passif, mais intellectuel et actif face à l'intelligibilité du monde.",
+        "Étape 5 : Conclusion résumant l'argumentation et ouvrant sur la responsabilité éthique du scientifique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Falsifiabilité d'une théorie",
+      "enonce": "Soit l'énoncé suivant : 'Tous les cygnes sont blancs'. S'agit-il d'un énoncé scientifique au sens de Karl Popper ? Justifiez votre réponse.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le critère de la falsifiabilité de Popper.",
+        "Étape 2 : Examiner si l'énoncé peut être réfuté : l'observation d'un seul cygne noir suffit logiquement à falsifier l'énoncé universel.",
+        "Étape 3 : Conclure que l'énoncé est bien falsifiable et donc scientifiquement recevable, contrairement à une affirmation métaphorique ou dogmatique improuvable."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel philosophe a introduit le concept de rupture épistémologique ?",
+      "options": [
+        "René Descartes",
+        "Gaston Bachelard",
+        "Auguste Comte",
+        "Karl Popper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gaston Bachelard est l'auteur qui théorise la notion de rupture et d'obstacle épistémologique dans la formation de l'esprit scientifique."
+    },
+    {
+      "question": "Selon Galilée, dans quelle langue est écrit le grand livre de la nature ?",
+      "options": [
+        "En langue latine",
+        "En langue mathématique",
+        "En langue poétique",
+        "En langue théologique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Galilée affirme célèbrement que la nature est écrite en langue mathématique, marquant la naissance de la physique moderne."
+    },
+    {
+      "question": "Quel est le critère de scientificité d'une théorie selon Karl Popper ?",
+      "options": [
+        "Sa vérifiabilité absolue",
+        "Son utilité technique",
+        "Sa falsifiabilité (ou réfutabilité)",
+        "Son accord avec le sens commun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour Popper, une théorie est scientifique si elle formule des risques d'être réfutée par l'expérience."
+    },
+    {
+      "question": "Qu'est-ce qu'un obstacle épistémologique selon Bachelard ?",
+      "options": [
+        "Un manque de financement pour la recherche",
+        "Une habitude psychologique ou une évidence sensible qui entrave la pensée scientifique",
+        "Une interdiction religieuse de faire de la science",
+        "Un problème mathématique irrésolu"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'obstacle épistémologique est interne à la pensée ; il s'agit des connaissances premières et des images qui bloquent l'accès à l'esprit scientifique."
+    },
+    {
+      "question": "La méthode hypothético-déductive commence par :",
+      "options": [
+        "L'accumulation passive de faits",
+        "L'observation pure sans idée préconçue",
+        "La formulation d'une hypothèse explicative",
+        "La vérification universelle"
+      ],
+      "correctIndex": 2,
+      "explanation": "La démarche hypothético-déductive part de l'hypothèse conçue par la raison avant d'en tester les conséquences dans l'expérience."
+    },
+    {
+      "question": "Pourquoi l'induction pure est-elle critiquée en épistémologie ?",
+      "options": [
+        "Parce qu'elle est trop mathématique",
+        "Parce qu'aucun nombre d'observations ne garantit logiquement une vérité universelle future",
+        "Parce qu'elle refuse toute expérience",
+        "Parce qu'elle a été inventée par les Anciens"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est le problème logique de l'induction : voir 1000 cygnes blancs ne prouve pas logiquement que le 1001e ne sera pas noir."
+    }
+  ],
+  "fiche_memo": [
+    "La science se constitue contre le sens commun par une rupture épistémologique (Gaston Bachelard).",
+    "Galilée opère la mathématisation de la nature : le livre de l'univers est écrit en géométrie.",
+    "L'expérimentation scientifique est une question méthodique posée à la nature guidée par la théorie (Kant).",
+    "Karl Popper introduit la falsifiabilité comme critère distinctif entre science et pseudo-science.",
+    "La démarche hypothético-déductive articule l'invention rationnelle et le contrôle empirique.",
+    "Le progrès scientifique n'est pas une accumulation linéaire mais un processus de rectifications d'erreurs."
+  ],
+  "lexique": [
+    {
+      "terme": "Épistémologie",
+      "definition": "Étude critique des sciences, de leurs méthodes, de leurs principes et de leur valeur de vérité."
+    },
+    {
+      "terme": "Rupture épistémologique",
+      "definition": "Coupure radicale entre la connaissance première (sens commun) et la connaissance scientifique."
+    },
+    {
+      "terme": "Falsifiabilité",
+      "definition": "Caractère d'une théorie qui peut être soumise à des tests empiriques capables de la réfuter."
+    },
+    {
+      "terme": "Induction",
+      "definition": "Opération logique qui consiste à passer des faits particuliers à une loi générale."
+    },
+    {
+      "terme": "Déduction",
+      "definition": "Opération logique par laquelle on tire d'une ou plusieurs propositions (prémisses) une conclusion nécessaire."
+    },
+    {
+      "terme": "Sens commun",
+      "definition": "Ensemble des opinions, croyances et évidences partagées spontanément par tous avant l'examen critique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel de Philosophie Terminale",
+  "resume_court": "Étude approfondie de l'émergence de la science moderne, de la rupture bachelardienne avec le sens commun, de la révolution galiléenne et du critère de falsifiabilité chez Karl Popper."
+}

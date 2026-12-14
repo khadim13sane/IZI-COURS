@@ -1,0 +1,232 @@
+{
+  "id": "tle-svt-04-proprietes-tissu-nerveux",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Propriétés du tissu nerveux : excitabilité et conductibilité",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir les deux propriétés fondamentales du nerf et du neurone : excitabilité et conductibilité",
+    "Tracer et exploiter la courbe seuil intensité-durée : rhéobase, temps utile et chronaxie",
+    "Distinguer la réponse graduée d'un nerf entier de la loi du tout ou rien d'une fibre isolée"
+  ],
+  "prerequis": [
+    "Structure générale du neurone et de la fibre nerveuse",
+    "Notion de potentiel de repos et de potentiel d'action",
+    "Organisation générale du système nerveux central et périphérique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Généralités sur les propriétés fondamentales du tissu nerveux",
+      "explication_complete": [
+        "Le tissu nerveux est constitué de cellules hautement spécialisées, les neurones, et de cellules de soutien formant la névroglie. Deux propriétés physiologiques majeures caractérisent ce tissu : l'excitabilité et la conductibilité.",
+        "L'excitabilité (ou irritabilité) est la capacité d'une cellule vivante à réagir à une stimulation extérieure en modifiant son activité électrique membranaire. Cette propriété n'est pas exclusive au tissu nerveux, mais elle y est particulièrement développée.",
+        "La conductibilité est l'aptitude de la fibre nerveuse à propager le message né sous l'effet de l'excitation le long de son axone, sous forme de potentiel d'action ou d'influx nerveux, sans décrément.",
+        "Pour mettre en évidence ces propriétés en laboratoire, on utilise traditionnellement le nerf sciatique de batracien ou des préparations cellulaires isolées. Les stimulations peuvent être de nature électrique, chimique, mécanique ou thermique, l'excitation électrique restant la plus utilisée en raison de sa précision et de sa réversibilité."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition des propriétés",
+          "contenu": "L'excitabilité est la capacité de réagir à un stimulus par une variation de potentiel. La conductibilité est la capacité de propager cette variation le long de la fibre sous forme d'un message nerveux."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Étude de l'excitabilité : Courbe intensité-durée de Lapicque",
+      "explication_complete": [
+        "Pour exciter une fibre nerveuse ou un nerf, il ne suffit pas d'appliquer un courant de n'importe quelle intensité. Il existe une relation étroite entre l'intensité $I$ du stimulus électrique efficace et la durée $d$ pendant laquelle ce courant est appliqué.",
+        "Si l'on fait varier la durée d'application d'un courant électrique et que l'on détermine l'intensité minimale (seuil) nécessaire pour obtenir une réponse, on obtient, en traçant $I$ en fonction de $d$, une courbe hyperbolique appelée courbe d'excitabilité ou courbe de Lapicque.",
+        "Cette courbe met en évidence des paramètres caractéristiques : la rhéobase (intensité minimale pour un temps infini), le temps utile (durée minimale nécessaire pour exciter la fibre avec la rhéobase) et la chronaxie (durée minimale nécessaire pour obtenir une réponse avec un courant d'intensité égale au double de la rhéobase)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Exploitation de la courbe de Lapicque",
+          "contenu": "Pour trouver la rhéobase $R$, on lit l'asymptote horizontale de la courbe pour les temps longs. Pour trouver la chronaxie $C$, on repère la valeur $2R$ sur l'axe des intensités, on rejoint la courbe, puis on lit la durée correspondante sur l'axe des abscisses."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Unité de la chronaxie",
+          "contenu": "La chronaxie s'exprime généralement en millisecondes ($\text{ms}$) ou en microsecondes ($\\mu\\text{s}$). C'est un indicateur de l'excitabilité : plus la chronaxie est faible, plus le tissu est excitable."
+        }
+      ],
+      "formules": [
+        "I = f(d)",
+        "\\text{Chronaxie} = d \\text{ pour } I = 2 \\times \\text{Rhéobase}"
+      ]
+    },
+    {
+      "titre": "3. Réponse d'une fibre isolée versus réponse d'un nerf entier",
+      "explication_complete": [
+        "L'enregistrement de l'activité électrique d'une fibre nerveuse isolée (axone géant de calmar ou fibre unique) soumis à des stimulations d'intensités croissantes met en évidence la loi du 'tout ou rien'. En deçà d'un certain seuil d'intensité, aucun potentiel d'action n'est généré. Dès que le seuil est atteint ou dépassé, un potentiel d'action d'amplitude et de forme maximales et constantes apparaît, quelle que soit l'intensité du stimulus au-delà du seuil.",
+        "À l'inverse, si l'on stimule un nerf entier (qui est un assemblage de milliers de fibres nerveuses de diamètres et donc de seuils d'excitabilité différents), la réponse globale enregistrée n'obéit pas à la loi du tout ou rien.",
+        "Lorsque l'intensité de stimulation augmente progressivement à partir du seuil du nerf, l'amplitude du potentiel global augmente de manière graduée jusqu'à atteindre un palier maximal. Ce palier correspond au recrutement de la totalité des fibres constituant le nerf."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi du tout ou rien (fibre isolée)",
+          "contenu": "Une fibre nerveuse isolée ne répond pas ou répond toujours avec la même amplitude maximale dès que le seuil d'excitabilité est atteint."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Interprétation du recrutement",
+          "contenu": "Si l'intensité du stimulus augmente, de plus en plus de fibres de seuils élevés sont recrutées, ce qui explique l'augmentation progressive de l'amplitude du potentiel d'action global du nerf."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Détermination graphique des paramètres d'excitabilité",
+      "enonce": "Dans un laboratoire de physiologie à Dakar, on étudie l'excitabilité d'une fibre nerveuse isolée. Les mesures de l'intensité seuil $I$ (en $\\text{mA}$) en fonction de la durée $d$ (en $\\text{ms}$) sont les suivantes : pour $0{,}1\\text{ ms}$, $I = 10\\text{ mA}$ ; pour $0{,}5\\text{ ms}$, $I = 3\\text{ mA}$ ; pour $1\\text{ ms}$, $I = 2\\text{ mA}$ ; pour $5\\text{ ms}$, $I = 1\\text{ mA}$ ; pour $10\\text{ ms}$, $I = 1\\text{ mA}$. Déterminer la valeur de la rhéobase et de la chronaxie.",
+      "corrige_etapes": [
+        "1. Identifier la rhéobase en observant l'intensité limite pour les durées élevées ($10\\text{ ms}$). On trouve $\\text{Rhéobase} = 1\\text{ mA}$.",
+        "2. Calculer le double de la rhéobase : $2 \\times 1\\text{ mA} = 2\\text{ mA}$.",
+        "3. Rechercher sur la série de mesures la durée correspondant à une intensité de $2\\text{ mA}$. Le tableau donne directement $1\\text{ ms}$.",
+        "4. Conclure que la chronaxie de cette fibre est de $1\\text{ ms}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Tracé de la courbe d'excitabilité I = f(d) avec placement des axes, de la rhéobase et du calcul graphique de la chronaxie."
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une expérience de stimulation d'un nerf",
+      "enonce": "On porte des stimulations électriques d'intensités croissantes (exprimées en unités arbitraires u.a.) sur un nerf sciatique de grenouille et sur l'une de ses fibres isolées. Pour le nerf entier, les amplitudes du potentiel global obtenues sont : $0$ u.a. pour $I=1$ ; $2$ u.a. pour $I=2$ ; $5$ u.a. pour $I=3$ ; $8$ u.a. pour $I=4$ ; $10$ u.a. pour $I=5$ et $10$ u.a. pour $I=6$. Pour la fibre isolée, l'amplitude est de $0$ u.a. pour $I < 3$ et de $4$ u.a. pour $I \\ge 3$. Interpréter ces résultats en comparant les deux comportements.",
+      "corrige_etapes": [
+        "1. Analyser la fibre isolée : sa réponse est nulle en dessous de $3$ u.a. et passe immédiatement à une valeur constante de $4$ u.a. dès que $I=3$. C'est la parfaite illustration de la loi du tout ou rien.",
+        "2. Analyser le nerf entier : l'amplitude croît progressivement de $2$ à $10$ u.a. lorsque l'intensité passe de $2$ à $5$ u.a., puis stagne à $10$ u.a. (palier).",
+        "3. Expliquer la différence : le nerf est un organe formé de nombreuses fibres ayant des seuils d'excitabilité différents. L'augmentation de l'amplitude correspond au recrutement progressif des fibres.",
+        "4. Conclure sur le palier : à partir de $I=5$, toutes les fibres du nerf ont été recrutées."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Comparaison de deux tissus nerveux dans un contexte clinique",
+      "enonce": "Au cours d'un TP de SVT dans un lycée à Thiès, deux lots de fibres nerveuses (A et B) sont testés. Le lot A a une rhéobase de $0{,}5\\text{ mA}$ et une chronaxie de $0{,}2\\text{ ms}$. Le lot B a une rhéobase de $1{,}5\\text{ mA}$ et une chronaxie de $0{,}8\\text{ ms}$. Quel est le lot le plus excitable ? Justifiez votre réponse à l'aide des définitions du cours.",
+      "corrige_etapes": [
+        "1. Rappeler la définition de la chronaxie : c'est le temps nécessaire pour exciter une fibre avec un courant égal au double de la rhéobase. Plus elle est faible, plus le tissu est excitable.",
+        "2. Comparer les chronaxies : $\\text{Chronaxie}(A) = 0{,}2\\text{ ms}$ et $\\text{Chronaxie}(B) = 0{,}8\\text{ ms}$.",
+        "3. Conclure que le lot A est plus excitable que le lot B car il nécessite une durée d'excitation plus courte pour le double de la rhéobase."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on rhéobase sur la courbe d'excitabilité ?",
+      "options": [
+        "L'intensité minimale nécessaire pour obtenir une réponse pour un temps infini",
+        "Le temps minimal d'application du courant",
+        "La durée nécessaire pour un courant double de la rhéobase",
+        "L'amplitude maximale du potentiel d'action"
+      ],
+      "correctIndex": 0,
+      "explanation": "La rhéobase est l'intensité liminaire au-dessous de laquelle aucune excitation n'est possible, mesurée pour une durée infinie."
+    },
+    {
+      "question": "Qu'est-ce que la chronaxie ?",
+      "options": [
+        "La vitesse de conduction de l'influx nerveux",
+        "Le temps utile pour la rhéobase",
+        "La durée minimale d'excitation pour une intensité égale au double de la rhéobase",
+        "Le temps de repos de la fibre nerveuse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, la chronaxie est le temps utile correspondant à une intensité égale à deux fois la rhéobase."
+    },
+    {
+      "question": "Quelle est la propriété fondamentale d'une fibre nerveuse isolée face à un stimulus d'intensité supraliminaire ?",
+      "options": [
+        "Elle répond de façon graduée",
+        "Elle obéit à la loi du tout ou rien",
+        "Elle ne conduit pas l'influx",
+        "Elle change de rhéobase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une fibre isolée répond toujours par un potentiel d'action d'amplitude maximale dès que le seuil est atteint : c'est la loi du tout ou rien."
+    },
+    {
+      "question": "Pourquoi la réponse d'un nerf entier est-elle graduée ?",
+      "options": [
+        "Parce que les fibres du nerf obéissent à la loi du tout ou rien individuellement mais ont des seuils différents",
+        "Parce que le nerf ne possède pas de membrane",
+        "Parce que l'influx ralentit au cours du trajet",
+        "Parce que la rhéobase est nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le recrutement progressif des fibres aux seuils variés explique que le nerf global présente une réponse d'amplitude croissante."
+    },
+    {
+      "question": "L'excitabilité d'un tissu est inversement proportionnelle à :",
+      "options": [
+        "Sa rhéobase et sa chronaxie",
+        "Son diamètre",
+        "Sa longueur",
+        "Son potentiel de repos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus la rhéobase et la chronaxie sont faibles, plus le tissu est excitable."
+    },
+    {
+      "question": "Quelle est l'unité internationale courante de la chronaxie dans les exercices classiques ?",
+      "options": [
+        "Le volt",
+        "L'ampère",
+        "La milliseconde",
+        "Le mètre par seconde"
+      ],
+      "correctIndex": 2,
+      "explanation": "La chronaxie est une durée, elle s'exprime en millisecondes ou en microsecondes."
+    }
+  ],
+  "fiche_memo": [
+    "L'excitabilité est la capacité de réagir à un stimulus par un changement de potentiel.",
+    "La conductibilité est l'aptitude à propager le potentiel d'action sans atténuation.",
+    "La courbe de Lapicque relie l'intensité seuil à la durée du stimulus ($I = f(d)$).",
+    "La rhéobase est l'intensité limite pour un temps infini.",
+    "La chronaxie est le temps utile pour un stimulus d'intensité égale à deux fois la rhéobase.",
+    "Une fibre isolée obéit à la loi du tout ou rien.",
+    "Un nerf entier présente une réponse globale graduée par recrutement progressif des fibres."
+  ],
+  "lexique": [
+    {
+      "terme": "Excitabilité",
+      "definition": "Propriété d'une cellule vivante de réagir à une stimulation par une modification de son état électrique."
+    },
+    {
+      "terme": "Conductibilité",
+      "definition": "Capacité d'une fibre nerveuse à propager l'influx nerveux le long de son axone."
+    },
+    {
+      "terme": "Rhéobase",
+      "definition": "Intensité minimale de courant électrique capable d'exciter un tissu pour une durée d'application infinie."
+    },
+    {
+      "terme": "Chronaxie",
+      "definition": "Durée minimale nécessaire pour exciter un tissu avec un courant d'intensité égale au double de la rhéobase."
+    },
+    {
+      "terme": "Loi du tout ou rien",
+      "definition": "Principe selon lequel une fibre nerveuse isolée ne répond pas ou répond toujours avec une amplitude maximale dès que le seuil est atteint."
+    },
+    {
+      "terme": "Recrutement",
+      "definition": "Entrée progressive en action de fibres nerveuses supplémentaires lorsque l'intensité de la stimulation augmente sur un nerf entier."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude des propriétés fondamentales du tissu nerveux (excitabilité et conductibilité), analyse de la courbe d'excitabilité de Lapicque (rhéobase, chronaxie) et distinction entre la réponse d'une fibre isolée (tout ou rien) et celle d'un nerf entier."
+}

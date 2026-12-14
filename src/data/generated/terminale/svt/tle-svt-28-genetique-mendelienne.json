@@ -1,0 +1,245 @@
+{
+  "id": "tle-svt-28-genetique-mendelienne",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 28,
+  "titre_chapitre": "Lois statistiques de la transmission des caractères héréditaires",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Interpréter les résultats de Mendel en F1 (uniformité) et F2 (3/4 - 1/4 ou 1/4 - 1/2 - 1/4)",
+    "Distinguer deux gènes indépendants (9:3:3:1 en F2 ; 1:1:1:1 en test-cross) et deux gènes liés",
+    "Calculer une distance génétique (en centimorgans) à partir du taux de recombinaison en test-cross"
+  ],
+  "prerequis": [
+    "Notions de mitose et de méiose",
+    "Concepts de gène, d'allèle, de locus, de génotype et de phénotype",
+    "Notions de dominance et de récessivité"
+  ],
+  "sections": [
+    {
+      "titre": "1. Monohybridisme et lois de Mendel",
+      "explication_complete": [
+        "Le monohybridisme est l'étude de la transmission d'un seul caractère héréditaire dont les individus croisés diffèrent par deux allèles d'un même gène. Gregor Mendel, à travers ses expériences historiques sur le pois, a établi les bases de la génétique moderne en formulant des lois statistiques rigoureuses.",
+        "La première loi de Mendel, ou principe d'uniformité des hybrides de première génération (F1), énonce que le croisement de deux individus de race pure (homozygotes) pour un caractère donne une génération F1 constituée d'individus tous identiques entre eux pour ce caractère. Le phénotype de la F1 exprime l'allèle dominant dans le cas d'une dominance complète, ou un phénotype intermédiaire dans le cas de codominance.",
+        "La deuxième loi de Mendel, ou loi de disjonction (ou ségrégation) des allèles, montre que lors de la formation des gamètes chez les individus de la F1, les deux allèles d'un même gène se séparent (disjonctent) de sorte que chaque gamète ne reçoit qu'un seul allèle. Ainsi, lors de l'autofécondation de la F1, on obtient en F2 des proportions phénotypiques classiques de $3/4$ et $1/4$ en cas de dominance complète, ou $1/4$, $1/2$ et $1/4$ en cas de codominance."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Première loi de Mendel : Uniformité de la F1",
+          "contenu": "Le croisement de deux lignées pures différant par un caractère conduit à une F1 homogène (uniforme).",
+          "conclusion": "Tous les hybrides de la F1 possèdent le même génotype hétérozygote."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'un croisement monohybride",
+          "contenu": "1. Définir les allèles (lettres majuscules pour le dominant, minuscules pour le récessif).\n2. Identifier les phénotypes et génotypes des parents (P).\n3. Déterminer les gamètes produits par les parents.\n4. Construire un échiquier de croisement pour la F1 et la F2.\n5. Comparer les résultats théoriques aux résultats statistiques observés."
+        }
+      ],
+      "formules": [
+        "F_2 \\text{ (dominance complète)} : 3/4 [A] + 1/4 [a]",
+        "F_2 \\text{ (codominance)} : 1/4 [A_1] + 1/2 [A_1 A_2] + 1/4 [A_2]"
+      ]
+    },
+    {
+      "titre": "2. Dihybridisme : Indépendance et liaison des gènes",
+      "explication_complete": [
+        "Le dihybridisme consiste à étudier la transmission simultanée de deux caractères portés par deux gènes différents. Selon la position de ces gènes sur les chromosomes, on distingue deux grands cas de figure fondamentaux.",
+        "Premier cas : les gènes sont indépendants. Ils sont situés sur des paires de chromosomes non homologues différents. Lors de l'anaphase I de la méiose, la répartition des chromosomes maternels et paternels se fait de manière aléatoire et indépendante. Le croisement de deux dihybrides hétérozygotes (F1 $\\times$ F1) conduit à la célèbre proportion phénotypique en F2 de $9:3:3:1$.",
+        "Deuxième cas : les gènes sont liés. Ils sont situés sur le même chromosome (génétiquement liés). Si aucun événement de crossing-over ne se produit, les allèles initialement portés par un même chromosome sont transmis ensemble (gamètes dits 'cis' ou couplés). En revanche, un échange de chromatides non sœurs (crossing-over) en prophase I de la méiose génère de nouvelles combinaisons alléliques appelées gamètes recombinés."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Troisième loi de Mendel : Indépendance des caractères",
+          "contenu": "Les gènes non liés se séparent de manière indépendante lors de la gamétogenèse.",
+          "conclusion": "En F2, les proportions obtenues pour deux gènes indépendants avec dominance sont de $9/16, 3/16, 3/16$ et $1/16$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre liaison absolue et liaison partielle",
+          "contenu": "En cas de liaison absolue (pas de crossing-over), le dihybride ne produit que 2 types de gamètes en proportions égales ($50\\%$ et $50\\%$). En cas de liaison partielle (avec crossing-over), il produit 4 types de gamètes : 2 types parentaux majoritaires et 2 types recombinés minoritaires."
+        }
+      ],
+      "formules": [
+        "R_{t} = \\frac{\\text{Nombre de gamètes recombinés}}{\\text{Nombre total de gamètes}} \\times 100",
+        "d (\\text{en cM}) = R_{t} (\\%_)"
+      ]
+    },
+    {
+      "titre": "3. Le test-cross et calcul de distance génétique",
+      "explication_complete": [
+        "Le test-cross (ou croisement test) est un outil méthodologique puissant en génétique formelle. Il consiste à croiser un individu de génotype inconnu (porteur de caractères dominants) avec un individu homozygote récessif pour tous les gènes étudiés. Comme le parent testeur ne fournit que des allèles récessifs et des gamètes neutres, le phénotype des descendants reflète directement la nature et la proportion des gamètes produits par l'individu testé.",
+        "Dans le cas de deux gènes indépendants, le test-cross d'un double hétérozygote donne quatre phénotypes équiprobables dans les proportions $1:1:1:1$ ($25\\%$ de chaque phénotype).",
+        "Dans le cas de deux gènes liés avec crossing-over, le test-cross produit quatre phénotypes inégaux : deux phénotypes parentaux majoritaires et deux phénotypes recombinés minoritaires. Le pourcentage total de descendants recombinés permet de calculer le taux de recombinaison $R_t$, qui s'exprime directement en centimorgans (cM) pour cartographier les gènes sur le chromosome."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du taux de recombinaison",
+          "contenu": "Soit un test-cross donnant 400 descendants : 170 phénotypes parentaux 1, 170 phénotypes parentaux 2, 30 phénotypes recombinés 1, et 30 phénotypes recombinés 2.\nTotal recombinés = $30 + 30 = 60$.\nTaux de recombinaison $R_t = \\frac{60}{400} \\times 100 = 15\\%$.\nDistance génétique = $15 \\text{ cM}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'un test-cross",
+          "contenu": "1. Analyser les effectifs des descendants.\n2. Si les 4 classes ont des effectifs voisins de $25\\%$, les gènes sont indépendants.\n3. Si deux classes sont majoritaires et deux minoritaires, les gènes sont liés.\n4. Calculer le taux de recombinaison pour déterminer la distance."
+        }
+      ],
+      "formules": [
+        "R_t = \\frac{\\text{Effectifs des phénotypes recombinés}}{\\text{Effectif total}} \\times 100"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Monohybridisme chez le manguier à Dakar",
+      "enonce": "Dans un verger expérimental à Dakar, on croise un manguier de variété pure à fruits rouges [R] avec un manguier de variété pure à fruits jaunes [j]. Tous les individus de la génération F1 portent des fruits rouges. 1) Quelle est la relation de dominance entre les deux allèles ? 2) Donnez les génotypes des parents et de la F1. 3) On croise entre eux les individus de la F1. Calculez les proportions génotypiques et phénotypiques attendues en F2.",
+      "corrige_etapes": [
+        "1. La F1 est uniformément à fruits rouges [R], donc l'allèle 'fruits rouges' (R) est dominant sur l'allèle 'fruits jaunes' (j).",
+        "2. Parents P : RR (homozygote rouge) $\\times$ jj (homozygote jaune). Gamètes P : R et j. Génotype F1 : Rj (hétérozygote).",
+        "3. Croisement F1 $\\times$ F1 (Rj $\\times$ Rj). Échiquier de croisement : 1/4 RR (rouge), 1/2 Rj (rouge), 1/4 jj (jaune). Phénotypes en F2 : 3/4 [R] et 1/4 [j]."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Dihybridisme et indépendance des gènes",
+      "enonce": "On étudie deux caractères chez le maïs cultivé dans la région de Kaolack : la forme des grains (lisses [L] ou rugueux [l]) et la couleur des grains (jaunes [J] ou blancs [j]). Le croisement de souches pures à grains (lisses, jaunes) et (rugueux, blancs) donne une F1 constituée uniquement de grains lisses et jaunes. En F2, sur 1600 plants, on observe : 900 lisses-jaunes, 300 lisses-blancs, 300 rugueux-jaunes, et 100 rugueux-blancs. Ces gènes sont-ils indépendants ?",
+      "corrige_etapes": [
+        "1. La F1 est homogène [L, J], donc L domine l mais J domine j.",
+        "2. Les proportions observées en F2 sur 1600 plants sont : 900/1600 = 9/16 ; 300/1600 = 3/16 ; 300/1600 = 3/16 ; 100/1600 = 1/16.",
+        "3. La présence des proportions classiques 9:3:3:1 en F2 démontre que les deux gènes sont portés par des paires de chromosomes différentes : ils sont donc indépendants."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Liaison génétique et calcul de distance chez la drosophile",
+      "enonce": "On réalise un test-cross en croisant des femelles de drosophiles doubles hétérozygotes (corps gris [G], ailes normales [N]) avec des mâles doublement récessifs (corps noir [g], ailes vestigiales [n]). Les descendants au nombre de 1000 se répartissent ainsi : 420 corps gris - ailes normales, 430 corps noir - ailes vestigiales, 75 corps gris - ailes vestigiales, 75 corps noir - ailes normales. 1) Les gènes sont-ils indépendants ou liés ? 2) Calculez le taux de recombinaison et la distance séparant les deux gènes en centimorgans.",
+      "corrige_etapes": [
+        "1. Si les gènes étaient indépendants, on obtiendrait 4 classes équiprobables de 250 individus. Ici, on observe deux classes majoritaires (420 et 430) et deux classes minoritaires (75 et 75). Les gènes sont donc liés.",
+        "2. Les individus recombinés correspondent aux classes minoritaires : 75 + 75 = 150 individus.",
+        "3. Taux de recombinaison $R_t = \\frac{150}{1000} \\times 100 = 15\\%$. La distance génétique est donc de 15 cM."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma illustrant la disposition des allèles en position cis chez le double hétérozygote et les chromatides lors du crossing-over en prophase I."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que qualifie la première loi de Mendel ?",
+      "options": [
+        "La disjonction des allèles en F2",
+        "L'uniformité des hybrides de la génération F1",
+        "La liaison absolue entre deux gènes",
+        "Le taux de recombinaison chromosomique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La première loi de Mendel énonce le principe d'uniformité des hybrides de première génération (F1)."
+    },
+    {
+      "question": "Quelle est la proportion phénotypique théorique en F2 pour deux gènes indépendants en dominance complète ?",
+      "options": [
+        "1:1:1:1",
+        "3:1",
+        "9:3:3:1",
+        "1:2:1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le dihybridisme avec indépendance des gènes conduit à la répartition statistique 9:3:3:1 en F2."
+    },
+    {
+      "question": "Qu'est-ce qu'un test-cross ?",
+      "options": [
+        "Un croisement entre deux individus de la F1",
+        "Un croisement d'un individu de génotype inconnu avec un homozygote récessif",
+        "Un croisement entre deux lignées pures divergentes",
+        "Une autofécondation d'un double hétérozygote"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le test-cross consiste à croiser un individu à tester avec un parent testeur homozygote récessif."
+    },
+    {
+      "question": "À quoi correspond un taux de recombinaison de 12 % ?",
+      "options": [
+        "À une distance de 0,12 centimorgan",
+        "À une distance de 12 centimorgans",
+        "À l'indépendance totale des gènes",
+        "À une absence totale de méiose"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 % de recombinaison équivaut à une distance génétique de 1 centimorgan (cM)."
+    },
+    {
+      "question": "Quel phénomène cellulaire est responsable de la formation de gamètes recombinés ?",
+      "options": [
+        "La réplication de l'ADN en interphase",
+        "La mitose équationnelle",
+        "Le crossing-over en prophase I de la méiose",
+        "La cytokinèse en télophase II"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le crossing-over (enjambement) permet l'échange de segments chromatidiens et crée de nouvelles combinaisons alléliques."
+    },
+    {
+      "question": "Si un test-cross pour deux gènes donne 4 classes phénotypiques égales à 25 %, que peut-on affirmer ?",
+      "options": [
+        "Les gènes sont liés et très proches",
+        "Il y a eu un fort taux de mutation",
+        "Les gènes sont indépendants",
+        "Il y a eu autogamie stricte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Des proportions 1:1:1:1 en test-cross caractérisent l'indépendance de deux gènes."
+    }
+  ],
+  "fiche_memo": [
+    "Monohybridisme : étude de la transmission d'un seul caractère héréditaire.",
+    "1ère loi de Mendel : uniformité des hybrides de la génération F1.",
+    "2ème loi de Mendel : disjonction pure et simple des allèles lors de la formation des gamètes.",
+    "Dihybridisme indépendant : proportions phénotypiques en F2 de 9:3:3:1.",
+    "Test-cross : croisement avec un double récessif pour révéler la structure des gamètes.",
+    "Taux de recombinaison $R_t$ : pourcentage de gamètes recombinés formés par un individu.",
+    "1 centimorgan (cM) correspond à un taux de recombinaison de 1 %."
+  ],
+  "lexique": [
+    {
+      "terme": "Allèle",
+      "definition": "Version alternative possible d'un même gène occupant un locus déterminé."
+    },
+    {
+      "terme": "Monohybridisme",
+      "definition": "Etude de la transmission d'un seul couple d'allèles."
+    },
+    {
+      "terme": "Dihybridisme",
+      "definition": "Etude de la transmission simultanée de deux couples d'allèles."
+    },
+    {
+      "terme": "Test-cross",
+      "definition": "Croisement test entre un individu de génotype inconnu et un homozygote récessif."
+    },
+    {
+      "terme": "Crossing-over",
+      "definition": "Échange de segments de chromatides entre chromosomes homologues au cours de la prophase I de la méiose."
+    },
+    {
+      "terme": "Centimorgan",
+      "definition": "Unité de distance génétique correspondant à 1 % de recombinaison."
+    },
+    {
+      "terme": "Lignée pure",
+      "definition": "Population d'individus homozygotes pour les caractères étudiés et transmettant fidèlement leurs traits."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Génétique formelle",
+  "resume_court": "Chapitre approfondissant les lois statistiques de Mendel, l'indépendance et la liaison des gènes ainsi que l'utilisation du test-cross pour la cartographie génétique."
+}

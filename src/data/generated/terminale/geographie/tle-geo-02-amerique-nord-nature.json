@@ -1,0 +1,237 @@
+{
+  "id": "tle-geo-02-amerique-nord-nature",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "L’espace nord-américain : atouts et handicaps naturels",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la disposition méridienne du relief nord-américain",
+    "Expliquer les contrastes climatiques et les risques naturels majeurs",
+    "Évaluer les ressources hydrographiques, agricoles et énergétiques du continent"
+  ],
+  "prerequis": [
+    "Notions de base sur la tectonique des plaques et la morphologie continentale",
+    "Compréhension des grands types de climats mondiaux",
+    "Connaissance générale de la répartition spatiale de la population en Amérique du Nord"
+  ],
+  "sections": [
+    {
+      "titre": "I. Une organisation morphologique méridienne structurante",
+      "explication_complete": [
+        "L'espace nord-américain (États-Unis et Canada) se caractérise par une organisation du relief selon un axe nord-sud très marqué. Cette disposition méridienne oppose nettement les ensembles occidentaux, centraux et orientaux, influençant profondément la circulation atmosphérique et l'occupation humaine.",
+        "À l'ouest, la cordillère nord-américaine forme un puissant barrage montagneux dominé par les montagnes Rocheuses, issu de la tectonique des plaques récente. Ces reliefs élevés s'étendent de l'Alaska jusqu'au Mexique et constituent une barrière climatique majeure.",
+        "Au centre, les vastes plaines intérieures (Grandes Plaines et Bassin du Mississippi-Missouri) s'étirent de l'océan Arctique jusqu'au golfe du Mexique. Cette immensité plane favorise les circulations d'air froid polaire vers le sud et d'air chaud tropical vers le nord.",
+        "À l'est, les Appalaches constituent une chaîne de montagnes ancienne, fortement érodée et de basse altitude. Moins contraignantes que la cordillère occidentale, elles ont facilité la pénétration historique vers l'intérieur du continent depuis la façade atlantique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La disposition méridienne du relief",
+          "contenu": "L'absence de barrière orographique d'est en ouest dans la partie centrale de l'Amérique du Nord permet une pénétration libre des masses d'air polaires et tropicales, générant une forte instabilité climatique."
+        }
+      ],
+      "formules": [
+        "Cordillère occidentale -> Basses terres centrales -> Appalaches"
+      ]
+    },
+    {
+      "titre": "II. Des contrastes climatiques marqués et des risques naturels omniprésents",
+      "explication_complete": [
+        "Le climat nord-américain est caractérisé par une grande variété allant du polaire au subarctique, tempéré, continental et subtropical. Les influences maritimes sont limitées par les barrières montagneuses de l'ouest, ce qui accentue le caractère continental du climat dans les plaines intérieures.",
+        "Cette configuration géographique est le théâtre de risques climatiques majeurs. Les vagues de froid polaire (blizzards) touchent régulièrement le centre et l'est du continent en hiver. En été et au automne, les ouragans (cyclones tropicaux) frappent violemment les côtes du golfe du Mexique et l'Atlantique.",
+        "Dans la zone de contact entre les masses d'air chaud du golfe et les masses d'air froid venues du Canada, les Grandes Plaines connaissent la plus forte concentration mondiale de tornades (Tornado Alley), illustrant la vulnérabilité de l'espace face aux aléas naturels."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "La confusion entre ouragan et tornade",
+          "contenu": "Ne pas confondre l'ouragan (phénomène maritime de grande échelle qui touche les littoraux) et la tornade (tourbillon atmosphérique violent mais localisé, fréquent dans les Grandes Plaines)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une carte des risques naturels",
+          "contenu": "Pour une épreuve de cartographie ou de commentaire, il faut toujours lier la localisation des risques (séismes à l'ouest, tornades au centre, ouragans au sud) aux structures morphologiques et aux flux de masses d'air."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "III. Des ressources généreuses : hydrographie, agriculture et énergie",
+      "explication_complete": [
+        "L'Amérique du Nord dispose d'un potentiel hydrographique exceptionnel. Le réseau du Mississippi-Missouri draine le cœur agricole du continent, tandis que le système des Grands Lacs et le fleuve Saint-Laurent constituent une voie navigable et un réservoir d'eau douce d'une importance stratégique majeure.",
+        "Les sols des Grandes Plaines et du Midwest, particulièrement fertiles (notamment les chernozéms ou terres noires), font de cette région l'un des greniers à blé et à maïs de la planète. L'agriculture y est hautement capitaliste, mécanisée et intégrée à des agro-industries puissantes.",
+        "Sur le plan énergétique, le sous-sol nord-américain est riche en hydrocarbures (pétrole et gaz de schiste), en charbon et en minerais divers (fer, cuivre, uranium). L'exploitation de ces ressources, combinée à l'énergie hydraulique abondante, soutient la puissance industrielle du continent."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Valorisation du bassin hydrographique",
+          "contenu": "Le couplage des Grands Lacs et du Saint-Laurent permet l'acheminement des matières premières depuis l'intérieur vers l'océan Atlantique, illustrant la symbiose entre atout naturel et aménagement humain."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des grands ensembles morphologiques",
+      "enonce": "Citez les trois grands ensembles physiques qui structurent l'espace nord-américain d'ouest en est et expliquez brièvement leur orientation.",
+      "corrige_etapes": [
+        "1. Identifier la Cordillère occidentale (Montagnes Rocheuses) à l'ouest.",
+        "2. Localiser les Plaines centrales au centre.",
+        "3. Nommer les Appalaches à l'est.",
+        "4. Préciser que leur orientation méridienne (nord-sud) conditionne la circulation des masses d'air."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Analyse des risques climatiques",
+      "enonce": "Pourquoi les Grandes Plaines constituent-elles une zone particulièrement exposée aux tornades ?",
+      "corrige_etapes": [
+        "1. Mettre en évidence l'absence de relief est-ouest bloquant les vents.",
+        "2. Expliquer la rencontre frontale entre l'air froid et sec du Canada et l'air chaud et humide du golfe du Mexique.",
+        "3. Conclure sur la genèse de l'instabilité convective propre au Tornado Alley."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Ressources et mise en valeur agricole",
+      "enonce": "En quoi l'hydrographie et les sols des Plaines centrales constituent-ils un atout majeur pour la puissance agricole nord-américaine ?",
+      "corrige_etapes": [
+        "1. Présenter le rôle du bassin du Mississippi et des Grands Lacs pour l'irrigation et le transport.",
+        "2. Caractériser la fertilité exceptionnelle des sols (terres noires).",
+        "3. Montrer l'impact de ces atouts sur la surproduction et l'exportation mondiale (Agribusiness)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma simplifié de coupe transversale d'ouest en est de l'Amérique du Nord montrant les flux d'air chaud et froid se rencontrant dans les Plaines centrales."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation géographique : Atouts et contraintes du milieu naturel nord-américain",
+      "enonce": "Sujet : Dans quelle mesure les contrastes du milieu naturel nord-américain stimulent-ils la mise en valeur du territoire tout en imposant des risques majeurs aux populations ?",
+      "corrige_etapes": [
+        "Introduction : Définir l'espace nord-américain, poser la problématique liée au paradoxe entre richesses naturelles exceptionnelles et vulnérabilité face aux aléas.",
+        "Première partie : Les atouts majeurs (relief propice à la grande mise en valeur agricole, immenses ressources hydrographiques et énergétiques).",
+        "Deuxième partie : Les contraintes et risques (barrières montagneuses, climats extrêmes, tornades, ouragans, vagues de froid).",
+        "Conclusion : Bilan soulignant la maîtrise technique et l'aménagement du territoire par l'Homme pour surmonter ces contraintes."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'orientation dominante du relief nord-américain ?",
+      "options": [
+        "Est-ouest",
+        "Nord-sud (méridienne)",
+        "Diagonal",
+        "Circulaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le relief s'organise selon un axe nord-sud, des Rocheuses à l'ouest jusqu'aux Appalaches à l'est."
+    },
+    {
+      "question": "Quel ensemble montagneux forme la barrière occidentale du continent ?",
+      "options": [
+        "Les Alpes",
+        "L'Himalaya",
+        "Les Montagnes Rocheuses",
+        "L'Atlas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les Montagnes Rocheuses font partie de la grande cordillère occidentale nord-américaine."
+    },
+    {
+      "question": "Comment appelle-t-on la région des États-Unis particulièrement touchée par les tornades ?",
+      "options": [
+        "Corn Belt",
+        "Tornado Alley",
+        "Sun Belt",
+        "Rust Belt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Tornado Alley est la zone des Grandes Plaines caractérisée par une forte fréquence de tornades."
+    },
+    {
+      "question": "Quel fleuve draine le grand bassin agricole central des États-Unis ?",
+      "options": [
+        "Le fleuve Saint-Laurent",
+        "Le Colorado",
+        "Le Mississippi",
+        "Le Mackenzie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Mississippi, associé au Missouri, draine les plaines centrales."
+    },
+    {
+      "question": "Les Appalaches se situent dans quelle partie de l'Amérique du Nord ?",
+      "options": [
+        "À l'ouest",
+        "Au centre",
+        "À l'est",
+        "Au nord absolu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les Appalaches constituent le relief ancien situé à l'est du continent."
+    },
+    {
+      "question": "Quel risque climatique menace principalement les côtes du golfe du Mexique en été ?",
+      "options": [
+        "Les séismes",
+        "Les ouragans",
+        "Les tsunamis",
+        "Les avalanches"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ouragans tropicaux frappent régulièrement les littoraux du golfe du Mexique et de l'Atlantique."
+    }
+  ],
+  "fiche_memo": [
+    "Disposition méridienne : Rocheuses (ouest), Plaines (centre), Appalaches (est).",
+    "Circulation atmosphérique libre favorisée par l'absence de barrière est-ouest au centre.",
+    "Risques majeurs : tornades (Grandes Plaines), ouragans (littoraux sud), blizzards (nord/centre).",
+    "Hydrographie puissante : système Mississippi-Missouri et Grands Lacs / Saint-Laurent.",
+    "Ressources du sous-sol : hydrocarbures, charbon, minerais divers soutenant la puissance industrielle.",
+    "Sols fertiles des Grandes Plaines propices à une agriculture hautement mécanisée (Agribusiness)."
+  ],
+  "lexique": [
+    {
+      "terme": "Cordillère",
+      "definition": "Ensemble de chaînes de montagnes hautes et jeunes disposées en parallèles."
+    },
+    {
+      "terme": "Méridien",
+      "definition": "Relatif aux axes nord-sud."
+    },
+    {
+      "terme": "Tornade",
+      "definition": "Violente colonne d'air en rotation au contact du sol et d'un cumulonimbus."
+    },
+    {
+      "terme": "Ouragan",
+      "definition": "Cyclone tropical formé sur les océans chauds caractérisé par des vents destructeurs."
+    },
+    {
+      "terme": "Bassin hydrographique",
+      "definition": "Territoire drainé par un fleuve principal et ses affluents."
+    },
+    {
+      "terme": "Chernozém",
+      "definition": "Terre noire riche en humus, typique des régions de prairies et de grandes plaines fertiles."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude de la structure physique de l'Amérique du Nord, caractérisée par une disposition méridienne du relief, des contrastes climatiques générateurs de risques, et d'immenses ressources naturelles et agricoles."
+}

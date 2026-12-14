@@ -1,0 +1,203 @@
+{
+  "id": "tle-fr-01-surrealisme",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Le surréalisme : principes et poétique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir le surréalisme et ses fondements historiques",
+    "Analyser les procédés surréalistes majeurs",
+    "Comprendre les liens entre surréalisme et poésie de la Négritude"
+  ],
+  "prerequis": [
+    "Notions de versification et de figures de style",
+    "Connaissance générale des mouvements littéraires du XXe siècle"
+  ],
+  "sections": [
+    {
+      "titre": "Origines historiques et esthétique du surréalisme",
+      "explication_complete": [
+        "Le surréalisme naît officiellement en 1924 avec la publication du premier Manifeste par André Breton. Issu des ruines morales et physiques de la Première Guerre mondiale et prolongeant les subversions de Dada, ce mouvement cherche à briser le carcan de la raison bourgeoise et du rationalisme triomphant jugés responsables du carnage européen.",
+        "Les surréalistes puisent dans la psychanalyse naissante de Sigmund Freud l'idée que l'inconscient est un continent inexploré, supérieur à la conscience éveillée. Libérer la parole poétique, c'est donc court-circuiter la censure logique pour atteindre une 'surréalité' où le rêve et la réalité se fondent en un tout absolu."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition d'Andre Breton",
+          "contenu": "Le surréalisme se définit comme un automatisme psychique pur, par lequel on se propose d'exprimer, soit verbalement, soit par écrit, le fonctionnement réel de la pensée."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une image surréaliste",
+          "contenu": "Pour analyser une image surréaliste en dissertation ou en commentaire, il faut identifier le choc visuel ou conceptuel né du rapprochement de deux réalités éloignées, selon la célèbre formule de Pierre Reverdy.",
+          "conclusion": "L'analyse doit montrer comment l'incongruité libère un sens nouveau."
+        }
+      ],
+      "formules": [
+        "Automatisme psychique + Absence de contrôle de la raison = Surréalité"
+      ]
+    },
+    {
+      "titre": "Les procédés d'écriture : écriture automatique et cadavre exquis",
+      "explication_complete": [
+        "L'écriture automatique est la pierre angulaire de la méthode surréaliste. Elle consiste à écrire le plus vite possible sans sujet préconçu, sans laisser le temps au cerveau de censurer les mots, permettant ainsi à l'inconscient de faire surface.",
+        "Le cadavre exquis est un jeu collectif inventé à Paris qui illustre la mise en commun des forces inconscientes. Chaque participant écrit un mot sur une feuille pliée avant de la passer au suivant sans voir ce qui précède, donnant naissance à des phrases énigmatiques et poétiques comme 'Le cadavre exquis boira le vin nouveau'."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de distorsion syntaxique",
+          "contenu": "Dans 'Pleine marge' d'André Breton, la syntaxe classique est bousculée pour faire surgir des associations inédites.",
+          "conclusion": "La rupture syntaxique mime le désordre libérateur de la pensée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piege a eviter",
+          "contenu": "Ne pas confondre l'automatisme surréaliste avec le simple flux de conscience romanesque ou le délire gratuit. Le surréalisme vise une haute conscience poétique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "Surréalisme et Négritude : une convergence révolutionnaire",
+      "explication_complete": [
+        "Le mouvement de la Négritude, fondé à Paris dans les années 1930 par Aimé Césaire, Léopold Sédar Senghor et Léon-Gontran Damas, a trouvé dans le surréalisme une arme puissante contre l'assimilation culturelle coloniale.",
+        "Aimé Césaire l'a affirmé avec force : le surréalisme a été pour les poètes noirs un 'taupe-cul' redoutable pour saper les fondements de la culture occidentale dominante. L'image surréaliste permettait de renouer avec le cosmos, les forces mythiques et la mémoire africaine refoulée par le rationalisme européen."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La citation d'Aime Cesaire",
+          "contenu": "Le surréalisme m'a aidé à faire total état de mon inconscient : je saluais l'insepable mien. C'était l'appel au grand aplanissement."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Aborder la poesie engagee",
+          "contenu": "Dans l'épreuve de français, relier le surréalisme à la Négritude exige de montrer comment la technique formelle européenne est détournée et mise au service d'une libération politique et identitaire."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des procédés",
+      "enonce": "Lisez l'extrait suivant : 'La terre est bleue comme une orange'. Expliquez en deux lignes le procédé surréaliste à l'œuvre.",
+      "corrige_etapes": [
+        "Identifier la métaphore paradoxale de Paul Éluard.",
+        "Montrer que l'association de la terre (solide, vaste) et de l'orange (fruit, rondeur) brise la logique référentielle.",
+        "Conclure sur la création d'une réalité nouvelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'automatisme psychique",
+      "enonce": "Dans un style inspiré des premiers exercices du groupe de Dakar, rédigez un paragraphe en écriture automatique sur le thème de la saison des pluies (hivernage) en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "Se placer en état de non-censure en écrivant sans lever la plume.",
+        "Laisser affluer les images d'eau, de tonnerre, de toges de terre et de vent.",
+        "Vérifier l'absence de relecture logique immédiate."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé et Négritude",
+      "enonce": "Dissertation : Dans quelle mesure le surréalisme a-t-il constitué un levier d'émancipation pour les poètes de la Négritude comme Aimé Césaire ?",
+      "corrige_etapes": [
+        "Introduction : poser le contexte historique, définir le surréalisme et la Négritude, formuler la problématique.",
+        "Première partie : Le surréalisme comme arme de déconstruction de la rationalité occidentale oppressive.",
+        "Deuxième partie : Le surréalisme comme réhabilitation de l'imaginaire mythique et ancestral noir.",
+        "Conclusion : Bilan synthétique et ouverture sur la poésie contemporaine."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année est publié le premier Manifeste du surréalisme ?",
+      "options": [
+        "1919",
+        "1924",
+        "1932",
+        "1945"
+      ],
+      "correctIndex": 1,
+      "explanation": "André Breton publie le Manifeste du surréalisme en 1924."
+    },
+    {
+      "question": "Quel auteur a qualifié le surréalisme de 'taupe-cul' pour la conscience noire ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Aimé Césaire",
+        "André Breton",
+        "Louis Aragon"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est Aimé Césaire qui a reconnu l'apport libérateur du surréalisme pour les poètes noirs."
+    },
+    {
+      "question": "Qu'est-ce que le cadavre exquis ?",
+      "options": [
+        "Un poème funèbre",
+        "Un jeu collectif d'écriture automatique",
+        "Une technique de peinture de Dalí",
+        "Un essai de psychanalyse de Freud"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cadavre exquis est un jeu littéraire collectif inventé par les surréalistes."
+    },
+    {
+      "question": "Quelle influence majeure nourrit les recherches surréalistes sur l'esprit ?",
+      "options": [
+        "La physique quantique",
+        "La psychanalyse de Sigmund Freud",
+        "L'économie marxiste",
+        "La sociologie durkheimienne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les surréalistes s'inspirent directement de la découverte de l'inconscient par Freud."
+    }
+  ],
+  "fiche_memo": [
+    "Le surréalisme naît en 1924 avec le Manifeste d'André Breton.",
+    "Il prône l'automatisme psychique et le refus du rationalisme bourgeois.",
+    "L'image poétique surréaliste repose sur le rapprochement de réalités éloignées.",
+    "Les poètes de la Négritude utilisent le surréalisme pour exprimer leur révolte anticoloniale.",
+    "Aimé Césaire voit dans le surréalisme un outil pour réveiller la conscience noire."
+  ],
+  "lexique": [
+    {
+      "terme": "Automatisme psychique",
+      "definition": "Fonctionnement de la pensée en l'absence de tout contrôle exercé par la raison."
+    },
+    {
+      "terme": "Cadavre exquis",
+      "definition": "Jeu littéraire consistant à faire composer une phrase par plusieurs personnes sans qu'aucune puisse voir la précédente."
+    },
+    {
+      "terme": "Inconscient",
+      "definition": "Partie de la vie psychique échappant à la conscience et explorée par la psychanalyse."
+    },
+    {
+      "terme": "Négritude",
+      "definition": "Mouvement littéraire et politique fondé par Césaire, Senghor et Damas valorisant l'identité noire."
+    },
+    {
+      "terme": "Surréalité",
+      "definition": "Réalité supérieure englobant le rêve et la vie éveillée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie du surréalisme, de ses fondements théoriques (1924) à son rôle émancipateur dans la poésie de la Négritude."
+}

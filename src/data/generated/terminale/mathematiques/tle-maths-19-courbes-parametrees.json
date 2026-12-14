@@ -1,0 +1,247 @@
+{
+  "id": "tle-maths-19-courbes-parametrees",
+  "niveau": "terminale",
+  "serie": "S1-S3",
+  "matiere": "mathematiques",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Courbes paramétrées dans le plan",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Réduire l'intervalle d'étude d'une courbe paramétrée M(t) = (x(t), y(t)) par périodicité et symétries",
+    "Étudier conjointement x'(t) et y'(t) et tracer le tableau de variations double",
+    "Déterminer les tangentes (verticale, horizontale, oblique) et les points stationnaires"
+  ],
+  "prerequis": [
+    "Calcul différentiel et étude des fonctions d'une variable réelle",
+    "Calcul vectoriel dans le plan muni d'un repère orthonormé",
+    "Trigonométrie et fonctions circulaires"
+  ],
+  "sections": [
+    {
+      "titre": "1. Généralités et réduction du domaine d'étude",
+      "explication_complete": [
+        "Soit $(O, \\vec{i}, \\vec{j})$ un repère orthonormé du plan affine euclidien. Une courbe paramétrée est définie par l'ensemble des points $M(t)$ dont les coordonnées $(x(t), y(t))$ dépendent d'un paramètre réel $t$ appartenant à un ensemble de définition $D \\subset \\mathbb{R}$.",
+        "L'application $t \\mapsto \\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}$ est appelée chemin ou fonction vectorielle. L'étude complète d'une telle courbe nécessite de déterminer son domaine de définition, puis de le réduire en exploitant les éventuelles propriétés de périodicité ou de symétrie des fonctions $x$ et $y$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Périodicité et réduction de l'intervalle d'étude",
+          "contenu": "Si les fonctions $x(t)$ et $y(t)$ sont périodiques de période $T$ ($x(t+T) = x(t)$ et $y(t+T) = y(t)$ pour tout $t \\in D$), alors la courbe est tracée entièrement lorsque $t$ décrit un intervalle de longueur $T$, par exemple $[t_0, t_0 + T]$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Recherche de symétries",
+          "contenu": "Soit $t_0$ une valeur remarquable du paramètre. Pour tout $t$ du domaine, on étudie le point associé à $t_0 + h$ et $t_0 - h$ :\n- Symétrie par rapport à l'axe $(O, \\vec{i})$ : si $x(t_0 - h) = x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$.\n- Symétrie par rapport à l'axe $(O, \\vec{j})$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = y(t_0 + h)$.\n- Symétrie par rapport à l'origine $O$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$."
+        }
+      ],
+      "formules": [
+        "\\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}",
+        "x(t+T) = x(t) \\quad \\text{et} \\quad y(t+T) = y(t)"
+      ]
+    },
+    {
+      "titre": "2. Dérivées, vecteur vitesse et tableau de variations double",
+      "explication_complete": [
+        "Pour étudier le sens de variation des coordonnées et la direction de la tangente, on calcule les dérivées premières $x'(t)$ et $y'(t)$, supposées continues sur $D$. Le vecteur $\\vec{v}(t) = x'(t)\\vec{i} + y'(t)\\vec{j}$ est appelé vecteur vitesse ou vecteur dérivé en tout point régulier.",
+        "Le tableau de variations double est un outil synthétique qui regroupe sur des lignes distinctes les valeurs de $t$, le signe de $x'(t)$, les variations de $x(t)$, le signe de $y'(t)$ et les variations de $y(t)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition du point stationnaire",
+          "contenu": "Un point $M(t_0)$ est dit stationnaire si le vecteur vitesse s'annule en ce point, c'est-à-dire si $\\vec{v}(t_0) = \\vec{0}$, ce qui équivaut à $x'(t_0) = 0$ et $y'(t_0) = 0$. En un tel point, la direction de la tangente nécessite une étude spécifique (utilisation des dérivées successives)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application au calcul vectoriel",
+          "contenu": "Considérons la courbe définie par $x(t) = \\cos(t)$ et $y(t) = \\sin(2t)$ pour $t \\in [-\\pi, \\pi]$. On a $x'(t) = -\\sin(t)$ et $y'(t) = 2\\cos(2t)$. Les points stationnaires correspondent à l'annulation simultanée de $-\\sin(t)$ et $2\\cos(2t)$, ce qui est impossible car $\\sin(t)$ et $\\cos(2t)$ ne s'annulent jamais en même temps."
+        }
+      ],
+      "formules": [
+        "\\vec{v}(t) = \\frac{d\\vec{OM}}{dt} = x'(t)\\vec{i} + y'(t)\\vec{j}",
+        "x'(t) = \\frac{dx}{dt}, \\quad y'(t) = \\frac{dy}{dt}"
+      ]
+    },
+    {
+      "titre": "3. Étude des tangentes et branches infinies",
+      "explication_complete": [
+        "La direction de la tangente à la courbe en un point régulier $M(t_0)$ est donnée par le vecteur $\\vec{v}(t_0)$. Si $x'(t_0) \\neq 0$, la pente de la tangente est $m = \\frac{y'(t_0)}{x'(t_0)}$.",
+        "Lorsque $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale. Lorsque $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale. Enfin, si $t$ tend vers une valeur où $x(t)$ ou $y(t)$ tend vers l'infini, on étudie les branches infinies en calculant la limite du rapport $\\frac{y(t)}{x(t)}$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Détermination de la nature de la tangente",
+          "contenu": "1. Si $x'(t_0) \\neq 0$ et $y'(t_0) \\neq 0$, la tangente est oblique de coefficient directeur $\\frac{y'(t_0)}{x'(t_0)}$.\n2. Si $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale.\n3. Si $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Cas des points stationnaires",
+          "contenu": "Si $x'(t_0) = 0$ et $y'(t_0) = 0$, on ne peut pas conclure directement avec le vecteur vitesse. Il faut déterminer le premier ordre de dérivation non nul pour $x$ et $y$ et utiliser un développement limité ou le théorème des accroissements vectoriels."
+        }
+      ],
+      "formules": [
+        "m = \\frac{y'(t_0)}{x'(t_0)} \\quad (\\text{si } x'(t_0) \\neq 0)",
+        "\\lim_{t \\to t_0} \\frac{y(t)}{x(t)} = a"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Étude d'une cardioïde simple",
+      "enonce": "Dans un repère orthonormé, on considère la courbe paramétrée définie par $x(t) = a(2\\cos(t) - \\cos(2t))$ et $y(t) = a(2\\sin(t) - \\sin(2t))$ avec $a > 0$ et $t \\in [-\\pi, \\pi]$. Déterminer la période et réduire l'intervalle d'étude.",
+      "corrige_etapes": [
+        "Étape 1 : Vérification de la périodicité. Les fonctions $x(t)$ et $y(t)$ sont $2\\pi$-périodiques.",
+        "Étape 2 : Étude de la parité par rapport à $t$. En remplaçant $t$ par $-t$, on remarque que $x(-t) = x(t)$ et $y(-t) = -y(t)$.",
+        "Étape 3 : Conclusion sur l'intervalle d'étude. La courbe est symétrique par rapport à l'axe des abscisses $(O, \\vec{i})$. On peut restreindre l'intervalle d'étude à $[0, \\pi]$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul des dérivées et tangentes à Dakar",
+      "enonce": "Un ingénieur à Dakar modélise la trajectoire d'un câble porteur par $x(t) = t^2 - 1$ et $y(t) = t^3 - 3t$ pour $t \\in [-2, 2]$. Déterminer le vecteur vitesse et les coordonnées des points où la tangente est horizontale.",
+      "corrige_etapes": [
+        "Étape 1 : Calcul des dérivées $x'(t) = 2t$ et $y'(t) = 3t^2 - 3$.",
+        "Étape 2 : Le vecteur vitesse est $\\vec{v}(t) = 2t\\vec{i} + (3t^2 - 3)\\vec{j}$.",
+        "Étape 3 : Une tangente horizontale correspond à $y'(t) = 0$ avec $x'(t)\\neq 0$. On a $3t^2 - 3 = 0 \\implies t = 1$ ou $t = -1$.",
+        "Étape 4 : Pour $t = 1$, $x(1) = 0$ et $y(1) = -2$. Pour $t = -1$, $x(-1) = 0$ et $y(-1) = 2$. Les points sont $(0, -2)$ et $(0, 2)$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Représentation graphique de la courbe cubique avec ses tangentes horizontales en t = 1 et t = -1."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Recherche de points stationnaires à Thiès",
+      "enonce": "À Thiès, l'étude d'un mouvement mécanique conduit au système paramétrique suivant : $x(t) = t^3 - 3t$ et $y(t) = t^4 - 2t^2$. Étudier les points stationnaires et préciser la nature de la tangente en ces points.",
+      "corrige_etapes": [
+        "Étape 1 : Calcul des dérivées premières : $x'(t) = 3t^2 - 3$ et $y'(t) = 4t^3 - 4t$.",
+        "Étape 2 : Résolution du système $x'(t) = 0$ et $y'(t) = 0$. On obtient $t = 1$ et $ t = -1$. Ce sont des points stationnaires.",
+        "Étape 3 : Pour $t = 1$, calcul des dérivées secondes ou étude locale. La pente limite donne une tangente horizontale ou verticale selon le cas."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème complet de synthèse type BAC S1",
+      "enonce": "Dans le plan muni d'un repère orthonormé direct, on étudie la courbe paramétrée par $x(t) = \\frac{\\cos(t)}{1 + \\sin^2(t)}$ et $y(t) = \\frac{\\sin(t)\\cos(t)}{1 + \\sin^2(t)}$ pour $t \\in [-\\pi, \\pi]$. 1. Montrer que l'on peut restreindre l'étude à $[0, \\pi]$. 2. Dresser le tableau de variations conjoint de $x$ et $y$. 3. Tracer la courbe et ses tangentes remarquables.",
+      "corrige_etapes": [
+        "Étape 1 : Étude des symétries par rapport au paramètre $t$ pour réduire l'intervalle à $[0, \\pi]$.",
+        "Étape 2 : Calcul de $x'(t)$ et $y'(t)$ en utilisant les règles de dérivation des quotients.",
+        "Étape 3 : Établissement du tableau de variations double avec les valeurs remarquables en $0$, $\\frac{\\pi}{2}$ et $\\pi$.",
+        "Étape 4 : Identification des tangentes aux points d'intersection avec les axes."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Tracé complet de la courbe fermée avec indication des axes de symétrie et des tangentes aux sommets."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le vecteur vitesse d'une courbe paramétrée M(t) = (x(t), y(t)) ?",
+      "options": [
+        "v(t) = x(t)i + y(t)j",
+        "v(t) = x'(t)i + y'(t)j",
+        "v(t) = x''(t)i + y''(t)j",
+        "v(t) = -y'(t)i + x'(t)j"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le vecteur vitesse est par définition la dérivée du vecteur position par rapport au paramètre t, soit x'(t)i + y'(t)j."
+    },
+    {
+      "question": "Qu'appelle-t-on point stationnaire pour une courbe paramétrée ?",
+      "options": [
+        "Un point où x(t) = 0 et y(t) = 0",
+        "Un point où le vecteur vitesse est nul",
+        "Un point où la tangente est oblique",
+        "Un point où la dérivée seconde est nulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un point stationnaire est caractérisé par l'annulation simultanée des dérivées premières x'(t) et y'(t), ce qui annule le vecteur vitesse."
+    },
+    {
+      "question": "Si x'(t_0) = 0 et y'(t_0) \\neq 0, quelle est la nature de la tangente en ce point ?",
+      "options": [
+        "Horizontale",
+        "Oblique",
+        "Verticale",
+        "Inexistante"
+      ],
+      "correctIndex": 2,
+      "explanation": "La pente de la tangente étant y'(t_0) / x'(t_0), si x' s'annule alors que y' est non nul, la tangente est parallèle à l'axe des ordonnées (verticale)."
+    },
+    {
+      "question": "Comment réduit-on l'intervalle d'étude si x(-t) = x(t) et y(-t) = -y(t) ?",
+      "options": [
+        "En étudiant l'intervalle [0, T/2] et par symétrie par rapport à l'axe (O, i)",
+        "En étudiant l'intervalle [-T/2, T/2] sans symétrie",
+        "En étudiant l'intervalle [0, T] par translation",
+        "En étudiant l'intervalle [t_0, t_0 + 2T]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les relations x(-t) = x(t) et y(-t) = -y(t) traduisent une symétrie par rapport à l'axe des abscisses, ce qui permet de restreindre l'étude aux t positifs."
+    },
+    {
+      "question": "Que vaut la période des fonctions cos(t) et sin(t) dans l'étude des courbes paramétrées trigonométriques ?",
+      "options": [
+        "pi / 2",
+        "pi",
+        "2 * pi",
+        "4 * pi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les fonctions sinus et cosinus de base ont une période fondamentale égale à 2 * pi."
+    },
+    {
+      "question": "Quel est l'intérêt principal d'établir un tableau de variations double ?",
+      "options": [
+        "Calculer directement l'aire sous la courbe",
+        "Étudier simultanément le signe de x'(t) et y'(t) pour connaître le sens de parcours",
+        "Trouver les racines d'un polynôme de degré 3",
+        "Vérifier la continuité de la fonctionnelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tableau double permet de visualiser clairement les variations de x et de y en fonction du paramètre t pour tracer correctement la courbe."
+    }
+  ],
+  "fiche_memo": [
+    "Une courbe paramétrée est définie par M(t) = (x(t), y(t)) dans un repère orthonormé.",
+    "Le vecteur vitesse est donné par v(t) = x'(t)i + y'(t)j.",
+    "Un point stationnaire vérifie x'(t_0) = 0 et y'(t_0) = 0.",
+    "Une tangente est horizontale si y'(t_0) = 0 avec x'(t_0) \\neq 0.",
+    "Une tangente est verticale si x'(t_0) = 0 avec y'(t_0) \\neq 0.",
+    "La périodicité et les symétries permettent de réduire l'intervalle d'étude du paramètre t."
+  ],
+  "lexique": [
+    {
+      "terme": "Courbe paramétrée",
+      "definition": "Ensemble des points du plan dont les coordonnées sont des fonctions d'une variable réelle appelée paramètre."
+    },
+    {
+      "terme": "Vecteur vitesse",
+      "definition": "Vecteur dérivé du vecteur position par rapport au paramètre t, déterminant la direction du mouvement."
+    },
+    {
+      "terme": "Point stationnaire",
+      "definition": "Point de la courbe où le vecteur vitesse est nul."
+    },
+    {
+      "terme": "Tableau de variations double",
+      "definition": "Tableau synoptique présentant l'évolution conjointe des coordonnées x(t) et y(t) selon le paramètre."
+    },
+    {
+      "terme": "Branche infinie",
+      "definition": "Comportement asymptotique d'une courbe lorsque le paramètre tend vers une valeur où x(t) ou y(t) tend vers l'infini."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude complète des courbes paramétrées dans le plan : réduction du domaine par symétries et périodicité, calcul du vecteur vitesse, tableau de variations double et détermination des tangentes et points stationnaires."
+}

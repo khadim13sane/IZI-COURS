@@ -1,0 +1,290 @@
+{
+  "id": "tle-maths-01-limites-continuite-bijection",
+  "niveau": "terminale",
+  "serie": "L, S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Limites, continuité, TVI et bijection réciproque",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Lever les formes indeterminees et etudier toutes les branches infinies (asymptotes, branches paraboliques)",
+    "Appliquer le TVI et le theoreme de la bijection (f continue et strictement monotone)",
+    "Determiner les proprietes et la derivee d'une fonction reciproque f^(-1)"
+  ],
+  "prerequis": [
+    "Notions de fonctions d'une variable reelle en classe de Premiere",
+    "Derivation et etude de variations",
+    "Limites usuelles et operations sur les limites"
+  ],
+  "sections": [
+    {
+      "titre": "1. Branches infinies et etude asymptotique",
+      "explication_complete": [
+        "L'etude d'une fonction au voisinage de l'infini necessite l'analyse du comportement de sa representation graphique lorsque l'abscisse tend vers plus l'infini ou moins l'infini. Cette etude conduit a la notion de branches infinies, classee en asymptotes (horizontales, verticales ou obliques) et en branches paraboliques.",
+        "Soit $f$ une fonction definie sur un intervalle de la forme $[a, +\\infty[$. Si $\\lim_{x \\to +\\infty} f(x) = b$ (ou $b$ est un nombre reel), alors la droite d'equation $y = b$ est dite asymptote horizontale a la courbe representative $\\mathcal{C}_f$ en $+\\infty$.",
+        "Pour determiner l'existence d'une asymptote oblique d'equation $y = ax + b$, on calcule d'abord le rapport $\\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$. Si cette limite est egale a un reel non nul $a$, on calcule ensuite $\\lim_{x \\to \\pm\\infty} (f(x) - ax)$. Si cette derniere limite est un reel $b$, alors la droite d'equation $y = ax + b$ est asymptote oblique a $\\mathcal{C}_f$ au voisinage de l'infini.",
+        "Lorsque le rapport $\\frac{f(x)}{x}$ tend vers l'infini en l'infini, la courbe presente une branche parabolique de direction l'axe des ordonnees. Si ce rapport tend vers zero, la direction est celle de l'axe des abscisses."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Recherche d'asymptote oblique",
+          "contenu": "Soit $f$ une fonction. Si $\\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x} = a$ et $\\lim_{x \\to \\pm\\infty} (f(x) - ax) = b$ avec $a \\neq 0$, alors la droite d'equation $y = ax + b$ est asymptote a la courbe de $f$ en $\\pm\\infty$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Etude d'une branche infinie",
+          "contenu": "Soit la fonction $f$ definie sur $\\mathbb{R} \\setminus \\{1\\}$ par $f(x) = \\frac{2x^2 - 3x + 5}{x - 1}$. Etudions ses branches infinies en $+\\infty$.",
+          "conclusion": "On a $\\lim_{x \\to +\\infty} f(x) = +\\infty$. Calculons $\\frac{f(x)}{x} = \\frac{2x^2 - 3x + 5}{x^2 - x}$, sa limite en $+\\infty$ est $2$. Ensuite, $f(x) - 2x = \\frac{2x^2 - 3x + 5 - 2x(x - 1)}{x - 1} = \\frac{-x + 5}{x - 1}$, dont la limite en $+\\infty$ est $-1$. La droite d'equation $y = 2x - 1$ est donc asymptote oblique en $+\\infty$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Formes indeterminees usuelles",
+          "contenu": "Ne jamais conclure hâtivement sur une limite comportant les formes indeterminees du type $+\\infty - \\infty$, $0 \\times \\infty$, $\\frac{0}{0}$ ou $\\frac{\\infty}{\\infty}$ sans avoir effectue une transformation algebrique prealable (factorisation, conjuge, developpement limite)."
+        }
+      ],
+      "formules": [
+        "\\lim_{x \\to \\pm\\infty} f(x) = b \\implies y = b \\text{ (Asymptote horizontale)}",
+        "\\lim_{x \\to x_0} f(x) = \\pm\\infty \\implies x = x_0 \\text{ (Asymptote verticale)}",
+        "y = ax + b \\text{ avec } a = \\lim \\frac{f(x)}{x} \\text{ et } b = \\lim (f(x) - ax)"
+      ]
+    },
+    {
+      "titre": "2. Continuite et Theoreme des Valeurs Intermediaires (TVI)",
+      "explication_complete": [
+        "La continuite d'une fonction en un point et sur un intervalle traduit le fait que sa courbe representative se trace sans lever le crayon. Analytiquement, une fonction $f$ est continue en $x_0$ si $\\lim_{x \\to x_0} f(x) = f(x_0)$.",
+        "Le Theoreme des Valeurs Intermediaires (TVI) est un outil fondamental de l'analyse mathematique. Il garantit que si une fonction est continue sur un intervalle $[a, b]$, alors elle prend toutes les valeurs comprises entre $f(a)$ et $f(b)$.",
+        "Corollaire important du TVI : Si $f$ est une fonction continue et strictement monotone sur un intervalle $[a, b]$, et si $f(a) \\times f(b) < 0$, alors l'equation $f(x) = 0$ admet une solution unique $\\alpha$ dans l'intervalle ouvert $(a, b)$. Ce resultat est largement exploite pour encadrer des solutions d'equations non algebriques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Theoreme des Valeurs Intermediaires (TVI)",
+          "contenu": "Soit $f$ une fonction definie et continue sur un intervalle $[a, b]$. Pour tout reel $k$ compris entre $f(a)$ et $f(b)$, il existe au moins un reel $c$ dans $[a, b]$ tel que $f(c) = k$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Demonstration de l'unicite d'une solution",
+          "contenu": "Pour prouver que l'equation $f(x) = 0$ admet une solution unique sur $[a, b]$, on verifie trois conditions : (1) $f$ est continue sur $[a, b]$, (2) $f$ est strictement monotone sur $[a, b]$, (3) $f(a) \\times f(b) < 0$ (ou 0 appartient a l'intervalle image)."
+        }
+      ],
+      "formules": [
+        "\\forall k \\in [f(a), f(b)], \\exists c \\in [a, b], f(c) = k",
+        "f \\text{ continue et strictement monotone sur } [a, b] \\implies \\text{Bijection de } [a, b] \\text{ vers } [f(a), f(b)]"
+      ]
+    },
+    {
+      "titre": "3. Theoreme de la bijection et fonction reciproque",
+      "explication_complete": [
+        "Soit $f$ une fonction continue et strictement monotone sur un intervalle $I$. D'apres le theoreme de la bijection, $f$ realise une bijection de l'intervalle $I$ vers l'intervalle $J = f(I)$.",
+        "Il existe alors une unique fonction, appelee fonction reciproque de $f$ et notee $f^{-1}$, definie de $J$ vers $I$, telle que pour tout $x \\in I$ et pour tout $y \\in J$ : $f(x) = y \\iff x = f^{-1}(y)$.",
+        "Les courbes representatives de $f$ et de $f^{-1}$ dans un repere orthonorme sont symetriques par rapport a la premiere bissectrice d'equation $y = x$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Proprietes de la fonction reciproque",
+          "contenu": "Si $f$ est continue et strictement monotone sur $I$, alors sa reciproque $f^{-1}$ est aussi continue et possede le meme sens de variation que $f$ sur $J = f(I)$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Determination d'une fonction reciproque",
+          "contenu": "Soit $f(x) = x^2$ sur $I = [0, +\\infty[$. $f$ est continue et strictement croissante sur $I$, son image est $J = [0, +\\infty[$. Pour $y \\in [0, +\\infty[$, resolvons $f(x) = y \\iff x^2 = y \\iff x = \\sqrt{y}$.",
+          "conclusion": "La fonction reciproque est $f^{-1}(y) = \\sqrt{y}$, soit $f^{-1}(x) = \\sqrt{x}$ pour $x \\in [0, +\\infty[$."
+        }
+      ],
+      "formules": [
+        "f(f^{-1}(x)) = x \\quad \\text{pour tout } x \\in J",
+        "f^{-1}(f(x)) = x \\quad \\text{pour tout } x \\in I"
+      ]
+    },
+    {
+      "titre": "4. Derivabilite de la fonction reciproque",
+      "explication_complete": [
+        "Soit $f$ une fonction continue et strictement monotone sur un intervalle $I$. Si $f$ est derivable en un point $x_0 \\in I$ et si $f'(x_0) \\neq 0$, alors la fonction reciproque $f^{-1}$ est derivable en $y_0 = f(x_0)$.",
+        "La derivee de la fonction reciproque s'exprime par la relation fondamentale : $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{f'(f^{-1}(y_0))}$.",
+        "Cette propriete permet de calculer les derivees de fonctions usuelles telles que la fonction racine carree ou les fonctions trigonometriques reciproques (arcsin, arccos, arctan)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule de derivation de la reciproque",
+          "contenu": "Si $f$ est derivable sur $I$ et $f' \\neq 0$ sur $I$, alors $f^{-1}$ est derivable sur $J = f(I)$ et pour tout $x \\in J$ : $(f^{-1})'(x) = \\frac{1}{f'(f^{-1}(x))}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Points a tangentes horizontales",
+          "contenu": "Si la derivee $f'(x_0)$ s'annule en un point, la fonction reciproque n'est pas derivable en $f(x_0)$ et sa courbe representative y admet une tangente verticale."
+        }
+      ],
+      "formules": [
+        "(f^{-1})'(x) = \\frac{1}{f'(f^{-1}(x))}",
+        "(\\arcsin)'(x) = \\frac{1}{\\sqrt{1 - x^2}}, \\quad (\\arctan)'(x) = \\frac{1}{1 + x^2}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de limites et asymptote oblique a Dakar",
+      "enonce": "Dans une etude economique simulee a Dakar, le cout total de production d'une entreprise est modelise par la fonction $C(x) = \\frac{3x^2 + 5x + 10}{x + 1}$ en millions de FCFA, ou $x$ represente la quantite produite en milliers d'unites. Etudier les branches infinies de la courbe de $C$ en $+\\infty$.",
+      "corrige_etapes": [
+        "Etape 1 : Calculer la limite de $C(x)$ en $+\\infty$. On trouve $\\lim_{x \\to +\\infty} C(x) = +\\infty$.",
+        "Etape 2 : Calculer le rapport $\\frac{C(x)}{x} = \\frac{3x^2 + 5x + 10}{x^2 + x}$. Sa limite en $+\\infty$ est $3$. On pose $a = 3$.",
+        "Etape 3 : Calculer la difference $C(x) - 3x = \\frac{3x^2 + 5x + 10 - 3x(x + 1)}{x + 1} = \\frac{2x + 10}{x + 1}$. Sa limite en $+\\infty$ est $2$. On pose $b = 2$.",
+        "Etape 4 : Conclure que la droite d'equation $y = 3x + 2$ est asymptote oblique a la courbe representative de $C$ en $+\\infty$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Application du TVI a Saint-Louis",
+      "enonce": "Soit la fonction $f$ definie sur $\\mathbb{R}$ par $f(x) = x^3 + 3x - 5$. Montrer que l'equation $f(x) = 0$ admet une unique solution $\\alpha$ dans l'intervalle $[1, 2]$ et donner un encadrement d'amplitude $0,5$ de $\\alpha$.",
+      "corrige_etapes": [
+        "Etape 1 : Verifier la continuite et la derivee. $f$ est une fonction polynome, donc continue et derivable sur $\\mathbb{R}$, en particulier sur $[1, 2]$.",
+        "Etape 2 : Calculer la derivee $f'(x) = 3x^2 + 3$. Pour tout $x \\in [1, 2]$, $f'(x) > 0$, donc $f$ est strictement croissante sur $[1, 2]$.",
+        "Etape 3 : Calculer les images des bornes : $f(1) = 1^3 + 3(1) - 5 = -1$ et $f(2) = 2^3 + 3(2) - 5 = 9$.",
+        "Etape 4 : On constate que $f(1) \\times f(2) = -9 < 0$. D'apres le TVI, il existe un unique $\\alpha \\in [1, 2]$ tel que $f(\\alpha) = 0$.",
+        "Etape 5 : Testons le milieu $1,5$ : $f(1,5) = (1,5)^3 + 3(1,5) - 5 = 3,375 + 4,5 - 5 = 2,875 > 0$. L'unique solution appartient donc a l'intervalle $[1; 1,5]$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Bijection reciproque et proprietes a Thies",
+      "enonce": "Soit $f$ la fonction definie sur $I = [0, +\\infty[$ par $f(x) = \\frac{x}{x + 1}$. 1) Montrer que $f$ realise une bijection de $I$ vers un intervalle $J$ a preciser. 2) Expliciter l'expression de la fonction reciproque $f^{-1}(x)$ pour tout $x \\in J$.",
+      "corrige_etapes": [
+        "Etape 1 : Etude de la variation de $f$. $f$ est derivable sur $[0, +\\infty[$ et $f'(x) = \\frac{1(x + 1) - x(1)}{(x + 1)^2} = \\frac{1}{(x + 1)^2} > 0$. $f$ est strictement croissante.",
+        "Etape 2 : Calcul de l'intervalle image $J$. $f(0) = 0$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Par continuite, $J = [0, 1[$.",
+        "Etape 3 : Resolution de l'equation $f(x) = y$ pour $y \\in [0, 1[$. $\\frac{x}{x + 1} = y \\iff x = y(x + 1) \\iff x(1 - y) = y \\iff x = \\frac{y}{1 - y}$.",
+        "Etape 4 : Conclure que $f^{-1}(x) = \\frac{x}{1 - x}$ pour tout $x \\in [0, 1[$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese baccalaureat : Etude complete et derivee de reciproque",
+      "enonce": "Soit la fonction $g$ definie sur $]0, +\\infty[$ par $g(x) = x - 1 + \\ln x$. 1) Etudier les variations de $g$ et calculer ses limites aux bornes. 2) Montrer que l'equation $g(x) = 0$ admet une solution unique $\\beta$ dans $]0, +\\infty[$. 3) Justifier que $g$ realise une bijection de $]0, +\\infty[$ vers $\\mathbb{R}$ et calculer la derivee de sa fonction reciproque en $0$.",
+      "corrige_etapes": [
+        "Etape 1 : Limites aux bornes de $]0, +\\infty[$. $\\lim_{x \\to 0^+} g(x) = 0 - 1 - \\infty = -\\infty$. $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
+        "Etape 2 : Derivation et variations. $g'(x) = 1 + \\frac{1}{x}$. Pour $x > 0$, $g'(x) > 0$. $g$ est strictement croissante sur $]0, +\\infty[$.",
+        "Etape 3 : Application du TVI. $g$ est continue et strictement croissante, changeant de signe de $-\\infty$ a $+\\infty$, donc l'equation $g(x) = 0$ admet une unique solution $\\beta$.",
+        "Etape 4 : Comme $g$ est continue et strictement croissante de $]0, +\\infty[$ sur $\\mathbb{R}$, elle realise une bijection vers $\\mathbb{R}$.",
+        "Etape 5 : Calculons $g(1) = 1 - 1 + \\ln(1) = 0$, donc $\\beta = 1$. La derivee de $g^{-1}$ en $0$ est $(g^{-1})'(0) = \\frac{1}{g'(g^{-1}(0))} = \\frac{1}{g'(1)} = \\frac{1}{1 + \\frac{1}{1}} = \\frac{1}{2}."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe representative de la fonction g et de sa reciproque dans un repere orthonorme, illustrant la symetrie par rapport a la droite d'equation y = x."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la condition suffisante pour qu'une fonction admette une asymptote horizontale d'equation y = L en plus l'infini ?",
+      "options": [
+        "La limite de f(x) en plus l'infini est egale a L.",
+        "La derivee f'(x) tend vers L en plus l'infini.",
+        "La limite de f(x)/x est egale a L.",
+        "La fonction est bornee sur l'intervalle."
+      ],
+      "correctIndex": 0,
+      "explanation": "Par definition, si la limite de f(x) quand x tend vers plus l'infini est un nombre reel L, la droite y = L est asymptote horizontale."
+    },
+    {
+      "question": "Que stipule le Theoreme des Valeurs Intermediaires (TVI) pour une fonction continue sur [a, b] ?",
+      "options": [
+        "La fonction est derivable sur tout l'intervalle.",
+        "Tout nombre k compris entre f(a) et f(b) possede au moins un antecedent c dans [a, b].",
+        "La fonction est necessairement croissante.",
+        "L'equation f(x) = 0 a toujours une solution unique."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le TVI garantit que l'image d'un intervalle par une fonction continue est un intervalle, donc toute valeur intermediaire est atteinte."
+    },
+    {
+      "question": "Soit f une fonction continue et strictement croissante sur [a, b]. Quel est son intervalle image J ?",
+      "options": [
+        "[f(b), f(a)]",
+        "]f(a), f(b)[",
+        "[f(a), f(b)]",
+        "\\mathbb{R}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Si f est continue et strictement croissante sur [a, b], l'intervalle image est exactement [f(a), f(b)]."
+    },
+    {
+      "question": "Quelle est la relation entre les courbes representatives d'une fonction bijective f et de sa reciproque f^(-1) dans un repere orthonorme ?",
+      "options": [
+        "Elles sont confondues.",
+        "Elles sont symetriques par rapport a l'axe des abscisses.",
+        "Elles sont symetriques par rapport a l'axe des ordonnees.",
+        "Elles sont symetriques par rapport a la droite d'equation y = x."
+      ],
+      "correctIndex": 3,
+      "explanation": "Les points (x, y) de la courbe de f deviennent (y, x) pour f^(-1), ce qui correspond a une symetrie axiale par rapport a la premiere bissectrice y = x."
+    },
+    {
+      "question": "Si f est derivable en x_0 et f'(x_0) = 0, que peut-on dire de la derivee de la fonction reciproque en f(x_0) ?",
+      "options": [
+        "La reciproque n'est pas derivable en ce point.",
+        "La derivee de la reciproque vaut zero.",
+        "La derivee de la reciproque vaut 1.",
+        "La reciproque est une constante."
+      ],
+      "correctIndex": 0,
+      "explanation": "La formule de la derivee de la reciproque fait intervenir l'inverse de la derivee de f, donc si f'(x_0) = 0, la reciproque n'est pas derivable."
+    },
+    {
+      "question": "Quelle est la valeur de la limite de \\ln(x)/x quand x tend vers +\\infty ?",
+      "options": [
+        "+\\infty",
+        "1",
+        "0",
+        "-\\infty"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par croissance comparee usuelle, les puissances l'emportent sur le logarithme en l'infini, donc la limite est nulle."
+    }
+  ],
+  "fiche_memo": [
+    "Une asymptote horizontale d'equation y = L existe si \\lim_{x \\to \\pm\\infty} f(x) = L.",
+    "Une asymptote oblique d'equation y = ax + b necessite a = \\lim \\frac{f(x)}{x} et b = \\lim (f(x) - ax).",
+    "Le TVI s'applique aux fonctions continues : si f(a) \\times f(b) < 0 et f strictement monotone, f(x) = 0 admet une unique solution.",
+    "La fonction reciproque f^(-1) existe si f est continue et strictement monotone.",
+    "Les courbes de f et f^(-1) sont symetriques par rapport a la droite y = x.",
+    "La derivee de la reciproque est donnee par (f^(-1))'(x) = \\frac{1}{f'(f^(-1)(x))}."
+  ],
+  "lexique": [
+    {
+      "terme": "Asymptote",
+      "definition": "Droite dont la distance a la courbe representative d'une fonction tend vers zero lorsque l'abscisse ou l'ordonnee tend vers l'infini."
+    },
+    {
+      "terme": "Branche infinie",
+      "definition": "Comportement d'une courbe representative d'une fonction lorsque l'une des coordonnees tend vers l'infini."
+    },
+    {
+      "terme": "Continuite",
+      "definition": "Propriete d'une fonction dont la representation graphique peut s'en tracer sans lever le crayon."
+    },
+    {
+      "terme": "Theoreme des Valeurs Intermediaires",
+      "definition": "Theoreme fondamental garantissant l'atteinte de toutes les valeurs comprises entre f(a) et f(b) par une fonction continue."
+    },
+    {
+      "terme": "Fonction reciproque",
+      "definition": "Fonction associee a une bijection qui associe a chaque element de l'ensemble d'arrivee son antecedent unique."
+    },
+    {
+      "terme": "Bijection",
+      "definition": "Application pour laquelle chaque element de l'ensemble d'arrivee a un antecedent unique et un seul dans l'ensemble de depart."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Analyse",
+  "resume_court": "Etude approfondie des limites, des branches infinies, du theoreme des valeurs intermediaires, de la bijection et de la derivee de la fonction reciproque conformement au programme de terminale."
+}

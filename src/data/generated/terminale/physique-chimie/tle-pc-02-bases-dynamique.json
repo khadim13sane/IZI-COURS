@@ -1,0 +1,267 @@
+{
+  "id": "tle-pc-02-bases-dynamique",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Bases de la dynamique : lois de Newton",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Énoncer les trois lois de Newton et identifier le domaine de validité d'un référentiel galiléen.",
+    "Appliquer le théorème du centre d'inertie pour trouver l'accélération ou une force inconnue.",
+    "Utiliser le théorème de l'énergie cinétique dans un problème mécanique."
+  ],
+  "prerequis": [
+    "Notions de cinématique du point matériel (vecteur position, vecteur vitesse, vecteur accélération).",
+    "Représentation des forces usuelles (poids, réaction du support, tension, forces de frottement).",
+    "Calcul vectoriel de base dans un repère cartésien."
+  ],
+  "sections": [
+    {
+      "titre": "1. Référentiels galiléens et cinématique vectorielle",
+      "explication_complete": [
+        "L'étude du mouvement d'un système matériel nécessite le choix préalable d'un solide de référence auquel est attaché un repère d'espace et une échelle de temps : c'est le référentiel. Cependant, les lois fondamentales de la dynamique ne s'appliquent pas de manière universelle dans n'importe quel référentiel.",
+        "Un référentiel galiléen (ou inertiel) est un référentiel dans lequel le principe d'inertie (première loi de Newton) est vérifié. En pratique, pour les expériences menées à la surface de la Terre, on utilise des référentiels approchés que sont le référentiel terrestre (lié à la Terre, supposé galiléen pour des durées d'expériences courtes devant la période de rotation terrestre), le référentiel géocentrique (centre au centre de la Terre et axes orientés vers des étoiles fixes, utilisé pour les satellites) et le référentiel héliocentrique (centre au centre du Soleil, utilisé pour les mouvements des planètes)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Référentiel galiléen",
+          "contenu": "Un référentiel est dit galiléen si tout corps sur lequel aucune force ne s'exerce (ou sur lequel la somme vectorielle des forces est nulle) y poursuit un mouvement rectiligne uniforme ou reste au repos."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Choix du référentiel",
+          "contenu": "Le référentiel terrestre ne peut être considéré comme rigoureusement galiléen que si la durée du phénomène étudié est très inférieure à 24 heures. Pour l'étude du mouvement de la Lune ou d'un satellite géostationnaire, le référentiel terrestre doit impérativement être abandonné au profit du référentiel géocentrique."
+        }
+      ],
+      "formules": [
+        "\\sum \\vec{F}_{ext} = \\vec{0} \\iff \\vec{v} = \\text{constante}"
+      ]
+    },
+    {
+      "titre": "2. Les trois lois de Newton",
+      "explication_complete": [
+        "Établies par Sir Isaac Newton en 1687 dans ses *Philosophiae Naturalis Principia Mathematica*, les lois de la dynamique constituent le socle de la mécanique classique. La première loi, ou principe d'inertie, pose les bases de l'existence des référentiels galiléens en affirmant qu'en l'absence de forces extérieures, un système conserve sa vitesse.",
+        "La deuxième loi de Newton, ou principe fondamental de la dynamique (PFD), quantifie l'effet d'une force sur un corps. Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système ponctuel de masse $m$ est égale au produit de sa masse par le vecteur accélération de son centre d'inertie.",
+        "La troisième loi de Newton, ou principe des actions réciproques, énonce que lorsque deux corps A et B interagissent, la force $\\vec{F}_{A/B}$ exercée par A sur B et la force $\\vec{F}_{B/A}$ exercée par B sur A sont opposées, c'est-à-dire qu'elles ont même droite d'action, même intensité et des sens contraires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Deuxième loi de Newton (PFD)",
+          "contenu": "Dans un référentiel galiléen, la somme vectorielle des forces extérieures s'exerçant sur un système matériel ponctuel de masse constante $m$ est proportionnelle à l'accélération $\\vec{a}_G$ de son centre d'inertie G : $$\\sum \\vec{F}_{ext} = m \\vec{a}_G$$"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Troisième loi de Newton",
+          "contenu": "Quels que soient les corps A et B en interaction, la force d'interaction $\\vec{F}_{A/B}$ et la force d'interaction $\\vec{F}_{B/A}$ sont liées par la relation vectorielle : $$\\vec{F}_{A/B} = - \\vec{F}_{B/A}$$"
+        }
+      ],
+      "formules": [
+        "\\sum \\vec{F}_{ext} = m \\vec{a}_G",
+        "\\vec{F}_{A/B} = - \\vec{F}_{B/A}"
+      ]
+    },
+    {
+      "titre": "3. Théorème du centre d'inertie et théorème de l'énergie cinétique",
+      "explication_complete": [
+        "Le théorème du centre d'inertie (TCI) est l'exploitation directe de la deuxième loi de Newton. En projetant la relation vectorielle $\\sum \\vec{F}_{ext} = m \\vec{a}_G$ dans un système d'axes cartésiens du repère d'étude, on obtient un système d'équations scalaires permettant de déterminer les composantes de l'accélération, puis par intégration temporelle, les équations horaires du mouvement.",
+        "Une autre approche puissante en dynamique est l'utilisation des méthodes énergétiques, notamment le théorème de l'énergie cinétique (TEC). Ce théorème relie la variation de l'énergie cinétique d'un système entre deux instants au travail des forces extérieures et intérieures qui s'exercent sur lui au cours du déplacement."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Application du TCI pour trouver une accélération ou une force",
+          "contenu": "1. Définir le système étudié et choisir un référentiel galiléen adapté.\n2. Faire le bilan rigoureux de toutes les forces extérieures s'exerçant sur le système.\n3. Appliquer la deuxième loi de Newton en écrivant la somme vectorielle des forces.\n4. Projeter cette relation vectorielle sur les axes du repère (souvent un axe tangentiel et un axe normal, ou un repère cartésien).\n5. Exploiter les équations scalaires obtenues pour isoler l'inconnue."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Théorème de l'énergie cinétique",
+          "contenu": "Dans un référentiel galiléen, la variation de l'énergie cinétique $\\Delta E_c$ d'un système entre une position initiale (A) et une position finale (B) est égale à la somme des travaux de toutes les forces extérieures s'exerçant sur le système au cours de ce déplacement : $$\\Delta E_c = E_{c,B} - E_{c,A} = \\sum W_{AB}(\\vec{F}_{ext})$$"
+        }
+      ],
+      "formules": [
+        "E_c = \\frac{1}{2} m v^2",
+        "W_{AB}(\\vec{F}) = \\int_{A}^{B} \\vec{F} \\cdot d\\vec{l}",
+        "W_{AB}(\\vec{P}) = m g (z_A - z_B)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Chute libre verticale d'une bille à Dakar",
+      "enonce": "On laisse tomber sans vitesse initiale une bille d'acier de masse $m = 100 \\text{ g}$ depuis le sommet de la canopée d'un parc à Dakar. On néglige les forces de frottement de l'air. On prend $g = 9{,}8 \\text{ m/s}^2$. Déterminer l'accélération de la bille, son expression de la vitesse à l'instant $t$ et la vitesse atteinte après une chute de hauteur $h = 5{,}0 \\text{ m}$.",
+      "corrige_etapes": [
+        "1. Choix du référentiel : Le référentiel terrestre est supposé galiléen pour la durée de l'expérience.",
+        "2. Système étudié : La bille d'acier de masse $m$.",
+        "3. Bilan des forces : La bille est soumise à son poids $\\vec{P} = m\\vec{g}$ (les frottements de l'air étant négligés).",
+        "4. Application de la 2ème loi de Newton : $\\sum \\vec{F}_{ext} = \\vec{P} = m\\vec{a}_G \\implies m\\vec{g} = m\\vec{a}_G \\implies \\vec{a}_G = \\vec{g}$.",
+        "5. Projection sur un axe vertical Ox orienté vers le bas : $a_x = g$.",
+        "6. Vitesse : Comme $a_x = \\frac{dv_x}{dt} = g$ et $v_x(0) = 0$, on obtient $v_x(t) = gt$.",
+        "7. Vitesse pour $h = 5{,}0 \\text{ m}$ par le TEC ou cinématique : $v^2 - 0 = 2gh \\implies v = \\sqrt{2 \\times 9{,}8 \\times 5{,}0} = 9{,}9 \\text{ m/s}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Caisse de marchandises sur un plan incliné à l'port de Thiès",
+      "enonce": "Une caisse de masse $m = 50 \\text{ kg}$ glisse le long d'un plan incliné d'un angle $\\alpha = 30^{\\circ}$ par rapport à l'horizontale. Le plan est supposé parfaitement lisse (sans frottement). Calculer l'accélération de la caisse et la norme de la force de réaction exercée par le plan.",
+      "corrige_etapes": [
+        "1. Référentiel terrestre galiléen.",
+        "2. Système : la caisse de masse $m$.",
+        "3. Forces : Poids $\\vec{P}$ et réaction normale du plan $\\vec{R}$ (pas de frottement).",
+        "4. PFD : $\\vec{P} + \\vec{R} = m\\vec{a}$.",
+        "5. Projection sur l'axe Ox dirigé vers le bas de la pente : $P \\sin(\\alpha) = m a \\implies mg \\sin(\\alpha) = m a \\implies a = g \\sin(\\alpha)$.",
+        "6. Application numérique : $a = 9{,}8 \\times \\sin(30^{\\circ}) = 4{,}9 \\text{ m/s}^2$.",
+        "7. Projection sur l'axe Oy perpendiculaire au plan : $R - P \\cos(\\alpha) = 0 \\implies R = mg \\cos(\\alpha) = 50 \\times 9{,}8 \\times \\cos(30^{\\circ}) = 424{,}35 \\text{ N}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant un plan incliné d'un angle alpha, une caisse dessus, avec les vecteurs Poids vertical vers le bas, Réaction perpendiculaire au plan, et les axes Ox et Oy."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Véhicule transportant des arachides sur une route de Saint-Louis",
+      "enonce": "Un camion vide de masse totale $M = 2000 \\text{ kg}$ roule sur une route horizontale rectiligne à Saint-Louis à la vitesse constante de $72 \\text{ km/h}$. Le conducteur freine brusquement, entraînant une force de freinage constante de valeur $F = 6000 \\text{ N}$. Déterminer la distance de freinage parcourue par le camion avant son arrêt complet.",
+      "corrige_etapes": [
+        "1. Conversion de la vitesse initiale : $v_0 = 72 \\text{ km/h} = \\frac{72}{3{,}6} = 20 \\text{ m/s}$.",
+        "2. Système : Le camion. Référentiel terrestre galiléen.",
+        "3. Forces exercées : Poids $\\vec{P}$, réaction normale $\\vec{R}$, et force de freinage $\\vec{f}$ (opposée au mouvement).",
+        "4. Application du théorème de l'énergie cinétique entre l'instant du freinage (A) et l'arrêt (B) : $\\Delta E_c = E_{c,B} - E_{c,A} = \\sum W_{AB}(\\vec{F})$.",
+        "5. Calculs des travaux : $W_{AB}(\\vec{P}) = 0$, $W_{AB}(\\vec{R}) = 0$, et $W_{AB}(\\vec{f}) = -f \\times d$, où $d$ est la distance de freinage.",
+        "6. Équation énergétique : $0 - \\frac{1}{2} M v_0^2 = -f \\times d$.",
+        "7. Isolation de $d$ : $d = \\frac{M v_0^2}{2f} = \\frac{2000 \\times (20)^2}{2 \\times 6000} = \\frac{800000}{12000} = 66{,}67 \\text{ m}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Mouvement sur piste circulaire et raccordement rectiligne",
+      "enonce": "Un mobile autoporteur assimilé à un point matériel de masse $m = 200 \\text{ g}$ aborde une portion rectiligne horizontale avec une vitesse $v_A = 4{,}0 \\text{ m/s}$. Il aborde ensuite une portion de piste circulaire de rayon $R = 1{,}5 \\text{ m}$ dans un plan vertical. En utilisant le théorème de l'énergie cinétique, calculer la vitesse du mobile au sommet S de la trajectoire circulaire située à une hauteur $h = 0{,}8 \\text{ m}$ au-dessus du point d'entrée A.",
+      "corrige_etapes": [
+        "1. Système : le mobile autoporteur. Référentiel terrestre galiléen.",
+        "2. Bilan des forces entre A et S : Le poids $\\vec{P}$ et la réaction de la piste $\\vec{R}$.",
+        "3. Remarque importante : La force de réaction de la piste $\\vec{R}$ est à tout instant perpendiculaire au déplacement (frottements négligés), son travail est donc nul : $W_{AS}(\\vec{R}) = 0$.",
+        "4. Application du théorème de l'énergie cinétique entre A et S : $\\frac{1}{2} m v_S^2 - \\frac{1}{2} m v_A^2 = W_{AS}(\\vec{P}) + W_{AS}(\\vec{R})$.",
+        "5. Expression du travail du poids : $W_{AS}(\\vec{P}) = -mg(z_S - z_A) = -mgh$.",
+        "6. Simplification par la masse $m$ : $\\frac{1}{2} v_S^2 - \\frac{1}{2} v_A^2 = -gh \\implies v_S^2 = v_A^2 - 2gh$.",
+        "7. Application numérique : $v_S^2 = (4{,}0)^2 - 2 \\times 9{,}8 \\times 0{,}8 = 16 - 15{,}68 = 0{,}32$. Donc $v_S = \\sqrt{0{,}32} \\approx 0{,}57 \\text{ m/s}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une piste montrant un point de départ A horizontal et une portion de boucle circulaire menant à un sommet S surélevé de h."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'un référentiel galiléen ?",
+      "options": [
+        "Un référentiel lié au Soleil obligatoirement",
+        "Un référentiel dans lequel le principe d'inertie est vérifié",
+        "Un référentiel en mouvement accéléré par rapport aux étoiles",
+        "Un référentiel où la force de pesanteur est nulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, un référentiel galiléen est un référentiel dans lequel la première loi de Newton (principe d'inertie) est vérifiée."
+    },
+    {
+      "question": "Quelle est l'expression mathématique de la deuxième loi de Newton pour un point matériel de masse constante ?",
+      "options": [
+        "\\sum \\vec{F}_{ext} = m \\vec{v}",
+        "\\sum \\vec{F}_{ext} = \\frac{1}{2} m \\vec{a}",
+        "\\sum \\vec{F}_{ext} = m \\vec{a}",
+        "\\sum \\vec{F}_{ext} = \\vec{0}"
+      ],
+      "correctIndex": 2,
+      "explanation": "La relation fondamentale de la dynamique énonce que la somme des forces extérieures est égale au produit de la masse par le vecteur accélération."
+    },
+    {
+      "question": "Que stipule la troisième loi de Newton (principe des actions réciproques) ?",
+      "options": [
+        "Les forces d'action et de réaction ont même sens.",
+        "Les forces d'action et de réaction s'exercent sur le même corps.",
+        "Les forces d'action et de réaction sont opposées : \\vec{F}_{A/B} = -\\vec{F}_{B/A}",
+        "La force d'action est toujours supérieure à la force de réaction."
+      ],
+      "correctIndex": 2,
+      "explanation": "Les forces d'interaction entre deux corps A et B sont égales en norme, colinéaires et de sens opposés."
+    },
+    {
+      "question": "Le théorème de l'énergie cinétique relie la variation d'énergie cinétique à :",
+      "options": [
+        "La somme des travaux des forces extérieures",
+        "La somme des forces exercées uniquement",
+        "La puissance mécanique totale",
+        "L'énergie potentielle du système"
+      ],
+      "correctIndex": 0,
+      "explanation": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux de toutes les forces extérieures appliquées au système."
+    },
+    {
+      "question": "Quel référentiel est le plus adapté pour étudier le mouvement d'un satellite artificiel autour de la Terre ?",
+      "options": [
+        "Le référentiel terrestre",
+        "Le référentiel géocentrique",
+        "Le référentiel héliocentrique",
+        "Le référentiel galactique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le référentiel géocentrique, dont l'origine est au centre de la Terre, est idéal pour l'étude des satellites terrestres."
+    },
+    {
+      "question": "Le travail du poids d'un corps de masse m se déplaçant d'une altitude z_A à une altitude z_B est donné par :",
+      "options": [
+        "mg(z_A - z_B)",
+        "mg(z_B - z_A)",
+        "\\frac{1}{2}mg(z_A - z_B)^2",
+        "-mgz_A"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le travail du poids ne dépend que de la différence d'altitude : W = mg(z_A - z_B)."
+    }
+  ],
+  "fiche_memo": [
+    "Un référentiel galiléen est un repère où le principe d'inertie est vérifié.",
+    "Première loi de Newton (Principe d'inertie) : si \\sum \\vec{F}_{ext} = \\vec{0}, alors \\vec{v} = \\text{constante}.",
+    "Deuxième loi de Newton (PFD) : \\sum \\vec{F}_{ext} = m \\vec{a}_G dans un référentiel galiléen.",
+    "Troisième loi de Newton : \\vec{F}_{A/B} = -\\vec{F}_{B/A}.",
+    "Énergie cinétique : E_c = \\frac{1}{2} m v^2.",
+    "Théorème de l'énergie cinétique : \\Delta E_c = \\sum W_{AB}(\\vec{F}_{ext}).",
+    "Travail du poids : W_{AB}(\\vec{P}) = mg(z_A - z_B)."
+  ],
+  "lexique": [
+    {
+      "terme": "Référentiel galiléen",
+      "definition": "Solide de référence muni d'un repère d'espace et de temps dans lequel la première loi de Newton est vérifiée."
+    },
+    {
+      "terme": "Centre d'inertie",
+      "definition": "Point géométrique moyen d'un système matériel, noté G, dont le mouvement est régi par le PFD."
+    },
+    {
+      "terme": "Accélération",
+      "definition": "Grandeur vectorielle caractérisant la variation du vecteur vitesse par unité de temps."
+    },
+    {
+      "terme": "Principe des actions réciproques",
+      "definition": "Loi physique selon laquelle toute action s'accompagne d'une réaction égale et opposée."
+    },
+    {
+      "terme": "Travail d'une force",
+      "definition": "Grandeur énergétique mesurant l'effet d'une force lors du déplacement de son point d'application."
+    },
+    {
+      "terme": "Énergie cinétique",
+      "definition": "Forme d'énergie liée à la vitesse et à la masse d'un système en mouvement."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Dynamique du point matériel",
+  "resume_court": "Ce chapitre introduit les fondements de la dynamique classique à travers l'étude rigoureuse des référentiels galiléens, des trois lois de Newton et des outils méthodologiques majeurs que sont le théorème du centre d'inertie et le théorème de l'énergie cinétique."
+}

@@ -1,0 +1,251 @@
+{
+  "id": "tle-ang-16-free-time-entertainment",
+  "niveau": "terminale",
+  "serie": "L",
+  "matiere": "anglais",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Theme: Free Time and Entertainment",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Discuss the benefits and risks of modern leisure",
+    "Contrast active cultural and sporting hobbies with passive screen consumption",
+    "Express preferences and habits in rich idiomatic English",
+    "Analyze the socioeconomic impact of the entertainment industry in Senegal"
+  ],
+  "prerequis": [
+    "Mastery of present and past tenses to describe habits",
+    "Use of connectors of contrast and concession (whereas, while, although)",
+    "Basic vocabulary related to technology and media"
+  ],
+  "sections": [
+    {
+      "titre": "1. From Traditional Leisure to Digital Entertainment",
+      "explication_complete": [
+        "Free time and entertainment have undergone a profound mutation over the last few decades, shifting from communal, outdoor traditional practices to hyper-connected, individualized digital consumption. In Senegal, as in the rest of the world, youth culture has transitioned from neighborhood wrestling matches (Laamb), storytelling under the baobab tree, and acoustic jam sessions to smartphone gaming, video-on-demand streaming, and social media scrolling.",
+        "This technological shift redefines the very definition of leisure. While traditional leisure fostered physical robustness, direct interpersonal communication, and deep community bonding, digital entertainment often isolates the individual behind a screen. However, digital platforms also offer unprecedented access to global knowledge, international cinema, and e-learning opportunities that bridge geographical divides.",
+        "Sociologically, this creates a generational gap. Older generations often view excessive screen time as idleness and a threat to cultural heritage, while the younger generation perceives digital platforms as spaces of liberation, self-expression, and global connectivity. Understanding this tension is essential for evaluating the psychological and social implications of modern entertainment."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Grammar Focus: Expressing Habits in the Past and Present",
+          "contenu": "Use 'used to + base verb' for past habits that no longer exist (e.g., 'We used to play football in the street'). Use 'be used to + gerund (-ing)' or 'get used to + gerund' for familiarity with a state or action (e.g., 'Senegalese youth are getting used to streaming movies online').",
+          "conclusion": "Do not confuse 'used to do' with 'be used to doing'."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Common Pitfall in Essay Writing",
+          "contenu": "Students often use 'free time' and 'spare time' interchangeably without varying their vocabulary. Enrich your writing with synonyms such as 'leisure hours', 'recreational activities', 'pastimes', and 'down-time'.",
+          "conclusion": "Lexical variety is a key grading criterion in the BAC English examination."
+        }
+      ],
+      "formules": [
+        "Present Habit: Subject + present simple + frequency adverb",
+        "Past Habit: Subject + used to + infinitive",
+        "Contrast: Whereas / While + clause, clause"
+      ]
+    },
+    {
+      "titre": "2. Active Hobbies Versus Passive Screen Consumption",
+      "explication_complete": [
+        "A critical debate surrounding modern entertainment is the dichotomy between active engagement and passive consumption. Active hobbies encompass physical sports, playing musical instruments, painting, community volunteering, and theatrical arts. These activities stimulate cognitive development, enhance physical health, and foster teamwork.",
+        "Conversely, passive screen consumption involves binge-watching television series, mindlessly scrolling through TikTok feeds, or playing video games for excessive hours without physical exertion. Medical studies consistently link excessive passive screen time to sedentary lifestyles, obesity, eye strain, attention deficit disorders, and sleep deprivation.",
+        "Nevertheless, dismissing all screen-based activities as harmful would be reductive. Many digital platforms host educational content, creative design software, and interactive problem-solving games that stimulate intellectual curiosity. The key challenge lies in achieving a healthy balance between digital immersion and real-world physical engagement."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structuring a Discussion Essay on Leisure",
+          "contenu": "When asked whether technology ruins leisure time, adopt a nuanced approach (thesis, antithesis, synthesis). Paragraph 1: Acknowledge the benefits of digital connectivity. Paragraph 2: Highlight the risks of alienation and sedentary behavior. Paragraph 3: Propose a balanced perspective.",
+          "conclusion": "A balanced conclusion always scores higher than a dogmatic one."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Idiomatic Expressions for Preferences",
+          "contenu": "Instead of writing 'I like sports', use idiomatic variations: 'I am dead keen on football', 'Outdoor sports are right up my street', or 'I am not really a big fan of video games; I prefer physical exertion.'",
+          "conclusion": "Idioms demonstrate linguistic maturity."
+        }
+      ],
+      "formules": [
+        "Preference: To be keen on / to be fond of / to be into + gerund",
+        "Dislike: To be averse to / not to care much for + noun"
+      ]
+    },
+    {
+      "titre": "3. The Socio-Economic Impact of the Entertainment Industry in West Africa",
+      "explication_complete": [
+        "Entertainment is no longer viewed merely as a pastime; it is a booming economic sector known as the 'creative economy'. In Senegal, the music industry (Mbalax and urban hip-hop), the booming local film industry (Série télévisées like 'Maîtresse d'un homme marié'), and the fashion sector generate thousands of jobs for young professionals.",
+        "Major festivals such as the Dakar Biennale (Dak'Art) or local concerts contribute significantly to tourism and urban development. However, piracy, lack of intellectual property enforcement, and limited institutional funding remain major obstacles preventing artists from fully reaping the financial rewards of their labor.",
+        "Thus, investing in leisure infrastructure—such as modern community centers, theaters, and sports complexes—is a political and economic imperative for African governments aiming to harness the demographic dividend of their youth."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Vocabulary of the Creative Economy",
+          "contenu": "Key terms include: 'creative industry', 'intellectual property', 'copyright infringement', 'cultural heritage', 'monetization', and 'socio-economic development'.",
+          "conclusion": "Integrate these terms into essays dealing with arts and culture."
+        }
+      ],
+      "formules": [
+        "Economic impact: Subject + drive economic growth / boost employment rates"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulary matching on leisure activities",
+      "enonce": "Match the following definitions with the correct leisure-related term: 1. Spending hours watching multiple episodes of a show. 2. A traditional Senegalese wrestling match. 3. Physical inactivity resulting from too much screen time. Terms: Sedentary lifestyle, Binge-watching, Laamb.",
+      "corrige_etapes": [
+        "Step 1: Analyze definition 1. Watching multiple episodes in one sitting corresponds to 'Binge-watching'.",
+        "Step 2: Analyze definition 2. The traditional wrestling sport in Senegal is 'Laamb'.",
+        "Step 3: Analyze definition 3. Physical inactivity linked to screens is 'Sedentary lifestyle'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Grammar transformation: Used to vs Be used to",
+      "enonce": "Rewrite the following sentences using 'used to' or 'be used to': a) When I was younger, I played marbles in the dirt every weekend. b) Fatou lives in Dakar now; she no longer finds the noisy traffic strange.",
+      "corrige_etapes": [
+        "Step 1: For sentence a, past habit is expressed. Answer: 'When I was younger, I used to play marbles in the dirt every weekend.'",
+        "Step 2: For sentence b, familiarity with a state is expressed. Answer: 'Fatou is used to the noisy traffic in Dakar now.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Commentary on screen addiction",
+      "enonce": "Read the following statement: 'Smartphones have turned our youth into digital zombies, destroying real human interactions in Dakar.' Write a 150-word argumentative paragraph discussing this viewpoint using contrast connectors.",
+      "corrige_etapes": [
+        "Step 1: State the thesis acknowledging the critics' viewpoint on screen isolation.",
+        "Step 2: Introduce a counter-argument using 'While' or 'Whereas' regarding global connectivity and educational access.",
+        "Step 3: Conclude with a synthesized perspective advocating for digital moderation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "BAC Essay Question: Active vs Passive Leisure",
+      "enonce": "Some argue that modern entertainment makes teenagers passive and lazy, whereas others believe it fosters creativity and global awareness. Discuss this statement in 250 to 300 words, using examples from your daily life in Senegal.",
+      "corrige_etapes": [
+        "Step 1: Write a clear introduction defining modern entertainment and setting up the problem (passive consumption vs active digital creation).",
+        "Step 2: Develop paragraph 1 focusing on the dangers of passive consumption (sedentary lifestyle, social media addiction, loss of traditional outdoor games).",
+        "Step 3: Develop paragraph 2 highlighting the benefits (online education, creative digital arts, access to global knowledge).",
+        "Step 4: Write a balanced conclusion summarizing the main points and suggesting parental and personal regulation."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the phrasal verb 'to chill out' mean?",
+      "options": [
+        "To freeze outside",
+        "To relax and rest",
+        "To panic in an emergency",
+        "To work overtime"
+      ],
+      "correctIndex": 1,
+      "explanation": "'To chill out' is an informal idiomatic expression meaning to relax, calm down, or take a rest."
+    },
+    {
+      "question": "Which of the following describes a 'sedentary lifestyle'?",
+      "options": [
+        "Running a marathon every weekend",
+        "Working as a nomadic herder",
+        "Spending excessive time sitting or inactive",
+        "Traveling constantly across borders"
+      ],
+      "correctIndex": 2,
+      "explanation": "A sedentary lifestyle refers to a mode of living characterized by much sitting and little physical activity."
+    },
+    {
+      "question": "Choose the correct grammatical form: 'I am accustomed to _______ long hours on my computer.'",
+      "options": [
+        "spend",
+        "spending",
+        "spent",
+        "have spent"
+      ],
+      "correctIndex": 1,
+      "explanation": "The expression 'to be accustomed to' or 'to be used to' is followed by a gerund (-ing form)."
+    },
+    {
+      "question": "What is 'binge-watching'?",
+      "options": [
+        "Eating food while watching sports",
+        "Watching television news for 5 minutes",
+        "Watching multiple episodes of a series in one sitting",
+        "Refusing to watch screens"
+      ],
+      "correctIndex": 2,
+      "explanation": "Binge-watching means viewing several episodes of a television program in rapid succession."
+    },
+    {
+      "question": "Which connector expresses contrast?",
+      "options": [
+        "Furthermore",
+        "Consequently",
+        "Whereas",
+        "In addition"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Whereas' is a conjunction used to contrast two different facts or ideas."
+    },
+    {
+      "question": "What does 'Laamb' represent in Senegalese culture?",
+      "options": [
+        "A video game tournament",
+        "Traditional Senegalese wrestling",
+        "A streaming platform",
+        "A musical instrument"
+      ],
+      "correctIndex": 1,
+      "explanation": "Laamb is the national traditional wrestling sport in Senegal, combining athletic prowess with cultural mysticism."
+    }
+  ],
+  "fiche_memo": [
+    "Use 'used to + base verb' for discontinued past habits.",
+    "Use 'be used to + gerund' for present familiarity with an action.",
+    "Contrast digital leisure and traditional hobbies using 'while', 'whereas', and 'conversely'.",
+    "Key vocabulary: sedentary lifestyle, binge-watching, pastime, creative economy, leisure hours.",
+    "Avoid overusing 'like'; use idiomatic preferences such as 'to be keen on' or 'to be right up my street'.",
+    "Structure essays with a balanced thesis, antithesis, and synthesis."
+  ],
+  "lexique": [
+    {
+      "terme": "Leisure",
+      "definition": "Free time spent away from work, school, or domestic chores for relaxation and enjoyment."
+    },
+    {
+      "terme": "Sedentary",
+      "definition": "Tending to spend much time seated; somewhat inactive."
+    },
+    {
+      "terme": "Binge-watching",
+      "definition": "The practice of watching multiple episodes of a television series in rapid succession."
+    },
+    {
+      "terme": "Pastime",
+      "definition": "An activity that someone does regularly for enjoyment when they are not working."
+    },
+    {
+      "terme": "Creative economy",
+      "definition": "An evolving economic concept based on creative assets potentially generating economic growth."
+    },
+    {
+      "terme": "Tradition",
+      "definition": "The transmission of customs or beliefs from generation to generation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of modern leisure, contrasting digital entertainment with traditional Senegalese hobbies, examining socioeconomic impacts, and mastering idiomatic English."
+}

@@ -1,0 +1,266 @@
+{
+  "id": "tle-pc-18-acides-carboxyliques-derives",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Acides carboxyliques et dérivés",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Ecrire l'equation de la reaction d'esterification et connaitre ses caracteristiques",
+    "Utiliser les derives d'acides pour obtenir une synthese rapide et totale",
+    "Ecrire l'equation de la saponification d'un ester",
+    "Calculer le rendement d'une synthese organique"
+  ],
+  "prerequis": [
+    "Nomenclature des composes organiques oxygenes",
+    "Notions de vitesse de reaction et d'equilibre chimique",
+    "Test d'identification des fonctions chimiques"
+  ],
+  "sections": [
+    {
+      "titre": "1. Acides carboxyliques et esterification",
+      "explication_complete": [
+        "Un acide carboxylique est un compose organique caracterise par la presence du groupe carboxyle $-COOH$. Sa formule generale semi-developpee est $R-COOH$ ou $R$ represente un groupe alkyle ou un atome d'hydrogene.",
+        "L'esterification est la reaction chimique entre un acide carboxylique et un alcool. Elle conduit a la formation d'un ester et d'eau. Cette transformation chimique est modelisee par l'equation bilan suivante :",
+        "$$R-COOH + R'-OH \\rightleftarrows R-COO-R' + H_2O$$",
+        "Cette reaction presente des caracteristiques fondamentales : elle est lente, athermique (ou faiblement thermique) et limitee par la reaction inverse, appelee hydrolyse de l'ester."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Nomenclature des esters",
+          "contenu": "Le nom d'un ester comporte deux termes : le premier derive de l'acide carboxylique en remplacant la terminaison $-ique$ par $-oate$ ; le second designe le groupe alkyle venants de l'alcool avec la terminaison $-yle$. Exemple : l'ethanoate de etyle.",
+          "conclusion": "La chaine principale porte le groupe ester $-COO-$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Etude cinetique et etat d'equilibre",
+          "contenu": "Pour accelerer l'atteinte de l'equilibre sans modifier la composition du melange a l'equilibre, on chauffe le melange a reflux en presence d'ions oxonium $H_3O^+$ qui jouent le role de catalyseur. On peut deplacer l'equilibre en introduisant un reactif en exces ou en eliminant l'un des produits au fur et a mesure de sa formation."
+        }
+      ],
+      "formules": [
+        "R-COOH + R'-OH \\rightleftarrows R-COO-R' + H_2O",
+        "K = \\frac{[Ester][Eau]}{[Acide][Alcool]}"
+      ]
+    },
+    {
+      "titre": "2. Hydrolyse des esters et etat d'equilibre",
+      "explication_complete": [
+        "L'hydrolyse d'un ester est la reaction inverse de l'esterification. Elle correspond a l'action de l'eau sur un ester pour donner un acide carboxylique et un alcool.",
+        "$$R-COO-R' + H_2O \\rightleftarrows R-COOH + R'-OH$$",
+        "Le systeme chimique evolue vers un etat d'equilibre dynamique caracterise par une constante d'equilibre $K$. Le taux d'avancement final $\\tau$ depend de la nature des reactifs engages (primaire, secondaire ou tertiaire) et des proportions initiales des reactifs."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Limites de l'esterification directe",
+          "contenu": "Avec un alcool primaire ou secondaire, le rendement de l'esterification directe ne depasse generalement pas $67\\%$ pour des melanges stoechiometriques. Il chute a $50\\%$ pour un alcool secondaire et a $5\\%$ pour un alcool tertiaire en raison de l'encombrement sterique."
+        }
+      ],
+      "formules": [
+        "\\tau = \\frac{n_{f}(ester)}{n_{max}(ester)}"
+      ]
+    },
+    {
+      "titre": "3. Derives d'acides : anhydrides et chlorures d'acyle",
+      "explication_complete": [
+        "Pour ameliorer le rendement et la rapidite d'une synthese d'ester, on remplace l'acide carboxylique par un derive plus reactif : l'anhydride d'acide ou le chlorure d'acyle.",
+        "Le chlorure d'acyle possede la formule generale $R-COCl$. Sa reaction avec un alcool est totale, rapide et exothermique. Elle conduit a la formation d'un ester et de chlorure d'hydrogene gazeux $HCl$.",
+        "$$R-COCl + R'-OH \\rightarrow R-COO-R' + HCl$$",
+        "L'anhydride d'acide de formule $(R-CO)_2O$ reagit egalement de maniere totale et rapide avec un alcool pour donner un ester et un acide carboxylique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Synthese rapide de l'ethanoate de linalyle",
+          "contenu": "La reaction entre l'anhydride ethanoique et le linalol permet d'obtenir rapidement l'ethanoate de linalyle sans necessiter de chauffage prolonge. L'equation est : $(CH_3CO)_2O + C_{10}H_{17}OH \\rightarrow CH_3COOC_{10}H_{17} + CH_3COOH$.",
+          "conclusion": "L'utilisation d'un derive d'acide rend la synthese totale et rapide."
+        }
+      ],
+      "formules": [
+        "R-COCl + R'-OH \\rightarrow R-COO-R' + HCl",
+        "(R-CO)_2O + R'-OH \\rightarrow R-COO-R' + R-COOH"
+      ]
+    },
+    {
+      "titre": "4. Saponification des esters",
+      "explication_complete": [
+        "La saponification est l'action d'une solution aqueuse d'hydroxyde de sodium ($Na^+ + OH^-$) ou de potassium sur un ester. C'est une reaction totale et lente a temperature ambiante, mais rapide a chaud.",
+        "$$R-COO-R' + Na^+ + OH^- \\rightarrow R-COO^- + Na^+ + R'-OH$$",
+        "Cette reaction est fondamentale dans l'industrie pour la fabrication des savons, qui sont des sels carboxylates de sodium ou de potassium a longue chaine carbonee."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Caracteristiques de la saponification",
+          "contenu": "La saponification est totale (contrairement a l'esterification qui est limitee) et athermique dans ses aspects globaux. Les ions hydroxyde $OH^-$ jouent le role de reactif et non de simple catalyseur.",
+          "conclusion": "Le produit organique obtenu est un ion carboxylate et un alcool."
+        }
+      ],
+      "formules": [
+        "R-COO-R' + OH^- \\rightarrow R-COO^- + R'-OH"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Synthese de l'ethanoate de propyle au laboratoire",
+      "enonce": "Dans un ballon, on introduit un volume $V_1 = 15,0\\text{ mL}$ d'acide ethanoique et un volume $V_2 = 18,0\\text{ mL}$ de propan-1-ol. On ajoute quelques gouttes d'acide sulfurique concentre et des pierres ponces. On chauffe a reflux pendant deux heures. 1. Ecrire l'equation de la reaction. 2. Calculer les quantites de matiere initiales des reactifs. Donnees : masse volumique de l'acide ethanoique $\\rho_1 = 1,05\\text{ g/mL}$, masse molaire $M_1 = 60,0\\text{ g/mol}$ ; masse volumique du propan-1-ol $\\rho_2 = 0,80\\text{ g/mL}$, masse molaire $M_2 = 60,0\\text{ g/mol}$.",
+      "corrige_etapes": [
+        "1. Equation de la reaction : $CH_3COOH + CH_3-CH_2-CH_2-OH \\rightleftarrows CH_3-COO-CH_2-CH_2-CH_3 + H_2O$.",
+        "2. Calcul des masses : $m_1 = \\rho_1 \\times V_1 = 1,05 \\times 15,0 = 15,75\\text{ g}$.",
+        "Quantite initiale d'acide : $n_1 = \\frac{15,75}{60,0} = 0,262\\text{ mol}$.",
+        "Masse de propan-1-ol : $m_2 = 0,80 \\times 18,0 = 14,4\\text{ g}$.",
+        "Quantite initiale d'alcool : $n_2 = \\frac{14,4}{60,0} = 0,240\\text{ mol}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Etude comparative de l'esterification et de la saponification",
+      "enonce": "A Dakar, un eleve dispose d'un ester $E$ de formule $C_4H_8O_2$. 1. Donner les formules semi-developpees possibles pour cet ester et leurs noms. 2. On fait reagir cet ester avec de la soude. Ecrire l'equation bilan. 3. Pourquoi dit-on que cette reaction est totale alors que l'esterification est limitee ?",
+      "corrige_etapes": [
+        "1. Formules possibles : ethanoate d'ethyle ($CH_3-CO-O-CH_2-CH_3$), propanoate de methyle ($CH_3-CH_2-CO-O-CH_3$), methanoate de propyle ($H-CO-O-CH_2-CH_2-CH_3$).",
+        "2. Exemple avec l'ethanoate d'ethyle : $CH_3-COOCH_2CH_3 + Na^+ + OH^- \\rightarrow CH_3-COO^- + Na^+ + CH_3CH_2OH$.",
+        "3. La saponification est totale car l'ion carboxylate forme ne reagit pas de maniere efficace avec l'alcool pour reformer l'ester, contrairement a l'eau dans l'esterification directe."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Preparation industrielle d'un arome a Saint-Louis",
+      "enonce": "Dans une unite de production agroalimentaire a Saint-Louis, on souhaite preparer de l'ethanoate de 3-methylbutyle (arome de banane). On fait reagir $0,50\\text{ mol}$ d'acide ethanoique et $0,50\\text{ mol}$ de 3-methylbutan-1-ol. A l'equilibre, il s'forme $0,33\\text{ mol}$ d'ester. 1. Ecrire l'equation de la reaction. 2. Calculer le rendement de cette synthese. 3. Comment modifier le protocole pour obtenir un rendement superieur a $90\\%$, sans changer les reactifs initiaux ?",
+      "corrige_etapes": [
+        "1. Equation : $CH_3COOH + (CH_3)_2CH-CH_2-CH_2OH \\rightleftarrows CH_3-COO-CH_2-CH_2-CH(CH_3)_2 + H_2O$.",
+        "2. Rendement : $r = \\frac{n_{experimental}}{n_{max}} = \\frac{0,33}{0,50} = 0,66$ soit $66\\%$.",
+        "3. Pour ameliorer le rendement, on peut utiliser l'un des reactifs en exces (generalement l'alcool le moins couteux) ou eliminer l'eau formee au fur et a mesure par distillation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Utilisation d'un chlorure d'acyle a Thies",
+      "enonce": "Au lycee de Thies, un professeur realise la reaction entre le chlorure d'ethanoyle et le méthanol. 1. Ecrire l'equation de la reaction. 2. Preciser ses caracteristiques principales. 3. Calculer la masse d'ester obtenue si l'on engage $0,20\\text{ mol}$ de chlorure d'ethanoyle avec un rendement de $100\\%$.",
+      "corrige_etapes": [
+        "1. Equation : $CH_3-COCl + CH_3-OH \\rightarrow CH_3-COO-CH_3 + HCl$.",
+        "2. Caracteristiques : rapide, totale et exothermique.",
+        "3. Quantite d'ester formee : $n(ester) = 0,20\\text{ mol}$. Masse molaire de l'ethanoate de methyle : $M = 74,0\\text{ g/mol}$. Masse : $m = 0,20 \\times 74,0 = 14,8\\text{ g}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le catalyseur usuel d'une esterification directe ?",
+      "options": [
+        "L'eau distillee",
+        "L'acide sulfurique concentre",
+        "L'hydroxyde de sodium",
+        "Le chlorure de sodium"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'acide sulfurique apporte les ions oxonium $H_3O^+$ qui catalysent la reaction d'esterification."
+    },
+    {
+      "question": "Quelles sont les caracteristiques de l'esterification directe ?",
+      "options": [
+        "Rapide, totale et exothermique",
+        "Lente, limitee et athermique",
+        "Rapide, limitee et endothermique",
+        "Lente, totale et exothermique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'esterification directe est une reaction lente, limitee par son inverse et athermique."
+    },
+    {
+      "question": "Quel derive d'acide permet une synthese d'ester totale et rapide avec un alcool ?",
+      "options": [
+        "Un alcane",
+        "Un ether-oxyde",
+        "Un chlorure d'acyle",
+        "Un ion carboxylate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le chlorure d'acyle reagit de maniere totale, rapide et exothermique avec les alcools."
+    },
+    {
+      "question": "Comment appelle-t-on la reaction d'un ester avec une base forte comme la soude ?",
+      "options": [
+        "Une esterification",
+        "Une saponification",
+        "Une deshydratation",
+        "Une halogenation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La reaction d'un ester par une solution d'hydroxyde de sodium est la saponification."
+    },
+    {
+      "question": "Quel est le rendement maximal d'une esterification avec un melange stoechiometrique d'alcool primaire et d'acide ?",
+      "options": [
+        "100 pourcent",
+        "67 pourcent",
+        "50 pourcent",
+        "5 pourcent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour un alcool primaire, le rendement limite est generalement de 67 pourcent."
+    },
+    {
+      "question": "Quel est le sous-produit gazeux lors de la reaction d'un chlorure d'acyle sur un alcool ?",
+      "options": [
+        "Le dioxyde de carbone",
+        "Le dihydrogene",
+        "Le chlorure d'hydrogene",
+        "Le monoxyde de carbone"
+      ],
+      "correctIndex": 2,
+      "explanation": "La reaction produit de l'ester et du chlorure d'hydrogene $HCl$ gazeux."
+    }
+  ],
+  "fiche_memo": [
+    "Un acide carboxylique a pour groupe caracteristique $-COOH$.",
+    "L'esterification directe est lente, limitee et athermique.",
+    "L'hydrolyse d'un ester est la reaction inverse de l'esterification.",
+    "Le rendement d'une synthese se calcule par le rapport de la quantite pratique sur la quantite maximale.",
+    "Les derives d'acides (chlorures d'acyle, anhydrides) permettent des syntheses rapides et totales.",
+    "La saponification est la reaction totale d'un ester par un ion hydroxyde donnant un savon.",
+    "Le chauffage a reflux evite les pertes de reactifs par evaporation."
+  ],
+  "lexique": [
+    {
+      "terme": "Acide carboxylique",
+      "definition": "Compose organique comportant le groupe carboxyle $-COOH$."
+    },
+    {
+      "terme": "Ester",
+      "definition": "Compose organique derive d'un acide carboxylique et d'un alcool, caracterise par le groupe $-COO-$."
+    },
+    {
+      "terme": "Esterification",
+      "definition": "Reaction chimique entre un acide carboxylique et un alcool conduisant a un ester et de l'eau."
+    },
+    {
+      "terme": "Saponification",
+      "definition": "Reaction d'un ester avec une base forte (soude ou potasse) produisant un savon et un alcool."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Rapport exprime en pourcentage entre la quantite de produit reellement obtenue et la quantite maximale theorique."
+    },
+    {
+      "terme": "Chauffage a reflux",
+      "definition": "Dispositif experimental permettant de chauffer un melangereactionnel sans perte de vapeurs par condensation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Chimie organique",
+  "resume_court": "Etude des acides carboxyliques, de l'equilibre d'esterification-hydrolyse, de l'utilisation des derives d'acides pour des syntheses totales et de la reaction de saponification."
+}

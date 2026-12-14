@@ -1,0 +1,247 @@
+{
+  "id": "tle-geo-09-asie-pacifique-emergence",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "L’Asie-Pacifique : facteurs d’émergence et limites",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Identifier les vagues d’industrialisation d’Asie orientale (Japon, 4 Dragons, Nouveaux Pays Industrialisés, Chine)",
+    "Expliquer les facteurs communs d’émergence (État stratège, éducation, remontée de filière)",
+    "Analyser les limites (dépendance extérieure, inégalités, tensions géopolitiques, environnement)"
+  ],
+  "prerequis": [
+    "Maitrise des notions de mondialisation et de centre/périphérie",
+    "Connaissance des dynamiques du commerce international",
+    "Notions de base sur les régimes politiques et économiques en Asie"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les vagues successives de l’émergence asiatique",
+      "explication_complete": [
+        "L’Asie-Pacifique constitue aujourd’hui le cœur dynamique de l’économie mondiale, un statut acquis au terme d’un processus d’industrialisation séquentiel et rapide que l’on qualifie de modèle des oies sauvages. Cette métaphore illustre la transmission du leadership économique d’un pays pionnier vers des économies suiveuses, caractérisées par des coûts de main-d’œuvre de plus en plus bas.",
+        "La première vague est incarnée par le Japon, qui, ruiné au lendemain de la Seconde Guerre mondiale, a su opérer une reconstruction fulgurante. Grâce à une politique volontariste axée sur l’exportation de produits manufacturés à forte valeur ajoutée, l’archipel nippon est devenu la deuxième puissance économique mondiale dès la fin des années 1960, s’imposant comme le modèle incontesté de la modernisation en Asie.",
+        "La deuxième vague voit l’émergence des Nouveaux Pays Industrialisés (NPI) d’Asie, communément appelés les Quatre Dragons ou les Quatre Petits Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour). Entre les années 1970 et 1990, ces territoires ont profité du transfert d’industries matures en provenance du Japon et des pays occidentaux pour bâtir des économies hautement industrialisées et intégrées à la mondialisation.",
+        "La troisième vague est portée par les Tigres ou Nouveaux Pays Industrialisés d’Asie du Sud-Est (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam). À partir des années 1980 et 1990, ces pays deviennent à leur tour des ateliers du monde pour l’assemblage et la transformation, bénéficiant des délocalisations en provenance des Dragons et du Japon.",
+        "Enfin, la quatrième vague, la plus spectaculaire par son volume, est celle de la Chine. À partir des réformes d’ouverture initiées par Deng Xiaoping en 1978, la Chine s’est imposée comme l’usine du monde, combinant une main-d’œuvre abondante et bon marché avec des zones économiques spéciales attractives pour les capitaux étrangers, pour devenir aujourd'hui la deuxième puissance économique et le premier exportateur mondial."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le modèle des oies sauvages",
+          "contenu": "Le développement économique de l'Asie orientale se fait par vagues successives. Lorsqu'un pays pionnier monte en gamme technologique, il cède ses industries traditionnelles et intensives en main-d'œuvre aux pays suiveurs dont les salaires sont plus faibles."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une chronologie de l'industrialisation",
+          "contenu": "Pour disserter sur l'émergence asiatique, il est indispensable de structurer sa démonstration de manière diachronique en distinguant clairement le Japon, les Dragons, les Tigres et la Chine, tout en montrant les interdépendances entre ces vagues."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les facteurs communs d’une réussite éclatante",
+      "explication_complete": [
+        "Si l’Asie-Pacifique a connu une telle trajectoire de croissance, ce n’est pas le fruit du seul hasard, mais la résultante de facteurs structurels endogènes et exogènes combinés. Le premier de ces facteurs réside dans l’omniprésence et l’efficacité de l’État stratège. Contrairement au dogme néolibéral du moindre État, les gouvernements asiatiques (Japon, Corée du Sud, Singapour, Chine) ont piloté l’économie d’une main de fer, protégeant les industries naissantes, subventionnant les secteurs clés et orientant l’épargne nationale vers l’investissement productif.",
+        "Le deuxième pilier de cette réussite est l’investissement massif dans le capital humain, en particulier l’éducation et la formation professionnelle. Inspirés par les traditions confucéennes qui valorisent l'effort, le mérite et le savoir, ces pays ont rapidement éradiqué l’analphabétisme et développé des systèmes éducatifs performants, orientés vers les sciences, les technologies, l'ingénierie et les mathématiques (STEM). Cette main-d’œuvre qualifiée et disciplinée a constitué un aimant puissant pour les investissements directs étrangers (IDE).",
+        "Le troisième facteur clé est la remontée de filière (ou upscaling). Les économies asiatiques ne se sont pas contentées de rester des ateliers d'assemblage sous-traitants. Grâce à des politiques de recherche et développement (R&D) agressives et à des transferts de technologie négociés avec les firmes multinationales, elles sont passées de la fabrication de bas de gamme à des productions à haute valeur ajoutée (électronique grand public, semi-conducteurs, automobile, intelligence artificielle, biotechnologies).",
+        "Enfin, l'insertion active dans la mondialisation par le biais des stratégies extraverties (Industrialisation par Substitution d'Importations rapidement dépassée au profit d'une Industrialisation orientée vers l'Exportation) a permis à ces pays de s'appuyer sur le marché mondial solvabilisé pour écouler leurs surplus de production, tout en attirant des flux massifs de capitaux et de technologies occidentaux."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas des Chaebols en Corée du Sud",
+          "contenu": "Les Chaebols sont de gigantesques conglomérats industriels familiaux et diversifiés (comme Samsung, Hyundai, LG) soutenus et financés par l'État coréen durant les phases de décollage économique. Ils ont permis de concentrer les ressources pour rivaliser avec les multinationales occidentales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre État stratège et économie administrée pure",
+          "contenu": "L'État stratège en Asie ne supprime pas l'économie de marché ; il l'encadre, la stimule et la protège par un interventionnisme ciblé, tout en laissant les entreprises s'affronter sur les marchés internationaux."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les limites et contradictions de l’émergence asiatique",
+      "explication_complete": [
+        "En dépit de performances macroéconomiques spectaculaires, le modèle de l'Asie-Pacifique présente des fragilités structurelles et des limites profondes qui hypothèquent sa durabilité. La première limite majeure réside dans la forte dépendance extérieure de ces économies. Fortement insérées dans les chaînes globales de valeur, elles restent vulnérables aux soubresauts de la conjoncture internationale, aux crises financières mondiales et aux barrières protectionnistes érigées par les pays occidentaux, notamment les États-Unis.",
+        "La deuxième limite concerne l'exacerbation des inégalités socio-spatiales. La croissance rapide a profité de manière inégale aux populations et aux territoires. On assiste à une fracture béante entre des littoraux ultradynamiques, modernes et connectés à la mondialisation (comme le delta de la Rivière des Perles en Chine ou la megalopolis japonaise), et des intérieurs continentaux ou ruraux enclavés et marginalisés. De plus, la pauvreté urbaine et la précarité du travail (absence de protection sociale robuste dans certains pays) demeurent des défis majeurs.",
+        "La troisième limite est d'ordre environnemental. L'industrialisation à marche forcée s'est traduite par une surexploitation des ressources naturelles, une pollution atmosphérique dramatique (particulièrement en Chine et en Inde), des émissions massives de gaz à effet de serre et une dégradation des écosystèmes marins et terrestres. L'Asie est devenue l'épicentre de la crise climatique mondiale, subissant de plein fouet les conséquences de ses propres excès productivistes.",
+        "Enfin, la région est le théâtre de tensions géopolitiques explosives. La rivalité hégémonique entre les États-Unis et la Chine, les tensions persistantes autour de Taïwan, les différends territoriaux en mer de Chine méridionale, ainsi que la menace nucléaire nord-coréenne font de l'espace Asie-Pacifique une zone de haute instabilité où une étincelle pourrait embraser l'économie mondiale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le paradoxe du développement asiatique",
+          "contenu": "La puissance économique de l'Asie-Pacifique ne se traduit pas automatiquement par une sécurité humaine homogène ni par une stabilité géopolitique apaisée, la région combinant hyper-modernité économique et archaïsmes sociaux ou risques belliqueux."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Traiter la nuance dans une dissertation de géographie",
+          "contenu": "Une copie de terminale de qualité doit obligatoirement nuancer le 'miracle asiatique' en consacrant une partie entière aux limites pour éviter l'apologie béate et montrer un esprit critique affûté."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des vagues d'industrialisation",
+      "enonce": "Classez les pays suivants selon leur vague d'intégration dans l'industrialisation en Asie orientale : Japon, Vietnam, Corée du Sud, Chine, Singapour, Thaïlande.",
+      "corrige_etapes": [
+        "Première vague (Pionnier) : Japon",
+        "Deuxième vague (Quatre Dragons) : Corée du Sud, Singapour",
+        "Troisième vague (Tigres d'Asie du Sud-Est) : Thaïlande, Vietnam",
+        "Quatrième vague (Géant émergent) : Chine"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le rôle de l'État stratège",
+      "enonce": "Dans un paragraphe argumenté, expliquez en quoi l'interventionnisme de l'État a été déterminant dans l'émergence des Nouveaux Pays Industrialisés d'Asie, en prenant l'exemple de la Corée du Sud ou de Singapour.",
+      "corrige_etapes": [
+        "Définir le concept d'État stratège (pilotage, protectionnisme éducateur, subventions).",
+        "Montrer l'allocation stratégique des ressources financières vers les secteurs prioritaires et l'exportation.",
+        "Illustrer avec les conglomérats (chaebols) ou la planification rigoureuse de Singapour.",
+        "Conclure sur le dépassement du modèle libéral classique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation géographique : Les contrastes de l'émergence en Asie-Pacifique",
+      "enonce": "Sujet : 'L'Asie-Pacifique, atelier du monde et nouveau centre de gravité de la planète : facteurs de réussite et limites.' Rédigez l'introduction et le plan détaillé d'une dissertation portant sur ce sujet.",
+      "corrige_etapes": [
+        "Amener le sujet : basculement du centre de gravité mondial de l'Atlantique vers le Pacifique.",
+        "Définir les termes : Asie-Pacifique, émergence, atelier du monde.",
+        "Poser la problématique : Comment l'Asie-Pacifique est-elle parvenue à devenir le moteur de l'économie mondiale, et quelles sont les limites et vulnérabilités qui menacent cette hégémonie ?",
+        "Annoncer le plan : I. Les vagues d'industrialisation et les facteurs du succès. II. Les limites internes et externes de ce modèle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Analyse d'une limite environnementale et spatiale",
+      "enonce": "À partir du cas de la Chine, citez deux manifestations concrètes des déséquilibres spatiaux et environnementaux engendrés par la croissance économique rapide.",
+      "corrige_etapes": [
+        "Déséquilibre spatial : opposition entre le littoral ultradynamique et urbanisé et l'intérieur rural et enclavé.",
+        "Déséquilibre environnemental : pollution atmosphérique critique dans les mégapoles (smog, émissions massives de CO2) et dégradation des ressources en eau."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel pays incarne la première vague d'industrialisation en Asie orientale ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "La Corée du Sud",
+        "Singapour"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Japon est le pionnier de l'industrialisation en Asie, ayant reconstruit son économie dès l'après-guerre pour devenir la deuxième puissance mondiale dans les années 1960."
+    },
+    {
+      "question": "Quels sont les territoires regroupés sous l'appellation des 'Quatre Dragons' ?",
+      "options": [
+        "Japon, Chine, Inde, Vietnam",
+        "Corée du Sud, Taïwan, Hong Kong, Singapour",
+        "Thaïlande, Malaisie, Indonésie, Philippines",
+        "Australie, Nouvelle-Zélande, Indonésie, Philippines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Quatre Dragons (ou Petits Dragons) désignent la Corée du Sud, Taïwan, Hong Kong et Singapour, qui ont émergé lors de la deuxième vague d'industrialisation."
+    },
+    {
+      "question": "Quel concept qualifie le rôle primordial des gouvernements asiatiques dans l'économie ?",
+      "options": [
+        "L'État-providence",
+        "L'État gendarme",
+        "L'État stratège",
+        "L'État failli"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'État stratège désigne l'interventionnisme fort et planifié des gouvernements asiatiques pour orienter l'économie, protéger les industries et stimuler l'exportation."
+    },
+    {
+      "question": "Que signifie la 'remontée de filière' (upscaling) ?",
+      "options": [
+        "Le passage de l'agriculture de subsistance à l'agriculture de plantation",
+        "Le passage d'une production bas de gamme à des produits à haute valeur ajoutée",
+        "La délocalisation des usines vers les campagnes",
+        "L'augmentation des taxes douanières sur les importations"
+      ],
+      "correctIndex": 1,
+      "explanation": "La remontée de filière consiste à monter en gamme technologique, en passant de simples tâches d'assemblage à la conception et la fabrication de produits complexes et technologiques."
+    },
+    {
+      "question": "Quelle est l'une des principales limites environnementales de l'émergence asiatique ?",
+      "options": [
+        "Le manque total de terres arables",
+        "La raréfaction absolue de l'énergie solaire",
+        "La pollution atmosphérique massive et les émissions de GES",
+        "L'absence totale de ressources en eau douce"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'industrialisation rapide et l'usage massif du charbon ont fait de l'Asie-Pacifique l'épicentre des pollutions atmosphériques et des émissions de gaz à effet de serre."
+    },
+    {
+      "question": "Comment qualifie-t-on la Chine dans la mondialisation actuelle en raison de son poids manufacturier ?",
+      "options": [
+        "Le grenier du monde",
+        "L'atelier du monde",
+        "La banque du monde",
+        "Le phare du monde"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Chine est universellement qualifiée d'« atelier du monde » en raison de son rôle central dans la production et l'assemblage de produits industriels pour la planète."
+    }
+  ],
+  "fiche_memo": [
+    "Modèle des oies sauvages : transmission séquentielle de l'industrialisation du Japon vers les suiveurs.",
+    "Quatre vagues successives : Japon, 4 Dragons, Tigres d'Asie du Sud-Est, Chine.",
+    "État stratège : interventionnisme étatique fort orienté vers l'exportation et le soutien aux industries clés.",
+    "Capital humain : investissement massif dans l'éducation, la formation technique et les valeurs confucéennes.",
+    "Remontée de filière : transition de la sous-traitance simple vers la haute technologie et la R&D.",
+    "Limites structurelles : dépendance extérieure, fortes inégalités spatiales et sociales, crises environnementales et tensions géopolitiques."
+  ],
+  "lexique": [
+    {
+      "terme": "État stratège",
+      "definition": "État qui intervient activement dans l'économie pour orienter la production, soutenir les entreprises nationales et conquérir des parts de marché extérieures."
+    },
+    {
+      "terme": "Dragons (NPI)",
+      "definition": "Expression désignant la Corée du Sud, Taïwan, Hong Kong et Singapour, caractérisés par une croissance industrielle fulgurante dès les années 1970."
+    },
+    {
+      "terme": "Remontée de filière",
+      "definition": "Processus par lequel un pays évolue d'activités industrielles simples à faible valeur ajoutée vers des productions technologiques complexes."
+    },
+    {
+      "terme": "Chaebol",
+      "definition": "Grand conglomérat industriel sud-coréen diversifié, contrôlé par une famille et soutenu historiquement par l'État."
+    },
+    {
+      "terme": "Chaînes globales de valeur (CGV)",
+      "definition": "Fragmentation des étapes de production d'un bien à travers différents pays du monde, caractéristique de la mondialisation contemporaine."
+    },
+    {
+      "terme": "Zone Économique Spéciale (ZES)",
+      "definition": "Territoire bénéficiant d'un régime fiscal et douanier très attractif pour attirer les investissements directs étrangers (IDE)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Analyse approfondie des vagues d'industrialisation en Asie-Pacifique, des facteurs communs de réussite (État stratège, éducation, remontée de filière) et des limites structurelles, environnementales et géopolitiques."
+}

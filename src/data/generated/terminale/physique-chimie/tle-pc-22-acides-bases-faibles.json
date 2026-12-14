@@ -1,0 +1,265 @@
+{
+  "id": "tle-pc-22-acides-bases-faibles",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Acides et bases faibles, Ka et pKa",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer un acide faible d'un acide fort par son taux d'avancement final et la valeur de son pH",
+    "Utiliser la constante d'acidite Ka et la relation pH = pKa + log([A-]/[AH])",
+    "Tracer et exploiter un diagramme de predominance des especes d'un couple acide/base"
+  ],
+  "prerequis": [
+    "Notions d'acide et de base au sens de Bronsted",
+    "Calcul du pH d'une solution aqueuse",
+    "Avancement d'une reaction chimique et taux d'avancement final",
+    "Concentration molaire et conductimetrie"
+  ],
+  "sections": [
+    {
+      "titre": "1. Reaction limitee avec l'eau et constante d'acidite Ka",
+      "explication_complete": [
+        "Contrairement aux acides forts qui reagissent totalement avec l'eau, les acides faibles reagissent de maniere limitee. Lorsqu'on dissout un acide faible AH dans l'eau pure, la reaction chimique est un equilibre chimique s'établissant entre l'acide et sa base conjuguee A-.",
+        "L'equation de la reaction s'ecrit sous la forme generateur : $$AH_{(aq)} + H_2O_{(l)} \rightleftarrows A^-_{(aq)} + H_3O^+_{(aq)}$$. Cet equilibre est caracterise par sa constante d'equilibre, appelee constante d'acidite et note $K_a$, associee au couple $AH/A^-$.",
+        "L'expression de la constante d'acidite $K_a$ pour une solution diluee est donnee par la relation sans dimension : $$K_a = \frac{[A^-]_{eq} \times [H_3O^+]_{eq}}{[AH]_{eq}}$$ ou les concentrations sont exprimees en mole par litre ($mol\text{/}\rfloor$) a l'equilibre chimique.",
+        "Pour des raisons pratiques, notamment en raison de la variation de plusieurs ordres de grandeur des valeurs de $K_a$, on introduit le pKa defini par la relation mathematique : $$pK_a = -\\log(K_a)$$ et reciproquement $$K_a = 10^{-pK_a}$$. Plus un acide est faible, plus son $K_a$ est petit et plus son $pK_a$ est grand."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Constante d'acidite Ka",
+          "contenu": "La constante d'acidite Ka est une grandeur sans unite liee a un couple acide/base. Elle depend uniquement de la temperature. A une temperature donnee, plus le Ka est eleve (ou plus le pKa est faible), plus l'acide est fort."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du Ka d'une solution d'acide ethanoique",
+          "contenu": "On considere une solution aqueuse d'acide ethanoique $CH_3COOH$ de concentration $C = 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$ a $25^\\circ\text{C}$. Le pH mesure de cette solution est de $3,4$. Determinons le taux d'avancement final et le $K_a$ du couple.\n1. Concentration en ions oxonium : $[H_3O^+] = 10^{-pH} = 10^{-3,4} = 3,98 \times 10^{-4}\text{ mol}\text{/}\text{L}$.\n2. Tableau d'avancement : $[H_3O^+]_{eq} = [CH_3COO^-]_{eq} = 3,98 \times 10^{-4}\text{ mol}\text{/}\text{L}$ et $[CH_3COOH]_{eq} = C - [H_3O^+] = 1,0 \times 10^{-2} - 3,98 \times 10^{-4} \\approx 9,60 \times 10^{-3}\text{ mol}\text{/}\text{L}$.\n3. Calcul du $K_a$ : $K_a = \\frac{(3,98 \times 10^{-4})^2}{9,60 \times 10^{-3}} = 1,65 \times 10^{-5}$.\n4. Calcul du $pK_a$ : $pK_a = -\\log(1,65 \times 10^{-5}) = 4,78$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Activite du solvant",
+          "contenu": "Dans l'expression du Ka, l'eau $H_2O$ etant le solvant et se trouvant en exces, son activite est egale a 1. Elle n'apparait donc jamais dans l'expression de la constante d'acidite."
+        }
+      ],
+      "formules": [
+        "AH_{(aq)} + H_2O_{(l)} \rightleftarrows A^-_{(aq)} + H_3O^+_{(aq)}",
+        "K_a = \\frac{[A^-]_{eq} [H_3O^+]_{eq}}{[AH]_{eq}}",
+        "pK_a = -\\log(K_a)"
+      ]
+    },
+    {
+      "titre": "2. Diagramme de predominance et classement des couples",
+      "explication_complete": [
+        "L'exploitation de l'expression de la constante d'acidite permet d'etablir la relation fondamentale reliant le pH d'une solution aqueuse au $pK_a$ du couple et aux concentrations des formes acide et basique : $$\\log\\left(\\frac{[A^-]}{[AH]}\\right) = pH - pK_a$$, ce qui donne l'equation d'Henderson-Hasselbalch : $$pH = pK_a + \\log\\left(\\frac{[A^-]}{[AH]}\\right)$$.",
+        "Cette relation permet de definir le diagramme de predominance. Si $pH < pK_a$, alors $\\log([A^-]/[AH]) < 0$, ce qui implique $[AH] > [A^-]$ : la forme acide $AH$ est preponderante. Si $pH > pK_a$, alors $[A^-] > [AH]$ : la forme basique $A^-$ est preponderante. Si $pH = pK_a$, les concentrations des deux especes sont egales : $[AH] = [A^-]$.",
+        "Pour classer les couples acide/base, on utilise l'echelle des pKa. Plus un acide a un $pK_a$ faible, plus il est fort. De meme, plus une base a un $pK_a$ eleve (ou un $pK_b$ faible), plus elle est forte. Lors d'un titrage ou d'une reaction acido-basique, la reaction preponderante se produit toujours entre l'acide le plus fort present et la base la plus forte presente."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Exploitation du diagramme de predominance",
+          "contenu": "Pour tracer un diagramme de predominance sur un axe gradue en pH : 1. Placer la valeur du pKa du couple. 2. A gauche du pKa (pH < pKa), ecrire la formule de la forme acide AH. 3. A droite du pKa (pH > pKa), ecrire la formule de la forme basique A-. 4. Au point exact pH = pKa, les deux especes coexistent en concentrations egales."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Zone de virage et indicateurs colores",
+          "contenu": "Un indicateur coloe est un couple acide/base faible dont les formes acide (HIn) et basique (In-) ont des teintes differentes. La zone de virage de l'indicateur correspond a l'intervalle de pH ou l'oeil humain perçoit un melange des deux teintes, generalement definie par pH = pKa +/- 1."
+        }
+      ],
+      "formules": [
+        "pH = pK_a + \\log\\left(\\frac{[A^-]}{[AH]}\\right)",
+        "\\text{Si } pH < pK_a \\implies [AH] > [A^-]",
+        "\\text{Si } pH > pK_a \\implies [A^-] > [AH]"
+      ]
+    },
+    {
+      "titre": "3. Taux d'avancement final d'une reaction d'un acide sur l'eau",
+      "explication_complete": [
+        "Le taux d'avancement final $\\tau$ d'une reaction chimique est le rapport entre l'avancement final $x_{f}$ et l'avancement maximal $x_{max}$ : $$\\tau = \\frac{x_f}{x_{max}}$$. Pour un acide faible de concentration $C$ et de volume $V$ dissous dans l'eau, l'avancement maximal est $x_{max} = C \\times V$.",
+        "L'avancement final correspond a la quantite de ions oxonium formes a l'equilibre : $x_f = [H_3O^+]_{eq} \times V = 10^{-pH} \times V$. Ainsi, le taux d'avancement final s'exprime par : $$\\tau = \\frac{10^{-pH}}{C}$$.",
+        "Pour un acide fort, $\\tau = 1$ (reaction totale). Pour un acide faible, $\\tau < 1$ (reaction limitee). Cette valeur depend non seulement de la nature de l'acide (valeur de son $K_a$), mais aussi de la concentration initiale $C$ de la solution : plus la solution est diluee, plus le taux d'avancement final augmente."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions frequentes",
+          "contenu": "Ne pas confondre constante d'acidite Ka (qui est une constante thermodynamique ne dependant que de la temperature) et taux d'avancement final tau (qui depend de la concentration initiale de la solution et du Ka)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du taux d'avancement d'une solution tampon",
+          "contenu": "Soit une solution d'acide methanoique $HCOOH$ de concentration $C = 2,0 \times 10^{-3}\text{ mol}\text{/}\text{L}$ dont le pH est $3,88$. Calculons le taux d'avancement final.\n1. Determination de $[H_3O^+]_{eq} = 10^{-3,88} = 1,32 \times 10^{-4}\text{ mol}\text{/}\text{L}$.\n2. Calcul de $\\tau$ : $\\tau = \\frac{1,32 \times 10^{-4}}{2,0 \times 10^{-3}} = 0,066 = 6,6\\%$.\n3. Conclusion : $\\tau < 1$, la transformation chimique associee a l'action de l'acide methanoique sur l'eau est bien limitee."
+        }
+      ],
+      "formules": [
+        "\\tau = \\frac{x_f}{x_{max}} = \\frac{[H_3O^+]_{eq}}{C}",
+        "x_{max} = C \times V"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Etude d'une solution d'acide benzoique a Dakar",
+      "enonce": "Dans un laboratoire de chimie a Dakar, un eleve prepare une solution aqueuse d'acide benzoique $C_6H_5COOH$ de concentration molaire $C = 2,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$. La mesure du pH de cette solution a $25^\\circ\\text{C}$ donne $pH = 3,1$. 1. Ecrire l'equation de la reaction de l'acide benzoique avec l'eau. 2. Dresser le tableau d'avancement du systeme chimique. 3. Calculer le taux d'avancement final de la reaction. Conclure. 4. Determiner les concentrations effectives de toutes les especes chimiques presentes dans la solution a l'equilibre.",
+      "corrige_etapes": [
+        "1. Equation de la reaction : $C_6H_5COOH_{(aq)} + H_2O_{(l)} \rightleftarrows C_6H_5COO^-_{(aq)} + H_3O^+_{(aq)}.$",
+        "2. Tableau d'avancement : Etat initial ($C \times V$, exces, 0, 0), Etat final ($C \times V - x_f$, exces, $x_f$, $x_f$).",
+        "3. Calcul du taux d'avancement : $[H_3O^+] = 10^{-3,1} = 7,94 \times 10^{-4}\text{ mol}\text{/}\text{L}$. $\\tau = \\frac{7,94 \times 10^{-4}}{2,0 \times 10^{-2}} = 0,0397$ soit $3,97\\%$. Le taux est inferieur a $1$, la reaction est limitee.",
+        "4. Concentrations a l'equilibre : $[H_3O^+] = [C_6H_5COO^-] = 7,94 \times 10^{-4}\text{ mol}\text{/}\text{L}$. $[OH^-] = \\frac{10^{-14}}{7,94 \times 10^{-4}} = 1,26 \times 10^{-11}\text{ mol}\text{/}\text{L}$. $[C_6H_5COOH] = C - [H_3O^+] = 2,0 \times 10^{-2} - 7,94 \times 10^{-4} = 1,92 \times 10^{-2}\text{ mol}\text{/}\text{L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Determination du pKa d'un couple acido-basique",
+      "enonce": "On dispose d'une solution aqueuse de propanoate de sodium $CH_3CH_2COONa$ de concentration $C = 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$. Le pH de cette solution mesure a $25^\\circ\\text{C}$ est de $8,4$. 1. Ecrire l'equation de la reaction de l'ion propanoate avec l'eau. 2. Exprimer le pH en fonction du pKa et des concentrations des especes du couple. 3. Calculer les concentrations effectives de toutes les especes presentes. 4. En deduire la valeur du $pK_a$ du couple acide/base associe.",
+      "corrige_etapes": [
+        "1. Equation de la reaction : $CH_3CH_2COO^-_{(aq)} + H_2O_{(l)} \rightleftarrows CH_3CH_2COOH_{(aq)} + OH^-_{(aq)}.$",
+        "2. Expression du pH : $pH = pK_a + \\log\\left(\\frac{[CH_3CH_2COO^-]}{[CH_3CH_2COOH]}\\right).$",
+        "3. Concentrations a l'equilibre : $[OH^-] = 10^{pH - 14} = 10^{8,4 - 14} = 2,51 \times 10^{-6}\text{ mol}\text{/}\text{L}$. D'apres la conservation de la matiere et la stoechiometrie, $[CH_3CH_2COOH] = [OH^-] = 2,51 \times 10^{-6}\text{ mol}\text{/}\text{L}$ et $[CH_3CH_2COO^-] = C - [OH^-] \\approx 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$.",
+        "4. Calcul du pKa : $pH = pK_a + \\log\\left(\\frac{C - [OH^-]}{[OH^-]}\\right) \\implies pK_a = pH - \\log\\left(\\frac{1,0 \times 10^{-2}}{2,51 \times 10^{-6}}\\right) = 8,4 - \\log(3984) = 8,4 - 3,60 = 4,80$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comparaison de deux acides faibles",
+      "enonce": "On considere deux solutions aqueuses preparees a $25^\\circ\\text{C}$ : une solution (S1) d'acide nitreux $HNO_2$ de concentration $C_1 = 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$ (pH1 = 2,8) et une solution (S2) d'acide methanoique $HCOOH$ de concentration $C_2 = 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$ (pH2 = 2,9). 1. Calculer les taux d'avancement final $\\tau_1$ et $\\tau_2$ des deux reactions. 2. Calculer les constantes d'acidite $K_{a1}$ et $K_{a2}$ de chaque couple, puis leurs pKa respectifs. 3. Classer ces deux acides par force croissante. 4. Tracer schematiquement le diagramme de predominance du couple de l'acide methanoique.",
+      "corrige_etapes": [
+        "1. Calcul des taux d'avancement : $[H_3O^+]_1 = 10^{-2,8} = 1,58 \times 10^{-3}\text{ mol}\text{/}\text{L} \\implies \\tau_1 = 0,158$ ($15,8\\%$). $[H_3O^+]_2 = 10^{-2,9} = 1,26 \times 10^{-3}\text{ mol}\text{/}\text{L} \\implies \\tau_2 = 0,126$ ($12,6\\%$).",
+        "2. Constantes d'acidite : $K_{a1} = \\frac{(1,58 \times 10^{-3})^2}{1,0 \times 10^{-2} - 1,58 \times 10^{-3}} = 2,96 \times 10^{-4}$ soit $pK_{a1} = 3,53$. $K_{a2} = \\frac{(1,26 \times 10^{-3})^2}{1,0 \times 10^{-2} - 1,26 \times 10^{-3}} = 1,82 \times 10^{-4}$ soit $pK_{a2} = 3,74$.",
+        "3. Classement : $pK_{a2} > pK_{a1}$, donc l'acide methanoique est plus faible que l'acide nitreux. Par force croissante : acide methanoique puis acide nitreux.",
+        "4. Diagramme de predominance du couple $HCOOH / HCOO^-$ : de pH 0 a 3,74 prenomine $HCOOH$, a partir de pH 3,74 prenomine $HCOO^-$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Axe horizontal gradue en pH de 0 a 14, avec la valeur particuliere pKa = 3,74 separee en deux zones : zone de gauche indiquee HCOOH et zone de droite indiquee HCOO-."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese et controle de qualite d'un produit pharmaceutique a Saint-Louis",
+      "enonce": "Dans une pharmacie a Saint-Louis, on souhaite verifier la purete d'un echantillon d'acide acetylsalicylique (aspirine, note AH) achete en vrac. Une masse $m = 0,90\text{ g}$ d'aspirine est dissoute dans de l'eau distillee pour obtenir un volume $V = 500\text{ mL}$ de solution. Le pH de cette solution est de $2,6$ a $25^\\circ\\text{C}$. La masse molaire de l'acide acetylsalicylique est $M = 180\text{ g}\text{/}\text{mol}$. 1. Calculer la concentration molaire $C$ de la solution preparee. 2. Calculer le taux d'avancement final de la reaction avec l'eau. L'acide acetylsalicylique est-il un acide fort ou faible ? Justifier. 3. Determiner l'expression du $K_a$ en fonction de $C$ et de $[H_3O^+]$, puis calculer sa valeur ainsi que le $pK_a$ du couple. 4. Sachant que le $pK_a$ tabule de l'aspirine est $3,5$, calculer l'ecart relatif et conclure sur la qualite de l'echantillon.",
+      "corrige_etapes": [
+        "1. Calcul de la concentration molaire : nombre de moles $n = \\frac{m}{M} = \\frac{0,90}{180} = 5,0 \times 10^{-3}\text{ mol}$. $C = \\frac{n}{V} = \\frac{5,0 \times 10^{-3}}{0,500} = 1,0 \times 10^{-2}\text{ mol}\text{/}\text{L}$.",
+        "2. Taux d'avancement final : $[H_3O^+] = 10^{-2,6} = 2,51 \times 10^{-3}\text{ mol}\text{/}\text{L}$. $\\tau = \\frac{2,51 \times 10^{-3}}{1,0 \times 10^{-2}} = 0,251$ ($25,1\\%$). Puisque $\\tau < 1$, l'acide acetylsalicylique est un acide faible.",
+        "3. Expression et calcul du $K_a$ : $K_a = \\frac{[H_3O^+]^2}{C - [H_3O^+]} = \\frac{(2,51 \times 10^{-3})^2}{1,0 \times 10^{-2} - 2,51 \times 10^{-3}} = 8,41 \times 10^{-4}$. $pK_a = -\\log(8,41 \times 10^{-4}) = 3,08$.",
+        "4. Ecart relatif et conclusion : Ecart = $\\frac{|3,08 - 3,5|}{3,5} = 12\\%$. L'ecart etant superieur aux incertitudes experimentales usuelles, l'echantillon presente des impuretes ou a subi une degradation partielle."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la caracteristique principale d'un acide faible dans l'eau ?",
+      "options": [
+        "Sa reaction avec l'eau est totale",
+        "Son taux d'avancement final est egal a 1",
+        "Sa reaction avec l'eau est limitee",
+        "Son pH est toujours inferieur a 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un acide faible reagit de maniere limitee avec l'eau, contrairement a l'acide fort dont la reaction est totale."
+    },
+    {
+      "question": "L'expression de la constante d'acidite Ka du couple AH/A- est :",
+      "options": [
+        "Ka = ([AH] * [H3O+]) / [A-]",
+        "Ka = ([A-] * [H3O+]) / [AH]",
+        "Ka = [A-] / ([AH] * [H3O+])",
+        "Ka = [AH] / [A-]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par definition, le Ka est le quotient de reaction a l'equilibre, soit le produit des concentrations des produits sur la concentration du reactif acide."
+    },
+    {
+      "question": "Si le pH d'une solution est inferieur au pKa du couple (pH < pKa), quelle espece prenomine ?",
+      "options": [
+        "La forme basique A-",
+        "Les ions hydroxyle OH-",
+        "La forme acide AH",
+        "Les concentrations sont egales"
+      ],
+      "correctIndex": 2,
+      "explanation": "D'apres la relation pH = pK_a + log([A-]/[AH]), si pH < pK_a, le terme log est negatif, ce qui signifie que [AH] > [A-]."
+    },
+    {
+      "question": "Comment evolue le pKa lorsqu'un acide devient de plus en plus fort ?",
+      "options": [
+        "Le pKa augmente",
+        "Le pKa diminue",
+        "Le pKa reste constant quel que soit l'acide",
+        "Le pKa s'annule"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pKa est defini par -log(Ka). Plus l'acide est fort, plus son Ka est grand, et par consequent plus son pKa est petit."
+    },
+    {
+      "question": "Quelle relation relie le taux d'avancement final tau et la concentration c d'un acide faible monoprotique ?",
+      "options": [
+        "tau = c / [H3O+]",
+        "tau = [H3O+] * c",
+        "tau = [H3O+] / c",
+        "tau = 1 - c"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le taux d'avancement final est le rapport entre l'avancement final x_f ([H3O+] * V) et l'avancement maximal x_max (c * V), ce qui donne tau = [H3O+] / c."
+    },
+    {
+      "question": "Que peut-on affirmer si pour un couple acide/base on a [AH] = [A-] ?",
+      "options": [
+        "pH = 7",
+        "pH = pKa",
+        "Ka = 1",
+        "La solution est neutre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si [AH] = [A-], alors le rapport vaut 1 et son logarithme est nul, ce qui implique pH = pKa."
+    }
+  ],
+  "fiche_memo": [
+    "Un acide faible reagit partiellement avec l'eau : tau < 1.",
+    "La constante d'acidite Ka s'exprime par Ka = ([A-] * [H3O+]) / [AH].",
+    "Le pKa est defini par pKa = -log(Ka) et Ka = 10^(-pKa).",
+    "Relation d'Henderson-Hasselbalch : pH = pKa + log([A-] / [AH]).",
+    "Diagramme de predominance : si pH < pKa, l'acide AH prenomine ; si pH > pKa, la base A- prenomine.",
+    "Le taux d'avancement final d'un acide faible dans l'eau s'ecrit tau = [H3O+] / c.",
+    "Plus un acide a un pKa faible, plus il est fort."
+  ],
+  "lexique": [
+    {
+      "terme": "Acide faible",
+      "definition": "Espece chimique susceptible de ceder un proton H+ a l'eau au cours d'une reaction limitee."
+    },
+    {
+      "terme": "Base faible",
+      "definition": "Espece chimique susceptible de capter un proton H+ de l'eau au cours d'une reaction limitee."
+    },
+    {
+      "terme": "Constante d'acidite (Ka)",
+      "definition": "Constante d'equilibre associee a la reaction d'un acide sur l'eau."
+    },
+    {
+      "terme": "pKa",
+      "definition": "Oppose du logarithme decimal de la constante d'acidite Ka."
+    },
+    {
+      "terme": "Diagramme de predominance",
+      "definition": "Representation graphique sur une echelle de pH montrant l'espece chimique majoritaire d'un couple acido-basique."
+    },
+    {
+      "terme": "Taux d'avancement final",
+      "definition": "Rapport entre l'avancement final d'une reaction et son avancement maximal theorique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Chimie en solution aqueuse",
+  "resume_court": "Etude des reactions limitees des acides et bases faibles dans l'eau, introduction de la constante d'acidite Ka, du pKa et exploitation des diagrammes de predominance."
+}

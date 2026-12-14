@@ -1,0 +1,250 @@
+{
+  "id": "tle-ang-14-prepositions-phrasals",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Prepositions and Phrasal Verbs Consolidation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Consolidate dependent prepositions with verbs, nouns and adjectives",
+    "Master essential B2 phrasal verbs including carry out, bring about, come up with, cope with",
+    "Place pronoun objects accurately in separable phrasal verbs"
+  ],
+  "prerequis": [
+    "Basic knowledge of verb-particle combinations",
+    "Familiarity with common prepositions of place and time",
+    "Understanding of basic sentence structure in English"
+  ],
+  "sections": [
+    {
+      "titre": "1. High-Frequency B2 Phrasal Verbs & Prepositions",
+      "explication_complete": [
+        "Les phrasal verbs constituent une composante essentielle de la maîtrise de l'anglais au niveau B2. Il s'agit de la combinaison d'un verbe lexical et d'une ou deux particules (prépositions ou adverbes) modifiant profondément le sens initial du verbe. Leur maîtrise est indispensable pour les épreuves du baccalauréat.",
+        "Il convient de distinguer les verbes intransitifs (sans objet) des verbes transitifs (avec objet). Parmi ces derniers, certains sont inséparables tandis que d'autres sont séparables, exigeant une attention particulière quant à la position du pronom complément.",
+        "Parallèlement, les prépositions dépendantes associées aux verbes, aux noms et aux adjectifs (dependent prepositions) ne relèvent pas toujours d'une logique spatiale pure mais obéissent à des conventions idiomatiques strictes qu'il faut mémoriser."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Separable vs Inseparable Phrasal Verbs",
+          "contenu": "With separable phrasal verbs, a noun object can come either after the particle or between the verb and the particle. However, if the object is a pronoun (me, you, him, her, it, us, them), it MUST be placed between the verb and the particle."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Placement of Pronoun Objects",
+          "contenu": "Incorrect: She carried out it. Correct: She carried it out. Explanation: 'Carry out' is separable, and the pronoun 'it' must be inserted between 'carry' and 'out'."
+        }
+      ],
+      "formules": [
+        "Verb + Particle + Noun OR Verb + Noun + Particle (Separable)",
+        "Verb + Particle + Noun (Inseparable)"
+      ]
+    },
+    {
+      "titre": "2. Essential B2 Phrasal Verbs in Context",
+      "explication_complete": [
+        "L'examen du baccalauréat évalue régulièrement la capacité des candidats à mobiliser des verbes à particule adaptés à des contextes socioprofessionnels, environnementaux ou économiques. Des termes tels que 'bring about', 'come up with', 'carry out' et 'cope with' sont particulièrement récurrents dans les articles de presse et les essais argumentés.",
+        "L'analyse du contexte s'avère déterminante pour choisir la particule idoine. Par exemple, 'cope with' exprime l'idée de faire face à une situation difficile, tandis que 'come up with' suggère la formulation d'une idée ou d'une solution novatrice face à un défi."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Selecting the Correct Phrasal Verb",
+          "contenu": "1. Identify the core meaning needed (e.g., creation of an idea vs. execution of a task). 2. Check the required preposition or particle. 3. Ensure syntactic coherence regarding transitivity."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Common Confusion with Dependent Prepositions",
+          "contenu": "Do not translate literally from French. For example, 's'intéresser à' translates to 'to be interested in' (not 'at'), and 'faire face à' translates to 'to cope with' or 'to face'."
+        }
+      ],
+      "formules": [
+        "Bring about = Cause to happen",
+        "Carry out = Perform or complete a task",
+        "Come up with = Produce a thought or plan",
+        "Cope with = Deal effectively with something difficult"
+      ]
+    },
+    {
+      "titre": "3. Dependent Prepositions with Nouns, Verbs and Adjectives",
+      "explication_complete": [
+        "La maîtrise des prépositions dépendantes exige un apprentissage systématique. Qu'elles régissent un nom, un verbe ou un adjectif, ces prépositions cimentent la cohésion textuelle et garantissent l'exactitude syntaxique.",
+        "Par exemple, les adjectifs exprimant l'attitude ou l'état d'esprit s'associent à des prépositions spécifiques : 'capable of', 'aware of', 'responsible for'. De même, les noms dérivés conservent souvent la même préposition que leur verbe d'origine, comme 'reduction in' lié au verbe 'reduce'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Adjective + Preposition Pairings",
+          "contenu": "Common B2 pairings include: afraid of, fond of, interested in, keen on, proud of, responsible for, similar to, tired of."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Noun + Preposition Usage",
+          "contenu": "Sentence: 'There is a growing demand for renewable energy in Dakar.' Explanation: The noun 'demand' is followed by the dependent preposition 'for'."
+        }
+      ],
+      "formules": [
+        "Adjective + Preposition + Gerund (-ing)",
+        "Noun + Preposition + Noun phrase"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Pronoun Placement with Separable Phrasal Verbs",
+      "enonce": "Rewrite the following sentences by replacing the underlined direct object with the appropriate pronoun (it, them), ensuring correct placement.",
+      "corrige_etapes": [
+        "Identify the verb and the particle.",
+        "Determine if the phrasal verb is separable.",
+        "Insert the pronoun between the verb and the particle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choosing the Right Phrasal Verb",
+      "enonce": "Fill in the blanks with the correct form of: bring about, carry out, come up with, cope with. Context: The local authorities in Saint-Louis had to ... severe flooding during the rainy season.",
+      "corrige_etapes": [
+        "Analyze the context: managing a difficult situation.",
+        "Select the appropriate phrasal verb: 'cope with'.",
+        "Conjugate according to the tense required."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Dependent Prepositions in Context",
+      "enonce": "Complete the sentences with the missing prepositions (in, on, for, of, with). 1. Young entrepreneurs in Thiès are very keen ... digital innovation. 2. Climate change is responsible ... coastal erosion.",
+      "corrige_etapes": [
+        "Identify the word governing the preposition (keen -> on, responsible -> for).",
+        "Insert the exact preposition required by standard English grammar."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalaureate Style Transformation and Integration",
+      "enonce": "Read the short paragraph about economic development in Senegal and correct the four prepositional and phrasal verb errors embedded in the text. Rewrite the corrected sentences.",
+      "corrige_etapes": [
+        "Scan the text for incorrect preposition usage or misplaced phrasal verb pronouns.",
+        "Apply standard B2 grammar rules to correct each error.",
+        "Verify overall sentence coherence and register."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which sentence places the pronoun object correctly?",
+      "options": [
+        "She looked up it in the dictionary.",
+        "She looked it up in the dictionary.",
+        "She looked up in it the dictionary.",
+        "It she looked up in the dictionary."
+      ],
+      "correctIndex": 1,
+      "explanation": "With separable phrasal verbs, pronoun objects must be placed between the verb and the particle."
+    },
+    {
+      "question": "Choose the correct phrasal verb meaning 'to invent or produce a new idea':",
+      "options": [
+        "Bring about",
+        "Carry out",
+        "Come up with",
+        "Cope with"
+      ],
+      "correctIndex": 2,
+      "explanation": "To 'come up with' means to think of or produce an idea, plan, or solution."
+    },
+    {
+      "question": "What is the correct dependent preposition for the adjective 'responsible'?",
+      "options": [
+        "At",
+        "For",
+        "With",
+        "On"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'responsible' is always followed by the preposition 'for'."
+    },
+    {
+      "question": "Which phrasal verb means 'to cause something to happen'?",
+      "options": [
+        "Bring about",
+        "Carry out",
+        "Come up with",
+        "Look into"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Bring about' means to cause something to take place or happen."
+    },
+    {
+      "question": "Identify the correct preposition for the phrase 'interested ... learning English':",
+      "options": [
+        "At",
+        "On",
+        "In",
+        "For"
+      ],
+      "correctIndex": 2,
+      "explanation": "The adjective 'interested' takes the dependent preposition 'in'."
+    },
+    {
+      "question": "Which of the following is an inseparable phrasal verb?",
+      "options": [
+        "Turn down",
+        "Look after",
+        "Pick up",
+        "Fill out"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Look after' is inseparable; the object must follow the particle."
+    }
+  ],
+  "fiche_memo": [
+    "Phrasal verbs combine a verb and a particle, altering the original meaning.",
+    "Separable phrasal verbs require pronoun objects to be placed between the verb and the particle.",
+    "Inseparable phrasal verbs keep the object directly after the particle.",
+    "Bring about means to cause something to happen.",
+    "Carry out means to execute or perform a task.",
+    "Come up with means to produce an idea or solution.",
+    "Dependent prepositions must be memorized alongside their governing nouns, verbs, or adjectives."
+  ],
+  "lexique": [
+    {
+      "terme": "Phrasal verb",
+      "definition": "An idiomatic phrase consisting of a verb and another element, typically an adverb or a preposition."
+    },
+    {
+      "terme": "Particle",
+      "definition": "A preposition or adverb functioning as part of a phrasal verb."
+    },
+    {
+      "terme": "Dependent preposition",
+      "definition": "A preposition that is obligatorily linked to a specific verb, noun, or adjective."
+    },
+    {
+      "terme": "Separable verb",
+      "definition": "A phrasal verb whose components can be separated by its object."
+    },
+    {
+      "terme": "Inseparable verb",
+      "definition": "A phrasal verb whose components cannot be separated by an object."
+    },
+    {
+      "terme": "Transitive",
+      "definition": "Requiring a direct object to complete its meaning."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Consolidation des phrasal verbs de niveau B2 et des prépositions dépendantes, avec un accent particulier sur la position des pronoms compléments et l'exactitude syntaxique exigée au baccalauréat."
+}

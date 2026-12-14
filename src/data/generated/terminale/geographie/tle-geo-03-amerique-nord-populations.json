@@ -1,0 +1,217 @@
+{
+  "id": "tle-geo-03-amerique-nord-populations",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "L’espace nord-américain : populations, villes et sociétés",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer la diversite demographique et culturelle nord-americaine",
+    "Localiser la repartition inegale de la population et les mouvements vers la Sun Belt",
+    "Analyser la structure des villes americaines et les inegalites sociales"
+  ],
+  "prerequis": [
+    "Notions de transition demographique",
+    "Caracteristiques generales des pays du Nord",
+    "Urbanisation et mondialisation"
+  ],
+  "sections": [
+    {
+      "titre": "1. Une societe mosaique et pluriethnique",
+      "explication_complete": [
+        "La population nord-americaine se caracterise par une extraordinaire diversite ethno-raciale et culturelle, heritee de vagues migratoires successives. L'espace americain et canadien s'est construit sur le modele du peuplement immigrant, tout en marginalisant les populations autochtones.",
+        "Le peuplement originel est constitue des Amerindiens (ou Inuits), repousses dans des reserves. A partir du XVIe siecle, la colonisation europeenne (britannique, francaise, espagnole) impose une domination culturelle et linguistique. La traite negriere transatlantique ajoute une composante afro-americaine fondamentale.",
+        "Depuis la fin du XXe siecle, les flux migratoires proviennent principalement d'Asie et d'Amerique latine, modifiant profondement le visage de la societe et posant les bases d'une mosaique culturelle complexe, souvent qualifiee de melting-pot ou de salade bowl."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le modele du peuplement nord-americain",
+          "contenu": "La formation de la population nord-americaine repose sur le triptyque : autochtonie marginalisee, immigration europeenne fondatrice et flux recents non europeens."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Melting-pot vs Salade bowl",
+          "contenu": "Le concept de melting-pot (fusion des cultures) est aujourd'hui nuance par celui de salade bowl ou multiculturalisme, ou les communautes conservent leurs specificites culturelles."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Dynamiques spatiales et mobilite : la puissance de la Sun Belt",
+      "explication_complete": [
+        "La repartition de la population nord-americaine est marquee par de forts desequilibres spatiaux. Les densites les plus fortes se concentrent sur la Facade atlantique (Megalopolis) et les Grands Lacs, berceaux historiques de l'industrialisation.",
+        "Cependant, on assiste a une recomposition territoriale majeure caracterisee par l'heliotropisme. Les populations et les activites economiques delaient les regions industrielles traditionnelles du Nord-Est (la Rust Belt) au profit des Etats du Sud et de l'Ouest, regroupes sous le terme de Sun Belt.",
+        "Cette mobilite interieure est motivee par la recherche d'un cadre de vie agreable, le climat ensoleille, le cout de la vie moins eleve et le dynamisme des secteurs de haute technologie et des services."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une carte de migration aux examens",
+          "contenu": "Toujours identifier les foyers de depart (Rust Belt), les zones d'arrivee (Sun Belt) et expliquer les facteurs economiques et climatiques sous-jacents."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas de la Californie et du Texas",
+          "contenu": "Ces deux Etats concentrent l'essentiel de la croissance demographique grace a l'arrivee de retraités, de cadres de la tech et d'immigres latino-americains."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'organisation de l'espace urbain : metropolisation et segregation",
+      "explication_complete": [
+        "La ville nord-americaine presente un modele morphologique et social specifique, domine par la voiture et l'etalement urbain (sprawl).",
+        "Au centre, le CBD (Central Business District) concentre les grat-ciels, les fonctions de commandement economique et financier. Autour de ce centre d'affaires s'etendent des zones residentielles souvent degradees, les inner cities, abritant les populations precaires.",
+        "Les suburbs (banlieues residentielles pavillonnaires) accueillent les classes moyennes et aisees. Cette structure entraine une forte segregation socio-spatiale et ethnique, ou les minorites se concentrent dans des ghettos centraux ou peripheriques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La structure type de la metropole americaine",
+          "contenu": "CBD (centre) -> Inner City (zones de transition et pauvrete) -> Suburbs (banlieues aisees) -> Exurbs (periurbain lointain)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion des termes",
+          "contenu": "Ne pas confondre la banlieue americaine (suburb), synonyme de richesse et de classe moyenne, avec la banlieue europeenne ou francaise, souvent associee aux grands ensembles HLM."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Etude de la repartition demographique",
+      "enonce": "Expliquez pourquoi les regions de la Rust Belt connaissent un declin relatif face a l'attractivite de la Sun Belt aux Etats-Unis.",
+      "corrige_etapes": [
+        "Definir la Rust Belt et la Sun Belt.",
+        "Mettre en evidence la crise des industries traditionnelles (siderurgie, automobile) dans le Nord-Est.",
+        "Exposer les facteurs d'attractivite du Sud et de l'Ouest : climat, emplois dans le tertiaire superieur et la haute technologie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La morphologie urbaine et la segregation",
+      "enonce": "A partir de l'exemple des metropoles des Etats-Unis, analysez comment l'organisation spatiale reflete les inegalites sociales et ethniques.",
+      "corrige_etapes": [
+        "Presenter le modele du CBD et des inner cities.",
+        "Montrer la fuite des classes aisees vers les suburbs (white flight).",
+        "Analyser la concentration des minorites dans les ghettos urbains et les consequences de la gentrification."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema structurel d'une metropole americaine montrant le CBD, les zones residentielles degradees et l'etalement des banlieues pavillonnaires."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie",
+      "enonce": "Les espaces urbains nord-americains : entre dynamisme economique, etalement spatial et fractures sociales.",
+      "corrige_etapes": [
+        "Introduction : poser la problematique de la metropolisation americaine et annoncer le plan (dynamisme, modeles spatiaux, fractures).",
+        "Developpement partie 1 : Le role moteur des metropoles dans la mondialisation et l'economie de la connaissance.",
+        "Developpement partie 2 : L'etalement urbain (sprawl) et l'omnipresence de l'automobile.",
+        "Developpement partie 3 : Les inegalites socio-spatiales, la segregation et la gentrification.",
+        "Conclusion : Bilan sur les defis de l'amenagement urbain durable en Amerique du Nord."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel terme designe la region industrielle en declin du Nord-Est des Etats-Unis ?",
+      "options": [
+        "Sun Belt",
+        "Rust Belt",
+        "Corn Belt",
+        "Megalopolis"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Rust Belt (ceinture de la rouille) correspond aux anciennes regions industrielles du Nord-Est."
+    },
+    {
+      "question": "Que signifie le sigle CBD dans l'urbanisme nord-americain ?",
+      "options": [
+        "Central Business District",
+        "Commercial Building Zone",
+        "Community Based Development",
+        "Central Boulevard District"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le CBD designe le centre d'affaires central d'une metropole."
+    },
+    {
+      "question": "Quel facteur explique principalement le mouvement vers la Sun Belt ?",
+      "options": [
+        "La proximite des mines de charbon",
+        "Le climat ensoleille et l'attractivite economique",
+        "La politique federale de depeuplement du Nord",
+        "La baisse generale des temperatures au Canada"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'heliotropisme et le dynamisme des nouvelles technologies attirent vers la Sun Belt."
+    },
+    {
+      "question": "Comment appelle-t-on le phenomene de renovation des quartiers anciens par des populations aisees ?",
+      "options": [
+        "La suburbanisation",
+        "La ghettoisation",
+        "La gentrification",
+        "L'exode rural"
+      ],
+      "correctIndex": 2,
+      "explanation": "La gentrification decrit l'arrivee de classes moyennes ou superieures dans des quartiers populaires renoves."
+    },
+    {
+      "question": "Quelle est la caracteristique principale des suburbs aux Etats-Unis ?",
+      "options": [
+        "Une forte concentration d'usines siderurgiques",
+        "Un habitat pavillonnaire et un mode de vie automobile",
+        "Une population exclusivement ouvriere",
+        "Une absence totale de commerces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les suburbs sont des zones residentielles peripheriques composees majoritairement de pavillons."
+    }
+  ],
+  "fiche_memo": [
+    "La population nord-americaine est le fruit d'une longue histoire d'immigration et de brassage culturel.",
+    "Le declin de la Rust Belt contraste avec le dynamisme economique et demographique de la Sun Belt.",
+    "La metropole americaine est structuree par le CBD, les inner cities et les suburbs.",
+    "L'etalement urbain (sprawl) genere une forte dependance a l'automobile.",
+    "La segregation socio-spatiale et ethnique reste une fracture majeure des villes americaines.",
+    "Le multiculturalisme evolue d'un melting-pot assimulateur vers un respect des diversites communautaires."
+  ],
+  "lexique": [
+    {
+      "terme": "Melting-pot",
+      "definition": "Concept sociologique designant la fusion des differentes cultures et origines en une seule nation."
+    },
+    {
+      "terme": "Sun Belt",
+      "definition": "Ensemble des Etats du Sud et de l'Ouest americain caracterises par un climat ensoleille et une forte croissance demographique."
+    },
+    {
+      "terme": "Rust Belt",
+      "definition": "Region du Nord-Est des Etats-Unis marquee par la des industrialisation et le declin economique."
+    },
+    {
+      "terme": "Ghetto",
+      "definition": "Quartier urbain ou se concentre une population marginalisee pour des raisons socio-economiques ou ethniques."
+    },
+    {
+      "terme": "Gentrification",
+      "definition": "Transformation d'un quartier populaire en quartier residentiel pour couches aisees."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la population, des dynamiques spatiales (Sun Belt) et de l'organisation urbaine en Amerique du Nord."
+}

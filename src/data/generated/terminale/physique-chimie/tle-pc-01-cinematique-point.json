@@ -1,0 +1,261 @@
+{
+  "id": "tle-pc-01-cinematique-point",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Cinématique du point",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Exprimer les vecteurs position, vitesse et accélération dans un repère cartésien et dans le repère de Frenet",
+    "Établir les équations horaires des mouvements rectiligne uniforme, rectiligne uniformément varié et circulaire uniforme",
+    "Déterminer l'équation de la trajectoire à partir des équations horaires"
+  ],
+  "prerequis": [
+    "Notions de vecteurs et opérations vectorielles",
+    "Dérivées de fonctions usuelles",
+    "Référentiel galiléen et non galiléen",
+    "Repérage dans l'espace à une, deux ou trois dimensions"
+  ],
+  "sections": [
+    {
+      "titre": "1. Repérage, vecteur vitesse et vecteur accélération",
+      "explication_complete": [
+        "L'étude du mouvement d'un système matériel assimilé à un point matériel nécessite le choix d'un référentiel d'étude, c'est-à-dire un solide de référence muni d'un repère d'espace (souvent cartésien $(O, \\vec{i}, \\vec{j}, \\vec{k})$) et d'une origine des dates $t_0 = 0\\text{ s}$ mesurée à l'aide d'une horloge.",
+        "Le vecteur position $\\vec{OM}(t)$ repère la position du point $M$ à chaque instant $t$. Dans un système de coordonnées cartésiennes, il s'exprime par la relation $\\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j} + z(t)\\vec{k}$. Le vecteur vitesse instantanée $\\vec{v}(t)$ est par définition la dérivée temporelle du vecteur position : $\\vec{v}(t) = \\frac{d\\vec{OM}}{dt} = \\dot{x}(t)\\vec{i} + \\dot{y}(t)\\vec{j} + \\dot{z}(t)\\vec{k}$. Son unité légale est le mètre par seconde ($\\text{m}\\cdot\\text{s}^{-1}$).",
+        "Le vecteur accélération $\\vec{a}(t)$ caractérise la variation du vecteur vitesse au cours du temps. Il est défini par la dérivée temporelle du vecteur vitesse ou la dérivée seconde du vecteur position : $\\vec{a}(t) = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{OM}}{dt^2} = \\ddot{x}(t)\\vec{i} + \\ddot{y}(t)\\vec{j} + \\ddot{z}(t)\\vec{k}$. Son unité est le mètre par seconde carré ($\\text{m}\\cdot\\text{s}^{-2}$).",
+        "Dans le cas des mouvements curvilignes plans, l'utilisation du repère de Frenet lié au mobile s'avère particulièrement judicieux. Ce repère local est constitué de deux vecteurs unitaires orthogonaux : le vecteur tangent $\\vec{u}$ orienté dans le sens du mouvement et le vecteur normal $\\vec{n}$ dirigé vers le centre de courbure de la trajectoire. Dans ce repère, le vecteur accélération se décompose en deux composantes : une accélération tangentielle $a_t = \\frac{dv}{dt}$ qui traduit la variation de la norme de la vitesse, et une accélération normale $a_n = \\frac{v^2}{R}$ qui traduit la variation de la direction du vecteur vitesse, $R$ étant le rayon de courbure local."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définitions vectorielles fondamentales",
+          "contenu": "Vecteur position : $\\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j} + z(t)\\vec{k}$. Vecteur vitesse : $\\vec{v}(t) = \\frac{d\\vec{OM}}{dt}$. Vecteur accélération : $\\vec{a}(t) = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{OM}}{dt^2}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Détermination des équations cinématiques en coordonnées cartésiennes",
+          "contenu": "À partir des conditions initiales (position et vitesse à $t=0$) et de l'expression du vecteur accélération (souvent obtenue par application de la deuxième loi de Newton), on procède par intégrations successives par rapport au temps pour obtenir la vitesse puis la position.",
+          "conclusion": "Attention à bien déterminer les constantes d'intégration à l'aide des conditions initiales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions fréquentes entre repères",
+          "contenu": "Ne pas confondre les composantes dans le repère cartésien fixe, qui sont des dérivées simples des coordonnées spatiales, et les composantes dans le repère de Frenet mobile, où interviennent explicitement la norme de la vitesse et le rayon de courbure."
+        }
+      ],
+      "formules": [
+        "\\vec{v} = \\frac{d\\vec{OM}}{dt}",
+        "\\vec{a} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{OM}}{dt^2}",
+        "\\vec{a} = \\frac{dv}{dt}\\vec{u} + \\frac{v^2}{R}\\vec{n}"
+      ]
+    },
+    {
+      "titre": "2. Mouvements rectilignes et circulaires particuliers",
+      "explication_complete": [
+        "Un mouvement est dit rectiligne si la trajectoire du point mobile est une droite. En orientant l'axe selon cette droite, le problème se ramène à une dimension. Le mouvement rectiligne uniforme (MRU) se caractérise par une accélération nulle ($a(t) = 0$). La vitesse est donc constante ($v(t) = v_0 = \\text{cste}$). L'équation horaire de la position s'écrit sous la forme affine : $x(t) = v_0 t + x_0$, où $x_0$ est la position initiale à $t = 0$.",
+        "Le mouvement rectiligne uniformément varié (MRUV) se caractérise par une accélération constante non nulle ($a(t) = a_0 = \\text{cste}$). Par intégration, la vitesse varie linéairement : $v(t) = a_0 t + v_0$. L'équation horaire de la position est alors une fonction polynomiale du second degré : $x(t) = \\frac{1}{2}a_0 t^2 + v_0 t + x_0$.",
+        "Le mouvement circulaire est caractérisé par une trajectoire qui est un cercle de rayon $R$ constant. Si la norme de la vitesse est constante, le mouvement est circulaire uniforme (MCU). Dans ce cas, l'accélération tangentielle est nulle ($a_t = 0$), et l'accélération est entièrement normale : $\\vec{a} = \\frac{v^2}{R}\\vec{n}$. On introduit souvent l'abscisse angulaire $\\theta(t)$ (exprimée en radians) liée à l'abscisse curviligne par $s(t) = R\\theta(t)$. La vitesse angulaire $\\omega = \\frac{d\\theta}{dt}$ est constante pour un MCU, ce qui conduit à l'équation horaire angulaire $\\theta(t) = \\omega t + \\theta_0$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équations horaires des mouvements rectilignes",
+          "contenu": "Pour le MRU : $x(t) = v_0 t + x_0$. Pour le MRUV : $x(t) = \\frac{1}{2}a_0 t^2 + v_0 t + x_0$ et $v(t) = a_0 t + v_0$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Chute libre verticale sans vitesse initiale",
+          "contenu": "Un corps lâché sans vitesse initiale depuis une hauteur $h$ subit uniquement son poids. L'accélération vaut $\\vec{a} = g\\vec{k}$ (avec $g \\approx 9{,}8\\text{ m}\\cdot\\text{s}^{-2}$). Par intégration avec $v(0)=0$ et $z(0)=h$, on obtient $v(t) = gt$ et $z(t) = \\frac{1}{2}gt^2 + h$."
+        }
+      ],
+      "formules": [
+        "x(t) = v_0 t + x_0",
+        "x(t) = \\frac{1}{2}a_0 t^2 + v_0 t + x_0",
+        "v(t) = a_0 t + v_0",
+        "s(t) = R\\theta(t)",
+        "\\theta(t) = \\omega t + \\theta_0"
+      ]
+    },
+    {
+      "titre": "3. Équation de la trajectoire",
+      "explication_complete": [
+        "L'équation de la trajectoire d'un point mobile est la relation mathématique liant les coordonnées spatiales du point entre elles (par exemple $y$ en fonction de $x$, soit $y = f(x)$), indépendamment du temps $t$.",
+        "Pour déterminer l'équation de la trajectoire à partir des équations horaires paramétriques $x(t)$ et $y(t)$, il suffit d'isoler la variable temporelle $t$ dans l'une des équations horaires (généralement celle de $x(t)$) puis de substituer cette expression de $t$ dans l'autre équation horaire ($y(t)$).",
+        "Ce procédé mathématique d'élimination du paramètre temps est fondamental en cinématique, notamment dans l'étude du mouvement d'un projectile dans un champ de pesanteur uniforme, où l'on démontre que la trajectoire est une parabole dans le plan vertical $(O, \\vec{i}, \\vec{j})$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Protocole d'obtention de l'équation de la trajectoire",
+          "contenu": "1. Établir les équations horaires $x(t)$ et $y(t)$ dans le repère choisi. 2. Exprimer le temps $t$ en fonction de $x$ à partir de l'équation $x(t)$. 3. Reporter cette expression de $t$ dans l'équation de $y(t)$. 4. Simplifier l'expression algébrique obtenue pour obtenir la relation $y = f(x)$.",
+          "conclusion": "Vérifier l'homogénéité des termes de l'équation obtenue."
+        }
+      ],
+      "formules": [
+        "t = f^{-1}(x)",
+        "y = g(f^{-1}(x)) = h(x)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Étude d'un mobile autoporteur sur une table à coussin d'air à Dakar",
+      "enonce": "Un mobile autoporteur assimilé à un point matériel $M$ se déplace sur une table horizontale. Dans un repère cartésien orthonormal $(O, \\vec{i}, \\vec{j})$, ses coordonnées en fonction du temps sont données par $x(t) = 2{,}0t$ et $y(t) = -4{,}9t^2 + 5{,}0t + 1{,}0$, avec $x$ et $y$ en mètres et $t$ en secondes. 1. Exprimer le vecteur position $\\vec{OM}(t)$ et le vecteur vitesse $\\v(t)$ du mobile. 2. Déterminer la nature du mouvement selon chaque axe. 3. Établir l'équation de la trajectoire du mobile.",
+      "corrige_etapes": [
+        "1. Expression du vecteur position : $\\vec{OM}(t) = (2{,}0t)\\vec{i} + (-4{,}9t^2 + 5{,}0t + 1{,}0)\\vec{j}$. Le vecteur vitesse s'obtient par dérivation : $\\vec{v}(t) = \\frac{dx}{dt}\\vec{i} + \\frac{dy}{dt}\\vec{j} = 2{,}0\\vec{i} + (-9{,}8t + 5{,}0)\\vec{j}$.",
+        "2. Selon l'axe $(Ox)$, la vitesse $v_x = 2{,}0\\text{ m}\\cdot\\text{s}^{-1}$ est constante, l'accélération $a_x = 0$, donc le mouvement est rectiligne uniforme. Selon l'axe $(Oy)$, la vitesse varie linéairement et l'accélération $a_y = -9{,}8\\text{ m}\\cdot\\text{s}^{-2}$ est constante, donc le mouvement est uniformément varié.",
+        "3. Équation de la trajectoire : à partir de $x(t) = 2{,}0t$, on tire $t = \\frac{x}{2{,}0}$. En substituant dans $y(t)$, on obtient $y = -4{,}9\\left(\\frac{x}{2{,}0}\\right)^2 + 5{,}0\\left(\\frac{x}{2{,}0}\\right) + 1{,}0 = -1{,}225x^2 + 2{,}5x + 1{,}0$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Mouvement d'un ballon de football lors d'un coup franc à Thiès",
+      "enonce": "Un joueur tire un coup franc à Thiès. Le ballon quitte le sol en un point pris comme origine $O$ avec une vitesse initiale $v_0 = 20\\text{ m}\\cdot\\text{s}^{-1}$ faisant un angle $\\alpha = 30^{\\circ}$ avec l'horizontale. On néglige l'action de l'air. On prend $g = 9{,}8\\text{ m}\\cdot\\text{s}^{-2}$. 1. Établir les équations horaires du mouvement du centre d'inertie du ballon. 2. Déterminer l'équation de la trajectoire. 3. Calculer la portée du tir.",
+      "corrige_etapes": [
+        "1. Par application de la deuxième loi de Newton dans un référentiel terrestre galiléen, l'accélération est $\\vec{a} = -g\\vec{j}$. Avec les conditions initiales $x_0 = 0$, $y_0 = 0$, $v_{0x} = v_0\\cos\\alpha$ et $v_{0y} = v_0\\sin\\alpha$, on intègre pour trouver $x(t) = (v_0\\cos\\alpha)t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)t$.",
+        "2. En isolant $ $t = \\frac{x}{v_0\\cos\\alpha}$ et en substituant dans $y(t)$, on obtient l'équation de la trajectoire : $y = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + x\\tan\\alpha$.",
+        "3. La portée $P$ correspond à la distance horizontale lorsque le ballon retouche le sol ($y = P = 0$ avec $x \\neq 0$). On résout $-{g}x^2 / (2v_0^2\\cos^2\\alpha) + x\\tan\\alpha = 0$, ce qui donne $P = \\frac{v_0^2 \\sin(2\\alpha)}{g} = \\frac{20^2 \\sin(60^{\\circ})}{9{,}8} \\approx 35{,}3\\text{ m}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant la trajectoire parabolique d'un ballon de football dans un repère cartésien $(O, x, y)$ avec le vecteur vitesse initiale inclinée d'un angle alpha."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Satellisation et mouvement circulaire uniforme à Dakar",
+      "enonce": "Un satellite artificiel de masse $m$ décrit une orbite circulaire de rayon $R$ autour de la Terre, à une altitude $h$ au-dessus de Dakar. La masse de la Terre est $M_T$ et la constante de gravitation universelle est $G$. 1. Exprimer le vecteur accélération du satellite dans le repère de Frenet. 2. En appliquant la loi de la gravitation universelle et la deuxième loi de Newton, exprimer la norme de la vitesse $v$ du satellite. 3. Établir l'expression de la période de révolution $T$ du satellite et montrer qu'elle vérifie la troisième loi de Kepler.",
+      "corrige_etapes": [
+        "1. Dans le repère de Frenet lié au satellite sur sa trajectoire circulaire de rayon $r = R_T + h$, l'accélération tangentielle est nulle et l'accélération normale vaut $\\vec{a} = \\frac{v^2}{r}\\vec{n}$.",
+        "2. La seule force agissant sur le satellite est la force de gravitation : $\\vec{F} = -G \\frac{M_T m}{r^2} \\vec{n}$. D'après la deuxième loi de Newton : $G \\frac{M_T m}{r^2} = m \\frac{v^2}{r}$, ce qui simplifie en $v = \\sqrt{\\frac{G M_T}{r}}$.",
+        "3. La période de révolution est $T = \\frac{2\\pi r}{v} = 2\\pi \\sqrt{\\frac{r^3}{G M_T}}$. En élevant au carré, on obtient $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{G M_T} = \\text{cste}$, ce qui est la troisième loi de Kepler."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une orbite circulaire d'un satellite autour de la Terre, indiquant le rayon orbital r et les vecteurs du repère de Frenet."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Mouvement circulaire d'une centrifugeuse de laboratoire",
+      "enonce": "Une centrifugeuse utilisée dans un laboratoire médical à Saint-Louis possède un rotor de rayon $R = 10\\text{ cm}$. Elle tourne à la fréquence constante de $3000\\text{ tours/min}$. 1. Calculer la vitesse angulaire $\\omega$ du rotor en rad/s. 2. Calculer la vitesse linéaire $v$ d'un tube placé à l'extrémité du rotor. 3. Calculer la valeur de l'accélération normale subie par un échantillon placé dans ce tube.",
+      "corrige_etapes": [
+        "1. La vitesse angulaire est reliée à la fréquence $N$ par $\\omega = 2\\pi N$. Avec $N = 3000 / 60 = 50\\text{ tr/s}$, on a $\\omega = 2\\pi \\times 50 = 100\\pi \\approx 314{,}16\\text{ rad}\\cdot\\text{s}^{-1}$.",
+        "2. La vitesse linéaire est $v = R\\omega = 0{,}10\\text{ m} \\times 314{,}16\\text{ rad}\\cdot\\text{s}^{-1} = 31{,}42\\text{ m}\\cdot\\text{s}^{-1}$.",
+        "3. L'accélération normale s'exprime par $a_n = \\frac{v^2}{R} = \\omega^2 R = (314{,}16)^2 \\times 0{,}10 \\approx 9869{,}6\\text{ m}\\cdot\\text{s}^{-2}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'expression mathématique du vecteur vitesse instantanée dans un repère cartésien ?",
+      "options": [
+        "\\vec{v} = \\frac{d\\vec{OM}}{dt}",
+        "\\vec{v} = \\int \\vec{OM} dt",
+        "\\vec{v} = \\frac{d^2\\vec{OM}}{dt^2}",
+        "\\vec{v} = \\vec{OM} \\times t"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vecteur vitesse est par définition la dérivée première du vecteur position par rapport au temps."
+    },
+    {
+      "question": "Dans le repère de Frenet, que vaut l'accélération tangentielle pour un mouvement circulaire uniforme ?",
+      "options": [
+        "a_t = \\frac{v^2}{R}",
+        "a_t = 0",
+        "a_t = g",
+        "a_t = \\omega t"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour un mouvement uniforme, la norme de la vitesse est constante, donc sa dérivée par rapport au temps est nulle."
+    },
+    {
+      "question": "Quelle est la forme de l'équation horaire de la position pour un mouvement rectiligne uniformément varié ?",
+      "options": [
+        "x(t) = v_0 t + x_0",
+        "x(t) = \\frac{1}{2}a_0 t^2 + v_0 t + x_0",
+        "x(t) = a_0 \\sin(\\omega t)",
+        "x(t) = x_0 e^{-at}"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'intégration d'une accélération constante conduit à une fonction du second degré du temps."
+    },
+    {
+      "question": "Qu'appelle-t-on équation de la trajectoire ?",
+      "options": [
+        "La relation entre la vitesse et le temps",
+        "La relation entre les coordonnées spatiales sans intervention explicite du temps",
+        "La dérivée seconde de la position",
+        "L'expression de l'accélération normale"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'équation de la trajectoire relie les coordonnées spatiales entre elles (par exemple y en fonction de x) en éliminant le paramètre temps."
+    },
+    {
+      "question": "Quelle est l'unité légale du vecteur accélération dans le Système International ?",
+      "options": [
+        "\\text{m}\\cdot\\text{s}^{-1}",
+        "\\text{m}\\cdot\\text{s}^{-2}",
+        "\\text{rad}\\cdot\\text{s}^{-2}",
+        "\\text{N}\\cdot\\text{kg}^{-1}"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'accélération s'exprime en mètres par seconde carrée."
+    },
+    {
+      "question": "Dans un mouvement circulaire uniforme, l'accélération est :",
+      "options": [
+        "Nulle partout",
+        "Tangente à la trajectoire",
+        "Dirigée vers le centre du cercle",
+        "Constante en direction"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'accélération d'un mouvement circulaire uniforme est purement normale et dirigée vers le centre de courbure."
+    }
+  ],
+  "fiche_memo": [
+    "Le choix du référentiel et d'un repère d'espace est la première étape obligatoire de tout problème de cinématique.",
+    "Vecteur vitesse : $\\vec{v} = \\frac{d\\vec{OM}}{dt}$ ; Vecteur accélération : $\\vec{a} = \\frac{d\\vec{v}}{dt}$.",
+    "Repère de Frenet : $\\vec{a} = \\frac{dv}{dt}\\vec{u} + \\frac{v^2}{R}\\vec{n}$.",
+    "MRU : accélération nulle, vitesse constante, $x(t) = v_0 t + x_0$.",
+    "MRUV : accélération constante, $x(t) = \\frac{1}{2}a_0 t^2 + v_0 t + x_0$.",
+    "MCU : vitesse constante en norme, accélération normale $a_n = \\frac{v^2}{R}$.",
+    "Pour trouver l'équation de la trajectoire, on élimine le temps $t$ entre les équations horaires $x(t)$ et $y(t)$."
+  ],
+  "lexique": [
+    {
+      "terme": "Référentiel",
+      "definition": "Solide de référence muni d'un repère d'espace et d'une origine des temps par rapport auquel on étudie le mouvement d'un système."
+    },
+    {
+      "terme": "Point matériel",
+      "definition": "Modèle physique consistant à assimiler un corps à un point géométrique doté de toute la masse du système."
+    },
+    {
+      "terme": "Vecteur position",
+      "definition": "Vecteur reliant l'origine du repère au point occupée par le mobile à un instant donné."
+    },
+    {
+      "terme": "Repère de Frenet",
+      "definition": "Repère local mobile lié au point mobile, constitué d'un vecteur tangent et d'un vecteur normal."
+    },
+    {
+      "terme": "Équation horaire",
+      "definition": "Relation mathématique donnant l'expression d'une grandeur cinématique en fonction du temps."
+    },
+    {
+      "terme": "Trajectoire",
+      "definition": "Ensemble des positions successives occupées par le point mobile au cours du temps dans un référentiel donné."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude cinématique du point matériel : vecteurs position, vitesse et accélération dans le repère cartésien et de Frenet, mouvements particuliers et équations de trajectoire."
+}

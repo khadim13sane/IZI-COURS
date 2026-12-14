@@ -1,0 +1,193 @@
+{
+  "id": "tle-philo-17-methodologie-bac",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Méthodologie du Bac : dissertation et commentaire de texte",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Construire une introduction de dissertation (accroche, définition, paradoxe/problématique, plan).",
+    "Élaborer un plan progressif en 2 ou 3 parties (thèse, antithèse/limites, synthèse/dépassement).",
+    "Rédiger un commentaire de texte philosophique rigoureux (thèse, structure logique, explication, critique)."
+  ],
+  "prerequis": [
+    "Maîtrise des notions fondamentales du programme (liberté, conscience, vérité, justice, art, etc.).",
+    "Connaissance des repères philosophiques essentiels (en soi / pour soi, abstrait / concret, légitime / lgal)."
+  ],
+  "sections": [
+    {
+      "titre": "1. L'art de la dissertation philosophique",
+      "explication_complete": [
+        "La dissertation philosophique n'est ni un inventaire de connaissances encyclopédiques ni une profession de foi subjective. Elle est un exercice de pensée critique qui consiste à examiner un problème posé par un sujet à travers une argumentation rigoureuse et structurée.",
+        "Le moment inaugural de cet exercice est l'analyse du sujet. Il s'agit de définir les termes clés, de repérer les présupposés et de mettre au jour la tension ou le paradoxe qui fait problème. Sans problématisation, la dissertation sombre dans la simple paraphrase ou l'accumulation de doctrines d'auteurs."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La construction de l'introduction",
+          "contenu": "L'introduction se compose de trois mouvements obligatoires : l'amenée du sujet (par une accroche pertinente), la définition des termes et la mise en évidence du problème (le paradoxe), puis l'annonce du plan.",
+          "conclusion": "L'introduction doit tenir en 10 à 15 lignes et être rédigée directement sur la copie après un travail préparatoire au brouillon."
+        },
+        {
+          "type": "REGLE",
+          "titre": "L'impératif de la problématisation",
+          "contenu": "Un sujet de philosophie ne se contente pas d'être illustré. Il demande à être résolu en montrant pourquoi la réponse évidente est insuffisante et en ouvrant la voie à une réflexion dialectique.",
+          "conclusion": "Pas de problème explicite, pas de dissertation philosophique valable."
+        }
+      ],
+      "formules": [
+        "Problème = Tension entre deux thèses apparemment inconciliables mais fondées."
+      ]
+    },
+    {
+      "titre": "2. La structure de l'argumentation : thèse, antithèse, synthèse",
+      "explication_complete": [
+        "Le développement de la dissertation obéit à une logique dialectique. La première partie expose généralement la thèse spontanée ou la position admise, en l'appuyant sur des arguments solides et des références conceptuelles précises.",
+        "La deuxième partie introduit l'antithèse : elle montre les limites de la première position, examine le revers de la médaille ou propose une objection fondamentale. Enfin, la troisième partie (synthèse ou dépassement) ne se contente pas d'un compromis mou, elle élève le débat vers un nouveau concept ou une solution plus profonde."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de la juxtaposition",
+          "contenu": "Changer de partie ne signifie pas changer de sujet sans transition. Chaque partie doit découler logiquement de la précédente par un bilan et une transition explicite.",
+          "conclusion": "Le correcteur doit percevoir le fil conducteur de votre pensée du début à la fin."
+        }
+      ]
+    },
+    {
+      "titre": "3. La rigueur du commentaire de texte philosophique",
+      "explication_complete": [
+        "Le commentaire de texte n'est pas un résumé ni une suite de digressions personnelles à partir d'un mot du texte. Il s'agit d'expliquer un texte d'auteur en restituant sa thèse centrale, en analysant sa structure logique et en procédant à une évaluation critique.",
+        "L'explication exige une lecture linéaire et minutieuse. Chaque concept employé par l'auteur doit être interrogé dans son contexte textuel et théorique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les étapes du commentaire",
+          "contenu": "1. Dégager l'intérêt philosophique du texte (thèse, problème, enjeu). 2. Expliquer le texte de manière ordonnée (mouvements du texte). 3. Formuler une critique objective et argumentée.",
+          "conclusion": "Le respect de la lettre du texte est la condition sine qua non de la réussite."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de sujet et formulation de problématique",
+      "enonce": "Soit le sujet suivant : 'La liberté consiste-t-elle à faire tout ce que l'on veut ?'. Rédigez l'introduction complète de ce sujet en respectant les trois étapes méthodologiques.",
+      "corrige_etapes": [
+        "Étape 1 : Accroche partant de l'illusion commune selon laquelle la liberté serait l'absence de toute entrave.",
+        "Étape 2 : Définition de la liberté (autonomie vs arbitraire) et formulation du paradoxe : si la liberté est de faire tout ce que l'on veut, la loi et autrui deviennent des obstacles insupportables, menant au chaos.",
+        "Étape 3 : Annonce du plan articulé autour de l'illusion de la toute-puissance, de la nécessité de la règle pour fonder la vraie liberté, et du dépassement dans la soumission à la loi que l'on s'est prescrite."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Élaboration d'un plan détaillé",
+      "enonce": "Pour le sujet 'L'art est-il inutile ?', construisez un plan en trois parties avec pour chacune l'intitulé et l'idée directrice des arguments.",
+      "corrige_etapes": [
+        "Partie 1 : L'art du côté de l'inutilité pratique (gratuité de l'œuvre, distinction entre le technique utile et l'esthétique pure).",
+        "Partie 2 : L'art comme utilité sociale et politique (engagement, éveil des consciences, catharsis, rôle dans la mémoire collective à Dakar ou ailleurs).",
+        "Partie 3 : Dépassement montrant que l'art possède une utilité supérieure : il révèle la vérité de l'homme et réconcilie l'esprit avec le monde."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction d'un mouvement de texte en commentaire",
+      "enonce": "Dans le cadre d'un extrait de la 'Lettre à Ménécée' d'Épicure, expliquez comment l'auteur démontre que la mort n'est rien pour nous.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la thèse du texte (la crainte de la mort est absurde).",
+        "Étape 2 : Analyser l'argument physique et logique (quand nous sommes, la mort n'est pas ; quand la mort est, nous ne sommes plus).",
+        "Étape 3 : Conclure sur la visée thérapeutique de la philosophie épicurienne."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la première étape indispensable d'une dissertation philosophique ?",
+      "options": [
+        "Donner son avis personnel dès la première ligne",
+        "Analyser les termes du sujet pour dégager le problème",
+        "Citer au moins trois philosophes grecs",
+        "Recopier l'énoncé en entier"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'analyse du sujet et la problématisation permettent d'éviter le hors-sujet et de justifier toute la suite de la réflexion."
+    },
+    {
+      "question": "Dans un plan dialectique classique, que fait la deuxième partie ?",
+      "options": [
+        "Elle répète la première partie en d'autres termes",
+        "Elle propose une antithèse ou montre les limites de la première thèse",
+        "Elle conclue définitivement le devoir sans transition",
+        "Elle présente une biographie de l'auteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "La deuxième partie introduit la contradiction ou les limites de la thèse initiale pour faire progresser la réflexion."
+    },
+    {
+      "question": "Le commentaire de texte philosophique autorise-t-il la critique de l'auteur ?",
+      "options": [
+        "Non, il faut toujours encenser l'auteur",
+        "Oui, à condition qu'elle soit argumentée et respectueuse",
+        "Oui, en insultant la pensée de l'auteur",
+        "Non, la critique est réservée à la dissertation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La critique (ou discussion) est un moment fort du commentaire, montrant que l'élève s'approprie le texte de manière philosophique."
+    },
+    {
+      "question": "Qu'est-ce qu'une référence philosophique pertinente ?",
+      "options": [
+        "Une citation mémorisée sans lien avec le sujet",
+        "Un concept ou une doctrine d'auteur clairement rattaché à l'argumentation",
+        "Le titre d'un roman policier",
+        "Une date historique précise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les auteurs et concepts doivent servir d'outils d'argumentation et non de simple décor ornemental."
+    }
+  ],
+  "fiche_memo": [
+    "La dissertation évalue la capacité à problématiser et argumenter de manière autonome.",
+    "L'introduction comporte obligatoirement l'accroche, la définition/problématique et l'annonce du plan.",
+    "Le plan dialectique s'articule idéalement en trois mouvements : thèse, antithèse, synthèse.",
+    "Le commentaire de texte exige l'explication linéaire et l'analyse de la structure logique.",
+    "Le hors-sujet guette celui qui confond notion philosophique et simple fait divers ou opinion commune.",
+    "La rigueur conceptuelle prime sur le style lyrique ou rhétorique."
+  ],
+  "lexique": [
+    {
+      "terme": "Problématisation",
+      "definition": "Action de transformer une question en un problème philosophique complexe révélant une contradiction."
+    },
+    {
+      "terme": "Dialectique",
+      "definition": "Mouvement de la pensée qui progresse par confrontation de thèses contraires pour atteindre une vérité supérieure."
+    },
+    {
+      "terme": "Thèse",
+      "definition": "Position ou opinion soutenue et argumentée par un auteur ou par l'élève dans une partie."
+    },
+    {
+      "terme": "Antithèse",
+      "definition": "Thèse opposée à la première, introduite pour nuancer ou contredire la position initiale."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Défaut consistant à répéter le texte ou le sujet avec d'autres mots sans apporter d'explication conceptuelle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Méthodologie",
+  "resume_court": "Ce chapitre détaille les exigences méthodologiques de la dissertation et du commentaire de texte philosophique pour l'examen du Baccalauréat."
+}

@@ -1,0 +1,197 @@
+{
+  "id": "tle-fr-07-oeuvre-integrale",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Lire une œuvre intégrale : fiche et compte rendu de lecture",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Construire une fiche de lecture rigoureuse et exploitable pour le Bac",
+    "Rédiger un compte rendu de lecture objectif puis critique",
+    "Repérer les axes thématiques et citations clés d’une œuvre au programme"
+  ],
+  "prerequis": [
+    "Techniques de résumé et de contraction de texte",
+    "Capacité à identifier la thèse et les arguments d'un auteur",
+    "Connaissance des genres littéraires majeurs (roman, théâtre, poésie)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure de la fiche de lecture",
+      "explication_complete": [
+        "La fiche de lecture constitue l'outil fondamental de mémorisation et d'appropriation d'une œuvre intégrale en classe de Terminale. Loin d'être un simple résumé narratif, elle se structure selon des axes rigoureux permettant de saisir la complexité de l'objet littéraire et de mobiliser des citations pertinentes lors des épreuves du baccalauréat.",
+        "Le premier volet de la fiche est l'identification contextuelle et bibliographique. Il s'agit de consigner le nom de l'auteur, la date de publication, le mouvement littéraire ou le contexte historique de production (par exemple, la période postcoloniale pour les lettres africaines). Cette mise en perspective éclaire la genèse de l'œuvre et ses intentions esthétiques ou politiques.",
+        "Le second volet réside dans la cartographie thématique et formelle. L'élève doit répertorier les personnages principaux avec leur fonction symbolique, repérer l'espace et le temps de l'action, et synthétiser les grands thèmes traversés. Enfin, la sélection de citations mémorables, associées à leur numéro de page ou de chapitre, garantit l'exactitude de l'argumentation lors de la dissertation ou du commentaire composé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les composantes incontournables de la fiche",
+          "contenu": "Une fiche de lecture efficace ne doit pas dépasser deux à trois pages manuscrites. Elle comprend obligatoirement : l'identité de l'œuvre, le résumé analytique des parties ou chapitres, le système des personnages, la typologie des thèmes et un répertoire thématique de citations."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment prélever les citations",
+          "contenu": "Ne recopiez jamais de longs passages. Privilégiez des fragments de phrases percutants, des figures de style remarquables ou des formules philosophiques. Notez immédiatement le numéro de page pour faciliter le travail de restitution ultérieur."
+        }
+      ],
+      "formules": [
+        "Identification + Contextualisation + Structure + Thématiques + Citations clés = Fiche exploitable"
+      ]
+    },
+    {
+      "titre": "2. Du compte rendu objectif au jugement critique",
+      "explication_complete": [
+        "Le compte rendu de lecture se distingue de la fiche par sa forme rédigée et sa double exigence : restituer fidèlement la pensée de l'auteur sans trahir son propos, puis porter un regard critique argumenté sur la valeur littéraire, stylistique et idéologique de l'œuvre.",
+        "La phase objective, ou compte rendu informatif, s'attache à exposer la structure générale de l'ouvrage et l'évolution de la thèse défendue. Le rédacteur adopte une posture neutre, en évitant l'utilisation excessive de pronoms personnels de subjectivité comme 'je'. Il s'agit de répondre à la question : que dit le texte et comment est-il agencé ?",
+        "La phase critique introduit l'évaluation personnelle et intellectuelle. L'élève est invité à analyser la portée de l'œuvre, à interroger son efficacité argumentative ou narrative, et à confronter la vision du monde de l'auteur à d'autres lectures ou à des problématiques contemporaines, qu'elles soient ancrées dans la société sénégalaise ou universelles."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de la paraphrase",
+          "contenu": "Le compte rendu critique n'est pas un résumé linéaire exhaustif. Il sélectionne les nœuds dramatiques ou argumentatifs essentiels pour nourrir une réflexion problématisée."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transition entre objectivité et critique",
+          "contenu": "Si le roman de Sembène Ousmane met en lumière avec une acuité remarquable les contradictions sociales nées de la colonisation, on peut toutefois s'interroger sur la schématisation de certains personnages manichéens."
+        }
+      ],
+      "formules": [
+        "Compte rendu = Restitution neutre (Synthèse) + Discussion argumentée (Jugement critique)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Élaboration d'une carte d'identité textuelle",
+      "enonce": "À partir de votre lecture d'une œuvre intégrale au programme (par exemple 'Une si longue lettre' de Mariama Bâ), rédigez la fiche d'identité et le système des personnages principaux en respectant les normes méthodologiques.",
+      "corrige_etapes": [
+        "Étape 1 : Noter le titre exact, l'auteur, la maison d'édition et la date de parution (1979).",
+        "Étape 2 : Identifier le genre (roman épistolaire) et le cadre spatial (Dakar, Sénégal).",
+        "Étape 3 : Présenter Ramatoulaye comme narratrice et focalisatrice, Aïssatou comme double et contrepoint, et modéliser l'opposition entre tradition et modernité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Sélection et analyse de citations thématiques",
+      "enonce": "Choisissez trois citations majeures tirées d'une pièce de théâtre ou d'un roman étudiés en classe. Expliquez pour chacune d'elles leur portée littéraire et leur utilité dans le cadre d'un sujet de dissertation portant sur la condition féminine ou l'engagement.",
+      "corrige_etapes": [
+        "Étape 1 : Isoler une citation brève et marquante.",
+        "Étape 2 : Préciser le contexte d'énonciation au sein de l'œuvre.",
+        "Étape 3 : Démontrer en quoi cette citation illustre une problématique littéraire générale exploitable au baccalauréat."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction d'un paragraphe de critique littéraire",
+      "enonce": "Dans le cadre d'un atelier littéraire à l'université de Cheikh Anta Diop de Dakar, on vous demande de rédiger un paragraphe critique évaluant la fin d'une œuvre lue dans l'année. Rédigez ce paragraphe en articulant rigoureusement objectivité et subjectivité critique.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler brièvement la résolution de l'intrigue (objectivité).",
+        "Étape 2 : Introduire une nuance critique sur le caractère inattendu ou réaliste de cette fin.",
+        "Étape 3 : Conclure par une ouverture sur la portée universelle du message de l'auteur."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la principale finalité d'une fiche de lecture pour l'élève de Terminale ?",
+      "options": [
+        "Remplacer entièrement la lecture de l'œuvre originale",
+        "Constituer un outil synthétique de mémorisation et de repérage de citations",
+        "Servir de brouillon pour le sujet d'invention",
+        "Établir la biographie exhaustive de l'éditeur"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fiche de lecture synthétise les éléments clés et répertorie les citations utiles pour les épreuves."
+    },
+    {
+      "question": "Dans un compte rendu de lecture, que doit éviter la partie objective ?",
+      "options": [
+        "L'utilisation de citations",
+        "La présentation de la structure de l'œuvre",
+        "L'expression de jugements de valeur personnels",
+        "Le résumé des grands thèmes"
+      ],
+      "correctIndex": 2,
+      "explanation": "La partie objective doit s'abstenir de tout jugement de valeur personnel, réservé à la partie critique."
+    },
+    {
+      "question": "Quel élément ne figure généralement pas dans la fiche d'identité d'un roman ?",
+      "options": [
+        "Le nombre exact de mots du manuscrit original",
+        "La date de publication",
+        "Le contexte historique",
+        "Le genre littéraire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le nombre de mots n'a aucune pertinence littéraire pour l'analyse au baccalauréat."
+    },
+    {
+      "question": "Comment qualifie-t-on une citation sélectionnée pour une fiche de lecture ?",
+      "options": [
+        "Longue et exhaustive",
+        "Brève, percutante et référencée",
+        "Modifiée pour les besoins de la cause",
+        "Anonyme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une bonne citation doit être courte, significative et pourvue de sa référence précise."
+    },
+    {
+      "question": "Quel est le rôle du jugement critique dans le compte rendu ?",
+      "options": [
+        "Dénigrer systématiquement l'auteur",
+        "Évaluer la portée esthétique, thématique et argumentative de l'ouvrage",
+        "Corriger les fautes d'orthographe du texte",
+        "Traduire l'œuvre en langue nationale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jugement critique évalue la valeur et la portée littéraire et idéologique de l'œuvre."
+    }
+  ],
+  "fiche_memo": [
+    "La fiche de lecture est un pont entre la lecture solitaire et l'exercice académique du baccalauréat.",
+    "L'objectivité du compte rendu exige l'effacement du 'je' narratif au profit d'une analyse neutre de la structure.",
+    "Le système des personnages se lit à travers leur rôle actantiel et leur portée symbolique.",
+    "La citation doit être exacte, courte et systématiquement associée à sa référence de page.",
+    "Le jugement critique argumenté met en perspective l'œuvre avec son contexte et sa réception.",
+    "Évitez la paraphrase excessive lors de la synthèse des chapitres."
+  ],
+  "lexique": [
+    {
+      "terme": "Fiche de lecture",
+      "definition": "Document synthétique regroupant les informations clés, la structure, les thèmes et les citations d'une œuvre."
+    },
+    {
+      "terme": "Compte rendu",
+      "definition": "Récit argumenté et structuré qui expose le contenu d'une œuvre avant d'en proposer une analyse critique."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Action de répéter un texte en d'autres termes sans y apporter d'analyse critique ou de recul."
+    },
+    {
+      "terme": "Portée littéraire",
+      "definition": "Valeur esthétique, stylistique et universelle d'une œuvre au sein de l'histoire de la littérature."
+    },
+    {
+      "terme": "Contexte de production",
+      "definition": "Ensemble des conditions historiques, sociales, politiques et culturelles qui entourent la création d'une œuvre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Méthodologie rigoureuse pour concevoir une fiche de lecture exploitable au baccalauréat et rédiger un compte rendu articulant objectivité et jugement critique."
+}

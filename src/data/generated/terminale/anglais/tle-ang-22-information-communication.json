@@ -1,0 +1,234 @@
+{
+  "id": "tle-ang-22-information-communication",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Theme: Information and Communication",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyze the role of traditional media and social networks in democracy",
+    "Identify mechanisms of misinformation such as fake news, clickbait, and echo chambers",
+    "Promote fact-checking and responsible digital citizenship"
+  ],
+  "prerequis": [
+    "Basic knowledge of print and broadcast journalism",
+    "Familiarity with social networking platforms",
+    "Intermediate English reading and argumentative skills"
+  ],
+  "sections": [
+    {
+      "titre": "1. The Evolution of Press Freedom and Its Democratic Role",
+      "explication_complete": [
+        "Press freedom is traditionally considered the cornerstone of any functioning democracy. It acts as the fourth estate, holding governments and institutions accountable to the public. In Senegal, Article 11 of the Constitution guarantees freedom of expression and the press, fostering an environment where independent newspapers, radio stations, and television channels operate to inform citizens.",
+        "However, the transition from traditional media, such as print newspapers and state broadcasting, to digital platforms has profoundly reshaped the information landscape. While traditional media adheres to professional ethics, editorial oversight, and verification processes, digital media operates at an unprecedented speed. This speed often compromises the depth and accuracy of reporting, creating new tensions between absolute freedom of expression and the societal need for reliable information."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition of the Fourth Estate",
+          "contenu": "The fourth estate refers to the press and news media both in explicit capacity of advocacy and implicit ability to frame political issues, serving as an unofficial branch of checks and balances against political power.",
+          "conclusion": "An independent press prevents authoritarian drifts."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyzing Press Freedom in Essays",
+          "contenu": "When addressing media freedom in a Baccalaureate essay, always structure the argument around two axes: first, the indispensable watchdog role of journalists; second, the legal and ethical boundaries that prevent defamation and the incitement of violence.",
+          "conclusion": "Balance absolute rights with civic responsibility."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Mechanisms of Misinformation in the Digital Era",
+      "explication_complete": [
+        "The democratization of content creation through social networks has given rise to systemic misinformation. Unlike traditional journalism, digital ecosystems rely on algorithms designed to maximize user engagement rather than factual accuracy. Phenomena such as clickbait use sensationalist headlines to lure readers into clicking links containing unverified or misleading data.",
+        "Furthermore, echo chambers isolate users within information bubbles where their preexisting beliefs are constantly reinforced, while contradictory facts are dismissed as fake news. In urban centers like Dakar or regional hubs like Thiès and Saint-Louis, the rapid circulation of WhatsApp voice notes and manipulated imagery poses a severe threat to social cohesion and public health, as observed during recent health or political crises."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "The Danger of Virality over Veracity",
+          "contenu": "Social media algorithms reward emotional triggers like outrage and fear. A false sensational story spreads significantly faster on digital networks than a dry, nuanced correction by a professional journalist.",
+          "conclusion": "Do not share unverified content simply because it evokes a strong emotional reaction."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identifying Clickbait",
+          "contenu": "Statement: 'You will never believe what this Dakar politician did yesterday!' Analysis: This title relies on curiosity gaps and avoids stating facts, which is the hallmark of clickbait designed to generate ad revenue.",
+          "conclusion": "Look for informative headlines rather than emotional hooks."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Fact-Checking and Responsible Digital Citizenship",
+      "explication_complete": [
+        "Combatting the proliferation of fake news requires active digital citizenship and rigorous fact-checking methodologies. Fact-checking involves verifying the factual accuracy of claims made in public discourse, media reports, and viral social media posts. Organizations in West Africa, such as Africa Check, play a vital role in debunking false rumors circulating in local and international languages.",
+        "Responsible digital citizenship requires individuals to pause before sharing, verify sources, cross-reference multiple reputable outlets, and consider the potential societal impact of spreading unverified information. Education systems must integrate media literacy to equip students with the critical thinking skills necessary to navigate the modern information ecosystem safely."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "The SIFT Method for Fact-Checking",
+          "contenu": "1. Stop before sharing. 2. Investigate the source. 3. Find better coverage from trusted institutions. 4. Trace claims, quotes, and media to the original context.",
+          "conclusion": "Apply these four steps systematically before relaying digital content."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulary Matching on Media Terms",
+      "enonce": "Match each definition to the correct media term: 1. A sensational headline designed to attract clicks. 2. An environment where a person only encounters information that reinforces their opinions. 3. False information spread deliberately to deceive. A) Echo chamber. B) Clickbait. C) Disinformation.",
+      "corrige_etapes": [
+        "Analyze term 1: Sensational headline matches clickbait (B).",
+        "Analyze term 2: Environment reinforcing opinions matches echo chamber (A).",
+        "Analyze term 3: False info spread to deceive matches disinformation (C).",
+        "Final matching: 1-B, 2-A, 3-C."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyzing a Social Media Excerpt",
+      "enonce": "Read the following scenario: A viral WhatsApp message claims that a new tax of 5000 FCFA will be automatically deducted from all mobile money accounts in Senegal starting next Monday. No official government source confirms this. Explain why this constitutes misinformation and outline the steps a responsible citizen should take.",
+      "corrige_etapes": [
+        "Identify the nature of the claim: Unverified financial rumor spread via instant messaging.",
+        "Explain the risk: Causes panic among citizens and disrupts economic trust.",
+        "Apply fact-checking: Check official government portals and reputable national newspapers (e.g., Le Soleil).",
+        "Conclusion: Refuse to forward the message and inform the sender that it is unverified fake news."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Essay Writing on Traditional Media vs Social Networks",
+      "enonce": "Discuss the statement: 'While social networks give a voice to everyone, they ultimately destroy the credibility of information that traditional media worked decades to build.' Write a structured essay of approximately 250 to 300 words.",
+      "corrige_etapes": [
+        "Introduction: Define the shift from traditional media to social networks and state the problematic: How does democratization of speech impact information reliability?",
+        "First paragraph (Thesis): Highlight the benefits of social networks (inclusivity, grassroots reporting, breaking news speed).",
+        "Second paragraph (Antithesis): Discuss the flaws (lack of editorial filters, spread of fake news, polarization).",
+        "Synthesis/Conclusion: Argue that traditional and social media must coexist, with traditional media providing rigorous standards and social networks providing broad reach, provided digital literacy is enforced."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the primary role of the press as the 'fourth estate'?",
+      "options": [
+        "To generate maximum advertising revenue",
+        "To act as a democratic check on political power",
+        "To replace government legislative bodies",
+        "To entertain citizens with fictional stories"
+      ],
+      "correctIndex": 1,
+      "explanation": "The fourth estate refers to the press acting as an independent watchdog holding power accountable."
+    },
+    {
+      "question": "Which term describes a misleading headline designed solely to attract web traffic?",
+      "options": [
+        "Editorial",
+        "Broadcast",
+        "Clickbait",
+        "Press release"
+      ],
+      "correctIndex": 2,
+      "explanation": "Clickbait uses sensationalized titles to exploit user curiosity and drive clicks."
+    },
+    {
+      "question": "What is an 'echo chamber'?",
+      "options": [
+        "A physical room used for acoustic sound testing in radio stations",
+        "An environment where only opinions matching your own are amplified",
+        "A secure database used by professional journalists",
+        "A government agency regulating telecommunications"
+      ],
+      "correctIndex": 1,
+      "explanation": "An echo chamber isolates users from opposing views, reinforcing existing biases."
+    },
+    {
+      "question": "What does the 'S' stand for in the SIFT method of fact-checking?",
+      "options": [
+        "Scan",
+        "Share",
+        "Stop",
+        "Speak"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first step of SIFT is 'Stop before sharing' to prevent impulsive reactions."
+    },
+    {
+      "question": "Which of the following is a characteristic of traditional media?",
+      "options": [
+        "Absolute anonymity for all authors",
+        "Strict editorial oversight and fact-checking",
+        "Instantaneous unverified user posts",
+        "Complete absence of regulatory frameworks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traditional media relies on professional journalism ethics and editorial controls."
+    },
+    {
+      "question": "Why do false stories spread faster on social media than true ones?",
+      "options": [
+        "Because algorithms prioritize emotional triggers like outrage",
+        "Because governments force platforms to promote them",
+        "Because they are always shorter in length",
+        "Because traditional media endorses them"
+      ],
+      "correctIndex": 0,
+      "explanation": "Algorithms reward high user engagement, which is often driven by emotional and sensational content."
+    }
+  ],
+  "fiche_memo": [
+    "Press freedom is essential for democratic accountability and transparency.",
+    "Traditional media relies on editorial standards, whereas social networks often prioritize speed and engagement.",
+    "Clickbait uses exaggerated titles to manipulate reader curiosity.",
+    "Echo chambers reinforce cognitive biases by filtering out contradictory perspectives.",
+    "Fact-checking organizations like Africa Check are vital tools against misinformation.",
+    "The SIFT method helps citizens evaluate digital information: Stop, Investigate, Find, Trace.",
+    "Responsible digital citizenship requires critical thinking before sharing online content."
+  ],
+  "lexique": [
+    {
+      "terme": "Fourth Estate",
+      "definition": "The press and news media viewed as an independent political force holding power accountable."
+    },
+    {
+      "terme": "Misinformation",
+      "definition": "False or inaccurate information spread regardless of whether there is intent to deceive."
+    },
+    {
+      "terme": "Disinformation",
+      "definition": "False information deliberately created and spread to manipulate public opinion."
+    },
+    {
+      "terme": "Clickbait",
+      "definition": "Content whose main purpose is to attract attention and encourage visitors to click on a link."
+    },
+    {
+      "terme": "Echo Chamber",
+      "definition": "An environment in which beliefs are reinforced by communication and repetition inside a closed system."
+    },
+    {
+      "terme": "Fact-Checking",
+      "definition": "The act of investigating and verifying factual claims in non-fictional text."
+    },
+    {
+      "terme": "Media Literacy",
+      "definition": "The ability to access, analyze, evaluate, and create media in various forms."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "A comprehensive study of press freedom, the mechanics of digital misinformation, and the importance of fact-checking and responsible digital citizenship in modern democracies."
+}

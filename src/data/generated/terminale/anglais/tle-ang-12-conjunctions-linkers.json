@@ -1,0 +1,267 @@
+{
+  "id": "tle-ang-12-conjunctions-linkers",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Conjunctions, Linking Adverbs and Subordination",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguish coordinating conjunctions (FANBOYS), subordinating conjunctions and linking adverbs",
+    "Use concession, cause, purpose and result linkers with accurate punctuation",
+    "Upgrade Baccalauréat essay cohesion using formal connectors"
+  ],
+  "prerequis": [
+    "Basic sentence structures (Subject-Verb-Object)",
+    "Simple and compound sentences",
+    "Basic punctuation rules (comma, full stop, semicolon)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Essay Linkers by Logical Function",
+      "explication_complete": [
+        "In advanced English writing, particularly in the Baccalauréat essay, the fluidity and logical progression of ideas are paramount. Cohesion is achieved through grammatical linkers that guide the reader through the argumentation. These connectors can be categorized based on their specific logical functions: addition, contrast, concession, cause, purpose, and result.",
+        "Understanding the grammatical category of each linker is vital. Coordinating conjunctions connect words, phrases, or clauses of equal grammatical rank. Subordinating conjunctions introduce dependent clauses, binding them to an independent clause. Linking adverbs (or conjunctive adverbs) are independent words that connect two independent clauses, requiring specific punctuation such as a semicolon or a period.",
+        "For instance, when writing an argumentative essay in Dakar about urbanization or rural exodus, candidates must balance arguments using concession and contrast linkers. Failing to use these transitional elements correctly often leads to disjointed sentences, lowering the overall coherence score of the examination paper."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "The FANBOYS Coordinating Conjunctions",
+          "contenu": "Coordinating conjunctions connect elements of equal syntactic rank. The mnemonic FANBOYS stands for: For, And, Nor, But, Or, Yet, So. They are preceded by a comma when linking two independent clauses.",
+          "conclusion": "Never start a formal sentence with a coordinating conjunction in strict academic writing, although it is acceptable in modern journalistic style."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Punctuation with Linking Adverbs",
+          "contenu": "Linking adverbs like 'however', 'furthermore', 'consequently', and 'therefore' require a semicolon or a full stop before them, and a comma after them when they link two independent clauses.",
+          "conclusion": "Example: 'Rural migration is increasing rapidly; consequently, urban infrastructure in Thiès faces severe strain.'"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyzing Logical Functions",
+          "contenu": "Task: Choose the appropriate linker for the sentence: '... economic hardships, many young Senegalese choose to emigrate.' Options: A) Although, B) Because of, C) Therefore.",
+          "conclusion": "Solution: Option B ('Because of'). 'Economic hardships' is a noun phrase, not a clause, so it requires a prepositional linker of cause followed by a noun, not a subordinating conjunction."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Common Confusion: Although vs. Despite",
+          "contenu": "'Although' is a subordinating conjunction followed by a subject and a verb (e.g., 'Although it rained...'). 'Despite' and 'In spite of' are prepositions followed by a noun phrase or a gerund (e.g., 'Despite the rain...').",
+          "conclusion": "Mixing these up is a frequent penalty error in the Baccalauréat essay."
+        }
+      ],
+      "formules": [
+        "Subordinating Conjunction + Subject + Verb, Independent Clause",
+        "Independent Clause + Subordinating Conjunction + Subject + Verb",
+        "Independent Clause; Linking Adverb, + Independent Clause"
+      ]
+    },
+    {
+      "titre": "2. Concession, Contrast and Cause",
+      "explication_complete": [
+        "Expressing concession and contrast is essential for a balanced essay. Concession involves acknowledging an opposing viewpoint before refuting it or presenting a contrasting reality. Common subordinating conjunctions for concession include 'although', 'even though', and 'though'. Prepositional alternatives include 'despite' and 'in spite of'.",
+        "Contrast, on the other hand, highlights differences between two distinct ideas without necessarily implying an unexpected outcome. Linkers such as 'whereas', 'while', 'conversely', and 'on the other hand' are standard tools for this purpose. For instance, comparing the economic realities of Dakar with those of rural regions in Saint-Louis lends itself perfectly to contrast structures.",
+        "Cause and effect relationships demand absolute precision. To explain why phenomena occur—such as climate change affecting agricultural yields in Senegal—students must differentiate between subordinating conjunctions of cause ('because', 'since', 'as') and prepositional equivalents ('because of', 'due to', 'owing to')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expressing Cause",
+          "contenu": "Use 'because', 'since', or 'as' before a full clause (Subject + Verb). Use 'because of', 'due to', or 'owing to' before a noun phrase or gerund.",
+          "conclusion": "Mastery of this distinction guarantees error-free syntax in exam papers."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Structuring a Concessive Argument",
+          "contenu": "Step 1: Introduce the counter-argument using 'While it is true that...'. Step 2: Introduce your rebuttal using 'Nevertheless, one must consider...'.",
+          "conclusion": "This method ensures diplomatic and academically sound argumentation."
+        }
+      ],
+      "formules": [
+        "Despite + Noun Phrase, Independent Clause",
+        "Because + Subject + Verb, Independent Clause",
+        "Due to + Noun Phrase, Independent Clause"
+      ]
+    },
+    {
+      "titre": "3. Purpose and Result in Advanced Discourse",
+      "explication_complete": [
+        "Demonstrating the objective behind an action requires specific purpose linkers. In academic essays discussing public policies or educational reforms in Senegal, expressions like 'in order to', 'so as to', and 'so that' are indispensable.",
+        "'In order to' and 'so as to' are followed by the base form of a verb (infinitive), provided the subject of both clauses is the same. When the subjects differ, 'so that' followed by a modal auxiliary (such as 'can', 'could', 'will', 'would') is mandatory.",
+        "Result linkers denote the consequence of an action or state. Words such as 'therefore', 'consequently', 'as a result', and structures involving 'so... that' or 'such... that' allow candidates to clearly articulate outcomes, enhancing the logical rigor of their prose."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expressing Purpose with Different Subjects",
+          "contenu": "When the actor of the main clause and the subordinate clause are different, use 'so that' + subject + modal verb (can/could/will/would).",
+          "conclusion": "Example: 'The government invested in digital infrastructure so that students in remote areas could access online courses.'"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Infinitive of Purpose",
+          "contenu": "Never use 'to' alone after a noun to express purpose in formal writing when 'in order to' is more explicit, though the bare infinitive is acceptable after verbs of motion.",
+          "conclusion": "Precision elevates the register of the essay."
+        }
+      ],
+      "formules": [
+        "Subject + Verb + In order to + Base Verb",
+        "Subject + Verb + So that + Subject + Modal + Base Verb",
+        "Cause + Consequently, + Result"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choosing the Correct Subordinator or Preposition",
+      "enonce": "Complete the following sentences set in a Senegalese context by selecting the appropriate connector: although, despite, because, because of, in order to. 1. ... the high cost of living in Dakar, many families manage to save money. 2. The match was postponed ... heavy rainfall in the stadium. 3. Young entrepreneurs work hard ... they can achieve financial independence. 4. ... it was late, the students remained in the library.",
+      "corrige_etapes": [
+        "Analyze the grammatical structure following the blank space in each sentence.",
+        "Sentence 1: '... the high cost of living' is a noun phrase; therefore, use the preposition 'Despite'.",
+        "Sentence 2: '... heavy rainfall' is a noun phrase denoting cause; use 'Due to' or 'Because of'.",
+        "Sentence 3: '... they can achieve financial independence' is a full clause with a different subject and a modal verb expressing purpose; use 'So that'.",
+        "Sentence 4: '... it was late' is a full clause (Subject + Verb); use the subordinating conjunction 'Although'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Transforming Contrast Structures",
+      "enonce": "Rewrite the following sentences using the word given in parentheses, ensuring proper punctuation and grammatical transformation. 1. Although tourism generates significant revenue, it also causes environmental issues in Saly. (Despite) 2. He studied rigorously; consequently, he passed his Baccalauréat with honors. (Because)",
+      "corrige_etapes": [
+        "For sentence 1, convert the concessive clause into a noun phrase. 'Although tourism generates significant revenue' becomes 'Despite the significant revenue generated by tourism'.",
+        "For sentence 2, transform the linking adverb structure into a causal subordinating clause using 'Because'. 'He passed his Baccalauréat with honors because he studied rigorously.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Paragraph Cohesion Repair",
+      "enonce": "Read the following paragraph about renewable energy in Senegal and insert appropriate linking adverbs (furthermore, however, consequently, for instance) in the blank spaces: Solar energy is expanding rapidly across rural communities. (1) ..., wind power projects are being developed along the coastal areas. Critics argue that initial installation costs are prohibitive. (2) ..., long-term economic benefits outweigh these initial expenses. (3) ..., electricity access has transformed local cottage industries in remote villages.",
+      "corrige_etapes": [
+        "Analyze the logical relation in sentence 1: adding an additional point about wind power. Insert 'Furthermore' or 'In addition'.",
+        "Analyze sentence 2: expressing a contrast with the critics' argument. Insert 'However'.",
+        "Analyze sentence 3: providing an example of the long-term benefits mentioned previously. Insert 'For instance'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalauréat Essay Linker Integration",
+      "enonce": "Integrate formal connectors of concession, result, and addition into this Baccalauréat essay excerpt on globalization and local traditions: 'Globalization homogenizes cultural expressions worldwide. Local communities struggle to preserve their ancestral heritage. Governments must implement protective cultural policies.'",
+      "corrige_etapes": [
+        "Identify where concession is needed between globalization and local struggles: 'While globalization homogenizes cultural expressions worldwide, local communities struggle to preserve their ancestral heritage.'",
+        "Identify where result or addition is needed before government action: 'Consequently, governments must implement protective cultural policies to safeguard national identity.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which of the following linkers expresses concession and is followed by a noun phrase?",
+      "options": [
+        "Although",
+        "Despite",
+        "Because",
+        "Therefore"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Despite' is a preposition of concession followed by a noun phrase, whereas 'although' is followed by a clause."
+    },
+    {
+      "question": "What punctuation is standard before a linking adverb when connecting two independent clauses?",
+      "options": [
+        "A comma only",
+        "A colon",
+        "A semicolon",
+        "No punctuation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Linking adverbs joining two independent clauses require a semicolon before them and a comma after them."
+    },
+    {
+      "question": "Choose the correct completion: 'He moved to Thiès ... find better employment opportunities.'",
+      "options": [
+        "so that",
+        "in order to",
+        "because",
+        "although"
+      ],
+      "correctIndex": 1,
+      "explanation": "'In order to' is followed by a base verb to express purpose when subjects match."
+    },
+    {
+      "question": "Which conjunction belongs to the FANBOYS group?",
+      "options": [
+        "However",
+        "Yet",
+        "Although",
+        "Because"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Yet' is part of the FANBOYS coordinating conjunctions (For, And, Nor, But, Or, Yet, So)."
+    },
+    {
+      "question": "Identify the error in: 'Despite he was tired, he finished his assignment.'",
+      "options": [
+        "The use of 'Despite' instead of 'Although'",
+        "The verb tense of 'was'",
+        "The absence of a semicolon",
+        "There is no error"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Despite' cannot be followed directly by a subject and verb; 'Although' or 'Even though' must be used instead."
+    },
+    {
+      "question": "Which connector introduces a result?",
+      "options": [
+        "Furthermore",
+        "Consequently",
+        "Whereas",
+        "Unless"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Consequently' indicates that the second clause is a direct result of the first."
+    }
+  ],
+  "fiche_memo": [
+    "Coordinating conjunctions (FANBOYS) connect grammatically equal elements.",
+    "Subordinating conjunctions introduce dependent clauses and require a subject and verb.",
+    "Linking adverbs require a semicolon before them when bridging independent clauses.",
+    "Use 'despite' or 'in spite of' before noun phrases; use 'although' before clauses.",
+    "Express purpose using 'in order to' for infinitives or 'so that' for clauses with modal verbs.",
+    "Distinguish cause connectors: 'because' + clause vs 'because of' + noun phrase."
+  ],
+  "lexique": [
+    {
+      "terme": "Concession",
+      "definition": "A rhetorical device used to acknowledge an opposing point before presenting a counter-argument."
+    },
+    {
+      "terme": "Cohesion",
+      "definition": "The grammatical and lexical linking within a text that holds it together and gives it meaning."
+    },
+    {
+      "terme": "Subordinating Conjunction",
+      "definition": "A word that connects an independent clause to a dependent clause."
+    },
+    {
+      "terme": "Linking Adverb",
+      "definition": "An adverb that connects ideas between independent clauses, establishing logical transitions."
+    },
+    {
+      "terme": "Prepositional Phrase",
+      "definition": "A series of words consisting of a preposition and its object, functioning as a modifier or noun equivalent."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of conjunctions, linking adverbs, and subordination for Baccalauréat essay cohesion and logical argumentation."
+}

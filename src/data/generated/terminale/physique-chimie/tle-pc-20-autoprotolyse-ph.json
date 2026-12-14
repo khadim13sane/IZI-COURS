@@ -1,0 +1,269 @@
+{
+  "id": "tle-pc-20-autoprotolyse-ph",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Autoprotolyse de l’eau, pH et indicateurs colorés",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Écrire l’équation d’autoprotolyse de l’eau et utiliser le produit ionique $K_e = [H_3O^+][OH^-]$",
+    "Calculer le pH d’une solution à partir de $[H_3O^+]$ ou $[OH^-]$ et réciproquement",
+    "Choisir un indicateur coloré adapté grâce à sa zone de virage"
+  ],
+  "prerequis": [
+    "Notion d'acide et de base selon Brönsted",
+    "Calculs de concentrations molaires et effectives",
+    "Utilisation des logarithmes décimaux en mathématiques"
+  ],
+  "sections": [
+    {
+      "titre": "1. Autoprotolyse de l’eau et produit ionique $K_e$",
+      "explication_complete": [
+        "L'eau pure, bien qu'étant un isolant électrique médiocre, n'est pas un milieu totalement inerte sur le plan ionique. Des mesures de conductivité extrêmement précises montrent que l'eau pure contient, en très faible quantité, des ions oxonium $H_3O^_{(aq)}$ et des ions hydroxyde $OH^-_{(aq)}$.",
+        "Cette présence d'ions s'explique par une réaction chimique endothermique appelée autoprotolyse de l'eau, au cours de laquelle une molécule d'eau agit comme un acide en cédant un proton à une autre molécule d'eau qui joue le rôle de base."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation de l'autoprotolyse de l'eau",
+          "contenu": "L'autoprotolyse de l'eau est modélisée par l'équation bilan : $$2H_2O_{(l)} \rightleftarrows H_3O^+_{(aq)} + OH^-_{(aq)}$$",
+          "conclusion": "Cette réaction est un équilibre chimique très déplacé vers la gauche dans les conditions usuelles."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Expression et calcul du produit ionique $K_e$",
+          "contenu": "À toute solution aqueuse, à une température donnée (généralement $25\\,^{\\circ}\text{C}$), est associé le produit ionique de l'eau $K_e$ défini par la relation : $$K_e = [H_3O^+][OH^-]$$ où les concentrations sont exprimées en $\text{mol}\text{/}\text{L}$. À $25\\,^{\\circ}\text{C}$, $K_e = 1,0 \times 10^{-14}$.",
+          "conclusion": "Le produit ionique $K_e$ ne dépend que de la température. Il est sans dimension."
+        }
+      ],
+      "formules": [
+        "2H_2O_{(l)} \rightleftarrows H_3O^+_{(aq)} + OH^-_{(aq)}",
+        "K_e = [H_3O^+][OH^-]"
+      ]
+    },
+    {
+      "titre": "2. Définition et échelle du potentiel hydrogène (pH)",
+      "explication_complete": [
+        "Pour éviter d'utiliser des nombres très petits ou des puissances de dix lors de l'expression de la concentration en ions oxonium dans l'eau, le Danois Sørensen a introduit la notion de pH (potentiel hydrogène).",
+        "Le pH d'une solution aqueuse est une grandeur sans dimension liée à la concentration molaire effective en ions oxonium $[H_3O^+]$ par une relation mathématique logarithmique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition mathématique du pH",
+          "contenu": "Le pH est défini par la relation : $$\text{pH} = -\\\\log\big(\\frac{[H_3O^+]}{C^\\circ}\\big)$$ où $C^\\circ = 1\\,\\text{mol}\text{/}\text{L}$ est la concentration standard. Par simplification d'écriture, on note généralement : $$\text{pH} = -\text{log}[H_3O^+]$$",
+          "conclusion": "La fonction logarithme étant strictement croissante, le pH varie de façon inverse par rapport à la concentration en ions oxonium."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du pH d'une solution",
+          "contenu": "Déterminer le pH d'une solution de lessive de soude utilisée à Dakar dont la concentration en ions hydroxyde est $[OH^-] = 2,0 \times 10^{-3}\\,\\text{mol}\text{/}\text{L}$ à $25\\,^{\\circ}\text{C}$.",
+          "conclusion": "1. On calcule $[H_3O^+]$ via $K_e$ : $[H_3O^+] = \\frac{K_e}{[OH^-]} = \\frac{10^{-14}}{2,0 \times 10^{-3}} = 5,0 \times 10^{-12}\\,\\text{mol}\text{/}\text{L}$. 2. On calcule le pH : $\\text{pH} = -\\log(5,0 \times 10^{-12}) \\approx 11,3$."
+        }
+      ],
+      "formules": [
+        "\\text{pH} = -\\log[H_3O^+]",
+        "[H_3O^+] = 10^{-\\text{pH}}",
+        "\\text{pH} + \\text{p}K_e = 14 \\text{ à } 25\\,^{\\circ}\text{C}"
+      ]
+    },
+    {
+      "titre": "3. Caractère acido-basique des solutions aqueuses",
+      "explication_complete": [
+        "À partir de la valeur du pH mesurée à $25\\,^{\\circ}\text{C}$, il est possible de classer les solutions aqueuses en trois catégories distinctes selon la proportion relative des ions oxonium et hydroxyde.",
+        "Une solution neutre présente des concentrations égales en ions oxonium et hydroxyde, tandis qu'une solution acide est caractérisée par une prépondérance des ions oxonium."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Domaines de pH à $25\\,^{\\circ}\text{C}$",
+          "contenu": "- Solution acide : $[H_3O^+] > [OH^-]$, soit $\\text{pH} < 7$.\n- Solution neutre : $[H_3O^+] = [OH^-]$, soit $\\text{pH} = 7$.\n- Solution basique : $[H_3O^+] < [OH^-]$, soit $\\text{pH} > 7$.",
+          "conclusion": "Dans le cas de solutions très diluées ou à d'autres températures, la neutralité ne correspond pas nécessairement à $\\text{pH} = 7$ car $K_e$ varie avec la température."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Validité de la formule du pH",
+          "contenu": "La formule $\\text{pH} = -\\log[H_3O^+]$ n'est rigoureusement valable que pour des solutions diluées (concentration inférieure à $0,1\\,\\text{mol}\text{/}\text{L}$). Pour des solutions très concentrées en acides ou bases forts, on utilise directement les concentrations molaires effectives.",
+          "conclusion": "Ne jamais appliquer aveuglément les formules de pH en dehors de leur domaine de validité thermodynamique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Indicateurs colorés acido-basiques",
+      "explication_complete": [
+        "Un indicateur coloré acido-basique est un couple acido-basique faible $(HIn / In^-)$ dont l'acide et la base conjuguée ont des couleurs différentes en solution aqueuse.",
+        "La couleur perçue par l'œil humain dépend du rapport des concentrations des deux espèces chimiques présentes dans la solution."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Zone de virage et choix d'un indicateur",
+          "contenu": "La zone de virage d'un indicateur coloré est l'intervalle de pH (généralement d'amplitude égale à 2 unités) à l'intérieur duquel la couleur de la solution change progressivement du form acide au forme basique.",
+          "conclusion": "Pour qu'un indicateur soit adapté à un dosage acido-basique, sa zone de virage doit inclure le pH du point d'équivalence."
+        }
+      ],
+      "formules": [
+        "\\text{pH} = \\text{p}K_a + \\log\\left(\\frac{[In^-]}{[HIn]}\\right)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculs de pH d'eaux minérales au Sénégal",
+      "enonce": "Une analyse de laboratoire effectuée à Thiès sur une eau minérale marchande indique une concentration molaire en ions oxonium $[H_3O^+] = 3,2 \times 10^{-7}\\,\\text{mol}\text{/}\text{L}$ à $25\\,^{\\circ}\text{C}$. 1. Calculer le pH de cette eau minérale. 2. En déduire la nature acide, basique ou neutre de cette solution.",
+      "corrige_etapes": [
+        "1. Application de la définition du pH : $\\text{pH} = -\\log(3,2 \times 10^{-7})$.",
+        "Calcul numérique : $\\text{pH} = -(\\log(3,2) + \\log(10^{-7})) = -(0,505 - 7) = 6,49$.",
+        "2. Le pH est légèrement inférieur à 7 ($6,49 < 7$). La solution présente un caractère faiblement acide (présence de dioxyde de carbone dissous)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Détermination de la concentration en ions hydroxyde",
+      "enonce": "Un flacon d'eau de Javel commercialisé à Saint-Louis porte une inscription indiquant un pH égal à $12,5$ à $25\\,^{\\circ}\text{C}$. Déterminer la concentration molaire effective $[OH^-]$ des ions hydroxyde dans cette solution.",
+      "corrige_etapes": [
+        "1. Connaissant le pH, on calcule la concentration en ions oxonium : $[H_3O^+] = 10^{-\\text{pH}} = 10^{-12,5}\\,\\text{mol}\text{/}\text{L}$.",
+        "Calcul numérique : $[H_3O^+] = 3,16 \times 10^{-13}\\,\\text{mol}\text{/}\text{L}$.",
+        "2. On utilise la relation du produit ionique de l'eau $K_e = [H_3O^+][OH^-] = 1,0 \times 10^{-14}$.",
+        "3. On isole $[OH^-]$ : $[OH^-] = \\frac{10^{-14}}{3,16 \times 10^{-13}} = 3,16 \times 10^{-2}\\,\\text{mol}\text{/}\text{L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Influence de la température sur le produit ionique de l'eau",
+      "enonce": "À $50\\,^{\\circ}\text{C}$, le produit ionique de l'eau pure vaut $K_e = 5,5 \times 10^{-14}$. 1. Calculer le pH de l'eau pure à cette température. 2. L'eau pure est-elle acide, basique ou neutre à $50\\,^{\\circ}\text{C}$ ? Justifier.",
+      "corrige_etapes": [
+        "1. Pour l'eau pure, les ions proviennent uniquement de l'autoprotolyse : $[H_3O^+] = [OH^-]$.",
+        "D'après l'expression de $K_e$ : $K_e = [H_3O^+]^2$, soit $[H_3O^+] = \\sqrt{K_e} = \\sqrt{5,5 \times 10^{-14}} = 2,35 \times 10^{-7}\\,\\text{mol}\text{/}\text{L}$.",
+        "Le pH vaut : $\\text{pH} = -\\log(2,35 \times 10^{-7}) = 6,63$.",
+        "2. À cette température, $[H_3O^+] = [OH^-]$, la solution est donc rigoureusement neutre malgré un pH de $6,63$ (différent de 7)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Choix d'un indicateur coloré pour un titrage",
+      "enonce": "On souhaite doser un volume $V_a = 20,0\\,\\text{mL}$ d'une solution d'acide chlorhydrique par une solution d'hydroxyde de sodium. Au point d'équivalence, le pH du mélange réactionnel vaut $\\text{pH}_{eq} = 7,0$. On dispose de trois indicateurs colorés : \n- Hélianthine (zone de virage : $3,1 - 4,4$)\n- Bleu de bromothymol ou BBT (zone de virage : $6,0 - 7,6$)\n- Phénolphtaléine (zone de virage : $8,2 - 10,0$).\nQuel est l'indicateur coloré le mieux adapté pour ce dosage ? Justifier.",
+      "corrige_etapes": [
+        "1. Rappeler la condition de choix d'un indicateur coloré : sa zone de virage doit inclure le pH du point d'équivalence.",
+        "2. Ici, le pH à l'équivalence est $\\text{pH}_{eq} = 7,0$.",
+        "3. Comparer avec les zones de virage : l'Hélianthine ($3,1 - 4,4$) est trop basse, la Phénolphtaléine ($8,2 - 10,0$) est trop haute.",
+        "4. Le Bleu de bromothymol (BBT) possède une zone de virage ($6,0 - 7,6$) qui encadre parfaitement la valeur $7,0$. C'est donc l'indicateur le mieux adapté."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe de titrage pH-métrique représentant les variations du pH en fonction du volume de base versé, mettant en évidence le saut de pH et la zone de virage du BBT."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'expression correcte du produit ionique de l'eau K_e à 25 °C ?",
+      "options": [
+        "Ke = [H3O+] / [OH-]",
+        "Ke = [H3O+] * [OH-]",
+        "Ke = [H2O]^2 / ([H3O+] * [OH-])",
+        "Ke = [OH-] / [H3O+]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le produit ionique de l'eau est défini par le produit des concentrations molaires effectives des ions oxonium et hydroxyde."
+    },
+    {
+      "question": "Quelle est la valeur numérique de K_e à 25 °C dans les conditions usuelles ?",
+      "options": [
+        "1,0 * 10^-7",
+        "1,0 * 10^-14",
+        "7,0",
+        "14,0"
+      ],
+      "correctIndex": 1,
+      "explanation": "À 25 °C, le produit ionique de l'eau vaut conventionnellement 1,0 * 10^-14."
+    },
+    {
+      "question": "Comment calcule-t-on le pH d'une solution connaissant la concentration en ions oxonium [H3O+] ?",
+      "options": [
+        "pH = log([H3O+])",
+        "pH = -log([H3O+])",
+        "pH = 14 + log([H3O+])",
+        "pH = 10^-[H3O+]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, le pH est l'opposé du logarithme décimal de la concentration en ions oxonium."
+    },
+    {
+      "question": "À 25 °C, une solution aqueuse dont le pH est égal à 9,2 est :",
+      "options": [
+        "Acide",
+        "Neutre",
+        "Basique",
+        "Incertaine"
+      ],
+      "correctIndex": 2,
+      "explanation": "À 25 °C, toute solution dont le pH est supérieur à 7 est basique."
+    },
+    {
+      "question": "Qu'est-ce qu'un indicateur coloré acido-basique ?",
+      "options": [
+        "Un sel minéral coloré en solution",
+        "Un couple acido-basique dont l'acide et la base conjuguée ont des couleurs différentes",
+        "Un catalyseur de réaction acido-basique",
+        "Un acide fort très concentré"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un indicateur coloré est formé par un couple acido-basique dont les deux espèces présentent des teintes différentes."
+    },
+    {
+      "question": "Si la concentration en ions oxonium d'une solution est [H3O+] = 1,0 * 10^-3 mol/L, quel est son pH ?",
+      "options": [
+        "3,0",
+        "11,0",
+        "-3,0",
+        "7,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "pH = -log(1,0 * 10^-3) = -(-3) = 3,0."
+    }
+  ],
+  "fiche_memo": [
+    "L'autoprotolyse de l'eau est modélisée par : 2H2O = H3O+ + OH-.",
+    "Le produit ionique de l'eau est : Ke = [H3O+][OH-] = 10^-14 à 25 °C.",
+    "Définition du pH : pH = -log[H3O+] et relation inverse : [H3O+] = 10^-pH.",
+    "À 25 °C : pH < 7 (acide), pH = 7 (neutre), pH > 7 (basique).",
+    "La zone de virage d'un indicateur coloré est l'intervalle de pH où se produit le changement de teinte.",
+    "Le choix d'un indicateur coloré repose sur l'inclusion du pH à l'équivalence dans sa zone de virage."
+  ],
+  "lexique": [
+    {
+      "terme": "Autoprotolyse",
+      "definition": "Réaction de transfert de proton entre deux molécules identiques d'un même solvant."
+    },
+    {
+      "terme": "Produit ionique",
+      "definition": "Constante d'équilibre associée à la réaction d'autoprotolyse d'un solvant."
+    },
+    {
+      "terme": "pH",
+      "definition": "Grandeur sans dimension mesurant l'acidité ou la basicité d'une solution aqueuse."
+    },
+    {
+      "terme": "Indicateur coloré",
+      "definition": "Substance dont la couleur dépend du pH du milieu dans lequel elle se trouve."
+    },
+    {
+      "terme": "Zone de virage",
+      "definition": "Intervalle de pH dans lequel s'effectue le changement de couleur d'un indicateur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Chimie des solutions",
+  "resume_court": "Étude de l'autoprotolyse de l'eau, définition du produit ionique Ke, calcul et mesure du pH ainsi que la sélection rigoureuse des indicateurs colorés acido-basiques."
+}

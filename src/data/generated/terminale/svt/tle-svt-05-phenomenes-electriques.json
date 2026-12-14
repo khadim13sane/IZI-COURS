@@ -1,0 +1,230 @@
+{
+  "id": "tle-svt-05-phenomenes-electriques",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Phénomènes électriques de l’influx nerveux",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Expliquer l’origine ionique du potentiel de repos (-70 mV : Na⁺, K⁺, pompe Na⁺/K⁺)",
+    "Décrire les phases d’un potentiel d’action monophasique (dépolarisation Na⁺, repolarisation K⁺, hyperpolarisation)",
+    "Interpréter un potentiel d’action diphasique enregistré à l’oscilloscope"
+  ],
+  "prerequis": [
+    "Structure de la membrane plasmique (bicouche phospholipide et protéines)",
+    "Notions de transport membranaire (diffusion simple, transport actif)",
+    "Structure générale d'un neurone"
+  ],
+  "sections": [
+    {
+      "titre": "1. Mise en évidence et origine ionique du potentiel de repos",
+      "explication_complete": [
+        "À l'aide d'un dispositif d'oscillographie cathodique couplé à des microélectrodes, il est possible de mesurer la différence de potentiel électrique entre l'intérieur et l'extérieur de l'axone géant d'un calmar ou de tout autre axone de mammifère au repos. Lorsque la microélectrode réceptrice est introduite dans le cytoplasme (axoplasme) tandis que l'électrode de référence est placée dans le milieu extracellulaire, l'oscilloscope enregistre une valeur stable et négative, généralement de l'ordre de $-70 \\text{ mV}$. Cette différence de potentiel permanent est appelée potentiel de repos ($PR$).",
+        "Cette inégale répartition des charges électriques de part et d'autre de la membrane plasmique est la conséquence directe d'une inégale répartition des ions, principalement les ions sodium ($Na^+$), potassium ($K^+$), ainsi que les anions organiques protéiques imperméables ($A^-$). Au repos, la membrane plasmique présente une perméabilité sélective grâce à des canaux de fuite (canaux ioniques permanents), beaucoup plus perméables aux ions $K^+$ qu'aux ions $Na^+$.",
+        "Le maintien de ce potentiel de repos contre les gradients de concentration naturels nécessite un transport actif d'ions assuré par une protéine membranaire enzymatique : l'ATPase Na+/K+ (ou pompe sodium-potassium). Cette pompe expulse 3 ions $Na^+$ vers le milieu extracellulaire pour chaque paire de 2 ions $K^+$ introduite dans l'axoplasme, consommant de l'ATP."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Polarité de la membrane au repos",
+          "contenu": "Par convention, la valeur du potentiel transmembranaire est calculée ainsi : $V_m = V_{\\text{interieur}} - V_{\\text{exterieur}}$. Au repos, l'intérieur est négatif par rapport à l'extérieur, d'où la valeur négative typique de $-70 \\text{ mV}$. La membrane est dite polarisée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Gradient de concentration vs Gradient électrique",
+          "contenu": "Les ions potassium ($K^+$) ont tendance à sortir de la cellule par simple diffusion en raison de leur fort gradient de concentration intracellulaire. Cependant, l'attraction électrostatique exercée par les anions intérieurs non diffusibles retient partiellement les $K^+$, établissant un équilibre électrochimique."
+        }
+      ],
+      "formules": [
+        "V_m = V_{\\text{int}} - V_{\\text{ext}} = -70 \\text{ mV}",
+        "3 \\text{ Na}^+_{\\text{int}} + 2 \\text{ K}^+_{\\text{ext}} + \\text{ATP} \\rightarrow 3 \\text{ Na}^+_{\\text{ext}} + 2 \\text{ K}^+_{\\text{int}} + \\text{ADP} + \\text{P}_i"
+      ]
+    },
+    {
+      "titre": "2. Le potentiel d'action monophasique : description et mécanismes ioniques",
+      "explication_complete": [
+        "Lorsqu'un neurone reçoit une stimulation d'intensité supérieure ou égale au seuil rhéobasique, il répond par une modification brutale, transitoire et stéréotypée de la polarité membranaire : c'est le potentiel d'action (PA). Enregistré à l'aide d'une microélectrode intracellulaire, le PA monophasique présente plusieurs phases distinctes.",
+        "La première phase est la dépolarisation. Elle se traduit par une inversion brutale du potentiel membranaire : l'intérieur devient positif par rapport à l'extérieur, atteignant un pic de l'ordre de $+30 \\text{ mV}$. Cette phase est due à l'ouverture rapide et transitoire des canaux $Na^+$ voltage-dépendants, provoquant un flux massif d'ions $Na^+$ entrant dans la cellule selon leur gradient électrochimique.",
+        "La deuxième phase est la repolarisation. Elle correspond au retour rapide du potentiel vers les valeurs de repos. Elle est causée par l'inactivation des canaux $Na^+$ et l'ouverture retardée des canaux $K^+$ voltage-dépendants, entraînant une sortie massive d'ions $K^+$ hors de l'axoplasme.",
+        "La dernière phase, souvent observée, est l'hyperpolarisation post-potentiel. Le potentiel de membrane devient brièvement plus négatif que le potentiel de repos (ex: $-80 \\text{ mV}$) en raison de la fermeture lente des canaux $K^+$ voltage-dépendants. Enfin, la redistribution ionique par la pompe Na+/K+ restaure l'état initial."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un enregistrement de potentiel d'action",
+          "contenu": "Pour analyser un PA monophasique, il faut identifier chronologiquement : l'artefact de stimulation, le temps de latence, le seuil de déclenchement, le pic de dépolarisation, la repolarisation et l'hyperpolarisation finale, en associant chaque variation aux mouvements ioniques correspondants."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de l'amplitude d'un potentiel d'action",
+          "contenu": "Si le potentiel de repos est de $-70 \\text{ mV}$ et que le pic de dépolarisation atteint $+30 \\text{ mV}$, l'amplitude totale du potentiel d'action est calculée par la différence absolue entre le pic et la valeur de repos : $\\text{Amplitude} = 30 - (-70) = 100 \\text{ mV}$."
+        }
+      ],
+      "formules": [
+        "\\text{Amplitude du PA} = V_{\\text{pic}} - V_{\\text{repos}}"
+      ]
+    },
+    {
+      "titre": "3. Le potentiel d'action diphasique et la conduction de l'influx nerveux",
+      "explication_complete": [
+        "Lorsque l'enregistrement du potentiel d'action est réalisé à l'aide de deux électrodes réceptrices externes placées en deux points différents ($E_1$ et $E_2$) à la surface d'un axone non excité au préalable entre ces électrodes, on obtient un tracé particulier appelé potentiel d'action diphasique.",
+        "Ce tracé se caractérise par deux déviations successives de sens opposé. Lorsque l'influx nerveux parvient au niveau de la première électrode $E_1$, celle-ci devient négative par rapport à $E_2$, ce qui crée une première déviation (négative ou positive selon le montage de l'oscilloscope). Lorsque l'influx se propage et atteint la seconde électrode $E_2$, c'est au tour de $E_1$ de revenir à la normale tandis que $E_2$ devient négative, provoquant une seconde déviation de sens inverse.",
+        "La vitesse de conduction de cet influx nerveux le long de la fibre nerveuse dépend de plusieurs paramètres physiologiques, notamment le diamètre de la fibre et la présence ou l'absence de myéline. Dans les fibres myélinisées, la conduction est dite saltatoire : l'influx saute d'un étranglement de Ranvier à un autre, ce qui accélère considérablement la transmission du message."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Différence entre PA monophasique et diphasique",
+          "contenu": "Le PA monophasique s'obtient avec une électrode intracellulaire et une électrode de référence extracellulaire. Le PA diphasique s'obtient exclusivement avec deux électrodes placées toutes les deux à la surface externe de la fibre."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Loi du tout ou rien",
+          "contenu": "Une fibre nerveuse isolée répond à une stimulation efficace par un potentiel d'action dont l'amplitude est maximale et constante, indépendamment de l'intensité de la stimulation (pourvu qu'elle atteigne le seuil). Si l'intensité est inférieure au seuil, il n'y a aucune réponse."
+        }
+      ],
+      "formules": [
+        "v = \\frac{d}{t_2 - t_1}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de la vitesse de conduction nerveuse",
+      "enonce": "Dans un laboratoire de physiologie à Dakar, on étudie la vitesse de propagation de l'influx nerveux le long d'un axone géant de poisson. Deux électrodes stimulatrices sont placées à une distance $d = 4\\text{ cm}$. L'oscilloscope enregistre l'arrivée du potentiel d'action au niveau de l'électrode réceptrice $E_1$ à l'instant $t_1 = 1,2\\text{ ms}$ et au niveau de $E_2$ à l'instant $t_2 = 2,2\\text{ ms}$. Calculez la vitesse de conduction de l'influx nerveux en $\\text{m/s}$.",
+      "corrige_etapes": [
+        "1. Identifier la formule de la vitesse : $v = \\frac{\\Delta d}{\\Delta t} = \\frac{d}{t_2 - t_1}$.",
+        "2. Convertir les unités si nécessaire : $d = 4\\text{ cm} = 0,04\\text{ m}$ ; $\\Delta t = 2,2\\text{ ms} - 1,2\\text{ ms} = 1\\text{ ms} = 10^{-3}\\text{ s}$.",
+        "3. Appliquer l'application numérique : $v = \\frac{0,04}{10^{-3}} = 40\\text{ m/s}$.",
+        "4. Conclure : La vitesse de conduction de l'influx nerveux dans cet axone est de $40\\text{ m/s}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse des effets de toxines sur le potentiel d'action",
+      "enonce": "Au cours d'une expérience menée dans un lycée de Thiès, on applique de la tétrodotoxine (TTX), un poison violent extrait du poisson-globe, sur un axone géant avant de le stimuler. L'enregistrement ne montre aucun potentiel d'action, mais relève uniquement un potentiel de repos normal à $-70\\text{ mV}$. Expliquez le mode d'action de la TTX sur les structures membranaires.",
+      "corrige_etapes": [
+        "1. Rappeler le mécanisme ionique responsable de la phase de dépolarisation du potentiel d'action : l'ouverture des canaux $Na^+$ voltage-dépendants.",
+        "2. Observer le résultat expérimental : absence totale de dépolarisation malgré la stimulation.",
+        "3. Déduire l'action de la TTX : la tétrodotoxine bloque spécifiquement les canaux $Na^+$ voltage-dépendants, empêchant l'entrée des ions $Na^+$ dans l'axone.",
+        "4. Conclure que sans l'entrée de $Na^+$, le potentiel d'action ne peut pas être généré."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Interprétation d'un enregistrement oscillographique diphasique",
+      "enonce": "Un sujet d'examen du Baccalauréat sénégalais présente un enregistrement oscillographique obtenu à l'aide de deux électrodes réceptrices externes $E_1$ et $E_2$ distantes de $2\\text{ cm}$. Le tracé montre une première déviation vers le bas à $t = 0,5\\text{ ms}$, puis une deuxième déviation vers le haut à $t = 1,5\\text{ ms}$. Déterminez la vitesse de l'influx nerveux et expliquez l'origine de ces deux déviations.",
+      "corrige_etapes": [
+        "1. Calculer l'intervalle de temps entre l'excitation des deux électrodes : $\\Delta t = 1,5\\text{ ms} - 0,5\\text{ ms} = 1\\text{ ms}$.",
+        "2. Calculer la vitesse : $v = \\frac{d}{\\Delta t} = \\frac{2\\text{ cm}}{1\\text{ ms}} = \\frac{0,02\\text{ m}}{10^{-3}\\text{ s}} = 20\\text{ m/s}$.",
+        "3. Expliquer la première déviation : l'influx nerveux atteint l'électrode $E_1$, modifiant localement la polarité externe.",
+        "4. Expliquer la seconde déviation : l'influx atteint l'électrode $E_2$, créant une variation de potentiel inverse."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma du dispositif expérimental montrant un axone, un stimulateur, deux électrodes réceptrices externes E1 et E2 reliées à un oscilloscope, ainsi que le tracé diphasique correspondant."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la valeur moyenne du potentiel de repos d'un axone géant de calmar ?",
+      "options": [
+        "+30 mV",
+        "0 mV",
+        "-70 mV",
+        "-90 mV"
+      ],
+      "correctIndex": 2,
+      "explanation": "Au repos, le potentiel transmembranaire est stable et négatif, évalué généralement à environ -70 mV."
+    },
+    {
+      "question": "Quel ion est principalement responsable de la phase de dépolarisation du potentiel d'action ?",
+      "options": [
+        "L'ion potassium (K+)",
+        "L'ion sodium (Na+)",
+        "L'ion calcium (Ca2+)",
+        "L'ion chlorure (Cl-)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dépolarisation est provoquée par une entrée massive d'ions sodium (Na+) à travers les canaux voltage-dépendants."
+    },
+    {
+      "question": "Quel est le rôle de la pompe Na+/K+ ATPase ?",
+      "options": [
+        "Assurer la diffusion passive des ions",
+        "Transporter activement Na+ vers l'intérieur et K+ vers l'extérieur",
+        "Maintenir les gradients ioniques en transportant 3 Na+ vers l'extérieur et 2 K+ vers l'intérieur",
+        "Générer directement le potentiel d'action lors d'une stimulation"
+      ],
+      "correctIndex": 2,
+      "explanation": "La pompe Na+/K+ utilise l'ATP pour expulser 3 ions Na+ et faire entrer 2 ions K+, maintenant ainsi le potentiel de repos."
+    },
+    {
+      "question": "Qu'appelle-t-on la loi du 'tout ou rien' relative à la fibre nerveuse ?",
+      "options": [
+        "Le neurone réagit toujours avec la même intensité quelle que soit la stimulation",
+        "La fibre ne répond que si l'intensité de la stimulation atteint ou dépasse un seuil critique, générant un PA d'amplitude constante",
+        "L'amplitude du potentiel d'action dépend proportionnellement de l'intensité du stimulus",
+        "Le neurone transmet soit tout le message soit s'arrête définitivement"
+      ],
+      "correctIndex": 1,
+      "explanation": "En dessous du seuil, il n'y a pas de réponse. Au-delà, la fibre répond toujours par un potentiel d'action d'amplitude maximale identique."
+    },
+    {
+      "question": "Comment qualifie-t-on la conduction de l'influx nerveux le long d'une fibre myélinisée ?",
+      "options": [
+        "Continue",
+        "Saltatoire",
+        "Synaptique",
+        "Rétrograde"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les fibres myélinisées, la gaine de myélinisation isole l'axone sauf au niveau des nœuds de Ranvier, ce qui oblige l'influx à sauter d'un nœud à l'autre (conduction saltatoire)."
+    }
+  ],
+  "fiche_memo": [
+    "Le potentiel de repos (PR) est de l'ordre de -70 mV, l'intérieur de la cellule étant négatif par rapport à l'extérieur.",
+    "La membrane est polarisée au repos grâce aux canaux de fuite et à la pompe Na+/K+ ATPase.",
+    "Le potentiel d'action (PA) monophasique comprend trois phases : dépolarisation (entrée de Na+), repolarisation (sortie de K+) et hyperpolarisation.",
+    "L'amplitude d'un potentiel d'action est constante pour une fibre donnée (loi du tout ou rien).",
+    "Le PA diphasique est enregistré à l'aide de deux électrodes placées à la surface externe de la fibre nerveuse.",
+    "La vitesse de conduction de l'influx nerveux dépend du diamètre de l'axone et de la présence de myéline."
+  ],
+  "lexique": [
+    {
+      "terme": "Potentiel de repos",
+      "definition": "Différence de potentiel électrique de part et d'autre de la membrane d'un neurone au repos, évaluée à environ -70 mV."
+    },
+    {
+      "terme": "Potentiel d'action",
+      "definition": "Inversion brève et transitoire du potentiel de membrane suite à une stimulation efficace."
+    },
+    {
+      "terme": "Dépolarisation",
+      "definition": "Phase initiale du potentiel d'action caractérisée par une entrée massive d'ions Na+ rendant l'intérieur positif."
+    },
+    {
+      "terme": "Repolarisation",
+      "definition": "Phase de retour du potentiel membranaire vers sa valeur de repos grâce à la sortie des ions K+."
+    },
+    {
+      "terme": "Pompe Na+/K+",
+      "definition": "Protéine membranaire assurant le transport actif d'ions Na+ vers l'extérieur et K+ vers l'intérieur contre leurs gradients."
+    },
+    {
+      "terme": "Conduction saltatoire",
+      "definition": "Mode de propagation rapide de l'influx nerveux d'un nœud de Ranvier à un autre dans les fibres myélinisées."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des phénomènes électriques de l'influx nerveux, incluant l'origine ionique du potentiel de repos, les phases du potentiel d'action monophasique et diphasique ainsi que la conduction nerveuse."
+}

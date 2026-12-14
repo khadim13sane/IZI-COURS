@@ -1,0 +1,231 @@
+{
+  "id": "tle-fr-05-texte-argumentatif",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Le texte argumentatif : thèses, arguments et stratégies",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier thèse défendue, thèse réfutée, arguments et exemples dans un texte d'idées",
+    "Distinguer convaincre (raison) et persuader (émotion, rhétorique)",
+    "Repérer les connecteurs logiques et les raisonnements (déductif, inductif, par l'absurde, concessif)"
+  ],
+  "prerequis": [
+    "Notions de base sur la structure d'un texte informatif ou narratif",
+    "Maîtrise élémentaire des articulateurs logiques",
+    "Capacité à identifier le thème général d'un texte"
+  ],
+  "sections": [
+    {
+      "titre": "1. L'architecture d'une argumentation : thèses, arguments et exemples",
+      "explication_complete": [
+        "Le texte argumentatif a pour fonction primordiale de convaincre, persuader ou délibérer. Pour atteindre cet objectif, l'émetteur élabore une stratégie discursive rigoureuse articulée autour d'un système d'idées et de preuves.",
+        "La pierre angulaire de toute argumentation réside dans la formulation claire de la thèse. On distingue généralement la thèse défendue (ou position adoptée par l'auteur) et la thèse réfutée (ou position adverse que l'on cherche à détruire ou nuancer). L'identification de ces deux thèses constitue la première étape indispensable à l'explication de texte ou à la dissertation.",
+        "Pour soutenir la thèse défendue, l'auteur mobilise des arguments. L'argument est une idée générale, abstraite, qui vient appuyer la thèse. Toutefois, un argument abstrait demeure insuffisant s'il n'est pas incarné. C'est ici qu'intervient l'exemple : l'exemple est un fait précis, une citation, une statistique ou une anecdote ancrée dans le réel qui vient illustrer ou prouver l'argument."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La triade argumentative",
+          "contenu": "Un texte argumentatif repose sur l'interaction constante entre la thèse (ce que l'on démontre), l'argument (la raison logique avancée) et l'exemple (la concrétisation matérielle). L'argument sans exemple est abstrait et peu convaincant ; l'exemple sans argument n'a pas de portée générale."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment identifier la thèse et les arguments dans un texte",
+          "contenu": "1. Repérer les indices d'énonciation : la présence de pronoms de la première personne ou, au contraire, l'objectivité feinte. 2. Analyser les modalisateurs (adverbes, conditionnel) qui trahissent l'engagement de l'auteur. 3. Repérer les connecteurs d'opposition (mais, cependant, en revanche) qui marquent souvent le passage de la thèse réfutée à la thèse défendue."
+        }
+      ],
+      "formules": [
+        "Thèse + Arguments + Exemples = Discours argumentatif cohérent"
+      ]
+    },
+    {
+      "titre": "2. Convaincre et persuader : les registres de la persuasion",
+      "explication_complete": [
+        "Dans l'art rhétorique, il est capital de bien distinguer l'acte de convaincre de celui de persuader. Bien que les deux visent à obtenir l'adhésion d'un auditoire ou d'un lecteur, leurs mécanismes psychologiques et logiques diffèrent profondément.",
+        "Convaincre relève de l'intellect et de la raison. L'auteur fait appel à la logique, aux démonstrations mathématiques ou scientifiques, aux faits vérifiables et aux syllogismes. Le lecteur cède à la force de la preuve et à la rigueur du raisonnement.",
+        "Persuader, en revanche, s'adresse à la sensibilité, aux émotions et à l'imagination. L'auteur utilise les figures de rhétorique (métaphore, hyperbole, ironie), le registre pathétique ou lyrique, et joue sur la complicité affective avec le destinataire. La persuasion cherche à émouvoir pour mieux faire plier l'opinion."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration de la distinction",
+          "contenu": "Un texte démontrant par des chiffres macroéconomiques que l'agriculture biologique améliore la balance commerciale relève de la tentative de convaincre. Un texte décrivant avec lyrisme la souffrance de la terre desséchée et la détresse des paysans cherche à persuader."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent dans les copies",
+          "contenu": "Ne confondez pas 'convaincre' et 'persuader' dans vos analyses littéraires. Un texte peut utiliser les deux stratégies simultanément : une base logique (convaincre) enrobée d'une rhétorique pathétique (persuader)."
+        }
+      ],
+      "formules": [
+        "Convaincre = Raison + Logique + Preuves",
+        "Persuader = Émotion + Rhétorique + Sensibilité"
+      ]
+    },
+    {
+      "titre": "3. Les types de raisonnements logiques",
+      "explication_complete": [
+        "La construction logique d'un texte argumentatif obéit à des schémas de pensée précis appelés types de raisonnements. Le raisonnement déductif part d'une règle générale ou d'un principe universel pour arriver à une conclusion particulière. C'est le mouvement du général au particulier.",
+        "Le raisonnement inductif effectue la démarche inverse : il part de l'observation de faits particuliers, d'expériences ou d'exemples précis pour induire une loi générale ou une conclusion globale. C'est la méthode privilégiée par les sciences expérimentales.",
+        "Le raisonnement par l'absurde consiste à supposer vraie la thèse opposée à celle que l'on défend, pour en montrer les conséquences ridicules, immorales ou impossibles, ruinant ainsi cette thèse adverse par contamination logique. Enfin, le raisonnement concessif (ou par concession) admet provisoirement tout ou partie de l'argument de l'adversaire avant de le retourner ou de lui opposer un argument plus fort (structure 'Certes... mais...')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La structure du raisonnement concessif",
+          "contenu": "La concession permet à l'orateur de faire preuve d'objectivité apparente en validant un aspect mineur de la thèse adverse, tout en renforçant sa propre position dans un second temps grâce à l'articulateur 'mais' ou 'néanmoins'."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Reconnaître le raisonnement par l'absurde",
+          "contenu": "Cherchez les tournures hypothétiques telles que 'Admettons que...', 'Si l'on suivait cette logique, alors...' suivies d'une conséquence absurde ou inacceptable."
+        }
+      ],
+      "formules": [
+        "Déduction : Règle générale -> Cas particulier -> Conclusion",
+        "Induction : Cas particuliers multiples -> Observation -> Règle générale"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des thèses dans un texte sur le numérique",
+      "enonce": "Soit l'extrait suivant : 'Beaucoup soutiennent que l'intelligence artificielle mènera inévitablement à l'obsolescence de l'esprit humain, privant les jeunes générations de tout effort intellectuel. C'est faire peu de cas de la plasticité de notre cerveau. En réalité, l'IA libère l'apprenant des tâches répétitives pour le propulser vers des sommets de créativité inédits.' Identifiez la thèse réfutée, la thèse défendue et l'articulateur de transition.",
+      "corrige_etapes": [
+        "Étape 1 : Repérer la thèse réfutée introduite par la doxa ou l'opinion adverse. Ici : 'L'intelligence artificielle mènera inévitablement à l'obsolescence de l'esprit humain.'",
+        "Étape 2 : Repérer l'articulateur de rupture ou d'opposition. Ici : 'C'est faire peu de cas...' et 'En réalité...'.",
+        "Étape 3 : Isoler la thèse défendue par l'auteur. Ici : 'L'IA libère l'apprenant des tâches répétitives pour le propulser vers des sommets de créativité inédits.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un raisonnement concessif appliqué au commerce équitable",
+      "enonce": "Dans un marché dakarois, un commerçant discute du commerce équitable : 'Certes, les labels éthiques garantissent un revenu décent aux producteurs de mangues de la Casamance, mais les coûts de certification élèvent tellement le prix final que les consommateurs locaux ne peuvent plus se l'offrir.' Analysez la stratégie argumentative utilisée.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la concession. Le locuteur commence par accorder du crédit à l'adversaire via le mot 'Certes' ('les labels garantissent un revenu décent...').",
+        "Étape 2 : Identifier le pivot logique. Le mot 'mais' marque la rupture.",
+        "Étape 3 : Dégager l'argument principal du locuteur. L'argument massue porte sur l'exclusion des consommateurs locaux en raison des surcoûts induits."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation et repérage des registres (Convaincre vs Persuader)",
+      "enonce": "À partir de vos connaissances sur l'argumentation, expliquez comment un auteur engagé dans la lutte contre l'exode rural au Sénégal peut combiner des arguments économiques (convaincre) et un plaidoyer lyrique sur la terre ancestrale (persuader). Illustrez votre propos par une structure de plan.",
+      "corrige_etapes": [
+        "Étape 1 : Définir l'axe de la conviction (statistiques sur la pauvreté urbaine, rendements agricoles potentiels dans la Vallée du fleuve Sénégal).",
+        "Étape 2 : Définir l'axe de la persuasion (utilisation de métaphores organiques sur la mère-patrie, le cordon ombilical de la terre).",
+        "Étape 3 : Montrer la complémentarité des deux approches pour emporter l'adhésion totale du lecteur."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on 'thèse réfutée' dans un texte argumentatif ?",
+      "options": [
+        "La position que l'auteur défend farouchement",
+        "La position adverse que l'auteur combat ou contredit",
+        "L'exemple concret utilisé pour illustrer un argument",
+        "La conclusion générale du texte"
+      ],
+      "correctIndex": 1,
+      "explanation": "La thèse réfutée est l'idée ou l'opinion que l'auteur attaque et cherche à détruire au fil de son argumentation."
+    },
+    {
+      "question": "Quelle est la principale différence entre convaincre et persuader ?",
+      "options": [
+        "Convaincre utilise la logique et la raison, persuader fait appel aux émotions.",
+        "Convaincre est réservé aux textes poétiques, persuader aux textes scientifiques.",
+        "Il n'y a aucune différence théorique.",
+        "Convaincre s'adresse aux enfants, persuader aux adultes."
+      ],
+      "correctIndex": 0,
+      "explanation": "Convaincre s'adresse à l'intellect par des preuves rationnelles, tandis que persuader mobilise la sensibilité et la rhétorique émotive."
+    },
+    {
+      "question": "Qu'est-ce qu'un raisonnement inductif ?",
+      "options": [
+        "Passer d'une règle générale à un cas particulier",
+        "Partir de faits particuliers pour aboutir à une loi générale",
+        "Supposer le contraire de ce que l'on veut prouver",
+        "Refuser d'admettre les arguments de son adversaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'induction procède du particulier au général, contrairement à la déduction."
+    },
+    {
+      "question": "Dans une structure concessive (type 'Certes... mais...'), à quoi sert le 'certes' ?",
+      "options": [
+        "À rejeter totalement l'avis du lecteur",
+        "À admettre provisoirement un argument adverse pour mieux le nuancer ou le contrer",
+        "À conclure définitivement le débat",
+        "À introduire un exemple historique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La concession permet d'accorder un point à l'adversaire pour paraître objectif avant d'avancer son argument principal."
+    },
+    {
+      "question": "Quel élément joue le rôle de l'illustration concrète dans l'argumentation ?",
+      "options": [
+        "L'argument",
+        "La thèse",
+        "L'exemple",
+        "Le modalisateur"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'exemple concrétise l'argument abstrait en le rattachant à un fait réel ou vérifiable."
+    }
+  ],
+  "fiche_memo": [
+    "La thèse défendue est la position centrale adoptée et soutenue par l'auteur.",
+    "L'argument est l'idée abstraite et logique qui justifie la thèse.",
+    "L'exemple est le fait précis qui illustre et prouve l'argument.",
+    "Convaincre = mobiliser la raison et la logique pure.",
+    "Persuader = mobiliser les émotions, les sentiments et la rhétorique.",
+    "Le raisonnement déductif va du général au particulier.",
+    "Le raisonnement inductif va du particulier au général."
+  ],
+  "lexique": [
+    {
+      "terme": "Thèse",
+      "definition": "Opinion ou position adoptée et défendue par un auteur au sein d'un texte argumentatif."
+    },
+    {
+      "terme": "Argument",
+      "definition": "Idée générale et logique avancée pour prouver ou appuyer une thèse."
+    },
+    {
+      "terme": "Exemple",
+      "definition": "Fait concret, citation ou situation précise servant à illustrer un argument."
+    },
+    {
+      "terme": "Convaincre",
+      "definition": "Obtenir l'adhésion d'autrui en faisant appel à sa raison et à sa logique."
+    },
+    {
+      "terme": "Persuader",
+      "definition": "Obtenir l'adhésion d'autrui en faisant appel à sa sensibilité et à ses émotions."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Action d'admettre provisoirement un argument adverse avant de le nuancer."
+    },
+    {
+      "terme": "Réfutation",
+      "definition": "Ensemble des arguments visant à détruire la thèse adverse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de l'architecture argumentative, distinction entre convaincre et persuader, et analyse des principaux types de raisonnements logiques."
+}

@@ -1,0 +1,288 @@
+{
+  "id": "tle-maths-14-complexes-geometrie",
+  "niveau": "terminale",
+  "serie": "S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Nombres complexes, racines n-ièmes et géométrie",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Calculer les racines carrées d'un nombre complexe et les racines n-ièmes d'un nombre complexe.",
+    "Interpréter géométriquement le module et l'argument de l'expression $\\frac{z_C - z_A}{z_B - z_A}$.",
+    "Reconnaître et caractériser les transformations du plan complexe : translation, homothétie, rotation et similitude directe via l'écriture $z' = az + b$."
+  ],
+  "prerequis": [
+    "Forme algébrique, trigonométrique et exponentielle d'un nombre complexe.",
+    "Conjugué, module et argument d'un nombre complexe.",
+    "Calcul vectoriel dans le plan muni d'un repère orthonormé direct."
+  ],
+  "sections": [
+    {
+      "titre": "1. Racines carrées et racines $n$-ièmes d'un nombre complexe",
+      "explication_complete": [
+        "La résolution d'équations polynomiales dans le corps des nombres complexes $\\mathbb{C}$ nécessite la maîtrise de l'extraction des racines carrées et des racines $n$-ièmes. Soit $Z$ un nombre complexe donné sous forme algébrique ou trigonométrique. Déterminer les racines carrées de $Z$, c'est trouver tous les nombres complexes $z$ tels que $z^2 = Z$.",
+        "Si $Z = R e^{i\\Theta}$ avec $R > 0$ et $\\Theta \\in \\mathbb{R}$, les deux racines carrées distinctes de $Z$ sont données par les expressions $z_0 = \\sqrt{R} e^{i \\frac{\\Theta}{2}}$ et $z_1 = -z_0 = \\sqrt{R} e^{i \\left(\\frac{\\Theta}{2} + \\pi\\right)}$. En posant $Z = X + iY$, on utilise souvent le système d'équations algébriques fondé sur l'égalité des parties réelle, imaginaire et du module.",
+        "Plus généralement, les racines $n$-ièmes d'un nombre complexe non nul $Z = R e^{i\\Theta}$ (où $n \\in \\mathbb{N}^*$) sont les solutions de l'équation $z^n = Z$. Il existe exactement $n$ racines $n$-ièmes distinctes, qui s'expriment par la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$. Dans le plan complexe, l'affixe de ces racines représente les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle de centre l'origine et de rayon $\\sqrt[n]{R}$.",
+        "Un cas fondamental est celui des racines $n$-ièmes de l'unité, solutions de l'équation $z^n = 1$. L'ensemble de ces racines, noté $\\mathbb{U}_n$, forme un groupe cyclique pour la multiplication et s'écrit sous la forme $\\left\\{e^{i \\frac{2k\\pi}{n}} \\text{ avec } k \\in \\{0, 1, \\dots, n-1\\}\\right\\}$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Racines carrées d'un nombre complexe sous forme algébrique",
+          "contenu": "Soit $Z = X + iY$ un nombre complexe. Chercher $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $z^2 = Z$ revient à résoudre le système : $x^2 - y^2 = X$, $2xy = Y$ et $x^2 + y^2 = \\sqrt{X^2 + Y^2}$.",
+          "conclusion": "Les signes de $y$ sont déterminés par le signe de la partie imaginaire $Y$ si $Y \\neq 0$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Calcul des racines $n$-ièmes d'un nombre complexe",
+          "contenu": "1. Mettre le nombre complexe $Z$ sous sa forme exponentielle ou polaire : $Z = R e^{i\\Theta}$.\n2. Appliquer la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ en faisant varier l'entier $k$ de $0$ à $n-1$.\n3. Éventuellement, convertir les résultats sous forme algébrique si cela est demandé pour l'exploitation géométrique."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Détermination des racines cubiques de l'unité",
+          "contenu": "Déterminer les racines cubiques de $1$, c'est-à-dire résoudre l'équation $z^3 = 1$.",
+          "conclusion": "On a $1 = 1 e^{i0}$. Les solutions sont $z_k = e^{i \\frac{2k\\pi}{3}}$ pour $k \\in \\{0, 1, 2\\}$. On obtient $z_0 = 1$, $z_1 = e^{i \\frac{2\\pi}{3}} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $z_2 = e^{i \\frac{4\\pi}{3}} = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$."
+        }
+      ],
+      "formules": [
+        "z^2 = Z \\iff z_k = \\sqrt{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{2}\\right)}, \\quad k \\in \\{0, 1\\}",
+        "z^n = Z \\iff z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}, \\quad k \\in \\{0, 1, \\dots, n-1\\}",
+        "\\sum_{k=0}^{n-1} e^{i \\frac{2k\\pi}{n}} = 0 \\quad (\\text{pour } n \\ge 2)"
+      ]
+    },
+    {
+      "titre": "2. Interprétation géométrique du module et de l'argument de \\(\\frac{z_C - z_A}{z_B - z_A}\\)",
+      "explication_complete": [
+        "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, soient $A$, $B$ et $C$ trois points distincts du plan d'affixes respectives $z_A$, $z_B$ et $z_C$. L'étude du nombre complexe quotient $\\frac{z_C - z_A}{z_B - z_A}$ fournit des outils puissants pour résoudre des problèmes géométriques concernant les distances, les angles orientés, l'alignement et l'orthogonalité.",
+        "Le module de ce quotient se calcule ainsi : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$. Cette relation permet de caractériser des rapports de longueur ou d'identifier des triangles isocèles.",
+        "L'argument de ce même quotient correspond à l'angle orienté de vecteurs : $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$. Cette propriété géométrique fondamentale permet de caractériser l'alignement de trois points (argument nul ou égal à $\\pi$ modulo $\\pi$) ainsi que l'orthogonalité de deux droites (argument égal à $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$ modulo $\\pi$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Propriétés métriques et angulaires du quotient",
+          "contenu": "Soient $A(z_A)$, $B(z_B)$ et $C(z_C)$ trois points distincts.\n1. $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}$.\n2. $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) = (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
+          "conclusion": "Ces deux relations traduisent l'isomorphisme entre la géométrie plane euclidienne et le calcul algébrique dans $\\mathbb{C}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Démontrer l'alignement, l'orthogonalité ou le caractère isocèle",
+          "contenu": "- Trois points $A, B, C$ sont alignés si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in \\mathbb{R}$.\n- Le triangle $ABC$ est rectangle en $A$ si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in i\\mathbb{R}$.\n- Le triangle $ABC$ est isocèle en $A$ si et seulement si $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = 1$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ordre des affixes dans le quotient",
+          "contenu": "Ne pas inverser le sommet origine $A$ dans le quotient $\\frac{z_C - z_A}{z_B - z_A}$. Le point dont l'affixe est soustraite au numérateur et au dénominateur correspond toujours au sommet commun des deux vecteurs formant l'angle orienté, à savoir le point $A$."
+        }
+      ],
+      "formules": [
+        "\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}",
+        "\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]",
+        "A, B, C \\text{ alignés } \\iff \\text{Im}\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) = 0"
+      ]
+    },
+    {
+      "titre": "3. Géométrie et écriture complexe $z' = az + b$",
+      "explication_complete": [
+        "Les transformations géométriques du plan complexe qui conservent les configurations s'expriment analytiquement à l'aide de relations liant l'affixe $z$ d'un point $M$ et l'affixe $z'$ de son image $M'$. L'étude de l'application $f : M(z) \\mapsto M'(z')$ définie par l'expression $z' = az + b$, où $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$, constitue le cœur de la géométrie complexe affine et métrique.",
+        "Premier cas particulier : si $a = 1$, la transformation est la translation de vecteur $\\vec{u}$ d'affixe $b$. L'écriture complexe est $z' = z + b$. Cette transformation ne possède aucun point invariant si $b \\neq 0$.",
+        "Deuxième cas particulier : si $a = k$ avec $k \\in \\mathbb{R}^* \\setminus \\{1\\}$ et $b = (1-k)\\omega$, la transformation est l'homothétie de centre $\\Omega$ d'affixe $\\omega$ et de rapport $k$. Son écriture complexe est $z' - \\omega = k(z - \\omega)$ ou $z' = kz + (1-k)\\omega$.",
+        "Troisième cas particulier : si $a = e^{i\\theta}$ avec $\\theta \\not\\equiv 0 \\ [2\\pi]$, la transformation est la rotation de centre $\\Omega(\\omega)$ et d'angle $\\theta$. Son écriture complexe est $z' - \\omega = e^{i\\theta}(z - \\omega)$.",
+        "Cas général : si $a \\in \\mathbb{C}^*$ avec $a \\neq 1$ et $|a| \\neq 1$ (ou $\\arg(a) \\neq 0 [2\\pi]$), l'application $z' = az + b$ est une similitude directe. Elle possède un unique point invariant appelé centre de la similitude, dont l'affixe $\\omega$ est la solution de l'équation $\\omega = a\\omega + b$, soit $\\omega = \\frac{b}{1-a}$. Le rapport de la similitude est $|a|$ et son angle est $\\arg(a)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des transformations du plan complexe via $z' = az + b$",
+          "contenu": "Soit $f$ la transformation d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$.\n1. Si $a = 1$ et $b \\neq 0$ : Translation de vecteur $\\vec{u}$ d'affixe $b$.\n2. Si $a \\in \\mathbb{R}^* \\setminus \\{1$ : Homothétie de rapport $a$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n3. Si $|a| = 1$ et $a \\neq 1$ : Rotation d'angle $\\arg(a)$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n4. Si $a \\notin \\mathbb{R}$ et $|a| \\neq 1$ : Similitude directe de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$, de rapport $|a|$ et d'angle $\\arg(a)$.",
+          "conclusion": "L'identification du paramètre $a$ permet de caractériser immédiatement la nature géométrique de la transformation."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Caractérisation d'une transformation donnée",
+          "contenu": "Soit $f$ la transformation du plan d'écriture complexe $z' = \\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)z + 3 - i$. Déterminer la nature et les éléments caractéristiques de $f$.",
+          "conclusion": "On pose $a = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$. Puisque $|a| = 1$ et $a \\neq 1$, $f$ est une rotation d'angle $\\frac{\\pi}{3}$. Son centre $\\Omega$ a pour affixe $\\omega = \\frac{b}{1-a} = \\frac{3-i}{1 - (\\frac{1}{2} + i\\frac{\\sqrt{3}}{2})} = \\frac{3-i}{\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}}$. En multipliant par le conjugué du dénominateur, on trouve $\\omega = \\sqrt{3} + 3i$."
+        }
+      ],
+      "formules": [
+        "z' = z + b \\quad (\\text{Translation de vecteur d'affixe } b)",
+        "z' - \\omega = k(z - \\omega) \\quad (\\text{Homothétie de centre } \\Omega(\\omega) \\text{ et rapport } k)",
+        "z' - \\omega = e^{i\\theta}(z - \\omega) \\quad (\\text{Rotation de centre } \\Omega(\\omega) \\text{ et angle } \\theta)",
+        "\\omega = \\frac{b}{1-a} \\quad (\\text{Affixe du point invariant / centre de similitude pour } a \\neq 1)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de racines carrées d'un nombre complexe",
+      "enonce": "Dans le corps des nombres complexes, déterminer les racines carrées du nombre complexe $Z = -7 - 24i$ en résolvant un système d'équations algébriques.",
+      "corrige_etapes": [
+        "On cherche un nombre complexe $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $(x + iy)^2 = -7 - 24i$.",
+        "En développant, on obtient $(x^2 - y^2) + 2ixy = -7 - 24i$. Par identification des parties réelle et imaginaire, on pose le système : (1) $x^2 - y^2 = -7$, (2) $2xy = -24$, (3) $x^2 + y^2 = |Z| = \\sqrt{(-7)^2 + (-24)^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25$.",
+        "En combinant (1) et (3) : $2x^2 = 18 \\implies x^2 = 9 \\implies x = 3$ ou $x = -3$.",
+        "En combinant (2) et (3) : $2y^2 = 32 \\implies y^2 = 16 \\implies y = 4$ ou $y = -4$.",
+        "Puisque la partie imaginaire $Y = -24$ est négative, le produit $xy$ doit être négatif. Les solutions sont donc $z_0 = 3 - 4i$ et $z_1 = -3 + 4i$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Interprétation géométrique d'un rapport d'affixes à Dakar",
+      "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$ (unité graphique : 1 cm sur le terrain représentant symboliquement 1 km), on considère trois points $A$, $B$ et $C$ d'affixes respectives $z_A = 2 + i$, $z_B = 5 + 4i$ et $z_C = 2 + 4i$, représentant trois localités de la région de Dakar. Calculer le module et l'argument de $\\frac{z_C - z_A}{z_B - z_A}$ et en déduire la nature exacte du triangle $ABC$.",
+      "corrige_etapes": [
+        "On calcule l'expression du quotient : $\\frac{z_C - z_A}{z_B - z_A} = \\frac{(2 + 4i) - (2 + i)}{(5 + 4i) - (2 + i)} = \\frac{3i}{3 + 3i}$.",
+        "On simplifie la fraction en divisant par $3$ : $\\frac{i}{1 + i}$.",
+        "On écrit sous forme algébrique en multipliant par le conjugué du dénominateur : $\\frac{i(1 - i)}{(1+i)(1-i)} = \\frac{i - i^2}{1^2 - i^2} = \\frac{1 + i}{2} = \\frac{1}{2} + i\\frac{1}{2}$.",
+        "On calcule le module : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\sqrt{\\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{1}{4} + \\frac{1}{4}} = \\frac{\\sqrt{2}}{2}$. Or, ce module est égal à $\\frac{AC}{AB}$, donc $AC = \\frac{\\sqrt{2}}{2} AB$.",
+        "On calcule l'argument : $\\arg\\left(\\frac{1}{2} + i\\frac{1}{2}\\right) = \\frac{\\pi}{4}$. Par conséquent, l'angle orienté $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{4} \\ [2\\pi]$.",
+        "De plus, en calculant directement les affixes des vecteurs $\\vec{AB}(3, 3)$ et $\\vec{AC}(0, 3)$, on remarque que $\\frac{z_C - z_A}{z_B - z_A}$ a une partie imaginaire non nulle et son argument est $\\frac{\\pi}{4}$, ce qui confirme que le triangle $ABC$ est isocèle en $A$ avec un angle de $\\frac{\\pi}{4}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant un repère orthonormé direct avec le placement des points A(2+i), B(5+4i) et C(2+4i), illustrant le triangle ABC et l'angle orienté en A."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Résolution d'une équation bicarrée et racines 4-ièmes",
+      "enonce": "Résoudre dans l'ensemble des nombres complexes l'équation $z^4 - 2z^2 + 4 = 0$. Mettre les solutions sous forme trigonométrique et représenter leurs images géométriques.",
+      "corrige_etapes": [
+        "On pose le changement de variable $Z = z^2$. L'équation devient une équation du second degré : $Z^2 - 2Z + 4 = 0$.",
+        "On calcule le discriminant : $\\Delta = (-2)^2 - 4(1)(4) = 4 - 16 = -12 = (2i\\sqrt{3})^2$.",
+        "Les solutions pour $Z$ sont $Z_1 = \\frac{2 - 2i\\sqrt{3}}{2} = 1 - i\\sqrt{3}$ et $Z_2 = \\frac{2 + 2i\\sqrt{3}}{2} = 1 + i\\sqrt{3}$.",
+        "On résout ensuite $z^2 = 1 + i\\sqrt{3}$ et $z^2 = 1 - i\\sqrt{3}$.",
+        "Pour $Z_2 = 1 + i\\sqrt{3} = 2\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right) = 2e^{i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
+        "Pour $Z_1 = 1 - i\\sqrt{3} = 2e^{-i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{-i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} - i\\frac{\\sqrt{2}}{2}\\right)$.",
+        "L'équation possède ainsi 4 solutions distinctes qui sont les racines 4-ièmes complexes associées."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle trigonométrique de rayon $\\sqrt{2}$ montrant la disposition symétrique des 4 affixes solutions dans le plan complexe."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Similitude directe et construction géométrique au Sénégal",
+      "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère la transformation $S$ du plan définie par l'écriture complexe $z' = (1 - i)z + 3 + 2i$.\n1. Préciser la nature et les éléments caractéristiques de la transformation $S$.\n2. Soit $A$ le point d'affixe $z_A = 1 + i$. Déterminer l'affixe de son image $A'$ par $S$.\n3. Calculer l'affixe du point invariant $\\Omega$ de la transformation $S$.",
+      "corrige_etapes": [
+        "1. L'écriture complexe est de la forme $z' = az + b$ avec $a = 1 - i$ et $b = 3 + 2i$. Puisque $a \\neq 1$ et $a \\notin \\mathbb{R}$, $S$ est une similitude directe.",
+        "Le rapport de la similitude est $k = |a| = |1 - i| = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$.",
+        "L'angle de la similitude est $\\theta = \\arg(1 - i) = -\\frac{\\pi}{4}$ [2\\pi].",
+        "2. Pour trouver l'affixe de $A'$ image de $A(1 + i)$ : $z_{A'} = (1 - i)(1 + i) + 3 + 2i = (1^2 - i^2) + 3 + 2i = (1 + 1) + 3 + 2i = 5 + 2i$.",
+        "3. Le point invariant $\\Omega$ a pour affixe $\\omega$ telle que $\\omega = a\\omega + b \\implies \\omega(1 - a) = b \\implies \\omega = \\frac{b}{1 - a}$.",
+        "On calcule $\\omega = \\frac{3 + 2i}{1 - (1 - i)} = \\frac{3 + 2i}{i}$.",
+        "On simplifie en multipliant numérateur et dénominateur par $-i$ (ou en divisant par $i$) : $\\omega = \\frac{(3 + 2i)(-i)}{1} = -3i - 2i^2 = 2 - 3i$.",
+        "Le point invariant unique (centre de la similitude) est donc le point $\\Omega$ d'affixe $2 - 3i$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de racines carrées distinctes possède un nombre complexe non nul $Z$ ?",
+      "options": [
+        "Une seule",
+        "Exactement deux",
+        "Quatre",
+        "Une infinité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tout nombre complexe non nul admet exactement deux racines carrées opposées l'une de l'autre."
+    },
+    {
+      "question": "Que représente géométriquement le module de $\\frac{z_C - z_A}{z_B - z_A}$ ?",
+      "options": [
+        "Le rapport des distances $\\frac{AC}{AB}$",
+        "La distance $BC$",
+        "L'aire du triangle $ABC$",
+        "Le rapport $\\frac{AB}{AC}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par définition, $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$."
+    },
+    {
+      "question": "Quel est l'argument principal du quotient $\\frac{z_C - z_A}{z_B - z_A}$ lorsque les points $A$, $B$ et $C$ forment un triangle rectangle isocèle direct en $A$ ?",
+      "options": [
+        "0",
+        "\\frac{\\pi}{2}",
+        "\\pi",
+        "-\\frac{\\pi}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le triangle est rectangle isocèle direct en $A$, donc l'angle $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{2} \\ [2\\pi]$, ce qui correspond à l'argument du quotient."
+    },
+    {
+      "question": "Quelle est la nature de la transformation d'écriture complexe $z' = z + 3 - 4i$ ?",
+      "options": [
+        "Une homothétie",
+        "Une rotation",
+        "Une translation",
+        "Une similitude indirecte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une écriture de la forme $z' = z + b$ avec $b \\neq 0$ correspond à une translation de vecteur d'affixe $b$."
+    },
+    {
+      "question": "Soit la transformation $z' = 2z + 1 - i$. Quel est son rapport de similitude ?",
+      "options": [
+        "1",
+        "\\sqrt{2}",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le coefficient $a$ est égal à $2$. Le rapport de la similitude est $|a| = |2| = 2$."
+    },
+    {
+      "question": "Les racines $n$-ièmes de l'unité dans le plan complexe forment géométriquement :",
+      "options": [
+        "Un cercle de rayon $n$",
+        "Les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle unité",
+        "Une droite passant par l'origine",
+        "Une parabole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les affixes des racines $n$-ièmes de l'unité ont pour module $1$ et leurs arguments sont espacés de $\\frac{2\\pi}{n}$, formant ainsi un polygone régulier à $n$ sommets sur le cercle trigonométrique."
+    }
+  ],
+  "fiche_memo": [
+    "Racines carrées d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt{R} e^{i(\\frac{\\Theta + 2k\\pi}{2})}$ pour $k \\in \\{0, 1\\}$.",
+    "Racines $n$-ièmes d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt[n]{R} e^{i(\\frac{\\Theta + 2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$.",
+    "Module du quotient : $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$.",
+    "Argument du quotient : $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
+    "Translation ($z' = z + b$) : pas de point invariant si $b \\neq 0$, conserve les vecteurs.",
+    "Homothétie / Rotation / Similitude directe ($z' = az + b$) : le centre invariant $\\omega$ vérifie $\\omega = \\frac{b}{1-a}$ (pour $a \\neq 1$).",
+    "Rapport d'une similitude directe $z' = az + b$ : $k = |a|$ ; Angle : $\\theta = \\arg(a)$."
+  ],
+  "lexique": [
+    {
+      "terme": "Racine $n$-ième",
+      "definition": "Nombre complexe dont la puissance $n$-ième est égale à un nombre complexe donné."
+    },
+    {
+      "terme": "Racines de l'unité",
+      "definition": "Ensemble des solutions complexes de l'équation $z^n = 1$, noté $\\mathbb{U}_n$."
+    },
+    {
+      "terme": "Angle orienté de vecteurs",
+      "definition": "Angle formé par deux vecteurs du plan, mesuré en radians et associé à un sens de rotation trigonométrique."
+    },
+    {
+      "terme": "Similitude directe",
+      "definition": "Transformation géométrique du plan complexe qui conserve les rapports de distances et les angles orientés, d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$."
+    },
+    {
+      "terme": "Point invariant",
+      "definition": "Point du plan qui se confond avec sa propre image par une transformation géométrique donnée."
+    },
+    {
+      "terme": "Affixe",
+      "definition": "Nombre complexe associé à un point ou à un vecteur dans un plan muni d'un repère orthonormé."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel"
+}

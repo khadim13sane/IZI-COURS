@@ -1,0 +1,234 @@
+{
+  "id": "tle-svt-06-conduction-influx",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Conduction de l’influx nerveux",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Comparer la conduction continue (fibre amyélinique) et la conduction saltatoire (fibre myélinisée)",
+    "Calculer la vitesse de propagation d'un influx nerveux v = \\frac{\\Delta d}{\\Delta t}",
+    "Expliquer les facteurs influençant la vitesse (diamètre, myéline, température)",
+    "Expliquer le codage du message nerveux en fréquence de potentiels d'action"
+  ],
+  "prerequis": [
+    "Potentiel de repos et potentiel d'action",
+    "Structure et ultrastructure du neurone",
+    "Canaux ioniques voltage-dépendants"
+  ],
+  "sections": [
+    {
+      "titre": "1. Propagation du potentiel d'action le long de la fibre nerveuse",
+      "explication_complete": [
+        "Le potentiel d'action (PA), une fois généré au niveau du cône axonique, ne reste pas localisé : il se propage le long de l'axone sous la forme d'un message nerveux. Cette propagation s'effectue sans décrément, c'est-à-dire sans diminution d'amplitude tout au long de la fibre.",
+        "La nature de cette propagation dépend essentiellement de la structure anatomique de l'axone, et plus particulièrement de la présence ou de l'absence d'une gaine de myéline. On distingue ainsi deux modes majeurs de conduction : la conduction continue et la conduction saltatoire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Propagation locale",
+          "contenu": "La propagation du potentiel d'action repose sur des courants locaux de ions Na^+ et K^+ entre la zone dépolarisée (active) et les zones adjacentes encore au repos."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la vitesse de conduction",
+          "contenu": "La vitesse de conduction $v$ se calcule en mesurant la distance $\\Delta d$ entre deux électrodes stimulatrices ou enregistreuses et le temps de latence $\\Delta t$ séparant l'apparition des potentiels d'action : $$v = \\frac{\\Delta d}{\\Delta t}$$ Les unités légales sont le mètre par seconde ($m \\cdot s^{-1}$).",
+          "conclusion": "Veiller à convertir systématiquement les millimètres en mètres et les millisecondes en secondes."
+        }
+      ],
+      "formules": [
+        "v = \\frac{\\Delta d}{\\Delta t}"
+      ]
+    },
+    {
+      "titre": "2. Conduction continue versus conduction saltatoire",
+      "explication_complete": [
+        "Dans les fibres amyéliniques (dépourvues de myéline), le potentiel d'action progresse de proche en proche. Chaque point de la membrane axolemmique doit successivement déclencher un potentiel d'action. Ce mécanisme est relativement lent car l'ouverture séquentielle de tous les canaux ioniques voltage-dépendants le long de l'axone demande un temps cumulé non négligeable.",
+        "Dans les fibres myélinisées, la gaine de myéline formée par les cellules de Schwann (dans le système périphérique) ou les oligodendrocytes (dans le système central) joue un rôle d'isolant électrique parfait. La dépolarisation ne peut se faire qu'au niveau des étranglements de Ranvier, seuls endroits où la membrane est nue et riche en canaux ioniques. L'influx nerveux saute ainsi d'un nœud de Ranvier à l'autre : c'est la conduction saltatoire. Ce mode est beaucoup plus rapide et économe en énergie pour le neurone."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "La myéline n'est pas absolue",
+          "contenu": "L'isolation par la myéline n'empêche pas les échanges ioniques, elle les restreint strictement aux nœuds de Ranvier espacés de 1 à 2 millimètres."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparaison des vitesses",
+          "contenu": "Une fibre géante de calmar (amyélinique, diamètre 500 $\\mu m$) conduit l'influx à environ 25 $m \\cdot s^{-1}$, tandis qu'une fibre myélinisée humaine de seulement 10 $\\mu m$ de diamètre atteint 100 $m \\cdot s^{-1}$.",
+          "enonce": "Pourquoi la myéline compense-t-elle la faiblesse du diamètre ?"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Facteurs influençant la vitesse de conduction et codage du message",
+      "explication_complete": [
+        "Plusieurs facteurs physiologiques et physiques modulent la vitesse de propagation de l'influx nerveux. Le premier est le diamètre de l'axone : plus le diamètre est grand, plus la résistance interne axoplasmique est faible, ce qui facilite la diffusion des courants locaux. Le second facteur est la myélinisation qui accélère drastiquement la vitesse. Enfin, la température joue un rôle cinétique : une élévation modérée de la température augmente l'agitation thermique et la vitesse des réactions enzymatiques et des ouvertures de canaux, jusqu'à un seuil de dénaturation protéique.",
+        "Concernant le codage de l'information, le potentiel d'action répond à la loi du tout ou rien : son amplitude est constante pour une fibre donnée, quelle que soit l'intensité de la stimulation au-delà du seuil. Par conséquent, l'intensité d'une stimulation n'est pas codée par l'amplitude du PA, mais par sa fréquence (le nombre de potentiels d'action par unité de temps). Plus la stimulation est intense, plus la fréquence des potentiels d'action est élevée."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi du tout ou rien",
+          "contenu": "Un stimulus inférieur au seuil ne déclenche aucun PA. Un stimulus égal ou supérieur au seuil déclenche un PA d'amplitude maximale et constante."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'un enregistrement en fréquence",
+          "contenu": "Pour analyser le codage, on compte le nombre de pics de potentiel d'action sur une durée déterminée (par exemple 10 ms) et on établit la relation de proportionnalité entre l'intensité de la stimulation et le nombre de PA."
+        }
+      ],
+      "formules": [
+        "f = \\frac{N}{\\Delta t}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de la vitesse de propagation à Dakar",
+      "enonce": "Au laboratoire de physiologie animale de l'Université Cheikh Anta Diop de Dakar, on stimule un nerf sciatique de grenouille à l'aide de deux paires d'électrodes S1 et S2. La distance séparant S1 et S2 est $\\Delta d = 40\\text{ mm}$. Le temps de latence enregistré entre les deux réponses est de $\\Delta t = 2\\text{ ms}$. Calculez la vitesse de propagation de l'influx nerveux dans ce nerf.",
+      "corrige_etapes": [
+        "1. Rappeler la formule de la vitesse : $v = \\frac{\\Delta d}{\\Delta t}$.",
+        "2. Convertir les unités dans le système international : $\\Delta d = 40\\text{ mm} = 0{,}04\\text{ m}$ et $\\Delta t = 2\\text{ ms} = 2 \\cdot 10^{-3}\\text{ s}$.",
+        "3. Appliquer l'application numérique : $v = \\frac{0{,}04}{2 \\cdot 10^{-3}} = 20\\text{ m} \\cdot \\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Influence de la température à Saint-Louis",
+      "enonce": "À l'Institut de recherche de Saint-Louis, des chercheurs étudient l'effet de la température sur la vitesse de conduction d'une fibre myélinisée de mammifère. À 37 °C (température corporelle normale), la vitesse est de $110\\text{ m} \\cdot \\text{s}^{-1}$. Lorsque la température descend accidentellement à 27 °C, la vitesse chute à $65\\text{ m} \\cdot \\text{s}^{-1}$. Expliquez biochimiquement cette variation et calculez le pourcentage de baisse de la vitesse.",
+      "corrige_etapes": [
+        "1. Expliquer que la baisse de température diminue l'énergie cinétique et ralentit l'ouverture des canaux ioniques voltage-dépendants ainsi que les flux ioniques.",
+        "2. Calculer la variation absolue de vitesse : $\\Delta v = 110 - 65 = 45\\text{ m} \\cdot \\text{s}^{-1}$.",
+        "3. Calculer le pourcentage de baisse : $\\frac{45}{110} \\times 100 \\approx 40{,}9\\%.$"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Étude comparative de deux fibres et codage",
+      "enonce": "On étudie deux fibres nerveuses isolées d'un patient à Thiès : la fibre A (amyélinique, diamètre 2 $\\mu m$) et la fibre B (myélinisée, diamètre 10 $\\mu m$). 1. Attribuez à chaque fibre son mode de conduction probable. 2. Justifiez pourquoi la fibre B conduit l'influx plus rapidement que la fibre A. 3. Si l'on applique un choc électrique d'intensité croissante sur la fibre B, comment varie le message nerveux ?",
+      "corrige_etapes": [
+        "1. Fibre A : conduction continue ; Fibre B : conduction saltatoire.",
+        "2. La fibre B bénéficie d'une isolation par la myéline obligeant l'influx à sauter de nœud en nœud de Ranvier, ce qui évite de dépolariser toute la longueur de la membrane.",
+        "3. L'amplitude des potentiels d'action reste constante (loi du tout ou rien), mais leur fréquence (le nombre de PA par seconde) augmente proportionnellement à l'intensité de la stimulation."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique montrant l'enregistrement oscillographique des potentiels d'action pour des stimulations d'intensités croissantes I1, I2 et I3."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principal rôle de la gaine de myéline ?",
+      "options": [
+        "Fournir de l'énergie au neurone",
+        "Isoler électriquement l'axone et accélérer la conduction",
+        "Fabriquer des neurotransmetteurs",
+        "Ralentir la vitesse de propagation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La myéline est un isolant lipidique qui permet la conduction saltatoire, beaucoup plus rapide."
+    },
+    {
+      "question": "Comment appelle-t-on le mode de conduction dans une fibre amyélinique ?",
+      "options": [
+        "Conduction saltatoire",
+        "Conduction continue",
+        "Conduction synaptique",
+        "Conduction passive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les fibres amyéliniques, le potentiel d'action se propage de proche en proche de manière continue."
+    },
+    {
+      "question": "Quelle est l'unité légale de la vitesse de propagation de l'influx nerveux ?",
+      "options": [
+        "kilomètres par heure (km/h)",
+        "mètres par seconde (m/s)",
+        "millisecondes par mètre (ms/m)",
+        "volts par mètre (V/m)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La vitesse v = Δd / Δt s'exprime en mètres par seconde (m/s ou m·s⁻¹)."
+    },
+    {
+      "question": "Qu'est-ce que la loi du tout ou rien ?",
+      "options": [
+        "Le neurone répond toujours avec la même intensité maximale dès que le seuil est atteint",
+        "Le neurone ne transmet aucun message",
+        "L'amplitude du potentiel d'action dépend de l'intensité du stimulus",
+        "La vitesse dépend de la durée du stimulus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dès que le seuil d'excitabilité est atteint, le potentiel d'action généré a une amplitude maximale et constante."
+    },
+    {
+      "question": "Comment le message nerveux code-t-il l'intensité d'une stimulation forte ?",
+      "options": [
+        "Par l'augmentation de l'amplitude des potentiels d'action",
+        "Par la diminution de la vitesse",
+        "Par l'augmentation de la fréquence des potentiels d'action",
+        "Par la modification de la nature chimique du message"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le codage de l'intensité se fait en modulation de fréquence des potentiels d'action."
+    },
+    {
+      "question": "Où se produisent les échanges ioniques dans une fibre myélinisée ?",
+      "options": [
+        "Sous toute la longueur de la gaine de myéline",
+        "Uniquement au niveau des corps cellulaires",
+        "Exclusivement au niveau des nœuds de Ranvier",
+        "Uniquement dans les dendrites"
+      ],
+      "correctIndex": 2,
+      "explanation": "La myéline isolant l'axone, les canaux ioniques voltage-dépendants sont concentrés aux nœuds de Ranvier."
+    }
+  ],
+  "fiche_memo": [
+    "La vitesse de l'influx nerveux se calcule par la formule v = \\frac{\\Delta d}{\\Delta t}.",
+    "Fibre amyélinique : conduction continue, plus lente, dépolarisation de proche en proche.",
+    "Fibre myélinisée : conduction saltatoire, plus rapide, sauts d'un nœud de Ranvier à l'autre.",
+    "Facteurs de variation de la vitesse : diamètre de l'axone, présence de myéline et température.",
+    "Loi du tout ou rien : amplitude constante du potentiel d'action au-delà du seuil.",
+    "Codage de l'intensité : modulation en fréquence des potentiels d'action."
+  ],
+  "lexique": [
+    {
+      "terme": "Conduction saltatoire",
+      "definition": "Mode de propagation de l'influx nerveux dans les fibres myélinisées où le potentiel d'action saute d'un nœud de Ranvier à l'autre."
+    },
+    {
+      "terme": "Conduction continue",
+      "definition": "Mode de propagation de l'influx nerveux le long des fibres amyéliniques, de proche en proche."
+    },
+    {
+      "terme": "Nœud de Ranvier",
+      "definition": "Interruption circulaire de la gaine de myéline le long de l'axone où se concentrent les canaux ioniques."
+    },
+    {
+      "terme": "Loi du tout ou rien",
+      "definition": "Principe selon lequel un neurone ne génère un potentiel d'action d'amplitude maximale que si la stimulation atteint ou dépasse le seuil."
+    },
+    {
+      "terme": "Codage en fréquence",
+      "definition": "Mode de traduction de l'intensité d'une stimulation par la variation du nombre de potentiels d'action par unité de temps."
+    },
+    {
+      "terme": "Temps de latence",
+      "definition": "Durée qui s'écoule entre le moment de la stimulation et l'enregistrement de la réponse sur la fibre nerveuse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie des modes de propagation de l'influx nerveux (conduction continue et saltatoire), des calculs de vitesse, des facteurs influents et du codage du message en fréquence."
+}

@@ -1,0 +1,251 @@
+{
+  "id": "tle-philo-14-formes-fonctions-art",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Formes et fonctions de l’art",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Connaître la classification des arts selon Hegel",
+    "Distinguer la thèse de l'art pour l'art et celle de l'art engagé",
+    "Comprendre la fonction sociale, sacrée et libératrice de l'œuvre d'art",
+    "Analyser l'esthétique négro-africaine et sa dimension fonctionnelle"
+  ],
+  "prerequis": [
+    "Notion de beau et de conscience",
+    "Rapport de l'homme à la nature et la technique",
+    "La liberté et l'expression humaine"
+  ],
+  "sections": [
+    {
+      "titre": "1. Classification et diversité des arts",
+      "explication_complete": [
+        "L'art, dans sa diversité formelle, se manifeste à travers des supports multiples qui traduisent l'esprit humain. Pour comprendre cette diversité, la philosophie de l'art s'efforce de classer les productions esthétiques selon un ordre intelligible. Parmi les tentatives les plus abouties, celle de Georg Wilhelm Friedrich Hegel dans son Esthétique occupe une place centrale.",
+        "Hegel élabore une classification hiérarchique des arts fondée sur le degré de spiritualité que chaque art parvient à exprimer. Plus l'art s'affranchit de la matérialité lourde pour se rapprocher de la pureté du concept, plus il s'élève dans la hiérarchie. Ainsi, l'architecture inaugure ce mouvement en luttant contre la pesanteur matérielle, suivie par la sculpture qui donne forme à l'espace, puis par la peinture qui aplatit le volume en surface colorée.",
+        "Au sommet de cette pyramide hégélienne se trouvent la musique et la poésie. La musique dissout l'espace dans la pure intériorité du temps et du son, tandis que la poésie utilise le langage, médium universel de la pensée, pour accéder à la spiritualité absolue. Cette classification montre que la forme artistique n'est jamais neutre : elle est le lieu d'une lutte et d'une réconciliation entre l'esprit et la matière."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La hiérarchie des arts selon Hegel",
+          "contenu": "L'art progresse de la matérialité la plus dense vers la spiritualité la plus pure : Architecture -> Sculpture -> Peinture -> Musique -> Poésie."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration architecturale vs poétique",
+          "contenu": "La mosquée de Touba ou la cathédrale de Dakar utilisent la pierre et l'espace pour manifester le sacré (architecture). En revanche, le poète utilise les mots pour évoquer l'ineffable, comme dans les chants épiques wolofs ou les vers de Senghor (poésie)."
+        }
+      ],
+      "formules": [
+        "Art = extériorisation de l'Esprit",
+        "Hiérarchie = spiritualisation croissante du médium"
+      ]
+    },
+    {
+      "titre": "2. L’art pour l’art versus l’art engagé",
+      "explication_complete": [
+        "La question de la finalité de l'art divise profondément les esthéticiens. D'un côté, les partisans de « l'art pour l'art », illustrés notamment par Théophile Gautier ou le mouvement Parnassien, soutiennent que l'œuvre d'art n'a d'autre fin qu'elle-même. Pour eux, le beau est indépendant de toute utilité morale, politique ou sociale. Vouloir subordonner l'art à un message ou à une idéologie, c'est le dégrader et le réduire à de la propagande.",
+        "D'un autre côté, la conception de l'art engagé, théorisée vigoureusement par Jean-Paul Sartre dans Qu'est-ce que la littérature ?, affirme que l'écrivain ou l'artiste est situé dans son époque. L'art ne peut ignorer les injustices, les oppressions et les luttes de son temps. Refuser de choisir, c'est déjà choisir le camp des oppresseurs. L'œuvre d'art devient alors une arme de libération et de prise de conscience.",
+        "Cette opposition trouve un écho singulier dans la pensée de Léopold Sédar Senghor, pour qui l'art nègre traditionnel, loin d'être gratuit, est profondément enraciné dans la vie communautaire et cosmique, tout en portant une charge ontologique et politique lors des luttes pour l'émancipation des peuples noirs (Négritude)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Dissertation : Traiter le sujet de la finalité de l'art",
+          "contenu": "Ne pas opposer naïvement art inutile et art utile. Montrer que l'art pour l'art revendique une liberté souveraine qui constitue en soi une critique de l'utilitarisme bourgeois, tandis que l'art engagé assume une responsabilité historique."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter",
+          "contenu": "Ne pas confondre art engagé et art politique ou didactique. L'art engagé conserve une exigence esthétique intrinsèque, contrairement au tract politique ou à l'affiche publicitaire."
+        }
+      ],
+      "formules": [
+        "Art pour l'art = Autonomie esthétique absolue",
+        "Art engagé = Responsabilité éthique et politique de l'artiste"
+      ]
+    },
+    {
+      "titre": "3. L’esthétique négro-africaine et la fonction sociale",
+      "explication_complete": [
+        "L'examen des fonctions de l'art serait incomplet sans l'analyse de l'esthétique négro-africaine. En Occident, l'art a souvent été cantonné à la contemplation muséale, séparé de la vie quotidienne. En Afrique subsaharienne traditionnelle, l'objet d'art est indissociable de la fonction sociale, rituelle et spirituelle.",
+        "Comme l'a souligné Senghor, l'art nègre est un art utilitaire au sens noble : le masque, la statue reliquaire ou l'instrument de musique ne sont pas faits pour être simplement regardés dans une vitrine, mais pour agir sur le monde, invoquer les ancêtres, célébrer les rites de passage ou réguler l'ordre social.",
+        "La beauté, dans cette perspective, réside dans l'efficacité du signe et dans la fidélité au rythme cosmique. L'artiste traditionnel est le médium par lequel la communauté exprime son rapport au monde visible et invisible, conférant à l'œuvre une fonction cathartique et cohésive."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Spécificité de l'art africain traditionnel",
+          "contenu": "L'art africain n'est pas mimétique (imitation de la nature), il est conceptuel et fonctionnel. Il exprime des forces vitales et structure la cohésion sociale."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le masque rituel",
+          "contenu": "Le masque sénoufo ou dogon n'est pas un simple objet décoratif. Porté lors des cérémonies agraires ou funéraires, il incarne l'esprit ancêtre et participe directement à la régulation cosmique et sociale du village."
+        }
+      ],
+      "formules": [
+        "Art traditionnel africain = Fonction sociale + Efficacité rituelle",
+        "Beauté = Rythme et force vitale"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "La classification hégélienne",
+      "enonce": "Expliquez pourquoi, selon Hegel, la poésie est supérieure à l'architecture dans la hiérarchie des arts.",
+      "corrige_etapes": [
+        "Définir le critère de classification de Hegel : le degré de spiritualité et d'affranchissement de la matière.",
+        "Montrer que l'architecture est engluée dans la lourdeur de la pierre et de l'espace physique.",
+        "Expliquer que la poésie utilise le langage articulé, médium immatériel par excellence, pour exprimer directement l'esprit et les concepts."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'art peut-il se passer de toute fonction sociale ?",
+      "enonce": "Analysez la formule de Théophile Gautier 'Il n'y a de beau que ce qui ne sert à rien' à la lumière des thèses sartriennes sur l'engagement.",
+      "corrige_etapes": [
+        "Exposer la thèse de l'art pour l'art (Gautier) : l'autonomie totale de l'art, le rejet de l'utilitarisme bourgeois.",
+        "Opposer la critique sartrienne : l'écrivain est en situation, refuser de s'engager c'est être complice des structures d'oppression.",
+        "Synthèse : montrer que même l'art pour l'art possède une fonction implicite, celle de revendiquer la gratuité humaine face à la marchandisation du monde."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Sujet : L'œuvre d'art a-t-elle pour seule fonction de plaire ? Rédigez l'introduction et le plan détaillé.",
+      "corrige_etapes": [
+        "Accroche : La fascination universelle pour les objets d'art et leur beauté apparente.",
+        "Problématique : Si l'art cherche originellement à susciter le plaisir esthétique, ne remplit-il pas également des fonctions cognitives, morales et politiques qui dépassent la simple hédonéité ?",
+        "Plan détaillé : I. L'art et la recherche du beau comme fin en soi (le plaisir esthétique). II. L'art comme révélation de vérité et fonction critique (l'art engagé). III. L'art comme ciment social et rituel (l'esthétique négro-africaine)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "L'esthétique négro-africaine",
+      "enonce": "En quoi l'art traditionnel africain remet-il en cause la notion occidentale d'art pur et désintéressé ?",
+      "corrige_etapes": [
+        "Rappeler la conception occidentale post-kantienne de l'art désintéressé exposé dans les musées.",
+        "Montrer que l'art africain traditionnel est utilitaire, lié aux rites, à la survie de la communauté et au sacré.",
+        "Conclure que l'art africain intègre l'utilité et la spiritualité dans un même élan vital."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel philosophe a établi une hiérarchie des arts fondée sur l'expression de l'Esprit ?",
+      "options": [
+        "Emmanuel Kant",
+        "Georg Wilhelm Friedrich Hegel",
+        "Jean-Paul Sartre",
+        "Friedrich Nietzsche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hegel, dans son Esthétique, classe les arts de l'architecture à la poésie selon leur degré de spiritualité."
+    },
+    {
+      "question": "Quel art occupe le sommet de la hiérarchie hégélienne ?",
+      "options": [
+        "L'architecture",
+        "La peinture",
+        "La poésie",
+        "La sculpture"
+      ],
+      "correctIndex": 2,
+      "explanation": "La poésie est au sommet car elle utilise le langage, médium le plus immatériel et le plus proche de la pensée pure."
+    },
+    {
+      "question": "Que défend la théorie de 'l'art pour l'art' ?",
+      "options": [
+        "L'art doit servir la révolution politique",
+        "L'art ne doit avoir aucune autre fin que la beauté et lui-même",
+        "L'art doit instruire et moraliser le peuple",
+        "L'art doit être un produit commercial rentable"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'art pour l'art refuse toute utilité morale ou politique à l'œuvre d'art, affirmant son autonomie absolue."
+    },
+    {
+      "question": "Quel auteur a théorisé l'engagement total de l'écrivain dans Qu'est-ce que la littérature ?",
+      "options": [
+        "Théophile Gautier",
+        "Léopold Sédar Senghor",
+        "Jean-Paul Sartre",
+        "Albert Camus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jean-Paul Sartre soutient que l'écrivain est en situation et que chaque mot a un poids politique et moral."
+    },
+    {
+      "question": "Quelle est la caractéristique principale de l'art traditionnel africain selon Senghor ?",
+      "options": [
+        "Il est purement décoratif",
+        "Il est séparé de la vie communautaire",
+        "Il est utilitaire, lié au rythme cosmique et au sacré",
+        "Il cherche à imiter servilement la nature"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'art négro-africain traditionnel est profondément enraciné dans le rite et la fonction sociale, exprimant les forces vitales."
+    },
+    {
+      "question": "Quel est le principal reproche adressé à l'art engagé par les partisans de l'art pour l'art ?",
+      "options": [
+        "Il est trop difficile à comprendre",
+        "Il se réduit à de la propagande et perd sa valeur esthétique",
+        "Il coûte trop cher à produire",
+        "Il manque de sincérité historique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour les tenants de l'art pour l'art, soumettre l'art à une idéologie ou un message politique le dénature en simple instrument utilitaire."
+    }
+  ],
+  "fiche_memo": [
+    "Hegel classe les arts du plus matériel (architecture) au plus spirituel (poésie).",
+    "L'art pour l'art (Gautier) revendique l'autonomie totale et l'inutilité de l'œuvre d'art.",
+    "L'art engagé (Sartre) affirme la responsabilité morale et politique de l'artiste face aux injustices.",
+    "L'esthétique négro-africaine (Senghor) lie indissociablement l'art au sacré, au rythme et à la fonction sociale.",
+    "L'œuvre d'art dépasse la simple imitation (mimésis) pour devenir une création porteuse de sens.",
+    "La fonction de l'art peut être cathartique, politique, religieuse ou purement esthétique."
+  ],
+  "lexique": [
+    {
+      "terme": "Esthétique",
+      "definition": "Branche de la philosophie qui étudie la perception, le beau, le jugement de goût et la création artistique."
+    },
+    {
+      "terme": "Art pour l'art",
+      "definition": "Doctrine esthétique affirmant l'indépendance totale de l'art vis-à-vis de la morale, de la politique et de l'utilité."
+    },
+    {
+      "terme": "Art engagé",
+      "definition": "Conception selon laquelle l'artiste doit prendre position dans les luttes politiques et sociales de son époque."
+    },
+    {
+      "terme": "Mimésis",
+      "definition": "Concept philosophique d'imitation de la nature par l'art, théorisé notamment par Aristote."
+    },
+    {
+      "terme": "Catharsis",
+      "definition": "Puration ou libération des passions par le moyen de l'art (notamment la tragédie)."
+    },
+    {
+      "terme": "Négritude",
+      "definition": "Courant littéraire et philosophique de réhabilitation des valeurs culturelles et esthétiques noires, fondé par Senghor, Césaire et Damas."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre explore la diversité des formes artistiques à travers la classification hégélienne, le débat entre l'art pour l'art et l'art engagé, ainsi que la fonction sociale et sacrée de l'esthétique négro-africaine."
+}

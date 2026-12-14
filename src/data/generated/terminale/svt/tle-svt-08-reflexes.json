@@ -1,0 +1,208 @@
+{
+  "id": "tle-svt-08-reflexes",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Les mouvements involontaires ou réflexes",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire les cinq éléments anatomiques d’un arc réflexe médullaire inné",
+    "Expliquer le réflexe myotatique (rotulien ou achilléen) et l’innervation réciproque",
+    "Distinguer réflexe inné (absolu) et réflexe acquis (conditionnel de Pavlov)"
+  ],
+  "prerequis": [
+    "Structure et fonction du neurone",
+    "Potentiel de repos et potentiel d'action",
+    "Transmission synaptique et neurotransmetteurs"
+  ],
+  "sections": [
+    {
+      "titre": "1. Notions fondamentales et organisation de l'arc réflexe",
+      "explication_complete": [
+        "Un acte réflexe est une réponse involontaire, rapide et stéréotypée de l'organisme à un stimulus perçu par un récepteur sensoriel. Contrairement aux actes volontaires qui naissent dans le cortex cérébral, le réflexe médullaire utilise la moelle épinière comme centre nerveux principal.",
+        "L'arc réflexe est le trajet anatomique parcouru par l'influx nerveux depuis la stimulation jusqu'à l'effecteur. Il comprend obligatoirement cinq éléments fondamentaux indissociables : le récepteur, le conducteur sensoriel, le centre nerveux, le conducteur moteur et l'effecteur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 5 composants de l'arc réflexe",
+          "contenu": "1. Le récepteur (capte le stimulus). 2. Le neurone sensitif ou afférent (transmet l'information vers le centre). 3. Le centre nerveux (analyse et élabore la réponse). 4. Le neurone moteur ou efférent (achemine l'ordre). 5. L'effecteur (muscle ou glande qui exécute la réponse)."
+        }
+      ],
+      "formules": [
+        "Vitesse_conduction = \\frac{\\Delta d}{\\Delta t}"
+      ]
+    },
+    {
+      "titre": "2. Le réflexe myotatique et l'innervation réciproque",
+      "explication_complete": [
+        "Le réflexe myotatique est la contraction d'un muscle en réponse à son propre étirement. C'est un réflexe monosynaptique, ce qui signifie qu'il n'y a qu'une seule synapse entre le neurone sensoriel et le neurone moteur au sein de la moelle épinière.",
+        "L'innervation réciproque assure la coordination parfaite du mouvement : lorsqu'un muscle extenseur se contracte suite à son étirement, son antagoniste fléchisseur se relâchez simultanément grâce à l'intervention d'un interneurone inhibiteur."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le réflexe rotulien",
+          "contenu": "La percussion du tendon rotulien étire le muscle quadriceps. Les fuseaux neuromusculaires envoient un message via le nerf crural vers la moelle épinière ($L_2-L_4$). Le message revient directement au quadriceps qui se contracte, entraînant l'extension de la jambe."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Monosynaptique vs Polysynaptique",
+          "contenu": "Ne pas confondre le réflexe myotatique (monosynaptique) avec le réflexe de retrait (polysynaptique, comportant un ou plusieurs interneurones)."
+        }
+      ],
+      "formules": [
+        "Synapse = \\text{Neurone afférent} \\rightarrow \\text{Neurone efférent}"
+      ]
+    },
+    {
+      "titre": "3. Réflexes innés versus réflexes acquis",
+      "explication_complete": [
+        "Les réflexes innés (ou absolus) sont héréditaires, communs à toute l'espèce et ne nécessitent aucun apprentissage préalable. Leurs circuits sont préprogrammés génétiquement.",
+        "À l'inverse, les réflexes acquis (ou conditionnels, mis en évidence par Ivan Pavlov) se développent au cours de la vie de l'individu par apprentissage et association répétée d'un stimulus neutre à un stimulus absolu."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Protocole du conditionnement paulinien",
+          "contenu": "Associer de manière répétée un stimulus neutre (sonnette) à un stimulus inconditionnel (nourriture) jusqu'à ce que le stimulus neutre déclenche seul la réponse salivaire."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'une section nerveuse expérimentale",
+      "enonce": "Dans un laboratoire de physiologie à Dakar, on réalise des expériences sur un animal endormi. La section de la racine postérieure (dorsale) du nerf spinal entraîne la perte de la sensibilité mais conserve la motricité. La section de la racine antérieure (ventre) provoque l'effet inverse. Interprétez ces résultats en appliquant la loi de Magendie.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la section de la racine postérieure. La perte de la sensibilité indique que les fibres sensitives cheminent par cette voie.",
+        "Étape 2 : Analyser la section de la racine antérieure. La perte de la motricité prouve que les fibres motrices empruntent cette voie.",
+        "Étape 3 : Conclure selon la loi de Bell-Magendie : la racine dorsale est sensitive (afférente) et la racine ventrale est motrice (efférente)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma de la moelle épinière en coupe transversale montrant les racines dorsales et ventrales ainsi que les zones de section."
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Étude du temps de latence d'un réflexe",
+      "enonce": "Lors d'une manipulation à l'Université Cheikh Anta Diop, on mesure le temps de latence d'un réflexe achilléen chez un sujet sain. La distance entre le récepteur et la moelle est de $1,2\\text{ m}$, et la vitesse de conduction nerveuse est de $60\\text{ m/s}$. Calculez le temps théorique de parcours sachant que le délai synaptique est de $0,5\\text{ ms}$.",
+      "corrige_etapes": [
+        "Étape 1 : Calculer le temps de trajet aller (sensitif) et retour (moteur). Distance totale = $2,4\\text{ m}$.",
+        "Étape 2 : $t_{conduction} = \\frac{d}{v} = \\frac{2,4}{60} = 0,04\\text{ s} = 40\\text{ ms}$.",
+        "Étape 3 : Ajouter le délai synaptique ($0,5\\text{ ms}$). Temps total = $40 + 0,5 = 40,5\\text{ ms}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dysfonctionnement du réflexe myotatique et pathologies",
+      "enonce": "Un patient se présente dans un centre de santé à Thiès avec une absence totale de réflexe rotulien (aréflexie). Les examens montrent une atteinte soit du récepteur, soit de la fibre sensitive, soit du muscle effecteur. Proposez une démarche scientifique pour identifier l'élément lésé.",
+      "corrige_etapes": [
+        "Étape 1 : Tester la sensibilité superficielle et profonde pour vérifier l'intégrité du neurone sensitif.",
+        "Étape 2 : Vérifier la contraction volontaire du quadriceps pour éliminer une myopathie ou une lésion de l'effecteur.",
+        "Étape 3 : Examiner l'intégrité de la moelle épinière au niveau lombaire par imagerie médicale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le nombre de synapses impliquées dans un réflexe myotatique pur ?",
+      "options": [
+        "Zéro",
+        "Une seule (monosynaptique)",
+        "Deux synapses",
+        "Plus de cinq synapses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le réflexe myotatique est le seul réflexe médullaire monosynaptique chez les vertébrés."
+    },
+    {
+      "question": "Quelle racine du nerf spinal contient les fibres nerveuses motrices ?",
+      "options": [
+        "La racine dorsale",
+        "La racine postérieure",
+        "La racine ventrale",
+        "Le ganglion spinal"
+      ],
+      "correctIndex": 2,
+      "explanation": "La loi de Bell-Magendie établit que la racine ventrale (antérieure) est motrice."
+    },
+    {
+      "question": "Qu'est-ce qu'un réflexe inné ?",
+      "options": [
+        "Un réflexe acquis par apprentissage",
+        "Un comportement héréditaire et stéréotypé",
+        "Un acte purement volontaire",
+        "Un réflexe nécessitant le cortex cérébral"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les réflexes innés sont inscrits dans le patrimoine génétique de l'espèce."
+    },
+    {
+      "question": "Quel chercheur a mis en évidence les réflexes conditionnels ?",
+      "options": [
+        "Louis Pasteur",
+        "Ivan Pavlov",
+        "Charles Darwin",
+        "Claude Bernard"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ivan Pavlov a démontré le conditionnement classique chez le chien."
+    },
+    {
+      "question": "Où se situe le corps cellulo-fugal du neurone sensitif d'un arc réflexe ?",
+      "options": [
+        "Dans la substance grise de la moelle",
+        "Dans le muscle effecteur",
+        "Dans le ganglion spinal de la racine dorsale",
+        "Dans le cortex moteur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les neurones en T sensitifs ont leur corps cellulaire regroupé dans le ganglion spinal."
+    }
+  ],
+  "fiche_memo": [
+    "Un arc réflexe comporte 5 éléments : récepteur, voie afférente, centre nerveux, voie efférente, effecteur.",
+    "Le réflexe myotatique est monosynaptique et myotatique (contraction suite à l'étirement).",
+    "La loi de Bell-Magendie : racines dorsales = sensitives, racines ventrales = motrices.",
+    "L'innervation réciproque permet la contraction du muscle agoniste et le relâchement de l'antagoniste.",
+    "Les réflexes innés sont automatiques et héréditaires.",
+    "Les réflexes acquis (conditionnels) résultent d'un apprentissage et d'associations répétées."
+  ],
+  "lexique": [
+    {
+      "terme": "Arc réflexe",
+      "definition": "Trajet anatomique suivi par l'influx nerveux au cours d'un acte réflexe."
+    },
+    {
+      "terme": "Monosynaptique",
+      "definition": "Se dit d'un arc réflexe ne comportant qu'une seule synapse."
+    },
+    {
+      "terme": "Fuseau neuromusculaire",
+      "definition": "Récepteur sensoriel sensible à l'étirement situé à l'intérieur du muscle."
+    },
+    {
+      "terme": "Innervation réciproque",
+      "definition": "Mécanisme assurant la contraction d'un muscle et le relâchement simultané de son antagoniste."
+    },
+    {
+      "terme": "Stimulus",
+      "definition": "Variation du milieu extérieur ou intérieur capable de déclencher une réponse nerveuse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude détaillée des mouvements involontaires, de l'arc réflexe médullaire, du réflexe myotatique monosynaptique et de la distinction entre réflexes innés et acquis."
+}

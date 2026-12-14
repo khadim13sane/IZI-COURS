@@ -1,0 +1,182 @@
+{
+  "id": "tle-fr-10-resume",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Méthodologie du Bac : le résumé de texte",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dégager la structure logique et l’enchaînement des idées d’un texte argumentatif",
+    "Reformuler avec concision en respectant le système d’énonciation de l’auteur",
+    "Respecter scrupuleusement la marge de mots autorisée"
+  ],
+  "prerequis": [
+    "Maîtrise de la lecture analytique",
+    "Identification des connecteurs logiques",
+    "Connaissance des registres de langue"
+  ],
+  "sections": [
+    {
+      "titre": "Les quatre règles d’or du résumé",
+      "explication_complete": [
+        "Le résumé de texte au baccalauréat est un exercice d'analyse et de synthèse qui évalue la capacité de l'élève à comprendre un texte argumentatif et à en restituer l'essentiel sans trahir la pensée de l'auteur. La première règle fondamentale est l'objectivité absolue : le candidat doit s'interdire tout commentaire personnel, toute critique, qu'elle soit positive ou négative, et toute adhésion ou rejet explicite des thèses soutenues dans le texte.",
+        "La deuxième règle concerne le respect du système d'énonciation. Le résumé doit être rédigé à la même personne que le texte original. Si l'auteur emploie la première personne du singulier, le rédacteur du résumé doit également utiliser le 'je'. Transformer un texte subjectif en un résumé à la troisième personne constitue une faute méthodologique majeure.",
+        "La troisième règle est la fidélité à la structure et à la progression logique du texte. Le résumé n'est pas un collage de phrases éparpillées, mais une réduction proportionnelle qui suit pas à pas le mouvement de la pensée de l'auteur, en respectant l'ordre des idées.",
+        "Enfin, la quatrième règle est la concision et le respect du volume imposé. Le résumé exige l'élimination des exemples, des illustrations, des citations trop longues, des redondances et des figures de style superflues pour ne conserver que l'ossature argumentative."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les impératifs du résumé",
+          "contenu": "Pas de jugement de valeur, conservation de la personne grammaticale initiale, respect de l'ordre des parties, et élimination des illustrations au profit des concepts fondamentaux."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges à éviter",
+          "contenu": "Ne jamais utiliser les expressions 'L'auteur pense que...' ou 'Dans ce texte, on voit que...'. Le résumé doit se substituer directement au texte original comme si le rédacteur en était l'auteur condensé."
+        }
+      ],
+      "formules": [
+        "Volume final = Volume initial / 4 (généralement avec une marge de plus ou moins 10 pourcent)"
+      ]
+    },
+    {
+      "titre": "Technique de contraction et comptage des mots",
+      "explication_complete": [
+        "La technique de la contraction textuelle repose sur un balisage rigoureux du texte source. Lors de la première lecture, il s'agit de repérer la thèse de l'auteur, le problème posé et les grands axes argumentatifs. La seconde lecture permet de souligner les mots-clés et d'éliminer les éléments périphériques.",
+        "Pour condenser un paragraphe, on procède par nominalisation, par la transformation de propositions subordonnées en groupes nominaux, ou par la substitution de listes d'exemples par un terme générique. Par exemple, si l'auteur cite Dakar, Thiès et Saint-Louis pour illustrer l'urbanisation galopante, le résumé se contentera de mentionner 'les centres urbains'.",
+        "Le comptage des mots obéit à des conventions typographiques strictes fixées par l'Office du Baccalauréat. Tout mot séparé par un espace compte pour un. Les mots composés reliés par un trait d'union comptent généralement pour un seul mot, de même que les contractions avec apostrophe (l'homme = un mot, c'est = un mot)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode de rédaction en trois étapes",
+          "contenu": "1. Repérage des articulations logiques et des thématiques. 2. Rédaction d'un brouillon en reformulant chaque partie avec ses propres mots. 3. Comptage rigoureux et ajustement pour respecter scrupuleusement la consigne chiffrée."
+        }
+      ],
+      "formules": [
+        "Nombre de mots autorisés = Nombre indicatif - (Nombre indicatif * 0.10) à Nombre indicatif + (Nombre indicatif * 0.10)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Remplacement des illustrations par des concepts",
+      "enonce": "Dans un texte traitant de l'économie informelle à Dakar, l'auteur écrit : 'Qu'il s'agisse des vendeurs à la sauvette du marché Sandaga, des cantines improvisées des Parcelles Assainies ou des ateliers de mécanique informels de Pikine, la débrouillardise est devenue le moteur de la survie urbaine.' Reformulez cette phrase en un seul groupe nominal synthétique.",
+      "corrige_etapes": [
+        "Identifier l'élément commun à toutes ces illustrations géographiques et professionnelles.",
+        "Constater qu'il s'agit des acteurs de l'économie informelle urbaine.",
+        "Proposer la reformulation : 'Les activités de l'économie informelle urbaine constituent le moteur de la survie.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Suppression des redondances argumentatives",
+      "enonce": "Soit le passage suivant : 'La culture traditionnelle se meurt, elle dépérit chaque jour un peu sous nos yeux, terrassée par l'invasion des technologies importées qui détruisent irrémédiablement nos valeurs ancestrales.' Réduisez ce segment en éliminant les pléonasmes.",
+      "corrige_etapes": [
+        "Repérer les synonymes et redondances : 'se meurt' et 'dépérit', 'invasion' et 'détruisent irrémédiablement'.",
+        "Ne conserver que l'idée pivot de l'acculturation face à la modernité.",
+        "Proposer la formulation condensée : 'La culture traditionnelle dépérit face à l'impact des technologies modernes.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Entraînement complet au format Baccalauréat",
+      "enonce": "À partir d'un texte support fictif de 600 mots portant sur les enjeux de l'éducation en Afrique subsaharienne, réalisez le résumé en 150 mots (marge de plus ou moins 10 pour cent, soit entre 135 et 165 mots). Le texte insiste sur la nécessité d'adapter les curricula aux réalités locales tout en s'ouvrant aux sciences universelles.",
+      "corrige_etapes": [
+        "Étape 1 : Lecture analytique pour dégager les trois mouvements du texte (constat de l'inadéquation, proposition d'une double ancrage culturel et universel, appel à l'action des politiques publiques).",
+        "Étape 2 : Rédaction synthétique de chaque partie en évitant les citations textuelles trop longues.",
+        "Étape 3 : Comptage mot à mot et lissage final pour atteindre exactement 150 mots."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la tolérance standard pour le volume d'un résumé au baccalauréat ?",
+      "options": [
+        "Plus ou moins 5 pour cent",
+        "Plus ou moins 10 pour cent",
+        "Plus ou moins 20 pour cent",
+        "Aucune tolérance, le chiffre doit être exact"
+      ],
+      "correctIndex": 1,
+      "explanation": "La règle officielle tolère une variation de plus ou moins 10 pour cent par rapport au nombre de mots exigé."
+    },
+    {
+      "question": "Peut-on donner son avis personnel dans la conclusion du résumé ?",
+      "options": [
+        "Oui, pour nuancer la pensée de l'auteur",
+        "Oui, si le texte est polémique",
+        "Non, l'objectivité et l'interdiction de tout commentaire sont absolues",
+        "Uniquement dans les séries littéraires"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le résumé exige une neutralité totale. Le candidat ne doit jamais exprimer son opinion."
+    },
+    {
+      "question": "Comment doit-on traiter les exemples fournis par l'auteur dans le texte original ?",
+      "options": [
+        "Il faut tous les conserver pour prouver qu'on a bien lu",
+        "Il faut les remplacer par des exemples encore plus modernes",
+        "Il faut les éliminer ou les condenser en concepts généraux",
+        "Il faut les placer entre guillemets à la fin du texte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les exemples et illustrations sont sacrifiés au profit des idées abstraites et générales qu'ils soutiennent."
+    },
+    {
+      "question": "Quel pronom personnel doit-on employer si l'auteur utilise la première personne du singulier ?",
+      "options": [
+        "On",
+        "Il ou Elle",
+        "Je",
+        "Nous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le résumé doit respecter strictement le système d'énonciation initial. Si l'auteur dit 'je', le résumé doit conserver le 'je'."
+    }
+  ],
+  "fiche_memo": [
+    "Respecter scrupuleusement la marge de plus ou moins 10 pour cent sur le nombre de mots.",
+    "Proscrire tout jugement personnel ou critique de la pensée de l'auteur.",
+    "Maintenir le système d'énonciation d'origine de l'auteur.",
+    "Éliminer les exemples, citations et figures de style accessoires.",
+    "Restituer fidèlement l'ordre logique et la progression des idées du texte source.",
+    "Compter rigoureusement les mots selon les normes en vigueur de l'Office du Bac."
+  ],
+  "lexique": [
+    {
+      "terme": "Contraction",
+      "definition": "Action de réduire un texte en conservant ses articulations logiques et ses idées directrices."
+    },
+    {
+      "terme": "Objectivité",
+      "definition": "Caractère de ce qui est indépendant de tout jugement de valeur ou de toute subjectivité personnelle."
+    },
+    {
+      "terme": "Système d'énonciation",
+      "definition": "Ensemble des marques grammaticales (personnes, temps, lieux) par lesquelles l'énonciateur s'inscrit dans son discours."
+    },
+    {
+      "terme": "Nominalisation",
+      "definition": "Procédé syntaxique consistant à transformer un verbe ou une proposition en un groupe nominal."
+    },
+    {
+      "terme": "Marge de tolérance",
+      "definition": "Pourcentage de mots en plus ou en moins autorisé par rapport au volume exigé pour le résumé."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la méthodologie du résumé de texte au baccalauréat, axée sur les quatre règles d'or, la technique de contraction et le respect des normes d'examen."
+}

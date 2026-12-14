@@ -1,0 +1,208 @@
+{
+  "id": "tle-svt-17-systeme-immunitaire",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Le système immunitaire : soi, non-soi, organes et cellules",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Expliquer la reconnaissance du soi et du non-soi a travers les marqueurs du CMH et les antigenes",
+    "Distinguer les organes lymphoïdes centraux et peripheriques dans l'anatomie fonctionnelle du systeme immunitaire",
+    "Identifier l'origine, la differenciation et le role des principales cellules immunitaires",
+    "Comprendre les mecanismes cellulaires de la reponse immunitaire innee et adaptee"
+  ],
+  "prerequis": [
+    "Notions de base sur la cellule eucaryote et la membrane plasmique",
+    "Connaissance generale de la circulation sanguine et lymphatique",
+    "Notions de proteines et d'acides amines"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le concept du Soi et du Non-soi : Les marqueurs biologiques",
+      "explication_complete": [
+        "L'integrite de l'organisme pluricellulaire depend de sa capacite a distinguer ses propres constituants, designes par le terme de Soi, des elements etrangers ou alteres, designes par le Non-soi. Cette discrimination repose sur l'existence de molecules exprimees a la surface des cellules : les marqueurs du Complexe Majeur d'Histocompatibilite (CMH), appeles systeme HLA (Human Leukocyte Antigen) chez l'Homme.",
+        "Le systeme HLA est code par un ensemble de genes situes sur le bras court du chromosome 6. Ce polymorphisme extremement eleve fait que la probabilite pour deux individus (hors vrais jumeaux) de posseder le meme profil HLA est quasi nulle. On distingue deux classes principales de molecules du CMH : les molecules de classe I, exprimees a la surface de toutes les cellules nuclees de l'organisme et qui presentent des antigenes endogenes aux lymphocytes T $CD8^+$, et les molecules de classe II, restreintes aux cellules presentatrices d'antigenes (CPA) professionnelles (macrophages, cellules dendritiques, lymphocytes B) et qui presentent des antigenes exogenes aux lymphocytes T $CD4^+$.",
+        "Tout element ne portant pas ces signatures moleculaires propres a l'individu est reconnu comme etant du Non-soi. Cela inclut les agents pathogenes microbiens (bacteries, virus, champignons, parasites), les cellules tumorales presentant des modifications de surface, ainsi que les greffons d'organes issus d'un donneur incompatible. La reconnaissance de ces antigenes declenche la reponse immunitaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition du Soi moleculaire",
+          "contenu": "Le Soi correspond a l'ensemble des molecules codees par le genome de l'individu et presentes sur ses cellules. Il est constitue du Soi moleculaire strict (molecules du CMH) et du Soi modifie (molecules alterees par un virus ou une mutation cancereuse)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Exception des hematies",
+          "contenu": "Les hematies (globules rouges) chez l'Homme ne possedent pas de noyau et, par consequent, n'expriment pas de molecules du CMH de classe I ou II. Leur appartenance au Soi est determinee par d'autres systemes de groupes sanguins, notamment le systeme ABO et le systeme Rhesus."
+        }
+      ],
+      "formules": [
+        "\\text{CMH I} \\rightarrow \\text{T CD8}^+",
+        "\\text{CMH II} \\rightarrow \\text{T CD4}^+"
+      ]
+    },
+    {
+      "titre": "2. Architecture anatomique : Les organes lymphoïdes",
+      "explication_complete": [
+        "L'ensemble des structures anatomiques impliquees dans la defense immunitaire est appele systeme lymphoïde. On le divise fonctionnellement en deux categories : les organes lymphoïdes centraux (ou primaires) et les organes lymphoïdes peripheriques (ou secondaires).",
+        "Les organes lymphoïdes centraux sont le siege de la lymphopoiese, c'est-a-dire la production et la maturation des lymphocytes a partir de cellules souches hematopoietiques pluripotentes. La moelle osseuse rouge est le lieu de formation de toutes les cellules sanguines et de maturation des lymphocytes B (LB). Le thymus, situe dans le mediastin, est le lieu de maturation des lymphocytes T (LT). C'est dans ces organes que les lymphocytes acquierent leur immunocompetence et leur tolerance au Soi.",
+        "Les organes lymphoïdes peripheriques comprennent les ganglions lymphatiques, la rate, ainsi que les tissus lymphoïdes associes aux muqueuses (MALT, GALT dans le tube digestif). Ils constituent les sites ou les lymphocytes naifs rencontrent les antigenes apportés par les liquides biologiques et initient la reponse immunitaire adaptative. La rate filtre le sang et reagit aux antigenes sanguins, tandis que les ganglions filtrent la lymphe drainee des tissus."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Distinction fonctionnelle des organes lymphoïdes",
+          "contenu": "Pour ne pas confondre primaire et secondaire, retiendrez la regle suivante : les organes primaires (moelle et thymus) fabriquent et eduquent les cellules sans necessiter d'antigene. Les organes secondaires (rate, ganglions) stockent ces cellules pretes a combatre et les mettent en contact direct avec les antigenes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les cellules de l'immunite : Origine et diversite",
+      "explication_complete": [
+        "Toutes les cellules du systeme immunitaire deriveent d'une cellule souche commune dans la moelle osseuse : la cellule souche hematopoietique (CSH). Celle-ci s'engage soit dans la lignee myeloide, soit dans la lignee lymphoïde.",
+        "La lignee myeloide donne naissance aux erythrocytes, aux plaquettes, ainsi qu'aux leucocytes de l'immunite innee : les phagocytes (macrophages, polynucléaires neutrophiles, eosinophiles, basophiles) et les cellules dendritiques. Ces cellules interviennent rapidement de maniere non specifique lors de l'agression.",
+        "La lignee lymphoïde produit les lymphocytes B, les lymphocytes T et les cellules NK (Natural Killer). Les lymphocytes B se differencient en plasmocytes secreteurs d'anticorps (immunoglobulines). Les lymphocytes T se divisent en lymphocytes $CD4^+$ (auxiliaires ou helpers) et $CD8^+$ (cytotoxiques). Les cellules NK detruisent les cellules infectees ou tumorales de maniere non restreinte par le CMH."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une formule sanguine",
+          "contenu": "Un examen cytologique montre une hyperleucocytose a predominance de lymphocytes chez un patient atteint d'une infection virale a Dakar. Interpretation : la proliferation lymphocytaire temoigne de l'activation de la reponse adaptative specifique dirigée contre le virus."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des marqueurs du CMH",
+      "enonce": "Dans un hopital de Saint-Louis, un patient subit un test de compatibilite tissulaire avant une greffe renale. Expliquez pourquoi un donneur possedant un profil HLA different de celui du receveur entraine le rejet du greffon.",
+      "corrige_etapes": [
+        "1. Rappeler que le systeme HLA represente le CMH chez l'Homme, constituant la carte d'identite biologique de chaque individu.",
+        "2. Indiquer que les molecules du CMH du donneur sont etrangeres (Non-soi) pour le systeme immunitaire du receveur.",
+        "3. Conclure que les lymphocytes T du receveur reconnaissent ces molecules etrangeres et declenchent une reponse immunitaire cytotoxique entrainant la destruction du greffon."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Rolle compare des organes lymphoïdes",
+      "enonce": "A l'aide de vos connaissances, etablissez un tableau comparatif precis entre la moelle osseuse et les ganglions lymphatiques en precisant leur type, leur localisation et leur role fonctionnel.",
+      "corrige_etapes": [
+        "1. Caracteriser la moelle osseuse : organe lymphoïde primaire, situe dans les cavites osseuses, lieu de production de toutes les cellules sanguines et de maturation des LB.",
+        "2. Caracteriser les ganglions lymphatiques : organes lymphoïdes secondaires, repartis le long des vaisseaux lymphatiques, lieux de filtration de la lymphe et d'activation des lymphocytes par les antigenes.",
+        "3. Synthetiser sous forme de tableau ou de paragraphes structures mettant en evidence la complementarite entre production/maturation (primaire) et stockage/activation (secondaire)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Analyse de populations cellulaires immunitaires",
+      "enonce": "Au cours d'une fievre palustre observee dans un centre de sante a Thies, une analyse sanguine revele une augmentation marquee des monocytes et des lymphocytes. Decrivez le role de ces deux types cellulaires dans la defense immunitaire.",
+      "corrige_etapes": [
+        "1. Identifier les monocytes comme des precurseurs circulants des macrophages, acteurs majeurs de l'immunite innee par phagocytose et presentation antigenique.",
+        "2. Identifier les lymphocytes (B et T) comme les acteurs de l'immunite adaptative specifique (production d'anticorps et destruction cellulaire ciblee).",
+        "3. Expliquer la cooperation cellulaire : les macrophages phagocytent le parasite (Plasmodium) et presentent ses antigenes aux lymphocytes pour amorcer la reponse adaptative."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principal role des organes lymphoïdes primaires ?",
+      "options": [
+        "Filtrer la lymphe",
+        "Produire et maturer les lymphocytes",
+        "Stocker les anticorps circulants",
+        "Detruire les hematies vieillissantes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et la maturation des lymphocytes."
+    },
+    {
+      "question": "Où s'effectue la maturation des lymphocytes T ?",
+      "options": [
+        "Dans la rate",
+        "Dans la moelle osseuse",
+        "Dans le thymus",
+        "Dans les ganglions lymphatiques"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le thymus est l'organe lymphoïde central specialise dans la maturation des lymphocytes T."
+    },
+    {
+      "question": "Que signifient les initiales HLA ?",
+      "options": [
+        "Human Leukocyte Antigen",
+        "Hormone Lymphocytic Action",
+        "Human Lymphatic Association",
+        "Histocompatibility Lymphocyte Antibody"
+      ],
+      "correctIndex": 0,
+      "explanation": "HLA designe les antigenes leucocytaires humains, equivalents des molecules du CMH."
+    },
+    {
+      "question": "Quelle cellule exprime des molecules du CMH de classe II ?",
+      "options": [
+        "Les hematies",
+        "Toutes les cellules nuclees",
+        "Uniquement les cellules presentatrices d'antigenes",
+        "Les plaquettes sanguines"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les molecules du CMH II sont exclusives aux cellules presentatrices d'antigenes (CPA)."
+    },
+    {
+      "question": "Quelle est la cellule source de toutes les cellules sanguines ?",
+      "options": [
+        "Le lymphocyte B",
+        "La cellule souche hematopoietique",
+        "Le macrophage",
+        "Le thymocyte"
+      ],
+      "correctIndex": 1,
+      "explanation": "La cellule souche hematopoietique pluripotente situee dans la moelle osseuse donne naissance a toutes les lignees sanguines."
+    }
+  ],
+  "fiche_memo": [
+    "Le Soi moleculaire est defini par les glycoproteines du CMH (systeme HLA chez l'Homme).",
+    "Les molecules CMH I sont exprimees sur toutes les cellules nuclees ; les CMH II le sont sur les CPA.",
+    "Les organes lymphoïdes primaires (moelle osseuse, thymus) assurent la genese et la maturation des lymphocytes.",
+    "Les organes lymphoïdes secondaires (rate, ganglions, MALT) abritent la rencontre entre antigenes et lymphocytes.",
+    "La lignee myeloide produit les phagocytes et cellules dendritiques (immunite innee).",
+    "La lignee lymphoïde produit les lymphocytes B, T et cellules NK (immunite adaptative)."
+  ],
+  "lexique": [
+    {
+      "terme": "CMH",
+      "definition": "Complexe Majeur d'Histocompatibilite, ensemble de genes codant pour les glycoproteines de reconnaissance du Soi."
+    },
+    {
+      "terme": "HLA",
+      "definition": "Human Leukocyte Antigen, designation des molecules du CMH chez l'espece humaine."
+    },
+    {
+      "terme": "Antigene",
+      "definition": "Substance etrangere capable de declencher une reponse immunitaire specifique."
+    },
+    {
+      "terme": "Immunocompetence",
+      "definition": "Capacite d'un lymphocyte a reconnaitre un antigene specifique et a repondre."
+    },
+    {
+      "terme": "Phagocytose",
+      "definition": "Processus par lequel une cellule ingere et detruit des particules etrangeres ou des debris."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie du systeme immunitaire focalisee sur la reconnaissance du soi et du non-soi via le CMH, l'organisation anatomique des organes lymphoïdes centraux et peripheriques, et la diversite des cellules immunitaires."
+}

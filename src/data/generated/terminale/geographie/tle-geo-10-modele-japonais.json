@@ -1,0 +1,221 @@
+{
+  "id": "tle-geo-10-modele-japonais",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Le modèle économique japonais : puissance et défis",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer comment le Japon a surmonte l'exiguite montagnarde, les seismes et le manque de matieres premieres",
+    "Caracteriser le modele japonais (megalopole Tokyo-Osaka, keiretsu, robotique, kaizen)",
+    "Analyser les difficultes actuelles (vieillissement demographique, dette, concurrence chinoise et coreenne)"
+  ],
+  "prerequis": [
+    "Notions de base sur la puissance economique mondiale",
+    "Comprehension des mecanismes de l'industrialisation",
+    "Connaissance des dynamiques de la mondialisation"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le triomphe de l'organisation sur les contraintes naturelles et geographiques",
+      "explication_complete": [
+        "Le territoire japonais presente des defis majeurs caracterises par l'insularite, l'exiguite et le relief montagneux. Avec pres de 70 pour cent de terres montagneuses, les surfaces cultivables et constructibles sont extremement limitees. De plus, l'archipel se situe sur la ceinture de feu du Pacifique, l'exposant en permanence aux seismes, tsunamis et eruptions volcaniques.",
+        "Malgré ces handicaps structurels majeurs, le Japon a developpe une organisation spatiale et economique hautement performante. La population et les activites se concentrent principalement sur d'etroites plaines littorales, formant la megalopole japonaise, notamment l'axe Tokyo-Osaka.",
+        "Le manque chronique de matieres premieres sur le sol national a pousse l'economie japonaise a adopter une strategie axée sur l'importation de matieres premieres brutes, leur transformation a haute valeur ajoutee et l'exportation de produits industriels et technologiques. Cette adaptation permanente illustre la capacite de resilience de la societe nippone."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La contrainte geographique comme moteur d'innovation",
+          "contenu": "L'exiguite spatiale et l'insecurite sismique imposent une rigueur architecturale, une urbanisation verticale et souterraine ainsi qu'une optimisation extreme de chaque metre carre."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une contrainte naturelle en geographie",
+          "contenu": "Il convient de suivre une demarche en trois etapes : identifier la contrainte physique (relief, climat, risque), mesurer son impact direct sur les amenagements humains, et enfin demontrer la reponse technique ou economique apportee par la societe."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les piliers du modele economique et industriel japonais",
+      "explication_complete": [
+        "Le modele economique du Japon repose sur des structures originales et des methodes de management uniques au monde. Les keiretsu, puissants conglomerats financiers et industriels successeurs des anciens zaibatsu, assurent une synergie etroite entre banques, societes de commerce et entreprises de production.",
+        "A l'echelle microeconomique, l'organisation du travail est marquee par le systeme du kaizen (amelioration continue) et la methode du juste-a-temps. Ces pratiques visent l'excellence operationnelle, la reduction drastique des gaspillages et une qualite totale reconnue a l'echelle mondiale.",
+        "L'industrie japonaise s'appuie egalement sur une avancee technologique considerable, particulierement dans la robotique industrielle, l'automobile et l'electronique de pointe, consolidant ainsi sa position de grande puissance economique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le fonctionnement du systeme kaizen",
+          "contenu": "Dans une usine automobile, chaque employe, de l'ouvrier au cadre, est incite a proposer de petites ameliorations quotidiennes pour fluidifier la chaine de montage, reduire les defauts et ameliorer la securite."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les defis contemporains et les incertitudes de la puissance nippone",
+      "explication_complete": [
+        "Aujourd'hui, le Japon fait face a des defis structurels sans precedent qui menacent sa perennite economique. Le vieillissement demographique rapide et la baisse de la fecondite entrainent une diminution de la population active et une hausse des depenses sociales liees a la dependance des personnes agees.",
+        "Sur le plan macroeconomique, l'archipel supporte une dette publique colossale, depassant deux cents pour cent de son produit interieur brut, bien que financee principalement par l'epargne interne.",
+        "Enfin, la concurrence regionale exercee par la Chine et la Coree du Sud dans les secteurs technologiques et industriels grignote les parts de marche historiques des entreprises japonaises, obligeant le pays a se reinventer."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre dette exterieure et dette publique japonaise",
+          "contenu": "Bien que la dette publique du Japon soit la plus elevee des pays industrialises en proportion du PIB, elle est detenue a plus de quatre-vingt-dix pour cent par les epargnants et les institutions japonaises elles-memes, ce qui evite un risque immediat de faillite souveraine."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Caracterisation de l'espace industriel japonais",
+      "enonce": "Definissez le terme de megalopole applique au cas japonais et expliquez son role dans la centralisation economique du pays.",
+      "corrige_etapes": [
+        "Etape 1 : Donner la definition geographique d'une megalopole (vaste region urbanisee regroupant plusieurs grandes metropoles interconnectees).",
+        "Etape 2 : Localiser l'axe majeur au Japon (Tokyo-Kawasaki-Yokohama-Nagoya-Kyoto-Osaka-Kobe).",
+        "Etape 3 : Expliquer l'impact economique de cette concentration spatiale en termes d'infrastructures, d'emplois et de richesse produite."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les defis demographiques et leurs consequences economiques",
+      "enonce": "A partir de l'exemple du Japon, analysez les consequences du vieillissement de la population sur la croissance economique et proposez des pistes de solution que l'Etat pourrait envisager.",
+      "corrige_etapes": [
+        "Etape 1 : Presenter la situation demographique du Japon (baisse de la natalite, augmentation de l'esperance de vie, contraction de la population active).",
+        "Etape 2 : Analyser les consequences economiques (penurie de main-d'œuvre, baisse potentielle du PIB, pression fiscale accrue pour financer les retraites et la sante).",
+        "Etape 3 : Discuter des solutions envisageables (recours a la robotisation intensive, ouverture controversee a l'immigration de travail, politique active de soutien a la natalite)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie : Le modele japonais face aux mutations mondiales",
+      "enonce": "Dans une dissertation structuree, vous montrerez comment le Japon a su batir une puissance economique redoutable malgre ses contraintes initiales, avant d'examiner les fragilites qui menacent desormais son statut.",
+      "corrige_etapes": [
+        "Etape 1 : Rediger une introduction comprenant l'accroche, la definition des termes du sujet, la problematique centree sur la dualite entre puissance batie sur l'organisation et vulnerabilites actuelles, ainsi que l'annonce du plan.",
+        "Etape 2 : Developper la premiere partie sur la construction de la puissance (maitrise des contraintes naturelles, strategies industrielles des keiretsu, innovation technologique et kaizen).",
+        "Etape 3 : Rediger la seconde partie sur les defis contemporains (vieillissement demographique, dette publique, concurrence asiatique accrue).",
+        "Etape 4 : Conclure en resumant les arguments cles et en ouvrant sur la capacite d'adaptation du Japon dans le contexte geopolitique asiatique actuel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Comparaison economique regionale",
+      "enonce": "Comparez succinctement la strategie d'insertion dans la mondialisation du Japon avec celle d'un pays emergent d'Afrique de l'Ouest comme le Senegal.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier la nature de l'economie japonaise (economie de produits manufactures a haute valeur ajoutee, forte exportation technologique).",
+        "Etape 2 : Rappeler les caracteristiques de l'economie senegalaise (economie en transition, importance du secteur primaire, developpement des services et des infrastructures dans le cadre du Plan Senegal Emergent).",
+        "Etape 3 : Mettre en evidence la difference de niveau de developpement industriel et technologique tout en soulignant les defis communs de l'insertion internationale."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel terme designe les puissants conglomerats financiers et industriels japonais ?",
+      "options": [
+        "Chaebol",
+        "Keiretsu",
+        "Zaibatsu moderne",
+        "Trust"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les keiretsu sont les conglomerats d'entreprises et de banques qui structurent l'economie japonaise contemporaine."
+    },
+    {
+      "question": "Que signifie le concept de kaizen dans l'industrie japonaise ?",
+      "options": [
+        "La production de masse",
+        "L'amelioration continue",
+        "Le zero stock",
+        "La robotisation totale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kaizen est une philosophie de management fondee sur des ameliorations quotidiennes et continues portees par l'ensemble du personnel."
+    },
+    {
+      "question": "Quelle contrainte naturelle majeure le Japon affronte-t-il regulierement en raison de sa position geographique ?",
+      "options": [
+        "La secheresse prolongee",
+        "Les seismes et tsunamis",
+        "Les cyclones tropicaux permanents",
+        "L'aridite des sols"
+      ],
+      "correctIndex": 1,
+      "explanation": "Situe sur la ceinture de feu du Pacifique, le Japon est soumis a une forte activite sismique et volcanique."
+    },
+    {
+      "question": "Quel est le principal defi demographique du Japon moderne ?",
+      "options": [
+        "Une croissance demographique galopante",
+        "Un exode rural massif vers l'etranger",
+        "Un vieillissement rapide de la population et une baisse de la natalite",
+        "Une surpopulation insoutenable sur l'ensemble du territoire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Japon connait un declin demographique marque par le vieillissement accelere de sa population et un taux de fecondite tres bas."
+    },
+    {
+      "question": "Comment qualifie-t-on la grande concentration urbaine et industrielle s'étendant de Tokyo a Osaka ?",
+      "options": [
+        "Une conurbation mineure",
+        "La megalopole japonaise",
+        "Un desert blanc",
+        "Une megalopole transfrontaliere"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'axe Tokyo-Osaka constitue la megalopole japonaise, foyer majeur de concentration humaine et economique."
+    }
+  ],
+  "fiche_memo": [
+    "Le Japon possede un territoire insulaire exigus et montagneux, expose aux risques sismiques majeurs.",
+    "L'economie repose sur l'importation de matieres premieres et l'exportation de produits technologiques a haute valeur ajoutee.",
+    "Les keiretsu sont les conglomerats qui organisent la puissance productive et financiere du pays.",
+    "Le kaizen et le juste-a-temps symbolisent la rigueur et l'efficacite du management japonais.",
+    "Le vieillissement demographique et la dette publique representent les deux menaces majeures pour l'avenir de l'economie nippone.",
+    "La concurrence de la Chine et de la Coree du Sud redessine la hierarchie economique en Asie orientale."
+  ],
+  "lexique": [
+    {
+      "terme": "Keiretsu",
+      "definition": "Ensemble d'entreprises liees entre elles par des participations croissantes et des relations bancaires et commerciales etroites."
+    },
+    {
+      "terme": "Kaizen",
+      "definition": "Methode de gestion japonaise fondee sur l'amelioration continue et quotidienne des processus de production."
+    },
+    {
+      "terme": "Megalopole",
+      "definition": "Vaste region urbanisee regroupant plusieurs grandes metropoles et leurs zones d'influence contigues."
+    },
+    {
+      "terme": "Insularite",
+      "definition": "Condition d'un territoire entoure par la mer, influencant son isolement relatif et ses echanges exterieurs."
+    },
+    {
+      "terme": "Juste-a-temps",
+      "definition": "Methode de gestion de production visant a minimiser les stocks en produisant uniquement a la demande."
+    },
+    {
+      "terme": "Vieillissement demographique",
+      "definition": "Augmentation de la proportion des personnes agees au sein d'une population totale due a la baisse de la fecondite et a la hausse de l'esperance de vie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie du modele economique japonais, de sa capacite a surmonter les contraintes naturelles et structurelles jusqu'aux defis contemporains du vieillissement et de la concurrence asiatique."
+}

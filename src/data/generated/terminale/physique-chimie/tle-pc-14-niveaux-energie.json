@@ -1,0 +1,239 @@
+{
+  "id": "tle-pc-14-niveaux-energie",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Niveaux d’énergie de l’atome et spectres",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Interpréter un diagramme de niveaux d’énergie (état fondamental, états excités, état ionisé)",
+    "Calculer la longueur d’onde d’un photon émis ou absorbé lors d’une transition électronique",
+    "Expliquer l’origine des spectres de raies d’émission et d’absorption",
+    "Appliquer la relation de Planck-Einstein aux transitions électroniques de l'atome d'hydrogène"
+  ],
+  "prerequis": [
+    "Nature corpusculaire de la lumière et notion de photon",
+    "Relation de Planck-Einstein ($E = h \\nu = \\frac{hc}{\\lambda}$)",
+    "Unités d'énergie : conversion entre Joule (J) et électronvolt (eV)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Quantification de l'énergie atomique et modèle de Bohr",
+      "explication_complete": [
+        "La physique classique se révéla incapable d'expliquer la stabilité des atomes et l'existence de spectres de raies discrets. En effet, selon l'électromagnétisme classique, un électron en mouvement circulaire accéléré autour du noyau devrait rayonner de l'énergie en permanence et s'écraser sur le noyau en une fraction de seconde.",
+        "Pour résoudre cette impasse théorique, Niels Bohr posa en 1913 des postulats révolutionnaires, fondés sur l'idée de quantification. L'énergie d'un électron dans un atome ne peut prendre que des valeurs bien déterminées, appelées niveaux d'énergie. Ces niveaux sont caractérisés par un nombre entier $n$, appelé nombre quantique principal.",
+        "Dans le cas de l'atome d'hydrogène, l'énergie des niveaux est donnée par la relation théorique établie à partir du modèle de Bohr : $E_n = - \\frac{13.6}{n^2}$ (en eV), où $n \\ge 1$. Cette expression montre que les énergies sont négatives, ce qui traduit la liaison de l'électron au noyau, et qu'elles convergent vers zéro lorsque $n$ tend vers l'infini."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Niveaux d'énergie et états de l'atome",
+          "contenu": "L'état correspondant à $n = 1$ est appelé l'état fondamental ; c'est le niveau d'énergie le plus bas et le plus stable. Les états pour lesquels $n > 1$ sont dits états excités. Lorsque l'énergie de l'atome atteint ou dépasse $E_{\\infty} = 0\\text{ eV}$ ($n = cé$), l'électron est arraché du noyau : l'atome est ionisé."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de l'énergie d'ionisation de l'hydrogène",
+          "contenu": "Déterminer l'énergie minimale nécessaire pour ioniser un atome d'hydrogène initialement dans son état fondamental, en eV puis en Joules.",
+          "conclusion": "À l'état fondamental, $E_1 = -13{,}6\\text{ eV}$. L'état ionisé correspond à $E_{\\infty} = 0\\text{ eV}$. L'énergie d'ionisation est $\\Delta E = E_{\\infty} - E_1 = 0 - (-13{,}6) = +13{,}6\\text{ eV}$. En Joules : $E_{\\text{ion}} = 13{,}6 \\times 1{,}602 \\times 10^{-19} = 2{,}18 \\times 10^{-18}\\text{ J}$."
+        }
+      ],
+      "formules": [
+        "E_n = - \\frac{13{,}6}{n^2} \\text{ (en eV)}",
+        "E_{\\text{ion}} = E_{\\infty} - E_1 = 13{,}6\\text{ eV}"
+      ]
+    },
+    {
+      "titre": "2. Transitions électroniques et relation de Planck-Einstein",
+      "explication_complete": [
+        "Un atome isolé ne peut émettre ou absorber de l'énergie que par quanta, lors du passage d'un niveau d'énergie à un autre. C'est ce qu'on appelle une transition électronique.",
+        "Lorsqu'un atome passe d'un niveau d'énergie supérieur $E_p$ à un niveau d'énergie inférieur $E_n$ (avec $p > n$), il libère l'excès d'énergie sous forme d'un photon. Inversement, pour passer d'un niveau inférieur $E_n$ à un niveau supérieur $E_p$, l'atome doit absorber un photon d'énergie rigoureusement égale à la différence d'énergie entre ces deux niveaux.",
+        "La fréquence $\\nu$ et la longueur d'onde $\\lambda$ du photon échangé sont reliées à la variation d'énergie $\\Delta E$ par la relation de Planck-Einstein."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Condition de Bohr et fréquence du photon",
+          "contenu": "La variation d'énergie de l'atome lors d'une transition entre deux niveaux $E_p$ et $E_n$ est : $|E_p - E_n| = \\Delta E = h \\nu = \\frac{hc}{\\lambda}$, où $h = 6{,}626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$ est la constante de Planck et $c = 3{,}00 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$ est la célérité de la lumière dans le vide."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode pour calculer la longueur d'onde d'une transition",
+          "contenu": "1. Identifier les nombres quantiques $n$ et $p$ des deux niveaux concernés.\n2. Calculer $E_n$ et $E_p$ en Joules (en convertissant les eV si nécessaire par $1\\text{ eV} = 1{,}602 \\times 10^{-19}\\text{ J}$). \n3. Calculer $\\Delta E = |E_p - E_n|$.\n4. Isoler et calculer la longueur d'onde $\\lambda = \\frac{hc}{\\Delta E}$."
+        }
+      ],
+      "formules": [
+        "\\Delta E = |E_p - E_n| = \\frac{hc}{\\lambda}",
+        "\\lambda = \\frac{h \\cdot c}{|E_p - E_n|}"
+      ]
+    },
+    {
+      "titre": "3. Origine des spectres de raies d'émission et d'absorption",
+      "explication_complete": [
+        "Les niveaux d'énergie discrets de l'atome expliquent la nature discontinue des spectres atomiques, qu'ils soient d'émission ou d'absorption.",
+        "Un spectre d'émission est obtenu lorsque des atomes préalablement excités (par décharge électrique dans un tube à gaz ou par thermique) redescendent vers des niveaux d'énergie inférieurs. Chaque transition correspond à l'émission d'un photon de longueur d'onde bien précise, ce qui se traduit sur le spectre par une raie lumineuse colorée sur fond noir.",
+        "Un spectre d'absorption est obtenu lorsque de la lumière blanche traverse un gaz d'atomes dans leur état fondamental. Les atomes absorbent uniquement les photons dont l'énergie correspond exactement à une transition entre l'état fondamental (ou excité) et un état supérieur. Le spectre obtenu présente des raies noires (absences de lumière) sur le fond continu de la lumière blanche."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Correspondance des raies d'absorption et d'émission",
+          "contenu": "Les longueurs d'onde des raies d'absorption d'un élément chimique coïncident exactement avec un sous-ensemble des longueurs d'onde des raies d'émission de ce même élément, car les transitions impliquent les mêmes écarts d'énergie."
+        }
+      ],
+      "formules": [
+        "\\frac{1}{\\lambda} = R_H \\left( \\frac{1}{n^2} - \\frac{1}{p^2} \\right) \\text{ (Formule de Rydberg)}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul d'une longueur d'onde dans l'atome d'hydrogène",
+      "enonce": "Un atome d'hydrogène subit une désexcitation du niveau $p = 3$ vers le niveau $n = 2$ (transition appartenant à la série de Balmer). Calculer l'énergie du photon émis en électronvolts, puis déterminer sa longueur d'onde dans le vide en nanomètres.",
+      "corrige_etapes": [
+        "1. Rappel des énergies des niveaux : $E_3 = - \\frac{13{,}6}{3^2} = - \\frac{13{,}6}{9} \\approx -1{,}51\\text{ eV}$ et $E_2 = - \\frac{13{,}6}{2^2} = - \\frac{13{,}6}{4} = -3{,}40\\text{ eV}$.",
+        "2. Calcul de la variation d'énergie : $\\Delta E = E_3 - E_2 = -1{,}51 - (-3{,}40) = +1{,}89\\text{ eV}$.",
+        "3. Conversion en Joules : $\\Delta E = 1{,}89 \\times 1{,}602 \\times 10^{-19} = 3{,}028 \\times 10^{-19}\\text{ J}$.",
+        "4. Calcul de la longueur d'onde : $\\lambda = \\frac{hc}{\\Delta E} = \\frac{6{,}626 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{3{,}028 \\times 10^{-19}} \\approx 6{,}56 \\times 10^{-7}\\text{ m}$, soit $\\lambda = 656\\text{ nm}$ (raie rouge H-alpha)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Ionisation par collision électronique à Dakar",
+      "enonce": "Dans un laboratoire de physique à l'Université Cheikh Anta Diop de Dakar, on étudie un gaz d'hydrogène au repos dans son état fondamental. On bombarde ce gaz avec des électrons cinétiques. Quelle doit être la vitesse minimale des électrons incidents pour provoquer l'ionisation des atomes d'hydrogène ? On donne la masse de l'électron $m_e = 9{,}11 \\times 10^{-31}\\text{ kg}$.",
+      "corrige_etapes": [
+        "1. L'énergie minimale nécessaire pour ioniser l'atome d'hydrogène depuis son état fondamental est $E_{\\text{ion}} = 13{,}6\\text{ eV} = 2{,}178 \\times 10^{-18}\\text{ J}$.",
+        "2. Cette énergie est entièrement fournie par l'énergie cinétique $E_c$ de l'électron incident lors d'une collision inélastique totale : $E_c = \\frac{1}{2} m_e v^2 \\ge E_{\\text{ion}}$.",
+        "3. On exprime la vitesse minimale $v$ : $v = \\sqrt{\\frac{2 E_{\\text{ion}}}{m_e}} = \\sqrt{\\frac{2 \\times 2{,}178 \\times 10^{-18}}{9{,}11 \\times 10^{-31}}}$.",
+        "4. Application numérique : $v = \\sqrt{4{,}78 \\times 10^{12}} \\approx 2{,}19 \\times 10^6\\text{ m}\\cdot\\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'un spectre d'émission et séries spectrales",
+      "enonce": "Le diagramme simplifié des niveaux d'énergie de l'atome d'hydrogène comporte les quatre premiers niveaux : $E_1 = -13{,}6\\text{ eV}$, $E_2 = -3{,}40\\text{ eV}$, $E_3 = -1{,}51\\text{ eV}$ et $E_4 = -0{,}85\\text{ eV}$. 1. Représenter schématiquement ce diagramme en choisissant une échelle adaptée. 2. Un atome d'hydrogène est initialement dans l'état excité $n = 4$. Déterminer toutes les transitions possibles lors de son retour à l'état fondamental. 3. Calculer la longueur d'onde la plus courte émise au cours de ces transitions.",
+      "corrige_etapes": [
+        "1. Schéma du diagramme : lignes horizontales graduées en eV pour $n=1, 2, 3, 4$.",
+        "2. Les transitions possibles depuis $n=4$ sont : de $4 \\to 3$, $4 \\to 2$, $4 \\to 1$, ainsi que les cascades secondaires ($3 \\to 2$, $3 \\to 1$ et $2 \\to 1$).",
+        "3. La transition émettant le photon le plus énergétique (et donc de plus courte longueur d'onde) correspond au plus grand saut d'énergie, soit de $n=4$ à $n=1$.",
+        "4. Calcul : $\\Delta E = E_4 - E_1 = -0{,}85 - (-13{,}6) = 12{,}75\\text{ eV} = 2{,}043 \\times 10^{-18}\\text{ J}$.",
+        "5. Longueur d'onde : $\\lambda_{\\min} = \\frac{hc}{\\Delta E} = \\frac{6{,}626 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{2{,}043 \\times 10^{-18}} \\approx 9{,}73 \\times 10^{-8}\\text{ m} = 97{,}3\\text{ nm}$ (domaine des ultraviolet, série de Lyman)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Diagramme vertical des quatre premiers niveaux d'énergie de l'atome d'hydrogène avec flèches verticales représentant les transitions électroniques."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'état d'un atome d'hydrogène dont le nombre quantique principal est n = 1 ?",
+      "options": [
+        "Un état excité",
+        "L'état fondamental",
+        "L'état ionisé",
+        "Un état instable"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'état n = 1 correspond au niveau d'énergie le plus bas, appelé état fondamental."
+    },
+    {
+      "question": "Que se passe-t-il lorsqu'un atome absorbe un photon ?",
+      "options": [
+        "Il passe d'un niveau supérieur à un niveau inférieur",
+        "Il émet un autre photon de même énergie",
+        "Il passe d'un niveau inférieur à un niveau supérieur",
+        "Il perd un proton"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'absorption d'énergie permet à l'électron de s'éloigner du noyau et d'accéder à un niveau d'énergie plus élevé (état excité)."
+    },
+    {
+      "question": "Quelle est la valeur de l'énergie de l'état fondamental de l'atome d'hydrogène selon le modèle de Bohr ?",
+      "options": [
+        "0 eV",
+        "-13,6 eV",
+        "+13,6 eV",
+        "-3,4 eV"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'énergie du niveau fondamental est E1 = -13,6 eV."
+    },
+    {
+      "question": "À quoi correspond une énergie de 0 eV dans le diagramme de l'hydrogène ?",
+      "options": [
+        "À l'état fondamental",
+        "Au repos total de l'atome",
+        "À l'état d'ionisation (électron infiniment éloigné)",
+        "À une transition interdite"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par convention, l'énergie de l'électron libre au repos à l'infini est prise égale à 0 eV."
+    },
+    {
+      "question": "Un spectre d'absorption est caractérisé par :",
+      "options": [
+        "Des raies lumineuses colorées sur fond noir",
+        "Un fond continu sans aucune raie",
+        "Des raies noires sur fond continu",
+        "Un rayonnement thermique continu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le spectre d'absorption montre des radiations manquantes, matérialisées par des raies noires sur le fond continu de la lumière blanche."
+    },
+    {
+      "question": "Quelle relation exprime la conservation de l'énergie lors d'une émission photonique ?",
+      "options": [
+        "Ep - En = h / \\lambda",
+        "Ep - En = h c / \\lambda",
+        "Ep + En = h \\nu",
+        "En = h c \\lambda"
+      ],
+      "correctIndex": 1,
+      "explanation": "La différence d'énergie entre les deux niveaux s'exprime par Delta E = hc / \\lambda."
+    }
+  ],
+  "fiche_memo": [
+    "L'énergie des niveaux de l'atome d'hydrogène est quantifiée : E_n = -13,6 / n^2 (en eV).",
+    "L'état fondamental est le niveau n = 1 (le plus stable, E1 = -13,6 eV).",
+    "Les états excités correspondent à n > 1.",
+    "L'ionisation est atteinte lorsque l'énergie est supérieure ou égale à 0 eV.",
+    "La relation de Planck-Einstein relie la variation d'énergie à la fréquence : |\\Delta E| = h \\nu = hc / \\lambda.",
+    "Un spectre d'émission présente des raies colorées sur fond noir ; un spectre d'absorption présente des raies noires sur fond continu."
+  ],
+  "lexique": [
+    {
+      "terme": "Quantification",
+      "definition": "Caractéristique d'une grandeur physique qui ne peut prendre que des valeurs discrètes et bien déterminées."
+    },
+    {
+      "terme": "État fondamental",
+      "definition": "État quantique d'un système physique possédant la plus basse énergie possible."
+    },
+    {
+      "terme": "État excité",
+      "definition": "Tout état d'un système dont l'énergie est supérieure à celle de l'état fondamental."
+    },
+    {
+      "terme": "Ionisation",
+      "definition": "Action d'arracher un ou plusieurs électrons à un atome ou une molécule."
+    },
+    {
+      "terme": "Photon",
+      "definition": "Particule élémentaire constitutive de la lumière, transportant un quantum d'énergie proportionnel à sa fréquence."
+    },
+    {
+      "terme": "Spectre de raies",
+      "definition": "Spectre lumineux discontinu composé de raies distinctes correspondant à des longueurs d'onde précises."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Structure de la matière et spectres",
+  "resume_court": "Étude de la quantification de l'énergie dans l'atome d'hydrogène, des transitions électroniques et de leur traduction sous forme de spectres d'émission et d'absorption."
+}

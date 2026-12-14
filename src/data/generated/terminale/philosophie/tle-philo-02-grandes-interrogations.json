@@ -1,0 +1,221 @@
+{
+  "id": "tle-philo-02-grandes-interrogations",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Les grandes interrogations philosophiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Formuler les quatre questions fondamentales résumées par Emmanuel Kant",
+    "Relier chaque interrogation au domaine philosophique correspondant",
+    "Comprendre l'unité anthropologique du questionnement philosophique",
+    "Analyser la portée de la condition humaine à travers le questionnement"
+  ],
+  "prerequis": [
+    "Notion générale de philosophie",
+    "Distinction entre mythe, science et philosophie",
+    "Premières notions sur l'homme et la conscience"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les quatre questions kantiennes et leurs domaines philosophiques",
+      "explication_complete": [
+        "Dans sa Logique, Emmanuel Kant résume toute la tâche et l'ambition de la philosophie en quatre interrogations fondamentales : Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ? Qu'est-ce que l'homme ?",
+        "La première question, Que puis-je savoir ?, relève de la gnoséologie et de l'épistémologie. Elle intercepte les limites de l'entendement humain, la valeur de la connaissance scientifique et la distinction entre le phénomène et le noumène. Il s'agit de déterminer ce que l'esprit humain peut légitimement connaître sans sombrer dans le dogmatisme ou le scepticisme absolu.",
+        "La deuxième question, Que dois-je faire ?, introduit le domaine de l'éthique et de la morale. Elle pose la question de l'action juste, de la liberté et du devoir. L'homme n'est pas seulement un être contemplatif ; il est un agent moral qui doit orienter sa volonté selon des principes universels, comme l'exprime l'impératif catégorique kantien.",
+        "La troisième question, Que m'est-il permis d'espérer ?, explore la métaphysique et la religion. Elle touche aux aspirations ultimes de l'homme, au sens de l'histoire, à l'immortalité de l'âme et à l'existence de Dieu. Cette espérance n'est pas une simple illusion, mais un postulat de la raison pratique qui donne un horizon à l'effort moral.",
+        "Enfin, la quatrième question, Qu'est-ce que l'homme ?, englobe et synthétise les trois précédentes. Kant affirme explicitement que l'on pourrait tout ramener à cette anthropologie philosophique, car les trois premières questions se rapportent à la dernière."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La synthèse anthropologique de Kant",
+          "contenu": "Les quatre questions kantiennes ne sont pas juxtaposées : elles convergent vers l'unité de la subjectivité humaine, faisant de l'homme le carrefour de la connaissance, de l'action et de l'espérance."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application de la question morale",
+          "contenu": "Face à un dilemme éthique dans la vie publique ou professionnelle à Dakar, la question 'Que dois-je faire ?' exige de s'élever au-dessus de l'intérêt particulier pour agir selon une maxime universalisable."
+        }
+      ],
+      "formules": [
+        "Que puis-je savoir ? -> Épistémologie",
+        "Que dois-je faire ? -> Éthique",
+        "Que m'est-il permis d'espérer ? -> Métaphysique / Religion",
+        "Qu'est-ce que l'homme ? -> Anthropologie"
+      ]
+    },
+    {
+      "titre": "2. L'être humain comme être de question",
+      "explication_complete": [
+        "Contrairement à l'animal qui est rivé à son milieu immédiat et dont les instincts commandent l'existence sans contestation, l'homme se caractérise par sa capacité à suspendre l'évidence. C'est ce que les Grecs appelaient l'étonnement (thaumazein), point de départ de toute philosophie selon Platon et Aristote.",
+        "Être un être de question, c'est refuser l'immédiateté du monde. L'homme est cet être qui se sépare de soi et du monde pour se poser en face de lui-même. C'est cette distance critique qui fonde la conscience et la liberté. Poser des questions, c'est reconnaître son inachèvement fondamental.",
+        "Cette condition questionnante se manifeste dans toutes les sphères de la culture : l'art, la science, la politique et la religion. Chaque civilisation sénégalaise et africaine, à travers ses traditions orales, ses sagesses et ses mythes, a formulé ses propres réponses aux énigmes de la mort, du destin et de l'ordre social.",
+        "Ainsi, le questionnement philosophique n'est pas un luxe abstrait réservé à une élite érudite, mais l'expression même de la dignité humaine. Interroger, c'est exister consciemment."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une citation sur l'étonnement",
+          "contenu": "Pour disserter sur 'L'étonnement est l'origine de la philosophie', il faut montrer en quoi cet étonnement n'est pas de la simple curiosité, mais une rupture avec l'utilitaire et le dogmatisme."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent dans la dissertation",
+          "contenu": "Ne pas confondre 'poser des questions' au sens vulgaire (interroger quelqu'un pour obtenir une information) et le questionnement philosophique qui vise le sens ultime de l'existence."
+        }
+      ],
+      "formules": [
+        "Conscience + Distance critique = Questionnement philosophique"
+      ]
+    },
+    {
+      "titre": "3. L'unité et la diversité des interrogations philosophiques",
+      "explication_complete": [
+        "Bien que les questions philosophiques soient universelles et traversent l'histoire humaine depuis les Présocratiques jusqu'aux contemporains, leurs modalités d'expression varient selon les époques et les contextes culturels.",
+        "L'unité du questionnement tient à la permanence des invariants de la condition humaine : la finitude, la recherche de la vérité, le désir de justice et la conscience du temps. Qu'il s'agisse de Socrate sur l'agora d'Athènes ou d'un penseur africain contemporain s'interrogeant sur la mondialisation, la structure de la quête reste identique.",
+        "Cependant, la diversité historique et géographique enrichit la philosophie. Les traditions philosophiques négro-africaines, par exemple, ont souvent insisté sur l'ontologie de la force vitale et la relation communautaire (le 'nous' avant le 'je' cartésien), montrant que la question de l'homme ('Qu'est-ce que l'homme ?') reçoit des inflexions culturelles singulières sans perdre son universalité.",
+        "Cette dialectique entre l'universel et le particulier garantit que la philosophie demeure vivante, ancrée dans les réalités de son temps tout en visant l'intemporel."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Universalisme et enracinement",
+          "contenu": "La philosophie authentique articule toujours un enracinement culturel local et une prétention à la validité universelle."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des domaines kantiens",
+      "enonce": "Associez chacune des situations suivantes à la question kantienne correspondante : 1. Un étudiant de l'Université Cheikh Anta Diop s'interroge sur la validité des lois de la physique quantique. 2. Un citoyen se demande s'il doit corrompre un agent pour obtenir un document administratif à Thiès. 3. Un poète contemple le fleuve Sénégal au couchant et médite sur la destinée de l'âme.",
+      "corrige_etapes": [
+        "Analyser la nature de la situation 1 : Elle concerne la connaissance scientifique et la vérité, ce qui correspond à 'Que puis-je savoir ?'.",
+        "Analyser la situation 2 : Elle porte sur l'obligation morale, le bien et le mal, ce qui relève de 'Que dois-je faire ?'.",
+        "Analyser la situation 3 : Elle touche à l'espérance métaphysique et au sens de l'existence, ce qui correspond à 'Que m'est-il permis d'espérer ?'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'homme, un être insatisfait",
+      "enonce": "Expliquez la formule de Pascal selon laquelle 'l'homme passe l'homme'. En quoi cette disproportion entre l'homme et lui-même fonde-t-elle sa nature de question ?",
+      "corrige_etapes": [
+        "Définir la formule pascalienne : l'homme n'est jamais enfermé dans une nature achevée ou purement animale.",
+        "Montrer que cette insatisfaction perpétuelle le pousse à se dépasser et à s'interroger sur sa finitude et son infini.",
+        "Conclure que le questionnement philosophique naît précisément de cet écart indépassable entre ce que l'homme est et ce qu'il aspire à être."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Peut-on affirmer que la question 'Qu'est-ce que l'homme ?' résume à elle seule toute la philosophie ?",
+      "corrige_etapes": [
+        "Introduction : Poser le problème de l'anthropologie philosophique comme carrefour de toutes les interrogations, en citant Kant.",
+        "Première partie : Montrer que les questions de la connaissance, de l'éthique et de la métaphysique n'ont de sens que rapportées au sujet humain qui les formule.",
+        "Deuxième partie : Nuancer en montrant que la philosophie s'ouvre aussi sur l'altérité, la nature, la logique pure et l'absolu, qui excèdent la simple subjectivité humaine.",
+        "Synthèse / Conclusion : Établir que l'homme est bien le foyer central du questionnement, sans pour autant épuiser la totalité de l'être."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui est l'auteur de la formulation des quatre questions fondamentales de la philosophie ?",
+      "options": [
+        "René Descartes",
+        "Emmanuel Kant",
+        "Platon",
+        "Friedrich Nietzsche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emmanuel Kant résume la tâche de la philosophie dans sa 'Logique' à travers quatre questions fondamentales."
+    },
+    {
+      "question": "À quel domaine philosophique rattachera-t-on la question 'Que dois-je faire ?'",
+      "options": [
+        "L'épistémologie",
+        "L'esthétique",
+        "L'éthique et la morale",
+        "La logique formelle"
+      ],
+      "correctIndex": 2,
+      "explanation": "La question 'Que dois-je faire ?' interroge l'action juste, le devoir et la liberté, ce qui relève de l'éthique."
+    },
+    {
+      "question": "Quel concept grec désigne l'étonnement comme origine de la philosophie ?",
+      "options": [
+        "Logos",
+        "Thaumazein",
+        "Apatheia",
+        "Episteme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thaumazein désigne l'étonnement ou laW sainte stupeur face au monde qui pousse l'homme à philosopher."
+    },
+    {
+      "question": "Quelle question kantienne englobe toutes les autres selon l'auteur lui-même ?",
+      "options": [
+        "Que puis-je savoir ?",
+        "Que dois-je faire ?",
+        "Que m'est-il permis d'espérer ?",
+        "Qu'est-ce que l'homme ?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour Kant, l'anthropologie philosophique ('Qu'est-ce que l'homme ?') synthétise les trois autres interrogations."
+    },
+    {
+      "question": "Pourquoi l'animal ne se pose-t-il pas de questions philosophiques ?",
+      "options": [
+        "Il n'a pas de voix",
+        "Il est immédiatement rivé à son milieu et guidé par l'instinct",
+        "Il possède trop de connaissances",
+        "Il refuse de penser"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'animal vit dans l'immédiateté de son environnement naturel, contrairement à l'homme qui prend une distance critique."
+    }
+  ],
+  "fiche_memo": [
+    "Les quatre questions de Kant : Savoir, Agir, Espérer, Être humain.",
+    "La philosophie naît de l'étonnement (thaumazein).",
+    "L'homme est un être de rupture avec l'immédiateté animale.",
+    "L'anthropologie philosophique est le carrefour de toutes les disciplines.",
+    "Le questionnement philosophique articule universalité et enracinement culturel."
+  ],
+  "lexique": [
+    {
+      "terme": "Anthropologie philosophique",
+      "definition": "Branche de la philosophie qui s'interroge sur la nature, l'essence et la condition de l'homme."
+    },
+    {
+      "terme": "Épistémologie",
+      "definition": "Étude critique de la connaissance scientifique, de ses méthodes et de sa validité."
+    },
+    {
+      "terme": "Impératif catégorique",
+      "definition": "Principe moral kantien commandant d'agir selon une maxime qui puisse être universalisée."
+    },
+    {
+      "terme": "Thaumazein",
+      "definition": "Terme grec ancien désignant l'étonnement admiratif et perplexe, origine de la pensée philosophique."
+    },
+    {
+      "terme": "Finitude",
+      "definition": "Caractère de ce qui est limité, mortel et soumis aux conditions du temps et de l'espace."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie des quatre grandes questions kantiennes et de la nature de l'homme comme être de question."
+}

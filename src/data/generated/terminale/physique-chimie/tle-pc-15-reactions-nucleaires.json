@@ -1,0 +1,305 @@
+{
+  "id": "tle-pc-15-reactions-nucleaires",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Réactions nucléaires : radioactivité, fission et fusion",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Écrire l’équation d’une désintégration alpha, beta- ou beta+ en appliquant les lois de conservation de Soddy",
+    "Utiliser la loi de décroissance radioactive N(t) = N0*exp(-lambda*t) et définir la demi-vie t1/2",
+    "Calculer le défaut de masse, l’énergie de liaison et l’énergie libérée par une réaction nucléaire (fission ou fusion)"
+  ],
+  "prerequis": [
+    "Structure de l'atome et composition du noyau atomique (protons, neutrons, nucléons)",
+    "Notion d'isotope et symbolisme des nuclides ${}_{Z}^{A}\\text{X}$",
+    "Calculs d'ordre de grandeur et manipulation de la fonction exponentielle et logarithme népérien"
+  ],
+  "sections": [
+    {
+      "titre": "1. Stabilité et instabilité des noyaux : La radioactivité naturelle",
+      "explication_complete": [
+        "Le noyau atomique est constitué de nucléons, à savoir des protons (chargés positivement) et des neutrons (électriquement neutres). La cohésion de cet édifice dense est assurée par l'interaction forte, une force attractive de courte portée qui surmonte la répulsion électrostatique entre protons.",
+        "Cependant, certains noyaux possèdent un excès de protons, de neutrons ou d'énergie globale : ils sont dits instables ou radioactifs. Pour acquérir une configuration plus stable, ces noyaux subissent spontanément une désintégration radioactive, s'accompagnant de l'émission de particules et/ou d'un rayonnement électromagnétique de haute énergie.",
+        "La transformation radioactive est aléatoire, spontanée, inéluctable et totalement indépendante des conditions physico-chimiques extérieures (température, pression, état chimique).",
+        "Les lois de conservation de Soddy régissent toutes les réactions nucléaires. Au cours d'une désintégration, il y a conservation du nombre total de nucléons (nombre de masse $A$) et conservation de la charge électrique totale (nombre de charge $Z$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lois de conservation de Soddy",
+          "contenu": "Soit une réaction nucléaire symbolisée par : $${}_{Z_1}^{A_1}\\text{X}_1 + {}_{Z_2}^{A_2}\\text{X}_2 \\rightarrow {}_{Z_3}^{A_3}\\text{X}_3 + {}_{Z_4}^{A_4}\\text{X}_4$$ Les lois de conservation imposent : \\\\ 1. Conservation du nombre de masse : $A_1 + A_2 = A_3 + A_4$ \\\\ 2. Conservation du nombre de charge : $Z_1 + Z_2 = Z_3 + Z_4$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Désintégrations alpha, bêta moins et bêta plus",
+          "contenu": "1. La désintégration $\\alpha$ concerne les noyaux lourds excédentaires en nucléons : ${}_{Z}^{A}\\text{X} \\rightarrow {}_{Z-2}^{A-4}\\text{Y} + {}_{2}^{4}\\text{He}$. La particule alpha est un noyau d'hélium. \\\\ 2. La désintégration $\\beta^-$ concerne les noyaux riches en neutrons : ${}_{Z}^{A}\\text{X} \\rightarrow {}_{Z+1}^{A}\\text{Y} + {}_{-1}^{0}\\text{e} + {}_{0}^{0}\\bar{\\nu}_e$. Un neutron se transforme en proton. \\\\ 3. La désintégration $\\beta^+$ concerne les noyaux riches en protons : ${}_{Z}^{A}\\text{X} \\rightarrow {}_{Z-1}^{A}\\text{Y} + {}_{+1}^{0}\\text{e} + {}_{0}^{0}\\nu_e$. Un proton se transforme en neutron."
+        }
+      ],
+      "formules": [
+        "A_1 + A_2 = A_3 + A_4",
+        "Z_1 + Z_2 = Z_3 + Z_4"
+      ]
+    },
+    {
+      "titre": "2. Loi mathématique de la décroissance radioactive",
+      "explication_complete": [
+        "Considérons un échantillon contenant à l'instant initial $t = 0$ un nombre $N_0$ de noyaux radioactifs identiques. Au cours du temps, ces noyaux se désintègrent. Le nombre de noyaux restants $N(t)$ diminue.",
+        "La probabilité qu'un noyau se désintègre pendant un intervalle de temps dt est $\\lambda \\cdot dt$, où $\\lambda$ est la constante radioactive, caractéristique du nuclide considéré, exprimée en $\\text{s}^{-1}$.",
+        "L'équation différentielle régissant l'évolution du nombre de noyaux non désintégrés s'établit en écrivant que la variation du nombre de noyaux $\\text{d}N$ pendant $\\text{dt}$ est proportionnelle au nombre de noyaux présents : $\\frac{\\text{d}N}{\\text{dt}} = -\\lambda N(t)$.",
+        "La résolution de cette équation différentielle avec la condition initiale $N(0) = N_0$ conduit à la loi de décroissance exponentielle fondamentale.",
+        "On définit également la demi-vie radioactive $t_{1/2}$ comme la durée nécessaire pour que le nombre de noyaux radioactifs présents dans l'échantillon diminue de moitié par rapport à sa valeur initiale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi de décroissance et demi-vie",
+          "contenu": "1. Loi d'évolution temporelle : $N(t) = N_0 \\cdot e^{-\\lambda t}$ \\\\ 2. Activité radioactive $A(t) = -\\frac{\\text{d}N}{\\text{dt}} = \\lambda N(t) = A_0 \\cdot e^{-\\lambda t}$ (en Becquerels, Bq). \\\\ 3. Relation avec la demi-vie $t_{1/2}$ : $t_{1/2} = \\frac{\\ln(2)}{\\lambda} \\approx \\frac{0{,}693}{\\lambda}$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Détermination graphique ou analytique de t1/2",
+          "contenu": "Pour trouver graphiquement la demi-vie à partir de la courbe $N(t)$, on repère la valeur initiale $N_0$, on trace l'horizontale correspondant à $\\frac{N_0}{2}$, et on lit l'abscisse correspondante. Par le calcul, on pose $N(t_{1/2}) = \\frac{N_0}{2} = N_0 e^{-\\lambda t_{1/2}}$, ce qui donne $\\ln(2) = \\lambda t_{1/2}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Homogénéité des unités",
+          "contenu": "Veillez impérativement à exprimer le temps $t$ et la demi-vie $t_{1/2}$ dans la même unité, et la constante radioactive $\\lambda$ dans l'unité inverse correspondante (ex: si $t_{1/2}$ est en années, $\\lambda$ doit être en $\\text{ans}^{-1}$). Ne confondez pas l'activité $A(t)$ mesurée en Bq et le nombre de masse $A$."
+        }
+      ],
+      "formules": [
+        "N(t) = N_0 \\cdot e^{-\\lambda t}",
+        "A(t) = \\lambda \\cdot N(t)",
+        "t_{1/2} = \\frac{\\ln(2)}{\\lambda}"
+      ]
+    },
+    {
+      "titre": "3. Équivalence masse-énergie, défaut de masse et énergie de liaison",
+      "explication_complete": [
+        "Albert Einstein a établi en 1905 la relation d'équivalence entre la masse et l'énergie : toute variation de masse d'un système s'accompagne d'une variation d'énergie selon la formule universelle $\\Delta E = \\Delta m \\cdot c^2$.",
+        "La masse d'un noyau atomique ${}_{Z}^{A}\\text{X}$ de masse $m({}_{Z}^{A}\\text{X})$ est toujours strictement inférieure à la somme des masses des nucléons isolés qui le composent ($Z$ protons et $A-Z$ neutrons). Cette différence de masse est appelée défaut de masse $\\Delta m$.",
+        "$\\Delta m = \\left[ Z \\cdot m_p + (A-Z) \\cdot m_n \\right] - m({}_{Z}^{A}\\text{X})$. Ce défaut de masse correspond à l'énergie libérée lors de la formation du noyau à partir de ses nucléons isolés, ou inversement, à l'énergie qu'il faut fournir pour disloquer complètement le noyau en ses nucléons constitutifs : c'est l'énergie de liaison $E_l$.",
+        "Pour comparer la stabilité relative des noyaux entre eux, on utilise l'énergie de liaison par nucléon $\\xi = \\frac{E_l}{A}$. Plus cette grandeur est élevée, plus le noyau est stable. La courbe d'Aston (représentation de $-\\xi$ en fonction de $A$) montre que les noyaux les plus stables se situent autour de $A \\approx 60$ (fer et nickel)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Calcul du défaut de masse et de l'énergie de liaison",
+          "contenu": "- Défaut de masse : $\\Delta m = [Z \\cdot m_p + (A-Z) \\cdot m_n] - m(\\text{noyau})$ \\\\ - Énergie de liaison : $E_l = \\Delta m \\cdot c^2$ \\\\ - Unités usuelles : $m$ en kg ou en u (1 u $= 1{,}66054 \\times 10^{-27}\\text{ kg} \\leftrightarrow 931{,}5\\text{ MeV}/c^2$), $c$ en $\\text{m}\\cdot\\text{s}^{-1}$, $\\Delta E$ ou $E_l$ en Joules (J) ou en Megaélectronvolts (MeV)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul pour le noyau de Deutérium ${}_{1}^{2}\\text{H}$",
+          "contenu": "On donne $m_p = 1{,}00728\\text{ u}$, $m_n = 1{,}00866\\text{ u}$ et $m({}_{1}^{2}\\text{H}) = 2{,}01355\\text{ u}$. \\\\ $\\Delta m = [1 \\times 1{,}00728 + 1 \\times 1{,}00866] - 2{,}01355 = 2{,}01594 - 2{,}01355 = 0{,}00239\\text{ u}$. \\\\ $E_l = 0{,}00239 \\times 931{,}5 = 2{,}23\\text{ MeV}$."
+        }
+      ],
+      "formules": [
+        "\\Delta m = [Z \\cdot m_p + (A-Z) \\cdot m_n] - m(\\text{noyau})",
+        "E_l = \\Delta m \\cdot c^2",
+        "\\xi = \\frac{E_l}{A}"
+      ]
+    },
+    {
+      "titre": "4. Réactions nucléaires provoquées : Fission et fusion",
+      "explication_complete": [
+        "Les noyaux lourds très instables (comme l'uranium 235) ou les noyaux très légers (comme les isotopes de l'hydrogène) peuvent subir des réactions nucléaires provoquées libérant des quantités colossales d'énergie.",
+        "La fission nucléaire est une réaction provoquée au cours de laquelle un noyau lourd (fissile) éclate en deux noyaux plus légers sous l'impact d'un neutron lent. Cette réaction s'accompagne de l'émission de plusieurs neutrons et d'un dégagement d'énergie considérable. Si les neutrons libérés provoquent à leur tour d'autres fissions, on obtient une réaction en chaîne (utilisée dans les réacteurs nucléaires civils).",
+        "La fusion nucléaire est une réaction au cours de laquelle deux noyaux légers s'unissent pour former un noyau plus lourd. Cette réaction est la source d'énergie des étoiles (notamment du Soleil). Elle nécessite des températures extrêmes (plusieurs millions de kelvins) pour vaincre la répulsion électrostatique initiale entre les noyaux chargés positivement.",
+        "L'énergie libérée au cours d'une réaction nucléaire quelconque s'exprime par la relation : $\\Delta E = \\left| \\Delta m \\cdot c^2 \\right| = \\left[ m(\\text{produits}) - m(\\text{réactifs}) \\right] \\cdot c^2$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Bilan énergétique d'une réaction nucléaire",
+          "contenu": "Soit la réaction générale : $A + B \\rightarrow C + D$. L'énergie libérée $\\mathcal{E}$ par la réaction est positive et vaut : $\\mathcal{E} = \\Delta E = \\left[ \\sum m(\\text{réactifs}) - \\sum m(\\text{produits}) \\right] \\cdot c^2$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Signe de l'énergie libérée",
+          "contenu": "Une réaction nucléaire spontanée ou provoquée produisant de l'énergie (exothermique) s'effectue avec une diminution de la masse totale du système ($\\sum m_{\\text{produits}} < \\sum m_{\\text{réactifs}}$), de sorte que l'énergie libérée est positive."
+        }
+      ],
+      "formules": [
+        "\\mathcal{E} = \\left( \\sum m_{\\text{reactifs}} - \\sum m_{\\text{produits}} \\right) c^2"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Étude d'une désintégration du Radium",
+      "enonce": "Le radium 226 (${}_{88}^{226}\\text{Ra}$) est radioactif $\\alpha$ et se désintègre en radon ($\\text{Rn}$). 1. Écrire l'équation de cette désintégration en précisant les lois utilisées. 2. Calculer en MeV l'énergie libérée par la désintégration d'un noyau de radium. Données : $m({}_{88}^{226}\\text{Ra}) = 225{,}9771\\text{ u}$, $m({}_{86}^{222}\\text{Rn}) = 221{,}9703\\text{ u}$, $m({}_{2}^{4}\\text{He}) = 4{,}0015\\text{ u}$, $1\\text{ u} = 931{,}5\\text{ MeV}/c^2$.",
+      "corrige_etapes": [
+        "Étape 1 : Écriture de l'équation avec les lois de Soddy. ${}_{88}^{226}\\text{Ra} \\rightarrow {}_{86}^{222}\\text{Rn} + {}_{2}^{4}\\text{He}. On vérifie : $226 = 222 + 4$ et $88 = 86 + 2$.",
+        "Étape 2 : Calcul de la variation de masse : $\\Delta m = m({}_{86}^{222}\\text{Rn}) + m({}_{2}^{4}\\text{He}) - m({}_{88}^{226}\\text{Ra}) = 221{,}9703 + 4{,}0015 - 225{,}9771 = -0{,}0053\\text{ u}$.",
+        "Étape 3 : Calcul de l'énergie libérée $\\mathcal{E} = |\\Delta m| \\cdot c^2 = 0{,}0053 \\times 931{,}5 = 4{,}94\\text{ MeV}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Datation au carbone 14 dans un site archéologique à Saint-Louis",
+      "enonce": "Le carbone 14 (${}_{6}^{14}\\text{C}$) est radioactif $\\beta^-$ avec une demi-vie $t_{1/2} = 5730\\text{ ans}$. Un échantillon de bois fossile découvert lors de fouilles à Saint-Louis présente une activité massique de $A(t) = 6{,}25\\text{ Bq/g}$, tandis qu'un échantillon de bois vivant contemporain a une activité de référence $A_0 = 12{,}5\\text{ Bq/g}$. Déterminer l'âge de l'échantillon.",
+      "corrige_etapes": [
+        "Étape 1 : Exprimer la constante radioactive $\\lambda = \\frac{\\ln(2)}{t_{1/2}} = \\frac{0{,}693}{5730} = 1{,}21 \\times 10^{-4}\\text{ ans}^{-1}$.",
+        "Étape 2 : Utiliser la loi de décroissance de l'activité $A(t) = A_0 \\cdot e^{-\\lambda t}$, ce qui donne $\\frac{A(t)}{A_0} = e^{-\\lambda t}$.",
+        "Étape 3 : Appliquer le logarithme népérien : $\\ln\\left(\\frac{A(t)}{A_0}\\right) = -\\lambda t \\implies t = -\\frac{1}{\\lambda} \\ln\\left(\\frac{6{,}25}{12{,}5}\\right) = -\\frac{1}{1{,}21 \\times 10^{-4}} \\ln(0{,}5)$.",
+        "Étape 4 : Calcul final $t = \\frac{0{,}693}{1{,}21 \\times 10^{-4}} \\approx 5730\\text{ ans}$. L'échantillon date d'environ 5730 ans."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Stabilité du noyau et énergie de liaison par nucléon",
+      "enonce": "On souhaite comparer la stabilité du noyau de Carbone 12 (${}_{6}^{12}\\text{C}$) et du noyau de Fer 56 (${}_{26}^{56}\\text{Fe}$). Données : $m_p = 1{,}00728\\text{ u}$, $m_n = 1{,}00866\\text{ u}$, $m({}_{6}^{12}\\text{C}) = 11{,}9967\\text{ u}$, $m({}_{26}^{56}\\text{Fe}) = 55{,}9349\\text{ u}$, $1\\text{ u} = 931{,}5\\text{ MeV}/c^2$. 1. Calculer l'énergie de liaison par nucléon de chaque noyau. 2. En déduire quel est le noyau le plus stable.",
+      "corrige_etapes": [
+        "Étape 1 : Pour le carbone 12 : $\\Delta m_C = [6 \\times 1{,}00728 + 6 \\times 1{,}00866] - 11{,}9967 = 0{,}09894\\text{ u}$.",
+        "Étape 2 : Énergie de liaison du carbone : $E_{l}(C) = 0{,}09894 \\times 931{,}5 = 92{,}17\\text{ MeV}$. Énergie par nucléon $\\xi_C = \\frac{92{,}17}{12} = 7{,}68\\text{ MeV/nucléon}$.",
+        "Étape 3 : Pour le fer 56 : $\\Delta m_{Fe} = [26 \\times 1{,}00728 + 30 \\times 1{,}00866] - 55{,}9349 = 26{,}18928 + 30{,}2598 - 55{,}9349 = 0{,}51418\\text{ u}$.",
+        "Étape 4 : Énergie de liaison du fer : $E_{l}(Fe) = 0{,}51418 \\times 931{,}5 = 478{,}96\\text{ MeV}$. Énergie par nucléon $\\xi_{Fe} = \\frac{478{,}96}{56} = 8{,}55\\text{ MeV/nucléon}$.",
+        "Étape 5 : Conclusion : $\\xi_{Fe} > \\xi_C$, donc le noyau de fer 56 est plus stable que le noyau de carbone 12."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Bilan d'une réaction de fission de l'Uranium appliqué à la production d'énergie",
+      "enonce": "Dans une centrale nucléaire, un réacteur utilise la fission de l'uranium 235 induite par un neutron. L'une des réactions possibles est : ${}_{92}^{235}\\text{U} + {}_{0}^{1}\\text{n} \\rightarrow {}_{54}^{140}\\text{Xe} + {}_{38}^{94}\\text{Sr} + 2{}_{0}^{1}\\text{n}$. 1. Vérifier la conformité de cette équation avec les lois de Soddy. 2. Calculer en Joules l'énergie libérée par la fission d'un noyau d'uranium 235. 3. En déduire l'énergie libérée par la fission d'une masse $m_0 = 1\\text{ g}$ d'uranium 235. Données : $m({}_{92}^{235}\\text{U}) = 234{,}9935\\text{ u}$, $m({}_{54}^{140}\\text{Xe}) = 139{,}9216\\text{ u}$, $m({}_{38}^{94}\\text{Sr}) = 93{,}9063\\text{ u}$, $m_n = 1{,}0087\\text{ u}$, $1\\text{ u} = 1{,}66054 \\times 10^{-27}\\text{ kg}$, $c = 3{,}00 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$, nombre d'Avogadro $N_A = 6{,}02 \\times 10^{23}\\text{ mol}^{-1}$.",
+      "corrige_etapes": [
+        "Étape 1 : Vérification de Soddy. Masse : $235 + 1 = 140 + 94 + 2(1) = 236$. Charge : $92 + 0 = 54 + 38 + 2(0) = 92$. L'équation est correcte.",
+        "Étape 2 : Calcul de la variation de masse : $\\Delta m = m(\\text{produits}) - m(\\text{réactifs}) = [m(\\text{Xe}) + m(\\text{Sr}) + 2m_n] - [m(\\text{U}) + m_n] = 139{,}9216 + 93{,}9063 + 1{,}0087 - 234{,}9935 = -0{,}1569\\text{ u}$.",
+        "Étape 3 : Énergie libérée par un noyau : $\\mathcal{E}_1 = |\\Delta m| \\cdot c^2 = 0{,}1569 \\times 1{,}66054 \\times 10^{-27} \\times (3{,}00 \\times 10^8)^2 = 2{,}345 \\times 10^{-11}\\text{ J}$ (soit environ $146{,}5\\text{ MeV}$).",
+        "Étape 4 : Nombre de noyaux dans 1 g d'uranium : $N = \\frac{m_0}{M} \\cdot N_A = \\frac{1}{235} \\times 6{,}02 \\times 10^{23} = 2{,}562 \\times 10^{21}\\text{ noyaux}$.",
+        "Étape 5 : Énergie totale pour 1 g : $\\mathcal{E}_{tot} = N \\cdot \\mathcal{E}_1 = 2{,}562 \\times 10^{21} \\times 2{,}345 \\times 10^{-11} = 6{,}01 \\times 10^{10}\\text{ J}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelles lois sont impérativement vérifiées lors de toute réaction nucléaire ?",
+      "options": [
+        "La conservation de la température et de la pression",
+        "La conservation du nombre de masse A et du nombre de charge Z",
+        "La conservation de la masse exacte au gramme près",
+        "La conservation du nombre total d'électrons périphériques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les lois de conservation de Soddy imposent la conservation du nombre de masse A (nucléons) et du nombre de charge Z (protons)."
+    },
+    {
+      "question": "Quelle particule est émise lors d'une désintégration radioactive de type alpha ?",
+      "options": [
+        "Un électron ${}_{-1}^{0}\\text{e}",
+        "Un positron ${}_{+1}^{0}\\text{e}",
+        "Un noyau d'hélium ${}_{2}^{4}\\text{He}",
+        "Un photon gamma $\\gamma$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La particule alpha est un noyau d'hélium comportant 2 protons et 2 neutrons (${}_{2}^{4}\\text{He}$)."
+    },
+    {
+      "question": "Quelle est l'expression mathématique correcte de la loi de décroissance radioactive ?",
+      "options": [
+        "N(t) = N_0 \\cdot e^{\\lambda t}",
+        "N(t) = N_0 - \\lambda t",
+        "N(t) = N_0 \\cdot e^{-\\lambda t}",
+        "N(t) = \\frac{\\lambda}{N_0} \\cdot t"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le nombre de noyaux radioactifs diminue exponentiellement au cours du temps selon N(t) = N_0 * exp(-lambda*t)."
+    },
+    {
+      "question": "Comment définit-on la demi-vie radioactive t1/2 ?",
+      "options": [
+        "Le temps nécessaire pour que l'échantillon disparaisse totalement",
+        "Le temps au bout duquel le nombre de noyaux radioactifs est divisé par deux",
+        "La durée de vie moyenne d'un atome instable",
+        "Le temps nécessaire pour que l'activité devienne nulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, la demi-vie est la durée au bout de laquelle la moitié des noyaux radioactifs initiaux s'est désintégrée."
+    },
+    {
+      "question": "Quelle est la relation entre la constante radioactive lambda et la demi-vie t1/2 ?",
+      "options": [
+        "\\lambda = \\frac{t_{1/2}}{\\ln(2)}",
+        "\\lambda \\cdot t_{1/2} = 1",
+        "\\lambda = \\frac{\\ln(2)}{t_{1/2}}",
+        "\\lambda = t_{1/2} \\cdot \\ln(2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "En résolvant N(t_{1/2}) = N_0 / 2, on obtient directement lambda * t_{1/2} = ln(2), soit lambda = ln(2) / t_{1/2}."
+    },
+    {
+      "question": "Qu'appelle-t-on défaut de masse d'un noyau atomique ?",
+      "options": [
+        "La perte de masse due à l'évaporation des électrons",
+        "La différence entre la masse des nucléons isolés et la masse du noyau assemblé",
+        "La masse des neutrons non appariés dans le noyau",
+        "La différence entre la masse du noyau et la masse de l'atome entier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le défaut de masse correspond à la masse manquante équivalente à l'énergie de liaison qui assure la cohésion des nucléons."
+    },
+    {
+      "question": "Quelle est la nature d'une réaction de fusion nucléaire ?",
+      "options": [
+        "La cassure d'un noyau lourd en deux noyaux plus légers sous l'action d'un neutron",
+        "L'union de deux noyaux légers pour former un noyau plus lourd avec libération d'énergie",
+        "La transformation spontanée d'un proton en neutron par émission de positon",
+        "L'excitation thermique d'un atome par absorption d'un photon"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fusion regroupe deux noyaux légers (comme le deutérium et le tritium) pour former un noyau plus lourd en libérant de l'énergie."
+    }
+  ],
+  "fiche_memo": [
+    "Lois de Soddy : Conservation du nombre de masse A et du nombre de charge Z dans toute réaction nucléaire.",
+    "Désintégrations : Alpha (${}_{2}^{4}\\text{He}$), Bêta moins (${}_{-1}^{0}\\text{e}$ avec émission d'antineutrino), Bêta plus (${}_{+1}^{0}\\text{e}$ avec émission de neutrino).",
+    "Loi de décroissance : $N(t) = N_0 \\cdot e^{-\\lambda t}$ et $A(t) = A_0 \\cdot e^{-\\lambda t}$.",
+    "Demi-vie : $t_{1/2} = \\frac{\\ln(2)}{\\lambda} \\approx \\frac{0{,}693}{\\lambda}$.",
+    "Défaut de masse : $\\Delta m = [Z \\cdot m_p + (A-Z) \\cdot m_n] - m(\\text{noyau})$.",
+    "Énergie de liaison : $E_l = \\Delta m \\cdot c^2$ et énergie de liaison par nucléon $\\xi = \\frac{E_l}{A}$.",
+    "Bilan énergétique : $\\mathcal{E} = \\left| \\Delta m \\cdot c^2 \\right|$ avec $\\Delta m = \\sum m_{\\text{produits}} - \\sum m_{\\text{réactifs}}$."
+  ],
+  "lexique": [
+    {
+      "terme": "Radioactivité",
+      "definition": "Propriété physique par laquelle des noyaux atomiques instables se désintègrent spontanément en émettant des rayonnements."
+    },
+    {
+      "terme": "Constante radioactive",
+      "definition": "Grandeur positive, notée lambda, caractérisant la probabilité de désintégration par unité de temps d'un noyau radioactif."
+    },
+    {
+      "terme": "Demi-vie radioactive",
+      "definition": "Durée au bout de laquelle le nombre de noyaux radioactifs d'un échantillon initial est réduit de moitié."
+    },
+    {
+      "terme": "Défaut de masse",
+      "definition": "Différence positive entre la somme des masses des nucléons isolés composant un noyau et la masse de ce noyau."
+    },
+    {
+      "terme": "Énergie de liaison",
+      "definition": "Énergie qu'il faut fournir à un noyau au repos pour le disloquer complètement en ses nucléons isolés au repos."
+    },
+    {
+      "terme": "Fission nucléaire",
+      "definition": "Réaction nucléaire provoquée au cours de laquelle un noyau lourd éclate en deux noyaux plus légers sous l'impact d'un neutron."
+    },
+    {
+      "terme": "Fusion nucléaire",
+      "definition": "Réaction nucléaire au cours de laquelle deux noyaux légers s'associent pour former un noyau plus lourd en libérant de l'énergie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel"
+}

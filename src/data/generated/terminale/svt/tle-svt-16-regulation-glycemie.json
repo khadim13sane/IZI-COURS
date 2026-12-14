@@ -1,0 +1,255 @@
+{
+  "id": "tle-svt-16-regulation-glycemie",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 16,
+  "titre_chapitre": "La régulation de la glycémie",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir la glycémie et ses valeurs physiologiques chez l'Homme.",
+    "Identifier les organes effecteurs et les organes de stockage des glucides.",
+    "Expliquer l'action antagoniste des hormones pancréatiques dans le maintien de l'homéostasie glycémique.",
+    "Distinguer les mécanismes physiopathologiques du diabète de type 1 et du diabète de type 2."
+  ],
+  "prerequis": [
+    "Notions de digestion et d'absorption intestinale des glucides.",
+    "Structure et rôle général des hormones dans l'organisme.",
+    "Notion de milieu intérieur et d'homéostasie."
+  ],
+  "sections": [
+    {
+      "titre": "1. Constance de la glycémie et mise en évidence des organes effecteurs",
+      "explication_complete": [
+        "Chez l'être humain sain, la concentration de glucose dans le sang, appelée glycémie, est maintenue à une valeur moyenne remarquable autour de $1\\text{ g/L}$ (soit $5{,}5\\text{ mmol/L}$) à l'état de jeûne. Cette constance relative, ou homéostasie, est indispensable au bon fonctionnement des cellules de l'organisme, en particulier des neurones et des globules rouges qui consomment du glucose en permanence sans pouvoir le stocker.",
+        "Après un repas riche en glucides (un ndogou ou un repas de thiéboudienne par exemple), la glycémie augmente transitoirement pour atteindre $1{,}3\\text{ g/L}$ ou $1{,}4\\text{ g/L}$, avant de revenir à sa valeur basale en moins de deux heures chez un sujet sain. En période de jeûne prolongé ou lors d'un effort physique intense, la glycémie diminue légèrement mais ne chute jamais en dessous de $0{,}6\\text{ g/L}$, évitant ainsi l'hypoglycémie mortelle.",
+        "Le foie joue le rôle central de plaque tournante métabolique. Il stocke le glucose excédentaire sous forme de glycogène lors de l'hyperglycémie (glycogénogenèse) et libère du glucose dans le sang lors de l'hypoglycémie par hydrolyse du glycogène (glycogénolyse) ou par synthèse à partir de précurseurs non glucidiques (néoglucogenèse). Les muscles squelettiques constituent également une importante réserve de glycogène, mais ils ne peuvent l'utiliser que pour leur propre consommation car ils sont dépourvus de l'enzyme glucose-6-phosphatase."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Valeurs de référence de la glycémie",
+          "contenu": "À jeun, la glycémie normale chez l'humain est comprise entre $0{,}8\\text{ g/L}$ et $1{,}1\\text{ g/L}$ ($4{,}4$ à $6{,}1\\text{ mmol/L}$). Au-delà de $1{,}26\\text{ g/L}$ à jeun lors de deux contrôles distincts, on pose le diagnostic biologique d'une hyperglycémie chronique."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique sur le muscle",
+          "contenu": "Le glycogène musculaire ne contribue pas directement au maintien de la glycémie globale. Seul le foie possède l'enzyme nécessaire (glucose-6-phosphatase) pour transformer le glucose-6-phosphate en glucose libre exportable dans le sang."
+        }
+      ],
+      "formules": [
+        "\\text{Glycémie normale à jeun} \\approx 1\\text{ g/L} \\quad (5{,}5\\text{ mmol/L})"
+      ]
+    },
+    {
+      "titre": "2. Le pancréas, glande endocrine clé de la régulation glycémique",
+      "explication_complete": [
+        "Le pancréas est une glande amphocrine : il possède une fonction exocrine (sécrétion du suc pancréatique riche en enzymes digestives) et une fonction endocrine assurée par des amas de cellules spécialisées disséminés dans le tissu exocrine, appelés îlots de Langerhans.",
+        "Les îlots de Langerhans renferment principalement deux types cellulaires sécréteurs d'hormones aux effets opposés : les cellules $\\beta$ (bêta), situées au centre de l'îlot, qui sécrètent l'insuline, et les cellules $\\alpha$ (alpha), situées en périphérie, qui sécrètent le glucagon. L'insuline est la seule hormone hypoglycémiante de l'organisme, tandis que le glucagon est une hormone hyperglycémiante.",
+        "La libération de ces hormones s'effectue directement dans le sang en réponse à une variation de la glycémie. Le pancréas joue ainsi à la fois le rôle de capteur (détecteur du stimulus glycémique) et de centre intégrateur-effecteur hormonal pour rétablir la valeur de consigne."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Identifier le rôle d'une hormone pancréatique",
+          "contenu": "Pour démontrer l'action d'une hormone, on réalise des expériences de pancréatectomie (ablation du pancréas) qui provoquent un diabète grave, suivies de greffes de pancréas ou d'injections d'extraits pancréatiques qui normalisent la glycémie."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une perfusion de glucose",
+          "contenu": "Une perfusion intraveineuse de glucose chez un animal entraîne une augmentation immédiate de la sécrétion d'insuline par les cellules $\\beta$ des îlots de Langerhans, concomitante à une chute de la sécrétion de glucagon par les cellules $\\alpha$.",
+          "conclusion": "Le pancréas ajuste en temps réel le ratio insuline/glucagon en fonction de la glycémie."
+        }
+      ],
+      "formules": [
+        "\\text{Stimulus Hyperglycémie} \\implies \\text{Sécrétion d'insuline} \\implies \\text{Baisse de la glycémie}",
+        "\\text{Stimulus Hypoglycémie} \\implies \\text{Sécrétion de glucagon} \\implies \\text{Hausse de la glycémie}"
+      ]
+    },
+    {
+      "titre": "3. Mécanismes d'action hormonale et physiopathologie du diabète",
+      "explication_complete": [
+        "L'insuline se lie à des récepteurs spécifiques membranaires (récepteurs à activité tyrosine kinase) situés sur ses cellules cibles (foie, muscles, tissu adipeux). Cette fixation déclenche une cascade de phosphorylations intracellulaires qui stimule la translocation des transporteurs de glucose de type GLUT4 vers la membrane plasmique, favorisant l'entrée massive du glucose dans les cellules et son stockage sous forme de glycogène ou de triglycérides.",
+        "À l'inverse, le glucagon se fixe sur des récepteurs membranaires couplés aux protéines G des hépatocytes, activant l'adénylate cyclase et l'AMP cyclique, ce qui conduit à l'activation des enzymes de la glycogénolyse et de la néoglucogenèse.",
+        "Le dysfonctionnement de ce système de régulation conduit au diabète sucré. Le diabète de type 1 (DT1), ou diabète insulino-dépendant, résulte d'une destruction auto-immune des cellules $\\beta$ du pancréas, conduisant à une carence totale en insuline. Le diabète de type 2 (DT2), ou diabète non insulino-dépendant, associe une insulinorésistance des cellules cibles et un déficit progressif de l'insulinosécrétion, souvent favorisé par la sédentarité et la surcharge pondérale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Comparaison DT1 et DT2",
+          "contenu": "Le DT1 apparaît généralement chez le sujet jeune, s'accompagne d'une isémie pancréatique et nécessite des injections quotidiennes d'insuline. Le DT2 survient plutôt chez l'adulte de plus de 40 ans, est lié à l'hygiène de vie et se traite d'abord par des mesures hygiéno-diététiques et des antidiabétiques oraux."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Signes cliniques cardinaux du diabète non contrôlé",
+          "contenu": "La triade classique du diabète comprend la polyurie (urines abondantes), la polydipsie (soif intense) et la polyphagie (faim excessive) associée à un amaigrissement rapide en cas de DT1."
+        }
+      ],
+      "formules": [
+        "\\text{Glycosurie} > 0 \\implies \\text{Dépassement du seuil rénal de réabsorption du glucose } (\\approx 1{,}8\\text{ g/L})"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'une courbe de glycémie après ingestion de glucose",
+      "enonce": "Un patient subit un test hyperglycémie provoquée par voie orale (HGPO) à Dakar. On mesure sa glycémie à intervalles réguliers : à t = 0 min (1,0 g/L), t = 30 min (1,6 g/L), t = 60 min (1,3 g/L), t = 90 min (1,1 g/L) et t = 120 min (1,0 g/L). Tracez l'allure de la courbe et expliquez l'évolution des taux hormonaux entre t = 0 et t = 30 min.",
+      "corrige_etapes": [
+        "Entre t = 0 et t = 30 min, l'ingestion massive de glucose provoque une augmentation rapide de la glycémie dans le sang veineux, passant de 1,0 g/L à 1,6 g/L.",
+        "Cette hyperglycémie transitoire est détectée par les cellules bêta des îlots de Langerhans du pancréas.",
+        "En réponse, le pancréas sécrète massivement de l'insuline dans le sang tandis que la sécrétion de glucagon est inhibée.",
+        "L'insuline favorise l'entrée du glucose dans les cellules musculaires, hépatiques et adipeuses, amorçant ainsi le retour à la valeur de consigne."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe montrant l'évolution de la glycémie en fonction du temps avec un pic à 30 minutes suivi d'un retour à la normale à 120 minutes."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rôle du foie dans le stockage du glucose",
+      "enonce": "Dans un laboratoire de physiologie à Saint-Louis, on perfuse du glucose radioactif à un chien. On observe que quelques minutes plus tard, le glycogène hépatique présente une forte radioactivité. Déduisez la transformation chimique subie par le glucose dans le foie et nommez la voie métabolique correspondante.",
+      "corrige_etapes": [
+        "Le glucose absorbé par les hépatocytes est phosphorylé en glucose-6-phosphate.",
+        "Il subit ensuite une polymérisation pour former du glycogène.",
+        "Cette voie métabolique de mise en réserve est la glycogénogenèse.",
+        "Elle est stimulée directement par l'insuline sécrétée lors de l'hyperglycémie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Expérience historique de pancréatectomie chez le chien",
+      "enonce": "À Thiès, un élève étudie les résultats d'expériences historiques. On pratique l'ablation totale du pancréas chez un chien nourri normalement. Résultat : on constate une hyperglycémie permanente (2,8 g/L) et la présence de glucose dans les urines (glycosurie). Si on greffe un fragment de pancréas sous la peau du même animal, la glycémie revient à la normale. Interprétez ces résultats.",
+      "corrige_etapes": [
+        "L'ablation totale du pancréas entraîne un diabète grave caractérisé par une hyperglycémie et une glycosurie, ce qui prouve que le pancréas exerce normalement un contrôle hypoglycémiant.",
+        "Le fait que la greffe sous-cutanée (donc sans connexion canalaire avec le tube digestif) rétablisse la glycémie normale démontre que cette action s'exerce par voie hormonale (endocrine) et non par voie digestive (exocrine).",
+        "Le pancréas libère ses hormones régulatrices directement dans le milieu intérieur (le sang)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Diagnostic différentiel du diabète de type 1 et de type 2",
+      "enonce": "Deux patients se présentent dans un centre de santé à Ziguinchor. Le patient A, âgé de 14 ans, présente un amaigrissement rapide, une polydipsie et une glycémie à jeun de 2,5 g/L avec présence de corps cétoniques dans les urines. Le patient B, âgé de 55 ans, présente une obésité modérée, une fatigue chronique et une glycémie à jeun de 1,5 g/L sans cétonurie. Identifiez pour chaque patient le type de diabète en justifiant à partir des critères cliniques et biologiques.",
+      "corrige_etapes": [
+        "Patient A : Sujet jeune, amaigrissement rapide, cétonurie et hyperglycémie marquée. Il s'agit d'un diabète de type 1 (insulinodépendant) dû à une destruction auto-immune des cellules bêta entraînant une carence totale en insuline et un catabolisme des graisses (corps cétoniques).",
+        "Patient B : Adulte d'âge mûr, surpoids, absence de cétonurie et hyperglycémie modérée. Il s'agit d'un diabète de type 2 (non insulinodépendant) lié à une insulinorésistance des cellules cibles associée à un épuisement relatif de l'insulinosécrétion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la valeur moyenne de la glycémie normale à jeun chez l'être humain ?",
+      "options": [
+        "0,2 g/L",
+        "1,0 g/L",
+        "2,5 g/L",
+        "5,0 g/L"
+      ],
+      "correctIndex": 1,
+      "explanation": "La valeur de référence de la glycémie à jeun est d'environ 1 g/L (soit 5,5 mmol/L)."
+    },
+    {
+      "question": "Où sont sécrétées l'insuline et le glucagon ?",
+      "options": [
+        "Dans les acini pancréatiques",
+        "Dans le canal de Wirsung",
+        "Dans les îlots de Langerhans",
+        "Dans la veine porte hépatique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les cellules endocrines du pancréas sont regroupées au sein des îlots de Langerhans."
+    },
+    {
+      "question": "Quel est le rôle principal de l'insuline ?",
+      "options": [
+        "Augmenter la glycémie par glycogénolyse",
+        "Diminiger la glycémie en favorisant le stockage du glucose",
+        "Stimuler la néoglucogenèse hépatique",
+        "Détruire le glucose dans le sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'insuline est la seule hormone hypoglycémiante de l'organisme, elle stimule l'entrée du glucose dans les cellules et sa mise en réserve."
+    },
+    {
+      "question": "Quelle hormone est sécrétée par les cellules alpha du pancréas ?",
+      "options": [
+        "L'insuline",
+        "Le glucagon",
+        "L'adrénaline",
+        "Le cortisol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules alpha sécrètent le glucagon, hormone hyperglycémiante."
+    },
+    {
+      "question": "Qu'appelle-t-on glycogénolyse ?",
+      "options": [
+        "La synthèse du glycogène à partir du glucose",
+        "L'hydrolyse du glycogène en glucose",
+        "La synthèse du glucose à partir des lipides",
+        "La destruction du glucose dans les muscles"
+      ],
+      "correctIndex": 1,
+      "explanation": "La glycogénolyse est la libération de glucose par hydrolyse des réserves de glycogène hépatique."
+    },
+    {
+      "question": "Quel critère distingue principalement le diabète de type 1 du diabète de type 2 ?",
+      "options": [
+        "La présence de glucose dans le sang",
+        "L'origine auto-immune et la carence totale en insuline pour le type 1",
+        "L'âge d'apparition toujours supérieur à 80 ans pour le type 2",
+        "L'absence totale de traitement pour le type 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le DT1 est une maladie auto-immune avec destruction des cellules bêta, contrairement au DT2 caractérisé par l'insulinorésistance."
+    }
+  ],
+  "fiche_memo": [
+    "La glycémie normale à jeun est maintenue autour de 1 g/L chez le sujet sain.",
+    "Le pancréas est une glande amphocrine dont la partie endocrine (îlots de Langerhans) régule la glycémie.",
+    "L'insuline (cellules bêta) est l'unique hormone hypoglycémiante de l'organisme.",
+    "Le glucagon (cellules alpha) est une hormone hyperglycémiante agissant principalement sur le foie.",
+    "Le foie est l'organe régulateur central : il stocke le glucose sous forme de glycogène et le libère en cas de besoin.",
+    "Le diabète de type 1 est insulino-dépendant (carence en insuline), tandis que le diabète de type 2 est lié à une insulinorésistance."
+  ],
+  "lexique": [
+    {
+      "terme": "Glycémie",
+      "definition": "Taux de glucose contenu dans le sang, exprimé en g/L ou en mmol/L."
+    },
+    {
+      "terme": "Insuline",
+      "definition": "Hormone hypoglycémiante sécrétée par les cellules bêta des îlots de Langerhans du pancréas."
+    },
+    {
+      "terme": "Glucagon",
+      "definition": "Hormone hyperglycémiante sécrétée par les cellules alpha des îlots de Langerhans."
+    },
+    {
+      "terme": "Glycogénogenèse",
+      "definition": "Processus de synthèse et de stockage du glycogène à partir du glucose dans le foie et les muscles."
+    },
+    {
+      "terme": "Glycogénolyse",
+      "definition": "Réaction d'hydrolyse du glycogène libérant des molécules de glucose dans le sang."
+    },
+    {
+      "terme": "Insulinorésistance",
+      "definition": "Diminution de la sensibilité des cellules cibles à l'action biologique de l'insuline, caractéristique du diabète de type 2."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre aborde les mécanismes physiologiques du maintien de la constance de la glycémie autour de 1 g/L, le rôle central du foie et du pancréas endocrine (insuline et glucagon), ainsi que l'étude comparative des diabètes de type 1 et 2."
+}

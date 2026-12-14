@@ -1,0 +1,254 @@
+{
+  "id": "tle-pc-05-champs-magnetiques",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Généralités sur les champs magnétiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les caractéristiques du vecteur champ magnétique \\vec{B} (direction, sens, valeur en tesla)",
+    "Déterminer le sens de \\vec{B} par la règle de la main droite ou du bonhomme d'Ampère",
+    "Calculer le champ magnétique à l'intérieur d'un solénoïde long"
+  ],
+  "prerequis": [
+    "Notion de champ vectoriel",
+    "Intensité du courant électrique",
+    "Propriétés des aimants permanents"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le vecteur champ magnétique et notions de spectres",
+      "explication_complete": [
+        "Un champ magnétique règne dans une région de l'espace lorsqu'une aiguille aimantée, placée en un point de cette région, y subit une orientation privilégiée. On associe à ce champ magnétique un vecteur noté \\vec{B}, appelé vecteur champ magnétique, exprimé en teslas (T).",
+        "En tout point de l'espace, le vecteur \\vec{B} possède des caractéristiques bien définies : sa direction est celle de l'axe de l'aiguille aimantée en équilibre (le pôle N indique le sens), son sens va du pôle sud au pôle nord de l'aiguille, et sa valeur (ou intensité) se mesure en tesla (T).",
+        "Les lignes de champ magnétique sont des courbes orientées dont la tangente en tout point donne la direction du vecteur \\vec{B}. Le sens des lignes de champ est celui de \\vec{B}. Le spectre magnétique d'un aimant est l'ensemble des lignes de champ rendues visibles par l'utilisation de limaille de fer."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Caractéristiques du vecteur champ magnétique",
+          "contenu": "En un point M, le vecteur champ magnétique \\vec{B} a pour direction celle de l'axe d'une petite aiguille aimantée en équilibre, pour sens celui allant du pôle S au pôle N de l'aiguille, et pour norme B exprimée en teslas (T)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Unités et sous-multiples",
+          "contenu": "L'unité légale du champ magnétique est le tesla (T). En laboratoire, on utilise souvent le millitesla (mT) tel que $1\\text{ mT} = 10^{-3}\\text{ T}$, ou le gauss (G) avec $1\\text{ G} = 10^{-4}\\text{ T}$."
+        }
+      ],
+      "formules": [
+        "\\vec{B}",
+        "1\\text{ T} = 1\\text{ N}\\cdot\\text{A}^{-1}\\cdot\\text{m}^{-1}"
+      ]
+    },
+    {
+      "titre": "2. Champ magnétique créé par les courants électriques",
+      "explication_complete": [
+        "Hans Christian Ørsted a découvert en 1820 qu'un courant électrique traversant un fil conducteur crée un champ magnétique dans son voisinage. Cette mise en évidence a unifié l'électricité et le magnétisme.",
+        "Pour un fil infini rectiligne parcouru par un courant d'intensité I, les lignes de champ sont des cercles concentriques centrés sur le fil et situés dans des plans perpendiculaires à celui-ci. La valeur du champ magnétique à une distance r du fil est donnée par la loi de Biot et Savart simplifiée.",
+        "Le sens du vecteur \\vec{B} se détermine par des règles pratiques mémotechniques telles que la règle du bonhomme d'Ampère ou la règle de la main droite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règle du bonhomme d'Ampère",
+          "contenu": "Un observateur allongé sur le fil, le courant entrant par ses pieds et sortant par sa tête, regarde le point M. Le champ magnétique \\vec{B} sort par sa main gauche."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Détermination du sens de \\vec{B} (Main droite)",
+          "contenu": "Le pouce de la main droite pointe dans le sens du courant I. Les doigts repliés indiquent le sens des lignes du champ magnétique \\vec{B} autour du conducteur."
+        }
+      ],
+      "formules": [
+        "B = \\frac{\\mu_0 \\cdot I}{2 \\pi r}",
+        "\\mu_0 = 4\\pi \\times 10^{-7} \\text{ S.I.}"
+      ]
+    },
+    {
+      "titre": "3. Champ magnétique à l'intérieur d'un solénoïde long",
+      "explication_complete": [
+        "Un solénoïde est un fil conducteur enroulé en hélice serrée, constituant une bobine longue. Lorsqu'il est parcouru par un courant d'intensité I, il crée à son intérieur un champ magnétique quasi uniforme.",
+        "À l'intérieur d'un solénoïde long, les lignes de champ sont des droites parallèles à l'axe du solénoïde, équidistantes. Le champ magnétique y est homogène.",
+        "La valeur du champ magnétique \\vec{B} au centre d'un solénoïde long dépend du nombre total de spires N, de la longueur l du solénoïde, et de l'intensité du courant I."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression du champ dans un solénoïde",
+          "contenu": "La norme du champ magnétique à l'intérieur d'un solénoïde long est : $$B = \\mu_0 \\cdot n \\cdot I = \\mu_0 \\cdot \\frac{N}{l} \\cdot I$$ où n est le nombre de spires par unité de longueur (en $\\text{m}^{-1}$), N le nombre total de spires, l la longueur en mètres, et I l'intensité en ampères."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du champ dans une bobine à Dakar",
+          "contenu": "Soit un solénoïde de longueur $l = 0,5\\text{ m}$ comportant $N = 500$ spires, parcouru par un courant $I = 2,0\\text{ A}$. Calculer B. On a $n = \\frac{500}{0,5} = 1000\\text{ spires/m}$. Donc $B = 4\\pi \\times 10^{-7} \\times 1000 \\times 2,0 = 2,51 \\times 10^{-3}\\text{ T} = 2,51\\text{ mT}$."
+        }
+      ],
+      "formules": [
+        "B = \\mu_0 n I",
+        "n = \\frac{N}{l}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Champ créé par un fil rectiligne à Saint-Louis",
+      "enonce": "Un câble aérien de transport d'énergie traverse la ville de Saint-Louis et est parcouru par un courant continu d'intensité I = 50 A. Déterminer la valeur du champ magnétique créé par ce fil à une distance r = 10 cm du conducteur.",
+      "corrige_etapes": [
+        "Rappel de la formule du champ créé par un fil rectiligne : $B = \\frac{\\mu_0 I}{2\\pi r}$.",
+        "Conversion des grandeurs dans le système international : $r = 10\\text{ cm} = 0,1\\text{ m}$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ S.I.}$, $I = 50\\text{ A}$.",
+        "Application numérique : $B = \\frac{4\\pi \\times 10^{-7} \\times 50}{2\\pi \\times 0,1}$.",
+        "Simplification : $B = \\frac{2 \\times 10^{-6} \\times 50}{0,1} = \\frac{10^{-4}}{0,1} = 10^{-3}\\text{ T}$.",
+        "Conclusion : $B = 1\\text{ mT}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Bobine de laboratoire à Thiès",
+      "enonce": "Dans un laboratoire de physique à Thiès, on dispose d'un solénoïde de longueur 40 cm comportant 800 spires. Le solénoïde est alimenté sous un courant d'intensité I = 1,5 A. Calculer le champ magnétique au cœur de ce solénoïde.",
+      "corrige_etapes": [
+        "Identifier la formule du solénoïde : $B = \\mu_0 \\frac{N}{l} I$.",
+        "Calculer la densité de spires n : $n = \\frac{800}{0,4} = 2000\\text{ spires/m}$.",
+        "Calculer la valeur de B : $B = 4\\pi \\times 10^{-7} \\times 2000 \\times 1,5$.",
+        "Résultat final : $B = 4\\pi \\times 3 \times 10^{-3} = 12\\pi \\times 10^{-3} \\approx 3,77 \\times 10^{-3}\\text{ T}$ (soit 3,77 mT)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Superposition de champs magnétiques",
+      "enonce": "Deux longs fils rectilignes et parallèles, distants de d = 20 cm, sont parcourus par des courants de même sens d'intensités $I_1 = 10\\text{ A}$ et $I_2 = 20\\text{ A}$. Déterminer l'ensemble des points où le champ magnétique total est nul.",
+      "corrige_etapes": [
+        "Écrire la condition d'annulation : les deux vecteurs champs magnétiques doivent être opposés, donc \\vec{B}_1 + \\vec{B}_2 = \\vec{0}.",
+        "Puisque les courants sont de même sens, le point M doit se trouver obligatoirement dans le plan compris entre les deux fils.",
+        "Soit x la distance du point M au premier fil : $B_1 = B_2 \\implies \\frac{\\mu_0 I_1}{2\\pi x} = \\frac{\\mu_0 I_2}{2\\pi (d-x)}.$",
+        "Simplifier l'équation : $\\frac{I_1}{x} = \\frac{I_2}{d-x} \\implies I_1(d-x) = I_2 x \\implies x = \\frac{I_1 d}{I_1 + I_2}$.",
+        "Application numérique : $x = \\frac{10 \\times 0,2}{10 + 20} = \\frac{2}{30} = 0,067\\text{ m} = 6,7\\text{ cm}$ du premier fil."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant deux fils verticaux parallèles avec des courants dirigés vers le haut, et un point M situé entre les deux fils."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude d'un électro-aimant (Sujet BAC Sénégal)",
+      "enonce": "Un solénoïde de longueur l = 50 cm et de résistance négligeable comporte N spires. Il est relié à un générateur de tension continue de force électromotrice E = 12 V et de résistance interne r' = 2 \\Omega. Le circuit comporte un résistor de résistance R = 10 \\Omega en série. Le champ mesuré à l'intérieur est de $2,51 \\times 10^{-3}\\text{ T}$. Déterminer le nombre de spires N du solénoïde.",
+      "corrige_etapes": [
+        "Calculer l'intensité du courant dans le circuit grâce à la loi pouillet : $I = \\frac{E}{R + r'}$.",
+        "Application numérique : $I = \\frac{12}{10 + 2} = \\frac{12}{12} = 1\\text{ A}$.",
+        "Exprimer le nombre de spires à partir de la formule du champ : $B = \\mu_0 \\frac{N}{l} I \\implies N = \\frac{B \\cdot l}{\\mu_0 \\cdot I}$.",
+        "Application numérique : $N = \\frac{2,51 \\times 10^{-3} \\times 0,5}{4\\pi \\times 10^{-7} \\times 1} \\approx \\frac{1,255 \\times 10^{-3}}{1,2566 \\times 10^{-6}} \\approx 998,7 \\approx 1000$ spires."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma électrique d'un circuit en série comprenant un générateur E, r', un résistor R, et un solénoïde."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale du champ magnétique dans le système international ?",
+      "options": [
+        "Le Weber (Wb)",
+        "Le Tesla (T)",
+        "L'Ampère par mètre (A/m)",
+        "Le Gauss (G)"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité officielle du système international pour le champ magnétique est le tesla (T)."
+    },
+    {
+      "question": "Quel est le sens du vecteur champ magnétique \\vec{B} à l'extérieur d'un aimant permanent ?",
+      "options": [
+        "Du pôle Nord vers le pôle Sud",
+        "Du pôle Sud vers le pôle Nord",
+        "Parallèle à l'axe neutre",
+        "Perpendiculaire à l'aimant"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l'extérieur d'un aimant, les lignes de champ sortent du pôle Nord pour entrer par le pôle Sud."
+    },
+    {
+      "question": "Comment varie le champ magnétique créé par un fil rectiligne infini en fonction de la distance r ?",
+      "options": [
+        "Il est proportionnel à r",
+        "Il est inversement proportionnel à r",
+        "Il est inversement proportionnel au carré de r",
+        "Il est indépendant de r"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après la formule B = (mu_0 * I) / (2 * pi * r), B est inversement proportionnel à la distance r."
+    },
+    {
+      "question": "Quelle est la forme des lignes de champ magnétique à l'intérieur d'un solénoïde long ?",
+      "options": [
+        "Des cercles concentriques",
+        "Des ellipses",
+        "Des droites parallèles entre elles",
+        "Des spirales"
+      ],
+      "correctIndex": 2,
+      "explanation": "À l'intérieur d'un solénoïde long, le champ est uniforme, ce qui se traduit par des lignes de champ rectilignes et parallèles."
+    },
+    {
+      "question": "Si l'on double l'intensité du courant traversant un solénoïde, que devient le champ magnétique en son centre ?",
+      "options": [
+        "Il est divisé par 2",
+        "Il reste inchangé",
+        "Il est doublé",
+        "Il est quadruplé"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le champ magnétique est directement proportionnel à l'intensité du courant I : B = mu_0 * n * I."
+    },
+    {
+      "question": "Que vaut la perméabilité magnétique du vide \\mu_0 ?",
+      "options": [
+        "4\\pi \\times 10^{-7} \\text{ S.I.}",
+        "9 \\times 10^9 \\text{ S.I.}",
+        "8,85 \\times 10^{-12} \\text{ S.I.}",
+        "3 \\times 10^8 \\text{ S.I.}"
+      ],
+      "correctIndex": 0,
+      "explanation": "La constante fondamentale \\mu_0 vaut exactement 4\\pi \\times 10^{-7} \\text{ T}\\cdot\\text{m}\\cdot\\text{A}^{-1}."
+    }
+  ],
+  "fiche_memo": [
+    "Le vecteur champ magnétique \\vec{B} s'exprime en teslas (T).",
+    "À l'extérieur d'un aimant, les lignes de champ vont du pôle N vers le pôle S.",
+    "Fil rectiligne : B = \\frac{\\mu_0 I}{2\\pi r}.",
+    "Solénoïde long : B = \\mu_0 \\cdot n \\cdot I avec n = N / l.",
+    "Règle du bonhomme d'Ampère : courant entrant par les pieds, regard vers le point, champ sortant par la main gauche.",
+    "Perméabilité magnétique du vide : \\mu_0 = 4\\pi \\times 10^{-7} \\text{ S.I.}."
+  ],
+  "lexique": [
+    {
+      "terme": "Champ magnétique",
+      "definition": "Région de l'espace modifiée par la présence d'aimants ou de courants électriques, capable d'exercer une force sur une aiguille aimantée."
+    },
+    {
+      "terme": "Ligne de champ",
+      "definition": "Courbe orientée dont la tangente en tout point donne la direction du vecteur champ magnétique."
+    },
+    {
+      "terme": "Solénoïde",
+      "definition": "Bobine de fil conducteur enroulé en hélice serrée, servant à créer un champ magnétique uniforme."
+    },
+    {
+      "terme": "Perméabilité du vide",
+      "definition": "Constante physique universelle notée \\mu_0 caractérisant l'aptitude du vide à laisser passer les lignes de champ magnétique."
+    },
+    {
+      "terme": "Tesla",
+      "definition": "Unité dérivée du Système International pour mesurer l'induction ou le champ magnétique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Électromagnétisme",
+  "resume_court": "Étude théorique et expérimentale du champ magnétique, des spectres magnétiques, et du calcul du champ créé par un fil rectiligne et un solénoïde."
+}

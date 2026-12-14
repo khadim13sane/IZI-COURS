@@ -1,0 +1,205 @@
+{
+  "id": "tle-philo-06-individu-societe",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Individu et société",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Opposer la sociabilite naturelle aux theories du contrat social.",
+    "Analyser la tension entre autonomie individuelle et contrainte sociale.",
+    "Comprendre l insociable sociabilite et le role des echanges."
+  ],
+  "prerequis": [
+    "Notion de conscience et d inauthenticite",
+    "La question de la liberte et du determinisme",
+    "Le concept de culture et de nature"
+  ],
+  "sections": [
+    {
+      "titre": "Sociabilite naturelle ou artifice du contrat ?",
+      "explication_complete": [
+        "La question de l origine de la societe est l un des problemes fondamentaux de la philosophie politique et sociale. L homme est-il fait pour vivre en societe par nature, ou la societe n est-elle que le produit d une convention artificielle ?",
+        "D un cote, la tradition classicale representee par Aristote affirme que l homme est par nature un animal politique. Vivre en communaute n est pas un choix ou un artifice, mais l accomplissement de la nature humaine.",
+        "D un autre cote, la modernite politique de l age classique et des lumieres developpe l hypothese de l etat de nature et du contrat social. Pour des penseurs comme Hobbes ou Rousseau, la societe n existe pas originellement ; elle resulte d un pacte volontaire institue pour sortir de l insecurite ou de l inegalite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L animal politique selon Aristote",
+          "contenu": "L homme est par nature un animal politique (zoon politikon). Quiconque est sans cite, soit par nature, soit par fortune, est superieur ou inferieur a l homme. La cite est posterieure a l individu dans l ordre de la generation, mais anterieure dans l ordre de la nature."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le passage de l etat de nature au pacte social",
+          "contenu": "Dans le Contrat social de Rousseau, l enjeu est de trouver une forme d association qui defende et protege de toute la force commune la personne et les biens de chaque associe, et par laquelle chacun s unissant a tous n obeisse pourtant qu a lui-meme et reste aussi libre qu auparavant."
+        }
+      ],
+      "formules": [
+        "Contrat social = Alienation des droits naturels au profit de la volonte generale"
+      ]
+    },
+    {
+      "titre": "L individu faconne par le fait social",
+      "explication_complete": [
+        "Au-dela de sa fondation, la societe exerce sur l individu une puissante emprise. L anthropologie et la sociologie contemporaines montrent que l individu n est pas une substance isolee qui preexisterait a la societe, mais qu il est largement constitue par elle.",
+        "Emile Durkheim definit le fait social comme toute maniere d agir, fixee ou non, susceptible d exercer sur l individu une contrainte exterieure. Les institutions, les croyances, les coutumes et les systemes educatifs s imposent a nous bien avant que nous n ayons la possibilite de les critiquer.",
+        "Des lors, la conscience individuelle est en grande partie le produit de la conscience collective. La liberte humaine ne consiste donc pas a s affranchir totalement de toute influence sociale, ce qui serait une illusion metaphysique, mais a comprendre ces determinismes pour mieux les apprivoiser."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le danger du sociologisme absolu",
+          "contenu": "Reduire l homme uniquement a un produit de son milieu social revient a nier toute responsabilite morale et toute initiative creatrice de la conscience individuelle. Il faut penser l articulation complexe entre l habitus social et la capacite critique de l agent."
+        }
+      ]
+    },
+    {
+      "titre": "Autonomie individuelle et contrainte sociale",
+      "explication_complete": [
+        "La tension entre l aspiration a l autonomie et l exigence de la regle collective constitue le noyau dur de la vie en societe. Kant definit l autonomie comme la capacite de l homme a se donner a lui-meme sa propre loi, par opposition a l heteronomie.",
+        "Pourtant, la vie en societe exige necessairement des contraintes, des lois juridiques et des regles morales qui limitent les appetits egoistes de chacun. L insociable sociabilite, concept forge par Kant, exprime cette ambivalence : l homme a un penchant a s associer car il se sent plus homme dans l etat de societe, mais il a aussi un grand penchant a s isoler car il rencontre en meme temps en soi la qualite antisociale de vouloir tout diriger selon son sens.",
+        "Cette contradiction est feconde : c est precisement le frottement des egoismes et des exigences de la coexistence pacifique qui stimule les talents humains, le progres technique et l institution du droit."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Dissertation : Traiter la notion d aliénation sociale",
+          "contenu": "Il faut eviter d aborder la contrainte sociale de maniere uniquement negative. Montrez d abord qu elle est la condition de l humanisation de l individu, puis analysez les formes pathologiques ou l institution opprime l emancipateur."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Definition et distinction des concepts de base",
+      "enonce": "Definissez brievement les notions d 'etat de nature' et de 'pacte social' chez Thomas Hobbes, puis expliquez pourquoi l etat de nature est decrit comme une guerre de tous contre tous.",
+      "corrige_etapes": [
+        "Rappeler que l etat de nature chez Hobbes designe la condition hypothetique de l humanite sans pouvoir souverain ni lois.",
+        "Expliquer que l egalite naturelle des hommes engendre une rivalite permanente pour les ressources et la securite.",
+        "Conclure que le pacte social est l acte rationnel par lequel les individus cedent leur droit absolut a un souverain en echange de la securite."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L homme produit de la societe ou createur de valeurs ?",
+      "enonce": "A partir de la notion de fait social chez Emile Durkheim, discutez l idee selon laquelle nos choix moraux ne seraient que le reflet de notre milieu culturel et educatif regional.",
+      "corrige_etapes": [
+        "Exposer la definition durkheimienne du fait social et son caractere exterieur et coercitif.",
+        "Illustrer par des exemples d usages et de traditions au Senegal (comme la solidarite communautaire ou la teranga) qui s imposent a l individu.",
+        "Nuancer en introduisant la perspective existentialiste ou kantienne selon laquelle l individu possede une capacite de reflexivite critique face aux normes recues."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Peut-on concevoir un individu hors de la societe ?",
+      "corrige_etapes": [
+        "Introduction : poser le probleme de l ireductibilite de l individu face au groupe. Problematique : l individu est-il une realite premiere ou un produit secondaire de la socialisation ?",
+        "Premiere partie : l impossibilite de penser l humain en dehors du lien social (Aristote, le langage, l education, la culture).",
+        "Deuxieme partie : la dimension irreductible de la conscience et de l interieur subjectif que nulle societe ne peut totalement absorber (Descartes, Kant, l insoumission possible).",
+        "Synthese : l homme est un etre de relation, sa singularite meme se construit dans et par la confrontation avec le tissu social."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel philosophe qualifie l homme d animal politique ?",
+      "options": [
+        "Thomas Hobbes",
+        "Aristote",
+        "Jean-Jacques Rousseau",
+        "Emile Durkheim"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aristote soutient dans les Politiques que l homme est par nature fait pour vivre en cite."
+    },
+    {
+      "question": "Comment Thomas Hobbes caracterise-t-il l etat de nature ?",
+      "options": [
+        "Un age d or de concorde",
+        "Une societe egalitaire sans etat",
+        "Une guerre de tous contre tous",
+        "Une communaute religieuse primitive"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chez Hobbes, en l absence d un pouvoir fort, l etat de nature engendre l insecurite generale et la guerre permanente."
+    },
+    {
+      "question": "Qu est-ce qu un fait social selon Emile Durkheim ?",
+      "options": [
+        "Un choix strictement intime et personnel",
+        "Une maniere d agir exterieure dotee d un pouvoir de contrainte",
+        "Une loi biologique immuable",
+        "Une invention artistique isolee"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le fait social se caracterise par son exteriorite par rapport aux consciences individuelles et par la contrainte qu il exerce."
+    },
+    {
+      "question": "Que designe l expression 'insociable sociabilite' chez Kant ?",
+      "options": [
+        "Le refus total de tout contact humain",
+        "La tendance contradictoire de l homme a s associer tout en voulant garder son independance egoiste",
+        "La pathologie mentale des ermites",
+        "L incapacite de fonder un etat democratique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kant montre que l homme recherche la societe mais eprouve simultanement un penchant a resister aux autres."
+    },
+    {
+      "question": "Quel est l objectif du contrat social chez Rousseau ?",
+      "options": [
+        "Soumettre les faibles aux puissants",
+        "Justifier la monarchie de droit divin",
+        "Garantir la liberte civile tout en obeissant a la loi qu on s est prescrite",
+        "Supprimer toute forme de propriete privee definitivement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le pacte rousseauiste vise a concilier l ordre social et la preservation de la liberte originelle de l homme."
+    }
+  ],
+  "fiche_memo": [
+    "L homme est un animal politique (Aristote) : la sociabilite est inscrite dans la nature humaine.",
+    "L etat de nature (Hobbes, Rousseau) est une hypothese theorique pour penser la legitimation du pouvoir.",
+    "Le contrat social fonde la legitimite de l autorite politique sur le consentement des associes.",
+    "Le fait social (Durkheim) s impose a l individu par l education, les coutumes et les institutions.",
+    "L insociable sociabilite (Kant) est le moteur des progres de la civilisation.",
+    "L autonomie morale consiste a obeir a la loi qu on s est donnee soi-meme contre l heteronomie sociale."
+  ],
+  "lexique": [
+    {
+      "terme": "Animal politique",
+      "definition": "Expression d Aristote signifiant que l homme ne peut s realiser pleinement qu au sein de la cite."
+    },
+    {
+      "terme": "Contrat social",
+      "definition": "Pacte hypothtique fondateur de la societe civile par lequel les individus transferent une part de leurs droits a une autorite souveraine."
+    },
+    {
+      "terme": "Fait social",
+      "definition": "Concept sociologique durkheimien designant les manieres d agir et de penser dotees d une puissance imperative exterieure."
+    },
+    {
+      "terme": "Insociable sociabilite",
+      "definition": "Tendance ambivalente de l homme a rechercher la compagnie des autres tout en tendant a faire cavalier seul."
+    },
+    {
+      "terme": "Autonomie",
+      "definition": "Capacite d un sujet a se gouverner par ses propres lois rationnelles."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Philosophie politique et morale",
+  "resume_court": "Etude approfondie des fondements de la societe, opposant la vision naturaliste d Aristote aux theories contractuelles de Hobbes et Rousseau, et analysant la contrainte exercee par le fait social sur la conscience individuelle."
+}

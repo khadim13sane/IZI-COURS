@@ -1,0 +1,254 @@
+{
+  "id": "tle-philo-05-nature-culture",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Nature et culture",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer ce qui relève de la nature (inné, universel, biologique) et de la culture (acquis, institué)",
+    "Expliquer l'articulation nature/culture chez Rousseau, Lévi-Strauss et Hegel",
+    "Critiquer l'ethnocentrisme au nom de l'unité et de la diversité des cultures"
+  ],
+  "prerequis": [
+    "Notion de conscience et d'inconscient",
+    "Notion de liberté et de déterminisme",
+    "Notion de société et d'État"
+  ],
+  "sections": [
+    {
+      "titre": "1. Critères de distinction entre nature et culture",
+      "explication_complete": [
+        "La distinction entre la nature et la culture constitue l'un des problèmes fondamentaux de l'anthropologie philosophique. D'un côté, la nature désigne ce qui est inné, universel, et indépendant de la volonté humaine. Elle renvoie au domaine de la nécessité biologique, c'est-à-dire l'ensemble des caractéristiques transmises par l'hérédité génétique et communes à l'espèce humaine, voire au monde vivant en général. De l'autre côté, la culture englobe tout ce qui relève de l'acquis, de l'artificiel, de l'institué et du symbolique. Elle se manifeste à travers le langage, les techniques, les croyances, les institutions juridiques et politiques, ainsi que les productions artistiques.",
+        "Cependant, cette opposition apparente entre le brut et le façonné se révèle complexe à l'analyse. Dès l'instant où l'être humain vient au monde, il est pris dans un réseau de significations culturelles qui modèlent l'expression même de ses besoins biologiques. Manger, dormir, se reproduire, bien que fondés sur des instincts naturels, font l'objet de codifications culturelles strictes selon les sociétés. Dès lors, poser la limite exacte où s'arrête la nature et où commence la culture relève d'une construction conceptuelle délicate."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définitions fondamentales",
+          "contenu": "La nature est caractérisée par l'innéité, l'universalité et la permanence. La culture est caractérisée par l'acquis, la variabilité historique et géographique, et la normativité sociale."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège conceptuel à éviter",
+          "contenu": "Ne pas confondre la culture avec le simple raffinement intellectuel (l'homme cultivé). En philosophie, la culture désigne l'ensemble des réalisations humaines qui s'ajoutent à la nature, incluant les techniques rudimentaires."
+        }
+      ],
+      "formules": [
+        "Nature = Inné + Biologique + Universel",
+        "Culture = Acquis + Social + Particulier"
+      ]
+    },
+    {
+      "titre": "2. L'articulation entre nature et culture chez Rousseau, Lévi-Strauss et Hegel",
+      "explication_complete": [
+        "Chez Jean-Jacques Rousseau, l'état de nature est une hypothèse philosophique permettant de penser l'homme originel, bon, pacifique et guidé par la pitié et l'amour de soi. Le passage à l'état de société (et donc à la culture) introduit l'inégalité, la propriété privée et l'aliénation, mais il permet aussi le développement de la perfectibilité, faculté proprement humaine qui distingue l'homme de l'animal.",
+        "Claude Lévi-Strauss, dans ses 'Les Structures élémentaires de la parenté', pose un critère logique pour identifier le passage de la nature à la culture : la règle. Tout ce qui est universel chez l'homme relève de la nature, car il est constant et indépendant de la norme sociale (les besoins physiologiques). Tout ce qui est soumis à une règle dépend de la culture. L'interdit de l'inceste constitue précisément le seuil où la nature et la culture s'articulent : c'est une règle universelle (nature) mais imposée par la société (culture).",
+        "Pour Georg Wilhelm Friedrich Hegel, l'homme ne se contente pas de subir la nature ; il la nie et la transforme par son action. Par le travail et l'éducation, l'homme se libère de sa condition animale immédiate. La culture est ainsi la 'seconde naissance' de l'homme, le processus par lequel l'esprit s'approprie le monde extérieur et se réalise comme liberté."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un texte philosophique sur la culture",
+          "contenu": "Pour disserter sur ce thème, il faut toujours identifier si l'auteur défend une thèse dualiste (séparation radicale) ou interactionniste (dialectique entre le biologique et le social) de l'homme."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'interdit de l'inceste selon Lévi-Strauss",
+          "contenu": "L'interdit de l'inceste est universel dans toutes les sociétés humaines (caractère naturel par l'universalité), mais il est institué par des lois et des coutumes variables (caractère culturel par la normativité)."
+        }
+      ],
+      "formules": [
+        "Perfectibilité (Rousseau) = Passage de l'animalité à l'humanité",
+        "L'interdit de l'inceste = Articulation fondatrice nature/culture (Lévi-Strauss)"
+      ]
+    },
+    {
+      "titre": "3. Travail, transformation et ethnocentrisme",
+      "explication_complete": [
+        "Le travail est l'instrument privilégié par lequel la culture s'inscrit dans la nature. En modifiant les objets naturels pour subvenir à ses besoins, l'homme humanise la nature et s'humanise lui-même. C'est par l'effort productif et l'artifice technique que l'humanité s'arrache à la simple passivité biologique.",
+        "Cependant, cette diversité des cultures engendre souvent un biais cognitif et moral : l'ethnocentrisme. L'ethnocentrisme consiste à juger les autres cultures à partir des critères, des valeurs et des normes de sa propre culture, érigée en modèle absolu. Ce réflexe conduit à disqualifier les modes de vie étrangers en les qualifiant de 'barbares', de 'sauvages' ou de 'primitifs'.",
+        "Contre cet écueil, Claude Lévi-Strauss, dans 'Race et Histoire', démontre que la notion de sauvagerie n'a aucune pertinence scientifique. Le barbare est d'abord celui qui croit en la barbarie. La diversité culturelle ne doit pas être pensée selon un schéma évolutionniste linéaire où l'Occident serait le sommet de la civilisation, mais comme une pluralité de trajectoires originales et irréductibles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'ethnocentrisme",
+          "contenu": "Tendance inconsciente ou réflexe à privilégier les valeurs de son groupe d'appartenance et à rejeter comme inférieures les manifestations des autres cultures."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Attention au relativisme culturel absolu",
+          "contenu": "Critiquer l'ethnocentrisme ne signifie pas légitimer toutes les pratiques au nom de la seule coutume. Le respect de la diversité culturelle n'exclut pas l'exigence des droits universels de la personne humaine."
+        }
+      ],
+      "formules": [
+        "Ethnocentrisme = Universalisation abusive de sa propre culture",
+        "Humanisme critique = Reconnaissance de la pluralité des cultures sans hiérarchie"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Inné et Acquis dans les pratiques vestimentaires et alimentaires",
+      "enonce": "Expliquez en vous appuyant sur un exemple concret pris dans le contexte sénégalais (par exemple la préparation du Ceebu Jën ou les codes vestimentaires lors des cérémonies familiales) en quoi un besoin purement biologique est totalement investi et transformé par la culture.",
+      "corrige_etapes": [
+        "1. Définir le besoin biologique de base : se nourrir (besoin naturel) ou se protéger du climat (couvrir le corps).",
+        "2. Introduire la dimension culturelle : le choix des ingrédients, la technique de cuisson du Ceebu Jën, le partage du bol selon des règles de bienséance sénégalaises (teranga).",
+        "3. Conclure sur le fait que l'homme ne mange jamais de la simple matière brute, mais toujours un plat culturellement signifiant."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'analyse lévi-straussienne de l'interdit de l'inceste",
+      "enonce": "Comment l'interdit de l'inceste permet-il à Claude Lévi-Strauss de résoudre le paradoxe de la transition de l'état de nature à l'état de culture ?",
+      "corrige_etapes": [
+        "1. Poser le problème : la difficulté de trouver un fait humain qui soit à la fois biologique et social.",
+        "2. Montrer que l'universalité de l'interdit de l'inceste renvoie à la nature (présent chez tous les hommes sans exception).",
+        "3. Montrer que son caractère prohibitif et normatif relève de la culture (variable dans ses modalités d'application selon les clans).",
+        "4. Conclure que cet interdit est le pivot logique fondateur de l'ordre culturel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique : 'Peut-on parler d'une nature humaine ?'",
+      "enonce": "Rédigez l'introduction et le plan détaillé d'une dissertation portant sur la question : 'Peut-on parler d'une nature humaine ?'",
+      "corrige_etapes": [
+        "1. Accroche : Le constat de la diversité des coutumes humaines à travers le monde (référence aux récits de voyages ou à l'anthropologie).",
+        "2. Problématique : S'il existe une nature humaine universelle et figée, comment expliquer la grande plasticité des cultures et des mœurs ? N'est-ce pas la culture qui se substitue à la nature chez l'homme ?",
+        "3. Plan détaillé : I. La thèse substantialiste de la nature humaine (inné, universel, essence immuable). II. La critique existentialiste et culturaliste (l'homme n'a pas de nature, il a une histoire, il se définit par la culture). III. Dépassement : L'homme comme être amphibie, nature façonnée par la culture (second nature)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Le piège de l'ethnocentrisme dans le regard sur l'Autre",
+      "enonce": "À partir du concept d'ethnocentrisme analysé par Claude Lévi-Strauss dans 'Race et Histoire', expliquez pourquoi qualifier de 'sauvage' une société techniquement moins développée constitue une erreur philosophique et méthodologique.",
+      "corrige_etapes": [
+        "1. Définir l'ethnocentrisme comme un réflexe identitaire consistant à rejeter hors de la culture les formes de vie qui diffèrent des nôtres.",
+        "2. Expliquer l'erreur du critère technologique unique : une société orientée vers la maîtrise technique de la matière (Occident) n'est pas supérieure moralement ou spirituellement à une société orientée vers la maîtrise des relations sociales ou spirituelles.",
+        "3. Conclure par l'appel à la tolérance active et à la reconnaissance de la pluralité des cultures."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui caractérise principalement la nature selon les critères philosophiques ?",
+      "options": [
+        "L'acquis et la variabilité historique",
+        "L'inné, l'universel et la permanence biologique",
+        "L'artifice technique et le droit positif",
+        "La convention sociale et le langage articulé"
+      ],
+      "correctIndex": 1,
+      "explanation": "La nature relève de ce qui est inné, universel et indépendant des conventions humaines, par opposition à la culture qui est acquise et variable."
+    },
+    {
+      "question": "Quel philosophe associe le passage de la nature à la culture à la notion de 'perfectibilité' ?",
+      "options": [
+        "Jean-Jacques Rousseau",
+        "Claude Lévi-Strauss",
+        "René Descartes",
+        "Platon"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est Jean-Jacques Rousseau qui met en avant la perfectibilité comme faculté spécifique permettant à l'homme de se transformer hors de la simple nécessité animale."
+    },
+    {
+      "question": "Selon Claude Lévi-Strauss, quel phénomène marque le seuil de passage de la nature à la culture ?",
+      "options": [
+        "L'invention de l'écriture",
+        "L'interdit de l'inceste",
+        "La découverte du feu",
+        "La fondation de la cité politique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'interdit de l'inceste est à la fois universel (nature) et normatif (culture), constituant ainsi le pont logique entre les deux ordres."
+    },
+    {
+      "question": "Comment définit-on l'ethnocentrisme ?",
+      "options": [
+        "Une étude scientifique objective des différentes ethnies",
+        "Le refus total de toute forme d'appartenance nationale",
+        "La tendance à juger les autres cultures à partir des normes de sa propre culture",
+        "L'égalitarisme absolu entre toutes les civilisations de la planète"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'ethnocentrisme consiste à ériger sa propre culture en norme universelle pour disqualifier ou juger négativement les modes de vie étrangers."
+    },
+    {
+      "question": "Quel auteur a écrit 'Race et Histoire' pourfendant l'attitude ethnocentriste ?",
+      "options": [
+        "Karl Marx",
+        "Friedrich Nietzsche",
+        "Claude Lévi-Strauss",
+        "Jean-Paul Sartre"
+      ],
+      "correctIndex": 2,
+      "explanation": "Claude Lévi-Strauss a rédigé 'Race et Histoire' à la demande de l'UNESCO pour dénoncer le racisme et l'ethnocentrisme."
+    },
+    {
+      "question": "Pour Hegel, quel rôle joue le travail dans la relation entre l'homme et la nature ?",
+      "options": [
+        "Il aliène définitivement l'homme dans la matière brute",
+        "Il permet à l'homme de nier la nature extérieure et de se réaliser comme conscience libre",
+        "Il est sans impact sur l'évolution spirituelle de l'humanité",
+        "Il soumet l'homme aux lois implacables de la nécessité biologique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez Hegel, le travail est l'activité négatrice par laquelle l'homme transforme la nature et s'objective en elle pour prendre conscience de sa liberté."
+    }
+  ],
+  "fiche_memo": [
+    "La nature désigne l'inné, le biologique et l'universel ; la culture désigne l'acquis, le social et le divers.",
+    "Rousseau analyse le passage de l'état de nature à la société à travers le concept de perfectibilité.",
+    "Lévi-Strauss identifie l'interdit de l'inceste comme le fait charnière entre nature (universalité) et culture (règle sociale).",
+    "Le travail selon Hegel est l'acte par lequel l'homme humanise la nature et se libère de l'animalité.",
+    "L'ethnocentrisme est le biais par lequel on absolutise ses propres valeurs culturelles pour rejeter l'Autre dans la barbarie.",
+    "Le relativisme culturel invite à reconnaître la dignité de chaque culture sans tomber dans l'apologie aveugle de toutes les coutumes."
+  ],
+  "lexique": [
+    {
+      "terme": "Nature",
+      "definition": "Ensemble des caractères innés, universels et biologiques transmis par hérédité et indépendants des conventions humaines."
+    },
+    {
+      "terme": "Culture",
+      "definition": "Ensemble des acquis, des techniques, des institutions, des croyances et des valeurs transmis par l'éducation et la vie en société."
+    },
+    {
+      "terme": "Inné",
+      "definition": "Qualifie ce qui est présent dès la naissance chez un individu, inscrit dans son patrimoine génétique."
+    },
+    {
+      "terme": "Acquis",
+      "definition": "Qualifie ce qui est obtenu au cours de l'existence par l'apprentissage, l'expérience et l'influence du milieu social."
+    },
+    {
+      "terme": "Ethnocentrisme",
+      "definition": "Attitude consistant à privilégier les normes de sa propre culture et à disqualifier les autres groupes humains jugés inférieurs."
+    },
+    {
+      "terme": "Perfectibilité",
+      "definition": "Faculté propre à l'homme, mise en avant par Rousseau, qui lui permet de se perfectionner et de se transformer au cours de l'histoire."
+    },
+    {
+      "terme": "Universalité",
+      "definition": "Caractère de ce qui s'applique à l'ensemble des êtres humains sans exception, critère souvent associé à la nature."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la distinction et de l'articulation entre nature et culture à travers les philosophies de Rousseau, Lévi-Strauss et Hegel, tout en interrogeant la critique de l'ethnocentrisme."
+}

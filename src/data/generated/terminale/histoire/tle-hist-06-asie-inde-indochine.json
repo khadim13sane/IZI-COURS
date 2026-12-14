@@ -1,0 +1,234 @@
+{
+  "id": "tle-hist-06-asie-inde-indochine",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La décolonisation en Asie : Inde et Indochine",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Expliquer l'indépendance et la partition tragique de l'Inde britannique (1947)",
+    "Retracer les causes, les étapes et l'internationalisation de la guerre d'Indochine (1946-1954)",
+    "Analyser les clauses et les conséquences géopolitiques des accords de Genève (juillet 1954)"
+  ],
+  "prerequis": [
+    "L'impact de la Seconde Guerre mondiale sur les empires coloniaux",
+    "La genèse du nationalisme en Asie et en Afrique",
+    "Le contexte du début de la Guerre froide (1947)"
+  ],
+  "sections": [
+    {
+      "titre": "1. L'Inde : indépendance et partition (15 août 1947)",
+      "explication_complete": [
+        "L'Inde britannique, souvent qualifiée de 'joyau de la couronne', constitue le premier grand empire colonial à accéder à l'indépendance au lendemain de la Seconde Guerre mondiale. Cet événement majeur bouleverse la géopolitique mondiale et inaugure la vague de décolonisation du XXe siècle.",
+        "Le mouvement nationaliste indien, structuré autour du Parti du Congrès fondé en 1885, a mené une lutte multiforme. Sous l'impulsion de personnalités charismatiques telles que le Mahatma Gandhi et Jawaharlal Nehru, le Congrès a popularisé la méthode de la non-violence (Satyagraha) et la désobéissance civile, mobilisant des millions de paysans et d'ouvriers.",
+        "Cependant, le mouvement nationaliste n'était pas homogène. La Ligue musulmane, dirigée par Muhammad Ali Jinnah, a progressivement exigé la création d'un État séparé pour les musulmans, craignant une domination de la majorité hindoue au sein d'une Inde unitaire. Cette revendication a cristallisé les tensions confessionnelles.",
+        "Affaiblie par le coût de la Seconde Guerre mondiale et confrontée à une quasi-insurrection généralisée (mutineries dans la marine, grèves de masse), la Grande-Bretagne, sous le gouvernement travailliste de Clement Attlee, décide d'abréger sa présence en Inde. Lord Mountbatten est nommé dernier viceroi pour organiser le transfert des pouvoirs.",
+        "Le 15 août 1947, l'Inde accède à l'indépendance mais au prix d'une partition géographique et humaine dramatique. Le sous-continent est divisé en deux dominions : l'Union indienne (à majorité hindoue) et le Pakistan (divisé en deux ailes, occidentale et orientale, à majorité musulmane). Le tracé des frontières, réalisé à la hâte par la commission dirigée par Sir Cyril Radcliffe, déclenche des déplacements de populations massifs et des violences intercommunautaires sans précédent, faisant plus d'un million de morts."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La partition de 1947 : une rupture géopolitique",
+          "contenu": "La naissance de l'Inde et du Pakistan le 15 août 1947 consacre la fin du Raj britannique. Elle érige le principe du nationalisme fondé sur l'identité religieuse en État, créant un foyer de tensions permanentes, notamment autour du Cachemire."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode de la dissertation historique : Aborder le cas indien",
+          "contenu": "Face à un sujet sur l'indépendance de l'Inde, il convient de ne pas se limiter aux aspects diplomatiques. Analysez la double dynamique : l'émancipation pacifique menée par le Congrès et la fracture confessionnelle exploitée par la Ligue musulmane qui aboutit au drame de la partition."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. La guerre d'Indochine : origines et escalade (1946-1954)",
+      "explication_complete": [
+        "En Indochine française (regroupant le Vietnam, le Laos et le Cambodge), la décolonisation prend la forme d'une guerre d'indépendance longue et meurtrière, s'inscrivant précocement dans la logique de la Guerre froide.",
+        "Pendant la Seconde Guerre mondiale, l'occupation japonaise brise le mythe de la puissance coloniale française. Profitant du vide politique créé par la capitulation du Japon en août 1945, le Việt Minh (Ligue pour l'indépendance du Vietnam), dirigé par Hồ Chí Minh et Võ Nguyên Giáp, proclame l'indépendance de la République démocratique du Vietnam le 2 septembre 1945 à Hanoï.",
+        "La France, déterminée à restaurer son empire colonial en Indochine, refuse cette indépendance. Les négociations achoppent sur le statut de la Cochinchine et l'unité vietnamienne. Le bombardement de Haiphong par la marine française en novembre 1946 déclenche les hostilités ouvertes : c'est le début de la guerre d'Indochine.",
+        "Pendant les premières années, le conflit oppose le Corps expéditionnaire français d'Extrême-Orient au Việt Minh qui pratique la guerre subversive et de guérilla. La France tente de rallier les nationalistes modérés en créant l'État du Vietnam associé à l'Union française, dirigé par l'ancien empereur Bao Dai.",
+        "À partir de 1949-1950, le conflit change de nature avec la victoire des communistes en Chine (fondation de la République populaire de Chine) et le début de la guerre de Corée. L'Indochine devient un théâtre crucial de l'endiguement du communisme. La Chine apporte un soutien logistique et militaire massif au Việt Minh, tandis que les États-Unis financent l'effort de guerre français par le biais du programme d'assistance mutuelle (fournissant jusqu'à 80 % du budget de la guerre)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'internationalisation du conflit indochinois",
+          "contenu": "La guerre d'Indochine illustre parfaitement la 'bipolarisation' des conflits locaux. Ce qui commence en 1946 comme un affrontement colonial bilatéral (France/Viet Minh) se mue en un conflit global où les blocs Est (URSS, Chine) et Ouest (États-Unis) s'affrontent par interposition."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'issue du conflit : Diên Biên Phu et les Accords de Genève (1954)",
+      "explication_complete": [
+        "L'enlisement du corps expeditionnaire français conduit à la recherche d'une solution militaire décisive. Le commandement français, sous les ordres du général Henri Navarre, établit un camp retranché à Diên Biên Phu, dans le nord-ouest du Vietnam, afin de fixer et d'anéantir les forces régulières du général Giáp.",
+        "Contre toute attente stratégique, le Việt Minh parvient à acheminer des pièces d'artillerie lourde sur les crêtes environnantes, assiégeant impitoyablement la garnison française. Après 57 jours de combats acharnés, le camp tombe le 7 mai 1954, constituant un désastre militaire sans équivalent pour une armée occidentale face à une armée nationaliste du Tiers-Monde.",
+        "La défaite de Diên Biên Phu coïncide avec l'ouverture de la Conférence de Genève sur la paix en Asie, réunissant les belligérants et les grandes puissances (URSS, USA, Royaume-Uni, Chine).",
+        "Signés en juillet 1954, les Accords de Genève actent la fin de la présence française en Indochine. Le Vietnam est provisoirement divisé en deux zones le long du 17e parallèle : au nord, la République démocratique du Vietnam dirigée par Hồ Chí Minh ; au sud, la République du Vietnam soutenue par les États-Unis. Des élections libres étaient prévues en 1956 pour unifier le pays, mais elles ne se tiendront jamais, ouvrant la voie à la future guerre du Vietnam."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "La portée des Accords de Genève",
+          "contenu": "Il ne faut pas confondre la partition de l'Indochine en 1954 avec une solution définitive. Les Accords de Genève organisent le retrait français et consacrent la balkanisation du Vietnam, transformant la ligne du 17e parallèle en nouvelle ligne de fracture de la Guerre froide en Asie."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Questions de repérage chronologique et spatial",
+      "enonce": "1. Donnez la date exacte de l'indépendance de l'Inde et précisez le nom du premier Premier ministre de l'Inde indépendante.\n2. Citez la date de la bataille de Diên Biên Phu et indiquez son importance historique pour la France et l'Indochine.\n3. Quel parallèle sépare les deux zones du Vietnam selon les Accords de Genève en juillet 1954 ?",
+      "corrige_etapes": [
+        "1. L'indépendance de l'Inde est proclamée le 15 août 1947. Le premier Premier ministre est Jawaharlal Nehru.",
+        "2. La bataille de Diên Biên Phu s'achève le 7 mai 1954 par la reddition des troupes françaises. Elle marque la fin de la domination coloniale française en Indochine et valide l'efficacité de la stratégie de guerre populaire du Việt Minh.",
+        "3. Les Accords de Genève fixent la division temporaire du Vietnam le long du 17e parallèle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse comparative des processus de décolonisation : Inde et Indochine",
+      "enonce": "À partir des connaissances acquises, rédigez un paragraphe argumenté montrant en quoi les modes d'accession à l'indépendance de l'Inde et de l'Indochine diffèrent fondamentalement sur le plan des méthodes de lutte (pacifique versus armée) et de l'implication des blocs de la Guerre froide.",
+      "corrige_etapes": [
+        "1. Identifier la décolonisation indienne : marquée par la négociation avec une métropole affaiblie (Grande-Bretagne), l'usage de la non-violence par le Congrès (Gandhi, Nehru), et un transfert constitutionnel du pouvoir sans intervention majeure des blocs Est-Ouest.",
+        "2. Identifier la décolonisation indochinoise : marquée par l'affrontement armé de longue durée face à une métropole arc-boutée sur ses possessions (France), l'utilisation de la guérilla par le Việt Minh et une forte internationalisation liée à la Guerre froide (soutien de la Chine communiste et aide financière américaine)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : La décolonisation en Asie",
+      "enonce": "Sujet : Dans quelle mesure la décolonisation de l'Inde et de l'Indochine a-t-elle redessiné la carte géopolitique de l'Asie au lendemain de la Seconde Guerre mondiale ? Proposez une introduction rédigée ainsi que les grandes lignes du plan.",
+      "corrige_etapes": [
+        "1. Introduction : Accroche sur le traumatisme de la Seconde Guerre mondiale pour les empires coloniaux. Définition des termes (décolonisation, Asie). Problématique : Comment l'émancipation de l'Inde (1947) et de l'Indochine (1954) a-t-elle mis fin aux empires européens tout en intégrant les nouveaux États dans les dynamiques de la Guerre froide ? Annonce du plan.",
+        "2. Plan détaillé : I. L'Inde, indépendance négociée et partition tragique (fin du Raj, création de l'Inde et du Pakistan). II. L'Indochine, la guerre révolutionnaire et l'échec du retour colonial (du Việt Minh à Diên Biên Phu). III. L'impact géopolitique global (émergence du Tiers-Monde, balkanisation du Vietnam et entrée dans la Guerre froide)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Commentaire de texte historique",
+      "enonce": "Analysez l'extrait de la proclamation d'indépendance de la République démocratique du Vietnam du 2 septembre 1945 invoquant les principes de la Révolution française (liberté, égalité) pour contester la légitimité de la présence coloniale française.",
+      "corrige_etapes": [
+        "1. Présentation du document : nature (proclamation officielle), auteur (Hồ Chí Minh), date (2 septembre 1945, Hanoï), contexte (capitulation du Japon, vide du pouvoir).",
+        "2. Analyse interne : mise en relief de l'utilisation habile des valeurs de la République française (Déclaration des droits de l'homme et du citoyen) pour subvertir le discours colonial et légitimer l'insurrection nationaliste.",
+        "3. Portée historique : acte fondateur du nationalisme vietnamien rejetant la tutelle française avant même le déclenchement de la guerre en 1946."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année l'Inde britannique accède-t-elle à l'indépendance ?",
+      "options": [
+        "1945",
+        "1947",
+        "1950",
+        "1954"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Inde et le Pakistan deviennent indépendants le 15 août 1947."
+    },
+    {
+      "question": "Quel dirigeant indien a popularisé la méthode de la non-violence (Satyagraha) ?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Muhammad Ali Jinnah",
+        "Mahatma Gandhi",
+        "Lord Mountbatten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Mahatma Gandhi est le principal artisan de la lutte non-violente contre la domination britannique en Inde."
+    },
+    {
+      "question": "Quel événement militaire consacre la défaite française en Indochine en mai 1954 ?",
+      "options": [
+        "La bataille de Hanoï",
+        "La bataille de Diên Biên Phu",
+        "L'offensive du Tết",
+        "La bataille de Saïgon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le camp retranché de Diên Biên Phu tombe le 7 mai 1954, scellant l'échec militaire de la France."
+    },
+    {
+      "question": "Quels accords internationaux mettent fin à la présence française en Indochine en juillet 1954 ?",
+      "options": [
+        "Les Accords de Paris",
+        "Les Accords de Genève",
+        "Les Accords d'Évian",
+        "La Conférence de Bandung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Accords de Genève signés en juillet 1954 organisent le retrait français et la partition provisoire du Vietnam."
+    },
+    {
+      "question": "Quel dirigeant nationaliste et communiste proclame l'indépendance du Vietnam le 2 septembre 1945 ?",
+      "options": [
+        "Bao Dai",
+        "Võ Nguyên Giáp",
+        "Hồ Chí Minh",
+        "Ngo Dinh Diem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hồ Chí Minh proclame la République démocratique du Vietnam à Hanoï le 2 septembre 1945."
+    },
+    {
+      "question": "Selon les Accords de Genève de 1954, le Vietnam est divisé le long de quel repère géographique ?",
+      "options": [
+        "Le 38e parallèle",
+        "Le 17e parallèle",
+        "Le tropique du Cancer",
+        "L'équateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 17e parallèle sert de ligne de démarcation provisoire entre le Nord et le Sud Vietnam."
+    }
+  ],
+  "fiche_memo": [
+    "15 août 1947 : Indépendance et partition de l'Inde en deux dominions (Union indienne et Pakistan).",
+    "2 septembre 1945 : Proclamation de l'indépendance de la République démocratique du Vietnam par Hồ Chí Minh.",
+    "Novembre 1946 : Début de la guerre d'Indochine après le bombardement de Haiphong.",
+    "7 mai 1954 : Chute du camp retranché français de Diên Biên Phu face aux troupes du Việt Minh.",
+    "Juillet 1954 : Signature des Accords de Genève et partition provisoire du Vietnam au 17e parallèle.",
+    "Rôle de la Guerre froide : internationalisation des conflits asiatiques avec l'appui de la Chine communiste et des États-Unis."
+  ],
+  "lexique": [
+    {
+      "terme": "Partition",
+      "definition": "Division d'un territoire en plusieurs entités étatiques distinctes, souvent selon des critères confessionnels ou ethniques, comme en Inde en 1947."
+    },
+    {
+      "terme": "Dominion",
+      "definition": "Statut politique d'autonomie interne au sein de l'Empire britannique, reconnu à l'Inde et au Pakistan lors de leur indépendance en 1947."
+    },
+    {
+      "terme": "Việt Minh",
+      "definition": "Ligue pour l'indépendance du Vietnam, mouvement nationaliste et communiste fondé en 1941 et dirigé par Hồ Chí Minh."
+    },
+    {
+      "terme": "Guerre subversive",
+      "definition": "Forme de conflit armé basée sur la guérilla et la mobilisation politique des populations rurales pour miner l'autorité d'une armée conventionnelle."
+    },
+    {
+      "terme": "Camp retranché",
+      "definition": "Position fortifiée établie en territoire ennemi pour fixer des troupes adverses et les détruire par la puissance de feu, à l'instar de Diên Biên Phu."
+    },
+    {
+      "terme": "Accords de Genève",
+      "definition": "Traités conclus en juillet 1954 mettant fin à la guerre d'Indochine et consacrant le retrait de la France et la division du Vietnam."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la décolonisation en Asie à travers l'exemple de l'Inde (indépendance et partition tragique de 1947) et de l'Indochine (guerre anticoloniale, défaite de Diên Biên Phu et Accords de Genève de 1954)."
+}

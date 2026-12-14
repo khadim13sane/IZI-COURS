@@ -1,0 +1,246 @@
+{
+  "id": "tle-ang-18-health-welfare-environment",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Theme: Health, Welfare and Environment",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Discuss public health issues such as prevention, vaccination, clean water, malaria, and nutrition.",
+    "Explain climate challenges in the Sahel including desertification, coastal erosion, and droughts.",
+    "Argue for renewable energy, reforestation, and waste reduction."
+  ],
+  "prerequis": [
+    "Maîtrise du lexique environnemental de base acquis en classe de Première.",
+    "Capacité à rédiger une argumentation structurée en anglais sur des sujets de société."
+  ],
+  "sections": [
+    {
+      "titre": "1. Public Health Challenges and Preventive Strategies in Sub-Saharan Africa",
+      "explication_complete": [
+        "Public health remains one of the most critical pillars of sustainable development in Senegal and across Sub-Saharan Africa. Ensuring the welfare of populations requires addressing systemic challenges related to access to clean water, proper sanitation, and the control of vector-borne diseases such as malaria. Malaria continues to impose a heavy socio-economic burden on vulnerable communities, particularly young children and pregnant women. Preventive strategies, therefore, rely heavily on community-based interventions, systematic vaccination campaigns, and public health education.",
+        "Nutrition is another cornerstone of public health. Malnutrition and food insecurity weaken immune systems, increasing susceptibility to infectious diseases. Interventions must combine medical treatments with nutritional education, promoting locally sourced foods and balanced diets. Furthermore, strengthening health infrastructure in rural areas like Tambacounda or Kédougou is essential to bridge the gap between urban centers like Dakar and remote villages."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Key Vocabulary for Public Health",
+          "contenu": "To discuss health issues accurately, use precise terms: 'outbreak' (épidémie), 'waterborne diseases' (maladies d'origine hydrique), 'malnutrition' (malnutrition), 'healthcare access' (accès aux soins de santé), and 'preventive measures' (mesures préventives)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Structuring an Essay on Health Issues",
+          "contenu": "When writing an essay on public health for the Baccalaureate, follow a three-part structure: Introduction (hook, definition of the health issue, thesis statement), Body Paragraphs (causes, current challenges, government and community solutions), and Conclusion (summary of main points and a forward-looking perspective)."
+        }
+      ],
+      "formules": [
+        "Health + Sanitation = Sustainable Human Capital",
+        "Prevention > Cure"
+      ]
+    },
+    {
+      "titre": "2. Climate Challenges in the Sahel: Desertification, Droughts, and Coastal Erosion",
+      "explication_complete": [
+        "The Sahelian region, stretching across Senegal from the northern silts to the arid zones, faces unprecedented environmental disruptions. Climate change has intensified the frequency and severity of droughts, leading to accelerated desertification. As arable land turns into barren soil, traditional agricultural and pastoral livelihoods are severely threatened, driving rural-urban migration towards major hubs like Dakar and Thiès.",
+        "In addition to inland degradation, coastal areas such as Saint-Louis and Rufisque are experiencing severe coastal erosion due to rising sea levels and intense storm surges. Entire communities are displaced, and vital marine ecosystems are destroyed. Addressing these challenges requires coordinated regional initiatives, such as the Great Green Wall project, which aims to combat land degradation and restore degraded ecosystems across the Sahel."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Common Vocabulary Pitfall",
+          "contenu": "Do not confuse 'weather' (météo, atmospheric conditions over a short period) with 'climate' (climat, long-term patterns). When discussing global warming and Sahelian challenges, always use 'climate change'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Case Study: Coastal Erosion in Saint-Louis",
+          "contenu": "Saint-Louis, a UNESCO World Heritage site, is highly vulnerable to rising sea waves. Encroaching oceans have destroyed homes in the historically significant neighborhoods of Goxu Mbacc, forcing the relocation of thousands of residents. This exemplifies the direct human cost of global climate dynamics."
+        }
+      ],
+      "formules": [
+        "Global Emissions -> Local Vulnerability (Sahel & Coastlines)"
+      ]
+    },
+    {
+      "titre": "3. Environmental Stewardship: Renewable Energy, Reforestation, and Waste Reduction",
+      "explication_complete": [
+        "Mitigating environmental degradation requires a decisive shift toward sustainable practices. Renewable energy sources—such as solar power, wind energy, and biomass—offer a viable alternative to fossil fuels, reducing carbon footprints while expanding energy access to off-grid rural communities. Senegal has made significant strides in this domain with large-scale solar power plants in Bokhol and Méouane.",
+        "Simultaneously, reforestation initiatives play a dual role: they capture carbon dioxide and restore soil fertility while providing sustainable economic opportunities for local populations. Finally, waste reduction and management remain pressing concerns in urban areas. Implementing circular economy models, promoting recycling, and banning single-use plastics are essential steps toward fostering true environmental welfare."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Argumentative Essay Argumentation",
+          "contenu": "Use transition words to link environmental degradation to solutions: 'Consequently' (par conséquent), 'Furthermore' (en outre), 'On the one hand... On the other hand...' (d'une part... d'autre part), and 'To mitigate these impacts' (pour atténuer ces impacts)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Modal Verbs for Recommendations",
+          "contenu": "To express necessity or give strong advice in environmental arguments, use modal verbs correctly: 'Governments must invest in solar energy', 'Citizens should reduce plastic usage', and 'Communities ought to protect local forests'."
+        }
+      ],
+      "formules": [
+        "Renewable Energy + Reforestation = Sustainable Future"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulary Matching and Sentence Building",
+      "enonce": "Match each environmental or health term with its correct definition, then use three of them in meaningful sentences related to Senegal's environmental context.",
+      "corrige_etapes": [
+        "Step 1: Identify terms (Desertification, Vaccination, Coastal erosion, Renewable energy).",
+        "Step 2: Match Desertification with the process by which fertile land becomes desert.",
+        "Step 3: Match Coastal erosion with the wearing away of land by the sea.",
+        "Step 4: Draft sentences: 1. Desertification threatens agriculture in northern Senegal. 2. Coastal erosion forces families to leave Saint-Louis. 3. Solar power is a promising renewable energy source."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Argumentative Writing on Public Health",
+      "enonce": "Write a 200-word paragraph arguing whether community-based prevention is more effective than hospital-centric treatment in rural Senegal.",
+      "corrige_etapes": [
+        "Step 1: State your thesis clearly in the topic sentence.",
+        "Step 2: Provide arguments for community prevention (accessibility, education, lower cost).",
+        "Step 3: Acknowledge the limits (serious cases still require hospitals).",
+        "Step 4: Conclude with a synthesized viewpoint on combining both approaches."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Baccalaureate Style Reading Comprehension and Expression",
+      "enonce": "Read the following hypothetical excerpt: 'Climate change is no longer a distant threat in West Africa; it is an everyday reality reshaping livelihoods from the peanut basin to the coastal fishing towns.' Answer the following question: How does climate change impact both rural and urban areas in Senegal according to the text and your knowledge?",
+      "corrige_etapes": [
+        "Step 1: Analyze the prompt to isolate rural impacts (droughts, failed crops, rural exodus) and urban impacts (overcrowding in Dakar, coastal flooding).",
+        "Step 2: Structure the response with clear referencing to the text excerpt.",
+        "Step 3: Conclude with a strong argumentative summary regarding the need for regional adaptation strategies."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Environmental Policy Analysis",
+      "enonce": "Analyze the impact of the ban on single-use plastics implemented in Senegal. List two positive environmental outcomes and one economic challenge it presents to local vendors.",
+      "corrige_etapes": [
+        "Step 1: Identify positive environmental outcomes (reduction of street litter, protection of marine life in the Atlantic).",
+        "Step 2: Identify economic challenge (increased packaging costs for small shopkeepers and street food vendors).",
+        "Step 3: Synthesize how policymakers can support vendors during transitions."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the primary objective of the Great Green Wall project in Africa?",
+      "options": [
+        "To build a massive tourist railway across the continent",
+        "To combat desertification and land degradation in the Sahel",
+        "To create an electric highway through the Sahara",
+        "To extract underground water reserves for industrial use"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Great Green Wall is an African-led initiative aiming to combat desertification, restore degraded land, and sequester carbon across the Sahel."
+    },
+    {
+      "question": "Which of the following is considered a waterborne disease often linked to sanitation issues?",
+      "options": [
+        "Malaria",
+        "Cholera",
+        "Asthma",
+        "Diabetes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cholera is a classic waterborne disease spread through contaminated drinking water and poor sanitation."
+    },
+    {
+      "question": "What term describes the wearing away of land along a shoreline by wave action?",
+      "options": [
+        "Deforestation",
+        "Desertification",
+        "Coastal erosion",
+        "Urban sprawl"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coastal erosion refers specifically to the loss of coastal land due to sea level rise and waves, heavily affecting towns like Saint-Louis."
+    },
+    {
+      "question": "Which energy source is most abundant and sustainable in Senegal due to its geographical location?",
+      "options": [
+        "Nuclear energy",
+        "Geothermal energy",
+        "Solar energy",
+        "Tidal energy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Senegal benefits from high levels of sunshine throughout the year, making solar energy a prime renewable resource."
+    },
+    {
+      "question": "Why is public health prevention emphasized over curative medicine in developing regions?",
+      "options": [
+        "It is more expensive than hospitals",
+        "It reduces the overall burden on limited healthcare infrastructure",
+        "It eliminates the need for doctors entirely",
+        "It only focuses on urban populations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prevention reduces the incidence of diseases, preventing healthcare systems from being overwhelmed and saving critical financial resources."
+    },
+    {
+      "question": "Which modal verb is best used to express a strong obligation or recommendation for environmental protection?",
+      "options": [
+        "Might",
+        "Must",
+        "Can",
+        "Could"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Must' expresses strong obligation and necessity when discussing urgent ecological responsibilities."
+    }
+  ],
+  "fiche_memo": [
+    "Public health relies heavily on vaccination, clean water access, and nutritional education.",
+    "Malaria is a major vector-borne disease managed through preventive measures like bed nets and medical treatments.",
+    "Sahelian climate challenges include severe droughts, erratic rainfall, and rapid desertification.",
+    "Coastal erosion severely threatens historical coastal settlements like Saint-Louis in Senegal.",
+    "Transitioning to renewable energy (solar, wind) is essential for sustainable national development.",
+    "Reforestation helps restore soil fertility, capture carbon, and protect vulnerable ecosystems."
+  ],
+  "lexique": [
+    {
+      "terme": "Desertification",
+      "definition": "The process by which fertile land becomes desert, typically as a result of drought, deforestation, or inappropriate agriculture."
+    },
+    {
+      "terme": "Coastal erosion",
+      "definition": "The wearing away of land and the removal of beach or dune sediments by wave action, tidal currents, and sea-level rise."
+    },
+    {
+      "terme": "Vector-borne disease",
+      "definition": "An illness caused by parasites, viruses, and bacteria transmitted by vectors such as mosquitoes."
+    },
+    {
+      "terme": "Reforestation",
+      "definition": "The restocking of existing forests and woodlands that have been depleted, usually through deforestation."
+    },
+    {
+      "terme": "Renewable energy",
+      "definition": "Energy derived from natural resources that replenish themselves faster than they are consumed, such as solar and wind power."
+    },
+    {
+      "terme": "Malnutrition",
+      "definition": "Lack of proper nutrition, caused by not having enough food or not eating enough balanced meals."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of public health challenges, climate issues in the Sahel, and environmental stewardship strategies for Terminale students."
+}

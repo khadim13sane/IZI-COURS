@@ -1,0 +1,267 @@
+{
+  "id": "tle-ang-15-trade-professions",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Theme: Trade, Professions and Occupations",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Master vocabulary of careers, skills, entrepreneurship and working conditions",
+    "Discuss youth employment, vocational training and informal vs formal jobs",
+    "Compare conventional commerce and fair trade",
+    "Analyze professional situations and express opinions in formal English"
+  ],
+  "prerequis": [
+    "Intermediate English grammar (modal verbs, present perfect vs past simple)",
+    "Basic socio-economic concepts related to employment and commerce",
+    "Ability to write structured argumentative essays"
+  ],
+  "sections": [
+    {
+      "titre": "1. Careers, Skills and the Changing Job Market in West Africa",
+      "explication_complete": [
+        "The contemporary labor market in Senegal and across West Africa is undergoing a profound transformation. With a young, dynamic population and the rise of digital technologies, traditional career paths are evolving. Young graduates must now combine academic degrees with technical and soft skills to remain competitive.",
+        "Vocational training (FPET) has become a cornerstone of economic development, providing hands-on expertise in fields such as agribusiness, renewable energy, and information technology. At the same time, entrepreneurship is no longer seen merely as an alternative to wage employment, but as the primary driver of sustainable economic growth and job creation in local communities from Dakar to Ziguinchor.",
+        "Furthermore, understanding the distinction between the formal sector—characterized by registered companies, taxation, and labor protections—and the informal sector—which employs a vast majority of the urban and rural workforce—is essential for analyzing modern economic structures and labor rights in developing nations."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Key Lexical Fields: Employment vs. Unemployment",
+          "contenu": "To discuss professional integration accurately, distinguish between 'wage employment' (salariat), 'self-employment' (travail indépendant), 'entrepreneurship' (entrepreneuriat), and 'underemployment' (sous-emploi). Avoid confusing 'job' (a specific task or position) with 'work' (the general activity) and 'career' (the long-term professional journey)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyzing an Essay Prompt on Youth Employment",
+          "contenu": "When facing a Baccalauréat essay prompt about youth employment, structure your argument into three parts: 1. Diagnosis of the current situation (brain drain, lack of formal jobs). 2. Evaluation of government and private initiatives (vocational centers, micro-credits). 3. Personal perspective on self-reliance and the potential of the digital economy."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Common Vocabulary Pitfalls",
+          "contenu": "Do not translate 'CV' as 'Curriculum' in English; use 'Resume' (US) or 'CV' (UK). Similarly, avoid 'boss' in formal academic writing when referring to employers or managers; prefer 'employer', 'manager', or 'executive'."
+        }
+      ],
+      "formules": [
+        "To bridge the employment gap",
+        "To foster self-reliance",
+        "To acquire hands-on experience",
+        "The informal sector acts as a safety net"
+      ]
+    },
+    {
+      "titre": "2. Working Conditions, Labor Rights and Youth Empowerment",
+      "explication_complete": [
+        "Decent work, as defined by the International Labour Organization (ILO), involves opportunities for work that is productive and delivers a fair income, security in the workplace, and social protection for families. In many developing economies, ensuring these standards across both formal and informal sectors remains a major public policy challenge.",
+        "In Senegal, labor laws protect workers against unfair dismissal, guarantee minimum wages, and regulate working hours. However, enforcement in informal micro-enterprises, street vending, and domestic work is notoriously difficult. Youth empowerment relies heavily on closing this protection gap and ensuring that young workers are not exploited in precarious positions.",
+        "Moreover, continuous professional development and continuous learning are vital. Workers must adapt to automated processes and globalization, making lifelong training an indispensable tool for career progression and economic security."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Grammar Focus: Expressing Obligation and Recommendation in Professional Contexts",
+          "contenu": "Use modal verbs effectively: 'must' or 'have to' for strict legal obligations (e.g., 'Employers must respect labor codes'), 'should' or 'ought to' for strong recommendations (e.g., 'The government should invest more in vocational schools'), and 'can' or 'could' for abilities and possibilities."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Sentence Transformation: Modal Verbs",
+          "contenu": "Original: It is mandatory for companies to provide safe working conditions.\nTransformation using a modal: Companies must provide safe working conditions.",
+          "conclusion": "Always check whether the original sentence expresses obligation, permission, or prohibition."
+        }
+      ],
+      "formules": [
+        "Decent work standards",
+        "Labor rights and social protection",
+        "Precarious working conditions",
+        "To enforce safety regulations"
+      ]
+    },
+    {
+      "titre": "3. Conventional Commerce versus Fair Trade",
+      "explication_complete": [
+        "Global trade has traditionally operated on a conventional model focused primarily on profit maximization, often to the detriment of small-scale producers in developing countries. In agricultural sectors, such as peanut or mango production in Senegal, farmers frequently face volatile international market prices that barely cover their production costs.",
+        "Fair trade emerges as a vital alternative trading partnership based on dialogue, transparency, and respect. It seeks greater equity in international trade by offering better trading conditions to marginalized producers and workers. Key principles include fair prices, decent working conditions, environmental sustainability, and direct trade relationships.",
+        "By supporting fair trade cooperatives, consumers in both local and global markets contribute to community development, education, and health infrastructure in rural areas, transforming commerce into an instrument of social justice."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Comparative Structures in English",
+          "contenu": "When comparing conventional commerce and fair trade, use comparative adjectives ('Fair trade is fairer than conventional trade'), equality structures ('Conventional trade is not as sustainable as fair trade'), and connectors of contrast ('Whereas conventional commerce prioritizes profit, fair trade emphasizes social equity')."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Structuring a Contrast Paragraph",
+          "contenu": "Start with a topic sentence introducing the two economic models. Provide specific evidence regarding pricing and producer welfare for conventional trade, followed by the fair trade alternative. Conclude with an assessment of their long-term impact on local economies."
+        }
+      ],
+      "formules": [
+        "To bridge the gap between producers and consumers",
+        "Price volatility in global markets",
+        "Socially responsible consumerism",
+        "Sustainable livelihoods"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulary Matching on Careers and Jobs",
+      "enonce": "Match each definition with the correct professional term: 1. A person who starts their own business bearing financial risks. 2. Work that provides no security, benefits, or legal protection. 3. Money earned regularly for working. 4. A period of learning a practical skill on the job.",
+      "corrige_etapes": [
+        "Step 1: Analyze definition 1 ('starts a business') -> Entrepreneur.",
+        "Step 2: Analyze definition 2 ('no security or protection') -> Precarious work / Informal employment.",
+        "Step 3: Analyze definition 3 ('money earned regularly') -> Salary / Wage.",
+        "Step 4: Analyze definition 4 ('learning a practical skill') -> Apprenticeship / Vocational training."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Grammar Transformation: Expressing Advice and Obligation",
+      "enonce": "Rewrite the following sentences using the modal verbs provided in parentheses: a) It is important for young entrepreneurs to write a solid business plan. (should) ; b) Workers are forced to accept low wages in the informal sector. (have to) ; c) It is forbidden to employ children under the age of 16 in formal factories. (must not).",
+      "corrige_etapes": [
+        "Step 1: Young entrepreneurs should write a solid business plan.",
+        "Step 2: Workers in the informal sector have to accept low wages.",
+        "Step 3: Employers must not employ children under the age of 16 in formal factories."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Reading Comprehension Analysis",
+      "enonce": "Read the following short excerpt regarding agricultural trade in Senegal and answer the question: 'Mango producers in the Niayes region often struggle with post-harvest losses and middleman exploitation. Fair trade cooperatives have enabled farmers to negotiate collectively, secure fairer prices, and invest in cold storage facilities.' Question: Explain in your own words how fair trade transforms the economic reality of Niayes mango farmers.",
+      "corrige_etapes": [
+        "Step 1: Identify the main problem mentioned (post-harvest losses and middlemen exploitation).",
+        "Step 2: Note the solution brought by fair trade (collective bargaining and fair pricing).",
+        "Step 3: Explain the long-term benefit (ability to invest in cold storage, improving independence and income stability).",
+        "Step 4: Synthesize the answer clearly in formal English."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalauréat Style Essay Writing",
+      "enonce": "Topic: 'Some people argue that youth unemployment in West Africa can only be solved through massive industrialization and formal job creation, while others believe that self-employment and digital entrepreneurship are the true keys to the future.' Write a well-structured essay of 250 to 300 words discussing both views and giving your own opinion, contextualized with examples from Senegal (e.g., Dakar tech hubs, vocational training initiatives).",
+      "corrige_etapes": [
+        "Step 1: Introduction (Hook defining the employment crisis in Senegal, thesis statement presenting both industrialization and digital entrepreneurship).",
+        "Step 2: Body Paragraph 1 (Arguments for industrialization and formal employment: stability, labor protection, large-scale hiring).",
+        "Step 3: Body Paragraph 2 (Arguments for digital entrepreneurship and self-employment: agility, low initial capital, alignment with youth skills in urban centers like Dakar).",
+        "Step 4: Personal stance (Combining both approaches: hybrid economic models where vocational training supports both sectors).",
+        "Step 5: Conclusion (Summarizing main points and opening to broader economic perspectives)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the term 'informal sector' primarily refer to in developing economies?",
+      "options": [
+        "State-owned enterprises with guaranteed pensions",
+        "Economic activities operating outside government regulation and taxation",
+        "Multinational corporations listed on stock exchanges",
+        "Strictly regulated banking institutions"
+      ],
+      "correctIndex": 1,
+      "explanation": "The informal sector encompasses businesses and workers operating outside formal legal frameworks, taxes, and labor protections."
+    },
+    {
+      "question": "Which modal verb best expresses a strict legal obligation in labor regulations?",
+      "options": [
+        "Might",
+        "Should",
+        "Must",
+        "Could"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Must' is used to express strict obligations, rules, and laws that cannot be broken."
+    },
+    {
+      "question": "What is the primary objective of fair trade?",
+      "options": [
+        "Maximizing corporate profit at all costs",
+        "Eliminating all international shipping",
+        "Ensuring better trading conditions and equity for marginalized producers",
+        "Reducing product quality to lower prices"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fair trade aims to create sustainable trading partnerships that empower producers in developing countries through fair prices and decent conditions."
+    },
+    {
+      "question": "Which professional profile best describes someone who creates a new enterprise bearing financial risks for profit?",
+      "options": [
+        "An employee",
+        "An entrepreneur",
+        "A civil servant",
+        "A consumer"
+      ],
+      "correctIndex": 1,
+      "explanation": "An entrepreneur is defined by innovation, risk-taking, and business creation."
+    },
+    {
+      "question": "What is a major advantage of vocational training (FPET) for young people?",
+      "options": [
+        "It focuses exclusively on ancient history",
+        "It provides immediate hands-on skills for the job market",
+        "It guarantees retirement at age 35",
+        "It replaces all university education"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vocational training equips learners with practical, technical competencies demanded by employers."
+    },
+    {
+      "question": "In English business correspondence, what is a 'resume'?",
+      "options": [
+        "A summary of a movie plot",
+        "A formal document detailing a job applicant's education and work experience",
+        "A tax declaration form",
+        "A contract of sale"
+      ],
+      "correctIndex": 1,
+      "explanation": "A resume (or CV) summarizes professional background, education, and skills for job applications."
+    }
+  ],
+  "fiche_memo": [
+    "Vocational training (FPET) is essential for equipping youth with practical skills for modern markets.",
+    "The informal sector provides a vital safety net but often lacks social protection and labor rights.",
+    "Entrepreneurship and self-employment drive innovation and economic resilience in West Africa.",
+    "Fair trade prioritizes social justice, environmental sustainability, and fair compensation for producers.",
+    "Modal verbs like 'must' and 'should' are crucial for discussing duties, rules, and professional recommendations.",
+    "Comparing economic models requires precise comparative adjectives and transition words of contrast."
+  ],
+  "lexique": [
+    {
+      "terme": "Entrepreneurship",
+      "definition": "The activity of setting up a business or businesses, taking on financial risks in the hope of profit."
+    },
+    {
+      "terme": "Informal sector",
+      "definition": "The part of an economy that is neither taxed nor monitored by any form of government."
+    },
+    {
+      "terme": "Fair trade",
+      "definition": "Trade in which fair prices are paid to producers in developing countries."
+    },
+    {
+      "terme": "Vocational training",
+      "definition": "Training that emphasizes skills and knowledge required for a particular trade or occupation."
+    },
+    {
+      "terme": "Decent work",
+      "definition": "Productive work for women and men in conditions of freedom, equity, security, and human dignity."
+    },
+    {
+      "terme": "Labor rights",
+      "definition": "Legal rights and human rights relating to labor and relations between workers and employers."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of careers, vocational training, formal vs informal labor markets, and the principles of fair trade versus conventional commerce."
+}

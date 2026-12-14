@@ -1,0 +1,226 @@
+{
+  "id": "tle-hist-12-negro-africain-organisation",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Organisation sociale, politique et économique négro-africaine",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la structure sociale traditionnelle (lignage, famille étendue, castes, classes d'âge)",
+    "Expliquer l'organisation politique, des conseils des anciens aux monarchies sacrées et contre-pouvoirs",
+    "Caractériser l'économie traditionnelle fondée sur l'inaliénabilité de la terre, le travail collectif et les marchés locaux"
+  ],
+  "prerequis": [
+    "Notions de base sur l'histoire précoloniale de l'Afrique de l'Ouest",
+    "Compréhension des structures anthropologiques fondamentales (parenté, alliance)",
+    "Notions élémentaires d'anthropologie économique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les structures sociales et les solidarités traditionnelles",
+      "explication_complete": [
+        "La société négro-africaine traditionnelle repose avant tout sur le groupe et non sur l'individu isolé. Le socle de cette organisation est la famille étendue, placée sous l'autorité du patriarche ou chef de famille, garant de la cohésion et du culte des ancêtres. Au-delà de la famille, le lignage constitue l'ensemble des descendants en ligne directe d'un ancêtre commun, qu'il soit mythique ou historique.",
+        "Cette armature parentale est complétée par des institutions transversales telles que les classes d'âge et les castes. Les classes d'âge regroupent les individus nés dans une période rapprochée, constituant un instrument privilégié de socialisation, d'éducation civique et de mobilisation pour les travaux d'intérêt général. Quant au système des castes, il regroupe les corps de métiers spécialisés (forgerons, griots, tisserands, cordonniers), indispensables à l'équilibre et au fonctionnement de la communauté.",
+        "La solidarité organique est le ciment de ces sociétés. Elle se manifeste par l'entraide mutuelle lors des grands travaux agricoles, les cérémonies familiales et la prise en charge des veuves et des orphelins. L'individualisme y est perçu comme une rupture de l'ordre cosmique et social."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Principe de la primauté du groupe",
+          "contenu": "Dans la société négro-africaine traditionnelle, l'identité de l'individu se définit par son appartenance au clan, au lignage et à la communauté villageoise. Le droit coutumier privilégie toujours l'intérêt collectif sur l'intérêt particulier."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Nuance sur la notion de caste",
+          "contenu": "Il convient d'éviter l'assimilation hâtive entre le système des castes en Afrique noire et le système des castes en Inde. En Afrique de l'Ouest, les castes (nyamakala) désignent des corps de métiers dépositaires de savoirs ésotériques et techniques, et non des strates étanches fondées sur une hiérarchie de pureté religieuse."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. L'organisation politique : entre monarchies sacrées et contre-pouvoirs",
+      "explication_complete": [
+        "L'exercice du pouvoir politique en Afrique noire précoloniale se caractérise par une grande diversité, allant des sociétés acéphales ou gérontocratiques (où le pouvoir est exercé par un conseil des anciens) aux vastes empires centralisés (Ghana, Mali, Songhaï, Jolof).",
+        "Dans le cadre des monarchies sacrées, le souverain (que ce soit le Bourba au Jolof, le Damel au Cayor ou le Mansa au Mali) détient un pouvoir légitimé par le sacré et les ancêtres. Il est le garant de la fertilité de la terre et de la prospérité du royaume. Cependant, ce pouvoir absolu en apparence est strictement tempéré par des contre-pouvoirs institutionnels.",
+        "Le conseil des grands électeurs, les assemblées de notables, les dignitaires religieux et les institutions coutumières veillent au respect des us et coutumes. Si le souverain venait à rompre le pacte social ou à tyranniser son peuple, des mécanismes de destitution, tels que le suicide rituel exigé du Damel au Cayor ou l'exil forcé, étaient mis en œuvre pour rétablir l'ordre constitutionnel."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'une institution politique traditionnelle",
+          "contenu": "Pour analyser une institution politique traditionnelle comme le système des Damels au Cayor, il faut identifier : 1. La source de la légitimité du pouvoir. 2. Les contre-pouvoirs (le Grand Diaraf, les ceddo). 3. Les limites constitutionnelles imposées au souverain."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le contre-pouvoir des Jaraaf dans l'Empire du Jolof",
+          "contenu": "Dans l'Empire du Jolof, le Bourba Jolof était élu par un collège de grands électeurs dominé par les Jaraaf. Ce système empêchait l'autocratie pure et garantissait l'équilibre entre les différentes provinces composant l'empire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'économie traditionnelle : terre, travail et échanges",
+      "explication_complete": [
+        "L'économie traditionnelle négro-africaine repose essentiellement sur l'agriculture pluviale, l'élevage pastoral et la cueillette. Le facteur de production fondamental est la terre, considérée non pas comme une marchandise aliénable, mais comme un bien inaliénable appartenant aux ancêtres, confié aux vivants et destiné aux générations futures.",
+        "Le chef de terre (laman) ou le chef de village distribue les parcels aux différents lignages en fonction de leurs besoins stricts. Le travail est organisé de manière collective. Les champs du village ou du lignage sont cultivés en commun grâce à la mobilisation des classes d'âge (le mbotayé en milieu wolof), garantissant ainsi l'autosuffisance alimentaire.",
+        "Les surplus agricoles et artisanaux alimentent un réseau dynamique de marchés locaux et régionaux. Ces marchés périodiques ne sont pas seulement des lieux d'échange économique, mais aussi des espaces de socialisation, de mariage et d'information politique. Le troc y côtoie l'utilisation de monnaies primitives (cauris, barres de sel, lingots de fer)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le principe de l'inaliénabilité de la terre",
+          "contenu": "La terre ne s'achète pas et ne se vend pas. Elle est un patrimoine sacré inaliénable. L'usufruit peut être concédé, mais la propriété éminente demeure attachée à la communauté et aux ancêtres."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "La structure de la famille étendue et du lignage",
+      "enonce": "Dans un village de la savane sénégalaise, la gestion des greniers communs et l'attribution des terres de culture incombent au patriarche. Expliquez comment cette structure lignagère garantit la cohésion sociale et prévient la pauvreté individuelle.",
+      "corrige_etapes": [
+        "Identifier le rôle central du patriarche comme régulateur des ressources du lignage.",
+        "Expliquer la mise en commun des récoltes dans les greniers collectifs qui protègent les ménages en cas de soudure difficile.",
+        "Démontrer que la prise en charge collective des membres empêche l'exclusion sociale et la précarité individuelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Monarchie et contre-pouvoirs dans l'ancien Sénégal",
+      "enonce": "Analysez le rôle des assemblées de notables et des dignitaires dans la limitation du pouvoir des rois (Loul, Damel, Bourba) dans les sociétés ouest-africaines précoloniales.",
+      "corrige_etapes": [
+        "Poser le paradoxe de la monarchie sacrée : un pouvoir fort mais soumis à des contraintes coutumières strictes.",
+        "Mettre en évidence le rôle des électeurs et des conseils (comme le Grand Conseil du Cayor) qui participent à la désignation et au contrôle du souverain.",
+        "Conclure sur l'existence d'une véritable tradition constitutionnelle coutumière en Afrique précoloniale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Organisation socio-économique de l'Afrique traditionnelle",
+      "enonce": "Sujet : 'L'économie traditionnelle négro-africaine, loin d'être archaïque, était fondée sur une rationalité communautaire axée sur l'autosuffisance et la préservation du milieu.' Discutez cette affirmation en vous appuyant sur le statut de la terre et l'organisation du travail.",
+      "corrige_etapes": [
+        "Introduction : Définir le cadre spatio-temporel de l'Afrique précoloniale, poser la problématique de la rationalité économique non capitaliste et annoncer le plan (le statut sacré et inaliénable de la terre, l'organisation collective du travail et des solidarités).",
+        "Développement partie 1 : Analyser le statut de la terre (inaliénabilité, rôle du laman, gestion intergénérationnelle qui évite la spéculation et la prolétarisation).",
+        "Développement partie 2 : Analyser l'organisation du travail (entraide, classes d'âge, mbotayé, primauté de la sécurité alimentaire sur la recherche exclusive du profit marchand).",
+        "Conclusion : Synthétiser les arguments montrant que cette économie répondait aux impératifs de survie et d'harmonie sociale, tout en ouvrant sur les bouleversements introduits par la colonisation."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le socle fondamental de l'organisation sociale en Afrique noire traditionnelle ?",
+      "options": [
+        "L'État centralisé",
+        "La famille étendue et le lignage",
+        "Le syndicat professionnel",
+        "La classe sociale bourgeoise"
+      ],
+      "correctIndex": 1,
+      "explanation": "La société traditionnelle repose avant tout sur la parenté, incarnée par la famille étendue et le lignage."
+    },
+    {
+      "question": "Comment qualifie-t-on la terre dans l'économie traditionnelle négro-africaine ?",
+      "options": [
+        "Un bien marchand aliénable",
+        "Une propriété privée individuelle",
+        "Un bien sacré et inaliénable appartenant aux ancêtres",
+        "Une ressource entièrement publique gérée par l'administration coloniale"
+      ],
+      "correctIndex": 2,
+      "explanation": "La terre est inaliénable, considérée comme un dépôt sacré confié par les ancêtres aux vivants."
+    },
+    {
+      "question": "Quel rôle jouent les classes d'âge dans la société traditionnelle ?",
+      "options": [
+        "Elles servent uniquement à organiser des festivités musicales",
+        "Elles constituent un instrument de socialisation et de mobilisation pour les travaux collectifs",
+        "Elles élisent directement le roi des empires",
+        "Elles remplacent les conseils de famille"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les classes d'âge structurent la jeunesse pour l'éducation, l'initiation et l'exécution des grands travaux d'intérêt commun."
+    },
+    {
+      "question": "Qu'est-ce qui caractérise le pouvoir dans les monarchies sacrées africaines ?",
+      "options": [
+        "Une absence totale de lois",
+        "Un pouvoir absolu et tyrannique sans aucun contrôle",
+        "Une légitimité sacrée tempérée par des contre-pouvoirs institutionnels et coutumiers",
+        "Un système purement démocratique de type occidental"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bien que sacrées, ces monarchies possédaient des contre-pouvoirs stricts (conseils, dignitaires) pour limiter les dérives."
+    },
+    {
+      "question": "Quelle institution désigne les corps de métiers spécialisés dans l'Afrique de l'Ouest ?",
+      "options": [
+        "Les classes d'âge",
+        "Les castes ou nyamakala",
+        "Les corporations coloniales",
+        "Les conseils des anciens"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les castes regroupent les artisans spécialisés (forgerons, griots, etc.) détenteurs de savoirs techniques."
+    },
+    {
+      "question": "Quel est le principal objectif de l'économie traditionnelle par rapport au profit ?",
+      "options": [
+        "L'accumulation maximale de capital financier",
+        "La recherche de la plus-value boursière",
+        "L'autosuffisance et la cohésion communautaire",
+        "L'exportation systématique vers l'Europe"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'économie traditionnelle privilégie la sécurité alimentaire et la reproduction sociale du groupe plutôt que le profit individuel."
+    }
+  ],
+  "fiche_memo": [
+    "La société traditionnelle est holiste : le groupe prime sur l'individu.",
+    "Le lignage et la famille étendue constituent le socle de la solidarité et de l'identité.",
+    "Les classes d'âge encadrent la jeunesse et assurent la mobilisation pour le travail (mbotayé).",
+    "Les castes (nyamakala) regroupent les corps de métiers spécialisés indispensables à la communauté.",
+    "La terre est inaliénable : elle appartient aux ancêtres, aux vivants et aux générations futures.",
+    "Les monarchies sacrées disposent d'une légitimité religieuse mais sont encadrées par des contre-pouvoirs coutumiers.",
+    "Les marchés locaux sont des carrefours d'échanges économiques et de sociabilité."
+  ],
+  "lexique": [
+    {
+      "terme": "Lignage",
+      "definition": "Ensemble des descendants en ligne directe d'un ancêtre commun connu."
+    },
+    {
+      "terme": "Classes d'âge",
+      "definition": "Groupement d'individus nés au cours d'une même période, unis par des rites d'initiation et des devoirs collectifs."
+    },
+    {
+      "terme": "Castes",
+      "definition": "Groupes sociaux endogames exerçant un métier artisanal ou artistique spécifique (forgerons, griots)."
+    },
+    {
+      "terme": "Inaliénable",
+      "definition": "Caractérise un bien qui ne peut être ni vendu, ni cédé de manière définitive à autrui."
+    },
+    {
+      "terme": "Monarchie sacrée",
+      "definition": "Régime politique où le pouvoir du souverain trouve sa source et sa légitimité dans le sacré et l'ancrage ancestral."
+    },
+    {
+      "terme": "Gérontocratie",
+      "definition": "Système politique où le pouvoir est exercé par les vieillards ou les anciens, réputés pour leur sagesse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Histoire ancienne et précoloniale de l'Afrique",
+  "resume_court": "Étude approfondie de l'organisation sociale (lignage, castes, classes d'âge), politique (monarchies sacrées et contre-pouvoirs) et économique (terre inaliénable, travail collectif) de l'Afrique noire traditionnelle."
+}

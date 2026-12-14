@@ -1,0 +1,225 @@
+{
+  "id": "tle-svt-03-tissu-nerveux",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Structure du tissu nerveux",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Annoter un neurone multipolaire avec ses différents constituants.",
+    "Distinguer la substance grise et la substance blanche.",
+    "Expliquer l'expérience de mérotomie.",
+    "Comprendre le mécanisme de la dégénérescence wallérienne."
+  ],
+  "prerequis": [
+    "Notions de base sur la cellule animale.",
+    "Organisation générale du système nerveux central et périphérique."
+  ],
+  "sections": [
+    {
+      "titre": "1. Organisation générale du neurone et du tissu nerveux",
+      "explication_complete": [
+        "Le tissu nerveux est constitué de cellules hautement spécialisées appelées neurones et de cellules de soutien formant la névroglie ou gliocytes. Le neurone est l'unité anatomique, fonctionnelle et trophique du système nerveux. Il est caractérisé par son excitabilité et sa conductibilité.",
+        "Morphologiquement, un neurone multipolaire classique comprend un corps cellulaire ou soma, des prolongements cytoplasmiques courts et ramifiés appelés dendrites, et un prolongement unique et long, l'axone. Le soma renferme le noyau, un cytoplasme riche en organites (réticulum endoplasmique rugueux formant les corps de Nissl, appareil de Golgi, mitochondries) témoignant d'une intense activité métabolique et de synthèse protéique.",
+        "L'axone prend naissance au niveau d'une zone conique appelée cône d'émergence. Il se termine par des arborisations terminales renflées en boutons synaptiques. Tout au long de son trajet, l'axone peut être entouré d'une gaine protectrice et isolante : la gaine de myéline. Cette gaine est discontinue, interrompue à intervalles réguliers par les nœuds de Ranvier, ce qui permet une conduction rapide de l'influx nerveux."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Polarité fonctionnelle du neurone",
+          "contenu": "Les messages nerveux circulent toujours dans le même sens : des dendrites et du soma (zone réceptrice) vers le cône d'émergence et l'axone (zone conductrice) jusqu'aux boutons synaptiques (zone effectrice)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur classique sur le noyau",
+          "contenu": "Le noyau du neurone se trouve exclusivement dans le corps cellulaire (soma). L'axone et les dendrites sont des prolongements dépourvus de noyau cellulaire, ce qui conditionne leur dépendance trophique vis-à-vis du soma."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Névroglie, myélinisation et distinction macroscopique",
+      "explication_complete": [
+        "La névroglie assure des rôles de soutien, de protection, d'isolation et de nutrition des neurones. Dans le système nerveux périphérique (SNP), les cellules de Schwann s'enroulent autour des axones pour former la gaine de myéline. Dans le système nerveux central (SNC), ce rôle est dévolu aux oligodendrocytes.",
+        "L'observation macroscopique du système nerveux central (cerveau, moelle épinière) permet de distinguer nettement deux types de substances : la substance grise et la substance blanche. Cette coloration dépend de la présence ou non de myéline.",
+        "La substance grise contient les corps cellulaires des neurones, les dendrites ainsi que les cellules gliales. C'est le siège du traitement des informations. La substance blanche est constituée essentiellement par les fibres nerveuses myélinisées (axones) dont la couleur blanchâtre est due à la nature lipidique de la myéline. Elle assure la transmission des messages entre les différentes régions du système nerveux."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Distinction histologique SNC / SNP",
+          "contenu": "Pour identifier la nature d'un tissu nerveux en coupe histologique, repérer la disposition des corps cellulaires. Dans la moelle épinière, la substance grise est centrale en forme de papillon et la substance blanche est périphérique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Trophicité cellulaire : expériences de mérotomie et dégénérescence wallérienne",
+      "explication_complete": [
+        "Le corps cellulaire joue un rôle trophique fondamental pour l'ensemble du neurone. L'expérience de mérotomie (section chirurgicale d'une fibre nerveuse) met en évidence cette dépendance. Si l'on sectionne un axone, le fragment périphérique séparé du corps cellulaire dégénère rapidement, tandis que le fragment relié au soma survit.",
+        "Ce phénomène de destruction du segment distal de l'axone sectionné est appelé dégénérescence wallérienne. Elle s'accompagne d'une phagocytose des débris cellulaires par les cellules de Schwann et les macrophages. Si le corps cellulaire reste intact, il peut émettre un bourgeon axonal qui repousse le long de la gaine de Schwann restante, permettant dans certains cas une régénération nerveuse.",
+        "Ainsi, le noyau et le cytoplasme du soma synthétisent en permanence les macromolécules indispensables au maintien et au renouvellement des constituants de l'axone par le biais d'un flux axoplasmique antérograde."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une expérience de section nerveuse",
+          "contenu": "Soit un nerf rachidien contenant des fibres sensitives et motrices. Si l'on sectionne la racine dorsale en amont du ganglion spinal (contenant les corps cellulaires), la fibre dégénère vers la périphérie. Si on la sectionne en aval du ganglion, la partie rattachée au corps cellulaire survit, prouvant que le corps cellulaire est le centre trophique.",
+          "conclusion": "La survie de toute fibre nerveuse est subordonnée à son intégrité anatomique et fonctionnelle avec son corps cellulaire d'origine."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des structures d'un neurone",
+      "enonce": "Dans un laboratoire de lycée à Dakar, un élève observe au microscope optique une coupe histologique de tissu nerveux. Il relève la présence de cellules étoilées munies de prolongements. Décrivez les éléments caractéristiques visibles sur un neurone multipolaire type.",
+      "corrige_etapes": [
+        "1. Identifier le corps cellulaire ou soma contenant le noyau volumineux à nucléole visible.",
+        "2. Repérer les dendrites, prolongements cytoplasmiques courts et ramifiés.",
+        "3. Identifier l'axone, prolongement unique et long émergeant du cône d'originaire.",
+        "4. Noter la présence éventuelle de la gaine de myéline et des étranglements ou nœuds de Ranvier."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'un neurone multipolaire montrant le soma, le noyau, les dendrites, l'axone, la gaine de myéline, les nœuds de Ranvier et les boutons synaptiques."
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Interprétation de l'expérience de mérotomie",
+      "enonce": "À l'hôpital régional de Saint-Louis, un patient subit un traumatisme du nerf sciatique suite à un accident de la circulation sur la route nationale. L'examen neurologique montre une interruption de la conduction nerveuse. Expliquez le devenir des fibres nerveuses sectionnées en distinguant la partie centrale et la partie périphérique.",
+      "corrige_etapes": [
+        "1. Rappeler que la section sépare l'axone en deux fragments : un fragment proximal relié au corps cellulaire et un fragment distal isolé.",
+        "2. Analyser le fragment proximal : il conserve son métabolisme et peut initier une repousse grâce à l'activité du soma.",
+        "3. Analyser le fragment distal : coupé de son centre trophique, il subit la dégénérescence wallérienne avec lyse de l'axolemme et de la myéline.",
+        "4. Conclure sur les conditions de la régénération nerveuse dans le système nerveux périphérique guidée par les cellules de Schwann."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Analyse comparative de la substance grise et de la substance blanche",
+      "enonce": "Lors d'une séance de travaux pratiques au Prytanée Militaire de Saint-Louis, des coupes transversales de la moelle épinière de mammifère sont colorées au vert de methyl-pyronine. Comparez l'organisation ultrastructurale et la localisation de la substance grise et de la substance blanche.",
+      "corrige_etapes": [
+        "1. Localiser la substance grise au centre de la moelle épinière, formant une figure en forme de papillon ou de H.",
+        "2. Préciser sa composition : forte concentration de corps cellulaires de neurones, de dendrites et de cellules gliales, colorés intensément par les colorants des acides nucléiques (corps de Nissl).",
+        "3. Localiser la substance blanche en périphérie de la moelle épinière.",
+        "4. Préciser sa composition : faisceaux de fibres nerveuses myélinisées, pauvre en corps cellulaires, expliquant l'aspect clair ou blanchâtre en raison des lipides de la myéline."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Coupe transversale schématique de la moelle épinière mettant en évidence la substance grise centrale et la substance blanche périphérique."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel organite cellulaire est absent de l'axone ?",
+      "options": [
+        "Mitochondries",
+        "Noyau",
+        "Microtubules",
+        "Vésicules de transport"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le noyau est exclusivement localisé dans le corps cellulaire (soma) du neurone."
+    },
+    {
+      "question": "Qu'appelle-t-on la zone de discontinuité de la gaine de myéline ?",
+      "options": [
+        "Fente synaptique",
+        "Cône d'émergence",
+        "Noeud de Ranvier",
+        "Plaque motrice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les nœuds de Ranvier sont des interruptions périodiques de la gaine de myéline le long de l'axone."
+    },
+    {
+      "question": "Quelle structure forme la gaine de myéline dans le système nerveux périphérique ?",
+      "options": [
+        "Astrocyte",
+        "Cellule de Schwann",
+        "Oligodendrocyte",
+        "Microglie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules de Schwann s'enroulent autour des axones dans le SNP pour constituer la myéline."
+    },
+    {
+      "question": "Que traduit la dégénérescence wallérienne ?",
+      "options": [
+        "La mort du corps cellulaire",
+        "La destruction du fragment axonal distal après section",
+        "La multiplication des cellules gliales",
+        "La synthèse active de myéline"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dégénérescence wallérienne correspond à la désintégration du segment d'axone séparé du soma."
+    },
+    {
+      "question": "Où se situent principalement les corps cellulaires dans la moelle épinière ?",
+      "options": [
+        "Dans la substance blanche",
+        "Dans la substance grise",
+        "Dans les racines nerveuses",
+        "Dans la pie-mère uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "La substance grise centrale de la moelle épinière abrite les corps cellulaires des neurones."
+    },
+    {
+      "question": "Quel est le rôle principal des dendrites ?",
+      "options": [
+        "Conduire le message centrifugement",
+        "Recevoir et conduire centripétement les informations",
+        "Sécréter les neurotransmetteurs",
+        "Isoler thermiquement l'axone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les dendrites constituent la zone réceptrice qui conduit l'influx nerveux vers le corps cellulaire."
+    }
+  ],
+  "fiche_memo": [
+    "Le neurone est l'unité structurale et fonctionnelle du tissu nerveux.",
+    "Le corps cellulaire (soma) contient le noyau et constitue le centre trophique du neurone.",
+    "L'axone conduit le message nerveux loin du corps cellulaire.",
+    "La gaine de myéline est interrompue par les nœuds de Ranvier.",
+    "La substance grise contient les corps cellulaires, la substance blanche contient les axones myélinisés.",
+    "La section d'un axone entraîne sa dégénérescence distale ou dégénérescence wallérienne."
+  ],
+  "lexique": [
+    {
+      "terme": "Neurone",
+      "definition": "Cellule excitable constituant l'unité anatomique et fonctionnelle du système nerveux."
+    },
+    {
+      "terme": "Soma",
+      "definition": "Corps cellulaire du neurone renfermant le noyau et les principaux organites."
+    },
+    {
+      "terme": "Axone",
+      "definition": "Prolongement unique du neurone transmettant l'influx nerveux vers d'autres cellules."
+    },
+    {
+      "terme": "Gaine de myéline",
+      "definition": "Revêtement lipidique isolant entourant certains axones et accélérant la conduction."
+    },
+    {
+      "terme": "Nœud de Ranvier",
+      "definition": "Interruption de la gaine de myéline entre deux cellules de Schwann successives."
+    },
+    {
+      "terme": "Dégénérescence wallérienne",
+      "definition": "Destruction du segment distal d'une fibre nerveuse suite à une section."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la structure du tissu nerveux, des composants du neurone multipolaire, de la distinction entre substance grise et blanche, ainsi que des mécanismes de trophicité et de dégénérescence wallérienne."
+}

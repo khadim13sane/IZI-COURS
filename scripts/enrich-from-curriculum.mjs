@@ -156,13 +156,13 @@ EXIGENCES STRICTES :
 5. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.`;
 }
 
-async function generateWithRetry(ai, params, maxRetries = 3) {
+async function generateWithRetry(ai, params, maxRetries = 5) {
   for (let attempt = 1; attempt <= maxRetries; attempt += 1) {
     try {
       return await ai.models.generateContent(params);
     } catch (err) {
       const msg = String(err?.message || err);
-      const isTransient = msg.includes('503') || msg.includes('429') || msg.includes('UNAVAILABLE');
+      const isTransient = msg.includes('503') || msg.includes('429') || msg.includes('UNAVAILABLE') || msg.includes('fetch failed');
       if (!isTransient || attempt === maxRetries) throw err;
       const waitMs = attempt * 5000;
       console.log(`   -> API occupée (${attempt}/${maxRetries}), pause ${waitMs / 1000}s...`);

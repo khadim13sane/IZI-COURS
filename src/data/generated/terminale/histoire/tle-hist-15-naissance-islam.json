@@ -1,0 +1,252 @@
+{
+  "id": "tle-hist-15-naissance-islam",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 15,
+  "titre_chapitre": "La naissance de l’islam : Arabie préislamique et Mouhammad (PSL)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire le cadre géographique, social et religieux de l'Arabie préislamique en mettant en lumière le rôle central de La Mecque et de la tribu des Quraïch",
+    "Retracer les étapes fondatrices de la vie du Prophète Mouhammad (PSL) depuis la révélation en 610 jusqu'à l'Hégire en 622",
+    "Expliquer l'organisation politique, sociale et religieuse de la première communauté musulmane (Oumma) à Médine à travers la Constitution de Médine"
+  ],
+  "prerequis": [
+    "Connaissance générale des civilisations du Proche-Orient ancien",
+    "Notions fondamentales sur les monothéismes abrahamiques (judaïsme et christianisme)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le cadre géographique, social et religieux de l'Arabie préislamique",
+      "explication_complete": [
+        "L'Arabie préislamique, désignée par le terme de Jahiliya (période de l'ignorance), se caractérise par un environnement géographique aride et semi-aride qui a fortement influencé le mode de vie de ses habitants. La majeure partie de la péninsule est occupée par des déserts inhospitaliers, contraignant les populations à adopter soit le nomadisme pastoral à travers l'élevage de dromadaires (les Bédouins), soit le sédentarisme dans les oasis propices à l'agriculture et le long des routes caravanières.",
+        "Sur le plan socio-politique, la structure fondamentale de la société arabe repose sur le système tribal et clanique. Le lien du sang (asabiyya) prime sur toute autre considération, constituant à la fois le ciment de la solidarité collective et la source de perpétuels conflits intertribaux matérialisés par les guerres de vendetta. Chaque tribu est dirigée par un cheikh dont l'autorité dépend du consensus, de la sagesse et de la générosité.",
+        "Au cœur de ce dispositif géo-économique et spirituel émerge La Mecque, cité caravanière majeure contrôlée par la puissante tribu des Quraïch. Grâce à sa position stratégique au carrefour des routes commerciales reliant le Yémen à la Syrie, et abritant le sanctuaire de la Kaaba, La Mecque s'impose comme le pôle commercial et religieux incontesté de la péninsule arabique.",
+        "Sur le plan religieux, le paysage est dominé par un paganisme polythéiste caractérisé par le culte de multiples idoles logées dans la Kaaba, aux côtés de traditions animistes et de vagues réminiscences du monothéisme abrahamique (les Hanifs). Cette diversité religieuse cohabite avec des minorités juives et chrétiennes solidement implantées dans certaines régions comme le Yémen ou à Yathrib."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La structure clanique et l'Asabiyya",
+          "contenu": "Dans l'Arabie préislamique, la survie de l'individu dépend exclusivement de son appartenance tribale. La vengeance privée et la loi du talion régulent les relations entre clans, instaurant un état d'insécurité chronique que seule la période des trêves sacrées parvient à atténuer temporairement."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une civilisation par son contexte géo-économique",
+          "contenu": "Pour traiter toute question portant sur l'Arabie préislamique, il convient de relier systématiquement la rudesse du milieu naturel au nomadisme pastoral et au contrôle des routes caravanières par les Quraïch, facteurs explicatifs de la prospérité et des rivalités mercantiles de La Mecque."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. La Révélation et la prédication mecquoise",
+      "explication_complete": [
+        "C'est dans ce contexte de paganisme dominant et de bouleversements moraux que naît Mouhammad (PSL) vers 570 au sein du clan des Banu Hashim, rattaché à la prestigieuse tribu des Quraïch. Orphelin très tôt, il acquiert une réputation d'intégrité et de probité qui lui vaut le surnom d'Al-Amine (le digne de confiance), consolidée par son mariage avec Khadija.",
+        "Le tournant décisif de sa vie et de l'histoire religieuse mondiale survient en 610, lors d'une retraite spirituelle dans la grotte de Hira, sur le mont An-Nour. C'est là qu'il reçoit la première Révélation coranique par l'intermédiaire de l'archange Gabriel (Jibril), marquant le début de sa mission prophétique. Les premiers versets révélés soulignent l'importance de la lecture, de la science et de la transcendance divine.",
+        "Durant les premières années, la prédication de l'islam se fait de manière discrète, s'adressant d'abord aux proches et aux marginalisés de la société mecquoise. Face à l'affirmation claire du monothéisme strict (le Tawhid) et à la dénonciation de l'idôlatrie, l'aristocratie marchande des Quraïch perçoit le message prophétique non seulement comme une hérésie théologique, mais surtout comme une menace directe contre ses privilèges économiques et son hégémonie politico-religieuse liée au pèlerinage païen de la Kaaba.",
+        "La persécution des premiers musulmans s'intensifie, contraignant certains à un premier exil en Abyssinie. Malgré le boycott économique subi par le clan de Hachim et la disparition douloureuse de ses soutiens les plus fidèles (son épouse Khadija et son oncle Abou Talib lors de l'année de la tristesse), le Prophète poursuit inlassablement sa mission, préparant le terrain à un nouveau souffle pour la communauté."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les motifs de l'hostilité quraïchite",
+          "contenu": "En quoi l'islam menaçait-il les Quraïch ? En prônant l'unicité de Dieu et l'égalité de tous les croyants, l'islam sapait le système hiérarchique tribal et remettait en cause le statut de La Mecque comme sanctuaire polythéiste générateur de revenus considérables issus du pèlerinage et du commerce."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La chronologie de la rupture mecquoise",
+          "contenu": "Ne pas confondre la prédication secrète des trois premières années avec la prédication publique qui a déclenché l'hostilité ouverte des Quraïch. La rupture est idéologique avant d'être politique ou militaire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'Hégire et l'organisation de la première communauté (Oumma) à Médine",
+      "explication_complete": [
+        "Face à l'impasse de la prédication à La Mecque et aux persécutions croissantes, l'horizon s'ouvre à la suite des serments d'allégeance conclus avec des habitants de Yathrib (future Médine), une oasis agricole déchirée par des luttes intestines séculaires entre tribus arabes (les Aus et les Khazraj). En 622, le Prophète Mouhammad (PSL) ordonne l'émigration (l'Hégire) vers Yathrib, marquant le point de départ du calendrier lunaire islamique.",
+        "Arrivé à Médine, le Prophète pose les jalons institutionnels et sociaux d'une novation politique majeure : la fondation de la première Oumma (communauté des croyants). Pour unifier cette société hétérogène composée de musulmans de La Mecque (les Muhajirun), de convertis médinois (les Ansar), de tribus juives et de polythéistes locaux, il rédige un texte fondamental connu sous le nom de Constitution de Médine.",
+        "Ce pacte social et politique définit les droits et les devoirs de chaque composante de la cité. Il instaure la liberté de culte, proclame l'interdiction de toute alliance avec les ennemis extérieurs aux dépens de la cité, et désigne le Prophète comme l'arbitre suprême et l'autorité politique centrale pour régler les litiges.",
+        "Par cette démarche, l'islam transcende les clivages tribaux étroits fondés sur le sang pour fonder une citoyenneté politique et spirituelle basée sur l'adhésion volontaire à des valeurs éthiques et juridiques communes. Médine devient ainsi le laboratoire politico-religieux où s'élabore le modèle de l'État islamique naissant."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La portée juridique et sociale de l'Hégire",
+          "contenu": "L'Hégire (622) n'est pas qu'un simple déplacement géographique ; c'est une rupture géopolitique fondamentale qui transforme la communauté musulmane d'une minorité persécutée à La Mecque en une entité politique souveraine dotée d'un territoire et de lois propres à Médine."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Étudier la Constitution de Médine dans une composition",
+          "contenu": "Pour aborder ce document dans une dissertation ou un commentaire, il faut analyser sa double dimension : la pacification intertribale locale (Aus et Khazraj) et la contractualisation des relations avec les minorités non musulmanes, notamment les tribus juives."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le cadre géographique et socio-économique de l'Arabie préislamique",
+      "enonce": "Expliquez en deux paragraphes en quoi le milieu géographique de la péninsule arabique a déterminé l'existence de deux modes de vie distincts (le nomadisme bédouin et le sédentarisme oasis/caravane) tout en mettant en valeur le rôle stratégique de La Mecque.",
+      "corrige_etapes": [
+        "Étape 1 : Caractériser l'aridité du milieu naturel de la péninsule arabique et son impact sur la rareté des ressources en eau et en terres arables.",
+        "Étape 2 : Définir le nomadisme pastoral des Bédouins basé sur l'élevage de camélidés et la survie clanique.",
+        "Étape 3 : Exposer le sédentarisme centré sur les oasis et les grands axes commerciaux.",
+        "Étape 4 : Mettre en évidence la centralité de La Mecque, carrefour commercial international et sanctuaire religieux contrôlé par les Quraïch."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les causes de l'hostilité quraïchite face à la prédication",
+      "enonce": "Dans un contexte de compétition commerciale à Dakar ou dans un marché régional sénégalais, les monopoles sont souvent jalousement gardés. Analysez les raisons pour lesquelles l'aristocratie marchande des Quraïch s'est farouchement opposée au message du Prophète Mouhammad (PSL) entre 610 et 622.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le contenu fondamental du message prophétique centré sur le monothéisme strict (Tawhid) et l'égalité sociale.",
+        "Étape 2 : Analyser les fondements économiques de la puissance des Quraïch liés au polythéisme et au pèlerinage de la Kaaba.",
+        "Étape 3 : Montrer que la critique de l'idôlatrie était perçue comme un attentat contre la source principale de revenus et le prestige politique de l'aristocratie mecquoise.",
+        "Étape 4 : Conclure sur la nature politique et économique de l'affrontement entre la nouvelle foi et l'ordre établi."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "L'Hégire et la rupture avec l'ordre tribal",
+      "enonce": "L'Hégire de 622 est considérée comme l'événement fondateur de l'histoire politique de l'islam. Démontrez comment ce déplacement a permis de substituer la solidarité de la foi (Oumma) à la solidarité du sang (asabiyya).",
+      "corrige_etapes": [
+        "Étape 1 : Définir le concept d'asabiyya préislamique fondé exclusivement sur les liens du sang et du clan.",
+        "Étape 2 : Expliquer les causes et les circonstances de l'émigration vers Yathrib (Médine) en 622.",
+        "Étape 3 : Analyser la création de la fraternité entre les Muhajirun (émigrés de La Mecque) et les Ansar (auxiliaires médinois).",
+        "Étape 4 : Conclure sur la mutation conceptuelle : la citoyenneté n'est plus tribale mais spirituelle et contractuelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : La naissance de l'islam et la rupture sociopolitique en Arabie",
+      "enonce": "Sujet de type baccalauréat : 'En quoi l'émergence de l'islam à La Mecque et son institutionnalisation à Médine constituent-elles une rupture radicale avec les structures politiques et religieuses de l'Arabie préislamique ?'",
+      "corrige_etapes": [
+        "Étape 1 : Introduction comprenant l'accroche contextuelle sur l'Arabie de la Jahiliya, la problématique sur la double rupture mécco-médinoise, et l'annonce du plan en deux parties (la contestation mecquoise de l'ordre païen et tribal, puis l'innovation institutionnelle et étatique à Médine).",
+        "Étape 2 : Première partie : L'Arabie préislamique et la contestation mecquoise. Mettre en avant le paganisme tribal, l'anarchie des vendettas, et la réaction défensive des Quraïch face au monothéisme égalitaire de l'islam.",
+        "Étape 3 : Seconde partie : L'Hégire et la construction de l'État médinois. Expliquer la Constitution de Médine, la notion d'Oumma, et le dépassement du tribalisme par le contrat social et politique.",
+        "Étape 4 : Conclusion : Synthèse des acquis montrant que l'islam a refondu le paysage géopolitique de la péninsule arabique en unifiant des tribus rivales sous une bannière idéologique et institutionnelle inédite."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment qualifie-t-on la période de l'histoire de l'Arabie qui précède l'avènement de l'islam ?",
+      "options": [
+        "La période des Lumières",
+        "La Jahiliya ou période de l'ignorance",
+        "L'ère des califes bien guidés",
+        "L'âge d'or abbasside"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Jahiliya désigne la période préislamique caractérisée par le paganisme, l'anarchie tribale et l'absence de législation divine révélée."
+    },
+    {
+      "question": "Quelle tribu contrôlait la cité de La Mecque et le sanctuaire de la Kaaba avant l'islam ?",
+      "options": [
+        "Les Banu Hashim",
+        "Les Aus et les Khazraj",
+        "Les Quraïch",
+        "Les Ghassanides"
+      ],
+      "correctIndex": 2,
+      "explanation": "La puissante tribu des Quraïch contrôlait La Mecque, tirant d'immenses profits du commerce caravanière et du pèlerinage païen."
+    },
+    {
+      "question": "En quelle année s'est produite la première Révélation coranique dans la grotte de Hira ?",
+      "options": [
+        "570",
+        "610",
+        "622",
+        "632"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Révélation a débuté en 610 lorsque le Prophète Mouhammad (PSL) avait environ quarante ans."
+    },
+    {
+      "question": "Quel événement marque le point de départ du calendrier hégirien (islamique) ?",
+      "options": [
+        "La naissance du Prophète",
+        "La première Révélation",
+        "L'émigration de La Mecque à Médine",
+        "La prise de La Mecque"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Hégire, c'est-à-dire l'émigration du Prophète et de ses compagnons de La Mecque à Yathrib (Médine) en 622, sert de fondement au calendrier lunaire islamique."
+    },
+    {
+      "question": "Quel est le nom du pacte fondamental rédigé par le Prophète à son arrivée à Médine pour organiser la cité ?",
+      "options": [
+        "Le Traité de Hudaybiya",
+        "La Constitution de Médine",
+        "Le Pacte de l'Aqaba",
+        "La Déclaration de La Mecque"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Constitution de Médine est le texte fondateur qui organise la coexistence pacifique et les droits politiques de toutes les composantes de la nouvelle cité."
+    },
+    {
+      "question": "Comment appelle-t-on la communauté des croyants fondée à Médine qui transcende les liens tribaux ?",
+      "options": [
+        "L'Asabiyya",
+        "L'Oumma",
+        "Le Diwan",
+        "La Shura"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Oumma représente la communauté universelle des musulmans unie par la foi par-delà les origines ethniques et tribales."
+    }
+  ],
+  "fiche_memo": [
+    "Jahiliya : Période historique de l'Arabie préislamique caractérisée par le paganisme et l'absence de loi révélée.",
+    "Rôle de La Mecque : Carrefour caravanier majeur et sanctuaire religieux dominé par la tribu des Quraïch.",
+    "Année 610 : Date de la première Révélation coranique reçue par le Prophète Mouhammad (PSL) dans la grotte de Hira.",
+    "Opposition mecquoise : Hostilité de l'aristocratie quraïchite motivée par des craintes économiques et politiques face au monothéisme.",
+    "Hégire (622) : Émigration de La Mecque vers Yathrib (Médine), acte fondateur du calendrier musulman et de l'État islamique.",
+    "Constitution de Médine : Pacte social et politique unissant les musulmans (Muhajirun et Ansar) et les tribus non musulmanes sous une autorité arbitrale commune.",
+    "Oumma : Première communauté des croyants fondée sur la foi (Tawhid) et remplaçant la solidarité tribale du sang (asabiyya)."
+  ],
+  "lexique": [
+    {
+      "terme": "Jahiliya",
+      "definition": "Terme islamique désignant la période de l'ignorance et du paganisme en Arabie avant l'avènement de l'islam."
+    },
+    {
+      "terme": "Asabiyya",
+      "definition": "Concept de solidarité clanique et tribale fondé sur les liens du sang dans l'Arabie ancienne."
+    },
+    {
+      "terme": "Quraïch",
+      "definition": "Tribu aristocratique et marchande influente de La Mecque qui contrôlait le commerce et la Kaaba."
+    },
+    {
+      "terme": "Hégire",
+      "definition": "Émigration des musulmans de La Mecque vers Médine en 622, marquant le début de l'ère islamique."
+    },
+    {
+      "terme": "Oumma",
+      "definition": "Communauté supranationale et spirituelle des musulmans fondée sur l'adhésion à l'islam."
+    },
+    {
+      "terme": "Muhajirun",
+      "definition": "Émigrés musulmans ayant quitté La Mecque pour s'installer à Médine aux côtés du Prophète."
+    },
+    {
+      "terme": "Ansar",
+      "definition": "Auxiliaires médinois, habitants de Yathrib qui ont accueilli et soutenu le Prophète et les émigrés."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre analyse la transition historique de l'Arabie préislamique, marquée par le tribalisme et le paganisme mecquois, vers l'établissement de la première communauté musulmane (Oumma) à Médine sous la conduite du Prophète Mouhammad (PSL) après l'Hégire de 622."
+}

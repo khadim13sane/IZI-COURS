@@ -1,0 +1,271 @@
+{
+  "id": "tle-maths-09-statistiques-doubles",
+  "niveau": "terminale",
+  "serie": "L, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Statistiques à deux variables et ajustement linéaire",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Calculer le point moyen G(\\bar{x}, \\bar{y})",
+    "Calculer les variances V(X), V(Y) et la covariance Cov(X, Y)",
+    "Determiner les deux droites de regression D_{y/x} et D_{x/y}",
+    "Calculer et interpreter le coefficient de correlation lineaire r"
+  ],
+  "prerequis": [
+    "Statistiques a une variable",
+    "Calcul algebrique et equations de droites dans le plan",
+    "Notion de fonction affine"
+  ],
+  "sections": [
+    {
+      "titre": "1. Serie statistique double et point moyen",
+      "explication_complete": [
+        "En mathematiques appliquees, l'etude conjointe de deux caracteres quantitatifs $X$ et $Y$ observes sur une meme population de taille $N$ conduit a la notion de serie statistique a deux variables. Chaque individu est caracterise par un couple de valeurs $(x_i, y_i).",
+        "Le plan cartesien muni d'un repère orthogonal permet de representer cette serie par un nuage de points de coordonnees $(x_i, y_i)$. L'analyse de ce nuage permet de degager une tendance globale quant a la liaison statistique entre les deux variables $X$ et $Y$.",
+        "Le point moyen du nuage, note $G$, resume a lui seul la tendance centrale de la distribution bi-dimensionnelle. Ses coordonnees sont les moyennes arithmetiques respectives des series marginales $X$ et $Y$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Coordonnees du point moyen G",
+          "contenu": "Le point moyen $G$ d'une serie statistique double deffectif total $N$ a pour coordonnees $(\\bar{x}, \\bar{y})$ definies par : $$\\bar{x} = \\frac{1}{N} \\sum_{i=1}^{n} x_i = \\frac{1}{N} \\sum_{j=1}^{p} n_j x_j$$ et $$\\bar{y} = \\frac{1}{N} \\sum_{i=1}^{n} y_i = \\frac{1}{N} \\sum_{k=1}^{q} n_k y_k$$ ou $n_i$ represente les effectifs associes aux valeurs distinctes.",
+          "conclusion": "Le point moyen $G(\\bar{x}, \\bar{y})$ appartient toujours aux deux droites de regression lineaire."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du point moyen pour des donnees economiques",
+          "contenu": "Soit l'etude de la depense en publicite en dizaines de milliers de FCFA ($X$) et le chiffre d'affaires en millions de FCFA ($Y$) de cinq PME dakaroises : $P_1(2, 5)$, $P_2(4, 7)$, $P_3(5, 8)$, $P_4(7, 10)$, $P_5(8, 10)$. Calculons le point moyen $G$.",
+          "conclusion": "\\bar{x} = \\frac{2+4+5+7+8}{5} = \\frac{26}{5} = 5{,}2 \\quad \\text{et} \\quad \\bar{y} = \\frac{5+7+8+10+10}{5} = \\frac{40}{5} = 8$. Donc $G(5{,}2 ; 8)$."
+        }
+      ],
+      "formules": [
+        "\\bar{x} = \\frac{1}{N} \\sum_{i=1}^{n} x_i",
+        "\\bar{y} = \\frac{1}{N} \\sum_{i=1}^{n} y_i",
+        "G(\\bar{x}, \\bar{y})"
+      ]
+    },
+    {
+      "titre": "2. Variance, covariance et ecart-type",
+      "explication_complete": [
+        "Pour mesurer la dispersion des valeurs autour de leurs moyennes respectives et apphender la liaison lineaire, il est necessaire d'introduire des parametres de dispersion conjoints tels que la covariance.",
+        "La variance d'une variable mesure sa dispersion. La covariance quant a elle quantifie la variation simultanee de deux variables aleatoires ou statistiques. Une covariance positive indique que lorsque $X$ augmente, $Y$ a tendance a augmenter.",
+        "Le calcul de ces parametres s'appuie sur des formules de Koenig developpees afin de simplifier les operations arithmetiques sur les grands echantillons."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Variance et Covariance",
+          "contenu": "La variance de $X$ est $V(X) = \\frac{1}{N} \\sum_{i=1}^{n} (x_i - \\bar{x})^2 = \\left(\\frac{1}{N} \\sum_{i=1}^{n} x_i^2\\right) - \\bar{x}^2$. De meme pour $Y$: $V(Y) = \\frac{1}{N} \\sum_{i=1}^{n} (y_i - \\bar{y})^2 = \\left(\\frac{1}{N} \\sum_{i=1}^{n} y_i^2\\right) - \\bar{y}^2$. La covariance de $X$ et $Y$ est definie par : $$\\operatorname{Cov}(X,Y) = \\frac{1}{N} \\sum_{i=1}^{n} (x_i - \\bar{x})(y_i - \\bar{y}) = \\left(\\frac{1}{N} \\sum_{i=1}^{n} x_i y_i\\right) - \\bar{x}\\bar{y}$$",
+          "conclusion": "La covariance peut etre positive, negative ou nulle selon le sens de la liaison lineaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Unites des parametres statistiques",
+          "contenu": "La covariance possede pour unite le produit des unites des variables $X$ et $Y$. Elle n'est donc pas adimensionnelle, contrairement au coefficient de correlation.",
+          "conclusion": "Soyez vigilants lors de l'analyse dimensionnelle des resultats numeriques."
+        }
+      ],
+      "formules": [
+        "V(X) = \\overline{X^2} - (\\bar{x})^2",
+        "V(Y) = \\overline{Y^2} - (\\bar{y})^2",
+        "\\operatorname{Cov}(X,Y) = \\overline{XY} - \\bar{x}\\bar{y}"
+      ]
+    },
+    {
+      "titre": "3. Droites de regression lineaire et coefficient de correlation",
+      "explication_complete": [
+        "L'ajustement lineaire consiste a trouver une fonction affine modelisant au mieux le nuage de points. On distingue deux droites de regression selon le choix de la variable explicative.",
+        "La droite de regression de $Y$ en $X$, noteedominee $D_{y/x}$, minimise la somme des carres des ecarts paralleles a l'axe des ordonnees. Son equation est de la forme $y = ax + b$.",
+        "Le coefficient de correlation lineaire $r$ permet d'evaluer la qualite de l'ajustement affine. Il est compris entre -1 et 1."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul des coefficients des droites de regression",
+          "contenu": "Pour la droite $D_{y/x} : y = ax + b$ : $a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. La droite passe necessairement par $G(\\bar{x}, \\bar{y})$. Pour la droite $D_{x/y} : x = a'y + b'$ : $a' = \\frac{\\operatorname{Cov}(X,Y)}{V(Y)}$ et $b' = \\bar{x} - a'\\bar{y}$.",
+          "conclusion": "Verifiez systematiquement que le point $G$ verifie les equations de ces deux droites."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Coefficient de correlation lineaire de Bravais-Pearson",
+          "contenu": "Le coefficient $r$ est defini par : $$r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma(X)\\sigma(Y)} = \\frac{\\operatorname{Cov}(X,Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$$ avec $r \\in [-1, 1]$.",
+          "conclusion": "Si $|r|$ est proche de 1, la correlation lineaire est forte. Si $r$ est proche de 0, il n'y a pas de liaison lineaire."
+        }
+      ],
+      "formules": [
+        "a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)}",
+        "b = \\bar{y} - a\\bar{x}",
+        "r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Etude de serie double simple",
+      "enonce": "On considere la serie statistique double $(X,Y)$ suivante mesuree a Thies : $X_i \\in \\{1, 2, 3, 4, 5\\}$ et $Y_i \\in \\{2, 4, 5, 4, 8\\}$. Calculer les moyennes $\\bar{x}$, $\\bar{y}$, les variances $V(X)$, $V(Y)$, la covariance $\\operatorname{Cov}(X,Y)$ et le coefficient de correlation $r$.",
+      "corrige_etapes": [
+        "Calcul de $\\bar{x} = (1+2+3+4+5)/5 = 3$.",
+        "Calcul de $\\bar{y} = (2+4+5+4+8)/5 = 23/5 = 4{,}6$.",
+        "Calcul de $\\overline{X^2} = (1+4+9+16+25)/5 = 55/5 = 11$, donc $V(X) = 11 - 3^2 = 2$.",
+        "Calcul de $\\overline{Y^2} = (4+16+25+16+64)/5 = 125/5 = 25$, donc $V(Y) = 25 - 4{,}6^2 = 25 - 21{,}16 = 3{,}84$.",
+        "Calcul de $\\overline{XY} = (2+8+15+16+40)/5 = 81/5 = 16{,}2$.",
+        "Calcul de $\\operatorname{Cov}(X,Y) = 16{,}2 - 3 \\times 4{,}6 = 16{,}2 - 13{,}8 = 2{,}4$.",
+        "Calcul de $r = \\frac{2{,}4}{\\sqrt{2} \\times \\sqrt{3{,}84}} = \\frac{2{,}4}{1{,}414 \\times 1{,}96} \\approx 0{,}866$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Equation de la droite de regression a Dakar",
+      "enonce": "A partir des donnees de l'exercice 1, determiner l'equation de la droite de regression de $Y$ en $X$ noteee $D_{y/x}$ et predire la valeur de $Y$ pour $X = 6$.",
+      "corrige_etapes": [
+        "Rappel de la formule du coefficient directeur : $a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)} = \\frac{2{,}4}{2} = 1{,}2$.",
+        "Calcul de l'ordonnee a l'origine : $b = \\bar{y} - a\\bar{x} = 4{,}6 - (1{,}2 \\times 3) = 4{,}6 - 3{,}6 = 1$.",
+        "Equation de la droite $D_{y/x} : y = 1{,}2x + 1$.",
+        "Prevision pour $X = 6$ : $y = 1{,}2(6) + 1 = 7{,}2 + 1 = 8{,}2$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Proprietes de symetrie et correlation parfaite",
+      "enonce": "Demontrer que si tous les points du nuage sont alignes sur une droite d'equation $y = mx + p$ avec $m > 0$, alors le coefficient de correlation lineaire $r$ vaut exactement 1.",
+      "corrige_etapes": [
+        "Si $y_i = m x_i + p$, alors la moyenne $\\bar{y} = m\\bar{x} + p$.",
+        "On exprime $y_i - \\bar{y} = m(x_i - \\bar{x})$.",
+        "La covariance devient $\\operatorname{Cov}(X,Y) = \\frac{1}{N}\\sum (x_i-\\bar{x})m(x_i-\\bar{x}) = m V(X)$.",
+        "La variance $V(Y)$ vaut $m^2 V(X)$, donc l'ecart-type $\\sigma(Y) = m \\sigma(X)$ (car $m>0$).",
+        "Le coefficient $r = \\frac{m V(X)}{\\sigma(X) \\cdot m \\sigma(X)} = \\frac{m V(X)}{m V(X)} = 1$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Probleme de synthese type BAC Senegal",
+      "enonce": "Un cabinet d'etudes recolte a Saint-Louis les donnees suivantes concernant le revenu mensuel $X$ (en milliers de FCFA) et l'epargne $Y$ (en milliers de FCFA) : $N=10$, $\\sum x_i = 1500$, $\\sum y_i = 300$, $\\sum x_i^2 = 250000$, $\\sum y_i^2 = 11000$, $\\sum x_i y_i = 51000$. 1. Calculer $G(\\bar{x}, \\bar{y})$. 2. Calculer $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X,Y)$. 3. Determiner $D_{y/x}$.",
+      "corrige_etapes": [
+        "1. $\\bar{x} = 1500 / 10 = 150$ et $\\bar{y} = 300 / 10 = 30$. Donc $G(150, 30)$.",
+        "2. $\\overline{X^2} = 250000 / 10 = 25000$. $V(X) = 25000 - 150^2 = 25000 - 22500 = 2500$.",
+        "$\\overline{Y^2} = 11000 / 10 = 1100$. $V(Y) = 1100 - 30^2 = 1100 - 900 = 200$.",
+        "$\\overline{XY} = 51000 / 10 = 5100$. $\\operatorname{Cov}(X,Y) = 5100 - (150 \\times 30) = 5100 - 4500 = 600$.",
+        "3. $a = 600 / 2500 = 0{,}24$. $b = 30 - (0{,}24 \\times 150) = 30 - 36 = -6$.",
+        "Equation $D_{y/x} : y = 0{,}24x - 6$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema cartesien montrant le nuage de points representant l'epargne en fonction du revenu a Saint-Louis, avec la droite de regression lineaire et le point moyen G."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le point par lequel passent toujours les deux droites de regression D_{y/x} et D_{x/y} ?",
+      "options": [
+        "L'origine du repere (0, 0)",
+        "Le point moyen G(bar{x}, bar{y})",
+        "Le sommet de la parabole d'ajustement",
+        "Le point de coordonnees (1, 1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les droites de regression minimisent les carres des ecarts par rapport au point moyen G, elles contiennent donc necessairement G."
+    },
+    {
+      "question": "Que vaut le coefficient de correlation lineaire r si les points sont parfaitement alignes sur une droite de pente negative ?",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "Infini"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une pente negative avec un alignement parfait conduit a un coefficient de correlation egal a -1."
+    },
+    {
+      "question": "Quelle est la formule exacte de la covariance Cov(X, Y) ?",
+      "options": [
+        "overline{X} \\cdot overline{Y} - overline{XY}",
+        "overline{XY} - \\bar{x}\\bar{y}",
+        "V(X) + V(Y)",
+        "\\sigma(X) \\cdot \\sigma(Y)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La covariance se calcule par la moyenne des produits moins le produit des moyennes : Cov(X,Y) = overline{XY} - \\bar{x}\\bar{y}."
+    },
+    {
+      "question": "Si V(X) = 4 et Cov(X,Y) = 6, quel est le coefficient directeur a de la droite D_{y/x} ?",
+      "options": [
+        "1,5",
+        "0,66",
+        "24",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le coefficient directeur est a = Cov(X,Y) / V(X) = 6 / 4 = 1,5."
+    },
+    {
+      "question": "Dans quel intervalle se trouve toujours le coefficient de correlation lineaire r ?",
+      "options": [
+        "[0, +infty[",
+        "[-1, 1]",
+        "]-\\infty, +\\infty[",
+        "[0, 100]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le coefficient de correlation de Bravais-Pearson r est mathematiquement borne entre -1 et 1."
+    },
+    {
+      "question": "Que signifie un coefficient de correlation r proche de 0 ?",
+      "options": [
+        "Une forte liaison lineaire",
+        "Une absence totale de liaison lineaire",
+        "Une erreur de calcul obligatoire",
+        "Une correlation parfaite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un coefficient r proche de 0 indique qu'il n'y a pas de relation lineaire significative entre les deux variables."
+    }
+  ],
+  "fiche_memo": [
+    "Coordonnees du point moyen : G(\\bar{x}, \\bar{y}) avec \\bar{x} = \\frac{1}{N}\\sum x_i",
+    "Variance d'une serie : V(X) = \\overline{X^2} - (\\bar{x})^2",
+    "Covariance : \\operatorname{Cov}(X,Y) = \\overline{XY} - \\bar{x}\\bar{y}",
+    "Droite de regression D_{y/x} : y = ax + b avec a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)} et b = \\bar{y} - a\\bar{x}",
+    "Coefficient de correlation : r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}",
+    "Propriete fondamentale : G appartient a D_{y/x} et a D_{x/y}"
+  ],
+  "lexique": [
+    {
+      "terme": "Serie statistique double",
+      "definition": "Ensemble d'observations pour lesquelles chaque individu est caracterise par deux variables numeriques simultanees."
+    },
+    {
+      "terme": "Nuage de points",
+      "definition": "Representation graphique d'une serie statistique double dans un repere cartesien."
+    },
+    {
+      "terme": "Point moyen",
+      "definition": "Point du plan dont les coordonnees sont les moyennes arithmetiques des deux series marginales."
+    },
+    {
+      "terme": "Covariance",
+      "definition": "Mesure statistique de la variation simultanee de deux variables aleatoires ou statistiques."
+    },
+    {
+      "terme": "Ajustement lineaire",
+      "definition": "Methode consistant a modeliser la relation entre deux variables par une fonction affine."
+    },
+    {
+      "terme": "Coefficient de correlation",
+      "definition": "Valeur numerique mesurant l'intensite et le sens de la liaison lineaire entre deux variables."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des series statistiques a deux variables : calcul du point moyen, des variances, de la covariance, des droites de regression lineaire et du coefficient de correlation de Bravais-Pearson."
+}

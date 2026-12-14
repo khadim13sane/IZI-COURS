@@ -1,0 +1,225 @@
+{
+  "id": "tle-hist-07-proche-orient-palestine",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Proche-Orient : question palestinienne et guerres israélo-arabes",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Retracer les origines du conflit entre sionisme, déclaration Balfour, mandat britannique et Shoah.",
+    "Expliquer le plan de partage de l'ONU de 1947 et la première guerre israélo-arabe de 1948-1949.",
+    "Analyser les grands conflits israélo-arabes de 1956, 1967 et 1973.",
+    "Comprendre les dynamiques des tentatives de paix, notamment les accords d'Oslo de 1993."
+  ],
+  "prerequis": [
+    "La fin de l'Empire ottoman et les mandats de la SDN au Moyen-Orient.",
+    "Le contexte de la Guerre froide et ses répercussions périphériques.",
+    "La décolonisation et l'affirmation du nationalisme arabe."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les racines historiques du conflit et les promesses contradictoires",
+      "explication_complete": [
+        "La question palestinienne plonge ses racines dans la conjonction du nationalisme juif, le sionisme, et de l'essor du nationalisme arabe au tournant du XXe siècle. Face aux persécutions en Europe centrale et orientale, le mouvement sioniste, fondé par Theodor Herzl en 1897, théorise la création d'un foyer national pour le peuple juif en Palestine, terre historique biblique alors sous domination ottomane.",
+        "Durant la Première Guerre mondiale, la Grande-Bretagne multiplie les engagements contradictoires pour s'assurer des soutiens stratégiques au Moyen-Orient. D'une part, par la correspondance Husseyn-McMahon (1915-1916), Londres promet aux Arabes un grand royaume indépendant incluant la Palestine en échange de leur révolte contre les Turcs. D'autre part, la Déclaration Balfour du 2 novembre 1917, exprimée dans une lettre du ministre britannique des Affaires étrangères Arthur Balfour à Lord Rothschild, appuie l'établissement d'un foyer national juif en Palestine, tout en protégeant les droits des communautés non-juives.",
+        "À l'issue du conflit, la Société des Nations confie à la Grande-Bretagne le mandat sur la Palestine. Cette période est marquée par une immigration juive croissante, stimulée par la montée des périls antisémites en Europe et culminant avec la tragédie de la Shoah durant la Seconde Guerre mondiale. Cette immigration provoque l'inquiétude grandissante de la population arabe autochtone, débouchant sur des révoltes violentes, notamment la Grande Révolte arabe de 1936-1939."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La complexité des origines",
+          "contenu": "Le conflit israélo-palestinien ne se résume pas à un simple affrontement religieux, mais constitue un choc de deux légitimités nationales et territoriales concurrentes sur un même espace géographique."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les mandats de la SDN",
+          "contenu": "Ne pas confondre colonisation classique et mandat. Le régime mandataire était théoriquement une tutelle transitoire menant à l'indépendance, mais il a exacerbé les tensions communautaires en Palestine."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Le plan de partage de l'ONU de 1947 et la naissance d'Israël en 1948",
+      "explication_complete": [
+        "Incapable de gérer l'antagonisme croissant entre communautés juive et arabe et confrontée aux attaques de groupes armés sionistes radicaux contre ses troupes, la Grande-Bretagne se dessaisit du dossier en le confiant à l'Organisation des Nations Unies nouvellement créée.",
+        "Le 29 novembre 1947, l'Assemblée générale de l'ONU adopte la résolution 181 prévoyant le partage de la Palestine en deux États indépendants, l'un juif, l'autre arabe, tandis que Jérusalem et ses environs obtiennent un statut international sous administration de l'ONU. Les dirigeants sionistes acceptent le plan, tandis que les pays arabes et la direction palestinienne le rejettent unanimement, estimant qu'il viole le droit des peuples à disposer d'eux-mêmes sur leur terre.",
+        "Le 14 mai 1948, alors que le mandat britannique expire, David Ben Gourion proclame unilatéralement la naissance de l'État d'Israël. Dès le lendemain, les armées régulières de plusieurs pays arabes voisins (Égypte, Transjordanie, Syrie, Irak, Liban) interviennent militairement. Contre toute attente, les forces israéliennes, mieux organisées et renforcées, repoussent l'offensive lors de la première guerre israélo-arabe (1948-1949)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une carte géopolitique historique",
+          "contenu": "Pour l'épreuve du baccalauréat, il est impératif de comparer le plan de partage de l'ONU (1947) avec les frontières issues des armistices de 1949 pour comprendre le basculement territorial initial au détriment des Palestiniens."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les grands conflits conventionnels (1956, 1967, 1973) et le tournant géopolitique",
+      "explication_complete": [
+        "La défaite arabe de 1948-1949 ouvre la voie à une série de guerres conventionnelles majeures. En 1956, la crise de Suez éclate après la nationalisation du canal par le président égyptien Gamal Abdel Nasser. Israël, allié à la France et au Royaume-Uni, attaque l'Égypte. Bien qu'militairement victorieux, Israël est contraint par les superpuissances (États-Unis et URSS) de se retirer du Sinaï.",
+        "Le paroxysme est atteint en juin 1967 avec la guerre des Six Jours. Face aux menaces égyptiennes et au blocus du détroit de Tiran, Israël lance une attaque préventive fulgurante. En six jours, l'État hébreu défait les coalitions égyptienne, jordanienne et syrienne, s'emparant de la Cisjordanie et de Jérusalem-Est, de la bande de Gaza, du plateau du Golan syrien et de la péninsule du Sinaï. Ce conflit redessine profondément la carte du Proche-Orient et consacre la centralité de la question des territoires occupés.",
+        "En octobre 1973, l'Égypte et la Syrie lancent l'offensive surprise de Yom Kippour pour récupérer leurs territoires perdus. Malgré des succès initiaux arabes, Israël rétablit la situation militaire. Cette guerre démontre la vulnérabilité israélienne, consacre l'utilisation de l'arme pétrolière par l'OPEP et ouvre la voie à la diplomatie, matérialisée par les accords de Camp David en 1978 entre l'Égypte et Israël."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Conséquence de la guerre de 1967",
+          "contenu": "La résolution 242 du Conseil de sécurité de l'ONU, adoptée en novembre 1967, exige le retrait des forces armées israéliennes des territoires occupés lors du récent conflit et l'affirmation du droit à la paix pour tous les États de la région, devenant la base de toute négociation future."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Vers la reconnaissance mutuelle : des guerres aux accords d'Oslo (1993)",
+      "explication_complete": [
+        "À partir des années 1960, la lutte palestinienne se réorganise de manière autonome avec la création de l'Organisation de libération de la Palestine (OLP) dirigée par Yasser Arafat à partir de 1969. L'OLP adopte la lutte armée mais aussi la diplomatie internationale pour faire reconnaître le droit national palestinien.",
+        "Les décennies 1970 et 1980 sont marquées par le déplacement du foyer conflictuel vers le Liban (guerre civile, invasion israélienne de 1982) et par le soulèvement populaire spontané de la première Intifada en 1987 dans les territoires occupés, incarnée par la jeunesse palestinienne (la guerre des pierres).",
+        "L'effondrement du bloc soviétique au début des années 1990 et la guerre du Golfe modifient les équilibres régionaux, poussant les belligérants vers la table des négociations. Des pourparlers secrets menés à Oslo en Norvège aboutissent en septembre 1993 à la signature historique d'une Déclaration de principes entre Israël et l'OLP. Pour la première fois, Israël reconnaît l'OLP comme le représentant du peuple palestinien, et l'OLP reconnaît le droit d'Israël à exister en paix, instaurant une autonomie intérimaire en Cisjordanie et à Gaza."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La rupture d'Oslo",
+          "contenu": "Les accords d'Oslo ont posé le principe d'une solution à deux États par étapes, mais ont échoué à régler les questions cruciales du statut final : Jérusalem, les réfugiés, les colonies et les frontières."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Chronologie et genèse du conflit",
+      "enonce": "Classez par ordre chronologique les événements suivants : la Déclaration Balfour, le plan de partage de l'ONU, la création de l'État d'Israël, la guerre des Six Jours. Rédigez un paragraphe expliquant le lien de cause à effet entre la Déclaration Balfour et le plan de partage.",
+      "corrige_etapes": [
+        "1. Déclaration Balfour (1917)",
+        "2. Plan de partage de l'ONU (1947)",
+        "3. Création de l'État d'Israël (1948)",
+        "4. Guerre des Six Jours (1967)",
+        "Explication de la liaison causale : La Déclaration Balfour pose pour la première fois la reconnaissance officielle d'un foyer national juif sous égide britannique, stimulant l'immigration et la structuration institutionnelle sioniste qui aboutira trente ans plus tard, après la Shoah, à la légitimation onusienne du partage territorial de 1947."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'impact géopolitique de la guerre de 1967",
+      "enonce": "Dans un devoir d'histoire proposé à Dakar, un candidat affirme que la guerre de juin 1967 a totalement transformé la nature du conflit israélo-arabe. Analysez cette affirmation en démontrant comment on est passé d'un conflit interétatique à une question centrale centrée sur le destin national palestinien.",
+      "corrige_etapes": [
+        "Introduction : Rappeler la date et la fulgurance de la guerre de 1967 (victoire éclair d'Israël face aux armées égyptienne, syrienne et jordanienne).",
+        "Argument 1 : La modification radicale de la carte régionale avec l'occupation de nouveaux territoires (Cisjordanie, Gaza, Golan, Sinaï).",
+        "Argument 2 : L'échec des armées régulières arabes consacre l'incapacité des États à résoudre la question palestinienne par la force militaire conventionnelle.",
+        "Argument 3 : L'émergence progressive de l'OLP comme acteur incontournable et autonome incarnant la lutte spécifique du peuple palestinien pour son autodétermination."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique - Le Proche-Orient de 1947 à 1993",
+      "enonce": "Sujet de type baccalauréat : 'De la partition de la Palestine aux accords d'Oslo : les métamorphoses d'un conflit interminable.' Rédigez l'introduction et le plan détaillé de cette dissertation.",
+      "corrige_etapes": [
+        "Amorce : Evoquer la persistance du foyer de tension proche-oriental au cœur des relations internationales depuis la Seconde Guerre mondiale.",
+        "Définition des termes : Partition (résolution 181), accords d'Oslo (reconnaissance mutuelle), métamorphoses (passage du conflit arabo-israélien étatique au conflit israélo-palestinien).",
+        "Problématique : Comment le conflit proche-oriental a-t-il évolué d'un affrontement entre États souverains et mouvements nationalistes naissants à une quête complexe de paix négociée et d'autonomie territoriale ?",
+        "Annonce du plan : I. La naissance conflictuelle d'Israël et le temps des guerres interétatiques (1947-1973). II. L'affirmation de la question palestinienne et l'impasse des confrontations (1970-1980). III. Les chemins sinueux de la paix : de Madrid aux accords d'Oslo (1991-1993)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la date de la Déclaration Balfour ?",
+      "options": [
+        "1914",
+        "1917",
+        "1939",
+        "1947"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Déclaration Balfour a été prononcée le 2 novembre 1917 par le ministre britannique Arthur Balfour."
+    },
+    {
+      "question": "Quelle résolution de l'ONU propose le partage de la Palestine en 1947 ?",
+      "options": [
+        "Résolution 242",
+        "Résolution 194",
+        "Résolution 181",
+        "Résolution 338"
+      ],
+      "correctIndex": 2,
+      "explanation": "La résolution 181 de l'Assemblée générale de l'ONU du 29 novembre 1947 prévoit le plan de partage de la Palestine."
+    },
+    {
+      "question": "Quel événement consacre l'occupation du Sinaï, de la Cisjordanie et du Golan par Israël ?",
+      "options": [
+        "La guerre de Suez (1956)",
+        "La guerre des Six Jours (1967)",
+        "La guerre de Yom Kippour (1973)",
+        "La première Intifada (1987)"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est la guerre des Six Jours en juin 1967 qui permet à Israël de s'emparer de ces territoires."
+    },
+    {
+      "question": "Quel accord marque en 1993 une reconnaissance mutuelle entre Israël et l'OLP ?",
+      "options": [
+        "Les accords de Camp David",
+        "Les accords d'Oslo",
+        "La conférence de Madrid",
+        "Le traité de paix israélo-égyptien"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les accords d'Oslo signés en septembre 1993 formalisent la reconnaissance mutuelle entre Israël et l'OLP."
+    },
+    {
+      "question": "Qui était le dirigeant historique de l'Organisation de libération de la Palestine (OLP) pendant de nombreuses décennies ?",
+      "options": [
+        "Gamal Abdel Nasser",
+        "Anouar el-Sadate",
+        "Yasser Arafat",
+        "Hajj Amin al-Husseini"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yasser Arafat a dirigé l'OLP à partir de 1969 et a incarné la cause palestinienne sur la scène internationale."
+    }
+  ],
+  "fiche_memo": [
+    "1917 : Déclaration Balfour promettant un foyer national juif en Palestine.",
+    "29 novembre 1947 : Résolution 181 de l'ONU sur le plan de partage de la Palestine.",
+    "14 mai 1948 : Proclamation de l'État d'Israël et déclenchement de la première guerre israélo-arabe.",
+    "Juin 1967 : Guerre des Six Jours et occupation de la Cisjordanie, de Gaza, du Golan et du Sinaï.",
+    "Octobre 1973 : Guerre de Yom Kippour ouvrant la voie aux négociations bilatérales.",
+    "Septembre 1993 : Signature des accords d'Oslo entre Israël et l'OLP."
+  ],
+  "lexique": [
+    {
+      "terme": "Sionisme",
+      "definition": "Mouvement politique et nationaliste né à la fin du XIXe siècle visant à établir un foyer national puis un État souverain pour le peuple juif en terre de Palestine."
+    },
+    {
+      "terme": "Mandat",
+      "definition": "Régime de tutelle confié par la Société des Nations à une puissance victorieuse pour administrer des territoires détachés de l'Empire ottoman après 1918."
+    },
+    {
+      "terme": "OLP",
+      "definition": "Organisation de libération de la Palestine, fondée en 1964, reconnue comme la seule représentante légitime du peuple palestinien à partir de 1974."
+    },
+    {
+      "terme": "Intifada",
+      "definition": "Soulèvement populaire palestinien contre l'occupation israélienne dans les territoires palestiniens, dont la première éclate en décembre 1987."
+    },
+    {
+      "terme": "Territoires occupés",
+      "definition": "Espaces géographiques conquis par Israël lors de la guerre des Six Jours en 1967 (Cisjordanie, Jérusalem-Est, bande de Gaza et plateau du Golan)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Analyse approfondie des origines et des métamorphoses du conflit proche-oriental, de la Déclaration Balfour de 1917 et du partage de l'ONU en 1947 jusqu'aux guerres conventionnelles et aux accords d'Oslo de 1993."
+}

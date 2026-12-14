@@ -1,0 +1,270 @@
+{
+  "id": "tle-svt-27-spermaphytes",
+  "niveau": "terminale",
+  "serie": "S2",
+  "matiere": "svt",
+  "numero_chapitre": 27,
+  "titre_chapitre": "Reproduction des spermaphytes (plantes à fleurs)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Annoter les pieces florales de l'angiosperme",
+    "Expliquer la formation du grain de pollen et du sac embryonnaire",
+    "Decrire la pollinisation et le phenomene de la double fecondation",
+    "Analyser le devenir de l'ovule en graine et de l'ovaire en fruit"
+  ],
+  "prerequis": [
+    "Notions de mitose et de meiose",
+    "Organisation generale d'une plante cormophyte",
+    "Modes de reproduction chez les thallophytes et bryophytes"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure de l'appareil reproducteur : la fleur d'angiosperme",
+      "explication_complete": [
+        "La fleur des angiospermes est l'organe reproducteur complexe qui assure la protection des gametes et la realisation de la fecondation. Elle est portee par un pedoncule floral qui s'elargit a son extremite superieure en un receptacle floral. Sur ce receptacle s'inserent les pieces florales disposees generalement en quatre verticilles concentriques, de l'exterieur vers l'interieur.",
+        "Le premier verticille externe est le calice, compose de sepales (generalement verts), dont le role est de proteger la fleur en bouton. Le deuxieme verticille est la corolle, formee de petales colores qui attirent les insectes pollinisateurs par leurs pigments et leurs nectares. Ensemble, calice et corolle constituent le perianthe, ensemble des pieces steriles.",
+        "Le troisieme verticille est l'androcée, l'organe reproducteur male de la fleur. Il est constitue d'etamines. Chaque etamine se compose d'un filet et d'une antere renflee portant generalement quatre sacs polliniques ou se forment les grains de pollen. Le quatrieme verticille, situe au centre, est le gynécée ou pistil, organe reproducteur femelle. Il est forme d'un ou plusieurs carpelles soudes, comprenant une partie basale renflee (l'ovaire), un col (le style) et une extremite receptive (le stigmate).",
+        "A l'interieur de l'ovaire se trouvent un ou plusieurs ovules, rattaches a la paroi par un funicule. L'ovule est constitue d'un nucelle enveloppe par une ou deux teguments, menageant a son sommet une ouverture minuscule appelee le micropyle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Organisation florale des dicotylédones et monocotylédones",
+          "contenu": "Chez les dicotylédones, les pièces florales sont généralement disposées par 4 ou 5 (fleurs tétramères ou pentamères). Chez les monocotylédones, elles sont disposées par 3 (fleurs trimères)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente sur le pistil",
+          "contenu": "Le pistil et le carpelle ne sont pas toujours synonymes stricts. Un pistil peut être formé d'un seul carpelle (carpelle unique) ou de plusieurs carpelles soudés entre eux."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Genèse des gamétophytes : gamétogenèse mâle et femelle",
+      "explication_complete": [
+        "La formation des gamètes chez les spermaphytes passe par un stade intermédiaire pluricellulaire appelé gamétophyte. Chez les plantes à fleurs, le gamétophyte mâle est réduit au grain de pollen mûr, tandis que le gamétophyte femelle est le sac embryonnaire logé dans l'ovule.",
+        "La microsporogenèse (formation du pollen) débute dans les sacs polliniques par des cellules mères de pollen (diploïdes $2n$). Chacune d'elles subit la méiose pour donner quatre microspores haploïdes ($n$). Chaque microspore subit ensuite une mitose sans division cytoplasmique immédiate pour former un grain de pollen jeune contenant deux cellules : une cellule végétative (grosse) et une cellule générative (plus petite).",
+        "La mégasporogenèse (formation du sac embryonnaire) se déroule dans le nucelle de l'ovule. Une cellule mère de mégaspore ($2n$) subit la méiose et produit quatre mégaspores haploïdes ($n$), dont trois dégénèrent. La mégaspore restante subit trois mitoses successives sans cytokinèse, aboutissant à une cellule unique géante contenant huit noyaux haploïdes.",
+        "Ces huit noyaux se disposent de façon précise : trois aux pôles opposés (trois antipodes du côté chalazien, un othespore et deux synergides du côté du micropyle) et deux noyaux au centre (noyaux polaires). Cette structure à sept cellules et huit noyaux constitue le sac embryonnaire mûr."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Suivi chromosomique de la méiose à la fécondation",
+          "contenu": "Pour bien comprendre la génétique des plantes à fleurs, gardez en mémoire que la plante feuillée est le sporophyte ($2n$). La méiose réduit la ploïdie à $n$ pour produire les spores, et la double fécondation rétablit $2n$ pour l'embryon et crée $3n$ pour l'albumen."
+        }
+      ],
+      "formules": [
+        "\\text{Cellule mère } (2n) \\xrightarrow{\\text{méiose}} 4 \\text{ microspores } (n)",
+        "\\text{Cellule mère de mégaspore } (2n) \\xrightarrow{\\text{méiose}} 1 \\text{ mégaspore fonctionnelle } (n) \\xrightarrow{3 \\text{ mitoses}} \\text{ Sac embryonnaire } (8 \\text{ noyaux } n)"
+      ]
+    },
+    {
+      "titre": "3. Pollinisation, germination du pollen et double fécondation",
+      "explication_complete": [
+        "La pollinisation est le transport des grains de pollen de l'antere vers le stigmate d'une fleur de la meme espece. Elle peut etre anemophile (par le vent), entomophile (par les insectes) ou ornithophile. Une fois depose sur le stigmate, le grain de pollen germe sous l'effet de secretions sucrees.",
+        "La cellule vegetative du grain de pollen s'allonge pour donner le tube pollinique qui progresse a travers le style du pistil. La cellule generative se divise pendant ce trajet pour donner deux gametes males haploides ($n$) ou spermatozoides vegetaux non flagelles.",
+        "Le tube pollinique atteint l'ovule en penetrant par le micropyle et deverse son contenu dans le sac embryonnaire. Il se produit alors un phenomene unique aux angiospermes : la double fecondation.",
+        "Premier evenement de la double fecondation : un gamete male ($n$) fusionne avec l'oosphere ($n$) pour donner un zygote principal diploide ($2n$), qui sera a l'origine de l'embryon de la future plante. Deuxieme evenement : le second gamete male ($n$) fusionne avec les deux noyaux polaires ($2n$) du sac embryonnaire pour donner un zygote accessoire triploide ($3n$), qui se multipliera pour former l'albumen, tissu de reserve nourrissier."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La spécificité de la double fécondation",
+          "contenu": "La double fécondation est la signature biologique exclusive des angiospermes. Elle garantit que la formation des tissus de réserve (albumen) ne se fait que si la fécondation de l'oosphere a effectivement eu lieu, évitant ainsi un gaspillage métabolique de la plante."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Bilan chromosomique d'une cellule d'albumen de maïs ($2n = 20$)",
+          "contenu": "Si le sporophyte de maïs a $2n = 20$, alors $n = 10$. Les noyaux polaires apportent chacun $n$ (soit $2 \\times 10 = 20$). Le gamète mâle apporte $n = 10$. L'albumen formé par fusion triple a donc une formule chromosomique de $3n = 30$ chromosomes."
+        }
+      ],
+      "formules": [
+        "\\text{Gamète mâle } (n) + \\text{ Oosphère } (n) \\rightarrow \\text{ Zygote principal } (2n) \\text{ (Embryon)}",
+        "\\text{Gamète mâle } (n) + 2 \\text{ Noyaux polaires } (2n) \\rightarrow \\text{ Zygote accessoire } (3n) \\text{ (Albumen)}"
+      ]
+    },
+    {
+      "titre": "4. Devenir de la fleur : formation de la graine et du fruit",
+      "explication_complete": [
+        "A la suite de la double fecondation, des modifications biochimiques et hormonales profondes transforment l'appareil reproducteur de la plante. L'ovule feconde se transforme en graine et l'ovaire qui l'abrite se transforme en fruit.",
+        "Le zygote principal ($2n$) se divise par mitoses successives pour donner l'embryon, constitue d'une tigelle, d'une radicule et d'un ou deux cotyledons. Le zygote accessoire ($3n$) engendre l'albumen, riche en reserves energetiques (amidon, lipides, proteines). Les teguments de l'ovule se dehydratent et durcissent pour former la testan, enveloppe protectrice de la graine.",
+        "Parallelement, la paroi de l'ovaire (le péricarpe) se developpe et peut devenir charnue (comme chez la mangue ou l'orange tres repandues dans les vergers de la Casamance ou du Sine Saloum) ou seche (comme chez l'arachide). Les autres pieces florales (sepales, petales, etamines) se trichent, se fletrissent et tombent generalement.",
+        "La graine ainsi formee entre en vie latente ou dormance, attendant des conditions favorables d'humidite, de temperature et d'oxygene pour realiser sa germination et donner un nouveau sporophyte."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Graines albuminées vs exalbuminées",
+          "contenu": "Chez certaines espèces (exalbuminées comme le haricot), l'embryon absorbe l'intégralité de l'albumen au cours de son développement intra-séminal ; les réserves sont alors stockées dans les cotylédons."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de la garniture chromosomique des tissus floraux",
+      "enonce": "Dans une exploitation maraîchère de la Niayes, un agronome étudie une variété de courge dont le nombre haploïde est $n = 12$. Calculez le nombre de chromosomes par cellule pour les structures suivantes : une cellule du sépale, une cellule du grain de pollen mûr (cellule végétative), l'oosphère, un noyau de l'albumen, et une cellule de la paroi de l'ovaire.",
+      "corrige_etapes": [
+        "Rappel : Le nombre haploïde est $n = 12$, donc le nombre diploïde du sporophyte est $2n = 24$.",
+        "1. Cellule du sépale : c'est un tissu végétatif du sporophyte, donc sa formule est $2n = 24$ chromosomes.",
+        "2. Cellule du grain de pollen (cellule végétative) : c'est une cellule du gamétophyte mâle, sa formule est $n = 12$ chromosomes.",
+        "3. Oosphère : c'est le gamète femelle haploïde, sa formule est $n = 12$ chromosomes.",
+        "4. Noyau de l'albumen : issu de la fusion triple (un gamète mâle $n$ et deux noyaux polaires $n+n$), sa formule est $3n = 3 \\times 12 = 36$ chromosomes.",
+        "5. Cellule de la paroi de l'ovaire (péricarpe) : tissu maternel du sporophyte, sa formule est $2n = 24$ chromosomes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Étude cinétique de la germination du pollen",
+      "enonce": "Au laboratoire de biologie végétale de l'Université Cheikh Anta Diop de Dakar, on cultive in vitro des grains de pollen de flamboyant sur un milieu gélosé enrichi en saccharose à 10 %. On mesure la longueur du tube pollinique en fonction du temps. À $t = 0$ min, longueur nulle ; à $t = 30$ min, $120 \\mu\\text{m}$ ; à $t = 60$ min, $240 \\mu\\text{m}$. Calculez la vitesse de croissance du tube pollinique et expliquez l'importance biologique de cette croissance rapide pour la double fécondation.",
+      "corrige_etapes": [
+        "1. Calcul de la vitesse de croissance entre $t = 0$ et $t = 60$ min : $V = \\frac{240 - 0}{60 - 0} = 4 \\mu\\text{m/min}$.",
+        "2. Interprétation biologique : Le tube pollinique doit traverser l'ensemble du style du pistil pour atteindre l'ovule logé dans l'ovaire. Une croissance rapide est indispensable pour acheminer les gamètes mâles avant que le pistil ne se fane ou que l'ovule ne dégénère.",
+        "3. Rôle du milieu sucré : Le saccharose simule les sécrétions du stigmate qui fournissent l'énergie osmotique et métabolique nécessaire à l'élongation de la membrane plasmique du tube pollinique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dysfonctionnement de la méiose et stérilité florale",
+      "enonce": "Dans le cadre d'un programme d'amélioration de la production d'arachide à Kaolack, des chercheurs analysent des plants stériles présentant des anomalies florales. L'observation microscopique des étamines d'une fleur anormale montre que les cellules mères du pollen subissent une mitose au lieu d'une méiose, produisant des microspores diploïdes ($2n$). Indiquez les conséquences de cette anomalie sur la formation des grains de pollen et précisez si la double fécondation normale peut aboutir à des graines viables.",
+      "corrige_etapes": [
+        "1. Analyse de l'anomalie : Remplacement de la méiose par une mitose dans les sacs polliniques.",
+        "2. Conséquence sur le pollen : Les microspores et les gamètes mâles produits seront diploïdes ($2n$) au lieu d'être haploïdes ($n$).",
+        "3. Impact sur la double fécondation : Le gamète mâle ($2n$) fécondant l'oosphère ($n$) donnerait un zygote triploïde ($3n$). Le gamète mâle ($2n$) s'unissant aux noyaux polaires ($2n + 2n$) donnerait un albumen tétraploïde ($4n$).",
+        "4. Conclusion sur la viabilité : Cette modification du nombre chromosomique perturbe l'équilibre génétique de l'embryon et de l'albumen, entraînant généralement des avortements de graines et une stérilité de la plante."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté comparant la production normale de gamètes haploïdes par méiose et la production anormale de gamètes diploïdes par mitose chez l'arachide."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Bilan quantitatif de la descendance d'une fleur de cotonnier",
+      "enonce": "Une fleur de cotonnier possède un ovaire contenant 25 ovules. Lors de la pollinisation, tous les ovules sont fécondés de manière optimale. Calculez le nombre total de gamètes mâles nécessaires pour assurer cette fécondation complète et déterminez le nombre de graines et de fruits produits par cette fleur.",
+      "corrige_etapes": [
+        "1. Chaque ovule d'une angiosperme nécessite une double fécondation (un gamète mâle pour l'oosphère et un gamète mâle pour les noyaux polaires).",
+        "2. Pour un ovule, il faut donc 2 gamètes mâles.",
+        "3. Pour 25 ovules, le nombre total de gamètes mâles nécessaires est : $25 \\times 2 = 50$ gamètes mâles.",
+        "4. Chaque ovule fécondé se transforme en graine. La fleur produira donc 25 graines.",
+        "5. L'ovaire unique de la fleur se transformant en fruit, la fleur produira 1 seul fruit contenant 25 graines."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le nom du gamétophyte mâle chez les angiospermes ?",
+      "options": [
+        "Le sac embryonnaire",
+        "Le grain de pollen mûr",
+        "L'étamine",
+        "Le microspore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le grain de pollen mûr, comportant une cellule végétative et une cellule générative, constitue le gamétophyte mâle réduit."
+    },
+    {
+      "question": "Quelle est la ploïdie du zygote principal (embryon) après la double fécondation ?",
+      "options": [
+        "n",
+        "2n",
+        "3n",
+        "4n"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le zygote principal résulte de la fusion d'un gamète mâle (n) et de l'oosphère (n), ce qui donne une cellule diploïde 2n."
+    },
+    {
+      "question": "Que devient le tégument de l'ovule après la double fécondation ?",
+      "options": [
+        "Le péricarpe du fruit",
+        "L'albumen",
+        "La testa de la graine",
+        "Le cotylédon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les téguments de l'ovule se dessèchent et se durcissent pour former la testa, qui protège la graine."
+    },
+    {
+      "question": "Quel est le résultat de la fusion du second gamète mâle avec les deux noyaux polaires ?",
+      "options": [
+        "L'embryon (2n)",
+        "L'albumen (3n)",
+        "Le péricarpe (2n)",
+        "Le suspenseur (n)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fusion entre un gamète mâle (n) et les deux noyaux polaires (2n au total) engendre le zygote accessoire triploïde (3n) qui forme l'albumen."
+    },
+    {
+      "question": "Par quelle structure le tube pollinique pénètre-t-il dans l'ovule ?",
+      "options": [
+        "Le chalaze",
+        "Le micropyle",
+        "Le funicule",
+        "Le stigmate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tube pollinique chemine à travers le style et pénètre dans l'ovule par le micropyle, petite ouverture ménagée dans les téguments."
+    },
+    {
+      "question": "Quelle structure florale forme le perianthe en s'associant au calice ?",
+      "options": [
+        "L'androcée",
+        "Le gynécée",
+        "La corolle",
+        "Le réceptacle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le périanthe est constitué de l'ensemble des pièces stériles de la fleur, c'est-à-dire le calice (sépales) et la corolle (pétales)."
+    }
+  ],
+  "fiche_memo": [
+    "Le sporophyte ($2n$) est la plante feuillée visible ; il produit les spores par méiose.",
+    "Le gamétophyte mâle est le grain de pollen ; le gamétophyte femelle est le sac embryonnaire.",
+    "La double fécondation est exclusive aux Angiospermes : 1 gamète mâle + oosphère donne l'embryon ($2n$) ; 1 gamète mâle + noyaux polaires donne l'albumen ($3n$).",
+    "L'ovule fécondé se transforme en graine, tandis que l'ovaire se transforme en fruit.",
+    "Le tube pollinique conduit les gamètes mâles non flagellés du stigmate jusqu'au sac embryonnaire à travers le style.",
+    "Le nombre chromosomique des structures végétatives de la plante est toujours $2n$, celui des gamètes est $n$, et celui de l'albumen est $3n$."
+  ],
+  "lexique": [
+    {
+      "terme": "Androcée",
+      "definition": "Ensemble des étamines d'une fleur, constituant l'appareil reproducteur mâle."
+    },
+    {
+      "terme": "Gynécée",
+      "definition": "Ensemble des carpelles ou pistil d'une fleur, constituant l'appareil reproducteur femelle."
+    },
+    {
+      "terme": "Double fécondation",
+      "definition": "Processus biologique propre aux angiospermes impliquant deux fusions distinctes entre les gamètes mâles et les cellules du sac embryonnaire."
+    },
+    {
+      "terme": "Albumen",
+      "definition": "Tissu de réserve triploïde ($3n$) nourrissant l'embryon au cours de son développement chez les graines albuminées."
+    },
+    {
+      "terme": "Micropyle",
+      "definition": "Orifice ménagé dans les téguments de l'ovule par lequel le tube pollinique effectue sa pénétration."
+    },
+    {
+      "terme": "Sac embryonnaire",
+      "definition": "Gamétophyte femelle des angiospermes, logé dans le nucelle de l'ovule et contenant généralement 7 cellules et 8 noyaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude detaillee de la reproduction chez les spermaphytes : organisation florale, gametogenese, pollinisation et double fecondation caracteristique menant a la formation de la graine et du fruit."
+}

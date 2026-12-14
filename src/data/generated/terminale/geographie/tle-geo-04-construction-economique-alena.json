@@ -1,0 +1,214 @@
+{
+  "id": "tle-geo-04-construction-economique-alena",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La construction de l’espace économique nord-américain",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Présenter les objectifs et le fonctionnement de l’ALENA devenu AEUMC",
+    "Expliquer les complémentarités économiques entre les trois partenaires",
+    "Analyser les limites et les asymétries de cet espace régional"
+  ],
+  "prerequis": [
+    "Notions de mondialisation et de régionalisation",
+    "Géo-économie des États-Unis, du Canada et du Mexique",
+    "Théories du libre-échange et du protectionnisme"
+  ],
+  "sections": [
+    {
+      "titre": "1. De l'ALENA à l'AEUMC : genèse et cadre institutionnel d'un grand marché",
+      "explication_complete": [
+        "La construction de l'espace économique nord-américain trouve son aboutissement institutionnel majeur dans la signature de l'Accord de Libre-Échange Nord-Américain entré en vigueur le 1er janvier 1994. Regroupant les États-Unis, le Canada et le Mexique, cet accord vise à éliminer progressivement les barrières douanières et non tarifaires sur les marchandises et les services entre les trois pays membres. L'objectif originel était de créer la plus grande zone de libre-échange au monde pour dynamiser la compétitivité globale du bloc face à l'Union européenne et aux économies asiatiques.",
+        "Face aux mutations géopolitiques et économiques du XXIe siècle, ainsi qu'aux critiques formulées à l'égard de ses impacts sociaux et industriels, l'ALENA a fait l'objet d'une renégociation majeure sous l'impulsion de l'administration américaine. Cela a conduit à la signature de l'Accord États-Unis-Mexique-Canada, entré en vigueur en juillet 2020. L'AEUMC renforce les exigences en matière de règles d'origine notamment pour l'industrie automobile, intègre des dispositions plus strictes sur le droit du travail et l'environnement, et modernise le cadre réglementaire pour englober l'économie numérique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règle fondamentale du libre-échange nord-américain",
+          "contenu": "Contrairement à l'Union européenne, l'espace nord-américain ne constitue ni une union douanière (pas de tarif extérieur commun) ni un marché commun (pas de libre-circulation totale des travailleurs). Il s'agit strictement d'une zone de libre-échange dotée d'institutions supranationales minimales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente sur la nature de l'intégration",
+          "contenu": "Il ne faut jamais qualifier l'AEUMC de communauté économique ou d'union politique. Chaque État conserve souverainement sa politique commerciale vis-à-vis des pays tiers et sa propre monnaie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les complémentarités géo-économiques et les dynamiques sectorielles",
+      "explication_complete": [
+        "L'espace nord-américain repose sur une forte complémentarité entre ses économies, façonnée par les dotations factorielles inégales et la proximité géographique. Les États-Unis apportent la puissance financière, l'innovation technologique de pointe et un marché de consommation immense. Le Canada fournit des ressources naturelles abondantes (hydrocarbures, bois, minerais) et des produits agricoles tempérés. Le Mexique, quant à lui, offre une main-d'œuvre jeune, abondante et à bas coût, ainsi qu'une position stratégique de pont vers l'Amérique latine.",
+        "Cette complémentarité s'illustre de manière éclatante à travers le phénomène des maquiladoras le long de la frontière mexicaine. Ces usines d'assemblage sous-traitantes importent des composants en franchise de douane depuis les États-Unis, les assemblent à moindre coût grâce à la main-d'œuvre mexicaine, puis réexportent les produits finis vers le marché américain. Par ailleurs, l'intégration énergétique est totale, matelassée par des réseaux transfrontaliers de gazoducs et d'oléoducs reliant l'Alaska et le Canada au cœur industriel américain."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas de l'industrie automobile",
+          "contenu": "Un véhicule assemblé au Mexique intègre des moteurs fabriqués aux États-Unis et de l'acier produit au Canada avant d'être vendu à Detroit. Les pièces traversent les frontières plusieurs fois avant l'assemblage final, illustrant la fragmentation de la chaîne de valeur continentale."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Asymétries, limites et tensions géopolitiques de l'intégration",
+      "explication_complete": [
+        "Malgré des flux commerciaux intenses, l'espace nord-américain est marqué par une profonde asymétrie de puissance. Les États-Unis dominent écrasement cet espace, pesant pour plus des trois quarts du PIB cumulé du bloc. Cette asymétrie génère des rapports de dépendance étroits, particulièrement pour le Mexique dont près de 80 % des exportations sont captées par le marché américain, le rendant extrêmement vulnérable aux soubresauts de la conjoncture de son voisin du Nord.",
+        "Les limites de cet espace se manifestent également à travers des tensions sociales et migratoires persistantes. Si les marchandises et les capitaux circulent librement, la frontière américano-mexicaine reste une zone de fracture socio-économique majeure, caractérisée par des contrôles stricts face aux flux migratoires clandestins fuyant la pauvreté et la violence en Amérique centrale et au Mexique. De surcroît, les relocalisations industrielles ont provoqué des pertes d'emplois manufacturiers dans la 'Rust Belt' américaine, alimentant des vagues de contestation protectionniste."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode d'analyse d'une dissertation géographique",
+          "contenu": "Pour traiter un sujet sur l'espace nord-américain, il est impératif de nuancer le propos : montrer les succès incontestables de l'intégration commerciale (hausse des flux) tout en insistant sur la persistance des frontières humaines et l'hyper-puissance étasunienne."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition et distinction institutionnelle",
+      "enonce": "Expliquez en quelques lignes pourquoi l'ALENA (puis l'AEUMC) ne peut pas être assimilée à une union douanière comme celle de l'Union européenne.",
+      "corrige_etapes": [
+        "Définir ce qu'est une zone de libre-échange (suppression des droits de douane internes, maintien de politiques externes autonomes).",
+        "Définir ce qu'est une union douanière (tarif extérieur commun).",
+        "Appliquer ces définitions au cas nord-américain : chaque pays conserve sa propre politique commerciale vis-à-vis des pays tiers."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le rôle structurant des maquiladoras",
+      "enonce": "Analysez l'impact socio-spatial des maquiladoras le long de la frontière entre les États-Unis et le Mexique dans le cadre de la division internationale du travail.",
+      "corrige_etapes": [
+        "Présenter la localisation des maquiladoras (bande frontalière nord du Mexique).",
+        "Expliquer le mécanisme économique (importation de pièces, assemblage, réexportation).",
+        "Discuter les limites : création d'emplois précaires, pollutions environnementales et dépendance vis-à-vis de la conjoncture américaine."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma cartographique localisant la frontière USA-Mexique avec les flux de pièces détachées vers le sud et de produits finis vers le nord, ainsi que les principales agglomérations frontalières (Tijuana, Ciudad Juárez)."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : L'espace nord-américain entre interdépendance et asymétries",
+      "enonce": "Traitez le sujet suivant : Dans quelle mesure la construction de l'espace économique nord-américain consacre-t-elle l'hégémonie des États-Unis tout en créant des solidarités régionales incontestables ?",
+      "corrige_etapes": [
+        "Introduction : Accroche sur l'entrée en vigueur de l'ALENA en 1994, définition des termes, problématique sur la tension entre intégration solidaire et domination asymétrique, annonce du plan.",
+        "Première partie : Une intégration économique poussée et des complémentarités sectorielles évidentes (flux, chaînes de valeur, énergie).",
+        "Deuxième partie : Une asymétrie structurelle et un déséquilibre de puissance au profit des États-Unis.",
+        "Troisième partie : Les limites de l'intégration (tensions migratoires, fractures sociales, renégociation en AEUMC).",
+        "Conclusion : Bilan synthétique et ouverture sur l'élargissement des rivalités géopolitiques continentales."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Étude de données chiffrées fictives ou réelles",
+      "enonce": "Calculez et commentez le poids relatif des États-Unis dans le PIB cumulé du bloc sachant que le PIB total est de 26 billions de dollars dont 21 billions pour les États-Unis.",
+      "corrige_etapes": [
+        "Poser le calcul : (21 / 26) * 100.",
+        "Trouver le résultat : environ 80,7 %. rédiger le commentaire montrant l'écrasante domination économique américaine."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année l'ALENA est-elle entrée en vigueur ?",
+      "options": [
+        "1989",
+        "1994",
+        "2001",
+        "2020"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ALENA a été signé pour entrer en vigueur le 1er janvier 1994."
+    },
+    {
+      "question": "Quel accord a succédé à l'ALENA en 2020 ?",
+      "options": [
+        "L'AEUMC",
+        "Le MERCOSUR",
+        "L'APEC",
+        "Le CETA"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'Accord États-Unis-Mexique-Canada (AEUMC) a remplacé l'ALENA à partir de juillet 2020."
+    },
+    {
+      "question": "Qu'appelle-t-on les 'maquiladoras' ?",
+      "options": [
+        "Des zones franches financières au Canada",
+        "Des usines d'assemblage situées à la frontière mexicaine",
+        "Des exploitations agricoles texanes",
+        "Des institutions de régulation douanière"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les maquiladoras sont des usines implantées majoritairement au Mexique qui assemblent des produits pour le marché nord-américain."
+    },
+    {
+      "question": "Quel pays possède le poids économique dominant dans l'espace nord-américain ?",
+      "options": [
+        "Le Canada",
+        "Le Mexique",
+        "Les États-Unis",
+        "Le Brésil"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les États-Unis représentent plus des trois quarts de la richesse produite dans cet espace."
+    },
+    {
+      "question": "L'espace nord-américain se caractérise principalement par :",
+      "options": [
+        "Une union politique fédérale",
+        "Une monnaie unique",
+        "Une zone de libre-échange",
+        "Un marché commun avec libre circulation des personnes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Il s'agit juridiquement et économiquement d'une zone de libre-échange et non d'une union monétaire ou politique."
+    }
+  ],
+  "fiche_memo": [
+    "ALENA (1994) transformé en AEUMC (2020) unifie les marchés des USA, du Canada et du Mexique.",
+    "Complémentarité : capitaux et technologies USA, ressources Canada, main-d'œuvre Mexique.",
+    "Maquiladoras : usines d'assemblage frontalières au Mexique dépendantes des flux étasuniens.",
+    "Asymétrie : hyper-puissance des États-Unis représentant plus de 80 % du PIB du bloc.",
+    "Limites : absence de libre circulation des personnes, tensions migratoires, asymétrie des balances commerciales."
+  ],
+  "lexique": [
+    {
+      "terme": "ALENA",
+      "definition": "Accord de Libre-Échange Nord-Américain unissant les USA, le Canada et le Mexique à partir de 1994."
+    },
+    {
+      "terme": "AEUMC",
+      "definition": "Accord États-Unis-Mexique-Canada entré en vigueur en 2020 en remplacement de l'ALENA."
+    },
+    {
+      "terme": "Maquiladora",
+      "definition": "Établissement industriel mexicain bénéficiant d'un régime douanier spécial pour assembler des composants importés."
+    },
+    {
+      "terme": "Zone de libre-échange",
+      "definition": "Espace géographique regroupant plusieurs États qui suppriment entre eux les droits de douane."
+    },
+    {
+      "terme": "Asymétrie",
+      "definition": "Déséquilibre structurel de puissance, de richesse et d'influence entre les partenaires d'un même accord."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Analyse approfondie de la construction de l'espace économique nord-américain, de l'ALENA à l'AEUMC, en mettant en lumière les complémentarités sectorielles et les asymétries géopolitiques."
+}

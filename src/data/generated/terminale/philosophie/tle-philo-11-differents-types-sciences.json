@@ -1,0 +1,247 @@
+{
+  "id": "tle-philo-11-differents-types-sciences",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Les différents types de sciences",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Classer les sciences selon leur objet et leur méthode (formelles, expérimentales, humaines).",
+    "Distinguer démonstration logico-mathématique et vérification empirique.",
+    "Comprendre la spécificité des sciences humaines : expliquer versus comprendre selon Dilthey."
+  ],
+  "prerequis": [
+    "La notion de vérité et de certitude.",
+    "La distinction entre la méthode inductive et la méthode déductive.",
+    "Le statut de la raison et de l'expérience en épistémologie."
+  ],
+  "sections": [
+    {
+      "titre": "1. La pluralité des savoirs et la classification des sciences",
+      "explication_complete": [
+        "L'histoire de la pensée humaine témoigne d'une diversification constante des champs du savoir. Longtemps englobées dans la philosophie, que les Anciens considéraient comme la science universelle, les sciences se sont progressivement autonomisées à l'époque moderne. Cette autonomisation a donné naissance à une pluralité de disciplines caractérisées chacune par un objet d'étude spécifique et une méthode qui lui est propre. Face à cet éparpillement, l'épistémologie cherche à ordonner la cartographie du savoir à travers des classifications rigoureuses.",
+        "La classification la plus classique, héritée et modifiée au fil du temps, distingue principalement les sciences formelles des sciences empiriques. Les sciences formelles, qui englobent la logique et les mathématiques pures, s'intéressent aux structures formelles et aux relations abstraites indépendamment de tout contenu matériel. Leur critère de validité n'est pas la confrontation avec le réel sensible, mais la cohérence interne et la non-contradiction formelle. À l'inverse, les sciences empiriques se tournent vers le monde sensible et se subdivisent en sciences de la nature (physique, chimie, biologie) et sciences humaines ou sociales (sociologie, histoire, psychologie)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le critère de scientificité",
+          "contenu": "Une discipline ne devient véritablement scientifique que lorsqu'elle parvient à circonscrire un objet d'étude précis et à systématiser une méthode rigoureuse de validation de ses énoncés."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une classification",
+          "contenu": "Pour analyser une classification scientifique, il faut toujours identifier le critère retenu par l'auteur : est-ce l'objet d'étude, la méthode d'investigation ou le degré de généralité ?"
+        }
+      ],
+      "formules": [
+        "Sciences formelles = Logique + Mathématiques (Validité par la cohérence)",
+        "Sciences empiriques = Sciences de la nature + Sciences humaines (Validité par l'expérience)"
+      ]
+    },
+    {
+      "titre": "2. Démonstration logico-mathématique et vérification empirique",
+      "explication_complete": [
+        "La distinction fondamentale entre les types de sciences repose sur la nature de leur vérité et les procédures par lesquelles elles l'établissent. Dans les sciences formelles, la méthode est la démonstration déductive. Partant d'axiomes ou de postulats admis sans démonstration, le mathématicien ou le logicien déduit des théorèmes par la seule force des règles de l'inférence valide. La vérité mathématique est une vérité formelle ; elle est tautologique en son fondement mais universelle et nécessaire, car elle ne dépend en rien des contingences de l'expérience sensible.",
+        "En revanche, les sciences de la nature opèrent par vérification empirique et expérimentation. L'objet physique n'est pas construit a priori par l'esprit, il est donné dans l'expérience et interrogé par la construction d'hypothèses que l'expérimentateur soumet au tribunal du fait. Selon la célèbre formule de Gaston Bachelard, dans la science moderne, 'le fait est conquis, construit, constaté'. La vérité ici n'est jamais absolue ni définitive ; elle revêt un caractère faillibiliste, susceptible d'être corrigée ou réfutée par de nouvelles avancées instrumentales ou théoriques, comme le souligne Karl Popper avec le critère de falsifiabilité."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le théorème de Pythagore versus la chute des corps",
+          "contenu": "Le théorème de Pythagore s'établit par une démonstration purement géométrique et logique valable en tout espace euclidien, sans qu'aucun triangle tracé sur le sable de Dakar n'ait besoin d'être mesuré. En revanche, la loi de la chute des corps de Galilée exige l'observation, la mesure chronométrée et l'expérimentation répétée pour valider ou invalider la relation entre l'espace parcouru et le temps écoulé."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre certitude formelle et certitude empirique",
+          "contenu": "Ne pas confondre la certitude logique, qui garantit qu'une conclusion découle nécessairement de ses prémisses, et la certitude empirique, qui atteste qu'un phénomène se produit conformément à une loi physique."
+        }
+      ],
+      "formules": [
+        "Déduction formelle : Prémisses vraies + Règles valides -> Conclusion nécessairement vraie",
+        "Induction/Expérimentation : Observation -> Hypothèse -> Expérience -> Loi provisoire"
+      ]
+    },
+    {
+      "titre": "3. La spécificité des sciences humaines : expliquer versus comprendre",
+      "explication_complete": [
+        "L'extension du modèle des sciences de la nature aux affaires humaines a longtemps posé un problème épistémologique majeur. Les faits humains, qu'ils soient historiques, sociologiques ou psychologiques, impliquent des consciences, des valeurs, des cultures et des libertés. Wilhelm Dilthey a posé les bases d'une distinction fondamentale en affirmant qu'« on explique la nature, mais on comprend la vie psychique ». Alors que la science physique vise l'explication causale (établir des relations de cause à effet objectives et reproductibles), les sciences humaines exigent la compréhension (Verstehen), c'est-à-dire l'appréhension de la signification vécue et de l'intentionnalité des actions humaines.",
+        "Cette opposition ne doit cependant pas être érigée en muraille étanche. Max Weber, avec sa sociologie compréhensive, a montré qu'expliquer et comprendre sont complémentaires : le sociologue doit comprendre le sens subjectif que l'acteur donne à son action (par exemple, l'éthique du travail dans le capitalisme analysée à travers le protestantisme), tout en cherchant à établir des relations causales objectives. Néanmoins, l'objectivité en sciences humaines demeure complexe en raison de l'implication du chercheur dans son propre objet d'étude, la société ou l'histoire, ce qui rend l'impartialité plus difficile à garantir que dans les sciences physico-chimiques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le principe de neutralité axiologique",
+          "contenu": "Selon Max Weber, le chercheur en sciences humaines doit s'efforcer de suspendre ses jugements de valeur pour analyser objectivement les faits sociaux et culturels qu'il étudie."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Traiter un sujet sur les sciences humaines",
+          "contenu": "Il convient de nuancer l'opposition binaire entre rigueur naturelle et subjectivité humaine en montrant comment les sciences humaines élaborent des méthodes rigoureuses d'objectivation (statistiques, analyses structurales, herméneutique)."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classement épistémologique des disciplines",
+      "enonce": "Classez les disciplines suivantes selon qu'elles relèvent des sciences formelles, des sciences de la nature ou des sciences humaines : l'arithmétique, la sociologie urbaine, la physique quantique, la logique formelle, l'histoire contemporaine du Sénégal.",
+      "corrige_etapes": [
+        "Définir le critère de chaque catégorie : objet abstrait et méthode déductive pour les formelles ; objet physique et méthode expérimentale pour la nature ; objet humain/social et méthode compréhensive/objective pour les humaines.",
+        "Identifier l'arithmétique et la logique formelle comme des sciences formelles.",
+        "Classer la physique quantique parmi les sciences de la nature.",
+        "Rattacher la sociologie urbaine et l'histoire contemporaine du Sénégal aux sciences humaines."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Démonstration et vérification à Dakar",
+      "enonce": "Un professeur de mathématiques au lycée de Pikine démontre un théorème géométrique, tandis qu'un professeur de physique mesure la vitesse du son dans l'air de Dakar à l'aide d'un dispositif expérimental. Expliquez en quoi la nature de la vérité visée diffère dans ces deux situations.",
+      "corrige_etapes": [
+        "Analyser la démarche du professeur de mathématiques : il mobilise une démonstration logico-déductive dont la vérité est formelle, universelle et indépendante de toute vérification empirique.",
+        "Analyser la démarche du professeur de physique : il recourt à l'expérimentation et à la mesure empirique pour établir une loi physique contingente mais soumise au contrôle des faits.",
+        "Conclure sur la différence fondamentale : la certitude formelle des mathématiques face au faillibilisme empirique des sciences de la nature."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "La spécificité méthodologique de l'historien",
+      "enonce": "L'historien étudiant la colonisation en Afrique de l'Ouest peut-il appliquer la même méthode rigoureuse que le chimiste analysant un corps pur en laboratoire ? Discutez à partir de la distinction entre expliquer et comprendre.",
+      "corrige_etapes": [
+        "Poser le problème de l'application de la méthode expérimentale pure aux faits historiques, qui sont uniques, irrépétibles et porteurs de subjectivité humaine.",
+        "Mobiliser la distinction de Wilhelm Dilthey : la nature s'explique par des causes objectives, tandis que l'histoire se comprend de l'intérieur en restituant le sens des actions humaines.",
+        "Introduire la nuance de Max Weber : l'historien doit également rechercher des explications causales objectives tout en cherchant à comprendre le sens conféré par les acteurs aux événements.",
+        "Conclure sur l'originalité épistémologique des sciences humaines qui articulent rigueur méthodologique et herméneutique du sens."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique : Les sciences humaines sont-elles de véritables sciences ?",
+      "enonce": "Traitez le sujet suivant en rédigeant l'introduction, l'esquisse du plan détaillé et la conclusion : 'Les sciences humaines peuvent-elles prétendre au même degré de scientificité que les sciences exactes ?'",
+      "corrige_etapes": [
+        "Introduction : Amener le sujet par la suprématie historique du modèle des sciences exactes (physico-mathématiques), poser le paradoxe de la complexité de l'homme comme objet de science, formuler la problématique (le statut des sciences humaines entre rigueur causale et interprétation du sens) et annoncer le plan.",
+        "Première partie : Montrer les limites des sciences humaines au regard du modèle exact (absence d'expérimentation stricte, difficulté de la neutralité axiologique, prédictibilité limitée des comportements sociaux).",
+        "Deuxième partie : Établir la légitimité propre des sciences humaines (méthodes d'objectivation rigoureuses, statistiques, sociologie compréhensive de Weber, spécificité de l'objet humain qui justifie une méthode adaptée).",
+        "Synthèse/Troisième partie : Dépasser l'opposition en redéfinissant la notion même de scientificité, qui n'est pas réductible au modèle positiviste mais plurielle et adaptée à la diversité des objets.",
+        "Conclusion : Bilan de la réflexion rappelant que la scientificité des sciences humaines réside dans leur capacité à articuler rigueur méthodique et compréhension du sens."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principal critère qui distingue les sciences formelles des sciences empiriques ?",
+      "options": [
+        "Le degré de complexité des calculs",
+        "La nature de leur objet et leur méthode de validation (cohérence formelle versus expérience)",
+        "Le fait qu'elles soient enseignées ou non à l'université",
+        "L'utilisation exclusive d'ordinateurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sciences formelles reposent sur la cohérence interne et la déduction, tandis que les sciences empiriques se fondent sur l'observation et la vérification par les faits."
+    },
+    {
+      "question": "À quel philosophe associe-t-on la distinction célèbre : 'On explique la nature, on comprend la vie psychique' ?",
+      "options": [
+        "René Descartes",
+        "Auguste Comte",
+        "Wilhelm Dilthey",
+        "Gaston Bachelard"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wilhelm Dilthey est le principal théoricien de la distinction épistémologique entre l'explication (caractéristique des sciences de la nature) et la compréhension (caractéristique des sciences de l'esprit/humaines)."
+    },
+    {
+      "question": "Que qualifie-t-on de 'sciences formelles' ?",
+      "options": [
+        "La physique et la chimie",
+        "La sociologie et l'anthropologie",
+        "La logique et les mathématiques",
+        "La biologie et la géologie"
+      ],
+      "correctIndex": 2,
+      "explanation": "La logique et les mathématiques étudient des structures formelles et des relations abstraites sans exiger de contenu matériel sensible."
+    },
+    {
+      "question": "Quel concept Max Weber introduit-il pour concilier rigueur scientifique et étude des faits humains ?",
+      "options": [
+        "Le positivisme absolu",
+        "La neutralité axiologique et la sociologie compréhensive",
+        "Le déterminisme biologique",
+        "La falsifiabilité empirique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max Weber soutient que le sociologue doit suspendre ses jugements de valeur (neutralité axiologique) tout en cherchant à comprendre le sens subjectif des actions humaines."
+    },
+    {
+      "question": "Selon Karl Popper, quel est le critère qui sépare une théorie scientifique d'une théorie non scientifique dans les sciences de la nature ?",
+      "options": [
+        "Son utilité pratique",
+        "Sa certitude absolue",
+        "Sa falsifiabilité (la possibilité d'être réfutée par l'expérience)",
+        "Son ancienneté historique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour Popper, une proposition est scientifique si elle peut être soumise à un test empirique susceptible de la réfuter en cas d'erreur."
+    },
+    {
+      "question": "Quelle est la principale difficulté méthodologique propre aux sciences humaines ?",
+      "options": [
+        "L'absence totale de concepts",
+        "L'implication du chercheur dans son propre objet d'étude (la société, l'histoire)",
+        "L'impossibilité d'utiliser des chiffres",
+        "Le refus de toute systématisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le chercheur en sciences humaines fait partie de la société et de l'histoire qu'il étudie, ce qui rend l'objectivité pure plus difficile à atteindre qu'en physique."
+    }
+  ],
+  "fiche_memo": [
+    "Pluralité des sciences : la science n'existe pas au singulier, il existe des sciences aux objets et méthodes diversifiés.",
+    "Sciences formelles : Logique et mathématiques, fondées sur la démonstration déductive et la cohérence interne.",
+    "Sciences empiriques : Sciences de la nature (physique, biologie) et sciences humaines, fondées sur l'expérience et le contact avec le réel.",
+    "Explication versus Compréhension : Distinction fondamentale établie par Dilthey entre la recherche de causes objectives (nature) et la saisie du sens des actions (sciences humaines).",
+    "Neutralité axiologique : Exigence méthodologique de Max Weber invitant le chercheur à écarter ses jugements de valeur.",
+    "Faillibilisme épistémologique : Caractéristique des sciences de la nature dont les vérités sont toujours provisoires et perfectibles."
+  ],
+  "lexique": [
+    {
+      "terme": "Épistémologie",
+      "definition": "Étude critique des sciences, de leurs méthodes, de leurs principes et de leur valeur de vérité."
+    },
+    {
+      "terme": "Démonstration",
+      "definition": "Raisonnement logique rigoureux qui établit la validité d'une conclusion à partir de prémisses admises."
+    },
+    {
+      "terme": "Vérification empirique",
+      "definition": "Procédure par laquelle une hypothèse est confrontée aux faits observés dans l'expérience sensible."
+    },
+    {
+      "terme": "Herméneutique",
+      "definition": "Art et méthode de l'interprétation des textes, des actions et des productions culturelles humaines."
+    },
+    {
+      "terme": "Tautologie",
+      "definition": "Proposition dont la formulation est nécessairement vraie par sa seule structure logique, sans apport d'information empirique nouvelle."
+    },
+    {
+      "terme": "Falsifiabilité",
+      "definition": "Critère de scientificité de Karl Popper désignant la possibilité théorique pour une théorie d'être contredite par une expérience."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la classification des sciences, de l'opposition entre démonstration formelle et vérification empirique, ainsi que de la spécificité épistémologique des sciences humaines articulant explication et compréhension."
+}

@@ -1,0 +1,269 @@
+{
+  "id": "tle-svt-01-encephale",
+  "niveau": "terminale",
+  "serie": "S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Organisation de l’encéphale",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Identifier les trois grandes parties de l'encéphale à savoir le cerveau, le cervelet et le tronc cérébral.",
+    "Localiser la substance grise (cortex et noyaux gris) et la substance blanche au sein de l'encéphale.",
+    "Expliquer les moyens de protection de l'encéphale incluant la boîte crânienne, les méninges et le liquide céphalo-rachidien.",
+    "Caractériser les différentes aires corticales et leurs fonctions respectives."
+  ],
+  "prerequis": [
+    "Notion de neurone et de synapse acquise en classe de première.",
+    "Structure générale du système nerveux central et périphérique.",
+    "Propriétés physiologiques de la fibre nerveuse (potentiel de repos et potentiel d'action)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Organisation macroscopique et anatomie générale de l'encéphale",
+      "explication_complete": [
+        "L'encéphale humain est la partie centrale du système nerveux abritée dans la boîte crânienne. Il pèse en moyenne $1300$ à $1400\\text{ g}$ chez l'adulte et constitue le centre supérieur d'intégration, de commande et de régulation de l'organisme. Sur le plan macroscopique, l'encéphale se subdivise en trois grandes entités anatomiques majeures : le cerveau, le cervelet et le tronc cérébral.",
+        "Le cerveau représente la partie la plus volumineuse de l'encéphale. Il est divisé en deux hémisphères cérébraux (gauche et droit) reliés par le corps calleux, une importante commissure blanche. La surface des hémisphères est profondément plissée, formant des replis appelés circonvolutions ou gyri, séparés par des sillons (ou scissures). Ces replis augmentent considérablement la surface corticale sans accroître le volume crânien. On distingue notamment la scissure de Rolando (sillon central) et la scissure de Sylvio (sillon latéral), qui délimitent les lobes frontaux, pariétaux, temporaux et occipitaux.",
+        "Le cervelet est situé en position postérieure et inférieure, sous les hémisphères cérébraux, dans la fosse crânienne postérieure. Il présente une structure finement feuilletée, appelée folia. Le cervelet joue un rôle primordial dans la coordination des mouvements volontaires, le maintien de l'equilibre postural et l'apprentissage moteur.",
+        "Enfin, le tronc cérébral relie la moelle épinière au cerveau et au cervelet. Il est constitué de haut en bas par le mésencéphale, la protubérance annulaire (pont) et le bulbe rachidien. Le tronc cérébral est un carrefour anatomique et fonctionnel indispensable : il héberge les noyaux d'origine de la plupart des nerfs crâniens et intègre des fonctions vitales automatiques telles que la régulation du rythme cardiaque et de la ventilation pulmonaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois subdivisions fondamentales",
+          "contenu": "L'encéphale comprend le cerveau (prosencéphale et télencéphale/diencéphale), le cervelet et le tronc cérébral. Chaque composant possède une cytoarchitecture spécifique et assure des fonctions coordonnées au sein du système nerveux central."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre encéphale et cerveau",
+          "contenu": "Le cerveau n'est pas l'encéphale entier. Le cerveau est seulement la partie antérieure et supérieure de l'encéphale, qui inclut également le cervelet et le tronc cérébral."
+        }
+      ],
+      "formules": [
+        "V_{\\text{encéphale}} \\approx 1200 - 1500 \\text{ cm}^3",
+        "M_{\\text{moyenne}} \\approx 1350 \\text{ g}"
+      ]
+    },
+    {
+      "titre": "2. Répartition de la substance grise et de la substance blanche",
+      "explication_complete": [
+        "À l'instar de la moelle épinière, l'encéphale est constitué de deux types de tissus nerveux fondamentaux : la substance grise et la substance blanche. Toutefois, leur disposition spatiale dans l'encéphale diffère nettement de celle observée dans la moelle épinière.",
+        "La substance grise est formée par les corps cellulaires des neurones, les dendrites, les portions initiales non myélinisées des axones ainsi que les cellules gliales (astrocytes, microglie). Dans le cerveau et le cervelet, la substance grise forme une couche périphérique continue appelée cortex (ou écorce cérébrale et cérébelleuse). Ce cortex enveloppe la substance blanche sous-jacente. De plus, des amas de substance grise profonds, appelés noyaux gris centraux (ou noyaux sous-corticaux comme le striatum, le pallidum et le thalamus), se trouvent enfouis au cœur de la substance blanche.",
+        "La substance blanche, quant à elle, est constituée exclusivement d'axones myélinisés et de cellules gliales associées. Sa couleur blanchâtre provient de la gaine de myéline riche en lipides qui entoure les fibres nerveuses. Dans l'encéphale, la substance blanche occupe la position centrale. Elle forme des faisceaux de fibres de connexion qui unissent différentes régions du cortex entre elles (fibres d'association), relient les deux hémisphères (fibres commissurales comme le corps calleux) ou connectent l'encéphale aux centres inférieurs de la moelle épinière (fibres de projection)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Identification histologique",
+          "contenu": "Pour observer la substance grise au microscope optique, on utilise des colorations spécifiques mettant en évidence les corps cellulaires riches en réticulum endoplasmique granulaire (substance de Nissl), tandis que la substance blanche révèle des coupes transversales d'axones cernés d'un halo clair de myéline."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Systèmes de protection et d'intégrité de l'encéphale",
+      "explication_complete": [
+        "En raison de sa fragilité métabolique et fonctionnelle absolue, l'encéphale bénéficie d'un triple système de protection hautement spécialisé : une protection osseuse rigide, des enveloppes membraneuses conjonctives et un système liquidien amortisseur.",
+        "La protection osseuse est assurée par la boîte crânienne, formée de os plats soudés (frontal, pariétaux, temporaux, occipital, ethmoïde et sphénoïde). Cette structure rigide protège l'encéphale contre les traumatismes mécaniques directs.",
+        "Sous l'os crânien se trouvent les méninges, trois membranes de tissu conjonctif qui enveloppent et protègent l'encéphale de la périphérie vers la profondeur : 1) La dure-mère, membrane externe épaisse, fibreuse et résistante, accolée à la face interne du crâne ; 2) L'arachnoïde, membrane intermédiaire fine et aranéeuse (en toile d'araignée) ; 3) La pie-mère, membrane interne délicate, richement vascularisée, qui épouse fidèlement les moindres contours des circonvolutions et des sillons cérébraux.",
+        "Entre l'arachnoïde et la pie-mère s'étend l'espace sous-arachnoïdien, dans lequel circule le liquide céphalo-rachidien (LCR). Le LCR est un liquide clair, stérile, sécrété par les plexus choroïdes situés dans les ventricules cérébraux. Il assure un amortissement hydraulique, protège le tissu nerveux contre les chocs, assure la flottabilité de l'encéphale (réduisant son poids effectif de $1400\\text{ g}$ à environ $50\\text{ g}$) et participe aux échanges métaboliques et immunitaires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Séquence des enveloppes méningées",
+          "contenu": "De l'extérieur vers l'intérieur : Boîte crânienne $\\rightarrow$ Dure-mère $\\rightarrow$ Espace subdural $\\rightarrow$ Arachnoïde $\\rightarrow$ Espace sous-arachnoïdien (contenant le LCR) $\\rightarrow$ Pie-mère $\\rightarrow$ Tissu nerveux encéphalique."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Inflammation méningée",
+          "contenu": "Une infection bactérienne ou virale des méninges provoque une méningite, urgence médicale absolue caractérisée par une inflammation douloureuse augmentée par la pression du LCR."
+        }
+      ],
+      "formules": [
+        "P_{\\text{effectif}} = P_{\\text{réel}} - \\rho_{\\text{LCR}} \\cdot V_{\\text{ immergé}} \\approx 50 \\text{ g}"
+      ]
+    },
+    {
+      "titre": "4. Cartographie fonctionnelle : les aires corticales",
+      "explication_complete": [
+        "Le cortex cérébral est loin d'être homogène sur le plan fonctionnel. L'analyse clinique, l'électrophysiologie et l'imagerie médicale moderne (IRM fonctionnelle) ont permis d'établir une cartographie précise subdivisant le cortex en aires fonctionnelles spécialisées.",
+        "On distingue schématiquement trois grandes catégories d'aires corticales : 1) Les aires sensitives (ou somesthésiques), qui reçoivent et traitent les messages nerveux afférents en provenance des récepteurs sensoriels périphériques (ex. l'aire somesthésique primaire dans le lobe pariétal, l'aire visuelle dans le lobe occipital, l'aire auditive dans le lobe temporal) ; 2) Les aires motrices, qui élaborent et commandent les mouvements volontaires en envoyant des influx nerveux vers les effecteurs musculaires (ex. l'aire motrice primaire située dans le lobe frontal en avant de la scissure de Rolando) ; 3) Les aires associatives, qui occupent la majeure partie du cortex et sont impliquées dans les fonctions cognitives complexes telles que le raisonnement, la mémoire, le langage (aires de Broca et de Wernicke) et la planification comportementale."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Somatotopie de l'homoncule de Penfield",
+          "contenu": "L'aire motrice primaire présente une organisation topographique inversée appelée homoncule moteur. Les parties du corps dotées d'une motricité fine très développée (mains, visage, langue) occupent une surface corticale disproportionnellement plus grande que les parties massives (tronc, jambes)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des structures encéphaliques",
+      "enonce": "Lors d'une séance de travaux pratiques au laboratoire de biologie du lycée de Pikine à Dakar, un groupe d'élèves de Terminale S2 dissèque un encéphale de mouton (homologue structural proche de l'encéphale humain). Ils repèrent nettement une masse volumineuse plissée, une structure feuilletée postérieure et un cordon cylindrique prolongeant l'ensemble vers le bas. Associez chaque observation à sa désignation anatomique correcte et indiquez la disposition générale de la substance grise.",
+      "corrige_etapes": [
+        "Étape 1 : La masse volumineuse plissée correspond aux hémisphères cérébraux (le cerveau).",
+        "Étape 2 : La structure feuilletée située en position postérieure et inférieure est le cervelet.",
+        "Étape 3 : Le cordon cylindrique prolongeant l'encéphale vers le bas est le tronc cérébral (qui se prolonge par la moelle épinière).",
+        "Étape 4 : Pour la disposition de la substance grise, elle forme le cortex en surface du cerveau et du cervelet, et se retrouve également sous forme de noyaux profonds, contrairement à la moelle épinière où elle est centrale."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'une coupe sagittale médiane de l'encéphale montrant le cerveau, le cervelet, le tronc cérébral et le corps calleux."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rôle mécanique et métabolique du liquide céphalo-rachidien",
+      "enonce": "Un patient admis aux urgences de l'hôpital Principal de Dakar suite à un accident de la circulation présente des céphalées intenses. Le médecin effectue une ponction lombaire et mesure la pression du liquide céphalo-rachidien. Expliquez comment le LCR protège physiologiquement l'encéphale contre les chocs et calculez schématiquement la réduction de la charge pondérale subie par un encéphale de $1400\\text{ g}$ sachant que sa densité immergée ramène son poids effectif à environ $50\\text{ g}$.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la localisation du LCR dans l'espace sous-arachnoïdien et son rôle d'amortisseur hydraulique qui absorbe l'énergie cinétique des chocs mécaniques appliqués à la boîte crânienne.",
+        "Étape 2 : Identifier le principe physique de la poussée d'Archimède exercée par le LCR sur l'encéphale.",
+        "Étape 3 : Calculer la force de flottaison : $F_{\\text{flottement}} = P_{\\text{réel}} - P_{\\text{effectif}} = 1400\\text{ g} - 50\\text{ g} = 1350\\text{ g}$.",
+        "Étape 4 : Conclure sur l'économie énergétique considérable pour les structures de soutien basal de l'encéphale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une lésion corticale localisée",
+      "enonce": "À la suite d'un accident vasculaire cérébral (AVC) ischémique touchant spécifiquement le gyrus précentral gauche (aire motrice primaire) chez un patient droitier résidant à Saint-Louis, on observe une hémiplégie droite associée à une aphasie de Broca. Expliquez l'origine neuroanatomique de ces deux symptômes en précisant la notion de décussation des voies pyramidales.",
+      "corrige_etapes": [
+        "Étape 1 : Le gyrus précentral gauche commande les mouvements volontaires de l'hémicorps controlatéral (droit) en raison de la décussation pyramidale (croisement des fibres motrices au niveau du bulbe rachidien), d'où l'hémiplégie droite.",
+        "Étape 2 : L'aire de Broca (située dans le lobe frontal gauche chez le droitier) est l'aire motrice de la parole. Sa destruction engendre une aphasie motrice (difficulté ou incapacité à articuler les mots malgré la compréhension intacte).",
+        "Étape 3 : Conclure sur la stricte spécialisation fonctionnelle et topographique du cortex cérébral."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma latéral de l'hémisphère cérébral gauche indiquant l'aire motrice primaire, l'aire de Broca et le sens de commande controlatéral."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse sur l'organisation structurale et fonctionnelle de l'encéphale",
+      "enonce": "Dans le cadre de l'épreuve de SVT au Baccalauréat sénégalais, un candidat est invité à disserter sur l'organisation générale de l'encéphale humain. Rédigez une synthèse structurée abordant : 1) Les trois grandes parties encéphaliques et leurs rôles généraux ; 2) La répartition comparée de la substance grise et de la substance blanche entre le cerveau et la moelle épinière ; 3) Le rôle du système de protection méningé.",
+      "corrige_etapes": [
+        "Introduction : Définir l'encéphale comme le centre supérieur du système nerveux central, abrité dans la boîte crânienne.",
+        "Développement - Partie 1 : Décrire le cerveau (intégration supérieure, sensoriel, moteur), le cervelet (coordination et équilibre) et le tronc cérébral (fonctions vitales automatiques et passage des voies nerveuses).",
+        "Développement - Partie 2 : Comparer la disposition tissulaire. Cerveau : substance grise en périphérie (cortex) et noyaux profonds, substance blanche centrale. Moelle épinière : substance grise en forme de papillon au centre, substance blanche en périphérie.",
+        "Développement - Partie 3 : Exposer le rôle protecteur de la boîte crânienne, des trois méninges (dure-mère, arachnoïde, pie-mère) et du liquide céphalo-rachidien.",
+        "Conclusion : Résumer l'interdépendance de ces structures pour garantir l'homéostasie et les facultés cognitives de l'organisme."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la structure anatomique qui relie directement la moelle épinière au reste de l'encéphale ?",
+      "options": [
+        "Le cervelet",
+        "Le tronc cérébral",
+        "Le corps calleux",
+        "Le cortex pariétal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tronc cérébral est le carrefour anatomique reliant la moelle épinière au cerveau et au cervelet, hébergeant les centres régulateurs des fonctions vitales."
+    },
+    {
+      "question": "Où se situe principalement la substance grise dans les hémisphères cérébraux ?",
+      "options": [
+        "Au centre, formant un H",
+        "En périphérie, formant le cortex",
+        "Exclusivement dans le tronc cérébral",
+        "Uniquement dans le corps calleux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les hémisphères cérébraux et le cervelet, la substance grise forme une couche périphérique externe appelée cortex cérébral."
+    },
+    {
+      "question": "Quel est le rôle principal du cervelet ?",
+      "options": [
+        "La production des hormones hypophysaires",
+        "La coordination des mouvements volontaires et l'équilibre",
+        "L'intégration exclusive du langage parlé",
+        "La sécrétion directe du sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cervelet est spécialisé dans la coordination fine des mouvements et le maintien de la posture et de l'équilibre."
+    },
+    {
+      "question": "Comment s'appelle l'enveloppe méningée la plus interne, collée au tissu nerveux de l'encéphale ?",
+      "options": [
+        "La dure-mère",
+        "L'arachnoïde",
+        "La pie-mère",
+        "Le périoste"
+      ],
+      "correctIndex": 2,
+      "explanation": "La pie-mère est la méninge la plus interne, fine et richement vascularisée, qui épouse tous les reliefs du cortex."
+    },
+    {
+      "question": "Où circule précisément le liquide céphalo-rachidien (LCR) protecteur ?",
+      "options": [
+        "Dans l'espace épidural",
+        "Dans l'espace sous-arachnoïdien",
+        "À l'intérieur des axones myélinisés",
+        "Directement dans les capillaires sanguins du cortex"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le LCR circule dans les ventricules cérébraux et dans l'espace sous-arachnoïdien situé entre l'arachnoïde et la pie-mère."
+    },
+    {
+      "question": "Quelle structure commissurale relie les deux hémisphères cérébraux entre eux ?",
+      "options": [
+        "Le tronc cérébral",
+        "Le corps calleux",
+        "La scissure de Rolando",
+        "Le bulbe rachidien"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le corps calleux est un faisceau massif de fibres blanches commissurales assurant la communication interhémisphérique."
+    }
+  ],
+  "fiche_memo": [
+    "L'encéphale se compose de trois parties majeures : le cerveau, le cervelet et le tronc cérébral.",
+    "La substance grise cérébrale forme le cortex en surface et des noyaux gris profonds, constitués de corps cellulaires neuronaux.",
+    "La substance blanche occupe la position centrale et est formée d'axones myélinisés assurant la conduction des messages.",
+    "Le système de protection de l'encéphale comprend la boîte crânienne, les trois méninges (dure-mère, arachnoïde, pie-mère) et le LCR.",
+    "Le liquide céphalo-rachidien (LCR) assure l'amortissement des chocs mécaniques et la flottabilité de l'encéphale.",
+    "Les aires corticales se subdivisent en aires sensitives, motrices et associatives spécialisées."
+  ],
+  "lexique": [
+    {
+      "terme": "Encéphale",
+      "definition": "Ensemble des centres nerveux supérieurs situés dans la boîte crânienne, comprenant le cerveau, le cervelet et le tronc cérébral."
+    },
+    {
+      "terme": "Cortex cérébral",
+      "definition": "Couche externe de substance grise recouvrant les hémisphères cérébraux, siège des fonctions nerveuses supérieures."
+    },
+    {
+      "terme": "Substance blanche",
+      "definition": "Tissu nerveux central constitué essentiellement d'axones myélinisés, responsable de la transmission des signaux entre les différentes régions."
+    },
+    {
+      "terme": "Méninges",
+      "definition": "Ensembles de trois membranes protectrices (dure-mère, arachnoïde, pie-mère) enveloppant le système nerveux central."
+    },
+    {
+      "terme": "Liquide céphalo-rachidien (LCR)",
+      "definition": "Liquide biologique limpide circulant dans les ventricules et l'espace sous-arachnoïdien, assurant protection et nutrition."
+    },
+    {
+      "terme": "Tronc cérébral",
+      "definition": "Structure basale de l'encéphale reliant la moelle épinière au cerveau, régulant les fonctions végétatives vitales."
+    },
+    {
+      "terme": "Cervelet",
+      "definition": "Organe encéphalique postérieur intervenant dans la coordination motrice, la proprioception et l'équilibre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de l'organisation anatomique et fonctionnelle de l'encéphale humain, mettant en évidence ses trois subdivisions (cerveau, cervelet, tronc cérébral), la disposition de la substance grise et blanche, ainsi que ses systèmes de protection méningés et liquidiens."
+}

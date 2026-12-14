@@ -1,0 +1,193 @@
+{
+  "id": "tle-svt-23-regulation-reproduction",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 23,
+  "titre_chapitre": "Régulation du fonctionnement des appareils reproducteurs",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire le contrôle hormonal chez l'homme",
+    "Expliquer le cycle ovarien et utérin chez la femme",
+    "Comprendre le basculement du rétrocontrôle négatif au rétrocontrôle positif avant l'ovulation"
+  ],
+  "prerequis": [
+    "Anatomie des appareils reproducteurs mâle et femelle",
+    "Notions de base sur les hormones et les récepteurs membranaires",
+    "Division cellulaire par mitose et méiose"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le déterminisme hormonal de l'appareil reproducteur mâle",
+      "explication_complete": [
+        "Chez l'homme, le fonctionnement de l'appareil reproducteur est placé sous le double contrôle de l'axe hypothalamo-hypophysaire et des testicules. L'hypothalamus sécrète de manière pulsatile une neurohormone, la Gonadolibérine ou $\\text{GnRH}$ (Gonadotropin-Releasing Hormone).",
+        "La $\\text{GnRH}$ stimule les cellules glandulaires de l'adénohypophyse pour libérer dans la circulation générale deux gonadotrophines : la $\\text{LH}$ (Hormone Lutéinisante) et la $\\text{FSH}$ (Hormone Folliculo-Stimulante)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Action des gonadotrophines chez l'homme",
+          "contenu": "La $\\text{LH}$ agit sur les cellules interstitielles de Leydig situées dans le tissu conjonctif intertubulaire pour stimuler la synthèse et la sécrétion des androgènes, principalement la testostérone. La $\\text{FSH}$ agit sur les cellules de Sertoli des tubes séminifères pour assurer le bon déroulement de la spermatogenèse."
+        }
+      ],
+      "formules": [
+        "\\text{GnRH} \\xrightarrow{\\text{Adénohypophyse}} \\text{LH} + \\text{FSH}",
+        "\\text{LH} \\xrightarrow{\\text{Cellules de Leydig}} \\text{Testostérone}"
+      ]
+    },
+    {
+      "titre": "2. Le rétrocontrôle négatif chez l'homme",
+      "explication_complete": [
+        "Le taux de testostérone dans le sang est maintenu constant grâce à un système de régulation par rétrocontrôle négatif ou feed-back négatif.",
+        "Lorsque la concentration sanguine en testostérone dépasse une valeur seuil, elle exerce un freinage sur l'axe hypothalamo-hypophysaire, entraînant une diminution de la sécrétion de $\\text{GnRH}$, de $\\text{LH}$ et de $\\text{FSH}$. Inversement, une baisse de testostérone lève ce freinage."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Rôle des cellules de Sertoli",
+          "contenu": "Les cellules de Sertoli sécrètent également une hormone protéique appelée inhibine, qui exerce un rétrocontrôle négatif spécifique et sélectif sur la sécrétion hypophysaire de $\\text{FSH}$, indépendamment de la testostérone."
+        }
+      ],
+      "formules": [
+        "\\text{Testostérone sanguine élevée} \\implies \\text{Inhibition}(\\text{Hypothalamus + Hypophyse})"
+      ]
+    },
+    {
+      "titre": "3. Cycles sexuels chez la femme et rétrocontrôles complexes",
+      "explication_complete": [
+        "Le fonctionnement de l'appareil reproducteur féminin est caractérisé par des cycles d'une durée moyenne de 28 jours, synchronisant le cycle ovarien et le cycle utérin. Le cycle ovarien comprend la phase folliculaire, l'ovulation et la phase lutéale.",
+        "Pendant la première moitié du cycle, les estrogènes sécrétés par le follicule en développement exercent un rétrocontrôle négatif sur l'axe hypothalamo-hypophysaire. Cependant, lorsque la concentration d'estrogènes dépasse un seuil critique et se maintient élevée pendant au moins 36 heures, la nature du rétrocontrôle change."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le basculement du rétrocontrôle",
+          "contenu": "Le passage d'un rétrocontrôle négatif à un rétrocontrôle positif déclenche une décharge ovulatoire massive de $\\text{LH}$ et, dans une moindre mesure, de $\\text{FSH}$ par l'adénohypophyse. Ce pic de $\\text{LH}$ provoque la rupture du follicule mûr et l'expulsion de l'ovocyte II : c'est l'ovulation."
+        }
+      ],
+      "formules": [
+        "\\text{Pic d'estrogènes} \\xrightarrow{\\text{Seuil critique}} \\text{Rétrocontrôle positif} \\implies \\text{Pic de LH}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'expériences de castration chez le rat",
+      "enonce": "Des expériences de castration bilatérale sont réalisées sur des rats mâles adultes à Dakar. On mesure les taux plasmatiques de $\\text{LH}$ avant et après l'intervention. Expliquez les variations observées.",
+      "corrige_etapes": [
+        "Étape 1 : Constater l'augmentation brutale du taux sanguin de $\\text{LH}$ après la castration.",
+        "Étape 2 : Déduire que les testicules exercent normalement une action inhibitrice sur l'hypophyse.",
+        "Étape 3 : Conclure à l'existence d'un rétrocontrôle négatif de la testostérone sur l'axe hypothalamo-hypophysaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Courbes hormonales du cycle menstruel",
+      "enonce": "À partir de l'analyse des variations des concentrations plasmatiques d'estrogènes et de progestérone chez une femme au cours d'un cycle normal de 28 jours, expliquez l'origine du pic de $\\text{LH}$ observé au 14e jour.",
+      "corrige_etapes": [
+        "Étape 1 : Décrire l'augmentation progressive des estrogènes sécrétés par le follicule dominant.",
+        "Étape 2 : Indiquer que le dépassement du seuil de concentration en estrogènes modifie l'activité hypothalamo-hypophysaire.",
+        "Étape 3 : Expliquer le passage au rétrocontrôle positif entraînant la libération massive de $\\text{LH}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique représentant l'évolution comparée des taux sanguins d'estrogènes, de progestérone, de $\\text{LH}$ et de $\\text{FSH}$ en fonction des jours du cycle."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Étude d'un dysfonctionnement hormonal",
+      "enonce": "Un patient présente un taux effondré de testostérone associé à des taux élevés de $\\text{LH}$ et de $\\text{FSH}$. Localisez l'origine probable de cette anomalie et justifiez votre raisonnement dans le cadre d'un sujet de type Baccalauréat.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser les données : absence de rétrocontrôle de la testostérone malgré des stimulations hypophysaires maximales.",
+        "Étape 2 : Écarter l'hypothèse d'une lésion hypothalamo-hypophysaire (puisque $\\text{LH}$ et $\\text{FSH}$ sont élevées).",
+        "Étape 3 : Conclure à une atteinte primaire des testicules (hypogonadisme hypergonadotrope)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle hormone stimule directement les cellules de Leydig ?",
+      "options": [
+        "La FSH",
+        "La LH",
+        "La GnRH",
+        "La Progestérone"
+      ],
+      "correctIndex": 1,
+      "explanation": "La LH est la gonadotrophine qui cible les cellules interstitielles de Leydig pour induire la synthèse de testostérone."
+    },
+    {
+      "question": "Quel est le rôle principal des cellules de Sertoli ?",
+      "options": [
+        "Sécréter la testostérone",
+        "Produire la GnRH",
+        "Soutenir et nourrir la spermatogenèse",
+        "Provoquer l'ovulation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les cellules de Sertoli assurent le soutien trophique et structural des cellules germinales lors de la spermatogenèse."
+    },
+    {
+      "question": "Quel phénomène déclenche directement l'ovulation ?",
+      "options": [
+        "Un pic de progestérone",
+        "Un pic de LH",
+        "Une chute brutale de FSH",
+        "Une baisse d'estrogènes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pic de LH, consécutif au rétrocontrôle positif exercé par les estrogènes, provoque la rupture folliculaire."
+    },
+    {
+      "question": "Comment qualifie-t-on l'action inhibitrice de la testostérone sur l'axe hypothalamo-hypophysaire ?",
+      "options": [
+        "Un rétrocontrôle positif",
+        "Un rétrocontrôle négatif",
+        "Une régulation positive",
+        "Un effet amplificateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s'agit d'un rétrocontrôle négatif (feed-back négatif) visant à stabiliser la concentration hormonale."
+    }
+  ],
+  "fiche_memo": [
+    "L'axe hypothalamo-hypophysaire contrôle les gonades par l'intermédiaire de la GnRH, de la LH et de la FSH.",
+    "Chez l'homme, la testostérone exerce un rétrocontrôle négatif sur l'hypothalamus et l'hypophyse.",
+    "L'inhibine, produite par les cellules de Sertoli, freine spécifiquement la sécrétion de FSH.",
+    "Le cycle ovarien alterne une phase folliculaire sous l'influence des estrogènes et une phase lutéale sous l'influence de la progestérone.",
+    "Le rétrocontrôle négatif exercé par les estrogènes devient positif lorsqu'un seuil critique de concentration est atteint avant l'ovulation.",
+    "Le pic de LH qui en résulte déclenche l'ovulation au 14e jour d'un cycle standard de 28 jours."
+  ],
+  "lexique": [
+    {
+      "terme": "GnRH",
+      "definition": "Hormone hypothalamique stimulant la libération de LH et de FSH par l'adénohypophyse."
+    },
+    {
+      "terme": "Rétrocontrôle négatif",
+      "definition": "Mécanisme par lequel un produit inhibe sa propre production en agissant sur les structures amont."
+    },
+    {
+      "terme": "Cellules de Leydig",
+      "definition": "Cellules glandulaires situées dans le tissu interstitiel du testicule, productrices de testostérone."
+    },
+    {
+      "terme": "Cellules de Sertoli",
+      "definition": "Cellules somatiques des tubes séminifères assurant la nutrition des spermatozoïdes et la sécrétion d'inhibine."
+    },
+    {
+      "terme": "Pic de LH",
+      "definition": "Sécrétion massive de LH déclenchée par un rétrocontrôle positif des estrogènes, provoquant l'ovulation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude détaillée du contrôle hormonal de la reproduction chez l'homme et la femme, mettant en évidence les axes hypothalamo-hypophysaires et les mécanismes de rétrocontrôle négatif et positif."
+}

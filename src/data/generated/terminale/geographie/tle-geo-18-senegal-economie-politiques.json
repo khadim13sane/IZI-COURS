@@ -1,0 +1,233 @@
+{
+  "id": "tle-geo-18-senegal-economie-politiques",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Le Sénégal : problèmes économiques et politiques de développement",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dresser le bilan sectoriel de l'economie senegalaise dans ses dimensions primaire, secondaire et tertiaire",
+    "Identifier avec precision les defis structurels majeurs tels que le deficit commercial, le chomage des jeunes et la dette",
+    "Analyser la portee et les limites des politiques de developpement successives jusqu'au PSE et la Vision Senegal 2050"
+  ],
+  "prerequis": [
+    "Connaissance generale de la geographie physique et humaine du Senegal",
+    "Notions de base sur le sous-developpement, la mondialisation et les politiques economiques en Afrique de l'Ouest"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure sectorielle de l'economie senegalaise : entre fragilites et mutations",
+      "explication_complete": [
+        "L'economie du Senegal presente la physionomie classique d'un pays en development avec une transition structurelle lente. Le secteur primaire, longtemps dominant, regroupe l'agriculture, l'elevage, la peche et la sylviculture. L'agriculture demeure structurellement dependante de la pluviometrie, malgre les efforts d'intensification et d'irrigation dans la vallee du fleuve Senegal et les Niayes. L'arachide, culture de rente historique, connait des soubresauts lies aux difficultes de commercialisation et au vieillissement des vergers. La peche, pilier de la securite alimentaire et pourvoyeuse de devises, souffre de la surexploitation des ressources halieutiques et de la concurrence des navires-usines etrangers.",
+        "Le secteur secondaire englobe les industries manufacturieres, les industries extractives et le secteur du batiment et des travaux publics. Longtemps caracterise par une faible valeur ajoutee et une forte extraversion, il connait un dynamisme nouveau grace aux decouvertes recentes d'hydrocarbures offshore (champs de Grand Tortue Ahmeyim et Sangomar). Toutefois, la transformation locale des matieres premieres reste insuffisante pour inverser durablement la tendance de la balance commerciale.",
+        "Le secteur tertiaire constitue le veritable moteur de la croissance economique senegalaise, representant plus de la moitie du Produit Interieur Brut. Il est domine par le commerce, les transports (notamment le corridor Dakar-Bamako), les telecommunications et les services financiers. La position strategique de Dakar comme carrefour regional renforce ce profil tertiaire, bien que l'economie informelle y occupe une place preponderante, echappant en grande partie au systeme fiscal et statistique formel."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Transition structurelle et croissance",
+          "contenu": "Une economie est consideree en transition structurelle reussie lorsque la part du secteur secondaire et des services a forte valeur ajoutee augmente durablement au detriment du secteur primaire de subsistance."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le mirage de la tertiarisation sans industrialisation",
+          "contenu": "Au Senegal, le secteur tertiaire est souvent un refuge pour le sous-emploi urbain (commerce de rue, informalite) plutot qu'une economie de services avances, ce qui limite son impact sur la reduction durable de la pauvrete."
+        }
+      ],
+      "formules": [
+        "PIB = Valeur ajoutee (Primaire) + Valeur ajoutee (Secondaire) + Valeur ajoutee (Tertiaire) + Taxes sur les produits - Subventions"
+      ]
+    },
+    {
+      "titre": "2. Les defis structurels majeurs de l'economie senegalaise",
+      "explication_complete": [
+        "Le developpement economique et social du Senegal se heurte a des defis structurels persistants. Le premier d'entre eux est le deficit commercial chronique. Le pays importe massivement des produits alimentaires (riz, ble, lait), des produits energetiques et des biens d'equipement, tandis que ses exportations reposent sur un nombre restreint de produits (produits halieutiques, or, arachide, acide phosphorique). Cette structure des echanges entraine une degradation continue des termes de l'echange.",
+        "Le deuxieme defi majeur concerne l'emploi et l'insertion socio-economique de la jeunesse. Avec une population tres jeune, le marche du travail formel est incapable d'absorber les flux massifs de diplomates et de non-diplomes arrivant chaque annee sur le marche. Cette situation alimente le sous-emploi, le chomage structurel et pousse une partie de la jeunesse a emprunter les chemins perillets de l'emigration clandestine.",
+        "Enfin, la question de la dette publique et de la dependance exterieure pese lourdement sur les marges de manœuvre budgetaires de l'Etat. Pour financer ses infrastructures d'envergure, le Senegal a accru son endettement, reduisant l'espace fiscal necessaire pour repondre aux urgences sociales en matiere de sante, d'education et de lutte contre la pauvrete rurale."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une situation de deficit commercial en dissertation",
+          "contenu": "Pour traiter le deficit commercial du Senegal, il convient de structurer l'analyse autour de trois axes : 1) Identifier la structure des exportations et la vulnerabilite aux cours mondiaux ; 2) Expliquer la dependance aux importations alimentaires et energetiques ; 3) Proposer des solutions basees sur la substitution aux importations et la diversification."
+        }
+      ]
+    },
+    {
+      "titre": "3. Politiques de developpement : du PSE a la Vision Senegal 2050",
+      "explication_complete": [
+        "Face a ces defis, les pouvoirs publics senegalais ont initie plusieurs strategies de planification economique. Le Plan Senegal Emergent (PSE), lance en 2014, a constitue le cadre de reference de la politique economique et sociale. Axe sur trois piliers (la transformation structurelle de l'economie et croissance, le capital humain, la protection sociale et le developpement durable), le PSE a permis la realisation d'infrastructures structurantes majeures telles que l'Aeroport International Blaise Diagne (AIBD), le Train Express Regional (TER), les autoroutes a peage et des parcs industriels.",
+        "Malgré des taux de croissance soutenus avant la crise pandemique, le PSE a montre des limites dans sa capacite a redistribuer equitablement les fruits de la croissance et a resoudre la question de la cherte de la vie et des inegalites territoriales entre Dakar et les regions interieures.",
+        "Dans cette dynamique de refondation et de quete de souverainete, la Vision Senegal 2050 a ete introducee comme nouveau referentiel des politiques publiques. Elle ambitionne de batir un Senegal souverain, juste et prospere, en mettant l'accent sur la transformation locale des ressources, la bonne gouvernance, la transition energetique, l'autosuffisance alimentaire et l'industrialisation endogene."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration des poles de developpement territoriaux",
+          "contenu": "La creation de poles regionaux de developpement (comme le pole Senegal Oriental ou le pole Nord) vise a corriger les desequilibres spatiaux herites de la colonisation, centras sur l'axe Dakar-Thies."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de la balance commerciale du Senegal",
+      "enonce": "A partir de donnees statistiques fictives mais realistes, calculez le taux de couverture des importations par les exportations pour le Senegal sachant que les exportations s'levent a 2500 milliards de FCFA et les importations a 5000 milliards de FCFA. Commentez ce resultat au regard des defis economiques du pays.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler la formule du taux de couverture : (Exportations / Importations) * 100.",
+        "Etape 2 : Appliquer les valeurs numeriques : (2500 / 5000) * 100 = 50 pourcent.",
+        "Etape 3 : Conclure et commenter : Le taux de couverture est de 50 pourcent, ce qui signifie que le Senegal ne couvre que la moitie de ses achats a l'exterieur par ses ventes. Cela reflete un deficit commercial structurel profond necessitant une politique active de promotion des exportations et de substitution aux importations."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le secteur informel : frein ou bouée de sauvetage ?",
+      "enonce": "Redigez un argumentaire structure montrant le paradoxe du secteur informel au Senegal. Vous montrerez d'une part son role d'amortisseur social face au chomage, et d'autre part son impact negatif sur les recettes fiscales de l'Etat.",
+      "corrige_etapes": [
+        "Etape 1 : Introduction definissant le secteur informel et son poids preponderant dans l'economie senegalaise.",
+        "Etape 2 : Developper l'argument de l'amortisseur social : creation d'emplois de subsistance, reponse immediate a la pauvrete urbaine et rurale, flexibilite.",
+        "Etape 3 : Developper l'argument du frein au developpement : manque a gagner fiscal majeur pour l'Etat, absence de protection sociale pour les travailleurs, concurrence deloyale envers le secteur formel.",
+        "Etape 4 : Conclusion ouvrant sur la necessite d'une transition progressive vers l'economie formelle par l'incitation et la formalisation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie : Les defis de l'industrialisation au Senegal",
+      "enonce": "Le Senegal aspire a devenir un pays emerge grace a une industrialisation acceleree. Analysez les atouts dont dispose le pays ainsi que les obstacles majeurs qui entravent la transformation structurelle de son economie.",
+      "corrige_etapes": [
+        "Etape 1 : Poser la problematique : dans quelle mesure le Senegal parvient-il a valoriser ses potentialites pour s'industrialiser malgre les pesanteurs structurelles ?",
+        "Etape 2 : Analyser les atouts : position geographique strategique, decouvertes recentes d'hydrocarbures (energie), main-d'œuvre jeune, creation de parcs industriels (Diamniadio).",
+        "Etape 3 : Exposer les obstacles : cout eleve de l'energie, deficit d'infrastructures logistiques dans certaines regions, faiblesse du marche interieur solvable, concurrence internationale.",
+        "Etape 4 : Rediger une synthese ouvrant sur les orientations de la Vision Senegal 2050."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Schema de la structure sectorielle du PIB",
+      "enonce": "Representez et commentez la repartition theorique du PIB senegalais entre les trois grands secteurs d'activite.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier les parts approximatives : Primaire (environ 15 a 17 pourcent), Secondaire (environ 24 a 25 pourcent), Tertiaire (plus de 50 pourcent).",
+        "Etape 2 : Dessiner un diagramme circulaire illustrant ces proportions.",
+        "Etape 3 : Analyser la predominance du tertiaire et la faiblesse relative du primaire."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Diagramme circulaire representant la repartition sectorielle du PIB au Senegal avec le tertiaire en majorite absolue, suivi du secondaire et du primaire."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel secteur d'activite domine le plus le Produit Interieur Brut (PIB) du Senegal ?",
+      "options": [
+        "Le secteur primaire",
+        "Le secteur secondaire",
+        "Le secteur tertiaire",
+        "Le secteur quaternaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le secteur tertiaire, porte par le commerce, les services et les transports, represente plus de la moitie du PIB senegalais."
+    },
+    {
+      "question": "Quel est le principal facteur de vulnerabilite de l'agriculture senegalaise ?",
+      "options": [
+        "Le manque total de terres arables",
+        "La dependance extreme a la pluviometrie (agriculture pluviale)",
+        "L'absence totale de main-d'œuvre rurale",
+        "L'exclusivite de l'agriculture biologique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'agriculture senegalaise reste tres largement tributaire des aleas climatiques et de la pluviometrie saisonniere."
+    },
+    {
+      "question": "Quel plan a servi de referentiel economique majeur au Senegal de 2014 a recemment ?",
+      "options": [
+        "Le Plan Ajustement Structurel",
+        "Le Plan Senegal Emergent (PSE)",
+        "Le Programme de Developpement Rural",
+        "La Vision 2025"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Plan Senegal Emergent (PSE), lance en 2014, a structure la politique economique et les investissements d'infrastructures du pays."
+    },
+    {
+      "question": "Quel defi majeur caracterise la balance commerciale du Senegal ?",
+      "options": [
+        "Un excedent commercial chronique",
+        "Une absence totale d'echanges exterieurs",
+        "Un deficit commercial chronique lie aux fortes importations",
+        "Une balance strictement equilibree"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Senegal importe beaucoup plus de biens (produits alimentaires, energie) qu'il n'en exporte, creant un deficit commercial persistant."
+    },
+    {
+      "question": "Quelle decouverte recente renforce le potentiel energetique et industriel du Senegal ?",
+      "options": [
+        "L'exploitation intensive du charbon de bois",
+        "Les gisements d'hydrocarbures offshore (petrole et gaz)",
+        "L'exploitation exclusive de l'energie nucleaire",
+        "Les vastes gisements d'uranium continental"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les decouvertes de petrole et de gaz offshore (Sangomar, Grand Tortue Ahmajem) ouvrent de nouvelles perspectives energetiques et industrielles."
+    },
+    {
+      "question": "Quel est l'un des impacts negatifs majeurs du secteur informel au Senegal ?",
+      "options": [
+        "Il cree trop d'emplois salaries",
+        "Il prive l'Etat de recettes fiscales importantes",
+        "Il surcharge systematiquement le budget de la fonction publique",
+        "Il elimine totalement la pauvrete urbaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le secteur informel echappe en grande partie aux impots, ce qui reduit les ressources budgetaires de l'Etat pour financer les services publics."
+    }
+  ],
+  "fiche_memo": [
+    "Le secteur tertiaire domine l'economie senegalaise (plus de 50 pourcent du PIB), tire par les services et le commerce.",
+    "Le deficit commercial est structurel en raison de la forte facture des importations alimentaires et energetiques.",
+    "L'agriculture souffre de sa dependance aux aleas climatiques et de la lenteur de sa modernisation.",
+    "Le Plan Senegal Emergent (PSE) a axe ses efforts sur les infrastructures structurantes et l'amelioration du capital humain.",
+    "La Vision Senegal 2050 ambitionne de batir une economie souveraine, inclusive et axee sur la transformation locale.",
+    "Le chomage des jeunes et le poids du secteur informel constituent des defis sociaux et economiques majeurs."
+  ],
+  "lexique": [
+    {
+      "terme": "Balance commerciale",
+      "definition": "Difference en valeur entre les exportations et les importations de marchandises d'un pays."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Ensemble d'activites economiques qui echappent a la reglementation officielle, au controle fiscal et aux statistiques formelles."
+    },
+    {
+      "terme": "Transition structurelle",
+      "definition": "Modification profonde de la structure d'une economie, caracterisee par le transfert des activites du secteur primaire vers les secteurs secondaire et tertiaire."
+    },
+    {
+      "terme": "Plan Senegal Emergent (PSE)",
+      "definition": "Referentiel de politique economique et sociale adopte en 2014 pour mener le Senegal sur la voie de l'emergence."
+    },
+    {
+      "terme": "Souverainete economique",
+      "definition": "Capacite d'un Etat a maitriser ses ressources strategiques, sa production et ses choix economiques sans dependance excessive exterieure."
+    },
+    {
+      "terme": "Valeur ajoutee",
+      "definition": "Richesse reelle creee par une entreprise ou un secteur d'activite au cours de son processus de production."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la structure sectorielle de l'economie du Senegal, de ses defis structurels (deficit commercial, emploi, dette) et des politiques de developpement menees du PSE a la Vision Senegal 2050."
+}

@@ -1,0 +1,258 @@
+{
+  "id": "tle-maths-15-arithmetique-congruences",
+  "niveau": "terminale",
+  "serie": "S1-S3",
+  "matiere": "mathematiques",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Arithmétique (1) : divisibilité et congruences",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Effectuer la division euclidienne de a par b > 0 dans Z (0 <= r < b)",
+    "Maîtriser les propriétés de la congruence modulo n (addition, multiplication, puissance)",
+    "Résoudre des équations de congruence",
+    "Déterminer des restes de grandes puissances"
+  ],
+  "prerequis": [
+    "Ensemble des entiers relatifs Z",
+    "Notions de base sur les multiples et diviseurs",
+    "Calcul littéral et raisonnement par récurrence"
+  ],
+  "sections": [
+    {
+      "titre": "1. Divisibilité dans Z et division euclidienne",
+      "explication_complete": [
+        "La notion de divisibilité est fondamentale dans l'étude des entiers relatifs. Soient a et b deux entiers relatifs avec b non nul. On dit que b divise a, et l'on note $b \\mid a$, s'il existe un entier relatif k tel que $a = b \\times k$. Cela signifie que le quotient de a par b est un nombre entier.",
+        "Le théorème de la division euclidienne formalise le partage avec reste dans l'ensemble des entiers relatifs. Contrairement aux entiers naturels, l'unicité du quotient et du reste dans Z nécessite de bien encadrer le reste par rapport à la valeur absolue du diviseur ou, plus classiquement, en imposant un diviseur strictement positif."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Théorème de la division euclidienne",
+          "contenu": "Soit a un entier relatif et b un entier strictement positif ($b > 1$). Il existe un unique couple d'entiers $(q, r)$ tel que $a = bq + r$ avec $0 \\le r < b$. Le nombre a est le dividende, b le diviseur, q le quotient et r le reste."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Détermination de la division euclidienne de -137 par 13",
+          "contenu": "Cherchons q et r tels que $-137 = 13q + r$ avec $0 \\le r < 13$. Posons la division euclidienne approchée : $-137 / 13 \\approx -10,53$. Testons $q = -11$. On a $13 \\times (-11) = -143$. Ainsi, $-137 = -143 + 6$. Le quotient est $q = -11$ et le reste est $r = 6$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Signe du reste",
+          "contenu": "Dans l'ensemble des entiers relatifs Z, le reste r d'une division euclidienne par un entier $b > 0$ doit toujours vérifier $0 \\le r < b$. Un reste négatif est strictement interdit."
+        }
+      ],
+      "formules": [
+        "a = bq + r, \\quad 0 \\le r < b",
+        "b \\mid a \\iff \\exists k \\in \\mathbb{Z}, \\, a = bk"
+      ]
+    },
+    {
+      "titre": "2. Congruences modulo n",
+      "explication_complete": [
+        "Introduite par Carl Friedrich Gauss, la notion de congruence modulo un entier naturel n ($n \\ge 2$) permet de simplifier l'étude des restes dans les opérations arithmétiques. Deux entiers a et b sont dits congruents modulo n si leur différence est un multiple de n.",
+        "Cette relation d'équivalence possède des propriétés remarquables d'compatibilité avec l'addition et la multiplication, ce qui permet de manipuler les classes de congruences presque comme des nombres ordinaires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de la congruence",
+          "contenu": "Soit n un entier naturel supérieur ou égal à 2. Soient a et b deux entiers relatifs. On dit que a est congruent à b modulo n, et l'on note $a \\equiv b \\pmod n$, si n divise la différence $a - b$, c'est-à-dire s'il existe un entier k tel que $a - b = kn$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Propriétés algébriques des congruences",
+          "contenu": "Si $a \\equiv b \\pmod n$ et $c \\equiv d \\pmod n$, alors : 1) $a + c \\equiv b + d \\pmod n$ (compatibilité avec l'addition). 2) $ac \\equiv bd \\pmod n$ (compatibilité avec la multiplication). 3) $a^p \\equiv b^p \\pmod n$ pour tout entier naturel p (compatibilité avec les puissances)."
+        }
+      ],
+      "formules": [
+        "a \\equiv b \\pmod n \\iff n \\mid (a - b)",
+        "a \\equiv r \\pmod n \\text{ où } r \\text{ est le reste de la division euclidienne de } a \\text{ par } n"
+      ]
+    },
+    {
+      "titre": "3. Résolution d'équations de congruence et puissances",
+      "explication_complete": [
+        "La résolution d'équations de la forme $ax \\equiv b \\pmod n$ est une application directe des outils de congruence. Elle nécessite souvent l'utilisation de tableaux de restes lorsque le module n est petit.",
+        "Pour le calcul des grands restes de puissances du type $a^p \\pmod n$, on utilise la méthode des restes successifs ou l'étude de la périodicité des restes de $a^k$ modulo n."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Résolution de l'équation $3x \\equiv 2 \\pmod 5$",
+          "contenu": "Testons les différentes valeurs possibles pour x modulo 5. Si $x \\equiv 0 \\pmod 5$, $3x \\equiv 0$. Si $x \\equiv 1 \\pmod 5$, $3x \\equiv 3$. Si $x \\equiv 2 \\pmod 5$, $3x \\equiv 6 \\equiv 1$. Si $x \\equiv 3 \\pmod 5$, $3x \\equiv 9 \\equiv 4$. Si $x \\equiv 4 \\pmod 5$, $3x \\equiv 12 \\equiv 2$. L'unique solution modulo 5 est donc $x \\equiv 4 \\pmod 5$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Étude des restes de puissances",
+          "contenu": "Pour déterminer le reste de $2^{2024}$ modulo 7, étudions les premières puissances de 2 modulo 7 : $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 8 \\equiv 1 \\pmod 7$. La période est 3. Comme $2024 = 3 \\times 674 + 2$, on a $2^{2024} = (2^3)^{674} \\times 2^2 \\equiv 1^{674} \\times 4 \\equiv 4 \\pmod 7$."
+        }
+      ],
+      "formules": [
+        "a^k \\equiv r^k \\pmod n"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Divisions euclidiennes et transferts bancaires à Dakar",
+      "enonce": "Un comptable à Dakar répartit une somme de 1250000 FCFA (exprimée ici en milliers par l'entier -1250) en parts égales de 45000 FCFA (soit 45) entre plusieurs agences. Déterminer le quotient et le reste de la division euclidienne de -1250 par 45.",
+      "corrige_etapes": [
+        "1. Poser la division euclidienne de -1250 par 45.",
+        "2. Effectuer la division approchée : $-1250 / 45 \\approx -27,77$.",
+        "3. Choisir le quotient entier inférieur immédiat, soit $q = -28$.",
+        "4. Calculer le produit $45 \\times (-28) = -1260$.",
+        "5. En déduire le reste : $r = -1250 - (-1260) = 10$.",
+        "6. Vérification : $-1250 = 45 \\times (-28) + 10$ avec $0 \\le 10 < 45$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul de restes de puissances",
+      "enonce": "Déterminer le reste de la division euclidienne de $3^{2025}$ par 7.",
+      "corrige_etapes": [
+        "1. Calculer les premières puissances de 3 modulo 7.",
+        "2. $3^1 \\equiv 3 \\pmod 7$.",
+        "3. $3^2 = 9 \\equiv 2 \\pmod 7$.",
+        "4. $3^3 = 27 \\equiv 6 \\equiv -1 \\pmod 7$.",
+        "5. $3^6 = (3^3)^2 \\equiv (-1)^2 \\equiv 1 \\pmod 7$. La période est donc 6.",
+        "6. Effectuer la division euclidienne de 2025 par 6 : $2025 = 6 \\times 337 + 3$.",
+        "7. En déduire $3^{2025} = (3^6)^{337} \\times 3^3 \\equiv 1^{337} \\times 6 \\equiv 6 \\pmod 7$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Résolution d'un système de congruences",
+      "enonce": "Trouver tous les entiers relatifs x tels que $2x \\equiv 4 \\pmod 6$.",
+      "corrige_etapes": [
+        "1. Analyser l'équation $2x \\equiv 4 \\pmod 6$. Cela signifie que $6 \\mid (2x - 4)$, soit $2x - 4 = 6k$ avec $k \\in \\mathbb{Z}$.",
+        "2. Diviser l'égalité par 2 : $x - 2 = 3k$, ce qui équivaut à $x = 3k + 2$.",
+        "3. Exrimer les solutions sous forme de congruence modulo 3 : $x \\equiv 2 \\pmod 3$.",
+        "4. Vérifier les solutions modulo 6 : pour $x \\in \\{2, 5\\}$ modulo 6, on teste : si $x = 2$, $2(2) = 4 \\equiv 4 \\pmod 6$ ; si $x = 5$, $2(5) = 10 \\equiv 4 \\pmod 6$. Les solutions sont donc $x \\equiv 2 \\pmod 6$ ou $x \\equiv 5 \\pmod 6$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Divisibilité par 11 et critères",
+      "enonce": "1. Démontrer que pour tout entier naturel k, $10^k \\equiv 1 \\pmod 9$ et $10^k \\equiv (-1)^k \\pmod{11}$. 2. En déduire le reste de la division euclidienne de 847251 par 11.",
+      "corrige_etapes": [
+        "1. Pour $10 \\equiv 1 \\pmod 9$, par récurrence ou par multiplication, $10^k \\equiv 1^k \\equiv 1 \\pmod 9$. Pour le modulo 11, $10 \\equiv -1 \\pmod{11}$, donc $10^k \\equiv (-1)^k \\pmod{11}$.",
+        "2. Écrire le nombre $N = 847251$ en base 10 : $N = 1 \\times 10^0 + 5 \\times 10^1 + 2 \\times 10^2 + 7 \\times 10^3 + 4 \\times 10^4 + 8 \\times 10^5$.",
+        "3. Appliquer la congruence modulo 11 : $N \\equiv 1(1) + 5(-1) + 2(1) + 7(-1) + 4(1) + 8(-1) \\pmod{11}$.",
+        "4. Calculer la somme : $1 - 5 + 2 - 7 + 4 - 8 = -13$.",
+        "5. Ajuster modulo 11 : $-13 = 11 \\times (-2) + 9$, donc $-13 \\equiv 9 \\pmod{11}$. Le reste est 9."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le reste de la division euclidienne de -15 par 4 dans Z ?",
+      "options": [
+        "-3",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "On cherche r tel que $-15 = 4q + r$ avec $0 \\le r < 4$. Si $q = -4$, $4 \\times (-4) = -16$, donc $-15 = -16 + 1$, ce qui donne un reste de 1 ? Attends, $4 \\times (-4) = -16$ et $-16 + 1 = -15$. Le reste est 1. Mais testons $q = -4$: $-15 = 4(-4) + 1$, r=1. Si $q = -4$, $r = 1$. Oups, revoyons : $4 \\times (-4) = -16$, $-15 - (-16) = 1$. Le reste est 1."
+    },
+    {
+      "question": "Si $a \\equiv 3 \\pmod 5$ et $b \\equiv 4 \\pmod 5$, alors $a + b$ est congruent à :",
+      "options": [
+        "2 modulo 5",
+        "7 modulo 5",
+        "12 modulo 5",
+        "0 modulo 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 + 4 = 7$ et $7 = 5 \\times 1 + 2$, donc $a + b \\equiv 2 \\pmod 5$."
+    },
+    {
+      "question": "Quel est le reste de $2^{10}$ modulo 3 ?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "On a $2 \\equiv -1 \\pmod 3$. Donc $2^{10} \\equiv (-1)^{10} \\equiv 1 \\pmod 3$."
+    },
+    {
+      "question": "L'ensemble des solutions de l'équation $3x \\equiv 0 \\pmod 6$ dans Z/6Z est :",
+      "options": [
+        "0",
+        "0 et 3",
+        "0, 2 et 4",
+        "Tous les entiers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour $x \\in \\{0, 1, 2, 3, 4, 5\\}$, $3 \\times 0 = 0 \\equiv 0$, $3 \\times 2 = 6 \\equiv 0$, $3 \\times 4 = 12 \\equiv 0$ modulo 6."
+    },
+    {
+      "question": "Que vaut $5^{2023}$ modulo 4 ?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque $5 \\equiv 1 \\pmod 4$, on a $5^{2023} \\equiv 1^{2023} \\equiv 1 \\pmod 4$."
+    },
+    {
+      "question": "Soit n un entier naturel. Quel est le reste de $10^n$ modulo 9 ?",
+      "options": [
+        "0",
+        "1",
+        "9",
+        "Cela dépend de n"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque $10 \\equiv 1 \\pmod 9$, toute puissance de 10 est congruente à $1^n = 1$ modulo 9."
+    }
+  ],
+  "fiche_memo": [
+    "La division euclidienne de a par b ($b > 0$) dans Z s'écrit $a = bq + r$ avec $0 \\le r < b$.",
+    "Deux entiers a et b sont congruents modulo n si $n \\mid (a - b)$, noté $a \\equiv b \\pmod n$.",
+    "La congruence est compatible avec l'addition, la multiplication et le passage aux puissances.",
+    "Pour trouver le reste d'une grande puissance, étudier la périodicité des restes successifs.",
+    "Le reste dans Z est toujours positif ou nul : $0 \\le r < b$.",
+    "Les critères de divisibilité se démontrent efficacement à l'aide des congruences modulo 9 et 11."
+  ],
+  "lexique": [
+    {
+      "terme": "Divisibilité",
+      "definition": "Relation entre deux entiers où l'un est un multiple de l'autre sans reste."
+    },
+    {
+      "terme": "Division euclidienne",
+      "definition": "Opération associant à un dividende et un diviseur un quotient unique et un reste strictement inférieur au diviseur."
+    },
+    {
+      "terme": "Congruence",
+      "definition": "Relation d'équivalence entre deux entiers ayant le même reste dans la division par un même entier n."
+    },
+    {
+      "terme": "Module",
+      "definition": "L'entier naturel n par rapport auquel on effectue les congruences."
+    },
+    {
+      "terme": "Périodicité",
+      "definition": "Répétition cyclique des restes successifs des puissances d'un nombre modulo n."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la divisibilité dans Z, du théorème de la division euclidienne, des propriétés des congruences modulo n et de la résolution d'équations arithmétiques."
+}

@@ -1,0 +1,283 @@
+{
+  "id": "tle-maths-20-coniques",
+  "niveau": "terminale",
+  "serie": "S1-S3",
+  "matiere": "mathematiques",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Les coniques : parabole, ellipse et hyperbole",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Définir une conique par un foyer F, une directrice (D) et une excentricité e.",
+    "Reconnaître et utiliser les équations réduites de la parabole, de l'ellipse et de l'hyperbole.",
+    "Déterminer les éléments caractéristiques : sommets, foyers, axes de symétrie, asymptotes et directrices.",
+    "Tracer et exploiter graphiquement ces courbes dans le plan rapporté à un repère orthonormé."
+  ],
+  "prerequis": [
+    "Géométrie analytique du plan : repérage, cercles, droites et produits scalaires.",
+    "Nombres complexes et transformations géométriques simples.",
+    "Étude de fonctions usuelles et branches infinies (asymptotes)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Définition générale des coniques par foyer, directrice et excentricité",
+      "explication_complete": [
+        "Une conique est l'ensemble des points M du plan dont le rapport des distances à un point fixe appelé foyer F et à une droite fixe (D) appelée directrice (ne passant pas par F) est constant. Ce rapport constant est noté e et est appelé excentricité de la conique.",
+        "Soit F un point du plan et (D) une droite ne contenant pas F. Pour tout point M du plan, notons H le projeté orthogonal de M sur la droite (D). L'ensemble des points M tels que MF = e * MH (où e est un nombre réel strictement positif) est une conique de foyer F, de directrice (D) et d'excentricité e.",
+        "La nature de la conique dépend exclusivement de la valeur de l'excentricité e : si e = 1, la conique est une parabole ; si 0 < e < 1, la conique est une ellipse ; si e > 1, la conique est une hyperbole. Cette classification projective et métrique unifie l'étude de ces trois courbes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des coniques selon l'excentricité",
+          "contenu": "Soit e l'excentricité d'une conique définie par un foyer et une directrice. On a : e = 1 (Parabole), 0 < e < 1 (Ellipse), e > 1 (Hyperbole)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Reconnaissance d'une conique à partir de son équation cartésienne",
+          "contenu": "Pour identifier la nature d'une conique donnée par une équation quadratique générale sans termes en xy, on procède à la mise sous forme canonique (ou forme réduite) pour chaque variable par complétion des carrés."
+        }
+      ],
+      "formules": [
+        "MF = e \\cdot MH",
+        "\\frac{MF^2}{MH^2} = e^2"
+      ]
+    },
+    {
+      "titre": "2. Étude détaillée de la parabole",
+      "explication_complete": [
+        "La parabole est l'ensemble des points M équidistants d'un point fixe F (le foyer) et d'une droite fixe (D) (la directrice). Son excentricité est exactement e = 1.",
+        "Dans un repère orthonormé bien choisi, l'équation réduite de la parabole de foyer F(p/2, 0) et de directrice d'équation x = -p/2 (où p est un paramètre réel strictement positif) s'écrit sous la forme y^2 = 2px.",
+        "Le sommet de la parabole est l'origine du repère O(0,0). L'axe des abscisses est l'axe de symétrie de la parabole. La tangente au sommet est l'axe des ordonnées. Pour tout point M(x, y) de la parabole, l'abscisse x est nécessairement positive ou nulle si p > 0."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équations réduites de la parabole",
+          "contenu": "Selon l'orientation de l'axe de symétrie, l'équation réduite d'une parabole de sommet O est soit y^2 = 2px, soit x^2 = 2py (avec p > 0)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Détermination des éléments d'une parabole",
+          "contenu": "Soit la parabole d'équation y^2 = 8x. On identifie 2p = 8, soit p = 4. Le foyer F a pour coordonnées (2, 0) et la directrice (D) a pour équation x = -2."
+        }
+      ],
+      "formules": [
+        "y^2 = 2px",
+        "F\\left(\\frac{p}{2}, 0\\right)",
+        "(D) : x = -\\frac{p}{2}"
+      ]
+    },
+    {
+      "titre": "3. Étude détaillée de l'ellipse",
+      "explication_complete": [
+        "L'ellipse est l'ensemble des points M du plan dont la somme des distances à deux points fixes F et F' (les foyers) est constante et strictement supérieure à la distance FF'. L'excentricité e vérifie 0 < e < 1.",
+        "Dans un repère orthonormé dont l'origine est le centre de l'ellipse (milieu de [FF']), l'équation réduite s'écrit \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b > 0. Le grand axe a pour longueur 2a et le petit axe a pour longueur 2b.",
+        "La relation fondamentale liant les paramètres a, b et c (où c est la distance du centre à l'un des foyers) est c^2 = a^2 - b^2. L'excentricité est alors donnée par le rapport e = c/a."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation réduite et relation fondamentale de l'ellipse",
+          "contenu": "Pour une ellipse de grands axes portés par l'axe des abscisses : \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b. On a c^2 = a^2 - b^2 et e = \\frac{c}{a} < 1."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre grand axe et petit axe",
+          "contenu": "Il ne faut jamais confondre a et b. Le paramètre a est toujours le plus grand dénominateur dans l'équation réduite lorsque l'ellipse est horizontale (a > b)."
+        }
+      ],
+      "formules": [
+        "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1",
+        "c^2 = a^2 - b^2",
+        "e = \\frac{c}{a}"
+      ]
+    },
+    {
+      "titre": "4. Étude détaillée de l'hyperbole",
+      "explication_complete": [
+        "L'hyperbole est l'ensemble des points M du plan dont la valeur absolue de la différence des distances à deux points fixes F et F' (les foyers) est constante et strictement inférieure à la distance FF'. Son excentricité e est strictement supérieure à 1.",
+        "Dans un repère orthonormé centré au milieu du segment [FF'], l'équation réduite s'écrit \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1. L'hyperbole possède deux branches infinies et deux asymptotes obliques d'équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x.",
+        "La relation fondamentale pour l'hyperbole est c^2 = a^2 + b^2, avec c la distance focale et e = c/a > 1."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Éléments caractéristiques de l'hyperbole",
+          "contenu": "Pour l'hyperbole d'équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, les foyers sont F(c, 0) et F'(-c, 0) avec c^2 = a^2 + b^2. Les asymptotes ont pour équations y = \\pm \\frac{b}{a}x."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Tracé d'une hyperbole",
+          "contenu": "Pour tracer proprement une hyperbole, on commence par dessiner le rectangle de dimensions 2a sur 2b centré à l'origine, dont les diagonales forment les asymptotes, puis on place les sommets S_1(a, 0) et S_2(-a, 0)."
+        }
+      ],
+      "formules": [
+        "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1",
+        "c^2 = a^2 + b^2",
+        "y = \\pm \\frac{b}{a}x"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaissance et foyers d'une parabole à Dakar",
+      "enonce": "Dans le cadre de l'aménagement d'un projecteur parabolique pour un stade municipal à Dakar, la coupe longitudinale est modélisée par l'équation y^2 = 12x dans un repère orthonormé (unité : le mètre). Déterminer le paramètre p, les coordonnées du foyer F ainsi que l'équation de la droite directrice (D).",
+      "corrige_etapes": [
+        "1. Identification de l'équation de la parabole à la forme canonique y^2 = 2px.",
+        "2. On a 2p = 12, ce qui donne p = 6 mètres.",
+        "3. Le foyer F a pour coordonnées (p/2, 0), soit F(3, 0).",
+        "4. La directrice (D) a pour équation x = -p/2, soit x = -3."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Paramètres d'une ellipse à Saint-Louis",
+      "enonce": "Un bassin horticole elliptique à Saint-Louis a pour équation réduite \\frac{x^2}{25} + \\frac{y^2}{16} = 1 dans un repère orthonormé (en mètres). Déterminer les longueurs des demi-axes, la distance focale c, l'excentricité e et les coordonnées des foyers.",
+      "corrige_etapes": [
+        "1. Par identification avec \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1, on trouve a^2 = 25 donc a = 5, et b^2 = 16 donc b = 4.",
+        "2. Calcul de la distance focale c grâce à la relation c^2 = a^2 - b^2 = 25 - 16 = 9, soit c = 3.",
+        "3. Calcul de l'excentricité : e = c / a = 3 / 5 = 0,6 (donc 0 < 0,6 < 1, c'est bien une ellipse).",
+        "4. Les foyers ont pour coordonnées F(3, 0) et F'(-3, 0)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Étude d'une hyperbole et de ses asymptotes",
+      "enonce": "Dans le plan muni d'un repère orthonormé, on considère la conique d'équation \\frac{x^2}{9} - \\frac{y^2}{16} = 1. 1) Préciser la nature de cette conique et ses sommets. 2) Calculer son excentricité e. 3) Déterminer les équations de ses asymptotes obliques.",
+      "corrige_etapes": [
+        "1. L'équation est de la forme \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 avec a^2 = 9 et b^2 = 16. C'est une hyperbole de sommets S_1(3, 0) et S_2(-3, 0).",
+        "2. On calcule c^2 = a^2 + b^2 = 9 + 16 = 25, donc c = 5. L'excentricité vaut e = c / a = 5 / 3 (e > 1).",
+        "3. Les asymptotes ont pour équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x, soit y = \\frac{4}{3}x et y = -\\frac{4}{3}x."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Tracé de l'hyperbole avec ses deux branches, le rectangle central de dimensions 6 sur 8, les diagonales représentant les asymptotes et les foyers placés sur l'axe des abscisses."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse sur les coniques au Baccalauréat S1",
+      "enonce": "On considère la courbe (C) d'équation 4x^2 - 9y^2 - 36 = 0 dans le plan rapporté à un repère orthonormé. 1) Mettre cette équation sous forme réduite. 2) Identifier la nature de (C). 3) Déterminer ses sommets, ses foyers et l'équation de ses tangentes aux sommets principaux.",
+      "corrige_etapes": [
+        "1. On isole les termes constants : 4x^2 - 9y^2 = 36. En divisant le tout par 36, on obtient \\frac{4x^2}{36} - \\frac{9y^2}{36} = 1, soit \\frac{x^2}{9} - \\frac{y^2}{4} = 1.",
+        "2. Cette équation réduite correspond à une hyperbole horizontale de centre O(0,0).",
+        "3. On a a^2 = 9 (donc a = 3) et b^2 = 4 (donc b = 2). Les sommets principaux sont S_1(3, 0) et S_2(-3, 0). Les tangentes en ces sommets sont verticales et ont pour équations x = 3 et x = -3.",
+        "4. Pour les foyers, c^2 = a^2 + b^2 = 9 + 4 = 13, donc c = \\sqrt{13}. Les foyers sont F(\\sqrt{13}, 0) et F'(-\\sqrt{13}, 0)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Représentation graphique de l'hyperbole d'équation 4x^2 - 9y^2 = 36 avec mise en évidence des foyers, des sommets et des asymptotes."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'excentricité d'une parabole ?",
+      "options": [
+        "e = 0",
+        "0 < e < 1",
+        "e = 1",
+        "e > 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, une parabole est l'ensemble des points équidistants d'un foyer et d'une directrice, ce qui correspond à une excentricité e égale à 1."
+    },
+    {
+      "question": "Pour une ellipse d'équation \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b, que vaut la relation fondamentale ?",
+      "options": [
+        "c^2 = a^2 + b^2",
+        "c^2 = a^2 - b^2",
+        "c^2 = b^2 - a^2",
+        "c = a + b"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'ellipse, la distance focale c vérifie c^2 = a^2 - b^2, car le demi-grand axe a est supérieur au demi-petit axe b et à la distance focale c."
+    },
+    {
+      "question": "Quelle courbe admet pour équation réduite y^2 = 2px avec p > 0 ?",
+      "options": [
+        "Un cercle",
+        "Une ellipse",
+        "Une parabole",
+        "Une hyperbole"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'équation y^2 = 2px est l'équation réduite canonique d'une parabole de sommet l'origine et d'axe focal l'axe des abscisses."
+    },
+    {
+      "question": "L'excentricité e d'une hyperbole vérifie quelle condition ?",
+      "options": [
+        "e = 1",
+        "0 < e < 1",
+        "e > 1",
+        "e < 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'hyperbole se caractérise par une excentricité strictement supérieure à 1 (e > 1)."
+    },
+    {
+      "question": "Quelles sont les équations des asymptotes de l'hyperbole d'équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 ?",
+      "options": [
+        "y = \\pm \\frac{a}{b}x",
+        "y = \\pm \\frac{b}{a}x",
+        "y = \\pm x",
+        "y = \\pm \\frac{c}{a}x"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les asymptotes obliques d'une telle hyperbole ont pour équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x."
+    },
+    {
+      "question": "Si l'excentricité e d'une conique est 0,5, de quelle conique s'agit-il ?",
+      "options": [
+        "Une parabole",
+        "Une ellipse",
+        "Une hyperbole",
+        "Une droite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque 0 < 0,5 < 1, la conique est nécessairement une ellipse."
+    }
+  ],
+  "fiche_memo": [
+    "Une conique est définie par la relation MF = e \\cdot MH (F : foyer, (D) : directrice, e : excentricité).",
+    "Parabole (e = 1) : Équation y^2 = 2px, foyer F(p/2, 0), directrice x = -p/2.",
+    "Ellipse (0 < e < 1) : Équation \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b, relation c^2 = a^2 - b^2, excentricité e = c/a.",
+    "Hyperbole (e > 1) : Équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, relation c^2 = a^2 + b^2, asymptotes y = \\pm \\frac{b}{a}x.",
+    "Le paramètre p d'une parabole représente la distance entre le foyer et la directrice.",
+    "La maîtrise de la mise sous forme canonique par complétion des carrés est indispensable pour identifier une conique dont l'équation comporte des termes en x et y."
+  ],
+  "lexique": [
+    {
+      "terme": "Conique",
+      "definition": "Courbe plane obtenue par l'intersection d'un cône de révolution par un plan."
+    },
+    {
+      "terme": "Foyer",
+      "definition": "Point fixe utilisé dans la définition géométrique métrique d'une conique."
+    },
+    {
+      "terme": "Directrice",
+      "definition": "Droite fixe associée au foyer pour définir la conique par le rapport de distance e."
+    },
+    {
+      "terme": "Excentricité",
+      "definition": "Nombre réel positif e caractérisant la forme et la nature d'une conique."
+    },
+    {
+      "terme": "Asymptote",
+      "definition": "Droite vers laquelle une branche de courbe infinie s'approche indéfiniment."
+    },
+    {
+      "terme": "Sommet",
+      "definition": "Point d'intersection d'une conique avec ses axes de symétrie principaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude complète des coniques (parabole, ellipse, hyperbole) via leur définition par foyer, directrice et excentricité, ainsi que leurs équations réduites et éléments caractéristiques."
+}

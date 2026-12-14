@@ -1,0 +1,230 @@
+{
+  "id": "tle-geo-15-afrique-problemes-perspectives",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 15,
+  "titre_chapitre": "L’Afrique : problèmes et perspectives de développement",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser les grands défis du continent africain (croissance démographique, dépendance brute, dette, climat)",
+    "Identifier les atouts majeurs (jeunesse, terres arables, minerais stratégiques, renouvelables, numérique)",
+    "Évaluer les stratégies d’avenir (ZLECAf, industrialisation locale, bonne gouvernance)"
+  ],
+  "prerequis": [
+    "Maîtrise des concepts de sous-développement et de dépendance économique",
+    "Connaissance des dynamiques démographiques mondiales et régionales",
+    "Notions de géopolitique continentale et régionale"
+  ],
+  "sections": [
+    {
+      "titre": "I. Les contraintes structurelles et géo-économiques du continent",
+      "explication_complete": [
+        "L'Afrique subsaharienne, malgré ses immenses richesses potentielles, demeure confrontée à un ensemble de contraintes structurelles qui freinent son émergence économique et sociale durable.",
+        "Parmi ces obstacles majeurs figure la dépendance vis-à-vis des marchés extérieurs, caractérisée par l'exportation de matières premières brutes à faible valeur ajoutée et l'importation de produits manufacturés onéreux.",
+        "Cette asymétrie commerciale engendre une vulnérabilité chronique face aux fluctuations des cours mondiaux et creuse les déficits de la balance des paiements.",
+        "À cela s'ajoute le poids écrasant de la dette extérieure, dont le service absorbe une part importante des budgets nationaux au détriment des investissements dans les secteurs sociaux de base tels que l'éducation, la santé et les infrastructures."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le piège de l'économie de traite et de rentes",
+          "contenu": "La spécialisation exclusive dans l'exportation de ressources primaires (hydrocarbures, minerais, produits agricoles de rente) prive l'économie locale des effets d'entraînement de l'aval industriel et expose les États à des chocs exogènes permanents."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter lors des compositions",
+          "contenu": "Ne pas réduire les difficultés de l'Afrique uniquement à des causes externes (période coloniale, mondialisation inéquitable). Les facteurs internes, notamment la mauvaise gouvernance, la corruption et les faiblesses institutionnelles, jouent un rôle déterminant."
+        }
+      ],
+      "formules": [
+        "Termes de l'échange = (Prix des exportations / Prix des importations) * 100"
+      ]
+    },
+    {
+      "titre": "II. Les défis démographiques et environnementaux",
+      "explication_complete": [
+        "La transition démographique en Afrique se caractérise par une croissance rapide de la population, portée par des taux de fécondité encore élevés et une baisse de la mortalité infantile.",
+        "Si cette dynamique engendre une population jeune et potentiellement active, elle exerce également une forte pression sur les infrastructures publiques, le système éducatif et le marché du travail.",
+        "Parallèlement, le continent subit de plein fouet les effets du changement climatique. La désertification au Sahel, la récurrence des sécheresses, l'érosion côtière menaçant des métropoles comme Saint-Louis du Sénégal ou Lagos, ainsi que l'insécurité alimentaire chronique constituent des menaces existentielles.",
+        "Ces crises environnementales accentuent l'exode rural et alimentent des conflits liés à l'accès aux ressources naturelles raréfiées, telles que l'eau et les terres arables."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Cas d'étude : L'érosion côtière et ses impacts socio-économiques",
+          "contenu": "À Saint-Louis du Sénégal, la montée du niveau de la mer et l'action combinée de la houle détruisent les habitations et menacent les activités de pêche artisanale, illustrant la vulnérabilité des zones littorales africaines face aux bouleversements climatiques."
+        }
+      ],
+      "formules": [
+        "Solde migratoire = Nombre d'immigrants - Nombre d'émigrants"
+      ]
+    },
+    {
+      "titre": "III. Les atouts majeurs et les leviers d'un développement endogène",
+      "explication_complete": [
+        "En dépit de ces défis, l'Afrique dispose d'immenses atouts pour amorcer une transformation structurelle profonde. En premier lieu, sa jeunesse constitue un dividende démographique exceptionnel à condition d'investir massivement dans la formation qualifiante et l'emploi.",
+        "Ensuite, le continent recèle d'importantes réserves de minerais stratégiques indispensables à la transition énergétique mondiale (cobalt, lithium, coltan, bauxite, graphite).",
+        "L'Afrique possède également près de 60 % des terres arables non cultivées de la planète, ce qui en fait un grenier potentiel pour la sécurité alimentaire mondiale.",
+        "Enfin, le développement fulgurant du secteur numérique (Mobile Money, start-up technologiques à Dakar, Nairobi ou Lagos) et l'immense potentiel des énergies renouvelables (solaire, éolien, hydroélectrique) ouvrent la voie à un modèle de croissance décarboné et innovant."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Valorisation des atouts dans une dissertation",
+          "contenu": "Pour chaque atout mentionné (ex: minerais ou terres), il faut impérativement l'associer à une condition de réussite : la transformation locale sur place pour éviter le simple pillage des ressources brutes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Les stratégies d'avenir : intégration continentale et bonne gouvernance",
+      "explication_complete": [
+        "Pour surmonter sa balkanisation et s'imposer sur l'échiquier mondial, l'Afrique mise résolument sur l'intégration régionale et continentale. La Zone de Libre-Échange Continentale Africaine (ZLECAf) représente à cet égard un tournant historique majeur.",
+        "En éliminant les barrières tarifaires et non tarifaires, la ZLECAf vise à stimuler le commerce intra-africain, historiquement faible, et à créer un marché unique de plus de 1,3 milliard de consommateurs.",
+        "L'industrialisation locale, promue par l'Agenda 2063 de l'Union Africaine, doit permettre de rompre avec l'extraversion économique.",
+        "Enfin, la consolidation de l'État de droit, la transparence dans la gestion des deniers publics et la lutte contre les flux financiers illicites sont des préalables indispensables pour restaurer la confiance des investisseurs et mobiliser l'épargne intérieure."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Objectif de l'Agenda 2063",
+          "contenu": "Faire de l'Afrique une puissance mondiale du futur, intégrée, prospère et pacifique, dirigée par ses citoyens et représentant une force dynamique sur la scène internationale."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de la balance commerciale d'un pays africain type",
+      "enonce": "Un État de l'UEMOA exporte pour 1 200 milliards de FCFA de produits bruts (arachide, phosphates, or) et importe pour 1 800 milliards de FCFA de produits finis et de produits énergétiques. Calculez le solde commercial et analysez la situation au regard des théories du développement.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la formule du solde commercial (Exportations - Importations).",
+        "Étape 2 : Effectuer le calcul : 1200 - 1800 = -600 milliards de FCFA.",
+        "Étape 3 : Conclure sur le déficit chronique et la dépendance structurelle vis-à-vis des marchés extérieurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le dividende démographique en Afrique subsaharienne",
+      "enonce": "Expliquez comment la pyramide des âges caractérisée par une large base de jeunes peut constituer soit un frein au développement, soit un levier puissant d'émergence économique.",
+      "corrige_etapes": [
+        "Étape 1 : Définir le concept de dividende démographique et analyser la structure de la population africaine.",
+        "Étape 2 : Présenter le risque (pression sur les services sociaux, chômage massif, pauvreté si les investissements font défaut).",
+        "Étape 3 : Présenter la solution (investissement dans le capital humain : éducation, santé, formation professionnelle, création d'emplois par l'industrialisation)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une pyramide des âges à base très large avec un rétrécissement rapide au sommet, illustrant la forte proportion de la population dépendante."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation géographique : Les défis du développement en Afrique",
+      "enonce": "Traitez le sujet suivant : 'L'Afrique face à ses paradoxes : entre richesses immenses et persistance de la pauvreté, quelles perspectives pour le développement durable ?'",
+      "corrige_etapes": [
+        "Étape 1 : Introduction amenant le sujet, définissant les paradoxes africains, posant la problématique (comment transformer les potentialités en développement réel) et annonçant le plan (contraintes, atouts, stratégies).",
+        "Étape 2 : Première partie axée sur les contraintes structurelles, la dette, la mauvaise gouvernance et la vulnérabilité climatique.",
+        "Étape 3 : Deuxième partie mettant en valeur les atouts majeurs (jeunesse, minerais, terres, énergies renouvelables).",
+        "Étape 4 : Troisième partie évaluant les solutions à travers l'intégration régionale (ZLECAf) et la transformation locale.",
+        "Étape 5 : Conclusion résumant les apports et ouvrant sur la place de l'Afrique dans la gouvernance mondiale de demain."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel accord continental vise à stimuler le commerce intra-africain par la suppression des barrières douanières ?",
+      "options": [
+        "L'ECOWAS",
+        "La ZLECAf",
+        "L'UEMOA",
+        "Le NEPAD"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Zone de Libre-Échange Continentale Africaine (ZLECAf) est le principal instrument d'intégration commerciale du continent."
+    },
+    {
+      "question": "Quelle est la part approximative des terres arables non cultivées mondiales situées en Afrique ?",
+      "options": [
+        "10 %",
+        "30 %",
+        "60 %",
+        "90 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Afrique abrite près de 60 % des terres arables non cultivées de la planète, constituant un immense potentiel agricole."
+    },
+    {
+      "question": "Quel terme qualifie la dépendance excessive d'un pays à l'exportation de matières premières brutes ?",
+      "options": [
+        "L'économie de traite ou de rente",
+        "L'industrialisation par substitution",
+        "Le protectionnisme intégral",
+        "L'autarcie financière"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'économie de rente ou de traite repose sur l'exploitation et l'exportation de ressources brutes sans transformation locale."
+    },
+    {
+      "question": "Quel défi environnemental menace particulièrement les métropoles côtières comme Saint-Louis du Sénégal ?",
+      "options": [
+        "L'aridité désertique",
+        "L'érosion côtière et la montée des eaux",
+        "La déforestation amazonienne",
+        "L'activité volcanique intense"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les zones côtières d'Afrique de l'Ouest subissent de plein fouet l'érosion côtière liée aux changements climatiques."
+    },
+    {
+      "question": "Quel est l'objectif principal de l'Agenda 2063 de l'Union Africaine ?",
+      "options": [
+        "La dissolution des frontières nationales",
+        "Faire de l'Afrique une puissance mondiale intégrée, prospère et pacifique",
+        "Le remboursement immédiat de la dette extérieure",
+        "L'alignement exclusif sur les politiques énergétiques asiatiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Agenda 2063 trace la feuille de route stratégique pour la transformation socio-économique et politique du continent."
+    }
+  ],
+  "fiche_memo": [
+    "Contraintes majeures : dépendance aux matières premières, dette extérieure, vulnérabilité climatique et instabilité institutionnelle.",
+    "Atouts stratégiques : population jeune (dividende démographique), minerais critiques, terres arables et énergies renouvelables.",
+    "ZLECAf : levier clé de l'intégration économique continentale et de l'augmentation du commerce intra-africain.",
+    "Nécessité absolue : industrialisation locale et transformation sur place des ressources pour créer de la valeur ajoutée.",
+    "Gouvernance : transparence, lutte contre la corruption et renforcement de l'État de droit comme conditions sine qua non du développement."
+  ],
+  "lexique": [
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de Libre-Échange Continentale Africaine, marché unique regroupant les États membres de l'Union Africaine."
+    },
+    {
+      "terme": "Dividende démographique",
+      "definition": "Accélération de la croissance économique permise par une modification de la structure par âges de la population, favorablement orientée vers les actifs."
+    },
+    {
+      "terme": "Économie de rente",
+      "definition": "Système économique dont les revenus principaux proviennent de l'exploitation de ressources naturelles exportées à l'état brut."
+    },
+    {
+      "terme": "Extraversion économique",
+      "definition": "Orientation d'une économie vers la satisfaction des besoins des marchés extérieurs au détriment du marché intérieur."
+    },
+    {
+      "terme": "Agenda 2063",
+      "definition": "Cadre stratégique de transformation socio-économique à long terme de l'Union Africaine."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Analyse approfondie des contraintes structurelles, démographiques et environnementales de l'Afrique, couplée à l'examen de ses atouts majeurs et des stratégies d'intégration et d'industrialisation pour un développement durable."
+}

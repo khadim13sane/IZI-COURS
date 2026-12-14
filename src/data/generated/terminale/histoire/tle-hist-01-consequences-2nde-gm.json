@@ -1,0 +1,233 @@
+{
+  "id": "tle-hist-01-consequences-2nde-gm",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Les conséquences de la Seconde Guerre mondiale et les règlements du conflit",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Mesurer le bilan humain, materiel et moral de la Seconde Guerre mondiale",
+    "Expliquer les decisions des conferences de Yalta et Potsdam en 1945",
+    "Decrire la naissance, les organes et les missions de l'ONU fondee a San Francisco en 1945"
+  ],
+  "prerequis": [
+    "Les causes et le deroulement global de la Seconde Guerre mondiale",
+    "L'echec de la Societe des Nations (SDN) face aux aggressions des regimes totalitaires dans les annees 1930"
+  ],
+  "sections": [
+    {
+      "titre": "I. Le lourd bilan de la Seconde Guerre mondiale : destructions et ondes de choc morales",
+      "explication_complete": [
+        "La Seconde Guerre mondiale s'acheve en septembre 1945 sur un constat effroyable qui surpasse de loin toutes les catastrophes anterieures de l'histoire humaine. Le bilan demographique est le plus lourd jamais enregistre, estime entre 50 et 60 millions de morts, dont une majorite de civils. Cette mortalite de masse revele la nature ideologique et totale du conflit, ou les populations non combattantes ont ete ciblees de maniere systematique par les bombardements strategiques, les famines organisees et les politiques d'extermination de masse.",
+        "En Europe et en Asie, le paysage economique et materiel est un immense champ de ruines. Les villes de Berlin, Varsovie, Stalingrad, Hiroshima ou Nagasaki sont rasees. Les infrastructures de transport, les reseaux ferroviaires, les usines et les terres agricoles sont aneantis. La production industrielle europeenne chute a des niveaux infimes, plongeant les populations dans la penurie alimentaire et energetique la plus absolue durant les annees d'immediat apres-guerre.",
+        "Au-dela des pertes materielles et humaines, le conflit laisse une empreinte morale indelebile. La revelation de la Shoah, l'extermination industrielle des Juifs et des Tziganes par les nazis, ainsi que l'utilisation de l'arme atomique aux Etats-Unis, provoquent une rupture anthropologique. Le proces de Nuremberg (1945-1946) cree un nouveau concept juridique fondamental, le crime contre l'humanite, consacrant l'emergence d'une conscience universelle des droits de la personne."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition du crime contre l'humanite",
+          "contenu": "Introduit lors du proces de Nuremberg, il designe l'assassinat, l'extermination, la reduction en esclavage, la deportation, et tout autre acte inhumain commis contre toutes populations civiles, avant ou pendant la guerre, ou bien les persecutions pour des motifs politiques, raciaux ou religieux."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La specificite des pertes civiles",
+          "contenu": "Il ne faut jamais confondre les bilans de la Premiere et de la Seconde Guerre mondiale. Lors du premier conflit, les pertes militaires l'emportaient. En 1939-1945, les civils representent plus de la moitie des victimes, illustrant la militarisation totale de la societe."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "II. Les reglements diplomatiques et la partition du monde : Yalta et Potsdam",
+      "explication_complete": [
+        "Des avant la fin des hostilites, les grandes puissances victorieuses se reunissent pour organiser le monde de l'apres-guerre. La conference de Yalta, en fevrier 1945, reine Franklin D. Roosevelt, Winston Churchill et Joseph Staline en Crimee. Les Alliages y posent les bases de la future cooperation internationale et actent implicitement le partage de l'Europe en zones d'influence. La Declaration sur l'Europe liberee promet des elections libres dans les pays reconquis, mais laisse deja entrevoir les divergences profondes entre l'Ouest capitaliste et l'Est sovietique.",
+        "En juillet-aout 1945, la conference de Potsdam precise ces accords dans l'Allemagne vaincue. Les Quatre Grands (Etats-Unis, URSS, Royaume-Uni et France) s'accordent sur les principes des '4 D' : Democratisation, Demilitarisation, Denazification et Decartellisation de l'Allemagne. Le pays est divise en quatre zones d'occupation militaire, de meme que sa capitale Berlin, situee pourtant au coeur de la zone sovietique.",
+        "Ces conferenciers consacrent le declin definitif des puissances coloniales europeennes traditionnelles et l'emergence de deux nouveaux geants planetaires : les Etats-Unis et l'URSS. L'Europe perd son statut de centre du monde et devient l'enjeu principal de la future confrontation bipolaire, ouvrant la voie a la Guerre froide."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un traite ou un communique de conference",
+          "contenu": "Pour une dissertation ou un commentaire de texte historique portant sur Yalta ou Potsdam, il faut systematiquement analyser le contexte de redaction, identifier les rapports de force entre Staline, Roosevelt et Truman, et evaluer l'ecart entre les belles declarations de principe et la realite concrete du partage du monde."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Cas pratique : La zone d'influence sovietique en Europe de l'Est",
+          "contenu": "A Yalta, Staline obtient la reconnaissance d'une 'frontiere de securite' a l'ouest de l'URSS. Cela se traduit par l'installation progressive de regimes communistes sous tutelle directe de Moscou en Pologne, en Roumanie et en Bulgarie des 1945-1947."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "III. La naissance de l'Organisation des Nations Unies (ONU) a San Francisco",
+      "explication_complete": [
+        "Face a l'echec de la Societe des Nations (SDN) et pour eviter une troisieme guerre mondiale destructrice, les delegations de 50 nations se reunissent a San Francisco du 25 avril au 26 juin 1945. Ils y redigent la Charte des Nations Unies, signee le 26 juin 1945, qui officialise la naissance de l'ONU.",
+        "L'Organisation repose sur des objectifs clairs : maintenir la paix et la securite internationales, developper des relations amicales fondees sur le respect du principe d'egalite des peuples et de leur droit a disposer d'eux-memes, realiser la cooperation internationale dans l'ordre economique, social, culturel et humanitaire.",
+        "Pour accomplir ces missions, l'ONU se dote de structures operationnelles solides. L'Assemblee generale reunit tous les Etats membres sur un pied d'egalite (une voix par pays). Le Conseil de securite, charge du maintien de la paix, compte 15 membres dont 5 permanents dotes du droit de veto (Etats-Unis, URSS/Russie, Royaume-Uni, France, Chine). Cette architecture institutionnelle reflete les rapports de force de 1945 tout en offrant une tribune mondiale inedite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le droit de veto au Conseil de securite",
+          "contenu": "Chacun des 5 membres permanents du Conseil de securite dispose d'un droit de veto. Une seule voix negative d'un de ces membres bloque instantaneement l'adoption d'une resolution, garantissant que l'ONU ne puisse agir contre les interets vitaux des superpuissances."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le bilan humain et materiel de la guerre",
+      "enonce": "A partir de vos connaissances, redigez un paragraphe argumente montrant comment la Seconde Guerre mondiale a bouleverse la structure demographique et economique de l'Europe, en prenant l'exemple des destructions urbaines.",
+      "corrige_etapes": [
+        "1. Rappeler le chiffre global des pertes humaines (50 a 60 millions de morts) en insistant sur la proportion elevee de civils.",
+        "2. Decrire l'aneantissement des infrastructures et des centres urbains en Europe centrale et orientale.",
+        "3. Conclure sur la rupture economique marquee par la penurie et l'affaiblissement durable des Etats europeens."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les ambiguites de la conference de Yalta",
+      "enonce": "Analysez la declaration sur l'Europe liberee adoptee a Yalta en fevrier 1945. Dans quelle mesure les decisions prises ont-elles prepare le terrain de la Guerre froide ?",
+      "corrige_etapes": [
+        "1. Definir le cadre de la conference de Yalta (fevrier 1945, Roosevelt, Churchill, Staline).",
+        "2. Expliquer la contradiction entre la volonte affichee de democratie (elections libres) et la realite des interets sovietiques en Europe de l'Est.",
+        "3. Montrer comment ce compromis fragile consacre le debut de la division du monde en blocs antagonistes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : De la guerre totale a la paix ordonnee (1945)",
+      "enonce": "Sujet : 'En quoi les reglements de 1945 (Yalta, Potsdam, San Francisco) ont-ils refonde l'ordre mondial tout en portant en germe les tensions de la Guerre froide ?' Traitez ce sujet sous forme de plan detaille (Introduction, Parties, Conclusion).",
+      "corrige_etapes": [
+        "1. Introduction : Accroche sur l'onde de choc de 1945, definition des termes (Yalta, Potsdam, ONU), problematique axee sur la double dynamique de paix cooperative et de division bipolaire.",
+        "2. Premiere partie : La volonte d'un nouvel ordre mondial pacifique et reglemente (Creation de l'ONU, proces de Nuremberg, reconstruction).",
+        "3. Seconde partie : L'emergence de la bipolarisation et des zones d'influence (Accords de Yalta et Potsdam, partage de l'Allemagne, opposition systemique).",
+        "4. Conclusion : Bilan general montrant que la paix de 1945 est une paix armee qui accouche de la Guerre froide."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Les organes de l'ONU et le droit de veto",
+      "enonce": "Expliquez la composition du Conseil de securite de l'ONU et precisez le role strategique du droit de veto dans le fonctionnement de l'institution internationale depuis 1945.",
+      "corrige_etapes": [
+        "1. Presenter l'ONU et son Assemblee generale.",
+        "2. Definir le Conseil de securite (15 membres : 5 permanents et 10 elus).",
+        "3. Expliciter la nature et les consequences du droit de veto detenu par les 5 grands vainqueurs de 1945."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le nombre estime de victimes de la Seconde Guerre mondiale ?",
+      "options": [
+        "Entre 10 et 15 millions",
+        "Entre 50 et 60 millions",
+        "Plus de 100 millions",
+        "Exactement 5 millions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le bilan humain est evalue entre 50 et 60 millions de morts, avec une majorite de victimes civiles."
+    },
+    {
+      "question": "Quand s'est deroulee la conference de Yalta ?",
+      "options": [
+        "Janvier 1943",
+        "Fevrier 1945",
+        "Juillet 1945",
+        "Juin 1946"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conference de Yalta s'est tenue du 4 au 11 fevrier 1945 en Crimee."
+    },
+    {
+      "question": "Quel nouveau concept juridique est consacre lors du proces de Nuremberg ?",
+      "options": [
+        "Le crime de lese-majeste",
+        "Le crime contre l'humanite",
+        "Le delit d'ingerence",
+        "La haute trahison"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le proces de Nuremberg cree et applique pour la premiere fois la notion de crime contre l'humanite."
+    },
+    {
+      "question": "Quels sont les 'quatre D' decidés pour l'Allemagne a Potsdam ?",
+      "options": [
+        "Dislocation, Division, Disparition, Debauche",
+        "Democratisation, Demilitarisation, Denazification, Decartellisation",
+        "Developpement, Dynamisme, Diplomatie, Droiture",
+        "Domination, Dictature, Decentralisation, Devaluation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Allies s'entendent a Potsdam sur la democratisation, la demilitarisation, la denazification et la decartellisation de l'Allemagne."
+    },
+    {
+      "question": "Où et quand la Charte des Nations Unies a-t-elle ete signee ?",
+      "options": [
+        "A Yalta en fevrier 1945",
+        "A San Francisco en juin 1945",
+        "A New York en septembre 1945",
+        "A Paris en janvier 1946"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conference de San Francisco accouche de la signature de la Charte constitutive de l'ONU le 26 juin 1945."
+    },
+    {
+      "question": "Combien de membres permanents siegent au Conseil de securite de l'ONU ?",
+      "options": [
+        "3",
+        "5",
+        "10",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il y a 5 membres permanents dotes du droit de veto : les Etats-Unis, la Russie (successeur de l'URSS), le Royaume-Uni, la France et la Chine."
+    }
+  ],
+  "fiche_memo": [
+    "Bilan demographique : 50 a 60 millions de morts, majorite de civils, traumatisme moral absolu.",
+    "Proces de Nuremberg (1945-1946) : Creation du concept juridique de crime contre l'humanite.",
+    "Conference de Yalta (fevrier 1945) : Partage implicite de l'Europe et promesse d'elections libres.",
+    "Conference de Potsdam (ete 1945) : Application des quatre D en Allemagne et division en zones d'occupation.",
+    "Conference de San Francisco (juin 1945) : Signature de la Charte de l'ONU pour preserver la paix mondiale.",
+    "Conseil de securite : Instance cle de l'ONU dominee par les 5 membres permanents beneficiant du droit de veto.",
+    "Declinaison geopolitique : Effacement de l'Europe et emergence du biliarisme USA-URSS."
+  ],
+  "lexique": [
+    {
+      "terme": "Bilan",
+      "definition": "Evaluation d'une situation apres un evenement majeur, comptabilisant les pertes et les gains."
+    },
+    {
+      "terme": "Crime contre l'humanite",
+      "definition": "Infraction grave commise de maniere systematique contre une population civile pour des motifs politiques, raciaux ou religieux."
+    },
+    {
+      "terme": "Bipolarisation",
+      "definition": "Organisation du monde autour de deux puissances ou deux blocs antagonistes (ici, l'Ouest capitaliste et l'Est sovietique)."
+    },
+    {
+      "terme": "Droit de veto",
+      "definition": "Faculte accordee aux membres permanents du Conseil de securite de bloquer unilatéralement l'adoption d'une resolution."
+    },
+    {
+      "terme": "Zone d'influence",
+      "definition": "Territoire ou region sur lequel une grande puissance exerce une domination politique, economique ou militaire indirecte ou directe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des consequences humaines, materielles et morales de la Seconde Guerre mondiale, des reglements diplomatiques de Yalta et Potsdam, et de la fondation de l'ONU a San Francisco en 1945."
+}

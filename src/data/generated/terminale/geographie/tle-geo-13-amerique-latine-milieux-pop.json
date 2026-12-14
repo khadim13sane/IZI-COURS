@@ -1,0 +1,211 @@
+{
+  "id": "tle-geo-13-amerique-latine-milieux-pop",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 13,
+  "titre_chapitre": "L’Amérique latine : milieux naturels et populations",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les trois grands ensembles physiques : la cordillere des Andes, les grands bassins fluviaux et les plateaux anciens",
+    "Expliquer le processsus de metissage historique de la population entre apports amerindiens, europeens et africains",
+    "Analyser la forte urbanisation du continent et les problematiques liees aux inegalites foncieres et sociales"
+  ],
+  "prerequis": [
+    "Notions de base sur la tectonique des plaques et le relief",
+    "Comprendre les dynamiques de la transition demographique et de l'urbanisation mondiale",
+    "Notions generales sur les grands types de climats et de vegetations tropicaux"
+  ],
+  "sections": [
+    {
+      "titre": "1. Un cadre physique grandiose et fortement contraste",
+      "explication_complete": [
+        "L'Amerique latine se caracterise par une immense diversite spatiale marquee par un compartimentage meridien strict. De l'ouest vers l'est, le sous-continent presente trois ensembles morphologiques majeurs qui conditionnent l'occupation humaine et l'exploitation des ressources.",
+        "A l'ouest, la cordillere des Andes constitue la plus longue chaine de montagnes du monde. Nee de la subduction de la plaque Nazca sous la plaque Sud-Americaine, elle est le siege d'une intense activite sismique et volcanique. Ses hauts plateaux, appeles altiplanos, abritent des foyers de peuplement anciens malgre la rarefaction de l'oxygene.",
+        "Au centre s'etendent les immenses bassins sedimentaires et les plaines alluviales, dores et redan par les fleuves geants que sont l'Amazone, l'Orenoque et le Parana. Le bassin amazonien forme la plus vaste etendue de foret dense tropicale de la planete, jouant un role crucial dans la regulation climatique mondiale.",
+        "A l'est et au sud se dressent les boucliers anciens, a savoir le plateau des Guyanes, le plateau du Bresil et la patagonie. Erosion poussee et sols anciens caracterisent ces regions riches en mineraux et en ressources energetiques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La dissymetrie structurale de l'Amerique latine",
+          "contenu": "L'organisation spatiale de l'Amerique latine obedit a une structure occidentale montagneuse jeune et instable, opposee a des zones orientales anciennes, stables et d'altitude moderee."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le mythe de l'uniformite amazonienne",
+          "contenu": "Il ne faut pas reduire le bassin amazonien a une simple jungle vierge homogene : c'est un ecosysteme complexe subissant de fortes pressions anthropiques liees a la deconnection et a l'agro-industrie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Une societe issue d'un brassage historique complexe",
+      "explication_complete": [
+        "La population de l'Amerique latine est le produit d'un metissage biologique et culturel profond, forge par l'histoire coloniale iberique (Espagne et Portugal) a partir de la fin du XVe siecle.",
+        "Les populations amerindiennes originelles, qui avaient developpe des civilisations brillantes (Aztèques, Mayas, Incas), ont subi un choc microbien et demographique drastique lors de la Conquete. Les survivants se concentrent aujourd'hui principalement dans les zones de haute altitude des Andes et en Mesoamerique.",
+        "L'arrivee forcee des esclaves africains, massivement deportes pour travailler dans les plantations sucrieres et les mines, a profondement marque le peuplement des Caraibes et du littoral bresilien, creant une empreinte culturelle indeniable.",
+        "Enfin, les flux migratoires europeens (surtout espagnols et portugais, mais aussi italiens et allemands aux XIXe et XXe siecles) et plus recemment asiatiques (japonais, chinois, libanais) ont acheve de composer cette mosaique demographique unique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une structure demographique",
+          "contenu": "Pour etudier la population latino-americaine, il convient de croiser les donnees ethniques, linguistiques et socio-economiques, car le concept de metissage revet des realites nationales tres diverses (ex: le Bresil face aux pays andins)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Une transition urbaine achevee et des inegalites socio-spatiales persistantes",
+      "explication_complete": [
+        "L'Amerique latine est l'une des regions les plus urbanisees du monde en voie de developpement, avec un taux d'urbanisation avoisinant les 80 %. Cette transition urbaine rapide, alimentee par un exode rural massif au cours du XXe siecle, a conduit a l'emergence de megalopoles et de metropoles mondiales telles que Sao Paulo, Mexico ou Buenos Aires.",
+        "Cependant, cette urbanisation s'accompagne d'une profonde fracturation spatiale. Les centres d'affaires modernises et les quartiers residentiels securises (gated communities) contrastent violemment avec les quartiers peripheriques informels, nommes favelas au Bresil, villas miseria en Argentine ou pueblos jovenes au Perou.",
+        "Ces inegalites urbaines se doublent d'une inegalite fonciere rurale historique, incarnee par le systeme du latifundio (immenses proprietes terriennes) face au minifundio (micro-exploitations de subsistence), source persistante de tensions sociales."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La segregation socio-spatiale a Sao Paulo",
+          "contenu": "A Sao Paulo, la segregation se lit dans la distance au centre : les classes aisees occupent les axes dotes d'infrastructures de transport de qualite, tandis que les classes populaires sont rejetees dans des peripheries eloignees depourvues de services de base."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des grands ensembles physiques",
+      "enonce": "A partir de vos connaissances, citez les trois grands ensembles morphologiques de l'Amerique du Sud et associez a chacun une contrainte majeure pour les activites humaines.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier la cordillere des Andes a l'ouest et mentionner la contrainte liee a l'altitude et au risque sismique.",
+        "Etape 2 : Identifier les bassins fluviaux (Bassin amazonien) et designer la contrainte de l'humidite excessive et de la densite de la foret.",
+        "Etape 3 : Identifier les boucliers ou plateaux anciens (Plateau bresilien, Guyanes) et evoquer les contraintes de sols souvent alteres ou de relief tabulaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le metissage culturel et ses heritages",
+      "enonce": "Expliquez comment l'histoire coloniale de l'Amerique latine a forge une societe pluriethnique, en prenant l'exemple du Bresil ou des pays andins.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler le contexte de la Decouverte et de la colonisation iberique a partir de 1492 et 1500.",
+        "Etape 2 : Analyser l'apport amerindien originel et sa persistance particuliere dans les zones de haute altitude (Andes).",
+        "Etape 3 : Integrer la traite negriere atlantique et son impact majeur sur la composante afro-descendante, notamment sur le littoral.",
+        "Etape 4 : Conclure sur le concept de societe metissee et ses defis contemporains en termes d'integration."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : Urbanisation et inegalites en Amerique latine",
+      "enonce": "Traitez le sujet suivant : 'L'urbanisation de l'Amerique latine : entre dynamisme metropolitain et fractures spatiales'. Rédigez l'introduction, l'esquisse du plan detaille et la conclusion.",
+      "corrige_etapes": [
+        "Etape 1 : Rediger l'introduction en posant le contexte (taux d'urbanisation de 80%), la definition des termes et la problematique : dans quelle mesure l'urbanisation rapide de l'Amerique latine reflete-t-elle les inegalites economiques et sociales du continent ?",
+        "Etape 2 : Structurer la partie I sur la puissance des metropoles et leur role dans la mondialisation (megalopoles, commandement economique).",
+        "Etape 3 : Structurer la partie II sur la fracture socio-spatiale interne (favelas vs quartiers riches, informalite).",
+        "Etape 4 : Rediger la conclusion en faisant le bilan et une ouverture sur les defis du developpement durable urbain."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le taux approximatif d'urbanisation en Amerique latine ?",
+      "options": [
+        "50 %",
+        "65 %",
+        "80 %",
+        "95 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Amerique latine est l'une des regions les plus urbanisees du monde en developpement, avec environ 80 % de sa population vivant en milieu urbain."
+    },
+    {
+      "question": "Quelle chaine de montagnes longe la cote occidentale de l'Amerique du Sud ?",
+      "options": [
+        "Les Rocky Mountains",
+        "La cordillere des Andes",
+        "La chaine des Appalaches",
+        "La sierra Madre"
+      ],
+      "correctIndex": 1,
+      "explanation": "La cordillere des Andes est la plus longue chaine de montagnes du monde et longe toute la facade pacifique de l'Amerique du Sud."
+    },
+    {
+      "question": "Comment appelle-t-on les quartiers informels et spontanes au Bresil ?",
+      "options": [
+        "Villas miseria",
+        "Pueblos jovenes",
+        "Favelas",
+        "Townships"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les favelas sont les quartiers precaires et informels qui caracterisent les grandes metropoles bresiliennes comme Rio de Janeiro ou Sao Paulo."
+    },
+    {
+      "question": "Quel phenomene geologique explique la presence de la cordillere des Andes ?",
+      "options": [
+        "Une dorsale oceanique",
+        "Une subduction de plaques tectoniques",
+        "Un point chaud volcanique continental",
+        "Un rifting continental"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Andes resultent de la subduction de la plaque oceanique de Nazca sous la plaque continentale Sud-Americaine."
+    },
+    {
+      "question": "Quel systeme foncier rural traditionnel caracterise les inegalites terriennes en Amerique latine ?",
+      "options": [
+        "Le kolkhoze",
+        "Le latifundio",
+        "Le hedgerow",
+        "Le openfield"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le latifundio designe une immense propriete fonciere aux mains de grands proprietaires, s'opposant aux petites exploitations (minifundio)."
+    }
+  ],
+  "fiche_memo": [
+    "Un relief meridien structure en trois grands ensembles : Andes a l'ouest, bassins fluviaux au centre, boucliers anciens a l'est.",
+    "Une population marquee par un fort metissage historique entre Amerindiens, Europeens et Africains.",
+    "Une transition urbaine achevee avec pres de 80 % de la population vivant en ville.",
+    "Des metropoles puissantes mais caracterisees par de fortes fractures socio-spatiales (favelas, quartiers securises).",
+    "Des inegalites foncières rurales persistantes a travers l'opposition latifundio / minifundio."
+  ],
+  "lexique": [
+    {
+      "terme": "Cordillere",
+      "definition": "Ensemble de chaines de montagnes de haute altitude caracterisees par une structure jeune et plissees."
+    },
+    {
+      "terme": "Metissage",
+      "definition": "Melange de populations d'origines ethniques et culturelles diffenrentes formant une nouvelle communaute."
+    },
+    {
+      "terme": "Favela",
+      "definition": "Quartier populeux et precaire de type slum ou bidonville developpe sur les collines ou les peripheries des villes bresiliennes."
+    },
+    {
+      "terme": "Latifundio",
+      "definition": "Grande propriete agricole rurale caracteristique des structures agraires inegales de l'Amerique latine."
+    },
+    {
+      "terme": "Altisurface",
+      "definition": "Plateau d'altitude elevee situe au sein d'une chaine de montagnes (ex: l'Altiplano andin)."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Migration definitive des populations des campagnes vers les villes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude des milieux naturels contrastes de l'Amerique latine, de sa societe issue du metissage historique et de son urbanisation acceleree generee d'inegalites."
+}

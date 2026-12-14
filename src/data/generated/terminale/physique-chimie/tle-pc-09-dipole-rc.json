@@ -1,0 +1,273 @@
+{
+  "id": "tle-pc-09-dipole-rc",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Étude du dipôle (R, C)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Utiliser les relations q = C * u_C et i = dq/dt = C * (du_C/dt)",
+    "Établir et résoudre l’équation différentielle de charge et de décharge d’un condensateur à travers une résistance",
+    "Déterminer graphiquement ou par le calcul la constante de temps tau = R*C et l’énergie stockée"
+  ],
+  "prerequis": [
+    "Loi d'ohm et lois générales de l'électricité (loi des nœuds, loi des mailles)",
+    "Calcul différentiel et intégral (résolution d'équations différentielles linéaires du premier ordre à coefficients constants)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le condensateur et ses lois",
+      "explication_complete": [
+        "Un condensateur est un dipôle passif constitué de deux conducteurs métalliques, appelés armatures, séparés par un isolant parfait appelé diélectrique (air, vide, papier, céramique ou oxyde métallique). Sa capacité $C$ caractérise son aptitude à emmagasiner de la charge électrique pour une tension donnée.",
+        "Lorsque le condensateur est soumis à une tension, l'une de ses armatures se charge positivement (notée $+q$) et l'autre négativement (notée $-q$). La charge portée par l'armature reliée à l'entrée du courant est $q$, et la quantité totale d'électricité sur le dipôle reste nulle.",
+        "La relation fondamentale qui lie la charge $q(t)$ portée par l'armature positive, la capacité $C$ (exprimée en farads, F) et la tension $u_C(t) = v_{A} - v_{B}$ aux bornes du condensateur est donnée par la relation linéaire : $q(t) = C \\cdot u_C(t)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Relations fondamentales du condensateur",
+          "contenu": "La relation entre l'intensité du courant $i(t)$ traversant le condensateur et la charge $q(t)$ de son armature est définie en convention récepteur par : $i(t) = \\frac{\\mathrm{d}q}{\\mathrm{d}t}$. Par conséquent, en combinant avec $q = C \\cdot u_C$, on obtient : $i(t) = C \\cdot \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}$.",
+          "conclusion": "Le courant dans un condensateur est proportionnel à la vitesse de variation de la tension à ses bornes."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Continuité de la tension",
+          "contenu": "La tension $u_C(t)$ aux bornes d'un condensateur est une fonction continue du temps, même lors de brusques changements d'état du circuit (fermeture ou ouverture d'un interrupteur). En effet, une discontinuité de $u_C$ entraînerait une dérivée infinie, donc une intensité $i$ infinie, ce qui est physiquement impossible."
+        }
+      ],
+      "formules": [
+        "q(t) = C \\cdot u_C(t)",
+        "i(t) = \\frac{\\mathrm{d}q}{\\mathrm{d}t} = C \\cdot \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}"
+      ]
+    },
+    {
+      "titre": "2. Charge d'un condensateur à travers une résistance",
+      "explication_complete": [
+        "La charge d'un condensateur à travers un conducteur ohmique de résistance $R$ s'effectue en plaçant en série un générateur idéal de tension de force électromotrice $E$, un conducteur ohmique de résistance $R$, un condensateur initialement déchargé de capacité $C$ et un interrupteur $K$.",
+        "À l'instant $t = 0$, on ferme l'interrupteur $K$. Le système évolue vers un régime permanent où le condensateur est totalement chargé. Pour étudier l'évolution temporelle des grandeurs électriques, on applique la loi des mailles en tenant compte des orientations choisies.",
+        "En orientant le circuit dans le sens du courant, la loi des mailles permet d'écrire : $E - u_R(t) - u_C(t) = 0$, soit $E = R \\cdot i(t) + u_C(t)$. En remplaçant l'intensité $i(t)$ par son expression en fonction de la dérivée de la tension, on établit l'équation différentielle régissant la charge du condensateur."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Établissement et résolution de l'équation différentielle de charge",
+          "contenu": "L'équation différentielle s'écrit : $\\tau \\frac{\\mathrm{d}u_C}{\\mathrm{d}t} + u_C(t) = E$, avec $\\tau = R \\cdot C$. La solution générale de cette équation avec second membre est de la forme : $u_C(t) = A + B e^{-\\frac{t}{\\tau}}$. En tenant compte de la condition initiale $u_C(0) = 0$ et de la limite en régime permanent $\\lim_{t \\to +\\infty} u_C(t) = E$, on trouve : $u_C(t) = E \\left(1 - e^{-\\frac{t}{\\tau}}\\right)$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Expression de l'intensité lors de la charge",
+          "contenu": "Sachant que $i(t) = C \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}$, on dérive la tension de charge : $\\frac{\\mathrm{d}u_C}{\\mathrm{d}t} = \\frac{E}{\\tau} e^{-\\frac{t}{\\tau}}$. Comme $\\tau = RC$, il vient : $i(t) = \\frac{E}{R} e^{-\\frac{t}{\\tau}} = I_0 e^{-\\frac{t}{\\tau}}$ où $I_0 = \\frac{E}{R}$ est l'intensité maximale initiale."
+        }
+      ],
+      "formules": [
+        "\\tau \\frac{\\mathrm{d}u_C}{\\mathrm{d}t} + u_C(t) = E",
+        "u_C(t) = E \\left(1 - e^{-\\frac{t}{\\tau}}\\right)",
+        "i(t) = \\frac{E}{R} e^{-\\frac{t}{\\tau}}"
+      ]
+    },
+    {
+      "titre": "3. Décharge d'un condensateur dans une résistance",
+      "explication_complete": [
+        "Considérons un condensateur préalablement chargé sous une tension $E$. À l'instant choisi comme nouvelle origine des temps $t = 0$, on le décharge à travers un conducteur ohmique de résistance $R$ en basculant l'interrupteur ou en fermant une maille secondaire.",
+        "La tension initiale aux bornes du condensateur est $u_C(0) = E$. L'application de la loi des mailles dans le circuit de décharge conduit à : $u_R(t) + u_C(t) = 0$, soit $R \\cdot i(t) + u_C(t) = 0$.",
+        "En exprimant le courant par $i(t) = C \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}$, on obtient l'équation différentielle homogène de la décharge : $\\tau \\frac{\\mathrm{d}u_C}{\\mathrm{d}t} + u_C(t) = 0$, dont la résolution mathématique fournit la loi d'décroissance exponentielle de la tension et de l'intensité."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lois temporelles de la décharge",
+          "contenu": "La résolution de l'équation différentielle avec la condition initiale $u_C(0) = E$ donne : $u_C(t) = E e^{-\\frac{t}{\\tau}}$. Par dérivation, l'intensité du courant de décharge s'exprime par : $i(t) = -\\frac{E}{R} e^{-\\frac{t}{\\tau}}$. Le signe négatif traduit le fait que le courant circule dans le sens inverse de la convention choisie lors de la charge."
+        }
+      ],
+      "formules": [
+        "\\tau \\frac{\\mathrm{d}u_C}{\\mathrm{d}t} + u_C(t) = 0",
+        "u_C(t) = E e^{-\\frac{t}{\\tau}}",
+        "i(t) = -\\frac{E}{R} e^{-\\frac{t}{\\tau}}"
+      ]
+    },
+    {
+      "titre": "4. Constante de temps et énergie emmagasinée",
+      "explication_complete": [
+        "La constante de temps $\\tau$ est homogène à un temps (exprimée en secondes, s). Elle caractérise la rapidité de la réponse du dipôle $(R, C)$. Plus $\\tau$ est grand, plus le régime transitoire est long. Graphiquement, $\\tau$ peut être déterminé en considérant l'abscisse du point d'intersection de la tangente à l'origine à la courbe $u_C(t)$ avec l'asymptote horizontale $u_C = E$ (en charge), ou par l'intersection avec l'axe des temps de la tangente à l'origine en décharge.",
+        "Un condensateur emmagasine de l'énergie électrostatique sous son champ électrique interne. Cette énergie $E_e$ dépend de sa capacité $C$ et de la tension $u_C$ à ses bornes, ou de sa charge $q$.",
+        "Au cours de la charge, l'énergie emmagasinée varie de $0$ à une valeur maximale finale. L'établissement de cette expression s'obtient en intégrant la puissance électrique reçue par le condensateur de $0$ à $t$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de l'énergie emmagasinée",
+          "contenu": "L'énergie électrostatique $E_e$ stockée dans un condensateur de capacité $C$ soumis à une tension $u_C$ et portant une charge $q$ s'exprime par les relations équivalentes : $E_e = \\frac{1}{2} C u_C^2 = \\frac{1}{2} \\frac{q^2}{C} = \\frac{1}{2} q u_C$. L'unité légale de l'énergie est le joule (J)."
+        }
+      ],
+      "formules": [
+        "\\tau = R \\cdot C",
+        "E_e = \\frac{1}{2} C u_C^2"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Détermination de la capacité d'un condensateur",
+      "enonce": "Dans un laboratoire de lycée à Dakar, un élève étudie un condensateur de capacité $C$ inconnue. Il réalise un circuit série comprenant un générateur de tension $E = 10\\text{ V}$, un conducteur ohmique de résistance $R = 1,0\\times 10^3\\;\\Omega$ et le condensateur. À l'aide d'un système d'acquisition informatisé, il relève la tension $u_C(t)$ et détermine que pour $t = \\tau$, la tension vaut $u_C(\\tau) = 6,32\\text{ V}$. Sachant que graphiquement la constante de temps vaut $\\tau = 4,7\\text{ ms}$, calculer la valeur de la capacité $C$.",
+      "corrige_etapes": [
+        "1. Rappeler la relation liant la constante de temps, la résistance et la capacité : $\\tau = R \\cdot C$.",
+        "2. Isoler la capacité : $C = \\frac{\\tau}{R}$.",
+        "3. Convertir les grandeurs dans le système international : $\\tau = 4,7\\text{ ms} = 4,7\\times 10^{-3}\\text{ s}$ et $R = 1,0\\times 10^3\\;\\Omega$.",
+        "4. Effectuer l'application numérique : $C = \\frac{4,7\\times 10^{-3}}{1,0\\times 10^3} = 4,7\\times 10^{-6}\\text{ F} = 4,7\\;\\mu\\text{F}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Étude énergétique d'un dipôle (R, C) lors de la charge",
+      "enonce": "Un condensateur de capacité $C = 20\\;\\mu\\text{F}$, initialement déchargé, est branché en série avec une résistance $R = 500\\;\\Omega$ et un générateur de force électromotrice $E = 12\\text{ V}$. 1. Calculer la constante de temps du circuit. 2. Calculer l'énergie maximale emmagasinée par le condensateur en régime permanent. 3. Calculer l'énergie fournie par le générateur pendant la charge complète (sachant que l'énergie totale fournie est $E_{gen} = \\int_0^{+\\infty} E \\cdot i(t) \\mathrm{d}t = C E^2$). Commenter le résultat par rapport à l'énergie stockée dans le condensateur.",
+      "corrige_etapes": [
+        "1. Calcul de $\\tau$ : $\\tau = R \\cdot C = 500 \\times 20\\times 10^{-6} = 1,0\\times 10^{-2}\\text{ s} = 10\\text{ ms}$.",
+        "2. Calcul de l'énergie maximale : $E_{e,\\text{max}} = \\frac{1}{2} C E^2 = \\frac{1}{2} \\times 20\\times 10^{-6} \\times 12^2 = 1,44\\times 10^{-3}\\text{ J} = 1,44\\text{ mJ}$.",
+        "3. Calcul de l'énergie fournie par le générateur : $E_{gen} = C E^2 = 20\\times 10^{-6} \\times 12^2 = 2,88\\times 10^{-3}\\text{ J} = 2,88\\text{ mJ}$.",
+        "4. Commentaire : L'énergie stockée par le condensateur représente exactement la moitié de l'énergie fournie par le générateur ($E_{e,\\text{max}} = \\frac{1}{2} E_{gen}$). L'autre moitié a été dissipée par effet Joule dans le conducteur ohmique de résistance $R$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'un enregistrement de décharge à Saint-Louis",
+      "enonce": "Pour déterminer expérimentalement la capacité d'un condensateur et la résistance interne d'un montage, un candidat au Baccalauréat à Saint-Louis réalise la décharge d'un condensateur de capacité $C$ préalablement chargé sous une tension $E = 6,0\\text{ V}$ à travers une résistance $R = 2,0\\times 10^3\\;\\Omega$. Un oscilloscope à mémoire permet d'enregistrer la courbe de variation de la tension $u_C(t)$. Le traitement de la courbe donne pour $t = 20\\text{ ms}$, une tension $u_C = 2,21\\text{ V}$. 1. Établir l'équation différentielle vérifiée par $u_C(t)$ lors de la décharge. 2. Vérifier que la solution est de la forme $u_C(t) = E e^{-t/\\tau}$. 3. Déterminer la valeur de la constante de temps $\\tau$. 4. En déduire la valeur de la capacité $C$.",
+      "corrige_etapes": [
+        "1. Loi des mailles : $u_R + u_C = 0 \\implies R i + u_C = 0$. Avec $i = C \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}$, on obtient l'équation différentielle : $RC \\frac{\\mathrm{d}u_C}{\\mathrm{d}t} + u_C = 0$.",
+        "2. Dérivée de la solution proposée : $\\frac{\\mathrm{d}u_C}{\\mathrm{d}t} = -\\frac{E}{\\tau} e^{-t/\\tau}$. En reportant dans l'équation différentielle : $RC \\left(-\\frac{E}{\\tau} e^{-t/\\tau}\\right) + E e^{-t/\\tau} = 0 \\implies E e^{-t/\\tau} \\left(1 - \\frac{RC}{\\tau}\\right) = 0$. Ceci est vérifié si $\\tau = RC$.",
+        "3. Calcul de $\\tau$ : $u_C(t) = E e^{-t/\\tau} \\implies \\frac{u_C(t)}{E} = e^{-t/\\tau} \\implies \\ln\\left(\\frac{E}{u_C(t)}\\right) = \\frac{t}{\\tau} \\implies \\tau = \\frac{t}{\\ln(E / u_C(t))}$. A.N. : $\\tau = \\frac{20\\times 10^{-3}}{\\ln(6,0 / 2,21)} = \\frac{20\\times 10^{-3}}{\\ln(2,715)} \\approx \\frac{20\\times 10^{-3}}{1,0} = 20\\text{ ms} = 0,020\\text{ s}$.",
+        "4. Calcul de $C$ : $C = \\frac{\\tau}{R} = \\frac{0,020}{2,0\\times 10^3} = 1,0\\times 10^{-5}\\text{ F} = 10\\;\\mu\\text{F}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma du circuit de décharge comprenant un condensateur branché aux bornes d'un conducteur ohmique muni d'un interrupteur, et représentation graphique de la courbe décroissante de u_C(t) en fonction du temps t."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Calcul du courant dans un circuit (R, C)",
+      "enonce": "Un condensateur de capacité $C = 5\\;\\mu\\text{F}$ est soumis à une tension $u_C(t)$ dont l'expression au cours du temps est $u_C(t) = 15 \\left(1 - e^{-t/0,05}\\right)$ en volts. Calculer l'expression de l'intensité du courant $i(t)$ traversant le circuit et déterminer sa valeur à l'instant initial $t = 0$.",
+      "corrige_etapes": [
+        "1. Rappeler la relation entre intensité et tension : $i(t) = C \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}$.",
+        "2. Calculer la dérivée de la tension : $\\frac{\\mathrm{d}u_C}{\\mathrm{d}t} = \\frac{\\mathrm{d}}{\\mathrm{d}t} \\left[ 15 - 15 e^{-t/0,05} \\right] = -15 \\times \\left(-\\frac{1}{0,05}\\right) e^{-t/0,05} = 300 e^{-20 t}$.",
+        "3. Multiplier par la capacité $C = 5\\times 10^{-6}\\text{ F}$ : $i(t) = 5\\times 10^{-6} \\times 300 e^{-20 t} = 1,5\\times 10^{-3} e^{-20 t}$ ampères, soit $i(t) = 1,5 e^{-20 t}\\text{ mA}$.",
+        "4. Calculer la valeur initiale pour $t = 0$ : $i(0) = 1,5 e^{0} = 1,5\\text{ mA}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale de la capacité d'un condensateur ?",
+      "options": [
+        "Le coulomb (C)",
+        "Le farad (F)",
+        "Le henry (H)",
+        "Le volt (V)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La capacité d'un condensateur s'exprime en farads (F) dans le système international d'unités."
+    },
+    {
+      "question": "Quelle est la relation correcte entre l'intensité i(t) et la tension u_C(t) aux bornes d'un condensateur ?",
+      "options": [
+        "i(t) = C * u_C(t)",
+        "i(t) = \\frac{1}{C} \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}",
+        "i(t) = C \\frac{\\mathrm{d}u_C}{\\mathrm{d}t}",
+        "i(t) = R \\cdot C \\cdot u_C(t)"
+      ],
+      "correctIndex": 2,
+      "explanation": "En convention récepteur, le courant est relié à la charge par i = dq/dt, et comme q = C * u_C, on obtient i = C * (du_C/dt)."
+    },
+    {
+      "question": "L'expression de la constante de temps tau d'un dipôle (R, C) est :",
+      "options": [
+        "\\tau = \\frac{R}{C}",
+        "\\tau = R + C",
+        "\\tau = R \\cdot C",
+        "\\tau = \\frac{1}{R \\cdot C}"
+      ],
+      "correctIndex": 2,
+      "explanation": "La constante de temps d'un dipôle (R, C) est le produit de la résistance R par la capacité C, soit \\tau = R * C (en secondes)."
+    },
+    {
+      "question": "Au bout d'une durée égale à 5 tau lors de la charge, le condensateur est considéré comme :",
+      "options": [
+        "Totalement déchargé",
+        "Chargé à environ 99 %",
+        "Chargé exactement à 50 %",
+        "Détruit par surtension"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour t = 5 tau, le terme e^{-5} est très proche de 0, ce qui signifie que la tension u_C atteint 99,3 % de sa valeur maximale E."
+    },
+    {
+      "question": "L'énergie électrostatique emmagasinée par un condensateur de capacité C sous une tension u_C est :",
+      "options": [
+        "E_e = C \\cdot u_C",
+        "E_e = \\frac{1}{2} C \\cdot u_C",
+        "E_e = \\frac{1}{2} C \\cdot u_C^2",
+        "E_e = \\frac{1}{2} L \\cdot i^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'expression de l'énergie électrostatique stockée dans un condensateur est E_e = 1/2 * C * u_C^2."
+    },
+    {
+      "question": "Lors d'un changement brusque d'état, la tension u_C aux bornes d'un condensateur :",
+      "options": [
+        "Est discontinue",
+        "Est continue",
+        "Devient immédiatement nulle",
+        "Devient infinie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tension aux bornes d'un condensateur est une fonction continue du temps car une variation instantanée entraînerait un courant infini."
+    }
+  ],
+  "fiche_memo": [
+    "Relation charge-tension : q(t) = C * u_C(t)",
+    "Relation intensité-tension : i(t) = C * (du_C / dt)",
+    "Constante de temps : \\tau = R * C (en secondes si R en ohms et C en farads)",
+    "Équation différentielle de charge : \\tau (du_C / dt) + u_C = E",
+    "Solution de la charge : u_C(t) = E * (1 - e^{-t / \\tau})",
+    "Équation différentielle de décharge : \\tau (du_C / dt) + u_C = 0",
+    "Solution de la décharge : u_C(t) = E * e^{-t / \\tau}",
+    "Énergie électrostatique stockée : E_e = 1/2 * C * u_C^2"
+  ],
+  "lexique": [
+    {
+      "terme": "Condensateur",
+      "definition": "Dipôle électrique passif constitué de deux armatures conductrices séparées par un isolant, capable de stocker de l'énergie électrostatique."
+    },
+    {
+      "terme": "Capacité",
+      "definition": "Grandeur caractéristique d'un condensateur, notée C et exprimée en farads (F), représentant son aptitude à stocker de la charge par unité de tension."
+    },
+    {
+      "terme": "Constante de temps",
+      "definition": "Grandeur notée \\tau, égale au produit R * C, qui caractérise la rapidité de la réponse temporelle du dipôle (R, C)."
+    },
+    {
+      "terme": "Régime transitoire",
+      "definition": "Période pendant laquelle les grandeurs électriques du circuit varient au cours du temps avant d'atteindre un état stable."
+    },
+    {
+      "terme": "Régime permanent",
+      "definition": "État atteint par le circuit lorsque les grandeurs électriques ne dépendent plus du temps."
+    },
+    {
+      "terme": "Diélectrique",
+      "definition": "Matériau isolant placé entre les deux armatures d'un condensateur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Électricité",
+  "resume_court": "Ce chapitre aborde l'étude du dipôle (R, C) à travers l'analyse du condensateur, l'établissement et la résolution des équations différentielles de charge et de décharge, ainsi que l'exploitation de la constante de temps et de l'énergie électrostatique stockée."
+}

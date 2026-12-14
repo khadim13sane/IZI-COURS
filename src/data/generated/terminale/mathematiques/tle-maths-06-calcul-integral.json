@@ -1,0 +1,291 @@
+{
+  "id": "tle-maths-06-calcul-integral",
+  "niveau": "terminale",
+  "serie": "L, S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Calcul intégral : primitives, IPP et aires",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Calculer des intégrales à l'aide de primitives.",
+    "Appliquer les propriétés fondamentales : linéarité, relation de Chasles, positivité.",
+    "Maîtriser la technique de l'intégration par parties (IPP).",
+    "Calculer des aires de domaines plans délimités par des courbes et des volumes de solides de révolution."
+  ],
+  "prerequis": [
+    "Notion de dérivée et calcul de dérivées usuelles.",
+    "Calcul de primitives des fonctions usuelles.",
+    "Continuité d'une fonction sur un intervalle."
+  ],
+  "sections": [
+    {
+      "titre": "1. Primitives et intégrale d'une fonction continue",
+      "explication_complete": [
+        "Soit $f$ une fonction continue sur un intervalle $I$ et soit $a$ un réel de $I$. La fonction $F$ définie sur $I$ par $F(x) = \bigintssss_a^x f(t) dt$ est l'unique primitive de $f$ sur $I$ qui s'annule en $a$.",
+        "Cette relation fait le lien fondamental entre le calcul différentiel et le calcul intégral. Pour toute fonction $f$ continue sur $[a, b]$ et toute primitive $F$ de $f$ sur cet intervalle, l'intégrale de $a$ à $b$ de $f(t) dt$ est égale à $F(b) - F(a)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Théorème fondamental de l'analyse",
+          "contenu": "Soit $f$ une fonction continue sur un intervalle $[a, b]$ et $F$ une primitive quelconque de $f$ sur $[a, b]$. Alors : $$\\int_a^b f(t) dt = [F(t)]_a^b = F(b) - F(a)$$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Calcul d'une intégrale par recherche de primitive",
+          "contenu": "Pour calculer l'intégrale d'une fonction sur un segment, on cherche d'abord une primitive de cette fonction en s'aidant du tableau des dérivées usuelles, puis on évalue la variation de cette primitive entre les bornes supérieure et inférieure."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul simple avec la fonction exponentielle",
+          "contenu": "Calculons l'intégrale $I = \\int_0^{\\ln(2)} e^{2t} dt$.",
+          "conclusion": "Une primitive de $t \\mapsto e^{2t}$ est $t \\mapsto \\frac{1}{2}e^{2t}$. Ainsi, $I = \\left[ \\frac{1}{2}e^{2t} \\right]_0^{\\ln(2)} = \\frac{1}{2}e^{2\\ln(2)} - \\frac{1}{2}e^{0} = \\frac{1}{2}(4) - \\frac{1}{2}(1) = \\frac{3}{2}$."
+        }
+      ],
+      "formules": [
+        "\\int_a^b f(t) dt = F(b) - F(a)",
+        "\\int_a^b (\\alpha f(t) + \\beta g(t)) dt = \\alpha \\int_a^b f(t) dt + \\beta \\int_a^b g(t) dt"
+      ]
+    },
+    {
+      "titre": "2. Propriétés fondamentales de l'intégrale",
+      "explication_complete": [
+        "Les propriétés algébriques et topologiques de l'intégrale permettent de simplifier grandement le calcul sur des domaines complexes ou par morceaux.",
+        "La relation de Chasles permet de couper l'intervalle d'intégration en plusieurs sous-intervalles, ce qui est particulièrement utile pour l'étude des fonctions définies par morceaux ou en valeur absolue.",
+        "La positivité et l'inégalité de la moyenne permettent d'encadrer des intégrales complexes sans nécessairement pouvoir expliciter une primitive."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Relation de Chasles",
+          "contenu": "Pour tous réels $a, b, c$ d'un intervalle $I$ et pour toute fonction $f$ continue sur $I$ : $$\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt$$"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Inversion des bornes",
+          "contenu": "Permuter les bornes d'intégration change le signe de l'intégrale : $\\int_b^a f(t) dt = -\\int_a^b f(t) dt$. En particulier, $\\int_a^a f(t) dt = 0$."
+        }
+      ],
+      "formules": [
+        "\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt",
+        "\\text{Si } f \\ge 0 \\text{ sur } [a, b], \\text{ alors } \\int_a^b f(t) dt \\ge 0"
+      ]
+    },
+    {
+      "titre": "3. Intégration par parties (IPP)",
+      "explication_complete": [
+        "L'intégration par parties est la méthode dérivée de la formule de dérivation d'un produit de fonctions. Elle s'applique lorsque l'intégrale à calculer se présente sous la forme du produit d'une fonction et de la dérivée d'une autre.",
+        "Soit $u$ et $v$ deux fonctions dérivables sur un intervalle $[a, b]$, dont les dérivées $u'$ and $v'$ sont continues sur $[a, b]$. La formule fondamentale s'écrit à partir de la règle de dérivation $(uv)' = u'v + uv'$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule d'intégration par parties",
+          "contenu": "$$\\int_a^b u(t)v'(t) dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t) dt$$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Choix de u et v'",
+          "contenu": "Pour calculer $\\int P(x)e^{x}dx$, on pose généralement $u(x) = P(x)$ (polynôme à dériver pour abaisser son degré) et $v'(x) = e^x$. Pour les fonctions logarithmes ou trigonométriques inverses, on pose $u(x) = \\ln(x)$. "
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de $\\int_0^1 x e^x dx$",
+          "contenu": "On pose $u(x) = x$ d'où $u'(x) = 1$, et $v'(x) = e^x$ d'où $v(x) = e^x$.",
+          "conclusion": "$\\int_0^1 x e^x dx = [x e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx = (1 \\cdot e^1 - 0) - [e^x]_0^1 = e - (e - 1) = 1$."
+        }
+      ],
+      "formules": [
+        "\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v"
+      ]
+    },
+    {
+      "titre": "4. Calcul d'aires et de volumes de révolution",
+      "explication_complete": [
+        "Géométriquement, si $f$ est une fonction continue et positive sur $[a, b]$, l'intégrale $\\int_a^b f(x) dx$ représente l'aire, exprimée en unités d'aire (u.a.), du domaine délimité par la courbe représentative de $f$, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$.",
+        "Pour le calcul de l'aire entre deux courbes de fonctions $f$ et $g$ telles que $f \\ge g$ sur $[a, b]$, on intègre la différence $f - g$. Le volume d'un solide engendré par la rotation de la courbe autour de l'axe des abscisses s'obtient par la formule $\\pi \\int_a^b [f(x)]^2 dx$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Aire entre deux courbes",
+          "contenu": "L'aire du domaine compris entre les courbes de $f$ et $g$ ($f \\ge g$) et les droites $x=a$ et $x=b$ est donnée par : $$\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx \\text{ (en u.a.)}$$"
+        }
+      ],
+      "formules": [
+        "\\mathcal{A} = \\int_a^b |f(x) - g(x)| dx",
+        "\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul direct de primitives et intégrales usuelles",
+      "enonce": "Calculer les intégrales suivantes : $A = \\int_1^e \\frac{\\ln(x)}{x} dx$ et $B = \\int_0^{\\frac{\\pi}{2}} \\sin(2x) dx$.",
+      "corrige_etapes": [
+        "Pour l'intégrale A, on remarque que la fonction à intégrer est de la forme $u'u$ avec $u(x) = \\ln(x)$ et $u'(x) = \\frac{1}{x}$.",
+        "Une primitive de $\\frac{\\ln(x)}{x}$ est donc $\\frac{1}{2}(\\ln(x))^2$.",
+        "On évalue entre 1 et $e$ : $A = \\left[ \\frac{1}{2}(\\ln(x))^2 \\right]_1^e = \\frac{1}{2}(\\ln(e))^2 - \\frac{1}{2}(\\ln(1))^2 = \\frac{1}{2}(1)^2 - 0 = \\frac{1}{2}$.",
+        "Pour l'intégrale B, une primitive de $\\sin(2x)$ est $-\\frac{1}{2}\\cos(2x)$.",
+        "On évalue entre $0$ et $\\frac{\\pi}{2}$ : $B = \\left[ -\\frac{1}{2}\\cos(2x) \\right]_0^{\\frac{\\pi}{2}} = -\\frac{1}{2}\\cos(\\pi) - \\left(-\\frac{1}{2}\\cos(0)\\right) = -\\frac{1}{2}(-1) + \\frac{1}{2}(1) = 1$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Utilisation de l'intégration par parties",
+      "enonce": "Soit $I = \\int_0^1 (x+1)e^x dx$. Calculer la valeur exacte de $I$ à l'aide d'une intégration par parties.",
+      "corrige_etapes": [
+        "On pose $u(x) = x+1$ et $v'(x) = e^x$.",
+        "On dérive $u$ et on intègre $v'$ : $u'(x) = 1$ et $v(x) = e^x$.",
+        "On applique la formule d'intégration par parties : $I = [(x+1)e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx$.",
+        "On calcule le crochet : $[(x+1)e^x]_0^1 = (1+1)e^1 - (0+1)e^0 = 2e - 1$.",
+        "On calcule la nouvelle intégrale : $\\int_0^1 e^x dx = [e^x]_0^1 = e - 1$.",
+        "On assemble les résultats : $I = 2e - 1 - (e - 1) = e$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Aire d'un domaine plan à Dakar",
+      "enonce": "Dans un marché de Dakar, la forme d'une verrière moderne est modélisée dans un repère orthonormal par les courbes de $f(x) = x^2$ et $g(x) = x+2$ entre leurs points d'intersection. Calculer l'aire de cette verrière en unités d'aire.",
+      "corrige_etapes": [
+        "On détermine les abscisses des points d'intersection des deux courbes en résolvant l'équation $f(x) = g(x)$, soit $x^2 = x + 2 \\iff x^2 - x - 2 = 0$.",
+        "Le discriminant est $\\Delta = (-1)^2 - 4(1)(-2) = 9$, d'où les solutions $x_1 = \\frac{1-3}{2} = -1$ et $x_2 = \\frac{1+3}{2} = 2$.",
+        "Sur l'intervalle $[-1, 2]$, la parabole est en dessous de la droite, donc $g(x) \\ge f(x)$.",
+        "L'aire recherchée est $\\mathcal{A} = \\int_{-1}^2 (x + 2 - x^2) dx$.",
+        "On trouve une primitive : $F(x) = \\frac{1}{2}x^2 + 2x - \\frac{1}{3}x^3$.",
+        "On calcule l'aire : $\\mathcal{A} = F(2) - F(-1) = \\left(2 + 4 - \\frac{8}{3}\\right) - \\left(\\frac{1}{2} - 2 + \\frac{1}{3}\\right) = \\frac{10}{3} - \\left(-\\frac{7}{6}\\right) = \\frac{27}{6} = \\frac{9}{2} = 4{,}5$ u.a."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Repère orthonormal représentant la parabole ouverte vers le haut y=x^2 et la droite y=x+2 se coupant en x=-1 et x=2, avec hachures entre les deux courbes."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Intégrale récurrente et calcul de volume",
+      "enonce": "On considère la fonction $f(x) = \\sqrt{x}e^x$ sur l'intervalle $[0, 1]$. Déterminer le volume du solide engendré par la rotation de la courbe de $f$ autour de l'axe des abscisses sur $[0, 1]$.",
+      "corrige_etapes": [
+        "La formule du volume de révolution est $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$.",
+        "Ici, $[f(x)]^2 = (\\sqrt{x}e^x)^2 = x e^{2x}$.",
+        "On calcule l'intégrale par IPP en posant $u(x) = x$ et $v'(x) = e^{2x}$, d'où $u'(x) = 1$ et $v(x) = \\frac{1}{2}e^{2x}$.",
+        "$\\int_0^1 x e^{2x} dx = \\left[ \\frac{1}{2}x e^{2x} \\right]_0^1 - \\int_0^1 \\frac{1}{2}e^{2x} dx = \\frac{1}{2}e^2 - \\left[ \\frac{1}{4}e^{2x} \\right]_0^1$",
+        "= $\\frac{1}{2}e^2 - \\left( \\frac{1}{4}e^2 - \\frac{1}{4} \\right) = \\frac{1}{4}e^2 + \\frac{1}{4}$.",
+        "Le volume final est donc $\\mathcal{V} = \\pi \\left( \\frac{1}{4}e^2 + \\frac{1}{4} \\right) = \\frac{\\pi}{4}(e^2 + 1)$ u.v."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la valeur de $\\int_0^1 3x^2 dx$ ?",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une primitive de $3x^2$ est $x^3$. Evaluée entre 0 et 1, on obtient $1^3 - 0^3 = 1$."
+    },
+    {
+      "question": "Que vaut $\\int_a^b f(t) dt + \\int_b^c f(t) dt$ ?",
+      "options": [
+        "\\int_c^a f(t) dt",
+        "\\int_a^c f(t) dt",
+        "0",
+        "2 \\int_a^c f(t) dt"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est la relation de Chasles fondamentale : l'intégrale de a à c est la somme des intégrales de a à b et de b à c."
+    },
+    {
+      "question": "Si $f$ est une fonction impaire continue sur $[-a, a]$, que vaut $\\int_{-a}^a f(t) dt$ ?",
+      "options": [
+        "2 \\int_0^a f(t) dt",
+        "0",
+        "\\int_0^a f(t) dt",
+        "a^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aire sous la courbe d'une fonction impaire entre -a et a s'annule par symétrie par rapport à l'origine."
+    },
+    {
+      "question": "Quelle formule correspond à l'intégration par parties ?",
+      "options": [
+        "\\int uv' = uv - \\int u'v",
+        "\\int uv' = uv + \\int u'v",
+        "\\int uv' = u'v' - \\int uv",
+        "\\int uv' = [uv]' - \\int u'v'"
+      ],
+      "correctIndex": 0,
+      "explanation": "La formule exacte est $\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$."
+    },
+    {
+      "question": "Quel est le résultat de $\\int_1^e \\frac{1}{t} dt$ ?",
+      "options": [
+        "0",
+        "e",
+        "1",
+        "\\ln(e) - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une primitive de $\\frac{1}{t}$ est $\\ln(t)$. $\\ln(e) - \\ln(1) = 1 - 0 = 1$."
+    },
+    {
+      "question": "Comment calcule-t-on l'aire entre deux courbes $f$ et $g$ avec $f \\ge g$ sur $[a, b]$ ?",
+      "options": [
+        "\\int_a^b f(t)g(t) dt",
+        "\\int_a^b (f(t) + g(t)) dt",
+        "\\int_a^b (f(t) - g(t)) dt",
+        "\\left| \\int_a^b f(t) dt \\right|"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'aire est l'intégrale de la différence de la fonction supérieure moins la fonction inférieure."
+    }
+  ],
+  "fiche_memo": [
+    "Théorème fondamental : $\\int_a^b f(t) dt = F(b) - F(a)$ où $F$ est une primitive de $f$.",
+    "Linéarité : $\\int_a^b (\\alpha f + \\beta g) = \\alpha \\int_a^b f + \\beta \\int_a^b g$.",
+    "Relation de Chasles : $\\int_a^b f = \\int_a^c f + \\int_c^b f$.",
+    "Intégration par parties : $\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v$.",
+    "Inversion des bornes : $\\int_b^a f = - \\int_a^b f$.",
+    "Aire d'un domaine : $\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx$ en unités d'aire.",
+    "Volume de révolution : $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$."
+  ],
+  "lexique": [
+    {
+      "terme": "Primitive",
+      "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
+    },
+    {
+      "terme": "Intégrale définie",
+      "definition": "Nombre réel représentant l'aire algébrique sous la courbe d'une fonction entre deux bornes."
+    },
+    {
+      "terme": "Intégration par parties",
+      "definition": "Méthode de calcul d'intégrale découlant de la règle de dérivation d'un produit de fonctions."
+    },
+    {
+      "terme": "Relation de Chasles",
+      "definition": "Propriété permettant de décomposer une intégrale en la somme de deux intégrales sur des sous-intervalles contigus."
+    },
+    {
+      "terme": "Volume de révolution",
+      "definition": "Volume généré par la rotation d'une surface plane autour d'un axe de l'espace."
+    },
+    {
+      "terme": "Unités d'aire",
+      "definition": "Mesure de surface relative à l'aire du rectangle unitaire formé par les vecteurs de base du repère."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Analyse",
+  "resume_court": "Etude approfondie du calcul intégral : lien avec les primitives, propriétés algébriques (linéarité, Chasles), méthode d'intégration par parties et applications géométriques aux aires et volumes."
+}

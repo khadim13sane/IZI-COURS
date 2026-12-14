@@ -1,0 +1,235 @@
+{
+  "id": "tle-hist-03-chine-1945-1990",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 3,
+  "titre_chapitre": "La Chine de 1945 aux années 1990",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Retracer la guerre civile chinoise (1945-1949) et la proclamation de la République populaire de Chine",
+    "Analyser les grands tournants maoïstes (Grand Bond en avant, Révolution culturelle)",
+    "Expliquer l'ouverture économique de Deng Xiaoping et ses limites politiques"
+  ],
+  "prerequis": [
+    "La Seconde Guerre mondiale et ses consequences en Asie",
+    "La genese du bloc communiste et la bipolarisation de la guerre froide",
+    "Le concept de decolonisation et d'emergence du Tiers-Monde"
+  ],
+  "sections": [
+    {
+      "titre": "1. L'ere maoiste et la construction du socialisme (1949-1976)",
+      "explication_complete": [
+        "A l'issue de la Seconde Guerre mondiale, la Chine plonge dans une guerre civile meurtriere entre les nationalistes du Guomindang diriges par Chiang Kai-shek et les communistes du Parti communiste chinois (PCC) menes par Mao Zedong. Malgre le soutien financier et materiel des Etats-Unis au Guomindang, le PCC beneficie d'un ancrage paysan profond et d'une organisation militaire redoutable basee sur la guerilla. La defaite des nationalistes se solde par leur repli sur l'ile de Taouan en decembre 1949.",
+        "Le 1er octobre 1949, Mao Zedong proclame a Pekin la naissance de la Republique populaire de Chine (RPC). Cet evenement majeur bouleverse l'equilibre geopolitique mondial, elargissant considerablement le bloc socialiste. Sur le plan interieur, les premieres annees sont marquees par des reformes structurelles profondes : la loi sur la reforme agraire de 1950 redistribue les terres des riches proprietaires aux paysans pauvres, brisant l'ancien systeme feodal. Sur le plan exterieur, la Chine s'aligne d'abord sur l'URSS par le traite d'amitie de 1950, avant de s'engager dans la guerre de Coree.",
+        "Devant la lenteur de l'industrialisation, Mao Zedong lance en 1958 le Grand Bond en avant. Cette politique de mobilisation ideologique et humaine vise a depasser rapidement les puissances occidentales en combinant collectivisation agricole acceleree (creation des communes populaires) et production industrielle decentralisee dans les campagnes. C'est un desastre economique total combine a des conditions climatiques defavorables, provoquant la plus grande famine de l'histoire humaine et des dizaines de millions de morts. Cet echec cuisant entraine un retrait temporaire de Mao au profit de pragmatiques comme Liu Shaoqi et Deng Xiaoping.",
+        "Pour retablir son pouvoir absolu et eliminer toute derive bourgeoise ou revisionniste au sein du parti, Mao declenche en 1966 la Grande Revolution culturelle proletarienne. Il s'appuie sur la jeunesse radicalisee, les Gardes rouges, pour purger l'appareil d'Etat et les intellectuels. Le pays sombre dans le chaos politique, la violence de masse et la paralyse economique et educative pendant une decennie, jusqu'a la mort de Mao Zedong en septembre 1976."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La doctrine de la Nouvelle Democratie",
+          "contenu": "Avant d'instaurer le socialisme pur, Mao Zedong theorise une etape de transition appelee la Nouvelle Democratie (1949-1953), associant la classe ouvriere, la paysannerie, la petite bourgeoisie et la bourgeoisie nationale sous la direction du PCC."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le bilan humain du Grand Bond en avant",
+          "contenu": "Ne pas confondre les difficultes conjoncturelles et la mauvaise gestion ideologique. Le Grand Bond en avant a entraine une famine generalisee evaluee entre 30 et 45 millions de morts entre 1958 et 1962."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Methode de dissertation historique : Analyser le basculement geostrategique de 1949",
+          "contenu": "Problematisation : Dans quelle mesure la proclamation de la Republique populaire de Chine en 1949 reconfigure-t-elle les equilibres de la guerre froide ? Plan type : 1. L'achevement victorieux de la longue marche du communisme chinois. 2. L'extension du bloc de l'Est en Asie et la rupture sino-sovietique latente. 3. L'emergence d'un pole autonome contestataire de l'hegemonie des deux superpuissances."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Le tournant de Deng Xiaoping et l'ouverture economique (des 1978)",
+      "explication_complete": [
+        "A la mort de Mao et l'eviction de la Bande des Quatre, Deng Xiaoping s'impose progressivement comme l'homme fort du regime a partir de decembre 1978 lors du IIIe Plenum du XIe Comite central du PCC. Il abandonne l'ideologie de la lutte des classes permanente pour retablir le pragmatisme economique, resume par sa formule celebre : 'Peu importe que le chat soit blanc ou noir, pourvu qu'il attrape les souris'.",
+        "Deng Xiaoping lance le programme des Quatre Modernisations (agriculture, industrie, science et technologie, defense nationale). Dans les campagnes, le systeme des communes populaires est demantele au profit de la responsabilite familiale, permettant aux paysans de vendre leurs excedents sur le marche libre. Dans les villes, l'economie est decentralisee.",
+        "Pour attirer les capitaux et les technologies occidentales, la Chine etablit a partir de 1980 des Zones economiques speciales (ZES) sur le littoral (Shenzhen, Zhuhai, Xiamen, Shantou). Ces enclaves beneficiaient d'exonerations fiscales et de souplesse reglementaire. Ce modele marque la naissance du 'socialisme de marche', associant capitalisme d'Etat et direction politique monopolistique du PCC."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment etudier l'impact des ZES en dissertation",
+          "contenu": "Il faut toujour relier l'implantation des ZES littorales a la volonte de creer un effet d'entrainement vers l'interieur du pays, tout en analysant les inegalites spatiales croissantes engendrees entre le littoral develloppe et l'interieur rural."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Le socialisme de marche",
+          "contenu": "Le socialisme de marche se definit par la coexistence d'un secteur prive dynamique et d'entreprises publiques strategiques, l'ensemble restant sous le controle politique absolu du Parti communiste chinois."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les limites du systeme : contradictions politiques et deﬁs contemporains",
+      "explication_complete": [
+        "Si l'ouverture economique engendre une croissance spectaculaire et sort des centaines de millions de Chinois de la pauvrete, elle revele des contradictions politiques profondes. L'enrichissement rapide favorise l'emergence d'inegalites sociales siderables et la corruption generalisee au sein des cadres du parti, trahissant les ideaux egalitaires du maoisme originel.",
+        "Sur le plan politique, l'aspiration a la democratisation est severement reprimee. Le printemps de Pekin en avril-mai 1989, anime par des etudiants sur la place Tiananmen demandant des reformes politiques et la fin de la corruption, se solde par un massacre militaire le 4 juin 1989. Cet evenement montre la determination du PCC a separer strictement liberalisation economique et ouverture politique.",
+        "A la fin des annees 1990, la Chine s'affirme desormais comme une puissance montante incontournable, prete a integrer l'Organisation mondiale du commerce (OMC) et a peser durablement sur les relations internationales, tout en maintenant un regime autoritaire verrouille."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le paradoxe chinois post-1978",
+          "contenu": "Ne jamais presenter la Chine de Deng Xiaoping comme une democratie liberale. La reforme est strictement economique ; le monolitisme politique du Parti communiste demeure intransigeant."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Etude de cas : La repression de Tiananmen (1989)",
+          "contenu": "Enonce : Expliquez la signification historique des evenements de Tiananmen. Corrige : Ils marquent la rupture definitive entre les aspirations democratiques de la jeunesse urbaine et le statu quo autoritaire du PCC. Ils demontrent que le socialisme de marche exclut toute transition vers le pluralisme politique."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Chronologie et etapes clefs de la Chine contemporaine",
+      "enonce": "Classez par ordre chronologique les evenements suivants en precisant l'annee exacte de leur survenance : le debut du Grand Bond en avant, la proclamation de la Republique populaire de Chine, le lancement des Zones economiques speciales, le debut de la Revolution culturelle.",
+      "corrige_etapes": [
+        "1er octobre 1949 : Proclamation de la Republique populaire de Chine par Mao Zedong a Pekin.",
+        "1958 : Lancement du Grand Bond en avant visant la collectivisation integrale et l'industrialisation acceleree.",
+        "1966 : Declenchement de la Grande Revolution culturelle proletarienne par les Gardes rouges.",
+        "1980 : Creation des premieres Zones economiques speciales (ZES) marquant le tournant de l'ouverture sous Deng Xiaoping."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse comparee de l'ere maoiste et de l'ere dengiste",
+      "enonce": "Redigez un paragraphe argumente comparant la politique economique de Mao Zedong (1949-1976) et celle de Deng Xiaoping (d'es 1978) en mettant en evidence la rupture ideologique.",
+      "corrige_etapes": [
+        "Identifier la primaute de l'ideologie et de la lutte des classes sous Mao Zedong (priorite au volontarisme politique et aux collectivisations forcees comme lors du Grand Bond en avant).",
+        "Mettre en valeur le pragmatisme et le realisme economique sous Deng Xiaoping (abandon du dogmatisme, introduction du marche et des incitations financieres).",
+        "Conclure sur le passage d'une economie autarcique et collectivisee a un socialisme de marche integre dans le commerce mondial."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : De Mao a Deng, rupture ou continuite ?",
+      "enonce": "Traitez le sujet suivant dans le cadre d'un entrainement aux epreuves du Baccalaureat au Senegal : 'La politique de la Chine de 1949 aux annees 1990 : rupture ou continuite ?'",
+      "corrige_etapes": [
+        "Introduction : Definir le cadre spatio-temporel, poser la problematique sur le double visage de la Chine (revolutionnaire sous Mao, mercantile sous Deng) et annoncer le plan.",
+        "Partie 1 : La rupture de l'ouverture economique de Deng Xiaoping par rapport aux echecs et aux dogmes de l'ere maoiste (fin des famines, ZES, capitalisme d'Etat).",
+        "Partie 2 : La profonde continuite politique fondee sur le monopole absolu du pouvoir par le Parti communiste chinois et le rejet du liberalisme politique (repression de Tiananmen en 1989).",
+        "Conclusion : Bilan synthetique montrant que la Chine change de paradigme economique tout en preservant son ossature autoritaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Cartographie geographique des ZES chinoises",
+      "enonce": "Localisez les principales zones geographiques de l'industrialisation chinoise des annees 1980 et expliquez pourquoi le littoral a ete choisi en priorite par rapport aux provinces de l'interieur.",
+      "corrige_etapes": [
+        "Identifier l'implantation des premieres ZES sur la cote sud-est (Shenzhen pres de Hong Kong, Zhuhai, Xiamen, Shantou).",
+        "Expliquer l'interet strategique du littoral : proximite des dragons asiatiques (Hong Kong, Taiwan), facilites de transport maritime international et connexion immediate avec les marches mondiaux.",
+        "Souligner que cela cree une dichotomie spatiale entre un littoral developpe et un interieur rural en retard."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte simplifiee de la Chine montrant l'emplacement des cotes orientales avec les symboles localisant les quatre premieres Zones economiques speciales (ZES) face a la mer de Chine."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle annee la Republique populaire de Chine a-t-elle ete proclamee ?",
+      "options": [
+        "1945",
+        "1949",
+        "1958",
+        "1978"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Republique populaire de Chine a ete proclamee le 1er octobre 1949 par Mao Zedong a Pekin apres la victoire des communistes sur le Guomindang."
+    },
+    {
+      "question": "Quel evenement economique desastreux a ete lance par Mao Zedong en 1958 ?",
+      "options": [
+        "La Revolution culturelle",
+        "Les Quatre Modernisations",
+        "Le Grand Bond en avant",
+        "Le plan Marshall"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Grand Bond en avant (1958-1962) fut une politique de mobilisation ideologique et agraire qui entraina une famine catastrophique."
+    },
+    {
+      "question": "Quel dirigeant chinois est l'artisan du tournant de l'ouverture economique et du 'socialisme de marche' ?",
+      "options": [
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Mao Zedong",
+        "Deng Xiaoping"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deng Xiaoping lance les reformes economiques et l'ouverture de la Chine a partir du IIIe Plenum de 1978."
+    },
+    {
+      "question": "Que designent les ZES creees des 1980 en Chine ?",
+      "options": [
+        "Des Zones d'Education Specialisee",
+        "Des Zones Economiques Speciales",
+        "Des Zones d'Exclusion Sanitaire",
+        "Des Zones d'Expansion Syndicale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ZES sont des enclaves littorales dotees d'avantages fiscaux pour attirer les investissements etrangers."
+    },
+    {
+      "question": "Comment se solde le mouvement etudiant de la place Tiananmen en juin 1989 ?",
+      "options": [
+        "Par une reforme constitutionnelle democratique",
+        "Par la demission du Parti communiste",
+        "Par une repression militaire sanglante",
+        "Par l'exil des dirigeants du PCC"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le mouvement de la place Tiananmen est maté par l'armee le 4 juin 1989, confirmant le refus de toute liberalisation politique par le regime."
+    }
+  ],
+  "fiche_memo": [
+    "1er octobre 1949 : Proclamation de la Republique populaire de Chine par Mao Zedong.",
+    "1958-1962 : Le Grand Bond en avant et son bilan humain dramatique (famine generalisee).",
+    "1966-1976 : La Revolution culturelle proletarienne et la domination des Gardes rouges.",
+    "Decembre 1978 : Tournant historique du IIIe Plenum du PCC sous l'impulsion de Deng Xiaoping.",
+    "1980 : Creation des premieres Zones economiques speciales (ZES) sur le littoral chinois.",
+    "4 juin 1989 : Repression sanglante du mouvement democratique de la place Tiananmen a Pekin."
+  ],
+  "lexique": [
+    {
+      "terme": "Commune populaire",
+      "definition": "Unite administrative et de production agricole de base creee pendant le Grand Bond en avant en Chine, regroupant des dizaines de milliers de paysans sous regime collectivise."
+    },
+    {
+      "terme": "Gardes rouges",
+      "definition": "Organisations de jeunes lyceens et etudiants radicalises charges par Mao Zedong de traquer les contre-revolutionnaires durant la Revolution culturelle."
+    },
+    {
+      "terme": "Quatre Modernisations",
+      "definition": "Programme de reformes lance par Deng Xiaoping visant a moderniser l'agriculture, l'industrie, la science et la technologie ainsi que la defense nationale."
+    },
+    {
+      "terme": "Socialisme de marche",
+      "definition": "Modele economique hybride associant des elements du capitalisme (marche libre, propriete privee, investissements etrangers) et la direction politique exclusive d'un etat communiste."
+    },
+    {
+      "terme": "Zone economique speciale (ZES)",
+      "definition": "Territoire littoral dote d'un statut juridique et fiscal liberalise pour attirer les capitaux et les technologies des firmes multinationales etrangeres."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la trajectoire de la Chine de 1945 aux annees 1990, de l'avenement du regime maoiste et de ses ruptures dramatiques jusqu'au virage du socialisme de marche initie par Deng Xiaoping."
+}

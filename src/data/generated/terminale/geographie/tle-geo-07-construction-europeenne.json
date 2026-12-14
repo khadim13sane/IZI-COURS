@@ -1,0 +1,232 @@
+{
+  "id": "tle-geo-07-construction-europeenne",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La construction européenne : réalités et perspectives",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Retracer les grandes etapes d'approfondissement (CECA, CEE, Acte unique, Maastricht, Euro) et d'elargissement",
+    "Expliquer les principes du marche unique, de l'espace Schengen et de la zone euro",
+    "Analyser les crises et defis de l'UE (Brexit, inegalites Est/Ouest, souverainete)"
+  ],
+  "prerequis": [
+    "Connaissance generale de la situation geographique et economique de l'Europe",
+    "Notions de base sur la mondialisation et les zones d'integration regionale"
+  ],
+  "sections": [
+    {
+      "titre": "1. La dynamique de l'integration : entre approfondissement et elargissements successifs",
+      "explication_complete": [
+        "La construction europeenne debute au lendemain de la Seconde Guerre mondiale par la volonte de pacifier un continent devaste et d'eviter de nouveaux conflits franco-allemands. En 1951, le traite de Paris cree la Communaute europeenne du charbon et de l'acier (CECA), associant six Etats : la France, la Republique federale d'Allemagne, l'Italie et les trois pays du Benelux. Cette approche sectorielle, theorisee par Jean Monnet et Robert Schuman, constitue le premier pas d'un engrenage federaliste.",
+        "En 1957, le traite de Rome institue la Communaute economique europeenne (CEE) et l'Euratom. L'objectif est d'etablir un marche commun fonde sur la libre circulation des marchandises, des services, des capitaux et des personnes. Progressivement, le champ de l'integration s'elargit. L'Acte unique europeen (1986) fixe l'echeance du grand marche interieur et renforce les pouvoirs du Parlement europeen. Le traite de Maastricht (1992) marque une rupture historique en transformant la CEE en Union europeenne (UE). Il installe l'union economique et monetaire (UEM), institue la citoyennete europeenne et fonde les bases d'une politique etrangere et de securite commune (PESC).",
+        "Parallelement a cet approfondissement institutionnel, l'UE connait des elargissements successifs qui transforment sa geographie. Passes de 6 membres fondateurs a 9 avec l'entree du Royaume-Uni, de l'Irlande et du Danemark (1973), puis de la Grece (1981), de l'Espagne et du Portugal (1986), l'UE integre l'Autriche, la Finlande et la Suede en 1995. Le tournant majeur intervient en 2004 avec l'elargissement a l'Est, qui accueille dix nouveaux pays ex-communistes, suivi par la Roumanie et la Bulgarie (2007), et la Croatie (2013). Aujourd'hui forte de 27 etats membres, l'Union fait face a des defis d'assimilation et de cohabitation territoriale accrus."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La double dynamique de l'UE",
+          "contenu": "La construction europeenne repose sur un equilibre delicat et permanent entre l'elargissement (l'integration de nouveaux membres) et l'approfondissement (le renforcement des competences et des institutions supranationales)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Chronologie cle des traites fondateurs",
+          "contenu": "1951 : CECA (trait de Paris). 1957 : CEE (traite de Rome). 1992 : Union Europeenne (traite de Maastricht). 2002 : Mise en circulation des billets et pieces en Euro.",
+          "conclusion": "Chaque traite majeur a supprime des entraves aux souverainetes nationales au profit de politiques communes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Realites et mecanismes du grand marche et des espaces de cooperation",
+      "explication_complete": [
+        "Le marche unique europeen constitue l'ossature economique de l'Union. Il garantit les quatre libertes fondamentales : libre circulation des marchandises (absence de droits de douane interieurs et d'obstacles non tarifaires), libre circulation des personnes (renforcee par la citoyennete europeenne), libre prestation des services et libre circulation des capitaux. Pour soutenir ces echanges, la creation de la zone euro en 1999 (et l'introduction physique de la monnaie en 2002) dote une grande partie des Etats membres d'une monnaie unique geree par la Banque centrale europeenne (BCE). La suppression des frontieres interieures est quant a elle materialisee par l'espace Schengen, cree en 1985 et integre au cadre de l'UE, qui permet la libre circulation des personnes sans controle systematique aux frontieres interieures pour plus de 400 millions de citoyens.",
+        "Cependant, cette integration poussee n'est pas homogene. Des politiques de solidarite financiere et structurelle, appelees politiques de cohesion (fonds structurels comme le FEDER ou le FSE), sont deploiees pour reduire les disparites de developpement entre les regions riches et les regions peripheriques ou en reconversion industrielle. Malgre ces mecanismes correcteurs, la repartition inegale des richesses et des investissements accentue la fracture economique entre le Nord et l'Est, ou entre le centre dynamique (la « banane bleue ») et les peripheries mediterraneennes et orientales."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une carte geographique de l'UE",
+          "contenu": "Pour une dissertation ou un commentaire de carte en geographie, il faut toujours reperer le coeur economique (la dorsale europeenne ou 'banane bleue'), les pays de la zone euro vs hors zone euro, et les marges geographiques (pays baltes, Europe danubienne et balkanique)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Espace Schengen et Union Europeenne",
+          "contenu": "L'espace Schengen inclut des pays non membres de l'UE (comme la Suisse, la Norvege, l'Islande) et exclut des pays membres de l'UE (comme l'Irlande ou, par le passe, le Royaume-Uni).",
+          "conclusion": "Les limites territoriales de l'UE, de la zone euro et de l'espace Schengen se superposent partiellement sans se confondre."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Crises et defis contemporains de l'Union europeenne",
+      "explication_complete": [
+        "L'Union europeenne traverse depuis le debut du XXIe siecle une succession de crises structurelles et conjoncturelles qui interrogent sa perennite. La crise financiere de 2008, muable en crise des dettes souveraines (notamment en Grece et dans les pays du Sud), a mis en lumiere les limites d'une union monetaire deconnectee d'une veritable union budgetaire et fiscale. Par la suite, la crise migratoire de 2015 a exacerbe les tensions entre les Etats sur la gestion des frontieres exterieures et le principe de solidarite dans l'accueil des demandeurs d'asile.",
+        "L'evenement le plus disruptive reste toutefois le Brexit : formalise en 2020 apres le referendum britannique de 2016, il constitue le premier elargissement a l'envers de l'histoire communautaire, rappelant que l'appartenance a l'UE n'est pas irreversible. Sur le plan geopolitique, l'UE fait face a la montee des tentations nationalistes et eurosceptiques en son sein, ainsi qu'aux pressions exterieures (guerre en Ukraine, dependance energetique, rivalites entre les puissances americaine et chinoise). Le defi majeur de l'UE demeure sa capacite a affirmer une veritable souverainete europeenne, capable de defendre ses interesses strategiques dans un monde multipolaire marque par l'instabilite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'euroscepticisme",
+          "contenu": "Courant politique et d'opinion qui critique le processus d'integration europeenne, denonce le deficit democratique des institutions communautaires et prone un retour accru aux souverainetes nationales."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Chronologie et etapes clefs de l'integration",
+      "enonce": "Classez par ordre chronologique les evenements suivants de la construction europeenne : Traite de Maastricht, Creation de la CECA, Elargissement a l'Est (10 nouveaux membres), Traite de Rome, Creation de l'espace Schengen.",
+      "corrige_etapes": [
+        "1. Creation de la CECA (1951)",
+        "2. Traite de Rome instituant la CEE (1957)",
+        "3. Signature de l'accord de Schengen (1985)",
+        "4. Traite de Maastricht fondant l'UE (1992)",
+        "5. Elargissement majeur a l'Est (2004)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les paradoxes de l'elargissement a l'Est",
+      "enonce": "Redigez un paragraphe argumente montrant comment l'integration des pays d'Europe centrale et orientale (PECO) en 2004 a a la fois renforce la puissance geopolitique de l'UE et accentue ses desequilibres internes.",
+      "corrige_etapes": [
+        "Introduction : Definir l'elargissement de 2004 comme le plus vaste de l'histoire de l'UE.",
+        "Argument 1 : L'elargissement renforce le poids demographique et economique global de l'UE et elargit la zone de stabilite democratique face aux soubresauts post-sovietiques.",
+        "Argument 2 : Il revele des inegalites de developpement criantes (PIB par habitant inferieur a la moyenne europeenne) et pese lourdement sur les finances communautaires via les fonds structurels.",
+        "Conclusion : Resumer le dilemme entre elargissement geographique et approfondissement politique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie : L'Union europeenne face aux defis de la mondialisation",
+      "enonce": "Dans le cadre d'un sujet de type baccalaureat, traitez la problematique suivante : Dans quelle mesure l'Union europeenne parvient-elle a s'imposer comme un pole majeur de la puissance mondiale malgre ses crises internes et les defis exterieurs ?",
+      "corrige_etapes": [
+        "1. Definition des termes du sujet : UE comme puissance commerciale et normative mondiale, confrontee a des crises internes (Brexit, inegalites) et externes (geopolitique).",
+        "2. Premier axe : L'UE, une superpuissance economique et commerciale incontestable grace au marche unique et a la monnaie unique.",
+        "3. Deuxieme axe : Les fragilites internes et les divisions politiques qui entravent l'emergence d'une veritable puissance politique et militaire (deficit de souverainete).",
+        "4. Troisieme axe : Les defis exterieurs contemporains (guerre en Ukraine, concurrence USA-Chine) comme catalyseurs d'une prise de conscience strategique europeenne.",
+        "5. Bilan synthetique et ouverture vers les perspectives d'avenir."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema ou carte mentale illustrant les trois cercles concentriques de la puissance europeenne : le marche interieur (centre), l'espace Schengen et la zone euro (cercles intermediaires), et les accords de voisinage et defis exterieurs (peripherie)."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Distinction des zones de cooperation en Europe",
+      "enonce": "Un touriste voyageant de Paris a Varsovie en passant par Londres et Zurich traverse-t-il les memes espaces institutionnels et monetaires ? Justifiez la reponse pour chaque pays.",
+      "corrige_etapes": [
+        "France (Paris) : Membre de l'UE, de la zone euro et de l'espace Schengen.",
+        "Royaume-Uni (Londres) : Hors UE (Brexit), hors zone euro (Livre sterling), hors espace Schengen (controles aux frontieres maintenus).",
+        "Pologne (Varsovie) : Membre de l'UE, hors zone euro (Zloty), membre de l'espace Schengen.",
+        "Suisse (Zurich) : Hors UE, hors zone euro (Franc suisse), membre de l'espace Schengen."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel traite a fondu officiellement l'Union europeenne en 1992 ?",
+      "options": [
+        "Le traite de Rome",
+        "L'Acte unique europeen",
+        "Le traite de Maastricht",
+        "Le traite de Paris"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le traite de Maastricht, signe en 1992, donne naissance a l'Union europeenne et etablit les bases de l'union economique et monetaire."
+    },
+    {
+      "question": "Quel evenement majeur de l'elargissement a eu lieu en 2004 ?",
+      "options": [
+        "L'adhesion du Royaume-Uni",
+        "L'elargissement a dix pays d'Europe centrale et orientale",
+        "L'integration de la Suede et de la Finlande",
+        "Le Brexit"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'elargissement de 2004 a integre dix nouveaux pays, principalement ex-communistes, marquant la reunification pacifique du continent."
+    },
+    {
+      "question": "Qu'est-ce que l'espace Schengen ?",
+      "options": [
+        "Une zone militaire commune",
+        "Un espace de libre circulation des personnes sans controles aux frontieres interieures",
+        "L'organisme de gestion de la monnaie unique",
+        "Le parlement elu de l'UE"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'espace Schengen garantit la libre circulation des citoyens et voyageurs sans verification systematique aux frontieres interieures des pays signataires."
+    },
+    {
+      "question": "Quelle institution gere la politique monetaire de la zone euro ?",
+      "options": [
+        "La Commission europeenne",
+        "Le Fonds monetaire international",
+        "La Banque centrale europeenne",
+        "Le Conseil europeen"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Banque centrale europeenne (BCE), etablie a Francfort, a pour mission principale de maintenir la stabilite des prix dans la zone euro."
+    },
+    {
+      "question": "Quel pays a quitte l'Union europeenne a la suite d'un referendum en 2016 ?",
+      "options": [
+        "La Grece",
+        "Le Danemark",
+        "Le Royaume-Uni",
+        "La Norvege"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Royaume-Uni a vote en faveur du Brexit en juin 2016 et est sorti definitivement des structures de l'UE en janvier 2020."
+    }
+  ],
+  "fiche_memo": [
+    "1951 : Traite de Paris (Creation de la CECA avec 6 pays fondateurs).",
+    "1957 : Traite de Rome (Creation de la CEE et du marche commun).",
+    "1992 : Traite de Maastricht (Acte fondateur de l'Union Europeenne et projet d'euro).",
+    "2004 : Plus grand elargissement de l'histoire de l'UE vers l'Europe de l'Est.",
+    "Marche unique : Fonde sur les quatre libertes (marchandises, services, capitaux, personnes).",
+    "Espace Schengen : Suppression des controles aux frontieres interieures pour plus de 400 millions de personnes.",
+    "Defis actuels : Inegalites territoriales Est/Ouest, montee de l'euroscepticisme et quete d'une souverainete geopolitique."
+  ],
+  "lexique": [
+    {
+      "terme": "Approfondissement",
+      "definition": "Renforcement de l'integration politique, economique et monetaire entre les membres d'une organisation regionale."
+    },
+    {
+      "terme": "Elargissement",
+      "definition": "Processus d'adhesion de nouveaux Etats membres a une organisation supranationale existante."
+    },
+    {
+      "terme": "Marche unique",
+      "definition": "Espace economique sans barrieres douanieres interieures ou reglementaires excessives garantissant les quatre libertes de circulation."
+    },
+    {
+      "terme": "Souverainete europeenne",
+      "definition": "Capacite de l'Union europeenne a agir de maniere autonome sur la scene internationale pour defendre ses valeurs et interets."
+    },
+    {
+      "terme": "Euroscepticisme",
+      "definition": "Courant d'opinion critique vis-a-vis de l'integration europeenne et du transfert de souverainete nationale vers Bruxelles."
+    },
+    {
+      "terme": "Fonds structurels",
+      "definition": "Instruments financiers de l'UE destines a reduire les ecarts de developpement economique et social entre les regions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la construction europeenne a travers son double mouvement d'approfondissement institutionnel et d'elargissements successifs, l'analyse du marche unique et de la zone euro, ainsi que l'examen critique des crises contemporaines et des defis geostrategiques de l'UE."
+}

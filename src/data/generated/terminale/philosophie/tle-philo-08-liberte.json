@@ -1,0 +1,199 @@
+{
+  "id": "tle-philo-08-liberte",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "La liberté",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer licence, libre arbitre et autonomie morale",
+    "Comprendre la critique du libre arbitre par le déterminisme de Spinoza",
+    "Articuler liberté, obéissance à la loi et responsabilité chez Rousseau, Kant et Sartre"
+  ],
+  "prerequis": [
+    "Notion de conscience et d'inconscient",
+    "Notion de morale et de devoir",
+    "Notion de déterminisme et de nature"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le problème du libre arbitre face au déterminisme",
+      "explication_complete": [
+        "L'idée spontanée de la liberté se confond souvent avec le libre arbitre, c'est-à-dire la faculté de choisir sans contrainte et sans cause extérieure, par la seule force de notre volonté. Cette conception commune fait de l'homme un empire au sein d'un empire, capable d'échapper aux lois de la nature.",
+        "Cependant, cette croyance en un libre arbitre absolu se heurte frontalement au principe de causalité et au déterminisme, qu'il soit physique, psychologique ou social. Penseur radical du déterminisme, Spinoza affirme que les hommes se croient libres pour la simple raison qu'ils sont conscients de leurs actions et ignorants des causes qui les déterminent.",
+        "Dès lors, la liberté psychologique immédiate apparaît comme une illusion. Pour penser la liberté véritable, il ne s'agit plus de nier les déterminismes qui pèsent sur l'homme, qu'il s'agisse de son milieu social à Dakar ou de son héritage biologique, mais d'en prendre conscience pour acquérir une autonomie véritable."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition du déterminisme",
+          "contenu": "Le déterminisme est la doctrine philosophique et scientifique selon laquelle tous les événements, y compris les actions humaines, sont nécessités par des causes antérieures."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'illusion de la pierre consciente chez Spinoza",
+          "contenu": "Spinoza prend l'exemple d'une pierre qui, si elle devenait consciente pendant sa chute, croirait qu'elle chute par sa propre volonté. Il en va de même pour l'homme qui confond son désir conscient avec une cause première absolue."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Liberté, obéissance à la loi et responsabilité",
+      "explication_complete": [
+        "Loin de consister en une absence de règles, ce que Rousseau qualifie de simple licence, la liberté politique et morale s'accomplit dans l'obéissance à la loi qu'on s'est prescrite. Dans le Contrat social, Rousseau montre que l'obéissance à la loi que l'on s'est donnée est liberté, tandis que l'obéissance au seul appétit est esclavage.",
+        "Cette perspective est radicalisée par Emmanuel Kant, pour qui l'autonomie morale réside dans la capacité de la volonté à se déterminer par la seule raison, indépendamment des inclinations sensibles. Être libre, c'est agir par devoir, en se conformant à la loi universelle de la morale.",
+        "Enfin, Jean-Paul Sartre renverse le problème en affirmant que l'homme est condamné à être libre. N'ayant pas d'essence préalable, l'existence précède l'essence. L'individu est donc totalement responsable de ses choix et de ses actes, sans pouvoir invoquer ni excuse biologique ni déterminisme social."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser la notion de loi en dissertation",
+          "contenu": "Il faut toujours distinguer la loi contraignante (qui nie la liberté par la force extérieure) de la loi émancipatrice (qui fonde la liberté politique ou morale en éliminant l'arbitraire)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente",
+          "contenu": "Ne pas confondre 'liberté' et 'licence'. La licence est le pouvoir de faire tout ce que l'on veut au mépris d'autrui, ce qui conduit à la tyrannie des plus forts, alors que la liberté est encadrée par le droit."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de texte : Spinoza et l'illusion de la liberté",
+      "enonce": "Expliquez l'extrait suivant de la Lettre à Schuller de Spinoza : 'Les hommes se trompent en ce qu'ils se croient libres ; et cette opinion consiste en cela seul qu'ils sont conscients de leurs actions et ignorants des causes par où ils sont déterminés.'",
+      "corrige_etapes": [
+        "1. Identifier la thèse de l'auteur : la liberté humaine est une illusion fondée sur l'ignorance des causes.",
+        "2. Expliquer la distinction entre conscience et causalité : nous avons conscience de nos désirs, mais nous ignorons ce qui produit ces désirs en nous.",
+        "3. Conclure sur la portée de ce texte : il ne détruit pas l'idée de liberté, mais invite à la redéfinir non comme absence de cause, mais comme compréhension rationnelle de la nécessité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La liberté est-elle compatible avec les déterminismes sociaux ?",
+      "enonce": "Un jeune bachelier issu d'un milieu défavorisé à Thiès affirme que son avenir est entièrement tracé par sa condition économique et que la liberté n'est qu'un vain mot. Discutez cette affirmation à la lumière des doctrines philosophiques étudiées.",
+      "corrige_etapes": [
+        "1. Thèse déterministe : mettre en valeur le poids des structures sociales, de la pauvreté et des déterminismes économiques qui limitent les choix réels.",
+        "2. Thèse existentialiste : opposer la position de Sartre selon laquelle la conscience garde toujours la possibilité de se projeter et de choisir son attitude face aux obstacles.",
+        "3. Synthèse : la liberté n'est pas toute-puissante, elle est situationnelle. Elle commence précisément là où le sujet prend conscience de ses déterminismes pour tenter de les dépasser."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Peut-on dire avec Rousseau que l'obéissance à la loi est liberté ?",
+      "corrige_etapes": [
+        "1. Introduction : amener le sujet en opposant l'idée commune de la liberté comme absence de loi et la thèse paradoxale de Rousseau. Poser la problématique : comment la soumission à une règle peut-elle être l'expression même de l'affranchissement ?",
+        "2. Premier mouvement : montrer que la loi extérieure et arbitraire est une entrave à la liberté naturelle et engendre la servitude.",
+        "3. Second mouvement : analyser la conception rousseauiste du contrat social où la loi est l'expression de la volonté générale, ce qui signifie qu'en obéissant à la loi, le citoyen n'obéit qu'à lui-même.",
+        "4. Troisième mouvement : élargir avec Kant sur l'autonomie morale et l'impératif catégorique.",
+        "5. Conclusion : bilan de la réflexion et réponse définitive au sujet."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Selon Spinoza, pourquoi les hommes se croient-ils libres ?",
+      "options": [
+        "Parce qu'ils possèdent une volonté infinie",
+        "Parce qu'ils sont conscients de leurs actes et ignorants des causes qui les déterminent",
+        "Parce qu'ils vivent dans un État démocratique",
+        "Parce que la morale chrétienne le leur enseigne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spinoza soutient que la conscience de nos désirs s'accompagne de l'ignorance des causes mécaniques ou psychologiques qui les provoquent, engendrant ainsi l'illusion du libre arbitre."
+    },
+    {
+      "question": "Quelle distinction Jean-Jacques Rousseau établit-il clairement ?",
+      "options": [
+        "Entre corps et esprit",
+        "Entre liberté naturelle et liberté civile / morale",
+        "Entre sensation et perception",
+        "Entre travail et aliénation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rousseau distingue la liberté naturelle (limitée par la seule force de l'individu) de la liberté civile et morale acquise par le contrat social et l'obéissance à la loi consentie."
+    },
+    {
+      "question": "Que signifie la formule de Sartre 'l'existence précède l'essence' ?",
+      "options": [
+        "L'homme est d'abord défini par sa nature biologique",
+        "L'homme existe d'abord, surgit dans le monde, et se définit ensuite par ses choix",
+        "Dieu a créé l'homme avant de lui donner une liberté",
+        "Le destin de l'homme est écrit avant sa naissance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'existentialisme de Sartre, l'homme n'a pas de nature prédéfinie ; il est jeté au monde et se construit entièrement par ses actes et ses responsabilités."
+    },
+    {
+      "question": "Qu'appelle-t-on 'licence' en philosophie politique ?",
+      "options": [
+        "Un diplôme universitaire",
+        "Le pouvoir de faire tout ce que l'on veut sans se soucier des lois ni d'autrui",
+        "L'obéissance stricte aux lois de la République",
+        "L'autonomie de la volonté chez Kant"
+      ],
+      "correctIndex": 1,
+      "explanation": "La licence est le règne de l'arbitraire et du caprice personnel, souvent confondu à tort avec la véritable liberté politique qui est garantie par le droit."
+    },
+    {
+      "question": "Selon Emmanuel Kant, l'autonomie morale consiste à :",
+      "options": [
+        "Suivre ses passions et ses désirs naturels",
+        "Obéir aux lois dictées par un souverain absolu",
+        "Se donner à soi-même sa propre loi par la raison",
+        "Rejeter toute forme de devoir moral"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'autonomie (autos = soi, nomos = loi) désigne chez Kant la capacité de la volonté à se soumettre à la loi morale universelle dictée par la raison pure."
+    }
+  ],
+  "fiche_memo": [
+    "Le libre arbitre est la faculté illusoire de choisir sans cause extérieure selon Spinoza.",
+    "Le déterminisme pose que tout effet est rigoureusement produit par des causes antérieures.",
+    "La licence est le pouvoir de faire tout ce qu'on veut, s'opposant à la liberté rationnelle.",
+    "Rousseau affirme que l'obéissance à la loi qu'on s'est prescrite est liberté.",
+    "Sartre déclare que l'homme est condamné à être libre et totalement responsable.",
+    "L'autonomie kantienne est l'obéissance de la volonté à la loi morale universelle."
+  ],
+  "lexique": [
+    {
+      "terme": "Libre arbitre",
+      "definition": "Faculté supposée de la volonté de se déterminer en total indépendance de toute cause ou contrainte."
+    },
+    {
+      "terme": "Déterminisme",
+      "definition": "Principe selon lequel les phénomènes de la nature et les actions humaines sont liés par des relations de causalité nécessaire."
+    },
+    {
+      "terme": "Autonomie",
+      "definition": "Capacité pour un sujet de se donner ses propres lois morales ou politiques, par opposition à l'hétéronomie."
+    },
+    {
+      "terme": "Licence",
+      "definition": "Jouissance effrénée et sans frein des désirs individuels, menant au désordre et à la domination du plus fort."
+    },
+    {
+      "terme": "Responsabilité",
+      "definition": "Obligation de répondre de ses actes, de ses choix et de leurs conséquences sur le plan moral et juridique."
+    },
+    {
+      "terme": "Existentialisme",
+      "definition": "Courant philosophique affirmant que l'existence précède l'essence et que l'homme est l'unique créateur de ses valeurs."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la liberté à travers l'opposition entre libre arbitre et déterminisme spinoziste, puis l'articulation entre liberté, obéissance à la loi et responsabilité chez Rousseau, Kant et Sartre."
+}

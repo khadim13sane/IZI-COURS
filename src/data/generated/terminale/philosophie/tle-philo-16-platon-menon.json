@@ -1,0 +1,258 @@
+{
+  "id": "tle-philo-16-platon-menon",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Œuvre : Platon, Ménon",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Résumer la problématique centrale du dialogue Ménon consistant à définir la vertu en tant qu'essence universelle.",
+    "Expliquer l'aporie socratique et la mise en parallèle avec le poisson-torpille.",
+    "Comprendre la théorie de la réminiscence à travers l'expérimentation géométrique de l'esclave et le problème du carré double.",
+    "Distinguer l'opinion droite du savoir véritable fondé sur la réminiscence."
+  ],
+  "prerequis": [
+    "La méthode socratique : l'ironie et la maïeutique",
+    "La distinction entre opinion (doxa) et science (épistémè)",
+    "Le concept d'essence par opposition aux simples exemples empiriques"
+  ],
+  "sections": [
+    {
+      "titre": "1. Quête de l'essence et aporie socratique",
+      "explication_complete": [
+        "Le dialogue commence par une interrogation abrupte de Ménon adressée à Socrate : la vertu s'enseigne-t-elle, s'acquiert-elle par l'exercice ou est-elle naturelle ? Plutôt que de répondre immédiatement, Socrate renverse la perspective en exigeant qu'on définisse d'abord ce qu'est la vertu en elle-même avant de s'interroger sur ses modalités d'acquisition. Cette exigence méthodologique constitue le cœur de la démarche platonicienne : refuser l'énumération empirique des vertus particulières (la vertu de l'homme, de la femme, de l'enfant) pour atteindre l'essence universelle, c'est-à-dire la forme intelligible commune à toutes les manifestations de la vertu.",
+        "Ménon, influencé par les sophistes et notamment par Gorgias, échoue à formuler cette essence et se contente d'accumuler des définitions partielles ou tautologiques. Face à cette incapacité conceptuelle, Socrate provoque chez son interlocuteur un état de perplexité appelé aporie. Cet état d'impasse logique n'est pas stérile : il correspond à une purification intellectuelle. En effet, tant que l'individu ignore qu'il ignore, il est prisonnier d'une fausse science dogmatique. L'aporie détruit cette morgue intellectuelle et rend le sujet disponible pour la recherche de la vérité.",
+        "Pour illustrer la nature de son action philosophique, Socrate se compare à une torpille, ce poisson de mer qui paralyse quiconque le touche. Ménon, qui pérorait avec assurance à Dakar ou dans les agoras athéniennes, se retrouve soudainement frappé de stupeur, incapable de proférer un seul mot. Socrate justifie cette action paralysante en affirmant qu'il n'engourdit les autres qu'autant qu'il est lui-même engourdi. Cette torpille morale ne vise pas à détruire l'esprit, mais à le réveiller d'un sommeil dogmatique pour l'engager dans la voie rigoureuse de la conceptualisation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La règle de la définition philosophique",
+          "contenu": "On ne doit jamais confondre l'énumération des exemples d'une chose avec la définition de son essence. Dire ce que font les vertueux ne suffit pas à dire ce qu'est la vertu."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de la doxa",
+          "contenu": "L'opinion familière et l'évidence sensible constituent les plus grands obstacles à la recherche philosophique. L'accord immédiat avec les traditions locales ou les préjugés empêche l'accès au concept universel."
+        }
+      ],
+      "formules": [
+        "Essence de la vertu = Forme universelle transcendante",
+        "Aporie = Impasse logique salvatrice menant à la conscience de l'ignorance"
+      ]
+    },
+    {
+      "titre": "2. Le paradoxe de Ménon, réminiscence et opinion droite",
+      "explication_complete": [
+        "L'aporie débouche sur un redoutable sophisme connu sous le nom de paradoxe de Ménon ou paradoxe éristique : comment peut-on chercher ce qu'on ignore totalement ? Si l'on ne sait rien de l'objet cherché, on ne le reconnaîtra pas si on le trouve ; et si on le connaît déjà, la recherche est superflue. Ce paradoxe menace ruineusement toute entreprise de connaissance et enferme l'esprit dans un scepticisme stérile. Pour résoudre cette difficulté sans sombrer dans le relativisme sophistique, Platon introduit le mythe et la théorie de la réminiscence (anamnèse).",
+        "Selon cette théorie, l'âme humaine est immortelle et a contemplé les Idées intelligentes dans le monde suprasensible avant de s'incarner dans un corps. En tombant dans la matière, l'âme a tout oublié, mais elle conserve en elle des traces enfouies de ce savoir originel. Apprendre ne consiste donc pas à acquérir une information extérieure ex nihilo, mais à se souvenir de ce que l'âme a déjà vu. La maïeutique socratique prend ici tout son sens : l'éducateur n'infiltre pas des connaissances dans l'esprit de l'élève comme on remplit un vase vide, il aide l'âme à accoucher d'elle-même en réactivant ses souvenirs oubliés.",
+        "La démonstration magistrale de cette théorie est fournie par l'interrogation de l'esclave de Ménon, un jeune homme totalement ignorant en géométrie. Par un questionnement méthodique et progressif, Socrate parvient à lui faire découvrir la solution du problème du carré double. L'esclave trace des figures, hésite, commet des erreurs, puis finit par saisir par lui-même la vérité mathématique. Cette expérience prouve que les vérités universelles ne proviennent pas de l'expérience sensible immédiate, mais résident a priori dans l'intériorité de l'âme."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La maïeutique ou l'art de l'accouchement des esprits",
+          "contenu": "Face à un interlocuteur bloqué, le philosophe ne donne jamais la solution toute faite. Il pose des questions orientées qui contraignent la raison à surmonter ses contradictions internes et à engendrer la vérité par ses propres forces."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le problème du carré double",
+          "contenu": "À partir d'un carré de 2 pieds sur 2 (aire de 4 pieds carrés), comment obtenir un carré dont l'aire soit double (8 pieds carrés) ? L'esclave pense d'abord qu'il faut doubler la longueur du côté (ce qui donne un carré de 4 sur 4, soit 16 pieds). Face à l'erreur, il comprend que la solution réside dans le tracé de la diagonale, qui découpe les carrés élémentaires en triangles égaux."
+        }
+      ],
+      "formules": [
+        "Apprendre = Se souvenir (Anamnèse)",
+        "Opinion droite + Lien causal = Science (Épistémè)"
+      ]
+    },
+    {
+      "titre": "3. Statut de la connaissance et portée politique de la vertu",
+      "explication_complete": [
+        "Dans la dernière partie du dialogue, Socrate et Ménon examinent la question initiale de l'enseignabilité de la vertu en l'articulant avec la distinction entre la science (épistémè) et l'opinion droite (doxa orthè). L'opinion droite guide l'action humaine tout aussi bien que la science : un homme qui n'a jamais visité Saint-Louis mais qui possède une opinion droite sur l'itinéraire exact y parviendra aussi bien qu'un guide expert. Cependant, l'opinion droite est instable ; elle s'échappe de l'esprit de l'homme comme les statues de Dédale si elle n'est pas enchaînée par le raisonnement de la cause (aitias logismos).",
+        "Cette distinction permet de comprendre pourquoi les grands hommes politiques athéniens, comme Périclès ou Thémistocle, ont su mener leur cité avec gloire sans pour autant posséder la science de la vertu. Leurs succès relèvent d'un don divin ou d'une opinion droite inspirée, comparable à celle des prophètes et des poètes qui disent de grandes choses sans comprendre rationnellement ce qu'ils disent. Dès lors, la vertu politique ne relève pas d'une technique transmissible par des maîtres payés, mais d'une grâce ou d'une disposition qui requiert l'union de la sagesse et de la justice.",
+        "En définitive, le Ménon pose les jalons de la philosophie politique platonicienne : la cité ne peut être bien gouvernée par le simple empirisme ou le pragmatisme politicien. Elle exige une refondation de l'éducation sur la conversion de l'âme vers l'intelligible. La véritable vertu politique est inséparable de la connaissance philosophique de la justice et du Bien."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'instabilité de l'opinion",
+          "contenu": "L'opinion, même juste, demeure flottante et sujette à l'erreur tant qu'elle n'est pas consolidée par la démonstration rationnelle qui découvre la cause de la chose."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La critique des sophistes",
+          "contenu": "Platon met en garde contre la prétention des sophistes qui affirment pouvoir enseigner la vertu moyennant finances. La vertu n'est pas un savoir technique que l'on achète et que l'on transmet comme un savoir-faire manuel."
+        }
+      ],
+      "formules": [
+        "Opinion droite non liée = Statue de Dédale qui s'enfuit",
+        "Virtu politique réelle = Alliance de l'opinion droite et de la science dialectique"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "L'analyse du paradoxe de Ménon",
+      "enonce": "Dans le dialogue Ménon, le paradoxe éristique formule l'impossibilité apparente de la recherche philosophique. Exposez les deux branches de ce dilemme et montrez comment la théorie de la réminiscence résout cette difficulté logique.",
+      "corrige_etapes": [
+        "1. Présenter la première branche du dilemme : si l'on sait déjà ce qu'on cherche, la recherche est inutile car on le possède.",
+        "2. Présenter la seconde branche : si l'on ignore totalement l'objet cherché, on ne pourra pas le reconnaître lorsqu'on le rencontrera.",
+        "3. Conclure sur le blocage apparent qui mène au scepticisme ou à la paresse intellectuelle.",
+        "4. Exposer la solution platonicienne : l'âme a tout vu dans le monde des Idées antérieures ; chercher, c'est se remémorer par un travail d'anamnèse."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'expérience géométrique de l'esclave",
+      "enonce": "Dans un lycée de Thiès, un professeur de philosophie utilise l'épisode de l'esclave du Ménon pour expliquer la théorie inniste de la connaissance. Analysez le rôle joué par l'aporie dans cette démarche expérimentale et dites en quoi l'esclave ne fait pas preuve d'un apprentissage empirique.",
+      "corrige_etapes": [
+        "1. Montrer que l'esclave commence par commettre une erreur manifeste en doublant les côtés du carré (croyant que doubler les côtés double l'aire).",
+        "2. Décrire l'intervention de Socrate qui plonge l'esclave dans l'aporie, le faisant passer de l'assurance trompeuse à la conscience de son ignorance.",
+        "3. Expliquer que Socrate ne souffle aucune réponse, se contentant de poser des questions géométriques pures.",
+        "4. Conclure que la découverte de la diagonale prouve que les structures mathématiques et rationnelles sont innées et réveillées par le questionnement."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma géométrique montrant un carré initial de 2x2, puis son extension à un carré de 4x4 avec l'erreur commise par l'esclave, et enfin le tracé de la diagonale permettant d'obtenir le carré exact de 8 pieds carrés."
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Opinion droite et science",
+      "enonce": "Un homme politique sénégalais prend des décisions justes pour le développement économique du pays sans toutefois posséder de formation théorique en économie politique. En vous appuyant sur la fin du Ménon de Platon, comparez son action à celle d'un savant.",
+      "corrige_etapes": [
+        "1. Identifier la situation de l'homme politique : il possède l'opinion droite (doxa orthè) qui lui permet de réussir ses actes.",
+        "2. Rappeler la comparaison platonicienne avec les statues de Dédale : l'opinion droite est mobile et s'enfuit si elle n'est pas attachée par la raison de la cause.",
+        "3. Opposer l'opinion droite à la science (épistémè), qui est stable et permanente grâce à la compréhension conceptuelle.",
+        "4. Conclure sur la supériorité épistémologique du savoir philosophique par rapport au simple pragmatisme politique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique sur le Ménon",
+      "enonce": "Sujet : « Peut-on enseigner la vertu ? » Traitez ce sujet en mobilisant les thèses de Platon dans le Ménon, la critique des sophistes et la notion de réminiscence.",
+      "corrige_etapes": [
+        "1. Introduction : Amener le sujet par la question inaugurale posée par Ménon à Socrate. Poser la problématique : si la vertu est un savoir, elle devrait s'enseigner ; or, l'absence de maîtres reconnus de la vertu et l'échec des sophistes montrent qu'elle échappe à la transmission classique.",
+        "2. Première partie : La prétention des sophistes et l'impossibilité d'enseigner la vertu comme un savoir technique. La vertu n'est pas une marchandise qu'on achète.",
+        "3. Deuxième partie : La vertu comme don divin ou opinion droite. Explication de l'efficacité politique des grands hommes athéniens qui réussissent sans savoir.",
+        "4. Troisième partie : La solution platonicienne profonde : la vertu authentique implique la conversion de l'âme, la réminiscence et l'accès au Bien par la dialectique.",
+        "5. Conclusion : Bilan synthétique affirmant que la vertu ne s'enseigne pas par l'externe mais s'éveille de l'intérieur par l'éducation philosophique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la question inaugurale posée par Ménon à Socrate au début du dialogue ?",
+      "options": [
+        "Qu'est-ce que la justice ?",
+        "La vertu s'enseigne-t-elle, s'acquiert-elle par l'exercice ou est-elle naturelle ?",
+        "Comment l'âme accède-t-elle au monde des Idées ?",
+        "Le monde sensible est-il une illusion ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dialogue commence précisément par cette interrogation sur les modes d'acquisition de la vertu."
+    },
+    {
+      "question": "À quel animal Socrate se compare-t-il pour illustrer l'effet de son questionnement sur ses interlocuteurs ?",
+      "options": [
+        "Un lion féroce",
+        "Un aigle clairvoyant",
+        "Un poisson-torpille",
+        "Un chien de garde"
+      ],
+      "correctIndex": 2,
+      "explanation": "Socrate se compare à la torpille qui engourdit et paralyse ceux qui l'approchent, provoquant l'aporie."
+    },
+    {
+      "question": "Qu'est-ce que l'aporie dans la méthode socratique ?",
+      "options": [
+        "Une démonstration mathématique irréfutable",
+        "Une impasse logique salutaire qui mène à la conscience de l'ignorance",
+        "Une théorie sur l'immortalité de l'âme",
+        "Un sophisme utilisé pour tromper l'adversaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aporie est l'état de perplexité où l'interlocuteur réalise qu'il ne sait pas ce qu'il croyait savoir."
+    },
+    {
+      "question": "Comment Platon résout-il le paradoxe de Ménon selon lequel on ne peut chercher ni ce qu'on sait ni ce qu'on ignore ?",
+      "options": [
+        "Par l'observation empirique de la nature",
+        "Par l'expérimentation scientifique en laboratoire",
+        "Par la théorie de la réminiscence (anamnèse)",
+        "Par l'apprentissage systématique auprès des sophistes"
+      ],
+      "correctIndex": 2,
+      "explanation": "La réminiscence postule que l'âme se souvient des vérités contemplées avant son incarnation."
+    },
+    {
+      "question": "Quelle figure géométrique est utilisée pour démontrer la théorie de la réminiscence avec l'esclave ?",
+      "options": [
+        "Le cercle parfait",
+        "Le triangle isocèle",
+        "Le carré double",
+        "Le trapèze rectangle"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est à partir du problème de la duplication de l'aire d'un carré que Socrate interroge l'esclave."
+    },
+    {
+      "question": "Quelle est la différence fondamentale entre l'opinion droite et la science selon le Ménon ?",
+      "options": [
+        "L'opinion droite est fausse, la science est vraie",
+        "L'opinion droite est instable et mobile, tandis que la science est fixée par la raison de la cause",
+        "L'opinion droite s'acquiert par l'école, la science par la naissance",
+        "Il n'y a aucune différence pratique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'opinion droite guide bien l'action mais s'enfuit si elle n'est pas attachée par la démonstration causale (les statues de Dédale)."
+    }
+  ],
+  "fiche_memo": [
+    "Le Ménon est un dialogue de Platon consacré à la recherche de l'essence de la vertu et à la nature de l'apprentissage.",
+    "L'exigence socratique prioritaire : refuser les exemples multiples pour exiger la définition de l'essence universelle.",
+    "L'aporie (ou effet poisson-torpille) paralyse l'esprit dogmatique pour le purifier et l'ouvrir à la recherche philosophique.",
+    "Le paradoxe de Ménon : l'impossibilité apparente de chercher ce que l'on ignore ou ce que l'on sait déjà.",
+    "La réminiscence (anamnèse) : apprendre, c'est se souvenir des Idées contemplées par l'âme immortelle avant sa naissance.",
+    "L'expérimentation de l'esclave prouve l'innatitude des structures rationnelles et géométriques.",
+    "La distinction épistémologique : l'opinion droite (doxa orthè) est comparée aux statues de Dédale qui s'enfuient si elles ne sont pas liées par la science."
+  ],
+  "lexique": [
+    {
+      "terme": "Anamnèse",
+      "definition": "Théorie selon laquelle la connaissance est un souvenir de l'âme ayant contemplé les Idées avant son incarnation."
+    },
+    {
+      "terme": "Aporie",
+      "definition": "Impasse logique, situation de perplexité où se trouve un esprit confronté à des contradictions insolubles en apparence."
+    },
+    {
+      "terme": "Doxa",
+      "definition": "Opinion, croyance commune qui s'oppose au savoir véritable ou science (épistémè)."
+    },
+    {
+      "terme": "Essence",
+      "definition": "Ce qu'est une chose en soi, sa nature immuable et universelle par opposition à ses manifestations changeantes."
+    },
+    {
+      "terme": "Maïeutique",
+      "definition": "Art socratique de faire accoucher les esprits de la vérité qu'ils portent en eux sans le savoir."
+    },
+    {
+      "terme": "Paradoxe éristique",
+      "definition": "Argument sophistique visant à démontrer l'impossibilité logique de toute recherche et de tout apprentissage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel de Philosophie Terminale",
+  "resume_court": "Étude approfondie du dialogue de Platon, Le Ménon, explorant la quête de l'essence de la vertu, l'aporie socratique, la théorie de la réminiscence et le statut de l'opinion droite."
+}

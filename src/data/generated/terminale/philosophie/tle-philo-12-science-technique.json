@@ -1,0 +1,200 @@
+{
+  "id": "tle-philo-12-science-technique",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Science et technique",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Distinguer la science (recherche du vrai) de la technique (recherche de l'utile et de l'efficace)",
+    "Analyser l'alliance moderne des deux : la technoscience et le projet cartésien",
+    "Évaluer les risques écologiques et éthiques face au développement technologique"
+  ],
+  "prerequis": [
+    "Notion de vérité et de certitude",
+    "Notion de nature et de culture",
+    "Notion de morale et de devoir"
+  ],
+  "sections": [
+    {
+      "titre": "1. De la distinction conceptuelle à l'alliance de la technoscience",
+      "explication_complete": [
+        "Dans l'histoire de la pensée, la science et la technique ont longtemps emprunté des voies séparées. La science, du grec episteme, se définit comme une recherche désintéressée de la vérité, une tentative rationnelle de comprendre les lois qui régissent la nature sans viser nécessairement une application immédiate. Elle relève de la contemplation et de la théorie. La technique, en revanche, du grec techne, renvoie à l'art, au savoir-faire et à l'ensemble des procédés pratiques permettant de fabriquer des objets ou d'agir sur le monde matériel en vue de l'utilité et de l'efficacité.",
+        "Cependant, la modernité a consacré un bouleversement épistémologique majeur avec l'avènement de la technoscience. Inaugurée philosophiquement par le projet cartésien, qui assigne à l'homme le rôle de se rendre 'comme maître et possesseur de la nature', cette union fusionnelle subordonne la recherche scientifique aux impératifs de l'efficacité technique et industrielle. La science moderne n'expérimente plus seulement pour connaître ; elle mobilise des instruments sophistiqués et des technologies de pointe pour transformer le réel, créant ainsi une interdépendance radicale entre la théorie et l'application."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition fondamentale",
+          "contenu": "La science cherche le pourquoi par la démonstration et l'expérimentation, tandis que la technique cherche le comment par l'action transformatrice et l'utilité."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration du projet cartésien",
+          "contenu": "La découverte de la fission nucléaire illustre comment une recherche théorique pure débouche immédiatement sur la fabrication d'une application technique colossale, qu'elle soit civile ou militaire."
+        }
+      ],
+      "formules": [
+        "Science = Recherche de la vérité",
+        "Technique = Recherche de l'utilité",
+        "Technoscience = Fusion de la science et de la technique"
+      ]
+    },
+    {
+      "titre": "2. Ambivalence et impératif d'une éthique de responsabilité",
+      "explication_complete": [
+        "Si la technoscience a permis d'accroître le bien-être matériel de l'humanité, d'éradiquer certaines maladies et de repousser les limites de la condition humaine, elle engendre également une ambivalence profonde. L'efficacité technique tend à devenir sa propre fin, menaçant d'assujettir l'homme à ses propres créations selon l'analyse de penseurs comme Martin Heidegger. La technique moderne ne se contente plus d'aider l'homme ; elle le met en demeure de l'exploiter dans une logique de rendement permanent, réduisant la nature à un simple 'fonds disponible' destockable.",
+        "Face aux menaces écologiques globales (changement climatique, épuisement des ressources) et aux manipulations du vivant, l'éthique traditionnelle, axée sur l'immédiateté des actions individuelles, montre ses limites. Hans Jonas, dans Le Principe responsabilité, propose une refonte totale de la morale. Puisque les actes technologiques modernes ont des portées planétaires et transgénérationnelles, il énonce un nouvel impératif catégorique : 'Agis de telle sorte que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur terre'. La responsabilité devient ainsi proportionnelle à la puissance de nos outils."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent en dissertation",
+          "contenu": "Évitez de réduire la technique à un simple outil neutre. Sa neutralité apparente est battue en brèche par les orientations politiques et économiques qui la guident et structurent notre mode de vie."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'un sujet sur la technique",
+          "contenu": "Toujours nuancer l'opposition entre optimisme technologique (progrès infini) et pessimisme radical (aliénation totale) en mobilisant la notion de maîtrise démocratique des choix scientifiques."
+        }
+      ],
+      "formules": [
+        "Impératif de Jonas : Agir pour la survie des générations futures"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distinction conceptuelle de base",
+      "enonce": "Expliquez en quoi la démarche d'un physicien étudiant les ondes électromagnétiques diffère de celle d'un technicien installant un réseau de fibre optique à Dakar.",
+      "corrige_etapes": [
+        "1. Définir la science comme quête de la connaissance théorique et des lois universelles, illustrée ici par le physicien.",
+        "2. Définir la technique comme application pratique orientée vers l'utilité et la mise en place d'outils, illustrée par l'installation du réseau.",
+        "3. Conclure sur la complémentarité moderne où la technique s'appuie sur la science, mais garde une finalité pragmatique distincte."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "La technique émancipe-t-elle l'homme ou l'aliène-t-elle ? Rédigez le plan détaillé d'une dissertation sur ce sujet au baccalauréat.",
+      "corrige_etapes": [
+        "1. Introduction : Amener le sujet par l'omniprésence des objets techniques, poser le paradoxe (libération du travail versus dépendance et chosification) et formuler la problématique.",
+        "2. Thèse 1 : La technique comme instrument d'émancipation et de maîtrise de la nature (progrès médical, réduction de la peine de travail, confort).",
+        "3. Thèse 2 : La technique comme source d'aliénation et de domination (technocratie, perte de sens, destruction de la nature, dépendance psychologique).",
+        "4. Synthèse / Dépassement : Nécessité d'une régulation éthique et politique pour que la technique serve l'humanisation de l'homme et non son asservissement.",
+        "5. Conclusion : Bilan et ouverture sur la responsabilité écologique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "L'éthique de Hans Jonas face aux crises contemporaines",
+      "enonce": "Analysez l'application du principe responsabilité de Hans Jonas face aux projets d'exploitation pétrolière off-shore au large des côtes sénégalaises.",
+      "corrige_etapes": [
+        "1. Présenter le contexte de l'exploitation des ressources énergétiques et la promesse de développement économique.",
+        "2. Exposer le risque écologique majeur inhérent à la haute technologie extractive (pollution marine, destruction des écosystèmes halieutiques).",
+        "3. Convoquer le principe responsabilité de Hans Jonas : le doute scientifique doit profiter à la préservation de la nature pour les générations futures sénégalaises.",
+        "4. Conclure sur la conciliation difficile mais nécessaire entre impératif économique et précaution éthique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la définition première de la science par opposition à la technique ?",
+      "options": [
+        "La recherche de l'utilité immédiate",
+        "La recherche désintéressée de la vérité",
+        "La fabrication d'objets industriels",
+        "L'optimisation du rendement économique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La science vise originellement la connaissance théorique et la vérité, tandis que la technique recherche l'efficacité pratique."
+    },
+    {
+      "question": "Quel philosophe est associé au projet moderne de se rendre 'maître et possesseur de la nature' ?",
+      "options": [
+        "Platon",
+        "René Descartes",
+        "Jean-Jacques Rousseau",
+        "Friedrich Nietzsche"
+      ],
+      "correctIndex": 1,
+      "explanation": "René Descartes formule explicitement ce projet dans le Discours de la méthode, posant les bases de la science et de la technique modernes."
+    },
+    {
+      "question": "Que désigne le terme 'technoscience' ?",
+      "options": [
+        "L'indépendance totale entre la recherche et l'industrie",
+        "L'usage exclusif de la science dans les laboratoires théoriques",
+        "L'intrication intime entre la recherche scientifique et le développement technologique",
+        "Le rejet de toute application pratique de la physique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La technoscience caractérise l'époque contemporaine où la science et la technique forment un bloc indissociable orienté vers l'efficacité."
+    },
+    {
+      "question": "Quel auteur a théorisé le 'principe responsabilité' face aux menaces technologiques ?",
+      "options": [
+        "Karl Marx",
+        "Hans Jonas",
+        "Auguste Comte",
+        "Émile Durkheim"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hans Jonas publie en 1979 'Le Principe responsabilité', proposant une éthique adaptée aux pouvoirs destructeurs de la technique moderne."
+    },
+    {
+      "question": "Selon Martin Heidegger, quelle est la menace principale de la technique moderne ?",
+      "options": [
+        "Elle coûte trop cher à produire",
+        "Elle réduit la nature et l'homme à de simples stocks exploitables",
+        "Elle rend les hommes trop paresseux pour penser",
+        "Elle empêche le développement des mathématiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heidegger analyse la technique comme un 'geste' (Gestell) qui met en demeure l'homme et la nature de se présenter comme des ressources."
+    }
+  ],
+  "fiche_memo": [
+    "Science : recherche théorique du vrai, indépendante des applications immédiates.",
+    "Technique : ensemble des procédés pratiques orientés vers l'utilité et la transformation du monde.",
+    "Technoscience : fusion contemporaine de la science et de la technique au service de la puissance.",
+    "Projet cartésien : volonté de rendre l'homme 'maître et possesseur de la nature'.",
+    "Ambivalence : la technique apporte le confort mais génère des risques planétaires inédits.",
+    "Principe responsabilité (Hans Jonas) : agir en tenant compte de la survie des générations futures."
+  ],
+  "lexique": [
+    {
+      "terme": "Épistémologie",
+      "definition": "Étude critique des sciences, de leurs méthodes et de leurs valides."
+    },
+    {
+      "terme": "Technocratie",
+      "definition": "Système de gouvernement où le pouvoir est exercé par des experts techniciens et scientifiques."
+    },
+    {
+      "terme": "Aliénation",
+      "definition": "État par lequel l'homme est dominé par ses propres créations et perd sa liberté."
+    },
+    {
+      "terme": "Heuristique de la peur",
+      "definition": "Concept de Hans Jonas selon lequel l'anticipation des catastrophes doit guider nos choix technologiques."
+    },
+    {
+      "terme": "Pragmatisme",
+      "definition": "Philosophie qui mesure la valeur d'une idée ou d'une action à ses résultats pratiques."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la distinction entre science et vérité, de l'émergence de la technoscience moderne et des enjeux éthiques soulevés par le principe responsabilité de Hans Jonas."
+}

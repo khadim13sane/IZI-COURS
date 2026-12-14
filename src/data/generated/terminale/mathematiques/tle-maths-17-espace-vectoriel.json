@@ -1,0 +1,256 @@
+{
+  "id": "tle-maths-17-espace-vectoriel",
+  "niveau": "terminale",
+  "serie": "S1-S3",
+  "matiere": "mathematiques",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Calculs barycentriques et géométrie dans l’espace",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Maîtriser le calcul barycentrique dans l'espace affine",
+    "Calculer et exploiter le produit vectoriel de deux vecteurs",
+    "Déterminer les équations cartésiennes de plans et représentations paramétriques de droites",
+    "Calculer des distances et étudier les positions relatives dans l'espace"
+  ],
+  "prerequis": [
+    "Calcul vectoriel dans le plan et dans l'espace",
+    "Produit scalaire dans l'espace",
+    "Barycentre de points pondérés dans le plan"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le barycentre dans l'espace affine",
+      "explication_complete": [
+        "Le concept de barycentre se généralise naturellement de l'espace plan à l'espace tridimensionnel muni d'un repère orthonormé. Soit un ensemble de $n$ points pondérés $(A_i, \\alpha_i)_{1 \\le i \\le n}$ tels que la somme des masses $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Le barycentre $G$ de ces points est l'unique point défini par la relation vectorielle fondamentale.",
+        "Cette notion permet de simplifier l'étude de systèmes de points matériels et de résoudre des problèmes d'alignement et de concourance dans l'espace, très fréquents dans les épreuves du baccalauréat scientifique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition vectorielle du barycentre",
+          "contenu": "Soient $A_1, A_2, \\dots, A_n$ des points de l'espace et $\\alpha_1, \\alpha_2, \\dots, \\alpha_n$ des réels tels que $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Il existe un unique point $G$ de l'espace tel que : $$\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Coordonnées du barycentre",
+          "contenu": "Dans un repère $(O, \\vec{i}, \\vec{j}, \\vec{k})$, les coordonnées $(x_G, y_G, z_G)$ du barycentre $G$ des points $(A_i(x_i, y_i, z_i), \\alpha_i)$ se calculent par les formules explicites : $$x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}, \\quad y_G = \\frac{\\sum \\alpha_i y_i}{\\sum \\alpha_i}, \\quad z_G = \\frac{\\sum \\alpha_i z_i}{\\sum \\alpha_i}$$"
+        }
+      ],
+      "formules": [
+        "\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}",
+        "x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}"
+      ]
+    },
+    {
+      "titre": "2. Produit vectoriel dans l'espace orienté",
+      "explication_complete": [
+        "Le produit vectoriel est une opération spécifique à l'espace affine de dimension 3 orienté par un repère orthonormal direct. Contrairement au produit scalaire qui renvoie un nombre réel, le produit vectoriel de deux vecteurs renvoie un vecteur.",
+        "Cet outil est d'une puissance remarquable pour déterminer des vecteurs normaux à des plans, calculer des aires de triangles ou des volumes de tétraèdres, éléments incontournables des sujets de mathématiques en série S1."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition et propriétés du produit vectoriel",
+          "contenu": "Soient $\\vec{u}$ et $\\vec{v}$ deux vecteurs de l'espace. Leur produit vectoriel, noté $\\vec{u} \\wedge \\v$, est le vecteur défini ainsi : 1. Si $\\vec{u}$ et $\\vec{v}$ sont colinéaires, $\\vec{u} \\wedge \\vec{v} = \\vec{0}$. 2. Sinon, il est orthogonal à $\\vec{u}$ et $\\vec{v}$, sa norme est $\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$, et le trièdre $(\\vec{u}, \\vec{v}, \\vec{u} \\wedge \\vec{v})$ est direct."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul en coordonnées",
+          "contenu": "Dans un RON direct, si $\\vec{u} = \\begin{pmatrix} x_1 \\\\ y_1 \\\\ z_1 \\end{pmatrix}$ et $\\vec{v} = \\begin{pmatrix} x_2 \\\\ y_2 \\\\ z_2 \\end{pmatrix}$, alors : $$\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}$$"
+        }
+      ],
+      "formules": [
+        "\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)",
+        "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}"
+      ]
+    },
+    {
+      "titre": "3. Droites et plans dans l'espace",
+      "explication_complete": [
+        "L'analytique de l'espace repose sur l'utilisation de représentations paramétriques pour les droites et d'équations cartésiennes pour les plans. Un plan est entièrement caractérisé par un point et un vecteur normal, ou par un point et deux vecteurs directeurs non colinéaires.",
+        "L'étude des positions relatives (intersection d'une droite et d'un plan, de deux plans) se ramène à la résolution de systèmes linéaires d'équations à trois variables."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Équation cartésienne d'un plan",
+          "contenu": "Soit $P$ un plan passant par $A(x_0, y_0, z_0)$ et de vecteur normal $\\vec{n} = \\begin{pmatrix} a \\\\ b \\\\ c \\end{pmatrix}$. Un point $M(x, y, z)$ appartient à $P$ si et seulement si : $$a(x - x_0) + b(y - y_0) + c(z - z_0) = 0$$ Soit sous forme générale : $ax + by + cz + d = 0$ avec $(a, b, c) \\neq (0, 0, 0)$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinction droite et plan",
+          "contenu": "Ne pas confondre la représentation paramétrique d'une droite (qui comporte un paramètre réel $t$) et l'équation cartésienne d'un plan (qui lie les coordonnées $x, y, z$ par une relation linéaire unique)."
+        }
+      ],
+      "formules": [
+        "ax + by + cz + d = 0",
+        "\\begin{cases} x = x_0 + \\alpha t \\\\ y = y_0 + \\beta t \\\\ z = z_0 + \\gamma t \\end{cases}, t \\in \\mathbb{R}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de barycentre à Dakar",
+      "enonce": "Dans un repère orthonormal $(O, \\vec{i}, \\vec{j}, \\vec{k})$ représentant un chantier de construction naval à Dakar, on considère trois points représentants des ancres : $A(1, 2, -1)$, $B(0, 3, 2)$ et $C(2, -1, 1)$. Déterminer les coordonnées du barycentre $G$ du système {(A, 2), (B, -1), (C, 3)}.",
+      "corrige_etapes": [
+        "Calculer la somme des masses : $\\sum \\alpha_i = 2 + (-1) + 3 = 4$.",
+        "Appliquer la formule de l'abscisse : $x_G = \\frac{2(1) + (-1)(0) + 3(2)}{4} = \\frac{2 + 0 + 6}{4} = \\frac{8}{4} = 2$.",
+        "Appliquer la formule de l'ordonnée : $y_G = \\frac{2(2) + (-1)(3) + 3(-1)}{4} = \\frac{4 - 3 - 3}{4} = \\frac{-2}{4} = -0.5$.",
+        "Appliquer la formule de la cote : $z_G = \\frac{2(-1) + (-1)(2) + 3(1)}{4} = \\frac{-2 - 2 + 3}{4} = \\frac{-1}{4} = -0.25$.",
+        "Conclure : $G(2, -0.5, -0.25)$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Produit vectoriel et aire d'un triangle",
+      "enonce": "Dans l'espace muni d'un RON, on donne les points $A(1, 0, 1)$, $B(2, 1, 0)$ et $C(0, 2, 3)$. Calculer le produit vectoriel $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$ et en déduire l'aire du triangle $ABC$.",
+      "corrige_etapes": [
+        "Déterminer les coordonnées des vecteurs $\\overrightarrow{AB}(1, 1, -1)$ et $\\overrightarrow{AC}(-1, 2, 2)$.",
+        "Calculer le produit vectoriel : $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\begin{pmatrix} 1(2) - (-1)(2) \\\\ (-1)(-1) - 1(2) \\\\ 1(2) - 1(-1) \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 3 \\end{pmatrix}$.",
+        "Calculer la norme : $\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\sqrt{4^2 + (-1)^2 + 3^2} = \\sqrt{16 + 1 + 9} = \\sqrt{26}$.",
+        "Calculer l'aire du triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\frac{\\sqrt{26}}{2}$ unités d'aire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Volume d'un tétraèdre à Saint-Louis",
+      "enonce": "Soit un tétraèdre $OABC$ où $O$ est l'origine du repère, $A(3, 0, 0)$, $B(0, 4, 0)$ et $C(0, 0, 5)$ représentant des positions géodésiques au nord de Saint-Louis. Calculer le volume de ce tétraèdre.",
+      "corrige_etapes": [
+        "Rappeler la formule du volume d'un tétraèdre via le produit mixte : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$.",
+        "Identifier les vecteurs : $\\overrightarrow{OA}(3, 0, 0)$, $\\overrightarrow{OB}(0, 4, 0)$, $\\overrightarrow{OC}(0, 0, 5)$.",
+        "Calculer le déterminant : $\\det = 3 \\times (4 \\times 5) = 60$.",
+        "Calculer le volume : $\\mathcal{V} = \\frac{1}{6} \\times 60 = 10$ unités de volume."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma en perspective cavalière représentant un tétraèdre orthogonal $OABC$ dans un repère tridimensionnel."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Intersection plan et droite au Sénégal",
+      "enonce": "Dans l'espace muni d'un repère orthonormal, on considère le plan $P$ d'équation $2x - y + z - 3 = 0$ et la droite $\\Delta$ définie par la représentation paramétrique : $\\begin{cases} x = 1 + t \\\\ y = 2 - t \\\\ z = 3 + 2t \\end{cases}$ ($t \\in \\mathbb{R}$). Déterminer les coordonnées du point d'intersection de $\\Delta$ et $P$.",
+      "corrige_etapes": [
+        "Remplacer les expressions de $x$, $y$ et $z$ de la droite dans l'équation du plan $P$.",
+        "Calculer : $2(1 + t) - (2 - t) + (3 + 2t) - 3 = 0$.",
+        "Développer l'équation : $2 + 2t - 2 + t + 3 + 2t - 3 = 0$.",
+        "Simplifier : $5t = 0$, soit $t = 0$.",
+        "Reporter $t = 0$ dans la représentation paramétrique de $\\Delta$ pour obtenir le point d'intersection $I(1, 2, 3)$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le résultat du produit vectoriel de deux vecteurs colinéaires ?",
+      "options": [
+        "Le vecteur nul",
+        "Un vecteur unitaire",
+        "Un réel égal à 1",
+        "Impossible à déterminer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le produit vectoriel de deux vecteurs colinéaires est toujours le vecteur nul en raison du sinus de l'angle nul."
+    },
+    {
+      "question": "Soit un plan d'équation $3x - 4y + 5z - 12 = 0$. Quel est un vecteur normal à ce plan ?",
+      "options": [
+        "\\begin{pmatrix} 3 \\\\ -4 \\\\ 5 \\end{pmatrix}",
+        "\\begin{pmatrix} -3 \\\\ 4 \\\\ -5 \\end{pmatrix}",
+        "\\begin{pmatrix} 3 \\\\ 4 \\\\ 5 \\end{pmatrix}",
+        "\\begin{pmatrix} 12 \\\\ 0 \\\\ 0 \\end{pmatrix}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les coefficients de $x$, $y$ et $z$ dans l'équation cartésienne d'un plan constituent directement les coordonnées d'un vecteur normal."
+    },
+    {
+      "question": "Quelle est la condition d'existence du barycentre de $n$ points pondérés $(A_i, \\alpha_i)$ ?",
+      "options": [
+        "La somme des masses doit être nulle",
+        "La somme des masses doit être non nulle",
+        "Tous les points doivent être alignés",
+        "Le repère doit être orthonormé direct"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le barycentre n'existe et n'est unique que si la somme des coefficients pondérateurs est différente de zéro."
+    },
+    {
+      "question": "Comment calcule-t-on l'aire d'un triangle $ABC$ à l'aide du produit vectoriel ?",
+      "options": [
+        "\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
+        "\\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
+        "\\frac{1}{3} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
+        "2 \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aire d'un triangle $ABC$ est égale à la moitié de la norme du produit vectoriel de deux de ses vecteurs adjacents."
+    },
+    {
+      "question": "Quelle est la nature de l'ensemble des solutions d'une équation linéaire du type $ax + by + cz + d = 0$ dans l'espace ?",
+      "options": [
+        "Une droite",
+        "Un plan",
+        "Un point",
+        "Une sphère"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un espace tridimensionnel, une équation cartésienne du premier degré à trois variables représente un plan."
+    },
+    {
+      "question": "Si $\\vec{u}$ et $\\vec{v}$ sont orthogonaux, que vaut leur produit vectoriel en norme ?",
+      "options": [
+        "0",
+        "Le produit de leurs normes",
+        "1",
+        "La somme de leurs normes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si les vecteurs sont orthogonaux, $\\sin(\\pi/2) = 1$, donc la norme du produit vectoriel est simplement le produit de leurs normes."
+    }
+  ],
+  "fiche_memo": [
+    "Barycentre $G$ de $(A_i, \\alpha_i)$ : $\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$ avec $\\sum \\alpha_i \\neq 0$.",
+    "Coordonnées du barycentre : $x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}$ (et idem pour $y$ et $z$).",
+    "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ : orthogonal à $\\vec{u}$ et $\\vec{v}$, norme $\\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$.",
+    "Équation cartésienne d'un plan : $ax + by + cz + d = 0$ avec $\\vec{n}(a, b, c)$ normal au plan.",
+    "Représentation paramétrique d'une droite : $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$.",
+    "Aire d'un triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert$.",
+    "Volume d'un tétraèdre $OABC$ : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$."
+  ],
+  "lexique": [
+    {
+      "terme": "Barycentre",
+      "definition": "Point d'équilibre d'un système de points pondérés dans un espace affine."
+    },
+    {
+      "terme": "Produit vectoriel",
+      "definition": "Opération binaire vectorielle produisant un vecteur orthogonal aux deux opérandes dans un espace orienté à trois dimensions."
+    },
+    {
+      "terme": "Vecteur normal",
+      "definition": "Vecteur orthogonal à toutes les directions contenues dans un plan."
+    },
+    {
+      "terme": "Représentation paramétrique",
+      "definition": "Système d'équations exprimant les coordonnées d'un point d'une courbe ou d'une surface en fonction d'un ou plusieurs paramètres réels."
+    },
+    {
+      "terme": "Espace affine",
+      "definition": "Ensemble de points muni d'une structure vectorielle permettant de formaliser les notions de géométrie classique."
+    },
+    {
+      "terme": "Tétraèdre",
+      "definition": "Polyèdre à quatre faces, constituant la pyramide à base triangulaire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Géométrie dans l'espace",
+  "resume_court": "Étude approfondie du calcul barycentrique, du produit vectoriel et de la géométrie analytique tridimensionnelle (droites et plans)."
+}

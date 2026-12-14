@@ -1,0 +1,247 @@
+{
+  "id": "tle-ang-05-conditionals",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Conditionals: Zero, First, Second, Third and Mixed",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Master all standard conditional patterns from zero to third conditional",
+    "Comprehensively use mixed conditionals in complex literary or scientific contexts",
+    "Manipulate alternative conjunctions like unless, as long as, and provided that",
+    "Apply formal stylistic inversion structures such as Should, Were, and Had"
+  ],
+  "prerequis": [
+    "Mastery of English tenses (Present Simple, Past Simple, Present Perfect, Past Perfect)",
+    "Understanding of modal auxiliaries (will, would, could, might)",
+    "Basic sentence clause structure (if-clause and main clause)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Standard Conditionals: From Zero to Third",
+      "explication_complete": [
+        "Conditional sentences express the dependence of one circumstance on another. They typically consist of an if-clause (condition) and a main clause (result). The choice of verb tenses within these clauses determines the degree of probability or the temporal frame of the hypothetical scenario.",
+        "The Zero Conditional is used for universal truths, scientific facts, or general habits where the condition always leads to the same result. The First Conditional addresses real or likely future situations, anchoring the condition in the present or future while projecting a probable consequence. The Second Conditional shifts focus to hypothetical or improbable situations in the present or future, imagining a reality contrary to current facts. Finally, the Third Conditional looks backward, speculating on past unrealities and their imagined past consequences."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Standard Conditional Structures",
+          "contenu": "Zero: If + Present Simple, Present Simple. First: If + Present Simple, Future Simple (will + base verb). Second: If + Past Simple, Conditional Present (would + base verb). Third: If + Past Perfect, Conditional Perfect (would have + past participle).",
+          "conclusion": "Tense selection reflects the speaker's assessment of probability and time reference."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application of Standard Conditionals in Context",
+          "contenu": "Examine the following sentences illustrating different tiers. 1. If it rains heavily in Dakar, streets flood (Zero). 2. If the Minister visits Saint-Louis tomorrow, students will welcome him (First). 3. If I were the Mayor of Thiès, I would improve public transport (Second). 4. If Fatou had revised harder, she would have passed her Baccalaureate examination (Third).",
+          "conclusion": "Notice how the grammatical shift modifies both time frame and factual reality."
+        }
+      ],
+      "formules": [
+        "Zero: If + Present, Present",
+        "First: If + Present, Will + V",
+        "Second: If + Past, Would + V",
+        "Third: If + Past Perfect, Would have + V-en"
+      ]
+    },
+    {
+      "titre": "2. Advanced Structures: Mixed Conditionals",
+      "explication_complete": [
+        "Mixed conditionals occur when the temporal timeframe of the if-clause differs from the timeframe of the main clause. They bridge past actions with present consequences, or present general states with past unrealized outcomes.",
+        "The most frequent combination merges a past unrealized condition (Third Conditional) with a present result (Second Conditional). For instance, an action not taken yesterday alters a person's current professional standing today. Conversely, a permanent present condition or trait can explain why a past event unfolded in a specific manner."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Mixed Conditional Formulas",
+          "contenu": "Type A (Past Condition -> Present Result): If + Past Perfect, would + base verb. Type B (Present/Permanent Condition -> Past Result): If + Past Simple, would have + past participle.",
+          "conclusion": "Ensure temporal consistency between the logical premise and its manifested consequence."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Common Pitfalls in Mixed Conditionals",
+          "contenu": "Do not mechanically mix tenses without logical justification. The mismatch must reflect a genuine temporal bridge between a past event and a present state, or vice versa.",
+          "conclusion": "Always analyze the timeline of both clauses before writing."
+        }
+      ],
+      "formules": [
+        "Type A: If + Past Perfect, Would + V",
+        "Type B: If + Past Simple, Would have + V-en"
+      ]
+    },
+    {
+      "titre": "3. Conjunctions of Condition and Formal Inversion",
+      "explication_complete": [
+        "Beyond the standard 'if', English employs specialized conjunctions to introduce conditions with specific nuances. 'Unless' acts as a negative conditional equivalent to 'if not'. 'As long as' and 'provided that' impose stringent prerequisites or conditions under which a statement holds true.",
+        "In formal registers, particularly in literature, official discourse, or advanced academic writing, the conjunction 'if' can be omitted through subject-auxiliary inversion. This stylistic device elevates the discourse, utilizing auxiliary verbs such as 'should', 'were', or 'had' placed at the very head of the conditional clause."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Inversion Transformation Technique",
+          "contenu": "To invert a conditional sentence: 1. Remove 'if'. 2. Invert the auxiliary verb and the subject. First conditional -> Should + subject + base verb. Second conditional -> Were + subject + noun/adjective/to-infinitive. Third conditional -> Had + subject + past participle.",
+          "conclusion": "Example: 'If I had known' transforms formally into 'Had I known'."
+        }
+      ],
+      "formules": [
+        "First Inversion: Should + S + V...",
+        "Second Inversion: Were + S + ...",
+        "Third Inversion: Had + S + V-en..."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identifying and Completing Standard Conditionals",
+      "enonce": "Complete the sentences with the correct form of the verbs in brackets, reflecting the appropriate standard conditional structure set in a Senegalese context. 1. If the fishermen of Hann Bay (use) ______ modern nets, they would catch more fish. 2. If the weather forecast is favorable, farmers in the Peanut Basin (start) ______ harvesting next week. 3. Water boils at 100 degrees Celsius if you (heat) ______ it.",
+      "corrige_etapes": [
+        "Analyze sentence 1: The main clause uses 'would catch' (Conditional Present), signaling a Second Conditional. The if-clause requires the Past Simple.",
+        "Result 1: used.",
+        "Analyze sentence 2: The if-clause uses 'is' (Present Simple) and refers to a probable future event, signaling a First Conditional.",
+        "Result 2: will start.",
+        "Analyze sentence 3: This expresses a scientific law, requiring the Zero Conditional.",
+        "Result 3: heat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Mastering Mixed Conditionals in Professional Scenarios",
+      "enonce": "Rewrite or complete the following sentences using mixed conditionals. 1. Moussa did not study computer science at university five years ago, so he is not working as a software engineer at a Dakar tech hub today. (If...). 2. Oumy is not fluent in English, so she did not secure the international scholarship last month.",
+      "corrige_etapes": [
+        "Analyze sentence 1: The condition is in the past ('did not study' -> Third Conditional premise), and the result is in the present ('is not working' -> Second Conditional result).",
+        "Apply Formula Type A: If Moussa had studied computer science at university five years ago, he would be working as a software engineer at a Dakar tech hub today.",
+        "Analyze sentence 2: The condition is a present state ('is not fluent' -> Second Conditional premise), and the result is in the past ('did not secure' -> Third Conditional result).",
+        "Apply Formula Type B: If Oumy were fluent in English, she would have secured the international scholarship last month."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Stylistic Transformation via Formal Inversion",
+      "enonce": "Rewrite the following formal and literary conditional sentences using subject-auxiliary inversion, removing the word 'if'. 1. If the government should implement stricter environmental policies, carbon emissions in industrial zones would decrease. 2. If I were in charge of urban planning in Thiès, I would expand green spaces. 3. If the customs officers had inspected the cargo thoroughly, they would have discovered the contraband.",
+      "corrige_etapes": [
+        "Sentence 1 transformation: Drop 'if' and invert 'the government' and 'should'. Result: Should the government implement stricter environmental policies, carbon emissions in industrial zones would decrease.",
+        "Sentence 2 transformation: Drop 'if' and invert 'I' and 'were'. Result: Were I in charge of urban planning in Thiès, I would expand green spaces.",
+        "Sentence 3 transformation: Drop 'if' and invert 'the customs officers' and 'had'. Result: Had the customs officers inspected the cargo thoroughly, they would have discovered the contraband."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which conditional type is used to express general truths and scientific facts?",
+      "options": [
+        "Zero Conditional",
+        "First Conditional",
+        "Second Conditional",
+        "Third Conditional"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Zero Conditional combines Present Simple in both clauses to state absolute truths or general rules."
+    },
+    {
+      "question": "Identify the correct structure for a Second Conditional sentence.",
+      "options": [
+        "If + Present Simple, Future Simple",
+        "If + Past Simple, Conditional Present (would + base verb)",
+        "If + Past Perfect, Conditional Perfect",
+        "If + Present, Present"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Second Conditional uses the Past Simple in the conditional clause and 'would' plus the base verb in the main clause for hypothetical present scenarios."
+    },
+    {
+      "question": "What does a mixed conditional combining a past condition and a present result look like?",
+      "options": [
+        "If + Present Simple, Present Simple",
+        "If + Past Simple, would have + past participle",
+        "If + Past Perfect, would + base verb",
+        "If + Future Simple, Past Simple"
+      ],
+      "correctIndex": 2,
+      "explanation": "Type A mixed conditionals employ Past Perfect in the if-clause to denote a past action, and 'would' + base verb in the main clause for a present consequence."
+    },
+    {
+      "question": "Which conjunction can replace 'if not' in conditional clauses?",
+      "options": [
+        "Provided that",
+        "As long as",
+        "Unless",
+        "Moreover"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Unless' inherently carries a negative conditional meaning equivalent to 'if not'."
+    },
+    {
+      "question": "Transform the sentence 'If I had known the truth' into its formal inverted form.",
+      "options": [
+        "Should I know the truth",
+        "Were I known the truth",
+        "Had I known the truth",
+        "Did I had known the truth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inverting a third conditional clause requires placing 'Had' at the beginning followed by the subject and the past participle."
+    },
+    {
+      "question": "Which sentence correctly illustrates a First Conditional structure?",
+      "options": [
+        "If it rains, the ground gets wet.",
+        "If you study hard, you will pass your Baccalaureate.",
+        "If I won the lottery, I would buy a house in Ngor.",
+        "If she had seen you, she would have greeted you."
+      ],
+      "correctIndex": 1,
+      "explanation": "Option 1 uses Present Simple ('study') and Future Simple ('will pass'), which defines the First Conditional for probable future outcomes."
+    }
+  ],
+  "fiche_memo": [
+    "Zero Conditional: If + Present Simple, Present Simple (Scientific facts / General truths).",
+    "First Conditional: If + Present Simple, Will + base verb (Probable future events).",
+    "Second Conditional: If + Past Simple, Would + base verb (Hypothetical present / Unreal future).",
+    "Third Conditional: If + Past Perfect, Would have + past participle (Unreal past / Regrets).",
+    "Mixed Conditional Type A: If + Past Perfect -> Present Result (Would + base verb).",
+    "Mixed Conditional Type B: If + Past Simple -> Past Result (Would have + past participle).",
+    "Formal Inversion replaces 'if' by fronting auxiliaries: Should, Were, Had."
+  ],
+  "lexique": [
+    {
+      "terme": "Conditional Clause",
+      "definition": "The subordinate clause introduced by 'if' or an equivalent conjunction that specifies the condition."
+    },
+    {
+      "terme": "Main Clause",
+      "definition": "The independent clause that expresses the consequence or result of the conditional premise."
+    },
+    {
+      "terme": "Hypothetical",
+      "definition": "Based on a suggested idea or imagined scenario rather than actual, proven facts."
+    },
+    {
+      "terme": "Inversion",
+      "definition": "A stylistic grammatical structure where the auxiliary verb precedes the subject for emphasis or formal tone."
+    },
+    {
+      "terme": "Unless",
+      "definition": "A conjunction meaning 'except on condition that' or 'if not'."
+    },
+    {
+      "terme": "Mixed Conditional",
+      "definition": "A sentence combining elements from different conditional types to bridge different temporal timeframes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "A comprehensive pedagogical exploration of English conditional structures, covering standard tiers from zero to third, advanced mixed conditionals, alternative conjunctions, and formal subject-auxiliary inversion."
+}

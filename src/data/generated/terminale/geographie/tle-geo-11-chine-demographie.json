@@ -1,0 +1,250 @@
+{
+  "id": "tle-geo-11-chine-demographie",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "La Chine : les problèmes démographiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Retracer l'evolution demographique chinoise du natalisme maoiste a la politique de l'enfant unique et a ses assouplissements.",
+    "Expliquer les consequences sociales majeures de la politique de l'enfant unique, notamment le vieillissement rapide de la population et le deficit de filles.",
+    "Decrire la repartition inegale de la population chinoise entre le littoral dynamique et l'Ouest interieur.",
+    "Analyser les flux migratoires internes et le role des travailleurs migrants nommes mingong dans la modernisation du pays."
+  ],
+  "prerequis": [
+    "Connaissance generale de la transition demographique et de ses differentes phases.",
+    "Notions de geographie humaine sur la repartition de la population mondiale et les dynamiques spatiales.",
+    "Compréhension des politiques publiques de controle de la natalite."
+  ],
+  "sections": [
+    {
+      "titre": "1. L'evolution demographique chinoise : du natalisme maoiste au controle drastique",
+      "explication_complete": [
+        "A l'avenement de la Republique populaire de Chine en 1949, les autorites dirigees par Mao Zedong adoptenet une politique ouvertement nataliste. Dans la pensee marxiste-leniniste de l'epoque, l'abondance de la main-d'œuvre est percue comme une force productive essentielle pour accelerer l'industrialisation et renforcer la puissance militaire du pays. La devise officielle proclame alors que 'chaque bouche nouvelle est accompagnee de deux mains'. Cette vision conduit a une explosion demographique spectaculaire, stimulee par l'amelioration relative des conditions sanitaires et de la securite alimentaire.",
+        "Cependant, cette croissance demographique effrenee se heurte rapidement aux limites de l'economie planifiee, culminant lors des crises alimentaires dramatiques du Grand Bond en avant entre 1958 et 1962. Face au risque de surpopulation chronique menacant la securite alimentaire et les efforts de developpement economique, le gouvernement commence a experimenter des campagnes de limitation des naissances des le debut des annees 1970 avec le slogan 'Un c'est bon, deux c'est assez, trois c'est trop'.",
+        "Le tournant radical intervient en 1979 avec l'instauration de la politique de l'enfant unique, mise en œuvre par Deng Xiaoping dans le cadre de sa politique de modernisation. Cette mesure autoritaire impose a la majorite des couples urbains et a une partie des ruraux de ne concevoir qu'un seul enfant, sous peine de lourdes sanctions financieres et administratives. Cette politique marque une rupture historique sans equivalent par son ampleur et son niveau de contrainte bureaucratique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La transition demographique en Chine",
+          "contenu": "La Chine a effectue sa transition demographique a un rythme inedit dans l'histoire humaine, contrainte par une intervention etatique massive qui a accelere artificiellement la baisse de la fecondite.",
+          "conclusion": "L'indice synthetique de fecondite est passe de plus de 6 enfants par femme dans les annees 1960 a moins de 1,5 au XXIe siecle, bien en deçà du seuil de renouvellement des generations."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une mesure demographique de grande ampleur",
+          "contenu": "Pour etudier une politique publique de population, il faut systematiquement analyser le contexte economique d'emergence, les modalites de coercition administrative, et les effets differes a court, moyen et long termes sur la structure par age."
+        }
+      ],
+      "formules": [
+        "Indice synthetique de fecondite (ISF) < 2,1 (seuil de renouvellement des generations)"
+      ]
+    },
+    {
+      "titre": "2. Les consequences structurelles : vieillissement et desequilibre des genres",
+      "explication_complete": [
+        "Si la politique de l'enfant unique a officiellement permis d'eviter la naissance de plusieurs centaines de millions de personnes, soulageant temporairement les ressources naturelles et les infrastructures, elle a engendre des desequilibres demographiques profonds et durables. Le premier effet majeur est le vieillissement rapide et anticipe de la population chinoise. La Chine risque de devenir 'vieux avant d'etre riche', c'est-a-dire d'affronter une crise de dependance des personnes agees alors que son niveau de developpement par habitant reste infer celui des pays occidentaux au moment de leur propre vieillissement.",
+        "Le second effet dramatique est le desequilibre structurel du ratio de masculinite a la naissance. En raison d'une tradition culturelle privilegiant la lignee patrilineaire et les garcons pour le soutien des parents ages, conjuguee a la limitation stricte a un seul enfant et a la generalisation des echographies medicales, la pratique des avortements selectifs et de la sous-declaration des filles a provoque un deficit chronique de femmes. Aujourd'hui, des millions de jeunes hommes, les 'garcons de cire', se trouvent dans l'incapacite de trouver une conjointe, creant des tensions sociales nouvelles.",
+        "Face a ces impasses, le gouvernement a procede a des assouplissements progressifs : autorisation d'un second enfant pour les couples dont les deux membres sont enfants uniques (2013), puis autorisation generalisee de deux enfants (2016), et enfin de trois enfants en 2021. Neanmoins, ces mesures incitatives rencontrent un succes mitige en raison du cout eleve de la vie urbaine, de l'education et de l'immobilier."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le piege du vieillissement demographique",
+          "contenu": "Le vieillissement de la population chinoise se traduit par une diminution de la population active (le dividende demographique s'inverse) et une surcharge insoutenable pour les systemes de pensions et de sante publique.",
+          "conclusion": "La pyramide des ages chinoise presente un retrecissement massif de la base et un elargissement progressif des tranches agees superieures."
+        }
+      ],
+      "formules": [
+        "Ratio de masculinite = Nombre de garcons pour 100 filles a la naissance (superieur a 115 en Chine durant les annees 2000)"
+      ]
+    },
+    {
+      "titre": "3. Fractures spatiales : la repartition inegale et les migrations des mingong",
+      "explication_complete": [
+        "La population chinoise est caracterisee par une inegalite spatiale extreme, illustree de maniere classique par la ligne Heihe-Tengchong. Cette ligne imaginaire divise le pays en deux parties demographiquement opposees : a l'Est, les plaines littorales et les deltas concentrent plus de 90 pour cent de la population sur une fraction du territoire national, beneficiant d'un dynamisme economique exceptionnel lie a l'ouverture aux investissements etrangers depuis 1978. A l'Ouest, les hauts plateaux, les desert et les montagnes (Tibet, Xinjiang, Qinghai) sont des espaces de tres faible peuplement, malgre la presence de minorites ethniques importantes.",
+        "Cette fracture spatiale a stimule l'un des plus grands mouvements migratoires de l'histoire humaine : l'exode rural massif vers les metropoles cotieres et les zones industrielles de l'Est. Ces migrants interieurs, evalues a plus de 290 millions de personnes, sont appeles les mingong ('travailleurs paysans').",
+        "Issus des campagnes pauvres de l'interieur, les mingong constituent la main-d'œuvre bon marche qui a bâti le 'miracle economique' chinois dans les secteurs du batiment, du textile et de la sous-traitance industrielle. Cependant, en raison du systeme strict du *hukou* (enregistrement residentiel), ils ont longtemps ete prives des services sociaux de base (education, sante, logement subventionne) dans les villes ou ils travaillent, vivant souvent dans une precarite juridique et sociale denoncee par les sociologues."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le systeme du Hukou",
+          "contenu": "Institue dans les annees 1950, le hukou lie l'acces aux droits sociaux et au lieu de residence legal de chaque citoyen, limitant de facto la mobilite spatiale et creant un statut de citoyen de seconde zone pour les migrants ruraux dans les villes.",
+          "conclusion": "Les reformes recentes tentent d'assouplir ce systeme pour integrer les mingong dans les metropoles de taille moyenne."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Etude de cas : Le contraste littoral / interieur",
+          "contenu": "Comparez la densite de la province du Guangdong (superieure a 600 hab/km2) avec celle de la region autonome du Tibet (inferieure a 3 hab/km2) pour illustrer la dichotomie spatiale chinoise.",
+          "conclusion": "Ce contraste s'explique par des facteurs historiques, climatiques, topographiques et economiques."
+        }
+      ],
+      "formules": [
+        "Densite de population = Population totale / Superficie en km2"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul et analyse de l'indice de fecondite",
+      "enonce": "Dans une region fictive simulant l'evolution chinoise, l'indice synthetique de fecondite est passe de 5,8 enfants par femme en 1970 a 1,2 en 2020. 1. Calculez le taux de variation global de cet indice. 2. Expliquez les consequences de ce taux sur le renouvellement des generations sachant que le seuil critique est de 2,1.",
+      "corrige_etapes": [
+        "Etape 1 : Calcul du taux de variation : ((1,2 - 5,8) / 5,8) * 100 = -4,6 / 5,8 * 100 = -79,31 pour cent.",
+        "Etape 2 : Analyse par rapport au seuil : Un indice de 1,2 est largement inferieur au seuil de renouvellement des generations (2,1). Cela signifie que chaque generation est plus petite que la precedente, conduisant mecaniquement a une diminution a terme de la population totale et a un vieillissement accelere."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La gestion des flux migratoires internes et le statut des mingong",
+      "enonce": "A partir de l'exemple des mingong a Shenzhen ou Shanghai, redigez un paragraphe argumente montrant comment la main-d'œuvre migrante a soutenu la croissance industrielle chinoise tout en subissant une marginalisation sociale liee au systeme du hukou.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le role economique des mingong : pilier de l'industrie manufacturiere d'exportation et des chantiers d'urbanisation massive.",
+        "Etape 2 : Analyser la contrainte administrative : le hukou bloque l'acces aux soins et a l'ecole pour les enfants de migrants dans les villes.",
+        "Etape 3 : Conclure sur les defis contemporains d'integration et d'attenuation des inegalites spatiales et sociales."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie : La Chine face au defi demographique",
+      "enonce": "Sujet : 'La politique de l'enfant unique en Chine : du triomphe apparente du controle demographique au piege structurel du vieillissement.' Vous traiterez ce sujet en montrant les motivations initiales, les consequences demographiques et sociales, ainsi que les reponses actuelles de l'Etat.",
+      "corrige_etapes": [
+        "Introduction : Definir la Chine comme puissance demographique (plus de 1,4 milliard d'habitants), poser la problematique autour du paradoxe d'un controle excessif devenu un frein au developpement durable, et annoncer le plan en deux parties (le controle et ses succes apparentees, puis les defis structurels et les assouplissements).",
+        "Developpement - Partie 1 : L'instauration de la politique en 1979 pour freiner une croissance galopante jugee incompatible avec l'essor economique, et ses resultats en terme de baisse rapide de la fecondite.",
+        "Developpement - Partie 2 : Les effets pervers profonds : vieillissement accelere de la population, contraction de la population active, et desequilibre du ratio de masculinite.",
+        "Developpement - Partie 3 : Les politiques correctrices recentes (passage a deux puis trois enfants) et leurs limites face au coût de la vie urbaine.",
+        "Conclusion : Bilan nuance montrant que la Chine est passee d'une crise de surpopulation a une crise de sous-natalite, posant la question de sa soutenabilite geostrategique future."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Lecture de carte : La ligne Heihe-Tengchong",
+      "enonce": "Decrivez la repartition de la population chinoise en vous appuyant sur la ligne Heihe-Tengchong et expliquez les facteurs physiques et economiques de cette disymetrie spatiale.",
+      "corrige_etapes": [
+        "Etape 1 : Localisation de la ligne reliant Heihe au nord-est a Tengchong au sud-ouest.",
+        "Etape 2 : Description de l'oppOSITION entre l'Est littoral (fortes densites, grandes aglomerations, activites industrielles et portuaires) et l'Ouest interieur (faibles densites, reliefs montagneux, arides ou steppiques).",
+        "Etape 3 : Mise en perspective avec l'attractivite economique generee par les zones economiques speciales (ZES) sur le littoral depuis 1978."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema cartographique simplifie de la Chine montrant la diagonale de Heihe-Tengchong separant l'Est dense et l'Ouest clairseme."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle annee la politique de l'enfant unique a-t-elle ete officiellement instauree en Chine ?",
+      "options": [
+        "1949",
+        "1966",
+        "1979",
+        "2016"
+      ],
+      "correctIndex": 2,
+      "explanation": "La politique de l'enfant unique a ete mise en place en 1979 sous la direction de Deng Xiaoping pour freiner la croissance demographique."
+    },
+    {
+      "question": "Quel est le nom donne aux travailleurs migrants interieurs en Chine ?",
+      "options": [
+        "Les mingong",
+        "Les hukou",
+        "Les mandarins",
+        "Les redguards"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les mingong designent ces millions de paysans venus des campagnes pour travailler dans les chantiers et les usines des villes cotieres."
+    },
+    {
+      "question": "Quel systeme administratif restreint la mobilite et l'acces aux services sociaux des migrants dans les villes chinoises ?",
+      "options": [
+        "Le ZES",
+        "Le Hukou",
+        "Le Maoisme",
+        "Le Dashijie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le hukou est le systeme d'enregistrement residentiel qui lie l'attribution des droits sociaux au lieu de naissance officiel."
+    },
+    {
+      "question": "Quelle ligne imaginaire separe la Chine orientale dense de la Chine occidentale peu peuplee ?",
+      "options": [
+        "La ligne de meridian de Greenwich",
+        "La ligne Heihe-Tengchong",
+        "La ligne de demarcation de Yan安",
+        "Le parallele 38 Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "La ligne Heihe-Tengchong est la frontiere demographique classique qui divise le pays en deux moities inegales."
+    },
+    {
+      "question": "Quelle est la consequence demographique majeure et anticipee de la politique de l'enfant unique aujourd'hui ?",
+      "options": [
+        "Un baby-boom incontrolable",
+        "Un vieillissement rapide de la population",
+        "Une egalite parfaite entre hommes et femmes",
+        "Un exode rural inverse vers les campagnes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La diminution de la fecondite combinee a l'augmentation de l'esperance de vie provoque un vieillissement acceleree de la structure par age."
+    },
+    {
+      "question": "Jusqu'a combien d'enfants par couple l'autorite chinoise a-t-elle elargi la limite lors de la reforme de 2021 ?",
+      "options": [
+        "Un seul",
+        "Deux enfants",
+        "Trois enfants",
+        "Pas de limite"
+      ],
+      "correctIndex": 2,
+      "explanation": "En face de la baisse continue de la natalite, la politique a ete assouplie en 2021 pour permettre a chaque couple d'avoir jusqu'a trois enfants."
+    }
+  ],
+  "fiche_memo": [
+    "1949 : Avenement de la Republique populaire de Chine et politique nataliste initiale (Mao Zedong).",
+    "1979 : Instauration de la politique de l'enfant unique par Deng Xiaoping pour freiner la croissance demographique.",
+    "Ligne Heihe-Tengchong : Separation spatiale entre l'Est littoral peuple et l'Ouest interieur clairseme.",
+    "Mingong : Travailleurs migrants ruraux essentiels au miracle economique mais marginalises socialement.",
+    "Hukou : Systeme d'enregistrement residentiel controlant l'acces aux prestations sociales urbaines.",
+    "Vieillissement demographique : Defi structurel majeur de la Chine contemporaine avec l'inversion du dividende demographique.",
+    "Assouplissement recent : Passage progressif a deux puis trois enfants face au declin de l'indice de fecondite."
+  ],
+  "lexique": [
+    {
+      "terme": "Mingong",
+      "definition": "Travailleurs migrants d'origine rurale constituant la principale main-d'œuvre des chantiers et des usines des metropoles cotieres chinoises."
+    },
+    {
+      "terme": "Hukou",
+      "definition": "Systeme d'enregistrement administratif des familles en Chine qui conditionne l'acces aux droits sociaux de base selon le lieu d'origine."
+    },
+    {
+      "terme": "Indice synthetique de fecondite (ISF)",
+      "definition": "Nombre moyen d'enfants qu'une femme en age de procreer aurait au cours de sa vie si les conditions de fecondite de l'annee demeuraient inchangees."
+    },
+    {
+      "terme": "Ligne Heihe-Tengchong",
+      "definition": "Trace demographique diagonal divisant la Chine en deux parties d'inegale densite de peuplement."
+    },
+    {
+      "terme": "Dividende demographique",
+      "definition": "Gain de croissance economique temporaire rendu possible par une structure par age favorable ou la population active est proportionnellement plus nombreuse que les personnes a charge."
+    },
+    {
+      "terme": "Ratio de masculinite",
+      "definition": "Rapport entre le nombre de garcons et le nombre de filles nes vivants ou presents dans une tranche d'age donnee."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la transition demographique de la Chine, de son passage d'un natalisme maoiste a la politique de l'enfant unique en 1979, des consequences sociales et spatiales (vieillissement, deficit de filles, fractures littorales) et du role des mingong."
+}

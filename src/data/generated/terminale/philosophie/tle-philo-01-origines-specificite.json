@@ -1,0 +1,228 @@
+{
+  "id": "tle-philo-01-origines-specificite",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Les origines et la spécificité de la réflexion philosophique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer le passage du mythe au logos",
+    "Distinguer la philosophie de la religion, de la science et du sens commun",
+    "Comprendre l'étonnement et le doute comme moteurs du questionnement"
+  ],
+  "prerequis": [
+    "Notions de base sur la culture et la société",
+    "Capacité à analyser un texte argumentatif"
+  ],
+  "sections": [
+    {
+      "titre": "1. Du mythe au logos : l'éveil critique",
+      "explication_complete": [
+        "L'acte de naissance de la philosophie en Grèce ancienne, aux VIe et Ve siècles avant notre ère, correspond à une rupture intellectuelle majeure qualifiée de passage du mythe au logos.",
+        "Le mythe, ou mythos, constitue une explication du monde et des origines fondée sur le récit fabuleux, la tradition sacrée et l'intervention de puissances surnaturelles ou divines. Il s'impose par l'autorité de la coutume et ne tolère pas la discussion critique.",
+        "Avec l'émergence de la cité (polis) et le développement de la démocratie, un espace de débat public se libère. Le logos, quant à lui, désigne la raison discursive, le discours argumenté, la recherche de causes rationnelles et l'explication logique du monde.",
+        "Cette mutation est inséparable de l'étonnement (thaumazein), que Platon et Aristote considèrent comme le commencement de la philosophie. C'est parce que l'être humain s'arrête pour contempler l'univers avec perplexité qu'il cherche à comprendre au-delà des apparences."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La rupture épistémologique du mythe au logos",
+          "contenu": "Le passage du mythe au logos marque le passage d'une explication par le récit surnaturel et dogmatique à une explication par la démonstration rationnelle et l'argumentation critique."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'exemple de Thalès de Milet",
+          "contenu": "Plutôt que d'attribuer les tremblements de terre à la colère de Poséidon (explication mythique), le philosophe présocratique Thalès avance que la Terre flotte sur l'eau et subit des mouvements analogues à ceux d'un navire. Même si cette hypothèse physique sera dépassée, la méthode d'investigation est désormais rationnelle."
+        }
+      ],
+      "formules": [
+        "Philosophie = Passage du Mythos au Logos"
+      ]
+    },
+    {
+      "titre": "2. L'étonnement et le doute : moteurs du questionnement",
+      "explication_complete": [
+        "Pour philosopher, il faut d'abord rompre avec l'évidence quotidienne et le sens commun. Le sens commun se contente d'opinions (doxa) non examinées, dictées par l'utilité pratique ou l'habitude.",
+        "L'étonnement bouleverse cette quiétude. Face à la complexité du réel, l'esprit prend conscience de son ignorance, ce qui constitue le premier pas vers la connaissance véritable, illustré par la formule socratique : Je sais que je ne sais rien.",
+        "À cet étonnement s'ajoute le doute méthodique. Qu'il s'agisse du doute cartésien, qui consiste à rejeter tout ce qui n'est pas certain pour bâtir la science sur un roc indubitable, ou du doute philosophique général, il permet de suspendre le jugement pour atteindre la vérité."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment problématiser une notion",
+          "contenu": "Problematiser consiste à refuser les évidences premières. Face à un sujet, il ne faut jamais répondre par un simple oui ou non immédiat, mais mettre en lumière la contradiction ou la tension interne que le sujet recèle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente avec le scepticisme destructeur",
+          "contenu": "Le doute philosophique ne doit pas être confondu avec un scepticisme stérile qui renoncerait à toute vérité. Il est un outil d'exigence intellectuelle visant à fonder la certitude."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Spécificité de la démarche philosophique",
+      "explication_complete": [
+        "La philosophie se distingue nettement des autres formes de pensée et d'activité humaine, bien qu'elle entretienne avec elles des relations étroites.",
+        "Face à la religion, la philosophie se différencie par son recours exclusif à la raison critique et à l'argumentation, là où la religion repose sur la foi, la révélation et le dogme sacré. La philosophie ne demande pas de croire, mais de comprendre.",
+        "Face à la science, la philosophie se distingue par son objet et sa méthode. La science découpe des objets particuliers et utilise l'expérimentation et la formalisation mathématique pour formuler des lois vérifiables. La philosophie, quant à elle, interroge le sens global de l'existence, les valeurs et les conditions de possibilité de la science elle-même (épistémologie).",
+        "Enfin, face au sens commun, la philosophie exige une rupture radicale : elle transforme l'opinion en savoir fondé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Distinction fondamentale : Philosophie et Science",
+          "contenu": "La science cherche le comment des phénomènes mesurables et expérimentaux, tandis que la philosophie recherche le pourquoi ultime et le sens des concepts."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition et distinction conceptuelle",
+      "enonce": "Expliquez brièvement en quoi la démarche philosophique se distingue du dogmatisme religieux à partir de la notion de liberté de pensée.",
+      "corrige_etapes": [
+        "Définir le dogmatisme religieux comme l'adhésion à des vérités révélées indiscutables.",
+        "Montrer que la philosophie fonde sa démarche sur l'examen critique et le refus de l'autorité aveugle.",
+        "Conclure que la philosophie fait de la liberté de penser son exigence fondamentale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'actualité du passage du mythe au logos",
+      "enonce": "Dans un contexte contemporain marqué par la prolifération des infox (fake news) et des croyances irrationnelles sur les réseaux sociaux, comment la méthode philosophique du logos reste-t-elle un rempart démocratique à Dakar ou ailleurs ?",
+      "corrige_etapes": [
+        "Analyser le phénomène des infox comme une résurgence de formes de croyances non vérifiées comparables aux anciens mythes.",
+        "Mettre en valeur le rôle de l'esprit critique et de l'argumentation rationnelle (le logos) prôné par la philosophie.",
+        "Établir le lien entre cette exigence rationnelle et la maturité du citoyen dans l'espace public démocratique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Sujet : La philosophie est-elle un luxe inutile face aux urgences socio-économiques de l'Afrique contemporaine ?",
+      "corrige_etapes": [
+        "Introduction : Amener le sujet en constatant les défis matériels et économiques, poser la problématique liée à l'utilité de la réflexion conceptuelle, annoncer le plan.",
+        "Première partie : Examiner l'idée selon laquelle la philosophie serait superflue face à la pauvreté ou au sous-développement matériel.",
+        "Deuxième partie : Montrer au contraire que la philosophie est indispensable pour penser le développement humain, la justice sociale, l'éthique politique et fonder les institutions.",
+        "Synthèse et conclusion : Dépasser l'opposition en affirmant que la liberté de penser et l'esprit critique constituent les conditions même d'un développement authentique et durable."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel concept grec désigne le discours rationnel opposé au mythe ?",
+      "options": [
+        "Doxa",
+        "Logos",
+        "Mythos",
+        "Pathos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le logos est le terme grec désignant la raison, le discours argumenté et la rationalité, par opposition au mythe."
+    },
+    {
+      "question": "Selon Platon et Aristote, quel sentiment est à l'origine de la philosophie ?",
+      "options": [
+        "La peur",
+        "L'étonnement",
+        "La colère",
+        "L'ambition"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'étonnement (thaumazein) face à l'incompréhension du monde pousse l'être humain à philosopher."
+    },
+    {
+      "question": "Quelle est la principale distinction entre philosophie et religion ?",
+      "options": [
+        "La philosophie n'a pas de concepts",
+        "La religion repose sur la foi et le dogme, la philosophie sur la raison critique",
+        "La philosophie refuse toute spiritualité",
+        "La religion utilise uniquement la démonstration mathématique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La religion exige la foi dans des vérités révélées, tandis que la philosophie exige la démonstration et l'examen critique."
+    },
+    {
+      "question": "Que signifie la célèbre formule socratique 'Je sais que je ne sais rien' ?",
+      "options": [
+        "Le désespoir intellectuel",
+        "La conscience de son ignorance comme point de départ du savoir",
+        "L'inutilité de l'étude",
+        "La négation de toute vérité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reconnaître son ignorance permet de se libérer des fausses certitudes du sens commun pour accéder à la véritable connaissance."
+    },
+    {
+      "question": "Qu'appelle-t-on la 'doxa' en philosophie ?",
+      "options": [
+        "La science exacte",
+        "L'opinion commune non fondée",
+        "La méthode expérimentale",
+        "Le raisonnement logique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La doxa désigne l'opinion, par opposition à l'épistémè (le savoir rigoureux)."
+    },
+    {
+      "question": "Quel penseur associe le doute méthodique à la recherche de la vérité ?",
+      "options": [
+        "René Descartes",
+        "Karl Marx",
+        "Friedrich Nietzsche",
+        "Auguste Comte"
+      ],
+      "correctIndex": 0,
+      "explanation": "René Descartes fait du doute méthodique le fondement de son édifice philosophique."
+    }
+  ],
+  "fiche_memo": [
+    "Le passage du mythe au logos marque la naissance de la philosophie en Grèce antique au VIe siècle avant J.-C.",
+    "Le mythe explique le monde par le récit fabuleux et sacré ; le logos l'explique par la raison et l'argumentation.",
+    "L'étonnement (thaumazein) et le doute sont les moteurs psychologiques et intellectuels du questionnement philosophique.",
+    "Le sens commun et la doxa (opinion) constituent les obstacles initiaux que la philosophie doit surmonter.",
+    "La philosophie se distingue de la religion par l'absence de dogme révélé et par l'usage exclusif de l'esprit critique.",
+    "La science étudie le comment des phénomènes mesurables, tandis que la philosophie interroge le sens et les fondements conceptuels."
+  ],
+  "lexique": [
+    {
+      "terme": "Logos",
+      "definition": "Terme grec signifiant la parole, la raison, le discours logique et argumenté."
+    },
+    {
+      "terme": "Mythos",
+      "definition": "Récit traditionnel, fabuleux, mettant en scène des dieux et des forces surnaturelles."
+    },
+    {
+      "terme": "Doxa",
+      "definition": "Opinion commune, croyance non fondée sur un examen critique."
+    },
+    {
+      "terme": "Thaumazein",
+      "definition": "Terme grec désignant l'étonnement ou l'admiration perplexe face au monde."
+    },
+    {
+      "terme": "Dogme",
+      "definition": "Affirmation considérée comme incontestable et imposée par l'autorité religieuse ou politique."
+    },
+    {
+      "terme": "Épistémologie",
+      "definition": "Étude critique des sciences, de leurs méthodes et de leurs principes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel de Philosophie Terminale",
+  "resume_court": "Étude approfondie de la genèse de la philosophie à travers la transition du mythe au logos, l'analyse du rôle de l'étonnement et du doute, et la démarcation entre la réflexion philosophique, la science, la religion et le sens commun."
+}

@@ -1,0 +1,237 @@
+{
+  "id": "tle-ang-21-science-technology",
+  "niveau": "terminale",
+  "serie": "S",
+  "matiere": "anglais",
+  "numero_chapitre": 21,
+  "titre_chapitre": "Theme: Science and Technology",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Master scientific and technological vocabulary (breakthrough, AI, genetic engineering, automation)",
+    "Weigh benefits (medicine, agriculture, efficiency) against ethical risks (privacy, job loss, bioethics)",
+    "Write balanced argumentative paragraphs for Serie S Bac exams"
+  ],
+  "prerequis": [
+    "Basic knowledge of global scientific trends",
+    "Ability to construct argumentative paragraphs in English",
+    "Understanding of environmental and ethical impacts of development"
+  ],
+  "sections": [
+    {
+      "titre": "1. Innovation as a Double-Edged Sword",
+      "explication_complete": [
+        "Scientific and technological progress has always been characterized by a profound ambivalence, perfectly captured by the concept of the double-edged sword. On one hand, humanity has witnessed unprecedented breakthroughs in medicine, agriculture, and information technology that elevate living standards and eradicate diseases.",
+        "On the other hand, the acceleration of automation, artificial intelligence, and genetic engineering introduces severe ethical, social, and economic risks. In the context of Senegal and West Africa, technological adoption must be critically evaluated to ensure it serves sustainable development rather than deepening socio-economic divides."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Argumentative Structure for Scientific Debates",
+          "contenu": "When writing about technology in the Baccalaureate examination, always structure your analysis by contrasting the tangible benefits (efficiency, problem-solving) with the potential hazards (unemployment, loss of privacy, ecological imbalance)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyzing a Technological Paradox",
+          "contenu": "Statement: Artificial intelligence improves diagnostic accuracy in hospitals but threatens administrative jobs. Analysis: The benefit lies in optimized healthcare delivery in urban centers like Dakar, while the risk involves workforce displacement in the tertiary sector."
+        }
+      ],
+      "formules": [
+        "On the one hand... On the other hand...",
+        "While it is undeniable that..., one must also consider..."
+      ]
+    },
+    {
+      "titre": "2. Advances in Medicine and Biotechnology",
+      "explication_complete": [
+        "Biotechnology and genetic engineering represent some of the most sensitive frontiers in contemporary science. Innovations such as CRISPR gene editing offer revolutionary solutions to hereditary diseases and agricultural resilience against climate change.",
+        "However, playing with the building blocks of life raises profound bioethical questions. The prospect of designer babies, patenting life forms, and unintended ecological consequences forces scientists, policymakers, and citizens to establish strict international and local regulatory frameworks."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Common Vocabulary Pitfall",
+          "contenu": "Do not confuse 'genetic modification' (altering an organism's DNA) with 'genetically modified organisms' (GMOs). In essays, ensure precise usage of scientific terminology."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Drafting a Paragraph on Bioethics",
+          "contenu": "Step 1: State the medical advantage. Step 2: Introduce the ethical dilemma. Step 3: Conclude with the need for ethical boundaries."
+        }
+      ],
+      "formules": [
+        "Genetically modified organisms (GMOs)",
+        "Bioethical considerations",
+        "Gene editing technology"
+      ]
+    },
+    {
+      "titre": "3. Automation, Artificial Intelligence, and the Future of Labor",
+      "explication_complete": [
+        "The fourth industrial revolution is fundamentally reshaping global labor markets. Automation and artificial intelligence promise unprecedented productivity gains, freeing humans from repetitive and dangerous tasks.",
+        "Nevertheless, this transition poses a major threat to employment, particularly in developing economies where educational systems may struggle to adapt fast enough. Ensuring digital inclusion and continuous professional retraining is paramount for nations aiming to harness the digital economy."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Use of Transition Words for Contrast",
+          "contenu": "Use connectors such as 'conversely', 'nevertheless', 'despite this', and 'on the flip side' to articulate the tension between technological advancement and labor market disruption."
+        }
+      ],
+      "formules": [
+        "Workforce displacement",
+        "Digital divide",
+        "Skill mismatch"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulary Matching on Tech Innovations",
+      "enonce": "Match the following terms (Artificial Intelligence, Genetic Engineering, Automation, Breakthrough) with their correct definitions in the context of modern technological advancements.",
+      "corrige_etapes": [
+        "Identify each term and its core scientific domain.",
+        "Match Artificial Intelligence with the simulation of human intelligence in machines.",
+        "Match Genetic Engineering with the direct manipulation of an organism's genes using biotechnology.",
+        "Match Automation with the use of equipment and information technologies to handle tasks previously done by humans.",
+        "Match Breakthrough with a sudden, dramatic, and important discovery or development."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Fill in the Blanks with Concessive Connectors",
+      "enonce": "Complete the following sentence about technology in Dakar with an appropriate connector: '... artificial intelligence enhances productivity in financial institutions, it also increases the risk of structural unemployment.'",
+      "corrige_etapes": [
+        "Analyze the relationship between the two clauses (contrast/concession).",
+        "Select an appropriate subordinating conjunction indicating concession.",
+        "Insert 'While' or 'Although' at the beginning of the sentence to form a grammatically correct and coherent statement."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Argumentative Paragraph Analysis",
+      "enonce": "Read the following short excerpt regarding agricultural technology in Senegal and identify the main argument, one supporting benefit, and one ethical risk mentioned.",
+      "corrige_etapes": [
+        "Read through the hypothetical passage on drought-resistant crops in the Peanut Basin.",
+        "Isolate the main thesis statement regarding the necessity of agricultural innovation.",
+        "Extract the benefit: increased crop yields despite irregular rainfall.",
+        "Extract the risk: heavy dependence on multinational seed corporations and potential loss of local seed sovereignty."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalaureate Style Essay Question",
+      "enonce": "Write a well-structured argumentative paragraph (120-150 words) discussing whether the rapid expansion of digital technology in urban centers like Diamniadio improves or threatens social equity in Senegal.",
+      "corrige_etapes": [
+        "Formulate a clear topic sentence introducing the dual impact of digital expansion in Diamniadio.",
+        "Develop an argument highlighting economic opportunities, modern infrastructure, and youth employment in tech startups.",
+        "Counterbalance with the risk of marginalizing rural populations who lack reliable internet access (the digital divide).",
+        "Conclude with a synthesizing sentence advocating for inclusive public policies."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the term 'breakthrough' signify in scientific contexts?",
+      "options": [
+        "A slow, declining trend",
+        "A major and sudden discovery",
+        "An ethical violation",
+        "A mechanical failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "A breakthrough refers to a sudden, dramatic, and important discovery that advances a field significantly."
+    },
+    {
+      "question": "Which of the following best defines 'automation'?",
+      "options": [
+        "Manual labor performed by skilled artisans",
+        "The complete eradication of software bugs",
+        "The use of machines to perform tasks previously done by humans",
+        "Natural agricultural methods"
+      ],
+      "correctIndex": 2,
+      "explanation": "Automation involves operating or controlling a process, device, or system by automatic means, replacing human labor."
+    },
+    {
+      "question": "What is a primary ethical concern regarding genetic engineering?",
+      "options": [
+        "Excessive electricity consumption",
+        "The potential alteration of fundamental building blocks of life and bioethics",
+        "Slow internet speeds in rural areas",
+        "High cost of traditional farming tools"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genetic engineering raises bioethical issues concerning altering life forms, designer babies, and ecological impacts."
+    },
+    {
+      "question": "What does the 'digital divide' refer to?",
+      "options": [
+        "The mathematical division of digital files",
+        "The gap between those with access to digital technology and those without",
+        "The separation between hardware and software engineers",
+        "The difference between analog and digital clocks"
+      ],
+      "correctIndex": 1,
+      "explanation": "The digital divide describes inequalities in access to, use of, or knowledge of information and communication technologies."
+    },
+    {
+      "question": "Which transition word is best suited to introduce a contrasting point in an essay?",
+      "options": [
+        "Furthermore",
+        "Consequently",
+        "Nevertheless",
+        "Similarly"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Nevertheless' is a concessive adverb used to introduce a point that contrasts with what has just been said."
+    }
+  ],
+  "fiche_memo": [
+    "Science and technology act as a double-edged sword offering both immense benefits and severe risks.",
+    "Key vocabulary includes: breakthrough, artificial intelligence, genetic engineering, automation, and digital divide.",
+    "Medical and agricultural advancements improve efficiency and combat diseases but provoke bioethical dilemmas.",
+    "Automation and AI boost productivity while threatening workforce stability and causing job displacement.",
+    "Balanced Baccalaureate essays must weigh advantages against ethical, social, and economic drawbacks.",
+    "Use appropriate transition markers (conversely, nevertheless, while, on the one hand) to structure arguments clearly."
+  ],
+  "lexique": [
+    {
+      "terme": "Breakthrough",
+      "definition": "A sudden, significant, and dramatic discovery or development in science or technology."
+    },
+    {
+      "terme": "Artificial Intelligence (AI)",
+      "definition": "The simulation of human intelligence in machines programmed to think and learn like humans."
+    },
+    {
+      "terme": "Genetic Engineering",
+      "definition": "The deliberate modification of the characteristics of an organism by manipulating its genetic material."
+    },
+    {
+      "terme": "Automation",
+      "definition": "The technique of making an apparatus, a process, or a system operate automatically without human intervention."
+    },
+    {
+      "terme": "Digital Divide",
+      "definition": "The economic, educational, and social inequalities between those who have computers and online access and those who do not."
+    },
+    {
+      "terme": "Bioethics",
+      "definition": "The ethics of medical and biological research and application."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of science and technology as a double-edged sword, analyzing medical breakthroughs, AI, automation, and bioethical challenges for Terminale S students."
+}

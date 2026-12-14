@@ -1,0 +1,243 @@
+{
+  "id": "tle-hist-02-relations-est-ouest",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Les relations Est-Ouest : la Guerre froide (1947-1991)",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Expliquer la rupture de 1947 a travers les doctrines Truman et Jdanov ainsi que le Plan Marshall.",
+    "Analyser les crises majeures de la premiere phase de la Guerre froide du blocus de Berlin a la crise des missiles de Cuba.",
+    "Retracer la periode de la detente, la reprise des tensions dite guerre fraiche et l'effondrement progressif du bloc sovietique."
+  ],
+  "prerequis": [
+    "Bilan de la Seconde Guerre mondiale et affaiblissement de l'Europe.",
+    "Emergence des deux superpuissances : les Etats-Unis et l'URSS.",
+    "Creation de l'ONU et nouvelle architecture des relations internationales."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les origines de la bipolarisation et la rupture de 1947",
+      "explication_complete": [
+        "La Grande Alliance scellee pendant la Seconde Guerre mondiale entre les democraties occidentales et l'URSS vole en eclats des la defaite de l'Axe. Les desaccords profonds sur l'avenir de l'Europe liberee et l'antagonisme ideologique entre capitalisme liberal et socialisme marxiste-leniniste provoquent une partition ideologique et geographique du monde.",
+        "En mars 1947, le president americain Harry Truman enonce une doctrine fondee sur le containment ou endiguement du communisme. Cette volonte politique se traduit economiquement par le European Recovery Program, connu sous le nom de Plan Marshall, propose en juin 1947 pour reconstruire l'Europe et souder les economies occidentales sous influence americaine.",
+        "En reponse, l'URSS organise sa riposte strategique. Andre Jdanov presente a la conference de Szklarska Poreba en septembre 1947 la doctrine jdanovienne qui divise le monde en deux camps irreductibles : le camp imperialiste dirige par les Etats-Unis et le camp anti-imperialiste et democratique emmene par l'URSS. L'institutionnalisation de cette fracture passe par la creation du Kominform puis du Comecon."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La definition de la Guerre froide",
+          "contenu": "Conflit multidimensionnel ideologique, economique, politique et psychologique sans confrontation militaire directe entre les deux superpuissances, caracterise par la course aux armements et la formation de blocs militaires antagonistes."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'un discours officiel en dissertation d'histoire",
+          "contenu": "Pour etudier une doctrine comme celle de Truman ou de Jdanov, il faut identifier l'emetteur, le contexte historique precis, la nature du document, les objectifs strategiques sous-jacents et la portee immediate sur les relations internationales."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les crises majeures et l'epreuve des blocs (1948-1962)",
+      "explication_complete": [
+        "L'Europe et le monde deviennent le theatre d'affrontements indirects ou peripheriques qui font craindre l'eclatement d'un conflit nucleaire global. Le premier grand test est le blocus de Berlin entre juin 1948 et mai 1949, auquel les Etats-Unis repondent par un pont aerien massif, entrainant la division de l'Allemagne en deux Etats distincts en 1949 : la RFA et la RDA.",
+        "En Asie, la guerre de Coree (1950-1953) marque la premiere application militaire de la politique d'endiguement americaine hors d'Europe. Le conflit se solde par un retour au statu quo ante le long du 38e parallele nord, officialisant la partition durable de la peninsule.",
+        "La tension monte d'un cran au debut des annees 1960 avec la construction du mur de Berlin en aout 1961 par les autorites est-allemandes pour stopper l'exode des populations vers l'Ouest. L'apogee du risque atomique est atteint avec la crise des missiles de Cuba en octobre 1962, ou l'installation de rampes de lissage sovietiques a proximite immediate des cotes americaines plonge le monde au bord de la guerre nucleaire avant un compromis in extremis."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le compromis de la crise de Cuba (1962)",
+          "contenu": "Krouchtchev accepte de demanteler les rampes de missiles a Cuba en echange de l'engagement public des Etats-Unis de ne pas envahir l'ile et du retrait secret de missiles americains bases en Turquie.",
+          "conclusion": "Cette crise demontre l'urgence absolue de creer des canaux de communication directs entre Washington et Moscou."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion frequente sur les alliances militaires",
+          "contenu": "Ne pas confondre l'OTAN cree en 1949 pour le bloc occidental et le Pacte de Varsovie signe en 1955 pour le bloc de l'Est."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. De la Detente a la guerre fraiche (1963-1985)",
+      "explication_complete": [
+        "Apres l'electrochoc de la crise de Cuba, les deux Grands entament une phase de cohabitation pacifique qualifiee de Detente (1963-1979). Cette periode est marquee par la signature d'accords de limitation des armements strategiques, notamment les traites SALT I en 1972, et l'acte final d'Helsinki en 1975 qui consacre l'inviolabilite des frontieres europeennes tout en posant la question des droits de l'homme.",
+        "Cependant, cette ouverture cède la place a la fin des annees 1970 a la 'guerre fraiche'. L'invasion de l'Afghanistan par l'armee sovietique en decembre 1979 brise la dynamique de la Detente. Les Etats-Unis ripostent sous la mandature de Ronald Reagan par le boycott des Jeux olympiques de Moscou en 1980 et le lancement du projet de l'Initiative de defense strategique en 1983.",
+        "Face a cette surenchere technologique et militaire, l'economie sovietique s'essouffle gravement, incapable de soutenir le rythme impose par la puissance americaine."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les limites de la Detente",
+          "contenu": "La Detente ne signifie pas la fin de la competition ideologique mondiale. Des conflits peripheriques majeurs persistent, notamment la guerre du Vietnam ou les engagements dans le Tiers-Monde."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. L'effondrement du bloc sovietique et la fin de la bipolairite (1985-1991)",
+      "explication_complete": [
+        "L'arrivee au pouvoir de Mikhail Gorbatchev a la tete de l'URSS en mars 1985 change radicalement la donne. Conscient de l'impasse economique et sociale de son pays, il lance deux reformes majeures : la Perestroika (restructuration economique) et la Glasnost (transparence politique).",
+        "Sur le plan exterieur, Gorbatchev renonce a la doctrine Brejnev et retire les troupes sovietiques d'Afghanistan, tout en laissant les peuples d'Europe de l'Est decider de leur sort. C'est l'effet 'Sinatra'. En novembre 1989, la chute du mur de Berlin symbolise l'effondrement des regimes communistes en Europe centrale et orientale sans intervention militaire sovietique.",
+        "L'annee 1991 consacre la fin definitive de la Guerre froide. Apres l'echec du putsch d'août a Moscou, l'URSS est dissoute le 26 decembre 1991, laissant place a un monde desormais unipolaire domina par la superpuissance americaine."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structure d'une synthese sur la fin de la Guerre froide",
+          "contenu": "Il convient d'articuler l'analyse autour de trois facteurs determinants : l'echec economique structurel du modele sovietique, l'audace reformatrice de Gorbatchev et la pression exterieure exercee par la politique reaganienne."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Etude de texte : La doctrine Truman et l'endiguement",
+      "enonce": "A partir de vos connaissances et du cours, expliquez en deux paragraphes comment le discours de Harry Truman en mars 1947 marque une rupture fondamentale dans la politique exterieure des Etats-Unis vis-a-vis de l'URSS.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le contexte de 1947 marque par la fin de la Grande Alliance et la montee des tensions en Europe.",
+        "Etape 2 : Analyser le contenu de la doctrine Truman axee sur le containment pour empecher l'expansion du communisme.",
+        "Etape 3 : Montrer la traduction pratique de cette doctrine avec le Plan Marshall la meme annee."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Cartographie et analyse des crises de la Guerre froide",
+      "enonce": "Identifiez les principales zones de friction entre les blocs de 1947 a 1962 en precisant pour chacune la nature de la crise et son impact sur les relations internationales.",
+      "corrige_etapes": [
+        "Etape 1 : Localiser Berlin (1948-1949 et 1961) comme symbole de la division de l'Europe et de l'Allemagne.",
+        "Etape 2 : Examiner la Coree (1950-1953) comme confrontation militaire directe par allies interposes en Asie.",
+        "Etape 3 : Etudier Cuba (1962) comme paroxysme du risque nucleaire menant a la recherche d'une communication directe."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte schematique du monde bipolaire montrant les foyers de crise majeurs en Europe Berlin, en Asie Coree et dans les Caraibes Cuba entre 1947 et 1962."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Les causes de l'effondrement de l'URSS",
+      "enonce": "Redigez l'introduction et le plan detaille d'une dissertation portant sur le sujet suivant : 'Les facteurs internes et externes de la chute de l'URSS (1985-1991)'.",
+      "corrige_etapes": [
+        "Etape 1 : Rediger l'accroche historique, definir les termes du sujet, poser la problematique autour de la conjonction des faiblesses internes et des pressions externes, et annoncer le plan.",
+        "Etape 2 : Developper dans la premiere partie les facteurs internes de l'effondrement l'inefficacite du systeme planifie, l'echec des reformes de Gorbatchev et les revendications nationalitaires.",
+        "Etape 3 : Analyser dans la seconde partie les facteurs externes la course aux armements insoutenable face aux Etats-Unis et l'abandon de la doctrine Brejnev."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Chronologie critique de la Detente",
+      "enonce": "Classez par ordre chronologique les evenements suivants et justifiez leur role dans l'avenement de la Detente : Accords SALT I, Crise des missiles de Cuba, Acte final d'Helsinki.",
+      "corrige_etapes": [
+        "Etape 1 : Octobre 1962, crise de Cuba prise de conscience du danger supreme.",
+        "Etape 2 : 1972, accords SALT I limitation des armements strategiques.",
+        "Etape 3 : 1975, Acte final d'Helsinki reconnaissance des frontieres et respect des droits de l'homme."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle annee est proclamee la doctrine Truman ?",
+      "options": [
+        "1945",
+        "1947",
+        "1949",
+        "1955"
+      ],
+      "correctIndex": 1,
+      "explanation": "La doctrine Truman est enoncee en mars 1947 pour oficialiser la politique d'endiguement du communisme."
+    },
+    {
+      "question": "Quel evenement marque l'apogee des risques de guerre nucleaire en 1962 ?",
+      "options": [
+        "Le blocus de Berlin",
+        "La guerre de Coree",
+        "La crise des missiles de Cuba",
+        "L'invasion de l'Afghanistan"
+      ],
+      "correctIndex": 2,
+      "explanation": "La decouverte de rampes de lissages sovietiques a Cuba en octobre 1962 plonge le monde au bord du conflit atomique."
+    },
+    {
+      "question": "Comment nomme-t-on la politique de restructuration economique menee par Mikhail Gorbatchev ?",
+      "options": [
+        "Glasnost",
+        "Perestroika",
+        "Kominform",
+        "Containment"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Perestroika designe la restructuration economique lancee en URSS des 1985."
+    },
+    {
+      "question": "Quelle alliance militaire est creee par le bloc occidental en 1949 ?",
+      "options": [
+        "Le Pacte de Varsovie",
+        "Le Kominform",
+        "L'OTAN",
+        "Le Comecon"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Organisation du Traite de l'Atlantique Nord est signee en avril 1949."
+    },
+    {
+      "question": "Quel traite symbolise la reconnaissance des frontieres europeennes pendant la Detente en 1975 ?",
+      "options": [
+        "Les accords SALT I",
+        "L'Acte final d'Helsinki",
+        "Le traite de Rome",
+        "Les accords de Yalta"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Acte final d'Helsinki signe en 1975 confirme l'inviolabilite des frontieres issues de la Seconde Guerre mondiale en Europe."
+    }
+  ],
+  "fiche_memo": [
+    "La Guerre froide est un conflit bipolaire sans affrontement direct entre les Etats-Unis et l'URSS (1947-1991).",
+    "La rupture de 1947 est scellee par la doctrine Truman et la doctrine Jdanov.",
+    "Le Plan Marshall (1947) organise la reconstruction de l'Europe occidentale sous tutelle americaine.",
+    "Les crises majeures incluent le blocus de Berlin (1948), la guerre de Coree (1950) et la crise de Cuba (1962).",
+    "La Detente (1963-1979) permet une baisse relative des tensions et la signature d'accords de desarmement SALT.",
+    "L'arrivee de Mikhail Gorbatchev en 1985 en URSS accelere les reformes de la Perestroika et de la Glasnost.",
+    "La chute du mur de Berlin en novembre 1989 et la dissolution de l'URSS en decembre 1991 marquent la fin de la Guerre froide."
+  ],
+  "lexique": [
+    {
+      "terme": "Bipolarisation",
+      "definition": "Organisation du monde autour de deux puissances ou blocs antagonistes pendant la Guerre froide."
+    },
+    {
+      "terme": "Containment",
+      "definition": "Politique americaine d'endiguement visant a bloquer l'expansion du communisme dans le monde."
+    },
+    {
+      "terme": "Detente",
+      "definition": "Phase de rechauffement et de moderation des relations entre les Etats-Unis et l'URSS de 1963 a 1979."
+    },
+    {
+      "terme": "Perestroika",
+      "definition": "Politique de restructuration economique engagee par Mikhail Gorbatchev en URSS a partir de 1985."
+    },
+    {
+      "terme": "Glasnost",
+      "definition": "Politique de transparence politique et d'ouverture democratique menee en URSS sous Gorbatchev."
+    },
+    {
+      "terme": "Kominform",
+      "definition": "Bureau d'information des partis communistes cree en 1947 pour unifier la strategie du bloc de l'Est."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel"
+}

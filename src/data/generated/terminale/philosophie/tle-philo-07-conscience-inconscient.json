@@ -1,0 +1,258 @@
+{
+  "id": "tle-philo-07-conscience-inconscient",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "philosophie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Conscience et inconscient",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Definir la conscience psychologique et morale a travers Descartes, Husserl et Sartre",
+    "Expliquer l'hypothese freudienne de l'inconscient avec le Ça, le Moi et le Surmoi ainsi que le refoulement",
+    "Evaluer le debat philosophique sur la responsabilite face a l'inconscient en confrontant la psychanalyse aux critiques d'Alain et de Sartre"
+  ],
+  "prerequis": [
+    "Notion de sujet et de personne",
+    "La question de la verite et de la connaissance de soi",
+    "Le probleme de la liberte et du determinisme"
+  ],
+  "sections": [
+    {
+      "titre": "1. La conscience : transparence, reflexion et intentionnalite",
+      "explication_complete": [
+        "La conscience est traditionnellement definie comme la faculty immediate ou mediate par laquelle l'esprit se saisit de ses propres etats et du monde exterieur. Longtemps assimilee a une substance transparente a elle-meme, elle trouve en Rene Descartes son formulateur classique. Avec le celebre cogito, ergo sum (je pense, donc je suis), la conscience s'affirme comme une certitude premiere et indubitable. Pour Descartes, penser c'est douter, vouloir, affirmer, nier, imaginer et sentir ; c'est donc exercer une activite spirituelle dont le sujet est immediatement conscient. Le sujet pensant est une res cogitans, une chose pensee, dont l'essence est la pensee. Ainsi, connaitre, c'est pour l'esprit se retourner vers soi-meme dans un acte de reflexion pure.",
+        "Cependant, cette conception de la conscience-substance fait l'objet d'une profonde revision au vingtieme siecle avec la phenomenologie, notamment sous l'impulsion d'Edmund Husserl et de Jean-Paul Sartre. Pour Husserl, la conscience n'est point un recipient clos sur lui-meme ni une substance isolee, mais elle possede une structure fondamentale : l'intentionnalite. Dire que la conscience est intentionnelle, c'est affirmer avec la formule celebre qu'elle est toujours conscience de quelque chose. Elle est tournee vers l'exterieur, ouverte sur le monde et les objets qui la peuplent. La perception, le desir, le souvenir ne sont pas des contenus interieurs inertes, mais des visees qui se rapportent a un objet autre qu'elles-memes.",
+        "Jean-Paul Sartre prolonge et radicalise cette approche dans L'Etre et le Neant en introduisant la distinction entre conscience reflexive et conscience pre-reflexive. La conscience n'a pas besoin de faire un retour sur elle-meme pour exister ; elle est conscience d'elle-meme sur le mode non thetique ou non positionnel. Lorsque Pierre lit un livre a la terrasse d'un cafe a Dakar, il est absorbe par sa lecture. Sa conscience est tout entiere dirigee vers le texte, mais elle est en meme temps implicitement consciente de lire, sans quoi il n'y aurait ni experience ni conscience. Cette transparence radicale fait de la conscience un neant d'etre, une liberte pure qui se fait au fur et a mesure de ses choix, excluant par la meme toute hypothese d'un contenu psychologique cache ou inconscient."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le Cogito cartesien",
+          "contenu": "Le doute methodique conduit a l'intuition originaire du cogito : meme si je suis trompe par un malin genie, il faut que je sois pour etre trompe. La pensee est le propre de l'esprit qui se garantit lui-meme son existence."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une citation philosophique",
+          "contenu": "Face a une formule comme 'toute conscience est conscience de quelque chose', il convient d'identifier l'auteur (Husserl), de definir le concept cle (l'intentionnalite) et de montrer en quoi cette these rompt avec le cartesianisme."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration de l'intentionnalite",
+          "contenu": "Regarder un match de navetanes a l'foyer de jeunes de Thies : la conscience n'est pas enfermee dans le cerveau du spectateur, elle est completement investie dans l'appreciation du jeu, du ballon et des supporters.",
+          "conclusion": "La conscience est extase, c'est-a-dire sortie de soi vers le monde."
+        }
+      ],
+      "formules": [
+        "Cogito, ergo sum (Descartes)",
+        "Toute conscience est conscience de quelque chose (Husserl)"
+      ]
+    },
+    {
+      "titre": "2. L'hypothese freudienne de l'inconscient et la topique psychique",
+      "explication_complete": [
+        "La decouverte de l'inconscient par Sigmund Freud constitue une revolution epistemologique majeure qui brise le dogme de la transparence de la conscience. Contre l'idee cartesien selon laquelle l'esprit se reduit a ce dont il a conscience, Freud affirme que le psychisme ne se limite pas au conscient. L'appareil psychique est compare a un iceberg : la partie consciente n'en est que la surface emergee, tandis que la masse immenso et determinante demeure immergee dans l'inconscient. Pour rendre compte de cette complexite, Freud elabore deux topiques successives.",
+        "Dans la seconde topique, l'appareil psychique est structure en trois instances majeures : le Ça, le Moi et le Surmoi. Le Ça represente le pôle pulsionnel de la personnalite. Il est entierement inconscient, regis par le principe de plaisir et cherche la satisfaction immediate des pulsions eros (vie) et thanatos (mort), sans se soucier de la realite ni de la morale. Le Surmoi constitue l'heritage moral et culturel intériorise, forme par l'education, les interdictions parentales et les valeurs de la societe. Il joue le role de censeur et exerce une pression culpabilisante sur le Moi. Enfin, le Moi est la instance mediatrice. Soumis a rude epreuve, il tente de concilier les exigences tyranniques du Ça, les interdits rigides du Surmoi et les contraintes de la realite exterieure. C'est le lieu de l'angoisse et des mecanismes de defense.",
+        "Le passage du Ça au conscient est regule par un mecanisme fondamental : le refoulement. Face a des desirs, des idees ou des souvenirs juges traumatisants ou incompatibles avec les exigences morales du Surmoi, le Moi met en place le refoulement pour rejeter ces elements dans l'inconscient. Neanmoins, le refoule ne disparait pas ; il continue d'agir et cherche a faire surface par des voies detournees. C'est ainsi que se manifestent les actes manques, les lapsus, les reves (consideres par Freud comme la voie royale menant a l'inconscient) et les symptomes nevrotiques. La psychanalyse se propose precisement de decrypter ces formations de l'inconscient pour ramener a la conscience le conflit initial et liberer le sujet de sa souffrance."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les instances de la seconde topique",
+          "contenu": "Le Ça demande ('je veux tout tout de suite'), le Surmoi interdit ('tu ne dois pas'), et le Moi negocie avec la realite en cherchant un equilibre preccaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion courante sur l'inconscient",
+          "contenu": "Ne pas confondre l'inconscient freudien (instance dynamique peuplee de desirs refoules) avec l'inconscient au sens biologique ou simple absence de vigilance (l'evanouissement ou le sommeil sans reve)."
+        }
+      ],
+      "formules": [
+        "Le Moi n'est pas maitre dans sa propre maison (Freud)"
+      ]
+    },
+    {
+      "titre": "3. Le debat sur la responsabilite : critique de l'inconscient par Alain et Sartre",
+      "explication_complete": [
+        "L'introduction de l'inconscient par Freud suscite de vives polemiques philosophiques, notamment de la part de penseurs attaches a la responsabilite morale et a la souverainete du sujet. Alain (Emile Chartier), dans ses Propos sur le censeur, livre une critique feroce de la psychanalyse. Pour Alain, l'inconscient est une hypothese inutile et dangereuse qui mythifie la psychologie. En effet, en inventant des instances occultes comme le Ça ou le Censeur, la psychanalyse transforme des notions morales en entites mecaniques. Alain refuse l'idee d'un double moi et soutient que l'homme est entierement transparent a lui-meme dans l'action. Pour lui, le censeur freudien est deja conscient de ce qu'il interdit, car on ne peut cacher a soi-meme ce que l'on sait deja. Supposer un inconscient, c'est decharger le sujet de sa responsabilite en invoquant des forces obscures qui agiraient a sa place.",
+        "Jean-Paul Sartre adopte une position tout aussi critique dans L'Etre et le Neant en rejetant le concept de refoulement freudien. Selon Sartre, la psychanalyse empirique commet une erreur logique fondamentale en fragmentant la conscience. Pour que le censeur puisse refouler un desir sans que le Moi ne le sache, il faudrait que le censeur sache precisement ce qu'il refoule, ce qui implique qu'il ait conscience de ce desir. Par consequent, le refoulement suppose deja la conscience de ce qui est refoule. Sartre remplace l'inconscient par le concept de mauvaise foi : le sujet se ment a lui-meme sciemment. L'individu choisit de dissimuler la verite a sa propre conscience pour fuir l'angoisse de sa responsabilite. Ainsi, il n'y a pas d'inconscient psychologique ; ce que l'on nomme inconscient n'est qu'une creation de la mauvaise foi, une maniere pour l'homme de se decharger du fardeau de sa liberte radicale.",
+        "Ce debat souleve une question ethique et juridique fondamentale : quel est le statut de la responsabilite humaine ? Si nos actes sont determines par des pulsions inconscientes qui echappent a notre controle, pouvons-nous encore etre tenus pour responsables devant la justice ou la morale ? Face au determinisme psychanalytique qui risque de dissoudre le sujet moral dans le fatalisme biologique ou psychologique, la philosophie existentialiste et spiritualiste rappelle que l'homme est toujours project et auteur de ses actes. Meme si l'heritage ou les traumatismes pèsent sur notre existence, la conscience garde le pouvoir de reprendre l'histoire de sa vie par le choix et l'engagement."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La critique existentialiste",
+          "contenu": "L'homme n'est pas defini par un passe ou par un inconscient qui le determine, mais par son avenir et ses choix presents. 'L'existence precede l'essence'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'acte manque selon Alain",
+          "contenu": "Oublier un rendez-vous important a Dakar n'est pas le fruit d'un inconscient mysterieux, mais la marque d'une negligence consciente ou d'un desinteret reel que l'on refuse d'assumer franchement.",
+          "conclusion": "L'explication par l'inconscient releve de l'alibi psychologique."
+        }
+      ],
+      "formules": [
+        "L'inconscient est une mythologie moderne (Alain)",
+        "La mauvaise foi est un mensonge a soi-meme au sein de l'unite de la conscience (Sartre)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse du Cogito cartesien",
+      "enonce": "Expliquez en quoi le doute methodique de Descartes permet d'etablir la certitude de la conscience.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le doute cartesien comme un doute hyperbolique visant a rejeter toutes les opinions incertaines.",
+        "Etape 2 : Montrer que meme dans l'hypothese d'un trompeur supreme, le doute lui-meme prouve l'existence du sujet qui doute.",
+        "Etape 3 : Conclure sur la formule fondatrice 'cogito, ergo sum' qui etablit la conscience comme substance pensante."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le statut du reve chez Freud",
+      "enonce": "Analysez la these selon laquelle 'le reve est la voie royale qui mene a l'inconscient'. Discutez cette affirmation a la lumiere des critiques existentialistes.",
+      "corrige_etapes": [
+        "Etape 1 : Exposer la conception freudienne du reve comme satisfaction hallucinee d'un desir refoule (contenu latent et contenu manifeste).",
+        "Etape 2 : Expliquer comment le travail du reve (condensation, deplacement) deguise le desir pour tromper la censure.",
+        "Etape 3 : Introduire la contre-argumentation sartrienne qui refuse l'idee d'un sens cache independant du sujet, voyant dans le reve une production de la conscience elle-meme."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique",
+      "enonce": "Sujet : L'inconscient supprime-t-il la responsabilite humaine ? Redigez un plan detaille avec introduction, developpement en trois parties et conclusion.",
+      "corrige_etapes": [
+        "Etape 1 : Introduction amenee par la definition de la conscience et de l'inconscient, problematique sur le conflit entre determinisme psychanalytique et responsabilite morale.",
+        "Etape 2 : Premiere partie : Oui, l'inconscient semble abolir la responsabilite en revelant que nos actes echappent au controle de la conscience (le poids du Ça et des refoulements).",
+        "Etape 3 : Deuxieme partie : Non, la psychanalyse elle-meme vise a rendre le sujet responsable en l'invitant a s'approprier son histoire par la therapie.",
+        "Etape 4 : Troisieme partie : Depassement par la critique existentialiste (Sartre, Alain) affirmant que l'inconscient est un alibi de la mauvaise foi et que l'homme demeure souverainement libre.",
+        "Etape 5 : Conclusion resumant les arguments et ouvrant sur la question de la responsabilite penale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Distinction des instances psychiques",
+      "enonce": "A partir d'un cas pratique dans une administration a Saint-Louis, illustrez le conflit entre le Ça, le Moi et le Surmoi.",
+      "corrige_etapes": [
+        "Etape 1 : Presenter le cas d'un agent public tente de ceder a la corruption (le Ça pousse au profit facile).",
+        "Etape 2 : Montrer l'intervention du Surmoi (les valeurs familiales, religieuses et l'ethique professionnelle interdisant l'acte).",
+        "Etape 3 : Montrer le role d'arbitrage du Moi qui doit decider d'executer ou non la procedure legale sous le regard de la loi."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui est l'auteur de la formule 'Cogito, ergo sum' ?",
+      "options": [
+        "Sigmund Freud",
+        "Rene Descartes",
+        "Jean-Paul Sartre",
+        "Edmund Husserl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes etablit la certitude premiere de l'existence du sujet pensant a travers le doute methodique."
+    },
+    {
+      "question": "Que signifie l'intentionnalite de la conscience selon Husserl ?",
+      "options": [
+        "La conscience est fermee sur elle-meme",
+        "La conscience a toujours un projet malveillant",
+        "Toute conscience est conscience de quelque chose",
+        "La conscience se reduit a l'inconscient"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'intentionnalite exprime la direction de la conscience vers un objet exterieur."
+    },
+    {
+      "question": "Quelle instance psychique represente la censure morale selon Freud ?",
+      "options": [
+        "Le Ça",
+        "Le Moi",
+        "Le Surmoi",
+        "L'inconscient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Surmoi incarne l'interiorisation des interdits parentaux et sociaux."
+    },
+    {
+      "question": "Quel philosophe qualifie l'inconscient de 'mythologie moderne' ?",
+      "options": [
+        "Alain",
+        "Sartre",
+        "Descartes",
+        "Freud"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alain critique vertement la psychanalyse qu'il accuse de transformer des notions morales en entites mecaniques."
+    },
+    {
+      "question": "Comment Sartre designe-t-il le mensonge a soi-meme ?",
+      "options": [
+        "Le refoulement",
+        "La mauvaise foi",
+        "L'alienation",
+        "La censure"
+      ],
+      "correctIndex": 1,
+      "explanation": "La mauvaise foi est le concept sartrien qui remplace le refoulement freudien."
+    },
+    {
+      "question": "Quel est le moteur principal du Ça selon la psychanalyse ?",
+      "options": [
+        "Le principe de realite",
+        "Le principe de plaisir",
+        "La volonte de puissance",
+        "Le devoir moral"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Ça est entierement regis par la recherche immediate de la satisfaction des pulsions."
+    }
+  ],
+  "fiche_memo": [
+    "La conscience cartesienne est substance pensante et transparence immediate a soi par le cogito.",
+    "La phenomenologie (Husserl, Sartre) definit la conscience par l'intentionnalite : elle est ouverture au monde.",
+    "L'inconscient freudien se compose du Ça (pulsions), du Moi (mediateur) et du Surmoi (censeur moral).",
+    "Le refoulement est le mecanisme par lequel le Moi rejette dans l'inconscient les desirs inacceptables.",
+    "Alain critique l'inconscient en soutenant que l'homme est totalement transparent dans ses actes et responsable.",
+    "Sartre rejette le refoulement et le remplace par la mauvaise foi, affirmant la liberte radicale du sujet."
+  ],
+  "lexique": [
+    {
+      "terme": "Conscience",
+      "definition": "Faculte de l'esprit de se representer ses etats internes et le monde exterieur."
+    },
+    {
+      "terme": "Intentionnalite",
+      "definition": "Propriete fondamentale de la conscience d'etre toujours dirigee vers un objet exterieur."
+    },
+    {
+      "terme": "Inconscient",
+      "definition": "Ensemble des elements psychiques echappant a la conscience, mis en evidence par Freud."
+    },
+    {
+      "terme": "Refoulement",
+      "definition": "Operation psychique par laquelle le sujet rejette hors de la conscience des representations intolerables."
+    },
+    {
+      "terme": "Mauvaise foi",
+      "definition": "Conduite par laquelle un individu se ment a lui-meme pour fuir son angoisse et sa responsabilite."
+    },
+    {
+      "terme": "Surmoi",
+      "definition": "Instance psychique issue de l'education qui exerce un role de censeur moral."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Le Sujet",
+  "resume_court": "Etude approfondie de la conscience (de Descartes a la phenomenologie) et de l'inconscient freudien, suivie d'une confrontation critique avec les thèses d'Alain et de Sartre sur la responsabilite."
+}

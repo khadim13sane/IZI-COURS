@@ -1,0 +1,237 @@
+{
+  "id": "tle-pc-12-interferences-lumineuses",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Interférences lumineuses : fentes d’Young",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir les conditions de cohérence nécessaires pour observer des interférences lumineuses",
+    "Calculer la différence de marche delta entre deux rayons issus des fentes d'Young",
+    "Déterminer l'interfrange i et la position des franges brillantes et sombres"
+  ],
+  "prerequis": [
+    "Onde lumineuse et nature ondulatoire de la lumière",
+    "Propagation rectiligne, diffraction et longueur d'onde",
+    "Superposition de deux ondes sinusoïdales et déphasage"
+  ],
+  "sections": [
+    {
+      "titre": "1. Cohérence et principe des fentes d'Young",
+      "explication_complete": [
+        "En optique ondulatoire, la lumière est modélisée par une onde électromagnétique sinusoïdale caractérisée par sa fréquence $\\nu$, sa longueur d'onde dans le vide $\\lambda_0$ et sa vitesse de propagation $c$. Lorsqu'on superpose deux sources lumineuses indépendantes (comme deux lampes à incandescence ou deux lasers distincts), on n'observe aucune figure d'interférence stable sur un écran d'observation. L'intensité lumineuse constatée est simplement la somme des intensités émanant de chaque source : $I = I_1 + I_2$. Cela s'explique par le fait que les émissions atomiques sont indépendantes et subissent des sauts de phase aléatoires et extrêmement rapides devant le temps de réponse de l'œil humain ou d'un capteur.",
+        "Pour obtenir des interférences lumineuses stables et observables, il est impératif d'utiliser des sources dites cohérentes. En pratique de laboratoire, on réalise cette condition à partir d'une source unique primaire (par exemple une fente source $S$) que l'on divise en deux faisceaux secondaires cohérents à l'aide d'un dispositif optique approprié, les fentes d'Young. Le dispositif historique d'Young consiste à éclairer une fente fine $S$ par une source lumineuse monochromatique. Cette fente éclaire à son tour deux fentes parallèles $S_1$ et $S_2$, creusées de manière symétrique dans un écran opaque. Les ondes issues de $S_1$ et $S_2$ sont rigoureusement en phase car elles proviennent de la même source mère $S$ et parcourent des chemins optiques équivalents jusqu'aux fentes.",
+        "Lorsque ces deux ondes lumineuses se superposent dans la région de l'espace où leurs faisceaux se croisent, on observe une alternance de franges lumineuses (brillantes) et de franges sombres (extinctions). Ce phénomène traduit le principe de superposition linéaire des perturbations électromagnétiques : en tout point $M$ de l'écran, le champ électrique total est la somme vectorielle des champs électriques créés par chacune des sources secondaires. Si les ondes arrivent en phase, les amplitudes s'ajoutent (interférences constructives, frange brillante). Si elles arrivent en opposition de phase, les amplitudes se retranchent (interférences destructives, frange sombre)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Conditions d'interférence de deux sources",
+          "contenu": "Pour observer un phénomène d'interférence lumineuse stationnaire entre deux ondes, les sources $S_1$ et $S_2$ doivent être synchrones (même fréquence) et présenter une différence de phase constante dans le temps (sources cohérentes). De plus, les ondes doivent avoir des polarisations parallèles.",
+          "conclusion": "La source unique divisée (fentes d'Young) garantit la cohérence spatiale et temporelle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique sur les sources lumineuses",
+          "contenu": "Ne jamais affirmer que deux lampes torches identiques éclairent un mur en créant des interférences. Leurs émissions sont totalement décorrélées à l'échelle nanoseconde. Seule une source unique divisée ou un laser bi-faisceau convient.",
+          "conclusion": "Vérifier toujours l'unicité de la source primaire dans les dispositifs d'interférence."
+        }
+      ],
+      "formules": [
+        "I = I_1 + I_2 + 2 \\sqrt{I_1 I_2} \\cos(\\Delta \\varphi)",
+        "\\Delta \\varphi = \\frac{2 \\pi \\delta}{\\lambda}"
+      ]
+    },
+    {
+      "titre": "2. Différence de marche et interfrange",
+      "explication_complete": [
+        "Soit un dispositif d'Young comportant deux fentes $S_1$ et $S_2$ séparées par une distance $a$. Soit un écran d'observation placé à une distance $D$ des fentes, avec $D \\gg a$. On repère un point $M$ quelconque de l'écran par son ordonnance $y$ mesurée par rapport à l'axe optique orthogonal au plan des fentes et passant par le milieu $O$ de $S_1S_2$. L'onde issue de $S_1$ parcourt la distance $S_1M = d_1$ et l'onde issue de $S_2$ parcourt la distance $S_2M = d_2$. La grandeur fondamentale qui détermine la nature des interférences au point $M$ est la différence de marche optique (ou chemin optique), notée $\\delta$, définie par $\\delta = d_2 - d_1$.",
+        "En utilisant l'approximation des petits angles et le théorème de Pythagore généralisé, on exprime les distances $d_1^2$ et $d_2^2$ dans le cadre des approximations paroxystiques ($a \\ll D$ et $y \\ll D$). On démontre rigoureusement que la différence de marche s'écrit sous la forme algébrique simple : $\\delta = \\frac{a \\cdot y}{D}$. Cette relation montre que la différence de marche varie linéairement avec la position $y$ sur l'écran.",
+        "La nature de l'interférence au point $M$ dépend directement de la valeur de $\\delta$ comparée à la longueur d'onde $\\lambda$ de la radiation lumineuse utilisée dans le milieu de propagation : (1) Interférences constructives : L'intensité est maximale lorsque la différence de marche est un multiple entier de la longueur d'onde, soit $\\delta = k \\cdot \\lambda$ avec $k \\in \\mathbb{Z}$. Cela correspond à la position des franges brillantes : $y_b = k \\cdot \\frac{\\lambda D}{a}$. (2) Interférences destructives : L'intensité est minimale (nulle si les amplitudes sont égales) lorsque la différence de marche est un multiple semi-entier de la longueur d'onde, soit $\\delta = (k + \\frac{1}{2}) \\lambda$ avec $k \\in \\mathbb{Z}$. Cela correspond à la position des franges sombres : $y_s = (k + \\frac{1}{2}) \\frac{\\lambda D}{a}$.",
+        "On appelle interfrange, noté $i$, la distance séparant deux franges brillantes consécutives (ou deux franges sombres consécutives). Par définition, $i = y_{k+1} - y_k = \\frac{\\lambda D}{a}$. L'interfrange s'exprime en mètres (m). Cette grandeur est fondamentale car elle est directement mesurable sur l'écran d'observation et permet de remonter soit à la longueur d'onde $\\lambda$ de la lumière, soit à la distance $a$ entre les fentes si $\\lambda$ est connu."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la position des franges et de l'interfrange",
+          "contenu": "1. Identifier les grandeurs géométriques du dispositif : $a$ (écartement des fentes), $D$ (distance fentes-écran), et $\\lambda$ (longueur d'onde dans le vide).\n2. Établir l'expression de la différence de marche $\\delta = \\frac{ay}{D}$.\n3. Poser la condition de brillance $\\delta = k\\lambda$ pour trouver $y_b$, ou d'obscurité $\\delta = (k + 1/2)\\lambda$ pour $y_s$.\n4. Calculer l'interfrange $i = \\frac{\\lambda D}{a}$ et vérifier l'homogénéité des unités (tout en système international SI).",
+          "conclusion": "L'interfrange est d'autant plus grand que la longueur d'onde est grande, que l'écran est éloigné et que les fentes sont rapprochées."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application numérique classique",
+          "contenu": "On éclaire des fentes d'Young distantes de $a = 1,0 \\text{ mm}$ par un laser hélium-néon de longueur d'onde $\\lambda = 633 \\text{ nm}$. L'écran est à $D = 1,50 \\text{ m}$ des fentes.\nCalculer l'interfrange $i$.",
+          "conclusion": "$i = \\frac{6,33 \\cdot 10^{-7} \\times 1,50}{1,0 \\cdot 10^{-3}} = 9,50 \\cdot 10^{-4} \\text{ m} = 0,95 \\text{ mm}$."
+        }
+      ],
+      "formules": [
+        "\\delta = d_2 - d_1 = \\frac{a \\cdot y}{D}",
+        "y_b = k \\cdot \\frac{\\lambda D}{a} \\quad (k \\in \\mathbb{Z})",
+        "y_s = \\left(k + \\frac{1}{2}\\right) \\frac{\\lambda D}{a} \\quad (k \\in \\mathbb{Z})",
+        "i = \\frac{\\lambda D}{a}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Détermination de la longueur d'onde d'un laser à Dakar",
+      "enonce": "Dans un laboratoire de physique à Dakar, un élève de terminale S2 réalise une expérience d'interférences lumineuses avec les fentes d'Young. Les fentes $S_1$ et $S_2$ sont distantes de $a = 0,50 \\text{ mm}$. L'écran d'observation est placé à une distance $D = 2,00 \\text{ m}$ du plan des fentes. La source lumineuse est un laser émettant une radiation monochromatique.\n1. Exprimer l'interfrange $i$ en fonction de $\\lambda$, $D$ et $a$.\n2. L'élève mesure sur l'écran la distance séparant la 1ère frange brillante et la 11ème frange brillante consécutive : il trouve $L = 25,4 \\text{ mm}$. Calculer l'interfrange $i$.\n3. En déduire la longueur d'onde $\\lambda$ de la radiation lumineuse utilisée. S'agit-il d'un rayonnement visible ?",
+      "corrige_etapes": [
+        "1. Expression de l'interfrange : $i = \\frac{\\lambda D}{a}$.",
+        "2. Calcul de l'interfrange $i$ : Entre la 1ère et la 11ème frange brillante, il y a $11 - 1 = 10$ interfranges. Donc $L = 10 \\cdot i \\implies i = \\frac{L}{10} = \\frac{25,4 \\cdot 10^{-3}}{10} = 2,54 \\cdot 10^{-3} \\text{ m} = 2,54 \\text{ mm}$.",
+        "3. Calcul de la longueur d'onde $\\lambda$ : $\\lambda = \\frac{i \\cdot a}{D} = \\frac{2,54 \\cdot 10^{-3} \\times 0,50 \\cdot 10^{-3}}{2,00} = 6,35 \\cdot 10^{-7} \\text{ m} = 635 \\text{ nm}$.",
+        "Conclusion : Cette longueur d'onde appartient au domaine visible (rouge orangé, compris entre $400 \\text{ nm}$ et $800 \\text{ nm}$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Immersion du dispositif dans l'eau à Saint-Louis",
+      "enonce": "On reprend le dispositif des fentes d'Young précédent ($a = 0,50 \\text{ mm}$, $D = 2,00 \\text{ m}$) éclairé par la même source laser de longueur d'onde dans le vide $\\lambda_0 = 633 \\text{ nm}$. Tout l'appareil, depuis les fentes jusqu'à l'écran, est maintenant immergé dans une cuve contenant de l'eau pure d'indice de réfraction $n = 1,33$.\n1. Qu'advient-il de la longueur d'onde de la lumière dans l'eau ? Exprimer $\\lambda$ en fonction de $\\lambda_0$ et $n$, puis calculer sa valeur.\n2. Calculer le nouvel interfrange $i'$ dans l'eau.\n3. Comparer $i'$ à l'interfrange $i$ dans l'air. Comment évolue la figure d'interférence ?",
+      "corrige_etapes": [
+        "1. Longueur d'onde dans l'eau : $\\lambda = \\frac{\\lambda_0}{n} = \\frac{633 \\text{ nm}}{1,33} = 476 \\text{ nm}$.",
+        "2. Nouvel interfrange $i'$ : $i' = \\frac{\\lambda \\cdot D}{a} = \\frac{4,76 \\cdot 10^{-7} \\times 2,00}{0,50 \\cdot 10^{-3}} = 1,90 \\cdot 10^{-3} \\text{ m} = 1,90 \\text{ mm}$.",
+        "3. Comparaison : $i' = \\frac{i}{n}$. L'interfrange diminue. Les franges se resserrent lorsque le dispositif est plongé dans un milieu d'indice supérieur à 1."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma de la cuve transparente remplie d'eau, contenant le plan des fentes d'Young et l'écran d'observation, avec les rayons lumineux réfractés."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Extrait BAC Sénégal : Étude de double source et lumière blanche",
+      "enonce": "Un candidat au baccalauréat scientifique étudie un dispositif d'interférences par fentes d'Young. Les fentes $S_1$ et $S_2$ sont distantes de $a = 1,2 \\text{ mm}$. L'écran est distant de $D = 1,60 \\text{ m}$.\n1. On éclaire d'abord le dispositif avec une lumière monochromatique jaune de longueur d'onde $\\lambda = 589 \\text{ nm}$.\n   a) Calculer l'interfrange $i$.\n   b) Déterminer la position de la 3ème frange brillante par rapport à la frange centrale ($k = 0$).\n2. On remplace la source jaune par une source de lumière blanche (composée de toutes les radiations visibles de $\\lambda_{min} = 400 \\text{ nm}$ à $\\lambda_{max} = 750 \\text{ nm}$). Decrire l'aspect de la figure d'interférence obtenue sur l'écran.\n   a) Qu'observe-t-on au centre de l'écran ($y = 0$) ? Justifier.\n   b) Calculer la largeur de la première frange brillante irisée pour le bleu et pour le rouge.",
+      "corrige_etapes": [
+        "1. a) Calcul de l'interfrange : $i = \\frac{589 \\cdot 10^{-9} \\times 1,60}{1,2 \\cdot 10^{-3}} = 7,85 \\cdot 10^{-4} \\text{ m} = 0,785 \\text{ mm}$.",
+        "1. b) Position de la 3ème frange brillante ($k = 3$) : $y_3 = 3 \\cdot i = 3 \\times 0,785 \\text{ mm} = 2,36 \\text{ mm}$.",
+        "2. a) Au centre de l'écran ($y = 0$), pour toutes les radiations, la différence de marche $\\delta = 0$. Toutes les radiations interfèrent constructivement : on observe une frange centrale blanche.",
+        "2. b) Pour la première frange brillante ($k = 1$), la position dépend de $\\lambda$ : Pour le bleu ($\\lambda_{min} = 400 \\text{ nm}$) : $y_{1,b} = \\frac{400 \\cdot 10^{-9} \\times 1,60}{1,2 \\cdot 10^{-3}} = 5,33 \\cdot 10^{-4} \\text{ m} = 0,533 \\text{ mm}$. Pour le rouge ($\\lambda_{max} = 750 \\text{ nm}$) : $y_{1,r} = \\frac{750 \\cdot 10^{-9} \\times 1,60}{1,2 \\cdot 10^{-3}} = 1,00 \\cdot 10^{-3} \\text{ m} = 1,00 \\text{ mm}$. Les franges se colorent (spectre continu) du violet vers le rouge."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Déplacement des franges par lame de verre",
+      "enonce": "On considère un dispositif d'fentes d'Young standard ($a$, $D$). On intercepte le faisceau issu de la fente $S_1$ en plaçant sur son trajet une fine lame de verre à faces parallèles, d'épaisseur $e$ et d'indice de réfraction $n$. La lame est placée perpendiculairement au rayon.\n1. Exprimer la modification apportée au chemin optique du rayon traversant la lame par rapport au cas où elle est absente.\n2. Montrer que la frange centrale (initialement en $y = 0$) subit une translation verticale dont on exprimera l'expression littérale $Y_0$ en fonction de $e$, $n$, $a$ et $D$.",
+      "corrige_etapes": [
+        "1. Le chemin optique à travers la lame d'épaisseur $e$ est $n \\cdot e$, alors que dans l'air sur la même épaisseur il serait $1 \\cdot e$. La variation du chemin optique est $\\Delta d_1 = (n - 1)e$.",
+        "2. La nouvelle différence de marche devient $\\delta' = (d_2 - d_1) - (n - 1)e = \\frac{ay}{D} - (n - 1)e$. La frange centrale correspond à $\\delta' = 0$, soit $\\frac{a Y_0}{D} - (n - 1)e = 0$. On en déduit la translation : $Y_0 = \\frac{(n - 1)e \\cdot D}{a}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma montrant une lame de verre d'épaisseur e placée devant l'une des fentes d'Young et le décalage vers le haut du système de franges sur l'écran."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la condition indispensable pour observer des interférences lumineuses stationnaires ?",
+      "options": [
+        "Avoir deux sources lumineuses de couleurs différentes",
+        "Avoir des sources cohérentes (synchrones et de phase constante)",
+        "Avoir un écran très éloigné des fentes",
+        "Utiliser obligatoirement un rayonnement infrarouge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sources doivent être cohérentes, c'est-à-dire synchrones et ayant une différence de phase constante, condition réalisée par division d'un faisceau issu d'une source unique."
+    },
+    {
+      "question": "Dans le dispositif des fentes d'Young, la différence de marche $\\delta$ au point $M$ d'ordonnée $y$ s'exprime par :",
+      "options": [
+        "\\delta = \\frac{D}{a \\cdot y}",
+        "\\delta = \\frac{a \\cdot y}{D}",
+        "\\delta = \\frac{a \\cdot D}{y}",
+        "\\delta = a \\cdot y \\cdot D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par calcul géométrique paroxystique, la différence de marche vaut $\\delta = d_2 - d_1 = \\frac{a \\cdot y}{D}$."
+    },
+    {
+      "question": "Où observe-t-on une frange brillante d'ordre $k$ ?",
+      "options": [
+        "Quand \\delta = (k + 1/2)\\lambda",
+        "Quand \\delta = k \\cdot \\lambda",
+        "Quand \\delta = \\lambda / 4",
+        "Quand \\delta = 0 uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les interférences sont constructives (frange brillante) lorsque la différence de marche est un multiple entier de la longueur d'onde : $\\delta = k\\lambda$."
+    },
+    {
+      "question": "Comment varie l'interfrange $i$ si on augmente la distance $D$ entre les fentes et l'écran ?",
+      "options": [
+        "L'interfrange diminue",
+        "L'interfrange augmente",
+        "L'interfrange reste constant",
+        "L'interfrange s'annule"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'interfrange est $i = \\frac{\\lambda D}{a}$. Il est directement proportionnel à la distance $D$, donc il augmente si $D$ augmente."
+    },
+    {
+      "question": "Qu'observe-t-on au centre de l'écran ($y = 0$) lorsqu'on éclaire les fentes d'Young avec de la lumière blanche ?",
+      "options": [
+        "Une frange noire (obscurité totale)",
+        "Une frange brillante blanche",
+        "Un spectre continu sans frange centrale",
+        "Des anneaux colorés concentriques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au centre, $\\delta = 0$ pour toutes les radiations. Toutes interfèrent de manière constructive, donnant une frange centrale blanche."
+    },
+    {
+      "question": "Si on plonge l'ensemble du dispositif des fentes d'Young dans l'eau (indice $n = 1,33$), l'interfrange :",
+      "options": [
+        "Augmente d'un facteur 1,33",
+        "Reste rigoureusement le même",
+        "Diminue d'un facteur 1,33",
+        "Devient infini"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans l'eau, la longueur d'onde devient $\\lambda = \\lambda_0 / n$, ce qui entraîne une diminution proportionnelle de l'interfrange $i' = i / n$."
+    }
+  ],
+  "fiche_memo": [
+    "Les interférences lumineuses résultent de la superposition de deux ondes cohérentes issues d'une source unique divisée.",
+    "La différence de marche optique est définie par $\\delta = d_2 - d_1 = \\frac{a \\cdot y}{D}$.",
+    "Franges brillantes : $\\delta = k \\cdot \\lambda$ avec $y_b = k \\frac{\\lambda D}{a}$.",
+    "Franges sombres : $\\delta = (k + 1/2)\\lambda$ avec $y_s = (k + 1/2)\\frac{\\lambda D}{a}$.",
+    "L'interfrange $i$ est la distance entre deux franges consécutives de même nature : $i = \\frac{\\lambda D}{a}$.",
+    "L'interfrange augmente avec $\\lambda$ et $D$, et diminue lorsque l'écartement $a$ des fentes grandit.",
+    "Avec de la lumière blanche, la frange centrale est blanche et les franges latérales sont irisées."
+  ],
+  "lexique": [
+    {
+      "terme": "Interférences lumineuses",
+      "definition": "Phénomène de superposition de deux ondes lumineuses cohérentes conduisant à des zones de surbrillance et d'extinction."
+    },
+    {
+      "terme": "Sources cohérentes",
+      "definition": "Sources lumineuses de même fréquence et présentant une différence de phase constante dans le temps."
+    },
+    {
+      "terme": "Fentes d'Young",
+      "definition": "Dispositif optique constitué de deux fentes parallèles et rapprochées éclairées par une même source pour produire des interférences."
+    },
+    {
+      "terme": "Différence de marche",
+      "definition": "Grandeur algébrique $\\delta = d_2 - d_1$ représentant la différence des chemins parcourus par deux ondes jusqu'à un point donné."
+    },
+    {
+      "terme": "Interfrange",
+      "definition": "Distance séparant deux franges brillantes (ou sombres) consécutives sur l'écran d'observation."
+    },
+    {
+      "terme": "Approximation paroxystique",
+      "definition": "Conditions géométriques où les angles de propagation par rapport à l'axe optique sont très petits, permettant les approximations sin $\\theta \\approx \\tan \\theta \\approx \\theta$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Optique ondulatoire",
+  "resume_court": "Étude théorique et expérimentale des interférences lumineuses par le dispositif des fentes d'Young, calcul de la différence de marche et de l'interfrange."
+}

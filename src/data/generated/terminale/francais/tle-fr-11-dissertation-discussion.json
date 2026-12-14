@@ -1,0 +1,225 @@
+{
+  "id": "tle-fr-11-dissertation-discussion",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Méthodologie du Bac : dissertation et discussion",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le sujet de dissertation littéraire et le sujet de discussion",
+    "Construire une introduction complète comprenant accroche, analyse du sujet, problématique et annonce du plan",
+    "Rédiger des paragraphes argumentés appuyés sur des références littéraires précises",
+    "Maîtriser la transition dialectique (thèse, antithèse, synthèse)"
+  ],
+  "prerequis": [
+    "Maîtrise des genres littéraires (roman, poésie, théâtre, essai)",
+    "Techniques de l'argumentation (thèse, argument, exemple)",
+    "Lecture méthodique et analyse de texte"
+  ],
+  "sections": [
+    {
+      "titre": "1. Analyser le libellé et choisir le bon plan",
+      "explication_complete": [
+        "L'épreuve de dissertation littéraire ou de discussion au baccalauréat exige, avant toute rédaction, une analyse minutieuse et rigoureuse du libellé du sujet. Cette phase préliminaire conditionne la pertinence de toute la copie. Le candidat doit identifier la nature exacte de la consigne et le type de problématique sous-jacent.",
+        "On distingue généralement le sujet d'analyse pure, le sujet d'illustration et le sujet de discussion critique. Le sujet de discussion (très fréquent au Sénégal, notamment en liaison avec l'étude des œuvres au programme comme celles de Léopold Sédar Senghor, Mariama Bâ ou Albert Camus) invite le candidat à se positionner par rapport à une opinion tranchée formulée par un auteur ou un critique.",
+        "Le choix du plan découle directement de cette analyse. Pour un sujet de discussion, le plan dialectique (thèse, antithèse, synthèse) s'impose le plus souvent. Il ne s'agit pas de dire tout et son contraire par simple opportunisme, mais d'examiner la pertinence d'une affirmation, d'en montrer les limites ou les excès dans l'antithèse, pour enfin dépasser la contradiction dans une synthèse nuancée."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La règle d'or du sujet de discussion",
+          "contenu": "Face à une citation péremptoire ou à une opinion marquée, le candidat ne doit jamais adopter une adhésion béate ni un rejet systématique et agressif. La nuance est la marque de l'esprit critique attendu au niveau terminal."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Les étapes de l'analyse du sujet",
+          "contenu": "1. Isoler les mots-clés et définir leur sens exact dans le contexte.\n2. Repérer les connecteurs logiques ou les adverbes de restriction.\n3. Formuler la problématique sous forme de question centrale.\n4. Ébaucher le plan détaillé au brouillon avant toute rédaction."
+        }
+      ],
+      "formules": [
+        "Problématique = Tension + Enjeu littéraire ou philosophique",
+        "Plan dialectique standard = Thèse (Adhésion nuancée) + Antithèse (Limites et contre-arguments) + Synthèse (Dépassement)"
+      ]
+    },
+    {
+      "titre": "2. Mobiliser ses lectures et construire l'argumentation",
+      "explication_complete": [
+        "Une dissertation littéraire sans références textuelles précises perd toute sa valeur argumentative. Au baccalauréat, l'examinateur recherche la preuve que le candidat a lu, analysé et intégré les œuvres au programme de l'année, ainsi que ses lectures personnelles.",
+        "Il ne suffit pas de mentionner vaguement le titre d'un roman ou d'une pièce de théâtre. Il convient de citer l'auteur, de situer l'œuvre, d'évoquer un personnage ou une situation précise, voire de restituer fidèlement l'esprit d'une citation pertinente. L'exemple littéraire doit être analysé et commenté : il ne doit jamais être plaqué comme une simple illustration décorative.",
+        "L'argumentation doit progresser selon un rythme logique. Chaque paragraphe d'argumentation doit obéir à la structure de l'unité argumentative : un énoncé clair de l'idée directrice (l'argument), l'explication théorique de cet argument, l'apport de l'exemple littéraire précis, et enfin une micro-conclusion ou transition vers l'argument suivant."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de l'accumulation d'exemples",
+          "contenu": "Évitez le catalogue d'œuvres. Mieux vaut analyser en profondeur deux exemples solides et pertinents que d'aligner dix titres de romans ou de pièces de théâtre sans aucune analyse textuelle."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration de l'argumentation sur la fonction de la poésie",
+          "contenu": "Sujet : La poésie doit-elle être engagée dans les combats de son temps ?\nArgument : La poésie lyrique, apparemment gratuite, possède une force subversive en exaltant la liberté humaine face à l'oppression.\nExemple : Dans 'Chants d'Ombre' de Léopold Sédar Senghor, le chant mélancolique se fait l'écho de la conscience noire blessée mais debout, réhabilitant la dignité humaine bafouée par la colonisation."
+        }
+      ],
+      "formules": [
+        "Argument + Explication + Exemple littéraire analysé = Paragraphe argumenté valide"
+      ]
+    },
+    {
+      "titre": "3. Rédiger l'introduction et la conclusion",
+      "explication_complete": [
+        "L'introduction est la vitrine de la copie. Elle se rédige entièrement au brouillon et doit conduire le lecteur du général au particulier en quatre étapes indissociables : l'accroche, la mise en place du sujet, la problématique et l'annonce du plan.",
+        "L'accroche part d'un fait historique, littéraire, culturel ou d'une citation connexe pour amener le sujet en douceur. Ensuite, le sujet est amené, soit par citation directe, soit par reformulation exacte. Vvient ensuite la problématique, qui soulève le débat intellectuel soulevé par le libellé. Enfin, l'annonce du plan présente de manière fluide les grandes étapes de la démonstration sans utiliser de formules scolaires lourdes.",
+        "La conclusion, quant à elle, dresse le bilan synthétique de la démarche accomplie dans le corps du devoir. Elle résume les principales articulations de la démonstration et s'achève par une ouverture, c'est-à-dire une perspective élargie sur une question connexe, littéraire ou culturelle."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structure type d'une introduction",
+          "contenu": "1. Accroche (contextualisation).\n2. Citation ou présentation du sujet.\n3. Problématique (questionnement sous forme interrogative).\n4. Annonce du plan (indications claires des axes)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "L'interdiction de la conclusion abrupte",
+          "contenu": "Ne jamais introduire d'argument nouveau ou d'exemple inédit dans la conclusion. Celle-ci doit clore le débat et non en ouvrir un autre sans l'avoir traité."
+        }
+      ],
+      "formules": [
+        "Introduction = Accroche -> Sujet -> Problématique -> Plan",
+        "Conclusion = Bilan des axes -> Réponse finale -> Ouverture"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaissance du type de sujet",
+      "enonce": "Analysez les libellés suivants et indiquez s'il s'agit d'un sujet d'analyse, d'illustration ou de discussion : 1. 'Le roman est un miroir que l'on promène le long d'un chemin.' Discutez cette affirmation de Stendhal. 2. En vous appuyant sur vos lectures, analysez comment la poésie négro-africaine exprime la quête d'identité. 3. Pensez-vous que le théâtre tragique doive nécessairement se terminer par la mort du héros ?",
+      "corrige_etapes": [
+        "1. Le premier sujet invite à discuter une citation célèbre : c'est un sujet de discussion classique nécessitant un plan dialectique.",
+        "2. Le deuxième sujet demande d'analyser un procédé et un thème à travers un corpus : c'est un sujet d'analyse thématique et stylistique.",
+        "3. Le troisième sujet pose une question directe ouvrant sur un débat esthétique : c'est un sujet de discussion nécessitant l'examen des fonctions de la tragédie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Rédaction d'une introduction complète",
+      "enonce": "Rédigez l'introduction complète (environ 15 lignes) du sujet suivant, proposé dans un lycée de Dakar : 'Certains pensent que la littérature africaine ne doit servir que de tribune politique pour éveiller les consciences. Qu'en pensez-vous ?'",
+      "corrige_etapes": [
+        "1. Accroche : Partir de la mission originelle des écrivains africains au lendemain des indépendances (la lutte contre l'aliénation).",
+        "2. Présentation du sujet : Exposer la vision utilitariste de la littérature selon laquelle l'art doit être au service de la cité.",
+        "3. Problématique : Se demander si la fonction politique et sociale de l'écriture n'étouffe pas sa dimension esthétique et universelle.",
+        "4. Annonce du plan : Montrer dans un premier temps la nécessité de l'engagement littéraire, puis nuancer en soulignant la primauté de la liberté esthétique de l'écrivain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Élaboration d'un paragraphe argumenté",
+      "enonce": "Dans le cadre de la préparation au Baccalauréat littéraire, rédigez un paragraphe argumenté (environ 20 lignes) illustrant l'idée selon laquelle le roman d'analyse psychologique permet de sonder les profondeurs de l'âme humaine, en prenant appui sur une œuvre au programme (par exemple 'Une si longue lettre' de Mariama Bâ).",
+      "corrige_etapes": [
+        "1. Énoncer l'idée directrice : Le roman épistolaire ou psychologique lève le voile sur les tourments intérieurs et la complexité des sentiments féminins face à l'épreuve du deuil et de la polygamie.",
+        "2. Apporter l'explication théorique : La forme épistolaire permet une plongée intime dans la conscience de la locutrice, Ramatoulaye.",
+        "3. Mobiliser l'exemple littéraire précis : Analyser la posture de Ramatoulaye écrivant à Aïssatou dans 'Une si longue lettre', consignant ses réflexions sur la solitude, la dignité et la condition de la femme sénégalaise moderne.",
+        "4. Conclure le paragraphe en montrant comment cette introspection dépasse le cas individuel pour atteindre une portée universelle."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel type de plan convient le mieux à un sujet de discussion ?",
+      "options": [
+        "Un plan thématique en trois parties sans opposition",
+        "Un plan dialectique (thèse, antithèse, synthèse)",
+        "Un plan chronologique retraçant l'histoire littéraire",
+        "Un résumé linéaire du texte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sujet de discussion invite à examiner le pour et le contre d'une opinion, ce qui justifie l'emploi du plan dialectique."
+    },
+    {
+      "question": "Que doit contenir impérativement l'introduction avant l'annonce du plan ?",
+      "options": [
+        "La biographie complète de l'auteur de la citation",
+        "La correction de tous les exercices du devoir",
+        "La problématique sous forme de questionnement",
+        "Le résumé détaillé des œuvres lues"
+      ],
+      "correctIndex": 2,
+      "explanation": "La problématique est l'élément central de l'introduction qui pose le problème intellectuel à résoudre."
+    },
+    {
+      "question": "Comment doit-on utiliser un exemple littéraire dans le corps du devoir ?",
+      "options": [
+        "Le citer en bloc sans explication",
+        "Le mentionner uniquement par son titre",
+        "L'analyser et l'expliquer en l'articulant à l'argument",
+        "Le recopier intégralement de mémoire"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'exemple littéraire doit toujours être analysé pour prouver l'argument développé et non servir de simple décoration."
+    },
+    {
+      "question": "Quelle est la fonction de la conclusion ?",
+      "options": [
+        "Introduire un argument inédit non traité",
+        "Critiquer sévèrement les auteurs cités",
+        "Dresser le bilan de la démonstration et ouvrir sur une perspective",
+        "S'excuser pour les fautes d'orthographe"
+      ],
+      "correctIndex": 2,
+      "explanation": "La conclusion résume les grands axes du devoir et propose une ouverture culturelle ou littéraire."
+    },
+    {
+      "question": "Dans un sujet de discussion, quelle attitude le candidat doit-il adopter face à une citation provocante ?",
+      "options": [
+        "Une adhésion aveugle et laudative",
+        "Un rejet total et injurieux",
+        "Une analyse nuancée et critique",
+        "L'ignorer complètement et changer de sujet"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'esprit critique au baccalauréat exige la nuance, l'examen des limites et le dépassement de la position initiale."
+    }
+  ],
+  "fiche_memo": [
+    "L'analyse du libellé est l'étape fondatrice : repérer les mots-clés, les restrictions et les présupposés.",
+    "Le plan dialectique (thèse, antithèse, synthèse) est l'ossature privilégiée du sujet de discussion.",
+    "L'introduction suit une progression rigoureuse : accroche, sujet, problématique, annonce du plan.",
+    "Un paragraphe argumenté exige l'association étroite d'un argument théorique et d'un exemple littéraire analysé.",
+    "Les exemples doivent être précis (noms d'auteurs, titres d'œuvres, situations, personnages) et jamais approximatifs.",
+    "La conclusion récapitule les étapes du devoir et s'achève par une ouverture pertinente."
+  ],
+  "lexique": [
+    {
+      "terme": "Dissertation",
+      "definition": "Exercice écrit qui consiste à traiter de manière méthodique et argumentée un sujet littéraire ou philosophique."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Ensemble des questions posées par un sujet et qui orientent toute la démonstration du devoir."
+    },
+    {
+      "terme": "Plan dialectique",
+      "definition": "Structure argumentative en trois temps consistant à exposer une thèse, à lui opposer une antithèse, puis à les dépasser dans une synthèse."
+    },
+    {
+      "terme": "Argument",
+      "definition": "Idée directrice ou raison avancée pour démontrer la valadité d'une thèse."
+    },
+    {
+      "terme": "Ouverture",
+      "definition": "Dernière phrase de la conclusion qui élargit la perspective du sujet vers un horizon littéraire, philosophique ou culturel plus vaste."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Méthodologie approfondie de la dissertation littéraire et du sujet de discussion au baccalauréat, de l'analyse du libellé à la rédaction de la conclusion."
+}

@@ -1,0 +1,192 @@
+{
+  "id": "tle-hist-11-negro-africain-cadre-histoire",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Civilisations négro-africaines : cadre géographique et histoire",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Délimiter l'aire négro-africaine et ses grands milieux naturels",
+    "Rappeler les grands repères de l'histoire ancienne africaine",
+    "Expliquer l'importance du commerce transsaharien et des sources historiques"
+  ],
+  "prerequis": [
+    "Notions de géographie physique du continent africain",
+    "Connaissance générale des grands empires soudaniens",
+    "Introduction aux sources de l'histoire africaine"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le cadre géographique : milieux et contraintes de l'aire négro-africaine",
+      "explication_complete": [
+        "L'aire négro-africaine se caractérise par une immense diversité de milieux naturels qui ont façonné les modes de peuplement et les dynamiques civilisationnelles. Du nord au sud, l'alternance des zones climatiques structure l'espace de manière radicale.",
+        "Les zones bioclimatiques s'étendent de la zone sahélienne, marquée par la semi-aridité et la transition vers le désert, jusqu'aux forêts denses équatoriales, en passant par les vastes savanes arborées et herbeuses. Ces écosystèmes ont imposé des stratégies d'adaptation spécifiques en matière d'agriculture, d'élevage et d'habitat.",
+        "Les fleuves majeurs, tels que le Sénégal, le Niger, le Nil et le Congo, constituent des axes vitaux de circulation, d'échange et de peuplement. Les vallées fluviales ont été le berceau de civilisations agraires prospères, favorisant l'émergence d'organisations politiques centralisées."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'aire négro-africaine",
+          "contenu": "L'aire négro-africaine désigne l'ensemble des populations et des civilisations autochtones situées au sud du Sahara, caractérisées par des structures culturelles, linguistiques et socio-politiques spécifiques tout en présentant une grande hétérogénéité interne."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les sources de l'histoire africaine : oralité et archéologie",
+      "explication_complete": [
+        "Pendant longtemps, l'historiographie occidentale a nié l'historicité de l'Afrique subsaharienne en raison de la prédominance de la tradition orale. Pourtant, la parole transmise par les détenteurs du savoir, tels que les griots, constitue une source historique de premier ordre lorsqu'elle est combinée à la critique historique.",
+        "L'archéologie et les sources écrites, qu'elles soient internes comme les manuscrits de Tombouctou ou externes laissées par les voyageurs arabes et européens (Ibn Battuta, Al-Idrisi), permettent de recouper les données et de reconstituer la chronologie des civilisations africaines.",
+        "L'étude des vestiges matériels, des sites mégalithiques aux ruines de cités anciennes, témoigne d'un haut degré de complexité technique, sociale et artistique bien avant les contacts coloniaux."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode d'analyse d'une source orale en histoire",
+          "contenu": "L'utilisation de la tradition orale exige une triple vérification : l'identification de la fonction du transmetteur, la comparaison avec les données archéologiques et textuelles, et l'analyse du contexte sociopolitique de la transmission."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les grands foyers historiques et les empires soudaniens",
+      "explication_complete": [
+        "L'histoire ancienne de l'Afrique subsaharienne est marquée par l'émergence de civilisations prestigieuses, notamment dans la vallée du Nil (Égypte ancienne, Méroé, Aksoum) et en Afrique de l'Ouest avec la civilisation de Nok et les grands empires du Soudan occidental.",
+        "Les empires du Ghana, du Mali et du Songhaï se sont développés grâce à leur position stratégique au carrefour des routes commerciales transsahariennes. Ils ont centralisé le pouvoir politique, stimulé l'urbanisation et favorisé le rayonnement culturel et intellectuel, notamment à travers des foyers d'enseignement comme Djenné et Tombouctou.",
+        "Ces formations étatiques reposaient sur une organisation administrative complexe, une armée puissante et une diplomatie active, démontrant la capacité des sociétés négro-africaines à bâtir des structures politiques pérennes."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le rôle du commerce transsaharien",
+          "contenu": "Le commerce transsaharien reliait l'Afrique méditerranéenne à l'Afrique subsaharienne à travers des pistes caravanières contrôlées par des empires comme celui du Mali. L'or de l'Afrique de l'Ouest s'y échangeait contre le sel du Sahara, les textiles et les chevaux, dynamisant l'économie régionale et favorisant les contacts culturels."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les milieux naturels et leurs contraintes",
+      "enonce": "Identifiez les trois grands milieux naturels de l'aire négro-africaine et expliquez brièvement comment l'environnement de la savane a influencé les activités humaines.",
+      "corrige_etapes": [
+        "Citer les trois grands milieux : le désert/sahéla, la savane et la forêt dense.",
+        "Préciser que la savane offre des conditions favorables à l'agriculture pluviale (mil, sorgho) et à l'élevage pastoral.",
+        "Conclure que ces potentialités ont favorisé la sédentarisation et la constitution de structures politiques stables."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La complémentarité des sources historiques",
+      "enonce": "Pourquoi l'historien de l'Afrique ancienne doit-il croiser les sources orales et les sources archéologiques ? Illustrez votre propos par des exemples précis.",
+      "corrige_etapes": [
+        "Définir la nature des sources orales (transmises par les griots) et leur importance pour la mémoire collective.",
+        "Montrer les limites de l'oralité (variations temporelles, subjectivité) qui nécessitent une vérification matérielle.",
+        "Présenter l'apport de l'archéologie (datation au carbone 14, vestiges de cités comme à Koumbi Saleh ou Oualata).",
+        "Conclure sur la nécessité d'une approche pluridisciplinaire pour objectiver l'histoire africaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Le commerce transsaharien",
+      "enonce": "Le commerce transsaharien a-t-il été le seul facteur de prospérité des grands empires du Soudan occidental ? Vous rédigerez une argumentation structurée.",
+      "corrige_etapes": [
+        "Introduction : Poser le problème, définir le cadre spatial et temporel (Soudan occidental, empires médiévaux) et annoncer le plan.",
+        "Première partie : Analyser le rôle moteur du commerce transsaharien (flux d'or et de sel, enrichissement des souverains, essor des villes caravanières).",
+        "Deuxième partie : Mettre en avant les facteurs internes de prospérité (maîtrise de l'agriculture dans la vallée du Niger, organisation politique, stabilité sociale et militaire).",
+        "Conclusion : Synthétiser les arguments en montrant que le commerce et l'organisation interne étaient interdépendants."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte schématique des routes transsahariennes reliant l'Afrique de l'Ouest (Ghana, Mali) aux ports de la Méditerranée à travers le Sahara."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel empire du Soudan occidental a atteint son apogée sous le règne de Kanga Moussa au XIVe siècle ?",
+      "options": [
+        "L'empire du Ghana",
+        "L'empire du Mali",
+        "L'empire du Songhaï",
+        "Le royaume du Kanem-Bornou"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'empire du Mali connut son expansion maximale et un rayonnement international remarquable sous le règne de Kanga Moussa (Mansa Moussa)."
+    },
+    {
+      "question": "Quelle source historique est traditionnellement incarnée par la caste des griots en Afrique de l'Ouest ?",
+      "options": [
+        "La source épigraphique",
+        "La source numismatique",
+        "La tradition orale",
+        "La source architecturale"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les griots sont les dépositaires et les transmetteurs attitrés de la tradition orale en pays mandingue et dans toute l'Afrique de l'Ouest."
+    },
+    {
+      "question": "Quelle civilisation ancienne d'Afrique subsaharienne est célèbre pour ses sculptures en terre cuite et sa métallurgie du fer très précoce ?",
+      "options": [
+        "La civilisation de Nok",
+        "La civilisation d'Aksoum",
+        "Le royaume de Méroé",
+        "L'empire du Monomotapa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La civilisation de Nok, située dans l'actuel Nigeria, est mondialement reconnue pour son art statuaire en terre cuite datant du premier millénaire avant notre ère."
+    },
+    {
+      "question": "Quel produit d'échange majeur venait du Sahara et était indispensable à la conservation des aliments en zone soudanienne ?",
+      "options": [
+        "L'or",
+        "Le fer",
+        "Le sel",
+        "Le cuivre"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le sel extrait des mines sahariennes (comme à Taghaza) était échangé contre l'or du Soudan et constituait une denrée vitale."
+    }
+  ],
+  "fiche_memo": [
+    "L'aire négro-africaine s'étend au sud du Sahara et présente une grande diversité de milieux (désert, savane, forêt).",
+    "Les fleuves majeurs (Niger, Sénégal, Nil) ont favorisé l'essor de civilisations agraires et fluviales.",
+    "La tradition orale, portée par les griots, est un pilier de la mémoire historique africaine malgré ses limites méthodologiques.",
+    "L'archéologie et les sources écrites (arabes et locales) complètent et valident les données historiques.",
+    "La civilisation de Nok illustre l'ancienneté de la métallurgie du fer et de l'art statuaire en Afrique.",
+    "Les empires du Ghana, du Mali et du Songhaï tirent leur puissance du commerce transsaharien et d'une administration centralisée.",
+    "Tombouctou et Djenné furent des carrefours commerciaux et des foyers intellectuels majeurs."
+  ],
+  "lexique": [
+    {
+      "terme": "Aire négro-africaine",
+      "definition": "Ensemble géographique et culturel des populations autochtones situées au sud du Sahara."
+    },
+    {
+      "terme": "Commerce transsaharien",
+      "definition": "Réseau d'échanges commerciaux caravaniers traversant le désert du Sahara pour relier l'Afrique du Nord à l'Afrique subsaharienne."
+    },
+    {
+      "terme": "Tradition orale",
+      "definition": "Mode de transmission de la connaissance, des récits historiques et des coutumes de génération en génération par la parole."
+    },
+    {
+      "terme": "Civilisation de Nok",
+      "definition": "Ancienne culture de l'âge du fer apparue au Nigeria vers 1000 av. J.-C., célèbre pour ses terres cuites."
+    },
+    {
+      "terme": "Mansa",
+      "definition": "Titre porté par le souverain suprême dans l'empire du Mali."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie du cadre géographique, des milieux naturels, des sources historiques et des grands foyers de civilisation de l'Afrique subsaharienne ancienne."
+}

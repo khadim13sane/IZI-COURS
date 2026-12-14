@@ -1,0 +1,251 @@
+{
+  "id": "term-philo-conscience",
+  "niveau": "terminale",
+  "serie": "Tronc Commun",
+  "matiere": "philosophie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "La conscience, l’inconscient et la dissertation au Bac",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Définir la conscience immédiate et la conscience réfléchie.",
+    "Comprendre la critique freudienne de la toute-puissance de la conscience.",
+    "Construire une problématique et un plan dialectique en 3 parties pour le Bac."
+  ],
+  "prerequis": [
+    "Notion de sujet et de subjectivité",
+    "Distinction entre corps et esprit",
+    "Méthode générale du commentaire de texte et de la dissertation"
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce que la conscience ?",
+      "explication_complete": [
+        "La conscience désigne étymologiquement l’accompagnement de la connaissance par le sujet (cum-scientia). Elle se manifeste d’abord comme conscience immédiate ou sentante, c’est-à-dire cette capacité élémentaire par laquelle l’être vivant perçoit le monde extérieur et ses propres états internes sans nécessairement opérer un retour sur soi. Par exemple, ressentir la chaleur du soleil sur la Place de l'Indépendance à Dakar ou éprouver une douleur physique relève de cette immédiateté perceptive.",
+        "Cependant, la conscience ne prend sa pleine dimension philosophique qu’avec la conscience réfléchie. Celle-ci caractérise le propre de l’homme, sa capacité à faire de lui-même l’objet de sa pensée. Comme le formule admirablement René Descartes à travers le cogito, penser, c’est savoir qu’on pense. La conscience est alors le foyer de la subjectivité, de la liberté et de la responsabilité morale. Être conscient, c'est s'arracher à l'immédiateté de la nature, c'est pouvoir dire 'je' et se poser comme un sujet libre.",
+        "Cette centralité de la conscience a été érigée en dogme par la tradition philosophique classique, notamment avec Descartes et Alain, pour qui la conscience coïgncide rigoureusement avec le psychisme. Pour ces penseurs, ce qui n'est pas conscient n'est que simple mécanisme corporel. Il n'y a pas d'idée dont on n'ait conscience."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition cartésienne du sujet",
+          "contenu": "Le sujet pensant (res cogitans) se saisit immédiatement dans l'acte même du doute. 'Je pense, donc je suis' fonde la certitude indubitable du moi conscient."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente",
+          "contenu": "Ne pas confondre la conscience psychologique (capacité de sentir et de penser) et la conscience morale (jugement normatif sur le bien et le mal)."
+        }
+      ],
+      "formules": [
+        "Cogito ergo sum (Descartes)",
+        "Conscience = Transparence de soi à soi"
+      ]
+    },
+    {
+      "titre": "L’hypothèse de l’inconscient psychique",
+      "explication_complete": [
+        "La découverte de l’inconscient par Sigmund Freud au tournant du XXe siècle représente une véritable révolution copernicienne qui vient détrôner le sujet de sa tour d'ivoire. Contre l'illusion de la transparence totale de la conscience, Freud pose l'hypothèse audacieuse selon laquelle le psychisme ne se réduit pas à ce dont nous avons conscience. Il existe des processus psychiques inconscients qui agissent en nous à notre insu.",
+        "Pour structurer cette nouvelle topique psychique, Freud élabore deux modèles successifs. La première topique distingue l'Inconscient, le Préconscient et le Conscient. La seconde topique affine cette analyse en décrivant le Ça (pôle pulsionnel régi par le principe de plaisir), le Moi (instance médiatrice soumise au principe de réalité) et le Surmoi (instance morale intériorisée issue des interdits parentaux et sociaux). Le moi, selon la formule célèbre de Freud, n'est plus maître dans sa propre maison.",
+        "Cette rupture théorique a des implications éthiques et philosophiques considérables. Si nos actes, nos lapsus, nos rêves et nos symptômes sont déterminés par des forces inconscientes, qu'advient-il de la liberté humaine et de la responsabilité pénale ou morale ? Les philosophes existentialistes comme Jean-Paul Sartre contesteront vigoureusement cette idée, y voyant une forme de mauvaise foi destinée à excuser l'homme de sa liberté."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La seconde topique freudienne",
+          "contenu": "Le Ça, le Moi et le Surmoi s'articulent dans un équilibre précaire. Le Moi gère les exigences contradictoires du Ça, du Surmoi et de la réalité extérieure."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration psychanalytique",
+          "contenu": "Le lapsus ou l'oubli d'un nom propre ne relèvent pas du simple hasard, mais trahissent un désir inconscient refoulé qui trouve un compromis pour s'exprimer."
+        }
+      ],
+      "formules": [
+        "Le moi n'est pas maître dans sa propre maison (Freud)"
+      ]
+    },
+    {
+      "titre": "Méthode de la dissertation philosophique au Bac (Séries L et S)",
+      "explication_complete": [
+        "L'épreuve de dissertation philosophique au baccalauréat sénégalais requiert une rigueur méthodologique absolue. Elle ne saurait se réduire à une récitation de cours ou à un étalage d'opinions personnelles. Elle est un exercice de réflexion critique guidé par la dialectique.",
+        "L'introduction, étape cruciale, obéit à un mouvement tripartite précis : l'amorce (partir d'un fait, d'une citation ou d'une situation concrète pour amener le sujet), la pose du problème (mettre en évidence la contradiction ou le paradoxe inhérent au sujet) et l'annonce du plan (expliciter la démarche progressive adoptée pour résoudre le problème).",
+        "Le développement s'organise selon un plan dialectique classique en trois parties : la thèse (exposition de la position évidente ou communément admise), l'antithèse (mise en échec de la thèse par des arguments contraires ou des objections fondamentales) et la synthèse ou dépassement (résolution du paradoxe par un nouvel angle de vue qui élargit la perspective)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La structure de l'introduction",
+          "contenu": "1. Amener le sujet. 2. Poser le problème sous forme de questionnement contradictoire. 3. Annoncer le plan de manière explicite et nuancée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter dans la rédaction",
+          "contenu": "Eviter le plan-catalogue ou l'énumération d'auteurs sans lien logique. Chaque argument doit être démontré, illustré et relié au problème central."
+        }
+      ],
+      "formules": [
+        "Thèse - Antithèse - Synthèse"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conscience immédiate vs Conscience réfléchie",
+      "enonce": "Analysez la situation suivante : un jeune étudiant de l'Université Cheikh Anta Diop de Dakar marche dans le campus en écoutant de la musique. Soudain, un vrombissement de moteur le pousse à sauter en arrière pour éviter un car rapide qui fait une embardée. Distinguez dans cette scène la conscience immédiate et la conscience réfléchie.",
+      "corrige_etapes": [
+        "1. Identifier la conscience immédiate : au moment où l'étudiant marche en écoutant de la musique, sa conscience est entièrement investie dans la sensation auditive et la perception basique de son environnement immédiat.",
+        "2. Identifier la réaction réflexe : le saut en arrière face au danger imminent relève d'une perception sensorielle vive, mais c'est le signal d'alarme immédiat.",
+        "3. Mettre en évidence la conscience réfléchie : après l'évitement du danger, lorsque l'étudiant se ressaisit, analyse sa peur, se dit 'J'ai failli mourir' et prend conscience de sa propre vulnérabilité, il déploie sa conscience réfléchie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'inconscient et la liberté",
+      "enonce": "Peut-on affirmer avec Freud que l'hypothèse de l'inconscient détruit définitivement la notion de responsabilité morale chez l'individu ?",
+      "corrige_etapes": [
+        "1. Poser la contradiction : si nos actes sont guidés par des pulsions inconscientes échappant à notre contrôle, la responsabilité semble anéantie.",
+        "2. Développer la perspective freudienne : l'inconscient exerce une contrainte psychique interne qui limite la souveraineté absolue du moi.",
+        "3. Introduire la perspective de la responsabilité psychanalytique : la cure analytique vise précisément à ramener le refoulé à la conscience pour que le sujet se réapproprie son histoire ('Là où ça était, je dois advenir'). La responsabilité est donc déplacée mais non détruite.",
+        "4. Conclure sur le maintien d'une liberté située et complexe."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique : Sujet type Bac",
+      "enonce": "Traitez le sujet suivant selon les normes académiques : 'Sommes-nous les seuls maîtres de notre esprit ?'",
+      "corrige_etapes": [
+        "1. Introduction : Amener le sujet par l'évidence de la maîtrise de soi, poser le problème de l'existence d'une altérité interne (l'inconscient, les passions), annoncer le plan (Thèse : la toute-puissance de la conscience ; Antithèse : la découverte de l'inconscient et des déterminismes ; Synthèse : la redéfinition de la liberté comme conquête et responsabilité).",
+        "2. Première partie (Thèse) : Développer la conception cartésienne de la conscience transparente et souveraine.",
+        "3. Deuxième partie (Antithèse) : Introduire la psychanalyse freudienne et les déterminismes psychiques et sociaux qui aliènent le moi.",
+        "4. Troisième partie (Synthèse) : Proposer un dépassement montrant que la liberté humaine n'est pas un donné immédiat, mais une tâche à accomplir par la connaissance de soi.",
+        "5. Conclusion : Bilan de la réflexion et ouverture sur la question de la psychanalyse comme libération."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Analyse de plan de dissertation",
+      "enonce": "Soit le sujet : 'La conscience est-elle un obstacle à la liberté ?' Parmi les propositions suivantes d'introduction, laquelle formule correctement la problématique ?",
+      "corrige_etapes": [
+        "1. Analyser les termes clés : 'conscience' (transparence, recul, choix) et 'liberté' (autonomie, absence de contrainte) et 'obstacle' (ce qui nuit, entrave).",
+        "2. Evaluer l'option inadéquate : une introduction qui définit seulement les mots sans problématiser.",
+        "3. Valider la bonne formulation : celle qui montre que si la conscience permet de choisir, elle est aussi source d'angoisse et de culpabilité, enfermant l'homme dans le remords, posant ainsi le paradoxe."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui est l'auteur de la célèbre formule 'Cogito, ergo sum' ?",
+      "options": [
+        "Sigmund Freud",
+        "René Descartes",
+        "Jean-Paul Sartre",
+        "Alain"
+      ],
+      "correctIndex": 1,
+      "explanation": "René Descartes fonde la certitude de la conscience et de l'existence du sujet pensant à travers le cogito dans ses Méditations métaphysiques."
+    },
+    {
+      "question": "Comment appelle-t-on la conscience qui perçoit le monde extérieur sans retour sur soi ?",
+      "options": [
+        "La conscience réfléchie",
+        "La conscience morale",
+        "La conscience immédiate",
+        "L'inconscient"
+      ],
+      "correctIndex": 2,
+      "explanation": "La conscience immédiate est la simple sensibilité ou présence au monde, antérieure à tout retour réflexif."
+    },
+    {
+      "question": "Quelle instance de la seconde topique freudienne représente la morale intériorisée ?",
+      "options": [
+        "Le Ça",
+        "Le Moi",
+        "Le Surmoi",
+        "Le Préconscient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Surmoi est l'instance psychique qui intègre les interdits parentaux et sociaux, jouant le rôle de juge moral interne."
+    },
+    {
+      "question": "Dans le plan dialectique classique de dissertation, quelle partie vient après la thèse ?",
+      "options": [
+        "La conclusion",
+        "L'antithèse",
+        "L'introduction",
+        "L'amorce"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'antithèse nuance ou contredit la thèse initiale pour faire progresser la réflexion dialectique."
+    },
+    {
+      "question": "Quel philosophe qualifie l'inconscient de 'mythologie' tout en défendant la toute-puissance de la conscience ?",
+      "options": [
+        "Sigmund Freud",
+        "Alain",
+        "Karl Marx",
+        "Friedrich Nietzsche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le philosophe Alain (Émile Chartier) rejette l'inconscient freudien, estimant que l'esprit se réduit entièrement à ses actes conscients."
+    },
+    {
+      "question": "Quelle est la structure type de l'introduction en dissertation philosophique au Bac ?",
+      "options": [
+        "Thèse - Antithèse - Synthèse",
+        "Amorce - Problématique - Annonce du plan",
+        "Résumé - Critique - Conclusion",
+        "Définition - Exemple - Citation"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction se compose toujours de l'amorce, de la mise en place du problème et de l'annonce structurée du plan."
+    }
+  ],
+  "fiche_memo": [
+    "La conscience est à la fois immédiate (sensation) et réfléchie (retour sur soi et subjectivité).",
+    "Descartes identifie l'essence de l'esprit dans la pensée consciente (Cogito ergo sum).",
+    "Freud révolutionne la psychologie en postulant l'existence de l'inconscient psychique.",
+    "La seconde topique freudienne articule trois instances : le Ça, le Moi et le Surmoi.",
+    "La dissertation philosophique au Bac exige un plan dialectique rigoureux : Thèse, Antithèse, Synthèse.",
+    "L'introduction comporte trois étapes impératives : l'amorce, la problématique et l'annonce du plan."
+  ],
+  "lexique": [
+    {
+      "terme": "Conscience",
+      "definition": "Faculté pour un sujet de se représenter le monde extérieur et ses propres états internes."
+    },
+    {
+      "terme": "Inconscient",
+      "definition": "Ensemble des processus psychiques échappant à la conscience mais influençant le comportement."
+    },
+    {
+      "terme": "Cogito",
+      "definition": "Acte par lequel le sujet pensant prend conscience de sa propre existence."
+    },
+    {
+      "terme": "Dialectique",
+      "definition": "Mouvement de la pensée qui progresse par confrontation d'une thèse et d'une antithèse vers un dépassement."
+    },
+    {
+      "terme": "Refoulement",
+      "definition": "Opération psychique inconsciente par laquelle le sujet rejette hors de la conscience des représentations inacceptables."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Articulation des contradictions inhérentes à un sujet de dissertation exigeant une résolution."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la conscience et de l'inconscient, articulée avec la méthodologie rigoureuse de la dissertation philosophique pour les séries terminales."
+}

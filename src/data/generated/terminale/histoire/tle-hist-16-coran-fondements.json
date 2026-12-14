@@ -1,0 +1,231 @@
+{
+  "id": "tle-hist-16-coran-fondements",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Le Coran et les fondements de l’islam",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser la structure et le processus de fixation textuelle du Coran sous les premiers califes.",
+    "Distinguer la nature ontologique du Coran de celle de la Sunna et des Hadiths.",
+    "Maîtriser les six articles de la foi musulmane et les cinq piliers de la pratique cultuelle."
+  ],
+  "prerequis": [
+    "Notions générales sur le monothéisme abrahamique au Proche-Orient ancien.",
+    "Contexte géopolitique de la péninsule arabique au VIIe siècle (Période préislamique de la Jahiliyya)."
+  ],
+  "sections": [
+    {
+      "titre": "I. Genèse, structure et compilation du texte coranique",
+      "explication_complete": [
+        "Le Coran constitue la source scripturaire première et absolue de l'islam. Révélé au prophète Mahomet sur une période d'environ vingt-trois ans (610-632 apr. J.-C.) par l'intermédiaire de l'ange Gabriel (Jibril), il est considéré par les musulmans comme la parole incréée de Dieu transmise en langue arabe.",
+        "D'un point de vue structurel, le texte est divisé en 114 sourates (chapitres) d'inégal volume, elles-mêmes composées de versets (ayat). La tradition théologique classe traditionnellement ces sourates en deux ensembles distincts : les mecquoises, caractérisées par un souffle eschatologique, théologique et universaliste prononcé, et les médinoises, axées davantage sur l'organisation sociale, législative et politique de la communauté naissante (la Oumma).",
+        "La fixation définitive du texte coranique répond à un impératif de préservation de l'unité de la Oumma après la disparition du Prophète. Diffusé initialement sous forme de fragments consignés sur des omoplates de chameaux, des pierres ou des feuilles de palmier, et surtout mémorisé par les compagnons (les huffaz), le Coran fait l'objet d'une première mise par écrit globale sous le califat d'Abou Bakr, puis d'une standardisation orthographique et textuelle rigoureuse sous le troisième calife, Othmân ibn Affàn, vers 650 apr. J.-C. Cette version officielle, dite 'Mushaf de Othmân', est celle qui demeure universellement diffusée aujourd'hui."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Statut ontologique du texte",
+          "contenu": "Le Coran est strictement défini comme le Verbe divin incréé. En tant que tel, toute traduction dans une autre langue ne constitue qu'une interprétation exégétique et ne peut se substituer au texte originel en langue arabe lors de la prière rituelle."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'un texte historique et religieux",
+          "contenu": "Face à un extrait coranique en dissertation ou en commentaire de texte, il convient de replacer les versets dans leur contexte de révélation (asbab al-nuzul) tout en évitant tout anachronisme méthodologique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "II. Coran, Sunna et Hadiths : complémentarité normative",
+      "explication_complete": [
+        "Si le Coran pose les principes généraux et intangibles de la foi et du droit musulman (Charia), il est complété par la Sunna, qui englobe la tradition prophétique, c'est-à-dire les faits, gestes, approbations et paroles (Hadiths) attribués au prophète Mahomet.",
+        "La relation entre le Coran et la Sunna est une relation hiérarchique mais hautement complémentaire. Le Coran ordonne l'accomplissement de la prière ou le paiement de l'aumône (Zakat) sans en spécifier toujours les modalités pratiques exactes (nombre de rakas, taux précis d'imposition). La Sunna vient expliciter, détailler et contextualiser le texte coranique.",
+        "Sur le plan de l'authenticité textuelle, les sciences du Hadith (Ilm al-Hadith) ont développé une méthodologie critique rigoureuse, fondée sur l'examen minutieux de la chaîne des transmetteurs (isnad) et du contenu du récit (matn). C'est ainsi que l'on distingue les hadiths authentiques (sahih), bons (hasan) et faibles ou forgés (daif), assurant ainsi la fiabilité des sources de la jurisprudence islamique (Fiqh)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre Coran et Hadiths",
+          "contenu": "Il ne faut jamais confondre le Coran, dont les mots et le sens sont directement révélés par Dieu, et le Hadith Qudsi (parole divine rapportée par le Prophète avec ses propres mots) ou le Hadith Nabawi (parole humaine du Prophète guidée par l'inspiration)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "III. Dogmes fondamentaux : les articles de la foi et les piliers de l'islam",
+      "explication_complete": [
+        "Le système théologique de l'islam repose sur les six articles de la foi (arkan al-iman), fondements incompressibles de la croyance du musulman. Ils comprennent la croyance en Dieu unique (Allah), en Ses anges, en Ses livres révélés (dont le Coran), en Ses messagers (d'Adam à Mahomet), au Jour dernier et au Jugement dernier, ainsi qu'au destin (al-qadar), qu'il soit favorable ou défavorable.",
+        "Parallèlement à ces dogmes intimes, la pratique cultuelle se structure autour des cinq piliers de l'islam (arkan al-islam). Ceux-ci constituent l'ossature de la vie religieuse publique et communautaire : la profession de foi (Shahada), l'accomplissement des cinq prières quotidiennes (Salat), le versement de l'aumône légale (Zakat), le jeûne du mois de Ramadan (Sawm), et le pèlerinage aux lieux saints de La Mecque (Hajj) pour quiconque en a la capacité physique et financière.",
+        "Dans le contexte socioculturel sénégalais, ces piliers et dogmes se manifestent à travers un syncrétisme pacifique et ancré, marqué par l'influence séculaire des confréries religieuses (Tidjaniya, Mouridisme, Qadriya, Layenne), qui encadrent la transmission de ces valeurs fondamentales."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Articulation entre foi (Iman) et pratique (Islam)",
+          "contenu": "Enoncé : Comment s'articulent la foi et l'action dans la structure de l'islam ?\nCorrigé : L'islam repose sur une gradation enseignée par le hadith de Gabriel : l'Islam (la soumission par les actes rituels), l'Iman (la foi intime et la conviction des dogmes) et l'Ihsan (l'excellence spirituelle consistant à adorer Dieu comme si on Le voyait)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition des concepts fondamentaux",
+      "enonce": "Donnez les définitions précises des termes suivants dans le contexte de l'historiographie religieuse islamique : Coran, Sunna, Hadith.",
+      "corrige_etapes": [
+        "Etape 1 : Définir le Coran comme le texte sacré incréé révélé à Mahomet.",
+        "Etape 2 : Définir la Sunna comme la tradition normative englobant les actes et paroles du Prophète.",
+        "Etape 3 : Définir le Hadith comme le récit rapportant une parole, une action ou une approbation du Prophète."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "La structure du texte coranique",
+      "enonce": "Expliquez la distinction fondamentale entre les sourates mecquoises et les sourates médinoises, en illustrant par leurs thématiques principales.",
+      "corrige_etapes": [
+        "Etape 1 : Préciser le critère chronologique et topographique de distinction.",
+        "Etape 2 : Analyser les sourates mecquoises axées sur le monothéisme, l'eschatologie et la lutte contre le paganisme.",
+        "Etape 3 : Analyser les sourates médinoises axées sur l'édification de la société, le droit civil et pénal (Charia)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Le processus de compilation sous les califes",
+      "enonce": "Analysez les raisons politiques et religieuses qui ont motivé la standardisation du texte coranique sous le califat de Othmân ibn Affàn à Dakar ou ailleurs dans l'empire naissant.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler le contexte de l'expansion fulgurante de l'islam et la dispersion des récitateurs.",
+        "Etape 2 : Mettre en évidence les divergences de lecture apparues dans les provinces éloignées (Syrie, Irak).",
+        "Etape 3 : Expliquer la constitution de la commission de récitation, la destruction des variantes non officielles et l'unification de la Oumma."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Les fondements doctrinaux et cultuels",
+      "enonce": "Sujet : En quoi le Coran et les cinq piliers constituent-ils le socle indissociable de l'identité civilisationnelle islamique ? Rédigez un devoir structuré.",
+      "corrige_etapes": [
+        "Etape 1 : Introduction posant la problématique du lien entre texte scripturaire normatif et pratique cultuelle unifiée.",
+        "Etape 2 : Premier axe centré sur le Coran comme charte théologique et juridique suprême.",
+        "Etape 3 : Second axe centré sur les cinq piliers comme ciment pratique et communautaire de la Oumma.",
+        "Etape 4 : Conclusion synthétisant la pérennité de ces fondements à travers les siècles et leur résonance dans l'Afrique de l'Ouest."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de sourates compte le texte officiel du Coran ?",
+      "options": [
+        "99",
+        "114",
+        "120",
+        "144"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Coran est composé de 114 sourates d'inégal volume."
+    },
+    {
+      "question": "Sous quel calife le texte coranique a-t-il été définitivement standardisé ?",
+      "options": [
+        "Abou Bakr",
+        "Omar ibn al-Khattab",
+        "Othmân ibn Affàn",
+        "Ali ibn Abi Talib"
+      ],
+      "correctIndex": 2,
+      "explanation": "Othmân ibn Affàn a ordonné la rédaction d'un exemplaire unifié et la destruction des variantes pour préserver l'unité de la Oumma."
+    },
+    {
+      "question": "Quelle est la définition ontologique du Coran pour les musulmans ?",
+      "options": [
+        "Une biographie du prophète Mahomet",
+        "La parole incréée de Dieu transmise au Prophète",
+        "Un recueil de lois civiles rédigé par les compagnons",
+        "Une compilation de poésies arabes préislamiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Coran est dogmatiquement considéré comme la parole incréée de Dieu."
+    },
+    {
+      "question": "Combien d'articles compte la foi musulmane (arkan al-iman) ?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les articles de la foi sont au nombre de six : croyance en Dieu, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier et au destin."
+    },
+    {
+      "question": "Quel pilier de l'islam correspond au jeûne du mois de Ramadan ?",
+      "options": [
+        "La Salat",
+        "La Zakat",
+        "Le Sawm",
+        "Le Hajj"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Sawm désigne le jeûne pratiqué durant le mois lunaire de Ramadan."
+    },
+    {
+      "question": "Qu'est-ce que la Sunna ?",
+      "options": [
+        "Le calendrier lunaire musulman",
+        "La tradition prophétique englobant faits, gestes et paroles",
+        "L'impôt prélevé sur les terres agricoles",
+        "Le lieu de rassemblement pour la prière du vendredi"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Sunna représente la voie tracée et vécue par le prophète Mahomet, servant de source normative secondaire."
+    }
+  ],
+  "fiche_memo": [
+    "Le Coran comporte 114 sourates divisées en versets (ayat), révélées sur 23 ans.",
+    "La distinction s'établit entre sourates mecquoises (foi, eschatologie) et médinoises (législation, société).",
+    "La standardisation définitive du texte fut menée par le calife Othmân vers 650 apr. J-C.",
+    "La Sunna et les Hadiths complètent le Coran en explicitant la mise en pratique de la Charia.",
+    "Les six articles de la foi fondent le dogme intime du croyant.",
+    "Les cinq piliers (Shahada, Salat, Zakat, Sawm, Hajj) structurent la pratique cultuelle visible."
+  ],
+  "lexique": [
+    {
+      "terme": "Coran",
+      "definition": "Livre sacré de l'islam, considéré comme la parole divine incréée révélée au prophète Mahomet."
+    },
+    {
+      "terme": "Sunna",
+      "definition": "Ensemble des traditions, paroles, actes et approbations du prophète Mahomet."
+    },
+    {
+      "terme": "Hadith",
+      "definition": "Rapport ou récit textuel relatant un dire ou un acte attribué au Prophète."
+    },
+    {
+      "terme": "Sourate",
+      "definition": "Chapitre constitutif du Coran, au nombre de 114."
+    },
+    {
+      "terme": "Oumma",
+      "definition": "Communauté universelle des musulmans unie par la foi."
+    },
+    {
+      "terme": "Charia",
+      "definition": "Voie normative et juridique globale tirée du Coran et de la Sunna régissant la vie du musulman."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie du Coran, de sa fixation textuelle sous les califes, de sa complémentarité avec la Sunna, ainsi que des dogmes et des cinq piliers de l'islam."
+}

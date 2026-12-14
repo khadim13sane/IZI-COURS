@@ -1,0 +1,268 @@
+{
+  "id": "tle-fr-12-commentaire-compose",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Commentaire suivi et commentaire composé",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le commentaire suivi de la progression linéaire et le commentaire composé à plan thématique.",
+    "Formuler un projet de lecture pertinent après un repérage rigoureux des procédés stylistiques et rhétoriques.",
+    "Fusionner constamment l'analyse du fond (le sens) et de la forme (les procédés) dans chaque sous-partie.",
+    "Éviter les écueils majeurs de la paraphrase et du catalogue stylistique."
+  ],
+  "prerequis": [
+    "Maîtrise des figures de style fondamentales et des registres littéraires.",
+    "Capacité à structurer une argumentation écrite selon les normes de la dissertation.",
+    "Connaissance des genres littéraires (poésie, roman, théâtre, essai)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Commentaire composé versus commentaire suivi : fondements et choix méthodologiques",
+      "explication_complete": [
+        "L'exercice du commentaire littéraire en classe de terminale se scinde traditionnellement en deux approches distinctes : le commentaire suivi et le commentaire composé. Le choix de l'une ou l'autre méthode dépend de la nature du texte proposé à l'étude et des intentions du candidat, bien que l'épreuve du baccalauréat privilégie très largement le commentaire composé.",
+        "Le commentaire suivi, que l'on nomme également linéaire, épouse fidèlement le mouvement du texte de l'introduction à la conclusion. Il s'attache à suivre la progression logique et chronologique des strophes, des paragraphes ou des répliques. Cette méthode s'avère particulièrement pertinente pour les textes argumentatifs ou narratifs où l'évolution de la pensée ou de l'action suit un fil d'Ariane qu'il convient de restituer pas à pas.",
+        "À l'inverse, le commentaire composé organise la réflexion autour d'un plan thématique. Loin de respecter l'ordre linéaire du texte, il regroupe les observations selon deux ou trois axes directeurs qui répondent à une problématique globale. Chaque axe éclaire le texte sous un angle spécifique, obligeant le correcteur à constater une synthèse des faits textuels. Cette démarche exige une maîtrise parfaite de la structure textuelle afin d'éviter le morcellement injustifié des citations."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règle d'or du choix de la méthode",
+          "contenu": "Le candidat opte pour le commentaire composé par défaut, sauf si la consigne explicite du sujet impose le commentaire suivi ou si la structure du texte (comme un plaidoyer argumentatif serré) rend la linéarité indispensable à la compréhension."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Construction du plan thématique pour le commentaire composé",
+          "contenu": "Un plan de commentaire composé comporte impérativement deux ou trois axes. Chaque axe se divise en deux ou trois sous-parties. Chaque sous-partie s'articule autour d'une idée directrice, d'une citation précise et d'une analyse stylistique croisée."
+        }
+      ],
+      "formules": [
+        "Axe = Idée directrice + Procédés dominants + Effet de sens"
+      ]
+    },
+    {
+      "titre": "2. La problématique et le projet de lecture : le cœur de l'exercice",
+      "explication_complete": [
+        "Qu'il soit suivi ou composé, le commentaire ne saurait être une simple récitation de connaissances théoriques ou une suite de remarques éparses. Il doit répondre à une problématique rigoureuse, c'est-à-dire une question centrale qui soulève les tensions, les paradoxes ou la singularité esthétique et idéologique du texte soumis.",
+        "La formulation de la problématique découle directement du projet de lecture. Ce dernier est élaboré lors de la phase de brouillon grâce à un repérage méthodique des particularités lexicales, grammaticales, syntaxiques et rhétoriques. Le candidat doit se demander non seulement ce que le texte dit, mais surtout comment il le dit pour produire un effet précis sur le lecteur.",
+        "Ainsi, la fusion du fond et de la forme devient une exigence impérative. Une analyse de contenu isolée de ses outils formels se réduit à de la paraphrase ; une accumulation de figures de style sans finalité argumentative se transforme en un catalogue stérile."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piège de la problématique plaquée",
+          "contenu": "Ne choisissez jamais une problématique passe-partout du type 'En quoi ce texte est-il beau ?'. La problématique doit être intrinsèquement liée au texte et annoncer la couleur des axes retenus pour y répondre."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de formulation de problématique",
+          "contenu": "Face à un poème engagé de Léopold Sédar Senghor célébrant la terre natale, la problématique peut être la suivante : 'Comment le poète parvient-il à transfigurer la douleur de l'exil en un chant fusionnel de reconquête identitaire à travers l'alliance du rythme incantatoire et de la mémoire sénégalaise ?'"
+        }
+      ],
+      "formules": [
+        "Problématique = Tension interne + Spécificité textuelle + Orientation de lecture"
+      ]
+    },
+    {
+      "titre": "3. Éviter les deux grands écueils : la paraphrase et le catalogue stylistique",
+      "explication_complete": [
+        "L'évaluation des copies de baccalauréat révèle de manière récurrente deux défauts majeurs qui pénalisent lourdement les candidats : la paraphrase et le catalogue stylistique.",
+        "La paraphrase consiste à redire le texte avec d'autres mots, plus simples ou plus longs, sans apporter d'explication critique ni d'analyse formelle. Le correcteur a alors l'impression de lire un résumé redondant. Pour conjurer ce travers, chaque citation doit être immédiatement suivie de l'identification du procédé et de son interprétation thématisée.",
+        "Le catalogue stylistique, quant à lui, pèche par excès inverse. Le candidat repère consciencieusement des figures de style (métaphores, anaphores, hyperbole), mais les énumère les unes après les autres sans jamais expliquer leur rôle dans la construction du sens global. L'analyse se résume à une nomenclature grammaticale stérile."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La règle du triptyque analytique",
+          "contenu": "Chaque paragraphe argumentatif du commentaire doit obéir à l'enchaînement strict : Affirmation de l'idée (fond) + Citation précise encadrée de guillemets + Analyse du procédé formel et de son effet (forme)."
+        }
+      ],
+      "formules": [
+        "Argumentation valide = Idée + Citation + Analyse stylistique"
+      ]
+    },
+    {
+      "titre": "4. La rédaction et la mise en page de l'épreuve",
+      "explication_complete": [
+        "La dernière étape de la maîtrise du commentaire réside dans la mise en forme rédactionnelle. L'introduction se compose de quatre mouvements obligatoires : l'amorce (situation historique, culturelle ou littéraire), la présentation de l'auteur et de l'œuvre, la citation ou la délimitation du texte, et enfin l'annonce du plan.",
+        "Les transitions entre les parties et les sous-parties jouent un rôle de charnière indispensable. Elles permettent de faire le bilan de ce qui vient d'être démontré tout en ouvrant l'horizon sur l'argument qui va suivre.",
+        "La conclusion dresse le bilan synthétique des acquis de la démonstration et propose une ouverture culturelle ou littéraire pertinente vers une autre œuvre ou un autre auteur partageant des préoccupations analogues."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Protocole de rédaction de l'introduction",
+          "contenu": "1. Amorce générale. 2. Auteur, œuvre, date. 3. Problématique explicite. 4. Annonce claire des axes du plan."
+        }
+      ],
+      "formules": [
+        "Introduction = Amorce + Auteur/Œuvre + Problématique + Plan"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distinction des méthodes et repérage des axes",
+      "enonce": "Soit un poème de Birago Diop évoquant la voix des ancêtres. Proposez deux axes directeurs pour un commentaire composé et justifiez pourquoi le commentaire suivi conviendrait moins à ce texte lyrique et symbolique.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la nature du texte. Le poème est ancré dans la cosmogonie négro-africaine et utilise des symboles récurrents (le vent, le feu, les morts qui ne sont pas morts).",
+        "Étape 2 : Écarter le commentaire suivi si la progression n'est pas narrative mais circulaire et incantatoire.",
+        "Étape 3 : Proposer l'Axe 1 : Une présence invisible mais agissante des ancêtres dans le quotidien. Axe 2 : Le poète en tant que héraut et gardien de la mémoire collective.",
+        "Étape 4 : Conclure sur la pertinence du plan thématique pour embrasser la portée philosophique du texte."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Éradication de la paraphrase",
+      "enonce": "Transformez la phrase paraphrasée suivante en une analyse stylistique rigoureuse : 'L'auteur montre que le personnage souffre beaucoup car il pleure sans s'arrêter dans sa chambre sombre.'",
+      "corrige_etapes": [
+        "Étape 1 : Identifier le défaut. La phrase reformule simplement le texte sans nommer aucun procédé littéraire.",
+        "Étape 2 : Rechercher les procédés potentiels (lexique de la douleur, hyperbole, allitérations en sifflantes, champ lexical de l'obscurité).",
+        "Étape 3 : Rédiger l'analyse corrigée : 'L'expression de la souffrance intime se traduit par l'accumulation de termes doloristes associés au champ lexical du renfermement, traduisant l'enfermement psychologique du protagoniste.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Élaboration d'une problématique à partir d'un extrait théâtral",
+      "enonce": "Dans une scène de comédie satirique se déroulant à Dakar, un notable critique l'hypocrisie de son entourage. Formulez une problématique pertinente et dressez le plan détaillé en deux axes du commentaire composé correspondant.",
+      "corrige_etapes": [
+        "Étape 1 : Repérer les registres comique, satirique et polémique.",
+        "Étape 2 : Formuler la problématique : 'Comment le dramaturge met-il au service de la satire sociale un comique de connivence pour dénoncer les travers de la notabilité dakaroise ?'",
+        "Étape 3 : Bâtir l'Axe 1 : Les ressorts d'une critique acerbe des mœurs bourgeoises. Axe 4 : La dimension cathartique et esthétique du rire théâtral."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction d'un paragraphe argumenté de commentaire composé",
+      "enonce": "À partir d'un extrait de roman sénégalais abordant l'exode rural vers la capitale, rédigez un paragraphe complet intégrant une citation, l'identification d'une métaphore filée et l'analyse de son impact psychologique sur le personnage.",
+      "corrige_etapes": [
+        "Étape 1 : Poser l'affirmation directrice sur le sentiment de dépaysement du paysan face à la ville.",
+        "Étape 2 : Intégrer la citation exacte tirée de l'œuvre.",
+        "Étape 3 : Analyser la métaphore filée de la jungle ou du monstre de béton.",
+        "Étape 4 : Conclure sur l'angoisse existentielle du personnage."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la principale caractéristique du commentaire composé ?",
+      "options": [
+        "Il suit strictement l'ordre chronologique des lignes du texte.",
+        "Il s'organise autour d'un plan thématique structuré en axes directeurs.",
+        "Il se limite à résumer l'histoire sans analyser la forme.",
+        "Il supprime totalement l'usage des citations textuelles."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire composé repose sur un plan thématique en axes qui répond à une problématique, s'affranchissant de l'ordre linéaire."
+    },
+    {
+      "question": "Qu'appelle-t-on la paraphrase dans un devoir de français ?",
+      "options": [
+        "Une analyse brillante des figures de style.",
+        "Une citation parfaitement mise en valeur par des guillemets.",
+        "Le fait de redire le texte avec d'autres mots sans apporter d'analyse critique.",
+        "La conclusion de l'introduction."
+      ],
+      "correctIndex": 2,
+      "explanation": "La paraphrase est un défaut majeur qui consiste à répéter le sens du texte sans l'analyser ni le croiser avec les procédés stylistiques."
+    },
+    {
+      "question": "Que doit contenir obligatoirement chaque paragraphe d'argumentation ?",
+      "options": [
+        "Une idée, une citation et une analyse du procédé formel.",
+        "Uniquement des citations sans aucun commentaire.",
+        "Une biographie détaillée de l'auteur.",
+        "Une critique politique de l'époque."
+      ],
+      "correctIndex": 0,
+      "explanation": "Le triptyque 'idée, citation, analyse' garantit la fusion du fond et de la forme."
+    },
+    {
+      "question": "Quel écueil consiste à lister des figures de style sans expliquer leur utilité dans le texte ?",
+      "options": [
+        "La paraphrase",
+        "Le contre-sens",
+        "Le catalogue stylistique",
+        "L'anachronisme"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le catalogue stylistique est une accumulation stérile d'outils formels déconnectés de la construction du sens."
+    },
+    {
+      "question": "Combien de mouvements comporte l'introduction d'un commentaire ?",
+      "options": [
+        "Deux mouvements",
+        "Quatre mouvements",
+        "Six mouvements",
+        "Un seul mouvement"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction comporte l'amorce, la présentation de l'auteur/œuvre, la problématique et l'annonce du plan."
+    },
+    {
+      "question": "Dans quel cas privilégie-t-on le commentaire suivi ?",
+      "options": [
+        "Jamais au baccalauréat.",
+        "Quand le texte présente une progression argumentative linéaire très serrée qu'il est indispensable de respecter pas à pas.",
+        "Uniquement pour les poèmes en vers libres.",
+        "Quand le candidat ne maîtrise pas son cours."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire suivi s'applique de préférence aux textes dont la progression logique ou narrative doit être restituée fidèlement de bout en bout."
+    }
+  ],
+  "fiche_memo": [
+    "Le commentaire composé privilégie un plan thématique en deux ou trois axes fondé sur une problématique.",
+    "Le commentaire suivi respecte la chronologie et la linéarité du texte de départ.",
+    "La règle d'or impose la fusion constante entre l'analyse du fond (le sens) et de la forme (les procédés).",
+    "Éviter absolument la paraphrase qui se contente de répéter le texte sans l'interpréter.",
+    "Bannir le catalogue stylistique qui accumule les figures de style sans expliquer leur portée.",
+    "L'introduction se structure en quatre étapes précises : amorce, présentation, problématique et annonce du plan.",
+    "La conclusion dresse le bilan synthétique et propose une ouverture culturelle pertinente."
+  ],
+  "lexique": [
+    {
+      "terme": "Commentaire composé",
+      "definition": "Exercice littéraire consistant à analyser un texte en l'organisant selon un plan thématique en axes directeurs."
+    },
+    {
+      "terme": "Commentaire suivi",
+      "definition": "Approche linéaire du texte qui épouse pas à pas la progression chronologique ou logique de l'extrait."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question directrice et centrale autour de laquelle s'organise l'ensemble de la démonstration du commentaire."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Défaut rédactionnel consistant à répéter le contenu du texte sans apporter d'analyse critique ni stylistique."
+    },
+    {
+      "terme": "Catalogue stylistique",
+      "definition": "Énumération stérile de figures de style déconnectées de la construction du sens global."
+    },
+    {
+      "terme": "Projet de lecture",
+      "definition": "Intention directrice que se fixe le lecteur-analyste pour guider son étude méthodique du texte."
+    },
+    {
+      "terme": "Procédé stylistique",
+      "definition": "Outil formel (lexical, grammatical, rhétorique) employé par l'auteur pour produire un effet particulier."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Chapitre méthodologique complet consacré à la maîtrise du commentaire suivi et du commentaire composé, mettant l'accent sur la formulation de la problématique, la fusion du fond et de la forme, et l'évitement des écueils de la paraphrase."
+}

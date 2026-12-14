@@ -1,0 +1,204 @@
+{
+  "id": "tle-geo-06-europe-milieux-populations",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "L’espace européen : milieux naturels et populations",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Decrire la variete des milieux naturels europeens.",
+    "Analyser la repartition de la population et le concept de dorsale europeenne.",
+    "Comprendre les dynamiques demographiques et les defis du vieillissement et de l'immigration."
+  ],
+  "prerequis": [
+    "Notions de base sur la transition demographique.",
+    "Connaissance generale de la carte politique et physique de l'Europe."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les milieux naturels europeens : une diversite structurelle",
+      "explication_complete": [
+        "L'espace europeen se caracterise par une grande variete de milieux naturels malgre une superficie relativement modeste. Cette diversite est le resultat d'une histoire geologique complexe et d'une position latitudinale favorable a l'influence oceanique et continentale.",
+        "Les zones climatiques s'etendent de la toundra nordique aux climats mediterraneens du sud, en passant par le climat oceanique a l'ouest et continental a l'est. Les reliefs alternent entre de vastes plaines sediementaires, telles que la Grande Plaine europeenne, et des chaines de montagnes jeunes ou anciennes.",
+        "Cette mosaique environnementale a influence l'occupation humaine au cours des siecles, offrant des potentialites variees pour l'agriculture, l'industrie et les communications."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Facteurs de la diversite bioclimatique",
+          "contenu": "La temperance du climat europeen est principalement assuree par la derive nord-atlantique (prolongement du Gulf Stream) qui rechauffe les cotes occidentales, attenuant la rigueur des latitudes septentrionales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre climat et relief",
+          "contenu": "Le relief europeen ne suit pas une simple logique nord-sud. Les chaines de montagnes comme les Alpes ou les Pyrenees creent des barrieres climatiques et humaines majeures qui modifient localement les influences zonales."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. La repartition de la population et la dorsale europeenne",
+      "explication_complete": [
+        "La population europeenne est inegalement repartie, marquee par un fort contraste entre des regions hyper-densifiees et des zones de desert humain, notamment dans le Grand Nord ou dans les hautes zones alpines.",
+        "Le coeur de la dynamique demographique et economique de l'Europe repose sur la 'dorsale europeenne' ou 'Blue Banana' (Banane bleue). Cet axe s'etend de l'Angleterre du Sud-Est jusqu'au nord de l'Italie en passant par le Benelux, la vallee du Rhin et l'Allemagne occidentale.",
+        "Cette concentration humaine est le fruit d'une longue histoire d'urbanisation precoce liee a la Revolution industrielle, aux axes fluviaux majeurs (Rhin, Danube) et a la concentration des activites tertiaires et industrielles."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas de la dorsale europeenne",
+          "contenu": "La dorsale concentre pres de la moitie de la richesse economique de l'Union europeenne sur moins de 20 % de sa superficie, illustrant la polarisation spatiale du continent."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les defis demographiques contemporains : vieillissement et immigration",
+      "explication_complete": [
+        "L'Europe fait face a une transition demographique avancee, caracterisee par une fecondite inferieure au seuil de renouvellement des generations (2,1 enfants par femme) dans la quasi-totalite des pays.",
+        "Ce phenomene entraine un vieillissement demographique prononce, pose la question de la perennite des systemes de protection sociale et genere des desequilibres sur le marche du travail.",
+        "Pour pallier cette penurie de main-d'oeuvre et compenser le declin naturel, l'Europe demeure une terre d'immigration majeure, attirant des flux migratoires en provenance du Sud (Afrique, Moyen-Orient) et de l'Est, tout en suscitant de vive debats politiques."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un document demographique",
+          "contenu": "Pour etudier une pyramide des ages ou un taux d'accroissement naturel, il faut systematiquement distinguer la structure par age (base retrecie ou elargie, sommet elargi) et en deduire les consequences socio-economiques a court et long termes."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Caracterisation des grands milieux",
+      "enonce": "Definissez les principales zones climatiques de l'espace europeen et expliquez l'influence de l'ocean Atlantique sur les temperatures de l'Europe de l'Ouest.",
+      "corrige_etapes": [
+        "Identifier les quatre grands types de climats : oceanique, continental, mediterraneen et polaire/montagnard.",
+        "Expliquer le role du Gulf Stream et des vents d'ouest dominants.",
+        "Conclure sur l'attenuation de la continentalite d'ouest en est."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La notion de dorsale europeenne",
+      "enonce": "A partir de vos connaissances, expliquez les facteurs historiques et economiques qui ont favorise l'emergence de la 'Banane bleue' comme centre de gravite de l'espace europeen.",
+      "corrige_etapes": [
+        "Definir le concept de dorsale europeenne (ou Banane bleue).",
+        "Mettre en avant les facteurs historiques : revolution industrielle, proximite des ressources en charbon et en fer.",
+        "Souligner les facteurs recents : concentration des infrastructures de transport, des sieges sociaux et des activites de haute technologie."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema cartographique simplifie de l'Europe montrant le trace courbe de la dorsale s'etendant de Londres a Milan."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : Les defis demographiques de l'Europe",
+      "enonce": "Traitez le sujet suivant : 'Le vieillissement demographique et l'immigration en Europe : defis et perspectives pour le XXIe siecle'.",
+      "corrige_etapes": [
+        "Rediger une introduction avec une accroche, la definition des termes (vieillissement, immigration), une problematique claire et l'annonce du plan.",
+        "Partie 1 : Analyser le vieillissement de la population et ses consequences sur les systemes de pensions et de sante.",
+        "Partie 2 : Examiner le role de l'immigration comme reponse economique et source de tensions geopolitiques et sociales.",
+        "Rediger une conclusion synthetique ouvrant sur la cooperation euro-africaine."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel courant marin rechauffe les cotes occidentales de l'Europe ?",
+      "options": [
+        "Le courant de Humboldt",
+        "La derive nord-atlantique",
+        "Le courant du Labrador",
+        "L'El Nino"
+      ],
+      "correctIndex": 1,
+      "explanation": "La derive nord-atlantique est le prolongement du Gulf Stream et joue un role majeur dans la moderation du climat en Europe occidentale."
+    },
+    {
+      "question": "Comment appelle-t-on la megaregion qui concentre la puissance economique europeenne ?",
+      "options": [
+        "La dorsale africaine",
+        "La Banane bleue",
+        "L'arc latin",
+        "Le croissant fertile"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Banane bleue (ou dorsale europeenne) designe le couloir d'urbanisation et de richesses allant de l'Angleterre au nord de l'Italie."
+    },
+    {
+      "question": "Quel est le principal defi demographique de l'Europe contemporaine ?",
+      "options": [
+        "Une croissance demographique galopante",
+        "Un taux de fecondite excessivement eleve",
+        "Un vieillissement prononce de la population",
+        "Une sous-urbanisation chronique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La baisse de la fecondite combinee a l'augmentation de l'esperance de vie conduit au vieillissement generalise de la population."
+    },
+    {
+      "question": "Le climat mediterraneen se caracterise principalement par :",
+      "options": [
+        "Des hivers rigoureux et des etes tres humides",
+        "Des etes chauds et secs et des hivers doux",
+        "Une absence totale de precipitations toute l'annee",
+        "Des temperatures negatives permanentes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le climat mediterraneen presente l'originalite d'un ete sec et chaud et d'un hiver doux."
+    },
+    {
+      "question": "Quel facteur n'explique pas la forte densite de la dorsale europeenne ?",
+      "options": [
+        "L'anciennete de l'industrialisation",
+        "La presence de grands fleuves navigables",
+        "L'exode rural massif vers des zones desertiques",
+        "La concentration des activites tertiaires superieures"
+      ],
+      "correctIndex": 2,
+      "explanation": "La dorsale est une zone fortement urbanisee et non un espace desertique."
+    }
+  ],
+  "fiche_memo": [
+    "L'Europe beneficie d'une grande diversite climatique grace a sa position latitudinale et a l'influence oceanique.",
+    "La dorsale europeenne (Banane bleue) concentre les populations, les activites et les richesses.",
+    "La transition demographique europeenne est achevee, marquee par un accroissement naturel faible ou negatif.",
+    "Le vieillissement demographique pose des defis economiques majeurs, notamment pour les retraites et la sante.",
+    "L'immigration constitue a la fois une reponse aux penuries de main-d'oeuvre et un sujet de debat politique sensible."
+  ],
+  "lexique": [
+    {
+      "terme": "Dorsale europeenne",
+      "definition": "Axe economique et demographique majeur en Europe, souvent appele 'Banane bleue', s'etendant de Londres a Milan."
+    },
+    {
+      "terme": "Transition demographique",
+      "definition": "Passage d'un regime demographique traditionnel (forte natalite et forte mortalite) a un regime moderne (faible natalite et faible mortalite)."
+    },
+    {
+      "terme": "Vieillissement demographique",
+      "definition": "Augmentation de la proportion des personnes agees au sein d'une population, liee a la baisse de la fecondite et a la hausse de l'esperance de vie."
+    },
+    {
+      "terme": "Continentalite",
+      "definition": "Caractere d'un climat influence par l'eloignement des oceanes, se traduisant par des hivers rigoureux et des etes chauds."
+    },
+    {
+      "terme": "Flux migratoire",
+      "definition": "Deplacement de populations d'un territoire vers un autre pour des raisons economiques, politiques ou environnementales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de l'espace europeen a travers la diversite de ses milieux naturels, la polarisation de sa population autour de la dorsale europeenne et les defis poses par le vieillissement demographique et l'immigration."
+}

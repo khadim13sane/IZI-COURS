@@ -1,0 +1,272 @@
+{
+  "id": "tle-pc-13-effet-photoelectrique",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Effet photoélectrique et dualité onde-corpuscule",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Décrire l'effet photoélectrique et expliquer ses lois expérimentales par la théorie des quanta",
+    "Calculer l'énergie d'un photon en joules et en électronvolts",
+    "Appliquer la relation d'Einstein de l'effet photoélectrique",
+    "Déterminer le potentiel d'arrêt et appréhender la dualité onde-corpuscule"
+  ],
+  "prerequis": [
+    "Notions d'ondes électromagnétiques et longueur d'onde",
+    "Énergie cinétique et conservation de l'énergie",
+    "Unités d'énergie (Joule et électronvolt)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Mise en évidence expérimentale de l'effet photoélectrique",
+      "explication_complete": [
+        "L'effet photoélectrique est l'émission d'électrons par un matériau, généralement un métal, soumis à l'action d'un rayonnement lumineux ou électromagnétique de fréquence suffisante. Historiquement, cette observation a mis en échec la théorie ondulatoire classique de la lumière, incapable d'expliquer pourquoi l'intensité lumineuse seule ne suffisait pas à arracher les électrons.",
+        "Expérientiellement, on utilise une cellule photoémissive constituée d'une ampoule sous vide contenant deux électrodes : une cathode photosensible (en césium, potassium ou sodium) reliée au pôle négatif d'un générateur, et une anode collectrice reliée au pôle positif. Lorsqu'on éclaire la cathode avec une source lumineuse monochromatique, un courant électrique, appelé courant photoélectrique, peut être mesuré dans le circuit extérieur.",
+        "L'étude minutieuse de ce phénomène met en évidence trois lois fondamentales que toute théorie valide doit respecter : premièrement, l'émission des électrons est instantanée dès que la cathode est éclairée, pour peu que la fréquence de la lumière dépasse un seuil minimal ; deuxièmement, il existe une fréquence limite, appelée fréquence seuil $\\nu_0$ (ou longueur d'onde seuil $\\lambda_0$), en deçà de laquelle aucun électron n'est émis, quelle que soit l'intensité de la source lumineuse ; troisièmement, l'énergie cinétique maximale des électrons émis ne dépend que de la fréquence de la lumière incidente et non de son intensité."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lois expérimentales de l'effet photoélectrique",
+          "contenu": "1. L'émission photoélectrique est instantanée ($\\Delta t < 10^{-9}\\text{ s}$). 2. Il existe une fréquence seuil $\\nu_0$ caractéristique du métal. Si $\\nu < \\nu_0$, aucun électron n'est arraché. 3. L'énergie cinétique maximale des électrons émis croît linéairement avec la fréquence de la lumière et est totalement indépendante de l'intensité lumineuse."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique sur l'intensité lumineuse",
+          "contenu": "Augmenter l'intensité lumineuse d'une lumière rouge (de fréquence inférieure au seuil d'un métal donné) ne provoquera jamais l'effet photoélectrique. L'intensité n'agit que sur le nombre de photons incidents, pas sur leur énergie individuelle."
+        }
+      ],
+      "formules": [
+        "\\nu_0 = \\frac{c}{\\lambda_0}",
+        "E_{\\text{cmax}} = f(\\nu)"
+      ]
+    },
+    {
+      "titre": "2. Interprétation quantique et relation d'Einstein",
+      "explication_complete": [
+        "Pour résoudre l'énigme de l'effet photoélectrique, Albert Einstein reprend en 1905 l'hypothèse des quanta de Max Planck et postule que la lumière n'est pas seulement une onde continue, mais qu'elle se compose de paquets d'énergie discrets appelés photons. Chaque photon possède une énergie proportionnelle à la fréquence $\\nu$ du rayonnement.",
+        "Lors de l'interaction entre un photon et un électron lié au métal, le transfert d'énergie est individuel et global : un électron absorbe l'intégralité de l'énergie d'un unique photon. Une partie de cette énergie, notée $W_0$, est consommée pour vaincre les forces de liaison et arracher l'électron du réseau cristallin métallique ; c'est le travail d'extraction. Le surplus d'énergie est converti en énergie cinétique maximale $E_{\\text{cmax}}$ pour l'électron émis.",
+        "Cette conservation de l'énergie se traduit par la célèbre équation d'Einstein de l'effet photoélectrique. Elle permet de comprendre mathématiquement l'existence de la fréquence seuil : si l'énergie du photon $h\\nu$ est inférieure au travail d'extraction $W_0$, l'arrachage est impossible."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation d'Einstein de l'effet photoélectrique",
+          "contenu": "L'énergie du photon incident se répartit entre le travail d'extraction et l'énergie cinétique maximale de l'électron libéré : $$h\\nu = W_0 + E_{\\text{cmax}}$$ où $h = 6{,}626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$ est la constante de Planck."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du travail d'extraction en eV",
+          "contenu": "Déterminer le travail d'extraction $W_0$ d'un métal sachant que sa longueur d'onde seuil est $\\lambda_0 = 540\\text{ nm}$. Données : $c = 3 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$, $h = 6{,}63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $1\\text{ eV} = 1{,}6 \times 10^{-19}\\text{ J}$.",
+          "conclusion": "On a $W_0 = h\\nu_0 = \\frac{hc}{\\lambda_0} = \\frac{6{,}63 \\times 10^{-34} \\times 3 \\times 10^8}{540 \times 10^{-9}} = 3{,}68 \\times 10^{-19}\\text{ J}$. En électronvolts : $W_0 = \\frac{3{,}68 \\times 10^{-19}}{1{,}6 \times 10^{-19}} = 2{,}30\\text{ eV}$."
+        }
+      ],
+      "formules": [
+        "E = h\\nu = \\frac{hc}{\\lambda}",
+        "h\\nu = W_0 + E_{\\text{cmax}}",
+        "W_0 = h\\nu_0 = \\frac{hc}{\\lambda_0}"
+      ]
+    },
+    {
+      "titre": "3. Potentiel d'arrêt et mesure de l'énergie cinétique",
+      "explication_complete": [
+        "Pour mesurer expérimentalement l'énergie cinétique maximale $E_{\\text{cmax}}$ des électrons émis par la cathode, on applique une tension inverse $U_{AK}$ (tension négative de l'anode par rapport à la cathode) dans la cellule photoémissive. Cette tension crée un champ électrique retardateur qui s'oppose au mouvement des électrons.",
+        "Lorsque cette tension inverse atteint une valeur critique appelée potentiel d'arrêt, notée $U_0$ (avec $U_0 > 0$ en valeur absolue), même les électrons dotés de la vitesse maximale sont repoussés et ne parviennent plus à l'anode. Le courant photoélectrique s'annule alors complètement.",
+        "Par application du théorème de l'énergie cinétique entre la cathode et l'anode bloquante, le travail de la force électrostatique est égal à la variation d'énergie cinétique. On en déduit la relation fondamentale liant le potentiel d'arrêt à l'énergie cinétique maximale et à la fréquence de la lumière incidente."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Détermination du potentiel d'arrêt",
+          "contenu": "Le potentiel d'arrêt $U_0$ est lié à l'énergie cinétique maximale par la relation : $$e U_0 = E_{\\text{cmax}}$$ où $e = 1{,}6 \times 10^{-19}\\text{ C}$ est la charge élémentaire. En combinant avec l'équation d'Einstein, on obtient : $$e U_0 = h\\nu - W_0 \\implies U_0 = \\frac{h}{e}\\nu - \\frac{W_0}{e}$$"
+        }
+      ],
+      "formules": [
+        "e U_0 = E_{\\text{cmax}}",
+        "U_0 = \\frac{h}{e}\\nu - \\frac{W_0}{e}"
+      ]
+    },
+    {
+      "titre": "4. Dualité onde-corpuscule et nature de la lumière",
+      "explication_complete": [
+        "L'effet photoélectrique apporte la preuve irréfutable que la lumière présente un aspect corpusculaire lors de ses interactions avec la matière. Les photons se comportent comme des corpuscules énergétiques porteurs d'une quantité de mouvement $p = \\frac{h}{\\lambda}$ ou $p = \\frac{h\\nu}{c}$.",
+        "Cependant, la lumière manifeste aussi des propriétés ondulatoires incontestables lors de sa propagation (phénomènes d'interférences et de diffraction). Cette double facette constitue la dualité onde-corpuscule, concept fondateur de la physique moderne établi au début du XXe siècle.",
+        "Généralisant cette idée, Louis de Broglie émit l'hypothèse en 1924 que toute particule matérielle en mouvement (électron, proton, atome) est associée à une onde, dite onde de matière, dont la longueur d'onde est donnée par $\\lambda = \\frac{h}{p}$. Cette vision unifiée transcende la séparation classique entre ondes et corpuscules."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Relation de de Broglie",
+          "contenu": "À toute particule de masse $m$ animée d'une vitesse $v$ (ou de quantité de mouvement $p = mv$) est associée une onde de longueur d'onde : $$\\lambda = \\frac{h}{mv}$$"
+        }
+      ],
+      "formules": [
+        "p = \\frac{h}{\\lambda}",
+        "\\lambda = \\frac{h}{mv}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Énergie et quantité de mouvement d'un photon",
+      "enonce": "Dans un laboratoire de physique à Dakar, un technicien utilise un laser émettant une radiation monochromatique de longueur d'onde $\\lambda = 500\\text{ nm}$. 1. Calculer en joules et en électronvolts l'énergie d'un photon de cette radiation. 2. Déterminer la quantité de mouvement associée à ce photon. Données : $h = 6{,}63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $c = 3 \times 10^8\\text{ m}\\cdot\\text{s}^{-1}$, $1\\text{ eV} = 1{,}6 \times 10^{-19}\\text{ J}$.",
+      "corrige_etapes": [
+        "1. Calcul de l'énergie du photon en joules : $E = \\frac{hc}{\\lambda} = \\frac{6{,}63 \\times 10^{-34} \\times 3 \\times 10^8}{500 \times 10^{-9}} = 3{,}978 \\times 10^{-19}\\text{ J}$.",
+        "Conversion en électronvolts : $E = \\frac{3{,}978 \\times 10^{-19}}{1{,}6 \times 10^{-19}} = 2{,}49\\text{ eV}$.",
+        "2. Calcul de la quantité de mouvement : $p = \\frac{h}{\\lambda} = \\frac{6{,}63 \\times 10^{-34}}{500 \times 10^{-9}} = 1{,}326 \\times 10^{-27}\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Seuil photoélectrique du potassium",
+      "enonce": "Le travail d'extraction du potassium vaut $W_0 = 2{,}20\\text{ eV}$. 1. Calculer la fréquence seuil $\\nu_0$ et la longueur d'onde seuil $\\lambda_0$ pour ce métal. 2. Indique-t-on l'apparition d'un effet photoélectrique si on éclaire ce potassium avec une lumière de longueur d'onde $\\lambda = 600\\text{ nm}$ ? Justifier.",
+      "corrige_etapes": [
+        "1. Conversion du travail d'extraction en joules : $W_0 = 2{,}20 \\times 1.6 \times 10^{-19} = 3{,}52 \times 10^{-19}\\text{ J}$.",
+        "Calcul de la fréquence seuil : $\\nu_0 = \\frac{W_0}{h} = \\frac{3{,}52 \times 10^{-19}}{6{,}63 \\times 10^{-34}} = 5{,}31 \\times 10^{14}\\text{ Hz}$.",
+        "Calcul de la longueur d'onde seuil : $\\lambda_0 = \\frac{c}{\\nu_0} = \\frac{3 \times 10^8}{5{,}31 \times 10^{14}} = 5{,}65 \times 10^{-7}\\text{ m} = 565\\text{ nm}$.",
+        "2. Comparaison : La longueur d'onde incidente $\\lambda = 600\\text{ nm}$ est supérieure à $\\lambda_0 = 565\\text{ nm}$ (donc $\\nu < \\nu_0$). Aucun effet photoélectrique ne se produit."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Détermination du potentiel d'arrêt",
+      "enonce": "On éclaire une cellule photoémissive en platine par un rayonnement ultraviolet de longueur d'onde $\\lambda = 200\\text{ nm}$. Le travail d'extraction du platine est $W_0 = 5{,}30\\text{ eV}$. 1. Calculer l'énergie cinétique maximale des électrons émis en joules puis en eV. 2. En déduire la valeur du potentiel d'arrêt $U_0$ qu'il faut appliquer pour annuler le courant photoélectrique. Données : $e = 1{,}6 \times 10^{-19}\\text{ C}$.",
+      "corrige_etapes": [
+        "1. Énergie du photon incident : $E = \\frac{hc}{\\lambda} = \\frac{6{,}63 \\times 10^{-34} \\times 3 \times 10^8}{200 \times 10^{-9}} = 9{,}945 \times 10^{-19}\\text{ J}$, soit $\\frac{9{,}945 \times 10^{-19}}{1{,}6 \times 10^{-19}} = 6{,}22\\text{ eV}$.",
+        "Énergie cinétique maximale : $E_{\\text{cmax}} = E - W_0 = 6{,}22 - 5{,}30 = 0{,}92\\text{ eV}$.",
+        "En joules : $E_{\\text{cmax}} = 0{,}92 \\times 1.6 \times 10^{-19} = 1{,}47 \times 10^{-19}\\text{ J}$.",
+        "2. Calcul du potentiel d'arrêt : $U_0 = \\frac{E_{\\text{cmax}}}{e} = \\frac{1{,}47 \times 10^{-19}}{1{,}6 \times 10^{-19}} = 0{,}92\\text{ V}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une cellule photoémissive sous vide avec alimentation réglable et ampèremètre mesurant le courant photoélectrique."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse et exploitation d'une courbe expérimentale",
+      "enonce": "Au cours d'une séance de travaux pratiques au lycée de Saint-Louis, des élèves étudient l'effet photoélectrique sur une plaque de césium. Ils mesurent le potentiel d'arrêt $U_0$ pour différentes fréquences $\\nu$ de la lumière incidente. Les résultats permettent de tracer la courbe représentant $U_0$ en fonction de $\\nu$. 1. Établir l'expression théorique de $U_0$ en fonction de $\\nu$, $h$, $e$ et $W_0$. 2. En exploitant la courbe, on trouve une pente $a = 4{,}14 \times 10^{-15}\\text{ V}\\cdot\\text{s}$ et une intersection avec l'axe des abscisses $\\nu_0 = 5{,}0 \times 10^{14}\\text{ Hz}$. Déduire la valeur expérimentale de la constante de Planck $h$ et le travail d'extraction en eV.",
+      "corrige_etapes": [
+        "1. D'après l'équation d'Einstein : $h\\nu = W_0 + e U_0 \\implies e U_0 = h\\nu - W_0 \\implies U_0 = \\frac{h}{e}\\nu - \\frac{W_0}{e}$.",
+        "2. L'identification avec l'équation de la droite $U_0 = a\\nu + b$ donne la pente $a = \\frac{h}{e}$. On en déduit $h = a \\times e = 4{,}14 \times 10^{-15} \\times 1{,}6 \times 10^{-19} = 6{,}624 \times 10^{-34}\\text{ J}\\cdot\\text{s}$.",
+        "Le travail d'extraction est donné par $W_0 = h\\nu_0 = 6{,}624 \times 10^{-34} \times 5{,}0 \times 10^{14} = 3{,}312 \times 10^{-19}\\text{ J}$.",
+        "Conversion en eV : $W_0 = \\frac{3{,}312 \times 10^{-19}}{1{,}6 \times 10^{-19}} = 2{,}07\\text{ eV}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe représentative du potentiel d'arrêt U0 en fonction de la fréquence nu, mettant en évidence l'ordonnée à l'origine négative et l'abscisse nu_0."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité de l'énergie d'un photon exprimée par la relation E = h*nu ?",
+      "options": [
+        "Joule (J)",
+        "Watt (W)",
+        "Volt (V)",
+        "Hertz (Hz)"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'énergie s'exprime en Joules (J), la constante de Planck en J.s et la fréquence en s^-1 (Hz)."
+    },
+    {
+      "question": "Que se passe-t-il si on éclaire un métal avec une fréquence lumineuse inférieure à sa fréquence seuil ?",
+      "options": [
+        "Des électrons sont émis avec une faible vitesse",
+        "Aucun électron n'est émis, quelle que soit l'intensité",
+        "Le courant photoélectrique augmente",
+        "Le métal change de couleur"
+      ],
+      "correctIndex": 1,
+      "explanation": "En deçà de la fréquence seuil, l'énergie d'un photon est insuffisante pour vaincre le travail d'extraction, aucun électron n'est arraché."
+    },
+    {
+      "question": "L'augmentation de l'intensité d'une source lumineuse monochromatique au-dessus du seuil entraîne :",
+      "options": [
+        "Une augmentation de l'énergie cinétique maximale des électrons",
+        "Une diminution du travail d'extraction",
+        "Une augmentation du nombre d'électrons émis par seconde",
+        "Une baisse de la fréquence des photons"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'intensité lumineuse reflète le nombre de photons incidents. Plus il y a de photons, plus il y a d'électrons émis, mais leur énergie individuelle reste inchangée."
+    },
+    {
+      "question": "Quelle relation lie le potentiel d'arrêt U0 à l'énergie cinétique maximale Ecmax ?",
+      "options": [
+        "Ecmax = e / U0",
+        "Ecmax = e * U0",
+        "Ecmax = U0 / e",
+        "Ecmax = h * U0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le travail de la force électrique qui bloque les électrons est W = e * U0, égal à Ecmax."
+    },
+    {
+      "question": "À quoi correspond la dualité onde-corpuscule ?",
+      "options": [
+        "Au fait que la lumière se propage toujours en ligne droite",
+        "Au comportement tantôt ondulatoire tantôt corpusculaire de la lumière et de la matière",
+        "À l'interaction entre deux ondes sonores",
+        "À la transformation d'un électron en photon"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lumière et les particules possèdent à la fois des propriétés d'ondes et de corpuscules."
+    },
+    {
+      "question": "Quelle est la relation de de Broglie associée à une particule de quantité de mouvement p ?",
+      "options": [
+        "lambda = p * h",
+        "lambda = h / p",
+        "lambda = p / h",
+        "lambda = h * c * p"
+      ],
+      "correctIndex": 1,
+      "explanation": "Louis de Broglie a associé à toute particule une longueur d'onde lambda = h / p."
+    }
+  ],
+  "fiche_memo": [
+    "L'énergie d'un photon est donnée par E = h*nu = h*c / lambda.",
+    "L'équation d'Einstein de l'effet photoélectrique s'écrit : h*nu = W0 + Ec_max.",
+    "Le travail d'extraction W0 est l'énergie minimale pour libérer un électron : W0 = h*nu0 = h*c / lambda0.",
+    "Le potentiel d'arrêt U0 permet de mesurer l'énergie cinétique maximale : e*U0 = Ec_max.",
+    "L'intensité lumineuse n'influence pas l'énergie cinétique des électrons mais le débit du courant photoélectrique.",
+    "La relation de de Broglie associe une onde à toute particule matérielle : lambda = h / (m*v)."
+  ],
+  "lexique": [
+    {
+      "terme": "Effet photoélectrique",
+      "definition": "Émission d'électrons par un matériau sous l'action d'un rayonnement électromagnétique."
+    },
+    {
+      "terme": "Photon",
+      "definition": "Particule élémentaire constitutive de la lumière, porteuse d'énergie et de quantité de mouvement."
+    },
+    {
+      "terme": "Travail d'extraction",
+      "definition": "Énergie minimale nécessaire pour arracher un électron de la surface d'un métal."
+    },
+    {
+      "terme": "Fréquence seuil",
+      "definition": "Fréquence minimale du rayonnement en deçà de laquelle l'effet photoélectrique ne se produit pas."
+    },
+    {
+      "terme": "Potentiel d'arrêt",
+      "definition": "Tension inverse minimale capable d'annuler le courant photoélectrique."
+    },
+    {
+      "terme": "Dualité onde-corpuscule",
+      "definition": "Concept selon lequel les objets quantiques présentent à la fois des aspects ondulatoires et corpusculaires."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Physique Moderne",
+  "resume_court": "Étude de l'effet photoélectrique, validation de la théorie des quanta d'Einstein, relation énergétique et dualité onde-corpuscule."
+}

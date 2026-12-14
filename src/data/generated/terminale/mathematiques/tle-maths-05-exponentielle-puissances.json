@@ -1,0 +1,274 @@
+{
+  "id": "tle-maths-05-exponentielle-puissances",
+  "niveau": "terminale",
+  "serie": "L, S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Fonction exponentielle et fonctions puissances",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Maîtriser la fonction exponentielle comme bijection réciproque de la fonction logarithme népérien.",
+    "Connaître et exploiter les propriétés algébriques, analytiques et graphiques de la fonction exponentielle.",
+    "Maîtriser les limites de référence et les croissances comparées entre la fonction exponentielle, les fonctions puissances et le logarithme.",
+    "Étudier et représenter graphiquement les fonctions puissances d'exposant réel et les fonctions exponentielles de base a."
+  ],
+  "prerequis": [
+    "Propriétés de la fonction logarithme népérien (dérivée, limites, bijection).",
+    "Limites de suites et de fonctions, croissances comparées en zéro et en l'infini.",
+    "Dérivation et étude des variations d'une fonction."
+  ],
+  "sections": [
+    {
+      "titre": "1. Définition, propriétés algébriques et dérivée de la fonction exponentielle",
+      "explication_complete": [
+        "La fonction logarithme népérien, notée $\\ln$, est une bijection de $]0, ; +\\infty[$ sur $\\mathbb{R}$. Par conséquent, elle admet une fonction réciproque, appelée fonction exponentielle, notée $\\exp$ ou $x \\mapsto e^x$, définie de $\\mathbb{R}$ sur $]0, ; +\\infty[$.",
+        "Cette relation d'inversion se traduit par les equivalences fondamentales : pour tout réel $x$ et pour tout réel strictement positif $y$, $e^x = y \\iff x = \\ln(y)$. De plus, on a $e^{\\ln(x)} = x$ pour tout $x > 0$ et $\\ln(e^x) = x$ pour tout $x \\in \\mathbb{R}$.",
+        "Les propriétés algébriques de la fonction exponentielle découlent directement de celles du logarithme. Ainsi, pour tous réels $a$ et $b$ et pour tout entier relatif $n$ : $e^{a+b} = e^a \\times e^b$, $e^{-a} = \\frac{1}{e^a}$, $e^{a-b} = \\frac{e^a}{e^b}$ et $(e^a)^n = e^{na}$.",
+        "En ce qui concerne l'analyse, la fonction exponentielle est dérivable sur $\\mathbb{R}$ et sa dérivée est égale à elle-même : pour tout $x \\in \\mathbb{R}$, $(e^x)' = e^x$. Cette propriété remarquable en fait l'outil privilégié pour la modélisation des phénomènes d'accroissement proportionnel à la quantité présente."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Propriétés fondamentales de l'exponentielle",
+          "contenu": "Pour tous réels $a$ et $b$ : $e^{a+b} = e^a \\times e^b$, $e^0 = 1$ et $e^1 = e \\approx 2,718$. Pour tout réel $x$, $e^x > 0$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Résolution d'équations et inéquations",
+          "contenu": "Pour résoudre $e^{f(x)} = e^{g(x)}$, on se ramène à $f(x) = g(x)$. Pour $e^{f(x)} > e^{g(x)}$, on utilise la stricte croissante de la fonction exponentielle pour obtenir $f(x) > g(x)$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Résolution de l'équation $e^{2x} - 3e^x + 2 = 0$",
+          "contenu": "On pose $X = e^x$ avec $X > 0$. L'équation devient $X^2 - 3X + 2 = 0$. Le discriminant vaut $\\Delta = (-3)^2 - 4(1)(2) = 1$. Les racines sont $X_1 = \\frac{3-1}{2} = 1$ et $X_2 = \\frac{3+1}{2} = 2$. En revenant à l'inconnue $x$, on obtient $e^x = 1 \\implies x = 0$ et $e^x = 2 \\implies x = \\ln(2)$. L'ensemble des solutions est $S = \\{0, \\ln(2)\\}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur fréquente sur les signes",
+          "contenu": "La fonction exponentielle ne s'annule jamais et est strictement positive sur $\\mathbb{R}$. L'écriture $e^x = 0$ n'a aucune solution réelle."
+        }
+      ],
+      "formules": [
+        "e^{\\ln(x)} = x, \\quad \\forall x > 0",
+        "\\ln(e^x) = x, \\quad \\forall x \\in \\mathbb{R}",
+        "(e^u)' = u' \\times e^u"
+      ]
+    },
+    {
+      "titre": "2. Limites de référence et croissances comparées",
+      "explication_complete": [
+        "L'étude aux bornes de l'ensemble de définition $\\mathbb{R}$ met en évidence les limites fondamentales suivantes : $\\lim_{x \\to +\\infty} e^x = +\\infty$ et $\\lim_{x \\to -\\infty} e^x = 0$.",
+        "Les croissances comparées traduisent le fait que la fonction exponentielle l'emporte 'infiniment plus vite' que toute fonction puissance en l'infini. De même, la fonction puissance l'emporte sur la fonction logarithme.",
+        "Ces résultats se généralisent à toute puissance réelle et constituent des outils incontournables pour lever les indéterminations lors de l'étude de branches infinies."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Limites et croissances comparées en $+\\infty$",
+          "contenu": "Pour tout entier naturel $n$ : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^n} = +\\infty$ et $\\lim_{x \\to +\\infty} x^n e^{-x} = 0$. Plus généralement, pour tout réel $\\alpha > 0$, $\\lim_{x \\to +\\infty} \\frac{e^x}{x^\\alpha} = +\\infty$."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Limites en $-\\infty$ et taux de variation",
+          "contenu": "En $-\\infty$, on a $\\lim_{x \\to -\\infty} x e^x = 0$. Le taux de variation en $0$ donne la limite classique : $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$."
+        }
+      ],
+      "formules": [
+        "\\lim_{x \\to +\\infty} e^x = +\\infty, \\quad \\lim_{x \\to -\\infty} e^x = 0",
+        "\\lim_{x \\to +\\infty} \\frac{e^x}{x} = +\\infty",
+        "\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1"
+      ]
+    },
+    {
+      "titre": "3. Fonctions puissances et fonctions exponentielles de base a",
+      "explication_complete": [
+        "Pour tout nombre réel $\\alpha$, la fonction puissance d'exposant $\\alpha$, notée $f_\\alpha$, est définie sur $]0, ; +\\infty[$ par $f_\\alpha(x) = x^\\alpha = e^{\\alpha \\ln(x)}$.",
+        "La dérivation de cette fonction s'obtient en écrivant $x^\\alpha = e^{\\alpha \\ln(x)}$, ce qui donne pour dérivée $(x^\\alpha)' = \\alpha \\frac{1}{x} e^{\\alpha \\ln(x)} = \\alpha x^{\\alpha - 1}$.",
+        "D'autre part, pour tout réel $a > 0$, la fonction exponentielle de base $a$ est définie sur $\\mathbb{R}$ par $a^x = e^{x \\ln(a)}$. Sa dérivée est $(a^x)' = \\ln(a) a^x$. Le sens de variation de cette fonction dépend du signe de $\\ln(a)$ : elle est strictement croissante si $a > 1$ et strictement décroissante si $0 < a < 1$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Dérivée d'une fonction puissance et d'une base générale",
+          "contenu": "Soit $\\alpha \\in \\mathbb{R}$. La fonction $x \\mapsto x^\\alpha$ est dérivable sur $]0, +\\infty[$ et $(x^\\alpha)' = \\alpha x^{\\alpha-1}$. Pour $a > 0$, $(a^x)' = \\ln(a)a^x$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Étude d'une fonction puissance",
+          "contenu": "Pour étudier une fonction de la forme $x^\\alpha$, on la transforme systématiquement sous sa forme exponentielle $e^{\\alpha \\ln(x)}$ pour lever les indéterminations ou calculer les dérivées successives."
+        }
+      ],
+      "formules": [
+        "x^\\alpha = e^{\\alpha \\ln(x)}, \\quad \\forall x > 0",
+        "(x^\\alpha)' = \\alpha x^{\\alpha - 1}",
+        "(a^x)' = \\ln(a) a^x"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Étude et représentation d'une fonction avec exponentielle",
+      "enonce": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = (x - 1)e^x + 2$. Déterminer les limites de $f$ en $-\\infty$ et $+\\infty$. Calculer la dérivée $f'(x)$ et dresser le tableau de variations de $f$.",
+      "corrige_etapes": [
+        "1. Limite en $-\\infty$ : $\\lim_{x \\to -\\infty} x e^x = 0$ et $\\lim_{x \\to -\\infty} e^x = 0$, donc $\\lim_{x \\to -\\infty} f(x) = 2$. La droite d'équation $y = 2$ est asymptote horizontale en $-\\infty$.",
+        "2. Limite en $+\\infty$ : $\\lim_{x \\to -\\infty}$ n'est pas le cas, en $+\\infty$, $\\lim_{x \\to +\\infty} (x-1) = +\\infty$ et $\\lim_{x \\to +\\infty} e^x = +\\infty$, donc $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
+        "3. Dérivée : $f(x) = u(v)$ avec $u(x) = x-1$ et $v(x) = e^x$. $f'(x) = 1 \\times e^x + (x - 1)e^x = x e^x$.",
+        "4. Signe de $f'(x)$ : Comme $e^x > 0$, le signe de $f'(x)$ est celui de $x$. $f'(x) < 0$ sur $]-\\infty, 0[$, $f'(0) = 0$ et $f'(x) > 0$ sur $]0, +\\infty[$.",
+        "5. Variations : $f$ est décroissante sur $]-\\infty, 0]$ et croissante sur $[0, +\\infty[$. Le minimum est $f(0) = -1 \\times 1 + 2 = 1$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe représentative de f dans un repère orthonormal, montrant l'asymptote horizontale y=2 en moins l'infini et la croissance rapide vers plus l'infini."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Résolution d'équations différentielles",
+      "enonce": "On considère l'équation différentielle $(E) : y'' - 3y' + 2y = 0$. Déterminer l'unique solution $f$ de $(E)$ telle que $f(0) = 1$ et $f'(0) = 3$.",
+      "corrige_etapes": [
+        "1. L'équation caractéristique associée est $r^2 - 3r + 2 = 0$.",
+        "2. Le discriminant vaut $\\Delta = (-3)^2 - 4(1)(2) = 1$, d'où les racines $r_1 = 1$ et $r_2 = 2$.",
+        "3. La forme générale des solutions de $(E)$ est $f(x) = A e^x + B e^{2x}$ où $A$ et $B$ sont des réels.",
+        "4. Calcul de la dérivée : $f'(x) = A e^x + 2B e^{2x}$.",
+        "5. Utilisation des conditions initiales : $f(0) = A + B = 1$ et $f'(0) = A + 2B = 3$.",
+        "6. Par différence, $B = 2$, ce qui donne $A = -1$. La solution recherchée est donc $f(x) = -e^x + 2e^{2x}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Modélisation de la propagation d'une épidémie au Sénégal",
+      "enonce": "Dans une commune de la région de Thiès, le nombre de personnes atteintes d'une infection à un instant $t$ (exprimé en semaines) est modélisé par la fonction $N(t) = \\frac{1500}{1 + 19 e^{-0,5t}}$. Déterminer le nombre initial de cas, la limite du nombre de cas lorsque le temps tend vers l'infini, et le moment où le nombre de cas atteint 750.",
+      "corrige_etapes": [
+        "1. Nombre initial : $N(0) = \\frac{1500}{1 + 19 e^0} = \\frac{1500}{20} = 75$ cas.",
+        "2. Limite en $+\\infty$ : Comme $\\lim_{t \\to +\\infty} e^{-0,5t} = 0$, on a $\\lim_{t \\to +\\infty} N(t) = 1500$. L'épidémie tend vers un seuil de 1500 personnes.",
+        "3. Résolution de $N(t) = 750$ : $\\frac{1500}{1 + 19 e^{-0,5t}} = 750 \\iff 1 + 19 e^{-0,5t} = 2 \\iff 19 e^{-0,5t} = 1 \\iff e^{-0,5t} = \\frac{1}{19}$.",
+        "4. En passant au logarithme : $-0,5t = \\ln\\left(\\frac{1}{19}\\right) = -\\ln(19)$, soit $t = 2\\ln(19) \\approx 5,88$ semaines."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Allure de la courbe logistique croissante partant de 75 et admettant une asymptote horizontale en y=1500."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème type Baccalauréat - Étude complète et calcul d'aire",
+      "enonce": "Soit la fonction $g$ définie sur $\\mathbb{R}$ par $g(x) = x - 1 + xe^{-x}$. 1. Calculer la limite de $g$ en $+\\infty$ et en $-\\infty$. 2. Étudier les variations de $g$ et dresser son tableau de variations. 3. En déduire le signe de $g(x)$ sur $\\mathbb{R}$.",
+      "corrige_etapes": [
+        "1. Limite en $+\\infty$ : $\\lim_{x \\to +\\infty} (x-1) = +\\infty$ et par croissances comparées $\\lim_{x \\to +\\infty} x e^{-x} = 0$, donc $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
+        "2. Limite en $-\\infty$ : $\\lim_{x \\to -\\infty} (x-1) = -\\infty$ et $\\lim_{x \\to -\\infty} x e^{-x} = -\\infty$ (car $x \\to -\\infty$ et $e^{-x} \\to +\\infty$), donc $\\lim_{x \\to -\\infty} g(x) = -\\infty$.",
+        "3. Dérivée : $g'(x) = 1 + 1 \\times e^{-x} + x(-e^{-x}) = 1 + (1-x)e^{-x}$. Pour étudier le signe, on pose $h(x) = g'(x)$. On calcule $h'(x) = -e^{-x} - (1-x)e^{-x} = (x-2)e^{-x}$.",
+        "4. Variations de $h$ : $h'(x)$ s'annule en $x=2$ en changeant de signe de négatif à positif. Le minimum de $h$ est $h(2) = 1 - e^{-2} > 0$. Donc $g'(x) > 0$ sur tout $\\mathbb{R}$.",
+        "5. Variations de $g$ : $g$ est strictement croissante sur $\\mathbb{R}$. Comme $g(1) = 1 - 1 + e^{-1} > 0$ et $g(0) = -1$, par le théorème des valeurs intermédiaires, $g$ s'annule en un unique réel $\\alpha \\in ]0, 1[$. On en déduit le signe de $g(x)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la valeur de la dérivée de la fonction $f(x) = e^{3x}$ sur $\\mathbb{R}$ ?",
+      "options": [
+        "3e^{3x}",
+        "e^{3x}",
+        "3x e^{3x-1}",
+        "\\frac{1}{3}e^{3x}"
+      ],
+      "correctIndex": 0,
+      "explanation": "D'après la formule de dérivation $(e^{u(x)})' = u'(x)e^{u(x)}$, avec $u(x) = 3x$, on a $u'(x) = 3$, d'où la dérivée $3e^{3x}$."
+    },
+    {
+      "question": "Quelle est la limite de $\\frac{e^x}{x}$ lorsque $x$ tend vers $+\\infty$ ?",
+      "options": [
+        "0",
+        "1",
+        "+\\infty",
+        "-\\infty"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est une limite de référence issue des croissances comparées : la fonction exponentielle l'emporte sur la fonction puissance en l'infini."
+    },
+    {
+      "question": "Quel est l'ensemble de définition de la fonction puissance $x \\mapsto x^{\\sqrt{2}}$ ?",
+      "options": [
+        "\\mathbb{R}",
+        "\\mathbb{R}^*",
+        "]0, +\\infty[",
+        "[0, +\\infty["
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, pour un exposant non entier quelconque $\\alpha$, $x^\\alpha = e^{\\alpha \\ln(x)}$, ce qui exige que $x > 0$."
+    },
+    {
+      "question": "Que vaut $e^{\\ln(5)}$ ?",
+      "options": [
+        "\\ln(5)",
+        "5",
+        "e^5",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fonction exponentielle et la fonction logarithme népérien sont des bijections réciproques l'une de l'autre, donc $e^{\\ln(x)} = x$ pour tout $x > 0$."
+    },
+    {
+      "question": "Quelle est la solution de l'inéquation $e^x < 1$ ?",
+      "options": [
+        "x > 0",
+        "x < 0",
+        "x > 1",
+        "Pas de solution"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fonction exponentielle est strictement croissante et $1 = e^0$. L'inéquation équivaut à $e^x < e^0$, soit $x < 0$."
+    },
+    {
+      "question": "Quelle est la limite de $x e^x$ lorsque $x$ tend vers $-\\infty$ ?",
+      "options": [
+        "-\\infty",
+        "+\\infty",
+        "1",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "C'est une limite de référence fondamentale en $-\\infty$ traduisant le fait que l'exponentielle l'emporte sur le polynôme."
+    }
+  ],
+  "fiche_memo": [
+    "La fonction exponentielle est définie sur $\\mathbb{R}$ à valeurs dans $]0, ; +\\infty[$. Elle est notée $x \\mapsto e^x$.",
+    "Relation fondamentale : $e^x = y \\iff x = \\ln(y)$ pour tout $y > 0$.",
+    "Propriété analytique majeure : $(e^x)' = e^x$. La fonction est sa propre dérivée.",
+    "Croissances comparées en $+\\infty$ : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^n} = +\\infty$ pour tout entier $n$.",
+    "Limites aux bornes : $\\lim_{x \\to +\\infty} e^x = +\\infty$ et $\\lim_{x \\to -\\infty} e^x = 0$.",
+    "Fonctions puissances : $x^\\alpha = e^{\\alpha \\ln(x)}$ pour $x > 0$, avec pour dérivée $(x^\\alpha)' = \\alpha x^{\\alpha - 1}$.",
+    "Exponentielle de base $a$ ($a > 0$) : $a^x = e^{x \\ln(a)}$, avec pour dérivée $(a^x)' = \\ln(a)a^x$."
+  ],
+  "lexique": [
+    {
+      "terme": "Bijection réciproque",
+      "definition": "Fonction qui inverse une bijection donnée en associant à chaque image son antécédent unique."
+    },
+    {
+      "terme": "Croissances comparées",
+      "definition": "Étude comparative du comportement asymptotique de fonctions telles que l'exponentielle, le logarithme et les puissances en l'infini."
+    },
+    {
+      "terme": "Fonction exponentielle",
+      "definition": "Unique fonction dérivable sur $\\mathbb{R}$ égale à sa dérivée et valant 1 en 0."
+    },
+    {
+      "terme": "Fonction puissance",
+      "definition": "Fonction de la forme $x \\mapsto x^\\alpha$ définie sur l'intervalle ouvert $]0, ; +\\infty[$ pour un réel $\\alpha$ quelconque."
+    },
+    {
+      "terme": "Asymptote",
+      "definition": "Droite vers laquelle la courbe représentative d'une fonction se rapproche indéfiniment lorsque l'abscisse ou l'ordonnée tend vers l'infini."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la fonction exponentielle, bijection réciproque du logarithme népérien, de ses propriétés algébriques et analytiques, des croissances comparées et des fonctions puissances."
+}

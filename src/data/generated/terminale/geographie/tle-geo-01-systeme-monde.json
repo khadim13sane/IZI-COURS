@@ -1,0 +1,247 @@
+{
+  "id": "tle-geo-01-systeme-monde",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Le système-monde : des espaces interdépendants",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Définir le système-monde et la mondialisation à travers l'analyse des flux de biens, de capitaux, d'informations et d'hommes.",
+    "Identifier la pluralité et le rôle des acteurs majeurs de la mondialisation que sont les firmes multinationales, les États, les organisations internationales et les ONG.",
+    "Hiérarchiser et classer les différents territoires de la planète entre centres moteurs, périphéries intégrées et périphéries marginalisées.",
+    "Maîtriser la méthodologie de l'analyse cartographique et de la dissertation en géographie appliquée aux dynamiques mondiales."
+  ],
+  "prerequis": [
+    "Notions de base sur la colonisation et la décolonisation",
+    "Compréhension générale des divisions économiques internationales traditionnelles",
+    "Notions de flux et de réseaux en géographie"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le système-monde et la mondialisation : conceptualisation et mise en réseau",
+      "explication_complete": [
+        "Le système-monde désigne l'ensemble des interactions économiques, politiques, sociales et culturelles qui unissent l'ensemble des territoires de la planète en un tout interdépendant. La mondialisation, quant à elle, s'impose comme le processus dynamique d'intensification de ces échanges à l'échelle planétaire, abolissant en grande partie les distances grâce aux progrès fulgurants des transports et des technologies de l'information et de la communication.",
+        "Cette mise en réseau généralisée repose sur la circulation permanente de flux multiformes. Les flux de marchandises, stimulés par la libéralisation des échanges et la baisse des coûts du fret maritime et aérien, traversent les mers et les continents. Parallèlement, les flux de capitaux, hautement dématérialisés, se jouent des frontières nationales en quelques millisecondes sur les marchés financiers internationaux de Londres, New York ou Tokyo.",
+        "Les flux d'informations, portés par le numérique et l'internet haut débit, constituent la colonne vertébrale de ce système en créant un temps réel mondial. Enfin, les flux humains, qu'ils relèvent du tourisme international de masse ou des migrations de travail et d'urgence, illustrent la complexité des mobilités contemporaines, révélant des contrastes saisissants entre des mobilités choisies et des mobilités subies."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition rigoureuse du système-monde",
+          "contenu": "Le système-monde n'est pas une simple juxtaposition d'États souverains, mais un espace structuré par une division internationale du travail et une hiérarchie stricte où chaque territoire occupe une fonction spécifique déterminée par sa puissance économique, technologique et politique."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'un flux complexe : la chaîne de valeur d'un smartphone",
+          "contenu": "Un téléphone portable conçu en Californie (États-Unis), assemblé à Shenzhen (Chine) avec des métaux rares extraits en République Démocratique du Congo et commercialisé à Dakar (Sénégal) illustre parfaitement l'interdépendance du système-monde et la fragmentation de l'espace productif."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les acteurs majeurs de la gouvernance et de l'animation de la mondialisation",
+      "explication_complete": [
+        "L'animation et la régulation du système-monde incombent à une pluralité d'acteurs aux intérêts parfois convergents, souvent concurrents. Au premier rang de ceux-ci figurent les Firmes Multinationales (FMN). Ces entreprises géantes, dont le chiffre d'affaires dépasse parfois le PIB de nombreux États en développement, planifient leur production à l'échelle planétaire en cherchant constamment à optimiser leurs coûts et à conquérir de nouveaux marchés.",
+        "Les États demeurent néanmoins des acteurs incontournables. Loin de disparaître face à la mondialisation, ils aménagent leurs territoires, lèvent l'impôt, négocient les traités internationaux et protègent leurs économies nationales par des politiques protectionnistes ou incitatives selon les contextes géopolitiques.",
+        "Les organisations internationales (OMC, FMI, Banque Mondiale, ONU) jouent un rôle crucial dans l'édiction des règles du jeu économique et géopolitique mondial. Enfin, les Organisations Non Gouvernementales (ONG), de même que les mouvements altermondialistes et les diasporas, constituent des forces de contestation, de plaidoyer et de solidarité transnationale qui humanisent ou critiquent les dérives du système."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode d'analyse d'un acteur de la mondialisation en dissertation",
+          "contenu": "Pour analyser le rôle d'une FMN ou d'une organisation internationale dans une composition de géographie, il convient de structurer la démonstration en trois temps : 1. Présentation de sa nature et de ses ressources ; 2. Étude de son implantation spatiale et de son impact direct sur les territoires ; 3. Analyse de ses limites ou des contestations qu'elle suscite."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter sur le rôle de l'État",
+          "contenu": "Ne jamais affirmer que l'État a perdu toute souveraineté face aux firmes multinationales. Si la souveraineté économique est écornée, l'État conserve le monopole de la violence légitime, le contrôle des frontières et la capacité de régulation juridique des activités implantées sur son sol."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La tripartition de l'espace mondial : centres moteurs, périphéries intégrées et marginalisées",
+      "explication_complete": [
+        "La mondialisation ne produit pas un espace homogène ; elle engendre une polarisation spatiale que l'on qualifie souvent de tripartition du système-monde. Les centres moteurs, ou la Triade élargie (Amérique du Nord, Union Européenne, Asie orientale développée), concentrent les commandements économiques, les bourses mondiales, les centres de recherche et développement (R&D) et les flux majeurs d'investissement.",
+        "Les périphéries intégrées, souvent qualifiées de pays émergents (pays des BRICS comme le Brésil, la Chine, l'Inde, ou des ateliers du monde d'Asie du Sud-Est), participent activement à la mondialisation. Elles constituent des bassins de main-d'œuvre qualifiée ou bon marché, des marchés de consommation en forte expansion et des espaces de production industrielle majeurs.",
+        "Enfin, les périphéries marginalisées, parmi lesquelles figurent de nombreux pays d'Afrique subsaharienne, des PMA (Pays Moins Avancés) ou des enclaves isolées, subissent la mondialisation plus qu'elles n'y participent. Enclavées sur le plan numérique, financier et commercial, elles fournissent essentiellement des matières premières brutes tout en restant largement exclues des retombées positives de la croissance globale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Critères de distinction spatiale",
+          "contenu": "La hiérarchisation des territoires dans le système-monde se mesure à l'aune de quatre indicateurs fondamentaux : le PIB par habitant, le taux d'intégration aux réseaux de communication et de transport, le volume des investissements directs étrangers (IDE) reçus et émis, et l'indice de développement humain (IDH)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas du Sénégal dans la tripartition mondiale",
+          "contenu": "Le Sénégal illustre la situation d'une périphérie intégrée à l'échelle régionale ouest-africaine (hub portuaire de Dakar, participation à la CEDEAO) mais présentant des vulnérabilités de périphérie marginalisée face aux grands centres de décision mondiaux, accentuant la nécessité d'une diversification de son économie et de politiques d'émergence."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Caractérisation des flux mondiaux",
+      "enonce": "Définissez les quatre grands types de flux qui parcourent le système-monde et donnez un exemple précis pour chacun d'eux en vous appuyant sur le contexte économique ouest-africain.",
+      "corrige_etapes": [
+        "Étape 1 : Définir les flux de marchandises (ex: exportation d'arachide ou de phosphates du Sénégal vers l'Europe).",
+        "Étape 2 : Définir les flux de capitaux (ex: IDE des entreprises françaises ou chinoises dans les infrastructures dakaroises).",
+        "Étape 3 : Définir les flux d'informations (ex: câbles sous-marins de fibre optique reliant Dakar aux réseaux mondiaux).",
+        "Étape 4 : Définir les flux humains (ex: migrations de travail entre le Sénégal et l'Europe ou le tourisme international sur la Petite Côte)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rôle des acteurs : FMN versus États",
+      "enonce": "Expliquez en quoi les firmes multinationales et les États entretiennent une relation à la fois de concurrence et de partenariat dans le système-monde contemporain.",
+      "corrige_etapes": [
+        "Étape 1 : Mettre en évidence le partenariat (l'État offre des avantages fiscaux et des infrastructures pour attirer la FMN).",
+        "Étape 2 : Mettre en évidence la concurrence/tension (la FMN cherche à échapper à l'impôt national via l'optimisation fiscale, obligeant l'État à légiférer).",
+        "Étape 3 : Conclure sur la complémentarité de ces deux acteurs majeurs de la mondialisation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Hiérarchisation des espaces mondiaux",
+      "enonce": "À partir de l'analyse des centres moteurs et des périphéries, démontrez pourquoi la mondialisation est un processus créateur d'inégalités spatiales et socio-économiques.",
+      "corrige_etapes": [
+        "Étape 1 : Caractériser la concentration des richesses et du pouvoir décisionnel dans les centres moteurs (Triade).",
+        "Étape 2 : Analyser la situation des pays émergents (périphéries intégrées) qui connaissent une croissance rapide mais souvent inégale et génératrice de fractures socio-spatiales.",
+        "Étape 3 : Examiner la situation des périphéries marginalisées (PMA, Afrique subsaharienne) qui subissent une asymétrie d'échange défavorable.",
+        "Étape 4 : Conclure sur le concept d'inégal développement inhérent au système-monde."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma conceptuel représentant le centre (Triade), les périphéries intégrées (pays émergents) et les périphéries marginalisées, reliés par des flèches d'intensité inégale symbolisant les flux économiques."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de géographie : Centres et périphéries dans la mondialisation",
+      "enonce": "Sujet : Dans quelle mesure la hiérarchisation entre centres moteurs et périphéries structure-t-elle l'espace du système-monde actuel ?",
+      "corrige_etapes": [
+        "Étape 1 : Problématisation (montrer que la mondialisation unifie la planète par les flux tout en la fragmentant par une hiérarchie spatiale rigide).",
+        "Étape 2 : Plan détaillé - I. Les centres moteurs, commandements de la mondialisation ; II. Les périphéries intégrées, nouvelles dynamiques de l'émergence ; III. Les périphéries marginalisées, angles morts du système-monde.",
+        "Étape 3 : Rédaction de l'introduction (accroche, définition des termes, problématique, annonce du plan).",
+        "Étape 4 : Rédaction de la conclusion (bilan synthétique et ouverture sur la multipolarité naissante)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que le système-monde ?",
+      "options": [
+        "Une simple alliance militaire entre superpuissances",
+        "L'ensemble des interactions économiques, politiques et sociales unissant les territoires de la planète",
+        "Un organisme onusien de régulation financière",
+        "Le marché unique de l'Union Européenne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le système-monde englobe la totalité des relations et interdépendances qui structurent l'espace planétaire à travers la mondialisation."
+    },
+    {
+      "question": "Lequel de ces acteurs n'est PAS un acteur majeur de la mondialisation ?",
+      "options": [
+        "La Firme Multinationale (FMN)",
+        "L'État souverain",
+        "L'organisation clanique locale traditionnelle isolée",
+        "L'Organisation Mondiale du Commerce (OMC)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les organisations claniques locales isolées n'ont pas d'impact structurant sur la gouvernance ou l'animation de la mondialisation."
+    },
+    {
+      "question": "Que qualifie-t-on de 'périphéries intégrées' dans le système-monde ?",
+      "options": [
+        "Les pays de la Triade traditionnelle",
+        "Les pays émergents participant activement aux flux mondiaux",
+        "Les pays totalement enclavés et dépourvus de liaisons numériques",
+        "Les métropoles financières mondiales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les périphéries intégrées correspondent aux pays émergents (ex: BRICS) qui jouent un rôle croissant dans l'appareil productif mondial."
+    },
+    {
+      "question": "Quel type de flux est caractérisé par la dématérialisation et la vitesse instantanée sur les bourses mondiales ?",
+      "options": [
+        "Les flux de marchandises",
+        "Les flux humains",
+        "Les flux de capitaux",
+        "Les flux de matières premières agricoles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les flux de capitaux financiers circulent de manière instantanée et dématérialisée via les réseaux informatiques mondiaux."
+    },
+    {
+      "question": "Quelle région du monde est majoritairement associée aux périphéries marginalisées ?",
+      "options": [
+        "L'Amérique du Nord",
+        "L'Europe occidentale",
+        "L'Afrique subsaharienne",
+        "L'Asie orientale développée"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Afrique subsaharienne concentre une grande partie des Pays Moins Avancés (PMA) marginalisés par les grands flux de la mondialisation."
+    },
+    {
+      "question": "Quel est le rôle principal d'une FMN (Firme Multinationale) ?",
+      "options": [
+        "Assurer la paix et la sécurité internationale",
+        "Planifier la production et l'investissement à l'échelle planétaire pour maximiser le profit",
+        "Légiférer sur les lois douanières des États",
+        "Gérer l'aide humanitaire d'urgence"
+      ],
+      "correctIndex": 1,
+      "explanation": "La FMN cherche à optimiser sa chaîne de valeur et ses profits en implantant ses activités là où c'est le plus stratégique et rentable."
+    }
+  ],
+  "fiche_memo": [
+    "Le système-monde est un espace global unifié par les flux mais fortement hiérarchisé.",
+    "La mondialisation repose sur quatre flux majeurs : marchandises, capitaux, informations et hommes.",
+    "Les acteurs de la mondialisation sont pluriels : FMN, États, organisations internationales (OMC, FMI) et ONG.",
+    "Les centres moteurs (Triade élargie) concentrent le commandement économique et financier mondial.",
+    "Les périphéries intégrées (pays émergents) modifient la géographie économique par leur dynamisme industriel.",
+    "Les périphéries marginalisées (PMA) subissent l'exclusion des grands réseaux de décision et d'échange.",
+    "L'inégalité spatiale et le développement asymétrique sont des conséquences structurelles de la mondialisation."
+  ],
+  "lexique": [
+    {
+      "terme": "Système-monde",
+      "definition": "Ensemble des relations et interdépendances économiques, politiques et culturelles unissant l'ensemble des territoires de la planète."
+    },
+    {
+      "terme": "Mondialisation",
+      "definition": "Processus d'intensification et d'extension des flux de toutes natures à l'échelle de la planète, abolissant les distances relatives."
+    },
+    {
+      "terme": "Firme Multinationale (FMN)",
+      "definition": "Entreprise géante possédant ou contrôlant des filiales dans plusieurs pays et réalisant sa stratégie de production à l'échelle mondiale."
+    },
+    {
+      "terme": "Centre moteur",
+      "definition": "Territoire dominant de l'économie mondiale qui concentre les fonctions de commandement, les innovations technologiques et les capitaux."
+    },
+    {
+      "terme": "Périphérie intégrée",
+      "definition": "Espace en développement (pays émergent) inséré dans les réseaux de la mondialisation mais subissant une dépendance vis-à-vis des centres."
+    },
+    {
+      "terme": "Périphérie marginalisée",
+      "definition": "Territoire exclu ou très faiblement connecté aux flux majeurs de la mondialisation, souffrant de vulnérabilités économiques et sociales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre analyse le système-monde et la mondialisation à travers l'étude des flux, de la pluralité des acteurs (FMN, États, organisations internationales) et de la hiérarchisation spatiale entre centres moteurs, périphéries intégrées et périphéries marginalisées."
+}

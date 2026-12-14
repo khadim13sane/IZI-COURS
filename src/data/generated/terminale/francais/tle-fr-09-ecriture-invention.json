@@ -1,0 +1,226 @@
+{
+  "id": "tle-fr-09-ecriture-invention",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "L’écriture d’invention : pastiche et parodie",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le pastiche et la parodie dans leurs intentions et leurs procédés",
+    "Analyser les traits stylistiques, lexicaux et syntaxiques d'un auteur",
+    "Maîtriser la méthodologie de l'écriture d'invention au baccalauréat",
+    "Respecter les contraintes d'énonciation, de genre et de registre"
+  ],
+  "prerequis": [
+    "Maîtrise des registres littéraires (comique, satirique, lyrique, polémique)",
+    "Connaissance des figures de style fondamentales",
+    "Lecture analytique et identification des indices d'énonciation"
+  ],
+  "sections": [
+    {
+      "titre": "1. Définitions et distinctions fondamentales : Pastiche versus Parodie",
+      "explication_complete": [
+        "L’écriture d’invention au baccalauréat de français exige souvent de se glisser dans la peau d’un auteur ou de détourner une œuvre connue. Pour réussir cet exercice redoutable, il convient d'abord de bien cerner la frontière poreuse mais réelle qui sépare le pastiche de la parodie.",
+        "Le pastiche se définit comme l'imitation du style, de la langue, des procédés d'écriture d'un auteur ou d'une époque, sans intention agressive ou moqueuse. C'est un exercice d'admiration, un hommage textuel qui nécessite une observation clinique de la grammaire, du lexique et de la syntaxe du modèle. Le pasticheur endosse un masque stylistique et reproduit la mélodie d'une écriture.",
+        "À l'inverse, la parodie cherche le détournement, le comique ou la satire. Elle prend appui sur un texte source célèbre, reconnaissable entre tous, pour en subvertir le sens, ridiculiser les thèses ou accentuer les défauts jusqu'à la caricature. Si le pastiche respecte l'esprit du modèle en imitant la lettre, la parodie trahit la lettre pour subvertir l'esprit et provoquer le rire ou l'indignation critique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règle d'or de l'écriture d'imitation",
+          "contenu": "Le pastiche imite pour célébrer ; la parodie détourne pour dénoncer ou faire rire. Dans les deux cas, la réussite de l'exercice dépend de la précision de l'analyse préalable du texte source."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter dans l'épreuve",
+          "contenu": "Ne confondez pas la caricature graphique et la parodie littéraire. La parodie littéraire exige le maintien d'une cohérence stylistique interne tout en introduisant le grain de sable critique ou comique."
+        }
+      ],
+      "formules": [
+        "Pastiche = Imitation stylistique + Respect de l'œuvre originale",
+        "Parodie = Détournement sémantique + Registre comique ou satirique"
+      ]
+    },
+    {
+      "titre": "2. L’anatomie du style : Repérage et réinvestissement",
+      "explication_complete": [
+        "Pour rédiger un pastiche convaincant, le candidat doit se livrer à un véritable travail de détective littéraire. Il s'agit d'identifier la grille stylistique de l'auteur à imiter à travers quatre axes fondamentaux : le lexique, la syntaxe, les figures de prédilection et la tonalité générale.",
+        "Sur le plan lexical, observez le niveau de langue (soutenu, familier, archaïsque, argotique), la récurrence de certains champs lexicaux (la mer, la science, la misère urbaine) et l'utilisation d'adjectifs spécifiques. Un auteur comme Albert Camus privilégie la clarté nominale et la sécheresse solaire, tandis qu'un écrivain comme Aimé Césaire déploie un lyrisme cosmique et des accumulations vertigineuses.",
+        "Sur le plan syntaxique, analysez la longueur des phrases. S'agit-il de phrases amples, balancées, aux subordonnées nombreuses (style périodique hérité de Cicéron ou de Bossuet) ? Ou au contraire de phrases hachées, nominales, paratactiques ? Enfin, repérez les tics d'écriture : adverbes favoris, incises narratives, types de phrases interrogatives ou exclamatives."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Grille d'analyse stylistique avant rédaction",
+          "contenu": "1. Lexique : repérer 3 mots-clés et le niveau de langue. 2. Syntaxe : mesurer la longueur moyenne des propositions. 3. Figures : identifier la métaphore ou l'oxymore dominant. 4. Énonciation : noter la présence ou l'absence du narrateur."
+        }
+      ],
+      "formules": [
+        "Style = Lexique + Syntaxe + Rythme + Figures imposées"
+      ]
+    },
+    {
+      "titre": "3. Méthodologie rigoureuse de l’épreuve d’écriture d’invention",
+      "explication_complete": [
+        "L'épreuve d'écriture d'invention au baccalauréat sénégalais est encadrée par des consignes strictes qu'il est impératif de respecter sous peine de hors-sujet. La méthode se décompose en trois étapes chronologiques : la phase préparatoire, la phase de rédaction et la phase de relecture.",
+        "Durant la phase préparatoire (environ 45 minutes), lisez attentivement la consigne pour isoler les contraintes impératives : le format du texte (lettre, article, conte, plaidoyer), le point de vue énonciatif (première ou troisième personne), le registre exigé et le nombre de mots approximatif. Analysez ensuite le texte d'appui pour en extraire les marqueurs stylistiques.",
+        "La phase de rédaction exige de veiller à la fluidité de la transition entre l'originalité de l'invention et le respect rigoureux du modèle demandé. Le candidat doit faire preuve d'imagination tout en restant prisonnier consentant des contraintes formelles fixées par le sujet."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration méthodologique",
+          "contenu": "Sujet : 'Écrivez un réquisitoire contre la vie chère à Dakar sous la plume de Jean de La Fontaine.' Analyse : Format = fable en vers ou prose poétique ; Registre = satirique et didactique ; Contrainte = moralité finale obligatoire.",
+          "conclusion": "Le respect des codes du genre (ici la fable classique) prime sur la simple accumulation de doléances modernes."
+        }
+      ],
+      "formules": [
+        "Réussite = Respect des consignes formelles + Créativité stylistique + Correction grammaticale"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des genres : Pastiche ou Parodie",
+      "enonce": "Lisez les deux extraits suivants attribués à des copies d'élèves. Extrait A : 'Le soleil brillait sur la place de l'Indépendance à Dakar, indifférent aux cris des marchands ambulants qui proposaient des arachides grillées.' Extrait B : 'Mieux vaut allumer une bougie que de maudire l'obscurité, surtout quand la SENELEC coupe le courant en plein match de l'équipe nationale.' Indiquez pour chaque extrait s'il s'agit d'un pastiche ou d'une parodie et justifiez votre réponse en une phrase.",
+      "corrige_etapes": [
+        "Analyser l'extrait A : Il reprend la structure inaugurale et le ton neutre et solaire de 'L'Étranger' d'Albert Camus sans intention moqueuse. C'est un pastiche.",
+        "Analyser l'extrait B : Il détourne un proverbe célèbre en l'appliquant à une situation quotidienne locale (coupure de courant) avec une visée humoristique et critique. C'est une parodie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse des procédés stylistiques",
+      "enonce": "Extrait à imiter : 'Ah ! La misère est un monstre aux mille têtes qui dévore le cœur des pauvres gens dans les ruelles sombres de la Médina.' Identifiez trois procédés stylistiques majeurs utilisés dans cette phrase et montrez comment les reproduire.",
+      "corrige_etapes": [
+        "Repérage de l'interjection pathétique ('Ah !').",
+        "Identification de la métaphore filée personnifiée ('la misère est un monstre aux mille têtes').",
+        "Repérage du groupe nominal à valeur pathétique ('les ruelles sombres de la Médina').",
+        "Conclusion sur la nécessité d'utiliser un registre pathétique et des images fortes pour pasticher ce style."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction d'un pastiche philosophique",
+      "enonce": "Dans le style incisif et provocateur de Voltaire dans ses 'Contes philosophiques', rédigez un court apologue (15 à 20 lignes) mettant en scène un jeune étudiant dakarois découvrant les réalités de l'inflation au marché Sandaga.",
+      "corrige_etapes": [
+        "Adopter un ton faussement naïf et ironique caractéristique du conte voltairien.",
+        "Mettre en scène un personnage candide confronté à l'absurdité des prix des denrées de première nécessité (riz, oignons, huile).",
+        "Conclure par une maxime philosophique teintée de scepticisme ou d'ironie amère sur la marche du monde.",
+        "Vérifier la correction de la langue et la vivacité du rythme narratif."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Détournement parodique d'un texte poétique",
+      "enonce": "Transformez le vers célèbre de Joachim du Bellay 'Heureux qui, comme Ulysse, a fait un beau voyage...' en une parodie humoristique évoquant les galères d'un usager des transports en commun sur la route nationale à l'heure de pointe.",
+      "corrige_etapes": [
+        "Isoler la structure du vers alexandrin original.",
+        "Remplacer les éléments nobles (Ulysse, toison) par des éléments prosaïques (le car rapide, la bousculade, les embouteillages de Pikine).",
+        "Conserver la rime et la métrique pour accentuer l'effet comique du décalage stylistique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui distingue principalement le pastiche de la parodie ?",
+      "options": [
+        "Le pastiche est toujours plus long que la parodie.",
+        "Le pastiche imite par admiration sans intention moqueuse, tandis que la parodie détourne pour faire rire ou critiquer.",
+        "La parodie n'utilise jamais de figures de style.",
+        "Le pastiche s'adresse exclusivement aux scientifiques."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pastiche est un hommage stylistique neutre ou admiratif, alors que la parodie vise la satire et le détournement comique."
+    },
+    {
+      "question": "Quel est l'objectif premier lors de l'analyse d'un texte avant un pastiche ?",
+      "options": [
+        "Recopier entièrement le texte mot à mot.",
+        "Identifier les tics stylistiques, le lexique et la syntaxe de l'auteur modèle.",
+        "Trouver les fautes d'orthographe de l'auteur.",
+        "Traduire le texte en langue wolof."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'analyse stylistique préalable permet de repérer les invariants formels indispensables pour réussir l'imitation."
+    },
+    {
+      "question": "Dans quel type d'exercice classe-t-on le détournement d'une chanson célèbre pour critiquer la cherté de la vie au Sénégal ?",
+      "options": [
+        "Un pastiche",
+        "Une parodie",
+        "Un résumé",
+        "Une dissertation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le détournement satirique d'une œuvre connue relève directement de la parodie."
+    },
+    {
+      "question": "Quelle contrainte est impérative dans une épreuve d'écriture d'invention ?",
+      "options": [
+        "Écrire obligatoirement en vers",
+        "Respecter strictement le genre, le registre et le point de vue imposés",
+        "Inventer un nouveau dictionnaire",
+        "Utiliser uniquement le passé simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le respect des consignes formelles (genre, registre, énonciation) est le premier critère d'évaluation de l'examinateur."
+    },
+    {
+      "question": "Quel auteur français est particulièrement célèbre pour ses pastiches littéraires réunis dans le 'Pastiches et mélanges' ?",
+      "options": [
+        "Victor Hugo",
+        "Marcel Proust",
+        "Molière",
+        "Jean Racine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marcel Proust s'est illustré dans l'exercice redoutable du pastiche à travers l'affaire Lemoine et ses mélanges."
+    }
+  ],
+  "fiche_memo": [
+    "Pastiche : imitation admirative ou neutre du style d'un auteur.",
+    "Parodie : détournement comique, satirique ou critique d'une œuvre originale.",
+    "Analyse stylistique : repérage préalable du lexique, de la syntaxe et des figures de l'auteur.",
+    "Contraintes formelles : respect absolu du genre (lettre, conte, article) et du registre (comique, pathétique, polémique).",
+    "Énonciation : maîtrise des pronoms personnels et du point de vue narratif imposé par le sujet.",
+    "Créativité contrôlée : équilibre entre l'originalité du propos et la fidélité aux codes du modèle."
+  ],
+  "lexique": [
+    {
+      "terme": "Pastiche",
+      "definition": "Imitation consciente du style, de la langue et des procédés d'un écrivain sans intention satirique."
+    },
+    {
+      "terme": "Parodie",
+      "definition": "Imitation satirique ou comique d'une œuvre sérieuse dont elle détourne le sens."
+    },
+    {
+      "terme": "Stylistique",
+      "definition": "Étude des procédés d'expression et des choix linguistiques caractéristiques d'un texte ou d'un auteur."
+    },
+    {
+      "terme": "Subversion",
+      "definition": "Action de renverser l'ordre établi, les valeurs ou le sens d'un texte d'origine dans la parodie."
+    },
+    {
+      "terme": "Aplogue",
+      "definition": "Récit narratif court à visée argumentative et morale, souvent utilisé par les auteurs classiques."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre approfondit les notions de pastiche (imitation stylistique admirative) et de parodie (détournement satirique), tout en fournissant la méthodologie rigoureuse indispensable pour réussir l'épreuve d'écriture d'invention au baccalauréat."
+}

@@ -1,0 +1,230 @@
+{
+  "id": "tle-hist-19-unite-diversite-islam",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Unité et diversité du monde musulman",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier ce qui fonde l'unite spirituelle et rituelle des musulmans",
+    "Expliquer l'origine historique et les differences entre sunnisme, chiisme et kharidjisme",
+    "Comprendre la diversite geographique actuelle et le role des confreries soufies"
+  ],
+  "prerequis": [
+    "La naissance de l'Islam et l'expansion au Moyen-Age",
+    "Les grands empires islamiques historiques",
+    "Les concepts de base de la geopolitique contemporaine"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les fondements spirituels et rituels de l'unite musulmane",
+      "explication_complete": [
+        "Malgré son immense diversité géographique, linguistique et culturelle, le monde musulman est cimente par un socle dogmatique et rituel commun intangible. Cette unite se fonde d'abord sur la profession de foi (Shahada), l'unicite divine absolue (Tawhid) et la centralite du Coran considere comme la parole innee et inimitable d'Allah.",
+        "A ce socle s'ajoutent les cinq piliers de l'islam qui rythment la vie quotidienne du croyant du Nord au Sud de la planeta, creant une fraternite transnationale (la Oumma). La priere orientee vers la Mecque, le jeun du ramadan, l'aumone legale (Zakat) et le pèlerinage aux lieux saints constituent des marqueurs d'appartenance universelle indissociables.",
+        "Sur le plan juridique, la charia et les sources jurisprudentielles (Coran, Sunna, Ijma, Qiyas) unifient la vision morale et normative des populations, meme si les applications varient selon les ecoles juridiques (madhhabs) sunnites hanafite, malikite, chaféite et hanbalite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le Dogme de l'Unite (Tawhid)",
+          "contenu": "Le principe fondamental de l'islam repose sur le monotheïsme absolu, rejetant toute association (shirk). C'est le ciment primordial de la Oumma au-delà des divergences politiques et ethniques."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'un texte historique ou religieux",
+          "contenu": "Pour traiter une question portant sur l'unite musulmane, il convient de distinguer soigneusement le dogme theologique (invariable) des pratiques culturelles et des clivages politiques (variables)."
+        }
+      ],
+      "formules": [
+        "Tawhid = Unicite divine absolue",
+        "Oumma = Communaute universelle des croyants"
+      ]
+    },
+    {
+      "titre": "2. Les origines des divisions historiques : sunnisme, chiisme et kharidjisme",
+      "explication_complete": [
+        "Les divisions au sein du monde musulman ne relèvent pas initialement du dogme, mais d'une question politique cruciale surgie des la mort du prophete Mahomet en 632 : la succession a la tete de la Oumma et la direction de l'Etat islamique.",
+        "Le sunnisme, majoritaire a l'echelle mondiale, defend le principe de l'election et de la legitimite des quatre premiers califes bien guides, privilegiant le consensus de la communaute et la tradition prophetique. Le chiisme emerge du parti d'Ali (Shi'at Ali), cousin et gendre du Prophete, affirmant que la direction de la communaute revient de droit divin aux descendants directs de la famille prophetique (les imams).",
+        "Le kharidjisme, plus ancien des mouvements dissidents, nait lors de la bataille de Siffin en 657 suite a l'arbitrage entre Ali et Mu'awiya. Les kharidjites soutiennent une conception rigoriste et egalitaire du pouvoir, estimant que tout musulman pieux, quelle que soit son origine, peut pretendre au califat, et que le pecheur grave est exclu de la communaute."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La crise de la succession apres 632",
+          "contenu": "Enonce : Expliquez comment la question du califat a fracture l'islam primitif.\nResolution : La mort du Prophete sans heir male designe a ouvert une crise institutionnelle. La nomination d'Abu Bakr a l'egard de la majorite contraste avec la revendication legitimiste d'Ali, creant la faille originelle entre sunnites et chiites."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Diversite geographique actuelle et specificites des confreries soufies",
+      "explication_complete": [
+        "Aujourd'hui, la geographie de l'islam s'est considerablement eloignee de son berceau moyen-oriental. L'Asie abrite la plus grande concentration de musulmans au monde, avec des pays comme l'Indonasie, le Pakistan, l'Inde et le Bangladesh. Le Moyen-Orient reste le cœur historique et symbolique, tandis que l'Afrique subsaharienne et du Nord presente une vitalite religieuse remarquable.",
+        "En Afrique de l'Ouest, et particulierement au Senegal, l'islam s'est structure en profondeur grace au soufisme, dimension mystique et spirituelle de l'islam. Les confreries (Tidjaniya, Mouridisme, Qadiriya, Layene) jouent un role sociopolitique et economique majeur.",
+        "Ces confreries agissent comme des agents de cohesion sociale, de regulation politique et de transmission des valeurs de paix, de travail et de solidarite, modelant l'identite particuliere de l'islam senegalais marque par la tolerance et le dialogue interreligieux."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions frequentes en geographie religieuse",
+          "contenu": "Ne pas confondre 'monde arabe' et 'monde musulman'. Les Arabes ne representent qu'une minorite (environ 20%) de la population musulmane mondiale, la majorite se trouvant en Asie."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les piliers et les fondements de l'unite",
+      "enonce": "Definissez le concept de 'Oumma' et citez trois elements rituels qui renforcent l'unite spirituelle des musulmans a travers le monde.",
+      "corrige_etapes": [
+        "Etape 1 : Definir la Oumma comme la communaute transnationale et universelle des croyants sans distinction d'ethnie ou de nationalite.",
+        "Etape 2 : Citer la priere quotidienne orientee vers la Mecque (Qibla).",
+        "Etape 3 : Mentionner le pèlerinage annuel a la Mecque (Hajj) qui rassemble des millions de fideles de tous horizons.",
+        "Etape 4 : Indiquer le jeun du mois de Ramadan comme pratique collective unificatrice."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse comparative des branches de l'islam",
+      "enonce": "Redigez un paragraphe compare expliquant les origines et les divergences fondamentales entre le sunnisme et le chiisme.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler l'origine politique commune liee a la succession du prophete Mahomet en 632.",
+        "Etape 2 : Exposer la position sunnite fondee sur le consensus (Ijma) et l'election des califes.",
+        "Etape 3 : Exposer la position chiite fondee sur le principe de l'imamat et la filiation d'Ali.",
+        "Etape 4 : Conclure sur la permanence de cette fracture dans la geopolitique contemporaine du Moyen-Orient."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Unite et diversite du monde musulman",
+      "enonce": "Traitez le sujet suivant : 'Dans quelle mesure la diversite geographique et culturelle du monde musulman cohabite-t-elle avec une unite spirituelle profonde ?'",
+      "corrige_etapes": [
+        "Etape 1 : Introduire en definissant le sujet, en posant la problematique de l'unite dogmatique face a la pluralite culturelle et politique, et en annoncant le plan.",
+        "Etape 2 : Developper l'axe de l'unite fondee sur le Coran, la langue liturgique arabe, la Shahada et les piliers de l'islam.",
+        "Etape 3 : Analyser la diversite a travers la repartition geographique mondiale (Asie, Afrique, Moyen-Orient) et les divisions historico-theologiques (sunnisme, chiisme).",
+        "Etape 4 : Illustrer la diversite par le cas des confreries soufies en Afrique de l'Ouest, notamment au Senegal.",
+        "Etape 5 : Conclure en resumant les apports et en ouvrant sur les defis contemporains de la Oumma face a la mondialisation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Cartographie du monde musulman contemporain",
+      "enonce": "Citez les quatre pays comptant les plus grandes populations musulmanes au monde et precisez leur continent d'appartenance.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier l'Indonasie (Asie du Sud-Est, premier pays musulman).",
+        "Etape 2 : Identifier le Pakistan (Asie du Sud).",
+        "Etape 3 : Identifier l'Inde (Asie du Sud, forte minorite musulmane pesant demographiquement).",
+        "Etape 4 : Identifier le Bangladesh (Asie du Sud)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte du monde mettant en evidence les zones de forte concentration de la population musulmane, avec un zoom sur l'Asie du Sud-Est et le sous-continent indien."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le fondement premier de l'unite de la Oumma ?",
+      "options": [
+        "L'unite linguistique arabe",
+        "Le monotheïsme absolu et le Tawhid",
+        "L'appartenance a une meme ethnie",
+        "L'obeissance a un calife unique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unite de la Oumma repose avant tout sur le dogme du Tawhid (unicite divine) et le partage des valeurs coraniques."
+    },
+    {
+      "question": "Quelle est l'origine historique du schisme entre sunnites et chiites ?",
+      "options": [
+        "Un désaccord sur la traduction du Coran",
+        "Une guerre contre l'Empire romain",
+        "La question de la succession politique a la tete de la communaute apres 632",
+        "Le choix de la capitale de l'empire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le schisme trouve son origine dans le debat sur la succession du prophete Mahomet et la legitimite des dirigeants."
+    },
+    {
+      "question": "Quel continent abrite la plus grande population musulmane au monde ?",
+      "options": [
+        "L'Afrique",
+        "Le Moyen-Orient",
+        "L'Asie",
+        "L'Europe"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Asie abrite les plus fortes populations musulmanes, notamment en Indonasie, au Pakistan, en Inde et au Bangladesh."
+    },
+    {
+      "question": "Quel mouvement mystique joue un role social majeur en Afrique de l'Ouest et au Senegal ?",
+      "options": [
+        "Le kharidjisme",
+        "Le soufisme et ses confreries",
+        "Le zoroastrisme",
+        "Le wahhabisme politique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le soufisme structure l'islam ouest-africain a travers des confreries comme la Tidjaniya ou le Mouridisme."
+    },
+    {
+      "question": "Que signifie le terme 'Oumma' ?",
+      "options": [
+        "Le territoire conquis",
+        "La communaute universelle des croyants",
+        "La loi islamique",
+        "Le pèlerinage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oumma designe la communaute spirituelle de tous les musulmans par-dela les frontieres nationales."
+    }
+  ],
+  "fiche_memo": [
+    "L'unite de la Oumma repose sur le Coran, la Sunna et les cinq piliers de l'islam.",
+    "La fracture originelle (632) oppose sunnites (partisans du consensus) et chiites (partisans de la lignee d'Ali).",
+    "Le kharidjisme defend une vision rigoriste et egalitaire du pouvoir issu du VIIe siecle.",
+    "L'Asie est le continent comptant la plus forte concentration de musulmans (Indonasie, Pakistan).",
+    "Les Arabes ne representent qu'une minorite au sein du monde musulman mondial.",
+    "Le soufisme incarne la dimension mystique et spirituelle, structuree en confreries en Afrique de l'Ouest.",
+    "Au Senegal, les confreries religieuses jouent un role fondamental dans la stabilite politique et sociale."
+  ],
+  "lexique": [
+    {
+      "terme": "Oumma",
+      "definition": "Communaute internationale et spirituelle de l'ensemble des musulmans."
+    },
+    {
+      "terme": "Tawhid",
+      "definition": "Dogme de l'unicite absolue d'Allah, pilier central de la foi islamique."
+    },
+    {
+      "terme": "Sunnisme",
+      "definition": "Branche majoritaire de l'islam privilegiant la tradition prophetique et le consensus de la communaute."
+    },
+    {
+      "terme": "Chiisme",
+      "definition": "Branche de l'islam affirmant que la direction de la communaute revient aux descendants d'Ali."
+    },
+    {
+      "terme": "Kharidjisme",
+      "definition": "Mouvement dissident ancien caracterise par un rigorisme moral et politique extreme."
+    },
+    {
+      "terme": "Soufisme",
+      "definition": "Voie mystique et ascetique de l'islam, organisee en confreries (turuq)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de l'unite spirituelle du monde musulman et de sa diversite historique, geographique et confrerique."
+}

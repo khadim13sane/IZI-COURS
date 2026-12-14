@@ -1,0 +1,231 @@
+{
+  "id": "tle-pc-17-amines",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Les amines",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les amines primaires, secondaires et tertiaires et les nommer selon la nomenclature officielle",
+    "Expliquer les propriétés basiques des amines en relation avec le doublet non liant de l'atome d'azote",
+    "Écrire et exploiter la réaction d'une amine avec un dérivé halogéné (réaction d'alkylation ou d'Hoffmann)"
+  ],
+  "prerequis": [
+    "Notions de liaisons covalentes et d'électronégativité",
+    "Effets inductifs donneurs et attracteurs",
+    "Notions de base de Bronsted et d'équilibre chimique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure, classes et nomenclature des amines",
+      "explication_complete": [
+        "Une amine est un composé organique azoté dérivé de l'ammoniac $\\text{NH}_3$ dans lequel un ou plusieurs atomes d'hydrogène sont remplacés par des groupements alkyle ou aryle. La structure générale découle de la géométrie tétraédrique de l'azote trivalent, qui possède un doublet non liant.",
+        "On classe les amines selon le nombre de groupes carbonés liés directement à l'atome d'azote : amine primaire ($R-\\text{NH}_2$), amine secondaire ($R-\\text{NH}-R'$) et amine tertiaire ($R-\\text{NR}'R''$).",
+        "La nomenclature officielle IUPAC consiste à utiliser le suffixe -amine précédé du nom de la chaîne carbonée principale, ou le préfixe amino- si un groupe prioritaire est présent. Pour les amines secondaires et tertiaires, le groupe alkyle le plus grand constitue la chaîne principale, les autres substituants portés par l'azote étant préfixés par la lettre N."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des amines",
+          "contenu": "Soit $R$, $R'$ et $R''$ des groupements alkyle : Amine primaire : $R-\\text{NH}_2$ (un carbone lié à N). Amine secondaire : $R-\\text{NH}-R'$ (deux carbones liés à N). Amine tertiaire : $R-\\text{NR}'R''$ (trois carbones liés à N)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Nomenclature d'une amine secondaire",
+          "contenu": "1. Identifier la chaîne carbonée la plus longue fixée sur l'azote pour nommer la racine de l'amine.\n2. Nommer les groupements alkyles restants liés à l'azote en les précédant de la mention N."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Nommer la N-methylethanamine",
+          "contenu": "La molécule a pour formule semi-développée $\\text{CH}_3-\\text{CH}_2-\\text{NH}-\\text{CH}_3$. La chaîne principale comporte deux carbones (éthanamine). Le groupe méthyle est porté par l'azote, d'où le nom officiel : N-méthyléthanamine."
+        }
+      ],
+      "formules": [
+        "R-\\text{NH}_2",
+        "R-\\text{NH}-R'",
+        "R-\\text{NR}'R''"
+      ]
+    },
+    {
+      "titre": "2. Propriétés basiques et nucléophiles des amines",
+      "explication_complete": [
+        "La présence du doublet non liant sur l'atome d'azote confère aux amines des propriétés de base de Bronsted et de nucléophile. En solution aqueuse, une amine réagit avec l'eau selon un équilibre acido-basique.",
+        "La force de la base est mesurée par le pKa du couple acide-base $\\text{R-NH}_3^+ / \\text{R-NH}_2$. Plus le pKa est élevé, plus l'amine est basique. Les effets inductifs des groupes alkyles (effets $+I$) augmentent la densité électronique sur l'azote et renforcent la basicité.",
+        "En tant que nucléophiles, les amines possèdent un site riche en électrons capable d'attaquer les centres électrophiles, comme les carbones portés par des halogènes dans les dérivés halogénés."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Réaction avec l'eau",
+          "contenu": "$$\\text{R}-\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{R}-\\text{NH}_3^+ + \\text{OH}^-$$"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Influence des effets électroniques",
+          "contenu": "Un groupement donneur d'électrons augmente la basicité de l'amine par effet $+I$. À l'inverse, un groupement attracteur (comme un groupe aryle ou phényle) diminue la basicité en délocalisant le doublet non liant de l'azote."
+        }
+      ],
+      "formules": [
+        "K_b = \\frac{[R-\\text{NH}_3^+][\\text{OH}^-]}{[R-\\text{NH}_2]}",
+        "pK_a + pK_b = 14"
+      ]
+    },
+    {
+      "titre": "3. Réaction des amines avec les dérivés halogénés (Alkylation)",
+      "explication_complete": [
+        "L'action d'un dérivé halogéné $R'-X$ ($X$ étant un atome d'halogène) sur une amine primaire conduit à la formation d'une amine secondaire par substitution nucléophile. Cette réaction se poursuit souvent pour donner une amine tertiaire, voire un sel d'ammonium quaternaire.",
+        "Cette suite de réactions d'alkylation, historiquement liée aux travaux d'Auguste von Hofmann, est appelée alkylation exhaustive des amines. Elle montre la réactivité croissante ou décroissante selon la stœchiométrie des réactifs introduits."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation bilan générale de l'alkylation",
+          "contenu": "$$\\text{R}-\\text{NH}_2 + R'-X \\longrightarrow \\text{R}-\\text{NH}-R' + HX$$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Action de la méthylamine sur le chloroéthane",
+          "contenu": "La réaction entre la méthylamine $\\text{CH}_3\\text{NH}_2$ et le chloroéthane $\\text{CH}_3\\text{CH}_2\\text{Cl}$ conduit à la N-méthyléthanamine et au chlorure d'hydrogène."
+        }
+      ],
+      "formules": [
+        "R-\\text{NH}_2 + R'X \\longrightarrow \\text{R}-\\text{NH}-R' + \\text{HX}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification et nomenclature",
+      "enonce": "Donner la formule semi-développée et la classe des composés suivants : A) La propan-2-amine. B) La N,N-diméthyléthylamine. C) La butan-1-amine.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le nom et le suffixe pour identifier la chaîne carbonée principale.",
+        "Étape 2 : Placer l'atome d'azote et les groupements alkyles correspondants.",
+        "Résultat A : $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{CH}_3$, amine primaire.",
+        "Résultat B : $\\text{CH}_3-\\text{CH}_2-\\text{N}(\\text{CH}_3)_2$, amine tertiaire.",
+        "Résultat C : $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{NH}_2$, amine primaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Étude de la basicité en solution à Dakar",
+      "enonce": "Dans un laboratoire de chimie à Dakar, un élève de Terminale S1 étudie une solution aqueuse d'éthylamine de concentration $C = 1,0 \\times 10^{-2} \\text{ mol/L}$. Le pH de la solution mesuré à 25°C vaut 11,3. 1) Écrire l'équation de la réaction de l'éthylamine avec l'eau. 2) Calculer les concentrations de toutes les espèces en solution. 3) Déterminer le pKa du couple associé.",
+      "corrige_etapes": [
+        "Étape 1 : Écriture de la réaction : $\\text{CH}_3\\text{CH}_2\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{CH}_2\\text{NH}_3^+ + \\text{OH}^-$.",
+        "Étape 2 : Calcul de $[\\text{OH}^-]$ à partir du pH : $\\text{pOH} = 14 - 11,3 = 2,7$, donc $[\\text{OH}^-] = 10^{-2,7} = 2,0 \\times 10^{-3} \\text{ mol/L}$.",
+        "Étape 3 : Par conservation de la matière et électroneutralité, $[\\text{CH}_3\\text{CH}_2\\text{NH}_3^+] = [\\text{OH}^-] = 2,0 \\times 10^{-3} \\text{ mol/L}$ et $[\\text{CH}_3\\text{CH}_2\\text{NH}_2] = C - [\\text{OH}^-] = 8,0 \\times 10^{-3} \\text{ mol/L}$.",
+        "Étape 4 : Calcul de la constante d'acidité $K_a$ et du $pK_a$ : $K_b = \\frac{([\\text{OH}^-])^2}{C - [\\text{OH}^-]} = 5,0 \\times 10^{-4}$, d'où $pK_a = 14 - pK_b = 10,7$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse d'une amine par alkylation à Thiès",
+      "enonce": "Dans une usine pilote chimique près de Thiès, on réalise la synthèse d'une amine secondaire par action de la butylamine sur le bromométhane. 1) Écrire l'équation bilan de la réaction. 2) Calculer la masse d'amine secondaire obtenue sachant que le rendement de la synthèse est de 85% et qu'on utilise 7,3 g de butylamine avec un excès de bromométhane.",
+      "corrige_etapes": [
+        "Étape 1 : Écrire l'équation de la réaction : $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{NH}_2 + \\text{CH}_3\\text{Br} \\longrightarrow \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{NHCH}_3 + \\text{HBr}$.",
+        "Étape 2 : Calculer la quantité de matière initiale de butylamine : $M(\\text{C}_4\\text{H}_{11}\\text{N}) = 73 \\text{ g/mol}$, $n_0 = \\frac{7,3}{73} = 0,10 \\text{ mol}$.",
+        "Étape 3 : Déterminer la quantité théorique d'amine secondaire formée : $n_{th} = 0,10 \\text{ mol}$.",
+        "Étape 4 : Calculer la masse réelle obtenue avec le rendement de 85% : $m_{reelle} = 0,85 \\times n_{th} \\times M(\\text{produit})$. Masse molaire du produit = $87 \\text{ g/mol}$, $m_{reelle} = 0,85 \\times 0,10 \\times 87 = 7,395 \\text{ g}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la formule générale d'une amine secondaire ?",
+      "options": [
+        "R-NH2",
+        "R-NH-R'",
+        "R-NR'R''",
+        "R-CO-NH2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une amine secondaire possède deux groupements alkyles liés à l'atome d'azote, soit R-NH-R'."
+    },
+    {
+      "question": "Quel est le rôle du doublet non liant de l'azote dans une amine ?",
+      "options": [
+        "Il assure une liaison peptidique",
+        "Il confère un caractère acide fort",
+        "Il confère un caractère basique et nucléophile",
+        "Il inactive la molécule"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le doublet non liant de l'azote peut capter un proton (basicité) ou attaquer un site électrophile (nucléophilie)."
+    },
+    {
+      "question": "Comment nomme-t-on le composé CH3-NH-CH2-CH3 ?",
+      "options": [
+        "Éthylméthylamine",
+        "N-méthyléthanamine",
+        "N-éthylméthanamine",
+        "Diméthyléthylamine"
+      ],
+      "correctIndex": 1,
+      "explanation": "La chaîne principale comporte deux carbones (éthanamine) et l'azote porte un groupe méthyle (N-méthyl)."
+    },
+    {
+      "question": "Quel effet inductif augmente la basicité d'une amine aliphatique ?",
+      "options": [
+        "Effet -I",
+        "Effet +I",
+        "Effet -M",
+        "Effet +M"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les groupements alkyles exercent un effet inductif donneur (+I) qui renforce la densité électronique sur l'azote."
+    },
+    {
+      "question": "L'action d'un dérivé halogéné sur une amine primaire conduit principalement à :",
+      "options": [
+        "Un alcool",
+        "Un aldéhyde",
+        "Une amine secondaire",
+        "Un acide carboxylique"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est la réaction d'alkylation qui transforme l'amine primaire en amine secondaire."
+    }
+  ],
+  "fiche_memo": [
+    "Une amine est un dérivé organique de l'ammoniac NH3.",
+    "Classification : primaire (R-NH2), secondaire (R-NH-R'), tertiaire (R-NR'R'').",
+    "Les amines sont des bases de Bronsted faibles en raison du doublet non liant de l'azote.",
+    "L'effet inductif donneur (+I) des groupes alkyles augmente la basicité des amines.",
+    "L'action des dérivés halogénés sur les amines permet leur alkylation (réaction d'Hoffmann).",
+    "La nomenclature IUPAC utilise le suffixe -amine ou le préfixe amino-."
+  ],
+  "lexique": [
+    {
+      "terme": "Amine",
+      "definition": "Composé organique dérivé de l'ammoniac par substitution d'hydrogènes par des groupements alkyles ou aryles."
+    },
+    {
+      "terme": "Doublet non liant",
+      "definition": "Paire d'électrons de valence non engagée dans une liaison chimique, portée ici par l'azote."
+    },
+    {
+      "terme": "Basicité",
+      "definition": "Aptitude d'une espèce chimique à capter un ou plusieurs protons H+."
+    },
+    {
+      "terme": "Nucléophile",
+      "definition": "Espèce riche en électrons attirée par les centres pauvres en électrons (électrophiles)."
+    },
+    {
+      "terme": "Alkylation",
+      "definition": "Réaction chimique consistant à introduire un groupement alkyle sur une molécule."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Chimie organique",
+  "resume_court": "Étude complète des amines, de leur classification, de leur nomenclature officielle, de leurs propriétés basiques et de leurs réactions d'alkylation."
+}

@@ -1,0 +1,247 @@
+{
+  "id": "tle-geo-05-modele-americain",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Le modèle économique américain : puissance et fragilités",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Expliquer les fondements de l'hyperpuissance économique américaine par l'innovation, le dollar, les GAFAM et l'énergie",
+    "Décrire les trois grands secteurs de l'économie américaine : agrobusiness, industrie de pointe et services financiers",
+    "Analyser les faiblesses structurelles du modèle socio-économique américain, notamment les inégalités et la dette"
+  ],
+  "prerequis": [
+    "Maitrise des notions de mondialisation et de centre d'impulsion",
+    "Connaissance des acteurs majeurs du commerce international",
+    "Notions de base sur le système monétaire international"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les piliers géopolitiques et géoéconomiques de l'hyperpuissance",
+      "explication_complete": [
+        "Les États-Unis constituent le centre névralgique de l'économie mondiale depuis la fin de la Seconde Guerre mondiale. Cette position dominante repose sur un ensemble de piliers interconnectés qui assurent à la fois la résilience et le rayonnement de leur système économique.",
+        "Le premier pilier réside dans la primauté du dollar américain comme monnaie de facturation, de réserve et d'échange universelle. Ce privilège exorbitant permet aux États-Unis de s'endetter à moindre coût et d'imposer leurs sanctions financières à l'échelle planétaire.",
+        "Le second pilier est ancré dans la capacité d'innovation et le dynamisme technologique, incarné par la puissance des GAFAM (Google, Apple, Facebook, Amazon, Microsoft). Ces firmes multinationales captent une part considérable de la valeur ajoutée mondiale dans le secteur du numérique.",
+        "Enfin, l'autonomie énergétique récente, acquise grâce à l'exploitation des hydrocarbures de schiste (fracking), a redonné aux États-Unis un avantage comparatif majeur face à leurs concurrents européens et asiatiques, sécurisant leur approvisionnement industriel."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le 'Privilège exorbitant'",
+          "contenu": "Le dollar américain sert de monnaie de réserve mondiale, ce qui contraint les banques centrales étrangères à détenir des bons du Trésor américain, garantissant un financement permanent du déficit public des États-Unis."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une puissance économique",
+          "contenu": "Pour disserter sur la puissance américaine, il faut toujours croiser les aspects financiers (Wall Street, dollar), technologiques (Silicon Valley) et énergétiques, sans se limiter au seul PIB brut."
+        }
+      ],
+      "formules": [
+        "PIB des USA > 25 000 milliards de dollars",
+        "Part du dollar dans les réserves mondiales > 58 %"
+      ]
+    },
+    {
+      "titre": "2. La triade sectorielle : de l'agrobusiness aux services avancés",
+      "explication_complete": [
+        "L'économie américaine se caractérise par la très haute performance de ses trois grands secteurs d'activité, qui bénéficient d'un marché intérieur vaste et unifié.",
+        "Dans le secteur primaire, l'agrobusiness est ultra-productif et intensif. Soutenu par de puissantes subventions et par l'utilisation massive de biotechnologies, il fait des États-Unis le premier exportateur mondial de produits agricoles, façonnant les marchés mondiaux des céréales.",
+        "Le secteur secondaire, bien que touché par la désindustrialisation au profit des pays émergents, conserve des bastions technologiques d'excellence dans l'aéronautique (Boeing), la défense, la pharmacie et les nanotechnologies.",
+        "Le secteur tertiaire, enfin, domine largement le modèle américain. Les services financiers (Wall Street) et les services immatériels irriguent l'ensemble de la planète, positionnant les États-Unis comme le maître d'œuvre de l'économie de la connaissance."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'Agrobusiness américain et la sécurité alimentaire",
+          "contenu": "L'utilisation intensive des OGM et la concentration des terres entre les mains de firmes intégrées (Cargill, Monsanto-Bayer) permettent une productivité par actif agricole inégalée, influençant directement les prix mondiaux des denrées."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique de dissertation",
+          "contenu": "Ne pas affirmer que les États-Unis ne sont plus une puissance industrielle. S'ils ont perdu des emplois manufacturiers bas de gamme, ils conservent le monopole des industries à très haute intensité technologique."
+        }
+      ],
+      "formules": [
+        "Part des services dans le PIB américain > 80 %"
+      ]
+    },
+    {
+      "titre": "3. Les vulnérabilités structurelles d'un modèle contesté",
+      "explication_complete": [
+        "Malgré sa suprématie, le modèle économique américain fait face à des failles structurelles profondes qui menacent sa cohésion interne et sa pérennité géopolitique.",
+        "Sur le plan social, les inégalités de revenus et de patrimoine atteignent des sommets inédits pour un pays développé. La fracture spatiale et raciale se lit dans les métropoles à travers la gentrification et la paupérisation des classes moyennes.",
+        "Sur le plan macroéconomique, le 'double déficit' (déficit budgétaire abyssal et déficit commercial chronique) expose le pays à des crises de la dette publique et à une dépendance accrue vis-à-vis des capitaux extérieurs, notamment asiatiques.",
+        "Enfin, la montée en puissance de la Chine constitue un défi systémique majeur. La rivalité technologique et commerciale (guerre commerciale, restrictions sur les semi-conducteurs) remet en cause l'hégémonie unipolaire des États-Unis."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le double déficit américain",
+          "contenu": "La propension des Américains à consommer plus qu'ils ne produisent se traduit par un déficit commercial structurel compensé par l'attractivité des placements financiers aux États-Unis."
+        }
+      ],
+      "formules": [
+        "Dette publique fédérale > 120 % du PIB"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de la balance commerciale et du rôle du dollar",
+      "enonce": "Expliquez pourquoi un pays dont la monnaie est la monnaie de réserve internationale peut se permettre de maintenir un déficit commercial chronique sans faillir immédiatement.",
+      "corrige_etapes": [
+        "Étape 1 : Définir le concept de monnaie de réserve internationale et le statut du dollar.",
+        "Étape 2 : Expliquer que les pays excédentaires (comme la Chine) réinvestissent leurs excédents en dollars dans des actifs américains (bons du Trésor).",
+        "Étape 3 : Conclure que ce mécanisme assure un flux de capitaux permanent qui finance le train de vie et l'économie américaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La Silicon Valley et la domination technologique",
+      "enonce": "À partir du cas des GAFAM, montrez en quoi l'innovation est devenue le principal vecteur de la puissance géopolitique des États-Unis.",
+      "corrige_etapes": [
+        "Étape 1 : Présenter la localisation des clusters d'innovation (Silicon Valley, Route 128).",
+        "Étape 2 : Analyser la capitalisation boursière et le chiffre d'affaires des GAFAM, supérieurs au PIB de nombreux États.",
+        "Étape 3 : Montrer comment ces entreprises dictent les standards normatifs mondiaux du numérique et échappent en partie aux régulations étatiques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : Puissance et fragilités de l'économie américaine",
+      "enonce": "Traitez le sujet suivant : 'Les États-Unis : une hyperpuissance économique menacée de l'intérieur et de l'extérieur'. Rédigez l'introduction complète et le plan détaillé.",
+      "corrige_etapes": [
+        "Étape 1 : Accroche sur la centralité historique des États-Unis dans la mondialisation.",
+        "Étape 2 : Définition des termes (hyperpuissance, fragilités) et formulation de la problématique.",
+        "Étape 3 : Annonce du plan en deux ou trois parties (les fondements de la puissance, les limites internes, la concurrence géopolitique)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant les flux croisés entre les États-Unis (centre financier et technologique) et le reste du monde (flux de marchandises, retours de capitaux en bons du Trésor)."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Inégalités et fracture sociale aux États-Unis",
+      "enonce": "Dans le cadre d'un cas pratique inspiré de l'actualité dakaroise ou internationale, analysez comment la pauvreté cohabite avec la Silicon Valley en Californie.",
+      "corrige_etapes": [
+        "Étape 1 : Mettre en évidence le paradoxe de la 'Rust Belt' face à la 'Sun Belt' et aux métropoles technologiques.",
+        "Étape 2 : Citer les indicateurs de pauvreté et d'inégalité d'accès au système de santé.",
+        "Étape 3 : Expliquer les conséquences politiques (montée du populisme, polarisation électorale)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel acronyme désigne les géants technologiques américains du numérique ?",
+      "options": [
+        "BRICS",
+        "GAFAM",
+        "OPEP",
+        "ASEAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "GAFAM regroupe Google, Apple, Facebook, Amazon et Microsoft."
+    },
+    {
+      "question": "Quelle est la principale source de l'autonomie énergétique récente des États-Unis ?",
+      "options": [
+        "L'énergie solaire géante du Sahara",
+        "Le charbon de la Ruhr",
+        "Les hydrocarbures de schiste",
+        "L'énergie marémotrice"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'exploitation du gaz et du pétrole de schiste (fracking) a transformé les États-Unis en exportateurs nets d'énergie."
+    },
+    {
+      "question": "Que qualifie-t-on de 'privilège exorbitant' pour les États-Unis ?",
+      "options": [
+        "Le droit de véto à l'ONU",
+        "L'utilisation du dollar comme monnaie de réserve mondiale",
+        "L'exemption de taxes douanières mondiales",
+        "La gratuité des brevets technologiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le statut du dollar permet aux États-Unis de s'endetter facilement dans leur propre monnaie."
+    },
+    {
+      "question": "Quel secteur représente plus de 80 % du PIB des États-Unis ?",
+      "options": [
+        "L'agriculture intensive",
+        "L'industrie lourde",
+        "Les services",
+        "L'artisanat"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'économie américaine est une économie post-industrielle ultra-dominée par le secteur tertiaire."
+    },
+    {
+      "question": "Quelle puissance émergeante conteste directement l'hégémonie économique américaine au XXIe siècle ?",
+      "options": [
+        "Le Japon",
+        "La Chine",
+        "Le Brésil",
+        "L'Allemagne"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Chine est devenue la deuxième puissance économique mondiale et le principal rival technologique et commercial des États-Unis."
+    },
+    {
+      "question": "Qu'appelle-t-on le 'double déficit' américain ?",
+      "options": [
+        "Déficit budgétaire et déficit commercial",
+        "Déficit agricole et déficit énergétique",
+        "Déficit migratoire et déficit technologique",
+        "Déficit de l'eau et déficit de l'air"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le double déficit associe le creusement de la dette publique et le déficit chronique de la balance commerciale."
+    }
+  ],
+  "fiche_memo": [
+    "Les États-Unis forment une hyperpuissance globale reposant sur le dollar, l'innovation technologique et l'autonomie énergétique.",
+    "L'agrobusiness américain est le premier exportateur mondial grâce à une productivité intensive et un soutien étatique fort.",
+    "Les GAFAM incarnent la suprématie des firmes multinationales américaines dans l'économie de la connaissance.",
+    "Le modèle américain souffre de vulnérabilités internes majeures : creusement des inégalités sociales et paupérisation de classes moyennes.",
+    "Le double déficit (budgétaire et commercial) fragilise la stabilité macroéconomique à long terme.",
+    "La rivalité croissante avec la Chine redéfinit les équilibres de la mondialisation actuelle."
+  ],
+  "lexique": [
+    {
+      "terme": "Hyperpuissance",
+      "definition": "Puissance qui domine l'ensemble des dimensions de la puissance mondiale : militaire, économique, technologique et culturelle."
+    },
+    {
+      "terme": "Agrobusiness",
+      "definition": "Ensemble des activités industrielles et commerciales liées à l'agriculture productiviste et transformatrice."
+    },
+    {
+      "terme": "GAFAM",
+      "definition": "Acronyme désignant les géants du numérique : Google, Apple, Facebook, Amazon et Microsoft."
+    },
+    {
+      "terme": "Privilège exorbitant",
+      "definition": "Expression qualifiant les avantages économiques et financiers dont bénéficient les États-Unis grâce au statut international du dollar."
+    },
+    {
+      "terme": "Fracking",
+      "definition": "Technique de fracturation hydraulique utilisée pour extraire le gaz et le pétrole de schiste."
+    },
+    {
+      "terme": "Double déficit",
+      "definition": "Situation macroéconomique combinant un déficit budgétaire de l'État et un déficit de la balance commerciale."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la puissance multidimensionnelle des États-Unis et de ses fragilités structurelles face aux défis du XXIe siècle."
+}

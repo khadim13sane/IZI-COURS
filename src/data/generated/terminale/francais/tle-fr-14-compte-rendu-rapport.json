@@ -1,0 +1,232 @@
+{
+  "id": "tle-fr-14-compte-rendu-rapport",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Le compte rendu et le rapport",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les fonctions fondamentales du compte rendu et du rapport dans le cadre professionnel et administratif.",
+    "Maîtriser la structure formelle et les mentions d'en-tête de ces deux écrits.",
+    "Adopter un niveau de langue rigoureux, impersonnel, clair et adapté à la communication administrative."
+  ],
+  "prerequis": [
+    "Maîtrise des techniques de résumé et de synthèse de textes.",
+    "Connaissance des registres de langue (courant et soutenu) et de la syntaxe de la phrase impersonnelle."
+  ],
+  "sections": [
+    {
+      "titre": "1. Distinctions fondamentales : Compte rendu et Rapport",
+      "explication_complete": [
+        "Dans la pratique administrative et professionnelle, le compte rendu et le rapport sont deux écrits indispensables mais aux finalités bien distinctes. Il importe de ne point les confondre, car leur structure et leur exigence intellectuelle diffèrent profondément.",
+        "Le compte rendu est, par definition, une relation objective, fidèle et neutre d'un événement, d'une réunion, d'un incident ou d'une visite. Le rédacteur endosse le rôle d'un observateur impartial qui consigne par écrit les faits sans y ajouter ni avis personnel, ni interprétation, ni proposition de solution. Sa valeur est essentiellement mémorielle et informative.",
+        "À l'inverse, le rapport est une étude approfondie d'une question, d'un problème ou d'une situation complexe. Il ne se limite pas à exposer les faits : il les analyse, en tire des conclusions et s'achève obligatoirement par des propositions ou des suggestions destinées à guider la prise de décision de l'autorité compétente."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La règle d'or de l'impartialité",
+          "contenu": "Le compte rendu exclut tout pronom de la première personne (je, nous) et tout jugement de valeur. Le rapport, tout en restant objectif dans son analyse, peut utiliser la troisième personne du singulier et introduire des recommandations argumentées."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre faits et avis",
+          "contenu": "Dans un compte rendu, écrire 'La réunion a été houleuse et peu productive' constitue une faute méthodologique grave. Il convient d'écrire : 'La discussion a duré deux heures et les participants n'ont pu trouver un accord sur le budget.'"
+        }
+      ]
+    },
+    {
+      "titre": "2. Structure et normes rédactionnelles du compte rendu",
+      "explication_complete": [
+        "Le compte rendu obéit à une mise en page normalisée et rigoureuse. L'en-tête doit comporter les mentions administratives usuelles permettant d'identifier l'institution, le service émetteur, la date et l'objet précis du document.",
+        "Le corps du texte s'articule généralement selon un plan chronologique ou thématique. S'il s'agit d'une réunion, le rédacteur suit l'ordre de l'ordre du jour : adoption du procès-verbal précédent, communications, questions inscrites à l'ordre du jour, divers.",
+        "La rédaction doit se faire au style indirect et au passé (passé composé ou imparfait), en restituant fidèlement l'essentiel des interventions sans pour autant verser dans le sténogramme exhaustif."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode de rédaction d'un compte rendu de réunion",
+          "contenu": "1. Collecter les notes de manière scrupuleuse. 2. Classer les informations par thèmes ou chronologiquement. 3. Rédiger l'introduction en rappelant le cadre, la date, le lieu et la présidence. 4. Développer chaque point de l'ordre du jour avec neutralité. 5. Conclure par l'heure de levée de la séance et la date de la prochaine réunion."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Extrait d'en-tête de compte rendu",
+          "contenu": "MINISTÈRE DE L'ÉDUCATION NATIONALE\nInspection d'Académie de Dakar\nLycée Lamine Senghor\nObjet : Compte rendu de la première réunion du Conseil d'établissement\nDate : 12 novembre 2023"
+        }
+      ]
+    },
+    {
+      "titre": "3. Structure et exigences méthodologiques du rapport",
+      "explication_complete": [
+        "Le rapport est un document d'aide à la décision par excellence. Sa structure est plus élaborée que celle du compte rendu et s'apparente à une dissertation structurée adaptée aux normes professionnelles.",
+        "Il comprend généralement un titre explicite, une introduction qui pose le problème et annonce le plan, un développement divisé en parties analytiques (constat, analyse des causes, conséquences), et enfin une conclusion assortie de propositions concrètes et opérationnelles.",
+        "Le style doit être rigoureux, le vocabulaire précis et technique, et la syntaxe parfaitement maîtrisée. L'argumentation repose sur des faits vérifiables, des chiffres et des données objectives."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'obligation de proposition dans le rapport",
+          "contenu": "Un rapport sans propositions finales perd sa raison d'être. L'analyste doit impérativement guider l'autorité en suggérant des mesures correctives ou des orientations stratégiques."
+        }
+      ]
+    },
+    {
+      "titre": "4. Le niveau de langue et le style professionnel",
+      "explication_complete": [
+        "Qu'il s'agisse d'un compte rendu ou d'un rapport, la qualité de la langue est un critère d'évaluation déterminant. Le locuteur doit bannir tout familiarisme, toute expression triviale ou régionale non consacrée.",
+        "L'utilisation de la voix passive et des tournures impersonnelles (Il convient de, Il est apparu que, Il a été décidé) garantit la distance nécessaire et l'objectivité requise pour ces écrits administratifs.",
+        "L'orthographe, la ponctuation et la mise en page participent pleinement à la lisibilité et à la crédibilité du document produit."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Les pièges de la syntaxe impersonnelle",
+          "contenu": "Veillez à ne pas abuser de la voix passive au point de rendre la phrase obscure ou alourdie. La clarté et la concision demeurent les meilleures alliées du rédacteur professionnel."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distinction entre fait et avis",
+      "enonce": "Parmi les phrases suivantes, indiquez si elles relèvent d'un compte rendu (fait objectif) ou d'un rapport (analyse/jugement), et justifiez votre réponse en une phrase : a) Le taux de réussite au baccalauréat a baissé de 5 % dans la région de Thiès. b) Cette baisse s'explique par le manque cruel de manuels scolaires dans les établissements publics.",
+      "corrige_etapes": [
+        "Phrase a : Compte rendu. Justification : Elle énonce un fait chiffré, vérifiable et neutre, sans interprétation.",
+        "Phrase b : Rapport. Justification : Elle pose un diagnostic et émet une explication causale qui relève de l'analyse."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Correction d'un style subjectif",
+      "enonce": "Réécrivez la phrase suivante pour la rendre conforme aux exigences d'un compte rendu administratif : 'J'ai trouvé lamentable que les professeurs arrivent en retard à la réunion de concertation organisée à Dakar.'",
+      "corrige_etapes": [
+        "Identifier les termes subjectifs : 'J'ai trouvé lamentable' et l'utilisation du pronom personnel 'j''.",
+        "Remplacer par une formulation impersonnelle et neutre rapportant le fait brut.",
+        "Proposition de corrigé : 'Il a été constaté un retard des enseignants lors de la réunion de concertation organisée à Dakar.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Structure d'un rapport d'incident",
+      "enonce": "Rédigez l'introduction et l'annonce du plan d'un rapport adressé au Proviseur du lycée de Saint-Louis suite à une coupure d'eau prolongée ayant perturbé la cantine scolaire.",
+      "corrige_etapes": [
+        "Rédiger l'en-tête réglementaire (Émetteur, Destinataire, Objet, Référence).",
+        "Rédiger l'introduction situant le contexte de la panne et son impact immédiat sur le service de la cantine.",
+        "Annoncer clairement le plan en deux parties : 1. Constat et dysfonctionnements constatés. 2. Propositions pour parer à de futures pannes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Élaboration de propositions dans un rapport",
+      "enonce": "Dans le cadre d'un rapport sur la gestion des déchets plastiques dans le marché de Tilène à Ziguinchor, rédigez la conclusion comprenant trois propositions concrètes et mesurables.",
+      "corrige_etapes": [
+        "Faire le bilan synthétique de la situation alarmante relevée dans l'analyse.",
+        "Formuler la première proposition axée sur la sensibilisation des commerçants.",
+        "Formuler la deuxième proposition concernant l'installation de bacs de tri sélectif.",
+        "Formuler la troisième proposition relative à des sanctions administratives en cas de non-respect des règles d'hygiène."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la principale caractéristique d'un compte rendu ?",
+      "options": [
+        "Il contient des propositions personnelles.",
+        "Il est une relation fidèle, objective et neutre des faits.",
+        "Il analyse en profondeur les causes d'un problème.",
+        "Il est rédigé obligatoirement à la première personne du pluriel."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le compte rendu consigne les faits de manière strictement neutre sans y ajouter d'avis personnel."
+    },
+    {
+      "question": "Que doit obligatoirement contenir la fin d'un rapport professionnel ?",
+      "options": [
+        "Une liste de présence",
+        "Un résumé des chapitres précédents",
+        "Des propositions ou suggestions pour l'action",
+        "Une bibliographie exhaustive"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le rapport est un outil d'aide à la décision ; il s'achève donc par des propositions concrètes."
+    },
+    {
+      "question": "Quel niveau de langue est exigé dans la rédaction administrative ?",
+      "options": [
+        "Le langage familier",
+        "L'argot professionnel",
+        "Le langage courant ou soutenu, impersonnel et précis",
+        "Le langage poétique et métaphorique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La clarté, la correction et l'impersonnalité imposent un usage rigoureux du registre courant ou soutenu."
+    },
+    {
+      "question": "L'utilisation du pronom 'je' est-elle recommandée dans un compte rendu ?",
+      "options": [
+        "Oui, pour montrer que l'on était présent.",
+        "Non, le compte rendu exige l'effacement de l'énonciateur (objectivité).",
+        "Oui, systématiquement dans l'introduction.",
+        "Cela n'a aucune importance."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le compte rendu exclut la subjectivité et les pronoms de la première personne."
+    },
+    {
+      "question": "Quelle mention ne figure pas obligatoirement dans l'en-tête d'un document administratif ?",
+      "options": [
+        "L'objet",
+        "Le service émetteur",
+        "La biographie de l'auteur",
+        "La date"
+      ],
+      "correctIndex": 2,
+      "explanation": "La biographie n'a aucun rapport avec les normes d'en-tête d'un écrit professionnel."
+    }
+  ],
+  "fiche_memo": [
+    "Le compte rendu restitue fidèlement et objectivement des faits sans jugement de valeur.",
+    "Le rapport analyse une situation complexe et formule des propositions concrètes.",
+    "L'en-tête administratif comprend l'émetteur, le destinataire, la date et l'objet.",
+    "Le style administratif privilégie l'impersonnalité, la clarté et la concision.",
+    "Le compte rendu s'écrit au passé et au style indirect.",
+    "Le rapport s'articule autour d'une introduction, d'un développement analytique et d'une conclusion avec recommandations."
+  ],
+  "lexique": [
+    {
+      "terme": "Compte rendu",
+      "definition": "Écrit administratif ou professionnel destiné à relater fidèlement et objectivement des faits, une réunion ou un événement."
+    },
+    {
+      "terme": "Rapport",
+      "definition": "Étude circonstanciée et argumentée d'une question, s'achevant par des propositions destinées à éclairer une décision."
+    },
+    {
+      "terme": "Impartialité",
+      "definition": "Qualité d'un observateur qui traite un sujet sans parti pris ni subjectivité."
+    },
+    {
+      "terme": "En-tête",
+      "definition": "Ensemble des mentions administratives situées au sommet d'un document officiel (émetteur, objet, date)."
+    },
+    {
+      "terme": "Tournure impersonnelle",
+      "definition": "Construction syntaxique utilisant le pronom 'il' neutre (ex: 'il convient de') pour gommer la présence du sujet parlant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie des techniques de rédaction du compte rendu (relation objective des faits) et du rapport (analyse et propositions d'aide à la décision) dans le cadre de l'écrit professionnel et administratif."
+}

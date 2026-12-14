@@ -1,0 +1,246 @@
+{
+  "id": "tle-fr-15-correspondance",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 15,
+  "titre_chapitre": "La correspondance : lettre administrative et lettre de motivation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Respecter la mise en page normée d’une lettre administrative ou officielle",
+    "Maîtriser les formules d’appel et de politesse selon le destinataire",
+    "Rédiger une lettre de motivation convaincante en suivant la structure Vous, Moi, Nous"
+  ],
+  "prerequis": [
+    "Maîtrise de la langue française écrite et de la syntaxe",
+    "Connaissance des types de discours et de la rhétorique persuasive",
+    "Notions de base sur les documents professionnels"
+  ],
+  "sections": [
+    {
+      "titre": "1. Présentation et règles de la lettre administrative",
+      "explication_complete": [
+        "La lettre administrative est un écrit officiel codifié par des usages stricts qui régissent les relations entre les administrations, ou entre un usager et une autorité publique. Contrairement à la correspondance privée ou commerciale, elle obéit à des impératifs d'impersonnalité, de rigueur et de hiérarchie.",
+        "La structure de la lettre administrative se caractérise par des mentions obligatoires disposées selon un ordre précis : le timbre, le lieu et la date, l'objet, les références, la voie hiérarchique, les formules d'appel et de politesse. Chaque élément joue un rôle fonctionnel précis pour assurer le traitement efficace du dossier par l'administration sénégalaise.",
+        "Le ton employé doit être strictement neutre,courtois et dénué de toute familiarité ou emphase lyrique. Le rédacteur s'efface derrière l'institution qu'il représente ou qu'il saisit, en employant de préférence la première personne du pluriel ou des tournures impersonnelles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les mentions obligatoires de l'en-tête",
+          "contenu": "Le timbre (Ministère, Direction) figure en haut à gauche. La date et le lieu (Dakar, le...) se placent en haut à droite. L'objet résume en une ligne le motif de la correspondance. Les références rappellent le numéro du document précédent en cas de réponse."
+        },
+        {
+          "type": "METHODE",
+          "titre": "La rédaction de l'objet et de la référence",
+          "contenu": "L'objet doit commencer par un nom ou un groupe nominal sans article, par exemple : 'Demande de rectification de note d'examen'. La référence mentionne la lettre reçue : 'Votre lettre n° 123/MEN/DFP du 12 janvier 2024'."
+        }
+      ],
+      "formules": [
+        "Objet : Demande de..."
+      ]
+    },
+    {
+      "titre": "2. Pièges à éviter dans la politesse et la hiérarchie",
+      "explication_complete": [
+        "L'un des écueils majeurs dans la rédaction administrative réside dans le maniement des formules de courtoisie et le respect de la voie hiérarchique. Une formule inadéquate constitue une entorse au protocole républicain et peut entraîner le rejet pur et simple de la requête.",
+        "La voie hiérarchique est une règle d'or dans l'administration publique au Sénégal. Tout agent de l'État doit adresser sa correspondance à son supérieur direct, qui la transmet à son tour à l'autorité compétente, sous peine de voir sa demande classée sans suite pour vice de forme.",
+        "Il convient d'établir une distinction rigoureuse entre la civilité adressée à un subalterne, à un supérieur ou à une autorité politique. Les formules de politesse doivent refléter la considération due à la fonction tout en restant strictement institutionnelles."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le respect absolu de la voie hiérarchique",
+          "contenu": "Ne jamais s'adresser directement au Ministre si l'on est professeur dans un lycée sans passer par le Proviseur et l'Inspecteur d'Académie. Omettre cette étape annule la validité administrative de la requête."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Adéquation du destinataire et de la formule finale",
+          "contenu": "On n'écrit pas 'Veuillez agréer' de la même manière à un Directeur général qu'à un subordonné. La formule finale doit reprendre exactement le titre de la fonction occupée par le destinataire."
+        }
+      ],
+      "formules": [
+        "J'ai l'honneur de porter à votre connaissance...",
+        "Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée."
+      ]
+    },
+    {
+      "titre": "3. La lettre de motivation : méthodologie et stratégie",
+      "explication_complete": [
+        "La lettre de motivation, bien que distincte de la lettre administrative par sa finalité de séduction professionnelle ou académique, requiert une rigueur formelle similaire. Elle accompagne un curriculum vitae pour candidater à un emploi, une bourse d'études ou une formation supérieure.",
+        "La stratégie argumentative repose sur la célèbre triade méthodologique : Vous, Moi, Nous. Le 'Vous' consiste à analyser les besoins et les attentes de l'organisation destinataire. Le 'Moi' met en valeur le parcours, les compétences et les acquis du candidat. Le 'Nous' démontre la synergie fructueuse entre les deux parties.",
+        "La mise en page doit être soignée, tenant strictement sur une seule page, dactylographiée avec une police professionnelle. L'argumentation doit être percutante, illustrée par des exemples précis tirés du parcours scolaire ou extrascolaire du candidat."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La structure Vous - Moi - Nous",
+          "contenu": "1. Vous : Démontrer une connaissance approfondie de l'entreprise ou de l'université visée. 2. Moi : Exposer clairement ce que vous pouvez apporter grâce à vos compétences. 3. Nous : Conclure sur l'objectif commun et solliciter un entretien."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Extrait de l'introduction d'une lettre de motivation",
+          "contenu": "Monsieur le Directeur, Actuellement élève en classe de Terminale S au Lycée Blaise Diagne de Dakar, je souhaite intégrer votre classe préparatoire. Votre établissement, reconnu pour l'excellence de son encadrement, correspond parfaitement à mes ambitions académiques."
+        }
+      ],
+      "formules": [
+        "Dans l'attente de votre réponse, je reste à votre entière disposition pour un entretien.",
+        "Je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations distinguées."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Correction des mentions d'en-tête",
+      "enonce": "Identifiez et corrigez les erreurs de forme dans l'en-tête suivant rédigé par un élève : 'Dakar, le 14 octobre 2024. Cher Monsieur l'Inspecteur, Objet : Demande de stage'.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le placement du lieu et de la date (correct en haut à droite).",
+        "Étape 2 : Repérer l'erreur dans la formule d'appel ('Cher Monsieur' est trop familier pour un inspecteur).",
+        "Étape 3 : Remplacer par la formule institutionnelle correcte 'Monsieur l'Inspecteur' ou 'Monsieur l'Inspecteur d'Académie'.",
+        "Étape 4 : Vérifier l'objet qui doit être formulé sans article superflu."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choix de la formule de politesse",
+      "enonce": "Associez chaque destinataire à sa formule finale correcte : a) Le Ministre de l'Éducation nationale ; b) Un collègue enseignant ; c) Le Directeur d'un centre de formation.",
+      "corrige_etapes": [
+        "Étape 1 : Pour le Ministre, autorité supérieure, employer le respect déférent : 'Je vous prie d'agréer, Monsieur le Ministre, l'hommage de mon respectueux dévouement'.",
+        "Étape 2 : Pour le Directeur, autorité administrative : 'Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée'.",
+        "Étape 3 : Pour un collègue, relation professionnelle équilibrée : 'Je vous prie de bien vouloir agréer, cher collègue, mes salutations distinguées'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Rédaction d'une réclamation administrative",
+      "enonce": "Rédigez l'introduction et l'objet d'une lettre adressée au Directeur de l'Office du Baccalauréat à Dakar par un candidat libre sollicitant la correction d'une erreur matérielle sur son relevé de notes de l'épreuve anticipée de français.",
+      "corrige_etapes": [
+        "Étape 1 : Inscrire les mentions réglementaires en haut à gauche et à droite (Timbre, Dakar, le...).",
+        "Étape 2 : Formuler l'objet de manière concise : 'Objet : Demande de rectification de note à l'épreuve anticipée de français'.",
+        "Étape 3 : Rédiger l'introduction en respectant la voie hiérarchique et le ton impersonnel : 'J'ai l'honneur de solliciter auprès de votre haute bienveillance la rectification d'une erreur matérielle constatée sur mon relevé de notes du Baccalauréat (session 2024, numéro de table 4589).'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Lettre de motivation pour une bourse d'études",
+      "enonce": "Dans le cadre de votre entrée dans l'enseignement supérieur, rédigez le paragraphe central ('Moi') d'une lettre de motivation pour l'obtention d'une bourse d'excellence au Sénégal, en valorisant vos résultats scolaires en classe de Terminale.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le contexte académique (cursus au Sénégal, mentions obtenues, régularité des efforts).",
+        "Étape 2 : Mettre en avant les compétences spécifiques acquises (rigueur scientifique ou littéraire, esprit d'analyse).",
+        "Étape 3 : Lier ces acquis aux exigences de la formation visée pour prouver l'adéquation du profil."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où place-t-on traditionnellement le lieu et la date dans une lettre administrative ?",
+      "options": [
+        "En haut à gauche",
+        "En haut à droite",
+        "En bas à gauche",
+        "Au centre de la page"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le lieu et la date se placent toujours en haut à droite dans la correspondance administrative et officielle."
+    },
+    {
+      "question": "Quelle est la règle d'or à respecter pour un agent de l'État qui saisit sa hiérarchie ?",
+      "options": [
+        "La voie hiérarchique",
+        "L'utilisation de la couleur rouge",
+        "L'envoi par courrier électronique uniquement",
+        "L'anonymat obligatoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La voie hiérarchique impose de transmettre sa correspondance par l'intermédiaire de ses supérieurs successifs."
+    },
+    {
+      "question": "Que signifie le 'Vous' dans la méthode de la lettre de motivation ?",
+      "options": [
+        "Parler de ses propres loisirs",
+        "Analyser et valoriser l'organisation destinataire",
+        "Critiquer les défauts de l'entreprise",
+        "S'adresser à ses parents"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 'Vous' consiste à montrer que l'on connaît l'organisme destinataire et que l'on a compris ses besoins."
+    },
+    {
+      "question": "Comment doit être rédigé l'objet d'une lettre administrative ?",
+      "options": [
+        "Sous forme d'une longue phrase complexe",
+        "Sous forme d'une question ouverte",
+        "De manière concise, commençant par un nom sans article",
+        "En vers rimés"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'objet résume la demande en une ligne, de façon nominale et directe."
+    },
+    {
+      "question": "Quelle formule finale convient le mieux pour un supérieur hiérarchique élevé ?",
+      "options": [
+        "Salut amical",
+        "Je vous prie d'agréer l'expression de mon respectueux dévouement",
+        "À plus tard",
+        "Crois en mon amitié"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le respectueux dévouement est réservé aux autorités hiérarchiques supérieures."
+    },
+    {
+      "question": "La lettre administrative doit-elle être rédigée à la première personne du singulier (je) ?",
+      "options": [
+        "Oui, toujours",
+        "Non, on privilégie l'impersonnel ou le nous de modestie",
+        "Uniquement en vers",
+        "Il est interdit d'écrire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'administration privilégie l'impersonnalité ou le 'nous' pour marquer la neutralité de la fonction."
+    }
+  ],
+  "fiche_memo": [
+    "Respecter scrupuleusement la mise en page normée de la lettre administrative (timbre, lieu, date, objet).",
+    "Toujours passer par la voie hiérarchique dans la fonction publique.",
+    "Formuler l'objet de manière concise et nominale.",
+    "Adapter la formule de politesse au rang et à la fonction du destinataire.",
+    "Appliquer la méthode Vous - Moi - Nous pour la lettre de motivation.",
+    "Bannir tout lyrisme et familiarité dans le style administratif."
+  ],
+  "lexique": [
+    {
+      "terme": "Voie hiérarchique",
+      "definition": "Obligation réglementaire de transmettre un document ou une demande en respectant l'ordre des échelons administratifs."
+    },
+    {
+      "terme": "Timbre",
+      "definition": "Mention figurant en haut à gauche d'un document administratif indiquant l'administration ou le service émetteur."
+    },
+    {
+      "terme": "Objet",
+      "definition": "Résumé synthétique du motif de la correspondance administrative."
+    },
+    {
+      "terme": "Formule d'appel",
+      "definition": "Interpellation courtoise placée au début de la lettre (ex : Monsieur le Proviseur)."
+    },
+    {
+      "terme": "Formule de politesse",
+      "definition": "Phrase de clôture codifiée exprimant le respect envers le destinataire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la correspondance administrative et de la lettre de motivation, incluant les règles normées de rédaction, le respect de la voie hiérarchique et la méthode Vous-Moi-Nous."
+}

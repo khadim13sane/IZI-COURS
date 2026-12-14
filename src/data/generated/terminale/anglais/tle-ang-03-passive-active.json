@@ -1,0 +1,256 @@
+{
+  "id": "tle-ang-03-passive-active",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Passive Voice and Active Voice",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Transformer des phrases actives en passives à tous les temps simples, continus, parfaits et modaux.",
+    "Maîtriser les structures passives personnelles et impersonnelles (reporting passives).",
+    "Appliquer la structure causative have ou get something done dans des contextes variés."
+  ],
+  "prerequis": [
+    "Conjugaison des verbes réguliers et irréguliers en anglais.",
+    "Maîtrise des temps verbaux fondamentaux (simple present, simple past, present perfect, etc.).",
+    "Distinction entre sujets, verbes et objets directs ou indirects."
+  ],
+  "sections": [
+    {
+      "titre": "1. Fundamental Rules of Passive Transformations",
+      "explication_complete": [
+        "La voix passive en anglais est utilisée lorsque l'attention est portée sur l'action elle-même ou sur le récepteur de l'action plutôt que sur celui qui l'exécute. La transformation d'une phrase active à une phrase passive obéit à des règles syntaxiques strictes qui évitent toute ambiguïté dans l'expression écrite et orale.",
+        "Le passage du régime actif au régime passif nécessite l'inversion des fonctions syntaxiques primaires : l'objet direct du verbe actif devient le sujet grammatical de la phrase passive, tandis que le sujet initial est rejeté en fin de phrase, introduit par la préposition by si sa mention est jugée nécessaire ou pertinente. Le verbe principal est quant à lui converti en un groupe verbal composé de l'auxiliaire be conjugué au temps de la phrase active, suivi du participe passé du verbe lexical."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure fondamentale de la voix passive",
+          "contenu": "Sujet passif (ancien objet) + Be (conjugué au temps actif) + Participe passé du verbe lexical + (by + Agent optionnel). Exemple : Active: 'The government builds new schools.' -> Passive: 'New schools are built (by the government).'"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode en quatre étapes pour la transformation",
+          "contenu": "1. Identifier l'objet direct de la phrase active. 2. Placer cet objet en position de sujet dans la phrase passive. 3. Déterminer le temps du verbe actif et conjuguer l'auxiliaire 'be' à ce même temps. 4. Ajouter le participe passé du verbe lexical et placer l'agent précédé de 'by' si nécessaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Verbes intransitifs et passif",
+          "contenu": "Seuls les verbes transitifs (ceux qui acceptent un objet direct) peuvent être transformés à la voix passive. Les verbes intransitifs comme 'arrive', 'fall', 'sleep' ou 'happen' n'ont pas de forme passive."
+        }
+      ],
+      "formules": [
+        "Active: S + V + O -> Passive: O + be (tense of V) + V-en + (by S)"
+      ]
+    },
+    {
+      "titre": "2. Passive Forms Across Tenses and Modals",
+      "explication_complete": [
+        "Chaque temps verbal de la voix active possède son équivalent exact à la voix passive. L'application correcte de la règle exige une maîtrise rigoureuse de la conjugaison de l'auxiliaire be à travers les modes simples, continus et parfaits.",
+        "Pour les temps continus (Present Continuous, Past Continuous), on intercale l'auxiliaire 'being' entre l'auxiliaire 'be' et le participe passé. Pour les temps parfaits (Present Perfect, Past Perfect, Future Perfect), on utilise l'auxiliaire 'been'. Enfin, pour les modaux (can, must, should, will, may), la structure conserve le modal suivi de 'be' et du participe passé."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation aux temps continus et modaux",
+          "contenu": "Present Continuous: Active: 'They are cleaning the classroom.' -> Passive: 'The classroom is being cleaned.' Modal: Active: 'Students must submit their essays.' -> Passive: 'Essays must be submitted by students.'",
+          "conclusion": "L'auxiliaire de temps ou le modal dicte la structure initiale, tandis que le participe passé reste l'élément invariant du verbe principal."
+        }
+      ],
+      "formules": [
+        "Present Continuous: is/are being + V-en",
+        "Past Continuous: was/were being + V-en",
+        "Present Perfect: has/have been + V-en",
+        "Modals: Modal + be + V-en"
+      ]
+    },
+    {
+      "titre": "3. Reporting Passives (Personal and Impersonal)",
+      "explication_complete": [
+        "Les structures passives de compte rendu ou reporting passives sont fréquemment employées dans les registres formels, journalistiques ou académiques pour rapporter des faits, des rumeurs ou des déclarations sans en attribuer la responsabilité directe à une source précise.",
+        "Il existe deux tournures principales : la tournure impersonnelle introduite par le pronom neutre 'It' (It is said that...) et la tournure personnelle où le sujet de la proposition subordonnée devient le sujet de la phrase principale au passif (He is said to...). Cette seconde structure nécessite l'utilisation d'un infinitif présent ou passé (to do / to have done)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Reporting Passives (It is said that / Subject + is said to)",
+          "contenu": "Impersonal : 'They say that the economy is growing.' -> 'It is said that the economy is growing.' / Personal : 'People believe that he stole the money.' -> 'He is believed to have stolen the money.'"
+        }
+      ]
+    },
+    {
+      "titre": "4. The Causative Structure: Have or Get Something Done",
+      "explication_complete": [
+        "La structure causative 'have or get something done' exprime le fait qu'une personne fait réaliser une action par une tierce personne, souvent un professionnel, plutôt que de l'accomplir elle-même.",
+        "Syntaxiquement, cette structure se compose du sujet, du verbe 'have' ou 'get' conjugué au temps requis, de l'objet sur lequel porte l'action, et enfin du participe passé du verbe lexical. La nuance entre 'have' et 'get' réside dans le fait que 'get' est légèrement plus informel et peut impliquer un effort ou une persuasion pour obtenir l'exécution de la tâche."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Construction de la causative",
+          "contenu": "Sujet + Have/Get (temps voulu) + Objet + Participe passé (V-en). Exemple : 'I am having my car repaired at the garage.' (Je fais réparer ma voiture au garage)."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Transformation de phrases simples à divers temps",
+      "enonce": "Transform the following active sentences into the passive voice, maintaining the original tense. 1. The fisherman catches fresh fish in Saint-Louis. 2. The Ministry of Education distributed new books yesterday. 3. Local artisans are weaving traditional kente cloths. 4. President Faye will inaugurate the new hospital next month.",
+      "corrige_etapes": [
+        "1. Fresh fish is caught by the fisherman in Saint-Louis.",
+        "2. New books were distributed by the Ministry of Education yesterday.",
+        "3. Traditional kente cloths are being woven by local artisans.",
+        "4. The new hospital will be inaugurated by President Faye next month."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Maitrise des modaux et des temps parfaits",
+      "enonce": "Rewrite these sentences in the passive voice using modal verbs and perfect tenses. 1. Citizens must protect the environment in Dakar. 2. The committee has approved the new university budget. 3. Students should submit their assignments before Friday. 4. Workers had completed the road construction before the rainy season.",
+      "corrige_etapes": [
+        "1. The environment must be protected by citizens in Dakar.",
+        "2. The new university budget has been approved by the committee.",
+        "3. Assignments should be submitted by students before Friday.",
+        "4. The road construction had been completed by workers before the rainy season."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Reporting Passives (Personal and Impersonal)",
+      "enonce": "Convert the following active sentences into both impersonal and personal passive structures. 1. Journalists report that inflation is decreasing in West Africa. 2. People expect that the national football team will win the match. 3. Experts claim that renewable energy can solve power shortages.",
+      "corrige_etapes": [
+        "1. Impersonal: It is reported that inflation is decreasing in West Africa. Personal: Inflation is reported to be decreasing in West Africa.",
+        "2. Impersonal: It is expected that the national football team will win the match. Personal: The national football team is expected to win the match.",
+        "3. Impersonal: It is claimed that renewable energy can solve power shortages. Personal: Renewable energy is claimed to be able to solve power shortages."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "The Causative Structure in Context",
+      "enonce": "Rewrite the sentences using the causative structure 'have something done' based on the contextual cues provided. 1. A mechanic repairs my father's car every month. -> My father has... 2. A tailor made a grand boubou for Aminata for Korité. -> Aminata had... 3. Technicians installed fiber optic internet at our office yesterday. -> We had...",
+      "corrige_etapes": [
+        "1. My father has his car repaired every month by a mechanic.",
+        "2. Aminata had a grand boubou made for her by a tailor for Korité.",
+        "3. We had fiber optic internet installed at our office yesterday by technicians."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct passive form of 'The teacher explains the lesson'?",
+      "options": [
+        "The lesson is explained by the teacher.",
+        "The lesson was explained by the teacher.",
+        "The lesson is being explained by the teacher.",
+        "The teacher is explained by the lesson."
+      ],
+      "correctIndex": 0,
+      "explanation": "Le verbe 'explains' est au présent simple. Le passif correspondant utilise l'auxiliaire 'is' suivi du participe passé 'explained'."
+    },
+    {
+      "question": "Transform into passive: 'They are building a new bridge.'",
+      "options": [
+        "A new bridge is built.",
+        "A new bridge is being built.",
+        "A new bridge was being built.",
+        "A new bridge has been built."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le temps actif est le present continuous ('are building'). Au passif, on utilise 'is being built'."
+    },
+    {
+      "question": "Which sentence correctly illustrates the personal reporting passive?",
+      "options": [
+        "It is said that he is rich.",
+        "He is said to be rich.",
+        "He says to be rich.",
+        "They are said he is rich."
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure personnelle du reporting passif utilise le sujet suivi de 'is said to' et d'un infinitif."
+    },
+    {
+      "question": "Choose the correct causative sentence: 'I cut my hair at the hairdresser.'",
+      "options": [
+        "I had cut my hair.",
+        "I had my hair cut.",
+        "I got cut my hair.",
+        "I have cut my hair by someone."
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure causative 'have something done' s'écrit ici 'I had my hair cut'."
+    },
+    {
+      "question": "Which verb cannot be transformed into the passive voice?",
+      "options": [
+        "Write",
+        "Happen",
+        "Take",
+        "Give"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe 'happen' est intransitif et n'accepte pas d'objet direct, condition sine qua non pour former le passif."
+    },
+    {
+      "question": "What is the passive form of the modal sentence: 'You must finish this report.'?",
+      "options": [
+        "This report must finished.",
+        "This report must be finish.",
+        "This report must be finished.",
+        "This report has to be finish."
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec les modaux, la structure passive est Modal + be + participe passé ('must be finished')."
+    }
+  ],
+  "fiche_memo": [
+    "La voix passive déplace l'objet actif au rang de sujet passif.",
+    "L'auxiliaire 'be' se conjugue toujours au temps exact du verbe de la phrase active.",
+    "Le verbe lexical est systématiquement transformé en participe passé (V-en).",
+    "L'agent initial est introduit par la préposition 'by' si sa mention est nécessaire.",
+    "Les verbes intransitifs ne possèdent pas de forme passive.",
+    "La structure causative 'have/get something done' exprime une action réalisée par un tiers pour le compte du sujet."
+  ],
+  "lexique": [
+    {
+      "terme": "Active Voice",
+      "definition": "Voie active, structure syntaxique où le sujet effectue l'action exprimée par le verbe."
+    },
+    {
+      "terme": "Passive Voice",
+      "definition": "Voie passive, structure syntaxique où le sujet subit l'action exprimée par le verbe."
+    },
+    {
+      "terme": "Agent",
+      "definition": "Auteur de l'action dans une phrase passive, généralement introduit par la préposition 'by'."
+    },
+    {
+      "terme": "Causative Structure",
+      "definition": "Tournure grammaticale exprimant le fait de faire exécuter une tâche par une autre personne."
+    },
+    {
+      "terme": "Reporting Passive",
+      "definition": "Structure passive utilisée pour rapporter des déclarations ou des faits de manière objective et impersonnelle."
+    },
+    {
+      "terme": "Transitive Verb",
+      "definition": "Verbe qui nécessite un objet direct pour compléter son sens, indispensable pour la mise au passif."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des transformations de la voix active à la voix passive à travers tous les temps et modaux, des structures de reporting passives et de la tournure causative."
+}

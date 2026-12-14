@@ -1,0 +1,237 @@
+{
+  "id": "tle-svt-29-heredite-humaine",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 29,
+  "titre_chapitre": "Hérédité chez l’espèce humaine",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Determiner sur un arbre genealogique si un allele morbide est recessif ou dominant.",
+    "Distinguer une transmission autosomique d'une transmission liee au chromosome X ou Y.",
+    "Calculer la probabilite qu'un couple ait un enfant atteint dans le cadre du conseil genetique."
+  ],
+  "prerequis": [
+    "Notions de base de la genetique mendelienne et des lois de la segregation.",
+    "Structure des chromosomes et caryotype humain normal et anormal.",
+    "Notions de phenotype, de genotype, d'allele dominant et d'allele recessif."
+  ],
+  "sections": [
+    {
+      "titre": "1. Methode d'analyse d'un arbre genealogique ou pedigree",
+      "explication_complete": [
+        "L'etude de l'heredite chez l'espece humaine ne peut pas faire l'objet de croisements diriges comme chez les organismes modeles. L'geneticien utilise donc l'arbre genealogique, appele aussi pedigree, qui retrace l'historique d'une caracteristique ou d'une affection particuliere au sein d'une ou plusieurs familles sur plusieurs generations.",
+        "L'analyse rigoureuse d'un pedigree repose sur l'application de methodes logiques permettant de repondre a deux questions fondamentales : l'allele responsable du caractere est-il dominant ou recessif ? Le gene supportant cet allele est-il situe sur un autosome ou sur un chromosome sexuel (gonosome) ?",
+        "Pour mener a bien cette analyse, il convient d'observer les caracteristiques de transmission du phenotype affecte d'une generation a l'autre en tenant compte des regles strictes de la transmission hereditaire classique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Criteres de dominance et de recessivite",
+          "contenu": "Un allele est dit recessif si un individu heterozygote ne manifeste pas le phenotype morbide. Par consequent, deux parents sains (phenotype normal) peuvent avoir un enfant atteint. Un allele est dit dominant si l'heterozygote manifeste le phenotype. Dans ce cas, tout individu atteint possede au moins un parent atteint."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Demarche pour identifier la localisation chromosomique",
+          "contenu": "1. Rechercher si le caractere saute des generations (indice fort de recessivite). 2. Verifier si les filles atteintes ont necessairement un pere atteint (indice d'une maladie liee au chromosome X dominant) ou si les meres atteintes ont tous leurs fils atteints (X recessif). 3. Verifier si seuls les hommes sont atteints et si le caractere est transmis de pere en fils (indice d'une maladie liee au chromosome Y). 4. En l'absence de biais lie au sexe, privilegier l'hypothese autosomique."
+        }
+      ],
+      "formules": [
+        "P(A|B) = \\frac{P(A \\cap B)}{P(B)}"
+      ]
+    },
+    {
+      "titre": "2. Distinction entre transmission autosomique et gonosomique",
+      "explication_complete": [
+        "La transmission autosomique concerne les genes portes par les paires de chromosomes non sexuels (les autosomes 1 a 22 chez l'humain). Les frequences d'atteinte des individus sont generalement independantes du sexe, sauf si le caractere presente une penetrance liee au sexe.",
+        "La transmission gonosomique, ou liee au sexe, concerne les genes portes par les chromosomes $X$ ou $Y$. Le chromosome $X$ etant grand et portant de nombreux genes non liees a la sexualite, les anomalies liees a l'chromosome $X$ presentent des profils de transmission particuliers dus a l'hemizygotie chez l'homme ($XY$) et a la compensation de dosage chez la femme ($XX$).",
+        "L'examen statistique de la repartition des phenotypes selon le sexe dans le pedigree est l'outil cle pour trancher entre ces differentes modalites de transmission."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Cas particulier du chromosome Y",
+          "contenu": "Les genes portes exclusivement par le chromosome Y ne se transmettent que de pere en fils. Toutes les filles d'un homme atteint seront indemnes, et tous ses fils seront atteints. Ce mode de transmission, appele holandrique, est extremement rare."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Etude de l'hemophilie A",
+          "contenu": "L'hemophilie A est une maladie de la coagulation due a un deficit en facteur VIII. Elle est determinee par un allele recessif porteur sur le chromosome X ($X^h$). Une femme de genotype $X^H X^h$ est saine mais porteur saine. Un homme de genotype $X^h Y$ est malade. Leurs fils ont 50% de chance d'etre malades et leurs filles 50% d'etre porteuses saines.",
+          "conclusion": "La transmission est gonosomique recessive liee au chromosome X."
+        }
+      ],
+      "formules": [
+        "X^H : \\text{allele normal}, \\quad X^h : \\text{allele morbide}"
+      ]
+    },
+    {
+      "titre": "3. Application au conseil genetique et calculs de probabilites",
+      "explication_complete": [
+        "Le conseil genetique est une demarche medicale et scientifique destinee a informer les familles sur le risque de transmettre une affection hereditaire grave, telle que la drepanocytose ou l'hemophilie, tres repandues en Afrique de l'Ouest.",
+        "A partir de l'etude d'un arbre genealogique et des tests biologiques complementaires (electrophorese de l'hemoglobine pour la drepanocytose), le geneticien determine les genotypes probables des ascendants et calcule la probabilite mathematique pour un couple donne de donner naissance a un enfant atteint.",
+        "Ces calculs font appel aux lois des probabilites conditionnelles et des evenements independants, constituant un outil fondamental pour la prevention medicale."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de probabilite d'un enfant atteint",
+          "contenu": "1. Determiner les genotypes exacts ou probabilistes des parents d'apres le pedigree. 2. Construire un echiquier de croisement (grille de Punnett) pour identifier toutes les combinaisons gametiques possibles. 3. Calculer la probabilite globale en multipliant la probabilite que les parents soient porteurs par la probabilite de transmission de la tare a la descendance."
+        }
+      ],
+      "formules": [
+        "P(\\text{Enfant malade}) = P(\\text{Parent 1 porteur}) \\times P(\\text{Parent 2 porteur}) \\times P(\\text{Transmission de l'allele malade})"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'un pedigree de drepanocytose a Dakar",
+      "enonce": "Dans une famille dakaroise, un couple sain a un enfant atteint de drepanocytose (maladie autosomique recessive due a l'allele $s$, l'allele normal etant $S$). Sachant que les grands-parents des deux cotes ne manifestaient pas la maladie, determinez le genotype des parents et la probabilite pour ce couple d'avoir un second enfant atteint.",
+      "corrige_etapes": [
+        "Etape 1 : La maladie est autosomique recessive. L'enfant atteint a pour genotype $ss$.",
+        "Etape 2 : L'enfant a recu un allele $s$ de son pere et un allele $s$ de sa mere. Les parents etant sains, ils possedent necessairement le genotype $Ss$. Ce sont des porteurs sains.",
+        "Etape 3 : Realisons l'echiquier de croisement pour le couple $Ss \\times Ss$. Les gametes sont $S$ ($1/2$) et $s$ ($1/2$) pour chaque parent.",
+        "Etape 4 : La probabilite d'obtenir un enfant atteint $ss$ est de $1/4$ soit $25\\%$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Transmission d'une anomalie liee au chromosome X a Saint-Louis",
+      "enonce": "Un arbre genealogique etabli a Saint-Louis montre une myopathie de Duchenne (maladie recessive liee a l'X). Une femme saine dont le frere est atteint consulte. Quel est le risque pour qu'elle soit porteuse saine et qu'elle transmette la maladie a son futur fils ?",
+      "corrige_etapes": [
+        "Etape 1 : Le frere atteint a pour genotype $X^m Y$. Il a recu son chromosome $X^m$ de sa mere.",
+        "Etape 2 : La mere est donc necessairement porteuse saine de genotype $X^M X^m$.",
+        "Etape 3 : La cliente de la consultation est une femme saine issue de cette mere. Elle a une chance sur deux d'avoir herite du chromosome sain $X^M$ et une chance sur deux d'avoir herite du chromosome morbide $X^m$. Sa probabilite d'etre porteuse est donc de $1/2$.",
+        "Etape 4 : Si elle est porteuse ($X^M X^m$), la probabilite d'avoir un fils atteint ($X^m Y$) avec un homme sain ($X^M Y$) est de $1/2$. Le risque global est donc $1/2 \\times 1/2 = 1/4$ ($25\\%$)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Conseil genetique et evaluation du risque global",
+      "enonce": "Un homme dont la sœur est decedee d'une maladie monogenique rare souhaite savoir s'il est porteur. La maladie est autosomique recessive. Ses parents sont indemnes. Il epouse une femme saine sans antecedents familiaux connus dans sa propre famille. Calculez la probabilite que leur premier enfant soit atteint.",
+      "corrige_etapes": [
+        "Etape 1 : Les parents du consultant sont sains et ont eu un enfant atteint ($aa$), ils sont donc tous deux heterozygotes $Aa$.",
+        "Etape 2 : Le consultant est sain. Parmi les enfants sains d'un couple $Aa \\times Aa$ (qui ont statistiquement $1/4$ de AA, $1/2$ de Aa et $1/4$ de aa), la repartition des survivants sains est de $1/3$ de $AA$ et $2/3$ de $Aa$. La probabilite que le consultant soit porteur $Aa$ est donc de $2/3$.",
+        "Etape 3 : L'epouse est saine sans antecedents. Dans la population generale, la frequence des porteurs pour cette maladie rare estnegligeable, mais posons que le risque est faible ou nul sauf indication contraire. Supposons la femme saine homozygote $AA$.",
+        "Etape 4 : Probabilite de l'enfant atteint = $P(\\text{pere porteur}) \\times P(\\text{mere porteuse}) \\times 1/4 = (2/3) \\times 0 \\times (1/4) = 0$ (si l'epouse n'est pas porteuse)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le mode de transmission d'un caractere lorsque deux parents sains ont un enfant atteint ?",
+      "options": [
+        "Autosomique dominant",
+        "Autosomique recessif",
+        "Lie a l'Y",
+        "Lie a l'X dominant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Des parents sains qui ont un enfant atteint portent necessairement l'allele a l'etat heteresygote, ce qui caracterise un allele recessif."
+    },
+    {
+      "question": "Dans une maladie liee au chromosome X recessif, un homme atteint recoit son allele morbide de :",
+      "options": [
+        "Son pere uniquement",
+        "Sa mere uniquement",
+        "De l'un ou l'autre des parents",
+        "De ses grands-parents paternels"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'homme possede un seul chromosome X qu'il recoit obligatoirement de sa mere."
+    },
+    {
+      "question": "Quelle est la caracteristique principale d'une transmission dominante liee au chromosome X sur un pedigree ?",
+      "options": [
+        "Seuls les garcons sont malades",
+        "Un pere atteint transmet obligatoirement la maladie a toutes ses filles",
+        "Les meres atteintes ont uniquement des fils sains",
+        "Il y a un saut de generation systematique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pere atteint transmet son unique chromosome X marque a toutes ses filles."
+    },
+    {
+      "question": "Que traduit la presence d'un caractere transmis exclusivement de pere en fils dans un pedigree ?",
+      "options": [
+        "Une maladie autosomique",
+        "Une maladie liee au chromosome X",
+        "Une maladie liee au chromosome Y",
+        "Une mutation mitochondriale"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le chromosome Y etant exclusif aux hommes, la transmission de pere en fils temoigne d'une heredite holandrique."
+    },
+    {
+      "question": "Quelle methode biologique permet de confirmer le statut de porteur sain de la drepanocytose au Senegal ?",
+      "options": [
+        "L'electrophorese de l'hemoglobine",
+        "La radiographie pulmonaire",
+        "L'echographie cardiaque",
+        "La numeration formule sanguine simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'electrophorese de l'hemoglobine separe les hemoglobines A et S et permet d'identifier les heterozytes AS."
+    },
+    {
+      "question": "Si deux parents porteurs sains d'une affection autosomique recessive ont deja trois enfants sains, quel est le risque pour le quatrieme enfant d'etre malade ?",
+      "options": [
+        "0 pour cent",
+        "25 pour cent",
+        "50 pour cent",
+        "100 pour cent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les evenements de fecondation sont independants. Le risque demeure a 25 pour cent a chaque grossesse."
+    }
+  ],
+  "fiche_memo": [
+    "Un arbre genealogique (pedigree) permet de suivre la transmission d'un caractere hereditaire dans une famille.",
+    "Allele recessif : se manifeste uniquement a l'etat homozygote ; saute des generations.",
+    "Allele dominant : se manifeste chez l'heterozygote et l'homozygote ; pas de saut de generation.",
+    "Heredite autosomique : touche les hommes et les femmes dans des proportions similaires.",
+    "Heredite liee a l'X recessive : touche principalement les garcons; les filles atteintes ont un pere atteint.",
+    "Conseil genetique : evalue les risques de recurrence d'une maladie par le calcul des probabilites mendeliennes."
+  ],
+  "lexique": [
+    {
+      "terme": "Arbre genealogique",
+      "definition": "Representation schematique des liens de parente et de la transmission de caracteres au sein d'une famille sur plusieurs generations."
+    },
+    {
+      "terme": "Autosome",
+      "definition": "Chromosome non sexuel, identique chez les males et les femelles d'une meme espece."
+    },
+    {
+      "terme": "Gonosome",
+      "definition": "Chromosome sexuel (X ou Y chez l'espece humaine) determinant le sexe biologique."
+    },
+    {
+      "terme": "Hemizygotie",
+      "definition": "Etat d'un organisme qui ne possede qu'un seul exemplaire d'un chromosome ou d'un segment chromosomique pour un gene donne (cas du chromosome X chez l'homme)."
+    },
+    {
+      "terme": "Porteur sain",
+      "definition": "Individu heterozygote possedant un allele morbide recessif sans exprimer la maladie."
+    },
+    {
+      "terme": "Conseil genetique",
+      "definition": "Demarche medicale consistant a informer une famille sur les risques de transmission d'une affection genetique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de l'heredite humaine basee sur l'analyse des arbres genealogiques, la distinction des modes de transmission autosomiques et gonosomiques, et l'application au conseil genetique."
+}

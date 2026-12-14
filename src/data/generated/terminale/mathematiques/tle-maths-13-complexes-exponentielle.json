@@ -1,0 +1,265 @@
+{
+  "id": "tle-maths-13-complexes-exponentielle",
+  "niveau": "terminale",
+  "serie": "S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Nombres complexes (2) : argument et forme exponentielle",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Passer de la forme algebrique z = a + ib a la forme trigonometrique et exponentielle r e^{i theta}",
+    "Utiliser les proprietes algebriques de l'argument (produit, quotient, puissance)",
+    "Appliquer les formules de Moivre et d'Euler pour la resolution de problemes de trigonometrie et la linearisation"
+  ],
+  "prerequis": [
+    "Notion de nombre complexe et forme algebrique",
+    "Module d'un nombre complexe et conjugaison",
+    "Trigonometrie circulaire de base et cercle trigonometrique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Argument d'un nombre complexe non nul",
+      "explication_complete": [
+        "Soit $z$ un nombre complexe non nul d'affixe $M$ dans le plan complexe rapporte a un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. Le module de $z$, note $r = |z|$, represente la distance $OM$. Si $z$ est non nul, le point $M$ est distinct de l'origine $O$, et il est possible de definir l'angle oriente entre le vecteur unitaire de l'axe reel $\\vec{u}$ et le vecteur $\\vec{OM}$.",
+        "On appelle argument de $z$, note $\\arg(z)$, toute mesure en radians de l'angle oriente $(\\vec{u}, \\vec{OM})$. Cet argument n'est pas unique : il est defini modulo $2\\pi$. Ainsi, si $\\theta$ est un argument de $z$, l'ensemble des arguments de $z$ est l'ensemble des reels de la forme $\\theta + 2k\\pi$ ou $k \\in \\mathbb{Z}$. On ecrit $\\arg(z) \\equiv \\theta \\ [2\\pi]$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Argument d'un nombre complexe non nul",
+          "contenu": "Soit $z = a + ib$ un nombre complexe non nul de module $r$. Un argument $\\theta$ de $z$ verifie les relations :\n$$\\cos(\\theta) = \\frac{a}{r} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{b}{r}$$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Determination de l'argument d'un nombre complexe",
+          "contenu": "Determinons le module et un argument du nombre complexe $z_1 = 1 + i\\sqrt{3}$.\n1. Module : $|z_1| = \\sqrt{1^2 + (\\sqrt{3})^2} = \\sqrt{1 + 3} = \\sqrt{4} = 2$.\n2. Argument : si $\\theta$ est un argument de $z_1$, alors $\\cos(\\theta) = \\frac{1}{2}$ et $\\sin(\\theta) = \\frac{\\sqrt{3}}{2}$.\nOn en deduit que $\\theta \\equiv \\frac{\\pi}{3} \\ [2\\pi]$."
+        }
+      ],
+      "formules": [
+        "\\cos(\\theta) = \\frac{a}{|z|}",
+        "\\sin(\\theta) = \\frac{b}{|z|}",
+        "\\arg(z) \\equiv \\theta \\ [2\\pi]"
+      ]
+    },
+    {
+      "titre": "2. Formes trigonométrique et exponentielle",
+      "explication_complete": [
+        "Tout nombre complexe non nul $z$ peut s'ecrire sous sa forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ ou $r = |z|$ est le module et $\\theta = \\arg(z)$ est un argument. Cette ecriture met en evidence les coordonnees polaires du point image de $z$ dans le plan complexe.",
+        "Par definition, pour tout nombre reel $\\theta$, on pose $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$. Cette notation, due a Leonhard Euler, permet d'introduire la forme exponentielle d'un nombre complexe non nul : $z = r e^{i\\theta}$. Les proprietes de calcul sur cette forme sont identiques a celles des fonctions exponentielles reelles habituelles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Forme exponentielle et proprietes",
+          "contenu": "Soit $z = r e^{i\\theta}$ et $z' = r' e^{i\\theta'}$ deux nombres complexes non nuls.\n- $zz' = rr' e^{i(\\theta + \\theta')}$\n- $\\frac{1}{z} = \\frac{1}{r} e^{-i\\theta}$\n- $\\left(\\frac{z}{z'}\\right) = \\frac{r}{r'} e^{i(\\theta - \\theta')}$\n- $\\bar{z} = r e^{-i\\theta}$\n- $z^n = r^n e^{in\\theta}$ pour tout entier $n \\in \\mathbb{Z}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Passage de la forme algébrique à la forme exponentielle",
+          "contenu": "Pour ecrire $z = a + ib$ sous forme exponentielle :\n1. Calculer le module $r = \\sqrt{a^2 + b^2}$.\n2. Mettre $r$ en facteur : $z = r\\left(\\frac{a}{r} + i\\frac{b}{r}\\right)$.\n3. Identifier l'angle $\\theta$ sur le cercle trigonometrique verifiant $\\cos(\\theta) = \\frac{a}{r}$ et $\\sin(\\theta) = \\frac{b}{r}$.\n4. Conclure par $z = r e^{i\\theta}$."
+        }
+      ],
+      "formules": [
+        "z = r(\\cos(\\theta) + i\\sin(\\theta))",
+        "e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)",
+        "z = r e^{i\\theta}"
+      ]
+    },
+    {
+      "titre": "3. Formules de Moivre et d'Euler",
+      "explication_complete": [
+        "Les formules de Moivre et d'Euler constituent des ponts puissants entre l'analyse complexe et la trigonometrie classique. Elles facilitent grandement le calcul de puissances de nombres complexes ainsi que la linearisation de polynomes trigonometriques.",
+        "La formule de Moivre s'obtient directement par application iterative de la propriete multiplicative de la forme exponentielle. Les formules d'Euler permettent d'exprimer $\\cos(\\theta)$ et $\\sin(\\theta)$ a l'aide des exponentielles complexes pures."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule de Moivre",
+          "contenu": "Pour tout nombre reel $\\theta$ et pour tout entier relatif $n$, on a :\n$$(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta) \\quad \\text{soit} \\quad (e^{i\\theta})^n = e^{in\\theta}$$"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Formules d'Euler",
+          "contenu": "Pour tout nombre reel $\\theta$, on a :\n$$\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Linéarisation de $\\cos^2(\\theta)$",
+          "contenu": "Linearisons $\\cos^2(\\theta)$ a l'aide des formules d'Euler.\n$\\cos^2(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^2 = \\frac{1}{4} (e^{i2\\theta} + 2 + e^{-i2\\theta}) = \\frac{1}{4} (e^{i2\\theta} + e^{-i2\\theta}) + \\frac{1}{2} = \\frac{2\\cos(2\\theta)}{4} + \\frac{1}{2} = \\frac{1}{2}\\cos(2\\theta) + \\frac{1}{2}$."
+        }
+      ],
+      "formules": [
+        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
+        "\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
+        "\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Passage aux formes trigonométrique et exponentielle",
+      "enonce": "Dans une entreprise agroalimentaire a Dakar, on etudie des signaux electriques representes par des nombres complexes. Soit $z_1 = -1 + i$ et $z_2 = -\\sqrt{3} - i$. Determiner le module, un argument, la forme trigonometrique et la forme exponentielle de $z_1$ et de $z_2$.",
+      "corrige_etapes": [
+        "Pour $z_1 = -1 + i$ : Module $r_1 = \\sqrt{(-1)^1 + 1^2} = \\sqrt{2}$.",
+        "On factorise par $\\sqrt{2}$ : $z_1 = \\sqrt{2}\\left(-\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
+        "L'argument $\\theta_1$ verifie $\\cos(\\theta_1) = -\\frac{\\sqrt{2}}{2}$ et $\\sin(\\theta_1) = \\frac{\\sqrt{2}}{2}$, soit $\\theta_1 \\equiv \\frac{3\\pi}{4} \\ [2\\pi]$.",
+        "Forme exponentielle de $z_1$ : $z_1 = \\sqrt{2} e^{i\\frac{3\\pi}{4}}$.",
+        "Pour $z_2 = -\\sqrt{3} - i$ : Module $r_2 = \\sqrt{(-\\sqrt{3})^2 + (-1)^2} = \\sqrt{3 + 1} = 2$.",
+        "On factorise par $2$ : $z_2 = 2\\left(-\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}\\right)$.",
+        "L'argument $\\theta_2$ verifie $\\cos(\\theta_2) = -\\frac{\\sqrt{3}}{2}$ et $\\sin(\\theta_2) = -\\frac{1}{2}$, soit $\\theta_2 \\equiv -\\frac{5\\pi}{6} \\ [2\\pi]$.",
+        "Forme exponentielle de $z_2$ : $z_2 = 2 e^{-i\\frac{5\\pi}{6}}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul de quotient et de puissance",
+      "enonce": "Soit les nombres complexes $a = 2 e^{i\\frac{\\pi}{3}}$ et $b = \\sqrt{2} e^{i\\frac{\\pi}{4}}$. Calculer sous forme exponentielle le produit $ab$, le quotient $\\frac{a}{b}$, ainsi que $a^6$.",
+      "corrige_etapes": [
+        "Calcul du produit : $ab = (2 \\times \\sqrt{2}) e^{i(\\frac{\\pi}{3} + \\frac{\\pi}{4})} = 2\\sqrt{2} e^{i\\frac{7\\pi}{12}}$ en mettant au meme denominateur.",
+        "Calcul du quotient : $\\frac{a}{b} = \\frac{2}{\\sqrt{2}} e^{i(\\frac{\\pi}{3} - \\frac{\\pi}{4})} = \\sqrt{2} e^{i\\frac{\\pi}{12}}$.",
+        "Calcul de la puissance : $a^6 = (2 e^{i\\frac{\\pi}{3}})^6 = 2^6 e^{i 6 \\times \\frac{\\pi}{3}} = 64 e^{i 2\\pi}$.",
+        "Puisque $e^{i2\\pi} = 1$, on obtient $a^6 = 64$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Linéarisation trigonométrique",
+      "enonce": "Dans le cadre d'etudes de propagation d'ondes hertziennes a Thies, on souhaite lineariser l'expression $f(\\theta) = \\cos^3(\\theta)\\sin(\\theta)$. Utiliser les formules d'Euler pour exprimer $f(\\theta)$ en fonction de sinus multiples.",
+      "corrige_etapes": [
+        "Rappel des formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
+        "On exprime le produit : $f(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^3 \\times \\left(\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}\\right)$.",
+        "Developpement du numerateur : $\\frac{1}{8 \\times 2i} (e^{i3\\theta} + 3e^{i\\theta} + 3e^{-i\\theta} + e^{-i3\\theta})(e^{i\\theta} - e^{-i\\theta})$.",
+        "On developpe le produit des parentheses : $(e^{i4\\theta} - e^{i2\\theta} + 3e^{i2\\theta} - 3 + 3 - 3e^{-i2\\theta} + e^{-i2\\theta} - e^{-i4\\theta}) = e^{i4\\theta} - e^{-i4\\theta} + 2(e^{i2\\theta} - e^{-i2\\theta})$.",
+        "En regroupant avec les sinus d'Euler : $f(\\theta) = \\frac{1}{16i} [2i\\sin(4\\theta) + 4i\\sin(2\\theta)] = \\frac{1}{8}\\sin(4\\theta) + \\frac{1}{4}\\sin(2\\theta)$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Application géométrique et calculs complexes au Baccalauréat",
+      "enonce": "Le plan complexe est muni d'un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. On considere les points $A$, $B$ et $C$ d'affixes respectives $z_A = 2i$, $z_B = -\\sqrt{3} + i$ et $z_C = \\sqrt{3} + i$. \n1. Ecrire $z_A$, $z_B$ et $z_C$ sous forme exponentielle.\n2. Placer les points sur un schema etinterpreter la nature du triangle $ABC$.\n3. Calculer le rapport $\\frac{z_C - z_A}{z_B - z_A}$ et en deduire la nature precise du triangle $ABC$.",
+      "corrige_etapes": [
+        "1. Formes exponentielles : \n- Pour $z_A = 2i$ : module $2$, argument $\\frac{\\pi}{2}$, donc $z_A = 2 e^{i\\frac{\\pi}{2}}$.\n- Pour $z_B = -\\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{5\\pi}{6}$, donc $z_B = 2 e^{i\\frac{5\\pi}{6}}$.\n- Pour $z_C = \\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{\\pi}{6}$, donc $z_C = 2 e^{i\\frac{\\pi}{6}}$.",
+        "2. Schema : les trois points ont pour module 2, ils appartiennent au cercle de centre $O$ et de rayon 2.",
+        "3. Calcul du rapport : $z_C - z_A = \\sqrt{3} + i - 2i = \\sqrt{3} - i$.\n$z_B - z_A = -\\sqrt{3} + i - 2i = -\\sqrt{3} - i$.\nLe rapport $\\frac{\\sqrt{3} - i}{-\\sqrt{3} - i} = \\frac{2 e^{-i\\frac{\\pi}{6}}}{2 e^{-i\\frac{5\\pi}{6}}} = e^{i(\\frac{-\\pi}{6} - (-\\frac{5\\pi}{6}))} = e^{i\\frac{2\\pi}{3}}$.",
+        "Conclusion : Le module du rapport vaut 1 donc $AC = AB$, et l'argument vaut $\\frac{2\\pi}{3}$ donc le triangle $ABC$ est equilateral."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema du plan complexe montrant le cercle de centre O et de rayon 2, avec les points A(2i), B(-\\sqrt{3}+i) et C(\\sqrt{3}+i) formant un triangle equilateral inscrit."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'argument principal du nombre complexe $z = -1$ ?",
+      "options": [
+        "0",
+        "\\frac{\\pi}{2}",
+        "\\pi",
+        "-\\frac{\\pi}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le nombre $-1$ est sur l'axe reel negatif, son image a pour abscisse $-1$ et ordonnee $0$, son argument principal est donc $\\pi$."
+    },
+    {
+      "question": "Si $z_1 = r_1 e^{i\\theta_1}$ et $z_2 = r_2 e^{i\\theta_2}$, que vaut l'argument du produit $z_1 z_2$ ?",
+      "options": [
+        "\\theta_1 \\times \\theta_2",
+        "\\theta_1 + \\theta_2",
+        "\\theta_1 - \\theta_2",
+        "\\frac{\\theta_1}{\\theta_2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par les proprietes de la fonction exponentielle, $z_1 z_2 = r_1 r_2 e^{i(\\theta_1 + \\theta_2)}$, l'argument est donc la somme des arguments."
+    },
+    {
+      "question": "Que vaut la quantite $e^{i\\pi}$ selon la formule d'Euler ?",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "correctIndex": 2,
+      "explanation": "$e^{i\\pi} = \\cos(\\pi) + i\\sin(\\pi) = -1 + i(0) = -1$, ce qui constitue l'identite d'Euler celebre."
+    },
+    {
+      "question": "Quelle est la formule de Moivre correcte pour tout entier $n$ ?",
+      "options": [
+        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
+        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta^n) + i\\sin(\\theta^n)",
+        "(\\cos(\\theta) + i\\sin(\\theta))^n = n\\cos(\\theta) + in\\sin(\\theta)",
+        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta) - i\\sin(n\\theta)"
+      ],
+      "correctIndex": 0,
+      "explanation": "La formule de Moivre indique que la puissance $n$-ieme d'un nombre complexe de module 1 eleve son argument en le multipliant par $n$."
+    },
+    {
+      "question": "Comment s'exprime $\\cos(\\theta)$ a l'aide des exponentielles complexes (formule d'Euler) ?",
+      "options": [
+        "\\frac{e^{i\\theta} - e^{-i\\theta}}{2}",
+        "\\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
+        "\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}",
+        "e^{i\\theta} + e^{-i\\theta}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par definition, $\\cos(\\theta)$ est la partie reelle de $e^{i\\theta}$, soit la demi-somme de $e^{i\\theta}$ et $e^{-i\\theta}$."
+    },
+    {
+      "question": "Quel est le module du nombre complexe $z = 3 e^{-i\\frac{\\pi}{4}}$ ?",
+      "options": [
+        "-3",
+        "\\frac{\\pi}{4}",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans l'ecriture exponentielle $r e^{i\\theta}$, le nombre reel positif $r$ represente directement le module, donc ici $r = 3$."
+    }
+  ],
+  "fiche_memo": [
+    "Forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ avec $r > 0$.",
+    "Forme exponentielle : $z = r e^{i\\theta}$ ou $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$.",
+    "Produit et quotient : $\\arg(z_1 z_2) \\equiv \\arg(z_1) + \\arg(z_2) \\ [2\\pi]$ et $\\arg\\left(\\frac{z_1}{z_2}\\right) \\equiv \\arg(z_1) - \\arg(z_2) \\ [2\\pi]$.",
+    "Forme de Moivre : $(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+    "Formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
+    "Conjugue et exponentielle : $\\bar{z} = r e^{-i\\theta}$ et $|z|^2 = z\\bar{z}$."
+  ],
+  "lexique": [
+    {
+      "terme": "Argument",
+      "definition": "Mesure en radians de l'angle oriente entre le vecteur unitaire reel et le vecteur image d'un nombre complexe non nul."
+    },
+    {
+      "terme": "Forme exponentielle",
+      "definition": "Ecriture d'un nombre complexe non nul sous la forme $r e^{i\\theta}$ ou $r$ est le module et $\\theta$ l'argument."
+    },
+    {
+      "terme": "Formule de Moivre",
+      "definition": "Relation liant les puissances entieres d'un nombre complexe de module 1 a la multiplication de son argument."
+    },
+    {
+      "terme": "Formules d'Euler",
+      "definition": "Identites exprimant les fonctions trigonometriques $\\cos$ et $\\sin$ a l'aide d'exponentielles imaginaires pures."
+    },
+    {
+      "terme": "Linearisation",
+      "definition": "Operation trigonometrique consistant a transformer un produit de puissances de $\\cos$ et $\\sin$ en une somme de sinus ou cosinus d'arcs multiples."
+    },
+    {
+      "terme": "Module",
+      "definition": "Distance séparant l'origine du plan complexe du point image associe au nombre complexe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Analyse et Geometrie",
+  "resume_court": "Approfondissement des nombres complexes : etude detaillee de l'argument, de la forme exponentielle, et application des formules de Moivre et d'Euler pour la resolution d'exercices et la linearisation."
+}

@@ -1,0 +1,217 @@
+{
+  "id": "tle-fr-02-poesie-oeuvres",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Esthétique des genres : la poésie (française et africaine)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Maîtriser les outils d’analyse poétique (vers, rimes, rythme, sonorités, images)",
+    "Comparer la tradition poétique française et africaine",
+    "Relier forme poétique et portée lyrique, sacrée ou politique"
+  ],
+  "prerequis": [
+    "Notions de versification classique (alexandrin, césure, rimes)",
+    "Connaissance générale du mouvement romantique et de la Négritude",
+    "Capacité à rédiger un commentaire composé littéraire"
+  ],
+  "sections": [
+    {
+      "titre": "1. Formes, rythmes et sonorités du poème",
+      "explication_complete": [
+        "La poésie se distingue de la prose par sa mise en forme particulière, le vers, et par l'exploitation intensive des ressources sonores et rythmiques de la langue. L'analyse poétique commence par l'étude de la versification, qui englobe le décompte des syllabes, la nature des rimes et la disposition des strophes.",
+        "Le rythme poétique naît de la tension entre la structure métrique et la syntaxe. La césure dans l'alexandrin, par exemple, divise le vers en deux hémistiches. L'enjambement, le rejet et le contre-rejet brisent la monotonie du mètre régulier pour créer des effets de surprise ou insister sur une idée.",
+        "Les sonorités jouent un rôle fondamental dans la création du sens poétique. L'allitération (répétition de consonnes) et l'assonance (répétition de voyelles) agissent comme une musique sous-jacente qui renforce la charge émotionnelle ou évocatrice du texte."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le décompte des syllabes en français",
+          "contenu": "Le 'e' muet (ou caduc) se prononce s'il est suivi d'une consonne, mais s'élide (ne se prononce pas) s'il est suivi d'une voyelle ou s'il se trouve en fin de vers."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser le rythme d'un poème",
+          "contenu": "Repérez d'abord la coupe principale (la césure pour l'alexandrin). Ensuite, observez les rejets et enjambements pour voir comment la phrase s'affranchit ou respecte la structure métrique. Enfin, étudiez les coupes secondaires qui rythment l'hémistiche."
+        }
+      ],
+      "formules": [
+        "Alexandrin = 12 syllabes (généralement coupé en 6/6)",
+        "Décasyllabe = 10 syllabes (généralement coupé en 4/6 ou 5/5)",
+        "Rimes plates (AABB), croisées (ABAB), embrassées (ABBA)"
+      ]
+    },
+    {
+      "titre": "2. Poésie de l’oralité et de la résistance",
+      "explication_complete": [
+        "La poésie africaine de langue française, particulièrement incarnée par le mouvement de la Négritude, opère une révolution esthétique en renouant avec les traditions de l'oralité. Contrairement à une poésie française parfois jugée trop académique ou intellectualisée, la poésie de Léopold Sédar Senghor ou de David Diop fait entendre le rythme du tam-tam et le souffle de la parole proférée.",
+        "Cette poésie est indissociable de la résistance politique et culturelle face à l'assimilation coloniale. Elle utilise le verbe non seulement comme un instrument de beauté, mais comme une arme de combat pour réhabiliter la dignité de l'homme noir, chanter la beauté de la terre natale et dénoncer l'oppression.",
+        "Les figures de l'analogie, telles que la métaphore filée et la synesthésie, y occupent une place centrale. Elles permettent de tisser des liens étroits entre l'homme, la nature et le cosmos, caractéristique majeure de la vision du monde traditionnelle africaine."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse du rythme incantatoire chez Senghor",
+          "contenu": "Dans 'Chant de printemps', Senghor utilise des anaphores et des participes présents pour imiter la litanie des incantations coutumières. L'effet produit est celui d'une danse ou d'une prière qui unit le poète à ses ancêtres.",
+          "conclusion": "La forme poétique devient le véhicule d'une mémoire collective retrouvée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter dans l'analyse de la poésie engagée",
+          "contenu": "Ne réduisez pas la poésie de la Négritude à un simple manifeste politique. Même lorsqu'elle est militante, elle demeure avant tout une création esthétique hautement symbolique et musicale."
+        }
+      ],
+      "formules": [
+        "Poésie engagée = Fonction conative + Fonction poétique",
+        "Oralité + Écriture = Hybridation culturelle et littéraire"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaissance des structures métriques",
+      "enonce": "Soit le vers de Victor Hugo : 'La pale aubépine est blanche'. Comptez les syllabes et identifiez le type de vers.",
+      "corrige_etapes": [
+        "1. Isoler le vers : La pale aubépine est blanche.",
+        "2. Compter les syllabes en tenant compte du 'e' muet : La (1) pale (2) au- (3) bé- (4) pine (5) est (6) blanche (7).",
+        "3. Conclusion : Ce vers comporte 7 syllabes, c'est un heptasyllabe."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Étude des sonorités",
+      "enonce": "Dans le vers de Baudelaire 'Les sanglots longs / des violons / de l'automne', relevez les figures sonores dominantes et expliquez leur effet.",
+      "corrige_etapes": [
+        "1. Identifier la répétition du son [õ] (longs, violons, automne).",
+        "2. Nommer la figure : il s'agit d'une assonance marquée en fin de mots.",
+        "3. Analyser l'effet : ce son nasal et étiré imite la plainte lancinante et monotone des violons ainsi que la mélancolie de la saison."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comparaison de deux visions poétiques",
+      "enonce": "Comparez la fonction de la nature chez un poète romantique français (ex: Lamartine) et chez un poète de la Négritude (ex: Senghor).",
+      "corrige_etapes": [
+        "1. Chez Lamartine, la nature est un miroir de l'âme humaine et le lieu d'épanchement du sentiment lyrique individuel.",
+        "2. Chez Senghor, la nature (la savane, le fleuve) est une entité vivante, matrice ancestrale et collective qui participe à la communion universelle.",
+        "3. Synthèse : Le lyrisme romantique est introspectif, tandis que le lyrisme de la Négritude est cosmique et enraciné."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé d'un poème de David Diop",
+      "enonce": "À partir du poème 'Télégramme' de David Diop, rédigez l'introduction et le plan détaillé d'un commentaire composé axé sur la dénonciation de l'acculturation.",
+      "corrige_etapes": [
+        "1. Introduction : Amener le sujet par la poésie de combat, situer l'auteur (David Diop, figure de la Négritude), présenter le poème et formuler la problématique (Comment le poète transforme-t-il le constat de l'aliénation en un appel vibrant à la reconquête identitaire ?), annoncer le plan.",
+        "2. Axe 1 : Le constat amer de l'assimilation et de la perte des repères traditionnels.",
+        "3. Axe 2 : La violence de la dénonciation et le sursaut salvateur de la conscience nègre."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment appelle-t-on un vers de douze syllabes ?",
+      "options": [
+        "Un décasyllabe",
+        "Un alexandrin",
+        "Un octosyllabe",
+        "Un heptasyllabe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'alexandrin est le vers classique par excellence en français, comportant traditionnellement douze syllabes."
+    },
+    {
+      "question": "Qu'est-ce qu'une assonance ?",
+      "options": [
+        "La répétition d'un même son consonantique",
+        "La répétition d'un même son vocalique",
+        "Une coupe au milieu du vers",
+        "Une rime pauvre"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'assonance est la répétition d'une même voyelle à l'intérieur d'un vers ou d'une phrase."
+    },
+    {
+      "question": "Quel mouvement littéraire Léopold Sédar Senghor a-t-il cofondé ?",
+      "options": [
+        "Le Surréalisme",
+        "Le Romantisme",
+        "La Négritude",
+        "Le Parnasse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Senghor, avec Aimé Césaire et Léon-Gontran Damas, a fondé le mouvement de la Négritude dans les années 1930 à Paris."
+    },
+    {
+      "question": "Que désigne le terme 'enjambement' en poésie ?",
+      "options": [
+        "Le rejet d'un mot au vers suivant sans pause syntaxique",
+        "La rime entre deux strophes",
+        "La césure au milieu de l'alexandrin",
+        "L'absence totale de ponctuation"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'enjambement se produit lorsque la phrase se poursuit au vers suivant sans que la fin du premier vers coïncide avec une pause syntaxique."
+    },
+    {
+      "question": "Quelle est la principale caractéristique de la poésie de l'oralité en Afrique ?",
+      "options": [
+        "Le respect strict des règles de Malherbe",
+        "L'incorporation des rythmes du tambour et du souffle de la parole dite",
+        "L'utilisation exclusive de vers de huit pieds",
+        "L'absence totale d'images poétiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "La poésie de l'oralité puise sa force dans la musicalité inspirée des traditions orales, des contes et des chants coutumiers."
+    }
+  ],
+  "fiche_memo": [
+    "Le vers est l'unité rythmique de base du poème, caractérisé par sa longueur (mètre) et ses rimes.",
+    "L'alexandrin (12 syllabes) comporte une césure principale qui le divise en deux hémistiches.",
+    "Les figures de son (allitération, assonance) renforcent la musicalité et la charge émotive du texte.",
+    "La Négritude réinvente la poésie en y insufflant les rythmes de l'oralité africaine et une thématique de résistance.",
+    "La métaphore et la synesthésie permettent de créer des ponts entre l'homme et l'univers.",
+    "Le commentaire composé en poésie exige d'analyser conjointement la forme (le signifiant) et le fond (le signifié)."
+  ],
+  "lexique": [
+    {
+      "terme": "Alexandrin",
+      "definition": "Vers français de douze syllabes, dominant dans la poésie classique et romantique."
+    },
+    {
+      "terme": "Césure",
+      "definition": "Coupe principale qui divise un vers en deux parties égales ou inégales."
+    },
+    {
+      "terme": "Assonance",
+      "definition": "Répétition d'un même son voyelle dans un groupe de mots."
+    },
+    {
+      "terme": "Allitération",
+      "definition": "Répétition d'un même son consonne pour créer un effet musical ou expressif."
+    },
+    {
+      "terme": "Négritude",
+      "definition": "Mouvement littéraire et politique de valorisation de l'identité noire et de résistance à l'assimilation."
+    },
+    {
+      "terme": "Enjambement",
+      "definition": "Procédé métrique où la phrase syntaxique déborde sur le vers suivant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre explore l'esthétique poétique à travers l'étude de la versification, du rythme et des sonorités, en comparant la tradition classique française et la poésie engagée de la Négritude."
+}

@@ -1,0 +1,266 @@
+{
+  "id": "tle-maths-18-isometries-similitudes",
+  "niveau": "terminale",
+  "serie": "S1-S3",
+  "matiere": "mathematiques",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Géométrie plane : isométries et similitudes",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Classer les isométries du plan (déplacements : translation, rotation ; antidéplacements : réflexion, symétrie glissée).",
+    "Décomposer une rotation en deux réflexions et réciproquement.",
+    "Reconnaître et caractériser une similitude directe ou indirecte à l'aide de l'écriture complexe."
+  ],
+  "prerequis": [
+    "Nombres complexes et applications géométriques",
+    "Calcul vectoriel dans le plan",
+    "Barycentres"
+  ],
+  "sections": [
+    {
+      "titre": "1. Généralités et isométries du plan",
+      "explication_complete": [
+        "Une isométrie du plan affine euclidien est une application $f$ de $\\mathbb{P}$ dans $\\mathbb{P}$ qui conserve les distances. Si $M$ et $N$ sont deux points du plan et $M' = f(M)$ et $N' = f(N)$ leurs images respectives, alors $M'N' = MN$.",
+        "Toute isométrie du plan est une bijection. L'ensemble des isométries muni de la loi de composition des applications forme un groupe non commutatif, noté $\\text{Isom}(\\mathbb{P})$.",
+        "On distingue deux grandes catégories d'isométries selon qu'elles conservent ou non l'orientation du plan : les déplacements (ou isométries directes) qui ont pour déterminant $+1$ et les antidéplacements (ou isométries indirectes) qui ont pour déterminant $-1$.",
+        "Les déplacements du plan se réduisent à l'application identité, aux translations et aux rotations. Les antidéplacements se réduisent aux réflexions (ou symétries orthogonales) et aux symétries glissées."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Conservation du produit scalaire",
+          "contenu": "Soit $f$ une application du plan dans lui-même. $f$ est une isométrie si et seulement si pour tous points $A, B, C$, on a $\\vec{AB} \\cdot \\vec{AC} = \\vec{f(A)f(B)} \\cdot \\vec{f(A)f(C)}$.",
+          "conclusion": "Les isométries conservent également les mesures d'angles orientés modulo $2\\pi$ (pour les déplacements) ou modulo $\\pi$ (pour les antidéplacements)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Caractérisation vectorielle d'une translation",
+          "contenu": "La translation de vecteur $\\vec{u}$ est l'application $t_{\\vec{u}}$ qui à tout point $M$ associe le point $M'$ tel que $\\vec{MM'} = \\vec{u}$. C'est un déplacement sans point fixe dès que $\\vec{u} \\neq \\vec{0}$."
+        }
+      ],
+      "formules": [
+        "MM' = f(M)f(M')",
+        "\\vec{MM'} = \\vec{u}",
+        "z' = e^{i\\theta}(z - \\omega) + \\omega"
+      ]
+    },
+    {
+      "titre": "2. Décomposition des isométries et réflexions",
+      "explication_complete": [
+        "Les réflexions jouent un rôle fondamental dans l'étude des isométries du plan. D'après le théorème de Cartan-Dieudonné, toute isométrie du plan est le produit d'au moins une et d'au au plus trois réflexions.",
+        "Un déplacement est le produit de deux réflexions. Plus précisément, si les axes de réflexion sont sécants en un point $\\Omega$, leur composée est une rotation de centre $\\Omega$ et d'angle double de l'angle des deux axes. Si les axes sont strictement parallèles, leur composée est une translation de vecteur orthogonal aux axes et de norme égale au double de la distance séparant les deux axes.",
+        "Réciproquement, toute rotation peut se décomposer en la composée de deux réflexions d'axes passant par le centre de la rotation, dont l'angle orienté vaut la moitié de l'angle de la rotation."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Décomposition d'une rotation",
+          "contenu": "Soit $R$ la rotation de centre $\\Omega$ et d'angle $\\alpha$. Soit $(D_1)$ une droite passant par $\\Omega$. Il existe une unique droite $(D_2)$ passant par $\\Omega$ telle que l'angle orienté des droites $((D_1), (D_2))$ soit égal à $\\frac{\\alpha}{2}$. On a alors $R = S_{D_2} \\circ S_{D_1}$.",
+          "conclusion": "La décomposition en réflexions permet de classifier aisément les isométries."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Non-commutativité",
+          "contenu": "La composition des réflexions n'est pas commutative. L'ordre des transformations est primordial dans l'écriture des produits de symétries."
+        }
+      ],
+      "formules": [
+        "R_{\\Omega, \\alpha} = S_{D_2} \\circ S_{D_1}",
+        "(\\widehat{D_1, D_2}) \\equiv \\frac{\\alpha}{2} [\\pi]"
+      ]
+    },
+    {
+      "titre": "3. Similitudes directes et indirectes du plan",
+      "explication_complete": [
+        "Une similitude du plan est une transformation qui multiplie toutes les distances par un même réel strictement positif $k$, appelé rapport de la similitude.",
+        "Dans le plan complexe, rapportons le repère à un repère orthonormal direct. Une similitude directe est une application qui s'écrit sous la forme complexe $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Le rapport est $k = |a|$ et l'angle est $\\theta = \\arg(a)$.",
+        "Si $|a| = 1$, la similitude directe est une isométrie (translation si $a=1$, rotation si $a \\neq 1$). Si $a$ est réel strictement positif et différent de $1$, c'est une homothétie de rapport $a$.",
+        "Une similitude indirecte est une application dont l'écriture complexe est de la forme $z' = a \\bar{z} + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Elle renverse l'orientation du plan."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Écriture complexe d'une similitude directe",
+          "contenu": "Soit $s$ une similitude directe de rapport $k > 0$, d'angle $\\theta$ et de point invariant $\\Omega$ d'affixe $\\omega$ (si $a \\neq 1$). Son expression complexe est $z' - \\omega = ae^{i\\theta}(z - \\omega)$.",
+          "conclusion": "Si $a = 1$, la similitude est une translation pure."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Reconnaissance d'une similitude indirecte",
+          "contenu": "Pour identifier la nature géométrique d'une application d'écriture complexe $z' = a \\bar{z} + b$ avec $|a| \\neq 1$, on cherche son unique point fixe (centre) et on montre qu'elle se décompose en la composée d'une réflexion et d'une homothétie de même centre.",
+          "enonce": "Résoudre $z = a \\bar{z} + b$ pour trouver le centre fixe $\\Omega$."
+        }
+      ],
+      "formules": [
+        "z' = az + b",
+        "z' = a\\bar{z} + b",
+        "k = |a|",
+        "\\theta = \\arg(a)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification d'une isométrie plane",
+      "enonce": "Dans le plan muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère l'application $f$ qui à tout point $M$ d'affixe $z$ associe le point $M'$ d'affixe $z' = -i z + 2i$. Déterminer la nature et les éléments caractéristiques de $f$.",
+      "corrige_etapes": [
+        "On identifie l'écriture complexe sous la forme $z' = az + b$ avec $a = -i$ et $b = 2i$.",
+        "On calcule le module de $a$ : $|-i| = 1$. L'application $f$ est donc une isométrie.",
+        "On cherche les points fixes de $f$ en résolvant l'équation $z = -iz + 2i$, soit $z(1 + i) = 2i$.",
+        "On trouve $z = \\frac{2i}{1+i} = \\frac{2i(1-i)}{2} = 1 + i$. Il existe un unique point fixe $\\Omega(1+i)$.",
+        "Comme $a = -i = e^{-i\\pi/2}$, $f$ est la rotation de centre $\\Omega(1+i)$ et d'angle $-\\frac{\\pi}{2}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Similitude directe au marché de Sandaga",
+      "enonce": "Un artisan à Dakar conçoit des motifs géométriques pour des pagnes. Un motif repéré par le point $M$ d'affixe $z$ subit une transformation $s$ telle que l'image de $A(1)$ est $A'(i)$ et l'image de $B(2)$ est $B'(2i+1)$. Déterminer l'écriture complexe de la similitude directe $s$.",
+      "corrige_etapes": [
+        "L'écriture complexe d'une similitude directe est de la forme $z' = az + b$.",
+        "On traduit les conditions de l'énoncé : $i = a(1) + b$ et $2i + 1 = a(2) + b$.",
+        "On résout le système d'équations : $b = i - a$, d'où $2i + 1 = 2a + i - a$, ce qui donne $a = i + 1$.",
+        "On en déduit $b = i - (i + 1) = -1$.",
+        "L'écriture complexe de la similitude est donc $z' = (1 + i)z - 1$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Composée de deux réflexions et translation",
+      "enonce": "Soit $(D_1)$ et $(D_2)$ deux droites d'équations respectives $x = 0$ et $x = 2$ dans un repère orthonormé $(O, \\vec{i}, \\vec{j})$. Soit $S_1$ la réflexion d'axe $(D_1)$ et $S_2$ la réflexion d'axe $(D_2)$. Déterminer la nature géométrique et l'expression analytique de la transformation $f = S_2 \\circ S_1$.",
+      "corrige_etapes": [
+        "Soit $M(x, y)$ un point du plan, $M_1(x_1, y_1) = S_1(M)$ et $M'(x', y') = S_2(M_1)$.",
+        "La réflexion d'axe $(D_1) : x = 0$ (axe des ordonnées) donne $x_1 = -x$ et $y_1 = y$.",
+        "La réflexion d'axe $(D_2) : x = 2$ donne $x' - 2 = -(x_1 - 2)$ et $y' = y_1$.",
+        "En remplaçant $x_1$ par $-x$, on obtient $x' - 2 = -(-x - 2) = x + 2$, soit $x' = x + 4$.",
+        "Pour les ordonnées, $y' = y$. L'application $f$ est donc la translation de vecteur $4\\vec{i}$, ce qui correspond bien à une translation de vecteur orthogonal aux axes et de longueur double de la distance entre $(D_1)$ et $(D_2)$ ($2 \\times 2 = 4$)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma cartésien représentant deux droites verticales parallèles séparées de 2 unités, avec l'effet de la double réflexion sur un point du plan."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude complète d'une similitude indirecte",
+      "enonce": "On considère l'application $g$ du plan dans lui-même qui, à tout point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = 2\\bar{z} + 3 - i$. 1. Montrer que $g$ admet un unique point fixe $\\Omega$ dont on précisera l'affixe $\\omega$. 2. Démontrer que $g \\circ g$ est une homothétie dont on précisera le rapport et le centre. 3. Caractérer géométriquement la transformation $g$.",
+      "corrige_etapes": [
+        "1. Recherche du point fixe : $z = 2\\bar{z} + 3 - i$. En posant $z = x + iy$, on a $x + iy = 2(x - iy) + 3 - i$, ce qui donne $x + iy = 2x - 2iy + 3 - i$. En identifiant parties réelle et imaginaire : $x = 2x + 3 \\implies x = -3$, et $y = -2y - 1 \\implies 3y = -1 \\implies y = -1/3$. L'affixe du point fixe est $\\omega = -3 - \\frac{1}{3}i$.",
+        "2. Calcul de $g \\circ g(z)$ : $z'' = 2\\bar{z'} + 3 - i = 2(\\overline{2\\bar{z} + 3 - i}) + 3 - i = 2(2z + 3 + i) + 3 - i = 4z + 6 + 2i + 3 - i = 4z + 9 + i$. $g \\circ g$ est donc l'homothétie de rapport $4$ et de centre fixe.",
+        "3. L'application $g$ est une similitude indirecte de rapport $2$, de centre $\\Omega(-3 - \\frac{1}{3}i)$, composée d'une réflexion et d'une homothétie."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la nature d'une isométrie de déterminant égal à -1 ?",
+      "options": [
+        "Un déplacement",
+        "Une translation",
+        "Un antidéplacement",
+        "Une homothétie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les isométries dont le déterminant de la matrice linéaire associée vaut -1 inversent l'orientation du plan et sont des antidéplacements (réflexions ou symétries glissées)."
+    },
+    {
+      "question": "La composée de deux réflexions d'axes sécants en un point $\\Omega$ d'angle $\\alpha$ est :",
+      "options": [
+        "Une translation",
+        "Une rotation de centre $\\Omega$ et d'angle $2\\alpha$",
+        "Une réflexion",
+        "Une homothétie de rapport négatif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition géométrique, la composée de deux réflexions d'axes sécants en $\\Omega$ est une rotation de centre $\\Omega$ et d'angle double de celui formé par les deux axes."
+    },
+    {
+      "question": "Soit $s$ une similitude directe d'écriture complexe $z' = az + b$. Que représente le module de $a$ ?",
+      "options": [
+        "L'angle de la similitude",
+        "Le rapport de la similitude",
+        "L'affixe du centre",
+        "Le déterminant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rapport de la similitude directe est le réel strictement positif $k = |a|$."
+    },
+    {
+      "question": "Une similitude indirecte s'exprime dans le plan complexe sous la forme :",
+      "options": [
+        "z' = az + b",
+        "z' = a\\bar{z} + b",
+        "z' = \\frac{a}{z} + b",
+        "z' = e^{i\\theta}z"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'écriture complexe caractéristique d'une similitude indirecte fait intervenir le conjugué de l'affixe : $z' = a\\bar{z} + b$."
+    },
+    {
+      "question": "Si l'écriture complexe d'une transformation est $z' = z + 3 - 2i$, de quelle transformation s'agit-il ?",
+      "options": [
+        "Une rotation",
+        "Une homothétie",
+        "Une translation",
+        "Une réflexion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Il s'agit d'une translation de vecteur d'affixe $3 - 2i$, car le coefficient de $z$ est égal à 1."
+    },
+    {
+      "question": "L'ensemble des isométries du plan muni de la composition est :",
+      "options": [
+        "Un groupe commutatif",
+        "Un groupe non commutatif",
+        "Un corps commutatif",
+        "Un espace vectoriel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les isométries forment un groupe pour la composition, mais ce groupe n'est pas commutatif car la composition des rotations ou des réflexions dépend de l'ordre."
+    }
+  ],
+  "fiche_memo": [
+    "Une isométrie conserve les distances, les alignements et les milieux.",
+    "Déplacements : déterminant +1 (identité, translations, rotations).",
+    "Antidéplacements : déterminant -1 (réflexions, symétries glissées).",
+    "Similitude directe : $z' = az + b$ (conserve l'orientation, rapport $|a|$, angle $\\arg(a)$).",
+    "Similitude indirecte : $z' = a\\bar{z} + b$ (renverse l'orientation).",
+    "Le théorème de Cartan-Dieudonné indique qu'une isométrie est le produit d'au plus 3 réflexions."
+  ],
+  "lexique": [
+    {
+      "terme": "Isométrie",
+      "definition": "Application du plan dans lui-même qui conserve les distances."
+    },
+    {
+      "terme": "Déplacement",
+      "definition": "Isométrie positive qui conserve l'orientation du plan."
+    },
+    {
+      "terme": "Antidéplacement",
+      "definition": "Isométrie négative qui renverse l'orientation du plan."
+    },
+    {
+      "terme": "Réflexion",
+      "definition": "Symétrie orthogonale par rapport à une droite (axe)."
+    },
+    {
+      "terme": "Similitude directe",
+      "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et conserve les angles orientés."
+    },
+    {
+      "terme": "Similitude indirecte",
+      "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et inverse les angles orientés."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie des isométries (déplacements et antidéplacements), de leur décomposition en réflexions, et des similitudes directes et indirectes via l'utilisation des nombres complexes."
+}

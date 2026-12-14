@@ -1,0 +1,262 @@
+{
+  "id": "tle-ang-01-tenses-review",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Mastering English Tenses: Present, Past, Perfect and Future",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Select accurately between simple, continuous and perfect aspects in context",
+    "Distinguish Past Simple from Present Perfect and Past Perfect",
+    "Apply Present Simple in future time clauses (when, as soon as, until)",
+    "Master the narrative tenses for complex essay writing at the Baccalauréat"
+  ],
+  "prerequis": [
+    "Maîtrise de la conjugaison de base des verbes réguliers et irréguliers au présent et au prétérit",
+    "Connaissance élémentaire des auxiliaires BE, DO, HAVE et des modaux",
+    "Notions de repérage temporel dans des phrases simples"
+  ],
+  "sections": [
+    {
+      "titre": "1. Aspect Choice in Baccalauréat Grammar",
+      "explication_complete": [
+        "L'épreuve d'anglais au Baccalauréat sénégalais exige une rigueur absolue dans le choix des temps et des aspects. En anglais, le temps (tense) situe l'action sur la ligne du temps (présent, passé, futur), tandis que l'aspect (aspect) indique la perspective du locuteur sur le déroulement de cette action : simple (action globale ou habituelle), continuous/progressive (action en train de se dérouler, dynamique) ou perfect (connexion entre deux repères temporels, bilan).",
+        "Pour les élèves des séries L et S, la maîtrise de ces nuances est cruciale non seulement pour la section de grammaire (Use of English), mais aussi pour la production écrite (dissertation, expression écrite). Une erreur d'aspect altère immédiatement la logique du discours et pénalise lourdement la copie.",
+        "Nous allons analyser en profondeur la distinction fondamentale entre les aspects simples et continus, puis examiner comment l'aspect perfect agit comme un pont temporel reliant le passé au moment de l'énonciation ou à un autre moment du passé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "The Choice between Simple and Continuous Aspects",
+          "contenu": "Le Present Simple exprime une vérité générale, une habitude ou un état permanent. Le Present Continuous exprime une action temporaire en cours au moment de l'énonciation ou une situation évolutive. Les verbes d'état (stative verbs : know, believe, want, belong, resemble) ne s'utilisent généralement pas à la forme continue.",
+          "conclusion": "Toujours identifier si l'énoncé décrit une habitude intemporelle ou une situation circonscrite dans le temps."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Methodology for Aspect Selection in Examination Sentences",
+          "contenu": "1. Repérer les indicateurs temporels (every day, at the moment, since 2015, by next year). 2. Déterminer la nature du verbe (action ou état). 3. Analyser la perspective du locuteur : l'action est-elle vue comme un bloc global (simple), un processus en cours (continuous) ou un résultat acquis (perfect)?",
+          "conclusion": "Ne jamais traduire mot à mot depuis le français ; analyser la structure logique de la proposition anglaise."
+        }
+      ],
+      "formules": [
+        "Present Simple: Subject + Base Verb (+ -s for 3rd person singular)",
+        "Present Continuous: Subject + BE (present) + Verb-ing",
+        "Present Perfect: Subject + HAVE (present) + Past Participle"
+      ]
+    },
+    {
+      "titre": "2. Distinguishing Past Simple from Present Perfect and Past Perfect",
+      "explication_complete": [
+        "L'une des difficultés majeures pour les candidats au Baccalauréat est la frontière étanche entre le Past Simple et le Present Perfect. Le Past Simple s'emploie pour une action révolue, datée, coupée du présent, souvent introduite par des marqueurs précis (yesterday, in 2010, last week, when I was young).",
+        "À l'inverse, le Present Perfect établit un pont indéfectible entre le passé et le présent. Il est privilégié pour exprimer un bilan, une action passée dont les conséquences se font sentir dans le présent, ou une expérience de vie (avec ever/never).",
+        "Le Past Perfect (or pluperfect), quant à lui, sert à marquer l'antériorité dans le passé. Lorsqu'on raconte un événement au prétérit, toute action antérieure se doit d'être reléguée au Past Perfect (had + participe passé)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "The Trap of 'Since' and 'For'",
+          "contenu": "L'utilisation de 'since' (point de départ) ou 'for' (durée) avec un verbe d'action implique presque toujours l'emploi du Present Perfect (ou Present Perfect Continuous) si l'action continue dans le présent, et non du Past Simple.",
+          "conclusion": "Exemple correct : 'She has lived in Dakar for five years' (et elle y vit encore)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Narrative Sequence in Past Tenses",
+          "contenu": "Enoncé : When the Minister (arrive) _______ at the conference hall in Diamniadio, the delegates already (start) _______ the debate.\nCorrection : arrived / had already started.\nJustification : L'arrivée est un événement ponctuel au prétérit qui interrompt ou succède à une action déjà accomplie dans le passé, d'où l'emploi du Past Perfect.",
+          "conclusion": "Le repérage de l'action la plus ancienne dans le récit dicte l'usage du Past Perfect."
+        }
+      ],
+      "formules": [
+        "Past Simple: Subject + Preterite (Verb + -ed or irregular form)",
+        "Past Perfect: Subject + HAD + Past Participle"
+      ]
+    },
+    {
+      "titre": "3. Future Time Clauses and Modal Anticipation",
+      "explication_complete": [
+        "En grammaire anglaise avancée, il existe une règle absolue concernant l'expression du futur dans les propositions subordonnées de temps. Contrairement au français où l'on emploie le futur après des conjunctions comme 'quand', 'dès que' ou 'jusqu'à ce que', l'anglais exige l'emploi du Present Simple (ou du Present Perfect pour insister sur l'achèvement).",
+        "Les conjonctions concernées sont principalement : when, as soon as, until, till, before, after, by the time. Placer 'will' dans la subordonnée introduite par ces mots constitue une faute éliminatoire aux examens.",
+        "Cette structure est indispensable pour rédiger des essais prospectifs portant sur le développement économique, l'éducation ou l'environnement au Sénégal et en Afrique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Future Time Clauses Rule",
+          "contenu": "Subordonnée de temps (When / As soon as / Until + Present Simple) + Proposition principale (Future avec WILL ou modal / Impératif).",
+          "conclusion": "Jamais de 'WILL' juste après un subordonnant temporel exprimant le futur."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application in an Environmental Context",
+          "contenu": "Enoncé : As soon as the government (implement) _______ the new ecological policy in Saint-Louis, citizens (notice) _______ a significant change.\nCorrection : implements / will notice.\nJustification : 'As soon as' introduit une subordonnée de temps au futur, on utilise le Present Simple (implements), tandis que la principale exprime la conséquence future (will notice).",
+          "conclusion": "Respecter strictement la dissociation entre subordonnée au présent et principale au futur."
+        }
+      ],
+      "formules": [
+        "Subordonnée: Conjunction + Present Simple (ou Present Perfect)",
+        "Principale: Subject + WILL + Base Verb"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Correct Aspect Selection in Sentences",
+      "enonce": "Fill in the blanks with the correct form of the verbs in parentheses (Present Simple, Present Continuous, or Present Perfect). 1. Listen! The students (sing) ________ the national anthem in the school yard in Thiès. 2. Fatou usually (take) ________ the 8 o'clock bus to reach her office in Plateau. 3. Our cooperative (export) ________ mangoes to Europe since 2018.",
+      "corrige_etapes": [
+        "1. Analyse de la phrase 1 : L'indice 'Listen!' indique une action en train de se dérouler au moment de l'énonciation. On utilise le Present Continuous : are singing.",
+        "2. Analyse de la phrase 2 : L'adverbe 'usually' marque une habitude, une action répétée. On utilise le Present Simple : takes.",
+        "3. Analyse de la phrase 3 : La présence de 'since 2018' indique une action passée dont les effets persistent dans le présent. On utilise le Present Perfect : has exported."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Past Tenses Contrast in a Dakar Market",
+      "enonce": "Choose between Past Simple, Past Perfect, and Present Perfect for the following sentences. 1. Yesterday, I (meet) ________ my former English teacher at Sandaga market. 2. By the time the fishermen (reach) ________ the shore of Yoff, the sun (already set) ________. 3. I (never be) ________ to Ziguinchor, but I plan to visit Casamance next holidays.",
+      "corrige_etapes": [
+        "1. Phrase 1 : L'indicateur 'Yesterday' situe l'action dans un passé révolu et daté. On emploie le Past Simple : met.",
+        "2. Phrase 2 : Deux actions passées sont en jeu. L'action la plus ancienne (le coucher du soleil) par rapport à l'arrivée des pêcheurs nécessite le Past Perfect : had already set. L'action principale est au Past Simple : reached.",
+        "3. Phrase 3 : Expression d'une expérience de vie sans repère précis, avec 'never'. On utilise le Present Perfect : have never been."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Future Time Clauses in Development Contexts",
+      "enonce": "Complete the sentences using the correct tense of the verbs in brackets. 1. When the new TER line (reach) ________ Mbour, commuters (enjoy) ________ a faster journey. 2. We will not achieve sustainable development until poverty (be) ________ eradicated. 3. As soon as the rainy season (end) ________, farmers in the Peanut Basin (start) ________ harvesting.",
+      "corrige_etapes": [
+        "1. Phrase 1 : 'When' introduit une subordonnée de temps exprimant le futur. On applique le Present Simple : reaches. La principale prend le futur : will enjoy.",
+        "2. Phrase 2 : 'Until' est un subordonnant temporel. La subordonnée prend le Present Simple (ou Present Perfect) : is. La principale est négative au futur.",
+        "3. Phrase 3 : 'As soon as' exige le Present Simple dans la subordonnée : ends. La principale utilise le Present Simple d'habitude ou le futur : will start."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalauréat Style Comprehensive Grammar Exercise",
+      "enonce": "Rewrite the following passage putting the verbs in the correct tense or aspect. Last month, while President Faye (inspect) ________ the new digital hub in Diamniadio, he (announce) ________ that young entrepreneurs (receive) ________ financial support as soon as administrative reforms (be) ________ completed. 'We (already train) ________ over 5,000 tech graduates,' he stated proudly, 'and we will not stop until every talented youth (find) ________ a decent job.'",
+      "corrige_etapes": [
+        "1. Premier verbe : 'while' exprime une action longue interrompue ou concomitante dans le passé. On utilise le Past Continuous : was inspecting.",
+        "2. Second verbe : Action principale ponctuelle dans le récit au passé. On utilise le Past Simple : announced.",
+        "3. Troisième verbe : Discours indirect introduisant un fait futur dans le passé ou une promesse. Dans le cadre de la structure globale, les entrepreneurs recevront... -> would receive ou will receive selon la concordance, mais ici la proposition subordonnée suit la règle du futur dans le temps. Analysons l'ensemble : 'as soon as administrative reforms are completed' (Present Simple pour la subordonnée temporelle future dans le passé -> were completed / are completed). Restons sur le discours : will receive / receive.",
+        "4. Quatrième verbe : 'as soon as' + subordonnée, on met le Present Perfect ou Simple pour l'accomplie : are completed.",
+        "5. Cinquième verbe : 'We (already train)' avec un bilan actuel dans le discours direct : have already trained.",
+        "6. Sixième verbe : 'until' introduit une subordonnée temporelle après un futur négatif ('will not stop'). On applique le Present Simple : finds."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which tense is correctly used to describe a permanent state or general truth?",
+      "options": [
+        "Present Continuous",
+        "Present Simple",
+        "Present Perfect",
+        "Past Simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Present Simple is specifically designed for general truths, permanent states, and habitual actions."
+    },
+    {
+      "question": "Identify the correct completion: 'She ________ in Dakar since 2015.'",
+      "options": [
+        "lives",
+        "is living",
+        "has lived",
+        "lived"
+      ],
+      "correctIndex": 2,
+      "explanation": "The preposition 'since' combined with a duration leading up to the present requires the Present Perfect tense."
+    },
+    {
+      "question": "In a future time clause introduced by 'when' or 'as soon as', which tense must be used?",
+      "options": [
+        "Future Simple (will)",
+        "Present Simple or Present Perfect",
+        "Past Simple",
+        "Past Perfect"
+      ],
+      "correctIndex": 1,
+      "explanation": "English grammar forbids 'will' in time clauses; the Present Simple or Present Perfect must be used instead."
+    },
+    {
+      "question": "What is the primary function of the Past Perfect tense?",
+      "options": [
+        "To describe an action happening right now in the past",
+        "To express a future intention in the past",
+        "To show anteriority between two past actions",
+        "To describe a habitual action in childhood"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Past Perfect (had + past participle) indicates an action that occurred and was completed before another action in the past."
+    },
+    {
+      "question": "Choose the correct sentence regarding stative verbs:",
+      "options": [
+        "I am knowing the answer.",
+        "I know the answer.",
+        "I have been knowing the answer.",
+        "I was knowing the answer."
+      ],
+      "correctIndex": 1,
+      "explanation": "Verbs of state (stative verbs like know, want, believe) are not normally used in continuous aspects."
+    },
+    {
+      "question": "Complete: 'By the time the train arrived at the station, the passengers ________.'",
+      "options": [
+        "boarded",
+        "have boarded",
+        "had boarded",
+        "are boarding"
+      ],
+      "correctIndex": 2,
+      "explanation": "The boarding happened before the train's arrival in the past, hence the requirement for the Past Perfect (had boarded)."
+    }
+  ],
+  "fiche_memo": [
+    "Present Simple : habitude, vérité générale, états permanents (Base verb ou +s).",
+    "Present Continuous : action temporaire en cours, verbe en BE + -ing.",
+    "Present Perfect : lien passé-présent, bilan, expérience (HAVE + participe passé).",
+    "Past Simple : action passée, révolue et datée (Prétérit / -ed ou irrégulier).",
+    "Past Perfect : antériorité dans le passé (HAD + participe passé).",
+    "Future Time Clauses : jamais de WILL après when, as soon as, until ; utiliser le Present Simple.",
+    "Stative Verbs : verbes d'état (know, believe, belong) incompatibles avec l'aspect continuous."
+  ],
+  "lexique": [
+    {
+      "terme": "Aspect",
+      "definition": "Caractéristique grammaticale qui indique comment le locuteur envisage le déroulement d'une action (simple, continu, accompli)."
+    },
+    {
+      "terme": "Stative Verb",
+      "definition": "Verbe exprimant un état, une condition ou un sentiment plutôt qu'une action dynamique, généralement exclu de la forme en -ing."
+    },
+    {
+      "terme": "Anteriority",
+      "definition": "Rapport chronologique exprimant qu'un événement s'est produit avant un autre repère temporel."
+    },
+    {
+      "terme": "Time Clause",
+      "definition": "Proposition subordonnée introduite par un subordonnant temporel (when, until, as soon as) régissant l'expression du futur."
+    },
+    {
+      "terme": "Narrative Tense",
+      "definition": "Ensemble des temps verbaux (Past Simple, Past Continuous, Past Perfect) mobilisés pour relater des faits dans un récit."
+    },
+    {
+      "terme": "Habitual Action",
+      "definition": "Action répétée régulièrement dans le temps, exprimée en anglais par le Present Simple."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des temps et aspects en anglais (Present, Past, Perfect et Future) avec un accent particulier sur la distinction des aspects, l'usage des temps du récit et la règle des propositions subordonnées de temps pour le Baccalauréat."
+}

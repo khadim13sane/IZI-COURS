@@ -1,0 +1,223 @@
+{
+  "id": "tle-pc-28-l2-pollution-air-eau",
+  "niveau": "terminale",
+  "serie": "L2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 28,
+  "titre_chapitre": "Pollution de l’air et de l’eau",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les principaux polluants atmosphériques et leurs effets (effet de serre, pluies acides, ozone).",
+    "Expliquer les causes et conséquences de la pollution des eaux (eutrophisation, nitrates, métaux lourds).",
+    "Décrire les étapes du traitement de l’eau potable et de l’épuration des eaux usées."
+  ],
+  "prerequis": [
+    "Notions de réactions chimiques acido-basiques et d'oxydoréduction.",
+    "Connaissance des principales espèces chimiques de l'atmosphère et de l'hydrosphère.",
+    "Notions de mole et de concentration molaire."
+  ],
+  "sections": [
+    {
+      "titre": "1. Pollution atmosphérique et grands équilibres",
+      "explication_complete": [
+        "L'atmosphère terrestre est une enveloppe gazeuse fragile dont la composition chimique naturelle garantit la vie sur Terre. On y trouve principalement du diazote ($\\$78\\%\\$) et du dioxygène ($\\$21\\%\\$), ainsi que des traces de gaz rares et de dioxyde de carbone ($\\$CO_2\\$). Cependant, les activités anthropiques, notamment l'industrialisation, la combustion massive des énergies fossiles et l'urbanisation rapide (comme dans la région de Dakar), rejettent des quantités considérables de polluants primaires dans la troposphère.",
+        "Parmi ces polluants, le dioxyde de soufre ($\\$SO_2\\$) et les oxydes d'azote ($\\$NO_x\\$) jouent un rôle majeur dans la formation des pluies acides. Lorsqu'ils sont émis par les pots d'échappement ou les centrales thermiques, ils réagissent avec l'humidité de l'air pour former des acides forts tels que l'acide sulfurique ($\\$H_2SO_4\\$) et l'acide nitrique ($\\$HNO_3\\$). Ces précipitations abaissent le pH des sols et des écosystèmes aquatiques, détruisant la flore et la faune.",
+        "Un autre phénomène crucial est l'effet de serre additionnel. Des gaz dits à effet de serre (GES), tels que la vapeur d'eau ($\\$H_2O\\$), le dioxyde de carbone ($\\$CO_2\\$), le méthane ($\\$CH_4\\$) et le protoxyde d'azote ($\\$N_2O\\$), absorbent et réémettent le rayonnement infrarouge émis par la surface terrestre. Bien que l'effet de serre naturel maintienne une température moyenne viable de $\\$+15\\,^\\circ\\text{C}\\$, son intensification par l'homme provoque le réchauffement climatique global.",
+        "Enfin, la pollution photochimique (ou smog) met en jeu l'ozone troposphérique ($\\$O_3\\$). Contrairement à l'ozone stratosphérique qui protège la Terre des rayons ultraviolets, l'ozone de basse altitude est un polluant secondaire toxique, formé par l'action du rayonnement solaire sur les oxydes d'azote et les composés organiques volatils (COV)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formation des pluies acides",
+          "contenu": "Le dioxyde de soufre réagit avec l'eau selon la réaction globale : $$SO_{2(g)} + \\frac{1}{2}O_{2(g)} + H_2O_{(l)} \\rightarrow 2H^+_{(aq)} + SO_{4}^{2-}_{(aq)}$$ Cette augmentation de la concentration en ions oxonium $H^+$ acidifie les milieux naturels."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre les deux types d'ozone",
+          "contenu": "Ne pas confondre l'ozone de la stratosphère (couche d'ozone protectrice) et l'ozone de la troposphère (polluant irritant pour les voies respiratoires issu de la pollution urbaine)."
+        }
+      ],
+      "formules": [
+        "$$SO_{2(g)} + H_2O_{(l)} \\rightleftharpoons H_2SO_{3(aq)}$$",
+        "$$NO_{(g)} + \\frac{1}{2}O_{2(g)} \\rightarrow NO_{2(g)}$$"
+      ]
+    },
+    {
+      "titre": "2. Pollution et traitement de l’eau",
+      "explication_complete": [
+        "L'eau douce est une ressource vitale mais menacée par les rejets domestiques, industriels et agricoles. Les principales sources de pollution aquatique comprennent les nitrates et les phosphates issus des engrais chimiques. Entraînés par le ruissellement, ces nutriments provoquent l'eutrophisation des plans d'eau (comme le lac de Guiers ou les marécages) : la prolifération excessive d'algues consomme tout le dioxyde dissous, entraînant l'asphyxie de la faune aquatique.",
+        "Les métaux lourds (plomb $\\$Pb^{2+}\\$, cadmium $\\$Cd^{2+}\\$, mercure $\\$Hg^{2+}\\$) constituent une autre menace redoutable. Non biodégradables, ils s'accumulent dans les chaînes trophiques par bioamplification. De plus, les agents pathogènes (bactéries, virus) issus des eaux usées non traitées menacent la santé publique en provoquant des maladies hydriques.",
+        "Pour rendre l'eau naturelle propre à la consommation, elle subit une série de traitements dans une station de potabilisation. Les étapes principales sont la coagulation-floculation (ajout de sulfate d'aluminium pour agglomérer les impuretés), la décantation, la filtration sur sable et enfin la désinfection par chloration ou ozonation. Inversement, les eaux usées collectées doivent passer par une station d'épuration avant d'être rejetées dans le milieu naturel."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Étapes de potabilisation de l'eau",
+          "contenu": "1. Captage : prélèvement de l'eau brute.\n2. Grillage et tamisage : élimination des gros débris.\n3. Coagulation-Floculation : neutralisation des colloïdes en suspension.\n4. Décantation : dépôt des flocs formés.\n5. Filtration : passage à travers des lit de sable.\n6. Désinfection : élimination des germes pathogènes par le chlore."
+        }
+      ],
+      "formules": [
+        "$$\\text{Al}^{3+}_{(aq)} + 3\\text{OH}^-_{(aq)} \\rightarrow \\text{Al(OH)}_{3(s)}$$"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'une eau de puits polluée aux nitrates",
+      "enonce": "Dans une zone agricole des environs de Thiès, un prélèvement d'eau de puits montre une concentration massique en ions nitrates $\\$NO_3^-\\text{ de } 120\\,\\text{mg/L}$. La norme OMS pour l'eau potable est de $\\$50\\,\\text{mg/L}$.\n1. Calculer la concentration molaire en ions nitrates dans cette eau.\n2. Cette eau est-elle potable au regard de ce critère ? Justifier.\nDonnées : Masses molaires atomiques en $\\text{g/mol} : M(N) = 14,0 ; M(O) = 16,0$.",
+      "corrige_etapes": [
+        "Calcul de la masse molaire moléculaire de l'ion nitrate $NO_3^-$ : $M(NO_3^-) = 14,0 + (3 \\times 16,0) = 62,0\\,\\text{g/mol}$.",
+        "Calcul de la concentration molaire $C$ : $C = \\frac{C_m}{M} = \\frac{120}{62,0} \\approx 1,94\\,\\text{mol/L}$.",
+        "Comparaison : La concentration massique ($120\\,\\text{mg/L}$) dépasse largement la norme maximale autorisée ($50\\,\\text{mg/L}$). L'eau n'est donc pas potable."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Neutralisation des pluies acides par le calcaire",
+      "enonce": "Les pluies acides tombant sur une région calcaire contiennent de l'acide sulfurique $\\$H_2SO_4$. Le carbonate de calcium $\\$CaCO_3$ du sol réagit avec l'acide.\n1. Écrire l'équation bilan de la réaction chimique acido-basique.\n2. Quel est l'effet de cette réaction sur le pH du sol ?",
+      "corrige_etapes": [
+        "Écriture de l'équation : $CaCO_{3(s)} + 2H^+_{(aq)} \\rightarrow Ca^{2+}_{(aq)} + CO_{2(g)} + H_2O_{(l)}$.",
+        "Analyse de l'effet sur le pH : La consommation des ions $H^+$ par le carbonate de calcium tend à limiter la baisse brutale du pH, jouant ainsi un rôle de tampon naturel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Traitement des eaux usées d'une unité industrielle à Dakar",
+      "enonce": "Une usine de transformation chimique rejette des effluents contenant des ions zinc $\\$Zn^{2+}$ toxiques. Pour dépolluer ces eaux, on procède à une précipitation par addition de soude ($\\$Na^+ + OH^-$).\n1. Écrire l'équation bilan de la précipitation de l'hydroxyde de zinc $\\$Zn(OH)_2$.\n2. Sachant que le volume d'effluent traité est de $\\$10\\,\\text{m}^3$ et que la concentration en ions $Zn^{2+}$ est de $\\$2,5\\,\\text{mol/m}^3$, calculer la masse de précipité d'hydroxyde de zinc obtenue.\nDonnées : $M(Zn) = 65,4\\,\\text{g/mol} ; M(O) = 16,0\\,\\text{g/mol} ; M(H) = 1,0\\,\\text{g/mol}$.",
+      "corrige_etapes": [
+        "Écriture de l'équation de précipitation : $Zn^{2+}_{(aq)} + 2OH^-_{(aq)} \\rightarrow Zn(OH)_{2(s)}$.",
+        "Calcul de la quantité de matière d'ions zinc : $n(Zn^{2+}) = C \\times V = 2,5 \\times 10 = 25\\,\\text{mol}$.",
+        "D'après la stœchiométrie, $n(Zn(OH)_2) = n(Zn^{2+}) = 25\\,\\text{mol}$.",
+        "Calcul de la masse molaire de $Zn(OH)_2$ : $M = 65,4 + 2 \\times (16,0 + 1,0) = 99,4\\,\\text{g/mol}$.",
+        "Calcul de la masse du précipité : $m = n \\times M = 25 \\times 99,4 = 2485\\,\\text{g} = 2,485\\,\\text{kg}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'un bac de décantation d'une station d'épuration montrant l'arrivée des effluents, l'injection de réactifs, le dépôt des boues au fond et l'évacuation de l'eau clarifiée en surface."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Bilan radiatif et effet de serre",
+      "enonce": "Expliquer brièvement pourquoi l'augmentation de la concentration en dioxyde de carbone $\\$CO_2$ dans l'atmosphère contribue à l'élévation de la température moyenne terrestre.",
+      "corrige_etapes": [
+        "Le rayonnement solaire traverse l'atmosphère et réchauffe la surface de la Terre.",
+        "La Terre réémet cette énergie sous forme de rayonnements infrarouges.",
+        "Les molécules de $CO_2$ absorbent une partie de ces infrarouges et les renvoient vers la surface terrestre, piégeant ainsi la chaleur."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel gaz est principalement responsable des pluies acides lorsqu'il est rejeté dans l'atmosphère ?",
+      "options": [
+        "Le diazote",
+        "Le dioxyde de soufre",
+        "L'argon",
+        "Le monoxyde de carbone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dioxyde de soufre (SO2) réagit avec l'humidité de l'air pour former de l'acide sulfurique, principale cause des pluies acides."
+    },
+    {
+      "question": "Quel phénomène conduit à l'asphyxie de la faune aquatique suite à un excès de nitrates ?",
+      "options": [
+        "L'eutrophisation",
+        "La salinisation",
+        "La décantation",
+        "La chloration"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'eutrophisation provoque une prolifération d'algues dont la décomposition consomme tout l'oxygène dissous dans l'eau."
+    },
+    {
+      "question": "Quelle étape de potabilisation permet de détruire les micro-organismes pathogènes ?",
+      "options": [
+        "La filtration sur sable",
+        "La décantation",
+        "La désinfection au chlore",
+        "Le tamisage"
+      ],
+      "correctIndex": 2,
+      "explanation": "La désinfection (souvent par chloration ou ozonation) élimine les bactéries et virus pathogènes présents dans l'eau."
+    },
+    {
+      "question": "Où se situe l'ozone troposphérique considéré comme polluant ?",
+      "options": [
+        "Dans la stratosphère",
+        "Dans la basse atmosphère",
+        "Dans la mésosphère",
+        "Dans la thermosphère"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ozone troposphérique se trouve dans la basse atmosphère (troposphère) où il constitue un polluant irritant."
+    },
+    {
+      "question": "Quelle est la formule chimique de l'ion nitrate ?",
+      "options": [
+        "NO2-",
+        "NO3-",
+        "SO42-",
+        "CO32-"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ion nitrate a pour formule chimique NO3-."
+    },
+    {
+      "question": "Quel métal lourd est particulièrement connu pour sa toxicité et sa bioaccumulation dans les écosystèmes aquatiques ?",
+      "options": [
+        "Le sodium",
+        "Le calcium",
+        "Le mercure",
+        "Le potassium"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le mercure est un métal lourd hautement toxique qui s'accumule le long des chaînes trophiques."
+    }
+  ],
+  "fiche_memo": [
+    "Les polluants primaires de l'air (SO2, NOx) engendrent les pluies acides par formation d'acides forts.",
+    "L'effet de serre additionnel est accentué par les émissions massives de gaz à effet de serre (CO2, CH4, N2O).",
+    "L'eutrophisation résulte de l'enrichissement excessif des eaux en nutriments (nitrates et phosphates).",
+    "Les étapes clés de potabilisation de l'eau : Coagulation, Floculation, Décantation, Filtration, Désinfection.",
+    "La concentration molaire se calcule par la relation : C = n / V ou C = C_m / M.",
+    "Le traitement des eaux usées industrielles utilise souvent la précipitation chimique pour éliminer les ions métalliques toxiques."
+  ],
+  "lexique": [
+    {
+      "terme": "Anthropique",
+      "definition": "Qui est causé par les activités humaines."
+    },
+    {
+      "terme": "Eutrophisation",
+      "definition": "Appauvrissement en oxygène d'un milieu aquatique dû à la prolifération excessive d'algues nourries par des nitrates et phosphates."
+    },
+    {
+      "terme": "Pluie acide",
+      "definition": "Précipitation dont le pH est anormalement bas en raison de la présence d'acides dissous issus de polluants atmosphériques."
+    },
+    {
+      "terme": "Polluant primaire",
+      "definition": "Substance polluante émise directement dans l'atmosphère par une source identifiable."
+    },
+    {
+      "terme": "Potabilisation",
+      "definition": "Ensemble des traitements subis par une eau brute pour la rendre propre à la consommation humaine."
+    },
+    {
+      "terme": "Bioamplification",
+      "definition": "Processus d'accumulation croissante d'une substance polluante au fil des maillons d'une chaîne trophique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude des causes et conséquences de la pollution de l'air (pluies acides, effet de serre) et de l'eau (eutrophisation, métaux lourds), ainsi que des procédés de traitement et d'épuration."
+}

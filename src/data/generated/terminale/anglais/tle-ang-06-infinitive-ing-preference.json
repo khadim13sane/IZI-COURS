@@ -1,0 +1,252 @@
+{
+  "id": "tle-ang-06-infinitive-ing-preference",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Imperative, Infinitive, -ing Form, Had Better & Would Rather",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Choose between to-infinitive and -ing (gerund) after key verbs and prepositions",
+    "Distinguish meaning changes with stop, remember, forget and regret + to V vs + V-ing",
+    "Use had better and would rather (same or different subject) accurately",
+    "Master the imperative form for advice, instructions and prohibitions in context"
+  ],
+  "prerequis": [
+    "Maîtrise des structures verbales de base en anglais",
+    "Connaissance des temps du présent et du passé",
+    "Notions fondamentales sur les propositions subordonnées"
+  ],
+  "sections": [
+    {
+      "titre": "1. Verbs Changing Meaning: to-Infinitive vs -ing",
+      "explication_complete": [
+        "En anglais, l'utilisation du to-infinitive ou de la forme en -ing (gérondif) après certains verbes modifie fondamentalement le sens de la phrase. Comprendre cette distinction est crucial pour l'expression écrite et orale de niveau Terminale, en particulier dans les épreuves du baccalauréat.",
+        "Des verbes courants tels que 'stop', 'remember', 'forget' et 'regret' adoptent des comportements sémantiques distincts selon la structure qui les suit. Le to-infinitive exprime généralement une action future, un objectif ou une intention, tandis que la forme en -ing renvoie à une action passée, un souvenir ou une expérience vécue.",
+        "L'analyse rigoureuse du contexte permet d'identifier l'intention de l'énonciateur et d'appliquer la règle grammaticale idoine sans ambiguïté."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Stop, Remember, Forget et Regret",
+          "contenu": "Stop + to-infinitive : s'arrêter pour faire autre chose. Stop + -ing : cesser une action en cours. Remember/Forget + to-infinitive : se souvenir/oublier de faire quelque chose (action future). Remember/Forget + -ing : se souvenir/oublier d'avoir fait quelque chose (action passée). Regret + to-infinitive : regretter d'avoir à annoncer une mauvaise nouvelle. Regret + -ing : regretter une action passée.",
+          "conclusion": "Le choix du complément verbal est dicté par la chronologie de l'action par rapport au verbe principal."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration en contexte",
+          "contenu": "Exemple 1 : Fatou stopped to buy a newspaper on her way to Dakar. (Elle s'est arrêtée dans le but d'acheter un journal). Exemple 2 : Fatou stopped smoking last year. (Elle a cessé de fumer).",
+          "enonce": "Analysez la différence de sens entre les deux énoncés proposés."
+        }
+      ],
+      "formules": [
+        "Verbe + to + V (Action future ou intentionnelle)",
+        "Verbe + V-ing (Action passée ou processus en cours)"
+      ]
+    },
+    {
+      "titre": "2. Modals of Preference and Advice: Had Better & Would Rather",
+      "explication_complete": [
+        "L'expression du conseil urgent et de la préférence s'articule autour de structures modales spécifiques dont la maîtrise syntaxique est exigée aux examens. 'Had better' exprime un conseil pressant assorti d'une mise en garde implicite contre les conséquences négatives.",
+        "De son côté, 'would rather' exprime la préférence. Sa construction varie selon que l'on exprime un souhait pour soi-même ou pour une tierce personne, introduisant alors le prétérit modal (Past Simple) pour marquer l'hypothèse.",
+        "L'examen attentif du sujet de la proposition subordonnée conditionne l'exactitude grammaticale de la structure."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Syntaxe de Had Better et Would Rather",
+          "contenu": "Had better + base verbale (sans 'to'). Forme négative : had better not + base verbale. Would rather + base verbale (même sujet). Would rather + sujet + prétérit (sujets différents).",
+          "conclusion": "Ne jamais utiliser 'to' directement après ces structures modales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges fréquents au Baccalauréat",
+          "contenu": "Il est incorrect d'écrire 'You had to better study'. La forme correcte est 'You had better study'. De même, pour des sujets différents : 'I would rather you came tomorrow' (et non 'come').",
+          "enonce": "Vérifiez systématiquement la présence du prétérit après would rather lorsque les sujets diffèrent."
+        }
+      ],
+      "formules": [
+        "Had better + V",
+        "Would rather + V (same subject)",
+        "Would rather + Subject + Past Simple (different subject)"
+      ]
+    },
+    {
+      "titre": "3. The Imperative Form in Formal and Informal Contexts",
+      "explication_complete": [
+        "L'impératif en anglais s'utilise pour donner des ordres, des instructions, des conseils ou formuler des interdictions. Sa structure est identique à la base verbale pour la forme affirmative et utilise 'Do not' (Don't) pour la forme négative.",
+        "Dans les textes officiels, les manuels scolaires ou les consignes d'examen à Dakar, l'impératif structure la pensée pragmatique. L'utilisation de 'Let's' permet d'inclure le locuteur dans une suggestion collective.",
+        "L'analyse stylistique montre que l'adoucissement de l'impératif par des formules de politesse est requis dans les situations de communication formelle."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Formulation correcte des instructions",
+          "contenu": "1. Identifier la nature de l'injonction (ordre direct, conseil, interdiction). 2. Utiliser la base verbale en début de phrase. 3. Employer 'Let us' ou 'Let's' pour la première personne du pluriel.",
+          "conclusion": "La concision et la clarté caractérisent l'impératif anglais."
+        }
+      ],
+      "formules": [
+        "Base Verbale ! (Affirmatif)",
+        "Do not + Base Verbale ! (Négatif)",
+        "Let's + Base Verbale (Cohorte)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choix du complément verbal",
+      "enonce": "Complete the sentences with the correct form of the verb in brackets (to-infinitive or -ing). 1. Modou remembers (visit) Gorée Island when he was a child. 2. Aminata stopped (drink) tea to sleep better.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le verbe introducteur (remember ou stop) et le contexte temporel.",
+        "Étape 2 : Pour la phrase 1, l'action est un souvenir d'enfance (passé), donc 'visiting'.",
+        "Étape 3 : Pour la phrase 2, l'action a été interrompue définitivement, donc 'drinking'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Conseils et préférences à Thiès",
+      "enonce": "Rewrite the following sentences using 'had better' or 'would rather'. 1. It is starting to rain; you should take an umbrella. 2. I prefer you not to park your car in front of the shop in downtown Thiès.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la valeur de la phrase initiale (conseil ou préférence).",
+        "Étape 2 : Transformer la première phrase : 'You had better take an umbrella.'",
+        "Étape 3 : Transformer la seconde phrase avec des sujets différents : 'I would rather you didn't park your car in front of the shop in downtown Thiès.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse grammaticale Baccalauréat",
+      "enonce": "Fill in the blanks with the appropriate grammatical form. Aissatou forgot (bring) her calculator to the mathematics examination in Saint-Louis, so she had to borrow one. She wishes she (stay) at home instead.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser 'forgot'. S'agit-il d'un oubli d'action future ou passée ? C'est un oubli dans le passé, donc 'to bring'.",
+        "Étape 2 : Analyser la structure de souhait avec 'wishes' (exprimant un regret dans le passé), nécessitant le past perfect 'had stayed'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Utilisation de l'impératif",
+      "enonce": "Translate the following instructions into English using the imperative form: 1. Ne traversez pas la rue sans regarder. 2. Soyez ponctuels pour le cours d'anglais.",
+      "corrige_etapes": [
+        "Étape 1 : Traduire 'Ne traversez pas' par la forme négative de l'impératif : 'Don't cross the street without looking.'",
+        "Étape 2 : Traduire 'Soyez ponctuels' avec l'auxiliaire be : 'Be punctual for the English class.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which sentence is correct when expressing a discontinued action?",
+      "options": [
+        "He stopped to smoke.",
+        "He stopped smoking.",
+        "He stop smoking.",
+        "He stopping smoking."
+      ],
+      "correctIndex": 1,
+      "explanation": "Stop + -ing means to cease an ongoing action, whereas stop + to-infinitive means to interrupt an activity in order to smoke."
+    },
+    {
+      "question": "Choose the correct form: 'You _____ study hard if you want to pass the BAC.'",
+      "options": [
+        "had better to",
+        "would rather",
+        "had better",
+        "should to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' is followed directly by the base verb without 'to'."
+    },
+    {
+      "question": "What does 'I remember locking the door' mean?",
+      "options": [
+        "I must lock the door in the future.",
+        "I have a memory of the action of locking the door in the past.",
+        "I forgot to lock the door.",
+        "I want to lock the door now."
+      ],
+      "correctIndex": 1,
+      "explanation": "Remember + -ing refers to a past action retained in memory."
+    },
+    {
+      "question": "Identify the correct structure for different subjects with would rather:",
+      "options": [
+        "I would rather you come tomorrow.",
+        "I would rather you came tomorrow.",
+        "I would rather you to come tomorrow.",
+        "I would rather you coming tomorrow."
+      ],
+      "correctIndex": 1,
+      "explanation": "When the subject changes after would rather, the verb in the sub-clause must be in the Past Simple."
+    },
+    {
+      "question": "Which form is the negative imperative?",
+      "options": [
+        "Not speak!",
+        "Don't speak!",
+        "You don't speak!",
+        "No speaking!"
+      ],
+      "correctIndex": 1,
+      "explanation": "The standard negative imperative in English is formed with 'Don't' followed by the base verb."
+    },
+    {
+      "question": "Choose the correct option: 'Don't forget _____ your homework before Monday.'",
+      "options": [
+        "handing in",
+        "to hand in",
+        "handed in",
+        "hand"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forget + to-infinitive refers to a future obligation or task that must not be omitted."
+    }
+  ],
+  "fiche_memo": [
+    "Stop + to-infinitive : s'arrêter dans le but de faire autre chose.",
+    "Stop + -ing : cesser définitivement une activité.",
+    "Remember/Forget + to-infinitive : action future ou obligation.",
+    "Remember/Forget + -ing : souvenir ou oubli d'un événement passé.",
+    "Had better + Base Verbale : conseil pressant (équivalent de should en plus fort).",
+    "Would rather + Prétérit : préférence avec un sujet différent.",
+    "Impératif : Base verbale à l'affirmatif, Don't + BV au négatif."
+  ],
+  "lexique": [
+    {
+      "terme": "Gerund",
+      "definition": "Forme verbale en -ing fonctionnant comme un nom dans la phrase."
+    },
+    {
+      "terme": "Infinitive",
+      "definition": "Forme de base du verbe précédée ou non de la particule 'to'."
+    },
+    {
+      "terme": "Modal auxiliary",
+      "definition": "Verbe auxiliaire exprimant la modalité, tel que la nécessité, le conseil ou la préférence."
+    },
+    {
+      "terme": "Imperative",
+      "definition": "Mode grammatical utilisé pour exprimer des ordres, des instructions ou des interdictions."
+    },
+    {
+      "terme": "Semantic shift",
+      "definition": "Modification du sens d'un verbe selon la structure grammaticale qui le suit."
+    },
+    {
+      "terme": "Past modal",
+      "definition": "Utilisation d'un temps du passé (prétérit) après une expression de souhait ou de préférence."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des structures verbales avancées en anglais : distinction sémantique entre to-infinitive et -ing après des verbes clés, maîtrise de had better et would rather, et utilisation rigoureuse de l'impératif."
+}

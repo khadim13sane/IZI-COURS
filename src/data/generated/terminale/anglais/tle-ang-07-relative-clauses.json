@@ -1,0 +1,246 @@
+{
+  "id": "tle-ang-07-relative-clauses",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Relative Clauses",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Use who, whom, whose, which, that, where, when and what accurately",
+    "Distinguish defining and non-defining relative clauses",
+    "Use which to refer to an entire preceding clause"
+  ],
+  "prerequis": [
+    "Basic knowledge of English sentence structure and clause connection",
+    "Familiarity with personal and possessive pronouns"
+  ],
+  "sections": [
+    {
+      "titre": "1. Defining versus Non-Defining Relative Clauses",
+      "explication_complete": [
+        "Relative clauses function as adjectives, modifying a noun or pronoun in the main clause. They are introduced by relative pronouns or adverbs. Understanding the distinction between defining and non-defining relative clauses is crucial for accurate punctuation and meaning.",
+        "A defining relative clause provides essential information identifying the noun it modifies. Without this clause, the sentence lacks necessary specificity and its core meaning changes. Commas are never used to set off defining relative clauses.",
+        "A non-defining relative clause provides supplementary, non-essential information about a noun that is already fully identified. If the clause is removed, the main sentence remains grammatically complete and retains its primary meaning. These clauses are always enclosed in commas."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Defining vs Non-Defining Punctuation",
+          "contenu": "Defining relative clauses are integrated without commas (e.g., 'The students who studied hard passed the BAC.'). Non-defining clauses require commas before and after (e.g., 'The exam, which was very difficult, tested our grammar.')."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "The 'That' Trap",
+          "contenu": "The relative pronoun 'that' can replace 'who' or 'which' in defining clauses, but it can NEVER be used in non-defining clauses or after prepositions."
+        }
+      ],
+      "formules": [
+        "Noun + [Who / Which / That] + Defining Clause (No commas)",
+        "Noun + , + [Who / Which] + Non-Defining Clause (Commas required)"
+      ]
+    },
+    {
+      "titre": "2. Key Relative Pronouns and Their Specific Functions",
+      "explication_complete": [
+        "Selecting the correct relative pronoun depends on the grammatical role it plays within the relative clause (subject, object, or possessive) and the nature of the antecedent (person, place, time, or thing).",
+        "'Who' is used for people as subjects, while 'whom' serves as the formal object of a verb or preposition, though 'who' or 'that' frequently replaces 'whom' in modern spoken English. 'Whose' indicates possession for both people and things, replacing possessive adjectives like his, her, or their.",
+        "'Where' denotes places, and 'when' refers to time expressions. Additionally, 'what' acts as a fusion of 'the thing that', functioning independently without a preceding antecedent noun."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Choosing Whose vs Who's",
+          "contenu": "Always verify if possession is intended. 'Whose' shows ownership (e.g., 'The teacher whose class we attend'), whereas 'who's' is a contraction of 'who is' or 'who has'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Possessive Relative Clause",
+          "contenu": "Combine: 'We met an artist. Her paintings were exhibited in Dakar.' Result: 'We met an artist whose paintings were exhibited in Dakar.'"
+        }
+      ],
+      "formules": [
+        "Person + WHO (Subject) / WHOM (Object) / WHOSE (Possession)",
+        "Thing + WHICH / THAT",
+        "Place + WHERE, Time + WHEN"
+      ]
+    },
+    {
+      "titre": "3. Advanced Usage: 'Which' Referring to an Entire Clause",
+      "explication_complete": [
+        "A sophisticated feature of relative clauses is the ability of the pronoun 'which' to refer back to an entire preceding clause or statement, rather than a single noun antecedent.",
+        "In this structure, 'which' introduces a comment, evaluation, or consequence stemming from the main clause. It is invariably preceded by a comma to separate the main idea from the commentary.",
+        "This stylistic device elevates written expression, allowing students to synthesize complex arguments smoothly in argumentative essays or exam commentaries."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Clausal 'Which'",
+          "contenu": "When 'which' modifies a whole clause, it translates roughly to 'and this fact' or 'which circumstance'. It always requires a comma."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Avoid 'That' for Sentences",
+          "contenu": "Never use 'that' to refer to an entire preceding clause. Only 'which' is grammatically correct in this specific role."
+        }
+      ],
+      "formules": [
+        "[Main Clause / Statement], which [Comment or Consequence]."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choosing Defining vs Non-Defining Pronouns",
+      "enonce": "Fill in the blanks with appropriate relative pronouns (who, which, whose, where). Add commas where necessary: 1. The university _______ is located in Dakar attracts international students. 2. My elder brother _______ lives in Saint-Louis is an engineer. 3. This is the boutique _______ I bought my traditional boubou.",
+      "corrige_etapes": [
+        "Step 1: Analyze sentence 1. The antecedent 'university' is modified by an essential defining clause. Answer: 'which' or 'that' with no commas.",
+        "Step 2: Analyze sentence 2. 'My elder brother' is already fully identified; the clause providing his location is extra information. Answer: ', who,' (commas required).",
+        "Step 3: Analyze sentence 3. 'The boutique' represents a location. Answer: 'where' (or 'in which')."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Correcting Relative Pronoun Errors",
+      "enonce": "Identify and correct the errors in the following sentences related to Senegalese cultural life: 1. The musician that performed at the Théâtre National Daniel Sorano he was brilliant. 2. Aminata, that won the national academic award, is extremely dedicated.",
+      "corrige_etapes": [
+        "Step 1: In sentence 1, remove the redundant subject pronoun 'he' after the relative clause.",
+        "Step 2: In sentence 2, 'Aminata' requires a non-defining clause. Replace 'that' with 'who' and enclose the clause in commas.",
+        "Step 3: Final corrected sentences: 'The musician who performed at the Théâtre National Daniel Sorano was brilliant.' and 'Aminata, who won the national academic award, is extremely dedicated.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Combining Sentences with Possessive and Clausal 'Which'",
+      "enonce": "Combine each pair of sentences into a single sentence using 'whose' or clausal 'which': 1. The local cooperative supports farmers. Their crops are exported to Europe. 2. The government announced a massive investment in renewable energy. This initiative will create thousands of jobs in rural areas.",
+      "corrige_etapes": [
+        "Step 1: For pair 1, identify possession ('Their crops'). Replace with 'whose'. Result: 'The local cooperative supports farmers whose crops are exported to Europe.'",
+        "Step 2: For pair 2, recognize that the second sentence comments on the entire action of the first sentence.",
+        "Step 3: Apply clausal 'which'. Result: 'The government announced a massive investment in renewable energy, which will create thousands of jobs in rural areas.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "BAC Style Transformation and Contextual Gap-Fill",
+      "enonce": "Rewrite the following passage about economic development in Thiès by integrating relative clauses smoothly: 'Last week, we visited a digital hub in Thiès. Young entrepreneurs work in this hub. They develop innovative mobile applications. The hub received a grant of 5 million FCFA. This funding allowed them to expand their workspace.'",
+      "corrige_etapes": [
+        "Step 1: Combine sentences 1 and 2/3 regarding the hub and the entrepreneurs: 'Last week, we visited a digital hub in Thiès where young entrepreneurs work and develop innovative mobile applications.'",
+        "Step 2: Integrate the grant sentence using a non-defining clause or clausal 'which'.",
+        "Step 3: Final coherent paragraph: 'Last week, we visited a digital hub in Thiès where young entrepreneurs work and develop innovative mobile applications. The hub received a grant of 5 million FCFA, which allowed them to expand their workspace.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which relative pronoun is used to indicate possession for both humans and things?",
+      "options": [
+        "Who",
+        "Whose",
+        "Which",
+        "Whom"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Whose' is the possessive relative pronoun corresponding to 'his', 'her', 'its', or 'their'."
+    },
+    {
+      "question": "Choose the correct sentence regarding defining relative clauses.",
+      "options": [
+        "The student, who studied diligently, passed the exam.",
+        "The student who studied diligently passed the exam.",
+        "The student, that studied diligently, passed the exam.",
+        "The student which studied diligently passed the exam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Defining clauses identifying a person take 'who' or 'that' without commas."
+    },
+    {
+      "question": "Can 'that' be used in a non-defining relative clause?",
+      "options": [
+        "Yes, always.",
+        "Yes, if referring to a person.",
+        "No, never.",
+        "Only after prepositions."
+      ],
+      "correctIndex": 2,
+      "explanation": "'That' cannot be used in non-defining clauses or directly after prepositions."
+    },
+    {
+      "question": "What is the function of 'which' when preceded by a comma and referring to a whole sentence?",
+      "options": [
+        "To indicate a physical location",
+        "To show possession",
+        "To comment on or state the consequence of the entire preceding clause",
+        "To replace a human subject"
+      ],
+      "correctIndex": 2,
+      "explanation": "Clausal 'which' refers back to the entire preceding statement to add a comment or note a consequence."
+    },
+    {
+      "question": "Identify the correct completion: 'The city _______ I was born is Dakar.'",
+      "options": [
+        "which",
+        "where",
+        "whose",
+        "whom"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Where' (or 'in which') is used as a relative adverb to refer to places."
+    },
+    {
+      "question": "Which sentence correctly uses 'whom'?",
+      "options": [
+        "The mentor whom I respect most gave me advice.",
+        "The mentor whom gave me advice is wise.",
+        "The mentor whom house is near mine is kind.",
+        "The mentor whom works hard succeeds."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Whom' functions as the object of the verb 'respect' in the relative clause."
+    }
+  ],
+  "fiche_memo": [
+    "Relative clauses function as adjectives modifying nouns or pronouns.",
+    "Defining clauses are essential, contain no commas, and can use 'that'.",
+    "Non-defining clauses provide extra information, require commas, and cannot use 'that'.",
+    "Use 'who' for subjects and 'whom' for objects when referring to people.",
+    "Use 'whose' to express possession for both persons and things.",
+    "Use 'where' for places and 'when' for time expressions.",
+    "A comma-preceded 'which' can refer to an entire preceding clause."
+  ],
+  "lexique": [
+    {
+      "terme": "Relative Clause",
+      "definition": "A subordinate clause that modifies a noun or noun phrase."
+    },
+    {
+      "terme": "Antecedent",
+      "definition": "The noun, pronoun, or clause to which a relative pronoun refers back."
+    },
+    {
+      "terme": "Defining Clause",
+      "definition": "A restrictive relative clause essential for identifying the antecedent."
+    },
+    {
+      "terme": "Non-Defining Clause",
+      "definition": "A non-restrictive relative clause that provides non-essential supplementary information."
+    },
+    {
+      "terme": "Relative Pronoun",
+      "definition": "A pronoun such as who, which, or that used to introduce a relative clause."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Grammar and Syntax",
+  "resume_court": "Comprehensive study of defining and non-defining relative clauses, key relative pronouns (who, whom, whose, which, that, where, when), and advanced clausal reference."
+}

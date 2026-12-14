@@ -1,0 +1,220 @@
+{
+  "id": "tle-fr-04-theatre-oeuvres",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Esthétique des genres : le théâtre (français et africain)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Maitriser les codes de l'ecriture dramatique (didascalies, tirade, stichomythie, quiproquo)",
+    "Distinguer theatre classique (regle des trois unites, Moliere, Racine) et theatre contemporain/absurde",
+    "Decouvrir les grandes figures du theatre africain (Aime Cesaire, Cheik Aliou Ndao, Guillaume Oyono Mbia)"
+  ],
+  "prerequis": [
+    "Connaissance des genres litteraires fondamentaux",
+    "Notions de base sur la enonce et la communication litteraire",
+    "Lecture d'œuvres integrales au programme de premiere"
+  ],
+  "sections": [
+    {
+      "titre": "1. Specificite du texte de theatre : la double enonciation et les codes dramatiques",
+      "explication_complete": [
+        "Le texte de theatre se caracterise d'emblee par sa double enonciation dramaturgique. Contrairement au roman ou a la poesie qui etablissent un pacte de communication lineaire entre l'auteur et le lecteur, le texte dramatique est concu pour etre joue. Il implique un emetteur premier (l'auteur), un emetteur second (les personnages sur scene) qui s'adressent a des destinataires internes (les autres personnages) et externes (le public dans la salle).",
+        "Cette specificite textuelle impose l'utilisation d'outils scripturaux particuliers que sont le dialogue et les didascalies. Le dialogue porte l'action, developpe les conflits et revele la psychologie des protagonistes. Les didascalies, quant a elles, constituent le paratexte scènique : elles renseignent sur les gestes, les deplacements, les tons et les décors, guidant la mise en scene tout en offrant au lecteur des cles d'interpretation essentielles.",
+        "Parmi les formes d'echange verbal, la tirade se distingue par sa longueur et sa charge emotionnelle ou argumentative, permettant a un personnage d'exposer une pensee complexe sans interruption. A l'oppose, la stichomythie accelere le rythme du dialogue par l'alternance de vers ou de repliques tres courtes, creant une tension dramatique maximale semblable a un duel verbal."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La double enonciation theatrale",
+          "contenu": "Tout enonce prononce sur scene possede deux destinateurs et deux destinataires simultanes : le niveau interne (personnage a personnage) et le niveau externe (acteur au public)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une didascalie dans l'explication de texte",
+          "contenu": "Ne jamais ignorer les didascalies. Il faut les analyser comme des indices psychologiques ou symboliques qui eclairent la replique qui precede ou qui suit, et non comme de simples elements techniques."
+        }
+      ],
+      "formules": [
+        "Communication theatrale = Auteur -> [Acteur/Personnage -> Personnage] -> Public"
+      ]
+    },
+    {
+      "titre": "2. Du theatre classique europeen au bouleversement des formes",
+      "explication_complete": [
+        "Le theatre classique francais du XVIIe siecle, illustre par des maitres comme Moliere dans le registre comique et Racine dans le registre tragique, obeit a des regles strictes destinees a produire l'illusion comique ou tragique. La plus celebre demeure la regle des trois unites : l'unite de temps (l'action doit se derouler en vingt-quatre heures maximum), l'unite de lieu (un decor unique pour toute la piece) et l'unite d'action (une seule intrigue principale sans episodes secondaires superflus).",
+        "Cette esthetique de la mesure et de la vraisemblance vise a susciter la catharsis, c'est-a-dire la purgation des passions du spectateur par la pitié et la terreur dans la tragedie, ou la correction des mœurs par le rire dans la comedie. Les bienséances interdisent par ailleurs de representer la violence physique sur scene.",
+        "Au XXe siecle, le theatre rompt radicalement avec ces canons traditionnels. Avec le theatre de l'absurde (Beckett, Ionesco), l'intrigue se disloque, le langage perd sa fonction communicative et l'homme fait face au vide de son existence. Cette evolution montre que le genre dramatique est en perpetuel renouvellement, s'adaptant aux crises de la conscience humaine."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La regle des trois unites",
+          "contenu": "Temps (24h), Lieu (espace unique), Action (intrigue centrale unique) : le triptyque fondateur de la tragedie classique francaise."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confondre comique et burlesque",
+          "contenu": "Le theatre classique de Moliere utilise des registres varies (comique de geste, de mots, de situation, de caractere) qui servent une visee morale, contrairement au simple divertissement farceur."
+        }
+      ],
+      "formules": [
+        "Catharsis = Purgation des passions par la pitié et la terreur"
+      ]
+    },
+    {
+      "titre": "3. Le theatre africain : entre tradition orale, tribunal et memoire collective",
+      "explication_complete": [
+        "Le theatre africain francophone n'est pas une simple imitation du modele occidental ; il plonge ses racines dans les traditions orales du continent, les rituels, les contes et les spectacles des griots. Il remplit d'emblee une fonction sociale et politique majeure : il est a la fois le tribunal ou l'on juge les tares de la societe contemporaine et la memoire qui preserve l'identite culturelle.",
+        "Aime Cesaire, figure majeure de la negritude, utilise le theatre comme une arme politique anti-coloniale (Une tempete, La Tragedie du roi Christophe), relecture de l'histoire pour questionner la liberte et l'alienation. Au Senegal, Cheik Aliou Ndao, dans L'Exil de Albouri, revisite l'epopee du Jolof face a la penetration coloniale pour exalter la dignite souveraine et la resistance face a la compromission.",
+        "D'autres auteurs, comme Guillaume Oyono Mbia au Cameroun, privilegient la satire sociale et l'ironie pour depeindre les travers de la bureaucracy post-coloniale et les chocs culturels entre tradition et modernite urbaine, demontrant la plasticite remarquable du genre dramatique en Afrique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La fonction tribunicienne du theatre africain",
+          "contenu": "Dans 'L'Exil de Albouri' de Cheik Aliou Ndao, la scene du choix de l'exil plutot que de la soumission fonctionne comme un tribunal de l'histoire ou le heroisme traditionnel interroge les independances africaines contemporaines."
+        }
+      ],
+      "formules": [
+        "Theatre africain = Tradition orale + Conscience politique + Memoire collective"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des didascalies et de la double enonciation",
+      "enonce": "Soit l'extrait suivant d'une piece contemporaine : '(Le personnage se tourne brusquement vers le public, l'air defiant) Vous croyez que tout est joue ? Attendez la suite.' Analysez la portee de la didascalie et montrez comment s'exerce la double enonciation.",
+      "corrige_etapes": [
+        "Etape 1 : Relever la didascalie 'se tourne brusquement vers le public, l'air defiant' qui indique la posture physique et psychologique de l'acteur.",
+        "Etape 2 : Identifier l'adresse directe au public, brisant le quatrieme mur theatral.",
+        "Etape 3 : Montrer la double enonciation : le personnage parle aux spectateurs presents dans la salle tout en vehiculant le message metatextuel de l'auteur sur l'illusion dramatique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Comparaison de la fonction du heros tragique et du heros epique africain",
+      "enonce": "Comparez la conception de la fatalite chez Racine et la conception du destin historique chez Cheik Aliou Ndao dans le theatre post-colonial.",
+      "corrige_etapes": [
+        "Etape 1 : Definir la fatalite tragique chez Racine (pression des dieux, passions devorantes, impasse psychologique).",
+        "Etape 2 : Analyser le heros chez Cheik Aliou Ndao (Albouri face a la colonisation, choix politique conscient, responsabilite collective).",
+        "Etape 3 : Conclure sur la difference fondamentale : le tragique classique enferme l'homme dans sa psyché, le drame historique africain le responsabilise face a son histoire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire compose d'un extrait de theatre engage",
+      "enonce": "Redigez l'introduction et le plan detaille d'un commentaire compose d'une scene de confrontation entre un colonisateur et un resistant africain tiree d'une piece de theatre au programme.",
+      "corrige_etapes": [
+        "Etape 1 : Rediger l'amorce evoquant l'emergence du theatre historique africain, presenter l'auteur et l'œuvre, situer l'extrait et formuler la problematique (comment la scene met-elle en tension deux visions irreconciliables de la souverainete?).",
+        "Etape 2 : Elaborer la premiere partie axee sur la rhetorique du pouvoir colonial et ses arguments d'assimilation.",
+        "Etape 3 : Elaborer la seconde partie centree sur la fierte identitaire et le refus de la compromission par le personnage africain.",
+        "Etape 4 : Proposer une conclusion synthetique et une ouverture sur la fonction actuelle du theatre en Afrique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on 'double enonciation' au theatre ?",
+      "options": [
+        "Le fait qu'un acteur joue deux roles differents dans la meme piece",
+        "La communication simultanee entre personnages sur scene et de la scene vers le public",
+        "L'obligation de repeter chaque texte deux fois avant la representation",
+        "Le dialogue entre le metteur en scene et les comediens"
+      ],
+      "correctIndex": 1,
+      "explanation": "La double enonciation caracterise le texte dramatique ou les paroles echangees entre personnages sont egalement destinees au public de la salle."
+    },
+    {
+      "question": "Quelle regle n'appartient PAS au theatre classique francais ?",
+      "options": [
+        "L'unite de temps",
+        "L'unite de lieu",
+        "L'unite d'action",
+        "L'unite de style en prose uniquement"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le theatre classique s'ecrit traditionnellement en vers (alexandrins), et non en prose uniquement."
+    },
+    {
+      "question": "Quel auteur est une figure majeure de la negritude et du theatre politique antillais/africain ?",
+      "options": [
+        "Moliere",
+        "Aime Cesaire",
+        "Jean Racine",
+        "Eugene Ionesco"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aime Cesaire a ecrit des œuvres dramatiques majeures liees a l'identite noire et a la critique coloniale."
+    },
+    {
+      "question": "A quoi sert une didascalie ?",
+      "options": [
+        "A chanter les intermèdes musicaux",
+        "A indiquer les repliques des acteurs",
+        "A renseigner sur les gestes, les deplacements et le decor",
+        "A diviser la piece en chapitres numerotes"
+      ],
+      "correctIndex": 2,
+      "explanation": "La didascalie est le texte non prononce par les acteurs qui guide la mise en scene et l'imagination du lecteur."
+    },
+    {
+      "question": "Que cherche a provoquer la tragedie classique selon Aristote ?",
+      "options": [
+        "Le rire et la joie de vivre",
+        "La catharsis par la pitie et la terreur",
+        "La revolte armée contre le pouvoir royal",
+        "L'indifference philosophique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La catharsis est la purgation des passions du spectateur grace aux sentiments de pitie et de terreur inspires par le spectacle tragique."
+    }
+  ],
+  "fiche_memo": [
+    "Le texte de theatre repose sur la double enonciation : echange intra-diegetique et adresse au public.",
+    "Les didascalies constituent le paratexte scènique indispensable a la comprehension de l'action.",
+    "La regle des trois unites (temps, lieu, action) structure la tragedie classique du XVIIe siecle.",
+    "La catharsis est l'effet recherche par la tragedie : purger les passions du spectateur.",
+    "Le theatre africain francophone herite de la tradition orale et des griots tout en integrant les enjeux politiques post-coloniaux.",
+    "Cheik Aliou Ndao et Aime Cesaire utilisent le drame historique pour interroger la memoire et la resistance."
+  ],
+  "lexique": [
+    {
+      "terme": "Didascalie",
+      "definition": "Indication scenique ecrite en italique par l'auteur pour guider le jeu des acteurs et la mise en scene."
+    },
+    {
+      "terme": "Catharsis",
+      "definition": "Purgation des passions (pitie et terreur) eprouvee par le spectateur d'une tragedie."
+    },
+    {
+      "terme": "Stichomythie",
+      "definition": "Enchainement de repliques tres courtes alternees qui donne un rythme vif et tendu au dialogue."
+    },
+    {
+      "terme": "Quiproquo",
+      "definition": "Malentendu comique reposant sur le fait qu'un personnage prend une personne ou une chose pour une autre."
+    },
+    {
+      "terme": "Negritude",
+      "definition": "Mouvement litteraire et politique de rehabilitation des valeurs culturelles noires, illustre au theatre par Aime Cesaire."
+    },
+    {
+      "terme": "Tirade",
+      "definition": "Longue replique prononcee sans interruption par un personnage au cours d'une scene."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de l'esthetique theatrale, de la double enonciation et des codes classiques jusqu'aux fonctions tribuniciennes et matorielles du theatre africain."
+}

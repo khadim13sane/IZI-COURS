@@ -1,0 +1,246 @@
+{
+  "id": "tle-pc-25-l2-energie-electrique",
+  "niveau": "terminale",
+  "serie": "L2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 25,
+  "titre_chapitre": "Production, transport et utilisation de l’énergie électrique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer le principe de production d’électricité par un alternateur (hydroélectricité, thermique, solaire)",
+    "Justifier le transport de l’électricité sous haute tension grâce aux transformateurs",
+    "Calculer la puissance électrique et les pertes par effet Joule sur une ligne"
+  ],
+  "prerequis": [
+    "Notions de tension, d'intensité et de puissance en régime alternatif sinusoïdal",
+    "Effet Joule dans un conducteur ohmique",
+    "Loi d'ohm et lois de Kirchhoff"
+  ],
+  "sections": [
+    {
+      "titre": "1. Production d’électricité et mix énergétique au Sénégal",
+      "explication_complete": [
+        "La production d’énergie électrique à grande échelle repose essentiellement sur le phénomène de l'induction électromagnétique, découvert par Michael Faraday. Un alternateur est constitué d'un inducteur (qui crée un champ magnétique tournant) et d'un induit (bobines fixes où naît une force électromotrice induite).",
+        "Au Sénégal, la production est assurée majoritairement par des centrales thermiques fonctionnant aux combustibles fossiles (fioul lourd ou diesel) gérées par la Senelec, ainsi que par des parcs de production d'énergies renouvelables (centrales solaires photovoltaïques et parcs éoliens). Les aménagements hydroélectriques, souvent partagés dans le cadre de l'OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal), contribuent également de manière significative à travers les barrages de Manantali et de Diama.",
+        "Le mix énergétique sénégalais tend à intégrer de plus en plus les énergies renouvelables afin de réduire la dépendance aux hydrocarbures, de diminuer les coûts de production et de respecter les engagements environnementaux internationaux."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Principe de l'alternateur",
+          "contenu": "La conversion d'énergie mécanique en énergie électrique s'effectue par rotation d'un aimant ou d'un électroaimant (rotor) à l'intérieur de bobines conductrices fixes (stator). La variation du flux magnétique à travers les spires induit une tension alternative sinusoïdale."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la fréquence d'un réseau",
+          "contenu": "Un alternateur à $p$ paires de pôles tournant à une fréquence de rotation $n$ (exprimée en tours par seconde) génère une tension alternative de fréquence $f = p \times n$. Pour une fréquence de réseau $f = 50\\text{ Hz}$ et une machine bipolaire ($p = 1$), la vitesse de rotation est $n = 50\\text{ tr/s}$, soit $3000\\text{ tr/min}$."
+        }
+      ],
+      "formules": [
+        "f = p \\times n",
+        "e(t) = E_{\\max} \\sin(\\omega t + \\varphi)"
+      ]
+    },
+    {
+      "titre": "2. Transport haute tension et transformateurs",
+      "explication_complete": [
+        "L'acheminement de l'énergie électrique depuis les centres de production (souvent éloignés des grands centres urbains de consommation comme Dakar ou Thiès) jusqu'aux consommateurs pose le problème crucial des pertes d'énergie par effet Joule dans les lignes de transport.",
+        "La puissance transportée le long d'une ligne de résistance totale $R_{\\text{ligne}}$ sous une tension efficace $U$ et traversée par un courant d'intensité efficace $I$ est donnée par $P = U \\cdot I \\cdot \\cos(\\varphi)$. Pour une puissance $P$ et un facteur de puissance $\\cos(\\varphi)$ donnés, si l'on augmente la tension $U$, l'intensité $I$ diminue d'autant.",
+        "Les pertes par effet Joule dans la ligne s'expriment par la relation $P_{\\text{pertes}} = R_{\\text{ligne}} \\cdot I^2$. En élevant considérablement la tension (haute tension ou très haute tension) à la sortie des centrales grâce à des transformateurs élévateurs, on réduit drastiquement l'intensité du courant dans les câbles, ce qui minimise les pertes énergétiques sous forme de chaleur.",
+        "À l'approche des zones de consommation, des transformateurs abaisseurs réduisent la tension à des valeurs sécuritaires pour l'industrie et les ménages ($380\\text{ V}$ triphasé ou $220\\text{ V}$ monophasé)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Rôle du transformateur parfait",
+          "contenu": "Un transformateur élève ou abaisse la tension alternative sinusoïdale. Pour un transformateur parfait, le rapport des tensions est égal au rapport du nombre de spires : $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} = m$, où $m$ est le rapport de transformation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pertes par effet Joule",
+          "contenu": "L'élévation de la tension n'annule pas les pertes, elle les réduit quadratiquement. Si l'on multiplie la tension par 10, l'intensité est divisée par 10 et les pertes par effet Joule sont divisées par $10^2 = 100$."
+        }
+      ],
+      "formules": [
+        "P_{\\text{pertes}} = R_{\\text{ligne}} I^2",
+        "m = \\frac{U_2}{U_1} = \\frac{N_2}{N_1} \\approx \\frac{I_1}{I_2}"
+      ]
+    },
+    {
+      "titre": "3. Puissance et bilan énergétique dans une installation",
+      "explication_complete": [
+        "Dans une installation domestique ou industrielle, la gestion de l'énergie électrique nécessite le calcul de la puissance active $P$, réactive $Q$ et apparente $S$. Le facteur de puissance $\\cos(\\varphi) = \\frac{P}{S}$ traduit le déphasage entre la tension et l'intensité.",
+        "Une mauvaise maîtrise du facteur de puissance entraîne des surintensités dans les installations, augmentant les pertes dans les câbles internes et nécessitant une facturation plus lourde par le fournisseur d'électricité."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul du coût de l'énergie",
+          "contenu": "L'énergie électrique consommée $E$ se calcule par le produit de la puissance active $P$ par la durée d'utilisation $t$ : $E = P \\cdot t$. L'énergie s'exprime en kilowattheures (kWh) lorsque la puissance est en kilowatts (kW) et le temps en heures (h)."
+        }
+      ],
+      "formules": [
+        "P = U I \\cos(\\varphi)",
+        "E = P \\cdot t"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul des pertes en ligne",
+      "enonce": "Une centrale thermique située près de Cap des Biches transporte une puissance électrique $P = 50\\text{ MW}$ sous une tension $U = 225\\text{ kV}$ à destination d'un poste de transformation à Dakar. La résistance totale des câbles de la ligne est $R = 15\\;\\Omega$. On suppose $\\cos(\\varphi) = 1$. Calculer l'intensité du courant dans la ligne, puis la puissance perdue par effet Joule.",
+      "corrige_etapes": [
+        "1. Expression de la puissance transportée : $P = U \\cdot I$.",
+        "2. Calcul de l'intensité $I$ : $I = \\frac{P}{U} = \\frac{50 \\times 10^6}{225 \\times 10^3} \\approx 222,22\\text{ A}$.",
+        "3. Calcul des pertes par effet Joule : $P_{\\text{pertes}} = R \\cdot I^2 = 15 \\times (222,22)^2 \\approx 740\\ 740,7\\text{ W}$, soit environ $740,7\\text{ kW}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Impact d'un changement de tension",
+      "enonce": "Reprenant les données de l'exercice 1 ($P = 50\\text{ MW}$, $R = 15\\;\\Omega$, $\\cos(\\varphi) = 1$), on envisage de transporter cette même puissance sous une tension de $63\\text{ kV}$ au lieu de $225\\text{ kV}$. 1. Calculer la nouvelle intensité du courant. 2. Calculer les nouvelles pertes par effet Joule et comparer avec le cas précédent.",
+      "corrige_etapes": [
+        "1. Nouvelle intensité : $I' = \\frac{50 \\times 10^6}{63 \\times 10^3} \\approx 793,65\\text{ A}$.",
+        "2. Nouvelles pertes : $P'_{\\text{pertes}} = R \\cdot (I')^2 = 15 \\times (793,65)^2 \\approx 9\\ 447\\ 515\\text{ W}$, soit environ $9,45\\text{ MW}$.",
+        "3. Comparaison : Les pertes sont multipliées par un facteur $\\left(\\frac{225}{63}\\right)^2 \\approx 12,75$, ce qui rend le transport à $63\\text{ kV}$ économiquement et techniquement non viable pour une telle puissance."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Étude d'un transformateur élévateur et de son réseau",
+      "enonce": "Un alternateur délivre une tension alternative sinusoïdale de valeur efficace $U_1 = 20\\text{ kV}$ et de fréquence $f = 50\\text{ Hz}$. Un transformateur parfait élève cette tension à $U_2 = 225\\text{ kV}$. Le primaire comporte $N_1 = 500$ spires. 1. Calculer le rapport de transformation $m$. 2. Déterminer le nombre de spires $N_2$ du secondaire. 3. Le transformateur alimente un réseau transmettant une puissance de $100\\text{ MW}$ avec un facteur de puissance $\\cos(\\varphi) = 0,85$. Calculer l'intensité du courant $I_2$ dans la ligne secondaire.",
+      "corrige_etapes": [
+        "1. Rapport de transformation : $m = \\frac{U_2}{U_1} = \\frac{225}{20} = 11,25$.",
+        "2. Nombre de spires au secondaire : $N_2 = m \\cdot N_1 = 11,25 \\times 500 = 5625$ spires.",
+        "3. Intensité $I_2$ dans la ligne : $P = U_2 \\cdot I_2 \\cdot \\cos(\\varphi) \\implies I_2 = \\frac{P}{U_2 \\cdot \\cos(\\varphi)} = \\frac{100 \\times 10^6}{225 \\times 10^3 \\times 0,85} \\approx 522,94\\text{ A}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un transformateur monophasé idéal raccordé à un alternateur d'un côté et à une ligne de transport de l'autre."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Facture d'électricité et consommation",
+      "enonce": "Dans un atelier de menuiserie à Thiès, un moteur électrique consomme une puissance active moyenne de $4,5\\text{ kW}$ avec un facteur de puissance $\\cos(\\varphi) = 0,80$ sous une tension de $380\\text{ V}$. L'atelier fonctionne 8 heures par jour pendant 30 jours. 1. Calculer l'énergie électrique consommée en kWh. 2. Sachant que le kWh est facturé à $110\\text{ FCFA}$, calculer le montant total de la facture pour ce mois.",
+      "corrige_etapes": [
+        "1. Durée totale de fonctionnement : $t = 8 \\times 30 = 240\\text{ h}$.",
+        "2. Énergie consommée : $E = P \\cdot t = 4,5\\text{ kW} \\times 240\\text{ h} = 1080\\text{ kWh}$.",
+        "3. Montant de la facture : $M = 1080 \\times 110 = 118\\ 800\\text{ FCFA}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principe physique fondamental sur lequel repose la production d'électricité par un alternateur ?",
+      "options": [
+        "L'effet Joule",
+        "L'induction électromagnétique",
+        "L'effet photoélectrique",
+        "L'effet thermoelectric"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'alternateur convertit l'énergie mécanique en énergie électrique grâce au phénomène d'induction électromagnétique découvert par Faraday."
+    },
+    {
+      "question": "Pourquoi transporte-t-on l'électricité sous haute tension ?",
+      "options": [
+        "Pour augmenter la vitesse des électrons dans les câbles",
+        "Pour réduire l'intensité du courant et ainsi minimiser les pertes par effet Joule",
+        "Pour simplifier la fabrication des pylônes électriques",
+        "Pour éliminer complètement la résistance des conducteurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Élever la tension permet de baisser l'intensité du courant pour une même puissance transportée, ce qui réduit considérablement les pertes par effet Joule ($P = R I^2$)."
+    },
+    {
+      "question": "Qu'est-ce qu'un transformateur parfait élévateur ?",
+      "options": [
+        "Un dispositif qui augmente la tension et diminue l'intensité sans pertes de puissance",
+        "Un dispositif qui augmente à la fois la tension et la puissance",
+        "Un dispositif fonctionnant uniquement en courant continu",
+        "Un appareil qui transforme l'énergie thermique en énergie électrique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le transformateur parfait conserve la puissance ($P_1 = P_2$) tout en modifiant les valeurs efficaces de la tension et de l'intensité."
+    },
+    {
+      "question": "Quelle est l'unité légale des pertes par effet Joule dans une ligne électrique ?",
+      "options": [
+        "Le Volt (V)",
+        "L'Ampère (A)",
+        "Le Watt (W)",
+        "Le Joule par seconde au carré ($\\text{J}/\\text{s}^2$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les pertes par effet Joule représentent une puissance thermique dissipée, elles s'expriment donc en Watts (W)."
+    },
+    {
+      "question": "Si la tension de transport est multipliée par 4, que deviennent les pertes par effet Joule pour une puissance transportée identique ?",
+      "options": [
+        "Elles sont divisées par 4",
+        "Elles sont multipliées par 4",
+        "Elles sont divisées par 16",
+        "Elles restent inchangées"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les pertes varient en $I^2$. Si la tension est multipliée par 4, l'intensité est divisée par 4, et les pertes sont divisées par $4^2 = 16$."
+    },
+    {
+      "question": "Au Sénégal, quel organisme gère principalement la production, le transport et la distribution de l'électricité ?",
+      "options": [
+        "La Senelec",
+        "L'OMVS",
+        "La Sones",
+        "L'Aser"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Société Nationale d'Électricité du Sénégal (Senelec) est l'acteur central du secteur électrique national."
+    }
+  ],
+  "fiche_memo": [
+    "Un alternateur produit de l'électricité par induction électromagnétique grâce à la rotation d'un rotor magnétique devant un stator bobiné.",
+    "Le transport de l'électricité sur de grandes distances s'effectue sous haute et très haute tension pour limiter les pertes énergétiques.",
+    "Les pertes par effet Joule dans une ligne de résistance $R$ parcourue par un courant $I$ valent $P_{\\text{pertes}} = R \\cdot I^2$.",
+    "Le transformateur ne fonctionne qu'en régime alternatif sinusoïdal et permet de modifier les valeurs de tension selon le rapport $m = \\frac{U_2}{U_1} = \\frac{N_2}{N_1}$.",
+    "Pour un transformateur parfait, la puissance transmise au secondaire est égale à la puissance absorbée au primaire : $P_1 = P_2$.",
+    "L'énergie électrique consommée se calcule par la relation $E = P \\cdot t$ et s'exprime généralement en kilowattheures (kWh)."
+  ],
+  "lexique": [
+    {
+      "terme": "Alternateur",
+      "definition": "Machine synchrone convertissant l'énergie mécanique de rotation en énergie électrique alternative."
+    },
+    {
+      "terme": "Induction électromagnétique",
+      "definition": "Phénomène physique par lequel une force électromotrice est induite dans un circuit électrique soumis à un flux magnétique variable."
+    },
+    {
+      "terme": "Effet Joule",
+      "definition": "Dégagement de chaleur provoqué par le passage d'un courant électrique à travers un conducteur muni d'une résistance."
+    },
+    {
+      "terme": "Transformateur",
+      "definition": "Appareil statique à induction magnétique destiné à modifier les valeurs de tension et d'intensité d'un courant alternatif."
+    },
+    {
+      "terme": "Facteur de puissance",
+      "definition": "Rapport de la puissance active sur la puissance apparente, noté $\\cos(\\varphi)$."
+    },
+    {
+      "terme": "Mix énergétique",
+      "definition": "Répartition des différentes sources d'énergie primaire utilisées pour satisfaire la demande d'électricité d'une région ou d'un pays."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude de la production d'électricité par alternateur, des principes de transport haute tension et de la minimisation des pertes par effet Joule à l'aide des transformateurs."
+}

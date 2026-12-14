@@ -1,0 +1,317 @@
+{
+  "id": "tle-maths-04-logarithme-neperien",
+  "niveau": "terminale",
+  "serie": "L, S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La fonction logarithme népérien (ln)",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Maîtriser les propriétés algébriques de la fonction logarithme népérien sur l'intervalle ]0 ; +\\infty[",
+    "Connaître les limites usuelles et les croissances comparées associées à la fonction ln",
+    "Dériver et étudier des fonctions comportant le logarithme népérien",
+    "Résoudre rigoureusement des équations et inéquations en tenant compte du domaine de validité"
+  ],
+  "prerequis": [
+    "Propriétés des fonctions dérivées et des primitives",
+    "Continuité et limites de fonctions",
+    "Fonction exponentielle népérienne"
+  ],
+  "sections": [
+    {
+      "titre": "1. Définition et propriétés algébriques",
+      "explication_complete": [
+        "La fonction exponentielle est continue et strictement croissante sur \\mathbb{R}, et réalise une bijection de \\mathbb{R} sur l'intervalle ]0 ; +\\infty[. Sa fonction réciproque est appelée fonction logarithme népérien, notée \\ln.",
+        "Par conséquent, pour tout réel $x > 0$ et pour tout réel $y$, l'égalité $y = \\ln(x)$ équivaut à $x = e^y$. De plus, on a la relation fondamentale $\\ln(e) = 1$ et $\\ln(1) = 0$.",
+        "Les propriétés algébriques découlent directement des propriétés de la fonction exponentielle. Elles permettent de transformer des produits en sommes, des quotients en différences et des puissances en produits."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Propriétés algébriques fondamentales",
+          "contenu": "Pour tous réels strictement positifs $a$ et $b$, et pour tout entier relatif $n$ :\n1. $\\ln(a \\times b) = \\ln(a) + \\ln(b)$\n2. $\\ln\\left(\\frac{1}{b}\\right) = -\\ln(b)$\n3. $\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)$\n4. $\\ln(a^n) = n\\ln(a)$\n5. $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln(a)$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Simplification d'expressions logarithmiques",
+          "contenu": "Pour simplifier ou calculer la valeur d'une expression contenant des logarithmes, on commence toujours par déterminer son domaine de définition. Ensuite, on décompose les nombres à l'intérieur du logarithme en facteurs premiers pour appliquer les règles sur les produits, quotients et puissances."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Simplification de A",
+          "contenu": "Soit $A = \\ln(8) + \\ln(2) - 3\\ln(2)$. Calculons $A$.\nOn sait que $8 = 2^3$. Donc $\\ln(8) = \\ln(2^3) = 3\\ln(2)$.\nAlors $A = 3\\ln(2) + \\ln(2) - 3\\ln(2) = \\ln(2)$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs fréquentes",
+          "contenu": "Il ne faut jamais confondre $\\ln(a + b)$ avec $\\ln(a) + \\ln(b)$. Aucune formule algébrique simple n'existe pour le logarithme d'une somme. De même, veillez à toujours vérifier que les arguments des logarithmes sont strictement positifs avant toute manipulation."
+        }
+      ],
+      "formules": [
+        "\\ln(ab) = \\ln(a) + \\ln(b)",
+        "\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)",
+        "\\ln(a^n) = n\\ln(a)"
+      ]
+    },
+    {
+      "titre": "2. Étude analytique : dérivée et variations",
+      "explication_complete": [
+        "Puisque la fonction logarithme népérien est la réciproque de la fonction exponentielle, elle hérite de ses propriétés de dérivabilité. La fonction $\\ln$ est dérivable, et par conséquent continue, sur l'intervalle ouvert ]0 ; +\\infty[.",
+        "Le calcul de la dérivée montre que pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$. Comme $x > 0$, cette dérivée est strictement positive sur tout l'intervalle ]0 ; +\\infty[.",
+        "Cette stricte positivité de la dérivée démontre que la fonction logarithme népérien est strictement croissante sur ]0 ; +\\infty[."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Dérivée de la fonction ln et fonctions composées",
+          "contenu": "1. Pour tout $x \\in ]0 ; +\\infty[$, $\\ln'(x) = \\frac{1}{x}$.\n2. Si une fonction $u$ est dérivable et strictement positive sur un intervalle $I$, alors la fonction $\\ln(u)$ est dérivable sur $I$ et sa dérivée est $(\\ln(u))' = \\frac{u'}{u}$.\n3. Plus généralement, si $u$ ne s'annule pas sur $I$, la fonction $\\ln(|u|)$ a pour dérivée $\\frac{u'}{u}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Recherche d'une primitive de type u'/u",
+          "contenu": "Pour trouver une primitive d'une fonction rationnelle de la forme $\\frac{u'(x)}{u(x)}$ sur un intervalle où $u$ est strictement positive, on reconnaît immédiatement la forme $\\ln(u(x)) + K$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Dérivation d'une fonction composée",
+          "contenu": "Soit $f$ définie sur $]1 ; +\\infty[$ par $f(x) = \\ln(x^2 - 1)$.\nPosons $u(x) = x^2 - 1$. Sur $]1 ; +\\infty[$, $u(x) > 0$. $u$ est dérivable et $u'(x) = 2x$.\nPar conséquent, $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{2x}{x^2 - 1}$."
+        }
+      ],
+      "formules": [
+        "(\\ln(x))' = \\frac{1}{x}",
+        "(\\ln(u))' = \\frac{u'}{u}"
+      ]
+    },
+    {
+      "titre": "3. Limites usuelles et croissances comparées",
+      "explication_complete": [
+        "L'étude aux bornes de l'ensemble de définition ]0 ; +\\infty[ met en évidence deux limites fondamentales : en $0^+$, la fonction tend vers $-\\infty$, et en $+\\infty$, elle tend vers $+\\infty$ de manière très lente.",
+        "Les croissances comparées permettent de lever certaines indéterminations impliquant des puissances de $x$, la fonction exponentielle et la fonction logarithme népérien.",
+        "Ces outils sont indispensables pour l'étude complète des branches infinies et des asymptotes des courbes représentatives."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Limites de référence",
+          "contenu": "1. $\\lim_{x \\to 0^+} \\ln(x) = -\\infty$\n2. $\\lim_{x \\to +\\infty} \\ln(x) = +\\infty$\n3. Croissances comparées :\n- Pour tout entier $n \\ge 1$, $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0$\n- $\\lim_{x \\to 0^+} x^n \\ln(x) = 0$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Levée d'indétermination par croissance comparée",
+          "contenu": "Face à une forme indéterminée du type $\\frac{\\ln(x)}{x}$ en $+\\infty$, on utilise directement le résultat de cours ou on procède par changement de variable si l'expression comporte des puissances particulières."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul d'une limite avec ln",
+          "contenu": "Calculons $\\lim_{x \\to +\\infty} (x - \\ln(x))$.\nOn factorise par $x$ : $x - \\ln(x) = x\\left(1 - \\frac{\\ln(x)}{x}\\right)$.\nOr $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0$ (croissance comparée). Donc par produit, $\\lim_{x \\to +\\infty} (x - \\ln(x)) = +\\infty$."
+        }
+      ],
+      "formules": [
+        "\\lim_{x \\to 0^+} \\ln(x) = -\\infty",
+        "\\lim_{x \\to +\\infty} \\ln(x) = +\\infty",
+        "\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0"
+      ]
+    },
+    {
+      "titre": "4. Équations, inéquations et systèmes",
+      "explication_complete": [
+        "La résolution d'équations ou d'inéquations comportant des logarithmes népériens requiert une rigueur absolue quant au domaine de validité. Toute solution trouvée doit appartenir strictement à l'ensemble de définition initial.",
+        "L'injectivité de la fonction logarithme népérien permet de transformer une équation de la forme $\\ln(A) = \\ln(B)$ en l'équation algébrique $A = B$, à condition que $A > 0$ et $B > 0$.",
+        "Pour les inéquations, la stricte croissance de la fonction permet de conserver le sens des inégalités lors de l'application de l'exponentielle ou de la comparaison des logarithmes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équivalences fondamentales",
+          "contenu": "Pour tous réels $A > 0$ et $B > 0$ :\n1. $\\ln(A) = \\ln(B) \\iff A = B$\n2. $\\ln(A) \\le \\ln(B) \\iff A \\le B$\n3. $\\ln(A) = b \\iff A = e^b$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Étapes de résolution d'une équation avec ln",
+          "contenu": "1. Déterminer l'ensemble de définition (domaine de validité) où tous les arguments des logarithmes sont strictement positifs.\n2. Regrouper les termes logarithmiques en utilisant les propriétés algébriques pour se ramener à $\\ln(A) = \\ln(B)$ ou $\\ln(A) = c$.\n3. Appliquer l'équivalence et résoudre l'équation algébrique.\n4. Conclure en intersectionnant les solutions obtenues avec le domaine de validité."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Résolution d'une équation",
+          "contenu": "Résoudre dans $\\mathbb{R}$ l'équation : $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$.\n1. Domaine de validité : $x - 1 > 0$ et $x + 2 > 0 \\iff x > 1$. Donc $D = ]1 ; +\\infty[$.\n2. L'équation devient : $\\ln((x - 1)(x + 2)) = \\ln(4)$.\n3. Par injectivité : $(x - 1)(x + 2) = 4 \\iff x^2 + x - 2 = 4 \\iff x^2 + x - 6 = 0$.\n4. Le discriminant est $\\Delta = 1 - 4(1)(-6) = 25$. Les racines sont $x_1 = \\frac{-1-5}{2} = -3$ et $x_2 = \\frac{-1+5}{2} = 2$.\n5. Seul $x = 2$ appartient à $D$. L'ensemble solution est $S = \\{2\\}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Oubli du domaine de validité",
+          "contenu": "Ne jamais omettre de préciser l'ensemble de définition au tout début de la résolution. Accepter une valeur négative ou nulle pour un argument de logarithme invalide l'exercice."
+        }
+      ],
+      "formules": [
+        "\\ln(A) = \\ln(B) \\implies A = B \\text{ (sur } ]0;+\\infty[ \\text{)}",
+        "\\ln(x) = b \\iff x = e^b"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculs de base et simplifications",
+      "enonce": "Simplifier les expressions suivantes en précisant le domaine de validité :\na) $A = \\ln(e^3) + \\ln\\left(\\frac{1}{e^2}\\right)$\nb) $B = \\ln(75) - 2\\ln(5) + \\ln\\left(\\frac{1}{3}\\right)$",
+      "corrige_etapes": [
+        "Pour l'expression A : $\\ln(e^3) = 3$ et $\\ln(e^{-2}) = -2$. Ainsi $A = 3 - 2 = 1$.",
+        "Pour l'expression B : le domaine de validité est $\\mathbb{R}_+$ car les arguments sont des constantes strictement positives.",
+        "On décompose $75$ en facteurs premiers : $75 = 3 \\times 5^2$.",
+        "On applique les propriétés : $B = \\ln(3) + 2\\ln(5) - 2\\ln(5) - \\ln(3) = 0$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Étude d'une fonction log à Dakar",
+      "enonce": "Une entreprise de transport à Dakar modélise son chiffre d'affaires (en millions de FCFA) par la fonction $f$ définie sur $]0 ; 10]$ par $f(t) = t^2 \\ln(t)$. Déterminer la fonction dérivée $f'$ et étudier son signe sur l'intervalle d'étude.",
+      "corrige_etapes": [
+        "La fonction $f$ est un produit de deux fonctions dérivables sur $]0 ; 10]$ : $u(t) = t^2$ et $v(t) = \\ln(t)$.",
+        "On a $u'(t) = 2t$ et $v'(t) = \\frac{1}{t}$.",
+        "D'après la formule de dérivée d'un produit $(uv)' = u'v + uv'$ : $f'(t) = 2t\\ln(t) + t^2 \\times \\frac{1}{t} = 2t\\ln(t) + t = t(2\\ln(t) + 1)$.",
+        "Pour tout $t \\in ]0 ; 10]$, $t > 0$. Le signe de $f'(t)$ est donc celui de $2\\ln(t) + 1$.",
+        "$2\\ln(t) + 1 > 0 \\iff \\ln(t) > -\\frac{1}{2} \\iff t > e^{-1/2} = \\frac{1}{\\sqrt{e}}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Résolution d'une équation logarithmique",
+      "enonce": "Résoudre dans $\\mathbb{R}$ l'équation suivante : $\\ln(x) + \\ln(x - 3) = \\ln(4x - 12)$.",
+      "corrige_etapes": [
+        "1. Détermination du domaine de validité : on doit avoir $x > 0$, $x - 3 > 0$ et $4x - 12 > 0$. Cela donne $x > 3$. Le domaine est $D = ]3 ; +\\infty[$.",
+        "2. Transformation du membre de gauche : $\\ln(x(x - 3)) = \\ln(4x - 12)$.",
+        "3. Par injectivité de la fonction ln : $x(x - 3) = 4x - 12$.",
+        "4. Développement et mise sous forme canonique : $x^2 - 3x = 4x - 12 \\iff x^2 - 7x + 12 = 0$.",
+        "5. Calcul du discriminant : $\\Delta = (-7)^2 - 4(1)(12) = 49 - 48 = 1$.",
+        "6. Racines : $x_1 = \\frac{7 - 1}{2} = 3$ et $x_2 = \\frac{7 + 1}{2} = 4$.",
+        "7. Comparaison avec le domaine $D = ]3 ; +\\infty[$ : $3$ est exclu car l'intervalle est ouvert en $3$. Seul $x = 4$ convient. $S = \\{4\\}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème type Baccalauréat - Étude complète",
+      "enonce": "Soit la fonction $g$ définie sur $]0 ; +\\infty[$ par $g(x) = 1 - x + x\\ln(x)$.\n1. Calculer les limites de $g$ en $0^+$ et en $+\\infty$.\n2. Calculer $g'(x)$ et en déduire le sens de variation de $g$.\n3. Dresser le tableau de variations complet de $g$.",
+      "corrige_etapes": [
+        "1. Limite en $0^+$ : $\\lim_{x \\to 0^+} x\\ln(x) = 0$ (croissance comparée). Comme $\\lim_{x \\to 0^+} (1 - x) = 1$, on a $\\lim_{x \\to 0^+} g(x) = 1$.",
+        "Limite en $+\\infty$ : $g(x) = 1 + x(\\ln(x) - 1)$. Comme $\\lim_{x \\to +\\infty} x = +\\infty$ et $\\lim_{x \\to +\\infty} (\\ln(x) - 1) +\\infty$, par produit $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
+        "2. Dérivée : $g'(x) = 0 - 1 + (1\\ln(x) + x \\times \\frac{1}{x}) = -1 + \\ln(x) + 1 = \\ln(x)$.",
+        "3. Signe de $g'(x)$ : $\\ln(x) > 0 \\iff x > 1$. La fonction $g$ est donc décroissante sur $]0 ; 1]$ et croissante sur $[1 ; +\\infty[$.",
+        "4. Valeur minimale : $g(1) = 1 - 1 + 1\\ln(1) = 0$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe représentative de la fonction g montrant un minimum en (1, 0) et une asymptote verticale cachée par la limite finie en 0."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'ensemble de définition de la fonction f définie par f(x) = ln(2 - 3x) ?",
+      "options": [
+        "\\mathbb{R}",
+        "]-\\infty ; \\frac{2}{3}[",
+        "]\\frac{2}{3} ; +\\infty[",
+        "[0 ; +\\infty["
+      ],
+      "correctIndex": 1,
+      "explanation": "L'argument du logarithme doit être strictement positif : $2 - 3x > 0 \\iff 3x < 2 \\iff x < \\frac{2}{3}$. L'intervalle est donc $]-\\infty ; \\frac{2}{3}[$."
+    },
+    {
+      "question": "Que vaut la limite de \\frac{\\ln(x)}{x} lorsque x tend vers +\\infty ?",
+      "options": [
+        "+\\infty",
+        "-\\infty",
+        "0",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est un résultat fondamental de croissance comparée : la puissance l'emporte sur le logarithme en $+\\infty$, la limite est donc 0."
+    },
+    {
+      "question": "Quelle est la dérivée de la fonction f(x) = \\ln(x^2 + 1) sur \\mathbb{R} ?",
+      "options": [
+        "\\frac{1}{x^2 + 1}",
+        "\\frac{2x}{x^2 + 1}",
+        "\\frac{2x}{2x}",
+        "2x\\ln(x^2 + 1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "On applique la formule $(\\ln(u))' = \\frac{u'}{u}$ avec $u(x) = x^2 + 1$, d'où $u'(x) = 2x$. La dérivée est $\\frac{2x}{x^2 + 1}$."
+    },
+    {
+      "question": "Quelle est la solution de l'équation ln(x) = 2 dans \\mathbb{R} ?",
+      "options": [
+        "x = 2",
+        "x = \\ln(2)",
+        "x = e^2",
+        "x = \\sqrt{e}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition de la réciproque, $\\ln(x) = 2 \\iff x = e^2$."
+    },
+    {
+      "question": "Parmi ces propositions, laquelle est fausse pour tous a > 0 et b > 0 ?",
+      "options": [
+        "\\ln(ab) = \\ln(a) + \\ln(b)",
+        "\\ln(a+b) = \\ln(a) + \\ln(b)",
+        "\\ln(a^n) = n\\ln(a)",
+        "\\ln(1/a) = -\\ln(a)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le logarithme d'une somme n'est pas égal à la somme des logarithmes. Cette proposition est fausse."
+    },
+    {
+      "question": "Quelle est la valeur de \\ln(1) ?",
+      "options": [
+        "1",
+        "e",
+        "0",
+        "-\\infty"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, puisque $e^0 = 1$, on a $\\ln(1) = 0$."
+    }
+  ],
+  "fiche_memo": [
+    "La fonction ln est définie, continue et strictement croissante sur ]0 ; +\\infty[.",
+    "Propriétés algébriques clés : \\ln(ab) = \\ln(a) + \\ln(b), \\ln(a/b) = \\ln(a) - \\ln(b), \\ln(a^n) = n\\ln(a).",
+    "Limites aux bornes : \\lim_{x \\to 0^+} \\ln(x) = -\\infty$ et \\lim_{x \\to +\\infty} \\ln(x) = +\\infty$.",
+    "Dérivée usuelle : (\\ln(x))' = \\frac{1}{x} et dérivée composée : (\\ln(u))' = \\frac{u'}{u}.",
+    "Croissance comparée essentielle : \\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0 pour tout n \\ge 1.",
+    "Toujours déterminer le domaine de validité (arguments > 0) avant de résoudre une équation avec ln."
+  ],
+  "lexique": [
+    {
+      "terme": "Logarithme népérien",
+      "definition": "Fonction réciproque de la fonction exponentielle népérienne, notée ln."
+    },
+    {
+      "terme": "Domaine de validité",
+      "definition": "Ensemble des valeurs pour lesquelles les expressions sous le logarithme sont strictement positives."
+    },
+    {
+      "terme": "Croissance comparée",
+      "definition": "Étude comparative de la vitesse de variation à l'infini entre fonctions polynomiales, exponentielles et logarithmiques."
+    },
+    {
+      "terme": "Injectivité",
+      "definition": "Propriété d'une fonction pour laquelle des images égales impliquent des antécédents égaux."
+    },
+    {
+      "terme": "Fonction réciproque",
+      "definition": "Fonction qui inverse l'action d'une bijection initiale, transformant l'ensemble de départ en ensemble d'arrivée."
+    },
+    {
+      "terme": "Primitive",
+      "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Analyse",
+  "resume_court": "Chapitre complet sur la fonction logarithme népérien : propriétés algébriques, dérivation, limites, croissances comparées et résolution d'équations."
+}

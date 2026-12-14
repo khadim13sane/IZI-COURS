@@ -1,0 +1,240 @@
+{
+  "id": "tle-hist-04-causes-decolonisation",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "histoire",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Les causes générales de la décolonisation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les causes internes de la montée des nationalismes dans les colonies",
+    "Expliquer les facteurs externes favorables après 1945 tels que l'affaiblissement européen, le rôle des superpuissances et de l'ONU",
+    "Analyser la portée historique de la Conférence de Bandoeng en 1955",
+    "Comprendre l'émergence du Tiers-Monde sur la scène internationale"
+  ],
+  "prerequis": [
+    "La Seconde Guerre mondiale et ses bilans humains et matériels",
+    "L'impérialisme et la domination coloniale en Afrique et en Asie au XIXe siècle",
+    "La Charte de l'Atlantique de 1941"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les facteurs internes de la décolonisation : la maturation des nationalismes",
+      "explication_complete": [
+        "La dynamique de la décolonisation ne s'explique pas uniquement par les bouleversements exogènes consécutifs à la Seconde Guerre mondiale ; elle trouve également ses racines profondes dans les mutations internes des sociétés colonisées.",
+        "L'exploitation économique brutale, matérialisée par le pacte colonial, le travail forcé et l'expropriation des terres arables, a généré un mécontentement généralisé. Les populations, en particulier dans les territoires soumis à l'administration directe ou indirecte comme en Afrique Occidentale Française, ont subi des ponctions démographiques et économiques sévères.",
+        "Parallèlement, l'introduction de l'école coloniale, bien que conçue à l'origine pour former des auxiliaires dociles à l'administration, a paradoxalement accouché d'une élite intellectuelle nationaliste. Des figures majeures formées dans les métropoles ou dans les établissements d'élite, tels que Léopold Sédar Senghor ou Ho Chi Minh, ont assimilé les concepts politiques occidentaux (droits de l'homme, autodétermination, démocratie) pour mieux contester la légitimité du système colonial.",
+        "Enfin, l'émergence d'une conscience nationaliste s'est structurée à travers la création de syndicats, de partis politiques et d'associations culturelles. Les anciens combattants, nombreux à avoir versé leur sang pour la métropole en Europe, sont rentrés au pays avec un regard transformé sur le colonisateur, exigeant la reconnaissance de leurs droits et l'égalité des statuts."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le réveil nationaliste",
+          "contenu": "La prise de conscience nationaliste dans les colonies est le fruit d'une double réaction : le rejet de l'exploitation économique et l'appropriation des concepts politiques occidentaux par l'intelligentsia locale."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser un facteur interne en dissertation",
+          "contenu": "Pour traiter des causes internes, il faut éviter de les réduire à une simple réaction spontanée. Il convient de structurer l'analyse autour de trois axes : les frustrations socio-économiques, le rôle de l'élite scolarisée et l'impact des anciens combattants."
+        }
+      ]
+    },
+    {
+      "titre": "2. Les facteurs externes : l'onde de choc de la Seconde Guerre mondiale et le nouvel ordre mondial",
+      "explication_complete": [
+        "La Seconde Guerre mondiale constitue un véritable séisme pour les empires coloniaux. L'effondrement militaire rapide de la France et des Pays-Bas en 1940, ainsi que les défaites initiales de la Grande-Bretagne face au Japon en Asie, ont brisé le mythe de l'invincibilité de l'homme blanc et de la supériorité civilisationnelle européenne.",
+        "Sur le plan géopolitique, l'émergence de deux superpuissances anticolonialistes, les États-Unis et l'URSS, redessine les équilibres mondiaux. Les États-Unis, fondés sur une tradition anticoloniale et soucieux d'ouvrir les marchés protégés des empires européens, favorisent l'émancipation sous conditions de la tutelle occidentale. L'URSS, quant à elle, fidèle au dogme marxiste-léniniste, soutient activement les mouvements de libération nationale qu'elle perçoit comme le prolongement de la lutte contre le capitalisme mondial.",
+        "La création de l'Organisation des Nations Unies (ONU) en 1945 insuffle une dynamique institutionnelle irréversible. La Charte des Nations Unies consacre le principe du 'droit des peuples à disposer d'eux-mêmes'. L'Assemblée générale de l'ONU devient une tribune privilégiée où les pays colonisés et leurs alliés dénoncent régulièrement les tares de l'ordre colonial."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "L'attitude ambiguë des superpuissances",
+          "contenu": "Bien que les États-Unis et l'URSS soient officiellement anticoloniaux, leur opposition dans le cadre de la Guerre froide les conduit souvent à subordonner le soutien aux mouvements de décolonisation à leurs intérêts stratégiques respectifs."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'impact de la Charte de l'Atlantique (1941)",
+          "contenu": "Signée par Roosevelt et Churchill, la Charte de l'Atlantique proclame le droit de tous les peuples à choisir la forme de gouvernement sous laquelle ils vivent. Bien que Churchill ait tenté de restreindre sa portée à l'Europe occupée, les nationalistes coloniaux l'ont brandie comme un engagement universel."
+        }
+      ]
+    },
+    {
+      "titre": "3. La Conférence de Bandoeng (1955) et l'émergence du Tiers-Monde",
+      "explication_complete": [
+        "Tenue du 18 au 24 avril 1955 en Indonésie, la Conférence de Bandoeng rassemble vingt-neuf pays d'Afrique et d'Asie nouvellement indépendants ou en lutte pour leur émancipation. C'est la première grande conférence internationale de pays non-blancs se tenant sans la participation des puissances européennes ou des superpuissances.",
+        "Sous l'impulsion de leaders charismatiques tels que Nehru (Inde), Sukarno (Indonésie), Chou En-lai (Chine) ou Gamal Abdel Nasser (Égypte), Bandoeng consacre la condamnation sans appel du colonialisme sous toutes ses formes, qualifié de 'fléau'. La conférence proclame l'égalité souveraine de toutes les nations, qu'elles soient grandes ou petites.",
+        "Cet événement historique consacre l'émergence politique du 'Tiers-Monde', concept forgé par l'économiste Alfred Sauvy par analogie avec le Tiers État de la Révolution française. Ce groupe de pays refuse d'être réduit à un simple enjeu dans la bipolarisation Est-Ouest et pose les jalons du futur mouvement des Non-Alignés. Bandoeng insuffle ainsi une énergie nouvelle aux processus de décolonisation encore en cours, notamment en Afrique subsaharienne et en Algérie."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Bandoeng et le Tiers-Monde",
+          "contenu": "Bandoeng marque le passage des peuples colonisés de l'objet de l'histoire internationale au sujet agissant, en s'affirmant comme une force autonome sur l'échiquier mondial."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Restituer l'importance de Bandoeng",
+          "contenu": "Dans une copie d'examen, il faut analyser Bandoeng à travers une triple dimension : symbolique (fin du eurocentrisme), politique (condonation du colonialisme) et géopolitique (naissance de la contestation du bipolarisme)."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des facteurs internes et externes",
+      "enonce": "Classez les éléments suivants selon qu'ils relèvent de facteurs internes ou externes de la décolonisation : A. La création de l'ONU en 1945 ; B. L'action des anciens combattants sénégalais rentrant d'Europe ; C. L'affaiblissement militaire de la France et de la Grande-Bretagne ; D. L'émergence d'une élite intellectuelle locale formées dans les écoles coloniales.",
+      "corrige_etapes": [
+        "Étape 1 : Définir le critère de distinction (interne = dynamique propre aux sociétés colonisées ; externe = bouleversements géopolitiques mondiaux).",
+        "Étape 2 : Analyser l'élément A (Création de l'ONU) -> Facteur externe.",
+        "Étape 3 : Analyser l'élément B (Action des anciens combattants) -> Facteur interne.",
+        "Étape 4 : Analyser l'élément C (Affaiblissement militaire des métropoles) -> Facteur externe.",
+        "Étape 5 : Analyser l'élément D (Élite intellectuelle locale) -> Facteur interne."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'impact psychologique de la Seconde Guerre mondiale",
+      "enonce": "Expliquez en un paragraphe rédigé comment la défaite française de juin 1940 a bouleversé le rapport psychologique entre le colonisateur et le colonisé en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le contexte de la défaite de 1940 face à l'Allemagne nazie.",
+        "Étape 2 : Mettre en évidence le mythe colonial de l'invincibilité et de la supériorité absolue de l'Europe.",
+        "Étape 3 : Montrer comment cet effondrement militaire a libéré la parole nationaliste et ruiné le prestige de l'administration coloniale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Les causes de la décolonisation",
+      "enonce": "Sujet : 'La décolonisation est avant tout le produit de la Seconde Guerre mondiale.' Discutez cette affirmation en montrant l'articulation entre facteurs externes et internes.",
+      "corrige_etapes": [
+        "Étape 1 : Introduction amenant le sujet, problématisant la part respective des facteurs exogènes (guerre, superpuissances) et endogènes (nationalismes locaux) et annonçant le plan.",
+        "Étape 2 : Première partie : La Seconde Guerre mondiale et les facteurs externes comme catalyseurs décisifs (affaiblissement des métropoles, rôle de l'ONU, pressions des USA et de l'URSS).",
+        "Étape 3 : Deuxième partie : Les facteurs internes comme fondements indispensables de la décolonisation (maturation des nationalismes, rôle des élites, syndicalisme, exaspération face au pacte colonial).",
+        "Étape 4 : Troisième partie : La convergence des luttes et l'institutionnalisation de la contestation avec la Conférence de Bandoeng (1955).",
+        "Étape 5 : Conclusion dressant un bilan synthétique et ouvrant sur l'accès des pays africains à la souveraineté."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "La portée historique de Bandoeng",
+      "enonce": "Répondez par Vrai ou Faux en justifiant votre choix : 'La Conférence de Bandoeng en 1955 s'est déroulée en présence des représentants des États-Unis et de l'URSS pour arbitrer les conflits coloniaux.'",
+      "corrige_etapes": [
+        "Étape 1 : Analyser l'énoncé de l'affirmation.",
+        "Étape 2 : Constater que Bandoeng rassemble exclusivement des pays d'Asie et d'Afrique, sans la participation des superpuissances ou des anciennes métropoles.",
+        "Étape 3 : Conclure que l'affirmation est fausse et formuler la justification correcte."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel événement majeur de la Seconde Guerre mondiale a brisé le mythe de l'invincibilité des puissances coloniales européennes ?",
+      "options": [
+        "La signature du Traité de Versailles",
+        "La défaite de la France en juin 1940",
+        "La création de la Société des Nations",
+        "La crise de Berlin"
+      ],
+      "correctIndex": 1,
+      "explanation": "La défaite rapide de la France en 1940 face à l'Allemagne a ruiné le prestige de l'État colonial et montré sa vulnérabilité."
+    },
+    {
+      "question": "Quelle superpuissance, par opposition idéologique au capitalisme, a soutenu les mouvements de libération nationale au nom du marxisme-léninisme ?",
+      "options": [
+        "Les États-Unis",
+        "L'URSS",
+        "Le Royaume-Uni",
+        "La France"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'URSS percevait la décolonisation comme une étape affaiblissant l'impérialisme capitaliste mondial."
+    },
+    {
+      "question": "En quelle année s'est tenue la Conférence de Bandoeng ?",
+      "options": [
+        "1945",
+        "1950",
+        "1955",
+        "1960"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Conférence de Bandoeng s'est déroulée du 18 au 24 avril 1955 en Indonésie."
+    },
+    {
+      "question": "Qui est l'auteur du concept de 'Tiers-Monde', par analogie avec le Tiers État ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Alfred Sauvy",
+        "Jawaharlal Nehru",
+        "Gamal Abdel Nasser"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est l'économiste et démographe français Alfred Sauvy qui a forgé le terme en 1952."
+    },
+    {
+      "question": "Quel principe fondamental de l'ONU, inscrit dans sa charte de 1945, a servi d'argument juridique aux nationalistes coloniaux ?",
+      "options": [
+        "Le libre-échange douanier",
+        "Le droit des peuples à disposer d'eux-mêmes",
+        "L'interdiction absolue de la guerre",
+        "Le monopole de l'énergie nucléaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le droit des peuples à disposer d'eux-mêmes est le fondement juridique international invoqué pour contester la légitimité du colonialisme."
+    },
+    {
+      "question": "Laquelle de ces options constitue un facteur interne de la décolonisation ?",
+      "options": [
+        "La création de l'ONU",
+        "L'action des syndicats et des partis politiques locaux",
+        "La doctrine Truman",
+        "La signature de la Charte de l'Atlantique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'organisation politique locale, à travers les partis et les syndicats, relève de la dynamique interne des colonies."
+    }
+  ],
+  "fiche_memo": [
+    "La décolonisation résulte de la conjugaison de facteurs internes (montée des nationalismes, élites formées, frustrations socio-économiques) et externes (Seconde Guerre mondiale, attitude des superpuissances, rôle de l'ONU).",
+    "La défaite de la France en 1940 et les revers britanniques en Asie détruisent le mythe de la supériorité européenne.",
+    "Les États-Unis et l'URSS, pour des raisons géopolitiques et idéologiques propres, affichent une posture anticoloniale après 1945.",
+    "La Charte de l'ONU consacre le principe du droit des peuples à disposer d'eux-mêmes, offrant une tribune légitime aux nationalistes.",
+    "La Conférence de Bandoeng (avril 1955) rassemble 29 pays d'Asie et d'Afrique et condamne formellement le colonialisme.",
+    "Bandoeng consacre l'émergence du Tiers-Monde comme force géopolitique autonome refusant la bipolarisation de la Guerre froide."
+  ],
+  "lexique": [
+    {
+      "terme": "Décolonisation",
+      "definition": "Processus historique par lequel un territoire colonial accède à l'indépendance et à la souveraineté internationale."
+    },
+    {
+      "terme": "Pacte colonial",
+      "definition": "Système économique inégalitaire organisé par la métropole pour exploiter les ressources des colonies au seul profit de son économie."
+    },
+    {
+      "terme": "Tiers-Monde",
+      "definition": "Ensemble des pays d'Asie, d'Afrique et d'Amérique latine qui, issus de la décolonisation, partagent des défis de développement et refusent l'alignement sur les blocs Est-Ouest."
+    },
+    {
+      "terme": "Nationalisme",
+      "definition": "Idéologie et mouvement politique revendiquant l'émancipation d'un peuple colonisé et la création d'un État souverain."
+    },
+    {
+      "terme": "Bipolarisation",
+      "definition": "Division de la scène internationale pendant la Guerre froide autour de deux superpuissances antagonistes : les États-Unis et l'URSS."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie des causes de la décolonisation à travers l'analyse croisée des facteurs internes (maturation des nationalismes, élites) et externes (impact de la Seconde Guerre mondiale, rôle de l'ONU et des superpuissances), couronnée par l'étude de la Conférence de Bandoeng (1955) et l'émergence du Tiers-Monde."
+}

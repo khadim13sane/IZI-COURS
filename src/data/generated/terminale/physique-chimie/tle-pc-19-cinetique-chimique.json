@@ -1,0 +1,265 @@
+{
+  "id": "tle-pc-19-cinetique-chimique",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Cinétique chimique",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Définir et calculer graphiquement la vitesse volumique de formation ou de disparition et la vitesse de réaction",
+    "Déterminer le temps de demi-réaction t1/2 à partir d'une courbe cinétique",
+    "Expliquer l'influence de la température, des concentrations initiales et d'un catalyseur sur l'évolution d'un système chimique"
+  ],
+  "prerequis": [
+    "Notion de mole, concentration molaire et quantité de matière",
+    "Exploitation mathématique de la dérivée d'une fonction et de la pente d'une tangente",
+    "Équilibrage d'une équation chimique et tableau d'avancement"
+  ],
+  "sections": [
+    {
+      "titre": "1. Suivi temporel d'une transformation et vitesses de réaction",
+      "explication_complete": [
+        "La cinétique chimique est l'étude expérimentale et théorique de la vitesse des transformations chimiques. Contrairement à la statique chimique qui s'intéresse à l'état final d'un système, la cinétique étudie l'évolution des quantités de matière des réactifs et des produits au cours du temps. L'obtention de courbes cinétiques nécessite un suivi temporel adapté, par des méthodes physiques (conductimétrie, pH-métrie, spectrophotométrie) ou chimiques (dosages par prélèvements et trempes).",
+        "L'avancement $x(t)$, exprimé en moles ($\\text{mol}$), permet de quantifier la progression de la réaction à tout instant $t$. La vitesse instantanée de réaction est définie à partir de cet avancement. Pour s'affranchir du volume du mélange réactionnel, on introduit la vitesse volumique de réaction, qui caractérise la rapidité de la transformation par unité de volume."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Vitesses volumiques et vitesse de réaction",
+          "contenu": "Considérons une équation chimique formelle : $\\alpha A + \\beta B \\rightarrow \\gamma C + \\delta D$. \n- La vitesse volumique de disparition d'un réactif $A$ est : $v_{\\text{disp}}(A) = -\\frac{1}{V}\\frac{dn_A}{dt} = -\\frac{d[A]}{dt}$.\n- La vitesse volumique de formation d'un produit $C$ est : $v_{\\text{form}}(C) = \\frac{1}{V}\\frac{dn_C}{dt} = \\frac{d[C]}{dt}$.\n- La vitesse volumique globale de la réaction $v(t)$ est reliée aux vitesses précédentes par : $v(t) = \\frac{1}{V}\\frac{dx}{dt} = \\frac{1}{\\alpha} v_{\\text{disp}}(A) = \\frac{1}{\\gamma} v_{\\text{form}}(C)$.\nSon unité internationale est le $\\text{mol}\\cdot\\text{m}^{-3}\\cdot\\text{s}^{-1}$, mais on utilise couramment le $\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{min}^{-1}$ ou $\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Détermination graphique des vitesses",
+          "contenu": "Pour déterminer la vitesse volumique à un instant donné $t_1$ à partir de la courbe représentant l'évolution de la concentration $[X](t)$ : \n1. Repérer l'abscisse $t_1$ sur la courbe.\n2. Tracer la tangente à la courbe au point d'abscisse $t_1$.\n3. Calculer le coefficient directeur (la pente) de cette tangente : $p = \\frac{\\Delta [X]}{\\Delta t}$.\n4. La vitesse cherchée s'en déduit en tenant compte du signe (positif pour une grandeur croissante, ou opposé de la pente pour un réactif dont la concentration décroît)."
+        }
+      ],
+      "formules": [
+        "v(t) = \\frac{1}{V} \\frac{dx}{dt}",
+        "v_{\\text{disp}}(A) = -\\frac{d[A]}{dt}",
+        "v_{\\text{form}}(C) = \\frac{d[C]}{dt}"
+      ]
+    },
+    {
+      "titre": "2. Le temps de demi-réaction",
+      "explication_complete": [
+        "Le temps de demi-réaction, noté $t_{1/2}$, est un paramètre caractéristique de la cinétique d'une transformation. Il permet de comparer l'efficacité ou la rapidité de différentes réactions chimiques dans des conditions similaires.",
+        "Sa connaissance est particulièrement utile dans les industries chimiques implantées au Sénégal, par exemple lors de la synthèse d'engrais phosphatés à Mbao ou de l'acide phosphorique à Darou Khoudoss, où la maîtrise du temps de séjour des réactifs dans les réacteurs industriels garantit un rendement optimal."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition du temps de demi-réaction",
+          "contenu": "Le temps de demi-réaction $t_{1/2}$ est la durée au bout de laquelle l'avancement de la réaction $x(t)$ a atteint la moitié de sa valeur finale $x_f$ (ou maximale $x_{\\max}$ si la réaction est totale).\nRelation mathématique : \n$$x(t_{1/2}) = \\frac{x_f}{2}$$\nSi le volume du mélange est constant et que la réaction est totale, cela se traduit également pour un réactif limitant $A$ par :\n$$[A](t_{1/2}) = \\frac{[A]_i + [A]_f}{2}$$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Lecture graphique de t_1/2",
+          "contenu": "1. Sur l'axe des ordonnées représentant l'avancement $x(t)$ ou la concentration du produit formé, repérer la valeur maximale ou finale atteinte $X_{\\text{fin}}$.\n2. Calculer la valeur intermédiaire $\\frac{X_{\\text{fin}}}{2}$.\n3. Placer cette valeur sur l'axe des ordonnées, projeter horizontalement sur la courbe cinétique, puis verticalement vers l'axe des temps pour lire la valeur correspondante de $t_{1/2}$."
+        }
+      ],
+      "formules": [
+        "x(t_{1/2}) = \\frac{x_f}{2}",
+        "t = t_{1/2} \\implies [A](t) = \\frac{[A]_0 + [A]_f}{2}"
+      ]
+    },
+    {
+      "titre": "3. Les facteurs cinétiques",
+      "explication_complete": [
+        "Un facteur cinétique est tout paramètre physique ou chimique modifiant la rapidité avec laquelle une transformation chimique évolue. La modification de ces facteurs permet d'accélérer ou de ralentir une réaction selon les besoins de la synthèse.",
+        "Les principaux facteurs cinétiques sont la température du milieu réactionnel, les concentrations initiales des réactifs en solution, et la présence éventuelle d'un catalyseur. L'état physique des réactifs (notamment la surface de contact dans les systèmes hétérogènes) joue également un rôle primordial."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Influence de la température et des concentrations",
+          "contenu": "- **La température** : Plus la température du mélange réactionnel est élevée, plus la transformation est rapide. Une élévation de température augmente l'agitation thermique et l'énergie cinétique des entités chimiques, multipliant la fréquence et l'efficacité des chocs effectifs.\n- **Les concentrations initiales** : Plus les concentrations initiales des réactifs sont élevées, plus la vitesse initiale de la réaction est grande. Cela s'explique par une plus grande probabilité de rencontres (chocs) entre les réactifs par unité de temps."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre facteur cinétique et équilibre",
+          "contenu": "Un facteur cinétique modifie uniquement la *vitesse* à laquelle le système atteint son état final (ou d'équilibre), mais il ne modifie en aucun cas la composition finale du système chimique ni le rendement maximal de la réaction."
+        }
+      ],
+      "formules": [
+        "v_{\\text{init}} = f([A]_0, [B]_0, T)"
+      ]
+    },
+    {
+      "titre": "4. La catalyse",
+      "explication_complete": [
+        "Un catalyseur est une substance chimique ajoutée au milieu réactionnel qui accélère la réaction sans modifier l'état final du système. Le catalyseur participe à la réaction lors d'une ou plusieurs étapes intermédiaires, mais il se retrouve intégralement restitué à la fin de la transformation.",
+        "On distingue trois grands types de catalyse : la catalyse homogène (le catalyseur et les réactifs constituent une seule phase, généralement liquide), la catalyse hétérogène (le catalyseur est dans une phase différente, souvent un solide au contact de gaz ou de liquides), et la catalyse enzymatique (assurée par des protéines spécifiques appelées enzymes, d'une grande efficacité en milieu biologique ou agroalimentaire)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple d'une catalyse hétérogène",
+          "contenu": "La décomposition du peroxyde d'hydrogène ($H_2O_2$) est très lente à température ambiante. L'addition de quelques gouttes d'une solution de chlorure de fer (III) ou l'introduction de dioxyde de manganèse ($MnO_2$ solide) provoque un dégagement immédiat et vigoureux de dioxygène ($O_2$). Le dioxyde de manganèse agit ici comme un catalyseur hétérogène."
+        }
+      ],
+      "formules": [
+        "2 H_2O_2(aq) \\xrightarrow{\\text{catalyseur}} 2 H_2O(l) + O_2(g)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Suivi temporel de l'oxydation des ions iodure par l'eau oxygénée",
+      "enonce": "Dans un laboratoire de lycée à Dakar, un élève mélange à l'instant $t = 0$ un volume $V_1 = 50\\text{ mL}$ d'une solution d'iodure de potassium ($K^+_{(aq)} + I^-_{(aq)}$) de concentration $C_1 = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$ avec un volume $V_2 = 50\\text{ mL}$ d'une solution acidifiée de peroxyde d'hydrogène ($H_2O_2$). L'équation de la réaction modélisant la transformation est :\n$$H_2O_2(aq) + 2 I^-(aq) + 2 H^+(aq) \\rightarrow I_2(aq) + 2 H_2O(l)$$\nLe dosage du diiode formé au cours du temps permet de dresser le tableau des concentrations effectives en diiode dans le mélange total de volume $V = V_1 + V_2$. À l'instant $t = 100\\text{ s}$, la concentration en diiode est $[I_2] = 1,5 \\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$. Calculer la vitesse volumique de formation du diiode à cet instant.",
+      "corrige_etapes": [
+        "1. Rappeler la définition de la vitesse volumique de formation du diiode : $v_{\\text{form}}(I_2) = \\frac{d[I_2]}{dt}$.",
+        "2. Exploiter la courbe ou la variation locale de concentration. Supposons graphiquement que sur l'intervalle $[80\\text{ s} ; 120\\text{ s}]$, la variation $\\Delta [I_2] = 0,6 \\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ pour $\\Delta t = 40\\text{ s}$.",
+        "3. Calculer le rapport : $v_{\\text{form}}(I_2) \\approx \\frac{0,6 \\times 10^{-2}}{40} = 1,5 \\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Détermination du temps de demi-réaction",
+      "enonce": "À partir de l'exercice précédent, la concentration finale en diiode dans le mélange réactionnel est $[I_2]_f = 2,5 \\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$. En exploitant la courbe cinétique représentant $[I_2](t)$, déterminer la valeur du temps de demi-réaction $t_{1/2}$ de cette synthèse.",
+      "corrige_etapes": [
+        "1. Calculer la concentration en diiode au temps de demi-réaction : $[I_2](t_{1/2}) = \\frac{[I_2]_f}{2} = \\frac{2,5 \\times 10^{-2}}{2} = 1,25 \\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "2. Reporter cette valeur sur l'axe des ordonnées de la courbe cinétique $[I_2](t)$.",
+        "3. Par projection sur la courbe puis sur l'axe des abscisses, on lit graphiquement la valeur correspondante : $t_{1/2} = 75\\text{ s}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe représentant l'évolution de la concentration en diiode $[I_2]$ en fonction du temps $t$, montrant une allure croissante tendant vers une asymptote horizontale à $2,5 \\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Influence des conditions initiales sur la cinétique",
+      "enonce": "On réalise deux expériences d'oxydation des ions iodure par l'eau oxygénée. \n- Expérience A : $V_1 = 50\\text{ mL}$ de $KI$ à $0,10\\text{ mol}\\cdot\\text{L}^{-1}$ et $V_2 = 50\\text{ mL}$ de $H_2O_2$ à $0,05\\text{ mol}\\cdot\\text{L}^{-1}$.\n- Expérience B : $V_1 = 50\\text{ mL}$ de $KI$ à $0,20\\text{ mol}\\cdot\\text{L}^{-1}$ et $V_2 = 50\\text{ mL}$ de $H_2O_2$ à $0,05\\text{ mol}\\cdot\\text{L}^{-1}$.\nComparez qualitativement les vitesses initiales de ces deux expériences et l'avancement final maximal attendu.",
+      "corrige_etapes": [
+        "1. Analyser les concentrations initiales : dans l'expérience B, la concentration initiale en ions iodures $[I^-]_0$ est double de celle de l'expérience A ($0,20\\text{ mol}\\cdot\\text{L}^{-1}$ contre $0,10\\text{ mol}\\cdot\\text{L}^{-1}$).",
+        "2. Conclure sur la vitesse : en vertu du facteur cinétique de concentration, la vitesse initiale de l'expérience B est supérieure à celle de l'expérience A (la tangente à l'origine est plus pentue).",
+        "3. Analyser l'état final : le réactif limitant commun dans les deux cas est le peroxyde d'hydrogène (introduit en quantité identique : $n_0(H_2O_2) = 0,05 \\times 0,05 = 2,5 \\times 10^{-3}\\text{ mol}$). L'avancement final $x_f$ et la quantité de diiode formé à l'état final seront donc strictement identiques dans les deux expériences."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac Sénégal - Étude cinétique d'une estérification",
+      "enonce": "Dans un atelier de chimie à Saint-Louis, on étudie la cinétique de la réaction d'estérification entre l'acide éthanoïque et l'éthanol à $60\\,^{\\circ}\\text{C}$. L'équation bilan s'écrit :\n$$CH_3COOH(l) + C_2H_5OH(l) \\rightleftarrows CH_3COOC_2H_5(l) + H_2O(l)$$\nUn mélange initial comportant $n_0 = 1,0\\text{ mol}$ d'acide éthanoïque et $n_0 = 1,0\\text{ mol}$ d'éthanol est préparé. À différentes dates, on dose la quantité d'acide restant. Le tableau de mesure permet de tracer la courbe de l'avancement $x(t)$.\n1. Définir la vitesse instantanée de la réaction en fonction de l'avancement $x$.\n2. Expliquer comment varie cette vitesse au cours du temps et donner l'origine microscopique de cette variation.\n3. Quel est l'effet d'une augmentation de la température à $80\\,^{\\circ}\\text{C}$ sur le système ?",
+      "corrige_etapes": [
+        "1. Expression de la vitesse : $v(t) = \\frac{1}{V}\\frac{dx}{dt}$, où $V$ est le volume total du mélange réactionnel.",
+        "2. Variation au cours du temps : La vitesse diminue au cours du temps car la pente de la courbe $x(t)$ diminue. Microscopiquement, au fur et à mesure que la réaction avance, les réactifs sont consommés, leur concentration diminue, ce qui réduit la fréquence des chocs efficaces entre les molécules.",
+        "3. Effet de la température : Une élévation de la température de $60\\,^{\\circ}\\text{C}$ à $80\\,^{\\circ}\\text{C}$ constitue une augmentation du facteur cinétique thermique. La réaction sera plus rapide (le temps de demi-réaction $t_{1/2}$ diminue), ce qui permet d'atteindre l'état d'équilibre plus rapidement, sans modifier la composition finale de l'équilibre."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité internationale de la vitesse volumique de réaction ?",
+      "options": [
+        "mol \\cdot L^{-1}",
+        "mol \\cdot m^{-3} \\cdot s^{-1}",
+        "mol \\cdot s^{-1}",
+        "L \\cdot mol^{-1} \\cdot s^{-1}"
+      ],
+      "correctIndex": 1,
+      "explanation": "La vitesse volumique est une quantité de matière par unité de volume et par unité de temps. En unités SI, cela donne mol / m³ / s."
+    },
+    {
+      "question": "Le temps de demi-réaction t_{1/2} correspond à la durée au bout de laquelle :",
+      "options": [
+        "La moitié du réactif limitant a été introduite",
+        "La vitesse de réaction est maximale",
+        "L'avancement a atteint la moitié de sa valeur finale",
+        "La température du système a doublé"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, t_{1/2} est l'instant où x(t_{1/2}) = x_f / 2."
+    },
+    {
+      "question": "Un catalyseur homogène est un catalyseur qui :",
+      "options": [
+        "Se trouve dans la même phase que les réactifs",
+        "Est consommé définitivement au cours de la réaction",
+        "Modifie l'état final et le rendement de la réaction",
+        "Ne participe à aucune étape intermédiaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la catalyse homogène, le catalyseur et les réactifs forment un mélange homogène (souvent en phase liquide)."
+    },
+    {
+      "question": "L'augmentation de la température du milieu réactionnel a pour effet de :",
+      "options": [
+        "Diminuer la vitesse de réaction",
+        "Augmenter le temps de demi-réaction",
+        "Augmenter la vitesse de réaction en augmentant l'agitation thermique",
+        "Modifier la composition finale de la réaction"
+      ],
+      "correctIndex": 2,
+      "explanation": "La température est un facteur cinétique d'accélération : elle accroît l'énergie cinétique des entités et multiplie les chocs efficaces."
+    },
+    {
+      "question": "Comment obtient-on graphiquement la vitesse volumique de disparition d'un réactif à un instant t ?",
+      "options": [
+        "En calculant l'ordonnée du point à la date t",
+        "En prenant l'opposé du coefficient directeur de la tangente à la courbe de concentration au temps t",
+        "En divisant la concentration finale par le temps t",
+        "En mesurant l'aire sous la courbe cinétique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La vitesse de disparition est l'opposé de la dérivée de la concentration du réactif, ce qui correspond à l'opposé de la pente de la tangente."
+    },
+    {
+      "question": "Parmi les propositions suivantes, laquelle n'est PAS un facteur cinétique ?",
+      "options": [
+        "La concentration initiale des réactifs",
+        "La température du milieu réactionnel",
+        "La couleur initiale des solutions",
+        "La présence d'un catalyseur"
+      ],
+      "correctIndex": 2,
+      "explanation": "La couleur d'une solution est une propriété optique mais n'agit pas en soi comme un paramètre cinétique modifiant la rapidité de la transformation."
+    }
+  ],
+  "fiche_memo": [
+    "La vitesse volumique de réaction s'exprime par v(t) = (1/V) * (dx/dt).",
+    "La vitesse de disparition d'un réactif est l'opposé de la dérivée de sa concentration : v_disp = -d[A]/dt.",
+    "Le temps de demi-réaction t_{1/2} est l'instant où l'avancement vérifie x(t_{1/2}) = x_f / 2.",
+    "Les facteurs cinétiques classiques sont la température et les concentrations initiales des réactifs.",
+    "Un catalyseur accélère la réaction sans modifier l'état final ni le rendement chimique.",
+    "Graphiquement, la vitesse à un instant donné se détermine par le calcul de la pente de la tangente en ce point."
+  ],
+  "lexique": [
+    {
+      "terme": "Cinétique chimique",
+      "definition": "Étude de la vitesse des transformations chimiques et des facteurs qui l'influencent."
+    },
+    {
+      "terme": "Avancement",
+      "definition": "Grandeur notée x, exprimée en moles, décrivant l'évolution d'une réaction chimique au cours du temps."
+    },
+    {
+      "terme": "Temps de demi-réaction",
+      "definition": "Durée nécessaire pour que l'avancement atteigne la moitié de sa valeur finale."
+    },
+    {
+      "terme": "Facteur cinétique",
+      "definition": "Paramètre physique ou chimique (température, concentration) influençant la rapidité d'une réaction."
+    },
+    {
+      "terme": "Catalyse",
+      "definition": "Action d'une substance (catalyseur) qui accélère une transformation chimique sans figurer dans le bilan final."
+    },
+    {
+      "terme": "Choc effectif",
+      "definition": "Collision entre entités chimiques possédant une orientation et une énergie suffisante pour rompre et former des liaisons."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Chimie",
+  "resume_court": "Chapitre consacré à l'étude temporelle des réactions chimiques, aux définitions et calculs des vitesses volumiques, à l'exploitation du temps de demi-réaction t1/2, ainsi qu'à l'analyse des facteurs cinétiques et de la catalyse."
+}

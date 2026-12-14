@@ -1,0 +1,259 @@
+{
+  "id": "tle-svt-19-vih-sida",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Dysfonctionnement du système immunitaire : l’infection au VIH/sida",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la structure du VIH (rétrovirus à ARN et transcriptase inverse) et son cycle dans le LT4",
+    "Expliquer les trois phases de l'infection (primo-infection, phase asymptomatique, phase sida déclaré)",
+    "Connaître les modes de transmission, le dépistage (ELISA / Western Blot) et les traitements (ARV)"
+  ],
+  "prerequis": [
+    "Notions de base sur la réponse immunitaire adaptative (rôle des lymphocytes T4 et des anticorps)",
+    "Structure générale de la cellule eucaryote et des virus"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure et organisation moléculaire du VIH",
+      "explication_complete": [
+        "Le Virus de l'Immunodéficience Humaine (VIH) est un rétrovirus, plus précisément un lentivirus, caractérisé par une cinétique d'évolution lente mais destructrice pour le système immunitaire. Observé en microscopie électronique, le virion se présente sous une forme sphérique d'un diamètre d'environ $100$ à $120$ nanomètres.",
+        "L'enveloppe externe du virus est constituée d'une double couche phospholipidique issue de la cellule hôte bourgeonnante, dans laquelle sont ancrées des glycoprotéines virales transmembranaires essentielles : la glycoprotéine de surface $gp120$ et la glycoprotéine transmembranaire $gp41$. Ces protéines jouent un rôle primordial dans la reconnaissance et la fixation spécifique du virus sur ses cellules cibles, principalement les lymphocytes $T_4$ (porteurs du récepteur $CD4$) et les macrophages.",
+        "Sous l'enveloppe, la matrice protéique (constituée de la protéine $p17$) tapisse la face interne. Au centre du virion se trouve la capside protéique (protéine $p24$), de forme conique, qui renferme le matériel génétique viral et les enzymes indispensables à sa réplication. Le génome viral est constitué de deux molécules identiques d'ARN simple brin linéaire, associées à des molécules de transcriptase inverse (ou rétrotranscriptase), d'intégrase et de protéase."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'un rétrovirus",
+          "contenu": "Un rétrovirus est un virus dont le matériel génétique est de l'ARN et qui possède une enzyme spécifique, la transcriptase inverse, capable de transcrire l'ARN viral en ADN proviral avant son intégration dans le génome de la cellule hôte."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Spécificité cellulaire",
+          "contenu": "Le tropisme du VIH s'explique par l'affinité chimique très forte entre la glycoprotéine $gp120$ du virus et le récepteur membranaire $CD4$ présent à la surface des lymphocytes $T_4$ et des macrophages."
+        }
+      ],
+      "formules": [
+        "\\text{ARN viral} \\xrightarrow[\\text{inverse}]{\\text{Transcriptase}} \\text{ADN double brin} \\xrightarrow{\\text{Intégrase}} \\text{ADN proviral}"
+      ]
+    },
+    {
+      "titre": "2. Cycle de réplication virale dans le lymphocyte $T_4$",
+      "explication_complete": [
+        "Le cycle lytique du VIH au sein du lymphocyte $T_4$ se déroule en plusieurs étapes séquentielles hautement coordonnées. La première étape est la fixation (ou attachement) : la glycoprotéine $gp120$ du VIH se lie spécifiquement au récepteur $CD4$ du lymphocyte $T_4$, ainsi qu'à un corécepteur membranaire (les protéines $CCR5$ ou $CXCR4$).",
+        "La deuxième étape est la pénétration (ou fusion) : l'enveloppe virale fusionne avec la membrane plasmique de la cellule hôte, permettant ainsi la libération de la capside dans le cytoplasme. La décapsidation libère l'ARN viral et les enzymes associées.",
+        "La troisième étape est la rétrotranscription : grâce à la transcriptase inverse, l'ARN simple brin viral est converti en un ADN double brin. Cet ADN migre ensuite vers le noyau cellulaire où la quatrième étape se produit : l'intégration. L'intégrase insère l'ADN viral dans l'ADN chromosomique de la cellule hôte, formant ainsi le provirus.",
+        "La cinquième étape correspond à l'expression génique et à l'assemblage : le provirus utilise la machinerie cellulaire pour transcrire ses gènes en ARNm viraux et synthétiser les protéines virales. Enfin, la sixième étape est le bourgeonnement : les nouveaux virions assemblés quittent la cellule hôte en emportant un fragment de la membrane plasmique, ce qui entraîne à terme la lyse et la mort du lymphocyte $T_4$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Étapes clés du cycle viral à retenir",
+          "contenu": "1. Fixation ($gp120$ - $CD4$). 2. Fusion et pénétration. 3. Rétrotranscription (ARN $\\rightarrow$ ADN). 4. Intégration dans l'ADN hôte. 5. Traduction et assemblage. 6. Bourgeonnement et destruction de la cellule."
+        }
+      ]
+    },
+    {
+      "titre": "3. Évolution clinique de l'infection et immunodépression",
+      "explication_complete": [
+        "L'histoire naturelle de l'infection par le VIH non traitée évolue schématiquement en trois phases distinctes sur une période moyenne de 8 à 10 ans.",
+        "La première phase est la primo-infection. Elle survient dans les semaines suivant la contamination. Elle se caractérise par une multiplication intense du virus (virémie élevée) et une chute transitoire de la population des lymphocytes $T_4$. Cliniquement, elle peut être asymptomatique ou se manifester par un syndrome pseudo-grippal (fièvre, adénopathies, fatigue). Le système immunitaire réagit en produisant des anticorps anti-VIH (séroconversion) et des lymphocytes $T$ cytotoxiques, ce qui permet de faire baisser la charge virale.",
+        "La deuxième phase est la phase asymptomatique (ou latence clinique). Cette période peut durer plusieurs années. La charge virale reste relativement stable à un niveau bas, tandis que le taux de lymphocytes $T_4$ diminue lentement mais régulièrement. Aucun symptôme clinique majeur n'est visible, bien que la destruction immunitaire se poursuive en arrière-plan.",
+        "La troisième phase est la phase de sida déclaré (Syndrome d'ImmunoDéficience Acquise). Elle survient lorsque le taux de lymphocytes $T_4$ chute en deçà du seuil critique de $200\\text{ cellules}/\\mu\\text{L}$ de sang (ou lorsque surviennent des infections opportunistes). Le système immunitaire, profondément effondré, ne peut plus assurer la défense de l'organisme. Le patient développe alors des infections opportunistes graves (candidoses, pneumocystoses, tuberculose) et/ou des cancers spécifiques (sarcome de Kaposi)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Seuil critique du sida",
+          "contenu": "On définit le passage au stade sida déclaré lorsque la charge en lymphocytes $T_4$ devient inférieure à $200\\text{ cellules}/\\mu\\text{L}$ de sang ou en présence d'affections opportunistes indicatrices."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Interprétation d'une courbe cinétique",
+          "contenu": "Énoncé : Analysez l'évolution croisée de la charge virale et du taux de $T_4$ entre la 2e et la 8e année.\nCorrection : On observe une diminution progressive et continue du taux de lymphocytes $T_4$ (passant de $800$ à $150\\text{ cellules}/\\mu\\text{L}$), corrélée à une augmentation lente de la charge virale plasmatique. Cette cinétique traduit l'épuisement progressif des capacités de renouvellement lymphocytaire par la moelle osseuse face à la destruction virale."
+        }
+      ]
+    },
+    {
+      "titre": "4. Transmission, diagnostic et stratégies thérapeutiques",
+      "explication_complete": [
+        "Les modes de transmission du VIH sont bien identifiés : la voie sexuelle (rapports non protégés), la voie sanguine (partage de seringues, transfusions de produits sanguins non testés) et la voie materno-fœtale (transmission pendant la grossesse, l'accouchement ou l'allaitement).",
+        "Le diagnostic biologique repose principalement sur des tests séologiques. Le test $ELISA$ (Enzyme-Linked ImmunoSorbent Assay) est utilisé en première intention comme test de dépistage pour détecter la présence d'anticorps anti-VIH. En cas de positivité, un test de confirmation plus spécifique, le $Western\\ Blot$, est systématiquement réalisé pour identifier les anticorps dirigés contre des protéines virales spécifiques ($p24$, $gp120$, $gp41$).",
+        "Concernant la prise en charge thérapeutique, il n'existe pas encore de vaccin préventif ni de traitement curatif permettant d'éliminer définitivement le provirus. Toutefois, la thérapie antirétrovirale ($ART$ ou $ARV$), combinant plusieurs molécules (inhibiteurs de la transcriptase inverse, inhibiteurs de protéase, inhibiteurs d'intégrase), permet de bloquer la réplication virale. Cette trithérapie réduit la charge virale à des niveaux indétectables, restaure partiellement le taux de $T_4$ et améliore considérablement l'espérance et la qualité de vie des patients."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Démarche diagnostique officielle",
+          "contenu": "1. Réalisation d'un test de dépistage $ELISA$. 2. Si le test est négatif, le patient est séronégatif (hors période de fenêtre). 3. Si le test est positif, réalisation obligatoire d'un test $Western\\ Blot$ de confirmation avant toute annonce définitive."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La période de fenêtre sérologique",
+          "contenu": "Il existe un délai de 3 semaines à 3 mois entre la contamination et l'apparition des anticorps détectables par le test $ELISA$. Un test réalisé trop tôt pendant cette période peut s'avérer faussement négatif."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de la structure du virion",
+      "enonce": "Dans un laboratoire de biologie médicale à Dakar, une équipe étudie un échantillon viral. Précisez le rôle exact des glycoprotéines de surface $gp120$ et de l'enzyme transcriptase inverse dans le processus infectieux du VIH.",
+      "corrige_etapes": [
+        "1. Identifier la nature et la localisation de la glycoprotéine $gp120$ : elle est ancrée sur l'enveloppe externe du virus.",
+        "2. Préciser son rôle : elle se fixe spécifiquement sur le récepteur membranaire $CD4$ des lymphocytes $T_4$, permettant l'arrimage et la pénétration du virus.",
+        "3. Définir la transcriptase inverse : c'est une enzyme virale portée dans la capside.",
+        "4. Préciser son rôle : elle catalyse la transcription de l'ARN simple brin viral en ADN double brin, étape indispensable avant l'intégration chromosomique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Interprétation d'un profil sérologique $Western\\ Blot$",
+      "enonce": "Un patient se rend dans un centre de santé à Thiès pour un dépistage du VIH. Le test $ELISA$ est positif. Un test $Western\\ Blot$ est réalisé et montre la présence de bandes correspondant aux protéines virales $p24$, $gp41$ et $gp120$. Interprétez ce résultat et concluez sur le statut sérologique du patient.",
+      "corrige_etapes": [
+        "1. Rappeler que le test $ELISA$ est un test de dépistage sensible mais nécessitant une confirmation.",
+        "2. Analyser le résultat du $Western\\ Blot$ : la présence simultanée de bandes caractéristiques de protéines internes ($p24$) et d'enveloppe ($gp41, gp120$) valide la présence d'anticorps spécifiques dirigés contre le VIH.",
+        "3. Conclure : le patient est déclaré séropositif pour le VIH. Il convient de l'orienter vers une structure de prise en charge médicale pour un bilan immunologique (comptage des $T_4$ et charge virale)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Suivi clinique et immunologique d'un patient sous trithérapie à Saint-Louis",
+      "enonce": "Monsieur Diop, suivi dans un hôpital à Saint-Louis, présente les résultats biologiques suivants sur 3 ans : à $T_0$ (début du traitement ARV), taux de $T_4 = 180\\text{ cellules}/\\mu\\text{L}$ et charge virale élevée ($100 000\\text{ copies}/\\text{mL}$). À $T_3$ (après 3 ans de trithérapie régulière), taux de $T_4 = 520\\text{ cellules}/\\mu\\text{L}$ et charge virale indétectable ($< 40\\text{ copies}/\\text{mL}$). 1. À quel stade clinique de l'infection se trouvait M. Diop à $T_0$ ? Justifiez. 2. Expliquez l'évolution observée à $T_3$ grâce à l'action des antirétroviraux.",
+      "corrige_etapes": [
+        "1. À $T_0$, le taux de $T_4$ est de $180\\text{ cellules}/\\mu\\text{L}$, ce qui est inférieur au seuil critique de $200\\text{ cellules}/\\mu\\text{L}$. M. Diop se trouvait donc au stade de sida déclaré (stade 3 de l'infection).",
+        "2. À $T_3$, la trithérapie antirétrovirale a bloqué efficacement la réplication virale (d'où la charge virale indétectable).",
+        "3. En stoppant la destruction des lymphocytes $T_4$ par le virus, l'organisme a pu régénérer progressivement sa population lymphocytaire, ramenant le taux de $T_4$ à $520\\text{ cellules}/\\mu\\text{L}$, ce qui éloigne le risque d'infections opportunistes."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique semi-logarithmique représentant l'évolution de la charge virale (courbe descendante) et de la concentration en lymphocytes T4 (courbe ascendante) en fonction du temps après l'instauration d'un traitement antirétroviral."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Compréhension de la période de fenêtre",
+      "enonce": "Un individu ayant eu un comportement à risque il y a 10 jours effectue un test $ELISA$ qui s'avère négatif. Il conclut qu'il n'est pas infecté. Expliquez pourquoi cette conclusion est prématurée sur le plan immunologique.",
+      "corrige_etapes": [
+        "1. Définir la période de fenêtre sérologique : intervalle de temps entre la contamination et l'apparition d'une quantité détectable d'anticorps dans le sang (généralement 3 semaines à 3 mois).",
+        "2. Analyser la situation : le test a été réalisé seulement 10 jours après l'exposition, soit en plein cœur de la période de fenêtre.",
+        "3. Conclure : le résultat négatif est un faux négatif. Le test doit être répété après un délai minimal de 6 semaines pour écarter tout risque avec certitude."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le matériel génétique contenu dans la capside du VIH ?",
+      "options": [
+        "Un ADN double brin circulaire",
+        "Deux molécules d'ARN simple brin",
+        "Un ADN simple brin linéaire",
+        "Deux molécules d'ADN double brin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH est un rétrovirus dont le génome est constitué de deux molécules identiques d'ARN simple brin."
+    },
+    {
+      "question": "Quelle enzyme virale permet de synthétiser de l'ADN à partir de l'ARN viral ?",
+      "options": [
+        "L'ADN polymérase",
+        "L'ARN polymérase",
+        "La transcriptase inverse",
+        "L'intégrase"
+      ],
+      "correctIndex": 2,
+      "explanation": "La transcriptase inverse (ou rétrotranscriptase) est l'enzyme spécifique des rétrovirus qui catalyse la rétrotranscription de l'ARN en ADN."
+    },
+    {
+      "question": "Quelle est la principale cellule cible du VIH dans l'organisme humain ?",
+      "options": [
+        "Le lymphocyte $B$",
+        "Le globule rouge",
+        "Le lymphocyte $T_4$",
+        "La plaquette sanguine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le VIH cible principalement les lymphocytes $T_4$ en raison de la présence du récepteur $CD4$ à leur surface."
+    },
+    {
+      "question": "Quel test de confirmation est réalisé en laboratoire après un test $ELISA$ positif ?",
+      "options": [
+        "La numération formule sanguine",
+        "Le Western Blot",
+        "La glycémie à jeun",
+        "Le test d'Emmel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Western Blot est le test de confirmation standard qui permet de détecter les anticorps dirigés contre des protéines virales spécifiques."
+    },
+    {
+      "question": "À partir de quel seuil de lymphocytes $T_4$ parle-t-on généralement de sida déclaré ?",
+      "options": [
+        "Moins de $1000\\text{ cellules}/\\mu\\text{L}$",
+        "Moins de $500\\text{ cellules}/\\mu\\text{L}$",
+        "Moins de $200\\text{ cellules}/\\mu\\text{L}$",
+        "Moins de $50\\text{ cellules}/\\mu\\text{L}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le seuil critique définissant le stade sida déclaré est de $200\\text{ cellules}/\\mu\\text{L}$ de sang."
+    },
+    {
+      "question": "Qu'appelle-t-on période de fenêtre sérologique ?",
+      "options": [
+        "La durée d'efficacité d'un médicament antirétroviral",
+        "Le délai entre la contamination et l'apparition d'anticorps détectables",
+        "La phase durant laquelle le malade présente des symptômes aigus",
+        "Le temps de survie du virus hors du corps humain"
+      ],
+      "correctIndex": 1,
+      "explanation": "La période de fenêtre correspond au délai nécessaire au système immunitaire pour produire assez d'anticorps pour être détectés par les tests séologiques."
+    }
+  ],
+  "fiche_memo": [
+    "Le VIH est un rétrovirus à ARN muni d'une enveloppe hérissée de glycoprotéines $gp120$.",
+    "La fixation du virus se fait par liaison spécifique entre la glycoprotéine $gp120$ et le récepteur $CD4$ des lymphocytes $T_4$.",
+    "La transcriptase inverse transcrit l'ARN viral en ADN proviral qui s'intègre dans le génome de la cellule hôte.",
+    "L'infection évolue en trois phases : primo-infection, phase asymptomatique et sida déclaré.",
+    "Le stade sida est atteint lorsque le taux de $T_4$ descend sous le seuil critique de $200\\text{ cellules}/\\mu\\text{L}$ ou lors d'infections opportunistes.",
+    "Le dépistage associe un test de présomption ($ELISA$) et un test de confirmation ($Western\\ Blot$).",
+    "La thérapie antirétrovirale ($ARV$) bloque la réplication virale mais n'élimine pas le provirus intégré."
+  ],
+  "lexique": [
+    {
+      "terme": "Rétrovirus",
+      "definition": "Virus à ARN dont le génome est rétrotranscrit en ADN grâce à la transcriptase inverse avant de s'intégrer dans la cellule hôte."
+    },
+    {
+      "terme": "Transcriptase inverse",
+      "definition": "Enzyme virale capable de synthétiser une molécule d'ADN double brin à partir d'une matrice d'ARN simple brin."
+    },
+    {
+      "terme": "Provirus",
+      "definition": "Forme sous laquelle l'ADN viral est intégré dans l'ADN chromosomique de la cellule hôte."
+    },
+    {
+      "terme": "Séroconversion",
+      "definition": "Passage d'un statut séronégatif à un statut séropositif caractérisé par l'apparition d'anticorps spécifiques dans le sang."
+    },
+    {
+      "terme": "Infection opportuniste",
+      "definition": "Infection provoquée par des agents pathogènes normalement inoffensifs ou maîtrisés, mais qui se développent en cas de déficit immunitaire."
+    },
+    {
+      "terme": "Trithérapie antirétrovirale",
+      "definition": "Association de trois molécules antirétrovirales destinées à bloquer la multiplication du VIH et à freiner l'évolution de la maladie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel"
+}

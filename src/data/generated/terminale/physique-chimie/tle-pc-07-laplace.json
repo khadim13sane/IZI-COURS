@@ -1,0 +1,248 @@
+{
+  "id": "tle-pc-07-laplace",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Loi de Laplace et applications",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Énoncer la loi de Laplace pour un conducteur rectiligne plongé dans un champ magnétique uniforme",
+    "Déterminer le sens et l'intensité de la force de Laplace",
+    "Expliquer le fonctionnement du rail de Laplace, de la balance de Cotton et du haut-parleur électrodynamique"
+  ],
+  "prerequis": [
+    "Notion de champ magnétique et vecteur champ magnétique $\\vec{B}$",
+    "Intensité du courant électrique et déplacement de porteurs de charge",
+    "Produit vectoriel et repérage dans l'espace tridimensionnel"
+  ],
+  "sections": [
+    {
+      "titre": "1. Expression et caractéristiques de la force de Laplace",
+      "explication_complete": [
+        "Lorsqu'un conducteur filiforme de longueur active $l$, parcouru par un courant électrique d'intensité $I$, est plongé dans un champ magnétique uniforme $\\vec{B}$, il est soumis à une force magnétique macroscopique appelée force de Laplace.",
+        "Cette force trouve son origine microscopique dans la force de Lorentz agissant sur chaque porteur de charge mobile (les électrons libres dans les métaux) en mouvement à la vitesse moyenne $\\vec{v}$ dans le conducteur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression vectorielle de la force de Laplace",
+          "contenu": "Pour un conducteur rectiligne de longueur $l$ orienté par le vecteur unitaire $\\vec{u}$ (dans le sens du courant $I$), la force de Laplace $\\vec{F}$ s'exprime par la relation vectorielle : $$\\vec{F} = I \\cdot (\\vec{l} \\wedge \\vec{B})$$ où $\\vec{l} = l \\cdot \\vec{u}$. Son intensité $F$ s'écrit : $$F = I \\cdot l \\cdot B \\cdot \\sin(\\alpha)$$ avec $\\alpha = (\\vec{l}, \\vec{B})$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Détermination des caractéristiques de la force de Laplace",
+          "contenu": "1. Point d'application : le milieu de la portion de conducteur immergée dans le champ magnétique.\n2. Direction : orthogonale au plan formé par le conducteur ($\\vec{l}$) et le vecteur champ magnétique ($\\vec{B}$).\n3. Sens : déterminé par la règle des trois doigts de la main droite (pouce pour $I$, index pour $\\vec{B}$, majeur pour $\\vec{F}$) ou le bonhomme d'Ampère.\n4. Intensité : calculée via $F = I l B \\sin\\alpha$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Orientation et unités",
+          "contenu": "L'intensité $I$ doit être en ampères ($\\text{A}$), la longueur $l$ en mètres ($\\text{m}$), le champ magnétique $B$ en teslas ($\\text{T}$), et la force $F$ en newtons ($\\text{N}$). Veiller à ce que l'angle $\\alpha$ soit correctement mesuré entre les vecteurs $\\vec{l}$ et $\\vec{B}$."
+        }
+      ],
+      "formules": [
+        "\\vec{F} = I \\cdot (\\vec{l} \\wedge \\vec{B})",
+        "F = I \\cdot l \\cdot B \\cdot \\sin(\\alpha)"
+      ]
+    },
+    {
+      "titre": "2. Étude du rail de Laplace et de la balance de Cotton",
+      "explication_complete": [
+        "Le rail de Laplace est un dispositif classique permettant de mettre en évidence la force de Laplace et de transformer de l'énergie électrique en énergie mécanique. Il est constitué de deux rails conducteurs parallèles sur lesquels repose une tige mobile.",
+        "La balance de Cotton est une balance électromagnétique de haute précision permettant de mesurer des intensités de courant ou des champs magnétiques en équilibrant la force de Laplace par un moment de force gravitationnel."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Équilibre d'une balance de Cotton",
+          "contenu": "Une balance de Cotton possède un cadre dont le côté actif de longueur $l = 5{,}0\\text{ cm}$ est placé dans un champ magnétique uniforme horizontal $\\text{B} = 0{,}20\\text{ T}$, perpendiculaire au conducteur. Un courant $I$ traverse le cadre. Pour rétablir l'équilibre de la balance, on place une masse additionnelle $m = 1{,}0\\text{ g}$ sur le plateau situé à une distance $d = 20\\text{ cm}$ de l'axe, le bras de levier du cadre étant $D = 10\\text{ cm}$. Déterminer l'intensité $I$.",
+          "conclusion": "À l'équilibre, l'égalité des moments donne : $F \\cdot D = m \\cdot g \\cdot d$. D'où $I \\cdot l \\cdot B \\cdot D = m g d$. On en déduit $I = \\frac{m g d}{l B D} = \\frac{10^{-3} \\times 9{,}8 \\times 0{,}20}{0{,}05 \\times 0{,}20 \\times 0{,}10} = 1{,}96\\text{ A}."
+        }
+      ],
+      "formules": [
+        "\\sum \\mathcal{M}_{\\Delta}(\\vec{F}) = 0"
+      ]
+    },
+    {
+      "titre": "3. Le haut-parleur électrodynamique",
+      "explication_complete": [
+        "Le haut-parleur électrodynamique est un transducteur électroacoustique qui convertit un signal électrique variable en un son audible.",
+        "Il est composé d'une bobine mobile solidaire d'une membrane, placée dans l'entrefer d'un aimant permanent produisant un champ magnétique radial. Le passage d'un courant variable dans la bobine engendre une force de Laplace variable qui met la membrane en mouvement."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Principe de fonctionnement du haut-parleur",
+          "contenu": "Le champ magnétique $\\b{B}$ dans l'entrefer est radial et orthogonal aux spires de la bobine. La force de Laplace s'exerce verticalement ou horizontalement selon l'axe du haut-parleur, entraînant l'oscillation de la membrane à la fréquence du signal électrique."
+        }
+      ],
+      "formules": [
+        "F(t) = N \\cdot I(t) \\cdot l \\cdot B"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conducteur rectiligne dans l'arsenal de Dakar",
+      "enonce": "Un câble électrique rectiligne de longueur active $l = 40\\text{ cm}$ est parcouru par un courant continu d'intensité $I = 15\\text{ A}$. Il est plongé dans un champ magnétique uniforme de valeur $B = 0{,}25\\text{ T}$. L'angle entre le vecteur $\\vec{l}$ (orienté dans le sens du courant) et le vecteur $\\vec{B}$ est de $30^\\circ$. Calculer l'intensité de la force de Laplace s'exerçant sur ce câble.",
+      "corrige_etapes": [
+        "1. Rappeler la formule de l'intensité de la force de Laplace : $F = I \\cdot l \\cdot B \\cdot \\sin(\\alpha)$.",
+        "2. Convertir les grandeurs dans le système international : $l = 0{,}40\\text{ m}$, $I = 15\\text{ A}$, $B = 0{,}25\\text{ T}$.",
+        "3. Effectuer l'application numérique : $F = 15 \\times 0{,}40 \\times 0{,}25 \\times \\sin(30^\\circ) = 15 \\times 0{,}40 \\times 0{,}25 \\times 0{,}5 = 0{,}75\\text{ N}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Orientation de la force sur un rail à Thiès",
+      "enonce": "Sur un banc d'essai à Thiès, une tige conductrice horizontale de masse $m = 20\\text{ g}$ repose sur deux rails conducteurs horizontaux écartés de $L = 10\\text{ cm}$. Le champ magnétique vertical est dirigé vers le bas avec $B = 0{,}5\\text{ T}$. Un générateur impose un courant $I = 4{,}0\\text{ A}$ traversant la tige. Préciser le sens du courant pour que la tige se déplace vers la droite et calculer son accélération initiale en négligeant les frottements.",
+      "corrige_etapes": [
+        "1. Le champ magnétique $\\vec{B}$ est dirigé vers le bas. Pour que la force de Laplace $\\vec{F}$ soit orientée vers la droite, la règle des trois doigts indique que le courant doit circuler de l'arrière vers l'avant (ou selon l'orientation des rails).",
+        "2. Calculer l'intensité de la force de Laplace : $F = I \\cdot L \\cdot B = 4{,}0 \\times 0{,}10 \\times 0{,}5 = 0{,}20\\text{ N}$.",
+        "3. Appliquer la deuxième loi de Newton : $F = m \\cdot a$.",
+        "4. En déduire l'accélération $a = \\frac{F}{m} = \\frac{0{,}20}{0{,}020} = 10\\text{ m}\\cdot\\text{s}^{-2}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma en perspective montrant deux rails parallèles horizontaux, une tige mobile traversée par un courant I, un champ B vertical descendant et la force F résultante."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Étude énergétique d'un rail de Laplace incliné",
+      "enonce": "Un rail de Laplace est incliné d'un angle $\\beta = 15^\\circ$ par rapport à l'horizontale. Une tige de masse $m = 50\\text{ g}$ et de longueur active $l = 20\\text{ cm}$ peut glisser sans frottement sur ces rails. Le champ magnétique $\\vec{B}$, d'intensité $B = 0{,}4\\text{ T}$, est vertical et dirigé vers le haut. Déterminer l'intensité du courant électrique $I$ nécessaire pour maintenir la tige en équilibre sur le plan incliné.",
+      "corrige_etapes": [
+        "1. Faire le bilan des forces s'exerçant sur la tige : le poids $\\vec{P}$, la réaction normale des rails $\\vec{R}$, et la force de Laplace $\\vec{F} = I(\\vec{l} \\wedge \\vec{B})$.",
+        "2. Projeter les forces dans un repère adapté lié au plan incliné.",
+        "3. La force de Laplace est horizontale. Avec $\\vec{B}$ vertical vers le haut, si le courant circule dans le sens approprié, $\\vec{F}$ est horizontale orientée de manière à s'opposer à la composante du poids.",
+        "4. Établir la condition d'équilibre : $F \\cos(\\beta) = P \\sin(\\beta)$.",
+        "5. Remplacer $F$ par $I \\cdot l \\cdot B$ et $P$ par $m \\cdot g$ : $I \\cdot l \\cdot B \\cdot \\cos(\\beta) = m \\cdot g \\cdot \\sin(\\beta)$.",
+        "6. Calculer $I = \\frac{m g \\tan(\\beta)}{l B} = \\frac{0{,}050 \\times 9{,}8 \\times \\tan(15^\\circ)}{0{,}20 \\times 0{,}40} = 1{,}64\\text{ A}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un plan incliné à l'angle beta, montrant la tige, le champ B vertical ascendant, et les composantes des forces."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse : Balance de Cotton et haut-parleur",
+      "enonce": "Dans un laboratoire de Saint-Louis, on étudie un dispositif de type balance de Cotton dont le cadre rectangulaire comporte $N = 50$ spires. Le côté actif mesurant $l = 10\\text{ cm}$ est plongé dans un champ magnétique uniforme $\\text{B} = 0{,}10\\text{ T}$. 1. Calculer la force totale exercée sur ce cadre lorsque l'intensité du courant est $I = 2{,}0\\text{ A}$. 2. Si ce cadre est maintenant intégré au circuit d'un haut-parleur restituant un son pur, expliquer comment varie cette force si le courant devient sinusoïdal $I(t) = I_0 \\cos(\\omega t)$.",
+      "corrige_etapes": [
+        "1. Pour $N$ spires, la force totale est multipliée par $N$ : $F_{tot} = N \\cdot I \\cdot l \\cdot B \\cdot \\sin(\\alpha)$.",
+        "2. Application numérique avec $\\alpha = 90^\\circ$ : $F_{tot} = 50 \\times 2{,}0 \\times 0{,}10 \\times 0{,}10 = 1{,}0\\text{ N}$.",
+        "3. Pour un courant sinusoïdal, la force devient également sinusoïdale et variable au cours du temps : $F(t) = N \\cdot I_0 \\cdot l \\cdot B \\cdot \\cos(\\omega t)$.",
+        "4. Cette variation temporelle de la force provoque l'oscillation mécanique de la membrane du haut-parleur à la pulsation $\\omega$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'expression correcte de la force de Laplace pour un conducteur rectiligne ?",
+      "options": [
+        "\\vec{F} = I \\cdot (\\vec{l} \\wedge \\vec{B})",
+        "\\vec{F} = q \\cdot \\vec{E}",
+        "\\vec{F} = m \\cdot \\vec{g}",
+        "\\vec{F} = \\frac{1}{2} L I^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "La force de Laplace s'exprime par le produit vectoriel entre le vecteur longueur orienté par le courant et le champ magnétique, multiplié par l'intensité."
+    },
+    {
+      "question": "Quel est l'appareil qui permet de mesurer des intensités ou des champs magnétiques grâce à un système de balance ?",
+      "options": [
+        "Le haut-parleur",
+        "Le rail de Laplace",
+        "La balance de Cotton",
+        "Le galvanomètre thermique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La balance de Cotton est spécifiquement conçue pour mesurer des forces magnétiques par équilibre de moments."
+    },
+    {
+      "question": "Si le vecteur conducteur $\\vec{l}$ et le champ magnétique $\\vec{B}$ sont colinéaires, que vaut l'intensité de la force de Laplace ?",
+      "options": [
+        "Maximale",
+        "Nulle",
+        "Égale à I l B",
+        "Dépendante de la masse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sinus de l'angle entre des vecteurs colinéaires est nul, donc la force de Laplace est nulle."
+    },
+    {
+      "question": "Dans quel domaine technologique utilise-t-on directement la force de Laplace pour convertir de l'énergie électrique en acoustique ?",
+      "options": [
+        "Le transformateur",
+        "Le haut-parleur électrodynamique",
+        "La pile à combustible",
+        "Le condensateur plan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le haut-parleur électrodynamique utilise la force de Laplace exercée sur une bobine mobile."
+    },
+    {
+      "question": "Quelle est l'unité légale du champ magnétique B dans le Système International ?",
+      "options": [
+        "Le gauss",
+        "Le tesla",
+        "Leweber",
+        "L'ampère"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité SI du champ magnétique est le tesla (T)."
+    },
+    {
+      "question": "Quel est le point d'application de la force de Laplace sur un segment conducteur rectiligne homogène ?",
+      "options": [
+        "L'extrémité initiale",
+        "L'extrémité finale",
+        "Le milieu de la portion immergée",
+        "Le centre de masse du circuit entier"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par convention et par symétrie, la force de Laplace globale s'applique au milieu de la portion de conducteur active."
+    }
+  ],
+  "fiche_memo": [
+    "La force de Laplace s'exprime par $\\vec{F} = I \\cdot (\\vec{l} \\wedge \\vec{B})$.",
+    "Son intensité est $F = I l B \\sin(\\alpha)$.",
+    "La règle des trois doigts de la main droite permet de déterminer le sens de $\\vec{F}$.",
+    "Le rail de Laplace transforme l'énergie électrique en énergie mécanique de translation.",
+    "La balance de Cotton permet des mesures de précision en électromagnétisme via l'égalité des moments.",
+    "Le haut-parleur électrodynamique met en œuvre la force de Laplace sur une bobine mobile parcourue par un courant variable."
+  ],
+  "lexique": [
+    {
+      "terme": "Force de Laplace",
+      "definition": "Force magnétique s'exerçant sur un conducteur filiforme parcouru par un courant et plongé dans un champ magnétique."
+    },
+    {
+      "terme": "Rail de Laplace",
+      "definition": "Dispositif expérimental constitué de rails conducteurs et d'une tige mobile démontrant l'action d'un champ magnétique sur un courant."
+    },
+    {
+      "terme": "Balance de Cotton",
+      "definition": "Balance électromagnétique servant à mesurer avec précision l'intensité d'un courant ou la valeur d'un champ magnétique."
+    },
+    {
+      "terme": "Entrefer",
+      "definition": "Espace étroit ménagé dans un circuit magnétique où règne un champ magnétique intense et uniforme."
+    },
+    {
+      "terme": "Bobine mobile",
+      "definition": "Enroulement de fil conducteur placé dans l'entrefer d'un haut-parleur et libre de se déplacer."
+    },
+    {
+      "terme": "Produit vectoriel",
+      "definition": "Opération mathématique entre deux vecteurs donnant un troisième vecteur orthogonal aux deux premiers."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Électromagnétisme",
+  "resume_court": "Étude de la force de Laplace s'exerçant sur un conducteur parcouru par un courant dans un champ magnétique, avec applications aux rails de Laplace, balances de Cotton et haut-parleurs."
+}

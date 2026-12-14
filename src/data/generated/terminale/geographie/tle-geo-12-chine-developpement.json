@@ -1,0 +1,250 @@
+{
+  "id": "tle-geo-12-chine-developpement",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "La Chine : modèle de développement économique et social",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer la montée en puissance économique de la Chine depuis 1978 (2e PIB, 1er exportateur de biens)",
+    "Montrer le passage de l’industrie à bas coût vers la haute technologie (5G, IA, solaire, spatial)",
+    "Analyser les fractures territoriales et sociales (littoral riche vs intérieur, pollution, droits)"
+  ],
+  "prerequis": [
+    "Maîtrise des concepts de mondialisation et de division internationale du travail (DIT)",
+    "Connaissance des grandes puissances traditionnelles (USA, UE)",
+    "Notions de base sur l'organisation de l'espace asiatique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les fondements et les étapes de l'émergence économique (depuis 1978)",
+      "explication_complete": [
+        "L'histoire économique contemporaine de la Chine est marquée par la rupture de 1978, date à laquelle Deng Xiaoping initie la politique de réforme et d'ouverture (Gaige Kaifang). Cette transition s'éloigne du modèle collectiviste maoïste pour instaurer une économie socialiste de marché, combinant le pragmatisme capitaliste et le contrôle politique strict du Parti communiste chinois.",
+        "La première phase des réformes se concentre sur l'agriculture avec la dissolution des communes populaires et l'instauration du système de responsabilité familiale. Cette libéralisation libère une importante main-d'œuvre rurale et génère des excédents indispensables au financement de l'industrialisation. Progressivement, la décentralisation et l'autorisation de la propriété privée transforment le tissu productif.",
+        "La stratégie d'ouverture extérieure repose dans un premier temps sur la création des Zones Économiques Spéciales (ZES) à partir de 1980, localisées principalement sur le littoral oriental (Shenzhen, Zhuhai, Xiamen, Shantou). Ces enclaves bénéficient d'avantages fiscaux majeurs, d'infrastructures modernes et d'une flexibilité réglementaire pour attirer les Investissements Directs Étrangers (IDE) et acquérir des transferts de technologie."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'économie socialiste de marché",
+          "contenu": "Concept théorique formulé par le PCC consistant à utiliser les mécanismes du marché capitaliste (recherche du profit, concurrence, investissement privé) sous la direction politique et stratégique de l'État central."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une rupture géopolitique",
+          "contenu": "Pour traiter l'année 1978 en dissertation, il convient d'exposer la situation de départ (pauvreté endémique, isolement), de détailler les vecteurs du changement (ZES, décollectivisation) et d'évaluer les résultats quantitatifs et qualitatifs sur la longue durée."
+        }
+      ],
+      "formules": [
+        "Taux de croissance annuel moyen du PIB > 9% sur la période 1980-2010"
+      ]
+    },
+    {
+      "titre": "2. De l'atelier du monde à la puissance technologique",
+      "explication_complete": [
+        "Pendant plus de trois décennies, la Chine s'est imposée comme l'atelier du monde en capitalisant sur une main-d'œuvre abondante, disciplinée et peu coûteuse. Le pays s'est spécialisé dans l'assemblage de produits à faible valeur ajoutée, inondant les marchés mondiaux de biens de consommation courante et s'affirmant comme le premier exportateur mondial de marchandises.",
+        "Cependant, face à la hausse des salaires, au vieillissement démographique et aux pressions environnementales, le modèle fondé sur le bas coût s'essouffle. La Chine opère alors une mutation structurelle profonde formalisée par les plans stratégiques nationaux, tels que Made in China 2025. L'objectif est de s'affranchir de la simple sous-traitance pour maîtriser les chaînes de valeur mondiales.",
+        "Aujourd'hui, la puissance chinoise s'illustre dans les technologies de pointe : déploiement des réseaux 5G, essor de l'intelligence artificielle, domination sur les énergies renouvelables (panneaux solaires, éoliennes, batteries au lithium) et affirmation d'un programme spatial ambitieux (station spatiale Tiangong, exploration lunaire et martienne)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La transition des bas coûts vers la haute technologie",
+          "contenu": "Exemple de Shenzhen : autrefois simple village de pêcheurs et zone d'assemblage textile, la ville est devenue la Silicon Valley chinoise, abritant les sièges sociaux de géants mondiaux tels que Huawei, Tencent et DJI.",
+          "conclusion": "Cette mutation illustre le passage d'une économie de main-d'œuvre à une économie de l'innovation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège du revenu intermédiaire",
+          "contenu": "La transition technologique est une nécessité absolue pour la Chine afin d'éviter le piège du revenu intermédiaire, qui guette les pays dont les avantages comparatifs salariaux s'étiolent avant d'avoir atteint le niveau d'innovation des économies avancées."
+        }
+      ],
+      "formules": [
+        "Dépenses en Recherche & Développement (R&D) > 2,4 % du PIB national"
+      ]
+    },
+    {
+      "titre": "3. Les contradictions du modèle : fractures spatiales et sociales",
+      "explication_complete": [
+        "Le miracle économique chinois s'accompagne d'inégalités territoriales colossales. La prospérité s'est concentrée sur le littoral oriental, tandis que l'intérieur des terres et les provinces occidentales (Xinjiang, Tibet, Qinghai) accusent un retard de développement manifeste, malgré les politiques de grand développement de l'Ouest (Xibu Daokaifa).",
+        "Sur le plan social, la libéralisation a fracturé la société entre une classe moyenne urbaine modernisée et une paysannerie souvent précaire. Le système du Hukou (enregistrement des ménages) institutionnalise cette division en privant les centaines de millions de travailleurs migrants (Mingong) installés en ville des services sociaux de base (éducation, santé).",
+        "Enfin, le coût environnemental de cette croissance fulgurante est considérable : pollution atmosphérique chronique des métropoles industrielles, raréfaction des ressources en eau, dégradation des sols et contribution majeure de la Chine aux émissions mondiales de gaz à effet de serre, même si le pays investit massivement dans la transition écologique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le système du Hukou",
+          "contenu": "Héritage institutionnel liant les droits sociaux d'un citoyen à son lieu de naissance rural ou urbain. Sa réforme progressive vise à fluidifier le marché du travail tout en limitant l'hyper-urbanisation."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Traiter la contradiction du développement",
+          "contenu": "En géographie, toute puissance économique doit être analysée à travers son revers spatial et social. Il faut systématiquement opposer le 'rayonnement macroéconomique' aux 'fragilités internes'."
+        }
+      ],
+      "formules": [
+        "Coefficient de Gini persistant au-dessus du seuil d'alerte international (environ 0,46)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition et repérage des Zones Économiques Spéciales",
+      "enonce": "Définissez le concept de Zone Économique Spéciale (ZES) en Chine et expliquez pourquoi leur localisation initiale sur le littoral oriental a été décisive pour le succès de la politique d'ouverture de 1978.",
+      "corrige_etapes": [
+        "1. Définir la ZES : territoire bénéficiant d'un statut fiscal et douanier dérogatoire pour attirer les investissements étrangers.",
+        "2. Expliquer le choix du littoral : proximité historique avec Hong Kong, Taïwan et les routes maritimes internationales.",
+        "3. Conclure sur l'effet d'entraînement de ces enclaves sur l'ensemble de l'économie chinoise."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Comparaison de l'industrialisation : Chine et Afrique subsaharienne (Sénégal)",
+      "enonce": "Dans le cadre des partenariats économiques internationaux, analysez les facteurs qui ont permis à la Chine de devenir l'atelier du monde, tout en discutant des leçons que des pays comme le Sénégal peuvent en tirer pour leur propre industrialisation (ex: zones industrielles intégrées de Diamniadio).",
+      "corrige_etapes": [
+        "1. Présenter les piliers de l'atelier du monde chinois : main-d'œuvre bon marché, infrastructures portuaires massives, investissements étrangers.",
+        "2. Établir un parallèle avec le Sénégal : volonté d'attirer les investisseurs via le pôle urbain de Diamniadio et les infrastructures du Plan Sénégal Émergent (PSE).",
+        "3. Mettre en évidence les différences d'échelle démographique et de structuration étatique entre les deux modèles."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif montrant les flux d'IDE mondiaux vers les ZES chinoises d'une part, et les flux vers les pôles de compétitivité ouest-africains d'autre part."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation géographique : La puissance chinoise entre rayonnement mondial et fractures internes",
+      "enonce": "Sujet de type baccalauréat : 'La Chine : une puissance globale aux contrastes saisissants'. Rédigez l'introduction, le plan détaillé et la conclusion de cette composition.",
+      "corrige_etapes": [
+        "1. Introduction : Accroche sur la place de la Chine, définition des termes (puissance globale, contrastes), problématique sur le paradoxe entre émergence fulgurante et fragilités structurelles, annonce du plan.",
+        "2. Développement - Partie I : Une puissance économique et technologique mondiale (2e PIB, 1er exportateur, maîtrise de la 5G et de l'IA).",
+        "3. Développement - Partie II : Les fractures internes et spatiales (fracture littoral/intérieur, système du Hukou, crise environnementale).",
+        "4. Conclusion : Bilan synthétique de la trajectoire chinoise et ouverture sur son rôle géopolitique mondial (Nouvelles Routes de la Soie)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Étude de la transition énergétique chinoise",
+      "enonce": "Expliquez pourquoi la Chine, premier émetteur mondial de gaz à effet de serre, est devenue simultanément le premier producteur et utilisateur mondial d'énergies renouvelables (solaire et éolien).",
+      "corrige_etapes": [
+        "1. Rappeler la dépendance historique de la Chine au charbon pour alimenter son industrialisation rapide.",
+        "2. Mettre en avant la volonté politique de sécuriser son approvisionnement énergétique et de lutter contre les pollutions urbaines étouffantes.",
+        "3. Montrer la stratégie industrielle : dominer le marché mondial des technologies vertes (panneaux solaires, batteries) pour maintenir sa compétitivité gé économique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle année marque le lancement officiel de la politique de réforme et d'ouverture en Chine ?",
+      "options": [
+        "1949",
+        "1978",
+        "1989",
+        "2001"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'année 1978 marque le IIIe plénum du XIe Comité central du Parti communiste chinois, sous la houlette de Deng Xiaoping, instaurant les réformes économiques."
+    },
+    {
+      "question": "Qu'est-ce qu'une ZES en Chine ?",
+      "options": [
+        "Une Zone d'Expansion Sociale réservée aux paysans",
+        "Une Zone Économique Spéciale bénéficiant d'avantages pour attirer les IDE",
+        "Une Zone d'Enseignement Supérieur",
+        "Une Zone Écologique Protégée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ZES sont des enclaves territoriales dotées d'un régime fiscal et douanier libéral pour encourager l'implantation d'entreprises étrangères."
+    },
+    {
+      "question": "Quel système institutionnel limite la liberté de circulation interne et l'accès aux services sociaux pour les travailleurs migrants en Chine ?",
+      "options": [
+        "Le Hukou",
+        "Le Laogai",
+        "Le Danwei",
+        "Le Gaokao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Hukou est le système d'enregistrement des ménages qui lie les droits sociaux à l'origine géographique rurale ou urbaine."
+    },
+    {
+      "question": "Quel secteur illustre le passage de la Chine de l'atelier du monde à la haute technologie ?",
+      "options": [
+        "L'assemblage textile traditionnel",
+        "L'extraction minière de charbon brut",
+        "Le développement de la 5G et de l'intelligence artificielle",
+        "L'agriculture extensive céréalière"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Chine s'est imposée comme un leader mondial dans les technologies de pointe, notamment la 5G, l'IA et les équipements solaires."
+    },
+    {
+      "question": "Quelle est la nature principale du déséquilibre spatial chinois ?",
+      "options": [
+        "Opposition entre le Nord aride et le Sud montagneux",
+        "Opposition entre le littoral oriental dynamique et l'intérieur enclavé",
+        "Opposition entre les îles côtières et la plaine centrale",
+        "Opposition entre les mégapoles du Nord et les campagnes du Sud"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le littoral oriental a concentré l'essentiel des investissements et de la croissance, créant un fossé de développement avec les provinces intérieures."
+    },
+    {
+      "question": "Quel est le principal objectif du plan stratégique 'Made in China 2025' ?",
+      "options": [
+        "Fermer les frontières aux capitaux étrangers",
+        "Augmenter la production de vêtements à bas coût",
+        "Faire de la Chine une superpuissance manufacturière innovante",
+        "Stopper totalement l'utilisation des énergies fossiles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ce plan vise à moderniser l'appareil productif pour dominer les technologies de pointe et réduire la dépendance technologique extérieure."
+    }
+  ],
+  "fiche_memo": [
+    "1978 : Tournant historique des réformes et de l'ouverture économique initié par Deng Xiaoping.",
+    "Économie socialiste de marché : Combinaison du libéralisme économique et du centralisme politique.",
+    "ZES (Zones Économiques Spéciales) : Enclaves littorales attractives pour les Investissements Directs Étrangers (IDE).",
+    "Atelier du monde : Spécialisation historique de la Chine dans l'assemblage industriel à bas coût.",
+    "Transition technologique : Montée en puissance dans la 5G, l'intelligence artificielle et les énergies renouvelables.",
+    "Fractures socio-spatiales : Inégalités marquées entre le littoral riche et l'intérieur, accentuées par le système du Hukou."
+  ],
+  "lexique": [
+    {
+      "terme": "Économie socialiste de marché",
+      "definition": "Système économique combinant la liberté d'entreprise et les lois du marché avec le maintien du contrôle politique et stratégique de l'État."
+    },
+    {
+      "terme": "ZES (Zone Économique Spéciale)",
+      "definition": "Territoire délimité bénéficiant d'exonérations fiscales et douanières pour stimuler l'exportation et attirer les capitaux étrangers."
+    },
+    {
+      "terme": "Hukou",
+      "definition": "Système chinois d'enregistrement des ménages qui détermine l'accès aux services sociaux selon le lieu d'origine."
+    },
+    {
+      "terme": "IDE (Investissement Direct Étranger)",
+      "definition": "Capitaux investis par des entreprises d'un pays dans une entreprise située dans un autre pays."
+    },
+    {
+      "terme": "Mingong",
+      "definition": "Terme désignant les travailleurs migrants d'origine rurale employés dans les chantiers et usines des grandes villes chinoises."
+    },
+    {
+      "terme": "Piège du revenu intermédiaire",
+      "definition": "Situation où un pays en développement stagne économiquement après avoir épuisé les avantages de sa main-d'œuvre bon marché sans accéder à l'innovation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la trajectoire économique de la Chine depuis 1978, analysant sa transition d'atelier du monde à puissance technologique mondiale ainsi que ses persistantes fractures territoriales et sociales."
+}

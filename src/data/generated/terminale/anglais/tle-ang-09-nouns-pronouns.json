@@ -1,0 +1,264 @@
+{
+  "id": "tle-ang-09-nouns-pronouns",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Nouns, Pronouns and Quantifiers",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Maitriser l'accord des noms incontables pieux en anglais (advice, information, equipment, luggage, news).",
+    "Distinguer l'emploi des pronoms reflechis (myself) et reciproques (each other, one another).",
+    "Selectionner avec precision les quantificateurs de quantite (much/many, a little/a few, some/any)."
+  ],
+  "prerequis": [
+    "Notions de base sur les noms comptables et incontables.",
+    "Connaissance generale des pronoms personnels sujets et objets.",
+    "Utilisation basique des articles et quantificateurs elementaires."
+  ],
+  "sections": [
+    {
+      "titre": "1. Uncountable Traps: Master the Singular and Plural Agreement",
+      "explication_complete": [
+        "En anglais, la distinction entre les noms comptables et les noms incontables (uncountable nouns) est une source frequente d'erreurs pour les francophones, notamment en raison des interferences avec la langue francaise. Un nom incontable designe une realite que l'on ne peut pas compter individuellement avec un nombre entier (ex: l'eau, le sable, l'information).",
+        "Parmi les pieges les plus redoutables aux examens du Baccalaureat figurent des termes specifiquement cibles par le programme officiel : advice, information, equipment, luggage et news. Ces noms se comportent toujours comme des singuliers grammaticaux. Ils ne prennent jamais de 's' final au pluriel et exigent un verbe au singulier.",
+        "Il est imperatif de retenir que l'on ne peut pas les faire preceder de l'article indefini 'a' ou 'an'. Pour exprimer une unite ou une quantite precise avec ces noms, l'anglais utilise des structures partitives appropriees telles que 'a piece of advice', 'an item of news' ou 'a lot of equipment'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Accord des noms incontables specifiques",
+          "contenu": "Les noms 'advice', 'information', 'equipment', 'luggage' et 'news' sont toujours singuliers. Ils n'ont pas de forme plurielle et prennent un verbe au singulier.",
+          "conclusion": "Exemple correct : 'The news is good.' (Et non 'The news are good.')"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le piege du 's' final sur 'news'",
+          "contenu": "Bien que le mot 'news' se termine par un 's' en orthographe, il ne s'agit en aucun cas d'une marque de pluriel. C'est un nom indénombrable singulier.",
+          "conclusion": "Ne dites jamais 'These news are exciting', mais bien 'This news is exciting'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Utilisation d'un partitif",
+          "contenu": "Enonce : Corrigez la phrase suivante si necessaire : 'He gave me two valuable informations about the scholarship in Dakar.'",
+          "conclusion": "Correction : 'He gave me two pieces of information about the scholarship in Dakar.' (On ne peut pas pluraliser information directement)."
+        }
+      ],
+      "formules": [
+        "Uncountable noun = Singular verb (ex: Information is crucial)",
+        "Partitive structure = Number + piece(s) of + Uncountable noun"
+      ]
+    },
+    {
+      "titre": "2. Pronoun Distinctions: Reflexive vs Reciprocal",
+      "explication_complete": [
+        "La maitrise des pronoms est essentielle pour assurer la cohésion et la précision d'un texte argumentatif en anglais. Une distinction particulièrement importante s'établit entre les pronoms réfléchis (reflexive pronouns) et les pronoms réciproques (reciprocal pronouns).",
+        "Les pronoms réfléchis se terminent par '-self' au singulier (myself, yourself, himself, herself, itself) et '-selves' au pluriel (ourselves, yourselves, themselves). Ils s'emploient lorsque le sujet et l'objet de l'action sont une seule et même personne. Par exemple, 'Fatou looked at herself in the mirror.'",
+        "À l'inverse, les pronoms réciproques 'each other' et 'one another' expriment une action mutuelle entre deux ou plusieurs participants. Bien qu'historiquement 'each other' s'utilise pour deux entités et 'one another' pour plus de deux, l'anglais contemporain tend à les employer de manière plus souple. Ils ne peuvent jamais être remplacés par un pronom réfléchi dans un contexte d'échange mutuel."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Emploi des pronoms reflechis et reciproques",
+          "contenu": "Utilisez un pronom en -self/-selves lorsque l'action revient sur le sujet. Utilisez 'each other' ou 'one another' pour une action partagee et mutuelle.",
+          "conclusion": "Exemple : 'The students helped each other prepare for the Baccalaureate exam in Saint-Louis.'"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Identifier le bon pronom dans un enonce d'examen",
+          "contenu": "1. Identifiez le verbe et ses actants. 2. Posez la question : l'action est-elle faite par le sujet sur lui-meme (Reflechi) ou les sujets agissent-ils l'un envers l'autre (Reciproque) ?",
+          "conclusion": "Cette verification methodique evite les confusions frequentes lors des exercices de reecriture."
+        }
+      ],
+      "formules": [
+        "Subject + Verb + Reflexive pronoun (Action sur soi)",
+        "Subject (plural) + Verb + Each other / One another (Action mutuelle)"
+      ]
+    },
+    {
+      "titre": "3. Quantifiers Precision: Much, Many, A little, A few, Some, Any",
+      "explication_complete": [
+        "Les quantificateurs permettent de preciser la quantite d'un nom sans utiliser de nombre precis. Leur selection depend strictement de la nature du nom qui les suit (comptable ou incontable) ainsi que de la nature de la phrase (affirmative, negative ou interrogative).",
+        "'Much' s'emploie exclusivement avec les noms incontables, generalement dans les phrases negatives et interrogatives (ex: 'How much money do you need for the transport to Thies?'). 'Many' s'utilise avec les noms comptables pluriels dans les memes contextes.",
+        "'A little' et 'a few' expriment une quantite insuffisante mais reelle ('un peu de'). 'A little' precede les incontables, tandis que 'A few' s'associe aux comptables pluriels. Attention a ne pas les confondre avec 'little' et 'few' qui ont une connotation negative et restrictive ('tres peu de, presque pas').",
+        "Enfin, 'some' est la regle generale des phrases affirmatives pour exprimer une quantite indeterminee, tandis que 'any' s'utilise principalement dans les contextes interrogatifs et negatifs, ainsi que pour exprimer l'indifferenciation ('n'importe lequel')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Tableau de synthese des quantificateurs",
+          "contenu": "Comptables pluriels : Many, Few, A few, Several. Incontables : Much, Little, A little. Les deux (selon contexte) : Some, Any, All, No.",
+          "conclusion": "Memoriser cette repartition evite la majorite des erreurs aux epreuves de grammaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Nuance entre 'a little' et 'little'",
+          "contenu": "'A little' indique qu'il y a un peu de quelque chose (positif), alors que 'little' indique qu'il y a presque rien (negatif). La meme nuance s'applique entre 'a few' et 'few'.",
+          "conclusion": "Exemple : 'I have a few friends in Dakar' (j'en ai quelques-uns) vs 'I have few friends in Dakar' (j'en ai presque pas)."
+        }
+      ],
+      "formules": [
+        "Much + Uncountable noun (Negative/Interrogative)",
+        "Many + Plural countable noun (Negative/Interrogative)",
+        "A little + Uncountable noun",
+        "A few + Plural countable noun"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Correction d'incontables au marche de Tilene",
+      "enonce": "Complete the sentences with the correct form of the nouns or suitable quantifiers. 1. The trader gave me good (advice/advices) about the quality of the fabrics. 2. We received much (information/informations) concerning the new school curriculum.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser le terme 'advice'. C'est un nom incontable qui ne prend jamais de pluriel en anglais.",
+        "Etape 2 : Conclure pour la premiere phrase : 'advice' est la seule forme correcte.",
+        "Etape 3 : Analyser le terme 'information'. C'est egalement un nom incontable singulier.",
+        "Etape 4 : Conclure pour la seconde phrase : 'information' sans 's'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choix des pronoms reflechis et reciproques",
+      "enonce": "Fill in the blanks with 'himself', 'herself', or 'each other'. 1. Aissatou and Mariama greeted ........ warmly when they met at the University of Dakar. 2. The young boy looked at ........ in the mirror before going to the exam room.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser la premiere phrase. Deux sujets (Aissatou et Mariama) effectuent une action l'un envers l'autre. Il s'agit d'une action reciproque.",
+        "Etape 2 : Selectionner 'each other'.",
+        "Etape 3 : Analyser la seconde phrase. Le sujet 'The young boy' effectue l'action sur sa propre personne. Il s'agit d'un pronom reflechi.",
+        "Etape 4 : Selectionner 'himself'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Selection rigoureuse des quantificateurs a l'aeroport",
+      "enonce": "Choose between much, many, a little, a few, some or any to complete this dialogue at Blaise Diagne International Airport : 'How ........ luggage do you have, Sir? - I only have ........ bags, but I also have ........ important equipment that requires ........ attention.'",
+      "corrige_etapes": [
+        "Etape 1 : Analyser le premier trou. 'Luggage' est un nom incontable et la phrase est interrogative. On utilise 'much'.",
+        "Etape 2 : Analyser le second trou. 'Bags' est un nom comptable pluriel. On utilise 'a few'.",
+        "Etape 3 : Analyser le troisieme trou. 'Equipment' est un nom incontable dans une phrase affirmative. On utilise 'some'.",
+        "Etape 4 : Analyser le quatrieme trou. 'Attention' est un nom incontable. On utilise 'a little'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Epreuve de revision grammaticale type Baccalauréat",
+      "enonce": "Rewrite the following sentences without changing their meaning, correcting all grammatical errors regarding nouns, pronouns and quantifiers. 1. The news about the national exams are very encouraging. 2. The candidates discussed with one another to solve the difficult exercise in mathematics. 3. She has too many works to finish before traveling to Saint-Louis.",
+      "corrige_etapes": [
+        "Etape 1 : Pour la phrase 1, 'news' est singulier, le verbe doit donc etre 'is' ('The news... is very encouraging').",
+        "Etape 2 : Pour la phrase 2, plusieurs candidats ('The candidates') interagissent mutuellement. 'One another' ou 'each other' est correct, la phrase est donc syntaxiquement correcte.",
+        "Etape 3 : Pour la phrase 3, 'work' est un nom incontable en anglais. On ne peut pas dire 'many works', il faut utiliser 'much work' ou 'a lot of work'."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which of the following nouns is uncountable and never takes a plural form?",
+      "options": [
+        "Student",
+        "Advice",
+        "Chair",
+        "Candidate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Advice is an uncountable noun in English and cannot be pluralized with an 's'."
+    },
+    {
+      "question": "Choose the correct verb form for this sentence: 'The latest news from Dakar .......... very surprising.'",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "explanation": "'News' is singular, hence it requires the singular verb 'is'."
+    },
+    {
+      "question": "Which pronoun correctly completes: 'The two brothers looked at .......... in astonishment.'",
+      "options": [
+        "themself",
+        "himself",
+        "each other",
+        "herself"
+      ],
+      "correctIndex": 2,
+      "explanation": "When two entities perform a mutual action upon one another, the reciprocal pronoun 'each other' is required."
+    },
+    {
+      "question": "Select the appropriate quantifier for an uncountable noun in a negative sentence:",
+      "options": [
+        "Many",
+        "Much",
+        "A few",
+        "Several"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Much' is used with uncountable nouns in negative and interrogative sentences."
+    },
+    {
+      "question": "What is the correct partitive expression for a single item of information?",
+      "options": [
+        "A piece of information",
+        "An information",
+        "A news of information",
+        "An information item"
+      ],
+      "correctIndex": 0,
+      "explanation": "To singularize or quantify an uncountable noun like information, we use the partitive 'a piece of'."
+    },
+    {
+      "question": "Identify the sentence with correct grammar:",
+      "options": [
+        "She gave me many good advices.",
+        "She gave me a lot of good advice.",
+        "She gave me much advices.",
+        "She gave me an advice."
+      ],
+      "correctIndex": 1,
+      "explanation": "'A lot of good advice' is correct because advice is uncountable and takes no plural 's'."
+    }
+  ],
+  "fiche_memo": [
+    "Les noms advice, information, equipment, luggage et news sont incontables et toujours singuliers.",
+    "On utilise un partitif comme 'a piece of' pour compter les noms incontables.",
+    "Les pronoms reflechis se terminent par -self ou -selves (ex: myself, themselves).",
+    "Les pronoms reciproques 'each other' et 'one another' expriment une action mutuelle.",
+    "Much s'emploie avec les incontables (negatif/interrogatif), Many avec les comptables pluriels.",
+    "A little s'associe aux incontables, A few s'associe aux comptables pluriels pour exprimer une petite quantite positive."
+  ],
+  "lexique": [
+    {
+      "terme": "Uncountable noun",
+      "definition": "Nom qui ne peut pas etre compte directement et ne possede pas de forme plurielle reguliere."
+    },
+    {
+      "terme": "Partitive",
+      "definition": "Expression utilisee pour quantifier un nom incontable (ex: a piece of)."
+    },
+    {
+      "terme": "Reflexive pronoun",
+      "definition": "Pronom renvoyant au sujet de la phrase lorsque le sujet et l'objet coincident."
+    },
+    {
+      "terme": "Reciprocal pronoun",
+      "definition": "Pronom indiquant un echange mutuel entre deux ou plusieurs sujets."
+    },
+    {
+      "terme": "Quantifier",
+      "definition": "Mot place avant un nom pour preciser sa quantite sans donner de nombre exact."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des noms incontables pieux (advice, information, equipment, luggage, news), des pronoms reflechis et reciproques, ainsi que de la selection rigoureuse des quantificateurs."
+}

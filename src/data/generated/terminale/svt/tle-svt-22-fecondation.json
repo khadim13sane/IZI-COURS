@@ -1,0 +1,274 @@
+{
+  "id": "tle-svt-22-fecondation",
+  "niveau": "terminale",
+  "serie": "L2, S1, S2",
+  "matiere": "svt",
+  "numero_chapitre": 22,
+  "titre_chapitre": "La fécondation et les aides médicales à la procréation",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Localiser le lieu normal de la fécondation dans l'appareil reproducteur féminin",
+    "Décrire avec précision les étapes cytologiques et moléculaires de la fécondation",
+    "Expliquer les mécanismes de la amphimixie et du rétablissement de la diploidie",
+    "Identifier les principales causes physiologiques et pathologiques de la stérilité humaine",
+    "Exposer les principes fondamentaux de la procréation médicalement assistée notamment la FIVETE"
+  ],
+  "prerequis": [
+    "Gamétogenèse et structure des gamètes (spermatozoïde et ovocyte II bloqué en métaphase II)",
+    "Hormonologie de la reproduction humaine et cycle sexuel de la femme",
+    "Notions de mitose, de méiose et de brassage génétique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le déroulement de la fécondation naturelle chez l'espèce humaine",
+      "explication_complete": [
+        "La fécondation naturelle correspond à la fusion d'un gamète mâle (le spermatozoïde) et d'un gamète femelle (l'ovocyte II) pour donner naissance à une cellule unique nommée zygote ou cellule-œuf. Cet événement biologique majeur se déroule généralement dans le tiers supérieur de la trompe de Fallope, précisément dans l'ampoule tubaire, quelques heures après un rapport sexuel fécondant.",
+        "Le parcours des spermatozoïdes du vagin jusqu'à l'ampoule tubaire est un véritable parcours du combattant semé d'obstacles anatomiques et biochimiques. Sur les millions de spermatozoïdes déposés lors de l'éjaculation, seule une centaine parvient au site de la fécondation. Durant leur ascension dans les voies génitales femelles, les spermatozoïdes subissent un ensemble de modifications physiologiques indispensables à leur pouvoir fécondant, regroupées sous le terme de capacitation.",
+        "La capacitation s'accompagne d'une modification de la membrane plasmique du spermatozoïde, caractérisée par une diminution de sa teneur en cholestérol et une augmentation de sa perméabilité aux ions calcium $\\text{Ca}^{2+}$. Cela confère au gamète mâle une hyper-mobilité (mouvements flagellaires amples et fouettés) essentielle pour traverser les enveloppes protectrices de l'ovocyte II."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lieu et condition de la rencontre",
+          "contenu": "La fécondation humaine est interne et a lieu dans l'ampoule tubaire (tiers supérieur de la trompe de Fallope). Elle n'est possible que si l'ovulation a eu lieu et que l'ovocyte II (bloqué en métaphase II) est viable, sachant que sa durée de vie n'excède pas 24 heures après l'ovulation."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Chronologie des étapes de la fécondation",
+          "contenu": "L'analyse d'un sujet portant sur la fécondation doit suivre rigoureusement l'ordre chronologique : 1) La capacitation spermatique, 2) La traversée de la corona radiata et la réaction acrosomique au contact de la zone pellucide, 3) La fusion des membranes gamétiques, 4) La réaction corticale et le blocage de la polyspermie, 5) L'achèvement de la méiose de l'ovocyte II et l'amphimixie."
+        }
+      ],
+      "formules": [
+        "n = 23 \\text{ chromosomes (gamète haploïde)}",
+        "2n = 46 \\text{ chromosomes (cellule-œuf diploïde)}"
+      ]
+    },
+    {
+      "titre": "2. Les étapes clés de la pénétration du spermatozoïde et la réaction corticale",
+      "explication_complete": [
+        "Au contact de l'ovocyte II entouré de sa corona radiata (cellules folliculaires) et de la zone pellucide (matrice extracellulaire riche en glycoprotéines dont la protéine ZP3), le spermatozoïde capacité déclenche sa réaction acrosomique. Cette réaction consiste en l'exocytose du contenu de l'acrosome, une vésicule située à l'apex de la tête du spermatozoïde.",
+        "L'acrosome libère des enzymes hydrolytiques puissantes telles que la hyaluronidase et l'acrosine. Ces enzymes creusent un tunnel dans la zone pellucide, permettant au spermatozoïde de progresser jusqu'à la membrane plasmique de l'ovocyte II. La fixation spécifique du spermatozoïde sur les récepteurs ZP3 de la zone pellucide déclenche la fusion des membranes plasmiques des deux gamètes.",
+        "Immédiatement après la fusion, l'ovocyte II subit la réaction corticale. Des granules corticaux situés sous la membrane plasmique ovocytaire libèrent leur contenu par exocytose dans l'espace perivitellin. Il s'ensuit une modification physico-chimique de la zone pellucide (réaction zonale) qui devient imperméable aux autres spermatozoïdes, garantissant ainsi le blocage rapide et définitif de la polyspermie."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le statut chromosomique de l'ovocyte",
+          "contenu": "Ne pas confondre ovule et ovocyte II. Au moment de la fécondation, le gamète femelle n'est pas un ovule mûr, mais bien un ovocyte II bloqué en métaphase II. C'est l'entrée du spermatozoïde qui constitue le signal déclencheur de la reprise et de l'achèvement de la seconde division de méiose."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Conséquence d'un défaut de la réaction corticale",
+          "contenu": "Si la réaction corticale fait défaut, plusieurs spermatozoïdes peuvent pénétrer dans l'ovocyte (polyspermie). Le zygote obtenu possède alors un stock chromosomique anormal (triploïde $3n$ ou tétraploïde $4n$), ce qui entraîne invariablement un arrêt précoce du développement embryonnaire et une fausse couche spontanée."
+        }
+      ],
+      "formules": [
+        "\\text{Ovocyte II } (n \\text{ chromosomes à 2 chromatides}) + \\text{ Spermatozoïde } (n \\text{ chromosomes à 1 chromatide}) \\rightarrow \\text{ Zygote } (2n \\text{ chromosomes})"
+      ]
+    },
+    {
+      "titre": "3. L'amphimixie et le rétablissement de la diploïdie",
+      "explication_complete": [
+        "Une fois à l'intérieur du cytoplasme ovocytaire, le noyau du spermatozoïde se décondense pour former le pronucléus mâle. Parallèlement, l'entrée du gamète mâle provoque l'achèvement de la seconde division de méiose de l'ovocyte II, avec l'expulsion du second globule polaire et la formation du pronucléus femelle.",
+        "Les deux pronucléus (mâle et femelle), haploïdes ($n = 23$), se rapprochent au centre de la cellule-œuf. Leurs enveloppes nucléaires respectives se dissolvent, et les chromosomes maternels et paternels se mélangent sur la plaque métastatique de la première division mitotique du zygote. C'est le phénomène de l'amphimixie.",
+        "L'amphimixie marque la fin de la fécondation et le début de l'embryogenèse. Elle permet le rétablissement du stock chromosomique diploïde caractéristique de l'espèce humaine ($2n = 46$ chromosomes), tout en assurant un brassage génétique interchromosomique et intrachromosomique garantissant la diversité génétique de la descendance."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'Amphimixie",
+          "contenu": "L'amphimixie est la fusion des matériels génétiques (les pronucléus) d'origine paternelle et maternelle. Elle rétablit la formule chromosomique diploïde $2n$ et initie la première mitose du développement embryonnaire."
+        }
+      ],
+      "formules": [
+        "n_{\\text{mâle}} (23) + n_{\\text{femelle}} (23) = 2n_{\\text{zygote}} (46)"
+      ]
+    },
+    {
+      "titre": "4. Stérilité humaine et techniques d'aide médicale à la procréation (PMA / FIVETE)",
+      "explication_complete": [
+        "La stérilité se définit par l'incapacité pour un couple d'obtenir une grossesse après une période d'au moins douze à vingt-quatre mois de rapports sexuels réguliers non protégés. Les causes de la stérilité peuvent être d'origine masculine (troubles de la spermatogenèse, azoospermie, asthénospermie, obstructions des canaux déférents) ou d'origine féminine (troubles de l'ovulation, obstructions des trompes de Fallope suite à des infections comme les salpingites, endométriose).",
+        "Face à ces pathologies de la fertilité, la médecine moderne propose des techniques d'aide médicale à la procréation (AMP ou PMA). La plus célèbre et la plus pratiquée est la Fécondation In Vitro et Transfert d'Embryon (FIVETE).",
+        "Le protocole de la FIVETE comporte plusieurs étapes rigoureuses : 1) La stimulation ovarienne contrôlée par des hormones (gonadotrophines) pour obtenir la maturation de plusieurs follicules ovariens ; 2) La ponction ovocytaire par voie transvaginale sous contrôle échographique ; 3) Le recueil du sperme et sa préparation en laboratoire ; 4) La mise en co-culture des gamètes dans un milieu nutritif adapté pour permettre la fécondation in vitro ; 5) Le suivi du développement embryonnaire in vitro jusqu'au stade de clivage (2 à 5 jours) ; 6) Le transfert d'un ou deux embryons de bonne qualité dans la cavité utérine de la patiente."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Étapes clés de la FIVETE à retenir",
+          "contenu": "Pour rédiger une synthèse sur la FIVETE, l'ordre logique est impératif : Stimulation ovarienne $\\rightarrow$ Ponction ovocytaire $\\rightarrow$ Recueil du sperme $\\rightarrow$ Fécondation in vitro en laboratoire $\\rightarrow$ Culture embryonnaire $\\rightarrow$ Transfert embryonnaire dans l'utérus."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Différence entre FIV classique et ICSI",
+          "contenu": "En FIV classique, les spermatozoïdes sont déposés aux côtés de l'ovocyte dans une boîte de culture et la fécondation est spontanée. En cas d'oligo-asthéno-tératospermie sévère, on recourt à l'ICSI (Intra-Cytoplasmic Sperm Injection), qui consiste à micro-injecter un seul spermatozoïde directement dans le cytoplasme de l'ovocyte."
+        }
+      ],
+      "formules": [
+        "\\text{Taux de succès global} = \\frac{\\text{Nombre de grossesses cliniques}}{\\text{Nombre de transferts embryonnaires}} \\times 100"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul du nombre de spermatozoïdes au site de fécondation",
+      "enonce": "Lors d'un rapport sexuel à Dakar, un homme éjacule un volume de $3\\text{ mL}$ de sperme contenant une concentration de $60 \\times 10^6$ spermatozoïdes par millilitre. Sachant que seulement $0{,}001\\%$\\ de ces spermatozoïdes parviennent vivants et capacités dans l'ampoule tubaire de la conjointe, calculez le nombre exact de spermatozoïdes atteignant le site de la fécondation.",
+      "corrige_etapes": [
+        "Étape 1 : Calculer le nombre total de spermatozoïdes dans l'éjaculat. Nombre total = Volume $\\times$ Concentration = $3\\text{ mL} \\times 60 \\times 10^6 \\text{ spermatozoïdes/mL} = 180 \\times 10^6$ spermatozoïdes.",
+        "Étape 2 : Appliquer le pourcentage de réussite du parcours tubaire ($0{,}001\\% = 10^{-5}$).",
+        "Étape 3 : Effectuer le calcul numérique : $180 \\times 10^6 \\times 10^{-5} = 1800$ spermatozoïdes.",
+        "Conclusion : Exactement $1800$ spermatozoïdes atteignent l'ampoule tubaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une anomalie de la zone pellucide",
+      "enonce": "Dans un laboratoire de recherche médicale à Saint-Louis, on étudie le cas d'une patiente stérile dont les ovocytes présentent une mutation sur le gène codant pour la glycoprotéine ZP3 de la zone pellucide. Décrivez les conséquences de cette anomalie sur la réaction acrosomique et expliquez pourquoi cette patiente ne peut concevoir naturellement.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le rôle physiologique de la protéine ZP3. ZP3 est le récepteur membranaire spécifique des spermatozoïdes sur la zone pellucide de l'ovocyte.",
+        "Étape 2 : Analyser l'impact de la mutation. En l'absence de ZP3 fonctionnelle, les spermatozoïdes capacites ne peuvent pas se fixer à la surface de l'ovocyte.",
+        "Étape 3 : Expliquer la conséquence sur la réaction acrosomique. La fixation sur ZP3 étant le signal indispensable pour déclencher l'exocytose de l'acrosome, la réaction acrosomique ne se produit pas.",
+        "Conclusion : La pénétration du spermatozoïde est impossible, ce qui bloque la fécondation en amont et explique la stérilité de la patiente."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Protocole de FIVETE et choix thérapeutique au Sénégal",
+      "enonce": "Une femme de 32 ans résidant à Thiès consulte pour infertilité secondaire depuis 4 ans. L'hystérosalpingographie révèle une obstruction bilatérale irréversible des trompes de Fallope. Son conjoint présente un spermogramme normal. Le médecin propose une FIVETE. 1) Justifiez le choix de la FIVETE face à cette pathologie tubaire. 2) Décrivez les 4 grandes phases cliniques et biologiques de cette technique.",
+      "corrige_etapes": [
+        "Étape 1 : Justification médicale. L'obstruction bilatérale des trompes empêche la rencontre naturelle entre l'ovocyte et le spermatozoïde dans l'ampoule tubaire. La FIVETE contourne cet obstacle anatomique en réalisant la fécondation en dehors de l'organisme.",
+        "Étape 2 : Phase 1 (Stimulation ovarienne). Administration d'hormones pour stimuler le développement de plusieurs follicules ovariens matures.",
+        "Étape 3 : Phase 2 (Ponction et recueil). Ponction des ovocytes par voie transvaginale et recueil du sperme préparé en laboratoire.",
+        "Étape 4 : Phase 3 (Fécondation in vitro et culture). Mise en contact des gamètes dans une boîte de culture pour obtenir des embryons.",
+        "Étape 5 : Phase 4 (Transfert embryonnaire). Introduction d'un embryon directement dans la cavité utérine de la patiente."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté comparant les voies génitales naturelles bloquées au niveau des trompes et le circuit extracorporel de la FIVETE (de la ponction ovarienne au transfert utérin)."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Étude cytologique du réveil de l'ovocyte",
+      "enonce": "Un sujet d'examen d'SVT propose d'analyser l'évolution de la quantité d'ADN par cellule au cours de la fécondation chez une espèce animale dont le nombre haploïde est $n = 10$. Tracez par les mots l'évolution de la quantité d'ADN dans l'ovocyte II depuis l'entrée du spermatozoïde jusqu'à l'amphimixie.",
+      "corrige_etapes": [
+        "Étape 1 : État initial de l'ovocyte II bloqué en métaphase II (quantité d'ADN $Q$ avec 10 chromosomes à 2 chromatides).",
+        "Étape 2 : Entrée du spermatozoïde (contenant $0{,}5Q$ d'ADN, soit 10 chromosomes à 1 chromatide).",
+        "Étape 3 : Reprise et achèvement de la méiose ovocytaire avec expulsion du second globule polaire (perte de $0{,}5Q$). L'ovocyte devient un ovule mûr avec $0{,}5Q$ d'ADN.",
+        "Étape 4 : Amphimixie (fusion du pronucléus mâle $0{,}5Q$ et femelle $0{,}5Q$). La cellule-œuf reconstitue une quantité d'ADN totale de $1Q$ correspondant à $2n = 20$ chromosomes à 1 chromatide prêts à se répliquer pour la première mitose."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le lieu anatomique normal de la fécondation chez la femme ?",
+      "options": [
+        "L'utérus",
+        "Le tiers supérieur de la trompe de Fallope (ampoule tubaire)",
+        "Le vagin",
+        "L'ovire"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fécondation se déroule normalement dans l'ampoule tubaire, située dans le tiers supérieur de la trompe de Fallope."
+    },
+    {
+      "question": "Quel est l'état nucléaire exact de l'ovocyte au moment où le spermatozoïde y pénètre ?",
+      "options": [
+        "Ovocyte I diploïde (2n)",
+        "Ovocyte II bloqué en métaphase II (n)",
+        "Ovule fécondé",
+        "Globule polaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez la femme, l'ovocyte est bloqué en métaphase de la seconde division de méiose au moment de l'ovulation et de la fécondation."
+    },
+    {
+      "question": "Quel est le rôle principal de la réaction acrosomique ?",
+      "options": [
+        "Empêcher la polyspermie",
+        "Permettre au spermatozoïde de traverser la zone pellucide grâce à des enzymes",
+        "Nourrir l'embryon",
+        "Activer la capacitation dans le vagin"
+      ],
+      "correctIndex": 1,
+      "explanation": "La réaction acrosomique libère des enzymes hydrolytiques (hyaluronidase, acrosine) qui digèrent la zone pellucide."
+    },
+    {
+      "question": "Qu'est-ce que la réaction corticale ?",
+      "options": [
+        "Une division cellulaire de l'embryon",
+        "Un mécanisme chimique bloquant la polyspermie en modifiant la zone pellucide",
+        "La formation du placenta",
+        "L'implantation utérine"
+      ],
+      "correctIndex": 1,
+      "explanation": "La réaction corticale modifie l'enveloppe de l'ovocyte pour empêcher l'entrée d'autres spermatozoïdes après la première fusion."
+    },
+    {
+      "question": "Comment appelle-t-on la fusion des pronucléus mâle et femelle ?",
+      "options": [
+        "La mitose",
+        "La capacitation",
+        "L'amphimixie",
+        "La cytodiérèse"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'amphimixie désigne la fusion des deux pronucléus pour rétablir la diploïdie (2n)."
+    },
+    {
+      "question": "Quelle technique de PMA est indiquée en cas d'obstruction bilatérale des trompes de Fallope ?",
+      "options": [
+        "L'insémination artificielle simple",
+        "La FIVETE (Fécondation In Vitro Et Transfert d'Embryon)",
+        "La contraception orale",
+        "La ligature des trompes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La FIVETE permet de contourner des trompes obstruées en réalisant la fécondation au laboratoire."
+    }
+  ],
+  "fiche_memo": [
+    "Lieu de la fécondation : Tiers supérieur de la trompe de Fallope (ampoule tubaire).",
+    "Capacitation : Acquisition du pouvoir fécondant par le spermatozoïde dans les voies génitales femelles.",
+    "Réaction acrosomique : Exocytose de l'acrosome permettant le franchissement de la zone pellucide.",
+    "Réaction corticale : Mécanisme cellulaire rapide empêchant la polyspermie.",
+    "Amphimixie : Fusion des pronucléus mâle et femelle rétablissant la diploïdie (2n = 46).",
+    "FIVETE : Technique de PMA contournant les obstacles tubaires par une fécondation extracorporelle."
+  ],
+  "lexique": [
+    {
+      "terme": "Amphimixie",
+      "definition": "Fusion des noyaux (pronucléus) du spermatozoïde et de l'ovocyte donnant naissance au zygote."
+    },
+    {
+      "terme": "Capacitation",
+      "definition": "Ensemble des modifications physiologiques subies par les spermatozoïdes dans l'appareil génital femelle."
+    },
+    {
+      "terme": "FIVETE",
+      "definition": "Fécondation In Vitro Et Transfert d'Embryon, technique d'aide médicale à la procréation."
+    },
+    {
+      "terme": "Pronucléus",
+      "definition": "Noyau haploïde d'un gamète après la fécondation et avant leur fusion définitive."
+    },
+    {
+      "terme": "Zona pellucide",
+      "definition": "Enveloppe glycoprotéique entourant l'ovocyte II et jouant un rôle clé dans la reconnaissance spermatique."
+    },
+    {
+      "terme": "Zygote",
+      "definition": "Cellule-œuf issue de la fusion des gamètes, première étape du développement embryonnaire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la fécondation naturelle (capacitation, réaction acrosomique, réaction corticale, amphimixie) et des techniques de PMA comme la FIVETE pour traiter la stérilité."
+}

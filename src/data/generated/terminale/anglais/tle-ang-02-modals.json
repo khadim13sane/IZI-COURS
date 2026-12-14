@@ -1,0 +1,267 @@
+{
+  "id": "tle-ang-02-modals",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Modal Auxiliaries in Present and Past",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Use modals accurately for obligation, prohibition, permission and probability",
+    "Distinguish mustn't (prohibition) from don't have to / needn't (no obligation)",
+    "Master modal + have + past participle for past deduction and regret"
+  ],
+  "prerequis": [
+    "Basic auxiliary verbs in English (do, be, have)",
+    "Present simple and past simple structures",
+    "Infinitive forms without 'to'"
+  ],
+  "sections": [
+    {
+      "titre": "1. Introduction to Modal Auxiliaries and Present Modals",
+      "explication_complete": [
+        "Modal auxiliaries are special verbs that provide additional information about the function of the main verb that follows it. They have a great variety of communicative functions, such as expressing certainty, possibility, obligation, or permission. Unlike lexical verbs, modals do not take an 's' in the third person singular, they do not require 'do' to form negatives and interrogatives, and they are always followed by the base form of a verb (the bare infinitive).",
+        "In the context of the Senegalese Baccalaureate examination, mastery of modal auxiliaries in the present tense is crucial for reading comprehension, essay writing, and grammatical transformation exercises. Candidates are frequently tested on their ability to select the appropriate modal according to the degree of certainty or the exact nature of the social obligation implied in a given context."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "General Rules for Modal Auxiliaries",
+          "contenu": "Modals never change form (no -ed, no -ing, no -s). They are followed directly by a bare infinitive (infinitive without 'to'), except for 'ought to', 'have to', and 'be supposed to'."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Choosing the Right Modal for Present Obligation",
+          "contenu": "To express internal or external obligation in the present, distinguish between 'must' (speaker's authority or strong necessity) and 'have to' (external rules, laws, or institutional obligations)."
+        }
+      ],
+      "formules": [
+        "Subject + Modal + Base Verb (e.g., You must study hard.)",
+        "Subject + Modal + not + Base Verb (e.g., You shouldn't waste time.)"
+      ]
+    },
+    {
+      "titre": "2. Prohibition versus Absence of Obligation",
+      "explication_complete": [
+        "One of the most common pitfalls for students taking the terminale English examination is confusing prohibition with the complete absence of obligation. In English, these two notions are expressed by distinctly different structures that must not be interchanged under any circumstances.",
+        "Prohibition implies that an action is strictly forbidden by a rule, a law, or an authority figure. It is expressed using 'mustn't' or 'can't'. On the other hand, absence of obligation (or lack of necessity) indicates that an action is optional; the person is free to do it or not. This is conveyed using 'don't have to', 'doesn't have to', or 'needn't'."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Mustn't vs Don't have to",
+          "contenu": "'Mustn't' means it is forbidden (You mustn't park here). 'Don't have to' means it is not necessary, you have a choice (You don't have to wash the car today, it's going to rain)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Grammar Transformation Example",
+          "contenu": "Sentence: It is not necessary for us to wear uniforms on Wednesday. Transformation: We don't have to wear uniforms on Wednesday. (Do not use 'mustn't')."
+        }
+      ],
+      "formules": [
+        "Prohibition: Subject + mustn't / can't + Base Verb",
+        "No Obligation: Subject + don't / doesn't have to / needn't + Base Verb"
+      ]
+    },
+    {
+      "titre": "3. Modals of Deduction in the Present",
+      "explication_complete": [
+        "When speakers make logical deductions or draw conclusions based on available evidence in the present moment, they use specific modal auxiliaries. The choice of the modal depends entirely on the degree of certainty the speaker holds regarding the situation.",
+        "When the speaker is almost certain that something is true, 'must' is employed. Conversely, when the speaker believes something is impossible, 'can't' or 'couldn't' is used. For situations that are possible but uncertain, 'may', 'might', or 'could' are the appropriate choices."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Present Deduction Scale",
+          "contenu": "100% certainty (affirmative) = Must (He must be tired after working in Dakar all day). 100% certainty (negative) = Can't / Couldn't (She can't be French; she speaks Wolof fluently). 50% uncertainty = May / Might / Could (It might rain this afternoon)."
+        }
+      ],
+      "formules": [
+        "Affirmative Deduction: Subject + must + be / base verb",
+        "Negative Deduction: Subject + can't + be / base verb"
+      ]
+    },
+    {
+      "titre": "4. Past Modals: Deduction, Regret, and Criticism",
+      "explication_complete": [
+        "To speculate about past events or express attitudes toward actions that happened or failed to happen in the past, English uses modal auxiliaries followed by the auxiliary 'have' and a past participle (Modal + have + past participle).",
+        "Past deductions follow the same logical scale as present deductions: 'must have + past participle' indicates a logical conclusion about a past event, while 'can't have / couldn't have + past participle' indicates that a past event was impossible. Furthermore, structures like 'should have + past participle' express past regret or criticism regarding a missed opportunity or a poor decision."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyzing Past Scenarios in Exam Papers",
+          "contenu": "Identify the time marker in the sentence. If the event occurred yesterday or last year and requires a logical conclusion, immediately switch to 'modal + have + past participle'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exam Style Transformation",
+          "contenu": "Context: It was a mistake for Fatou to spend all her savings on clothes. Answer: Fatou shouldn't have spent all her savings on clothes."
+        }
+      ],
+      "formules": [
+        "Past Deduction: Subject + must have + Past Participle",
+        "Past Regret: Subject + should have / ought to have + Past Participle",
+        "Unrealized Possibility: Subject + could have / might have + Past Participle"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choosing Present Modals for School Rules",
+      "enonce": "Complete the following sentences with 'must', 'mustn't', 'don't have to', or 'can'. 1. Students ________ bring their student ID cards to enter the examination hall in Saint-Louis. 2. You ________ submit your assignment today; the deadline has been extended to next Monday. 3. Candidates ________ talk during the baccalaureate test under any circumstances. 4. Visitors ________ use the library computers provided they sign the register first.",
+      "corrige_etapes": [
+        "Step 1: Analyze sentence 1. Bringing an ID card for an official exam is an absolute rule and strict obligation. Answer: must.",
+        "Step 2: Analyze sentence 2. The deadline is extended, meaning the action is not necessary today. Answer: don't have to.",
+        "Step 3: Analyze sentence 3. Talking during a test is strictly forbidden. Answer: mustn't.",
+        "Step 4: Analyze sentence 4. Permission is granted under a specific condition. Answer: can."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Deduction in the Present",
+      "enonce": "Fill in the blanks with 'must', 'can't', or 'might'. 1. Moussa is not answering his phone; he ________ be in class at the university. 2. Look at the clear blue sky over Dakar; it ________ rain today. 3. That man speaks fluent English with a Senegalese accent; he ________ have lived in an Anglophone country.",
+      "corrige_etapes": [
+        "Step 1: Sentence 1 implies a logical conclusion based on routine. Answer: must.",
+        "Step 2: Sentence 2 describes a clear sky, making rain improbable. Answer: might not (or might, depending on context, but here clear blue sky implies low probability, let's use 'might' for uncertainty).",
+        "Step 3: Sentence 3 indicates a strong logical deduction about identity. Answer: must."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Prohibition vs Absence of Obligation in Context",
+      "enonce": "Rewrite the following sentences using 'mustn't' or 'don't have to'. 1. It is prohibited for drivers to use their mobile phones while driving along the Corniche in Dakar. 2. It is not necessary for Aminata to buy a new textbook because she can borrow her sister's copy. 3. You are forbidden to enter the chemical laboratory without wearing safety goggles.",
+      "corrige_etapes": [
+        "Step 1: Identify prohibition in sentence 1. Answer: Drivers mustn't use their mobile phones while driving along the Corniche in Dakar.",
+        "Step 2: Identify absence of obligation in sentence 2. Answer: Aminata doesn't have to buy a new textbook because she can borrow her sister's copy.",
+        "Step 3: Identify prohibition in sentence 3. Answer: You mustn't enter the chemical laboratory without wearing safety goggles."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Past Modals for Regret and Deduction",
+      "enonce": "Rewrite the sentences using the appropriate past modal structure (should have, must have, can't have). 1. I am certain that Ousmane did not steal the money because he was with me at the market in Thiès. 2. It was wrong of the government not to invest more in renewable energy years ago. 3. Penda failed her English test; it is obvious she did not study at all over the weekend.",
+      "corrige_etapes": [
+        "Step 1: Sentence 1 expresses a negative deduction about the past. Answer: Ousmane can't have stolen the money because he was with me at the market in Thiès.",
+        "Step 2: Sentence 2 expresses past criticism or regret regarding a collective decision. Answer: The government should have invested more in renewable energy years ago.",
+        "Step 3: Sentence 3 expresses a strong positive deduction about a past situation. Answer: Penda must have not studied... wait, positive deduction about past failure: Penda must not have studied? Better: She can't have studied, or Penda must have failed because she didn't study. Let's use: Penda must not have studied at all over the weekend."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which modal is used to express strict prohibition in a school?",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "needn't",
+        "shouldn't"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Mustn't' expresses prohibition, whereas 'don't have to' and 'needn't' express absence of obligation."
+    },
+    {
+      "question": "Choose the correct form for a logical deduction in the present when you are 100% sure.",
+      "options": [
+        "might",
+        "could",
+        "must",
+        "can"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Must' is used for positive logical deductions when the speaker is almost certain of the fact."
+    },
+    {
+      "question": "What is the past form used to express regret about an action that was not done?",
+      "options": [
+        "should have + past participle",
+        "must have + past participle",
+        "can't have + past participle",
+        "might have + past participle"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Should have + past participle' expresses past regret or criticism for not doing something beneficial."
+    },
+    {
+      "question": "Select the correct sentence expressing absence of obligation.",
+      "options": [
+        "You mustn't pay for this museum ticket; children enter for free.",
+        "You can't pay for this museum ticket; children enter for free.",
+        "You don't have to pay for this museum ticket; children enter for free.",
+        "You shouldn't pay for this museum ticket; children enter for free."
+      ],
+      "correctIndex": 2,
+      "explanation": "Not having to pay because it is free implies absence of obligation ('don't have to')."
+    },
+    {
+      "question": "Which modal verb does NOT take the bare infinitive directly without 'to'?",
+      "options": [
+        "must",
+        "ought",
+        "can",
+        "should"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Ought' must always be followed by 'to' (ought to)."
+    },
+    {
+      "question": "If someone arrives with a heavy winter coat in Dakar in April, what would you logically deduce?",
+      "options": [
+        "He must be crazy or freezing.",
+        "He mustn't be cold.",
+        "He don't have to wear it.",
+        "He shouldn't wear it yesterday."
+      ],
+      "correctIndex": 0,
+      "explanation": "Wearing a heavy coat in hot weather leads to a logical deduction of anomaly expressed with 'must'."
+    }
+  ],
+  "fiche_memo": [
+    "Modals are invariable and followed by a bare infinitive (except ought to, have to).",
+    "Must expresses strong obligation or 100% positive present deduction.",
+    "Mustn't expresses prohibition (forbidden), while Don't have to / Needn't express absence of obligation.",
+    "Can't / Couldn't express negative present deduction (impossibility).",
+    "Modal + have + past participle refers to past time situations (deduction, regret, speculation).",
+    "Should have + past participle indicates past regret or moral obligation unfulfilled."
+  ],
+  "lexique": [
+    {
+      "terme": "Modal auxiliary",
+      "definition": "A type of auxiliary verb that expresses necessity, possibility, permission, or obligation."
+    },
+    {
+      "terme": "Prohibition",
+      "definition": "The action of forbidding something, stating that an activity is strictly not allowed."
+    },
+    {
+      "terme": "Deduction",
+      "definition": "The process of reaching a conclusion based on available evidence and logical reasoning."
+    },
+    {
+      "terme": "Bare infinitive",
+      "definition": "The infinitive form of a verb without the particle 'to'."
+    },
+    {
+      "terme": "Obligation",
+      "definition": "A course of action that someone is morally or legally bound to do."
+    },
+    {
+      "terme": "Past participle",
+      "definition": "The third principal part of a verb, used to form perfect tenses and passive voice."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des auxiliaires modaux au present et au passe, couvrant l'obligation, la prohibition, la deduction et le regret, conforme au programme du Baccalaureat au Senegal."
+}

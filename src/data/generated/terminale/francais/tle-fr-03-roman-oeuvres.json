@@ -1,0 +1,260 @@
+{
+  "id": "tle-fr-03-roman-oeuvres",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Esthétique des genres : le roman (français et africain)",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Analyser la structure narrative d’un roman en maîtrisant les notions de narrateur, de focalisations et de temporalité",
+    "Connaître l’évolution du roman français à travers ses grands mouvements esthétiques",
+    "Retracer l’évolution historique et thématique du roman africain, de la contestation anticoloniale aux désenchantements post-indépendances",
+    "S'approprier la méthodologie de l'épreuve de contraction de texte et de dissertation littéraire"
+  ],
+  "prerequis": [
+    "Maîtrise des genres littéraires fondamentaux (théâtre, poésie, roman)",
+    "Connaissance des figures de style de base et de l'analyse linéaire",
+    "Notions d'histoire littéraire occidentale et de l'histoire coloniale africaine"
+  ],
+  "sections": [
+    {
+      "titre": "1. Outils d’analyse romanesque",
+      "explication_complete": [
+        "L'étude du genre romanesque exige la maîtrise d'un outillage critique rigoureux permettant de disséquer l'architecture d'une œuvre de fiction. Le pacte romanesque, tel que défini par Philippe Lejeune, distingue la fiction de l'autobiographie, même si le roman puise constamment dans le réel.",
+        "La voix narrative constitue le premier pilier de l'analyse. Il convient de ne jamais assimiler l'auteur (l'écrivain réel) au narrateur (l'instance fictive qui prend en charge le récit). Le narrateur peut être extradiégétique (absent de l'histoire qu'il raconte, souvent à la troisième personne) ou intradiégétique (personnage impliqué dans l'histoire, recourant à la première personne).",
+        "La focalisation, ou perspective narrative, détermine le filtre à travers lequel le lecteur perçoit les événements. La focalisation zéro (ou omnisciente) offre une vision surplombante où le narrateur sait tout des personnages. La focalisation interne restreint le champ de vision à la conscience d'un personnage particulier. Enfin, la focalisation externe adopte la neutralité d'une caméra, décrivant uniquement les faits extérieurs sans accès aux pensées.",
+        "Le temps romanesque se divise en temps de l'histoire (la chronologie des événements) et temps du récit (l'ordre textuel). Les anachronismes structurants se manifestent par des analepses (retours en arrière) et des prolepses (anticipations), tandis que la vitesse du récit module le rythme par la pause, la scène, le sommaire ou l'ellipse."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Distinction fondamentale de l'énonciation romanesque",
+          "contenu": "Ne confondez jamais l'Auteur (personne réelle), le Narrateur (voix fictive) et le Personnage (agent de l'intrigue). Un narrateur à la première personne n'est pas nécessairement l'auteur de l'œuvre.",
+          "conclusion": "L'analyse doit toujours préciser le statut exact du narrateur avant d'aborder la focalisation."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment identifier la focalisation dans un texte",
+          "contenu": "Posez-vous la question : qui perçoit ? Si le narrateur en sait plus que les personnages, il s'agit de la focalisation zéro. Si le narrateur en sait autant qu'un personnage unique, c'est la focalisation interne. Si le narrateur en sait moins et se limite aux apparences, c'est la focalisation externe."
+        }
+      ],
+      "formules": [
+        "Vitesse du récit = Temps du récit / Temps de l'histoire",
+        "Focalisation = Choix de la restriction ou de l'élargissement du point de vue"
+      ]
+    },
+    {
+      "titre": "2. Roman social et polyphonie",
+      "explication_complete": [
+        "Le roman du XIXe siècle français, illustré par Honoré de Balzac et Émile Zola, se fait le miroir des mutations de la société bourgeoise et industrielle. Balzac, avec La Comédie humaine, ambitionne de faire concurrence à l'état civil en dressant un inventaire exhaustif des mœurs et des passions. Zola, chef de file du naturalisme, applique la méthode expérimentale au roman, montrant comment le milieu et l'hérédité déterminent la destinée humaine.",
+        "La polyphonie, concept théorisé par Mikhaïl Bakhtine, désigne la pluralité des voix et des consciences autonomes au sein d'un même roman, sans qu'aucune voix auctoriale ne vienne totalement étouffer les autres. Dans le roman moderne, le personnage n'est plus un simple type social figé, mais une conscience en crise.",
+        "Albert Camus, dans L'Étranger ou La Peste, renouvelle l'esthétique romanesque par l'écriture blanche, un style neutre et dépouillé qui traduit l'absurdité de la condition humaine. Le roman devient alors le lieu privilégié d'une interrogation philosophique et existentielle.",
+        "Le roman africain s'inscrit dans cette dynamique d'exploration sociale, mais en subordonnant d'abord l'esthétique aux impératifs de la lutte anticoloniale. Il passe d'une fonction de témoignage militant à une critique acerbe des dérives des régimes post-indépendances."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'analyse de la polyphonie chez Balzac",
+          "contenu": "Dans Le Père Goriot, Balzac fait s'entcroiser des registres de langue et des visions du monde radicalement opposés : le cynisme de Vautrin, la naïveté sacrificielle de Goriot et l'ambition dévorante de Rastignac. Cette confrontation de discours caractérise la structure polyphonique du roman réaliste.",
+          "conclusion": "Le sens du roman naît de la confrontation dialectique de ces voix et non d'une morale assénée par le narrateur."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent en dissertation",
+          "contenu": "Réduire le roman réaliste à un simple reportage photographique ou journalistique est une erreur majeure. Le réalisme est une construction esthétique et stylistique, non une simple copie conforme du réel."
+        }
+      ],
+      "formules": [
+        "Polyphonie = Pluralité des voix autonomes et dialogisme",
+        "Naturalisme = Réalisme + Déterminisme scientifique et biologique"
+      ]
+    },
+    {
+      "titre": "3. Évolution du roman africain : de la contestation aux désenchantements",
+      "explication_complete": [
+        "L'émergence du roman africain d'expression française s'affirme au milieu du XXe siècle, portée par la prise de conscience anticoloniale et le mouvement de la Négritude. Les premières œuvres ont une fonction essentiellement contestataire et ethnographique.",
+        "L'Aventure ambigüe de Cheikh Hamidou Kane (1961) marque un tournant philosophique et métaphysique majeur. Le roman explore le déchirement de l'Afrique tiraillée entre la civilisation traditionnelle spirituelle (la dialectique de la terre et de l'Islam) et la modernité technique occidentale matérialiste incarnée par l'école européenne.",
+        "Avec les indépendances, le roman africain subit une mutation thématique profonde. Les écrivains troquent la critique du colonisateur blanc contre la dénonciation des dictatures nationales, de la corruption endémique et des désillusions du peuple. C'est l'ère du roman des désenchantements, illustré par Ahmadou Kourouma avec Les Soleils des indépendances ou Sembène Ousmane avec Xala.",
+        "Sur le plan formel, ces romanciers subvertissent la langue française académique en y greffant les rythmes, les proverbes et la syntaxe des langues maternelles (wolof, malinké, wolof, etc.), créant ainsi une esthétique hybride et authentiquement novatrice."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La rupture esthétique post-indépendance",
+          "contenu": "La littérature africaine passe d'une esthétique de la revendication identitaire (reconnaissance de l'humanité du Noir) à une esthétique de l'autocritique politique et sociale.",
+          "conclusion": "Le romancier se fait le porte-parole des sans-voix et le gardien de la mémoire collective."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser l'hybridation linguistique",
+          "contenu": "Repérez les calques syntaxiques, les expressions vernaculaires et les proverbes intégrés dans le texte romanesque. Expliquez en quoi cette décantation de la langue française enrichit la portée littéraire et culturelle de l'œuvre."
+        }
+      ],
+      "formules": [
+        "Roman anticolonial = Témoignage + Revendication identitaire",
+        "Roman post-indépendance = Contestation politique + Hybridation stylistique"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des focalisations romanesques",
+      "enonce": "Soit l'extrait suivant inspiré d'un roman sénégalais contemporain : 'Mamadou traversa le marché Kermel d'un pas décidé. Il ignorait que derrière l'étal de poisson, son créancier l'observait avec un sourire narquois. Les étalages croulaient sous les mangues et le vacarme assourdissant des marchands ambulants couvrait ses pensées.' Déterminez la focalisation de cet extrait en justifiant votre réponse à l'aide d'indices précis.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la quantité d'informations détenue par le narrateur par rapport aux personnages.",
+        "Étape 2 : Constater que le narrateur sait que Mamadou ignore la présence de son créancier ('Il ignorait que...'), ce qu'aucun des personnages ne peut percevoir visuellement à cet instant précis.",
+        "Étape 3 : Conclure qu'il s'agit d'une focalisation zéro (ou omnisciente), car le narrateur surplombe la scène et pénètre la conscience du personnage tout en décrivant le décor extérieur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Analyse du temps du récit et vitesse narrative",
+      "enonce": "Dans un roman de Sembène Ousmane, un chapitre entier est consacré à la description minutieuse d'une réunion syndicale qui dure exactement vingt minutes dans l'histoire, tandis que le chapitre suivant expédie en une seule phrase dix années de transition politique. Nommez les procédés de vitesse narrative utilisés et expliquez leur portée littéraire.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier le premier procédé où le temps du récit est supérieur au temps de l'histoire (étirement de la durée) : il s'agit de la scène (ralentissement ou description analytique).",
+        "Étape 2 : Identifier le second procédé où un vaste laps de temps est résumé en une fraction de texte : il s'agit de l'ellipse narrative.",
+        "Étape 3 : Expliquer la portée : la scène donne de l'intensité dramatique à la lutte sociale de l'union des travailleurs, tandis que l'ellipse permet d'écarter les longueurs inutiles pour se concentrer sur les moments charnières de l'intrigue."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "La fonction sociale du roman réaliste et naturaliste",
+      "enonce": "En vous appuyant sur vos connaissances des littératures française et africaine, rédigez un paragraphe argumenté montrant en quoi le roman peut constituer une arme redoutable de critique sociale et politique.",
+      "corrige_etapes": [
+        "Étape 1 : Formuler une introduction partielle affirmant que le roman n'est pas un simple divertissement mais un laboratoire des mœurs.",
+        "Étape 2 : Convoquer l'exemple du naturalisme français (Zola dans Germinal) qui expose la misère ouvrière pour exiger des réformes.",
+        "Étape 3 : Élargir au roman africain post-colonial (Kourouma dans Les Soleils des indépendances) qui dénonce l'arbitraire du pouvoir autoritaire et la paupérisation des masses.",
+        "Étape 4 : Conclure sur la permanence de la fonction cathartique et subversive du roman à travers les âges."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation littéraire sur l'évolution du roman africain",
+      "enonce": "Sujet : Un critique littéraire affirmait : 'Le roman africain a troqué sa mission de réhabilitation identitaire contre un réquisitoire sans concession contre les pouvoirs africains post-indépendances.' Dans quelle mesure cette assertion rend-elle compte de l'évolution de la prose romanesque en Afrique francophone ? Rédigez le plan détaillé de cette dissertation.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le sujet en définissant les deux mouvements : la période coloniale/anticoloniale (Négritude, réhabilitation culturelle) et la période post-coloniale (désenchantements, critique des élites locales).",
+        "Étape 2 : Élaborer la première partie (thèse) : Démontrer que les pionniers ont utilisé le roman comme tribune de légitimation culturelle et de contestation de l'assimilation coloniale (ex: Camara Laye, Cheikh Hamidou Kane).",
+        "Étape 3 : Élaborer la seconde partie (antithèse) : Montrer le basculement thématique vers la satire politique et sociale face aux désillusions des indépendances et aux dictatures (ex: Ahmadou Kourouma, Sembène Ousmane, Sony Labou Tansi).",
+        "Étape 4 : Élaborer la troisième partie (synthèse) : Montrer que ces deux mouvements ne s'excluent pas mais se complètent, constituant une fresque continue de la conscience historique africaine en quête de liberté et de dignité."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel critique littéraire a formalisé la notion de polyphonie romanesque ?",
+      "options": [
+        "Roland Barthes",
+        "Mikhaïl Bakhtine",
+        "Gérard Genette",
+        "Philippe Lejeune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mikhaïl Bakhtine est le théoricien de la polyphonie et du dialogisme dans l'analyse du roman, notamment à propos de l'œuvre de Dostoïevski."
+    },
+    {
+      "question": "Comment qualifie-t-on une focalisation où le narrateur en sait moins que les personnages et se limite aux faits extérieurs ?",
+      "options": [
+        "Focalisation zéro",
+        "Focalisation interne",
+        "Focalisation externe",
+        "Focalisation omnisciente"
+      ],
+      "correctIndex": 2,
+      "explanation": "La focalisation externe se caractérise par la neutralité de la description, semblable à l'objectif d'une caméra."
+    },
+    {
+      "question": "Quel auteur incarne le mouvement naturaliste en France au XIXe siècle ?",
+      "options": [
+        "Honoré de Balzac",
+        "Albert Camus",
+        "Émile Zola",
+        "Gustave Flaubert"
+      ],
+      "correctIndex": 2,
+      "explanation": "Émile Zola est le chef de file du naturalisme, appliquant la méthode expérimentale et l'étude des tares héréditaires au roman."
+    },
+    {
+      "question": "Quelle œuvre majeure de Cheikh Hamidou Kane aborde le dilemme de l'acculturation et de l'école occidentale ?",
+      "options": [
+        "Les Soleils des indépendances",
+        "L'Aventure ambigüe",
+        "Xala",
+        "Sous l'orage"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Aventure ambigüe (1961) relate le parcours de Samba Diallo tiraillé entre la tradition dialectique africaine et la rationalité occidentale."
+    },
+    {
+      "question": "Qu'est-ce qu'une analepse dans la structure temporelle d'un roman ?",
+      "options": [
+        "Une anticipation d'un événement futur",
+        "Un retour en arrière dans la chronologie de l'histoire",
+        "Une ellipse temporelle majeure",
+        "Une pause descriptive"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'analepse est un saut en arrière qui éclaire le présent du récit par des éléments du passé."
+    },
+    {
+      "question": "Quel trait caractérise principalement le roman africain post-indépendance ?",
+      "options": [
+        "L'apologie béate de la colonisation",
+        "Le repli sur le folklore pur et simple",
+        "La dénonciation des dictatures et de la corruption des élites locales",
+        "L'abandon total de la langue française"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le roman post-indépendance est marqué par le désenchantement et la critique acerbe des dérives autocratiques des nouveaux régimes africains."
+    }
+  ],
+  "fiche_memo": [
+    "Le narrateur n'est jamais l'auteur : distinction impérative entre instance réelle et instance textuelle.",
+    "Les trois types de focalisation : zéro (omnisciente), interne (filtrée par un personnage), externe (objective).",
+    "Le temps du roman se module par l'ellipse, le sommaire, la scène et la pause.",
+    "Le réalisme et le naturalisme du XIXe siècle font du roman un outil d'investigation sociale et scientifique.",
+    "L'évolution du roman africain : de la Négritude et de la contestation anticoloniale vers le roman des désenchantements post-indépendances.",
+    "L'hybridation stylistique : intégration des rythmes et proverbes vernaculaires dans la prose française par les auteurs africains.",
+    "La polyphonie : pluralité des voix et confrontation des visions du monde au sein d'une même structure romanesque."
+  ],
+  "lexique": [
+    {
+      "terme": "Focalisation",
+      "definition": "Perspective narrative ou point de vue adopté par le narrateur pour raconter l'histoire."
+    },
+    {
+      "terme": "Polyphonie",
+      "definition": "Pluralité des voix et des consciences autonomes qui s'expriment dans un roman sans qu'une autorité unique n'impose sa vérité."
+    },
+    {
+      "terme": "Analepse",
+      "definition": "Figure de construction temporelle consistant à raconter un événement antérieur au moment présent de l'histoire."
+    },
+    {
+      "terme": "Prolepse",
+      "definition": "Anticipation narrative d'un événement ultérieur dans le déroulement du récit."
+    },
+    {
+      "terme": "Naturalisme",
+      "definition": "Mouvement littéraire du XIXe siècle prolongeant le réalisme en soumettant les personnages aux lois de la biologie, de l'hérédité et du milieu social."
+    },
+    {
+      "terme": "Hybridation",
+      "definition": "Procédé stylistique par lequel un auteur métisse la langue française avec les structures syntaxiques et lexicales des langues africaines locales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Chapitre approfondi sur l'esthétique du roman français et africain, couvrant les outils d'analyse narrative (narrateur, focalisation, temps), le roman social et polyphonique, ainsi que l'évolution historique de la prose africaine de la contestation anticoloniale aux désenchantements post-indépendances."
+}

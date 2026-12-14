@@ -1,0 +1,247 @@
+{
+  "id": "tle-geo-08-france-allemagne",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Étude économique comparée : France et Allemagne",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Comparer les structures économiques de la France et de l'Allemagne au sein de l'Union européenne.",
+    "Analyser le modèle industriel allemand, fondé sur le Mittelstand et l'exportation.",
+    "Identifier les forces et faiblesses de l'économie française (services, agriculture, industrie).",
+    "Comprendre la notion de complémentarité et de rivalité au sein du couple franco-allemand."
+  ],
+  "prerequis": [
+    "Construction européenne et intégration communautaire",
+    "Mondialisation et pôles de la triade",
+    "Notions de balance commerciale et de PIB"
+  ],
+  "sections": [
+    {
+      "titre": "1. Deux modèles économiques aux structures contrastées",
+      "explication_complete": [
+        "L'Allemagne et la France constituent les deux moteurs économiques de l'Union européenne et de la zone euro. Toutefois, leurs structures productives et leurs trajectoires économiques présentent des divergences profondes, héritées de leurs histoires institutionnelles et industrielles respectives.",
+        "D'un côté, l'Allemagne déploie un modèle à forte dominante industrielle et exportatrice. Axé sur la fabrication de biens d'équipement, d'automobiles et de produits chimiques, ce modèle tire sa force d'un tissu de PME performantes et innovantes, le Mittelstand. L'économie allemande se caractérise également par un fédéralisme polycentrique qui évite la centralisation excessive et favorise l'émergence de plusieurs métropoles régionales dynamiques.",
+        "De l'autre côté, la France privilégie une économie plus tertiarisée, marquée par le poids des services, de l'État stratège et de grands groupes multinationales. Si la France brille dans des secteurs à haute valeur ajoutée comme l'agroalimentaire, le luxe, l'aéronautique et l'énergie nucléaire, elle souffre d'un déficit commercial chronique et d'une base industrielle plus fragile, soumise à des vagues successives de désindustrialisation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition du modèle dual et de la spécialisation",
+          "contenu": "L'analyse comparative de deux pays voisins repose sur l'étude de leurs avantages comparatifs : l'Allemagne se spécialise dans l'industrie manufacturière de haute qualité, tandis que la France capitalise sur l'agriculture intensive, les services et les industries de pointe."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode de la dissertation de géographie économique",
+          "contenu": "Pour traiter un sujet comparatif, il convient d'éviter la juxtaposition de monographies. Chaque argument doit être mis en regard : opposer par exemple la rigueur budgétaire allemande et les politiques de relance par la demande en France."
+        }
+      ],
+      "formules": [
+        "Solde commercial = Exportations - Importations",
+        "Taux de couverture = (Exportations / Importations) * 100"
+      ]
+    },
+    {
+      "titre": "2. L'Allemagne : la puissance exportatrice du Mittelstand",
+      "explication_complete": [
+        "Le succès économique de l'Allemagne repose en grande partie sur son appareil productif dense et décentralisé. Le concept de Mittelstand désigne ces petites et moyennes entreprises familiales, souvent situées dans des villes moyennes, qui affichent un leadership mondial sur des niches technologiques précises.",
+        "Le fédéralisme allemand joue un rôle clé dans cette réussite en répartissant les centres de décision économique entre plusieurs Länder (Bade-Wurtemberg, Bavière, Rhénanie-du-Nord-Westphalie). Cette structure polycentrique favorise la spécialisation régionale et une synergie étroite entre universités, centres de recherche et entreprises.",
+        "Cependant, ce modèle fait face aujourd'hui à de nouveaux défis structurels : la transition énergétique (Energiewende) suite à la sortie du nucléaire et à la réduction de la dépendance au gaz russe, le vieillissement démographique prononcé qui pèse sur le marché du travail, ainsi que les retards pris dans la numérisation (Digitalisierung) de l'économie."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le Mittelstand bado-wurtembergeois",
+          "contenu": "Dans la région de Stuttgart, des centaines d'entreprises non cotées en bourse produisent des machines-outils de précision exportées dans le monde entier, garantissant un excédent commercial structurel à l'Allemagne."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège à éviter sur l'économie allemande",
+          "contenu": "Ne pas réduire l'industrie allemande à ses seuls géants automobiles (Volkswagen, BMW, Daimler). Le cœur de la puissance réside dans la sous-traitance et l'équipement industriel."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La France : atouts et défis d'une économie de services et de haute technologie",
+      "explication_complete": [
+        "L'économie française se distingue par son haut degré de tertiarisation et par la productivité élevée de sa main-d'œuvre. Ses atouts majeurs résident dans sa puissance agricole (première productrice agricole de l'Union européenne), son industrie agroalimentaire, son secteur du luxe mondialement reconnu, ainsi que dans des filières d'excellence comme l'aéronautique (Airbus) et l'énergie (nucléaire avec EDF).",
+        "Néanmoins, la France subit une désindustrialisation marquée depuis les années 1980, entraînant une diminution de la part de l'industrie dans le PIB (autour de 10 %). Cette faiblesse productive se traduit par un déficit commercial récurrent, contrastant fortement avec les excédents allemands.",
+        "Sur le plan macroéconomique, la France affiche un niveau de prélèvements obligatoires et une dette publique parmi les plus élevés de l'OCDE, alimentant un débat récurrent entre les partisans d'une libéralisation accrue de l'économie et les défenseurs du modèle social français."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'exception agricole française",
+          "contenu": "La politique agricole commune (PAC) a longtemps profité à la France, lui assurant une souveraineté alimentaire et une place de premier exportateur mondial de produits agroalimentaires transformés."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Le couple franco-allemand : moteur et contradictions de l'Union européenne",
+      "explication_complete": [
+        "Souvent qualifié de 'moteur' de la construction européenne, le couple formé par la France et l'Allemagne illustre une relation complexe faite de convergences politiques et de divergences économiques. Leur entente est indispensable pour faire avancer l'intégration européenne, qu'il s'agisse de la politique monétaire de la zone euro ou des grands chantiers de transition écologique.",
+        "Cependant, des divergences persistent quant à la conduite des politiques économiques. L'Allemagne privilégie traditionnellement l'orthodoxie budgétaire, la stabilité des prix et la modération salariale, tandis que la France plaide plus volontiers pour une gouvernance économique active, des investissements publics massifs et une politique industrielle européenne commune pour faire face à la concurrence des États-Unis et de la Chine."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Argumentation en dissertation",
+          "contenu": "Toujours nuancer le rapport franco-allemand en montrant qu'il oscille entre 'couple fusionnel' et 'compétition sourde' sur les marchés internationaux."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul et analyse du solde commercial",
+      "enonce": "Soit un pays A exportant pour 1400 milliards d'euros et important pour 1200 milliards d'euros, et un pays B exportant pour 600 milliards d'euros et important pour 750 milliards d'euros. Calculez le solde commercial de chaque pays et identifiez, par analogie, lequel correspond à la situation de l'Allemagne et lequel correspond à celle de la France.",
+      "corrige_etapes": [
+        "Étape 1 : Calcul du solde du pays A : 1400 - 1200 = +200 milliards d'euros (excédent).",
+        "Étape 2 : Calcul du solde du pays B : 600 - 750 = -150 milliards d'euros (déficit).",
+        "Étape 3 : Identification : Le pays A présente un profil exportateur similaire à l'Allemagne, tandis que le pays B reflète la situation déficitaire chronique de la France."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les fondements du Mittelstand allemand",
+      "enonce": "Dans le cadre d'un échange économique à Dakar, un exportateur sénégalais souhaite comprendre pourquoi les PME allemandes réussissent mieux à s'imposer sur les marchés internationaux que les PME françaises. Rédigez une note explicative mettant en valeur le rôle du fédéralisme et de la formation professionnelle duale.",
+      "corrige_etapes": [
+        "Étape 1 : Définir le Mittelstand et sa structure décentralisée grâce au fédéralisme polycentrique.",
+        "Étape 2 : Expliquer le système de formation duale (alternance étroite entre école et entreprise) qui garantit une main-d'œuvre hautement qualifiée.",
+        "Étape 3 : Conclure sur la capacité de ces entreprises à se positionner sur des niches technologiques à forte valeur ajoutée."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de géographie : France et Allemagne dans l'espace européen",
+      "enonce": "Traitez le sujet suivant : 'La France et l'Allemagne : complémentarités et rivalités au cœur de l'Union européenne'. Rédigez l'introduction complète comprenant l'accroche, la définition des termes, la problématique et l'annonce du plan.",
+      "corrige_etapes": [
+        "Étape 1 : Accroche replaçant les deux pays comme les géants démographiques et économiques de l'UE.",
+        "Étape 2 : Définition des termes (complémentarité productive, rivalité géopolitique et commerciale).",
+        "Étape 3 : Problématique : En quoi la France et l'Allemagne, malgré des modèles économiques structurellement opposés, forment-elles un tandem incontournable mais traversé de tensions au sein de l'UE ?",
+        "Étape 4 : Annonce du plan en deux parties (I. Deux modèles contrastés mais complémentaires, II. Des divergences stratégiques face aux défis mondiaux)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Étude comparative des structures industrielles",
+      "enonce": "Analysez graphiquement la part de l'industrie dans le PIB des deux pays à partir des données théoriques suivantes : Allemagne = 24%, France = 10%. Expliquez les conséquences de cet écart sur leurs balances commerciales respectives.",
+      "corrige_etapes": [
+        "Étape 1 : Observer l'écart net (plus du double pour l'Allemagne par rapport à la France).",
+        "Étape 2 : Relier la forte part industrielle allemande à sa capacité excédentaire à l'exportation.",
+        "Étape 3 : Expliquer que la tertiarisation avancée de la France génère moins de biens exportables manufacturés, d'où le déficit."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique en barres comparant la part de l'industrie dans le PIB en Allemagne (24 %) et en France (10 %)."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel terme désigne le tissu de PME performantes en Allemagne ?",
+      "options": [
+        "Keiretsu",
+        "Mittelstand",
+        "Chaebol",
+        "Silicon Valley"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Mittelstand regroupe les petites et moyennes entreprises familiales allemandes, pilier de l'exportation."
+    },
+    {
+      "question": "Quelle est la principale caractéristique de l'organisation territoriale de l'économie allemande ?",
+      "options": [
+        "Une hypercentralisation autour de Berlin",
+        "Un fédéralisme polycentrique",
+        "Une absence totale de régions administratives",
+        "Une concentration unique dans la Ruhr"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Allemagne fonctionne selon un modèle fédéral polycentrique où plusieurs métropoles régionales dynamisent l'économie."
+    },
+    {
+      "question": "Quel secteur constitue l'un des points forts traditionnels de l'économie française à l'international ?",
+      "options": [
+        "L'extraction de charbon",
+        "L'industrie navale lourde",
+        "L'agroalimentaire et le luxe",
+        "La production massive d'hydrocarbures"
+      ],
+      "correctIndex": 2,
+      "explanation": "La France est un leader mondial incontesté dans le secteur du luxe et se classe au premier rang agricole de l'UE."
+    },
+    {
+      "question": "Quel indicateur commercial caractérise structurellement l'Allemagne ?",
+      "options": [
+        "Un déficit commercial chronique",
+        "Un excédent commercial important",
+        "Une balance strictement nulle",
+        "Une dépendance totale aux importations de services"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce à sa puissance manufacturière, l'Allemagne dégage régulièrement d'importants excédents commerciaux."
+    },
+    {
+      "question": "Quel modèle de formation caractérise l'excellence de la main-d'œuvre industrielle allemande ?",
+      "options": [
+        "La formation duale (alternance école-entreprise)",
+        "L'apprentissage exclusivement universitaire théorique",
+        "La formation sur le tas sans diplôme",
+        "L'enseignement à distance généralisé"
+      ],
+      "correctIndex": 0,
+      "explanation": "La formation duale associe théorie académique et pratique en entreprise, réduisant le chômage des jeunes."
+    }
+  ],
+  "fiche_memo": [
+    "L'Allemagne et la France sont les deux piliers économiques de la zone euro avec des profils très différenciés.",
+    "Modèle allemand : axé sur l'industrie manufacturière, les exportations, le Mittelstand et le fédéralisme polycentrique.",
+    "Modèle français : marqué par la tertiarisation, l'État stratège, l'agroalimentaire, le luxe et l'aéronautique.",
+    "Déficit commercial français vs excédent commercial allemand : le reflet d'une divergence de compétitivité industrielle.",
+    "Défis allemands : vieillissement démographique, transition énergétique (Energiewende) et numérisation.",
+    "Défis français : désindustrialisation, dette publique élevée et prélèvements obligatoires importants.",
+    "Le couple franco-allemand reste le moteur politique et économique indispensable de l'intégration européenne."
+  ],
+  "lexique": [
+    {
+      "terme": "Mittelstand",
+      "definition": "Ensemble des PME et ETI allemandes, souvent familiales, caractérisées par leur forte spécialisation et leur orientation exportatrice."
+    },
+    {
+      "terme": "Fédéralisme polycentrique",
+      "definition": "Organisation territoriale caractérisée par l'existence de plusieurs pôles de décision et de développement économique autonomes."
+    },
+    {
+      "terme": "Solde commercial",
+      "definition": "Différence en valeur entre les exportations et les importations de marchandises d'un pays."
+    },
+    {
+      "terme": "Désindustrialisation",
+      "definition": "Processus de recul de la part de l'industrie dans l'économie (PIB et emploi), particulièrement visible en France depuis les années 1980."
+    },
+    {
+      "terme": "Formation duale",
+      "definition": "Système éducatif combinant formation théorique en établissement scolaire et formation pratique au sein d'une entreprise."
+    },
+    {
+      "terme": "Avantage comparatif",
+      "definition": "Capacité pour un pays à produire un bien à un coût d'opportunité inférieur à celui de ses partenaires commerciaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude comparative approfondie des économies française et allemande, mettant en lumière le modèle exportateur du Mittelstand d'un côté et la spécialisation tertiaire et technologique de la France de l'autre."
+}

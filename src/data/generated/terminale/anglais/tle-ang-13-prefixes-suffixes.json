@@ -1,0 +1,248 @@
+{
+  "id": "tle-ang-13-prefixes-suffixes",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Word Building: Prefixes and Suffixes",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Form antonyms and nuanced meanings using common prefixes (un-, in-/im-, dis-, mis-, re-, over-)",
+    "Identify word classes from suffixes (-tion, -ment, -ness, -able, -ful/-less, -ize, -ly)",
+    "Apply word formation accurately in Baccalaureat gap-fill tasks"
+  ],
+  "prerequis": [
+    "Basic knowledge of parts of speech (nouns, verbs, adjectives, adverbs)",
+    "Basic sentence structure and vocabulary acquisition in secondary education"
+  ],
+  "sections": [
+    {
+      "titre": "1. Introduction to Derivational Morphology and Prefixes",
+      "explication_complete": [
+        "In English grammar, word building or derivation is a crucial mechanism for expanding vocabulary and expressing precise semantic nuances without learning entirely new base words. By adding bound morphemes—specifically prefixes and suffixes—to a root or base word, speakers can modify both the word class and the exact meaning.",
+        "Prefixes are placed at the beginning of a base word. While they rarely change the fundamental grammatical category (part of speech) of the word, they profoundly alter its meaning, often creating direct opposites (antonyms) or indicating repetition, excess, or error.",
+        "Mastering these prefixes is essential for tackling the lexical competence sections of the Baccalaureat examination, where candidates are frequently tested on their ability to transform words to fit contextually within a reading passage or a cloze test."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Common Prefixes for Negation and Opposition",
+          "contenu": "The prefixes un-, in-, im-, il-, ir-, and dis- are primarily used to form antonyms. 'Un-' is typically Germanic and attaches to native English adjectives and participles (e.g., unusual, unbelievable). 'In-' and its assimilations (im- before b, m, p; il- before l; ir- before r) are of Latin origin (e.g., impossible, illegal, irregular). 'Dis-' often reverses an action or indicates negation (e.g., disagree, dishonest)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Prefix Assimilation Rules",
+          "contenu": "Do not mix up prefix rules. For instance, the negative prefix 'in-' changes to 'im-' before words starting with 'p', 'b', or 'm' (possible becomes impossible). However, not all words starting with 'p' take 'im-'; always rely on etymological patterns tested in exams."
+        }
+      ],
+      "formules": [
+        "Prefix + Base Word = New Word with Modified Meaning",
+        "un- + fortunate = unfortunate",
+        "im- + possible = impossible"
+      ]
+    },
+    {
+      "titre": "2. Action, Repetition, and Excess Prefixes",
+      "explication_complete": [
+        "Beyond simple negation, advanced English morphology utilizes prefixes to signal repetition, incorrect action, or excessive degree. These semantic markers provide invaluable clues when analyzing complex journalistic or literary texts encountered in terminal classes.",
+        "The prefix 're-' denotes repetition or doing something again, as seen in 'reorganize' or 'rewrite'. Conversely, 'mis-' implies doing something wrongly, mistakenly, or dishonestly, as in 'misunderstand' or 'mismanagement'.",
+        "The prefix 'over-' introduces a sense of excess, surpassing normal limits. In contemporary socio-economic debates—such as those surrounding urban development in Dakar or global economic policies—terms like 'overpopulation' or 'overspending' frequently appear and require precise morphological comprehension."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyzing Prefixes in Context",
+          "contenu": "Sentence: 'The government faced severe criticism due to the misallocation of resources.' \nAnalysis: The base word is 'allocation' (noun). The prefix 'mis-' is added to indicate that the allocation was done wrongly or improperly, transforming the meaning entirely.",
+          "conclusion": "Identifying 'mis-' allows candidates to deduce negative management without needing a dictionary."
+        }
+      ],
+      "formules": [
+        "re- + open = reopen",
+        "mis- + behave = misbehave",
+        "over- + charge = overcharge"
+      ]
+    },
+    {
+      "titre": "3. The Power of Suffixes in Word Class Conversion",
+      "explication_complete": [
+        "While prefixes primarily alter meaning, suffixes are the primary tools for changing word classes (parts of speech). A suffix transforms a verb into a noun, an adjective into an adverb, or a noun into an adjective.",
+        "Nominal suffixes such as '-tion', '-ment', and '-ness' convert verbs or adjectives into abstract nouns. For example, 'develop' becomes 'development', and 'happy' becomes 'happiness'. These are staples of Baccalaureat transformation exercises.",
+        "Adjectival suffixes like '-able', '-ful', and '-less' allow nouns and verbs to describe qualities. '-able' indicates capability ('manageable'), '-ful' denotes abundance ('successful'), and '-less' signifies absence or deprivation ('hopeless'). Finally, the adverbial suffix '-ly' converts adjectives into manner adverbs ('rapidly')."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Methodology for Gap-Fill (Cloze) Tasks in the Baccalaureat",
+          "contenu": "1. Analyze the sentence structure around the gap. Determine which part of speech is missing (subject/object noun, modifying adjective, action verb, or manner adverb).\n2. Look at the root word provided in parentheses.\n3. Apply the appropriate suffix (for word class) or prefix (for meaning/antonym).\n4. Check spelling rules (e.g., dropping the 'e' before '-able' or changing 'y' to 'i' before '-ly' or '-ness')."
+        }
+      ],
+      "formules": [
+        "Verb + -ment = Noun (e.g., establish -> establishment)",
+        "Adjective + -ness = Noun (e.g., dark -> darkness)",
+        "Adjective + -ly = Adverb (e.g., quick -> quickly)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Prefix Matching and Antonym Formation",
+      "enonce": "Form the correct antonym or modified word for each term in parentheses using the appropriate prefix (un-, in-, im-, dis-, mis-, re-, over-).\n1. It is (possible) to complete this complex project in Dakar within a single day without proper equipment.\n2. Aminata felt that her contributions to the association meetings were (appreciated).\n3. Due to bad accounting practices, the local cooperative had to (write) its financial report.\n4. The student misunderstood the teacher's instructions and (judged) the difficulty of the English exam.",
+      "corrige_etapes": [
+        "1. 'possible' takes the prefix 'im-' because it starts with 'p' -> impossible.",
+        "2. 'appreciated' takes the prefix 'dis-' to form the opposite meaning -> appreciated becomes unappreciated or disappreciated (unappreciated is standard here).",
+        "3. 'write' takes the prefix 're-' to indicate doing it again -> rewrite.",
+        "4. 'judged' takes the prefix 'mis-' to indicate a wrong judgment -> misjudged."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Suffix Conversion for Parts of Speech",
+      "enonce": "Transform the words in brackets using suffixes (-tion, -ment, -ness, -able, -ful, -less, -ize) to fit the gaps correctly.\n1. Rapid urban (grow) in Thiès presents significant challenges for local authorities.\n2. The new agricultural policy proved to be highly (benefit) for rural farmers in Senegal.\n3. Modernizing our administrative procedures will (modern) our public institutions.\n4. Poverty reduction requires strong economic (stable) and transparent governance.",
+      "corrige_etapes": [
+        "1. Root 'grow' (verb) needs a noun suffix. 'grow' + '-th' or '-wth' -> growth (Note: irregular derivation, but standard nominalization). Let's use 'develop' -> development in similar contexts. For grow, growth is standard.",
+        "2. Root 'benefit' (noun/verb) needs an adjective suffix -> beneficial.",
+        "3. Root 'modern' (adjective) needs a verb suffix -> modernize.",
+        "4. Root 'stable' (adjective) needs a noun suffix -> stability (-ity suffix, related to -able/-ible family)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comprehensive Sentence Transformation in Context",
+      "enonce": "Read the following short text about economic development in Saint-Louis and fill in the blanks using the correct derivative of the word in capital letters:\n'The municipal council of Saint-Louis recently launched an ambitious (1. DEVELOP) plan to protect the coastal heritage. Despite initial (2. CERTAIN) among local fishermen, public consultations proved extremely (3. VALUE). The mayor emphasized that sustainable tourism would (4. POWER) local youth and reduce unemployment.'",
+      "corrige_etapes": [
+        "1. DEVELOP -> Noun needed after 'ambitious' -> development.",
+        "2. CERTAIN -> Noun needed after 'initial' and before 'among' -> uncertainty (adding prefix un- and suffix -ty).",
+        "3. VALUE -> Adjective needed after 'proved extremely' -> valuable.",
+        "4. POWER -> Verb needed after auxiliary modal 'would' -> empower (adding prefix em-)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Baccalaureat Style Lexical Competence Cloze Test",
+      "enonce": "Complete the passage with the correct form of the words given in parentheses. Test your mastery of prefixes and suffixes.\n'Education in Senegal is undergoing a profound transformation. Teachers strive to make lessons more (1. INTERACT) through digital tools. However, unequal access to computers in rural areas remains a major (2. ADVANTAGE). Educational planners must (3. EVALUATE) existing strategies to ensure that no student feels (4. INCLUDE) in the national learning process.'",
+      "corrige_etapes": [
+        "1. INTERACT -> Adjective describing lessons -> interactive (adding suffix -ive).",
+        "2. ADVANTAGE -> Noun representing a negative condition -> disadvantage (adding prefix dis-).",
+        "3. EVALUATE -> Verb indicating doing the evaluation again or thoroughly -> reevaluate (adding prefix re-).",
+        "4. INCLUDE -> Adjective/participle showing exclusion -> excluded or unincluded (excluded is standard past participle acting as adjective)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which prefix is correctly attached to 'formal' to mean unofficial or informal?",
+      "options": [
+        "un-",
+        "in-",
+        "dis-",
+        "mis-"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct negative prefix for 'formal' is 'in-', yielding 'informal'."
+    },
+    {
+      "question": "What is the correct noun form of the verb 'achieve' using a suffix?",
+      "options": [
+        "achievent",
+        "achievingness",
+        "achievement",
+        "achievation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The standard nominal suffix for 'achieve' is '-ment', resulting in 'achievement'."
+    },
+    {
+      "question": "Which prefix indicates doing something wrongly or incorrectly?",
+      "options": [
+        "re-",
+        "mis-",
+        "un-",
+        "over-"
+      ],
+      "correctIndex": 1,
+      "explanation": "The prefix 'mis-' denotes error or wrongdoing, as in 'misbehave' or 'misunderstand'."
+    },
+    {
+      "question": "Which suffix turns the noun 'danger' into an adjective meaning full of danger?",
+      "options": [
+        "-less",
+        "-ly",
+        "-ful",
+        "-ous"
+      ],
+      "correctIndex": 3,
+      "explanation": "The suffix '-ous' (or variations like -ful depending on the root, but for danger it is dangerous) forms adjectives. Note: danger takes '-ous', creating 'dangerous'."
+    },
+    {
+      "question": "What part of speech is typically created by adding the suffix '-ly' to an adjective?",
+      "options": [
+        "Noun",
+        "Verb",
+        "Adverb",
+        "Pronoun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adding '-ly' to adjectives (such as 'quick' -> 'quickly') forms manner adverbs."
+    },
+    {
+      "question": "Which prefix should be added to 'patient' to form its antonym?",
+      "options": [
+        "un-",
+        "im-",
+        "dis-",
+        "mis-"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because 'patient' begins with the bilabial consonant 'p', the prefix 'in-' assimilates to 'im-', forming 'impatient'."
+    }
+  ],
+  "fiche_memo": [
+    "Prefixes alter word meaning (e.g., negation, repetition, excess) without changing word class.",
+    "Suffixes primarily change word classes (nouns, verbs, adjectives, adverbs).",
+    "Negative prefixes include un-, in-, im-, il-, ir-, and dis-.",
+    "The prefix 're-' means repetition, while 'mis-' means error or wrong action.",
+    "Common noun suffixes include -tion, -ment, -ness, and -ity.",
+    "Common adjectival suffixes include -able, -ful, -less, -ive, and -ous.",
+    "Adverbs of manner are typically formed by adding -ly to adjectives."
+  ],
+  "lexique": [
+    {
+      "terme": "Prefix",
+      "definition": "A morpheme added at the beginning of a base word to alter its meaning."
+    },
+    {
+      "terme": "Suffix",
+      "definition": "A morpheme added at the end of a base word to change its word class or grammatical function."
+    },
+    {
+      "terme": "Derivation",
+      "definition": "The process of forming a new word from an existing word, often by adding affixes."
+    },
+    {
+      "terme": "Antonym",
+      "definition": "A word opposite in meaning to another, often formed using negative prefixes."
+    },
+    {
+      "terme": "Cloze Test",
+      "definition": "An exercise involving test items with missing parts, frequently used in exams to test lexical competence."
+    },
+    {
+      "terme": "Assimilation",
+      "definition": "A phonological or orthographic process where a prefix changes its spelling to match the initial sound of the base word (e.g., in- to im-)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of English word building covering essential prefixes for negation, repetition, and excess, as well as suffixes for word class conversion, tailored for Baccalaureat gap-fill tasks."
+}

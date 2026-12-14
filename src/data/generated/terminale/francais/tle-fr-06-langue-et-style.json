@@ -1,0 +1,242 @@
+{
+  "id": "tle-fr-06-langue-et-style",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "francais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Les ressources de la langue et du style",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser la situation d'énonciation et identifier les marques de subjectivité",
+    "Maîtriser les principales figures de style et leur fonction argumentative",
+    "Reconnaître et interpréter les tonalités littéraires dans un texte d'examen",
+    "Répondre avec rigueur aux questions de grammaire et de stylistique du baccalauréat"
+  ],
+  "prerequis": [
+    "Notions de grammaire de phrase",
+    "Identification des classes grammaticales",
+    "Premières approches de l'analyse linéaire"
+  ],
+  "sections": [
+    {
+      "titre": "1. Situation d'énonciation et modalisation",
+      "explication_complete": [
+        "L'énonciation est l'acte de production d'un énoncé individuel. Analyser la situation d'énonciation consiste à repérer le je, le ici et le maintenant qui structurent le discours. Dans tout texte argumentatif ou littéraire, l'émetteur ne se contente pas de transmettre une information brute : il s'implique dans son discours, prend position et cherche à influencer le récepteur. Cette empreinte de la subjectivité se nomme la modalisation.",
+        "Les modalisateurs sont l'ensemble des procédés linguistiques par lesquels le locuteur exprime son jugement, son degré de certitude ou ses émotions. On distingue traditionnellement les modalisateurs lexicaux (verbes d'opinion comme 'penser', 'croire', adjectifs évaluatifs comme 'remarquable', 'abject', noms dépréciatifs ou mélioratifs) et les modalisateurs grammaticaux (auxiliaires modaux, modes et temps verbaux, adverbes de doute ou de certitude comme 'peut-être', 'assurément', phrases interrogatives ou exclamatives)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les indices de l'énonciation",
+          "contenu": "Repérer l'énonciation implique de traquer les pronoms personnels de 1ère et 2ème personnes (je, tu, nous, vous), les indices spatiotemporels ancrés dans la situation (ici, maintenant, hier, demain) par opposition aux temps du récit (passé simple, imparfait) et au système du discours (présent, passé composé, futur)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser la modalisation dans une copie d'examen",
+          "contenu": "1. Relever les termes mélioratifs ou péjoratifs qui trahissent la partialité du locuteur. 2. Repérer les adverbes modaux qui nuancent l'affirmation. 3. Interpréter la visée argumentative : le locuteur cherche-t-il à convaincre par la raison ou à persuader par l'émotion ?"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application sur un extrait de discours",
+          "contenu": "Dans la phrase 'Il est absolument intolérable que cette situation perdure dans nos banlieues dakaroises', le modalisateur lexical 'intolérable' (adjectif qualificatif à valeur péjorative) et l'adverbe 'absolument' (modalisateur grammatical de renforcement) traduisent l'indignation vive de l'énonciateur.",
+          "conclusion": "La subjectivité est ici manifeste et vise à susciter la révolte du lecteur."
+        }
+      ],
+      "formules": [
+        "Modalisateur = Élément linguistique révélant la subjectivité du locuteur.",
+        "Discours vs Récit = Présence vs Absence d'ancrage dans la situation d'énonciation."
+      ]
+    },
+    {
+      "titre": "2. Les tonalités littéraires",
+      "explication_complete": [
+        "La tonalité (ou registre) correspond à l'effet recherché sur le lecteur, à l'atmosphère dominante d'un texte. Elle naît de l'interaction entre le lexique, la syntaxe, les figures de style et la thématique abordée. Un même texte peut mêler plusieurs registres, bien que l'un d'eux s'avère généralement dominant.",
+        "Parmi les tonalités exigées au baccalauréat, le registre lyrique exprime les sentiments intimes (mélancolie, amour, mort) avec une forte présence de la première personne. Le registre tragique confronte l'homme à une fatalité incontournable, suscitant la terreur et la pitié. Le registre épique célèbre des exploits surhumains en amplifiant la réalité. Le registre satirique moque les travers d'une époque ou d'un individu par le rire ou l'ironie. Le registre polémique vise l'attaque frontale et le débat d'idées agressif. Enfin, le registre pathétique émeut profondément le lecteur face à la souffrance imméritée."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Identification d'une tonalité",
+          "contenu": "On ne décrète jamais une tonalité : on la démontre en relevant un faisceau d'indices concordants (champs lexicaux, types de phrases, figures d'amplification ou d'atténuation)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions fréquentes entre registres",
+          "contenu": "Ne pas confondre le pathétique (qui attend la compassion face au malheur) et le tragique (qui enferme le héros dans un destin inexorable sans issue heureuse possible)."
+        }
+      ]
+    },
+    {
+      "titre": "3. Les figures de style incontournables au Bac",
+      "explication_complete": [
+        "Les figures de style ne sont pas de simples parures ornementales ou des ornements creux : elles constituent le cœur de la force expressive et argumentative du texte littéraire. L'examinateur du baccalauréat attend du candidat qu'il sache identifier la figure, la nommer précisément, mais surtout interpréter sa fonction au service du sens global.",
+        "On classe traditionnellement les figures en quatre grandes catégories : les figures par analogie (comparaison, métaphore, personnification, allégorie), les figures de substitution (métonymie, synecdoque, antonomase), les figures d'opposition (antithèse, oxymore, antiphrase) et les figures d'amplification ou d'atténuation (hyperbole, gradation, litote, euphémisme)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La règle d'or de l'analyse stylistique",
+          "contenu": "Ne jamais écrire 'L'auteur utilise une métaphore pour faire joli'. Il faut impérativement lier la figure au contexte : 'Cette métaphore filée assimile la corruption à un cancer dévorant, soulignant ainsi la gravité du mal qui ronge les institutions'."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérage des modalisateurs dans un éditorial",
+      "enonce": "Lisez l'extrait suivant inspiré de la presse dakaroise : 'Il me paraît manifestement illusoire de croire que la jeunesse acceptera passivement cette politique injuste.' Relevez et classemant tous les modalisateurs présents.",
+      "corrige_etapes": [
+        "Étape 1 : Repérage des verbes d'opinion et de sentiment -> 'paraît' (verbe d'opinion exprimant la prudence dubitative), 'croire' (verbe marquant l'incertitude ou le jugement).",
+        "Étape 2 : Repérage des modalisateurs lexicaux -> 'illusoire' (adjectif péjoratif), 'injuste' (adjectif évaluatif péjoratif).",
+        "Étape 3 : Repérage des modalisateurs grammaticaux -> 'manifestement' (adverbe de certitude renforçant le jugement), 'passivement' (adverbe de manière orienté)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Identification de figures de style",
+      "enonce": "Identifiez la figure de style dans les énoncés suivants et précisez leur effet : a) 'Cette ville est un véritable fournaise en plein mois de mai.' b) 'Le sourd grondement de la mer en colère menaçait les pirogues de Guet Ndar.'",
+      "corrige_etapes": [
+        "Étape 1 : Analyse de l'énoncé a -> 'Cette ville est un fournaise'. Il s'agit d'une métaphore in praesentia qui assimile la chaleur excessive de la ville à un four, accentuant l'idée d'étouffement.",
+        "Étape 2 : Analyse de l'énoncé b -> 'La mer en colère'. Il s'agit d'une personnification qui attribue un sentiment humain (la colère) à un élément naturel, dramatisant ainsi le danger encouru par les pêcheurs de Saint-Louis."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une tonalité pathétique",
+      "enonce": "Dans un texte évoquant la sécheresse au Sahel, un auteur écrit : 'Les mères, le regard vide, serraient contre leurs poitrines desséchées des nourrissons silencieux comme des ombres.' Analysez les ressorts du registre pathétique dans ce passage.",
+      "corrige_etapes": [
+        "Étape 1 : Relever le champ lexical de la souffrance et de la détresse ('regard vide', 'poitrines desséchées', 'nourrissons silencieux').",
+        "Étape 2 : Analyser la comparaison ('comme des ombres') qui déshumanise les enfants pour mieux souligner leur proximité avec la mort.",
+        "Étape 3 : Montrer comment l'accumulation de ces détails misérables suscite la pitié et l'empathie irrésistible du lecteur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé et analyse stylistique (Sujet type Bac)",
+      "enonce": "À partir d'un poème engagé de Birago Diop ou de Léopold Sédar Senghor, comment les choix stylistiques et lexicaux traduisent-ils la nostalgie et la revendication identitaire ?",
+      "corrige_etapes": [
+        "Étape 1 : Introduction posant la problématique de l'union entre esthétique et engagement.",
+        "Étape 2 : Premier axe sur l'utilisation des figures de l'analogie (métaphores de la terre natale) ancrant la poésie dans le terroir sénégalais.",
+        "Étape 3 : Second axe sur la modalisation et la tonalité lyrique et épique qui confèrent au poème sa portée universelle.",
+        "Étape 4 : Conclusion synthétisant l'apport stylistique à la force du message."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'un modalisateur lexical ?",
+      "options": [
+        "Un verbe d'action au passé simple",
+        "Un mot (nom, adjectif, verbe, adverbe) exprimant un jugement ou une évaluation",
+        "Une ponctuation expressive",
+        "Un pronom démonstratif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les modalisateurs lexicaux appartiennent aux classes de mots pleins et portent directement l'évaluation ou le sentiment du locuteur."
+    },
+    {
+      "question": "Quel registre domine dans un texte qui cherche à provoquer l'indignation et à attaquer un adversaire ?",
+      "options": [
+        "Le lyrique",
+        "Le polémique",
+        "Le comique",
+        "Le réaliste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le registre polémique est caractérisé par la virulence de l'attaque verbale et la volonté de terrasser l'adversaire intellectuel ou politique."
+    },
+    {
+      "question": "Quelle est la nature de la figure de style : 'Il a bu un bon verre' pour désigner le contenu ?",
+      "options": [
+        "Une métaphore",
+        "Une métonymie (le contenant pour le contenu)",
+        "Une antithèse",
+        "Une hyperbole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s'agit d'une métonymie classique où l'on nomme le contenant (le verre) pour désigner ce qu'il contient (la boisson)."
+    },
+    {
+      "question": "Qu'exprime fondamentalement la tonalité tragique ?",
+      "options": [
+        "La joie de vivre",
+        "La dérision face aux petits problèmes du quotidien",
+        "L'implacabilité d'un destin qui écrase l'homme",
+        "La nostalgie d'un amour perdu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le tragique se définit par l'affrontement de l'homme contre une force supérieure (destin, dieux, lois) qui le condamne inévitablement."
+    },
+    {
+      "question": "Quelle est la fonction première d'une figure de style dans une épreuve de dissertation ou de commentaire au bac ?",
+      "options": [
+        "Embellir inutilement le texte",
+        "Servir de prétexte à du par cœur",
+        "Éclairer le sens et renforcer la portée argumentative ou esthétique du texte",
+        "Remplacer les arguments logiques"
+      ],
+      "correctIndex": 2,
+      "explanation": "Au baccalauréat, une figure de style doit toujours être analysée dans sa fonction sémiotique et argumentative."
+    },
+    {
+      "question": "Qu'appelle-t-on 'modalisateur grammatical' ?",
+      "options": [
+        "Un adjectif qualificatif péjoratif",
+        "Des structures syntaxiques ou des adverbes modifiant la valeur de vérité de l'énoncé",
+        "Un accord en genre et en nombre",
+        "Une proposition subordonnée relative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les modalisateurs grammaticaux incluent les modes verbaux, les tournures impersonnelles et les adverbes de modalité."
+    }
+  ],
+  "fiche_memo": [
+    "L'énonciation relie le texte à sa situation de production (je, ici, maintenant).",
+    "Les modalisateurs trahissent la subjectivité (lexicaux : adjectifs/noms ; grammaticaux : adverbes/modes).",
+    "Le registre lyrique exprime l'épanchement des sentiments intimes.",
+    "Le registre pathétique suscite la pitié et l'attendrissement face au malheur.",
+    "La métaphore établit une analogie sans outil de comparaison explicite.",
+    "L'oxymore rapproche deux mots de sens contraires dans un même syntagme.",
+    "Toujours relier l'analyse d'une figure de style à l'interprétation globale du texte."
+  ],
+  "lexique": [
+    {
+      "terme": "Modalisation",
+      "definition": "Ensemble des procédés linguistiques par lesquels le locuteur exprime son attitude, son jugement ou son degré d'adhésion par rapport à son énoncé."
+    },
+    {
+      "terme": "Tonalité",
+      "definition": "Atmosphère ou effet psychologique et émotionnel dominant recherché par l'auteur d'un texte."
+    },
+    {
+      "terme": "Métaphore",
+      "definition": "Figure d'analogie qui associe un comparé à un comparant sans outil de comparaison explicite."
+    },
+    {
+      "terme": "Oxymore",
+      "definition": "Figure d'opposition qui réunit dans un même groupe de mots deux termes antonymes."
+    },
+    {
+      "terme": "Registre polémique",
+      "definition": "Tonalité agressive propre à la confrontation violente des idées et à la critique ouverte."
+    },
+    {
+      "terme": "Métonymie",
+      "definition": "Figure de substitution désignant un objet par un autre qui lui est lié par un rapport logique (contenant/contenu, cause/effet)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la situation d'énonciation, des modalisateurs, des tonalités littéraires et des principales figures de style requises pour les épreuves de français du baccalauréat."
+}

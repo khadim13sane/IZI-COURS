@@ -1,0 +1,238 @@
+{
+  "id": "tle-maths-10-probabilites-conditionnelles",
+  "niveau": "terminale",
+  "serie": "L, S1-S3, S2-S4",
+  "matiere": "mathematiques",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Probabilités et probabilités conditionnelles",
+  "duree_heures": 8.5,
+  "objectifs_pedagogiques": [
+    "Calculer des probabilités en situation d’équiprobabilité via le dénombrement",
+    "Utiliser la formule de la probabilité conditionnelle",
+    "Appliquer la formule des probabilités totales et le théorème de Bayes",
+    "Tester l’indépendance de deux événements"
+  ],
+  "prerequis": [
+    "Vocabulaire des ensembles (union, intersection, complémentaire)",
+    "Dénombrement de base (arrangements, combinaisons, permutations)",
+    "Propriétés fondamentales des probabilités"
+  ],
+  "sections": [
+    {
+      "titre": "1. Rappels sur le dénombrement et probabilités discrètes",
+      "explication_complete": [
+        "L'étude des probabilités repose sur la modélisation mathématique du hasard par la théorie de la mesure. Soit $\\Omega$ l'univers, c'est-à-dire l'ensemble de tous les résultats possibles d'une expérience aléatoire. Un événement $A$ est une partie de $\\Omega$.",
+        "Dans le cadre d'un univers fini muni d'une situation d'équiprobabilité (chaque issue a la même chance de se réaliser), la probabilité d'un événement $A$ est donnée par le rapport du nombre de cas favorables au nombre de cas possibles.",
+        "Le dénombrement exact des issues utilise les outils combinatoires fondamentaux : les p-uplets (avec ou sans remise), les arrangements et les combinaisons."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Probabilité en situation d'équiprobabilité",
+          "contenu": "Soit $\\Omega$ un ensemble fini non vide. Pour tout événement $A \\subset \\Omega$, on a : $$P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)} = \\frac{\\text{Nombre d'issues favorables à } A}{\\text{Nombre total d'issues possibles}}$$"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Choix de l'outil de dénombrement",
+          "contenu": "Pour dénombrer des tirages : \n1. Si l'ordre importe et qu'il y a remise : p-uplet ($n^p$).\n2. Si l'ordre importe sans remise : arrangement ($A_n^p$).\n3. Si l'ordre n'importe pas (tirage simultané) : combinaison ($C_n^p$)."
+        }
+      ],
+      "formules": [
+        "P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}",
+        "C_n^p = \\frac{n!}{p!(n-p)!}"
+      ]
+    },
+    {
+      "titre": "2. Probabilités conditionnelles et arbres pondérés",
+      "explication_complete": [
+        "Soit $A$ un événement de probabilité non nulle. La probabilité conditionnelle de l'événement $B$ sachant que $A$ est réalisé, notée $P_A(B)$ ou $P(B|A)$, est la probabilité que $B$ se produise sous la condition que $A$ soit déjà avéré.",
+        "Cette notion conduit naturellement à la construction d'arbres pondérés (ou arbres de probabilités), où la somme des probabilités des branches issues d'un même nœud est toujours égale à 1.",
+        "La règle du produit permet de calculer la probabilité d'une intersection : $P(A \\cap B) = P(A) \\times P_A(B)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de la probabilité conditionnelle",
+          "contenu": "Soit $A$ et $B$ deux événements d'un univers $\\Omega$ tels que $P(A) > 0$. La probabilité conditionnelle de $B$ sachant $A$ est définie par : $$P_A(B) = \\frac{P(A \\cap B)}{P(A)}$$"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre $P_A(B)$ et $P_B(A)$",
+          "contenu": "Il ne faut jamais confondre $P_A(B)$ et $P_B(A)$. Leurs dénominateurs diffèrent et leurs significations physiques ou contextuelles sont totalement distinctes."
+        }
+      ],
+      "formules": [
+        "P_A(B) = \\frac{P(A \\cap B)}{P(A)}",
+        "P(A \\cap B) = P(A) \\times P_A(B)"
+      ]
+    },
+    {
+      "titre": "3. Formule des probabilités totales et théorème de Bayes",
+      "explication_complete": [
+        "Soit $(A_1, A_2, \\dots, A_n)$ une partition de l'univers $\\Omega$, c'est-à-dire que les événements $A_i$ sont deux à deux disjoints et que leur union est $\\Omega$. Pour tout événement $B$ de $\\Omega$, la formule des probabilités totales permet d'exprimer $P(B)$ à partir des probabilités conditionnelles.",
+        "Le théorème de Bayes, quant à lui, permet de renverser le conditionnement : calculer $P_B(A_i)$ connaissant $P_{A_i}(B)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule des probabilités totales",
+          "contenu": "Si $(A_1, A_2, \\dots, A_n)$ est une partition de $\\Omega$ constituée d'événements de probabilités non nulles, alors pour tout événement $B$ : $$P(B) = \\sum_{i=1}^{n} P(A_i \\cap B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)$$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application du théorème de Bayes",
+          "contenu": "Soit $A$ et $B$ deux événements de probabilités non nulles. On a : $$P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}$$"
+        }
+      ],
+      "formules": [
+        "P(B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)",
+        "P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}"
+      ]
+    },
+    {
+      "titre": "4. Indépendance de deux événements",
+      "explication_complete": [
+        "Deux événements $A$ et $B$ sont dits indépendants si la réalisation de l'un n'influe pas sur la probabilité de réalisation de l'autre. Mathématiquement, cela se traduit par l'égalité $P(A \\cap B) = P(A) \\times P(B)$.",
+        "Si $P(A) > 0$, dire que $A$ et $B$ sont indépendants équivaut à dire que $P_A(B) = P(B)$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Indépendance statistique",
+          "contenu": "Deux événements $A$ et $B$ sont indépendants si et seulement si : $$P(A \\cap B) = P(A) \\times P(B)$$"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Incompatibilité vs Indépendance",
+          "contenu": "Des événements incompatibles ($A \\cap B = \\emptyset$) de probabilités non nulles ne sont jamais indépendants, car $P(A \\cap B) = 0 \\neq P(A) \\times P(B)$."
+        }
+      ],
+      "formules": [
+        "P(A \\cap B) = P(A) \\times P(B)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Contrôle qualité dans une usine à Dakar",
+      "enonce": "Une usine de fabrication de pièces électroniques à Dakar dispose de deux machines $M_1$ et $M_2$. La machine $M_1$ produit 60% des pièces et la machine $M_2$ produit le reste. On sait que 2% des pièces issues de $M_1$ sont défectueuses, et 3% de celles issues de $M_2$ le sont. On tire une pièce au hasard.",
+      "corrige_etapes": [
+        "Étape 1 : Définir les notations. Soit $M_1$ et $M_2$ les événements 'la pièce vient de $M_1$' et 'la pièce vient de $M_2$'. Soit $D$ l'événement 'la pièce est défectueuse'.",
+        "Étape 2 : Identifier les probabilités données : $P(M_1) = 0{,}60$, $P(M_2) = 0{,}40$, $P_{M_1}(D) = 0{,}02$ et $P_{M_2}(D) = 0{,}03$.",
+        "Étape 3 : Calculer la probabilité que la pièce soit défectueuse à l'aide des probabilités totales : $P(D) = P(M_1)P_{M_1}(D) + P(M_2)P_{M_2}(D) = (0{,}60 \\times 0{,}02) + (0{,}40 \\times 0{,}03) = 0{,}012 + 0{,}012 = 0{,}024$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Arbre pondéré à deux niveaux représentant les machines M1 et M2 puis les états défectueux D et non défectueux D barre."
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Dépistage d'une maladie à Thiès",
+      "enonce": "Dans une population à Thiès, une maladie touche 1% des habitants. Un test de dépistage est tel que : s'il y a la maladie, le test est positif dans 95% des cas. S'il n'y a pas la maladie, le test est positif dans 2% des cas (faux positif). Un habitant choisit au hasard subit le test et se révèle positif.",
+      "corrige_etapes": [
+        "Étape 1 : Notations : $M$ 'l'habitant est malade', $T$ 'le test est positif'.",
+        "Étape 2 : Données : $P(M) = 0{,}01$, $P(\\bar{M}) = 0{,}99$, $P_M(T) = 0{,}95$, $P_{\\bar{M}}(T) = 0{,}02$.",
+        "Étape 3 : Calcul de $P(T)$ par les probabilités totales : $P(T) = P(M)P_M(T) + P(\\bar{M})P_{\\bar{M}}(T) = (0{,}01 \\times 0{,}95) + (0{,}99 \\times 0{,}02) = 0{,}0095 + 0{,}0198 = 0{,}0293$.",
+        "Étape 4 : Utilisation de Bayes pour trouver $P_T(M)$ : $P_T(M) = \\frac{P(M \\cap T)}{P(T)} = \\frac{0{,}0095}{0{,}0293} \\approx 0{,}3242$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Jeu de cartes et tirages successifs",
+      "enonce": "Une urne contient 5 boules rouges et 3 boules noires indiscernables au toucher. On tire successivements et sans remise 2 boules de l'urne. Calculer la probabilité d'obtenir exactement une boule rouge.",
+      "corrige_etapes": [
+        "Étape 1 : Le nombre total de tirages de 2 boules parmi 8 est donné par $C_8^2 = \\frac{8 \\times 7}{2} = 28$.",
+        "Étape 2 : Obtenir exactement une boule rouge signifie tirer 1 rouge et 1 noire. Le nombre de cas favorables est $C_5^1 \\times C_3^1 = 5 \\times 3 = 15$.",
+        "Étape 3 : La probabilité cherchée est donc $P = \\frac{15}{28}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que vaut la somme des probabilités des branches issues d'un même nœud dans un arbre pondéré ?",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "Cela dépend du nombre de branches"
+      ],
+      "correctIndex": 2,
+      "explanation": "La somme des probabilités de toutes les branches issues d'un même nœud est toujours égale à 1."
+    },
+    {
+      "question": "Si $A$ et $B$ sont deux événements indépendants de probabilités non nulles, que vaut $P_A(B)$ ?",
+      "options": [
+        "0",
+        "P(B)",
+        "P(A)",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par indépendance, la réalisation de A n'influe pas sur B, donc $P_A(B) = P(B)$."
+    },
+    {
+      "question": "Quelle est la formule correcte de la probabilité conditionnelle $P_A(B)$ ?",
+      "options": [
+        "P(A) / P(B)",
+        "P(A ∩ B) / P(A)",
+        "P(A ∩ B) / P(B)",
+        "P(A) + P(B) - P(A ∩ B)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ pour $P(A) > 0$."
+    },
+    {
+      "question": "Si $A$ et $B$ sont incompatibles ($A \\cap B = \\emptyset$) et de probabilités non nulles, sont-ils indépendants ?",
+      "options": [
+        "Oui toujours",
+        "Non jamais",
+        "Seulement si P(A) = P(B)",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Non, car $P(A \\cap B) = 0$, or $P(A) \\times P(B) \\neq 0$."
+    }
+  ],
+  "fiche_memo": [
+    "Probabilité en équiprobabilité : $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$",
+    "Probabilité conditionnelle : $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$",
+    "Formule multiplicative : $P(A \\cap B) = P(A) \\times P_A(B)$",
+    "Probabilités totales : $P(B) = \\sum P(A_i) \\times P_{A_i}(B)$",
+    "Indépendance : $P(A \\cap B) = P(A) \\times P(B)$",
+    "Complémentaire : $P(\\bar{A}) = 1 - P(A)$"
+  ],
+  "lexique": [
+    {
+      "terme": "Univers",
+      "definition": "Ensemble de toutes les issues possibles d'une expérience aléatoire."
+    },
+    {
+      "terme": "Événement",
+      "definition": "Partie de l'univers, sous-ensemble des issues possibles."
+    },
+    {
+      "terme": "Équiprobabilité",
+      "definition": "Situation où toutes les issues élémentaires ont la même probabilité de se réaliser."
+    },
+    {
+      "terme": "Probabilité conditionnelle",
+      "definition": "Probabilité qu'un événement se réalise sachant qu'un autre est déjà réalisé."
+    },
+    {
+      "terme": "Partition",
+      "definition": "Famille d'événements deux à deux disjoints dont l'union est l'univers tout entier."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des probabilités, des probabilités conditionnelles, des arbres pondérés, de la formule des probabilités totales, du théorème de Bayes et de l'indépendance."
+}

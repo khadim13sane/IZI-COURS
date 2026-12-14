@@ -1,0 +1,232 @@
+{
+  "id": "tle-geo-16-senegal-milieux-pop",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "geographie",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Le Sénégal : milieux naturels et populations",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Decrire la zonation climatique et vegetale Nord-Sud du Senegal.",
+    "Analyser la structure demographique et la forte croissance de la population.",
+    "Expliquer les causes et les consequences de la repartition inegale de la population."
+  ],
+  "prerequis": [
+    "Notions de base sur les climats tropicaux et le regime des alizes et de la mousson",
+    "Concepts de demographie generale (natalite, mortalite, accroissement naturel, densite)"
+  ],
+  "sections": [
+    {
+      "titre": "1. La diversite des milieux naturels : une zonation Nord-Sud marquee",
+      "explication_complete": [
+        "Le Senegal presente une organisation spatiale de ses milieux naturels fortement conditionnee par la latitude et le regime des precipitations. Du Nord au Sud, les contrastes bioclimatiques determinent des paysages vegetaux et des potentialites economiques tres differencies.",
+        "Le domaine sahelien, au nord du pays, se caracterise par une aridite marquee, des temperatures elevees et une pluviose faible et tres irreguliere (inferieure a 400 mm par an). La vegetation y est de type steppe epineuse, dominee par des acacias et des graminees annuelles.",
+        "Le domaine soudanien, plus vaste, couvre la majeure partie du centre et du sud du bassin arachidier ainsi que les plateaux de l'Est. Les precipitations y oscillent entre 400 et 1000 mm par an, permettant le developpement d'une savane arbustive puis arboree.",
+        "Enfin, le domaine subguineen, confine dans la region de Casamance et le pays basari, beneficie d'une pluviosite superieure a 1000 mm par an sur plus de cinq mois. La vegetation y prend l'allure d'une foret claire ou dense dressee sur des sols ferralihtiques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La loi climatique au Senegal",
+          "contenu": "La zonation bioclimatique est directement regie par le deplacement saisonnier du Front Intertropical (FIT), qui determine l'alternance d'une saison seche et d'une saison des pluies (hivernage) dont la duree decroit du Sud vers le Nord."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le piege de la confusion climatique",
+          "contenu": "Il ne faut pas confondre le climat tropical sahelien du Senegal avec un climat desertique pur. Bien que la secheresse y soit prononcee, la presence d'une saison des pluies distingue nettement le Senegal des zones sahariennes."
+        }
+      ],
+      "formules": [
+        "Indice d'aridite = Precipitation / Temperature moyenne"
+      ]
+    },
+    {
+      "titre": "2. Dynamique demographique : une population jeune et en forte croissance",
+      "explication_complete": [
+        "La population senegalaise est caracterisee par une dynamique de forte croissance soutenue par un taux de fecondite eleve et une baisse progressive de la mortalite, notamment infantile.",
+        "Avec une population estimee a environ 18 millions d'habitants, le Senegal affiche une structure par age extremement jeune, ou pres de la moitie de la population a moins de 20 ans. Cette jeunesse de la population constitue a la fois un defi majeur en termes d'education, de sante et d'emploi, et un potentiel demographique considerable pour le developpement economique.",
+        "La transition demographique est en cours mais s'effectue a un rythme inegal selon les milieux urbains et ruraux. La mortalite globale a recule grace aux progres de la medecine preventive et des campagnes de vaccination, tandis que la natalite reste elevee malgre l'amorce d'une baisse dans la region de Dakar."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser une pyramide des ages",
+          "contenu": "Pour l'analyse de la structure demographique du Senegal, il convient de decrire d'abord la base large (temoignant d'une forte natalite), puis le retrecissement rapide vers le sommet (esperance de vie encore limitee), et enfin de mettre en evidence la proportion importante de la population active potentielle."
+        }
+      ],
+      "formules": [
+        "Accroissement naturel = Taux de natalite - Taux de mortalite"
+      ]
+    },
+    {
+      "titre": "3. Les contrastes spatiaux du peuplement : littoralisation et desequilibres territoriaux",
+      "explication_complete": [
+        "La repartition de la population au Senegal est caracterisee par de fortes disparites spatiales. Le phenomene le plus saillant est la forte littoralisation du peuplement, materialisee par l'axe Dakar-Thies qui concentre une part disproportionnee de la population totale et des activites economiques du pays.",
+        "La region de Dakar, malgre sa superficie exigue, abrite une densite de population extremement elevee, s'expliquant par l'exode rural historique, l'attractivite economique et la concentration des infrastructures administratives et portuaires.",
+        "A l'oppose, l'Est du pays (regions de Tambacounda et Kuedougou) et le Nord (vallee du fleuve Senegal) connaissent de faibles densites. Ces espaces sont marques par des contraintes naturelles severes, un enclavement persistant et un exode rural soutenu au profit des grands centres urbains de l'ouest."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'exemple de la zone de concentration dakaroise",
+          "contenu": "La peninsule du Cap-Vert represente moins de 0,3 pourcent du territoire national mais concentre plus du quart de la population et pres de 80 pourcent des industries manufacturieres, illustrant le desequilibre macrocephalique du reseau urbain."
+        }
+      ],
+      "formules": [
+        "Densite de population = Population totale / Superficie en km2"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul et analyse des densites regionales",
+      "enonce": "La region de Dakar possede une population d'environ 4 millions d'habitants pour une superficie de 550 km2. La region de Tambacounda compte environ 900 000 habitants pour une superficie de 42 364 km2. Calculez la densite de chaque region et commentez les resultats.",
+      "corrige_etapes": [
+        "Calcul pour Dakar : 4 000 000 / 550 = environ 7 272 hab/km2.",
+        "Calcul pour Tambacounda : 900 000 / 42 364 = environ 21 hab/km2.",
+        "Commentaire : Le resultat met en evidence l'extreme disparite de peuplement entre l'ouest ultra-dense et l'est faiblement peuple."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La zonation climatique et son impact agricole",
+      "enonce": "A partir de vos connaissances sur les milieux naturels du Senegal, expliquez comment la diminution des precipitations du Sud vers le Nord oriente les systemes de production agricole.",
+      "corrige_etapes": [
+        "Identifier les trois grandes zones climatiques (subguineene, soudanienne, saheliene).",
+        "Mettre en relation la pluviosite avec les cultures pratiquees (riz et cultures perennes au Sud, arachide et mils au Centre, pastoralisme au Nord).",
+        "Conclure sur la vulnerabilite de l'agriculture face aux aleas climatiques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : Les defis de la croissance demographique au Senegal",
+      "enonce": "Redigez l'introduction et le plan detaille d'une composition portant sur les defis poses par la forte croissance et la repartition inegale de la population au Senegal.",
+      "corrige_etapes": [
+        "Rediger l'amorce evoquant la transition demographique, poser la problematique sur les desequilibres spatiaux et socio-economiques, annoncer le plan.",
+        "Plan sugere : I. Une dynamique demographique rapide et une jeunesse triomphante. II. Une repartition spatiale marquee par la littoralisation et le desequilibre regional. III. Les defis majeurs pour l'amenagement du territoire et l'emploi."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Etude de la repartition spatiale",
+      "enonce": "Analysez les facteurs explicatifs de la forte concentration humaine sur l'axe Dakar-Thies.",
+      "corrige_etapes": [
+        "Facteurs historiques : role colonial et creation des infrastructures de transport.",
+        "Facteurs economiques : concentration des emplois, des services et des industries.",
+        "Facteurs geographiques : situation littorale ouverte sur l'Atlantique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel domaine climatique couvre l'extreme sud du Senegal ?",
+      "options": [
+        "Le domaine sahelien",
+        "Le domaine soudanien",
+        "Le domaine subguineen",
+        "Le domaine desertique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le domaine subguineen se situe en Casamance et beneficie de plus de 1000 mm de pluie par an."
+    },
+    {
+      "question": "Quel vent souffle pendant la saison seche au Senegal ?",
+      "options": [
+        "La mousson",
+        "L'alize maritime",
+        "L'alize continental (harmattan)",
+        "Le jet-stream"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'harmattan est l'alize continental chaud et sec qui souffle du Sahara pendant la saison seche."
+    },
+    {
+      "question": "Quelle est la tendance majeure de la repartition de la population senegalaise ?",
+      "options": [
+        "Une concentration a l'est du pays",
+        "Une repartition parfaitement equilibree",
+        "Une littoralisation marquee avec l'axe Dakar-Thies",
+        "Un depeuplement total des villes"
+      ],
+      "correctIndex": 2,
+      "explanation": "La population est fortement concentree sur la bande littorale occidentale autour de l'axe Dakar-Thies."
+    },
+    {
+      "question": "Quel phenomene caracterise la structure par age de la population senegalaise ?",
+      "options": [
+        "Une population tres agee",
+        "Une forte proportion de jeunes de moins de 20 ans",
+        "Une absence totale d'enfants",
+        "Une stabilite parfaite entre toutes les tranches d'age"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fecondite elevee entraine une structure par age jeune."
+    },
+    {
+      "question": "Quel est le principal facteur de l'exode rural au Senegal ?",
+      "options": [
+        "La recherche de terres agricoles fertiles en ville",
+        "L'attrait des emplois et des services urbains face aux difficultes rurales",
+        "Les politiques gouvernementales de deportation",
+        "L'augmentation des temperatures en zone rurale"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'exode rural est motive par la recherche de meilleures conditions de vie et d'emploi dans les villes."
+    },
+    {
+      "question": "Quelle region administrative est la plus peuplee du Senegal ?",
+      "options": [
+        "Tambacounda",
+        "Saint-Louis",
+        "Dakar",
+        "Ziguinchor"
+      ],
+      "correctIndex": 2,
+      "explanation": "La region de Dakar abrite la plus forte concentration de population du pays."
+    }
+  ],
+  "fiche_memo": [
+    "Zonation Nord-Sud : Sahelien (steppe), Soudanien (savane), Subguineen (foret claire).",
+    "Le climat est rythme par l'alternance de la saison des pluies (mousson) et de la saison seche (harmattan).",
+    "Population estimee a environ 18 millions d'habitants avec une forte croissance demographique.",
+    "Structure par age jeune : pres de la moitie de la population a moins de 20 ans.",
+    "Forte littoralisation du peuplement et des activites sur l'axe Dakar-Thies.",
+    "Desequilibres spatiaux profonds entre un Ouest surpeuple et un Est faiblement peuple."
+  ],
+  "lexique": [
+    {
+      "terme": "Front Intertropical",
+      "definition": "Surface de discontinuiteseparant les masses d'air humide de la mousson et les masses d'air sec de l'harmattan."
+    },
+    {
+      "terme": "Littoralisation",
+      "definition": "Concentration des hommes et des activites economiques le long des cotes."
+    },
+    {
+      "terme": "Transition demographique",
+      "definition": "Passage d'un regime demographique traditionnel (forte natalite et forte mortalite) a un regime moderne (faible natalite et faible mortalite)."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Migration definitive des populations des campagnes vers les villes."
+    },
+    {
+      "terme": "Macrocephalie urbaine",
+      "definition": "Developpement disproportionne de la plus grande ville d'un pays par rapport aux autres agglomerations."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude des milieux naturels du Senegal selon une zonation Nord-Sud et analyse des dynamiques demographiques marquees par la jeunesse et la forte littoralisation du peuplement."
+}

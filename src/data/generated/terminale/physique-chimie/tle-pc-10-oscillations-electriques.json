@@ -1,0 +1,274 @@
+{
+  "id": "tle-pc-10-oscillations-electriques",
+  "niveau": "terminale",
+  "serie": "S1-S2",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Oscillations électriques libres et forcées",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Établir l’équation différentielle d’un oscillateur LC et calculer sa période propre T0",
+    "Expliquer les régimes d’amortissement d’un circuit RLC libre et le rôle d’un dispositif d’entretien",
+    "Calculer l’impédance Z, le déphasage phi et la fréquence de résonance d’un circuit RLC série en régime forcé"
+  ],
+  "prerequis": [
+    "Lois générales de l'électricité (loi des mailles, loi d'Ohm)",
+    "Relations fondamentales entre tension, intensité et charge dans le condensateur et la bobine",
+    "Résolution d'équations différentielles linéaires du premier et du second ordre à coefficients constants"
+  ],
+  "sections": [
+    {
+      "titre": "1. Oscillations libres non amorties (circuit LC)",
+      "explication_complete": [
+        "Un circuit idéal LC série est constitué d'un condensateur initialement chargé de capacité $C$ et d'une bobine parfaite (purement inductive) d'inductance $L$ et de résistance nulle $r = 0$.",
+        "Lorsque l'on bascule l'interrupteur pour connecter le condensateur à la bobine, le système est le siège d'échanges énergétiques périodiques et permanents entre le champ électrostatique emmagasiné dans le condensateur et le champ magnétostatique créé par la bobine.",
+        "En appliquant la loi d'additivité des tensions (loi des mailles) dans le circuit fermé, la tension aux bornes du condensateur $u_C$ et la tension aux bornes de la bobine $u_L$ vérifient la relation $u_C + u_L = 0$. Sachant que l'intensité du courant électrique est $i = \frac{dq}{dt} = C \frac{du_C}{dt}$ et que pour une bobine idéale $u_L = L \frac{di}{dt} = LC \frac{d^2u_C}{dt^2}$, on obtient l'équation différentielle régissant les variations de la charge $q(t)$ ou de la tension $u_C(t)$.",
+        "La résolution mathématique de cette équation différentielle du second ordre sans second membre conduit à une solution sinusoïdale de type harmonique. La grandeur caractéristique de ce mouvement est la période propre $T_0$, qui dépend exclusivement des paramètres intrinsèques du circuit $L$ et $C$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation différentielle du circuit LC idéal",
+          "contenu": "La charge $q(t)$ du condensateur et la tension $u_C(t)$ vérifient respectivement les équations différentielles suivantes :\n$$\\frac{d^2q}{dt^2} + \\frac{1}{LC}q = 0$$\n$$\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0$$",
+          "conclusion": "Ces équations traduisent l'absence d'amortissement et la conservation de l'énergie totale du système oscillant."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la période propre $T_0$ et de la pulsation propre $\\omega_0$",
+          "contenu": "Par identification avec l'équation générale d'un oscillateur harmonique $\\frac{d^2x}{dt^2} + \\omega_0^2 x = 0$, on pose $\\omega_0^2 = \\frac{1}{LC}$.\n- La pulsation propre s'exprime en rad/s par : $\\omega_0 = \\frac{1}{\\sqrt{LC}}$\n- La période propre $T_0$ s'exprime en secondes (s) par : $T_0 = 2\\pi\\sqrt{LC}$",
+          "conclusion": "Veiller à convertir systématiquement $L$ en henrys (H) et $C$ en farads (F) avant tout calcul."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Détermination de la capacité d'un condensateur",
+          "contenu": "Soit un circuit LC comportant une bobine d'inductance $L = 0{,}2\\text{ H}$ et de résistance négligeable. La mesure de la période propre des oscillations donne $T_0 = 2{,}0\\text{ ms}$. Calculer la valeur de la capacité $C$.",
+          "enonce": "Données : $L = 0{,}2\\text{ H}$, $T_0 = 2{,}0 \\times 10^{-3}\\text{ s}$. À partir de la formule $T_0 = 2\\pi\\sqrt{LC}$, on élève au carré : $T_0^2 = 4\\pi^2 L C$. D'où $C = \\frac{T_0^2}{4\\pi^2 L}$. A.N. : $C = \\frac{(2{,}0 \\times 10^{-3})^2}{4 \\times \\pi^2 \\times 0{,}2} \\approx 5{,}07 \\times 10^{-7}\\text{ F} = 507\\text{ nF}$.\nLa valeur de la capacité est donc de $507\\text{ nF}$."
+        }
+      ],
+      "formules": [
+        "u_C + u_L = 0",
+        "\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0",
+        "T_0 = 2\\pi\\sqrt{LC}",
+        "E = E_e + E_m = \\frac{1}{2}q^2/C + \\frac{1}{2}Li^2 = \\text{Cte}"
+      ]
+    },
+    {
+      "titre": "2. Amortissement RLC libre et régimes d'oscillations",
+      "explication_complete": [
+        "Dans la réalité, tout circuit électrique possède une résistance électrique propre, qu'elle soit due au fil conducteur de la bobine ou à un résistor inséré intentionnellement. Le circuit devient alors un circuit RLC série réel de résistance globale $R$.",
+        "L'effet Joule au sein de la résistance entraîne une dissipation progressive de l'énergie électrique sous forme thermique. Les oscillations de la tension ou de l'intensité ne sont plus permanentes : elles s'amortissent au cours du temps.",
+        "L'application de la loi des mailles donne $u_R + u_L + u_C = 0$, soit $Ri + L\\frac{di}{dt} + u_C = 0$. En exprimant les grandeurs en fonction de la charge $q(t)$, on établit l'équation différentielle du second ordre avec amortissement : $\\frac{d^2q}{dt^2} + \\frac{R}{L}\\frac{dq}{dt} + \\frac{1}{LC}q = 0$.",
+        "Suivant la valeur de la résistance $R$ par rapport à une valeur critique $R_c = 2\\sqrt{\\frac{L}{C}}$, on distingue trois régimes d'amortissement : le régime pseudo-périodique, le régime apériodique et le régime critique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois régimes d'oscillations libres d'un circuit RLC",
+          "contenu": "1. Régime pseudo-périodique ($R < R_c$) : Le système oscille avec une amplitude qui décroît au cours du temps. La pseudo-période $T$ est très voisine de la période propre $T_0$.\n2. Régime critique ($R = R_c$) : Le retour à l'équilibre s'effectue le plus rapidement possible sans aucune oscillation.\n3. Régime apériodique ($R > R_c$) : Le retour à l'équilibre est lent, le système ne présente aucune oscillation.",
+          "conclusion": "La résistance est le paramètre responsable de l'amortissement et de la dissipation d'énergie par effet Joule."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Entretien des oscillations",
+          "contenu": "Pour compenser les pertes énergétiques par effet Joule dans un circuit RLC et obtenir des oscillations entretenues (amplitude constante), on associe en série un dispositif d'entretien (ou résistance négative simulée par un montage électronique à AIL). Ce dispositif insère une tension qui compense exactement les pertes de la résistance $R$.",
+          "conclusion": "Sans dispositif d'entretien, les oscillations libres d'un circuit RLC réel s'amortissent inévitablement jusqu'à l'annulation totale."
+        }
+      ],
+      "formules": [
+        "\\frac{d^2q}{dt^2} + \\frac{R}{L}\\frac{dq}{dt} + \\frac{1}{LC}q = 0",
+        "R_c = 2\\sqrt{\\frac{L}{C}}",
+        "E(t) = E_e(t) + E_m(t)",
+        "\\frac{dE}{dt} = -Ri^2 \\le 0"
+      ]
+    },
+    {
+      "titre": "3. Régime sinusoïdal forcé et résonance électrique",
+      "explication_complete": [
+        "On soumet un circuit RLC série à une tension alternative sinusoïdale extérieure imposée par un générateur basse fréquence (GBF) : $u(t) = U_{max} \\cos(\\omega t)$. Le circuit est alors le siège d'un régime sinusoïdal forcé à la pulsation $\\omega$ du générateur.",
+        "Après un régime transitoire initial, l'intensité du courant dans le circuit devient elle aussi sinusoïdale et de même pulsation : $i(t) = I_{max} \\cos(\\omega t + \\varphi)$. La grandeur $\\varphi$ représente le déphasage de l'intensité par rapport à la tension totale du circuit.",
+        "L'impédance complexe du circuit, notée $Z$, traduit l'opposition globale du circuit RLC au passage du courant alternatif. Elle se calcule à l'aide de la construction de Fresnel ou de la notation complexe : $Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}$.",
+        "La résonance d'intensité est obtenue lorsque la fréquence (ou la pulsation) du générateur permet d'atteindre l'intensité maximale dans le circuit. Cela se produit lorsque la réactance totale s'annule : $L\\omega - \\frac{1}{C\\omega} = 0$, ce qui définit la pulsation de résonance $\\omega_r = \\frac{1}{\\sqrt{LC}} = \\omega_0$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de l'impédance et du déphasage",
+          "contenu": "- L'impédance $Z$ (en ohms $\\Omega$) est donnée par : $Z = \\frac{U_{max}}{I_{max}} = \\sqrt{R^2 + (L\\omega - \\frac{1}{C\\omega})^2}$\n- Le déphasage $\\varphi = \\varphi_i - \\varphi_u$ se calcule par : $\\tan\\varphi = \\frac{L\\omega - \\frac{1}{C\\omega}}{R}$",
+          "conclusion": "Si $L\\omega > \\frac{1}{C\\omega}$, le circuit est inductif ($\\varphi > 0$). Si $L\\omega < \\frac{1}{C\\omega}$, le circuit est capacitif ($\\varphi < 0$)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Conditions de la résonance d'intensité",
+          "contenu": "À la résonance, l'impédance du circuit est minimale et vaut $Z_{min} = R$. L'intensité efficace atteint sa valeur maximale $I_{max} = \\frac{U_{max}}{R}$. Le déphasage $\\varphi$ est nul, la tension et l'intensité sont en phase.",
+          "conclusion": "La pulsation de résonance $\\omega_r$ est rigoureusement égale à la pulsation propre $\\omega_0$ du circuit LC associé."
+        }
+      ],
+      "formules": [
+        "u(t) = U_{max} \\cos(\\omega t)",
+        "i(t) = I_{max} \\cos(\\omega t + \\varphi)",
+        "Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}",
+        "\\tan\\varphi = \\frac{L\\omega - \\frac{1}{C\\omega}}{R}",
+        "\\omega_r = \\frac{1}{\\sqrt{LC}}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Étude d'un oscillateur LC à Dakar",
+      "enonce": "Dans un laboratoire de physique à Dakar, un lycéen étudie un circuit LC constitué d'un condensateur de capacité $C = 100\\text{ nF}$ et d'une bobine idéale d'inductance $L$. 1. Établir l'équation différentielle en tension aux bornes du condensateur. 2. Sachant que la période propre mesurée est $T_0 = 2{,}0\\text{ ms}$, calculer l'inductance $L$ de la bobine.",
+      "corrige_etapes": [
+        "1. D'après la loi des mailles : $u_C + u_L = 0$. Or $u_L = L \\frac{di}{dt}$ et $i = C \\frac{du_C}{dt}$, donc $u_L = LC \\frac{d^2u_C}{dt^2}$. On obtient : $\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0$.",
+        "2. On a la relation de la période propre : $T_0 = 2\\pi\\sqrt{LC}$. En élevant au carré : $T_0^2 = 4\\pi^2 L C$, d'où $L = \\frac{T_0^2}{4\\pi^2 C}$.",
+        "3. Application numérique : $L = \\frac{(2{,}0 \\times 10^{-3})^2}{4 \\times \\pi^2 \\times 100 \\times 10^{-9}} = \\frac{4{,}0 \\times 10^{-6}}{39{,}478 \\times 10^{-7}} \\approx 1{,}01\\text{ H}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Amortissement dans un circuit RLC à Thiès",
+      "enonce": "Un circuit RLC série comporte un résistor de résistance $R = 20\\Omega$, une bobine d'inductance $L = 0{,}5\\text{ H}$ et de résistance négligeable, et un condensateur de capacité $C = 2{,}0\\mu\\text{F}$. 1. Calculer la résistance critique $R_c$ pour laquelle le régime devient critique. 2. Préciser la nature du régime d'oscillations observé dans ce circuit.",
+      "corrige_etapes": [
+        "1. Expression de la résistance critique : $R_c = 2\\sqrt{\\frac{L}{C}}.$",
+        "2. A.N. : $R_c = 2\\sqrt{\\frac{0{,}5}{2{,}0 \\times 10^{-6}}} = 2\\sqrt{250000} = 2 \\times 500 = 1000\\Omega.$",
+        "3. Comparaison : La résistance du circuit est $R = 20\\Omega$. On constate que $R < R_c$. Le régime d'oscillations est donc pseudo-périodique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Étude énergétique d'un oscillateur LC",
+      "enonce": "Un condensateur de capacité $C = 0{,}5\\mu\\text{F}$, préalablement chargé sous une tension continue $E = 12\\text{ V}$, est déchargé dans une bobine d'inductance $L = 0{,}2\\text{ H}$ et de résistance nulle. 1. Calculer l'énergie totale du circuit à l'instant $t = 0$. 2. Déterminer l'expression de l'intensité maximale $I_{max}$ du courant circulant dans le circuit. 3. Calculer la valeur de $I_{max}$.",
+      "corrige_etapes": [
+        "1. À $t = 0$, le condensateur est totalement chargé et l'intensité est nulle. L'énergie totale est uniquement électrostatique : $E = \\frac{1}{2} C E^2$.",
+        "2. A.N. : $E = \\frac{1}{2} \\times 0{,}5 \\times 10^{-6} \times 12^2 = 3{,}6 \\times 10^{-5}\\text{ J}$.",
+        "3. L'énergie totale se conserve. Lorsque l'intensité est maximale, l'énergie est purement magnétique : $E = \\frac{1}{2} L I_{max}^2$.",
+        "4. On en déduit $I_{max} = \\sqrt{\\frac{2E}{L}} = \\sqrt{\\frac{2 \\times 3{,}6 \\times 10^{-5}}{0{,}2}} = \\sqrt{3{,}6 \\times 10^{-4}} = 0{,}019\\text{ A} = 19\\text{ mA}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Circuit RLC en régime sinusoïdal forcé (Sσ - Sénégal)",
+      "enonce": "On alimente un circuit RLC série par un GBF délivrant une tension sinusoïdale $u(t) = U_{max} \\cos(2\\pi f t)$ avec $U_{max} = 5{,}0\\text{ V}$. Le circuit comprend un résistor $R = 50\\Omega$, une bobine d'inductance $L = 0{,}40\\text{ H}$ et de résistance $r = 10\\Omega$, et un condensateur de capacité $C = 10\\mu\\text{F}$. La fréquence $f$ est réglée sur la valeur de résonance $f_r$. 1. Calculer la fréquence de résonance $f_r$. 2. Déterminer l'impédance totale $Z$ du circuit à la résonance. 3. Calculer l'intensité maximale $I_{max}$ du courant à la résonance.",
+      "corrige_etapes": [
+        "1. La fréquence de résonance correspond à $f_r = \\frac{1}{2\\pi\\sqrt{LC}}$. A.N. : $f_r = \\frac{1}{2\\pi\\sqrt{0{,}40 \\times 10 \\times 10^{-6}}} = \\frac{1}{2\\pi \\times 2\\cdot 10^{-3}} \\approx 79{,}6\\text{ Hz}$.",
+        "2. À la résonance, l'impédance est minimale et vaut $Z = R + r$ (puisque la bobine possède une résistance interne $r$). A.N. : $Z = 50 + 10 = 60\\Omega$.",
+        "3. L'intensité maximale à la résonance est $I_{max} = \\frac{U_{max}}{Z} = \\frac{5{,}0}{60} \\approx 0{,}083\\text{ A} = 83\\text{ mA}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma normalisé d'un circuit RLC série comprenant un générateur sinusoïdal, un résistor R, une bobine (L, r) et un condensateur C."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'expression correcte de la pulsation propre d'un circuit LC idéal ?",
+      "options": [
+        "\\omega_0 = 2\\pi \\sqrt{LC}",
+        "\\omega_0 = \\frac{1}{\\sqrt{LC}}",
+        "\\omega_0 = \\sqrt{\\frac{L}{C}}",
+        "\\omega_0 = LC"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pulsation propre s'obtient par identification de l'équation différentielle du circuit LC et vaut \\omega_0 = 1 / \\sqrt{LC}."
+    },
+    {
+      "question": "Dans quel régime d'oscillations observe-t-on un retour rapide à l'équilibre sans aucune oscillation ?",
+      "options": [
+        "Régime pseudo-périodique",
+        "Régime périodique",
+        "Régime critique",
+        "Régime forcé"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le régime critique est caractérisé par une résistance égale à la résistance critique R_c, assurant un retour à l'équilibre le plus rapide possible sans oscillation."
+    },
+    {
+      "question": "Que vaut le déphasage \\varphi entre la tension et l'intensité à la résonance d'un circuit RLC série ?",
+      "options": [
+        "\\pi / 2 rad",
+        "-\\pi / 2 rad",
+        "0 rad",
+        "\\pi rad"
+      ],
+      "correctIndex": 2,
+      "explanation": "À la résonance, les effets inductifs et capacitifs se compensent exactement, l'impédance est purement résistive et la tension est en phase avec l'intensité (\\varphi = 0)."
+    },
+    {
+      "question": "Quel est le rôle d'un dispositif d'entretien dans un circuit RLC libre ?",
+      "options": [
+        "Augmenter la résistance du circuit",
+        "Compenser les pertes d'énergie par effet Joule",
+        "Diminuer la capacité du condensateur",
+        "Modifier la fréquence propre du circuit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dispositif d'entretien apporte l'énergie nécessaire pour compenser la dissipation par effet Joule due à la résistance du circuit et maintenir des oscillations d'amplitude constante."
+    },
+    {
+      "question": "Comment varie l'impédance Z d'un circuit RLC série lorsque l'on se trouve à la résonance ?",
+      "options": [
+        "Elle est maximale",
+        "Elle est nulle",
+        "Elle est minimale et égale à la résistance totale",
+        "Elle dépend uniquement de la capacité C"
+      ],
+      "correctIndex": 2,
+      "explanation": "À la résonance, la réactance (L\\omega - 1 / C\\omega) s'annule, l'impédance Z atteint sa valeur minimale Z = R (ou R+r)."
+    },
+    {
+      "question": "Quelle est l'unité légale de l'inductance L d'une bobine ?",
+      "options": [
+        "Le farad (F)",
+        "L'ohm (\\Omega)",
+        "Le henry (H)",
+        "Le coulomb (C)"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'inductance d'une bobine s'exprime en henrys (H)."
+    }
+  ],
+  "fiche_memo": [
+    "Circuit LC idéal : Équation différentielle d'un oscillateur harmonique : d²u_C/dt² + (1/LC)u_C = 0.",
+    "Pulsation propre et période propre : \\omega_0 = 1 / \\sqrt{LC} et T_0 = 2\\pi\\sqrt{LC}.",
+    "Circuit RLC libre : Résistance critique R_c = 2\\sqrt{L/C} séparant le régime pseudo-périodique du régime apériodique.",
+    "Conservation et dissipation : L'énergie totale d'un circuit RLC diminue au cours du temps en raison de l'effet Joule (dE/dt = -Ri²).",
+    "Régime sinusoïdal forcé : Impédance Z = \\sqrt{R^2 + (L\\omega - 1/C\\omega)^2}.",
+    "Résonance d'intensité : Atteinte lorsque \\omega = \\omega_0 = 1 / \\sqrt{LC} ; l'intensité est maximale et le déphasage est nul."
+  ],
+  "lexique": [
+    {
+      "terme": "Inductance",
+      "definition": "Grandeur caractéristique d'une bobine, notée L, traduisant sa capacité à s'opposer aux variations de l'intensité du courant qui la traverse. Unité : le henry (H)."
+    },
+    {
+      "terme": "Période propre",
+      "definition": "Durée d'une oscillation complète non amortie d'un système physique oscillant. Notée T_0, elle dépend des caractéristiques inertielles et de rappel du système."
+    },
+    {
+      "terme": "Régime pseudo-périodique",
+      "definition": "Régime d'oscillations libres d'un système amorti dont l'amplitude décroît progressivement au cours du temps en raison des pertes énergétiques."
+    },
+    {
+      "terme": "Impédance",
+      "definition": "Grandeur caractérisant l'opposition d'un dipôle ou d'un circuit en régime alternatif sinusoïdal au passage du courant électrique. Notée Z, elle s'exprime en ohms (\\Omega)."
+    },
+    {
+      "terme": "Résonance électrique",
+      "definition": "Phénomène observé dans un circuit RLC en régime forcé lorsque la fréquence de l'excitateur permet d'obtenir une intensité efficace maximale dans le circuit."
+    },
+    {
+      "terme": "Déphasage",
+      "definition": "Différence de phase entre deux grandeurs sinusoïdales de même pulsation (par exemple la tension et l'intensité), notée \\varphi."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Électricité",
+  "resume_court": "Étude approfondie des oscillations électriques libres non amorties (circuit LC), amorties (circuit RLC) et du régime sinusoïdal forcé avec la mise en evidence du phénomène de résonance."
+}

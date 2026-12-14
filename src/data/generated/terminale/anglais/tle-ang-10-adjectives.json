@@ -1,0 +1,234 @@
+{
+  "id": "tle-ang-10-adjectives",
+  "niveau": "terminale",
+  "serie": "L, S",
+  "matiere": "anglais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Adjectives: Order, Comparison, Intensifiers and -ed/-ing",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Order multiple adjectives before a noun correctly",
+    "Distinguish -ed (feeling) from -ing (cause) participial adjectives",
+    "Pair gradable vs non-gradable adjectives with the right intensifiers (very vs absolutely)",
+    "Form and use comparative and superlative structures accurately"
+  ],
+  "prerequis": [
+    "Basic knowledge of noun phrases and modifier positions",
+    "Familiarity with regular and irregular comparative forms in English"
+  ],
+  "sections": [
+    {
+      "titre": "1. The Royal Order of Adjectives and Gradable vs Non-Gradable Concepts",
+      "explication_complete": [
+        "When multiple descriptive words are placed before a noun in English, native speakers naturally follow a precise structural sequence known as the royal order of adjectives. Violating this sequence immediately sounds unnatural to an examiner or native listener. The standard hierarchy moves from subjective evaluations to objective properties: Opinion, Size, Age, Shape, Color, Origin, Material, and Purpose. For instance, describing a traditional leather item from Dakar requires precise sequencing.",
+        "Furthermore, adjectives are divided into two fundamental semantic categories: gradable and non-gradable. Gradable adjectives represent qualities that can exist on a continuum or in varying degrees, such as cold, tired, or big. They can be modified by adverbs that scale the intensity up or down. Conversely, non-gradable adjectives express absolute, extreme, or classifying qualities, such as freezing, exhausted, or wooden. These cannot logically be graded with standard modifiers."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "The Royal Order of Adjectives (OSASCOMP)",
+          "contenu": "Opinion -> Size -> Age -> Shape -> Color -> Origin -> Material -> Purpose. Example: A beautiful (opinion) large (size) ancient (age) rectangular (shape) brown (color) Senegalese (origin) leather (material) writing (purpose) desk."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Non-Gradable Adjectives",
+          "contenu": "Never use 'very' with non-gradable adjectives. Saying 'very exhausted' or 'very freezing' is a grammatical error in English grammar examinations."
+        }
+      ],
+      "formules": [
+        "Opinion + Size + Age + Shape + Color + Origin + Material + Purpose + Noun"
+      ]
+    },
+    {
+      "titre": "2. Intensifiers: Gradable vs Non-Gradable Pairing",
+      "explication_complete": [
+        "Choosing the correct intensifier depends entirely on whether the modified adjective is gradable or non-gradable. Gradable adjectives accept words like 'very', 'extremely', 'fairly', and 'slightly'. Non-gradable adjectives, being absolute, require absolute intensifiers such as 'absolutely', 'completely', 'totally', or 'utterly'.",
+        "Certain edge cases exist, such as strong adjectives that retain some gradability in informal spoken contexts, but for academic writing and national examinations, strict adherence to the absolute modifier rule for extreme adjectives is mandatory."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Selecting the Right Intensifier",
+          "contenu": "Step 1: Identify the adjective. Step 2: Determine if it expresses an extreme or absolute quality (e.g., brilliant, starving, dead). Step 3: If extreme, use 'absolutely'. If relative, use 'very'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Intensifier Selection",
+          "contenu": "Incorrect: The heat in Touba was very boiling. Correct: The heat in Touba was absolutely boiling. (Boiling is extreme/non-gradable)."
+        }
+      ]
+    },
+    {
+      "titre": "3. Participial Adjectives: -ed versus -ing",
+      "explication_complete": [
+        "Participles derived from verbs frequently function as adjectives in English. The critical distinction lies between the -ing participle and the -ed participle. The -ing adjective describes the characteristic, source, or cause of a feeling or state. It answers the question: What causes the reaction?",
+        "On the other hand, the -ed adjective describes the emotional state or reaction experienced by a person or sentient being. It answers the question: How does someone feel? Confusing these two forms is a frequent penalty point in senior secondary school evaluation tasks."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Participial Distinction",
+          "contenu": "-ing adjectives = The cause (The lecture was boring). -ed adjectives = The feeling (The students were bored)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Inanimate Subjects",
+          "contenu": "Inanimate objects cannot experience feelings. Therefore, an object can never be -ed unless personified. A smartphone is frustrating, not frustrated."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Adjective Ordering in a Local Context",
+      "enonce": "Rearrange the adjectives in brackets to correctly modify the noun phrase in the following sentence about a market scene in Sandaga, Dakar: 'Fatou bought a (...) handbag.' (leather, black, expensive, small, new)",
+      "corrige_etapes": [
+        "Identify the noun: handbag.",
+        "Classify each adjective: expensive (Opinion), small (Size), new (Age), black (Color), leather (Material).",
+        "Apply the OSASCOMP sequence.",
+        "Final sentence: Fatou bought an expensive, small, new, black, leather handbag."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choosing Intensifiers",
+      "enonce": "Fill in the blanks with either 'very' or 'absolutely' in the following sentences describing a journey from Dakar to Saint-Louis: 1. The speed of the taxi brousse was (...) terrifying. 2. The landscape near the delta was (...) green during the rainy season.",
+      "corrige_etapes": [
+        "Analyze sentence 1: 'Terrifying' is a non-gradable extreme adjective. Therefore, use 'absolutely'.",
+        "Analyze sentence 2: 'Green' is a gradable adjective describing color intensity. Therefore, use 'very'.",
+        "Check final outputs: 1. absolutely terrifying, 2. very green."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Participial Adjective Correction",
+      "enonce": "Identify and correct the error in the student sentence: 'The examination questions were so confused that all the candidates felt confusing after two hours.'",
+      "corrige_etapes": [
+        "Examine the first clause subject ('questions'): questions are inanimate causes, so they must be described using an -ing adjective ('confusing').",
+        "Examine the second clause subject ('candidates'): candidates are people experiencing a mental state, so they require an -ed adjective ('confused').",
+        "Write the corrected sentence: 'The examination questions were so confusing that all the candidates felt confused after two hours.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Comprehensive Adjective Transformation Test",
+      "enonce": "Rewrite the following sentences incorporating the words given in parentheses in the correct order and form: 1. Ousmane saw a building in downtown Dakar. (tall, modern, concrete, impressive). 2. The news about the exam results left the students shocked. (Make the news the cause adjective describing the situation).",
+      "corrige_etapes": [
+        "For sentence 1, apply OSASCOMP: impressive (Opinion), tall (Size), modern (Age), concrete (Material). Result: 'Ousmane saw an impressive, tall, modern, concrete building in downtown Dakar.'",
+        "For sentence 2, transform the emotional state into a causal adjective: 'The news about the exam results was shocking, which left the students shocked.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct order of adjectives for opinion, color, and size?",
+      "options": [
+        "Color, Size, Opinion",
+        "Opinion, Size, Color",
+        "Size, Opinion, Color",
+        "Color, Opinion, Size"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opinion always comes first, followed by physical dimensions such as size, then color."
+    },
+    {
+      "question": "Which intensifier is correct with the non-gradable adjective 'exhausted'?",
+      "options": [
+        "Very",
+        "Slightly",
+        "Absolutely",
+        "More"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exhausted is an extreme non-gradable adjective and requires absolute modifiers like absolutely."
+    },
+    {
+      "question": "Choose the correct participial adjective: 'The football match was extremely ...'",
+      "options": [
+        "exciting",
+        "excited",
+        "excite",
+        "excitement"
+      ],
+      "correctIndex": 0,
+      "explanation": "The match is the cause of the feeling, requiring the -ing form."
+    },
+    {
+      "question": "Which of the following sentences has the correct adjective order?",
+      "options": [
+        "A wooden round small table",
+        "A small round wooden table",
+        "A round small wooden table",
+        "A wooden small round table"
+      ],
+      "correctIndex": 1,
+      "explanation": "Size (small) comes before shape (round), which comes before material (wooden)."
+    },
+    {
+      "question": "Why is 'very freezing' grammatically incorrect?",
+      "options": [
+        "Because freezing is a verb",
+        "Because freezing is a non-gradable extreme adjective",
+        "Because freezing is an opinion adjective",
+        "Because freezing requires the -ing suffix"
+      ],
+      "correctIndex": 1,
+      "explanation": "Freezing means extremely cold; modifying an extreme adjective with 'very' creates a tautology or grammatical mismatch."
+    },
+    {
+      "question": "Identify the -ed adjective representing a psychological state:",
+      "options": [
+        "Fascinating",
+        "Surprised",
+        "Annoying",
+        "Depressing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Surprised ends in -ed and describes how a person feels, unlike the others which are causes."
+    }
+  ],
+  "fiche_memo": [
+    "Always follow the OSASCOMP rule when multiple adjectives precede a noun.",
+    "Gradable adjectives take 'very', 'fairly', and 'extremely'.",
+    "Non-gradable adjectives take 'absolutely', 'completely', and 'totally'.",
+    "-ing adjectives explain the cause of an emotion or state.",
+    "-ed adjectives describe the internal feeling experienced by a person.",
+    "Inanimate objects cannot be described using -ed participial adjectives in standard contexts."
+  ],
+  "lexique": [
+    {
+      "terme": "Intensifier",
+      "definition": "An adverb used to strengthen or weaken the meaning of another word, typically an adjective or adverb."
+    },
+    {
+      "terme": "Gradable Adjective",
+      "definition": "An adjective that can be measured in degrees or levels of intensity."
+    },
+    {
+      "terme": "Non-gradable Adjective",
+      "definition": "An adjective representing an absolute or extreme quality that cannot be scaled."
+    },
+    {
+      "terme": "Participial Adjective",
+      "definition": "An adjective formed from the present (-ing) or past (-ed) participle of a verb."
+    },
+    {
+      "terme": "OSASCOMP",
+      "definition": "Mnemonic acronym for Opinion, Size, Age, Shape, Color, Origin, Material, Purpose."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Comprehensive study of adjective ordering using OSASCOMP, distinction between gradable and non-gradable adjectives with correct intensifier pairing, and mastery of -ed versus -ing participial adjectives."
+}
