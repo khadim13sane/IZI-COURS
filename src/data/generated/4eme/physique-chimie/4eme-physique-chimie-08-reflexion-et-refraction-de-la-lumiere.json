@@ -1,0 +1,210 @@
+{
+  "id": "4eme-physique-chimie-08-reflexion-et-refraction-de-la-lumiere",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "REFLEXION ET REFRACTION DE LA LUMIERE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les rayons incident, réfléchi et réfracté sur une surface de séparation.",
+    "Enoncer les lois de la réflexion de la lumière.",
+    "Expliquer le phénomène de réfraction lors du passage d'un faisceau lumineux d'un milieu à un autre.",
+    "Construire l'image d'un objet par un miroir plan.",
+    "Résoudre des problèmes d'optique géométrique appliqués à la vie courante et aux instruments."
+  ],
+  "prerequis": [
+    "Propagation rectiligne de la lumière.",
+    "Notion de faisceau lumineux et de rayon lumineux.",
+    "Mesure des angles au rapporteur."
+  ],
+  "sections": [
+    {
+      "titre": "1. La Réflexion de la Lumière",
+      "explication_complete": [
+        "Lorsqu'un faisceau lumineux se propageant dans un milieu transparent rencontre une surface polie et réfléchissante (comme un miroir plan ou une surface d'eau parfaitement calme), une partie de la lumière rebondit sur cette surface et repart dans le premier milieu. C'est le phénomène de la réflexion.",
+        "Le rayon lumineux qui arrive sur le miroir est appelé le rayon incident. Le rayon qui repart est le rayon réfléchi. Le point de contact entre le rayon incident et le miroir est le point d'incidence. La droite perpendiculaire à la surface du miroir passant par le point d'incidence est appelée la normale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lois de la réflexion",
+          "contenu": "1. Le rayon réfléchi et le rayon incident appartiennent au même plan d'incidence, perpendiculaire au miroir.\n2. L'angle d'incidence $i$ (formé par le rayon incident et la normale) est égal à l'angle de réflexion $r$ (formé par le rayon réfléchi et la normale)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul d'un angle de réflexion",
+          "contenu": "Un rayon lumineux arrive sur un miroir plan avec un angle d'incidence de $30^\\circ$. Déterminer l'angle de réflexion et l'angle formé entre le rayon incident et le rayon réfléchi.",
+          "conclusion": "D'après la deuxième loi de la réflexion, l'angle de réflexion $r$ est égal à l'angle d'incidence $i$, donc $r = 30^\\circ$. L'angle total entre le rayon incident et le rayon réfléchi est de $i + r = 30^\\circ + 30^\\circ = 60^\\circ$."
+        }
+      ],
+      "formules": [
+        "i = r"
+      ]
+    },
+    {
+      "titre": "2. Construction de l'image par un miroir plan",
+      "explication_complete": [
+        "Un miroir plan donne d'un objet réel une image virtuelle symétrique de l'objet par rapport au plan du miroir.",
+        "Pour construire l'image $A'B'$ d'un objet $AB$ donné par un miroir plan, on utilise les lois de la réflexion en traçant des rayons particuliers issus des extrémités de l'objet."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Construction géométrique",
+          "contenu": "1. Abaisser depuis chaque point caractéristique de l'objet (ex: A, B) une perpendiculaire au plan du miroir.\n2. Porter de l'autre côté du miroir une distance égale à celle séparant l'objet du miroir pour obtenir les points images (ex: A', B').\n3. Joindre les points images pour obtenir l'image complète."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La Réfraction de la Lumière",
+      "explication_complete": [
+        "Lorsqu'un faisceau lumineux traverse la surface de séparation de deux milieux transparents différents (par exemple de l'air à l'eau), le rayon lumineux change de direction. Ce phénomène est la réfraction.",
+        "Le rayon lumineux dans le second milieu est appelé rayon réfracté. Tout comme pour la réflexion, on définit l'angle d'incidence $i$ et l'angle de réfraction $r'$ par rapport à la normale au point d'incidence."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre réflexion et réfraction",
+          "contenu": "Il ne faut pas confondre le rayon réfléchi (qui reste dans le même milieu) et le rayon réfracté (qui pénètre dans le second milieu transparent)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des rayons lumineux",
+      "enonce": "Sur un schéma représentant un miroir plan, un rayon lumineux touche la surface en un point O. Un premier rayon repart dans l'air et un second pénètre dans un bloc de verre.",
+      "corrige_etapes": [
+        "Identifier le rayon arrivant sur le miroir comme étant le rayon incident.",
+        "Identifier le rayon qui rebondit dans le premier milieu comme étant le rayon réfléchi.",
+        "Identifier le rayon qui traverse dans le second milieu comme étant le rayon réfracté."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma montrant un miroir plan, un rayon incident arrivant en O, un rayon réfléchi et un rayon réfracté dans le verre."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utilisation des lois de la réflexion",
+      "enonce": "Un rayon lumineux arrive sur un miroir plan. L'angle entre le rayon incident et la surface du miroir est de $40^\\circ$. Calcule l'angle d'incidence et l'angle de réflexion.",
+      "corrige_etapes": [
+        "L'angle avec la surface est de $40^\\circ$. La normale est perpendiculaire à la surface ($90^\\circ$).",
+        "L'angle d'incidence $i = 90^\\circ - 40^\\circ = 50^\\circ$.",
+        "D'après la loi de la réflexion, l'angle de réflexion $r$ est égal à $i$, donc $r = 50^\\circ$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Construction de l'image",
+      "enonce": "Construis l'image A'B' d'un objet AB de hauteur 2 cm placé à 3 cm d'un miroir plan M.",
+      "corrige_etapes": [
+        "Tracer le miroir plan M.",
+        "Placer l'objet AB à 3 cm en avant du miroir.",
+        "Reporter les points A et B à 3 cm derrière le miroir pour obtenir A' et B'.",
+        "Tracer l'image A'B' en pointillé car elle est virtuelle."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Tracé d'un miroir plan vertical et d'un objet segment AB en face de celui-ci."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse sur le miroir plan",
+      "enonce": "Une personne se tient debout devant un miroir vertical. Explique pourquoi la hauteur minimale du miroir doit être égale à la moitié de la distance verticale entre ses yeux et ses pieds pour qu'elle puisse voir tout son corps.",
+      "corrige_etapes": [
+        "Appliquer les lois de la réflexion pour tracer les rayons lumineux partant des pieds et de la tête vers les yeux en passant par le miroir.",
+        "Utiliser le théorème de Thalès ou les propriétés géométriques des triangles semblables formés par la personne et son image.",
+        "Démontrer que la hauteur du miroir correspond exactement à la moitié de la distance utile observée."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma complet d'une personne devant un miroir vertical avec les rayons lumineux issus des extrémités."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que stipule la première loi de la réflexion ?",
+      "options": [
+        "L'angle d'incidence est nul",
+        "Le rayon réfléchi et le rayon incident sont dans le même plan d'incidence",
+        "Le rayon réfléchi est absorbé",
+        "L'angle de réflexion est supérieur à l'angle d'incidence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rayon réfléchi, le rayon incident et la normale appartiennent au même plan d'incidence."
+    },
+    {
+      "question": "Si l'angle d'incidence est de 25 degrés, que vaut l'angle de réflexion ?",
+      "options": [
+        "50 degrés",
+        "25 degrés",
+        "65 degrés",
+        "0 degré"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après la deuxième loi de la réflexion, l'angle de réflexion est égal à l'angle d'incidence ($i = r$)."
+    },
+    {
+      "question": "Qu'appelle-t-on réfraction ?",
+      "options": [
+        "Le rebond de la lumière sur une surface",
+        "Le changement de direction de la lumière lorsqu'elle traverse la surface de séparation de deux milieux transparents",
+        "L'absorption totale de la lumière",
+        "La production de lumière par un corps chaud"
+      ],
+      "correctIndex": 1,
+      "explanation": "La réfraction est la déviation d'un faisceau lumineux lors du passage d'un milieu transparent à un autre."
+    },
+    {
+      "question": "Comment est l'image d'un objet réel donnée par un miroir plan ?",
+      "options": [
+        "Réelle et inversée",
+        "Virtuelle et de même taille",
+        "Réelle et plus grande",
+        "Virtuelle et inversée"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'image donnée par un miroir plan est virtuelle, droite et symétrique de l'objet."
+    }
+  ],
+  "fiche_memo": [
+    "La réflexion se produit lorsqu'un rayon lumineux rebondit sur une surface réfléchissante.",
+    "Loi de la réflexion : l'angle d'incidence $i$ est égal à l'angle de réflexion $r$.",
+    "La normale est la droite perpendiculaire à la surface réfléchissante au point d'incidence.",
+    "La réfraction est la déviation de la lumière lors du passage d'un milieu transparent à un autre.",
+    "Un miroir plan produit une image virtuelle, droite et symétrique par rapport au plan du miroir."
+  ],
+  "lexique": [
+    {
+      "terme": "Rayon incident",
+      "definition": "Rayon lumineux qui arrive sur la surface de séparation de deux milieux."
+    },
+    {
+      "terme": "Rayon réfléchi",
+      "definition": "Rayon lumineux qui repart dans le premier milieu après avoir touché la surface."
+    },
+    {
+      "terme": "Rayon réfracté",
+      "definition": "Rayon lumineux qui pénètre dans le second milieu en changeant de direction."
+    },
+    {
+      "terme": "Normale",
+      "definition": "Droite perpendiculaire à la surface réfléchissante ou réfractante au point d'incidence."
+    },
+    {
+      "terme": "Miroir plan",
+      "definition": "Surface plane et polie capable de réfléchir spéculairement la lumière."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude de la réflexion et de la réfraction de la lumière à travers les lois optiques et les applications des miroirs plans."
+}

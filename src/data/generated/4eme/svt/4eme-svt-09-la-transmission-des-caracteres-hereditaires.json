@@ -1,0 +1,236 @@
+{
+  "id": "4eme-svt-09-la-transmission-des-caracteres-hereditaires",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 9,
+  "titre_chapitre": "La transmission des caractères héréditaires",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Repérer les traits communs aux individus d'une même famille et les particularités de chaque individu pour définir les notions de caractère héréditaire et de caractère non héréditaire.",
+    "Utiliser l'arbre généalogique d'une famille pour suivre la transmission d'un caractère héréditaire sur plusieurs générations.",
+    "Exploiter des résultats d'expériences de transfert de noyau pour expliquer le rôle du noyau dans la transmission des caractères héréditaires.",
+    "Identifier les chromosomes contenus dans le noyau à partir de documents.",
+    "Comparer les caryotypes d'homme et de femme pour identifier les chromosomes sexuels X et Y.",
+    "Définir la notion de gène à partir de l'étude de documents."
+  ],
+  "prerequis": [
+    "Notion de cellule (membrane, cytoplasme, noyau)",
+    "Diversité et unité du monde vivant",
+    "Reproduction chez les êtres vivants"
+  ],
+  "sections": [
+    {
+      "titre": "I. Caractères héréditaires et caractères non héréditaires",
+      "explication_complete": [
+        "L'observation des membres d'une même famille met en évidence des ressemblances frappantes, souvent qualifiées d'air de famille, mais aussi des différences notables entre frères, sœurs et parents. Chaque individu possède un ensemble de traits physiques et physiologiques qui le caractérisent.",
+        "Un caractère héréditaire est un trait biologique qui se transmet des parents à leur descendance de génération en génération. Par exemple, la couleur des yeux, la forme du nez ou le groupe sanguin sont des caractères inscrits dans le patrimoine génétique.",
+        "À l'inverse, un caractère non héréditaire, ou variation acquise, résulte de l'influence de l'environnement, du mode de vie ou d'accidents au cours de la vie (comme une musculature développée par le sport, le bronzage ou une cicatrice). Ces caractères ne sont pas transmis aux enfants.",
+        "Il convient de distinguer les caractères spécifiques, qui sont communs à tous les individus d'une même espèce (par exemple, la bipédie chez l'être humain ou la présence de deux yeux), des variations individuelles qui permettent de différencier les individus d'une même espèce."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Transmission biologique",
+          "contenu": "Seuls les caractères portés par le matériel génétique des cellules reproductrices (spermatozoïdes et ovules) sont transmissibles à la descendance."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique",
+          "contenu": "Un caractère présent chez les parents n'est pas obligatoirement visible chez tous les enfants à la première génération, car certains caractères peuvent sauter des générations ou rester récessifs."
+        }
+      ]
+    },
+    {
+      "titre": "II. Étude de la transmission par les arbres généalogiques",
+      "explication_complete": [
+        "Pour suivre la transmission d'un caractère héréditaire particulier au sein d'une même famille sur plusieurs générations, les scientifiques utilisent un outil graphique appelé arbre généalogique ou pédigrée.",
+        "Dans un arbre généalogique, les individus sont représentés par des symboles normalisés : un carré pour un homme et un cercle pour une femme. Un symbole plein indique que l'individu présente le caractère étudié, tandis qu'un symbole vide indique qu'il ne le présente pas.",
+        "L'analyse rigoureuse des liens de parenté (lignes horizontales pour les unions, lignes verticales pour la descendance) permet de déterminer le mode de transmission d'une particularité biologique et de vérifier si un caractère est héréditaire."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Lecture d'un arbre généalogique",
+          "contenu": "Pour identifier l'origine d'un caractère chez un descendant, on remonte méthodiquement les branches parentales en observant la présence ou l'absence du trait phénotypique chez les ascendants directs."
+        }
+      ]
+    },
+    {
+      "titre": "III. Le rôle du noyau et des chromosomes dans l'hérédité",
+      "explication_complete": [
+        "Les expériences historiques de transferts de noyau réalisées chez les animaux (comme les brebis ou les souris) permettent de localiser le support de l'information génétique. Lorsque l'on prélève le noyau d'une cellule pour l'introduire dans un ovule énucléé (privé de son propre noyau), l'individuel issu de cette cellule-œuf développe les caractères de l'individu dont provenait le noyau.",
+        "Cette expérience démontre de manière irréfutable que le noyau cellulaire renferme l'information génétique responsable des caractères héréditaires.",
+        "Au moment de la division cellulaire, le contenu du noyau se condense sous la forme de structures filamenteuses appelées chromosomes. Chez l'être humain, chaque cellule somatique normale contient $46$ chromosomes, regroupés en $23$ paires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Support de l'information",
+          "contenu": "Le noyau est le centre de commandement cellulaire et le porteur de l'information génétique portée par les chromosomes."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'un caryotype humain",
+          "contenu": "Le caryotype de l'homme comporte $22$ paires de chromosomes autosomes et une paire sexuelle constituée d'un grand chromosome $X$ et d'un petit chromosome $Y$ ($XY$). Le caryotype de la femme comporte les mêmes $22$ paires d'autosomes et une paire sexuelle formée de deux chromosomes $X$ ($XX$)."
+        }
+      ],
+      "formules": [
+        "2n = 46 \\text{ chromosomes chez l'humain}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distinction des caractères",
+      "enonce": "Classe les caractères suivants en deux colonnes : caractères héréditaires et caractères non héréditaires : couleur des yeux, cicatrice sur la joue, groupe sanguin, musculature développée par la musculation, forme du nez, bronzage estival.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser chaque caractère pour déterminer s'il dépend de l'environnement ou de l'hérédité.",
+        "Étape 2 : Caractères héréditaires : couleur des yeux, groupe sanguin, forme du nez.",
+        "Étape 3 : Caractères non héréditaires (acquis) : cicatrice sur la joue, musculature développée, bronzage."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Analyse d'un caryotype",
+      "enonce": "Un technicien de laboratoire analyse une cellule humaine. Il compte $23$ paires de chromosomes dont la dernière paire est notée $XX$. S'agit-il d'un individu de sexe masculin ou féminin ? Justifie ta réponse.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la composition des chromosomes sexuels dans l'espèce humaine.",
+        "Étape 2 : Indiquer que la présence de deux chromosomes $X$ ($XX$) caractérise le sexe féminin, tandis que la combinaison $XY$ caractérise le sexe masculin.",
+        "Étape 3 : Conclure qu'il s'agit d'un individu de sexe féminin."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Expérience de transfert de noyau",
+      "enonce": "On prélève l'ovule non fécondé d'une brebis à pelage blanc dont on retire le noyau. On y injecte le noyau d'une cellule de glande mammaire provenant d'une brebis à pelage noir. La cellule-œuf obtenue est implantée dans l'utérus d'une brebis porteuse à pelage roux. De quelle couleur sera la robe du agneau issu de cette expérience ?",
+      "corrige_etapes": [
+        "Étape 1 : Identifier l'origine de chaque composant cellulaire dans l'expérience.",
+        "Étape 2 : Rappeler que le noyau contient l'information génétique déterminant les caractères héréditaires comme la couleur de la robe.",
+        "Étape 3 : Conclure que l'agneau aura la couleur de la brebis donneuse de noyau, c'est-à-dire un pelage noir."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Interprétation d'un arbre généalogique familial",
+      "enonce": "Dans une famille dakaroise, on étudie la transmission d'une anomalie cutanée rare. Le grand-père paternel présente l'anomalie, de même que son fils cadet, tandis que la mère et les filles n'en sont pas atteintes. Explique pourquoi ce caractère est héréditaire.",
+      "corrige_etapes": [
+        "Étape 1 : Définir un caractère héréditaire comme un trait se transmettant de génération en génération.",
+        "Étape 2 : Remarquer la présence de l'anomalie chez le père et le fils dans la lignée.",
+        "Étape 3 : Conclure que la récurrence de ce trait au sein de la même famille démontre son origine génétique et héréditaire."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on un caractère qui se transmet de génération en génération ?",
+      "options": [
+        "Un caractère acquis",
+        "Un caractère héréditaire",
+        "Une variation environnementale",
+        "Un caractère spécifique uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un caractère héréditaire est transmis des parents à la descendance par l'intermédiaire du matériel génétique."
+    },
+    {
+      "question": "Où se trouve principalement localisée l'information génétique dans la cellule ?",
+      "options": [
+        "Dans la membrane plasmique",
+        "Dans le cytoplasme",
+        "Dans le noyau",
+        "Dans la paroi cellulaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les expériences de transfert de noyau prouvent que le noyau est le porteur de l'information génétique."
+    },
+    {
+      "question": "Combien de chromosomes contient normalement une cellule somatique humaine normale ?",
+      "options": [
+        "23 chromosomes",
+        "46 chromosomes",
+        "23 paires",
+        "46 paires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une cellule humaine normale contient 46 chromosomes, soit 23 paires."
+    },
+    {
+      "question": "Quelle est la formule chromosomique sexuelle d'un homme ?",
+      "options": [
+        "XX",
+        "XY",
+        "YY",
+        "XO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez l'homme, la paire sexuelle est constituée d'un chromosome X et d'un chromosome Y."
+    },
+    {
+      "question": "Lequel de ces caractères est un caractère acquis non héréditaire ?",
+      "options": [
+        "La couleur des yeux",
+        "Le groupe sanguin",
+        "Une cicatrice suite à une blessure",
+        "La forme du nez"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une cicatrice est due à un événement extérieur et ne se transmet pas à la descendance."
+    },
+    {
+      "question": "Que représente un caryotype ?",
+      "options": [
+        "La photo du visage d'un individu",
+        "Le classement ordonné des chromosomes d'une cellule",
+        "L'arbre généalogique d'une famille",
+        "La structure de la membrane cellulaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le caryotype est la représentation de l'ensemble des chromosomes d'une cellule classés par taille et par paires."
+    }
+  ],
+  "fiche_memo": [
+    "Un caractère héréditaire se transmet des parents à la descendance.",
+    "Les caractères acquis sous l'influence de l'environnement ne sont pas héréditaires.",
+    "Le noyau cellulaire est le support de l'information génétique.",
+    "Les chromosomes sont formés de filaments visibles dans le noyau lors de la division cellulaire.",
+    "L'être humain possède 46 chromosomes (23 paires) dans ses cellules somatiques.",
+    "Le caryotype de la femme est 46,XX et celui de l'homme est 46,XY."
+  ],
+  "lexique": [
+    {
+      "terme": "Caractère héréditaire",
+      "definition": "Trait biologique transmissible des parents aux enfants."
+    },
+    {
+      "terme": "Caryotype",
+      "definition": "Représentation ordonnée des chromosomes d'une cellule."
+    },
+    {
+      "terme": "Chromosomes",
+      "definition": "Structures en bâtonnets visibles dans le noyau, porteurs de l'information génétique."
+    },
+    {
+      "terme": "Noyau",
+      "definition": "Organite cellulaire qui contient le matériel génétique."
+    },
+    {
+      "terme": "Arbre généalogique",
+      "definition": "Schéma représentant les liens de parenté et la transmission d'un caractère au sein d'une famille."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Étude de la transmission des caractères biologiques à travers les générations, du rôle du noyau, des chromosomes et de l'analyse des caryotypes humains."
+}

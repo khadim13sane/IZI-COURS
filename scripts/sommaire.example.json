@@ -1,0 +1,29 @@
+{
+  "pdf": "./pdfs/demsg-maths-3eme.pdf",
+  "niveau": "3eme",
+  "matiere": "mathematiques",
+  "serie": "Tronc Commun",
+  "chapitres": [
+    {
+      "numero": 1,
+      "partie": "Partie 1 : Activités numériques",
+      "titre": "Racine carrée",
+      "pageDebut": 5,
+      "pageFin": 18
+    },
+    {
+      "numero": 2,
+      "partie": "Partie 1 : Activités numériques",
+      "titre": "Applications affines et applications affines par intervalles",
+      "pageDebut": 19,
+      "pageFin": 30
+    },
+    {
+      "numero": 7,
+      "partie": "Partie 2 : Activités géométriques",
+      "titre": "Théorème de Thalès",
+      "pageDebut": 75,
+      "pageFin": 88
+    }
+  ]
+}

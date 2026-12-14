@@ -1,0 +1,228 @@
+{
+  "id": "4eme-svt-13-les-seismes-et-la-structure-du-globe-terrestre",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Les séismes et la structure du globe terrestre",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Recenser, à partir d un texte, les effets ressentis et les dégâts causés par un séisme.",
+    "Définir l intensité et la magnitude à partir de documents relatifs aux dégâts et à l énergie dégagée.",
+    "Utiliser l échelle MSK pour déterminer l intensité d un séisme.",
+    "Découvrir le principe de fonctionnement du sismographe et analyser un sismogramme.",
+    "Différencier les ondes sismiques selon leur vitesse de propagation et les milieux traversés.",
+    "Comprendre la structure interne du globe terrestre et ses discontinuités.",
+    "Distinguer lithosphère et asthénosphère en fonction de leurs propriétés rhéologiques.",
+    "Expliquer l origine des séismes par la rupture brutale des failles en profondeur."
+  ],
+  "prerequis": [
+    "Notions de base sur la planète Terre et ses paysages.",
+    "Observation et description de graphiques et tableaux de données."
+  ],
+  "sections": [
+    {
+      "titre": "1. Manifestations et caractérisation des séismes",
+      "explication_complete": [
+        "Un séisme, ou tremblement de terre, se manifeste par des vibrations brusques et soudaines de la surface terrestre. Ces secousses sont ressenties par les populations et peuvent provoquer des dégâts matériels considérables ainsi que des pertes en vies humaines, comme cela a été observé lors de catastrophes historiques majeures.",
+        "Pour caractériser un séisme, on utilise deux échelles principales : l intensité et la magnitude. L intensité (évaluée par des échelles comme l échelle MSK de I à XII) mesure les effets et les dégâts observés en surface sur les constructions et les êtres vivants. Elle dépend de la distance à l épicentre. La magnitude, quant à elle (mesurée par l échelle de Richter), quantifie l énergie totale libérée au foyer du séisme sous forme d ondes sismiques indépendamment du lieu d observation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Intensité versus Magnitude",
+          "contenu": "L intensité se mesure avec l échelle MSK (de I à XII) et varie selon la distance à l épicentre. La magnitude se mesure avec l échelle de Richter et possède une valeur unique pour un séisme donné."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente",
+          "contenu": "Ne pas confondre le foyer (lieu de rupture en profondeur) et l épicentre (point de la surface situé à la verticale exacte du foyer)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Enregistrement des séismes et ondes sismiques",
+      "explication_complete": [
+        "Lors de la rupture des roches en profondeur au niveau du foyer, de l énergie est libérée et se propage dans toutes les directions sous forme d ondes sismiques. Ces ondes atteignent la surface de la Terre où elles sont captées et enregistrées par des appareils ultrasensibles appelés sismographes.",
+        "Le document graphique obtenu par cet appareil est le sismogramme. Il met en évidence l existence de différents types d ondes sismiques qui se propagent à des vitesses variables : les ondes P (premières arrivées, plus rapides), les ondes S (secondaires) et les ondes de surface (L). L analyse de la variation de la vitesse de ces ondes en fonction de la profondeur permet aux scientifiques de sonder l intérieur du globe terrestre."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Lecture d un sismogramme",
+          "contenu": "L axe horizontal représente le temps, et l axe vertical l amplitude des mouvements du sol. Les ondes P apparaissent en premier en raison de leur vitesse élevée, suivies des ondes S et des ondes de surface."
+        }
+      ],
+      "formules": [
+        "v = \\frac{d}{t}"
+      ]
+    },
+    {
+      "titre": "3. Structure interne du globe et dynamique terrestre",
+      "explication_complete": [
+        "L étude de la propagation des ondes sismiques à travers le globe révèle que la Terre est constituée de plusieurs enveloppes concentriques séparées par des surfaces de discontinuité où la vitesse des ondes change brusquement.",
+        "On distingue la croûte (continentale ou océanique), le manteau et le noyau. En surface, la lithosphère rigide (comprenant la croûte et le sommet du manteau supérieur) repose sur l asthénosphère, une couche plus ductile et visqueuse où l on observe une diminution de la vitesse des ondes sismiques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Lithosphère et Asthénosphère",
+          "contenu": "La lithosphère est rigide et cassante (siège des séismes), tandis que l asthénosphère est plus fluide, chaude et visqueuse."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions et association",
+      "enonce": "Associe chaque terme de la liste A à sa définition correcte de la liste B. Mots : 1- Sismographe, 2- Séisme, 3- Épicentre, 4- Foyer. Définitions : a. Appareil qui enregistre les ondes sismiques, b. Lieu de rupture des roches en profondeur, c. Tremblement de terre, d. Endroit de la surface terrestre situé à la verticale du foyer.",
+      "corrige_etapes": [
+        "Analyser le terme 1 (Sismographe) : il s agit d un appareil d enregistrement -> associer a.",
+        "Analyser le terme 2 (Séisme) : c est un tremblement de terre -> associer c.",
+        "Analyser le terme 3 (Épicentre) : point en surface à la verticale du foyer -> associer d.",
+        "Analyser le terme 4 (Foyer) : zone de rupture en profondeur -> associer b."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse de la vitesse des ondes sismiques",
+      "enonce": "Le graphique de variation de la vitesse des ondes P en fonction de la profondeur montre une zone à faible vitesse entre 100 km et 700 km de profondeur. Indique le nom de cette zone et la nature de la roche concernée.",
+      "corrige_etapes": [
+        "Identifier la zone caractérisée par la diminution de la vitesse des ondes P : l asthénosphère.",
+        "Préciser la roche constitutive de cette zone : la péridotite."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique montrant la vitesse des ondes P en fonction de la profondeur avec une cassure de pente au niveau de l asthénosphère."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Évaluation des dégâts d un séisme",
+      "enonce": "Un séisme survient en zone urbaine provoquant des fissures dans certains bâtiments, des secousses ressenties par tous les habitants et la chute d objets. En utilisant l échelle MSK, évalue l intensité de ce séisme.",
+      "corrige_etapes": [
+        "Relever les critères dans le texte : secousses ressenties par tous, fissures dans les bâtiments.",
+        "Consulter l échelle MSK pour ces critères précis.",
+        "Conclure que l intensité correspond au degré V à VI de l échelle MSK."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Vrai ou Faux",
+      "enonce": "Dis si les affirmations suivantes sont exactes ou inexactes : a) Le foyer est le lieu de rupture en profondeur. b) L échelle de Richter mesure l intensité. c) Les ondes P sont les plus rapides.",
+      "corrige_etapes": [
+        "Affirmation a : Exacte.",
+        "Affirmation b : Inexacte, l échelle de Richter mesure la magnitude.",
+        "Affirmation c : Exacte, les ondes P arrivent en premier sur les sismogrammes."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel appareil enregistre les ondes sismiques ?",
+      "options": [
+        "Le thermomètre",
+        "Le sismographe",
+        "Le baromètre",
+        "L anémomètre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sismographe est l instrument conçu pour enregistrer les mouvements du sol et tracer les sismogrammes."
+    },
+    {
+      "question": "Quelle échelle mesure l énergie libérée par un séisme ?",
+      "options": [
+        "L échelle de Richter",
+        "L échelle MSK",
+        "L échelle Celsius",
+        "L échelle Beaufort"
+      ],
+      "correctIndex": 0,
+      "explanation": "L échelle de Richter évalue la magnitude, c est-à-dire l énergie libérée au foyer."
+    },
+    {
+      "question": "Où se situe l épicentre par rapport au foyer ?",
+      "options": [
+        "Au centre de la Terre",
+        "À la verticale du foyer en surface",
+        "Au noyau terrestre",
+        "Dans l asthénosphère"
+      ],
+      "correctIndex": 1,
+      "explanation": "L épicentre est le point de la surface terrestre situé exactement à la verticale du foyer."
+    },
+    {
+      "question": "Quelle couche terrestre est caractérisée par sa relative viscosité et sa fluidité ?",
+      "options": [
+        "La croûte",
+        "Le noyau",
+        "L asthénosphère",
+        "La lithosphère"
+      ],
+      "correctIndex": 2,
+      "explanation": "L asthénosphère, située dans le manteau supérieur, présente une plasticité et une viscosité plus importantes."
+    },
+    {
+      "question": "Quelles ondes sismiques se propagent le plus rapidement ?",
+      "options": [
+        "Les ondes S",
+        "Les ondes L",
+        "Les ondes P",
+        "Les ondes de surface"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les ondes P (primaires) sont les plus rapides et arrivent en premier sur les sismogrammes."
+    }
+  ],
+  "fiche_memo": [
+    "Un séisme est un tremblement de terre engendré par la rupture brutale des roches en profondeur au niveau du foyer.",
+    "L épicentre est le point de la surface terrestre situé à la verticale du foyer.",
+    "L intensité (échelle MSK) mesure les dégâts en surface, tandis que la magnitude (échelle de Richter) mesure l énergie libérée.",
+    "Le sismographe enregistre les ondes sismiques pour produire un sismogramme.",
+    "La Terre est structurée en enveloppes concentriques : croûte, manteau et noyau, séparées par des discontinuités.",
+    "La lithosphère rigide repose sur l asthénosphère ductile et visqueuse."
+  ],
+  "lexique": [
+    {
+      "terme": "Séisme",
+      "definition": "Tremblement de terre résultant de la libération brutale d énergie en profondeur."
+    },
+    {
+      "terme": "Foyer",
+      "definition": "Point en profondeur où se produit la rupture initiale des roches."
+    },
+    {
+      "terme": "Épicentre",
+      "definition": "Point de la surface terrestre situé à la verticale exacte du foyer."
+    },
+    {
+      "terme": "Sismographe",
+      "definition": "Appareil enregistreur des vibrations du sol lors d un séisme."
+    },
+    {
+      "terme": "Magnitude",
+      "definition": "Valeur numérique traduisant l énergie totale libérée par un séisme."
+    },
+    {
+      "terme": "Intensité",
+      "definition": "Mesure des effets et des dégâts d un séisme en un lieu donné."
+    },
+    {
+      "terme": "Asthénosphère",
+      "definition": "Partie du manteau supérieur caractérisée par une plasticité et une viscosité élevées."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "2ème Partie : SCIENCES DE LA TERRE",
+  "resume_court": "Étude des séismes, de leur enregistrement par sismographe et de leur apport dans la compréhension de la structure interne du globe."
+}

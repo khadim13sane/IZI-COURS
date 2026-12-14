@@ -1,0 +1,263 @@
+{
+  "id": "6eme-svt-06-deplacement-chez-les-animaux-adaptation-aux-deplacements-en-",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Déplacement chez les animaux : Adaptation aux déplacements en milieu terrestre, aérien et aquatique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier pour chaque type de milieu les modes de déplacements à partir d'observation du réel ou de documents.",
+    "Décrire pour chaque milieu un mode de déplacement, à partir d'observation du réel ou de documents.",
+    "Décrire l'organisation du membre locomoteur pour chaque mode de déplacement.",
+    "Réaliser un schéma fonctionnel du membre locomoteur.",
+    "Relier l'organisation des organes locomoteurs et le mode de déplacement des animaux.",
+    "Déduire le type d'adaptation de l'organisation de l'appareil locomoteur.",
+    "Comparer les membres et la forme des animaux ayant des modes de déplacement différents pour ressortir le type d'adaptation."
+  ],
+  "prerequis": [
+    "Observation de l'environnement proche (faune terrestre, aérienne et aquatique).",
+    "Notion de diversité du vivant.",
+    "Premières notions sur les organes des sens et la motricité."
+  ],
+  "sections": [
+    {
+      "titre": "1. Adaptation aux déplacements en milieu terrestre",
+      "explication_complete": [
+        "Le milieu terrestre présente des caractéristiques physiques particulières : la gravité y est exercée pleinement et les animaux doivent trouver des appuis solides sur le sol pour se mouvoir. Les principaux modes de déplacement observés dans ce milieu sont la marche, la course, le saut et la reptation.",
+        "Chez les animaux coureurs ou sauteurs, comme le lapin, la grenouille ou le cheval, les membres postérieurs sont particulièrement développés et dotés d'une musculature puissante permettant la propulsion. On distingue ainsi des phases clés lors du saut : la détente, la suspension, puis la réception qui amortit le choc grâce aux membres antérieurs et postérieurs.",
+        "La morphologie des membres s'accorde rigoureusement avec la nature du sol et la vitesse recherchée. Par exemple, la structure osseuse et musculaire du membre postérieur du lapin ou du criquet montre une organisation en levier favorisant une détente fulgurante."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Modes de déplacement terrestre",
+          "contenu": "La marche et la course impliquent des appuis continus ou alternés sur le sol, tandis que le saut combine une phase d'impulsion, une phase aérienne (suspension) et une phase de réception.",
+          "conclusion": "L'appareil locomoteur est directement adapté au type de support et à la vitesse."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une séquence de saut",
+          "contenu": "Pour ordonner les phases d'un saut à partir de documents iconographiques, il faut repérer la position des membres par rapport au sol : l'impulsion correspond à la flexion maximale des pattes arrière sur le sol, la suspension montre le corps dans les airs sans aucun contact, et la réception montre le premier contact des pattes avant ou de toutes les pattes avec le sol."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Adaptation aux déplacements en milieu aérien",
+      "explication_complete": [
+        "Le milieu aérien est caractérisé par la faible densité de l'air, ce qui impose aux animaux volants (oiseaux, chauves-souris, insectes) de développer des structures morphologiques capables de les porter et de les propulser.",
+        "La forme aérodynamique du corps et la présence d'ailes (qui sont des membres antérieurs modifiés chez les vertébrés ou des expansions cutanées chez les insectes) sont des critères fondamentaux. L'envol, le vol battu ou plané, et l'atterrissage constituent les différentes phases de la locomotion aérienne.",
+        "L'efficacité du vol dépend de paramètres précis tels que la surface des ailes, la masse corporelle et la fréquence des battements d'ailes. Un insecte lourd ou doté d'une surface alaire spécifique présente une vitesse et un nombre de battements adaptés pour vaincre la pesanteur."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre organes du vol",
+          "contenu": "Ne pas confondre l'aile d'un oiseau (membre antérieur transformé avec des plumes), l'patagium de la chauves-souris (membrane de peau tendue entre les doigts) et l'aile d'un insecte (expansion cutanée rigide). Malgré leurs structures anatomiques différentes, elles remplissent toutes la même fonction de vol."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparaison de la vitesse de vol chez les insectes",
+          "contenu": "L'Aeschne (une libellule) possède une vitesse de vol élevée (30 km/h) pour une masse de 540 mg et 25 battements par seconde, tandis que le papillon de l'oranger vole à 10 km/h avec 10 battements par seconde. La puissance musculaire et la morphologie alaire expliquent ces performances variées."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Adaptation aux déplacements en milieu aquatique et convergence évolutive",
+      "explication_complete": [
+        "Le milieu aquatique offre une poussée d'Archimède qui facilite la flottaison, mais l'eau présente une résistance importante à l'avancement. Pour se déplacer efficacement dans l'eau (nage), les animaux aquatiques ou amphibies présentent un corps hydrodynamique, fusiforme, qui réduit les frottements.",
+        "Les organes locomoteurs spécialisés sont les nageoires chez les poissons, ou les pattes palmées chez les canards et les grenouilles. Ces surfaces d'appui élargies augmentent la poussée dans l'eau.",
+        "Le phénomène d'adaptation convergente se manifeste lorsque des animaux appartenant à des groupes zoologiques très différents développent des structures morphologiques similaires (comme des formes fusiformes ou des membranes interdigitales) parce qu'ils vivent dans le même milieu et partagent le même mode de déplacement."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'hydrodynamisme",
+          "contenu": "Le corps hydrodynamique est effilé à l'avant et à l'arrière, ce qui permet de fendre l'eau facilement et de limiter les turbulences.",
+          "conclusion": "C'est une caractéristique commune à la grande majorité des animaux nageurs."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Caractériser l'adaptation convergente",
+          "contenu": "Pour identifier une adaptation convergente, il faut comparer des espèces éloignées (par exemple un oiseau comme le canard et un amphibien comme la grenouille) et observer qu'ils possèdent des organes analogues (pattes palmées) pour répondre à une même contrainte du milieu aquatique."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaissance des modes de déplacement terrestre",
+      "enonce": "Associe chaque animal de la liste suivante à son mode de déplacement principal en milieu terrestre : Crocodile, Kangourou, Vache, Serpent, Grenouille.",
+      "corrige_etapes": [
+        "1. Le crocodile se déplace principalement en rampant sur le sol.",
+        "2. Le kangourou se déplace par le saut grâce à ses puissants membres postérieurs.",
+        "3. La vache se déplace par la marche et la course.",
+        "4. Le serpent se déplace par la reptation.",
+        "5. La grenouille se déplace principalement par le saut sur terre."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les phases du saut de la grenouille",
+      "enonce": "Décris les différentes étapes du saut d'une grenouille et explique le rôle des membres postérieurs.",
+      "corrige_etapes": [
+        "Étape 1 : La phase de préparation ou flexion, où les membres postérieurs sont repliés en Z sous le corps.",
+        "Étape 2 : La phase d'impulsion ou de poussée, caractérisée par la détente brusque et puissante des membres postérieurs qui propulsent le corps vers l'avant et le haut.",
+        "Étape 3 : La phase de suspension, où le corps se trouve entièrement dans les airs sans contact avec le sol.",
+        "Étape 4 : La phase de réception, assurée par les membres antérieurs et postérieurs qui amortissent le choc."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma séquentiel montrant une grenouille en position de repos/flexion, puis en extension maximale lors du saut, en phase aérienne et enfin à la réception."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comparaison de la musculature des sauteurs",
+      "enonce": "Compare la forme et la musculature des membres postérieurs du lapin, de la grenouille et du criquet. Que peut-on en conclure ?",
+      "corrige_etapes": [
+        "1. Observation : Chez ces trois animaux, le membre postérieur est nettement plus long que le membre antérieur et présente une organisation segmentée (cuisse, jambe, pied/partie distale) avec des muscles volumineux et puissants fixés sur les os.",
+        "2. Conclusion : Cette organisation anatomique similaire, retrouvée chez des espèces phylogénétiquement éloignées mais partageant le même mode de locomotion (le saut), illustre une adaptation remarquable de l'appareil locomoteur à la fonction de propulsion."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif montrant les pattes postérieures d'un lapin, d'une grenouille et d'un criquet avec leurs masses musculaires et leurs segments osseux."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyse des paramètres du vol chez les insectes",
+      "enonce": "À l'aide des notions sur le vol, explique pourquoi un insecte lourd comme l'Aeschne peut voler plus vite qu'un papillon malgré une surface alaire plus petite.",
+      "corrige_etapes": [
+        "1. Analyse des données : L'Aeschne a une vitesse de 30 km/h pour 25 battements d'ailes par seconde, tandis que le papillon de l'oranger a une vitesse de 10 km/h pour 10 battements par seconde.",
+        "2. Explication : La vitesse de vol ne dépend pas uniquement de la surface des ailes, mais surtout de la puissance de la musculature thoracique et de la fréquence des battements d'ailes. Une fréquence de battement élevée permet à l'Aeschne de générer une poussée et une vitesse supérieures."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Étude de l'adaptation convergente en milieu aquatique",
+      "enonce": "Le canard et la grenouille se déplacent tous deux dans l'eau grâce à des pattes palmées, alors que l'un est un oiseau et l'autre un amphibien. Explique ce phénomène biologique.",
+      "corrige_etapes": [
+        "1. Identification du milieu et du mode de déplacement : Le canard et la grenouille évoluent en milieu aquatique et pratiquent la nage.",
+        "2. Analyse des caractères morphologiques visibles : Les deux animaux possèdent des membranes interdigitales (palmes) qui augmentent la surface d'appui dans l'eau.",
+        "3. Conclusion sur l'adaptation convergente : Bien qu'appartenant à des groupes zoologiques différents, ces animaux ont développé des structures analogues (les palmes) en réponse aux contraintes physiques identiques du milieu aquatique. C'est le phénomène d'adaptation convergente."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif d'une patte de canard et d'une patte de grenouille mettant en évidence les membranes interdigitales."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principal mode de déplacement d'un serpent en milieu terrestre ?",
+      "options": [
+        "La marche",
+        "Le saut",
+        "La reptation",
+        "Le vol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le serpent se déplace en rampant sur le sol, ce qui correspond au mode de déplacement appelé reptation."
+    },
+    {
+      "question": "Comment qualifie-t-on la forme du corps d'un poisson favorisant son déplacement dans l'eau ?",
+      "options": [
+        "Hydrodynamique",
+        "Aérodynamique",
+        "Sphérique",
+        "Aplatita"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le corps des animaux aquatiques nageurs est hydrodynamique pour réduire la résistance de l'eau."
+    },
+    {
+      "question": "Quelle est la structure anatomique qui caractérise l'adaptation au vol chez les oiseaux ?",
+      "options": [
+        "Des nageoires",
+        "Des ailes munies de plumes",
+        "Des pattes palmées",
+        "Une carapace"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les oiseaux possèdent des membres antérieurs transformés en ailes et recouverts de plumes adaptés au vol."
+    },
+    {
+      "question": "Qu'appelle-t-on adaptation convergente ?",
+      "options": [
+        "Le fait que des animaux différents vivent dans le même milieu sans se déplacer",
+        "Le développement de structures similaires chez des espèces différentes pour un même mode de déplacement",
+        "La perte des membres chez les animaux terrestres",
+        "Le passage du milieu aquatique au milieu aérien en un jour"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'adaptation convergente désigne l'acquisition de caractères morphologiques analogues par des espèces différentes soumises aux mêmes contraintes environnementales."
+    },
+    {
+      "question": "Quelles sont les trois phases successives d'un saut chez un animal comme la grenouille ?",
+      "options": [
+        "Marche, course, vol",
+        "Flexion, impulsion, suspension et réception",
+        "Immersion, flottaison, plongeon",
+        "Reptation, appui, chute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le saut comprend la préparation (flexion), l'impulsion (poussée), la suspension (phase aérienne) et la réception."
+    },
+    {
+      "question": "Quel organe assure la surface d'appui pour la nage chez le canard ?",
+      "options": [
+        "La queue",
+        "Les palmes (membranes interdigitales)",
+        "Les antennes",
+        "Le bec"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canard possède des pattes palmées dont les membranes interdigitales agissent comme des pales dans l'eau."
+    }
+  ],
+  "fiche_memo": [
+    "Les animaux se déplacent dans des milieux variés (terrestre, aérien, aquatique) grâce à des organes locomoteurs adaptés.",
+    "En milieu terrestre, les modes de déplacement incluent la marche, la course, le saut et la reptation.",
+    "Le saut repose sur des membres postérieurs puissants et se déroule en plusieurs phases : flexion, impulsion, suspension et réception.",
+    "Le milieu aérien exige un corps aérodynamique et des ailes pour vaincre la pesanteur et assurer la sustentation.",
+    "En milieu aquatique, les animaux présentent un corps hydrodynamique et des organes propulseurs comme les nageoires ou les palmes.",
+    "L'adaptation convergente se produit lorsque des espèces différentes développent des structures semblables pour répondre aux mêmes exigences de déplacement dans un même milieu."
+  ],
+  "lexique": [
+    {
+      "terme": "Aérodynamique",
+      "definition": "Qualifie la forme d'un corps qui offre le moins de résistance possible au déplacement dans l'air."
+    },
+    {
+      "terme": "Hydrodynamique",
+      "definition": "Qualifie la forme effilée d'un corps qui réduit les frottements et facilite le déplacement dans l'eau."
+    },
+    {
+      "terme": "Adaptation convergente",
+      "definition": "Phénomène évolutif par lequel des espèces éloignées acquièrent des structures morphologiques similaires en raison d'un mode de vie ou d'un milieu identique."
+    },
+    {
+      "terme": "Reptation",
+      "definition": "Mode de déplacement terrestre caractérisé par le ramper du corps directement sur le sol, sans l'aide de membres développés."
+    },
+    {
+      "terme": "Membrane interdigitale",
+      "definition": "Repli de peau tendu entre les doigts, formant une palme utile pour la nage."
+    },
+    {
+      "terme": "Suspension",
+      "definition": "Phase d'un mouvement (comme le saut ou le vol) durant laquelle le corps n'est en contact avec aucun support."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des modes de déplacement des animaux en milieu terrestre, aérien et aquatique, et mise en évidence des adaptations morphologiques et de la convergence évolutive."
+}

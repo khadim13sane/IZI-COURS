@@ -1,0 +1,186 @@
+{
+  "id": "4eme-svt-12-la-formation-des-roches-magmatiques",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 12,
+  "titre_chapitre": "La formation des roches magmatiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Observer à l'oeil nu et à la loupe des échantillons ou des photos de roches volcaniques et de roches plutoniques pour décrire leur structure",
+    "Observer au microscope optique des lames minces ou des microphotographies pour décrire leur texture",
+    "Représenter par des dessins les principales textures observées",
+    "Mettre en relation les résultats de l'expérience du soufre fondu avec les résultats d'observation pour expliquer la formation du verre, des microlites et des phénocristaux",
+    "Exploiter des résultats d'expériences relatives au refroidissement du magma pour expliquer la texture des roches volcaniques et plutoniques"
+  ],
+  "prerequis": [
+    "Notions de volcanisme et de remontée du magma",
+    "Existence de différents types de roches dans la lithosphère",
+    "Utilisation basique de la loupe et du microscope"
+  ],
+  "sections": [
+    {
+      "titre": "1. Diversité et observation des roches magmatiques",
+      "explication_complete": [
+        "Les roches magmatiques constituent une part importante de la croûte terrestre. Elles proviennent toutes de la solidification d'un magma, qui est un mélange de silicates en fusion, riche en gaz dissous. Selon les conditions de température et de pression dans lesquelles ce magma se refroidit, il donne naissance à deux grandes catégories de roches : les roches volcaniques (ou extrusives) et les roches plutoniques (ou intrusives).",
+        "L'observation macroscopique à l'œil nu ou à la loupe permet de mettre en évidence des différences morphologiques fondamentales. Le granite, par exemple, présente des minéraux jointifs de grande taille que l'on peut identifier facilement comme le quartz, le feldspath et le mica. En revanche, le basalte montre une pâte sombre et homogène dans laquelle de rares cristaux peuvent parfois être distingués. Ces observations macroscopiques trouvent leur explication dans l'analyse microscopique des lames minces géologiques.",
+        "L'examen au microscope optique polarisant révèle la disposition spatiale des minéraux, que l'on appelle la texture de la roche. Une roche plutonique comme le granite possède une texture grenue : tous les minéraux sont entièrement cristallisés et visibles. Une roche volcanique comme le basalte présente une texture microlitique, caractérisée par des petits cristaux allongés (les microlites) et éventuellement des cristaux plus grands (les phénocristaux) baignant dans une pâte amorphe ou vitreuse non cristallisée."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'une roche magmatique",
+          "contenu": "Une roche magmatique résulte du refroidissement et de la solidification d'un magma. Selon la vitesse de refroidissement, la texture varie : grenue (lent, en profondeur) ou microlitique/vitreuse (rapide, en surface)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment observer une roche magmatique",
+          "contenu": "Pour étudier une roche magmatique, on commence par l'observation à l'œil nu et à la loupe pour identifier la structure globale. On complète ensuite par l'observation d'une lame mince au microscope optique pour déterminer la texture exacte (présence ou non de verre, taille des cristaux)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Refroidissement du magma et formation des textures",
+      "explication_complete": [
+        "La vitesse de refroidissement du magma est le facteur déterminant qui explique la diversité des textures des roches magmatiques. Lorsque le magma reste bloqué en profondeur dans la lithosphère, les pertes de chaleur se font de manière extrêmement lente. Cette lenteur permet aux ions et aux atomes de s'agencer méthodiquement pour former de grands cristaux visibles à l'œil nu : c'est la genèse des roches plutoniques à texture grenue.",
+        "À l'inverse, lors d'une éruption volcanique, le magma subit un choc thermique brutal au contact de l'atmosphère ou de l'eau. Le refroidissement est si rapide que les atomes n'ont pas le temps matériel de s'organiser en réseaux cristallins réguliers. Il se forme alors du verre volcanique amorphe ou des microlites dispersés. Les expériences menées avec des corps purs fondus, comme le soufre, permettent de modéliser ce phénomène en laboratoire.",
+        "Le soufre fondu chauffé puis refroidi lentement donne de beaux cristaux aciculaires, simulant le comportement d'un magma plutonique. En revanche, un refroidissement brusque du soufre fondu par trempe dans l'eau froide conduit à la formation d'une masse vitreuse amorphe. Cette analogie expérimentale valide l'hypothèse selon laquelle la texture est directement liée à l'histoire thermique de la roche."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique d'examen",
+          "contenu": "Il ne faut jamais confondre la nature chimique globale d'une roche et sa texture. Par exemple, un granite et une rhyolite peuvent avoir une composition chimique très proche, mais leur texture diffère totalement en raison de la vitesse de refroidissement du magma d'origine."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse de la granodiorite de Saint Martin",
+          "contenu": "Une granodiorite provient d'un magma qui n'a pas atteint la surface. Resté en profondeur, il s'est refroidi lentement, ce qui a permis la formation d'une roche plutonique. C'est l'érosion ultérieure des terrains sus-jacents qui l'a mise à l'air libre."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition de termes clés",
+      "enonce": "Définis les mots ou expressions suivants : a- Roche grenue, b- Quartz, c- Altération, d- Arène granitique.",
+      "corrige_etapes": [
+        "a- Roche grenue : Roche magmatique entièrement cristallisée, dont tous les minéraux sont visibles à l'œil nu, témoignant d'un refroidissement lent en profondeur.",
+        "b- Quartz : Minéral inaltérable, dur, de formule chimique $SiO_2$, entrant dans la composition du granite.",
+        "c- Altération : Ensemble des processus physiques et chimiques qui modifient les roches exposées aux agents atmosphériques.",
+        "d- Arène granitique : Meuble sableux résultant de la désagrégation sur place d'un granite altéré."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Précision du vocabulaire géologique",
+      "enonce": "Pourquoi dit-on que 1- le granite est une roche magmatique, 2- le granite est une roche plutonique ? Laquelle de ces deux affirmations est la plus précise ? Justifie ta réponse.",
+      "corrige_etapes": [
+        "1- Le granite est une roche magmatique car il provient de la solidification d'un magma en fusion.",
+        "2- Il est qualifié de plutonique car le magma a cristallisé lentement en profondeur dans la croûte terrestre.",
+        "L'affirmation la plus précise est la seconde (roche plutonique), car elle apporte une information supplémentaire cruciale sur le lieu et les conditions de mise en place du magma."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Vrai ou Faux sur l'altération du granite",
+      "enonce": "Recopie les affirmations et mets V si exactes, F si fausses. Corrige les fausses : 1- L'altération du granite fournit des matériaux qui restent définitivement sur place. 2- Par altération, les minéraux du granite donnent tous naissance à des minéraux nouveaux. 3- Par altération, les feldspaths et micas donnent naissance à des argiles. 4- Le quartz est inaltérable.",
+      "corrige_etapes": [
+        "1- Faux. Les matériaux issus de l'altération peuvent être érodés et transportés par les eaux de ruissellement.",
+        "2- Faux. Certains minéraux comme le quartz restent inchangés et ne forment pas de nouveaux minéraux.",
+        "3- Vrai. Les feldspaths et les micas s'altèrent pour donner des minéraux argileux et des ions dissous.",
+        "4- Vrai. Le quartz résiste remarquablement bien à l'altération chimique et physique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Origine et mise en place d'une granodiorite",
+      "enonce": "À partir du texte suivant, relève les éléments indiquant que la granodiorite est une roche plutonique et indique ses conditions de formation : 'Le magma à l'origine de la granodiorite n'a pas été rejeté lors d'éruptions. Venu des zones profondes, il est resté en profondeur et s'est refroidi lentement sans atteindre la surface...'",
+      "corrige_etapes": [
+        "1- Éléments du texte indiquant le caractère plutonique : absence d'éruption volcanique, le magma est resté en profondeur, absence d'atteinte de la surface.",
+        "2- Conditions de formation : montée d'un magma depuis des zones profondes, immobilisation en profondeur dans la croûte, refroidissement lent et mise à l'air libre ultérieure par l'érosion."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la texture caractéristique d'une roche plutonique comme le granite ?",
+      "options": [
+        "Texture vitreuse",
+        "Texture microlitique",
+        "Texture grenue",
+        "Texture amorphe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les roches plutoniques se forment en profondeur par un refroidissement lent, ce qui donne une texture entièrement cristallisée appelée texture grenue."
+    },
+    {
+      "question": "Quel minéral du granite est particulièrement résistant et inaltérable ?",
+      "options": [
+        "Le feldspath",
+        "Le mica",
+        "Le quartz",
+        "L'argile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le quartz est un minéral très stable chimiquement et mécaniquement, ce qui le rend inaltérable lors de la dégradation du granite."
+    },
+    {
+      "question": "Qu'est-ce qu'un microlite dans une roche volcanique ?",
+      "options": [
+        "Un très grand cristal visible à l'œil nu",
+        "Un petit cristal allongé formé lors d'un refroidissement rapide",
+        "Une bulle de gaz emprisonnée dans la lave",
+        "Un résidu organique fossilisé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les microlites sont de petits cristaux de forme allongée qui témoignent d'un début de cristallisation lors de la phase de refroidissement rapide du magma."
+    }
+  ],
+  "fiche_memo": [
+    "Une roche magmatique provient de la solidification d'un magma en fusion.",
+    "Les roches plutoniques (ex: granite) ont une texture grenue due à un refroidissement lent en profondeur.",
+    "Les roches volcaniques (ex: basalte) ont une texture microlitique ou vitreuse due à un refroidissement rapide en surface.",
+    "L'expérience du soufre fondu permet de comprendre l'influence de la vitesse de refroidissement sur la taille des cristaux.",
+    "Le quartz est un minéral inaltérable du granite, tandis que les feldspaths se transforment en argiles.",
+    "L'érosion permet de dégager les roches plutoniques formées en profondeur pour les amener à l'affleurement."
+  ],
+  "lexique": [
+    {
+      "terme": "Magma",
+      "definition": "Masse minérale en fusion riche en gaz dissous, située en profondeur dans la Terre."
+    },
+    {
+      "terme": "Roche plutonique",
+      "definition": "Roche magmatique formée en profondeur par un refroidissement lent, caractérisée par une texture grenue."
+    },
+    {
+      "terme": "Roche volcanique",
+      "definition": "Roche magmatique formée en surface ou sub-surface par un refroidissement rapide, caractérisée par une texture microlitique ou vitreuse."
+    },
+    {
+      "terme": "Texture",
+      "definition": "Disposition spatiale et taille des minéraux qui constituent une roche."
+    },
+    {
+      "terme": "Arène granitique",
+      "definition": "Matériau sableux meuble formé par la désagrégation sur place d'un granite altéré."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "2ème Partie SCIENCES DE LA TERRE",
+  "resume_court": "Étude de la formation des roches magmatiques, distinction entre roches plutoniques et volcaniques selon la vitesse de refroidissement du magma."
+}

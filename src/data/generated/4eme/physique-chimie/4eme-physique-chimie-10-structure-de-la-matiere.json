@@ -1,0 +1,271 @@
+{
+  "id": "4eme-physique-chimie-10-structure-de-la-matiere",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "STRUCTURE DE LA MATIERE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Citer les entités chimiques constituant la matière (atomes, molécules, ions simples : ions positifs et ions négatifs)",
+    "Donner l'ordre de grandeur des dimensions et masses des atomes et des molécules",
+    "Mettre en évidence quelques éléments chimiques",
+    "Donner la notation chimique (éléments, corps purs, ions)",
+    "Utiliser une formule chimique",
+    "Distinguer un corps pur simple d'un corps pur composé",
+    "Utiliser des modèles moléculaires"
+  ],
+  "prerequis": [
+    "Notion de matière et d'états de la matière",
+    "Mélanges et corps purs étudiés en classe de 5ème",
+    "Utilisation des masses et des volumes"
+  ],
+  "sections": [
+    {
+      "titre": "1. Constitution de l'atome et de la matière",
+      "explication_complete": [
+        "La matière qui nous entoure à l'état solide, liquide ou gazeux est constituée d'entités microscopiques invisibles à l'œil nu : les atomes, les molécules et les ions. L'atome, brique élémentaire de la chimie, possède une structure interne remarquable mise en évidence par les expériences de physique au début du XXe siècle, notamment par le physicien Ernest Rutherford.",
+        "Un atome est formé d'un noyau central autour duquel gravitent des électrons. Le noyau, situé au centre géométrique, concentre la quasi-totalité de la masse de l'atome et porte une charge électrique positive. Autour de ce noyau se trouvent des électrons, particules extrêmement légères portant chacune une charge électrique négative.",
+        "Globalement, l'atome est électriquement neutre : la charge positive totale portée par le noyau est exactement compensée par la charge négative totale de l'ensemble des électrons. Par conséquent, le nombre de charges positives du noyau est égal au nombre d'électrons en mouvement dans l'atome."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Neutralité électrique de l'atome",
+          "contenu": "Un atome isolé possède toujours autant de charges positives dans son noyau que d'électrons autour. Il est donc électriquement neutre."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre atome et ion",
+          "contenu": "Ne pas confondre un atome neutre et un ion. Un ion est un atome (ou un groupe d'atomes) qui a gagné ou perdu un ou plusieurs électrons, le rendant ainsi chargé électriquement."
+        }
+      ],
+      "formules": [
+        "\\text{Charge totale} = 0"
+      ]
+    },
+    {
+      "titre": "2. Dimensions, masse et structure alvéolaire de l'atome",
+      "explication_complete": [
+        "L'échelle microscopique de l'atome se caractérise par des dimensions extrêmement réduites. Le diamètre d'un atome est de l'ordre du dixième de nanomètre, soit environ $10^{-10} \\text{ m}$. C'est l'ordre de grandeur de la taille atomique usuelle.",
+        "Une caractéristique fondamentale de l'atome réside dans son immense proportion de vide. En effet, le noyau de l'atome est environ $100\\,000$ fois plus petit que l'atome lui-même. Si l'on comparait l'atome à un stade de football, le noyau ne serait qu'une bille placée au centre du terrain.",
+        "En raison de cette structure, on retient que l'atome a une structure lacunaire (constituée majoritairement de vide) et que sa masse est quasi-totalement concentrée dans son noyau, les électrons ayant des masses unitaires infiniment plus faibles."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul du rapport de dimensions",
+          "contenu": "Pour comparer le rayon de l'atome à celui du noyau, on effectue le rapport : $R_{\\text{atome}} / R_{\\text{noyau}} \\approx 10^5$. Le vide représente ainsi plus de $99,\\!99\\%$ du volume atomique."
+        }
+      ],
+      "formules": [
+        "d_{\\text{atome}} \\approx 10^{-10} \\text{ m}",
+        "R_{\\text{atome}} \\approx 10^5 \\times R_{\\text{noyau}}"
+      ]
+    },
+    {
+      "titre": "3. Éléments chimiques, symboles et formules chimiques",
+      "explication_complete": [
+        "Un élément chimique est caractérisé par son noyau et regroupe tous les atomes possédant le même nombre de charges positives. Chaque élément chimique est désigné par un symbole chimique normalisé, constitué d'une lettre majuscule seule (comme C pour le carbone, O pour l'oxygène, H pour l'hydrogène) ou d'une majuscule suivie d'une minuscule (comme Cl pour le chlore, Na pour le sodium, Ca pour le calcium).",
+        "Les corps purs se distinguent en deux grandes catégories : les corps purs simples, constitués d'atomes d'un seul et unique élément (par exemple le dioxygène $O_2$ ou le fer $Fe$), et les corps purs composés, constitués d'atomes d'éléments différents liés entre eux (par exemple l'eau $H_2O$ ou le dioxyde de carbone $CO_2$).",
+        "La formule chimique d'une molécule indique précisément la nature et le nombre de chaque type d'atome composant cette entité. L'atomicité d'une molécule correspond au nombre total d'atomes qui la constituent."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Écriture des symboles chimiques",
+          "contenu": "Le symbole chimique commence toujours par une lettre majuscule, éventuellement complétée par une lettre minuscule."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Lecture d'une formule chimique",
+          "contenu": "La formule du saccharose (sucre) est $C_{12}H_{22}O_{11}$. Elle indique que la molécule contient 12 atomes de carbone, 22 atomes d'hydrogène et 11 atomes d'oxygène."
+        }
+      ],
+      "formules": [
+        "C_{12}H_{22}O_{11}",
+        "H_2O",
+        "CO_2"
+      ]
+    },
+    {
+      "titre": "4. Les ions et la formule statistique",
+      "explication_complete": [
+        "Un ion est une entité chimique monoatomique ou polyatomique portant une charge électrique non nulle. Lorsqu'un atome perd un ou plusieurs électrons, il devient un ion positif ou cation (par exemple l'ion sodium $Na^+$, l'ion cuivre $Cu^{2+}$, l'ion fer III $Fe^{3+}$). S'il gagne des électrons, il devient un ion négatif ou anion (par exemple l'ion chlorure $Cl^-$, l'ion sulfate $SO_4^{2-}$, l'ion hydroxyde $HO^-$).",
+        "Les composés ioniques sont des assemblages neutres électriquement d'anions et de cations. Leur formule statistique traduit cette neutralité globale en ajustant les proportions stœchiométriques des ions."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Neutralité d'un composé ionique",
+          "contenu": "Dans un composé ionique solide, la somme totale des charges positives des cations équilibre exactement la somme totale des charges négatives des anions."
+        }
+      ],
+      "formules": [
+        "Na^+ + Cl^- \\rightarrow NaCl",
+        "Ca^{2+} + SO_4^{2-} \\rightarrow CaSO_4"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Maîtrise du vocabulaire de base",
+      "enonce": "Recopie et complète les phrases suivantes avec les termes adaptés : noyau, électrons, neutre, ion, simple, composé, $10^{-10} \\text{ m}$. Un atome possède un noyau central chargé ..... et des électrons chargés ..... . La charge des ..... compense celle du ..... ; l'atome est donc électriquement ..... . Un ..... est un atome qui a gagné ou perdu un ou plusieurs électrons.",
+      "corrige_etapes": [
+        "1. Identifier les termes appropriés pour chaque espace vide en respectant les définitions du cours.",
+        "2. Compléter : Un atome possède un noyau central chargé positivement et des électrons chargés négativement.",
+        "3. La charge des électrons compense celle du noyau ; l'atome est donc électriquement neutre.",
+        "4. Un ion est un atome qui a gagné ou perdu un ou plusieurs électrons."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Symboles et noms des éléments chimiques",
+      "enonce": "Associe chaque symbole chimique à son nom correct parmi les éléments suivants : Mg, Cl, Al, Ne, Ca, P. Donnez ensuite le symbole des éléments : oxygène, hydrogène, azote, sodium, soufre, potassium.",
+      "corrige_etapes": [
+        "1. Mg correspond au Magnésium, Cl au Chlore, Al à l'Aluminium, Ne au Néon, Ca au Calcium, P au Phosphore.",
+        "2. Oxygène : O, Hydrogène : H, Azote : N, Sodium : Na, Soufre : S, Potassium : K."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Calcul de dimensions et ordre de grandeur",
+      "enonce": "Le diamètre d'un atome d'or est d'environ $0{,}144 \\text{ nm}$. Quel nombre minimal d'atomes d'or pourrait-on placer côte à côte pour obtenir une longueur totale de $40 \\text{ cm}$ ?",
+      "corrige_etapes": [
+        "1. Convertir la longueur totale en nanomètres : $40 \\text{ cm} = 0{,}4 \\text{ m} = 0{,}4 \\times 10^9 \\text{ nm} = 4 \\times 10^8 \\text{ nm}$.",
+        "2. Diviser la longueur totale par le diamètre d'un atome : $N = \\frac{4 \\times 10^8}{0{,}144}$.",
+        "3. Calculer la valeur numérique : $N \\approx 2{,}78 \\times 10^9$ atomes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Masse et concentration de la masse dans le noyau",
+      "enonce": "La masse d'un noyau d'atome de cuivre est de $1{,}05 \\times 10^{-25} \\text{ kg}$ et celle de l'ensemble de ses électrons est de $2{,}64 \\times 10^{-29} \\text{ kg}$. Calcule le rapport $\\text{masse du noyau} / \\text{masse des électrons}$ et explique pourquoi la masse de l'atome est concentrée en son noyau.",
+      "corrige_etapes": [
+        "1. Poser le rapport des masses : $R = \\frac{1{,}05 \\times 10^{-25}}{2{,}64 \\times 10^{-29}}$.",
+        "2. Effectuer le calcul : $R \\approx 3977$ (soit près de $4000$).",
+        "3. Conclure : Le noyau est près de $4000$ fois plus lourd que l'ensemble des électrons, ce qui justifie que la masse de l'atome est quasi-exclusivement concentrée dans son noyau."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la charge électrique globale d'un atome à l'état isolé ?",
+      "options": [
+        "Positive",
+        "Négative",
+        "Neutre",
+        "Variable selon la température"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un atome possède autant de charges positives dans son noyau que d'électrons négatifs autour, il est donc électriquement neutre."
+    },
+    {
+      "question": "Quel est l'ordre de grandeur du diamètre d'un atome ?",
+      "options": [
+        "$10^{-15} \\text{ m}$",
+        "$10^{-10} \\text{ m}$",
+        "$10^{-3} \\text{ m}$",
+        "$1 \\text{ m}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le diamètre d'un atome est de l'ordre du dixième de nanomètre, soit $10^{-10} \\text{ m}$."
+    },
+    {
+      "question": "Qu'appelle-t-on un corps pur simple ?",
+      "options": [
+        "Un corps formé d'atomes d'éléments différents",
+        "Un corps formé d'atomes d'un seul élément",
+        "Un mélange homogène d'eau et de sel",
+        "Un ion polyatomique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un corps pur simple est constitué d'atomes ou de molécules identiques formés du même élément chimique."
+    },
+    {
+      "question": "Comment appelle-t-on un atome ayant perdu un ou plusieurs électrons ?",
+      "options": [
+        "Une molécule",
+        "Un anion",
+        "Un cation",
+        "Un isotope"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un atome ayant perdu des électrons porte un excès de charges positives, c'est un cation."
+    },
+    {
+      "question": "Où se trouve concentrée l'essentiel de la masse de l'atome ?",
+      "options": [
+        "Dans les électrons",
+        "Dans le noyau",
+        "Répartie uniformément",
+        "Dans le vide interatomique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le noyau concentre la quasi-totalité de la masse de l'atome."
+    },
+    {
+      "question": "Quelle est la formule chimique du dioxygène ?",
+      "options": [
+        "O",
+        "O2",
+        "O3",
+        "H2O"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dioxygène est constitué de molécules diatomiques de formule O2."
+    }
+  ],
+  "fiche_memo": [
+    "L'atome est constitué d'un noyau central positif et d'électrons négatifs en mouvement.",
+    "L'atome est électriquement neutre : nombre de protons = nombre d'électrons.",
+    "Le diamètre de l'atome est de l'ordre de $10^{-10} \\text{ m}$, et son noyau est $100\\,000$ fois plus petit.",
+    "L'atome possède une structure lacunaire (beaucoup de vide) et sa masse est concentrée dans son noyau.",
+    "Un corps pur simple est formé d'un seul type d'élément, tandis qu'un corps pur composé associe plusieurs éléments.",
+    "Un cation est un ion chargé positivement (perte d'électrons) et un anion est chargé négativement (gain d'électrons)."
+  ],
+  "lexique": [
+    {
+      "terme": "Atome",
+      "definition": "Plus petite entité constitutive de la matière pouvant se combiner chimiquement."
+    },
+    {
+      "terme": "Noyau",
+      "definition": "Centre de l'atome, chargé positivement, qui concentre l'essentiel de sa masse."
+    },
+    {
+      "terme": "Électron",
+      "definition": "Particule élémentaire légère portant une charge électrique négative."
+    },
+    {
+      "terme": "Ion",
+      "definition": "Atome ou groupe d'atomes ayant gagné ou perdu un ou plusieurs électrons."
+    },
+    {
+      "terme": "Corps pur simple",
+      "definition": "Substance constituée d'atomes d'un seul et même élément chimique."
+    },
+    {
+      "terme": "Corps pur composé",
+      "definition": "Substance constituée de molécules associant plusieurs éléments chimiques différents."
+    },
+    {
+      "terme": "Structure lacunaire",
+      "definition": "Caractéristique d'un espace contenant une proportion majeure de vide."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie CHIMIE",
+  "resume_court": "Étude de la structure microscopique de la matière, des atomes, des molécules, des ions et de la distinction entre corps purs simples et composés."
+}

@@ -1,0 +1,258 @@
+{
+  "id": "4eme-physique-chimie-05-introduction-a-l-electricite",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "INTRODUCTION A L’ELECTRICITE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les dipôles usuels d’un circuit électrique et connaître leurs symboles normalisés.",
+    "Comprendre la notion de circuit en série et de circuit en dérivation (ou dérivation).",
+    "Connaître et appliquer la loi des nœuds et la loi d’unicité des intensités.",
+    "Connaître et appliquer la loi d’additivité des tensions et la loi d’unicité des tensions."
+  ],
+  "prerequis": [
+    "Connaissance des éléments de base d’un circuit simple (générateur, lampe, fils de connexion).",
+    "Notion de conducteur et d’isolant."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les éléments d’un circuit électrique et symboles normalisés",
+      "explication_complete": [
+        "Un circuit électrique est un ensemble de dipôles reliés entre eux par des fils de connexion conducteurs, formant une boucle fermée reliée à un générateur. Un dipôle est un composant électrique possédant deux bornes.",
+        "Le générateur (pile, accumulateur, secteur) fournit l’énergie électrique au circuit. Les récepteurs (lampe, moteur, électrolyseur) convertissent cette énergie électrique en une autre forme d’énergie (lumineuse, mécanique, chimique). L’interrupteur permet d’ouvrir ou de fermer le circuit afin de commander le passage du courant.",
+        "Pour schématiser un circuit électrique de manière universelle, on utilise des symboles normalisés internationaux. Chaque dipôle est représenté par un tracé géométrique précis."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Sens conventionnel du courant",
+          "contenu": "Dans un circuit électrique, le courant électrique circule à l’extérieur du générateur de la borne positive (+) vers la borne négative (-). On le représente sur les schémas par une flèche placée sur les fils de connexion.",
+          "conclusion": "Le sens du courant va toujours du pôle positif vers le pôle négatif à l’extérieur des sources de tension."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode de schématisation",
+          "contenu": "Pour schématiser un circuit : 1) Utiliser une règle et tracer un rectangle aux coins arrondis ou droits. 2) Remplacer chaque composant réel par son symbole normalisé. 3) Ne jamais placer de dipôle sur les angles du rectangle. 4) Indiquer le sens du courant par une flèche claire.",
+          "conclusion": "Un schéma propre et normalisé est indispensable pour réussir les exercices de physique-chimie."
+        }
+      ],
+      "formules": [
+        "I = \\frac{Q}{t}"
+      ]
+    },
+    {
+      "titre": "2. Circuits en série et circuits en dérivation",
+      "explication_complete": [
+        "On distingue deux types principaux de montages dans les installations domestiques ou les laboratoires pédagogiques à Dakar et partout au Sénégal.",
+        "Un circuit en série est un montage dans lequel les dipôles sont branchés les uns à la suite des autres, formant une seule et unique boucle de courant. Si l’un des dipôles est défectueux ou ouvert (comme une lampe grillée ou un interrupteur ouvert), le courant ne circule plus dans l’ensemble du circuit.",
+        "Un circuit en dérivation (ou en parallèle) comporte plusieurs boucles de courant appelées branches. La branche principale contient le générateur, tandis que les branches dérivées contiennent les récepteurs. Si l’une des lampes grille dans une branche dérivée, les autres lampes continuent de briller normalement."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Panne dans un circuit",
+          "contenu": "Dans un montage en série, si une seule lampe est dévissée ou grillée, toutes les autres s'éteignent car le circuit est ouvert. À l'inverse, dans un montage en dérivation, l'indépendance des boucles permet aux autres appareils de fonctionner.",
+          "conclusion": "C'est la raison pour laquelle les appareils de la maison sont branchés en dérivation."
+        }
+      ],
+      "formules": [
+        "I_{\\text{principal}} = I_1 + I_2"
+      ]
+    },
+    {
+      "titre": "3. Intensité et tension électriques : Lois fondamentales",
+      "explication_complete": [
+        "L’intensité du courant électrique, notée $I$, correspond au débit de charge électrique qui traverse une section de conducteur par unité de temps. Elle se mesure à l’aide d’un ampèremètre branché obligatoirement en série dans le circuit. Son unité légale est l’ampère (A).",
+        "La tension électrique, notée $U$, représente la différence d’état électrique entre deux points d’un circuit. Elle se mesure à l’aide d’un voltmètre branché en dérivation aux bornes du dipôle étudié. Son unité légale est le volt (V).",
+        "Dans un circuit en série, l’intensité du courant est la même en tout point : c’est la loi d’unicité de l’intensité ($I = I_1 = I_2$). La tension aux bornes de l’ensemble des dipôles en série est égale à la somme des tensions aux bornes de chaque dipôle : c’est la loi d’additivité des tensions ($U = U_1 + U_2$).",
+        "Dans un circuit en dérivation, l’intensité du courant dans la branche principale est égale à la somme des intensités dans les branches dérivées : c’est la loi des nœuds ($I = I_1 + I_2$). La tension est identique aux bornes de tous les dipôles branchés en dérivation : c’est la loi d’unicité des tensions ($U = U_1 = U_2$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi des nœuds",
+          "contenu": "À tout nœud d'un circuit électrique, la somme des intensités des courants qui arrivent est égale à la somme des intensités des courants qui repartent.",
+          "conclusion": "\\sum I_{\\text{arrivantes}} = \\sum I_{\\text{repartantes}}"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul d'intensité dans un circuit dérivé",
+          "contenu": "Un générateur débite un courant principal d'intensité $I = 0{,}54\\text{ A}$. Si l'intensité traversant la première lampe vaut $I_1 = 0{,}32\\text{ A}$, quelle est l'intensité $I_2$ dans la seconde lampe ?",
+          "conclusion": "D'après la loi des nœuds : $I = I_1 + I_2$, donc $I_2 = I - I_1 = 0{,}54 - 0{,}32 = 0{,}22\\text{ A}$."
+        }
+      ],
+      "formules": [
+        "U = U_1 + U_2",
+        "I = I_1 + I_2"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaissance des symboles normalisés",
+      "enonce": "Donne les symboles normalisés des dipôles suivants : une pile, une lampe, un moteur, un interrupteur fermé, un fil de connexion et un électrolyseur.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier chaque dipôle cité dans l'énoncé.",
+        "Étape 2 : Tracer la représentation normalisée de la pile (deux traits parallèles inégaux, le plus long représentant la borne positive +).",
+        "Étape 3 : Tracer la lampe (un cercle contenant une croix), le moteur (un cercle contenant la lettre M), l'interrupteur fermé (un trait reliant deux bornes sans coupure), le fil de connexion (un segment de droite simple) et l'électrolyseur (un rectangle avec deux électrodes internes).",
+        "Étape 4 : Regrouper le tout dans un tableau comparatif clair."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Conversions d'unités d'intensité et de tension",
+      "enonce": "Effectue les conversions suivantes : a) $0{,}420\\text{ A} = \\dots\\text{ mA}$ ; b) $2{,}6\\text{ mA} = \\dots\\text{ A}$ ; c) $50\\text{ mV} = \\dots\\text{ V}$ ; d) $7{,}32\\text{ kV} = \\dots\\text{ V}$.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le tableau de conversion des unités (multiples et sous-multiples de l'ampère et du volt).",
+        "Étape 2 : Pour a) $0{,}420\\text{ A} = 0{,}420 \\times 1000 = 420\\text{ mA}$.",
+        "Étape 3 : Pour b) $2{,}6\\text{ mA} = 2{,}6 \\div 1000 = 0{,}0026\\text{ A}$ ($2{,}6 \\times 10^{-3}\\text{ A}$).",
+        "Étape 4 : Pour c) $50\\text{ mV} = 50 \\div 1000 = 0{,}05\\text{ V}$.",
+        "Étape 5 : Pour d) $7{,}32\\text{ kV} = 7{,}32 \\times 1000 = 7320\\text{ V}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Application de la loi des nœuds",
+      "enonce": "On considère un circuit en dérivation comportant un générateur et deux lampes $L_1$ et $L_2$. Le courant principal délivré par le générateur a pour intensité $I = 0{,}54\\text{ A}$. L'intensité traversant la lampe $L_1$ est $I_1 = 0{,}32\\text{ A}$. Indique le sens des courants et calcule l'intensité $I_2$ traversant la lampe $L_2$.",
+      "corrige_etapes": [
+        "Étape 1 : Schématiser le circuit en dérivation et positionner les flèches représentant le sens conventionnel du courant (de la borne + vers la borne -).",
+        "Étape 2 : Identifier le nœud de séparation et le nœud de regroupement des courants.",
+        "Étape 3 : Appliquer la loi des nœuds : $I = I_1 + I_2$.",
+        "Étape 4 : Isoler l'inconnue : $I_2 = I - I_1$.",
+        "Étape 5 : Effectuer l'application numérique : $I_2 = 0{,}54\\text{ A} - 0{,}32\\text{ A} = 0{,}22\\text{ A}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un circuit en dérivation avec un générateur, deux branches contenant les lampes L1 et L2, et des flèches indiquant les sens des courants I, I1 et I2."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Vérification de la loi d'additivité des tensions",
+      "enonce": "Dans un montage en série comprenant un générateur et deux lampes $L_1$ et $L_2$, un voltmètre mesurant la tension aux bornes du générateur indique $U = 6\\text{ V}$. Le voltmètre branché aux bornes de la lampe $L_1$ indique $U_1 = 2{,}5\\text{ V}$. Détermine la tension aux bornes de la lampe $L_2$.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la nature du montage : il s'agit d'un montage en série.",
+        "Étape 2 : Rappeler la loi régissant les tensions dans un circuit en série (loi d'additivité des tensions) : $U = U_1 + U_2$.",
+        "Étape 3 : Exprimer la tension recherchée $U_2$ : $U_2 = U - U_1$.",
+        "Étape 4 : Remplacer par les valeurs numériques de l'énoncé : $U_2 = 6\\text{ V} - 2{,}5\\text{ V}$.",
+        "Étape 5 : Calculer le résultat final : $U_2 = 3{,}5\\text{ V}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma en série comportant un générateur, deux lampes L1 et L2, et deux voltmètres V1 et V2 branchés respectivement aux bornes de L1 et du générateur."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le sens conventionnel du courant électrique à l'extérieur d'une pile ?",
+      "options": [
+        "De la borne négative vers la borne positive",
+        "De la borne positive vers la borne négative",
+        "Du pôle nord vers le pôle sud",
+        "Aléatoire dans le circuit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par convention, le courant électrique circule à l'extérieur du générateur de la borne positive (+) vers la borne négative (-)."
+    },
+    {
+      "question": "Comment se branche un ampèremètre dans un circuit électrique ?",
+      "options": [
+        "En dérivation aux bornes du dipôle",
+        "En série dans le circuit",
+        "Directement entre les bornes de la pile",
+        "N'importe où sans précaution"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ampèremètre mesure l'intensité du courant ; il doit obligatoirement être branché en série pour être traversé par tout le courant."
+    },
+    {
+      "question": "Que se passe-t-il dans un circuit en série si l'une des lampes grille ?",
+      "options": [
+        "Rien ne change pour les autres lampes",
+        "Toutes les autres lampes s'éteignent",
+        "L'intensité du courant augmente",
+        "La tension du générateur s'annule"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un circuit en série, le circuit est ouvert si un composant est défectueux, ce qui empêche le courant de circuler partout."
+    },
+    {
+      "question": "Quelle loi s'applique aux intensités dans un circuit en dérivation ?",
+      "options": [
+        "Loi d'unicité de l'intensité",
+        "Loi des nœuds",
+        "Loi d'additivité des tensions",
+        "Loi d'Ohm"
+      ],
+      "correctIndex": 1,
+      "explanation": "La loi des nœuds stipule que l'intensité dans la branche principale est égale à la somme des intensités dans les branches dérivées."
+    },
+    {
+      "question": "Quelle est l'unité légale de la tension électrique dans le Système International ?",
+      "options": [
+        "L'ampère (A)",
+        "Le volt (V)",
+        "L'ohm (\\Omega)",
+        "Le watt (W)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tension électrique se mesure en volts (V) en hommage au physicien Alessandro Volta."
+    },
+    {
+      "question": "Comment se branche un voltmètre pour mesurer la tension aux bornes d'un dipôle ?",
+      "options": [
+        "En série",
+        "En dérivation (parallèle)",
+        "En série avec l'interrupteur",
+        "Directement sur les fils nus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le voltmètre se branche toujours en dérivation aux bornes du dipôle dont on souhaite mesurer la tension."
+    }
+  ],
+  "fiche_memo": [
+    "Un dipôle est un composant électrique muni de deux bornes (générateur, récepteur, interrupteur).",
+    "Le sens conventionnel du courant à l'extérieur du générateur va de la borne (+) vers la borne (-).",
+    "Dans un circuit en série, l'intensité est unique partout ($I = I_1 = I_2$) et les tensions s'additionnent ($U = U_1 + U_2$).",
+    "Dans un circuit en dérivation, la tension est unique aux bornes des branches ($U = U_1 = U_2$) et les intensités s' additionnent dans la branche principale (loi des nœuds).",
+    "L'ampèremètre se branche toujours en série et son unité est l'ampère (A).",
+    "Le voltmètre se branche toujours en dérivation et son unité est le volt (V)."
+  ],
+  "lexique": [
+    {
+      "terme": "Dipôle",
+      "definition": "Composant électrique possédant exactement deux bornes de connexion."
+    },
+    {
+      "terme": "Générateur",
+      "definition": "Appareil capable de fournir de l'énergie électrique à un circuit (ex : pile, accumulateur)."
+    },
+    {
+      "terme": "Intensité du courant",
+      "definition": "Grandeur physique caractérisant le débit de charges électriques circulant dans un conducteur, mesurée en ampères (A)."
+    },
+    {
+      "terme": "Tension électrique",
+      "definition": "Grandeur physique mesurant la différence d'état électrique entre deux points d'un circuit, mesurée en volts (V)."
+    },
+    {
+      "terme": "Nœud",
+      "definition": "Point d'un circuit électrique où convergent plus de deux fils de connexion."
+    },
+    {
+      "terme": "Circuit en dérivation",
+      "definition": "Montage électrique comportant plusieurs boucles (branches principales et dérivées)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude des bases des circuits électriques, des symboles normalisés, des montages en série et en dérivation ainsi que des lois régissant l'intensité et la tension."
+}

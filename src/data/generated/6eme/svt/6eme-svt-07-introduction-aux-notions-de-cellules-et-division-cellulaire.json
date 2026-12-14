@@ -1,0 +1,249 @@
+{
+  "id": "6eme-svt-07-introduction-aux-notions-de-cellules-et-division-cellulaire",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Introduction aux notions de cellules et division cellulaire",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Realiser une preparation microscopique d'epiderme de bulbe d'oignon et d'infusoires",
+    "Observer ces preparations au microscope optique ou des photographies pour decouvrir la notion de cellule",
+    "Definir la notion de cellule",
+    "Realiser un dessin d'observation des cellules",
+    "Decouvrir puis definir les notions de division cellulaire, division binaire ou scissiparite, bourgeonnement"
+  ],
+  "prerequis": [
+    "Manipulation elementaire d'un microscope optique",
+    "Observation macroscopique du vivant",
+    "Reconnaissance du materiel de laboratoire de base"
+  ],
+  "sections": [
+    {
+      "titre": "1. La decouverte de la cellule et observation microscopique",
+      "explication_complete": [
+        "Tous les etres vivants, qu'ils soient vegetaux ou animaux, sont constitues d'unites de base invisibles a l'oeil nu appelees cellules. Pour mettre en evidence ces structures fondamentales, le naturaliste ou l'eleve utilise le microscope optique, un instrument d'optique dote de lentilles convergentes qui amplifie l'image des objets observes.",
+        "La preparation microscopique d'une écaille de bulbe d'oignon constitue une manipulation classique en classe de sixieme. Elle consiste a prelever delicatement une pellicule transparente (l'epiderme) situee sur la face interne d'une tunica d'oignon, a la deposer dans une goutte d'eau sur une lame de verre, puis a recouvrir l'ensemble d'une lamelle en evitant la formation de bulles d'air.",
+        "Observee au microscope, cette preparation revele un assemblage de compartiments contigus juxtaposés, pareils a des briques formant un mur. Chaque compartiment represente une cellule vegetale caracterisee par une paroi squelettique rigide, un cytoplasme et un noyau central bien visible."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Protocole d'une preparation microscopique d'epiderme d'oignon",
+          "contenu": "1. Deposer une goutte d'eau au centre d'une lame propre. 2. Prelever a l'aide d'une pince fine un fragment d'environ $2\\text{ mm}^2$ de la pellicule interne d'une écaille d'oignon. 3. Placer ce fragment sur la goutte d'eau, face externe vers le haut. 4. Poser la lamelle en position oblique contre la lame et la relacher doucement pour chasser l'air."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "PiEge des bulles d'air",
+          "contenu": "La presence de bulles d'air sous la lamelle perturbe l'observation au microscope en creant des cercles sombres et epais qui masquent les cellules."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Structure generale de la cellule et diversite",
+      "explication_complete": [
+        "Qu'elle provienne d'un organisme vegetal comme l'oignon ou d'un organisme animal comme la grenouille, la cellule presente une organisation fondamentale commune composee de trois elements principaux : la membrane plasmique qui delimite la cellule, le cytoplasme qui constitue la substance interne semi-fluide, et le noyau qui renferme l'information hereditaire.",
+        "Cependant, il existe des differences notables entre les types cellulaires. La cellule vegetale possede une membrane externe rigide et epaisse appelee paroi squelettique ou paroi cellulaire, qui lui confere sa forme geometrique reguliere et sa solidite. En revanche, la cellule animale possede une membrane plasmique fine et souple, ce qui explique la souplesse des tissus animaux.",
+        "Certains organismes vivants microscopiques, appeles unicellulaires, sont formes d'une seule et unique cellule capable d'assurer toutes les fonctions vitales (nutrition, respiration, reproduction). D'autres, dits pluricellulaires, comptent des millions de cellules specialisees."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois constituants de base",
+          "contenu": "Toute cellule vivante possede imperativement une membrane plasmique, un cytoplasme et un noyau."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparaison cellule animale et vegetale",
+          "contenu": "La cellule de peau de grenouille (animale) presente une membrane fine et souple. La cellule d'epiderme d'oignon (vegetale) presente une paroi epaisse et rigide."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La multiplication et la division cellulaire",
+      "explication_complete": [
+        "Pour qu'un organisme grandisse ou se repare, ses cellules doivent se multiplier. La division cellulaire est le processus par lequel une cellule initiale, appelee cellule mere, se divise pour donner naissance a deux nouvelles cellules appelees cellules filles.",
+        "Chez les organismes unicellulaires ou dans certains types de reproduction, on observe differentes modalites de division. La scissiparite ou division binaire consiste en un partage equitable de la cellule mere en deux cellules filles identiques, comme chez les bacteries. Le bourgeonnement, observe chez la levure de biere, se caracterise par l'emission d'une petite excroissance (le bourgeon) sur la cellule mere qui finit par s'en detacher."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definissez la division cellulaire",
+          "contenu": "Processus fondamental par lequel une cellule mere donne naissance a deux cellules filles."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ordre chronologique de la preparation microscopique",
+      "enonce": "Les lettres A, B, C, D, E et F representent les etapes d'une preparation d'epiderme d'oignon dans le desordre : A. Deposer la lamelle oblique. B. Lacher doucement la lamelle. C. Prelever l'epiderme. D. Placer l'epiderme sur la goutte. E. Deposer une goutte d'eau. F. Approcher la lamelle. Retrouvez l'ordre chronologique.",
+      "corrige_etapes": [
+        "Etape 1 : Deposer une goutte d'eau au centre (E).",
+        "Etape 2 : Prelever le fragment d'epiderme (C).",
+        "Etape 3 : Placer le fragment sur la goutte (D).",
+        "Etape 4 : Approcher la lamelle en position oblique (F).",
+        "Etape 5 : Deposer la lamelle contre la lame (A).",
+        "Etape 6 : Lacher doucement la lamelle pour eviter les bulles (B).",
+        "Ordre final : E - C - D - F - A - B"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Association de termes biologiques",
+      "enonce": "Associe chaque element de la colonne A a sa definition de la colonne B. 1. Bourgeonnement, 2. Scissiparite, 3. Division cellulaire, 4. Cellule. Definitions : A. assure la reproduction, B. plus petite partie d'un etre vivant, C. une cellule donne deux cellules en se coupant en deux, D. la cellule mere emet un bourgeon.",
+      "corrige_etapes": [
+        "1 s'associe a D : Le bourgeonnement correspond a l'emission d'un bourgeon par la cellule mere.",
+        "2 s'associe a C : La scissiparite est une division en deux parties egales.",
+        "3 s'associe a A : La division cellulaire assure la multiplication et la reproduction des cellules.",
+        "4 s'associe a B : La cellule est la plus petite unite constitutive d'un etre vivant."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comparaison des cellules animales et vegetales",
+      "enonce": "A partir de l'observation d'un fragment de peau de grenouille et d'un epiderme d'oignon, comparez leurs structures et precisez l'element distinctif.",
+      "corrige_etapes": [
+        "Etape 1 : Observer le schema 1 (peau de grenouille) : presence d'un noyau, d'un cytoplasme et d'une membrane fine et souple.",
+        "Etape 2 : Observer le schema 2 (epiderme d'oignon) : presence d'un noyau, d'un cytoplasme et d'une membrane epaisse et rigide.",
+        "Etape 3 : Conclure que l'element determinant est la paroi squelettique (ou membrane rigide), presente uniquement chez les vegetaux."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Deux schemas comparatifs montrant d'un cote des cellules animales aux contours souples et de l'autre des cellules vegetales aux parois rigides et geometriques."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse de la multiplication cellulaire",
+      "enonce": "Analysez les documents representant la multiplication d'une cellule de levure de biere et d'une bacterie. Decrivez les differences entre bourgeonnement et scissiparite.",
+      "corrige_etapes": [
+        "Etape 1 : Pour la levure de biere (Document 1), la cellule mere forme une petite excroissance appelee bourgeon qui grandit avant de se detacher.",
+        "Etape 2 : Pour la bacterie (Document 2), la cellule mere s'allonge et se strangule en son milieu pour donner deux cellules filles rigoureusement identiques (scissiparite).",
+        "Etape 3 : La difference principale reside dans le mode de division : inegal avec formation d'une excroissance pour le bourgeonnement, et partage binaire direct pour la scissiparite."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema illustrant d'une part une levure avec un bourgeon lateral et d'autre part une bacterie coupant son cytoplasme en deux cellules egales."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unite de base structurale de tous les etres vivants ?",
+      "options": [
+        "L'organe",
+        "La cellule",
+        "Le tissu",
+        "Le noyau"
+      ],
+      "correctIndex": 1,
+      "explanation": "La cellule est la plus petite unite vivante constitutive de tous les etres vivants."
+    },
+    {
+      "question": "Quel element caracterise specifiquement la cellule vegetale par rapport a la cellule animale ?",
+      "options": [
+        "Le noyau",
+        "Le cytoplasme",
+        "La paroi squelettique rigide",
+        "La membrane plasmique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La cellule vegetale possede une paroi cellulaire rigide et epaisse absente chez l'animal."
+    },
+    {
+      "question": "Comment appelle-t-on le mode de multiplication de la levure de biere ?",
+      "options": [
+        "La scissiparite",
+        "Le bourgeonnement",
+        "La mitose complexe",
+        "La fusion"
+      ],
+      "correctIndex": 1,
+      "explanation": "La levure de biere se multiplie par bourgeonnement en emettant une excroissance."
+    },
+    {
+      "question": "Que signifie le terme 'unicellulaire' ?",
+      "options": [
+        "Un organisme depourvu de cellules",
+        "Un organisme forme d'une seule cellule",
+        "Un organisme forme de plusieurs milliards de cellules",
+        "Une cellule sans noyau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un etre vivant unicellulaire est compose d'une seule cellule."
+    },
+    {
+      "question": "Quel colorant utilise-t-on generalement pour observer les noyaux cellulaires au microscope ?",
+      "options": [
+        "L'eau salee",
+        "L'eau de Javel",
+        "Le bleu de methylene",
+        "L'huile de palme"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le bleu de methylene colore specifiquement le noyau et rend les structures cellulaires plus visibles."
+    },
+    {
+      "question": "Qu'est-ce qu'une cellule mere lors d'une division cellulaire ?",
+      "options": [
+        "Une cellule morte",
+        "La cellule initiale qui se divise pour donner deux cellules filles",
+        "Une cellule geante unique",
+        "Une cellule sterile"
+      ],
+      "correctIndex": 1,
+      "explanation": "La cellule mere est celle qui subit la division pour engendrer les cellules filles."
+    }
+  ],
+  "fiche_memo": [
+    "La cellule est l'unite structurale et fonctionnelle de tout etre vivant.",
+    "Toute cellule possede une membrane plasmique, un cytoplasme et un noyau.",
+    "La cellule vegetale se distingue par une paroi squelettique rigide.",
+    "La cellule animale possede une membrane plasmique fine et souple.",
+    "La division cellulaire permet la multiplication des cellules et la croissance de l'organisme.",
+    "Le bourgeonnement est caracterise par la formation d'une excroissance (ex : levure).",
+    "La scissiparite est une division directe en deux cellules egales (ex : bacterie)."
+  ],
+  "lexique": [
+    {
+      "terme": "Cellule",
+      "definition": "Plus petite unite vivante constituant les etres vivants."
+    },
+    {
+      "terme": "Membrane plasmique",
+      "definition": "Enveloppe qui delimite la cellule et protege son contenu."
+    },
+    {
+      "terme": "Cytoplasme",
+      "definition": "Substance gelatinuse contenue a l'interieur de la cellule."
+    },
+    {
+      "terme": "Noyau",
+      "definition": "Organite central qui renferme l'information hereditaire."
+    },
+    {
+      "terme": "Scissiparite",
+      "definition": "Mode de division cellulaire ou une cellule se coupe en deux parties egales."
+    },
+    {
+      "terme": "Bourgeonnement",
+      "definition": "Mode de multiplication caracterise par l'emission d'un bourgeon sur la cellule mere."
+    },
+    {
+      "terme": "Unicellulaire",
+      "definition": "Qualifie un organisme vivant compose d'une seule cellule."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Etude de la structure cellulaire chez les vegetaux et les animaux, et decouverte des modes de division cellulaire."
+}

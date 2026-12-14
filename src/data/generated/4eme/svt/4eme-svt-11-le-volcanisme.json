@@ -1,0 +1,195 @@
+{
+  "id": "4eme-svt-11-le-volcanisme",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Le volcanisme",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les manifestations qui precedent et qui accompagnent l'eruption volcanique",
+    "Relever et expliquer les caracteristiques des differents types d'eruptions volcaniques : effusive et explosive",
+    "Realiser des modeles illustrant l'influence de la fluidite du magma et de sa richesse en gaz",
+    "Recenser et classer les produits rejetes par le volcan selon leur nature physique",
+    "Identifier les composantes de l'appareil volcanique et localiser la repartition des volcans dans le monde",
+    "Enqueter sur les interets et les consequences du volcanisme"
+  ],
+  "prerequis": [
+    "Connaissance generale de la structure interne de la Terre",
+    "Notions de roches et de mineraux"
+  ],
+  "sections": [
+    {
+      "titre": "1. Manifestations et appareil volcanique",
+      "explication_complete": [
+        "Une eruption volcanique est un phenomene geologique impressionnant au cours duquel du magma, issu de la profondeur de la Terre, parvient a la surface. Les manifestations qui precedent l'eruption incluent generalement des seismes locaux et des emissions de gaz.",
+        "L'appareil volcanique se compose d'un reservoir magmatique situe en profondeur, d'une ou plusieurs cheminees volcaniques par lesquelles le magma s'eleve, et d'un cratere ou se deversent les laves et s'accumulent les dejections."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition de l'appareil volcanique",
+          "contenu": "L'appareil volcanique designe l'ensemble des structures formees par l'emission de produits volcaniques, comprenant le foyer (reservoir), la cheminee et le cratere."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Magma et Lave",
+          "contenu": "Ne pas confondre magma et lave. Le magma est le liquide silicate en fusion situe a l'interieur de la Terre et riche en gaz dissous. La lave est le magma qui a atteint la surface apres avoir libere une grande partie de ses gaz."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les types d'eruptions volcaniques",
+      "explication_complete": [
+        "On distingue principalement deux grands types d'activites volcaniques : l'activite effusive et l'activite explosive.",
+        "L'activite effusive se caracterise par des coulées de laves fluides et des fontaines de laves, sans explosions majeures. Elle edifie des cones volcaniques aux pentes douces.",
+        "L'activite explosive est marquee par des explosions violentes, des emissions de cendres, la formation de dômes de laves visqueuses et des nuées ardentes devastatrices."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Reconnaissance d'une eruption",
+          "contenu": "Pour identifier un type d'eruption, analysez la viscosite de la lave et la quantite de gaz : une lave fluide donne une eruption effusive, tandis qu'une lave visqueuse riche en gaz conduit a une eruption explosive."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de volcanisme effusif",
+          "contenu": "Le Piton de la Fournaise a l'ile de la Reunion presente un volcanisme effusif caracterise par des rivieres de laves incandescentes et fluides."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Produits rejetés par les volcans",
+      "explication_complete": [
+        "Lors d'une eruption, les volcans rejettent une grande diversite de materiaux que l'on peut classer en trois categories : les gaz (vapeur d'eau, dioxyde de carbone, dioxyde de soufre), les liquides (laves fluides ou visqueuses) et les solides ou projections (cendres, lapilli, bombes, scories, ponces)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification physique",
+          "contenu": "Les dejections volcaniques se repartissent en phase gazeuse, phase liquide (laves) et phase solide (projections de tailles variees : cendres, bombes)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Magma et Lave",
+      "enonce": "Donne la difference fondamentale entre le magma et la lave, puis explique le facteur principal determinant la violence d'une eruption.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le magma comme la roche en fusion sous la surface contenant des gaz dissous.",
+        "Etape 2 : Definir la lave comme le magma deverse a l'air libre apres degazage partiel.",
+        "Etape 3 : Conclure que la viscosite du magma et sa teneur en gaz dictent la nature effusive ou explosive."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classement des manifestations",
+      "enonce": "Associe chaque manifestation au type de volcanisme correspondant (effusif ou explosif) : fontaines de laves, nuees ardentes, panaches de cendres, fleuve de laves.",
+      "corrige_etapes": [
+        "Etape 1 : Fontaines de laves -> Volcanisme effusif.",
+        "Etape 2 : Nuees ardentes -> Volcanisme explosif.",
+        "Etape 3 : Panaches de cendres -> Volcanisme explosif.",
+        "Etape 4 : Fleuve de laves -> Volcanisme effusif."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une coupe volcanique",
+      "enonce": "Observe la coupe d'un volcan comportant plusieurs couches de coulees et identifie la chronologie des emissions.",
+      "corrige_etapes": [
+        "Etape 1 : Reer etudier les couches de laves superposees.",
+        "Etape 2 : Appliquer le principe de superposition geologique.",
+        "Etape 3 : Deduire que la couche inferieure est la plus ancienne."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema en coupe d'un volcan montrant le reservoir magmatique, la cheminee, le cratere et des couches de coulees de laves superposees."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Etude d'une catastrope volcanique",
+      "enonce": "A partir des connaissances sur le Nevado del Ruiz, explique l'origine de l'eruption et de la coulee de boue devastatrice associee.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier le type de magma visqueux propre a ce volcan de type explosif.",
+        "Etape 2 : Expliquer l'interaction entre les projections bouillonnantes et la fonte rapide des glaciers.",
+        "Etape 3 : Decrire la formation de la coulee de boue (lahar) devalant les pentes."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on magma ?",
+      "options": [
+        "De la roche en fusion sous la surface de la Terre",
+        "De la cendre refroidie",
+        "De l'eau chaude souterraine",
+        "Une roche sedimentaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le magma est le melange de roches en fusion et de gaz dissous situe en profondeur dans la lithosphere."
+    },
+    {
+      "question": "Quel element caracterise une eruption explosive ?",
+      "options": [
+        "Des rivieres de laves tres fluides",
+        "Des nuees ardentes et des dômes visqueux",
+        "L'absence totale de gaz",
+        "Des fontaines de laves permanentes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les nuees ardentes et les dômes visqueux sont typiques du volcanisme explosif."
+    },
+    {
+      "question": "Quelle est la difference principale entre lave et magma ?",
+      "options": [
+        "La temperature",
+        "La presence de gaz et la localisation a la surface ou en profondeur",
+        "La couleur",
+        "La quantite de mineraux solides"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lave est en surface et a perdu une partie de ses gaz, contrairement au magma en profondeur."
+    }
+  ],
+  "fiche_memo": [
+    "Le volcanisme traduit la montee du magma de l'interieur de la Terre vers la surface.",
+    "Le magma est localise dans un reservoir en profondeur et s'eleve par une cheminee.",
+    "L'activite effusive presente des laves fluides formant des coulees faciles.",
+    "L'activite explosive presente des laves visqueuses, des cendres et des nuees ardentes.",
+    "Les produits rejetes se classent en gaz, liquides et solides."
+  ],
+  "lexique": [
+    {
+      "terme": "Magma",
+      "definition": "Melange de roches en fusion et de gaz dissous situe dans le sous-sol."
+    },
+    {
+      "terme": "Lave",
+      "definition": "Magma degaze ayant atteint la surface de la Terre."
+    },
+    {
+      "terme": "Cratere",
+      "definition": "Ouverture superieure de l'appareil volcanique en forme de basin."
+    },
+    {
+      "terme": "Nuee ardente",
+      "definition": "Nuage de gaz brulants, de cendres et de blocs de roche devalant les pentes a grande vitesse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "2ème Partie : SCIENCES DE LA TERRE",
+  "resume_court": "Etude des manifestations, des types d'eruptions (effusive et explosive) et des produits rejetes par les volcans."
+}

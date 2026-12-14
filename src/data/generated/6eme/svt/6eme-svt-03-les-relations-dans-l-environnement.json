@@ -1,0 +1,223 @@
+{
+  "id": "6eme-svt-03-les-relations-dans-l-environnement",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les relations dans l'environnement",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les differents types de relations observes dans l'environnement.",
+    "Decrire les differents types d'interrelations entre les etres vivants.",
+    "Analyser des documents relatifs aux chaines et reseaux alimentaires.",
+    "Decrire les actions utiles et les actions nefaste de l'homme sur l'environnement.",
+    "Comprendre la necessite de preserver les equilibres naturels."
+  ],
+  "prerequis": [
+    "Notion d'etre vivant et de milieu de vie etudiee en classe de sixieme.",
+    "Observation des elements naturels lors d'une sortie sur le terrain."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les relations trophiques : les chaines alimentaires",
+      "explication_complete": [
+        "Dans tout environnement naturel, les etres vivants sont relies entre eux par des relations alimentaires que l'on appelle relations trophiques. Chaque organisme se nourrit d'un autre ou sert de nourriture a un autre, constituant ainsi un maillon essentiel au sein d'une chaine alimentaire.",
+        "Une chaine alimentaire debute generalement par un producteur (un vegetal chlorophyllien capable de produire sa propre matiere organique grace a la lumiere) et se poursuit par des consommateurs primaires (herbivores), secondaires ou tertiaires (carnivores ou omnivores). Le sens des fleches dans une chaine alimentaire indique 'est mange par'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Sens de la chaine alimentaire",
+          "contenu": "Dans une chaine alimentaire, la fleche signifie toujours 'est mange par' ou 'transmet sa matiere a'. Elle part de l'element consomme pour aller vers le consommateur."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Construction d'une chaine alimentaire",
+          "contenu": "A partir des etres vivants suivants : herbe, sauterelle, grenouille, serpent. La chaine alimentaire correcte est : herbe $\\rightarrow$ sauterelle $\\rightarrow$ grenouille $\\rightarrow$ serpent."
+        }
+      ],
+      "formules": [
+        "\\text{Producteur} \\rightarrow \\text{Consommateur primaire} \\rightarrow \\text{Consommateur secondaire}"
+      ]
+    },
+    {
+      "titre": "2. Les relations interspecifiques non trophiques",
+      "explication_complete": [
+        "Les etres vivants d'un meme milieu ne se contentent pas de se manger ; ils etablissent egalement d'autres types de relations durables ou ponctuelles appelees relations interspecifiques.",
+        "Parmi ces relations, on distingue le parasitisme (ou un organisme profite d'un autre appele hote en lui causant du tort sans le tuer immediatement), le commensalisme (ou un organisme profite d'un autre sans lui nuire ni l'aider) et la symbiose (association obligatoire ou facultative a benefice reciproque pour les deux partenaires, comme c'est le cas chez le lichen)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition du parasitisme et de la symbiose",
+          "contenu": "Le parasite tire profit de son hote en l'affaiblissant. La symbiose est une association benefique et etroite entre deux especes differentes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'impact de l'homme sur l'environnement",
+      "explication_complete": [
+        "L'espece humaine agit en permanence sur son milieu de vie pour satisfaire ses besoins croissants en alimentation, en habitat et en energie. Ces actions peuvent etre utiles ou nefaste.",
+        "Les actions utiles incluent le reboisement, la creation de reserves naturelles, la lutte biologique contre les parasites et la construction de systemes de valorisation des dechets comme les digesteurs a biogaz. En revanche, les actions nefaste comprennent le feux de brousse, la pollution des eaux et de l'air par les deversements industriels ou domestiques, ainsi que le braconnage et l'abattage des arbres sans reboisement."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Les consequences des feux de brousse",
+          "contenu": "Les feux de brousse detruisent la flore, appauvrissent le sol en detruisant la microfaune et obligent les animaux a fuir ou a perir, rompant ainsi les equilibres naturels fragiles de la savane."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des types de relations",
+      "enonce": "Recopie chaque phrase puis complete-la par le type de relation qui convient : 1- C'est une relation dans laquelle un etre vivant se nourrit aux depens d'un autre sans le tuer immediatement. 2- C'est une relation dans laquelle un etre vivant tue un autre pour le manger.",
+      "corrige_etapes": [
+        "1- Il s'agit du parasitisme.",
+        "2- Il s'agit de la predation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Correction de chaines alimentaires",
+      "enonce": "Reprends les chaines alimentaires suivantes en mettant les etres vivants dans l'ordre normal : a. cameleon $\\rightarrow$ fleur $\\rightarrow$ papillon $\\rightarrow$ serpent. b. boeuf $\\rightarrow$ herbe $\\rightarrow$ l'hyene.",
+      "corrige_etapes": [
+        "a. Ordre correct : fleur $\\rightarrow$ papillon $\\rightarrow$ cameleon $\\rightarrow$ serpent.",
+        "b. Ordre correct : herbe $\\rightarrow$ boeuf $\\rightarrow$ l'hyene."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une experience sur les pucerons et les fourmis",
+      "enonce": "Dans un champ de betteraves, on observe des pucerons qui sucent la seve et des fourmis qui recuperent les excrements sucrees. Des pieds de betteraves sont repartis en deux lots : le lot A est isole a l'abri des fourmis, le lot B est laisse a la portee des fourmis. Resultat : le lot A a moins de pucerons et une meilleure recolte, le lot B a plus de pucerons et une recolte reduite. Trouve la relation entre pucerons et betteraves, puis entre pucerons et fourmis.",
+      "corrige_etapes": [
+        "1- Entre les pucerons et les pieds de betteraves, il s'agit d'une relation de parasitisme (les pucerons se nourrissent de la seve aux depens de la plante).",
+        "2- Entre les pucerons et les fourmis, il s'agit d'une association ou commensalisme/mutualisme, les fourmis protegeant les pucerons pour beneficier de leurs excrements sucrees."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Redaction sur l'impact humain",
+      "enonce": "A partir des notions etudiees en classe, explique en quelques lignes les consequences sur l'environnement des feux de brousse et de la pollution des baies marines par les ordures.",
+      "corrige_etapes": [
+        "1- Decrire le phenomene des feux de brousse : destruction de la couverture vegetale et de la faune sauvage.",
+        "2- Decrire la pollution des baies : deversement d'ordures et de substances toxiques entrainant la mort des organismes aquatiques et la perturbation de la chaine alimentaire marine."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie la fleche dans une chaine alimentaire ?",
+      "options": [
+        "est mange par",
+        "mange",
+        "est plus grand que",
+        "appartient a la meme famille"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fleche dans une chaine alimentaire indique le sens du transfert de matiere et signifie 'est mange par'."
+    },
+    {
+      "question": "Quel nom donne-t-on a une association obligatoire a benefice reciproque ?",
+      "options": [
+        "Le parasitisme",
+        "La symbiose",
+        "La predation",
+        "Le commensalisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "La symbiose est une association biologique etroite et obligatoire ou facultative ou les deux partenaires tirent un benefice."
+    },
+    {
+      "question": "Quel organisme est un producteur dans un ecosysteme terrestre ?",
+      "options": [
+        "Le lion",
+        "L'herbe",
+        "Le criquet",
+        "Le vautour"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'herbe est un vegetal chlorophyllien, elle fabrique sa propre matiere organique et joue le role de producteur."
+    },
+    {
+      "question": "Comment qualifie-t-on un animal qui se nourrit d'herbe ?",
+      "options": [
+        "Carnivore",
+        "Herbivore",
+        "Omnivore",
+        "Parasite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un animal qui se nourrit exclusivement de vegetaux ou d'herbe est un herbivore."
+    },
+    {
+      "question": "Quelle action humaine est consideree comme utile pour l'environnement ?",
+      "options": [
+        "Le feu de brousse",
+        "Le reboisement",
+        "Le braconnage",
+        "Le deversement de petrole en mer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le reboisement permet de restaurer la couverture vegetale et de lutter contre la desertification."
+    },
+    {
+      "question": "Dans le cas du lichen, l'association implique quels organismes ?",
+      "options": [
+        "Une algue et un champignon",
+        "Un oiseau et un buffle",
+        "Un puceron et une fourmi",
+        "Un lion et une gazelle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le lichen resulte de l'association symbiotique entre une algue et un champignon."
+    }
+  ],
+  "fiche_memo": [
+    "Les etres vivants de l'environnement sont lies par des relations trophiques (alimentaires) et non trophiques.",
+    "Une chaine alimentaire commence toujours par un producteur (vegetal) et se compose de maillons successifs.",
+    "La predation est une relation ou un predateur tue une proies pour se nourrir.",
+    "Le parasitisme unit un parasite a un hote qu'il affaiblit sans le tuer immediatement.",
+    "La symbiose est une association a benefice reciproque entre deux especes.",
+    "L'activite humaine peut avoir des impacts benefiques (reboisement, biogaz) ou nefastes (pollution, feux de brousse)."
+  ],
+  "lexique": [
+    {
+      "terme": "Chaine alimentaire",
+      "definition": "Suite d'etres vivants dans laquelle chacun mange celui qui le precede."
+    },
+    {
+      "terme": "Predateur",
+      "definition": "Animal qui capture, tue et devore sa proie."
+    },
+    {
+      "terme": "Parasite",
+      "definition": "Organisme qui vit aux depens d'un autre organisme hote en lui causant du tort."
+    },
+    {
+      "terme": "Symbiose",
+      "definition": "Association etroite entre deux etres vivants dont chacun tire un profit."
+    },
+    {
+      "terme": "Producteur",
+      "definition": "Etre vivant vegetal capable de produire de la matiere organique a partir de la matiere minerale."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Etude des relations trophiques et interspecifiques entre les etres vivants ainsi que l'impact des actions humaines sur l'environnement."
+}

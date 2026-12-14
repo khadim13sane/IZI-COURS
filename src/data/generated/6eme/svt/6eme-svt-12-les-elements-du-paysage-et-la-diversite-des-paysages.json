@@ -1,0 +1,222 @@
+{
+  "id": "6eme-svt-12-les-elements-du-paysage-et-la-diversite-des-paysages",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Les éléments du paysage et la diversité des paysages",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les éléments d'un paysage local",
+    "Réaliser le croquis d'un paysage et rédiger un compte rendu",
+    "Découvrir la diversité des paysages à partir d'observation de photos ou de films",
+    "Expliquer l'aspect des paysages à partir des propriétés des roches et de l'action des agents d'érosion",
+    "Repérer les transformations subies par un paysage au cours du temps pour découvrir la notion d'évolution"
+  ],
+  "prerequis": [
+    "Observation de l'environnement immédiat",
+    "Notion d'êtres vivants et d'éléments non vivants",
+    "Vocabulaire de base de l'espace géographique"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les éléments caractéristiques d'un paysage",
+      "explication_complete": [
+        "Un paysage est tout ce que l'œil peut observer autour de nous lorsque nous regardons une portion de la surface de la Terre. Qu'il s'agisse d'un environnement urbain à Dakar, d'une mangrove en Casamance, ou d'une savane sahélienne dans le Ferlo, le paysage se compose d'éléments divers et complémentaires que l'on peut regrouper en deux grandes catégories.",
+        "D'une part, les éléments non vivants ou abiotiques constituent le cadre physique et minéral du paysage : le relief (montagnes, vallées, dunes de sable), les cours d'eau (fleuves comme le fleuve Sénégal, marigots, océan Atlantique), les roches affleurantes et les constructions humaines (routes, habitations, ponts).",
+        "D'autre part, les éléments vivants ou biotiques rassemblent l'ensemble de la couverture végétale (forêts classées, baobabs, filaos, champs de mil) ainsi que la faune sauvage ou domestique (troupeaux de zébus, oiseaux, insectes)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Composition d'un paysage",
+          "contenu": "Tout paysage observable est une association d'éléments biotiques (êtres vivants) et d'éléments abiotiques (roches, eau, relief, constructions humaines)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent en évaluation",
+          "contenu": "Le vent, bien qu'il agisse sur le paysage en tant qu'agent climatique, n'est pas un élément visible et permanent que l'on qualifie d'élément constitutif direct du paysage. Il ne faut pas le confondre avec le relief ou la végétation."
+        }
+      ]
+    },
+    {
+      "titre": "2. La diversité des paysages et l'action des agents d'érosion",
+      "explication_complete": [
+        "Les paysages terrestres présentent une immense variété à travers le Sénégal et le monde. Cette diversité s'explique par la nature des roches sous-jacentes et par l'action permanente des agents d'érosion tels que l'eau de pluie, le vent, les variations de température et l'activité des êtres vivants.",
+        "L'eau de pluie provoque le ruissellement sur les pentes, entraînant les particules de sol et modifiant progressivement le relief par le phénomène de lessivage et d'érosion hydrique. Les roches tendres s'usent plus rapidement que les roches dures, ce qui donne naissance à des modelés variés (falaises côtières, collines, glacis d'accumulation).",
+        "L'action de l'Homme joue également un rôle déterminant dans l'évolution et la modification des paysages. L'agriculture, la déforestation, l'urbanisation et l'exploitation des carrières transforment profondément l'environnement, nécessitant des mesures de protection et de gestion durable."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Réalisation d'un croquis de paysage",
+          "contenu": "Pour réaliser un croquis de paysage, il faut délimiter les grandes zones horizontales (premier plan, arrière-plan), simplifier les tracés au crayon, utiliser des figuratifs géométriques ou des couleurs normalisées, et ajouter un titre ainsi qu'une légende claire."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Impact de la végétation sur l'érosion",
+          "contenu": "Dans une zone en pente, la présence de racines d'arbres et d'un couvert végétal dense retient le sol et freine le ruissellement de l'eau, protégeant ainsi le terrain contre les glissements de terrain et l'érosion."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vrai ou Faux",
+      "enonce": "Parmi les affirmations suivantes, écris la lettre correspondante et indique V pour vrai ou F pour faux : a) Les propriétés des roches déterminent en partie l'aspect d'un paysage. b) L'aspect des paysages ne change pas au cours du temps. c) La circulation de l'eau de pluie contribue à la modification des paysages. d) Les paysages sont tous identiques.",
+      "corrige_etapes": [
+        "a) Vrai : Les roches dures résistent mieux à l'érosion que les roches tendres.",
+        "b) Faux : Les paysages évoluent constamment sous l'effet de l'érosion et des activités humaines.",
+        "c) Vrai : Le ruissellement de l'eau modifie le relief et transporte les sédiments.",
+        "d) Faux : La diversité des climats et des roches crée une grande variété de paysages."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter le texte sur l'érosion",
+      "enonce": "Recopie et complète le texte avec les mots suivants : racines, sol, ruissellement, végétation, pentus, roches, modelé. Le phénomène d'érosion est plus important lorsque le couvert végétal est faible. En effet, les ......... des arbres s'ancrent profondément dans le ......... et empêchent sa dégradation par le ......... des eaux.",
+      "corrige_etapes": [
+        "1. Identifier les termes adaptés au contexte de l'érosion des sols.",
+        "2. Insérer 'racines' pour l'ancrage des arbres.",
+        "3. Insérer 'sol' pour la couche superficielle de la terre.",
+        "4. Insérer 'ruissellement' pour l'action mécanique de l'eau."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Identification des intrus et agents de modification",
+      "enonce": "Parmi les éléments suivants : vent, cours d'eau, relief, végétaux. 1- Identifie l'intrus non caractéristique du paysage. 2- Cite trois éléments pouvant entraîner la modification du paysage.",
+      "corrige_etapes": [
+        "1. L'intrus est le vent, car il s'agit d'un phénomène météorologique invisible de manière permanente contrairement au relief ou aux végétaux.",
+        "2. Les trois éléments modifiant le paysage sont : l'eau de pluie (ruissellement), la végétation (action des racines et couverture du sol) et l'action de l'Homme (constructions, agriculture)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse comparative de paysages côtiers",
+      "enonce": "À partir de l'observation d'un paysage côtier en Casamance et d'un paysage côtier rocheux à Dakar : 1. Identifie les éléments caractéristiques de ces paysages. 2. Explique deux facteurs responsables de leur évolution au cours du temps.",
+      "corrige_etapes": [
+        "1. Relevé des éléments : mer, sable, rochers volcaniques, vagues, végétation littorale.",
+        "2. Premier facteur : l'action mécanique des vagues (marée, houle) qui érode la roche ou déplace le sable.",
+        "3. Second facteur : l'action humaine (aménagements côtiers, urbanisation, extraction de sable)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif montrant d'une part une plage de sable en pente douce avec une mangrove et d'autre part une falaise rocheuse battue par les vagues."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on élément biotique dans un paysage ?",
+      "options": [
+        "Une roche",
+        "Un être vivant",
+        "Une route",
+        "De l'eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les éléments biotiques correspondent aux êtres vivants (animaux, végétaux, micro-organismes)."
+    },
+    {
+      "question": "Quel agent est principalement responsable du modelé des paysages par lessivage des sols ?",
+      "options": [
+        "Le vent uniquement",
+        "L'eau de pluie et le ruissellement",
+        "Les rayonnements solaires",
+        "La température atmosphérique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'eau de pluie et le ruissellement provoquent l'érosion hydrique et le transport des particules du sol."
+    },
+    {
+      "question": "Parmi ces éléments, lequel est un élément abiotique ?",
+      "options": [
+        "Un baobab",
+        "Un zébu",
+        "Une colline rocheuse",
+        "Un oiseau"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une colline rocheuse fait partie du relief et des roches, qui sont des éléments non vivants (abiotiques)."
+    },
+    {
+      "question": "Quel est l'effet de la végétation sur l'érosion des sols en pente ?",
+      "options": [
+        "Elle accélère le départ de la terre",
+        "Elle n'a aucun effet",
+        "Elle retient le sol grâce aux racines et réduit l'érosion",
+        "Elle détruit la roche mère"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les racines des plantes s'ancrent dans le sol et forment un barrage naturel contre le ruissellement et l'érosion."
+    },
+    {
+      "question": "Comment appelle-t-on le dessin simplifié d'un paysage observé sur le terrain ?",
+      "options": [
+        "Une carte topographique",
+        "Un croquis de paysage",
+        "Un schéma fonctionnel",
+        "Un profil en travers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le croquis est la représentation graphique simplifiée d'un paysage mettant en valeur ses traits essentiels."
+    },
+    {
+      "question": "L'Homme modifie-t-il les paysages ?",
+      "options": [
+        "Non, jamais",
+        "Oui, par ses activités (agriculture, construction, carrières)",
+        "Uniquement par la parole",
+        "Seulement en zone désertique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les activités anthropiques transforment profondément l'aspect des paysages au fil du temps."
+    }
+  ],
+  "fiche_memo": [
+    "Un paysage se compose d'éléments biotiques (êtres vivants) et abiotiques (relief, eau, roches, constructions).",
+    "L'érosion est le processus d'usure et de transformation des roches et des sols par les agents naturels.",
+    "L'eau de pluie et le vent sont les principaux agents climatiques modifiant la surface de la Terre.",
+    "La couverture végétale protège efficacement les sols contre l'érosion hydrique et les glissements de terrain.",
+    "Le croquis de paysage comporte des plans distincts (premier plan, arrière-plan) et une légende explicative.",
+    "L'Homme participe activement à l'évolution des paysages à travers l'urbanisation, l'agriculture et l'exploitation minière."
+  ],
+  "lexique": [
+    {
+      "terme": "Paysage",
+      "definition": "Ensemble des éléments visibles d'une portion de la surface terrestre."
+    },
+    {
+      "terme": "Éléments biotiques",
+      "definition": "Composants vivants d'un écosystème ou d'un paysage (faune, flore)."
+    },
+    {
+      "terme": "Éléments abiotiques",
+      "definition": "Composants non vivants d'un paysage (roches, eau, relief, climat)."
+    },
+    {
+      "terme": "Érosion",
+      "definition": "Processus d'usure, de désagrégation et de transport des roches et des sols par des agents externes."
+    },
+    {
+      "terme": "Ruissellement",
+      "definition": "Écoulement des eaux de pluie à la surface du sol sans s'infiltrer."
+    },
+    {
+      "terme": "Croquis",
+      "definition": "Dessin d'observation schématique et synthétique d'un paysage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA TERRE",
+  "resume_court": "Étude des composantes des paysages sénégalais, des agents d'érosion naturelle et de l'impact des activités humaines sur leur évolution."
+}

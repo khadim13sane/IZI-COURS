@@ -1,0 +1,231 @@
+{
+  "id": "4eme-svt-01-les-ressources-naturelles-et-leur-gestion-durable",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Les ressources naturelles et leur gestion durable",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les types de ressources à partir de documents ou de résultats d'enquêtes pour découvrir la diversité de leur nature et celle de leur localisation",
+    "Comparer les différentes ressources pour les classifier à partir de critères à déterminer",
+    "Relever les données relatives à la gestion des ressources à partir de documents pour rédiger une synthèse",
+    "Exposer la synthèse sur la gestion des ressources naturelles",
+    "Discuter la synthèse sur la gestion des ressources naturelles"
+  ],
+  "prerequis": [
+    "Notions de base sur l'environnement et le milieu naturel en classe de 5ème",
+    "Sensibilisation aux questions de protection de la nature"
+  ],
+  "sections": [
+    {
+      "titre": "1. Diversité et typologie des ressources naturelles",
+      "explication_complete": [
+        "Une ressource naturelle désigne l'ensemble des substances, des organismes, des forces ou des éléments présents dans l'environnement sans intervention humaine directe, et qui sont exploités ou exploitables pour satisfaire les besoins vitaux, économiques et technologiques des sociétés humaines.",
+        "Ces ressources se divisent en plusieurs grandes catégories selon leur nature et leur origine. On distingue les ressources géologiques, minières, énergétiques, hydriques et biologiques. Au Sénégal, la diversité de ces ressources est remarquable, allant des phosphates de Taïba aux ressources halieutiques de la côte atlantique, en passant par les gisements aurifères de Kédougou.",
+        "Le classement des ressources s'effectue principalement selon leur capacité à se renouveler à l'échelle du temps humain. On sépare ainsi les ressources renouvelables, qui se régénèrent naturellement à un rythme supérieur ou égal à leur consommation, des ressources non renouvelables, dont les stocks sont limités et s'épuisent inexorablement face à une surexploitation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'une ressource renouvelable et non renouvelable",
+          "contenu": "Une ressource renouvelable (ex: énergie solaire, eau douce via le cycle naturel) se reconstitue rapidement. Une ressource non renouvelable (ex: pétrole, charbon, minerais métalliques) nécessite des millions d'années pour se former et possède un stock fixe."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent dans l'évaluation",
+          "contenu": "Ne pas confondre ressource géologique et ressource biologique. L'eau est une ressource naturelle vitale soumise au cycle de l'eau, tandis que le pétrole est une ressource énergétique fossile issue de la décomposition d'organismes marins sur des millions d'années."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Exploitation et gestion durable des ressources",
+      "explication_complete": [
+        "L'exploitation rationnelle implique une utilisation méthodique, mesurée et raisonnée des ressources naturelles afin de maximiser leur rendement économique tout en préservant leur intégrité et leur disponibilité pour les générations futures.",
+        "Face à l'accroissement démographique mondial et à l'industrialisation rapide, la surconsommation des énergies fossiles et l'épuisement de certains minerais menacent l'équilibre écologique de la planète. Le concept de développement durable s'impose alors comme la réponse fondamentale pour concilier progrès social, efficacité économique et protection de l'environnement.",
+        "La mise en place de politiques de gestion durable au Sénégal et à travers le monde passe par le recyclage, l'exploration d'énergies alternatives (solaire, éolienne, biomasse) et le reboisement, illustré par des initiatives d'envergure comme la Grande Muraille Verte."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser l'évolution d'une production de ressource",
+          "contenu": "1. Observer le tableau de données en reliant chaque date à sa valeur. 2. Tracer la courbe en plaçant le temps en abscisse et la quantité en ordonnée. 3. Décrire les tendances globales (hausse, stagnation ou chute) en s'appuyant sur les chiffres clés."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de réserve disponible",
+          "contenu": "Si les réserves mondiales d'une ressource énergétique s'élèvent à $475{,}9 \\times 10^9$ tonnes et que la consommation annuelle est de $273{,}8 \\times 10^9$ tonnes, la différence théorique brute est de $(475{,}9 - 273{,}8) \\times 10^9 = 202{,}1 \\times 10^9$ tonnes, démontrant la vulnérabilité rapide des stocks face au rythme de consommation."
+        }
+      ],
+      "formules": [
+        "\\text{Différence} = \\text{Réserves mondiales} - \\text{Consommation annuelle}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions fondamentales",
+      "enonce": "Définis les termes suivants : Ressources naturelles, Exploitation rationnelle, Ressources énergétiques renouvelables, Développement durable.",
+      "corrige_etapes": [
+        "1. Ressources naturelles : Éléments fournis par la nature sans action humaine et utilisables par l'homme.",
+        "2. Exploitation rationnelle : Utilisation méthodique et modérée des ressources pour éviter leur gaspillage et leur épuisement.",
+        "3. Ressources énergétiques renouvelables : Sources d'énergie inépuisables à l'échelle humaine (solaire, éolienne, hydraulique).",
+        "4. Développement durable : Mode de développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Exemples et localisation au Sénégal",
+      "enonce": "Cite deux exemples de ressources énergétiques renouvelables et deux exemples de ressources minières exploitées au Sénégal en précisant leur localisation.",
+      "corrige_etapes": [
+        "1. Exemples d'énergies renouvelables : L'énergie solaire (photovoltaïque) et l'énergie éolienne (parcs éoliens de Taïba Ndiaye).",
+        "2. Exemples de ressources minières au Sénégal : Les phosphates (exploités à Taïba et Matam) et l'or (exploité dans la région de Kédougou à Sabodala)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Recherche de l'intrus",
+      "enonce": "Recopie l'intrus dans chaque liste et justifie ton choix : 1) quartz, Or, Œufs, Pétrole, Gaz naturel. 2) Nickel, Fer, Argent, Plomb, Uranium. 3) Houille, Pétrole, Eau, Gaz naturel, lignite.",
+      "corrige_etapes": [
+        "1. Intrus : Œufs. Justification : Les œufs sont des produits d'origine biologique animale renouvelable à court terme, tandis que les autres sont des minéraux ou des combustibles fossiles géologiques.",
+        "2. Intrus : Uranium. Justification : L'uranium est une matière fissile radioactive utilisée pour l'énergie nucléaire, tandis que les autres sont des métaux usuels ou précieux.",
+        "3. Intrus : Eau. Justification : L'eau est une ressource liquide renouvelable indispensable à la vie, alors que la houille, le pétrole, le gaz naturel et la lignite sont des combustibles fossiles non renouvelables."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyse de l'évolution de la production d'or",
+      "enonce": "Soit le tableau de la production d'or en Afrique du Sud de 2007 (208 tonnes) à 2016 (68 tonnes). Trace la courbe d'évolution, décris-la et indique si cette ressource est renouvelable.",
+      "corrige_etapes": [
+        "1. Tracé de la courbe : Placer l'axe des abscisses pour les années (2007 à 2016) et l'axe des ordonnées pour les quantités en tonnes (de 0 à 220). Relier les points par un trait continu.",
+        "2. Description : On observe une diminution constante et progressive de la production d'or, passant de 208 tonnes en 2007 à 68 tonnes en 2016.",
+        "3. Nature de la ressource : L'or est un métal précieux non renouvelable car ses gisements souterrains s'épuisent au fur et à mesure de leur extraction."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique cartésien représentant une courbe décroissante de la production d'or en fonction des années de 2007 à 2016."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Bilan des réserves et consommation énergétique mondiale",
+      "enonce": "En analysant les données mondiales, compare les réserves de pétrole ($475{,}9 \\times 10^9$ tonnes) et sa consommation ($273{,}8 \\times 10^9$ tonnes). Propose trois solutions pour éviter l'épuisement rapide des énergies fossiles.",
+      "corrige_etapes": [
+        "1. Analyse comparative : Les réserves mondiales de pétrole s'élèvent à $475{,}9 \\times 10^9$ tonnes pour une consommation annuelle de $273{,}8 \\times 10^9$ tonnes, ce qui laisse un stock net très restreint en proportion.",
+        "2. Conclusion : Le stock de pétrole est menacé d'épuisement à brève échéance si le rythme de consommation se maintient ou s'accélère.",
+        "3. Solutions : Développer l'utilisation des énergies renouvelables (solaire, éolienne), améliorer l'efficacité énergétique des transports et des industries, et encourager le recyclage."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on une ressource naturelle renouvelable ?",
+      "options": [
+        "Une ressource qui s'épuise dès sa première utilisation",
+        "Une ressource qui se régénère naturellement à un rythme supérieur ou égal à sa consommation",
+        "Une ressource artificielle fabriquée en usine",
+        "Un minéral métallique rare"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une ressource renouvelable possède la capacité de se reconstituer naturellement dans un laps de temps court à l'échelle humaine."
+    },
+    {
+      "question": "Parmi ces éléments, lequel est une ressource non renouvelable ?",
+      "options": [
+        "Le rayonnement solaire",
+        "L'eau de pluie",
+        "Le pétrole",
+        "Le vent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le pétrole est un combustible fossile formé sur des millions d'années dont les stocks terrestres sont limités."
+    },
+    {
+      "question": "Que signifie l'exploitation rationnelle d'une ressource ?",
+      "options": [
+        "Une exploitation totale et immédiate sans contrôle",
+        "Une utilisation mesurée et réfléchie pour préserver le stock",
+        "L'interdiction absolue de consommer la ressource",
+        "Le stockage exclusif dans des entrepôts"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'exploitation rationnelle vise l'équilibre entre les besoins économiques et la conservation de la ressource."
+    },
+    {
+      "question": "Quel métal précieux est extrait notamment dans la région de Kédougou au Sénégal ?",
+      "options": [
+        "L'aluminium",
+        "L'or",
+        "Le cuivre",
+        "Le plomb"
+      ],
+      "correctIndex": 1,
+      "explanation": "La région de Kédougou abrite d'importants gisements aurifères exploités industriellement au Sénégal."
+    },
+    {
+      "question": "Quel est l'objectif principal du développement durable ?",
+      "options": [
+        "Favoriser uniquement la croissance industrielle rapide",
+        "Satisfaire les besoins du présent sans compromettre l'avenir des générations futures",
+        "Éliminer totalement l'utilisation des matières premières",
+        "Ralentir l'éducation des populations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le développement durable intègre l'écologie, l'économie et l'équité sociale pour les générations à venir."
+    },
+    {
+      "question": "Lequel de ces éléments constitue un intrus dans une liste de combustibles fossiles : Houille, Pétrole, Eau, Gaz naturel ?",
+      "options": [
+        "La houille",
+        "Le pétrole",
+        "L'eau",
+        "Le gaz naturel"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'eau est une ressource liquide naturelle renouvelable, contrairement aux trois autres qui sont des combustibles fossiles."
+    }
+  ],
+  "fiche_memo": [
+    "Une ressource naturelle est fournie par la nature et exploitée pour les besoins humains.",
+    "Les ressources se divisent en renouvelables (solaire, eau) et non renouvelables (pétrole, charbon, minerais).",
+    "L'exploitation rationnelle garantit la pérennité des stocks en évitant le gaspillage.",
+    "Le développement durable concilie progrès économique, équité sociale et protection environnementale.",
+    "Au Sénégal, l'exploitation minière (phosphates, or) et énergétique (éolien, solaire) joue un rôle clé dans l'économie."
+  ],
+  "lexique": [
+    {
+      "terme": "Ressource naturelle",
+      "definition": "Élément présent dans l'environnement et exploité par l'homme pour satisfaire ses besoins."
+    },
+    {
+      "terme": "Exploitation rationnelle",
+      "definition": "Utilisation méthodique et mesurée d'une ressource pour en éviter l'épuisement prématuré."
+    },
+    {
+      "terme": "Développement durable",
+      "definition": "Mode de développement répondant aux besoins du présent sans compromettre les ressources du futur."
+    },
+    {
+      "terme": "Énergie fossile",
+      "definition": "Énergie tirée de combustibles issus de la décomposition de matière organique sur des millions d'années."
+    },
+    {
+      "terme": "Ressource renouvelable",
+      "definition": "Ressource naturelle dont le stock se reconstitue naturellement à l'échelle humaine."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Étude de la diversité des ressources naturelles, de leur classement en renouvelables et non renouvelables, et des principes fondamentaux de leur gestion durable."
+}

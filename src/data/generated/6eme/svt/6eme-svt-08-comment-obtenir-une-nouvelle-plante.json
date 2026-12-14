@@ -1,0 +1,257 @@
+{
+  "id": "6eme-svt-08-comment-obtenir-une-nouvelle-plante",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Comment obtenir une nouvelle plante ?",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Formuler des hypotheses en vue de determiner les conditions indispensables a la germination",
+    "Proposer un protocole experimental pour tester les hypotheses",
+    "Realiser des experiences pour tester les hypotheses",
+    "Decrire, a partir d'une observation, les differentes parties de la graine",
+    "Realiser un dessin d'observation de la graine",
+    "Decrire, a partir d'une observation, les etapes successives de la germination",
+    "Formuler des hypotheses sur le role des differentes parties de la graine",
+    "Concevoir un protocole experimental pour tester les hypotheses"
+  ],
+  "prerequis": [
+    "Observation de l'environnement vegetal immediat",
+    "Notion de vivant et de non-vivant",
+    "Utilisation d'instruments simples d'observation comme la loupe"
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure et observation de la graine",
+      "explication_complete": [
+        "La graine est l'organe de dissemination et de reproduction des plantes a fleurs, appelees angiospermes. Elle renferme en son sein une future plante miniature ainsi que des reserves nutritives indispensables a son reveil et a ses premiers developpements avant qu'elle ne soit capable de realiser la photosynthese. L'etude anatomique d'une graine, telle que celle du haricot ou de l'arachide, revele plusieurs elements fondamentaux.",
+        "A l'exterieur, la graine est enveloppee par une structure protectrice resistente nommee le tegument. Le tegument protege l'interieur des agressions mecaniques et des micro-organismes presents dans le sol. En soulevant delicatement le tegument apres un trempage prealable dans l'eau, on decouvre l'amande composee des cotyledons et de l'embryon. Les cotyledons constituent la masse nourriciere de la graine. L'embryon, quant a lui, est la jeune plante miniature composee de la radicule qui donnera la future racine, et de la gemmule qui donnera la tige et les premieres feuilles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Composition fondamentale de la graine",
+          "contenu": "Toute graine angiosperme possede generalement un tegument protecteur, un ou deux cotyledons riches en reserves nutritives, et un embryon constitue d'une radicule et d'une gemmule."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Realiser un dessin d'observation scientifique",
+          "contenu": "Pour representer une graine ou l'une de ses parties, il faut utiliser un crayon graphite bien taille, tracer des traits nets sans les hacher, ajouter un titre souligne, indiquer les legendes avec des traits horizontaux tires a la regle et sans croisement, et preciser le grandissement eventuel."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les conditions de la germination et le reveil de la graine",
+      "explication_complete": [
+        "La germination designe le passage de la graine a la jeune plante. Ce phenomene biologique necessite la reunion de plusieurs facteurs environnementaux precis. Parmi ces facteurs, l'eau joue un role primordial en amollissant le tegument, en permettant l'hydratation des tissus et en activant les enzymes digestives qui solubilisent les reserves des cotyledons.",
+        "Outre l'eau, la temperature joue un role catalytique determinant. Une temperature trop basse, telle que celle regnant a l'interieur d'un refrigerateur, bloque les reactions metaboliques et empeche la germination, tandis qu'une temperature douce et ambiante l'favorise. Enfin, la presence d'oxygene provenant de l'air est indispensable pour assurer la respiration cellulaire du germe en plein developpement. L'absence d'un seul de ces facteurs entraine l'arret ou l'absence totale de germination."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piege classique sur l'exces d'eau",
+          "contenu": "Un arrosage excessif noyant completement les graines empeche l'oxygene de circuler dans le sol. Par consequent, les graines pourrissent au lieu de germer."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une experience de germination",
+          "contenu": "Des graines de niebe placees dans un refrigerateur a quatre degres celsius ne germent pas, meme si le coton est humide. En les ramenant a la temperature ambiante, elles finissent par germer. Cela prouve que la temperature est un facteur cle de la germination."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les etapes successives de la germination et developpement de la jeune plante",
+      "explication_complete": [
+        "Le processus de germination se deroule selon une chronologie rigoureuse observable a l'oeil nu et mesurable au fil des jours. La premiere manifestation visible est l'imbibition de la graine qui gonfle et rompt son tegument protecteur sous la pression interne.",
+        "Ensuite survient l'apparition de la radicule qui s'enfonce verticalement dans le sol pour assurer l'ancrage et l'absorption de l'eau minerale. Vient ensuite l'elongation de la tige hypocotyle qui entraine l'elevation des cotyledons hors du sol dans le cas des epigees. Enfin, la gemmule se deploie pour donner les premieres veritables feuilles chlorophylliennes capables de realiser la photosynthese, marquant ainsi l'autonomie nutritionnelle de la jeune plantule."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Chronologie de la germination",
+          "contenu": "1. Gonflement et rupture du tegument - 2. Sortie de la radicule - 3. Croissance de la tige - 4. Deploiement des premieres feuilles et fletrissement des cotyledons."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. La multiplication vegetative : autres modes d'obtention des plantes",
+      "explication_complete": [
+        "La reproduction des vegetaux ne passe pas exclusivement par la graine. Il existe des methodes de multiplication vegetative naturelle ou artificielle qui permettent d'obtenir de nouvelles plantes identiques au pied mere sans intervention de la fecondation.",
+        "Le bouturage consiste a prelever un morceau de plante, generalement une tige ou une feuille, et a le planter dans un substrat humide pour qu'il emette des racinements propres. Le marcottage, quant a lui, consiste a enterrer partiellement une tige encore attachee a la plante mere afin de provoquer le developpement de racines avant de la sectionner."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Reussir une bouture",
+          "contenu": "Selectionner une tige saine de dix a quinze centimetres, couper les feuilles inferieures pour limiter l'evaporation, planter dans un melange de sable et de terreau humide, et placer a l'ombre lumineuse."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Association de termes biologiques",
+      "enonce": "Associe chaque numero de la colonne A a la lettre correspondante de la colonne B. 1. Germination | 2. Bouture | 3. Cotyledon | 4. Marcottage | 5. Germe. Colonnes B : a- multiplication d'un vegetal par une tige enteree, b- petite plante contenue dans la graine, c- passage de la graine a la jeune plante, d- morceau de plante coupe et replante, e- masse contenant des reserves nutritives.",
+      "corrige_etapes": [
+        "Analyser la definition de chaque terme biologique.",
+        "Associer 1 a c car la germination est le passage de la graine a la jeune plante.",
+        "Associer 2 a d pour la definition de la bouture.",
+        "Associer 3 a e pour le cotyledon et ses reserves.",
+        "Associer 4 a a pour le marcottage.",
+        "Associer 5 a b pour le germe."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou Faux et correction",
+      "enonce": "Indique si les affirmations suivantes sont justes ou fausses et corrige les fausses : a. Les graines arrosees avec un exces d'eau germent. b. Lors de la germination, le germe se nourrit a partir des reserves des cotyledons.",
+      "corrige_etapes": [
+        "Analyser l'affirmation a : un exces d'eau prive les graines d'oxygene et provoque leur pourrissement. Affirmation fausse. Correction : Les graines arrosees avec un exces d'eau ne germent pas.",
+        "Analyser l'affirmation b : les cotyledons contiennent les reserves energetiques mobilisees par l'embryon. Affirmation juste."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Interpretation d'une experience thermique",
+      "enonce": "Deux groupes de graines de niebe sur coton humide sont places l'un dans un refrigerateur, l'autre a l'temperature ambiante. Une semaine apres, seul le second groupe a germe. Propose une hypothese et analyse le resultat lorsqu'on sort les premieres du froid.",
+      "corrige_etapes": [
+        "Formuler l'hypothese : La temperature basse du refrigerateur inhibe le processus de germination des graines.",
+        "Observer le resultat : Apres retour a temperature ambiante, les graines germent.",
+        "Conclure : Le resultat confirme l'hypothese en prouvant que la temperature douce est un facteur indispensable."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Chronologie du developpement d'une plantule d'arachide",
+      "enonce": "A partir d'une serie de six photographies de graines d'arachide en developpement de l'etat sec jusqu'au jeune plant, classe ces etapes dans l'ordre chronologique et decris brievement l'evolution.",
+      "corrige_etapes": [
+        "Identifier la graine seche fermee comme etape initiale.",
+        "Observer le gonflement et l'emergence de la radicule vers le bas.",
+        "Noter le redressement de l'hypocotyle et l'ouverture des cotyledons.",
+        "Conclure par le developpement des premieres feuilles vertes."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema chronologique numerote de 1 a 6 montrant l'evolution d'une graine d'arachide germant jusqu'a la jeune plantule."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel element protege la graine a l'exterieur ?",
+      "options": [
+        "La radicule",
+        "Le tegument",
+        "Le cotyledon",
+        "La gemmule"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tegument est l'enveloppe protectrice externe de la graine."
+    },
+    {
+      "question": "Quel facteur empeche une graine de germer si il est en exces ?",
+      "options": [
+        "L'oxygene",
+        "La lumiere",
+        "L'eau",
+        "La chaleur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un exces d'eau noie la graine, bloque l'arrivee d'oxygene et provoque son pourrissement."
+    },
+    {
+      "question": "Que devient la radicule lors de la germination ?",
+      "options": [
+        "La future tige",
+        "Les premieres feuilles",
+        "La future racine",
+        "Le fruit"
+      ],
+      "correctIndex": 2,
+      "explanation": "La radicule de l'embryon se developpe pour donner la racine principale de la plante."
+    },
+    {
+      "question": "Qu'appelle-t-on multiplication vegetative ?",
+      "options": [
+        "La germination d'une graine",
+        "L'obtention d'une nouvelle plante sans graine a partir d'un organe vegetatif",
+        "La fecondation d'une fleur",
+        "La chute des feuilles"
+      ],
+      "correctIndex": 1,
+      "explanation": "La multiplication vegetative permet de creer un nouveau vegetal a partir d'une partie de la plante mere comme la tige ou la racine."
+    },
+    {
+      "question": "Quel est le role principal des cotyledons dans la graine de haricot ?",
+      "options": [
+        "Proteger contre les insectes",
+        "Fournir les reserves nutritives necessaires au germe",
+        "Capter la lumiere solaire",
+        "Absorber l'eau du sol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cotyledons stockent les substances nutritives indispensables a la croissance initiale de l'embryon."
+    },
+    {
+      "question": "Parmi ces techniques, laquelle est artificielle ?",
+      "options": [
+        "Le bouturage",
+        "La dissemination par le vent",
+        "La germination naturelle",
+        "La pollinisation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le bouturage est une technique pratiquee par l'homme pour multiplier les vegetaux."
+    }
+  ],
+  "fiche_memo": [
+    "La graine est formee d'un tegument protecteur, de cotyledons nourriciers et d'un embryon (radicule et gemmule).",
+    "La germination necessite de l'eau, une temperature adequate et de l'oxygene.",
+    "Un exces d'eau provoque le pourrissement des graines en bloquant l'oxygene.",
+    "La premiere etape visible de la germination est la sortie de la radicule.",
+    "Le bouturage et le marcottage sont des methodes de multiplication vegetative sans graine.",
+    "L'embryon utilise les reserves des cotyledons pour grandir avant d'etre autonome."
+  ],
+  "lexique": [
+    {
+      "terme": "Graine",
+      "definition": "Organe de reproduction des plantes a fleurs contenant un embryon et des reserves."
+    },
+    {
+      "terme": "Germination",
+      "definition": "Ensemble des phenomenes par lesquels la graine se transforme en jeune plant."
+    },
+    {
+      "terme": "Embryon",
+      "definition": "Future plante miniature logee dans la graine, composee d'une radicule et d'une gemmule."
+    },
+    {
+      "terme": "Cotyledon",
+      "definition": "Partie de la graine contenant les reserves nutritives de l'embryon."
+    },
+    {
+      "terme": "Bouturage",
+      "definition": "Technique de multiplication consistant a faire enraciner un fragment de plante."
+    },
+    {
+      "terme": "Marcottage",
+      "definition": "Methode consistant a faire emettre des racines a une tige encore attachee au pied mere."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Etude de la structure de la graine, des conditions indispensables a sa germination et des methodes d'obtention de nouvelles plantes par voie sexuee ou vegetative."
+}

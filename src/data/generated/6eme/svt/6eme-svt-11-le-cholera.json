@@ -1,0 +1,232 @@
+{
+  "id": "6eme-svt-11-le-cholera",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Le choléra",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Recenser les manifestations du choléra à partir de discussions et de situations cliniques",
+    "Faire une synthèse rigoureuse des manifestations cliniques de la maladie",
+    "Identifier l'agent pathogène responsable du choléra à partir de documents iconographiques et historiques",
+    "Découvrir le mode de transmission de l'agent pathogène dans l'environnement",
+    "Proposer des moyens de prévention efficaces et adaptés contre le choléra",
+    "Concevoir et présenter des outils de sensibilisation communautaire"
+  ],
+  "prerequis": [
+    "Notion de microbe et de contamination microbienne",
+    "Règles d'hygiène de base (lavage des mains, salubrité de l'eau)",
+    "Observation d'un tableau de données et construction de graphiques simples"
+  ],
+  "sections": [
+    {
+      "titre": "1. Manifestations cliniques et agent pathogène du choléra",
+      "explication_complete": [
+        "Le choléra est une affection diarrhéique épidémique redoutable qui sévit particulièrement dans les zones où l'accès à l'eau potable et à l'assainissement fait défaut, comme cela est souvent observé lors des périodes d'hivernage ou après des inondations dans les banlieues urbaines de Dakar et d'autres régions du Sénégal. Cliniquement, la maladie se manifeste brutalement par des vomissements répétés et des diarrhées liquides abondantes, souvent comparées à de l'eau de riz. Ces symptômes s'accompagnent rapidement de crampes musculaires douloureuses, de maux de ventre intenses et d'une déshydratation aiguë qui, en l'absence de prise en charge médicale rapide, peut mener fatale à la mort.",
+        "L'agent causal de cette affection est une bactérie microscopique en forme de virgule, appelée scientifiquement *Vibrio cholerae* ou plus communément le vibrion cholérique ou bacille cholérique. Découvert notamment par l'anatomiste Filippo Pacini en 1854, ce micro-organisme pathogène se multiplie activement dans le tube digestif humain lorsqu'il est ingéré, sécrétant une toxine responsable des pertes hydro-électrolytiques massives caractéristiques de la pathologie."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition du choléra",
+          "contenu": "Le choléra est une toxi-infection intestinale aiguë hautement contagieuse, provoquée par une bactérie en forme de virgule nommée vibrion cholérique (*Vibrio cholerae*). Elle se manifeste par des vomissements et une diarrhée aqueuse massive entraînant une déshydratation rapide."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent en évaluation",
+          "contenu": "Ne pas confondre le choléra, qui est une infection bactérienne hydrique provoquant une déshydratation fulminante par diarrhée liquide, avec le paludisme, qui est une maladie parasitaire transmise par les moustiques anophèles."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Mode de transmission et facteurs de propagation",
+      "explication_complete": [
+        "La contamination par le vibrion cholérique se fait par voie digestive, le plus souvent par l'ingestion d'eau de boisson ou d'aliments souillés par les matières fécales ou les vomissements de personnes malades. Les inondations, les pannes de forages hydrauliques contraignant les populations à consommer l'eau stagnante des marigots, ainsi que le manque d'hygiène corporelle et vestimentaire (comme le lavage du linge de malades dans des réservoirs d'eau potable) constituent des facteurs majeurs de propagation des épidémies.",
+        "Les vecteurs mécaniques tels que les insectes (mouches) peuvent également transporter les germes pathogènes des dejections vers les aliments non protégés. L'analyse épidémiologique montre que la courbe des cas de contamination augmente fortement pendant la saison des pluies en raison de la contamination des nappes phréatiques et des points d'eau de surface."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyse d'une contamination hydrique",
+          "contenu": "Pour identifier l'origine d'une épidémie de choléra dans un village ou un quartier, il faut analyser la source d'approvisionnement en eau (forage en panne, marigot contaminé), repérer les pratiques d'hygiène défectueuses et suivre l'évolution chronologique du nombre de malades dans le temps à l'aide de graphiques statistiques."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Mesures de prévention et de lutte contre le choléra",
+      "explication_complete": [
+        "La lutte contre le choléra repose sur des mesures préventives rigoureuses destinées à couper la chaîne de transmission du germe. Il est impératif de veiller à la potabilité de l'eau de consommation en la faisant bouillir ou en la chlorant, de se laver systématiquement les mains au savon avant les repas et après l'utilisation des latrines, et de protéger les aliments contre les mouches et les poussières.",
+        "En cas de survenue de la maladie, l'administration de Sels de Réhydratation Orale (SRO) constitue le premier geste vital pour compenser les pertes d'eau et de sels minéraux, en attendant l'évacuation sanitaire dans un centre de santé. La vaccination anticolérique peut également conférer une immunité temporaire, tandis que la sensibilisation communautaire à travers des exposés et des représentations théâtrales (sketchs) joue un rôle fondamental pour induire un changement de comportement durable au sein de la population."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règles d'or de prévention",
+          "contenu": "1. Boire uniquement de l'eau potable ou bouillie.\n2. Se laver les mains au savon régulièrement.\n3. Bien cuire les aliments et les consommer chauds.\n4. Assainir l'environnement et éliminer les eaux stagner."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Mots croisés du choléra",
+      "enonce": "Recopie et complète la grille à l'aide des définitions suivantes :\n1 - Insectes pouvant transmettre le choléra.\n2 - On peut l'utiliser comme moyen préventif contre le choléra.\n3 - Liquides qui peuvent transmettre le choléra en cas de pollution.\n4 - Microbes responsables du choléra.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier chaque terme à partir des définitions. 1 = Mouches ; 2 = Eau de javel (ou Vaccin) ; 3 = Eau ; 4 = Vibrions.",
+        "Étape 2 : Reporter les lettres dans les cases correspondantes de la grille en respectant le croisement des mots."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une grille de mots croisés comportant des cases horizontales et verticales numérotées de 1 à 4."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Texte à trous",
+      "enonce": "Recopie et complète le texte avec les mots suivants : choléra ; diarrhée, vomissements, vibrion ; bacille cholérique.\nLe................................ est une maladie qui se manifeste par de la........................ et des........................ C'est une maladie causée par un........................ en forme de virgule, d'où son nom de........................",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le contexte médical du texte.",
+        "Étape 2 : Placer les mots dans l'ordre logique : Le choléra est une maladie qui se manifeste par de la diarrhée et des vomissements. C'est une maladie causée par un vibrion en forme de virgule, d'où son nom de bacille cholérique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Étude épidémiologique mensuelle",
+      "enonce": "Le recensement de personnes atteintes de choléra dans un centre de santé de la banlieue de Dakar en 2005 a donné les résultats suivants :\n- Janvier : 0 | Février : 0 | Mars : 2 | Avril : 3 | Mai : 6 | Juin : 8 | Juillet : 12 | Août : 30 | Septembre : 30 | Octobre : 15 | Novembre : 6 | Décembre : 3.\n1. Trace la courbe représentant le nombre de personnes atteintes en fonction du temps (Échelle : 1 cm pour 1 mois ; 1 cm pour 3 personnes).\n2. Trouve le nombre de personnes atteintes en mai et en août.\n3. Explique l'augmentation du nombre de cas observés en août.",
+      "corrige_etapes": [
+        "Étape 1 : Tracer les axes du graphique en respectant scrupuleusement l'échelle demandée (abscisses : mois, ordonnées : nombre de cas).",
+        "Étape 2 : Placer les points correspondant à chaque mois et relier les points pour obtenir la courbe.",
+        "Étape 3 : Lire graphiquement ou dans le tableau : Mai = 6 personnes, Août = 30 personnes.",
+        "Étape 4 : Expliquer l'augmentation en août par la forte pluviométrie de l'hivernage favorisant la stagnation des eaux et la contamination des sources d'approvisionnement."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique cartésien représentant une courbe épidémiologique avec en abscisse les mois de l'année et en ordonnée le nombre de malades."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'une situation de crise villageoise",
+      "enonce": "À cause d'un dérèglement du système de distribution d'eau suite à la panne de l'unique forage d'un village, les habitants boivent l'eau des marigots. Quelques jours après, des villageois vomissent, ont des diarrhées liquides abondantes, des crampes musculaires et une déshydratation.\n1. À partir des signes, indique la maladie dont souffrent les villageois.\n2. Quelle démarche proposes-tu à l'infirmier pour vérifier l'origine de cette maladie ?\n3. Des bactéries en forme de virgule ont été trouvées dans les selles des malades. Tire une conclusion.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la maladie : il s'agit du choléra en raison des symptômes caractéristiques (diarrhée liquide abondante, vomissements, déshydratation).",
+        "Étape 2 : Proposer la démarche de l'infirmier : enquêter sur l'eau consommée (eau de marigot non potable), analyser l'eau et prélever des échantillons biologiques pour analyse.",
+        "Étape 3 : Tirer la conclusion : la présence de bactéries en forme de virgule (*Vibrio cholerae*) dans les selles confirme de manière certaine qu'il s'agit d'une épidémie de choléra d'origine hydrique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'agent pathogène responsable du choléra ?",
+      "options": [
+        "Un virus respiratoire",
+        "Un moustique anophèle",
+        "Une bactérie en forme de virgule",
+        "Un champignon microscopique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le choléra est causé par une bactérie en forme de virgule appelée vibrion cholérique (Vibrio cholerae)."
+    },
+    {
+      "question": "Quel est le principal mode de transmission du choléra ?",
+      "options": [
+        "Par piqûre d'insecte",
+        "Par voie cutanée lors de la baignade",
+        "Par l'ingestion d'eau ou d'aliments souillés",
+        "Par voie aérienne en respirant près d'un malade"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le choléra est une maladie à transmission hydrique et féco-orale, contractée en ingérant de l'eau ou des aliments contaminés."
+    },
+    {
+      "question": "Quels sont les symptômes majeurs du choléra ?",
+      "options": [
+        "Toux et fièvre jaune",
+        "Diarrhée liquide abondante et vomissements",
+        "Paralysie des membres inférieurs",
+        "Eruptions cutanées et boutons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le choléra se manifeste brutalement par des vomissements et des diarrhées aqueuses massives entraînant une déshydratation."
+    },
+    {
+      "question": "Quel geste d'urgence faut-il réaliser en premier face à un malade du choléra ?",
+      "options": [
+        "Administrer des Sels de Réhydratation Orale (SRO)",
+        "Isoler le malade dans le noir sans boire",
+        "Lui donner des antibiotiques sans avis médical",
+        "Attendre la fin de l'épidémie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La réhydratation par voie orale avec des SRO est vitale pour compenser immédiatement les pertes massives d'eau."
+    },
+    {
+      "question": "Pourquoi observe-t-on souvent une recrudescence du choléra pendant l'hivernage ?",
+      "options": [
+        "Parce que les moustiques se multiplient",
+        "À cause de la baisse des températures",
+        "En raison de la contamination des points d'eau par les eaux de ruissellement et d'inondation",
+        "Parce que les gens mangent plus de fruits"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les inondations et les eaux de pluie polluent les sources d'eau potable et favorisent la propagation des germes."
+    },
+    {
+      "question": "Quelle mesure préventive n'est PAS efficace contre le choléra ?",
+      "options": [
+        "Boire de l'eau bouillie ou chlorée",
+        "Se laver les mains soigneusement au savon",
+        "Laver le linge dans les réservoirs d'eau potable",
+        "Protéger les aliments contre les mouches"
+      ],
+      "correctIndex": 2,
+      "explanation": "Laver le linge dans un réservoir d'eau potable contamine l'eau et favorise la transmission de la maladie."
+    }
+  ],
+  "fiche_memo": [
+    "Le choléra est une toxi-infection intestinale aiguë provoquée par une bactérie en forme de virgule : le vibrion cholérique.",
+    "Les symptômes cliniques principaux sont les vomissements, les diarrhées aqueuses abondantes et la déshydratation rapide.",
+    "La transmission est essentiellement hydrique et alimentaire par ingestion de germes d'origine fécale.",
+    "Les épidémies se développent fréquemment en période d'hivernage ou suite à des inondations et des pannes de forage.",
+    "La prévention repose sur l'hygiène rigoureuse : lavage des mains au savon, consommation d'eau potable et bouillie, protection des aliments.",
+    "En cas d'atteinte, l'administration de Sels de Réhydratation Orale (SRO) est le premier geste d'urgence vital avant le transport à l'hôpital."
+  ],
+  "lexique": [
+    {
+      "terme": "Choléra",
+      "definition": "Maladie infectieuse contagieuse due à une bactérie, caractérisée par des diarrhées violentes et une déshydratation rapide."
+    },
+    {
+      "terme": "Vibrion cholérique",
+      "definition": "Bactérie en forme de virgule responsable du choléra (Vibrio cholerae)."
+    },
+    {
+      "terme": "Déshydratation",
+      "definition": "Perte excessive d'eau et de sels minéraux par l'organisme, particulièrement dangereuse lors des diarrhées."
+    },
+    {
+      "terme": "Contamination hydrique",
+      "definition": "Transmission d'agents pathogènes par l'intermédiaire de l'eau de boisson ou d'usage domestique."
+    },
+    {
+      "terme": "Sels de Réhydratation Orale (SRO)",
+      "definition": "Mélange de sels minéraux et de sucre dissous dans l'eau potable pour traiter la déshydratation."
+    },
+    {
+      "terme": "Épidémie",
+      "definition": "Apparition et propagation rapide d'une maladie infectieuse touchant un grand nombre de personnes dans une région donnée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des manifestations, du mode de transmission et des mesures de prévention du choléra, affection diarrhéique épidémique liée au vibrion cholérique."
+}

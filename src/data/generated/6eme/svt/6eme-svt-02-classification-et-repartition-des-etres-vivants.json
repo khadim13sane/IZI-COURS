@@ -1,0 +1,205 @@
+{
+  "id": "6eme-svt-02-classification-et-repartition-des-etres-vivants",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Classification et répartition des êtres vivants",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Etablir une classification simple des végétaux à partir de critères à déterminer et de critères déterminés.",
+    "Etablir une classification simple des animaux à partir de critères à déterminer et de critères déterminés.",
+    "Etablir une relation entre la répartition des êtres vivants et les facteurs du milieu."
+  ],
+  "prerequis": [
+    "Observation de l'environnement proche (cour de l'école, jardin, marigot).",
+    "Distinction entre le vivant et le non-vivant.",
+    "Vocabulaire élémentaire sur les animaux et les plantes."
+  ],
+  "sections": [
+    {
+      "titre": "I. La diversité des êtres vivants et les critères de classification",
+      "explication_complete": [
+        "Le monde vivant qui nous entoure au Sénégal est d'une immense variété. Pour s'y retrouver et étudier méthodiquement cette biodiversité, les scientifiques et les naturalistes utilisent des systèmes de classification. Classer un être vivant consiste à le regrouper avec d'autres en se basant sur des ressemblances morphologiques, anatomiques ou biologiques appelées critères.",
+        "Chez les animaux, l'un des critères fondamentaux de classification est la présence ou l'absence de squelette interne, plus particulièrement de la colonne vertébrale. On distingue ainsi les vertébrés (possédant une colonne vertébrale, comme le mouton, le margouillat ou le tilapia) et les invertébrés (dépourvus de colonne vertébrale, comme le moustique, l'escargot ou le crabe). D'autres critères viennent affiner cette classification : la présence de poils, de plumes, de quatre membres, de nageoires ou encore une peau nue.",
+        "Chez les végétaux, la classification repose sur l'observation des organes de la plante (racines, tiges, feuilles, fleurs) et sur la présence ou l'absence de chlorophylle, le pigment vert indispensable à la photosynthèse. Par exemple, les algues et les lichens possèdent des structures particulières qui les distinguent des plantes à fleurs classiques que l'on rencontre dans les savanes et les zones sahéliennes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Critère de classification",
+          "contenu": "Un critère de classification est un caractère observable (anatomique, morphologique ou physiologique) que l'on utilise pour regrouper ou séparer des êtres vivants."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique en évaluation",
+          "contenu": "Ne pas confondre le milieu de vie (aquatique ou terrestre) et la classification (vertébré ou invertébré). Un animal aquatique comme la baleine est un vertébré, tandis qu'un autre comme l'écrevisse est un invertébré."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "II. La répartition des êtres vivants dans leur milieu",
+      "explication_complete": [
+        "La répartition des êtres vivants à la surface de la Terre, et plus particulièrement au Sénégal (de la zone sahélienne au nord jusqu'aux forêts denses de la Casamance au sud), n'est pas le fruit du hasard. Elle est étroitement liée aux conditions du milieu, appelées facteurs du milieu ou facteurs abiotiques.",
+        "Parmi ces facteurs, on note l'humidité (présence d'eau douce ou salée, pluviométrie), la température, l'ensoleillement (lumière) et la nature du sol. Certains organismes, comme les poissons ou les têtards, sont adaptés exclusivement à un milieu aquatique. D'autres, comme le baobab ou le caméléon, vivent dans le milieu terrestre.",
+        "Les êtres vivants possèdent des caractéristiques morphologiques et anatomiques qui leur permettent de survivre dans leur habitat spécifique. Par exemple, les plantes des zones arides développent des adaptations pour limiter la perte d'eau, tandis que les animaux aquatiques possèdent des nageoires et respirent grâce à des branchies."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser la répartition d'un être vivant",
+          "contenu": "Pour comprendre pourquoi un être vivant se trouve dans un milieu précis, il faut identifier les facteurs du milieu (eau, lumière, température, nourriture) et observer comment l'animal ou la plante y est adapté."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vertébrés, invertébrés et critères de répartition",
+      "enonce": "1- Cite deux exemples d'êtres vivants vertébrés et deux exemples d'invertébrés.\n2- Cite trois critères de répartition des êtres vivants dans le milieu.",
+      "corrige_etapes": [
+        "Étape 1 : Pour les vertébrés, on peut citer le mouton et le pigeon. Pour les invertébrés, on peut citer le moustique et l'escargot.",
+        "Étape 2 : Trois critères de répartition des êtres vivants dans le milieu sont : l'humidité (présence d'eau), la température et la nature du sol ou l'ensoleillement."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Complétion des caractéristiques des végétaux et animaux",
+      "enonce": "Recopie les phrases et complète les pointillés par les termes suivants : racines, feuilles, soudées, indépendantes, tige, chlorophylle, nageoires, nue, d'écailles, ni racines, ni tiges, ni feuilles.\n- Les Lichens sont des plantes qui n'ont pas de racines et de feuilles. Ils ont de la chlorophylle qui leur permet de faire la photosynthèse.\n- Les batraciens ont une peau nue.\n- Les reptiles ont une peau couverte d'écailles.\n- Les algues n'ont ni racines, ni tiges, ni feuilles mais ont de la chlorophylle et sont des plantes chlorophylliennes.\n- Les poissons ont un corps couvert d'écailles et ils se déplacent à l'aide de nageoires.",
+      "corrige_etapes": [
+        "Étape 1 : Remplacer les tirets pour les lichens : racines, feuilles, chlorophylle.",
+        "Étape 2 : Pour les batraciens : nue.",
+        "Étape 3 : Pour les reptiles : d'écailles.",
+        "Étape 4 : Pour les algues : racines, tiges, feuilles, chlorophylle.",
+        "Étape 5 : Pour les poissons : d'écailles, nageoires."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Tableau des caractères des animaux",
+      "enonce": "Le tableau représente quelques êtres vivants et certains de leurs caractères (Renard, souris, grenouille, canard). Pour chaque être vivant, indique la présence ou l'absence des caractères : Squelette interne, quatre membres, plumes, poils, nageoires, peau nue.",
+      "corrige_etapes": [
+        "Étape 1 : Le renard possède un squelette interne, quatre membres, des poils. Il n'a ni plumes, ni nageoires, ni peau nue.",
+        "Étape 2 : La souris possède un squelette interne, quatre membres, des poils.",
+        "Étape 3 : La grenouille possède un squelette interne, quatre membres, une peau nue. Elle n'a ni plumes, ni poils, ni nageoires.",
+        "Étape 4 : Le canard possède un squelette interne, quatre membres, des plumes. Il n'a ni poils, ni nageoires, ni peau nue."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Classification des animaux d'un écosystème aquatique",
+      "enonce": "À partir d'un milieu aquatique (étang), classe les animaux suivants selon leur milieu de vie et leur classification (vertébré ou invertébré) : Musaraigne, Hirondelle, Grenouille, Triton, Têtard, Épinoche, Nèpe, Dytique.",
+      "corrige_etapes": [
+        "Étape 1 : La musaraigne est terrestre et vertébrée.",
+        "Étape 2 : L'hirondelle est terrestre (aérienne) et vertébrée.",
+        "Étape 3 : La grenouille est aquatique/terrestre (amphibie) et vertébrée.",
+        "Étape 4 : Le triton et le têtard sont aquatiques et vertébrés.",
+        "Étape 5 : L'épinoche est aquatique et vertébrée.",
+        "Étape 6 : La nèpe et le dytique sont aquatiques et invertébrés."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma simplifié d'un étang montrant différents animaux numérotés dans leur milieu naturel."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel critère permet de distinguer un vertébré d'un invertébré ?",
+      "options": [
+        "La présence de poils",
+        "La présence d'une colonne vertébrale",
+        "Le mode de déplacement",
+        "La couleur de la peau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les vertébrés possèdent un squelette interne avec une colonne vertébrale, contrairement aux invertébrés."
+    },
+    {
+      "question": "Lequel de ces animaux est un invertébré ?",
+      "options": [
+        "Le tilapia",
+        "Le mouton",
+        "Le moustique",
+        "La grenouille"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le moustique est un insecte, donc un invertébré."
+    },
+    {
+      "question": "Qu'est-ce qui caractérise les plantes chlorophylliennes ?",
+      "options": [
+        "Elles vivent uniquement sous l'eau",
+        "Elles possèdent de la chlorophylle pour faire la photosynthèse",
+        "Elles n'ont jamais de racines",
+        "Elles se déplacent activement"
+      ],
+      "correctIndex": 1,
+      "explanation": "La chlorophylle est le pigment vert qui permet aux plantes de réaliser la photosynthèse."
+    },
+    {
+      "question": "Quel facteur du milieu influence directement la répartition des êtres vivants aquatiques ?",
+      "options": [
+        "La présence d'eau",
+        "Le nombre de voitures",
+        "La hauteur des immeubles",
+        "La présence de bitume"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'eau est le facteur abiotique essentiel conditionnant la vie des organismes aquatiques."
+    },
+    {
+      "question": "Comment appelle-t-on la peau des batraciens ?",
+      "options": [
+        "Une peau couverte d'écailles",
+        "Une peau avec des poils",
+        "Une peau nue",
+        "Une peau avec des plumes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les batraciens (comme la grenouille) possèdent une peau nue et humide."
+    }
+  ],
+  "fiche_memo": [
+    "La classification des êtres vivants repose sur l'observation de critères morphologiques et anatomiques précis.",
+    "Les vertébrés possèdent un squelette interne incluant une colonne vertébrale.",
+    "Les invertébrés ne possèdent pas de colonne vertébrale (ex: insectes, mollusques, crustacés).",
+    "Chez les végétaux, la présence de chlorophylle est indispensable pour réaliser la photosynthèse.",
+    "La répartition des êtres vivants dans la nature dépend des facteurs du milieu (humidité, température, lumière, sol)."
+  ],
+  "lexique": [
+    {
+      "terme": "Vertébré",
+      "definition": "Animal qui possède un squelette interne avec une colonne vertébrale."
+    },
+    {
+      "terme": "Invertébré",
+      "definition": "Animal qui ne possède pas de colonne vertébrale."
+    },
+    {
+      "terme": "Chlorophylle",
+      "definition": "Pigment vert présent chez les végétaux leur permettant de réaliser la photosynthèse."
+    },
+    {
+      "terme": "Critère de classification",
+      "definition": "Caractère observable choisi pour regrouper ou séparer des êtres vivants."
+    },
+    {
+      "terme": "Milieu de vie",
+      "definition": "Lieu où vit un être vivant et qui lui fournit les conditions nécessaires à sa survie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des critères de classification des animaux et des végétaux ainsi que des facteurs qui déterminent leur répartition dans l'environnement."
+}

@@ -1,0 +1,271 @@
+{
+  "id": "4eme-physique-chimie-11-moles-et-grandeurs-molaires",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "MOLES ET GRANDEURS MOLAIRES",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les différentes grandeurs molaires et leurs unités",
+    "Déterminer la masse molaire d'un corps pur",
+    "Exprimer une quantité de matière par n = m / M et v = V / V_M",
+    "Exprimer la densité d'un gaz",
+    "Lier le volume molaire d'un gaz aux conditions de température et de pression",
+    "Distinguer les deux significations d'une formule chimique"
+  ],
+  "prerequis": [
+    "Notions d'atome, de molécule et d'ion",
+    "Masse et volume d'un corps pur",
+    "Utilisation des puissances de dix et conversion d'unités"
+  ],
+  "sections": [
+    {
+      "titre": "I. La mole : unité de quantité de matière",
+      "explication_complete": [
+        "À l'échelle macroscopique, les chimistes manipulent des quantités de matière mesurables en laboratoire ou dans l'industrie, comme dans les usines de la SOCAS à Richard-Toll ou les raffineries de Dakar. Cependant, les entités chimiques microscopiques (atomes, molécules, ions) sont extrêmement nombreuses et invisibles à l'œil nu.",
+        "Pour faire le pont entre le monde microscopique et le monde macroscopique, on introduit une unité fondamentale du Système International (SI) : la mole, notée $\\text{mol}$.",
+        "Une mole d'entités chimiques est un paquet contenant exactement $N_A$ entités identiques. Ce nombre remarquable est appelé constante d'Avogadro, notée $N_A \\approx 6,02 \\times 10^{23} \\text{ mol}^{-1}$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de la mole et de la constante d'Avogadro",
+          "contenu": "La mole est l'unité de quantité de matière (symbole : $n$). Une mole contient toujours $N_A = 6,02 \\times 10^{23}$ entités élémentaires (atomes, molécules ou ions). Le nombre $N$ d'entités contenues dans un échantillon s'obtient par la relation : $N = n \\times N_A$.",
+          "conclusion": "La quantité de matière $n$ s'exprime en moles (\\text{mol}) et $N$ est un nombre sans dimension."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du nombre d'entités",
+          "contenu": "Déterminer le nombre d'atomes de carbone $N$ contenus dans un échantillon de $2,0 \\text{ mol}$ de carbone.",
+          "conclusion": "On applique la formule $N = n \\times N_A$. On obtient : $N = 2,0 \\times 6,02 \\times 10^{23} = 1,204 \\times 10^{24}$ atomes."
+        }
+      ],
+      "formules": [
+        "N = n \\times N_A",
+        "n = \\frac{N}{N_A}"
+      ]
+    },
+    {
+      "titre": "II. Masse molaire atomique et moléculaire",
+      "explication_complete": [
+        "La masse d'un seul atome ou d'une seule molécule étant infime, il est incommode de l'utiliser directement. On définit donc la masse molaire, qui représente la masse d'une mole de ces entités.",
+        "La masse molaire atomique est la masse d'une mole d'atomes de ceélément. Elle s'exprime en grammes par mole ($\\text{g}\\cdot\\text{mol}^{-1}$). Par exemple, la masse molaire de l'élément carbone est $M(C) = 12 \\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "La masse molaire moléculaire d'un corps pur moléculaire est obtenue en additionnant les masses molaires atomiques de tous les atomes qui constituent la molécule. Pour un corps pur simple ou composé de formule $A_x B_y$, on calcule $M = x \\times M(A) + y \\times M(B)$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la masse molaire moléculaire",
+          "contenu": "Pour calculer la masse molaire d'une molécule : 1) Identifier sa formule chimique brute. 2) Relever les masses molaires atomiques de chaque élément composant la molécule. 3) Multiplier chaque masse molaire atomique par l'indice correspondant dans la formule. 4) Faire la somme totale.",
+          "conclusion": "L'unité finale est impérativement le $\\text{g}\\cdot\\text{mol}^{-1}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre masse d'un atome et masse molaire",
+          "contenu": "Ne pas confondre la masse d'un atome unique (exprimée en kilogrammes ou grammes) et la masse molaire qui est la masse d'une mole ($\\approx 6,02 \\times 10^{23}$ atomes)."
+        }
+      ],
+      "formules": [
+        "M = \\frac{m}{n}",
+        "m = n \\times M"
+      ]
+    },
+    {
+      "titre": "III. Relation entre quantité de matière, masse et volume molaire des gaz",
+      "explication_complete": [
+        "Pour un échantillon solide ou liquide de masse $m$ et de masse molaire $M$, la quantité de matière $n$ (en moles) se calcule par le rapport de la masse sur la masse molaire.",
+        "Concernant les gaz, le volume occupé par une mole de gaz dépend de la température et de la pression. Dans les conditions normales de température et de pression (CNTP), le volume molaire $V_M$ d'un gaz parfait ou assimilé vaut $22,4 \\text{ L}\\cdot\\text{mol}^{-1}$.",
+        "La quantité de matière d'un gaz occupant un volume $V$ se détermine ainsi en divisant ce volume par le volume molaire $V_M$ dans les mêmes conditions de température et de pression."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formules fondamentales de la quantité de matière",
+          "contenu": "Pour les solides et liquides : $n = \\frac{m}{M}$ avec $m$ en grammes et $M$ en $\\text{g}\\cdot\\text{mol}^{-1}$. Pour les gaz : $n = \\frac{V}{V_M}$ avec $V$ et $V_M$ dans la même unité de volume (souvent en litres)."
+        }
+      ],
+      "formules": [
+        "n = \\frac{m}{M}",
+        "n = \\frac{V}{V_M}",
+        "V = n \\times V_M"
+      ]
+    },
+    {
+      "titre": "IV. Densité d'un gaz et significations d'une formule chimique",
+      "explication_complete": [
+        "La densité d'un gaz par rapport à l'air, notée $d$, est le rapport de la masse d'un certain volume de ce gaz à la masse du même volume d'air pris dans les mêmes conditions de température et de pression. Comme le volume molaire est le même pour tous les gaz dans les mêmes conditions, la densité s'exprime simplement par le rapport de la masse molaire du gaz sur la masse molaire moyenne de l'air ($M_{air} \\approx 29 \\text{ g}\\cdot\\text{mol}^{-1}$).",
+        "Une formule chimique possède deux significations fondamentales : une signification qualitative (elle indique quels éléments chimiques constituent le corps) et une signification quantitative (elle indique les proportions en moles ou en atomes de chaque élément dans une mole du corps)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de la densité d'un gaz",
+          "contenu": "La densité d'un gaz s'écrit : $d = \\frac{M}{29}$, où $M$ est la masse molaire du gaz en $\\text{g}\\cdot\\text{mol}^{-1}$. La densité est une grandeur sans unité.",
+          "conclusion": "Si $d > 1$, le gaz est plus lourd que l'air et s'accumule près du sol."
+        }
+      ],
+      "formules": [
+        "d = \\frac{M}{29}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Maîtrise des relations fondamentales",
+      "enonce": "Calculer la quantité de matière contenue dans un échantillon de dioxyde de carbone ($CO_2$) de masse $m = 44 \\text{ g}$. On donne $M(C) = 12 \\text{ g}\\cdot\\text{mol}^{-1}$ et $M(O) = 16 \\text{ g}\\cdot\\text{mol}^{-1}$.",
+      "corrige_etapes": [
+        "Étape 1 : Calculer la masse molaire moléculaire du dioxyde de carbone $CO_2$. $M(CO_2) = M(C) + 2 \\times M(O) = 12 + 2 \\times 16 = 44 \\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "Étape 2 : Appliquer la formule de la quantité de matière $n = \\frac{m}{M}$.",
+        "Étape 3 : Effectuer l'application numérique : $n = \\frac{44}{44} = 1,0 \\text{ mol}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Volume d'un gaz dans les CNTP",
+      "enonce": "Quel est le volume occupé par $0,5 \\text{ mol}$ de diazote ($N_2$) mesuré dans les conditions normales de température et de pression, sachant que $V_M = 22,4 \\text{ L}\\cdot\\text{mol}^{-1}$ ?",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la relation liant le volume et la quantité de matière d'un gaz : $V = n \\times V_M$.",
+        "Étape 2 : Remplacer par les valeurs numériques fournies : $V = 0,5 \\times 22,4$.",
+        "Étape 3 : Calculer le résultat final : $V = 11,2 \\text{ L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un sachet de sucre",
+      "enonce": "Un sachet de sucre en poudre acheté dans une épicerie à Dakar contient une masse $m = 5,0 \\text{ g}$ de saccharose de formule $C_{12}H_{22}O_{11}$. Calculer sa masse molaire, la quantité de matière correspondante et le nombre de molécules de saccharose.",
+      "corrige_etapes": [
+        "Étape 1 : Calculer la masse molaire du saccharose : $M = 12 \\times 12 + 22 \\times 1 + 11 \\times 16 = 144 + 22 + 176 = 342 \\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "Étape 2 : Calculer la quantité de matière : $n = \\frac{m}{M} = \\frac{5,0}{342} \\approx 0,0146 \\text{ mol}$.",
+        "Étape 3 : Calculer le nombre de molécules avec $N = n \\times N_A$ : $N = 0,0146 \\times 6,02 \\times 10^{23} \\approx 8,8 \\times 10^{21}$ molécules."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Densité et sécurité dans une cuve",
+      "enonce": "Un technicien étudie un gaz inconnu $X$ dont la masse molaire est $M = 44 \\text{ g}\\cdot\\text{mol}^{-1}$. Calculer sa densité par rapport à l'air. Ce gaz présente-t-il un risque d'accumulation au fond d'une fosse septique ou d'un puits ?",
+      "corrige_etapes": [
+        "Étape 1 : Calculer la densité du gaz à l'aide de la formule $d = \\frac{M}{29}$.",
+        "Étape 2 : $d = \\frac{44}{29} \\approx 1,52$.",
+        "Étape 3 : Conclure : La densité étant supérieure à 1, ce gaz est plus lourd que l'air. Il s'accumule dans les zones basses (puits, caves, fosses), ce qui présente un risque d'asphyxie."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale de la quantité de matière dans le Système International ?",
+      "options": [
+        "Le gramme",
+        "La mole",
+        "Le litre",
+        "L'atome"
+      ],
+      "correctIndex": 1,
+      "explanation": "La mole est l'unité SI de la quantité de matière, notée mol."
+    },
+    {
+      "question": "Combien d'entités contient exactement une mole (constante d'Avogadro N_A) ?",
+      "options": [
+        "6,02 x 10^21",
+        "6,02 x 10^22",
+        "6,02 x 10^23",
+        "3,14 x 10^23"
+      ],
+      "correctIndex": 2,
+      "explanation": "La constante d'Avogadro vaut environ 6,02 x 10^23 mol^-1."
+    },
+    {
+      "question": "Quelle est la formule correcte reliant la quantité de matière n, la masse m et la masse molaire M ?",
+      "options": [
+        "n = m x M",
+        "n = M / m",
+        "n = m / M",
+        "n = m + M"
+      ],
+      "correctIndex": 2,
+      "explanation": "La quantité de matière s'obtient en divisant la masse par la masse molaire (n = m / M)."
+    },
+    {
+      "question": "Que vaut le volume molaire d'un gaz dans les conditions normales de température et de pression (CNTP) ?",
+      "options": [
+        "12,0 L.mol^-1",
+        "22,4 L.mol^-1",
+        "24,0 L.mol^-1",
+        "1,0 L.mol^-1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les CNTP, le volume molaire d'un gaz est égal à 22,4 L.mol^-1."
+    },
+    {
+      "question": "Comment calcule-t-on la densité d'un gaz de masse molaire M par rapport à l'air ?",
+      "options": [
+        "d = M x 29",
+        "d = 29 / M",
+        "d = M / 29",
+        "d = M - 29"
+      ],
+      "correctIndex": 2,
+      "explanation": "La densité d'un gaz est le rapport de sa masse molaire sur la masse molaire moyenne de l'air (29 g.mol^-1)."
+    },
+    {
+      "question": "Quelle est l'unité de la masse molaire atomique ?",
+      "options": [
+        "g",
+        "kg",
+        "g.mol^-1",
+        "mol.L^-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "La masse molaire s'exprime en grammes par mole (g.mol^-1)."
+    }
+  ],
+  "fiche_memo": [
+    "La mole (symbole : mol) est l'unité de quantité de matière.",
+    "La constante d'Avogadro est N_A = 6,02 x 10^23 mol^-1.",
+    "La quantité de matière pour un solide ou un liquide se calcule par n = m / M.",
+    "La quantité de matière pour un gaz se calcule par n = V / V_M.",
+    "Dans les CNTP, le volume molaire vaut V_M = 22,4 L.mol^-1.",
+    "La densité d'un gaz par rapport à l'air est donnée par d = M / 29.",
+    "Une formule chimique possède une double signification : qualitative et quantitative."
+  ],
+  "lexique": [
+    {
+      "terme": "Mole",
+      "definition": "Unité de quantité de matière renfermant 6,02 x 10^23 entités élémentaires."
+    },
+    {
+      "terme": "Constante d'Avogadro",
+      "definition": "Nombre d'entités contenues dans une mole de matière (N_A)."
+    },
+    {
+      "terme": "Masse molaire",
+      "definition": "Masse d'une mole d'entités (atomes ou molécules) de ce corps, exprimée en g.mol^-1."
+    },
+    {
+      "terme": "Volume molaire",
+      "definition": "Volume occupé par une mole de gaz dans des conditions déterminées de température et de pression."
+    },
+    {
+      "terme": "Densité d'un gaz",
+      "definition": "Rapport entre la masse d'un volume de gaz et la masse du même volume d'air."
+    },
+    {
+      "terme": "CNTP",
+      "definition": "Conditions Normales de Température et de Pression."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie CHIMIE",
+  "resume_court": "Étude de la mole, de la constante d'Avogadro, des masses molaires et des relations fondamentales liant masse, volume et quantité de matière."
+}

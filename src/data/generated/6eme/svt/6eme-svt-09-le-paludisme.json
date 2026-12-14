@@ -1,0 +1,189 @@
+{
+  "id": "6eme-svt-09-le-paludisme",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Le paludisme",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Recenser les manifestations du paludisme à partir de situations cliniques.",
+    "Identifier l'agent pathogène responsable de la maladie.",
+    "Découvrir le mode de transmission de l'agent pathogène par le moustique vecteur.",
+    "Schématiser et analyser le cycle de développement de l'anophèle.",
+    "Proposer des moyens de prévention et de lutte efficaces contre le paludisme."
+  ],
+  "prerequis": [
+    "Notions de base sur les micro-organismes et la santé.",
+    "Observation de l'environnement immédiat et des gîtes larvaires."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les manifestations cliniques du paludisme",
+      "explication_complete": [
+        "Le paludisme, communément appelé malaria, est une affection parasitaire majeure sous nos climats tropicaux, particulièrement au Sénégal pendant la saison des pluies. L'analyse des symptômes chez un patient permet d'identifier rapidement la maladie.",
+        "Les manifestations cliniques se traduisent par une succession de signes caractéristiques : des maux de tête intenses (céphalées), des douleurs musculaires et articulaires, des courbatures, une fatigue générale, ainsi qu'une fièvre brusque et élevée accompagnée de frissons et de sueurs intenses. Des nausées ou des vomissements peuvent également survenir chez certains sujets."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Symptômes principaux du paludisme",
+          "contenu": "Les manifestations typiques comprennent la triade : fièvre élevée, frissons et maux de tête, souvent associés à une fatigue générale et des vomissements."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Agent pathogène et mode de transmission",
+      "explication_complete": [
+        "Le paludisme n'est pas provoqué par une simple bactérie ou un virus, mais par un parasite unicellulaire microscopique appartenant au genre Plasmodium. Ce parasite envahit les globules rouges du sang humain pour s'y multiplier.",
+        "La transmission de l'agent pathogène ne se fait pas directement d'une personne malade à une personne saine par simple contact. Elle nécessite l'intervention d'un agent vecteur : la moustique femelle du genre Anophèle (l'anophèle femelle). C'est lors d'un repas de sang que le moustique infecté transmet le plasmodium à l'homme."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Rôle de l'anophèle",
+          "contenu": "Seule la femelle de l'anophèle pique l'homme pour se nourrir de sang, nécessaire à la maturation de ses œufs, et transmet par la même occasion le parasite du paludisme."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Cycle de développement de l'anophèle et prévention",
+      "explication_complete": [
+        "Le moustique anophèle passe par quatre grands stades de développement au cours de sa vie : l'œuf, la larve, la nymphe et l'adulte (moustique ailé). Les trois premiers stades aquatiques se déroulent obligatoirement dans l'eau stagnante.",
+        "La lutte contre le paludisme repose en grande partie sur l'interruption de ce cycle biologique. En éliminant les gîtes larvaires (eau stagnante autour des habitations, flaques, caniveaux bouchés) et en utilisant des moyens de protection individuelle comme les moustiquaires imprégnées d'insecticide à longue durée d'action, il est possible de réduire considérablement la propagation de la maladie."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Prévention efficace",
+          "contenu": "Pour lutter contre le paludisme, il faut agir à la source en détruisant les gîtes larvaires et en se protégeant des piqûres de moustiques grâce aux moustiquaires imprégnées."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions et choix de termes",
+      "enonce": "A. Définis les termes suivants : agent vecteur, agent pathogène, larve, parasite, symptôme.\nB. Recopie la bonne réponse : L'agent vecteur du paludisme est le plasmodium, le vibrion, l'anophèle femelle ou les microbes.",
+      "corrige_etapes": [
+        "Définition agent vecteur : organisme vivant qui transmet un agent pathogène d'un hôte à un autre.",
+        "Définition agent pathogène : micro-organisme ou parasite capable de provoquer une maladie.",
+        "Définition larve : premier stade de développement après l'éclosion de l'œuf chez certains animaux comme les moustiques.",
+        "Définition parasite : organisme qui vit aux dépens d'un autre organisme hôte.",
+        "Définition symptôme : manifestation apparente ou ressentie d'une maladie.",
+        "Réponse correcte pour l'agent vecteur : l'anophèle femelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Analyse d'une situation clinique",
+      "enonce": "Un matin, Sougou éprouvait des douleurs aux reins et à la tête, suivies d'une fièvre brusque et intense, de frissons et de vomissements. Le médecin confirme qu'il a le paludisme. Relève dans le texte les manifestations du paludisme.",
+      "corrige_etapes": [
+        "Analyser le texte à la recherche des signes cliniques présentés par Sougou.",
+        "Relever les expressions : 'douleurs au niveau des reins et de la tête', 'fièvre brusque et intense', 'vomissement accompagné de frissons'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Le cycle de développement de l'anophèle",
+      "enonce": "Le cycle comporte les étapes suivantes dans le désordre : A (Larve), B (Adulte), C (Éclosion de l'adulte/nouveau moustique), D (Nymphe), E (Œufs). Classe ces étapes dans l'ordre chronologique, indique le milieu de l'étape A et propose deux moyens pour éviter le développement de l'anophèle.",
+      "corrige_etapes": [
+        "Ordre chronologique normal : E (Œufs) -> A (Larve) -> D (Nymphe) -> C (Émergence/Sortie de l'adulte) -> B (Adulte).",
+        "L'étape A (larve) se déroule dans l'eau stagnante.",
+        "Moyens de lutte : vider les récipients d'eau stagnante et traiter les gîtes larvaires avec des produits adaptés."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma chronologique illustrant les 5 étapes du cycle de développement de l'anophèle (œufs, larve, nymphe, émergence, adulte) avec des flèches directionnelles."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'agent pathogène responsable du paludisme ?",
+      "options": [
+        "Le vibrion cholérique",
+        "Le plasmodium",
+        "Le virus de la grippe",
+        "La bactérie du tétanos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le plasmodium est le parasite unicellulaire responsable de la maladie."
+    },
+    {
+      "question": "Quel insecte transmet le paludisme à l'homme ?",
+      "options": [
+        "La mouche tsé-tsé",
+        "Le moustique tigre mâle",
+        "L'anophèle femelle",
+        "Le puceron"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seule la femelle du moustique anophèle transmet le plasmodium lors de la piqûre."
+    },
+    {
+      "question": "Où se déroulent les premiers stades de développement (œufs, larves) de l'anophèle ?",
+      "options": [
+        "Dans l'air sec",
+        "Dans le sol aride",
+        "Dans l'eau stagnante",
+        "Dans le sang humain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les œufs, les larves et les nymphes de l'anophèle vivent et se développent en milieu aquatique stagnant."
+    },
+    {
+      "question": "Lequel de ces signes n'est pas un symptôme classique du paludisme ?",
+      "options": [
+        "La fièvre élevée",
+        "Les frissons",
+        "Les maux de tête",
+        "La fracture osseuse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une fracture osseuse est un traumatisme mécanique et non un symptôme infectieux du paludisme."
+    }
+  ],
+  "fiche_memo": [
+    "Le paludisme est une maladie parasitaire due au plasmodium.",
+    "L'agent vecteur qui transmet le parasite est l'anophèle femelle.",
+    "Les principaux symptômes sont la fièvre, les frissons, les maux de tête et les vomissements.",
+    "Le cycle de l'anophèle comprend quatre stades : œufs, larve, nymphe et adulte.",
+    "Les stades aquatiques se déroulent dans l'eau stagnante.",
+    "La prévention repose sur l'utilisation de moustiquaires imprégnées et la suppression des gîtes larvaires."
+  ],
+  "lexique": [
+    {
+      "terme": "Agent pathogène",
+      "definition": "Organisme capable de provoquer une maladie."
+    },
+    {
+      "terme": "Agent vecteur",
+      "definition": "Organisme vivant assurant la transmission d'un agent pathogène d'un hôte à un autre."
+    },
+    {
+      "terme": "Parasite",
+      "definition": "Organisme vivant aux dépens d'un autre organisme hôte."
+    },
+    {
+      "terme": "Symptôme",
+      "definition": "Manifestation clinique d'une affection ou d'une maladie."
+    },
+    {
+      "terme": "Gîte larvaire",
+      "definition": "Lieu de ponte et de développement aquatique des larves de moustiques."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des manifestations, de l'agent pathogène, du mode de transmission et des moyens de prévention du paludisme."
+}

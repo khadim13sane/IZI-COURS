@@ -101,8 +101,54 @@ import { LESSONS_TLE_SVT_PART1 } from './lessons-tle-svt-part1.js';
 import { LESSONS_TLE_SVT_PART2 } from './lessons-tle-svt-part2.js';
 import { LESSONS_TLE_PC_PART1 } from './lessons-tle-pc-part1.js';
 import { LESSONS_TLE_PC_PART2 } from './lessons-tle-pc-part2.js';
+import { GENERATED_LESSONS } from './generated/index.js';
 
-export const INITIAL_LESSONS = [
+function extractChapterNum(lesson) {
+  const fromId = String(lesson.id || '').match(/-(\d{2})-/);
+  if (fromId) return Number(fromId[1]);
+  const fromChap = String(lesson.chapter || '').match(/(?:chapitre|leçon|lecon)\s*0?(\d+)/i);
+  if (fromChap) return Number(fromChap[1]);
+  return 0;
+}
+
+function mergeGeneratedLessons(baseLessons, generatedLessons) {
+  if (!Array.isArray(generatedLessons) || generatedLessons.length === 0) return baseLessons;
+  const result = baseLessons.slice();
+  const extras = [];
+
+  for (const gen of generatedLessons) {
+    if (!gen || !gen.classId || !gen.subjectId) continue;
+    const genNum = extractChapterNum(gen);
+    const matchIdx = result.findIndex((b) => {
+      if (b.classId !== gen.classId || b.subjectId !== gen.subjectId) return false;
+      if (b.id === gen.id) return true;
+      const baseNum = extractChapterNum(b);
+      return genNum > 0 && baseNum === genNum;
+    });
+
+    if (matchIdx !== -1) {
+      const existing = result[matchIdx];
+      result[matchIdx] = {
+        ...existing,
+        description: gen.description || existing.description,
+        objectives: gen.objectives?.length ? gen.objectives : existing.objectives,
+        prerequisites: gen.prerequisites?.length ? gen.prerequisites : existing.prerequisites,
+        sections: gen.sections?.length ? gen.sections : existing.sections,
+        exercises: gen.exercises?.length ? gen.exercises : existing.exercises,
+        quiz: gen.quiz?.length ? gen.quiz : existing.quiz,
+        memo: gen.memo?.length ? gen.memo : existing.memo,
+        lexicon: gen.lexicon?.length ? gen.lexicon : existing.lexicon,
+        metadata_future: gen.metadata_future || existing.metadata_future
+      };
+    } else {
+      extras.push(gen);
+    }
+  }
+
+  return extras.length ? [...result, ...extras] : result;
+}
+
+const BASE_LESSONS = [
   /* ============================================================================
    * LOT 1 — 6ème · Mathématiques · Partie 1 : Activités numériques (Leçons 1 à 3)
    * Rédaction originale Daraji · Conforme au programme officiel du Sénégal
@@ -2000,3 +2046,5 @@ export const INITIAL_LESSONS = [
     lexicon: []
   }
 ];
+
+export const INITIAL_LESSONS = mergeGeneratedLessons(BASE_LESSONS, GENERATED_LESSONS);

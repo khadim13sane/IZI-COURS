@@ -1,0 +1,238 @@
+{
+  "id": "4eme-physique-chimie-04-poids-relation-entre-poids-et-masse",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "POIDS, RELATION ENTRE POIDS ET MASSE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer la notion de poids d'un corps de sa masse",
+    "Connaître et exploiter la relation entre le poids et la masse $P = m \\times g$",
+    "Identifier les caractéristiques d'un vecteur poids",
+    "Déterminer expérimentalement le centre de gravité d'un objet solide",
+    "Résoudre des problèmes liés à la variation de l'intensité de la pesanteur selon le lieu"
+  ],
+  "prerequis": [
+    "Notion de force et ses caractéristiques",
+    "Mesure d'une masse avec une balance",
+    "Utilisation des unités du système international"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le poids d'un corps",
+      "explication_complete": [
+        "Au voisinage de la Terre, tout corps subit une force d'attraction exercée par la planète elle-même. Cette force attractive à distance est appelée le poids du corps. Contrairement à la masse qui caractérise la quantité de matière contenue dans un objet et qui demeure invariable quel que soit l'endroit où l'on se trouve dans l'univers, le poids est une force variable selon le lieu de l'expérience.",
+        "Le poids est une grandeur vectorielle notée $\\vec{P}$. En tant que vecteur, il possède quatre caractéristiques fondamentales : une droite d'action (ou ligne d'action) qui est toujours verticale, un sens qui est dirigé du haut vers le vers le bas (vers le centre de la Terre), un point d'application qui est le centre de gravité du corps noté $G$, et enfin une intensité (ou valeur) exprimée en newtons (N) mesurée à l'aide d'un dynamomètre."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Caractéristiques du vecteur poids",
+          "contenu": "Le poids $\\vec{P}$ d'un corps se caractérise par :\\n- Point d'application : Le centre de gravité $G$ du corps.\\n- Droite d'action : La verticale du lieu.\\n- Sens : Du haut vers le bas.\\n- Intensité : Mesurée en newtons (N) à l'aide d'un dynamomètre.",
+          "conclusion": "Ces quatre éléments sont indispensables pour représenter graphiquement le poids d'un objet."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre poids et masse",
+          "contenu": "Ne pas confondre le poids (qui est une force exprimée en newtons, variant avec le lieu) et la masse (qui est une quantité de matière exprimée en kilogrammes, constante pour un corps donné).",
+          "conclusion": "Une balance mesure une masse, tandis qu'un dynamomètre mesure un poids."
+        }
+      ],
+      "formules": [
+        "\\vec{P}"
+      ]
+    },
+    {
+      "titre": "2. Relation entre le poids et la masse",
+      "explication_complete": [
+        "Il existe une relation de proportionnalité directe entre la valeur du poids $P$ d'un corps et sa masse $m$. Cette relation fondamentale s'écrit mathématiquement sous la forme $P = m \\times g$, où $g$ représente l'intensité de la pesanteur du lieu où se trouve l'objet.",
+        "Dans le Système International d'unités (SI), le poids $P$ s'exprime en newtons (N), la masse $m$ en kilogrammes (kg), et l'intensité de la pesanteur $g$ s'exprime en newtons par kilogramme ($N \\cdot kg^{-1}$). La valeur de $g$ dépend du lieu sur la Terre (environ $9,8 \\, N \\cdot kg^{-1}$ à Dakar) et varie considérablement d'un astre à un autre (sur la Lune, $g$ vaut environ $1,6 \\, N \\cdot kg^{-1}$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule de proportionnalité",
+          "contenu": "La relation entre le poids $P$ et la masse $m$ est donnée par l'expression : $$P = m \\times g$$",
+          "conclusion": "On peut en déduire la masse par $m = \\frac{P}{g}$ ou l'intensité de la pesanteur par $g = \\frac{P}{m}$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du poids d'un objet",
+          "contenu": "Calculer le poids d'un sac de ciment de masse $m = 50 \\text{ kg}$ à Dakar où $g = 9,8 \\text{ N/kg}$.",
+          "conclusion": "On applique la formule : $P = m \\times g = 50 \\times 9,8 = 490 \\text{ N}$."
+        }
+      ],
+      "formules": [
+        "P = m \\times g",
+        "m = \\frac{P}{g}",
+        "g = \\frac{P}{m}"
+      ]
+    },
+    {
+      "titre": "3. Détermination du centre de gravité",
+      "explication_complete": [
+        "Le centre de gravité, noté $G$, est le point d'application de la résultante des forces de pesanteur exercées sur toutes les particules élémentaires constituant le corps. Pour les solides homogènes présentant des axes ou des plans de symétrie géométrique, le centre de gravité se situe au centre de symétrie.",
+        "Pour un objet plan de forme quelconque, on utilise la méthode expérimentale des suspensions à l'aide d'un fil à plomb. En suspendant l'objet successivement par au moins deux points différents de son pourtour, la droite tracée le long du fil à plomb à chaque suspension passe nécessairement par le centre de gravité. L'intersection de ces droites détermine la position exacte de $G$."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode des suspensions",
+          "contenu": "1. Percer un trou près du bord de la plaque mince.\\n2. Suspendre la plaque par ce trou avec un axe horizontal et laisser pendre un fil à plomb.\\n3. Tracer sur la plaque la droite portée par le fil à plomb.\\n4. Recommencer l'opération en suspendant la plaque par un autre point.\\n5. L'intersection des droites est le centre de gravité $G$.",
+          "conclusion": "Cette méthode s'applique à tous les objets plans minces."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de la masse maximale d'un élévateur",
+      "enonce": "Un élévateur utilisé sur un chantier de construction à Saint-Louis peut soulever des charges dont le poids ne dépasse pas $5000 \\text{ N}$. Calcule la masse maximale correspondant à cette charge sachant que $g = 9,8 \\text{ N}\\cdot\\text{kg}^{-1}$.",
+      "corrige_etapes": [
+        "Rappel de la formule reliant le poids et la masse : $P = m \\times g$.",
+        "Isoler la masse $m$ : $m = \\frac{P}{g}$.",
+        "Remplacer par les valeurs numériques : $m = \\frac{5000}{9,8}$.",
+        "Effectuer le calcul : $m \\approx 510,20 \\text{ kg}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Comparaison du poids et de la masse sur la Lune",
+      "enonce": "Fatou a une masse de $60 \\text{ kg}$ sur Terre ($g_{\\text{terre}} = 9,8 \\text{ N}\\cdot\\text{kg}^{-1}$). 1. Calcule son poids sur Terre. 2. Quelle serait sa masse sur la Lune ? 3. Calcule son poids sur la Lune sachant que $g_{\\text{lune}} = 1,6 \\text{ N}\\cdot\\text{kg}^{-1}$.",
+      "corrige_etapes": [
+        "1. Calcul du poids sur Terre : $P_{\\text{terre}} = m \\times g_{\\text{terre}} = 60 \\times 9,8 = 588 \\text{ N}$.",
+        "2. La masse est une grandeur inaltérable : la masse de Fatou sur la Lune reste égale à $60 \\text{ kg}$.",
+        "3. Calcul du poids sur la Lune : $P_{\\text{lune}} = m \\times g_{\\text{lune}} = 60 \\times 1,6 = 96 \\text{ N}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Représentation graphique du poids",
+      "enonce": "Une boule homogène repose sur un sol horizontal. La valeur de son poids est de $5 \\text{ N}$. Représente le vecteur poids $\\vec{P}$ de la boule en utilisant l'échelle : $1 \\text{ cm pour } 2 \\text{ N}$.",
+      "corrige_etapes": [
+        "Calculer la longueur du vecteur à tracer : $\\frac{5 \\text{ N}}{2 \\text{ N/cm}} = 2,5 \\text{ cm}$.",
+        "Identifier le point d'application : le centre de la boule.",
+        "Tracer une ligne d'action verticale passant par le centre.",
+        "Dessiner un vecteur dirigé du haut vers le bas d'une longueur de $2,5 \\text{ cm}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant une boule posée sur un sol horizontal avec un vecteur poids $\\vec{P}$ vertical orienté vers le bas partant du centre de la boule."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'une étiquette et caractéristiques d'un objet",
+      "enonce": "Sur une caisse de matériel scientifique, on lit la mention : Masse $m = 25 \\text{ kg}$. L'expérience est réalisée à Dakar où $g = 9,8 \\text{ N}\\cdot\\text{kg}^{-1}$. 1. Définis le poids d'un corps. 2. Calcule le poids de cette caisse. 3. Donne les quatre caractéristiques de son poids en précisant les valeurs numériques.",
+      "corrige_etapes": [
+        "1. Le poids d'un corps est la force d'attraction exercée par la Terre sur ce corps.",
+        "2. Calcul du poids : $P = m \\times g = 25 \\times 9,8 = 245 \\text{ N}$.",
+        "3. Caractéristiques : Point d'application (centre de gravité G de la caisse), Droite d'action (la verticale du lieu), Sens (du haut vers le bas), Intensité ($245 \\text{ N}$)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale du poids dans le Système International ?",
+      "options": [
+        "Le kilogramme",
+        "Le gramme",
+        "Le newton",
+        "Le newton par kilogramme"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le poids est une force, son unité dans le Système International est le newton (N)."
+    },
+    {
+      "question": "Comment varie la masse d'un objet si on l'emporte sur la Lune ?",
+      "options": [
+        "Elle augmente",
+        "Elle diminue",
+        "Elle reste inchangée",
+        "Elle devient nulle"
+      ],
+      "correctIndex": 2,
+      "explanation": "La masse représente la quantité de matière, elle est invariable quel que soit le lieu."
+    },
+    {
+      "question": "Quelle relation lie le poids P et la masse m ?",
+      "options": [
+        "P = m + g",
+        "P = m / g",
+        "P = g / m",
+        "P = m \\times g"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le poids est le produit de la masse par l'intensité de la pesanteur : P = m \\times g."
+    },
+    {
+      "question": "Quel instrument utilise-t-on pour mesurer la valeur du poids d'un corps ?",
+      "options": [
+        "Une balance de cuisine",
+        "Un dynamomètre",
+        "Une éprouvette graduée",
+        "Un toise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dynamomètre est l'instrument de mesure spécifique des forces, donc du poids."
+    },
+    {
+      "question": "Quel est le sens du vecteur poids d'un objet ?",
+      "options": [
+        "Du bas vers le haut",
+        "Du haut vers le bas",
+        "Horizontal vers la droite",
+        "Horizontal vers la gauche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le poids est une force attractive vers le centre de la Terre, son sens est donc du haut vers le bas."
+    }
+  ],
+  "fiche_memo": [
+    "Le poids $\\vec{P}$ est une force exercée par la Terre, mesurée en newtons (N) avec un dynamomètre.",
+    "La masse $m$ est la quantité de matière d'un corps, mesurée en kilogrammes (kg) avec une balance.",
+    "La relation fondamentale est : $P = m \\times g$, avec $g$ en $\\text{N}\\cdot\\text{kg}^{-1}$.",
+    "Le poids d'un corps varie selon le lieu (l'intensité de la pesanteur $g$ change), alors que sa masse reste constante.",
+    "Les quatre caractéristiques du poids sont : le centre de gravité $G$ (point d'application), la verticale (droite d'action), du haut vers le bas (sens), et $P = m \\times g$ (intensité).",
+    "Le centre de gravité d'un objet plan peut se déterminer expérimentalement par la méthode des suspensions avec un fil à plomb."
+  ],
+  "lexique": [
+    {
+      "terme": "Poids",
+      "definition": "Force d'attraction gravitationnelle exercée par la Terre sur un corps situé à son voisinage."
+    },
+    {
+      "terme": "Masse",
+      "definition": "Grandeur physique qui caractérise la quantité de matière contenue dans un corps."
+    },
+    {
+      "terme": "Intensité de la pesanteur",
+      "definition": "Grandeur physique notée g, propre à un lieu donné, caractérisant la force avec laquelle un astre attire les corps."
+    },
+    {
+      "terme": "Dynamomètre",
+      "definition": "Instrument de mesure servant à déterminer l'intensité d'une force."
+    },
+    {
+      "terme": "Centre de gravité",
+      "definition": "Point d'application de la résultante des forces de pesanteur s'exerçant sur un objet."
+    },
+    {
+      "terme": "Fil à plomb",
+      "definition": "Dispositif constitué d'un fil et d'une masse permettant de matérialiser la verticale d'un lieu."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude de la distinction entre le poids et la masse, et exploitation de la relation de proportionnalité P = m x g."
+}

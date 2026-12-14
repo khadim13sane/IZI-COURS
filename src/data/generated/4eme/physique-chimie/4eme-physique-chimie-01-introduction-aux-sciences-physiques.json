@@ -1,0 +1,203 @@
+{
+  "id": "4eme-physique-chimie-01-introduction-aux-sciences-physiques",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "INTRODUCTION AUX SCIENCES PHYSIQUES",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les phénomènes physiques des phénomènes chimiques.",
+    "Identifier les différents changements d'état de la matière.",
+    "Rappeler l'importance de la physique et de la chimie dans divers domaines de la vie courante."
+  ],
+  "prerequis": [
+    "Connaissance des trois états de la matière (solide, liquide, gaz).",
+    "Notions élémentaires sur l'eau et ses propriétés.",
+    "Observations de la nature et de l'environnement quotidien."
+  ],
+  "sections": [
+    {
+      "titre": "1. Phénomènes physiques et phénomènes chimiques",
+      "explication_complete": [
+        "Les sciences physiques s'intéressent à l'étude de la matière, de ses transformations et des lois qui régissent l'univers. Pour comprendre le monde qui nous entoure, notamment dans notre environnement quotidien au Sénégal, il est primordial de savoir classer les modifications que subissent les corps. Une transformation physique est un changement qui ne modifie pas la nature intime de la matière. Aucun nouveau corps n'est créé au cours d'un phénomène physique ; les substances de départ restent les mêmes, même si leur forme, leur aspect ou leur état change.",
+        "À l'inverse, une transformation chimique est un processus au cours duquel une ou plusieurs substances (les réactifs) se transforment en de nouvelles substances (les produits) dotées de propriétés différentes. Durant ce phénomène, la nature intime de la matière est altérée : des liaisons chimiques se rompent et de nouvelles se forment. On observe souvent des indices de transformation chimique tels que un changement de couleur, un dégagement de gaz, une variation de température ou l'apparition d'un précipité."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Critère de distinction",
+          "contenu": "Un phénomène physique est réversible et ne crée pas de nouvelle matière. Un phénomène chimique est caractérisé par la formation d'un ou de plusieurs nouveaux corps purs."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemples concrets au Sénégal",
+          "contenu": "L'ébullition de l'eau dans une bouilloire à Dakar est un phénomène physique : l'eau passe de l'état liquide à l'état gazeux (vapeur), mais sa formule chimique reste \\(H_2O\\). En revanche, la combustion du charbon de bois (utilisé pour le 'koki' ou le thé) est un phénomène chimique : le carbone réagit avec le dioxygène de l'air pour donner du dioxyde de carbone."
+        }
+      ],
+      "formules": [
+        "\\text{Réactifs} \\rightarrow \\text{Produits}"
+      ]
+    },
+    {
+      "titre": "2. Les états de la matière et leurs changements",
+      "explication_complete": [
+        "La matière existe principalement sous trois états physiques fondamentaux : l'état solide, l'état liquide et l'état gazeux. Un corps solide possède une forme propre et un volume propre. Un corps liquide possède un volume propre mais n'a pas de forme propre ; il épouse la forme du récipient qui le contient et sa surface libre est plane et horizontale. Un corps gazeux n'a ni forme propre ni volume propre ; il est compressible et expansible, occupant tout l'espace qui lui est offert.",
+        "Le passage d'un état physique à un autre est appelé changement d'état. Ces transitions dépendent de la température et de la pression. On distingue la fusion (solide vers liquide), la solidification (liquide vers solide), la vaporisation (liquide vers gaz), la liquéfaction ou condensation (gaz vers liquide), la sublimation (solide vers gaz) et la condensation solide (gaz vers solide). Par exemple, la formation de la rosée matinale sur les feuilles à Saint-Louis est une liquéfaction de la vapeur d'eau atmosphérique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Reconnaître un changement d'état",
+          "contenu": "Pour identifier un changement d'état, il faut analyser l'état initial et l'état final du corps pur étudié. Si le corps passe du solide au gaz sans passer par l'état liquide, il s'agit d'une sublimation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique",
+          "contenu": "La buée qui se forme sur les vitres d'une voiture climatisée n'est pas du gaz, mais de l'eau à l'état liquide finement divisée issue de la liquéfaction de la vapeur d'eau de l'air ambiant au contact d'une paroi froide."
+        }
+      ],
+      "formules": [
+        "\\text{Solide} \\underset{\\text{Solidification}}{\\overset{\\text{Fusion}}{\\rightleftharpoons}} \\text{Liquide} \\underset{\\text{Liquéfaction}}{\\overset{\\text{Vaporisation}}{\\rightleftharpoons}} \\text{Gaz}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Critères de distinction",
+      "enonce": "Cite les critères fondamentaux qui permettent de distinguer un phénomène physique d'un phénomène chimique.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la nature de la matière avant et après la transformation.",
+        "Étape 2 : Conclure que le phénomène physique conserve la nature intime de la substance sans créer de nouveau corps.",
+        "Étape 3 : Conclure que le phénomène chimique modifie la nature de la matière et conduit à la formation de nouvelles espèces chimiques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classement de phénomènes usuels",
+      "enonce": "Classe les phénomènes suivants en phénomène physique ou phénomène chimique : l'attraction d'un clou par un aimant, le pourrissement d'une mangue, la formation de l'arc-en-ciel, la combustion du charbon de bois.",
+      "corrige_etapes": [
+        "Étape 1 : L'attraction d'un clou par un aimant modifie la position mais pas la nature du fer -> Phénomène physique.",
+        "Étape 2 : Le pourrissement d'une mangue modifie profondément sa composition, son odeur et son goût -> Phénomène chimique.",
+        "Étape 3 : La formation de l'arc-en-ciel est due à la décomposition de la lumière par les gouttes d'eau -> Phénomène physique.",
+        "Étape 4 : La combustion du charbon de bois produit de nouveaux corps (dioxyde de carbone, cendres) -> Phénomène chimique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "États physiques et propriétés",
+      "enonce": "Précise l'état physique de la matière correspondant à chaque description : 4.1 La matière est fluide et incompressible. 4.2 Elle est expansible et occupe tout l'espace disponible. 4.3 Elle possède une forme propre.",
+      "corrige_etapes": [
+        "Étape 1 : Pour 4.1, la fluidité et l'incompressibilité caractérisent l'état liquide.",
+        "Étape 2 : Pour 4.2, l'expansibilité et l'occupation totale de l'espace caractérisent l'état gazeux.",
+        "Étape 3 : Pour 4.3, la possession d'une forme propre caractérise l'état solide."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'un phénomène naturel : le cycle de l'eau",
+      "enonce": "À partir de l'observation du cycle de l'eau, décris le trajet suivi par l'eau depuis les océans en précisant les différentes transformations d'état subies.",
+      "corrige_etapes": [
+        "Étape 1 : L'eau liquide des océans subit une évaporation sous l'effet de l'énergie solaire, se transformant en vapeur d'eau (état gazeux).",
+        "Étape 2 : En altitude, la vapeur d'eau se refroidit et subit une liquéfaction (ou condensation) pour former des nuages constitués de fines gouttelettes d'eau.",
+        "Étape 3 : Les gouttelettes grossissent et retombent sous forme de pluie (précipitations à l'état liquide) ou de neige (état solide) pour alimenter les nappes souterraines et les cours d'eau."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma simplifié du cycle de l'eau montrant l'océan, les flèches d'évaporation vers les nuages, la condensation et les précipitations."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel terme désigne le passage de l'état solide à l'état liquide ?",
+      "options": [
+        "La solidification",
+        "La fusion",
+        "La sublimation",
+        "La condensation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fusion est le changement d'état physique qui fait passer un corps du solide au liquide."
+    },
+    {
+      "question": "Laquelle de ces transformations est un phénomène chimique ?",
+      "options": [
+        "L'ébullition de l'eau",
+        "La fusion de la glace",
+        "La combustion du butane",
+        "La dissolution du sel dans l'eau"
+      ],
+      "correctIndex": 2,
+      "explanation": "La combustion produit de nouvelles substances, c'est un phénomène chimique."
+    },
+    {
+      "question": "Comment qualifie-t-on un gaz car il peut occuper tout le volume qu'on lui offre ?",
+      "options": [
+        "Incompressible",
+        "Fluide",
+        "Expansible",
+        "Rigide"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un gaz est expansible et compressible."
+    },
+    {
+      "question": "Le givre observé dans un réfrigérateur provient de :",
+      "options": [
+        "Une fusion",
+        "Une solidification de la vapeur d'eau",
+        "Une ébullition",
+        "Une liquéfaction"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le givre est formé par le passage direct de la vapeur d'eau à l'état solide (ou condensation solide)."
+    }
+  ],
+  "fiche_memo": [
+    "La physique et la chimie étudient la matière et ses transformations.",
+    "Un phénomène physique ne modifie pas la nature intime de la matière (réversible le plus souvent).",
+    "Un phénomène chimique crée de nouvelles substances appelées produits à partir de réactifs.",
+    "Les trois états principaux de la matière sont : solide, liquide et gaz.",
+    "Les changements d'état s'effectuent par apport ou perte de chaleur (fusion, solidification, vaporisation, liquéfaction, sublimation).",
+    "Un liquide a un volume propre mais pas de forme propre.",
+    "Un gaz n'a ni forme propre ni volume propre : il est compressible et expansible."
+  ],
+  "lexique": [
+    {
+      "terme": "Phénomène physique",
+      "definition": "Transformation ne modifiant pas la nature de la matière."
+    },
+    {
+      "terme": "Phénomène chimique",
+      "definition": "Transformation au cours de laquelle de nouvelles substances sont créées."
+    },
+    {
+      "terme": "Fusion",
+      "definition": "Passage de l'état solide à l'état liquide."
+    },
+    {
+      "terme": "Vaporisation",
+      "definition": "Passage de l'état liquide à l'état gazeux."
+    },
+    {
+      "terme": "Sublimation",
+      "definition": "Passage direct de l'état solide à l'état gazeux."
+    },
+    {
+      "terme": "Expansible",
+      "definition": "Caractéristique d'un gaz qui lui permet d'occuper tout l'espace disponible."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Introduction aux sciences physiques : distinction entre phénomènes physiques et chimiques, étude des états de la matière et de leurs changements."
+}

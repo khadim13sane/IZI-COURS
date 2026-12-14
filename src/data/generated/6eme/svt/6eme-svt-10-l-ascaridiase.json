@@ -1,0 +1,254 @@
+{
+  "id": "6eme-svt-10-l-ascaridiase",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 10,
+  "titre_chapitre": "L’ascaridiase",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Recenser les manifestations de l'ascaridiase à partir de discussions et de situations cliniques.",
+    "Faire une synthèse rigoureuse des manifestations cliniques de l'ascaridiase.",
+    "Identifier l'ascaris à partir de descriptions réelles ou de documents photographiques.",
+    "Identifier les œufs d'ascaris par l'observation microscopique de lames minces.",
+    "Découvrir et expliquer le mode de transmission de l'agent pathogène à partir de textes documentaires.",
+    "Schématiser le cycle de développement de l'ascaris à partir de stades présentés dans le désordre.",
+    "Proposer des mesures de prévention efficaces contre l'ascaridiase en se basant sur la connaissance du cycle parasitaire."
+  ],
+  "prerequis": [
+    "Notion d'hygiène corporelle et alimentaire.",
+    "Connaissance générale des microbes et des parasites de l'environnement.",
+    "Observation d'éléments biologiques à l'aide d'instruments simples ou de schémas."
+  ],
+  "sections": [
+    {
+      "titre": "1. Manifestations cliniques et identification de l'ascaris",
+      "explication_complete": [
+        "L'ascaridiase est une parasitose intestinale très répandue chez l'enfant en milieu tropical, notamment au Sénégal où les conditions climatiques et environnementales peuvent favoriser sa propagation. L'agent responsable de cette affection est l'ascaris, scientifiquement connu sous le nom d'Ascaris lumbricoides. Il s'agit d'un ver rond, parasite spécifique de l'espèce humaine, qui vit dans l'intestin grêle.",
+        "Les manifestations cliniques de l'ascaridiase, communément appelées symptômes, sont variées et traduisent la présence et la migration du parasite dans l'organisme. Au tout début de l'infestation, lors du passage des larves par les poumons, le patient peut présenter des accès de toux persistants, rappelant parfois une affection respiratoire. On observe également des signes généraux tels qu'un affaiblissement physique, un amaigrissement progressif, ainsi qu'une perte d'appétit marquée.",
+        "Au niveau digestif, les signes cliniques se manifestent par des nausées, des vomissements, des ballonnements abdominaux, des douleurs abdominales récurrentes et des épisodes de diarrhée. Chez l'enfant, ces troubles retentissent négativement sur la croissance et la vitalité. L'examen parasitologique des selles, prescrit par le médecin ou l'infirmier après consultation dans une structure de santé, permet de confirmer le diagnostic en révélant la présence caractéristique d'œufs d'ascaris au microscope."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'ascaris et de l'ascaridiase",
+          "contenu": "L'ascaris est un ver cylindrique (nématode) blanc ou rosé, mesurant plusieurs dizaines de centimètres à l'état adulte. L'ascaridiase est la maladie parasitaire causée par la présence et le développement de l'ascaris dans le tube digestif de l'homme."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente avec le ver de terre",
+          "contenu": "Bien que l'ascaris soit un ver rond et mouvant comme le ver de terre, il ne faut jamais les confondre. L'ascaris est un parasite strict de l'organisme humain, tandis que le ver de terre vit librement dans le sol humide et participe à l'enrichissement de la terre."
+        }
+      ]
+    },
+    {
+      "titre": "2. Mode de transmission et cycle de développement de l'ascaris",
+      "explication_complete": [
+        "La transmission de l'ascaridiase est intimement liée au péril fécal, un ensemble de maladies transmises par les excréments, les vomissements ou les urines contaminés. La femelle d'ascaris, une fois fécondée dans l'intestin de l'hôte, pond des milliers d'œufs microscopiques qui sont rejetés à l'extérieur avec les selles.",
+        "Ces œufs se retrouvent disséminés à la surface du sol par les eaux de pluie, les eaux d'égout ou le ruissellement. La contamination de l'homme se fait par voie orale, le plus souvent par l'ingestion d'aliments souillés (légumes mal lavés arrosés avec des eaux usées ou de fosses septiques) ou par la manipulation d'objets et de sols souillés suivie du port des mains sales à la bouche, particulièrement chez les enfants qui jouent dans le sable.",
+        "Une fois ingéré, l'œuf parvient dans l'intestin grêle de l'homme où la larve éclot. Cette larve entame alors une migration extraordinaire dans l'organisme : elle traverse la paroi intestinale, gagne les vaisseaux sanguins, passe par les capillaires pulmonaires au bout de trois jours, puis remonte par les bronchioles et la trachée-artère. Déglutie à nouveau, elle redescend dans le tube digestif pour s'établir définitivement dans l'intestin grêle, où elle subit une dernière mue pour devenir un ver adulte capable à son tour de pondre."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Compréhension du cycle parasitaire",
+          "contenu": "Pour restituer ou schématiser le cycle de l'ascaris, il faut respecter l'ordre chronologique : ingestion de l'œuf contaminant -> éclosion dans l'intestin -> migration sanguine et pulmonaire (toux) -> retour au tube digestif -> ver adulte dans l'intestin grêle -> ponte et rejet des œufs par les selles."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une situation de contamination familiale",
+          "contenu": "Dans une famille consommant des légumes arrosés par des eaux de fosses septiques, plusieurs membres développent l'ascaridiase. Explication : les eaux des fosses contiennent des œufs d'ascaris éliminés par un malade. En arrosant les cultures maraîchères, ces œufs se déposent sur les aliments crus qui, consommés sans lavage rigoureux, introduisent le parasite dans l'organisme."
+        }
+      ]
+    },
+    {
+      "titre": "3. Prophylaxie et moyens de prévention contre l'ascaridiase",
+      "explication_complete": [
+        "La lutte contre l'ascaridiase repose sur des mesures d'hygiène rigoureuses individuelles et collectives visant à interrompre le cycle de développement du parasite. Étant donné que la contamination se fait par voie digestive à partir de matières fécales contaminées, la prévention exige une prise de conscience communautaire.",
+        "Parmi les actions de prévention indispensables, citons le lavage systématique et soigneux des mains au savon avant chaque repas et après chaque passage aux toilettes. Il est également impératif de laver abondamment à l'eau propre, et éventuellement de cuire, les légumes consommés crus, en évitant formellement l'arrosage des cultures maraîchères avec des eaux usées non traitées.",
+        "Sur le plan de l'hygiène du cadre de vie, la construction et l'utilisation correcte de latrines hygiéniques, l'élimination adéquate des excréments, ainsi que la protection des aliments contre les poussières, le vent et les insectes vecteurs (comme les mouches) constituent les piliers fondamentaux pour éradiquer l'ascaridiase dans les foyers et les écoles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règles d'or de la prévention",
+          "contenu": "1. Se laver les mains au savon.\n2. Laver soigneusement les fruits et légumes crus.\n3. Utiliser des latrines et éviter de déféquer à l'air libre.\n4. Protéger les aliments contre les mouches et la poussière."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions des termes clés",
+      "enonce": "Définis les mots ou groupes de mots suivants : Ascaris, infestation, cycle de développement, parasite, symptôme.",
+      "corrige_etapes": [
+        "Ascaris : Ver rond parasite de l'intestin grêle de l'homme.",
+        "Infestation : Pénétration et développement de parasites à l'intérieur d'un organisme vivant.",
+        "Cycle de développement : Ensemble des étapes successives par lesquelles passe un organisme depuis l'œuf jusqu'à l'adulte capable de se reproduire.",
+        "Parasite : Organisme vivant qui vit aux dépens d'un autre organisme appelé hôte.",
+        "Symptôme : Manifestation clinique ou signe apparent (toux, douleur, nausée) traduisant l'existence d'une maladie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou Faux",
+      "enonce": "Recopie le numéro de chacune de ces affirmations puis écris V si elle est juste ou F si elle est fausse : 1- L'ascaris est un ver de terre. 2- Les œufs d'ascaris éclosent dans l'intestin de l'homme. 3- L'ascaridiose est une maladie du péril fécal. 4- Le péril fécal est un groupe de maladies transmises par les excréments, les vomissements ou par les urines.",
+      "corrige_etapes": [
+        "1- F (L'ascaris est un ver parasite intestinal, non un ver de terre).",
+        "2- V (Les œufs ingérés éclosent effectivement dans l'intestin grêle de l'homme).",
+        "3- V (L'ascaridiose se transmet par l'intermédiaire de matières fécales contaminées).",
+        "4- V (Définition exacte du péril fécal)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Association de termes et de définitions",
+      "enonce": "Associe chaque chiffre de la colonne A à la lettre correspondante de la colonne B. Colonne A : 1. Infestation, 2. Ascaris, 3. Hôte intermédiaire, 4. Embryons, 5. Ascaridiose. Colonne B : a. Infestation par les ascaris, b. Ver intestinal rond spécifique à l'homme, c. Pénétration dans l'organisme de parasites, d. Animal par qui passe nécessairement le parasite avant d'infester l'homme, e. Œuf au début de son développement.",
+      "corrige_etapes": [
+        "1 - c (Infestation : Pénétration dans l'organisme de parasites)",
+        "2 - b (Ascaris : Ver intestinal rond spécifique à l'homme)",
+        "3 - d (Hôte intermédiaire : Animal par qui passe nécessairement le parasite avant d'infester l'homme)",
+        "4 - e (Embryons : Œuf au début de son développement)",
+        "5 - a (Ascaridiose : Infestation par les ascaris)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyse de texte et relevé des symptômes",
+      "enonce": "Un enfant présente des accès de toux, de l'affaiblissement, un amaigrissement, des nausées, des vomissements, des ballonnements, des douleurs abdominales, des diarrhées et un manque d'appétit. L'examen des selles révèle des œufs d'ascaris. Relève dans ce texte les mots ou expressions correspondant aux symptômes de l'ascaridiose.",
+      "corrige_etapes": [
+        "Identifier les manifestations cliniques décrites dans le texte.",
+        "Relever : accès de toux, affaiblissement, amaigrissement, nausées, vomissements, ballonnements, douleurs abdominales, diarrhées, manque d'appétit."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Schématisation du cycle de développement de l'ascaridiose",
+      "enonce": "À partir des informations du cours sur l'ascaridiase (pontes des œufs, dissémination par le sol, ingestion par l'homme, éclosion et migration larvaire dans l'intestin, les poumons et retour dans l'intestin grêle sous forme de ver adulte), réalise un schéma légendé illustrant le cycle de développement du parasite.",
+      "corrige_etapes": [
+        "1. Dessiner l'homme hébergeant l'ascaris adulte dans l'intestin grêle.",
+        "2. Indiquer le rejet des œufs par les selles dans l'environnement (sol, eaux).",
+        "3. Représenter la contamination par ingestion d'aliments souillés ou de mains sales.",
+        "4. Illustrer l'éclosion dans l'intestin et la migration vers les poumons (toux) puis le retour dans l'intestin grêle pour devenir adulte."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma circulaire ou en étapes montrant l'ascaris adulte dans l'intestin humain, le rejet des œufs par les selles sur le sol, la contamination par l'eau ou les aliments souillés, et la migration interne (intestin-poumons-intestin)."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'agent responsable de l'ascaridiase ?",
+      "options": [
+        "Le plasmodium",
+        "L'ascaris",
+        "Le ténia",
+        "L'amibe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ascaridiose est causée par l'ascaris (Ascaris lumbricoides), un ver rond parasite."
+    },
+    {
+      "question": "Où se développent principalement les vers adultes d'ascaris chez l'homme ?",
+      "options": [
+        "Dans l'estomac",
+        "Dans l'intestin grêle",
+        "Dans le foie",
+        "Dans les poumons"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ascaris adulte vit et se reproduit dans l'intestin grêle de l'homme."
+    },
+    {
+      "question": "Quel organe les larves d'ascaris traversent-elles lors de leur migration dans le corps humain ?",
+      "options": [
+        "Le cœur uniquement",
+        "Les poumons",
+        "Les reins",
+        "Le cerveau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après l'éclosion dans l'intestin, les larves migrent par les vaisseaux sanguins et passent par les poumons (capillaires pulmonaires et bronchioles)."
+    },
+    {
+      "question": "À quel groupe de maladies appartient l'ascaridiase ?",
+      "options": [
+        "Les maladies vectorielles",
+        "Les maladies du péril fécal",
+        "Les maladies respiratoires",
+        "Les maladies génétiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ascaridiase est transmise par l'intermédiaire des excréments, ce qui en fait une maladie du péril fécal."
+    },
+    {
+      "question": "Quelle mesure préventive est efficace contre l'ascaridiase ?",
+      "options": [
+        "Dormir sous une moustiquaire",
+        "Se laver les mains au savon et laver les légumes crus",
+        "Vacciner tous les animaux domestiques",
+        "Éviter les piqûres d'insectes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le lavage des mains au savon et le lavage soigneux des aliments crus empêchent l'ingestion des œufs d'ascaris."
+    },
+    {
+      "question": "Comment confirme-t-on la présence d'ascaris chez un patient lors d'une consultation ?",
+      "options": [
+        "Par une radiographie des os",
+        "Par un examen parasitologique des selles",
+        "Par une prise de tension artérielle",
+        "Par un examen de la vue"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'examen des selles révèle la présence d'œufs d'ascaris pondus par les femelles."
+    }
+  ],
+  "fiche_memo": [
+    "L'ascaridiase est une parasitose intestinale due à l'ascaris (ver rond).",
+    "Les symptômes incluent des toux (lors du passage pulmonaire), des troubles digestifs (nausées, vomissements, douleurs) et un affaiblissement général.",
+    "La transmission est liée au péril fécal par l'ingestion d'œufs présents sur des aliments souillés ou par des mains sales.",
+    "Le cycle comprend une phase d'ingestion, une éclosion intestinale, une migration par les poumons puis un retour dans l'intestin grêle.",
+    "La prévention repose sur l'hygiène corporelle (lavage des mains au savon), le lavage des aliments crus et l'utilisation correcte de latrines."
+  ],
+  "lexique": [
+    {
+      "terme": "Ascaris",
+      "definition": "Ver rond parasite de l'intestin grêle de l'homme."
+    },
+    {
+      "terme": "Ascaridiase",
+      "definition": "Maladie parasitaire provoquée par la présence d'ascaris dans l'organisme."
+    },
+    {
+      "terme": "Infestation",
+      "definition": "Pénétration et développement de parasites dans l'organisme."
+    },
+    {
+      "terme": "Péril fécal",
+      "definition": "Ensemble de maladies transmises par l'intermédiaire des excréments, des vomissements ou des urines."
+    },
+    {
+      "terme": "Symptôme",
+      "definition": "Signe clinique apparent d'une maladie."
+    },
+    {
+      "terme": "Prophylaxie",
+      "definition": "Ensemble des mesures destinées à prévenir l'apparition ou la propagation d'une maladie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Etude de l'ascaridiase, maladie parasitaire due à l'ascaris : manifestations cliniques, mode de transmission par le péril fécal, cycle de développement et mesures de prévention."
+}

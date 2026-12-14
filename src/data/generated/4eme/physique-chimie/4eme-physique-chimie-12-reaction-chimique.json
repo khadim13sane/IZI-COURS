@@ -1,0 +1,250 @@
+{
+  "id": "4eme-physique-chimie-12-reaction-chimique",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "REACTION CHIMIQUE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les réactifs des produits d'une réaction chimique.",
+    "Donner la signification d'une réaction chimique.",
+    "Utiliser la loi de conservation de la matière.",
+    "Ecrire l'équation-bilan d'une réaction chimique.",
+    "Donner la signification de l'équation-bilan aux échelles macroscopique et microscopique.",
+    "Résoudre des problèmes de chimie sur les réactions chimiques.",
+    "Prendre des mesures de sécurité par rapport aux dangers de certaines réactions chimiques."
+  ],
+  "prerequis": [
+    "Notions de corps purs et de mélanges",
+    "Atomique et moléculaire de base",
+    "Masse et volume molaire"
+  ],
+  "sections": [
+    {
+      "titre": "1. Transformation chimique et réaction chimique",
+      "explication_complete": [
+        "Au cours d'une transformation chimique, des espèces chimiques initiales, appelées réactifs, se transforment pour donner de nouvelles espèces chimiques, appelées produits. Les liaisons chimiques entre les atomes sont rompues et de nouvelles liaisons se forment.",
+        "Une réaction chimique est la traduction symbolique de cette transformation chimique. Elle est mise en évidence par des paramètres observables tels que le changement de couleur, le dégagement d'un gaz, la variation de température ou la disparition complète d'un réactif."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'une réaction chimique",
+          "contenu": "Les réactifs sont les substances présentes au début de la transformation. Les produits sont les substances formées à l'issue de la transformation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre transformation physique et chimique",
+          "contenu": "Une fusion ou une évaporation est une transformation physique car il n'y a pas formation de nouvelles espèces chimiques, contrairement à la transformation chimique."
+        }
+      ],
+      "formules": [
+        "\\text{Réactifs} \\rightarrow \\text{Produits}"
+      ]
+    },
+    {
+      "titre": "2. Loi de conservation de la matière et équation-bilan",
+      "explication_complete": [
+        "Établie par Antoine Lavoisier, la loi de conservation de la matière stipule qu'au cours d'une réaction chimique, il n'y a ni perte ni création d'atomes : la masse totale des réactifs est égale à la masse totale des produits formés.",
+        "L'équation-bilan d'une réaction chimique s'écrit en utilisant les formules chimiques des corps purs en jeu et en respectant la conservation du nombre d'atomes de chaque type grâce à des coefficients stœchiométriques."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment équilibrer une équation chimique",
+          "contenu": "On commence par identifier les réactifs et les produits. On ajuste ensuite les coefficients stœchiométriques pour que le nombre d'atomes de chaque élément chimique soit identique dans les deux membres de l'équation."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Combustion du carbone",
+          "contenu": "C + O_2 \\rightarrow CO_2",
+          "conclusion": "Un atome de carbone et deux atomes d'oxygène de chaque côté : l'équation est équilibrée."
+        }
+      ],
+      "formules": [
+        "m_{\\text{reactifs}} = m_{\\text{produits}}",
+        "aA + bB \\rightarrow cC + dD"
+      ]
+    },
+    {
+      "titre": "3. Bilans molaire, massique et volumique",
+      "explication_complete": [
+        "Les proportions des réactifs et des produits obéissent aux coefficients stœchiométriques de l'équation-bilan. Le bilan molaire permet de relier les quantités de matière en moles.",
+        "Le bilan massique utilise les masses molaires atomiques et moléculaires pour déterminer les masses correspondantes. Le bilan volumique s'applique aux gaz parfaits en utilisant le volume molaire $V_M$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Relations fondamentales",
+          "contenu": "n = \\frac{m}{M} \\quad \\text{et} \\quad V = n \\times V_M"
+        }
+      ],
+      "formules": [
+        "n = \\frac{m}{M}",
+        "V = n \\times V_M"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Maîtrise de connaissances",
+      "enonce": "Compléter les phrases par les mots qui conviennent : exothermique, disparaissent, réaction chimique, produits, apparaissent, réactifs. Il y a transformation chimique lorsque des espèces chimiques appelées réactifs ... et que d'autres appelées produits ...",
+      "corrige_etapes": [
+        "Identifier les termes appropriés du cours.",
+        "Compléter : Il y a transformation chimique lorsque des espèces chimiques appelées réactifs disparaissent et que d'autres appelées produits apparaissent.",
+        "La transformation chimique limitée aux réactifs et aux produits s'appelle réaction chimique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Équilibrage d'équations chimiques",
+      "enonce": "Équilibrer les équations suivantes : 1) Na + O_2 \\rightarrow Na_2O ; 2) H_2 + O_2 \\rightarrow H_2O ; 3) CuO + C \\rightarrow Cu + CO_2",
+      "corrige_etapes": [
+        "1) 4 Na + O_2 \\rightarrow 2 Na_2O",
+        "2) 2 H_2 + O_2 \\rightarrow 2 H_2O",
+        "3) 2 CuO + C \\rightarrow 2 Cu + CO_2"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Bilan massique de l'aluminothermie",
+      "enonce": "Pour souder des rails de chemin de fer, on utilise l'aluminothermie. Un mélange d'aluminium et d'oxyde de fer (Fe_2O_3) réagit pour former du fer et de l'oxyde d'aluminium Al_2O_3. On veut obtenir 112 g de fer. Quelle masse minimale d'oxyde de fer et d'aluminium doit-on employer ? On donne M(Fe) = 56 g/mol, M(Al) = 27 g/mol, M(O) = 16 g/mol.",
+      "corrige_etapes": [
+        "Ecrire l'équation équilibrée : Fe_2O_3 + 2 Al \\rightarrow 2 Fe + Al_2O_3",
+        "Calculer la quantité de matière de fer : n(Fe) = \\frac{m}{M} = \\frac{112}{56} = 2 \\text{ mol}",
+        "Déduire la quantité de Fe_2O_3 nécessaire : n(Fe_2O_3) = \\frac{n(Fe)}{2} = 1 \\text{ mol}",
+        "Calculer la masse de Fe_2O_3 : m = 1 \\times (2 \\times 56 + 3 \\times 16) = 160 \\text{ g}",
+        "Calculer la masse d'aluminium : n(Al) = n(Fe) = 2 \\text{ mol}, donc m(Al) = 2 \\times 27 = 54 \\text{ g}"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "La photosynthèse",
+      "enonce": "La photosynthèse permet aux plantes de fabriquer du glucose (C_6H_{12}O_6) et du dioxygène à partir de dioxyde de carbone et d'eau. Écris et équilibre l'équation de cette réaction.",
+      "corrige_etapes": [
+        "Identifier les réactifs : dioxyde de carbone (CO_2) et eau (H_2O).",
+        "Identifier les produits : glucose (C_6H_{12}O_6) et dioxygène (O_2).",
+        "Ecrire l'équation non équilibrée : CO_2 + H_2O \\rightarrow C_6H_{12}O_6 + O_2",
+        "Équilibrer l'équation : 6 CO_2 + 6 H_2O \\rightarrow C_6H_{12}O_6 + 6 O_2"
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma simplifié de la photosynthèse montrant une plante absorbant l'eau et le dioxyde de carbone sous l'effet de la lumière solaire et rejetant du dioxygène."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on les espèces chimiques initiales lors d'une réaction ?",
+      "options": [
+        "Les produits",
+        "Les réactifs",
+        "Les solvants",
+        "Les catalyseurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les réactifs sont les substances présentes au début de la transformation chimique."
+    },
+    {
+      "question": "Que stipule la loi de Lavoisier ?",
+      "options": [
+        "La masse diminue au cours d'une réaction",
+        "La masse augmente au cours d'une réaction",
+        "La masse totale des réactifs est égale à la masse totale des produits",
+        "Le volume se conserve toujours"
+      ],
+      "correctIndex": 2,
+      "explanation": "La loi de conservation de la matière indique que rien ne se perd, rien ne se crée, tout se transforme."
+    },
+    {
+      "question": "Quelle est l'unité de la masse molaire ?",
+      "options": [
+        "g",
+        "mol",
+        "g/mol",
+        "L/mol"
+      ],
+      "correctIndex": 2,
+      "explanation": "La masse molaire s'exprime en grammes par mole (g/mol)."
+    },
+    {
+      "question": "Quel est le volume molaire d'un gaz dans les conditions usuelles du programme ?",
+      "options": [
+        "22,4 L/mol",
+        "24 L/mol",
+        "28 L/mol",
+        "10 L/mol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le volume molaire est couramment pris égal à 24 L/mol dans les exercices du niveau quatrième."
+    },
+    {
+      "question": "Comment appelle-t-on une réaction qui dégage de la chaleur ?",
+      "options": [
+        "Endothermique",
+        "Exothermique",
+        "Athermique",
+        "Thermique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une réaction exothermique libère de l'énergie thermique dans son environnement."
+    },
+    {
+      "question": "Quel gaz est produit lors de la combustion complète du carbone ?",
+      "options": [
+        "Monoxyde de carbone",
+        "Dioxyde de carbone",
+        "Dioxygène",
+        "Diazote"
+      ],
+      "correctIndex": 1,
+      "explanation": "La combustion complète du carbone produit exclusivement du dioxyde de carbone (CO_2)."
+    }
+  ],
+  "fiche_memo": [
+    "Une transformation chimique modifie la nature de la matière : les réactifs disparaissent et les produits apparaissent.",
+    "La loi de conservation de la matière de Lavoisier garantit que la masse totale se conserve.",
+    "L'équation-bilan traduit la conservation des atomes en nombre et en type.",
+    "Le nombre de moles se calcule par la relation n = m / M.",
+    "Le volume d'un gaz se calcule par V = n \\times V_M.",
+    "Les coefficients stœchiométriques s'ajustent pour équilibrer l'équation chimique."
+  ],
+  "lexique": [
+    {
+      "terme": "Réactif",
+      "definition": "Espèce chimique présente au début d'une transformation chimique."
+    },
+    {
+      "terme": "Produit",
+      "definition": "Espèce chimique formée au cours d'une transformation chimique."
+    },
+    {
+      "terme": "Équation-bilan",
+      "definition": "Écriture symbolique d'une réaction chimique utilisant les formules des corps purs."
+    },
+    {
+      "terme": "Masse molaire",
+      "definition": "Masse d'une mole d'entités chimiques, exprimée en g/mol."
+    },
+    {
+      "terme": "Volume molaire",
+      "definition": "Volume occupé par une mole de gaz dans des conditions données."
+    },
+    {
+      "terme": "Exothermique",
+      "definition": "Qualifie une réaction chimique qui dégage de la chaleur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie CHIMIE",
+  "resume_court": "Etude des transformations chimiques, de la conservation de la matière et des calculs stœchiométriques (bilans massiques, molaires et volumiques)."
+}

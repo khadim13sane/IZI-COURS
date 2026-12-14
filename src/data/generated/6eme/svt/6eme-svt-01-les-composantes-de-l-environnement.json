@@ -1,0 +1,216 @@
+{
+  "id": "6eme-svt-01-les-composantes-de-l-environnement",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Les composantes de l’environnement",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les composantes de l'environnement",
+    "Classer les composantes de l'environnement selon des critères déterminés",
+    "Réaliser un herbier",
+    "Réaliser une collection d'animaux"
+  ],
+  "prerequis": [
+    "Observations de la nature au cours de l'école élémentaire",
+    "Notion de vivant et de non-vivant dans le langage courant"
+  ],
+  "sections": [
+    {
+      "titre": "1. Définition et découverte de l'environnement",
+      "explication_complete": [
+        "L'environnement désigne tout ce qui nous entoure. Il englobe l'ensemble des éléments naturels et artificiels, vivants ou non vivants, qui se trouvent dans un espace donné et interagissent entre eux.",
+        "Dans un paysage sénégalais, que ce soit dans un milieu urbain comme Dakar ou dans un milieu naturel comme une zone rurale de la Casamance, l'environnement se compose d'une multitude d'éléments variés : des êtres vivants (arbres, animaux, hommes) et des éléments non vivants (roches, eau, air, constructions humaines)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'environnement",
+          "contenu": "L'environnement est l'ensemble des éléments biotiques (vivants) et abiotiques (non vivants) qui entourent un organisme ou un être humain."
+        }
+      ]
+    },
+    {
+      "titre": "2. Le monde vivant et le monde non vivant",
+      "explication_complete": [
+        "Les composantes de l'environnement peuvent être scindées en deux grandes catégories fondamentales : le monde vivant et le monde non vivant.",
+        "Un être vivant se caractérise par des propriétés biologiques précises : il naît, grandit, se nourrit, se reproduit et meurt. Il respire et réagit aux stimuli de son milieu. Exemples : les moustiques, les baobabs, les oiseaux, les humains.",
+        "Le monde non vivant, ou milieu physique, regroupe les éléments minéraux et les créations artificielles qui ne possèdent pas les attributs de la vie. Exemples : l'eau du fleuve Sénégal, le sable de la plage, les roches, l'air, ainsi que les objets fabriqués par l'homme comme les voitures ou les bâtiments."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent sur le mouvement",
+          "contenu": "Attention, tous les êtres vivants ne se déplacent pas. Par exemple, les végétaux (arbres, fleurs, herbes) sont des êtres vivants fixés au sol qui ne se déplacent pas d'un endroit à un autre."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Classement des éléments",
+          "contenu": "Dans la liste (Mur, Arbre, Roche, Eau, Oiseau, Papillon), les éléments vivants sont l'arbre, l'oiseau et le papillon. Les éléments non vivants sont le mur, la roche et l'eau."
+        }
+      ]
+    },
+    {
+      "titre": "3. Classification des composantes de l'environnement",
+      "explication_complete": [
+        "Pour mieux étudier l'environnement, on le classe généralement en trois grands groupes : les animaux, les végétaux et le milieu physique.",
+        "Les animaux regroupent tous les êtres vivants mobiles ou capables de se mouvoir à un moment de leur cycle de vie, se nourrissant d'autres êtres vivants (ex. : mouton, pigeon, moustique).",
+        "Les végétaux regroupent les plantes chlorophylliennes, généralement fixées au sol, capables de fabriquer leur propre matière organique (ex. : manguier, herbe, arachide).",
+        "Le milieu physique englobe l'eau, l'air, le sol et les roches qui constituent le support indispensable à la vie de ces organismes."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode de classification",
+          "contenu": "Face à un paysage ou une image, commencez par lister tous les éléments visibles, puis posez-vous la question de leur appartenance au vivant (animaux, végétaux) ou au non-vivant (milieu physique)."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Monde vivant et monde non vivant",
+      "enonce": "1. Quelle est la différence fondamentale entre le monde vivant et le monde non vivant ? 2. Parmi la liste suivante : Mur, Arbre, Roche, Eau, Oiseau, Papillon, Fleur, Mouche, Air, Fer, classe les éléments dans un tableau comportant deux colonnes : Eléments vivants et Eléments non vivants.",
+      "corrige_etapes": [
+        "1. Le monde vivant est constitué d'organismes qui naissent, grandissent, se nourrissent, se reproduisent et meurent. Le monde non vivant regroupe les éléments minéraux et les objets qui ne manifestent pas ces propriétés.",
+        "2. Tableau complété :\n- Eléments vivants : Arbre, Oiseau, Papillon, Fleur, Mouche.\n- Eléments non vivants : Mur, Roche, Eau, Air, Fer."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou Faux et correction",
+      "enonce": "Parmi les phrases suivantes, identifie les justes et corrige les fausses : 1. Un être vivant grandit, se nourrit, se reproduit et meurt. 2. Tous les êtres vivants se déplacent. 3. La fleur fait partie du vivant. 4. L'eau est une composante minérale de l'environnement. 5. L'homme ne fait pas partie des animaux.",
+      "corrige_etapes": [
+        "1. Vraie.",
+        "2. Fausse. Correction : Tous les êtres vivants ne se déplacent pas, les végétaux sont fixés au sol.",
+        "3. Vraie.",
+        "4. Vraie.",
+        "5. Fausse. Correction : L'homme fait partie du règne animal (mammifère)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Recherche de l'intrus",
+      "enonce": "Recopie chaque suite de mots et souligne le mot qui n'a aucun rapport avec les autres (l'intrus) : Suite 1 : sol, arbre, roche, air, eau. Suite 2 : animal, végétal, se reproduire, roche, se nourrir. Suite 3 : herbe, champignon, arbre, eau, grenouille. Suite 4 : araignée, papillon, pommier, lézard, poule.",
+      "corrige_etapes": [
+        "Suite 1 : sol, roche, air, eau sont des éléments non vivants ; l'intrus est arbre (élément vivant).",
+        "Suite 2 : animal, végétal, se reproduire, se nourrir concernent le vivant ; l'intrus est roche.",
+        "Suite 3 : herbe, champignon, arbre, grenouille sont des êtres vivants ; l'intrus est eau.",
+        "Suite 4 : araignée, papillon, lézard, poule sont des animaux ; l'intrus est pommier (végétal)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'un paysage naturel",
+      "enonce": "À partir de la liste suivante : eau, voiture, pigeon, route, roche, herbe, bâtiment, air, mouton, sol, manguier, classe ces éléments de l'environnement en trois groupes : Animaux, Végétaux, Milieu physique.",
+      "corrige_etapes": [
+        "Analyser chaque nom de la liste pour déterminer sa nature exacte.",
+        "Groupe Animaux : pigeon, mouton.",
+        "Groupe Végétaux : herbe, manguier.",
+        "Groupe Milieu physique : eau, voiture (artificiel mais composante de l'environnement urbain/routier), route, roche, bâtiment, air, sol."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lequel de ces éléments appartient au monde vivant ?",
+      "options": [
+        "Une roche",
+        "Un baobab",
+        "L'eau du robinet",
+        "Un rocher"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le baobab est un végétal, c'est donc un être vivant."
+    },
+    {
+      "question": "Quelle est une caractéristique commune à tous les êtres vivants ?",
+      "options": [
+        "Se déplacer en marchant",
+        "Posséder des feuilles",
+        "Naître, grandir et mourir",
+        "Vivre dans l'eau"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tous les êtres vivants partagent le cycle biologique de la naissance à la mort, en passant par la croissance."
+    },
+    {
+      "question": "L'air et l'eau font partie de quel ensemble ?",
+      "options": [
+        "Le monde vivant",
+        "Le milieu physique",
+        "Les végétaux",
+        "Les animaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'air et l'eau sont des éléments non vivants qui composent le milieu physique."
+    },
+    {
+      "question": "Quel groupe contient uniquement des végétaux ?",
+      "options": [
+        "Manguier, herbe, mouton",
+        "Arbre, fleur, herbe",
+        "Pigeon, papillon, manguier",
+        "Roche, sol, eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Arbre, fleur et herbe sont tous des végétaux."
+    },
+    {
+      "question": "L'homme fait-il partie du monde vivant ?",
+      "options": [
+        "Non, il fabrique des machines",
+        "Oui, c'est un être vivant appartenant aux animaux",
+        "Non, il fait partie du milieu physique",
+        "Oui, mais il n'a pas besoin d'eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'homme est un être vivant et se classe parmi les animaux (mammifères)."
+    }
+  ],
+  "fiche_memo": [
+    "L'environnement regroupe tout ce qui entoure un être vivant.",
+    "Il se divise en deux grands mondes : le monde vivant et le monde non vivant.",
+    "Les êtres vivants naissent, se nourrissent, grandissent, se reproduisent et meurent.",
+    "Les végétaux sont des êtres vivants fixés au sol, tandis que la plupart des animaux se déplacent.",
+    "Le milieu physique comprend l'eau, l'air, le sol et les roches.",
+    "On classe les éléments en trois catégories principales : animaux, végétaux et milieu physique."
+  ],
+  "lexique": [
+    {
+      "terme": "Environnement",
+      "definition": "Ensemble des éléments naturels et artificiels, vivants ou non vivants, qui entourent un organisme."
+    },
+    {
+      "terme": "Être vivant",
+      "definition": "Organisme capable de naître, grandir, se nourrir, se reproduire et mourir."
+    },
+    {
+      "terme": "Milieu physique",
+      "definition": "Ensemble des éléments non vivants de l'environnement (eau, air, sol, roches)."
+    },
+    {
+      "terme": "Végétal",
+      "definition": "Être vivant chlorophyllien, généralement fixé au sol."
+    },
+    {
+      "terme": "Animal",
+      "definition": "Être vivant doué de sensibilité et généralement capable de mouvement."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des composantes de l'environnement, distinction entre le monde vivant et le monde non vivant, et classification en animaux, végétaux et milieu physique."
+}

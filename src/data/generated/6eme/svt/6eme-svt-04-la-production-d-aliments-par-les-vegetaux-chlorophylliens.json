@@ -1,0 +1,202 @@
+{
+  "id": "6eme-svt-04-la-production-d-aliments-par-les-vegetaux-chlorophylliens",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La production d’aliments par les végétaux chlorophylliens",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Démontrer la production de matière par les végétaux chlorophylliens",
+    "Expliquer des résultats expérimentaux réalisés en classe ou relatés par des documents portant sur l'importance des plantes vertes",
+    "Expliquer l'importance vitale des végétaux chlorophylliens dans la Biosphère"
+  ],
+  "prerequis": [
+    "Notion de vivant et de non-vivant",
+    "Besoin en eau et sels minéraux des plantes",
+    "Utilisation du matériel de laboratoire de base"
+  ],
+  "sections": [
+    {
+      "titre": "1. Définitions et notions fondamentales : autotrophie et hétérotrophie",
+      "explication_complete": [
+        "Dans la nature, l'ensemble des êtres vivants se distingue par sa manière de se procurer la matière nécessaire à sa survie, à sa croissance et à son développement. On distingue principalement les organismes autotrophes et les organismes hétérotrophes.",
+        "Un végétal chlorophyllien est une plante qui possède un pigment vert appelé la chlorophylle, contenu dans des organites cellulaires nommés chloroplastes. Grâce à ce pigment, il est capable de capter l'énergie lumineuse afin de fabriquer sa propre matière organique à partir d'éléments minéraux prélevés dans son environnement immédiat.",
+        "Une plante autotrophe (du grec autos qui signifie soi-même et trophe qui signifie nourrir) est donc un organisme vivant capable de synthétiser ses propres substances organiques (sucres, amidon, protéines) à partir de substances purement minérales ($CO_2$, eau, sels minéraux) et d'une source d'énergie externe (la lumière solaire).",
+        "À l'inverse, une plante hétérotrophe ou un animal est incapable de produire sa propre matière organique à partir de minéraux. Il dépend obligatoirement de la matière organique déjà élaborée par d'autres êtres vivants pour se nourrir. Les champignons non chlorophylliens et les animaux en sont de parfaits exemples."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Autotrophie vs Hétérotrophie",
+          "contenu": "Seuls les végétaux dotés de chlorophylle et exposés à la lumière sont autotrophes. Tous les autres êtres vivants (animaux, champignons) sont hétérotrophes."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent en évaluation",
+          "contenu": "Ne pas confondre l'eau et les sels minéraux (qui sont des substances minérales) avec les substances organiques produites par la plante comme les glucides."
+        }
+      ],
+      "formules": [
+        "\\text{Substances minérales} + \\text{Lumière} \\rightarrow \\text{Substances organiques} + \\text{Dioxygène}"
+      ]
+    },
+    {
+      "titre": "2. Mise en evidence de la production de matière organique",
+      "explication_complete": [
+        "Pour démontrer que les plantes vertes produisent de la matière organique, les scientifiques réalisent des expériences basées sur le suivi de la croissance pondérale et morphologique des végétaux au cours du temps.",
+        "Lors de la germination d'une graine de haricot ou de maïs placée dans un pot de terre arrosé régulièrement, on observe une augmentation continue de la taille et de la masse sèche de la plantule dès son exposition à la lumière. Cette production de matière ne peut provenir uniquement de la graine initiale qui s'épuise.",
+        "De plus, l'analyse des échanges gazeux montre que la plante verte absorbe du dioxyde de carbone ($CO_2$) de l'air ambiant de manière proportionnelle à son activité photosynthétique. La diminution du taux de $CO_2$ dans une enceinte fermée hermétiquement prouve sa consommation par le végétal chlorophyllien en présence de lumière."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'un tableau de mesures de croissance",
+          "contenu": "Pour exploiter un tableau de données, il faut d'abord identifier les variables (temps en abscisse, taille ou masse en ordonnée), décrire l'évolution (augmentation, stagnation, diminution) puis l'expliquer en faisant référence aux apports nutritifs et lumineux."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Consommation de dioxyde de carbone",
+          "contenu": "Si le pourcentage de $CO_2$ passe de $90\\%$ à $0\\%$ en 8 jours dans une enceinte isolée contenant une plante verte à la lumière, cela démontre que la plante utilise activement ce gaz pour sa nutrition carbonée."
+        }
+      ],
+      "formules": [
+        "\\text{Dioxyde de carbone} (CO_2) + \\text{Eau} (H_2O) \\xrightarrow{\\text{Lumière}} \\text{Matière organique} + \\text{Dioxygène} (O_2)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions et classification des végétaux",
+      "enonce": "1- Définis les mots suivants : végétal chlorophyllien, plante autotrophe, plante hétérotrophe.\n2- Cite un exemple de végétal autotrophe et un exemple de végétal hétérotrophe.",
+      "corrige_etapes": [
+        "1a- Végétal chlorophyllien : Plante possédant un pigment vert (la chlorophylle) lui permettant de capter l'énergie lumineuse.",
+        "1b- Plante autotrophe : Organisme capable de fabriquer sa propre matière organique à partir d'éléments minéraux et de lumière.",
+        "1c- Plante hétérotrophe : Organisme incapable de fabriquer sa matière organique et qui se nourrit de matière organique préexistante.",
+        "2- Exemple autotrophe : Le manguier ou le niébé. Exemple hétérotrophe : Un champignon comme le champignon de Paris (ou laCuscute, plante parasite sans chlorophylle)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou Faux et correction",
+      "enonce": "Parmi les affirmations suivantes, recopie les exactes et corrige les inexactes :\na) Les végétaux chlorophylliens se nourrissent de substances organiques.\nb) En présence de la lumière, les plantes vertes absorbent du dioxyde de carbone.\nc) Les végétaux chlorophylliens produisent des aliments à partir de substances organiques.\nd) Les végétaux chlorophylliens absorbent de l'oxygène pour produire des aliments.",
+      "corrige_etapes": [
+        "a) Inexacte. Correction : Les végétaux chlorophylliens se nourrissent de substances minérales (eau, sels minéraux, dioxyde de carbone).",
+        "b) Exacte.",
+        "c) Inexacte. Correction : Les végétaux chlorophylliens produisent des substances organiques à partir de substances minérales.",
+        "d) Inexacte. Correction : Les végétaux chlorophylliens absorbent du dioxyde de carbone (et non de l'oxygène) pour produire des aliments."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Suivi de la croissance d'un plant de haricot",
+      "enonce": "Un élève sème une graine de haricot le 2 mars et mesure chaque jour la taille de la plante :\n- 4 mars : $2\\text{ mm}$\n- 5 mars : $5\\text{ mm}$\n- 6 mars : $10\\text{ mm}$\n- 7 mars : $15\\text{ mm}$\n- 8 mars : $20\\text{ mm}$\n- 9 mars : $25\\text{ mm}$\n1- Trace la courbe représentant la taille en fonction des dates.\n2- Décris l'évolution de la taille de la plante.\n3- Explique cette évolution.",
+      "corrige_etapes": [
+        "1- Traçage de la courbe avec les dates en abscisse ($X$) et la taille en millimètres en ordonnée ($Y$).",
+        "2- Description : La taille de la plante augmente régulièrement de façon continue pour passer de $2\\text{ mm}$ à $25\\text{ mm}$.",
+        "3- Explication : La plante absorbe l'eau, les sels minéraux du sol et utilise la lumière pour fabriquer sa propre matière organique, ce qui entraîne sa croissance en taille."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe montrant la croissance linéaire de la taille d'un plant de haricot en fonction des jours du mois de mars."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Relation entre $CO_2$ et plantes chlorophylliennes",
+      "enonce": "Dans une enceinte hermétique contenant une plante verte exposée à la lumière, on mesure le pourcentage de $CO_2$ sur 9 jours :\nJours : 1, 2, 3, 4, 5, 6, 7, 8, 9\n$CO_2$ (\\%) : 90, 85, 70, 55, 40, 25, 10, 0, 0\n1- Trace la courbe du pourcentage de $CO_2$ en fonction du temps.\n2- Décris l'évolution de ce pourcentage.\n3- Explique cette évolution.",
+      "corrige_etapes": [
+        "1- Représentation graphique du pourcentage de $CO_2$ en ordonnée en fonction du temps en jours en abscisse.",
+        "2- Le pourcentage de $CO_2$ diminue progressivement du jour 1 ($90\\%$) jusqu'à s'annuler totalement au jour 8 ($0\\%$), puis se stabilise à $0\\%$.",
+        "3- Explication : La plante verte absorbe le dioxyde de carbone présent dans l'enceinte pour réaliser sa production de matière organique sous l'effet de la lumière."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique représentant la baisse décroissante du taux de dioxyde de carbone de $90\\%$ à $0\\%$ sur une période de 9 jours."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'un végétal chlorophyllien ?",
+      "options": [
+        "Un végétal sans feuilles",
+        "Un végétal qui possède de la chlorophylle et produit sa matière",
+        "Un végétal qui se nourrit d'animaux",
+        "Un champignon souterrain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le végétal chlorophyllien contient de la chlorophylle et élabore sa matière organique."
+    },
+    {
+      "question": "Quel gaz est absorbé par la plante chlorophyllienne à la lumière ?",
+      "options": [
+        "Le dioxygène",
+        "Le diazote",
+        "Le dioxyde de carbone",
+        "L'hydrogène"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les plantes vertes absorbent le dioxyde de carbone pour leur nutrition carbonée."
+    },
+    {
+      "question": "Que signifie le terme autotrophe ?",
+      "options": [
+        "Se nourrir des autres",
+        "Fabriquer sa propre matière organique",
+        "Vivre sans eau",
+        "Vivre dans l'obscurité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Autotrophe signifie se nourrir soi-même en produisant ses propres substances organiques."
+    },
+    {
+      "question": "Quelle est l'énergie indispensable à la production de matière par les plantes chlorophylliennes ?",
+      "options": [
+        "L'énergie mécanique",
+        "L'énergie thermique uniquement",
+        "L'énergie lumineuse",
+        "L'énergie nucléaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'énergie lumineuse (solaire) est captée par la chlorophylle pour activer la photosynthèse."
+    }
+  ],
+  "fiche_memo": [
+    "Un végétal chlorophyllien possède de la chlorophylle lui conférant sa couleur verte.",
+    "Une plante autotrophe produit sa matière organique à partir d'éléments minéraux et de lumière.",
+    "Les substances minérales absorbées sont l'eau, les sels minéraux et le dioxyde de carbone.",
+    "L'augmentation de la taille et de la masse d'un plant témoigne de la production de matière.",
+    "En présence de lumière, les plantes consomment du dioxyde de carbone ($CO_2$)."
+  ],
+  "lexique": [
+    {
+      "terme": "Autotrophe",
+      "definition": "Se dit d'un organisme capable de fabriquer sa matière organique à partir de substances minérales."
+    },
+    {
+      "terme": "Hétérotrophe",
+      "definition": "Se dit d'un organisme qui se nourrit de matière organique produite par d'autres êtres vivants."
+    },
+    {
+      "terme": "Chlorophylle",
+      "definition": "Pigment vert présent dans les chloroplastes captant l'énergie lumineuse."
+    },
+    {
+      "terme": "Matière organique",
+      "definition": "Matière fabriquée par les êtres vivants (sucres, protéines, lipides)."
+    },
+    {
+      "terme": "Matière minérale",
+      "definition": "Substance inorganique d'origine naturelle (eau, sels minéraux, dioxyde de carbone)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude de la capacité des végétaux chlorophylliens à produire leur propre matière organique à partir d'éléments minéraux et de lumière."
+}

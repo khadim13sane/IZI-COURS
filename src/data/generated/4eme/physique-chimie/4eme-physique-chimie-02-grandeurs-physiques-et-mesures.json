@@ -1,0 +1,198 @@
+{
+  "id": "4eme-physique-chimie-02-grandeurs-physiques-et-mesures",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Grandeurs physiques et mesures",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Connaître les unités légales du Système International (SI) pour les grandeurs fondamentales.",
+    "Effectuer des conversions d'unités de longueur, de masse et de volume.",
+    "Maîtriser la notion de chiffres significatifs et leur application dans les calculs.",
+    "Exprimer un résultat en écriture scientifique.",
+    "Utiliser correctement les instruments de mesure usuels (règle, éprouvette graduée)."
+  ],
+  "prerequis": [
+    "Nombres décimaux et puissances de dix.",
+    "Calculs d'aires et de périmètres en géométrie.",
+    "Manipulation des unités usuelles de longueur et de volume."
+  ],
+  "sections": [
+    {
+      "titre": "1. Grandeurs physiques, unités et système international",
+      "explication_complete": [
+        "En physique-chimie, une grandeur physique est une propriété mesurable d'un système ou d'un phénomène que l'on peut quantifier par un nombre et une unité. Par exemple, la masse, la longueur, la température et le volume sont des grandeurs physiques.",
+        "Pour assurer l'uniformité des mesures à travers le monde, la communauté scientifique a adopté le Système International d'unités (SI). Chaque grandeur physique possède une unité légale de référence ainsi qu'un symbole associé.",
+        "Il est fondamental de distinguer la grandeur elle-même de son unité de mesure. L'instrument de mesure est l'outil matériel permettant d'obtenir la valeur de cette grandeur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Unités fondamentales du Système International",
+          "contenu": "La longueur s'exprime en mètre ($m$), la masse en kilogramme ($kg$), le temps en seconde ($s$), et la température en kelvin ($K$). En classe de quatrième, l'utilisation du degré Celsius ($^\\circ C$) reste également d'usage courant pour la température."
+        }
+      ],
+      "formules": [
+        "1 \\text{ m} = 10 \\text{ dm} = 100 \\text{ cm} = 1000 \\text{ mm}"
+      ]
+    },
+    {
+      "titre": "2. Conversions d'unités (Longueur, Masse, Volume)",
+      "explication_complete": [
+        "Les multiples et sous-multiples des unités du Système International permettent d'exprimer des valeurs très grandes ou très petites de manière commode. Pour les longueurs, chaque unité est dix fois plus grande que celle qui lui est immédiatement inférieure.",
+        "Pour les aires, les conversions s'effectuent avec des pas de $10^2$ (facteur 100), tandis que pour les volumes, les conversions s'effectuent avec des pas de $10^3$ (facteur 1000).",
+        "L'utilisation d'un tableau de conversion ou la maîtrise des puissances de dix est indispensable pour éviter les erreurs d'interprétation lors des résolutions d'exercices."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode de conversion des volumes",
+          "contenu": "Pour convertir des volumes, on se rappelle que $1 \\text{ dm}^3 = 1 \\text{ L}$. Dans un tableau de conversion des volumes, chaque colonne est divisée en trois sous-colonnes (centaines, dizaines, unités) pour les chiffres des milliers."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique",
+          "contenu": "Ne pas confondre les relations de conversion d'une longueur ($1 \\text{ m} = 100 \\text{ cm}$) et d'une aire ($1 \\text{ m}^2 = 10000 \\text{ cm}^2$)."
+        }
+      ],
+      "formules": [
+        "1 \\text{ L} = 1 \\text{ dm}^3 = 1000 \\text{ cm}^3 = 1 \\text{ mL}"
+      ]
+    },
+    {
+      "titre": "3. Écriture scientifique et chiffres significatifs",
+      "explication_complete": [
+        "L'écriture scientifique d'un nombre décimal est l'unique écriture sous la forme $a \\times 10^n$, où $a$ est un nombre décimal tel que $1 \\le a < 10$ (ou $-10 < a \\le -1$) et $n$ est un nombre entier relatif.",
+        "Les chiffres significatifs d'un nombre exprimant le résultat d'une mesure sont tous les chiffres certains ainsi que le premier chiffre incertain. Les zéros placés au début d'un nombre décimal ne sont pas significatifs, ils servent uniquement à positionner la virgule."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Mise en écriture scientifique",
+          "contenu": "Le nombre $0,0005$ s'écrit en notation scientifique $5 \\times 10^{-4}$. Le nombre $4804,02$ s'écrit $4,80402 \\times 10^3$."
+        }
+      ],
+      "formules": [
+        "x = a \\times 10^n \\quad (1 \\le |a| < 10, n \\in \\mathbb{Z})"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conversions d'unités de longueur et de masse",
+      "enonce": "Effectuer les conversions suivantes : a) $3 \\text{ km} = \\dots \\text{ dam} = \\dots \\text{ m}$. b) $62 \\text{ g} = \\dots \\text{ mg} = \\dots \\text{ kg}$.",
+      "corrige_etapes": [
+        "Pour $3 \\text{ km}$ en dam : on multiplie par 100, soit $3 \\text{ km} = 300 \\text{ dam}$.",
+        "Pour $3 \\text{ km}$ en m : on multiplie par 1000, soit $3 \\text{ km} = 3000 \\text{ m}$.",
+        "Pour $62 \\text{ g}$ en mg : on multiplie par 1000, soit $62 \\text{ g} = 62000 \\text{ mg}$.",
+        "Pour $62 \\text{ g}$ en kg : on divise par 1000, soit $62 \\text{ g} = 0,062 \\text{ kg}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Écriture scientifique et chiffres significatifs",
+      "enonce": "Donne le nombre de chiffres significatifs et l'écriture scientifique des valeurs suivantes : $58,0 \\text{ m}$ et $0,0005 \\text{ m}$.",
+      "corrige_etapes": [
+        "Pour $58,0 \\text{ m}$ : il y a 3 chiffres significatifs. Son écriture scientifique est $5,80 \\times 10^1 \\text{ m}$.",
+        "Pour $0,0005 \\text{ m}$ : il y a 1 seul chiffre significatif. Son écriture scientifique est $5 \\times 10^{-4} \\text{ m}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Calculs sur les aires et périmètres",
+      "enonce": "Un champ rectangulaire a pour dimensions $L = 121,9 \\text{ m}$ et $l = 65,0 \\text{ m}$. Calcule son aire et son périmètre.",
+      "corrige_etapes": [
+        "Rappel de la formule de l'aire d'un rectangle : $\\text{Aire} = L \\times l$.",
+        "Calcul de l'aire : $A = 121,9 \\times 65,0 = 7923,5 \\text{ m}^2$.",
+        "Rappel de la formule du périmètre : $\\text{Périmètre} = 2 \\times (L + l)$.",
+        "Calcul du périmètre : $P = 2 \\times (121,9 + 65,0) = 2 \\times 186,9 = 373,8 \\text{ m}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Lecture de volume sur une éprouvette graduée",
+      "enonce": "Détermine le volume d'un liquide contenu dans une éprouvette graduée sachant que 10 divisions correspondent à $10 \\text{ mL}$ et que le niveau du liquide atteint la 42ème division à partir de zéro.",
+      "corrige_etapes": [
+        "Calcul de la valeur d'une division : $10 \\text{ mL} / 10 = 1 \\text{ mL}$ par division.",
+        "Calcul du volume total : $42 \\times 1 \\text{ mL} = 42 \\text{ mL}$.",
+        "Conclusion : Le volume mesuré est $V = 42 \\text{ mL}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une éprouvette graduée verticale avec un ménisque de liquide positionné à 42 mL."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale de la masse dans le Système International ?",
+      "options": [
+        "Le gramme",
+        "Le kilogramme",
+        "La tonne",
+        "Le milligramme"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité légale de masse du Système International est le kilogramme (kg)."
+    },
+    {
+      "question": "Combien y a-t-il de millilitres dans un litre ?",
+      "options": [
+        "10 mL",
+        "100 mL",
+        "1000 mL",
+        "10000 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un litre équivaut à 1000 millilitres (1 L = 1000 mL)."
+    },
+    {
+      "question": "Quelle est l'écriture scientifique du nombre 0,00025 ?",
+      "options": [
+        "2,5 \\times 10^{-4}",
+        "25 \\times 10^{-5}",
+        "0,25 \\times 10^{-3}",
+        "2,5 \\times 10^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'écriture scientifique s'écrit sous la forme a x 10^n avec 1 <= a < 10, soit 2,5 x 10^{-4}."
+    }
+  ],
+  "fiche_memo": [
+    "Une grandeur physique s'exprime par une valeur numérique suivie d'une unité du Système International (SI).",
+    "Pour les conversions de longueur, on multiplie ou divise par 10 à chaque rang.",
+    "Pour les conversions de volume, on multiplie ou divise par 1000 à chaque rang ($1 \\text{ L} = 1 \\text{ dm}^3$).",
+    "L'écriture scientifique respecte la forme $a \\times 10^n$ avec $1 \\le |a| < 10$.",
+    "Les zéros placés à gauche d'un nombre décimal ne sont jamais significatifs."
+  ],
+  "lexique": [
+    {
+      "terme": "Grandeur physique",
+      "definition": "Propriété d'un corps ou d'un phénomène susceptible d'être mesurée."
+    },
+    {
+      "terme": "Système International (SI)",
+      "definition": "Ensemble d'unités de mesure adopté à l'échelle internationale pour uniformiser les sciences."
+    },
+    {
+      "terme": "Chiffres significatifs",
+      "definition": "Chiffres d'un nombre qui apportent une information précise sur la valeur mesurée."
+    },
+    {
+      "terme": "Écriture scientifique",
+      "definition": "Façon d'écrire un nombre sous le produit d'un nombre décimal entre 1 et 10 et d'une puissance de 10."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Mesures et matières",
+  "resume_court": "Étude des grandeurs physiques fondamentales, de leurs unités légales, des techniques de conversion et de l'expression rigoureuse des résultats de mesure."
+}

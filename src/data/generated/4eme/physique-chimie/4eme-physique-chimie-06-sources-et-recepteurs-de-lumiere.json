@@ -1,0 +1,267 @@
+{
+  "id": "4eme-physique-chimie-06-sources-et-recepteurs-de-lumiere",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "SOURCES ET RECEPTEURS DE LUMIERE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer une source primaire de lumière d'une source secondaire.",
+    "Identifier des sources primaires naturelles et artificielles de lumière.",
+    "Reconnaître et classer les milieux optiques : transparents, translucides et opaques.",
+    "Expliquer la propagation rectiligne de la lumière à travers des expériences simples.",
+    "Identifier les récepteurs de lumière naturels et artificiels."
+  ],
+  "prerequis": [
+    "Notion intuitive de la lumière et de l'obscurité.",
+    "Observation de l'environnement quotidien lumineux (soleil, lampes, objets éclairés)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les sources de lumière",
+      "explication_complete": [
+        "Dans notre environnement quotidien, qu'il s'agisse de Dakar, de Saint-Louis ou de Ziguinchor, nous sommes constamment en contact avec des objets ou des corps qui émettent de la lumière. Ces corps sont appelés sources de lumière.",
+        "On distingue deux grandes catégories de sources de lumière selon leur capacité à produire ou non la lumière qu'ils diffusent : les sources primaires et les sources secondaires.",
+        "Une source primaire de lumière est un corps qui produit la propre lumière qu'il émet. Parmi ces sources, certaines sont naturelles, comme le Soleil, les étoiles ou certaines lucioles. D'autres sont artificielles, c'est-à-dire fabriquées par l'Homme, telles que la flamme d'un briquet, une lampe à incandescence ou les feux tricolores d'un carrefour.",
+        "Une source secondaire (ou objet éclairé), en revanche, ne produit pas de lumière. Elle ne fait que renvoyer (diffuser) dans toutes les directions une partie de la lumière qu'elle reçoit d'une source primaire. La Lune, un panneau indicateur sur le bord d'une route, ou une voiture non éclairée sont des exemples parfaits de sources secondaires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des sources de lumière",
+          "contenu": "Une source primaire produit sa propre lumière (naturelle ou artificielle). Une source secondaire (ou objet éclairé) diffuse la lumière reçue d'une source primaire."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identification de sources",
+          "contenu": "Le Soleil est une source primaire naturelle. Une bougie allumée est une source primaire artificielle. La Lune est une source secondaire."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique d'examen",
+          "contenu": "La Lune ne brille pas par elle-même ! Elle est souvent prise à tort pour une source primaire alors qu'elle ne fait que réfléchir la lumière du Soleil. C'est une source secondaire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les milieux optiques",
+      "explication_complete": [
+        "La lumière se propage dans l'espace à travers différents milieux matériels ou dans le vide. Le comportement de la lumière face à un milieu dépend de la nature de ce dernier. On classe les milieux optiques en trois catégories distinctes.",
+        "Un milieu transparent est un milieu qui laisse passer la lumière sans la perturber de manière à ce que l'on puisse voir nettement les objets à travers lui. L'air, l'eau pure ou une vitre de verre propre en sont des exemples.",
+        "Un milieu translucide laisse passer une partie de la lumière, mais les rayons lumineux y subissent des diffusions multiples. Par conséquent, il est impossible de distinguer nettement les contours d'un objet placé à travers ce milieu. Le papier huilé, le verre dépoli ou un plastique coloré et trouble constituent des milieux translucides.",
+        "Un milieu opaque ne laisse pas passer la lumière. Si l'on intercale un tel milieu entre une source et un écran, la lumière est totalement arrêtée ou réfléchie, et aucun objet situé derrière ne peut être aperçu. Le bois, les métaux, le carton ou un mur en briques sont des milieux opaques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois types de milieux optiques",
+          "contenu": "Transparent : vision nette à travers. Translucide : vision floue, laisse passer une partie de la lumière. Opaque : bloque totalement la lumière."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Reconnaître un milieu optique",
+          "contenu": "Pour identifier la nature d'un milieu, placez-le entre vos yeux et un objet lumineux (comme une bougie). Si l'objet est parfaitement net, le milieu est transparent. S'il est visible mais flou, le milieu est translucide. S'il est invisible, le milieu est opaque."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La propagation rectiligne de la lumière",
+      "explication_complete": [
+        "L'analyse des expériences menées avec des cartons percés alignés (Activités du programme) montre que la lumière émise par une source ne peut traverser une succession de petits trous que si ces derniers sont rigoureusement alignés.",
+        "Si l'on décale l'un des cartons, la lumière n'atteint plus l'écran. Cette observation fondamentale prouve que dans un milieu transparent et homogène, la lumière se propage en ligne droite.",
+        "Ce mode de propagation est qualifié de propagation rectiligne. Pour représenter cette propagation sur un schéma, on utilise la notion de rayon lumineux, symbolisé par une ligne droite fléchée indiquant le sens de propagation de la lumière."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Principe de propagation rectiligne",
+          "contenu": "Dans un milieu transparent et homogène, la lumière se propage en ligne droite."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Précision sur le rayon lumineux",
+          "contenu": "Le rayon lumineux est un modèle géométrique théorique. Un rayon unique n'existe pas isolément dans la nature ; on observe toujours des faisceaux de lumière."
+        }
+      ],
+      "formules": [
+        "\\text{Vitesse de la lumière dans le vide } c \\approx 3 \\times 10^8 \\text{ m/s}"
+      ]
+    },
+    {
+      "titre": "4. Les récepteurs de lumière",
+      "explication_complete": [
+        "Un récepteur de lumière est un dispositif ou un organisme vivant qui est sensible à l'énergie lumineuse et réagit lorsqu'il est éclairé, en subissant une modification physique, chimique ou biologique.",
+        "Les récepteurs naturels comprennent la rétine de l'œil humain et des animaux, ainsi que les feuilles des plantes chlorophylliennes qui captent la lumière pour réaliser la photosynthèse.",
+        "Les récepteurs artificiels sont conçus par l'Homme pour exploiter l'énergie lumineuse. On trouve par exemple les cellules photovoltaïques (qui transforment la lumière en électricité), les pellicules photographiques ou les composants électroniques photosensibles comme les photodiodes et les photorésistances."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'un récepteur",
+          "contenu": "Un récepteur de lumière capte l'énergie lumineuse et réagit à son exposition. Il peut être naturel (rétine, plantes) ou artificiel (cellule photovoltaïque)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classement des sources lumineuses",
+      "enonce": "Classe les éléments suivants dans un tableau comportant deux colonnes : Sources primaires et Sources secondaires : La Lune, Une étoile, Une bougie allumée, Le Soleil, Une luciole, Un panneau routier.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la définition d'une source primaire (produit sa propre lumière) et d'une source secondaire (diffuse la lumière reçue).",
+        "Étape 2 : Analyser chaque élément : l'étoile, la bougie, le soleil et la luciole produisent de la lumière.",
+        "Étape 3 : La Lune et le panneau routier se contentent de renvoyer de la lumière.",
+        "Étape 4 : Rédiger le tableau : Sources primaires : Étoile, Bougie allumée, Soleil, Luciole. Sources secondaires : Lune, Panneau routier."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Nature des milieux optiques",
+      "enonce": "Pour chacun des corps suivants, indique s'il est transparent, translucide ou opaque : une feuille de papier aluminium, de l'eau pure, un verre dépoli, l'air atmosphérique, un morceau de bois.",
+      "corrige_etapes": [
+        "Étape 1 : Définir les critères des milieux (transparent = vision nette, translucide = vision floue, opaque = pas de vision).",
+        "Étape 2 : Feuille de papier aluminium -> Opaque.",
+        "Étape 3 : Eau pure -> Transparent.",
+        "Étape 4 : Verre dépoli -> Translucide.",
+        "Étape 5 : Air atmosphérique -> Transparent.",
+        "Étape 6 : Morceau de bois -> Opaque."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Expérience des cartons percés",
+      "enonce": "Trois cartons percés d'un petit trou en leur centre sont disposés de manière à ce que les trous soient alignés avec une lampe de poche allumée. On observe une tache lumineuse sur un écran placé derrière le troisième carton. Que se passe-t-il si l'on déplace légèrement le deuxième carton vers le haut ? Justifie.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler le principe de la propagation rectiligne de la lumière dans un milieu homogène.",
+        "Étape 2 : Analyser la situation : le déplacement du deuxième carton rompt l'alignement des trous.",
+        "Étape 3 : Conclure : la lumière ne pouvant se propager qu'en ligne droite, elle est arrêtée par la partie pleine du deuxième carton. La tache lumineuse disparaît sur l'écran."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma montrant une source lumineuse, trois cartons verticaux avec des petits trous alignés, et un écran affichant une tache lumineuse."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse d'une situation complexe sur la lumière",
+      "enonce": "Fatou se trouve dans sa chambre à Dakar. Elle allume une lampe de bureau pour lire son cours de sciences physiques. Identifie la source primaire, la source secondaire et le récepteur biologique impliqués dans cette action de lecture.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la source qui produit la lumière initiale. C'est la lampe de bureau (source primaire artificielle).",
+        "Étape 2 : Identifier l'objet qui est éclairé et permet de renvoyer la lumière vers les yeux. C'est le livre ou la page du cahier (source secondaire).",
+        "Étape 3 : Identifier l'élément qui capte la lumière pour permettre la vision. C'est la rétine de l'œil de Fatou (récepteur biologique naturel)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'une source primaire de lumière ?",
+      "options": [
+        "Un objet qui réfléchit la lumière",
+        "Un corps qui produit sa propre lumière",
+        "Un milieu qui absorbe la lumière",
+        "Un objet invisible dans l'obscurité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une source primaire produit elle-même la lumière qu'elle émet, contrairement à une source secondaire."
+    },
+    {
+      "question": "Laquelle de ces sources est une source secondaire ?",
+      "options": [
+        "Le Soleil",
+        "Une lampe torche",
+        "La Lune",
+        "Une luciole"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Lune ne produit pas de lumière, elle diffuse la lumière du Soleil ; c'est donc une source secondaire."
+    },
+    {
+      "question": "Comment se propage la lumière dans un milieu transparent et homogène ?",
+      "options": [
+        "De façon sinusoïdale",
+        "En cercle",
+        "De façon rectiligne",
+        "De manière aléatoire"
+      ],
+      "correctIndex": 2,
+      "explanation": "La lumière se propage en ligne droite (propagation rectiligne) dans un milieu transparent et homogène."
+    },
+    {
+      "question": "Quel adjectif qualifie un milieu qui laisse passer la lumière sans permettre de voir nettement à travers ?",
+      "options": [
+        "Transparent",
+        "Translucide",
+        "Opaque",
+        "Réfléchissant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un milieu translucide laisse passer la lumière mais diffuse les rayons, empêchant une vision nette."
+    },
+    {
+      "question": "Parmi les propositions suivantes, laquelle est un récepteur artificiel de lumière ?",
+      "options": [
+        "La rétine de l'œil",
+        "Les feuilles vertes",
+        "Une cellule photovoltaïque",
+        "La peau humaine"
+      ],
+      "correctIndex": 2,
+      "explanation": "La cellule photovoltaïque est un dispositif technologique conçu par l'Homme pour capter la lumière."
+    }
+  ],
+  "fiche_memo": [
+    "Une source primaire de lumière produit sa propre lumière (naturelle ou artificielle).",
+    "Une source secondaire (objet éclairé) se contente de diffuser la lumière reçue.",
+    "La Lune est une source secondaire et non une source primaire.",
+    "Un milieu transparent permet de voir nettement à travers (ex: air, eau pure).",
+    "Un milieu translucide laisse passer la lumière mais rend la vision floue (ex: papier huilé).",
+    "Un milieu opaque bloque totalement le passage de la lumière (ex: bois, métal).",
+    "Dans un milieu transparent et homogène, la lumière se propage de façon rectiligne.",
+    "Un récepteur de lumière est un système qui réagit à l'énergie lumineuse (ex: œil, cellule solaire)."
+  ],
+  "lexique": [
+    {
+      "terme": "Source primaire",
+      "definition": "Corps qui produit et émet sa propre lumière."
+    },
+    {
+      "terme": "Source secondaire",
+      "definition": "Objet éclairé qui diffuse la lumière reçue d'une source primaire."
+    },
+    {
+      "terme": "Milieu transparent",
+      "definition": "Milieu à travers lequel on peut voir nettement les objets."
+    },
+    {
+      "terme": "Milieu translucide",
+      "definition": "Milieu qui laisse passer la lumière sans permettre de voir distinctement les objets."
+    },
+    {
+      "terme": "Milieu opaque",
+      "definition": "Milieu qui ne laisse pas passer la lumière."
+    },
+    {
+      "terme": "Propagation rectiligne",
+      "definition": "Mode de propagation de la lumière en ligne droite dans un milieu homogène."
+    },
+    {
+      "terme": "Récepteur de lumière",
+      "definition": "Dispositif ou organisme qui réagit lorsqu'il reçoit de la lumière."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude des sources primaires et secondaires de lumière, des milieux optiques et du principe de la propagation rectiligne."
+}

@@ -1,0 +1,217 @@
+{
+  "id": "6eme-svt-05-amelioration-de-la-production-d-aliments-par-les-animaux-et-",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Amélioration de la production d’aliments par les animaux et les végétaux chlorophylliens",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer la notion de production de matière par les animaux",
+    "Identifier les conditions nécessaires et les techniques utilisées pour améliorer la production chez les végétaux et chez les animaux",
+    "Recueillir des informations scientifiques",
+    "S’exprimer par écrit ou oralement avec rigueur scientifique"
+  ],
+  "prerequis": [
+    "Besoin en aliments des êtres vivants",
+    "Rôle des végétaux chlorophylliens dans la production de matière organique",
+    "Notions de base sur l'agriculture et l'élevage au Sénégal"
+  ],
+  "sections": [
+    {
+      "titre": "1. Production de matière et amélioration chez les animaux",
+      "explication_complete": [
+        "La production de matière par les animaux correspond à l'augmentation de leur masse corporelle, ainsi qu'à la production de substances utiles comme le lait, les œufs ou la viande. Pour satisfaire les besoins alimentaires croissants des populations au Sénégal, l'élevage traditionnel extensif est progressivement complété ou remplacé par un élevage moderne.",
+        "L'élevage moderne repose sur des techniques scientifiques rigoureuses telles que l'insémination artificielle, la sélection rigoureuse des races, la vaccination et l'embouche. L'embouche, par exemple, consiste à placer les animaux dans un enclos afin de les engraisser rapidement grâce à une alimentation riche et contrôlée. L'insémination artificielle permet quant à elle d'introduire le sperme d'un mâle reproducteur sélectionné dans l'appareil reproducteur de la femelle, améliorant ainsi la descendance sans nécessiter la présence physique du mâle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Conditions d'amélioration de la production animale",
+          "contenu": "L'amélioration de la production animale repose sur deux piliers fondamentaux : une alimentation équilibrée et contrôlée (apport suffisant en nutriments) ainsi qu'un suivi sanitaire rigoureux (vaccinations et soins vétérinaires réguliers)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'une courbe de croissance",
+          "contenu": "Pour analyser la croissance d'un animal d'élevage, il convient de repérer l'évolution de la masse en fonction du temps, d'identifier les phases de croissance rapide (période optimale d'élevage) et de déterminer le moment où le gain de masse se stabilise."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Amélioration de la production chez les végétaux chlorophylliens",
+      "explication_complete": [
+        "Les végétaux chlorophylliens produisent de la matière organique à partir de substances minérales prélevées dans le sol et l'air, en présence de lumière. Pour accroître les rendements agricoles, mesurés en tonnes par hectare, l'agriculture moderne met en œuvre plusieurs techniques.",
+        "Parmi ces techniques, l'utilisation d'apports nutritifs (engrais), la protection des cultures contre les ravageurs et les maladies grâce à des produits phytosanitaires, ainsi que la pratique de la lutte biologique jouent un rôle capital. La lutte biologique consiste à utiliser des organismes vivants prédateurs pour éliminer les ravageurs des cultures sans nuire à l'environnement. De plus, la jachère permet au sol de se reposer et de s'enrichir naturellement en humus."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Utilisation des produits phytosanitaires",
+          "contenu": "Un usage excessif ou non contrôlé des produits phytosanitaires peut provoquer la pollution des sols et des ressources en eau, tout en présentant des risques pour la santé humaine et l'équilibre de l'écosystème."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions de termes fondamentaux",
+      "enonce": "Définis les mots ou groupes de mots suivants : croisement, élevage intensif, produit phytosanitaire, insémination artificielle.",
+      "corrige_etapes": [
+        "Croisement : union d'un mâle et d'une femelle appartenant à des variétés ou races différentes pour obtenir des descendants aux caractéristiques améliorées.",
+        "Élevage intensif : mode d'élevage hors-sol ou en enclos restreint visant à maximiser la production de viande, de lait ou d'œufs grâce à une alimentation contrôlée.",
+        "Produit phytosanitaire : substance chimique ou biologique destinée à protéger les espèces végétales cultivées contre les parasites, les maladies et les mauvaises herbes.",
+        "Insémination artificielle : technique qui consiste à introduire artificiellement le sperme d'un mâle reproducteur dans l'appareil reproducteur de la femelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse de la production de lait",
+      "enonce": "Un éleveur de moutons de la race Lacaune modernise son exploitation. En 1940, la production moyenne de lait par brebis était de 400 litres par an. En 2015, elle atteint 900 litres par an. Compare ces productions et justifie l'avantage de l'élevage moderne.",
+      "corrige_etapes": [
+        "Étape 1 : Comparaison des données. La production est passée de 400 litres à 900 litres par an, soit une augmentation significative de 500 litres par brebis.",
+        "Étape 2 : Justification. L'élevage moderne est plus avantageux car il intègre la sélection rigoureuse des races, l'amélioration des conditions d'alimentation et les soins vétérinaires adaptés, ce qui permet d'accroître considérablement les rendements."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Étude d'une courbe de croissance de poulet de chair",
+      "enonce": "Pour étudier l'effet d'une alimentation contrôlée, un aviculteur a suivi la masse d'un poulet de chair pendant 32 jours. Décris l'évolution du poids en fonction du temps et identifie la durée d'élevage optimale pour un meilleur rendement.",
+      "corrige_etapes": [
+        "Étape 1 : Lecture sur la courbe. La masse du poulet augmente régulièrement au fil des jours, passant de 0 gramme à la naissance jusqu'à atteindre environ 1800 grammes vers le 28e jour.",
+        "Étape 2 : Description de l'évolution. Le poids croît de manière quasi-linéaire et rapide entre le 4e et le 24e jour, puis la courbe tend vers un palier autour du 28e au 32e jour.",
+        "Étape 3 : Identification de la durée optimale. La durée d'élevage optimale est d'environ 28 jours, car au-delà, la prise de poids ralentit fortement (palier), ce qui rend l'alimentation supplémentaire moins rentable."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe de croissance représentant la masse en grammes en ordonnée en fonction de l'âge en jours en abscisse, montrant une phase de croissance rapide suivie d'un palier."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Association de termes et définitions",
+      "enonce": "Associe chaque terme de la liste suivante à sa définition correcte : 1. Sélection, 2. Jachère, 3. Lutte biologique, 4. Embouche.",
+      "corrige_etapes": [
+        "Étape 1 : Associer 'Sélection' à l'action de choisir les reproducteurs présentant les meilleurs caractères.",
+        "Étape 2 : Associer 'Jachère' au fait de laisser le sol se reposer pour qu'il s'enrichisse en humus.",
+        "Étape 3 : Associer 'Lutte biologique' à l'utilisation d'êtres vivants ennemis des ravageurs.",
+        "Étape 4 : Associer 'Embouche' à la mise en enclos des animaux pour les engraisser."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que l'embouche ?",
+      "options": [
+        "Une technique de culture maraîchage",
+        "Le fait de mettre les animaux dans un enclos pour les engraisser",
+        "Une méthode de fertilisation des sols",
+        "L'arrosage automatique des plantes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'embouche consiste à parquer les animaux dans un enclos et à leur fournir une alimentation riche pour les engraisser rapidement."
+    },
+    {
+      "question": "Quel est le rôle principal d'un produit phytosanitaire ?",
+      "options": [
+        "Nourrir les animaux d'élevage",
+        "Protéger les espèces végétales cultivées contre les ravageurs",
+        "Augmenter directement la production de lait",
+        "Favoriser la reproduction des volailles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les produits phytosanitaires sont destinés à protéger les cultures contre les parasites et les maladies."
+    },
+    {
+      "question": "Que désigne la jachère en agriculture ?",
+      "options": [
+        "L'utilisation intensive d'engrais chimiques",
+        "L'arrosage des cultures en période de sécheresse",
+        "Le fait de laisser le sol se reposer pour qu'il s'enrichisse",
+        "Le labourage profond du champ"
+      ],
+      "correctIndex": 2,
+      "explanation": "La jachère est une période de repos accordée au sol pour restaurer sa fertilité naturelle."
+    },
+    {
+      "question": "Qu'appelle-t-on insémination artificielle ?",
+      "options": [
+        "L'union naturelle de deux animaux",
+        "L'introduction artificielle de sperme dans l'appareil reproducteur de la femelle",
+        "La vaccination des animaux contre la peste",
+        "Le croisement de deux espèces différentes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'insémination artificielle consiste à introduire le sperme d'un mâle sélectionné dans l'appareil reproducteur de la femelle."
+    },
+    {
+      "question": "Comment mesure-t-on généralement le rendement d'une culture végétale ?",
+      "options": [
+        "En litres de lait par an",
+        "En nombre d'œufs pondus par semaine",
+        "En tonnes de produit récolté à l'hectare",
+        "En grammes par jour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le rendement agricole s'exprime par la quantité de matière récoltée par unité de surface, par exemple en tonnes par hectare."
+    },
+    {
+      "question": "Quel est l'intérêt de la lutte biologique ?",
+      "options": [
+        "Polluer l'environnement",
+        "Utiliser des organismes vivants pour éliminer les ravageurs sans produits chimiques",
+        "Accélérer la croissance des plantes par la lumière",
+        "Remplacer l'eau par des engrais"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lutte biologique utilise des prédateurs naturels pour réguler les populations de ravageurs de manière écologique."
+    }
+  ],
+  "fiche_memo": [
+    "La production de matière animale englobe la croissance corporelle et la production de denrées (lait, œufs, viande).",
+    "L'élevage moderne optimise les rendements grâce à la sélection, l'alimentation contrôlée et les soins vétérinaires.",
+    "L'insémination artificielle permet d'améliorer la race animale de manière ciblée.",
+    "L'embouche est une technique d'engraissement en enclos pour une meilleure rentabilité de la viande.",
+    "L'agriculture moderne améliore les rendements végétaux (tonnes/hectare) grâce aux engrais et aux soins phytosanitaires.",
+    "La jachère permet au sol agricole de se régénérer et de s'enrichir naturellement en humus.",
+    "La lutte biologique protège les cultures en préservant l'équilibre de l'environnement."
+  ],
+  "lexique": [
+    {
+      "terme": "Embouche",
+      "definition": "Technique d'élevage consistant à engraisser les animaux dans un enclos avec une alimentation riche."
+    },
+    {
+      "terme": "Insémination artificielle",
+      "definition": "Introduction du sperme d'un mâle reproducteur dans l'appareil reproducteur d'une femelle sans accouplement direct."
+    },
+    {
+      "terme": "Jachère",
+      "definition": "Pratique agricole consistant à laisser un terrain en repos temporaire pour restaurer sa fertilité."
+    },
+    {
+      "terme": "Produit phytosanitaire",
+      "definition": "Substance utilisée pour soigner ou protéger les végétaux contre les parasites et les maladies."
+    },
+    {
+      "terme": "Lutte biologique",
+      "definition": "Méthode de protection des cultures utilisant des ennemis naturels des ravageurs."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Quantité de production agricole ou animale obtenue par unité de surface ou de temps."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "SCIENCES DE LA VIE",
+  "resume_court": "Étude des techniques modernes d'élevage et d'agriculture permettant d'améliorer la production de matière chez les animaux et les végétaux."
+}

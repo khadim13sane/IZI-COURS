@@ -1,0 +1,271 @@
+{
+  "id": "4eme-physique-chimie-07-propagation-rectiligne-de-la-lumiere",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "PROPAGATION RECTILIGNE DE LA LUMIERE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les corps transparents, translucides et opaques.",
+    "Reconnaître et nommer les différents types de faisceaux lumineux.",
+    "Expliquer la propagation rectiligne de la lumière dans un milieu homogène et transparent.",
+    "Comprendre la formation des ombres (ombre propre, ombre portée, cône d'ombre et pénombre).",
+    "Expliquer les phénomènes astronomiques naturels que sont l'éclipse de Soleil et l'éclipse de Lune."
+  ],
+  "prerequis": [
+    "Notion de source lumineuse (sources primaires et secondaires).",
+    "Notions de géométrie élémentaire (droites, segments, triangles)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Nature et milieux de propagation de la lumière",
+      "explication_complete": [
+        "La lumière est une forme d'énergie rayonnante qui nous permet de voir notre environnement en interagissant avec les objets et nos yeux. Pour qu'un objet soit visible, il doit émettre de la lumière (source primaire) ou diffuser la lumière qu'il reçoit d'une source (source secondaire ou objet diffusant).",
+        "Le déplacement de la lumière dépend de la nature du milieu à travers lequel elle passe. On classe les milieux traversés par la lumière en trois grandes catégories selon leur comportement optique : les milieux transparents, les milieux translucides et les milieux opaques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des milieux de propagation",
+          "contenu": "Un milieu est dit transparent (ex. : l'eau pure, l'air, une vitre non teintée) lorsqu'il laisse passer la lumière en permettant de distinguer nettement les objets à travers lui. Un milieu est translucide (ex. : le papier huilé, un verre dépoli) s'il laisse passer la lumière mais sans permettre de voir distinctement les formes des objets. Enfin, un milieu est opaque (ex. : le bois, le fer, une brique) s'il ne laisse pas passer la lumière et bloque sa propagation."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identification du comportement d'un corps",
+          "contenu": "Soit la liste de corps suivants : l'eau pure, le bois, le papier huilé, la vitre non teintée, le lait et la paupière. Déterminer leur catégorie optique.",
+          "conclusion": "L'eau pure et la vitre non teintée sont transparentes. Le papier huilé est translucide. Le bois, le lait et la paupière sont opaques."
+        }
+      ],
+      "formules": [
+        "v = \\frac{d}{t}"
+      ]
+    },
+    {
+      "titre": "2. Faisceaux lumineux et principe de propagation rectiligne",
+      "explication_complete": [
+        "Dans un milieu transparent, homogène et isotrope, la lumière se propage en ligne droite. C'est ce que l'on appelle le principe de la propagation rectiligne de la lumière. Chaque ligne suivant laquelle se déplace la lumière est un rayon lumineux.",
+        "En pratique, on ne manipule jamais un rayon lumineux isolé, mais un ensemble de rayons lumineux appelé faisceau lumineux. On distingue trois types fondamentaux de faisceaux lumineux selon la disposition relative des rayons qui les composent : le faisceau convergent, le faisceau divergent et le faisceau parallèle (ou cylindrique)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les types de faisceaux lumineux",
+          "contenu": "1. Le faisceau convergent : les rayons lumineux se rapprochent les uns des autres pour se concentrer vers un même point. \n2. Le faisceau divergent : les rayons lumineux s'écartent les uns des autres en provenant d'un même point ou d'une source étendue. \n3. Le faisceau parallèle : les rayons lumineux gardent la même distance entre eux et ne se croisent pas."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre rayon et faisceau",
+          "contenu": "Le rayon lumineux est une modélisation mathématique (une droite orientée munie d'une flèche) qui n'existe pas isolément dans la réalité physique. C'est une construction géométrique indispensable pour tracer le trajet de la lumière."
+        }
+      ],
+      "formules": [
+        "c \\approx 300\\,000\\text{ km/s}"
+      ]
+    },
+    {
+      "titre": "3. Ombres et éclipses naturelles",
+      "explication_complete": [
+        "Lorsqu'un objet opaque est placé sur le trajet de la lumière provenant d'une source, il intercepte cette lumière. Il se forme alors des zones d'ombre sur l'objet lui-même et sur les écrans situés derrière lui. Si la source est ponctuelle, on observe une ombre propre et une ombre portée bien délimitées.",
+        "Si la source lumineuse est étendue (comme le Soleil), la lumière émise crée des zones d'ombre et des zones de pénombre. Ce principe fondamental permet d'expliquer les éclipses de Soleil et de Lune qui rythment l'astronomie observable depuis le Sénégal."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Tracé des ombres avec une source ponctuelle",
+          "contenu": "Pour trouver l'ombre portée d'un objet opaque éclairé par une source ponctuelle, on trace des rayons issus de la source qui touchent les contours extrêmes de l'objet et se prolongent jusqu'à l'écran."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Éclipse de Soleil et de Lune",
+          "contenu": "Une éclipse de Soleil se produit lorsque la Lune se place exactement entre le Soleil et la Terre, projetant son ombre sur une portion de la surface terrestre. Une éclipse de Lune se produit lorsque la Terre se place entre le Soleil et la Lune, plongeant cette dernière dans son cône d'ombre."
+        }
+      ],
+      "formules": [
+        "t = \\frac{d}{v}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classification de corps optiques",
+      "enonce": "Recopie et complète le tableau suivant en indiquant pour chaque corps s'il est Transparent, Translucide ou Opaque : Eau, Bois, Papier huilé, Vitre non teintée, Huile, Lait, Paupière.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser chaque corps par rapport au passage de la lumière.",
+        "Étape 2 : L'eau et la vitre non teintée laissent passer la lumière nettement -> Transparent.",
+        "Étape 3 : Le papier huilé et l'huile laissent passer la lumière de façon floue -> Translucide.",
+        "Étape 4 : Le bois, le lait et la paupière bloquent complètement la lumière -> Opaque."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vitesse de la lumière et calculs de durées",
+      "enonce": "La vitesse de la lumière dans l'air est d'environ $c = 300\\,000\\text{ km/s}$. 1. Calcule le temps mis par la lumière pour parcourir $1\\text{ m}$ dans l'air. 2. Le Soleil se trouve à une distance moyenne de $150\\,000\\,000\\text{ km}$ de la Terre. Calcule le temps en secondes, puis en minutes, que met la lumière du Soleil pour nous parvenir.",
+      "corrige_etapes": [
+        "Étape 1 : Pour la première question, convertir $1\\text{ m}$ en kilomètres : $1\\text{ m} = 0{,}001\\text{ km}$.",
+        "Étape 2 : Appliquer la formule $t = \\frac{d}{v} = \\frac{0{,}001}{300\\,000} \\approx 3{,}33 \\times 10^{-9}\\text{ s}$.",
+        "Étape 3 : Pour la deuxième question, utiliser la distance $d = 150\\,000\\,000\\text{ km}$ et $v = 300\\,000\\text{ km/s}$.",
+        "Étape 4 : Calculer $t = \\frac{150\\,000\\,000}{300\\,000} = 500\\text{ s}$.",
+        "Étape 5 : Convertir en minutes : $500\\text{ s} = \\frac{500}{60} \\approx 8{,}33\\text{ min}$ (soit 8 minutes et 20 secondes)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Identification de faisceaux lumineux",
+      "enonce": "Observe trois faisceaux lumineux A, B et C. Le faisceau A a ses rayons qui se resserrent vers un point. Le faisceau B a ses rayons parallèles entre eux. Le faisceau C a ses rayons qui s'écartent à partir d'une source. Nomme chacun de ces types de faisceaux.",
+      "corrige_etapes": [
+        "Étape 1 : Le faisceau A dont les rayons se croisent ou se rapprochent est un faisceau convergent.",
+        "Étape 2 : Le faisceau B dont les rayons conservent un écartement constant est un faisceau parallèle (ou cylindrique).",
+        "Étape 3 : Le faisceau C dont les rayons s'écartent est un faisceau divergent."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant trois types de faisceaux lumineux : convergence vers un point (A), faisceau cylindrique parallèle (B), et divergence à partir d'une source (C)."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Étude des ombres avec une source étendue",
+      "enonce": "On éclaire une sphère opaque à l'aide d'une source lumineuse étendue. Reproduis la configuration et représente l'ombre propre de la sphère, son ombre portée sur un écran, ainsi que le cône d'ombre et la pénombre portée.",
+      "corrige_etapes": [
+        "Étape 1 : Tracer les rayons extrêmes tangents à la sphère depuis les bords de la source étendue.",
+        "Étape 2 : Délimiter sur la sphère la zone non éclairée qui constitue l'ombre propre.",
+        "Étape 3 : Projeter les zones d'ombre et de pénombre sur l'écran plan vertical placé en aval pour obtenir l'ombre portée et la pénombre portée."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma montrant une source lumineuse étendue circulaire éclairant une sphère opaque et projetant ombres et pénombres sur un écran plat."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Application au calcul de la hauteur d'un objet par Thalès et ombres",
+      "enonce": "Un piquet de hauteur $H_1 = 1\\text{ m}$ planté verticalement dans le sol a une ombre portée de $L_1 = 1{,}60\\text{ m}$. Au même moment, la Grande Pyramide d'Égypte projette une ombre portée de longueur $L_2 = 119\\text{ m}$. Sachant que la base de la pyramide est un carré de côté $c = 229\\text{ m}$ et en s'appuyant sur la propagation rectiligne de la lumière, calcule la hauteur $H_2$ de la pyramide.",
+      "corrige_etapes": [
+        "Étape 1 : Les rayons du Soleil arrivant parallèlement sur Terre, les triangles formés par le piquet et son ombre d'une part, et par la pyramide et son ombre d'autre part, sont semblables (théorème de Thalès).",
+        "Étape 2 : Attention, pour la pyramide, l'ombre commence à partir du centre de sa base carrée ou de son arête selon la configuration du problème. Ici, on prend la longueur totale mesurée depuis le sommet de l'ombre jusqu'au centre de la base de la pyramide ou on applique le rapport direct de proportionnalité.",
+        "Étape 3 : Écrire la relation de proportionnalité : $\\frac{H_1}{L_1} = \\frac{H_2}{L_2}$.",
+        "Étape 4 : Isoler la hauteur recherchée $H_2 = H_1 \\times \\frac{L_2}{L_1} = 1 \\times \\frac{119}{1{,}60}$.",
+        "Étape 5 : Calculer numériquement : $H_2 = \\frac{119}{1{,}60} = 74{,}375\\text{ m}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'une pyramide à base carrée et d'un piquet vertical éclairés par les rayons solaires parallèles, formant des ombres au sol."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le nom d'un milieu qui laisse passer la lumière sans permettre de voir distinctement les objets ?",
+      "options": [
+        "Transparent",
+        "Translucide",
+        "Opaque",
+        "Réfléchissant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un milieu translucide laisse passer la lumière mais diffuse les rayons de sorte que les images ne sont pas nettes."
+    },
+    {
+      "question": "Quelle est la valeur approchée de la vitesse de la lumière dans l'air ?",
+      "options": [
+        "340 m/s",
+        "300 000 km/h",
+        "300 000 km/s",
+        "3.14 m/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "La vitesse de la lumière dans le vide et dans l'air est d'environ 300 000 kilomètres par seconde."
+    },
+    {
+      "question": "Comment appelle-t-on un faisceau lumineux dont les rayons s'écartent les uns des autres ?",
+      "options": [
+        "Convergent",
+        "Parallèle",
+        "Divergent",
+        "Rectiligne"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un faisceau divergent est constitué de rayons lumineux qui s'écartent en s'éloignant de la source."
+    },
+    {
+      "question": "Lors d'une éclipse de Soleil, quel astre se trouve au milieu ?",
+      "options": [
+        "Le Soleil",
+        "La Terre",
+        "La Lune",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'éclipse de Soleil se produit lorsque la Lune s'interpose entre le Soleil et la Terre."
+    },
+    {
+      "question": "Qu'appelle-t-on la zone sombre située directement sur l'objet opaque éclairé ?",
+      "options": [
+        "L'ombre portée",
+        "L'ombre propre",
+        "La pénombre",
+        "Le cône de lumière"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ombre propre est la partie de l'objet qui n'est pas atteinte par la lumière."
+    },
+    {
+      "question": "Dans quel type de milieu la lumière se propage-t-elle en ligne droite ?",
+      "options": [
+        "Un milieu opaque et hétérogène",
+        "Un milieu transparent et homogène",
+        "Un milieu absorbant",
+        "Un milieu réfléchissant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le principe de propagation rectiligne s'applique dans les milieux transparents, homogènes et isotropes."
+    }
+  ],
+  "fiche_memo": [
+    "La lumière se propage en ligne droite dans tout milieu transparent et homogène.",
+    "Un corps transparent laisse voir à travers lui; un corps translucide brouille la vision; un corps opaque bloque la lumière.",
+    "La vitesse de la lumière dans l'air est notée c et vaut environ 300 000 km/s.",
+    "Un faisceau lumineux peut être convergent, divergent ou parallèle.",
+    "L'ombre propre est sur l'objet, l'ombre portée est sur l'écran.",
+    "Une source étendue engendre une zone de pénombre en plus de l'ombre.",
+    "L'éclipse de Soleil a lieu quand la Lune se place entre le Soleil et la Terre."
+  ],
+  "lexique": [
+    {
+      "terme": "Milieu transparent",
+      "definition": "Milieu qui laisse passer la lumière et permet de voir nettement à travers."
+    },
+    {
+      "terme": "Milieu translucide",
+      "definition": "Milieu qui laisse passer la lumière mais rend les objets flous."
+    },
+    {
+      "terme": "Rayon lumineux",
+      "definition": "Modèle géométrique représentant la direction du trajet de la lumière."
+    },
+    {
+      "terme": "Faisceau lumineux",
+      "definition": "Ensemble de plusieurs rayons lumineux."
+    },
+    {
+      "terme": "Ombre propre",
+      "definition": "Zone non éclairée située directement sur l'objet opaque."
+    },
+    {
+      "terme": "Ombre portée",
+      "definition": "Zone d'ombre projetée par un objet opaque sur un écran ou sur le sol."
+    },
+    {
+      "terme": "Pénombre",
+      "definition": "Zone partiellement éclairée située entre l'ombre et la lumière lorsque la source est étendue."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude de la propagation rectiligne de la lumière, des milieux optiques, des types de faisceaux et de la formation des ombres et éclipses."
+}

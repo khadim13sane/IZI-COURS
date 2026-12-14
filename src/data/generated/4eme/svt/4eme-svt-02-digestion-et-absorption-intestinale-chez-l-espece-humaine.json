@@ -1,0 +1,251 @@
+{
+  "id": "4eme-svt-02-digestion-et-absorption-intestinale-chez-l-espece-humaine",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Digestion et absorption intestinale chez l’espèce humaine",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Formuler des hypothèses pour expliquer l’importance de la mastication.",
+    "Proposer un protocole expérimental pour tester les hypothèses.",
+    "Interpréter des résultats d’expériences de digestion in vitro de l’amidon.",
+    "Relever l'action et les conditions d'action des enzymes du suc gastrique, pancréatique et intestinal.",
+    "Interpréter des résultats d’expériences montrant la spécificité des enzymes.",
+    "Expliquer le rôle de la bile dans la digestion des lipides.",
+    "Présenter sous forme de tableau les transformations subies par les aliments le long du tube digestif.",
+    "Définir la notion de simplification moléculaire et comparer la taille des molécules.",
+    "Expliquer le passage des nutriments de l'intestin vers le sang et la lymphe (absorption intestinale).",
+    "Mettre en relation les troubles digestifs avec de mauvais comportements alimentaires."
+  ],
+  "prerequis": [
+    "Connaissance de l’anatomie générale de l’appareil digestif humain.",
+    "Notions de base sur les catégories d'aliments simples (glucides, protides, lipides, eau, sels minéraux, vitamines).",
+    "Utilisation du matériel de laboratoire courant (tubes à essais, sources de chaleur, réactifs chimiques)."
+  ],
+  "sections": [
+    {
+      "titre": "I. La digestion dans la bouche et l’estomac : transformations mécaniques et chimiques",
+      "explication_complete": [
+        "La digestion est l'ensemble des transformations mécaniques et chimiques que subissent les aliments ingérés le long du tube digestif afin d'être transformés en nutriments assimilables par l'organisme. Dans la cavité buccale, les aliments solides sont soumis à la mastication grâce à l'action des dents et de la langue, ce qui permet de les broyer et de les fragmenter. Simultanément, ils sont mélangés à la salive sécrétée par les glandes salivaires pour former le bol alimentaire.",
+        "Sur le plan chimique, la salive contient une enzyme digestive appelée l'amylase salivaire. Cette substance active initie la simplification moléculaire des glucides complexes, en l'occurrence l'amidon cuit, en un glucide plus simple appelé le maltose. Le bol alimentaire est ensuite propulsé par la déglutition à travers l'œsophage pour atteindre l'estomac grâce aux contractions péristaltiques des muscles gastriques qui assurent le brassage.",
+        "Dans l'estomac, le bol alimentaire subit une transformation chimique intense sous l'action du suc gastrique, un liquide acide produit par la muqueuse stomacale. Les protides contenus dans les aliments sont partiellement hydrolysés en polypeptides sous l'action d'enzymes spécifiques comme la pepsine, en présence d'acide chlorhydrique (HCl) à une température corporelle optimale de $37\\text{,}^{\\circ}\\text{C}$. À la sortie de l'estomac, la bouillie pâteuse obtenue prend le nom de chyme stomacal."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Action de l'amylase salivaire",
+          "contenu": "L'amylase salivaire transforme l'amidon cuit en maltose en milieu neutre ou légèrement alcalin à $37\\text{,}^{\\circ}\\text{C}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Spécificité thermique",
+          "contenu": "Les enzymes digestives sont détruites ou inactivées à des températures extrêmes ($100\\text{,}^{\\circ}\\text{C}$) et voient leur activité ralentie à $0\\text{,}^{\\circ}\\text{C}$."
+        }
+      ],
+      "formules": [
+        "\\text{Amidon} + \\text{Amylase salivaire} \\xrightarrow{37^{\\circ}\\text{C}} \\text{Maltose}",
+        "\\text{Protides} + \\text{Suc gastrique (pepsine + HCl)} \\xrightarrow{37^{\\circ}\\text{C}} \\text{Polypeptides}"
+      ]
+    },
+    {
+      "titre": "II. La digestion dans l'intestin grêle : achèvement de la simplification moléculaire",
+      "explication_complete": [
+        "Le chyme stomacal quitte l'estomac pour pénétrer dans l'intestin grêle, qui constitue le principal siège de la digestion chimique et terminale des aliments. Dans cette portion du tube digestif, le chyme subit l'action combinée de trois sécrétions majeures : la bile produite par le foie, le suc pancréatique sécrété par le pancréas et le suc intestinal produit par les glandes de la paroi intestinale.",
+        "La bile ne contient pas d'enzymes digestives, mais elle joue un rôle physique et mécanique fondamental en émulsifiant les lipides, c'est-à-dire en fractionnant les grosses gouttes de graisse en fines gouttelettes pour faciliter l'action des enzymes. Les sucs pancréatique et intestinal renferment quant à eux de nombreuses enzymes spécialisées.",
+        "Sous l'action de ces sucs, les polypeptides restants sont transformés en acides aminés, les glucides (dont le maltose) sont convertis en glucose, et les lipides (huiles et graisses) sont dégradés en acides gras et en glycérol. À l'issue de cette étape, toutes les macromolécules alimentaires sont converties en petites molécules solubles appelées nutriments. Le mélange liquide obtenu est le chyle intestinal."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Bilan de la digestion",
+          "contenu": "Retenir que les protides deviennent des acides aminés, les glucides complexes deviennent du glucose, et les lipides deviennent des acides gras et du glycérol."
+        }
+      ],
+      "formules": [
+        "\\text{Polypeptides} \\xrightarrow{\\text{sucs pancréatique et intestinal}} \\text{Acides aminés}",
+        "\\text{Glucides (Maltose)} \\xrightarrow{\\text{sucs pancréatique et intestinal}} \\text{Glucose}",
+        "\\text{Lipides} \\xrightarrow{\\text{bile} + \\text{lipase}} \\text{Acides gras} + \\text{Glycérol}"
+      ]
+    },
+    {
+      "titre": "III. L'absorption intestinale et le rôle de la surface d'échange",
+      "explication_complete": [
+        "Une fois la digestion achevée, les nutriments présents dans la lumière de l'intestin grêle doivent traverser la paroi intestinale pour rejoindre la circulation sanguine et lymphatique : c'est le phénomène de l'absorption intestinale. Cette étape cruciale garantit l'approvisionnement des cellules de l'organisme en énergie et en éléments plastiques.",
+        "L'efficacité remarquable de l'absorption intestinale repose sur des caractéristiques anatomiques uniques de la paroi interne de l'intestin grêle. Celle-ci présente de nombreux replis circulaires tapissés de millions d'excroissances microscopiques appelées villosités intestinales, elles-mêmes hérissées de microvillosités.",
+        "Cet ensemble structurel développe une surface d'échange totale estimée à environ $200\\text{ m}^2$, richement vascularisée. Cette immense surface, combinée à la finesse de la paroi des villosités et à un débit circulatoire élevé, permet d'absorber quotidiennement des volumes considérables d'eau, de sels minéraux et de nutriments."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition de l'absorption",
+          "contenu": "L'absorption intestinale est le passage des nutriments de la lumière de l'intestin grêle vers le sang ou la lymphe."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Devenir des résidus",
+          "contenu": "Les substances non digérées (fibres cellulosiques, cellules mortes, eau résiduelle) progressent vers le gros intestin (côlon) où l'eau est réabsorbée, avant d'être éliminées par l'anus sous forme de selles."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Complétion d'un texte scientifique sur le parcours des aliments",
+      "enonce": "Dans la bouche, les aliments sont broyés par les dents et mélangés à la salive. L'amylase salivaire transforme l'amidon en maltose. Après le passage dans l'estomac où les protides sont transformés en polypeptides, le chyme arrive dans l'intestin grêle pour être transformé en nutriments.",
+      "corrige_etapes": [
+        "1. Identifier les termes clés du cours relatifs aux étapes de la digestion buccale et gastrique.",
+        "2. Remplacer les actions mécaniques par le broyage et le brassage.",
+        "3. Conclure sur la formation des nutriments finaux (glucose, acides aminés, acides gras et glycérol)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vrai ou Faux sur les enzymes et la digestion",
+      "enonce": "Indique si les affirmations suivantes sont vraies (V) ou fausses (F) : 1. L'amylase salivaire transforme l'amidon cru en maltose. 2. La bile ne contient pas d'enzymes digestives. 3. L'absorption intestinale est le passage des nutriments vers le sang ou la lymphe.",
+      "corrige_etapes": [
+        "1. Affirmation 1 : Fausse, l'amylase salivaire n'agit que sur l'amidon cuit.",
+        "2. Affirmation 2 : Vraie, la bile émulsionne les lipides mais n'est pas un suc digestif enzymatique.",
+        "3. Affirmation 3 : Vraie, c'est la définition exacte de l'absorption intestinale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Interprétation d'expériences de digestion in vitro de l'amidon",
+      "enonce": "On dispose de tubes contenant de l'amidon cuit et de l'amylase à différentes températures. À $37\\text{,}^{\\circ}\\text{C}$, le test à l'eau iodée est négatif et le test à la Fehling est positif. À $100\\text{,}^{\\circ}\\text{C}$, l'eau iodée est positive et la Fehling est négative. Expliquez ces résultats.",
+      "corrige_etapes": [
+        "1. À $37\\text{,}^{\\circ}\\text{C}$ (température corporelle), l'amylase a hydrolysé tout l'amidon en maltose (sucre réducteur).",
+        "2. À $100\\text{,}^{\\circ}\\text{C}$ (température de ébullition), l'enzyme a été détruite (dénaturée), l'amidon n'a donc pas été digéré.",
+        "3. Conclure sur la thermosensibilité indispensable des enzymes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse de la surface d'absorption intestinale",
+      "enonce": "La surface interne de l'intestin grêle mesure environ $200\\text{ m}^2$ grâce aux villosités. Compare cette surface à celle d'un terrain de tennis ($196\\text{ m}^2$) et explique son importance biologique.",
+      "corrige_etapes": [
+        "1. Comparaison chiffrée : la surface intestinale ($200\\text{ m}^2$) est légèrement supérieure à celle d'un terrain de tennis ($196\\text{ m}^2$).",
+        "2. Mise en relation : une telle surface développée dans un volume abdominal restreint maximise les échanges.",
+        "3. Explication : elle permet un passage rapide et massif des nutriments vers la circulation sanguine pour subvenir aux besoins énergétiques de l'organisme."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le rôle principal de l'amylase salivaire ?",
+      "options": [
+        "Transformer les protides en acides aminés",
+        "Transformer l'amidon cuit en maltose",
+        "Emulsifier les graisses",
+        "Détruire les microbes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'amylase salivaire est une enzyme spécifique qui hydrolyse l'amidon cuit en maltose dans la bouche."
+    },
+    {
+      "question": "Où se produit l'essentiel de la digestion chimique des aliments ?",
+      "options": [
+        "Dans la bouche",
+        "Dans l'œsophage",
+        "Dans l'estomac",
+        "Dans l'intestin grêle"
+      ],
+      "correctIndex": 3,
+      "explanation": "L'intestin grêle reçoit la bile, le suc pancréatique et le suc intestinal, achevant la simplification moléculaire de tous les nutriments."
+    },
+    {
+      "question": "Quelle est la nature du nutriment issu de la digestion des protides ?",
+      "options": [
+        "Le glucose",
+        "Les acides gras",
+        "Les acides aminés",
+        "Le glycérol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les protides sont des macromolécules formées de chaînes d'acides aminés libérés lors de la digestion."
+    },
+    {
+      "question": "Quel organe produit la bile nécessaire à la digestion des lipides ?",
+      "options": [
+        "Le pancréas",
+        "Le foie",
+        "L'estomac",
+        "Les glandes salivaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "La bile est synthétisée par le foie et stockée dans la vésicule biliaire avant d'être déversée dans l'intestin grêle."
+    },
+    {
+      "question": "Quelle est la valeur approximative de la surface d'absorption intestinale chez l'humain ?",
+      "options": [
+        "2 m2",
+        "20 m2",
+        "200 m2",
+        "2000 m2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Grâce aux replis, villosités et microvillosités, la surface d'échange atteint environ 200 mètres carrés."
+    },
+    {
+      "question": "Qu'appelle-t-on chyme stomacal ?",
+      "options": [
+        "Le contenu de la bouche après mastication",
+        "La bouillie pâteuse sortant de l'estomac",
+        "Le liquide présent dans le gros intestin",
+        "Le sang circulant dans les villosités"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le chyme stomacal est le résultat du brassage et de l'action chimique du suc gastrique sur les aliments dans l'estomac."
+    }
+  ],
+  "fiche_memo": [
+    "La digestion comprend des actions mécaniques (mastication, brassage) et des actions chimiques (enzymes).",
+    "L'amylase salivaire transforme l'amidon cuit en maltose dans la bouche à $37\\text{,}^{\\circ}\\text{C}$.",
+    "L'estomac sécrète le suc gastrique acide contenant la pepsine qui simplifie les protides en polypeptides.",
+    "La bile émulsionne les lipides mais ne contient pas d'enzymes digestives.",
+    "L'intestin grêle est le lieu de la simplification moléculaire terminale : glucides en glucose, protides en acides aminés, lipides en acides gras et glycérol.",
+    "L'absorption intestinale est le passage des nutriments vers le sang et la lymphe à travers la surface des villosités ($200\\text{ m}^2$).",
+    "Les résidus non digérés sont évacués par le gros intestin et l'anus sous forme de fèces."
+  ],
+  "lexique": [
+    {
+      "terme": "Digestion",
+      "definition": "Ensemble des transformations mécaniques et chimiques subies par les aliments le long du tube digestif."
+    },
+    {
+      "terme": "Enzyme",
+      "definition": "Substance organique contenue dans les sucs digestifs qui accélère la simplification chimique des macromolécules."
+    },
+    {
+      "terme": "Nutriment",
+      "definition": "Petite moléculaire soluble issue de la digestion des aliments, assimilable par l'organisme."
+    },
+    {
+      "terme": "Villosité intestinale",
+      "definition": "Repli microscopique de la paroi de l'intestin grêle augmentant considérablement la surface d'absorption."
+    },
+    {
+      "terme": "Péristaltisme",
+      "definition": "Ensemble des contractions musculaires coordonnées permettant la progression des aliments dans le tube digestif."
+    },
+    {
+      "terme": "Simplification moléculaire",
+      "definition": "Dégradation progressive des grosses molécules alimentaires en petites molécules simples (nutriments)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Etude complète des mécanismes de la digestion mécanique et chimique des aliments et de l'absorption des nutriments au niveau de l'intestin grêle chez l'être humain."
+}

@@ -1,0 +1,256 @@
+{
+  "id": "4eme-physique-chimie-03-masse-masse-volumique-et-densite",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "MASSE, MASSE VOLUMIQUE ET DENSITE",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer la masse et le volume d'un corps.",
+    "Définir la masse volumique d'une substance et connaître ses unités usuelles.",
+    "Savoir convertir les unités de masse volumique.",
+    "Définir la densité d'un corps par rapport à l'eau.",
+    "Résoudre des problèmes de calcul impliquant la masse, le volume, la masse volumique et la densité.",
+    "Expliquer des phénomènes physiques simples liés à la flottaison et aux mélanges de liquides non miscibles."
+  ],
+  "prerequis": [
+    "Mesure des masses à l'aide d'une balance.",
+    "Mesure des volumes de liquides et de solides à l'aide d'une éprouvette graduée.",
+    "Connaissance des unités légales du Système International (kg, m^3)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Rappels sur la masse et le volume",
+      "explication_complete": [
+        "La masse d'un corps est une grandeur physique fondamentale qui caractérise la quantité de matière qui le constitue. Elle se mesure à l'aide d'une balance (balance de Roberval, balance électronique, etc.) et son unité légale dans le Système International est le kilogramme (kg).",
+        "Le volume d'un corps correspond à l'espace à trois dimensions occupé par ce corps. Pour un liquide, il se mesure directement avec une éprouvette graduée. Pour un solide géométrique simple, il se calcule par des formules mathématiques, et pour un solide quelconque, on utilise la méthode du déplacement d'eau dans une éprouvette graduée. L'unité légale du volume est le mètre cube ($m^3$), mais on utilise couramment le litre ($L$) et le centimètre cube ($cm^3$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Unités et équivalences fondamentales",
+          "contenu": "1 L = 1 $dm^3$ = 1 000 $cm^3$ et 1 $m^3$ = 1 000 L. Pour les masses, 1 t = 1 000 kg et 1 kg = 1 000 g."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion entre masse et volume",
+          "contenu": "Ne pas confondre la masse (quantité de matière, en kg) et le volume (place occupée, en $m^3$). Un grand volume de matière légère (comme le polystyrene) peut avoir une masse plus petite qu'un petit volume de matière lourde (comme le fer)."
+        }
+      ],
+      "formules": [
+        "1 \\text{ L} = 1 \\text{ dm}^3 = 1000 \\text{ cm}^3",
+        "1 \\text{ m}^3 = 1000 \\text{ L}"
+      ]
+    },
+    {
+      "titre": "2. Notion de masse volumique",
+      "explication_complete": [
+        "La masse volumique d'une substance, notée $\\rho$ (lettre grecque rhô), est le rapport entre la masse $m$ d'un échantillon de cette substance et le volume $V$ qu'il occupe. Elle caractérise la substance elle-même, indépendamment de sa forme ou de sa quantité.",
+        "Dans le Système International, la masse volumique s'exprime en kilogramme par mètre cube ($kg/m^3$ ou $kg \\cdot m^{-3}$). Cependant, en laboratoire et dans les exercices usuels, on utilise fréquemment le gramme par litre ($g/L$ ou $g \\cdot L^{-1}$) ou le gramme par centimètre cube ($g/cm^3$ ou $g \\cdot cm^{-3}$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule de la masse volumique",
+          "contenu": "La masse volumique se calcule par la relation : $\\rho = \\frac{m}{V}$. Avec $m$ en kg (ou g) et $V$ en $m^3$ (ou L ou $cm^3$).",
+          "conclusion": "L'unité dépend des unités choisies pour la masse et le volume."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la masse volumique de l'huile",
+          "contenu": "Un volume $V = 0,5 \\text{ L}$ d'huile a une masse $m = 0,46 \\text{ kg}$. Calculons sa masse volumique en $kg/L$.",
+          "conclusion": "$\\rho = \\frac{m}{V} = \\frac{0,46}{0,5} = 0,92 \\text{ kg/L}$."
+        }
+      ],
+      "formules": [
+        "\\rho = \\frac{m}{V}",
+        "m = \\rho \\times V",
+        "V = \\frac{m}{\\rho}"
+      ]
+    },
+    {
+      "titre": "3. Densité d'un corps par rapport à l'eau",
+      "explication_complete": [
+        "La densité d'un corps, notée $d$, est une grandeur sans dimension (sans unité). Elle est définie comme le rapport entre la masse volumique de ce corps et la masse volumique de l'eau prise comme corps de référence.",
+        "Pour un liquide ou un solide, la densité se calcule en divisant la masse volumique du corps par celle de l'eau ($\\rho_{eau} = 1 \\text{ g/cm}^3 = 1000 \\text{ kg/m}^3$). Si la masse volumique est exprimée en $g/cm^3$, la valeur numérique de la densité est rigoureusement égale à celle de la masse volumique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de la densité",
+          "contenu": "d = \\frac{\\rho_{corps}}{\\rho_{eau}}",
+          "conclusion": "La densité n'a pas d'unité. Elle permet de prévoir si un corps coule ou flotte dans l'eau : si $d > 1$, le corps coule ; si $d < 1$, il flotte."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Interprétation des mélanges",
+          "contenu": "Dans un bécher contenant plusieurs liquides non miscibles (comme l'eau, l'huile et le mercure), le liquide ayant la plus petite densité (ou masse volumique) se place toujours tout en haut, tandis que le plus dense se dépose au fond."
+        }
+      ],
+      "formules": [
+        "d = \\frac{\\rho_{\\text{corps}}}{\\rho_{\\text{eau}}}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conversion d'unités de masse volumique",
+      "enonce": "Convertis les valeurs suivantes dans les unités demandées : a) $12,5 \\text{ t} = \\dots \\text{ kg}$ ; b) $97,8 \\text{ kg/L} = \\dots \\text{ g/cm}^3$ ; c) $3,86 \\text{ kg/m}^3 = \\dots \\text{ g/cm}^3$.",
+      "corrige_etapes": [
+        "a) Sachant que 1 t = 1000 kg, on a : $12,5 \\times 1000 = 12500 \\text{ kg}$.",
+        "b) Pour $97,8 \\text{ kg/L}$, sachant que $1 \\text{ kg} = 1000 \\text{ g}$ et $1 \\text{ L} = 1000 \\text{ cm}^3$, on obtient $97,8 \\text{ g/cm}^3$.",
+        "c) Pour $3,86 \\text{ kg/m}^3$, on convertit les kg en g ($\\times 1000$) et les $m^3$ en $cm^3$ ($\\div 10^6$), soit $3,86 \\times 10^{-3} \\text{ g/cm}^3$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul de masse volumique",
+      "enonce": "Le volume occupé par $0,46 \\text{ kg}$ d'huile est $0,5 \\text{ L}$. Calcule la masse volumique de l'huile en $kg/L$, en $kg/m^3$ et en $g/L$.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la formule de la masse volumique $\\rho = \\frac{m}{V}$.",
+        "Étape 2 : Calcul en $kg/L$ : $\\rho = \\frac{0,46}{0,5} = 0,92 \\text{ kg/L}$.",
+        "Étape 3 : Conversion en $kg/m^3$ : sachant que $1 \\text{ L} = 10^{-3} \\text{ m}^3$, $\\rho = \\frac{0,46 \\text{ kg}}{0,5 \\times 10^{-3} \\text{ m}^3} = 920 \\text{ kg/m}^3$.",
+        "Étape 4 : Conversion en $g/L$ : sachant que $0,46 \\text{ kg} = 460 \\text{ g}$, $\\rho = \\frac{460}{0,5} = 920 \\text{ g/L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Superposition de liquides dans un bécher",
+      "enonce": "On mélange dans un bécher de l'huile, du mercure et de l'eau. Indique en justifiant l'ordre dans lequel les substances se superposent du haut vers le bas. Données : $\\rho_{\\text{huile}} = 0,87 \\text{ g/cm}^3$, $\\rho_{\\text{mercure}} = 13,6 \\text{ g/cm}^3$, $\\rho_{\\text{eau}} = 1,0 \\text{ g/cm}^3$.",
+      "corrige_etapes": [
+        "Étape 1 : Comparer les masses volumiques des trois liquides.",
+        "Étape 2 : L'huile a la plus faible masse volumique ($0,87 \\text{ g/cm}^3$), elle occupera donc la position supérieure.",
+        "Étape 3 : L'eau a une masse volumique intermédiaire ($1,0 \\text{ g/cm}^3$), elle se placera au milieu.",
+        "Étape 4 : Le mercure a la plus forte masse volumique ($13,6 \\text{ g/cm}^3$), il se déposera au fond du bécher.",
+        "Conclusion : Du haut vers le bas : Huile, puis Eau, puis Mercure."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un bécher vertical contenant trois couches distinctes de liquides étiquetées de haut en bas : Huile, Eau, Mercure."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse sur une bouteille et son contenu",
+      "enonce": "Une bouteille de contenance $5,0 \\text{ L}$ pèse $2,7 \\text{ kg}$ lorsqu'elle est à moitié remplie d'eau, alors que sa masse est $4,145 \\text{ kg}$ si elle est remplie d'alcool. 1. Calcule la masse de la bouteille vide sachant que la masse volumique de l'eau est $1000 \\text{ kg/m}^3$. 2. Calcule la masse de l'alcool puis déduis-en sa masse volumique.",
+      "corrige_etapes": [
+        "Étape 1 : Calculer le volume d'eau contenu dans la bouteille à moitié : $V_{\\text{eau}} = \\frac{5,0}{2} = 2,5 \\text{ L} = 0,0025 \\text{ m}^3$.",
+        "Étape 2 : Calculer la masse de cette eau : $m_{\\text{eau}} = \\rho_{\\text{eau}} \\times V_{\\text{eau}} = 1000 \\times 0,0025 = 2,5 \\text{ kg}$.",
+        "Étape 3 : En déduire la masse de la bouteille vide : $m_{\\text{bouteille}} = m_{\\text{total}} - m_{\\text{eau}} = 2,7 - 2,5 = 0,2 \\text{ kg}$ (soit $200 \\text{ g}$).",
+        "Étape 4 : Calculer la masse de l'alcool quand la bouteille est pleine ($5,0 \\text{ L}$) : $m_{\\text{alcool}} = m_{\\text{total, alcool}} - m_{\\text{bouteille}} = 4,145 - 0,2 = 3,945 \\text{ kg}$.",
+        "Étape 5 : Calculer la masse volumique de l'alcool : $\\rho_{\\text{alcool}} = \\frac{m_{\\text{alcool}}}{V} = \\frac{3,945 \\text{ kg}}{5,0 \\text{ L}} = 0,789 \\text{ kg/L}$ (ou $789 \\text{ kg/m}^3$)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale de la masse dans le Système International ?",
+      "options": [
+        "Le gramme",
+        "Le kilogramme",
+        "Le litre",
+        "Le mètre cube"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité légale de la masse dans le Système International est le kilogramme (kg)."
+    },
+    {
+      "question": "Quelle est la formule correcte de la masse volumique ?",
+      "options": [
+        "\\rho = m \\times V",
+        "\\rho = \\frac{V}{m}",
+        "\\rho = \\frac{m}{V}",
+        "\\rho = m + V"
+      ],
+      "correctIndex": 2,
+      "explanation": "La masse volumique est le quotient de la masse par le volume : \\rho = m / V."
+    },
+    {
+      "question": "Quelle est la masse volumique de l'eau pure en g/cm³ ?",
+      "options": [
+        "0,1 g/cm³",
+        "1 g/cm³",
+        "10 g/cm³",
+        "1000 g/cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "La masse volumique de l'eau pure est de 1 g/cm³ (ou 1000 kg/m³)."
+    },
+    {
+      "question": "Si un corps a une densité d = 0,8 par rapport à l'eau, que fait-il dans l'eau ?",
+      "options": [
+        "Il coule au fond",
+        "Il flotte",
+        "Il se dissout instantanément",
+        "Il reste entre deux eaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque sa densité est inférieure à 1 (d < 1), le corps flotte sur l'eau."
+    },
+    {
+      "question": "Quelle est l'unité de la densité ?",
+      "options": [
+        "kg/m³",
+        "g/L",
+        "Elle n'a pas d'unité",
+        "N/kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "La densité est un rapport de deux grandeurs de même unité, elle est donc sans dimension (sans unité)."
+    },
+    {
+      "question": "Comment convertit-on 1 L en cm³ ?",
+      "options": [
+        "1 L = 10 cm³",
+        "1 L = 100 cm³",
+        "1 L = 1000 cm³",
+        "1 L = 1 000 000 cm³"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 L équivaut à 1 dm³, ce qui fait 1000 cm³."
+    }
+  ],
+  "fiche_memo": [
+    "La masse (m) se mesure avec une balance et s'exprime en kilogrammes (kg).",
+    "Le volume (V) se mesure avec une éprouvette ou se calcule, et s'exprime en m³ ou en litres (L).",
+    "La masse volumique se calcule par la relation \\rho = \\frac{m}{V}.",
+    "Les unités usuelles de la masse volumique sont le kg/m³, le g/L ou le g/cm³.",
+    "La densité d'un corps se calcule par d = \\frac{\\rho_{\\text{corps}}}{\\rho_{\\text{eau}}}.",
+    "Un corps dont la densité est supérieure à 1 coule dans l'eau, tandis qu'un corps de densité inférieure à 1 flotte.",
+    "Dans un mélange hétérogène de liquides non miscibles, le liquide le moins dense surnage au-dessus du plus dense."
+  ],
+  "lexique": [
+    {
+      "terme": "Masse",
+      "definition": "Grandeur physique qui mesure la quantité de matière contenue dans un corps."
+    },
+    {
+      "terme": "Volume",
+      "definition": "Espace à trois dimensions occupé par un corps."
+    },
+    {
+      "terme": "Masse volumique",
+      "definition": "Masse d'une unité de volume d'une substance donnée."
+    },
+    {
+      "terme": "Densité",
+      "definition": "Rapport entre la masse volumique d'une substance et celle de l'eau (grandeur sans unité)."
+    },
+    {
+      "terme": "Liquides non miscibles",
+      "definition": "Liquides qui ne se mélangent pas et forment des couches distinctes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie PHYSIQUE",
+  "resume_court": "Étude de la masse, du volume, de la masse volumique et de la densité pour comprendre la nature des matériaux et les conditions de flottaison."
+}

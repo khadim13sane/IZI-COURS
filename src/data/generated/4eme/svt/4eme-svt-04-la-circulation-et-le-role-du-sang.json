@@ -1,0 +1,220 @@
+{
+  "id": "4eme-svt-04-la-circulation-et-le-role-du-sang",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La circulation et le rôle du sang",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Repérer les organes de l'appareil circulatoire sur des schémas et maquettes",
+    "Analyser des documents pour découvrir le rôle des principaux organes dans le fonctionnement de l'appareil circulatoire",
+    "Décrire sous forme de texte le trajet du sang à partir du schéma de l'appareil circulatoire",
+    "Découvrir le rôle du sang dans les échanges entre les organes et le milieu extérieur"
+  ],
+  "prerequis": [
+    "Notion de fonction de nutrition chez l'Homme",
+    "Rôle des nutriments et du dioxygène dans les cellules",
+    "Structure générale de l'appareil respiratoire"
+  ],
+  "sections": [
+    {
+      "titre": "1. Organisation générale de l'appareil circulatoire",
+      "explication_complete": [
+        "L'appareil circulatoire humain est un système clos qui permet le transport des substances nutritives, des gaz respiratoires et des déchets à travers tout l'organisme. Il est constitué d'une pompe centrale, le cœur, et d'un réseau complexe de vaisseaux sanguins : les artères, les veines et les capillaires sanguins.",
+        "Le cœur est un muscle creux, le myocarde, cloisonné en quatre cavités distinctes : deux oreillettes situées dans la partie supérieure et deux ventricules situés dans la partie inférieure. Le cœur droit et le cœur gauche sont totalement séparés par une cloison, ce qui empêche le mélange du sang oxygéné et du sang appauvri en oxygène.",
+        "Les artères sont des vaisseaux sanguins à parois épaisses et élastiques qui conduisent le sang du cœur vers les organes. Les veines sont des vaisseaux à parois plus minces, munis de valvules qui facilitent le retour du sang vers le cœur en empêchant son reflux. Les capillaires sanguins sont des vaisseaux extrêmement fins, aux parois perméables, qui irriguent intimement tous les tissus et permettent les échanges entre le sang et les cellules."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition des vaisseaux sanguins",
+          "contenu": "Une artère transporte toujours le sang du cœur vers les organes (quelle que soit sa richesse en dioxygène). Une veine transporte toujours le sang des organes vers le cœur."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur fréquente sur le sang rouge et le sang bleu",
+          "contenu": "Ne pas confondre artère et sang riche en oxygène. L'artère pulmonaire, par exemple, conduit du sang pauvre en oxygène (vicié) du cœur vers les poumons."
+        }
+      ],
+      "formules": [
+        "Debit = Volume / Temps"
+      ]
+    },
+    {
+      "titre": "2. Le trajet du sang dans l'organisme",
+      "explication_complete": [
+        "La circulation sanguine chez l'Homme est double et complète. Elle comprend la circulation pulmonaire (ou petite circulation) et la circulation générale (ou grande circulation).",
+        "Dans la petite circulation, le sang vicié quitte le ventricule droit par l'artère pulmonaire pour rejoindre les poumons. Au niveau des alvéoles pulmonaires, il se charge en dioxygène ($O_2$) et se débarrasse du dioxyde de carbone ($CO_2$). Ce sang oxygéné revient ensuite à l'oreillette gauche par les veines pulmonaires.",
+        "Dans la grande circulation, le sang oxygéné quitte le ventricule gauche par l'artère aorte pour être distribué à tous les organes du corps (cerveau, muscles, reins, intestin, etc.). Après avoir fourni les nutriments et le dioxygène aux cellules, le sang s'enrichit en déchets et en dioxyde de carbone. Il retourne ensuite à l'oreillette droite par les veines caves supérieure et inférieure."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Décrire le trajet d'une goutte de sang",
+          "contenu": "Pour décrire le trajet d'une goutte de sang entre deux points, il faut toujours préciser l'organe de départ, le vaisseau de sortie, les cavités cardiaques traversées, le vaisseau d'arrivée et les échanges gazeux ou nutritifs réalisés en chemin."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Trajet d'une goutte de sang du ventricule gauche à l'oreillette droite",
+          "contenu": "La goutte quitte le ventricule gauche par l'aorte, traverse une artère digestive pour irriguer l'intestin, recueille les nutriments, puis emprunte une veine cave pour regagner l'oreillette droite."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Rôle du sang et échanges au niveau des organes",
+      "explication_complete": [
+        "Le sang joue un rôle fondamental de transporteur et de milieu de liaison entre le milieu extérieur et les cellules de l'organisme. Il apporte en permanence les éléments indispensables au fonctionnement cellulaire, notamment le glucose et le dioxygène.",
+        "L'analyse comparative du sang entrant et du sang sortant d'un organe en activité, tel qu'un muscle, met en évidence des variations notables. Le sang sortant d'un muscle actif contient moins de glucose et moins de dioxygène que le sang y entrant, mais il est plus riche en dioxyde de carbone ($CO_2$).",
+        "Ces variations traduisent l'utilisation permanente des nutriments et du dioxygène par les cellules musculaires pour produire de l'énergie nécessaire à la contraction, tout en rejetant des déchets métaboliques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Variation du débit sanguin",
+          "contenu": "Au cours d'un effort physique intense, le débit sanguin augmente considérablement dans les muscles actifs pour subvenir à leurs besoins accrus en dioxygène et en nutriments, tandis qu'il diminue dans d'autres organes comme les reins ou les organes abdominaux."
+        }
+      ],
+      "formules": [
+        "Echanges = Composition(sang_{entrant}) - Composition(sang_{sortant})"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vrai ou Faux sur les vaisseaux et le cœur",
+      "enonce": "Recopie les affirmations suivantes et mets V si elle est vraie ou F si elle est fausse. Corrige les affirmations fausses.\n1. Les veines pulmonaires arrivent à l'oreillette droite.\n2. L'artère pulmonaire contient du sang riche en oxygène.\n3. Les veines transportent toujours du sang pauvre en oxygène.\n4. Les valvules sigmoïdes empêchent le reflux du sang dans les ventricules.\n5. Les artères sont les vaisseaux qui conduisent le sang du cœur vers les organes.",
+      "corrige_etapes": [
+        "1. Faux. Les veines pulmonaires arrivent à l'oreillette gauche.",
+        "2. Faux. L'artère pulmonaire contient du sang pauvre en oxygène (sang vicié).",
+        "3. Faux. Les veines pulmonaires transportent du sang riche en oxygène.",
+        "4. Vrai. Les valvules sigmoïdes empêchent le reflux du sang de l'aorte et de l'artère pulmonaire vers les ventricules.",
+        "5. Vrai. Les artères conduisent le sang du cœur vers les organes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter le texte sur la circulation",
+      "enonce": "Recopie et complète le texte avec les mots qui conviennent : Le cœur est composé de quatre cavités : les ... et les ... Le sang oxygéné part du ... par l'aorte et le sang vicié revient à l'oreillette droite par les ...",
+      "corrige_etapes": [
+        "Le cœur est composé de quatre cavités : les oreillettes et les ventricules.",
+        "Le sang oxygéné part du ventricule gauche par l'aorte.",
+        "Le sang vicié revient à l'oreillette droite par les veines caves."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Calcul du volume de sang pompé par le cœur",
+      "enonce": "Au rythme normal, le cœur se contracte en moyenne 70 fois par minute. À chaque contraction, il envoie 8 cl de sang dans l'artère aorte. Calcule le volume de sang qui passe par ce ventricule en une journée, puis déduis le temps nécessaire pour que la totalité du sang de l'organisme (environ 5 litres) traverse ce ventricule.",
+      "corrige_etapes": [
+        "Étape 1 : Calcul du volume par minute : $70 \\times 8 \\text{ cl} = 560 \\text{ cl} = 5{,}6 \\text{ litres}$.",
+        "Étape 2 : Calcul pour une heure : $5{,}6 \\text{ l} \\times 60 = 336 \\text{ litres}$.",
+        "Étape 3 : Calcul pour une journée (24h) : $336 \\times 24 = 8064 \\text{ litres}$.",
+        "Étape 4 : Temps pour 5 litres : $5 \\text{ l} / 5{,}6 \\text{ l par minute} \\approx 0{,}89 \\text{ minute}$, soit environ 53 secondes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse des échanges au niveau d'un muscle en activité",
+      "enonce": "Les mesures de gaz respiratoires et de glucose dans 100 mL de sang entrant et sortant d'un muscle actif donnent : Sang entrant : Glucose = 90 mg, $O_2 = 20 \\text{ mL}$, $CO_2 = 49 \\text{ mL}$. Sang sortant : Glucose = 50 mg, $O_2 = 11 \\text{ mL}$, $CO_2 = 58 \\text{ mL}$. Compare ces valeurs et déduis le sens des échanges entre le muscle et le sang.",
+      "corrige_etapes": [
+        "Étape 1 : Comparaison du glucose : la quantité diminue de 90 mg à 50 mg (consommation de 40 mg par 100 mL).",
+        "Étape 2 : Comparaison du dioxygène : le volume passe de 20 mL à 11 mL (consommation de 9 mL par 100 mL).",
+        "Étape 3 : Comparaison du dioxyde de carbone : le volume passe de 49 mL à 58 mL (augmentation de 9 mL par 100 mL).",
+        "Étape 4 : Déduction : le muscle prélève du glucose et du dioxygène dans le sang et y rejette du dioxyde de carbone."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'un muscle en activité relié par un vaisseau rouge (entrant) et un vaisseau bleu (sortant), avec indication des flux de gaz et de glucose."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de cavités compte le cœur humain ?",
+      "options": [
+        "Deux cavités",
+        "Trois cavités",
+        "Quatre cavités",
+        "Cinq cavités"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le cœur humain possède deux oreillettes et deux ventricules, soit quatre cavités au total."
+    },
+    {
+      "question": "Quel vaisseau sanguin conduit le sang du cœur vers les organes ?",
+      "options": [
+        "Une artère",
+        "Une veine",
+        "Un capillaire",
+        "Une valvule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les artères sont les vaisseaux qui transportent le sang en provenance du cœur vers l'ensemble des organes."
+    },
+    {
+      "question": "Quel est le rôle principal des capillaires sanguins ?",
+      "options": [
+        "Pompé le sang",
+        "Permettre les échanges entre le sang et les cellules",
+        "Empêcher le reflux du sang",
+        "Fabriquer les globules rouges"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce à leurs parois très fines, les capillaires permettent les échanges de nutriments et de gaz entre le sang et les tissus."
+    },
+    {
+      "question": "Que contient principalement le sang sortant d'un muscle en activité par rapport au sang entrant ?",
+      "options": [
+        "Plus de glucose et plus d'oxygène",
+        "Moins de glucose et plus de dioxyde de carbone",
+        "Moins de dioxyde de carbone",
+        "Le même taux de nutriments"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le muscle actif consomme du glucose et de l'oxygène et rejette du dioxyde de carbone."
+    }
+  ],
+  "fiche_memo": [
+    "L'appareil circulatoire comprend le cœur et les vaisseaux sanguins (artères, veines, capillaires).",
+    "Le cœur est un muscle à quatre cavités : deux oreillettes et deux ventricules.",
+    "Les artères quittent le cœur, les veines y reviennent.",
+    "La circulation sanguine est double : pulmonaire (petite circulation) et générale (grande circulation).",
+    "Le sang apporte le dioxygène et les nutriments aux cellules et évacue le dioxyde de carbone.",
+    "Le débit sanguin augmente dans les muscles lors d'un exercice intense."
+  ],
+  "lexique": [
+    {
+      "terme": "Artère",
+      "definition": "Vaisseau sanguin qui conduit le sang du cœur vers les organes."
+    },
+    {
+      "terme": "Veine",
+      "definition": "Vaisseau sanguin qui ramène le sang des organes vers le cœur."
+    },
+    {
+      "terme": "Capillaire",
+      "definition": "Vaisseau très fin permettant les échanges entre le sang et les cellules."
+    },
+    {
+      "terme": "Myocarde",
+      "definition": "Tissu musculaire épais constituant la paroi du cœur."
+    },
+    {
+      "terme": "Débit sanguin",
+      "definition": "Volume de sang qui traverse un organe ou l'organisme par unité de temps."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Étude de l'anatomie de l'appareil circulatoire, du trajet du sang à travers la double circulation et du rôle d'échange du sang au niveau des organes."
+}

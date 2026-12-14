@@ -1,0 +1,196 @@
+{
+  "id": "4eme-svt-06-la-puberte-et-le-role-des-organes-genitaux",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La puberté et le rôle des organes génitaux",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Identifier les transformations morphologiques et physiologiques liées à la puberté chez le garçon et la fille.",
+    "Comparer les appareils reproducteurs mâles et femelles à partir de schémas anatomiques.",
+    "Déduire le rôle des testicules et des ovaires à partir de l'interprétation d'expériences d'ablation.",
+    "Identifier les phases du cycle sexuel chez la femme et comprendre le phénomène de l'ovulation."
+  ],
+  "prerequis": [
+    "Notions de base sur le corps humain en classe de 6eme et 5eme.",
+    "Observation des différences anatomiques externes entre les sexes."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les manifestations de la puberté",
+      "explication_complete": [
+        "La puberté est la période de transition biologique et psychologique qui marque le passage de l'enfance à l'état d'adulte capable de procréer. Chez l'être humain, elle se manifeste par des transformations morphologiques et physiologiques profondes.",
+        "Chez le garçon, la puberté se traduit par l'augmentation du volume des testicules et de la verge, l'apparition de la pilosité (faciale, axillaire, pubienne), la mue de la voix, le développement de la musculature et la production des premiers spermatozoïdes (premières éjaculations nocturnes ou pollutions).",
+        "Chez la fille, elle se manifeste par le développement des seins, l'élargissement du bassin, l'apparition de la pilosité pubienne et axillaire, ainsi que par l'apparition des premières règles ou menstrues, traduisant le début du fonctionnement cyclique des ovaires."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Caractères sexuels primaires et secondaires",
+          "contenu": "Les caractères sexuels primaires sont présents dès la naissance et correspondent aux organes de l'appareil reproducteur. Les caractères sexuels secondaires apparaissent lors de la puberté et différencient morphologiquement l'homme de la femme."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Variations individuelles",
+          "contenu": "L'âge d'apparition de la puberté varie d'un individu à l'autre (généralement entre 11 et 15 ans). Ces décalages sont tout à fait normaux et ne doivent pas inquiéter les adolescents."
+        }
+      ]
+    },
+    {
+      "titre": "2. Organisation des appareils reproducteurs et rôle des gonades",
+      "explication_complete": [
+        "L'appareil reproducteur de l'homme comprend des organes externes (verge, bourses contenant les testicules) et internes (canaux déférents, prostate, vésicules séminales). Les testicules sont les glandes sexuelles mâles (ou gonades) qui produisent les gamètes mâles appelés spermatozoïdes et sécrètent les hormones responsables des caractères sexuels secondaires.",
+        "L'appareil reproducteur de la femme comprend des organes externes (vulve) et internes (vagin, utérus, trompes de Fallope et ovaires). Les ovaires sont les glandes sexuelles femelles (ou gonades) qui produisent les gamètes femelles (les ovules) et sécrètent les hormones féminines.",
+        "Des expériences d'ablation (castration chez l'animal ou ovariectomie) et des greffes ont permis de prouver que les testicules et les ovaires exercent une action par voie sanguine (hormonale) indispensable au développement et au maintien des caractères sexuels secondaires et du fonctionnement reproducteur."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'une expérience d'ablation",
+          "contenu": "Pour analyser une expérience d'ablation d'une glande, on observe les conséquences de son retrait (disparition de certains caractères ou fonctions) puis la restauration après une greffe, ce qui prouve l'intervention d'une communication hormonale par le sang."
+        }
+      ],
+      "formules": [
+        "\\text{Glande} + \\text{Voie sanguine} \\rightarrow \\text{Effet sur l'organisme}"
+      ]
+    },
+    {
+      "titre": "3. Le cycle sexuel chez la femme et l'ovulation",
+      "explication_complete": [
+        "Le cycle sexuel féminin commence le premier jour des règles (menstrues) et se termine la veille des règles suivantes. Sa durée moyenne est de 28 jours, mais elle peut varier selon les femmes.",
+        "Au milieu du cycle (vers le 14ème jour dans un cycle de 28 jours), l'un des ovaires libère un ovule mûr : c'est l'ovulation. Cet événement est souvent accompagné d'une légère élévation de la température corporelle (environ $0,5^{\\circ}\\text{C}$ à $1^{\\circ}\\text{C}$) et de modifications des sécrétions vaginales.",
+        "Si l'ovule rencontré par un spermatozoïde est fécondé, il y a formation d'une cellule-œuf qui s'implante dans la paroi de l'utérus (nidation), marquant le début de la grossesse. Dans le cas contraire, la muqueuse utérine se désintègre et s'élimine par le vagin, provoquant les règles."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la date d'ovulation",
+          "contenu": "Pour un cycle régulier de 30 jours, l'ovulation se produit généralement 14 jours avant la fin du cycle, soit le 16ème jour ($30 - 14 = 16$)."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions fondamentales",
+      "enonce": "Donne la définition précise des termes suivants : Puberté, Ovulation, Gamètes, Spermatozoïde, Ovule.",
+      "corrige_etapes": [
+        "Puberté : Période de la vie où l'organisme acquiert la capacité de se reproduire et où apparaissent les caractères sexuels secondaires.",
+        "Ovulation : Expulsion d'un ovule mûr par l'ovaire, survenant généralement au milieu du cycle menstruel.",
+        "Gamètes : Cellules reproductrices spécialisées (spermatozoïdes chez l'homme, ovules chez la femme).",
+        "Spermatozoïde : Cellule reproductrice mâle, mobile grâce à un flagelle.",
+        "Ovule : Cellule reproductrice femelle, volumineuse et immobile."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un cycle menstruel et de la température",
+      "enonce": "Une jeune fille a ses règles le 16 avril. Sa température corporelle reste stable autour de $36^{\\circ}\\text{C}$ jusqu'au 3 mai, s'élève à $37,2^{\\circ}\\text{C}$ du 4 mai au 17 mai, puis redescend à $36^{\\circ}\\text{C}$ le 18 mai. Calcule la durée de son cycle et détermine la date de l'ovulation.",
+      "corrige_etapes": [
+        "1. Le cycle commence le premier jour des règles (16 avril) et se termine la veille des règles suivantes (17 mai).",
+        "2. Calcul du nombre de jours d'avril après le 16 : $30 - 16 + 1 = 15$ jours en avril, plus 17 jours en mai, soit un total de 32 jours pour le cycle.",
+        "3. L'élévation de la température à $37,2^{\\circ}\\text{C}$ indique le début de la phase post-ovulatoire. L'ovulation a lieu le jour précédant cette hausse thermique, soit le 3 mai."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique montrant la courbe de température corporelle d'une femme sur 35 jours, avec une phase hypothermique à 36°C, une hausse brutale à 37.2°C au milieu, et une chute marquant les prochaines règles."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Rôle des testicules et des ovaires",
+      "enonce": "On réalise l'ablation des testicules chez un jeune coq. On observe l'arrêt de la croissance de la crête, l'absence de chant et l'absence de comportement reproducteur. Si on réalise une greffe de tissu testiculaire sous la peau, ces caractères se développent normalement. Explique ces résultats.",
+      "corrige_etapes": [
+        "1. L'ablation des testicules entraîne la disparition des caractères sexuels secondaires du coq.",
+        "2. La greffe sous-cutanée rétablit ces caractères malgré l'absence de connexion nerveuse directe.",
+        "3. Conclusion : Le testicule agit par l'intermédiaire du sang en sécrétant des substances chimiques (hormones) responsables des caractères sexuels secondaires."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel organe produit les spermatozoïdes chez l'homme ?",
+      "options": [
+        "La prostate",
+        "Le testicule",
+        "La vésicule séminale",
+        "Le canal déférent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les testicules sont les glandes sexuelles mâles qui produisent les spermatozoïdes et la testosterone."
+    },
+    {
+      "question": "À quel moment survient généralement l'ovulation dans un cycle régulier de 28 jours ?",
+      "options": [
+        "Le 1er jour",
+        "Le 7ème jour",
+        "Le 14ème jour",
+        "Le 28ème jour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans un cycle théorique de 28 jours, l'ovulation se produit au 14ème jour, soit à mi-cycle."
+    },
+    {
+      "question": "Comment appelle-t-on la cellule issue de la fécondation ?",
+      "options": [
+        "Un gamète",
+        "Un ovule",
+        "Une cellule-œuf",
+        "Un spermatozoïde"
+      ],
+      "correctIndex": 2,
+      "explanation": "La fusion d'un gamète mâle et d'un gamète femelle donne naissance à une cellule-œuf (ou zygote)."
+    },
+    {
+      "question": "Quel est le rôle du flagelle chez le spermatozoïde ?",
+      "options": [
+        "Stocker les nutriments",
+        "Assurer la mobilité de la cellule",
+        "Protéger le noyau",
+        "Sécréter des hormones"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le flagelle est un filament locomoteur qui permet au spermatozoïde de se déplacer activement dans les voies génitales féminines."
+    }
+  ],
+  "fiche_memo": [
+    "La puberté est la période de transition marquant l'acquisition de la capacité de reproduction.",
+    "Les caractères sexuels secondaires apparaissent à la puberté sous l'action des hormones sexuelles.",
+    "Les testicules produisent les spermatozoïdes ; les ovaires produisent les ovules.",
+    "Le cycle menstruel dure en moyenne 28 jours et est marqué par l'ovulation en son milieu.",
+    "La fécondation correspond à la union d'un spermatozoïde et d'un ovule pour former une cellule-œuf.",
+    "L'implantation de la cellule-œuf dans la paroi utérine s'appelle la nidation."
+  ],
+  "lexique": [
+    {
+      "terme": "Puberté",
+      "definition": "Période de la vie caractérisée par la maturité sexuelle et les transformations morphologiques."
+    },
+    {
+      "terme": "Gamète",
+      "definition": "Cellule reproductrice (spermatozoïde ou ovule) possédant la moitié du patrimoine génétique."
+    },
+    {
+      "terme": "Ovulation",
+      "definition": "Libération d'un ovule mûr par l'ovaire."
+    },
+    {
+      "terme": "Menstrues",
+      "definition": "Écoulement sanguin périodique dû à l'élimination de la couche superficielle de la muqueuse utérine."
+    },
+    {
+      "terme": "Hormone",
+      "definition": "Substance chimique sécrétée par une glande endocrine et transportée par le sang pour réguler un organe cible."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Étude des transformations morphologiques et physiologiques de la puberté, du rôle des organes reproducteurs et des mécanismes du cycle sexuel humain."
+}

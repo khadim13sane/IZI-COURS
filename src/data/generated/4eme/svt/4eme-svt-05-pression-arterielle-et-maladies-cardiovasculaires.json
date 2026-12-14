@@ -1,0 +1,259 @@
+{
+  "id": "4eme-svt-05-pression-arterielle-et-maladies-cardiovasculaires",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Pression artérielle et maladies cardiovasculaires",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Définir la pression artérielle.",
+    "Relever les valeurs maximale et minimale de la pression artérielle.",
+    "Expliquer les valeurs maximale et minimale de la tension artérielle.",
+    "Identifier les variations normales de la tension artérielle.",
+    "Distinguer les caractéristiques (signes, causes) des maladies cardio-vasculaires.",
+    "Identifier les méthodes de prévention des maladies cardio-vasculaires."
+  ],
+  "prerequis": [
+    "Le fonctionnement du cœur et la révolution cardiaque.",
+    "La circulation sanguine dans le corps humain (artères, veines, capillaires)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Définition et mesure de la pression artérielle",
+      "explication_complete": [
+        "La pression artérielle, souvent appelée tension artérielle, correspond à la force exercée par le sang sur la paroi des artères. Cette pression est indispensable pour permettre au sang de circuler de manière continue dans l'ensemble de l'organisme et d'irriguer tous les organes.",
+        "Le cœur fonctionne comme une pompe rythmée par des contractions (systole) et des relaxations (diastole). Lors de la systole ventriculaire, le sang est éjecté avec force dans les artères, ce qui élève la pression à son maximum : c'est la pression systolique ou tension maximale. Lorsque le cœur se relaxe (diastole), la pression dans les artères diminue sans toutefois s'annuler grâce à l'élasticité des parois artérielles : c'est la pression diastolique ou tension minimale.",
+        "La mesure de la pression artérielle s'effectue à l'aide d'un tensiomètre composé d'un brassard gonflable, d'un manomètre pour lire les valeurs et d'un stéthoscope pour écouter les bruits de circulation sanguine. Les valeurs s'expriment généralement en centimètres de mercure (cm de Hg) ou en millimètres de mercure (mm de Hg)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Valeurs de la tension artérielle",
+          "contenu": "La tension artérielle se note sous la forme d'une fraction : $\\frac{\\text{Tension maximale}}{\\text{Tension minimale}}$. Chez un adulte sain, la valeur standard est généralement de $12 / 8\\text{ cm de Hg}$."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Lecture d'une mesure de tension",
+          "contenu": "Le médecin gonfle le brassard pour bloquer le flux sanguin dans l'artère du bras. En dégonflant progressivement, le premier bruit perçu au stéthoscope correspond à la pression maximale. Lorsque le bruit disparaît (flux redevenu laminaire et permanent), on relève la pression minimale."
+        }
+      ],
+      "formules": [
+        "\\text{Pression artérielle} = \\frac{\\text{Pression maximale (systole)}}{\\text{Pression minimale (diastole)}}"
+      ]
+    },
+    {
+      "titre": "2. Variations normales de la tension artérielle",
+      "explication_complete": [
+        "La pression artérielle n'est pas une valeur figée ; elle varie au cours de la vie et en fonction de divers facteurs physiologiques.",
+        "L'âge est un facteur déterminant. Chez le nouveau-né et l'enfant, la tension est faible en raison du calibre réduit des vaisseaux et de la souplesse des parois. Elle augmente progressivement avec l'âge pour atteindre des valeurs plus élevées chez l'adulte et la personne âgée, car les artères perdent naturellement de leur élasticité.",
+        "D'autres paramètres influencent la tension artérielle au quotidien, tels que l'effort physique (qui l'augmente temporairement pour répondre aux besoins accrus des muscles en dioxygène et nutriments), le stress, les émotions ou encore la position du corps."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Évolution avec l'âge",
+          "contenu": "Il ne faut pas confondre une augmentation normale de la tension liée au vieillissement et l'hypertension pathologique. Une tension qui dépasse durablement les seuils de référence pour une tranche d'âge donnée nécessite une prise en charge médicale."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les principales maladies cardiovasculaires : causes et manifestations",
+      "explication_complete": [
+        "Les maladies cardiovasculaires regroupent un ensemble de troubles affectant le cœur et les vaisseaux sanguins. Parmi les plus fréquentes, on distingue l'hypertension artérielle, l'hypotension, l'artériosclérose, l'infarctus du myocarde et la thrombose.",
+        "L'hypertension artérielle (HTA) se caractérise par une pression anormalement élevée et permanente du sang dans les artères ($> 14/9\\text{ cm de Hg}$). Elle fatigue le cœur et fragilise les parois vasculaires. Ses causes incluent l'alimentation trop riche en sel, l'obésité, le manque d'activité physique et le stress.",
+        "L'artériosclérose correspond au durcissement et à l'épaississement de la paroi des artères, souvent favorisé par l'accumulation de plaques de graisse (athérome). Si une artère coronaire (qui nourrit le muscle cardiaque) se bouche totalement, cela provoque la mort d'une partie du tissu cardiaque : c'est l'infarctus du myocarde (ou crise cardiaque). L'hypotension, à l'inverse, se traduit par une pression artérielle trop basse entraînant fatigue et étourdissements."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Reconnaître une pathologie",
+          "contenu": "Fatou, âgée de 38 ans, présente une tension de $15/10$. Sachant que la limite maximale pour sa tranche d'âge est de $14,5/9$, Fatou souffre d'hypertension artérielle car sa pression artérielle dépasse les valeurs normales de référence."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Prévention des maladies cardiovasculaires",
+      "explication_complete": [
+        "La prévention joue un rôle capital pour réduire l'incidence des maladies cardiovasculaires, qui constituent un problème de santé publique majeur.",
+        "Les mesures préventives reposent essentiellement sur l'adoption d'un mode de vie sain. Il est recommandé de pratiquer régulièrement une activité physique (marche, sport) pour tonifier le système cardiovasculaire, de privilégier une alimentation équilibrée pauvre en graisses saturées et en sel, et d'éviter la sédentarité ainsi que le tabagisme.",
+        "Un suivi médical régulier, incluant la mesure de la tension artérielle, permet de détecter précocement toute anomalie et d'éviter des complications graves comme l'accident vasculaire cérébral (AVC) ou l'infarctus."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règles d'hygiène de vie",
+          "contenu": "Manger sainement (moins de sel, moins de graisses), bouger chaque jour et éviter le stress excessif sont les trois piliers pour préserver son cœur et ses artères."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définitions fondamentales",
+      "enonce": "Définis les expressions suivantes : pression artérielle, tension maximale, tension minimale.",
+      "corrige_etapes": [
+        "1. Pression artérielle : Force exercée par le sang sur la paroi des artères.",
+        "2. Tension maximale : Pression artérielle enregistrée dans les artères lors de la contraction des ventricules cardiaques (systole).",
+        "3. Tension minimale : Pression artérielle enregistrée dans les artères lors de la relaxation du cœur (diastole)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Association maladies et manifestations",
+      "enonce": "Associe chaque maladie cardiovasculaire à sa manifestation caractéristique : 1-hypotension, 2-infarctus du myocarde, 3-hypertension artérielle, 4-artériosclérose.",
+      "corrige_etapes": [
+        "1-hypotension : étourdissements et fatigue générale dus à une irrigation sanguine insuffisante.",
+        "2-infarctus du myocarde : douleur violente dans la poitrine (crise cardiaque).",
+        "3-hypertension artérielle : maux de tête fréquents, vertiges ou fatigue inexpliquée.",
+        "4-artériosclérose : durcissement des artères réduisant la fluidité de la circulation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Interprétation d'un tableau de tension artérielle",
+      "enonce": "À partir des données d'un tableau de référence, trace la courbe de variation de la tension maximale en fonction de l'âge (échelle : 1 cm pour 10 ans et 1 cm pour 1 cm de mercure) et détermine la tension d'un patient.",
+      "corrige_etapes": [
+        "1. Tracer les axes du graphique en respectant l'échelle demandée (abscisse : âge, ordonnée : tension maximale en cm de Hg).",
+        "2. Placer les points correspondant à chaque couple de valeurs (âge, tension maximale).",
+        "3. Relier les points pour obtenir la courbe de variation.",
+        "4. Lire graphiquement la valeur recherchée en partant de l'âge sur l'axe horizontal et en rejoignant la courbe."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique représentant la courbe de variation de la tension artérielle maximale en fonction de l'âge avec des axes gradués."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude de cas clinique : Fatou",
+      "enonce": "Fatou, 38 ans, pèse 98 kg pour 160 cm, ne fait pas de sport et a une tension de 15/10. La limite maximale normale pour sa tranche d'âge est 14,5/9. De quoi souffre-t-elle et quels conseils donner ?",
+      "corrige_etapes": [
+        "1. Identification de la maladie : Fatou souffre d'hypertension artérielle car sa tension mesurée (15/10) dépasse la valeur limite normale (14,5/9).",
+        "2. Causes possibles : L'obésité (poids élevé par rapport à la taille), le manque d'activité physique (sédentarité) et potentiellement une alimentation trop riche en sel.",
+        "3. Conseils de prévention : Pratiquer une activité physique régulière, adopter une alimentation équilibrée pauvre en sel et en graisses, et consulter régulièrement un médecin."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que représente la tension maximale ?",
+      "options": [
+        "La pression lors de la relaxation du cœur",
+        "La pression lors de la contraction du cœur",
+        "La pression dans les veines",
+        "La vitesse du sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tension maximale correspond à la pression systolique, c'est-à-dire lors de la contraction des ventricules."
+    },
+    {
+      "question": "Quelle est l'unité usuelle de mesure de la pression artérielle dans les exercices scolaires ?",
+      "options": [
+        "Le litre par minute",
+        "Le centimètre de mercure (cm de Hg)",
+        "Le kilogramme par mètre cube",
+        "Le degré Celsius"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pression artérielle est exprimée en centimètres ou millimètres de mercure."
+    },
+    {
+      "question": "Qu'est-ce que l'infarctus du myocarde ?",
+      "options": [
+        "Une inflammation des veines",
+        "La mort d'une partie du tissu cardiaque suite à l'obstruction d'une artère coronaire",
+        "Une baisse passagère de la tension",
+        "Un élargissement des vaisseaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'infarctus survient lorsque le muscle cardiaque (myocarde) est privé de sang suite à l'occlusion d'une artère coronaire."
+    },
+    {
+      "question": "Quel facteur favorise l'hypertension artérielle ?",
+      "options": [
+        "La consommation excessive de sel et l'obésité",
+        "La pratique quotidienne d'un sport",
+        "Une alimentation riche en fibres",
+        "Le repos régulier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sel en excès et le surpoids augmentent significativement la pression artérielle."
+    },
+    {
+      "question": "Comment appelle-t-on le durcissement des artères ?",
+      "options": [
+        "L'hypotension",
+        "L'artériosclérose",
+        "La diastole",
+        "La systole"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'artériosclérose désigne l'épaississement et le durcissement de la paroi des artères."
+    },
+    {
+      "question": "Quel instrument utilise le médecin pour mesurer la tension ?",
+      "options": [
+        "Un thermomètre",
+        "Un microscope",
+        "Un tensiomètre",
+        "Un pèse-personne"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le tensiomètre, muni d'un brassard et d'un manomètre, sert à mesurer la pression artérielle."
+    }
+  ],
+  "fiche_memo": [
+    "La pression artérielle est la force exercée par le sang sur la paroi des artères.",
+    "Elle se mesure avec un tensiomètre et s'exprime sous forme de fraction (tension maximale / tension minimale).",
+    "La tension maximale correspond à la systole (contraction du cœur) et la minimale à la diastole (relaxation).",
+    "La tension normale varie selon l'âge et augmente légèrement au cours de la vie.",
+    "L'hypertension artérielle est une pression anormalement élevée et permanente (supérieure aux normes).",
+    "L'infarctus du myocarde résulte de l'obstruction des artères coronaires nourrissant le cœur.",
+    "La prévention repose sur une alimentation saine (pauvre en sel et graisses), l'exercice physique et l'évitement du tabac."
+  ],
+  "lexique": [
+    {
+      "terme": "Pression artérielle",
+      "definition": "Force exercée par le sang sur la paroi interne des artères."
+    },
+    {
+      "terme": "Systole",
+      "definition": "Phase de contraction du muscle cardiaque permettant l'éjection du sang."
+    },
+    {
+      "terme": "Diastole",
+      "definition": "Phase de relaxation du cœur permettant son remplissage en sang."
+    },
+    {
+      "terme": "Hypertension",
+      "definition": "Élévation anormale et permanente de la pression artérielle."
+    },
+    {
+      "terme": "Infarctus du myocarde",
+      "definition": "Nécrose d'une partie du tissu cardiaque due à l'obstruction d'une artère coronaire."
+    },
+    {
+      "terme": "Artériosclérose",
+      "definition": "Durcissement et perte d'élasticité de la paroi des artères."
+    },
+    {
+      "terme": "Tensiomètre",
+      "definition": "Instrument médical utilisé pour mesurer la pression artérielle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "1ère Partie SCIENCES DE LA VIE",
+  "resume_court": "Étude de la pression artérielle, de ses variations physiologiques et des principales maladies cardiovasculaires associées ainsi que de leurs méthodes de prévention."
+}

@@ -1,0 +1,239 @@
+{
+  "id": "4eme-physique-chimie-09-melanges-et-corps-purs",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "MELANGES ET CORPS PURS",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer mélange homogène et mélange hétérogène.",
+    "Connaitre quelques méthodes de séparation des constituants d'un mélange.",
+    "Caractériser l'eau par ses constantes physiques.",
+    "Distinguer corps pur simple et corps pur composé.",
+    "Distinguer mélange et corps pur."
+  ],
+  "prerequis": [
+    "Notions de matière, d'états de la matière et de changements d'état.",
+    "Manipulation simple en verrerie de laboratoire."
+  ],
+  "sections": [
+    {
+      "titre": "1. Mélanges homogènes et mélanges hétérogènes",
+      "explication_complete": [
+        "En sciences physiques, un mélange est une association de deux ou de plusieurs substances (appelées constituants) qui ne réagissent pas chimiquement entre elles. La matière qui nous entoure à l'état naturel se présente très souvent sous forme de mélanges.",
+        "Un mélange est qualifié d'homogène lorsqu'il est impossible de distinguer ses différents constituants à l'œil nu, même après agitation. Chaque échantillon prélevé dans un mélange homogène possède exactement les mêmes propriétés et la même composition. Exemple typique : l'eau minérale ou l'eau salée bien dissoute.",
+        "À l'inverse, un mélange est dit hétérogène lorsque l'on peut distinguer à l'œil nu au moins deux de ses constituants. Les composants peuvent être solides et liquides (comme de l'eau et du sable), ou non miscibles entre eux à l'état liquide (comme l'eau et l'huile)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition d'un mélange",
+          "contenu": "Un mélange est formé de plusieurs substances différentes. Dans un mélange homogène, les constituants ne se distinguent pas visuellement. Dans un mélange hétérogène, les constituants sont discernables à l'œil nu."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Classification de mélanges usuels",
+          "contenu": "Le jus de bissap filtré est un mélange homogène, tandis que le jus de bissap contenant de la pulpe non filtrée ou un mélange d'eau et de sable est hétérogène."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Méthodes de séparation des constituants d'un mélange",
+      "explication_complete": [
+        "Pour séparer les constituants d'un mélange hétérogène ou homogène sans altérer leur nature chimique, on utilise diverses techniques physiques fondées sur les différences de propriétés entre les substances.",
+        "La décantation permet de séparer les constituants d'un mélange hétérogène dont l'un des constituants est plus dense que l'autre et se dépose au fond du récipient sous l'effet de la pesanteur après un temps de repos.",
+        "La filtration retient les particules solides insolubles d'un mélange hétérogène à l'aide d'un filtre (papier filtre, gaze, sable), laissant passer le liquide filtré qu'on appelle le filtrat.",
+        "La distillation est une technique plus avancée qui permet de séparer les constituants d'un mélange homogène (comme l'eau salée) en provoquant d'abord une vaporisation (ébullition) puis une liquéfaction (condensation) des vapeurs obtenues dans un réfrigérant."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Choix de la technique de séparation",
+          "contenu": "Pour un solide insoluble dans un liquide, on utilise la décantation suivie d'une filtration. Pour un mélange homogène liquide-liquide ou solide-liquide où l'on souhaite récupérer le solvant pur, on emploie la distillation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Séparation par filtration",
+          "contenu": "Le filtrat obtenu après une filtration n'est pas nécessairement un corps pur : il peut s'agir d'un mélange homogène (solution aqueuse)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Caractérisation de l'eau pure et constantes physiques",
+      "explication_complete": [
+        "L'eau que nous consommons quotidiennement (eau de robinet, eau minérale) est un mélange de plusieurs substances dissoutes (sels minéraux). L'eau pure, quant à elle, est un corps pur.",
+        "À la pression atmosphérique normale, l'eau pure possède des grandeurs physiques caractéristiques invariables, appelées constantes physiques : sa température d'ébullition est exactement de $100^{\\circ}\\text{C}$ et sa température de fusion (ou de solidification) est de $0^{\\circ}\\text{C}$.",
+        "La masse volumique de l'eau pure à l'état liquide est également une constante de référence, égale à $1\\text{ g/cm}^3$ ou $1000\\text{ kg/m}^3$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Constantes physiques de l'eau pure",
+          "contenu": "Température d'ébullition : $\\theta_e = 100^{\\circ}\\text{C}$. Température de fusion : $\\theta_f = 0^{\\circ}\\text{C}$. Ces valeurs permettent de vérifier la pureté d'un échantillon d'eau."
+        }
+      ],
+      "formules": [
+        "\\theta_{\\text{ebullition}} = 100^{\\circ}\\text{C}",
+        "\\theta_{\\text{fusion}} = 0^{\\circ}\\text{C}",
+        "\\rho_{\\text{eau}} = 1\\text{ g/cm}^3"
+      ]
+    },
+    {
+      "titre": "4. Corps purs simples et corps purs composés",
+      "explication_complete": [
+        "Un corps pur est constitué d'une seule sorte de matière. On distingue deux catégories majeures de corps purs en chimie.",
+        "Un corps pur simple est un corps pur dont les entités constitutives sont formées d'atomes d'un seul et même élément chimique. Exemple : le dioxygène ($O_2$), le dihydrogène ($H_2$), le fer ($Fe$).",
+        "Un corps pur composé est un corps pur dont les molécules sont constituées d'atomes d'éléments chimiques différents. Exemple : l'eau pure ($H_2O$), le dioxyde de carbone ($CO_2$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Distinction corps pur simple / composé",
+          "contenu": "Corps pur simple : une seule espèce d'atome (ex: $O_2$). Corps pur composé : plusieurs espèces d'atomes liées dans la molécule (ex: $H_2O$)."
+        }
+      ],
+      "formules": [
+        "H_2O \\quad (\\text{corps pur composé})",
+        "O_2 \\quad (\\text{corps pur simple})"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classification de mélanges usuels",
+      "enonce": "On dispose des substances suivantes : eau de mer, eau minérale, jus de bissap filtré, mélange de fer et de soufre en poudre, huile et eau. Classe ces substances dans un tableau à deux colonnes : Mélanges homogènes et Mélanges hétérogènes.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser chaque substance pour identifier si ses constituants sont discernables à l'œil nu.",
+        "Étape 2 : L'eau de mer, l'eau minérale et le jus de bissap filtré ne laissent pas apparaître leurs constituants : ce sont des mélanges homogènes.",
+        "Étape 3 : Le mélange de fer et de soufre ainsi que le mélange huile et eau présentent des phases distinctes visibles : ce sont des mélanges hétérogènes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choix d'une méthode de séparation",
+      "enonce": "Propose une méthode de séparation physique adaptée pour isoler les constituants de chacun des mélanges suivants : 4.1. Sable et eau ; 4.2. Eau salée ; 4.3. Limaille de fer et poudre de soufre.",
+      "corrige_etapes": [
+        "Étape 4.1 : Pour le mélange hétérogène sable et eau, on réalise une décantation pour faire déposer le sable, suivie d'une filtration pour récupérer l'eau claire.",
+        "Étape 4.2 : Pour l'eau salée (mélange homogène), on utilise la distillation afin de vaporiser l'eau puis de condenser la vapeur pour obtenir de l'eau distillée pure.",
+        "Étape 4.3 : Pour le mélange de limaille de fer et de soufre, on utilise l'action d'un aimant qui attire le fer en laissant le soufre en place (séparation magnétique)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Électrolyse de l'eau",
+      "enonce": "Au cours d'une électrolyse de l'eau pure acidifiée, un élève recueille $12,5\\text{ cm}^3$ d'un gaz qui rallume un brin incandescent. 3.1. Précise le nom de ce gaz et l'électrode à laquelle il a été recueilli. 3.2. Quel est l'autre gaz recueilli à l'électrode restante et quel est son volume ?",
+      "corrige_etapes": [
+        "Étape 1 : Le gaz qui rallume un brin incandescent est le dioxygène. Il se dégage à l'anode (électrode reliée à la borne positive).",
+        "Étape 2 : L'autre gaz produit est le dihydrogène, recueilli à la cathode (borne négative).",
+        "Étape 3 : D'après les proportions stœchiométriques de l'eau, le volume de dihydrogène est le double du volume de dioxygène : $V(H_2) = 2 \\times 12,5 = 25\\text{ cm}^3$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'un dispositif d'électrolyse de l'eau avec un générateur, des tubes à essais renversés sur les électrodes A et B."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude de la pureté de l'eau et changement d'état",
+      "enonce": "Une eau recueillie dans une source naturelle bout à une température constante de $102^{\\circ}\\text{C}$ sous la pression atmosphérique normale. 4.1. Cette eau est-elle de l'eau pure ? Justifie ta réponse. 4.2. Nomme le changement d'état qui se produit lors de l'ébullition.",
+      "corrige_etapes": [
+        "Étape 1 : L'eau pure bout à une température constante rigoureusement égale à $100^{\\circ}\\text{C}$ sous la pression normale. Puisque la température observée est de $102^{\\circ}\\text{C}$, il s'agit d'un mélange (eau minéralisée ou impure).",
+        "Étape 2 : Le changement d'état correspondant à l'ébullition est le passage de l'état liquide à l'état gazeux (vaporisation)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'un mélange homogène ?",
+      "options": [
+        "Un mélange dont on distingue les constituants à l'œil nu.",
+        "Un mélange dont on ne peut pas distinguer les constituants à l'œil nu.",
+        "Un corps pur unique.",
+        "Une substance gazeuse."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un mélange homogène, les constituants sont uniformément répartis et indiscernables visuellement."
+    },
+    {
+      "question": "Quelle est la température d'ébullition de l'eau pure sous la pression normale ?",
+      "options": [
+        "0 °C",
+        "50 °C",
+        "100 °C",
+        "102 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'eau pure bout à 100 °C sous la pression atmosphérique normale."
+    },
+    {
+      "question": "Parmi ces substances, laquelle est un corps pur simple ?",
+      "options": [
+        "L'eau (H2O)",
+        "Le dioxyde de carbone (CO2)",
+        "Le dioxygène (O2)",
+        "L'eau salée"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le dioxygène est formé d'une seule sorte d'atome (oxygène), c'est un corps pur simple."
+    },
+    {
+      "question": "Quelle technique utilise-t-on pour séparer l'eau et le sable ?",
+      "options": [
+        "La distillation",
+        "La filtration",
+        "La décantation seule",
+        "La combustion"
+      ],
+      "correctIndex": 1,
+      "explanation": "La filtration permet de retenir les particules solides insolubles (comme le sable) à travers un filtre."
+    }
+  ],
+  "fiche_memo": [
+    "Un mélange est une association de plusieurs substances qui ne réagissent pas chimiquement.",
+    "Mélange homogène : constituants invisibles séparément ; Mélange hétérogène : constituants visibles à l'œil nu.",
+    "Décantation et filtration permettent de séparer les constituants de mélanges hétérogènes.",
+    "La distillation sépare les constituants d'un mélange homogène par vaporisation puis liquéfaction.",
+    "L'eau pure possède des constantes physiques fixes : ébullition à 100 °C et fusion à 0 °C.",
+    "Corps pur simple : formé d'une seule espèce d'atomes (ex: O2). Corps pur composé : formé de plusieurs espèces d'atomes (ex: H2O)."
+  ],
+  "lexique": [
+    {
+      "terme": "Mélange homogène",
+      "definition": "Mélange dont les constituants ne peuvent pas être distingués à l'œil nu."
+    },
+    {
+      "terme": "Mélange hétérogène",
+      "definition": "Mélange dans lequel on peut distinguer au moins deux constituants à l'œil nu."
+    },
+    {
+      "terme": "Filtration",
+      "definition": "Technique de séparation retenant les particules solides insolubles sur un filtre."
+    },
+    {
+      "terme": "Distillation",
+      "definition": "Méthode de séparation par ébullition suivie d'une condensation des vapeurs."
+    },
+    {
+      "terme": "Corps pur",
+      "definition": "Substance constituée d'une seule sorte de matière."
+    },
+    {
+      "terme": "Corps pur simple",
+      "definition": "Corps pur dont les molécules ou atomes proviennent d'un seul élément chimique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie CHIMIE",
+  "resume_court": "Étude des mélanges homogènes et hétérogènes, des techniques de séparation et distinction entre corps purs simples et composés."
+}
