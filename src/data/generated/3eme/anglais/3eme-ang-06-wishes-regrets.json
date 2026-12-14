@@ -1,0 +1,249 @@
+{
+  "id": "3eme-ang-06-wishes-regrets",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Souhaits et regrets (Wishes and Regrets)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Exprimer un souhait sur le present avec I wish ou If only suivi du Past Simple.",
+    "Exprimer un regret sur le passe avec I wish ou If only suivi du Past Perfect.",
+    "Formuler un reproche ou un souhait de changement avec wish suivi de would et d'une base verbale."
+  ],
+  "prerequis": [
+    "Maitrise du Preterit simple (Past Simple)",
+    "Maitrise du Plus-que-parfait (Past Perfect)",
+    "Utilisation des modaux de base (would)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Souhait irreel dans le present : Wish + Past Simple",
+      "explication_complete": [
+        "En anglais, pour exprimer un desir ou un souhait concernant une situation presente que l'on aimerait voir differente alors qu'elle est ainsi, on utilise la structure composee du verbe wish suivi d'une proposition au preterit simple (Past Simple). Cette structure traduit une unrealite presente, c'est-a-dire un etat de fait que l'on constate a Dakar ou ailleurs, mais que l'on voudrait contredire.",
+        "On peut egalement employer la tournure If only au debut de la phrase pour renforcer ce sentiment de regret ou de souhait ardent. Le verbe be se conjugue generalement a la forme were pour toutes les personnes dans ce type de structure formelle, bien que l'utilisation de was soit parfois toleree a l'oral dans un contexte familier."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure du souhait au present",
+          "contenu": "Sujet + wish(es) + sujet + Past Simple (verbe au preterit ou were pour le verbe be). Pour renforcer, on utilise If only + sujet + Past Simple.",
+          "conclusion": "Le temps utilise dans la subordonnee est recule d'un cran dans le passe par rapport au present reel."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application contextuelle a Dakar",
+          "contenu": "Situation reelle : Awa n'a pas assez d'argent pour acheter ce livre a la librairie.\nPhrase avec wish : Awa wishes she had enough money to buy the book.\nPhrase avec If only : If only Awa had enough money to buy the book.",
+          "conclusion": "Le present have devient le preterit had dans la subordonnee."
+        }
+      ],
+      "formules": [
+        "Sujet + wish(es) + [Sujet + Preterit]",
+        "If only + [Sujet + Preterit]"
+      ]
+    },
+    {
+      "titre": "2. Regret sur le passe : Wish + Past Perfect",
+      "explication_complete": [
+        "Lorsqu'il s'agit d'exprimer un regret concernant un evenement passe qui s'est deja deroule et que l'on ne peut plus modifier, le recul dans le passe doit etre accentue. On fait alors appel au Past Perfect (had + participe passe) dans la proposition subordonnee introduite par wish ou If only.",
+        "Cette structure est frequemment utilisee dans les dialogues et les ecrits academiques pour analyser des situations ou une action passee engendre des consequences regrettables dans le present."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure du regret passe",
+          "contenu": "Sujet + wish(es) + sujet + Past Perfect (had + past participle). Alternative : If only + sujet + Past Perfect.",
+          "conclusion": "L'action exprimee dans la subordonnee est anterieure au moment ou l'on formule le regret."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur classique a eviter",
+          "contenu": "Ne jamais utiliser le Present Perfect ou le Preterit simple pour exprimer un regret sur un fait passe avec wish. Il faut imperativement utiliser had suivi du participe passe.",
+          "conclusion": "Exemple incorrect : *I wish I passed my exam yesterday. Exemple correct : I wish I had passed my exam yesterday."
+        }
+      ],
+      "formules": [
+        "Sujet + wish(es) + [Sujet + had + V-en]",
+        "If only + [Sujet + had + V-en]"
+      ]
+    },
+    {
+      "titre": "3. Souhait de changement / agacement : Wish + would",
+      "explication_complete": [
+        "Pour exprimer un souhait de voir une situation evolution, de manifester de l'impatience ou de faire un reproche concernant un comportement habituel ou agacant d'une tierce personne, on associe wish au modal would suivi d'une base verbale.",
+        "Il est fondamental de noter que le sujet de la proposition principale et celui de la proposition subordonnee doivent obligatoirement etre differents. On ne peut pas dire *I wish I would... pour parler de soi-meme."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Identifier l'utilisation de would",
+          "contenu": "Verifiez que le locuteur souhaite le changement du comportement d'une autre personne ou d'une chose (le temps, un appareil). Verifiez l'inexistence d'un auto-souhait avec cette structure.",
+          "conclusion": "Sujet A + wish(es) + Sujet B (different de A) + would + Base Verbale."
+        }
+      ],
+      "formules": [
+        "Sujet A + wish(es) + Sujet B + would + Base Verbale"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Météo et souhaits au present",
+      "enonce": "Mettez les verbes entre parentheses au temps qui convient pour exprimer un souhait dans le present : 1. I wish it (not be) so hot today in Saint-Louis. 2. If only Moussa (know) the answer to the teacher's question.",
+      "corrige_etapes": [
+        "Analyser la nature du souhait : il s'agit d'une situation presente.",
+        "Appliquer la regle de la concordance des temps avec wish/if only au present : utiliser le preterit simple.",
+        "Reponse 1 : weren't (ou wasn't).",
+        "Reponse 2 : knew."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Regrets de fin d'annee scolaire",
+      "enonce": "Transformez les phrases pour exprimer un regret sur le passe : 1. Fatou did not revise her lessons, so she failed her test. -> Fatou wishes she ... 2. We missed the bus to Thiès. -> If only we ...",
+      "corrige_etapes": [
+        "Identifier que l'action est passee (failed, missed).",
+        "Utiliser le Past Perfect (had + participe passe) avec la forme affirmative ou negative selon le sens initial.",
+        "Reponse 1 : Fatou wishes she had revised her lessons.",
+        "Reponse 2 : If only we hadn't missed the bus to Thiès."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Comportements agacants et souhaits de changement",
+      "enonce": "Completez les phrases avec la structure appropriee (wish + would + BV) : 1. My little brother makes too much noise when I am studying. I wish he ... 2. It keeps raining during the dry season. If only it ...",
+      "corrige_etapes": [
+        "Detecter la volonte de changement d'un comportement ou d'une chose persistante.",
+        "S'assurer que les sujets des deux propositions sont differents.",
+        "Reponse 1 : I wish he would stop making noise.",
+        "Reponse 2 : If only it would stop raining."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Exercice de consolidation type BFEM",
+      "enonce": "Rewrite the following sentences starting with the given words: 1. You speak too fast during oral presentations. -> I wish you ... 2. I spent all my pocket money on clothes yesterday. -> If only I ... 3. Aminata cannot travel to Ziguinchor because she forgot her passport. -> Aminata wishes she ...",
+      "corrige_etapes": [
+        "Analyser la premiere phrase : reproche adresse a autrui sur une action repetee -> wish + would + BV -> I wish you wouldn't speak so fast.",
+        "Analyser la deuxieme phrase : regret passe (spent) -> If only + Past Perfect -> If only I hadn't spent all my pocket money on clothes yesterday.",
+        "Analyser la troisieme phrase : regret passe (forgot) -> wish + Past Perfect -> Aminata wishes she hadn't forgotten her passport."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which tense follows 'I wish' when expressing an unreal present situation?",
+      "options": [
+        "Present Simple",
+        "Past Simple",
+        "Past Perfect",
+        "Future Simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "To express a present wish or unreal situation, we use the Past Simple tense in the subordinate clause."
+    },
+    {
+      "question": "Choose the correct sentence for a past regret: 'I didn't study hard last week.'",
+      "options": [
+        "I wish I studied hard last week.",
+        "I wish I study hard last week.",
+        "I wish I had studied hard last week.",
+        "I wish I would study hard last week."
+      ],
+      "correctIndex": 2,
+      "explanation": "A past regret requires the Past Perfect tense (had + past participle)."
+    },
+    {
+      "question": "Can you say: 'I wish I would pass my exam next week'?",
+      "options": [
+        "Yes, because it refers to the future.",
+        "No, because the subject of 'wish' and 'would' cannot be the same person.",
+        "Yes, 'would' is always used with 'wish'.",
+        "No, 'would' can only be used in the past tense."
+      ],
+      "correctIndex": 1,
+      "explanation": "The structure 'wish + would' requires two different subjects. You cannot use it for your own personal actions."
+    },
+    {
+      "question": "What is the equivalent expression to 'I wish' used for emphasis at the beginning of a sentence?",
+      "options": [
+        "If only",
+        "As if",
+        "Even if",
+        "So that"
+      ],
+      "correctIndex": 0,
+      "explanation": "'If only' is often used instead of 'I wish' to give more emotional force to a wish or regret."
+    },
+    {
+      "question": "Complete: 'My neighbor plays loud music every night. I wish he ...'",
+      "options": [
+        "stops",
+        "stopped",
+        "would stop",
+        "had stopped"
+      ],
+      "correctIndex": 2,
+      "explanation": "To complain about a persistent annoying habit of someone else, we use 'wish + would + base verb'."
+    },
+    {
+      "question": "In formal English, what is the past form of the verb 'to be' used after 'I wish' for all persons?",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "been"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Were' is traditionally used for all persons after wish/if only in formal English (e.g., I wish I were rich)."
+    }
+  ],
+  "fiche_memo": [
+    "Souhait present : I wish / If only + Past Simple (exprime l'irrealite presente).",
+    "Regret passe : I wish / If only + Past Perfect (had + V-en) (exprime un regret sur le passe).",
+    "Reproche / Souhait de changement : Sujet A + wish + Sujet B + would + Base Verbale.",
+    "Attention : Le sujet de wish et celui de would doivent obligatoirement etre differents.",
+    "Le verbe be se met generalement a were pour toutes les personnes dans les structures de souhait.",
+    "If only renforce le sentiment exprime par rapport a un simple I wish."
+  ],
+  "lexique": [
+    {
+      "terme": "Wish",
+      "definition": "Souhaiter, exprimer un desir pour une situation differente de la realite."
+    },
+    {
+      "terme": "Regret",
+      "definition": "Sentiment de peine ou de remords concernant un evenement passe."
+    },
+    {
+      "terme": "If only",
+      "definition": "Si seulement, locution introductive renforcant l'expression du souhait ou du regret."
+    },
+    {
+      "terme": "Past Simple",
+      "definition": "Temps du preterit simple utilise dans la subordonnee pour exprimer un souhait present."
+    },
+    {
+      "terme": "Past Perfect",
+      "definition": "Temps du plus-que-parfait (had + participe passe) utilise pour exprimer un regret passe."
+    },
+    {
+      "terme": "Complaint",
+      "definition": "Reproche ou plainte formulee a l'encontre d'un comportement agacant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des structures permettant d'exprimer des souhaits au present avec le preterit, des regrets sur le passe avec le plus-que-parfait, ainsi que des reproches ou souhaits de changement avec la structure wish + would."
+}

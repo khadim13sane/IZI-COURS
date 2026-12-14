@@ -1,0 +1,252 @@
+{
+  "id": "3eme-geo-01-terre-systeme-solaire",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Étude de situation : place de la Terre dans le système solaire, influence du Soleil, caractéristiques de la Terre",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer la Terre dans le système solaire en précisant sa position, sa distance au Soleil et ses planètes voisines.",
+    "Expliquer l'influence vitale du Soleil sur la Terre à travers la lumière, la chaleur, le cycle de l'eau, les saisons et les climats.",
+    "Identifier les caractéristiques physiques propres à la Terre notamment son atmosphère, son hydrosphère, sa gravité et son champ magnétique."
+  ],
+  "prerequis": [
+    "Notions de base sur les planètes du système solaire acquises en classe de sixième.",
+    "Compréhension élémentaire des mouvements de la Terre (rotation et révolution)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Place de la Terre dans la vaste architecture du système solaire",
+      "explication_complete": [
+        "Le système solaire constitue un ensemble dynamique dominé par une étoile centrale, le Soleil, autour de laquelle gravitent huit planètes principales, des planètes naines, des astéroïdes, des comètes et des poussières interplanétaires. La Terre y occupe une place singulière qui a longtemps fait l'objet de débats philosophiques et scientifiques majeurs avant d'être rigoureusement cartographiée par l'astronomie moderne.",
+        "Située à la troisième position en partant du Soleil, la Terre évolue à une distance moyenne d'environ 150 millions de kilomètres, une distance que l'on nomme une unité astronomique (UA). Cette orbite, presque circulaire, se trouve entre celle de Vénus, la planète voisine intérieure, et celle de Mars, la planète voisine extérieure. Cette position intermédiaire lui confère des conditions thermiques particulièrement stables.",
+        "Sur le plan structurel, le système solaire se divise en deux grands groupes planétaires : les planètes telluriques, rocheuses et denses, dont la Terre est le plus grand représentant, et les planètes géantes gazeuses, situées plus loin. La Terre se distingue donc par sa nature minérale solide en surface, recouverte en majeure partie par de l'eau à l'état liquide, ce qui la différencie radicalement de ses homologues immédiates."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La notion d'Unité Astronomique (UA)",
+          "contenu": "L'Unité Astronomique correspond à la distance moyenne séparant la Terre du Soleil, soit environ 149 597 870 kilomètres. Elle sert d'étalon de mesure fondamental pour exprimer les distances au sein du système solaire."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment situer une planète dans le système solaire",
+          "contenu": "Pour situer correctement un corps céleste comme la Terre lors d'une étude géographique ou astronomique, il faut préciser son rang par rapport au centre du système, nommer ses deux planètes voisines directes et indiquer la nature de sa composition (tellurique ou gazeuse)."
+        }
+      ],
+      "formules": [
+        "1 UA = environ 150 000 000 km",
+        "Vitesse de la lumière = environ 300 000 km/s (met environ 8 minutes et 20 secondes pour parcourir la distance Soleil-Terre)"
+      ]
+    },
+    {
+      "titre": "2. L’influence déterminante et vitale du Soleil",
+      "explication_complete": [
+        "Le Soleil n'est pas seulement le centre gravitationnel autour duquel s'organise l'orbite terrestre, il est surtout le moteur énergétique absolu de notre planète. Sans l'apport constant et régulier de l'énergie solaire, la Terre serait un astre mort, figé dans une obscurité glaciale avoisinant le zéro absolu.",
+        "L'influence lumineuse et thermique du Soleil régule l'ensemble des grands systèmes terrestres. La quantité d'énergie reçue, appelée insolation, varie selon la latitude et les saisons en raison de l'inclinaison de l'axe de rotation de la Terre. Au Sénégal, cette position tropicale garantit un ensoleillement généreux tout au long de l'année, rythmé par l'alternance entre la saison des pluies, liée à la mousson, et la saison sèche, dominée par l'alizé continental.",
+        "De plus, le rayonnement solaire est le moteur thermodynamique du cycle de l'eau et des vents. En chauffant les océans, il provoque l'évaporation de l'eau, alimentant la formation des nuages et des précipitations indispensables à l'agriculture sahélienne. Les différences de température créent également la circulation atmosphérique globale, influençant directement les climats."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'impact de l'inclinaison terrestre sur le climat sénégalais",
+          "contenu": "En raison de l'inclinaison de l'axe de la Terre de 23,5 degrés, les rayons du Soleil frappent différemment la surface au cours de l'année. Au Sénégal, cela se traduit par une variation de la hauteur du Soleil dans le ciel, influençant directement les températures et le déplacement du front intertropical (FIT), qui détermine l'hivernage."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre révolution et rotation",
+          "contenu": "Ne pas confondre la rotation de la Terre sur elle-même (qui dure 24 heures et cause l'alternance des jours et des nuits) et la révolution de la Terre autour du Soleil (qui dure 365 jours et un quart et détermine, avec l'inclinaison de l'axe, les saisons)."
+        }
+      ],
+      "formules": [
+        "Angle d'inclinaison de l'axe terrestre = 23,5°",
+        "Durée d'une révolution = 365,25 jours"
+      ]
+    },
+    {
+      "titre": "3. Des caractéristiques physiques exceptionnelles propices à la vie",
+      "explication_complete": [
+        "La Terre se distingue des autres planètes du système solaire par un ensemble de conditions physiques uniques qui ont permis l'émergence et le maintien de la vie. Ces caractéristiques forment un système complexe où interagissent la lithosphère, l'hydrosphère, l'atmosphère et la biosphère.",
+        "L'atmosphère terrestre, enveloppe gazeuse composée majoritairement d'azote (78 %) et d'oxygène (21 %), joue un double rôle protecteur et régulateur. Elle filtre les rayonnements solaires mortels, tels que les ultraviolet, grâce à la couche d'ozone, et retient une partie de la chaleur par l'effet de serre naturel, maintenant une température moyenne propice à l'eau liquide.",
+        "L'hydrosphère recouvre environ 71 % de la surface terrestre. L'eau y est présente sous ses trois états, constituant les océans, les mers, les fleuves comme le fleuve Sénégal ou la Casamance, ainsi que les calottes glaciaires. Enfin, la gravité terrestre, liée à la masse de la planète, retient cette atmosphère et cette eau, tandis que le champ magnétique généré par les mouvements du noyau métallique protège la surface des vents solaires destructeurs."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Composition de l'atmosphère terrestre",
+          "contenu": "L'air sec au niveau du sol est composé de 78 % d'azote, de 21 % d'oxygène et de 1 % de gaz rares (dont l'argon et le dioxyde de carbone). Cette composition chimique est le fruit d'une longue évolution géologique."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser les facteurs de habitabilité d'une planète",
+          "contenu": "Pour expliquer pourquoi la Terre abrite la vie, il faut analyser quatre piliers fondamentaux : la distance au Soleil (zone habitable), la présence d'une atmosphère protectrice, l'existence d'eau liquide en abondance et la présence d'un champ magnétique."
+        }
+      ],
+      "formules": [
+        "Azote (N2) = 78%",
+        "Oxygène (O2) = 21%",
+        "Autres gaz (CO2, Ar, etc.) = 1%"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Localisation de la Terre dans le système solaire",
+      "enonce": "Dans le cadre d'un exposé de géographie au collège à Dakar, un élève affirme que la Terre est la deuxième planète du système solaire et qu'elle se trouve entre Mercure et Mars. Corrige cette affirmation en rédigeant un paragraphe scientifique rigoureux.",
+      "corrige_etapes": [
+        "Identifier l'erreur : La Terre n'est pas la deuxième mais la troisième planète.",
+        "Préciser le rang exact : La Terre occupe la troisième position en partant du Soleil.",
+        "Identifier les voisins corrects : Vénus est la planète intérieure (deuxième) et Mars est la planète extérieure (quatrième).",
+        "Conclure en rappelant que la Terre est une planète tellurique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul de distance en unités astronomiques",
+      "enonce": "La planète Mars se trouve à une distance moyenne de 228 millions de kilomètres du Soleil. Exprime cette distance en unités astronomiques (UA), sachant qu'une UA vaut environ 150 millions de kilomètres. Compare cette distance à celle de la Terre.",
+      "corrige_etapes": [
+        "Rapper la valeur d'une UA : 1 UA = 150 000 000 km.",
+        "Poser le calcul pour Mars : 228 000 000 / 150 000 000.",
+        "Effectuer la division : 1,52 UA.",
+        "Comparer avec la Terre : La Terre est à 1 UA, donc Mars est plus éloignée du Soleil que la Terre."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "L'influence du Soleil sur les activités agricoles au Sénégal",
+      "enonce": "Explique en deux arguments précis comment l'énergie solaire influence directement l'économie agricole dans une région du bassin arachidier au Sénégal comme la zone de Thiès ou de Kaolack.",
+      "corrige_etapes": [
+        "Premier argument : Le rayonnement solaire fournit la chaleur nécessaire à la croissance des cultures et active le cycle de l'eau par l'évaporation des océans, provoquant les pluies de l'hivernage.",
+        "Second argument : L'alternance des saisons, régie par la position apparente du Soleil et l'inclinaison terrestre, détermine le calendrier agricole (période de semis, de croissance et de récolte de l'arachide ou du mil)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude des caractéristiques physiques de la Terre au BFEM",
+      "enonce": "Lors d'une épreuve de géographie, il vous est demandé d'analyser les facteurs qui permettent à la Terre de se distinguer des autres planètes du système solaire. Citez trois caractéristiques physiques majeures de la Terre et expliquez leur rôle dans le maintien de la vie.",
+      "corrige_etapes": [
+        "Première caractéristique : L'atmosphère (riche en oxygène et dotée d'une couche d'ozone protectrice).",
+        "Deuxième caractéristique : L'hydrosphère (présence d'eau liquide à la surface, indispensable à tout organisme vivant).",
+        "Troisième caractéristique : Le champ magnétique terrestre (qui protège la surface des rayonnements cosmiques et du vent solaire).",
+        "Synthèse : L'interaction de ces trois éléments dans la zone habitable crée un équilibre unique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la position de la Terre par rapport au Soleil dans le système solaire ?",
+      "options": [
+        "Première position",
+        "Deuxième position",
+        "Troisième position",
+        "Quatrième position"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Terre est la troisième planète du système solaire, située entre Vénus et Mars."
+    },
+    {
+      "question": "Quelle est la valeur approximative d'une Unité Astronomique (UA) ?",
+      "options": [
+        "15 millions de kilomètres",
+        "150 millions de kilomètres",
+        "1,5 milliard de kilomètres",
+        "150 000 kilomètres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une UA correspond à la distance moyenne entre la Terre et le Soleil, soit environ 150 millions de kilomètres."
+    },
+    {
+      "question": "Quel gaz est le plus abondant dans l'atmosphère terrestre au niveau du sol ?",
+      "options": [
+        "L'oxygène",
+        "Le dioxyde de carbone",
+        "L'azote",
+        "L'hydrogène"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'azote compose environ 78 % de l'atmosphère terrestre, tandis que l'oxygène représente 21 %."
+    },
+    {
+      "question": "Quel phénomène est principalement responsable de l'alternance des saisons sur Terre ?",
+      "options": [
+        "La rotation de la Terre sur elle-même",
+        "L'inclinaison de l'axe de rotation de la Terre combinée à sa révolution",
+        "La variation de la distance entre la Terre et le Soleil au cours de l'année",
+        "L'activité éruptive du Soleil"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est l'inclinaison de l'axe terrestre (23,5°) couplée au mouvement de révolution autour du Soleil qui provoque l'inégalité des jours et des saisons."
+    },
+    {
+      "question": "Quelle proportion approximative de la surface terrestre est recouverte par l'hydrosphère (les océans et mers) ?",
+      "options": [
+        "50 %",
+        "61 %",
+        "71 %",
+        "90 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les océans et mers recouvrent environ 71 % de la surface de notre planète."
+    },
+    {
+      "question": "Quel est le rôle principal du champ magnétique terrestre ?",
+      "options": [
+        "Réguler les marées océaniques",
+        "Protéger la Terre contre les vents solaires et les rayonnements cosmiques",
+        "Maintenir la rotation de la Terre",
+        "Provoquer les précipitations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le champ magnétique terrestre agit comme un bouclier protecteur en déviant les particules chargées du vent solaire."
+    }
+  ],
+  "fiche_memo": [
+    "La Terre est la troisième planète du système solaire, située entre Vénus et Mars à une distance moyenne de 1 UA (150 millions de km).",
+    "Le Soleil est l'étoile centrale et le moteur énergétique du système solaire, fournissant lumière, chaleur et régulant le cycle de l'eau.",
+    "L'axe de la Terre est incliné de 23,5°, ce qui, combiné à la révolution annuelle, détermine les saisons.",
+    "L'atmosphère terrestre est composée de 78 % d'azote et de 21 % d'oxygène, offrant protection et effet de serre modéré.",
+    "L'hydrosphère couvre 71 % de la surface terrestre, faisant de la Terre la planète bleue.",
+    "La combinaison de la gravité et du champ magnétique terrestre assure la stabilité de l'enveloppe gazeuse et protège la vie."
+  ],
+  "lexique": [
+    {
+      "terme": "Système solaire",
+      "definition": "Ensemble constitué par le Soleil et l'ensemble des corps célestes qui gravitent autour de lui sous l'effet de la gravitation."
+    },
+    {
+      "terme": "Unité Astronomique (UA)",
+      "definition": "Unité de mesure correspondant à la distance moyenne de la Terre au Soleil (environ 150 millions de kilomètres)."
+    },
+    {
+      "terme": "Planète tellurique",
+      "definition": "Planète rocheuse, de densité élevée, dotée d'une surface solide (comme Mercure, Vénus, la Terre et Mars)."
+    },
+    {
+      "terme": "Hydrosphère",
+      "definition": "Ensemble des eaux de la Terre, qu'elles soient à l'état liquide, solide ou gazeux (océans, mers, lacs, rivières, calottes glaciaires)."
+    },
+    {
+      "terme": "Révolution terrestre",
+      "definition": "Mouvement de la Terre décrivant une orbite autour du Soleil en une année (365 jours et un quart)."
+    },
+    {
+      "terme": "Champ magnétique",
+      "definition": "Zone d'influence magnétique générée par le noyau terrestre qui protège la planète des rayonnements solaires nocifs."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude détaillée de la position de la Terre dans le système solaire, de l'importance vitale du rayonnement solaire et des caractéristiques physiques uniques (atmosphère, hydrosphère, gravité, champ magnétique) qui rendent la vie possible."
+}

@@ -1,0 +1,225 @@
+{
+  "id": "3eme-hist-15-revolution-russe",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 15,
+  "titre_chapitre": "La révolution russe et la consolidation du régime (1915-1928)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer comment les defaites de 1915-1916 provoquent les deux revolutions de 1917",
+    "Comprendre les mesures immediates des bolcheviks",
+    "Retracer la consolidation du pouvoir : guerre civile, NEP et creation de l'URSS",
+    "Analyser l'avenement du stalinisme"
+  ],
+  "prerequis": [
+    "La Premiere Guerre mondiale",
+    "Les crises economiques et sociales en Europe au debut du XXe siecle"
+  ],
+  "sections": [
+    {
+      "titre": "1. La crise de l’Empire russe et les deux révolutions de 1917",
+      "explication_complete": [
+        "Au debut du XXe siecle, l'Empire russe est une autocratie regne par le tsar Nicolas II. L'economie reste largement agraire et archaique malgre un debut d'industrialisation financee par les capitaux etrangers. La societe est inegalitaire, dominee par une aristocratie fonciere possedant l'essentiel des terres, face a une paysannerie affamée et un proletariat ouvrier concentre dans les grandes villes comme Petrograd et Moscou.",
+        "L'engagement de la Russie dans la Premiere Guerre mondiale aux cotes de la Triple-Entente agit comme un accelerateur de crise. Des 1915-1916, les defaites militaires s'accumulent face a l'armee allemande, entrainant des millions de morts, de blesses et de prisonniers. L'effort de guerre desorganise completement l'economie : la penurie alimentaire s'installe dans les villes, l'inflation galope et le systeme de transport s'effondre.",
+        "Cette situation insurrectionnelle conduit a la revolution de fevrier 1917. Face aux greves massives et aux mutineries, le tsar Nicolas II abdique le 2 mars 1917. Un gouvernement provisoire est mis en place, mais il commet l'erreur fatale de maintenir la Russie dans la guerre. Parallelement, les ouvriers et les soldats reconstituent les soviets, conseils populaires rivalisant d'autorite avec le gouvernement.",
+        "Devant l'enlisement, le parti bolchevik, dirige par Lénine rentre d'exil et formule le mot d'ordre decisif : 'La paix, le pain, la terre'. Dans la nuit du 24 au 25 octobre 1917 (7 novembre du calendrier gregorien), les bolcheviks menent une insurrection armee a Petrograd, renversent le gouvernement provisoire et s'emparent du pouvoir lors de la revolution d'Octobre."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La double dualite du pouvoir en 1917",
+          "contenu": "Entre fevrier et octobre 1917, la Russie vit sous un regime de double pouvoir : d'une part le Gouvernement provisoire incarne par la bourgeoisie liberale, d'autre part les Soviets (conseils d'ouvriers et de soldats) qui representent les masses populaires."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une revolution",
+          "contenu": "Pour etudier une revolution au brevet, il convient de suivre la chronologie logique : les causes profondes (crise socio-economique), les causes conjoncturelles (defaites militaires), les evenements declencheurs (insurrections) et enfin les consequences politiques immediates."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Guerre civile et communisme de guerre (1918-1921)",
+      "explication_complete": [
+        "Sitot au pouvoir, les bolcheviks adoptent des decrets immediats pour repondre aux attentes populaires : le decret sur la paix (proposition d'une paix immediate sans annexions) qui se concretise par le traite de Brest-Litovsk avec l'Allemagne en mars 1918, et le decret sur la terre qui abolit la grande propriete fonciere et distribue les terres aux paysans.",
+        "Cependant, ces mesures radicales et la sortie de la guerre provoquent une vive opposition interieure et exterieure. De 1918 a 1921, la Russie est plongee dans une guerre civile meurtriere qui oppose l'Armee rouge (creee par Trotski pour defendre le nouveau regime) aux Armees blanches (composees de partisans du tsar, de liberaux et de conservateurs soutenus par les puissances occidentales inquietes de la contagion revolutionnaire).",
+        "Pour faire face a la menace existentielle de la guerre civile, le regime met en place une politique economique autoritaire connue sous le nom de 'communisme de guerre'. Cette politique se caracterise par la nationalisation de toutes les industries, la suppression du commerce prive, la requisition des excedents agricoles des paysans pour nourrir l'armee et les villes, ainsi que la centralisation absolue du pouvoir economique et politique.",
+        "Au terme d'efforts surhumains et de souffrances indicibles marquees par des famines devastatrices, l'Armee rouge l'emporte en 1921. Toutefois, le pays est au bord de l'asphyxie economique et demographique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le Traite de Brest-Litovsk (1918)",
+          "contenu": "Pour sauver la revolution, Lenine accepte de signer une paix separee tres dure avec l'Allemagne, cedant de vastes territoires (Pays baltes, Ukraine). Cet exemple illustre le realisme politique bolchevik : sacrifier l'espace pour sauver le pouvoir."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Armee rouge et Armee blanche",
+          "contenu": "L'Armee rouge est l'armee revolutionnaire bolchevik commandee par Trotski. L'Armee blanche regroupe l'ensemble des contre-revolutionnaires et des monarchistes hostiles au regime sovietique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La NEP, l’URSS et la victoire de Staline (1921-1928)",
+      "explication_complete": [
+        "Face a la contestation grandissante (revolte des marins de Kronstadt, greves ouvrieres) et a la famine, Lenine opte pour un recul strategique en mars 1921 : la Nouvelle Politique Economique (NEP). Cette politique retablit temporairement une economie de marche controlee : les paysans peuvent vendre leurs excedents sur le marche libre apres avoir paye un impot en nature, et les petites entreprises privees sont tolerees. La NEP permet un redressement spectaculaire de l'economie russe.",
+        "Sur le plan institutionnel, la stabilistion du territoire permet la fondation en decembre 1922 de l'Union des Republiques Socialistes Sovietiques (URSS), un etat federal regroupant la Russie et d'autres republiques sovietiques.",
+        "A la mort de Lenine en 1924, une lutte acharnee pour le pouvoir s'engage au sein du Parti communiste entre Leon Trotski et Joseph Staline. Staline parvient a eliminer ses rivaux en s'appuyant sur l'appareil bureaucratique du parti et en formulant la theorie du 'socialisme dans un seul pays'.",
+        "En 1928, Staline s'impose en veritable maitre absolu de l'URSS. Il met fin a la NEP et lance la premiere collectivisation forcee des terres ainsi que les plans quinquennaux, instaurant un regime totalitaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La definition de la NEP",
+          "contenu": "La NEP est un compromis provisoire avec le capitalisme autorise par l'Etat pour sauver la revolution socialiste de l'asphyxie economique totale entre 1921 et 1928."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Caracteriser l'avenement de Staline",
+          "contenu": "L'ascension de Staline s'explique par son controle rigoureux du Secretariat general du Parti communiste, lui permettant de placer ses fideles et d'ecarter progressivement l'opposition de gauche incarnee par Trotski."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Chronologie des revolutions de 1917",
+      "enonce": "Classez par ordre chronologique les evenements suivants de l'annee 1917 en Russie : A) Abdication du tsar Nicolas II ; B) Insurrection d'Octobre a Petrograd ; C) Entree en guerre de la Russie (rappel) ; D) Creation du Gouvernement provisoire.",
+      "corrige_etapes": [
+        "Rappel contextuel : La Russie est engagee dans la guerre depuis 1914.",
+        "1. Fevrier 1917 : Abdication du tsar Nicolas II suite aux greves de Petrograd (A).",
+        "2. Fevrier-Mars 1917 : Mise en place immediate du Gouvernement provisoire (D).",
+        "3. Octobre 1917 : Insurrection armee des bolcheviks menant au renversement du gouvernement (B)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les defis du pouvoir bolchevik entre 1918 et 1921",
+      "enonce": "Expliquez pourquoi les bolcheviks ont du instaurer le 'communisme de guerre' malgre les difficultes economiques et sociales qu'il engendrait pour les populations de l'ancien empire russe.",
+      "corrige_etapes": [
+        "Analyser le contexte : le jeune regime est menace a l'interieur par la guerre civile et a l'exterieur par les interventions etrangeres.",
+        "Montrer que les ressources etaient insuffisantes pour ravitailler l'Armee rouge et les villes industrielles.",
+        "Expliquer la reponse autoritaire : la nationalisation integrale et la requisition forcee des excedents agricoles constituaient le seul moyen de mobiliser toutes les ressources pour vaincre les Armees blanches."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "De la crise tsariste a l'URSS stalinienne",
+      "enonce": "Redigez un texte argumente montrant comment la Russie est passee d'un empire autocratique en crise en 1915 a un etat totalitaire sous la direction de Staline en 1928.",
+      "corrige_etapes": [
+        "Introduction : Situer le sujet (1915-1928), evoquer la crise du tsarisme aggravee par la Premiere Guerre mondiale et annoncer le plan (les revolutions de 1917, la periode de survie de la guerre civile et de la NEP, l'arrivee au pouvoir de Staline).",
+        "Developpement partie 1 : Exposer les defaites militaires de 1915-1916 et les revolutions de fevrier et d'octobre 1917.",
+        "Developpement partie 2 : Analyser la guerre civile, le communisme de guerre, puis le compromis de la NEP (1921) et la creation de l'URSS (1922).",
+        "Developpement partie 3 : Traiter l'elimination des opposants par Staline et son accession au pouvoir absolu en 1928.",
+        "Conclusion : Resumer le parcours politique et l'emergence d'un nouveau modele politique et ideologique en URSS."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel evenement provoque l'abdication du tsar Nicolas II en fevrier 1917 ?",
+      "options": [
+        "La signature du traite de Brest-Litovsk",
+        "Les greves massives et les mutineries a Petrograd liees aux defaites de la guerre",
+        "La mort de Lenine",
+        "La collectivisation des terres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les defaites militaires accumulees et les penuries alimentaires entrainent des emeutes et des greves massives a Petrograd en fevrier 1917, forcant le tsar a abdiquer."
+    },
+    {
+      "question": "Quel est le mot d'ordre lance par Lenine en 1917 ?",
+      "options": [
+        "Travail, Famille, Patrie",
+        "Liberte, Egalite, Fraternite",
+        "La paix, le pain, la terre",
+        "L'ordre et le progres"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le slogan emblematique des bolcheviks resume les aspirations des masses : cesser la guerre, assurer le ravitaillement et donner la terre aux paysans."
+    },
+    {
+      "question": "Qu'est-ce que le communisme de guerre (1918-1921) ?",
+      "options": [
+        "Une alliance militaire avec la France",
+        "Une politique economique autoritaire de nationalisation et de requisition pour gagner la guerre civile",
+        "Une reforme liberale introduisant le capitalisme",
+        "Un plan d'aide americain pour l'URSS"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le communisme de guerre est une politique d'urgence visant a centraliser l'economie et a requisitionner les vivres pour alimenter l'Armee rouge."
+    },
+    {
+      "question": "En quelle annee l'URSS est-elle officiellement creee ?",
+      "options": [
+        "1914",
+        "1917",
+        "1922",
+        "1928"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Union des Republiques Socialistes Sovietiques (URSS) est fondee en decembre 1922."
+    },
+    {
+      "question": "Quelle politique economique est introduite par Lenine en 1921 pour sauver le pays de la famine ?",
+      "options": [
+        "La NEP (Nouvelle Politique Economique)",
+        "Les plans quinquennaux",
+        "La collectivisation integrale",
+        "Le Plan Marshall"
+      ],
+      "correctIndex": 0,
+      "explanation": "La NEP autorise une forme limitee de liberte economique et de commerce prive pour stimuler la production agricole et industrielle."
+    }
+  ],
+  "fiche_memo": [
+    "1915-1916 : Defaites militaires russes et aggravation de la crise economique et sociale.",
+    "Fevrier 1917 : Abdication du tsar Nicolas II et instauration du Gouvernement provisoire.",
+    "Octobre 1917 : Coup d'etat bolchevik dirige par Lenine (Revolution d'Octobre).",
+    "1918-1921 : Guerre civile entre l'Armee rouge et l'Armee blanche ; mise en place du communisme de guerre.",
+    "1921 : Adoption de la NEP (Nouvelle Politique Economique) pour relancer l'economie.",
+    "1922 : Creation officielle de l'URSS.",
+    "1928 : Victoire politique de Staline qui elimine ses rivaux et prend le controle total de l'etat."
+  ],
+  "lexique": [
+    {
+      "terme": "Autocratie",
+      "definition": "Regime politique ou le souverain detient un pouvoir absolu et sans partage."
+    },
+    {
+      "terme": "Soviet",
+      "definition": "Conseil elu compose d'ouvriers, de paysans et de soldats, apparu lors des revolutions russes."
+    },
+    {
+      "terme": "Bolcheviks",
+      "definition": "Membres de la faction radicale du Parti ouvrier social-democrate de Russie dirigee par Lenine."
+    },
+    {
+      "terme": "Armee rouge",
+      "definition": "Armee militaire fondee en 1918 par les bolcheviks, dirigee par Leon Trotski."
+    },
+    {
+      "terme": "NEP",
+      "definition": "Nouvelle Politique Economique introduite en 1921 autorisant des element d'economie de marche."
+    },
+    {
+      "terme": "Totalitarisme",
+      "definition": "Systeme politique ou l'Etat exerce une domination totale sur la societe et les individus."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude de la chute de l'Empire russe en 1917, de la prise du pouvoir par les bolcheviks, de la guerre civile et de la mise en place de l'URSS jusqu'a l'avenement de Staline en 1928."
+}

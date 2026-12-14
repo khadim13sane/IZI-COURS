@@ -1,0 +1,252 @@
+{
+  "id": "3eme-fr-08-commentaire-compose",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "francais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Le commentaire composé",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dégager deux ou trois grands axes d’analyse à partir d’un texte littéraire.",
+    "Associer toujours citations précises, procédés d’écriture et interprétation.",
+    "Rédiger l’introduction, un paragraphe de commentaire et la conclusion selon les normes du BFEM."
+  ],
+  "prerequis": [
+    "Identification des genres littéraires (roman, poème, théâtre)",
+    "Reconnaissance des figures de style fondamentales (métaphore, comparaison, personnification)",
+    "Analyse grammaticale et logique de la phrase"
+  ],
+  "sections": [
+    {
+      "titre": "1. Qu'est-ce que le commentaire composé ?",
+      "explication_complete": [
+        "Le commentaire composé est un exercice littéraire fondamental de l'épreuve de français au BFEM. Il consiste à étudier de manière méthodique un texte littéraire qu'il soit extrait d'un roman, d'un recueil de poésie ou d'une pièce de théâtre. Contrairement au résumé ou à la discussion, le commentaire composé n'est pas une simple paraphrase du texte.",
+        "Il exige de l'élève qu'il mène une réflexion ordonnée, démontrant comment l'auteur exprime une vision du monde, transmet des émotions ou défend des idées à travers l'alliance intime du fond et de la forme.",
+        "Le fond englobe les thèmes abordés, les sentiments exprimés, l'atmosphère et les intentions de l'auteur. La forme regroupe tous les choix d'écriture : le vocabulaire, la syntaxe, la versification dans un poème, les temps verbaux et les figures de style. Analyser un texte en commentaire composé, c'est refuser de séparer ce que l'auteur dit de la manière dont il le dit."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition fondamentale du commentaire composé",
+          "contenu": "Le commentaire composé est l'étude méthodique d'un texte littéraire visant à expliquer comment la forme (les procédés d'écriture) sert le fond (les thèmes et le sens du texte) à travers un plan structuré en axes de lecture."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges à éviter dans l'approche du texte",
+          "contenu": "Ne faites jamais de paraphrase, c'est-à-dire une simple redite du texte avec d'autres mots. Ne dressez pas non plus un catalogue de figures de style sans expliquer à quoi elles servent pour la compréhension du sens."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. La règle d'or : Citer, Nommer, Interpréter",
+      "explication_complete": [
+        "La réussite d'un paragraphe de commentaire composé repose sur une démarche rigoureuse que l'on nomme la règle d'or. Chaque argument avancé pour soutenir votre axe de lecture doit obligatoirement s'appuyer sur cette triple démarche analytique.",
+        "Premièrement, il faut citer le texte. La citation est la preuve matérielle de ce que vous avancez ; elle doit être exacte, courte et placée entre guillemets. Deuxièmement, il faut nommer précisément le procédé d'écriture employé par l'auteur (champ lexical, nature grammaticale particulière, figure de style, ponctuation expressive).",
+        "Troisièmement, et c'est le moment le plus important, il faut interpréter ce procédé. Il s'agit de répondre à la question : pourquoi l'auteur a-t-il utilisé ce procédé précis à cet endroit exact du texte, et quel effet cela produit-il sur le lecteur ?"
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La trilogie analytique indispensable",
+          "contenu": "1. Citer : Intégrer un extrait textuel précis entre guillemets.\n2. Nommer : Identifier la nature du procédé (ex : anaphore, champ lexical de la nostalgie).\n3. Interpréter : Expliquer la portée esthétique, psychologique ou philosophique de ce choix d'écriture."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application de la règle d'or sur un vers poétique",
+          "contenu": "Extrait : \"Le soleil brille sur les toits de Dakar.\"\n- Citation : \"Le soleil brille\"\n- Procédé : Emploi d'un verbe d'état à valeur d'action et du champ lexical de la lumière.\n- Interprétation : Ce choix traduit l'optimisme du poète et l'éclat matinal qui insuffle une énergie vitale à la cité.",
+          "conclusion": "La combinaison de la citation, du nom du procédé et de l'interprétation garantit la validité de l'argument."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Plan d'ensemble et construction des axes",
+      "explication_complete": [
+        "Une fois le texte lu et analysé au brouillon, vous devez regrouper vos observations en deux ou trois centres d'intérêt majeurs que l'on appelle des axes de lecture. Ces axes constituent la charpente de votre devoir.",
+        "Chaque axe doit être clairement formulé dans son titre et correspondre à une grande idée directrice. Par exemple, dans un poème lyrique, le premier axe peut étudier l'expression de la souffrance du poète, tandis que le second axe met en lumière la beauté salvatrice de la nature.",
+        "Il est impératif d'équilibrer les parties de votre devoir : chaque axe doit comporter le même nombre de sous-parties (généralement deux paragraphes argumentés)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure type d'un devoir de commentaire composé",
+          "contenu": "1. Introduction : Amener le texte, situer l'auteur et l'œuvre, présenter le texte, formuler la problématique et annoncer le plan.\n2. Développement : Deux ou trois axes, chacun subdivisé en sous-parties.\n3. Conclusion : Bilan synthétique et ouverture culturelle ou littéraire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Rédaction de l'introduction et de la conclusion",
+      "explication_complete": [
+        "L'introduction est la vitrine de votre copie ; elle doit être rédigée entièrement au brouillon avant d'être reportée au propre. Elle se compose de quatre étapes progressives : l'amentation, qui consiste à éveiller l'intérêt du lecteur par une considération générale sur l'œuvre ou le thème ; la présentation de l'auteur et du texte (titre, date, source) ; la formulation de la problématique, qui est la question centrale à laquelle le devoir va répondre ; et enfin l'annonce du plan.",
+        "La conclusion, quant à elle, vient clore le devoir en deux mouvements distincts : le bilan, qui résume brièvement les grands résultats de l'analyse menée dans les axes, et l'ouverture, qui élargit la perspective vers une autre œuvre du même auteur ou un thème littéraire connexe."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les étapes incontournables de l'introduction",
+          "contenu": "- Amener le sujet par une amorce pertinente.\n- Présenter le texte (auteur, titre, date, contexte).\n- Énoncer la problématique sous forme de question.\n- Annoncer clairement les axes de lecture retenus."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des constituants de la règle d'or",
+      "enonce": "Soit l'extrait suivant d'un roman sénégalais : \"La vieille horloge égrenait le temps avec une lenteur implacable dans la pièce sombre.\" Identifiez la citation, nommez le procédé stylistique et proposez une interprétation de cet extrait en trois lignes.",
+      "corrige_etapes": [
+        "1. Relever la citation exacte : \"la vieille horloge égrenait le temps avec une lenteur implacable\".",
+        "2. Nommer le procédé : Utilisation d'une personnification (\"égrenait\", \"implacable\") associée au champ lexical du temps et de la lourdeur.",
+        "3. Interpréter : Ce procédé anthropomorphique traduit l'angoisse du personnage et l'atmosphère pesante de solitude qui règne dans la pièce."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Formulation d'une problématique littéraire",
+      "enonce": "À partir d'un poème évoquant la nostalgie du village natal par un étudiant expatrié à Dakar, formulez une problématique pertinente en lien avec la dualité entre tradition et modernité.",
+      "corrige_etapes": [
+        "1. Analyser le thème central : L'arrachement aux racines terriennes face à l'attrait de la grande ville.",
+        "2. Interroger la forme : Comment le poète traduit-il cette douleur intime à travers l'imagerie paysagère ?",
+        "3. Rédiger la problématique : En quoi ce poème constitue-t-il à la fois l'expression d'une nostalgie douloureuse et un chant d'amour vibrant adressé au terroir d'origine ?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Construction d'un plan détaillé en deux axes",
+      "enonce": "Vous disposez d'un texte théâtral mettant en scène un conflit de générations entre un père attaché aux traditions rurales à Foundiougne et son fils influencé par la vie urbaine. Proposez un plan détaillé en deux axes avec les titres des parties.",
+      "corrige_etapes": [
+        "1. Axe 1 : L'expression théâtrale d'un fossé culturel et générationnel (A. L'ancrage rigide du père dans les valeurs ancestrales. B. L'affirmation des aspirations modernes du fils).",
+        "2. Axe 2 : La portée dramatique et morale du dialogue (A. La tension psychologique rendue par les didascalies et les interjections. B. Vers une tentative de conciliation ou de rupture inévitable)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction d'une introduction type BFEM",
+      "enonce": "Rédigez l'introduction complète d'un commentaire composé portant sur un texte romanesque décrivant la sécheresse dans le Sahel et son impact sur la vie des paysans.",
+      "corrige_etapes": [
+        "1. Amorce : Évoquer la fragilité de l'agriculture sahélienne soumise aux aléas climatiques.",
+        "2. Présentation : Introduire l'extrait du roman sénégalais, auteur, titre et date.",
+        "3. Problématique : Comment l'auteur parvient-il à transformer une catastrophe naturelle en un tableau tragique et poétique de la résistance paysanne ?",
+        "4. Annonce du plan : Dans un premier temps, nous étudierons la représentation saisissante d'une nature hostile, puis dans un second temps, la mise en valeur de la dignité humaine face à l'adversité."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que le commentaire composé ?",
+      "options": [
+        "Un résumé détaillé du texte",
+        "L'étude méthodique d'un texte littéraire reliant le fond et la forme",
+        "Une biographie de l'auteur du texte",
+        "Une discussion critique sur les idées de l'auteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire composé analyse conjointement les thèmes (fond) et les choix d'écriture (forme)."
+    },
+    {
+      "question": "Quelle est la règle d'or du commentaire composé ?",
+      "options": [
+        "Paraphraser, Résumer, Conclure",
+        "Citer, Nommer le procédé, Interpréter",
+        "Inventer, Imaginer, Raconter",
+        "Critiquer, Juger, Noter"
+      ],
+      "correctIndex": 1,
+      "explanation": "La règle d'or exige de s'appuyer sur une citation, de nommer le procédé littéraire et d'en donner l'interprétation."
+    },
+    {
+      "question": "Combien d'axes de lecture recommande-t-on généralement au BFEM ?",
+      "options": [
+        "Un seul axe",
+        "Entre deux et trois axes",
+        "Cinq ou six axes",
+        "Autant que de paragraphes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un devoir équilibré et solide comporte généralement deux ou trois axes de lecture."
+    },
+    {
+      "question": "Que doit contenir obligatoirement l'introduction d'un commentaire composé ?",
+      "options": [
+        "Uniquement le résumé de l'histoire",
+        "L'amorce, la présentation, la problématique et l'annonce du plan",
+        "La correction de tous les exercices",
+        "L'avis personnel de l'élève sur l'auteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction obéit à une structure canonique en quatre étapes précises."
+    },
+    {
+      "question": "Qu'est-ce qu'une paraphrase ?",
+      "options": [
+        "Une figure de style",
+        "Une analyse approfondie",
+        "Une simple redite du texte avec d'autres mots sans analyse",
+        "Une citation entre guillemets"
+      ],
+      "correctIndex": 2,
+      "explanation": "La paraphrase est un piège majeur à éviter car elle ne constitue pas une analyse littéraire."
+    },
+    {
+      "question": "Quel élément de la forme étudie-t-on dans un poème ?",
+      "options": [
+        "Uniquement l'intrigue policière",
+        "La versification, les rimes et les figures de style",
+        "Les didascalies de théâtre",
+        "Le budget financier des personnages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un poème, la forme englobe la structure rythmique, les rimes et la disposition strophique."
+    }
+  ],
+  "fiche_memo": [
+    "Le commentaire composé unit indissociablement le fond (ce qui est dit) et la forme (comment c'est dit).",
+    "Appliquez rigoureusement la règle d'or : Citer la preuve, Nommer le procédé, Interpréter le sens.",
+    "Bannissez la paraphrase : n'expliquez pas l'histoire, analysez l'écriture.",
+    "Structurez votre devoir en deux ou trois axes équilibrés et clairement annoncés dans l'introduction.",
+    "L'introduction comprend l'amorce, la présentation du texte, la problématique et l'annonce du plan.",
+    "La conclusion offre un bilan synthétique et une ouverture culturelle ou littéraire."
+  ],
+  "lexique": [
+    {
+      "terme": "Commentaire composé",
+      "definition": "Étude méthodique et ordonnée d'un texte littéraire mettant en relief les liens entre les thèmes et les procédés d'écriture."
+    },
+    {
+      "terme": "Axe de lecture",
+      "definition": "Grande orientation interprétative qui structure le développement du devoir."
+    },
+    {
+      "terme": "Procédé stylistique",
+      "definition": "Moyen d'expression particulier (figure de style, syntaxe, lexique) utilisé par l'auteur pour produire un effet précis."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Défaut consistant à répéter ou à raconter le texte avec d'autres mots sans procéder à une véritable analyse."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question centrale qui guide l'ensemble de l'analyse et à laquelle le devoir apporte des éléments de réponse."
+    },
+    {
+      "terme": "Citation",
+      "definition": "Extrait textuel précis rapporté entre guillemets pour justifier une observation critique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Expression écrite",
+  "resume_court": "Ce chapitre détaille la méthodologie rigoureuse de l'épreuve du commentaire composé au BFEM, en articulant l'analyse du fond et de la forme à travers la règle d'or de la citation, du procédé et de l'interprétation."
+}

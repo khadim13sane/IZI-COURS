@@ -1,0 +1,254 @@
+{
+  "id": "3eme-ang-21-word-building",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 21,
+  "titre_chapitre": "La formation des mots (Word Building)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Former des contraires avec les préfixes négatifs (un-, in-, im-, il-, ir-, dis-, mis-)",
+    "Identifier la nature grammaticale attendue dans une phrase (nom, verbe, adjectif, adverbe)",
+    "Utiliser les suffixes courants pour dériver des noms (-tion, -ment, -ness, -ity), adjectifs (-ful, -less, -able) et adverbes (-ly)",
+    "Maîtriser les modifications orthographiques lors de l'ajout d'affixes"
+  ],
+  "prerequis": [
+    "Connaissance des parties du discours de base en anglais (noun, verb, adjective, adverb)",
+    "Maîtrise des structures de phrases simples et complexes au BFEM",
+    "Vocabulaire fondamental acquis lors des classes de 6eme en 4eme"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les préfixes : modifier le sens sans changer la classe",
+      "explication_complete": [
+        "En anglais, la dérivation par préfixation consiste à placer un morphème lié au début d'un mot de base (radical) afin d'en modifier la signification. Contrairement aux suffixes, les préfixes modifient rarement la nature grammaticale du mot : un adjectif préfixé reste un adjectif, un verbe reste un verbe. L'objectif principal au niveau 3eme est de savoir exprimer la négation, l'opposé ou une action erronée.",
+        "Les préfixes négatifs ou privatifs les plus courants incluent 'un-', 'in-', 'im-', 'il-', 'ir-', 'dis-' et 'mis-'. Chacun obéit à des règles phonétiques et orthographiques strictes qu'il convient d'assimiler pour réussir les épreuves du BFEM.",
+        "Par exemple, le préfixe 'un-' s'applique largement aux adjectifs et parfois aux verbes ('happy' devient 'unhappy', 'lock' devient 'unlock'). Le préfixe 'dis-' exprime souvent l'opposition ou la privation ('agree' devient 'disagree', 'honest' devient 'dishonest')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règles d'utilisation des préfixes négatifs",
+          "contenu": "On utilise 'im-' devant les mots commençant par p, b ou m (possible -> impossible). On utilise 'il-' devant l legal (legal -> illegal). On utilise 'ir-' devant r (regular -> irregular). 'In-' s'emploie pour les autres cas généraux (correct -> incorrect)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment identifier le bon préfixe pour un test de vocabulaire",
+          "contenu": "1. Analyser la première lettre du mot de base. 2. Appliquer la règle des consonnes doubles (l, r, p). 3. Vérifier si le mot dérivé existe dans l'usage courant en lisant la phrase dans son contexte."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application du préfixe 'mis-'",
+          "contenu": "Le verbe 'understand' (comprendre) devient 'misunderstand' (mal comprendre). Le nom 'behavior' (comportement) devient 'misbehavior' (mauvaise conduite). Le préfixe 'mis-' indique toujours une action accomplie de manière incorrecte ou fautive."
+        }
+      ],
+      "formules": [
+        "Prefix + Base Word = Derived Word with opposite meaning (ex: un + happy = unhappy)"
+      ]
+    },
+    {
+      "titre": "2. Les suffixes : changer la nature grammaticale",
+      "explication_complete": [
+        "Les suffixes sont des affixes ajoutés à la fin d'un radical. Leur rôle fondamental en anglais est de transformer la classe grammaticale d'un mot. Par exemple, transformer un verbe en nom, ou un adjectif en adverbe. Cette transformation est essentielle pour réussir les exercices de 'word forms' au BFEM.",
+        "Pour former des noms (nouns), on utilise fréquemment les suffixes '-tion' ou '-sion' (souvent ajoutés à des verbes comme 'educate' qui devient 'education'), '-ment' ('develop' -> 'development'), '-ness' (ajouté aux adjectifs pour exprimer l'état, comme 'happy' -> 'happiness'), et '-ity' ('active' -> 'activity').",
+        "Pour former des adjectifs (adjectives), on emploie '-ful' (plein de, comme 'care' -> 'careful'), '-less' (privé de, comme 'care' -> 'careless'), et '-able' ou '-ible' (capable de, comme 'read' -> 'readable'). Enfin, le suffixe '-ly' transforme presque systématiquement un adjectif en adverbe de manière (quick -> quickly)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le suffixe d'adverbe -ly",
+          "contenu": "Pour former un adverbe de manière, on ajoute généralement '-ly' à l'adjectif. Si l'adjectif se termine par '-y' précédé d'une consonne, le 'y' se transforme en 'i' (happy -> happily)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges fréquents avec -ful et -less",
+          "contenu": "Les suffixes '-ful' et '-less' sont souvent des antonymes directs. 'Careful' (prudent) s'oppose à 'careless' (imprudent/négligent). Ne pas confondre la nature adjectivale de ces mots avec des adverbes."
+        }
+      ],
+      "formules": [
+        "Verb + -tion/-ment = Noun",
+        "Adjective + -ness = Noun",
+        "Adjective + -ly = Adverb"
+      ]
+    },
+    {
+      "titre": "3. Pièges d’orthographe lors de la dérivation",
+      "explication_complete": [
+        "L'ajout d'un préfixe ou d'un suffixe entraîne parfois des modifications orthographiques qu'il ne faut pas négliger sous peine de perdre des points précieux lors de l'évaluation certificative.",
+        "La règle du 'y' final : lorsqu'un radical se termine par un 'y' précédé d'une consonne, ce 'y' change généralement en 'i' avant l'ajout d'un suffixe (sauf si le suffixe commence par 'i', comme '-ing'). Exemple : 'beauty' + 'ful' = 'beautiful'.",
+        "La règle du redoublement de la consonne finale : pour les mots d'une seule syllabe se terminant par une voyelle suivie d'une consonne, on double la consonne avant d'ajouter un suffixe commençant par une voyelle (ex: 'run' -> 'runner', 'big' -> 'bigger'). Pour les mots polysyllabiques, on double la consonne si l'accent tonique est sur la dernière syllabe."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "La chute du 'e' final",
+          "contenu": "Un radical se terminant par un 'e' muet perd généralement ce 'e' devant un suffixe commençant par une voyelle (-able, -ed, -ing). Exemple : 'write' + 'able' = 'readable' (le e disparaît)."
+        }
+      ],
+      "formules": [
+        "Consonant + y + suffix -> i + suffix (ex: beauty -> beautiful)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Formation de contraires",
+      "enonce": "Complete the sentences by forming the opposite of the adjectives in parentheses using the correct negative prefix (un-, in-, im-, il-, ir-, dis-). 1. Modou was (patient) when the bus from Pikine was delayed. 2. It is (legal) to throw household waste in the streets of Dakar. 3. Fatou felt (happy) because she missed her history test.",
+      "corrige_etapes": [
+        "Identifier la nature et la première lettre du mot entre parenthèses.",
+        "Pour 'patient' (commençant par p), utiliser le préfixe 'im-' -> impatient.",
+        "Pour 'legal' (commençant par l), utiliser le préfixe 'il-' -> illegal.",
+        "Pour 'happy' (adjectif courant), utiliser le préfixe 'un-' -> unhappy."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Transformation des classes grammaticales",
+      "enonce": "Derive a noun from the verb or adjective in brackets to fill in the blank. 1. The (develop) of Saint-Louis requires active youth participation. 2. Education brings great (happy) to families in rural areas. 3. The teacher was impressed by the student's (create) in drawing.",
+      "corrige_etapes": [
+        "Analyser la fonction dans la phrase : après 'The', on attend un nom.",
+        "1. 'develop' + '-ment' donne 'development'.",
+        "2. 'happy' + '-ness' donne 'happiness' (le y devient i).",
+        "3. 'create' + '-ion' donne 'creation'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Choix du suffixe adjectival",
+      "enonce": "Complete the gaps with an adjective formed from the root word in capitals. 1. Driving on the national road during the rainy season can be very [DANGER]. 2. Aminata lost her phone because she was [CARE]. 3. This novel about the history of the Sine Saloum kingdom is very [INTEREST].",
+      "corrige_etapes": [
+        "1. Le mot 'DANGER' doit devenir un adjectif exprimant une qualité : 'dangerous' (suffixe -ous).",
+        "2. Le contexte indique une absence d'attention : 'careless' (suffixe -less).",
+        "3. Le participe présent employé comme adjectif ou suffixe adjectival : 'interesting'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Texte à trous complet (BFEM style)",
+      "enonce": "Read the passage and transform the words in brackets to complete the text correctly. Last week, a major conference was held in Diamniadio concerning economic (1. GROW). Many international delegates attended the meeting. They discussed the importance of (2. RELIABLE) energy sources in West Africa. Despite some minor (3. AGREE) between experts, the summit concluded (4. SUCCESS) with new funding agreements worth 50 billion FCFA.",
+      "corrige_etapes": [
+        "1. 'GROW' (verbe) transformé en nom après 'economic' -> 'growth'.",
+        "2. 'RELIABLE' transformé en nom d'état -> 'reliability' (suffixe -ity).",
+        "3. 'AGREE' transformé en nom exprimant le désaccord -> 'disagreement'.",
+        "4. 'SUCCESS' transformé en adverbe pour qualifier la conclusion -> 'successfully'."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which negative prefix is correctly added to the adjective 'regular'?",
+      "options": [
+        "unregular",
+        "inregular",
+        "irregular",
+        "disregular"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le préfixe 'ir-' s'emploie devant les mots commençant par la lettre 'r'."
+    },
+    {
+      "question": "What is the correct noun form of the verb 'educate'?",
+      "options": [
+        "educatement",
+        "education",
+        "educatity",
+        "educatness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le suffixe nominal standard pour le verbe 'educate' est '-tion'."
+    },
+    {
+      "question": "Which suffix forms an adjective meaning 'without danger' or 'free from danger'?",
+      "options": [
+        "-ful",
+        "-able",
+        "-less",
+        "-ly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le suffixe '-less' exprime l'absence ou la privation (ex: harmless)."
+    },
+    {
+      "question": "How do you form the adverb from the adjective 'quick'?",
+      "options": [
+        "quicken",
+        "quickness",
+        "quickly",
+        "quick"
+      ],
+      "correctIndex": 2,
+      "explanation": "On ajoute simplement '-ly' à l'adjectif qualificatif pour obtenir l'adverbe de manière."
+    },
+    {
+      "question": "Which prefix should be placed before 'possible' to form its antonym?",
+      "options": [
+        "unpossible",
+        "impossible",
+        "inpossible",
+        "mispossible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant la consonne 'p', on utilise le préfixe négatif 'im-'."
+    },
+    {
+      "question": "What happens to the 'y' at the end of 'happy' when adding '-ness'?",
+      "options": [
+        "It stays unchanged.",
+        "It changes into an 'i' (happiness).",
+        "It drops completely without replacement.",
+        "It doubles."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 'y' précédé d'une consonne se transforme en 'i' avant l'ajout de suffixes comme '-ness'."
+    }
+  ],
+  "fiche_memo": [
+    "Un préfixe se place au début du mot et modifie le sens général sans changer sa classe grammaticale.",
+    "Les préfixes négatifs courants incluent un-, in-, im-, il-, ir-, dis- et mis-.",
+    "Le préfixe 'im-' s'utilise devant p, b, m ; 'il-' devant l ; 'ir-' devant r.",
+    "Un suffixe se place à la fin du radical et modifie la nature grammaticale du mot (nom, adjectif, verbe, adverbe).",
+    "Les suffixes '-tion', '-ment', '-ness' et '-ity' permettent de former des noms.",
+    "Les suffixes '-ful', '-less' et '-able' permettent de former des adjectifs.",
+    "Le suffixe '-ly' permet de former des adverbes de manière à partir d'adjectifs."
+  ],
+  "lexique": [
+    {
+      "terme": "Affix",
+      "definition": "Morphème (préfixe ou suffixe) ajouté à un radical pour former un nouveau mot."
+    },
+    {
+      "terme": "Prefix",
+      "definition": "Affixe placé au début d'un mot de base pour modifier son sens ou exprimer la négation."
+    },
+    {
+      "terme": "Suffix",
+      "definition": "Affixe placé à la fin d'un mot de base qui modifie souvent sa nature grammaticale."
+    },
+    {
+      "terme": "Root word / Radical",
+      "definition": "Mot de base originel auquel on ajoute des affixes."
+    },
+    {
+      "terme": "Derivation",
+      "definition": "Processus de création de nouveaux mots par l'ajout de préfixes ou de suffixes."
+    },
+    {
+      "terme": "Part of speech",
+      "definition": "Catégorie grammaticale d'un mot (nom, verbe, adjectif, adverbe, etc.)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie de la formation des mots en anglais (Word Building) ciblant l'usage des préfixes négatifs et des suffixes grammaticaux pour le BFEM."
+}

@@ -1,0 +1,274 @@
+{
+  "id": "3eme-ang-05-if-clauses-reformulation",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Reformuler une condition (If Clauses)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Remplacer if ... not par unless sans erreur de sens",
+    "Employer provided (that), as long as et in case",
+    "Maitriser l inversion formelle Had I known..., Were I... et otherwise"
+  ],
+  "prerequis": [
+    "Maitrise des structures conditionnelles de type 0, 1 et 2 en anglais",
+    "Conjugaison des verbes au present simple, preterit et past perfect",
+    "Notion de proposition subordonnee et principale"
+  ],
+  "sections": [
+    {
+      "titre": "1. Unless = If ... not",
+      "explication_complete": [
+        "Dans l expression de la condition en anglais, la conjonction if est tres frequente. Neanmoins, pour eviter les repetitions et nuancer le discours, la langue anglaise offre d autres outils grammaticaux d une grande precision. Le premier de ces outils est unless, qui equivaut exactement a if ... not (si ... ne ... pas).",
+        "L utilisation de unless necessite une attention particuliere quant a la structure de la phrase. Puisque unless contient deja une idee negative en soi, la proposition qui l accompagne doit imperativement etre au mode affirmatif. Mettre une double negation en anglais est une faute grammaticale grave.",
+        "Examinons le fonctionnement syntaxique : If you do not revise your lessons, you will fail the BFEM. En remplacant if you do not par unless, on obtient : Unless you revise your lessons, you will fail the BFEM. Le sens demeure strictement identique, mais la formulation avec unless apporte une nuance d avertissement plus soutenue."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Equivalence et syntaxe de Unless",
+          "contenu": "Unless signifie 'a moins que' ou 'si ... ne ... pas'. Structure : Unless + proposition affirmative, + proposition principale. Il est strictement interdit d utiliser une forme negative dans la subordonnee introduite par unless."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La double negation",
+          "contenu": "Ne dites jamais : Unless you do not study. C est un pleonasme fautif. Dites : Unless you study."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation d une phrase conditionnelle",
+          "contenu": "Enonce : Rewrite using unless: 'If Fatou does not pay her bus fare, the conductor will put her down.' Correction : 'Unless Fatou pays her bus fare, the conductor will put her down.'"
+        }
+      ],
+      "formules": [
+        "Unless + present simple -> will + base verbale",
+        "Unless + preterit -> would + base verbale",
+        "Unless + past perfect -> would have + participe passe"
+      ]
+    },
+    {
+      "titre": "2. Provided that, As long as et In case",
+      "explication_complete": [
+        "Au-delà de la simple opposition entre if et unless, l anglais utilise des locutions conjunctionnelles pour introduire des conditions assorties de nuances specifiques de restriction ou de precaution. Parmi elles, provided (that) et as long as occupent une place centrale.",
+        "Provided (that) ou providing (that) insiste sur une condition sine qua non, un prerequis obligatoire pour qu un evenement se realise. On le traduit generalement par 'a condition que' ou 'pourvu que'. Il est tres frequente dans les contrats, les reglements ou les accords formels.",
+        "As long as (ou so long as) met l accent sur la duree de la condition. Il signifie 'tant que' ou 'aussi longtemps que'. La validite de la principale depend du maintien de la condition dans le temps.",
+        "In case s emploie pour exprimer la precaution face a un evenement incertain futur. Il se traduit par 'au cas ou'. Attention a ne pas le faire suivre du futur will en anglais : on utilise le present simple ou le modal should."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Nuances des locutions conditionnelles",
+          "contenu": "Provided that = condition stricte (a condition que). As long as = condition temporelle (tant que). In case = precaution (au cas ou)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Choisir la bonne locution au BFEM",
+          "contenu": "Identifiez l intention de l enonce : s agit-il d une regle stricte (provided that), d une duree de validite (as long as) ou d une prevention contre un risque (in case) ?"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Emploi de As long as",
+          "contenu": "Enonce : Complete with 'as long as' or 'in case': 'You can use my dictionary ... you bring it back before evening.' Correction : 'You can use my dictionary as long as you bring it back before evening.' (Condition de duree)."
+        }
+      ],
+      "formules": [
+        "Proposition principale + provided that / as long as + proposition au present simple",
+        "Proposition principale + in case + sujet + present simple / should"
+      ]
+    },
+    {
+      "titre": "3. L inversion sans If (registre soutenu)",
+      "explication_complete": [
+        "Dans les registres soutenus, litteraires ou journalistiques, l anglais permet d omettre la conjonction if en inversant le sujet et l auxiliaire dans la subordonnee conditionnelle. Ce procede rhetorique donne de l elegance et du relief a l argumentation.",
+        "Pour le type 1 (futur probable), l inversion concerne l auxiliaire should : 'Should you need help, call me' (equivalent de 'If you should need help...').",
+        "Pour le type 2 (hypothese dans le present), on utilise l inversion avec were : 'Were I in your shoes, I would study harder' (equivalent de 'If I were in your shoes...').",
+        "Pour le type 3 (regret dans le passe), on inverse l auxiliaire had : 'Had we known about the traffic jam, we would have left earlier' (equivalent de 'If we had known...').",
+        "Enfin, l adjectif ou adverbe otherwise ('sinon', 'autrement') permet de relier deux propositions en exprimant la consequence negative du non-respect d une condition implicite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Inversions formelles au conditionnel",
+          "contenu": "Type 1 : Should + sujet + BV. Type 2 : Were + sujet + complement. Type 3 : Had + sujet + participe passe. Le mot 'if' disparait totalement."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pas de contraction avec Had",
+          "contenu": "Dans l inversion avec had ou were, n utilisez jamais de formes contractees (pas de had'n). Ecrivez toujours l auxiliaire en entier."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Transformer une phrase avec If en phrase inversee",
+          "contenu": "1. Retirer 'If'. 2. Inverser le sujet et l auxiliaire (had, were, should). 3. Recopier le reste de la phrase sans modification."
+        }
+      ],
+      "formules": [
+        "Should + S + BV ..., S + will + BV",
+        "Were + S + complement ..., S + would + BV",
+        "Had + S + V-en ..., S + would have + V-en"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Transformation de If ... not en Unless",
+      "enonce": "Rewrite the following sentences using 'unless' without changing the meaning: 1. If Moussa does not hurry, he will miss the train to Thiès. 2. If the rain does not stop, the football match at Demba Diop stadium will be cancelled. 3. If you do not practice English every day, you will not improve your fluency.",
+      "corrige_etapes": [
+        "Rappel de la regle : Remplacer 'if ... not' par 'unless' et mettre le verbe de la subordonnee a la forme affirmative.",
+        "Phrase 1 : On retire 'does not' et on met 'hurries'. Reponse : 'Unless Moussa hurries, he will miss the train to Thiès.'",
+        "Phrase 2 : On retire 'does not' et on met 'stops'. Reponse : 'Unless the rain stops, the football match at Demba Diop stadium will be cancelled.'",
+        "Phrase 3 : On retire 'do not' et on met 'practice'. Reponse : 'Unless you practice English every day, you will not improve your fluency.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choix des locutions conditionnelles",
+      "enonce": "Fill in the blanks with 'provided that', 'as long as', or 'in case': 1. You can borrow my motorbike ... you drive carefully. 2. Take your umbrella ... it rains this afternoon in Dakar. 3. The teacher will accept your assignment ... you submit it before Friday noon.",
+      "corrige_etapes": [
+        "Analyser le contexte de chaque phrase pour determiner la nuance (condition stricte, duree ou precaution).",
+        "Phrase 1 : Il s agit d une condition de comportement pour un prets. On utilise 'as long as' (tant que tu conduis prudemment).",
+        "Phrase 2 : Il s agit d une precaution face a un risque meteo. On utilise 'in case' (au cas ou il pleuvrait).",
+        "Phrase 3 : Il s agit d une condition imperative pour l acceptation du devoir. On utilise 'provided that' (a condition que tu le remettes avant vendredi)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Maitrise de l inversion formelle",
+      "enonce": "Rewrite the following conditional sentences using formal inversion (without 'if'): 1. If I were the mayor of Saint-Louis, I would renovate the historical bridge. 2. If you should encounter any difficulty during the BFEM exam, raise your hand. 3. If Aminata had revised her mathematics lessons seriously, she would have passed with honours.",
+      "corrige_etapes": [
+        "Identifier le type de condition pour appliquer la bonne structure d inversion.",
+        "Phrase 1 (Type 2) : Supprimer 'if', inverser sujet et 'were'. Reponse : 'Were I the mayor of Saint-Louis, I would renovate the historical bridge.'",
+        "Phrase 2 (Type 1) : Supprimer 'if', inverser sujet et 'should'. Reponse : 'Should you encounter any difficulty during the BFEM exam, raise your hand.'",
+        "Phrase 3 (Type 3) : Supprimer 'if', inverser sujet et 'had'. Reponse : 'Had Aminata revised her mathematics lessons seriously, she would have passed with honours.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese et maniement avance des conditionnelles au BFEM",
+      "enonce": "Complete the dialogue logically or transform the structures as requested: A: 'I am worried about my final exam results.' B: 'Don't panic. (1) ... (use unless) you work hard, you will succeed.' A: 'What if I fail?' B: 'Take my notes (2) ... (use in case) you need to review specific chapters.' A: 'Thank you. (3) ... (rewrite using inversion) I had known earlier, I would have started earlier.'",
+      "corrige_etapes": [
+        "Analyser chaque espace vide selon la contrainte precise indiquee entre parentheses.",
+        "Espace 1 : Contrainte 'use unless'. La phrase initiale est 'If you work hard...'. Avec unless : 'Unless you work hard, you won't succeed' ou 'Unless you work hard, you will fail' (adapte au contexte).",
+        "Espace 2 : Contrainte 'use in case'. Exprime la precaution : 'in case you need to review specific chapters'.",
+        "Espace 3 : Contrainte 'rewrite using inversion'. La phrase de depart est 'If I had known earlier...'. En appliquant l inversion du type 3 : 'Had I known earlier, I would have started earlier.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l equivalent exact de la conjonction 'unless' ?",
+      "options": [
+        "If ... not",
+        "As long as",
+        "Provided that",
+        "In case"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unless signifie 'a moins que', ce qui correspond exactement a la structure 'if ... not'."
+    },
+    {
+      "question": "Quelle phrase respecte la regle grammaticale avec 'unless' ?",
+      "options": [
+        "Unless you do not come, I will leave.",
+        "Unless you come, I will leave.",
+        "Unless you will come, I will leave.",
+        "Unless coming, I will leave."
+      ],
+      "correctIndex": 1,
+      "explanation": "La subordonnee avec unless doit etre affirmative (pas de double negation avec 'do not' et pas de futur apres unless)."
+    },
+    {
+      "question": "Quelle locution traduit le mieux 'a condition que' dans un contexte strict ?",
+      "options": [
+        "In case",
+        "Unless",
+        "Provided that",
+        "Otherwise"
+      ],
+      "correctIndex": 2,
+      "explanation": "Provided that exprime une condition sine qua non, equivalent a 'a condition que'."
+    },
+    {
+      "question": "Transformez la phrase 'If I were rich...' en inversion formelle :",
+      "options": [
+        "If were I rich...",
+        "Were I rich...",
+        "Had I rich...",
+        "Should I rich..."
+      ],
+      "correctIndex": 1,
+      "explanation": "L inversion du type 2 consiste a placer le verbe 'were' devant le sujet 'I' en supprimant 'if'."
+    },
+    {
+      "question": "Quel auxiliaire utilise-t-on pour l inversion formelle d une condition de type 3 (passe) ?",
+      "options": [
+        "Were",
+        "Should",
+        "Did",
+        "Had"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le type 3 exprime un regret dans le passe avec le past perfect, l inversion se fait donc avec l auxiliaire 'had'."
+    },
+    {
+      "question": "Completez : 'Keep your jacket with you ... the weather changes suddenly.'",
+      "options": [
+        "unless",
+        "in case",
+        "provided that",
+        "as long as"
+      ],
+      "correctIndex": 1,
+      "explanation": "On utilise 'in case' pour exprimer la precaution face a un changement meteorologique eventuel."
+    }
+  ],
+  "fiche_memo": [
+    "Unless equivaut a if ... not et exige une proposition subordonnee affirmative.",
+    "Provided (that) exprime une condition stricte ou un accord formel.",
+    "As long as insiste sur la duree et la condition temporelle (tant que).",
+    "In case s emploie pour exprimer la precaution face a un evenement incertain (au cas ou).",
+    "L inversion formelle supprime le mot 'if' et place l auxiliaire (should, were, had) avant le sujet.",
+    "Otherwise signifie 'sinon' ou 'autrement' et relie deux idees en marquant une consequence negative."
+  ],
+  "lexique": [
+    {
+      "terme": "Condition",
+      "definition": "Circonstance necessaire pour qu un autre fait se realise."
+    },
+    {
+      "terme": "Unless",
+      "definition": "Conjonction de subordination signifiant 'a moins que' ou 'si ... ne ... pas'."
+    },
+    {
+      "terme": "Inversion",
+      "definition": "Modification de l ordre habituel des mots, placant l auxiliaire avant le sujet dans un registre soutenu."
+    },
+    {
+      "terme": "Precaution",
+      "definition": "Mesure prise a l avance pour parer a un evenement incertain, exprimee en anglais par 'in case'."
+    },
+    {
+      "terme": "Prerequis",
+      "definition": "Condition indispensable exigee pour atteindre un objectif ou valider un accord ('provided that')."
+    },
+    {
+      "terme": "Registre soutenu",
+      "definition": "Niveau de langue soigne, caracterise par des tournures grammaticales elegantes et formelles."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des structures conditionnelles avancees en anglais au programme de troisieme : substitution de if ... not par unless, emploi des locutions nuancees (provided that, as long as, in case) et maitrise des inversions formelles sans if pour le registre soutenu."
+}

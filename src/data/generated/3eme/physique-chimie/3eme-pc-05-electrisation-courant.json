@@ -1,0 +1,286 @@
+{
+  "id": "3eme-pc-05-electrisation-courant",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "P5. Électrisation par frottement, le courant électrique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer l'électrisation par frottement par un transfert d'électrons.",
+    "Distinguer sens conventionnel du courant et sens réel des électrons dans les métaux.",
+    "Appliquer la formule Q = I * t pour calculer la quantité d'électricité.",
+    "Appliquer les lois des nœuds et des mailles dans les circuits électriques."
+  ],
+  "prerequis": [
+    "Notions de base sur les circuits électriques en classe de 4ème (générateur, récepteur, interrupteur).",
+    "Structure de l'atome (noyau et électrons) vue en chimie.",
+    "Utilisation des appareils de mesure (ampèremètre, voltmètre)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Électrisation par frottement et structure électrique de la matière",
+      "explication_complete": [
+        "L'électrisation est un phénomène physique par lequel un corps acquiert des propriétés électriques, le plus souvent suite à un frottement. Par exemple, si l'on frotte une règle en plastique ou un stylo à bille contre un tissu en laine ou contre des cheveux secs, ce stylo attire de petits morceaux de papier. Ce phénomène, observé dès l'Antiquité avec l'ambre, trouve sa pleine explication dans la structure microscopique de la matière.",
+        "Tout corps est constitué d'atomes. Un atome est formé d'un noyau central chargé positivement et d'électrons en mouvement autour de ce noyau, porteurs d'une charge électrique élémentaire négative. Dans les conditions ordinaires, un atome est électriquement neutre car il possède autant de charges positives dans son noyau que d'électrons autour.",
+        "Lorsque l'on frotte deux corps de natures différentes, les forces de frottement arrachent des électrons à l'un des matériaux pour les transférer sur l'autre. Le corps qui cède des électrons se retrouve en défaut d'électrons : il possède plus de charges positives que de charges négatives, il est chargé positivement. Le corps qui reçoit les électrons se trouve en excès d'électrons : il est chargé négativement.",
+        "Il existe ainsi deux espèces d'électricité : l'électricité positive et l'électricité négative. Deux corps portant des charges de même signe se repoussent, tandis que deux corps portant des charges de signes contraires s'attirent."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi des interactions électriques",
+          "contenu": "Des charges de même signe se repoussent (répulsion), tandis que des charges de signes contraires s'attirent (attraction)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Frottement d'une baguette en verre et d'une règle en plastique",
+          "contenu": "Une baguette en verre frottée avec de la soie cède des électrons à la soie : le verre devient chargé positivement. En revanche, une règle en plastique frottée avec de la laine arrache des électrons à la laine : le plastique devient chargé négativement."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ce qui se déplace",
+          "contenu": "Seuls les électrons (particules périphériques légères) sont mobiles et peuvent être transférés lors d'une électrisation par frottement. Les protons, situés au cœur du noyau atomique, ne bougent jamais."
+        }
+      ],
+      "formules": [
+        "q_e = -1{,}6 \\times 10^{-19} \\text{ C}"
+      ]
+    },
+    {
+      "titre": "2. Nature du courant électrique et quantité d'électricité",
+      "explication_complete": [
+        "Dans les métaux solides (comme le cuivre ou l'aluminium utilisés dans les installations électriques des habitations à Dakar ou à Thiès), les atomes libèrent un ou plusieurs électrons de leur couche externe qui deviennent libres. Ces électrons libres se déplacent de manière désordonnée dans tout le réseau cristallin du métal en l'absence de générateur.",
+        "Lorsqu'on branche un générateur (pile, accumulateur), celui-ci crée une différence de potentiel (tension) entre ses bornes. Il impose un champ électrique qui force l'ensemble des électrons libres à dériver collectivement. Ce mouvement d'ensemble ordonné des électrons libres constitue le courant électrique dans les métaux.",
+        "Par convention historique, fixée par le physicien Benjamin Franklin avant la découverte de l'électron, on a décrété que le courant électrique circule de la borne positive (+) vers la borne négative (-) du générateur. C'est le sens conventionnel du courant. Or, les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative : le sens réel du déplacement des électrons est donc strictement opposé au sens conventionnel, c'est-à-dire de la borne (-) vers la borne (+).",
+        "La quantité d'électricité $Q$ (ou charge électrique) transportée à travers une section de conducteur pendant un intervalle de temps $\\Delta t$ est proportionnelle à l'intensité du courant $I$ qui traverse ce conducteur."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la quantité d'électricité",
+          "contenu": "Pour calculer la quantité d'électricité $Q$ en coulombs (C), on utilise la formule $$Q = I \\times t$$ où $I$ est l'intensité du courant en ampères (A) et $t$ la durée en secondes (s)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Sens du courant vs Sens des électrons",
+          "contenu": "Le sens conventionnel va de (+) vers (-). Le sens réel des électrons va de (-) vers (+)."
+        }
+      ],
+      "formules": [
+        "Q = I \\cdot t",
+        "I = \\frac{Q}{t}"
+      ]
+    },
+    {
+      "titre": "3. Lois de l'intensité et de la tension (Nœuds et Mailles)",
+      "explication_complete": [
+        "Pour analyser un circuit électrique complexe, on utilise des lois fondamentales concernant l'intensité du courant et la tension électrique. Un nœud est un point d'un circuit électrique où convergent au moins trois fils conducteurs. Une maille est un chemin fermé constitué d'une succession de branches d'un circuit.",
+        "La loi des nœuds (première loi de Kirchhoff) exprime la conservation de la charge électrique : dans un circuit en régime stationnaire, la somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités des courants qui en repartent. Mathématiquement, $\\sum I_{\\text{arrivant}} = \\sum I_{\\text{repartant}}$.",
+        "Dans un circuit en série (qui ne comporte qu'une seule maille), l'intensité du courant est la même en tout point : c'est la loi d'unicité de l'intensité. Pour les tensions, la loi d'additivité des tensions (loi des mailles) stipule que dans une maille fermée, la tension aux bornes du générateur est égale à la somme des tensions aux bornes de tous les récepteurs branchés en série.",
+        "Dans un circuit en dérivation, la tension est la même aux bornes de chaque branche (loi d'unicité de la tension) et l'intensité dans la branche principale est la somme des intensités dans les branches dérivées (loi d'additivité des intensités)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi des nœuds",
+          "contenu": "Somme des courants entrants = Somme des courants sortants."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application de la loi des nœuds",
+          "contenu": "Soit un nœud où arrivent deux courants de $I_1 = 2\\text{ A}$ et $I_2 = 1{,}5\\text{ A}$ et d'où part un courant $I_3$. On a $I_3 = I_1 + I_2 = 2 + 1{,}5 = 3{,}5\\text{ A}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Unités et conversions",
+          "contenu": "Veillez toujours à convertir le temps en secondes (s) et l'intensité en ampères (A) avant d'appliquer la formule $Q = I \\cdot t$."
+        }
+      ],
+      "formules": [
+        "\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}",
+        "U_{\\text{gen}} = U_1 + U_2 + \\dots"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de charge dans un atelier à Dakar",
+      "enonce": "Un technicien répare une machine à coudre à Dakar. Le moteur de la machine est traversé par un courant d'intensité constante $I = 1{,}5\\text{ A}$ pendant une durée de 20 minutes. Calcule la quantité d'électricité $Q$ ayant traversé une section du fil conducteur pendant ce laps de temps.",
+      "corrige_etapes": [
+        "1. Identifier les grandeurs données : $I = 1{,}5\\text{ A}$ et $t = 20\\text{ min}$.",
+        "2. Convertir la durée en secondes : $t = 20 \\times 60 = 1200\\text{ s}$.",
+        "3. Rappeler la formule de la quantité d'électricité : $Q = I \\times t$.",
+        "4. Effectuer l'application numérique : $Q = 1{,}5 \\times 1200 = 1800\\text{ C}$.",
+        "5. Conclure : La quantité d'électricité est de 1800 coulombs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Nombre d'électrons transportés",
+      "enonce": "Sachant que la charge élémentaire d'un électron est $e = 1{,}6 \\times 10^{-19}\\text{ C}$, détermine le nombre d'électrons $N$ qui ont traversé le fil de l'exercice précédent pour fournir la quantité d'électricité de $1800\\text{ C}$.",
+      "corrige_etapes": [
+        "1. Rappeler la relation entre la charge totale $Q$, le nombre d'électrons $N$ et la charge élémentaire $e$ : $Q = N \\times e$.",
+        "2. Isoler le nombre d'électrons : $N = \\frac{Q}{e}$.",
+        "3. Remplacer par les valeurs numériques : $N = \\frac{1800}{1{,}6 \\times 10^{-19}}$.",
+        "4. Calculer le résultat : $N = 1{,}125 \\times 10^{22}$ électrons.",
+        "5. Conclure : Environ $1{,}125 \\times 10^{22}$ électrons ont circulé dans le circuit."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un nœud dans un circuit à Saint-Louis",
+      "enonce": "Dans une installation électrique domestique à Saint-Louis, un nœud $N$ relie quatre conducteurs. Le courant $I_1$ de $3\\text{ A}$ arrive au nœud. Le courant $I_2$ de $1{,}2\\text{ A}$ arrive également au nœud. Un troisième courant $I_3$ de $2\\text{ A}$ quitte le nœud. Détermine l'intensité et le sens du quatrième courant $I_4$ qui quitte ou arrive au nœud.",
+      "corrige_etapes": [
+        "1. Appliquer la loi des nœuds : la somme des courants entrants est égale à la somme des courants sortants.",
+        "2. Poser l'équation en supposant que $I_4$ quitte le nœud : $I_1 + I_2 = I_3 + I_4$.",
+        "3. Remplacer par les valeurs connues : $3 + 1{,}2 = 2 + I_4$.",
+        "4. Résoudre l'équation : $4{,}2 = 2 + I_4 \\implies I_4 = 4{,}2 - 2 = 2{,}2\\text{ A}$.",
+        "5. Conclure : Le courant $I_4$ a une intensité de $2{,}2\\text{ A}$ et quitte le nœud."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant un point central N avec quatre flèches : deux flèches entrantes I1 et I2, et deux flèches sortantes I3 et I4."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Vérification des lois des circuits au BFEM",
+      "enonce": "Un montage en série comporte un générateur de tension $U_G = 12\\text{ V}$, une lampe $L_1$ aux bornes de laquelle la tension vaut $U_1 = 4{,}5\\text{ V}$ et un moteur électrique $M$. 1. Calcule la tension $U_2$ aux bornes du moteur en appliquant la loi des mailles. 2. Si l'intensité mesurée dans le circuit est $I = 250\\text{ mA}$, calcule la charge électrique qui traverse le moteur en 1 heure.",
+      "corrige_etapes": [
+        "1. Pour la question 1, appliquer la loi d'additivité des tensions (loi des mailles) : $U_G = U_1 + U_2$.",
+        "2. Isoler $U_2$ : $U_2 = U_G - U_1 = 12 - 4{,}5 = 7{,}5\\text{ V}$.",
+        "3. Pour la question 2, convertir l'intensité en ampères : $I = 250\\text{ mA} = 0{,}25\\text{ A}$.",
+        "4. Convertir la durée en secondes : $t = 1\\text{ h} = 3600\\text{ s}$.",
+        "5. Calculer la quantité d'électricité : $Q = I \\times t = 0{,}25 \\times 3600 = 900\\text{ C}$.",
+        "6. Conclure : La tension aux bornes du moteur est $7{,}5\\text{ V}$ et la charge transportée est $900\\text{ C}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un circuit en série comprenant un générateur, une lampe L1 et un moteur M, avec des indications de tension."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le signe de la charge acquise par une règle en plastique frottée avec de la laine ?",
+      "options": [
+        "Positif",
+        "Négatif",
+        "Neutre",
+        "Alternatif"
+      ],
+      "correctIndex": 1,
+      "explanation": "La règle en plastique arrache des électrons à la laine, elle possède donc un excès d'électrons et devient chargée négativement."
+    },
+    {
+      "question": "Quelle particule est responsable de l'électrisation par frottement ?",
+      "options": [
+        "Le proton",
+        "Le neutron",
+        "L'électron",
+        "Le noyau"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seuls les électrons périphériques, mobiles, peuvent être arrachés ou ajoutés lors du frottement."
+    },
+    {
+      "question": "Quel est le sens conventionnel du courant électrique dans un circuit ?",
+      "options": [
+        "De la borne (-) vers la borne (+)",
+        "De la borne (+) vers la borne (-)",
+        "Du milieu vers l'extérieur",
+        "Aléatoire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par convention historique, le courant circule de la borne positive vers la borne négative à l'extérieur du générateur."
+    },
+    {
+      "question": "Quel est le sens réel du déplacement des électrons libres dans un métal ?",
+      "options": [
+        "De la borne (+) vers la borne (-)",
+        "De la borne (-) vers la borne (+)",
+        "Dans le sens des aiguilles d'une montre uniquement",
+        "Ils ne se déplacent pas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative, se déplaçant ainsi de (-) vers (+)."
+    },
+    {
+      "question": "Quelle est l'unité de la quantité d'électricité Q ?",
+      "options": [
+        "L'ampère (A)",
+        "Le volt (V)",
+        "Le coulomb (C)",
+        "Le joule (J)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La quantité d'électricité (ou charge) se mesure en coulombs (C)."
+    },
+    {
+      "question": "Que stipule la loi des nœuds ?",
+      "options": [
+        "La somme des tensions dans une maille est nulle.",
+        "La somme des intensités des courants arrivant à un nœud est égale à la somme des intensités qui en repartent.",
+        "L'intensité est la même en tout point d'un circuit en série.",
+        "La tension est la même dans toutes les branches."
+      ],
+      "correctIndex": 1,
+      "explanation": "La loi des nœuds exprime la conservation de la charge : ce qui arrive à un nœud doit obligatoirement en repartir."
+    },
+    {
+      "question": "Si un courant de 2 A traverse un dipôle pendant 10 secondes, quelle est la quantité d'électricité transportée ?",
+      "options": [
+        "5 C",
+        "12 C",
+        "20 C",
+        "200 C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Q = I * t = 2 A * 10 s = 20 C."
+    }
+  ],
+  "fiche_memo": [
+    "L'électrisation par frottement résulte d'un transfert d'électrons entre deux corps.",
+    "Il existe deux espèces d'électricité : positive (+) et négative (-).",
+    "Le sens conventionnel du courant va de (+) vers (-), tandis que le sens réel des électrons va de (-) vers (+).",
+    "La quantité d'électricité se calcule par la formule Q = I * t (Q en coulombs, I en ampères, t en secondes).",
+    "La charge élémentaire de l'électron vaut e = 1,6 * 10^-19 C.",
+    "Loi des nœuds : somme des courants entrants = somme des courants sortants.",
+    "Loi des mailles (additivité des tensions) : U_gen = U_1 + U_2 + ..."
+  ],
+  "lexique": [
+    {
+      "terme": "Électrisation",
+      "definition": "Phénomène par lequel un corps acquiert une charge électrique par gain ou perte d'électrons."
+    },
+    {
+      "terme": "Électron libre",
+      "definition": "Électron de la couche externe d'un atome métallique qui peut se déplacer librement dans le réseau cristallin."
+    },
+    {
+      "terme": "Sens conventionnel",
+      "definition": "Sens du courant choisi arbitrairement de la borne positive vers la borne négative."
+    },
+    {
+      "terme": "Quantité d'électricité",
+      "definition": "Mesure de la charge électrique transportée par un courant, exprimée en coulombs (C)."
+    },
+    {
+      "terme": "Nœud",
+      "definition": "Point d'un circuit électrique où sont connectés au moins trois fils conducteurs."
+    },
+    {
+      "terme": "Maille",
+      "definition": "Chemin fermé constitué d'une succession de branches dans un circuit électrique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Physique — Électricité",
+  "resume_court": "Étude de l'électrisation par frottement, de la nature microscopique du courant électrique dans les métaux (déplacement d'électrons), du calcul de la charge Q = I * t, ainsi que des lois des nœuds et des mailles."
+}

@@ -1,0 +1,259 @@
+{
+  "id": "3eme-pc-07-energie-rendement",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "P7. Énergie et rendement",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Calculer une énergie électrique E = P * t en joules et en wattheures ou kilowattheures",
+    "Comprendre le fonctionnement et les applications de l'effet Joule dans le contexte domestique",
+    "Calculer le rendement énergétique d'un appareil ou d'un système de conversion d'énergie"
+  ],
+  "prerequis": [
+    "Notion de puissance électrique P = U * I",
+    "Unités légales du Système International (Joule, Watt, Seconde)",
+    "Loi d'ohm et résistances électriques"
+  ],
+  "sections": [
+    {
+      "titre": "1. Puissance et énergie électrique",
+      "explication_complete": [
+        "L'énergie électrique consommée par un appareil dépend à la fois de sa puissance nominale et de la durée pendant laquelle il fonctionne. La puissance électrique $P$ représente la vitesse à laquelle l'énergie est consommée ou transférée.",
+        "Pour exprimer l'énergie électrique $E$ reçue ou fournie par un appareil de puissance $P$ pendant un intervalle de temps $t$, on utilise la relation fondamentale : $E = P \\times t$. Si la puissance est exprimée en watts ($W$) et le temps en secondes ($s$), l'énergie est obtenue en joules ($J$).",
+        "Dans la vie quotidienne, notamment pour la facturation de l'électricité par la Senelec, l'utilisation du joule est peu pratique en raison de sa trop petite valeur. On utilise alors le kilowattheure ($kWh$), qui correspond à l'énergie consommée par un appareil d'une puissance de $1\\,kW$ fonctionnant pendant $1\\,heure$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de l'énergie électrique",
+          "contenu": "L'énergie électrique $E$ consommée par un appareil s'écrit : $E = P \\times t = U \\times I \\times t$. Avec $E$ en joules ($J$), $P$ en watts ($W$), $U$ en volts ($V$), $I$ en ampères ($A$) et $t$ en secondes ($s$). Si $P$ est en kilowatts ($kW$) et $t$ en heures ($h$), $E$ est en kilowattheures ($kWh$)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Conversion entre Joules et kilowattheures",
+          "contenu": "Pour convertir des kilowattheures en joules, on se rappelle que $1\\,kWh = 1000\\,W \\times 3600\\,s = 3\\,600\\,000\\,J = 3,6 \\times 10^6\\,J$. Inversement, pour passer des joules aux kilowattheures, on divise par $3\\,600\\,000$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la consommation d'un climatiseur à Dakar",
+          "contenu": "Un climatiseur de puissance $P = 1500\\,W$ fonctionne pendant $4\\,h$ par jour dans une maison à Ouakam. 1) Calculer l'énergie consommée en wattheures ($Wh$). 2) Calculer cette même énergie en joules ($J$).",
+          "conclusion": "1) $E = P \\times t = 1500\\,W \\times 4\\,h = 6000\\,Wh = 6\\,kWh$. 2) $E = 6000\\,Wh \\times 3600\\,s = 21\\,600\\,000\\,J = 2,16 \\times 10^7\\,J$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Attention aux unités de temps",
+          "contenu": "Ne jamais multiplier directement des watts par des heures pour obtenir des joules. Les watts doivent impérativement être multipliés par des secondes, ou les kilowatts par des heures."
+        }
+      ],
+      "formules": [
+        "E = P \\times t",
+        "E = U \\times I \\times t",
+        "1\\,kWh = 3,6 \\times 10^6\\,J"
+      ]
+    },
+    {
+      "titre": "2. Effet Joule et énergie thermique",
+      "explication_complete": [
+        "Lorsqu'un courant électrique traverse un conducteur ohmique de résistance $R$, une partie de l'énergie électrique est intégralement convertie en énergie thermique (chaleur). Ce phénomène physique universel est appelé l'effet Joule.",
+        "L'énergie thermique dégagée par effet Joule s'exprime par la relation : $E_j = R \\times I^2 \\times t$. Cette conversion peut être souhaitée (dans le cas des radiateurs, fers à repasser, bouilloires électriques) ou redoutée (pertes d'énergie dans les lignes à haute tension de transport de l'électricité)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi de Joule",
+          "contenu": "L'énergie thermique $E_j$ dissipée par effet Joule dans un conducteur de résistance $R$ parcouru par un courant d'intensité $I$ pendant une durée $t$ est : $E_j = R \\times I^2 \\times t$, exprimée en joules ($J$)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Effets indésirables",
+          "contenu": "Dans les transformateurs et les câbles de transport d'énergie, l'effet Joule provoque un échauffement excessif qui peut détériorer les isolants et constitue une perte d'énergie financière et technique."
+        }
+      ],
+      "formules": [
+        "E_j = R \\times I^2 \\times t"
+      ]
+    },
+    {
+      "titre": "3. Rendement d’une conversion énergétique",
+      "explication_complete": [
+        "Aucun système de conversion d'énergie n'est parfait. Lorsqu'un appareil reçoit une énergie totale $E_{\\text{reçue}}$ (ou énergie absorbée), il la restitue partiellement sous forme d'énergie utile $E_{\\text{utile}}$, le reste étant généralement dissipé sous forme d'énergie thermique par frottement ou par effet Joule ($E_{\\text{perdue}}$).",
+        "Le rendement énergétique, noté $\\eta$ (lettre grecque êta), est le rapport entre l'énergie utile et l'énergie reçue. Étant un rapport de deux grandeurs de même nature, il s'exprime sans unité ou en pourcentage (%) et est toujours inférieur à $1$ (ou $100\\%$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule du rendement énergétique",
+          "contenu": "Le rendement $\\eta$ est défini par la relation : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{P_{\\text{utile}}}{P_{\\text{reçue}}}$. Sa valeur est comprise entre $0$ et $1$ (ou entre $0\\%$ et $100\\%$)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du rendement d'un chauffe-eau électrique",
+          "contenu": "Un chauffe-eau électrique à Saint-Louis reçoit une énergie électrique de $5\\,kWh$ de la part du réseau. Il restitue effectivement $4\\,kWh$ sous forme d'énergie thermique pour chauffer l'eau. Déterminer son rendement énergétique.",
+          "conclusion": "$\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{4\\,kWh}{5\\,kWh} = 0,8$. Le rendement est de $80\\%$."
+        }
+      ],
+      "formules": [
+        "\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Facturation Senelec d'un foyer à Thiès",
+      "enonce": "Dans une maison à Thiès, on utilise chaque jour un réfrigérateur de puissance moyenne $200\\,W$ (fonctionnement continu $24h/24$) et un fer à repasser de $1200\\,W$ pendant $30\\,min$. Calculer l'énergie totale consommée par ces deux appareils en kilowattheures sur un mois de $30$ jours.",
+      "corrige_etapes": [
+        "1. Calculer l'énergie journalière du réfrigérateur : $E_1 = P_1 \\times t_1 = 0,2\\,kW \\times 24\\,h = 4,8\\,kWh$.",
+        "2. Calculer l'énergie journalière du fer à repasser : $E_2 = P_2 \\times t_2 = 1,2\\,kW \\times 0,5\\,h = 0,6\\,kWh$.",
+        "3. Calculer l'énergie journalière totale : $E_{\\text{jour}} = 4,8 + 0,6 = 5,4\\,kWh$.",
+        "4. Calculer l'énergie mensuelle pour $30$ jours : $E_{\\text{mois}} = 5,4 \\times 30 = 162\\,kWh$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dissipation thermique dans un radiateur",
+      "enonce": "Un radiateur électrique de résistance $R = 50\\,\\Omega$ est traversé par un courant d'intensité $I = 4\\,A$ pendant une durée de $2\\,h$. Calculer l'énergie thermique dissipée par effet Joule en joules, puis en kilowattheures.",
+      "corrige_etapes": [
+        "1. Convertir le temps en secondes : $t = 2 \\times 3600 = 7200\\,s$.",
+        "2. Appliquer la formule de l'effet Joule : $E_j = R \\times I^2 \\times t = 50 \\times (4)^2 \\times 7200$.",
+        "3. Calculer la valeur en joules : $E_j = 50 \\times 16 \\times 7200 = 5\\,760\\,000\\,J$.",
+        "4. Convertir en kilowattheures : $E_j = \\frac{5\\,760\\,000}{3\\,600\\,000} = 1,6\\,kWh$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Rendement d'un moteur électrique de pompe",
+      "enonce": "Une pompe à eau électrique installée dans un champ maraîcher à Mboro est alimentée sous une tension de $220\\,V$ et est parcourue par un courant de $5\\,A$. Pendant $1\\,h$ de fonctionnement, elle fournit une énergie mécanique utile de $2,5 \\times 10^6\\,J$. 1) Calculer l'énergie électrique reçue par la pompe en joules. 2) Déterminer le rendement énergétique de cette pompe.",
+      "corrige_etapes": [
+        "1. Calculer la puissance électrique reçue : $P = U \\times I = 220 \\times 5 = 1100\\,W$.",
+        "2. Calculer l'énergie électrique reçue pendant $1\\,h$ ($3600\\,s$) : $E_{\\text{reçue}} = 1100 \\times 3600 = 3\\,960\\,000\\,J$.",
+        "3. Appliquer la formule du rendement : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{2,5 \\times 10^6}{3,960\\,000}$.",
+        "4. Calculer le résultat final : $\\eta \\approx 0,6313$ soit environ $63,1\\%$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma fonctionnel du moteur de pompe montrant l'énergie électrique reçue, l'énergie utile sur l'arbre et les pertes thermiques."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse BFEM : Facture et pertes",
+      "enonce": "Un atelier de menuiserie à Dakar utilise une machine à bois de puissance $3\\,kW$ durant $2\\,h$ chaque jour ouvrable ($20$ jours par mois). La Senelec facture le kilowattheure à $100\\,FCFA$. 1) Quelle est l'énergie mensuelle consommée par cette machine en $kWh$ ? 2) Calculer le montant de la facture correspondante hors taxes. 3) En réalité, en raison des frottements mécaniques, le rendement de la machine est de $75\\%$. Quelle est l'énergie utile réellement convertie par la machine en un mois ?",
+      "corrige_etapes": [
+        "1. Calculer l'énergie mensuelle : $E = P \\times t = 3\\,kW \\times (2\\,h \\times 20) = 3 \\times 40 = 120\\,kWh$.",
+        "2. Calculer le montant de la facture : $\\text{Montant} = 120\\,kWh \\times 100\\,FCFA/kWh = 12\\,000\\,FCFA$.",
+        "3. Calculer l'énergie utile à partir du rendement : $E_{\\text{utile}} = \\eta \\times E_{\\text{reçue}} = 0,75 \\times 120\\,kWh = 90\\,kWh$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale de l'énergie dans le Système International ?",
+      "options": [
+        "Le Watt (W)",
+        "Le Joule (J)",
+        "Le Kilowattheure (kWh)",
+        "Le Volt (V)"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité légale internationale de l'énergie est le Joule (J)."
+    },
+    {
+      "question": "À combien de joules équivaut un kilowattheure (1 kWh) ?",
+      "options": [
+        "3 600 J",
+        "1 000 J",
+        "3 600 000 J",
+        "60 000 J"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 kWh = 1000 W * 3600 s = 3 600 000 J = 3,6 * 10^6 J."
+    },
+    {
+      "question": "L'expression mathématique de l'effet Joule dans un conducteur de résistance R est :",
+      "options": [
+        "E = R * I * t",
+        "E = R * I^2 * t",
+        "E = U^2 / R",
+        "E = P / t"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'énergie thermique dissipée par effet Joule est donnée par la relation E = R * I^2 * t."
+    },
+    {
+      "question": "Le rendement énergétique d'un système réel peut-il être supérieur à 1 (ou 100 %) ?",
+      "options": [
+        "Oui, si l'appareil est très performant",
+        "Oui, en l'absence de frottements",
+        "Non, l'énergie utile est toujours inférieure à l'énergie reçue",
+        "Cela dépend de la tension du secteur"
+      ],
+      "correctIndex": 2,
+      "explanation": "En raison des pertes inévitables (chaleur, frottements), l'énergie utile est toujours inférieure à l'énergie reçue, donc le rendement est toujours inférieur à 1."
+    },
+    {
+      "question": "Un appareil de 2 kW fonctionne pendant 3 heures. Quelle est l'énergie consommée ?",
+      "options": [
+        "6 kWh",
+        "0,66 kWh",
+        "6000 Wh",
+        "Les réponses A et C sont correctes"
+      ],
+      "correctIndex": 3,
+      "explanation": "E = 2 kW * 3 h = 6 kWh. Sachant que 1 kWh = 1000 Wh, 6 kWh = 6000 Wh. Les réponses A et C sont donc toutes les deux exactes."
+    },
+    {
+      "question": "Si l'énergie reçue par un moteur est de 500 J et son énergie utile de 400 J, quel est son rendement ?",
+      "options": [
+        "0,8",
+        "1,25",
+        "0,2",
+        "80 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rendement est η = 400 / 500 = 0,8 (soit 80 %)."
+    }
+  ],
+  "fiche_memo": [
+    "L'énergie électrique se calcule par la formule E = P * t ou E = U * I * t.",
+    "1 kWh correspond à l'énergie consommée par un appareil de 1 kW pendant 1 heure.",
+    "La conversion standard est : 1 kWh = 3,6 * 10^6 J.",
+    "L'effet Joule correspond à la conversion de l'énergie électrique en énergie thermique : E_j = R * I^2 * t.",
+    "Le rendement énergétique η est le rapport sans unité entre l'énergie utile et l'énergie reçue : η = E_utile / E_reçue.",
+    "Le rendement est toujours strictement inférieur à 1 (ou 100 %) dans les systèmes réels."
+  ],
+  "lexique": [
+    {
+      "terme": "Énergie électrique",
+      "definition": "Énergie fournie par un courant électrique ou consommée par un appareil électrique."
+    },
+    {
+      "terme": "Effet Joule",
+      "definition": "Phénomène d'échauffement d'un conducteur ohmique traversé par un courant électrique."
+    },
+    {
+      "terme": "Rendement énergétique",
+      "definition": "Rapport entre l'énergie utile restituée par un système et l'énergie totale qui lui est fournie."
+    },
+    {
+      "terme": "Kilowattheure (kWh)",
+      "definition": "Unité pratique d'énergie électrique équivalente à un kilowatt de puissance pendant une heure."
+    },
+    {
+      "terme": "Puissance nominale",
+      "definition": "Puissance électrique indiquée par le fabricant sur un appareil lorsqu'il fonctionne dans des conditions normales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Physique — Énergie",
+  "resume_court": "Étude quantitative de l'énergie électrique (E = P * t, conversion J et kWh), de l'effet Joule et du calcul du rendement énergétique des systèmes."
+}

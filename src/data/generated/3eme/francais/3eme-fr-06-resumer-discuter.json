@@ -1,0 +1,248 @@
+{
+  "id": "3eme-fr-06-resumer-discuter",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "francais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Résumer et discuter un texte argumentatif",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Repérer la thèse et les étapes logiques d’un texte argumentatif.",
+    "Résumer fidèlement sans recopier ni commenter, en respectant la limite de mots.",
+    "Discuter la thèse de l’auteur de façon nuancée à l'aide d'arguments et d'exemples."
+  ],
+  "prerequis": [
+    "Identifier les types de textes (narratif, descriptif, argumentatif).",
+    "Reconnaître les connecteurs logiques et leur valeur.",
+    "Maîtriser les temps et les modes de la conjugaison française."
+  ],
+  "sections": [
+    {
+      "titre": "1. Les regles d'or du resume",
+      "explication_complete": [
+        "Le résumé de texte argumentatif est un exercice de synthèse rigoureux qui consiste à condenser un texte en respectant un volume imposé (généralement le quart ou le tiers du texte initial). L'objectif fondamental est de restituer la pensée de l'auteur sans trahir son propos initial.",
+        "La première règle absolue est l'objectivité et la fidélité. Le rédacteur du résumé endosse la voix de l'auteur : il ne doit en aucun cas manifester son accord ou son désaccord, ni introduire des jugements de valeur ou des connaissances personnelles. Les pronoms personnels de la première personne (je, nous) doivent être strictement proscrits au profit de la troisième personne ou de formulations impersonnelles.",
+        "La deuxième règle concerne la technique de la reformulation. Le résumé n'est pas une simple juxtaposition de citations prélevées çà et là dans le texte d'origine. Il exige un travail de réécriture en propres termes, ce qui prouve la bonne compréhension du message. Cependant, les termes clés et les notions fondamentales de l'argumentation peuvent être conservés s'ils ne peuvent être remplacés sans perte de sens."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les impératifs du résumé",
+          "contenu": "Fidélité absolue à la pensée de l'auteur, absence totale de commentaire personnel, respect strict de la longueur demandée et interdiction formelle du plagiat par collage de phrases."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de la paraphrase excessive",
+          "contenu": "Résumer ne consiste pas à changer chaque mot par un synonyme en conservant la même structure syntaxique. Il s'agit d'extraire l'ossature logique et de la réexprimer de manière condensée et fluide."
+        }
+      ],
+      "formules": [
+        "Longueur du résumé = Longueur du texte initial / 4 (ou / 3) à plus ou moins 10% près."
+      ]
+    },
+    {
+      "titre": "2. Methode pas a pas",
+      "explication_complete": [
+        "La réussite d'un résumé repose sur une méthode rigoureuse en plusieurs étapes successives. Sauter une étape conduit inévitablement à un contresens ou à un hors-sujet.",
+        "Première étape : La lecture analytique et le repérage de la structure. Il faut lire le texte plusieurs fois en identifiant la thèse défendue par l'auteur, les arguments qu'il avance pour l'étayer, ainsi que les exemples et les illustrations. Il est conseillé de souligner les connecteurs logiques qui marquent les articulations du texte (cependant, par conséquent, en effet).",
+        "Deuxième étape : La rédaction du plan logique et l'élimination du superflu. Dans cette phase, le candidat écarte les exemples trop détaillés, les citations superflues, les redondances et les figures de style purement ornementales. Seule l'ossature argumentative est conservée.",
+        "Troisième étape : La rédaction proprement dite et le comptage des mots. Le résumé doit être un texte unique, cohérent, sans tirets ni énumérations, relié par des connecteurs logiques adaptés. Le respect du volume exigé est sanctionné par les examinateurs."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les 4 étapes du résumé parfait",
+          "contenu": "1. Lecture active et repérage de la thèse. 2. Établissement du plan des arguments majeurs. 3. Rédaction du brouillon en reformulant. 4. Comptage des mots et vérification de la fidélité."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Traitement d'un argument illustré",
+          "contenu": "Texte initial : « La lecture est indispensable car elle élargit l'esprit, comme le prouve le cas de Fatou qui a réussi son concours après avoir lu de nombreux romans sénégalais. » Reformulation dans le résumé : « La lecture développe l'esprit critique. » (L'exemple personnel sur Fatou est éliminé et l'argument est synthétisé)."
+        }
+      ],
+      "formules": [
+        "Décompte final = Nombre exact de mots du résumé consigné à la fin de la copie."
+      ]
+    },
+    {
+      "titre": "3. Discuter une these",
+      "explication_complete": [
+        "La discussion critique est la seconde partie de l'épreuve d'expression écrite liée au texte argumentatif. Contrairement au résumé qui exige la neutralité absolue, la discussion invite le candidat à prendre position, à analyser la pertinence de la thèse de l'auteur et à proposer un point de vue personnel argumenté.",
+        "La discussion s'articule traditionnellement autour du plan dialectique ou analytique, bien que d'autres approches soient possibles. Elle comprend trois mouvements essentiels : l'explication et la validation partielle (thèse), la nuance ou l'opposition (antithèse), et le dépassement ou la synthèse personnelle.",
+        "Dans la première phase (thèse), le candidat montre qu'il a compris la position de l'auteur et en reconnaît la pertinence ou la part de vérité en s'appuyant sur des arguments valables. Dans la deuxième phase (antithèse), il apporte des limites, des contre-exemples ou un point de vue divergent qui nuancent la position initiale. Enfin, la synthèse permet de proposer une ouverture ou un équilibre supérieur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'exigence de l'argumentation nuancée",
+          "contenu": "Une discussion de qualité ne consiste jamais à dire simplement « je suis d'accord » ou « je ne suis pas d'accord ». Chaque prise de position doit être justifiée par des arguments précis et illustrée par des exemples tirés de la vie quotidienne, de l'actualité ou de la culture générale."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège de la contradiction stérile",
+          "contenu": "Évitez la caricature de la pensée de l'auteur. Discuter ne signifie pas injurier ou rejeter en bloc, mais examiner les limites d'un raisonnement avec objectivité et rigueur intellectuelle."
+        }
+      ],
+      "formules": [
+        "Structure de la discussion : Thèse admise + Antithèse nuancée + Synthèse ou ouverture."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérage de la thèse et des connecteurs",
+      "enonce": "Soit un extrait de texte argumentatif traitant de l'importance du civisme dans les transports en commun à Dakar : « Le respect des règles dans les bus urbains est une nécessité absolue. En effet, la civilité garantit la sécurité de tous les passagers. De surcroît, elle favorise la cohésion sociale. Par conséquent, chaque citoyen doit faire preuve de discipline. » Identifiez la thèse de l'auteur et relevez les connecteurs logiques en précisant leur rôle.",
+      "corrige_etapes": [
+        "Étape 1 : Lecture attentive du texte pour isoler l'idée principale défendue.",
+        "Étape 2 : Identification de la thèse : « Le respect des règles dans les bus urbains est une nécessité absolue » (ou « chaque citoyen doit faire preuve de discipline »).",
+        "Étape 3 : Repérage des connecteurs logiques : 'En effet' (introduit l'argument de la sécurité), 'De surcroît' (introduit l'argument de la cohésion sociale), 'Par conséquent' (introduit la conclusion logique)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Élimination des détails superflus",
+      "enonce": "Parmi les propositions suivantes extraites d'un passage sur l'exode rural, indiquez celles qui relèvent du superflu et doivent être éliminées dans le résumé : a) L'exode rural vide les campagnes. b) Mon oncle Moussa a quitté son village de Casamance en 2015 avec une valise en cuir pour s'installer à Pikine. c) Ce phénomène provoque la désertification agricole et la surpopulation urbaine.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la nature des informations de chaque proposition.",
+        "Étape 2 : Identifier la phrase b comme un exemple personnel et anecdotique trop précis.",
+        "Étape 3 : Conclure que la proposition b doit être supprimée dans le résumé, tandis que les propositions a et c, qui constituent l'argumentation générale, doivent être conservées et reformulées."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Exercice complet de résumé",
+      "enonce": "Résumez un texte argumentatif de 300 mots portant sur l'impact des technologies modernes sur la jeunesse sénégalaise en respectant le quart du texte (environ 75 mots). Votre résumé devra être neutre et rédigé sans aucune citation textuelle longue.",
+      "corrige_etapes": [
+        "Étape 1 : Lecture et découpage du texte en trois parties logiques (constat de l'utilisation massive des réseaux sociaux, effets positifs sur la communication, risques de dépendance et de perte de repères culturels).",
+        "Étape 2 : Rédaction de la synthèse au brouillon en un seul paragraphe en utilisant des connecteurs de liaison (D'une part, en outre, toutefois).",
+        "Étape 3 : Comptage rigoureux des mots pour s'assurer de la conformité avec la consigne des 75 mots (+ ou - 10%)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Résumé et Discussion",
+      "enonce": "Dans le cadre d'un sujet d'examen du BFEM, un auteur soutient que l'enseignement des langues nationales (wolof, pulaar, seereer, etc.) est le seul véritable garant d'un développement endogène au Sénégal. 1. Résumez ce texte de 400 mots au quart de sa longueur (100 mots). 2. Discutez cette affirmation en montrant d'une part l'importance de ces langues pour l'ancrage culturel, et d'autre part la nécessité d'ouvrir l'économie sénégalaise aux langues internationales.",
+      "corrige_etapes": [
+        "Étape 1 : Pour le résumé, extraire la thèse (rôle primordial des langues nationales), les arguments (transmission des valeurs, accessibilité du savoir) et rédiger en 100 mots maximum sans avis personnel.",
+        "Étape 2 : Pour la discussion, structurer la réflexion en deux parties : reconnaître l'apport des langues nationales dans l'éducation de base et l'affirmation de l'identité culturelle (thèse).",
+        "Étape 3 : Nuancer en soulignant que les langues internationales (comme le français ou l'anglais) demeurent indispensables pour les échanges scientifiques, technologiques et le commerce mondial (antithèse/synthèse)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principe fondamental du résumé de texte argumentatif ?",
+      "options": [
+        "Donner son avis personnel sur le sujet",
+        "Recopier les phrases les plus importantes du texte",
+        "Restituer fidèlement la pensée de l'auteur sans commentaire",
+        "Allonger le texte initial avec des exemples personnels"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le résumé exige une objectivité totale et l'interdiction de tout jugement ou commentaire personnel."
+    },
+    {
+      "question": "Quelle est la longueur généralement exigée pour un résumé au BFEM ?",
+      "options": [
+        "La moitié ou le tiers du texte initial",
+        "Le quart ou le tiers du texte initial",
+        "Le double du texte initial",
+        "Exactement 500 mots"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les consignes officielles demandent le plus souvent le quart ou le tiers du texte initial, avec une marge de tolérance."
+    },
+    {
+      "question": "Peut-on utiliser la première personne (je, nous) dans un résumé ?",
+      "options": [
+        "Oui, pour montrer qu'on a compris",
+        "Non, le résumé doit être rédigé à la troisième personne ou de manière impersonnelle",
+        "Oui, si l'auteur du texte l'utilise",
+        "Seulement dans l'introduction du résumé"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'utilisation de la première personne brise la neutralité et trahit le point de vue du rédacteur au lieu de restituer celui de l'auteur."
+    },
+    {
+      "question": "Que doit-on éliminer en priorité lors de la préparation d'un résumé ?",
+      "options": [
+        "Les connecteurs logiques",
+        "Les idées principales",
+        "Les exemples détaillés et les illustrations secondaires",
+        "La thèse de l'auteur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les exemples et les illustrations ne servent qu'à appuyer les arguments ; ils sont donc éliminés ou synthétisés dans le résumé."
+    },
+    {
+      "question": "Quelle est la structure classique d'une discussion critique ?",
+      "options": [
+        "Résumé, conclusion, introduction",
+        "Thèse, antithèse, synthèse",
+        "Introduction, poème, bibliographie",
+        "Question, réponse, énigme"
+      ],
+      "correctIndex": 1,
+      "explanation": "La discussion s'appuie sur un plan dialectique qui examine le pour (thèse), le contre (antithèse) et propose un dépassement (synthèse)."
+    },
+    {
+      "question": "Quel élément permet de repérer les articulations logiques d'un texte ?",
+      "options": [
+        "Les majuscules",
+        "Les connecteurs logiques",
+        "La ponctuation finale",
+        "Le nombre de paragraphes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les connecteurs logiques (cependant, donc, en effet) structurent la pensée et guident l'analyse du texte."
+    }
+  ],
+  "fiche_memo": [
+    "Le résumé restitue fidèlement la pensée de l'auteur sans aucun jugement personnel.",
+    "La longueur du résumé doit respecter strictement les normes fixées (généralement le quart ou le tiers).",
+    "L'utilisation de la première personne (je, mon, nous) est strictement interdite dans le résumé.",
+    "Le résumé se présente sous la forme d'un texte unique et cohérent, sans tirets ni listes.",
+    "La discussion critique exige un point de vue nuancé articulant une thèse, une antithèse et une synthèse.",
+    "Les exemples du texte d'origine doivent être résumés ou supprimés, pas recopiés intégralement."
+  ],
+  "lexique": [
+    {
+      "terme": "Thèse",
+      "definition": "Idée principale ou point de vue défendu par l'auteur dans un texte argumentatif."
+    },
+    {
+      "terme": "Antithèse",
+      "definition": "Thèse opposée ou nuancée présentée pour discuter ou relativiser la position initiale."
+    },
+    {
+      "terme": "Synthèse",
+      "definition": "Étape finale de la discussion qui propose un dépassement ou un équilibre entre les points de vue."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Action de répéter un texte en modifiant peu les mots ; elle est à éviter au profit d'une véritable reformulation."
+    },
+    {
+      "terme": "Connecteur logique",
+      "definition": "Mot ou expression qui marque les relations logiques (cause, opposition, conséquence) entre les idées."
+    },
+    {
+      "terme": "Objectivité",
+      "definition": "Qualité consistant à rapporter les faits ou les idées sans y mêler ses sentiments personnels."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Expression écrite",
+  "resume_court": "Étude approfondie de la technique du résumé de texte argumentatif (fidélité, objectivité, respect du volume) et de la discussion critique (thèse, antithèse, synthèse) conforme au programme du BFEM."
+}

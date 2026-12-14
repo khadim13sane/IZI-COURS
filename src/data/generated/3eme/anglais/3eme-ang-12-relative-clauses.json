@@ -1,0 +1,250 @@
+{
+  "id": "3eme-ang-12-relative-clauses",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Les relatives déterminatives (Relative Clauses)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Choisir le pronom relatif adapte a l'antecedent qu'il s'agisse d'une personne, d'une chose, de la possession, du lieu ou du temps",
+    "Savoir identifier les cas ou l'on peut omettre le pronom relatif lorsqu'il joue le role de complement d'objet",
+    "Distinguer rigoureusement les relatives determinatives sans virgule des relatives explicatives avec virgules"
+  ],
+  "prerequis": [
+    "Maitrise des pronoms sujets et objets en anglais (who, whom, which, etc.)",
+    "Notion d'antecedent dans une proposition principale",
+    "Connaissance de base de la structure d'une phrase complexe en anglais"
+  ],
+  "sections": [
+    {
+      "titre": "1. Choisir le bon pronom relatif",
+      "explication_complete": [
+        "En grammaire anglaise, une proposition relative (relative clause) est une proposition subordonnee introduite par un pronom relatif. Elle permet de qualifier, de decrire ou de preciser un nom precedent appele l'antecedent sans avoir a repeter ce dernier dans une nouvelle phrase simple.",
+        "Le choix du pronom relatif depend directement de la nature de l'antecedent et de la fonction grammaticale du pronom dans la proposition subordonnee (sujet ou complement). Pour designer une personne en position de sujet ou d'objet, on utilise generalement 'who' bien que 'whom' soit parfois requis apres une preposition dans un registre soutenue. Pour une chose ou un animal, le pronom par excellence est 'which'.",
+        "Lorsque la possession doit etre exprimee, le pronom relatif 'whose' s'impose independamment du fait que l'antecedent soit anime ou inanime. Enfin, pour situer l'action dans l'espace ou dans le temps, on emploie respectivement 'where' et 'when', evitant ainsi les lourdeurs de tournures prepositionnelles complexes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Tableau de selection des pronoms relatifs",
+          "contenu": "Antecedent personne (Sujet/Objet) -> who / that. Antecedent chose ou animal -> which / that. Possession (anime ou inanime) -> whose. Lieu -> where. Temps -> when."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Choix du pronom approprie",
+          "contenu": "Phrase initiale 1 : The student won the prize. He studies at the high school in Dakar. -> Phrase combinee : The student who / that studies at the high school in Dakar won the prize. Phrase initiale 2 : This is the house. I was born in this house. -> Phrase combinee : This is the house where I was born.",
+          "conclusion": "L'identification prealable de l'antecedent garantit un choix infaillible du pronom relatif."
+        }
+      ],
+      "formules": [
+        "Antecedent (Personne) + WHO / THAT + Verbe",
+        "Antecedent (Chose) + WHICH / THAT + Verbe",
+        "Nom + WHOSE + Nom possede + Verbe"
+      ]
+    },
+    {
+      "titre": "2. Omission du pronom relatif",
+      "explication_complete": [
+        "L'une des specificites les plus importantes de la syntaxe anglaise concerne l'effacement ou l'omission du pronom relatif. Cette regle s'applique de maniere stricte selon la fonction syntaxique du pronom au sein de la proposition subordonnee.",
+        "Lorsque le pronom relatif remplit la fonction de complement d'objet (object pronoun) du verbe de la subordonnee, il peut etre tout bonnement supprime sans alteration du sens. En revanche, si le pronom relatif est sujet (subject pronoun) du verbe qui suit immediatement, son omission est strictement proscrite sous peine de produire une phrase agrammaticale.",
+        "Cette distinction exige une analyse minutieuse de la structure interne de la proposition relative : si le pronom est immediatement suivi d'un sujet (nom ou pronom personnel), alors il est complement d'objet et omissible."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Regle d'omission du pronom relatif objet",
+          "contenu": "Un pronom relatif (who, which, that) peut etre omis s'il est suivi d'un sujet. Il ne peut jamais etre omis s'il est suivi d'un verbe."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs frequentes d'omission",
+          "contenu": "Ne jamais omettre 'whose' ou 'where' et 'when', car ils ne jouent pas le role simple de complement d'objet direct."
+        }
+      ],
+      "formules": [
+        "The book [which / that] I bought -> The book I bought (Omission possible)",
+        "The man who lives here -> *The man lives here (Impossible, 'who' est sujet)"
+      ]
+    },
+    {
+      "titre": "3. Relative determinative vs explicative",
+      "explication_complete": [
+        "Il convient de distinguer deux grandes categories de propositions relatives en anglais : les relatives determinatives (defining relative clauses) et les relatives explicatives (non-defining relative clauses).",
+        "La relative determinative apporte une information essentielle a la comprehension de l'antecedent. Sans elle, on ne sait pas exactement de qui ou de quoi l'on parle. Elle ne prend aucune virgule. Le pronom 'that' y est tres frequemment employe a la place de 'who' ou 'which'.",
+        "A l'inverse, la relative explicative fournit une information supplementaire non indispensable. Si on la supprime, la phrase principale conserve son sens complet et precis. Cette relative est obligatoirement encadree par des virgules a l'ecrit, et le pronom 'that' y est totalement interdit."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Test de distinction et ponctuation",
+          "contenu": "1. Retirez la relative. Si la phrase perd son sens precis, c'est une determinative (pas de virgule, 'that' possible). Si la phrase reste claire et complete, c'est une explicative (virgules obligatoires, pas de 'that')."
+        }
+      ],
+      "formules": [
+        "Determinative : The car which broke down yesterday belongs to my uncle.",
+        "Explicative : My car, which broke down yesterday, belongs to my uncle."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choix du pronom relatif de base",
+      "enonce": "Complete les phrases suivantes avec le pronom relatif approprie (who, which, whose, where, when) : 1. The fisherman ........ catches fish in Saint-Louis is my uncle. 2. This is the market ........ women sell fresh mangoes. 3. I remember the day ........ we visited Goree Island. 4. The tablet ........ my father bought me cost 50000 FCFA.",
+      "corrige_etapes": [
+        "1. Analyser l'antecedent 'The fisherman' (personne) et la position de sujet -> reponse : who.",
+        "2. Analyser l'antecedent 'market' (lieu) -> reponse : where.",
+        "3. Analyser l'antecedent 'the day' (temps) -> reponse : when.",
+        "4. Analyser l'antecedent 'The tablet' (chose) et la position d'objet -> reponse : which (ou that)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Omission du pronom relatif",
+      "enonce": "Indique si le pronom relatif dans les phrases suivantes peut etre omis (ecris OUI ou NON) et reecris la phrase sans le pronom le cas echeant : 1. The teacher who teaches us English is very kind. 2. The delicious meal which my mother cooked for lunch wasceeb jën. 3. The boy whose sister won the competition is my friend. 4. The song that the local artist sang was amazing.",
+      "corrige_etapes": [
+        "1. 'who' est suivi du verbe 'teaches' (sujet) -> Omission impossible (NON).",
+        "2. 'which' est suivi du sujet 'my mother' (objet) -> Omission possible (OUI). Phrase : The delicious meal my mother cooked for lunch was ceeb jën.",
+        "3. 'whose' exprime la possession -> Omission impossible (NON).",
+        "4. 'that' est suivi du sujet 'the local artist' (objet) -> Omission possible (OUI). Phrase : The song the local artist sang was amazing."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Fusion de phrases et ponctuation",
+      "enonce": "Combine les paires de phrases en une seule phrase utilisant une proposition relative. Fais attention aux virgules si necessaire : 1. Dakar is the capital city of Senegal. It is located on the Cap-Verde peninsula. 2. My English textbook is very useful. I left it on my desk. 3. Mr. Diop is our school principal. He lives in Thiies.",
+      "corrige_etapes": [
+        "1. Antecedent unique 'Dakar' (lieu propre). Information supplementaire -> relative explicative avec virgules : Dakar, which is located on the Cap-Verde peninsula, is the capital city of Senegal.",
+        "2. Antecedent 'My English textbook' (chose, definit) -> relative determinative : My English textbook which / that I left on my desk is very useful.",
+        "3. Antecedent 'Mr. Diop' (personne propre) -> relative explicative avec virgules : Mr. Diop, who lives in Thiies, is our school principal."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Revision type BFEM - Exercice de grammaire integrale",
+      "enonce": "Rewrite the following sentences correctly according to the instructions in brackets: 1. This is the computer. My brother uses it for his homework. (Join using a relative pronoun without repeating the object). 2. The students passed their exam. They studied hard all the year. (Use 'who'). 3. Correct the mistake in this sentence: 'The man which stole the car was arrested by the police.'",
+      "corrige_etapes": [
+        "1. Identifier l'objet 'it' remplace par 'which' ou 'that' : This is the computer which / that my brother uses for his homework (ou sans pronom : This is the computer my brother uses...).",
+        "2. Placer le pronom 'who' apres l'antecedent 'The students' : The students who studied hard all the year passed their exam.",
+        "3. Reperer l'erreur : l'antecedent 'The man' est une personne, on ne peut donc pas utiliser 'which'. Correction : 'The man who (or that) stole the car was arrested by the police.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel pronom relatif doit-on utiliser pour un antecedent designant une personne ?",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Who' (ou 'that') s'utilise exclusivement pour les personnes en tant que sujet ou objet."
+    },
+    {
+      "question": "Dans quelle phrase le pronom relatif peut-il etre omis ?",
+      "options": [
+        "The girl who won the race is my sister.",
+        "The car which is parked outside is new.",
+        "The dress which I bought yesterday is blue.",
+        "The man whose car was stolen called the police."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans 'The dress which I bought...', 'which' est suivi du sujet 'I'. Il est complement d'objet et peut donc etre omis."
+    },
+    {
+      "question": "Quel pronom relatif exprime la possession ?",
+      "options": [
+        "whom",
+        "whose",
+        "which",
+        "that"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Whose' est le seul pronom relatif possessif en anglais, s'appliquant aux etres animes et inanimes."
+    },
+    {
+      "question": "Quelle est la particularite d'une proposition relative explicative (non-defining) ?",
+      "options": [
+        "Elle n'a pas de pronom relatif.",
+        "Elle est entouree de virgules et n'utilise pas 'that'.",
+        "Elle necessite l'omission du verbe.",
+        "Elle ne peut qualifier que des lieux."
+      ],
+      "correctIndex": 1,
+      "explanation": "Les relatives explicatives fournissent une information non essentielle et s'isolent par des virgules, sans le pronom 'that'."
+    },
+    {
+      "question": "Quel pronom relatif utilise-t-on pour un lieu ?",
+      "options": [
+        "when",
+        "who",
+        "where",
+        "which"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Where' s'emploie pour introduire une relative de lieu."
+    },
+    {
+      "question": "Est-il correct d'ecrire 'The man that I saw yesterday was tall' ?",
+      "options": [
+        "Oui, car 'that' remplace un objet.",
+        "Non, 'that' est interdit avec les personnes.",
+        "Non, il faut obligatoirement 'whose'.",
+        "Oui, mais seulement dans une relative explicative."
+      ],
+      "correctIndex": 0,
+      "explanation": "'That' peut remplacer 'who' ou 'which' dans les relatives determinatives."
+    }
+  ],
+  "fiche_memo": [
+    "Les pronoms relatifs de base sont : who (personne), which (chose), whose (possession), where (lieu), when (temps).",
+    "Le pronom 'that' peut remplacer 'who' ou 'which' uniquement dans les relatives determinatives.",
+    "Un pronom relatif complement d'objet (suivi d'un sujet) peut etre omis.",
+    "Un pronom relatif sujet (suivi d'un verbe) ne peut jamais etre omis.",
+    "Les relatives determinatives definissent l'antecedent et ne comportent aucune virgule.",
+    "Les relatives explicatives ajoutent une information secondaire et sont encadrees par des virgules (interdiction d'utiliser 'that').",
+    "Le pronom 'whose' ne s'omet jamais."
+  ],
+  "lexique": [
+    {
+      "terme": "Relative clause",
+      "definition": "Proposition subordonnee introduite par un pronom relatif qui qualifie un nom precedent."
+    },
+    {
+      "terme": "Antecedent",
+      "definition": "Nom ou groupe nominal situe dans la principale et repris par le pronom relatif."
+    },
+    {
+      "terme": "Defining relative clause",
+      "definition": "Proposition relative determinative indispensable a la comprehension de l'antecedent, sans virgule."
+    },
+    {
+      "terme": "Non-defining relative clause",
+      "definition": "Proposition relative explicative facultative encadree par des virgules."
+    },
+    {
+      "terme": "Omission",
+      "definition": "Suppression facultative du pronom relatif lorsqu'il occupe la fonction de complement d'objet."
+    },
+    {
+      "terme": "Possessive relative",
+      "definition": "Pronom relatif 'whose' exprimant l'appartenance ou la possession."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des pronoms relatifs en anglais, de leur regime d'omission en tant qu'objets et de la distinction fondamentale entre relatives determinatives et explicatives."
+}

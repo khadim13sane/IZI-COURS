@@ -1,0 +1,246 @@
+{
+  "id": "3eme-hist-21-senegal-1944-1962",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 21,
+  "titre_chapitre": "Le Sénégal : vie politique de 1944 à 1962",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Retracer les grandes reformes de l'Union francaise (Brazzaville 1944, Constitution 1946, loi Lamine Gueye)",
+    "Analyser l'essor des partis politiques (SFIO, BDS/UPS)",
+    "Expliquer les etapes decisives vers la souverainete : Loi-cadre Defferre (1956), Communaute (1958), Federation du Mali (1959-1960)",
+    "Comprendre les enjeux de la crise politique de decembre 1962 entre Leopold Sedar Senghor et Mamadou Dia"
+  ],
+  "prerequis": [
+    "La colonisation francaise en Afrique de l'Ouest et l'AOF",
+    "La participation des Senegalais a la Seconde Guerre mondiale"
+  ],
+  "sections": [
+    {
+      "titre": "1. De Brazzaville (1944) a la Loi-cadre (1956)",
+      "explication_complete": [
+        "La periode qui s'ouvre au lendemain de la Seconde Guerre mondiale marque un tournant decisif dans l'histoire politique du Senegal et de l'Afrique occidentale francaise (AOF). La Conference de Brazzaville, tenue en fevrier 1944 sous la presidence de General de Gaulle, bien qu'excluant l'independance, entrouvre la porte a des reformes politiques d'envergure. Elle prefigure la fin de l'indigenat et pose les jalons d'une representation des colonies au sein des assemblees metropolitaines.",
+        "La Constitution de la IVe Republique francaise (1946) cree l'Union francaise. Des figures intellectuelles et politiques senegalaises s'engagent alors dans le jeu parlementaire metropolitain. La loi Lamine Gueye du 7 mai 1946 accorde la citoyennete francaise a tous les ressortissants des territoires d'outre-mer, abolissant ainsi le statut d'indigene. Toutefois, la citoyennete n'efface pas immediatement toutes les inegalites, car le systeme electoral est divise en deux colleges distincts.",
+        "Le paysage politique senegalaise est domine au depart par la SFIO (Section française de l'Internationale ouvriere), representee localement par Lamine Gueye. Cependant, l'emergence de nouvelles aspirations et la volonte d'un ancrage plus profond dans les realites paysannes conduisent a la creation du Bloc democratique senegalais (BDS) en 1948 par Leopold Sedar Senghor et Mamadou Dia. Le BDS reussit a s'implanter durablement dans l'interieur du pays en s'appuyant sur les grands marabouts et le monde rural."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La citoyennete de 1946 et la fin de l'indigenat",
+          "contenu": "La loi Lamine Gueye de mai 1946 conferer la qualite de citoyen a l'ensemble des sujets de l'Empire colonial francais, sans pour autant entrainer l'abrogation immediate des lois d'exception du code de l'indigenat, lesquelles disparaissent definitivement avec la loi du 11 avril 1946."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La strategie d'implantation du BDS",
+          "contenu": "Le BDS (futur UPS) a triomphe de la SFIO grace a une methode d'approche novatrice : au lieu de se limiter aux 'Quatre Communes' (Dakar, Saint-Louis, Rufisque, Goree), le parti de Senghor a tisse des alliances strategiques avec les chefs religieux (mourides, tidjanes) et s'est adresse directement aux paysans producteurs d'arachide."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. De la Communaute a l'independance (1958-1960)",
+      "explication_complete": [
+        "Face aux soubresauts de la guerre d'Algerie et a la crise de la IVe Republique, le general de Gaulle revient au pouvoir en 1958 et propose un nouveau projet constitutionnel : la Communaute franco-africaine. Le referendum du 28 septembre 1958 propose aux territoires d'outre-mer soit l'independance immediate avec une rupture de toute aide, soit l'autonomie au sein de la Communaute. Au Senegal, malgre les appels initiaux de certains mouvements nationalistes radicaux, le 'OUI' l'emporte, fortement soutenu par la coalition dirigeante.",
+        "Dans l'optique de peser sur la scene internationale et de preserver les acquis economiques et administratifs de l'AOF, les leaders politiques senegalais et soudanais (notamment Leopold Sedar Senghor et Modibo Keita) impulsent la creation de la Federation du Mali. Nee officiellement en janvier 1959, cette entite regroupe le Senegal et le Soudan francais (actuel Mali).",
+        "La Federation accede a l'independance le 20 juin 1960. Cependant, des divergences profondes d'ordre ideologique, institutionnel et strategique apparaissent rapidement entre les dirigeants senegalais (Senghor, Dia) et soudanais (Modibo Keita). Ces tensions aboutissent a l'eclatement de la Federation dans la nuit du 19 au 20 aout 1960. Le Senegal proclame alors solennellement son independance nationale le 20 aout 1960, quelques mois apres la celebration de la fete de l'independance du 4 avril qui marquait le transfert des pouvoirs au sein de la Communaute."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "La dualite des dates d'independance",
+          "contenu": "Il ne faut pas confondre le 4 avril (commemoration de la signature des transferts de competence au sein de la Communaute ou fete nationale du Senegal) et le 20 aout 1960 (date de l'eclatement de la Federation du Mali et proclamation effective de l'independance souveraine du Senegal)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La construction de l'Etat et la crise de decembre 1962",
+      "explication_complete": [
+        "Une fois l'independance acquise, le Senegal se dote d'institutions originales. Le regime adopte un systeme bicephale ou Leopold Sedar Senghor assume la fonction de President de la Republique (chef de l'Etat) et Mamadou Dia occupe le poste de President du Conseil (chef du gouvernement). Cette repartition des roles devait consacrer une collaboration efficace entre la vision diplomatique et philosophique de Senghor et la rigueur de gestion economique de Dia.",
+        "Mamadou Dia engage le Senegal dans une politique audacieuse de developpement : le 'socialisme africain' et le plan de developpement centre sur l'homme, l'economie de developpement, la reforme administrative (decentralisation avec les CRAD - Centres regionaux d'assistance pour le developpement) et la 'campagne de de-européanisation' du commerce. Ces reformes heurtent les interets des commerçants traditionnels, de certains milieux d'affaires francais et bousculent l'equilibre fragile de la classe politique.",
+        "Les tensions culminent en decembre 1962. Une motion de censure est deposee a l'Assemblee nationale contre le gouvernement de Mamadou Dia. Pour prevenir ce qu'il considere comme un coup de force parlementaire, Mamadou Dia fait encercler l'Assemblee par la gendarmerie. Cet acte est qualifie de tentative de coup d'etat par ses adversaires politiques. Le 17 decembre 1962, Mamadou Dia et plusieurs de ses ministres (Valdiodio Ndiaye, Ibrahima Sarr, etc.) sont arretes. Deferes devant une Haute Cour de Justice, ils sont condamnes a de lourdes peines de prison. Cette crise entraine l'avenement d'un regime presidentiel fort, consacre par la Constitution de mars 1963."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une crise institutionnelle en dissertation",
+          "contenu": "Pour etudier la crise de decembre 1962, il convient de structurer l'analyse en trois dimensions : les causes structurelles (divergences ideologiques et economiques), l'element declencheur (la motion de censure et le blocage institutionnel) et les consequences politiques (chute de Mamadou Dia et mise en place d'un regime hyper-presidentiel)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les grandes dates de la transition politique",
+      "enonce": "Classez par ordre chronologique les evenements suivants : creation de la Federation du Mali, Conference de Brazzaville, Loi-cadre Defferre, Loi Lamine Gueye, Eclatement de la Federation du Mali.",
+      "corrige_etapes": [
+        "1. Conference de Brazzaville (fevrier 1944)",
+        "2. Loi Lamine Gueye (mai 1946)",
+        "3. Loi-cadre Defferre (juin 1956)",
+        "4. Creation de la Federation du Mali (janvier 1959)",
+        "5. Eclatement de la Federation du Mali (20 aout 1960)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'impact de la loi Lamine Gueye de 1946",
+      "enonce": "Analysez les portees et les limites de la loi Lamine Gueye du 7 mai 1946 pour les populations senegalaises de l'AOF.",
+      "corrige_etapes": [
+        "Definir la loi Lamine Gueye et son contexte d'adoption sous la IVe Republique.",
+        "Mettre en valeur la portee principale : l'octroi de la citoyennete francaise a tous les ressortissants des territoires d'outre-mer et la suppression du statut d'indigene.",
+        "Exposer les limites : persistance de systemes de doubles colleges electoraux et inegalites sociales et economiques malgre l'egalite juridique theorique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : La marche du Senegal vers l'independance (1944-1960)",
+      "enonce": "Redigez une introduction et donnez le plan detaille d'une composition sur la periode allant de la Conference de Brazzaville a la proclamation de l'independance du Senegal en 1960.",
+      "corrige_etapes": [
+        "Introduction : Amener le sujet en evoquant la fin de la Seconde Guerre mondiale et la remise en cause progressive du systeme colonial. Poser la problematique : comment le Senegal est-il passe de la tutelle coloniale et des reformes de l'Union francaise a la souverainete internationale en 1960 ? Annoncer le plan (1. Les reformes politiques et l'essor des partis, 2. La voie vers l'autonomie et la Federation du Mali, 3. L'independance de 1960).",
+        "Partie I : Les reformes de l'Union francaise et la naissance du jeu politique (Brazzaville, loi Lamine Gueye, essor SFIO et BDS).",
+        "Partie II : L'acceleration de l'histoire avec la Loi-cadre de 1956 et le choix de la Communaute en 1958.",
+        "Partie III : L'experience federaliste de 1959 et l'avenement de l'independance le 20 aout 1960 apres l'eclatement de la Federation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La crise de decembre 1962 et ses consequences",
+      "enonce": "Expliquez les raisons profondes du desaccord entre Leopold Sedar Senghor et Mamadou Dia qui a conduit a la crise politique de decembre 1962.",
+      "corrige_etapes": [
+        "Presenter le systeme bicephale mis en place a l'independance (Senghor chef de l'Etat, Dia chef du gouvernement).",
+        "Exposer les divergences de conception politique et economique : les reformes socialistes audacieuses de Mamadou Dia (planification, collectivisation, de-europeanisation) face aux reserves de Senghor soucieux des equilibres interieurs et internationaux.",
+        "Decrire l'epilogue : la motion de censure, l'intervention des forces de l'ordre, l'arrestation de Mamadou Dia et l'instauration du regime presidentiel."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle conference de 1944 a pose les bases des reformes politiques dans l'Empire colonial francais ?",
+      "options": [
+        "La conference de Bandung",
+        "La conference de Brazzaville",
+        "La conference de Bangui",
+        "La conference de Dakar"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conference de Brazzaville s'est tenue en fevrier 1944 sous la presidence du general de Gaulle."
+    },
+    {
+      "question": "Quelle loi a accorde la citoyennete francaise a tous les ressortissants des territoires d'outre-mer en 1946 ?",
+      "options": [
+        "La loi Defferre",
+        "La loi Lamine Gueye",
+        "La loi cadre",
+        "La loi Faidherbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La loi Lamine Gueye du 7 mai 1946 a proclame citadins tous les sujets de l'Empire."
+    },
+    {
+      "question": "En quelle annee le Bloc democratique senegalais (BDS) a-t-il ete fonde par Senghor et Dia ?",
+      "options": [
+        "1944",
+        "1946",
+        "1948",
+        "1956"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le BDS a ete cree en 1948 pour mieux mobiliser les masses rurales et paysannes."
+    },
+    {
+      "question": "Quel texte legislatif de 1956 a institue le suffrage universel et une autonomie accrue dans les territoires d'outre-mer ?",
+      "options": [
+        "La loi-cadre Defferre",
+        "La loi sur les communes",
+        "Le code de l'indigenat",
+        "L'accord de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "La loi-cadre Defferre de 1956 a permis l'instauration de conseils de gouvernement locaux."
+    },
+    {
+      "question": "Quelle entite federale le Senegal a-t-il formee avec le Soudan francais entre 1959 et 1960 ?",
+      "options": [
+        "La Federation de l'AOF",
+        "La Federation du Mali",
+        "La Republique federale d'Afrique",
+        "La Communaute franco-africaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Federation du Mali regroupait le Senegal et le Soudan francais (actuel Mali) de janvier 1959 a aout 1960."
+    },
+    {
+      "question": "A quelle date precise le Senegal a-t-il proclame son independance definitive suite a l'eclatement de la Federation du Mali ?",
+      "options": [
+        "4 avril 1960",
+        "14 juillet 1960",
+        "20 aout 1960",
+        "28 septembre 1960"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Senegal proclame son independance souveraine le 20 aout 1960."
+    },
+    {
+      "question": "Quel homme politique occupait la fonction de President du Conseil au moment de la crise de decembre 1962 ?",
+      "options": [
+        "Leopold Sedar Senghor",
+        "Mamadou Dia",
+        "Lamine Gueye",
+        "Valdiodio Ndiaye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mamadou Dia etait le President du Conseil (chef du gouvernement) renverse lors de la crise de decembre 1962."
+    }
+  ],
+  "fiche_memo": [
+    "1944 : Conference de Brazzaville ouvrant la voie aux reformes coloniales.",
+    "1946 : Loi Lamine Gueye octroyant la citoyennete francaise et suppression de l'indigenat.",
+    "1948 : Creation du Bloc democratique senegalais (BDS) par Senghor et Dia.",
+    "1956 : Loi-cadre Defferre instaurant l'autonomie de gestion et le suffrage universel.",
+    "1959-1960 : Experience de la Federation du Mali unissant le Senegal et le Soudan francais.",
+    "20 aout 1960 : Proclamation de l'independance du Senegal apres l'eclatement de la Federation.",
+    "Decembre 1962 : Crise politique institutionnelle entre Senghor et Dia menant au regime presidentiel."
+  ],
+  "lexique": [
+    {
+      "terme": "Indigenat",
+      "definition": "Ensemble de mesures legislatives d'exception applicables aux sujets indigenes des colonies francaises, caracterise par des punitions arbitraires et l'absence de droits politiques pleins."
+    },
+    {
+      "terme": "SFIO",
+      "definition": "Section francaise de l'Internationale ouvriere, parti socialiste metropolitain implique dans la vie politique locale senegalaise sous la conduite de Lamine Gueye."
+    },
+    {
+      "terme": "BDS",
+      "definition": "Bloc democratique senegalais, parti politique fonde en 1948 par Leopold Sedar Senghor et Mamadou Dia, base sur l'alliance avec le monde rural."
+    },
+    {
+      "terme": "Loi-cadre Defferre",
+      "definition": "Loi de 1956 visant a transferer des competences administratives et politiques aux elus locaux des territoires d'outre-mer."
+    },
+    {
+      "terme": "Communaute",
+      "definition": "Institution creee par la Constitution de la Ve Republique en 1958 associant la France et ses anciens territoires d'outre-mer dotes d'une autonomie interne."
+    },
+    {
+      "terme": "Crise de decembre 1962",
+      "definition": "Conflit institutionnel et politique entre le President Leopold Sedar Senghor et le President du Conseil Mamadou Dia, resolu par l'arrestation de ce dernier et l'instauration d'un regime presidentiel."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude detaillee de la vie politique au Senegal de 1944 a 1962, marquee par les reformes de l'Union francaise, l'essor des partis politiques, l'acquis de l'independance en 1960 et la crise institutionnelle de decembre 1962."
+}

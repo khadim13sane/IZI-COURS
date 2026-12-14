@@ -1,0 +1,245 @@
+{
+  "id": "3eme-geo-05-inegalites-developpement",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Inégalités de développement",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Distinguer croissance economique et developpement humain",
+    "Analyser les indicateurs de richesse et de bien-etre",
+    "Decrire la diversite actuelle du monde entre pays developpes, pays emergents et PMA",
+    "Expliquer les causes structurelles et spatiales des inegalites a l'echelle mondiale et interne"
+  ],
+  "prerequis": [
+    "Notions de population et d'economie de base",
+    "Cartographie de base et lecture de cartes thematiques",
+    "Connaissance generale des continents et des grands ensembles geopolitiques"
+  ],
+  "sections": [
+    {
+      "titre": "1. Mesurer le developpement : du PIB a l'IDH",
+      "explication_complete": [
+        "Pendant longtemps, la puissance et la reussite d'un Etat se mesuraient exclusivement a l'aune de sa production economique globale. Le Produit Interieur Brut (PIB), qui comptabilise la valeur totale des biens et services produits sur un territoire donne au cours d'une annee, est l'indicateur historique de la croissance economique. Cependant, la croissance economique ne reflete pas necessairement le bien-etre des populations.",
+        "En effet, un pays peut enregistrer un PIB eleve tout en connaissant de fortes inegalites sociales, un systeme de sante defaillant ou un taux d'alphabetisation faible. C'est pourquoi le Programme des Nations Unies pour le Developpement (PNUD) a introduit en 1990 l'Indice de Developpement Humain (IDH). Cet indice composite integre trois dimensions fondamentales de l'existence humaine : la longevite et la sante (mesurees par l'esperance de vie a la naissance), l'instruction et l'acces au savoir (mesures par la duree moyenne de scolarisation et la duree attendue de scolarisation), ainsi que le niveau de vie decent (mesure par le RNB par habitant en Parite de Pouvoir d'Achat).",
+        "L'IDH varie de 0 a 1. Plus l'indice se rapproche de 1, plus le niveau de developpement humain est eleve. Cet outil revolutionnaire a permis de deplacer le regard de la simple quantite de richesses produites vers la capacite reelle des individus a mener une vie qu'ils ont des raisons de valoriser."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Croissance vs Developpement",
+          "contenu": "La croissance economique est un phenomene quantitatif (augmentation du PIB). Le developpement est un phenomene qualitatif et multidimensionnel qui englobe la sante, l'education et le niveau de vie des populations."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser un tableau d'indicateurs socio-economiques",
+          "contenu": "Pour etudier le developpement d'un pays, ne vous fiez jamais au seul PIB brut. Comparez systematiquement le PIB par habitant et l'IDH pour reperer les ecarts de performance sociale par rapport a la performance purement economique."
+        }
+      ],
+      "formules": [
+        "IDH = Racine_cubique (Indice Sante x Indice Education x Indice Revenu)"
+      ]
+    },
+    {
+      "titre": "2. Une carte mondiale de plus en plus complexe",
+      "explication_complete": [
+        "La representation binaire du monde qui opposait autrefois les Pays du Nord (riches et industrialises) aux Pays du Sud (pauvres et en developpement) est aujourd'hui obsolete. La geographie economique contemporaine revele une partition beaucoup plus nuancee et mouvante de la planete.",
+        "D'un cote, les pays developpes a haut revenu concentrent la majorite des richesses mondiales, des technologies de pointe et des infrastructures performantes, malgre des crises recurrentes. De l'autre, les pays en developpement se fracturent en deux groupes distincts : d'une part, les pays emergents, portes par une croissance soutenue, une industrialisation rapide et une insertion accrue dans la mondialisation (notamment les BRICS comme le Bresil, la Russie, l'Inde, la Chine et l'Afrique du Sud) ; d'autre part, les Pays Moins Avances (PMA), principalement situes en Afrique subsaharienne, qui cumulenta la fois des retards structurels majeurs, une dependance aux exportations de matieres premieres et une vulnerabilite extreme aux changements climatiques.",
+        "Cette complexite met en evidence la fluidite des trajectoires economiques, certains pays du Sud connaissant des progressions fulgurantes tandis que d'autres restent marginalises dans les flux mondiaux."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cas des pays emergents",
+          "contenu": "Les pays emergents se caracterisent par un decollage industriel rapide et l'emergence d'une classe moyenne consommatrice. La Chine est l'exemple type d'une economie passee du statut d'atelier du monde a celui de puissance technologique globale."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piens garde au bloc monolithique du 'Sud'",
+          "contenu": "Il ne faut jamais considerer le 'Sud' comme un ensemble homogene. L'ecart de developpement entre un pays emergent dynamique d'Asie et un PMA d'Afrique sub-saharienne est considerable."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Des inegalites aussi a l'interieur des Etats",
+      "explication_complete": [
+        "Les inegalites de developpement ne s'observent pas seulement a l'echelle internationale entre les Etats, elles se creusent egalement au cœur de chaque nation, qu'elle soit developpee ou en developpement. La fracture spatiale oppose traditionnellement les metropoles dynamiques, beneficiaires des investissements et des flux mondiaux, aux espaces ruraux enclavés ou en declin demographique.",
+        "A l'interieur meme des grandes villes, la dualite urbaine saute aux yeux : les quartiers d'affaires modernes et les zones residentielles securisees cohabitent avec des quartiers populaires sous-equipés ou des zones d'habitat spontané. Sur le plan social, la concentration des richesses entre les mains d'une minorite contraste avec la precarite d'une frange importante de la population, limitant l'acces aux soins de qualite, a l'education superieure et a l'emploi decent.",
+        "Reduire ces inegalites internes constitue un defi majeur pour les politiques publiques, necessitant des strategies ciblees de decentralisation, de redistribution fiscale et d'amenagement du territoire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La fracture spatiale",
+          "contenu": "La fracture spatiale designe l'ecart de developpement et d'equipements entre les centres urbains majeurs et les peripheries rurales marginalisees."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Caracteriser l'inegalite interne",
+          "contenu": "Pour analyser une inegalite interne, appuye-toi sur deux axes : l'axe spatial (centre-ville/peripherie ou ville/campagne) et l'axe social (inegalites de revenus et d'acces aux services de base)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul et interpretation de l'IDH",
+      "enonce": "Soit deux pays fictifs de la sous-region : le Pays A affiche un PIB par habitant eleve grace au}_{\text{petrole, mais une esperance de vie faible et un taux d'alphabetisation de 45 %. Le Pays B possede un PIB par habitant modeste mais investit massivement dans l'education et la sante, affichant un taux d'alphabetisation de 85 % et une forte esperance de vie. 1. Lequel des deux pays a selon vous le meilleur IDH ? Justifiez. 2. Expliquez pourquoi le PIB ne suffit pas a mesurer le developpement.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser les composantes de l'IDH (sante, education, niveau de vie).",
+        "Etape 2 : Conclure que le Pays B possedera un IDH superieur malgre un PIB inferieur, car l'education et la sante pese lourdement dans le calcul de l'IDH.",
+        "Etape 3 : Expliquer que le PIB mesure uniquement la production marchande globale et ignore la repartition des richesses et le bien-etre social."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La diversite economique mondiale",
+      "enonce": "A partir de vos connaissances, classez les pays suivants dans leur categorie respective (Pays developpes, Pays emergents, PMA) : la France, le Senegal, le Bresil, le Japon, le Niger. Justifiez brievement chaque choix en vous appuyant sur des criteres economiques et sociaux.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier la France et le Japon comme Pays developpes (IDH tres eleve, economies post-industrielles).",
+        "Etape 2 : Identifier le Bresil comme Pays emergent (puissance economique regionale, membre des BRICS, industrialisation avancee malgre de fortes inegalites).",
+        "Etape 3 : Identifier le Senegal et le Niger comme des Pays Moins Avances ou pays en developpement a faible IDH, caracterises par la vulnerabilite economique et le poids du secteur primaire."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema structurel representant la pyramide du developpement mondial avec les pays developpes au sommet, les pays emergents au milieu et les PMA a la base."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Etude de cas sur les inegalites spatiales au Senegal",
+      "enonce": "Au Senegal, la region de Dakar concentre plus de 60 % des activites industrielles et des services financiers du pays, alors que certaines regions rurales de l'interieur font face a l'enclavement et a un deficit d'infrastructures sanitaires. 1. Nommez ce phenomene geographique. 2. Quelles en sont les consequences sur les populations ? 3. Proposez deux solutions pour reduire ces desequilibres.",
+      "corrige_etapes": [
+        "Etape 1 : Nommer le phenomene : la macrocephalie urbaine et la fracture spatiale centre-peripherie.",
+        "Etape 2 : Decrire les consequences : exode rural, pression sur les services a Dakar, sous-developpement et pauvrete persistante dans les zones rurales enclavées.",
+        "Etape 3 : Suggérer des solutions : la politique d'amenagement du territoire, la decentralisation effective, l'investissement dans les infrastructures rurales (pistes de production, electrification, hopitaux)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Vrai ou Faux : Indicateurs et Realites",
+      "enonce": "Repondez par Vrai ou Faux et justifiez en une phrase : 1. La croissance economique garantit automatiquement le developpement humain. 2. Tous les pays du Sud connaissent la meme croissance economique. 3. Les inegalites n'existent que entre les pays et jamais a l'interieur d'un meme pays.",
+      "corrige_etapes": [
+        "Etape 1 : Faux. La croissance est quantitative, le developpement est qualitatif et depend de la redistribution.",
+        "Etape 2 : Faux. Il y a une fracture profonde entre les pays emergents dynamiques et les PMA en difficulte.",
+        "Etape 3 : Faux. Les inegalites internes (villes/campagnes, riches/pauvres) sont presentes dans tous les pays."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que mesure principalement le PIB ?",
+      "options": [
+        "Le niveau d'education d'une population",
+        "La valeur totale des biens et services produits sur un territoire",
+        "L'esperance de vie a la naissance",
+        "Le taux de pauvrete absolue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le PIB (Produit Interieur Brut) est l'indicateur quantitatif de la production economique globale d'un pays."
+    },
+    {
+      "question": "Quel organisme international a cree l'Indice de Developpement Humain (IDH) ?",
+      "options": [
+        "La Banque Mondiale",
+        "Le Fonds Monetaire International",
+        "Le Programme des Nations Unies pour le Developpement",
+        "L'Organisation Mondiale de la Sante"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'IDH a ete cree en 1990 par le PNUD pour evaluer le developpement sous l'angle qualitatif."
+    },
+    {
+      "question": "Quels sont les trois axes retenus pour calculer l'IDH ?",
+      "options": [
+        "Agriculture, industrie, services",
+        "Sante/longevite, education/savoir, niveau de vie decent",
+        "PIB, PNB, inflation",
+        "Superficie, population, ressources naturelles"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'IDH combine la sante (esperance de vie), l'education (duree de scolarisation) et le revenu national brut par habitant."
+    },
+    {
+      "question": "Parmi ces pays, lequel fait partie des BRICS (pays emergents) ?",
+      "options": [
+        "Le Senegal",
+        "La France",
+        "Le Bresil",
+        "Le Niger"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Bresil est l'un des membres fondateurs des BRICS, aux cotés de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud."
+    },
+    {
+      "question": "Que signifie l'acronyme PMA ?",
+      "options": [
+        "Pays a Moyenne Activite",
+        "Pays Moins Avances",
+        "Programme Mondial d'Aide",
+        "Production Mondiale Agricole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les PMA designent les Pays Moins Avances, qui font face aux defis structurels de developpement les plus graves."
+    },
+    {
+      "question": "Qu'appelle-t-on fracture spatiale a l'interieur d'un pays ?",
+      "options": [
+        "Une frontiere politique entre deux regions",
+        "L'ecart de developpement et d'equipements entre les metropoles et les peripheries rurales",
+        "La difference de climat entre le nord et le sud du pays",
+        "La separation des pouvoirs legislatif et executif"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fracture spatiale reflete les desequilibres territoriaux, notamment l'opposition entre espaces urbains dynamiques et espaces ruraux marginalises."
+    }
+  ],
+  "fiche_memo": [
+    "Le PIB mesure la richesse produite, tandis que l'IDH evalue le bien-etre humain (sante, education, revenu).",
+    "L'IDH varie de 0 a 1 ; plus il est proche de 1, plus le developpement humain est eleve.",
+    "Le monde contemporain n'est plus binaire (Nord/Sud) mais complexe : pays developpes, pays emergents et PMA.",
+    "Les pays emergents se caracterisent par une forte croissance economique et une insertion acceleree dans la mondialisation.",
+    "Les PMA souffrent de retards structurels et d'une grande vulnerabilite economique et climatique.",
+    "Les inegalites existent aussi a l'interieur des Etats entre centres urbains et espaces ruraux, ainsi qu'entre classes sociales."
+  ],
+  "lexique": [
+    {
+      "terme": "PIB",
+      "definition": "Produit Interieur Brut : valeur totale des biens et services produites a l'interieur d'un pays donne au cours d'une annee."
+    },
+    {
+      "terme": "IDH",
+      "definition": "Indice de Developpement Humain : indicateur composite mesurant la sante, l'education et le revenu par habitant."
+    },
+    {
+      "terme": "Pays emergent",
+      "definition": "Pays dont la croissance economique est forte et dont le niveau de vie et les structures se rapprochent de ceux des pays developpes."
+    },
+    {
+      "terme": "PMA",
+      "definition": "Pays Moins Avances : categorie de pays les plus pauvres de la planete selon l'ONU."
+    },
+    {
+      "terme": "Fracture spatiale",
+      "definition": "Ingegalite de developpement et d'amenagement entre differents territoires d'un meme pays."
+    },
+    {
+      "terme": "Macrocephalie urbaine",
+      "definition": "Developpement demographique et economique disproportionne d'une seule ville (souvent la capitale) par rapport au reste du pays."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre analyse les mutations de la geographie economique mondiale en distinguant croissance et developpement, en cartographiant les pays developpes, emergents et PMA, et en mettant en lumiere les inegalites spatiales et sociales au sein des Etats."
+}

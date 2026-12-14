@@ -1,0 +1,270 @@
+{
+  "id": "3eme-pc-01-lentilles-minces",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "P1. Lentilles minces",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer lentille convergente (bords minces) et divergente (bords épais).",
+    "Calculer la vergence C = 1/f (f en mètres) et tracer l'image A'B' d'un objet AB.",
+    "Relier lentilles convergentes/divergentes à l'hypermétropie et à la myopie."
+  ],
+  "prerequis": [
+    "Notion de propagation rectiligne de la lumière.",
+    "Faisceaux lumineux et rayons lumineux.",
+    "Lois de la réfraction de Snell-Descartes (qualitativement)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Lentilles convergentes, divergentes et vergence",
+      "explication_complete": [
+        "Une lentille est un milieu transparent limité par deux surfaces sphériques ou par une surface plane et une surface sphérique. En physique-chimie, les lentilles minces sont celles dont l'épaisseur au centre est très faible devant les rayons de courbure de leurs faces. Suivant la forme de leurs bords par rapport au centre, on distingue deux grandes catégories de lentilles.",
+        "Les lentilles convergentes possèdent des bords plus minces que leur centre. Lorsqu'un faisceau de lumière parallèle (comme les rayons du Soleil) traverse une lentille convergente, les rayons lumineux sortent de la lentille en se rapprochant les uns des autres : ils se croisent en un point unique appelé le foyer image. Ce type de lentille est schématisé par un segment de droite terminé par deux flèches pointant vers l'extérieur.",
+        "À l'inverse, les lentilles divergentes possèdent des bords plus épais que leur centre. Un faisceau de lumière parallèle qui les traverse est écarté, les rayons lumineux semblant provenir d'un point virtuel situé du même côté que la source. Le symbole schématique d'une lentille divergente est un segment terminé par deux flèches pointant vers l'intérieur.",
+        "L'aptitude d'une lentille à faire converger ou diverger la lumière est mesurée par sa vergence, notée $C$. La vergence est liée à la distance focale $f$, qui est la distance séparant le centre optique de la lentille $O$ et le foyer image $F'$. Son unité légale est la dioptrie, de symbole $\\delta$. Plus une lentille est convergente, plus sa distance focale est courte et plus sa vergence est grande."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de la vergence et unités",
+          "contenu": "La vergence $C$ d'une lentille mince s'exprime par la relation mathématique : $$C = \\frac{1}{f}$$ où $C$ s'exprime en dioptries ($\\delta$) et $f$ (la distance focale) s'exprime obligatoirement en mètres ($\\text{m}$). Pour une lentille convergente, $C > 0$ et $f > 0$. Pour une lentille divergente, $C < 0$ et $f < 0$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la vergence d'une lentille",
+          "contenu": "Calculer la vergence d'une lentille convergente dont la distance focale est de $f = 20\\text{ cm}$.",
+          "conclusion": "1. Convertir la distance focale en mètres : $f = 20\\text{ cm} = 0,2\\text{ m}$. 2. Appliquer la formule : $C = \\frac{1}{0,2} = +5\\text{ \\delta}$. La vergence de cette lentille est de $+5$ dioptries."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent sur les unités",
+          "contenu": "Ne jamais utiliser des centimètres dans la formule $C = \\frac{1}{f}$. Si $f$ est en centimètres, il faut impérativement diviser par 100 avant d'effectuer le calcul de l'inverse."
+        }
+      ],
+      "formules": [
+        "C = \\frac{1}{f}",
+        "f = \\frac{1}{C}"
+      ]
+    },
+    {
+      "titre": "2. Construction géométrique de l'image d'un objet",
+      "explication_complete": [
+        "Pour déterminer graphiquement la position, la taille et le sens de l'image $A'B'$ d'un objet lumineux plan $AB$ perpendiculaire à l'axe optique, on utilise les propriétés fondamentales de trois rayons particuliers issus du point $B$ (situé hors de l'axe optique). Le croisement de ces rayons après traversée de la lentille convergente donne le point image $B'$.",
+        "Le premier rayon remarquable est le rayon incident passant par le centre optique $O$ de la lentille. Ce rayon traverse la lentille sans être dévié. Le deuxième rayon remarquable est le rayon incident parallèle à l'axe optique. Après traversée d'une lentille convergente, ce rayon émerge en passant obligatoirement par le foyer image $F'$.",
+        "Le troisième rayon remarquable est le rayon incident qui passe par le foyer objet $F$ de la lentille (situé du même côté que l'objet). Ce rayon émerge de la lentille en étant parallèle à l'axe optique. En pratique, deux de ces trois rayons suffisent amplement pour localiser l'image $B'$. Le troisième rayon sert de vérification de tracé.",
+        "Suivant la position de l'objet par rapport au foyer objet $F$, l'image obtenue peut être réelle (formée sur un écran) ou virtuelle, droite ou renversée, plus grande ou plus petite que l'objet initial."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Étapes pour réaliser une construction géométrique rigoureuse",
+          "contenu": "1. Tracer l'axe optique orienté avec une flèche. 2. Placer le centre optique $O$, le foyer objet $F$ et le foyer image $F'$ en respectant l'échelle choisie (par exemple $1\\text{ cm}$ pour $10\\text{ cm}$). 3. Placer l'objet $AB$ perpendiculairement à l'axe optique, le point $A$ étant sur l'axe. 4. Tracer les rayons lumineux particuliers issus de $B$. 5. Identifier l'intersection des rayons émergents pour obtenir le point $B'$. 6. Abaisser la perpendiculaire à l'axe optique depuis $B'$ pour trouver $A'$."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Nature des images",
+          "contenu": "Une image est dite réelle lorsqu'elle peut être recueillie sur un écran (elle se forme après la lentille pour un objet réel). Elle est dite virtuelle lorsqu'on ne peut pas la projeter sur un écran (les prolongements des rayons se coupent)."
+        }
+      ],
+      "formules": [
+        "A'B' \\perp \\text{axe optique}",
+        "OA' : \\text{distance image}"
+      ]
+    },
+    {
+      "titre": "3. L'œil et les défauts de vision",
+      "explication_complete": [
+        "L'œil humain est un système optique complexe comparable à une chambre noire. La cornée et le cristallin jouent le rôle d'une lentille convergente modulable (grâce au phénomène d'accommodation) qui projette une image nette, renversée et réduite des objets extérieurs sur la rétine, qui joue le rôle d'écran. La rétine transmet ensuite les informations au cerveau via le nerf optique.",
+        "Chez un œil normal (emmétrope), l'image d'un objet situé à l'infini se forme exactement sur la rétine au repos. Cependant, de nombreux individus souffrent de défauts visuels qu'il est possible de corriger grâce à l'optique géométrique.",
+        "Le premier défaut majeur est la myopie. L'œil myope est trop long ou le cristallin est trop convergent. Par conséquent, l'image d'un objet éloigné se forme en avant de la rétine. L'œil myope voit flou de loin. Ce défaut se corrige en plaçant devant l'œil une lentille divergente qui décale l'image vers l'arrière pour qu'elle se forme précisément sur la rétine.",
+        "Le second défaut est l'hypermétropie. L'œil hypermétrope est trop court ou insuffisamment convergent. L'image d'un objet se forme en arrière de la rétine. L'œil voit flou de près et doit fournir un effort excessif d'accommodation. Ce défaut se corrige à l'aide d'une lentille convergente qui renforce la convergence globale du système optique oculaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Résumé des corrections optiques des défauts de l'œil",
+          "contenu": "- Myopie : image en avant de la rétine $\\rightarrow$ correction par lentille divergente ($C < 0$).\n- Hypermétropie : image en arrière de la rétine $\\rightarrow$ correction par lentille convergente ($C > 0$)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre myopie et hypermétropie",
+          "contenu": "Ne pas inverser les corrections : un myope a besoin de diverger les rayons pour reculer l'image (verres concaves / divergentes), tandis qu'un hypermétrope a besoin de faire converger davantage les rayons pour avancer l'image sur la rétine (verres convexes / convergentes)."
+        }
+      ],
+      "formules": [
+        "C_{\\text{myopie}} < 0",
+        "C_{\\text{hypermétropie}} > 0"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul de vergence et identification",
+      "enonce": "Un opticien installé au marché Sandaga à Dakar prépare des verres correcteurs pour un client. Il dispose de deux lentilles : la lentille $L_1$ d'épaisseur centrale $2\\text{ mm}$ et de bords $4\\text{ mm}$, et la lentille $L_2$ de distance focale $f_2 = 50\\text{ cm}$. 1. Classer chaque lentille en convergente ou divergente. 2. Calculer la vergence de la lentille $L_2$.",
+      "corrige_etapes": [
+        "1. Pour la lentille $L_1$, les bords ($4\\text{ mm}$) sont plus épais que le centre ($2\\text{ mm}$). Il s'agit donc d'une lentille divergente.",
+        "Pour la lentille $L_2$, sa distance focale est positive ($f_2 = 50\\text{ cm}$), c'est une lentille convergente.",
+        "2. Conversion de la distance focale en mètres : $f_2 = 50\\text{ cm} = 0,5\\text{ m}$.",
+        "Application de la formule de la vergence : $C_2 = \\frac{1}{f_2} = \\frac{1}{0,5} = +2\\text{ \\delta}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Tracé géométrique d'un objet réel",
+      "enonce": "On considère une lentille convergente $L$ de distance focale $f = 4\\text{ cm}$. Un objet lumineux $AB$ de taille $1,5\\text{ cm}$ est placé perpendiculairement à l'axe optique à une distance $OA = -6\\text{ cm}$ du centre optique. Réaliser la construction géométrique et déterminer la nature de l'image obtenue.",
+      "corrige_etapes": [
+        "1. On trace l'axe optique et on positionne le centre $O$, le foyer objet $F$ à $-4\\text{ cm}$ et le foyer image $F'$ à $+4\\text{ cm}$.",
+        "2. On place l'objet $AB$ à $6\\text{ cm}$ en amont de $O$, avec $AB = 1,5\\text{ cm}$ vers le haut.",
+        "3. On trace le rayon issu de $B$ passant par $O$ (non dévié).",
+        "4. On trace le rayon issu de $B$ parallèle à l'axe optique, qui émerge en passant par $F'$.",
+        "5. L'intersection des deux rayons émergents donne le point image $B'$. Par projection sur l'axe optique, on obtient $A'$.",
+        "6. L'image $A'B'$ est réelle, renversée et plus grande que l'objet."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant un banc d'optique avec une lentille convergente, les foyers F et F', un objet AB dressé avant le foyer objet, et les rayons lumineux caractéristiques menant à l'image renversée A'B'."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Vergence d'un système et choix de verres",
+      "enonce": "Un élève du lycée de Saint-Louis étudie un système optique constitué de deux lentilles minces accolées. La première lentille $L_a$ a une vergence $C_a = +3\\text{ \\delta}$ et la seconde $L_b$ a une vergence $C_b = -1,5\\text{ \\delta}$. 1. Calculer la vergence totale $C$ du système accolé. 2. En déduire la distance focale globale $f$ du système. 3. Ce système global se comporte-t-il comme une lentille convergente ou divergente ?",
+      "corrige_etapes": [
+        "1. Pour deux lentilles minces accolées, la vergence totale est la somme algébrique des vergences : $C = C_a + C_b$.",
+        "A.N. : $C = (+3) + (-1,5) = +1,5\\text{ \\delta}$.",
+        "2. La distance focale globale est donnée par $f = \\frac{1}{C}$.",
+        "A.N. : $f = \\frac{1}{1,5} \\approx 0,667\\text{ m}$ soit $66,7\\text{ cm}$.",
+        "3. La vergence totale étant strictement positive ($C > 1,5 > 0$), le système global se comporte comme une lentille convergente."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude complète d'un défaut visuel au BFEM",
+      "enonce": "Fatou, élève en classe de troisième à Thiès, éprouve des difficultés croissantes à lire au tableau noir pendant les cours de mathématiques, bien qu'elle voie parfaitement bien lorsqu'elle lit son cahier de texte de près. 1. Quel est le défaut de vision dont souffre Fatou ? Justifiez la réponse. 2. Expliquer l'origine anatomique de ce défaut par rapport à la position de l'image sur la rétine. 3. Quel type de verre correcteur l'opticien doit-il lui prescrire ? 4. Si la vergence de la correction nécessaire est de $-2,5\\text{ \\delta}$, calculez la distance focale de la lentille correctrice en centimètres.",
+      "corrige_etapes": [
+        "1. Fatou voit bien de près mais mal de loin (le tableau noir). Elle est atteinte de myopie.",
+        "2. Chez le myope, l'œil est trop long ou trop convergent. L'image d'un objet éloigné se forme en avant de la rétine au lieu de se former exactement sur celle-ci.",
+        "3. L'opticien doit prescrire des verres constitués de lentilles divergentes pour reculer l'image sur la rétine.",
+        "4. Calcul de la distance focale : $C = -2,5\\text{ \\delta}$. La formule est $f = \\frac{1}{C}$.",
+        "A.N. : $f = \\frac{1}{-2,5} = -0,4\\text{ m}$.",
+        "Conversion en centimètres : $f = -0,4 \\times 100 = -40\\text{ cm}$. La distance focale est de $-40\\text{ cm}$."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui caractérise une lentille convergente ?",
+      "options": [
+        "Des bords plus épais que son centre",
+        "Des bords plus minces que son centre",
+        "Une épaisseur constante partout",
+        "Une surface opaque"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une lentille convergente a des bords plus minces que son centre, contrairement à la lentille divergente."
+    },
+    {
+      "question": "Quelle est l'unité officielle de la vergence d'une lentille ?",
+      "options": [
+        "Le mètre (m)",
+        "La dioptrie (δ)",
+        "Le centimètre (cm)",
+        "Le lumen (lm)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La vergence s'exprime en dioptries (symbole δ), qui correspond à l'inverse d'une distance en mètres."
+    },
+    {
+      "question": "Si la distance focale d'une lentille est de f = +0,25 m, quelle est sa vergence ?",
+      "options": [
+        "+0,25 δ",
+        "-4,0 δ",
+        "+4,0 δ",
+        "not, null"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = 1 / f = 1 / 0,25 = +4,0 δ."
+    },
+    {
+      "question": "Quel rayon lumineux traversant une lentille convergente émerge en passant par le foyer image F' ?",
+      "options": [
+        "Le rayon passant par le centre optique",
+        "Le rayon parallèle à l'axe optique",
+        "Le rayon passant par le foyer objet F",
+        "Le rayon inclinée à 45 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tout rayon incident parallèle à l'axe optique émerge d'une lentille convergente en passant par le foyer image F'."
+    },
+    {
+      "question": "Comment corrige-t-on la myopie ?",
+      "options": [
+        "À l'aide d'une lentille convergente",
+        "À l'aide d'une lentille divergente",
+        "À l'aide d'un miroir plan",
+        "Aucune correction n'est possible"
+      ],
+      "correctIndex": 1,
+      "explanation": "La myopie se corrige par une lentille divergente pour reculer l'image sur la rétine."
+    },
+    {
+      "question": "Où se forme l'image d'un objet distant chez un œil atteint d'hypermétropie au repos ?",
+      "options": [
+        "En avant de la rétine",
+        "Exactement sur la rétine",
+        "En arrière de la rétine",
+        "À l'extérieur de l'œil"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chez l'hypermétrope, l'œil est trop court et l'image se forme en arrière de la rétine."
+    }
+  ],
+  "fiche_memo": [
+    "Une lentille convergente a des bords minces et une vergence positive (C > 0).",
+    "Une lentille divergente a des bords épais et une vergence négative (C < 0).",
+    "La formule de la vergence est C = 1 / f (avec f en mètres et C en dioptries δ).",
+    "Le rayon passant par le centre optique d'une lentille mince n'est pas dévié.",
+    "Le rayon parallèle à l'axe optique émerge en passant par le foyer image F' pour une lentille convergente.",
+    "La myopie se corrige avec une lentille divergente.",
+    "L'hypermétropie se corrige avec une lentille convergente."
+  ],
+  "lexique": [
+    {
+      "terme": "Lentille mince",
+      "definition": "Milieu transparent limité par deux surfaces sphériques ou une surface plane et une sphérique, dont l'épaisseur est faible."
+    },
+    {
+      "terme": "Centre optique",
+      "definition": "Point central O d'une lentille mince par lequel tous les rayons passent sans être déviés."
+    },
+    {
+      "terme": "Foyer image",
+      "definition": "Point F' situé sur l'axe optique où convergent les rayons lumineux issus d'un faisceau parallèle après traversée d'une lentille convergente."
+    },
+    {
+      "terme": "Vergence",
+      "definition": "Grandeur physique mesurant la capacité d'une lentille à faire converger ou diverger la lumière, exprimée en dioptries."
+    },
+    {
+      "terme": "Myopie",
+      "definition": "Défaut de vision caractérisé par une vision floue de loin, l'image se formant en avant de la rétine."
+    },
+    {
+      "terme": "Hypermétropie",
+      "definition": "Défaut de vision caractérisé par une vision floue de près, l'image se formant en arrière de la rétine."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Physique — Optique",
+  "resume_court": "Étude des lentilles minces convergentes et divergentes, calcul de la vergence C = 1/f, tracés géométriques de l'image d'un objet et analyse optique de la myopie et de l'hypermétropie."
+}

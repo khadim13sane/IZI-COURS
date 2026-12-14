@@ -1,0 +1,240 @@
+{
+  "id": "3eme-hist-03-syndicalisme-socialisme",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les doctrines sociales : syndicalisme et socialisme",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le liberalisme economique des doctrines socialistes (utopique, marxiste, anarchiste, reformiste)",
+    "Retracer les conquetes du syndicalisme (droit de greve, legalisation des syndicats, lois sociales)",
+    "Comprendre le role des Internationales ouvrieres dans l'histoire contemporaine"
+  ],
+  "prerequis": [
+    "La Revolution industrielle et l'essor du capitalisme au XIXe siecle",
+    "L'emergence de la classe ouvriere (proletariat) dans les centres urbains et miniers"
+  ],
+  "sections": [
+    {
+      "titre": "1. Naissance du syndicalisme et conquetes ouvrieres",
+      "explication_complete": [
+        "Face aux conditions de travail extrêmement dures de la révolution industrielle, caractérisées par des journées de travail de plus de douze heures, l'absence de sécurité sociale et la misère des salaires, la classe ouvrière s'est progressivement organisée. Le syndicalisme est né de la nécessité pour les travailleurs de défendre leurs intérêts matériels et moraux face au patronat.",
+        "Les premières formes de résistance furent spontanées et parfois destructrices, comme le luddisme où les ouvriers brisaient les machines qu'ils accusaient de voler leur travail. Rapidement, les travailleurs ont compris que seule une organisation collective et structurée pouvait peser face au capital. La lutte pour la reconnaissance juridique des syndicats a été longue et parsemée d'embûches, les gouvernements bourgeois voyant d'un mauvais œil ces associations jugées subversives.",
+        "Au fil des décennies, à travers des grèves dures et des négociations, le mouvement syndical a arraché des conquêtes fondamentales : le droit de grève, la dépénalisation des coalitions ouvrières, la réduction progressive du temps de travail, ainsi que l'adoption de lois protégeant les femmes et les enfants au travail. Ces acquis ont transformé le visage des sociétés occidentales et ont inspiré, par la suite, les luttes syndicales dans les colonies, notamment en Afrique Occidentale Française avec les grands mouvements de grève des chemins de fer."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La reconnaissance du fait syndical",
+          "contenu": "Le droit syndical implique la liberté d'adhésion, le droit de négocier collectivement des conventions de travail et le droit de recourir à la grève pour faire valoir ses revendications lorsque le dialogue social est rompu."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une conquête sociale",
+          "contenu": "Pour étudier une loi sociale ou une conquête syndicale, il faut analyser le contexte de crise qui l'a motivée, les acteurs impliqués (syndicats, patrons, État) et la portée de la mesure sur l'amélioration des conditions de vie des travailleurs."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les grands courants du socialisme",
+      "explication_complete": [
+        "Le socialisme naît en réaction aux excès du libéralisme économique et à la paupérisation de la classe ouvrière. Il regroupe plusieurs courants de pensée qui partagent un objectif commun : la transformation de la société et l'abolition ou la régulation stricte de la propriété privée des moyens de production.",
+        "Le socialisme utopique, incarné par des penseurs comme Robert Owen, Charles Fourier ou Henri de Saint-Simon, imagine des cités idéales basées sur la coopération et la solidarité, sans toutefois proposer une stratégie politique concrète pour renverser le capitalisme. À l'opposé, le socialisme scientifique ou marxiste, fondé par Karl Marx et Friedrich Engels, repose sur l'analyse matérialiste de l'histoire. Pour Marx, l'histoire est celle de la lutte des classes ; le prolétariat doit s'emparer du pouvoir politique par la révolution pour instaurer une société sans classes.",
+        "D'autres courants viennent enrichir le débat. L'anarchisme, représenté par Bakounine, rejette toute forme d'autorité étatique et préconise l'abolition immédiate de l'État. Enfin, le socialisme réformiste ou social-démocratie privilégie la voie légale et parlementaire, par le biais d'élections et de réformes progressives, pour transformer le capitalisme de l'intérieur."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparaison entre socialisme utopique et marxisme",
+          "contenu": "Le socialisme utopique compte sur la persuasion des patrons pour créer des communautés harmonieuses, tandis que le marxisme théorise la lutte des classes et la révolution prolétarienne comme uniques moteurs du changement social.",
+          "conclusion": "Le marxisme s'imposera durablement comme la doctrine de référence pour la majorité des partis ouvriers européens au tournant du XXe siècle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre socialisme et anarchisme",
+          "contenu": "Bien que tous deux opposés au capitalisme libéral, les socialistes marxistes acceptent la nécessité d'un État transitoire (la dictature du prolétariat), alors que les anarchistes refusent catégoriquement l'État sous toutes ses formes dès le départ."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les Internationales et le catholicisme social",
+      "explication_complete": [
+        "La conscience de l'appartenance à une même classe ouvrière au-delà des frontières nationales a conduit à la création des Internationales ouvrières. La Première Internationale (Association internationale des travailleurs), fondée en 1864, visait à coordonner les luttes ouvrières à l'échelle européenne mais fut traversée par des luttes acharnées entre marxistes et anarchistes.",
+        "La Deuxième Internationale, créée en 1889, institutionnalisa la journée internationale des travailleurs du 1er mai. Cependant, elle se fractura irrémédiablement en 1914 lorsque les partis socialistes nationaux votèrent les crédits de guerre pour la Première Guerre mondiale, trahissant l'idéal pacifiste et internationaliste.",
+        "Parallèlement, face à la déchristianisation des masses ouvrières et à la misère sociale, l'Église catholique réagit. Le pape Léon XIII publie en 1891 l'encyclique Rerum Novarum (Des choses nouvelles). Ce texte fondateur du catholicisme social condamne les excès du capitalisme sauvage tout en rejetant le socialisme athée. Il préconise la collaboration entre classes, la juste rémunération du travailleur et la reconnaissance du droit d'association, posant ainsi les bases de la doctrine sociale de l'Église."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'internationalisme ouvrier",
+          "contenu": "La devise 'Prolétaires de tous les pays, unissez-vous !' exprime la solidarité transnationale des travailleurs, dont les intérêts économiques et sociaux transcendent les frontières des États-nations bourgeois."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définition et distinction des doctrines",
+      "enonce": "Définissez le libéralisme économique et opposez-le aux grands principes du socialisme marxiste en deux points précis.",
+      "corrige_etapes": [
+        "Définition du libéralisme économique : doctrine prônant la libre entreprise, la non-intervention de l'État dans l'économie et la loi du marché.",
+        "Premier point de contraste : la propriété des moyens de production. Le libéralisme défend la propriété privée absolue, tandis que le marxisme exige la collectivisation des moyens de production.",
+        "Deuxième point de contraste : le rôle de l'État. Le libéralisme veut un État gendarme minimal, alors que le marxisme préconise un État fort dirigé par les travailleurs pour réorganiser la société."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les courants socialistes",
+      "enonce": "Associez chaque penseur ou courant à sa définition doctrinale : socialisme utopique, marxisme, anarchisme, socialisme réformiste.",
+      "corrige_etapes": [
+        "Socialisme utopique : fondé sur la coopération pacifique et la création de cités idéales (ex: Fourier, Owen).",
+        "Marxisme : fondé sur la lutte des classes et la révolution violente menée par le prolétariat.",
+        "Anarchisme : rejet total de l'État et de toute autorité hiérarchique.",
+        "Socialisme réformiste : transformation progressive de la société par la voie parlementaire et les réformes légales."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "L'impact de Rerum Novarum",
+      "enonce": "Expliquez comment l'encyclique Rerum Novarum de Léon XIII positionne l'Église catholique face au capitalisme et au socialisme à la fin du XIXe siècle.",
+      "corrige_etapes": [
+        "Analyse du contexte : fin du XIXe siècle, misère ouvrière grandissante et risque de déchristianisation des masses attirées par le socialisme athée.",
+        "Position face au capitalisme : condamnation de l'exploitation excessive des ouvriers et exigence d'un salaire juste garantissant la dignité humaine.",
+        "Position face au socialisme : rejet du marxisme en raison de son matérialisme athée et de son appel à la lutte des classes destructrice de l'ordre social.",
+        "Solution proposée : promotion du catholicisme social, collaboration harmonieuse entre patrons et ouvriers, et création de syndicats chrétiens."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Naissance et évolution du syndicalisme",
+      "enonce": "Dans un développement structuré, montrez comment le syndicalisme est passé d'une phase de clandestinité et de répression à une force reconnue obtenant des conquêtes sociales majeures au cours du XIXe et du début du XXe siècle.",
+      "corrige_etapes": [
+        "Introduction : Définir le syndicalisme, poser la problématique de son émancipation face à l'État et au patronat libéral, et annoncer le plan (répression et clandestinité, conquêtes juridiques, impact sur les lois sociales).",
+        "Développement - Partie 1 : La dure condition ouvrière et l'interdiction des coalitions (Loi Le Chapelier en France). Les grèves réprimées et les mouvements spontanés.",
+        "Développement - Partie 2 : La légalisation progressive du syndicalisme (ex: Loi Waldeck-Rousseau en 1884) et l'institutionnalisation du droit de grève.",
+        "Développement - Partie 3 : Les grandes conquêtes obtenues : diminution du temps de travail, interdiction du travail des enfants, repos hebdomadaire et assurances sociales.",
+        "Conclusion : Bilan de l'action syndicale qui a humanisé le capitalisme et redonné sa dignité au travailleur, ouvrant la voie au dialogue social contemporain."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel penseur est considéré comme le principal fondateur du socialisme scientifique ou marxisme ?",
+      "options": [
+        "Charles Fourier",
+        "Karl Marx",
+        "Mikhaïl Bakounine",
+        "Robert Owen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Karl Marx, aux côtés de Friedrich Engels, a fondé le socialisme scientifique basé sur le matérialisme historique et la lutte des classes."
+    },
+    {
+      "question": "Quelle loi française de 1884 a légalisé les syndicats professionnels ?",
+      "options": [
+        "La loi Le Chapelier",
+        "La loi sur les 35 heures",
+        "La loi Waldeck-Rousseau",
+        "La loi Ferry"
+      ],
+      "correctIndex": 2,
+      "explanation": "La loi Waldeck-Rousseau de 1884 abroge la loi Le Chapelier et autorise officiellement la création des syndicats professionnels."
+    },
+    {
+      "question": "Quelle encyclique papale de 1891 pose les bases du catholicisme social ?",
+      "options": [
+        "Pacem in Terris",
+        "Rerum Novarum",
+        "Populorum Progressio",
+        "Laudato si"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'encyclique Rerum Novarum, publiée par le pape Léon XIII en 1891, traite de la condition des ouvriers et de la doctrine sociale de l'Église."
+    },
+    {
+      "question": "Quel courant politique et social rejette catégoriquement toute forme d'État ?",
+      "options": [
+        "Le libéralisme",
+        "Le socialisme réformiste",
+        "L'anarchisme",
+        "Le socialisme utopique"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'anarchisme prône l'abolition immédiate de l'État et de toute forme de domination hiérarchique."
+    },
+    {
+      "question": "Quelle Internationale ouvrière a institué la journée du 1er mai comme fête internationale des travailleurs ?",
+      "options": [
+        "La Première Internationale",
+        "La Deuxième Internationale",
+        "La Troisième Internationale",
+        "La Quatrième Internationale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Créée en 1889, la Deuxième Internationale décide en 1889 de faire du 1er mai une journée de manifestation internationale pour la réduction du temps de travail."
+    },
+    {
+      "question": "Quel est le principal moyen d'action pacifique du syndicat pour obtenir des améliorations salariales ?",
+      "options": [
+        "Le sabotage",
+        "Le lock-out",
+        "La grève",
+        "L'exil fiscal"
+      ],
+      "correctIndex": 2,
+      "explanation": "La grève, cessation concertée du travail, constitue l'arme majeure du syndicat pour contraindre le patronat à négocier."
+    }
+  ],
+  "fiche_memo": [
+    "Le syndicalisme naît pour défendre les intérêts matériels et moraux de la classe ouvrière face aux abus du capitalisme libéral.",
+    "Le socialisme utopique (Fourier, Owen) mise sur la coopération pacifique, tandis que le marxisme prône la révolution et la lutte des classes.",
+    "L'anarchisme refuse l'État et toute forme d'autorité, contrairement au socialisme réformiste qui privilégie la voie parlementaire.",
+    "Les conquetes syndicales majeures incluent la legalisation des syndicats, le droit de greve et la reduction du temps de travail.",
+    "Les Internationales ouvrieres (1864 et 1889) ont structure la solidarite transnationale du proletariat.",
+    "L'encyclique Rerum Novarum (1891) marque l'engagement de l'Église catholique en faveur de la justice sociale et du juste salaire."
+  ],
+  "lexique": [
+    {
+      "terme": "Prolétariat",
+      "definition": "Classe sociale des travailleurs salariés ne possédant pas les moyens de production et vivant de la vente de leur force de travail."
+    },
+    {
+      "terme": "Syndicalisme",
+      "definition": "Mouvement d'organisation des travailleurs en associations professionnelles pour la défense de leurs droits et intérêts."
+    },
+    {
+      "terme": "Lutte des classes",
+      "definition": "Concept marxiste selon lequel l'histoire est mue par l'affrontement permanent entre les exploiteurs (détenteurs du capital) et les exploités."
+    },
+    {
+      "terme": "Encyclique",
+      "definition": "Lettre circulaire adressée par le pape aux évêques et aux fidèles catholiques, abordant des questions doctrinales ou sociales."
+    },
+    {
+      "terme": "Grève",
+      "definition": "Cessation concertée et collective du travail par les salariés pour faire aboutir des revendications professionnelles."
+    },
+    {
+      "terme": "Socialisme utopique",
+      "definition": "Courant de pensée socialiste du début du XIXe siècle visant à réorganiser la société sur des bases coopératives sans lutte révolutionnaire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie de la naissance du syndicalisme, des grands courants du socialisme et du rôle des Internationales ouvrières et du catholicisme social face au capitalisme libéral du XIXe siècle."
+}

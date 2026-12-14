@@ -1,0 +1,232 @@
+{
+  "id": "3eme-hist-04-dissertation-historique",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Exercices de dissertation historique (activité de consolidation)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser un libellé de sujet en identifiant les mots-clés, les bornes chronologiques et spatiales",
+    "Formuler une problématique historique pertinente",
+    "Construire un plan structuré en parties équilibrées et cohérentes avec des transitions",
+    "Rédiger une introduction complète comprenant l'accroche, la définition des termes, la problématique et l'annonce du plan",
+    "Rédiger une conclusion comportant un bilan synthétique et une ouverture historique"
+  ],
+  "prerequis": [
+    "Maîtrise des repères chronologiques fondamentaux de l'histoire contemporaine",
+    "Capacité à rédiger un texte argumenté en français",
+    "Connaissance des faits historiques du programme de troisième"
+  ],
+  "sections": [
+    {
+      "titre": "1. Analyser le sujet et formuler la problématique",
+      "explication_complete": [
+        "L'exercice de la dissertation historique au BFEM exige avant tout une rigueur méthodologique absolue dans l'analyse du libellé. Tout candidat doit comprendre que rédiger une dissertation ne consiste pas à réciter le cours de manière passive, mais à répondre à un problème historique précis posé par le sujet.",
+        "La première étape de cette analyse consiste à décortiquer le libellé pour en extraire trois éléments fondamentaux : les mots-clés qui dictent le champ lexical et conceptuel, les bornes spatiales qui définissent le cadre géographique de l'étude, et les bornes chronologiques qui délimitent la période temporelle concernée.",
+        "Une fois ces éléments isolés, le travail intellectuel se poursuit par la formulation de la problématique. La problématique est le fil conducteur de tout le devoir. Elle prend généralement la forme d'une question centrale qui met en lumière les tensions, les paradoxes ou les enjeux majeurs soulevés par le sujet proposé."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La méthode d'analyse du libellé",
+          "contenu": "1. Souligner les mots-clés et définir chaque terme important. 2. Délimiter précisément le cadre chronologique (dates de début et de fin) pour éviter tout hors-sujet. 3. Fixer le cadre spatial (pays, continent, zone géopolitique). 4. Dégager la problématique sous forme interrogative."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs fréquentes dans l'analyse",
+          "contenu": "Ne pas confondre le thème général du chapitre et la question spécifique posée par le libellé. Ignorer les bornes chronologiques conduit inévitablement à un hors-sujet partiel ou total."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Bâtir un plan détaillé et rédiger",
+      "explication_complete": [
+        "Le plan d'une dissertation historique découle directement de la problématique formulée lors de l'analyse. Il s'agit d'une architecture logique qui se compose généralement de deux ou trois grandes parties, elles-mêmes subdivisées en sous-parties.",
+        "Chaque grande partie doit défendre un argument principal qui contribue à la résolution de la problématique. L'équilibre entre les parties est une exigence académique incontournable : les sous-parties doivent être harmonieuses en termes de longueur et de contenu.",
+        "La rédaction exige l'utilisation de connecteurs logiques rigoureux et la maîtrise des transitions. La transition permet de faire le point à la fin d'une partie tout en annonçant la problématique de la partie suivante, assurant ainsi la fluidité et la cohérence de la démonstration."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure du plan type",
+          "contenu": "Le plan dialectique (thèse, antithèse, synthèse) ou thématique (constat, analyse des causes, conséquences et bilans) est privilégié en classe de troisième. Chaque partie comporte un paragraphe introductif, des arguments illustrés par des exemples précis, et un mini-bilan."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de transition",
+          "contenu": "Si la première partie a analysé les causes économiques de la colonisation, la transition vers la deuxième partie s'énoncera ainsi : 'Si les impératifs économiques ont poussé les puissances européennes à dominer l'Afrique, il convient désormais d'examiner les motivations politiques et idéologiques qui ont parachevé cette expansion impérialiste.'"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Application guidée sur la 2e révolution industrielle",
+      "explication_complete": [
+        "Pour illustrer la mise en pratique de la méthode, prenons un sujet type du programme d'histoire : 'Les conséquences économiques et sociales de la Deuxième Révolution industrielle en Europe et dans le monde à la fin du XIXe siècle.'",
+        "L'analyse de ce libellé montre que les mots-clés sont 'Deuxième Révolution industrielle', 'conséquences économiques et sociales'. Les bornes chronologiques couvrent le dernier tiers du XIXe siècle et le début du XXe siècle, tandis que le cadre spatial est mondial avec un foyer principal en Europe et en Amérique du Nord.",
+        "La problématique pourrait être formulée ainsi : Dans quelle mesure la Deuxième Révolution industrielle a-t-elle profondément transformé les structures économiques et bouleversé l'ordre social des pays industrialisés tout en créant de nouvelles disparités ?"
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Rédaction de l'introduction",
+          "contenu": "L'introduction se rédige en un seul bloc et comprend : 1. L'accroche (ex: l'apparition de l'électricité et du pétrole). 2. La définition des termes du sujet. 3. La problématique. 4. L'annonce claire du plan en deux ou trois axes."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Attention à la conclusion",
+          "contenu": "La conclusion ne doit jamais être bâclée. Elle comporte obligatoirement un bilan résumé des parties développées et une ouverture sur un événement historique ultérieur (par exemple, l'entrée dans le XXe siècle et les tensions menant à la Première Guerre mondiale)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse de libellé et identification des bornes",
+      "enonce": "Soit le sujet suivant : 'L'impact de la Première Guerre mondiale sur l'économie des colonies françaises d'Afrique de l'Ouest (AOF) entre 1914 et 1918.' Identifiez les mots-clés, le cadre spatial et les bornes chronologiques.",
+      "corrige_etapes": [
+        "Étape 1 : Mots-clés : impact, Première Guerre mondiale, économie, colonies françaises, AOF.",
+        "Étape 2 : Cadre spatial : L'Afrique de l'Ouest française (AOF).",
+        "Étape 3 : Bornes chronologiques : De 1914 (début du conflit) à 1918 (fin du conflit)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Formulation d'une problématique historique",
+      "enonce": "À partir du sujet 'Les résistances africaines face à la pénétration coloniale française au Sénégal au XIXe siècle', formulez une problématique pertinente.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le sujet en reprenant les figures de résistance (El Hadj Omar Tall, Lat Dior, etc.) et le cadre géographique (Sénégal).",
+        "Étape 2 : Identifier le paradoxe ou l'enjeu : Comment des royaumes traditionnels ont-ils lutté face à une armée coloniale technologiquement supérieure ?",
+        "Étape 3 : Rédiger la problématique : 'Dans quelle mesure les résistances armées et politiques menées par les souverains sénégalais face à la conquête française ont-elles retardé l'implantation coloniale tout en révélant les limites des stratégies de défense traditionnelle ?'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Construction d'un plan détaillé en deux parties",
+      "enonce": "Élaborez le plan détaillé (grandes parties et sous-parties) pour le sujet : 'Les causes et les manifestations de l'impérialisme européen en Afrique à la fin du XIXe siècle.'",
+      "corrige_etapes": [
+        "Étape 1 : Proposer la première grande partie sur les causes de l'impérialisme (A. Les besoins économiques des puissances industrielles, B. Les motivations politiques et le nationalisme, C. La mission civilisatrice et l'idéologie).",
+        "Étape 2 : Proposer la deuxième grande partie sur les manifestations de cet impérialisme (A. L'exploration scientifique et géographique, B. La course aux clochers et la Conférence de Berlin de 1884-1885, C. L'imposition des administrations coloniales)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Rédaction guidée d'une introduction de dissertation",
+      "enonce": "Rédigez l'introduction complète (accroche, définition, problématique, annonce du plan) pour le sujet de BFEM : 'La crise économique de 1929 et ses répercussions dans le monde.'",
+      "corrige_etapes": [
+        "Étape 1 : Rédiger l'accroche évoquant le krach boursier de Wall Street en octobre 1929.",
+        "Étape 2 : Définir la crise de 1929 comme un effondrement financier parti des États-Unis et s'étendant à l'économie réelle mondiale.",
+        "Étape 3 : Poser la problématique sur la propagation et la profondeur de la crise.",
+        "Étape 4 : Annoncer le plan en deux axes (les origines et la propagation de la crise, puis les conséquences économiques et sociales mondiales)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le rôle principal de la problématique dans une dissertation historique ?",
+      "options": [
+        "Raconter l'histoire de manière chronologique",
+        "Poser la question centrale à laquelle tout le devoir va répondre",
+        "Donner la liste des dates importantes",
+        "Conclure le devoir en une seule phrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "La problématique est la question directrice qui donne tout son sens à l'argumentation du devoir."
+    },
+    {
+      "question": "Que doit contenir obligatoirement l'introduction d'une dissertation ?",
+      "options": [
+        "Uniquement un résumé du cours",
+        "Une liste de questions sans rapport",
+        "Une accroche, la définition des termes, la problématique et l'annonce du plan",
+        "Une bibliographie complète"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'introduction obéit à une structure canonique stricte incluant l'accroche, la définition, la problématique et l'annonce du plan."
+    },
+    {
+      "question": "Que signifie délimiter les bornes chronologiques d'un sujet ?",
+      "options": [
+        "Choisir les pays à étudier",
+        "Fixer la date de début et la date de fin de la période étudiée",
+        "Écrire le texte en un temps limité",
+        "Classer les rois par ordre alphabétique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les bornes chronologiques définissent strictement le cadre temporel pour éviter le hors-sujet."
+    },
+    {
+      "question": "Quel est le rôle d'une transition dans un devoir de dissertation ?",
+      "options": [
+        "Remplacer la conclusion",
+        "Faire le lien logique entre deux parties en résumant et en annonçant la suite",
+        "Changer de sujet complètement",
+        "Corriger les fautes d'orthographe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La transition assure la fluidité et montre le cheminement logique de la pensée de l'élève."
+    },
+    {
+      "question": "Que doit contenir la conclusion d'une dissertation historique ?",
+      "options": [
+        "Des idées nouvelles non étudiées dans le corps du texte",
+        "Un bilan synthétique et une ouverture historique",
+        "Une critique du professeur",
+        "La liste des sources bibliographiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conclusion dresse le bilan des arguments développés et s'ouvre sur une perspective historique ultérieure."
+    }
+  ],
+  "fiche_memo": [
+    "L'analyse du libellé exige l'identification rigoureuse des mots-clés, du cadre spatial et des bornes chronologiques.",
+    "La problématique est une question formulée qui exprime le problème central du sujet.",
+    "L'introduction se rédige en un seul paragraphe structuré : accroche, définition, problématique, annonce du plan.",
+    "Le plan doit comporter des parties équilibrées et des transitions fluides.",
+    "La conclusion comprend impérativement un bilan synthétique et une ouverture historique.",
+    "La dissertation historique n'est pas une récitation de cours, mais une argumentation construite."
+  ],
+  "lexique": [
+    {
+      "terme": "Dissertation",
+      "definition": "Exercice écrit consistant à rédiger une composition argumentée autour d'un sujet historique précis."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Angle d'attaque ou question centrale qui guide toute la démonstration d'un devoir."
+    },
+    {
+      "terme": "Bornes chronologiques",
+      "definition": "Limites de temps (dates de début et de fin) imposées par l'étude d'un sujet historique."
+    },
+    {
+      "terme": "Transition",
+      "definition": "Phrase ou paragraphe de liaison assurant le passage logique entre deux grandes parties du devoir."
+    },
+    {
+      "terme": "Bilan",
+      "definition": "Synthèse des principaux résultats et arguments démontrés dans la conclusion."
+    },
+    {
+      "terme": "Ouverture",
+      "definition": "Élargissement de la réflexion historique en fin de conclusion vers un événement ou une période ultérieure."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Chapitre méthodologique consacré à l'exercice de la dissertation historique en classe de troisième, détaillant l'analyse du libellé, la formulation de la problématique, la construction du plan et la rédaction de l'introduction et de la conclusion."
+}

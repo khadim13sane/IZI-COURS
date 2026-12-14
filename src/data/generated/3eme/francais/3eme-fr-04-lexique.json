@@ -1,0 +1,262 @@
+{
+  "id": "3eme-fr-04-lexique",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "francais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Le lexique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser un mot en contexte à travers la polysémie et le champ sémantique",
+    "Maîtriser la formation des mots et la notion de famille de mots",
+    "Identifier et manier les figures de style exigées au BFEM (oxymore, métonymie, périphrase, ironie)",
+    "Enrichir son expression écrite pour le commentaire et l'argumentation"
+  ],
+  "prerequis": [
+    "Notions de radical, préfixe et suffixe",
+    "Reconnaissance des classes grammaticales",
+    "Premières approches des figures d'analogie (comparaison, métaphore)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Polysémie et champs sémantiques",
+      "explication_complete": [
+        "La langue française se caractérise par sa richesse et sa complexité, où un même signe linguistique peut revêtir plusieurs acceptions selon le contexte dans lequel il est employé. C'est le phénomène de la polysémie. Comprendre la polysémie est indispensable pour éviter les contresens en lecture et pour affiner son style en écriture. Un mot polysémique possède un sens premier (ou propre) et des sens seconds (ou figurés) qui s'articulent autour d'un noyau de signification commun.",
+        "Parallèlement à la polysémie, l'étude du lexique nécessite de distinguer le champ lexical du champ sémantique. Le champ lexical regroupe l'ensemble des mots qui, dans un texte, se rapportent à un même thème (par exemple, le champ lexical de la mer : navire, vague, écume, marin). En revanche, le champ sémantique concerne un mot unique et l'ensemble de ses significations et de ses emplois possibles en contexte. Maîtriser ces notions permet non seulement de décoder les intentions d'un auteur, mais aussi d'éviter les répétitions dans les rédactions et les dissertations."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Polysémie vs Monosémie",
+          "contenu": "Un mot polysémique a plusieurs sens. Un mot monosémique n'en a qu'un seul. Le sens d'un mot polysémique est toujours déterminé par son contexte immédiat (la phrase, le paragraphe, la situation d'énonciation)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser la polysémie d'un mot en épreuve",
+          "contenu": "1. Relever le mot dans le texte. 2. Identifier sa classe grammaticale. 3. Observer les mots qui l'entourent (le voisinage syntaxique et sémantique). 4. Déterminer s'il s'agit du sens propre ou d'un sens figuré. 5. Expliquer l'effet produit par cet emploi."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Étude du mot 'courant' dans un texte littéraire",
+          "contenu": "Exemple : 'Il nageait à contre-courant dans le fleuve Sénégal.' vs 'Il a des idées qui vont à contre-courant de la société.' Dans la première phrase, 'courant' a un sens physique (mouvement d'eau). Dans la seconde, il a un sens abstrait et figuré (tendance d'esprit)."
+        }
+      ],
+      "formules": [
+        "Champ lexical = Ensemble de mots de thèmes proches",
+        "Champ sémantique = Ensemble des sens d'un même mot"
+      ]
+    },
+    {
+      "titre": "2. Figures de style de troisième",
+      "explication_complete": [
+        "Les figures de style sont des procédés d'expression qui s'écartent de l'usage ordinaire de la langue pour frapper l'imagination, émouvoir ou argumenter plus efficacement. Au niveau de la classe de troisième et pour la préparation du BFEM, quatre figures méritent une attention toute particulière : l'oxymore, la métonymie, la périphrase et l'ironie.",
+        "L'oxymore associe dans un même syntagme deux mots aux sens opposés (ex. : un silence assourdissant). La métonymie remplace un terme par un autre qui lui est lié par un rapport logique (le contenant pour le contenu, la cause pour l'effet). La périphrase remplace un mot par une expression descriptive qui le définit (ex. : la ville aux deux mers pour désigner une cité portuaire). Enfin, l'ironie consiste à dire le contraire de ce que l'on pense pour faire rire, critiquer ou faire réfléchir."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Reconnaissance de l'oxymore",
+          "contenu": "L'oxymore rapproche deux mots de sens contraires (souvent un nom et un adjectif) pour créer une réalité nouvelle et saisissante. Attention à ne pas le confondre avec l'antithèse, qui oppose deux idées dans des propositions distinctes."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique au BFEM sur l'ironie",
+          "contenu": "L'ironie repose sur l'implicite et le contexte. Un énoncé ironique ne peut pas être compris hors de sa situation d'énonciation. Il faut toujours chercher l'indice textuel (guillemets, exagération, ton) qui trahit la distance de l'auteur."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'une périphrase et d'une métonymie",
+          "contenu": "Périphrase : 'Le dromafTèbe du désert' ou 'L'astre du jour' (le soleil). Métonymie : 'Boire un verre' (le contenant pour le contenu) ou 'Lire un Sembène Ousmane' (l'auteur pour son œuvre)."
+        }
+      ],
+      "formules": [
+        "Oxymore = Adjectif + Nom antithétiques",
+        "Métonymie = Substitution par contiguïté"
+      ]
+    },
+    {
+      "titre": "3. Enrichir son expression écrite",
+      "explication_complete": [
+        "Pour réussir les épreuves de français au BFEM, qu'il s'agisse de la rédaction, de la dictée ou du commentaire de texte, l'élève doit faire preuve de rigueur lexicale. L'utilisation d'un vocabulaire précis, varié et nuancé témoigne d'une maîtrise de la langue française.",
+        "L'enrichissement de l'expression passe par la connaissance de la formation des mots (dérivation par préfixation et suffixation, composition) et par l'évitement des termes passe-partout comme 'chose', 'faire', 'dire' ou 'beau'. En argumentation, le choix des verbes introducteurs d'opinion (soutenir, affirmer, contester, nuancer) et des connecteurs logiques structure solidement la pensée et convainc le lecteur."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Bannir les mots faibles",
+          "contenu": "Remplacez 'il y a' par des verbes d'état ou de localisation précis (se dresse, abonde, subsiste). Remplacez 'faire' par accomplir, concevoir, façonner, exécuter selon le contexte."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Famille de mots et dérivation",
+          "contenu": "Une famille de mots regroupe tous les mots formés sur un même radical. L'ajout d'un préfixe modifie le sens (souvent par opposition ou répétition), tandis que l'ajout d'un suffixe modifie généralement la classe grammaticale."
+        }
+      ],
+      "formules": [
+        "Radical + Préfixe = Mot dérivé à sens modifié",
+        "Radical + Suffixe = Mot dérivé à classe modifiée"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification de la polysémie",
+      "enonce": "Soit le mot 'compte' dans les phrases suivantes : 1. Il a vérifié son compte bancaire à la fin du mois. 2. L'enfant a appris à compter jusqu'à cent. 3. Le conteur captivait son auditoire par son compte merveilleux. 4. Elle a perdu le compte de ses amis à Dakar. Donnez le sens précis du mot 'compte' ou de son radical verbal dans chaque phrase.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la phrase 1. 'Compte' désigne ici un solde financier, une somme d'argent.",
+        "Étape 2 : Analyser la phrase 2. 'Compter' est un verbe qui signifie énumérer des nombres dans l'ordre.",
+        "Étape 3 : Analyser la phrase 3. 'Compte' (ou conte) désigne un récit traditionnel, une histoire.",
+        "Étape 4 : Analyser la phrase 4. 'Le compte' signifie la quantité exacte, le calcul des unités."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Reconnaissance des figures de style",
+      "enonce": "Identifiez la figure de style présente dans chacune de ces phrases inspirées de la littérature sénégalaise : a) 'Cette obscure clarté qui tombe des étoiles.' b) 'Il a bu la mort dans cette coupe empoisonnée.' c) 'La perle de l'Atlantique s'endort sous le soleil de minuit.' d) 'Quel magnifique travail! Tu as obtenu zéro sur vingt.'",
+      "corrige_etapes": [
+        "Phrase a : 'obscure clarté' associe deux termes opposés -> Oxymore.",
+        "Phrase b : 'boire la mort' remplace le poison par sa conséquence fatale -> Métonymie.",
+        "Phrase c : 'La perle de l'Atlantique' désigne une ville côtière par une périphrase.",
+        "Phrase d : Dire qu'un zéro est un magnifique travail pour signifier l'échec -> Ironie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Création d'un champ lexical contextualisé",
+      "enonce": "Rédigez un paragraphe argumentatif de 8 à 10 lignes sur l'importance du civisme à l'école, dans lequel vous intégrerez obligatoirement six mots appartenant au champ lexical de la justice et des lois.",
+      "corrige_etapes": [
+        "Étape 1 : Sélectionner six mots du champ lexical de la justice (ex. : règle, sanction, devoir, équité, droit, respect).",
+        "Étape 2 : Rédiger l'introduction du paragraphe en posant le problème du civisme.",
+        "Étape 3 : Insérer harmonieusement les termes sélectionnés au sein de l'argumentation.",
+        "Étape 4 : Conclure en soulignant l'harmonie nécessaire au sein de la communauté scolaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Analyse lexicale et stylistique (Type BFEM)",
+      "enonce": "Dans un texte littéraire décrivant le marché de Tilène à Thiès, l'auteur écrit : 'C'était une fourmilière humaine où le vacarme assourdissant des charrettes et des klaxons composait une douce mélodie urbaine.' 1. Relevez l'oxymore présent dans cet extrait et expliquez son effet. 2. Analysez la métaphore filée ou la comparaison contenue dans 'fourmilière humaine'.",
+      "corrige_etapes": [
+        "Étape 1 : Relever l'oxymore : 'vacarme assourdissant' associé à 'douce mélodie'.",
+        "Étape 2 : Expliquer l'oxymore : Il met en valeur le contraste saisissant entre le bruit chaotique du marché et la poésie que l'auteur trouve dans cette animation populaire.",
+        "Étape 3 : Analyser 'fourmilière humaine' : C'est une métaphore qui compare l'agitation des habitants du marché au travail incessant des fourmis, soulignant le mouvement et la densité de la foule."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'un mot polysémique ?",
+      "options": [
+        "Un mot qui n'a qu'un seul sens",
+        "Un mot qui possède plusieurs sens selon le contexte",
+        "Un mot formé à partir de plusieurs radicaux",
+        "Un mot qui a la même prononciation qu'un autre"
+      ],
+      "correctIndex": 1,
+      "explanation": "La polysémie désigne la propriété d'un mot qui a plusieurs acceptions ou significations."
+    },
+    {
+      "question": "Quelle figure de style associe deux mots aux sens opposés dans un même groupe ?",
+      "options": [
+        "La métaphore",
+        "L'oxymore",
+        "La métonymie",
+        "L'hyperbole"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'oxymore rapproche deux termes contradictoires (ex. : un silence assourdissant)."
+    },
+    {
+      "question": "Comment appelle-t-on le remplacement d'un mot par une expression descriptive ?",
+      "options": [
+        "Une périphrase",
+        "Une litote",
+        "Une ellipse",
+        "Un euphémisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "La périphrase sert à dire en plusieurs mots ce que l'on pourrait exprimer par un seul."
+    },
+    {
+      "question": "Dans l'expression 'boire un verre', de quelle figure s'agit-il ?",
+      "options": [
+        "Une personnification",
+        "Une métonymie",
+        "Une antithèse",
+        "Un oxymore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s'agit d'une métonymie car on utilise le contenant (le verre) pour désigner le contenu (la boisson)."
+    },
+    {
+      "question": "Qu'est-ce que l'ironie en littérature ?",
+      "options": [
+        "L'art de raconter des histoires vraies",
+        "Le fait de dire le contraire de ce que l'on pense pour critiquer",
+        "L'exagération excessive d'un sentiment",
+        "La répétition d'une même consonne"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ironie consiste à manier l'antiphrase pour exprimer une moquerie ou un désaccord."
+    },
+    {
+      "question": "Quelle est la différence principale entre champ lexical et champ sémantique ?",
+      "options": [
+        "Il n'y a aucune différence.",
+        "Le champ lexical concerne un thème à travers plusieurs mots, le champ sémantique concerne les sens multiples d'un seul mot.",
+        "Le champ sémantique s'applique uniquement aux verbes.",
+        "Le champ lexical est propre à la poésie."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le champ lexical rassemble divers mots d'un même thème, tandis que le champ sémantique explore la polysémie d'un terme unique."
+    }
+  ],
+  "fiche_memo": [
+    "La polysémie : un mot possède plusieurs sens définis par le contexte.",
+    "Champ lexical : ensemble de mots liés à un même thème dans un texte.",
+    "Champ sémantique : ensemble des significations d'un mot unique.",
+    "Oxymore : alliance de mots de sens opposés (ex. : clarté obscure).",
+    "Métonymie : remplacement par un rapport logique (contenant/contenu, auteur/œuvre).",
+    "Périphrase : expression qui remplace un mot par sa définition imagée.",
+    "Ironie : dire le contraire de ce que l'on pense pour faire réfléchir ou critiquer."
+  ],
+  "lexique": [
+    {
+      "terme": "Polysémie",
+      "definition": "Caractère d'un mot qui présente plusieurs sens."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble de mots se rapportant à une même idée ou un même thème."
+    },
+    {
+      "terme": "Oxymore",
+      "definition": "Figure de style qui unit deux termes de sens contraires dans un même groupe de mots."
+    },
+    {
+      "terme": "Métonymie",
+      "definition": "Figure de style remplaçant un mot par un autre qui lui est lié par un rapport de contiguïté."
+    },
+    {
+      "terme": "Périphrase",
+      "definition": "Figure consistant à remplacer un terme par une formule explicative ou descriptive."
+    },
+    {
+      "terme": "Ironie",
+      "definition": "Procédé consistant à affirmer le contraire de la vérité pour exprimer un jugement critique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Chapitre consacré à l'étude approfondie du lexique : maîtrise de la polysémie, des champs lexicaux et sémantiques, des figures de style du BFEM (oxymore, métonymie, périphrase, ironie) et techniques d'enrichissement de l'expression écrite."
+}

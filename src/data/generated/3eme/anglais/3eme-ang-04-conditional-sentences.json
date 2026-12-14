@@ -1,0 +1,247 @@
+{
+  "id": "3eme-ang-04-conditional-sentences",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Les phrases conditionnelles (Conditional Sentences)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Maîtriser les quatre types de phrases conditionnelles (Types 0, 1, 2 et 3)",
+    "Respecter la concordance des temps entre la proposition en if et la principale",
+    "Utiliser were à toutes les personnes dans le conditionnel irréel (If I were you)"
+  ],
+  "prerequis": [
+    "Maîtrise des temps de base en anglais (Present Simple, Past Simple, Present Perfect)",
+    "Connaissance des verbes modaux (will, would, could, might)",
+    "Structure de la phrase complexe (proposition subordonnée et proposition principale)"
+  ],
+  "sections": [
+    {
+      "titre": "1. Types 0 et 1 : faits certains et situations probables",
+      "explication_complete": [
+        "Les phrases conditionnelles expriment une dépendance entre deux actions ou situations : l'une ne peut se réaliser que si l'autre se produit. La structure canonique comprend une proposition subordonnée introduite par 'if' (if-clause) et une proposition principale (main clause).",
+        "Le Conditional Type 0 est employé pour exprimer des vérités générales, des lois scientifiques ou des faits avérés qui se vérifient toujours. Sur le plan grammatical, les deux propositions se mettent au Présent Simple (Present Simple + Present Simple).",
+        "Le Conditional Type 1 est utilisé pour exprimer une situation future probable, une menace, une promesse ou un avertissement ancré dans le réel. La structure associe le Présent Simple dans la proposition en 'if' et un verbe modal (généralement will, can, may, must) ou l'impératif dans la proposition principale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure des Types 0 et 1",
+          "contenu": "Type 0 : If + Present Simple, Present Simple. Exemple : If you heat ice, it melts. Type 1 : If + Present Simple, Future Simple (will + base verb) ou Modal / Impératif. Exemple : If it rains tomorrow, we will stay at home."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Inversion des propositions",
+          "contenu": "L'ordre des propositions est modulable. Lorsque la proposition en 'if' commence la phrase, elle est suivie d'une virgule. Si la principale commence la phrase, aucune virgule n'est employée. Exemple : We will stay at home if it rains tomorrow."
+        }
+      ],
+      "formules": [
+        "Type 0 : If + S + V(present), S + V(present)",
+        "Type 1 : If + S + V(present), S + will / modal + V(base)"
+      ]
+    },
+    {
+      "titre": "2. Type 2 : l'hypothèse imaginaire ou irréelle au présent",
+      "explication_complete": [
+        "Le Conditional Type 2 sert à formuler une hypothèse qui n'est pas vraie dans le moment présent ou qui relève de la pure imagination. Il exprime également un conseil ou un souhait irréalisable dans les circonstances actuelles.",
+        "Sur le plan formel, la proposition en 'if' utilise le Prétérit modal (Past Simple), tandis que la proposition principale recourt au conditionnel présent formé avec l'auxiliaire modal 'would' (ou could, might) suivi d'une base verbale.",
+        "Une règle grammaticale fondamentale s'applique au verbe 'be' dans la proposition subordonnée du Type 2 : on emploie 'were' pour toutes les personnes du singulier et du pluriel, y compris la première et la troisième personne du singulier (If I were, If he were), bien que le langage familier tolère parfois 'was'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure du Type 2",
+          "contenu": "If + S + Past Simple (were pour toutes les personnes), S + would / could / might + base verbale."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Expression du conseil avec 'If I were you'",
+          "contenu": "Enoncé : Traduire 'Si j'étais à ta place, j'étudierais plus sérieusement pour le BFEM.' Résolution : If I were you, I would study harder for the BFEM. L'utilisation de 'were' est obligatoire en anglais formel."
+        }
+      ],
+      "formules": [
+        "Type 2 : If + S + V(prétérit / were), S + would + V(base)"
+      ]
+    },
+    {
+      "titre": "3. Type 3 : l'irréel du passé et les regrets",
+      "explication_complete": [
+        "Le Conditional Type 3 est le plus complexe des quatre types fondamentaux. Il permet d'exprimer un regret concernant le passé, ou d'imaginer une situation passée totalement différente de celle qui s'est réellement produite, ainsi que les conséquences imaginaires que cela aurait entraînées.",
+        "Puisque le temps évoqué est révolu et inchangeable, la condition n'a pu se réaliser. La structure grammaticale exige le Plus-que-parfait (Past Perfect : had + participe passé) dans la proposition en 'if', et le conditionnel passé (would have + participe passé) dans la proposition principale.",
+        "L'analyse rigoureuse de cette structure exige une attention particulière aux formes contractées à l'écrit formel, où l'on évite généralement d'abréger 'had' et 'would' pour prévenir toute confusion."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure du Type 3",
+          "contenu": "If + S + Past Perfect (had + V-en), S + would have / could have / might have + V-en."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinction entre les types passés",
+          "contenu": "Ne pas confondre la contraction \"'d\" qui peut signifier 'had' (dans le if) ou 'would' (dans la principale). Il faut analyser la position dans la phrase et la nature du verbe suivant (participe passé vs base verbale)."
+        }
+      ],
+      "formules": [
+        "Type 3 : If + S + had + V-en, S + would have + V-en"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification et conjugaison des types 0 et 1",
+      "enonce": "Mettez les verbes entre parenthèses au temps qui convient pour former des conditionnelles de Type 0 ou de Type 1 selon le contexte sénégalais. 1. If you (mix) red and white, you get pink. 2. If Fatou (pass) her BFEM exam next month, her parents (buy) her a new laptop. 3. Water (boil) if you heat it to 100 degrees Celsius.",
+      "corrige_etapes": [
+        "Analyser la phrase 1 : il s'agit d'une loi physique universelle (Type 0). On utilise le Present Simple des deux côtés. Réponse : mix.",
+        "Analyser la phrase 2 : il s'agit d'une action future probable liée à un examen au Sénégal (Type 1). Proposition en 'if' au Present Simple (passes) et principale au Future Simple (will buy).",
+        "Analyser la phrase 3 : fait scientifique avéré (Type 0). Les deux verbes sont au Present Simple : boils."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pratique du conditionnel irréel (Type 2)",
+      "enonce": "Complétez les phrases suivantes en utilisant le Conditional Type 2 avec le verbe correct. 1. If I (be) the mayor of Dakar, I (build) more sports facilities for teenagers. 2. If Moussa (have) more money, he (travel) to Saint-Louis this weekend. 3. What (you / do) if you (win) the national lottery?",
+      "corrige_etapes": [
+        "Phrase 1 : Hypothèse irréelle au présent. Utilisation obligatoire de 'were' pour le verbe être, et 'would build' dans la principale. If I were the mayor of Dakar, I would build...",
+        "Phrase 2 : Hypothèse au présent. Prétérit de 'have' qui est 'had', et 'would travel' dans la principale. If Moussa had more money, he would travel...",
+        "Phrase 3 : Forme interrogative. Structure : What would you do if you won... ?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Regrets et situations passées (Type 3)",
+      "enonce": "Exprimez des regrets en transformant les phrases au Conditional Type 3. Contexte : Un élève a échoué à son contrôle de mathématiques à Thiès. 1. He did not revise his lessons, so he failed the test. -> If he ..., he .... 2. We missed the bus because we woke up late. -> If we ..., we ....",
+      "corrige_etapes": [
+        "Phrase 1 : Le fait réel est au passé simple (did not revise / failed). On applique le Type 3 (had revised / would not have failed). If he had revised his lessons, he would not have failed the test.",
+        "Phrase 2 : Fait réel (woke up / missed). Application du Type 3 : If we had not woken up late, we would not have missed the bus."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Révision globale type BFEM",
+      "enonce": "Traduisez les phrases suivantes en anglais en respectant scrupuleusement les structures conditionnelles. 1. Si tu viens à l'école de bonne heure, tu comprendras la leçon d'anglais. 2. Si j'étais riche, j'aiderais toutes les familles nécessiteuses de mon quartier. 3. S'il n'avait pas plu hier après-midi, nous aurions joué au football sur le terrain municipal.",
+      "corrige_etapes": [
+        "Phrase 1 : Condition réelle probable (Type 1). 'If you come to school early, you will understand the English lesson.'",
+        "Phrase 2 : Hypothèse irréelle au présent (Type 2, avec 'were'). 'If I were rich, I would help all the needy families in my neighborhood.'",
+        "Phrase 3 : Regret passé (Type 3). 'If it had not rained yesterday afternoon, we would have played football on the municipal pitch.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel type de conditionnelle exprime une vérité générale ou scientifique ?",
+      "options": [
+        "Type 0",
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Type 0 utilise le Present Simple dans les deux propositions pour exprimer des faits permanents ou des vérités générales."
+    },
+    {
+      "question": "Quelle est la structure correcte pour le Conditional Type 1 ?",
+      "options": [
+        "If + Past Simple, would + base verb",
+        "If + Present Simple, will + base verb",
+        "If + Past Perfect, would have + past participle",
+        "If + Present Simple, Present Simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Type 1 associe le Present Simple (dans la proposition en if) et le Future Simple avec will (dans la principale)."
+    },
+    {
+      "question": "Dans le Conditional Type 2, quelle forme du verbe 'be' emploie-t-on traditionnellement pour toutes les personnes ?",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "been"
+      ],
+      "correctIndex": 2,
+      "explanation": "Au conditionnel irréel (Type 2), on utilise 'were' à toutes les personnes, y compris 'If I were', 'If he were'."
+    },
+    {
+      "question": "Traduisez mentalement : 'Si j'avais su, j'isole la phrase.' Quel type conditionnel faut-il utiliser pour un regret passé ?",
+      "options": [
+        "Type 0",
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le Type 3 (If + Past Perfect, would have + participe passé) est dédié aux regrets et aux situations irréelles dans le passé."
+    },
+    {
+      "question": "Complétez : 'If she studies hard, she ... her exams.'",
+      "options": [
+        "passes",
+        "will pass",
+        "would pass",
+        "would have passed"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est une conditionnelle de Type 1 (probabilité future). La proposition principale prend 'will' suivi de la base verbale."
+    },
+    {
+      "question": "Quelle proposition principale correspond à : 'If I had enough money, ...'",
+      "options": [
+        "I will buy a car",
+        "I buy a car",
+        "I would buy a car",
+        "I would have bought a car"
+      ],
+      "correctIndex": 2,
+      "explanation": "La subordonnée 'If I had enough money' est au Prétérit (Type 2). La principale requiert donc 'would' + base verbale."
+    }
+  ],
+  "fiche_memo": [
+    "Type 0 : If + Present Simple -> Present Simple (Vérités générales).",
+    "Type 1 : If + Present Simple -> will + base verb (Situations futures probables).",
+    "Type 2 : If + Past Simple (were pour tous) -> would + base verb (Hypothèse irréelle au présent).",
+    "Type 3 : If + Past Perfect -> would have + past participle (Regrets et passé irréel).",
+    "L'ordre des propositions est interchangeable ; aucune virgule n'est requise si la proposition principale commence la phrase.",
+    "L'expression consacrée pour donner un conseil est 'If I were you, I would...'"
+  ],
+  "lexique": [
+    {
+      "terme": "Conditional sentence",
+      "definition": "Phrase complexe exprimant une condition et sa conséquence, composée d'une subordonnée en 'if' et d'une principale."
+    },
+    {
+      "terme": "If-clause",
+      "definition": "Proposition subordonnée introduite par la conjonction 'if' qui énonce la condition."
+    },
+    {
+      "terme": "Main clause",
+      "definition": "Proposition principale qui exprime le résultat ou la conséquence de la condition."
+    },
+    {
+      "terme": "Hypothesis",
+      "definition": "Supposition ou prémisse posée comme base d'un raisonnement ou d'une situation imaginaire."
+    },
+    {
+      "terme": "Regret",
+      "definition": "Sentiment de contrariété face à un fait passé que l'on souhaiterait autre, exprimé en anglais par le Type 3."
+    },
+    {
+      "terme": "Modal auxiliary",
+      "definition": "Verbe auxiliaire (will, would, could, might) indispensable pour former les conséquences des types 1, 2 et 3."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des quatre types de phrases conditionnelles en anglais (Types 0, 1, 2 et 3), de la concordance des temps et de l'emploi du subjonctif were pour le conditionnel irréel."
+}

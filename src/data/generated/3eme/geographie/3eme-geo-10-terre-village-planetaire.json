@@ -1,0 +1,256 @@
+{
+  "id": "3eme-geo-10-terre-village-planetaire",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "La planète Terre, un village ?",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Comprendre l'origine et le sens de l'expression village planetaire de Marshall McLuhan",
+    "Montrer les preuves d'une interdependance croissante dans les domaines economique, culturel, climatique et sanitaire",
+    "Nuancer cette image en rappelant les fractures persistantes telles que les inegalites, les frontieres, les conflits et les replis identitaires"
+  ],
+  "prerequis": [
+    "La mondialisation et ses acteurs en geographie",
+    "Les inegalites de developpement entre pays du Nord et pays du Sud",
+    "Les reseaux de communication et les transports a l'echelle mondiale"
+  ],
+  "sections": [
+    {
+      "titre": "1. Pourquoi parle-t-on de village planetaire ?",
+      "explication_complete": [
+        "L'expression de village planetaire a ete popularisee au debut des annees 1960 par le philosophe et theoreticien canadien de la communication Marshall McLuhan. A travers cette formule evocative, l'auteur cherchait a rendre compte de la maniere dont les progres foudroyants des technologies de l'information et de la communication (TIC) reduisaient les distances espace-temps. Sur un plan strictement geographique, la Terre ne rapetisse pas physiquement, mais l'abolition progressive des distances par la vitesse des echanges donne l'impression que l'humanite vit desormais dans un espace unique, interconnecte et de taille restreinte, a l'image d'un village traditionnel.",
+        "Cette compression spatio-temporelle repose d'abord sur la revolution des transports et des communications. Les avancees de l'aviation civile, le developpement des reseaux de fibres optiques sous-marines, la generalisation de la telephonie mobile et l'expansion d'Internet permettent desormais de relier n'importe quel point de la planete a un autre en quelques secondes ou en quelques heures. Un appel telephonique ou un transfert de donnees entre Dakar, Paris et Tokyo est instantane, tout comme le deplacement d'un voyageur traversant plusieurs continents en moins d'une journee.",
+        "Sur le plan economique, cette interconnexion se traduit par l'emergence d'un marche mondial unifie ou les capitaux, les marchandises et les services circulent de maniere fluide. Les entreprises multinationales (EMN) organisent leur production a l'echelle de la planete grace a la fragmentation de la chaine de valeur. Un smartphone concu aux Etats-Unis, assemble en Chine avec des composants fabriques au Japon et a Taiwan, et commercialise au Senegal illustre parfaitement cette interdependance economique.",
+        "Enfin, le village planetaire se manifeste a travers le partage d'une culture de masse globalisee et la prise de conscience des defis planetaires communs. Les flux d'informations et les reseaux sociaux favorisent la diffusion instantanee d'idees, de modes de vie, de productions culturelles et d'evenements mediatiques suivis en direct par des milliards d'individus. De plus, des problematiques comme le rechauffement climatique, la preservation de la biodiversite ou les crises sanitaires mondiales rappellent que l'humanite partage un destin commun indissociable."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition du village planetaire",
+          "contenu": "Le village planetaire designe la reduction de la planete a l'echelle d'un village grace a l'abolition des distances par les technologies de l'information, des transports et l'intensification des echanges economiques et culturels.",
+          "conclusion": "Cette expression met en relief l'interdependance generalisee des societes humaines."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration par les telecommunications au Senegal",
+          "contenu": "La generalisation de l'Internet a haut debit et la couverture 4G/5G au Senegal permettent aux jeunes entrepreneurs dakarois de gerer des entreprises de services numeriques (start-ups) destinees a des clients en Europe ou en Amerique du Nord sans quitter le territoire national.",
+          "conclusion": "La proximite virtuelle abolit la distance geographique."
+        }
+      ],
+      "formules": [
+        "Compression spatio-temporelle = Reduction perue des distances / Vitesse accrue des transports et communications"
+      ]
+    },
+    {
+      "titre": "2. Les limites du village : un monde encore divise",
+      "explication_complete": [
+        "S'il est seduisant de comparer la Terre a un village, cette image presente d'importantes limites theoriques et empiriques et risque de masquer la realite d'un monde profondement fragmente et inegalitaire. Dans un veritable village, les habitants partagent generalement un espace de proximite, des regles communes et une solidarite organique. Sur la planete Terre, la realite est tout autre : les inegalites de developpement socio-economique creusent des abimes entre les populations.",
+        "La fracture numerique illustre de maniere eclatante ces disparites. Alors que les pays de la Triade (Amerique du Nord, Europe occidentale, Asie de l'Est) et les couches aisees des pays en developpement beneficient d'un acces illimite et ultra-rapide aux technologies numeriques, des millions d'individus, notamment dans les zones rurales d'Afrique subsaharienne ou d'Asie du Sud, n'ont pas acces a l'electricite de maniere fiable, encore moins a Internet. Pour ces populations, le village planetaire releve de l'abstraction.",
+        "Parallelement, les frontieres et les barrieres nationales ne cessent de se durcir. Loin d'un monde sans visas ni douanes, on assiste a la proliferation de murs frontaliers, de politiques migratoires restrictives et au renforcement des controles etatiques. Les inegalites de richesse font des frontieres des zones de tension majeure, ou des migrants fuient la pauvrete ou les conflits au peril de leur vie, se heurtant a des barriere juridiques et materielles impermeables.",
+        "Enfin, les conflits geopolitiques, les nationalismes exacerbess et les replis identitaires contredisent l'idee d'une harmonie universelle. Les rivalites entre puissances pour le controle des ressources energetiques et strategiques, les guerres regionales et la montee des intolerances culturelles ou religieuses prouvent que la planete reste un espace de confrontations et de fractures profondes, bien loin de la concorde villageoise."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Piege a eviter en dissertation",
+          "contenu": "Ne pas affirmer que la mondialisation a supprime toutes les frontieres. Dire que les frontieres se deplacent, se virtualisent pour les capitaux mais se durcissent et se renforcent pour les hommes les plus vulnerables.",
+          "conclusion": "Nuancer systematiquement l'idee de fluidite universelle."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser les limites du village planetaire",
+          "contenu": "Pour traiter ce sujet au BFEM, structurez votre argumentation en opposant la fluidite des flux (capitaux, informations) aux rigidites des barriere (frontieres physiques, inegalites d'acces aux services de base).",
+          "conclusion": "L'analyse critique est la cle d'une bonne note en geographie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Vers une citoyennete mondiale responsable",
+      "explication_complete": [
+        "Face aux defis globaux qui transcendent les frontieres nationales, l'emergence d'une conscience citoyenne planetaire apparait comme une necessite absolue. Les crises climatiques, les pandemies, la securite alimentaire ou la preservation des biens communs de l'humanite (les oceans, l'atmosphere, les grandes forets) ne peuvent etre resolues par des etats agissant de maniere isolee. C'est le principe du multilateralisme et de la cooperation internationale.",
+        "La citoyennete mondiale ne remplace pas la citoyennete nationale ou locale, mais elle la complete en y ajoutant une dimension de responsabilite solidaire. Elle implique que chaque citoyen, qu'il vive a Dakar, New York, Tokyo ou Buenos Aires, prenne conscience que ses modes de consommation et ses actes ont des impacts environnementaux et humains a l'autre bout du monde. Par exemple, la surconsommation dans les pays du Nord engendre des dechets electroniques qui finissent souvent dans des decharges a ciel ouvert en Afrique de l'Ouest, posant des problemes sanitaires et ecologiques graves.",
+        "Les mouvements de la societe civile internationale, les organisations non gouvernementales (ONG), les mobilisations de la jeunesse pour le climat (a l'image de initiatives menees dans les ecoles et universites au Senegal et dans le monde) illustrent la vitalite de cette conscience collective. Des accords internationaux sur le climat (COP) aux objectifs de developpement durable (ODD) des Nations Unies, la commun tente de batir des regles communes pour reguler la globalisation et preserver l'habitabilite de la Terre.",
+        "Ainsi, pour que le village planetaire devienne un espace de paix, de justice et de developpement durable, il est impératif de depasser la simple logique marchande et concurrentielle au profit d'une gouvernance mondiale renforcee et equitable, fondee sur le respect des droits humains et la solidarite intergenerationnelle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition de la citoyennete mondiale",
+          "contenu": "La citoyennete mondiale est la conscience d'appartenir a une communaute humaine partageant un destin commun sur une planete aux ressources limitees, impliquant des devoirs de solidarite et de preservation de l'environnement.",
+          "conclusion": "Elle appelle a une action locale connectee a une vision globale."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Lutte contre la peche illegale au large des cotes senegalaises",
+          "contenu": "La preservation des ressources halieutiques au Senegal necessite une cooperation internationale entre l'Etat senegalais, les pays voisins (Mauritanie, Gambie) et l'Union Europeenne pour surveiller les navires-usines etrangers.",
+          "conclusion": "C'est l'illustration concrete qu'un probleme local possede des causes et des solutions globales."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des facteurs de la compression spatio-temporal",
+      "enonce": "Citez trois innovations technologiques majeures qui ont permis de realiser la vision du village planetaire de Marshall McLuhan et expliquez brievement pour chacune son impact sur la reduction des distances.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier la premiere innovation, par exemple les cables sous-marins a fibre optique. Explication : ils permettent le transport instantane de millions de donnees informatiques et d'appels entre les continents.",
+        "Etape 2 : Identifier la deuxieme innovation, l'aviation civile moderne (avions a reaction). Explication : elle permet de transporter des passagers d'un continent a un autre en moins de vingt-quatre heures.",
+        "Etape 3 : Identifier la troisieme innovation, la telephonie mobile et Internet haut debit (4G/5G). Explication : ils permettent une communication en temps reel et l'acces instantane a l'information mondiale depuis n'importe quel terminal mobile."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Etude de cas : La fracture numerique entre le Nord et le Sud",
+      "enonce": "Dans un paragraphe argumente d'une dizaine de lignes, montrez en quoi la fracture numerique contredit l'idee d'un village planetaire homogene, en prenant des exemples concrets entre l'Europe et l'Afrique subsaharienne.",
+      "corrige_etapes": [
+        "Etape 1 : Poser le paradoxe. Le village planetaire suppose une connexion universelle, or la fracture numerique etablit une separation nette entre connectes et deconnectes.",
+        "Etape 2 : Apporter des donnees ou arguments comparatifs. En Europe, le taux de penetration d'Internet depasse 90 % avec une couverture haut debit generalisee, facilitant le teletravail et l'e-education.",
+        "Etape 3 : Montrer la realite dans les zones rurales d'Afrique subsaharienne, ou le manque d'infrastructure electrique de base et le cout eleve des abonnements freinent l'acces aux technologies.",
+        "Etape 4 : Conclure en affirmant que le village planetaire est une realite privilegiee pour une minorite connectee, tandis que les exclus vivent en marge de cette revolution."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation de geographie (Sujet type BFEM)",
+      "enonce": "Sujet : Peut-on affirmer aujourd'hui que la planete Terre est devenue un village ? Redigez l'introduction et le plan detaille de votre devoir.",
+      "corrige_etapes": [
+        "Etape 1 : Redaction de l'introduction. Amenee : la reference a Marshall McLuhan et au concept de village planetaire grace aux TIC. Definition des termes : mondialisation, interdependance. Problematique : Dans quelle mesure la planete est-elle un espace unifie et interdependant, tout en restant marque par des fractures economiques et spatiales profondes ? Annonce du plan : 1. Les manifestations de l'unite et de l'interdependance planetaires. 2. Les limites et les fractures qui persistent. 3. Vers la necessite d'une responsabilite partagee.",
+        "Etape 2 : Plan detaille de la partie 1 (Unite). A. La revolution des transports et des communications (abolition des distances). B. L'economie mondialisee et l'interdependance des marches (chaines de valeur, EMN).",
+        "Etape 3 : Plan detaille de la partie 2 (Fractures). A. Les inegalites de developpement et la fracture numerique. B. Le renforcement des frontieres et les conflits geopolitiques.",
+        "Etape 4 : Plan detaille de la partie 3 (Responsabilite). A. Les defis globaux exigeant une action collective (climat, sante). B. L'emergence d'une citoyennete mondiale et du multilateralisme."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Schema fonctionnel des flux et des barrieres mondiales",
+      "enonce": "Realisez un schema de synthese representant les flux mondiaux qui unissent la planete et les obstacles qui la divisent.",
+      "corrige_etapes": [
+        "Etape 1 : Dessiner un globe terrestre central symbolisant la Terre.",
+        "Etape 2 : Tracer des fleches multidirectionnelles epaisses representant les flux de capitaux, d'informations et de marchandises entre les poles de la Triade et les pays emergents.",
+        "Etape 3 : Tracer des barrieres ou des murs de separation (lignes hachees rouges) representant les frontieres securitaires et la fracture numerique.",
+        "Etape 4 : Ajouter une legende claire et un titre approprie au schema."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema conceptuel montrant d'un cote des flux rapides de capitaux et d'informations reliant les grandes metropoles mondiales, et de l'autre des barrieres physiques et numeriques separant les pays deverses dans la pauvrete."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui a popularise l'expression village planetaire au debut des annees 1960 ?",
+      "options": [
+        "Albert Jacquard",
+        "Marshall McLuhan",
+        "Kofi Annan",
+        "Elie Reclus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marshall McLuhan est le theoreticien canadien des media qui a forge l'expression village planetaire pour decrire l'impact des technologies de communication."
+    },
+    {
+      "question": "Quel facteur principal contribue le plus a la reduction de la distance espace-temps ?",
+      "options": [
+        "L'augmentation de la population mondiale",
+        "La diminution des terres agricoles",
+        "La revolution des transports et des TIC",
+        "L'expansion des zones arides"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ce sont les progres fulgurants de l'aviation, des telecommunications et d'Internet qui accelerent les echanges et compressent l'espace-temps."
+    },
+    {
+      "question": "Que met en evidence la notion de fracture numerique ?",
+      "options": [
+        "L'egalite parfaite d'acces a Internet dans le monde",
+        "La disparite d'acces aux technologies de l'information entre regions et populations",
+        "La disparition complete de la television au profit de la radio",
+        "L'unification des systemes informatiques mondiaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fracture numerique designe la fosse qui separe les connectes des deconnectes, illustrant les inegalites de developpement."
+    },
+    {
+      "question": "Laquelle de ces affirmations caracterise le mieux les frontieres dans le monde actuel ?",
+      "options": [
+        "Elles ont toutes ete supprimees par les accords de libre-echange",
+        "Elles sont totalement impermeables pour tous les flux",
+        "Elles se durcissent pour les hommes vulnerables tout en s'effacant pour les capitaux",
+        "Elles n'existent plus que sur les cartes anciennes"
+      ],
+      "correctIndex": 2,
+      "explanation": "La mondialisation liberalise les flux immateriels et financiers, mais renforce les controles et les barrieres physiques pour les flux migratoires."
+    },
+    {
+      "question": "Quel defi global necessite imperativement une cooperation internationale ?",
+      "options": [
+        "La celebration des fetes nationales locales",
+        "Le rechauffement climatique et la preservation de l'environnement",
+        "La fixation des monnaies nationales de maniere isolee",
+        "L'interdiction des echanges culturels transfrontaliers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rechauffement climatique ignore les frontieres et exige une reponse solidaire et multilateraliste de tous les etats."
+    },
+    {
+      "question": "Qu'est-ce qu'une entreprise multinatioanale (EMN) illustre dans le village planetaire ?",
+      "options": [
+        "L'autarcie economique totale de chaque pays",
+        "La fragmentation de la chaine de valeur a l'echelle mondiale",
+        "La fin de toute production industrielle dans les pays du Sud",
+        "L'absence d'echange commercial entre continents"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les EMN organisent la production en decomposant les etapes de fabrication dans plusieurs pays, illustrant l'interdependance economique."
+    }
+  ],
+  "fiche_memo": [
+    "Marshall McLuhan a popularise le concept de village planetaire dans les annees 1960 grace aux progres des TIC.",
+    "La compression spatio-temporal designe l'acceleration des transports et des communications qui rapproche virtuellement les territoires.",
+    "L'interdependance mondiale se manifeste dans les domaines economique, culturel, climatique et sanitaire.",
+    "La fracture numerique et les inegalites de developpement constituent les principales limites de l'image du village.",
+    "Les frontieres se renforcent pour les migrations humaines malgre la fluidite des flux financiers.",
+    "La citoyennete mondiale implique une responsabilite partagee face aux defis globaux et environnementaux."
+  ],
+  "lexique": [
+    {
+      "terme": "Village planetaire",
+      "definition": "Expression designant la planete vue comme un espace unifie et interconnecte ou les distances sont abolies par les technologies."
+    },
+    {
+      "terme": "Compression spatio-temporelle",
+      "definition": "Phenomene par lequel la perception de la distance diminue en raison de l'acceleration des vitesses de transport et de communication."
+    },
+    {
+      "terme": "Fracture numerique",
+      "definition": "Inegalite d'acces aux technologies de l'information et de la communication, notamment entre pays du Nord et pays du Sud."
+    },
+    {
+      "terme": "Interdependance",
+      "definition": "Situation de dependance mutuelle entre plusieurs acteurs ou pays dont les economies et les destins sont lies."
+    },
+    {
+      "terme": "Multilateralisme",
+      "definition": "Mode de relations internationales fondé sur la cooperation entre plusieurs etats pour resoudre des problemes communs."
+    },
+    {
+      "terme": "Citoyennete mondiale",
+      "definition": "Conscience d'appartenir a la communaute humaine globale et engagement pour la solidarite et la preservation de la planete."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude critique de la notion de village planetaire, analysant les facteurs d'interconnexion mondiale et les fractures persistantes."
+}

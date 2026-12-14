@@ -1,0 +1,260 @@
+{
+  "id": "3eme-ang-11-comparatives-superlatives",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Comparatifs et superlatifs",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former les comparatifs et superlatifs des adjectifs courts, longs et irréguliers",
+    "Exprimer l egalite et l inferiorite",
+    "Utiliser les doubles comparatifs pour exprimer la progression et la proportion"
+  ],
+  "prerequis": [
+    "Connaissance de la structure de base de la phrase en anglais",
+    "Identification des adjectifs et de leurs fonctions elementaires",
+    "Maitrise des notions de quantite et de qualite au niveau du cycle moyen"
+  ],
+  "sections": [
+    {
+      "titre": "1. Adjectifs courts, longs et irreguliers",
+      "explication_complete": [
+        "L expression de la comparaison en anglais depend fondamentalement de la structure syllabique de l adjectif qualifiant. On distingue ainsi les adjectifs dits courts de ceux dits longs, auxquels s ajoutent des cas irreguliers incontournables.",
+        "Pour les adjectifs courts, c est-a-dire composes d une seule syllabe ou de deux syllabes se terminant par -y, -le, -ow ou -er, le comparatif de superiorite se forme en ajoutant le suffixe -er suivi de la conjonction than. Le superlatif se construit quant a lui en faisant preceder l adjectif modifie par l article defini the et en lui apposant le suffixe -est.",
+        "Pour les adjectifs longs, comprenant deux syllabes ou plus et ne respectant pas les criteres des adjectifs courts, l operation morphologique change. On utilise l adverbe more pour le comparatif de superiorite et the most pour le superlatif, places immediatement avant l adjectif qui demeure inchange.",
+        "Enfin, certains adjectifs courants possedent des formes irregulieres qu il convient d memoriser strictement, telles que good, bad ou far, dont les derivations en comparatif et superlatif echappent aux regles generales de suffixation ou de prefixation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formation generale des comparatifs et superlatifs",
+          "contenu": "Adjectifs courts (1 syllabe) : Adjectif + -er + than (comparatif) / the + Adjectif + -est (superlatif). Exemple : tall - taller than - the tallest. Adjectifs longs (2 syllabes ou plus) : more + Adjectif + than (comparatif) / the most + Adjectif (superlatif). Exemple : beautiful - more beautiful than - the most beautiful.",
+          "conclusion": "Il faut toujours compter les syllabes prononcees de l adjectif avant d appliquer la regle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Cas particuliers orthographiques",
+          "contenu": "1. Consonne + voyelle + consonne : on double la consonne finale (big - bigger - the biggest). 2. Adjectif se terminant par un -y precede d une consonne : le -y se transforme en -i avant l ajout du suffixe (happy - happier - the happiest).",
+          "conclusion": "Ne jamais omettre le redoublement de la consonne finale sur les adjectifs courts monosyllabiques."
+        }
+      ],
+      "formules": [
+        "Adjectif court + -er + than",
+        "the + Adjectif court + -est",
+        "more + Adjectif long + than",
+        "the most + Adjectif long"
+      ]
+    },
+    {
+      "titre": "2. Egalite et inferiorite",
+      "explication_complete": [
+        "La comparaison ne sert pas uniquement a etablir une superiorite, elle permet egalement de souligner la similitude ou, a l inverse, un niveau inferieur de qualite entre deux entites ou personnes.",
+        "L egalite s exprime au moyen de la structure correlative as ... as, placee de part et d autre de l adjectif qui reste dans sa forme de base. A la forme negative, on utilise generalement not as ... as ou, de maniere plus litteraire, not so ... as.",
+        "L inferiorite se manifeste principalement a l aide de l expression less ... than pour le comparatif d inferiorite, ou par la structure negative de l egalite not as ... as. Le superlatif d inferiorite s exprime quant a lui par the least suivi de l adjectif."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment exprimer l egalite et l inferiorite",
+          "contenu": "Pour l egalite : sujet + verbe + as + adjectif (forme de base) + as + complement. Exemple : Dakar is as big as Thiès. Pour l inferiorite : sujet + verbe + less + adjectif + than + complement. Exemple : This exercise is less difficult than the previous one.",
+          "conclusion": "L adjectif conserve toujours sa forme non modifiee entre les elements de la structure d egalite."
+        }
+      ],
+      "formules": [
+        "as + Adjectif + as",
+        "not as / so + Adjectif + as",
+        "less + Adjectif + than",
+        "the least + Adjectif"
+      ]
+    },
+    {
+      "titre": "3. Doubles comparatifs (progression et proportion)",
+      "explication_complete": [
+        "Les structures avancees de la comparaison permettent de traduire des evolutions dynamiques ou des relations de cause a effet proportionnelles, tres frequentes dans l argumentation et l expression ecrite de niveau BFEM.",
+        "Pour exprimer une evolution continue ou une progression constante (plus en plus), on double l adjectif court relie par la conjonction and, ou l on associe more and more a un adjectif long.",
+        "Pour exprimer la proportion directe (plus ..., plus ...), on emploie la structure correlative the + comparatif, the + comparatif. Cette tournure exige une attention particuliere sur l ordre des propositions et l inversion eventuelle du sujet selon les registres de langue."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Double comparatif de progression et de proportion",
+          "contenu": "Progression (de plus en plus) : adjectif court + -er and + adjectif court + -er (ex: colder and colder) ou more and more + adjectif long (ex: more and more difficult). Proportion (plus..., plus...) : The + comparatif + sujet + verbe, the + comparatif + sujet + verbe (ex: The harder you work, the more successful you will be).",
+          "conclusion": "La structure en the ... the ... necessite la presence de l article the devant chaque comparatif."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Traduction d un enonce proportionnel",
+          "contenu": "Enonce : Plus il fait chaud a Saint-Louis, plus les habitants cherchent de l ombre. Traduction : The hotter it is in Saint-Louis, the more the inhabitants look for shade.",
+          "conclusion": "Respecter rigoureusement la structure parallele des deux propositions."
+        }
+      ],
+      "formules": [
+        "Adjectif court + -er and + Adjectif court + -er",
+        "more and more + Adjectif long",
+        "The + comparatif + ..., the + comparatif + ..."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Formes de base des comparatifs et superlatifs",
+      "enonce": "Complete the sentences with the correct comparative or superlative form of the adjectives in brackets: 1. Fatou is (tall) than Amina. 2. Mount Touba is (holy) city for Mourides. 3. Travelling by plane is (expensive) than travelling by bus in Senegal.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier l adjectif et son type (tall = court, holy = court en -y, expensive = long).",
+        "Etape 2 : Appliquer la regle du comparatif de superiorite pour la phrase 1 -> taller than.",
+        "Etape 3 : Appliquer la regle du superlatif pour la phrase 2 -> the holiest.",
+        "Etape 4 : Appliquer la regle du comparatif de superiorite pour l adjectif long de la phrase 3 -> more expensive than."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Egalite et inferiorite dans un contexte local",
+      "enonce": "Rewrite the sentences using equality (as ... as) or inferiority (less ... than): 1. The peanut harvest is abundant this year. The millet harvest is equally abundant. (Use as ... as). 2. Casamance is green. The Sahara desert is not green. (Use as ... as in negative form).",
+      "corrige_etapes": [
+        "Etape 1 : Analyser la premiere phrase. Les deux recoltes sont equivalentes en abondance. Structure : as abundant as.",
+        "Etape 2 : Rediger la phrase 1 : The peanut harvest is as abundant as the millet harvest.",
+        "Etape 3 : Analyser la seconde phrase. Le Sahara n a pas la verdure de la Casamance.",
+        "Etape 4 : Rediger la phrase 2 : The Sahara desert is not as green as Casamance."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Adjectifs irreguliers et contextes varies",
+      "enonce": "Fill in the blanks with the correct form of good, bad, or far: 1. Traffic in Dakar is (bad) during the rainy season than during the dry season. 2. For me, mathematics is (good) than history. 3. Tambacounda is (far) from Dakar than Thiès.",
+      "corrige_etapes": [
+        "Etape 1 : Reconnaitre les adjectifs irreguliers (bad -> worse, good -> better, far -> farther/further).",
+        "Etape 2 : Appliquer le comparatif pour la phrase 1 : worse than.",
+        "Etape 3 : Appliquer le comparatif pour la phrase 2 : better than.",
+        "Etape 4 : Appliquer le comparatif pour la phrase 3 : farther than or further than."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Maintien de la progression et de la proportion (Style BFEM)",
+      "enonce": "Transform the following sentences using double comparatives (progression or proportion): 1. The temperature rises every day. (Use: hot). 2. Students study hard. They get good marks. (Use: The ..., the ...).",
+      "corrige_etapes": [
+        "Etape 1 : Pour la premiere phrase, exprimer la progression continue avec un adjectif court : It is getting hotter and hotter.",
+        "Etape 2 : Pour la seconde phrase, construire la structure proportionnelle en utilisant le comparatif de hard et de good (better).",
+        "Etape 3 : Appliquer l article the aux deux propositions : The harder students study, the better marks they get."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the correct comparative form of the short adjective 'big'?",
+      "options": [
+        "more big than",
+        "bigger than",
+        "biggest than",
+        "as big as"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les adjectifs courts doublent leur consonne finale et prennent le suffixe -er suivi de than."
+    },
+    {
+      "question": "How do you form the superlative of the long adjective 'expensive'?",
+      "options": [
+        "the expensivest",
+        "more expensive",
+        "the most expensive",
+        "most expensive than"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les adjectifs longs forment leur superlatif en placant 'the most' devant l adjectif."
+    },
+    {
+      "question": "Which sentence correctly expresses equality?",
+      "options": [
+        "Moussa is tall as his brother.",
+        "Moussa is as tall as his brother.",
+        "Moussa is so tall than his brother.",
+        "Moussa is more tall as his brother."
+      ],
+      "correctIndex": 1,
+      "explanation": "L egalite s exprime strictement par la structure correlative 'as + adjectif + as'."
+    },
+    {
+      "question": "What is the irregular comparative form of the adjective 'bad'?",
+      "options": [
+        "badder than",
+        "more bad than",
+        "worse than",
+        "the worst"
+      ],
+      "correctIndex": 2,
+      "explanation": "L adjectif 'bad' est irregulier et son comparatif de superiorite est 'worse than'."
+    },
+    {
+      "question": "Which structure translates 'plus tu lis, plus tu apprends'?",
+      "options": [
+        "More you read, more you learn",
+        "The more you read, the more you learn",
+        "The most you read, the most you learn",
+        "Better you read, better you learn"
+      ],
+      "correctIndex": 1,
+      "explanation": "La proportion s exprime par la structure 'The + comparatif ..., the + comparatif ...'."
+    },
+    {
+      "question": "Choose the correct progression form for the adjective 'cold':",
+      "options": [
+        "colder and colder",
+        "more and more cold",
+        "coldest and coldest",
+        "the colder and colder"
+      ],
+      "correctIndex": 0,
+      "explanation": "La progression avec un adjectif court se fait en doublant la forme en -er reliee par 'and'."
+    }
+  ],
+  "fiche_memo": [
+    "Adjectif court (1 syllabe) + -er + than pour le comparatif de superiorite.",
+    "The + Adjectif court + -est pour le superlatif de superiorite.",
+    "More + Adjectif long + than (comparatif) et the most + Adjectif long (superlatif).",
+    "Egalite : as + adjectif + as. Inferiorite : less + adjectif + than ou not as + adjectif + as.",
+    "Cas irreguliers fondamentaux : good -> better -> the best / bad -> worse -> the worst / far -> farther -> the farthest.",
+    "Progression continue : adjectif court en -er and -er ou more and more + adjectif long.",
+    "Proportionnalite : The + comparatif ..., the + comparatif ..."
+  ],
+  "lexique": [
+    {
+      "terme": "Comparative",
+      "definition": "Forme grammaticale utilisee pour comparer deux elements entre eux."
+    },
+    {
+      "terme": "Superlative",
+      "definition": "Forme grammaticale qui exprime le degre le plus eleve d une qualite au sein d un groupe."
+    },
+    {
+      "terme": "Syllable",
+      "definition": "Unite de prononciation rythmique qui compose un mot et determine la regle de l adjectif."
+    },
+    {
+      "terme": "Irregular adjective",
+      "definition": "Adjectif dont les formes de comparatif et de superlatif ne suivent pas les regles generales de suffixation."
+    },
+    {
+      "terme": "Equality",
+      "definition": "Rapport de similitude exprime entre deux elements possedant la meme qualite au meme degre."
+    },
+    {
+      "terme": "Proportion",
+      "definition": "Relation de variation simultanee entre deux faits introduite par la structure 'the ... the ...'."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des comparatifs et superlatifs en anglais : adjectifs courts, longs, irreguliers, structures d egalite, d inferiorite et doubles comparatifs de progression et de proportion."
+}

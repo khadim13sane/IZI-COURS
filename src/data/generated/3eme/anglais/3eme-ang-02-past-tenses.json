@@ -1,0 +1,255 @@
+{
+  "id": "3eme-ang-02-past-tenses",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Les temps du passé (The Past Tenses)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Conjuguer les verbes reguliers et irreguliers au Past Simple avec did et didn't",
+    "Combiner Past Continuous et Past Simple avec when et while",
+    "Employer le Past Perfect pour marquer l'anteriorite d'une action passee"
+  ],
+  "prerequis": [
+    "Connaissance des verbes de base au present",
+    "Notion generale de chronologie",
+    "Maitrise des auxiliaires do et be au present"
+  ],
+  "sections": [
+    {
+      "titre": "1. Past Simple : l'evenement date et termine",
+      "explication_complete": [
+        "Le Past Simple est le temps fondamental de la narration au passe en anglais. Il est utilise pour exprimer des actions ou des evenements termines et dates dans le passe, sans lien direct avec le present. La structure de la phrase affirmative depend de la nature du verbe : qu'il soit regulier ou irregulier.",
+        "Pour les verbes reguliers, on ajoute la terminaison -ed (ou simplement -d si le verbe se termine par un e muet) a la base verbale pour toutes les personnes. En revanche, les verbes irreguliers possedent leur propre forme preterit qu'il est imperatif d'apprendre par coeur.",
+        "A la forme negative et interrogative, le recours a l'auxiliaire do au preterit, soit did, est obligatoire. L'auxiliaire porte alors la marque du passe, et le verbe principal revient immediatement a sa base verbale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Conjugaison au Past Simple",
+          "contenu": "Forme affirmative : Sujet + verbe-ED (regulier) ou forme du preterit (irregulier).\nForme negative : Sujet + did not (didn't) + base verbale.\nForme interrogative : Did + sujet + base verbale ?",
+          "conclusion": "L'auxiliaire did neutralise le preterit du verbe principal aux formes negative et interrogative."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs frequentes avec l'auxiliaire",
+          "contenu": "Il ne faut jamais associer l'auxiliaire did avec un verbe au preterit. Ecrire 'He didn't went' est une faute grossiere. La forme correcte est 'He didn't go'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Utilisation des marqueurs temporels",
+          "contenu": "Les marqueurs temporels les plus courants associes au Past Simple sont yesterday, last week, in 2010, ou encore two days ago.\nExemple : Aminata visited her grandmother in Saint-Louis last weekend."
+        }
+      ],
+      "formules": [
+        "Sujet + Verbe(preterit) + Complement",
+        "Sujet + didn't + Base Verbale + Complement",
+        "Did + Sujet + Base Verbale + Complement ?"
+      ]
+    },
+    {
+      "titre": "2. Past Continuous + Past Simple (while / when)",
+      "explication_complete": [
+        "Le Past Continuous (ou preterit en -ing) sert a decrire une action en cours de deroulement a un moment precis du passe. Il se forme avec l'auxiliaire be au preterit (was/were) suivi du participe present du verbe principal (base verbale + -ing).",
+        "Dans la pratique narrative, on associe tres souvent le Past Continuous et le Past Simple pour exprimer une action longue interrompue par une action courte. L'action longue, qui constitue l'arriere-plan, se met au Past Continuous. L'action courte, ponctuelle, qui vient perturber ou interrompre la premiere, se met au Past Simple.",
+        "Les conjonctions de subordination while et when jouent un role pivot dans ces constructions. While est generalement suivi du Past Continuous pour introduire l'action longue, tandis que when est le plus souvent suivi du Past Simple pour introduire l'action courte."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure des conjonctions while et when",
+          "contenu": "While + Past Continuous (action longue) -> Past Simple (action courte).\nWhen + Past Simple (action courte) -> Past Continuous (action longue).",
+          "conclusion": "Ces deux temps se completent pour restituer la dynamique temporelle d'un recit."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment choisir entre Past Simple et Past Continuous ?",
+          "contenu": "1. Identifiez s'il s'agit d'une action ponctuelle (Past Simple) ou d'une action en cours (Past Continuous).\n2. Reperez le mot de liaison (when ou while).\n3. Verifiez la logique de l'interruption dans le recit."
+        }
+      ],
+      "formules": [
+        "Sujet + was/were + Verbe-ing",
+        "While + Past Continuous, Past Simple",
+        "When + Past Simple, Past Continuous"
+      ]
+    },
+    {
+      "titre": "3. Le Past Perfect : le passe du passe",
+      "explication_complete": [
+        "Le Past Perfect (ou preterit antant) est utilise pour exprimer une action qui s'est produite avant une autre action deja passee. C'est en quelque sorte le passe du passe. Il permet d'etablir une hierarchie claire entre deux evenements situes dans le passe.",
+        "Il se forme a l'aide de l'auxiliaire have au preterit (had) suivi du participe passe du verbe principal (verbe-ed pour les reguliers ou 3e colonne pour les irreguliers).",
+        "On le rencontre tres frequemment dans les recits complexes ou les subordonnees de temps introduites par des mots comme before, after, by the time ou already."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formation du Past Perfect",
+          "contenu": "Forme affirmative : Sujet + had + participe passe.\nForme negative : Sujet + hadn't + participe passe.\nForme interrogative : Had + sujet + participe passe ?",
+          "conclusion": "L'auxiliaire had est invariable quelles que soient les personnes."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Hierarchie des actions passees",
+          "contenu": "Exemple : When Ousmane arrived at the station, the train had already left.\n- Action la plus ancienne (Past Perfect) : Le train est parti.\n- Action posterieure (Past Simple) : Ousmane est arrive a la gare."
+        }
+      ],
+      "formules": [
+        "Sujet + had + Participe Passe",
+        "Sujet + hadn't + Participe Passe"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conjugaison des verbes au Past Simple",
+      "enonce": "Mettez les verbes entre parentheses au Past Simple pour raconter une journee a Dakar. 1. Yesterday, Fatou (go) to Sandaga market. 2. She (buy) a new dress for 5000 FCFA. 3. The merchants (be) very welcoming. 4. She (not / stay) there for a long time because it (start) to rain.",
+      "corrige_etapes": [
+        "1. went (verbe irregulier de go)",
+        "2. bought (verbe irregulier de buy)",
+        "3. were (verbe be au preterit pluriel pour the merchants)",
+        "4. didn't stay / started (auxiliaire did avec la base verbale, puis verbe regulier en -ed)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer Past Continuous et Past Simple",
+      "enonce": "Completez les phrases en utilisant la forme correcte entre le Past Simple et le Past Continuous. 1. While the students (study) English, the bell (ring). 2. Modou (watch) a football match on television when his mother (call) him.",
+      "corrige_etapes": [
+        "1. were studying / rang (action longue en cours avec while, interrompue par une action courte)",
+        "2. was watching / called (action longue en cours, interrompue par l'appel de la mere)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Maitriser le Past Perfect dans un recit",
+      "enonce": "Reliez les elements de phrases en employant le Past Perfect pour exprimer l'anteriorite. 1. When I reached the exam room, the invigilators (already / distribute) the papers. 2. Aissatou could not buy the textbook because she (lose) her pocket money.",
+      "corrige_etapes": [
+        "1. had already distributed (action anterieure a l'arrivee dans la salle)",
+        "2. had lost (action anterieure au moment ou elle n'a pas pu acheter le livre)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese des temps du passe en contexte",
+      "enonce": "Redigez un court paragraphe de cinq lignes au passe en integrant un evenement vecu a Thies. Vous devez utiliser au moins un verbe au Past Simple, un au Past Continuous et un au Past Perfect.",
+      "corrige_etapes": [
+        "1. Poser le decor avec le Past Continuous : 'While the sun was shining over Thies...'",
+        "2. Introduire l'action du passe avec le Past Simple : '...a sudden wind blew away the mangoes.'",
+        "3. Exprimer l'anteriorite avec le Past Perfect : 'Before the storm started, the children had gathered all the tools.'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le preterit du verbe irregular 'go' ?",
+      "options": [
+        "goed",
+        "gone",
+        "went",
+        "going"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe go est irregulier et sa forme au preterit simple est went."
+    },
+    {
+      "question": "Quelle est la forme negative correcte du verbe 'to play' au Past Simple ?",
+      "options": [
+        "didn't played",
+        "didn't play",
+        "wasn't play",
+        "haven't played"
+      ],
+      "correctIndex": 1,
+      "explanation": "A la forme negative du Past Simple, on utilise l'auxiliaire didn't suivi de la base verbale play."
+    },
+    {
+      "question": "Completez : 'While I ________ my breakfast, the telephone rang.'",
+      "options": [
+        "ate",
+        "was eating",
+        "had eaten",
+        "eat"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conjonction while est suivie du Past Continuous (was eating) pour exprimer une action longue en cours."
+    },
+    {
+      "question": "Quel temps exprime l'anteriorite d'une action par rapport a une autre dans le passe ?",
+      "options": [
+        "Present Perfect",
+        "Past Simple",
+        "Past Perfect",
+        "Future Simple"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Past Perfect (had + participe passe) est le temps du passe du passe."
+    },
+    {
+      "question": "Comment se forme l'auxiliaire du preterit continu pour un sujet pluriel (ex: the children) ?",
+      "options": [
+        "was",
+        "were",
+        "did",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'auxiliaire be au preterit prend la forme were pour les sujets pluriels."
+    },
+    {
+      "question": "Dans la phrase 'When he arrived, she had already cooked diner', quelle action s'est produite en premier ?",
+      "options": [
+        "Il est arrive",
+        "Elle a cuisine le diner",
+        "Les deux actions sont simultanees",
+        "Impossible de savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe au Past Perfect (had cooked) indique l'action la plus ancienne."
+    }
+  ],
+  "fiche_memo": [
+    "Past Simple : actions terminees et dates (Verbe-ed ou irregulier).",
+    "Auxiliaire did / didn't obligatoire pour les questions et negatives au Past Simple.",
+    "Past Continuous : was / were + verbe-ing pour une action longue en cours.",
+    "While introduit generalement le Past Continuous.",
+    "When introduit generalement le Past Simple.",
+    "Past Perfect : had + participe passe pour exprimer le passe du passe."
+  ],
+  "lexique": [
+    {
+      "terme": "Past Simple",
+      "definition": "Temps du passe utilise pour des evenements termines et dater dans le passe."
+    },
+    {
+      "terme": "Past Continuous",
+      "definition": "Temps du passe exprime par was ou were suivi d'un verbe en -ing pour une action en cours."
+    },
+    {
+      "terme": "Past Perfect",
+      "definition": "Temps compose forme avec had et le participe passe pour marquer l'anteriorite."
+    },
+    {
+      "terme": "Irregular verb",
+      "definition": "Verbe dont le preterit ne se forme pas en ajoutant la terminaison -ed."
+    },
+    {
+      "terme": "Interruption",
+      "definition": "Action courte au Past Simple qui vient couper une action longue au Past Continuous."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des trois temps du passe en anglais : le Past Simple pour les actions terminees, le Past Continuous combine au Past Simple pour les actions simultanees ou interrompues, et le Past Perfect pour l'anteriorite."
+}

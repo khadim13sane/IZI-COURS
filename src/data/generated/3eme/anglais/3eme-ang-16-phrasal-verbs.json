@@ -1,0 +1,259 @@
+{
+  "id": "3eme-ang-16-phrasal-verbs",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Prépositions et verbes à particule (Phrasal Verbs)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Comprendre que la particule modifie le sens du verbe de base",
+    "Memoriser les verbes a particule les plus frequents aux examens",
+    "Placer correctement le pronom complement avec un phrasal verb separable"
+  ],
+  "prerequis": [
+    "Connaissance des verbes d'action de base en anglais",
+    "Maitrise des pronoms objets (me, you, him, her, it, us, them)",
+    "Notion de construction de phrase sujet-verbe-complement"
+  ],
+  "sections": [
+    {
+      "titre": "Qu'est-ce qu'un phrasal verb ?",
+      "explication_complete": [
+        "Un verbe a particule, appele en anglais phrasal verb, est une unite lexicale formee de l'association d'un verbe de base et d'une ou deux particules (qui sont le plus souvent des adverbes ou des prepositions).",
+        "L'element fondamental a retenir est que la particule modifie radicalement le sens du verbe initial. Ainsi, le sens global du phrasal verb ne peut pas toujours etre devine en traduisant mot a mot chacun des elements qui le composent.",
+        "Par exemple, le verbe 'look' signifie regarder. Cependant, associe a la particule 'after', il devient 'look after', ce qui signifie s'occuper de ou prendre soin de. De meme, associe a 'for', il devient 'look for', ce qui signifie chercher.",
+        "Dans le cadre de l'eprepreuve d'anglais du BFEM au Senegal, la maitrise de ces verbes est indispensable car ils sont systematiquement evalues dans les exercices de vocabulaire, de grammaire et de comprehension de texte."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition et composition du Phrasal Verb",
+          "contenu": "Verbe de base + Particule (adverbe ou preposition) = Nouveau sens independant.",
+          "conclusion": "La particule change totalement la signification du verbe simple."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration avec le verbe 'get'",
+          "contenu": "Get (obtenir) + up (haut) = Get up (se lever). Get (obtenir) + on (sur) = Get on (monter dans un vehicule ou s'entendre avec quelqu'un).",
+          "conclusion": "Un meme verbe de base combine a des particules differees donne des resultats totalement distincts."
+        }
+      ],
+      "formules": [
+        "Verbe + Adverbe/Preposition = Phrasal Verb"
+      ]
+    },
+    {
+      "titre": "Verbes separables et pronoms complements",
+      "explication_complete": [
+        "Parmi les phrasal verbs, certains sont dits separables (separable phrasal verbs) et d'autres inseparables (inseparable phrasal verbs). La distinction est cruciale lorsque le complement d'objet est un pronom.",
+        "Avec un phrasal verb separable, le complement d'objet direct peut se placer soit apres la particule, soit entre le verbe et la particule. Cependant, il existe une regle absolue et imperative lorsqu'il s'agit d'un pronom complement (me, you, him, her, it, us, them).",
+        "Si le complement est un pronom, celui-ci doit obligatoirement se placer au milieu, c'est-a-dire entre le verbe de base et la particule. Il est strictement interdit de placer le pronom a la fin de la phrase apres la particule.",
+        "Par exemple, avec le verbe 'turn off' (eteindre), on dira 'Turn off the light' ou 'Turn the light off'. Mais si l'on remplace 'the light' par le pronom 'it', la seule structure correcte est 'Turn it off' et non 'Turn off it'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Placement du pronom avec un verbe separable",
+          "contenu": "Verbe + Pronom (me, you, him, her, it, us, them) + Particule.",
+          "conclusion": "Le pronom s'intercale toujours entre le verbe et la particule."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur classique au BFEM",
+          "contenu": "Ecrire 'pick up him' ou 'turn off it' est une faute de grammaire eliminatoire dans la section de reecriture ou de construction de phrases.",
+          "conclusion": "Retenez la formule : le pronom est pris en sandwich entre le verbe et la particule."
+        }
+      ],
+      "formules": [
+        "Verbe + Nom + Particule (Possible)",
+        "Verbe + Particule + Nom (Possible)",
+        "Verbe + Pronom + Particule (OBLIGATOIRE)"
+      ]
+    },
+    {
+      "titre": "Reussir les exercices a trous du BFEM",
+      "explication_complete": [
+        "Les epreuves du BFEM comportent tres souvent des exercices de type 'fill in the blanks' (remplir les espaces vides) ou l'eleve doit completer une phrase avec la bonne particule ou le bon verbe a particule.",
+        "Pour reussir ces exercices avec succes, la methode repose sur l'analyse contextuelle de la phrase. Il ne faut pas se precipiter, mais lire l'integralite de la phrase afin de reperer les indices lexicaux et grammaticaux environnants.",
+        "Par exemple, si le contexte de la phrase evoque l'ecole, un examen ou l'arret d'une activite, des verbes comme 'give up' (abandonner), 'hand in' (rendre un devoir) ou 'look up' (chercher dans un dictionnaire) sont des candidats probables.",
+        "Il est egalement recommande d'apprendre par coeur les listes de phrasal verbs les plus frequents dans les manuels officiels du Senegal, en les classant par themes : l'education, l'environnement, la sante et les relations sociales."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Demarche pour les exercices a trous",
+          "contenu": "1. Lire toute la phrase pour comprendre le sens general. 2. Identifier la nature du mot manquant (verbe ou particule). 3. Analyser le contexte (ex: ecole, maison, hopital). 4. Verifier la concordance.",
+          "conclusion": "Une lecture attentive evite les confusions entre particules proches comme 'up', 'down', 'out' ou 'off'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exercice type BFEM",
+          "contenu": "Enonce : The teacher asked us to hand ... our homework. Resolution : Le contexte est l'ecole et les devoirs. Le verbe associe pour remettre une copie est 'hand in'. Reponse : in.",
+          "conclusion": "Hand in signifie remettre ou rendre un travail."
+        }
+      ],
+      "formules": [
+        "Contexte + Indice grammatical = Choix de la particule"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des particules",
+      "enonce": "Complete each sentence with the correct particle chosen from the list: up, down, off, on. 1. Put ... your uniform, we are going to school. 2. Turn ... the radio, the baby is sleeping. 3. Stand ... when the principal enters the classroom. 4rought. Sit ..., please.",
+      "corrige_etapes": [
+        "1. 'Put on' signifie porter ou mettre un vetement. Reponse : on.",
+        "2. 'Turn off' signifie eteindre (en raison du bebe qui dort). Reponse : off.",
+        "3. 'Stand up' signifie se lever. Reponse : up.",
+        "4. 'Sit down' signifie s'asseoir. Reponse : down."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Placement du pronom complement",
+      "enonce": "Rewrite the following sentences by replacing the underlined noun with the correct pronoun (it / them). 1. Fatou turned off the television. 2. The pupils picked up the papers in the courtyard of the school in Saint-Louis. 3. Please, switch on the light.",
+      "corrige_etapes": [
+        "1. Television est un nom singulier inanime, son pronom est 'it'. Le phrasal verb est separable. Reponse : Fatou turned it off.",
+        "2. 'The papers' est un nom pluriel, son pronom est 'them'. Reponse : The pupils picked them up in the courtyard of the school in Saint-Louis.",
+        "3. 'The light' est singulier, son pronom est 'it'. Reponse : Please, switch it on."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Contexte scolaire et social",
+      "enonce": "Choose the appropriate phrasal verb from the box to complete the dialogue between two students in Dakar: (give up, look up, take off, grow up). - Moussa : I do not know this English word. I should ... it ... in the dictionary. - Amina : Do not ..., learning English requires time. You will succeed if you work hard.",
+      "corrige_etapes": [
+        "1. Pour un dictionnaire, l'action est de chercher un mot. Le phrasal verb separable est 'look ... up'. Comme 'it' est un pronom implicite ou le mot 'word' est direct, on applique la structure : look it up ou look the word up. Reponse : look ... up.",
+        "2. Pour encourager quelqu'un a ne pas ceder au decouragement, l'expression consacree est 'give up' (abandonner). Reponse : give up."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Preparation type BFEM - Transformation et vocabulaire",
+      "enonce": "A. Fill in the blanks with the correct particle: 1. The match was called ... because of the heavy rainy season in Ziguinchor. 2. My mother looks ... my younger brother while I am at school. B. Rewrite the following sentence using the pronoun 'them': 'Mamadou threw away his old shoes.'",
+      "corrige_etapes": [
+        "A1. Une मैच ou un evenement annule se dit 'call off'. Reponse : off.",
+        "A2. S'occuper de quelqu'un se dit 'look after'. Reponse : after.",
+        "B. Le nom 'his old shoes' est pluriel. Le pronom correspondant est 'them'. Le verbe 'throw away' est separable. Le pronom doit s'intercaler entre 'threw' et 'away'. Reponse : Mamadou threw them away."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a phrasal verb in English grammar ?",
+      "options": [
+        "A verb followed by a noun only",
+        "A verb combined with a particle that creates a new meaning",
+        "An adjective used as a verb",
+        "A verb written in the past tense"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un phrasal verb est l'association d'un verbe et d'une particule dont la combinaison genere un sens nouveau."
+    },
+    {
+      "question": "Where must the pronoun be placed in a separable phrasal verb like 'turn off' ?",
+      "options": [
+        "After the particle",
+        "Before the verb",
+        "Between the verb and the particle",
+        "At the very beginning of the sentence"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec un verbe separable, le pronom complement se place toujours obligatoirement entre le verbe et la particule."
+    },
+    {
+      "question": "Which sentence is grammatically correct ?",
+      "options": [
+        "She turned off it",
+        "She turned it off",
+        "She turned off television",
+        "She it turned off"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pronom 'it' doit s'intercaler entre 'turned' et 'off'."
+    },
+    {
+      "question": "What does the phrasal verb 'give up' mean ?",
+      "options": [
+        "To start a new activity",
+        "To continue working",
+        "To stop trying or surrender",
+        "To wake up early"
+      ],
+      "correctIndex": 2,
+      "explanation": "Give up signifie abandonner ou cesser de lutter."
+    },
+    {
+      "question": "Choose the correct particle: 'Please, switch ... the television, I want to watch the news.'",
+      "options": [
+        "off",
+        "on",
+        "up",
+        "down"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour regarder les informations, il faut allumer la television, donc 'switch on'."
+    },
+    {
+      "question": "What does 'look after' mean ?",
+      "options": [
+        "To search for an object",
+        "To take care of someone",
+        "To look into the sky",
+        "To read a book"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look after signifie prendre soin de ou s'occuper de quelqu'un."
+    }
+  ],
+  "fiche_memo": [
+    "Un phrasal verb est un verbe de base suivi d'une ou deux particules.",
+    "La particule modifie totalement le sens du verbe initial.",
+    "Verbe separable + Nom : le nom peut etre apres la particule ou entre le verbe et la particule.",
+    "Verbe separable + Pronom (me, you, him, her, it, us, them) : le pronom OBLIGATOIREMENT au milieu.",
+    "Look after = prendre soin de / Look for = chercher / Look up = chercher dans un livre.",
+    "Turn on = allumer / Turn off = eteindre.",
+    "Give up = abandonner / Hand in = rendre un devoir."
+  ],
+  "lexique": [
+    {
+      "terme": "Phrasal Verb",
+      "definition": "Verbe compose d'un verbe de base et d'une particule adverbiale ou prepositionnelle."
+    },
+    {
+      "terme": "Particle",
+      "definition": "Mot (preposition ou adverbe) qui accompagne le verbe dans un phrasal verb."
+    },
+    {
+      "terme": "Separable",
+      "definition": "Qualifie un phrasal verb dont les elements peuvent etre disloques par un complement."
+    },
+    {
+      "terme": "Inseparable",
+      "definition": "Qualifie un phrasal verb dont le verbe et la particule ne peuvent jamais etre separes."
+    },
+    {
+      "terme": "Pronoun object",
+      "definition": "Pronom complement (me, you, him, her, it, us, them) subissant l'action."
+    },
+    {
+      "terme": "Context",
+      "definition": "Environnement textuel permettant de determiner le sens ou la particule adaptee."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des verbes a particule (phrasal verbs) en anglais, incluant leur definition, la distinction entre verbes separables et inseparables, la regle imperatif du placement du pronom complement et les methodes de resolution pour les epreuves du BFEM."
+}

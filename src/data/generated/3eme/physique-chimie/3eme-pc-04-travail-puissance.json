@@ -1,0 +1,275 @@
+{
+  "id": "3eme-pc-04-travail-puissance",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "P4. Travail et puissance mécaniques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Calculer le travail d'une force constante colinéaire au déplacement W = F \\times d",
+    "Calculer le travail du poids d'un corps W = \\pm m \\cdot g \\cdot h",
+    "Distinguer travail moteur, travail résistant et travail nul",
+    "Calculer une puissance mécanique P = \\frac{W}{t} ou P = F \\times v",
+    "Résoudre des problèmes de mécanique ancrés dans le contexte quotidien sénégalais"
+  ],
+  "prerequis": [
+    "Notion de force et caractérisation d'une force (point d'application, direction, sens, intensité)",
+    "Unités du système international et conversions (masses en kg, distances en m)",
+    "Calcul algébrique de base et manipulation des formules"
+  ],
+  "sections": [
+    {
+      "titre": "1. Travail d'une force constante",
+      "explication_complete": [
+        "En physique, le terme travail possède une acception scientifique très précise qui diffère du sens usuel. Lorsqu'un objet se déplace sous l'action d'une force, cette dernière fournit un travail mécanique si son point d'application se déplace dans la direction de la force. Pour un solide en translation rectiligne soumis à une force constante, c'est-à-dire dont l'intensité, la direction et le sens ne varient pas au cours du mouvement, le calcul du travail est direct.",
+        "Considérons un corps qui se déplace en ligne droite d'un point $A$ vers un point $B$. Le vecteur déplacement est noté $\\vec{AB}$ et sa valeur algébrique ou norme est la distance $d = AB$ exprimée en mètres ($m$). Si le corps est soumis à une force constante $\\vec{F}$ dont la droite d'action est strictement colinéaire au déplacement et orientée dans le même sens, le travail $W_{AB}(\\vec{F})$ de cette force est défini par le produit de l'intensité de la force par la distance parcourue.",
+        "Selon le signe de ce travail, on distingue trois situations fondamentales en mécanique. Lorsque la force favorise le mouvement, le travail est positif ($W > 0$) : on dit qu'il est moteur. Lorsque la force s'oppose au mouvement (par exemple les forces de frottement), le travail est négatif ($W < 0$) : il est résistant. Enfin, si la force est perpendiculaire au déplacement, son travail est nul ($W = 0$) car elle ne contribue ni à avancer ni à freiner le système."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression du travail d'une force constante colinéaire",
+          "contenu": "Le travail $W_{AB}(\\vec{F})$ d'une force constante $\\vec{F}$ colinéaire au déplacement de $A$ vers $B$ s'exprime par la relation : $$W_{AB}(\\vec{F}) = F \\times d$$ où $F$ représente l'intensité de la force en newtons ($N$), $d$ la distance parcourue en mètres ($m$), et $W$ le travail exprimé en joules ($J$).",
+          "conclusion": "Dans le Système International (SI), l'unité du travail mécanique est le joule, de symbole $J$, en hommage au physicien James Prescott Joule."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Traction d'une caisse de mangues au marché de Tilène à Ziguinchor",
+          "contenu": "Un marchand exerce une force horizontale constante d'intensité $F = 40\\text{ N}$ pour déplacer une caisse de mangues sur une distance rectiligne $d = 5\\text{ m}$ sur le sol horizontal. Calculer le travail fourni par cette force.",
+          "conclusion": "On applique la relation du travail d'une force constante : $$W = F \\times d = 40 \\times 5 = 200\\text{ J}$$ Le travail fourni par la force de traction est de $200\\text{ J}$. Il s'agit d'un travail moteur."
+        }
+      ],
+      "formules": [
+        "W_{AB}(\\vec{F}) = F \\times d",
+        "[W] = [F] \\times [d] = \\text{N} \\cdot \\text{m} = \\text{J}"
+      ]
+    },
+    {
+      "titre": "2. Travail du poids d'un corps",
+      "explication_complete": [
+        "Le poids d'un corps est la force gravitationnelle exercée par la Terre sur ce corps au voisinage de sa surface. Sa valeur est donnée par la formule $P = m \\times g$, où $m$ est la masse du corps en kilogrammes ($kg$) et $g$ l'intensité de la pesanteur, généralement prise égale à $9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$ au Sénégal. Le poids est une force verticale, dirigée toujours vers le centre de la Terre.",
+        "Lorsque le corps se déplace, son altitude varie. Le travail du poids ne dépend que de la variation de la hauteur entre le point de départ et le point d'arrivée, et non de la trajectoire suivie. C'est une propriété remarquable des forces conservatives. Soit un corps de masse $m$ qui passe d'une altitude initiale $z_A$ à une altitude finale $z_B$.",
+        "Si le corps descend, la hauteur diminue ($h = z_A - z_B > 0$), le poids aide le mouvement : le travail est moteur et s'écrit $W = +m \\cdot g \\cdot h$. Si le corps monte, la hauteur augmente ($z_B > z_A$), le poids s'oppose au mouvement : le travail est résistant et s'écrit $W = -m \\cdot g \\cdot h$. Si le déplacement se fait à altitude constante, le travail du poids est strictement nul."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression générale du travail du poids",
+          "contenu": "Le travail du poids d'un corps de masse $m$ lors d'un déplacement vertical ou incliné entre deux niveaux séparés par une hauteur $h$ est donné par l'expression algébrique : $$W_{AB}(\\vec{P}) = \\pm m \\cdot g \\cdot h$$ Avec $m$ en kg, $g$ en N/kg et $h$ en mètres.",
+          "conclusion": "Le signe est positif ($+$) si le corps descend (travail moteur) et négatif ($-$) si le corps monte (travail résistant)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique sur la trajectoire",
+          "contenu": "Le travail du poids ne dépend en aucun cas de la forme de la trajectoire (plan incliné, escalier, chute libre). Seule compte la dénivellation verticale $h$ entre le point de départ et le point d'arrivée.",
+          "conclusion": "Ne jamais multiplier le poids par la longueur de la pente si celle-ci n'est pas verticale ; il faut bien utiliser la hauteur $h = l \\times \\sin(\\alpha)$ ou lue directement."
+        }
+      ],
+      "formules": [
+        "P = m \\cdot g",
+        "W_{AB}(\\vec{P}) = m \\cdot g \\cdot (z_A - z_B) = \\pm m \\cdot g \\cdot h"
+      ]
+    },
+    {
+      "titre": "3. Puissance mécanique",
+      "explication_complete": [
+        "Deux grues de chantier peuvent lever exactement la même charge de ciment à la même hauteur, fournissant ainsi le même travail mécanique. Cependant, l'une peut effectuer cette tâche en quelques secondes tandis que l'autre met plusieurs minutes. Pour rendre compte de cette efficacité temporelle, on introduit la notion physique de puissance mécanique.",
+        "La puissance mesure la rapidité avec laquelle un travail est effectué ou échangé. Plus le temps nécessaire pour accomplir un travail donné est court, plus la puissance développée est grande. On définit ainsi la puissance moyenne $P$ comme le quotient du travail $W$ par la durée $t$ pendant laquelle ce travail a été fourni.",
+        "Dans le cas particulier d'un solide en mouvement rectiligne à vitesse constante sous l'action d'une force motrice colinéaire, la puissance peut également s'exprimer en fonction de cette force et de la vitesse instantanée du mobile. Cette relation est particulièrement utile en cinématique pour étudier les véhicules."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Calcul de la puissance mécanique",
+          "contenu": "La puissance moyenne $P$ s'obtient par la formule : $$P = \\frac{W}{t}$$ où $P$ est en watts ($\\text{W}$), $W$ en joules ($\\text{J}$) et $t$ en secondes ($\\text{s}$). Lorsque le système se déplace à vitesse constante $v$ sous l'effet d'une force $\\vec{F}$, on a aussi : $$P = F \\times v$$ avec $F$ en newtons ($\\text{N}$) et $v$ en mètres par seconde ($\\text{m/s}$).",
+          "conclusion": "L'unité légale de la puissance est le watt ($\\text{W}$). On utilise fréquemment le kilowatt ($\\text{kW}$) tel que $1\\text{ kW} = 1000\\text{ W}$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Puissance d'un monte-charge au port de Dakar",
+          "contenu": "Un monte-charge élève un conteneur en exerçant un travail total de $15000\\text{ J}$ en une durée de $30\\text{ s}$. Calculer la puissance mécanique développée par ce dispositif.",
+          "conclusion": "On applique la définition de la puissance : $$P = \\frac{W}{t} = \\frac{15000}{30} = 500\\text{ W}$$ La puissance mécanique du monte-charge est de $500\\text{ W}$ (soit $0,5\\text{ kW}$)."
+        }
+      ],
+      "formules": [
+        "P = \\frac{W}{t}",
+        "P = F \\times v"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le transporteur de pirogues à Saint-Louis",
+      "enonce": "Sur les berges du fleuve Sénégal à Saint-Louis, un artisan tire une barque en bois sur le sable sur une distance horizontale $d = 12\\text{ m}$ en appliquant une force constante d'intensité $F = 250\\text{ N}$ dirigée selon le déplacement. 1. Calculer le travail fourni par cette force. 2. S'agit-il d'un travail moteur ou résistant ? Justifier.",
+      "corrige_etapes": [
+        "1. Application directe de la formule du travail d'une force constante : $W = F \\times d$.",
+        "A.N. : $W = 250 \\times 12 = 3000\\text{ J}$.",
+        "2. Le travail est positif ($3000\\text{ J} > 0$), la force favorise le déplacement de la barque : il s'agit d'un travail moteur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Chute d'une noix de coco à Fatick",
+      "enonce": "Une noix de coco de masse $m = 1,5\\text{ kg}$ tombe d'un cocotier depuis une hauteur $h = 8\\text{ m}$ jusqu'au sol. On prendra $g = 10\\text{ N/kg}$. 1. Calculer le poids de la noix de coco. 2. Calculer le travail de son poids au cours de cette chute. 3. Ce travail est-il moteur ou résistant ?",
+      "corrige_etapes": [
+        "1. Calcul du poids : $P = m \\times g = 1,5 \\times 10 = 15\\text{ N}$.",
+        "2. Calcul du travail du poids lors de la descente : $W(\\vec{P}) = + m \\cdot g \\cdot h$.",
+        "A.N. : $W(\\vec{P}) = 1,5 \\times 10 \\times 8 = 120\\text{ J}$.",
+        "3. Le travail est positif, le poids aide la chute : c'est un travail moteur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "La pompe à eau villageoise",
+      "enonce": "Dans un village de la région de Thiès, une pompe hydraulique soulève de l'eau d'un puits. La masse d'eau pompée par minute est de $m = 60\\text{ kg}$ et la profondeur du puits est $h = 15\\text{ m}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail effectué par le poids de cette masse d'eau lors de sa montée (attention au sens). 2. En déduire le travail minimal que doit fournir la pompe pour remonter cette eau. 3. Calculer la puissance mécanique développée par la pompe.",
+      "corrige_etapes": [
+        "1. Lors de la montée de l'eau, le poids s'oppose au déplacement : $W_{monte}(\\vec{P}) = - m \\cdot g \\cdot h$.",
+        "A.N. : $W_{monte}(\\vec{P}) = - 60 \\times 10 \\times 15 = -9000\\text{ J}$.",
+        "2. La force exercée par la pompe doit compenser le poids en valeur, donc le travail moteur fourni par la pompe est l'opposé du travail du poids : $W_{pompe} = +9000\\text{ J}$.",
+        "3. La durée est d'une minute, soit $t = 60\\text{ s}$. La puissance est $P = \\frac{W}{t} = \\frac{9000}{60} = 150\\text{ W}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté montrant un puits de profondeur h, un seau d'eau de masse m en mouvement vertical ascendant soumis à la force de traction de la pompe et à son poids vertical vers le bas."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse BFEM : Le transport de marchandises sur plan incliné",
+      "enonce": "Un chargement de caisses de arachides de masse totale $m = 100\\text{ kg}$ est poussé le long d'une passerelle inclinée de longueur $l = 5\\text{ m}$ faisant une dénivellation de $h = 3\\text{ m}$ par rapport au sol. Un ouvrier exerce une force constante $\\vec{F}$ parallèle à la passerelle d'intensité $F = 700\\text{ N}$. Les frottements exercés par la rampe sont modélisés par une force constante $\\vec{f}$ opposée au mouvement d'intensité $f = 100\\text{ N}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail de la force motrice $\\vec{F}$ sur les $5\\text{ m}$. 2. Calculer le travail des forces de frottement $\\vec{f}$. 3. Calculer le travail du poids $\\vec{P}$ du chargement lors de cette montée. 4. Calculer le travail total reçu par le chargement.",
+      "corrige_etapes": [
+        "1. Travail de la force motrice : $W(\\vec{F}) = F \\times l = 700 \\times 5 = 3500\\text{ J}$ (moteur).",
+        "2. Travail des frottements : $W(\\vec{f}) = - f \\times l = - 100 \\times 5 = - 500\\text{ J}$ (résistant).",
+        "3. Travail du poids lors de la montée : $W(\\vec{P}) = - m \\cdot g \\cdot h = - 100 \\times 10 \\times 3 = - 3000\\text{ J}$ (résistant).",
+        "4. Travail total : $W_{total} = W(\\vec{F}) + W(\\vec{f}) + W(\\vec{P}) = 3500 - 500 - 3000 = 0\\text{ J}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Plan incliné de longueur l et de hauteur h, sur lequel un bloc de masse m est soumis à une force parallèle F vers le haut, au poids P vertical vers le bas et aux frottements f le long de la pente vers le bas."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est l'unité légale du travail mécanique dans le Système International ?",
+      "options": [
+        "Le watt (W)",
+        "Le joule (J)",
+        "Le newton (N)",
+        "Le kilogramme (kg)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le travail mécanique s'exprime en joules (J), qui correspond à des newtons multipliés par des mètres (N·m)."
+    },
+    {
+      "question": "Quel est le signe du travail d'une force qui s'oppose au déplacement d'un corps ?",
+      "options": [
+        "Positif",
+        "Nul",
+        "Négatif",
+        "Constant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une force qui s'oppose au mouvement (comme les frottements) effectue un travail résistant, donc négatif."
+    },
+    {
+      "question": "Quelle est la formule correcte pour calculer le travail du poids d'un corps en chute libre de hauteur h ?",
+      "options": [
+        "W = F \\times d",
+        "W = m \\cdot g \\cdot h",
+        "W = \\frac{m \\cdot g}{h}",
+        "W = \\frac{1}{2} m v^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le travail du poids lors d'une chute (descente) est positif et vaut W = m·g·h."
+    },
+    {
+      "question": "Si une force est perpendiculaire à la direction du déplacement, son travail vaut :",
+      "options": [
+        "Infini",
+        "1 J",
+        "Positif",
+        "0 J"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une force perpendiculaire au déplacement ne fournit aucun travail ; son travail est nul (0 J)."
+    },
+    {
+      "question": "Quelle relation relie la puissance P, le travail W et la durée t ?",
+      "options": [
+        "P = W \\times t",
+        "P = \\frac{t}{W}",
+        "P = \\frac{W}{t}",
+        "P = W - t"
+      ],
+      "correctIndex": 2,
+      "explanation": "La puissance mécanique est le rapport entre le travail fourni et la durée nécessaire pour l'accomplir : P = W / t."
+    },
+    {
+      "question": "Quelle est l'unité de la puissance mécanique dans le SI ?",
+      "options": [
+        "Le joule (J)",
+        "Le watt (W)",
+        "Le volt (V)",
+        "L'ampère (A)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La puissance s'exprime en watts (W), équivalant à des joules par seconde (J/s)."
+    },
+    {
+      "question": "Un ascenseur monte une charge à vitesse constante. Le travail du poids de la charge est :",
+      "options": [
+        "Moteur",
+        "Résistant",
+        "Nul",
+        "Indépendant de la hauteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque la charge monte, le poids est dirigé vers le bas tandis que le déplacement est vers le haut : le travail du poids est résistant (négatif)."
+    }
+  ],
+  "fiche_memo": [
+    "Le travail d'une force constante colinéaire est W = F \\times d (W en J, F en N, d en m).",
+    "Le travail du poids est W = \\pm m \\cdot g \\cdot h (+ si le corps descend, - si le corps monte).",
+    "Travail moteur : W > 0 (la force aide le mouvement). Travail résistant : W < 0 (la force freine le mouvement).",
+    "Le travail du poids ne dépend pas de la trajectoire, mais uniquement de la dénivellation h.",
+    "La puissance moyenne est P = \\frac{W}{t} (P en W, W en J, t en s).",
+    "Pour un mouvement à vitesse constante, la puissance s'exprime aussi par P = F \\times v.",
+    "1 kilowatt (kW) equivaut à 1000 watts (W)."
+  ],
+  "lexique": [
+    {
+      "terme": "Travail mécanique",
+      "definition": "Grandeur physique traduisant l'effet d'une force dont le punto d'application se déplace. Exprimé en joules (J)."
+    },
+    {
+      "terme": "Force constante",
+      "definition": "Force dont la valeur, la direction et le sens restent inchangés au cours du temps et du mouvement."
+    },
+    {
+      "terme": "Travail moteur",
+      "definition": "Travail d'une force dont le sens est le même que celui du déplacement (W > 0)."
+    },
+    {
+      "terme": "Travail résistant",
+      "definition": "Travail d'une force s'opposant au sens du déplacement (W < 0)."
+    },
+    {
+      "terme": "Puissance mécanique",
+      "definition": "Quantité de travail fourni par unité de temps. Exprimée en watts (W)."
+    },
+    {
+      "terme": "Poids",
+      "definition": "Force d'attraction gravitationnelle exercée par la Terre sur un corps, de formule P = m \\cdot g."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Physique — Mécanique",
+  "resume_court": "Étude rigoureuse du travail d'une force constante, du travail du poids (moteur et résistant) et de la puissance mécanique, illustrée par des applications pratiques."
+}

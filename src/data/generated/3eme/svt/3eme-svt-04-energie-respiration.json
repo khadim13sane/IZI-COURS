@@ -1,0 +1,250 @@
+{
+  "id": "3eme-svt-04-energie-respiration",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Phénomènes énergétiques accompagnant la respiration",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Écrire le bilan de la respiration cellulaire (Glucose + O2 -> CO2 + H2O + Énergie).",
+    "Relier la consommation de dioxygène et de glucose à l'intensité de l'effort musculaire.",
+    "Comprendre le rôle des mitochondries dans la production d'énergie utile.",
+    "Analyser les adaptations physiologiques de l'organisme lors d'un effort physique à Dakar ou ailleurs."
+  ],
+  "prerequis": [
+    "Circulation sanguine et échanges gazeux au niveau des alvéoles pulmonaires.",
+    "Digestion et absorption intestinale des nutriments (glucose).",
+    "Notion de cellule animale et végétale."
+  ],
+  "sections": [
+    {
+      "titre": "1. Où va le dioxygène transporté par le sang ?",
+      "explication_complete": [
+        "Le sang qui quitte les poumons est riche en dioxygène ($O_2$) et en nutriments issus de la digestion, comme le glucose ($C_6H_{12}O_6$). Ce sang oxygéné est pompé par le cœur et distribué à l'ensemble des organes du corps humain à travers un vaste réseau de vaisseaux sanguins.",
+        "Au niveau des capillaires sanguins qui irriguent les tissus et les organes (comme les muscles squelettiques), les échanges gazeux et nutritifs s'effectuent par simple diffusion à travers la paroi très fine des capillaires et la membrane plasmique des cellules. Le dioxygène quitte le sang, traverse le milieu interstitiel et pénètre à l'intérieur des cellules.",
+        "Une fois dans le cytoplasme cellulaire, le dioxygène est rapidement orienté vers des organites cytoplasmiques hautement spécialisés : les mitochondries. C'est au cœur de ces structures cellulaires que se déroulent les réactions chimiques fondamentales de la respiration cellulaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Loi des échanges gazeux tissulaires",
+          "contenu": "La pression partielle en dioxygène ($P_{O_2}$) étant plus élevée dans le sang capillaire que dans les cellules en activité, le dioxygène diffuse spontanément du sang vers le milieu intracellulaire selon son gradient de concentration."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre ventilation et respiration",
+          "contenu": "La ventilation pulmonaire (ou respiration pulmonaire) correspond aux mouvements d'inspiration et d'expiration permettant de renouveler l'air dans les poumons. La respiration cellulaire, quant à elle, est un phénomène purement biochimique qui se déroule au niveau cellulaire."
+        }
+      ],
+      "formules": [
+        "$P_{O_2 \\text{ sang}} > P_{O_2 \\text{ cellule}}$"
+      ]
+    },
+    {
+      "titre": "2. La respiration cellulaire",
+      "explication_complete": [
+        "La respiration cellulaire est une réaction biochimique exergonique qui permet aux cellules vivantes de dégrader complètement les nutriments organiques, en particulier le glucose, en présence de dioxygène.",
+        "Cette oxydation biologique se déroule à l'intérieur des mitochondries. Elle conduit à la production de molécules minérales de rejet, à savoir le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$), tout en libérant de l'énergie indispensable au fonctionnement cellulaire.",
+        "Une partie de cette énergie est immédiatement stockée sous une forme utilisable par la cellule (comme l'ATP, adénosine triphosphate), tandis qu'une autre partie est dissipée sous forme de chaleur, contribuant au maintien de la température corporelle constante chez l'être humain."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation bilan de la respiration cellulaire",
+          "contenu": "Le bilan global de la respiration cellulaire s'écrit de la manière suivante : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la masse de dioxygène consommée",
+          "contenu": "Déterminer la masse de dioxygène nécessaire pour oxyder complètement $180 \\text{ g}$ de glucose. Masse molaire du glucose : $180 \\text{ g/mol}$, masse molaire du $O_2$ : $32 \\text{ g/mol}$.",
+          "conclusion": "D'après l'équation bilan, $1 \\text{ mol}$ de glucose ($180 \\text{ g}$) réagit avec $6 \\text{ mol}$ de $O_2$ ($6 \\times 32 = 192 \\text{ g}$). Il faut donc $192 \\text{ g}$ de dioxygène."
+        }
+      ],
+      "formules": [
+        "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}"
+      ]
+    },
+    {
+      "titre": "3. Adaptation à l'effort physique",
+      "explication_complete": [
+        "Lors d'un effort musculaire intense, comme lors d'un match de navétanes à Thiès ou d'une course sur la corniche à Dakar, les cellules musculaires ont un besoin accru en énergie pour assurer la contraction des fibres musculaires.",
+        "Pour répondre à cette forte demande énergétique, les cellules musculaires accélèrent leur métabolisme respiratoire. Par conséquent, elles augmentent considérablement leur consommation de dioxygène et de glucose, tout en rejetant davantage de dioxyde de carbone.",
+        "Pour subvenir à ces besoins accrus, l'organisme met en place des mécanismes d'adaptation cardiorespiratoire : l'amplitude et la fréquence respiratoire augmentent (pour capter plus de $O_2$), et le rythme cardiaque s'accélère (tachycardie) pour acheminer plus rapidement le sang oxygéné vers les muscles en activité."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Interprétation d'un graphique de consommation d'O2",
+          "contenu": "Pour analyser l'évolution du débit respiratoire ou de la consommation d'oxygène en fonction de l'effort : 1. Repérer les phases de repos et d'effort. 2. Calculer la variation entre la valeur maximale en effort et la valeur au repos. 3. Conclure sur la corrélation directe entre intensité de l'effort et besoins métaboliques."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Limites de l'adaptation aérobie",
+          "contenu": "Au-delà d'un certain seuil d'effort (intensité maximale), le système cardiorespiratoire ne peut plus fournir assez de dioxygène. La cellule recourt alors à la fermentation lactique, produisant de l'acide lactique responsable des courbatures."
+        }
+      ],
+      "formules": [
+        "\\text{Débit cardiaque} = \\text{Fréquence cardiaque} \\times \\text{Volume d'éjection systolique}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Bilan molaire de la respiration",
+      "enonce": "Écrire l'équation chimique balancée de la respiration cellulaire en précisant les réactifs et les produits. Quel est le rôle de la mitochondrie dans ce processus ?",
+      "corrige_etapes": [
+        "Étape 1 : Identifier les réactifs (glucose et dioxygène) et les produits (dioxyde de carbone, eau et énergie).",
+        "Étape 2 : Écrire l'équation équilibrée : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
+        "Étape 3 : Préciser que la mitochondrie est l'organite cellulaire siège de ces réactions d'oxydation productrices d'énergie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Consommation de nutriments à Saint-Louis",
+      "enonce": "Un athlète de Saint-Louis court un 1000 mètres. Ses cellules musculaires consomment $30 \\text{ mmol}$ de glucose en quelques minutes. Calculez la quantité de dioxygène nécessaire en moles pour oxyder totalement cette quantité de glucose.",
+      "corrige_etapes": [
+        "Étape 1 : Rapporter le stœchiométrie de l'équation bilan : $1 \\text{ mol}$ de glucose nécessite $6 \\text{ mol}$ de $O_2$.",
+        "Étape 2 : Poser la règle de proportionnalité pour $30 \\text{ mmol}$ de glucose.",
+        "Étape 3 : Calculer : $30 \\text{ mmol} \\times 6 = 180 \\text{ mmol}$ de dioxygène."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un effort physique",
+      "enonce": "Au cours d'un test d'effort sur ergocycle, on mesure la consommation d'oxygène d'un élève de troisième. Au repos, elle est de $0.25 \\text{ L/min}$. Lors d'un effort modéré, elle monte à $1.5 \\text{ L/min}$. Lors d'un effort intense, elle atteint $3.0 \\text{ L/min}$. Analysez ces variations.",
+      "corrige_etapes": [
+        "Étape 1 : Comparer les valeurs de consommation d' $O_2$ entre le repos et les différents paliers d'effort.",
+        "Étape 2 : Expliquer que l'augmentation de la consommation d' $O_2$ traduit l'augmentation de l'activité métabolique et respiratoire des cellules musculaires.",
+        "Étape 3 : Conclure que l'organisme s'adapte en intensifiant les échanges pour produire l'énergie nécessaire à la contraction musculaire."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe montrant l'évolution de la consommation d'O2 en fonction du temps et de l'intensité de l'exercice physique."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Situation problème inspirée du BFEM",
+      "enonce": "Fatou, élève en classe de troisième à Ziguinchor, participe à une épreuve d'EPS. Après la course, elle ressent un essoufflement important et des battements cardiaques très rapides. Expliquez les causes physiologiques de cet état en faisant le lien avec la respiration cellulaire.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier le problème : essoufflement et accélération cardiaque post-effort.",
+        "Étape 2 : Relier l'effort physique à la consommation accrue de glucose et d' $O_2$ par les cellules musculaires via la respiration cellulaire mitochondriale.",
+        "Étape 3 : Expliquer que pour combler le manque d' $O_2$ et éliminer le $CO_2$ produit, les centres respiratoires et cardiaques stimulent les poumons et le cœur, d'où l'essoufflement et la tachycardie."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'organite cellulaire responsable de la respiration cellulaire ?",
+      "options": [
+        "Le noyau",
+        "La vacuole",
+        "La mitochondrie",
+        "Le ribosome"
+      ],
+      "correctIndex": 2,
+      "explanation": "La mitochondrie est l'organite clé où se produisent les réactions d'oxydation du glucose libérant l'énergie."
+    },
+    {
+      "question": "Quels sont les réactifs de la respiration cellulaire ?",
+      "options": [
+        "Glucose et dioxygène",
+        "Dioxyde de carbone et eau",
+        "Acide lactique et eau",
+        "Glucose et azote"
+      ],
+      "correctIndex": 0,
+      "explanation": "La respiration cellulaire consomme du glucose et du dioxygène ($O_2$)."
+    },
+    {
+      "question": "Quels sont les déchets rejetés lors de la respiration cellulaire ?",
+      "options": [
+        "Glucose et oxygène",
+        "Dioxyde de carbone et eau",
+        "Acide aminé et urée",
+        "Ammoniaque uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sous-produits (déchets) de la respiration cellulaire sont le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$)."
+    },
+    {
+      "question": "Comment évolue la consommation de dioxygène par les muscles lors d'un effort physique ?",
+      "options": [
+        "Elle diminue",
+        "Elle reste constante",
+        "Elle augmente",
+        "Elle s'annule"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'effort physique nécessite plus d'énergie, ce qui entraîne une augmentation de la consommation de dioxygène par les cellules musculaires."
+    },
+    {
+      "question": "Quelle est l'une des formes d'énergie libérée lors de la respiration cellulaire outre l'énergie chimique utile ?",
+      "options": [
+        "L'énergie lumineuse",
+        "L'énergie thermique (chaleur)",
+        "L'énergie nucléaire",
+        "L'énergie magnétique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une partie de l'énergie libérée est dissipée sous forme de chaleur pour maintenir la température corporelle."
+    },
+    {
+      "question": "Quel phénomène cardiaque accompagne l'augmentation de l'effort physique ?",
+      "options": [
+        "Une bradycardie (ralentissement du cœur)",
+        "Un arrêt cardiaque temporaire",
+        "Une tachycardie (accélération du rythme cardiaque)",
+        "Aucune modification"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le cœur bat plus vite pour acheminer rapidement le sang oxygéné vers les muscles en activité."
+    }
+  ],
+  "fiche_memo": [
+    "La respiration cellulaire est une oxydation du glucose par le dioxygène au sein des mitochondries.",
+    "Équation bilan : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
+    "Les mitochondries produisent l'énergie utile à la cellule et de la chaleur.",
+    "L'effort physique intensifie la consommation de glucose et de dioxygène par les muscles.",
+    "L'adaptation à l'effort se traduit par une augmentation du rythme respiratoire et de la fréquence cardiaque.",
+    "Le dioxyde de carbone et l'eau sont les déchets rejetés par la cellule lors de ce processus."
+  ],
+  "lexique": [
+    {
+      "terme": "Respiration cellulaire",
+      "definition": "Ensemble des réactions biochimiques intracellulaires assurant la production d'énergie par oxydation des nutriments."
+    },
+    {
+      "terme": "Mitochondrie",
+      "definition": "Organite cytoplasmique cellulaire spécialisé dans la production d'énergie par voie respiratoire."
+    },
+    {
+      "terme": "Oxydation",
+      "definition": "Réaction chimique impliquant la combinaison d'un corps avec le dioxygène."
+    },
+    {
+      "terme": "Métabolisme",
+      "definition": "Ensemble des réactions chimiques qui se déroulent au sein d'un organisme vivant."
+    },
+    {
+      "terme": "Fréquence cardiaque",
+      "definition": "Nombre de battements du cœur par minute."
+    },
+    {
+      "terme": "Capillaire sanguin",
+      "definition": "Vaisseau sanguin microscopique où s'effectuent les échanges entre le sang et les cellules."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
+  "resume_court": "Étude de la respiration cellulaire au niveau des mitochondries, oxydation du glucose par le dioxygène, production d'énergie et adaptation de l'organisme lors de l'effort physique."
+}

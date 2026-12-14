@@ -1,0 +1,245 @@
+{
+  "id": "3eme-ang-20-gerunds",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Le gérondif (The Gerunds)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Employer le gérondif (V-ing) en position de sujet ou de complement nominal",
+    "Appliquer la règle absolue : toute préposition est suivie de V-ing",
+    "Distinguer les verbes suivis du gérondif des verbes suivis de to + BV"
+  ],
+  "prerequis": [
+    "Connaissance des categories grammaticales de base en anglais",
+    "Maitrise des verbes d'action au present simple et progressif",
+    "Notion de base sur l'infinitif avec et sans to"
+  ],
+  "sections": [
+    {
+      "titre": "1. Le gérondif : un verbe qui fonctionne comme un nom",
+      "explication_complete": [
+        "En grammaire anglaise, le gerondif (the gerund) est forme a partir d'une base verbale a laquelle on ajoute la terminaison -ing (V-ing). Bien qu'il conserve une nature verbale dans la mesure ou il peut prendre un complement ou etre modifie par un adverbe, il possede la fonction syntaxique d'un nom (substantif). Il peut ainsi occuper toutes les positions qu'occuperait un nom ordinaire dans la phrase.",
+        "La premiere position fondamentale est celle de sujet du verbe principal. Dans ce cas, l'action exprimee par le verbe en -ing est envisagee comme un concept global ou une activite generale. Le verbe principal qui s'accorde avec ce sujet est systematiquement mis au singulier, peu importe la longueur du groupe du gerondif.",
+        "La seconde position majeure est celle de complement d'objet direct ou d'attribut du sujet. Apres certains verbes specifiques exprimant le gout, l'aversion ou l'evaluation d'une activite, le gerondif vient completer le sens de la phrase sans qu'il soit besoin d'introduire un infinitif."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le gerondif en position de sujet",
+          "contenu": "Un verbe en -ing place au debut de la phrase sert de sujet nominal. Le verbe conjugue qui suit est toujours au singulier.",
+          "conclusion": "Exemple : Learning English is very important for your future career at Dakar Port."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identification du gerondif sujet",
+          "contenu": "Analysez la phrase suivante : 'Traveling across Senegal during the rainy season requires robust vehicles.'",
+          "conclusion": "Le groupe 'Traveling across Senegal during the rainy season' est le sujet du verbe 'requires'. Le noyau de ce sujet est le gerondif 'Traveling'."
+        }
+      ],
+      "formules": [
+        "V-ing + Verbe conjugue (au singulier) + Complement"
+      ]
+    },
+    {
+      "titre": "2. Apres toute préposition et certaines expressions",
+      "explication_complete": [
+        "L'une des regles les plus absolues et les plus fecondes de la syntaxe anglaise concerne l'utilisation obligatoire du gerondif apres une preposition. Qu'il s'agisse de prepositions de lieu, de temps, de maniere ou de cause (such as in, on, at, about, without, before, after, by, for), le verbe qui les succede doit imperativement porter la terminaison -ing.",
+        "Cette regle s'applique egalement aux locutions prepositives et aux expressions idiomatiques comportant une preposition, y compris la particule to lorsqu'elle fonctionne veritablement comme une preposition (par exemple dans 'look forward to', 'be used to', 'object to').",
+        "Cette structure permet de traduire en anglais des tournures francaises variees telles que 'avant de partir', 'apres avoir mange' ou 'sans dire un mot', en respectant scrupuleusement la cohésion de la phrase anglaise."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La regle absolue de la preposition",
+          "contenu": "Preposition (before, after, without, in, on, for, etc.) + Verbe en -ing.",
+          "conclusion": "Il n'existe aucune exception : l'infinitif (to + BV) est strictement proscrit immediatement apres une preposition en anglais."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le cas particulier de la particule to",
+          "contenu": "Certaines expressions se terminent par 'to' considere comme une preposition et non comme la marque de l'infinitif. On y trouve notamment 'look forward to' et 'be used to'.",
+          "conclusion": "Exemple correct : I am looking forward to visiting Saint-Louis next weekend."
+        }
+      ],
+      "formules": [
+        "Preposition + V-ing + Complement"
+      ]
+    },
+    {
+      "titre": "3. Gérondif vs Infinitif (Stop, Remember, Forget)",
+      "explication_complete": [
+        "Le choix entre le gerondif (V-ing) et l'infinitif avec to (to + BV) depend souvent du verbe principal de la phrase. Des verbes comme 'enjoy', 'avoid', 'finish', 'mind' ou 'suggest' exigent systematiquement un gerondif. A l'inverse, des verbes comme 'want', 'decide', 'hope', 'refuse' ou 'promise' sont suivis de l'infinitif.",
+        "Cependant, une categorie particuliere de verbes permet d'utiliser les deux formes mais avec un changement radical de sens. Parmi ces verbes figurent 'stop', 'remember' et 'forget'.",
+        "Maîtriser ces nuances est indispensable pour reussir les epreuves d'anglais au BFEM, car elles permettent de mesurer la precision lexicale et syntaxique de l'eleve."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Distinguer les verbes a double sens",
+          "contenu": "Stop + V-ing signifie cesser une action en cours. Stop + to + BV signifie s'arreter dans un but precis. Remember + V-ing renvoie a un souvenir du passe, tandis que remember + to + BV indique une action future qu'il ne faut pas oublier d'accomplir.",
+          "conclusion": "Toujours analyser le contexte chronologique de l'action pour choisir la bonne structure."
+        }
+      ],
+      "formules": [
+        "Verb (enjoy/avoid) + V-ing",
+        "Verb (want/decide) + to + BV"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le gerondif apres les prepositions",
+      "enonce": "Completez les phrases suivantes en mettant le verbe entre parentheses a la forme correcte (gerondif ou infinitif selon le cas exige par la preposition). 1. Fatou is afraid of (fail) her BFEM examination. 2. Aminata thanked me for (help) her with her mathematics homework. 3. Before (leave) the house, Moussa checked his school bag.",
+      "corrige_etapes": [
+        "Identifier la presence d'une preposition dans chaque phrase (of, for, before).",
+        "Appliquer la regle absolue selon laquelle toute preposition est suivie d'un verbe en -ing.",
+        "Rediger les reponses : 1. failing, 2. helping, 3. leaving."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Sujet de la phrase et verbes d'appreciation",
+      "enonce": "Traduisez les idees suivantes en anglais en utilisant le gerondif approprie : 1. Voyager en bus a travers le Senegal est une experience merveilleuse. 2. Mon frere aime jouer au football sur le terrain de quartier le soir. 3. Eviter de gaspiller l'eau est un devoir citoyen.",
+      "corrige_etapes": [
+        "Repérer le sujet de la phrase 1 ('Voyager en bus...') et le traduire par un gerondif en position initiale : 'Traveling by bus across Senegal is a wonderful experience.'",
+        "Traiter la phrase 2 avec le verbe 'enjoy' suivi d'un gerondif : 'My brother enjoys playing football on the neighborhood pitch in the evening.'",
+        "Traiter la phrase 3 avec le gerondif sujet : 'Avoiding wasting water is a civic duty.'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Choix entre gerondif et infinitif avec to",
+      "enonce": "Choisissez la bonne forme entre parentheses pour completer ces phrases liees a la vie quotidienne a Thies : 1. I stopped (buying / to buy) some mangoes at the market on my way home. 2. Do you mind (closing / to close) the classroom window? The wind is blowing dust. 3. We decided (organize / to organize) a study group for the upcoming exams.",
+      "corrige_etapes": [
+        "Analyser la phrase 1 : il s'agit d'une interruption d'action pour realiser un autre but -> 'to buy'.",
+        "Analyser la phrase 2 : l'expression 'Do you mind' est toujours suivie d'un gerondif -> 'closing'.",
+        "Analyser la phrase 3 : le verbe 'decide' est systematiquement suivi de l'infinitif avec 'to' -> 'to organize'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Controle de grammaire type BFEM",
+      "enonce": "Reformulez ou completez le texte court suivant en respectant les regles du gerondif. Dans un marche a Kaolack, un jeune homme discute de ses projets : 'I look forward to (discover) new business opportunities. Instead of (spend) all my savings, I prefer (invest) in local agriculture.' Corrigez les erreurs et justifiez chaque choix.",
+      "corrige_etapes": [
+        "Identifier la structure 'look forward to' ou 'to' est une preposition -> 'discovering'.",
+        "Identifier la preposition 'instead of' -> 'spending'.",
+        "Identifier le verbe 'prefer' suivi d'une action generale -> 'investing' ou 'to invest' (les deux sont possibles pour 'prefer', mais 'investing' s'inscrit dans la continuite des gerondifs du texte)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la regle fondamentale concernant une preposition en anglais ?",
+      "options": [
+        "Elle est suivie d'un verbe a l'infinitif sans to",
+        "Elle est suivie d'un verbe en -ing (gerondif)",
+        "Elle est suivie d'un verbe au participe passe",
+        "Elle n'est jamais suivie d'un verbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toute preposition en anglais (before, after, without, in, etc.) est systematiquement suivie d'un verbe en -ing."
+    },
+    {
+      "question": "Quel verbe parmi les suivants est suivi d'un gerondif ?",
+      "options": [
+        "want",
+        "decide",
+        "enjoy",
+        "hope"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe 'enjoy' exprime le plaisir et s'associe directement a un gerondif (ex: enjoying reading)."
+    },
+    {
+      "question": "Traduisez : 'Il a reussi son examen sans travailler dur.'",
+      "options": [
+        "He passed his exam without work hard.",
+        "He passed his exam without to work hard.",
+        "He passed his exam without working hard.",
+        "He passed his exam without worked hard."
+      ],
+      "correctIndex": 2,
+      "explanation": "La preposition 'without' doit etre suivie du gerondif 'working'."
+    },
+    {
+      "question": "Que signifie la phrase 'I stopped smoking' ?",
+      "options": [
+        "Je me suis arrete pour fumer.",
+        "J'ai arrete de fumer definitivement.",
+        "Je ne peux plus fumer.",
+        "Je refuse de fumer."
+      ],
+      "correctIndex": 1,
+      "explanation": "Stop + V-ing signifie cesser completement une activite."
+    },
+    {
+      "question": "Quelle forme est correcte apres l'expression 'I am looking forward to' ?",
+      "options": [
+        "see you",
+        "to see you",
+        "seeing you",
+        "saw you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans l'expression 'look forward to', le mot 'to' est une preposition, d'ou l'utilisation de 'seeing'."
+    },
+    {
+      "question": "Quel est le statut grammatical du gerondif dans la phrase 'Reading books expands your mind' ?",
+      "options": [
+        "Un adjectif qualificatif",
+        "Un nom / un sujet",
+        "Un verbe conjugue au present",
+        "Un adverbe de temps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le gerondif 'Reading' fonctionne ici comme un nom et occupe la fonction de sujet de la phrase."
+    }
+  ],
+  "fiche_memo": [
+    "Le gerondif se forme en ajoutant -ing a la base verbale (V-ing).",
+    "En position de sujet, il entraine un accord du verbe au singulier.",
+    "Regle absolue : toute preposition est suivie de V-ing sans exception.",
+    "Les verbes d'appreciation (enjoy, avoid, finish) prennent un gerondif.",
+    "Les verbes d'intention (want, decide, hope) prennent l'infinitif (to + BV).",
+    "Stop + V-ing (cesser une action) differe de stop + to + BV (s'arreter pour faire autre chose).",
+    "L'expression 'look forward to' exige un gerondif car 'to' y est une preposition."
+  ],
+  "lexique": [
+    {
+      "terme": "Gerund",
+      "definition": "Forme verbale en -ing qui fonctionne syntaxiquement comme un nom."
+    },
+    {
+      "terme": "Preposition",
+      "definition": "Mot invariable qui introduit un complement et qui exige imperativement un gerondif en anglais."
+    },
+    {
+      "terme": "Infinitive",
+      "definition": "Forme de base d'un verbe, souvent precedee de la particule 'to'."
+    },
+    {
+      "terme": "Subject",
+      "definition": "Element de la phrase qui accomplit l'action du verbe, pouvant etre un nom ou un gerondif."
+    },
+    {
+      "terme": "Base verb",
+      "definition": "Forme primitive d'un verbe sans aucune terminaison ni marque de conjugaison."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie du gerondif (V-ing) en classe de troisieme : fonction nominale, regle absolue apres toute preposition, et distinction rigoureuse avec l'infinitif."
+}

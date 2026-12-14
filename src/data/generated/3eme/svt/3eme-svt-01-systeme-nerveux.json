@@ -1,0 +1,237 @@
+{
+  "id": "3eme-svt-01-systeme-nerveux",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Le fonctionnement du système nerveux",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le mouvement volontaire lié au cerveau du réflexe médullaire lié à la moelle épinière.",
+    "Tracer le trajet de l'influx nerveux dans un arc réflexe.",
+    "Décrire l'organisation anatomique et fonctionnelle du système nerveux.",
+    "Expliquer les règles d'hygiène et de protection du système nerveux."
+  ],
+  "prerequis": [
+    "Notions de base sur les organes des sens et les muscles.",
+    "Observation macroscopique d'organes lors d'activités pratiques antérieures."
+  ],
+  "sections": [
+    {
+      "titre": "1. Centres nerveux, nerfs et neurone",
+      "explication_complete": [
+        "Le système nerveux humain est un ensemble complexe hautement organisé qui permet à l'organisme de percevoir son environnement, d'analyser les informations et de répondre de manière adaptée. Sur le plan anatomique, on distingue le Système Nerveux Central (SNC) et le Système Nerveux Périphérique (SNP).",
+        "Le Système Nerveux Central comprend l'encéphale et la moelle épinière. L'encéphale, abrité dans la boite crânienne, se compose du cerveau, du cervelet et du tronc cérébral. Il est le siège des sensations conscientes, de la volonté, du raisonnement et de la coordination des mouvements. La moelle épinière, quant à elle, est un cordon blanc logé dans le canal vertébral ; elle sert de voie de conduction entre l'encéphale et le reste du corps, et constitue également un centre nerveux autonome pour les réflexes.",
+        "Le Système Nerveux Périphérique est constitué par les nerfs. Les nerfs sensitifs (ou afférents) conduisent les messages des organes récepteurs vers les centres nerveux, tandis que les nerfs moteurs (ou efférents) acheminent les ordres des centres nerveux vers les effecteurs (muscles ou glandes). Les nerfs mixtes contiennent à la fois des fibres sensitives et des fibres motrices.",
+        "À l'échelle microscopique, le tissu nerveux est formé de cellules spécialisées appelées neurones. Un neurone type est composé d'un corps cellulaire (contenant le noyau et le cytoplasme), de dendrites (prolongements courts et ramifiés) et d'un axone (prolongement long, parfois entouré d'une gaine de myéline) se terminant par des arborescences terminales. Le neurone est l'unité anatomique et fonctionnelle du système nerveux, spécialisé dans la génération et la conduction de signaux électriques nommés influx nerveux."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Polarité fonctionnelle du neurone",
+          "contenu": "L'information nerveuse circule toujours dans le même sens au sein du neurone : elle est captée par les dendrites, transmise au corps cellulaire, puis acheminée le long de l'axone vers l'élément suivant."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente entre nerf et neurone",
+          "contenu": "Un neurone est une cellule nerveuse individuelle. Un nerf est un faisceau de fibres nerveuses (axones et/ou dendrites) entourées d'une enveloppe conjonctive. Un nerf n'est donc pas une cellule unique, mais un câble biologique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Acte volontaire et acte réflexe (arc réflexe)",
+      "explication_complete": [
+        "Les mouvements de l'organisme se divisent en deux grandes catégories : les actes volontaires et les actes involontaires ou réflexes.",
+        "Un acte volontaire est initié de manière consciente par le cerveau. Par exemple, lorsqu'un élève à Dakar décide de lever la main pour répondre à une question en classe, l'information naît dans le cortex moteur du cerveau, descend par la moelle épinière et les nerfs moteurs jusqu'aux muscles du bras, provoquant la contraction. Ce type d'acte est soumis à la volonté et peut être modulé ou inhibé.",
+        "En revanche, un acte réflexe inné est une réponse rapide, involontaire et stéréotypée à un stimulus. Le trajet emprunté par l'influx nerveux lors de ce réflexe est appelé arc réflexe médullaire. Il comporte cinq éléments indispensables : le récepteur sensoriel (qui perçoit le stimulus), le nerf sensitif (qui conduit l'influx vers le centre nerveux), le centre nerveux (qui est la moelle épinière pour le réflexe médullaire), le nerf moteur (qui conduit la réponse) et l'effecteur (le muscle qui exécute le mouvement).",
+        "L'étude expérimentale de l'arc réflexe, notamment par la section des racines nerveuses rachidiennes (expérience de Bell et Magendie), démontre que la racine dorsale (arrière) est sensitive et que la racine ventrale (avant) est motrice."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Tracer un arc réflexe médullaire",
+          "contenu": "Pour tracer correctement un arc réflexe, respectez l'ordre chronologique et anatomique strict : 1. Récepteur (ex. peau) → 2. Nerf sensitif → 3. Centre nerveux (moelle épinière) → 4. Nerf moteur → 5. Effecteur (muscle). Utilisez des flèches orientées pour indiquer le sens de propagation de l'influx."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple du réflexe rotulien",
+          "contenu": "Lors d'une frappe légère sur le tendon rotulien sous la rotule, la jambe se soulève brusquement. Le récepteur est le fuseau neuromusculaire du muscle extenseur, le nerf sensitif conduit le message à la moelle épinière, une synapse relie directement (ou via un interneurone) au nerf moteur qui commande le muscle de la cuisse."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Hygiène du système nerveux",
+      "explication_complete": [
+        "Le système nerveux, bien que robuste, est fragile et irremplaçable en grande partie, car les neurones adultes ne se divisent pas (pas de régénération cellulaire facile en cas de destruction massive). Il est donc impératif de préserver sa santé par des règles d'hygiène rigoureuses.",
+        "Le sommeil joue un rôle primordial. Un sommeil suffisant et régulier permet la récupération des capacités cérébrales, la consolidation de la mémoire et l'élimination des toxines accumulées pendant l'éveil. Le manque chronique de sommeil perturbe les fonctions cognitives, l'attention et l'humeur.",
+        "La lutte contre la fatigue mentale, le stress excessif et la surconnexion numérique est également cruciale. Des pauses régulières lors des révisions pour le BFEM sont indispensables.",
+        "Enfin, la consommation de substances toxiques (alcool, tabac, drogues illicites comme le chanvre indien ou les amphétamines) altère gravement le fonctionnement synaptique, perturbe la transmission de l'influx nerveux, détruit les neurones et provoque une dépendance physique et psychologique aux conséquences sociales dramatiques au Sénégal."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Facteurs protecteurs du système nerveux",
+          "contenu": "Sommeil réparateur (8 heures par nuit pour un adolescent), alimentation équilibrée riche en vitamines du groupe B, hydratation correcte et absence de consommation de substances psychoactives."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Dangers des psychotropes",
+          "contenu": "Les drogues modifient la transmission chimique au niveau des synapses, provoquant des hallucinations, des pertes de mémoire, une baisse des performances scolaires et des troubles psychiatriques irréversibles."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyse d'un mouvement",
+      "enonce": "Fatou, élève en classe de troisième à Thiès, attrape un stylo posé sur sa table pour écrire son cours de SVT. Précisez la nature de cet acte (volontaire ou réflexe) et identifiez le centre nerveux impliqué.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la nature de l'action. Attraper un stylo est un acte conscient, réfléchi et commandé par la volonté.",
+        "Étape 2 : Conclure sur le type d'acte. Il s'agit d'un acte volontaire.",
+        "Étape 3 : Identifier le centre nerveux. Le centre nerveux qui élabore la commande volontaire est le cerveau (plus précisément le cortex moteur)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Trajet de l'influx dans un réflexe",
+      "enonce": "Un habitant de Saint-Louis retire brusquement sa main après avoir touché par mégarde une plaque chauffante de cuisine. Donnez les cinq maillons de l'arc réflexe mis en jeu dans cette situation.",
+      "corrige_etapes": [
+        "Étape 1 : Le récepteur est la terminaison nerveuse sensitive de la peau (thermorécepteurs et nocicepteurs).",
+        "Étape 2 : Le conducteur sensitif est le nerf sensitif qui conduit le message vers la moelle épinière.",
+        "Étape 3 : Le centre nerveux est la moelle épinière qui élabore la réponse motrice réflexe.",
+        "Étape 4 : Le conducteur moteur est le nerf moteur qui transporte l'ordre de retrait.",
+        "Étape 5 : L'effecteur est le muscle fléchisseur du bras qui se contracte pour éloigner la main."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma fonctionnel linéaire reliant le récepteur cutané au muscle effecteur via la moelle épinière par l'intermédiaire d'un nerf sensitif et d'un nerf moteur."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Expérience de section nerveuse",
+      "enonce": "Dans un laboratoire de biologie, on réalise des expériences de section sur les nerfs d'un animal. La section d'un nerf rachidien mixte entraîne une perte de la sensibilité et de la motricité dans le membre correspondant. Expliquez pourquoi.",
+      "corrige_etapes": [
+        "Étape 1 : Rappeler la définition d'un nerf mixte. Un nerf mixte contient à la fois des fibres sensitives (apportant les messages des organes vers le centre) et des fibres motrices (apportant les ordres du centre vers les muscles).",
+        "Étape 2 : Analyser l'effet de la section. Couper ce nerf interrompt simultanément les deux voies de communication.",
+        "Étape 3 : Conclure. L'absence de passage de l'influx sensitif bloque la sensation, et l'absence de passage de l'influx moteur bloque la contraction musculaire."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse sur le système nerveux et hygiène de vie",
+      "enonce": "À l'approche des épreuves du BFEM, certains candidats à Dakar ont tendance à consommer des excitants chimiques ou à passer des nuits blanches à réviser, au mépris des règles d'hygiène du système nerveux. Rédigez un paragraphe argumenté expliquant pourquoi ces pratiques sont contre-productives pour la réussite à l'examen.",
+      "corrige_etapes": [
+        "Étape 1 : Mettre en évidence l'importance du sommeil dans le fonctionnement cérébral (mémorisation, repos des neurones).",
+        "Étape 2 : Expliquer l'impact négatif des nuits blanches sur l'attention, la concentration et la vitesse de traitement de l'information le jour de l'examen.",
+        "Étape 3 : Démontrer l'effet néfaste des excitants ou drogues sur les synapses et l'équilibre nerveux global (fatigue nerveuse accrue, stress chronique).",
+        "Étape 4 : Conclure sur la nécessité d'un mode de vie sain pour optimiser les performances intellectuelles."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel organe constitue le centre nerveux d'un réflexe médullaire inné ?",
+      "options": [
+        "Le cervelet",
+        "La moelle épinière",
+        "Le nerf optique",
+        "Le muscle effecteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le centre nerveux responsable des réflexes médullaires automatiques est la moelle épinière."
+    },
+    {
+      "question": "Quel est le rôle d'un nerf sensitif ?",
+      "options": [
+        "Conduire l'influx nerveux du récepteur vers le centre nerveux",
+        "Conduire l'influx nerveux du centre nerveux vers l'effecteur",
+        "Elaborer la commande volontaire",
+        "Contracter les fibres musculaires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le nerf sensitif (ou afférent) transporte les messages sensoriels depuis les récepteurs vers le système nerveux central."
+    },
+    {
+      "question": "Quelle est l'unité anatomique et fonctionnelle du tissu nerveux ?",
+      "options": [
+        "Le néphron",
+        "La fibre musculaire",
+        "Le neurone",
+        "L'alvéole pulmonaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le neurone est la cellule spécialisée qui constitue l'unité de base du système nerveux."
+    },
+    {
+      "question": "Parmi les éléments suivants, lequel n'appartient pas à un arc réflexe ?",
+      "options": [
+        "Le récepteur",
+        "Le nerf moteur",
+        "Le cortex cérébral volontaire",
+        "L'effecteur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un réflexe médullaire stéréotypé n'implique pas le cortex cérébral conscient."
+    },
+    {
+      "question": "Quel est l'effet principal du manque chronique de sommeil sur le système nerveux ?",
+      "options": [
+        "Une augmentation de la mémoire à long terme",
+        "Une altération de la concentration et de la récupération cérébrale",
+        "Un développement accru des neurones",
+        "Une accélération de la division cellulaire nerveuse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le manque de sommeil fatigue le cerveau et diminue les capacités cognitives et attentionnelles."
+    }
+  ],
+  "fiche_memo": [
+    "Le système nerveux se divise en Système Nerveux Central (SNC : encéphale et moelle épinière) et Système Nerveux Périphérique (SNP : nerfs).",
+    "Le neurone est l'unité cellulaire du système nerveux ; il transmet l'influx nerveux des dendrites vers l'axone.",
+    "Un acte volontaire est initié de manière consciente par le cerveau.",
+    "Un acte réflexe inné est une réponse involontaire, rapide et stéréotypée gérée par la moelle épinière.",
+    "L'arc réflexe comprend 5 éléments : Récepteur → Nerf sensitif → Centre nerveux → Nerf moteur → Effecteur.",
+    "L'hygiène du système nerveux repose sur un sommeil suffisant, une alimentation équilibrée et le rejet total des substances toxiques."
+  ],
+  "lexique": [
+    {
+      "terme": "Neurone",
+      "definition": "Cellule nerveuse spécialisée dans la génération et la transmission des messages sous forme d'influx nerveux."
+    },
+    {
+      "terme": "Synapse",
+      "definition": "Zone de contact fonctionnelle entre deux neurones ou entre un neurone et une cellule effectrice, où l'information est transmise par voie chimique."
+    },
+    {
+      "terme": "Influx nerveux",
+      "definition": "Signal électrique et chimique qui se propage le long des fibres nerveuses."
+    },
+    {
+      "terme": "Réflexe",
+      "definition": "Réponse involontaire, immédiate et stéréotypée de l'organisme à un stimulus."
+    },
+    {
+      "terme": "Nerf mixte",
+      "definition": "Nerf contenant à la fois des fibres nerveuses sensitives et des fibres motrices."
+    },
+    {
+      "terme": "Effecteur",
+      "definition": "Organe (muscle ou glande) qui réalise la réponse commandée par le système nerveux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Thème I — Fonction de relation",
+  "resume_court": "Étude détaillée de l'organisation du système nerveux humain, distinction rigoureuse entre actes volontaires et réflexes médullaires via l'arc réflexe, et application des règles d'hygiène de vie pour préserver la santé cérébrale."
+}

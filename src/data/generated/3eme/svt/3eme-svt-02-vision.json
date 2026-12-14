@@ -1,0 +1,252 @@
+{
+  "id": "3eme-svt-02-vision",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Étude de la vision",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Annoter avec précision les milieux transparents et les tuniques de l’œil humain.",
+    "Expliquer les mécanismes physiologiques de l’accommodation et de l’adaptation lumineuse.",
+    "Comprendre la formation d'une image inversée sur la rétine et la transmission de l'influx nerveux.",
+    "Identifier les causes et les principes de correction des principales anomalies visuelles (myopie, hypermétropie, presbytie, daltonisme)."
+  ],
+  "prerequis": [
+    "Notions de base sur le système nerveux central et périphérique.",
+    "Notions élémentaires d'optique géométrique (lentilles convergentes, foyer, distance focale)."
+  ],
+  "sections": [
+    {
+      "titre": "1. Structure anatomique et fonctionnelle de l'œil",
+      "explication_complete": [
+        "L'œil humain est l'organe photorécepteur de la vision. Il se loge dans l'orbite osseuse et possède une forme quasi sphérique. Il est protégé par les paupières, les sourcils et les larmes sécrétées par les glandes lacrymales. D'un point de vue structural, le globe oculaire est constitué de trois tuniques concentriformes qui enveloppent des milieux transparents.",
+        "La tunique externe est la sclérotique, membrane blanche, rigide et protectrice qui donne sa forme à l'œil. À l'avant, elle se modifie pour devenir la cornée, calotte sphérique transparente jouant un rôle majeur dans la réfraction lumineuse. La tunique moyenne, ou choroïde, est richement vascularisée et nourrit les tissus oculaires ; elle se prolonge à l'avant par l'iris, diaphragme coloré doté d'une ouverture centrale appelée la pupille. La tunique interne est la rétine, membrane nerveuse sensible à la lumière, tapissant le fond de l'œil.",
+        "Les milieux transparents, traversés par les rayons lumineux avant d'atteindre la rétine, constituent le système dioptrique oculaire. Ce sont : la cornée, l'humeur aqueuse (liquide clair situé entre la cornée et le cristallin), le cristallin (lentille biconvexe souple et élastique) et le corps vitré (gel transparent occupant la plus grande partie du volume de l'œil)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les milieux transparents de l'œil",
+          "contenu": "Les rayons lumineux traversent successivement la cornée, l'humeur aqueuse, le cristallin et le corps vitré pour converger vers la rétine. Le moindre opacification de ces milieux (comme dans le cas de la cataracte) entraîne une baisse significative de l'acuité visuelle."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Rôle de la pupille et de l'iris",
+          "contenu": "L'iris n'est pas seulement un élément esthétique (déterminant la couleur des yeux) : c'est un muscle involontaire qui ajuste le diamètre de la pupille (phénomène de myosis en forte lumière et de mydriase en faible luminosité) pour réguler le flux lumineux entrant."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Formation de l'image rétinienne et mécanisme de l'accommodation",
+      "explication_complete": [
+        "Les rayons lumineux issus d'un objet éclairé traversent les milieux dioptriques de l'œil qui jouent le rôle d'une lentille convergente globale. En raison des lois de l'optique géométrique, l'image qui se forme sur la rétine est réelle, plus petite que l'objet et inversée (haut/bas et gauche/droite). Le cerveau effectue ensuite un traitement cognitif et interprétatif pour redresser cette image et nous restituer une vision à l'endroit.",
+        "Pour qu'un objet situé à distance variable soit perçu nettement, l'image doit impérativement se former exactement sur la rétine. C'est le rôle de l'accommodation. Lorsque l'objet se rapproche, le cristallin doit augmenter sa vergence pour courber davantage les rayons lumineux. Cette mise au point est assurée par la contraction des muscles ciliaires, qui relâchent les zonules de Zinn, permettant au cristallin élastique de s'arrondir. Au repos (vision lointaine), les muscles ciliaires sont relâchés et le cristallin est aplati.",
+        "Le point le plus proche que l'œil peut voir nettement en accommodant au maximum est le punctum proximum (situé en moyenne à $25\\text{ cm}$ chez l'adulte jeune). Le point le plus éloigné perçu sans accommodation est le punctum remotum (situé à l'infini pour un œil normal ou emmétrope)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Étapes de l'accommodation en vision de près",
+          "contenu": "1. Rapprochement de l'objet observé. 2. Contraction des muscles ciliaires. 3. Relâchement des fibres suspenseurs (zonule). 4. Bombement du cristallin (augmentation de sa vergence $V$). 5. Focalisation nette de l'image sur la rétine."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de vergence du cristallin",
+          "contenu": "Soit un cristallin dont la distance focale $f'$ varie de $0,020\\text{ m}$ (vision à l'infini) à $0,017\\text{ m}$ (vision de près). Calculer la variation de vergence $\\Delta V$ sachant que $V = \\frac{1}{f'}$. \\n Solution : \\n $V_{1} = \\frac{1}{0,020} = +50\\text{ $\\delta$}$ (dioptries). \\n $V_{2} = \\frac{1}{0,017} \\approx +58,8\\text{ $\\delta$}$. \\n $\\Delta V = 58,8 - 50 = +8,8\\text{ $\\delta$}$."
+        }
+      ],
+      "formules": [
+        "V = \\frac{1}{f'}"
+      ]
+    },
+    {
+      "titre": "3. Défauts de la vision et principes de correction",
+      "explication_complete": [
+        "Un œil dont la vision est normale est qualifié d'emmétrope. Cependant, de nombreuses personnes présentent des anomalies de réfraction ou de perception appelées amétropies ou défauts visuels.",
+        "La myopie est un défaut où l'œil est trop long ou le cristallin trop convergent. L'image d'un objet distant se forme en avant de la rétine. Le myope voit flou de loin mais net de près. Ce défaut se corrige à l'aide de verres divergents (concaves) qui reculent l'image sur la rétine.",
+        "L'hypermétropie se caractérise par un œil trop court ou un cristallin insuffisamment convergent. L'image se forme en arrière de la rétine. L'hypermétrope doit accommoder en permanence, ce qui provoque une fatigue oculaire (asthénopie). La correction se fait par des verres convergents (convexes).",
+        "La presbytie n'est pas une maladie mais un vieillissement naturel du cristallin qui perd son élasticité avec l'âge (diminution du pouvoir d'accommodation). Le punctum proximum s'éloigne. Elle se corrige également par des verres convergents pour la vision de près.",
+        "Enfin, le daltonisme est une anomalie génétique héréditaire de la vision des couleurs, liée à un dysfonctionnement des cônes de la rétine (cellules photoréceptrices des couleurs rouge, verte ou bleue)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Résumé des corrections optiques",
+          "contenu": "- Myopie : image en avant $\\rightarrow$ Verre divergent (concave).\\n- Hypermétropie : image en arrière $\\rightarrow$ Verre convergent (convexe).\\n- Presbytie : perte d'élasticité $\\rightarrow$ Verre convergent pour la lecture."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion fréquente au BFEM",
+          "contenu": "Ne pas confondre hypermétropie (œil trop court, image en arrière) et presbytie (vieillissement du cristallin lié à l'âge). Bien que toutes deux corrigées par des verres convergents, leurs causes anatomiques et physiologiques diffèrent profondément."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Anatomie et trajet de la lumière",
+      "enonce": "À l'hôpital régional de Saint-Louis, un médecin explique à un élève de troisième le trajet de la lumière dans l'œil humain. Citez dans l'ordre chronologique les quatre milieux transparents traversés par les rayons lumineux avant d'impressionner la rétine.",
+      "corrige_etapes": [
+        "1. Identifier la source et l'entrée de la lumière dans l'œil.",
+        "2. Premier milieu traversé : la cornée.",
+        "3. Deuxième milieu traversé : l'humeur aqueuse.",
+        "4. Troisième milieu traversé : le cristallin.",
+        "5. Quatrième et dernier milieu traversé : le corps vitré avant d'atteindre la rétine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mécanisme de l'accommodation",
+      "enonce": "Fatou, élève en classe de troisième à Dakar, lit son manuel de SVT à une distance de $30\\text{ cm}$, puis lève les yeux pour observer un tableau noir situé à $6\\text{ m}$. Décrivez l'état de son cristallin et de ses muscles ciliaires dans les deux situations.",
+      "corrige_etapes": [
+        "1. Situation 1 (lecture à $30\\text{ cm}$, vision de près) : Les muscles ciliaires se contractent, la zone suspenseur se relâche, et le cristallin devient très bombé (forte vergence).",
+        "2. Situation 2 (observation à $6\\text{ m}$, vision éloignée) : Les muscles ciliaires se relâchent, les fibres de la zonule sont tendues, et le cristallin s'aplatit (vergence minimale)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Diagnostic et correction d'un défaut visuel",
+      "enonce": "Un candidat au BFEM résidant à Thiès constate qu'il ne parvient pas à lire correctement les inscriptions écrites au tableau noir par son professeur, bien qu'il lise sans difficulté son livre posé sur sa table. 1. Quel est le nom de ce défaut visuel ? 2. Où se forme l'image des objets lointains par rapport à la rétine ? 3. Quel type de verres correcteurs doit-on lui prescrire ?",
+      "corrige_etapes": [
+        "1. L'élève voit net de près mais flou de loin : il souffre de myopie.",
+        "2. Chez le myope, l'image des objets lointains se forme en avant de la rétine.",
+        "3. La correction nécessite des verres divergents (concaves) qui déplacent l'image vers l'arrière pour qu'elle se forme exactement sur la rétine."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif d'un œil myope montrant la formation de l'image en avant de la rétine, et sa correction par une lentille divergente."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Étude comparative des amétropies au BFEM",
+      "enonce": "Au cours d'une séance de travaux pratiques de SVT, on étudie deux patients : Monsieur Ba, âgé de 60 ans, qui éprouve des difficultés croissantes pour lire le journal à bout de bras, et Mademoiselle Diop, âgée de 15 ans, dont l'œil présente un globe oculaire trop long. 1. Identifiez le défaut visuel de chacun des deux patients. 2. Expliquez l'origine anatomique ou physiologique de chaque anomalie. 3. Précisez la nature de la vergence des verres correcteurs adaptés à chacun.",
+      "corrige_etapes": [
+        "1. Monsieur Ba est atteint de presbytie ; Mademoiselle Diop est myope.",
+        "2. Pour M. Ba, la presbytie est due au vieillissement et à la perte d'élasticité du cristallin. Pour Mlle Diop, la myopie est due à un allongement excessif du globe oculaire (ou une sur-convergence du cristallin).",
+        "3. M. Ba nécessite des verres convergents pour la vision de près. Mlle Diop nécessite des verres divergents pour corriger sa vision de loin."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la structure de l'œil qui joue le rôle d'un diaphragme réglant la quantité de lumière ?",
+      "options": [
+        "La cornée",
+        "L'iris",
+        "Le cristallin",
+        "La rétine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'iris est un muscle coloré qui perfore en son centre la pupille, agissant comme un diaphragme pour contrôler la lumière entrante."
+    },
+    {
+      "question": "Comment se forme l'image d'un objet sur la rétine d'un œil normal ?",
+      "options": [
+        "Virtuelle, droite et plus grande",
+        "Réelle, inversée et plus petite",
+        "Réelle, droite et de même taille",
+        "Virtuelle, inversée et plus grande"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les lois optiques du dioptrie oculaire font que l'image rétinienne est toujours réelle, renversée (inversée) et réduite par rapport à l'objet."
+    },
+    {
+      "question": "Quel est l'état du cristallin lors de la vision d'un objet rapproché ?",
+      "options": [
+        "Il s'aplatit au maximum",
+        "Il reste rigide",
+        "Il se bombe (devient plus convergent)",
+        "Il s'atrophie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour voir de près, l'accommodation entraîne la contraction des muscles ciliaires et le bombement du cristallin pour augmenter sa vergence."
+    },
+    {
+      "question": "Quels types de verres corrige la myopie ?",
+      "options": [
+        "Des verres convergents",
+        "Des verres divergents",
+        "Des verres cylindriques",
+        "Des verres prismatiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "La myopie provoque la formation de l'image en avant de la rétine ; un verre divergent (concave) est nécessaire pour repousser l'image sur la rétine."
+    },
+    {
+      "question": "Quelle est la cause principale de la presbytie ?",
+      "options": [
+        "Un allongement anormal du globe oculaire",
+        "Une opacification totale de la cornée",
+        "La perte progressive d'élasticité du cristallin liée à l'âge",
+        "Une inflammation du nerf optique"
+      ],
+      "correctIndex": 2,
+      "explanation": "La presbytie est un phénomène physiologique naturel de vieillissement oculaire caractérisé par la perte d'élasticité du cristallin."
+    },
+    {
+      "question": "Quel nom donne-t-on à la membrane nerveuse tapissant le fond de l'œil et contenant les photorécepteurs ?",
+      "options": [
+        "La choroïde",
+        "La sclérotique",
+        "La rétine",
+        "La cornée"
+      ],
+      "correctIndex": 2,
+      "explanation": "La rétine est la tunique interne photoréceptrice riche en cônes et en bâtonnets."
+    }
+  ],
+  "fiche_memo": [
+    "L'œil possède trois tuniques : sclérotique (externe), choroïde (moyenne) et rétine (interne).",
+    "Les milieux transparents sont : cornée, humeur aqueuse, cristallin et corps vitré.",
+    "L'image formée sur la rétine est réelle, plus petite et inversée.",
+    "L'accommodation est la modification de la courbure du cristallin permettant de voir nettement à des distances variables.",
+    "La myopie se corrige par des verres divergents (image en avant de la rétine).",
+    "L'hypermétropie et la presbytie se corrigent par des verres convergents.",
+    "Le daltonisme est une anomalie de perception des couleurs due à un dysfonctionnement des cônes rétiniens."
+  ],
+  "lexique": [
+    {
+      "terme": "Accommodation",
+      "definition": "Capacité du cristallin à modifier sa vergence pour assurer la netteté d'une image sur la rétine quelle que soit la distance de l'objet."
+    },
+    {
+      "terme": "Emmétropie",
+      "definition": "État d'un œil normal ne présentant aucun défaut de réfraction visuelle."
+    },
+    {
+      "terme": "Myopie",
+      "definition": "Défaut visuel caractérisé par une vision floue de loin due à une focalisation de l'image en avant de la rétine."
+    },
+    {
+      "terme": "Hypermétropie",
+      "definition": "Défaut visuel caractérisé par une focalisation de l'image en arrière de la rétine, entraînant une fatigue lors de la lecture."
+    },
+    {
+      "terme": "Presbytie",
+      "definition": "Diminution naturelle de la capacité d'accommodation due au vieillissement et à la perte d'élasticité du cristallin."
+    },
+    {
+      "terme": "Rétine",
+      "definition": "Membrane sensorielle interne de l'œil tapissant le fond et contenant les cellules photoréceptrices (cônes et bâtonnets)."
+    },
+    {
+      "terme": "Vergence",
+      "definition": "Aptitude d'un système optique à faire converger ou diverger les rayons lumineux, mesurée en dioptries."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Thème I — Fonction de relation",
+  "resume_court": "Étude approfondie de l'anatomie de l'œil humain, des mécanismes physiologiques de formation de l'image et de l'accommodation, ainsi que des principales amétropies (myopie, hypermétropie, presbytie) et de leurs corrections optiques."
+}

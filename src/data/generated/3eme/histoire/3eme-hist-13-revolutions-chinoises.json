@@ -1,0 +1,238 @@
+{
+  "id": "3eme-hist-13-revolutions-chinoises",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Les révolutions chinoises de Sun Wen à Mao Zedong",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes et la portee de la revolution de 1911 conduite par Sun Yat-sen",
+    "Retracer l'affrontement entre nationalistes et communistes, y compris la Longue Marche",
+    "Comprendre la victoire communiste et la proclamation de la Republique populaire de Chine en 1949"
+  ],
+  "prerequis": [
+    "La colonisation et l'imperialisme en Asie au XIXe siecle",
+    "La Premiere Guerre mondiale et ses consequences mondiales",
+    "Les ideologies politiques du XXe siecle (nationalisme, communisme)"
+  ],
+  "sections": [
+    {
+      "titre": "1. La revolution de 1911 et la Republique de Sun Wen",
+      "explication_complete": [
+        "Au debut du XXe siecle, la Chine est affaiblie par des decennies d'intervention des puissances occidentales et du Japon, ainsi que par la corruption et l'incapacite de la dynastie mandchoue des Qing a reformer le pays. Cette situation insupportable fait naitre un vif sentiment nationaliste parmi les intellectuels et la bourgeoisie naissante.",
+        "Sun Wen, plus connu sous le nom de Sun Yat-sen, fonde le Tongmenghui (Ligue juree) en 1905 au Japon. Il structure son combat politique autour de ses Trois Principes du peuple : le nationalisme (chasser les Mandchous et s'affranchir de l'imperialisme), la democratie (instaurer un regime republicain) et le socialisme (assurer le bien-etre du peuple par la regulation des terres).",
+        "La revolte de Wuchang, declenchee le 10 octobre 1911 par des unites de l'armee infiltrees par les revolutionnaires, met fin a des millenaires d'empire en Chine. L'empereur abdique debut 1912 et Sun Wen est proclame president provisoire de la nouvelle Republique de Chine. Neanmoins, pour eviter une guerre civile destructrice avec les autorites militaires du nord, Sun Wen cede rapidement la presidence au general Yuan Shikai, ouvrant une periode d'instabilite marquee par le regionalisme et le pouvoir des seigneurs de la guerre."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les Trois Principes du peuple (San-min-chu-i)",
+          "contenu": "Fondement ideologique de Sun Wen : 1. Minzu (Nationalisme : liberte de la nation et egalite des ethnies) ; 2. Minquan (Democratie : souverainete populaire et institutions republicaines) ; 3. Minsheng (Bien-etre social : justice economique et partage de la terre)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La fragilite de la Republique de 1911",
+          "contenu": "Il ne faut pas confondre la revolution de 1911 avec une revolution sociale profonde. Elle a aboli l'empire politique, mais n'a pas modifie les structures foncieres agraires ni mis fin definitivement a la domination des puissances etrangeres."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Nationalistes contre Communistes et la Longue Marche",
+      "explication_complete": [
+        "Apres la mort de Sun Wen en 1925, le Guomindang (Parti nationaliste) est dirige par Tchang Kaï-chek. Celui-ci rompt l'alliance nouee avec le jeune Parti communiste chinois (PCC), fonde en 1921. En avril 1927, Tchang Kaï-chek ordonne le massacre des communistes a Shanghai, declenchant la guerre civile chinoise.",
+        "Face a la repression féroce des nationalistes, les communistes survivants, sous l'impulsion de Mao Zedong, se replient dans les zones rurales. Mao adapte le marxisme aux realites chinoises : ce n'est plus le proletariat urbain qui fera la revolution, mais la paysannerie pauvre, representant l'immense majorite de la population.",
+        "Cernes dans leur base du Jiangxi par les troupes nationalistes en 1934, les communistes entament la Longue Marche. Cette epopee militaire et politique de plus de 10 000 kilometres a travers des terrains difficiles conduit les survivants jusqu'au Shaanxi, au nord du pays. Cette retraite heroique permet au PCC de reconstituer ses forces et consacre l'autorite incontestee de Mao Zedong a la tete du parti."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un tournant militaire et politique",
+          "contenu": "Pour etudier la Longue Marche (1934-1935), il convient d'exposer les causes du repli (l'encerclement par le Guomindang), le deroulement (epreuve physique, distance, unites) et les consequences majeures (sauvegarde du PCC, emergence de Mao Zedong comme leader supreme, ancrage rural du communisme)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La rupture de 1927",
+          "contenu": "Enonciation : Pourquoi l'alliance entre le Guomindang et le PCC a-t-elle echoue ? Resolution : Le Guomindang etait un parti nationaliste bourgeois soucieux de maintenir l'ordre social traditionnel et de preserver ses alliances avec les notables urbains, tandis que le PCC visait une transformation radicale de la societe et de la propriete fonciere, rendant la cohabitation impossible."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La victoire de 1949 et son impact mondial",
+      "explication_complete": [
+        "La guerre civile chinoise connait une trêve relative durant l'agression japonaise (1937-1945), les deux camps unissant leurs forces dans la lutte contre l'envahisseur. Des la fin de la Seconde Guerre mondiale, le conflit reprend avec une intensite accrue.",
+        "Malgre le soutien financier et materiel massif des Etats-Unis au regime corrompu et autoritaire de Tchang Kaï-chek, le Guomindang perd le soutien de la population rurale en raison de sa mauvaise gestion economique et de l'inflation galopante. Le PCC, grace a sa politique agraire ('la terre aux paysans') et a une armee disciplinee, gagne les cœurs et les esprits.",
+        "Les defaites militaires s'enchainent pour les nationalistes. Le 1er octobre 1949, depuis la tribune de la place Tiananmen a Pekin, Mao Zedong proclame officiellement la naissance de la Republique populaire de Chine (RPC). Tchang Kaï-chek et les defets du Guomindang se refugient sur l'ile de Taïwan. Cette victoire bouleverse l'equilibre geopolitique mondial : le bloc communiste s'elargit au pays le peuple plus peuple de la planete, modifiant durablement la donne de la Guerre froide."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La date clef du 1er octobre 1949",
+          "contenu": "Marque la fin du siecle de l'humiliation subie par la Chine face a l'imperialisme occidental et japonais, et l'avenement d'un Etat souverain fort oriente vers le socialisme."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion frequente sur Taïwan",
+          "contenu": "Ne pas confondre la Republique populaire de Chine (RPC, continentale, dirigeagee par le PCC) et la Republique de Chine (installee a Taïwan par les nationalistes du Guomindang)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Definir les notions cles de la revolution chinoise",
+      "enonce": "Donnez les definitions precises des termes suivants dans le contexte historique de la Chine du XXe siecle : a) Le Tongmenghui ; b) La Longue Marche ; c) Le Guomindang.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le Tongmenghui comme la ligue revolutionnaire fondee par Sun Yat-sen en 1905 au Japon pour unifier les mouvements antidinastiques.",
+        "Etape 2 : Caracteriser la Longue Marche comme la retraite strategique de l'Armee rouge communiste entre 1934 et 1935 face aux nationalistes, sacrant le leadership de Mao Zedong.",
+        "Etape 3 : Presenter le Guomindang comme le parti nationaliste fonde par Sun Yat-sen et dirige ensuite par Tchang Kaï-chek."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "L'echec de la democratie bourgeoise et l'avenement du communisme rural",
+      "enonce": "Dans un developpement argumente, expliquez pourquoi la revolution politique de Sun Wen en 1911 n'a pas permis de stabiliser la Chine, ouvrant la voie a la revolution sociale de Mao Zedong en 1949.",
+      "corrige_etapes": [
+        "Etape 1 : Montrer les limites de la revolution de 1911 qui a supprime l'empire mais a laisse intactes les structures socio-economiques rurales et a livre le pays aux seigneurs de la guerre.",
+        "Etape 2 : Analyser l'echec du Guomindang a moderniser la Chine et sa rupture violente avec les forces populaires en 1927.",
+        "Etape 3 : Expliquer comment Mao Zedong a su developper une strategie adaptee en s'appuyant sur la paysannerie et la guerre de guerilla, menant a la victoire de 1949."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Etude de document : La proclamation de la Republique populaire de Chine",
+      "enonce": "A partir de vos connaissances et d'une analyse critique, redigez un paragraphe sur les consequences geopolitiques mondiales de la proclamation de la RPC le 1er octobre 1949, notamment dans le contexte de la Guerre froide naissante.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler le contexte de la fin de la guerre civile et la fuite de Tchang Kaï-chek a Taïwan.",
+        "Etape 2 : Examiner l'impact de l'evenement sur l'equilibre mondial : renforcement considerable du bloc de l'Est avec l'arrivee de la Chine, premier geant asiatique communistement aligne.",
+        "Etape 3 : Analyser la reaction des puissances occidentales, en particulier des Etats-Unis qui voient dans cet evenement ('la perte de la Chine') un echec majeur de leur politique d'endiguement."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Chronologie des grandes etapes de la Chine contemporaine",
+      "enonce": "Classez chronologiquement les evenements suivants : a) La proclamation de la Republique populaire de Chine ; b) La revolte de Wuchang et la chute des Qing ; c) Le debut de la Longue Marche ; d) Le massacre de Shanghai par Tchang Kaï-chek.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier la date de la revolte de Wuchang : 1911.",
+        "Etape 2 : Placer le massacre de Shanghai en 1927.",
+        "Etape 3 : Situer le debut de la Longue Marche en 1934.",
+        "Etape 4 : Conclure avec la proclamation de la RPC en 1949."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel personnage a fondu le Tongmenghui et est considere comme le pere de la republique chinoise en 1911 ?",
+      "options": [
+        "Mao Zedong",
+        "Tchang Kaï-chek",
+        "Sun Yat-sen (Sun Wen)",
+        "Yuan Shikai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sun Yat-sen a fondu la Ligue juree en 1905 et a ete proclame president provisoire de la Republique de Chine en 1911."
+    },
+    {
+      "question": "En quelle annee la revolution de Wuchang a-t-elle mis fin a la dynastie des Qing ?",
+      "options": [
+        "1905",
+        "1911",
+        "1927",
+        "1949"
+      ],
+      "correctIndex": 1,
+      "explanation": "La revolte declenchee le 10 octobre 1911 a entraine la chute de la derniere dynastie imperiale chinoise."
+    },
+    {
+      "question": "Qui a dirige le Guomindang (Parti nationaliste) apres la mort de Sun Wen ?",
+      "options": [
+        "Zhou Enlai",
+        "Mao Zedong",
+        "Tchang Kaï-chek",
+        "Deng Xiaoping"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tchang Kaï-chek a pris la tete du Guomindang et a mene la lutte contre les communistes des 1927."
+    },
+    {
+      "question": "Quel evenement militaire majeur a permis aux communistes chinois de preserver leurs forces entre 1934 et 1935 ?",
+      "options": [
+        "La bataille de Shanghai",
+        "La Longue Marche",
+        "Le soulèvement de Canton",
+        "La prise de Pekin"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Longue Marche a permis au PCC de echapper a l'encerclement nationaliste et de s'etablir dans le Shaanxi."
+    },
+    {
+      "question": "A quelle date la Republique populaire de Chine a-t-elle ete officiellement proclamee ?",
+      "options": [
+        "10 octobre 1911",
+        "1er juillet 1921",
+        "1er octobre 1949",
+        "15 fevrier 1950"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mao Zedong proclame la RPC le 1er octobre 1949 depuis la place Tiananmen a Pekin."
+    },
+    {
+      "question": "Sur quelle classe sociale Mao Zedong s'est-il principalement appuye pour mener la revolution en Chine ?",
+      "options": [
+        "Le proletariat industriel urbain",
+        "La bourgeoisie nationale",
+        "La paysannerie",
+        "L'aristocratie mandchoue"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contrairement au modele marxiste classique centre sur les ouvriers d'usine, Mao a fait de la paysannerie la force motrice de la revolution chinoise."
+    }
+  ],
+  "fiche_memo": [
+    "1911 : Revolution de Wuchang, chute de la dynastie Qing et proclamation de la Republique de Chine par Sun Yat-sen.",
+    "Les Trois Principes du peuple de Sun Wen : Nationalisme, Democratie, Bien-etre social.",
+    "1927 : Rupture sanglante entre le Guomindang (Tchang Kaï-chek) et le Parti communiste chinois (Mao Zedong).",
+    "1934-1935 : La Longue Marche consacre l'emergence de Mao Zedong a la tete du PCC.",
+    "1er octobre 1949 : Proclamation de la Republique populaire de Chine a Pekin.",
+    "Tchang Kaï-chek et les nationalistes se refugient sur l'ile de Taïwan."
+  ],
+  "lexique": [
+    {
+      "terme": "Guomindang",
+      "definition": "Parti nationaliste chinois fonde par Sun Yat-sen, dirige par la suite par Tchang Kaï-chek."
+    },
+    {
+      "terme": "Longue Marche",
+      "definition": "Retraite strategique de l'Armee rouge communiste chinoise entre 1934 et 1935 face aux attaques des nationalistes."
+    },
+    {
+      "terme": "Republique populaire de Chine",
+      "definition": "Etat etabli le 1er octobre 1949 sous la direction du Parti communiste chinois de Mao Zedong."
+    },
+    {
+      "terme": "Seigneurs de la guerre",
+      "definition": "Chefs militaires regionaux qui ont controle de vastes territoires en Chine apres la chute de l'empire dans les annees 1910 et 1920."
+    },
+    {
+      "terme": "Sun Yat-sen",
+      "definition": "Homme d'etat et revolutionnaire chinois, principal initiateur de la revolution de 1911 et fondateur du nationalisme moderne."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des revolutions chinoises, depuis la chute de l'empire en 1911 sous la conduite de Sun Yat-sen jusqu'a la victoire communiste de Mao Zedong en 1949, en passant par la guerre civile et la Longue Marche."
+}

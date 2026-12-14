@@ -1,0 +1,245 @@
+{
+  "id": "3eme-svt-12-tectonique-plaques",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 12,
+  "titre_chapitre": "La tectonique des plaques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Citer les arguments d'Alfred Wegener en faveur de la dérive des continents et de la Pangée.",
+    "Decrire la structure interne de la Terre (lithosphere et asthenosphere) et le concept de plaques lithospheriques.",
+    "Analyser les mouvements aux frontieres de plaques : divergence (dorsales) et convergence (subduction, collision).",
+    "Expliquer le moteur thermique interne responsable de la mobilite des plaques."
+  ],
+  "prerequis": [
+    "Notions de volcans et de seismes etudiees en classes anterieures.",
+    "Connaissance generale de la structure interne de la Terre (croute, manteau, noyau).",
+    "Notions de densite et de convection thermique."
+  ],
+  "sections": [
+    {
+      "titre": "1. De la derive des continents de Wegener a la tectonique des plaques",
+      "explication_complete": [
+        "Au debut du XXe siecle, en 1912, le meteorologue allemand Alfred Wegener emet l'hypothese audacieuse de la derive des continents. Selon lui, les terres emergees formaient autrefois un supercontinent unique nomme la Pangee, entoure d'un ocean mondial unique, la Panthalassa. Il y a environ 200 millions d'annees, cette Pangee se serait fragmentee et les blocs continentaux auraient orte ou glisse a la surface du globe pour atteindre leur position actuelle.",
+        "Pour etayer sa theorie, Wegener s'appuye sur un faisceau d'arguments concordants. Malheureusement, faute de pouvoir expliquer le mecanisme physique permettant aux continents de fendre le plancher oceanique solide, sa theorie fut rejetee de son vivant par la communaute scientifique de l'epoque.",
+        "Plus tard, dans les annees 1960, les progres de l'oceanographie et de la geophysique ont permis de ressusciter et de moderniser l'idee de Wegener en formulant la theorie moderne de la tectonique des plaques. La surface de la Terre n'est plus composee de continents derivant passivement, mais d'une mosaique de plaques rigides nommees plaques lithospheriques, qui se deplacent les unes par rapport aux autres sur une couche plastique et deformable du manteau superieur : l'asthenosphere."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois grands arguments de Wegener",
+          "contenu": "1. L'argument morphologique : la complementarite des geometries des cotes de part et d'autre de l'ocean Atlantique (notamment l'emboitement de l'Afrique et de l'Amerique du Sud).\n2. L'argument paleontologique : la presence de fossiles d'etres vivants identiques (terrestres ou d'eau douce comme le reptile Mesosaurus) sur des continents aujourd'hui separes par des milliers de kilometres d'ocean.\n3. L'argument geologique et paleontoclimatique : la continuite de chaines de montagnes de meme age et de meme structure (comme les Appalaches en Amerique du Nord et la Caledonie en Europe) ainsi que la presence de traces de glaciation ancienne sous des latitudes tropicales actuelles."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Difference fondamentale entre Wegener et la Tectonique des plaques",
+          "contenu": "Wegener pensait que les continents 'naguaient' et dechiraient le fond des oceans. Aujourd'hui, on sait que ce sont des portions entieres de lithosphere (englobant a la fois croute continentale et/ou croute oceanique) qui se deplacent entrainees par les mouvements profonds de la Terre."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les plaques lithospheriques et leurs frontieres",
+      "explication_complete": [
+        "La lithosphere est l'enveloppe rigide externe de la Terre. Elle comprend la croute (continentale ou oceanique) et la partie superieure du manteau lithospherique. D'une epaisseur variable (environ 100 km), elle est decoupee en une douzaine de grandes plaques rigides (comme la plaque africaine, sud-americaine, eurasienne, pacifique) et plusieurs plus petites.",
+        "Ces plaques reposent sur l'asthenosphere, une zone du manteau superieur plus chaude, ductile et sous forme de roches partiellement fondues. Grace a cette plasticite, les plaques peuvent bouger les unes par rapport aux autres a des vitesses de l'ordre de quelques centimetres par an.",
+        "Les interactions entre ces plaques se produisent exclusivement a leurs frontieres, qui se divisent en trois types principaux : les frontieres divergentes, les frontieres convergentes et les frontieres cisaillantes (ou failles transformantes)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Caracteriser les mouvements des plaques",
+          "contenu": "Pour determiner le type de frontiere, on observe le sens du mouvement relatif de deux plaques adjacentes : s'ecartent-elles (divergence), se rapprochent-elles (convergence) ou glissent-elles lateralement l'une contre l'autre (coulissage) ?"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de la plaque africaine",
+          "contenu": "La plaque africaine est bordee a l'ouest par la dorsale medio-atlantique (frontiere divergente avec l'Amerique du Sud) et au nord par une zone de convergence avec la plaque eurasienne, entrainant la fermeture progressive de la Mediterranee."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Moteur de la dynamique et consequences geologiques majeures",
+      "explication_complete": [
+        "Le moteur fondamental de la tectonique des plaques est la convection thermique au sein du manteau terrestre. Les zones profondes du manteau, plus chaudes et donc moins denses, ont tendance a remonter vers la surface, tandis que les roches plus froides et plus denses de la lithosphere plongeante redescendent vers l'interieur. Ce transfert de chaleur engendre des courants de convection permanents.",
+        "Aux zones de divergence, comme la dorsale medio-atlantique, les plaques s'ecartent sous l'effet de l'ascension du magma. Du nouveau plancher oceanique se forme en continu par refroidissement de ce magma basaltique.\nAux zones de convergence, deux cas se presentent : \n- La subduction : une plaque oceanique, plus dense, plonge sous une autre plaque (oceanique ou continentale) en s'enfoncant dans l'asthenosphere. Cela provoque un magmatisme intense, des fosses oceaniques et des seismes profonds.\n- La collision : lorsque deux plaques porteuses de croutes continentales se rencontrent, aucune ne peut subducter en raison de leur faible densite. Il y a formation d'une chaine de montagnes (orogenese), comme l'Himalaya ou les chaines herciniennes anciennes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Bilan des types de frontieres lithospheriques",
+          "contenu": "1. Divergence : creation de lithosphere oceanique (dorsales).\n2. Subduction : destruction de lithosphere oceanique (fosses, arcs volcaniques).\n3. Collision : epaississement crustal et formation de montagnes sans creation ni destruction majeure de surface."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions frequentes entre subduction et collision",
+          "contenu": "Ne pas confondre la subduction (qui implique obligatoirement une lithosphere oceanique dense qui plonge) et la collision (qui unit deux blocs continentaux legers)."
+        }
+      ],
+      "formules": [
+        "V = \\frac{d}{t}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des arguments de Wegener",
+      "enonce": "Au cours d'une seance de travaux pratiques au lycee a Dakar, un eleve examine une carte du monde et remarque que la cote Est de l'Amerique du Sud s'emboite presque parfaitement dans la cote Ouest de l'Afrique. 1. Quel nom donne-t-on a cet argument historique avance par Alfred Wegener ? 2. Citez deux autres categories d'arguments que Wegener a utilises pour defendre sa theorie de la derive des continents.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser la situation. L'emboitement des cotes correspond a la geometrie des continents.",
+        "Etape 2 : Identifier l'argument. Il s'agit de l'argument morphologique.",
+        "Etape 3 : Citer les autres arguments. Wegener s'est aussi base sur l'argument paleontologique (presence de fossiles identiques de part et d'autre de l'Atlantique) et l'argument geologique/paleoclimatique (continuites de chaines de montagnes et traces de glaciations anciennes)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul de la vitesse d'expansion oceanique",
+      "enonce": "La dorsale medio-atlantique elargit l'ocean Atlantique de part et d'autre de son axe. Des mesures geochronologiques realisees sur des echantillons de basalte montrent qu'un point situe a $300\\text{ km}$ de l'axe de la dorsale s'est eloigne en $15\\text{ millions d'annees}$. Calculez la vitesse d'ecartement annuelle de cette plaque en centimetres par an (cm/an). Exprimez le resultat en $cm/an$.",
+      "corrige_etapes": [
+        "Etape 1 : Rappeler la formule de la vitesse $V = \\frac{d}{t}$.",
+        "Etape 2 : Convertir la distance en centimetres. $d = 300\\text{ km} = 300 \\times 10^5\\text{ cm} = 30\\ 000\\ 000\\text{ cm}$.",
+        "Etape 3 : Convertir le temps en annees. $t = 15\\ 000\\ 000\\text{ ans}$.",
+        "Etape 4 : Appliquer la formule numerique : $V = \\frac{30\\ 000\\ 000}{15\\ 000\\ 000} = 2\\text{ cm/an}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Analyse d'une zone de subduction",
+      "enonce": "Dans une zone de subduction, la plaque oceanique s'enfonce sous la plaque continente. On constate la presence d'une fosse oceanique, d'un alignement de volcans explosifs et de foyers sismiques dont la profondeur augmente en s'eloignant de la fosse vers le continent (plan de Benioff). Expliquez pourquoi les foyers sismiques sont de plus en plus profonds du cote de la plaque chevauchante.",
+      "corrige_etapes": [
+        "Etape 1 : Definir la zone de subduction comme le plongement d'une plaque rigide dans l'asthenosphere.",
+        "Etape 2 : Relier la sismicite a la rupture mecanique de la plaque plongeante froide et rigide dans le manteau chaud.",
+        "Etape 3 : Conclure que puisque la plaque s'enfonce de maniere oblique, les seismes successifs qui s'y produisent sont de plus en plus profonds a mesure que l'on s'eloigne de la fosse vers l'interieur du continent."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema en coupe montrant une plaque oceanique plongeant sous une plaque continentale, avec une fosse, un arc volcanique et des foyers de seismes alignes sur un plan incline."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese sur la dynamique interne du globe (BFEM)",
+      "enonce": "Un tremblement de terre d'une magnitude moderee est enregistre au large des cotes ouest-africaines. Un journal local publie un article attribuant ce seisme a la rupture d'une faille liee au fonctionnement de la tectonique des plaques. 1. Definissez la lithosphere et l'asthenosphere. 2. Expliquez le role de la convection thermique mantellique dans le deplacement des plaques lithospheriques. 3. Precisez la nature de la frontiere entre la plaque africaine et la plaque sud-americaine.",
+      "corrige_etapes": [
+        "Etape 1 : Definir la lithosphere (enveloppe rigide externe composee de la croute et du manteau superieur) et l'asthenosphere (zone ductile et chaude sous-jacente du manteau).",
+        "Etape 2 : Expliquer que la chaleur interne de la Terre engendre des mouvements de convection (roches chaudes qui montent, roches froides qui descendent) qui entrainent par friction et entrainement les plaques lithospheriques rigides qui flottent a leur surface.",
+        "Etape 3 : Identifier la frontiere entre l'Afrique et l'Amerique du Sud : il s'agit d'une frontiere divergente materializee par la dorsale medio-atlantique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui est l'auteur de la theorie de la derive des continents proposee en 1912 ?",
+      "options": [
+        "Charles Darwin",
+        "Alfred Wegener",
+        "Albert Einstein",
+        "Alfred Lacroix"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alfred Wegener est le meteorologue allemand qui a propose l'hypothese de la Pangee et de la derive des continents en 1912."
+    },
+    {
+      "question": "Quel nom porte l'ancien supercontinent unique rasseyant toutes les terres emergees ?",
+      "options": [
+        "Gondwana",
+        "Laurasia",
+        "Pangee",
+        "Panthalassa"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Pangee est le nom du supercontinent unique rasseyant l'ensemble des masses continentales avant leur fracture."
+    },
+    {
+      "question": "Quelle est la couche terrestre rigide formee de la croute et du sommet du manteau ?",
+      "options": [
+        "L'asthenosphere",
+        "La lithosphere",
+        "La mesosphere",
+        "Le noyau externe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lithosphere est l'enveloppe rigide externe de la Terre composee de la croute et de la partie superieure du manteau."
+    },
+    {
+      "question": "Quel phenomene geologique trouve-t-on principalement au niveau d'une frontiere divergente ?",
+      "options": [
+        "Une fosse oceanique de subduction",
+        "Une chaine de collision",
+        "Une dorsale oceanique",
+        "Une faille de decrochement pur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les dorsales oceaniques sont les zones typiques de divergence ou s'ecarte et se cree de la nouvelle lithosphere oceanique."
+    },
+    {
+      "question": "Quel est le moteur principal des mouvements des plaques lithospheriques ?",
+      "options": [
+        "L'attraction gravitationnelle de la Lune",
+        "La rotation de la Terre sur elle-meme",
+        "Les courants de convection thermique dans le manteau",
+        "Les marees oceaniques"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les transferts de chaleur par convection thermique dans l'asthenosphere constituent le moteur de la mobilite des plaques."
+    },
+    {
+      "question": "Que se produit-il lors d'une collision entre deux plaques continentales ?",
+      "options": [
+        "Une subduction profonde",
+        "La formation d'une chaine de montagnes",
+        "L'ouverture d'un nouvel ocean",
+        "La disparition complete du manteau"
+      ],
+      "correctIndex": 1,
+      "explanation": "La collision de deux plaques continentales entraine un epaississement crustal et la creation de chaines de montagnes (orogenese)."
+    }
+  ],
+  "fiche_memo": [
+    "Alfred Wegener a propose la theorie de la derive des continents en 1912 en s'appuyant sur les arguments morphologiques, paleontologiques et geologiques.",
+    "La surface de la Terre est decoupee en plaques lithospheriques rigides qui se deplacent sur l'asthenosphere ductile.",
+    "Il existe trois types principaux de frontieres de plaques : divergentes (dorsales), convergentes (subduction et collision) et cisaillantes.",
+    "La convection thermique dans le manteau terrestre est le moteur de la mobilite de ces plaques.",
+    "La subduction correspond a l'enfoncement d'une plaque oceanique dense sous une autre plaque, detruisant la lithosphere oceanique et creant des fosses et du volcanisme.",
+    "La collision unit deux plaques continentales pour former de hautes chaines de montagnes."
+  ],
+  "lexique": [
+    {
+      "terme": "Asthenosphere",
+      "definition": "Couche du manteau superieur terrestre, plastique et ductile, sur laquelle glissent les plaques lithospheriques."
+    },
+    {
+      "terme": "Collision",
+      "definition": "Affrontement de deux plaques continentales entrainant la formation de chaines de montagnes."
+    },
+    {
+      "terme": "Divergence",
+      "definition": "Mouvement d'ecartement de deux plaques lithospheriques au niveau des dorsales oceaniques."
+    },
+    {
+      "terme": "Lithosphere",
+      "definition": "Enveloppe rigide externe de la Terre comprenant la croute et le sommet du manteau."
+    },
+    {
+      "terme": "Pangee",
+      "definition": "Supercontinent unique rasseyant toutes les terres emergees il y a environ 200 millions d'annees."
+    },
+    {
+      "terme": "Subduction",
+      "definition": "Enfoncement d'une plaque oceanique dense sous une autre plaque dans l'asthenosphere."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Thème IV — Tectonique des plaques",
+  "resume_court": "Etude detaillee de la derive des continents de Wegener, de la structure en plaques de la lithosphere et des mouvements de divergence, subduction et collision animes par la convection thermique."
+}

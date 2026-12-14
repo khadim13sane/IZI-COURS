@@ -1,0 +1,218 @@
+{
+  "id": "3eme-svt-14-cycle-roches",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Le cycle des roches",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Relier les trois familles de roches dans un cycle continu de la matière terrestre.",
+    "Décrire les transformations d'une famille à l'autre sous l'effet des agents géologiques internes et externes."
+  ],
+  "prerequis": [
+    "Notions sur les roches magmatiques, sédimentaires et métamorphiques.",
+    "Connaissance de l'érosion, du transport et de la sédimentation.",
+    "Notion de tectonique des plaques et de géodynamique interne."
+  ],
+  "sections": [
+    {
+      "titre": "1. Trois familles en perpétuelle transformation",
+      "explication_complete": [
+        "La lithosphère terrestre est constituée de roches que l'on peut classer en trois grandes familles selon leur mode de genèse : les roches magmatiques, les roches sédimentaires et les roches métamorphiques. Loin d'être figées, ces roches subissent des modifications chimiques et physiques permanentes au cours des temps géologiques.",
+        "Les roches magmatiques naissent de la solidification d'un magma, soit en profondeur (roches plutoniques comme le granite), soit en surface lors d'une éruption volcanique (roches volcaniques comme le basalte). Exposées aux agents atmosphériques, ces roches subissent l'altération et l'érosion. Les débris ainsi formés sont transportés par les eaux de ruissellement et le vent, puis déposés dans des bassins sédimentaires.",
+        "Par accumulation progressive et sous l'effet de la diagenèse (compactage et cimentation), ces sédiments se transforment en roches sédimentaires (grès, calcaires, argiles). Si ces roches sédimentaires ou magmatiques sont enfouies profondément dans la croûte terrestre sous l'effet des mouvements tectoniques, l'augmentation de la température et de la pression provoque leur recristallisation à l'état solide : c'est le métamorphisme, qui donne naissance aux roches métamorphiques (gneiss, schistes, quartzites)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition des trois familles lithologiques",
+          "contenu": "Les roches sédimentaires proviennent de l'accumulation de débris ou de précipités chimiques. Les roches magmatiques résultent du refroidissement d'un magma. Les roches métamorphiques proviennent de la transformation à l'état solide de roches préexistantes sous l'effet de la pression et de la température."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation d'un granite en arène puis en roche sédimentaire",
+          "contenu": "Dans la région de Thiès, l'altération météorique du socle granitique conduit à la formation d'arène granitique. Les feldspaths du granite se transforment en argiles selon la réaction chimique d'hydrolyse : $2KAlSi_3O_8 + 2H^+ + 9H_2O \\rightarrow Al_2Si_2O_5(OH)_4 + 4H_4SiO_4 + 2K^+$. Les particules d'argile et de quartz ainsi libérées sont transportées et s'accumulent pour former de nouvelles roches sédimentaires détritiques."
+        }
+      ],
+      "formules": [
+        "2KAlSi_3O_8 + 2H^+ + 9H_2O \\rightarrow Al_2Si_2O_5(OH)_4 + 4H_4SiO_4 + 2K^+"
+      ]
+    },
+    {
+      "titre": "2. Un cycle sans début ni fin",
+      "explication_complete": [
+        "Le cycle des roches illustre la conservation et le recyclage de la matière de la Terre. Aucune roche n'est éternelle et chacune peut potentiellement se transformer en une autre. Lorsque les roches métamorphiques ou magmatiques s'enfoncent encore davantage dans la lithosphère, la température devient si élevée qu'elle provoque leur fusion partielle ou totale : c'est l'anatexie.",
+        "Le liquide ainsi formé, appelé magma, remonte vers la surface en raison de sa plus faible densité par rapport aux roches encaissantes. En refroidissant, ce magma donne naissance à une nouvelle roche magmatique, bouclant ainsi la boucle du cycle. Ce dynamisme global est alimenté par deux sources d'énergie majeures : l'énergie solaire externe qui pilote l'érosion, le transport et la sédimentation, et l'énergie thermique interne de la Terre qui propulse la tectonique des plaques, le métamorphisme et le magmatisme.",
+        "Ainsi, les processus superficiels et profonds fonctionnent en synergie permanente. La croûte terrestre est donc le siège d'un flux continu de matière et d'énergie, expliquant la diversité des paysages géologiques observés au Sénégal et à travers le globe."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser un schéma du cycle des roches",
+          "contenu": "Pour interpréter un diagramme du cycle des roches, il faut identifier les trois pôles (Magmatique, Sédimentaire, Métamorphique) et repérer les flèches représentant les processus géologiques : érosion (vers sédimentaire), fusion (vers magmatique), et métamorphisme (vers métamorphique)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Idée reçue sur la linéarité",
+          "contenu": "Le cycle des roches n'est pas une boucle unidirectionnelle obligatoire. Une roche sédimentaire peut être érodée à nouveau sans passer par le stade métamorphique, ou une roche magmatique peut subir directement un métamorphisme sans repasser par la surface."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des processus géologiques",
+      "enonce": "Associez chaque transformation géologique à la famille de roches obtenue : (a) Refroidissement d'une lave en surface ; (b) Accumulation et cimentation de sables quartzeux ; (c) Action d'une forte pression sur du calcaire en profondeur.",
+      "corrige_etapes": [
+        "1. Le refroidissement d'une lave en surface donne une roche magmatique volcanique (ex : basalte).",
+        "2. L'accumulation et la cimentation de sables quartzeux donnent une roche sédimentaire détritique (ex : grès).",
+        "3. L'action d'une forte pression sur du calcaire en profondeur donne une roche métamorphique (ex : marbre)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le parcours d'un grain de quartz",
+      "enonce": "Décrivez les différentes étapes géologiques qu'un grain de quartz issu d'un massif granitique à Kédougou peut théoriquement traverser pour devenir une roche sédimentaire, puis potentiellement une roche métamorphique.",
+      "corrige_etapes": [
+        "Étape 1 : Altération et érosion du granite libérant le grain de quartz.",
+        "Étape 2 : Transport par les eaux du fleuve Gambie.",
+        "Étape 3 : Sédimentation dans un bassin de dépôt et diagenèse pour former du grès (roche sédimentaire).",
+        "Étape 4 : Enfouissement tectonique et soumission à des contraintes de pression et température, transformant le grès en quartzite (roche métamorphique)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Bilan thermique et dynamique du cycle",
+      "enonce": "Expliquez le rôle respectif de l'énergie solaire et de l'énergie géothermique interne dans le fonctionnement du cycle des roches.",
+      "corrige_etapes": [
+        "1. L'énergie solaire alimente la dynamique externe : évaporation, cycle de l'eau, vents, pluies, qui sont les moteurs de l'altération, de l'érosion, du transport et de la sédimentation.",
+        "2. L'énergie géothermique interne (chaleur de la Terre) alimente la dynamique interne : mouvements des plaques lithosphériques, enfouissement, augmentation de la température et de la pression provoquant le métamorphisme et l'anatexie (fusion partielle donnant le magma)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Restitution des connaissances et analyse de schéma au BFEM",
+      "enonce": "Dans le cadre d'une étude géologique au Sénégal, on observe des formations sédimentaires côtières et des roches magmatiques anciennes. 1. Définissez le cycle des roches. 2. Expliquez comment une roche magmatique peut se transformer en roche sédimentaire. 3. Pourquoi qualifie-t-on ce cycle de 'continu et sans fin' ?",
+      "corrige_etapes": [
+        "1. Le cycle des roches est l'ensemble des processus géologiques par lesquels les roches magmatiques, sédimentaires et métamorphiques se transforment mutuellement au cours des temps géologiques.",
+        "2. Une roche magmatique exposée à l'air libre subit l'altération et l'érosion. Ses débris sont transportés puis s'accumulent dans un bassin avant de subir la diagenèse pour devenir une roche sédimentaire.",
+        "3. Le cycle est sans fin car la matière terrestre est recyclée en permanence : aucune roche n'est définitive et les processus d'enfouissement, de fusion, d'érosion et de métamorphisme se succèdent sans interruption."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma fonctionnel illustrant le cycle des roches avec les trois réservoirs (magmatiques, sédimentaires, métamorphiques) reliés par des flèches légendées (érosion, diagenèse, métamorphisme, fusion, refroidissement)."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle roche est issue de la solidification d'un magma en profondeur ?",
+      "options": [
+        "Le calcaire",
+        "Le granite",
+        "L'argile",
+        "Le grès"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le granite est une roche magmatique plutonique qui se forme par refroidissement lent d'un magma en profondeur."
+    },
+    {
+      "question": "Quel processus transforme des sédiments meubles en roche sédimentaire cohérente ?",
+      "options": [
+        "L'anatexie",
+        "La fusion",
+        "La diagenèse",
+        "Le métamorphisme"
+      ],
+      "correctIndex": 2,
+      "explanation": "La diagenèse regroupe l'ensemble des processus physico-chimiques (compactage, cimentation) transformant un sédiment en roche sédimentaire."
+    },
+    {
+      "question": "Qu'appelle-t-on la fusion partielle ou totale des roches en profondeur ?",
+      "options": [
+        "L'altération",
+        "L'anatexie",
+        "La sédimentation",
+        "La diagenèse"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'anatexie correspond à la fusion des roches au cœur de la chaîne de montagnes ou en profondeur, générant des magmas."
+    },
+    {
+      "question": "Quelle est la source d'énergie externe qui pilote l'érosion dans le cycle des roches ?",
+      "options": [
+        "La chaleur interne de la Terre",
+        "L'énergie solaire",
+        "Le magnétisme terrestre",
+        "La radioactivité des roches"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'énergie solaire alimente le cycle de l'eau et les climats, moteurs de l'altération et de l'érosion."
+    },
+    {
+      "question": "Quelle roche est le résultat du métamorphisme du calcaire ?",
+      "options": [
+        "Le gneiss",
+        "Le basalte",
+        "Le marbre",
+        "Le schist"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sous l'effet de la chaleur et de la pression, le calcaire recristallise pour donner du marbre, roche métamorphique."
+    },
+    {
+      "question": "Les roches métamorphiques se forment principalement sous l'effet de :",
+      "options": [
+        "L'eau de pluie et du vent",
+        "La pression et de la température élevées",
+        "L'action exclusive des êtres vivants",
+        "Le refroidissement rapide en surface"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le métamorphisme est caractérisé par des conditions de température et de pression élevées modifiant la texture et la minéralogie à l'état solide."
+    }
+  ],
+  "fiche_memo": [
+    "Le cycle des roches relie les trois grandes familles : magmatiques, sédimentaires et métamorphiques.",
+    "L'énergie solaire pilote la dynamique externe (érosion, transport, sédimentation).",
+    "L'énergie géothermique interne pilote la dynamique interne (tectonique, métamorphisme, magmatisme).",
+    "La diagenèse transforme les sédiments meubles en roches sédimentaires.",
+    "Le métamorphisme transforme les roches à l'état solide sous l'effet de la pression et de la température.",
+    "L'anatexie est la fusion des roches en profondeur donnant naissance à un magma."
+  ],
+  "lexique": [
+    {
+      "terme": "Anatexie",
+      "definition": "Fusion partielle ou totale des roches de la croûte continentale sous l'effet de la température et de la pression en profondeur."
+    },
+    {
+      "terme": "Diagenèse",
+      "definition": "Ensemble des processus physico-chimiques qui transforment un sédiment meuble en roche sédimentaire cohérente."
+    },
+    {
+      "terme": "Métamorphisme",
+      "definition": "Transformation à l'état solide d'une roche préexistante sous l'effet de modifications de la température et de la pression."
+    },
+    {
+      "terme": "Roche magmatique",
+      "definition": "Roche résultant du refroidissement et de la solidification d'un magma."
+    },
+    {
+      "terme": "Roche sédimentaire",
+      "definition": "Roche formée par l'accumulation de sédiments en surface, consolidés par la diagenèse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Thème V — Le cycle des roches",
+  "resume_court": "Étude des interconnexions permanentes entre roches magmatiques, sédimentaires et métamorphiques à travers les processus géologiques internes et externes."
+}

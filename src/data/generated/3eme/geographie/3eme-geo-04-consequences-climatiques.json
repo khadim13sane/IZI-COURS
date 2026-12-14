@@ -1,0 +1,220 @@
+{
+  "id": "3eme-geo-04-consequences-climatiques",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Les conséquences climatiques de l’exploitation économique de la planète",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Distinguer l'effet de serre naturel de l'effet de serre additionnel cause par les activites humaines.",
+    "Identifier les impacts du changement climatique a l'echelle mondiale et au Senegal.",
+    "Analyser la vulnerabilite inegale des populations face aux dereglement climatiques.",
+    "Connaitre les enjeux de l'attenuation, de l'adaptation et de la gouvernance environnementale mondiale."
+  ],
+  "prerequis": [
+    "Notions de base sur les climats et les zones bioclimatiques mondiales.",
+    "Connaissance generale des sources d'energie fossile et des activites industrielles.",
+    "Etude anterieure des milieux naturels au Senegal et en Afrique."
+  ],
+  "sections": [
+    {
+      "titre": "1. Des activites economiques au rechauffement climatique",
+      "explication_complete": [
+        "L'essor economique mondial depuis la revolution industrielle repose massivement sur l'utilisation des energies fossiles telles que le charbon, le petrole et le gaz naturel. Ces combustibles, brules pour produire de l'electricite, alimenter les transports ou faire tourner les industries, liberent d'immenses quantites de dioxyde de carbone (CO2) dans l'atmosphere.",
+        "A cela s'ajoutent l'agriculture intensive et l'elevage qui emettent du methane (CH4), ainsi que la deforestation massive qui reduit considerablement la surface des forets tropicales capables d'absorber le carbone. Ce desequilibre perturbe le cycle naturel du carbone et renforce l'effet de serre, entrainant une hausse anormale de la temperature moyenne de la planete.",
+        "A l'echelle du Senegal, bien que la contribution historique aux emissions globales soit minime, le pays subit de plein fouet les consequences de ce rechauffement generalise. L'intensification des activites economiques locales, conjuguee aux pressions demographiques et climatiques, accentue la degradation des milieux naturels."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Effet de serre naturel versus additionnel",
+          "contenu": "L'effet de serre naturel est indispensable a la vie sur Terre car il maintient une temperature moyenne de 15 C. L'effet de serre additionnel, ou anthropique, resulte de l'accumulation excessive de gaz a effet de serre dus aux activites humaines, piegeant une quantite anormale de chaleur."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion frequente sur les gaz",
+          "contenu": "Il ne faut pas confondre la couche d'ozone (situee dans la stratosphere et dont le trou est lie aux CFC) avec l'effet de serre (lie au CO2 et au CH4 dans la troposphere). Leurs causes et leurs impacts sont differents."
+        }
+      ],
+      "formules": [
+        "Emission nette de carbone = Emissions anthropiques - Absorption naturelle (puits de carbone)"
+      ]
+    },
+    {
+      "titre": "2. Une vulnerabilite inegale face aux dereglement climatiques",
+      "explication_complete": [
+        "Tous les pays ne sont pas egaux devant les consequences du changement climatique. Les pays industrialises, principaux emetteurs historiques de gaz a effet de serre, disposent de ressources financieres et technologiques importantes pour se proteger et s'adapter.",
+        "A l'inverse, les pays en developpement, notamment en Afrique sub-saharienne comme le Senegal, sont les plus vulnerables malgre leur faible responsabilite dans les emissions mondiales. Cette vulnerabilite s'explique par la forte dependance economique aux secteurs primaires sensibles au climat, tels que l'agriculture pluviale, la peche et l'elevage.",
+        "Au Senegal, les manifestations de ces dereglement sont multiples : avancee de la mer et erosion cotiere menacant les infrastructures a Saint-Louis et Dakar, secheresses recurrentes au Sahel entrainant la degradation des terres, et inondations urbaines chroniques liees a la mauvaise maitrise de l'urbanisation et a l'irregularite des precipitations."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Cas d'etude : L'erosion cotiere a Saint-Louis du Senegal",
+          "contenu": "La langue de Barbarie subit une montee des eaux et des houles de tempete destructrices. Les activites economiques traditionnelles comme la peche artisanale sont perturbees et des centaines de familles doivent etre deplacees vers des sites de reinstallation comme Agnam."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser une carte de vulnerabilite climatique",
+          "contenu": "1. Identifier l'indicateur mesure (ex: exposition aux risques d'inondation).\n2. Croiser les donnees physiques avec les donnees socio-economiques (densite de population, pauvrete).\n3. Conclure sur les zones prioritaires d'intervention."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Attenuation, adaptation et gouvernance mondiale",
+      "explication_complete": [
+        "Face a l'urgence climatique, la communaute internationale tente d'organiser une riposte a travers la diplomatie environnementale. Les Conferences des Parties (COP), sous l'egide de l'ONU, constituent le cadre principal de negotiation. L'Accord de Paris (2015) marque un tournant en fixant l'objectif de contenir le rechauffement bien en dessous de 2 C par rapport aux niveaux preindustriels.",
+        "Les strategies mondiales et nationales reposent sur deux piliers complementaires : l'attenuation (reduire les emissions de gaz a effet de serre en developpant les energies renouvelables et l'efficacite energetique) et l'adaptation (ajuster les systemes naturels et humains pour attenuer les dommages, comme la construction de digues ou l'adoption de semences resistantes a la secheresse).",
+        "Au Senegal, des initiatives majeures sont menees, telles que le projet de la Grande Muraille Verte pour lutter contre la desertification, le developpement de centrales solaires (a Bokhol ou Merina Dakhar) et la mise en place de politiques de gestion integree des zones cotieres."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Attenuation versus Adaptation",
+          "contenu": "L'attenuation consiste a agir sur les causes du changement climatique (reduire les emissions). L'adaptation consiste a agir sur les consequences en renforcant la resilience des populations face aux impacts inevitables."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Distinguer effet de serre naturel et additionnel",
+      "enonce": "Definissez en quelques lignes l'effet de serre naturel et expliquez en quoi l'activite humaine le transforme en menace climatique.",
+      "corrige_etapes": [
+        "Rappeler que l'effet de serre naturel retient la chaleur solaire grace a la vapeur d'eau et au CO2 de base, permettant une temperature viable de 15 C.",
+        "Expliquer que les activites humaines (combustion d'energies fossiles, deforestation) injectent du CO2 et du methane en quantites massives.",
+        "Conclure que cette surcharge artificielle amplifie la retention de chaleur, provoquant le rechauffement global."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Impacts socio-economiques du changement climatique au Senegal",
+      "enonce": "Dans un paragraphe argumente, analysez les impacts de la montee des eaux et de la salinisation des sols sur l'economie rurale et cotiere au Senegal.",
+      "corrige_etapes": [
+        "Identifier les zones touchees : le littoral (Saint-Louis, Dakar) et les zones estuariennes (delta du Saloum, Basse-Casamance).",
+        "Expliquer l'impact sur l'agriculture : la salinisation des terres rend improductives de vaste superficies de riziculture.",
+        "Expliquer l'impact sur la peche : l'erosion cotiere detruit les infrastructures de debarquement et menace les habitats halieutiques.",
+        "Montrer la consequence globale sur les revenus des menages et l'exode rural."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema fonctionnel montrant l'intrusion saline dans les terres agricoles a cause de la montee du niveau de la mer et de la baisse du debit des fleuves."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Strategie d'adaptation et gouvernance internationale",
+      "enonce": "A partir de vos connaissances sur l'Accord de Paris et les politiques nationales, montrez comment le Senegal concilie developpement economique et lutte contre le changement climatique.",
+      "corrige_etapes": [
+        "Presenter le cadre de l'Accord de Paris et l'engagement du Senegal a travers ses Contributions Determines au Niveau National (CDN).",
+        "Mettre en avant la transition energetique : developpement du solaire et de l'eolien pour reduire la dependance au petrole.",
+        "Citer les actions d'adaptation : reforestation (Grande Muraille Verte), protection des cotes et promotion d'une agriculture climato-intelligente.",
+        "Conclure sur la necessite d'un financement climatique equitable de la part des pays industrialises."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel gaz est le principal responsable de l'effet de serre additionnel d'origine humaine ?",
+      "options": [
+        "L'oxygene",
+        "Le dioxyde de carbone (CO2)",
+        "L'azote",
+        "L'helium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dioxyde de carbone emmis par la combustion des energies fossiles est le principal gaz a effet de serre d'origine anthropique."
+    },
+    {
+      "question": "Quelle est la difference fondamentale entre attenuation et adaptation ?",
+      "options": [
+        "L'attenuation concerne l'agriculture et l'adaptation l'industrie.",
+        "L'attenuation reduit les emissions de GES tandis que l'adaptation gere les impacts du climat.",
+        "L'adaptation n'concerne que les pays developpes.",
+        "Il n'y a aucune difference."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'attenuation vise a prevenir le rechauffement en agissant sur les causes, l'adaptation vise a vivre avec les changements inevitables en renforcant la resilience."
+    },
+    {
+      "question": "Quel secteur economique est le plus vulnerable aux secheresses au Senegal ?",
+      "options": [
+        "L'industrie aeronautique",
+        "L'agriculture pluviale et l'elevage pastoral",
+        "Les technologies de l'information",
+        "Le secteur bancaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'agriculture pluviale depend entierement de la pluviometrie, ce qui la rend extremement vulnerable aux secheresses et aux ruptures de saison des pluies."
+    },
+    {
+      "question": "Quel accord international majeur fixe l'objectif de contenir le rechauffement global en dessous de 2 C ?",
+      "options": [
+        "Le Protocole de Kyoto",
+        "L'Accord de Paris (2015)",
+        "La Convention de Stockholm",
+        "Le Traite de Dakar"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Accord de Paris signe lors de la COP21 fixe l'objectif de limiter la hausse de la temperature mondiale bien en dessous de 2 C."
+    },
+    {
+      "question": "Quel phenomene côtier menace directement la ville historique de Saint-Louis au Senegal ?",
+      "options": [
+        "La desertification",
+        "L'erosion cotiere et la montee des eaux",
+        "Le volcanisme actif",
+        "Les seismes sous-marins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saint-Louis subit une forte erosion cotiere due a la montee du niveau de la mer et aux houles qui grignotent la langue de Barbarie."
+    }
+  ],
+  "fiche_memo": [
+    "Effet de serre naturel : phenomene vital maintenant la temperature de la Terre a 15 C.",
+    "Effet de serre additionnel : surcharge en GES liee aux activites humaines (industrie, transports, deforestation).",
+    "Vulnerabilite inegale : les pays du Sud emettent le moins mais souffrent le plus des impacts.",
+    "Impacts au Senegal : secheresses, inondations urbaines, erosion cotiere et salinisation des sols.",
+    "Attenuation : actions visant a reduire les emissions de gaz a effet de serre (energies renouvelables).",
+    "Adaptation : mesures pour proteger les populations et lesecosystemes face aux degats climatiques.",
+    "Governance mondiale : les COP et l'Accord de Paris organisent la cooperation internationale."
+  ],
+  "lexique": [
+    {
+      "terme": "Effet de serre",
+      "definition": "Processus par lequel les gaz de l'atmosphere retiennent une partie de la chaleur emmise par la surface terrestre."
+    },
+    {
+      "terme": "Energies fossiles",
+      "definition": "Combustibles issus de la decomposition de matiere organique (charbon, petrole, gaz naturel), emetteurs massifs de CO2."
+    },
+    {
+      "terme": "Vulnerabilite",
+      "definition": "Degre auquel un systeme est susceptible de subir les effets nefastes du changement climatique."
+    },
+    {
+      "terme": "Attenuation",
+      "definition": "Effort visant a reduire ou a prevenir les emissions de gaz a effet de serre pour limiter le rechauffement."
+    },
+    {
+      "terme": "Adaptation",
+      "definition": "Processus d'ajustement au climat actuel ou attendu et a ses effets pour moderer les dommages."
+    },
+    {
+      "terme": "Erosion cotiere",
+      "definition": "Recul du trait de cote sous l'action combinee de la mer, des vagues et des activites humaines."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des causes economiques du rechauffement climatique, de la vulnerabilite particuliere du Senegal face aux impacts environnementaux, et des strategies d'attenuation et d'adaptation promues par la gouvernance mondiale."
+}

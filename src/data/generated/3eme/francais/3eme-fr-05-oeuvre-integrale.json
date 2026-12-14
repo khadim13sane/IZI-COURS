@@ -1,0 +1,254 @@
+{
+  "id": "3eme-fr-05-oeuvre-integrale",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "francais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Lire une œuvre intégrale",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Analyser la structure, le genre et le contexte historique et social d'une oeuvre integrale.",
+    "Etudier l'evolution des personnages et les grands themes (condition feminine, tradition et modernite, engagement).",
+    "Mobiliser des exemples precis de l'oeuvre dans une dissertation au BFEM."
+  ],
+  "prerequis": [
+    "Connaissance des genres litteraires (roman, theatre, poesie).",
+    "Maitrise des techniques de resume et d'analyse de texte.",
+    "Capacite a rediger un paragraphe argumente."
+  ],
+  "sections": [
+    {
+      "titre": "1. Situer l'oeuvre dans son genre et son contexte",
+      "explication_complete": [
+        "L'etude d'une oeuvre integrale necessite d'abord de la situer dans son epoque, son mouvement litteraire et son genre d'appartenance. Qu'il s'agisse du roman epistolaire avec 'Une si longue lettre' de Mariama Ba ou du theatre engage avec 'Le Lion et la Perle' de Wole Soyinka, le texte reflete des realites socioculturelles precises.",
+        "Le contexte de production eclaire les intentions de l'auteur. Situer l'oeuvre, c'est comprendre comment l'ecrivain reagit aux defis de sa societe, qu'il s'agisse de la colonisation, des independances ou des bouleversements lies a la confrontation entre tradition et modernite."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L'ancrage generique et contextuel",
+          "contenu": "Toute analyse litteraire commence par l'identification precise du genre (roman, piece de theatre, recit autobiographique) et la mise en relation de la date de publication avec les evenements historiques marquants de l'epoque.",
+          "conclusion": "L'oeuvre n'est pas isolee ; elle dialogue avec son temps."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment presenter une oeuvre en introduction",
+          "contenu": "Il faut mentionner le titre exact, le nom complet de l'auteur, la date de parution, le genre litteraire et resumer en une phrase l'enjeu principal du livre.",
+          "conclusion": "Cette presentation doit tenir en trois ou quatre lignes maximum dans une introduction de dissertation."
+        }
+      ],
+      "formules": [
+        "Oeuvre = Forme litteraire (Genre) + Contexte historique + Vision du monde de l'auteur"
+      ]
+    },
+    {
+      "titre": "2. Analyser personnages et conflits de valeurs",
+      "explication_complete": [
+        "Les personnages d'une oeuvre integrale ne sont pas de simples fictions ; ils incarnent des idees, des valeurs ou des contradictions sociales. L'etude de leur evolution permet de saisir la progression dramatique ou narrative de l'oeuvre.",
+        "Le conflit de valeurs est le moteur de l'intrigue. Dans les oeuvres inscrites au programme du BFEM, l'opposition entre les valeurs ancestrales (respect des traditions, solidarite communautaire, gerontocratie) et les apports de la modernite (emancipation feminine, scolarisation, individualism) constitue l'axe central des tensions."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'evolution de Ramatoulaye dans 'Une si longue lettre'",
+          "contenu": "Au debut du roman, Ramatoulaye est une veuve accablee par le poids des traditions funeraires. A travers sa longue lettre adressee a Aissatou, elle se libere peu a peu de l'emprise des convenances sociales pour affirmer son autonomie financiere et sa dignite de femme moderne, tout en restant attachee aux valeurs de solidarite.",
+          "conclusion": "Le personnage passe du statut de victime passive a celui de femme engagee et lucide."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre auteur et narrateur",
+          "contenu": "Dans une oeuvre de fiction, meme ecrite a la premiere personne (je), le narrateur ou le personnage principal ne se confond pas totalement avec l'auteur biographique.",
+          "conclusion": "Il convient d'utiliser des expressions comme 'le narrateur', 'le personnage' ou 'l'instance narrative'."
+        }
+      ],
+      "formules": [
+        "Personnage + Conflit de valeurs = Sens de l'oeuvre"
+      ]
+    },
+    {
+      "titre": "3. Utiliser l'oeuvre le jour du BFEM",
+      "explication_complete": [
+        "L'epreuve de francais au BFEM, notamment la dissertation ou le texte argumentatif, exige des candidats qu'ils mobilisent des references precises tirees des oeuvres etudiees en classe. Une citation approximative ou un resume flou ne suffit pas.",
+        "Pour convaincre le correcteur, l'eleve doit citer l'oeuvre avec exactitude, situer l'extrait ou l'evenement evoque dans la structure globale du livre, et l'analyser pour repondre a la problematique posee par le sujet."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "L'utilisation de la citation au BFEM",
+          "contenu": "La citation doit etre courte, entre guillemets, suivie de la reference entre parentheses (ex: Mariama Ba, Une si longue lettre). Elle doit etre immediatement expliquee et mise en lien avec l'argument en cours.",
+          "conclusion": "Une citation non expliquee n'apporte aucun point supplementaire."
+        },
+        {
+          "type": "REGLE",
+          "titre": "La pertinence de l'exemple litteraire",
+          "contenu": "L'exemple tire de l'oeuvre integrale doit illustrer directement l'idee avancee dans le paragraphe. Il est interdit d'inventer des evenements qui ne figurent pas dans le texte.",
+          "conclusion": "La fidelite au texte garantit la validite de la demonstration."
+        }
+      ],
+      "formules": [
+        "Argument + Exemple precis + Interpretation = Paragraphe argumente reussi"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification du contexte et du genre",
+      "enonce": "A partir de vos connaissances sur 'Une si longue lettre' de Mariama Ba, redigez un paragraphe introductif de cinq lignes situant l'oeuvre dans son genre et son contexte de publication.",
+      "corrige_etapes": [
+        "Identifier le genre de l'oeuvre : il s'agit d'un roman epistolaire.",
+        "Mentionner l'auteur et la date : Mariama Ba, publie en 1979.",
+        "Rappeler le contexte historique : le Senegal post-independance et les luttes pour l'emancipation des femmes.",
+        "Rediger le paragraphe en assemblant ces elements avec fluidite."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Analyse d'un conflit de valeurs",
+      "enonce": "Dans un developpement argumente d'une dizaine de lignes, expliquez comment le mariage force ou la polygamie represente un conflit majeur entre tradition et modernite dans la litterature africaine au programme de 3eme.",
+      "corrige_etapes": [
+        "Poser l'idee principale : la confrontation entre les choix individuels et les decisions familiales imposees par la tradition.",
+        "Donner un exemple precis tire d'une oeuvre etudiee (ex: le refus d'Aissatou face a la co-epouse ou le choix de Modou Fall dans 'Une si longue lettre').",
+        "Analyser les consequences de ce conflit sur l'evolution des personnages.",
+        "Conclure sur la portee sociale de l'oeuvre."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Mobilisation d'une oeuvre dans une dissertation du BFEM",
+      "enonce": "Sujet : 'La litterature est-elle une arme efficace pour denoncer les injustice sociales ?' En vous appuyant sur l'oeuvre integrale etudiee en classe, redigez un argument illustre par un exemple precis.",
+      "corrige_etapes": [
+        "Formuler l'argument : Oui, la litterature permet de mettre en lumiere la condition des groupes vulnerables, notamment les femmes.",
+        "Mobiliser l'oeuvre : 'Une si longue lettre' de Mariama Ba denonce le poids des traditions et l'abandon des epouses.",
+        "Fournir un exemple precis : L'epreuve du deuil et la solitude de Ramatoulaye face aux exigences des belle-familles.",
+        "Lier l'exemple au sujet pour montrer le role de denonciation de l'ecrivain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Utilisation correcte d'une citation",
+      "enonce": "Integrez la citation suivante dans un court paragraphe argumentatif : 'Le compte n'y est pas, epouse de mon frere.' (Une si longue lettre). Expliquez sa signification dans le roman.",
+      "corrige_etapes": [
+        "Introduire l'argument sur le poids de la belle-famille apres le deces du mari.",
+        "Inserer la citation entre guillemets avec la reference.",
+        "Expliquer que cette phrase illustre la venalite et le desinteret de la belle-famille pour le chagrin de la veuve, reduite a un simple objet d'heritage.",
+        "Conclure sur la violence du choc culturel et moral."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le genre litteraire du livre 'Une si longue lettre' de Mariama Ba ?",
+      "options": [
+        "Une piece de theatre",
+        "Un roman epistolaire",
+        "Un recit de poesie lyrique",
+        "Un recueil de nouvelles fantastiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une si longue lettre se presente sous la forme d'une longue lettre adressee par Ramatoulaye a son amie d'enfance Aissatou."
+    },
+    {
+      "question": "Quelle est l'annee de publication de 'Une si longue lettre' ?",
+      "options": [
+        "1960",
+        "1979",
+        "1985",
+        "1990"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le roman a ete publie en 1979 aux Nouvelles Editions Africaines (NEA)."
+    },
+    {
+      "question": "Quel theme majeur traverse l'oeuvre 'Une si longue lettre' ?",
+      "options": [
+        "La conquete spatiale",
+        "La condition feminine et l'emancipation",
+        "Les guerres napoleoniennes",
+        "L'industrialisation en Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le roman aborde frontalement la condition de la femme africaine, la question de la polygamie et le droit a l'education."
+    },
+    {
+      "question": "Comment appelle-t-on l'instance qui raconte l'histoire en utilisant le pronom 'je' dans un roman ?",
+      "options": [
+        "L'auteur biographique",
+        "Le narrateur",
+        "Le metteur en scene",
+        "Le dramaturge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le narrateur est l'entite fictive qui prend en charge le recit, meme s'il utilise le 'je'."
+    },
+    {
+      "question": "Pourquoi est-il indispensable de citer une oeuvre integrale lors d'une dissertation au BFEM ?",
+      "options": [
+        "Pour faire de grandes phrases sans rapport avec le sujet",
+        "Pour prouver sa lecture et appuyer son argumentation par des faits precis",
+        "Pour atteindre le nombre de lignes demande sans reflechir",
+        "Pour impressionner le correcteur avec des mots compliques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les exemples tires de l'oeuvre integrale garantissent la solidite et la pertinence de la demonstration argumentative."
+    },
+    {
+      "question": "Quel personnage incarne la rupture avec la tradition en quittant son mari polygame dans 'Une si longue lettre' ?",
+      "options": [
+        "Ramatoulaye",
+        "Aissatou",
+        "Daba",
+        "Farmata"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aissatou choisit la dignite et refuse l'affront de la co-epouse en quittant Mawdo Bâ avec ses enfants."
+    }
+  ],
+  "fiche_memo": [
+    "Situer toujours l'oeuvre par son titre, son auteur, sa date et son genre des l'introduction.",
+    "Distinguer l'auteur reel du narrateur fictif dans l'analyse litteraire.",
+    "Identifier le conflit central (tradition / modernite, condition feminine) des l'amorce de l'etude.",
+    "Utiliser des citations courtes, exactes et systematiquement expliquees dans les dissertations.",
+    "Maitriser la structure globale de l'oeuvre etudiee pour l'illustrer au BFEM.",
+    "Eviter les resumes de recit purs et privilgier l'analyse argumentative."
+  ],
+  "lexique": [
+    {
+      "terme": "Oeuvre integrale",
+      "definition": "Texte litteraire complet etudie dans son integralite et non sous forme d'extrait isole."
+    },
+    {
+      "terme": "Roman epistolaire",
+      "definition": "Recit fictif redige sous forme de lettres echangees ou envoyees par un ou plusieurs personnages."
+    },
+    {
+      "terme": "Conflit de valeurs",
+      "definition": "Opposition entre differentes conceptions morales, culturelles ou sociales au sein d'une intrigue."
+    },
+    {
+      "terme": "Emancipation",
+      "definition": "Affranchissement d'une tutelle, d'une autorite ou de contraintes sociales restrictives."
+    },
+    {
+      "terme": "Polygamie",
+      "definition": "Regime matrimonial autorisant un homme a epouser plusieurs femmes simultanement."
+    },
+    {
+      "terme": "Portee litteraire",
+      "definition": "Valeur esthetique, morale et sociale durable d'une oeuvre a travers les generations."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Lecture",
+  "resume_court": "Ce chapitre aborde l'etude methodologique d'une oeuvre integrale en classe de troisieme, en mettant l'accent sur le contexte, l'analyse des personnages, les conflits de valeurs et l'exploitation des references litteraires pour l'epreuve du BFEM."
+}

@@ -1,0 +1,263 @@
+{
+  "id": "3eme-fr-03-accords-orthographe",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "francais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les accords et l’orthographe",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Maîtriser les cas particuliers d'accord du participe passé avec être, avoir, pronominaux et suivi d'un infinitif.",
+    "Appliquer rigoureusement les règles d'accord des adjectifs de couleur et des adjectifs composés.",
+    "Maîtriser l'orthographe des mots piégeux tels que demi, nu, ci-joint, même, tout, quelque.",
+    "Développer une stratégie méthodique de relecture ciblée pour réussir la dictée de l'examen du BFEM."
+  ],
+  "prerequis": [
+    "Connaissance des fonctions grammaticales de base (sujet, COD, attribut).",
+    "Distinction des classes grammaticales (verbe, nom, adjectif, pronom, adverbe).",
+    "Règles d'accord fondamentales du participe passé avec l'auxiliaire être et l'auxiliaire avoir."
+  ],
+  "sections": [
+    {
+      "titre": "1. Pièges du participe passé",
+      "explication_complete": [
+        "L'accord du participe passé représente l'une des difficultés majeures de l'orthographe française, en particulier lors de l'épreuve de la dictée au BFEM. Si la règle générale avec l'auxiliaire être (accord en genre et en nombre avec le sujet) et avec l'auxiliaire avoir (accord avec le complément d'objet direct si celui-ci est placé avant le verbe) est généralement acquise, de nombreux cas particuliers sèment le doute.",
+        "Le premier piège réside dans le participe passé employé avec l'auxiliaire avoir suivi d'un infinitif. Dans cette configuration, il faut déterminer si le COD fait l'action exprimée par l'infinitif ou s'il la subit. Si le COD fait l'action, le participe passé s'accorde. S'il la subit, il reste invariable. Par exemple, dans la phrase 'les mélodies que j'ai entendues chanter', le pronom 'que' (mis pour mélodies) est COD du verbe entendre et c'est bien les mélodies qui chantent : le participe s'accorde. En revanche, dans 'les chansons que j'ai entendu interpréter', le COD 'que' subit l'action d'être interprété par un tiers : le participe reste invariable.",
+        "Le second piège concerne les verbes pronominaux. Avec un verbe essentiellement pronominal ou à sens passif, l'accord se fait toujours avec le sujet. En revanche, avec un verbe occasionnellement pronominal, le participe passé s'accorde avec le complément d'objet direct si celui-ci est placé avant le verbe, exactement comme avec l'auxiliaire avoir. Il faut donc analyser méthodiquement la nature du pronom réfléchi (me, te, se, nous, vous) : est-il véritablement COD ou est-il COI ?"
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règle générale des auxiliaires être et avoir",
+          "contenu": "Le participe passé employé avec être s'accorde en genre et en nombre avec le sujet. Employé avec avoir, il s'accorde uniquement si le complément d'objet direct (COD) est placé avant lui."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Participe passé suivi d'un infinitif",
+          "contenu": "Ne pas accorder machinalement. Posez la question : le COD fait-il l'action de l'infinitif ? Si oui, accord. Si non, pas d'accord."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application sur les verbes pronominaux",
+          "contenu": "Elles se sont lavé les mains. Le COD est 'les mains', placé après le verbe. Le participe passé 'lavé' reste donc invariable. En revanche : 'Elles se sont lavées.' Le pronom réfléchi 'se' est COD et placé avant. Accord au féminin pluriel."
+        }
+      ],
+      "formules": [
+        "Auxiliaire être + Sujet = Accord systématique",
+        "Auxiliaire avoir + COD antéposé = Accord",
+        "Auxiliaire avoir + COD postposé = Invariabilité"
+      ]
+    },
+    {
+      "titre": "2. Demi, nu, ci-joint, même, tout",
+      "explication_complete": [
+        "L'orthographe lexicale et grammaticale au BFEM fait la part belle aux mots d'emprunt délicats et aux adjectifs d'usage spécifique. L'adjectif 'demi' placé avant un nom est invariable et s'unit au nom par un trait d'union (ex: une demi-heure). Placé après le nom, il s'accorde en genre avec ce nom, mais reste toujours au singulier (ex: une heure et demie).",
+        "L'adjectif 'nu' obéit à une règle similaire : placé avant le nom, il est invariable et relié par un trait d'union (ex: nu-pieds, nu-tête). Placé après, il s'accorde normalement en genre et en nombre avec le nom qu'il qualifie (ex: les pieds nus).",
+        "Les expressions 'ci-joint' et 'ci-inclus' varient selon leur position. S'ils sont placés au début d'une phrase ou suivis d'un nom sans déterminant, ils restent invariables. S'ils sont suivis d'un nom déterminé (précédé d'un article ou d'un adjectif démonstratif), ils s'accordent avec ce nom.",
+        "Enfin, le mot 'tout' est un caméléon grammatical. Adjectif, il s'accorde en genre et en nombre. Pronom, il varie également. Adverbe, il est invariable, sauf devant un adjectif féminin commençant par une consonnes ou un h aspiré, auquel cas il s'accorde en genre et en nombre pour des raisons d'euphonie (ex: elle est toute surprise)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Accord de demi et nu",
+          "contenu": "Avant le nom : invariable avec trait d'union (demi-heure, nu-pieds). Après le nom : accord en genre uniquement pour demi, accord en genre et nombre pour nu."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Identifier la classe grammaticale de tout",
+          "contenu": "Remplacez 'tout' par 'complètement' : s'il ne change pas, c'est un adverbe (invariable, sauf euphonie au féminin). S'il qualifie un nom, c'est un adjectif (variable)."
+        }
+      ],
+      "formules": [
+        "Demi (avant) + Nom = Invariable (ex: demi-kilo)",
+        "Nu (avant) + Nom = Invariable (ex: nu-propriété)",
+        "Tout (adverbe) + Adjectif féminin consonne = Accord euphonique (toutes joyeuses)"
+      ]
+    },
+    {
+      "titre": "3. Méthode de relecture d’une dictée au BFEM",
+      "explication_complete": [
+        "La dictée est un exercice redouté qui sanctionne l'orthographe d'usage et l'orthographe grammaticale. Réussir cet exercice ne relève pas du hasard mais d'une méthode rigoureuse de relecture en plusieurs passes successives, indispensable pour les candidats au BFEM.",
+        "La première lecture globale, pendant la dictée du professeur, permet de s'imprégner du sens général du texte et du contexte narratif ou argumentatif. Lors de la phase d'écriture, il faut veiller à une calligraphie irréprochable et à une ponctuation précise.",
+        "La phase décisive est la relecture ciblée. Le correcteur en herbe doit procéder par balayages successifs. Premier balayage : repérer tous les verbes, identifier leur sujet et vérifier l'accord. Deuxième balayage : traquer les participes passés et appliquer la méthode de l'auxiliaire et du COD. Troisième balayage : analyser les accords dans le groupe nominal (adjectifs de couleur, noms composés, adjectifs qualificatifs). Quatrième balayage : vérifier l'orthographe lexicale des mots invariables et des homophones grammaticaux (leur/leurs, a/à, ont/on, ou/où)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les quatre passes de relecture de la dictée",
+          "contenu": "1. Chasse aux verbes et accords sujets. 2. Traque des participes passés. 3. Accords dans les groupes nominaux. 4. Mots invariables et homophones."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les pièges contextuels sénégalais",
+          "contenu": "Attention aux noms propres locaux (Thiès, Sine-Saloum) et aux termes spécifiques qui ne doivent pas induire en erreur sur les règles d'accord grammatical français."
+        }
+      ],
+      "formules": [
+        "Relecture = Sujets + Participe Passé + Groupe Nominal + Homophones"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Accord des participes passés au marché de Tilène",
+      "enonce": "Mettez les participes passés entre parenthèses au temps et à l'accord qui conviennent : Awa a (acheter) de superbes mangues qu'elle a (choisir) avec soin. Les pagnes qu'elle a (vouloir) confectionner pour la fête de Tabaski sont superbes. Les élèves que le professeur a (entendre) réciter leur poésie ont brillamment réussi.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser la première proposition 'Awa a acheté'. L'auxiliaire est avoir, le COD 'de superbes mangues' est placé après. Le participe reste invariable : 'acheté'.",
+        "Étape 2 : Analyser 'qu'elle a choisies'. L'auxiliaire est avoir, le pronom relatif 'qu'' (mis pour les mangues) est COD et placé avant le verbe. Accord au féminin pluriel : 'choisies'.",
+        "Étape 3 : Analyser 'qu'elle a voulu confectionner'. Le participe passé 'voulu' est suivi d'un infinitif. Le COD 'qu'' fait l'action de confectionner (c'est elle qui veut confectionner). Accord au féminin pluriel : 'oulues'.",
+        "Étape 4 : Analyser 'que le professeur a entendus'. Le COD 'que' (les élèves) fait l'action de réciter. Accord au masculin pluriel : 'entendus'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Gestion des mots piégeux : demi, nu et tout",
+      "enonce": "Complétez les phrases suivantes en accordant correctement les mots entre parenthèses : 1. Les fidèles ont marché (nu) pieds vers la grande mosquée de Touba. 2. Cette épreuve du BFEM a duré une heure et (demi). 3. Les candidates sont arrivées (toute) souriantes au centre d'examen. 4. Les dossiers ci-joint sont (requis) pour votre inscription.",
+      "corrige_etapes": [
+        "Étape 1 : 'nu-pieds' est placé avant le nom et fait partie d'une locution figée : il reste invariable, on écrit 'nu-pieds'.",
+        "Étape 2 : 'demi' placé après le nom s'accorde en genre : 'une heure et demie'.",
+        "Étape 3 : 'toute' est un adverbe modifiant l'adjectif féminin pluriel 'souriantes' commençant par une consonne. Il s'accorde par euphonie : 'toutes souriantes'.",
+        "Étape 4 : 'ci-joint' est suivi du nom sans article 'dossiers' (ou l'article implicite des) : il s'accorde et devient 'ci-joints'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Les verbes pronominaux et homophones à Dakar",
+      "enonce": "Analysez et corrigez si nécessaire les accords dans le texte suivant : 'Les jeunes filles se sont succédé sur la scène du Théâtre National Daniel Sorano. Les danses qu'elles ont exécutées ont ravis le public. Les spectateurs se sont donné le mot pour venir en nombre.'",
+      "corrige_etapes": [
+        "Étape 1 : 'se sont succédé'. Le verbe 'succéder à' est indirect. Le pronom réfléchi 'se' est COI et non COD. Le participe passé reste invariable : 'succédé' (correct).",
+        "Étape 2 : 'ont ravis'. L'auxiliaire est avoir, le COD 'les danses' est représenté par le pronom 'qu'' placé avant. L'accord doit se faire au féminin pluriel : 'ravies' (correction de 'ravis').",
+        "Étape 3 : 'se sont donné'. Le verbe 'donner' a pour COD 'le mot', placé après le verbe. Le pronom 'se' est COI. Le participe reste invariable : 'donné' (correct)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Extrait de dictée type BFEM - Contrôle orthographique intégral",
+      "enonce": "Rétablissez l'orthographe correcte des accords dans cet extrait : 'Les inondations survenues dans la banlieue dakaroise ont surpris les populations. Celles-ci se sont réfugiées dans les écoles. Les autorités ont aussitôt envoyé des secours que l'on croyait insuffisants. Les familles, toutes émus, ont salué cet élan de solidarité.'",
+      "corrige_etapes": [
+        "Étape 1 : 'survenues' s'accorde avec le sujet 'les inondations' (féminin pluriel) avec l'auxiliaire être (correct).",
+        "Étape 2 : 'se sont réfugiées' s'accorde avec le sujet 'celles-ci' (féminin pluriel) avec un verbe pronominal (correct).",
+        "Étape 3 : 'ont envoyé' avec l'auxiliaire avoir, le COD 'des secours' est postposé : invariable (correct).",
+        "Étape 4 : 'que l'on croyait insuffisants'. Le participe 'cru' ou 'croyait' ? Ici verbe conjugué à l'imparfait (correct). Attention à l'attribut du COD 'insuffisants' qui s'accorde avec 'que' (les secours, masculin pluriel) (correct).",
+        "Étape 5 : 'toutes émues'. 'Toutes' est adverbe devant l'adjectif féminin pluriel 'émues' commençant par une voyelle (muette ? non, voyelle e) -> 'toutes émues'. Correction de 'émus' en 'émues'."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est l'accord correct du participe passé dans la phrase : 'Les lettres que j'ai ... à la poste' ?",
+      "options": [
+        "écrit",
+        "écrites",
+        "écrite",
+        "écrits"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'auxiliaire est avoir et le COD 'que' (mis pour les lettres, féminin pluriel) est placé avant le verbe. Le participe s'accorde donc en genre et en nombre."
+    },
+    {
+      "question": "Comment s'orthographie 'demi' dans l'expression 'trois heures et ...' ?",
+      "options": [
+        "demi",
+        "demies",
+        "demi-s",
+        "demies-heures"
+      ],
+      "correctIndex": 1,
+      "explanation": "Placé après le nom (ou l'heure sous-entendue), 'demi' s'accorde en genre avec le nom (féminin pluriel), mais reste invariable en nombre (toujours singulier dans sa structure, donc 'et demie')."
+    },
+    {
+      "question": "Dans quelle phrase l'accord du participe passé suivi d'un infinitif est-il correct ?",
+      "options": [
+        "La cantatrice que j'ai entendue chanter.",
+        "La chanson que j'ai entendue chanter par l'artiste.",
+        "Les poèmes que j'ai écouté réciter.",
+        "Les mélodies que j'ai entendue interpréter."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la phrase 1, la cantatrice fait l'action de chanter (le COD fait l'action de l'infinitif), donc le participe s'accorde."
+    },
+    {
+      "question": "Quel est l'accord correct pour : 'Elle est ... surprise par cette nouvelle' ?",
+      "options": [
+        "tout",
+        "toute",
+        "toutes",
+        "tout-à-fait"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'adverbe 'tout' prend le féminin devant un adjectif féminin commençant par une consonne ou un h aspiré pour des raisons d'euphonie."
+    },
+    {
+      "question": "Comment s'accorde 'ci-joint' dans : 'Veuillez trouver ... les documents demandés' ?",
+      "options": [
+        "ci-joint",
+        "ci-joints",
+        "ci-jointe",
+        "ci-jointes"
+      ],
+      "correctIndex": 1,
+      "explanation": "'ci-joint' est suivi d'un nom déterminé ('les documents', masculin pluriel). Il s'accorde donc avec lui."
+    },
+    {
+      "question": "Quel verbe pronominal présente un participe passé invariable ?",
+      "options": [
+        "Elles se sont andouillées.",
+        "Elles se sont lavées.",
+        "Elles se sont parlé.",
+        "Elles se sont moquées."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Parler à' est un verbe indirect. Le pronom réfléchi 'se' est COI. Le participe passé reste invariable."
+    }
+  ],
+  "fiche_memo": [
+    "Auxiliaire être : accord systématique du participe passé avec le sujet.",
+    "Auxiliaire avoir : accord du participe passé uniquement si le COD est placé avant.",
+    "Verbes pronominaux : analyser si le pronom réfléchi est COD ou COI.",
+    "Participe suivi d'un infinitif : accord si le COD fait l'action de l'infinitif.",
+    "Demi et nu : invariables et avec trait d'union placés avant le nom.",
+    "Tout adverbe : variable par euphonie devant un adjectif féminin commençant par une consonne.",
+    "Relecture de dictée : procéder en 4 passes méthodiques (sujets, participes, groupes nominaux, homophones)."
+  ],
+  "lexique": [
+    {
+      "terme": "Accord",
+      "definition": "Modification de la forme d'un mot en genre, en nombre ou en personne pour manifester un lien grammatical avec un autre mot."
+    },
+    {
+      "terme": "COD (Complément d'Objet Direct)",
+      "definition": "Mot ou groupe de mots relié au verbe sans précaution de préposition, qui subit l'action."
+    },
+    {
+      "terme": "Antéposé",
+      "definition": "Qualifie un élément (comme un pronom ou un groupe nominal) placé avant le verbe ou le nom."
+    },
+    {
+      "terme": "Euphonie",
+      "definition": "Recherche d'une sonorité agréable ou facilité de prononciation modifiant parfois l'orthographe d'un mot."
+    },
+    {
+      "terme": "Homophone",
+      "definition": "Mot qui se prononce de la même manière qu'un autre mais dont l'orthographe et le sens diffèrent."
+    },
+    {
+      "terme": "Verbe pronominal",
+      "definition": "Verbe conjugué avec un pronom réfléchi de la même personne que le sujet."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Chapitre complet consacré aux difficultés majeures de l'orthographe et des accords en classe de troisième en vue du BFEM, incluant les pièges du participe passé, des adjectifs spécifiques et une méthode rigoureuse de relecture de dictée."
+}

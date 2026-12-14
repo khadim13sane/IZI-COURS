@@ -1,0 +1,226 @@
+{
+  "id": "3eme-ang-14-linking-words",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Les mots de liaison (Linking Words)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Classer les connecteurs logiques par fonction (addition, cause, consequence, opposition, but)",
+    "Respecter la syntaxe specifique de chaque connecteur (+ proposition vs + nom ou V-ing)",
+    "Enrichir une redaction ou un paragraphe argumente pour le BFEM"
+  ],
+  "prerequis": [
+    "Maitrise des structures de base des phrases simples et complexes",
+    "Connaissance des temps du present et du passe en anglais",
+    "Capacite a identifier les propositions independantes et subordonnees"
+  ],
+  "sections": [
+    {
+      "titre": "1. Cause, consequence et addition",
+      "explication_complete": [
+        "Les mots de liaison sont indispensables pour structurer un discours, articuler des idees et donner de la coherence a un texte redige. En classe de troisieme et en perspective de l'epreuve du BFEM, la maitrise des connecteurs logiques permet d'evaluer la precision syntaxique et la maturite de l'expression ecrite de l'eleve.",
+        "La premiere categorie essentielle regroupe les connecteurs de cause et de consequence. Exprimer la cause repond a la question pourquoi, tandis que la consequence expose le resultat ou l'aboutissement d'une action. Il convient de distinguer soigneusement les mots suivis d'une proposition complete (sujet + verbe conjugue) de ceux suivis d'un groupe nominal ou d'un gerondif."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Connecteurs de cause",
+          "contenu": "Because, since et as sont suivis d'une proposition (sujet + verbe). Exemple: He stayed at home because it was raining. Because of, due to et owing to sont suivis d'un groupe nominal ou d'un verbe en -ing. Exemple: He stayed at home because of the heavy rain."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Connecteurs de consequence",
+          "contenu": "So et therefore indiquent la consequence directe. So se place generalement au milieu de la phrase relie par une virgule ou simplement coordonne, tandis que therefore est plus formel et s'utilise souvent en debut de phrase. Exemple: It was raining, so he took an umbrella. / He studied hard; therefore, he passed his exam."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Articulation d'une idee d'addition",
+          "contenu": "Pour ajouter une information supplementaire, on utilise furthermore, moreover ou in addition. Exemple: Dakar is a dynamic city. Furthermore, it is rich in cultural heritage."
+        }
+      ],
+      "formules": [
+        "Because / Since / As + Sujet + Verbe",
+        "Because of / Due to + Nom / V-ing",
+        "Sujet + Verbe, so + Sujet + Verbe",
+        "Moreover / Furthermore / In addition"
+      ]
+    },
+    {
+      "titre": "2. Opposition et concession (Although vs Despite)",
+      "explication_complete": [
+        "L'expression de l'opposition et de la concession permet de nuancer un propos en introduisant une idee contrastee ou inattendue par rapport a une situation initiale. C'est un mecanisme central dans la redaction d'essais argumentes pour le BFEM.",
+        "La nuance fondamentale reside dans la nature de l'element grammatical qui suit le connecteur. Confondre une structure de proposition avec une structure nominale constitue l'une des erreurs les plus frequentes commises par les candidats."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Although, even aunque, though",
+          "contenu": "Ces connecteurs expriment la concession et sont suivis d'une proposition complete (sujet + verbe). Exemple: Although he was tired, he finished his homework."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Despite vs In spite of vs Although",
+          "contenu": "Malgre leur sens similaire, despite et in spite of doivent imperativement etre suivis d'un nom ou d'un pronom ou d'un verbe en -ing, jamais d'une proposition avec un verbe conjugue. Exemple correct: Despite his tiredness, he worked. Erreur courante: *Despite he was tired..."
+        }
+      ],
+      "formules": [
+        "Although / Even though / Though + Sujet + Verbe",
+        "Despite / In spite of + Nom / Pronom / V-ing",
+        "However / Nevertheless, + Proposition"
+      ]
+    },
+    {
+      "titre": "3. Exprimer le but (Purpose)",
+      "explication_complete": [
+        "Exprimer le but revient a indiquer l'objectif dans lequel une action est realisee. En anglais, le but se traduit frequemment par l'infinitif de the ou par des locutions conjonctives suivies d'auxiliaires modaux.",
+        "L'utilisation correcte de ces structures valorise considerablement la copie de l'eleve lors de l'examen du BFEM, en temoignant d'une bonne diversite syntaxique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Exprimer l'intention",
+          "contenu": "Pour exprimer le but avec le meme sujet, on utilise to, in order to ou so as to suivis d'une base verbale. Exemple: Fatou saved money to buy a new computer. Si les sujets sont differents, on emploie so that ou in order that suivis d'un modal (can, could, will, would)."
+        }
+      ],
+      "formules": [
+        "Sujet + Verbe + to / in order to / so as to + Base Verbale",
+        "Sujet + Verbe + so that / in order that + Sujet + modal + Base Verbale"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choix du bon connecteur de cause",
+      "enonce": "Complete les phrases suivantes avec 'because' ou 'because of'. 1) The match was cancelled ....... the heavy rain in Thies. 2) The students smiled ....... they passed the exam.",
+      "corrige_etapes": [
+        "Analyser l'element situe immediatement apres le trou.",
+        "Dans la premiere phrase, 'the heavy rain' est un groupe nominal; il faut donc utiliser 'because of'.",
+        "Dans la seconde phrase, 'they passed the exam' est une proposition avec sujet et verbe; il faut donc utiliser 'because'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Opposition et concession",
+      "enonce": "Reecris la phrase en utilisant le connecteur indique entre parentheses sans changer le sens. Phrase: He studied hard, but he failed the test. (Although)",
+      "corrige_etapes": [
+        "Identifier la proposition initiale et la proposition contrastee.",
+        "Placer 'Although' au debut de la premiere proposition en conservant le sujet et le verbe.",
+        "Ajouter une virgule entre les deux propositions. Resultat: Although he studied hard, he failed the test."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Transformation nominale et verbale",
+      "enonce": "Transforme la phrase en utilisant 'Despite' a la place de 'Although': Although the traffic was difficult, Moussa arrived at school on time in Dakar.",
+      "corrige_etapes": [
+        "Isoler la proposition subordonnee introduite par 'Although': 'Although the traffic was difficult'.",
+        "Transformer le groupe sujet-verbe ('the traffic was difficult') en un groupe nominal ('the difficult traffic' ou 'the heavy traffic').",
+        "Introduire le tout avec 'Despite'. Resultat: Despite the heavy traffic, Moussa arrived at school on time in Dakar."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Redaction guidee pour le BFEM",
+      "enonce": "Redige un paragraphe argumente de cinq lignes sur l'importance de l'education numerique au Senegal en integrant obligatoirement 'Furthermore', 'Consequently' et 'In order to'.",
+      "corrige_etapes": [
+        "Proposer une phrase d'introduction sur l'acces aux outils numeriques dans les ecoles au Senegal.",
+        "Inserer 'Furthermore' pour ajouter un argument sur l'autonomie des eleves.",
+        "Ajouter 'Consequently' pour illustrer l'impact positif sur les resultats scolaires.",
+        "Conclure en utilisant 'in order to prepare students for the future'."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel connecteur est suivi d'un groupe nominal et non d'une proposition ?",
+      "options": [
+        "Because",
+        "Because of",
+        "Although",
+        "Since"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because of est une preposition composee suivie d'un nom ou d'un pronom, contrairement a because, although ou since qui introduisent une proposition."
+    },
+    {
+      "question": "Completez: '....... working hard, she did not win the prize.'",
+      "options": [
+        "Although",
+        "Despite",
+        "Because",
+        "So that"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le mot 'working' est un gerondif (V-ing), la structure exige donc 'Despite' ou 'In spite of'."
+    },
+    {
+      "question": "Quel mot exprime la consequence ?",
+      "options": [
+        "Therefore",
+        "Although",
+        "To",
+        "Despite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Therefore est un connecteur logique qui introduit une consequence ou une conclusion logique."
+    },
+    {
+      "question": "Quelle est la structure correcte pour exprimer le but avec le meme sujet ?",
+      "options": [
+        "so that + verbe",
+        "to + base verbale",
+        "because of + infinitif",
+        "although + verbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'infinitif precede de 'to', 'in order to' ou 'so as to' exprime le but avec un sujet unique."
+    }
+  ],
+  "fiche_memo": [
+    "Cause avec proposition: Because / Since / As + Sujet + Verbe",
+    "Cause avec nom: Because of / Due to + Nom / V-ing",
+    "Concession avec proposition: Although / Even though + Sujet + Verbe",
+    "Concession avec nom: Despite / In spite of + Nom / V-ing",
+    "Consequence: So / Therefore",
+    "Addition: Moreover / Furthermore / In addition",
+    "But: To / In order to + Base verbale"
+  ],
+  "lexique": [
+    {
+      "terme": "Linking words",
+      "definition": "Mots de liaison ou connecteurs logiques servant a articuler les idees dans un texte."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Figure de style ou nuance logique introduisant une restriction ou un fait oppose sans annuler l'argument principal."
+    },
+    {
+      "terme": "Purpose",
+      "definition": "Le but ou l'objectif recherche lors de la realisation d'une action."
+    },
+    {
+      "terme": "Gerund",
+      "definition": "Forme en -ing d'un verbe jouant le role d'un nom dans la phrase."
+    },
+    {
+      "terme": "Clause",
+      "definition": "Proposition contenant au moins un sujet et un verbe conjugue."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des mots de liaison en anglais pour les eleves de troisieme, couvrant la cause, la consequence, l'addition, l'opposition et le but en vue de l'epreuve du BFEM."
+}

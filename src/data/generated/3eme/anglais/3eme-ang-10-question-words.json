@@ -1,0 +1,249 @@
+{
+  "id": "3eme-ang-10-question-words",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les mots interrogatifs (Question Words)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Choisir le bon mot interrogatif (who, whom, whose, which, what, where, when, why, how)",
+    "Maitriser les combinaisons avec How (how long, how far, how often, how much/many, how old)",
+    "Distinguer question sur le sujet (sans do/does/did) et question sur l'objet (avec auxiliaire)"
+  ],
+  "prerequis": [
+    "Structure de la phrase affirmative et negative en anglais",
+    "Utilisation des auxiliaires do, does, did au present et au preterit",
+    "Pronoms personnels sujets et complement"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les Wh- words et leurs nuances",
+      "explication_complete": [
+        "Dans la langue anglaise, l'expression de l'interrogation partielle repose principalement sur l'utilisation des mots interrogatifs, generalement introduits par les lettres wh-. Chacun de ces termes possede une fonction syntaxique et semantique precise qui permet d'obtenir une information particuliere sur un element de la phrase.",
+        "Il est fondamental de bien identifier la nature de l'information recherchee pour selectionner le mot interrogatif approprie. Par exemple, pour designer une personne agissant comme sujet, on emploie 'Who', tandis que pour un objet ou une idee, on se tourne vers 'What'. Le choix depend egalement de la nature delimitee ou infinie des choix possibles, comme c'est le cas pour 'Which'.",
+        "L'utilisation rigoureuse de ces termes evite les contresens frequents chez les apprenants francophones qui traduisent parfois machinalement par un seul mot francais des realites anglaises diverses."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Fonction des principaux Wh- words",
+          "contenu": "- Who : interroge sur une personne (sujet ou complement).\n- Whom : interroge sur une personne (complement uniquement, registre soutenu).\n- Whose : interroge sur la possession (A qui... ?).\n- What : interroge sur une chose ou une information generale.\n- Which : interroge sur un choix parmi un ensemble restreint.\n- Where : interroge sur le lieu.\n- When : interroge sur le moment.\n- Why : interroge sur la cause ou le motif."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration des nuances What vs Which",
+          "contenu": "Enonce : Choisir entre What et Which dans la phrase : '... color do you prefer, red or blue ?'\nResolution : Le choix s'exerce entre deux elements precis (red or blue). On utilise donc 'Which'. Si la question portait sur les couleurs en general sans restriction, on aurait utilise 'What'."
+        }
+      ],
+      "formules": [
+        "Wh- word + Auxiliary + Subject + Verb + ... ?",
+        "Wh- word (Subject) + Verb + ... ?"
+      ]
+    },
+    {
+      "titre": "2. Question sur l'objet vs Question sur le sujet",
+      "explication_complete": [
+        "L'une des difficultes majeures de la syntaxe interrogative en anglais reside dans la distinction fondamentale entre la question portant sur l'objet de l'action et celle portant sur le sujet.",
+        "Lorsque le mot interrogatif (Who ou What) remplace le complement d'objet, la structure de la phrase requiert l'inversion sujet-auxiliaire ou l'utilisation d'un auxiliaire do/does/did suivi du sujet et du verbe a la base verbale. C'est la structure la plus commune.",
+        "En revanche, lorsque le mot interrogatif remplace le sujet de la phrase, aucune inversion ni aucun auxiliaire do/does/did ne doit etre ajoute. Le mot interrogatif est directement suivi du verbe conjugue au temps approprie, exactement comme dans une phrase affirmative."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "L'absence d'auxiliaire a la forme sujet",
+          "contenu": "Ne dites jamais 'Who did write this book ?' mais bien 'Who wrote this book ?'. L'auxiliaire 'did' est strictement interdit lorsque le mot interrogatif est le sujet du verbe."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Identifier la nature de la question",
+          "contenu": "1. Analyser la reponse attendue : designe-t-elle celui qui fait l'action ou celui qui la subit ?\n2. Si la question porte sur le sujet : Wh- (sujet) + Verbe conjugue.\n3. Si la question porte sur l'objet : Wh- + Auxiliaire + Sujet + Base verbale."
+        }
+      ],
+      "formules": [
+        "Objet : Wh- + do/does/did + Sujet + Base Verbale ?",
+        "Sujet : Who/What + Verbe au simple/modal + Complement ?"
+      ]
+    },
+    {
+      "titre": "3. How + adjectif / adverbe",
+      "explication_complete": [
+        "Le mot interrogatif 'How' (comment) possede une plasticite remarquable. Associe a differents adjectifs ou adverbes, il permet de mesurer, de quantifier ou d'evaluer des notions variees telles que la duree, la distance, la frequence ou la quantite.",
+        "Il est indispensable de memoriser ces collocations fixes car leur traduction litterale depuis le francais conduit systematiquement a des erreurs de grammaire.",
+        "Par exemple, pour interroger sur l'age, l'anglais utilise 'How old', tandis que pour le prix ou la quantite d'un nom denombrable, on emploie 'How many', et pour un nom inombrable, 'How much'."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les principales combinaisons de How",
+          "contenu": "- How long : duree ou longueur.\n- How far : distance.\n- How often : frequence.\n- How much : prix ou quantite (noms inombrables).\n- How many : quantite (noms denombrables).\n- How old : age."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Choix entre How much et How many",
+          "contenu": "Enonce : Formuler la question pour connaitre le nombre d'eleves dans une classe a Dakar.\nResolution : 'Students' est un nom denombrable pluriel. On utilise donc 'How many' : 'How many students are there in the classroom ?'."
+        }
+      ],
+      "formules": [
+        "How + long/far/often/old/much/many + Auxiliaire + Sujet + Verb + ... ?"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choix du mot interrogatif de base",
+      "enonce": "Complete les phrases suivantes avec le mot interrogatif approprie (Who, What, Where, When, Why, Whose). 1. ... is your English teacher ? - Mr Diop. 2. ... is the football match ? - On Sunday afternoon. 3. ... are you late ? - Because the bus broke down. 4. ... bag is this ? - It is Fatou's bag.",
+      "corrige_etapes": [
+        "1. La reponse est une personne (Mr Diop). Le mot approprie est 'Who'.",
+        "2. La reponse indique un moment (On Sunday afternoon). Le mot approprie est 'When'.",
+        "3. La reponse exprime une cause introduite par 'Because'. Le mot approprie est 'Why'.",
+        "4. La reponse indique une possession (Fatou's bag). Le mot approprie est 'Whose'."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Sujet vs Objet",
+      "enonce": "Transforme les enonces suivants en questions portant sur l'element souligne. 1. Aissatou bought <u>a new dress</u> at the market. 2. <u>The mechanic</u> repaired my father's car in Thies.",
+      "corrige_etapes": [
+        "1. L'element souligne 'a new dress' est l'objet. La question necessite un auxiliaire au preterit (did) : 'What did Aissatou buy at the market ?'",
+        "2. L'element souligne 'The mechanic' est le sujet. La question ne prend pas d'auxiliaire : 'Who repaired my father's car in Thies ?'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Utilisation des composes de How",
+      "enonce": "Formule des questions adequates pour obtenir les reponses suivantes en utilisant les expressions avec How. 1. It takes three hours to travel from Dakar to Saint-Louis by bus. (duree) 2. There are fifty passengers in the coach. (quantite denombrable) 3. I visit my grandparents twice a month. (frequence)",
+      "corrige_etapes": [
+        "1. Pour interroger sur une duree, on utilise 'How long' : 'How long does it take to travel from Dakar to Saint-Louis by bus ?'",
+        "2. Pour interroger sur un nom denombrable (passengers), on utilise 'How many' : 'How many passengers are there in the coach ?'",
+        "3. Pour interroger sur une frequence, on utilise 'How often' : 'How often do you visit your grandparents ?'"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Bilan BFEM - Redaction de questions d'apres un dialogue",
+      "enonce": "Dans le cadre d'une enquete economique a Sandaga (Dakar), un journaliste dialogue avec un vendeur. Rédige les questions correspondant aux reponses en gras. 1. Vendeur : 'I sell mangoes.' - Journaliste : <b>... ?</b> -> Vendeur : 'I sell mangoes.' 2. Vendeur : 'These mangoes cost 500 FCFA.' - Journaliste : <b>... ?</b> -> Vendeur : 'These mangoes cost 500 FCFA.' 3. Vendeur : 'Mamadou brings them from Casamance.' - Journaliste : <b>... ?</b> -> Vendeur : 'Mamadou brings them from Casamance.'",
+      "corrige_etapes": [
+        "1. La reponse porte sur l'objet de la vente ('mangoes'). Question a l'objet au present simple : 'What do you sell ?'",
+        "2. La reponse porte sur le prix ('500 FCFA'). On utilise 'How much' : 'How much do these mangoes cost ?'",
+        "3. La reponse porte sur le sujet ('Mamadou'). Question au sujet sans auxiliaire : 'Who brings them from Casamance ?'"
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel mot interrogatif utilise-t-on pour exprimer la possession ?",
+      "options": [
+        "Who",
+        "Whom",
+        "Whose",
+        "Which"
+      ],
+      "correctIndex": 2,
+      "explanation": "Whose est le pronom interrogatif de possession qui traduit 'A qui' en francais."
+    },
+    {
+      "question": "Identifie la phrase correcte pour une question sur le sujet au passe (preterit).",
+      "options": [
+        "Who did break the window ?",
+        "Who broke the window ?",
+        "What did happen ?",
+        "Who was break the window ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour une question sur le sujet, on n'utilise pas l'auxiliaire 'did'. Le verbe est directement au preterit (broke)."
+    },
+    {
+      "question": "Quelle expression avec 'How' utilise-t-on pour demander la distance ?",
+      "options": [
+        "How long",
+        "How far",
+        "How often",
+        "How much"
+      ],
+      "correctIndex": 1,
+      "explanation": "How far est specifiquement dedie a la mesure de la distance."
+    },
+    {
+      "question": "Quel mot interrogatif convient pour choisir entre le cafe et le the ?",
+      "options": [
+        "What",
+        "Who",
+        "Which",
+        "Where"
+      ],
+      "correctIndex": 2,
+      "explanation": "Which s'utilise lorsqu'il y a un choix limite entre plusieurs options explicites."
+    },
+    {
+      "question": "Comment formuler une question sur l'objet avec 'Where' au present simple ?",
+      "options": [
+        "Where you live ?",
+        "Where do you live ?",
+        "Where lives you ?",
+        "Where are you live ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure pour l'objet requiert l'auxiliaire 'do' : Where + do + sujet + base verbale."
+    },
+    {
+      "question": "Quelle question est correcte pour demander le nombre d'eleves ?",
+      "options": [
+        "How much students are there ?",
+        "How many students are there ?",
+        "How old students are there ?",
+        "How long students are there ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Students' etant denombrable pluriel, on emploie 'How many'."
+    }
+  ],
+  "fiche_memo": [
+    "Les Wh- words introduisent les questions partielles : Who (personne), What (chose), Where (lieu), When (temps), Why (cause), Whose (possession), Which (choix restreint).",
+    "Question sur l'objet : Wh- + Auxiliaire (do/does/did/be/modal) + Sujet + Base Verbale.",
+    "Question sur le sujet : Wh- (sujet) + Verbe conjugue (PAS d'auxiliaire do/does/did).",
+    "How + adjectif/adverbe permet de nuancer l'interrogation : How long (duree), How far (distance), How often (frequence).",
+    "How much s'utilise pour le prix et les noms inombrables ; How many s'utilise pour les noms denombrables pluriels.",
+    "L'ordre des mots dans une question indirecte redevient un ordre affirmatif classique (Sujet + Verbe)."
+  ],
+  "lexique": [
+    {
+      "terme": "Question word",
+      "definition": "Mot interrogatif servant a introduire une question partielle (ex: who, what, where)."
+    },
+    {
+      "terme": "Subject question",
+      "definition": "Question dont le pronom interrogatif remplit la fonction de sujet, sans utilisation d'auxiliaire do/does/did."
+    },
+    {
+      "terme": "Object question",
+      "definition": "Question portant sur le complement d'objet, necessitant l'inversion ou un auxiliaire."
+    },
+    {
+      "terme": "Collocation",
+      "definition": "Association habituelle de mots en anglais, comme les expressions formees avec 'How'."
+    },
+    {
+      "terme": "Auxiliary",
+      "definition": "Verbe d'aide (do, be, have, modals) utilise pour former les temps, les formes negatives et interrogatives."
+    },
+    {
+      "terme": "Countable noun",
+      "definition": "Nom que l'on peut compter individuellement et qui possede un pluriel (ex: student, car)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des mots interrogatifs en anglais (Wh- words), distinction fondamentale entre question sur le sujet et question sur l'objet, et maitrise des combinaisons avancees avec How."
+}

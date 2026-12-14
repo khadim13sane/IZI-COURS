@@ -1,0 +1,267 @@
+{
+  "id": "3eme-pc-03-forces",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "physique-chimie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "P3. Forces",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Modéliser une action mécanique par une force et donner ses quatre caractéristiques.",
+    "Représenter une force par un vecteur à une échelle donnée.",
+    "Énoncer et exploiter la condition d'équilibre d'un solide soumis à deux forces.",
+    "Identifier et caractériser les forces usuelles : poids, tension d'un fil, réaction du support et poussée d'Archimède."
+  ],
+  "prerequis": [
+    "Notion d'action mécanique (contact et distance)",
+    "Distinction entre masse et poids",
+    "Repérage dans l'espace et notions élémentaires sur les vecteurs"
+  ],
+  "sections": [
+    {
+      "titre": "1. Modéliser une action mécanique par une force",
+      "explication_complete": [
+        "En physique, une action mécanique exercée par un objet A sur un objet B est modélisée par une grandeur physique vectorielle appelée force. On la note généralement par une lettre surmontée d'une flèche, par exemple $\\vec{F}_{A/B}$.",
+        "Une force n'est pas directement visible, mais on observe ses effets sur le corps qui la subit : elle peut modifier son état de mouvement (mise en mouvement, modification de la vitesse, arrêt) ou provoquer sa déformation (élastique ou plastique).",
+        "Les actions mécaniques se classent en deux catégories principales : les actions de contact, où les deux objets se touchent (comme un joueur de football qui frappe un ballon sur un terrain à Dakar), et les actions à distance, où les objets ne sont pas en contact direct (comme l'attraction gravitationnelle ou magnétique)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre caractéristiques d'une force",
+          "contenu": "Une force $\\vec{F}$ est caractérisée par : \\n1. Son point d'application : l'endroit précis où la force s'exerce. \\n2. Sa droite d'action (ou ligne d'action) : la direction (horizontale, verticale, inclinée) suivant laquelle la force s'exerce. \\n3. Son sens : l'orientation de l'action (vers le haut, vers le bas, vers la gauche, vers la droite). \\n4. Son intensité (ou norme) : la grandeur de la force, mesurée en newtons ($\\text{N}$) à l'aide d'un dynamomètre."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Représentation graphique d'une force",
+          "contenu": "Pour représenter une force par un vecteur, on choisit une échelle adaptée (par exemple $1\\text{ cm}$ pour $10\\text{ N}$). Le vecteur a pour origine le point d'application, pour direction la droite d'action, pour sens celui de la force, et pour longueur la valeur de l'intensité divisée par l'échelle."
+        }
+      ],
+      "formules": [
+        "\\vec{F}",
+        "1\\text{ cm} \\leftrightarrow x\\text{ N}"
+      ]
+    },
+    {
+      "titre": "2. Exemples de forces usuelles",
+      "explication_complete": [
+        "Parmi les forces rencontrées au quotidien dans notre environnement, certaines jouent un rôle fondamental en mécanique. Le poids d'un corps, noté $\\vec{P}$, est l'action exercée par la Terre sur ce corps. C'est une action à distance, verticale, dirigée vers le centre de la Terre, dont le point d'application est le centre de gravité du corps et dont l'intensité est $P = m \\times g$ (avec $m$ la masse en $\\text{kg}$ et $g$ l'intensité de la pesanteur, environ $9{,}8\\text{ N/kg}$ au Sénégal).",
+        "La tension d'un fil ou d'un ressort, notée $\\vec{T}$, est une force de contact exercée par un fil tendu sur un objet accroché à son extrémité. Sa direction est celle du fil, son sens va de l'objet vers le point d'attache.",
+        "La réaction d'un support, notée $\\vec{R}$, est l'action exercée par une surface (comme une table ou le sol de la classe) sur un objet posé. Si le contact est sans frottement, la réaction est perpendiculaire au plan de contact."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul du poids d'un sac de riz",
+          "contenu": "Un sac de riz de la région de la Casamance a une masse $m = 50\\text{ kg}$. Sachant que l'intensité de la pesanteur est $g = 9{,}8\\text{ N/kg}$, calculons son poids $\\mathbf{P}$. \\n\\n**Résolution :** \\nOn applique la formule du poids : \\n$$P = m \\times g$$ \\n$$P = 50\\text{ kg} \\times 9{,}8\\text{ N/kg} = 490\\text{ N}$$ \\nLe poids de ce sac de riz est donc de $490\\text{ N}$.",
+          "conclusion": "Le poids dépend directement de la masse et du lieu (valeur de g)."
+        }
+      ],
+      "formules": [
+        "P = m \\times g"
+      ]
+    },
+    {
+      "titre": "3. Équilibre d’un solide soumis à deux forces",
+      "explication_complete": [
+        "Un solide est en équilibre lorsqu'il reste au repos ou poursuit un mouvement de translation rectiligne uniforme dans un référentiel galiléen. L'étude de l'équilibre des solides soumis à l'action de deux forces est un cas fondamental en physique.",
+        "Imaginons un casier de pêche suspendu à un fil vertical ou une bille immobile sur une table horizontale plane. Dans ces situations, le solide est soumis à deux forces distinctes.",
+        "L'expérience montre que pour qu'un tel solide soit en équilibre, les deux forces doivent nécessairement posséder certaines propriétés vectorielles très strictes."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Condition d'équilibre d'un solide soumis à deux forces",
+          "contenu": "Si un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ est en équilibre, alors ces deux forces ont : \\n1. La même droite d'action (opposées le long de la même ligne). \\n2. Des sens contraires. \\n3. La même intensité : $F_1 = F_2$. \\n\\nVectoriellement, cette condition s'écrit : \\n$$\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$$"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs fréquentes sur l'équilibre",
+          "contenu": "Ne pas confondre 'même droite d'action' et 'même point d'application'. Les deux forces agissent sur le même solide mais n'ont pas forcément le même point d'application."
+        }
+      ],
+      "formules": [
+        "\\vec{F}_1 + \\vec{F}_2 = \\vec{0}",
+        "F_1 = F_2"
+      ]
+    },
+    {
+      "titre": "4. Poussée d'Archimède",
+      "explication_complete": [
+        "La poussée d'Archimède, notée $\\vec{\\Pi}$ ou $\\vec{F}_{a}$, est une force verticale, dirigée vers le haut, exercée par un fluide (liquide ou gaz) sur un objet immergé en tout ou en partie.",
+        "Cette force trouve son origine dans la différence de pression exercée par le fluide entre la partie inférieure et la partie supérieure de l'objet immergé. C'est grâce à cette poussée que les pirogues traditionnelles flottent sur les fleuves Sénégal et Casamance, ou que les navires naviguent dans le port autonome de Dakar.",
+        "L'intensité de la poussée d'Archimède est égale au poids du volume de fluide déplacé par l'objet immergé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expression de la poussée d'Archimède",
+          "contenu": "L'intensité de la poussée d'Archimède est donnée par la relation : \\n$$\\Pi = \\rho_{\\text{fluide}} \\times V_{\\text{immerge}} \\times g$$ \\nOù : \\n- $\\rho_{\\text{fluide}}$ est la masse volumique du fluide (en $\\text{kg/m}^3$). \\n- $V_{\\text{immerge}}$ est le volume de la partie immergée du corps (en $\\text{m}^3$). \\n- $g$ est l'intensité de la pesanteur (en $\\text{N/kg}$)."
+        }
+      ],
+      "formules": [
+        "\\Pi = \\rho_{\\text{fluide}} \\cdot V_{\\text{immerge}} \\cdot g"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Caractérisation et représentation d'une force",
+      "enonce": "Un câble métallique soutient une lanterne suspendue dans une salle de classe à Saint-Louis. La tension exercée par le câble sur la lanterne vaut $T = 30\\text{ N}$. La direction est verticale et le sens est dirigé vers le haut. 1. Donner les quatre caractéristiques de cette force. 2. Représenter cette force en utilisant l'échelle $1\\text{ cm}$ pour $10\\text{ N}$.",
+      "corrige_etapes": [
+        "1. Identification des caractéristiques : Point d'application : point de contact entre le câble et la lanterne. Droite d'action : verticale. Sens : vers le haut. Intensité : $30\\text{ N}$.",
+        "2. Calcul de la longueur du vecteur : Avec l'échelle $1\\text{ cm} \\leftrightarrow 10\\text{ N}$, la longueur du vecteur représentant $30\\text{ N}$ est $L = \\frac{30}{10} = 3\\text{ cm}$.",
+        "3. Tracé : On trace un segment orienté vertical vers le haut de $3\\text{ cm}$ de long à partir du point d'attache."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma montrant un point d'accroche avec un vecteur vertical orienté vers le haut, longueur 3 cm."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Poids d'un objet et masse",
+      "enonce": "Sur un marché de Thiès, un vendeur utilise une balance pour peser un régime de bananes de masse $m = 12\\text{ kg}$. On prend $g = 9{,}8\\text{ N/kg}$. 1. Calculer l'intensité du poids de ce régime de bananes. 2. Quelles sont les caractéristiques de ce poids ?",
+      "corrige_etapes": [
+        "1. Calcul du poids : $P = m \\times g = 12 \\times 9{,}8 = 117{,}6\\text{ N}$.",
+        "2. Caractéristiques du poids : Point d'application : centre de gravité du régime. Droite d'action : verticale (passant par le centre de la Terre). Sens : vers le bas. Intensité : $117{,}6\\text{ N}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Équilibre d'une bille sur un plan",
+      "enonce": "Une bille en acier de masse $m = 200\\text{ g}$ est posée sur une table horizontale parfaitement lisse. Elle est immobile. On prend $g = 10\\text{ N/kg}$. 1. Identifier les forces qui s'exercent sur la bille. 2. Écrire la condition d'équilibre de la bille. 3. Calculer l'intensité de chacune de ces forces.",
+      "corrige_etapes": [
+        "1. Les forces s'exerçant sur la bille sont : son poids $\\vec{P}$ et la réaction de la table $\\vec{R}$.",
+        "2. La bille étant en équilibre sous l'action de deux forces, on a : $\\vec{P} + \\vec{R} = \\vec{0}$, ce qui implique $P = R$ et des directions opposées sur la même verticale.",
+        "3. Calcul du poids : $P = m \\times g = 0{,}2\\text{ kg} \\times 10\\text{ N/kg} = 2\\text{ N}$. Par conséquent, $R = P = 2\\text{ N}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Bille posée sur une table plane avec un vecteur poids vers le bas et un vecteur réaction vers le haut."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Flottaison d'un corps et poussée d'Archimède",
+      "enonce": "Un morceau de bois cubique de volume $V = 0{,}002\\text{ m}^3$ flotte sur l'eau douce d'un bassin. La masse volumique de l'eau est $\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$ et $g = 10\\text{ N/kg}$. Le cube est entièrement immergé par une force extérieure ou flotte partiellement en équilibre. Supposons ici que le volume immergé est $V_{\\text{immerge}} = 0{,}0015\\text{ m}^3$. 1. Calculer l'intensité de la poussée d'Archimède s'exerçant sur ce bloc de bois. 2. Sachant que le bloc est en équilibre, quelle est la valeur de son poids ?",
+      "corrige_etapes": [
+        "1. Application de la formule de la poussée d'Archimède : $\\Pi = \\rho_{\\text{eau}} \\times V_{\\text{immerge}} \\times g$.",
+        "A.N. : $\\Pi = 1000 \\times 0{,}0015 \\times 10 = 15\\text{ N}$.",
+        "2. Le bloc de bois flotte en équilibre sous l'action de deux forces verticales : son poids $\\vec{P}$ vers le bas et la poussée d'Archimède $\\vec{\\Pi}$ vers le haut. Donc $\\vec{P} + \\vec{\\Pi} = \\vec{0}$, soit $P = \\Pi = 15\\text{ N}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cube partiellement immergé dans un liquide avec vecteur poids vers le bas et poussée d'Archimède vers le haut."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui caractérise une action mécanique ?",
+      "options": [
+        "Une vitesse constante",
+        "Une force modélisant cette action",
+        "Une masse en mouvement",
+        "Une température élevée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une action mécanique est modélisée par une grandeur vectorielle appelée force."
+    },
+    {
+      "question": "Combien de caractéristiques possède une force ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une force possède 4 caractéristiques : point d'application, droite d'action, sens et intensité."
+    },
+    {
+      "question": "Quelle est l'unité légale de l'intensité d'une force dans le système international ?",
+      "options": [
+        "Le kilogramme (kg)",
+        "Le joule (J)",
+        "Le newton (N)",
+        "Le mètre par seconde (m/s)"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'intensité d'une force se mesure en newtons (N)."
+    },
+    {
+      "question": "Quelle est la relation correcte entre le poids P et la masse m ?",
+      "options": [
+        "P = m + g",
+        "P = m / g",
+        "P = g / m",
+        "P = m * g"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le poids est égal au produit de la masse par l'intensité de la pesanteur : P = m * g."
+    },
+    {
+      "question": "Quelle est la condition d'équilibre d'un solide soumis à deux forces F1 et F2 ?",
+      "options": [
+        "F1 + F2 = 0 (en vecteur)",
+        "F1 = 2 * F2",
+        "F1 et F2 ont le même sens",
+        "F1 - F2 = 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "La somme vectorielle des deux forces doit être nulle : F1 + F2 = 0."
+    },
+    {
+      "question": "Vers où est dirigée la poussée d'Archimède exercée par un fluide sur un objet immergé ?",
+      "options": [
+        "Vers le bas",
+        "Horizontalement vers la droite",
+        "Vers le haut",
+        "Dans le sens du courant"
+      ],
+      "correctIndex": 2,
+      "explanation": "La poussée d'Archimède est toujours une force verticale dirigée vers le haut."
+    }
+  ],
+  "fiche_memo": [
+    "Une action mécanique est modélisée par une force notée par un vecteur.",
+    "Les 4 caractéristiques d'une force sont : point d'application, droite d'action, sens et intensité.",
+    "L'unité d'une force est le newton (N), mesurée avec un dynamomètre.",
+    "Le poids d'un corps se calcule par la formule P = m * g.",
+    "Condition d'équilibre à deux forces : même droite d'action, sens contraires, même intensité (vect(F1) + vect(F2) = vect(0)).",
+    "La poussée d'Archimède est verticale, dirigée vers le haut, et son intensité dépend du volume de fluide déplacé."
+  ],
+  "lexique": [
+    {
+      "terme": "Force",
+      "definition": "Grandeur physique vectorielle modélisant une action mécanique capable de modifier le mouvement d'un corps ou de le déformer."
+    },
+    {
+      "terme": "Dynamomètre",
+      "definition": "Instrument de mesure servant à déterminer l'intensité d'une force, exprimée en newtons."
+    },
+    {
+      "terme": "Poids",
+      "definition": "Force d'attraction gravitationnelle exercée par la Terre sur tout corps situé à proximité de sa surface."
+    },
+    {
+      "terme": "Centre de gravité",
+      "definition": "Point d'application du poids d'un corps."
+    },
+    {
+      "terme": "Équilibre",
+      "definition": "État d'un solide au repos ou en mouvement rectiligne uniforme dans un référentiel donné."
+    },
+    {
+      "terme": "Poussée d'Archimède",
+      "definition": "Force verticale exercée par un fluide sur un corps immergé, dirigée de bas en haut."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Physique — Mécanique",
+  "resume_court": "Étude des actions mécaniques modélisées par des forces, leurs caractéristiques, les exemples usuels (poids, tension, réaction, poussée d'Archimède) et la condition d'équilibre d'un solide soumis à deux forces."
+}

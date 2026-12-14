@@ -1,0 +1,239 @@
+{
+  "id": "3eme-hist-09-dossier-resistance-locale",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Réalisation de dossiers sur la résistance locale par les élèves (activité de consolidation)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Collecter et croiser des sources écrites, iconographiques et orales sur la résistance locale",
+    "Structurer un dossier historique clair incluant contexte, biographie, faits, formes de lutte et mémoire",
+    "Restituer les résultats à l’oral ou par écrit avec rigueur méthodologique et esprit critique"
+  ],
+  "prerequis": [
+    "Connaissance des grandes figures de la résistance en Afrique de l'Ouest (Lat Dior, Alboury Ndiaye, Samori Touré)",
+    "Notions de base sur la distinction entre sources primaires et secondaires"
+  ],
+  "sections": [
+    {
+      "titre": "1. Choisir un sujet et collecter des sources variées",
+      "explication_complete": [
+        "La réalisation d'un dossier historique commence par une étape cruciale : la délimitation du sujet et le choix pertinent des sources d'information. Pour étudier une résistance locale au Sénégal, l'élève doit d'abord identifier un acteur, un événement ou un lieu marquant de la lutte contre la pénétration coloniale dans sa région (par exemple, la bataille de Ngolngol ou le rôle de Lat Dior dans le Cayor).",
+        "Cette phase implique une recherche documentaire diversifiée. L'historien en herbe ne doit pas se limiter aux seuls manuels scolaires. Il doit mobiliser trois grands types de sources : les sources écrites (archives coloniales, articles, récits de voyageurs), les sources iconographiques (photographies d'époque, cartes, gravures) et les sources orales (récits de traditions, témoignages recueillis auprès des détenteurs de la mémoire locale comme les griots ou les anciens)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La démarche de collecte des sources",
+          "contenu": "1. Formuler une question de départ claire. 2. Identifier les lieux de recherche (centres de documentation, archives régionales, entretiens oraux). 3. Classer chaque document collecté selon sa nature (écrit, oral, iconographique) dans un carnet de recherche.",
+          "conclusion": "Un dossier solide repose sur la diversité et la complémentarité des sources."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La prudence face aux traditions orales",
+          "contenu": "Les sources orales sont indispensables pour l'histoire des résistances africaines, mais elles peuvent comporter des exagérations laudatives ou des déformations chronologiques. Il est donc impératif de les croiser systématiquement avec d'autres types de documents.",
+          "conclusion": "Le croisement des sources est la garantie de l'objectivité historique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Critiquer les sources pour faire œuvre d’historien",
+      "explication_complete": [
+        "Posséder des documents ne suffit pas ; il faut les soumettre à la critique historique. La critique externe consiste à authentifier le document : qui en est l'auteur ? À quelle date a-t-il été rédigé ou produit ? Quel est son contexte immédiat de production ?",
+        "La critique interne, quant à elle, analyse le contenu du document. Il s'agit de comprendre le message, de déceler les éventuels partis pris ou biais (notamment le regard colonial des administrateurs français qui qualifiaient souvent les résistants de 'rebelles' ou de 'brigands') et d'évaluer la fiabilité des informations transmises."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Règles de la critique historique",
+          "contenu": "Tout document historique est un produit de son temps. L'élève doit toujours se demander : qui parle ? à qui ? dans quel but ? et avec quels intérêts ?",
+          "conclusion": "L'esprit critique protège l'historien contre la naïveté documentaire."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse critique d'un rapport colonial",
+          "contenu": "Enoncé : Un administrateur colonial écrit en 1886 que Lat Dior est un chef tyrannique ruinant l'économie du Cayor. Corrigé : Ce texte est une source écrite officielle. Sa critique interne montre un biais manifeste : l'administrateur cherche à justifier la politique de conquête et la déchéance du Damel auprès de sa hiérarchie métropolitaine.",
+          "conclusion": "Ne jamais prendre un jugement colonial pour une vérité absolue."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Présenter et soutenir son dossier",
+      "explication_complete": [
+        "La dernière étape de ce travail de consolidation consiste à structurer et à restituer le dossier. La structure classique comprend une introduction (présentation du sujet, problématique et annonce du plan), un développement en deux ou trois parties équilibrées (contexte, faits et formes de lutte, bilan et mémoire), et une conclusion (synthèse et ouverture).",
+        "Que la restitution soit écrite ou orale, la clarté, la précision du vocabulaire historique et la rigueur dans la citation des sources sont exigées. Lors d'une soutenance orale, l'élève doit faire preuve d'aisance, structurer son propos sans lire intégralement ses notes et montrer sa capacité à répondre aux questions de l'auditoire."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structure type du dossier de résistance",
+          "contenu": "Partie I : Le cadre historique et les causes de la résistance. Partie II : Le déroulement des combats et les stratégies des résistants. Partie III : La mémoire et la postérité de la figure ou de l'événement étudié.",
+          "conclusion": "Une bonne structuration facilite la compréhension et démontre la maîtrise du sujet."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification et classification des sources",
+      "enonce": "Vous disposez de trois documents pour étudier la bataille de Dekheulé : un chant de louange interprété par un griot, une carte d'état-major française de 1886, et un décret du Gouverneur général. Classez ces documents et indiquez pour chacun leur nature.",
+      "corrige_etapes": [
+        "Étape 1 : Analyser le chant de louange du griot -> Source orale, primaire.",
+        "Étape 2 : Analyser la carte d'état-major française -> Source iconographique/cartographique, contemporaine des faits.",
+        "Étape 3 : Analyser le décret du Gouverneur général -> Source écrite officielle, administrative."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "La critique d'un document colonial",
+      "enonce": "Dans un rapport de tournée, un officier colonial écrit en 1890 : 'Les populations fuient le village pour suivre ce fanatique de Mamadou Lamine'. Expliquez pourquoi ce document doit être pris avec précaution par l'historien.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier l'auteur (un officier colonial) et la date (1890).",
+        "Étape 2 : Repérer les termes péjoratifs ou orientés comme 'fanatique' qui traduisent le point de vue colonial.",
+        "Étape 3 : Conclure sur la nécessité de croiser ce point de vue avec des sources locales ou orales pour rétablir la vérité sur les motivations du marabout."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Méthodologie de rédaction d'une introduction de dossier",
+      "enonce": "Rédigez l'introduction d'un dossier portant sur le thème : 'Lat Dior et la résistance au chemin de fer Dakar-Saint-Louis'. Votre introduction doit comporter l'entrée en matière, la définition du sujet, la problématique et l'annonce du plan.",
+      "corrige_etapes": [
+        "Étape 1 : Entrée en matière sur la pénétration coloniale au Sénégal au XIXe siècle.",
+        "Étape 2 : Définition du sujet en centrant sur Lat Dior et le projet ferroviaire perçu comme une menace pour la souveraineté du Cayor.",
+        "Étape 3 : Formulation de la problématique : En quoi la construction du chemin de fer fut-elle le catalyseur de l'affrontement final entre Lat Dior et la colonisation française ?",
+        "Étape 4 : Annonce du plan (1. Les enjeux économiques et politiques du rail, 2. Les formes de l'opposition armée et diplomatique, 3. La portée historique de cette résistance)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Préparation d'un entretien oral",
+      "enonce": "Vous devez interviewer un sage de votre quartier sur un héros local de la résistance. Rédigez trois questions pertinentes et respectueuses à lui poser.",
+      "corrige_etapes": [
+        "Étape 1 : Saluer et introduire poliment l'objet de la visite historique.",
+        "Étape 2 : Formuler une question sur l'origine familiale ou l'enfance du résistant.",
+        "Étape 3 : Formuler une question sur les récits transmis de génération en génération concernant ses hauts faits.",
+        "Étape 4 : Formuler une question sur la manière dont ce personnage est commémoré aujourd'hui dans la localité."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le premier réflexe de l'historien face à une source écrite ?",
+      "options": [
+        "La recopier intégralement",
+        "La critiquer pour en vérifier l'authenticité et le contexte",
+        "L'accepter comme une vérité absolue",
+        "La jeter si elle est trop ancienne"
+      ],
+      "correctIndex": 1,
+      "explanation": "La critique historique est indispensable pour évaluer la fiabilité et les biais potentiels d'un document."
+    },
+    {
+      "question": "Qu'appelle-t-on une source orale ?",
+      "options": [
+        "Un livre d'histoire imprimé",
+        "Une photographie d'archives",
+        "Un récit ou un témoignage transmis de vive voix",
+        "Un texte officiel d'un administrateur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les sources orales comprennent les témoignages, récits et traditions transmis oralement par les détenteurs de la mémoire."
+    },
+    {
+      "question": "Quel est le principal défaut des rapports coloniaux lorsqu'ils décrivent les résistants ?",
+      "options": [
+        "Ils sont écrits en langue locale",
+        "Ils sont systématiquement neutres et objectifs",
+        "Ils comportent souvent des jugements de valeur péjoratifs sur les résistants",
+        "Ils ne contiennent aucune date"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les administrateurs coloniaux qualifiaient souvent les résistants de rebelles ou de pillards pour légitimer la conquête."
+    },
+    {
+      "question": "Que doit contenir l'introduction d'un dossier historique ?",
+      "options": [
+        "Uniquement les sources bibliographiques",
+        "L'entrée en matière, la définition du sujet, la problématique et l'annonce du plan",
+        "La conclusion détaillée des recherches",
+        "Des listes d'exercices"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction obéit à des règles strictes de présentation du sujet, du problème posé et de la structure adoptée."
+    },
+    {
+      "question": "Quel type de source représente une photographie d'époque d'un chef résistant ?",
+      "options": [
+        "Une source écrite",
+        "Une source orale",
+        "Une source iconographique",
+        "Une source secondaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une photographie, une gravure ou une carte constituent des sources iconographiques."
+    },
+    {
+      "question": "Pourquoi est-il indispensable de croiser les sources ?",
+      "options": [
+        "Pour alourdir le dossier",
+        "Pour éviter les erreurs et dépasser les biais de chaque document isolé",
+        "Parce que l'administration l'exige",
+        "Pour compliquer la tâche de l'élève"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le croisement des sources garantit la rigueur scientifique en confrontant plusieurs points de vue sur le même événement."
+    }
+  ],
+  "fiche_memo": [
+    "Le dossier historique exige la collecte de sources variées : écrites, orales et iconographiques.",
+    "La critique externe authentifie le document (auteur, date, nature), tandis que la critique interne analyse son contenu et ses biais.",
+    "Les sources coloniales doivent être lues avec esprit critique en raison de leur subjectivité politique.",
+    "La structure d'un dossier comprend une introduction (problématique et plan), un développement argumenté et une conclusion.",
+    "Le croisement des sources orales et écrites est la clé de voûte de la rigueur méthodologique en histoire.",
+    "La restitution, qu'elle soit orale ou écrite, doit faire preuve de clarté, de concision et de respect des faits historiques."
+  ],
+  "lexique": [
+    {
+      "terme": "Source historique",
+      "definition": "Tout document, vestige ou témoignage permettant de reconstituer et d'étudier le passé."
+    },
+    {
+      "terme": "Critique historique",
+      "definition": "Ensemble de méthodes permettant d'analyser l'authenticité, la fiabilité et le sens d'un document historique."
+    },
+    {
+      "terme": "Source iconographique",
+      "definition": "Document visuel tel qu'une peinture, une photographie, une gravure ou une carte."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question centrale autour de laquelle s'organise la réflexion et la démonstration dans un travail historique."
+    },
+    {
+      "terme": "Tradition orale",
+      "definition": "Ensemble des récits, mythes, chants et faits historiques transmis de bouche à oreille d'une génération à une autre."
+    },
+    {
+      "terme": "Biais documentaire",
+      "definition": "Orientation ou déformation d'un fait historique due au point de vue subjectif ou aux intérêts de l'auteur du document."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Chapitre méthodologique consacré à la réalisation de dossiers sur la résistance locale à travers la collecte, la critique et le croisement des sources historiques."
+}

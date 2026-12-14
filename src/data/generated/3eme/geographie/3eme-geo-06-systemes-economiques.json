@@ -1,0 +1,214 @@
+{
+  "id": "3eme-geo-06-systemes-economiques",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Les systèmes économiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Definir un systeme economique et ses trois grandes questions fondamentales.",
+    "Comparer les fondements du systeme capitaliste et du systeme socialiste.",
+    "Comprendre les caracteristiques et les enjeux des economies mixtes dans le contexte contemporain."
+  ],
+  "prerequis": [
+    "Notions de production, de consommation et d'echanges marchands.",
+    "Connaissance generale de l'organisation de l'Etat et du secteur prive au Senegal."
+  ],
+  "sections": [
+    {
+      "titre": "1. Le systeme capitaliste ou economie de marche",
+      "explication_complete": [
+        "Le systeme capitaliste, egalement appele economie de marche ou liberalisme economique, repose sur la propriete privee des moyens de production et sur la liberte d'entreprise. Dans ce systeme, l'allocation des ressources et la determination des prix resultent fondamentalement de la confrontation entre l'offre et la demande sur le marche.",
+        "La motivation principale des agents economiques prives est la recherche du profit individuel. C'est la main invisible du marche, concept theorise par Adam Smith, qui est censee reguler l'activite economique de maniere optimale sans intervention excessive de l'Etat. La concurrence joue ici un role central en stimulant l'innovation et en incitant a la baisse des prix.",
+        "Cependant, le systeme capitaliste montre des limites structurelles, notamment les inegalites sociales accrues, les cycles economiques recurrents et les defaillances du marche en matiere de biens publics ou d'externalites environnementales negatives."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les piliers du capitalisme",
+          "contenu": "Le capitalisme repose sur trois piliers indissociables : la propriete privee des moyens de production, la liberte d'entreprendre et le liberte des echanges regie par la loi de l'offre et de la demande."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Cas d'application au Senegal",
+          "contenu": "L'ouverture des marches au Senegal, avec la presence d'entreprises privees nationales et multinationales dans les secteurs des telecommunications (Orange, Expresso, Free) et de la grande distribution, illustre la dynamique de la libre concurrence propre au systeme de marche."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Le systeme socialiste ou economie planifiee",
+      "explication_complete": [
+        "A l'oppose du capitalisme, le systeme socialiste ou economie planifiee repose sur la propriete collective ou publique des moyens de production. L'Etat detient et controle l'ensemble des industries, des terres et des infrastructures de transport.",
+        "Dans cette organisation, il n'y a pas de place pour le marche concurrentiel au sens capitaliste. C'est une instance centrale de planfication qui determine de maniere imperative ce qui doit etre produit, en quelles quantites, selon quelles methodes et a quels prix. L'objectif affiche est la justice sociale, l'egalite entre les citoyens et l'eradication de l'exploitation de l'homme par l'homme.",
+        "Historiquement incarne par l'URSS et les pays du bloc de l'Est, ce systeme a connu de graves dysfonctionnements : penuries chroniques de biens de consommation, manque d'incitation a l'innovation, bureaucratisation excessive et lourdeurs de gestion."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le role de la Planification Imperative",
+          "contenu": "Dans l'economie planifiee, le plan remplace le marche. Les prix et les volumes de production sont fixes par decret de l'Etat pour une periode determinee (ex: plans quinquennaux)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion frequente",
+          "contenu": "Ne pas confondre socialisme democratique (courant politique) et economie planifiee integrale (modele economique et historique strict)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La realite contemporaine : l'economie mixte",
+      "explication_complete": [
+        "Aujourd'hui, la quasi-totalite des nations de la planete, y compris le Senegal, ont adopte un systeme hybride appele economie mixte. Ce systeme combine la liberte d'entreprise et le dynamisme du marche prive avec une intervention regulatrice et sociale de l'Etat.",
+        "L'Etat intervient pour corriger les defaillances du marche, assurer la redistribution des richesses a travers l'impot et les prestations sociales, produire des biens publics (education, sante, infrastructures de base) et reglementer les activites economiques pour proteger les consommateurs et l'environnement.",
+        "Dans les pays en developpement comme le Senegal, l'Etat joue egalement un role strategique d'impulsion a travers des plans de developpement (comme le Plan Senegal Emergent) pour attirer les investissements et developper les infrastructures structurantes."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une economie mixte",
+          "contenu": "Pour analyser une economie mixte, il faut identifier : 1) Le secteur prive (entreprises, marche, concurrence) ; 2) Le secteur public (entreprises nationales, services publics) ; 3) Le cadre reglementaire et fiscal de l'Etat."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification des systemes economiques",
+      "enonce": "Associez chaque caracteristique suivante au systeme economique correspondant (Capitaliste ou Socialiste) : a) Propriete privee des usines ; b) Fixation autoritaire des prix par l'Etat ; c) Recherche du profit individuel ; d) Planification imperative de la production.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser la caracteristique a) -> La propriete privee est le fondement du systeme capitaliste.",
+        "Etape 2 : Analyser la caracteristique b) -> La fixation autoritaire des prix releve de l'economie planifiee (socialiste).",
+        "Etape 3 : Analyser la caracteristique c) -> La recherche du profit individuel motive les acteurs du capitalisme.",
+        "Etape 4 : Analyser la caracteristique d) -> La planification imperative est l'outil central du systeme socialiste."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Les trois questions fondamentales de l'economie",
+      "enonce": "Tout systeme economique doit repondre a trois questions de base : Quoi produire ? Comment produire ? Pour qui produire ? Expliquez comment une economie de marche repond a ces questions par rapport a une economie planifiee, en prenant l'exemple de la filiere agricole au Senegal.",
+      "corrige_etapes": [
+        "Etape 1 : Definir les trois questions fondamentales face a la rarete des ressources.",
+        "Etape 2 : Dans l'economie de marche (cas de la production d'arachide par des agriculteurs prives au Senegal), 'quoi produire' est dicte par les cours mondiaux et la demande ; 'comment produire' depend de la rentabilite et de la technologie choisie par le producteur ; 'pour qui produire' s'adresse a ceux qui ont le pouvoir d'achat sur le marche.",
+        "Etape 3 : Dans l'economie planifiee, c'est l'Etat qui decide par avance des quotas de production, des techniques imposees et de la repartition centralisee des denrees."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : Le role de l'Etat dans l'economie mixte senegalaise",
+      "enonce": "Dans le cadre de l'economie mixte du Senegal, l'Etat intervient a la fois comme regulateur et comme promoteur du developpement. Redigez un texte argumente illustrant cette double casquette a travers des exemples concrets (ex : fixation du prix de l'eau et de l'electricite, grands travaux d'infrastructures).",
+      "corrige_etapes": [
+        "Etape 1 : Introduire le concept d'economie mixte au Senegal combinant secteur prive et intervention publique.",
+        "Etape 2 : Developper le role de regulateur de l'Etat (protection du pouvoir d'achat, regulation des tarifs de l'eau et de l'electricite via la CRSE ou les subventions).",
+        "Etape 3 : Developper le role de promoteur (investissements dans les autoroutes, le TER, le pole urbain de Diamniadio pour stimuler l'economie).",
+        "Etape 4 : Conclure sur la necessite d'un equilibre dynamique entre marche et action publique."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le principe fondamental du systeme capitaliste ?",
+      "options": [
+        "La propriete collective des moyens de production",
+        "La propriete privee et la liberte d'entreprise",
+        "La fixation de tous les prix par l'Etat",
+        "L'absence totale de monnaie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le capitalisme repose sur la propriete privee des moyens de production et la liberte d'entreprendre."
+    },
+    {
+      "question": "Qui a theorise la 'main invisible' regulatrice du marche ?",
+      "options": [
+        "Karl Marx",
+        "John Maynard Keynes",
+        "Adam Smith",
+        "David Ricardo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adam Smith est le celebre economiste liberal qui a introduit le concept de la main invisible."
+    },
+    {
+      "question": "Qu'est-ce qu'une economie mixte ?",
+      "options": [
+        "Une economie strictement agricole",
+        "Une economie sans echanges internationaux",
+        "Une economie combinant secteur prive (marche) et intervention de l'Etat",
+        "Une economie basee uniquement sur le troc"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'economie mixte associe le dynamisme du marche prive et la regulation publique de l'Etat."
+    },
+    {
+      "question": "Quelle est la principale limite historique du systeme planifie integral ?",
+      "options": [
+        "La surabondance permanente de produits de luxe",
+        "Les penuries chroniques et le manque d'incitation a l'innovation",
+        "La concurrence excessive entre entreprises privees",
+        "La fluctuation constante des cours boursiers"
+      ],
+      "correctIndex": 1,
+      "explanation": "La planification imperative a engendre des lourdeurs bureaucratiques et des penuries de biens de consommation."
+    },
+    {
+      "question": "Dans quel type de systeme economique s'inscrit le Senegal contemporain ?",
+      "options": [
+        "Une economie planifiee integrale",
+        "Une economie de marche totalement deregulee",
+        "Une economie mixte",
+        "Une economie de subsistance pure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Senegal pratique une economie mixte ou coexistent initiatives privees et politiques publiques de developpement."
+    }
+  ],
+  "fiche_memo": [
+    "Systeme economique : ensemble des regles et institutions organisant la production et la repartition des richesses.",
+    "Capitalisme : propriete privee, liberte d'entreprise, loi de l'offre et de la demande, recherche du profit.",
+    "Socialisme / Economie planifiee : propriete collective, planification imperative par l'Etat, absence de marche concurrentiel.",
+    "Economie mixte : systeme hybride combinant marche et intervention publique regulatrice.",
+    "Les 3 questions economiques : Quoi produire ? Comment produire ? Pour qui produire ?",
+    "Role de l'Etat dans l'economie mixte : regulation, production de biens publics et redistribution sociale."
+  ],
+  "lexique": [
+    {
+      "terme": "Capitalisme",
+      "definition": "Systeme economique fonde sur la propriete privee des moyens de production et la liberte du marche."
+    },
+    {
+      "terme": "Economie planifiee",
+      "definition": "Systeme ou l'Etat detient les moyens de production et decide centralement de l'activite economique."
+    },
+    {
+      "terme": "Economie mixte",
+      "definition": "Systeme economique associant le secteur prive concurrentiel et l'intervention corrective de l'Etat."
+    },
+    {
+      "terme": "Marche",
+      "definition": "Lieu reel ou figurent l'offre et la demande se rencontrent pour fixer les prix et les quantites."
+    },
+    {
+      "terme": "Planification",
+      "definition": "Action de prevoir et d'organiser de maniere centrale l'activite economique d'un pays."
+    },
+    {
+      "terme": "Bien public",
+      "definition": "Bien ou service accessible a tous dont la gestion releve generalement de l'action de l'Etat."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude comparative des systemes economiques contemporains : du capitalisme de marche a l'economie planifiee, en passant par la realite de l'economie mixte."
+}

@@ -1,0 +1,252 @@
+{
+  "id": "3eme-ang-03-future-tenses",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Le futur (The Future Tenses)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer will (decision spontanee, prediction), be going to (intention, indice) et Present Continuous (rendez-vous fixe)",
+    "Utiliser la regle des subordonnees de temps (when, as soon as, before + Present Simple)",
+    "Decouvrir le Future Continuous et le Future Perfect"
+  ],
+  "prerequis": [
+    "Maitrise du Present Simple et du Present Continuous",
+    "Connaissance des auxiliaires modaux de base",
+    "Notions de base sur la chronologie et le temps"
+  ],
+  "sections": [
+    {
+      "titre": "1. Will, Be going to et Present Continuous",
+      "explication_complete": [
+        "L'expression du futur en anglais ne se limite pas a un seul temps verbal. Contrairement au francais qui possede un futur simple synthetique (ex. : j'irai), l'anglais utilise plusieurs structures aux nuances aspectuelles et modales tres marquees.",
+        "Le choix entre will, be going to et le present continuous depend entierement du degre de preparation de l'action, de l'origine de la decision et du contexte de enonciation. Pour un eleve de classe de troisieme preparant le BFEM, la maitrise de cette triade est fondamentale afin d'eviter les calques fautifs du francais."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois visages du futur proche et lointain",
+          "contenu": "1. BE GOING TO + BV : exprime une intention mûrie a l'avance ou une prediction fondee sur un indice present observable. 2. PRESENT CONTINUOUS (BE + V-ing) : exprime un arrangement, un rendez-vous fixe ou un plan personnel deja planifie avec une date ou un lieu. 3. WILL + BV : exprime une decision spontanee prise au moment meme de la parole, une prediction subjective sans preuve concrete, ou une promesse/menace."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustration des nuances au Senegal",
+          "contenu": "Regardez le ciel sombre a Dakar : 'Look at these dark clouds! It is going to rain.' (Indice present). Decision prise a l'instant : 'The phone is ringing. I will answer it.' (Decision spontanee). Evenement deja arrange : 'We are traveling to Touba next Friday.' (Rendez-vous fixe)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piege classique a eviter",
+          "contenu": "Ne confondez pas une simple envie lointaine (will) et un projet clairement acte dans un agenda (Present Continuous). De plus, on n'utilise jamais 'will' dans les subordonnees de temps."
+        }
+      ],
+      "formules": [
+        "Sujet + am/is/are + going to + Base Verbale",
+        "Sujet + am/is/are + V-ing (exprime le futur planifie)",
+        "Sujet + will + Base Verbale"
+      ]
+    },
+    {
+      "titre": "2. Les subordonnées de temps au futur",
+      "explication_complete": [
+        "En anglais, lorsqu'on formule une phrase complexe comportant une proposition principale au futur et une proposition subordonnee de temps introduite par un subordonnant temporel, une regle syntaxique stricte s'applique.",
+        "Les conjonctions et locutions telles que when (quand), as soon as (des que), before (avant que), after (apres que), until / till (jusqu'a ce que) ou if (si) ne tolerent jamais l'emploi de will ou de shall directement apres elles. C'est le Present Simple qui se substitue au futur dans cette subordonnee."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Concordance des temps dans le futur",
+          "contenu": "Proposition Principale (au futur: will / be going to) + Conjonction de temps (when, as soon as, before, after, until) + Proposition Subordonnee (au PRESENT SIMPLE, jamais au futur)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment traduire une phrase a double temps",
+          "contenu": "1. Identifier la partie de la phrase qui contient l'action principale. 2. Identifier le connecteur temporel. 3. Appliquer le Present Simple immediatement apres le connecteur, meme si le sens francais utilise un futur ('Quand tu arriveras...')."
+        }
+      ],
+      "formules": [
+        "Main Clause (Future) + Conjunction (when, as soon as, before) + Subordinate Clause (Present Simple)"
+      ]
+    },
+    {
+      "titre": "3. Future Continuous et Future Perfect",
+      "explication_complete": [
+        "Pour aller plus loin dans la maitrise de la temporalite, le programme de troisieme introduit deux formes aspectuelles avancees : le Future Continuous et le Future Perfect.",
+        "Le Future Continuous (will be + V-ing) permet de se projeter a un moment precis du futur pour observer une action en train de se derouler. Le Future Perfect (will have + participe passe) fait le bilan d'une action qui sera achevee avant un moment donne du futur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structures et usages avances",
+          "contenu": "Future Continuous (will be + V-ing) : Action en cours a un moment precis du futur. Future Perfect (will have + participe passe) : Action accomplie et terminee avant une echeance future."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemples contextuels",
+          "contenu": "Tomorrow at 10 AM, I will be teaching English at school. (Future Continuous). By the end of this school year, we will have finished the whole English syllabus. (Future Perfect)."
+        }
+      ],
+      "formules": [
+        "Sujet + will be + V-ing",
+        "Sujet + will have + Participe Passe (V-ed / V3)"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choix du futur approprie",
+      "enonce": "Complete les phrases suivantes avec la forme correcte : 'will', 'is/are going to' ou le 'Present Continuous'. 1. Look at the dark clouds over the Atlantic Ocean! It ..... rain. 2. I have already bought my bus ticket to Saint-Louis. I ..... travel on Saturday. 3. Wait a minute, I ..... help you carry your heavy basket of mangoes.",
+      "corrige_etapes": [
+        "1. 'is going to' : il y a un indice visuel immediat (dark clouds over the Atlantic Ocean).",
+        "2. 'am traveling' (Present Continuous) : le billet de car est deja achete, c'est un arrangement fixe.",
+        "3. 'will' : c'est une decision spontanee prise au moment de la parole pour aider."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les subordonnees de temps",
+      "enonce": "Mets le verbe entre parentheses au temps qui convient. 1. When the teacher (to enter) ..... the classroom, the pupils will stand up. 2. As soon as Fatou (to pass) ..... her BFEM exam, her parents will buy her a new smartphone. 3. We will wait here until the rain (to stop) ......",
+      "corrige_etapes": [
+        "Rappel de la regle : pas de will apres les subordonnants de temps (when, as soon as, until).",
+        "1. enters (Present Simple a la 3e personne du singulier).",
+        "2. passes (Present Simple).",
+        "3. stops (Present Simple)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Dialogue contextuel a Dakar",
+      "enonce": "Transforme les phrases en choisissant la nuance la plus precise entre intention, prediction et rendez-vous fixe. Contexte : Fatou et Moussa preparent la fete de la Tabaski a Dakar.",
+      "corrige_etapes": [
+        "Analyse de chaque situation donnee dans le contexte culturel senegalais.",
+        "Application de la structure adequate (be going to pour le projet mûri, Present Continuous pour le rendez-vous chez le tailleur, will pour l'offre spontanee)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Preparation type BFEM - Grammaire et Conjugaison",
+      "enonce": "Exerce-toi sur cet extrait d'epreuve d'anglais : Reecris les phrases en conjuguant le verbe entre parentheses au temps du futur approprie. 1. Next year, my brother (to study) ..... medicine at Cheikh Anta Diop University. 2. By 2030, Senegal (to produce) ..... natural gas and oil in large quantities. 3. I promise I (not to be) ..... late for the English test.",
+      "corrige_etapes": [
+        "1. is going to study ou will study (selon qu'il s'agit d'un projet mûri ou d'une perspective generale).",
+        "2. will have produced (Future Perfect car indique par 'By 2030', une echeance).",
+        "3. will not be (promesse formelle exprimee avec will)."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel temps utilise-t-on pour exprimer une decision prise spontanement au moment de parler ?",
+      "options": [
+        "Present Simple",
+        "Will + Base Verbale",
+        "Be going to",
+        "Past Simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Will est reserve aux decisions spontanees, aux promesses et aux predictions non fondees sur des indices immediats."
+    },
+    {
+      "question": "Quelle phrase illustre correctement l'utilisation de 'be going to' ?",
+      "options": [
+        "I think it will rain tomorrow.",
+        "Look at those heavy clouds, it is going to rain.",
+        "I rain tomorrow.",
+        "I am raining now."
+      ],
+      "correctIndex": 1,
+      "explanation": "Be going to s'utilise ici car la prediction repose sur un indice visible et present (les nuages lourds)."
+    },
+    {
+      "question": "Quel temps doit-on employer apres 'when' ou 'as soon as' dans une subordonnee de temps exprimee au futur ?",
+      "options": [
+        "Future simple (will)",
+        "Present Simple",
+        "Past Continuous",
+        "Present Perfect"
+      ],
+      "correctIndex": 1,
+      "explanation": "La regle syntaxique impose le Present Simple dans la subordonnee temporelle introduite par when, as soon as, before, etc."
+    },
+    {
+      "question": "Comment traduit-on 'Nous irons a l'ecole des que la cloche sonnera' ?",
+      "options": [
+        "We will go to school as soon as the bell will ring.",
+        "We go to school as soon as the bell rings.",
+        "We will go to school as soon as the bell rings.",
+        "We are going to school as soon as the bell is ringing."
+      ],
+      "correctIndex": 2,
+      "explanation": "La proposition principale est au futur (will go) et la subordonnee avec as soon as est au Present Simple (rings)."
+    },
+    {
+      "question": "Quelle est la structure du Future Continuous ?",
+      "options": [
+        "will + V-ed",
+        "will be + V-ing",
+        "will have + V-ed",
+        "am/is/are + V-ing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Future Continuous se compose de l'auxiliaire will, de l'auxiliaire be et du verbe en -ing."
+    },
+    {
+      "question": "Quel est l'usage principal du Future Perfect (will have + participe passe) ?",
+      "options": [
+        "Exprimer une action en cours dans le futur",
+        "Exprimer une action qui sera achevee avant une certaine echeance",
+        "Exprimer une habitude passee",
+        "Exprimer un ordre imperatif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Future Perfect dresse le bilan d'une action terminee avant un repere temporel futur (ex: By next month...)."
+    }
+  ],
+  "fiche_memo": [
+    "Will + BV : decision spontanee, promesse, prediction subjective.",
+    "Be going to + BV : intention mûrie, prediction fondee sur un indice present.",
+    "Present Continuous (be + V-ing) : arrangement ou rendez-vous fixe dans l'agenda.",
+    "Regle d'or des subordonnees de temps : pas de will apres when, as soon as, before, until -> utiliser le Present Simple.",
+    "Future Continuous (will be + V-ing) : action en cours a un moment precis du futur.",
+    "Future Perfect (will have + V3) : action accomplie avant une echeance future."
+  ],
+  "lexique": [
+    {
+      "terme": "Future Tenses",
+      "definition": "Ensemble des structures grammaticales permettant d'exprimer l'avenir en anglais."
+    },
+    {
+      "terme": "Spontaneous Decision",
+      "definition": "Decision prise sur le moment, sans preparation prealable, exprimee par will."
+    },
+    {
+      "terme": "Evidence",
+      "definition": "Indice observable dans le present qui justifie l'emploi de be going to."
+    },
+    {
+      "terme": "Time Clause",
+      "definition": "Proposition subordonnee introduite par un connecteur temporel (when, as soon as)."
+    },
+    {
+      "terme": "Future Continuous",
+      "definition": "Temps verbal decrivant une action en train de se derouler a un moment precis du futur."
+    },
+    {
+      "terme": "Future Perfect",
+      "definition": "Temps verbal marquant l'achvement d'une action avant une date limite future."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des formes du futur en anglais (will, be going to, Present Continuous), des regles des subordonnees de temps et initiation au Future Continuous et au Future Perfect pour les eleves de troisieme."
+}

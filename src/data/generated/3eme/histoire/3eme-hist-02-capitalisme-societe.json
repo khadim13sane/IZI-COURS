@@ -1,0 +1,196 @@
+{
+  "id": "3eme-hist-02-capitalisme-societe",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Le développement du capitalisme et les mutations sociales",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Definir les formes de concentration capitaliste",
+    "Expliquer le role des banques et des bourses",
+    "Decrire les transformations de la societe industrielle"
+  ],
+  "prerequis": [
+    "La premiere revolution industrielle",
+    "L'apparition du machinisme"
+  ],
+  "sections": [
+    {
+      "titre": "Du capitalisme industriel au capitalisme financier",
+      "explication_complete": [
+        "A partir de la seconde moitie du XIXe siecle, le capitalisme entre dans une phase nouvelle caracterisee par une concentration accrue des entreprises. Face a la concurrence et aux besoins massifs de capitaux pour financer les innovations technologiques, les petites entreprises familiales cedent la place a de gigantesques societes anonymes.",
+        "Cette evolution s'accompagne d'une interpénétration croissante entre le capital industriel et le capital bancaire. Les banques ne se contentent plus de stocker l'epargne mais investissent directement dans les entreprises et creent des conglomérats financiers puissants."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les formes de concentration",
+          "contenu": "La concentration horizontale rassemble des entreprises de meme secteur pour eliminer la concurrence. La concentration verticale integre toutes les etapes de production d'un meme produit au sein d'une seule firme."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les structures monopolistiques",
+          "contenu": "Le trust regroupe des entreprises fusionnees sous une direction unique. Le cartel est une entente entre entreprises independantes pour fixer les prix et repartir les marches."
+        }
+      ],
+      "formules": [
+        "Capital financier = Capital industriel + Capital bancaire"
+      ]
+    },
+    {
+      "titre": "L’explosion urbaine et le recul rural",
+      "explication_complete": [
+        "L'industrialisation provoque un exode rural massif. Les paysans, pousses par la mecanisation agricole et la misere des campagnes, se dirigent vers les villes usines a la recherche d'un emploi salarie.",
+        "Cette arrivee massive d'une population laborieuse entraine une explosion urbaine sans precedent. Les villes se transformment rapidement : apparition des quartiers ouvriers insalubres et surpeuples, developpement des infrastructures de transport et structuration de l'espace urbain selon les classes sociales."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "L'insalubrite urbaine",
+          "contenu": "La croissance demographique rapide des villes au XIXe siecle s'est faite sans planification sanitaire, entrainant des epidemies recurrentes de cholera et de typhus dans les faubourgs ouvriers."
+        }
+      ]
+    },
+    {
+      "titre": "Une société polarisée : bourgeoisie et classe ouvrière",
+      "explication_complete": [
+        "La societe du XIXe siecle est dominee par la bourgeoisie, detentrice des moyens de production et du pouvoir politique. Elle se divise en haute bourgeoisie (banquiers, grands industriels) et en moyenne bourgeoisie (professions liberales, cadres).",
+        "A l'oppose, le proletariat regroupe les ouvriers d'usine soumis a des conditions de travail tres dures, a des salaires de misere et a des horaires prolongees. Cette situation favorise la prise de conscience de classe et l'emergence des luttes syndicales et politiques pour ameliorer leur condition."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une structure sociale",
+          "contenu": "Pour etudier les mutations sociales, il faut identifier les acteurs economiques majeurs, analyser la repartition des richesses et observer l'emergence des revendications collectives."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Definition des formes de concentration",
+      "enonce": "Definissez clairement les notions de cartel et de trust en montrant leur difference fondamentale.",
+      "corrige_etapes": [
+        "Donner la definition du cartel comme une entente commerciale temporaire.",
+        "Donner la definition du trust comme une fusion juridique et financiere.",
+        "Conclure sur le degre d'integration et d'independance des entreprises."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le role des banques dans le capitalisme moderne",
+      "enonce": "Expliquez comment le capital bancaire est devenu le moteur du developpement industriel enonce au XIXe siecle.",
+      "corrige_etapes": [
+        "Montrer le passage d'une epargne passive a un investissement actif.",
+        "Expliquer la creation des banques d'affaires.",
+        "Montrer l'impact sur le financement des grands chantiers et des industries lourdes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Les mutations de la societe industrielle",
+      "enonce": "Dans un texte argumente, analysez les consequences de l'industrialisation sur la structure de la societe europeenne au XIXe siecle en insistant sur la dualite bourgeoisie et proletariat.",
+      "corrige_etapes": [
+        "Introduction : poser le contexte de la revolution industrielle et formuler la problematique autour de la polarisation sociale.",
+        "Developpement partie 1 : l'ascension de la bourgeoisie triomphante et son controle economique.",
+        "Developpement partie 2 : la creation du proletariat, les conditions de vie et de travail difficiles.",
+        "Developpement partie 3 : les premieres formes de reaction ouvriere (syndicalisme).",
+        "Conclusion : bilan de cette dualite et ouverture sur le XXe siecle."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'une concentration horizontale ?",
+      "options": [
+        "Le regroupement d'entreprises du meme secteur",
+        "L'integration de toutes les etapes de production",
+        "Une entente secrete entre banques",
+        "La creation d'une societe anonyme"
+      ],
+      "correctIndex": 0,
+      "explanation": "La concentration horizontale consiste a regrouper des entreprises concurrentes exercant la meme activite."
+    },
+    {
+      "question": "Quel est le role principal d'un trust ?",
+      "options": [
+        "Gerer les impots de l'Etat",
+        "Regrouper des entreprises sous une direction unique",
+        "Preter uniquement aux agriculteurs",
+        "Reduire le temps de travail"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un trust est un regroupement d'entreprises fusionnees qui perdent leur independance sous une direction centrale."
+    },
+    {
+      "question": "Comment appelle-t-on la classe sociale formee par les ouvriers d'usine ?",
+      "options": [
+        "La bourgeoisie",
+        "L'aristocratie",
+        "Le proletariat",
+        "Le clerge"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le proletariat designe l'ensemble des ouvriers salaries qui ne possedent pas les moyens de production."
+    },
+    {
+      "question": "Quel phenomene demographique accompagne l'industrialisation au XIXe siecle ?",
+      "options": [
+        "Le retour massif a la terre",
+        "L'exode rural et l'urbanisation",
+        "La baisse generale de la population",
+        "La disparition des villes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'industrialisation provoque l'exode rural et une forte croissance des villes (urbanisation)."
+    }
+  ],
+  "fiche_memo": [
+    "Le capitalisme financier associe banques et industries.",
+    "Concentration horizontale : meme secteur d'activite.",
+    "Concentration verticale : toutes les etapes de fabrication.",
+    "Trust : fusion d'entreprises sous une direction unique.",
+    "Cartel : entente commerciale entre entreprises independantes.",
+    "Bourgeoisie : detentrice des capitaux et du pouvoir.",
+    "Proletariat : classe ouvriere salariee et exploitee."
+  ],
+  "lexique": [
+    {
+      "terme": "Capitalisme",
+      "definition": "Systeme economique fonde sur la propriete privee des moyens de production et la recherche du profit."
+    },
+    {
+      "terme": "Concentration",
+      "definition": "Processus de regroupement des entreprises pour accroitre la taille et reduire la concurrence."
+    },
+    {
+      "terme": "Bourgeoisie",
+      "definition": "Classe sociale dominante possedant le capital et les moyens de production."
+    },
+    {
+      "terme": "Proletariat",
+      "definition": "Classe ouvriere ne vivant que du produit de son travail salarie."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Migration massive des populations des campagnes vers les villes."
+    },
+    {
+      "terme": "Monopole",
+      "definition": "Situation ou une seule entreprise controle l'ensemble du marche d'un produit."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude du passage du capitalisme industriel au capitalisme financier, de l'explosion urbaine et des mutations de la societe divisee entre bourgeoisie et proletariat."
+}

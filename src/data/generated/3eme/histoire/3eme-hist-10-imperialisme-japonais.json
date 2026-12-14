@@ -1,0 +1,233 @@
+{
+  "id": "3eme-hist-10-imperialisme-japonais",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 10,
+  "titre_chapitre": "L’impérialisme japonais",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer comment les réformes de l’ère Meiji (1868) ont modernisé le Japon",
+    "Analyser les causes économiques et démographiques de l’expansionnisme japonais",
+    "Retracer les étapes de l’expansion en Asie (guerres contre la Chine en 1895 et la Russie en 1905, annexion de la Corée)"
+  ],
+  "prerequis": [
+    "La révolution industrielle en Europe au XIXe siècle",
+    "L'expansion coloniale européenne en Asie et en Afrique"
+  ],
+  "sections": [
+    {
+      "titre": "1. L’ère Meiji : la modernisation éclair du Japon (1868-1912)",
+      "explication_complete": [
+        "Jusqu'au milieu du XIXe siècle, le Japon vit sous le régime féodal des shoguns de la dynastie Tokugawa et pratique une politique d'isolement volontaire, le sakoku, le protégeant des influences extérieures. En 1853, l'arrivée brutale des navires de guerre américains du commodore Matthew Perry force le Japon à s'ouvrir au commerce international par la signature de traités inégaux, menaçant sa souveraineté à l'instar de la Chine affaiblie par les guerres de l'opium.",
+        "Face à cette humiliation, une révolution politique éclate en 1868, connue sous le nom de Restauration Meiji. Le jeune empereur Mutsuhito récupère le pouvoir effectif des mains du shogun et insuffle une politique de modernisation rapide résumée par la devise nationale : Fukoku Kyohei, qui signifie enrichir le pays et renforcer l'armée. Le Japon se lance alors dans une mutation structurelle sans précédent dans l'histoire moderne.",
+        "Sur le plan politique et institutionnel, le féodalisme est aboli au profit d'un État centralisé moderne. En 1889, une constitution inspirée du modèle prussien est octroyée, instaurant un parlement bicaméral tout en maintenant un pouvoir exécutif fort aux mains de l'empereur et de son conseil. L'armée et la marine sont totalement réorganisées sur les modèles occidentaux, avec l'introduction du service militaire obligatoire.",
+        "Sur le plan économique et social, l'État finance la création d'infrastructures de transport, notamment les chemins de fer, et favorise l'émergence de conglomérats industriels et financiers puissants appelés zaibatsu, tels que Mitsubishi ou Mitsui. L'enseignement devient obligatoire et généralisé, permettant de former rapidement une main-d'œuvre qualifiée et de diffuser l'idéologie nationaliste."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La devise de l'ère Meiji",
+          "contenu": "La modernisation du Japon repose sur le triptyque : 'Esprit japonais, savoir-faire occidental' (Wakon Yosai). Il s'agit d'assimiler les technologies et les sciences européennes tout en préservant l'identité culturelle et la soumission sacrée à l'empereur."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les zaibatsu",
+          "contenu": "Ces grands monopoles industriels et financiers contrôlés par des familles alliées au pouvoir politique ont permis de concentrer les capitaux nécessaires pour doter rapidement le Japon d'une industrie lourde compétitive sur le plan international."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les moteurs de l’impérialisme japonais",
+      "explication_complete": [
+        "La modernisation fulgurante de l'archipel nippon s'accompagne de contraintes structurelles majeures qui poussent le pays vers l'expansionnisme extérieur. Le Japon est un pays insulaire pauvre en ressources naturelles et en matières premières indispensables au fonctionnement de son industrie lourde naissante, telles que le charbon, le fer et le pétrole.",
+        "Sur le plan démographique, les réformes sanitaires et l'amélioration des conditions de vie provoquent une explosion démographique rapide. La population passe d'environ 35 millions d'habitants au début de l'ère Meiji à plus de 50 millions au début du XXe siècle, créant une surpopulation rurale et une pression sur les terres arables limitées du territoire national.",
+        "Pour résoudre ces goulots d'étranglement économiques et démographiques, les dirigeants japonais adoptent la doctrine de l'expansion territoriale. Inspirés par les méthodes impérialistes des puissances occidentales en Asie et en Afrique, ils estiment que la survie et la puissance de la nation exigent la constitution d'un empire colonial capable de fournir des débouchés commerciaux, des matières premières et des terres de peuplement.",
+        "Cette politique expansionniste est également motivée par un nationalisme exacerbé et par la volonté de faire du Japon la puissance hégémonique incontestée de l'Asie orientale, capable de chasser les impérialismes occidentaux du continent et de s'affirmer comme le leader incontesté de la sphère asiatique."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre impérialisme et simple commerce",
+          "contenu": "L'impérialisme japonais ne se limite pas à des échanges inégaux ; il implique une domination politique, militaire et économique directe par la force des armes et l'annexion de territoires étrangers."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Portée mondiale de la victoire de 1905",
+      "explication_complete": [
+        "La volonté expansionniste du Japon se heurte inévitablement aux empires voisins, la Chine et la Russie, tous deux intéressés par la péninsule coréenne et la Mandchourie. La première confrontation majeure a lieu lors de la guerre sino-japonaise de 1894-1895. L'armée et la marine modernes du Japon écrasent les forces de la dynastie Qing, obtenant l'annexion de Taïwan, des îles Pescadores et la reconnaissance de l'indépendance de la Corée.",
+        "Le conflit le plus décisif survient en 1904-1905 avec la guerre russo-japonaise. Opposé à l'immense Empire russe pour le contrôle de la Mandchourie et de la Corée, le Japon surprend le monde entier en détruisant la flotte russe de Port-Arthur et en infligeant une défaite écrasante aux troupes tsaristes lors de la bataille de Moukden, puis de la flotte de la Baltique à Tsushima.",
+        "Le Traité de Portsmouth, signé en 1905 sous l'égide du président américain Theodore Roosevelt, consacre la victoire du Japon. Celui-ci obtient le contrôle de la Mandchourie méridionale, la moitié sud de l'île de Sakhaline et un protectorat de fait sur la Corée, qui est formellement annexée en 1910.",
+        "La portée de cette victoire est considérable à l'échelle mondiale. Pour la première fois de l'époque contemporaine, une nation non blanche et non européenne bat militairement une grande puissance européenne. Cet événement brise le mythe de l'invincibilité de l'homme blanc et constitue une source d'inspiration majeure pour les mouvements nationalistes naissants à travers le monde colonisé, y compris en Asie et en Afrique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser la portée d'un événement historique en dissertation",
+          "contenu": "Pour traiter de la victoire de 1905, il faut toujours structurer l'analyse en deux volets : les conséquences géopolitiques régionales immédiates (hégémonie japonaise en Asie) et la portée psychologique et mondiale à long terme (éveil des nationalismes anti-coloniaux)."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les réformes politiques de l'ère Meiji",
+      "enonce": "Citez et expliquez brièvement deux réformes majeures entreprises par l'empereur Mutsuhito à partir de 1868 pour moderniser les structures politiques et militaires du Japon.",
+      "corrige_etapes": [
+        "Étape 1 : Identifier la nature des réformes Meiji dans le domaine politique et militaire.",
+        "Étape 2 : Citer l'abolition du système féodal et l'adoption de la Constitution de 1889 inspirée du modèle prussien.",
+        "Étape 3 : Expliquer la création d'une armée nationale moderne basée sur le service militaire obligatoire pour remplacer les anciens samouraïs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les causes de l'expansionnisme",
+      "enonce": "Dans le cadre de l'expansionnisme japonais, montrez comment la géographie et la démographie ont agi comme des moteurs de conquête.",
+      "corrige_etapes": [
+        "Étape 1 : Mettre en évidence la pauvreté du sol japonais en matières premières indispensables à l'industrialisation.",
+        "Étape 2 : Analyser la forte croissance démographique créant une surpopulation nationale.",
+        "Étape 3 : Conclure que ces contraintes ont poussé l'État à rechercher des ressources et des terres à l'extérieur par la conquête."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "La guerre russo-japonaise de 1904-1905",
+      "enonce": "Analysez les causes et les conséquences géopolitiques de la guerre russo-japonaise de 1904-1905 pour le Japon et pour l'équilibre mondial.",
+      "corrige_etapes": [
+        "Étape 1 : Préciser les rivalités entre la Russie et le Japon pour le contrôle de la Mandchourie et de la Corée.",
+        "Étape 2 : Exposer le déroulement succinct de la guerre marqué par les victoires japonaises terrestres et navales (Tsushima).",
+        "Étape 3 : Détailler les clauses du traité de Portsmouth et la portée historique mondiale de la défaite d'une puissance européenne par un pays asiatique."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte schématique de l'Asie orientale montrant les zones d'expansion du Japon entre 1895 et 1910 (Taïwan, Corée, Mandchourie méridionale)."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique sur l'impérialisme japonais",
+      "enonce": "En vous appuyant sur vos connaissances, vous montrerez comment le Japon est passé d'un pays isolé et menacé par l'Occident au statut de grande puissance impérialiste en Asie entre 1868 et 1910.",
+      "corrige_etapes": [
+        "Étape 1 : Introduction posant le contexte de l'isolement (sakoku), le choc de l'arrivée américaine en 1853 et la problématique de la transformation rapide du pays.",
+        "Étape 2 : Première partie sur la révolution de l'ère Meiji et la modernisation éclair politique, économique et militaire.",
+        "Étape 3 : Deuxième partie sur les motivations de l'impérialisme (besoin de matières premières, démographie, nationalisme).",
+        "Étape 4 : Troisième partie sur les étapes de l'expansion militaire (guerres de 1895 et 1905, annexion de la Corée en 1910).",
+        "Étape 5 : Conclusion résumant la trajectoire unique du Japon et sa portée mondiale."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année débute l'ère Meiji au Japon ?",
+      "options": [
+        "1853",
+        "1868",
+        "1895",
+        "1905"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ère Meiji commence en 1868 avec la restauration du pouvoir effectif de l'empereur Mutsuhito et le début des grandes réformes de modernisation."
+    },
+    {
+      "question": "Quel événement a forcé le Japon à sortir de son isolement en 1853 ?",
+      "options": [
+        "L'invasion de la Chine par les troupes britanniques",
+        "L'arrivée des navires de guerre américains du commodore Matthew Perry",
+        "La signature du traité de Portsmouth",
+        "La guerre russo-japonaise"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'arrivée des navires de guerre du commodore américain Matthew Perry en 1853 contraint le Japon à signer des traités commerciaux et à abandonner sa politique d'isolement."
+    },
+    {
+      "question": "Que signifient les zaibatsu dans l'économie japonaise de l'ère Meiji ?",
+      "options": [
+        "Des corporations de samouraïs traditionnels",
+        "Des conglomérats industriels et financiers contrôlés par de grandes familles",
+        "Des impôts fonciers levés sur les paysans",
+        "Des partis politiques représentés au parlement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les zaibatsu sont de puissants conglomérats industriels et financiers soutenus par l'État qui ont joué un rôle moteur dans l'industrialisation rapide du Japon."
+    },
+    {
+      "question": "Contre quel pays le Japon remporte-t-il une guerre décisive en 1904-1905 ?",
+      "options": [
+        "La Chine",
+        "Les États-Unis",
+        "La Russie",
+        "La Grande-Bretagne"
+      ],
+      "correctIndex": 2,
+      "explanation": "La guerre oppose le Japon à la Russie impériale entre 1904 et 1905, se soldant par une victoire éclatante des forces nippones."
+    },
+    {
+      "question": "Quelle île ou territoire le Japon annexe-t-il formellement en 1910 ?",
+      "options": [
+        "Taïwan",
+        "La Corée",
+        "La Mandchourie",
+        "Les Philippines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après en avoir fait un protectorat à la suite de la guerre de 1905, le Japon procède à l'annexion formelle de la Corée en 1910."
+    },
+    {
+      "question": "Quelle a été la portée mondiale majeure de la victoire japonaise de 1905 ?",
+      "options": [
+        "La fin définitive du colonialisme en Afrique",
+        "La preuve qu'une nation non européenne pouvait battre militairement une grande puissance blanche",
+        "Le partage pacifique de l'Asie entre la Chine et le Japon",
+        "L'abolition de l'esclavage à l'échelle internationale"
+      ],
+      "correctIndex": 1,
+      "explanation": "La victoire de 1905 brise le mythe de la supériorité militaire européenne et inspire les mouvements nationalistes dans le monde colonisé."
+    }
+  ],
+  "fiche_memo": [
+    "1853 : Arrivée du commodore Perry et fin de l'isolement japonais (sakoku).",
+    "1868 : Début de la Restauration Meiji et accession au trône de l'empereur Mutsuhito.",
+    "1889 : Adoption de la Constitution inspirée du modèle prussien.",
+    "1894-1895 : Guerre sino-japonaise : victoire du Japon et acquisition de Taïwan.",
+    "1904-1905 : Guerre russo-japonaise : victoire éclatante du Japon sur terre et sur mer.",
+    "1905 : Traité de Portsmouth consacrant l'ascension géopolitique du Japon.",
+    "1910 : Annexion officielle de la Corée par l'Empire du Japon."
+  ],
+  "lexique": [
+    {
+      "terme": "Sakoku",
+      "definition": "Politique d'isolement volontaire pratiquée par le Japon du XVIIe au XIXe siècle pour limiter les influences extérieures."
+    },
+    {
+      "terme": "Restauration Meiji",
+      "definition": "Période de l'histoire du Japon débutant en 1868 caractérisée par la modernisation rapide et l'occidentalisation du pays sous l'égide de l'empereur."
+    },
+    {
+      "terme": "Zaibatsu",
+      "definition": "Grands conglomérats industriels et financiers japonais contrôlés par des familles influentes, soutenus par l'État."
+    },
+    {
+      "terme": "Expansionnisme",
+      "definition": "Politique visant à étendre le territoire, l'influence économique ou politique d'un État au détriment d'autres nations."
+    },
+    {
+      "terme": "Protectorat",
+      "definition": "État ou territoire contrôlé et protégé par une puissance dominante qui en dirige la politique extérieure et militaire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Ce chapitre étudie la transformation fulgurante du Japon à partir de la Restauration Meiji en 1868, ses motivations économiques et démographiques conduisant à l'impérialisme, ainsi que les victoires militaires de 1895 et 1905 qui ont bouleversé l'équilibre géopolitique mondial."
+}

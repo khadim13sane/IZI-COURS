@@ -1,0 +1,272 @@
+{
+  "id": "3eme-ang-09-passive-voice",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Voix active et voix passive (Passive Voice)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Passer de la voix active à la voix passive en conservant exactement le temps d origine",
+    "Employer by + agent uniquement quand l auteur de l action apporte une information utile",
+    "Maîtriser le passif avec les modaux et les verbes à deux compléments"
+  ],
+  "prerequis": [
+    "Connaissance des temps de base en anglais (Present Simple, Past Simple, Future, Present Perfect)",
+    "Maîtrise des participes passés des verbes irréguliers et réguliers",
+    "Distinction entre sujet, verbe et objet direct ou indirect dans une phrase simple"
+  ],
+  "sections": [
+    {
+      "titre": "1. Mécanisme de transformation Active vers Passive",
+      "explication_complete": [
+        "En anglais, la voix active met l accent sur l agent, c est-à-dire la personne ou la chose qui accomplit l action. À l inverse, la voix passive permet de mettre en lumière l objet ou la personne qui subit l action. Le passage de la voix active à la voix passive obéit à une structure syntaxique rigoureuse que tout élève préparant le BFEM doit maîtriser.",
+        "Le processus de transformation s effectue en quatre étapes fondamentales. L objet du verbe actif devient le nouveau sujet de la phrase passive. Le verbe principal de la phrase active est remplacé par l auxiliaire BE conjugué au même temps que le verbe actif, suivi du participe passé du verbe principal. Enfin, le sujet initial de la phrase active est placé après la préposition by pour devenir l agent, bien que cette dernière étape soit souvent optionnelle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule générale du passif",
+          "contenu": "Sujet passif + BE (conjugué au temps de la voix active) + Participe passé du verbe principal + (by + agent)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Étapes pour transformer une phrase",
+          "contenu": "1. Identifier l objet direct de la phrase active. 2. Le placer au début de la phrase comme nouveau sujet. 3. Déterminer le temps du verbe actif et conjuguer l auxiliaire BE à ce même temps. 4. Ajouter le participe passé. 5. Ajouter l ancien sujet précédé de by."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation au Present Simple",
+          "contenu": "Active : Fatou writes a letter. Passive : A letter is written by Fatou.",
+          "conclusion": "L objet a letter devient sujet, write devient is written au present simple."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Incompatibilité avec les verbes intransitifs",
+          "contenu": "Seuls les verbes transitifs directs, c est-à-dire ceux qui sont suivis d un complément d objet direct, peuvent être transformés à la voix passive. On ne peut pas mettre à la voix passive une phrase contenant un verbe intransitif comme go, arrive ou sleep."
+        }
+      ],
+      "formules": [
+        "Present Simple : am/is/are + V-en",
+        "Past Simple : was/were + V-en",
+        "Present Continuous : am/is/are being + V-en",
+        "Future Simple : will be + V-en"
+      ]
+    },
+    {
+      "titre": "2. Omission de l agent et passif impersonnel",
+      "explication_complete": [
+        "L utilisation de la préposition by suivie de l agent n est pas systématique à la voix passive. En anglais, on omet généralement l agent lorsque celui-ci est indéterminé, évident, ou sans importance pour le sens global de la phrase. Cette omission est particulièrement fréquente dans les textes journalistiques, scientifiques ou administratifs.",
+        "Par ailleurs, le passif impersonnel est largement utilisé pour rapporter des faits, des rumeurs ou des opinions générales sans engager la responsabilité directe d un locuteur. Des structures avec les verbes say, think, believe ou know suivis d une proposition subordonnée introduite par that sont typiques de cet usage."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Omission de l agent",
+          "contenu": "On supprime l agent (by + someone) lorsque l auteur de l action est inconnu, évident par le contexte, ou lorsque l on souhaite insister sur le résultat de l action plutôt que sur son auteur."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Suppression de l agent évident",
+          "contenu": "Active : The police arrested the thief. Passive : The thief was arrested.",
+          "conclusion": "Il est évident que c est la police qui arrête les voleurs, l agent est donc omis."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Présence indispensable de l agent",
+          "contenu": "Conservez l agent (by + nom propre ou information précise) uniquement si l auteur apporte une information nouvelle et utile à la compréhension, comme une découverte scientifique ou une œuvre artistique."
+        }
+      ],
+      "formules": [
+        "On dit que... : It is said that...",
+        "On croit que... : It is believed that..."
+      ]
+    },
+    {
+      "titre": "3. Verbes à deux compléments et modaux au passif",
+      "explication_complete": [
+        "Certains verbes en anglais, dits à double objet ou à deux compléments, comme give, send, show, tell ou offer, acceptent deux objets : un complément d objet indirect (généralement une personne) et un complément d objet direct (une chose). À la voix passive, ces verbes offrent la particularité de pouvoir se transformer de deux manières différentes selon l objet que l on choisit de placer en position de sujet.",
+        "De plus, la voix passive s associe parfaitement aux verbes modaux (can, must, should, may, will). Dans ce cas, la structure de la phrase passive intègre le modal suivi de be et du participe passé du verbe principal, sans modification du modal quelle que soit la personne."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Double passif pour les verbes à deux compléments",
+          "contenu": "Pour une phrase active du type SVO1O2 (ex: He gave me a book), on peut obtenir deux phrases passives : 1. Objet indirect comme sujet (I was given a book). 2. Objet direct comme sujet (A book was given to me)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Passif avec les modaux",
+          "contenu": "Sujet + Modal + be + Participe passé + (by + agent). Exemple : Students must finish the work -> The work must be finished by students."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application avec give",
+          "contenu": "Active : The teacher gave the prize to Aminata. Passive 1 : Aminata was given the prize. Passive 2 : The prize was given to Aminata.",
+          "conclusion": "La première structure avec la personne comme sujet est la plus courante en anglais."
+        }
+      ],
+      "formules": [
+        "Modal passif : Modal + be + V-en",
+        "Structure double objet : Sujet + BE + V-en + Objet direct"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Transformation de phrases simples au present et past simple",
+      "enonce": "Transformez les phrases actives suivantes à la voix passive : 1. The fisherman catches big fish in Saint-Louis. 2. Moustapha bought a new computer yesterday. 3. Tourists visit Gorée Island every year.",
+      "corrige_etapes": [
+        "1. Identifier l objet direct de chaque phrase : big fish, a new computer, Gorée Island.",
+        "2. Appliquer le temps correct pour l auxiliaire BE : are caught (Present Simple), was bought (Past Simple), is visited (Present Simple).",
+        "3. Rédiger les phrases passives finales : Big fish are caught in Saint-Louis by the fisherman. A new computer was bought by Moustapha yesterday. Gorée Island is visited by tourists every year."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utilisation des modaux au passif",
+      "enonce": "Mettez les phrases suivantes à la voix passive en conservant les modaux : 1. The students must submit their homework on Monday. 2. The government can build a new hospital in Thiès. 3. We should protect our environment.",
+      "corrige_etapes": [
+        "1. Repérer le modal et le verbe principal dans chaque phrase active (must submit, can build, should protect).",
+        "2. Placer l objet au début et appliquer la structure modal + be + participe passé (must be submitted, can be built, should be protected).",
+        "3. Rédiger les phrases : Their homework must be submitted on Monday. A new hospital can be built in Thiès by the government. Our environment should be protected."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Gestion des verbes à deux compléments",
+      "enonce": "Transformez la phrase active suivante en utilisant les deux possibilités offertes par les verbes à double objet : Active : 'The director offered a scholarship to the best student.'",
+      "corrige_etapes": [
+        "1. Identifier le premier objet (the best student) et le second objet (a scholarship).",
+        "2. Première possibilité (en plaçant la personne en sujet) : The best student was offered a scholarship by the director.",
+        "3. Seconde possibilité (en plaçant la chose en sujet) : A scholarship was offered to the best student by the director."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Réécriture de paragraphe aux temps mixtes dans un contexte local",
+      "enonce": "Réécrivez le texte suivant entièrement à la voix passive en supprimant les agents inutiles : 'Local farmers produce fresh mangos in Casamance. Last month, merchants exported tons of mangos to Europe. People will consume these fruits globally next season.'",
+      "corrige_etapes": [
+        "1. Traiter la première phrase (Present Simple) : Fresh mangos are produced in Casamance.",
+        "2. Traiter la deuxième phrase (Past Simple) : Last month, tons of mangos were exported to Europe.",
+        "3. Traiter la troisième phrase (Future Simple) : These fruits will be consumed globally next season."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le rôle principal de la voix passive en anglais ?",
+      "options": [
+        "Mettre en valeur l agent qui réalise l action",
+        "Mettre en valeur l objet ou la personne qui subit l action",
+        "Remplacer systématiquement tous les verbes modaux",
+        "Raccourcir la longueur des phrases complexes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La voix passive sert à insister sur l élément qui subit l action plutôt que sur celui qui l accomplit."
+    },
+    {
+      "question": "Quelle est la structure correcte de l auxiliaire BE pour transformer une phrase au Past Simple (ex: He wrote a book) ?",
+      "options": [
+        "is written",
+        "was written",
+        "has been written",
+        "will be written"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au Past Simple, l auxiliaire BE se conjugue au prétérit (was ou were), suivi du participe passé written."
+    },
+    {
+      "question": "Dans quel cas doit-on omettre l agent (by + agent) à la voix passive ?",
+      "options": [
+        "Quand l agent est le président de la république",
+        "Quand l agent est inconnu, évident ou sans importance",
+        "Quand la phrase contient un verbe modal",
+        "Il ne faut jamais omettre l agent en anglais"
+      ],
+      "correctIndex": 1,
+      "explanation": "L agent est omis lorsqu il n apporte aucune information utile ou nouvelle à la phrase."
+    },
+    {
+      "question": "Comment transforme-t-on le verbe modal 'can' à la voix passive ?",
+      "options": [
+        "can been",
+        "can is",
+        "can be + participe passé",
+        "could be"
+      ],
+      "correctIndex": 2,
+      "explanation": "La structure des modaux au passif est modal + be + participe passé."
+    },
+    {
+      "question": "Quelle phrase est correcte pour la transformation passive de : 'They gave him a prize' ?",
+      "options": [
+        "A prize was given him",
+        "He was given a prize",
+        "Him was given a prize",
+        "A prize gave to him"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec les verbes à deux compléments, placer l objet indirect (la personne) en sujet est la tournure la plus naturelle."
+    },
+    {
+      "question": "Quel type de verbe ne peut JAMAIS être mis à la voix passive ?",
+      "options": [
+        "Les verbes transitifs directs",
+        "Les verbes irréguliers",
+        "Les verbes intransitifs",
+        "Les verbes modaux"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les verbes intransitifs n ont pas de complément d objet direct, ils ne peuvent donc pas devenir sujets d une phrase passive."
+    }
+  ],
+  "fiche_memo": [
+    "La voix passive focalise l attention sur l objet subissant l action.",
+    "Formule de base : Sujet + BE (au temps actif) + Participe passé + (by + agent).",
+    "L auxiliaire BE se conjugue toujours au même temps que le verbe de la phrase active.",
+    "L agent (by + nom) s emploie uniquement s il apporte une information nouvelle et pertinente.",
+    "Les verbes à deux compléments (give, send, show) acceptent deux tournures passives différentes.",
+    "Les modaux au passif suivent la règle : Modal + be + participe passé."
+  ],
+  "lexique": [
+    {
+      "terme": "Active Voice",
+      "definition": "Voix active, structure où le sujet accomplit l action du verbe."
+    },
+    {
+      "terme": "Passive Voice",
+      "definition": "Voix passive, structure où le sujet subit l action du verbe."
+    },
+    {
+      "terme": "Agent",
+      "definition": "Personne ou chose qui réalise l action, introduite par la préposition by."
+    },
+    {
+      "terme": "Past Participle",
+      "definition": "Participe passé, forme verbale indispensable employée avec l auxiliaire BE."
+    },
+    {
+      "terme": "Transitive Verb",
+      "definition": "Verbe transitif qui accepte un complément d objet direct et peut se mettre au passif."
+    },
+    {
+      "terme": "Intransitive Verb",
+      "definition": "Verbe intransitif qui n accepte pas de complément d objet et refuse la voix passive."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Étude approfondie du passage de la voix active à la voix passive en anglais, incluant la gestion des temps, l omission de l agent, l utilisation des modaux et le traitement des verbes à double complément pour les élèves de troisième."
+}

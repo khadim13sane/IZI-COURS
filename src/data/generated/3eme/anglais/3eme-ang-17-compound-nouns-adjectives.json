@@ -1,0 +1,253 @@
+{
+  "id": "3eme-ang-17-compound-nouns-adjectives",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Noms et adjectifs composés",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Comprendre l'ordre des mots dans un nom composé anglais",
+    "Former des adjectifs composés invariables avec trait d'union",
+    "Accorder correctement le pluriel des noms composés"
+  ],
+  "prerequis": [
+    "Maîtrise des classes grammaticales de base en anglais",
+    "Connaissance des règles générales du pluriel des noms simples",
+    "Utilisation des adjectifs qualificatifs simples"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les noms composés (Compound Nouns)",
+      "explication_complete": [
+        "Un nom composé en anglais est un nom formé par l'association de deux ou plusieurs mots pour exprimer un concept unique. L'élément le plus important, appelé noyau (head), se trouve toujours en position finale. C'est lui qui détermine le sens global et qui porte les marques grammaticales comme le pluriel.",
+        "Le mot placé avant le noyau fonctionne comme un modifieur. Il précise la nature, l'usage ou l'origine du noyau. Contrairement au français où le nom principal précède souvent le complément, l'anglais adopte l'ordre inverse : Modifieur + Noyau. Par exemple, 'bus stop' désigne un arrêt de bus, où 'bus' qualifie le type d'arrêt ('stop').",
+        "Sur le plan orthographique, les noms composés anglais présentent une grande variabilité : certains s'écrivent en deux mots séparés (open compounds), d'autres avec un trait d'union (hyphenated compounds), et d'autres encore en un seul mot (solid compounds). La consultation d'un dictionnaire reste la méthode la plus sûre pour maîtriser leur graphie."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure fondamentale du nom composé",
+          "contenu": "Modifieur + Noyau (Head). Le modifieur est généralement un nom ou un adjectif. Le noyau est toujours placé en dernier et porte le sens principal.",
+          "conclusion": "Exemple : football (foot + ball) -> un ballon de football."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser un nom composé anglais",
+          "contenu": "1. Identifier le dernier mot (le noyau) qui donne la catégorie générale. 2. Identifier le ou les mots précédents (le modifieur) qui restreignent le sens. 3. Traduire en français en inversant l'ordre des termes (le noyau anglais devient le nom principal en français)."
+        }
+      ],
+      "formules": [
+        "Modifieur (Nom/Adjectif) + Noyau (Nom) = Nom composé"
+      ]
+    },
+    {
+      "titre": "2. Les adjectifs composés (Compound Adjectives)",
+      "explication_complete": [
+        "Les adjectifs composés sont des unités lexicales formées de deux éléments ou plus, reliés par un trait d'union, qui qualifient un nom. Ils permettent de condenser une description complexe en une seule expression percutante placée avant le nom.",
+        "Il existe plusieurs structures courantes pour former ces adjectifs. La structure 'Nombre + Nom au singulier + Adjectif' ou 'Nombre + Nom au singulier' est particulièrement fréquente pour exprimer l'âge, la durée ou la mesure. Par exemple, l'expression française 'un garçon de dix ans' se traduit en anglais par 'a ten-year-old boy'.",
+        "Règle fondamentale à retenir : les adjectifs composés sont invariables lorsqu'ils sont placés avant le nom. Le nom intégré dans la structure reste strictement au singulier, même si le nombre qui le précède est supérieur à un (ex: a five-star hotel, et non a five-stars hotel)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Invariabilité des adjectifs composés",
+          "contenu": "Lorsqu'un adjectif composé est placé avant un nom, il ne prend jamais la marque du pluriel, même s'il contient un nombre pluriel.",
+          "conclusion": "Exemple : A twenty-minute break (Une pause de vingt minutes)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège fréquent sur le pluriel interne",
+          "contenu": "Ne mettez jamais de 's' au nom qui compose l'adjectif composé épithète. On écrit 'a three-hour exam' et non 'a three-hours exam'."
+        }
+      ],
+      "formules": [
+        "Chiffre + Nom (singulier) + Adjectif / Participe = Adjectif composé"
+      ]
+    },
+    {
+      "titre": "3. Le pluriel des noms composés",
+      "explication_complete": [
+        "La formation du pluriel des noms composés obéit à une règle logique mais qui nécessite de l'attention. En règle générale, c'est le noyau (le dernier mot de la structure) qui prend la marque du pluriel. Par exemple, 'toothbrush' (brosse à dents) devient 'toothbrushes'.",
+        "Cependant, il existe des exceptions notables. Lorsque le nom composé est formé d'un nom suivi d'une préposition ou d'un complément introduit par une préposition, c'est le premier élément (le nom principal) qui prend le pluriel. Par exemple, 'mother-in-law' (belle-mère) devient 'mothers-in-law'.",
+        "De même, si le nom composé ne contient pas de nom explicite comme noyau, la marque du pluriel se place généralement à la fin de l'unité lexicale (ex: 'forget-me-not' devient 'forget-me-nots')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Pluriel standard des noms composés",
+          "contenu": "On met la marque du pluriel (s/es) sur le noyau, c'est-à-dire le dernier élément du nom composé.",
+          "conclusion": "Exemple : police officer -> police officers."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Cas particulier des composés avec préposition",
+          "contenu": "Enoncé : Mettre au pluriel 'passer-by' (un passant).",
+          "conclusion": "Résolution : Le noyau est le premier élément sémantique ou le mot principal. Ici, c'est 'passer'. Pluriel : passers-by."
+        }
+      ],
+      "formules": [
+        "Modifieur + Noyau[pluriel] = Nom composé au pluriel"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identification de l'ordre des mots",
+      "enonce": "Traduisez les groupes de mots français suivants en noms composés anglais en respectant l'ordre Modifieur + Noyau : 1. Une tasse de café. 2. Un accident de voiture. 3. Une école de filles.",
+      "corrige_etapes": [
+        "1. Identifier le noyau (tasse, accident, école) et le modifieur (café, voiture, filles).",
+        "2. Inverser l'ordre en anglais : café = coffee, tasse = cup -> coffee cup.",
+        "3. Voiture = car, accident = accident -> car accident.",
+        "4. Filles = girls (utilisé au singulier comme modifieur), école = school -> girls' school ou girl school."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Formation d'adjectifs composés",
+      "enonce": "Complétez les phrases suivantes en transformant l'information entre parenthèses en un adjectif composé correct : 1. Fatou bought a ... car (a car that costs five million FCFA). 2. We had a ... journey from Dakar to Saint-Louis (a journey that lasts four hours).",
+      "corrige_etapes": [
+        "1. Analyser l'expression entre parenthèses : 'five million FCFA'.",
+        "2. Appliquer la structure adjectif composé : nombre + nom au singulier + adjectif/participe. Ici : five-million-FCFA.",
+        "3. Pour la seconde phrase : 'four hours' devient l'adjectif composé four-hour.",
+        "4. Phrases finales : 1. Fatou bought a five-million-FCFA car. 2. We had a four-hour journey from Dakar to Saint-Louis."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Mise au pluriel des noms composés",
+      "enonce": "Mettez les noms composés suivants au pluriel en justifiant votre choix : 1. Textbook. 2. Son-in-law. 3. Policeman.",
+      "corrige_etapes": [
+        "1. 'Textbook' : Le noyau est 'book'. Pluriel régulier sur le dernier élément -> Textbooks.",
+        "2. 'Son-in-law' : Composé avec préposition. Le noyau principal est 'son'. Pluriel sur le premier élément -> Sons-in-law.",
+        "3. 'Policeman' : Nom composé avec un radical irrégulier au pluriel (man -> men). Pluriel -> Policemen."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Réécriture et correction (Style BFEM)",
+      "enonce": "Corrigez les erreurs dans les phrases suivantes tirées d'une composition d'élèves à Thiès : 1. Aminata is a ten-years-old girl living in Pikine. 2. The students missed two bus stops during their trip.",
+      "corrige_etapes": [
+        "1. Analyser la phrase 1 : 'ten-years-old' est un adjectif composé épithète. L'adjectif composé est invariable, donc 'years' doit être au singulier 'year'. Correction : ten-year-old.",
+        "2. Analyser la phrase 2 : 'bus stops'. Le nom composé 'bus stop' a son noyau 'stop' en position finale. Le pluriel porte bien sur le noyau ('stops'). La phrase 2 est donc correcte.",
+        "3. Rédiger la correction définitive pour la phrase 1."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où se place le noyau (head) dans un nom composé anglais ?",
+      "options": [
+        "Au début du mot",
+        "Au milieu du mot",
+        "À la fin du mot",
+        "Cela dépend du contexte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le noyau (head) est toujours le dernier élément du nom composé, c'est lui qui porte le sens principal."
+    },
+    {
+      "question": "Comment traduit-on 'une chaise de bureau' en respectant la règle du nom composé ?",
+      "options": [
+        "Chair office",
+        "Office chair",
+        "Office's chair",
+        "Chair of office"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ordre en anglais est Modifieur + Noyau. Bureau = office, chaise = chair. Donc office chair."
+    },
+    {
+      "question": "Quelle est la forme correcte pour un voyage de trois jours ?",
+      "options": [
+        "A three-days trip",
+        "A three-day trip",
+        "A three day's trip",
+        "A trip of three day"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les adjectifs composés formés avec un nombre sont invariables et prennent un nom au singulier : three-day."
+    },
+    {
+      "question": "Quel est le pluriel correct de 'toothbrush' (brosse à dents) ?",
+      "options": [
+        "Teethbrush",
+        "Toothbrushes",
+        "Teethbrushes",
+        "Toothbrushs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pluriel s'applique sur le noyau final 'brush' qui devient 'brushes'."
+    },
+    {
+      "question": "Quel est le pluriel correct de 'brother-in-law' (beau-frère) ?",
+      "options": [
+        "Brothers-in-law",
+        "Brother-in-laws",
+        "Brothers-in-laws",
+        "Brotherse-in-law"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour les noms composés avec une préposition, le pluriel se met sur le premier nom : brothers-in-law."
+    },
+    {
+      "question": "Dans l'adjectif composé 'brand-new', quelle est la structure grammaticale ?",
+      "options": [
+        "Nom + Nom",
+        "Adjectif + Adjectif",
+        "Nom + Adjectif",
+        "Verbe + Préposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Brand' (neuf de marque) et 'new' (neuf) sont deux adjectifs formant un adjectif composé."
+    }
+  ],
+  "fiche_memo": [
+    "Un nom composé anglais suit l'ordre Modifieur + Noyau (le noyau étant à la fin).",
+    "Le noyau d'un nom composé reçoit la marque du pluriel (ex: classroom -> classrooms).",
+    "Pour les composés avec préposition, le pluriel se place sur le premier élément (ex: passer-by -> passers-by).",
+    "Les adjectifs composés sont invariables lorsqu'ils sont placés avant le nom.",
+    "Dans un adjectif composé exprimant la mesure ou l'âge, le nom intermédiaire reste au singulier (ex: a ten-year-old).",
+    "L'utilisation d'un trait d'union (hyphen) est fréquente dans les adjectifs composés et certains noms composés."
+  ],
+  "lexique": [
+    {
+      "terme": "Compound Noun",
+      "definition": "Nom formé de deux mots ou plus agissant comme une seule unité lexicale."
+    },
+    {
+      "terme": "Compound Adjective",
+      "definition": "Adjectif formé de plusieurs mots reliés par un trait d'union pour qualifier un nom."
+    },
+    {
+      "terme": "Head",
+      "definition": "Noyau, élément principal situé en fin de nom composé qui détermine sa nature."
+    },
+    {
+      "terme": "Modifier",
+      "definition": "Élément placé avant le noyau pour en préciser le sens ou l'usage."
+    },
+    {
+      "terme": "Hyphen",
+      "definition": "Trait d'union utilisé pour lier les éléments d'un adjectif composé."
+    },
+    {
+      "terme": "Invariable",
+      "definition": "Qui ne change pas de forme au pluriel ou selon le genre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude approfondie des noms et adjectifs composes en anglais : ordre des mots, regles d'invariabilite des adjectifs composes et formation du pluriel des noms composes."
+}

@@ -1,0 +1,244 @@
+{
+  "id": "3eme-svt-13-roches-metamorphiques",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "svt",
+  "numero_chapitre": 13,
+  "titre_chapitre": "La formation des roches métamorphiques",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Definir rigoureusement le metamorphisme et la transformation a l'etat solide sans fusion totale.",
+    "Distinguer le metamorphisme de contact et le metamorphisme regional selon les facteurs thermodynamiques.",
+    "Reconnaitre les principales roches metamorphiques issues du metamorphisme regional (schiste, micaschiste, gneiss).",
+    "Expliquer l'impact de la pression et de la temperature sur la recristallisation minerale."
+  ],
+  "prerequis": [
+    "Notions de base sur les trois grands types de roches (magmatiques, sedimentaires, metamorphiques).",
+    "Structure interne de la Terre et notion de tectonique des plaques.",
+    "Composition chimique elementaire des mineraux silicates."
+  ],
+  "sections": [
+    {
+      "titre": "1. Qu'est-ce que le metamorphisme ?",
+      "explication_complete": [
+        "Le metamorphisme designe l'ensemble des transformations mineralogiques et structurales subies par une roche preexistante (dite roche mere ou protolithe), qu'elle soit sedimentaire, magmatique ou deja metamorphique, sous l'effet d'une modification des conditions de temperature et/ou de pression de son environnement geologique.",
+        "La caracteristique fondamentale du metamorphisme est qu'il se produit a l'etat solide. Cela signifie que la roche ne fond pas totalement lors de sa transformation. Si la fusion etait totale, on obtiendrait un magma et l'on entrerait dans le domaine du magmatisme.",
+        "Au cours de l'enfouissement ou lors de mouvements tectoniques majeurs, les mineraux stables dans les conditions de surface ne le sont plus en profondeur. Sous l'action conjointe de la chaleur (augmentation du gradient geothermique) et de la contrainte mecanique (pression lithostatique et pression dirigee), les liaisons chimiques se rompent et de nouveaux mineraux se forment par recristallisation sans que la roche ne perde sa cohésion solide."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Definition fondamentale du metamorphisme",
+          "contenu": "Le metamorphisme est une transformation mineralogique et texturale d'une roche a l'etat solide, induite par une variation de la temperature ($T$) et/ou de la pression ($P$), sans passage par une phase liquide (absence de fusion)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusion a eviter avec la diagenese et le magmatisme",
+          "contenu": "La diagenese concerne la transformation des sediments meubles en roches sedimentaires a basse temperature et basse pression pres de la surface. Le metamorphisme commence la ou la diagenese s'arrete, lorsque les conditions de temperature et de pression deviennent plus intenses. A l'inverse, si la temperature depose le solidus de la roche, la fusion partielle conduit au volcanisme ou au plutonisme, ce qui exclut le domaine strictement metamorphique."
+        }
+      ],
+      "formules": [
+        "\\Delta T > 0 \\text{ et/ou } \\Delta P > 0 \\implies \\text{ Transformation a l'etat solide}"
+      ]
+    },
+    {
+      "titre": "2. Les facteurs principaux du metamorphisme : Pression et Temperature",
+      "explication_complete": [
+        "La temperature ($T$) dans la lithosphere augmente avec la profondeur selon le gradient geothermique moyen, estime generalement entre $30^\\circ\\text{C/km}$ et $50^\\circ\\text{C/km}$. Cette chaleur provient principalement de la desintegration radioactive des elements presents dans la croute terrestre et du flux thermique du manteau.",
+        "La pression se divise en deux composantes majeures. D'une part, la pression lithostatique (ou pression hydrostatique des roches), qui correspond au poids des terrains surjacents et s'exerce de maniere isotrope (egale dans toutes les directions). D'autre part, la pression dirigée (ou contraintes tectoniques), liees aux mouvements des plaques lithospheriques lors des collisions continentales, qui s'exerce de facon anisotrope et favorise l'orientation preferentielle des mineraux lamellaires ou allongees.",
+        "Sous l'effet conjugue de ces facteurs, les mineraux initiaux instables se dissolvent ou se reamenagent pour former de nouvelles especes minerales plus denses et stables dans les nouvelles conditions de pression et de temperature."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Identifier l'influence des contraintes sur la structure",
+          "contenu": "Pour comprendre la texture d'une roche metamorphique, il faut analyser l'intensite de la pression dirigee. Si la pression est spherique (isostrope), la roche acquiert une texture grenue ou non feuilletee. Si la pression est orientee (anisotrope), les mineraux s'allongent perpendiculairement aux forces de compression, creant une schistosite ou un feuilletage caracteristique."
+        }
+      ],
+      "formules": [
+        "P_{\\text{totale}} = P_{\\text{lithostatique}} + P_{\\text{dirigée}}"
+      ]
+    },
+    {
+      "titre": "3. Deux grands types de metamorphisme",
+      "explication_complete": [
+        "Le metamorphisme de contact (ou thermique) se produit localement au contact d'un magma chaud en fusion qui s'insere dans des roches cassa-trices plus froides. La chaleur du pluton magmatique diffuse dans l'encaissant, provoquant une recristallisation thermique sans modification majeure de la texture par deformation. Les roches obtenues sont souvent non feuilletees, telles que les corneennes (issues de argiles) ou le marbre (issu du calcaire).",
+        "Le metamorphisme regional (ou general) affecte de vastes regions de la croute terrestre, typiquement lors de l'orogenese (formation des chaines de montagnes par collision de plaques). Il combine des pressions elevees (pression dirigee) et des temperatures variables. Au fur et a mesure de l'enfouissement et de la tectonique, la roche evolue de maniere sequentielle.",
+        "Cette evolution regionale se traduit par une serie de facies caracteristiques menant de roches peu metamorphisees a des roches fortement metamorphisees : le schiste (faible degre, riche en argiles et micas fins), le micaschiste (degre moyen, apparition de micas visibles) et le gneiss (fort degre, alternance de litages sombres et clairs de quartz et feldspaths)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Classification des roches du metamorphisme regional",
+          "contenu": "La progression du metamorphisme regional suit l'ordre croissant suivant : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss. Cette sequence reflete l'augmentation concomitante de la temperature et de la pression au sein de la chaine de montagnes."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation du calcaire en marbre",
+          "contenu": "Enonce : Un calcaire compact forme de calcite pure ($CaCO_3$) subit un metamorphisme de contact au voisinage d'un granite en fusion. Quel est le resultat ? \nCorrection : Sous l'effet de la chaleur intense sans pression dirigée, les microcristaux de calcite se soudent et grossissent par recristallisation thermique. Le calcaire se transforme en marbre, roche massive et cristalline."
+        }
+      ],
+      "formules": [
+        "\\text{Calcaire } (CaCO_3) \\xrightarrow{\\text{Chaleur}} \\text{Marbre (cristallisation grenue)}"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Caracterisation des types de metamorphisme",
+      "enonce": "Dans la region de Kedougou, un pluton granitique s'est mis en place au sein de series sedimentaires argileuses anciennes. A proximite immediate du contact magmatique, les geologues observent une roche dure, sans plan de foliation visible, composee de mineraux recristallises. A quelques dizaines de kilometres de la, dans une zone de cisaillement tectonique, les roches presentent un feuilletage serre avec des paillettes de micas orientees. Identifiez le type de metamorphisme correspondant a chacun de ces deux affleurements.",
+      "corrige_etapes": [
+        "Etape 1 : Analyser le premier affleurement. La presence d'un pluton magmatique chaud et l'absence de deformation orientee caracterisent une action thermique localisee. Il s'agit d'un metamorphisme de contact.",
+        "Etape 2 : Analyser le second affleurement. La presence d'un cisaillement tectonique et d'un feuilletage marque indique l'intervention de fortes contraintes dirigees associees a une elevation thermique. Il s'agit d'un metamorphisme regional."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Ordre de sequence du metamorphisme regional",
+      "enonce": "Classez les roches metamorphiques suivantes par ordre croissant d'intensite du metamorphisme regional : Micaschiste, Gneiss, Schiste. Precisez pour chacune le facteur dominant de leur texture.",
+      "corrige_etapes": [
+        "Etape 1 : Identifier le plus faible degre. Le schiste possede un feuilletage fin du a la presence de mineraux argileux et micas orientes sous pression moderee.",
+        "Etape 2 : Identifier le degre intermediaire. Le micaschiste presente des paillettes de mica de taille visible et un feuilletage plus net sous une pression et une temperature plus elevees.",
+        "Etape 3 : Identifier le degre eleve. Le gneiss montre un litage clair et sombre caracteristique d'une recristallisation poussee sous forte temperature et forte pression.",
+        "Etape 4 : Conclure sur l'ordre : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Etude d'une roche metamorphique locale",
+      "enonce": "Un eleve de troisieme de Dakar examine un echantillon de roche apporte d'une excursion geologique. L'echantillon montre des bandes alternees claires (riches en quartz et feldspaths) et sombres (riches en biotite). La roche ne presente aucune trace de fossiles. Expliquez pourquoi cette roche ne peut pas etre une roche sedimentaire et precisez son nom exact ainsi que son mode de formation.",
+      "corrige_etapes": [
+        "Etape 1 : Justifier l'exclusion de l'origine sedimentaire. Les roches sedimentaires presentent souvent une stratification horizontale et peuvent contenir des fossiles. L'alternance de lits mineraux cristallins sans fossiles exclut cette hypothese.",
+        "Etape 2 : Reconnaitre la texture. L'alternance de lits clairs et sombres est le litage gneissique typique.",
+        "Etape 3 : Nommer la roche et son origine. Il s'agit d'un gneiss, issu d'un metamorphisme regional de tres haut degre (transformation poussee d'une roche initiale sous l'effet combine d'une forte pression dirigee et d'une temperature elevee en profondeur)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schema annote d'un echantillon de gneiss mettant en evidence l'alternance des lits clairs (quartz/feldspath) et sombres (biotite)."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Synthese sur le metamorphisme et le BFEM",
+      "enonce": "Le defi des geologues au Senegal est de cartographier l'histoire geologique du basemen precambrien. On vous soumet un texte decrivant la transformation d'une argile initiale en une serie metamorphique complete. Redigez un paragraphe scientifique argumentant pourquoi le passage d'une argile au schiste puis au gneiss se fait strictement a l'etat solide, et comparez les deux grands types de metamorphisme etudies en classe.",
+      "corrige_etapes": [
+        "Etape 1 : Definir le cadre de la transformation a l'etat solide (absence de fusion, maintien de la cohésion minerale malgre la recristallisation).",
+        "Etape 2 : Comparer le metamorphisme de contact (local, thermique, sans deformation majeure, ex: corneenne) et le metamorphisme regional (general, lie aux chaines de montagnes, pression + temperature, ex: schiste, micaschiste, gneiss).",
+        "Etape 3 : Conclure sur la complementarite de ces mecanismes dans la dynamique interne de la Terre."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que le metamorphisme en geologie ?",
+      "options": [
+        "Une fusion totale de la roche en magma",
+        "Une transformation a l'etat solide d'une roche sous l'effet de P et T",
+        "Une alteration par l'eau de pluie en surface",
+        "La sedimentation de particules au fond d'un ocean"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le metamorphisme transforme la roche sans fusion totale, uniquement a l'etat solide grace a la modification de la pression et de la temperature."
+    },
+    {
+      "question": "Quel facteur caracterise principalement le metamorphisme de contact ?",
+      "options": [
+        "Une pression lithostatique extreme sans chaleur",
+        "La chaleur diffusee par un magma en fusion",
+        "L'action exclusive des eaux souterraines",
+        "Les seismes de faible magnitude"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le metamorphisme de contact est essentiellement thermique, provoque par la chaleur d'un magma intrusif sur l'encaissant."
+    },
+    {
+      "question": "Parmi ces roches, laquelle est issue d'un metamorphisme regional de fort degre ?",
+      "options": [
+        "Le calcaire",
+        "L'argile",
+        "Le gneiss",
+        "Le schiste"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le gneiss represente un degre avance de metamorphisme regional, caracterise par un litage clair et sombre distinct."
+    },
+    {
+      "question": "Comment appelle-t-on la roche formee par le metamorphisme de contact d'un calcaire pur ?",
+      "options": [
+        "Le marbre",
+        "Le basalte",
+        "Le gres",
+        "Le granite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le marbre est la roche metamorphique non feuilletee issue de la recristallisation thermique du calcaire."
+    },
+    {
+      "question": "Quelle est la sequence correcte du metamorphisme regional par ordre d'intensite croissante ?",
+      "options": [
+        "Gneiss $\\rightarrow$ Micaschiste $\\rightarrow$ Schiste",
+        "Schiste $\\rightarrow$ Gneiss $\\rightarrow$ Micaschiste",
+        "Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss",
+        "Micaschiste $\\rightarrow$ Schiste $\\rightarrow$ Gneiss"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'intensite croissante de la pression et de la temperature conduit du schiste au micaschiste puis au gneiss."
+    },
+    {
+      "question": "Laquelle de ces propositions decrit la pression dirigee ?",
+      "options": [
+        "Une pression egale dans toutes les directions",
+        "Une contrainte mecanique anisotrope liee aux mouvements tectoniques",
+        "La pression exercee par l'atmosphere terrestre",
+        "La pression de l'eau dans les pores des roches"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pression dirigee est anisotrope et s'exerce preferentiellement dans une direction, favorisant l'orientation des mineraux."
+    }
+  ],
+  "fiche_memo": [
+    "Le metamorphisme est une transformation mineralogique et texturale a l'etat solide.",
+    "Les deux moteurs principaux sont la temperature (chaleur) et la pression (lithostatique et dirigee).",
+    "Le metamorphisme de contact est thermique et localise au voisinage d'un magma (ex: marbre, corneenne).",
+    "Le metamorphisme regional est general et associe aux chaines de montagnes (zones de subduction ou collision).",
+    "La sequence regionale classique est : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss.",
+    "Il n'y a jamais de fusion totale lors du metamorphisme, contrairement au magmatisme."
+  ],
+  "lexique": [
+    {
+      "terme": "Metamorphisme",
+      "definition": "Transformation a l'etat solide d'une roche preexistante sous l'effet de la variation de temperature et/ou de pression."
+    },
+    {
+      "terme": "Protolithe",
+      "definition": "Roche initiale preexistante qui va subir le metamorphisme."
+    },
+    {
+      "terme": "Metamorphisme de contact",
+      "definition": "Transformation thermique d'une roche encastrant un magma en fusion."
+    },
+    {
+      "terme": "Metamorphisme regional",
+      "definition": "Transformation affectant de vastes surfaces sous l'effet combine de la temperature et de fortes contraintes tectoniques."
+    },
+    {
+      "terme": "Schistosite",
+      "definition": "Propriete d'une roche de se diviser en plan paralleles sous l'effet de la pression dirigee."
+    },
+    {
+      "terme": "Gneiss",
+      "definition": "Roche metamorphique de haut degre caracterisee par une alternance de lits clairs et sombres."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Thème IV — Tectonique des plaques",
+  "resume_court": "Etude approfondie de la formation des roches metamorphiques a l'etat solide sous l'effet de la pression et de la temperature, distinguant le metamorphisme de contact et le metamorphisme regional."
+}

@@ -1,0 +1,250 @@
+{
+  "id": "3eme-ang-08-reported-speech",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Discours direct et discours rapporté (Reported Speech)",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Appliquer la concordance des temps (backshift) lorsque le verbe introducteur est au passe",
+    "Adapter les pronoms, les adjectifs possessifs et les reperes de temps et de lieu",
+    "Rapporter des declarations, des questions (if / wh-) et des ordres (told + to + BV)"
+  ],
+  "prerequis": [
+    "Maitrise des temps du passe et du present en anglais",
+    "Connaissance des pronoms personnels et possessifs",
+    "Utilisation des reperes temporels et spatiaux de base"
+  ],
+  "sections": [
+    {
+      "titre": "1. La concordance des temps et des reperes",
+      "explication_complete": [
+        "Le passage du discours direct au discours rapporte (Reported Speech) en anglais necessite des transformations structurelles et morphologiques rigoureuses lorsque le verbe introducteur (say, tell, ask, etc.) est au passe. Ce phenomene, appele backshift (recul des temps), consiste a decaler le verbe d'un cran vers le passe.",
+        "Outre le verbe, les elements contextuels tels que les pronoms personnels et possessifs doivent etre adaptes en fonction du locuteur et de l'interlocuteur. De meme, les indicateurs de temps et de lieu subissent une modification systematique pour refleter le decalage spatiotemporel entre l'enonciation initiale et le moment ou elle est rapportee."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Regle generale du backshift",
+          "contenu": "Present simple -> Past simple. Present continuous -> Past continuous. Past simple / Present perfect -> Past perfect. Will -> Would. Can -> Could. Must -> Had to."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation d'une declaration au passe",
+          "contenu": "Discours direct : Fatou said, \"I live in Dakar.\"\nDiscours rapporte : Fatou said that she lived in Dakar.",
+          "conclusion": "Le present simple 'live' devient le past simple 'lived', et le pronom 'I' devient 'she'."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Absence de modification du temps",
+          "contenu": "Si le verbe introducteur est au present (ex: he says) ou si l'enonce exprime une verite generale intemporelle, il n'y a pas de recul des temps."
+        }
+      ],
+      "formules": [
+        "Present Simple -> Past Simple",
+        "Present Continuous -> Past Continuous",
+        "Past Simple -> Past Perfect",
+        "Will -> Would"
+      ]
+    },
+    {
+      "titre": "2. Rapporter des questions",
+      "explication_complete": [
+        "Pour rapporter une question en anglais, la structure interrogative directe (inversion sujet-auxiliaire) disparait au profit d'une structure affirmative classique (Sujet + Verbe). Le point d'interrogation est supprime.",
+        "On distingue deux types de questions : les questions fermees (yes/no questions), qui necessitent l'utilisation de 'if' ou 'whether', et les questions ouvertes (wh- questions), qui conservent le mot interrogatif d'origine (what, where, when, who, how)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Methode pour rapporter une Yes/No question",
+          "contenu": "1. Utiliser un verbe introducteur adapte (asked, wanted to know). 2. Introduire la proposition avec 'if'. 3. Appliquer le backshift et modifier les pronoms. 4. Mettre le sujet avant le verbe."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple de Yes/No question",
+          "contenu": "Discours direct : The teacher asked, \"Do you understand the lesson?\"\nDiscours rapporte : The teacher asked if I understood the lesson.",
+          "conclusion": "L'auxiliaire 'do' disparait, 'you' devient 'I', et 'understand' devient 'understood'."
+        }
+      ],
+      "formules": [
+        "Verbe introducteur + if / whether + Sujet + Verbe (modifie)"
+      ]
+    },
+    {
+      "titre": "3. Rapporter des ordres et des demandes",
+      "explication_complete": [
+        "Les ordres, les requetes et les conseils en discours direct se rapportent generalement a l'aide de la structure infinitive : verbe introducteur (tell, order, ask, advise) suivi d'un complement d'objet (la personne a qui l'on s'adresse) et de l'infinitif precede de 'to' (to + base verbale).",
+        "Pour les ordres negatifs (interdictions), on utilise la structure 'not to' suivie de la base verbale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure des ordres et interdictions",
+          "contenu": "Ordre positif : Subject + told + object + to + BV.\nOrdre negatif : Subject + told + object + not to + BV."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Exemple d'ordre rapporte",
+          "contenu": "Discours direct : The police officer said to the driver, \"Show me your license.\"\nDiscours rapporte : The police officer told the driver to show him his license.",
+          "conclusion": "L'imperatif 'show' devient l'infinitif 'to show'."
+        }
+      ],
+      "formules": [
+        "told + complement + to + BV",
+        "told + complement + not to + BV"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Transformation de declarations simples",
+      "enonce": "Mettez les phrases suivantes au discours rapporte en commencant par les mots suggeres.\n1. Ousmane said, \"I bought a new car in Thies yesterday.\"\n2. Aminata said, \"We are studying English now.\"",
+      "corrige_etapes": [
+        "1. Identifier le verbe introducteur (said) et appliquer le backshift.",
+        "2. Transformer 'I' en 'he', 'bought' (past simple) en 'had bought' (past perfect), et 'yesterday' en 'the day before'. Phrase : Ousmane said that he had bought a new car in Thies the day before.",
+        "3. Transformer 'We' en 'they', 'are studying' en 'were studying', et 'now' en 'then'. Phrase : Aminata said that they were studying English then."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rapporter des questions ouvertes et fermees",
+      "enonce": "Transformez les questions directes en discours rapporte.\n1. The tourist asked, \"Where is the railway station in Dakar?\"\n2. Mother asked, \"Did you eat the last piece of mbakhalou saloum?\"",
+      "corrige_etapes": [
+        "1. Pour la question en Wh-, conserver 'where', placer le sujet 'the railway station' avant le verbe 'was'. Phrase : The tourist asked where the railway station was in Dakar.",
+        "2. Pour la question fermee, utiliser 'if', transformer 'you' en 'I', et le past simple 'did eat' en past perfect 'had eaten'. Phrase : Mother asked if I had eaten the last piece of mbakhalou saloum."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Rapporter des ordres au marche de Tilene",
+      "enonce": "Convertissez les enonces suivants en discours rapporte en utilisant 'told' ou 'asked'.\n1. The vendor said to the customer, \"Don't touch these mangoes!\"\n2. The coach said to the players, \"Train hard for the final match at Demba Diop stadium.\"",
+      "corrige_etapes": [
+        "1. Ordre negatif : utiliser 'told + customer + not to touch'. Transformer 'these' en 'those'. Phrase : The vendor told the customer not to touch those mangoes.",
+        "2. Ordre positif : utiliser 'told + players + to train'. Phrase : The coach told the players to train hard for the final match at Demba Diop stadium."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Exercice type BFEM - Dialogue mixte",
+      "enonce": "Rapportez les dialogues suivants en un paragraphe coherent :\nIdrissa said to his friend, \"I will travel to Saint-Louis tomorrow. Will you come with me?\"\nHis friend replied, \"Yes, I will.\"",
+      "corrige_etapes": [
+        "1. Rapporter la declaration d'Idrissa : Idrissa told his friend that he would travel to Saint-Louis the next day.",
+        "2. Rapporter sa question : He asked if his friend would go with him.",
+        "3. Rapporter la reponse de l'ami : His friend replied that he would."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel temps remplace le present simple (Present Simple) dans le discours rapporte ?",
+      "options": [
+        "Past Simple",
+        "Present Continuous",
+        "Past Perfect",
+        "Future Simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lors du backshift, le present simple devient systematiquement le past simple."
+    },
+    {
+      "question": "Comment traduit-on l'indicateur de temps 'tomorrow' dans le discours rapporte ?",
+      "options": [
+        "the day before",
+        "the next day",
+        "that day",
+        "yesterday"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Tomorrow' se transforme en 'the next day' ou 'the following day'."
+    },
+    {
+      "question": "Quel mot introducteur utilise-t-on pour rapporter une question fermee (Yes/No question) ?",
+      "options": [
+        "what",
+        "that",
+        "if",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "On utilise 'if' ou 'whether' pour introduire une question fermee."
+    },
+    {
+      "question": "Quelle structure utilise-t-on pour rapporter un ordre positif ?",
+      "options": [
+        "told + object + that + BV",
+        "told + object + to + BV",
+        "said + to + BV",
+        "asked + that + object"
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure standard pour un ordre est 'told' suivi d'un complement et de l'infinitif en 'to'."
+    },
+    {
+      "question": "Que devient 'now' dans le discours rapporte ?",
+      "options": [
+        "then",
+        "there",
+        "that",
+        "ago"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'adverbe de temps 'now' devient 'then'."
+    },
+    {
+      "question": "Dans quel cas n'effectue-t-on PAS de backshift ?",
+      "options": [
+        "Quand le verbe introducteur est au passe",
+        "Quand le verbe introducteur est au present",
+        "Quand il s'agit d'une question",
+        "Quand il s'agit d'un ordre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si le verbe introducteur est au present (ex: he says), les temps ne changent pas."
+    }
+  ],
+  "fiche_memo": [
+    "Le discours rapporte (Reported Speech) transmet des paroles sans utiliser les guillemets.",
+    "Le backshift consiste a reculer le verbe d'un cran vers le passe quand le verbe introducteur est au passe.",
+    "Les pronoms et adjectifs possessifs s'ajustent logiquement selon le locuteur.",
+    "Les repères temporels changent : yesterday -> the day before, tomorrow -> the next day.",
+    "Pour les questions fermees, on utilise 'if' et l'ordre des mots devient sujet + verbe.",
+    "Pour les ordres, on utilise la structure 'told + complement + to + BV'."
+  ],
+  "lexique": [
+    {
+      "terme": "Backshift",
+      "definition": "Recul des temps verbaux lors du passage du discours direct au discours rapporte."
+    },
+    {
+      "terme": "Direct speech",
+      "definition": "Discours direct rapportant les paroles exactes prononcees, encadrees par des guillemets."
+    },
+    {
+      "terme": "Reported speech",
+      "definition": "Discours indirect ou rapporte qui resume ou transmet des propos anterieurs."
+    },
+    {
+      "terme": "Introductory verb",
+      "definition": "Verbe introducteur (say, tell, ask) qui introduit le discours rapporte."
+    },
+    {
+      "terme": "Yes/No question",
+      "definition": "Question fermee a laquelle on repond par oui ou par non."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude complete du discours rapporte en anglais, couvrant la concordance des temps, la transformation des questions et des ordres pour les eleves de troisieme."
+}

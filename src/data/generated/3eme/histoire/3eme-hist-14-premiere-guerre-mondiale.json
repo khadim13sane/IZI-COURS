@@ -1,0 +1,224 @@
+{
+  "id": "3eme-hist-14-premiere-guerre-mondiale",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 14,
+  "titre_chapitre": "La première guerre mondiale : causes et conséquences",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les causes profondes et l'etincelle de Sarajevo",
+    "Caracteriser la guerre totale et la participation des colonies",
+    "Analyser le bilan et les consequences geopolitiques mondiales"
+  ],
+  "prerequis": [
+    "Imperialisme et colonialisme en Afrique au XIXe siecle",
+    "Conflits europeens et alliances de la fin du XIXe siecle"
+  ],
+  "sections": [
+    {
+      "titre": "1. Les causes de la Grande Guerre",
+      "explication_complete": [
+        "La Premiere Guerre mondiale, appelee aussi la Grande Guerre, trouve ses origines dans des tensions accumulees de longue date entre les puissances europeennes. L'imperialisme colonial engendre des rivalites acerees pour le controle des territoires en Afrique et en Asie. Les crises marocaine et balkanique illustrent parfaitement ces confrontations d'interets.",
+        "Parallelement, le nationalisme exacerbe les passions. L'Alsace-Lorraine, annexion allemande de 1871, reste une source permanente de revanchisme francais. Dans les Balkans, le panslavisme soutenu par la Russie se heurte aux ambitions de l'Autriche-Hongrie.",
+        "Enfin, la course aux armements et la constitution d'un systeme d'alliances rigides (la Triple-Entente et la Triple-Alliance) transforment le moindre incident regional en un conflit generalise. L'attentat de Sarajevo du 28 juin 1914 constitue l'etincelle fatale qui met le feu aux poudres."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le systeme des alliances",
+          "contenu": "L'Europe est divisee en deux blocs antagonistes : la Triple-Alliance (Allemagne, Autriche-Hongrie, Italie) et la Triple-Entente (France, Royaume-Uni, Russie). L'engrenage des alliances automatiques transforme une crise locale en guerre continentale.",
+          "conclusion": "La solidarite militaire l'emporte sur la diplomatie."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Causes profondes versus etincelle",
+          "contenu": "Ne pas confondre l'assassinat de l'archiduc Francois-Ferdinand a Sarajevo avec les causes profondes du conflit. L'attentat n'est que le pretexte declencheur d'une guerre dont les fondements economiques et territoriaux etaient deja poses depuis des decennies."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Une guerre totale et mondiale (1914-1918)",
+      "explication_complete": [
+        "La Grande Guerre revet le caractere inedit de guerre totale. Elle mobilise toutes les ressources economiques, scientifiques, psychologiques et humaines des Etats belligerants. L'economie est entierement orientee vers l'effort de guerre : reconversion des usines, rationnement, emprunts nationaux et travail des femmes.",
+        "Sur le plan militaire, l'enlisement conduit a la guerre de position dans les tranchees, ou les soldats subissent l'horreur des nouvelles armes de destruction : gaz asphyxiants, artillerie lourde, mitrailleuses, chars et aviation. Les batailles de Verdun et de la Somme symbolisent cette boucherie industrielle.",
+        "Le conflit est mondial par la participation des colonies. La France et le Royaume-Uni font massivement appel a leurs empires. Des centaines de milliers de soldats et de travailleurs coloniaux, notamment les fameux Tirailleurs Senegalais en provenance d'Afrique Occidentale Francaise (AOF), sont deplaces sur les fronts europeens et dans les usines."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une notion de guerre totale",
+          "contenu": "Pour demontrer qu'il s'agit d'une guerre totale, il faut mobiliser quatre dimensions : militaire (armees de masse, nouvelles armes), economique (mobilisation industrielle), psychologique (propagande, bourrage de crane) et sociale (role des civils et des femmes)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La contribution des colonies",
+          "contenu": "L'AOF fournit plus de 200 000 hommes engages comme combattants ou travailleurs. Blaise Diagne, premier depute noir africain elu a l'Assemblee nationale francaise, joue un role cle dans le recrutement de 1918 en echange de promesses d'assimilation et de citoyennete.",
+          "conclusion": "Les colonies paient un lourd tribut humain et economique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les consequences et l'eveil des colonies",
+      "explication_complete": [
+        "Le bilan de la Premiere Guerre mondiale est desastreux. On denombre environ 10 millions de morts, des millions de mutiles et de traumatises, ainsi qu'une ruine economique totale de l'Europe qui perd sa suprematie financiere au profit des Etats-Unis.",
+        "Sur le plan geopolitique, les traites de paix, en particulier le traite de Versailles signe en juin 1919, redessinent la carte de l'Europe. Les grands empires autoritaires (allemand, austro-hongrois, ottoman, russe) s'effondrent au profit de nouveaux Etats-nations. La Societe des Nations (SDN) est creee pour maintenir la paix internationale.",
+        "Pour les colonies, la guerre marque le debut de la prise de conscience nationaliste. Les anciens combattants africains, ayant combattu aux cotes des Europeens et constate leurs faiblesses, reviennent avec un esprit critique nouveau. C'est le debut de l'eveil politique en Afrique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les decisions du traite de Versailles",
+          "contenu": "L'Allemagne est consideree comme seule responsable du conflit. Elle subit de lourdes sanctions territoriales (perte de l'Alsace-Lorraine et de ses colonies), militaires (diminution drastique de son armee) et financieres (reparations de guerre faramineuses).",
+          "conclusion": "Ce traite est qualifie de 'dikte' par les Allemands, nourrissant un esprit de revanche."
+        }
+      ],
+      "formules": []
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Definition et identification des causes",
+      "enonce": "Definissez les notions de 'Triple-Entente' et de 'guerre totale'. Expliquez en deux lignes pourquoi l'attentat de Sarajevo n'est qu'un element declencheur.",
+      "corrige_etapes": [
+        "1. Triple-Entente : alliance militaire unissant la France, le Royaume-Uni et la Russie face a la Triple-Alliance.",
+        "2. Guerre totale : conflit mobilisant l'ensemble des ressources humaines, economiques, militaires et psychologiques d'une nation.",
+        "3. L'attentat de Sarajevo : il declenche le jeu des alliances automatiques, mais les rivalites imperialistes et nationalistes rendaient la guerre inévitable depuis des annees."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Le role des Tirailleurs Senegalais",
+      "enonce": "A partir de l'exemple des colonies de l'AOF, analysez les raisons de la participation africaine a la Grande Guerre et les consequences de cet engagement pour Saint-Louis ou Dakar.",
+      "corrige_etapes": [
+        "1. Contexte : la France colonialiste a un besoin urgent de main-d'oeuvre et de chair a canon pour compenser ses pertes demographiques.",
+        "2. Acteurs : recrutement force ou negocie par les chefs traditionnels et des figures politiques comme Blaise Diagne.",
+        "3. Consequences : deuil dans les familles, arrivee d'une conscience politique nouvelle chez les anciens combattants a leur retour au Senegal."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte geographique stylisee montrant les flux de mobilisation des troupes depuis les territoires de l'AOF vers les fronts de la Somme et de Verdun en Europe."
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique : Le bilan de la Grande Guerre",
+      "enonce": "Redigez un paragraphe argumente montrant comment la Premiere Guerre mondiale a transforme durablement la geographie politique de l'Europe et fragilise les empires coloniaux.",
+      "corrige_etapes": [
+        "1. Introduction : enonce du sujet et annonce du plan (chute des empires europeens et eveil des nationalismes coloniaux).",
+        "2. Argument 1 : L'effondrement des quatre grands empires (allemand, austro-hongrois, russe, ottoman) et la creation de nouveaux Etats par le traite de Versailles.",
+        "3. Argument 2 : La montee du desenchantement et des revendications d'autonomie dans les colonies face au mythe de la superiorite europeenne brise par la guerre.",
+        "4. Conclusion : Bilan general du basculement geopolitique mondial."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la date exacte de l'attentat de Sarajevo ?",
+      "options": [
+        "28 juin 1914",
+        "11 novembre 1918",
+        "28 juin 1919",
+        "1er aout 1914"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'archiduc Francois-Ferdinand est assassine a Sarajevo le 28 juin 1914, declenchant la crise de l'ete 1914."
+    },
+    {
+      "question": "Quels pays composaient initialement la Triple-Entente ?",
+      "options": [
+        "Allemagne, Autriche-Hongrie, Italie",
+        "France, Royaume-Uni, Russie",
+        "France, Allemagne, Russie",
+        "Etats-Unis, Royaume-Uni, France"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Triple-Entente regroupait la France, le Royaume-Uni et l'Empire russe."
+    },
+    {
+      "question": "Que signifie l'expression 'guerre totale' ?",
+      "options": [
+        "Une guerre qui dure exactement quatre ans",
+        "Une guerre restreinte aux zones frontalieres",
+        "Une guerre mobilisant toutes les ressources militaires, economiques, humaines et psychologiques",
+        "Une guerre menee uniquement par l'armee de terre"
+      ],
+      "correctIndex": 2,
+      "explanation": "La guerre totale implique toute la societe et l'economie des pays belligerants."
+    },
+    {
+      "question": "Quel homme politique senegalais a joue un grand role dans le recrutement des troupes en 1918 ?",
+      "options": [
+        "Lamine Senghor",
+        "Blaise Diagne",
+        "Valentin Drane",
+        "Leopold Sedar Senghor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blaise Diagne est nomme commissaire general de la Republique charge du recrutement indigene en 1918."
+    },
+    {
+      "question": "Quel traite officialise les sanctions contre l'Allemagne en 1919 ?",
+      "options": [
+        "Le traite de Paris",
+        "Le traite de Versailles",
+        "Le traite de Berlin",
+        "Le traite de Sarajevo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le traite de Versailles est signe le 28 juin 1919 et impose de lourdes conditions a l'Allemagne."
+    },
+    {
+      "question": "Quelle organisation internationale est creee en 1919 pour preserver la paix ?",
+      "options": [
+        "L'ONU",
+        "L'OIT",
+        "La SDN",
+        "L'Union Africaine"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Societe des Nations (SDN) est fondee en 1919 a l'initiative du president americain Woodrow Wilson."
+    }
+  ],
+  "fiche_memo": [
+    "1914-1918 : Duree de la Premiere Guerre mondiale.",
+    "28 juin 1914 : Attentat de Sarajevo et declenchement du conflit.",
+    "Guerre totale : Mobilisation generale de l'economie, de la societe et des armees.",
+    "Tirailleurs senegalais : Soldats africains enroles dans l'armee francaise.",
+    "28 juin 1919 : Signature du traite de Versailles.",
+    "SDN : Creation de la Societe des Nations pour eviter de nouvelles guerres."
+  ],
+  "lexique": [
+    {
+      "terme": "Guerre de tranchees",
+      "definition": "Mode de combat ou les soldats s'enterrent dans des fosses pour se proteger du feu ennemi."
+    },
+    {
+      "terme": "Imperialisme",
+      "definition": "Politique d'expansion visant a etablir une domination politique et economique sur d'autres territoires."
+    },
+    {
+      "terme": "Nationalisme",
+      "definition": "Exaltation de la nation, sentiment d'appartenance et volonte d'independance ou de suprematie."
+    },
+    {
+      "terme": "Arriere",
+      "definition": "Ensemble des populations civiles qui travaillent a l'exterieur des zones de combat pour soutenir l'effort de guerre."
+    },
+    {
+      "terme": "Reparations de guerre",
+      "definition": "Sommes d'argent ou biens payes par le vaincu aux vainqueurs pour reparer les dommages causes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Programme officiel",
+  "resume_court": "Etude des causes, du deroulement en tant que guerre totale et des consequences geopolitiques et coloniales de la Premiere Guerre mondiale (1914-1918)."
+}
