@@ -1,89 +1,177 @@
 {
   "id": "tle-maths-19-courbes-parametrees",
   "niveau": "terminale",
-  "serie": "S1-S3",
+  "serie": "S1",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 19,
   "titre_chapitre": "Courbes paramétrées dans le plan",
+  "resume_court": "Courbes paramétrées $M(t) = (x(t) ; y(t))$, réduction du domaine d’étude par périodicité et symétries, vecteur dérivé $\\vec{V}(t) = (x'(t) ; y'(t))$, tangentes horizontales/verticales/obliques, points stationnaires, branches infinies et tracé à partir du tableau de variations conjoint.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Réduire l'intervalle d'étude d'une courbe paramétrée M(t) = (x(t), y(t)) par périodicité et symétries",
-    "Étudier conjointement x'(t) et y'(t) et tracer le tableau de variations double",
-    "Déterminer les tangentes (verticale, horizontale, oblique) et les points stationnaires"
+    "Réduire l’intervalle d’étude d’une courbe paramétrée $M(t) = (x(t) ; y(t))$ en exploitant la périodicité et les symétries (axes, origine, première bissectrice).",
+    "Dresser le tableau de variations conjoint de $x(t)$ et $y(t)$ à partir des signes de $x'(t)$ et $y'(t)$.",
+    "Déterminer les vecteurs directeurs des tangentes (horizontales, verticales, obliques) et étudier les points stationnaires ($x'(t_0) = y'(t_0) = 0$).",
+    "Étudier les branches infinies (asymptotes horizontales, verticales, obliques) et tracer avec précision la courbe complète."
   ],
   "prerequis": [
-    "Calcul différentiel et étude des fonctions d'une variable réelle",
-    "Calcul vectoriel dans le plan muni d'un repère orthonormé",
-    "Trigonométrie et fonctions circulaires"
+    "Étude complète des fonctions d’une variable réelle (limites, dérivées, variations).",
+    "Fonctions trigonométriques ($\\cos, \\sin$) : parité et périodicité.",
+    "Géométrie analytique plane : vecteurs directeurs et équations de droites."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $x(-t) = x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
+      "options": ["Symétrie par rapport à $(Oy)$", "Symétrie par rapport à $(Ox)$", "Symétrie centrale par rapport à $O$", "Aucune symétrie"],
+      "correctIndex": 1,
+      "explanation": "$M(-t) = (x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’axe des abscisses $(Ox)$."
+    },
+    {
+      "question": "Si $x'(t_0) = 0$ et $y'(t_0) = 3 \\neq 0$, quelle est la direction de la tangente au point $M(t_0)$ ?",
+      "options": ["Horizontale", "Verticale", "De pente $3$", "Point stationnaire"],
+      "correctIndex": 1,
+      "explanation": "Le vecteur tangent $\\vec{V}(t_0) = (0 ; 3)$ est vertical : la tangente en $M(t_0)$ est verticale."
+    },
+    {
+      "question": "Quelle est la période commune de $x(t) = \\cos t$ et $y(t) = \\sin(2t)$ ?",
+      "options": ["$\\pi$", "$2\\pi$", "$4\\pi$", "$\\frac{\\pi}{2}$"],
+      "correctIndex": 1,
+      "explanation": "$\\cos t$ est $2\\pi$-périodique et $\\sin(2t)$ est $\\pi$-périodique ; la période commune est $\\operatorname{PPCM}(2\\pi, \\pi) = 2\\pi$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Généralités et réduction du domaine d'étude",
-      "explication_complete": [
-        "Soit $(O, \\vec{i}, \\vec{j})$ un repère orthonormé du plan affine euclidien. Une courbe paramétrée est définie par l'ensemble des points $M(t)$ dont les coordonnées $(x(t), y(t))$ dépendent d'un paramètre réel $t$ appartenant à un ensemble de définition $D \\subset \\mathbb{R}$.",
-        "L'application $t \\mapsto \\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}$ est appelée chemin ou fonction vectorielle. L'étude complète d'une telle courbe nécessite de déterminer son domaine de définition, puis de le réduire en exploitant les éventuelles propriétés de périodicité ou de symétrie des fonctions $x$ et $y$."
+      "titre": "1. Définition et réduction du domaine d’étude",
+      "introduction": [
+        "Contrairement à une courbe représentative $y = f(x)$ (qui ne peut pas se recouper verticalement), une courbe paramétrée $t \\mapsto M(t) = (x(t) ; y(t))$ décrit la trajectoire d’un mobile dans le plan au cours du temps $t$ : elle peut former des boucles, des points de rebroussement ou des courbes fermées (cercle, ellipse, Lissajous)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Périodicité et réduction de l'intervalle d'étude",
-          "contenu": "Si les fonctions $x(t)$ et $y(t)$ sont périodiques de période $T$ ($x(t+T) = x(t)$ et $y(t+T) = y(t)$ pour tout $t \\in D$), alors la courbe est tracée entièrement lorsque $t$ décrit un intervalle de longueur $T$, par exemple $[t_0, t_0 + T]$."
+          "numero": "1.1",
+          "titre": "Domaine de définition et périodicité",
+          "contenu": [
+            "Le domaine de définition de la courbe est $D = D_x \\cap D_y$.",
+            "Si $x$ et $y$ admettent une période commune $T > 0$ (c’est-à-dire $M(t + T) = M(t)$ pour tout $t$), la courbe entière est parcourue sur n’importe quel intervalle de longueur $T$ (par exemple $[0 ; T]$ ou $[-T/2 ; T/2]$)."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Recherche de symétries",
-          "contenu": "Soit $t_0$ une valeur remarquable du paramètre. Pour tout $t$ du domaine, on étudie le point associé à $t_0 + h$ et $t_0 - h$ :\n- Symétrie par rapport à l'axe $(O, \\vec{i})$ : si $x(t_0 - h) = x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$.\n- Symétrie par rapport à l'axe $(O, \\vec{j})$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = y(t_0 + h)$.\n- Symétrie par rapport à l'origine $O$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$."
+          "numero": "1.2",
+          "titre": "Tableau des symétries classiques pour réduire l’intervalle d’étude",
+          "contenu": [
+            "Avant de dériver, comparez toujours $M(-t)$, $M(\\pi - t)$, $M(\\pi + t)$ ou $M(1/t)$ à $M(t)$ afin de diviser la taille du domaine d’étude par $2$ ou par $4$ !"
+          ],
+          "tableau": {
+            "headers": ["Relation sur $x(t')$ et $y(t')$", "Transformation géométrique", "Symétrie de la courbe"],
+            "rows": [
+              ["$x(t') = x(t)$ et $y(t') = -y(t)$", "Réflexion d’axe $(Ox)$", "Axe $(Ox)$"],
+              ["$x(t') = -x(t)$ et $y(t') = y(t)$", "Réflexion d’axe $(Oy)$", "Axe $(Oy)$"],
+              ["$x(t') = -x(t)$ et $y(t') = -y(t)$", "Symétrie centrale de centre $O$", "Centre $O$"],
+              ["$x(t') = y(t)$ et $y(t') = x(t)$", "Réflexion d’axe $y = x$", "Première bissectrice $(y = x)$"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "\\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}",
-        "x(t+T) = x(t) \\quad \\text{et} \\quad y(t+T) = y(t)"
       ]
     },
     {
-      "titre": "2. Dérivées, vecteur vitesse et tableau de variations double",
-      "explication_complete": [
-        "Pour étudier le sens de variation des coordonnées et la direction de la tangente, on calcule les dérivées premières $x'(t)$ et $y'(t)$, supposées continues sur $D$. Le vecteur $\\vec{v}(t) = x'(t)\\vec{i} + y'(t)\\vec{j}$ est appelé vecteur vitesse ou vecteur dérivé en tout point régulier.",
-        "Le tableau de variations double est un outil synthétique qui regroupe sur des lignes distinctes les valeurs de $t$, le signe de $x'(t)$, les variations de $x(t)$, le signe de $y'(t)$ et les variations de $y(t)$."
+      "titre": "2. Dérivation vectorielle, tangentes et tableau de variations conjoint",
+      "introduction": [
+        "En cinématique, le vecteur dérivé $\\vec{V}(t) = (x'(t) ; y'(t))$ est le vecteur vitesse du mobile à l’instant $t$ : lorsqu’il est non nul, il dirige exactement la tangente à la trajectoire !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition du point stationnaire",
-          "contenu": "Un point $M(t_0)$ est dit stationnaire si le vecteur vitesse s'annule en ce point, c'est-à-dire si $\\vec{v}(t_0) = \\vec{0}$, ce qui équivaut à $x'(t_0) = 0$ et $y'(t_0) = 0$. En un tel point, la direction de la tangente nécessite une étude spécifique (utilisation des dérivées successives)."
+          "numero": "2.1",
+          "titre": "Point régulier et direction de la tangente",
+          "contenu": [
+            "Un point $M(t_0)$ est dit RÉGULIER lorsque le vecteur vitesse $\\vec{V}(t_0) = (x'(t_0) ; y'(t_0)) \\neq \\vec{0}$. La tangente en $M(t_0)$ est alors la droite passant par $M(t_0)$ et de vecteur directeur $\\vec{V}(t_0)$ :",
+            "- Si $x'(t_0) \\neq 0$ et $y'(t_0) = 0$ : tangente HORIZONTALE.",
+            "- Si $x'(t_0) = 0$ et $y'(t_0) \\neq 0$ : tangente VERTICALE.",
+            "- Si $x'(t_0) \\neq 0$ et $y'(t_0) \\neq 0$ : tangente oblique de coefficient directeur $m = \\frac{y'(t_0)}{x'(t_0)}$."
+          ],
+          "formules": [
+            "\\vec{V}(t_0) = \\begin{pmatrix} x'(t_0) \\\\ y'(t_0) \\end{pmatrix} \\neq \\vec{0} \\implies \\text{pente de la tangente } m = \\frac{y'(t_0)}{x'(t_0)} \\; (\\text{si } x'(t_0) \\neq 0)"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application au calcul vectoriel",
-          "contenu": "Considérons la courbe définie par $x(t) = \\cos(t)$ et $y(t) = \\sin(2t)$ pour $t \\in [-\\pi, \\pi]$. On a $x'(t) = -\\sin(t)$ et $y'(t) = 2\\cos(2t)$. Les points stationnaires correspondent à l'annulation simultanée de $-\\sin(t)$ et $2\\cos(2t)$, ce qui est impossible car $\\sin(t)$ et $\\cos(2t)$ ne s'annulent jamais en même temps."
+          "numero": "2.2",
+          "titre": "Tableau de variations conjoint de $x(t)$ et $y(t)$",
+          "contenu": [
+            "On regroupe sur UN SEUL tableau, pour $t$ parcourant l’intervalle réduit, les 5 lignes suivantes : $t$, signe de $x'(t)$, variations de $x(t)$, variations de $y(t)$ et signe de $y'(t)$.",
+            "On lit alors directement le sens de déplacement du point $M(t)$ sur chaque sous-intervalle : $x \\nearrow, y \\nearrow$ (vers le haut à droite), $x \\searrow, y \\nearrow$ (vers le haut à gauche), etc."
+          ]
         }
-      ],
-      "formules": [
-        "\\vec{v}(t) = \\frac{d\\vec{OM}}{dt} = x'(t)\\vec{i} + y'(t)\\vec{j}",
-        "x'(t) = \\frac{dx}{dt}, \\quad y'(t) = \\frac{dy}{dt}"
       ]
     },
     {
-      "titre": "3. Étude des tangentes et branches infinies",
-      "explication_complete": [
-        "La direction de la tangente à la courbe en un point régulier $M(t_0)$ est donnée par le vecteur $\\vec{v}(t_0)$. Si $x'(t_0) \\neq 0$, la pente de la tangente est $m = \\frac{y'(t_0)}{x'(t_0)}$.",
-        "Lorsque $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale. Lorsque $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale. Enfin, si $t$ tend vers une valeur où $x(t)$ ou $y(t)$ tend vers l'infini, on étudie les branches infinies en calculant la limite du rapport $\\frac{y(t)}{x(t)}$."
+      "titre": "3. Points stationnaires et branches infinies",
+      "introduction": [
+        "Deux situations demandent une analyse particulière : lorsque la vitesse s’annule (point stationnaire) et lorsque l’une des coordonnées tend vers l’infini (branche infinie)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Détermination de la nature de la tangente",
-          "contenu": "1. Si $x'(t_0) \\neq 0$ et $y'(t_0) \\neq 0$, la tangente est oblique de coefficient directeur $\\frac{y'(t_0)}{x'(t_0)}$.\n2. Si $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale.\n3. Si $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale."
+          "numero": "3.1",
+          "titre": "Étude d’un point stationnaire ($x'(t_0) = 0$ et $y'(t_0) = 0$)",
+          "contenu": [
+            "Lorsque $\\vec{V}(t_0) = \\vec{0}$, le vecteur vitesse ne donne pas la tangente. On cherche alors la limite du taux d’accroissement des ordonnées sur les abscisses : $m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ (ou la limite de $\\frac{y'(t)}{x'(t)}$).",
+            "Si cette limite est finie $m$, la tangente a pour pente $m$ ; si elle est infinie, la tangente est verticale. Si $x(t)$ et $y(t)$ changent tous deux de sens de variation en $t_0$, on observe un point de REBROUSSEMENT (comme sur l’astroïde)."
+          ],
+          "formules": [
+            "\\text{Point stationnaire : } \\vec{V}(t_0) = \\vec{0} \\implies m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Cas des points stationnaires",
-          "contenu": "Si $x'(t_0) = 0$ et $y'(t_0) = 0$, on ne peut pas conclure directement avec le vecteur vitesse. Il faut déterminer le premier ordre de dérivation non nul pour $x$ et $y$ et utiliser un développement limité ou le théorème des accroissements vectoriels."
+          "numero": "3.2",
+          "titre": "Branches infinies et asymptotes",
+          "contenu": [
+            "Lorsque $t \\to t_0$ (borne du domaine ou $\\pm\\infty$), trois cas se présentent :",
+            "- $x(t) \\to a$ (fini) et $y(t) \\to \\pm\\infty$ : asymptote VERTICALE $x = a$.",
+            "- $x(t) \\to \\pm\\infty$ et $y(t) \\to b$ (fini) : asymptote HORIZONTALE $y = b$.",
+            "- $x(t) \\to \\pm\\infty$ et $y(t) \\to \\pm\\infty$ : on calcule $a = \\lim \\frac{y(t)}{x(t)}$. Si $a \\in \\mathbb{R}^*$, on calcule $b = \\lim (y(t) - a x(t))$ ; si $b$ est fini, la droite $y = ax + b$ est asymptote OBLIQUE."
+          ],
+          "formules": [
+            "a = \\lim_{t \\to t_0} \\frac{y(t)}{x(t)}, \\qquad b = \\lim_{t \\to t_0} \\bigl(y(t) - a x(t)\\bigr) \\implies \\text{Asymptote } y = ax + b"
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Étude complète modèle (courbe de Lissajous)",
+      "introduction": [
+        "Appliquons l’ensemble de la démarche sur un grand classique du Baccalauréat S1 : la courbe de Lissajous en « huit »."
       ],
-      "formules": [
-        "m = \\frac{y'(t_0)}{x'(t_0)} \\quad (\\text{si } x'(t_0) \\neq 0)",
-        "\\lim_{t \\to t_0} \\frac{y(t)}{x(t)} = a"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Méthode générale en 5 étapes",
+          "contenu": [
+            "Pour réussir toute étude de courbe paramétrée, respectez cet ordre strict : (1) Domaine et réduction par périodicité/symétries ; (2) Dérivées $x'(t), y'(t)$ et tableau conjoint ; (3) Points remarquables, tangentes et points doubles ; (4) Branches infinies éventuelles ; (5) Tracé sur l’intervalle réduit puis complétion par symétries."
+          ],
+          "methode": {
+            "titre": "Réussir le tracé sans erreur",
+            "etapes": [
+              "Placer d’abord les points remarquables (extrema de $x$ et $y$, intersections avec les axes) avec leurs flèches de tangentes.",
+              "Relier les points dans l’ordre croissant de $t$ en suivant le tableau conjoint.",
+              "Appliquer les symétries trouvées à l’étape 1 pour obtenir la courbe complète."
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Exemple résolu complet : $x(t) = \\cos t$, $y(t) = \\sin(2t)$",
+          "contenu": [
+            "Étudions la courbe $(\\Gamma)$ définie sur $\\mathbb{R}$ par $x(t) = \\cos t$ et $y(t) = \\sin(2t)$."
+          ],
+          "exemple_resolu": {
+            "titre": "Étude complète de la courbe de Lissajous $x(t) = \\cos t$, $y(t) = \\sin(2t)$",
+            "enonce": "Réduire le domaine d’étude, dresser le tableau conjoint et déterminer les tangentes remarquables de $(\\Gamma)$.",
+            "etapes": [
+              "1) Période commune $2\\pi$ $\\to [-\\pi ; \\pi]$. Parité : $x(-t) = x(t)$ et $y(-t) = -y(t)$ $\\implies$ symétrie d’axe $(Ox)$, on réduit à $[0 ; \\pi]$.",
+              "2) Changement $t \\mapsto \\pi - t$ : $x(\\pi - t) = -x(t)$ et $y(\\pi - t) = \\sin(2\\pi - 2t) = -y(t)$ $\\implies$ symétrie centrale de centre $O$ ! On réduit donc à $I = \\left[0 ; \\frac{\\pi}{2}\\right]$.",
+              "3) Dérivées sur $\\left[0 ; \\frac{\\pi}{2}\\right]$ : $x'(t) = -\\sin t \\le 0$ ($x$ décroît de $1$ à $0$) ; $y'(t) = 2\\cos(2t)$ s’annule en $t = \\frac{\\pi}{4}$ ($y$ croît de $0$ à $1$ sur $[0 ; \\frac{\\pi}{4}]$ puis décroît de $1$ à $0$ sur $[\\frac{\\pi}{4} ; \\frac{\\pi}{2}]$).",
+              "4) Tangentes remarquables : en $t = 0$, $M(0) = (1 ; 0)$ et $\\vec{V}(0) = (0 ; 2)$ (tangente verticale) ; en $t = \\frac{\\pi}{4}$, $M(\\frac{\\pi}{4}) = (\\frac{\\sqrt{2}}{2} ; 1)$ et $\\vec{V}(\\frac{\\pi}{4}) = (-\\frac{\\sqrt{2}}{2} ; 0)$ (tangente horizontale) ; en $t = \\frac{\\pi}{2}$, $M(\\frac{\\pi}{2}) = (0 ; 0)$ et $\\vec{V}(\\frac{\\pi}{2}) = (-1 ; -2)$ (pente $+2$)."
+            ],
+            "verification": "La courbe complète obtenue par symétrie par rapport à $O$ puis à $(Ox)$ est un « huit couché » passant deux fois par l’origine $O$ (point double avec deux tangentes de pentes $+2$ et $-2$)."
+          }
+        }
       ]
     }
   ],
@@ -91,157 +179,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Étude d'une cardioïde simple",
-      "enonce": "Dans un repère orthonormé, on considère la courbe paramétrée définie par $x(t) = a(2\\cos(t) - \\cos(2t))$ et $y(t) = a(2\\sin(t) - \\sin(2t))$ avec $a > 0$ et $t \\in [-\\pi, \\pi]$. Déterminer la période et réduire l'intervalle d'étude.",
+      "titre": "Réduction du domaine par symétries",
+      "enonce": "Déterminer les symétries et un intervalle d’étude minimal pour :\n1) $x(t) = t^2$, $y(t) = t^3 - 3t$\n2) $x(t) = \\cos(3t)$, $y(t) = \\sin(3t)$",
       "corrige_etapes": [
-        "Étape 1 : Vérification de la périodicité. Les fonctions $x(t)$ et $y(t)$ sont $2\\pi$-périodiques.",
-        "Étape 2 : Étude de la parité par rapport à $t$. En remplaçant $t$ par $-t$, on remarque que $x(-t) = x(t)$ et $y(-t) = -y(t)$.",
-        "Étape 3 : Conclusion sur l'intervalle d'étude. La courbe est symétrique par rapport à l'axe des abscisses $(O, \\vec{i})$. On peut restreindre l'intervalle d'étude à $[0, \\pi]$."
+        "1) $x(-t) = x(t)$ et $y(-t) = -y(t)$ : symétrie par rapport à $(Ox)$. On réduit l’étude à $[0 ; +\\infty[$.",
+        "2) Période commune $\\frac{2\\pi}{3}$. De plus $x^2 + y^2 = 1$ : c’est le cercle trigonométrique parcouru $3$ fois sur $[0 ; 2\\pi]$. Par symétries $(Ox)$ et $(Oy)$, l’étude se réduit à $[0 ; \\frac{\\pi}{6}]$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Calcul des dérivées et tangentes à Dakar",
-      "enonce": "Un ingénieur à Dakar modélise la trajectoire d'un câble porteur par $x(t) = t^2 - 1$ et $y(t) = t^3 - 3t$ pour $t \\in [-2, 2]$. Déterminer le vecteur vitesse et les coordonnées des points où la tangente est horizontale.",
+      "titre": "Tangentes horizontales et verticales",
+      "enonce": "Soit $x(t) = t^2 - 2t$ et $y(t) = t^3 - 3t$ ($t \\in \\mathbb{R}$). Déterminer les points où la tangente est verticale, puis horizontale.",
       "corrige_etapes": [
-        "Étape 1 : Calcul des dérivées $x'(t) = 2t$ et $y'(t) = 3t^2 - 3$.",
-        "Étape 2 : Le vecteur vitesse est $\\vec{v}(t) = 2t\\vec{i} + (3t^2 - 3)\\vec{j}$.",
-        "Étape 3 : Une tangente horizontale correspond à $y'(t) = 0$ avec $x'(t)\\neq 0$. On a $3t^2 - 3 = 0 \\implies t = 1$ ou $t = -1$.",
-        "Étape 4 : Pour $t = 1$, $x(1) = 0$ et $y(1) = -2$. Pour $t = -1$, $x(-1) = 0$ et $y(-1) = 2$. Les points sont $(0, -2)$ et $(0, 2)$."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Représentation graphique de la courbe cubique avec ses tangentes horizontales en t = 1 et t = -1."
-    },
-    {
-      "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Recherche de points stationnaires à Thiès",
-      "enonce": "À Thiès, l'étude d'un mouvement mécanique conduit au système paramétrique suivant : $x(t) = t^3 - 3t$ et $y(t) = t^4 - 2t^2$. Étudier les points stationnaires et préciser la nature de la tangente en ces points.",
-      "corrige_etapes": [
-        "Étape 1 : Calcul des dérivées premières : $x'(t) = 3t^2 - 3$ et $y'(t) = 4t^3 - 4t$.",
-        "Étape 2 : Résolution du système $x'(t) = 0$ et $y'(t) = 0$. On obtient $t = 1$ et $ t = -1$. Ce sont des points stationnaires.",
-        "Étape 3 : Pour $t = 1$, calcul des dérivées secondes ou étude locale. La pente limite donne une tangente horizontale ou verticale selon le cas."
+        "$x'(t) = 2t - 2 = 0 \\iff t = 1$ ; $y'(1) = 3(1) - 3 = 0$ ! Attention : $t = 1$ est un point STATIONNAIRE (non une tangente verticale simple).",
+        "$y'(t) = 3t^2 - 3 = 0 \\iff t = 1$ ou $t = -1$. En $t = -1$ : $x'(-1) = -4 \\neq 0$, donc tangente horizontale au point $M(-1) = (3 ; 2)$."
       ],
       "necessite_schema": false
     },
     {
-      "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Problème complet de synthèse type BAC S1",
-      "enonce": "Dans le plan muni d'un repère orthonormé direct, on étudie la courbe paramétrée par $x(t) = \\frac{\\cos(t)}{1 + \\sin^2(t)}$ et $y(t) = \\frac{\\sin(t)\\cos(t)}{1 + \\sin^2(t)}$ pour $t \\in [-\\pi, \\pi]$. 1. Montrer que l'on peut restreindre l'étude à $[0, \\pi]$. 2. Dresser le tableau de variations conjoint de $x$ et $y$. 3. Tracer la courbe et ses tangentes remarquables.",
+      "numero": 3,
+      "type": "Application",
+      "titre": "Étude d’un point stationnaire (astroïde)",
+      "enonce": "Soit l’astroïde $x(t) = \\cos^3 t$, $y(t) = \\sin^3 t$ ($t \\in [0 ; \\frac{\\pi}{2}]$). Montrer que $t = 0$ est un point stationnaire et déterminer la tangente en $M(0)$.",
       "corrige_etapes": [
-        "Étape 1 : Étude des symétries par rapport au paramètre $t$ pour réduire l'intervalle à $[0, \\pi]$.",
-        "Étape 2 : Calcul de $x'(t)$ et $y'(t)$ en utilisant les règles de dérivation des quotients.",
-        "Étape 3 : Établissement du tableau de variations double avec les valeurs remarquables en $0$, $\\frac{\\pi}{2}$ et $\\pi$.",
-        "Étape 4 : Identification des tangentes aux points d'intersection avec les axes."
+        "$x'(t) = -3\\sin t \\cos^2 t$ et $y'(t) = 3\\cos t \\sin^2 t$. En $t = 0$, $x'(0) = 0$ et $y'(0) = 0$ : point stationnaire $M(0) = (1 ; 0)$.",
+        "Pour $t \\in ]0 ; \\frac{\\pi}{2}[$, $\\frac{y'(t)}{x'(t)} = -\\tan t \\xrightarrow[t \\to 0]{} 0$ : la tangente en $(1 ; 0)$ est horizontale (axe $(Ox)$), avec un point de rebroussement."
       ],
       "necessite_schema": true,
-      "description_schema": "Tracé complet de la courbe fermée avec indication des axes de symétrie et des tangentes aux sommets."
+      "description_schema": "Quart d'astroïde sur [0 ; pi/2] avec rebroussements horizontaux en (1;0) et verticaux en (0;1)."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Asymptote oblique d’une courbe paramétrée",
+      "enonce": "Soit $x(t) = \\frac{t}{t - 1}$ et $y(t) = \\frac{t^2}{t - 1}$ pour $t \\neq 1$. Étudier la branche infinie lorsque $t \\to 1$.",
+      "corrige_etapes": [
+        "Quand $t \\to 1$, $x(t) \\to \\pm\\infty$ et $y(t) \\to \\pm\\infty$.",
+        "$\\frac{y(t)}{x(t)} = t \\xrightarrow[t \\to 1]{} 1$ (donc $a = 1$).",
+        "$y(t) - x(t) = \\frac{t^2 - t}{t - 1} = \\frac{t(t - 1)}{t - 1} = t \\xrightarrow[t \\to 1]{} 1$ (donc $b = 1$). La droite $y = x + 1$ est asymptote oblique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Point double de la cubique $x(t) = t^2 - 1$, $y(t) = t(t^2 - 1)$ (type BAC S1)",
+      "enonce": "Soit $(\\Gamma) : x(t) = t^2 - 1$, $y(t) = t^3 - t$ ($t \\in \\mathbb{R}$).\n1) Montrer que $(\\Gamma)$ admet un axe de symétrie.\n2) Trouver les valeurs $t_1 < t_2$ donnant le même point $M(t_1) = M(t_2)$ (point double), et donner les équations des deux tangentes en ce point.",
+      "corrige_etapes": [
+        "1) $x(-t) = x(t)$ et $y(-t) = -y(t)$ : symétrie par rapport à $(Ox)$.",
+        "2) $x(t_1) = x(t_2) \\iff t_1^2 = t_2^2 \\iff t_2 = -t_1$ (car $t_1 < t_2$). Alors $y(t_1) = y(-t_1) = -y(t_1) \\iff y(t_1) = 0 \\iff t_1(t_1^2 - 1) = 0 \\implies t_1 = -1$ et $t_2 = 1$ (point double $O(0 ; 0)$).",
+        "Vecteurs tangents : $\\vec{V}(t) = (2t ; 3t^2 - 1)$. En $t = 1$ : $\\vec{V}(1) = (2 ; 2)$ (tangente $y = x$). En $t = -1$ : $\\vec{V}(-1) = (-2 ; 2)$ (tangente $y = -x$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Élimination du paramètre et reconnaissance d’une courbe (type BAC S1)",
+      "enonce": "On considère $x(t) = 2 + 3\\cos t$ et $y(t) = -1 + 2\\sin t$ ($t \\in [0 ; 2\\pi[$).\nÉliminer le paramètre $t$ pour trouver l’équation cartésienne de la courbe et identifier sa nature.",
+      "corrige_etapes": [
+        "$\\cos t = \\frac{x - 2}{3}$ et $\\sin t = \\frac{y + 1}{2}$.",
+        "Comme $\\cos^2 t + \\sin^2 t = 1$, on obtient $\\frac{(x - 2)^2}{9} + \\frac{(y + 1)^2}{4} = 1$.",
+        "La courbe est donc l’ellipse de centre $\\Omega(2 ; -1)$ et de demi-axes $a = 3$ et $b = 2$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le vecteur vitesse d'une courbe paramétrée M(t) = (x(t), y(t)) ?",
-      "options": [
-        "v(t) = x(t)i + y(t)j",
-        "v(t) = x'(t)i + y'(t)j",
-        "v(t) = x''(t)i + y''(t)j",
-        "v(t) = -y'(t)i + x'(t)j"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le vecteur vitesse est par définition la dérivée du vecteur position par rapport au paramètre t, soit x'(t)i + y'(t)j."
-    },
-    {
-      "question": "Qu'appelle-t-on point stationnaire pour une courbe paramétrée ?",
-      "options": [
-        "Un point où x(t) = 0 et y(t) = 0",
-        "Un point où le vecteur vitesse est nul",
-        "Un point où la tangente est oblique",
-        "Un point où la dérivée seconde est nulle"
-      ],
-      "correctIndex": 1,
-      "explanation": "Un point stationnaire est caractérisé par l'annulation simultanée des dérivées premières x'(t) et y'(t), ce qui annule le vecteur vitesse."
-    },
-    {
-      "question": "Si x'(t_0) = 0 et y'(t_0) \\neq 0, quelle est la nature de la tangente en ce point ?",
-      "options": [
-        "Horizontale",
-        "Oblique",
-        "Verticale",
-        "Inexistante"
-      ],
+      "question": "Si $x(-t) = -x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
+      "options": ["Axe $(Ox)$", "Axe $(Oy)$", "Centre $O(0 ; 0)$", "Première bissectrice $y = x$"],
       "correctIndex": 2,
-      "explanation": "La pente de la tangente étant y'(t_0) / x'(t_0), si x' s'annule alors que y' est non nul, la tangente est parallèle à l'axe des ordonnées (verticale)."
+      "explanation": "$M(-t) = (-x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’origine $O$."
     },
     {
-      "question": "Comment réduit-on l'intervalle d'étude si x(-t) = x(t) et y(-t) = -y(t) ?",
-      "options": [
-        "En étudiant l'intervalle [0, T/2] et par symétrie par rapport à l'axe (O, i)",
-        "En étudiant l'intervalle [-T/2, T/2] sans symétrie",
-        "En étudiant l'intervalle [0, T] par translation",
-        "En étudiant l'intervalle [t_0, t_0 + 2T]"
-      ],
-      "correctIndex": 0,
-      "explanation": "Les relations x(-t) = x(t) et y(-t) = -y(t) traduisent une symétrie par rapport à l'axe des abscisses, ce qui permet de restreindre l'étude aux t positifs."
-    },
-    {
-      "question": "Que vaut la période des fonctions cos(t) et sin(t) dans l'étude des courbes paramétrées trigonométriques ?",
-      "options": [
-        "pi / 2",
-        "pi",
-        "2 * pi",
-        "4 * pi"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les fonctions sinus et cosinus de base ont une période fondamentale égale à 2 * pi."
-    },
-    {
-      "question": "Quel est l'intérêt principal d'établir un tableau de variations double ?",
-      "options": [
-        "Calculer directement l'aire sous la courbe",
-        "Étudier simultanément le signe de x'(t) et y'(t) pour connaître le sens de parcours",
-        "Trouver les racines d'un polynôme de degré 3",
-        "Vérifier la continuité de la fonctionnelle"
-      ],
+      "question": "Quand dit-on que $M(t_0)$ est un point stationnaire ?",
+      "options": ["$x(t_0) = y(t_0) = 0$", "$x'(t_0) = 0$ et $y'(t_0) = 0$", "$x'(t_0) = 0$ seulement", "$y'(t_0) = 0$ seulement"],
       "correctIndex": 1,
-      "explanation": "Le tableau double permet de visualiser clairement les variations de x et de y en fonction du paramètre t pour tracer correctement la courbe."
+      "explanation": "Un point est stationnaire lorsque le vecteur vitesse $\\vec{V}(t_0) = (x'(t_0) ; y'(t_0))$ est nul."
+    },
+    {
+      "question": "Si $x'(t_0) = 2$ et $y'(t_0) = -6$, quelle est la pente de la tangente en $M(t_0)$ ?",
+      "options": ["$-\\frac{1}{3}$", "$-3$", "$3$", "$-12$"],
+      "correctIndex": 1,
+      "explanation": "La pente vaut $m = \\frac{y'(t_0)}{x'(t_0)} = \\frac{-6}{2} = -3$."
+    },
+    {
+      "question": "Si $x'(t_0) = -4$ et $y'(t_0) = 0$, la tangente en $M(t_0)$ est :",
+      "options": ["Verticale", "Horizontale", "Oblique", "N’existe pas"],
+      "correctIndex": 1,
+      "explanation": "$\\vec{V}(t_0) = (-4 ; 0)$ est horizontal non nul : tangente horizontale."
+    },
+    {
+      "question": "Si $x(t) \\to 3$ et $y(t) \\to +\\infty$ quand $t \\to t_0$, la courbe admet :",
+      "options": ["Une asymptote horizontale $y = 3$", "Une asymptote verticale $x = 3$", "Une asymptote oblique $y = 3x$", "Aucune asymptote"],
+      "correctIndex": 1,
+      "explanation": "$x(t) \\to 3$ tandis que $y(t) \\to +\\infty$ correspond à l’asymptote verticale $x = 3$."
+    },
+    {
+      "question": "Quelle courbe décrit $x(t) = 5\\cos t$, $y(t) = 5\\sin t$ ($t \\in [0 ; 2\\pi[$) ?",
+      "options": ["Une parabole", "Le cercle de centre $O$ et de rayon $5$", "Une droite", "Une hyperbole"],
+      "correctIndex": 1,
+      "explanation": "$x^2 + y^2 = 25(\\cos^2 t + \\sin^2 t) = 25$ : cercle de centre $O$ et rayon $5$."
+    },
+    {
+      "question": "Si $x(t') = y(t)$ et $y(t') = x(t)$, la courbe est symétrique par rapport à :",
+      "options": ["$(Ox)$", "$(Oy)$", "La droite $y = x$", "La droite $y = -x$"],
+      "correctIndex": 2,
+      "explanation": "Échanger l’abscisse et l’ordonnée correspond à la réflexion par rapport à la première bissectrice $y = x$."
+    },
+    {
+      "question": "Pour rechercher une asymptote oblique $y = ax + b$ quand $x(t), y(t) \\to \\infty$, comment calcule-t-on $a$ ?",
+      "options": ["$a = \\lim \\frac{x(t)}{y(t)}$", "$a = \\lim \\frac{y(t)}{x(t)}$", "$a = \\lim (y(t) - x(t))$", "$a = \\lim y'(t)$"],
+      "correctIndex": 1,
+      "explanation": "On calcule $a = \\lim \\frac{y(t)}{x(t)}$, puis $b = \\lim (y(t) - a x(t))$."
+    },
+    {
+      "question": "Sur un intervalle où $x'(t) < 0$ et $y'(t) > 0$, comment se déplace le point $M(t)$ ?",
+      "options": ["Vers la droite et le haut", "Vers la gauche et le haut", "Vers la gauche et le bas", "Vers la droite et le bas"],
+      "correctIndex": 1,
+      "explanation": "$x$ décroît (gauche) et $y$ croît (haut)."
+    },
+    {
+      "question": "Qu’est-ce qu’un point double d’une courbe paramétrée ?",
+      "options": ["Un point où $x(t) = 2y(t)$", "Un point atteint pour au moins deux valeurs distinctes $t_1 \\neq t_2$ du paramètre", "Un point stationnaire", "Un point à l’infini"],
+      "correctIndex": 1,
+      "explanation": "Un point double vérifie $M(t_1) = M(t_2)$ avec $t_1 \\neq t_2$."
+    },
+    {
+      "question": "Si $x(t) = \\cos(2t)$ et $y(t) = \\sin(3t)$, quelle est la période commune minimale ?",
+      "options": ["$\\pi$", "$2\\pi$", "$6\\pi$", "$\\frac{2\\pi}{3}$"],
+      "correctIndex": 1,
+      "explanation": "$\\cos(2t)$ a pour période $\\pi$ et $\\sin(3t)$ a pour période $\\frac{2\\pi}{3}$ ; leur plus petit multiple commun est $2\\pi$."
+    },
+    {
+      "question": "Au point stationnaire $M(t_0)$, comment trouve-t-on la pente $m$ de la tangente ?",
+      "options": ["$m = 0$", "$m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$", "$m = x(t_0)/y(t_0)$", "Il n’y a jamais de tangente"],
+      "correctIndex": 1,
+      "explanation": "C’est la limite de la pente de la sécante $(M(t_0) M(t))$ quand $t \\to t_0$."
     }
   ],
   "fiche_memo": [
-    "Une courbe paramétrée est définie par M(t) = (x(t), y(t)) dans un repère orthonormé.",
-    "Le vecteur vitesse est donné par v(t) = x'(t)i + y'(t)j.",
-    "Un point stationnaire vérifie x'(t_0) = 0 et y'(t_0) = 0.",
-    "Une tangente est horizontale si y'(t_0) = 0 avec x'(t_0) \\neq 0.",
-    "Une tangente est verticale si x'(t_0) = 0 avec y'(t_0) \\neq 0.",
-    "La périodicité et les symétries permettent de réduire l'intervalle d'étude du paramètre t."
+    "Réduire le domaine : période commune $T$, puis symétries ($(Ox)$, $(Oy)$, $O$, $y = x$).",
+    "Vecteur tangent : $\\vec{V}(t) = (x'(t) ; y'(t))$. Si $\\vec{V}(t_0) \\neq \\vec{0}$, pente $m = \\frac{y'(t_0)}{x'(t_0)}$.",
+    "Tangente horizontale : $y' = 0, x' \\neq 0$ ; tangente verticale : $x' = 0, y' \\neq 0$.",
+    "Point stationnaire ($x' = y' = 0$) : étudier $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$.",
+    "Asymptotes : $x \\to a, y \\to \\infty \\implies x = a$ ; $x \\to \\infty, y \\to b \\implies y = b$ ; $x, y \\to \\infty \\implies a = \\lim \\frac{y}{x}$, $b = \\lim(y - ax)$.",
+    "Toujours dresser un tableau de variations conjoint ($t, x', x, y, y'$) avant de tracer."
   ],
   "lexique": [
-    {
-      "terme": "Courbe paramétrée",
-      "definition": "Ensemble des points du plan dont les coordonnées sont des fonctions d'une variable réelle appelée paramètre."
-    },
-    {
-      "terme": "Vecteur vitesse",
-      "definition": "Vecteur dérivé du vecteur position par rapport au paramètre t, déterminant la direction du mouvement."
-    },
-    {
-      "terme": "Point stationnaire",
-      "definition": "Point de la courbe où le vecteur vitesse est nul."
-    },
-    {
-      "terme": "Tableau de variations double",
-      "definition": "Tableau synoptique présentant l'évolution conjointe des coordonnées x(t) et y(t) selon le paramètre."
-    },
-    {
-      "terme": "Branche infinie",
-      "definition": "Comportement asymptotique d'une courbe lorsque le paramètre tend vers une valeur où x(t) ou y(t) tend vers l'infini."
-    }
+    { "terme": "Courbe paramétrée", "definition": "Ensemble des points $M(t) = (x(t) ; y(t))$ lorsque le paramètre $t$ parcourt un domaine $D \\subset \\mathbb{R}$." },
+    { "terme": "Vecteur dérivé (vitesse)", "definition": "Vecteur $\\vec{V}(t) = (x'(t) ; y'(t))$, tangent à la courbe en tout point régulier." },
+    { "terme": "Point stationnaire", "definition": "Point $M(t_0)$ où le vecteur dérivé s’annule ($x'(t_0) = y'(t_0) = 0$)." },
+    { "terme": "Point de rebroussement", "definition": "Point stationnaire où le mobile fait demi-tour (changement de sens simultané de $x$ et $y$)." },
+    { "terme": "Point double", "definition": "Point du plan atteint pour deux valeurs distinctes $t_1 \\neq t_2$ du paramètre." },
+    { "terme": "Tableau conjoint", "definition": "Tableau unique rassemblant les variations simultanées de $x(t)$ et $y(t)$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude complète des courbes paramétrées dans le plan : réduction du domaine par symétries et périodicité, calcul du vecteur vitesse, tableau de variations double et détermination des tangentes et points stationnaires."
+  "flashcards": [
+    { "tag": "Symétries", "front": "Quelle symétrie donne $x(-t) = -x(t)$ et $y(-t) = y(t)$ ?", "back": "Une symétrie par rapport à l’axe des ordonnées $(Oy)$." },
+    { "tag": "Tangente", "front": "À quelle condition la tangente en $M(t_0)$ est-elle verticale ?", "back": "$x'(t_0) = 0$ ET $y'(t_0) \\neq 0$." },
+    { "tag": "Pente", "front": "Comment calculer la pente de la tangente en un point régulier ($x'(t_0) \\neq 0$) ?", "back": "$m = \\frac{y'(t_0)}{x'(t_0)}$." },
+    { "tag": "Point stationnaire", "front": "Que faire si $x'(t_0) = 0$ ET $y'(t_0) = 0$ ?", "back": "Calculer $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ pour trouver la direction de la tangente." },
+    { "tag": "Asymptote oblique", "front": "Comment déterminer une asymptote oblique quand $x(t), y(t) \\to \\infty$ ?", "back": "Calculer $a = \\lim \\frac{y(t)}{x(t)}$ puis $b = \\lim(y(t) - a x(t))$." },
+    { "tag": "Paramétrisation", "front": "Quelle courbe correspond à $x(t) = a\\cos t, y(t) = b\\sin t$ ?", "back": "L’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

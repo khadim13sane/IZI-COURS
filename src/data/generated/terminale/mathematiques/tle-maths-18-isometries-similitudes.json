@@ -1,101 +1,191 @@
 {
   "id": "tle-maths-18-isometries-similitudes",
   "niveau": "terminale",
-  "serie": "S1-S3",
+  "serie": "S1",
   "matiere": "mathematiques",
+  "partie": "Partie 3 : Algèbre & Géométrie",
   "numero_chapitre": 18,
   "titre_chapitre": "Géométrie plane : isométries et similitudes",
+  "resume_court": "Classification complète des isométries planes (déplacements : translation, rotation ; antidéplacements : réflexion, symétrie glissée), décomposition d’une isométrie en réflexions, étude de la symétrie glissée, et synthèse géométrique et complexe des similitudes directes et indirectes.",
   "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Classer les isométries du plan (déplacements : translation, rotation ; antidéplacements : réflexion, symétrie glissée).",
-    "Décomposer une rotation en deux réflexions et réciproquement.",
-    "Reconnaître et caractériser une similitude directe ou indirecte à l'aide de l'écriture complexe."
+    "Classer toute isométrie du plan en déplacement ou antidéplacement et l’identifier par l’ensemble de ses points invariants.",
+    "Décomposer une translation ou une rotation en composée de deux réflexions, et réciproquement identifier la composée de deux réflexions.",
+    "Caractériser une symétrie glissée $f = s_\\Delta \\circ t_{\\vec{u}}$ (axe $\\Delta$ et vecteur $\\vec{u}$ à l’aide de $f \\circ f = t_{2\\vec{u}}$).",
+    "Déterminer les éléments caractéristiques et la décomposition canonique de toute similitude plane directe ou indirecte."
   ],
   "prerequis": [
-    "Nombres complexes et applications géométriques",
-    "Calcul vectoriel dans le plan",
-    "Barycentres"
+    "Écritures complexes des transformations planes (Chapitre 14).",
+    "Translations, rotations, homothéties et réflexions (Première S).",
+    "Produit scalaire et angles orientés dans le plan."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles sont les deux grandes familles d’isométries du plan ?",
+      "options": ["Translations et homothéties", "Déplacements et antidéplacements", "Rotations et projections", "Similitudes et affinités"],
+      "correctIndex": 1,
+      "explanation": "Les déplacements conservent les angles orientés ; les antidéplacements les changent en leurs opposés."
+    },
+    {
+      "question": "Si une isométrie plane fixe exactement un seul point $\\Omega$, quelle est sa nature ?",
+      "options": ["Une translation", "Une rotation de centre $\\Omega$ (angle $\\neq 0$)", "Une réflexion", "Une symétrie glissée"],
+      "correctIndex": 1,
+      "explanation": "La seule isométrie ayant exactement un unique point fixe est une rotation d’angle non nul."
+    },
+    {
+      "question": "Si $s_\\Delta$ est une réflexion d’axe $\\Delta$, que vaut $s_\\Delta \\circ s_\\Delta$ ?",
+      "options": ["Une symétrie centrale", "L’identité $\\operatorname{Id}$", "Une translation", "Une homothétie"],
+      "correctIndex": 1,
+      "explanation": "Toute réflexion est involutive : $s_\\Delta \\circ s_\\Delta = \\operatorname{Id}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Généralités et isométries du plan",
-      "explication_complete": [
-        "Une isométrie du plan affine euclidien est une application $f$ de $\\mathbb{P}$ dans $\\mathbb{P}$ qui conserve les distances. Si $M$ et $N$ sont deux points du plan et $M' = f(M)$ et $N' = f(N)$ leurs images respectives, alors $M'N' = MN$.",
-        "Toute isométrie du plan est une bijection. L'ensemble des isométries muni de la loi de composition des applications forme un groupe non commutatif, noté $\\text{Isom}(\\mathbb{P})$.",
-        "On distingue deux grandes catégories d'isométries selon qu'elles conservent ou non l'orientation du plan : les déplacements (ou isométries directes) qui ont pour déterminant $+1$ et les antidéplacements (ou isométries indirectes) qui ont pour déterminant $-1$.",
-        "Les déplacements du plan se réduisent à l'application identité, aux translations et aux rotations. Les antidéplacements se réduisent aux réflexions (ou symétries orthogonales) et aux symétries glissées."
+      "titre": "1. Isométries du plan : propriétés et classification complète",
+      "introduction": [
+        "Une isométrie du plan est une application $f$ du plan dans lui-même qui conserve les distances : pour tous points $M, N$, $M'N' = MN$. Toute isométrie est bijective, conserve le produit scalaire, les barycentres, le parallélisme, l’orthogonalité et les aires."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Conservation du produit scalaire",
-          "contenu": "Soit $f$ une application du plan dans lui-même. $f$ est une isométrie si et seulement si pour tous points $A, B, C$, on a $\\vec{AB} \\cdot \\vec{AC} = \\vec{f(A)f(B)} \\cdot \\vec{f(A)f(C)}$.",
-          "conclusion": "Les isométries conservent également les mesures d'angles orientés modulo $2\\pi$ (pour les déplacements) ou modulo $\\pi$ (pour les antidéplacements)."
+          "numero": "1.1",
+          "titre": "Déplacements et antidéplacements",
+          "contenu": [
+            "Les isométries se répartissent en deux classes disjointes :",
+            "- Les DÉPLACEMENTS (isométries directes, $z' = e^{i\\theta} z + b$) conservent les angles orientés.",
+            "- Les ANTIDÉPLACEMENTS (isométries indirectes, $z' = e^{i\\theta} \\bar{z} + b$) transforment tout angle orienté en son opposé.",
+            "Règle des signes par composition : déplacement $\\circ$ déplacement = déplacement ; antidéplacement $\\circ$ antidéplacement = déplacement ; déplacement $\\circ$ antidéplacement = antidéplacement."
+          ],
+          "formules": [
+            "\\text{Déplacement : } z' = e^{i\\theta} z + b, \\qquad \\text{Antidéplacement : } z' = e^{i\\theta} \\bar{z} + b"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Caractérisation vectorielle d'une translation",
-          "contenu": "La translation de vecteur $\\vec{u}$ est l'application $t_{\\vec{u}}$ qui à tout point $M$ associe le point $M'$ tel que $\\vec{MM'} = \\vec{u}$. C'est un déplacement sans point fixe dès que $\\vec{u} \\neq \\vec{0}$."
+          "numero": "1.2",
+          "titre": "Classification complète par l’ensemble des points invariants",
+          "contenu": [
+            "Théorème fondamental : toute isométrie du plan qui fixe $3$ points non alignés est l’identité $\\operatorname{Id}$. On en déduit la classification exhaustive des isométries du plan :"
+          ],
+          "tableau": {
+            "headers": ["Ensemble des points invariants", "Si c’est un Déplacement", "Si c’est un Antidéplacement"],
+            "rows": [
+              ["Tout le plan", "Identité $\\operatorname{Id}$", "Impossible"],
+              ["Une droite $(\\Delta)$", "Impossible", "Réflexion $s_\\Delta$ d’axe $(\\Delta)$"],
+              ["Un unique point $\\Omega$", "Rotation $r(\\Omega, \\theta)$ ($\\theta \\not\\equiv 0 \\pmod{2\\pi}$)", "Impossible"],
+              ["Ensemble vide $\\varnothing$", "Translation $t_{\\vec{u}}$ ($\\vec{u} \\neq \\vec{0}$)", "Symétrie glissée $s_\\Delta \\circ t_{\\vec{u}}$ ($\\vec{u} \\parallel \\Delta, \\vec{u} \\neq \\vec{0}$)"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "MM' = f(M)f(M')",
-        "\\vec{MM'} = \\vec{u}",
-        "z' = e^{i\\theta}(z - \\omega) + \\omega"
       ]
     },
     {
-      "titre": "2. Décomposition des isométries et réflexions",
-      "explication_complete": [
-        "Les réflexions jouent un rôle fondamental dans l'étude des isométries du plan. D'après le théorème de Cartan-Dieudonné, toute isométrie du plan est le produit d'au moins une et d'au au plus trois réflexions.",
-        "Un déplacement est le produit de deux réflexions. Plus précisément, si les axes de réflexion sont sécants en un point $\\Omega$, leur composée est une rotation de centre $\\Omega$ et d'angle double de l'angle des deux axes. Si les axes sont strictement parallèles, leur composée est une translation de vecteur orthogonal aux axes et de norme égale au double de la distance séparant les deux axes.",
-        "Réciproquement, toute rotation peut se décomposer en la composée de deux réflexions d'axes passant par le centre de la rotation, dont l'angle orienté vaut la moitié de l'angle de la rotation."
+      "titre": "2. Décomposition en réflexions (théorème de Cartan-Dieudonné)",
+      "introduction": [
+        "Les réflexions sont les « briques élémentaires » qui engendrent toutes les isométries du plan : toute isométrie est la composée d’au plus $3$ réflexions !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Décomposition d'une rotation",
-          "contenu": "Soit $R$ la rotation de centre $\\Omega$ et d'angle $\\alpha$. Soit $(D_1)$ une droite passant par $\\Omega$. Il existe une unique droite $(D_2)$ passant par $\\Omega$ telle que l'angle orienté des droites $((D_1), (D_2))$ soit égal à $\\frac{\\alpha}{2}$. On a alors $R = S_{D_2} \\circ S_{D_1}$.",
-          "conclusion": "La décomposition en réflexions permet de classifier aisément les isométries."
+          "numero": "2.1",
+          "titre": "Composée de deux réflexions $s_{\\Delta_2} \\circ s_{\\Delta_1}$",
+          "contenu": [
+            "- Cas 1 : $(\\Delta_1) \\parallel (\\Delta_2)$. Alors $s_{\\Delta_2} \\circ s_{\\Delta_1}$ est la TRANSLATION de vecteur $2\\overrightarrow{H_1 H_2}$, où $H_1 \\in \\Delta_1$ et $H_2$ est le projeté orthogonal de $H_1$ sur $\\Delta_2$ (attention à l’ordre : de $\\Delta_1$ vers $\\Delta_2$ !).",
+            "- Cas 2 : $(\\Delta_1)$ et $(\\Delta_2)$ sont sécantes en $O$. Alors $s_{\\Delta_2} \\circ s_{\\Delta_1}$ est la ROTATION de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$.",
+            "Réciproquement, toute translation et toute rotation se décomposent d’une infinité de façons en composée de deux réflexions (on choisit librement un des deux axes, l’autre est alors imposé)."
+          ],
+          "formules": [
+            "(\\Delta_1 \\parallel \\Delta_2) \\implies s_{\\Delta_2} \\circ s_{\\Delta_1} = t_{2\\overrightarrow{H_1 H_2}}",
+            "(\\Delta_1 \\cap \\Delta_2 = \\{O\\}) \\implies s_{\\Delta_2} \\circ s_{\\Delta_1} = r\\bigl(O ;\\; 2(\\Delta_1, \\Delta_2)\\bigr)"
+          ],
+          "demonstration": {
+            "titre": "Utilisation de la décomposition pour composer deux rotations $r_2 \\circ r_1$",
+            "etapes": [
+              "Soient $r_1 = r(A, \\theta_1)$ et $r_2 = r(B, \\theta_2)$ avec $A \\neq B$.",
+              "On choisit comme axe commun la droite $(AB)$ : on écrit $r_1 = s_{(AB)} \\circ s_{D_1}$ (avec $(D_1, AB) = \\frac{\\theta_1}{2}$) et $r_2 = s_{D_2} \\circ s_{(AB)}$ (avec $(AB, D_2) = \\frac{\\theta_2}{2}$).",
+              "Alors $r_2 \\circ r_1 = s_{D_2} \\circ (s_{(AB)} \\circ s_{(AB)}) \\circ s_{D_1} = s_{D_2} \\circ s_{D_1}$.",
+              "L’angle entre $D_1$ et $D_2$ vaut $\\frac{\\theta_1 + \\theta_2}{2}$ : si $\\theta_1 + \\theta_2 \\equiv 0 \\pmod{2\\pi}$, $D_1 \\parallel D_2$ (translation) ; sinon $D_1 \\cap D_2 = \\{\\Omega\\}$ et $r_2 \\circ r_1 = r(\\Omega, \\theta_1 + \\theta_2)$ !"
+            ],
+            "conclusion": "La méthode de l’axe commun $(AB)$ donne géométriquement le centre $\\Omega = D_1 \\cap D_2$ sans aucun calcul analytique."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Non-commutativité",
-          "contenu": "La composition des réflexions n'est pas commutative. L'ordre des transformations est primordial dans l'écriture des produits de symétries."
+          "numero": "2.2",
+          "titre": "Unicité d’une isométrie définie par deux segments isométriques",
+          "contenu": [
+            "Soient $A, B$ et $A', B'$ quatre points tels que $AB = A'B' > 0$. Alors il existe exactement DEUX isométries transformant $A$ en $A'$ et $B$ en $B'$ : un unique DÉPLACEMENT $f_1$ et un unique ANTIDÉPLACEMENT $f_2 = s_{(A'B')} \\circ f_1$."
+          ]
         }
-      ],
-      "formules": [
-        "R_{\\Omega, \\alpha} = S_{D_2} \\circ S_{D_1}",
-        "(\\widehat{D_1, D_2}) \\equiv \\frac{\\alpha}{2} [\\pi]"
       ]
     },
     {
-      "titre": "3. Similitudes directes et indirectes du plan",
-      "explication_complete": [
-        "Une similitude du plan est une transformation qui multiplie toutes les distances par un même réel strictement positif $k$, appelé rapport de la similitude.",
-        "Dans le plan complexe, rapportons le repère à un repère orthonormal direct. Une similitude directe est une application qui s'écrit sous la forme complexe $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Le rapport est $k = |a|$ et l'angle est $\\theta = \\arg(a)$.",
-        "Si $|a| = 1$, la similitude directe est une isométrie (translation si $a=1$, rotation si $a \\neq 1$). Si $a$ est réel strictement positif et différent de $1$, c'est une homothétie de rapport $a$.",
-        "Une similitude indirecte est une application dont l'écriture complexe est de la forme $z' = a \\bar{z} + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Elle renverse l'orientation du plan."
+      "titre": "3. Symétrie glissée : caractérisation et méthode complète",
+      "introduction": [
+        "La symétrie glissée est l’antidéplacement sans point fixe (le motif des traces de pas dans le sable !). Elle tombe très souvent au Baccalauréat S1."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Écriture complexe d'une similitude directe",
-          "contenu": "Soit $s$ une similitude directe de rapport $k > 0$, d'angle $\\theta$ et de point invariant $\\Omega$ d'affixe $\\omega$ (si $a \\neq 1$). Son expression complexe est $z' - \\omega = ae^{i\\theta}(z - \\omega)$.",
-          "conclusion": "Si $a = 1$, la similitude est une translation pure."
+          "numero": "3.1",
+          "titre": "Définition et propriété fondamentale $f \\circ f = t_{2\\vec{u}}$",
+          "contenu": [
+            "Une symétrie glissée d’axe $(\\Delta)$ et de vecteur $\\vec{u} \\neq \\vec{0}$ (avec $\\vec{u}$ directeur de $\\Delta$) est la composée commutative $f = s_\\Delta \\circ t_{\\vec{u}} = t_{\\vec{u}} \\circ s_\\Delta$.",
+            "Propriété clé : $f \\circ f = (s_\\Delta \\circ t_{\\vec{u}}) \\circ (t_{\\vec{u}} \\circ s_\\Delta) = t_{2\\vec{u}}$ (car $t_{\\vec{u}}$ et $s_\\Delta$ commutent et $s_\\Delta^2 = \\operatorname{Id}$).",
+            "De plus, pour tout point $M$ du plan, le milieu $I$ du segment $[M ; f(M)]$ appartient toujours à l’axe $(\\Delta)$ !"
+          ],
+          "formules": [
+            "f = s_\\Delta \\circ t_{\\vec{u}} = t_{\\vec{u}} \\circ s_\\Delta \\; (\\vec{u} \\parallel \\Delta) \\implies f \\circ f = t_{2\\vec{u}} \\quad \\text{et} \\quad \\forall M,\\; \\text{milieu}[M, f(M)] \\in (\\Delta)"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Reconnaissance d'une similitude indirecte",
-          "contenu": "Pour identifier la nature géométrique d'une application d'écriture complexe $z' = a \\bar{z} + b$ avec $|a| \\neq 1$, on cherche son unique point fixe (centre) et on montre qu'elle se décompose en la composée d'une réflexion et d'une homothétie de même centre.",
-          "enonce": "Résoudre $z = a \\bar{z} + b$ pour trouver le centre fixe $\\Omega$."
+          "numero": "3.2",
+          "titre": "Méthode pour déterminer l’axe $(\\Delta)$ et le vecteur $\\vec{u}$",
+          "contenu": [
+            "Pour caractériser une symétrie glissée $f$ (donnée par $z' = a\\bar{z} + b$ avec $|a| = 1$ et $a\\bar{b} + b \\neq 0$, ou par des points images), appliquez systématiquement les 3 étapes suivantes :"
+          ],
+          "methode": {
+            "titre": "Trouver $\\vec{u}$ et $(\\Delta)$ d’une symétrie glissée $f$",
+            "etapes": [
+              "Calculer $f \\circ f$ : on trouve une translation $t_{\\vec{w}}$ (en complexe, $z'' = z + (a\\bar{b} + b)$), ce qui donne immédiatement $\\vec{u} = \\frac{1}{2}\\vec{w}$ (affixe $\\frac{a\\bar{b} + b}{2}$).",
+              "Prendre un point quelconque $A$ (souvent $O$), calculer $A' = f(A)$ : le milieu $I$ de $[AA']$ appartient à l’axe $(\\Delta)$.",
+              "Conclure : $(\\Delta)$ est la droite passant par $I$ et de vecteur directeur $\\vec{u}$ (ou trouver l’ensemble des points invariants de $s_\\Delta = t_{-\\vec{u}} \\circ f$)."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Caractériser la symétrie glissée $z' = \\bar{z} + 2 + 2i$",
+            "enonce": "Montrer que $f : z' = \\bar{z} + 2 + 2i$ est une symétrie glissée et déterminer son vecteur $\\vec{u}$ et son axe $(\\Delta)$.",
+            "etapes": [
+              "1) $f$ est de la forme $z' = a\\bar{z} + b$ avec $a = 1$ ($|a| = 1$) : c’est un antidéplacement.",
+              "2) Points fixes : $z = \\bar{z} + 2 + 2i \\iff 2i y = 2 + 2i$, impossible (partie réelle $0 \\neq 2$). Donc $f$ n’a aucun point fixe : c’est une symétrie glissée.",
+              "3) $f(f(z)) = \\overline{(\\bar{z} + 2 + 2i)} + 2 + 2i = (z + 2 - 2i) + 2 + 2i = z + 4$. Donc $2\\vec{u}$ a pour affixe $4$, soit $\\vec{u}(2 ; 0)$.",
+              "4) $f(0) = 2 + 2i$ : le milieu de $[O ; f(O)]$ est $I(1 ; 1) \\in (\\Delta)$. Comme $\\vec{u}(2 ; 0)$ dirige $(\\Delta)$, l’axe est la droite horizontale $(\\Delta) : y = 1$."
+            ],
+            "verification": "Pour $M(x ; y)$, $t_{\\vec{u}}(M) = (x + 2 ; y)$, puis réflexion d’axe $y = 1$ donne $(x + 2 ; 2 - y)$, d’affixe $(x + 2) + i(2 - y) = (x - iy) + 2 + 2i = \\bar{z} + 2 + 2i$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Synthèse géométrique et complexe des similitudes planes",
+      "introduction": [
+        "Une similitude plane de rapport $k > 0$ est une bijection du plan multipliant toutes les distances par $k$ : $M'N' = k \\cdot MN$. C’est la composée d’une homothétie de rapport $k$ et d’une isométrie."
       ],
-      "formules": [
-        "z' = az + b",
-        "z' = a\\bar{z} + b",
-        "k = |a|",
-        "\\theta = \\arg(a)"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Propriétés géométriques communes aux similitudes",
+          "contenu": [
+            "Toute similitude de rapport $k > 0$ conserve l’alignement, le parallélisme, l’orthogonalité, les milieux, les barycentres, les rapports de longueurs et les angles géométriques ; elle multiplie les longueurs par $k$ et les aires par $k^2$.",
+            "Elle transforme toute droite $(AB)$ en $(A'B')$, tout segment $[AB]$ en $[A'B']$ et tout cercle $\\mathcal{C}(I, R)$ en $\\mathcal{C}(I', kR)$."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Décomposition canonique d’une similitude directe ou indirecte ($k \\neq 1$)",
+          "contenu": [
+            "- Similitude directe ($k > 0, k \\neq 1$) : unique centre $\\Omega$, $s = h(\\Omega, k) \\circ r(\\Omega, \\theta) = r(\\Omega, \\theta) \\circ h(\\Omega, k)$.",
+            "- Similitude indirecte ($k > 0, k \\neq 1$) : unique centre $\\Omega$, unique axe $(\\Delta)$ passant par $\\Omega$, $s = h(\\Omega, k) \\circ s_\\Delta = s_\\Delta \\circ h(\\Omega, k)$. L’axe $(\\Delta)$ est dirigé par les vecteurs vérifiant $s(\\vec{u}) = k\\vec{u}$ (car $s \\circ s = h(\\Omega, k^2)$)."
+          ],
+          "formules": [
+            "\\text{Indirecte } (k \\neq 1) : \\quad s = h(\\Omega, k) \\circ s_\\Delta \\implies s \\circ s = h(\\Omega, k^2)"
+          ]
+        }
       ]
     }
   ],
@@ -103,164 +193,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification d'une isométrie plane",
-      "enonce": "Dans le plan muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère l'application $f$ qui à tout point $M$ d'affixe $z$ associe le point $M'$ d'affixe $z' = -i z + 2i$. Déterminer la nature et les éléments caractéristiques de $f$.",
+      "titre": "Composée de deux réflexions",
+      "enonce": "Dans un repère orthonormé direct, soit $(D_1) : y = 0$ et $(D_2) : y = x$.\n1) Quelle est la nature de $s_{D_2} \\circ s_{D_1}$ ?\n2) Quelle est la nature de $s_{D_1} \\circ s_{D_2}$ ?",
       "corrige_etapes": [
-        "On identifie l'écriture complexe sous la forme $z' = az + b$ avec $a = -i$ et $b = 2i$.",
-        "On calcule le module de $a$ : $|-i| = 1$. L'application $f$ est donc une isométrie.",
-        "On cherche les points fixes de $f$ en résolvant l'équation $z = -iz + 2i$, soit $z(1 + i) = 2i$.",
-        "On trouve $z = \\frac{2i}{1+i} = \\frac{2i(1-i)}{2} = 1 + i$. Il existe un unique point fixe $\\Omega(1+i)$.",
-        "Comme $a = -i = e^{-i\\pi/2}$, $f$ est la rotation de centre $\\Omega(1+i)$ et d'angle $-\\frac{\\pi}{2}$."
+        "1) $(D_1)$ et $(D_2)$ se coupent en $O$ avec $(D_1 ; D_2) = \\frac{\\pi}{4}$. Donc $s_{D_2} \\circ s_{D_1}$ est la rotation de centre $O$ et d’angle $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$.",
+        "2) $s_{D_1} \\circ s_{D_2}$ est la rotation réciproque : centre $O$ et angle $-\\frac{\\pi}{2}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Similitude directe au marché de Sandaga",
-      "enonce": "Un artisan à Dakar conçoit des motifs géométriques pour des pagnes. Un motif repéré par le point $M$ d'affixe $z$ subit une transformation $s$ telle que l'image de $A(1)$ est $A'(i)$ et l'image de $B(2)$ est $B'(2i+1)$. Déterminer l'écriture complexe de la similitude directe $s$.",
+      "titre": "Identifier une réflexion ou une symétrie glissée en complexe",
+      "enonce": "Déterminer la nature et les éléments caractéristiques de :\n1) $f_1 : z' = i\\bar{z} + 1 - i$\n2) $f_2 : z' = -\\bar{z} + 4i$",
       "corrige_etapes": [
-        "L'écriture complexe d'une similitude directe est de la forme $z' = az + b$.",
-        "On traduit les conditions de l'énoncé : $i = a(1) + b$ et $2i + 1 = a(2) + b$.",
-        "On résout le système d'équations : $b = i - a$, d'où $2i + 1 = 2a + i - a$, ce qui donne $a = i + 1$.",
-        "On en déduit $b = i - (i + 1) = -1$.",
-        "L'écriture complexe de la similitude est donc $z' = (1 + i)z - 1$."
+        "1) $|i| = 1$ (antidéplacement). $f_1(f_1(z)) = i\\overline{(i\\bar{z} + 1 - i)} + 1 - i = i(-iz + 1 + i) + 1 - i = z + (i - 1) + 1 - i = z$ : c’est une réflexion ! Axe : $z = i\\bar{z} + 1 - i$ avec $z = x + iy \\implies x + iy = y + 1 + i(x - 1) \\iff y = x - 1$.",
+        "2) $|-1| = 1$. $f_2(f_2(z)) = -(-z - 4i) + 4i = z + 8i \\neq z$ : c’est une symétrie glissée de vecteur $\\vec{u}(0 ; 4)$ (affixe $4i$). $f_2(0) = 4i$, milieu $I(0 ; 2) \\in (\\Delta)$, dirigé par $\\vec{u}(0 ; 4)$ : axe $(\\Delta) : x = 0$ (axe $(Oy)$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Composée de deux réflexions et translation",
-      "enonce": "Soit $(D_1)$ et $(D_2)$ deux droites d'équations respectives $x = 0$ et $x = 2$ dans un repère orthonormé $(O, \\vec{i}, \\vec{j})$. Soit $S_1$ la réflexion d'axe $(D_1)$ et $S_2$ la réflexion d'axe $(D_2)$. Déterminer la nature géométrique et l'expression analytique de la transformation $f = S_2 \\circ S_1$.",
+      "type": "Application",
+      "titre": "Composée de deux rotations par décomposition en réflexions",
+      "enonce": "Soit $ABC$ un triangle équilatéral direct. Déterminer la nature et les éléments caractéristiques de $f = r\\left(B ; \\frac{\\pi}{3}\\right) \\circ r\\left(A ; \\frac{\\pi}{3}\\right)$.",
       "corrige_etapes": [
-        "Soit $M(x, y)$ un point du plan, $M_1(x_1, y_1) = S_1(M)$ et $M'(x', y') = S_2(M_1)$.",
-        "La réflexion d'axe $(D_1) : x = 0$ (axe des ordonnées) donne $x_1 = -x$ et $y_1 = y$.",
-        "La réflexion d'axe $(D_2) : x = 2$ donne $x' - 2 = -(x_1 - 2)$ et $y' = y_1$.",
-        "En remplaçant $x_1$ par $-x$, on obtient $x' - 2 = -(-x - 2) = x + 2$, soit $x' = x + 4$.",
-        "Pour les ordonnées, $y' = y$. L'application $f$ est donc la translation de vecteur $4\\vec{i}$, ce qui correspond bien à une translation de vecteur orthogonal aux axes et de longueur double de la distance entre $(D_1)$ et $(D_2)$ ($2 \\times 2 = 4$)."
+        "On décompose avec l’axe commun $(AB)$ : $r(A ; \\frac{\\pi}{3}) = s_{(AB)} \\circ s_{(D_1)}$ où $(D_1)$ passe par $A$ avec $(D_1, AB) = \\frac{\\pi}{6}$ ; et $r(B ; \\frac{\\pi}{3}) = s_{(D_2)} \\circ s_{(AB)}$ où $(D_2)$ passe par $B$ avec $(AB, D_2) = \\frac{\\pi}{6}$.",
+        "Alors $f = s_{(D_2)} \\circ s_{(D_1)}$ est la rotation d’angle $\\frac{\\pi}{3} + \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ et de centre $\\Omega = (D_1) \\cap (D_2)$ (le symétrique du centre de gravité de $ABC$ par rapport à $(AB)$)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma cartésien représentant deux droites verticales parallèles séparées de 2 unités, avec l'effet de la double réflexion sur un point du plan."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude complète d'une similitude indirecte",
-      "enonce": "On considère l'application $g$ du plan dans lui-même qui, à tout point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = 2\\bar{z} + 3 - i$. 1. Montrer que $g$ admet un unique point fixe $\\Omega$ dont on précisera l'affixe $\\omega$. 2. Démontrer que $g \\circ g$ est une homothétie dont on précisera le rapport et le centre. 3. Caractérer géométriquement la transformation $g$.",
+      "type": "Approfondissement",
+      "titre": "Similitude indirecte : centre, rapport et axe",
+      "enonce": "Soit $s : z' = 2\\bar{z} - 3 + 3i$.\n1) Déterminer le rapport $k$ et le centre $\\Omega(\\omega)$ de $s$.\n2) Déterminer l’axe $(\\Delta)$ de $s$.",
       "corrige_etapes": [
-        "1. Recherche du point fixe : $z = 2\\bar{z} + 3 - i$. En posant $z = x + iy$, on a $x + iy = 2(x - iy) + 3 - i$, ce qui donne $x + iy = 2x - 2iy + 3 - i$. En identifiant parties réelle et imaginaire : $x = 2x + 3 \\implies x = -3$, et $y = -2y - 1 \\implies 3y = -1 \\implies y = -1/3$. L'affixe du point fixe est $\\omega = -3 - \\frac{1}{3}i$.",
-        "2. Calcul de $g \\circ g(z)$ : $z'' = 2\\bar{z'} + 3 - i = 2(\\overline{2\\bar{z} + 3 - i}) + 3 - i = 2(2z + 3 + i) + 3 - i = 4z + 6 + 2i + 3 - i = 4z + 9 + i$. $g \\circ g$ est donc l'homothétie de rapport $4$ et de centre fixe.",
-        "3. L'application $g$ est une similitude indirecte de rapport $2$, de centre $\\Omega(-3 - \\frac{1}{3}i)$, composée d'une réflexion et d'une homothétie."
+        "1) Rapport $k = |2| = 2$. Point fixe $\\omega = x + iy$ : $x + iy = 2(x - iy) - 3 + 3i \\iff \\begin{cases} x = 2x - 3 \\\\ y = -2y + 3 \\end{cases} \\iff x = 3$ et $y = 1$, donc $\\Omega(3 ; 1)$.",
+        "2) Forme réduite : $z' - (3 + i) = 2\\overline{(z - (3 + i))}$. L’axe $(\\Delta)$ est l’ensemble des points tels que $z' - \\omega = 2(z - \\omega)$, soit $\\overline{z - \\omega} = z - \\omega \\iff z - \\omega \\in \\mathbb{R} \\iff y = 1$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Déplacement et antidéplacement sur un carré (type BAC S1)",
+      "enonce": "Soit $ABCD$ un carré direct de centre $O$.\n1) Quel est l’unique déplacement $f$ tel que $f(A) = B$ et $f(B) = C$ ?\n2) Quel est l’unique antidéplacement $g$ tel que $g(A) = B$ et $g(B) = C$ ?",
+      "corrige_etapes": [
+        "1) $AB = BC$ et $(\\overrightarrow{AB} ; \\overrightarrow{BC}) = \\frac{\\pi}{2}$ : $f$ est la rotation de centre $O$ et d’angle $+\\frac{\\pi}{2}$ (elle vérifie bien $f(A) = B$, $f(B) = C$, $f(C) = D$, $f(D) = A$).",
+        "2) $g = s_{(BC)} \\circ f$. Dans le repère orthonormé direct où $A(0;0), B(1;0), C(1;1), D(0;1)$, on a $f(z) = iz + 1$ et $s_{(BC)}(z) = 2 - \\bar{z}$ (réflexion d’axe $x = 1$). Donc $g(z) = 2 - \\overline{(iz + 1)} = 1 + i\\bar{z}$.",
+        "Calculons $g(g(z)) = 1 + i(1 - iz) = z + 1 + i$ : c’est la symétrie glissée de vecteur $\\vec{u} = \\frac{1}{2}\\overrightarrow{AC}$ (affixe $\\frac{1 + i}{2}$) et d’axe la droite passant par le milieu $I(\\frac{1}{2} ; 0)$ de $[AB]$ et parallèle à $(AC)$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carré direct ABCD avec l'axe de la symétrie glissée g parallèle à la diagonale (AC) passant par le milieu de [AB]."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Composée d’une similitude directe et d’une réflexion (type BAC S1)",
+      "enonce": "Soit $s$ la similitude directe $z' = (1 + i)z + 2$ et $\\sigma$ la réflexion d’axe $(Ox)$ ($z' = \\bar{z}$). Déterminer l’écriture complexe, la nature, le rapport et le centre de $h = s \\circ \\sigma$.",
+      "corrige_etapes": [
+        "$h(z) = (1 + i)\\bar{z} + 2$ : c’est une similitude indirecte de rapport $k = |1 + i| = \\sqrt{2}$.",
+        "Point fixe $\\omega = x + iy$ : $x + iy = (1 + i)(x - iy) + 2 = (x + y + 2) + i(x - y) \\iff \\begin{cases} y + 2 = 0 \\\\ x - 2y = 0 \\end{cases} \\iff y = -2$ et $x = -4$, donc centre $\\Omega(-4 ; -2)$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la nature d'une isométrie de déterminant égal à -1 ?",
-      "options": [
-        "Un déplacement",
-        "Une translation",
-        "Un antidéplacement",
-        "Une homothétie"
-      ],
+      "question": "La composée de deux antidéplacements est toujours :",
+      "options": ["Un antidéplacement", "Un déplacement", "Une réflexion", "Une homothétie"],
+      "correctIndex": 1,
+      "explanation": "Inverser deux fois l’orientation revient à la conserver : c’est un déplacement."
+    },
+    {
+      "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes parallèles ?",
+      "options": ["Une rotation", "Une translation de vecteur $2\\overrightarrow{H_1 H_2}$", "Une réflexion", "Une symétrie glissée"],
+      "correctIndex": 1,
+      "explanation": "Deux réflexions d’axes parallèles se composent en une translation perpendiculaire aux axes, de vecteur $2\\overrightarrow{H_1 H_2}$."
+    },
+    {
+      "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes perpendiculaires sécants en $O$ ?",
+      "options": ["L’identité", "La symétrie centrale de centre $O$ (rotation d’angle $\\pi$)", "Une translation", "Une réflexion"],
+      "correctIndex": 1,
+      "explanation": "L’angle de la rotation vaut $2 \\times \\frac{\\pi}{2} = \\pi$, c’est la symétrie centrale de centre $O$."
+    },
+    {
+      "question": "Si $f$ est une symétrie glissée d’axe $(\\Delta)$ et de vecteur $\\vec{u}$, que vaut $f \\circ f$ ?",
+      "options": ["$\\operatorname{Id}$", "$t_{\\vec{u}}$", "$t_{2\\vec{u}}$", "$s_\\Delta$"],
       "correctIndex": 2,
-      "explanation": "Les isométries dont le déterminant de la matrice linéaire associée vaut -1 inversent l'orientation du plan et sont des antidéplacements (réflexions ou symétries glissées)."
+      "explanation": "$f \\circ f = (s_\\Delta \\circ t_{\\vec{u}}) \\circ (t_{\\vec{u}} \\circ s_\\Delta) = t_{2\\vec{u}}$."
     },
     {
-      "question": "La composée de deux réflexions d'axes sécants en un point $\\Omega$ d'angle $\\alpha$ est :",
-      "options": [
-        "Une translation",
-        "Une rotation de centre $\\Omega$ et d'angle $2\\alpha$",
-        "Une réflexion",
-        "Une homothétie de rapport négatif"
-      ],
-      "correctIndex": 1,
-      "explanation": "Par définition géométrique, la composée de deux réflexions d'axes sécants en $\\Omega$ est une rotation de centre $\\Omega$ et d'angle double de celui formé par les deux axes."
+      "question": "Combien de points fixes possède une symétrie glissée ($\\vec{u} \\neq \\vec{0}$) ?",
+      "options": ["Aucun ($\\varnothing$)", "$1$", "Une droite entière", "Tout le plan"],
+      "correctIndex": 0,
+      "explanation": "Une symétrie glissée est l’unique type d’antidéplacement sans point fixe."
     },
     {
-      "question": "Soit $s$ une similitude directe d'écriture complexe $z' = az + b$. Que représente le module de $a$ ?",
-      "options": [
-        "L'angle de la similitude",
-        "Le rapport de la similitude",
-        "L'affixe du centre",
-        "Le déterminant"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le rapport de la similitude directe est le réel strictement positif $k = |a|$."
-    },
-    {
-      "question": "Une similitude indirecte s'exprime dans le plan complexe sous la forme :",
-      "options": [
-        "z' = az + b",
-        "z' = a\\bar{z} + b",
-        "z' = \\frac{a}{z} + b",
-        "z' = e^{i\\theta}z"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'écriture complexe caractéristique d'une similitude indirecte fait intervenir le conjugué de l'affixe : $z' = a\\bar{z} + b$."
-    },
-    {
-      "question": "Si l'écriture complexe d'une transformation est $z' = z + 3 - 2i$, de quelle transformation s'agit-il ?",
-      "options": [
-        "Une rotation",
-        "Une homothétie",
-        "Une translation",
-        "Une réflexion"
-      ],
+      "question": "Une isométrie qui fixe $3$ points non alignés est obligatoirement :",
+      "options": ["Une réflexion", "Une rotation", "L’identité $\\operatorname{Id}$", "Une translation"],
       "correctIndex": 2,
-      "explanation": "Il s'agit d'une translation de vecteur d'affixe $3 - 2i$, car le coefficient de $z$ est égal à 1."
+      "explanation": "Toute isométrie fixant $3$ points non alignés est l’identité du plan."
     },
     {
-      "question": "L'ensemble des isométries du plan muni de la composition est :",
-      "options": [
-        "Un groupe commutatif",
-        "Un groupe non commutatif",
-        "Un corps commutatif",
-        "Un espace vectoriel"
-      ],
+      "question": "Pour une symétrie glissée $f$ d’axe $(\\Delta)$, où se situe le milieu du segment $[M ; f(M)]$ ?",
+      "options": ["En $O$", "Toujours sur l’axe $(\\Delta)$", "Toujours sur la médiatrice", "N’importe où"],
       "correctIndex": 1,
-      "explanation": "Les isométries forment un groupe pour la composition, mais ce groupe n'est pas commutatif car la composition des rotations ou des réflexions dépend de l'ordre."
+      "explanation": "Le milieu de $[M ; f(M)]$ appartient toujours à l’axe $(\\Delta)$."
+    },
+    {
+      "question": "Si $s$ est une similitude indirecte de centre $\\Omega$ et de rapport $k \\neq 1$, que vaut $s \\circ s$ ?",
+      "options": ["$\\operatorname{Id}$", "$h(\\Omega, k^2)$", "$r(\\Omega, \\pi)$", "Une translation"],
+      "correctIndex": 1,
+      "explanation": "$(h(\\Omega, k) \\circ s_\\Delta)^2 = h(\\Omega, k^2) \\circ s_\\Delta^2 = h(\\Omega, k^2)$."
+    },
+    {
+      "question": "Combien existe-t-il d’isométries transformant un segment $[AB]$ en un segment $[A'B']$ de même longueur ?",
+      "options": ["$1$", "$2$ (un déplacement et un antidéplacement)", "$4$", "Une infinité"],
+      "correctIndex": 1,
+      "explanation": "Il existe exactement un déplacement et un antidéplacement envoyant $A$ sur $A'$ et $B$ sur $B'$."
+    },
+    {
+      "question": "Un antidéplacement $z' = a\\bar{z} + b$ ($|a| = 1$) est une réflexion si et seulement si :",
+      "options": ["$b = 0$", "$a\\bar{b} + b = 0$", "$a = 1$", "$a + b = 0$"],
+      "correctIndex": 1,
+      "explanation": "$f(f(z)) = z + a\\bar{b} + b = z \\iff a\\bar{b} + b = 0$ (involution)."
+    },
+    {
+      "question": "Toute isométrie du plan est la composée d’au plus combien de réflexions ?",
+      "options": ["$2$", "$3$", "$4$", "$5$"],
+      "correctIndex": 1,
+      "explanation": "$1$ (réflexion), $2$ (translation ou rotation), ou $3$ (symétrie glissée)."
+    },
+    {
+      "question": "Une similitude de rapport $k = 2$ conserve-t-elle le produit scalaire ?",
+      "options": ["Oui", "Non, elle le multiplie par $k^2 = 4$", "Non, elle le multiplie par $k = 2$", "Elle le divise par $2$"],
+      "correctIndex": 1,
+      "explanation": "Elle multiplie les normes par $k$ et conserve les angles géométriques, donc le produit scalaire est multiplié par $k^2$."
     }
   ],
   "fiche_memo": [
-    "Une isométrie conserve les distances, les alignements et les milieux.",
-    "Déplacements : déterminant +1 (identité, translations, rotations).",
-    "Antidéplacements : déterminant -1 (réflexions, symétries glissées).",
-    "Similitude directe : $z' = az + b$ (conserve l'orientation, rapport $|a|$, angle $\\arg(a)$).",
-    "Similitude indirecte : $z' = a\\bar{z} + b$ (renverse l'orientation).",
-    "Le théorème de Cartan-Dieudonné indique qu'une isométrie est le produit d'au plus 3 réflexions."
+    "Déplacements ($z' = e^{i\\theta}z + b$) : $\\operatorname{Id}$, translation ($\\varnothing$), rotation ($1$ pt fixe).",
+    "Antidéplacements ($z' = e^{i\\theta}\\bar{z} + b$) : réflexion (droite fixe, $a\\bar{b} + b = 0$), symétrie glissée ($\\varnothing$).",
+    "Réflexions : $s_{\\Delta_2} \\circ s_{\\Delta_1} = t_{2\\overrightarrow{H_1 H_2}}$ si parallèles ; $= r(O ; 2(\\Delta_1, \\Delta_2))$ si sécantes en $O$.",
+    "Symétrie glissée : $f = s_\\Delta \\circ t_{\\vec{u}} \\implies f \\circ f = t_{2\\vec{u}}$ et milieu$[M, f(M)] \\in (\\Delta)$.",
+    "Similitude directe ($k \\neq 1$) : $h(\\Omega, k) \\circ r(\\Omega, \\theta)$ ; indirecte ($k \\neq 1$) : $h(\\Omega, k) \\circ s_\\Delta$ ($s^2 = h(\\Omega, k^2)$).",
+    "Deux segments de même longueur ($AB = A'B'$) déterminent exactement $1$ déplacement et $1$ antidéplacement."
   ],
   "lexique": [
-    {
-      "terme": "Isométrie",
-      "definition": "Application du plan dans lui-même qui conserve les distances."
-    },
-    {
-      "terme": "Déplacement",
-      "definition": "Isométrie positive qui conserve l'orientation du plan."
-    },
-    {
-      "terme": "Antidéplacement",
-      "definition": "Isométrie négative qui renverse l'orientation du plan."
-    },
-    {
-      "terme": "Réflexion",
-      "definition": "Symétrie orthogonale par rapport à une droite (axe)."
-    },
-    {
-      "terme": "Similitude directe",
-      "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et conserve les angles orientés."
-    },
-    {
-      "terme": "Similitude indirecte",
-      "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et inverse les angles orientés."
-    }
+    { "terme": "Isométrie", "definition": "Bijection du plan conservant toutes les distances ($M'N' = MN$)." },
+    { "terme": "Déplacement", "definition": "Isométrie conservant les angles orientés (identité, translation ou rotation)." },
+    { "terme": "Antidéplacement", "definition": "Isométrie inversant les angles orientés (réflexion ou symétrie glissée)." },
+    { "terme": "Symétrie glissée", "definition": "Composée commutative d’une réflexion d’axe $(\\Delta)$ et d’une translation de vecteur non nul $\\vec{u} \\parallel \\Delta$." },
+    { "terme": "Involution", "definition": "Transformation $f$ vérifiant $f \\circ f = \\operatorname{Id}$ (ex. réflexion, symétrie centrale)." },
+    { "terme": "Décomposition canonique", "definition": "Écriture d’une similitude comme composée commutative d’une homothétie et d’une rotation ou réflexion." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des isométries (déplacements et antidéplacements), de leur décomposition en réflexions, et des similitudes directes et indirectes via l'utilisation des nombres complexes."
+  "flashcards": [
+    { "tag": "Classification", "front": "Quels sont les $4$ types d’isométries planes (hors identité) ?", "back": "Translation, rotation (déplacements) ; réflexion, symétrie glissée (antidéplacements)." },
+    { "tag": "Réflexions", "front": "Que vaut $s_{\\Delta_2} \\circ s_{\\Delta_1}$ si $\\Delta_1 \\cap \\Delta_2 = \\{O\\}$ ?", "back": "La rotation de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$." },
+    { "tag": "Symétrie glissée", "front": "Comment trouver le vecteur $\\vec{u}$ d’une symétrie glissée $f$ ?", "back": "En calculant $f \\circ f = t_{2\\vec{u}}$, puis en divisant le vecteur trouvé par $2$." },
+    { "tag": "Axe", "front": "Comment trouver un point de l’axe $(\\Delta)$ d’une symétrie glissée $f$ ?", "back": "En prenant le milieu de $[M ; f(M)]$ pour n’importe quel point $M$ (par exemple $O$)." },
+    { "tag": "Test rapide", "front": "En complexe, comment distinguer réflexion et symétrie glissée pour $z' = a\\bar{z} + b$ ($|a|=1$) ?", "back": "Si $a\\bar{b} + b = 0$, c’est une réflexion ; sinon, c’est une symétrie glissée de vecteur d’affixe $\\frac{a\\bar{b} + b}{2}$." },
+    { "tag": "Similitude indirecte", "front": "Que vaut $s \\circ s$ pour une similitude indirecte $s$ de centre $\\Omega$ et rapport $k$ ?", "back": "L’homothétie $h(\\Omega, k^2)$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

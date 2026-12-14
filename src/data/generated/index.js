@@ -55463,114 +55463,264 @@ export const GENERATED_CHAPTERS_RAW = [
   {
     "id": "tle-maths-14-complexes-geometrie",
     "niveau": "terminale",
-    "serie": "S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 14,
     "titre_chapitre": "Nombres complexes, racines n-ièmes et géométrie",
+    "resume_court": "Interprétation géométrique du module et de l’argument de $\\frac{z_C - z_A}{z_B - z_A}$, alignement, orthogonalité, triangles particuliers, points cocycliques, écritures complexes des transformations planes (translation, homothétie, rotation, similitude directe $z' = az + b$ et indirecte $z' = a\\bar{z} + b$) et lieux géométriques.",
     "duree_heures": 12,
     "objectifs_pedagogiques": [
-      "Calculer les racines carrées d'un nombre complexe et les racines n-ièmes d'un nombre complexe.",
-      "Interpréter géométriquement le module et l'argument de l'expression $\\frac{z_C - z_A}{z_B - z_A}$.",
-      "Reconnaître et caractériser les transformations du plan complexe : translation, homothétie, rotation et similitude directe via l'écriture $z' = az + b$."
+      "Interpréter géométriquement le module et l’argument de $\\frac{z_C - z_A}{z_B - z_A}$ pour prouver alignement, orthogonalité, cocyclicité ou nature d’un triangle.",
+      "Reconnaître et caractériser entièrement toute similitude directe $z' = az + b$ ($a \\in \\mathbb{C}^*$) : translation, homothétie, rotation ou similitude directe de centre $\\omega$, rapport $k$ et angle $\\theta$.",
+      "Reconnaître une réflexion ou une similitude indirecte $z' = a\\bar{z} + b$ et déterminer ses éléments caractéristiques.",
+      "Déterminer des lieux géométriques faisant intervenir un argument ($\\arg\\left(\\frac{z - z_A}{z - z_B}\\right)$) et mobiliser les racines $n$-ièmes en géométrie."
     ],
     "prerequis": [
-      "Forme algébrique, trigonométrique et exponentielle d'un nombre complexe.",
-      "Conjugué, module et argument d'un nombre complexe.",
-      "Calcul vectoriel dans le plan muni d'un repère orthonormé direct."
+      "Forme algébrique, conjugué, module et affixes (Chapitre 12).",
+      "Argument, forme exponentielle $r e^{i\\theta}$ et racines $n$-ièmes (Chapitre 13).",
+      "Transformations du plan et angles orientés de vecteurs."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $A(z_A)$ et $B(z_B)$ sont deux points distincts, que représente géométriquement $|z_B - z_A|$ ?",
+        "options": [
+          "L’angle $(\\vec{u} ; \\overrightarrow{AB})$",
+          "La distance $AB$",
+          "Le milieu de $[AB]$",
+          "La pente de $(AB)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$z_{\\overrightarrow{AB}} = z_B - z_A$, donc $|z_B - z_A| = \\|\\overrightarrow{AB}\\| = AB$."
+      },
+      {
+        "question": "Quelle transformation est associée à l’écriture complexe $z' = z + 3 - 2i$ ?",
+        "options": [
+          "Homothétie",
+          "Rotation",
+          "Translation de vecteur $\\vec{u}(3 ; -2)$",
+          "Symétrie axiale"
+        ],
+        "correctIndex": 2,
+        "explanation": "$z' = z + b$ correspond à la translation de vecteur d’affixe $b = 3 - 2i$."
+      },
+      {
+        "question": "Quelle est l’écriture complexe de la rotation de centre $O$ et d’angle $\\frac{\\pi}{2}$ ?",
+        "options": [
+          "$z' = -z$",
+          "$z' = iz$",
+          "$z' = \\bar{z}$",
+          "$z' = z + i$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La rotation de centre $O$ et d’angle $\\theta$ a pour écriture $z' = e^{i\\theta} z$ ; pour $\\theta = \\frac{\\pi}{2}$, $e^{i\\pi/2} = i$, donc $z' = iz$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Racines carrées et racines $n$-ièmes d'un nombre complexe",
-        "explication_complete": [
-          "La résolution d'équations polynomiales dans le corps des nombres complexes $\\mathbb{C}$ nécessite la maîtrise de l'extraction des racines carrées et des racines $n$-ièmes. Soit $Z$ un nombre complexe donné sous forme algébrique ou trigonométrique. Déterminer les racines carrées de $Z$, c'est trouver tous les nombres complexes $z$ tels que $z^2 = Z$.",
-          "Si $Z = R e^{i\\Theta}$ avec $R > 0$ et $\\Theta \\in \\mathbb{R}$, les deux racines carrées distinctes de $Z$ sont données par les expressions $z_0 = \\sqrt{R} e^{i \\frac{\\Theta}{2}}$ et $z_1 = -z_0 = \\sqrt{R} e^{i \\left(\\frac{\\Theta}{2} + \\pi\\right)}$. En posant $Z = X + iY$, on utilise souvent le système d'équations algébriques fondé sur l'égalité des parties réelle, imaginaire et du module.",
-          "Plus généralement, les racines $n$-ièmes d'un nombre complexe non nul $Z = R e^{i\\Theta}$ (où $n \\in \\mathbb{N}^*$) sont les solutions de l'équation $z^n = Z$. Il existe exactement $n$ racines $n$-ièmes distinctes, qui s'expriment par la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$. Dans le plan complexe, l'affixe de ces racines représente les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle de centre l'origine et de rayon $\\sqrt[n]{R}$.",
-          "Un cas fondamental est celui des racines $n$-ièmes de l'unité, solutions de l'équation $z^n = 1$. L'ensemble de ces racines, noté $\\mathbb{U}_n$, forme un groupe cyclique pour la multiplication et s'écrit sous la forme $\\left\\{e^{i \\frac{2k\\pi}{n}} \\text{ avec } k \\in \\{0, 1, \\dots, n-1\\}\\right\\}$."
+        "titre": "1. Angles orientés et configurations géométriques via $\\frac{z_C - z_A}{z_B - z_A}$",
+        "introduction": [
+          "L’outil le plus puissant des nombres complexes en géométrie plane est l’étude du quotient $Z = \\frac{z_C - z_A}{z_B - z_A}$ (avec $A \\neq B$ et $A \\neq C$). À lui seul, il donne à la fois le rapport des longueurs $AC/AB$ et l’angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{AC})$ !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Racines carrées d'un nombre complexe sous forme algébrique",
-            "contenu": "Soit $Z = X + iY$ un nombre complexe. Chercher $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $z^2 = Z$ revient à résoudre le système : $x^2 - y^2 = X$, $2xy = Y$ et $x^2 + y^2 = \\sqrt{X^2 + Y^2}$.",
-            "conclusion": "Les signes de $y$ sont déterminés par le signe de la partie imaginaire $Y$ si $Y \\neq 0$."
+            "numero": "1.1",
+            "titre": "Interprétation du module et de l’argument de $\\frac{z_C - z_A}{z_B - z_A}$",
+            "contenu": [
+              "Pour tous points $A, B, C, D$ du plan complexe avec $A \\neq B$ et $C \\neq D$ : l’angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{CD})$ est congru à $\\arg\\left(\\frac{z_D - z_C}{z_B - z_A}\\right)$ modulo $2\\pi$.",
+              "En particulier, au sommet $A$ d’un triangle $ABC$ : $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$ et $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$."
+            ],
+            "formules": [
+              "\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}, \\qquad \\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Calcul des racines $n$-ièmes d'un nombre complexe",
-            "contenu": "1. Mettre le nombre complexe $Z$ sous sa forme exponentielle ou polaire : $Z = R e^{i\\Theta}$.\n2. Appliquer la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ en faisant varier l'entier $k$ de $0$ à $n-1$.\n3. Éventuellement, convertir les résultats sous forme algébrique si cela est demandé pour l'exploitation géométrique."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Détermination des racines cubiques de l'unité",
-            "contenu": "Déterminer les racines cubiques de $1$, c'est-à-dire résoudre l'équation $z^3 = 1$.",
-            "conclusion": "On a $1 = 1 e^{i0}$. Les solutions sont $z_k = e^{i \\frac{2k\\pi}{3}}$ pour $k \\in \\{0, 1, 2\\}$. On obtient $z_0 = 1$, $z_1 = e^{i \\frac{2\\pi}{3}} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $z_2 = e^{i \\frac{4\\pi}{3}} = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$."
+            "numero": "1.2",
+            "titre": "Tableau des caractérisations géométriques (alignement, triangles, cocyclicité)",
+            "contenu": [
+              "Quatre points distincts $A, B, C, D$ sont alignés ou cocycliques (sur un même cercle) si et seulement si $(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\equiv (\\overrightarrow{DB} ; \\overrightarrow{DC}) \\pmod{\\pi}$, ce qui équivaut à dire que leur birapport $\\frac{z_C - z_A}{z_B - z_A} \\div \\frac{z_C - z_D}{z_B - z_D}$ est un nombre RÉEL."
+            ],
+            "tableau": {
+              "headers": [
+                "Configuration géométrique",
+                "Condition sur $Z = \\frac{z_C - z_A}{z_B - z_A}$"
+              ],
+              "rows": [
+                [
+                  "Points $A, B, C$ alignés",
+                  "$Z \\in \\mathbb{R}^*$ ($\\arg Z \\equiv 0 \\pmod{\\pi}$)"
+                ],
+                [
+                  "Triangle $ABC$ rectangle en $A$",
+                  "$Z \\in i\\mathbb{R}^*$ ($\\arg Z \\equiv \\pm\\frac{\\pi}{2} \\pmod{2\\pi}$)"
+                ],
+                [
+                  "Triangle $ABC$ rectangle isocèle en $A$",
+                  "$Z = i$ (sens direct) ou $Z = -i$ (sens indirect)"
+                ],
+                [
+                  "Triangle $ABC$ équilatéral",
+                  "$Z = e^{i\\frac{\\pi}{3}}$ (direct) ou $Z = e^{-i\\frac{\\pi}{3}}$ (indirect)"
+                ],
+                [
+                  "Points $A, B, C, D$ cocycliques ou alignés",
+                  "$\\frac{z_C - z_A}{z_B - z_A} \\times \\frac{z_B - z_D}{z_C - z_D} \\in \\mathbb{R}^*$"
+                ]
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Déterminer la nature d’un triangle par le quotient complexe",
+              "enonce": "Soient $A(1 + i)$, $B(2 + 3i)$ et $C(-1 + 2i)$. Déterminer la nature exacte du triangle $ABC$.",
+              "etapes": [
+                "Calculons $Z = \\frac{z_C - z_A}{z_B - z_A} = \\frac{(-1 + 2i) - (1 + i)}{(2 + 3i) - (1 + i)} = \\frac{-2 + i}{1 + 2i}$.",
+                "Mise sous forme algébrique : $Z = \\frac{(-2 + i)(1 - 2i)}{1^2 + 2^2} = \\frac{-2 + 4i + i + 2}{5} = \\frac{5i}{5} = i$.",
+                "Comme $|Z| = |i| = 1$, on a $AC = AB$ ; comme $\\arg(Z) = \\frac{\\pi}{2}$, $(\\overrightarrow{AB} ; \\overrightarrow{AC}) = \\frac{\\pi}{2}$."
+              ],
+              "verification": "Le triangle $ABC$ est donc rectangle isocèle direct en $A$."
+            }
           }
-        ],
-        "formules": [
-          "z^2 = Z \\iff z_k = \\sqrt{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{2}\\right)}, \\quad k \\in \\{0, 1\\}",
-          "z^n = Z \\iff z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}, \\quad k \\in \\{0, 1, \\dots, n-1\\}",
-          "\\sum_{k=0}^{n-1} e^{i \\frac{2k\\pi}{n}} = 0 \\quad (\\text{pour } n \\ge 2)"
         ]
       },
       {
-        "titre": "2. Interprétation géométrique du module et de l'argument de \\(\\frac{z_C - z_A}{z_B - z_A}\\)",
-        "explication_complete": [
-          "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, soient $A$, $B$ et $C$ trois points distincts du plan d'affixes respectives $z_A$, $z_B$ et $z_C$. L'étude du nombre complexe quotient $\\frac{z_C - z_A}{z_B - z_A}$ fournit des outils puissants pour résoudre des problèmes géométriques concernant les distances, les angles orientés, l'alignement et l'orthogonalité.",
-          "Le module de ce quotient se calcule ainsi : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$. Cette relation permet de caractériser des rapports de longueur ou d'identifier des triangles isocèles.",
-          "L'argument de ce même quotient correspond à l'angle orienté de vecteurs : $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$. Cette propriété géométrique fondamentale permet de caractériser l'alignement de trois points (argument nul ou égal à $\\pi$ modulo $\\pi$) ainsi que l'orthogonalité de deux droites (argument égal à $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$ modulo $\\pi$)."
+        "titre": "2. Transformations usuelles et similitudes directes ($z' = az + b$)",
+        "introduction": [
+          "Toute transformation affine qui conserve les angles orientés et multiplie toutes les longueurs par un rapport $k > 0$ (similitude directe) possède une écriture complexe remarquablement simple : $z' = az + b$ avec $a \\in \\mathbb{C}^*$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Propriétés métriques et angulaires du quotient",
-            "contenu": "Soient $A(z_A)$, $B(z_B)$ et $C(z_C)$ trois points distincts.\n1. $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}$.\n2. $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) = (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
-            "conclusion": "Ces deux relations traduisent l'isomorphisme entre la géométrie plane euclidienne et le calcul algébrique dans $\\mathbb{C}$."
+            "numero": "2.1",
+            "titre": "Écritures complexes des transformations élémentaires",
+            "contenu": [
+              "Soit $\\Omega(\\omega)$ un point fixe du plan complexe :",
+              "- Translation de vecteur $\\vec{u}(b)$ : $z' = z + b$.",
+              "- Homothétie de centre $\\Omega(\\omega)$ et de rapport $k \\in \\mathbb{R}^* \\setminus \\{1\\}$ : $z' - \\omega = k(z - \\omega)$.",
+              "- Rotation de centre $\\Omega(\\omega)$ et d’angle $\\theta$ : $z' - \\omega = e^{i\\theta}(z - \\omega)$.",
+              "- Similitude directe de centre $\\Omega(\\omega)$, rapport $k > 0$ et angle $\\theta$ : $z' - \\omega = k e^{i\\theta}(z - \\omega)$ (c’est la composée commutative de l’homothétie $h(\\Omega, k)$ et de la rotation $r(\\Omega, \\theta)$)."
+            ],
+            "formules": [
+              "\\text{Translation : } z' = z + b, \\qquad \\text{Homothétie : } z' - \\omega = k(z - \\omega)",
+              "\\text{Rotation : } z' - \\omega = e^{i\\theta}(z - \\omega), \\qquad \\text{Similitude directe : } z' - \\omega = k e^{i\\theta}(z - \\omega)"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Démontrer l'alignement, l'orthogonalité ou le caractère isocèle",
-            "contenu": "- Trois points $A, B, C$ sont alignés si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in \\mathbb{R}$.\n- Le triangle $ABC$ est rectangle en $A$ si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in i\\mathbb{R}$.\n- Le triangle $ABC$ est isocèle en $A$ si et seulement si $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = 1$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Ordre des affixes dans le quotient",
-            "contenu": "Ne pas inverser le sommet origine $A$ dans le quotient $\\frac{z_C - z_A}{z_B - z_A}$. Le point dont l'affixe est soustraite au numérateur et au dénominateur correspond toujours au sommet commun des deux vecteurs formant l'angle orienté, à savoir le point $A$."
+            "numero": "2.2",
+            "titre": "Reconnaître et caractériser $z' = az + b$ ($a \\in \\mathbb{C}^*$)",
+            "contenu": [
+              "Face à une application $f : M(z) \\mapsto M'(z')$ définie par $z' = az + b$ ($a \\neq 0$), la nature de $f$ dépend uniquement du coefficient $a$ :"
+            ],
+            "tableau": {
+              "headers": [
+                "Condition sur $a \\in \\mathbb{C}^*$",
+                "Nature de la transformation $z' = az + b$",
+                "Éléments caractéristiques"
+              ],
+              "rows": [
+                [
+                  "$a = 1$",
+                  "Translation (ou identité si $b = 0$)",
+                  "Vecteur $\\vec{u}$ d’affixe $b$"
+                ],
+                [
+                  "$a \\in \\mathbb{R}^* \\setminus \\{1\\}$",
+                  "Homothétie (symétrie centrale si $a = -1$)",
+                  "Centre $\\omega = \\frac{b}{1 - a}$, rapport $k = a$"
+                ],
+                [
+                  "$|a| = 1$ et $a \\neq 1$",
+                  "Rotation",
+                  "Centre $\\omega = \\frac{b}{1 - a}$, angle $\\theta = \\arg(a)$"
+                ],
+                [
+                  "$|a| \\neq 1$ et $a \\notin \\mathbb{R}$",
+                  "Similitude directe",
+                  "Centre $\\omega = \\frac{b}{1 - a}$, rapport $k = |a|$, angle $\\theta = \\arg(a)$"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Détermination du centre invariant $\\omega$ et de la forme réduite ($a \\neq 1$)",
+              "etapes": [
+                "Un point $\\Omega(\\omega)$ est invariant par $f$ si et seulement si $\\omega = a\\omega + b \\iff (1 - a)\\omega = b$.",
+                "Comme $a \\neq 1$, $1 - a \\neq 0$, donc il existe un unique point fixe d’affixe $\\omega = \\frac{b}{1 - a}$.",
+                "En soustrayant $\\omega = a\\omega + b$ à $z' = az + b$, on obtient la forme réduite : $z' - \\omega = a(z - \\omega) = |a| e^{i\\arg(a)}(z - \\omega)$."
+              ],
+              "conclusion": "Ainsi $\\Omega M' = |a|\\,\\Omega M$ et $(\\overrightarrow{\\Omega M} ; \\overrightarrow{\\Omega M'}) \\equiv \\arg(a) \\pmod{2\\pi}$."
+            },
+            "exemple_resolu": {
+              "titre": "Caractérisation complète de $z' = (1 + i)z + 2 - i$",
+              "enonce": "Déterminer la nature et les éléments caractéristiques de la transformation $f$ d’écriture complexe $z' = (1 + i)z + 2 - i$.",
+              "etapes": [
+                "1) $f$ est de la forme $z' = az + b$ avec $a = 1 + i \\neq 1$ et $b = 2 - i$ : c’est une similitude directe.",
+                "2) Rapport : $k = |1 + i| = \\sqrt{2}$. Angle : $\\theta = \\arg(1 + i) \\equiv \\frac{\\pi}{4} \\pmod{2\\pi}$.",
+                "3) Centre $\\Omega(\\omega)$ : $\\omega = \\frac{b}{1 - a} = \\frac{2 - i}{1 - (1 + i)} = \\frac{2 - i}{-i} = i(2 - i) = 1 + 2i$."
+              ],
+              "verification": "$(1 + i)(1 + 2i) + 2 - i = (1 + 3i - 2) + 2 - i = 1 + 2i = \\omega$ : $\\Omega(1 ; 2)$ est bien invariant."
+            }
           }
-        ],
-        "formules": [
-          "\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}",
-          "\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]",
-          "A, B, C \\text{ alignés } \\iff \\text{Im}\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) = 0"
         ]
       },
       {
-        "titre": "3. Géométrie et écriture complexe $z' = az + b$",
-        "explication_complete": [
-          "Les transformations géométriques du plan complexe qui conservent les configurations s'expriment analytiquement à l'aide de relations liant l'affixe $z$ d'un point $M$ et l'affixe $z'$ de son image $M'$. L'étude de l'application $f : M(z) \\mapsto M'(z')$ définie par l'expression $z' = az + b$, où $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$, constitue le cœur de la géométrie complexe affine et métrique.",
-          "Premier cas particulier : si $a = 1$, la transformation est la translation de vecteur $\\vec{u}$ d'affixe $b$. L'écriture complexe est $z' = z + b$. Cette transformation ne possède aucun point invariant si $b \\neq 0$.",
-          "Deuxième cas particulier : si $a = k$ avec $k \\in \\mathbb{R}^* \\setminus \\{1\\}$ et $b = (1-k)\\omega$, la transformation est l'homothétie de centre $\\Omega$ d'affixe $\\omega$ et de rapport $k$. Son écriture complexe est $z' - \\omega = k(z - \\omega)$ ou $z' = kz + (1-k)\\omega$.",
-          "Troisième cas particulier : si $a = e^{i\\theta}$ avec $\\theta \\not\\equiv 0 \\ [2\\pi]$, la transformation est la rotation de centre $\\Omega(\\omega)$ et d'angle $\\theta$. Son écriture complexe est $z' - \\omega = e^{i\\theta}(z - \\omega)$.",
-          "Cas général : si $a \\in \\mathbb{C}^*$ avec $a \\neq 1$ et $|a| \\neq 1$ (ou $\\arg(a) \\neq 0 [2\\pi]$), l'application $z' = az + b$ est une similitude directe. Elle possède un unique point invariant appelé centre de la similitude, dont l'affixe $\\omega$ est la solution de l'équation $\\omega = a\\omega + b$, soit $\\omega = \\frac{b}{1-a}$. Le rapport de la similitude est $|a|$ et son angle est $\\arg(a)$."
+        "titre": "3. Réflexions et similitudes indirectes ($z' = a\\bar{z} + b$)",
+        "introduction": [
+          "Lorsqu’un conjugué $\\bar{z}$ apparaît dans l’écriture complexe ($z' = a\\bar{z} + b$, $a \\neq 0$), la transformation multiplie encore les longueurs par $k = |a|$, mais elle CHANGE les angles orientés en leurs opposés : c’est une similitude indirecte."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Classification des transformations du plan complexe via $z' = az + b$",
-            "contenu": "Soit $f$ la transformation d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$.\n1. Si $a = 1$ et $b \\neq 0$ : Translation de vecteur $\\vec{u}$ d'affixe $b$.\n2. Si $a \\in \\mathbb{R}^* \\setminus \\{1$ : Homothétie de rapport $a$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n3. Si $|a| = 1$ et $a \\neq 1$ : Rotation d'angle $\\arg(a)$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n4. Si $a \\notin \\mathbb{R}$ et $|a| \\neq 1$ : Similitude directe de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$, de rapport $|a|$ et d'angle $\\arg(a)$.",
-            "conclusion": "L'identification du paramètre $a$ permet de caractériser immédiatement la nature géométrique de la transformation."
+            "numero": "3.1",
+            "titre": "Réflexions (symétries axiales) et antidéplacements",
+            "contenu": [
+              "La transformation $z' = \\bar{z}$ est la réflexion d’axe réel $(Ox)$. La transformation $z' = -\\bar{z}$ est la réflexion d’axe imaginaire $(Oy)$.",
+              "Plus généralement, $z' = a\\bar{z} + b$ avec $|a| = 1$ est un antidéplacement (isométrie indirecte) : c’est une réflexion si elle admet une droite de points invariants (condition $a\\bar{b} + b = 0$), sinon une symétrie glissée."
+            ],
+            "formules": [
+              "z' = a\\bar{z} + b \\; (a \\in \\mathbb{C}^*) : \\quad M'N' = |a|\\,MN \\quad \\text{et} \\quad (\\overrightarrow{A'B'} ; \\overrightarrow{A'C'}) \\equiv -(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Caractérisation d'une transformation donnée",
-            "contenu": "Soit $f$ la transformation du plan d'écriture complexe $z' = \\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)z + 3 - i$. Déterminer la nature et les éléments caractéristiques de $f$.",
-            "conclusion": "On pose $a = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$. Puisque $|a| = 1$ et $a \\neq 1$, $f$ est une rotation d'angle $\\frac{\\pi}{3}$. Son centre $\\Omega$ a pour affixe $\\omega = \\frac{b}{1-a} = \\frac{3-i}{1 - (\\frac{1}{2} + i\\frac{\\sqrt{3}}{2})} = \\frac{3-i}{\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}}$. En multipliant par le conjugué du dénominateur, on trouve $\\omega = \\sqrt{3} + 3i$."
+            "numero": "3.2",
+            "titre": "Centre et axe d’une similitude indirecte de rapport $k \\neq 1$",
+            "contenu": [
+              "Si $|a| \\neq 1$, la similitude indirecte $z' = a\\bar{z} + b$ admet un unique centre $\\Omega(\\omega)$ (solution de $\\omega = a\\bar{\\omega} + b$). Elle se décompose en la composée commutative d’une homothétie $h(\\Omega, |a|)$ et d’une réflexion d’axe $(\\Delta)$ passant par $\\Omega$."
+            ],
+            "attention": "Ne jamais confondre $z' = az + b$ (similitude DIRECTE, conserve les angles orientés) et $z' = a\\bar{z} + b$ (similitude INDIRECTE, inverse les angles orientés) !"
           }
+        ]
+      },
+      {
+        "titre": "4. Lieux géométriques avec arguments et méthode de synthèse BAC",
+        "introduction": [
+          "En complément des lieux de modules (cercle, médiatrice), les lieux définis par un argument font appel à l’angle orienté $(\\overrightarrow{BM} ; \\overrightarrow{AM})$."
         ],
-        "formules": [
-          "z' = z + b \\quad (\\text{Translation de vecteur d'affixe } b)",
-          "z' - \\omega = k(z - \\omega) \\quad (\\text{Homothétie de centre } \\Omega(\\omega) \\text{ et rapport } k)",
-          "z' - \\omega = e^{i\\theta}(z - \\omega) \\quad (\\text{Rotation de centre } \\Omega(\\omega) \\text{ et angle } \\theta)",
-          "\\omega = \\frac{b}{1-a} \\quad (\\text{Affixe du point invariant / centre de similitude pour } a \\neq 1)"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Lieux définis par $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right)$",
+            "contenu": [
+              "Soient $A(z_A)$ et $B(z_B)$ deux points distincts. Pour tout point $M(z)$ distinct de $A$ et $B$, $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv (\\overrightarrow{BM} ; \\overrightarrow{AM}) \\pmod{2\\pi}$.",
+              "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv 0 \\pmod{2\\pi}$ : droite $(AB)$ privée du segment $[AB]$.",
+              "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\pi \\pmod{2\\pi}$ : segment ouvert $]AB[$.",
+              "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi}$ : cercle de diamètre $[AB]$ privé de $A$ et $B$ (et un seul des deux demi-cercles si l’égalité est modulo $2\\pi$ !)."
+            ],
+            "formules": [
+              "\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi} \\iff M \\in \\mathcal{C}_{[AB]} \\setminus \\{A, B\\}"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Déterminer une similitude directe transformant deux points $A, B$ en $A', B'$",
+            "contenu": [
+              "Théorème fondamental : étant donnés deux points distincts $A, B$ et deux points distincts $A', B'$, il existe une UNIQUE similitude directe $s$ telle que $s(A) = A'$ et $s(B) = B'$.",
+              "On résout immédiatement le système $\\begin{cases} a z_A + b = z_{A'} \\\\ a z_B + b = z_{B'} \\end{cases}$, ce qui donne par soustraction $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$, puis $b = z_{A'} - a z_A$."
+            ],
+            "methode": {
+              "titre": "Trouver l’écriture complexe d’une similitude directe $s(A) = A',\\; s(B) = B'$",
+              "etapes": [
+                "Calculer $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$ et le mettre sous forme algébrique puis exponentielle ($k = |a|$, $\\theta = \\arg(a)$).",
+                "Calculer $b = z_{A'} - a z_A$.",
+                "Si $a \\neq 1$, calculer le centre $\\omega = \\frac{b}{1 - a}$ et vérifier que $a\\omega + b = \\omega$."
+              ]
+            }
+          }
         ]
       }
     ],
@@ -55578,267 +55728,487 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de racines carrées d'un nombre complexe",
-        "enonce": "Dans le corps des nombres complexes, déterminer les racines carrées du nombre complexe $Z = -7 - 24i$ en résolvant un système d'équations algébriques.",
+        "titre": "Caractériser des transformations $z' = az + b$",
+        "enonce": "Donner la nature et les éléments caractéristiques de chacune des transformations :\n1) $z' = z - 4 + 3i$\n2) $z' = -2z + 6 - 3i$\n3) $z' = iz + 1 - i$",
         "corrige_etapes": [
-          "On cherche un nombre complexe $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $(x + iy)^2 = -7 - 24i$.",
-          "En développant, on obtient $(x^2 - y^2) + 2ixy = -7 - 24i$. Par identification des parties réelle et imaginaire, on pose le système : (1) $x^2 - y^2 = -7$, (2) $2xy = -24$, (3) $x^2 + y^2 = |Z| = \\sqrt{(-7)^2 + (-24)^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25$.",
-          "En combinant (1) et (3) : $2x^2 = 18 \\implies x^2 = 9 \\implies x = 3$ ou $x = -3$.",
-          "En combinant (2) et (3) : $2y^2 = 32 \\implies y^2 = 16 \\implies y = 4$ ou $y = -4$.",
-          "Puisque la partie imaginaire $Y = -24$ est négative, le produit $xy$ doit être négatif. Les solutions sont donc $z_0 = 3 - 4i$ et $z_1 = -3 + 4i$."
+          "1) $a = 1$ : translation de vecteur $\\vec{u}(-4 ; 3)$.",
+          "2) $a = -2 \\in \\mathbb{R}^* \\setminus \\{1\\}$ : homothétie de rapport $k = -2$ et de centre $\\omega = \\frac{6 - 3i}{1 - (-2)} = \\frac{6 - 3i}{3} = 2 - i$.",
+          "3) $a = i = e^{i\\frac{\\pi}{2}}$ ($|a| = 1$) : rotation d’angle $\\frac{\\pi}{2}$ et de centre $\\omega = \\frac{1 - i}{1 - i} = 1$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Interprétation géométrique d'un rapport d'affixes à Dakar",
-        "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$ (unité graphique : 1 cm sur le terrain représentant symboliquement 1 km), on considère trois points $A$, $B$ et $C$ d'affixes respectives $z_A = 2 + i$, $z_B = 5 + 4i$ et $z_C = 2 + 4i$, représentant trois localités de la région de Dakar. Calculer le module et l'argument de $\\frac{z_C - z_A}{z_B - z_A}$ et en déduire la nature exacte du triangle $ABC$.",
+        "titre": "Triangle équilatéral par rotation complexe",
+        "enonce": "Soient $A(1)$ et $B(3 + 2i)$. Déterminer l’affixe du point $C$ tel que $ABC$ soit un triangle équilatéral direct.",
         "corrige_etapes": [
-          "On calcule l'expression du quotient : $\\frac{z_C - z_A}{z_B - z_A} = \\frac{(2 + 4i) - (2 + i)}{(5 + 4i) - (2 + i)} = \\frac{3i}{3 + 3i}$.",
-          "On simplifie la fraction en divisant par $3$ : $\\frac{i}{1 + i}$.",
-          "On écrit sous forme algébrique en multipliant par le conjugué du dénominateur : $\\frac{i(1 - i)}{(1+i)(1-i)} = \\frac{i - i^2}{1^2 - i^2} = \\frac{1 + i}{2} = \\frac{1}{2} + i\\frac{1}{2}$.",
-          "On calcule le module : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\sqrt{\\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{1}{4} + \\frac{1}{4}} = \\frac{\\sqrt{2}}{2}$. Or, ce module est égal à $\\frac{AC}{AB}$, donc $AC = \\frac{\\sqrt{2}}{2} AB$.",
-          "On calcule l'argument : $\\arg\\left(\\frac{1}{2} + i\\frac{1}{2}\\right) = \\frac{\\pi}{4}$. Par conséquent, l'angle orienté $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{4} \\ [2\\pi]$.",
-          "De plus, en calculant directement les affixes des vecteurs $\\vec{AB}(3, 3)$ et $\\vec{AC}(0, 3)$, on remarque que $\\frac{z_C - z_A}{z_B - z_A}$ a une partie imaginaire non nulle et son argument est $\\frac{\\pi}{4}$, ce qui confirme que le triangle $ABC$ est isocèle en $A$ avec un angle de $\\frac{\\pi}{4}$."
+          "$C$ est l’image de $B$ par la rotation de centre $A$ et d’angle $+\\frac{\\pi}{3}$ : $z_C - z_A = e^{i\\frac{\\pi}{3}}(z_B - z_A)$.",
+          "$z_B - z_A = 2 + 2i$ et $e^{i\\frac{\\pi}{3}} = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$.",
+          "$z_C = 1 + \\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)(2 + 2i) = 1 + (1 - \\sqrt{3}) + i(1 + \\sqrt{3}) = (2 - \\sqrt{3}) + i(1 + \\sqrt{3})$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma représentant un repère orthonormé direct avec le placement des points A(2+i), B(5+4i) et C(2+4i), illustrant le triangle ABC et l'angle orienté en A."
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Résolution d'une équation bicarrée et racines 4-ièmes",
-        "enonce": "Résoudre dans l'ensemble des nombres complexes l'équation $z^4 - 2z^2 + 4 = 0$. Mettre les solutions sous forme trigonométrique et représenter leurs images géométriques.",
+        "type": "Application",
+        "titre": "Vérifier que quatre points sont cocycliques",
+        "enonce": "Soient $A(1)$, $B(i)$, $C(-1)$ et $D(-i)$. Vérifier à l’aide du birapport que $A, B, C, D$ sont cocycliques.",
         "corrige_etapes": [
-          "On pose le changement de variable $Z = z^2$. L'équation devient une équation du second degré : $Z^2 - 2Z + 4 = 0$.",
-          "On calcule le discriminant : $\\Delta = (-2)^2 - 4(1)(4) = 4 - 16 = -12 = (2i\\sqrt{3})^2$.",
-          "Les solutions pour $Z$ sont $Z_1 = \\frac{2 - 2i\\sqrt{3}}{2} = 1 - i\\sqrt{3}$ et $Z_2 = \\frac{2 + 2i\\sqrt{3}}{2} = 1 + i\\sqrt{3}$.",
-          "On résout ensuite $z^2 = 1 + i\\sqrt{3}$ et $z^2 = 1 - i\\sqrt{3}$.",
-          "Pour $Z_2 = 1 + i\\sqrt{3} = 2\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right) = 2e^{i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
-          "Pour $Z_1 = 1 - i\\sqrt{3} = 2e^{-i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{-i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} - i\\frac{\\sqrt{2}}{2}\\right)$.",
-          "L'équation possède ainsi 4 solutions distinctes qui sont les racines 4-ièmes complexes associées."
+          "$\\frac{z_C - z_A}{z_B - z_A} = \\frac{-2}{i - 1}$ et $\\frac{z_C - z_D}{z_B - z_D} = \\frac{-1 + i}{2i}$.",
+          "Birapport : $\\frac{-2}{i - 1} \\times \\frac{2i}{-1 + i} = \\frac{-4i}{(i - 1)^2} = \\frac{-4i}{-2i} = 2 \\in \\mathbb{R}^*$.",
+          "Les points $A, B, C$ n’étant pas alignés, les 4 points sont bien cocycliques (ils appartiennent au cercle trigonométrique)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Cercle trigonométrique de rayon $\\sqrt{2}$ montrant la disposition symétrique des 4 affixes solutions dans le plan complexe."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Similitude directe et construction géométrique au Sénégal",
-        "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère la transformation $S$ du plan définie par l'écriture complexe $z' = (1 - i)z + 3 + 2i$.\n1. Préciser la nature et les éléments caractéristiques de la transformation $S$.\n2. Soit $A$ le point d'affixe $z_A = 1 + i$. Déterminer l'affixe de son image $A'$ par $S$.\n3. Calculer l'affixe du point invariant $\\Omega$ de la transformation $S$.",
+        "type": "Approfondissement",
+        "titre": "Similitude directe définie par deux points et leurs images",
+        "enonce": "Déterminer l’écriture complexe, puis le centre, le rapport et l’angle de la similitude directe $s$ telle que $s(A) = A'$ et $s(B) = B'$ avec $A(1)$, $B(1 + 2i)$, $A'(2 + i)$ et $B'(-2 + 3i)$.",
         "corrige_etapes": [
-          "1. L'écriture complexe est de la forme $z' = az + b$ avec $a = 1 - i$ et $b = 3 + 2i$. Puisque $a \\neq 1$ et $a \\notin \\mathbb{R}$, $S$ est une similitude directe.",
-          "Le rapport de la similitude est $k = |a| = |1 - i| = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$.",
-          "L'angle de la similitude est $\\theta = \\arg(1 - i) = -\\frac{\\pi}{4}$ [2\\pi].",
-          "2. Pour trouver l'affixe de $A'$ image de $A(1 + i)$ : $z_{A'} = (1 - i)(1 + i) + 3 + 2i = (1^2 - i^2) + 3 + 2i = (1 + 1) + 3 + 2i = 5 + 2i$.",
-          "3. Le point invariant $\\Omega$ a pour affixe $\\omega$ telle que $\\omega = a\\omega + b \\implies \\omega(1 - a) = b \\implies \\omega = \\frac{b}{1 - a}$.",
-          "On calcule $\\omega = \\frac{3 + 2i}{1 - (1 - i)} = \\frac{3 + 2i}{i}$.",
-          "On simplifie en multipliant numérateur et dénominateur par $-i$ (ou en divisant par $i$) : $\\omega = \\frac{(3 + 2i)(-i)}{1} = -3i - 2i^2 = 2 - 3i$.",
-          "Le point invariant unique (centre de la similitude) est donc le point $\\Omega$ d'affixe $2 - 3i$."
+          "$a = \\frac{z_{B'} - z_{A'}}{z_B - z_A} = \\frac{(-2 + 3i) - (2 + i)}{2i} = \\frac{-4 + 2i}{2i} = \\frac{-4}{2i} + 1 = 1 + 2i$. Rapport $k = \\sqrt{5}$, angle $\\theta = \\arg(1 + 2i)$.",
+          "$b = z_{A'} - a z_A = (2 + i) - (1 + 2i)(1) = 1 - i$. Donc $z' = (1 + 2i)z + 1 - i$.",
+          "Centre $\\omega = \\frac{1 - i}{1 - (1 + 2i)} = \\frac{1 - i}{-2i} = \\frac{1 + i}{2}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Suite géométrique de points dans le plan complexe (type BAC S2)",
+        "enonce": "On considère la suite $(z_n)$ définie par $z_0 = 4$ et $z_{n+1} = \\frac{1 + i}{2} z_n$. On note $M_n$ le point d’affixe $z_n$.\n1) Quelle transformation associe $M_{n+1}$ à $M_n$ ?\n2) Exprimer $OM_n = |z_n|$ en fonction de $n$ et calculer $\\lim_{n \\to +\\infty} OM_n$.\n3) Montrer que le triangle $OM_n M_{n+1}$ est rectangle isocèle en $M_{n+1}$.",
+        "corrige_etapes": [
+          "1) $a = \\frac{1 + i}{2} = \\frac{\\sqrt{2}}{2} e^{i\\frac{\\pi}{4}}$ : c’est la similitude directe de centre $O$, rapport $\\frac{\\sqrt{2}}{2}$ et angle $\\frac{\\pi}{4}$.",
+          "2) $OM_{n+1} = \\frac{\\sqrt{2}}{2} OM_n$, donc $OM_n = 4\\left(\\frac{\\sqrt{2}}{2}\\right)^n \\xrightarrow[n \\to +\\infty]{} 0$ (spirale convergeant vers $O$).",
+          "3) $\\frac{z_n - z_{n+1}}{0 - z_{n+1}} = 1 - \\frac{z_n}{z_{n+1}} = 1 - \\frac{2}{1 + i} = 1 - (1 - i) = i$, donc $M_{n+1} M_n = M_{n+1} O$ et $(\\overrightarrow{M_{n+1} O} ; \\overrightarrow{M_{n+1} M_n}) = \\frac{\\pi}{2}$ : rectangle isocèle en $M_{n+1}$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Spirale de points M0, M1, M2, M3 convergeant vers l'origine O avec triangles rectangles isocèles successifs."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Similitude directe et image d’un cercle (type BAC S1)",
+        "enonce": "Soit $s$ la transformation $z' = (1 - i\\sqrt{3})z + 2i\\sqrt{3}$.\n1) Caractériser $s$ (centre $\\Omega$, rapport $k$, angle $\\theta$).\n2) Quelle est l’image par $s$ du cercle $(\\mathcal{C})$ de centre $A(1)$ et de rayon $3$ ?",
+        "corrige_etapes": [
+          "1) $a = 1 - i\\sqrt{3} = 2 e^{-i\\frac{\\pi}{3}}$ : similitude directe de rapport $k = 2$, angle $\\theta = -\\frac{\\pi}{3}$ et centre $\\omega = \\frac{2i\\sqrt{3}}{1 - (1 - i\\sqrt{3})} = \\frac{2i\\sqrt{3}}{i\\sqrt{3}} = 2$.",
+          "2) Une similitude de rapport $k = 2$ transforme tout cercle en un cercle de rayon $k R = 2 \\times 3 = 6$, dont le centre est $A' = s(A)$ : $z_{A'} = (1 - i\\sqrt{3})(1) + 2i\\sqrt{3} = 1 + i\\sqrt{3}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Combien de racines carrées distinctes possède un nombre complexe non nul $Z$ ?",
+        "question": "Si $\\frac{z_C - z_A}{z_B - z_A} = -i$, quelle est la nature du triangle $ABC$ ?",
         "options": [
-          "Une seule",
-          "Exactement deux",
-          "Quatre",
-          "Une infinité"
+          "Équilatéral",
+          "Rectangle isocèle en $A$ (indirect)",
+          "Isocèle non rectangle",
+          "Points alignés"
         ],
         "correctIndex": 1,
-        "explanation": "Tout nombre complexe non nul admet exactement deux racines carrées opposées l'une de l'autre."
+        "explanation": "$|-i| = 1 \\implies AC = AB$ et $\\arg(-i) = -\\frac{\\pi}{2} \\implies (\\overrightarrow{AB} ; \\overrightarrow{AC}) = -\\frac{\\pi}{2}$."
       },
       {
-        "question": "Que représente géométriquement le module de $\\frac{z_C - z_A}{z_B - z_A}$ ?",
+        "question": "Quelle est la nature de la transformation $z' = -z + 4i$ ?",
         "options": [
-          "Le rapport des distances $\\frac{AC}{AB}$",
-          "La distance $BC$",
-          "L'aire du triangle $ABC$",
-          "Le rapport $\\frac{AB}{AC}$"
+          "Translation",
+          "Symétrie centrale (homothétie de rapport $-1$) de centre $\\Omega(2i)$",
+          "Rotation d’angle $\\frac{\\pi}{2}$",
+          "Réflexion"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a = -1$ donne une symétrie centrale (ou rotation d’angle $\\pi$) de centre $\\omega = \\frac{4i}{1 - (-1)} = 2i$."
+      },
+      {
+        "question": "Quel est le rapport de la similitude directe $z' = (3 - 4i)z + 1$ ?",
+        "options": [
+          "$7$",
+          "$5$",
+          "$-1$",
+          "$25$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le rapport est $k = |a| = |3 - 4i| = \\sqrt{9 + 16} = 5$."
+      },
+      {
+        "question": "Quel est l’angle de la similitude directe $z' = (1 + i)z - 3$ ?",
+        "options": [
+          "$\\frac{\\pi}{2}$",
+          "$\\frac{\\pi}{4}$",
+          "$-\\frac{\\pi}{4}$",
+          "$\\frac{\\pi}{3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\theta = \\arg(1 + i) \\equiv \\frac{\\pi}{4} \\pmod{2\\pi}$."
+      },
+      {
+        "question": "Comment calcule-t-on l’affixe $\\omega$ du centre de $z' = az + b$ ($a \\neq 1$) ?",
+        "options": [
+          "$\\omega = \\frac{b}{1 + a}$",
+          "$\\omega = \\frac{b}{1 - a}$",
+          "$\\omega = \\frac{a}{1 - b}$",
+          "$\\omega = -\\frac{b}{a}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\omega = a\\omega + b \\iff (1 - a)\\omega = b \\iff \\omega = \\frac{b}{1 - a}$."
+      },
+      {
+        "question": "Quelle est la nature de la transformation $z' = 2\\bar{z} + 1$ ?",
+        "options": [
+          "Similitude directe",
+          "Similitude indirecte de rapport $2$",
+          "Homothétie de rapport $2$",
+          "Translation"
+        ],
+        "correctIndex": 1,
+        "explanation": "La présence de $\\bar{z}$ indique une similitude indirecte de rapport $|2| = 2$."
+      },
+      {
+        "question": "Si $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$, le triangle $ABC$ est :",
+        "options": [
+          "Rectangle en $A$",
+          "Équilatéral direct",
+          "Plat",
+          "Isocèle en $B$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$|e^{i\\pi/3}| = 1 \\implies AC = AB$ et angle $\\frac{\\pi}{3} \\implies$ triangle équilatéral direct."
+      },
+      {
+        "question": "Quelle est l’image d’une aire $\\mathcal{A}$ par une similitude de rapport $k = 3$ ?",
+        "options": [
+          "$3\\mathcal{A}$",
+          "$6\\mathcal{A}$",
+          "$9\\mathcal{A}$",
+          "$\\mathcal{A}/3$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Une similitude de rapport $k$ multiplie les longueurs par $k$ et les aires par $k^2 = 9$."
+      },
+      {
+        "question": "Quel est l’ensemble des points $M(z)$ tels que $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\pi \\pmod{2\\pi}$ ?",
+        "options": [
+          "La droite $(AB)$",
+          "Le segment ouvert $]AB[$",
+          "Le cercle de diamètre $[AB]$",
+          "La médiatrice de $[AB]$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(\\overrightarrow{BM} ; \\overrightarrow{AM}) \\equiv \\pi \\pmod{2\\pi}$ signifie que $\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ sont de sens contraires : $M \\in ]AB[$."
+      },
+      {
+        "question": "La composée de deux similitudes directes de rapports $k_1, k_2$ et d’angles $\\theta_1, \\theta_2$ est une similitude directe de :",
+        "options": [
+          "Rapport $k_1 + k_2$, angle $\\theta_1 + \\theta_2$",
+          "Rapport $k_1 k_2$, angle $\\theta_1 + \\theta_2$",
+          "Rapport $k_1 k_2$, angle $\\theta_1 \\theta_2$",
+          "Rapport $k_1/k_2$, angle $\\theta_1 - \\theta_2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les coefficients $a_1$ et $a_2$ se multiplient : $|a_1 a_2| = k_1 k_2$ et $\\arg(a_1 a_2) = \\theta_1 + \\theta_2$."
+      },
+      {
+        "question": "Quelle est la réciproque d’une similitude directe de centre $\\Omega$, rapport $k$ et angle $\\theta$ ?",
+        "options": [
+          "Centre $\\Omega$, rapport $k$, angle $-\\theta$",
+          "Centre $\\Omega$, rapport $1/k$, angle $-\\theta$",
+          "Centre $\\Omega$, rapport $-k$, angle $\\theta$",
+          "Centre $\\Omega$, rapport $1/k$, angle $\\theta$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$s^{-1}$ a même centre $\\Omega$, rapport $\\frac{1}{k}$ et angle $-\\theta$."
+      },
+      {
+        "question": "Si $z' = e^{i\\frac{\\pi}{2}} z$ (quart de tour direct autour de $O$), quelle est l’image du point $A(3 ; 1)$ ?",
+        "options": [
+          "$A'(-1 ; 3)$",
+          "$A'(1 ; -3)$",
+          "$A'(-3 ; -1)$",
+          "$A'(3 ; -1)$"
         ],
         "correctIndex": 0,
-        "explanation": "Par définition, $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$."
-      },
-      {
-        "question": "Quel est l'argument principal du quotient $\\frac{z_C - z_A}{z_B - z_A}$ lorsque les points $A$, $B$ et $C$ forment un triangle rectangle isocèle direct en $A$ ?",
-        "options": [
-          "0",
-          "\\frac{\\pi}{2}",
-          "\\pi",
-          "-\\frac{\\pi}{2}"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le triangle est rectangle isocèle direct en $A$, donc l'angle $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{2} \\ [2\\pi]$, ce qui correspond à l'argument du quotient."
-      },
-      {
-        "question": "Quelle est la nature de la transformation d'écriture complexe $z' = z + 3 - 4i$ ?",
-        "options": [
-          "Une homothétie",
-          "Une rotation",
-          "Une translation",
-          "Une similitude indirecte"
-        ],
-        "correctIndex": 2,
-        "explanation": "Une écriture de la forme $z' = z + b$ avec $b \\neq 0$ correspond à une translation de vecteur d'affixe $b$."
-      },
-      {
-        "question": "Soit la transformation $z' = 2z + 1 - i$. Quel est son rapport de similitude ?",
-        "options": [
-          "1",
-          "\\sqrt{2}",
-          "2",
-          "4"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le coefficient $a$ est égal à $2$. Le rapport de la similitude est $|a| = |2| = 2$."
-      },
-      {
-        "question": "Les racines $n$-ièmes de l'unité dans le plan complexe forment géométriquement :",
-        "options": [
-          "Un cercle de rayon $n$",
-          "Les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle unité",
-          "Une droite passant par l'origine",
-          "Une parabole"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les affixes des racines $n$-ièmes de l'unité ont pour module $1$ et leurs arguments sont espacés de $\\frac{2\\pi}{n}$, formant ainsi un polygone régulier à $n$ sommets sur le cercle trigonométrique."
+        "explanation": "$z_{A'} = i(3 + i) = -1 + 3i$, donc $A'(-1 ; 3)$."
       }
     ],
     "fiche_memo": [
-      "Racines carrées d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt{R} e^{i(\\frac{\\Theta + 2k\\pi}{2})}$ pour $k \\in \\{0, 1\\}$.",
-      "Racines $n$-ièmes d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt[n]{R} e^{i(\\frac{\\Theta + 2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$.",
-      "Module du quotient : $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$.",
-      "Argument du quotient : $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
-      "Translation ($z' = z + b$) : pas de point invariant si $b \\neq 0$, conserve les vecteurs.",
-      "Homothétie / Rotation / Similitude directe ($z' = az + b$) : le centre invariant $\\omega$ vérifie $\\omega = \\frac{b}{1-a}$ (pour $a \\neq 1$).",
-      "Rapport d'une similitude directe $z' = az + b$ : $k = |a|$ ; Angle : $\\theta = \\arg(a)$."
+      "$\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$ et $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$.",
+      "Alignés $\\iff Z \\in \\mathbb{R}^*$ ; rectangle $\\iff Z \\in i\\mathbb{R}^*$ ; rectangle isocèle $\\iff Z = \\pm i$ ; équilatéral $\\iff Z = e^{\\pm i\\pi/3}$.",
+      "Similitude directe $z' = az + b$ ($a \\neq 0$) : si $a = 1$, translation $\\vec{u}(b)$ ; si $a \\neq 1$, centre $\\omega = \\frac{b}{1 - a}$, rapport $k = |a|$, angle $\\theta = \\arg(a)$.",
+      "Similitude indirecte $z' = a\\bar{z} + b$ ($a \\neq 0$) : rapport $|a|$, inverse les angles orientés.",
+      "Similitude directe unique $s(A) = A', s(B) = B'$ : $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$ et $b = z_{A'} - a z_A$.",
+      "Lieux : $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi} \\iff$ cercle de diamètre $[AB]$ privé de $A$ et $B$."
     ],
     "lexique": [
       {
-        "terme": "Racine $n$-ième",
-        "definition": "Nombre complexe dont la puissance $n$-ième est égale à un nombre complexe donné."
-      },
-      {
-        "terme": "Racines de l'unité",
-        "definition": "Ensemble des solutions complexes de l'équation $z^n = 1$, noté $\\mathbb{U}_n$."
-      },
-      {
-        "terme": "Angle orienté de vecteurs",
-        "definition": "Angle formé par deux vecteurs du plan, mesuré en radians et associé à un sens de rotation trigonométrique."
-      },
-      {
         "terme": "Similitude directe",
-        "definition": "Transformation géométrique du plan complexe qui conserve les rapports de distances et les angles orientés, d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$."
+        "definition": "Transformation plane $z' = az + b$ ($a \\neq 0$) multipliant les distances par $|a|$ et conservant les angles orientés."
       },
       {
-        "terme": "Point invariant",
-        "definition": "Point du plan qui se confond avec sa propre image par une transformation géométrique donnée."
+        "terme": "Similitude indirecte",
+        "definition": "Transformation plane $z' = a\\bar{z} + b$ ($a \\neq 0$) multipliant les distances par $|a|$ et inversant les angles orientés."
       },
       {
-        "terme": "Affixe",
-        "definition": "Nombre complexe associé à un point ou à un vecteur dans un plan muni d'un repère orthonormé."
+        "terme": "Point invariant (centre)",
+        "definition": "Unique point fixe $\\Omega(\\omega)$ vérifiant $\\omega = a\\omega + b$ (pour $a \\neq 1$)."
+      },
+      {
+        "terme": "Forme réduite",
+        "definition": "Écriture $z' - \\omega = k e^{i\\theta}(z - \\omega)$ faisant apparaître directement centre, rapport et angle."
+      },
+      {
+        "terme": "Points cocycliques",
+        "definition": "Points appartenant à un même cercle, caractérisés par un birapport réel."
+      },
+      {
+        "terme": "Antidéplacement",
+        "definition": "Similitude indirecte de rapport $1$ (réflexion ou symétrie glissée)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Angles",
+        "front": "À quel angle orienté correspond $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right)$ ?",
+        "back": "$(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$ (dénominateur en premier, numérateur en second !)."
+      },
+      {
+        "tag": "Triangle",
+        "front": "Que signifie $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$ ?",
+        "back": "Le triangle $ABC$ est équilatéral direct ($AC = AB$ et angle $+\\frac{\\pi}{3}$)."
+      },
+      {
+        "tag": "Centre",
+        "front": "Comment trouver le centre $\\omega$ de $z' = az + b$ ($a \\neq 1$) ?",
+        "back": "$\\omega = \\frac{b}{1 - a}$."
+      },
+      {
+        "tag": "Rotation",
+        "front": "À quelle condition $z' = az + b$ est-elle une rotation ?",
+        "back": "$|a| = 1$ et $a \\neq 1$ (son angle est $\\arg(a)$)."
+      },
+      {
+        "tag": "Indirecte",
+        "front": "Comment reconnaître une similitude indirecte dans son écriture complexe ?",
+        "back": "Elle est de la forme $z' = a\\bar{z} + b$ ($a \\neq 0$), avec $\\bar{z}$ au lieu de $z$."
+      },
+      {
+        "tag": "Cocyclicité",
+        "front": "Quelle condition complexe prouve que $A, B, C, D$ sont alignés ou cocycliques ?",
+        "back": "Le birapport $\\frac{z_C - z_A}{z_B - z_A} \\div \\frac{z_C - z_D}{z_B - z_D}$ est un nombre réel non nul."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel"
+    }
   },
   {
     "id": "tle-maths-15-arithmetique-congruences",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 4 : Arithmétique (Série S1)",
     "numero_chapitre": 15,
     "titre_chapitre": "Arithmétique (1) : divisibilité et congruences",
+    "resume_court": "Divisibilité dans $\\mathbb{Z}$, combinaisons linéaires, division euclidienne ($0 \\le r < b$), congruences modulo $n$, compatibilité avec les opérations, calcul des restes de grandes puissances, critères de divisibilité (3, 9, 11) et résolution d’équations de congruence.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Effectuer la division euclidienne de a par b > 0 dans Z (0 <= r < b)",
-      "Maîtriser les propriétés de la congruence modulo n (addition, multiplication, puissance)",
-      "Résoudre des équations de congruence",
-      "Déterminer des restes de grandes puissances"
+      "Maîtriser la relation de divisibilité dans $\\mathbb{Z}$ et la méthode des combinaisons linéaires pour résoudre des problèmes de divisibilité.",
+      "Effectuer une division euclidienne dans $\\mathbb{Z}$ (y compris pour un dividende négatif en respectant $0 \\le r < b$).",
+      "Utiliser les propriétés des congruences modulo $n$ pour déterminer le reste de grandes puissances ($a^k \\pmod n$) et démontrer les critères de divisibilité.",
+      "Résoudre des équations de congruence $ax \\equiv b \\pmod n$ à l’aide de tableaux de congruences ou d’un inverse modulaire."
     ],
     "prerequis": [
-      "Ensemble des entiers relatifs Z",
-      "Notions de base sur les multiples et diviseurs",
-      "Calcul littéral et raisonnement par récurrence"
+      "Ensemble des entiers relatifs $\\mathbb{Z}$ et opérations usuelles.",
+      "Notions de multiple, diviseur et nombre premier (collège / Seconde).",
+      "Raisonnement par récurrence et par disjonction de cas."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le reste de la division euclidienne de $29$ par $6$ ?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$1$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$29 = 6 \\times 4 + 5$ avec $0 \\le 5 < 6$, donc le reste est $5$."
+      },
+      {
+        "question": "Quel est le reste de la division euclidienne de $-17$ par $5$ ?",
+        "options": [
+          "$-2$",
+          "$2$",
+          "$3$",
+          "$4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le reste doit vérifier $0 \\le r < 5$ : $-17 = 5 \\times (-4) + 3$, donc $r = 3$."
+      },
+      {
+        "question": "Si $a \\equiv 2 \\pmod 5$, à quoi est congru $a^2$ modulo $5$ ?",
+        "options": [
+          "$2$",
+          "$4$",
+          "$0$",
+          "$1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a^2 \\equiv 2^2 = 4 \\pmod 5$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Divisibilité dans Z et division euclidienne",
-        "explication_complete": [
-          "La notion de divisibilité est fondamentale dans l'étude des entiers relatifs. Soient a et b deux entiers relatifs avec b non nul. On dit que b divise a, et l'on note $b \\mid a$, s'il existe un entier relatif k tel que $a = b \\times k$. Cela signifie que le quotient de a par b est un nombre entier.",
-          "Le théorème de la division euclidienne formalise le partage avec reste dans l'ensemble des entiers relatifs. Contrairement aux entiers naturels, l'unicité du quotient et du reste dans Z nécessite de bien encadrer le reste par rapport à la valeur absolue du diviseur ou, plus classiquement, en imposant un diviseur strictement positif."
+        "titre": "1. Divisibilité dans $\\mathbb{Z}$ et combinaisons linéaires",
+        "introduction": [
+          "L’arithmétique est l’étude des propriétés des nombres entiers relatifs $\\mathbb{Z}$. En Terminale S1, elle constitue un pilier incontournable du Baccalauréat, avec des applications directes en cryptographie et en informatique."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Théorème de la division euclidienne",
-            "contenu": "Soit a un entier relatif et b un entier strictement positif ($b > 1$). Il existe un unique couple d'entiers $(q, r)$ tel que $a = bq + r$ avec $0 \\le r < b$. Le nombre a est le dividende, b le diviseur, q le quotient et r le reste."
+            "numero": "1.1",
+            "titre": "Définition et propriétés fondamentales",
+            "contenu": [
+              "Soient $a, b \\in \\mathbb{Z}$. On dit que $a$ divise $b$ (noté $a \\mid b$) s’il existe un entier $k \\in \\mathbb{Z}$ tel que $b = k a$. On dit aussi que $b$ est un multiple de $a$.",
+              "Propriétés : pour tous entiers $a, b, c \\in \\mathbb{Z}$, $a \\mid a$ (réflexivité) ; si $a \\mid b$ et $b \\mid c$ alors $a \\mid c$ (transitivité) ; si $a \\mid b$ et $b \\mid a$ alors $a = b$ ou $a = -b$.",
+              "Propriété fondamentale des combinaisons linéaires : si $d \\mid a$ et $d \\mid b$, alors pour tous entiers $u, v \\in \\mathbb{Z}$, $d \\mid (a u + b v)$."
+            ],
+            "formules": [
+              "a \\mid b \\iff \\exists\\, k \\in \\mathbb{Z},\\; b = ka",
+              "(d \\mid a \\text{ et } d \\mid b) \\implies \\forall (u, v) \\in \\mathbb{Z}^2,\\; d \\mid (au + bv)"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Détermination de la division euclidienne de -137 par 13",
-            "contenu": "Cherchons q et r tels que $-137 = 13q + r$ avec $0 \\le r < 13$. Posons la division euclidienne approchée : $-137 / 13 \\approx -10,53$. Testons $q = -11$. On a $13 \\times (-11) = -143$. Ainsi, $-137 = -143 + 6$. Le quotient est $q = -11$ et le reste est $r = 6$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Signe du reste",
-            "contenu": "Dans l'ensemble des entiers relatifs Z, le reste r d'une division euclidienne par un entier $b > 0$ doit toujours vérifier $0 \\le r < b$. Un reste négatif est strictement interdit."
+            "numero": "1.2",
+            "titre": "Méthode d’élimination de $n$ par combinaison linéaire",
+            "contenu": [
+              "Pour trouver tous les entiers $n \\in \\mathbb{Z}$ tels que $(an + b) \\mid (cn + d)$, on forme une combinaison linéaire de $(cn + d)$ et $(an + b)$ qui ÉLIMINE $n$ : on obtient alors que $(an + b)$ divise un entier constant $K$, dont on connaît tous les diviseurs dans $\\mathbb{Z}$ !"
+            ],
+            "exemple_resolu": {
+              "titre": "Trouver tous les entiers $n \\in \\mathbb{Z}$ tels que $(n + 2) \\mid (3n + 11)$",
+              "enonce": "Déterminer l’ensemble des entiers relatifs $n$ tels que $n + 2$ divise $3n + 11$.",
+              "etapes": [
+                "On sait que $(n + 2) \\mid (n + 2)$ et $(n + 2) \\mid (3n + 11)$.",
+                "Par combinaison linéaire (on élimine $3n$) : $(n + 2) \\mid [(3n + 11) - 3(n + 2)]$, soit $(n + 2) \\mid 5$.",
+                "Les diviseurs de $5$ dans $\\mathbb{Z}$ sont $\\{-5 ; -1 ; 1 ; 5\\}$ (ne pas oublier les diviseurs négatifs !).",
+                "On obtient $n \\in \\{-7 ; -3 ; -1 ; 3\\}$.",
+                "Réciproque : pour chacun de ces $4$ entiers, $3n + 11 = 3(n + 2) + 5$ est bien divisible par $n + 2$."
+              ],
+              "verification": "Pour $n = -7$, $n + 2 = -5$ divise $3(-7) + 11 = -10$ ; pour $n = 3$, $5$ divise $20$."
+            }
           }
-        ],
-        "formules": [
-          "a = bq + r, \\quad 0 \\le r < b",
-          "b \\mid a \\iff \\exists k \\in \\mathbb{Z}, \\, a = bk"
         ]
       },
       {
-        "titre": "2. Congruences modulo n",
-        "explication_complete": [
-          "Introduite par Carl Friedrich Gauss, la notion de congruence modulo un entier naturel n ($n \\ge 2$) permet de simplifier l'étude des restes dans les opérations arithmétiques. Deux entiers a et b sont dits congruents modulo n si leur différence est un multiple de n.",
-          "Cette relation d'équivalence possède des propriétés remarquables d'compatibilité avec l'addition et la multiplication, ce qui permet de manipuler les classes de congruences presque comme des nombres ordinaires."
+        "titre": "2. Division euclidienne dans $\\mathbb{Z}$",
+        "introduction": [
+          "La division euclidienne généralise la division entière apprise au primaire à tous les entiers relatifs, à condition d’imposer que le reste soit TOUJOURS positif ou nul et strictement inférieur au diviseur."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de la congruence",
-            "contenu": "Soit n un entier naturel supérieur ou égal à 2. Soient a et b deux entiers relatifs. On dit que a est congruent à b modulo n, et l'on note $a \\equiv b \\pmod n$, si n divise la différence $a - b$, c'est-à-dire s'il existe un entier k tel que $a - b = kn$."
+            "numero": "2.1",
+            "titre": "Théorème de la division euclidienne et démonstration de l’unicité",
+            "contenu": [
+              "Pour tout entier relatif $a \\in \\mathbb{Z}$ et tout entier naturel NON NUL $b \\in \\mathbb{N}^*$, il existe un UNIQUE couple d’entiers $(q, r) \\in \\mathbb{Z}^2$ tel que $a = bq + r$ et $0 \\le r < b$.",
+              "$q$ est le quotient et $r$ est le reste de la division euclidienne de $a$ par $b$."
+            ],
+            "formules": [
+              "\\forall (a, b) \\in \\mathbb{Z} \\times \\mathbb{N}^*,\\; \\exists!\\,(q, r) \\in \\mathbb{Z}^2,\\quad a = bq + r \\quad \\text{et} \\quad 0 \\le r < b"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de l’unicité du couple $(q, r)$",
+              "etapes": [
+                "Supposons qu’il existe deux couples $(q, r)$ et $(q', r')$ vérifiant $a = bq + r = bq' + r'$ avec $0 \\le r < b$ et $0 \\le r' < b$.",
+                "Alors $b(q - q') = r' - r$, donc $b$ divise $r' - r$.",
+                "Or, comme $0 \\le r < b$ et $0 \\le r' < b$, on a $-b < r' - r < b$.",
+                "Le seul multiple de $b$ strictement compris entre $-b$ et $b$ est $0$ : donc $r' - r = 0$, soit $r' = r$, puis $b(q - q') = 0 \\implies q = q'$ (car $b > 0$)."
+              ],
+              "conclusion": "Le quotient $q$ et le reste $r$ sont donc uniques."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Propriétés algébriques des congruences",
-            "contenu": "Si $a \\equiv b \\pmod n$ et $c \\equiv d \\pmod n$, alors : 1) $a + c \\equiv b + d \\pmod n$ (compatibilité avec l'addition). 2) $ac \\equiv bd \\pmod n$ (compatibilité avec la multiplication). 3) $a^p \\equiv b^p \\pmod n$ pour tout entier naturel p (compatibilité avec les puissances)."
+            "numero": "2.2",
+            "titre": "Attention aux dividendes négatifs !",
+            "contenu": [
+              "Piège classique : pour diviser $-43$ par $6$, écrire $-43 = 6 \\times (-7) - 1$ est FAUX comme division euclidienne car $-1 < 0$. On ajuste en diminuant le quotient de $1$ et en ajoutant $b = 6$ au reste : $-43 = 6 \\times (-8) + 5$ ($0 \\le 5 < 6$)."
+            ],
+            "attention": "Vérifiez toujours la double condition $0 \\le r < b$ ! Un reste de division euclidienne n’est JAMAIS négatif."
           }
-        ],
-        "formules": [
-          "a \\equiv b \\pmod n \\iff n \\mid (a - b)",
-          "a \\equiv r \\pmod n \\text{ où } r \\text{ est le reste de la division euclidienne de } a \\text{ par } n"
         ]
       },
       {
-        "titre": "3. Résolution d'équations de congruence et puissances",
-        "explication_complete": [
-          "La résolution d'équations de la forme $ax \\equiv b \\pmod n$ est une application directe des outils de congruence. Elle nécessite souvent l'utilisation de tableaux de restes lorsque le module n est petit.",
-          "Pour le calcul des grands restes de puissances du type $a^p \\pmod n$, on utilise la méthode des restes successifs ou l'étude de la périodicité des restes de $a^k$ modulo n."
+        "titre": "3. Congruences modulo $n$ et restes de grandes puissances",
+        "introduction": [
+          "Introduite par Carl Friedrich Gauss, la relation de congruence modulo $n$ permet de calculer uniquement avec les restes, rendant possibles des calculs sur des nombres gigantesques comme $3^{2025}$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution de l'équation $3x \\equiv 2 \\pmod 5$",
-            "contenu": "Testons les différentes valeurs possibles pour x modulo 5. Si $x \\equiv 0 \\pmod 5$, $3x \\equiv 0$. Si $x \\equiv 1 \\pmod 5$, $3x \\equiv 3$. Si $x \\equiv 2 \\pmod 5$, $3x \\equiv 6 \\equiv 1$. Si $x \\equiv 3 \\pmod 5$, $3x \\equiv 9 \\equiv 4$. Si $x \\equiv 4 \\pmod 5$, $3x \\equiv 12 \\equiv 2$. L'unique solution modulo 5 est donc $x \\equiv 4 \\pmod 5$."
+            "numero": "3.1",
+            "titre": "Définition et compatibilité avec les opérations",
+            "contenu": [
+              "Soit $n \\ge 2$ un entier naturel. On dit que $a$ est congru à $b$ modulo $n$, noté $a \\equiv b \\pmod n$ ou $a \\equiv b \\;[n]$, lorsque $n$ divise $a - b$ (ce qui équivaut à dire que $a$ et $b$ ont le même reste dans la division euclidienne par $n$).",
+              "Compatibilité : si $a \\equiv b \\pmod n$ et $c \\equiv d \\pmod n$, alors $a + c \\equiv b + d \\pmod n$, $a - c \\equiv b - d \\pmod n$, $ac \\equiv bd \\pmod n$, et pour tout $k \\in \\mathbb{N}$, $a^k \\equiv b^k \\pmod n$."
+            ],
+            "formules": [
+              "a \\equiv b \\pmod n \\iff n \\mid (a - b) \\iff \\exists\\, k \\in \\mathbb{Z},\\; a = b + kn",
+              "a \\equiv b \\pmod n \\implies \\forall k \\in \\mathbb{N},\\; a^k \\equiv b^k \\pmod n"
+            ],
+            "attention": "ON NE PEUT PAS DIVISER dans une congruence sans précaution ! Par exemple, $2 \\times 3 \\equiv 2 \\times 0 \\pmod 6$ ($6 \\equiv 0 \\pmod 6$), mais $3 \\not\\equiv 0 \\pmod 6$ ! On ne peut simplifier par $c$ que si $\\operatorname{PGCD}(c, n) = 1$."
           },
           {
-            "type": "METHODE",
-            "titre": "Étude des restes de puissances",
-            "contenu": "Pour déterminer le reste de $2^{2024}$ modulo 7, étudions les premières puissances de 2 modulo 7 : $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 8 \\equiv 1 \\pmod 7$. La période est 3. Comme $2024 = 3 \\times 674 + 2$, on a $2^{2024} = (2^3)^{674} \\times 2^2 \\equiv 1^{674} \\times 4 \\equiv 4 \\pmod 7$."
+            "numero": "3.2",
+            "titre": "Déterminer le reste d’une grande puissance $a^N$ modulo $n$",
+            "contenu": [
+              "Pour trouver le reste de $a^N$ par $n$, on réduit d’abord la base $a$ modulo $n$, puis on calcule les premières puissances $a^1, a^2, a^3, \\dots$ modulo $n$ jusqu’à trouver un exposant $d$ tel que $a^d \\equiv 1 \\pmod n$ ou $a^d \\equiv -1 \\pmod n$. On effectue ensuite la division euclidienne de l’exposant $N$ par $d$."
+            ],
+            "exemple_resolu": {
+              "titre": "Reste de $3^{2025}$ dans la division euclidienne par $7$",
+              "enonce": "Déterminer le reste de la division euclidienne de $3^{2025}$ par $7$.",
+              "etapes": [
+                "Calculons les premières puissances de $3$ modulo $7$ : $3^1 \\equiv 3$, $3^2 = 9 \\equiv 2$, $3^3 \\equiv 3 \\times 2 = 6 \\equiv -1 \\pmod 7$, d’où $3^6 \\equiv (-1)^2 = 1 \\pmod 7$.",
+                "Division euclidienne de $2025$ par $6$ : $2025 = 6 \\times 337 + 3$.",
+                "Donc $3^{2025} = (3^6)^{337} \\times 3^3 \\equiv 1^{337} \\times 6 = 6 \\pmod 7$."
+              ],
+              "verification": "Comme $0 \\le 6 < 7$, le reste cherché est $6$."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Critères de divisibilité et équations de congruence",
+        "introduction": [
+          "Les congruences permettent de démontrer en trois lignes les critères de divisibilité en base $10$ et de résoudre des équations modulaires."
         ],
-        "formules": [
-          "a^k \\equiv r^k \\pmod n"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Critères de divisibilité par $3$, $9$ et $11$ en base $10$",
+            "contenu": [
+              "Soit $N = \\overline{a_k a_{k-1} \\dots a_1 a_0} = \\sum_{i=0}^k a_i 10^i$ l’écriture décimale d’un entier naturel.",
+              "- Comme $10 \\equiv 1 \\pmod 9$ (et modulo $3$), $10^i \\equiv 1 \\pmod 9$, donc $N \\equiv \\sum_{i=0}^k a_i \\pmod 9$ : un entier est divisible par $9$ (ou $3$) si et seulement si la somme de ses chiffres l’est.",
+              "- Comme $10 \\equiv -1 \\pmod{11}$, $10^i \\equiv (-1)^i \\pmod{11}$, donc $N \\equiv \\sum_{i=0}^k (-1)^i a_i \\pmod{11}$ : un entier est divisible par $11$ si et seulement si la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$."
+            ],
+            "formules": [
+              "N \\equiv \\sum_{i=0}^k a_i \\pmod 9, \\qquad N \\equiv \\sum_{i=0}^k (-1)^i a_i \\pmod{11}"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Résolution d’équations de congruence $ax \\equiv b \\pmod n$",
+            "contenu": [
+              "Pour résoudre $ax \\equiv b \\pmod n$, deux méthodes efficaces existent : dresser le tableau de congruences des valeurs de $x \\in \\{0, 1, \\dots, n - 1\\}$, ou trouver un inverse modulaire $u$ tel que $au \\equiv 1 \\pmod n$ puis multiplier les deux membres par $u$."
+            ],
+            "exemple_resolu": {
+              "titre": "Résolution de $5x \\equiv 3 \\pmod 7$ par inverse modulaire",
+              "enonce": "Résoudre dans $\\mathbb{Z}$ l’équation de congruence $5x \\equiv 3 \\pmod 7$.",
+              "etapes": [
+                "Cherchons un multiple de $5$ congru à $1$ modulo $7$ : $3 \\times 5 = 15 = 2 \\times 7 + 1 \\equiv 1 \\pmod 7$.",
+                "Sens direct : si $5x \\equiv 3 \\pmod 7$, en multipliant par $3$ : $15x \\equiv 9 \\pmod 7$, soit $x \\equiv 2 \\pmod 7$.",
+                "Réciproque : si $x \\equiv 2 \\pmod 7$, alors $5x \\equiv 10 \\equiv 3 \\pmod 7$."
+              ],
+              "verification": "L’ensemble des solutions est $S = \\{7k + 2,\\; k \\in \\mathbb{Z}\\}$."
+            }
+          }
         ]
       }
     ],
@@ -55846,270 +56216,493 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Divisions euclidiennes et transferts bancaires à Dakar",
-        "enonce": "Un comptable à Dakar répartit une somme de 1250000 FCFA (exprimée ici en milliers par l'entier -1250) en parts égales de 45000 FCFA (soit 45) entre plusieurs agences. Déterminer le quotient et le reste de la division euclidienne de -1250 par 45.",
+        "titre": "Division euclidienne dans $\\mathbb{Z}$",
+        "enonce": "Déterminer le quotient $q$ et le reste $r$ de la division euclidienne de :\n1) $125$ par $11$ ;\n2) $-125$ par $11$ ;\n3) $2n + 7$ par $n + 2$ pour $n \\in \\mathbb{N}$ (discuter selon $n$).",
         "corrige_etapes": [
-          "1. Poser la division euclidienne de -1250 par 45.",
-          "2. Effectuer la division approchée : $-1250 / 45 \\approx -27,77$.",
-          "3. Choisir le quotient entier inférieur immédiat, soit $q = -28$.",
-          "4. Calculer le produit $45 \\times (-28) = -1260$.",
-          "5. En déduire le reste : $r = -1250 - (-1260) = 10$.",
-          "6. Vérification : $-1250 = 45 \\times (-28) + 10$ avec $0 \\le 10 < 45$."
+          "1) $125 = 11 \\times 11 + 4$, donc $q = 11$ et $r = 4$.",
+          "2) $-125 = 11 \\times (-12) + 7$ ($0 \\le 7 < 11$), donc $q = -12$ et $r = 7$.",
+          "3) $2n + 7 = 2(n + 2) + 3$. Condition $0 \\le 3 < n + 2 \\iff n > 1 \\iff n \\ge 2$ : pour $n \\ge 2$, $q = 2, r = 3$. Cas particuliers : $n = 0 \\implies 7 = 2 \\times 3 + 1$ ($q=3, r=1$) ; $n = 1 \\implies 9 = 3 \\times 3 + 0$ ($q=3, r=0$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Calcul de restes de puissances",
-        "enonce": "Déterminer le reste de la division euclidienne de $3^{2025}$ par 7.",
+        "titre": "Combinaison linéaire : trouver $n$ tel que $(n - 1) \\mid (n^2 + 5)$",
+        "enonce": "Déterminer tous les entiers relatifs $n$ tels que $n - 1$ divise $n^2 + 5$.",
         "corrige_etapes": [
-          "1. Calculer les premières puissances de 3 modulo 7.",
-          "2. $3^1 \\equiv 3 \\pmod 7$.",
-          "3. $3^2 = 9 \\equiv 2 \\pmod 7$.",
-          "4. $3^3 = 27 \\equiv 6 \\equiv -1 \\pmod 7$.",
-          "5. $3^6 = (3^3)^2 \\equiv (-1)^2 \\equiv 1 \\pmod 7$. La période est donc 6.",
-          "6. Effectuer la division euclidienne de 2025 par 6 : $2025 = 6 \\times 337 + 3$.",
-          "7. En déduire $3^{2025} = (3^6)^{337} \\times 3^3 \\equiv 1^{337} \\times 6 \\equiv 6 \\pmod 7$."
+          "On remarque que $n^2 + 5 = (n^2 - 1) + 6 = (n - 1)(n + 1) + 6$.",
+          "Donc $(n - 1) \\mid (n^2 + 5) \\iff (n - 1) \\mid 6$.",
+          "Diviseurs de $6$ dans $\\mathbb{Z}$ : $\\{-6, -3, -2, -1, 1, 2, 3, 6\\}$, d’où $n \\in \\{-5, -2, -1, 0, 2, 3, 4, 7\\}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Résolution d'un système de congruences",
-        "enonce": "Trouver tous les entiers relatifs x tels que $2x \\equiv 4 \\pmod 6$.",
+        "type": "Application",
+        "titre": "Restes de grandes puissances et chiffre des unités",
+        "enonce": "1) Quel est le chiffre des unités de $7^{2026}$ ?\n2) Montrer que pour tout $n \\in \\mathbb{N}$, $3^{2n} - 2^n$ est divisible par $7$.",
         "corrige_etapes": [
-          "1. Analyser l'équation $2x \\equiv 4 \\pmod 6$. Cela signifie que $6 \\mid (2x - 4)$, soit $2x - 4 = 6k$ avec $k \\in \\mathbb{Z}$.",
-          "2. Diviser l'égalité par 2 : $x - 2 = 3k$, ce qui équivaut à $x = 3k + 2$.",
-          "3. Exrimer les solutions sous forme de congruence modulo 3 : $x \\equiv 2 \\pmod 3$.",
-          "4. Vérifier les solutions modulo 6 : pour $x \\in \\{2, 5\\}$ modulo 6, on teste : si $x = 2$, $2(2) = 4 \\equiv 4 \\pmod 6$ ; si $x = 5$, $2(5) = 10 \\equiv 4 \\pmod 6$. Les solutions sont donc $x \\equiv 2 \\pmod 6$ ou $x \\equiv 5 \\pmod 6$."
+          "1) On travaille modulo $10$ : $7^1 \\equiv 7$, $7^2 \\equiv 9$, $7^3 \\equiv 3$, $7^4 \\equiv 1 \\pmod{10}$. Or $2026 = 4 \\times 506 + 2$, donc $7^{2026} \\equiv 7^2 \\equiv 9 \\pmod{10}$ : le chiffre des unités est $9$.",
+          "2) $3^{2n} = 9^n$. Or $9 \\equiv 2 \\pmod 7$, donc $9^n \\equiv 2^n \\pmod 7$, soit $3^{2n} - 2^n \\equiv 0 \\pmod 7$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Divisibilité par 11 et critères",
-        "enonce": "1. Démontrer que pour tout entier naturel k, $10^k \\equiv 1 \\pmod 9$ et $10^k \\equiv (-1)^k \\pmod{11}$. 2. En déduire le reste de la division euclidienne de 847251 par 11.",
+        "type": "Approfondissement",
+        "titre": "Équation de congruence quadratique par tableau",
+        "enonce": "Résoudre dans $\\mathbb{Z}$ l’équation $x^2 + 2x \\equiv 3 \\pmod 5$.",
         "corrige_etapes": [
-          "1. Pour $10 \\equiv 1 \\pmod 9$, par récurrence ou par multiplication, $10^k \\equiv 1^k \\equiv 1 \\pmod 9$. Pour le modulo 11, $10 \\equiv -1 \\pmod{11}$, donc $10^k \\equiv (-1)^k \\pmod{11}$.",
-          "2. Écrire le nombre $N = 847251$ en base 10 : $N = 1 \\times 10^0 + 5 \\times 10^1 + 2 \\times 10^2 + 7 \\times 10^3 + 4 \\times 10^4 + 8 \\times 10^5$.",
-          "3. Appliquer la congruence modulo 11 : $N \\equiv 1(1) + 5(-1) + 2(1) + 7(-1) + 4(1) + 8(-1) \\pmod{11}$.",
-          "4. Calculer la somme : $1 - 5 + 2 - 7 + 4 - 8 = -13$.",
-          "5. Ajuster modulo 11 : $-13 = 11 \\times (-2) + 9$, donc $-13 \\equiv 9 \\pmod{11}$. Le reste est 9."
+          "On teste les 5 classes modulo $5$ ($x \\equiv 0, 1, 2, 3, 4$) : pour $x \\equiv 0 \\to 0$ ; $x \\equiv 1 \\to 3$ ; $x \\equiv 2 \\to 8 \\equiv 3$ ; $x \\equiv 3 \\to 15 \\equiv 0$ ; $x \\equiv 4 \\to 24 \\equiv 4$.",
+          "Les solutions sont donc $x \\equiv 1 \\pmod 5$ ou $x \\equiv 2 \\pmod 5$ (on peut aussi factoriser : $x^2 + 2x - 3 = (x - 1)(x + 3) \\equiv (x - 1)(x - 2) \\equiv 0 \\pmod 5$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Divisibilité par $11$ et chiffres inconnus (type BAC S1)",
+        "enonce": "On considère l’entier $N = \\overline{5x4y}$ en base $10$ ($x, y \\in \\{0, \\dots, 9\\}$). Déterminer tous les couples $(x, y)$ tels que $N$ soit divisible à la fois par $9$ et par $11$.",
+        "corrige_etapes": [
+          "Divisible par $9 \\iff 5 + x + 4 + y \\equiv 0 \\pmod 9 \\iff x + y \\equiv 0 \\pmod 9$. Comme $0 \\le x + y \\le 18$, on obtient $x + y \\in \\{0 ; 9 ; 18\\}$.",
+          "Divisible par $11 \\iff y - 4 + x - 5 \\equiv 0 \\pmod{11} \\iff x + y \\equiv 9 \\pmod{11}$, ce qui impose $x + y = 9$ (seule valeur dans $[0 ; 18]$).",
+          "Les solutions sont les $10$ couples $(x, y)$ tels que $x + y = 9$ : $(0;9), (1;8), (2;7), (3;6), (4;5), (5;4), (6;3), (7;2), (8;1), (9;0)$ (ex. $5148 = 99 \\times 52$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Divisibilité d’une expression par $5$ selon $n$ (type BAC S1)",
+        "enonce": "1) Déterminer suivant l’entier naturel $n$ le reste de la division euclidienne de $2^n$ par $5$.\n2) En déduire les entiers naturels $n$ tels que $2^n + 3^n$ soit divisible par $5$.",
+        "corrige_etapes": [
+          "1) Modulo $5$ : $2^0 \\equiv 1$, $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 3$, $2^4 \\equiv 1$ (période $4$).",
+          "2) Comme $3 \\equiv -2 \\pmod 5$, on a $2^n + 3^n \\equiv 2^n + (-2)^n = 2^n(1 + (-1)^n) \\pmod 5$.",
+          "Si $n$ est impair : $1 + (-1)^n = 0$, donc $2^n + 3^n \\equiv 0 \\pmod 5$. Si $n$ est pair : $2^n(2) = 2^{n+1} \\not\\equiv 0 \\pmod 5$. Les solutions sont exactement tous les entiers naturels IMPAIRS."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le reste de la division euclidienne de -15 par 4 dans Z ?",
+        "question": "Quel est le reste de la division euclidienne de $-23$ par $6$ ?",
         "options": [
-          "-3",
-          "1",
-          "3",
-          "2"
+          "$-5$",
+          "$5$",
+          "$1$",
+          "$4$"
         ],
         "correctIndex": 2,
-        "explanation": "On cherche r tel que $-15 = 4q + r$ avec $0 \\le r < 4$. Si $q = -4$, $4 \\times (-4) = -16$, donc $-15 = -16 + 1$, ce qui donne un reste de 1 ? Attends, $4 \\times (-4) = -16$ et $-16 + 1 = -15$. Le reste est 1. Mais testons $q = -4$: $-15 = 4(-4) + 1$, r=1. Si $q = -4$, $r = 1$. Oups, revoyons : $4 \\times (-4) = -16$, $-15 - (-16) = 1$. Le reste est 1."
+        "explanation": "$-23 = 6 \\times (-4) + 1$ avec $0 \\le 1 < 6$, donc le reste est $1$."
       },
       {
-        "question": "Si $a \\equiv 3 \\pmod 5$ et $b \\equiv 4 \\pmod 5$, alors $a + b$ est congruent à :",
+        "question": "Si $a \\equiv 4 \\pmod 7$ et $b \\equiv 5 \\pmod 7$, à quoi est congru $ab$ modulo $7$ ?",
         "options": [
-          "2 modulo 5",
-          "7 modulo 5",
-          "12 modulo 5",
-          "0 modulo 5"
+          "$2$",
+          "$6$",
+          "$1$",
+          "$0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$ab \\equiv 4 \\times 5 = 20 = 2 \\times 7 + 6 \\equiv 6 \\pmod 7$."
+      },
+      {
+        "question": "À quoi est congru $10^n$ modulo $9$ pour tout $n \\in \\mathbb{N}$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$-1$",
+          "$n$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$10 \\equiv 1 \\pmod 9 \\implies 10^n \\equiv 1^n = 1 \\pmod 9$."
+      },
+      {
+        "question": "À quoi est congru $10^3$ modulo $11$ ?",
+        "options": [
+          "$1$",
+          "$-1$ (soit $10$)",
+          "$0$",
+          "$3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$10 \\equiv -1 \\pmod{11} \\implies 10^3 \\equiv (-1)^3 = -1 \\equiv 10 \\pmod{11}$."
+      },
+      {
+        "question": "Quel est le reste de $2^{10}$ dans la division euclidienne par $3$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$2$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2 \\equiv -1 \\pmod 3 \\implies 2^{10} \\equiv (-1)^{10} = 1 \\pmod 3$."
+      },
+      {
+        "question": "De $4x \\equiv 4y \\pmod 8$, peut-on déduire $x \\equiv y \\pmod 8$ ?",
+        "options": [
+          "Oui toujours",
+          "Non, contre-exemple $x = 0, y = 2$",
+          "Oui car $4 > 0$",
+          "Seulement si $x > y$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4(0) \\equiv 4(2) \\pmod 8$, mais $0 \\not\\equiv 2 \\pmod 8$ car $\\operatorname{PGCD}(4, 8) = 4 \\neq 1$."
+      },
+      {
+        "question": "Combien le nombre $6$ possède-t-il de diviseurs dans $\\mathbb{Z}$ (positifs ET négatifs) ?",
+        "options": [
+          "$4$",
+          "$6$",
+          "$8$",
+          "$12$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$4$ diviseurs positifs ($1, 2, 3, 6$) et $4$ négatifs ($-1, -2, -3, -6$), soit $8$ diviseurs dans $\\mathbb{Z}$."
+      },
+      {
+        "question": "Quelle est la solution dans $\\mathbb{Z}$ de $3x \\equiv 1 \\pmod 5$ ?",
+        "options": [
+          "$x \\equiv 1 \\pmod 5$",
+          "$x \\equiv 2 \\pmod 5$",
+          "$x \\equiv 3 \\pmod 5$",
+          "$x \\equiv 4 \\pmod 5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3 \\times 2 = 6 \\equiv 1 \\pmod 5$, donc $x \\equiv 2 \\pmod 5$."
+      },
+      {
+        "question": "Pour tout entier $n$, $n^2$ modulo $4$ ne peut être congru qu’à :",
+        "options": [
+          "$0$ ou $1$",
+          "$0, 1$ ou $2$",
+          "$1$ ou $3$",
+          "$0, 1, 2$ ou $3$"
         ],
         "correctIndex": 0,
-        "explanation": "$3 + 4 = 7$ et $7 = 5 \\times 1 + 2$, donc $a + b \\equiv 2 \\pmod 5$."
+        "explanation": "$0^2 \\equiv 0$, $1^2 \\equiv 1$, $2^2 \\equiv 0$, $3^2 = 9 \\equiv 1 \\pmod 4$ : un carré n’est jamais congru à $2$ ou $3$ modulo $4$ !"
       },
       {
-        "question": "Quel est le reste de $2^{10}$ modulo 3 ?",
+        "question": "Si $d \\mid a$ et $d \\mid b$, alors $d$ divise obligatoirement :",
         "options": [
-          "0",
-          "1",
-          "2",
-          "5"
+          "$a + b$ seulement",
+          "$3a - 5b$",
+          "$ab + 1$",
+          "$a / b$"
         ],
         "correctIndex": 1,
-        "explanation": "On a $2 \\equiv -1 \\pmod 3$. Donc $2^{10} \\equiv (-1)^{10} \\equiv 1 \\pmod 3$."
+        "explanation": "$d$ divise toute combinaison linéaire $au + bv$ ($u, v \\in \\mathbb{Z}$), en particulier $3a - 5b$."
       },
       {
-        "question": "L'ensemble des solutions de l'équation $3x \\equiv 0 \\pmod 6$ dans Z/6Z est :",
+        "question": "Quel est le chiffre des unités de $9^{2025}$ ?",
         "options": [
-          "0",
-          "0 et 3",
-          "0, 2 et 4",
-          "Tous les entiers"
+          "$1$",
+          "$9$",
+          "$3$",
+          "$7$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$9 \\equiv -1 \\pmod{10} \\implies 9^{2025} \\equiv (-1)^{2025} = -1 \\equiv 9 \\pmod{10}$."
+      },
+      {
+        "question": "Pour $a \\in \\mathbb{Z}$ et $b \\in \\mathbb{N}^*$, dans $a = bq + r$, la condition sur $r$ est :",
+        "options": [
+          "$0 < r < b$",
+          "$0 \\le r \\le b$",
+          "$0 \\le r < b$",
+          "$-b < r < b$"
         ],
         "correctIndex": 2,
-        "explanation": "Pour $x \\in \\{0, 1, 2, 3, 4, 5\\}$, $3 \\times 0 = 0 \\equiv 0$, $3 \\times 2 = 6 \\equiv 0$, $3 \\times 4 = 12 \\equiv 0$ modulo 6."
-      },
-      {
-        "question": "Que vaut $5^{2023}$ modulo 4 ?",
-        "options": [
-          "0",
-          "1",
-          "2",
-          "3"
-        ],
-        "correctIndex": 1,
-        "explanation": "Puisque $5 \\equiv 1 \\pmod 4$, on a $5^{2023} \\equiv 1^{2023} \\equiv 1 \\pmod 4$."
-      },
-      {
-        "question": "Soit n un entier naturel. Quel est le reste de $10^n$ modulo 9 ?",
-        "options": [
-          "0",
-          "1",
-          "9",
-          "Cela dépend de n"
-        ],
-        "correctIndex": 1,
-        "explanation": "Puisque $10 \\equiv 1 \\pmod 9$, toute puissance de 10 est congruente à $1^n = 1$ modulo 9."
+        "explanation": "Le reste vérifie toujours $0 \\le r < b$ (positif ou nul, strictement inférieur au diviseur $b$)."
       }
     ],
     "fiche_memo": [
-      "La division euclidienne de a par b ($b > 0$) dans Z s'écrit $a = bq + r$ avec $0 \\le r < b$.",
-      "Deux entiers a et b sont congruents modulo n si $n \\mid (a - b)$, noté $a \\equiv b \\pmod n$.",
-      "La congruence est compatible avec l'addition, la multiplication et le passage aux puissances.",
-      "Pour trouver le reste d'une grande puissance, étudier la périodicité des restes successifs.",
-      "Le reste dans Z est toujours positif ou nul : $0 \\le r < b$.",
-      "Les critères de divisibilité se démontrent efficacement à l'aide des congruences modulo 9 et 11."
+      "Divisibilité : $a \\mid b \\iff \\exists k \\in \\mathbb{Z}, b = ka$. Combinaison linéaire : $d \\mid a, d \\mid b \\implies d \\mid (au + bv)$.",
+      "Division euclidienne dans $\\mathbb{Z}$ : $a = bq + r$ avec $0 \\le r < b$ (unique ; jamais de reste négatif !).",
+      "Congruence : $a \\equiv b \\pmod n \\iff n \\mid (a - b)$. Compatible avec $+, -, \\times$ et puissances $a^k \\equiv b^k$.",
+      "Grandes puissances : trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis diviser l’exposant $N$ par $d$.",
+      "Critères base $10$ : $N \\equiv \\sum a_i \\pmod 9$ ; $N \\equiv \\sum (-1)^i a_i \\pmod{11}$.",
+      "Carrés modulo $4$ : $n^2 \\equiv 0$ ou $1 \\pmod 4$ (utile pour prouver l’absence de solutions entières)."
     ],
     "lexique": [
       {
-        "terme": "Divisibilité",
-        "definition": "Relation entre deux entiers où l'un est un multiple de l'autre sans reste."
-      },
-      {
         "terme": "Division euclidienne",
-        "definition": "Opération associant à un dividende et un diviseur un quotient unique et un reste strictement inférieur au diviseur."
+        "definition": "Écriture unique $a = bq + r$ ($b \\in \\mathbb{N}^*$) avec $0 \\le r < b$."
       },
       {
-        "terme": "Congruence",
-        "definition": "Relation d'équivalence entre deux entiers ayant le même reste dans la division par un même entier n."
+        "terme": "Combinaison linéaire",
+        "definition": "Expression $au + bv$ ($u, v \\in \\mathbb{Z}$) divisible par tout diviseur commun de $a$ et $b$."
       },
       {
-        "terme": "Module",
-        "definition": "L'entier naturel n par rapport auquel on effectue les congruences."
+        "terme": "Congruence modulo $n$",
+        "definition": "Relation $a \\equiv b \\pmod n$ signifiant que $n$ divise $a - b$."
       },
       {
-        "terme": "Périodicité",
-        "definition": "Répétition cyclique des restes successifs des puissances d'un nombre modulo n."
+        "terme": "Inverse modulaire",
+        "definition": "Entier $u$ tel que $au \\equiv 1 \\pmod n$ (existe si et seulement si $\\operatorname{PGCD}(a, n) = 1$)."
+      },
+      {
+        "terme": "Classe de congruence",
+        "definition": "Ensemble des entiers ayant le même reste $r \\in \\{0, \\dots, n - 1\\}$ modulo $n$."
+      },
+      {
+        "terme": "Période des puissances",
+        "definition": "Plus petit entier $d \\ge 1$ tel que $a^d \\equiv 1 \\pmod n$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Piège",
+        "front": "Quel est le reste de $-17$ par $5$ ?",
+        "back": "$3$ (car $-17 = 5 \\times (-4) + 3$ et $0 \\le 3 < 5$, jamais $-2$ !)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver tous les $n$ tels que $(n + 2) \\mid (3n + 11)$ ?",
+        "back": "Éliminer $n$ : $(3n + 11) - 3(n + 2) = 5$, donc $(n + 2) \\mid 5$."
+      },
+      {
+        "tag": "Puissances",
+        "front": "Comment calculer le reste de $a^{2025}$ modulo $n$ ?",
+        "back": "Trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis faire la division euclidienne de $2025$ par $d$."
+      },
+      {
+        "tag": "Critère 11",
+        "front": "Quand un nombre en base $10$ est-il divisible par $11$ ?",
+        "back": "Lorsque la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$."
+      },
+      {
+        "tag": "Interdit",
+        "front": "Peut-on toujours simplifier $ca \\equiv cb \\pmod n$ en $a \\equiv b \\pmod n$ ?",
+        "back": "NON ! Uniquement si $\\operatorname{PGCD}(c, n) = 1$."
+      },
+      {
+        "tag": "Astuce BAC",
+        "front": "À quoi peut être congru un carré parfait $n^2$ modulo $4$ ?",
+        "back": "Uniquement à $0$ ou $1$ modulo $4$ (jamais $2$ ni $3$)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la divisibilité dans Z, du théorème de la division euclidienne, des propriétés des congruences modulo n et de la résolution d'équations arithmétiques."
+    }
   },
   {
     "id": "tle-maths-16-arithmetique-bezout-gauss",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 4 : Arithmétique (Série S1)",
     "numero_chapitre": 16,
     "titre_chapitre": "Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers",
+    "resume_court": "PGCD et algorithme d’Euclide, PPCM et relation $\\operatorname{PGCD}(a, b) \\cdot \\operatorname{PPCM}(a, b) = |ab|$, théorèmes de Bézout et de Gauss, résolution complète des équations diophantiennes $ax + by = c$, décomposition en facteurs premiers et petit théorème de Fermat.",
     "duree_heures": 12,
     "objectifs_pedagogiques": [
-      "Calculer le PGCD par l'algorithme d'Euclide et utiliser la relation liant PGCD et PPCM.",
-      "Appliquer les théorèmes de Bézout et de Gauss pour résoudre des équations diophantiennes.",
-      "Maîtriser la décomposition en facteurs premiers et appliquer le petit théorème de Fermat."
+      "Calculer le PGCD de deux entiers par l’algorithme d’Euclide et exploiter la relation entre PGCD et PPCM.",
+      "Appliquer le théorème de Bézout (y compris par remontée de l’algorithme d’Euclide) et le théorème de Gauss.",
+      "Résoudre complètement dans $\\mathbb{Z}^2$ toute équation diophantienne linéaire $ax + by = c$ (avec vérification de la réciproque).",
+      "Utiliser la décomposition en facteurs premiers et le petit théorème de Fermat ($a^{p-1} \\equiv 1 \\pmod p$) pour calculer des congruences et démontrer des divisibilités."
     ],
     "prerequis": [
-      "Divisibilité dans $\\mathbb{Z}$ et division euclidienne.",
-      "Nombres premiers et décomposition en facteurs premiers (classe de Seconde S).",
-      "Congruences modulo $n$."
+      "Divisibilité dans $\\mathbb{Z}$, division euclidienne et congruences (Chapitre 15).",
+      "Nombres premiers et multiples/diviseurs.",
+      "Raisonnement par équivalence et double implication (sens direct + réciproque)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le $\\operatorname{PGCD}(48 ; 18)$ ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$6$",
+          "$9$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$48 = 18 \\times 2 + 12$, $18 = 12 \\times 1 + 6$, $12 = 6 \\times 2 + 0$ : dernier reste non nul $= 6$."
+      },
+      {
+        "question": "Que signifie que deux entiers $a$ et $b$ sont premiers entre eux ?",
+        "options": [
+          "$a$ et $b$ sont tous deux premiers",
+          "$\\operatorname{PGCD}(a, b) = 1$",
+          "$a$ divise $b$",
+          "$a + b$ est premier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux entiers sont premiers entre eux si leur seul diviseur commun positif est $1$ (ex. $8$ et $9$)."
+      },
+      {
+        "question": "Si $\\operatorname{PGCD}(a, b) = 6$ et $ab = 180$ ($a, b > 0$), que vaut $\\operatorname{PPCM}(a, b)$ ?",
+        "options": [
+          "$30$",
+          "$1080$",
+          "$60$",
+          "$18$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = ab \\implies \\operatorname{PPCM}(a, b) = \\frac{180}{6} = 30$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. PGCD, PPCM et Algorithme d'Euclide",
-        "explication_complete": [
-          "Dans l'anneau $\\mathbb{Z}$, la notion de plus grand commun diviseur (PGCD) permet de structurer l'étude des divisibilités simultanées de deux entiers non tous nuls. Soit $a$ et $b$ deux entiers relatifs. Le PGCD de $a$ et $b$, noté $\\text{pgcd}(a, b)$ ou $a \\wedge b$, est le plus grand élément de l'ensemble des diviseurs communs à $a$ et $b$.",
-          "Pour le calcul pratique du PGCD de grands nombres, on utilise l'algorithme d'Euclide, fondé sur le principe que $\\text{pgcd}(a, b) = \\text{pgcd}(b, r)$, où $r$ est le reste de la division euclidienne de $a$ par $b$.",
-          "Par ailleurs, le plus petit commun multiple (PPCM), noté $a \\vee b$, est lié au PGCD par la relation fondamentale valable pour tout couple d'entiers naturels non nuls $(a, b)$ : $(a \\wedge b) \\times (a \\vee b) = ab$ (si $a$ et $b$ sont positifs)."
+        "titre": "1. PGCD, algorithme d’Euclide et PPCM",
+        "introduction": [
+          "Le Plus Grand Commun Diviseur (PGCD) et le Plus Petit Commun Multiple (PPCM) sont les deux piliers structurels de l’arithmétique dans $\\mathbb{Z}$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Propriétés fondamentales du PGCD",
-            "contenu": "Soit $a, b, c \\in \\mathbb{Z}$. 1) $\\text{pgcd}(a, b) = \\text{pgcd}(|a|, |b|)$. 2) Si $b$ divise $a$, alors $\\text{pgcd}(a, b) = |b|$. 3) Pour tout entier $k$, $\\text{pgcd}(ka, kb) = |k| \\text{pgcd}(a, b)$."
+            "numero": "1.1",
+            "titre": "Propriétés du PGCD et algorithme d’Euclide",
+            "contenu": [
+              "Soient $a, b \\in \\mathbb{Z}$ non tous deux nuls. Le PGCD de $a$ et $b$, noté $\\operatorname{PGCD}(a, b)$ ou $a \\wedge b$, est le plus grand entier naturel divisant à la fois $a$ et $b$.",
+              "Propriétés : $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(|a|, |b|)$ ; $\\operatorname{PGCD}(ka, kb) = |k|\\operatorname{PGCD}(a, b)$ ; si $d = \\operatorname{PGCD}(a, b)$, alors $a = d a'$, $b = d b'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+              "Lemme d’Euclide : si $a = bq + r$ ($b > 0$), alors $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)$. En itérant la division euclidienne, le PGCD est le DERNIER RESTE NON NUL."
+            ],
+            "formules": [
+              "\\operatorname{PGCD}(ka, kb) = |k|\\operatorname{PGCD}(a, b), \\qquad a = bq + r \\implies \\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Calcul du PGCD par l'algorithme d'Euclide",
-            "contenu": "Pour déterminer $\\text{pgcd}(a, b)$ avec $a > b > 0$ : on effectue les divisions euclidiennes successives jusqu'à obtenir un reste nul. Le dernier reste non nul est le PGCD recherché."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Détermination du PGCD de 1050 et 420",
-            "contenu": "On applique l'algorithme d'Euclide : $1050 = 420 \\times 2 + 210$. Ensuite : $420 = 210 \\times 2 + 0$. Le dernier reste non nul est $210$. Ainsi, $\\text{pgcd}(1050, 420) = 210$."
+            "numero": "1.2",
+            "titre": "PPCM et relation fondamentale avec le PGCD",
+            "contenu": [
+              "Pour tous entiers non nuls $a, b \\in \\mathbb{Z}^*$, le PPCM (noté $\\operatorname{PPCM}(a, b)$ ou $a \\vee b$) est le plus petit entier strictement positif multiple commun de $a$ et $b$.",
+              "Il est relié au PGCD par l’identité fondamentale $\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$. En particulier, si $a$ et $b$ sont premiers entre eux, $\\operatorname{PPCM}(a, b) = |ab|$."
+            ],
+            "formules": [
+              "\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|"
+            ]
           }
-        ],
-        "formules": [
-          "\\text{pgcd}(a, b) \\times \\text{ppcm}(a, b) = |ab|",
-          "a = bq + r \\implies \\text{pgcd}(a, b) = \\text{pgcd}(b, r)"
         ]
       },
       {
         "titre": "2. Théorèmes de Bézout et de Gauss",
-        "explication_complete": [
-          "L'étude de l'équation diophantienne linéaire $ax + by = c$ (où $x$ et $y$ sont des inconnues entières) repose sur deux théorèmes fondamentaux de l'arithmétique.",
-          "Le théorème de Bézout énonce que deux entiers $a$ et $b$ sont premiers entre eux si et seulement s'il existe des entiers $u$ et $v$ tels que $au + bv = 1$. Plus généralement, l'équation $ax + by = c$ admet des solutions dans $\\mathbb{Z}^2$ si et seulement si $\\text{pgcd}(a, b)$ divise $c$.",
-          "Le théorème de Gauss complète cet édifice : si un entier $a$ divise un produit $bc$ et si $a$ est premier avec $b$, alors $a$ divise $c$. Ce théorème est l'outil indispensable pour déterminer l'ensemble des solutions d'une équation diophantienne une fois qu'une solution particulière est connue."
+        "introduction": [
+          "Ces deux théorèmes sont les armes absolues de la Terminale S1 : ils permettent de prouver que deux entiers sont premiers entre eux et de résoudre toutes les équations diophantiennes linéaires."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Théorème de Bézout",
-            "contenu": "Soit $a$ et $b$ deux entiers relatifs. $\\text{pgcd}(a, b) = d$ si et seulement s'il existe un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = d$."
+            "numero": "2.1",
+            "titre": "Identité et théorème de Bézout",
+            "contenu": [
+              "Identité de Bézout : si $d = \\operatorname{PGCD}(a, b)$, alors il existe au moins un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = d$ (on le trouve en « remontant » l’algorithme d’Euclide).",
+              "Théorème de Bézout (équivalence fondamentale !) : deux entiers $a$ et $b$ sont premiers entre eux ($\\operatorname{PGCD}(a, b) = 1$) SI ET SEULEMENT S’il existe $(u, v) \\in \\mathbb{Z}^2$ tels que $au + bv = 1$."
+            ],
+            "formules": [
+              "\\operatorname{PGCD}(a, b) = 1 \\iff \\exists\\,(u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1"
+            ],
+            "attention": "La réciproque de l’identité générale est FAUSSE pour $d > 1$ ! Par exemple $2(2) + 3(1) = 7$, mais $\\operatorname{PGCD}(2, 3) = 1 \\neq 7$ ! De $au + bv = k$, on peut seulement déduire que $\\operatorname{PGCD}(a, b)$ DIVISE $k$ (et donc si $k = 1$, $\\operatorname{PGCD}(a, b) = 1$)."
           },
           {
-            "type": "REGLE",
-            "titre": "Théorème de Gauss",
-            "contenu": "Soit $a, b, c$ des entiers relatifs. Si $a$ divise le produit $bc$ et si $\\text{pgcd}(a, b) = 1$, alors $a$ divise $c$."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Résolution de l'équation diophantienne $ax + by = c$",
-            "contenu": "1) Vérifier que $d = \\text{pgcd}(a, b)$ divise $c$. Si non, pas de solution. 2) Simplifier l'équation par $d$. 3) Trouver une solution particulière $(x_0, y_0)$ à l'aide de l'algorithme d'Euclide étendu. 4) Appliquer le théorème de Gauss pour exprimer la solution générale."
+            "numero": "2.2",
+            "titre": "Théorème de Gauss et corollaires",
+            "contenu": [
+              "Théorème de Gauss : soient $a, b, c \\in \\mathbb{Z}$. Si $a$ divise le produit $bc$ ET si $\\operatorname{PGCD}(a, b) = 1$, alors $a$ divise $c$.",
+              "Corollaire très utilisé : si $a \\mid n$, $b \\mid n$ et $\\operatorname{PGCD}(a, b) = 1$, alors le produit $ab$ divise $n$."
+            ],
+            "formules": [
+              "\\bigl(a \\mid bc \\text{ et } \\operatorname{PGCD}(a, b) = 1\\bigr) \\implies a \\mid c",
+              "\\bigl(a \\mid n,\\; b \\mid n \\text{ et } \\operatorname{PGCD}(a, b) = 1\\bigr) \\implies ab \\mid n"
+            ],
+            "demonstration": {
+              "titre": "Démonstration du théorème de Gauss à partir du théorème de Bézout",
+              "etapes": [
+                "Comme $\\operatorname{PGCD}(a, b) = 1$, par le théorème de Bézout, il existe $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = 1$.",
+                "Multiplions les deux membres par $c$ : $acu + bcv = c$.",
+                "Or $a$ divise $acu$ (évident) et $a$ divise $bcv$ (car par hypothèse $a \\mid bc$).",
+                "Donc $a$ divise la somme $acu + bcv = c$."
+              ],
+              "conclusion": "Ainsi $a$ divise $c$."
+            }
           }
-        ],
-        "formules": [
-          "au + bv = \\text{pgcd}(a, b)",
-          "a \\mid bc \\text{ et } \\text{pgcd}(a, b) = 1 \\implies a \\mid c"
         ]
       },
       {
-        "titre": "3. Nombres premiers et Petit théorème de Fermat",
-        "explication_complete": [
-          "Un nombre entier naturel $p \\ge 2$ est dit premier s'il admet exactement deux diviseurs distincts dans $\\mathbb{N}$ : $1$ et $p$. L'ensemble des nombres premiers est infini.",
-          "Le théorème fondamental de l'arithmétique garantit que tout entier $n \\ge 2$ se décompose de manière unique (à l'ordre des facteurs près) en un produit de facteurs premiers : $n = p_1^{\\alpha_1} p_2^{\\alpha_2} \\dots p_k^{\\alpha_k}$.",
-          "Pour l'arithmétique modulaire, le Petit théorème de Fermat est un outil puissant : si $p$ est un nombre premier et si $a$ est un entier non divisible par $p$, alors $a^{p-1} \\equiv 1 \\pmod p$. De plus, pour tout entier $a$, $a^p \\equiv a \\pmod p$."
+        "titre": "3. Résolution des équations diophantiennes $ax + by = c$",
+        "introduction": [
+          "Une équation diophantienne linéaire consiste à chercher tous les couples d’ENTIERS $(x, y) \\in \\mathbb{Z}^2$ vérifiant $ax + by = c$ ($a, b, c \\in \\mathbb{Z}$)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Petit théorème de Fermat",
-            "contenu": "Soit $p$ un nombre premier et $a$ un entier. Si $p$ ne divise pas $a$, alors $a^{p-1} \\equiv 1 \\pmod p$. Pour tout entier $a$, on a toujours $a^p \\equiv a \\pmod p$."
+            "numero": "3.1",
+            "titre": "Condition d’existence et méthode complète en 4 étapes",
+            "contenu": [
+              "Théorème : l’équation $ax + by = c$ admet au moins une solution dans $\\mathbb{Z}^2$ si et seulement si $d = \\operatorname{PGCD}(a, b)$ divise $c$.",
+              "Lorsque $d \\mid c$, on commence toujours par diviser toute l’équation par $d$ afin de se ramener au cas où les coefficients sont premiers entre eux."
+            ],
+            "methode": {
+              "titre": "Résoudre $ax + by = c$ dans $\\mathbb{Z}^2$ sans perdre un seul point au BAC",
+              "etapes": [
+                "Vérifier que $d = \\operatorname{PGCD}(a, b)$ divise $c$, et diviser l’équation par $d$ pour obtenir $a'x + b'y = c'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+                "Trouver UNE solution particulière $(x_0, y_0)$ (évidente ou par remontée d’Euclide).",
+                "Soustraire : $a'(x - x_0) = -b'(y - y_0)$. Comme $\\operatorname{PGCD}(a', b') = 1$, le théorème de Gauss donne $x - x_0 = k b'$ puis $y - y_0 = -k a'$ ($k \\in \\mathbb{Z}$).",
+                "RÉCIPROQUE OBLIGATOIRE : réinjecter $(x_0 + kb', y_0 - ka')$ dans l’équation initiale pour vérifier que tous ces couples sont bien solutions !"
+              ]
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Réciproque fausse",
-            "contenu": "La réciproque du petit théorème de Fermat est fausse. Si $2^{n-1} \\equiv 1 \\pmod n$, $n$ n'est pas nécessairement premier (on les appelle les nombres de Carmichael)."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Application de Fermat pour les grands exposants",
-            "contenu": "Calculer le reste de la division euclidienne de $2^{2024}$ par $11$. Comme $11$ est premier et $\\text{pgcd}(2, 11) = 1$, d'après Fermat $2^{10} \\equiv 1 \\pmod{11}$. On écrit $2024 = 10 \\times 202 + 4$, donc $2^{2024} = (2^{10})^{202} \\times 2^4 \\equiv 1^{202} \\times 16 \\equiv 5 \\pmod{11}$. Le reste est 5."
+            "numero": "3.2",
+            "titre": "Exemple résolu complet (type BAC S1)",
+            "contenu": [
+              "Appliquons rigoureusement les 4 étapes à une équation classique."
+            ],
+            "exemple_resolu": {
+              "titre": "Résolution complète de $7x - 5y = 1$ dans $\\mathbb{Z}^2$",
+              "enonce": "Résoudre dans $\\mathbb{Z}^2$ l’équation $(E) : 7x - 5y = 1$.",
+              "etapes": [
+                "1) $\\operatorname{PGCD}(7, 5) = 1$ divise $1$, donc $(E)$ admet des solutions.",
+                "2) Solution particulière évidente : $(x_0, y_0) = (3, 4)$ car $7(3) - 5(4) = 21 - 20 = 1$.",
+                "3) Soustraction : $7(x - 3) - 5(y - 4) = 0 \\iff 7(x - 3) = 5(y - 4)$.",
+                "Sens direct : $5$ divise $7(x - 3)$ et $\\operatorname{PGCD}(5, 7) = 1$, donc par le théorème de Gauss, $5 \\mid (x - 3)$. Il existe $k \\in \\mathbb{Z}$ tel que $x - 3 = 5k$, soit $x = 3 + 5k$. En remplaçant : $7(5k) = 5(y - 4) \\implies y = 4 + 7k$.",
+                "4) Réciproque : pour tout $k \\in \\mathbb{Z}$, $7(3 + 5k) - 5(4 + 7k) = 21 + 35k - 20 - 35k = 1$."
+              ],
+              "verification": "L’ensemble des solutions est $S = \\{(3 + 5k ; 4 + 7k),\\; k \\in \\mathbb{Z}\\}$."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Nombres premiers et petit théorème de Fermat",
+        "introduction": [
+          "Les nombres premiers sont les « atomes » des nombres entiers. Le petit théorème de Fermat est un outil surpuissant pour calculer des congruences modulo un nombre premier $p$."
         ],
-        "formules": [
-          "a^{p-1} \\equiv 1 \\pmod p \\quad (p \\nmid a)",
-          "a^p \\equiv a \\pmod p"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Décomposition en facteurs premiers et nombre de diviseurs",
+            "contenu": [
+              "Théorème fondamental de l’arithmétique : tout entier $n \\ge 2$ se décompose de manière UNIQUE (à l’ordre près) en produit de facteurs premiers $n = p_1^{\\alpha_1} p_2^{\\alpha_2} \\cdots p_r^{\\alpha_r}$.",
+              "Le nombre de diviseurs POSITIFS de $n$ est $D(n) = (\\alpha_1 + 1)(\\alpha_2 + 1)\\cdots(\\alpha_r + 1)$.",
+              "Test de primalité : un entier $n \\ge 2$ est premier si et seulement s’il n’est divisible par aucun nombre premier $p \\le \\sqrt{n}$."
+            ],
+            "formules": [
+              "n = \\prod_{i=1}^r p_i^{\\alpha_i} \\implies \\text{nb de diviseurs positifs} = \\prod_{i=1}^r (\\alpha_i + 1)"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Petit théorème de Fermat",
+            "contenu": [
+              "Soit $p$ un nombre PREMIER. Pour tout entier relatif $a \\in \\mathbb{Z}$, on a $a^p \\equiv a \\pmod p$.",
+              "Corollaire (le plus utilisé en exercice) : si $p$ est premier et NE DIVISE PAS $a$ ($\\operatorname{PGCD}(a, p) = 1$), alors $a^{p - 1} \\equiv 1 \\pmod p$."
+            ],
+            "formules": [
+              "p \\text{ premier} \\implies \\forall a \\in \\mathbb{Z},\\; a^p \\equiv a \\pmod p",
+              "(p \\text{ premier et } p \\nmid a) \\implies a^{p - 1} \\equiv 1 \\pmod p"
+            ],
+            "exemple_resolu": {
+              "titre": "Application directe du petit théorème de Fermat",
+              "enonce": "Déterminer le reste de la division euclidienne de $2^{2025}$ par $11$.",
+              "etapes": [
+                "$11$ est un nombre premier et $11$ ne divise pas $2$.",
+                "D’après le petit théorème de Fermat : $2^{11 - 1} = 2^{10} \\equiv 1 \\pmod{11}$.",
+                "Division euclidienne de $2025$ par $10$ : $2025 = 10 \\times 202 + 5$.",
+                "Donc $2^{2025} = (2^{10})^{202} \\times 2^5 \\equiv 1^{202} \\times 32 \\equiv 10 \\pmod{11}$ (car $32 = 2 \\times 11 + 10$)."
+              ],
+              "verification": "Le reste cherché est $10$ (en seulement 4 lignes grâce à Fermat !)."
+            }
+          }
         ]
       }
     ],
@@ -56117,253 +56710,483 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Gestion de stocks à Dakar",
-        "enonce": "Un grossiste du marché Sandaga à Dakar possède 1260 cahiers et 840 stylos qu'il souhaite répartir dans des cartons identiques (même nombre de cahiers et même nombre de stylos par carton). Quel est le nombre maximal de cartons qu'il peut préparer ? Donnez alors la composition de chaque carton.",
+        "titre": "Algorithme d’Euclide et identité de Bézout",
+        "enonce": "1) Calculer $\\operatorname{PGCD}(107 ; 39)$ par l’algorithme d’Euclide.\n2) En remontant l’algorithme, trouver un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $107u + 39v = 1$.",
         "corrige_etapes": [
-          "1. Identifier la nature mathématique du problème : il s'agit de trouver le plus grand diviseur commun de 1260 et 840.",
-          "2. Calculer $\\text{pgcd}(1260, 840)$ par l'algorithme d'Euclide : $1260 = 840 \\times 1 + 420$, puis $840 = 420 \\times 2 + 0$.",
-          "3. Conclure pour le nombre maximal de cartons : $\\text{pgcd}(1260, 840) = 420 cartons$.",
-          "4. Calculer la composition par carton : $1260 / 420 = 3$ cahiers et $840 / 420 = 2$ stylos par carton."
+          "1) $107 = 39 \\times 2 + 29$ ; $39 = 29 \\times 1 + 10$ ; $29 = 10 \\times 2 + 9$ ; $10 = 9 \\times 1 + 1$ ; $9 = 1 \\times 9 + 0$. Donc $\\operatorname{PGCD}(107 ; 39) = 1$.",
+          "2) Remontée : $1 = 10 - 9 = 10 - (29 - 2 \\times 10) = 3 \\times 10 - 29 = 3(39 - 29) - 29 = 3 \\times 39 - 4 \\times 29 = 3 \\times 39 - 4(107 - 2 \\times 39) = -4 \\times 107 + 11 \\times 39$.",
+          "Vérification : $-4(107) + 11(39) = -428 + 429 = 1$, donc $(u, v) = (-4 ; 11)$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Résolution d'une équation diophantienne",
-        "enonce": "Résoudre dans $\\mathbb{Z}^2$ l'équation diophantienne : $11x + 7y = 4$.",
+        "titre": "Montrer que deux expressions en $n$ sont premières entre elles",
+        "enonce": "Montrer que pour tout entier relatif $n$, les entiers $A = 2n + 1$ et $B = 3n + 2$ sont premiers entre eux.",
         "corrige_etapes": [
-          "1. On remarque que $\\text{pgcd}(11, 7) = 1$. Comme 1 divise 4, l'équation admet des solutions.",
-          "2. Par inspection ou par l'algorithme d'Euclide étendu, on cherche une solution particulière. On a $11 \\times 2 + 7 \\times (-3) = 22 - 21 = 1$.",
-          "3. En multipliant par 4, on obtient une solution particulière : $x_0 = 8$ et $y_0 = -12$. En effet, $11(8) + 7(-12) = 88 - 84 = 4$.",
-          "4. Appliquer le théorème de Gauss : $11(x - 8) = 7(-y - 12)$. Comme 7 et 11 sont premiers entre eux, 7 divise $x - 8$.",
-          "5. Poser $x - 8 = 7k$ ($k \\in \\mathbb{Z}$), d'où $x = 7k + 8$. En remplaçant, on trouve $y = -11k - 12$. L'ensemble des solutions est l'ensemble des couples $(7k + 8, -11k - 12)$ pour $k \\in \\mathbb{Z}$."
+          "Éliminons $n$ par combinaison linéaire : $2B - 3A = 2(3n + 2) - 3(2n + 1) = (6n + 4) - (6n + 3) = 1$.",
+          "D’après le théorème de Bézout, il existe $u = -3$ et $v = 2$ tels que $Au + Bv = 1$, donc $\\operatorname{PGCD}(2n + 1 ; 3n + 2) = 1$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Divisibilité et nombres premiers",
-        "enonce": "Montrer que pour tout entier naturel $n$, le nombre $n^3 - n$ est divisible par 6.",
+        "type": "Application",
+        "titre": "Équation diophantienne $15x + 10y = 25$",
+        "enonce": "Résoudre dans $\\mathbb{Z}^2$ l’équation $15x + 10y = 25$.",
         "corrige_etapes": [
-          "1. Factoriser l'expression : $n^3 - n = n(n^2 - 1) = n(n-1)(n+1) = (n-1)n(n+1)$.",
-          "2. Observer qu'il s'agit du produit de trois entiers consécutifs.",
-          "3. Parmi trois entiers consécutifs, l'un d'eux au moins est un multiple de 3, et au moins l'un d'eux est un nombre pair (multiple de 2).",
-          "4. Puisque 2 et 3 sont premiers entre eux, leur produit 6 divise le produit $(n-1)n(n+1)$. Le résultat est démontré."
+          "$d = \\operatorname{PGCD}(15, 10) = 5$ divise $25$. On divise par $5$ : $3x + 2y = 5$ (avec $\\operatorname{PGCD}(3, 2) = 1$).",
+          "Solution particulière : $(x_0, y_0) = (1, 1)$. Soustraction : $3(x - 1) = -2(y - 1)$.",
+          "Par Gauss ($\\operatorname{PGCD}(3, 2) = 1$) : $x = 1 + 2k$, $y = 1 - 3k$ ($k \\in \\mathbb{Z}$). Réciproque vérifiée : $15(1 + 2k) + 10(1 - 3k) = 25$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Chiffrement et congruences à Saint-Louis",
-        "enonce": "Soit $p = 17$. 1) Vérifier que 17 est un nombre premier. 2) À l'aide du petit théorème de Fermat, déterminer le reste de la division euclidienne de $5^{50}$ par 17.",
+        "type": "Approfondissement",
+        "titre": "Système PGCD / PPCM",
+        "enonce": "Déterminer tous les couples $(a, b) \\in (\\mathbb{N}^*)^2$ tels que $\\operatorname{PGCD}(a, b) = 12$ et $\\operatorname{PPCM}(a, b) = 360$.",
         "corrige_etapes": [
-          "1. 17 est premier car ses seuls diviseurs dans $\\mathbb{N}$ sont 1 et 17 (et $\\sqrt{17} \\approx 4.12$, les nombres premiers à tester sont 2, 3).",
-          "2. D'après le petit théorème de Fermat, puisque 17 est premier et que 17 ne divise pas 5, on a $5^{16} \\equiv 1 \\pmod{17}$.",
-          "3. Effectuer la division euclidienne de l'exposant 50 par 16 : $50 = 16 \\times 3 + 2$.",
-          "4. Calculer $5^{50} = (5^{16})^3 \\times 5^2 \\equiv 1^3 \\times 25 \\pmod{17}$.",
-          "5. Réduire 25 modulo 17 : $25 = 17 \\times 1 + 8$, donc $25 \\equiv 8 \\pmod{17}$. Le reste cherché est 8."
+          "Posons $a = 12a'$ et $b = 12b'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+          "La relation $\\operatorname{PGCD} \\times \\operatorname{PPCM} = ab$ donne $12 \\times 360 = 144 a'b' \\implies a'b' = 30$.",
+          "Diviseurs de $30$ premiers entre eux : $(1, 30)$, $(2, 15)$, $(3, 10)$, $(5, 6)$ et leurs symétriques, ce qui donne $8$ couples $(a, b)$ : $(12;360)$, $(24;180)$, $(36;120)$, $(60;72)$ et leurs symétriques."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Petit théorème de Fermat et divisibilité (type BAC S1)",
+        "enonce": "1) Montrer que pour tout entier $n$, $n^7 - n$ est divisible par $7$, puis par $42$.\n2) En déduire le reste de $5^{100}$ modulo $7$.",
+        "corrige_etapes": [
+          "1) $7$ est premier, donc par Fermat $n^7 \\equiv n \\pmod 7 \\implies 7 \\mid (n^7 - n)$. De plus $n^7 - n = n(n^6 - 1) = n(n - 1)(n + 1)(n^4 + n^2 + 1)$ : le produit de $3$ entiers consécutifs $(n - 1)n(n + 1)$ est divisible par $2$ et par $3$.",
+          "Comme $2, 3, 7$ sont deux à deux premiers entre eux, par le corollaire de Gauss $2 \\times 3 \\times 7 = 42$ divise $n^7 - n$.",
+          "2) $7$ premier et $7 \\nmid 5 \\implies 5^6 \\equiv 1 \\pmod 7$. Or $100 = 6 \\times 16 + 4$, donc $5^{100} \\equiv 5^4 = 625 \\equiv 2 \\pmod 7$ (car $5^2 = 25 \\equiv 4$, $4^2 = 16 \\equiv 2$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Système de congruences (théorème des restes chinois, type BAC S1)",
+        "enonce": "Résoudre dans $\\mathbb{Z}$ le système $(S) : \\begin{cases} x \\equiv 2 \\pmod 5 \\\\ x \\equiv 4 \\pmod 7 \\end{cases}$.",
+        "corrige_etapes": [
+          "1) $x \\equiv 2 \\pmod 5 \\iff \\exists k \\in \\mathbb{Z},\\; x = 5k + 2$.",
+          "2) On injecte dans la 2e congruence : $5k + 2 \\equiv 4 \\pmod 7 \\iff 5k \\equiv 2 \\pmod 7$.",
+          "On multiplie par l’inverse de $5$ modulo $7$ ($3 \\times 5 = 15 \\equiv 1 \\pmod 7$) : $k \\equiv 6 \\pmod 7$, soit $k = 7m + 6$ ($m \\in \\mathbb{Z}$).",
+          "3) Donc $x = 5(7m + 6) + 2 = 35m + 32$, soit $x \\equiv 32 \\pmod{35}$. Réciproque : $32 = 6(5) + 2$ et $32 = 4(7) + 4$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que vaut $\\text{pgcd}(36, 60)$ ?",
+        "question": "Dans l’algorithme d’Euclide, le PGCD de deux entiers est :",
         "options": [
-          "6",
-          "12",
-          "18",
-          "30"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les diviseurs de 36 sont 1, 2, 3, 4, 6, 9, 12, 18, 36. Parmi eux, les diviseurs communs avec 60 les plus grands sont 12."
-      },
-      {
-        "question": "Si $\\text{pgcd}(a, b) = d$, que peut-on dire de l'équation $ax + by = c$ ?",
-        "options": [
-          "Elle a toujours une infinité de solutions.",
-          "Elle n'a jamais de solution.",
-          "Elle a des solutions si et seulement si $d$ divise $c$.",
-          "Elle a des solutions si et seulement si $c$ divise $d$."
+          "Le premier reste",
+          "Le dernier quotient",
+          "Le dernier reste NON NUL",
+          "La somme des restes"
         ],
         "correctIndex": 2,
-        "explanation": "C'est le corollaire fondamental du théorème de Bézout."
+        "explanation": "L’algorithme d’Euclide s’arrête au reste $0$ ; le PGCD est le dernier reste non nul."
       },
       {
-        "question": "Soit $p$ un nombre premier. Que vaut $a^{p-1} \\pmod p$ si $p$ ne divise pas $a$ ?",
+        "question": "D’après le théorème de Bézout, $a$ et $b$ sont premiers entre eux si et seulement si :",
         "options": [
-          "0",
-          "1",
-          "a",
-          "p-1"
+          "$a + b = 1$",
+          "$\\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$",
+          "$a$ et $b$ sont premiers",
+          "$ab = 1$"
         ],
         "correctIndex": 1,
-        "explanation": "C'est l'énoncé exact du Petit théorème de Fermat."
+        "explanation": "$\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$."
       },
       {
-        "question": "Quelle est la relation entre $\\text{pgcd}(a, b)$ et $\\text{ppcm}(a, b)$ pour des entiers naturels non nuls ?",
+        "question": "À quelle condition l’équation diophantienne $6x + 9y = c$ admet-elle des solutions dans $\\mathbb{Z}^2$ ?",
         "options": [
-          "a \\wedge b + a \\vee b = ab",
-          "(a \\wedge b) \\times (a \\vee b) = a + b",
-          "(a \\wedge b) \\times (a \\vee b) = ab",
-          "a \\vee b = d(a \\wedge b)"
+          "Pour tout $c \\in \\mathbb{Z}$",
+          "Si et seulement si $3$ divise $c$",
+          "Si et seulement si $6$ divise $c$",
+          "Jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\operatorname{PGCD}(6, 9) = 3$ doit diviser le second membre $c$."
+      },
+      {
+        "question": "Si $7$ divise $5x$, que permet de conclure le théorème de Gauss ?",
+        "options": [
+          "$7$ divise $5$",
+          "$7$ divise $x$",
+          "$5$ divise $x$",
+          "Rien"
+        ],
+        "correctIndex": 1,
+        "explanation": "$7 \\mid 5x$ et $\\operatorname{PGCD}(7, 5) = 1 \\implies 7 \\mid x$ par le théorème de Gauss."
+      },
+      {
+        "question": "Combien l’entier $72 = 2^3 \\times 3^2$ possède-t-il de diviseurs positifs ?",
+        "options": [
+          "$6$",
+          "$12$",
+          "$5$",
+          "$9$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(3 + 1)(2 + 1) = 4 \\times 3 = 12$ diviseurs positifs."
+      },
+      {
+        "question": "D’après le petit théorème de Fermat, à quoi est congru $3^{12}$ modulo $13$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$3$",
+          "$12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$13$ est premier et $13 \\nmid 3$, donc $3^{13 - 1} = 3^{12} \\equiv 1 \\pmod{13}$."
+      },
+      {
+        "question": "Si $3 \\mid n$ et $5 \\mid n$, pourquoi peut-on conclure que $15 \\mid n$ ?",
+        "options": [
+          "Parce que $3 + 5 = 8$",
+          "Parce que $\\operatorname{PGCD}(3, 5) = 1$ (corollaire de Gauss)",
+          "C’est toujours vrai pour n’importe quels entiers",
+          "Par le théorème de Fermat"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hypothèse $\\operatorname{PGCD}(3, 5) = 1$ est indispensable (ex. $4 \\mid 12$ et $6 \\mid 12$, mais $24 \\nmid 12$)."
+      },
+      {
+        "question": "Si $4u + 6v = 2$, peut-on en déduire que $\\operatorname{PGCD}(4, 6) = 2$ ?",
+        "options": [
+          "Non, seulement que $\\operatorname{PGCD}(4, 6) \\mid 2$",
+          "Oui immédiatement",
+          "Oui par Fermat",
+          "Non, cela prouve $\\operatorname{PGCD}(4, 6) = 1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une relation $au + bv = d$ prouve seulement que $\\operatorname{PGCD}(a, b) \\mid d$. Ici il faut aussi vérifier que $2 \\mid 4$ et $2 \\mid 6$."
+      },
+      {
+        "question": "Que vaut $\\operatorname{PGCD}(2n + 1 ; n)$ pour tout $n \\in \\mathbb{Z}^*$ ?",
+        "options": [
+          "$2$",
+          "$n$",
+          "$1$",
+          "$2n$"
         ],
         "correctIndex": 2,
-        "explanation": "Le produit du PGCD et du PPCM de deux entiers est égal au produit de ces deux entiers."
+        "explanation": "$(2n + 1) - 2(n) = 1$, donc par Bézout $\\operatorname{PGCD}(2n + 1 ; n) = 1$."
       },
       {
-        "question": "Le théorème de Gauss stipule que si $a \\mid bc$ et $\\text{pgcd}(a, b) = 1$, alors :",
+        "question": "Pour tester si $137$ est premier, jusqu’à quel nombre premier au maximum doit-on tester la divisibilité ?",
         "options": [
-          "a \\mid b",
-          "a \\mid c",
-          "b \\mid c",
-          "c \\mid a"
+          "$137$",
+          "$68$",
+          "$11$ (car $\\sqrt{137} \\approx 11,7$)",
+          "$7$"
         ],
-        "correctIndex": 1,
-        "explanation": "Si $a$ divise un produit et est premier avec le premier facteur, il divise nécessairement le second facteur."
+        "correctIndex": 2,
+        "explanation": "Il suffit de tester les nombres premiers $p \\le \\sqrt{137} \\approx 11,7$, soit $2, 3, 5, 7, 11$."
       },
       {
-        "question": "Quel est le reste de $2^{10} \\pmod{11}$ ?",
+        "question": "Que vaut $\\operatorname{PPCM}(14 ; 21)$ ?",
         "options": [
-          "0",
-          "1",
-          "2",
-          "10"
+          "$7$",
+          "$42$",
+          "$294$",
+          "$21$"
         ],
         "correctIndex": 1,
-        "explanation": "Par le petit théorème de Fermat, 11 étant premier et ne divisant pas 2, $2^{10} \\equiv 1 \\pmod{11}$."
+        "explanation": "$\\operatorname{PGCD}(14 ; 21) = 7$, donc $\\operatorname{PPCM}(14 ; 21) = \\frac{14 \\times 21}{7} = 42$."
+      },
+      {
+        "question": "Pourquoi le petit théorème de Fermat NE s’applique-t-il PAS directement modulo $9$ ?",
+        "options": [
+          "Parce que $9$ est impair",
+          "Parce que $9 = 3^2$ n’est PAS un nombre premier",
+          "Parce que $9 > 7$",
+          "Il s’applique aussi modulo $9$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le petit théorème de Fermat exige impérativement que le module $p$ soit un nombre PREMIER."
       }
     ],
     "fiche_memo": [
-      "Algorithme d'Euclide : divisions euclidiennes successives pour trouver le PGCD.",
-      "Lien PGCD-PPCM : $\\text{pgcd}(a,b) \\times \\text{ppcm}(a,b) = ab$.",
-      "Théorème de Bézout : $au + bv = \\text{pgcd}(a,b)$ admet toujours des solutions $(u,v)$.",
-      "Théorème de Gauss : $a \\mid bc$ et $\\text{pgcd}(a,b) = 1 \\implies a \\mid c$.",
-      "Équation diophantienne $ax + by = c$ : réssoluble ssi $\\text{pgcd}(a,b) \\mid c$.",
-      "Petit théorème de Fermat : $a^{p-1} \\equiv 1 \\pmod p$ pour $p$ premier et $p \\nmid a$."
+      "Euclide : $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)$ (dernier reste non nul). $\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$.",
+      "Bézout : $\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$.",
+      "Gauss : $a \\mid bc$ et $\\operatorname{PGCD}(a, b) = 1 \\implies a \\mid c$.",
+      "Diophantienne $ax + by = c$ : solutions $\\iff \\operatorname{PGCD}(a, b) \\mid c$ ; diviser par $d$, solution particulière, Gauss, puis RÉCIPROQUE.",
+      "Décomposition $n = \\prod p_i^{\\alpha_i}$ : nombre de diviseurs positifs $= \\prod (\\alpha_i + 1)$.",
+      "Petit théorème de Fermat : $p$ premier $\\implies a^p \\equiv a \\pmod p$ ; et si $p \\nmid a$, $a^{p - 1} \\equiv 1 \\pmod p$."
     ],
     "lexique": [
       {
-        "terme": "PGCD",
-        "definition": "Plus grand commun diviseur de deux ou plusieurs entiers relatifs."
+        "terme": "Algorithme d’Euclide",
+        "definition": "Suite de divisions euclidiennes permettant de calculer le PGCD (dernier reste non nul) et des coefficients de Bézout."
       },
       {
-        "terme": "PPCM",
-        "definition": "Plus petit commun multiple strictement positif de deux entiers non nuls."
+        "terme": "Entiers premiers entre eux",
+        "definition": "Deux entiers $a$ et $b$ dont le PGCD vaut $1$."
+      },
+      {
+        "terme": "Théorème de Bézout",
+        "definition": "Caractérisation $\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$."
+      },
+      {
+        "terme": "Théorème de Gauss",
+        "definition": "Si $a \\mid bc$ et $\\operatorname{PGCD}(a, b) = 1$, alors $a \\mid c$."
       },
       {
         "terme": "Équation diophantienne",
-        "definition": "Équation algébrique dont les solutions recherchées sont des nombres entiers."
-      },
-      {
-        "terme": "Nombres premiers entre eux",
-        "definition": "Deux entiers dont le PGCD est égal à 1."
-      },
-      {
-        "terme": "Algorithme d'Euclide",
-        "definition": "Méthode itérative fondée sur les divisions euclidiennes pour déterminer le PGCD."
+        "definition": "Équation polynomiale (ici $ax + by = c$) dont on cherche les solutions entières dans $\\mathbb{Z}^2$."
       },
       {
         "terme": "Petit théorème de Fermat",
-        "definition": "Propriété fondamentale reliant les puissances d'un nombre et les nombres premiers modulo p."
+        "definition": "Pour $p$ premier et $p \\nmid a$, $a^{p - 1} \\equiv 1 \\pmod p$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Bézout",
+        "front": "Comment prouver en 1 ligne que $3n + 1$ et $2n + 1$ sont premiers entre eux ?",
+        "back": "$3(2n + 1) - 2(3n + 1) = 1 \\implies$ premiers entre eux par Bézout."
+      },
+      {
+        "tag": "Gauss",
+        "front": "Quelle hypothèse est INDISPENSABLE pour appliquer le théorème de Gauss ?",
+        "back": "$\\operatorname{PGCD}(a, b) = 1$ (sans elle, $a \\mid bc$ n’implique pas $a \\mid c$)."
+      },
+      {
+        "tag": "Diophantienne",
+        "front": "Quelle étape finale ne faut-il jamais oublier dans la résolution de $ax + by = c$ ?",
+        "back": "La RÉCIPROQUE : remplacer $(x_0 + kb', y_0 - ka')$ dans l’équation initiale."
+      },
+      {
+        "tag": "Fermat",
+        "front": "Que dit le petit théorème de Fermat si $p$ est premier et $p \\nmid a$ ?",
+        "back": "$a^{p - 1} \\equiv 1 \\pmod p$."
+      },
+      {
+        "tag": "PGCD / PPCM",
+        "front": "Quelle relation lie $\\operatorname{PGCD}(a, b)$ et $\\operatorname{PPCM}(a, b)$ ?",
+        "back": "$\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$."
+      },
+      {
+        "tag": "Diviseurs",
+        "front": "Combien de diviseurs positifs possède $n = p_1^{\\alpha_1} \\cdots p_r^{\\alpha_r}$ ?",
+        "back": "$(\\alpha_1 + 1)(\\alpha_2 + 1) \\cdots (\\alpha_r + 1)$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie du PGCD, de l'algorithme d'Euclide, des théorèmes de Bézout et de Gauss pour la résolution des équations diophantiennes, ainsi que des nombres premiers et du petit théorème de Fermat."
+    }
   },
   {
     "id": "tle-maths-17-espace-vectoriel",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 17,
     "titre_chapitre": "Calculs barycentriques et géométrie dans l’espace",
+    "resume_court": "Barycentre dans l’espace et associativité, produit vectoriel $\\vec{u} \\wedge \\vec{v}$ (coordonnées, aires et volume du tétraèdre), représentations paramétriques de droites, équations cartésiennes de plans, positions relatives et distances dans l’espace.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Maîtriser le calcul barycentrique dans l'espace affine",
-      "Calculer et exploiter le produit vectoriel de deux vecteurs",
-      "Déterminer les équations cartésiennes de plans et représentations paramétriques de droites",
-      "Calculer des distances et étudier les positions relatives dans l'espace"
+      "Utiliser le barycentre d’un système de points pondérés dans l’espace (associativité, coordonnées, réduction de $\\sum \\alpha_i \\overrightarrow{MA_i}$ et lignes de niveau).",
+      "Calculer le produit vectoriel $\\vec{u} \\wedge \\vec{v}$ dans un repère orthonormé direct pour trouver un vecteur normal, l’aire d’un triangle ou le volume d’un tétraèdre.",
+      "Déterminer la représentation paramétrique d’une droite, l’équation cartésienne d’un plan et étudier leurs positions relatives (intersections, parallélisme, orthogonalité).",
+      "Calculer la distance d’un point à un plan, la distance d’un point à une droite et étudier l’intersection d’une sphère et d’un plan."
     ],
     "prerequis": [
-      "Calcul vectoriel dans le plan et dans l'espace",
-      "Produit scalaire dans l'espace",
-      "Barycentre de points pondérés dans le plan"
+      "Calcul vectoriel et repérage dans l’espace (Seconde / Première S).",
+      "Produit scalaire dans l’espace : orthogonalité et norme $\\|\\vec{u}\\| = \\sqrt{x^2 + y^2 + z^2}$.",
+      "Résolution de systèmes linéaires à 2 ou 3 inconnues."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $\\vec{u}(1 ; -2 ; 3)$ et $\\vec{v}(2 ; 1 ; 0)$, que vaut le produit scalaire $\\vec{u} \\cdot \\vec{v}$ ?",
+        "options": [
+          "$0$",
+          "$4$",
+          "$-1$",
+          "$3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\vec{u} \\cdot \\vec{v} = 1(2) + (-2)(1) + 3(0) = 2 - 2 + 0 = 0$ : les vecteurs sont orthogonaux."
+      },
+      {
+        "question": "Quel est un vecteur normal au plan $(\\mathcal{P}) : 2x - y + 4z - 7 = 0$ ?",
+        "options": [
+          "$\\vec{n}(2 ; 1 ; 4)$",
+          "$\\vec{n}(2 ; -1 ; 4)$",
+          "$\\vec{n}(2 ; -1 ; -7)$",
+          "$\\vec{n}(-1 ; 4 ; -7)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les coordonnées d’un vecteur normal à $ax + by + cz + d = 0$ sont $(a ; b ; c) = (2 ; -1 ; 4)$."
+      },
+      {
+        "question": "Pour que le barycentre de $\\{(A, \\alpha), (B, \\beta), (C, \\gamma)\\}$ existe, quelle condition est nécessaire et suffisante ?",
+        "options": [
+          "$\\alpha, \\beta, \\gamma > 0$",
+          "$\\alpha + \\beta + \\gamma \\neq 0$",
+          "$\\alpha + \\beta + \\gamma = 1$",
+          "$A, B, C$ alignés"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le barycentre existe et est unique si et seulement si la somme des coefficients est non nulle."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Le barycentre dans l'espace affine",
-        "explication_complete": [
-          "Le concept de barycentre se généralise naturellement de l'espace plan à l'espace tridimensionnel muni d'un repère orthonormé. Soit un ensemble de $n$ points pondérés $(A_i, \\alpha_i)_{1 \\le i \\le n}$ tels que la somme des masses $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Le barycentre $G$ de ces points est l'unique point défini par la relation vectorielle fondamentale.",
-          "Cette notion permet de simplifier l'étude de systèmes de points matériels et de résoudre des problèmes d'alignement et de concourance dans l'espace, très fréquents dans les épreuves du baccalauréat scientifique."
+        "titre": "1. Calculs barycentriques dans l’espace",
+        "introduction": [
+          "Toutes les propriétés du barycentre étudiées dans le plan se généralisent à l’identique dans l’espace affine : le barycentre est un outil précieux pour prouver que des points sont alignés, coplanaires ou que des droites sont concourantes."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition vectorielle du barycentre",
-            "contenu": "Soient $A_1, A_2, \\dots, A_n$ des points de l'espace et $\\alpha_1, \\alpha_2, \\dots, \\alpha_n$ des réels tels que $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Il existe un unique point $G$ de l'espace tel que : $$\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$$"
+            "numero": "1.1",
+            "titre": "Définition, coordonnées et associativité",
+            "contenu": [
+              "Soient $(A_i, \\alpha_i)_{1 \\le i \\le n}$ des points pondérés tels que $S = \\sum_{i=1}^n \\alpha_i \\neq 0$. Le barycentre $G$ est l’unique point de l’espace tel que $\\sum_{i=1}^n \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$.",
+              "Pour tout point $M$ de l’espace : $\\sum_{i=1}^n \\alpha_i \\overrightarrow{MA_i} = \\left(\\sum_{i=1}^n \\alpha_i\\right)\\overrightarrow{MG}$ (formule de réduction). En particulier, si $\\sum \\alpha_i = 0$, le vecteur $\\sum \\alpha_i \\overrightarrow{MA_i}$ est INDÉPENDANT de $M$.",
+              "Associativité : on ne change pas le barycentre en remplaçant un sous-ensemble de points de somme partielle non nulle par leur barycentre partiel affecté de cette somme."
+            ],
+            "formules": [
+              "\\sum_{i=1}^n \\alpha_i \\overrightarrow{MA_i} = \\left(\\sum_{i=1}^n \\alpha_i\\right) \\overrightarrow{MG}, \\qquad x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i} \\text{ (idem } y_G, z_G\\text{)}"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Coordonnées du barycentre",
-            "contenu": "Dans un repère $(O, \\vec{i}, \\vec{j}, \\vec{k})$, les coordonnées $(x_G, y_G, z_G)$ du barycentre $G$ des points $(A_i(x_i, y_i, z_i), \\alpha_i)$ se calculent par les formules explicites : $$x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}, \\quad y_G = \\frac{\\sum \\alpha_i y_i}{\\sum \\alpha_i}, \\quad z_G = \\frac{\\sum \\alpha_i z_i}{\\sum \\alpha_i}$$"
+            "numero": "1.2",
+            "titre": "Fonction scalaire de Leibniz et surfaces de niveau",
+            "contenu": [
+              "Pour étudier l’ensemble des points $M$ de l’espace tels que $\\sum \\alpha_i MA_i^2 = k$ (avec $S = \\sum \\alpha_i \\neq 0$), on introduit le barycentre $G$ : $\\sum \\alpha_i MA_i^2 = S \\cdot MG^2 + \\sum \\alpha_i GA_i^2$.",
+              "On obtient ainsi $MG^2 = \\frac{k - \\sum \\alpha_i GA_i^2}{S}$ : selon le signe du second membre, l’ensemble est vide ($< 0$), réduit au point $G$ ($= 0$), ou une SPHÈRE de centre $G$ ($> 0$)."
+            ],
+            "formules": [
+              "\\sum_{i=1}^n \\alpha_i MA_i^2 = \\left(\\sum_{i=1}^n \\alpha_i\\right) MG^2 + \\sum_{i=1}^n \\alpha_i GA_i^2"
+            ]
           }
-        ],
-        "formules": [
-          "\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}",
-          "x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}"
         ]
       },
       {
-        "titre": "2. Produit vectoriel dans l'espace orienté",
-        "explication_complete": [
-          "Le produit vectoriel est une opération spécifique à l'espace affine de dimension 3 orienté par un repère orthonormal direct. Contrairement au produit scalaire qui renvoie un nombre réel, le produit vectoriel de deux vecteurs renvoie un vecteur.",
-          "Cet outil est d'une puissance remarquable pour déterminer des vecteurs normaux à des plans, calculer des aires de triangles ou des volumes de tétraèdres, éléments incontournables des sujets de mathématiques en série S1."
+        "titre": "2. Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ dans l’espace orienté",
+        "introduction": [
+          "Contrairement au produit scalaire qui renvoie un nombre réel, le produit vectoriel de deux vecteurs de l’espace renvoie un VECTEUR orthogonal aux deux premiers. C’est l’outil roi pour obtenir un vecteur normal à un plan, calculer une aire ou un volume."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition et propriétés du produit vectoriel",
-            "contenu": "Soient $\\vec{u}$ et $\\vec{v}$ deux vecteurs de l'espace. Leur produit vectoriel, noté $\\vec{u} \\wedge \\v$, est le vecteur défini ainsi : 1. Si $\\vec{u}$ et $\\vec{v}$ sont colinéaires, $\\vec{u} \\wedge \\vec{v} = \\vec{0}$. 2. Sinon, il est orthogonal à $\\vec{u}$ et $\\vec{v}$, sa norme est $\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$, et le trièdre $(\\vec{u}, \\vec{v}, \\vec{u} \\wedge \\vec{v})$ est direct."
+            "numero": "2.1",
+            "titre": "Définition géométrique, propriétés et expression analytique",
+            "contenu": [
+              "Dans l’espace orienté, le produit vectoriel $\\vec{u} \\wedge \\vec{v}$ est nul si $\\vec{u}$ et $\\vec{v}$ sont colinéaires. Sinon, c’est l’unique vecteur orthogonal à $\\vec{u}$ et à $\\vec{v}$, tel que $(\\vec{u}, \\vec{v}, \\vec{u} \\wedge \\vec{v})$ soit une base directe, de norme $\\|\\vec{u} \\wedge \\vec{v}\\| = \\|\\vec{u}\\|\\,\\|\\vec{v}\\|\\,|\\sin(\\vec{u}, \\vec{v})|$.",
+              "Propriétés : antisymétrie $\\vec{v} \\wedge \\vec{u} = -(\\vec{u} \\wedge \\vec{v})$ ; bilinéarité ; $\\vec{u} \\wedge \\vec{v} = \\vec{0} \\iff \\vec{u}$ et $\\vec{v}$ sont colinéaires.",
+              "Dans une base orthonormée directe $(\\vec{i}, \\vec{j}, \\vec{k})$, si $\\vec{u}(x ; y ; z)$ et $\\vec{v}(x' ; y' ; z')$, les coordonnées de $\\vec{u} \\wedge \\vec{v}$ sont $(yz' - zy' ;\\; zx' - xz' ;\\; xy' - yx')$."
+            ],
+            "formules": [
+              "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} yz' - zy' \\\\ zx' - xz' \\\\ xy' - yx' \\end{pmatrix}, \\qquad \\vec{v} \\wedge \\vec{u} = -(\\vec{u} \\wedge \\vec{v})"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul en coordonnées",
-            "contenu": "Dans un RON direct, si $\\vec{u} = \\begin{pmatrix} x_1 \\\\ y_1 \\\\ z_1 \\end{pmatrix}$ et $\\vec{v} = \\begin{pmatrix} x_2 \\\\ y_2 \\\\ z_2 \\end{pmatrix}$, alors : $$\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}$$"
+            "numero": "2.2",
+            "titre": "Aires, produit mixte et volume d’un tétraèdre",
+            "contenu": [
+              "L’aire du parallélogramme construit sur $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ est $\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$, donc l’aire du triangle $ABC$ est $\\mathcal{A}(ABC) = \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$.",
+              "Le volume du tétraèdre $ABCD$ est donné par le produit mixte : $\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$. En particulier, $A, B, C, D$ sont coplanaires si et seulement si $(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$."
+            ],
+            "formules": [
+              "\\mathcal{A}(ABC) = \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|, \\qquad \\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|"
+            ],
+            "exemple_resolu": {
+              "titre": "Vecteur normal, aire d’un triangle et volume d’un tétraèdre",
+              "enonce": "Soient $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ et $D(1;1;1)$. Calculer $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$, l’aire de $ABC$ et le volume du tétraèdre $ABCD$.",
+              "etapes": [
+                "$\\overrightarrow{AB}(-1 ; 2 ; 0)$ et $\\overrightarrow{AC}(-1 ; 0 ; 3)$.",
+                "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (2(3) - 0 ;\\; 0 - (-1)(3) ;\\; (-1)(0) - 2(-1)) = (6 ; 3 ; 2)$.",
+                "Norme : $\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\| = \\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$, donc $\\mathcal{A}(ABC) = \\frac{7}{2} = 3,5\\text{ u.a.}$",
+                "$\\overrightarrow{AD}(0 ; 1 ; 1)$, donc $(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 6(0) + 3(1) + 2(1) = 5$, d’où $\\mathcal{V}(ABCD) = \\frac{5}{6}\\text{ u.v.}$"
+              ],
+              "verification": "Vérifions l’orthogonalité : $(6;3;2) \\cdot (-1;2;0) = -6 + 6 = 0$ et $(6;3;2) \\cdot (-1;0;3) = -6 + 6 = 0$."
+            }
           }
-        ],
-        "formules": [
-          "\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)",
-          "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}"
         ]
       },
       {
-        "titre": "3. Droites et plans dans l'espace",
-        "explication_complete": [
-          "L'analytique de l'espace repose sur l'utilisation de représentations paramétriques pour les droites et d'équations cartésiennes pour les plans. Un plan est entièrement caractérisé par un point et un vecteur normal, ou par un point et deux vecteurs directeurs non colinéaires.",
-          "L'étude des positions relatives (intersection d'une droite et d'un plan, de deux plans) se ramène à la résolution de systèmes linéaires d'équations à trois variables."
+        "titre": "3. Droites, plans et positions relatives dans l’espace",
+        "introduction": [
+          "Dans l’espace, une droite n’a PAS une seule équation cartésienne (une équation $ax + by + cz + d = 0$ définit un PLAN !). Une droite se décrit par une représentation paramétrique ou comme intersection de deux plans sécants."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Équation cartésienne d'un plan",
-            "contenu": "Soit $P$ un plan passant par $A(x_0, y_0, z_0)$ et de vecteur normal $\\vec{n} = \\begin{pmatrix} a \\\\ b \\\\ c \\end{pmatrix}$. Un point $M(x, y, z)$ appartient à $P$ si et seulement si : $$a(x - x_0) + b(y - y_0) + c(z - z_0) = 0$$ Soit sous forme générale : $ax + by + cz + d = 0$ avec $(a, b, c) \\neq (0, 0, 0)$."
+            "numero": "3.1",
+            "titre": "Représentation paramétrique d’une droite et équation cartésienne d’un plan",
+            "contenu": [
+              "La droite $(\\mathcal{D})$ passant par $A(x_A ; y_A ; z_A)$ de vecteur directeur $\\vec{u}(\\alpha ; \\beta ; \\gamma)$ admet la représentation paramétrique : $x = x_A + \\alpha t$, $y = y_A + \\beta t$, $z = z_A + \\gamma t$ ($t \\in \\mathbb{R}$).",
+              "Le plan $(\\mathcal{P})$ passant par $A$ de vecteur normal $\\vec{n}(a ; b ; c) \\neq \\vec{0}$ admet l’équation cartésienne $ax + by + cz + d = 0$, où $d = -(ax_A + by_A + cz_A)$."
+            ],
+            "formules": [
+              "(\\mathcal{D}) : \\begin{cases} x = x_A + \\alpha t \\\\ y = y_A + \\beta t \\\\ z = z_A + \\gamma t \\end{cases} (t \\in \\mathbb{R}), \\qquad (\\mathcal{P}) : ax + by + cz + d = 0"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Distinction droite et plan",
-            "contenu": "Ne pas confondre la représentation paramétrique d'une droite (qui comporte un paramètre réel $t$) et l'équation cartésienne d'un plan (qui lie les coordonnées $x, y, z$ par une relation linéaire unique)."
+            "numero": "3.2",
+            "titre": "Positions relatives droite/plan et plan/plan",
+            "contenu": [
+              "Soit $(\\mathcal{D})$ de vecteur directeur $\\vec{u}$ et $(\\mathcal{P})$ de vecteur normal $\\vec{n}$ :",
+              "- $(\\mathcal{D}) \\parallel (\\mathcal{P}) \\iff \\vec{u} \\cdot \\vec{n} = 0$ ; si $\\vec{u} \\cdot \\vec{n} \\neq 0$, la droite perce le plan en un unique point (trouvé en injectant $x(t), y(t), z(t)$ dans l’équation du plan).",
+              "- $(\\mathcal{D}) \\perp (\\mathcal{P}) \\iff \\vec{u}$ et $\\vec{n}$ sont colinéaires.",
+              "- Deux plans $(\\mathcal{P}_1)$ et $(\\mathcal{P}_2)$ de vecteurs normaux $\\vec{n}_1, \\vec{n}_2$ sont parallèles $\\iff \\vec{n}_1 \\wedge \\vec{n}_2 = \\vec{0}$, et perpendiculaires $\\iff \\vec{n}_1 \\cdot \\vec{n}_2 = 0$."
+            ]
           }
+        ]
+      },
+      {
+        "titre": "4. Distances dans l’espace et sphères",
+        "introduction": [
+          "Les formules de distances à un plan et à une droite permettent d’étudier l’intersection d’une sphère et d’un plan ou de calculer la hauteur d’un tétraèdre."
         ],
-        "formules": [
-          "ax + by + cz + d = 0",
-          "\\begin{cases} x = x_0 + \\alpha t \\\\ y = y_0 + \\beta t \\\\ z = z_0 + \\gamma t \\end{cases}, t \\in \\mathbb{R}"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Distance d’un point à un plan et à une droite",
+            "contenu": [
+              "La distance d’un point $M_0(x_0 ; y_0 ; z_0)$ au plan $(\\mathcal{P}) : ax + by + cz + d = 0$ est $d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$.",
+              "La distance d’un point $M_0$ à la droite $(\\mathcal{D})$ passant par $A$ de vecteur directeur $\\vec{u} \\neq \\vec{0}$ est $d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}$."
+            ],
+            "formules": [
+              "d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}, \\qquad d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la formule $d(M_0, \\mathcal{P})$",
+              "etapes": [
+                "Soit $H$ le projeté orthogonal de $M_0$ sur $(\\mathcal{P})$ : $\\overrightarrow{HM_0}$ est colinéaire à $\\vec{n}(a;b;c)$, donc $|\\overrightarrow{HM_0} \\cdot \\vec{n}| = HM_0 \\cdot \\|\\vec{n}\\| = d(M_0, \\mathcal{P}) \\sqrt{a^2 + b^2 + c^2}$.",
+                "Or $\\overrightarrow{HM_0} \\cdot \\vec{n} = a(x_0 - x_H) + b(y_0 - y_H) + c(z_0 - z_H) = (ax_0 + by_0 + cz_0) - (ax_H + by_H + cz_H)$.",
+                "Comme $H \\in (\\mathcal{P})$, $ax_H + by_H + cz_H = -d$, donc $|\\overrightarrow{HM_0} \\cdot \\vec{n}| = |ax_0 + by_0 + cz_0 + d|$."
+              ],
+              "conclusion": "En divisant par $\\|\\vec{n}\\| = \\sqrt{a^2 + b^2 + c^2}$, on obtient $d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Sphère et intersection sphère-plan",
+            "contenu": [
+              "La sphère $(\\mathcal{S})$ de centre $\\Omega(x_\\Omega ; y_\\Omega ; z_\\Omega)$ et de rayon $R > 0$ a pour équation $(x - x_\\Omega)^2 + (y - y_\\Omega)^2 + (z - z_\\Omega)^2 = R^2$.",
+              "Pour étudier $(\\mathcal{S}) \\cap (\\mathcal{P})$, on calcule $h = d(\\Omega, \\mathcal{P})$ : si $h > R$, intersection vide ; si $h = R$, le plan est tangent en $H$ ; si $h < R$, l’intersection est le cercle de centre $H$ (projeté orthogonal de $\\Omega$ sur $\\mathcal{P}$) et de rayon $r = \\sqrt{R^2 - h^2}$."
+            ],
+            "exemple_resolu": {
+              "titre": "Intersection d’une sphère et d’un plan (type BAC S1)",
+              "enonce": "Soit $(\\mathcal{S}) : (x - 1)^2 + (y + 2)^2 + (z - 1)^2 = 25$ et $(\\mathcal{P}) : 2x - y + 2z - 15 = 0$. Préciser la nature de $(\\mathcal{S}) \\cap (\\mathcal{P})$.",
+              "etapes": [
+                "Centre $\\Omega(1 ; -2 ; 1)$ et rayon $R = 5$.",
+                "Distance : $h = d(\\Omega, \\mathcal{P}) = \\frac{|2(1) - (-2) + 2(1) - 15|}{\\sqrt{4 + 1 + 4}} = \\frac{|2 + 2 + 2 - 15|}{3} = \\frac{9}{3} = 3$.",
+                "Comme $h = 3 < R = 5$, l’intersection est un cercle de rayon $r = \\sqrt{5^2 - 3^2} = 4$."
+              ],
+              "verification": "Le centre $H$ du cercle est l’intersection de $(\\mathcal{P})$ avec la droite $(\\Omega + t\\vec{n})$ : $2(1 + 2t) - (-2 - t) + 2(1 + 2t) - 15 = 0 \\implies 9t = 9 \\implies t = 1$, donc $H(3 ; -3 ; 3)$."
+            }
+          }
         ]
       }
     ],
@@ -56371,266 +57194,502 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de barycentre à Dakar",
-        "enonce": "Dans un repère orthonormal $(O, \\vec{i}, \\vec{j}, \\vec{k})$ représentant un chantier de construction naval à Dakar, on considère trois points représentants des ancres : $A(1, 2, -1)$, $B(0, 3, 2)$ et $C(2, -1, 1)$. Déterminer les coordonnées du barycentre $G$ du système {(A, 2), (B, -1), (C, 3)}.",
+        "titre": "Produit vectoriel et équation cartésienne d’un plan $(ABC)$",
+        "enonce": "Soient $A(1 ; 2 ; 0)$, $B(2 ; 0 ; 1)$ et $C(0 ; 1 ; 2)$.\n1) Calculer $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$ et vérifier que $A, B, C$ ne sont pas alignés.\n2) Déterminer une équation cartésienne du plan $(ABC)$.",
         "corrige_etapes": [
-          "Calculer la somme des masses : $\\sum \\alpha_i = 2 + (-1) + 3 = 4$.",
-          "Appliquer la formule de l'abscisse : $x_G = \\frac{2(1) + (-1)(0) + 3(2)}{4} = \\frac{2 + 0 + 6}{4} = \\frac{8}{4} = 2$.",
-          "Appliquer la formule de l'ordonnée : $y_G = \\frac{2(2) + (-1)(3) + 3(-1)}{4} = \\frac{4 - 3 - 3}{4} = \\frac{-2}{4} = -0.5$.",
-          "Appliquer la formule de la cote : $z_G = \\frac{2(-1) + (-1)(2) + 3(1)}{4} = \\frac{-2 - 2 + 3}{4} = \\frac{-1}{4} = -0.25$.",
-          "Conclure : $G(2, -0.5, -0.25)$."
+          "1) $\\overrightarrow{AB}(1 ; -2 ; 1)$ et $\\overrightarrow{AC}(-1 ; -1 ; 2)$. $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (-4 - (-1) ;\\; -1 - 2 ;\\; -1 - 2) = (-3 ; -3 ; -3) = -3(1 ; 1 ; 1) \\neq \\vec{0}$, donc $A, B, C$ définissent un plan.",
+          "2) Vecteur normal $\\vec{n}(1 ; 1 ; 1)$ : $(ABC) : x + y + z + d = 0$. Comme $A(1;2;0) \\in (ABC)$, $1 + 2 + 0 + d = 0 \\implies d = -3$, soit $x + y + z - 3 = 0$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Produit vectoriel et aire d'un triangle",
-        "enonce": "Dans l'espace muni d'un RON, on donne les points $A(1, 0, 1)$, $B(2, 1, 0)$ et $C(0, 2, 3)$. Calculer le produit vectoriel $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$ et en déduire l'aire du triangle $ABC$.",
+        "titre": "Intersection d’une droite et d’un plan",
+        "enonce": "Déterminer les coordonnées du point d’intersection $I$ de la droite $(\\mathcal{D}) : \\begin{cases} x = 1 + 2t \\\\ y = -1 + t \\\\ z = 3 - t \\end{cases}$ et du plan $(\\mathcal{P}) : x + 2y - z + 4 = 0$.",
         "corrige_etapes": [
-          "Déterminer les coordonnées des vecteurs $\\overrightarrow{AB}(1, 1, -1)$ et $\\overrightarrow{AC}(-1, 2, 2)$.",
-          "Calculer le produit vectoriel : $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\begin{pmatrix} 1(2) - (-1)(2) \\\\ (-1)(-1) - 1(2) \\\\ 1(2) - 1(-1) \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 3 \\end{pmatrix}$.",
-          "Calculer la norme : $\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\sqrt{4^2 + (-1)^2 + 3^2} = \\sqrt{16 + 1 + 9} = \\sqrt{26}$.",
-          "Calculer l'aire du triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\frac{\\sqrt{26}}{2}$ unités d'aire."
+          "On injecte dans $(\\mathcal{P})$ : $(1 + 2t) + 2(-1 + t) - (3 - t) + 4 = 0 \\iff 5t + 0 = 0 \\iff t = 0$.",
+          "Donc $I(1 ; -1 ; 3)$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Volume d'un tétraèdre à Saint-Louis",
-        "enonce": "Soit un tétraèdre $OABC$ où $O$ est l'origine du repère, $A(3, 0, 0)$, $B(0, 4, 0)$ et $C(0, 0, 5)$ représentant des positions géodésiques au nord de Saint-Louis. Calculer le volume de ce tétraèdre.",
+        "type": "Application",
+        "titre": "Distance d’un point à une droite dans l’espace",
+        "enonce": "Calculer la distance du point $M(2 ; 1 ; 0)$ à la droite $(\\mathcal{D})$ passant par $A(1 ; 0 ; 1)$ de vecteur directeur $\\vec{u}(1 ; 2 ; 2)$.",
         "corrige_etapes": [
-          "Rappeler la formule du volume d'un tétraèdre via le produit mixte : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$.",
-          "Identifier les vecteurs : $\\overrightarrow{OA}(3, 0, 0)$, $\\overrightarrow{OB}(0, 4, 0)$, $\\overrightarrow{OC}(0, 0, 5)$.",
-          "Calculer le déterminant : $\\det = 3 \\times (4 \\times 5) = 60$.",
-          "Calculer le volume : $\\mathcal{V} = \\frac{1}{6} \\times 60 = 10$ unités de volume."
+          "$\\overrightarrow{AM}(1 ; 1 ; -1)$ et $\\vec{u}(1 ; 2 ; 2)$. $\\|\\vec{u}\\| = \\sqrt{1 + 4 + 4} = 3$.",
+          "$\\overrightarrow{AM} \\wedge \\vec{u} = (2 - (-2) ;\\; -1 - 2 ;\\; 2 - 1) = (4 ; -3 ; 1)$.",
+          "$d(M, \\mathcal{D}) = \\frac{\\sqrt{16 + 9 + 1}}{3} = \\frac{\\sqrt{26}}{3}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma en perspective cavalière représentant un tétraèdre orthogonal $OABC$ dans un repère tridimensionnel."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Intersection plan et droite au Sénégal",
-        "enonce": "Dans l'espace muni d'un repère orthonormal, on considère le plan $P$ d'équation $2x - y + z - 3 = 0$ et la droite $\\Delta$ définie par la représentation paramétrique : $\\begin{cases} x = 1 + t \\\\ y = 2 - t \\\\ z = 3 + 2t \\end{cases}$ ($t \\in \\mathbb{R}$). Déterminer les coordonnées du point d'intersection de $\\Delta$ et $P$.",
+        "type": "Approfondissement",
+        "titre": "Surface de niveau barycentrique dans l’espace",
+        "enonce": "Soit $ABCD$ un tétraèdre régulier d’arête $a$, et $G$ son isobarycentre. Déterminer l’ensemble des points $M$ de l’espace tels que $\\|\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD}\\| = 4a$.",
         "corrige_etapes": [
-          "Remplacer les expressions de $x$, $y$ et $z$ de la droite dans l'équation du plan $P$.",
-          "Calculer : $2(1 + t) - (2 - t) + (3 + 2t) - 3 = 0$.",
-          "Développer l'équation : $2 + 2t - 2 + t + 3 + 2t - 3 = 0$.",
-          "Simplifier : $5t = 0$, soit $t = 0$.",
-          "Reporter $t = 0$ dans la représentation paramétrique de $\\Delta$ pour obtenir le point d'intersection $I(1, 2, 3)$."
+          "Par réduction barycentrique : $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$.",
+          "L’équation devient $\\|4\\overrightarrow{MG}\\| = 4a \\iff MG = a$.",
+          "L’ensemble cherché est donc la sphère de centre $G$ et de rayon $a$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Tétraèdre, hauteur et volume (type BAC S1)",
+        "enonce": "Dans un repère orthonormé direct, on donne $A(1;0;0)$, $B(0;1;0)$, $C(0;0;1)$ et $D(2;2;2)$.\n1) Déterminer une équation du plan $(ABC)$ et l’aire du triangle $ABC$.\n2) Calculer la hauteur $h = d(D, (ABC))$ puis le volume du tétraèdre $ABCD$.",
+        "corrige_etapes": [
+          "1) $\\overrightarrow{AB}(-1;1;0)$, $\\overrightarrow{AC}(-1;0;1) \\implies \\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (1 ; 1 ; 1)$. Plan $(ABC) : x + y + z - 1 = 0$. Aire $\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{2}$.",
+          "2) $h = d(D, (ABC)) = \\frac{|2 + 2 + 2 - 1|}{\\sqrt{3}} = \\frac{5}{\\sqrt{3}}$.",
+          "Volume : $\\mathcal{V} = \\frac{1}{3} \\mathcal{A}(ABC) \\cdot h = \\frac{1}{3} \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\frac{5}{\\sqrt{3}} = \\frac{5}{6}$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Tétraèdre ABCD dans l'espace avec le plan (ABC) et la hauteur issue de D."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sphère définie par son équation développée et plan tangent (type BAC S1)",
+        "enonce": "Soit $(\\mathcal{S}) : x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$.\n1) Montrer que $(\\mathcal{S})$ est une sphère dont on précisera le centre $\\Omega$ et le rayon $R$.\n2) Montrer que le plan $(\\mathcal{P}) : 2x + 2y - z + 10 = 0$ est tangent à $(\\mathcal{S})$ et trouver le point de contact.",
+        "corrige_etapes": [
+          "1) Forme canonique : $(x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 4 + 1 + 9 - 5 = 9 = 3^2$. Sphère de centre $\\Omega(2 ; -1 ; 3)$ et rayon $R = 3$.",
+          "2) $d(\\Omega, \\mathcal{P}) = \\frac{|2(2) + 2(-1) - 3 + 10|}{\\sqrt{4 + 4 + 1}} = \\frac{|4 - 2 - 3 + 10|}{3} = \\frac{9}{3} = 3 = R$ : donc $(\\mathcal{P})$ est bien tangent à $(\\mathcal{S})$.",
+          "Point de contact $H = \\Omega + t\\vec{n}$ : $2(2 + 2t) + 2(-1 + 2t) - (3 - t) + 10 = 0 \\implies 9t + 9 = 0 \\implies t = -1$, d’où $H(0 ; -3 ; 4)$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le résultat du produit vectoriel de deux vecteurs colinéaires ?",
+        "question": "Que vaut $\\vec{u} \\wedge \\vec{u}$ pour tout vecteur $\\vec{u}$ de l’espace ?",
         "options": [
-          "Le vecteur nul",
-          "Un vecteur unitaire",
-          "Un réel égal à 1",
-          "Impossible à déterminer"
-        ],
-        "correctIndex": 0,
-        "explanation": "Le produit vectoriel de deux vecteurs colinéaires est toujours le vecteur nul en raison du sinus de l'angle nul."
-      },
-      {
-        "question": "Soit un plan d'équation $3x - 4y + 5z - 12 = 0$. Quel est un vecteur normal à ce plan ?",
-        "options": [
-          "\\begin{pmatrix} 3 \\\\ -4 \\\\ 5 \\end{pmatrix}",
-          "\\begin{pmatrix} -3 \\\\ 4 \\\\ -5 \\end{pmatrix}",
-          "\\begin{pmatrix} 3 \\\\ 4 \\\\ 5 \\end{pmatrix}",
-          "\\begin{pmatrix} 12 \\\\ 0 \\\\ 0 \\end{pmatrix}"
-        ],
-        "correctIndex": 0,
-        "explanation": "Les coefficients de $x$, $y$ et $z$ dans l'équation cartésienne d'un plan constituent directement les coordonnées d'un vecteur normal."
-      },
-      {
-        "question": "Quelle est la condition d'existence du barycentre de $n$ points pondérés $(A_i, \\alpha_i)$ ?",
-        "options": [
-          "La somme des masses doit être nulle",
-          "La somme des masses doit être non nulle",
-          "Tous les points doivent être alignés",
-          "Le repère doit être orthonormé direct"
+          "$\\|\\vec{u}\\|^2$",
+          "$\\vec{0}$",
+          "$2\\vec{u}$",
+          "$1$"
         ],
         "correctIndex": 1,
-        "explanation": "Le barycentre n'existe et n'est unique que si la somme des coefficients pondérateurs est différente de zéro."
+        "explanation": "Deux vecteurs colinéaires ont toujours un produit vectoriel nul : $\\vec{u} \\wedge \\vec{u} = \\vec{0}$."
       },
       {
-        "question": "Comment calcule-t-on l'aire d'un triangle $ABC$ à l'aide du produit vectoriel ?",
+        "question": "Dans une base orthonormée directe $(\\vec{i}, \\vec{j}, \\vec{k})$, que vaut $\\vec{j} \\wedge \\vec{i}$ ?",
         "options": [
-          "\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-          "\\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-          "\\frac{1}{3} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-          "2 \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert"
+          "$\\vec{k}$",
+          "$-\\vec{k}$",
+          "$\\vec{0}$",
+          "$\\vec{i}$"
         ],
         "correctIndex": 1,
-        "explanation": "L'aire d'un triangle $ABC$ est égale à la moitié de la norme du produit vectoriel de deux de ses vecteurs adjacents."
+        "explanation": "$\\vec{i} \\wedge \\vec{j} = \\vec{k}$, et par antisymétrie $\\vec{j} \\wedge \\vec{i} = -\\vec{k}$."
       },
       {
-        "question": "Quelle est la nature de l'ensemble des solutions d'une équation linéaire du type $ax + by + cz + d = 0$ dans l'espace ?",
+        "question": "Quelle formule donne l’aire du triangle $ABC$ ?",
+        "options": [
+          "$\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+          "$\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+          "$\\frac{1}{6}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+          "$|\\overrightarrow{AB} \\cdot \\overrightarrow{AC}|$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La norme du produit vectoriel est l’aire du parallélogramme, donc celle du triangle est sa moitié."
+      },
+      {
+        "question": "Quelle est la distance de l’origine $O(0;0;0)$ au plan $x + 2y - 2z + 6 = 0$ ?",
+        "options": [
+          "$6$",
+          "$2$",
+          "$3$",
+          "$\\frac{6}{5}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$d(O, \\mathcal{P}) = \\frac{|6|}{\\sqrt{1 + 4 + 4}} = \\frac{6}{3} = 2$."
+      },
+      {
+        "question": "Que vaut le volume du tétraèdre $ABCD$ ?",
+        "options": [
+          "$\\frac{1}{2}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+          "$\\frac{1}{3}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+          "$\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+          "$|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\mathcal{V} = \\frac{1}{3} \\times \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\| \\times h = \\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$."
+      },
+      {
+        "question": "Une droite $(\\mathcal{D})$ de vecteur directeur $\\vec{u}$ est parallèle au plan $(\\mathcal{P})$ de vecteur normal $\\vec{n}$ si et seulement si :",
+        "options": [
+          "$\\vec{u} \\wedge \\vec{n} = \\vec{0}$",
+          "$\\vec{u} \\cdot \\vec{n} = 0$",
+          "$\\vec{u} = \\vec{n}$",
+          "$\\|\\vec{u}\\| = \\|\\vec{n}\\|$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La droite est parallèle au plan lorsque son vecteur directeur est orthogonal au vecteur normal : $\\vec{u} \\cdot \\vec{n} = 0$."
+      },
+      {
+        "question": "Si la distance $h$ du centre d’une sphère de rayon $R = 5$ à un plan vaut $h = 4$, l’intersection est :",
+        "options": [
+          "Vide",
+          "Un point",
+          "Un cercle de rayon $3$",
+          "Un cercle de rayon $1$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$r = \\sqrt{R^2 - h^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$."
+      },
+      {
+        "question": "Si $\\alpha + \\beta + \\gamma = 0$, alors le vecteur $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB} + \\gamma\\overrightarrow{MC}$ est :",
+        "options": [
+          "Toujours nul",
+          "Indépendant du point $M$",
+          "Égal à $\\overrightarrow{MG}$",
+          "Orthogonal à $(ABC)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lorsque la somme des coefficients est nulle, la combinaison vectorielle est constante (indépendante de $M$)."
+      },
+      {
+        "question": "Dans l’espace, l’équation $2x + 3y - z = 5$ représente :",
         "options": [
           "Une droite",
           "Un plan",
-          "Un point",
-          "Une sphère"
+          "Une sphère",
+          "Un point"
         ],
         "correctIndex": 1,
-        "explanation": "Dans un espace tridimensionnel, une équation cartésienne du premier degré à trois variables représente un plan."
+        "explanation": "Une équation linéaire unique $ax + by + cz + d = 0$ définit toujours un PLAN dans l’espace."
       },
       {
-        "question": "Si $\\vec{u}$ et $\\vec{v}$ sont orthogonaux, que vaut leur produit vectoriel en norme ?",
+        "question": "Si $\\vec{n}_1(1;2;-1)$ et $\\vec{n}_2(2;-1;0)$ sont les vecteurs normaux de deux plans, ces deux plans sont :",
         "options": [
-          "0",
-          "Le produit de leurs normes",
-          "1",
-          "La somme de leurs normes"
+          "Parallèles",
+          "Perpendiculaires",
+          "Confondus",
+          "Disjoints"
         ],
         "correctIndex": 1,
-        "explanation": "Si les vecteurs sont orthogonaux, $\\sin(\\pi/2) = 1$, donc la norme du produit vectoriel est simplement le produit de leurs normes."
+        "explanation": "$\\vec{n}_1 \\cdot \\vec{n}_2 = 2 - 2 + 0 = 0$ : les deux plans sont perpendiculaires."
+      },
+      {
+        "question": "Quel est le rayon de la sphère $(x - 1)^2 + y^2 + (z + 2)^2 = 16$ ?",
+        "options": [
+          "$16$",
+          "$4$",
+          "$2$",
+          "$8$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$R^2 = 16 \\implies R = 4$."
+      },
+      {
+        "question": "Quelle condition prouve que $4$ points $A, B, C, D$ sont coplanaires ?",
+        "options": [
+          "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = 0$",
+          "$(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$",
+          "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\vec{0}$",
+          "$AB = CD$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le volume du tétraèdre $ABCD$ est nul si et seulement si le produit mixte est nul."
       }
     ],
     "fiche_memo": [
-      "Barycentre $G$ de $(A_i, \\alpha_i)$ : $\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$ avec $\\sum \\alpha_i \\neq 0$.",
-      "Coordonnées du barycentre : $x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}$ (et idem pour $y$ et $z$).",
-      "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ : orthogonal à $\\vec{u}$ et $\\vec{v}$, norme $\\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$.",
-      "Équation cartésienne d'un plan : $ax + by + cz + d = 0$ avec $\\vec{n}(a, b, c)$ normal au plan.",
-      "Représentation paramétrique d'une droite : $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$.",
-      "Aire d'un triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert$.",
-      "Volume d'un tétraèdre $OABC$ : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$."
+      "Barycentre : $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i)\\overrightarrow{MG}$ ; si $\\sum \\alpha_i = 0$, vecteur indépendant de $M$.",
+      "Produit vectoriel : $\\vec{u} \\wedge \\vec{v} = (yz'-zy' ;\\; zx'-xz' ;\\; xy'-yx')$, antisymétrique, orthogonal à $\\vec{u}$ et $\\vec{v}$.",
+      "Aire triangle $ABC$ : $\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$ ; Volume tétraèdre $ABCD$ : $\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$.",
+      "Plan : $ax + by + cz + d = 0$ (normal $\\vec{n}(a;b;c)$). Droite : représentation paramétrique $M = A + t\\vec{u}$.",
+      "Distances : $d(M_0, \\mathcal{P}) = \\frac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}$ ; $d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}$.",
+      "Sphère $\\cap$ Plan : si $h = d(\\Omega, \\mathcal{P}) < R$, cercle de rayon $r = \\sqrt{R^2 - h^2}$."
     ],
     "lexique": [
       {
-        "terme": "Barycentre",
-        "definition": "Point d'équilibre d'un système de points pondérés dans un espace affine."
+        "terme": "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$",
+        "definition": "Vecteur orthogonal à $\\vec{u}$ et $\\vec{v}$, de norme $\\|\\vec{u}\\|\\|\\vec{v}\\|\\,|\\sin(\\vec{u},\\vec{v})|$."
       },
       {
-        "terme": "Produit vectoriel",
-        "definition": "Opération binaire vectorielle produisant un vecteur orthogonal aux deux opérandes dans un espace orienté à trois dimensions."
+        "terme": "Produit mixte",
+        "definition": "Nombre réel $(\\vec{u} \\wedge \\vec{v}) \\cdot \\vec{w}$, égal au volume algébrique du parallélépipède (et $6\\times$ celui du tétraèdre)."
       },
       {
-        "terme": "Vecteur normal",
-        "definition": "Vecteur orthogonal à toutes les directions contenues dans un plan."
+        "terme": "Vecteur normal à un plan",
+        "definition": "Tout vecteur non nul orthogonal à tous les vecteurs directeurs du plan."
       },
       {
         "terme": "Représentation paramétrique",
-        "definition": "Système d'équations exprimant les coordonnées d'un point d'une courbe ou d'une surface en fonction d'un ou plusieurs paramètres réels."
+        "definition": "Système exprimant $(x, y, z)$ d’un point d’une droite en fonction d’un paramètre réel $t$."
       },
       {
-        "terme": "Espace affine",
-        "definition": "Ensemble de points muni d'une structure vectorielle permettant de formaliser les notions de géométrie classique."
+        "terme": "Associativité du barycentre",
+        "definition": "Propriété permettant de remplacer une partie des points par leur barycentre partiel."
       },
       {
-        "terme": "Tétraèdre",
-        "definition": "Polyèdre à quatre faces, constituant la pyramide à base triangulaire."
+        "terme": "Formule de Leibniz",
+        "definition": "Identité $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i)MG^2 + \\sum \\alpha_i GA_i^2$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Produit vectoriel",
+        "front": "Comment obtenir un vecteur normal au plan $(ABC)$ ?",
+        "back": "En calculant le produit vectoriel $\\vec{n} = \\overrightarrow{AB} \\wedge \\overrightarrow{AC}$."
+      },
+      {
+        "tag": "Volume",
+        "front": "Quelle formule donne le volume d’un tétraèdre $ABCD$ ?",
+        "back": "$\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$."
+      },
+      {
+        "tag": "Distance",
+        "front": "Quelle est la distance de $M_0(x_0;y_0;z_0)$ au plan $ax + by + cz + d = 0$ ?",
+        "back": "$d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$."
+      },
+      {
+        "tag": "Droite/Plan",
+        "front": "À quelle condition la droite $(\\vec{u})$ est-elle parallèle au plan $(\\vec{n})$ ?",
+        "back": "$\\vec{u} \\cdot \\vec{n} = 0$ (orthogonalité du directeur et du normal !)."
+      },
+      {
+        "tag": "Sphère",
+        "front": "Si $d(\\Omega, \\mathcal{P}) = h < R$, quel est le rayon du cercle d’intersection ?",
+        "back": "$r = \\sqrt{R^2 - h^2}$."
+      },
+      {
+        "tag": "Barycentre",
+        "front": "À quoi se réduit $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}$ si $\\alpha + \\beta \\neq 0$ ?",
+        "back": "À $(\\alpha + \\beta)\\overrightarrow{MG}$ où $G$ est le barycentre de $(A, \\alpha)$ et $(B, \\beta)$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Géométrie dans l'espace",
-    "resume_court": "Étude approfondie du calcul barycentrique, du produit vectoriel et de la géométrie analytique tridimensionnelle (droites et plans)."
+    }
   },
   {
     "id": "tle-maths-18-isometries-similitudes",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 18,
     "titre_chapitre": "Géométrie plane : isométries et similitudes",
+    "resume_court": "Classification complète des isométries planes (déplacements : translation, rotation ; antidéplacements : réflexion, symétrie glissée), décomposition d’une isométrie en réflexions, étude de la symétrie glissée, et synthèse géométrique et complexe des similitudes directes et indirectes.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Classer les isométries du plan (déplacements : translation, rotation ; antidéplacements : réflexion, symétrie glissée).",
-      "Décomposer une rotation en deux réflexions et réciproquement.",
-      "Reconnaître et caractériser une similitude directe ou indirecte à l'aide de l'écriture complexe."
+      "Classer toute isométrie du plan en déplacement ou antidéplacement et l’identifier par l’ensemble de ses points invariants.",
+      "Décomposer une translation ou une rotation en composée de deux réflexions, et réciproquement identifier la composée de deux réflexions.",
+      "Caractériser une symétrie glissée $f = s_\\Delta \\circ t_{\\vec{u}}$ (axe $\\Delta$ et vecteur $\\vec{u}$ à l’aide de $f \\circ f = t_{2\\vec{u}}$).",
+      "Déterminer les éléments caractéristiques et la décomposition canonique de toute similitude plane directe ou indirecte."
     ],
     "prerequis": [
-      "Nombres complexes et applications géométriques",
-      "Calcul vectoriel dans le plan",
-      "Barycentres"
+      "Écritures complexes des transformations planes (Chapitre 14).",
+      "Translations, rotations, homothéties et réflexions (Première S).",
+      "Produit scalaire et angles orientés dans le plan."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelles sont les deux grandes familles d’isométries du plan ?",
+        "options": [
+          "Translations et homothéties",
+          "Déplacements et antidéplacements",
+          "Rotations et projections",
+          "Similitudes et affinités"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les déplacements conservent les angles orientés ; les antidéplacements les changent en leurs opposés."
+      },
+      {
+        "question": "Si une isométrie plane fixe exactement un seul point $\\Omega$, quelle est sa nature ?",
+        "options": [
+          "Une translation",
+          "Une rotation de centre $\\Omega$ (angle $\\neq 0$)",
+          "Une réflexion",
+          "Une symétrie glissée"
+        ],
+        "correctIndex": 1,
+        "explanation": "La seule isométrie ayant exactement un unique point fixe est une rotation d’angle non nul."
+      },
+      {
+        "question": "Si $s_\\Delta$ est une réflexion d’axe $\\Delta$, que vaut $s_\\Delta \\circ s_\\Delta$ ?",
+        "options": [
+          "Une symétrie centrale",
+          "L’identité $\\operatorname{Id}$",
+          "Une translation",
+          "Une homothétie"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toute réflexion est involutive : $s_\\Delta \\circ s_\\Delta = \\operatorname{Id}$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Généralités et isométries du plan",
-        "explication_complete": [
-          "Une isométrie du plan affine euclidien est une application $f$ de $\\mathbb{P}$ dans $\\mathbb{P}$ qui conserve les distances. Si $M$ et $N$ sont deux points du plan et $M' = f(M)$ et $N' = f(N)$ leurs images respectives, alors $M'N' = MN$.",
-          "Toute isométrie du plan est une bijection. L'ensemble des isométries muni de la loi de composition des applications forme un groupe non commutatif, noté $\\text{Isom}(\\mathbb{P})$.",
-          "On distingue deux grandes catégories d'isométries selon qu'elles conservent ou non l'orientation du plan : les déplacements (ou isométries directes) qui ont pour déterminant $+1$ et les antidéplacements (ou isométries indirectes) qui ont pour déterminant $-1$.",
-          "Les déplacements du plan se réduisent à l'application identité, aux translations et aux rotations. Les antidéplacements se réduisent aux réflexions (ou symétries orthogonales) et aux symétries glissées."
+        "titre": "1. Isométries du plan : propriétés et classification complète",
+        "introduction": [
+          "Une isométrie du plan est une application $f$ du plan dans lui-même qui conserve les distances : pour tous points $M, N$, $M'N' = MN$. Toute isométrie est bijective, conserve le produit scalaire, les barycentres, le parallélisme, l’orthogonalité et les aires."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Conservation du produit scalaire",
-            "contenu": "Soit $f$ une application du plan dans lui-même. $f$ est une isométrie si et seulement si pour tous points $A, B, C$, on a $\\vec{AB} \\cdot \\vec{AC} = \\vec{f(A)f(B)} \\cdot \\vec{f(A)f(C)}$.",
-            "conclusion": "Les isométries conservent également les mesures d'angles orientés modulo $2\\pi$ (pour les déplacements) ou modulo $\\pi$ (pour les antidéplacements)."
+            "numero": "1.1",
+            "titre": "Déplacements et antidéplacements",
+            "contenu": [
+              "Les isométries se répartissent en deux classes disjointes :",
+              "- Les DÉPLACEMENTS (isométries directes, $z' = e^{i\\theta} z + b$) conservent les angles orientés.",
+              "- Les ANTIDÉPLACEMENTS (isométries indirectes, $z' = e^{i\\theta} \\bar{z} + b$) transforment tout angle orienté en son opposé.",
+              "Règle des signes par composition : déplacement $\\circ$ déplacement = déplacement ; antidéplacement $\\circ$ antidéplacement = déplacement ; déplacement $\\circ$ antidéplacement = antidéplacement."
+            ],
+            "formules": [
+              "\\text{Déplacement : } z' = e^{i\\theta} z + b, \\qquad \\text{Antidéplacement : } z' = e^{i\\theta} \\bar{z} + b"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Caractérisation vectorielle d'une translation",
-            "contenu": "La translation de vecteur $\\vec{u}$ est l'application $t_{\\vec{u}}$ qui à tout point $M$ associe le point $M'$ tel que $\\vec{MM'} = \\vec{u}$. C'est un déplacement sans point fixe dès que $\\vec{u} \\neq \\vec{0}$."
+            "numero": "1.2",
+            "titre": "Classification complète par l’ensemble des points invariants",
+            "contenu": [
+              "Théorème fondamental : toute isométrie du plan qui fixe $3$ points non alignés est l’identité $\\operatorname{Id}$. On en déduit la classification exhaustive des isométries du plan :"
+            ],
+            "tableau": {
+              "headers": [
+                "Ensemble des points invariants",
+                "Si c’est un Déplacement",
+                "Si c’est un Antidéplacement"
+              ],
+              "rows": [
+                [
+                  "Tout le plan",
+                  "Identité $\\operatorname{Id}$",
+                  "Impossible"
+                ],
+                [
+                  "Une droite $(\\Delta)$",
+                  "Impossible",
+                  "Réflexion $s_\\Delta$ d’axe $(\\Delta)$"
+                ],
+                [
+                  "Un unique point $\\Omega$",
+                  "Rotation $r(\\Omega, \\theta)$ ($\\theta \\not\\equiv 0 \\pmod{2\\pi}$)",
+                  "Impossible"
+                ],
+                [
+                  "Ensemble vide $\\varnothing$",
+                  "Translation $t_{\\vec{u}}$ ($\\vec{u} \\neq \\vec{0}$)",
+                  "Symétrie glissée $s_\\Delta \\circ t_{\\vec{u}}$ ($\\vec{u} \\parallel \\Delta, \\vec{u} \\neq \\vec{0}$)"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": [
-          "MM' = f(M)f(M')",
-          "\\vec{MM'} = \\vec{u}",
-          "z' = e^{i\\theta}(z - \\omega) + \\omega"
         ]
       },
       {
-        "titre": "2. Décomposition des isométries et réflexions",
-        "explication_complete": [
-          "Les réflexions jouent un rôle fondamental dans l'étude des isométries du plan. D'après le théorème de Cartan-Dieudonné, toute isométrie du plan est le produit d'au moins une et d'au au plus trois réflexions.",
-          "Un déplacement est le produit de deux réflexions. Plus précisément, si les axes de réflexion sont sécants en un point $\\Omega$, leur composée est une rotation de centre $\\Omega$ et d'angle double de l'angle des deux axes. Si les axes sont strictement parallèles, leur composée est une translation de vecteur orthogonal aux axes et de norme égale au double de la distance séparant les deux axes.",
-          "Réciproquement, toute rotation peut se décomposer en la composée de deux réflexions d'axes passant par le centre de la rotation, dont l'angle orienté vaut la moitié de l'angle de la rotation."
+        "titre": "2. Décomposition en réflexions (théorème de Cartan-Dieudonné)",
+        "introduction": [
+          "Les réflexions sont les « briques élémentaires » qui engendrent toutes les isométries du plan : toute isométrie est la composée d’au plus $3$ réflexions !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Décomposition d'une rotation",
-            "contenu": "Soit $R$ la rotation de centre $\\Omega$ et d'angle $\\alpha$. Soit $(D_1)$ une droite passant par $\\Omega$. Il existe une unique droite $(D_2)$ passant par $\\Omega$ telle que l'angle orienté des droites $((D_1), (D_2))$ soit égal à $\\frac{\\alpha}{2}$. On a alors $R = S_{D_2} \\circ S_{D_1}$.",
-            "conclusion": "La décomposition en réflexions permet de classifier aisément les isométries."
+            "numero": "2.1",
+            "titre": "Composée de deux réflexions $s_{\\Delta_2} \\circ s_{\\Delta_1}$",
+            "contenu": [
+              "- Cas 1 : $(\\Delta_1) \\parallel (\\Delta_2)$. Alors $s_{\\Delta_2} \\circ s_{\\Delta_1}$ est la TRANSLATION de vecteur $2\\overrightarrow{H_1 H_2}$, où $H_1 \\in \\Delta_1$ et $H_2$ est le projeté orthogonal de $H_1$ sur $\\Delta_2$ (attention à l’ordre : de $\\Delta_1$ vers $\\Delta_2$ !).",
+              "- Cas 2 : $(\\Delta_1)$ et $(\\Delta_2)$ sont sécantes en $O$. Alors $s_{\\Delta_2} \\circ s_{\\Delta_1}$ est la ROTATION de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$.",
+              "Réciproquement, toute translation et toute rotation se décomposent d’une infinité de façons en composée de deux réflexions (on choisit librement un des deux axes, l’autre est alors imposé)."
+            ],
+            "formules": [
+              "(\\Delta_1 \\parallel \\Delta_2) \\implies s_{\\Delta_2} \\circ s_{\\Delta_1} = t_{2\\overrightarrow{H_1 H_2}}",
+              "(\\Delta_1 \\cap \\Delta_2 = \\{O\\}) \\implies s_{\\Delta_2} \\circ s_{\\Delta_1} = r\\bigl(O ;\\; 2(\\Delta_1, \\Delta_2)\\bigr)"
+            ],
+            "demonstration": {
+              "titre": "Utilisation de la décomposition pour composer deux rotations $r_2 \\circ r_1$",
+              "etapes": [
+                "Soient $r_1 = r(A, \\theta_1)$ et $r_2 = r(B, \\theta_2)$ avec $A \\neq B$.",
+                "On choisit comme axe commun la droite $(AB)$ : on écrit $r_1 = s_{(AB)} \\circ s_{D_1}$ (avec $(D_1, AB) = \\frac{\\theta_1}{2}$) et $r_2 = s_{D_2} \\circ s_{(AB)}$ (avec $(AB, D_2) = \\frac{\\theta_2}{2}$).",
+                "Alors $r_2 \\circ r_1 = s_{D_2} \\circ (s_{(AB)} \\circ s_{(AB)}) \\circ s_{D_1} = s_{D_2} \\circ s_{D_1}$.",
+                "L’angle entre $D_1$ et $D_2$ vaut $\\frac{\\theta_1 + \\theta_2}{2}$ : si $\\theta_1 + \\theta_2 \\equiv 0 \\pmod{2\\pi}$, $D_1 \\parallel D_2$ (translation) ; sinon $D_1 \\cap D_2 = \\{\\Omega\\}$ et $r_2 \\circ r_1 = r(\\Omega, \\theta_1 + \\theta_2)$ !"
+              ],
+              "conclusion": "La méthode de l’axe commun $(AB)$ donne géométriquement le centre $\\Omega = D_1 \\cap D_2$ sans aucun calcul analytique."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Non-commutativité",
-            "contenu": "La composition des réflexions n'est pas commutative. L'ordre des transformations est primordial dans l'écriture des produits de symétries."
+            "numero": "2.2",
+            "titre": "Unicité d’une isométrie définie par deux segments isométriques",
+            "contenu": [
+              "Soient $A, B$ et $A', B'$ quatre points tels que $AB = A'B' > 0$. Alors il existe exactement DEUX isométries transformant $A$ en $A'$ et $B$ en $B'$ : un unique DÉPLACEMENT $f_1$ et un unique ANTIDÉPLACEMENT $f_2 = s_{(A'B')} \\circ f_1$."
+            ]
           }
-        ],
-        "formules": [
-          "R_{\\Omega, \\alpha} = S_{D_2} \\circ S_{D_1}",
-          "(\\widehat{D_1, D_2}) \\equiv \\frac{\\alpha}{2} [\\pi]"
         ]
       },
       {
-        "titre": "3. Similitudes directes et indirectes du plan",
-        "explication_complete": [
-          "Une similitude du plan est une transformation qui multiplie toutes les distances par un même réel strictement positif $k$, appelé rapport de la similitude.",
-          "Dans le plan complexe, rapportons le repère à un repère orthonormal direct. Une similitude directe est une application qui s'écrit sous la forme complexe $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Le rapport est $k = |a|$ et l'angle est $\\theta = \\arg(a)$.",
-          "Si $|a| = 1$, la similitude directe est une isométrie (translation si $a=1$, rotation si $a \\neq 1$). Si $a$ est réel strictement positif et différent de $1$, c'est une homothétie de rapport $a$.",
-          "Une similitude indirecte est une application dont l'écriture complexe est de la forme $z' = a \\bar{z} + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$. Elle renverse l'orientation du plan."
+        "titre": "3. Symétrie glissée : caractérisation et méthode complète",
+        "introduction": [
+          "La symétrie glissée est l’antidéplacement sans point fixe (le motif des traces de pas dans le sable !). Elle tombe très souvent au Baccalauréat S1."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Écriture complexe d'une similitude directe",
-            "contenu": "Soit $s$ une similitude directe de rapport $k > 0$, d'angle $\\theta$ et de point invariant $\\Omega$ d'affixe $\\omega$ (si $a \\neq 1$). Son expression complexe est $z' - \\omega = ae^{i\\theta}(z - \\omega)$.",
-            "conclusion": "Si $a = 1$, la similitude est une translation pure."
+            "numero": "3.1",
+            "titre": "Définition et propriété fondamentale $f \\circ f = t_{2\\vec{u}}$",
+            "contenu": [
+              "Une symétrie glissée d’axe $(\\Delta)$ et de vecteur $\\vec{u} \\neq \\vec{0}$ (avec $\\vec{u}$ directeur de $\\Delta$) est la composée commutative $f = s_\\Delta \\circ t_{\\vec{u}} = t_{\\vec{u}} \\circ s_\\Delta$.",
+              "Propriété clé : $f \\circ f = (s_\\Delta \\circ t_{\\vec{u}}) \\circ (t_{\\vec{u}} \\circ s_\\Delta) = t_{2\\vec{u}}$ (car $t_{\\vec{u}}$ et $s_\\Delta$ commutent et $s_\\Delta^2 = \\operatorname{Id}$).",
+              "De plus, pour tout point $M$ du plan, le milieu $I$ du segment $[M ; f(M)]$ appartient toujours à l’axe $(\\Delta)$ !"
+            ],
+            "formules": [
+              "f = s_\\Delta \\circ t_{\\vec{u}} = t_{\\vec{u}} \\circ s_\\Delta \\; (\\vec{u} \\parallel \\Delta) \\implies f \\circ f = t_{2\\vec{u}} \\quad \\text{et} \\quad \\forall M,\\; \\text{milieu}[M, f(M)] \\in (\\Delta)"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Reconnaissance d'une similitude indirecte",
-            "contenu": "Pour identifier la nature géométrique d'une application d'écriture complexe $z' = a \\bar{z} + b$ avec $|a| \\neq 1$, on cherche son unique point fixe (centre) et on montre qu'elle se décompose en la composée d'une réflexion et d'une homothétie de même centre.",
-            "enonce": "Résoudre $z = a \\bar{z} + b$ pour trouver le centre fixe $\\Omega$."
+            "numero": "3.2",
+            "titre": "Méthode pour déterminer l’axe $(\\Delta)$ et le vecteur $\\vec{u}$",
+            "contenu": [
+              "Pour caractériser une symétrie glissée $f$ (donnée par $z' = a\\bar{z} + b$ avec $|a| = 1$ et $a\\bar{b} + b \\neq 0$, ou par des points images), appliquez systématiquement les 3 étapes suivantes :"
+            ],
+            "methode": {
+              "titre": "Trouver $\\vec{u}$ et $(\\Delta)$ d’une symétrie glissée $f$",
+              "etapes": [
+                "Calculer $f \\circ f$ : on trouve une translation $t_{\\vec{w}}$ (en complexe, $z'' = z + (a\\bar{b} + b)$), ce qui donne immédiatement $\\vec{u} = \\frac{1}{2}\\vec{w}$ (affixe $\\frac{a\\bar{b} + b}{2}$).",
+                "Prendre un point quelconque $A$ (souvent $O$), calculer $A' = f(A)$ : le milieu $I$ de $[AA']$ appartient à l’axe $(\\Delta)$.",
+                "Conclure : $(\\Delta)$ est la droite passant par $I$ et de vecteur directeur $\\vec{u}$ (ou trouver l’ensemble des points invariants de $s_\\Delta = t_{-\\vec{u}} \\circ f$)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Caractériser la symétrie glissée $z' = \\bar{z} + 2 + 2i$",
+              "enonce": "Montrer que $f : z' = \\bar{z} + 2 + 2i$ est une symétrie glissée et déterminer son vecteur $\\vec{u}$ et son axe $(\\Delta)$.",
+              "etapes": [
+                "1) $f$ est de la forme $z' = a\\bar{z} + b$ avec $a = 1$ ($|a| = 1$) : c’est un antidéplacement.",
+                "2) Points fixes : $z = \\bar{z} + 2 + 2i \\iff 2i y = 2 + 2i$, impossible (partie réelle $0 \\neq 2$). Donc $f$ n’a aucun point fixe : c’est une symétrie glissée.",
+                "3) $f(f(z)) = \\overline{(\\bar{z} + 2 + 2i)} + 2 + 2i = (z + 2 - 2i) + 2 + 2i = z + 4$. Donc $2\\vec{u}$ a pour affixe $4$, soit $\\vec{u}(2 ; 0)$.",
+                "4) $f(0) = 2 + 2i$ : le milieu de $[O ; f(O)]$ est $I(1 ; 1) \\in (\\Delta)$. Comme $\\vec{u}(2 ; 0)$ dirige $(\\Delta)$, l’axe est la droite horizontale $(\\Delta) : y = 1$."
+              ],
+              "verification": "Pour $M(x ; y)$, $t_{\\vec{u}}(M) = (x + 2 ; y)$, puis réflexion d’axe $y = 1$ donne $(x + 2 ; 2 - y)$, d’affixe $(x + 2) + i(2 - y) = (x - iy) + 2 + 2i = \\bar{z} + 2 + 2i$."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Synthèse géométrique et complexe des similitudes planes",
+        "introduction": [
+          "Une similitude plane de rapport $k > 0$ est une bijection du plan multipliant toutes les distances par $k$ : $M'N' = k \\cdot MN$. C’est la composée d’une homothétie de rapport $k$ et d’une isométrie."
         ],
-        "formules": [
-          "z' = az + b",
-          "z' = a\\bar{z} + b",
-          "k = |a|",
-          "\\theta = \\arg(a)"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Propriétés géométriques communes aux similitudes",
+            "contenu": [
+              "Toute similitude de rapport $k > 0$ conserve l’alignement, le parallélisme, l’orthogonalité, les milieux, les barycentres, les rapports de longueurs et les angles géométriques ; elle multiplie les longueurs par $k$ et les aires par $k^2$.",
+              "Elle transforme toute droite $(AB)$ en $(A'B')$, tout segment $[AB]$ en $[A'B']$ et tout cercle $\\mathcal{C}(I, R)$ en $\\mathcal{C}(I', kR)$."
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Décomposition canonique d’une similitude directe ou indirecte ($k \\neq 1$)",
+            "contenu": [
+              "- Similitude directe ($k > 0, k \\neq 1$) : unique centre $\\Omega$, $s = h(\\Omega, k) \\circ r(\\Omega, \\theta) = r(\\Omega, \\theta) \\circ h(\\Omega, k)$.",
+              "- Similitude indirecte ($k > 0, k \\neq 1$) : unique centre $\\Omega$, unique axe $(\\Delta)$ passant par $\\Omega$, $s = h(\\Omega, k) \\circ s_\\Delta = s_\\Delta \\circ h(\\Omega, k)$. L’axe $(\\Delta)$ est dirigé par les vecteurs vérifiant $s(\\vec{u}) = k\\vec{u}$ (car $s \\circ s = h(\\Omega, k^2)$)."
+            ],
+            "formules": [
+              "\\text{Indirecte } (k \\neq 1) : \\quad s = h(\\Omega, k) \\circ s_\\Delta \\implies s \\circ s = h(\\Omega, k^2)"
+            ]
+          }
         ]
       }
     ],
@@ -56638,253 +57697,485 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification d'une isométrie plane",
-        "enonce": "Dans le plan muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère l'application $f$ qui à tout point $M$ d'affixe $z$ associe le point $M'$ d'affixe $z' = -i z + 2i$. Déterminer la nature et les éléments caractéristiques de $f$.",
+        "titre": "Composée de deux réflexions",
+        "enonce": "Dans un repère orthonormé direct, soit $(D_1) : y = 0$ et $(D_2) : y = x$.\n1) Quelle est la nature de $s_{D_2} \\circ s_{D_1}$ ?\n2) Quelle est la nature de $s_{D_1} \\circ s_{D_2}$ ?",
         "corrige_etapes": [
-          "On identifie l'écriture complexe sous la forme $z' = az + b$ avec $a = -i$ et $b = 2i$.",
-          "On calcule le module de $a$ : $|-i| = 1$. L'application $f$ est donc une isométrie.",
-          "On cherche les points fixes de $f$ en résolvant l'équation $z = -iz + 2i$, soit $z(1 + i) = 2i$.",
-          "On trouve $z = \\frac{2i}{1+i} = \\frac{2i(1-i)}{2} = 1 + i$. Il existe un unique point fixe $\\Omega(1+i)$.",
-          "Comme $a = -i = e^{-i\\pi/2}$, $f$ est la rotation de centre $\\Omega(1+i)$ et d'angle $-\\frac{\\pi}{2}$."
+          "1) $(D_1)$ et $(D_2)$ se coupent en $O$ avec $(D_1 ; D_2) = \\frac{\\pi}{4}$. Donc $s_{D_2} \\circ s_{D_1}$ est la rotation de centre $O$ et d’angle $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$.",
+          "2) $s_{D_1} \\circ s_{D_2}$ est la rotation réciproque : centre $O$ et angle $-\\frac{\\pi}{2}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Similitude directe au marché de Sandaga",
-        "enonce": "Un artisan à Dakar conçoit des motifs géométriques pour des pagnes. Un motif repéré par le point $M$ d'affixe $z$ subit une transformation $s$ telle que l'image de $A(1)$ est $A'(i)$ et l'image de $B(2)$ est $B'(2i+1)$. Déterminer l'écriture complexe de la similitude directe $s$.",
+        "titre": "Identifier une réflexion ou une symétrie glissée en complexe",
+        "enonce": "Déterminer la nature et les éléments caractéristiques de :\n1) $f_1 : z' = i\\bar{z} + 1 - i$\n2) $f_2 : z' = -\\bar{z} + 4i$",
         "corrige_etapes": [
-          "L'écriture complexe d'une similitude directe est de la forme $z' = az + b$.",
-          "On traduit les conditions de l'énoncé : $i = a(1) + b$ et $2i + 1 = a(2) + b$.",
-          "On résout le système d'équations : $b = i - a$, d'où $2i + 1 = 2a + i - a$, ce qui donne $a = i + 1$.",
-          "On en déduit $b = i - (i + 1) = -1$.",
-          "L'écriture complexe de la similitude est donc $z' = (1 + i)z - 1$."
+          "1) $|i| = 1$ (antidéplacement). $f_1(f_1(z)) = i\\overline{(i\\bar{z} + 1 - i)} + 1 - i = i(-iz + 1 + i) + 1 - i = z + (i - 1) + 1 - i = z$ : c’est une réflexion ! Axe : $z = i\\bar{z} + 1 - i$ avec $z = x + iy \\implies x + iy = y + 1 + i(x - 1) \\iff y = x - 1$.",
+          "2) $|-1| = 1$. $f_2(f_2(z)) = -(-z - 4i) + 4i = z + 8i \\neq z$ : c’est une symétrie glissée de vecteur $\\vec{u}(0 ; 4)$ (affixe $4i$). $f_2(0) = 4i$, milieu $I(0 ; 2) \\in (\\Delta)$, dirigé par $\\vec{u}(0 ; 4)$ : axe $(\\Delta) : x = 0$ (axe $(Oy)$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Composée de deux réflexions et translation",
-        "enonce": "Soit $(D_1)$ et $(D_2)$ deux droites d'équations respectives $x = 0$ et $x = 2$ dans un repère orthonormé $(O, \\vec{i}, \\vec{j})$. Soit $S_1$ la réflexion d'axe $(D_1)$ et $S_2$ la réflexion d'axe $(D_2)$. Déterminer la nature géométrique et l'expression analytique de la transformation $f = S_2 \\circ S_1$.",
+        "type": "Application",
+        "titre": "Composée de deux rotations par décomposition en réflexions",
+        "enonce": "Soit $ABC$ un triangle équilatéral direct. Déterminer la nature et les éléments caractéristiques de $f = r\\left(B ; \\frac{\\pi}{3}\\right) \\circ r\\left(A ; \\frac{\\pi}{3}\\right)$.",
         "corrige_etapes": [
-          "Soit $M(x, y)$ un point du plan, $M_1(x_1, y_1) = S_1(M)$ et $M'(x', y') = S_2(M_1)$.",
-          "La réflexion d'axe $(D_1) : x = 0$ (axe des ordonnées) donne $x_1 = -x$ et $y_1 = y$.",
-          "La réflexion d'axe $(D_2) : x = 2$ donne $x' - 2 = -(x_1 - 2)$ et $y' = y_1$.",
-          "En remplaçant $x_1$ par $-x$, on obtient $x' - 2 = -(-x - 2) = x + 2$, soit $x' = x + 4$.",
-          "Pour les ordonnées, $y' = y$. L'application $f$ est donc la translation de vecteur $4\\vec{i}$, ce qui correspond bien à une translation de vecteur orthogonal aux axes et de longueur double de la distance entre $(D_1)$ et $(D_2)$ ($2 \\times 2 = 4$)."
+          "On décompose avec l’axe commun $(AB)$ : $r(A ; \\frac{\\pi}{3}) = s_{(AB)} \\circ s_{(D_1)}$ où $(D_1)$ passe par $A$ avec $(D_1, AB) = \\frac{\\pi}{6}$ ; et $r(B ; \\frac{\\pi}{3}) = s_{(D_2)} \\circ s_{(AB)}$ où $(D_2)$ passe par $B$ avec $(AB, D_2) = \\frac{\\pi}{6}$.",
+          "Alors $f = s_{(D_2)} \\circ s_{(D_1)}$ est la rotation d’angle $\\frac{\\pi}{3} + \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ et de centre $\\Omega = (D_1) \\cap (D_2)$ (le symétrique du centre de gravité de $ABC$ par rapport à $(AB)$)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma cartésien représentant deux droites verticales parallèles séparées de 2 unités, avec l'effet de la double réflexion sur un point du plan."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude complète d'une similitude indirecte",
-        "enonce": "On considère l'application $g$ du plan dans lui-même qui, à tout point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = 2\\bar{z} + 3 - i$. 1. Montrer que $g$ admet un unique point fixe $\\Omega$ dont on précisera l'affixe $\\omega$. 2. Démontrer que $g \\circ g$ est une homothétie dont on précisera le rapport et le centre. 3. Caractérer géométriquement la transformation $g$.",
+        "type": "Approfondissement",
+        "titre": "Similitude indirecte : centre, rapport et axe",
+        "enonce": "Soit $s : z' = 2\\bar{z} - 3 + 3i$.\n1) Déterminer le rapport $k$ et le centre $\\Omega(\\omega)$ de $s$.\n2) Déterminer l’axe $(\\Delta)$ de $s$.",
         "corrige_etapes": [
-          "1. Recherche du point fixe : $z = 2\\bar{z} + 3 - i$. En posant $z = x + iy$, on a $x + iy = 2(x - iy) + 3 - i$, ce qui donne $x + iy = 2x - 2iy + 3 - i$. En identifiant parties réelle et imaginaire : $x = 2x + 3 \\implies x = -3$, et $y = -2y - 1 \\implies 3y = -1 \\implies y = -1/3$. L'affixe du point fixe est $\\omega = -3 - \\frac{1}{3}i$.",
-          "2. Calcul de $g \\circ g(z)$ : $z'' = 2\\bar{z'} + 3 - i = 2(\\overline{2\\bar{z} + 3 - i}) + 3 - i = 2(2z + 3 + i) + 3 - i = 4z + 6 + 2i + 3 - i = 4z + 9 + i$. $g \\circ g$ est donc l'homothétie de rapport $4$ et de centre fixe.",
-          "3. L'application $g$ est une similitude indirecte de rapport $2$, de centre $\\Omega(-3 - \\frac{1}{3}i)$, composée d'une réflexion et d'une homothétie."
+          "1) Rapport $k = |2| = 2$. Point fixe $\\omega = x + iy$ : $x + iy = 2(x - iy) - 3 + 3i \\iff \\begin{cases} x = 2x - 3 \\\\ y = -2y + 3 \\end{cases} \\iff x = 3$ et $y = 1$, donc $\\Omega(3 ; 1)$.",
+          "2) Forme réduite : $z' - (3 + i) = 2\\overline{(z - (3 + i))}$. L’axe $(\\Delta)$ est l’ensemble des points tels que $z' - \\omega = 2(z - \\omega)$, soit $\\overline{z - \\omega} = z - \\omega \\iff z - \\omega \\in \\mathbb{R} \\iff y = 1$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Déplacement et antidéplacement sur un carré (type BAC S1)",
+        "enonce": "Soit $ABCD$ un carré direct de centre $O$.\n1) Quel est l’unique déplacement $f$ tel que $f(A) = B$ et $f(B) = C$ ?\n2) Quel est l’unique antidéplacement $g$ tel que $g(A) = B$ et $g(B) = C$ ?",
+        "corrige_etapes": [
+          "1) $AB = BC$ et $(\\overrightarrow{AB} ; \\overrightarrow{BC}) = \\frac{\\pi}{2}$ : $f$ est la rotation de centre $O$ et d’angle $+\\frac{\\pi}{2}$ (elle vérifie bien $f(A) = B$, $f(B) = C$, $f(C) = D$, $f(D) = A$).",
+          "2) $g = s_{(BC)} \\circ f$. Dans le repère orthonormé direct où $A(0;0), B(1;0), C(1;1), D(0;1)$, on a $f(z) = iz + 1$ et $s_{(BC)}(z) = 2 - \\bar{z}$ (réflexion d’axe $x = 1$). Donc $g(z) = 2 - \\overline{(iz + 1)} = 1 + i\\bar{z}$.",
+          "Calculons $g(g(z)) = 1 + i(1 - iz) = z + 1 + i$ : c’est la symétrie glissée de vecteur $\\vec{u} = \\frac{1}{2}\\overrightarrow{AC}$ (affixe $\\frac{1 + i}{2}$) et d’axe la droite passant par le milieu $I(\\frac{1}{2} ; 0)$ de $[AB]$ et parallèle à $(AC)$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Carré direct ABCD avec l'axe de la symétrie glissée g parallèle à la diagonale (AC) passant par le milieu de [AB]."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Composée d’une similitude directe et d’une réflexion (type BAC S1)",
+        "enonce": "Soit $s$ la similitude directe $z' = (1 + i)z + 2$ et $\\sigma$ la réflexion d’axe $(Ox)$ ($z' = \\bar{z}$). Déterminer l’écriture complexe, la nature, le rapport et le centre de $h = s \\circ \\sigma$.",
+        "corrige_etapes": [
+          "$h(z) = (1 + i)\\bar{z} + 2$ : c’est une similitude indirecte de rapport $k = |1 + i| = \\sqrt{2}$.",
+          "Point fixe $\\omega = x + iy$ : $x + iy = (1 + i)(x - iy) + 2 = (x + y + 2) + i(x - y) \\iff \\begin{cases} y + 2 = 0 \\\\ x - 2y = 0 \\end{cases} \\iff y = -2$ et $x = -4$, donc centre $\\Omega(-4 ; -2)$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la nature d'une isométrie de déterminant égal à -1 ?",
+        "question": "La composée de deux antidéplacements est toujours :",
         "options": [
-          "Un déplacement",
-          "Une translation",
           "Un antidéplacement",
+          "Un déplacement",
+          "Une réflexion",
           "Une homothétie"
         ],
-        "correctIndex": 2,
-        "explanation": "Les isométries dont le déterminant de la matrice linéaire associée vaut -1 inversent l'orientation du plan et sont des antidéplacements (réflexions ou symétries glissées)."
-      },
-      {
-        "question": "La composée de deux réflexions d'axes sécants en un point $\\Omega$ d'angle $\\alpha$ est :",
-        "options": [
-          "Une translation",
-          "Une rotation de centre $\\Omega$ et d'angle $2\\alpha$",
-          "Une réflexion",
-          "Une homothétie de rapport négatif"
-        ],
         "correctIndex": 1,
-        "explanation": "Par définition géométrique, la composée de deux réflexions d'axes sécants en $\\Omega$ est une rotation de centre $\\Omega$ et d'angle double de celui formé par les deux axes."
+        "explanation": "Inverser deux fois l’orientation revient à la conserver : c’est un déplacement."
       },
       {
-        "question": "Soit $s$ une similitude directe d'écriture complexe $z' = az + b$. Que représente le module de $a$ ?",
-        "options": [
-          "L'angle de la similitude",
-          "Le rapport de la similitude",
-          "L'affixe du centre",
-          "Le déterminant"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le rapport de la similitude directe est le réel strictement positif $k = |a|$."
-      },
-      {
-        "question": "Une similitude indirecte s'exprime dans le plan complexe sous la forme :",
-        "options": [
-          "z' = az + b",
-          "z' = a\\bar{z} + b",
-          "z' = \\frac{a}{z} + b",
-          "z' = e^{i\\theta}z"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'écriture complexe caractéristique d'une similitude indirecte fait intervenir le conjugué de l'affixe : $z' = a\\bar{z} + b$."
-      },
-      {
-        "question": "Si l'écriture complexe d'une transformation est $z' = z + 3 - 2i$, de quelle transformation s'agit-il ?",
+        "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes parallèles ?",
         "options": [
           "Une rotation",
-          "Une homothétie",
+          "Une translation de vecteur $2\\overrightarrow{H_1 H_2}$",
+          "Une réflexion",
+          "Une symétrie glissée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux réflexions d’axes parallèles se composent en une translation perpendiculaire aux axes, de vecteur $2\\overrightarrow{H_1 H_2}$."
+      },
+      {
+        "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes perpendiculaires sécants en $O$ ?",
+        "options": [
+          "L’identité",
+          "La symétrie centrale de centre $O$ (rotation d’angle $\\pi$)",
           "Une translation",
           "Une réflexion"
         ],
-        "correctIndex": 2,
-        "explanation": "Il s'agit d'une translation de vecteur d'affixe $3 - 2i$, car le coefficient de $z$ est égal à 1."
+        "correctIndex": 1,
+        "explanation": "L’angle de la rotation vaut $2 \\times \\frac{\\pi}{2} = \\pi$, c’est la symétrie centrale de centre $O$."
       },
       {
-        "question": "L'ensemble des isométries du plan muni de la composition est :",
+        "question": "Si $f$ est une symétrie glissée d’axe $(\\Delta)$ et de vecteur $\\vec{u}$, que vaut $f \\circ f$ ?",
         "options": [
-          "Un groupe commutatif",
-          "Un groupe non commutatif",
-          "Un corps commutatif",
-          "Un espace vectoriel"
+          "$\\operatorname{Id}$",
+          "$t_{\\vec{u}}$",
+          "$t_{2\\vec{u}}$",
+          "$s_\\Delta$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$f \\circ f = (s_\\Delta \\circ t_{\\vec{u}}) \\circ (t_{\\vec{u}} \\circ s_\\Delta) = t_{2\\vec{u}}$."
+      },
+      {
+        "question": "Combien de points fixes possède une symétrie glissée ($\\vec{u} \\neq \\vec{0}$) ?",
+        "options": [
+          "Aucun ($\\varnothing$)",
+          "$1$",
+          "Une droite entière",
+          "Tout le plan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une symétrie glissée est l’unique type d’antidéplacement sans point fixe."
+      },
+      {
+        "question": "Une isométrie qui fixe $3$ points non alignés est obligatoirement :",
+        "options": [
+          "Une réflexion",
+          "Une rotation",
+          "L’identité $\\operatorname{Id}$",
+          "Une translation"
+        ],
+        "correctIndex": 2,
+        "explanation": "Toute isométrie fixant $3$ points non alignés est l’identité du plan."
+      },
+      {
+        "question": "Pour une symétrie glissée $f$ d’axe $(\\Delta)$, où se situe le milieu du segment $[M ; f(M)]$ ?",
+        "options": [
+          "En $O$",
+          "Toujours sur l’axe $(\\Delta)$",
+          "Toujours sur la médiatrice",
+          "N’importe où"
         ],
         "correctIndex": 1,
-        "explanation": "Les isométries forment un groupe pour la composition, mais ce groupe n'est pas commutatif car la composition des rotations ou des réflexions dépend de l'ordre."
+        "explanation": "Le milieu de $[M ; f(M)]$ appartient toujours à l’axe $(\\Delta)$."
+      },
+      {
+        "question": "Si $s$ est une similitude indirecte de centre $\\Omega$ et de rapport $k \\neq 1$, que vaut $s \\circ s$ ?",
+        "options": [
+          "$\\operatorname{Id}$",
+          "$h(\\Omega, k^2)$",
+          "$r(\\Omega, \\pi)$",
+          "Une translation"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(h(\\Omega, k) \\circ s_\\Delta)^2 = h(\\Omega, k^2) \\circ s_\\Delta^2 = h(\\Omega, k^2)$."
+      },
+      {
+        "question": "Combien existe-t-il d’isométries transformant un segment $[AB]$ en un segment $[A'B']$ de même longueur ?",
+        "options": [
+          "$1$",
+          "$2$ (un déplacement et un antidéplacement)",
+          "$4$",
+          "Une infinité"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il existe exactement un déplacement et un antidéplacement envoyant $A$ sur $A'$ et $B$ sur $B'$."
+      },
+      {
+        "question": "Un antidéplacement $z' = a\\bar{z} + b$ ($|a| = 1$) est une réflexion si et seulement si :",
+        "options": [
+          "$b = 0$",
+          "$a\\bar{b} + b = 0$",
+          "$a = 1$",
+          "$a + b = 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$f(f(z)) = z + a\\bar{b} + b = z \\iff a\\bar{b} + b = 0$ (involution)."
+      },
+      {
+        "question": "Toute isométrie du plan est la composée d’au plus combien de réflexions ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$1$ (réflexion), $2$ (translation ou rotation), ou $3$ (symétrie glissée)."
+      },
+      {
+        "question": "Une similitude de rapport $k = 2$ conserve-t-elle le produit scalaire ?",
+        "options": [
+          "Oui",
+          "Non, elle le multiplie par $k^2 = 4$",
+          "Non, elle le multiplie par $k = 2$",
+          "Elle le divise par $2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elle multiplie les normes par $k$ et conserve les angles géométriques, donc le produit scalaire est multiplié par $k^2$."
       }
     ],
     "fiche_memo": [
-      "Une isométrie conserve les distances, les alignements et les milieux.",
-      "Déplacements : déterminant +1 (identité, translations, rotations).",
-      "Antidéplacements : déterminant -1 (réflexions, symétries glissées).",
-      "Similitude directe : $z' = az + b$ (conserve l'orientation, rapport $|a|$, angle $\\arg(a)$).",
-      "Similitude indirecte : $z' = a\\bar{z} + b$ (renverse l'orientation).",
-      "Le théorème de Cartan-Dieudonné indique qu'une isométrie est le produit d'au plus 3 réflexions."
+      "Déplacements ($z' = e^{i\\theta}z + b$) : $\\operatorname{Id}$, translation ($\\varnothing$), rotation ($1$ pt fixe).",
+      "Antidéplacements ($z' = e^{i\\theta}\\bar{z} + b$) : réflexion (droite fixe, $a\\bar{b} + b = 0$), symétrie glissée ($\\varnothing$).",
+      "Réflexions : $s_{\\Delta_2} \\circ s_{\\Delta_1} = t_{2\\overrightarrow{H_1 H_2}}$ si parallèles ; $= r(O ; 2(\\Delta_1, \\Delta_2))$ si sécantes en $O$.",
+      "Symétrie glissée : $f = s_\\Delta \\circ t_{\\vec{u}} \\implies f \\circ f = t_{2\\vec{u}}$ et milieu$[M, f(M)] \\in (\\Delta)$.",
+      "Similitude directe ($k \\neq 1$) : $h(\\Omega, k) \\circ r(\\Omega, \\theta)$ ; indirecte ($k \\neq 1$) : $h(\\Omega, k) \\circ s_\\Delta$ ($s^2 = h(\\Omega, k^2)$).",
+      "Deux segments de même longueur ($AB = A'B'$) déterminent exactement $1$ déplacement et $1$ antidéplacement."
     ],
     "lexique": [
       {
         "terme": "Isométrie",
-        "definition": "Application du plan dans lui-même qui conserve les distances."
+        "definition": "Bijection du plan conservant toutes les distances ($M'N' = MN$)."
       },
       {
         "terme": "Déplacement",
-        "definition": "Isométrie positive qui conserve l'orientation du plan."
+        "definition": "Isométrie conservant les angles orientés (identité, translation ou rotation)."
       },
       {
         "terme": "Antidéplacement",
-        "definition": "Isométrie négative qui renverse l'orientation du plan."
+        "definition": "Isométrie inversant les angles orientés (réflexion ou symétrie glissée)."
       },
       {
-        "terme": "Réflexion",
-        "definition": "Symétrie orthogonale par rapport à une droite (axe)."
+        "terme": "Symétrie glissée",
+        "definition": "Composée commutative d’une réflexion d’axe $(\\Delta)$ et d’une translation de vecteur non nul $\\vec{u} \\parallel \\Delta$."
       },
       {
-        "terme": "Similitude directe",
-        "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et conserve les angles orientés."
+        "terme": "Involution",
+        "definition": "Transformation $f$ vérifiant $f \\circ f = \\operatorname{Id}$ (ex. réflexion, symétrie centrale)."
       },
       {
-        "terme": "Similitude indirecte",
-        "definition": "Transformation géométrique qui multiplie les distances par un rapport $k$ et inverse les angles orientés."
+        "terme": "Décomposition canonique",
+        "definition": "Écriture d’une similitude comme composée commutative d’une homothétie et d’une rotation ou réflexion."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Classification",
+        "front": "Quels sont les $4$ types d’isométries planes (hors identité) ?",
+        "back": "Translation, rotation (déplacements) ; réflexion, symétrie glissée (antidéplacements)."
+      },
+      {
+        "tag": "Réflexions",
+        "front": "Que vaut $s_{\\Delta_2} \\circ s_{\\Delta_1}$ si $\\Delta_1 \\cap \\Delta_2 = \\{O\\}$ ?",
+        "back": "La rotation de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$."
+      },
+      {
+        "tag": "Symétrie glissée",
+        "front": "Comment trouver le vecteur $\\vec{u}$ d’une symétrie glissée $f$ ?",
+        "back": "En calculant $f \\circ f = t_{2\\vec{u}}$, puis en divisant le vecteur trouvé par $2$."
+      },
+      {
+        "tag": "Axe",
+        "front": "Comment trouver un point de l’axe $(\\Delta)$ d’une symétrie glissée $f$ ?",
+        "back": "En prenant le milieu de $[M ; f(M)]$ pour n’importe quel point $M$ (par exemple $O$)."
+      },
+      {
+        "tag": "Test rapide",
+        "front": "En complexe, comment distinguer réflexion et symétrie glissée pour $z' = a\\bar{z} + b$ ($|a|=1$) ?",
+        "back": "Si $a\\bar{b} + b = 0$, c’est une réflexion ; sinon, c’est une symétrie glissée de vecteur d’affixe $\\frac{a\\bar{b} + b}{2}$."
+      },
+      {
+        "tag": "Similitude indirecte",
+        "front": "Que vaut $s \\circ s$ pour une similitude indirecte $s$ de centre $\\Omega$ et rapport $k$ ?",
+        "back": "L’homothétie $h(\\Omega, k^2)$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie des isométries (déplacements et antidéplacements), de leur décomposition en réflexions, et des similitudes directes et indirectes via l'utilisation des nombres complexes."
+    }
   },
   {
     "id": "tle-maths-19-courbes-parametrees",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 19,
     "titre_chapitre": "Courbes paramétrées dans le plan",
+    "resume_court": "Courbes paramétrées $M(t) = (x(t) ; y(t))$, réduction du domaine d’étude par périodicité et symétries, vecteur dérivé $\\vec{V}(t) = (x'(t) ; y'(t))$, tangentes horizontales/verticales/obliques, points stationnaires, branches infinies et tracé à partir du tableau de variations conjoint.",
     "duree_heures": 6,
     "objectifs_pedagogiques": [
-      "Réduire l'intervalle d'étude d'une courbe paramétrée M(t) = (x(t), y(t)) par périodicité et symétries",
-      "Étudier conjointement x'(t) et y'(t) et tracer le tableau de variations double",
-      "Déterminer les tangentes (verticale, horizontale, oblique) et les points stationnaires"
+      "Réduire l’intervalle d’étude d’une courbe paramétrée $M(t) = (x(t) ; y(t))$ en exploitant la périodicité et les symétries (axes, origine, première bissectrice).",
+      "Dresser le tableau de variations conjoint de $x(t)$ et $y(t)$ à partir des signes de $x'(t)$ et $y'(t)$.",
+      "Déterminer les vecteurs directeurs des tangentes (horizontales, verticales, obliques) et étudier les points stationnaires ($x'(t_0) = y'(t_0) = 0$).",
+      "Étudier les branches infinies (asymptotes horizontales, verticales, obliques) et tracer avec précision la courbe complète."
     ],
     "prerequis": [
-      "Calcul différentiel et étude des fonctions d'une variable réelle",
-      "Calcul vectoriel dans le plan muni d'un repère orthonormé",
-      "Trigonométrie et fonctions circulaires"
+      "Étude complète des fonctions d’une variable réelle (limites, dérivées, variations).",
+      "Fonctions trigonométriques ($\\cos, \\sin$) : parité et périodicité.",
+      "Géométrie analytique plane : vecteurs directeurs et équations de droites."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $x(-t) = x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
+        "options": [
+          "Symétrie par rapport à $(Oy)$",
+          "Symétrie par rapport à $(Ox)$",
+          "Symétrie centrale par rapport à $O$",
+          "Aucune symétrie"
+        ],
+        "correctIndex": 1,
+        "explanation": "$M(-t) = (x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’axe des abscisses $(Ox)$."
+      },
+      {
+        "question": "Si $x'(t_0) = 0$ et $y'(t_0) = 3 \\neq 0$, quelle est la direction de la tangente au point $M(t_0)$ ?",
+        "options": [
+          "Horizontale",
+          "Verticale",
+          "De pente $3$",
+          "Point stationnaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le vecteur tangent $\\vec{V}(t_0) = (0 ; 3)$ est vertical : la tangente en $M(t_0)$ est verticale."
+      },
+      {
+        "question": "Quelle est la période commune de $x(t) = \\cos t$ et $y(t) = \\sin(2t)$ ?",
+        "options": [
+          "$\\pi$",
+          "$2\\pi$",
+          "$4\\pi$",
+          "$\\frac{\\pi}{2}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\cos t$ est $2\\pi$-périodique et $\\sin(2t)$ est $\\pi$-périodique ; la période commune est $\\operatorname{PPCM}(2\\pi, \\pi) = 2\\pi$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Généralités et réduction du domaine d'étude",
-        "explication_complete": [
-          "Soit $(O, \\vec{i}, \\vec{j})$ un repère orthonormé du plan affine euclidien. Une courbe paramétrée est définie par l'ensemble des points $M(t)$ dont les coordonnées $(x(t), y(t))$ dépendent d'un paramètre réel $t$ appartenant à un ensemble de définition $D \\subset \\mathbb{R}$.",
-          "L'application $t \\mapsto \\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}$ est appelée chemin ou fonction vectorielle. L'étude complète d'une telle courbe nécessite de déterminer son domaine de définition, puis de le réduire en exploitant les éventuelles propriétés de périodicité ou de symétrie des fonctions $x$ et $y$."
+        "titre": "1. Définition et réduction du domaine d’étude",
+        "introduction": [
+          "Contrairement à une courbe représentative $y = f(x)$ (qui ne peut pas se recouper verticalement), une courbe paramétrée $t \\mapsto M(t) = (x(t) ; y(t))$ décrit la trajectoire d’un mobile dans le plan au cours du temps $t$ : elle peut former des boucles, des points de rebroussement ou des courbes fermées (cercle, ellipse, Lissajous)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Périodicité et réduction de l'intervalle d'étude",
-            "contenu": "Si les fonctions $x(t)$ et $y(t)$ sont périodiques de période $T$ ($x(t+T) = x(t)$ et $y(t+T) = y(t)$ pour tout $t \\in D$), alors la courbe est tracée entièrement lorsque $t$ décrit un intervalle de longueur $T$, par exemple $[t_0, t_0 + T]$."
+            "numero": "1.1",
+            "titre": "Domaine de définition et périodicité",
+            "contenu": [
+              "Le domaine de définition de la courbe est $D = D_x \\cap D_y$.",
+              "Si $x$ et $y$ admettent une période commune $T > 0$ (c’est-à-dire $M(t + T) = M(t)$ pour tout $t$), la courbe entière est parcourue sur n’importe quel intervalle de longueur $T$ (par exemple $[0 ; T]$ ou $[-T/2 ; T/2]$)."
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Recherche de symétries",
-            "contenu": "Soit $t_0$ une valeur remarquable du paramètre. Pour tout $t$ du domaine, on étudie le point associé à $t_0 + h$ et $t_0 - h$ :\n- Symétrie par rapport à l'axe $(O, \\vec{i})$ : si $x(t_0 - h) = x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$.\n- Symétrie par rapport à l'axe $(O, \\vec{j})$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = y(t_0 + h)$.\n- Symétrie par rapport à l'origine $O$ : si $x(t_0 - h) = -x(t_0 + h)$ et $y(t_0 - h) = -y(t_0 + h)$."
+            "numero": "1.2",
+            "titre": "Tableau des symétries classiques pour réduire l’intervalle d’étude",
+            "contenu": [
+              "Avant de dériver, comparez toujours $M(-t)$, $M(\\pi - t)$, $M(\\pi + t)$ ou $M(1/t)$ à $M(t)$ afin de diviser la taille du domaine d’étude par $2$ ou par $4$ !"
+            ],
+            "tableau": {
+              "headers": [
+                "Relation sur $x(t')$ et $y(t')$",
+                "Transformation géométrique",
+                "Symétrie de la courbe"
+              ],
+              "rows": [
+                [
+                  "$x(t') = x(t)$ et $y(t') = -y(t)$",
+                  "Réflexion d’axe $(Ox)$",
+                  "Axe $(Ox)$"
+                ],
+                [
+                  "$x(t') = -x(t)$ et $y(t') = y(t)$",
+                  "Réflexion d’axe $(Oy)$",
+                  "Axe $(Oy)$"
+                ],
+                [
+                  "$x(t') = -x(t)$ et $y(t') = -y(t)$",
+                  "Symétrie centrale de centre $O$",
+                  "Centre $O$"
+                ],
+                [
+                  "$x(t') = y(t)$ et $y(t') = x(t)$",
+                  "Réflexion d’axe $y = x$",
+                  "Première bissectrice $(y = x)$"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": [
-          "\\vec{OM}(t) = x(t)\\vec{i} + y(t)\\vec{j}",
-          "x(t+T) = x(t) \\quad \\text{et} \\quad y(t+T) = y(t)"
         ]
       },
       {
-        "titre": "2. Dérivées, vecteur vitesse et tableau de variations double",
-        "explication_complete": [
-          "Pour étudier le sens de variation des coordonnées et la direction de la tangente, on calcule les dérivées premières $x'(t)$ et $y'(t)$, supposées continues sur $D$. Le vecteur $\\vec{v}(t) = x'(t)\\vec{i} + y'(t)\\vec{j}$ est appelé vecteur vitesse ou vecteur dérivé en tout point régulier.",
-          "Le tableau de variations double est un outil synthétique qui regroupe sur des lignes distinctes les valeurs de $t$, le signe de $x'(t)$, les variations de $x(t)$, le signe de $y'(t)$ et les variations de $y(t)$."
+        "titre": "2. Dérivation vectorielle, tangentes et tableau de variations conjoint",
+        "introduction": [
+          "En cinématique, le vecteur dérivé $\\vec{V}(t) = (x'(t) ; y'(t))$ est le vecteur vitesse du mobile à l’instant $t$ : lorsqu’il est non nul, il dirige exactement la tangente à la trajectoire !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition du point stationnaire",
-            "contenu": "Un point $M(t_0)$ est dit stationnaire si le vecteur vitesse s'annule en ce point, c'est-à-dire si $\\vec{v}(t_0) = \\vec{0}$, ce qui équivaut à $x'(t_0) = 0$ et $y'(t_0) = 0$. En un tel point, la direction de la tangente nécessite une étude spécifique (utilisation des dérivées successives)."
+            "numero": "2.1",
+            "titre": "Point régulier et direction de la tangente",
+            "contenu": [
+              "Un point $M(t_0)$ est dit RÉGULIER lorsque le vecteur vitesse $\\vec{V}(t_0) = (x'(t_0) ; y'(t_0)) \\neq \\vec{0}$. La tangente en $M(t_0)$ est alors la droite passant par $M(t_0)$ et de vecteur directeur $\\vec{V}(t_0)$ :",
+              "- Si $x'(t_0) \\neq 0$ et $y'(t_0) = 0$ : tangente HORIZONTALE.",
+              "- Si $x'(t_0) = 0$ et $y'(t_0) \\neq 0$ : tangente VERTICALE.",
+              "- Si $x'(t_0) \\neq 0$ et $y'(t_0) \\neq 0$ : tangente oblique de coefficient directeur $m = \\frac{y'(t_0)}{x'(t_0)}$."
+            ],
+            "formules": [
+              "\\vec{V}(t_0) = \\begin{pmatrix} x'(t_0) \\\\ y'(t_0) \\end{pmatrix} \\neq \\vec{0} \\implies \\text{pente de la tangente } m = \\frac{y'(t_0)}{x'(t_0)} \\; (\\text{si } x'(t_0) \\neq 0)"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Application au calcul vectoriel",
-            "contenu": "Considérons la courbe définie par $x(t) = \\cos(t)$ et $y(t) = \\sin(2t)$ pour $t \\in [-\\pi, \\pi]$. On a $x'(t) = -\\sin(t)$ et $y'(t) = 2\\cos(2t)$. Les points stationnaires correspondent à l'annulation simultanée de $-\\sin(t)$ et $2\\cos(2t)$, ce qui est impossible car $\\sin(t)$ et $\\cos(2t)$ ne s'annulent jamais en même temps."
+            "numero": "2.2",
+            "titre": "Tableau de variations conjoint de $x(t)$ et $y(t)$",
+            "contenu": [
+              "On regroupe sur UN SEUL tableau, pour $t$ parcourant l’intervalle réduit, les 5 lignes suivantes : $t$, signe de $x'(t)$, variations de $x(t)$, variations de $y(t)$ et signe de $y'(t)$.",
+              "On lit alors directement le sens de déplacement du point $M(t)$ sur chaque sous-intervalle : $x \\nearrow, y \\nearrow$ (vers le haut à droite), $x \\searrow, y \\nearrow$ (vers le haut à gauche), etc."
+            ]
           }
-        ],
-        "formules": [
-          "\\vec{v}(t) = \\frac{d\\vec{OM}}{dt} = x'(t)\\vec{i} + y'(t)\\vec{j}",
-          "x'(t) = \\frac{dx}{dt}, \\quad y'(t) = \\frac{dy}{dt}"
         ]
       },
       {
-        "titre": "3. Étude des tangentes et branches infinies",
-        "explication_complete": [
-          "La direction de la tangente à la courbe en un point régulier $M(t_0)$ est donnée par le vecteur $\\vec{v}(t_0)$. Si $x'(t_0) \\neq 0$, la pente de la tangente est $m = \\frac{y'(t_0)}{x'(t_0)}$.",
-          "Lorsque $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale. Lorsque $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale. Enfin, si $t$ tend vers une valeur où $x(t)$ ou $y(t)$ tend vers l'infini, on étudie les branches infinies en calculant la limite du rapport $\\frac{y(t)}{x(t)}$."
+        "titre": "3. Points stationnaires et branches infinies",
+        "introduction": [
+          "Deux situations demandent une analyse particulière : lorsque la vitesse s’annule (point stationnaire) et lorsque l’une des coordonnées tend vers l’infini (branche infinie)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Détermination de la nature de la tangente",
-            "contenu": "1. Si $x'(t_0) \\neq 0$ et $y'(t_0) \\neq 0$, la tangente est oblique de coefficient directeur $\\frac{y'(t_0)}{x'(t_0)}$.\n2. Si $x'(t_0) = 0$ et $y'(t_0) \\neq 0$, la tangente est verticale.\n3. Si $x'(t_0) \\neq 0$ et $y'(t_0) = 0$, la tangente est horizontale."
+            "numero": "3.1",
+            "titre": "Étude d’un point stationnaire ($x'(t_0) = 0$ et $y'(t_0) = 0$)",
+            "contenu": [
+              "Lorsque $\\vec{V}(t_0) = \\vec{0}$, le vecteur vitesse ne donne pas la tangente. On cherche alors la limite du taux d’accroissement des ordonnées sur les abscisses : $m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ (ou la limite de $\\frac{y'(t)}{x'(t)}$).",
+              "Si cette limite est finie $m$, la tangente a pour pente $m$ ; si elle est infinie, la tangente est verticale. Si $x(t)$ et $y(t)$ changent tous deux de sens de variation en $t_0$, on observe un point de REBROUSSEMENT (comme sur l’astroïde)."
+            ],
+            "formules": [
+              "\\text{Point stationnaire : } \\vec{V}(t_0) = \\vec{0} \\implies m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Cas des points stationnaires",
-            "contenu": "Si $x'(t_0) = 0$ et $y'(t_0) = 0$, on ne peut pas conclure directement avec le vecteur vitesse. Il faut déterminer le premier ordre de dérivation non nul pour $x$ et $y$ et utiliser un développement limité ou le théorème des accroissements vectoriels."
+            "numero": "3.2",
+            "titre": "Branches infinies et asymptotes",
+            "contenu": [
+              "Lorsque $t \\to t_0$ (borne du domaine ou $\\pm\\infty$), trois cas se présentent :",
+              "- $x(t) \\to a$ (fini) et $y(t) \\to \\pm\\infty$ : asymptote VERTICALE $x = a$.",
+              "- $x(t) \\to \\pm\\infty$ et $y(t) \\to b$ (fini) : asymptote HORIZONTALE $y = b$.",
+              "- $x(t) \\to \\pm\\infty$ et $y(t) \\to \\pm\\infty$ : on calcule $a = \\lim \\frac{y(t)}{x(t)}$. Si $a \\in \\mathbb{R}^*$, on calcule $b = \\lim (y(t) - a x(t))$ ; si $b$ est fini, la droite $y = ax + b$ est asymptote OBLIQUE."
+            ],
+            "formules": [
+              "a = \\lim_{t \\to t_0} \\frac{y(t)}{x(t)}, \\qquad b = \\lim_{t \\to t_0} \\bigl(y(t) - a x(t)\\bigr) \\implies \\text{Asymptote } y = ax + b"
+            ]
           }
+        ]
+      },
+      {
+        "titre": "4. Étude complète modèle (courbe de Lissajous)",
+        "introduction": [
+          "Appliquons l’ensemble de la démarche sur un grand classique du Baccalauréat S1 : la courbe de Lissajous en « huit »."
         ],
-        "formules": [
-          "m = \\frac{y'(t_0)}{x'(t_0)} \\quad (\\text{si } x'(t_0) \\neq 0)",
-          "\\lim_{t \\to t_0} \\frac{y(t)}{x(t)} = a"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Méthode générale en 5 étapes",
+            "contenu": [
+              "Pour réussir toute étude de courbe paramétrée, respectez cet ordre strict : (1) Domaine et réduction par périodicité/symétries ; (2) Dérivées $x'(t), y'(t)$ et tableau conjoint ; (3) Points remarquables, tangentes et points doubles ; (4) Branches infinies éventuelles ; (5) Tracé sur l’intervalle réduit puis complétion par symétries."
+            ],
+            "methode": {
+              "titre": "Réussir le tracé sans erreur",
+              "etapes": [
+                "Placer d’abord les points remarquables (extrema de $x$ et $y$, intersections avec les axes) avec leurs flèches de tangentes.",
+                "Relier les points dans l’ordre croissant de $t$ en suivant le tableau conjoint.",
+                "Appliquer les symétries trouvées à l’étape 1 pour obtenir la courbe complète."
+              ]
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Exemple résolu complet : $x(t) = \\cos t$, $y(t) = \\sin(2t)$",
+            "contenu": [
+              "Étudions la courbe $(\\Gamma)$ définie sur $\\mathbb{R}$ par $x(t) = \\cos t$ et $y(t) = \\sin(2t)$."
+            ],
+            "exemple_resolu": {
+              "titre": "Étude complète de la courbe de Lissajous $x(t) = \\cos t$, $y(t) = \\sin(2t)$",
+              "enonce": "Réduire le domaine d’étude, dresser le tableau conjoint et déterminer les tangentes remarquables de $(\\Gamma)$.",
+              "etapes": [
+                "1) Période commune $2\\pi$ $\\to [-\\pi ; \\pi]$. Parité : $x(-t) = x(t)$ et $y(-t) = -y(t)$ $\\implies$ symétrie d’axe $(Ox)$, on réduit à $[0 ; \\pi]$.",
+                "2) Changement $t \\mapsto \\pi - t$ : $x(\\pi - t) = -x(t)$ et $y(\\pi - t) = \\sin(2\\pi - 2t) = -y(t)$ $\\implies$ symétrie centrale de centre $O$ ! On réduit donc à $I = \\left[0 ; \\frac{\\pi}{2}\\right]$.",
+                "3) Dérivées sur $\\left[0 ; \\frac{\\pi}{2}\\right]$ : $x'(t) = -\\sin t \\le 0$ ($x$ décroît de $1$ à $0$) ; $y'(t) = 2\\cos(2t)$ s’annule en $t = \\frac{\\pi}{4}$ ($y$ croît de $0$ à $1$ sur $[0 ; \\frac{\\pi}{4}]$ puis décroît de $1$ à $0$ sur $[\\frac{\\pi}{4} ; \\frac{\\pi}{2}]$).",
+                "4) Tangentes remarquables : en $t = 0$, $M(0) = (1 ; 0)$ et $\\vec{V}(0) = (0 ; 2)$ (tangente verticale) ; en $t = \\frac{\\pi}{4}$, $M(\\frac{\\pi}{4}) = (\\frac{\\sqrt{2}}{2} ; 1)$ et $\\vec{V}(\\frac{\\pi}{4}) = (-\\frac{\\sqrt{2}}{2} ; 0)$ (tangente horizontale) ; en $t = \\frac{\\pi}{2}$, $M(\\frac{\\pi}{2}) = (0 ; 0)$ et $\\vec{V}(\\frac{\\pi}{2}) = (-1 ; -2)$ (pente $+2$)."
+              ],
+              "verification": "La courbe complète obtenue par symétrie par rapport à $O$ puis à $(Ox)$ est un « huit couché » passant deux fois par l’origine $O$ (point double avec deux tangentes de pentes $+2$ et $-2$)."
+            }
+          }
         ]
       }
     ],
@@ -56892,277 +58183,494 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Étude d'une cardioïde simple",
-        "enonce": "Dans un repère orthonormé, on considère la courbe paramétrée définie par $x(t) = a(2\\cos(t) - \\cos(2t))$ et $y(t) = a(2\\sin(t) - \\sin(2t))$ avec $a > 0$ et $t \\in [-\\pi, \\pi]$. Déterminer la période et réduire l'intervalle d'étude.",
+        "titre": "Réduction du domaine par symétries",
+        "enonce": "Déterminer les symétries et un intervalle d’étude minimal pour :\n1) $x(t) = t^2$, $y(t) = t^3 - 3t$\n2) $x(t) = \\cos(3t)$, $y(t) = \\sin(3t)$",
         "corrige_etapes": [
-          "Étape 1 : Vérification de la périodicité. Les fonctions $x(t)$ et $y(t)$ sont $2\\pi$-périodiques.",
-          "Étape 2 : Étude de la parité par rapport à $t$. En remplaçant $t$ par $-t$, on remarque que $x(-t) = x(t)$ et $y(-t) = -y(t)$.",
-          "Étape 3 : Conclusion sur l'intervalle d'étude. La courbe est symétrique par rapport à l'axe des abscisses $(O, \\vec{i})$. On peut restreindre l'intervalle d'étude à $[0, \\pi]$."
+          "1) $x(-t) = x(t)$ et $y(-t) = -y(t)$ : symétrie par rapport à $(Ox)$. On réduit l’étude à $[0 ; +\\infty[$.",
+          "2) Période commune $\\frac{2\\pi}{3}$. De plus $x^2 + y^2 = 1$ : c’est le cercle trigonométrique parcouru $3$ fois sur $[0 ; 2\\pi]$. Par symétries $(Ox)$ et $(Oy)$, l’étude se réduit à $[0 ; \\frac{\\pi}{6}]$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Calcul des dérivées et tangentes à Dakar",
-        "enonce": "Un ingénieur à Dakar modélise la trajectoire d'un câble porteur par $x(t) = t^2 - 1$ et $y(t) = t^3 - 3t$ pour $t \\in [-2, 2]$. Déterminer le vecteur vitesse et les coordonnées des points où la tangente est horizontale.",
+        "titre": "Tangentes horizontales et verticales",
+        "enonce": "Soit $x(t) = t^2 - 2t$ et $y(t) = t^3 - 3t$ ($t \\in \\mathbb{R}$). Déterminer les points où la tangente est verticale, puis horizontale.",
         "corrige_etapes": [
-          "Étape 1 : Calcul des dérivées $x'(t) = 2t$ et $y'(t) = 3t^2 - 3$.",
-          "Étape 2 : Le vecteur vitesse est $\\vec{v}(t) = 2t\\vec{i} + (3t^2 - 3)\\vec{j}$.",
-          "Étape 3 : Une tangente horizontale correspond à $y'(t) = 0$ avec $x'(t)\\neq 0$. On a $3t^2 - 3 = 0 \\implies t = 1$ ou $t = -1$.",
-          "Étape 4 : Pour $t = 1$, $x(1) = 0$ et $y(1) = -2$. Pour $t = -1$, $x(-1) = 0$ et $y(-1) = 2$. Les points sont $(0, -2)$ et $(0, 2)$."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Représentation graphique de la courbe cubique avec ses tangentes horizontales en t = 1 et t = -1."
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Recherche de points stationnaires à Thiès",
-        "enonce": "À Thiès, l'étude d'un mouvement mécanique conduit au système paramétrique suivant : $x(t) = t^3 - 3t$ et $y(t) = t^4 - 2t^2$. Étudier les points stationnaires et préciser la nature de la tangente en ces points.",
-        "corrige_etapes": [
-          "Étape 1 : Calcul des dérivées premières : $x'(t) = 3t^2 - 3$ et $y'(t) = 4t^3 - 4t$.",
-          "Étape 2 : Résolution du système $x'(t) = 0$ et $y'(t) = 0$. On obtient $t = 1$ et $ t = -1$. Ce sont des points stationnaires.",
-          "Étape 3 : Pour $t = 1$, calcul des dérivées secondes ou étude locale. La pente limite donne une tangente horizontale ou verticale selon le cas."
+          "$x'(t) = 2t - 2 = 0 \\iff t = 1$ ; $y'(1) = 3(1) - 3 = 0$ ! Attention : $t = 1$ est un point STATIONNAIRE (non une tangente verticale simple).",
+          "$y'(t) = 3t^2 - 3 = 0 \\iff t = 1$ ou $t = -1$. En $t = -1$ : $x'(-1) = -4 \\neq 0$, donc tangente horizontale au point $M(-1) = (3 ; 2)$."
         ],
         "necessite_schema": false
       },
       {
-        "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème complet de synthèse type BAC S1",
-        "enonce": "Dans le plan muni d'un repère orthonormé direct, on étudie la courbe paramétrée par $x(t) = \\frac{\\cos(t)}{1 + \\sin^2(t)}$ et $y(t) = \\frac{\\sin(t)\\cos(t)}{1 + \\sin^2(t)}$ pour $t \\in [-\\pi, \\pi]$. 1. Montrer que l'on peut restreindre l'étude à $[0, \\pi]$. 2. Dresser le tableau de variations conjoint de $x$ et $y$. 3. Tracer la courbe et ses tangentes remarquables.",
+        "numero": 3,
+        "type": "Application",
+        "titre": "Étude d’un point stationnaire (astroïde)",
+        "enonce": "Soit l’astroïde $x(t) = \\cos^3 t$, $y(t) = \\sin^3 t$ ($t \\in [0 ; \\frac{\\pi}{2}]$). Montrer que $t = 0$ est un point stationnaire et déterminer la tangente en $M(0)$.",
         "corrige_etapes": [
-          "Étape 1 : Étude des symétries par rapport au paramètre $t$ pour réduire l'intervalle à $[0, \\pi]$.",
-          "Étape 2 : Calcul de $x'(t)$ et $y'(t)$ en utilisant les règles de dérivation des quotients.",
-          "Étape 3 : Établissement du tableau de variations double avec les valeurs remarquables en $0$, $\\frac{\\pi}{2}$ et $\\pi$.",
-          "Étape 4 : Identification des tangentes aux points d'intersection avec les axes."
+          "$x'(t) = -3\\sin t \\cos^2 t$ et $y'(t) = 3\\cos t \\sin^2 t$. En $t = 0$, $x'(0) = 0$ et $y'(0) = 0$ : point stationnaire $M(0) = (1 ; 0)$.",
+          "Pour $t \\in ]0 ; \\frac{\\pi}{2}[$, $\\frac{y'(t)}{x'(t)} = -\\tan t \\xrightarrow[t \\to 0]{} 0$ : la tangente en $(1 ; 0)$ est horizontale (axe $(Ox)$), avec un point de rebroussement."
         ],
         "necessite_schema": true,
-        "description_schema": "Tracé complet de la courbe fermée avec indication des axes de symétrie et des tangentes aux sommets."
+        "description_schema": "Quart d'astroïde sur [0 ; pi/2] avec rebroussements horizontaux en (1;0) et verticaux en (0;1)."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Asymptote oblique d’une courbe paramétrée",
+        "enonce": "Soit $x(t) = \\frac{t}{t - 1}$ et $y(t) = \\frac{t^2}{t - 1}$ pour $t \\neq 1$. Étudier la branche infinie lorsque $t \\to 1$.",
+        "corrige_etapes": [
+          "Quand $t \\to 1$, $x(t) \\to \\pm\\infty$ et $y(t) \\to \\pm\\infty$.",
+          "$\\frac{y(t)}{x(t)} = t \\xrightarrow[t \\to 1]{} 1$ (donc $a = 1$).",
+          "$y(t) - x(t) = \\frac{t^2 - t}{t - 1} = \\frac{t(t - 1)}{t - 1} = t \\xrightarrow[t \\to 1]{} 1$ (donc $b = 1$). La droite $y = x + 1$ est asymptote oblique."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Point double de la cubique $x(t) = t^2 - 1$, $y(t) = t(t^2 - 1)$ (type BAC S1)",
+        "enonce": "Soit $(\\Gamma) : x(t) = t^2 - 1$, $y(t) = t^3 - t$ ($t \\in \\mathbb{R}$).\n1) Montrer que $(\\Gamma)$ admet un axe de symétrie.\n2) Trouver les valeurs $t_1 < t_2$ donnant le même point $M(t_1) = M(t_2)$ (point double), et donner les équations des deux tangentes en ce point.",
+        "corrige_etapes": [
+          "1) $x(-t) = x(t)$ et $y(-t) = -y(t)$ : symétrie par rapport à $(Ox)$.",
+          "2) $x(t_1) = x(t_2) \\iff t_1^2 = t_2^2 \\iff t_2 = -t_1$ (car $t_1 < t_2$). Alors $y(t_1) = y(-t_1) = -y(t_1) \\iff y(t_1) = 0 \\iff t_1(t_1^2 - 1) = 0 \\implies t_1 = -1$ et $t_2 = 1$ (point double $O(0 ; 0)$).",
+          "Vecteurs tangents : $\\vec{V}(t) = (2t ; 3t^2 - 1)$. En $t = 1$ : $\\vec{V}(1) = (2 ; 2)$ (tangente $y = x$). En $t = -1$ : $\\vec{V}(-1) = (-2 ; 2)$ (tangente $y = -x$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Élimination du paramètre et reconnaissance d’une courbe (type BAC S1)",
+        "enonce": "On considère $x(t) = 2 + 3\\cos t$ et $y(t) = -1 + 2\\sin t$ ($t \\in [0 ; 2\\pi[$).\nÉliminer le paramètre $t$ pour trouver l’équation cartésienne de la courbe et identifier sa nature.",
+        "corrige_etapes": [
+          "$\\cos t = \\frac{x - 2}{3}$ et $\\sin t = \\frac{y + 1}{2}$.",
+          "Comme $\\cos^2 t + \\sin^2 t = 1$, on obtient $\\frac{(x - 2)^2}{9} + \\frac{(y + 1)^2}{4} = 1$.",
+          "La courbe est donc l’ellipse de centre $\\Omega(2 ; -1)$ et de demi-axes $a = 3$ et $b = 2$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le vecteur vitesse d'une courbe paramétrée M(t) = (x(t), y(t)) ?",
+        "question": "Si $x(-t) = -x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
         "options": [
-          "v(t) = x(t)i + y(t)j",
-          "v(t) = x'(t)i + y'(t)j",
-          "v(t) = x''(t)i + y''(t)j",
-          "v(t) = -y'(t)i + x'(t)j"
+          "Axe $(Ox)$",
+          "Axe $(Oy)$",
+          "Centre $O(0 ; 0)$",
+          "Première bissectrice $y = x$"
         ],
-        "correctIndex": 1,
-        "explanation": "Le vecteur vitesse est par définition la dérivée du vecteur position par rapport au paramètre t, soit x'(t)i + y'(t)j."
+        "correctIndex": 2,
+        "explanation": "$M(-t) = (-x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’origine $O$."
       },
       {
-        "question": "Qu'appelle-t-on point stationnaire pour une courbe paramétrée ?",
+        "question": "Quand dit-on que $M(t_0)$ est un point stationnaire ?",
         "options": [
-          "Un point où x(t) = 0 et y(t) = 0",
-          "Un point où le vecteur vitesse est nul",
-          "Un point où la tangente est oblique",
-          "Un point où la dérivée seconde est nulle"
+          "$x(t_0) = y(t_0) = 0$",
+          "$x'(t_0) = 0$ et $y'(t_0) = 0$",
+          "$x'(t_0) = 0$ seulement",
+          "$y'(t_0) = 0$ seulement"
         ],
         "correctIndex": 1,
-        "explanation": "Un point stationnaire est caractérisé par l'annulation simultanée des dérivées premières x'(t) et y'(t), ce qui annule le vecteur vitesse."
+        "explanation": "Un point est stationnaire lorsque le vecteur vitesse $\\vec{V}(t_0) = (x'(t_0) ; y'(t_0))$ est nul."
       },
       {
-        "question": "Si x'(t_0) = 0 et y'(t_0) \\neq 0, quelle est la nature de la tangente en ce point ?",
+        "question": "Si $x'(t_0) = 2$ et $y'(t_0) = -6$, quelle est la pente de la tangente en $M(t_0)$ ?",
         "options": [
+          "$-\\frac{1}{3}$",
+          "$-3$",
+          "$3$",
+          "$-12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La pente vaut $m = \\frac{y'(t_0)}{x'(t_0)} = \\frac{-6}{2} = -3$."
+      },
+      {
+        "question": "Si $x'(t_0) = -4$ et $y'(t_0) = 0$, la tangente en $M(t_0)$ est :",
+        "options": [
+          "Verticale",
           "Horizontale",
           "Oblique",
-          "Verticale",
-          "Inexistante"
-        ],
-        "correctIndex": 2,
-        "explanation": "La pente de la tangente étant y'(t_0) / x'(t_0), si x' s'annule alors que y' est non nul, la tangente est parallèle à l'axe des ordonnées (verticale)."
-      },
-      {
-        "question": "Comment réduit-on l'intervalle d'étude si x(-t) = x(t) et y(-t) = -y(t) ?",
-        "options": [
-          "En étudiant l'intervalle [0, T/2] et par symétrie par rapport à l'axe (O, i)",
-          "En étudiant l'intervalle [-T/2, T/2] sans symétrie",
-          "En étudiant l'intervalle [0, T] par translation",
-          "En étudiant l'intervalle [t_0, t_0 + 2T]"
-        ],
-        "correctIndex": 0,
-        "explanation": "Les relations x(-t) = x(t) et y(-t) = -y(t) traduisent une symétrie par rapport à l'axe des abscisses, ce qui permet de restreindre l'étude aux t positifs."
-      },
-      {
-        "question": "Que vaut la période des fonctions cos(t) et sin(t) dans l'étude des courbes paramétrées trigonométriques ?",
-        "options": [
-          "pi / 2",
-          "pi",
-          "2 * pi",
-          "4 * pi"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les fonctions sinus et cosinus de base ont une période fondamentale égale à 2 * pi."
-      },
-      {
-        "question": "Quel est l'intérêt principal d'établir un tableau de variations double ?",
-        "options": [
-          "Calculer directement l'aire sous la courbe",
-          "Étudier simultanément le signe de x'(t) et y'(t) pour connaître le sens de parcours",
-          "Trouver les racines d'un polynôme de degré 3",
-          "Vérifier la continuité de la fonctionnelle"
+          "N’existe pas"
         ],
         "correctIndex": 1,
-        "explanation": "Le tableau double permet de visualiser clairement les variations de x et de y en fonction du paramètre t pour tracer correctement la courbe."
+        "explanation": "$\\vec{V}(t_0) = (-4 ; 0)$ est horizontal non nul : tangente horizontale."
+      },
+      {
+        "question": "Si $x(t) \\to 3$ et $y(t) \\to +\\infty$ quand $t \\to t_0$, la courbe admet :",
+        "options": [
+          "Une asymptote horizontale $y = 3$",
+          "Une asymptote verticale $x = 3$",
+          "Une asymptote oblique $y = 3x$",
+          "Aucune asymptote"
+        ],
+        "correctIndex": 1,
+        "explanation": "$x(t) \\to 3$ tandis que $y(t) \\to +\\infty$ correspond à l’asymptote verticale $x = 3$."
+      },
+      {
+        "question": "Quelle courbe décrit $x(t) = 5\\cos t$, $y(t) = 5\\sin t$ ($t \\in [0 ; 2\\pi[$) ?",
+        "options": [
+          "Une parabole",
+          "Le cercle de centre $O$ et de rayon $5$",
+          "Une droite",
+          "Une hyperbole"
+        ],
+        "correctIndex": 1,
+        "explanation": "$x^2 + y^2 = 25(\\cos^2 t + \\sin^2 t) = 25$ : cercle de centre $O$ et rayon $5$."
+      },
+      {
+        "question": "Si $x(t') = y(t)$ et $y(t') = x(t)$, la courbe est symétrique par rapport à :",
+        "options": [
+          "$(Ox)$",
+          "$(Oy)$",
+          "La droite $y = x$",
+          "La droite $y = -x$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Échanger l’abscisse et l’ordonnée correspond à la réflexion par rapport à la première bissectrice $y = x$."
+      },
+      {
+        "question": "Pour rechercher une asymptote oblique $y = ax + b$ quand $x(t), y(t) \\to \\infty$, comment calcule-t-on $a$ ?",
+        "options": [
+          "$a = \\lim \\frac{x(t)}{y(t)}$",
+          "$a = \\lim \\frac{y(t)}{x(t)}$",
+          "$a = \\lim (y(t) - x(t))$",
+          "$a = \\lim y'(t)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On calcule $a = \\lim \\frac{y(t)}{x(t)}$, puis $b = \\lim (y(t) - a x(t))$."
+      },
+      {
+        "question": "Sur un intervalle où $x'(t) < 0$ et $y'(t) > 0$, comment se déplace le point $M(t)$ ?",
+        "options": [
+          "Vers la droite et le haut",
+          "Vers la gauche et le haut",
+          "Vers la gauche et le bas",
+          "Vers la droite et le bas"
+        ],
+        "correctIndex": 1,
+        "explanation": "$x$ décroît (gauche) et $y$ croît (haut)."
+      },
+      {
+        "question": "Qu’est-ce qu’un point double d’une courbe paramétrée ?",
+        "options": [
+          "Un point où $x(t) = 2y(t)$",
+          "Un point atteint pour au moins deux valeurs distinctes $t_1 \\neq t_2$ du paramètre",
+          "Un point stationnaire",
+          "Un point à l’infini"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un point double vérifie $M(t_1) = M(t_2)$ avec $t_1 \\neq t_2$."
+      },
+      {
+        "question": "Si $x(t) = \\cos(2t)$ et $y(t) = \\sin(3t)$, quelle est la période commune minimale ?",
+        "options": [
+          "$\\pi$",
+          "$2\\pi$",
+          "$6\\pi$",
+          "$\\frac{2\\pi}{3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\cos(2t)$ a pour période $\\pi$ et $\\sin(3t)$ a pour période $\\frac{2\\pi}{3}$ ; leur plus petit multiple commun est $2\\pi$."
+      },
+      {
+        "question": "Au point stationnaire $M(t_0)$, comment trouve-t-on la pente $m$ de la tangente ?",
+        "options": [
+          "$m = 0$",
+          "$m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$",
+          "$m = x(t_0)/y(t_0)$",
+          "Il n’y a jamais de tangente"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est la limite de la pente de la sécante $(M(t_0) M(t))$ quand $t \\to t_0$."
       }
     ],
     "fiche_memo": [
-      "Une courbe paramétrée est définie par M(t) = (x(t), y(t)) dans un repère orthonormé.",
-      "Le vecteur vitesse est donné par v(t) = x'(t)i + y'(t)j.",
-      "Un point stationnaire vérifie x'(t_0) = 0 et y'(t_0) = 0.",
-      "Une tangente est horizontale si y'(t_0) = 0 avec x'(t_0) \\neq 0.",
-      "Une tangente est verticale si x'(t_0) = 0 avec y'(t_0) \\neq 0.",
-      "La périodicité et les symétries permettent de réduire l'intervalle d'étude du paramètre t."
+      "Réduire le domaine : période commune $T$, puis symétries ($(Ox)$, $(Oy)$, $O$, $y = x$).",
+      "Vecteur tangent : $\\vec{V}(t) = (x'(t) ; y'(t))$. Si $\\vec{V}(t_0) \\neq \\vec{0}$, pente $m = \\frac{y'(t_0)}{x'(t_0)}$.",
+      "Tangente horizontale : $y' = 0, x' \\neq 0$ ; tangente verticale : $x' = 0, y' \\neq 0$.",
+      "Point stationnaire ($x' = y' = 0$) : étudier $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$.",
+      "Asymptotes : $x \\to a, y \\to \\infty \\implies x = a$ ; $x \\to \\infty, y \\to b \\implies y = b$ ; $x, y \\to \\infty \\implies a = \\lim \\frac{y}{x}$, $b = \\lim(y - ax)$.",
+      "Toujours dresser un tableau de variations conjoint ($t, x', x, y, y'$) avant de tracer."
     ],
     "lexique": [
       {
         "terme": "Courbe paramétrée",
-        "definition": "Ensemble des points du plan dont les coordonnées sont des fonctions d'une variable réelle appelée paramètre."
+        "definition": "Ensemble des points $M(t) = (x(t) ; y(t))$ lorsque le paramètre $t$ parcourt un domaine $D \\subset \\mathbb{R}$."
       },
       {
-        "terme": "Vecteur vitesse",
-        "definition": "Vecteur dérivé du vecteur position par rapport au paramètre t, déterminant la direction du mouvement."
+        "terme": "Vecteur dérivé (vitesse)",
+        "definition": "Vecteur $\\vec{V}(t) = (x'(t) ; y'(t))$, tangent à la courbe en tout point régulier."
       },
       {
         "terme": "Point stationnaire",
-        "definition": "Point de la courbe où le vecteur vitesse est nul."
+        "definition": "Point $M(t_0)$ où le vecteur dérivé s’annule ($x'(t_0) = y'(t_0) = 0$)."
       },
       {
-        "terme": "Tableau de variations double",
-        "definition": "Tableau synoptique présentant l'évolution conjointe des coordonnées x(t) et y(t) selon le paramètre."
+        "terme": "Point de rebroussement",
+        "definition": "Point stationnaire où le mobile fait demi-tour (changement de sens simultané de $x$ et $y$)."
       },
       {
-        "terme": "Branche infinie",
-        "definition": "Comportement asymptotique d'une courbe lorsque le paramètre tend vers une valeur où x(t) ou y(t) tend vers l'infini."
+        "terme": "Point double",
+        "definition": "Point du plan atteint pour deux valeurs distinctes $t_1 \\neq t_2$ du paramètre."
+      },
+      {
+        "terme": "Tableau conjoint",
+        "definition": "Tableau unique rassemblant les variations simultanées de $x(t)$ et $y(t)$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Symétries",
+        "front": "Quelle symétrie donne $x(-t) = -x(t)$ et $y(-t) = y(t)$ ?",
+        "back": "Une symétrie par rapport à l’axe des ordonnées $(Oy)$."
+      },
+      {
+        "tag": "Tangente",
+        "front": "À quelle condition la tangente en $M(t_0)$ est-elle verticale ?",
+        "back": "$x'(t_0) = 0$ ET $y'(t_0) \\neq 0$."
+      },
+      {
+        "tag": "Pente",
+        "front": "Comment calculer la pente de la tangente en un point régulier ($x'(t_0) \\neq 0$) ?",
+        "back": "$m = \\frac{y'(t_0)}{x'(t_0)}$."
+      },
+      {
+        "tag": "Point stationnaire",
+        "front": "Que faire si $x'(t_0) = 0$ ET $y'(t_0) = 0$ ?",
+        "back": "Calculer $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ pour trouver la direction de la tangente."
+      },
+      {
+        "tag": "Asymptote oblique",
+        "front": "Comment déterminer une asymptote oblique quand $x(t), y(t) \\to \\infty$ ?",
+        "back": "Calculer $a = \\lim \\frac{y(t)}{x(t)}$ puis $b = \\lim(y(t) - a x(t))$."
+      },
+      {
+        "tag": "Paramétrisation",
+        "front": "Quelle courbe correspond à $x(t) = a\\cos t, y(t) = b\\sin t$ ?",
+        "back": "L’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude complète des courbes paramétrées dans le plan : réduction du domaine par symétries et périodicité, calcul du vecteur vitesse, tableau de variations double et détermination des tangentes et points stationnaires."
+    }
   },
   {
     "id": "tle-maths-20-coniques",
     "niveau": "terminale",
-    "serie": "S1-S3",
+    "serie": "S1",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 20,
     "titre_chapitre": "Les coniques : parabole, ellipse et hyperbole",
+    "resume_court": "Définition géométrique d’une conique par foyer $F$, directrice $(D)$ et excentricité $e > 0$, équations réduites et éléments caractéristiques de la parabole ($e = 1$), de l’ellipse ($0 < e < 1$) et de l’hyperbole ($e > 1$), définitions bifocales, tangentes et reconnaissance par forme canonique.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Définir une conique par un foyer F, une directrice (D) et une excentricité e.",
-      "Reconnaître et utiliser les équations réduites de la parabole, de l'ellipse et de l'hyperbole.",
-      "Déterminer les éléments caractéristiques : sommets, foyers, axes de symétrie, asymptotes et directrices.",
-      "Tracer et exploiter graphiquement ces courbes dans le plan rapporté à un repère orthonormé."
+      "Définir et classer une conique à partir d’un foyer $F$, d’une directrice $(D)$ et de son excentricité $e$ ($0 < e < 1$ ellipse, $e = 1$ parabole, $e > 1$ hyperbole).",
+      "Reconnaître et exploiter l’équation réduite de la parabole ($y^2 = 2px$ ou $x^2 = 2py$), de l’ellipse ($\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$) et de l’hyperbole ($\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$).",
+      "Déterminer tous les éléments caractéristiques (centre, sommets, foyers, directrices, excentricité, asymptotes) et l’équation de la tangente en un point $M_0$.",
+      "Identifier la nature et les caractéristiques d’une conique donnée par $Ax^2 + By^2 + Cx + Dy + E = 0$ par mise sous forme canonique."
     ],
     "prerequis": [
-      "Géométrie analytique du plan : repérage, cercles, droites et produits scalaires.",
-      "Nombres complexes et transformations géométriques simples.",
-      "Étude de fonctions usuelles et branches infinies (asymptotes)."
+      "Géométrie analytique du plan : distance d’un point à une droite, cercles, symétries.",
+      "Mise sous forme canonique d’un trinôme du second degré.",
+      "Courbes paramétrées et asymptotes obliques (Chapitre 19)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si une conique a une excentricité $e = \\frac{3}{5}$, quelle est sa nature ?",
+        "options": [
+          "Une parabole",
+          "Une ellipse",
+          "Une hyperbole",
+          "Un cercle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme $0 < e = 0,6 < 1$, la conique est une ellipse."
+      },
+      {
+        "question": "Pour l’ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, quelles sont les longueurs des demi-axes $a$ et $b$ ?",
+        "options": [
+          "$a = 25, b = 9$",
+          "$a = 5, b = 3$",
+          "$a = 3, b = 5$",
+          "$a = 10, b = 6$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a^2 = 25 \\implies a = 5$ et $b^2 = 9 \\implies b = 3$."
+      },
+      {
+        "question": "Laquelle de ces équations est celle d’une hyperbole ?",
+        "options": [
+          "$\\frac{x^2}{4} + \\frac{y^2}{9} = 1$",
+          "$\\frac{x^2}{4} - \\frac{y^2}{9} = 1$",
+          "$y^2 = 8x$",
+          "$x^2 + y^2 = 4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le signe $-$ entre les deux carrés caractérise l’hyperbole."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définition générale des coniques par foyer, directrice et excentricité",
-        "explication_complete": [
-          "Une conique est l'ensemble des points M du plan dont le rapport des distances à un point fixe appelé foyer F et à une droite fixe (D) appelée directrice (ne passant pas par F) est constant. Ce rapport constant est noté e et est appelé excentricité de la conique.",
-          "Soit F un point du plan et (D) une droite ne contenant pas F. Pour tout point M du plan, notons H le projeté orthogonal de M sur la droite (D). L'ensemble des points M tels que MF = e * MH (où e est un nombre réel strictement positif) est une conique de foyer F, de directrice (D) et d'excentricité e.",
-          "La nature de la conique dépend exclusivement de la valeur de l'excentricité e : si e = 1, la conique est une parabole ; si 0 < e < 1, la conique est une ellipse ; si e > 1, la conique est une hyperbole. Cette classification projective et métrique unifie l'étude de ces trois courbes."
+        "titre": "1. Définition foyer-directrice et classification des coniques",
+        "introduction": [
+          "Les coniques (parabole, ellipse, hyperbole) tirent leur nom de l’intersection d’un cône de révolution par un plan. Elles jouent un rôle majeur en physique : trajectoires des planètes autour du Soleil (ellipses), miroirs paraboliques, trajectoires de comètes (hyperboles)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Classification des coniques selon l'excentricité",
-            "contenu": "Soit e l'excentricité d'une conique définie par un foyer et une directrice. On a : e = 1 (Parabole), 0 < e < 1 (Ellipse), e > 1 (Hyperbole)."
+            "numero": "1.1",
+            "titre": "Définition par foyer $F$, directrice $(D)$ et excentricité $e > 0$",
+            "contenu": [
+              "Soient $F$ un point du plan (le foyer), $(D)$ une droite ne passant pas par $F$ (la directrice) et $e > 0$ un réel strictement positif (l’excentricité). La conique de foyer $F$, de directrice $(D)$ et d’excentricité $e$ est l’ensemble des points $M$ du plan tels que $\\frac{MF}{d(M, D)} = e$, c’est-à-dire $MF = e \\cdot MH$ (où $H$ est le projeté orthogonal de $M$ sur $(D)$).",
+              "L’axe focal est la droite passant par $F$ et perpendiculaire à $(D)$ : c’est toujours un axe de symétrie de la conique."
+            ],
+            "formules": [
+              "M \\in (\\Gamma) \\iff MF = e \\cdot d(M, D) \\qquad (e > 0)"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Reconnaissance d'une conique à partir de son équation cartésienne",
-            "contenu": "Pour identifier la nature d'une conique donnée par une équation quadratique générale sans termes en xy, on procède à la mise sous forme canonique (ou forme réduite) pour chaque variable par complétion des carrés."
+            "numero": "1.2",
+            "titre": "Classification selon la valeur de l’excentricité $e$",
+            "contenu": [
+              "La nature géométrique de la conique dépend uniquement de la position de $e$ par rapport à $1$ :"
+            ],
+            "tableau": {
+              "headers": [
+                "Excentricité $e$",
+                "Nature de la conique",
+                "Équation réduite (axe focal $(Ox)$)",
+                "Relation $a, b, c$ et $e$"
+              ],
+              "rows": [
+                [
+                  "$e = 1$",
+                  "Parabole",
+                  "$y^2 = 2px$ ($p > 0$)",
+                  "$F\\left(\\frac{p}{2} ; 0\\right)$, $(D) : x = -\\frac{p}{2}$"
+                ],
+                [
+                  "$0 < e < 1$",
+                  "Ellipse",
+                  "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$)",
+                  "$c = \\sqrt{a^2 - b^2}$, $e = \\frac{c}{a} < 1$"
+                ],
+                [
+                  "$e > 1$",
+                  "Hyperbole",
+                  "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$)",
+                  "$c = \\sqrt{a^2 + b^2}$, $e = \\frac{c}{a} > 1$"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": [
-          "MF = e \\cdot MH",
-          "\\frac{MF^2}{MH^2} = e^2"
         ]
       },
       {
-        "titre": "2. Étude détaillée de la parabole",
-        "explication_complete": [
-          "La parabole est l'ensemble des points M équidistants d'un point fixe F (le foyer) et d'une droite fixe (D) (la directrice). Son excentricité est exactement e = 1.",
-          "Dans un repère orthonormé bien choisi, l'équation réduite de la parabole de foyer F(p/2, 0) et de directrice d'équation x = -p/2 (où p est un paramètre réel strictement positif) s'écrit sous la forme y^2 = 2px.",
-          "Le sommet de la parabole est l'origine du repère O(0,0). L'axe des abscisses est l'axe de symétrie de la parabole. La tangente au sommet est l'axe des ordonnées. Pour tout point M(x, y) de la parabole, l'abscisse x est nécessairement positive ou nulle si p > 0."
+        "titre": "2. La parabole ($e = 1$)",
+        "introduction": [
+          "La parabole est l’ensemble des points équidistants d’un point fixe $F$ (le foyer) et d’une droite fixe $(D)$ (la directrice) : $MF = MH$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Équations réduites de la parabole",
-            "contenu": "Selon l'orientation de l'axe de symétrie, l'équation réduite d'une parabole de sommet O est soit y^2 = 2px, soit x^2 = 2py (avec p > 0)."
+            "numero": "2.1",
+            "titre": "Équation réduite $y^2 = 2px$ et éléments caractéristiques",
+            "contenu": [
+              "En notant $p = d(F, D) > 0$ le paramètre de la parabole, le sommet $S$ est le milieu de $[FK]$ (où $K$ est le projeté de $F$ sur $D$). Dans le repère orthonormé d’origine $S$ et d’axe $(Sx)$ dirigé par $\\overrightarrow{SF}$ : $F\\left(\\frac{p}{2} ; 0\\right)$ et $(D) : x = -\\frac{p}{2}$.",
+              "L’équation $MF^2 = MH^2$ donne $\\left(x - \\frac{p}{2}\\right)^2 + y^2 = \\left(x + \\frac{p}{2}\\right)^2$, qui se simplifie exactement en $y^2 = 2px$ !",
+              "Si l’axe focal est $(Oy)$, l’équation réduite devient $x^2 = 2py$ ($F(0 ; p/2)$, $(D) : y = -p/2$)."
+            ],
+            "formules": [
+              "y^2 = 2px \\; (p \\neq 0) : \\quad S(0;0),\\; F\\left(\\frac{p}{2} ; 0\\right),\\; (D) : x = -\\frac{p}{2}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Détermination des éléments d'une parabole",
-            "contenu": "Soit la parabole d'équation y^2 = 8x. On identifie 2p = 8, soit p = 4. Le foyer F a pour coordonnées (2, 0) et la directrice (D) a pour équation x = -2."
+            "numero": "2.2",
+            "titre": "Équation de la tangente en un point $M_0(x_0 ; y_0)$",
+            "contenu": [
+              "Règle mnémotechnique universelle (dédoublement des variables) : dans toute conique, on obtient l’équation de la tangente au point $M_0(x_0 ; y_0)$ de la courbe en remplaçant $x^2$ par $x x_0$, $y^2$ par $y y_0$, $x$ par $\\frac{x + x_0}{2}$ et $y$ par $\\frac{y + y_0}{2}$ !",
+              "Pour la parabole $y^2 = 2px$, la tangente en $M_0(x_0 ; y_0)$ a donc pour équation $y y_0 = p(x + x_0)$."
+            ],
+            "formules": [
+              "\\text{Tangente en } M_0(x_0 ; y_0) \\text{ à } y^2 = 2px : \\qquad y y_0 = p(x + x_0)"
+            ]
           }
-        ],
-        "formules": [
-          "y^2 = 2px",
-          "F\\left(\\frac{p}{2}, 0\\right)",
-          "(D) : x = -\\frac{p}{2}"
         ]
       },
       {
-        "titre": "3. Étude détaillée de l'ellipse",
-        "explication_complete": [
-          "L'ellipse est l'ensemble des points M du plan dont la somme des distances à deux points fixes F et F' (les foyers) est constante et strictement supérieure à la distance FF'. L'excentricité e vérifie 0 < e < 1.",
-          "Dans un repère orthonormé dont l'origine est le centre de l'ellipse (milieu de [FF']), l'équation réduite s'écrit \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b > 0. Le grand axe a pour longueur 2a et le petit axe a pour longueur 2b.",
-          "La relation fondamentale liant les paramètres a, b et c (où c est la distance du centre à l'un des foyers) est c^2 = a^2 - b^2. L'excentricité est alors donnée par le rapport e = c/a."
+        "titre": "3. L’ellipse ($0 < e < 1$)",
+        "introduction": [
+          "L’ellipse possède un centre de symétrie $O$, deux axes de symétrie perpendiculaires (grand axe et petit axe), deux foyers $F$ et $F'$, et deux directrices $(D)$ et $(D')$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Équation réduite et relation fondamentale de l'ellipse",
-            "contenu": "Pour une ellipse de grands axes portés par l'axe des abscisses : \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b. On a c^2 = a^2 - b^2 et e = \\frac{c}{a} < 1."
+            "numero": "3.1",
+            "titre": "Équation réduite $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ et éléments caractéristiques",
+            "contenu": [
+              "Cas $a > b > 0$ (axe focal $(Ox)$) : demi-distance focale $c = \\sqrt{a^2 - b^2}$ ; excentricité $e = \\frac{c}{a} \\in ]0 ; 1[$ ; sommets principaux $A(a ; 0), A'(-a ; 0)$ ; sommets secondaires $B(0 ; b), B'(0 ; -b)$ ; foyers $F(c ; 0), F'(-c ; 0)$ ; directrices $(D) : x = \\frac{a^2}{c}$ et $(D') : x = -\\frac{a^2}{c}$.",
+              "Cas $b > a > 0$ (axe focal $(Oy)$) : on échange les rôles de $a$ et $b$ : $c = \\sqrt{b^2 - a^2}$, $e = \\frac{c}{b}$, foyers $F(0 ; \\pm c)$ et directrices $y = \\pm\\frac{b^2}{c}$."
+            ],
+            "formules": [
+              "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\; (a > b) : \\quad c = \\sqrt{a^2 - b^2},\\; e = \\frac{c}{a},\\; F(\\pm c ; 0),\\; (D) : x = \\pm\\frac{a^2}{c}",
+              "\\text{Paramétrisation : } \\begin{cases} x(t) = a\\cos t \\\\ y(t) = b\\sin t \\end{cases}, \\qquad \\text{Tangente en } M_0 : \\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre grand axe et petit axe",
-            "contenu": "Il ne faut jamais confondre a et b. Le paramètre a est toujours le plus grand dénominateur dans l'équation réduite lorsque l'ellipse est horizontale (a > b)."
+            "numero": "3.2",
+            "titre": "Définition bifocale de l’ellipse : $MF + MF' = 2a$",
+            "contenu": [
+              "L’ellipse de foyers $F, F'$ ($FF' = 2c$) et de grand axe $2a > 2c$ est exactement l’ensemble des points $M$ du plan tels que la SOMME des distances aux deux foyers soit constante égale à $2a$ : $MF + MF' = 2a$ (c’est la construction dite « du jardinier » avec une ficelle tendue de longueur $2a$)."
+            ],
+            "demonstration": {
+              "titre": "Preuve directe de $MF + MF' = 2a$ à partir de $MF = e \\cdot MH$",
+              "etapes": [
+                "Pour tout point $M(x ; y)$ de l’ellipse, $|x| \\le a < \\frac{a^2}{c}$, donc $M$ est situé entre les deux directrices $x = -\\frac{a^2}{c}$ et $x = \\frac{a^2}{c}$.",
+                "On a $MF = e\\left(\\frac{a^2}{c} - x\\right) = a - ex$ et $MF' = e\\left(x + \\frac{a^2}{c}\\right) = a + ex$.",
+                "En additionnant : $MF + MF' = (a - ex) + (a + ex) = 2a$."
+              ],
+              "conclusion": "Tout point de l’ellipse vérifie bien $MF + MF' = 2a$."
+            }
           }
-        ],
-        "formules": [
-          "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1",
-          "c^2 = a^2 - b^2",
-          "e = \\frac{c}{a}"
         ]
       },
       {
-        "titre": "4. Étude détaillée de l'hyperbole",
-        "explication_complete": [
-          "L'hyperbole est l'ensemble des points M du plan dont la valeur absolue de la différence des distances à deux points fixes F et F' (les foyers) est constante et strictement inférieure à la distance FF'. Son excentricité e est strictement supérieure à 1.",
-          "Dans un repère orthonormé centré au milieu du segment [FF'], l'équation réduite s'écrit \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1. L'hyperbole possède deux branches infinies et deux asymptotes obliques d'équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x.",
-          "La relation fondamentale pour l'hyperbole est c^2 = a^2 + b^2, avec c la distance focale et e = c/a > 1."
+        "titre": "4. L’hyperbole ($e > 1$) et reconnaissance par forme canonique",
+        "introduction": [
+          "Contrairement à l’ellipse qui est une courbe fermée et bornée, l’hyperbole possède deux branches infinies symétriques encadrées par deux asymptotes obliques."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Éléments caractéristiques de l'hyperbole",
-            "contenu": "Pour l'hyperbole d'équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, les foyers sont F(c, 0) et F'(-c, 0) avec c^2 = a^2 + b^2. Les asymptotes ont pour équations y = \\pm \\frac{b}{a}x."
+            "numero": "4.1",
+            "titre": "Équation réduite $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, asymptotes et définition bifocale",
+            "contenu": [
+              "Pour l’hyperbole d’axe focal $(Ox)$ d’équation $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$) : $c = \\sqrt{a^2 + b^2} > a$ ; excentricité $e = \\frac{c}{a} > 1$ ; sommets $A(a ; 0), A'(-a ; 0)$ ; foyers $F(c ; 0), F'(-c ; 0)$ ; directrices $x = \\pm\\frac{a^2}{c}$.",
+              "Asymptotes : les deux droites passant par le centre $O$ d’équations $y = \\frac{b}{a}x$ et $y = -\\frac{b}{a}x$ (on les retient immédiatement en remplaçant le $1$ par $0$ : $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 0$ !). Si $a = b$, les asymptotes sont perpendiculaires : l’hyperbole est dite ÉQUILATÈRE ($e = \\sqrt{2}$).",
+              "Définition bifocale : $M$ appartient à l’hyperbole si et seulement si $|MF - MF'| = 2a$."
+            ],
+            "formules": [
+              "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 : \\quad c = \\sqrt{a^2 + b^2},\\; e = \\frac{c}{a},\\; \\text{Asymptotes } y = \\pm\\frac{b}{a}x",
+              "|MF - MF'| = 2a, \\qquad \\text{Tangente en } M_0 : \\frac{x x_0}{a^2} - \\frac{y y_0}{b^2} = 1"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Tracé d'une hyperbole",
-            "contenu": "Pour tracer proprement une hyperbole, on commence par dessiner le rectangle de dimensions 2a sur 2b centré à l'origine, dont les diagonales forment les asymptotes, puis on place les sommets S_1(a, 0) et S_2(-a, 0)."
+            "numero": "4.2",
+            "titre": "Reconnaître $Ax^2 + By^2 + Cx + Dy + E = 0$ par mise sous forme canonique",
+            "contenu": [
+              "Au Baccalauréat S1, une conique est souvent donnée sous forme développée $Ax^2 + By^2 + Cx + Dy + E = 0$. On complète les carrés en $x$ et en $y$ pour effectuer une translation de repère $X = x - x_\\Omega$, $Y = y - y_\\Omega$ et retrouver une équation réduite !"
+            ],
+            "exemple_resolu": {
+              "titre": "Mise sous forme canonique et caractérisation d’une conique (type BAC S1)",
+              "enonce": "Identifier la conique $(\\Gamma) : 4x^2 + 9y^2 - 16x + 18y - 11 = 0$ et donner son centre, ses sommets, ses foyers et son excentricité.",
+              "etapes": [
+                "1) Regroupement : $4(x^2 - 4x) + 9(y^2 + 2y) = 11$.",
+                "2) Formes canoniques : $4[(x - 2)^2 - 4] + 9[(y + 1)^2 - 1] = 11 \\iff 4(x - 2)^2 + 9(y + 1)^2 = 11 + 16 + 9 = 36$.",
+                "3) Division par $36$ : $\\frac{(x - 2)^2}{9} + \\frac{(y + 1)^2}{4} = 1$. En posant $X = x - 2$ et $Y = y + 1$ : $\\frac{X^2}{3^2} + \\frac{Y^2}{2^2} = 1$.",
+                "4) C’est l’ellipse de centre $\\Omega(2 ; -1)$, d’axe focal horizontal ($y = -1$), avec $a = 3$, $b = 2$, $c = \\sqrt{9 - 4} = \\sqrt{5}$ et $e = \\frac{\\sqrt{5}}{3}$.",
+                "5) Sommets : $(2 \\pm 3 ; -1) = (5 ; -1)$ et $(-1 ; -1)$ ; $(2 ; -1 \\pm 2) = (2 ; 1)$ et $(2 ; -3)$. Foyers : $(2 \\pm \\sqrt{5} ; -1)$."
+              ],
+              "verification": "Pour le sommet $(5 ; -1)$ : $4(25) + 9(1) - 16(5) + 18(-1) - 11 = 100 + 9 - 80 - 18 - 11 = 0$."
+            }
           }
-        ],
-        "formules": [
-          "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1",
-          "c^2 = a^2 + b^2",
-          "y = \\pm \\frac{b}{a}x"
         ]
       }
     ],
@@ -57170,164 +58678,279 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance et foyers d'une parabole à Dakar",
-        "enonce": "Dans le cadre de l'aménagement d'un projecteur parabolique pour un stade municipal à Dakar, la coupe longitudinale est modélisée par l'équation y^2 = 12x dans un repère orthonormé (unité : le mètre). Déterminer le paramètre p, les coordonnées du foyer F ainsi que l'équation de la droite directrice (D).",
+        "titre": "Éléments caractéristiques d’une parabole et tangente",
+        "enonce": "Soit la parabole $(\\mathcal{P}) : y^2 = 8x$.\n1) Déterminer son paramètre $p$, son sommet $S$, son foyer $F$ et sa directrice $(D)$.\n2) Vérifier que $M_0(2 ; 4) \\in (\\mathcal{P})$ et donner l’équation de la tangente en $M_0$.",
         "corrige_etapes": [
-          "1. Identification de l'équation de la parabole à la forme canonique y^2 = 2px.",
-          "2. On a 2p = 12, ce qui donne p = 6 mètres.",
-          "3. Le foyer F a pour coordonnées (p/2, 0), soit F(3, 0).",
-          "4. La directrice (D) a pour équation x = -p/2, soit x = -3."
+          "1) $2p = 8 \\implies p = 4$. Sommet $S(0 ; 0)$, foyer $F(2 ; 0)$ et directrice $(D) : x = -2$.",
+          "2) $4^2 = 16 = 8(2)$, donc $M_0 \\in (\\mathcal{P})$. Tangente : $y y_0 = p(x + x_0) \\iff 4y = 4(x + 2) \\iff y = x + 2$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Paramètres d'une ellipse à Saint-Louis",
-        "enonce": "Un bassin horticole elliptique à Saint-Louis a pour équation réduite \\frac{x^2}{25} + \\frac{y^2}{16} = 1 dans un repère orthonormé (en mètres). Déterminer les longueurs des demi-axes, la distance focale c, l'excentricité e et les coordonnées des foyers.",
+        "titre": "Éléments caractéristiques d’une ellipse d’axe focal vertical",
+        "enonce": "Soit l’ellipse $(\\mathcal{E}) : \\frac{x^2}{9} + \\frac{y^2}{25} = 1$.\nDéterminer son axe focal, $a, b, c$, son excentricité $e$, ses foyers et ses directrices.",
         "corrige_etapes": [
-          "1. Par identification avec \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1, on trouve a^2 = 25 donc a = 5, et b^2 = 16 donc b = 4.",
-          "2. Calcul de la distance focale c grâce à la relation c^2 = a^2 - b^2 = 25 - 16 = 9, soit c = 3.",
-          "3. Calcul de l'excentricité : e = c / a = 3 / 5 = 0,6 (donc 0 < 0,6 < 1, c'est bien une ellipse).",
-          "4. Les foyers ont pour coordonnées F(3, 0) et F'(-3, 0)."
+          "Ici $a = 3 < b = 5$, donc l’axe focal est l’axe VERTICAL $(Oy)$ !",
+          "$c = \\sqrt{b^2 - a^2} = \\sqrt{25 - 9} = 4$. Excentricité : $e = \\frac{c}{b} = \\frac{4}{5} = 0,8$.",
+          "Foyers : $F(0 ; 4)$ et $F'(0 ; -4)$. Directrices : $y = \\frac{b^2}{c} = \\frac{25}{4}$ et $y = -\\frac{25}{4}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Étude d'une hyperbole et de ses asymptotes",
-        "enonce": "Dans le plan muni d'un repère orthonormé, on considère la conique d'équation \\frac{x^2}{9} - \\frac{y^2}{16} = 1. 1) Préciser la nature de cette conique et ses sommets. 2) Calculer son excentricité e. 3) Déterminer les équations de ses asymptotes obliques.",
+        "type": "Application",
+        "titre": "Étude complète d’une hyperbole",
+        "enonce": "Soit l’hyperbole $(\\mathcal{H}) : \\frac{x^2}{16} - \\frac{y^2}{9} = 1$.\nDéterminer les sommets, les foyers, l’excentricité, les directrices et les asymptotes de $(\\mathcal{H})$.",
         "corrige_etapes": [
-          "1. L'équation est de la forme \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 avec a^2 = 9 et b^2 = 16. C'est une hyperbole de sommets S_1(3, 0) et S_2(-3, 0).",
-          "2. On calcule c^2 = a^2 + b^2 = 9 + 16 = 25, donc c = 5. L'excentricité vaut e = c / a = 5 / 3 (e > 1).",
-          "3. Les asymptotes ont pour équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x, soit y = \\frac{4}{3}x et y = -\\frac{4}{3}x."
+          "$a = 4$, $b = 3$, donc $c = \\sqrt{16 + 9} = 5$ et $e = \\frac{5}{4} = 1,25 > 1$.",
+          "Sommets : $A(4 ; 0), A'(-4 ; 0)$. Foyers : $F(5 ; 0), F'(-5 ; 0)$. Directrices : $x = \\pm\\frac{16}{5} = \\pm 3,2$.",
+          "Asymptotes : $y = \\frac{3}{4}x$ et $y = -\\frac{3}{4}x$."
         ],
         "necessite_schema": true,
-        "description_schema": "Tracé de l'hyperbole avec ses deux branches, le rectangle central de dimensions 6 sur 8, les diagonales représentant les asymptotes et les foyers placés sur l'axe des abscisses."
+        "description_schema": "Hyperbole x^2/16 - y^2/9 = 1 avec ses sommets (±4;0), foyers (±5;0) et ses deux asymptotes y = ±3/4 x."
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème de synthèse sur les coniques au Baccalauréat S1",
-        "enonce": "On considère la courbe (C) d'équation 4x^2 - 9y^2 - 36 = 0 dans le plan rapporté à un repère orthonormé. 1) Mettre cette équation sous forme réduite. 2) Identifier la nature de (C). 3) Déterminer ses sommets, ses foyers et l'équation de ses tangentes aux sommets principaux.",
+        "type": "Approfondissement",
+        "titre": "Conique définie par foyer, directrice et excentricité",
+        "enonce": "Déterminer l’équation cartésienne de la conique de foyer $F(1 ; 0)$, de directrice $(D) : x = 4$ et d’excentricité $e = \\frac{1}{2}$.",
         "corrige_etapes": [
-          "1. On isole les termes constants : 4x^2 - 9y^2 = 36. En divisant le tout par 36, on obtient \\frac{4x^2}{36} - \\frac{9y^2}{36} = 1, soit \\frac{x^2}{9} - \\frac{y^2}{4} = 1.",
-          "2. Cette équation réduite correspond à une hyperbole horizontale de centre O(0,0).",
-          "3. On a a^2 = 9 (donc a = 3) et b^2 = 4 (donc b = 2). Les sommets principaux sont S_1(3, 0) et S_2(-3, 0). Les tangentes en ces sommets sont verticales et ont pour équations x = 3 et x = -3.",
-          "4. Pour les foyers, c^2 = a^2 + b^2 = 9 + 4 = 13, donc c = \\sqrt{13}. Les foyers sont F(\\sqrt{13}, 0) et F'(-\\sqrt{13}, 0)."
+          "$MF = \\frac{1}{2} d(M, D) \\iff MF^2 = \\frac{1}{4}(x - 4)^2 \\iff (x - 1)^2 + y^2 = \\frac{1}{4}(x^2 - 8x + 16)$.",
+          "$4(x^2 - 2x + 1 + y^2) = x^2 - 8x + 16 \\iff 3x^2 + 4y^2 = 12 \\iff \\frac{x^2}{4} + \\frac{y^2}{3} = 1$.",
+          "C’est l’ellipse centrée en $O$ avec $a = 2$, $b = \\sqrt{3}$, $c = 1$ et $e = \\frac{1}{2}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Représentation graphique de l'hyperbole d'équation 4x^2 - 9y^2 = 36 avec mise en évidence des foyers, des sommets et des asymptotes."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Mise sous forme canonique d’une hyperbole translatée (type BAC S1)",
+        "enonce": "Déterminer la nature et tous les éléments caractéristiques de $(\\Gamma) : 9x^2 - 16y^2 + 18x + 64y - 199 = 0$.",
+        "corrige_etapes": [
+          "$9(x^2 + 2x) - 16(y^2 - 4y) = 199 \\iff 9[(x + 1)^2 - 1] - 16[(y - 2)^2 - 4] = 199$.",
+          "$9(x + 1)^2 - 16(y - 2)^2 = 199 + 9 - 64 = 144 \\iff \\frac{(x + 1)^2}{16} - \\frac{(y - 2)^2}{9} = 1$.",
+          "Hyperbole de centre $\\Omega(-1 ; 2)$, $a = 4$, $b = 3$, $c = 5$, $e = \\frac{5}{4}$. Sommets : $(3 ; 2)$ et $(-5 ; 2)$. Foyers : $(4 ; 2)$ et $(-6 ; 2)$. Asymptotes : $y - 2 = \\pm\\frac{3}{4}(x + 1)$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Propriété optique de la parabole (type BAC S1)",
+        "enonce": "Soit $(\\mathcal{P}) : y^2 = 2px$ ($p > 0$) de foyer $F(p/2 ; 0)$, et $M_0(x_0 ; y_0) \\in (\\mathcal{P})$ ($y_0 \\neq 0$). La tangente $(T)$ en $M_0$ coupe l’axe $(Ox)$ en $K$. Montrer que le triangle $FKM_0$ est isocèle en $F$ ($FK = FM_0$).",
+        "corrige_etapes": [
+          "Équation de $(T)$ : $y y_0 = p(x + x_0)$. En $y = 0$, $x_K = -x_0$, donc $K(-x_0 ; 0)$.",
+          "Distance $FK = \\left|\\frac{p}{2} - (-x_0)\\right| = x_0 + \\frac{p}{2}$ (car $x_0 > 0$).",
+          "Par définition foyer-directrice de la parabole ($e = 1$, directrice $x = -\\frac{p}{2}$) : $FM_0 = d(M_0, D) = x_0 + \\frac{p}{2} = FK$. Le triangle $FKM_0$ est donc isocèle en $F$ (principe des antennes paraboliques !)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est l'excentricité d'une parabole ?",
+        "question": "Pour quelle valeur de l’excentricité $e$ obtient-on une parabole ?",
         "options": [
-          "e = 0",
-          "0 < e < 1",
-          "e = 1",
-          "e > 1"
+          "$e = 0$",
+          "$0 < e < 1$",
+          "$e = 1$",
+          "$e > 1$"
         ],
         "correctIndex": 2,
-        "explanation": "Par définition, une parabole est l'ensemble des points équidistants d'un foyer et d'une directrice, ce qui correspond à une excentricité e égale à 1."
+        "explanation": "La parabole correspond exactement à $e = 1$ ($MF = MH$)."
       },
       {
-        "question": "Pour une ellipse d'équation \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b, que vaut la relation fondamentale ?",
+        "question": "Pour l’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$), quelle relation donne la demi-distance focale $c$ ?",
         "options": [
-          "c^2 = a^2 + b^2",
-          "c^2 = a^2 - b^2",
-          "c^2 = b^2 - a^2",
-          "c = a + b"
+          "$c^2 = a^2 + b^2$",
+          "$c^2 = a^2 - b^2$",
+          "$c = a - b$",
+          "$c^2 = b^2 - a^2$"
         ],
         "correctIndex": 1,
-        "explanation": "Pour l'ellipse, la distance focale c vérifie c^2 = a^2 - b^2, car le demi-grand axe a est supérieur au demi-petit axe b et à la distance focale c."
+        "explanation": "Dans l’ellipse ($a > b$), on a $c^2 = a^2 - b^2$ (et $c < a$)."
       },
       {
-        "question": "Quelle courbe admet pour équation réduite y^2 = 2px avec p > 0 ?",
+        "question": "Pour l’hyperbole $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, quelle relation donne $c$ ?",
         "options": [
-          "Un cercle",
-          "Une ellipse",
-          "Une parabole",
-          "Une hyperbole"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'équation y^2 = 2px est l'équation réduite canonique d'une parabole de sommet l'origine et d'axe focal l'axe des abscisses."
-      },
-      {
-        "question": "L'excentricité e d'une hyperbole vérifie quelle condition ?",
-        "options": [
-          "e = 1",
-          "0 < e < 1",
-          "e > 1",
-          "e < 0"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'hyperbole se caractérise par une excentricité strictement supérieure à 1 (e > 1)."
-      },
-      {
-        "question": "Quelles sont les équations des asymptotes de l'hyperbole d'équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 ?",
-        "options": [
-          "y = \\pm \\frac{a}{b}x",
-          "y = \\pm \\frac{b}{a}x",
-          "y = \\pm x",
-          "y = \\pm \\frac{c}{a}x"
+          "$c^2 = a^2 - b^2$",
+          "$c^2 = a^2 + b^2$",
+          "$c = a + b$",
+          "$c^2 = |a^2 - b^2|$"
         ],
         "correctIndex": 1,
-        "explanation": "Les asymptotes obliques d'une telle hyperbole ont pour équations y = \\frac{b}{a}x et y = -\\frac{b}{a}x."
+        "explanation": "Dans l’hyperbole, $c^2 = a^2 + b^2$ (donc $c > a$ et $e = \\frac{c}{a} > 1$)."
       },
       {
-        "question": "Si l'excentricité e d'une conique est 0,5, de quelle conique s'agit-il ?",
+        "question": "Quelles sont les asymptotes de l’hyperbole $\\frac{x^2}{4} - \\frac{y^2}{9} = 1$ ?",
         "options": [
-          "Une parabole",
+          "$y = \\pm\\frac{2}{3}x$",
+          "$y = \\pm\\frac{3}{2}x$",
+          "$y = \\pm\\frac{9}{4}x$",
+          "$y = \\pm x$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a = 2, b = 3 \\implies y = \\pm\\frac{b}{a}x = \\pm\\frac{3}{2}x$."
+      },
+      {
+        "question": "Quelle est l’excentricité de toute hyperbole équilatère ($a = b$) ?",
+        "options": [
+          "$1$",
+          "$\\sqrt{2}$",
+          "$2$",
+          "$\\frac{\\sqrt{2}}{2}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$c = \\sqrt{a^2 + a^2} = a\\sqrt{2}$, donc $e = \\frac{c}{a} = \\sqrt{2}$."
+      },
+      {
+        "question": "Quel est le foyer de la parabole $y^2 = 12x$ ?",
+        "options": [
+          "$F(12 ; 0)$",
+          "$F(6 ; 0)$",
+          "$F(3 ; 0)$",
+          "$F(0 ; 3)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$2p = 12 \\implies p = 6 \\implies \\frac{p}{2} = 3$, donc $F(3 ; 0)$."
+      },
+      {
+        "question": "Quelle est la définition bifocale d’une ellipse de foyers $F, F'$ et de grand axe $2a$ ?",
+        "options": [
+          "$|MF - MF'| = 2a$",
+          "$MF + MF' = 2a$",
+          "$MF \\cdot MF' = a^2$",
+          "$MF = MF'$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La somme des distances aux deux foyers est constante égale à $2a$."
+      },
+      {
+        "question": "Quelle est la tangente en $M_0(x_0 ; y_0)$ à l’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ?",
+        "options": [
+          "$\\frac{x}{a^2} + \\frac{y}{b^2} = 1$",
+          "$\\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1$",
+          "$\\frac{x x_0}{a^2} - \\frac{y y_0}{b^2} = 1$",
+          "$y y_0 = a(x + x_0)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par dédoublement des variables : $\\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1$."
+      },
+      {
+        "question": "Pour l’ellipse $\\frac{x^2}{4} + \\frac{y^2}{16} = 1$, quel est l’axe focal ?",
+        "options": [
+          "L’axe $(Ox)$",
+          "L’axe $(Oy)$",
+          "La droite $y = x$",
+          "Aucun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme $16 > 4$ (dénominateur de $y^2$ plus grand), le grand axe et les foyers sont sur $(Oy)$."
+      },
+      {
+        "question": "Quelle est la nature de la courbe d’équation $2x^2 - 3y^2 + 4x - 6y + 1 = 0$ ?",
+        "options": [
           "Une ellipse",
+          "Une parabole",
           "Une hyperbole",
-          "Une droite"
+          "Un cercle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les coefficients de $x^2$ ($+2$) et de $y^2$ ($-3$) sont de signes contraires : c’est une hyperbole."
+      },
+      {
+        "question": "Quelles sont les directrices de l’ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ ?",
+        "options": [
+          "$x = \\pm\\frac{25}{3}$",
+          "$x = \\pm\\frac{16}{3}$",
+          "$x = \\pm 3$",
+          "$y = \\pm\\frac{25}{3}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$a = 5, b = 4, c = 3$, donc les directrices sont $x = \\pm\\frac{a^2}{c} = \\pm\\frac{25}{3}$."
+      },
+      {
+        "question": "Quelle est l’équation de la directrice de la parabole $x^2 = 4y$ ?",
+        "options": [
+          "$x = -1$",
+          "$y = -1$",
+          "$y = 1$",
+          "$y = -2$"
         ],
         "correctIndex": 1,
-        "explanation": "Puisque 0 < 0,5 < 1, la conique est nécessairement une ellipse."
+        "explanation": "$2p = 4 \\implies p = 2$, axe focal $(Oy)$, foyer $F(0 ; 1)$ et directrice $y = -\\frac{p}{2} = -1$."
       }
     ],
     "fiche_memo": [
-      "Une conique est définie par la relation MF = e \\cdot MH (F : foyer, (D) : directrice, e : excentricité).",
-      "Parabole (e = 1) : Équation y^2 = 2px, foyer F(p/2, 0), directrice x = -p/2.",
-      "Ellipse (0 < e < 1) : Équation \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 avec a > b, relation c^2 = a^2 - b^2, excentricité e = c/a.",
-      "Hyperbole (e > 1) : Équation \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, relation c^2 = a^2 + b^2, asymptotes y = \\pm \\frac{b}{a}x.",
-      "Le paramètre p d'une parabole représente la distance entre le foyer et la directrice.",
-      "La maîtrise de la mise sous forme canonique par complétion des carrés est indispensable pour identifier une conique dont l'équation comporte des termes en x et y."
+      "Définition : $MF = e \\cdot d(M, D)$ ($0 < e < 1$ ellipse, $e = 1$ parabole, $e > 1$ hyperbole).",
+      "Parabole $y^2 = 2px$ : $S(0;0)$, $F(p/2;0)$, $(D) : x = -p/2$, tangente $y y_0 = p(x + x_0)$.",
+      "Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) : $c = \\sqrt{a^2 - b^2}$, $e = \\frac{c}{a}$, $F(\\pm c;0)$, $x = \\pm\\frac{a^2}{c}$, $MF + MF' = 2a$.",
+      "Hyperbole $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ : $c = \\sqrt{a^2 + b^2}$, $e = \\frac{c}{a}$, asymptotes $y = \\pm\\frac{b}{a}x$, $|MF - MF'| = 2a$.",
+      "Dédoublement des variables pour la tangente en $M_0$ : $x^2 \\to x x_0$, $y^2 \\to y y_0$, $x \\to \\frac{x+x_0}{2}$.",
+      "Forme développée $Ax^2 + By^2 + Cx + Dy + E = 0$ : compléter les carrés pour identifier centre et axe focal."
     ],
     "lexique": [
       {
-        "terme": "Conique",
-        "definition": "Courbe plane obtenue par l'intersection d'un cône de révolution par un plan."
+        "terme": "Excentricité $e$",
+        "definition": "Rapport constant $e = \\frac{MF}{d(M, D)} > 0$ qui détermine la nature et l’aplatissement de la conique."
       },
       {
-        "terme": "Foyer",
-        "definition": "Point fixe utilisé dans la définition géométrique métrique d'une conique."
+        "terme": "Foyer et directrice",
+        "definition": "Point fixe $F$ et droite fixe $(D)$ définissant la conique via $MF = e \\cdot d(M, D)$."
       },
       {
-        "terme": "Directrice",
-        "definition": "Droite fixe associée au foyer pour définir la conique par le rapport de distance e."
+        "terme": "Parabole",
+        "definition": "Conique d’excentricité $e = 1$, d’équation réduite $y^2 = 2px$ (ou $x^2 = 2py$)."
       },
       {
-        "terme": "Excentricité",
-        "definition": "Nombre réel positif e caractérisant la forme et la nature d'une conique."
+        "terme": "Ellipse",
+        "definition": "Conique fermée d’excentricité $0 < e < 1$, lieu des points vérifiant $MF + MF' = 2a$."
       },
       {
-        "terme": "Asymptote",
-        "definition": "Droite vers laquelle une branche de courbe infinie s'approche indéfiniment."
+        "terme": "Hyperbole",
+        "definition": "Conique à deux branches infinies d’excentricité $e > 1$, lieu des points vérifiant $|MF - MF'| = 2a$."
       },
       {
-        "terme": "Sommet",
-        "definition": "Point d'intersection d'une conique avec ses axes de symétrie principaux."
+        "terme": "Hyperbole équilatère",
+        "definition": "Hyperbole dont les asymptotes sont perpendiculaires ($a = b$, $e = \\sqrt{2}$)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Classification",
+        "front": "Comment classer une conique selon son excentricité $e$ ?",
+        "back": "$0 < e < 1$ : ellipse ; $e = 1$ : parabole ; $e > 1$ : hyperbole."
+      },
+      {
+        "tag": "Ellipse vs Hyperbole",
+        "front": "Quelle différence entre $c$ dans l’ellipse ($a > b$) et dans l’hyperbole ?",
+        "back": "Ellipse : $c = \\sqrt{a^2 - b^2}$ ($c < a$) ; Hyperbole : $c = \\sqrt{a^2 + b^2}$ ($c > a$)."
+      },
+      {
+        "tag": "Asymptotes",
+        "front": "Comment retrouver instantanément les asymptotes de $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ?",
+        "back": "Remplacer $1$ par $0$ : $\\frac{x^2}{a^2} = \\frac{y^2}{b^2} \\iff y = \\pm\\frac{b}{a}x$."
+      },
+      {
+        "tag": "Parabole",
+        "front": "Quels sont le foyer et la directrice de $y^2 = 2px$ ?",
+        "back": "$F\\left(\\frac{p}{2} ; 0\\right)$ et $(D) : x = -\\frac{p}{2}$."
+      },
+      {
+        "tag": "Tangente",
+        "front": "Quelle règle donne la tangente en $M_0(x_0 ; y_0)$ à toute conique ?",
+        "back": "Le dédoublement des variables : $x^2 \\to x x_0$, $y^2 \\to y y_0$, $x \\to \\frac{x+x_0}{2}$, $y \\to \\frac{y+y_0}{2}$."
+      },
+      {
+        "tag": "Bifocale",
+        "front": "Quelles sont les définitions bifocales de l’ellipse et de l’hyperbole ?",
+        "back": "Ellipse : $MF + MF' = 2a$ ; Hyperbole : $|MF - MF'| = 2a$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude complète des coniques (parabole, ellipse, hyperbole) via leur définition par foyer, directrice et excentricité, ainsi que leurs équations réduites et éléments caractéristiques."
+    }
   },
   {
     "id": "tle-pc-01-cinematique-point",

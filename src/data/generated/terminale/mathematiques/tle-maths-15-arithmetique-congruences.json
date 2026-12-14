@@ -1,94 +1,195 @@
 {
   "id": "tle-maths-15-arithmetique-congruences",
   "niveau": "terminale",
-  "serie": "S1-S3",
+  "serie": "S1",
   "matiere": "mathematiques",
+  "partie": "Partie 4 : Arithmétique (Série S1)",
   "numero_chapitre": 15,
   "titre_chapitre": "Arithmétique (1) : divisibilité et congruences",
+  "resume_court": "Divisibilité dans $\\mathbb{Z}$, combinaisons linéaires, division euclidienne ($0 \\le r < b$), congruences modulo $n$, compatibilité avec les opérations, calcul des restes de grandes puissances, critères de divisibilité (3, 9, 11) et résolution d’équations de congruence.",
   "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Effectuer la division euclidienne de a par b > 0 dans Z (0 <= r < b)",
-    "Maîtriser les propriétés de la congruence modulo n (addition, multiplication, puissance)",
-    "Résoudre des équations de congruence",
-    "Déterminer des restes de grandes puissances"
+    "Maîtriser la relation de divisibilité dans $\\mathbb{Z}$ et la méthode des combinaisons linéaires pour résoudre des problèmes de divisibilité.",
+    "Effectuer une division euclidienne dans $\\mathbb{Z}$ (y compris pour un dividende négatif en respectant $0 \\le r < b$).",
+    "Utiliser les propriétés des congruences modulo $n$ pour déterminer le reste de grandes puissances ($a^k \\pmod n$) et démontrer les critères de divisibilité.",
+    "Résoudre des équations de congruence $ax \\equiv b \\pmod n$ à l’aide de tableaux de congruences ou d’un inverse modulaire."
   ],
   "prerequis": [
-    "Ensemble des entiers relatifs Z",
-    "Notions de base sur les multiples et diviseurs",
-    "Calcul littéral et raisonnement par récurrence"
+    "Ensemble des entiers relatifs $\\mathbb{Z}$ et opérations usuelles.",
+    "Notions de multiple, diviseur et nombre premier (collège / Seconde).",
+    "Raisonnement par récurrence et par disjonction de cas."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le reste de la division euclidienne de $29$ par $6$ ?",
+      "options": ["$4$", "$5$", "$1$", "$-1$"],
+      "correctIndex": 1,
+      "explanation": "$29 = 6 \\times 4 + 5$ avec $0 \\le 5 < 6$, donc le reste est $5$."
+    },
+    {
+      "question": "Quel est le reste de la division euclidienne de $-17$ par $5$ ?",
+      "options": ["$-2$", "$2$", "$3$", "$4$"],
+      "correctIndex": 2,
+      "explanation": "Le reste doit vérifier $0 \\le r < 5$ : $-17 = 5 \\times (-4) + 3$, donc $r = 3$."
+    },
+    {
+      "question": "Si $a \\equiv 2 \\pmod 5$, à quoi est congru $a^2$ modulo $5$ ?",
+      "options": ["$2$", "$4$", "$0$", "$1$"],
+      "correctIndex": 1,
+      "explanation": "$a^2 \\equiv 2^2 = 4 \\pmod 5$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Divisibilité dans Z et division euclidienne",
-      "explication_complete": [
-        "La notion de divisibilité est fondamentale dans l'étude des entiers relatifs. Soient a et b deux entiers relatifs avec b non nul. On dit que b divise a, et l'on note $b \\mid a$, s'il existe un entier relatif k tel que $a = b \\times k$. Cela signifie que le quotient de a par b est un nombre entier.",
-        "Le théorème de la division euclidienne formalise le partage avec reste dans l'ensemble des entiers relatifs. Contrairement aux entiers naturels, l'unicité du quotient et du reste dans Z nécessite de bien encadrer le reste par rapport à la valeur absolue du diviseur ou, plus classiquement, en imposant un diviseur strictement positif."
+      "titre": "1. Divisibilité dans $\\mathbb{Z}$ et combinaisons linéaires",
+      "introduction": [
+        "L’arithmétique est l’étude des propriétés des nombres entiers relatifs $\\mathbb{Z}$. En Terminale S1, elle constitue un pilier incontournable du Baccalauréat, avec des applications directes en cryptographie et en informatique."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Théorème de la division euclidienne",
-          "contenu": "Soit a un entier relatif et b un entier strictement positif ($b > 1$). Il existe un unique couple d'entiers $(q, r)$ tel que $a = bq + r$ avec $0 \\le r < b$. Le nombre a est le dividende, b le diviseur, q le quotient et r le reste."
+          "numero": "1.1",
+          "titre": "Définition et propriétés fondamentales",
+          "contenu": [
+            "Soient $a, b \\in \\mathbb{Z}$. On dit que $a$ divise $b$ (noté $a \\mid b$) s’il existe un entier $k \\in \\mathbb{Z}$ tel que $b = k a$. On dit aussi que $b$ est un multiple de $a$.",
+            "Propriétés : pour tous entiers $a, b, c \\in \\mathbb{Z}$, $a \\mid a$ (réflexivité) ; si $a \\mid b$ et $b \\mid c$ alors $a \\mid c$ (transitivité) ; si $a \\mid b$ et $b \\mid a$ alors $a = b$ ou $a = -b$.",
+            "Propriété fondamentale des combinaisons linéaires : si $d \\mid a$ et $d \\mid b$, alors pour tous entiers $u, v \\in \\mathbb{Z}$, $d \\mid (a u + b v)$."
+          ],
+          "formules": [
+            "a \\mid b \\iff \\exists\\, k \\in \\mathbb{Z},\\; b = ka",
+            "(d \\mid a \\text{ et } d \\mid b) \\implies \\forall (u, v) \\in \\mathbb{Z}^2,\\; d \\mid (au + bv)"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Détermination de la division euclidienne de -137 par 13",
-          "contenu": "Cherchons q et r tels que $-137 = 13q + r$ avec $0 \\le r < 13$. Posons la division euclidienne approchée : $-137 / 13 \\approx -10,53$. Testons $q = -11$. On a $13 \\times (-11) = -143$. Ainsi, $-137 = -143 + 6$. Le quotient est $q = -11$ et le reste est $r = 6$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Signe du reste",
-          "contenu": "Dans l'ensemble des entiers relatifs Z, le reste r d'une division euclidienne par un entier $b > 0$ doit toujours vérifier $0 \\le r < b$. Un reste négatif est strictement interdit."
+          "numero": "1.2",
+          "titre": "Méthode d’élimination de $n$ par combinaison linéaire",
+          "contenu": [
+            "Pour trouver tous les entiers $n \\in \\mathbb{Z}$ tels que $(an + b) \\mid (cn + d)$, on forme une combinaison linéaire de $(cn + d)$ et $(an + b)$ qui ÉLIMINE $n$ : on obtient alors que $(an + b)$ divise un entier constant $K$, dont on connaît tous les diviseurs dans $\\mathbb{Z}$ !"
+          ],
+          "exemple_resolu": {
+            "titre": "Trouver tous les entiers $n \\in \\mathbb{Z}$ tels que $(n + 2) \\mid (3n + 11)$",
+            "enonce": "Déterminer l’ensemble des entiers relatifs $n$ tels que $n + 2$ divise $3n + 11$.",
+            "etapes": [
+              "On sait que $(n + 2) \\mid (n + 2)$ et $(n + 2) \\mid (3n + 11)$.",
+              "Par combinaison linéaire (on élimine $3n$) : $(n + 2) \\mid [(3n + 11) - 3(n + 2)]$, soit $(n + 2) \\mid 5$.",
+              "Les diviseurs de $5$ dans $\\mathbb{Z}$ sont $\\{-5 ; -1 ; 1 ; 5\\}$ (ne pas oublier les diviseurs négatifs !).",
+              "On obtient $n \\in \\{-7 ; -3 ; -1 ; 3\\}$.",
+              "Réciproque : pour chacun de ces $4$ entiers, $3n + 11 = 3(n + 2) + 5$ est bien divisible par $n + 2$."
+            ],
+            "verification": "Pour $n = -7$, $n + 2 = -5$ divise $3(-7) + 11 = -10$ ; pour $n = 3$, $5$ divise $20$."
+          }
         }
-      ],
-      "formules": [
-        "a = bq + r, \\quad 0 \\le r < b",
-        "b \\mid a \\iff \\exists k \\in \\mathbb{Z}, \\, a = bk"
       ]
     },
     {
-      "titre": "2. Congruences modulo n",
-      "explication_complete": [
-        "Introduite par Carl Friedrich Gauss, la notion de congruence modulo un entier naturel n ($n \\ge 2$) permet de simplifier l'étude des restes dans les opérations arithmétiques. Deux entiers a et b sont dits congruents modulo n si leur différence est un multiple de n.",
-        "Cette relation d'équivalence possède des propriétés remarquables d'compatibilité avec l'addition et la multiplication, ce qui permet de manipuler les classes de congruences presque comme des nombres ordinaires."
+      "titre": "2. Division euclidienne dans $\\mathbb{Z}$",
+      "introduction": [
+        "La division euclidienne généralise la division entière apprise au primaire à tous les entiers relatifs, à condition d’imposer que le reste soit TOUJOURS positif ou nul et strictement inférieur au diviseur."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de la congruence",
-          "contenu": "Soit n un entier naturel supérieur ou égal à 2. Soient a et b deux entiers relatifs. On dit que a est congruent à b modulo n, et l'on note $a \\equiv b \\pmod n$, si n divise la différence $a - b$, c'est-à-dire s'il existe un entier k tel que $a - b = kn$."
+          "numero": "2.1",
+          "titre": "Théorème de la division euclidienne et démonstration de l’unicité",
+          "contenu": [
+            "Pour tout entier relatif $a \\in \\mathbb{Z}$ et tout entier naturel NON NUL $b \\in \\mathbb{N}^*$, il existe un UNIQUE couple d’entiers $(q, r) \\in \\mathbb{Z}^2$ tel que $a = bq + r$ et $0 \\le r < b$.",
+            "$q$ est le quotient et $r$ est le reste de la division euclidienne de $a$ par $b$."
+          ],
+          "formules": [
+            "\\forall (a, b) \\in \\mathbb{Z} \\times \\mathbb{N}^*,\\; \\exists!\\,(q, r) \\in \\mathbb{Z}^2,\\quad a = bq + r \\quad \\text{et} \\quad 0 \\le r < b"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de l’unicité du couple $(q, r)$",
+            "etapes": [
+              "Supposons qu’il existe deux couples $(q, r)$ et $(q', r')$ vérifiant $a = bq + r = bq' + r'$ avec $0 \\le r < b$ et $0 \\le r' < b$.",
+              "Alors $b(q - q') = r' - r$, donc $b$ divise $r' - r$.",
+              "Or, comme $0 \\le r < b$ et $0 \\le r' < b$, on a $-b < r' - r < b$.",
+              "Le seul multiple de $b$ strictement compris entre $-b$ et $b$ est $0$ : donc $r' - r = 0$, soit $r' = r$, puis $b(q - q') = 0 \\implies q = q'$ (car $b > 0$)."
+            ],
+            "conclusion": "Le quotient $q$ et le reste $r$ sont donc uniques."
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Propriétés algébriques des congruences",
-          "contenu": "Si $a \\equiv b \\pmod n$ et $c \\equiv d \\pmod n$, alors : 1) $a + c \\equiv b + d \\pmod n$ (compatibilité avec l'addition). 2) $ac \\equiv bd \\pmod n$ (compatibilité avec la multiplication). 3) $a^p \\equiv b^p \\pmod n$ pour tout entier naturel p (compatibilité avec les puissances)."
+          "numero": "2.2",
+          "titre": "Attention aux dividendes négatifs !",
+          "contenu": [
+            "Piège classique : pour diviser $-43$ par $6$, écrire $-43 = 6 \\times (-7) - 1$ est FAUX comme division euclidienne car $-1 < 0$. On ajuste en diminuant le quotient de $1$ et en ajoutant $b = 6$ au reste : $-43 = 6 \\times (-8) + 5$ ($0 \\le 5 < 6$)."
+          ],
+          "attention": "Vérifiez toujours la double condition $0 \\le r < b$ ! Un reste de division euclidienne n’est JAMAIS négatif."
         }
-      ],
-      "formules": [
-        "a \\equiv b \\pmod n \\iff n \\mid (a - b)",
-        "a \\equiv r \\pmod n \\text{ où } r \\text{ est le reste de la division euclidienne de } a \\text{ par } n"
       ]
     },
     {
-      "titre": "3. Résolution d'équations de congruence et puissances",
-      "explication_complete": [
-        "La résolution d'équations de la forme $ax \\equiv b \\pmod n$ est une application directe des outils de congruence. Elle nécessite souvent l'utilisation de tableaux de restes lorsque le module n est petit.",
-        "Pour le calcul des grands restes de puissances du type $a^p \\pmod n$, on utilise la méthode des restes successifs ou l'étude de la périodicité des restes de $a^k$ modulo n."
+      "titre": "3. Congruences modulo $n$ et restes de grandes puissances",
+      "introduction": [
+        "Introduite par Carl Friedrich Gauss, la relation de congruence modulo $n$ permet de calculer uniquement avec les restes, rendant possibles des calculs sur des nombres gigantesques comme $3^{2025}$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Résolution de l'équation $3x \\equiv 2 \\pmod 5$",
-          "contenu": "Testons les différentes valeurs possibles pour x modulo 5. Si $x \\equiv 0 \\pmod 5$, $3x \\equiv 0$. Si $x \\equiv 1 \\pmod 5$, $3x \\equiv 3$. Si $x \\equiv 2 \\pmod 5$, $3x \\equiv 6 \\equiv 1$. Si $x \\equiv 3 \\pmod 5$, $3x \\equiv 9 \\equiv 4$. Si $x \\equiv 4 \\pmod 5$, $3x \\equiv 12 \\equiv 2$. L'unique solution modulo 5 est donc $x \\equiv 4 \\pmod 5$."
+          "numero": "3.1",
+          "titre": "Définition et compatibilité avec les opérations",
+          "contenu": [
+            "Soit $n \\ge 2$ un entier naturel. On dit que $a$ est congru à $b$ modulo $n$, noté $a \\equiv b \\pmod n$ ou $a \\equiv b \\;[n]$, lorsque $n$ divise $a - b$ (ce qui équivaut à dire que $a$ et $b$ ont le même reste dans la division euclidienne par $n$).",
+            "Compatibilité : si $a \\equiv b \\pmod n$ et $c \\equiv d \\pmod n$, alors $a + c \\equiv b + d \\pmod n$, $a - c \\equiv b - d \\pmod n$, $ac \\equiv bd \\pmod n$, et pour tout $k \\in \\mathbb{N}$, $a^k \\equiv b^k \\pmod n$."
+          ],
+          "formules": [
+            "a \\equiv b \\pmod n \\iff n \\mid (a - b) \\iff \\exists\\, k \\in \\mathbb{Z},\\; a = b + kn",
+            "a \\equiv b \\pmod n \\implies \\forall k \\in \\mathbb{N},\\; a^k \\equiv b^k \\pmod n"
+          ],
+          "attention": "ON NE PEUT PAS DIVISER dans une congruence sans précaution ! Par exemple, $2 \\times 3 \\equiv 2 \\times 0 \\pmod 6$ ($6 \\equiv 0 \\pmod 6$), mais $3 \\not\\equiv 0 \\pmod 6$ ! On ne peut simplifier par $c$ que si $\\operatorname{PGCD}(c, n) = 1$."
         },
         {
-          "type": "METHODE",
-          "titre": "Étude des restes de puissances",
-          "contenu": "Pour déterminer le reste de $2^{2024}$ modulo 7, étudions les premières puissances de 2 modulo 7 : $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 8 \\equiv 1 \\pmod 7$. La période est 3. Comme $2024 = 3 \\times 674 + 2$, on a $2^{2024} = (2^3)^{674} \\times 2^2 \\equiv 1^{674} \\times 4 \\equiv 4 \\pmod 7$."
+          "numero": "3.2",
+          "titre": "Déterminer le reste d’une grande puissance $a^N$ modulo $n$",
+          "contenu": [
+            "Pour trouver le reste de $a^N$ par $n$, on réduit d’abord la base $a$ modulo $n$, puis on calcule les premières puissances $a^1, a^2, a^3, \\dots$ modulo $n$ jusqu’à trouver un exposant $d$ tel que $a^d \\equiv 1 \\pmod n$ ou $a^d \\equiv -1 \\pmod n$. On effectue ensuite la division euclidienne de l’exposant $N$ par $d$."
+          ],
+          "exemple_resolu": {
+            "titre": "Reste de $3^{2025}$ dans la division euclidienne par $7$",
+            "enonce": "Déterminer le reste de la division euclidienne de $3^{2025}$ par $7$.",
+            "etapes": [
+              "Calculons les premières puissances de $3$ modulo $7$ : $3^1 \\equiv 3$, $3^2 = 9 \\equiv 2$, $3^3 \\equiv 3 \\times 2 = 6 \\equiv -1 \\pmod 7$, d’où $3^6 \\equiv (-1)^2 = 1 \\pmod 7$.",
+              "Division euclidienne de $2025$ par $6$ : $2025 = 6 \\times 337 + 3$.",
+              "Donc $3^{2025} = (3^6)^{337} \\times 3^3 \\equiv 1^{337} \\times 6 = 6 \\pmod 7$."
+            ],
+            "verification": "Comme $0 \\le 6 < 7$, le reste cherché est $6$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Critères de divisibilité et équations de congruence",
+      "introduction": [
+        "Les congruences permettent de démontrer en trois lignes les critères de divisibilité en base $10$ et de résoudre des équations modulaires."
       ],
-      "formules": [
-        "a^k \\equiv r^k \\pmod n"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Critères de divisibilité par $3$, $9$ et $11$ en base $10$",
+          "contenu": [
+            "Soit $N = \\overline{a_k a_{k-1} \\dots a_1 a_0} = \\sum_{i=0}^k a_i 10^i$ l’écriture décimale d’un entier naturel.",
+            "- Comme $10 \\equiv 1 \\pmod 9$ (et modulo $3$), $10^i \\equiv 1 \\pmod 9$, donc $N \\equiv \\sum_{i=0}^k a_i \\pmod 9$ : un entier est divisible par $9$ (ou $3$) si et seulement si la somme de ses chiffres l’est.",
+            "- Comme $10 \\equiv -1 \\pmod{11}$, $10^i \\equiv (-1)^i \\pmod{11}$, donc $N \\equiv \\sum_{i=0}^k (-1)^i a_i \\pmod{11}$ : un entier est divisible par $11$ si et seulement si la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$."
+          ],
+          "formules": [
+            "N \\equiv \\sum_{i=0}^k a_i \\pmod 9, \\qquad N \\equiv \\sum_{i=0}^k (-1)^i a_i \\pmod{11}"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Résolution d’équations de congruence $ax \\equiv b \\pmod n$",
+          "contenu": [
+            "Pour résoudre $ax \\equiv b \\pmod n$, deux méthodes efficaces existent : dresser le tableau de congruences des valeurs de $x \\in \\{0, 1, \\dots, n - 1\\}$, ou trouver un inverse modulaire $u$ tel que $au \\equiv 1 \\pmod n$ puis multiplier les deux membres par $u$."
+          ],
+          "exemple_resolu": {
+            "titre": "Résolution de $5x \\equiv 3 \\pmod 7$ par inverse modulaire",
+            "enonce": "Résoudre dans $\\mathbb{Z}$ l’équation de congruence $5x \\equiv 3 \\pmod 7$.",
+            "etapes": [
+              "Cherchons un multiple de $5$ congru à $1$ modulo $7$ : $3 \\times 5 = 15 = 2 \\times 7 + 1 \\equiv 1 \\pmod 7$.",
+              "Sens direct : si $5x \\equiv 3 \\pmod 7$, en multipliant par $3$ : $15x \\equiv 9 \\pmod 7$, soit $x \\equiv 2 \\pmod 7$.",
+              "Réciproque : si $x \\equiv 2 \\pmod 7$, alors $5x \\equiv 10 \\equiv 3 \\pmod 7$."
+            ],
+            "verification": "L’ensemble des solutions est $S = \\{7k + 2,\\; k \\in \\mathbb{Z}\\}$."
+          }
+        }
       ]
     }
   ],
@@ -96,163 +197,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Divisions euclidiennes et transferts bancaires à Dakar",
-      "enonce": "Un comptable à Dakar répartit une somme de 1250000 FCFA (exprimée ici en milliers par l'entier -1250) en parts égales de 45000 FCFA (soit 45) entre plusieurs agences. Déterminer le quotient et le reste de la division euclidienne de -1250 par 45.",
+      "titre": "Division euclidienne dans $\\mathbb{Z}$",
+      "enonce": "Déterminer le quotient $q$ et le reste $r$ de la division euclidienne de :\n1) $125$ par $11$ ;\n2) $-125$ par $11$ ;\n3) $2n + 7$ par $n + 2$ pour $n \\in \\mathbb{N}$ (discuter selon $n$).",
       "corrige_etapes": [
-        "1. Poser la division euclidienne de -1250 par 45.",
-        "2. Effectuer la division approchée : $-1250 / 45 \\approx -27,77$.",
-        "3. Choisir le quotient entier inférieur immédiat, soit $q = -28$.",
-        "4. Calculer le produit $45 \\times (-28) = -1260$.",
-        "5. En déduire le reste : $r = -1250 - (-1260) = 10$.",
-        "6. Vérification : $-1250 = 45 \\times (-28) + 10$ avec $0 \\le 10 < 45$."
+        "1) $125 = 11 \\times 11 + 4$, donc $q = 11$ et $r = 4$.",
+        "2) $-125 = 11 \\times (-12) + 7$ ($0 \\le 7 < 11$), donc $q = -12$ et $r = 7$.",
+        "3) $2n + 7 = 2(n + 2) + 3$. Condition $0 \\le 3 < n + 2 \\iff n > 1 \\iff n \\ge 2$ : pour $n \\ge 2$, $q = 2, r = 3$. Cas particuliers : $n = 0 \\implies 7 = 2 \\times 3 + 1$ ($q=3, r=1$) ; $n = 1 \\implies 9 = 3 \\times 3 + 0$ ($q=3, r=0$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Calcul de restes de puissances",
-      "enonce": "Déterminer le reste de la division euclidienne de $3^{2025}$ par 7.",
+      "titre": "Combinaison linéaire : trouver $n$ tel que $(n - 1) \\mid (n^2 + 5)$",
+      "enonce": "Déterminer tous les entiers relatifs $n$ tels que $n - 1$ divise $n^2 + 5$.",
       "corrige_etapes": [
-        "1. Calculer les premières puissances de 3 modulo 7.",
-        "2. $3^1 \\equiv 3 \\pmod 7$.",
-        "3. $3^2 = 9 \\equiv 2 \\pmod 7$.",
-        "4. $3^3 = 27 \\equiv 6 \\equiv -1 \\pmod 7$.",
-        "5. $3^6 = (3^3)^2 \\equiv (-1)^2 \\equiv 1 \\pmod 7$. La période est donc 6.",
-        "6. Effectuer la division euclidienne de 2025 par 6 : $2025 = 6 \\times 337 + 3$.",
-        "7. En déduire $3^{2025} = (3^6)^{337} \\times 3^3 \\equiv 1^{337} \\times 6 \\equiv 6 \\pmod 7$."
+        "On remarque que $n^2 + 5 = (n^2 - 1) + 6 = (n - 1)(n + 1) + 6$.",
+        "Donc $(n - 1) \\mid (n^2 + 5) \\iff (n - 1) \\mid 6$.",
+        "Diviseurs de $6$ dans $\\mathbb{Z}$ : $\\{-6, -3, -2, -1, 1, 2, 3, 6\\}$, d’où $n \\in \\{-5, -2, -1, 0, 2, 3, 4, 7\\}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Résolution d'un système de congruences",
-      "enonce": "Trouver tous les entiers relatifs x tels que $2x \\equiv 4 \\pmod 6$.",
+      "type": "Application",
+      "titre": "Restes de grandes puissances et chiffre des unités",
+      "enonce": "1) Quel est le chiffre des unités de $7^{2026}$ ?\n2) Montrer que pour tout $n \\in \\mathbb{N}$, $3^{2n} - 2^n$ est divisible par $7$.",
       "corrige_etapes": [
-        "1. Analyser l'équation $2x \\equiv 4 \\pmod 6$. Cela signifie que $6 \\mid (2x - 4)$, soit $2x - 4 = 6k$ avec $k \\in \\mathbb{Z}$.",
-        "2. Diviser l'égalité par 2 : $x - 2 = 3k$, ce qui équivaut à $x = 3k + 2$.",
-        "3. Exrimer les solutions sous forme de congruence modulo 3 : $x \\equiv 2 \\pmod 3$.",
-        "4. Vérifier les solutions modulo 6 : pour $x \\in \\{2, 5\\}$ modulo 6, on teste : si $x = 2$, $2(2) = 4 \\equiv 4 \\pmod 6$ ; si $x = 5$, $2(5) = 10 \\equiv 4 \\pmod 6$. Les solutions sont donc $x \\equiv 2 \\pmod 6$ ou $x \\equiv 5 \\pmod 6$."
+        "1) On travaille modulo $10$ : $7^1 \\equiv 7$, $7^2 \\equiv 9$, $7^3 \\equiv 3$, $7^4 \\equiv 1 \\pmod{10}$. Or $2026 = 4 \\times 506 + 2$, donc $7^{2026} \\equiv 7^2 \\equiv 9 \\pmod{10}$ : le chiffre des unités est $9$.",
+        "2) $3^{2n} = 9^n$. Or $9 \\equiv 2 \\pmod 7$, donc $9^n \\equiv 2^n \\pmod 7$, soit $3^{2n} - 2^n \\equiv 0 \\pmod 7$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Divisibilité par 11 et critères",
-      "enonce": "1. Démontrer que pour tout entier naturel k, $10^k \\equiv 1 \\pmod 9$ et $10^k \\equiv (-1)^k \\pmod{11}$. 2. En déduire le reste de la division euclidienne de 847251 par 11.",
+      "type": "Approfondissement",
+      "titre": "Équation de congruence quadratique par tableau",
+      "enonce": "Résoudre dans $\\mathbb{Z}$ l’équation $x^2 + 2x \\equiv 3 \\pmod 5$.",
       "corrige_etapes": [
-        "1. Pour $10 \\equiv 1 \\pmod 9$, par récurrence ou par multiplication, $10^k \\equiv 1^k \\equiv 1 \\pmod 9$. Pour le modulo 11, $10 \\equiv -1 \\pmod{11}$, donc $10^k \\equiv (-1)^k \\pmod{11}$.",
-        "2. Écrire le nombre $N = 847251$ en base 10 : $N = 1 \\times 10^0 + 5 \\times 10^1 + 2 \\times 10^2 + 7 \\times 10^3 + 4 \\times 10^4 + 8 \\times 10^5$.",
-        "3. Appliquer la congruence modulo 11 : $N \\equiv 1(1) + 5(-1) + 2(1) + 7(-1) + 4(1) + 8(-1) \\pmod{11}$.",
-        "4. Calculer la somme : $1 - 5 + 2 - 7 + 4 - 8 = -13$.",
-        "5. Ajuster modulo 11 : $-13 = 11 \\times (-2) + 9$, donc $-13 \\equiv 9 \\pmod{11}$. Le reste est 9."
+        "On teste les 5 classes modulo $5$ ($x \\equiv 0, 1, 2, 3, 4$) : pour $x \\equiv 0 \\to 0$ ; $x \\equiv 1 \\to 3$ ; $x \\equiv 2 \\to 8 \\equiv 3$ ; $x \\equiv 3 \\to 15 \\equiv 0$ ; $x \\equiv 4 \\to 24 \\equiv 4$.",
+        "Les solutions sont donc $x \\equiv 1 \\pmod 5$ ou $x \\equiv 2 \\pmod 5$ (on peut aussi factoriser : $x^2 + 2x - 3 = (x - 1)(x + 3) \\equiv (x - 1)(x - 2) \\equiv 0 \\pmod 5$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Divisibilité par $11$ et chiffres inconnus (type BAC S1)",
+      "enonce": "On considère l’entier $N = \\overline{5x4y}$ en base $10$ ($x, y \\in \\{0, \\dots, 9\\}$). Déterminer tous les couples $(x, y)$ tels que $N$ soit divisible à la fois par $9$ et par $11$.",
+      "corrige_etapes": [
+        "Divisible par $9 \\iff 5 + x + 4 + y \\equiv 0 \\pmod 9 \\iff x + y \\equiv 0 \\pmod 9$. Comme $0 \\le x + y \\le 18$, on obtient $x + y \\in \\{0 ; 9 ; 18\\}$.",
+        "Divisible par $11 \\iff y - 4 + x - 5 \\equiv 0 \\pmod{11} \\iff x + y \\equiv 9 \\pmod{11}$, ce qui impose $x + y = 9$ (seule valeur dans $[0 ; 18]$).",
+        "Les solutions sont les $10$ couples $(x, y)$ tels que $x + y = 9$ : $(0;9), (1;8), (2;7), (3;6), (4;5), (5;4), (6;3), (7;2), (8;1), (9;0)$ (ex. $5148 = 99 \\times 52$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Divisibilité d’une expression par $5$ selon $n$ (type BAC S1)",
+      "enonce": "1) Déterminer suivant l’entier naturel $n$ le reste de la division euclidienne de $2^n$ par $5$.\n2) En déduire les entiers naturels $n$ tels que $2^n + 3^n$ soit divisible par $5$.",
+      "corrige_etapes": [
+        "1) Modulo $5$ : $2^0 \\equiv 1$, $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 3$, $2^4 \\equiv 1$ (période $4$).",
+        "2) Comme $3 \\equiv -2 \\pmod 5$, on a $2^n + 3^n \\equiv 2^n + (-2)^n = 2^n(1 + (-1)^n) \\pmod 5$.",
+        "Si $n$ est impair : $1 + (-1)^n = 0$, donc $2^n + 3^n \\equiv 0 \\pmod 5$. Si $n$ est pair : $2^n(2) = 2^{n+1} \\not\\equiv 0 \\pmod 5$. Les solutions sont exactement tous les entiers naturels IMPAIRS."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le reste de la division euclidienne de -15 par 4 dans Z ?",
-      "options": [
-        "-3",
-        "1",
-        "3",
-        "2"
-      ],
+      "question": "Quel est le reste de la division euclidienne de $-23$ par $6$ ?",
+      "options": ["$-5$", "$5$", "$1$", "$4$"],
       "correctIndex": 2,
-      "explanation": "On cherche r tel que $-15 = 4q + r$ avec $0 \\le r < 4$. Si $q = -4$, $4 \\times (-4) = -16$, donc $-15 = -16 + 1$, ce qui donne un reste de 1 ? Attends, $4 \\times (-4) = -16$ et $-16 + 1 = -15$. Le reste est 1. Mais testons $q = -4$: $-15 = 4(-4) + 1$, r=1. Si $q = -4$, $r = 1$. Oups, revoyons : $4 \\times (-4) = -16$, $-15 - (-16) = 1$. Le reste est 1."
+      "explanation": "$-23 = 6 \\times (-4) + 1$ avec $0 \\le 1 < 6$, donc le reste est $1$."
     },
     {
-      "question": "Si $a \\equiv 3 \\pmod 5$ et $b \\equiv 4 \\pmod 5$, alors $a + b$ est congruent à :",
-      "options": [
-        "2 modulo 5",
-        "7 modulo 5",
-        "12 modulo 5",
-        "0 modulo 5"
-      ],
+      "question": "Si $a \\equiv 4 \\pmod 7$ et $b \\equiv 5 \\pmod 7$, à quoi est congru $ab$ modulo $7$ ?",
+      "options": ["$2$", "$6$", "$1$", "$0$"],
+      "correctIndex": 1,
+      "explanation": "$ab \\equiv 4 \\times 5 = 20 = 2 \\times 7 + 6 \\equiv 6 \\pmod 7$."
+    },
+    {
+      "question": "À quoi est congru $10^n$ modulo $9$ pour tout $n \\in \\mathbb{N}$ ?",
+      "options": ["$0$", "$1$", "$-1$", "$n$"],
+      "correctIndex": 1,
+      "explanation": "$10 \\equiv 1 \\pmod 9 \\implies 10^n \\equiv 1^n = 1 \\pmod 9$."
+    },
+    {
+      "question": "À quoi est congru $10^3$ modulo $11$ ?",
+      "options": ["$1$", "$-1$ (soit $10$)", "$0$", "$3$"],
+      "correctIndex": 1,
+      "explanation": "$10 \\equiv -1 \\pmod{11} \\implies 10^3 \\equiv (-1)^3 = -1 \\equiv 10 \\pmod{11}$."
+    },
+    {
+      "question": "Quel est le reste de $2^{10}$ dans la division euclidienne par $3$ ?",
+      "options": ["$0$", "$1$", "$2$", "$4$"],
+      "correctIndex": 1,
+      "explanation": "$2 \\equiv -1 \\pmod 3 \\implies 2^{10} \\equiv (-1)^{10} = 1 \\pmod 3$."
+    },
+    {
+      "question": "De $4x \\equiv 4y \\pmod 8$, peut-on déduire $x \\equiv y \\pmod 8$ ?",
+      "options": ["Oui toujours", "Non, contre-exemple $x = 0, y = 2$", "Oui car $4 > 0$", "Seulement si $x > y$"],
+      "correctIndex": 1,
+      "explanation": "$4(0) \\equiv 4(2) \\pmod 8$, mais $0 \\not\\equiv 2 \\pmod 8$ car $\\operatorname{PGCD}(4, 8) = 4 \\neq 1$."
+    },
+    {
+      "question": "Combien le nombre $6$ possède-t-il de diviseurs dans $\\mathbb{Z}$ (positifs ET négatifs) ?",
+      "options": ["$4$", "$6$", "$8$", "$12$"],
+      "correctIndex": 2,
+      "explanation": "$4$ diviseurs positifs ($1, 2, 3, 6$) et $4$ négatifs ($-1, -2, -3, -6$), soit $8$ diviseurs dans $\\mathbb{Z}$."
+    },
+    {
+      "question": "Quelle est la solution dans $\\mathbb{Z}$ de $3x \\equiv 1 \\pmod 5$ ?",
+      "options": ["$x \\equiv 1 \\pmod 5$", "$x \\equiv 2 \\pmod 5$", "$x \\equiv 3 \\pmod 5$", "$x \\equiv 4 \\pmod 5$"],
+      "correctIndex": 1,
+      "explanation": "$3 \\times 2 = 6 \\equiv 1 \\pmod 5$, donc $x \\equiv 2 \\pmod 5$."
+    },
+    {
+      "question": "Pour tout entier $n$, $n^2$ modulo $4$ ne peut être congru qu’à :",
+      "options": ["$0$ ou $1$", "$0, 1$ ou $2$", "$1$ ou $3$", "$0, 1, 2$ ou $3$"],
       "correctIndex": 0,
-      "explanation": "$3 + 4 = 7$ et $7 = 5 \\times 1 + 2$, donc $a + b \\equiv 2 \\pmod 5$."
+      "explanation": "$0^2 \\equiv 0$, $1^2 \\equiv 1$, $2^2 \\equiv 0$, $3^2 = 9 \\equiv 1 \\pmod 4$ : un carré n’est jamais congru à $2$ ou $3$ modulo $4$ !"
     },
     {
-      "question": "Quel est le reste de $2^{10}$ modulo 3 ?",
-      "options": [
-        "0",
-        "1",
-        "2",
-        "5"
-      ],
+      "question": "Si $d \\mid a$ et $d \\mid b$, alors $d$ divise obligatoirement :",
+      "options": ["$a + b$ seulement", "$3a - 5b$", "$ab + 1$", "$a / b$"],
       "correctIndex": 1,
-      "explanation": "On a $2 \\equiv -1 \\pmod 3$. Donc $2^{10} \\equiv (-1)^{10} \\equiv 1 \\pmod 3$."
+      "explanation": "$d$ divise toute combinaison linéaire $au + bv$ ($u, v \\in \\mathbb{Z}$), en particulier $3a - 5b$."
     },
     {
-      "question": "L'ensemble des solutions de l'équation $3x \\equiv 0 \\pmod 6$ dans Z/6Z est :",
-      "options": [
-        "0",
-        "0 et 3",
-        "0, 2 et 4",
-        "Tous les entiers"
-      ],
+      "question": "Quel est le chiffre des unités de $9^{2025}$ ?",
+      "options": ["$1$", "$9$", "$3$", "$7$"],
+      "correctIndex": 1,
+      "explanation": "$9 \\equiv -1 \\pmod{10} \\implies 9^{2025} \\equiv (-1)^{2025} = -1 \\equiv 9 \\pmod{10}$."
+    },
+    {
+      "question": "Pour $a \\in \\mathbb{Z}$ et $b \\in \\mathbb{N}^*$, dans $a = bq + r$, la condition sur $r$ est :",
+      "options": ["$0 < r < b$", "$0 \\le r \\le b$", "$0 \\le r < b$", "$-b < r < b$"],
       "correctIndex": 2,
-      "explanation": "Pour $x \\in \\{0, 1, 2, 3, 4, 5\\}$, $3 \\times 0 = 0 \\equiv 0$, $3 \\times 2 = 6 \\equiv 0$, $3 \\times 4 = 12 \\equiv 0$ modulo 6."
-    },
-    {
-      "question": "Que vaut $5^{2023}$ modulo 4 ?",
-      "options": [
-        "0",
-        "1",
-        "2",
-        "3"
-      ],
-      "correctIndex": 1,
-      "explanation": "Puisque $5 \\equiv 1 \\pmod 4$, on a $5^{2023} \\equiv 1^{2023} \\equiv 1 \\pmod 4$."
-    },
-    {
-      "question": "Soit n un entier naturel. Quel est le reste de $10^n$ modulo 9 ?",
-      "options": [
-        "0",
-        "1",
-        "9",
-        "Cela dépend de n"
-      ],
-      "correctIndex": 1,
-      "explanation": "Puisque $10 \\equiv 1 \\pmod 9$, toute puissance de 10 est congruente à $1^n = 1$ modulo 9."
+      "explanation": "Le reste vérifie toujours $0 \\le r < b$ (positif ou nul, strictement inférieur au diviseur $b$)."
     }
   ],
   "fiche_memo": [
-    "La division euclidienne de a par b ($b > 0$) dans Z s'écrit $a = bq + r$ avec $0 \\le r < b$.",
-    "Deux entiers a et b sont congruents modulo n si $n \\mid (a - b)$, noté $a \\equiv b \\pmod n$.",
-    "La congruence est compatible avec l'addition, la multiplication et le passage aux puissances.",
-    "Pour trouver le reste d'une grande puissance, étudier la périodicité des restes successifs.",
-    "Le reste dans Z est toujours positif ou nul : $0 \\le r < b$.",
-    "Les critères de divisibilité se démontrent efficacement à l'aide des congruences modulo 9 et 11."
+    "Divisibilité : $a \\mid b \\iff \\exists k \\in \\mathbb{Z}, b = ka$. Combinaison linéaire : $d \\mid a, d \\mid b \\implies d \\mid (au + bv)$.",
+    "Division euclidienne dans $\\mathbb{Z}$ : $a = bq + r$ avec $0 \\le r < b$ (unique ; jamais de reste négatif !).",
+    "Congruence : $a \\equiv b \\pmod n \\iff n \\mid (a - b)$. Compatible avec $+, -, \\times$ et puissances $a^k \\equiv b^k$.",
+    "Grandes puissances : trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis diviser l’exposant $N$ par $d$.",
+    "Critères base $10$ : $N \\equiv \\sum a_i \\pmod 9$ ; $N \\equiv \\sum (-1)^i a_i \\pmod{11}$.",
+    "Carrés modulo $4$ : $n^2 \\equiv 0$ ou $1 \\pmod 4$ (utile pour prouver l’absence de solutions entières)."
   ],
   "lexique": [
-    {
-      "terme": "Divisibilité",
-      "definition": "Relation entre deux entiers où l'un est un multiple de l'autre sans reste."
-    },
-    {
-      "terme": "Division euclidienne",
-      "definition": "Opération associant à un dividende et un diviseur un quotient unique et un reste strictement inférieur au diviseur."
-    },
-    {
-      "terme": "Congruence",
-      "definition": "Relation d'équivalence entre deux entiers ayant le même reste dans la division par un même entier n."
-    },
-    {
-      "terme": "Module",
-      "definition": "L'entier naturel n par rapport auquel on effectue les congruences."
-    },
-    {
-      "terme": "Périodicité",
-      "definition": "Répétition cyclique des restes successifs des puissances d'un nombre modulo n."
-    }
+    { "terme": "Division euclidienne", "definition": "Écriture unique $a = bq + r$ ($b \\in \\mathbb{N}^*$) avec $0 \\le r < b$." },
+    { "terme": "Combinaison linéaire", "definition": "Expression $au + bv$ ($u, v \\in \\mathbb{Z}$) divisible par tout diviseur commun de $a$ et $b$." },
+    { "terme": "Congruence modulo $n$", "definition": "Relation $a \\equiv b \\pmod n$ signifiant que $n$ divise $a - b$." },
+    { "terme": "Inverse modulaire", "definition": "Entier $u$ tel que $au \\equiv 1 \\pmod n$ (existe si et seulement si $\\operatorname{PGCD}(a, n) = 1$)." },
+    { "terme": "Classe de congruence", "definition": "Ensemble des entiers ayant le même reste $r \\in \\{0, \\dots, n - 1\\}$ modulo $n$." },
+    { "terme": "Période des puissances", "definition": "Plus petit entier $d \\ge 1$ tel que $a^d \\equiv 1 \\pmod n$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la divisibilité dans Z, du théorème de la division euclidienne, des propriétés des congruences modulo n et de la résolution d'équations arithmétiques."
+  "flashcards": [
+    { "tag": "Piège", "front": "Quel est le reste de $-17$ par $5$ ?", "back": "$3$ (car $-17 = 5 \\times (-4) + 3$ et $0 \\le 3 < 5$, jamais $-2$ !)." },
+    { "tag": "Méthode", "front": "Comment trouver tous les $n$ tels que $(n + 2) \\mid (3n + 11)$ ?", "back": "Éliminer $n$ : $(3n + 11) - 3(n + 2) = 5$, donc $(n + 2) \\mid 5$." },
+    { "tag": "Puissances", "front": "Comment calculer le reste de $a^{2025}$ modulo $n$ ?", "back": "Trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis faire la division euclidienne de $2025$ par $d$." },
+    { "tag": "Critère 11", "front": "Quand un nombre en base $10$ est-il divisible par $11$ ?", "back": "Lorsque la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$." },
+    { "tag": "Interdit", "front": "Peut-on toujours simplifier $ca \\equiv cb \\pmod n$ en $a \\equiv b \\pmod n$ ?", "back": "NON ! Uniquement si $\\operatorname{PGCD}(c, n) = 1$." },
+    { "tag": "Astuce BAC", "front": "À quoi peut être congru un carré parfait $n^2$ modulo $4$ ?", "back": "Uniquement à $0$ ou $1$ modulo $4$ (jamais $2$ ni $3$)." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

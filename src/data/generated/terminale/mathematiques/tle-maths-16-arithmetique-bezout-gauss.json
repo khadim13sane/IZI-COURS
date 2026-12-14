@@ -1,107 +1,203 @@
 {
   "id": "tle-maths-16-arithmetique-bezout-gauss",
   "niveau": "terminale",
-  "serie": "S1-S3",
+  "serie": "S1",
   "matiere": "mathematiques",
+  "partie": "Partie 4 : Arithmétique (Série S1)",
   "numero_chapitre": 16,
   "titre_chapitre": "Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers",
+  "resume_court": "PGCD et algorithme d’Euclide, PPCM et relation $\\operatorname{PGCD}(a, b) \\cdot \\operatorname{PPCM}(a, b) = |ab|$, théorèmes de Bézout et de Gauss, résolution complète des équations diophantiennes $ax + by = c$, décomposition en facteurs premiers et petit théorème de Fermat.",
   "duree_heures": 12,
   "objectifs_pedagogiques": [
-    "Calculer le PGCD par l'algorithme d'Euclide et utiliser la relation liant PGCD et PPCM.",
-    "Appliquer les théorèmes de Bézout et de Gauss pour résoudre des équations diophantiennes.",
-    "Maîtriser la décomposition en facteurs premiers et appliquer le petit théorème de Fermat."
+    "Calculer le PGCD de deux entiers par l’algorithme d’Euclide et exploiter la relation entre PGCD et PPCM.",
+    "Appliquer le théorème de Bézout (y compris par remontée de l’algorithme d’Euclide) et le théorème de Gauss.",
+    "Résoudre complètement dans $\\mathbb{Z}^2$ toute équation diophantienne linéaire $ax + by = c$ (avec vérification de la réciproque).",
+    "Utiliser la décomposition en facteurs premiers et le petit théorème de Fermat ($a^{p-1} \\equiv 1 \\pmod p$) pour calculer des congruences et démontrer des divisibilités."
   ],
   "prerequis": [
-    "Divisibilité dans $\\mathbb{Z}$ et division euclidienne.",
-    "Nombres premiers et décomposition en facteurs premiers (classe de Seconde S).",
-    "Congruences modulo $n$."
+    "Divisibilité dans $\\mathbb{Z}$, division euclidienne et congruences (Chapitre 15).",
+    "Nombres premiers et multiples/diviseurs.",
+    "Raisonnement par équivalence et double implication (sens direct + réciproque)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le $\\operatorname{PGCD}(48 ; 18)$ ?",
+      "options": ["$2$", "$3$", "$6$", "$9$"],
+      "correctIndex": 2,
+      "explanation": "$48 = 18 \\times 2 + 12$, $18 = 12 \\times 1 + 6$, $12 = 6 \\times 2 + 0$ : dernier reste non nul $= 6$."
+    },
+    {
+      "question": "Que signifie que deux entiers $a$ et $b$ sont premiers entre eux ?",
+      "options": ["$a$ et $b$ sont tous deux premiers", "$\\operatorname{PGCD}(a, b) = 1$", "$a$ divise $b$", "$a + b$ est premier"],
+      "correctIndex": 1,
+      "explanation": "Deux entiers sont premiers entre eux si leur seul diviseur commun positif est $1$ (ex. $8$ et $9$)."
+    },
+    {
+      "question": "Si $\\operatorname{PGCD}(a, b) = 6$ et $ab = 180$ ($a, b > 0$), que vaut $\\operatorname{PPCM}(a, b)$ ?",
+      "options": ["$30$", "$1080$", "$60$", "$18$"],
+      "correctIndex": 0,
+      "explanation": "$\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = ab \\implies \\operatorname{PPCM}(a, b) = \\frac{180}{6} = 30$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. PGCD, PPCM et Algorithme d'Euclide",
-      "explication_complete": [
-        "Dans l'anneau $\\mathbb{Z}$, la notion de plus grand commun diviseur (PGCD) permet de structurer l'étude des divisibilités simultanées de deux entiers non tous nuls. Soit $a$ et $b$ deux entiers relatifs. Le PGCD de $a$ et $b$, noté $\\text{pgcd}(a, b)$ ou $a \\wedge b$, est le plus grand élément de l'ensemble des diviseurs communs à $a$ et $b$.",
-        "Pour le calcul pratique du PGCD de grands nombres, on utilise l'algorithme d'Euclide, fondé sur le principe que $\\text{pgcd}(a, b) = \\text{pgcd}(b, r)$, où $r$ est le reste de la division euclidienne de $a$ par $b$.",
-        "Par ailleurs, le plus petit commun multiple (PPCM), noté $a \\vee b$, est lié au PGCD par la relation fondamentale valable pour tout couple d'entiers naturels non nuls $(a, b)$ : $(a \\wedge b) \\times (a \\vee b) = ab$ (si $a$ et $b$ sont positifs)."
+      "titre": "1. PGCD, algorithme d’Euclide et PPCM",
+      "introduction": [
+        "Le Plus Grand Commun Diviseur (PGCD) et le Plus Petit Commun Multiple (PPCM) sont les deux piliers structurels de l’arithmétique dans $\\mathbb{Z}$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Propriétés fondamentales du PGCD",
-          "contenu": "Soit $a, b, c \\in \\mathbb{Z}$. 1) $\\text{pgcd}(a, b) = \\text{pgcd}(|a|, |b|)$. 2) Si $b$ divise $a$, alors $\\text{pgcd}(a, b) = |b|$. 3) Pour tout entier $k$, $\\text{pgcd}(ka, kb) = |k| \\text{pgcd}(a, b)$."
+          "numero": "1.1",
+          "titre": "Propriétés du PGCD et algorithme d’Euclide",
+          "contenu": [
+            "Soient $a, b \\in \\mathbb{Z}$ non tous deux nuls. Le PGCD de $a$ et $b$, noté $\\operatorname{PGCD}(a, b)$ ou $a \\wedge b$, est le plus grand entier naturel divisant à la fois $a$ et $b$.",
+            "Propriétés : $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(|a|, |b|)$ ; $\\operatorname{PGCD}(ka, kb) = |k|\\operatorname{PGCD}(a, b)$ ; si $d = \\operatorname{PGCD}(a, b)$, alors $a = d a'$, $b = d b'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+            "Lemme d’Euclide : si $a = bq + r$ ($b > 0$), alors $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)$. En itérant la division euclidienne, le PGCD est le DERNIER RESTE NON NUL."
+          ],
+          "formules": [
+            "\\operatorname{PGCD}(ka, kb) = |k|\\operatorname{PGCD}(a, b), \\qquad a = bq + r \\implies \\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul du PGCD par l'algorithme d'Euclide",
-          "contenu": "Pour déterminer $\\text{pgcd}(a, b)$ avec $a > b > 0$ : on effectue les divisions euclidiennes successives jusqu'à obtenir un reste nul. Le dernier reste non nul est le PGCD recherché."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Détermination du PGCD de 1050 et 420",
-          "contenu": "On applique l'algorithme d'Euclide : $1050 = 420 \\times 2 + 210$. Ensuite : $420 = 210 \\times 2 + 0$. Le dernier reste non nul est $210$. Ainsi, $\\text{pgcd}(1050, 420) = 210$."
+          "numero": "1.2",
+          "titre": "PPCM et relation fondamentale avec le PGCD",
+          "contenu": [
+            "Pour tous entiers non nuls $a, b \\in \\mathbb{Z}^*$, le PPCM (noté $\\operatorname{PPCM}(a, b)$ ou $a \\vee b$) est le plus petit entier strictement positif multiple commun de $a$ et $b$.",
+            "Il est relié au PGCD par l’identité fondamentale $\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$. En particulier, si $a$ et $b$ sont premiers entre eux, $\\operatorname{PPCM}(a, b) = |ab|$."
+          ],
+          "formules": [
+            "\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|"
+          ]
         }
-      ],
-      "formules": [
-        "\\text{pgcd}(a, b) \\times \\text{ppcm}(a, b) = |ab|",
-        "a = bq + r \\implies \\text{pgcd}(a, b) = \\text{pgcd}(b, r)"
       ]
     },
     {
       "titre": "2. Théorèmes de Bézout et de Gauss",
-      "explication_complete": [
-        "L'étude de l'équation diophantienne linéaire $ax + by = c$ (où $x$ et $y$ sont des inconnues entières) repose sur deux théorèmes fondamentaux de l'arithmétique.",
-        "Le théorème de Bézout énonce que deux entiers $a$ et $b$ sont premiers entre eux si et seulement s'il existe des entiers $u$ et $v$ tels que $au + bv = 1$. Plus généralement, l'équation $ax + by = c$ admet des solutions dans $\\mathbb{Z}^2$ si et seulement si $\\text{pgcd}(a, b)$ divise $c$.",
-        "Le théorème de Gauss complète cet édifice : si un entier $a$ divise un produit $bc$ et si $a$ est premier avec $b$, alors $a$ divise $c$. Ce théorème est l'outil indispensable pour déterminer l'ensemble des solutions d'une équation diophantienne une fois qu'une solution particulière est connue."
+      "introduction": [
+        "Ces deux théorèmes sont les armes absolues de la Terminale S1 : ils permettent de prouver que deux entiers sont premiers entre eux et de résoudre toutes les équations diophantiennes linéaires."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Théorème de Bézout",
-          "contenu": "Soit $a$ et $b$ deux entiers relatifs. $\\text{pgcd}(a, b) = d$ si et seulement s'il existe un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = d$."
+          "numero": "2.1",
+          "titre": "Identité et théorème de Bézout",
+          "contenu": [
+            "Identité de Bézout : si $d = \\operatorname{PGCD}(a, b)$, alors il existe au moins un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = d$ (on le trouve en « remontant » l’algorithme d’Euclide).",
+            "Théorème de Bézout (équivalence fondamentale !) : deux entiers $a$ et $b$ sont premiers entre eux ($\\operatorname{PGCD}(a, b) = 1$) SI ET SEULEMENT S’il existe $(u, v) \\in \\mathbb{Z}^2$ tels que $au + bv = 1$."
+          ],
+          "formules": [
+            "\\operatorname{PGCD}(a, b) = 1 \\iff \\exists\\,(u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1"
+          ],
+          "attention": "La réciproque de l’identité générale est FAUSSE pour $d > 1$ ! Par exemple $2(2) + 3(1) = 7$, mais $\\operatorname{PGCD}(2, 3) = 1 \\neq 7$ ! De $au + bv = k$, on peut seulement déduire que $\\operatorname{PGCD}(a, b)$ DIVISE $k$ (et donc si $k = 1$, $\\operatorname{PGCD}(a, b) = 1$)."
         },
         {
-          "type": "REGLE",
-          "titre": "Théorème de Gauss",
-          "contenu": "Soit $a, b, c$ des entiers relatifs. Si $a$ divise le produit $bc$ et si $\\text{pgcd}(a, b) = 1$, alors $a$ divise $c$."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Résolution de l'équation diophantienne $ax + by = c$",
-          "contenu": "1) Vérifier que $d = \\text{pgcd}(a, b)$ divise $c$. Si non, pas de solution. 2) Simplifier l'équation par $d$. 3) Trouver une solution particulière $(x_0, y_0)$ à l'aide de l'algorithme d'Euclide étendu. 4) Appliquer le théorème de Gauss pour exprimer la solution générale."
+          "numero": "2.2",
+          "titre": "Théorème de Gauss et corollaires",
+          "contenu": [
+            "Théorème de Gauss : soient $a, b, c \\in \\mathbb{Z}$. Si $a$ divise le produit $bc$ ET si $\\operatorname{PGCD}(a, b) = 1$, alors $a$ divise $c$.",
+            "Corollaire très utilisé : si $a \\mid n$, $b \\mid n$ et $\\operatorname{PGCD}(a, b) = 1$, alors le produit $ab$ divise $n$."
+          ],
+          "formules": [
+            "\\bigl(a \\mid bc \\text{ et } \\operatorname{PGCD}(a, b) = 1\\bigr) \\implies a \\mid c",
+            "\\bigl(a \\mid n,\\; b \\mid n \\text{ et } \\operatorname{PGCD}(a, b) = 1\\bigr) \\implies ab \\mid n"
+          ],
+          "demonstration": {
+            "titre": "Démonstration du théorème de Gauss à partir du théorème de Bézout",
+            "etapes": [
+              "Comme $\\operatorname{PGCD}(a, b) = 1$, par le théorème de Bézout, il existe $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = 1$.",
+              "Multiplions les deux membres par $c$ : $acu + bcv = c$.",
+              "Or $a$ divise $acu$ (évident) et $a$ divise $bcv$ (car par hypothèse $a \\mid bc$).",
+              "Donc $a$ divise la somme $acu + bcv = c$."
+            ],
+            "conclusion": "Ainsi $a$ divise $c$."
+          }
         }
-      ],
-      "formules": [
-        "au + bv = \\text{pgcd}(a, b)",
-        "a \\mid bc \\text{ et } \\text{pgcd}(a, b) = 1 \\implies a \\mid c"
       ]
     },
     {
-      "titre": "3. Nombres premiers et Petit théorème de Fermat",
-      "explication_complete": [
-        "Un nombre entier naturel $p \\ge 2$ est dit premier s'il admet exactement deux diviseurs distincts dans $\\mathbb{N}$ : $1$ et $p$. L'ensemble des nombres premiers est infini.",
-        "Le théorème fondamental de l'arithmétique garantit que tout entier $n \\ge 2$ se décompose de manière unique (à l'ordre des facteurs près) en un produit de facteurs premiers : $n = p_1^{\\alpha_1} p_2^{\\alpha_2} \\dots p_k^{\\alpha_k}$.",
-        "Pour l'arithmétique modulaire, le Petit théorème de Fermat est un outil puissant : si $p$ est un nombre premier et si $a$ est un entier non divisible par $p$, alors $a^{p-1} \\equiv 1 \\pmod p$. De plus, pour tout entier $a$, $a^p \\equiv a \\pmod p$."
+      "titre": "3. Résolution des équations diophantiennes $ax + by = c$",
+      "introduction": [
+        "Une équation diophantienne linéaire consiste à chercher tous les couples d’ENTIERS $(x, y) \\in \\mathbb{Z}^2$ vérifiant $ax + by = c$ ($a, b, c \\in \\mathbb{Z}$)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Petit théorème de Fermat",
-          "contenu": "Soit $p$ un nombre premier et $a$ un entier. Si $p$ ne divise pas $a$, alors $a^{p-1} \\equiv 1 \\pmod p$. Pour tout entier $a$, on a toujours $a^p \\equiv a \\pmod p$."
+          "numero": "3.1",
+          "titre": "Condition d’existence et méthode complète en 4 étapes",
+          "contenu": [
+            "Théorème : l’équation $ax + by = c$ admet au moins une solution dans $\\mathbb{Z}^2$ si et seulement si $d = \\operatorname{PGCD}(a, b)$ divise $c$.",
+            "Lorsque $d \\mid c$, on commence toujours par diviser toute l’équation par $d$ afin de se ramener au cas où les coefficients sont premiers entre eux."
+          ],
+          "methode": {
+            "titre": "Résoudre $ax + by = c$ dans $\\mathbb{Z}^2$ sans perdre un seul point au BAC",
+            "etapes": [
+              "Vérifier que $d = \\operatorname{PGCD}(a, b)$ divise $c$, et diviser l’équation par $d$ pour obtenir $a'x + b'y = c'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+              "Trouver UNE solution particulière $(x_0, y_0)$ (évidente ou par remontée d’Euclide).",
+              "Soustraire : $a'(x - x_0) = -b'(y - y_0)$. Comme $\\operatorname{PGCD}(a', b') = 1$, le théorème de Gauss donne $x - x_0 = k b'$ puis $y - y_0 = -k a'$ ($k \\in \\mathbb{Z}$).",
+              "RÉCIPROQUE OBLIGATOIRE : réinjecter $(x_0 + kb', y_0 - ka')$ dans l’équation initiale pour vérifier que tous ces couples sont bien solutions !"
+            ]
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Réciproque fausse",
-          "contenu": "La réciproque du petit théorème de Fermat est fausse. Si $2^{n-1} \\equiv 1 \\pmod n$, $n$ n'est pas nécessairement premier (on les appelle les nombres de Carmichael)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application de Fermat pour les grands exposants",
-          "contenu": "Calculer le reste de la division euclidienne de $2^{2024}$ par $11$. Comme $11$ est premier et $\\text{pgcd}(2, 11) = 1$, d'après Fermat $2^{10} \\equiv 1 \\pmod{11}$. On écrit $2024 = 10 \\times 202 + 4$, donc $2^{2024} = (2^{10})^{202} \\times 2^4 \\equiv 1^{202} \\times 16 \\equiv 5 \\pmod{11}$. Le reste est 5."
+          "numero": "3.2",
+          "titre": "Exemple résolu complet (type BAC S1)",
+          "contenu": [
+            "Appliquons rigoureusement les 4 étapes à une équation classique."
+          ],
+          "exemple_resolu": {
+            "titre": "Résolution complète de $7x - 5y = 1$ dans $\\mathbb{Z}^2$",
+            "enonce": "Résoudre dans $\\mathbb{Z}^2$ l’équation $(E) : 7x - 5y = 1$.",
+            "etapes": [
+              "1) $\\operatorname{PGCD}(7, 5) = 1$ divise $1$, donc $(E)$ admet des solutions.",
+              "2) Solution particulière évidente : $(x_0, y_0) = (3, 4)$ car $7(3) - 5(4) = 21 - 20 = 1$.",
+              "3) Soustraction : $7(x - 3) - 5(y - 4) = 0 \\iff 7(x - 3) = 5(y - 4)$.",
+              "Sens direct : $5$ divise $7(x - 3)$ et $\\operatorname{PGCD}(5, 7) = 1$, donc par le théorème de Gauss, $5 \\mid (x - 3)$. Il existe $k \\in \\mathbb{Z}$ tel que $x - 3 = 5k$, soit $x = 3 + 5k$. En remplaçant : $7(5k) = 5(y - 4) \\implies y = 4 + 7k$.",
+              "4) Réciproque : pour tout $k \\in \\mathbb{Z}$, $7(3 + 5k) - 5(4 + 7k) = 21 + 35k - 20 - 35k = 1$."
+            ],
+            "verification": "L’ensemble des solutions est $S = \\{(3 + 5k ; 4 + 7k),\\; k \\in \\mathbb{Z}\\}$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Nombres premiers et petit théorème de Fermat",
+      "introduction": [
+        "Les nombres premiers sont les « atomes » des nombres entiers. Le petit théorème de Fermat est un outil surpuissant pour calculer des congruences modulo un nombre premier $p$."
       ],
-      "formules": [
-        "a^{p-1} \\equiv 1 \\pmod p \\quad (p \\nmid a)",
-        "a^p \\equiv a \\pmod p"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Décomposition en facteurs premiers et nombre de diviseurs",
+          "contenu": [
+            "Théorème fondamental de l’arithmétique : tout entier $n \\ge 2$ se décompose de manière UNIQUE (à l’ordre près) en produit de facteurs premiers $n = p_1^{\\alpha_1} p_2^{\\alpha_2} \\cdots p_r^{\\alpha_r}$.",
+            "Le nombre de diviseurs POSITIFS de $n$ est $D(n) = (\\alpha_1 + 1)(\\alpha_2 + 1)\\cdots(\\alpha_r + 1)$.",
+            "Test de primalité : un entier $n \\ge 2$ est premier si et seulement s’il n’est divisible par aucun nombre premier $p \\le \\sqrt{n}$."
+          ],
+          "formules": [
+            "n = \\prod_{i=1}^r p_i^{\\alpha_i} \\implies \\text{nb de diviseurs positifs} = \\prod_{i=1}^r (\\alpha_i + 1)"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Petit théorème de Fermat",
+          "contenu": [
+            "Soit $p$ un nombre PREMIER. Pour tout entier relatif $a \\in \\mathbb{Z}$, on a $a^p \\equiv a \\pmod p$.",
+            "Corollaire (le plus utilisé en exercice) : si $p$ est premier et NE DIVISE PAS $a$ ($\\operatorname{PGCD}(a, p) = 1$), alors $a^{p - 1} \\equiv 1 \\pmod p$."
+          ],
+          "formules": [
+            "p \\text{ premier} \\implies \\forall a \\in \\mathbb{Z},\\; a^p \\equiv a \\pmod p",
+            "(p \\text{ premier et } p \\nmid a) \\implies a^{p - 1} \\equiv 1 \\pmod p"
+          ],
+          "exemple_resolu": {
+            "titre": "Application directe du petit théorème de Fermat",
+            "enonce": "Déterminer le reste de la division euclidienne de $2^{2025}$ par $11$.",
+            "etapes": [
+              "$11$ est un nombre premier et $11$ ne divise pas $2$.",
+              "D’après le petit théorème de Fermat : $2^{11 - 1} = 2^{10} \\equiv 1 \\pmod{11}$.",
+              "Division euclidienne de $2025$ par $10$ : $2025 = 10 \\times 202 + 5$.",
+              "Donc $2^{2025} = (2^{10})^{202} \\times 2^5 \\equiv 1^{202} \\times 32 \\equiv 10 \\pmod{11}$ (car $32 = 2 \\times 11 + 10$)."
+            ],
+            "verification": "Le reste cherché est $10$ (en seulement 4 lignes grâce à Fermat !)."
+          }
+        }
       ]
     }
   ],
@@ -109,163 +205,173 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Gestion de stocks à Dakar",
-      "enonce": "Un grossiste du marché Sandaga à Dakar possède 1260 cahiers et 840 stylos qu'il souhaite répartir dans des cartons identiques (même nombre de cahiers et même nombre de stylos par carton). Quel est le nombre maximal de cartons qu'il peut préparer ? Donnez alors la composition de chaque carton.",
+      "titre": "Algorithme d’Euclide et identité de Bézout",
+      "enonce": "1) Calculer $\\operatorname{PGCD}(107 ; 39)$ par l’algorithme d’Euclide.\n2) En remontant l’algorithme, trouver un couple $(u, v) \\in \\mathbb{Z}^2$ tel que $107u + 39v = 1$.",
       "corrige_etapes": [
-        "1. Identifier la nature mathématique du problème : il s'agit de trouver le plus grand diviseur commun de 1260 et 840.",
-        "2. Calculer $\\text{pgcd}(1260, 840)$ par l'algorithme d'Euclide : $1260 = 840 \\times 1 + 420$, puis $840 = 420 \\times 2 + 0$.",
-        "3. Conclure pour le nombre maximal de cartons : $\\text{pgcd}(1260, 840) = 420 cartons$.",
-        "4. Calculer la composition par carton : $1260 / 420 = 3$ cahiers et $840 / 420 = 2$ stylos par carton."
+        "1) $107 = 39 \\times 2 + 29$ ; $39 = 29 \\times 1 + 10$ ; $29 = 10 \\times 2 + 9$ ; $10 = 9 \\times 1 + 1$ ; $9 = 1 \\times 9 + 0$. Donc $\\operatorname{PGCD}(107 ; 39) = 1$.",
+        "2) Remontée : $1 = 10 - 9 = 10 - (29 - 2 \\times 10) = 3 \\times 10 - 29 = 3(39 - 29) - 29 = 3 \\times 39 - 4 \\times 29 = 3 \\times 39 - 4(107 - 2 \\times 39) = -4 \\times 107 + 11 \\times 39$.",
+        "Vérification : $-4(107) + 11(39) = -428 + 429 = 1$, donc $(u, v) = (-4 ; 11)$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Résolution d'une équation diophantienne",
-      "enonce": "Résoudre dans $\\mathbb{Z}^2$ l'équation diophantienne : $11x + 7y = 4$.",
+      "titre": "Montrer que deux expressions en $n$ sont premières entre elles",
+      "enonce": "Montrer que pour tout entier relatif $n$, les entiers $A = 2n + 1$ et $B = 3n + 2$ sont premiers entre eux.",
       "corrige_etapes": [
-        "1. On remarque que $\\text{pgcd}(11, 7) = 1$. Comme 1 divise 4, l'équation admet des solutions.",
-        "2. Par inspection ou par l'algorithme d'Euclide étendu, on cherche une solution particulière. On a $11 \\times 2 + 7 \\times (-3) = 22 - 21 = 1$.",
-        "3. En multipliant par 4, on obtient une solution particulière : $x_0 = 8$ et $y_0 = -12$. En effet, $11(8) + 7(-12) = 88 - 84 = 4$.",
-        "4. Appliquer le théorème de Gauss : $11(x - 8) = 7(-y - 12)$. Comme 7 et 11 sont premiers entre eux, 7 divise $x - 8$.",
-        "5. Poser $x - 8 = 7k$ ($k \\in \\mathbb{Z}$), d'où $x = 7k + 8$. En remplaçant, on trouve $y = -11k - 12$. L'ensemble des solutions est l'ensemble des couples $(7k + 8, -11k - 12)$ pour $k \\in \\mathbb{Z}$."
+        "Éliminons $n$ par combinaison linéaire : $2B - 3A = 2(3n + 2) - 3(2n + 1) = (6n + 4) - (6n + 3) = 1$.",
+        "D’après le théorème de Bézout, il existe $u = -3$ et $v = 2$ tels que $Au + Bv = 1$, donc $\\operatorname{PGCD}(2n + 1 ; 3n + 2) = 1$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Divisibilité et nombres premiers",
-      "enonce": "Montrer que pour tout entier naturel $n$, le nombre $n^3 - n$ est divisible par 6.",
+      "type": "Application",
+      "titre": "Équation diophantienne $15x + 10y = 25$",
+      "enonce": "Résoudre dans $\\mathbb{Z}^2$ l’équation $15x + 10y = 25$.",
       "corrige_etapes": [
-        "1. Factoriser l'expression : $n^3 - n = n(n^2 - 1) = n(n-1)(n+1) = (n-1)n(n+1)$.",
-        "2. Observer qu'il s'agit du produit de trois entiers consécutifs.",
-        "3. Parmi trois entiers consécutifs, l'un d'eux au moins est un multiple de 3, et au moins l'un d'eux est un nombre pair (multiple de 2).",
-        "4. Puisque 2 et 3 sont premiers entre eux, leur produit 6 divise le produit $(n-1)n(n+1)$. Le résultat est démontré."
+        "$d = \\operatorname{PGCD}(15, 10) = 5$ divise $25$. On divise par $5$ : $3x + 2y = 5$ (avec $\\operatorname{PGCD}(3, 2) = 1$).",
+        "Solution particulière : $(x_0, y_0) = (1, 1)$. Soustraction : $3(x - 1) = -2(y - 1)$.",
+        "Par Gauss ($\\operatorname{PGCD}(3, 2) = 1$) : $x = 1 + 2k$, $y = 1 - 3k$ ($k \\in \\mathbb{Z}$). Réciproque vérifiée : $15(1 + 2k) + 10(1 - 3k) = 25$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Chiffrement et congruences à Saint-Louis",
-      "enonce": "Soit $p = 17$. 1) Vérifier que 17 est un nombre premier. 2) À l'aide du petit théorème de Fermat, déterminer le reste de la division euclidienne de $5^{50}$ par 17.",
+      "type": "Approfondissement",
+      "titre": "Système PGCD / PPCM",
+      "enonce": "Déterminer tous les couples $(a, b) \\in (\\mathbb{N}^*)^2$ tels que $\\operatorname{PGCD}(a, b) = 12$ et $\\operatorname{PPCM}(a, b) = 360$.",
       "corrige_etapes": [
-        "1. 17 est premier car ses seuls diviseurs dans $\\mathbb{N}$ sont 1 et 17 (et $\\sqrt{17} \\approx 4.12$, les nombres premiers à tester sont 2, 3).",
-        "2. D'après le petit théorème de Fermat, puisque 17 est premier et que 17 ne divise pas 5, on a $5^{16} \\equiv 1 \\pmod{17}$.",
-        "3. Effectuer la division euclidienne de l'exposant 50 par 16 : $50 = 16 \\times 3 + 2$.",
-        "4. Calculer $5^{50} = (5^{16})^3 \\times 5^2 \\equiv 1^3 \\times 25 \\pmod{17}$.",
-        "5. Réduire 25 modulo 17 : $25 = 17 \\times 1 + 8$, donc $25 \\equiv 8 \\pmod{17}$. Le reste cherché est 8."
+        "Posons $a = 12a'$ et $b = 12b'$ avec $\\operatorname{PGCD}(a', b') = 1$.",
+        "La relation $\\operatorname{PGCD} \\times \\operatorname{PPCM} = ab$ donne $12 \\times 360 = 144 a'b' \\implies a'b' = 30$.",
+        "Diviseurs de $30$ premiers entre eux : $(1, 30)$, $(2, 15)$, $(3, 10)$, $(5, 6)$ et leurs symétriques, ce qui donne $8$ couples $(a, b)$ : $(12;360)$, $(24;180)$, $(36;120)$, $(60;72)$ et leurs symétriques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Petit théorème de Fermat et divisibilité (type BAC S1)",
+      "enonce": "1) Montrer que pour tout entier $n$, $n^7 - n$ est divisible par $7$, puis par $42$.\n2) En déduire le reste de $5^{100}$ modulo $7$.",
+      "corrige_etapes": [
+        "1) $7$ est premier, donc par Fermat $n^7 \\equiv n \\pmod 7 \\implies 7 \\mid (n^7 - n)$. De plus $n^7 - n = n(n^6 - 1) = n(n - 1)(n + 1)(n^4 + n^2 + 1)$ : le produit de $3$ entiers consécutifs $(n - 1)n(n + 1)$ est divisible par $2$ et par $3$.",
+        "Comme $2, 3, 7$ sont deux à deux premiers entre eux, par le corollaire de Gauss $2 \\times 3 \\times 7 = 42$ divise $n^7 - n$.",
+        "2) $7$ premier et $7 \\nmid 5 \\implies 5^6 \\equiv 1 \\pmod 7$. Or $100 = 6 \\times 16 + 4$, donc $5^{100} \\equiv 5^4 = 625 \\equiv 2 \\pmod 7$ (car $5^2 = 25 \\equiv 4$, $4^2 = 16 \\equiv 2$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Système de congruences (théorème des restes chinois, type BAC S1)",
+      "enonce": "Résoudre dans $\\mathbb{Z}$ le système $(S) : \\begin{cases} x \\equiv 2 \\pmod 5 \\\\ x \\equiv 4 \\pmod 7 \\end{cases}$.",
+      "corrige_etapes": [
+        "1) $x \\equiv 2 \\pmod 5 \\iff \\exists k \\in \\mathbb{Z},\\; x = 5k + 2$.",
+        "2) On injecte dans la 2e congruence : $5k + 2 \\equiv 4 \\pmod 7 \\iff 5k \\equiv 2 \\pmod 7$.",
+        "On multiplie par l’inverse de $5$ modulo $7$ ($3 \\times 5 = 15 \\equiv 1 \\pmod 7$) : $k \\equiv 6 \\pmod 7$, soit $k = 7m + 6$ ($m \\in \\mathbb{Z}$).",
+        "3) Donc $x = 5(7m + 6) + 2 = 35m + 32$, soit $x \\equiv 32 \\pmod{35}$. Réciproque : $32 = 6(5) + 2$ et $32 = 4(7) + 4$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Que vaut $\\text{pgcd}(36, 60)$ ?",
-      "options": [
-        "6",
-        "12",
-        "18",
-        "30"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les diviseurs de 36 sont 1, 2, 3, 4, 6, 9, 12, 18, 36. Parmi eux, les diviseurs communs avec 60 les plus grands sont 12."
-    },
-    {
-      "question": "Si $\\text{pgcd}(a, b) = d$, que peut-on dire de l'équation $ax + by = c$ ?",
-      "options": [
-        "Elle a toujours une infinité de solutions.",
-        "Elle n'a jamais de solution.",
-        "Elle a des solutions si et seulement si $d$ divise $c$.",
-        "Elle a des solutions si et seulement si $c$ divise $d$."
-      ],
+      "question": "Dans l’algorithme d’Euclide, le PGCD de deux entiers est :",
+      "options": ["Le premier reste", "Le dernier quotient", "Le dernier reste NON NUL", "La somme des restes"],
       "correctIndex": 2,
-      "explanation": "C'est le corollaire fondamental du théorème de Bézout."
+      "explanation": "L’algorithme d’Euclide s’arrête au reste $0$ ; le PGCD est le dernier reste non nul."
     },
     {
-      "question": "Soit $p$ un nombre premier. Que vaut $a^{p-1} \\pmod p$ si $p$ ne divise pas $a$ ?",
-      "options": [
-        "0",
-        "1",
-        "a",
-        "p-1"
-      ],
+      "question": "D’après le théorème de Bézout, $a$ et $b$ sont premiers entre eux si et seulement si :",
+      "options": ["$a + b = 1$", "$\\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$", "$a$ et $b$ sont premiers", "$ab = 1$"],
       "correctIndex": 1,
-      "explanation": "C'est l'énoncé exact du Petit théorème de Fermat."
+      "explanation": "$\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$."
     },
     {
-      "question": "Quelle est la relation entre $\\text{pgcd}(a, b)$ et $\\text{ppcm}(a, b)$ pour des entiers naturels non nuls ?",
-      "options": [
-        "a \\wedge b + a \\vee b = ab",
-        "(a \\wedge b) \\times (a \\vee b) = a + b",
-        "(a \\wedge b) \\times (a \\vee b) = ab",
-        "a \\vee b = d(a \\wedge b)"
-      ],
+      "question": "À quelle condition l’équation diophantienne $6x + 9y = c$ admet-elle des solutions dans $\\mathbb{Z}^2$ ?",
+      "options": ["Pour tout $c \\in \\mathbb{Z}$", "Si et seulement si $3$ divise $c$", "Si et seulement si $6$ divise $c$", "Jamais"],
+      "correctIndex": 1,
+      "explanation": "$\\operatorname{PGCD}(6, 9) = 3$ doit diviser le second membre $c$."
+    },
+    {
+      "question": "Si $7$ divise $5x$, que permet de conclure le théorème de Gauss ?",
+      "options": ["$7$ divise $5$", "$7$ divise $x$", "$5$ divise $x$", "Rien"],
+      "correctIndex": 1,
+      "explanation": "$7 \\mid 5x$ et $\\operatorname{PGCD}(7, 5) = 1 \\implies 7 \\mid x$ par le théorème de Gauss."
+    },
+    {
+      "question": "Combien l’entier $72 = 2^3 \\times 3^2$ possède-t-il de diviseurs positifs ?",
+      "options": ["$6$", "$12$", "$5$", "$9$"],
+      "correctIndex": 1,
+      "explanation": "$(3 + 1)(2 + 1) = 4 \\times 3 = 12$ diviseurs positifs."
+    },
+    {
+      "question": "D’après le petit théorème de Fermat, à quoi est congru $3^{12}$ modulo $13$ ?",
+      "options": ["$0$", "$1$", "$3$", "$12$"],
+      "correctIndex": 1,
+      "explanation": "$13$ est premier et $13 \\nmid 3$, donc $3^{13 - 1} = 3^{12} \\equiv 1 \\pmod{13}$."
+    },
+    {
+      "question": "Si $3 \\mid n$ et $5 \\mid n$, pourquoi peut-on conclure que $15 \\mid n$ ?",
+      "options": ["Parce que $3 + 5 = 8$", "Parce que $\\operatorname{PGCD}(3, 5) = 1$ (corollaire de Gauss)", "C’est toujours vrai pour n’importe quels entiers", "Par le théorème de Fermat"],
+      "correctIndex": 1,
+      "explanation": "L’hypothèse $\\operatorname{PGCD}(3, 5) = 1$ est indispensable (ex. $4 \\mid 12$ et $6 \\mid 12$, mais $24 \\nmid 12$)."
+    },
+    {
+      "question": "Si $4u + 6v = 2$, peut-on en déduire que $\\operatorname{PGCD}(4, 6) = 2$ ?",
+      "options": ["Non, seulement que $\\operatorname{PGCD}(4, 6) \\mid 2$", "Oui immédiatement", "Oui par Fermat", "Non, cela prouve $\\operatorname{PGCD}(4, 6) = 1$"],
+      "correctIndex": 0,
+      "explanation": "Une relation $au + bv = d$ prouve seulement que $\\operatorname{PGCD}(a, b) \\mid d$. Ici il faut aussi vérifier que $2 \\mid 4$ et $2 \\mid 6$."
+    },
+    {
+      "question": "Que vaut $\\operatorname{PGCD}(2n + 1 ; n)$ pour tout $n \\in \\mathbb{Z}^*$ ?",
+      "options": ["$2$", "$n$", "$1$", "$2n$"],
       "correctIndex": 2,
-      "explanation": "Le produit du PGCD et du PPCM de deux entiers est égal au produit de ces deux entiers."
+      "explanation": "$(2n + 1) - 2(n) = 1$, donc par Bézout $\\operatorname{PGCD}(2n + 1 ; n) = 1$."
     },
     {
-      "question": "Le théorème de Gauss stipule que si $a \\mid bc$ et $\\text{pgcd}(a, b) = 1$, alors :",
-      "options": [
-        "a \\mid b",
-        "a \\mid c",
-        "b \\mid c",
-        "c \\mid a"
-      ],
-      "correctIndex": 1,
-      "explanation": "Si $a$ divise un produit et est premier avec le premier facteur, il divise nécessairement le second facteur."
+      "question": "Pour tester si $137$ est premier, jusqu’à quel nombre premier au maximum doit-on tester la divisibilité ?",
+      "options": ["$137$", "$68$", "$11$ (car $\\sqrt{137} \\approx 11,7$)", "$7$"],
+      "correctIndex": 2,
+      "explanation": "Il suffit de tester les nombres premiers $p \\le \\sqrt{137} \\approx 11,7$, soit $2, 3, 5, 7, 11$."
     },
     {
-      "question": "Quel est le reste de $2^{10} \\pmod{11}$ ?",
-      "options": [
-        "0",
-        "1",
-        "2",
-        "10"
-      ],
+      "question": "Que vaut $\\operatorname{PPCM}(14 ; 21)$ ?",
+      "options": ["$7$", "$42$", "$294$", "$21$"],
       "correctIndex": 1,
-      "explanation": "Par le petit théorème de Fermat, 11 étant premier et ne divisant pas 2, $2^{10} \\equiv 1 \\pmod{11}$."
+      "explanation": "$\\operatorname{PGCD}(14 ; 21) = 7$, donc $\\operatorname{PPCM}(14 ; 21) = \\frac{14 \\times 21}{7} = 42$."
+    },
+    {
+      "question": "Pourquoi le petit théorème de Fermat NE s’applique-t-il PAS directement modulo $9$ ?",
+      "options": ["Parce que $9$ est impair", "Parce que $9 = 3^2$ n’est PAS un nombre premier", "Parce que $9 > 7$", "Il s’applique aussi modulo $9$"],
+      "correctIndex": 1,
+      "explanation": "Le petit théorème de Fermat exige impérativement que le module $p$ soit un nombre PREMIER."
     }
   ],
   "fiche_memo": [
-    "Algorithme d'Euclide : divisions euclidiennes successives pour trouver le PGCD.",
-    "Lien PGCD-PPCM : $\\text{pgcd}(a,b) \\times \\text{ppcm}(a,b) = ab$.",
-    "Théorème de Bézout : $au + bv = \\text{pgcd}(a,b)$ admet toujours des solutions $(u,v)$.",
-    "Théorème de Gauss : $a \\mid bc$ et $\\text{pgcd}(a,b) = 1 \\implies a \\mid c$.",
-    "Équation diophantienne $ax + by = c$ : réssoluble ssi $\\text{pgcd}(a,b) \\mid c$.",
-    "Petit théorème de Fermat : $a^{p-1} \\equiv 1 \\pmod p$ pour $p$ premier et $p \\nmid a$."
+    "Euclide : $\\operatorname{PGCD}(a, b) = \\operatorname{PGCD}(b, r)$ (dernier reste non nul). $\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$.",
+    "Bézout : $\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$.",
+    "Gauss : $a \\mid bc$ et $\\operatorname{PGCD}(a, b) = 1 \\implies a \\mid c$.",
+    "Diophantienne $ax + by = c$ : solutions $\\iff \\operatorname{PGCD}(a, b) \\mid c$ ; diviser par $d$, solution particulière, Gauss, puis RÉCIPROQUE.",
+    "Décomposition $n = \\prod p_i^{\\alpha_i}$ : nombre de diviseurs positifs $= \\prod (\\alpha_i + 1)$.",
+    "Petit théorème de Fermat : $p$ premier $\\implies a^p \\equiv a \\pmod p$ ; et si $p \\nmid a$, $a^{p - 1} \\equiv 1 \\pmod p$."
   ],
   "lexique": [
-    {
-      "terme": "PGCD",
-      "definition": "Plus grand commun diviseur de deux ou plusieurs entiers relatifs."
-    },
-    {
-      "terme": "PPCM",
-      "definition": "Plus petit commun multiple strictement positif de deux entiers non nuls."
-    },
-    {
-      "terme": "Équation diophantienne",
-      "definition": "Équation algébrique dont les solutions recherchées sont des nombres entiers."
-    },
-    {
-      "terme": "Nombres premiers entre eux",
-      "definition": "Deux entiers dont le PGCD est égal à 1."
-    },
-    {
-      "terme": "Algorithme d'Euclide",
-      "definition": "Méthode itérative fondée sur les divisions euclidiennes pour déterminer le PGCD."
-    },
-    {
-      "terme": "Petit théorème de Fermat",
-      "definition": "Propriété fondamentale reliant les puissances d'un nombre et les nombres premiers modulo p."
-    }
+    { "terme": "Algorithme d’Euclide", "definition": "Suite de divisions euclidiennes permettant de calculer le PGCD (dernier reste non nul) et des coefficients de Bézout." },
+    { "terme": "Entiers premiers entre eux", "definition": "Deux entiers $a$ et $b$ dont le PGCD vaut $1$." },
+    { "terme": "Théorème de Bézout", "definition": "Caractérisation $\\operatorname{PGCD}(a, b) = 1 \\iff \\exists (u, v) \\in \\mathbb{Z}^2,\\; au + bv = 1$." },
+    { "terme": "Théorème de Gauss", "definition": "Si $a \\mid bc$ et $\\operatorname{PGCD}(a, b) = 1$, alors $a \\mid c$." },
+    { "terme": "Équation diophantienne", "definition": "Équation polynomiale (ici $ax + by = c$) dont on cherche les solutions entières dans $\\mathbb{Z}^2$." },
+    { "terme": "Petit théorème de Fermat", "definition": "Pour $p$ premier et $p \\nmid a$, $a^{p - 1} \\equiv 1 \\pmod p$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie du PGCD, de l'algorithme d'Euclide, des théorèmes de Bézout et de Gauss pour la résolution des équations diophantiennes, ainsi que des nombres premiers et du petit théorème de Fermat."
+  "flashcards": [
+    { "tag": "Bézout", "front": "Comment prouver en 1 ligne que $3n + 1$ et $2n + 1$ sont premiers entre eux ?", "back": "$3(2n + 1) - 2(3n + 1) = 1 \\implies$ premiers entre eux par Bézout." },
+    { "tag": "Gauss", "front": "Quelle hypothèse est INDISPENSABLE pour appliquer le théorème de Gauss ?", "back": "$\\operatorname{PGCD}(a, b) = 1$ (sans elle, $a \\mid bc$ n’implique pas $a \\mid c$)." },
+    { "tag": "Diophantienne", "front": "Quelle étape finale ne faut-il jamais oublier dans la résolution de $ax + by = c$ ?", "back": "La RÉCIPROQUE : remplacer $(x_0 + kb', y_0 - ka')$ dans l’équation initiale." },
+    { "tag": "Fermat", "front": "Que dit le petit théorème de Fermat si $p$ est premier et $p \\nmid a$ ?", "back": "$a^{p - 1} \\equiv 1 \\pmod p$." },
+    { "tag": "PGCD / PPCM", "front": "Quelle relation lie $\\operatorname{PGCD}(a, b)$ et $\\operatorname{PPCM}(a, b)$ ?", "back": "$\\operatorname{PGCD}(a, b) \\times \\operatorname{PPCM}(a, b) = |ab|$." },
+    { "tag": "Diviseurs", "front": "Combien de diviseurs positifs possède $n = p_1^{\\alpha_1} \\cdots p_r^{\\alpha_r}$ ?", "back": "$(\\alpha_1 + 1)(\\alpha_2 + 1) \\cdots (\\alpha_r + 1)$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

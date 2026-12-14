@@ -1,90 +1,191 @@
 {
   "id": "tle-maths-17-espace-vectoriel",
   "niveau": "terminale",
-  "serie": "S1-S3",
+  "serie": "S1",
   "matiere": "mathematiques",
+  "partie": "Partie 3 : Algèbre & Géométrie",
   "numero_chapitre": 17,
   "titre_chapitre": "Calculs barycentriques et géométrie dans l’espace",
+  "resume_court": "Barycentre dans l’espace et associativité, produit vectoriel $\\vec{u} \\wedge \\vec{v}$ (coordonnées, aires et volume du tétraèdre), représentations paramétriques de droites, équations cartésiennes de plans, positions relatives et distances dans l’espace.",
   "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Maîtriser le calcul barycentrique dans l'espace affine",
-    "Calculer et exploiter le produit vectoriel de deux vecteurs",
-    "Déterminer les équations cartésiennes de plans et représentations paramétriques de droites",
-    "Calculer des distances et étudier les positions relatives dans l'espace"
+    "Utiliser le barycentre d’un système de points pondérés dans l’espace (associativité, coordonnées, réduction de $\\sum \\alpha_i \\overrightarrow{MA_i}$ et lignes de niveau).",
+    "Calculer le produit vectoriel $\\vec{u} \\wedge \\vec{v}$ dans un repère orthonormé direct pour trouver un vecteur normal, l’aire d’un triangle ou le volume d’un tétraèdre.",
+    "Déterminer la représentation paramétrique d’une droite, l’équation cartésienne d’un plan et étudier leurs positions relatives (intersections, parallélisme, orthogonalité).",
+    "Calculer la distance d’un point à un plan, la distance d’un point à une droite et étudier l’intersection d’une sphère et d’un plan."
   ],
   "prerequis": [
-    "Calcul vectoriel dans le plan et dans l'espace",
-    "Produit scalaire dans l'espace",
-    "Barycentre de points pondérés dans le plan"
+    "Calcul vectoriel et repérage dans l’espace (Seconde / Première S).",
+    "Produit scalaire dans l’espace : orthogonalité et norme $\\|\\vec{u}\\| = \\sqrt{x^2 + y^2 + z^2}$.",
+    "Résolution de systèmes linéaires à 2 ou 3 inconnues."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $\\vec{u}(1 ; -2 ; 3)$ et $\\vec{v}(2 ; 1 ; 0)$, que vaut le produit scalaire $\\vec{u} \\cdot \\vec{v}$ ?",
+      "options": ["$0$", "$4$", "$-1$", "$3$"],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = 1(2) + (-2)(1) + 3(0) = 2 - 2 + 0 = 0$ : les vecteurs sont orthogonaux."
+    },
+    {
+      "question": "Quel est un vecteur normal au plan $(\\mathcal{P}) : 2x - y + 4z - 7 = 0$ ?",
+      "options": ["$\\vec{n}(2 ; 1 ; 4)$", "$\\vec{n}(2 ; -1 ; 4)$", "$\\vec{n}(2 ; -1 ; -7)$", "$\\vec{n}(-1 ; 4 ; -7)$"],
+      "correctIndex": 1,
+      "explanation": "Les coordonnées d’un vecteur normal à $ax + by + cz + d = 0$ sont $(a ; b ; c) = (2 ; -1 ; 4)$."
+    },
+    {
+      "question": "Pour que le barycentre de $\\{(A, \\alpha), (B, \\beta), (C, \\gamma)\\}$ existe, quelle condition est nécessaire et suffisante ?",
+      "options": ["$\\alpha, \\beta, \\gamma > 0$", "$\\alpha + \\beta + \\gamma \\neq 0$", "$\\alpha + \\beta + \\gamma = 1$", "$A, B, C$ alignés"],
+      "correctIndex": 1,
+      "explanation": "Le barycentre existe et est unique si et seulement si la somme des coefficients est non nulle."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le barycentre dans l'espace affine",
-      "explication_complete": [
-        "Le concept de barycentre se généralise naturellement de l'espace plan à l'espace tridimensionnel muni d'un repère orthonormé. Soit un ensemble de $n$ points pondérés $(A_i, \\alpha_i)_{1 \\le i \\le n}$ tels que la somme des masses $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Le barycentre $G$ de ces points est l'unique point défini par la relation vectorielle fondamentale.",
-        "Cette notion permet de simplifier l'étude de systèmes de points matériels et de résoudre des problèmes d'alignement et de concourance dans l'espace, très fréquents dans les épreuves du baccalauréat scientifique."
+      "titre": "1. Calculs barycentriques dans l’espace",
+      "introduction": [
+        "Toutes les propriétés du barycentre étudiées dans le plan se généralisent à l’identique dans l’espace affine : le barycentre est un outil précieux pour prouver que des points sont alignés, coplanaires ou que des droites sont concourantes."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition vectorielle du barycentre",
-          "contenu": "Soient $A_1, A_2, \\dots, A_n$ des points de l'espace et $\\alpha_1, \\alpha_2, \\dots, \\alpha_n$ des réels tels que $\\sum_{i=1}^{n} \\alpha_i \\neq 0$. Il existe un unique point $G$ de l'espace tel que : $$\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$$"
+          "numero": "1.1",
+          "titre": "Définition, coordonnées et associativité",
+          "contenu": [
+            "Soient $(A_i, \\alpha_i)_{1 \\le i \\le n}$ des points pondérés tels que $S = \\sum_{i=1}^n \\alpha_i \\neq 0$. Le barycentre $G$ est l’unique point de l’espace tel que $\\sum_{i=1}^n \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$.",
+            "Pour tout point $M$ de l’espace : $\\sum_{i=1}^n \\alpha_i \\overrightarrow{MA_i} = \\left(\\sum_{i=1}^n \\alpha_i\\right)\\overrightarrow{MG}$ (formule de réduction). En particulier, si $\\sum \\alpha_i = 0$, le vecteur $\\sum \\alpha_i \\overrightarrow{MA_i}$ est INDÉPENDANT de $M$.",
+            "Associativité : on ne change pas le barycentre en remplaçant un sous-ensemble de points de somme partielle non nulle par leur barycentre partiel affecté de cette somme."
+          ],
+          "formules": [
+            "\\sum_{i=1}^n \\alpha_i \\overrightarrow{MA_i} = \\left(\\sum_{i=1}^n \\alpha_i\\right) \\overrightarrow{MG}, \\qquad x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i} \\text{ (idem } y_G, z_G\\text{)}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Coordonnées du barycentre",
-          "contenu": "Dans un repère $(O, \\vec{i}, \\vec{j}, \\vec{k})$, les coordonnées $(x_G, y_G, z_G)$ du barycentre $G$ des points $(A_i(x_i, y_i, z_i), \\alpha_i)$ se calculent par les formules explicites : $$x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}, \\quad y_G = \\frac{\\sum \\alpha_i y_i}{\\sum \\alpha_i}, \\quad z_G = \\frac{\\sum \\alpha_i z_i}{\\sum \\alpha_i}$$"
+          "numero": "1.2",
+          "titre": "Fonction scalaire de Leibniz et surfaces de niveau",
+          "contenu": [
+            "Pour étudier l’ensemble des points $M$ de l’espace tels que $\\sum \\alpha_i MA_i^2 = k$ (avec $S = \\sum \\alpha_i \\neq 0$), on introduit le barycentre $G$ : $\\sum \\alpha_i MA_i^2 = S \\cdot MG^2 + \\sum \\alpha_i GA_i^2$.",
+            "On obtient ainsi $MG^2 = \\frac{k - \\sum \\alpha_i GA_i^2}{S}$ : selon le signe du second membre, l’ensemble est vide ($< 0$), réduit au point $G$ ($= 0$), ou une SPHÈRE de centre $G$ ($> 0$)."
+          ],
+          "formules": [
+            "\\sum_{i=1}^n \\alpha_i MA_i^2 = \\left(\\sum_{i=1}^n \\alpha_i\\right) MG^2 + \\sum_{i=1}^n \\alpha_i GA_i^2"
+          ]
         }
-      ],
-      "formules": [
-        "\\sum_{i=1}^{n} \\alpha_i \\overrightarrow{GA_i} = \\vec{0}",
-        "x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}"
       ]
     },
     {
-      "titre": "2. Produit vectoriel dans l'espace orienté",
-      "explication_complete": [
-        "Le produit vectoriel est une opération spécifique à l'espace affine de dimension 3 orienté par un repère orthonormal direct. Contrairement au produit scalaire qui renvoie un nombre réel, le produit vectoriel de deux vecteurs renvoie un vecteur.",
-        "Cet outil est d'une puissance remarquable pour déterminer des vecteurs normaux à des plans, calculer des aires de triangles ou des volumes de tétraèdres, éléments incontournables des sujets de mathématiques en série S1."
+      "titre": "2. Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ dans l’espace orienté",
+      "introduction": [
+        "Contrairement au produit scalaire qui renvoie un nombre réel, le produit vectoriel de deux vecteurs de l’espace renvoie un VECTEUR orthogonal aux deux premiers. C’est l’outil roi pour obtenir un vecteur normal à un plan, calculer une aire ou un volume."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition et propriétés du produit vectoriel",
-          "contenu": "Soient $\\vec{u}$ et $\\vec{v}$ deux vecteurs de l'espace. Leur produit vectoriel, noté $\\vec{u} \\wedge \\v$, est le vecteur défini ainsi : 1. Si $\\vec{u}$ et $\\vec{v}$ sont colinéaires, $\\vec{u} \\wedge \\vec{v} = \\vec{0}$. 2. Sinon, il est orthogonal à $\\vec{u}$ et $\\vec{v}$, sa norme est $\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$, et le trièdre $(\\vec{u}, \\vec{v}, \\vec{u} \\wedge \\vec{v})$ est direct."
+          "numero": "2.1",
+          "titre": "Définition géométrique, propriétés et expression analytique",
+          "contenu": [
+            "Dans l’espace orienté, le produit vectoriel $\\vec{u} \\wedge \\vec{v}$ est nul si $\\vec{u}$ et $\\vec{v}$ sont colinéaires. Sinon, c’est l’unique vecteur orthogonal à $\\vec{u}$ et à $\\vec{v}$, tel que $(\\vec{u}, \\vec{v}, \\vec{u} \\wedge \\vec{v})$ soit une base directe, de norme $\\|\\vec{u} \\wedge \\vec{v}\\| = \\|\\vec{u}\\|\\,\\|\\vec{v}\\|\\,|\\sin(\\vec{u}, \\vec{v})|$.",
+            "Propriétés : antisymétrie $\\vec{v} \\wedge \\vec{u} = -(\\vec{u} \\wedge \\vec{v})$ ; bilinéarité ; $\\vec{u} \\wedge \\vec{v} = \\vec{0} \\iff \\vec{u}$ et $\\vec{v}$ sont colinéaires.",
+            "Dans une base orthonormée directe $(\\vec{i}, \\vec{j}, \\vec{k})$, si $\\vec{u}(x ; y ; z)$ et $\\vec{v}(x' ; y' ; z')$, les coordonnées de $\\vec{u} \\wedge \\vec{v}$ sont $(yz' - zy' ;\\; zx' - xz' ;\\; xy' - yx')$."
+          ],
+          "formules": [
+            "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} yz' - zy' \\\\ zx' - xz' \\\\ xy' - yx' \\end{pmatrix}, \\qquad \\vec{v} \\wedge \\vec{u} = -(\\vec{u} \\wedge \\vec{v})"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul en coordonnées",
-          "contenu": "Dans un RON direct, si $\\vec{u} = \\begin{pmatrix} x_1 \\\\ y_1 \\\\ z_1 \\end{pmatrix}$ et $\\vec{v} = \\begin{pmatrix} x_2 \\\\ y_2 \\\\ z_2 \\end{pmatrix}$, alors : $$\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}$$"
+          "numero": "2.2",
+          "titre": "Aires, produit mixte et volume d’un tétraèdre",
+          "contenu": [
+            "L’aire du parallélogramme construit sur $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ est $\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$, donc l’aire du triangle $ABC$ est $\\mathcal{A}(ABC) = \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$.",
+            "Le volume du tétraèdre $ABCD$ est donné par le produit mixte : $\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$. En particulier, $A, B, C, D$ sont coplanaires si et seulement si $(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$."
+          ],
+          "formules": [
+            "\\mathcal{A}(ABC) = \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|, \\qquad \\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|"
+          ],
+          "exemple_resolu": {
+            "titre": "Vecteur normal, aire d’un triangle et volume d’un tétraèdre",
+            "enonce": "Soient $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ et $D(1;1;1)$. Calculer $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$, l’aire de $ABC$ et le volume du tétraèdre $ABCD$.",
+            "etapes": [
+              "$\\overrightarrow{AB}(-1 ; 2 ; 0)$ et $\\overrightarrow{AC}(-1 ; 0 ; 3)$.",
+              "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (2(3) - 0 ;\\; 0 - (-1)(3) ;\\; (-1)(0) - 2(-1)) = (6 ; 3 ; 2)$.",
+              "Norme : $\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\| = \\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$, donc $\\mathcal{A}(ABC) = \\frac{7}{2} = 3,5\\text{ u.a.}$",
+              "$\\overrightarrow{AD}(0 ; 1 ; 1)$, donc $(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 6(0) + 3(1) + 2(1) = 5$, d’où $\\mathcal{V}(ABCD) = \\frac{5}{6}\\text{ u.v.}$"
+            ],
+            "verification": "Vérifions l’orthogonalité : $(6;3;2) \\cdot (-1;2;0) = -6 + 6 = 0$ et $(6;3;2) \\cdot (-1;0;3) = -6 + 6 = 0$."
+          }
         }
-      ],
-      "formules": [
-        "\\lVert \\vec{u} \\wedge \\vec{v} \\rVert = \\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)",
-        "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_1 z_2 - z_1 y_2 \\\\ z_1 x_2 - x_1 z_2 \\\\ x_1 y_2 - y_1 x_2 \\end{pmatrix}"
       ]
     },
     {
-      "titre": "3. Droites et plans dans l'espace",
-      "explication_complete": [
-        "L'analytique de l'espace repose sur l'utilisation de représentations paramétriques pour les droites et d'équations cartésiennes pour les plans. Un plan est entièrement caractérisé par un point et un vecteur normal, ou par un point et deux vecteurs directeurs non colinéaires.",
-        "L'étude des positions relatives (intersection d'une droite et d'un plan, de deux plans) se ramène à la résolution de systèmes linéaires d'équations à trois variables."
+      "titre": "3. Droites, plans et positions relatives dans l’espace",
+      "introduction": [
+        "Dans l’espace, une droite n’a PAS une seule équation cartésienne (une équation $ax + by + cz + d = 0$ définit un PLAN !). Une droite se décrit par une représentation paramétrique ou comme intersection de deux plans sécants."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Équation cartésienne d'un plan",
-          "contenu": "Soit $P$ un plan passant par $A(x_0, y_0, z_0)$ et de vecteur normal $\\vec{n} = \\begin{pmatrix} a \\\\ b \\\\ c \\end{pmatrix}$. Un point $M(x, y, z)$ appartient à $P$ si et seulement si : $$a(x - x_0) + b(y - y_0) + c(z - z_0) = 0$$ Soit sous forme générale : $ax + by + cz + d = 0$ avec $(a, b, c) \\neq (0, 0, 0)$."
+          "numero": "3.1",
+          "titre": "Représentation paramétrique d’une droite et équation cartésienne d’un plan",
+          "contenu": [
+            "La droite $(\\mathcal{D})$ passant par $A(x_A ; y_A ; z_A)$ de vecteur directeur $\\vec{u}(\\alpha ; \\beta ; \\gamma)$ admet la représentation paramétrique : $x = x_A + \\alpha t$, $y = y_A + \\beta t$, $z = z_A + \\gamma t$ ($t \\in \\mathbb{R}$).",
+            "Le plan $(\\mathcal{P})$ passant par $A$ de vecteur normal $\\vec{n}(a ; b ; c) \\neq \\vec{0}$ admet l’équation cartésienne $ax + by + cz + d = 0$, où $d = -(ax_A + by_A + cz_A)$."
+          ],
+          "formules": [
+            "(\\mathcal{D}) : \\begin{cases} x = x_A + \\alpha t \\\\ y = y_A + \\beta t \\\\ z = z_A + \\gamma t \\end{cases} (t \\in \\mathbb{R}), \\qquad (\\mathcal{P}) : ax + by + cz + d = 0"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Distinction droite et plan",
-          "contenu": "Ne pas confondre la représentation paramétrique d'une droite (qui comporte un paramètre réel $t$) et l'équation cartésienne d'un plan (qui lie les coordonnées $x, y, z$ par une relation linéaire unique)."
+          "numero": "3.2",
+          "titre": "Positions relatives droite/plan et plan/plan",
+          "contenu": [
+            "Soit $(\\mathcal{D})$ de vecteur directeur $\\vec{u}$ et $(\\mathcal{P})$ de vecteur normal $\\vec{n}$ :",
+            "- $(\\mathcal{D}) \\parallel (\\mathcal{P}) \\iff \\vec{u} \\cdot \\vec{n} = 0$ ; si $\\vec{u} \\cdot \\vec{n} \\neq 0$, la droite perce le plan en un unique point (trouvé en injectant $x(t), y(t), z(t)$ dans l’équation du plan).",
+            "- $(\\mathcal{D}) \\perp (\\mathcal{P}) \\iff \\vec{u}$ et $\\vec{n}$ sont colinéaires.",
+            "- Deux plans $(\\mathcal{P}_1)$ et $(\\mathcal{P}_2)$ de vecteurs normaux $\\vec{n}_1, \\vec{n}_2$ sont parallèles $\\iff \\vec{n}_1 \\wedge \\vec{n}_2 = \\vec{0}$, et perpendiculaires $\\iff \\vec{n}_1 \\cdot \\vec{n}_2 = 0$."
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Distances dans l’espace et sphères",
+      "introduction": [
+        "Les formules de distances à un plan et à une droite permettent d’étudier l’intersection d’une sphère et d’un plan ou de calculer la hauteur d’un tétraèdre."
       ],
-      "formules": [
-        "ax + by + cz + d = 0",
-        "\\begin{cases} x = x_0 + \\alpha t \\\\ y = y_0 + \\beta t \\\\ z = z_0 + \\gamma t \\end{cases}, t \\in \\mathbb{R}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Distance d’un point à un plan et à une droite",
+          "contenu": [
+            "La distance d’un point $M_0(x_0 ; y_0 ; z_0)$ au plan $(\\mathcal{P}) : ax + by + cz + d = 0$ est $d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$.",
+            "La distance d’un point $M_0$ à la droite $(\\mathcal{D})$ passant par $A$ de vecteur directeur $\\vec{u} \\neq \\vec{0}$ est $d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}$."
+          ],
+          "formules": [
+            "d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}, \\qquad d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la formule $d(M_0, \\mathcal{P})$",
+            "etapes": [
+              "Soit $H$ le projeté orthogonal de $M_0$ sur $(\\mathcal{P})$ : $\\overrightarrow{HM_0}$ est colinéaire à $\\vec{n}(a;b;c)$, donc $|\\overrightarrow{HM_0} \\cdot \\vec{n}| = HM_0 \\cdot \\|\\vec{n}\\| = d(M_0, \\mathcal{P}) \\sqrt{a^2 + b^2 + c^2}$.",
+              "Or $\\overrightarrow{HM_0} \\cdot \\vec{n} = a(x_0 - x_H) + b(y_0 - y_H) + c(z_0 - z_H) = (ax_0 + by_0 + cz_0) - (ax_H + by_H + cz_H)$.",
+              "Comme $H \\in (\\mathcal{P})$, $ax_H + by_H + cz_H = -d$, donc $|\\overrightarrow{HM_0} \\cdot \\vec{n}| = |ax_0 + by_0 + cz_0 + d|$."
+            ],
+            "conclusion": "En divisant par $\\|\\vec{n}\\| = \\sqrt{a^2 + b^2 + c^2}$, on obtient $d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Sphère et intersection sphère-plan",
+          "contenu": [
+            "La sphère $(\\mathcal{S})$ de centre $\\Omega(x_\\Omega ; y_\\Omega ; z_\\Omega)$ et de rayon $R > 0$ a pour équation $(x - x_\\Omega)^2 + (y - y_\\Omega)^2 + (z - z_\\Omega)^2 = R^2$.",
+            "Pour étudier $(\\mathcal{S}) \\cap (\\mathcal{P})$, on calcule $h = d(\\Omega, \\mathcal{P})$ : si $h > R$, intersection vide ; si $h = R$, le plan est tangent en $H$ ; si $h < R$, l’intersection est le cercle de centre $H$ (projeté orthogonal de $\\Omega$ sur $\\mathcal{P}$) et de rayon $r = \\sqrt{R^2 - h^2}$."
+          ],
+          "exemple_resolu": {
+            "titre": "Intersection d’une sphère et d’un plan (type BAC S1)",
+            "enonce": "Soit $(\\mathcal{S}) : (x - 1)^2 + (y + 2)^2 + (z - 1)^2 = 25$ et $(\\mathcal{P}) : 2x - y + 2z - 15 = 0$. Préciser la nature de $(\\mathcal{S}) \\cap (\\mathcal{P})$.",
+            "etapes": [
+              "Centre $\\Omega(1 ; -2 ; 1)$ et rayon $R = 5$.",
+              "Distance : $h = d(\\Omega, \\mathcal{P}) = \\frac{|2(1) - (-2) + 2(1) - 15|}{\\sqrt{4 + 1 + 4}} = \\frac{|2 + 2 + 2 - 15|}{3} = \\frac{9}{3} = 3$.",
+              "Comme $h = 3 < R = 5$, l’intersection est un cercle de rayon $r = \\sqrt{5^2 - 3^2} = 4$."
+            ],
+            "verification": "Le centre $H$ du cercle est l’intersection de $(\\mathcal{P})$ avec la droite $(\\Omega + t\\vec{n})$ : $2(1 + 2t) - (-2 - t) + 2(1 + 2t) - 15 = 0 \\implies 9t = 9 \\implies t = 1$, donc $H(3 ; -3 ; 3)$."
+          }
+        }
       ]
     }
   ],
@@ -92,165 +193,172 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul de barycentre à Dakar",
-      "enonce": "Dans un repère orthonormal $(O, \\vec{i}, \\vec{j}, \\vec{k})$ représentant un chantier de construction naval à Dakar, on considère trois points représentants des ancres : $A(1, 2, -1)$, $B(0, 3, 2)$ et $C(2, -1, 1)$. Déterminer les coordonnées du barycentre $G$ du système {(A, 2), (B, -1), (C, 3)}.",
+      "titre": "Produit vectoriel et équation cartésienne d’un plan $(ABC)$",
+      "enonce": "Soient $A(1 ; 2 ; 0)$, $B(2 ; 0 ; 1)$ et $C(0 ; 1 ; 2)$.\n1) Calculer $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$ et vérifier que $A, B, C$ ne sont pas alignés.\n2) Déterminer une équation cartésienne du plan $(ABC)$.",
       "corrige_etapes": [
-        "Calculer la somme des masses : $\\sum \\alpha_i = 2 + (-1) + 3 = 4$.",
-        "Appliquer la formule de l'abscisse : $x_G = \\frac{2(1) + (-1)(0) + 3(2)}{4} = \\frac{2 + 0 + 6}{4} = \\frac{8}{4} = 2$.",
-        "Appliquer la formule de l'ordonnée : $y_G = \\frac{2(2) + (-1)(3) + 3(-1)}{4} = \\frac{4 - 3 - 3}{4} = \\frac{-2}{4} = -0.5$.",
-        "Appliquer la formule de la cote : $z_G = \\frac{2(-1) + (-1)(2) + 3(1)}{4} = \\frac{-2 - 2 + 3}{4} = \\frac{-1}{4} = -0.25$.",
-        "Conclure : $G(2, -0.5, -0.25)$."
+        "1) $\\overrightarrow{AB}(1 ; -2 ; 1)$ et $\\overrightarrow{AC}(-1 ; -1 ; 2)$. $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (-4 - (-1) ;\\; -1 - 2 ;\\; -1 - 2) = (-3 ; -3 ; -3) = -3(1 ; 1 ; 1) \\neq \\vec{0}$, donc $A, B, C$ définissent un plan.",
+        "2) Vecteur normal $\\vec{n}(1 ; 1 ; 1)$ : $(ABC) : x + y + z + d = 0$. Comme $A(1;2;0) \\in (ABC)$, $1 + 2 + 0 + d = 0 \\implies d = -3$, soit $x + y + z - 3 = 0$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Produit vectoriel et aire d'un triangle",
-      "enonce": "Dans l'espace muni d'un RON, on donne les points $A(1, 0, 1)$, $B(2, 1, 0)$ et $C(0, 2, 3)$. Calculer le produit vectoriel $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$ et en déduire l'aire du triangle $ABC$.",
+      "titre": "Intersection d’une droite et d’un plan",
+      "enonce": "Déterminer les coordonnées du point d’intersection $I$ de la droite $(\\mathcal{D}) : \\begin{cases} x = 1 + 2t \\\\ y = -1 + t \\\\ z = 3 - t \\end{cases}$ et du plan $(\\mathcal{P}) : x + 2y - z + 4 = 0$.",
       "corrige_etapes": [
-        "Déterminer les coordonnées des vecteurs $\\overrightarrow{AB}(1, 1, -1)$ et $\\overrightarrow{AC}(-1, 2, 2)$.",
-        "Calculer le produit vectoriel : $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\begin{pmatrix} 1(2) - (-1)(2) \\\\ (-1)(-1) - 1(2) \\\\ 1(2) - 1(-1) \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 3 \\end{pmatrix}$.",
-        "Calculer la norme : $\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\sqrt{4^2 + (-1)^2 + 3^2} = \\sqrt{16 + 1 + 9} = \\sqrt{26}$.",
-        "Calculer l'aire du triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = \\frac{\\sqrt{26}}{2}$ unités d'aire."
+        "On injecte dans $(\\mathcal{P})$ : $(1 + 2t) + 2(-1 + t) - (3 - t) + 4 = 0 \\iff 5t + 0 = 0 \\iff t = 0$.",
+        "Donc $I(1 ; -1 ; 3)$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Volume d'un tétraèdre à Saint-Louis",
-      "enonce": "Soit un tétraèdre $OABC$ où $O$ est l'origine du repère, $A(3, 0, 0)$, $B(0, 4, 0)$ et $C(0, 0, 5)$ représentant des positions géodésiques au nord de Saint-Louis. Calculer le volume de ce tétraèdre.",
+      "type": "Application",
+      "titre": "Distance d’un point à une droite dans l’espace",
+      "enonce": "Calculer la distance du point $M(2 ; 1 ; 0)$ à la droite $(\\mathcal{D})$ passant par $A(1 ; 0 ; 1)$ de vecteur directeur $\\vec{u}(1 ; 2 ; 2)$.",
       "corrige_etapes": [
-        "Rappeler la formule du volume d'un tétraèdre via le produit mixte : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$.",
-        "Identifier les vecteurs : $\\overrightarrow{OA}(3, 0, 0)$, $\\overrightarrow{OB}(0, 4, 0)$, $\\overrightarrow{OC}(0, 0, 5)$.",
-        "Calculer le déterminant : $\\det = 3 \\times (4 \\times 5) = 60$.",
-        "Calculer le volume : $\\mathcal{V} = \\frac{1}{6} \\times 60 = 10$ unités de volume."
+        "$\\overrightarrow{AM}(1 ; 1 ; -1)$ et $\\vec{u}(1 ; 2 ; 2)$. $\\|\\vec{u}\\| = \\sqrt{1 + 4 + 4} = 3$.",
+        "$\\overrightarrow{AM} \\wedge \\vec{u} = (2 - (-2) ;\\; -1 - 2 ;\\; 2 - 1) = (4 ; -3 ; 1)$.",
+        "$d(M, \\mathcal{D}) = \\frac{\\sqrt{16 + 9 + 1}}{3} = \\frac{\\sqrt{26}}{3}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma en perspective cavalière représentant un tétraèdre orthogonal $OABC$ dans un repère tridimensionnel."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Intersection plan et droite au Sénégal",
-      "enonce": "Dans l'espace muni d'un repère orthonormal, on considère le plan $P$ d'équation $2x - y + z - 3 = 0$ et la droite $\\Delta$ définie par la représentation paramétrique : $\\begin{cases} x = 1 + t \\\\ y = 2 - t \\\\ z = 3 + 2t \\end{cases}$ ($t \\in \\mathbb{R}$). Déterminer les coordonnées du point d'intersection de $\\Delta$ et $P$.",
+      "type": "Approfondissement",
+      "titre": "Surface de niveau barycentrique dans l’espace",
+      "enonce": "Soit $ABCD$ un tétraèdre régulier d’arête $a$, et $G$ son isobarycentre. Déterminer l’ensemble des points $M$ de l’espace tels que $\\|\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD}\\| = 4a$.",
       "corrige_etapes": [
-        "Remplacer les expressions de $x$, $y$ et $z$ de la droite dans l'équation du plan $P$.",
-        "Calculer : $2(1 + t) - (2 - t) + (3 + 2t) - 3 = 0$.",
-        "Développer l'équation : $2 + 2t - 2 + t + 3 + 2t - 3 = 0$.",
-        "Simplifier : $5t = 0$, soit $t = 0$.",
-        "Reporter $t = 0$ dans la représentation paramétrique de $\\Delta$ pour obtenir le point d'intersection $I(1, 2, 3)$."
+        "Par réduction barycentrique : $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$.",
+        "L’équation devient $\\|4\\overrightarrow{MG}\\| = 4a \\iff MG = a$.",
+        "L’ensemble cherché est donc la sphère de centre $G$ et de rayon $a$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Tétraèdre, hauteur et volume (type BAC S1)",
+      "enonce": "Dans un repère orthonormé direct, on donne $A(1;0;0)$, $B(0;1;0)$, $C(0;0;1)$ et $D(2;2;2)$.\n1) Déterminer une équation du plan $(ABC)$ et l’aire du triangle $ABC$.\n2) Calculer la hauteur $h = d(D, (ABC))$ puis le volume du tétraèdre $ABCD$.",
+      "corrige_etapes": [
+        "1) $\\overrightarrow{AB}(-1;1;0)$, $\\overrightarrow{AC}(-1;0;1) \\implies \\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (1 ; 1 ; 1)$. Plan $(ABC) : x + y + z - 1 = 0$. Aire $\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{2}$.",
+        "2) $h = d(D, (ABC)) = \\frac{|2 + 2 + 2 - 1|}{\\sqrt{3}} = \\frac{5}{\\sqrt{3}}$.",
+        "Volume : $\\mathcal{V} = \\frac{1}{3} \\mathcal{A}(ABC) \\cdot h = \\frac{1}{3} \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\frac{5}{\\sqrt{3}} = \\frac{5}{6}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Tétraèdre ABCD dans l'espace avec le plan (ABC) et la hauteur issue de D."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sphère définie par son équation développée et plan tangent (type BAC S1)",
+      "enonce": "Soit $(\\mathcal{S}) : x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$.\n1) Montrer que $(\\mathcal{S})$ est une sphère dont on précisera le centre $\\Omega$ et le rayon $R$.\n2) Montrer que le plan $(\\mathcal{P}) : 2x + 2y - z + 10 = 0$ est tangent à $(\\mathcal{S})$ et trouver le point de contact.",
+      "corrige_etapes": [
+        "1) Forme canonique : $(x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 4 + 1 + 9 - 5 = 9 = 3^2$. Sphère de centre $\\Omega(2 ; -1 ; 3)$ et rayon $R = 3$.",
+        "2) $d(\\Omega, \\mathcal{P}) = \\frac{|2(2) + 2(-1) - 3 + 10|}{\\sqrt{4 + 4 + 1}} = \\frac{|4 - 2 - 3 + 10|}{3} = \\frac{9}{3} = 3 = R$ : donc $(\\mathcal{P})$ est bien tangent à $(\\mathcal{S})$.",
+        "Point de contact $H = \\Omega + t\\vec{n}$ : $2(2 + 2t) + 2(-1 + 2t) - (3 - t) + 10 = 0 \\implies 9t + 9 = 0 \\implies t = -1$, d’où $H(0 ; -3 ; 4)$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le résultat du produit vectoriel de deux vecteurs colinéaires ?",
-      "options": [
-        "Le vecteur nul",
-        "Un vecteur unitaire",
-        "Un réel égal à 1",
-        "Impossible à déterminer"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le produit vectoriel de deux vecteurs colinéaires est toujours le vecteur nul en raison du sinus de l'angle nul."
-    },
-    {
-      "question": "Soit un plan d'équation $3x - 4y + 5z - 12 = 0$. Quel est un vecteur normal à ce plan ?",
-      "options": [
-        "\\begin{pmatrix} 3 \\\\ -4 \\\\ 5 \\end{pmatrix}",
-        "\\begin{pmatrix} -3 \\\\ 4 \\\\ -5 \\end{pmatrix}",
-        "\\begin{pmatrix} 3 \\\\ 4 \\\\ 5 \\end{pmatrix}",
-        "\\begin{pmatrix} 12 \\\\ 0 \\\\ 0 \\end{pmatrix}"
-      ],
-      "correctIndex": 0,
-      "explanation": "Les coefficients de $x$, $y$ et $z$ dans l'équation cartésienne d'un plan constituent directement les coordonnées d'un vecteur normal."
-    },
-    {
-      "question": "Quelle est la condition d'existence du barycentre de $n$ points pondérés $(A_i, \\alpha_i)$ ?",
-      "options": [
-        "La somme des masses doit être nulle",
-        "La somme des masses doit être non nulle",
-        "Tous les points doivent être alignés",
-        "Le repère doit être orthonormé direct"
-      ],
+      "question": "Que vaut $\\vec{u} \\wedge \\vec{u}$ pour tout vecteur $\\vec{u}$ de l’espace ?",
+      "options": ["$\\|\\vec{u}\\|^2$", "$\\vec{0}$", "$2\\vec{u}$", "$1$"],
       "correctIndex": 1,
-      "explanation": "Le barycentre n'existe et n'est unique que si la somme des coefficients pondérateurs est différente de zéro."
+      "explanation": "Deux vecteurs colinéaires ont toujours un produit vectoriel nul : $\\vec{u} \\wedge \\vec{u} = \\vec{0}$."
     },
     {
-      "question": "Comment calcule-t-on l'aire d'un triangle $ABC$ à l'aide du produit vectoriel ?",
-      "options": [
-        "\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-        "\\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-        "\\frac{1}{3} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert",
-        "2 \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert"
-      ],
+      "question": "Dans une base orthonormée directe $(\\vec{i}, \\vec{j}, \\vec{k})$, que vaut $\\vec{j} \\wedge \\vec{i}$ ?",
+      "options": ["$\\vec{k}$", "$-\\vec{k}$", "$\\vec{0}$", "$\\vec{i}$"],
       "correctIndex": 1,
-      "explanation": "L'aire d'un triangle $ABC$ est égale à la moitié de la norme du produit vectoriel de deux de ses vecteurs adjacents."
+      "explanation": "$\\vec{i} \\wedge \\vec{j} = \\vec{k}$, et par antisymétrie $\\vec{j} \\wedge \\vec{i} = -\\vec{k}$."
     },
     {
-      "question": "Quelle est la nature de l'ensemble des solutions d'une équation linéaire du type $ax + by + cz + d = 0$ dans l'espace ?",
-      "options": [
-        "Une droite",
-        "Un plan",
-        "Un point",
-        "Une sphère"
-      ],
+      "question": "Quelle formule donne l’aire du triangle $ABC$ ?",
+      "options": ["$\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$\\frac{1}{6}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$|\\overrightarrow{AB} \\cdot \\overrightarrow{AC}|$"],
       "correctIndex": 1,
-      "explanation": "Dans un espace tridimensionnel, une équation cartésienne du premier degré à trois variables représente un plan."
+      "explanation": "La norme du produit vectoriel est l’aire du parallélogramme, donc celle du triangle est sa moitié."
     },
     {
-      "question": "Si $\\vec{u}$ et $\\vec{v}$ sont orthogonaux, que vaut leur produit vectoriel en norme ?",
-      "options": [
-        "0",
-        "Le produit de leurs normes",
-        "1",
-        "La somme de leurs normes"
-      ],
+      "question": "Quelle est la distance de l’origine $O(0;0;0)$ au plan $x + 2y - 2z + 6 = 0$ ?",
+      "options": ["$6$", "$2$", "$3$", "$\\frac{6}{5}$"],
       "correctIndex": 1,
-      "explanation": "Si les vecteurs sont orthogonaux, $\\sin(\\pi/2) = 1$, donc la norme du produit vectoriel est simplement le produit de leurs normes."
+      "explanation": "$d(O, \\mathcal{P}) = \\frac{|6|}{\\sqrt{1 + 4 + 4}} = \\frac{6}{3} = 2$."
+    },
+    {
+      "question": "Que vaut le volume du tétraèdre $ABCD$ ?",
+      "options": ["$\\frac{1}{2}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$\\frac{1}{3}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$"],
+      "correctIndex": 2,
+      "explanation": "$\\mathcal{V} = \\frac{1}{3} \\times \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\| \\times h = \\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$."
+    },
+    {
+      "question": "Une droite $(\\mathcal{D})$ de vecteur directeur $\\vec{u}$ est parallèle au plan $(\\mathcal{P})$ de vecteur normal $\\vec{n}$ si et seulement si :",
+      "options": ["$\\vec{u} \\wedge \\vec{n} = \\vec{0}$", "$\\vec{u} \\cdot \\vec{n} = 0$", "$\\vec{u} = \\vec{n}$", "$\\|\\vec{u}\\| = \\|\\vec{n}\\|$"],
+      "correctIndex": 1,
+      "explanation": "La droite est parallèle au plan lorsque son vecteur directeur est orthogonal au vecteur normal : $\\vec{u} \\cdot \\vec{n} = 0$."
+    },
+    {
+      "question": "Si la distance $h$ du centre d’une sphère de rayon $R = 5$ à un plan vaut $h = 4$, l’intersection est :",
+      "options": ["Vide", "Un point", "Un cercle de rayon $3$", "Un cercle de rayon $1$"],
+      "correctIndex": 2,
+      "explanation": "$r = \\sqrt{R^2 - h^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$."
+    },
+    {
+      "question": "Si $\\alpha + \\beta + \\gamma = 0$, alors le vecteur $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB} + \\gamma\\overrightarrow{MC}$ est :",
+      "options": ["Toujours nul", "Indépendant du point $M$", "Égal à $\\overrightarrow{MG}$", "Orthogonal à $(ABC)$"],
+      "correctIndex": 1,
+      "explanation": "Lorsque la somme des coefficients est nulle, la combinaison vectorielle est constante (indépendante de $M$)."
+    },
+    {
+      "question": "Dans l’espace, l’équation $2x + 3y - z = 5$ représente :",
+      "options": ["Une droite", "Un plan", "Une sphère", "Un point"],
+      "correctIndex": 1,
+      "explanation": "Une équation linéaire unique $ax + by + cz + d = 0$ définit toujours un PLAN dans l’espace."
+    },
+    {
+      "question": "Si $\\vec{n}_1(1;2;-1)$ et $\\vec{n}_2(2;-1;0)$ sont les vecteurs normaux de deux plans, ces deux plans sont :",
+      "options": ["Parallèles", "Perpendiculaires", "Confondus", "Disjoints"],
+      "correctIndex": 1,
+      "explanation": "$\\vec{n}_1 \\cdot \\vec{n}_2 = 2 - 2 + 0 = 0$ : les deux plans sont perpendiculaires."
+    },
+    {
+      "question": "Quel est le rayon de la sphère $(x - 1)^2 + y^2 + (z + 2)^2 = 16$ ?",
+      "options": ["$16$", "$4$", "$2$", "$8$"],
+      "correctIndex": 1,
+      "explanation": "$R^2 = 16 \\implies R = 4$."
+    },
+    {
+      "question": "Quelle condition prouve que $4$ points $A, B, C, D$ sont coplanaires ?",
+      "options": ["$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = 0$", "$(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$", "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\vec{0}$", "$AB = CD$"],
+      "correctIndex": 1,
+      "explanation": "Le volume du tétraèdre $ABCD$ est nul si et seulement si le produit mixte est nul."
     }
   ],
   "fiche_memo": [
-    "Barycentre $G$ de $(A_i, \\alpha_i)$ : $\\sum \\alpha_i \\overrightarrow{GA_i} = \\vec{0}$ avec $\\sum \\alpha_i \\neq 0$.",
-    "Coordonnées du barycentre : $x_G = \\frac{\\sum \\alpha_i x_i}{\\sum \\alpha_i}$ (et idem pour $y$ et $z$).",
-    "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ : orthogonal à $\\vec{u}$ et $\\vec{v}$, norme $\\lVert \\vec{u} \\rVert \\lVert \\vec{v} \\rVert \\sin(\\theta)$.",
-    "Équation cartésienne d'un plan : $ax + by + cz + d = 0$ avec $\\vec{n}(a, b, c)$ normal au plan.",
-    "Représentation paramétrique d'une droite : $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$.",
-    "Aire d'un triangle $ABC$ : $\\mathcal{A} = \\frac{1}{2} \\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert$.",
-    "Volume d'un tétraèdre $OABC$ : $\\mathcal{V} = \\frac{1}{6} |\\det(\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC})|$."
+    "Barycentre : $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i)\\overrightarrow{MG}$ ; si $\\sum \\alpha_i = 0$, vecteur indépendant de $M$.",
+    "Produit vectoriel : $\\vec{u} \\wedge \\vec{v} = (yz'-zy' ;\\; zx'-xz' ;\\; xy'-yx')$, antisymétrique, orthogonal à $\\vec{u}$ et $\\vec{v}$.",
+    "Aire triangle $ABC$ : $\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$ ; Volume tétraèdre $ABCD$ : $\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$.",
+    "Plan : $ax + by + cz + d = 0$ (normal $\\vec{n}(a;b;c)$). Droite : représentation paramétrique $M = A + t\\vec{u}$.",
+    "Distances : $d(M_0, \\mathcal{P}) = \\frac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}$ ; $d(M_0, \\mathcal{D}) = \\frac{\\|\\overrightarrow{AM_0} \\wedge \\vec{u}\\|}{\\|\\vec{u}\\|}$.",
+    "Sphère $\\cap$ Plan : si $h = d(\\Omega, \\mathcal{P}) < R$, cercle de rayon $r = \\sqrt{R^2 - h^2}$."
   ],
   "lexique": [
-    {
-      "terme": "Barycentre",
-      "definition": "Point d'équilibre d'un système de points pondérés dans un espace affine."
-    },
-    {
-      "terme": "Produit vectoriel",
-      "definition": "Opération binaire vectorielle produisant un vecteur orthogonal aux deux opérandes dans un espace orienté à trois dimensions."
-    },
-    {
-      "terme": "Vecteur normal",
-      "definition": "Vecteur orthogonal à toutes les directions contenues dans un plan."
-    },
-    {
-      "terme": "Représentation paramétrique",
-      "definition": "Système d'équations exprimant les coordonnées d'un point d'une courbe ou d'une surface en fonction d'un ou plusieurs paramètres réels."
-    },
-    {
-      "terme": "Espace affine",
-      "definition": "Ensemble de points muni d'une structure vectorielle permettant de formaliser les notions de géométrie classique."
-    },
-    {
-      "terme": "Tétraèdre",
-      "definition": "Polyèdre à quatre faces, constituant la pyramide à base triangulaire."
-    }
+    { "terme": "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$", "definition": "Vecteur orthogonal à $\\vec{u}$ et $\\vec{v}$, de norme $\\|\\vec{u}\\|\\|\\vec{v}\\|\\,|\\sin(\\vec{u},\\vec{v})|$." },
+    { "terme": "Produit mixte", "definition": "Nombre réel $(\\vec{u} \\wedge \\vec{v}) \\cdot \\vec{w}$, égal au volume algébrique du parallélépipède (et $6\\times$ celui du tétraèdre)." },
+    { "terme": "Vecteur normal à un plan", "definition": "Tout vecteur non nul orthogonal à tous les vecteurs directeurs du plan." },
+    { "terme": "Représentation paramétrique", "definition": "Système exprimant $(x, y, z)$ d’un point d’une droite en fonction d’un paramètre réel $t$." },
+    { "terme": "Associativité du barycentre", "definition": "Propriété permettant de remplacer une partie des points par leur barycentre partiel." },
+    { "terme": "Formule de Leibniz", "definition": "Identité $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i)MG^2 + \\sum \\alpha_i GA_i^2$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Géométrie dans l'espace",
-  "resume_court": "Étude approfondie du calcul barycentrique, du produit vectoriel et de la géométrie analytique tridimensionnelle (droites et plans)."
+  "flashcards": [
+    { "tag": "Produit vectoriel", "front": "Comment obtenir un vecteur normal au plan $(ABC)$ ?", "back": "En calculant le produit vectoriel $\\vec{n} = \\overrightarrow{AB} \\wedge \\overrightarrow{AC}$." },
+    { "tag": "Volume", "front": "Quelle formule donne le volume d’un tétraèdre $ABCD$ ?", "back": "$\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$." },
+    { "tag": "Distance", "front": "Quelle est la distance de $M_0(x_0;y_0;z_0)$ au plan $ax + by + cz + d = 0$ ?", "back": "$d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$." },
+    { "tag": "Droite/Plan", "front": "À quelle condition la droite $(\\vec{u})$ est-elle parallèle au plan $(\\vec{n})$ ?", "back": "$\\vec{u} \\cdot \\vec{n} = 0$ (orthogonalité du directeur et du normal !)." },
+    { "tag": "Sphère", "front": "Si $d(\\Omega, \\mathcal{P}) = h < R$, quel est le rayon du cercle d’intersection ?", "back": "$r = \\sqrt{R^2 - h^2}$." },
+    { "tag": "Barycentre", "front": "À quoi se réduit $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}$ si $\\alpha + \\beta \\neq 0$ ?", "back": "À $(\\alpha + \\beta)\\overrightarrow{MG}$ où $G$ est le barycentre de $(A, \\alpha)$ et $(B, \\beta)$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

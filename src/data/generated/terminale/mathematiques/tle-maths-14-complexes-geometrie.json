@@ -1,114 +1,211 @@
 {
   "id": "tle-maths-14-complexes-geometrie",
   "niveau": "terminale",
-  "serie": "S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 3 : Algèbre & Géométrie",
   "numero_chapitre": 14,
   "titre_chapitre": "Nombres complexes, racines n-ièmes et géométrie",
+  "resume_court": "Interprétation géométrique du module et de l’argument de $\\frac{z_C - z_A}{z_B - z_A}$, alignement, orthogonalité, triangles particuliers, points cocycliques, écritures complexes des transformations planes (translation, homothétie, rotation, similitude directe $z' = az + b$ et indirecte $z' = a\\bar{z} + b$) et lieux géométriques.",
   "duree_heures": 12,
   "objectifs_pedagogiques": [
-    "Calculer les racines carrées d'un nombre complexe et les racines n-ièmes d'un nombre complexe.",
-    "Interpréter géométriquement le module et l'argument de l'expression $\\frac{z_C - z_A}{z_B - z_A}$.",
-    "Reconnaître et caractériser les transformations du plan complexe : translation, homothétie, rotation et similitude directe via l'écriture $z' = az + b$."
+    "Interpréter géométriquement le module et l’argument de $\\frac{z_C - z_A}{z_B - z_A}$ pour prouver alignement, orthogonalité, cocyclicité ou nature d’un triangle.",
+    "Reconnaître et caractériser entièrement toute similitude directe $z' = az + b$ ($a \\in \\mathbb{C}^*$) : translation, homothétie, rotation ou similitude directe de centre $\\omega$, rapport $k$ et angle $\\theta$.",
+    "Reconnaître une réflexion ou une similitude indirecte $z' = a\\bar{z} + b$ et déterminer ses éléments caractéristiques.",
+    "Déterminer des lieux géométriques faisant intervenir un argument ($\\arg\\left(\\frac{z - z_A}{z - z_B}\\right)$) et mobiliser les racines $n$-ièmes en géométrie."
   ],
   "prerequis": [
-    "Forme algébrique, trigonométrique et exponentielle d'un nombre complexe.",
-    "Conjugué, module et argument d'un nombre complexe.",
-    "Calcul vectoriel dans le plan muni d'un repère orthonormé direct."
+    "Forme algébrique, conjugué, module et affixes (Chapitre 12).",
+    "Argument, forme exponentielle $r e^{i\\theta}$ et racines $n$-ièmes (Chapitre 13).",
+    "Transformations du plan et angles orientés de vecteurs."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $A(z_A)$ et $B(z_B)$ sont deux points distincts, que représente géométriquement $|z_B - z_A|$ ?",
+      "options": ["L’angle $(\\vec{u} ; \\overrightarrow{AB})$", "La distance $AB$", "Le milieu de $[AB]$", "La pente de $(AB)$"],
+      "correctIndex": 1,
+      "explanation": "$z_{\\overrightarrow{AB}} = z_B - z_A$, donc $|z_B - z_A| = \\|\\overrightarrow{AB}\\| = AB$."
+    },
+    {
+      "question": "Quelle transformation est associée à l’écriture complexe $z' = z + 3 - 2i$ ?",
+      "options": ["Homothétie", "Rotation", "Translation de vecteur $\\vec{u}(3 ; -2)$", "Symétrie axiale"],
+      "correctIndex": 2,
+      "explanation": "$z' = z + b$ correspond à la translation de vecteur d’affixe $b = 3 - 2i$."
+    },
+    {
+      "question": "Quelle est l’écriture complexe de la rotation de centre $O$ et d’angle $\\frac{\\pi}{2}$ ?",
+      "options": ["$z' = -z$", "$z' = iz$", "$z' = \\bar{z}$", "$z' = z + i$"],
+      "correctIndex": 1,
+      "explanation": "La rotation de centre $O$ et d’angle $\\theta$ a pour écriture $z' = e^{i\\theta} z$ ; pour $\\theta = \\frac{\\pi}{2}$, $e^{i\\pi/2} = i$, donc $z' = iz$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Racines carrées et racines $n$-ièmes d'un nombre complexe",
-      "explication_complete": [
-        "La résolution d'équations polynomiales dans le corps des nombres complexes $\\mathbb{C}$ nécessite la maîtrise de l'extraction des racines carrées et des racines $n$-ièmes. Soit $Z$ un nombre complexe donné sous forme algébrique ou trigonométrique. Déterminer les racines carrées de $Z$, c'est trouver tous les nombres complexes $z$ tels que $z^2 = Z$.",
-        "Si $Z = R e^{i\\Theta}$ avec $R > 0$ et $\\Theta \\in \\mathbb{R}$, les deux racines carrées distinctes de $Z$ sont données par les expressions $z_0 = \\sqrt{R} e^{i \\frac{\\Theta}{2}}$ et $z_1 = -z_0 = \\sqrt{R} e^{i \\left(\\frac{\\Theta}{2} + \\pi\\right)}$. En posant $Z = X + iY$, on utilise souvent le système d'équations algébriques fondé sur l'égalité des parties réelle, imaginaire et du module.",
-        "Plus généralement, les racines $n$-ièmes d'un nombre complexe non nul $Z = R e^{i\\Theta}$ (où $n \\in \\mathbb{N}^*$) sont les solutions de l'équation $z^n = Z$. Il existe exactement $n$ racines $n$-ièmes distinctes, qui s'expriment par la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$. Dans le plan complexe, l'affixe de ces racines représente les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle de centre l'origine et de rayon $\\sqrt[n]{R}$.",
-        "Un cas fondamental est celui des racines $n$-ièmes de l'unité, solutions de l'équation $z^n = 1$. L'ensemble de ces racines, noté $\\mathbb{U}_n$, forme un groupe cyclique pour la multiplication et s'écrit sous la forme $\\left\\{e^{i \\frac{2k\\pi}{n}} \\text{ avec } k \\in \\{0, 1, \\dots, n-1\\}\\right\\}$."
+      "titre": "1. Angles orientés et configurations géométriques via $\\frac{z_C - z_A}{z_B - z_A}$",
+      "introduction": [
+        "L’outil le plus puissant des nombres complexes en géométrie plane est l’étude du quotient $Z = \\frac{z_C - z_A}{z_B - z_A}$ (avec $A \\neq B$ et $A \\neq C$). À lui seul, il donne à la fois le rapport des longueurs $AC/AB$ et l’angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{AC})$ !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Racines carrées d'un nombre complexe sous forme algébrique",
-          "contenu": "Soit $Z = X + iY$ un nombre complexe. Chercher $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $z^2 = Z$ revient à résoudre le système : $x^2 - y^2 = X$, $2xy = Y$ et $x^2 + y^2 = \\sqrt{X^2 + Y^2}$.",
-          "conclusion": "Les signes de $y$ sont déterminés par le signe de la partie imaginaire $Y$ si $Y \\neq 0$."
+          "numero": "1.1",
+          "titre": "Interprétation du module et de l’argument de $\\frac{z_C - z_A}{z_B - z_A}$",
+          "contenu": [
+            "Pour tous points $A, B, C, D$ du plan complexe avec $A \\neq B$ et $C \\neq D$ : l’angle orienté $(\\overrightarrow{AB} ; \\overrightarrow{CD})$ est congru à $\\arg\\left(\\frac{z_D - z_C}{z_B - z_A}\\right)$ modulo $2\\pi$.",
+            "En particulier, au sommet $A$ d’un triangle $ABC$ : $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$ et $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$."
+          ],
+          "formules": [
+            "\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}, \\qquad \\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul des racines $n$-ièmes d'un nombre complexe",
-          "contenu": "1. Mettre le nombre complexe $Z$ sous sa forme exponentielle ou polaire : $Z = R e^{i\\Theta}$.\n2. Appliquer la formule générale $z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}$ en faisant varier l'entier $k$ de $0$ à $n-1$.\n3. Éventuellement, convertir les résultats sous forme algébrique si cela est demandé pour l'exploitation géométrique."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Détermination des racines cubiques de l'unité",
-          "contenu": "Déterminer les racines cubiques de $1$, c'est-à-dire résoudre l'équation $z^3 = 1$.",
-          "conclusion": "On a $1 = 1 e^{i0}$. Les solutions sont $z_k = e^{i \\frac{2k\\pi}{3}}$ pour $k \\in \\{0, 1, 2\\}$. On obtient $z_0 = 1$, $z_1 = e^{i \\frac{2\\pi}{3}} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $z_2 = e^{i \\frac{4\\pi}{3}} = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$."
+          "numero": "1.2",
+          "titre": "Tableau des caractérisations géométriques (alignement, triangles, cocyclicité)",
+          "contenu": [
+            "Quatre points distincts $A, B, C, D$ sont alignés ou cocycliques (sur un même cercle) si et seulement si $(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\equiv (\\overrightarrow{DB} ; \\overrightarrow{DC}) \\pmod{\\pi}$, ce qui équivaut à dire que leur birapport $\\frac{z_C - z_A}{z_B - z_A} \\div \\frac{z_C - z_D}{z_B - z_D}$ est un nombre RÉEL."
+          ],
+          "tableau": {
+            "headers": ["Configuration géométrique", "Condition sur $Z = \\frac{z_C - z_A}{z_B - z_A}$"],
+            "rows": [
+              ["Points $A, B, C$ alignés", "$Z \\in \\mathbb{R}^*$ ($\\arg Z \\equiv 0 \\pmod{\\pi}$)"],
+              ["Triangle $ABC$ rectangle en $A$", "$Z \\in i\\mathbb{R}^*$ ($\\arg Z \\equiv \\pm\\frac{\\pi}{2} \\pmod{2\\pi}$)"],
+              ["Triangle $ABC$ rectangle isocèle en $A$", "$Z = i$ (sens direct) ou $Z = -i$ (sens indirect)"],
+              ["Triangle $ABC$ équilatéral", "$Z = e^{i\\frac{\\pi}{3}}$ (direct) ou $Z = e^{-i\\frac{\\pi}{3}}$ (indirect)"],
+              ["Points $A, B, C, D$ cocycliques ou alignés", "$\\frac{z_C - z_A}{z_B - z_A} \\times \\frac{z_B - z_D}{z_C - z_D} \\in \\mathbb{R}^*$"]
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Déterminer la nature d’un triangle par le quotient complexe",
+            "enonce": "Soient $A(1 + i)$, $B(2 + 3i)$ et $C(-1 + 2i)$. Déterminer la nature exacte du triangle $ABC$.",
+            "etapes": [
+              "Calculons $Z = \\frac{z_C - z_A}{z_B - z_A} = \\frac{(-1 + 2i) - (1 + i)}{(2 + 3i) - (1 + i)} = \\frac{-2 + i}{1 + 2i}$.",
+              "Mise sous forme algébrique : $Z = \\frac{(-2 + i)(1 - 2i)}{1^2 + 2^2} = \\frac{-2 + 4i + i + 2}{5} = \\frac{5i}{5} = i$.",
+              "Comme $|Z| = |i| = 1$, on a $AC = AB$ ; comme $\\arg(Z) = \\frac{\\pi}{2}$, $(\\overrightarrow{AB} ; \\overrightarrow{AC}) = \\frac{\\pi}{2}$."
+            ],
+            "verification": "Le triangle $ABC$ est donc rectangle isocèle direct en $A$."
+          }
         }
-      ],
-      "formules": [
-        "z^2 = Z \\iff z_k = \\sqrt{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{2}\\right)}, \\quad k \\in \\{0, 1\\}",
-        "z^n = Z \\iff z_k = \\sqrt[n]{R} e^{i \\left(\\frac{\\Theta + 2k\\pi}{n}\\right)}, \\quad k \\in \\{0, 1, \\dots, n-1\\}",
-        "\\sum_{k=0}^{n-1} e^{i \\frac{2k\\pi}{n}} = 0 \\quad (\\text{pour } n \\ge 2)"
       ]
     },
     {
-      "titre": "2. Interprétation géométrique du module et de l'argument de \\(\\frac{z_C - z_A}{z_B - z_A}\\)",
-      "explication_complete": [
-        "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, soient $A$, $B$ et $C$ trois points distincts du plan d'affixes respectives $z_A$, $z_B$ et $z_C$. L'étude du nombre complexe quotient $\\frac{z_C - z_A}{z_B - z_A}$ fournit des outils puissants pour résoudre des problèmes géométriques concernant les distances, les angles orientés, l'alignement et l'orthogonalité.",
-        "Le module de ce quotient se calcule ainsi : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$. Cette relation permet de caractériser des rapports de longueur ou d'identifier des triangles isocèles.",
-        "L'argument de ce même quotient correspond à l'angle orienté de vecteurs : $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$. Cette propriété géométrique fondamentale permet de caractériser l'alignement de trois points (argument nul ou égal à $\\pi$ modulo $\\pi$) ainsi que l'orthogonalité de deux droites (argument égal à $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$ modulo $\\pi$)."
+      "titre": "2. Transformations usuelles et similitudes directes ($z' = az + b$)",
+      "introduction": [
+        "Toute transformation affine qui conserve les angles orientés et multiplie toutes les longueurs par un rapport $k > 0$ (similitude directe) possède une écriture complexe remarquablement simple : $z' = az + b$ avec $a \\in \\mathbb{C}^*$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Propriétés métriques et angulaires du quotient",
-          "contenu": "Soient $A(z_A)$, $B(z_B)$ et $C(z_C)$ trois points distincts.\n1. $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}$.\n2. $\\arg\\left( \\frac{z_C - z_A}{z_B - z_A} \\right) = (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
-          "conclusion": "Ces deux relations traduisent l'isomorphisme entre la géométrie plane euclidienne et le calcul algébrique dans $\\mathbb{C}$."
+          "numero": "2.1",
+          "titre": "Écritures complexes des transformations élémentaires",
+          "contenu": [
+            "Soit $\\Omega(\\omega)$ un point fixe du plan complexe :",
+            "- Translation de vecteur $\\vec{u}(b)$ : $z' = z + b$.",
+            "- Homothétie de centre $\\Omega(\\omega)$ et de rapport $k \\in \\mathbb{R}^* \\setminus \\{1\\}$ : $z' - \\omega = k(z - \\omega)$.",
+            "- Rotation de centre $\\Omega(\\omega)$ et d’angle $\\theta$ : $z' - \\omega = e^{i\\theta}(z - \\omega)$.",
+            "- Similitude directe de centre $\\Omega(\\omega)$, rapport $k > 0$ et angle $\\theta$ : $z' - \\omega = k e^{i\\theta}(z - \\omega)$ (c’est la composée commutative de l’homothétie $h(\\Omega, k)$ et de la rotation $r(\\Omega, \\theta)$)."
+          ],
+          "formules": [
+            "\\text{Translation : } z' = z + b, \\qquad \\text{Homothétie : } z' - \\omega = k(z - \\omega)",
+            "\\text{Rotation : } z' - \\omega = e^{i\\theta}(z - \\omega), \\qquad \\text{Similitude directe : } z' - \\omega = k e^{i\\theta}(z - \\omega)"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Démontrer l'alignement, l'orthogonalité ou le caractère isocèle",
-          "contenu": "- Trois points $A, B, C$ sont alignés si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in \\mathbb{R}$.\n- Le triangle $ABC$ est rectangle en $A$ si et seulement si $\\frac{z_C - z_A}{z_B - z_A} \\in i\\mathbb{R}$.\n- Le triangle $ABC$ est isocèle en $A$ si et seulement si $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = 1$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Ordre des affixes dans le quotient",
-          "contenu": "Ne pas inverser le sommet origine $A$ dans le quotient $\\frac{z_C - z_A}{z_B - z_A}$. Le point dont l'affixe est soustraite au numérateur et au dénominateur correspond toujours au sommet commun des deux vecteurs formant l'angle orienté, à savoir le point $A$."
+          "numero": "2.2",
+          "titre": "Reconnaître et caractériser $z' = az + b$ ($a \\in \\mathbb{C}^*$)",
+          "contenu": [
+            "Face à une application $f : M(z) \\mapsto M'(z')$ définie par $z' = az + b$ ($a \\neq 0$), la nature de $f$ dépend uniquement du coefficient $a$ :"
+          ],
+          "tableau": {
+            "headers": ["Condition sur $a \\in \\mathbb{C}^*$", "Nature de la transformation $z' = az + b$", "Éléments caractéristiques"],
+            "rows": [
+              ["$a = 1$", "Translation (ou identité si $b = 0$)", "Vecteur $\\vec{u}$ d’affixe $b$"],
+              ["$a \\in \\mathbb{R}^* \\setminus \\{1\\}$", "Homothétie (symétrie centrale si $a = -1$)", "Centre $\\omega = \\frac{b}{1 - a}$, rapport $k = a$"],
+              ["$|a| = 1$ et $a \\neq 1$", "Rotation", "Centre $\\omega = \\frac{b}{1 - a}$, angle $\\theta = \\arg(a)$"],
+              ["$|a| \\neq 1$ et $a \\notin \\mathbb{R}$", "Similitude directe", "Centre $\\omega = \\frac{b}{1 - a}$, rapport $k = |a|$, angle $\\theta = \\arg(a)$"]
+            ]
+          },
+          "demonstration": {
+            "titre": "Détermination du centre invariant $\\omega$ et de la forme réduite ($a \\neq 1$)",
+            "etapes": [
+              "Un point $\\Omega(\\omega)$ est invariant par $f$ si et seulement si $\\omega = a\\omega + b \\iff (1 - a)\\omega = b$.",
+              "Comme $a \\neq 1$, $1 - a \\neq 0$, donc il existe un unique point fixe d’affixe $\\omega = \\frac{b}{1 - a}$.",
+              "En soustrayant $\\omega = a\\omega + b$ à $z' = az + b$, on obtient la forme réduite : $z' - \\omega = a(z - \\omega) = |a| e^{i\\arg(a)}(z - \\omega)$."
+            ],
+            "conclusion": "Ainsi $\\Omega M' = |a|\\,\\Omega M$ et $(\\overrightarrow{\\Omega M} ; \\overrightarrow{\\Omega M'}) \\equiv \\arg(a) \\pmod{2\\pi}$."
+          },
+          "exemple_resolu": {
+            "titre": "Caractérisation complète de $z' = (1 + i)z + 2 - i$",
+            "enonce": "Déterminer la nature et les éléments caractéristiques de la transformation $f$ d’écriture complexe $z' = (1 + i)z + 2 - i$.",
+            "etapes": [
+              "1) $f$ est de la forme $z' = az + b$ avec $a = 1 + i \\neq 1$ et $b = 2 - i$ : c’est une similitude directe.",
+              "2) Rapport : $k = |1 + i| = \\sqrt{2}$. Angle : $\\theta = \\arg(1 + i) \\equiv \\frac{\\pi}{4} \\pmod{2\\pi}$.",
+              "3) Centre $\\Omega(\\omega)$ : $\\omega = \\frac{b}{1 - a} = \\frac{2 - i}{1 - (1 + i)} = \\frac{2 - i}{-i} = i(2 - i) = 1 + 2i$."
+            ],
+            "verification": "$(1 + i)(1 + 2i) + 2 - i = (1 + 3i - 2) + 2 - i = 1 + 2i = \\omega$ : $\\Omega(1 ; 2)$ est bien invariant."
+          }
         }
-      ],
-      "formules": [
-        "\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\frac{AC}{AB}",
-        "\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]",
-        "A, B, C \\text{ alignés } \\iff \\text{Im}\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) = 0"
       ]
     },
     {
-      "titre": "3. Géométrie et écriture complexe $z' = az + b$",
-      "explication_complete": [
-        "Les transformations géométriques du plan complexe qui conservent les configurations s'expriment analytiquement à l'aide de relations liant l'affixe $z$ d'un point $M$ et l'affixe $z'$ de son image $M'$. L'étude de l'application $f : M(z) \\mapsto M'(z')$ définie par l'expression $z' = az + b$, où $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$, constitue le cœur de la géométrie complexe affine et métrique.",
-        "Premier cas particulier : si $a = 1$, la transformation est la translation de vecteur $\\vec{u}$ d'affixe $b$. L'écriture complexe est $z' = z + b$. Cette transformation ne possède aucun point invariant si $b \\neq 0$.",
-        "Deuxième cas particulier : si $a = k$ avec $k \\in \\mathbb{R}^* \\setminus \\{1\\}$ et $b = (1-k)\\omega$, la transformation est l'homothétie de centre $\\Omega$ d'affixe $\\omega$ et de rapport $k$. Son écriture complexe est $z' - \\omega = k(z - \\omega)$ ou $z' = kz + (1-k)\\omega$.",
-        "Troisième cas particulier : si $a = e^{i\\theta}$ avec $\\theta \\not\\equiv 0 \\ [2\\pi]$, la transformation est la rotation de centre $\\Omega(\\omega)$ et d'angle $\\theta$. Son écriture complexe est $z' - \\omega = e^{i\\theta}(z - \\omega)$.",
-        "Cas général : si $a \\in \\mathbb{C}^*$ avec $a \\neq 1$ et $|a| \\neq 1$ (ou $\\arg(a) \\neq 0 [2\\pi]$), l'application $z' = az + b$ est une similitude directe. Elle possède un unique point invariant appelé centre de la similitude, dont l'affixe $\\omega$ est la solution de l'équation $\\omega = a\\omega + b$, soit $\\omega = \\frac{b}{1-a}$. Le rapport de la similitude est $|a|$ et son angle est $\\arg(a)$."
+      "titre": "3. Réflexions et similitudes indirectes ($z' = a\\bar{z} + b$)",
+      "introduction": [
+        "Lorsqu’un conjugué $\\bar{z}$ apparaît dans l’écriture complexe ($z' = a\\bar{z} + b$, $a \\neq 0$), la transformation multiplie encore les longueurs par $k = |a|$, mais elle CHANGE les angles orientés en leurs opposés : c’est une similitude indirecte."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Classification des transformations du plan complexe via $z' = az + b$",
-          "contenu": "Soit $f$ la transformation d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$ et $b \\in \\mathbb{C}$.\n1. Si $a = 1$ et $b \\neq 0$ : Translation de vecteur $\\vec{u}$ d'affixe $b$.\n2. Si $a \\in \\mathbb{R}^* \\setminus \\{1$ : Homothétie de rapport $a$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n3. Si $|a| = 1$ et $a \\neq 1$ : Rotation d'angle $\\arg(a)$ et de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$.\n4. Si $a \\notin \\mathbb{R}$ et $|a| \\neq 1$ : Similitude directe de centre $\\Omega\\left(\\frac{b}{1-a}\\right)$, de rapport $|a|$ et d'angle $\\arg(a)$.",
-          "conclusion": "L'identification du paramètre $a$ permet de caractériser immédiatement la nature géométrique de la transformation."
+          "numero": "3.1",
+          "titre": "Réflexions (symétries axiales) et antidéplacements",
+          "contenu": [
+            "La transformation $z' = \\bar{z}$ est la réflexion d’axe réel $(Ox)$. La transformation $z' = -\\bar{z}$ est la réflexion d’axe imaginaire $(Oy)$.",
+            "Plus généralement, $z' = a\\bar{z} + b$ avec $|a| = 1$ est un antidéplacement (isométrie indirecte) : c’est une réflexion si elle admet une droite de points invariants (condition $a\\bar{b} + b = 0$), sinon une symétrie glissée."
+          ],
+          "formules": [
+            "z' = a\\bar{z} + b \\; (a \\in \\mathbb{C}^*) : \\quad M'N' = |a|\\,MN \\quad \\text{et} \\quad (\\overrightarrow{A'B'} ; \\overrightarrow{A'C'}) \\equiv -(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Caractérisation d'une transformation donnée",
-          "contenu": "Soit $f$ la transformation du plan d'écriture complexe $z' = \\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)z + 3 - i$. Déterminer la nature et les éléments caractéristiques de $f$.",
-          "conclusion": "On pose $a = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$. Puisque $|a| = 1$ et $a \\neq 1$, $f$ est une rotation d'angle $\\frac{\\pi}{3}$. Son centre $\\Omega$ a pour affixe $\\omega = \\frac{b}{1-a} = \\frac{3-i}{1 - (\\frac{1}{2} + i\\frac{\\sqrt{3}}{2})} = \\frac{3-i}{\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}}$. En multipliant par le conjugué du dénominateur, on trouve $\\omega = \\sqrt{3} + 3i$."
+          "numero": "3.2",
+          "titre": "Centre et axe d’une similitude indirecte de rapport $k \\neq 1$",
+          "contenu": [
+            "Si $|a| \\neq 1$, la similitude indirecte $z' = a\\bar{z} + b$ admet un unique centre $\\Omega(\\omega)$ (solution de $\\omega = a\\bar{\\omega} + b$). Elle se décompose en la composée commutative d’une homothétie $h(\\Omega, |a|)$ et d’une réflexion d’axe $(\\Delta)$ passant par $\\Omega$."
+          ],
+          "attention": "Ne jamais confondre $z' = az + b$ (similitude DIRECTE, conserve les angles orientés) et $z' = a\\bar{z} + b$ (similitude INDIRECTE, inverse les angles orientés) !"
         }
+      ]
+    },
+    {
+      "titre": "4. Lieux géométriques avec arguments et méthode de synthèse BAC",
+      "introduction": [
+        "En complément des lieux de modules (cercle, médiatrice), les lieux définis par un argument font appel à l’angle orienté $(\\overrightarrow{BM} ; \\overrightarrow{AM})$."
       ],
-      "formules": [
-        "z' = z + b \\quad (\\text{Translation de vecteur d'affixe } b)",
-        "z' - \\omega = k(z - \\omega) \\quad (\\text{Homothétie de centre } \\Omega(\\omega) \\text{ et rapport } k)",
-        "z' - \\omega = e^{i\\theta}(z - \\omega) \\quad (\\text{Rotation de centre } \\Omega(\\omega) \\text{ et angle } \\theta)",
-        "\\omega = \\frac{b}{1-a} \\quad (\\text{Affixe du point invariant / centre de similitude pour } a \\neq 1)"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Lieux définis par $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right)$",
+          "contenu": [
+            "Soient $A(z_A)$ et $B(z_B)$ deux points distincts. Pour tout point $M(z)$ distinct de $A$ et $B$, $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv (\\overrightarrow{BM} ; \\overrightarrow{AM}) \\pmod{2\\pi}$.",
+            "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv 0 \\pmod{2\\pi}$ : droite $(AB)$ privée du segment $[AB]$.",
+            "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\pi \\pmod{2\\pi}$ : segment ouvert $]AB[$.",
+            "- $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi}$ : cercle de diamètre $[AB]$ privé de $A$ et $B$ (et un seul des deux demi-cercles si l’égalité est modulo $2\\pi$ !)."
+          ],
+          "formules": [
+            "\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi} \\iff M \\in \\mathcal{C}_{[AB]} \\setminus \\{A, B\\}"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Déterminer une similitude directe transformant deux points $A, B$ en $A', B'$",
+          "contenu": [
+            "Théorème fondamental : étant donnés deux points distincts $A, B$ et deux points distincts $A', B'$, il existe une UNIQUE similitude directe $s$ telle que $s(A) = A'$ et $s(B) = B'$.",
+            "On résout immédiatement le système $\\begin{cases} a z_A + b = z_{A'} \\\\ a z_B + b = z_{B'} \\end{cases}$, ce qui donne par soustraction $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$, puis $b = z_{A'} - a z_A$."
+          ],
+          "methode": {
+            "titre": "Trouver l’écriture complexe d’une similitude directe $s(A) = A',\\; s(B) = B'$",
+            "etapes": [
+              "Calculer $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$ et le mettre sous forme algébrique puis exponentielle ($k = |a|$, $\\theta = \\arg(a)$).",
+              "Calculer $b = z_{A'} - a z_A$.",
+              "Si $a \\neq 1$, calculer le centre $\\omega = \\frac{b}{1 - a}$ et vérifier que $a\\omega + b = \\omega$."
+            ]
+          }
+        }
       ]
     }
   ],
@@ -116,173 +213,173 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul de racines carrées d'un nombre complexe",
-      "enonce": "Dans le corps des nombres complexes, déterminer les racines carrées du nombre complexe $Z = -7 - 24i$ en résolvant un système d'équations algébriques.",
+      "titre": "Caractériser des transformations $z' = az + b$",
+      "enonce": "Donner la nature et les éléments caractéristiques de chacune des transformations :\n1) $z' = z - 4 + 3i$\n2) $z' = -2z + 6 - 3i$\n3) $z' = iz + 1 - i$",
       "corrige_etapes": [
-        "On cherche un nombre complexe $z = x + iy$ (avec $x, y \\in \\mathbb{R}$) tel que $(x + iy)^2 = -7 - 24i$.",
-        "En développant, on obtient $(x^2 - y^2) + 2ixy = -7 - 24i$. Par identification des parties réelle et imaginaire, on pose le système : (1) $x^2 - y^2 = -7$, (2) $2xy = -24$, (3) $x^2 + y^2 = |Z| = \\sqrt{(-7)^2 + (-24)^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25$.",
-        "En combinant (1) et (3) : $2x^2 = 18 \\implies x^2 = 9 \\implies x = 3$ ou $x = -3$.",
-        "En combinant (2) et (3) : $2y^2 = 32 \\implies y^2 = 16 \\implies y = 4$ ou $y = -4$.",
-        "Puisque la partie imaginaire $Y = -24$ est négative, le produit $xy$ doit être négatif. Les solutions sont donc $z_0 = 3 - 4i$ et $z_1 = -3 + 4i$."
+        "1) $a = 1$ : translation de vecteur $\\vec{u}(-4 ; 3)$.",
+        "2) $a = -2 \\in \\mathbb{R}^* \\setminus \\{1\\}$ : homothétie de rapport $k = -2$ et de centre $\\omega = \\frac{6 - 3i}{1 - (-2)} = \\frac{6 - 3i}{3} = 2 - i$.",
+        "3) $a = i = e^{i\\frac{\\pi}{2}}$ ($|a| = 1$) : rotation d’angle $\\frac{\\pi}{2}$ et de centre $\\omega = \\frac{1 - i}{1 - i} = 1$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Interprétation géométrique d'un rapport d'affixes à Dakar",
-      "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$ (unité graphique : 1 cm sur le terrain représentant symboliquement 1 km), on considère trois points $A$, $B$ et $C$ d'affixes respectives $z_A = 2 + i$, $z_B = 5 + 4i$ et $z_C = 2 + 4i$, représentant trois localités de la région de Dakar. Calculer le module et l'argument de $\\frac{z_C - z_A}{z_B - z_A}$ et en déduire la nature exacte du triangle $ABC$.",
+      "titre": "Triangle équilatéral par rotation complexe",
+      "enonce": "Soient $A(1)$ et $B(3 + 2i)$. Déterminer l’affixe du point $C$ tel que $ABC$ soit un triangle équilatéral direct.",
       "corrige_etapes": [
-        "On calcule l'expression du quotient : $\\frac{z_C - z_A}{z_B - z_A} = \\frac{(2 + 4i) - (2 + i)}{(5 + 4i) - (2 + i)} = \\frac{3i}{3 + 3i}$.",
-        "On simplifie la fraction en divisant par $3$ : $\\frac{i}{1 + i}$.",
-        "On écrit sous forme algébrique en multipliant par le conjugué du dénominateur : $\\frac{i(1 - i)}{(1+i)(1-i)} = \\frac{i - i^2}{1^2 - i^2} = \\frac{1 + i}{2} = \\frac{1}{2} + i\\frac{1}{2}$.",
-        "On calcule le module : $\\left| \\frac{z_C - z_A}{z_B - z_A} \\right| = \\sqrt{\\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{1}{4} + \\frac{1}{4}} = \\frac{\\sqrt{2}}{2}$. Or, ce module est égal à $\\frac{AC}{AB}$, donc $AC = \\frac{\\sqrt{2}}{2} AB$.",
-        "On calcule l'argument : $\\arg\\left(\\frac{1}{2} + i\\frac{1}{2}\\right) = \\frac{\\pi}{4}$. Par conséquent, l'angle orienté $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{4} \\ [2\\pi]$.",
-        "De plus, en calculant directement les affixes des vecteurs $\\vec{AB}(3, 3)$ et $\\vec{AC}(0, 3)$, on remarque que $\\frac{z_C - z_A}{z_B - z_A}$ a une partie imaginaire non nulle et son argument est $\\frac{\\pi}{4}$, ce qui confirme que le triangle $ABC$ est isocèle en $A$ avec un angle de $\\frac{\\pi}{4}$."
+        "$C$ est l’image de $B$ par la rotation de centre $A$ et d’angle $+\\frac{\\pi}{3}$ : $z_C - z_A = e^{i\\frac{\\pi}{3}}(z_B - z_A)$.",
+        "$z_B - z_A = 2 + 2i$ et $e^{i\\frac{\\pi}{3}} = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$.",
+        "$z_C = 1 + \\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)(2 + 2i) = 1 + (1 - \\sqrt{3}) + i(1 + \\sqrt{3}) = (2 - \\sqrt{3}) + i(1 + \\sqrt{3})$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma représentant un repère orthonormé direct avec le placement des points A(2+i), B(5+4i) et C(2+4i), illustrant le triangle ABC et l'angle orienté en A."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Résolution d'une équation bicarrée et racines 4-ièmes",
-      "enonce": "Résoudre dans l'ensemble des nombres complexes l'équation $z^4 - 2z^2 + 4 = 0$. Mettre les solutions sous forme trigonométrique et représenter leurs images géométriques.",
+      "type": "Application",
+      "titre": "Vérifier que quatre points sont cocycliques",
+      "enonce": "Soient $A(1)$, $B(i)$, $C(-1)$ et $D(-i)$. Vérifier à l’aide du birapport que $A, B, C, D$ sont cocycliques.",
       "corrige_etapes": [
-        "On pose le changement de variable $Z = z^2$. L'équation devient une équation du second degré : $Z^2 - 2Z + 4 = 0$.",
-        "On calcule le discriminant : $\\Delta = (-2)^2 - 4(1)(4) = 4 - 16 = -12 = (2i\\sqrt{3})^2$.",
-        "Les solutions pour $Z$ sont $Z_1 = \\frac{2 - 2i\\sqrt{3}}{2} = 1 - i\\sqrt{3}$ et $Z_2 = \\frac{2 + 2i\\sqrt{3}}{2} = 1 + i\\sqrt{3}$.",
-        "On résout ensuite $z^2 = 1 + i\\sqrt{3}$ et $z^2 = 1 - i\\sqrt{3}$.",
-        "Pour $Z_2 = 1 + i\\sqrt{3} = 2\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right) = 2e^{i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
-        "Pour $Z_1 = 1 - i\\sqrt{3} = 2e^{-i\\frac{\\pi}{3}}$, les racines carrées sont $z = \\pm \\sqrt{2} e^{-i\\frac{\\pi}{6}} = \\pm \\left(\\frac{\\sqrt{6}}{2} - i\\frac{\\sqrt{2}}{2}\\right)$.",
-        "L'équation possède ainsi 4 solutions distinctes qui sont les racines 4-ièmes complexes associées."
+        "$\\frac{z_C - z_A}{z_B - z_A} = \\frac{-2}{i - 1}$ et $\\frac{z_C - z_D}{z_B - z_D} = \\frac{-1 + i}{2i}$.",
+        "Birapport : $\\frac{-2}{i - 1} \\times \\frac{2i}{-1 + i} = \\frac{-4i}{(i - 1)^2} = \\frac{-4i}{-2i} = 2 \\in \\mathbb{R}^*$.",
+        "Les points $A, B, C$ n’étant pas alignés, les 4 points sont bien cocycliques (ils appartiennent au cercle trigonométrique)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Cercle trigonométrique de rayon $\\sqrt{2}$ montrant la disposition symétrique des 4 affixes solutions dans le plan complexe."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Similitude directe et construction géométrique au Sénégal",
-      "enonce": "Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère la transformation $S$ du plan définie par l'écriture complexe $z' = (1 - i)z + 3 + 2i$.\n1. Préciser la nature et les éléments caractéristiques de la transformation $S$.\n2. Soit $A$ le point d'affixe $z_A = 1 + i$. Déterminer l'affixe de son image $A'$ par $S$.\n3. Calculer l'affixe du point invariant $\\Omega$ de la transformation $S$.",
+      "type": "Approfondissement",
+      "titre": "Similitude directe définie par deux points et leurs images",
+      "enonce": "Déterminer l’écriture complexe, puis le centre, le rapport et l’angle de la similitude directe $s$ telle que $s(A) = A'$ et $s(B) = B'$ avec $A(1)$, $B(1 + 2i)$, $A'(2 + i)$ et $B'(-2 + 3i)$.",
       "corrige_etapes": [
-        "1. L'écriture complexe est de la forme $z' = az + b$ avec $a = 1 - i$ et $b = 3 + 2i$. Puisque $a \\neq 1$ et $a \\notin \\mathbb{R}$, $S$ est une similitude directe.",
-        "Le rapport de la similitude est $k = |a| = |1 - i| = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$.",
-        "L'angle de la similitude est $\\theta = \\arg(1 - i) = -\\frac{\\pi}{4}$ [2\\pi].",
-        "2. Pour trouver l'affixe de $A'$ image de $A(1 + i)$ : $z_{A'} = (1 - i)(1 + i) + 3 + 2i = (1^2 - i^2) + 3 + 2i = (1 + 1) + 3 + 2i = 5 + 2i$.",
-        "3. Le point invariant $\\Omega$ a pour affixe $\\omega$ telle que $\\omega = a\\omega + b \\implies \\omega(1 - a) = b \\implies \\omega = \\frac{b}{1 - a}$.",
-        "On calcule $\\omega = \\frac{3 + 2i}{1 - (1 - i)} = \\frac{3 + 2i}{i}$.",
-        "On simplifie en multipliant numérateur et dénominateur par $-i$ (ou en divisant par $i$) : $\\omega = \\frac{(3 + 2i)(-i)}{1} = -3i - 2i^2 = 2 - 3i$.",
-        "Le point invariant unique (centre de la similitude) est donc le point $\\Omega$ d'affixe $2 - 3i$."
+        "$a = \\frac{z_{B'} - z_{A'}}{z_B - z_A} = \\frac{(-2 + 3i) - (2 + i)}{2i} = \\frac{-4 + 2i}{2i} = \\frac{-4}{2i} + 1 = 1 + 2i$. Rapport $k = \\sqrt{5}$, angle $\\theta = \\arg(1 + 2i)$.",
+        "$b = z_{A'} - a z_A = (2 + i) - (1 + 2i)(1) = 1 - i$. Donc $z' = (1 + 2i)z + 1 - i$.",
+        "Centre $\\omega = \\frac{1 - i}{1 - (1 + 2i)} = \\frac{1 - i}{-2i} = \\frac{1 + i}{2}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Suite géométrique de points dans le plan complexe (type BAC S2)",
+      "enonce": "On considère la suite $(z_n)$ définie par $z_0 = 4$ et $z_{n+1} = \\frac{1 + i}{2} z_n$. On note $M_n$ le point d’affixe $z_n$.\n1) Quelle transformation associe $M_{n+1}$ à $M_n$ ?\n2) Exprimer $OM_n = |z_n|$ en fonction de $n$ et calculer $\\lim_{n \\to +\\infty} OM_n$.\n3) Montrer que le triangle $OM_n M_{n+1}$ est rectangle isocèle en $M_{n+1}$.",
+      "corrige_etapes": [
+        "1) $a = \\frac{1 + i}{2} = \\frac{\\sqrt{2}}{2} e^{i\\frac{\\pi}{4}}$ : c’est la similitude directe de centre $O$, rapport $\\frac{\\sqrt{2}}{2}$ et angle $\\frac{\\pi}{4}$.",
+        "2) $OM_{n+1} = \\frac{\\sqrt{2}}{2} OM_n$, donc $OM_n = 4\\left(\\frac{\\sqrt{2}}{2}\\right)^n \\xrightarrow[n \\to +\\infty]{} 0$ (spirale convergeant vers $O$).",
+        "3) $\\frac{z_n - z_{n+1}}{0 - z_{n+1}} = 1 - \\frac{z_n}{z_{n+1}} = 1 - \\frac{2}{1 + i} = 1 - (1 - i) = i$, donc $M_{n+1} M_n = M_{n+1} O$ et $(\\overrightarrow{M_{n+1} O} ; \\overrightarrow{M_{n+1} M_n}) = \\frac{\\pi}{2}$ : rectangle isocèle en $M_{n+1}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Spirale de points M0, M1, M2, M3 convergeant vers l'origine O avec triangles rectangles isocèles successifs."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Similitude directe et image d’un cercle (type BAC S1)",
+      "enonce": "Soit $s$ la transformation $z' = (1 - i\\sqrt{3})z + 2i\\sqrt{3}$.\n1) Caractériser $s$ (centre $\\Omega$, rapport $k$, angle $\\theta$).\n2) Quelle est l’image par $s$ du cercle $(\\mathcal{C})$ de centre $A(1)$ et de rayon $3$ ?",
+      "corrige_etapes": [
+        "1) $a = 1 - i\\sqrt{3} = 2 e^{-i\\frac{\\pi}{3}}$ : similitude directe de rapport $k = 2$, angle $\\theta = -\\frac{\\pi}{3}$ et centre $\\omega = \\frac{2i\\sqrt{3}}{1 - (1 - i\\sqrt{3})} = \\frac{2i\\sqrt{3}}{i\\sqrt{3}} = 2$.",
+        "2) Une similitude de rapport $k = 2$ transforme tout cercle en un cercle de rayon $k R = 2 \\times 3 = 6$, dont le centre est $A' = s(A)$ : $z_{A'} = (1 - i\\sqrt{3})(1) + 2i\\sqrt{3} = 1 + i\\sqrt{3}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Combien de racines carrées distinctes possède un nombre complexe non nul $Z$ ?",
-      "options": [
-        "Une seule",
-        "Exactement deux",
-        "Quatre",
-        "Une infinité"
-      ],
+      "question": "Si $\\frac{z_C - z_A}{z_B - z_A} = -i$, quelle est la nature du triangle $ABC$ ?",
+      "options": ["Équilatéral", "Rectangle isocèle en $A$ (indirect)", "Isocèle non rectangle", "Points alignés"],
       "correctIndex": 1,
-      "explanation": "Tout nombre complexe non nul admet exactement deux racines carrées opposées l'une de l'autre."
+      "explanation": "$|-i| = 1 \\implies AC = AB$ et $\\arg(-i) = -\\frac{\\pi}{2} \\implies (\\overrightarrow{AB} ; \\overrightarrow{AC}) = -\\frac{\\pi}{2}$."
     },
     {
-      "question": "Que représente géométriquement le module de $\\frac{z_C - z_A}{z_B - z_A}$ ?",
-      "options": [
-        "Le rapport des distances $\\frac{AC}{AB}$",
-        "La distance $BC$",
-        "L'aire du triangle $ABC$",
-        "Le rapport $\\frac{AB}{AC}$"
-      ],
+      "question": "Quelle est la nature de la transformation $z' = -z + 4i$ ?",
+      "options": ["Translation", "Symétrie centrale (homothétie de rapport $-1$) de centre $\\Omega(2i)$", "Rotation d’angle $\\frac{\\pi}{2}$", "Réflexion"],
+      "correctIndex": 1,
+      "explanation": "$a = -1$ donne une symétrie centrale (ou rotation d’angle $\\pi$) de centre $\\omega = \\frac{4i}{1 - (-1)} = 2i$."
+    },
+    {
+      "question": "Quel est le rapport de la similitude directe $z' = (3 - 4i)z + 1$ ?",
+      "options": ["$7$", "$5$", "$-1$", "$25$"],
+      "correctIndex": 1,
+      "explanation": "Le rapport est $k = |a| = |3 - 4i| = \\sqrt{9 + 16} = 5$."
+    },
+    {
+      "question": "Quel est l’angle de la similitude directe $z' = (1 + i)z - 3$ ?",
+      "options": ["$\\frac{\\pi}{2}$", "$\\frac{\\pi}{4}$", "$-\\frac{\\pi}{4}$", "$\\frac{\\pi}{3}$"],
+      "correctIndex": 1,
+      "explanation": "$\\theta = \\arg(1 + i) \\equiv \\frac{\\pi}{4} \\pmod{2\\pi}$."
+    },
+    {
+      "question": "Comment calcule-t-on l’affixe $\\omega$ du centre de $z' = az + b$ ($a \\neq 1$) ?",
+      "options": ["$\\omega = \\frac{b}{1 + a}$", "$\\omega = \\frac{b}{1 - a}$", "$\\omega = \\frac{a}{1 - b}$", "$\\omega = -\\frac{b}{a}$"],
+      "correctIndex": 1,
+      "explanation": "$\\omega = a\\omega + b \\iff (1 - a)\\omega = b \\iff \\omega = \\frac{b}{1 - a}$."
+    },
+    {
+      "question": "Quelle est la nature de la transformation $z' = 2\\bar{z} + 1$ ?",
+      "options": ["Similitude directe", "Similitude indirecte de rapport $2$", "Homothétie de rapport $2$", "Translation"],
+      "correctIndex": 1,
+      "explanation": "La présence de $\\bar{z}$ indique une similitude indirecte de rapport $|2| = 2$."
+    },
+    {
+      "question": "Si $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$, le triangle $ABC$ est :",
+      "options": ["Rectangle en $A$", "Équilatéral direct", "Plat", "Isocèle en $B$"],
+      "correctIndex": 1,
+      "explanation": "$|e^{i\\pi/3}| = 1 \\implies AC = AB$ et angle $\\frac{\\pi}{3} \\implies$ triangle équilatéral direct."
+    },
+    {
+      "question": "Quelle est l’image d’une aire $\\mathcal{A}$ par une similitude de rapport $k = 3$ ?",
+      "options": ["$3\\mathcal{A}$", "$6\\mathcal{A}$", "$9\\mathcal{A}$", "$\\mathcal{A}/3$"],
+      "correctIndex": 2,
+      "explanation": "Une similitude de rapport $k$ multiplie les longueurs par $k$ et les aires par $k^2 = 9$."
+    },
+    {
+      "question": "Quel est l’ensemble des points $M(z)$ tels que $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\pi \\pmod{2\\pi}$ ?",
+      "options": ["La droite $(AB)$", "Le segment ouvert $]AB[$", "Le cercle de diamètre $[AB]$", "La médiatrice de $[AB]$"],
+      "correctIndex": 1,
+      "explanation": "$(\\overrightarrow{BM} ; \\overrightarrow{AM}) \\equiv \\pi \\pmod{2\\pi}$ signifie que $\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ sont de sens contraires : $M \\in ]AB[$."
+    },
+    {
+      "question": "La composée de deux similitudes directes de rapports $k_1, k_2$ et d’angles $\\theta_1, \\theta_2$ est une similitude directe de :",
+      "options": ["Rapport $k_1 + k_2$, angle $\\theta_1 + \\theta_2$", "Rapport $k_1 k_2$, angle $\\theta_1 + \\theta_2$", "Rapport $k_1 k_2$, angle $\\theta_1 \\theta_2$", "Rapport $k_1/k_2$, angle $\\theta_1 - \\theta_2$"],
+      "correctIndex": 1,
+      "explanation": "Les coefficients $a_1$ et $a_2$ se multiplient : $|a_1 a_2| = k_1 k_2$ et $\\arg(a_1 a_2) = \\theta_1 + \\theta_2$."
+    },
+    {
+      "question": "Quelle est la réciproque d’une similitude directe de centre $\\Omega$, rapport $k$ et angle $\\theta$ ?",
+      "options": ["Centre $\\Omega$, rapport $k$, angle $-\\theta$", "Centre $\\Omega$, rapport $1/k$, angle $-\\theta$", "Centre $\\Omega$, rapport $-k$, angle $\\theta$", "Centre $\\Omega$, rapport $1/k$, angle $\\theta$"],
+      "correctIndex": 1,
+      "explanation": "$s^{-1}$ a même centre $\\Omega$, rapport $\\frac{1}{k}$ et angle $-\\theta$."
+    },
+    {
+      "question": "Si $z' = e^{i\\frac{\\pi}{2}} z$ (quart de tour direct autour de $O$), quelle est l’image du point $A(3 ; 1)$ ?",
+      "options": ["$A'(-1 ; 3)$", "$A'(1 ; -3)$", "$A'(-3 ; -1)$", "$A'(3 ; -1)$"],
       "correctIndex": 0,
-      "explanation": "Par définition, $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB}$."
-    },
-    {
-      "question": "Quel est l'argument principal du quotient $\\frac{z_C - z_A}{z_B - z_A}$ lorsque les points $A$, $B$ et $C$ forment un triangle rectangle isocèle direct en $A$ ?",
-      "options": [
-        "0",
-        "\\frac{\\pi}{2}",
-        "\\pi",
-        "-\\frac{\\pi}{2}"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le triangle est rectangle isocèle direct en $A$, donc l'angle $(\\vec{AB}, \\vec{AC}) \\equiv \\frac{\\pi}{2} \\ [2\\pi]$, ce qui correspond à l'argument du quotient."
-    },
-    {
-      "question": "Quelle est la nature de la transformation d'écriture complexe $z' = z + 3 - 4i$ ?",
-      "options": [
-        "Une homothétie",
-        "Une rotation",
-        "Une translation",
-        "Une similitude indirecte"
-      ],
-      "correctIndex": 2,
-      "explanation": "Une écriture de la forme $z' = z + b$ avec $b \\neq 0$ correspond à une translation de vecteur d'affixe $b$."
-    },
-    {
-      "question": "Soit la transformation $z' = 2z + 1 - i$. Quel est son rapport de similitude ?",
-      "options": [
-        "1",
-        "\\sqrt{2}",
-        "2",
-        "4"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le coefficient $a$ est égal à $2$. Le rapport de la similitude est $|a| = |2| = 2$."
-    },
-    {
-      "question": "Les racines $n$-ièmes de l'unité dans le plan complexe forment géométriquement :",
-      "options": [
-        "Un cercle de rayon $n$",
-        "Les sommets d'un polygone régulier à $n$ côtés inscrit dans le cercle unité",
-        "Une droite passant par l'origine",
-        "Une parabole"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les affixes des racines $n$-ièmes de l'unité ont pour module $1$ et leurs arguments sont espacés de $\\frac{2\\pi}{n}$, formant ainsi un polygone régulier à $n$ sommets sur le cercle trigonométrique."
+      "explanation": "$z_{A'} = i(3 + i) = -1 + 3i$, donc $A'(-1 ; 3)$."
     }
   ],
   "fiche_memo": [
-    "Racines carrées d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt{R} e^{i(\\frac{\\Theta + 2k\\pi}{2})}$ pour $k \\in \\{0, 1\\}$.",
-    "Racines $n$-ièmes d'un complexe $Z = R e^{i\\Theta}$ : $z_k = \\sqrt[n]{R} e^{i(\\frac{\\Theta + 2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n-1\\}$.",
-    "Module du quotient : $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$.",
-    "Argument du quotient : $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\vec{AB}, \\vec{AC}) \\ [2\\pi]$.",
-    "Translation ($z' = z + b$) : pas de point invariant si $b \\neq 0$, conserve les vecteurs.",
-    "Homothétie / Rotation / Similitude directe ($z' = az + b$) : le centre invariant $\\omega$ vérifie $\\omega = \\frac{b}{1-a}$ (pour $a \\neq 1$).",
-    "Rapport d'une similitude directe $z' = az + b$ : $k = |a|$ ; Angle : $\\theta = \\arg(a)$."
+    "$\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB}$ et $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$.",
+    "Alignés $\\iff Z \\in \\mathbb{R}^*$ ; rectangle $\\iff Z \\in i\\mathbb{R}^*$ ; rectangle isocèle $\\iff Z = \\pm i$ ; équilatéral $\\iff Z = e^{\\pm i\\pi/3}$.",
+    "Similitude directe $z' = az + b$ ($a \\neq 0$) : si $a = 1$, translation $\\vec{u}(b)$ ; si $a \\neq 1$, centre $\\omega = \\frac{b}{1 - a}$, rapport $k = |a|$, angle $\\theta = \\arg(a)$.",
+    "Similitude indirecte $z' = a\\bar{z} + b$ ($a \\neq 0$) : rapport $|a|$, inverse les angles orientés.",
+    "Similitude directe unique $s(A) = A', s(B) = B'$ : $a = \\frac{z_{B'} - z_{A'}}{z_B - z_A}$ et $b = z_{A'} - a z_A$.",
+    "Lieux : $\\arg\\left(\\frac{z - z_A}{z - z_B}\\right) \\equiv \\frac{\\pi}{2} \\pmod{\\pi} \\iff$ cercle de diamètre $[AB]$ privé de $A$ et $B$."
   ],
   "lexique": [
-    {
-      "terme": "Racine $n$-ième",
-      "definition": "Nombre complexe dont la puissance $n$-ième est égale à un nombre complexe donné."
-    },
-    {
-      "terme": "Racines de l'unité",
-      "definition": "Ensemble des solutions complexes de l'équation $z^n = 1$, noté $\\mathbb{U}_n$."
-    },
-    {
-      "terme": "Angle orienté de vecteurs",
-      "definition": "Angle formé par deux vecteurs du plan, mesuré en radians et associé à un sens de rotation trigonométrique."
-    },
-    {
-      "terme": "Similitude directe",
-      "definition": "Transformation géométrique du plan complexe qui conserve les rapports de distances et les angles orientés, d'écriture $z' = az + b$ avec $a \\in \\mathbb{C}^*$."
-    },
-    {
-      "terme": "Point invariant",
-      "definition": "Point du plan qui se confond avec sa propre image par une transformation géométrique donnée."
-    },
-    {
-      "terme": "Affixe",
-      "definition": "Nombre complexe associé à un point ou à un vecteur dans un plan muni d'un repère orthonormé."
-    }
+    { "terme": "Similitude directe", "definition": "Transformation plane $z' = az + b$ ($a \\neq 0$) multipliant les distances par $|a|$ et conservant les angles orientés." },
+    { "terme": "Similitude indirecte", "definition": "Transformation plane $z' = a\\bar{z} + b$ ($a \\neq 0$) multipliant les distances par $|a|$ et inversant les angles orientés." },
+    { "terme": "Point invariant (centre)", "definition": "Unique point fixe $\\Omega(\\omega)$ vérifiant $\\omega = a\\omega + b$ (pour $a \\neq 1$)." },
+    { "terme": "Forme réduite", "definition": "Écriture $z' - \\omega = k e^{i\\theta}(z - \\omega)$ faisant apparaître directement centre, rapport et angle." },
+    { "terme": "Points cocycliques", "definition": "Points appartenant à un même cercle, caractérisés par un birapport réel." },
+    { "terme": "Antidéplacement", "definition": "Similitude indirecte de rapport $1$ (réflexion ou symétrie glissée)." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel"
+  "flashcards": [
+    { "tag": "Angles", "front": "À quel angle orienté correspond $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right)$ ?", "back": "$(\\overrightarrow{AB} ; \\overrightarrow{AC}) \\pmod{2\\pi}$ (dénominateur en premier, numérateur en second !)." },
+    { "tag": "Triangle", "front": "Que signifie $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$ ?", "back": "Le triangle $ABC$ est équilatéral direct ($AC = AB$ et angle $+\\frac{\\pi}{3}$)." },
+    { "tag": "Centre", "front": "Comment trouver le centre $\\omega$ de $z' = az + b$ ($a \\neq 1$) ?", "back": "$\\omega = \\frac{b}{1 - a}$." },
+    { "tag": "Rotation", "front": "À quelle condition $z' = az + b$ est-elle une rotation ?", "back": "$|a| = 1$ et $a \\neq 1$ (son angle est $\\arg(a)$)." },
+    { "tag": "Indirecte", "front": "Comment reconnaître une similitude indirecte dans son écriture complexe ?", "back": "Elle est de la forme $z' = a\\bar{z} + b$ ($a \\neq 0$), avec $\\bar{z}$ au lieu de $z$." },
+    { "tag": "Cocyclicité", "front": "Quelle condition complexe prouve que $A, B, C, D$ sont alignés ou cocycliques ?", "back": "Le birapport $\\frac{z_C - z_A}{z_B - z_A} \\div \\frac{z_C - z_D}{z_B - z_D}$ est un nombre réel non nul." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }
