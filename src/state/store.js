@@ -64,12 +64,11 @@ class DarajiStore {
           iconKey: subj.iconKey || baseMatch?.iconKey || 'book'
         };
       });
-      const mergedLessons = [...(parsed.lessons || [])];
-      base.lessons.forEach((baseLesson) => {
-        if (!mergedLessons.some((l) => l.id === baseLesson.id)) {
-          mergedLessons.push(baseLesson);
-        }
-      });
+      const baseIds = new Set(base.lessons.map((b) => b.id));
+      const customFromStorage = Array.isArray(parsed.customLessons)
+        ? parsed.customLessons
+        : (parsed.lessons || []).filter((l) => l && l.id && !baseIds.has(l.id));
+      const mergedLessons = [...base.lessons, ...customFromStorage];
       return {
         ...base,
         ...parsed,
@@ -87,7 +86,12 @@ class DarajiStore {
 
   save() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+      const baseIds = new Set(INITIAL_LESSONS.map((b) => b.id));
+      const customLessons = (this.state.lessons || []).filter((l) => l && l.id && !baseIds.has(l.id));
+      const toPersist = { ...this.state, customLessons };
+      delete toPersist.lessons;
+      delete toPersist.classes;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(toPersist));
     } catch {
       // Ignore quota errors in constrained environments
     }
@@ -188,9 +192,10 @@ class DarajiStore {
 
   lessonHasCategory(lesson, categoryId) {
     if (!categoryId) return true;
-    if (lesson.categoryId === categoryId) return true;
+    const effectiveCat = lesson.categoryId || 'cours';
+    if (effectiveCat === categoryId) return true;
     // Un cours complet rédigé alimente aussi les catégories Exercices, TD, Fiches et Quiz
-    if (lesson.categoryId === 'cours') {
+    if (effectiveCat === 'cours') {
       if (categoryId === 'exercices') return Boolean(lesson.exercises?.length);
       if (categoryId === 'td') return Boolean(lesson.exercises?.length || lesson.sections?.length);
       if (categoryId === 'fiches') return Boolean(lesson.memo?.length || lesson.lexicon?.length);

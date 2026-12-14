@@ -1,6 +1,7 @@
 /**
  * Adaptateur DaradjiSN : convertit un chapitre JSON généré par le pipeline
- * `scripts/extract-chapitre.mjs` en objet leçon 100 % compatible avec `LessonView`.
+ * `scripts/extract-chapitre.mjs` ou `scripts/enrich-from-curriculum.mjs`
+ * en objet leçon 100 % compatible avec `LessonView` (standard complet « Racine carrée »).
  */
 
 const SUBJECT_ALIASES = {
@@ -49,7 +50,89 @@ function normalizeSubjectId(matiere) {
   return SUBJECT_ALIASES[s] || s || 'mathematiques';
 }
 
+function mapRichSubsection(sub, secIdx, subIdx) {
+  const contenu = Array.isArray(sub.contenu)
+    ? sub.contenu.filter(Boolean)
+    : sub.contenu
+      ? [String(sub.contenu)]
+      : [];
+
+  const out = {
+    numero: String(sub.numero || `${secIdx + 1}.${subIdx + 1}`),
+    titre: String(sub.titre || `Sous-partie ${secIdx + 1}.${subIdx + 1}`),
+    contenu
+  };
+
+  if (Array.isArray(sub.formules) && sub.formules.length) {
+    out.formules = sub.formules.filter(Boolean);
+  }
+
+  if (sub.tableau && Array.isArray(sub.tableau.headers) && sub.tableau.headers.length && Array.isArray(sub.tableau.rows) && sub.tableau.rows.length) {
+    out.tableau = {
+      headers: sub.tableau.headers,
+      rows: sub.tableau.rows
+    };
+  }
+
+  if (sub.demonstration && (sub.demonstration.titre || (sub.demonstration.etapes || []).length)) {
+    out.demonstration = {
+      titre: String(sub.demonstration.titre || 'Démonstration'),
+      etapes: Array.isArray(sub.demonstration.etapes) ? sub.demonstration.etapes.filter(Boolean) : [],
+      conclusion: String(sub.demonstration.conclusion || '')
+    };
+  }
+
+  if (sub.methode && ((sub.methode.etapes || []).length || sub.methode.titre)) {
+    out.methode = {
+      titre: String(sub.methode.titre || 'Méthode'),
+      etapes: Array.isArray(sub.methode.etapes) ? sub.methode.etapes.filter(Boolean) : []
+    };
+  }
+
+  const exemples = Array.isArray(sub.exemples_resolus) ? sub.exemples_resolus : Array.isArray(sub.exemplesResolus) ? sub.exemplesResolus : [];
+  if (exemples.length) {
+    out.exemplesResolus = exemples.map((ex, eIdx) => ({
+      titre: String(ex.titre || `Exemple résolu ${eIdx + 1}`),
+      enonce: String(ex.enonce || ''),
+      etapes: Array.isArray(ex.etapes)
+        ? ex.etapes.filter(Boolean)
+        : String(ex.contenu || '')
+            .split('\n')
+            .map((l) => l.trim())
+            .filter(Boolean),
+      conclusion: String(ex.conclusion || '')
+    }));
+  }
+
+  const remarque = String(sub.attention || sub.remarque || '').trim();
+  if (remarque) {
+    out.remarque = remarque;
+  }
+
+  return out;
+}
+
 function mapSection(sec, idx) {
+  // Format approfondi « Racine carrée » (sous_sections multiples 1.1, 1.2, 1.3…)
+  if (Array.isArray(sec.sous_sections) && sec.sous_sections.length) {
+    const introParas = Array.isArray(sec.introduction)
+      ? sec.introduction.filter(Boolean)
+      : sec.introduction
+        ? [String(sec.introduction)]
+        : Array.isArray(sec.explication_complete)
+          ? sec.explication_complete.filter(Boolean)
+          : [];
+    return {
+      id: `sec-${idx + 1}`,
+      title: /^\d+\./.test(String(sec.titre || '').trim())
+        ? String(sec.titre).trim()
+        : `${idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
+      paragraphs: introParas,
+      subsections: sec.sous_sections.map((sub, subIdx) => mapRichSubsection(sub, idx, subIdx))
+    };
+  }
+
+  // Rétrocompatibilité avec le format plat (encadres)
   const encadres = Array.isArray(sec.encadres) ? sec.encadres : [];
   const regles = encadres.filter((e) => e.type === 'REGLE');
   const methodes = encadres.filter((e) => e.type === 'METHODE');
@@ -122,6 +205,14 @@ export function adaptGeneratedChapterToLesson(raw) {
   const title = String(raw.titre_chapitre || 'Chapitre sans titre').trim();
   const durationH = Number(raw.duree_heures) || 2;
 
+  const diagRaw = Array.isArray(raw.diagnostic_quiz)
+    ? raw.diagnostic_quiz
+    : Array.isArray(raw.diagnosticQuiz)
+      ? raw.diagnosticQuiz
+      : [];
+
+  const flashcardsRaw = Array.isArray(raw.flashcards) ? raw.flashcards : [];
+
   return {
     id: String(raw.id || `${classId}-${subjectId}-${String(num).padStart(2, '0')}`),
     isDemo: false,
@@ -142,6 +233,17 @@ export function adaptGeneratedChapterToLesson(raw) {
     tags: [raw.matiere, raw.niveau, raw.serie].filter(Boolean),
     objectives: Array.isArray(raw.objectifs_pedagogiques) ? raw.objectifs_pedagogiques : [],
     prerequisites: Array.isArray(raw.prerequis) ? raw.prerequis : [],
+    ...(diagRaw.length
+      ? {
+          diagnosticQuiz: diagRaw.map((q, i) => ({
+            id: q.id || `dq${i + 1}`,
+            question: String(q.question || ''),
+            options: Array.isArray(q.options) ? q.options : [],
+            correctIndex: Number(q.correctIndex ?? q.reponse_index ?? 0),
+            explanation: String(q.explanation || q.explication || '')
+          }))
+        }
+      : {}),
     sections: Array.isArray(raw.sections) ? raw.sections.map(mapSection) : [],
     exercises: Array.isArray(raw.exercices)
       ? raw.exercices.map((ex, i) => ({
@@ -168,6 +270,15 @@ export function adaptGeneratedChapterToLesson(raw) {
           def: String(item.definition || item.def || '')
         }))
       : [],
+    ...(flashcardsRaw.length
+      ? {
+          flashcards: flashcardsRaw.map((fc) => ({
+            tag: String(fc.tag || 'Mémo'),
+            front: String(fc.front || ''),
+            back: String(fc.back || '')
+          }))
+        }
+      : {}),
     metadata_future: raw.metadata_future || { wolof_pret: false }
   };
 }

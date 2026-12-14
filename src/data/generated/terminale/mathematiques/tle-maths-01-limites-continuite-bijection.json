@@ -1,125 +1,320 @@
 {
   "id": "tle-maths-01-limites-continuite-bijection",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 1,
   "titre_chapitre": "Limites, continuité, TVI et bijection réciproque",
-  "duree_heures": 8,
+  "resume_court": "Calcul de limites et levée des formes indéterminées, asymptotes et branches paraboliques, continuité en un point et sur un intervalle, théorème des valeurs intermédiaires (TVI) et théorème de la bijection réciproque.",
+  "duree_heures": 12,
   "objectifs_pedagogiques": [
-    "Lever les formes indeterminees et etudier toutes les branches infinies (asymptotes, branches paraboliques)",
-    "Appliquer le TVI et le theoreme de la bijection (f continue et strictement monotone)",
-    "Determiner les proprietes et la derivee d'une fonction reciproque f^(-1)"
+    "Calculer la limite d’une fonction en un point ou à l’infini en levant les quatre formes indéterminées (factorisation, expression conjuguée, taux d’accroissement, comparaison et gendarmes).",
+    "Interpréter graphiquement les limites en termes d’asymptotes (verticale, horizontale, oblique) et de branches paraboliques.",
+    "Étudier la continuité d’une fonction en un point (limites à gauche et à droite) et le prolongement par continuité.",
+    "Appliquer le théorème des valeurs intermédiaires (TVI) et son corollaire pour démontrer l’existence et l’unicité d’une solution de $f(x) = k$, puis encadrer cette solution.",
+    "Justifier qu’une fonction réalise une bijection d’un intervalle $I$ sur $J = f(I)$ et étudier les propriétés graphiques et analytiques de sa bijection réciproque $f^{-1}$."
   ],
   "prerequis": [
-    "Notions de fonctions d'une variable reelle en classe de Premiere",
-    "Derivation et etude de variations",
-    "Limites usuelles et operations sur les limites"
+    "Dérivation et tableau de variations des fonctions usuelles (polynômes, rationnelles, racine carrée) vus en Première.",
+    "Factorisation de polynômes (racine évidente, discriminant $\\Delta$) et identités remarquables.",
+    "Résolution d’équations et d’inéquations dans $\\mathbb{R}$ et manipulation de la valeur absolue."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que vaut la limite $\\lim_{x \\to +\\infty} \\frac{3x^2 - 5x + 1}{2x^2 + 7}$ ?",
+      "options": ["$0$", "$+\\infty$", "$\\frac{3}{2}$", "$\\frac{1}{7}$"],
+      "correctIndex": 2,
+      "explanation": "En $+\\infty$, une fonction rationnelle a la même limite que le quotient de ses termes de plus haut degré : $\\frac{3x^2}{2x^2} = \\frac{3}{2}$."
+    },
+    {
+      "question": "Pour $x < 0$, à quoi est égal $\\sqrt{x^2}$ ?",
+      "options": ["$x$", "$-x$", "$x^2$", "$0$"],
+      "correctIndex": 1,
+      "explanation": "Pour tout réel $x$, $\\sqrt{x^2} = |x|$. Lorsque $x < 0$, $|x| = -x$ (nombre strictement positif). Piège classique des limites en $-\\infty$ !"
+    },
+    {
+      "question": "Une fonction dérivable sur un intervalle $I$ telle que $f'(x) > 0$ sur $I$ est :",
+      "options": ["Strictement décroissante sur $I$", "Constante sur $I$", "Strictement croissante sur $I$", "Toujours positive sur $I$"],
+      "correctIndex": 2,
+      "explanation": "Une dérivée strictement positive entraîne la stricte croissance de $f$ sur $I$ (mais pas nécessairement le signe positif de $f(x)$)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Branches infinies et etude asymptotique",
-      "explication_complete": [
-        "L'etude d'une fonction au voisinage de l'infini necessite l'analyse du comportement de sa representation graphique lorsque l'abscisse tend vers plus l'infini ou moins l'infini. Cette etude conduit a la notion de branches infinies, classee en asymptotes (horizontales, verticales ou obliques) et en branches paraboliques.",
-        "Soit $f$ une fonction definie sur un intervalle de la forme $[a, +\\infty[$. Si $\\lim_{x \\to +\\infty} f(x) = b$ (ou $b$ est un nombre reel), alors la droite d'equation $y = b$ est dite asymptote horizontale a la courbe representative $\\mathcal{C}_f$ en $+\\infty$.",
-        "Pour determiner l'existence d'une asymptote oblique d'equation $y = ax + b$, on calcule d'abord le rapport $\\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$. Si cette limite est egale a un reel non nul $a$, on calcule ensuite $\\lim_{x \\to \\pm\\infty} (f(x) - ax)$. Si cette derniere limite est un reel $b$, alors la droite d'equation $y = ax + b$ est asymptote oblique a $\\mathcal{C}_f$ au voisinage de l'infini.",
-        "Lorsque le rapport $\\frac{f(x)}{x}$ tend vers l'infini en l'infini, la courbe presente une branche parabolique de direction l'axe des ordonnees. Si ce rapport tend vers zero, la direction est celle de l'axe des abscisses."
+      "titre": "1. Calcul de limites et levée des formes indéterminées",
+      "introduction": [
+        "L’étude d’une fonction en Terminale S1/S2 commence systématiquement par la détermination de son ensemble de définition et le calcul des limites aux bornes de cet ensemble. Maîtriser les techniques de levée d’indétermination est indispensable : c’est la première question de presque tous les problèmes d’analyse au Baccalauréat sénégalais."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Recherche d'asymptote oblique",
-          "contenu": "Soit $f$ une fonction. Si $\\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x} = a$ et $\\lim_{x \\to \\pm\\infty} (f(x) - ax) = b$ avec $a \\neq 0$, alors la droite d'equation $y = ax + b$ est asymptote a la courbe de $f$ en $\\pm\\infty$."
+          "numero": "1.1",
+          "titre": "Limites de référence et les quatre formes indéterminées",
+          "contenu": [
+            "Les opérations usuelles sur les limites (somme, produit, quotient) permettent de conclure directement dans la majorité des cas. Cependant, quatre situations ne permettent pas de conclure immédiatement : on les appelle les formes indéterminées (FI).",
+            "Pour lever une forme indéterminée, il faut transformer l’écriture de la fonction (sans changer sa valeur sur son domaine) afin d’obtenir une expression dont la limite se calcule directement."
+          ],
+          "formules": [
+            "\\text{Formes indéterminées : } (+\\infty) + (-\\infty), \\quad 0 \\times \\infty, \\quad \\frac{0}{0}, \\quad \\frac{\\infty}{\\infty}",
+            "\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1, \\qquad \\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2} = \\frac{1}{2}, \\qquad \\lim_{x \\to 0} \\frac{\\tan x}{x} = 1"
+          ],
+          "tableau": {
+            "headers": ["Type de FI", "Situation typique au BAC", "Technique prioritaire"],
+            "rows": [
+              ["$\\frac{\\infty}{\\infty}$ ou $\\infty - \\infty$", "Polynôme, rationnelle ou radical en $\\pm\\infty$", "Factoriser par le terme de plus haut degré (attention à $\\sqrt{x^2} = |x|$)"],
+              ["$\\infty - \\infty$ avec $\\sqrt{\\cdot}$", "$\\sqrt{ax^2+bx+c} - (mx+p)$ quand $\\sqrt{a} = |m|$", "Multiplier et diviser par l’expression conjuguée"],
+              ["$\\frac{0}{0}$", "Quotient s’annulant en $x_0$", "Factoriser par $(x - x_0)$, conjugué ou taux d’accroissement $f'(x_0)$"],
+              ["Oscillation ($\\sin$, $\\cos$)", "$\\frac{\\sin x}{x}$ ou $x + \\cos x$ en $\\pm\\infty$", "Théorèmes de comparaison ou théorème des gendarmes"]
+            ]
+          },
+          "attention": "En $-\\infty$, lorsqu’on sort $x^2$ d’une racine carrée, $\\sqrt{x^2} = |x| = -x$ et NON $+x$. Oublier ce signe « $-$ » inverse le résultat de la limite et fait perdre tous les points de la question au BAC."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Etude d'une branche infinie",
-          "contenu": "Soit la fonction $f$ definie sur $\\mathbb{R} \\setminus \\{1\\}$ par $f(x) = \\frac{2x^2 - 3x + 5}{x - 1}$. Etudions ses branches infinies en $+\\infty$.",
-          "conclusion": "On a $\\lim_{x \\to +\\infty} f(x) = +\\infty$. Calculons $\\frac{f(x)}{x} = \\frac{2x^2 - 3x + 5}{x^2 - x}$, sa limite en $+\\infty$ est $2$. Ensuite, $f(x) - 2x = \\frac{2x^2 - 3x + 5 - 2x(x - 1)}{x - 1} = \\frac{-x + 5}{x - 1}$, dont la limite en $+\\infty$ est $-1$. La droite d'equation $y = 2x - 1$ est donc asymptote oblique en $+\\infty$."
+          "numero": "1.2",
+          "titre": "Factorisation, expression conjuguée et taux d’accroissement",
+          "contenu": [
+            "Lorsqu’une fonction comporte un radical en $+\\infty$ ou $-\\infty$, on compare d’abord les coefficients dominants. Si les termes dominants ne s’annulent pas, une simple factorisation par $x$ suffit. S’ils s’annulent (par exemple $\\sqrt{x^2 + 3x} - x$ en $+\\infty$), il faut obligatoirement utiliser l’expression conjuguée.",
+            "Pour une forme $\\frac{0}{0}$ en un réel fini $x_0$, penser au nombre dérivé : si $g$ est dérivable en $x_0$, alors $\\lim_{x \\to x_0} \\frac{g(x) - g(x_0)}{x - x_0} = g'(x_0)$."
+          ],
+          "methode": {
+            "titre": "Choisir la bonne technique en 10 secondes",
+            "etapes": [
+              "1. Substituer mentalement $x_0$ (ou $\\pm\\infty$) pour identifier s’il y a vraiment une FI.",
+              "2. En $\\pm\\infty$ avec radicaux : comparer le terme dominant sous la racine et le terme extérieur ; s’ils sont égaux en valeur absolue, multiplier par le conjugué.",
+              "3. En un point fini $x_0$ (FI $\\frac{0}{0}$) : factoriser numérateur et dénominateur par $(x - x_0)$ ou reconnaître un taux d’accroissement $\\frac{g(x) - g(x_0)}{x - x_0}$."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple 1 (Conjugué en $+\\infty$) : $\\lim_{x \\to +\\infty} (\\sqrt{x^2 + 4x + 1} - x)$",
+              "enonce": "Calculer $\\lim_{x \\to +\\infty} (\\sqrt{x^2 + 4x + 1} - x)$.",
+              "etapes": [
+                "On observe une FI de la forme $+\\infty - \\infty$ avec termes dominants égaux ($\\sqrt{x^2} = x$).",
+                "On multiplie et on divise par le conjugué $\\sqrt{x^2 + 4x + 1} + x$ :",
+                "$\\sqrt{x^2 + 4x + 1} - x = \\frac{(x^2 + 4x + 1) - x^2}{\\sqrt{x^2 + 4x + 1} + x} = \\frac{4x + 1}{x\\sqrt{1 + \\frac{4}{x} + \\frac{1}{x^2}} + x}$ (car $x > 0$).",
+                "On simplifie par $x$ : $\\frac{4 + \\frac{1}{x}}{\\sqrt{1 + \\frac{4}{x} + \\frac{1}{x^2}} + 1} \\xrightarrow[x \\to +\\infty]{} \\frac{4}{1 + 1} = 2$."
+              ],
+              "conclusion": "$\\lim_{x \\to +\\infty} (\\sqrt{x^2 + 4x + 1} - x) = 2$."
+            },
+            {
+              "titre": "Exemple 2 (Taux d’accroissement en $x_0 = 0$) : $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x} - 1}{x}$",
+              "enonce": "Calculer $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x} - 1}{x}$.",
+              "etapes": [
+                "FI $\\frac{0}{0}$. Posons $g(x) = \\sqrt{1 + x}$ : on a $g(0) = 1$ et $g$ est dérivable en $0$.",
+                "Sa dérivée vaut $g'(x) = \\frac{1}{2\\sqrt{1 + x}}$, d’où $g'(0) = \\frac{1}{2}$.",
+                "Donc $\\lim_{x \\to 0} \\frac{g(x) - g(0)}{x - 0} = g'(0) = \\frac{1}{2}$."
+              ],
+              "conclusion": "$\\lim_{x \\to 0} \\frac{\\sqrt{1 + x} - 1}{x} = \\frac{1}{2}$."
+            }
+          ],
+          "attention": "Ne jamais appliquer la factorisation sans vérifier le signe de $x$ : en $-\\infty$, $\\sqrt{x^2 + 4x + 1} - x$ n’est PAS une FI car $\\sqrt{x^2+4x+1} \\to +\\infty$ et $-x \\to +\\infty$, donc la somme tend directement vers $+\\infty$ !"
         },
         {
-          "type": "ATTENTION",
-          "titre": "Formes indeterminees usuelles",
-          "contenu": "Ne jamais conclure hâtivement sur une limite comportant les formes indeterminees du type $+\\infty - \\infty$, $0 \\times \\infty$, $\\frac{0}{0}$ ou $\\frac{\\infty}{\\infty}$ sans avoir effectue une transformation algebrique prealable (factorisation, conjuge, developpement limite)."
+          "numero": "1.3",
+          "titre": "Théorèmes de comparaison, des gendarmes et limite d’une composée",
+          "contenu": [
+            "Les fonctions trigonométriques $\\sin x$ et $\\cos x$ n’ont pas de limite en $\\pm\\infty$, mais elles restent toujours bornées entre $-1$ et $1$. On utilise alors les théorèmes de comparaison ou le théorème d’encadrement (théorème des gendarmes) pour conclure rigoureusement.",
+            "Par ailleurs, si $\\lim_{x \\to a} u(x) = b$ et $\\lim_{X \\to b} g(X) = \\ell$, alors la composée vérifie $\\lim_{x \\to a} g(u(x)) = \\ell$."
+          ],
+          "formules": [
+            "u(x) \\le f(x) \\le v(x) \\text{ et } \\lim_{x \\to a} u(x) = \\lim_{x \\to a} v(x) = \\ell \\implies \\lim_{x \\to a} f(x) = \\ell",
+            "f(x) \\ge u(x) \\text{ et } \\lim_{x \\to a} u(x) = +\\infty \\implies \\lim_{x \\to a} f(x) = +\\infty"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple (Théorème des gendarmes) : $\\lim_{x \\to +\\infty} \\frac{2x + \\sin x}{x + 1}$",
+              "enonce": "Déterminer $\\lim_{x \\to +\\infty} \\frac{2x + \\sin x}{x + 1}$.",
+              "etapes": [
+                "Pour tout $x > 0$, $-1 \\le \\sin x \\le 1$, donc $2x - 1 \\le 2x + \\sin x \\le 2x + 1$.",
+                "Comme $x + 1 > 0$, on divise sans changer le sens : $\\frac{2x - 1}{x + 1} \\le \\frac{2x + \\sin x}{x + 1} \\le \\frac{2x + 1}{x + 1}$.",
+                "Or $\\lim_{x \\to +\\infty} \\frac{2x - 1}{x + 1} = 2$ et $\\lim_{x \\to +\\infty} \\frac{2x + 1}{x + 1} = 2$."
+              ],
+              "conclusion": "D’après le théorème des gendarmes, $\\lim_{x \\to +\\infty} \\frac{2x + \\sin x}{x + 1} = 2$."
+            }
+          ],
+          "attention": "Avant de diviser une inégalité par une expression contenant $x$, toujours préciser le signe de cette expression (par exemple « pour $x > 0$, $x + 1 > 0$ »)."
         }
-      ],
-      "formules": [
-        "\\lim_{x \\to \\pm\\infty} f(x) = b \\implies y = b \\text{ (Asymptote horizontale)}",
-        "\\lim_{x \\to x_0} f(x) = \\pm\\infty \\implies x = x_0 \\text{ (Asymptote verticale)}",
-        "y = ax + b \\text{ avec } a = \\lim \\frac{f(x)}{x} \\text{ et } b = \\lim (f(x) - ax)"
       ]
     },
     {
-      "titre": "2. Continuite et Theoreme des Valeurs Intermediaires (TVI)",
-      "explication_complete": [
-        "La continuite d'une fonction en un point et sur un intervalle traduit le fait que sa courbe representative se trace sans lever le crayon. Analytiquement, une fonction $f$ est continue en $x_0$ si $\\lim_{x \\to x_0} f(x) = f(x_0)$.",
-        "Le Theoreme des Valeurs Intermediaires (TVI) est un outil fondamental de l'analyse mathematique. Il garantit que si une fonction est continue sur un intervalle $[a, b]$, alors elle prend toutes les valeurs comprises entre $f(a)$ et $f(b)$.",
-        "Corollaire important du TVI : Si $f$ est une fonction continue et strictement monotone sur un intervalle $[a, b]$, et si $f(a) \\times f(b) < 0$, alors l'equation $f(x) = 0$ admet une solution unique $\\alpha$ dans l'intervalle ouvert $(a, b)$. Ce resultat est largement exploite pour encadrer des solutions d'equations non algebriques."
+      "titre": "2. Interprétation graphique : asymptotes et branches infinies",
+      "introduction": [
+        "En Terminale S1/S2, chaque limite calculée aux bornes du domaine doit être traduite géométriquement afin de guider le tracé précis de la courbe représentative $(\\mathcal{C}_f)$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Theoreme des Valeurs Intermediaires (TVI)",
-          "contenu": "Soit $f$ une fonction definie et continue sur un intervalle $[a, b]$. Pour tout reel $k$ compris entre $f(a)$ et $f(b)$, il existe au moins un reel $c$ dans $[a, b]$ tel que $f(c) = k$."
+          "numero": "2.1",
+          "titre": "Asymptotes verticale, horizontale et oblique",
+          "contenu": [
+            "Une asymptote est une droite dont la courbe $(\\mathcal{C}_f)$ se rapproche indéfiniment à l’infini ou au voisinage d’une valeur interdite. On distingue trois types d’asymptotes selon les limites obtenues.",
+            "Pour démontrer qu’une droite $(D) : y = ax + b$ est asymptote oblique en $+\\infty$ (ou $-\\infty$), il suffit de montrer que $\\lim_{x \\to \\pm\\infty} [f(x) - (ax + b)] = 0$. Le signe de $f(x) - (ax + b)$ donne ensuite la position relative de $(\\mathcal{C}_f)$ par rapport à $(D)$."
+          ],
+          "formules": [
+            "\\lim_{x \\to x_0^\\pm} f(x) = \\pm\\infty \\iff \\text{asymptote verticale } x = x_0",
+            "\\lim_{x \\to \\pm\\infty} f(x) = \\ell \\iff \\text{asymptote horizontale } y = \\ell",
+            "\\lim_{x \\to \\pm\\infty} [f(x) - (ax + b)] = 0 \\iff \\text{asymptote oblique } y = ax + b"
+          ],
+          "methode": {
+            "titre": "Rechercher une branche infinie quand $\\lim_{x \\to \\pm\\infty} f(x) = \\pm\\infty$",
+            "etapes": [
+              "1. Calculer $a = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$.",
+              "2. Si $a = 0$ : branche parabolique de direction l’axe des abscisses $(Ox)$.",
+              "3. Si $a = \\pm\\infty$ : branche parabolique de direction l’axe des ordonnées $(Oy)$.",
+              "4. Si $a \\in \\mathbb{R}^*$, calculer $b = \\lim_{x \\to \\pm\\infty} [f(x) - ax]$ : si $b$ est fini, $y = ax + b$ est asymptote oblique ; si $b = \\pm\\infty$, branche parabolique de direction la droite $y = ax$."
+            ]
+          },
+          "attention": "Ne pas confondre « branche parabolique de direction $y = ax$ » (quand $\\frac{f(x)}{x} \\to a$ mais $f(x) - ax \\to \\pm\\infty$) avec une « asymptote oblique » (qui exige que $f(x) - ax$ tende vers un réel fini $b$)."
         },
         {
-          "type": "METHODE",
-          "titre": "Demonstration de l'unicite d'une solution",
-          "contenu": "Pour prouver que l'equation $f(x) = 0$ admet une solution unique sur $[a, b]$, on verifie trois conditions : (1) $f$ est continue sur $[a, b]$, (2) $f$ est strictement monotone sur $[a, b]$, (3) $f(a) \\times f(b) < 0$ (ou 0 appartient a l'intervalle image)."
+          "numero": "2.2",
+          "titre": "Position relative par rapport à l’asymptote oblique",
+          "contenu": [
+            "Savoir si la courbe se situe au-dessus ou en dessous de son asymptote oblique est une question classique du Baccalauréat. Elle se ramène à l’étude du signe de la différence $d(x) = f(x) - (ax + b)$.",
+            "Si $d(x) > 0$, $(\\mathcal{C}_f)$ est au-dessus de $(D)$ ; si $d(x) < 0$, $(\\mathcal{C}_f)$ est en dessous de $(D)$ ; si $d(x_0) = 0$, la courbe coupe son asymptote au point d’abscisse $x_0$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Asymptote oblique et position relative de $f(x) = x - 2 + \\frac{3}{x + 1}$",
+              "enonce": "Étudier l’asymptote oblique en $\\pm\\infty$ et la position relative de $(\\mathcal{C}_f)$ par rapport à celle-ci.",
+              "etapes": [
+                "On calcule $f(x) - (x - 2) = \\frac{3}{x + 1}$. Or $\\lim_{x \\to \\pm\\infty} \\frac{3}{x + 1} = 0$, donc $(D) : y = x - 2$ est asymptote oblique en $+\\infty$ et en $-\\infty$.",
+                "Le signe de $d(x) = \\frac{3}{x + 1}$ est celui de $x + 1$ :",
+                "• Sur $]-\\infty ; -1[$, $d(x) < 0$, donc $(\\mathcal{C}_f)$ est en dessous de $(D)$.",
+                "• Sur $]-1 ; +\\infty[$, $d(x) > 0$, donc $(\\mathcal{C}_f)$ est au-dessus de $(D)$."
+              ],
+              "conclusion": "Asymptote oblique $y = x - 2$ ; $(\\mathcal{C}_f)$ dessous sur $]-\\infty ; -1[$ et dessus sur $]-1 ; +\\infty[$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\forall k \\in [f(a), f(b)], \\exists c \\in [a, b], f(c) = k",
-        "f \\text{ continue et strictement monotone sur } [a, b] \\implies \\text{Bijection de } [a, b] \\text{ vers } [f(a), f(b)]"
       ]
     },
     {
-      "titre": "3. Theoreme de la bijection et fonction reciproque",
-      "explication_complete": [
-        "Soit $f$ une fonction continue et strictement monotone sur un intervalle $I$. D'apres le theoreme de la bijection, $f$ realise une bijection de l'intervalle $I$ vers l'intervalle $J = f(I)$.",
-        "Il existe alors une unique fonction, appelee fonction reciproque de $f$ et notee $f^{-1}$, definie de $J$ vers $I$, telle que pour tout $x \\in I$ et pour tout $y \\in J$ : $f(x) = y \\iff x = f^{-1}(y)$.",
-        "Les courbes representatives de $f$ et de $f^{-1}$ dans un repere orthonorme sont symetriques par rapport a la premiere bissectrice d'equation $y = x$."
+      "titre": "3. Continuité et prolongement par continuité",
+      "introduction": [
+        "Intuitivement, une fonction est continue sur un intervalle si l’on peut tracer sa courbe sans lever le crayon. En Analyse, la continuité est une hypothèse clé des grands théorèmes d’existence comme le TVI."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Proprietes de la fonction reciproque",
-          "contenu": "Si $f$ est continue et strictement monotone sur $I$, alors sa reciproque $f^{-1}$ est aussi continue et possede le meme sens de variation que $f$ sur $J = f(I)$."
+          "numero": "3.1",
+          "titre": "Continuité en un point, à gauche, à droite et sur un intervalle",
+          "contenu": [
+            "Soit $f$ une fonction définie sur un intervalle contenant $x_0$. On dit que $f$ est continue en $x_0$ si et seulement si $\\lim_{x \\to x_0} f(x) = f(x_0)$.",
+            "Pour les fonctions définies par morceaux (avec un raccord en $x_0$), $f$ est continue en $x_0$ si et seulement si les limites à gauche et à droite existent, sont finies et toutes deux égales à $f(x_0)$."
+          ],
+          "formules": [
+            "f \\text{ continue en } x_0 \\iff \\lim_{x \\to x_0^-} f(x) = \\lim_{x \\to x_0^+} f(x) = f(x_0)"
+          ],
+          "demonstration": {
+            "titre": "Propriété fondamentale : dérivabilité entraîne continuité",
+            "etapes": [
+              "Si $f$ est dérivable en $x_0$, alors pour tout $x \\neq x_0$, on peut écrire $f(x) = f(x_0) + (x - x_0) \\cdot \\frac{f(x) - f(x_0)}{x - x_0}$.",
+              "Lorsque $x \\to x_0$, $(x - x_0) \\to 0$ et $\\frac{f(x) - f(x_0)}{x - x_0} \\to f'(x_0)$ (nombre fini).",
+              "Par produit et somme des limites, $\\lim_{x \\to x_0} f(x) = f(x_0) + 0 \\times f'(x_0) = f(x_0)$."
+            ],
+            "conclusion": "Toute fonction dérivable en $x_0$ est continue en $x_0$. Attention : la réciproque est FAUSSE (ex. $x \\mapsto |x|$ est continue en $0$ mais non dérivable en $0$)."
+          },
+          "attention": "Ne jamais affirmer que la continuité en $x_0$ implique la dérivabilité en $x_0$ : la fonction valeur absolue $|x|$ et la fonction $\\sqrt{x}$ en $0$ sont des contre-exemples classiques."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Determination d'une fonction reciproque",
-          "contenu": "Soit $f(x) = x^2$ sur $I = [0, +\\infty[$. $f$ est continue et strictement croissante sur $I$, son image est $J = [0, +\\infty[$. Pour $y \\in [0, +\\infty[$, resolvons $f(x) = y \\iff x^2 = y \\iff x = \\sqrt{y}$.",
-          "conclusion": "La fonction reciproque est $f^{-1}(y) = \\sqrt{y}$, soit $f^{-1}(x) = \\sqrt{x}$ pour $x \\in [0, +\\infty[$."
+          "numero": "3.2",
+          "titre": "Prolongement par continuité en un point $x_0$",
+          "contenu": [
+            "Si une fonction $f$ n’est pas définie en $x_0$ mais admet en $x_0$ une limite finie $\\ell \\in \\mathbb{R}$, on peut « boucher le trou » en définissant une nouvelle fonction $g$ qui coïncide avec $f$ sur $D_f$ et qui vaut $g(x_0) = \\ell$.",
+            "Cette nouvelle fonction $g$ est continue en $x_0$ et s’appelle le prolongement par continuité de $f$ en $x_0$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Prolongement par continuité de $f(x) = \\frac{x^2 - 4}{x - 2}$ en $x_0 = 2$",
+              "enonce": "Montrer que $f$ admet un prolongement par continuité en $2$ et le préciser.",
+              "etapes": [
+                "$D_f = \\mathbb{R} \\setminus \\{2\\}$. Pour tout $x \\neq 2$, $f(x) = \\frac{(x - 2)(x + 2)}{x - 2} = x + 2$.",
+                "Donc $\\lim_{x \\to 2} f(x) = 2 + 2 = 4$ (limite finie).",
+                "On pose $g(x) = f(x)$ pour $x \\neq 2$ et $g(2) = 4$."
+              ],
+              "conclusion": "$g$ est le prolongement par continuité de $f$ en $2$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "f(f^{-1}(x)) = x \\quad \\text{pour tout } x \\in J",
-        "f^{-1}(f(x)) = x \\quad \\text{pour tout } x \\in I"
       ]
     },
     {
-      "titre": "4. Derivabilite de la fonction reciproque",
-      "explication_complete": [
-        "Soit $f$ une fonction continue et strictement monotone sur un intervalle $I$. Si $f$ est derivable en un point $x_0 \\in I$ et si $f'(x_0) \\neq 0$, alors la fonction reciproque $f^{-1}$ est derivable en $y_0 = f(x_0)$.",
-        "La derivee de la fonction reciproque s'exprime par la relation fondamentale : $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{f'(f^{-1}(y_0))}$.",
-        "Cette propriete permet de calculer les derivees de fonctions usuelles telles que la fonction racine carree ou les fonctions trigonometriques reciproques (arcsin, arccos, arctan)."
+      "titre": "4. Théorème des valeurs intermédiaires (TVI) et bijection réciproque",
+      "introduction": [
+        "Dans de nombreux problèmes du Baccalauréat, on rencontre des équations impossibles à résoudre algébriquement (comme $x^3 + x - 3 = 0$ ou $e^x + x = 2$). Le TVI et le théorème de la bijection permettent de prouver l’existence et l’unicité de la solution $\\alpha$, de l’encadrer par dichotomie ou balayage, et d’étudier la fonction réciproque $f^{-1}$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formule de derivation de la reciproque",
-          "contenu": "Si $f$ est derivable sur $I$ et $f' \\neq 0$ sur $I$, alors $f^{-1}$ est derivable sur $J = f(I)$ et pour tout $x \\in J$ : $(f^{-1})'(x) = \\frac{1}{f'(f^{-1}(x))}$."
+          "numero": "4.1",
+          "titre": "Théorème des valeurs intermédiaires (TVI) et corollaire d’unicité",
+          "contenu": [
+            "Théorème (TVI) : Si $f$ est continue sur un intervalle $[a ; b]$, alors pour tout réel $k$ compris entre $f(a)$ et $f(b)$, l’équation $f(x) = k$ admet au moins une solution dans $[a ; b]$.",
+            "Corollaire (existence et unicité) : Si de plus $f$ est strictement monotone (strictement croissante ou strictement décroissante) sur $[a ; b]$, alors pour tout $k$ compris entre $f(a)$ et $f(b)$, l’équation $f(x) = k$ admet une UNIQUE solution $\\alpha \\in [a ; b]$. Ce résultat s’étend à un intervalle ouvert ou semi-ouvert en utilisant les limites aux bornes."
+          ],
+          "formules": [
+            "f \\text{ continue et strictement monotone sur } [a;b] \\text{ et } f(a) \\cdot f(b) < 0 \\implies \\exists!\\, \\alpha \\in ]a;b[,\\; f(\\alpha) = 0"
+          ],
+          "methode": {
+            "titre": "Rédaction parfaite au BAC (les 3 conditions obligatoires)",
+            "etapes": [
+              "1. Citer la continuité : « $f$ est continue sur $I$ » (souvent car dérivable sur $I$).",
+              "2. Citer la stricte monotonie : « $f$ est strictement croissante (ou décroissante) sur $I$ ».",
+              "3. Vérifier l’appartenance de $k$ à l’intervalle image : « $f(a) \\cdot f(b) < 0$ » (ou « $k \\in f(I)$ »).",
+              "4. Conclure : « D’après le corollaire du TVI, l’équation $f(x) = k$ admet une unique solution $\\alpha \\in ]a ; b[$. »"
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple type BAC : Unicité et encadrement de $\\alpha$ pour $f(x) = x^3 + x - 3$",
+              "enonce": "Montrer que l’équation $x^3 + x - 3 = 0$ admet une unique solution $\\alpha$ dans $\\mathbb{R}$, puis vérifier que $1,2 < \\alpha < 1,3$.",
+              "etapes": [
+                "$f$ est une fonction polynôme, donc continue et dérivable sur $\\mathbb{R}$, avec $f'(x) = 3x^2 + 1 > 0$ pour tout $x \\in \\mathbb{R}$.",
+                "$f$ est donc strictement croissante sur $\\mathbb{R}$ ; comme $\\lim_{-\\infty} f = -\\infty$ et $\\lim_{+\\infty} f = +\\infty$, on a $f(\\mathbb{R}) = ]-\\infty ; +\\infty[$, qui contient $0$.",
+                "D’après le théorème de la bijection (corollaire du TVI), l’équation $f(x) = 0$ admet une unique solution $\\alpha \\in \\mathbb{R}$.",
+                "Calcul aux bornes : $f(1,2) = 1,728 + 1,2 - 3 = -0,072 < 0$ et $f(1,3) = 2,197 + 1,3 - 3 = +0,497 > 0$. Comme $f(1,2) \\cdot f(1,3) < 0$, on a bien $1,2 < \\alpha < 1,3$."
+              ],
+              "conclusion": "Solution unique $\\alpha \\in ]1,2 ; 1,3[$."
+            }
+          ],
+          "attention": "Oublier d’écrire le mot « continue » ou le mot « strictement » (monotone) coûte systématiquement des points au barème du Baccalauréat."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Points a tangentes horizontales",
-          "contenu": "Si la derivee $f'(x_0)$ s'annule en un point, la fonction reciproque n'est pas derivable en $f(x_0)$ et sa courbe representative y admet une tangente verticale."
+          "numero": "4.2",
+          "titre": "Théorème de la bijection et propriétés de la bijection réciproque $f^{-1}$",
+          "contenu": [
+            "Si $f$ est continue et strictement monotone sur un intervalle $I$, alors $f$ réalise une bijection de $I$ sur l’intervalle image $J = f(I)$. Elle admet donc une bijection réciproque $f^{-1} : J \\to I$ définie par : $y = f(x) \\iff x = f^{-1}(y)$.",
+            "La bijection réciproque $f^{-1}$ possède trois propriétés majeures très demandées au BAC : elle est continue sur $J$, elle a exactement le même sens de variation que $f$, et dans un repère orthonormé, sa courbe $(\\mathcal{C}_{f^{-1}})$ est la symétrique de $(\\mathcal{C}_f)$ par rapport à la première bissectrice $(\\Delta) : y = x$."
+          ],
+          "formules": [
+            "\\forall x \\in I,\\; f^{-1}(f(x)) = x \\qquad \\text{et} \\qquad \\forall y \\in J,\\; f(f^{-1}(y)) = y",
+            "\\text{Si } f'(x_0) \\neq 0 \\text{ avec } y_0 = f(x_0) : \\quad (f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{f'(f^{-1}(y_0))}"
+          ],
+          "demonstration": {
+            "titre": "Justification de la formule de dérivation de $f^{-1}$",
+            "etapes": [
+              "Pour tout $y \\in J$, on a l’identité $f(f^{-1}(y)) = y$.",
+              "En dérivant les deux membres par rapport à $y$ (dérivée d’une fonction composée), on obtient $(f^{-1})'(y) \\times f'(f^{-1}(y)) = 1$.",
+              "Lorsque $f'(x_0) \\neq 0$ (avec $x_0 = f^{-1}(y_0)$), on divise par $f'(x_0)$ pour obtenir $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$."
+            ],
+            "conclusion": "La dérivée de $f^{-1}$ en $y_0$ est l’inverse de la dérivée de $f$ en $x_0 = f^{-1}(y_0)$."
+          },
+          "attention": "La symétrie des courbes $(\\mathcal{C}_f)$ et $(\\mathcal{C}_{f^{-1}})$ par rapport à la droite $y = x$ n’est valable que dans un repère ORTHONORMÉ. De plus, si $f'(x_0) = 0$, alors $f^{-1}$ n’est pas dérivable en $y_0 = f(x_0)$ (tangente verticale)."
+        },
+        {
+          "numero": "4.3",
+          "titre": "Déterminer l’intervalle image $J = f(I)$ selon la monotonie",
+          "contenu": [
+            "Pour préciser correctement l’ensemble de définition $J = f(I)$ de $f^{-1}$, il faut tenir compte du sens de variation de $f$ sur $I$ et de la nature ouverte ou fermée des bornes.",
+            "Si $f$ est strictement croissante, l’ordre des bornes est conservé ; si $f$ est strictement décroissante, l’ordre des bornes est inversé !"
+          ],
+          "tableau": {
+            "headers": ["Intervalle $I$", "Si $f$ strictement croissante", "Si $f$ strictement décroissante"],
+            "rows": [
+              ["$[a ; b]$", "$[f(a) ; f(b)]$", "$[f(b) ; f(a)]$"],
+              ["$[a ; b[$", "$\\left[f(a) ; \\lim_{b^-} f\\right[$", "$\\left]\\lim_{b^-} f ; f(a)\\right]$"],
+              ["$]a ; +\\infty[$", "$\\left]\\lim_{a^+} f ; \\lim_{+\\infty} f\\right[$", "$\\left]\\lim_{+\\infty} f ; \\lim_{a^+} f\\right[$"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "(f^{-1})'(x) = \\frac{1}{f'(f^{-1}(x))}",
-        "(\\arcsin)'(x) = \\frac{1}{\\sqrt{1 - x^2}}, \\quad (\\arctan)'(x) = \\frac{1}{1 + x^2}"
       ]
     }
   ],
@@ -127,164 +322,176 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul de limites et asymptote oblique a Dakar",
-      "enonce": "Dans une etude economique simulee a Dakar, le cout total de production d'une entreprise est modelise par la fonction $C(x) = \\frac{3x^2 + 5x + 10}{x + 1}$ en millions de FCFA, ou $x$ represente la quantite produite en milliers d'unites. Etudier les branches infinies de la courbe de $C$ en $+\\infty$.",
+      "titre": "Calcul de limites et levée de formes indéterminées",
+      "enonce": "Calculer les limites suivantes :\n1) $\\lim_{x \\to +\\infty} (\\sqrt{4x^2 + 3x} - 2x)$\n2) $\\lim_{x \\to -\\infty} (\\sqrt{4x^2 + 3x} + 2x)$\n3) $\\lim_{x \\to 1} \\frac{\\sqrt{x + 3} - 2}{x - 1}$",
       "corrige_etapes": [
-        "Etape 1 : Calculer la limite de $C(x)$ en $+\\infty$. On trouve $\\lim_{x \\to +\\infty} C(x) = +\\infty$.",
-        "Etape 2 : Calculer le rapport $\\frac{C(x)}{x} = \\frac{3x^2 + 5x + 10}{x^2 + x}$. Sa limite en $+\\infty$ est $3$. On pose $a = 3$.",
-        "Etape 3 : Calculer la difference $C(x) - 3x = \\frac{3x^2 + 5x + 10 - 3x(x + 1)}{x + 1} = \\frac{2x + 10}{x + 1}$. Sa limite en $+\\infty$ est $2$. On pose $b = 2$.",
-        "Etape 4 : Conclure que la droite d'equation $y = 3x + 2$ est asymptote oblique a la courbe representative de $C$ en $+\\infty$."
+        "1) FI $+\\infty - \\infty$. Par expression conjuguée : $\\frac{(4x^2 + 3x) - 4x^2}{\\sqrt{4x^2 + 3x} + 2x} = \\frac{3x}{x\\sqrt{4 + \\frac{3}{x}} + 2x} = \\frac{3}{\\sqrt{4 + \\frac{3}{x}} + 2} \\xrightarrow[x \\to +\\infty]{} \\frac{3}{2 + 2} = \\frac{3}{4}$.",
+        "2) En $-\\infty$, $\\sqrt{4x^2 + 3x} \\to +\\infty$ et $2x \\to -\\infty$ (FI). Par conjugué : $\\frac{3x}{\\sqrt{4x^2 + 3x} - 2x}$. Comme $x < 0$, $\\sqrt{4x^2 + 3x} = -x\\sqrt{4 + \\frac{3}{x}}$, donc le dénominateur vaut $-x(\\sqrt{4 + \\frac{3}{x}} + 2)$. En simplifiant par $x$ : $\\frac{3}{-(\\sqrt{4 + \\frac{3}{x}} + 2)} \\xrightarrow[x \\to -\\infty]{} -\\frac{3}{4}$.",
+        "3) FI $\\frac{0}{0}$. Soit $g(x) = \\sqrt{x + 3}$ : $g(1) = 2$ et $g'(x) = \\frac{1}{2\\sqrt{x + 3}}$, donc la limite vaut $g'(1) = \\frac{1}{4}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Application du TVI a Saint-Louis",
-      "enonce": "Soit la fonction $f$ definie sur $\\mathbb{R}$ par $f(x) = x^3 + 3x - 5$. Montrer que l'equation $f(x) = 0$ admet une unique solution $\\alpha$ dans l'intervalle $[1, 2]$ et donner un encadrement d'amplitude $0,5$ de $\\alpha$.",
+      "titre": "Continuité d’une fonction définie par morceaux",
+      "enonce": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par : $f(x) = \\frac{x^2 - 1}{x - 1}$ si $x < 1$, et $f(x) = ax + 3$ si $x \\ge 1$, où $a \\in \\mathbb{R}$.\nDéterminer la valeur du réel $a$ pour que $f$ soit continue en $x_0 = 1$.",
       "corrige_etapes": [
-        "Etape 1 : Verifier la continuite et la derivee. $f$ est une fonction polynome, donc continue et derivable sur $\\mathbb{R}$, en particulier sur $[1, 2]$.",
-        "Etape 2 : Calculer la derivee $f'(x) = 3x^2 + 3$. Pour tout $x \\in [1, 2]$, $f'(x) > 0$, donc $f$ est strictement croissante sur $[1, 2]$.",
-        "Etape 3 : Calculer les images des bornes : $f(1) = 1^3 + 3(1) - 5 = -1$ et $f(2) = 2^3 + 3(2) - 5 = 9$.",
-        "Etape 4 : On constate que $f(1) \\times f(2) = -9 < 0$. D'apres le TVI, il existe un unique $\\alpha \\in [1, 2]$ tel que $f(\\alpha) = 0$.",
-        "Etape 5 : Testons le milieu $1,5$ : $f(1,5) = (1,5)^3 + 3(1,5) - 5 = 3,375 + 4,5 - 5 = 2,875 > 0$. L'unique solution appartient donc a l'intervalle $[1; 1,5]$."
+        "1) Limite à gauche en $1$ : pour $x < 1$, $f(x) = \\frac{(x - 1)(x + 1)}{x - 1} = x + 1$, donc $\\lim_{x \\to 1^-} f(x) = 2$.",
+        "2) Limite à droite et image en $1$ : $f(1) = a(1) + 3 = a + 3 = \\lim_{x \\to 1^+} f(x)$.",
+        "3) $f$ est continue en $1 \\iff a + 3 = 2 \\iff a = -1$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Bijection reciproque et proprietes a Thies",
-      "enonce": "Soit $f$ la fonction definie sur $I = [0, +\\infty[$ par $f(x) = \\frac{x}{x + 1}$. 1) Montrer que $f$ realise une bijection de $I$ vers un intervalle $J$ a preciser. 2) Expliciter l'expression de la fonction reciproque $f^{-1}(x)$ pour tout $x \\in J$.",
+      "titre": "Asymptote oblique, position relative et centre de symétrie",
+      "enonce": "On considère $f(x) = \\frac{2x^2 - 3x + 5}{x - 1}$ sur $\\mathbb{R} \\setminus \\{1\\}$.\n1) Déterminer les réels $a, b, c$ tels que $f(x) = ax + b + \\frac{c}{x - 1}$.\n2) En déduire les asymptotes à $(\\mathcal{C}_f)$ et la position relative de $(\\mathcal{C}_f)$ par rapport à son asymptote oblique.",
       "corrige_etapes": [
-        "Etape 1 : Etude de la variation de $f$. $f$ est derivable sur $[0, +\\infty[$ et $f'(x) = \\frac{1(x + 1) - x(1)}{(x + 1)^2} = \\frac{1}{(x + 1)^2} > 0$. $f$ est strictement croissante.",
-        "Etape 2 : Calcul de l'intervalle image $J$. $f(0) = 0$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Par continuite, $J = [0, 1[$.",
-        "Etape 3 : Resolution de l'equation $f(x) = y$ pour $y \\in [0, 1[$. $\\frac{x}{x + 1} = y \\iff x = y(x + 1) \\iff x(1 - y) = y \\iff x = \\frac{y}{1 - y}$.",
-        "Etape 4 : Conclure que $f^{-1}(x) = \\frac{x}{1 - x}$ pour tout $x \\in [0, 1[$."
+        "1) $ax + b + \\frac{c}{x - 1} = \\frac{ax^2 + (b - a)x + (c - b)}{x - 1}$. Par identification : $a = 2$, $b - 2 = -3 \\implies b = -1$, $c - (-1) = 5 \\implies c = 4$. Donc $f(x) = 2x - 1 + \\frac{4}{x - 1}$.",
+        "2) $\\lim_{x \\to 1^\\pm} f(x) = \\pm\\infty$ : asymptote verticale $x = 1$. De plus $\\lim_{x \\to \\pm\\infty} [f(x) - (2x - 1)] = \\lim \\frac{4}{x - 1} = 0$ : asymptote oblique $(D) : y = 2x - 1$.",
+        "3) $f(x) - (2x - 1) = \\frac{4}{x - 1}$ est négatif sur $]-\\infty ; 1[$ (courbe en dessous de $(D)$) et positif sur $]1 ; +\\infty[$ (courbe au-dessus de $(D)$)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe représentative de f(x) = 2x - 1 + 4/(x-1) avec son asymptote verticale x = 1 et son asymptote oblique y = 2x - 1."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Théorème des valeurs intermédiaires et encadrement par balayage",
+      "enonce": "Soit $g(x) = x^3 - 3x - 3$ sur $\\mathbb{R}$.\n1) Étudier les variations de $g$ et dresser son tableau de variations complet.\n2) Montrer que l’équation $g(x) = 0$ admet une unique solution réelle $\\alpha$ et que $2,1 < \\alpha < 2,2$.\n3) En déduire le signe de $g(x)$ sur $\\mathbb{R}$.",
+      "corrige_etapes": [
+        "1) $g'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$. $g$ croît sur $]-\\infty ; -1]$ (max $g(-1) = -1$), décroît sur $[-1 ; 1]$ (min $g(1) = -5$), puis croît sur $[1 ; +\\infty[$ ($\\lim_{+\\infty} g = +\\infty$).",
+        "2) Sur $]-\\infty ; 1]$, $g(x) \\le -1 < 0$, donc aucune solution. Sur $[1 ; +\\infty[$, $g$ est continue, strictement croissante et $g([1 ; +\\infty[) = [-5 ; +\\infty[$ qui contient $0$ : solution unique $\\alpha \\in ]1 ; +\\infty[$.",
+        "3) $g(2,1) = 9,261 - 6,3 - 3 = -0,039 < 0$ et $g(2,2) = 10,648 - 6,6 - 3 = +1,048 > 0$, d’où $2,1 < \\alpha < 2,2$.",
+        "4) Signe : $g(x) < 0$ sur $]-\\infty ; \\alpha[$, $g(\\alpha) = 0$, et $g(x) > 0$ sur $]\\alpha ; +\\infty[$."
       ],
       "necessite_schema": false
     },
     {
-      "numero": 4,
+      "numero": 5,
       "type": "Sujet_Examen",
-      "titre": "Synthese baccalaureat : Etude complete et derivee de reciproque",
-      "enonce": "Soit la fonction $g$ definie sur $]0, +\\infty[$ par $g(x) = x - 1 + \\ln x$. 1) Etudier les variations de $g$ et calculer ses limites aux bornes. 2) Montrer que l'equation $g(x) = 0$ admet une solution unique $\\beta$ dans $]0, +\\infty[$. 3) Justifier que $g$ realise une bijection de $]0, +\\infty[$ vers $\\mathbb{R}$ et calculer la derivee de sa fonction reciproque en $0$.",
+      "titre": "Bijection réciproque et dérivée en un point (type BAC S2)",
+      "enonce": "Soit $f$ la fonction définie sur $I = [1 ; +\\infty[$ par $f(x) = x^2 - 2x + 3$.\n1) Montrer que $f$ réalise une bijection de $I$ sur un intervalle $J$ à préciser.\n2) Calculer $f(2)$ puis montrer que $f^{-1}$ est dérivable en $3$ et calculer $(f^{-1})'(3)$.\n3) Déterminer l’expression explicite de $f^{-1}(y)$ pour tout $y \\in J$.",
       "corrige_etapes": [
-        "Etape 1 : Limites aux bornes de $]0, +\\infty[$. $\\lim_{x \\to 0^+} g(x) = 0 - 1 - \\infty = -\\infty$. $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
-        "Etape 2 : Derivation et variations. $g'(x) = 1 + \\frac{1}{x}$. Pour $x > 0$, $g'(x) > 0$. $g$ est strictement croissante sur $]0, +\\infty[$.",
-        "Etape 3 : Application du TVI. $g$ est continue et strictement croissante, changeant de signe de $-\\infty$ a $+\\infty$, donc l'equation $g(x) = 0$ admet une unique solution $\\beta$.",
-        "Etape 4 : Comme $g$ est continue et strictement croissante de $]0, +\\infty[$ sur $\\mathbb{R}$, elle realise une bijection vers $\\mathbb{R}$.",
-        "Etape 5 : Calculons $g(1) = 1 - 1 + \\ln(1) = 0$, donc $\\beta = 1$. La derivee de $g^{-1}$ en $0$ est $(g^{-1})'(0) = \\frac{1}{g'(g^{-1}(0))} = \\frac{1}{g'(1)} = \\frac{1}{1 + \\frac{1}{1}} = \\frac{1}{2}."
+        "1) $f$ est continue et dérivable sur $I = [1 ; +\\infty[$ avec $f'(x) = 2x - 2 > 0$ sur $]1 ; +\\infty[$. Donc $f$ est strictement croissante sur $I$, avec $f(1) = 2$ et $\\lim_{+\\infty} f = +\\infty$. Ainsi $f$ réalise une bijection de $I = [1 ; +\\infty[$ sur $J = [2 ; +\\infty[$.",
+        "2) $f(2) = 4 - 4 + 3 = 3$, donc $f^{-1}(3) = 2$. De plus $f'(2) = 2(2) - 2 = 2 \\neq 0$, donc $f^{-1}$ est dérivable en $3$ et $(f^{-1})'(3) = \\frac{1}{f'(2)} = \\frac{1}{2}$.",
+        "3) Pour $y \\in [2 ; +\\infty[$ et $x \\in [1 ; +\\infty[$ : $y = x^2 - 2x + 3 = (x - 1)^2 + 2 \\iff (x - 1)^2 = y - 2$. Comme $x - 1 \\ge 0$, $x - 1 = \\sqrt{y - 2}$, soit $f^{-1}(y) = 1 + \\sqrt{y - 2}$."
       ],
       "necessite_schema": true,
-      "description_schema": "Courbe representative de la fonction g et de sa reciproque dans un repere orthonorme, illustrant la symetrie par rapport a la droite d'equation y = x."
+      "description_schema": "Courbes symétriques de f(x) = x^2 - 2x + 3 sur [1; +inf[ et de sa réciproque f^(-1)(x) = 1 + sqrt(x - 2) par rapport à la première bissectrice y = x."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème complet de synthèse (type BAC S1/S2 — Dakar)",
+      "enonce": "Une entreprise de Rufisque modélise son coût moyen unitaire (en milliers de FCFA) pour $x$ centaines d’articles produits ($x \\in ]0 ; +\\infty[$) par $C_M(x) = x + 1 + \\frac{4}{x}$.\n1) Calculer les limites de $C_M(x)$ en $0^+$ et en $+\\infty$ et interpréter les asymptotes.\n2) Étudier les variations de $C_M$ et déterminer la production optimale minimisant le coût moyen.\n3) Montrer que sur $[2 ; +\\infty[$, $C_M$ réalise une bijection sur $[5 ; +\\infty[$ et calculer le niveau de production correspondant à un coût moyen de $6\\,000\\text{ FCFA}$ ($C_M(x) = 6$).",
+      "corrige_etapes": [
+        "1) $\\lim_{x \\to 0^+} C_M(x) = +\\infty$ (asymptote verticale $x = 0$) et $\\lim_{x \\to +\\infty} C_M(x) = +\\infty$. Comme $C_M(x) - (x + 1) = \\frac{4}{x} \\to 0$, la droite $y = x + 1$ est asymptote oblique en $+\\infty$.",
+        "2) $C_M'(x) = 1 - \\frac{4}{x^2} = \\frac{(x - 2)(x + 2)}{x^2}$. Sur $]0 ; 2[$, $C_M' < 0$ ; sur $]2 ; +\\infty[$, $C_M' > 0$. Minimum atteint en $x = 2$ (soit $200$ articles) pour un coût moyen minimal $C_M(2) = 5$ (soit $5\\,000\\text{ FCFA}$).",
+        "3) Sur $[2 ; +\\infty[$, $C_M$ est continue et strictement croissante de $C_M(2) = 5$ vers $+\\infty$, donc bijective sur $[5 ; +\\infty[$. Résolvons $x + 1 + \\frac{4}{x} = 6 \\iff x^2 - 5x + 4 = 0 \\iff (x - 1)(x - 4) = 0$. Comme $x \\ge 2$, la solution unique est $x = 4$ (soit $400$ articles)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la condition suffisante pour qu'une fonction admette une asymptote horizontale d'equation y = L en plus l'infini ?",
-      "options": [
-        "La limite de f(x) en plus l'infini est egale a L.",
-        "La derivee f'(x) tend vers L en plus l'infini.",
-        "La limite de f(x)/x est egale a L.",
-        "La fonction est bornee sur l'intervalle."
-      ],
-      "correctIndex": 0,
-      "explanation": "Par definition, si la limite de f(x) quand x tend vers plus l'infini est un nombre reel L, la droite y = L est asymptote horizontale."
+      "question": "Parmi ces quatre expressions, laquelle n’est PAS une forme indéterminée ?",
+      "options": ["$\\frac{0}{0}$", "$\\frac{\\infty}{\\infty}$", "$\\frac{1}{0^+}$", "$0 \\times \\infty$"],
+      "correctIndex": 2,
+      "explanation": "$\\frac{1}{0^+}$ donne directement $+\\infty$ ; ce n’est pas une forme indéterminée."
     },
     {
-      "question": "Que stipule le Theoreme des Valeurs Intermediaires (TVI) pour une fonction continue sur [a, b] ?",
-      "options": [
-        "La fonction est derivable sur tout l'intervalle.",
-        "Tout nombre k compris entre f(a) et f(b) possede au moins un antecedent c dans [a, b].",
-        "La fonction est necessairement croissante.",
-        "L'equation f(x) = 0 a toujours une solution unique."
-      ],
+      "question": "Que vaut $\\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2 + 1}}{x}$ ?",
+      "options": ["$1$", "$-1$", "$0$", "$+\\infty$"],
       "correctIndex": 1,
-      "explanation": "Le TVI garantit que l'image d'un intervalle par une fonction continue est un intervalle, donc toute valeur intermediaire est atteinte."
+      "explanation": "En $-\\infty$, $x < 0$ donc $\\sqrt{x^2 + 1} = |x|\\sqrt{1 + \\frac{1}{x^2}} = -x\\sqrt{1 + \\frac{1}{x^2}}$, d’où un quotient qui tend vers $-1$."
     },
     {
-      "question": "Soit f une fonction continue et strictement croissante sur [a, b]. Quel est son intervalle image J ?",
-      "options": [
-        "[f(b), f(a)]",
-        "]f(a), f(b)[",
-        "[f(a), f(b)]",
-        "\\mathbb{R}"
-      ],
+      "question": "Si $\\lim_{x \\to +\\infty} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} \\frac{f(x)}{x} = 0$, la courbe $(\\mathcal{C}_f)$ admet en $+\\infty$ :",
+      "options": ["Une asymptote horizontale", "Une asymptote oblique", "Une branche parabolique de direction $(Ox)$", "Une branche parabolique de direction $(Oy)$"],
       "correctIndex": 2,
-      "explanation": "Si f est continue et strictement croissante sur [a, b], l'intervalle image est exactement [f(a), f(b)]."
+      "explanation": "Lorsque $f(x) \\to \\pm\\infty$ et $\\frac{f(x)}{x} \\to 0$, la courbe croît moins vite que toute droite oblique : branche parabolique de direction $(Ox)$."
     },
     {
-      "question": "Quelle est la relation entre les courbes representatives d'une fonction bijective f et de sa reciproque f^(-1) dans un repere orthonorme ?",
-      "options": [
-        "Elles sont confondues.",
-        "Elles sont symetriques par rapport a l'axe des abscisses.",
-        "Elles sont symetriques par rapport a l'axe des ordonnees.",
-        "Elles sont symetriques par rapport a la droite d'equation y = x."
-      ],
+      "question": "Que vaut $\\lim_{x \\to 0} \\frac{\\sin(3x)}{x}$ ?",
+      "options": ["$0$", "$1$", "$3$", "$\\frac{1}{3}$"],
+      "correctIndex": 2,
+      "explanation": "$\\frac{\\sin(3x)}{x} = 3 \\cdot \\frac{\\sin(3x)}{3x} \\xrightarrow[x \\to 0]{} 3 \\times 1 = 3$."
+    },
+    {
+      "question": "Si $\\lim_{x \\to 2^-} f(x) = 3$ et $\\lim_{x \\to 2^+} f(x) = 5$, alors en $x_0 = 2$ la fonction $f$ est :",
+      "options": ["Continue", "Dérivable", "Discontinue", "Prolongeable par continuité"],
+      "correctIndex": 2,
+      "explanation": "Les limites à gauche et à droite sont différentes ($3 \\neq 5$), donc $f$ n’a pas de limite en $2$ et n’est pas continue en $2$."
+    },
+    {
+      "question": "Quelle affirmation est toujours VRAIE ?",
+      "options": ["Continue $\\implies$ dérivable", "Dérivable $\\implies$ continue", "Monotone $\\implies$ continue", "Bornée $\\implies$ admet une limite"],
+      "correctIndex": 1,
+      "explanation": "Toute fonction dérivable en un point est continue en ce point, mais la réciproque est fausse."
+    },
+    {
+      "question": "Quelles hypothèses suffisent pour garantir l’UNICITÉ de la solution de $f(x) = 0$ dans $]a ; b[$ ?",
+      "options": ["$f(a)f(b) < 0$ seulement", "$f$ continue et $f(a)f(b) < 0$", "$f$ continue, strictement monotone sur $[a ; b]$ et $f(a)f(b) < 0$", "$f$ positive sur $[a ; b]$"],
+      "correctIndex": 2,
+      "explanation": "La continuité et le changement de signe assurent l’existence ; la stricte monotonie garantit l’unicité."
+    },
+    {
+      "question": "Si $f$ est continue et strictement décroissante sur $[1 ; 4]$ avec $f(1) = 7$ et $f(4) = -2$, quel est l’intervalle image $J = f([1 ; 4])$ ?",
+      "options": ["$[1 ; 4]$", "$[7 ; -2]$", "$[-2 ; 7]$", "$]-\\infty ; 7]$"],
+      "correctIndex": 2,
+      "explanation": "Une fonction strictement décroissante inverse l’ordre des bornes : $J = [f(4) ; f(1)] = [-2 ; 7]$."
+    },
+    {
+      "question": "Dans un repère orthonormé, $(\\mathcal{C}_{f^{-1}})$ s’obtient à partir de $(\\mathcal{C}_f)$ par symétrie par rapport à :",
+      "options": ["L’axe des abscisses $(Ox)$", "L’axe des ordonnées $(Oy)$", "L’origine $O$", "La droite d’équation $y = x$"],
       "correctIndex": 3,
-      "explanation": "Les points (x, y) de la courbe de f deviennent (y, x) pour f^(-1), ce qui correspond a une symetrie axiale par rapport a la premiere bissectrice y = x."
+      "explanation": "Échanger $x$ et $y$ ($y = f(x) \\iff x = f^{-1}(y)$) correspond à la symétrie orthogonale par rapport à la première bissectrice $y = x$."
     },
     {
-      "question": "Si f est derivable en x_0 et f'(x_0) = 0, que peut-on dire de la derivee de la fonction reciproque en f(x_0) ?",
-      "options": [
-        "La reciproque n'est pas derivable en ce point.",
-        "La derivee de la reciproque vaut zero.",
-        "La derivee de la reciproque vaut 1.",
-        "La reciproque est une constante."
-      ],
-      "correctIndex": 0,
-      "explanation": "La formule de la derivee de la reciproque fait intervenir l'inverse de la derivee de f, donc si f'(x_0) = 0, la reciproque n'est pas derivable."
+      "question": "Si $f(3) = 5$ et $f'(3) = 4$, que vaut $(f^{-1})'(5)$ ?",
+      "options": ["$4$", "$\\frac{1}{4}$", "$\\frac{1}{5}$", "$\\frac{1}{3}$"],
+      "correctIndex": 1,
+      "explanation": "$(f^{-1})'(5) = \\frac{1}{f'(f^{-1}(5))} = \\frac{1}{f'(3)} = \\frac{1}{4}$."
     },
     {
-      "question": "Quelle est la valeur de la limite de \\ln(x)/x quand x tend vers +\\infty ?",
-      "options": [
-        "+\\infty",
-        "1",
-        "0",
-        "-\\infty"
-      ],
-      "correctIndex": 2,
-      "explanation": "Par croissance comparee usuelle, les puissances l'emportent sur le logarithme en l'infini, donc la limite est nulle."
+      "question": "Que vaut $\\lim_{x \\to +\\infty} \\frac{x + \\cos x}{x}$ ?",
+      "options": ["$0$", "$1$", "$+\\infty$", "N’existe pas"],
+      "correctIndex": 1,
+      "explanation": "$\\frac{x + \\cos x}{x} = 1 + \\frac{\\cos x}{x}$, et par les gendarmes $-\\frac{1}{x} \\le \\frac{\\cos x}{x} \\le \\frac{1}{x} \\to 0$, donc la limite vaut $1$."
+    },
+    {
+      "question": "Pour que $f^{-1}$ soit dérivable en $y_0 = f(x_0)$, il faut en particulier que :",
+      "options": ["$f'(x_0) = 0$", "$f'(x_0) \\neq 0$", "$f(x_0) = 0$", "$x_0 > 0$"],
+      "correctIndex": 1,
+      "explanation": "La formule $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$ exige $f'(x_0) \\neq 0$ (si $f'(x_0) = 0$, $(\\mathcal{C}_{f^{-1}})$ a une tangente verticale)."
     }
   ],
   "fiche_memo": [
-    "Une asymptote horizontale d'equation y = L existe si \\lim_{x \\to \\pm\\infty} f(x) = L.",
-    "Une asymptote oblique d'equation y = ax + b necessite a = \\lim \\frac{f(x)}{x} et b = \\lim (f(x) - ax).",
-    "Le TVI s'applique aux fonctions continues : si f(a) \\times f(b) < 0 et f strictement monotone, f(x) = 0 admet une unique solution.",
-    "La fonction reciproque f^(-1) existe si f est continue et strictement monotone.",
-    "Les courbes de f et f^(-1) sont symetriques par rapport a la droite y = x.",
-    "La derivee de la reciproque est donnee par (f^(-1))'(x) = \\frac{1}{f'(f^(-1)(x))}."
+    "Quatre formes indéterminées : $+\\infty - \\infty$, $0 \\times \\infty$, $\\frac{0}{0}$, $\\frac{\\infty}{\\infty}$.",
+    "En $-\\infty$, $\\sqrt{x^2} = |x| = -x$ (ne jamais oublier le signe moins !).",
+    "Asymptote oblique $y = ax + b \\iff \\lim_{x \\to \\pm\\infty} [f(x) - (ax + b)] = 0$.",
+    "Dérivable en $x_0 \\implies$ continue en $x_0$ (réciproque fausse).",
+    "Corollaire du TVI : continue + strictement monotone sur $I$ + $k \\in f(I) \\implies$ solution unique $\\alpha \\in I$.",
+    "Bijection réciproque $f^{-1}$ : même sens de variation que $f$, courbe symétrique par rapport à $y = x$, et $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$ si $f'(x_0) \\neq 0$."
   ],
   "lexique": [
-    {
-      "terme": "Asymptote",
-      "definition": "Droite dont la distance a la courbe representative d'une fonction tend vers zero lorsque l'abscisse ou l'ordonnee tend vers l'infini."
-    },
-    {
-      "terme": "Branche infinie",
-      "definition": "Comportement d'une courbe representative d'une fonction lorsque l'une des coordonnees tend vers l'infini."
-    },
-    {
-      "terme": "Continuite",
-      "definition": "Propriete d'une fonction dont la representation graphique peut s'en tracer sans lever le crayon."
-    },
-    {
-      "terme": "Theoreme des Valeurs Intermediaires",
-      "definition": "Theoreme fondamental garantissant l'atteinte de toutes les valeurs comprises entre f(a) et f(b) par une fonction continue."
-    },
-    {
-      "terme": "Fonction reciproque",
-      "definition": "Fonction associee a une bijection qui associe a chaque element de l'ensemble d'arrivee son antecedent unique."
-    },
-    {
-      "terme": "Bijection",
-      "definition": "Application pour laquelle chaque element de l'ensemble d'arrivee a un antecedent unique et un seul dans l'ensemble de depart."
-    }
+    { "terme": "Forme indéterminée (FI)", "definition": "Expression limite dont la nature ne permet pas de conclure sans transformation algébrique préalable." },
+    { "terme": "Asymptote oblique", "definition": "Droite $y = ax + b$ telle que $\\lim_{x \\to \\pm\\infty} [f(x) - (ax + b)] = 0$." },
+    { "terme": "Branche parabolique", "definition": "Comportement à l’infini où $f(x) \\to \\pm\\infty$ sans se rapprocher d’aucune droite asymptote." },
+    { "terme": "Continuité en $x_0$", "definition": "Propriété vérifiée lorsque $\\lim_{x \\to x_0^-} f(x) = \\lim_{x \\to x_0^+} f(x) = f(x_0)$." },
+    { "terme": "Prolongement par continuité", "definition": "Extension d’une fonction non définie en $x_0$ en posant $g(x_0) = \\lim_{x \\to x_0} f(x)$ lorsque cette limite est finie." },
+    { "terme": "Bijection réciproque $f^{-1}$", "definition": "Fonction associant à chaque $y \\in f(I)$ l’unique antécédent $x \\in I$ tel que $f(x) = y$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Analyse",
-  "resume_court": "Etude approfondie des limites, des branches infinies, du theoreme des valeurs intermediaires, de la bijection et de la derivee de la fonction reciproque conformement au programme de terminale."
+  "flashcards": [
+    { "tag": "Piège BAC", "front": "Que vaut $\\sqrt{x^2}$ lorsque $x \\to -\\infty$ ?", "back": "$\\sqrt{x^2} = |x| = -x$ (car $x < 0$). Indispensable pour lever les FI en $-\\infty$." },
+    { "tag": "Branches infinies", "front": "Comment distinguer asymptote oblique et branche parabolique de direction $y = ax$ ?", "back": "On calcule $b = \\lim [f(x) - ax]$. Si $b$ est fini : asymptote oblique $y = ax + b$. Si $b = \\pm\\infty$ : branche parabolique de direction $y = ax$." },
+    { "tag": "Continuité", "front": "Quelle relation lie dérivabilité et continuité en $x_0$ ?", "back": "Dérivable $\\implies$ continue. La réciproque est fausse (ex. $|x|$ est continue en $0$ mais non dérivable en $0$)." },
+    { "tag": "TVI", "front": "Quelles sont les 3 conditions à écrire pour l’unicité d’une solution $\\alpha$ au BAC ?", "back": "1) $f$ continue sur $I$ ; 2) $f$ strictement monotone sur $I$ ; 3) $k \\in f(I)$ (ou $f(a)f(b) < 0$ pour $k = 0$)." },
+    { "tag": "Bijection", "front": "Comment obtient-on la courbe de $f^{-1}$ à partir de celle de $f$ ?", "back": "Par symétrie orthogonale par rapport à la première bissectrice $(\\Delta) : y = x$ dans un repère orthonormé." },
+    { "tag": "Dérivation", "front": "Quelle est la formule de $(f^{-1})'(y_0)$ avec $y_0 = f(x_0)$ ?", "back": "$(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$, valable dès que $f'(x_0) \\neq 0$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

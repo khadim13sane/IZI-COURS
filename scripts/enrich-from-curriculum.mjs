@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 /**
- * Pipeline local DaradjiSN : Enrichissement direct des cours existants (format résumé -> format manuel complet)
- * à partir des métadonnées officielles MEN Sénégal déjà présentes dans `src/data/lessons.js`.
+ * Pipeline local DaradjiSN — Standard COMPLET « Racine carrée » (vrai manuel scolaire)
+ * Enrichit les chapitres officiels de `src/data/lessons.js` avec :
+ *   - 3 à 4 grandes parties × 2 à 3 sous-sections (`1.1`, `1.2`, `1.3` = 8 à 11 sous-sections)
+ *   - Petit test de départ (`diagnostic_quiz` : 3 questions)
+ *   - Démonstrations rigoureuses, tableaux récapitulatifs, méthodes numérotées, exemples résolus pas à pas, pièges d'examen
+ *   - 5 à 6 exercices progressifs corrigés étape par étape (+ détection `necessite_schema`)
+ *   - 10 à 12 QCM d'auto-évaluation + Fiche mémo + Lexique + 6 Flashcards Révision Express
  *
- * Utilise `@google/genai` (`gemini-3.5-flash-lite`, JSON strict), reprise automatique,
- * pause 5-8s entre appels, et reconstruit automatiquement `src/data/generated/index.js`.
- *
- * Usage :
- *   node scripts/enrich-from-curriculum.mjs --niveau 3eme --matiere physique-chimie [--limit 5] [--force]
+ * Exemples :
+ *   node scripts/enrich-from-curriculum.mjs --niveau terminale --matiere mathematiques --id tle-maths-01-limites-continuite-bijection --force
+ *   node scripts/enrich-from-curriculum.mjs --niveau terminale --matiere mathematiques --force
  */
 
 import fs from 'node:fs/promises';
@@ -35,7 +38,7 @@ function getFlag(argv, flag) {
   return argv[idx + 1];
 }
 
-const CHAPTER_RESPONSE_SCHEMA = {
+const DEEP_CHAPTER_SCHEMA = {
   type: Type.OBJECT,
   properties: {
     id: { type: Type.STRING },
@@ -49,34 +52,107 @@ const CHAPTER_RESPONSE_SCHEMA = {
     duree_heures: { type: Type.NUMBER },
     objectifs_pedagogiques: { type: Type.ARRAY, items: { type: Type.STRING } },
     prerequis: { type: Type.ARRAY, items: { type: Type.STRING } },
+    diagnostic_quiz: {
+      type: Type.ARRAY,
+      description: 'Exactement 3 questions rapides de prérequis (Petit test de départ)',
+      items: {
+        type: Type.OBJECT,
+        properties: {
+          question: { type: Type.STRING },
+          options: { type: Type.ARRAY, items: { type: Type.STRING } },
+          correctIndex: { type: Type.INTEGER },
+          explanation: { type: Type.STRING }
+        },
+        required: ['question', 'options', 'correctIndex', 'explanation']
+      }
+    },
     sections: {
       type: Type.ARRAY,
+      description: '3 à 4 grandes parties du cours, chacune découpée en 2 à 3 sous-sections (8 à 11 sous-sections au total)',
       items: {
         type: Type.OBJECT,
         properties: {
           titre: { type: Type.STRING },
-          explication_complete: { type: Type.ARRAY, items: { type: Type.STRING } },
-          formules: { type: Type.ARRAY, items: { type: Type.STRING } },
-          encadres: {
+          introduction: {
             type: Type.ARRAY,
+            items: { type: Type.STRING },
+            description: '1 paragraphe d’accroche présentant l’enjeu de la grande partie'
+          },
+          sous_sections: {
+            type: Type.ARRAY,
+            description: '2 à 3 sous-sections numérotées (1.1, 1.2, 1.3…)',
             items: {
               type: Type.OBJECT,
               properties: {
-                type: { type: Type.STRING, enum: ['REGLE', 'METHODE', 'EXEMPLE_RESOLU', 'ATTENTION'] },
+                numero: { type: Type.STRING, description: 'Ex: 1.1, 1.2, 2.1' },
                 titre: { type: Type.STRING },
-                enonce: { type: Type.STRING },
-                contenu: { type: Type.STRING },
-                conclusion: { type: Type.STRING }
+                contenu: {
+                  type: Type.ARRAY,
+                  items: { type: Type.STRING },
+                  description: '2 à 3 paragraphes complets, approfondis et pédagogiques (zéro résumé)'
+                },
+                formules: {
+                  type: Type.ARRAY,
+                  items: { type: Type.STRING },
+                  description: 'Propriétés ou formules clés en LaTeX propre (sans délimiteurs externes $ ou $$)'
+                },
+                tableau: {
+                  type: Type.OBJECT,
+                  description: 'Tableau récapitulatif ou comparatif si pertinent',
+                  properties: {
+                    headers: { type: Type.ARRAY, items: { type: Type.STRING } },
+                    rows: {
+                      type: Type.ARRAY,
+                      items: { type: Type.ARRAY, items: { type: Type.STRING } }
+                    }
+                  }
+                },
+                demonstration: {
+                  type: Type.OBJECT,
+                  description: 'Démonstration rigoureuse ou justification clé (obligatoire sur au moins 2 sous-sections)',
+                  properties: {
+                    titre: { type: Type.STRING },
+                    etapes: { type: Type.ARRAY, items: { type: Type.STRING } },
+                    conclusion: { type: Type.STRING }
+                  }
+                },
+                methode: {
+                  type: Type.OBJECT,
+                  description: 'Méthode pas à pas numérotée',
+                  properties: {
+                    titre: { type: Type.STRING },
+                    etapes: { type: Type.ARRAY, items: { type: Type.STRING } }
+                  }
+                },
+                exemples_resolus: {
+                  type: Type.ARRAY,
+                  description: '1 à 2 exemples résolus pas à pas avec vérification',
+                  items: {
+                    type: Type.OBJECT,
+                    properties: {
+                      titre: { type: Type.STRING },
+                      enonce: { type: Type.STRING },
+                      etapes: { type: Type.ARRAY, items: { type: Type.STRING } },
+                      conclusion: { type: Type.STRING }
+                    },
+                    required: ['titre', 'enonce', 'etapes', 'conclusion']
+                  }
+                },
+                attention: {
+                  type: Type.STRING,
+                  description: 'Piège classique d’examen (BFEM/BAC) ou erreur fréquente à éviter'
+                }
               },
-              required: ['type', 'titre', 'contenu']
+              required: ['numero', 'titre', 'contenu']
             }
           }
         },
-        required: ['titre', 'explication_complete', 'encadres']
+        required: ['titre', 'introduction', 'sous_sections']
       }
     },
     exercices: {
       type: Type.ARRAY,
+      description: '5 à 6 exercices progressifs complets avec corrigés détaillés étape par étape',
       items: {
         type: Type.OBJECT,
         properties: {
@@ -93,6 +169,7 @@ const CHAPTER_RESPONSE_SCHEMA = {
     },
     quiz: {
       type: Type.ARRAY,
+      description: '10 à 12 questions QCM progressives avec explication détaillée',
       items: {
         type: Type.OBJECT,
         properties: {
@@ -104,9 +181,14 @@ const CHAPTER_RESPONSE_SCHEMA = {
         required: ['question', 'options', 'correctIndex', 'explanation']
       }
     },
-    fiche_memo: { type: Type.ARRAY, items: { type: Type.STRING } },
+    fiche_memo: {
+      type: Type.ARRAY,
+      description: '6 à 8 points essentiels à retenir',
+      items: { type: Type.STRING }
+    },
     lexique: {
       type: Type.ARRAY,
+      description: '6 à 8 définitions rigoureuses du chapitre',
       items: {
         type: Type.OBJECT,
         properties: {
@@ -114,6 +196,19 @@ const CHAPTER_RESPONSE_SCHEMA = {
           definition: { type: Type.STRING }
         },
         required: ['terme', 'definition']
+      }
+    },
+    flashcards: {
+      type: Type.ARRAY,
+      description: 'Exactement 6 flashcards Recto/Verso pour la Révision Express',
+      items: {
+        type: Type.OBJECT,
+        properties: {
+          tag: { type: Type.STRING, description: 'Ex: Définition, Théorème, Piège BAC, Méthode' },
+          front: { type: Type.STRING },
+          back: { type: Type.STRING }
+        },
+        required: ['tag', 'front', 'back']
       }
     },
     metadata_future: {
@@ -124,36 +219,42 @@ const CHAPTER_RESPONSE_SCHEMA = {
   },
   required: [
     'id', 'niveau', 'serie', 'matiere', 'numero_chapitre', 'titre_chapitre',
-    'duree_heures', 'objectifs_pedagogiques', 'prerequis', 'sections',
-    'exercices', 'quiz', 'fiche_memo', 'lexique', 'metadata_future'
+    'duree_heures', 'objectifs_pedagogiques', 'prerequis', 'diagnostic_quiz',
+    'sections', 'exercices', 'quiz', 'fiche_memo', 'lexique', 'flashcards', 'metadata_future'
   ]
 };
 
 function buildPrompt(lesson, num) {
   const isScience = ['mathematiques', 'physique-chimie', 'svt'].includes(lesson.subjectId);
   const examLabel = lesson.classId === '3eme' ? 'BFEM' : lesson.classId === 'terminale' ? 'BAC' : 'devoir surveillé';
-  const existingOutline = (lesson.sections || []).map((s) => `- ${s.title}`).join('\n');
 
-  return `Tu es un professeur agrégé et concepteur pédagogique senior pour la plateforme éducative sénégalaise **DaradjiSN**.
-Rédige un chapitre de cours **complet, approfondi et 100 % original** (niveau vrai manuel scolaire, ZÉRO résumé) strictement conforme au programme officiel du Ministère de l'Éducation nationale du Sénégal (DEMSG / MEN).
+  return `Tu es un professeur agrégé et auteur de manuels scolaires de référence au Sénégal pour **DaradjiSN**.
+Rédige un chapitre **EXHAUSTIF, APPROFONDI ET DE QUALITÉ MANUEL SCOLAIRE** (au même niveau de richesse qu’un cours complet de 15 pages, ZÉRO résumé superficiel), strictement conforme au programme officiel du Ministère de l’Éducation nationale du Sénégal (DEMSG / MEN).
 
-CHAPITRE À APPROFONDIR :
+CHAPITRE CIBLE :
 - Classe : ${lesson.classId} (${examLabel})
 - Matière : ${lesson.subjectId}
 - Série : ${lesson.series || 'Tronc Commun'}
 - Partie officielle : ${lesson.part || 'Programme officiel'}
 - Chapitre n° ${num} : ${lesson.title}
 - Description officielle : ${lesson.description || ''}
-- Objectifs existants : ${(lesson.objectives || []).join(' ; ')}
-- Plan existant à approfondir :
-${existingOutline || '(à structurer en 3 à 4 grandes sections complètes)'}
+- Objectifs officiels : ${(lesson.objectives || []).join(' ; ')}
 
-EXIGENCES STRICTES :
-1. 3 à 4 grandes sections approfondies avec de vrais paragraphes rédigés en français académique clair, accompagnés d'encadrés typés (\`REGLE\`, \`METHODE\`, \`EXEMPLE_RESOLU\`, \`ATTENTION\`).
-2. ${isScience ? 'TOUTES les formules, symboles, vecteurs, grandeurs et équations chimiques en LaTeX strictement propre ($...$ inline, $$...$$ bloc). Vérifie rigoureusement chaque calcul et unité.' : 'Structure académique rigoureuse (problématique, arguments développés, repères/citations ou règles de grammaire, méthode d’épreuve officielle).'}
-3. 4 à 5 exercices progressifs (\`Application\`, \`Approfondissement\`, \`Sujet_Examen\`) avec énoncés complets (contextes sénégalais réalistes : Dakar, Thiès, Saint-Louis, FCFA) et corrigés détaillés étape par étape. Signale \`necessite_schema: true\` (+ \`description_schema\`) dès qu'une figure, courbe, carte ou circuit est requis.
-4. 6 à 8 questions de quiz (4 options, \`correctIndex\` 0–3, explication claire), 5 à 7 points \`fiche_memo\` et 5 à 7 termes \`lexique\`.
-5. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.`;
+EXIGENCES DE PROFONDEUR OBLIGATOIRES (STANDARD COMPLET DARADJISN) :
+1. **Petit test de départ (\`diagnostic_quiz\`)** : exactement 3 questions rapides sur les prérequis avec explication claire.
+2. **Architecture hiérarchique dense (\`sections\` + \`sous_sections\`)** :
+   - **3 à 4 grandes parties**, chacune contenant **2 à 3 sous-sections numérotées** (\`1.1\`, \`1.2\`, \`1.3\`, \`2.1\`… — vise **9 à 11 sous-sections au total**).
+   - Dans CHAQUE sous-section : **2 à 3 vrais paragraphes rédigés** expliquant le *pourquoi* et le *comment* (pas de simples phrases courtes), plus :
+     * \`formules\` (en LaTeX pur, sans \`$\` externes) lorsque pertinent,
+     * au moins **1 \`tableau\` récapitulatif** (valeurs usuelles, formes indéterminées, comparaisons ou chronologie),
+     * au moins **2 \`demonstration\`** rigoureuses ou justifications clés dans le chapitre,
+     * des encadrés \`methode\` numérotés,
+     * **1 à 2 \`exemples_resolus\` pas à pas** par sous-section majeure avec conclusion vérifiée,
+     * un encadré \`attention\` ciblant les vrais pièges d’examen (${examLabel}).
+3. ${isScience ? '**LaTeX rigoureux** : toutes les formules dans le texte avec `$...$` (inline) ou `$$...$$` (bloc). Dans le tableau `formules`, écris le LaTeX brut sans délimiteurs externes. Vérifie chaque signe, borne, domaine et calcul.' : '**Rigueur académique Lettres/SH** : problématique explicite, définitions conceptuelles précises, citations/auteurs africains et universels, repères datés et méthodologie complète.'}
+4. **Exercices corrigés (\`exercices\`)** : **5 à 6 exercices progressifs** (\`Application\`, \`Approfondissement\`, \`Sujet_Examen\`) avec énoncés complets (contextes sénégalais réalistes : Dakar, Thiès, Saint-Louis, FCFA quand adapté) et corrigés rédigés étape par étape. Mets \`necessite_schema: true\` (+ \`description_schema\`) dès qu’une figure/courbe/circuit/carte est nécessaire.
+5. **Auto-évaluation & Révision** : **10 à 12 QCM** progressifs (\`quiz\`), **6 à 8 points \`fiche_memo\`**, **6 à 8 termes \`lexique\`** et **exactement 6 \`flashcards\`** Recto/Verso.
+6. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.`;
 }
 
 async function generateWithRetry(ai, params, maxRetries = 5) {
@@ -177,11 +278,12 @@ async function main() {
 
   const niveau = slugify(getFlag(process.argv, '--niveau'));
   const matiere = slugify(getFlag(process.argv, '--matiere'));
+  const onlyId = getFlag(process.argv, '--id');
   const limit = Number(getFlag(process.argv, '--limit') || 0);
   const force = process.argv.includes('--force');
 
   if (!niveau || !matiere) {
-    console.error('Usage : node scripts/enrich-from-curriculum.mjs --niveau <3eme> --matiere <physique-chimie> [--limit N] [--force]');
+    console.error('Usage : node scripts/enrich-from-curriculum.mjs --niveau <terminale> --matiere <mathematiques> [--id <lessonId>] [--limit N] [--force]');
     process.exit(1);
   }
 
@@ -190,20 +292,23 @@ async function main() {
     (l) =>
       (!l.categoryId || l.categoryId === 'cours') &&
       slugify(l.classId) === niveau &&
-      slugify(l.subjectId) === matiere
+      slugify(l.subjectId) === matiere &&
+      (!onlyId || l.id === onlyId)
   );
 
   const toProcess = candidates.filter((l) => {
     if (force) return true;
-    const hasSub = (l.sections || []).some((s) => Array.isArray(s.subsections) && s.subsections.length > 0);
-    return !hasSub;
+    const subCount = (l.sections || []).reduce((a, s) => a + (s.subsections?.length || 0), 0);
+    const hasDiag = (l.diagnosticQuiz || []).length >= 3;
+    const hasFlash = (l.flashcards || []).length >= 4;
+    return !(subCount >= 6 && hasDiag && hasFlash);
   });
 
   const batch = limit > 0 ? toProcess.slice(0, limit) : toProcess;
-  console.log(`\n=== DaradjiSN · Enrichissement ${niveau.toUpperCase()} ${matiere} (${batch.length}/${candidates.length} chapitres à approfondir) ===\n`);
+  console.log(`\n=== DaradjiSN · Standard COMPLET « Racine carrée » · ${niveau.toUpperCase()} ${matiere} (${batch.length}/${candidates.length} chapitres) ===\n`);
 
   if (batch.length === 0) {
-    console.log('Tous les chapitres de cette matière sont déjà approfondis !');
+    console.log('Tous les chapitres ciblés sont déjà au standard complet !');
     return;
   }
 
@@ -224,24 +329,28 @@ async function main() {
 
     if (!force) {
       try {
-        await fs.access(outFile);
-        skipped += 1;
-        console.log(`[${i + 1}/${batch.length}] Ignoré (déjà généré) : ${lesson.id}`);
-        continue;
+        const existing = JSON.parse(await fs.readFile(outFile, 'utf-8'));
+        const subCount = (existing.sections || []).reduce((a, s) => a + (s.sous_sections?.length || 0), 0);
+        if (subCount >= 6 && (existing.diagnostic_quiz || []).length >= 3) {
+          skipped += 1;
+          console.log(`[${i + 1}/${batch.length}] Ignoré (déjà standard complet) : ${lesson.id}`);
+          continue;
+        }
       } catch {
-        // pas encore généré
+        // pas encore généré au standard complet
       }
     }
 
-    console.log(`[${i + 1}/${batch.length}] Enrichissement : ${lesson.id} — ${lesson.title}`);
+    console.log(`[${i + 1}/${batch.length}] Rédaction approfondie : ${lesson.id} — ${lesson.title}`);
     try {
       const res = await generateWithRetry(ai, {
         model,
         contents: [{ role: 'user', parts: [{ text: buildPrompt(lesson, num) }] }],
         config: {
           responseMimeType: 'application/json',
-          responseSchema: CHAPTER_RESPONSE_SCHEMA,
-          temperature: 0.25
+          responseSchema: DEEP_CHAPTER_SCHEMA,
+          temperature: 0.25,
+          maxOutputTokens: 16384
         }
       });
 
@@ -257,11 +366,13 @@ async function main() {
 
       await fs.writeFile(outFile, JSON.stringify(chapter, null, 2), 'utf-8');
       generated += 1;
-      const schemas = (chapter.exercices || []).filter((e) => e.necessite_schema).length;
-      console.log(`   -> OK (${chapter.sections?.length || 0} sections, ${chapter.exercices?.length || 0} ex., ${chapter.quiz?.length || 0} quiz, ${schemas} schéma(s))`);
+      const subCount = (chapter.sections || []).reduce((a, s) => a + (s.sous_sections?.length || 0), 0);
+      console.log(
+        `   -> OK (${chapter.sections?.length || 0} parties, ${subCount} sous-sections, ${chapter.diagnostic_quiz?.length || 0} diag, ${chapter.exercices?.length || 0} ex., ${chapter.quiz?.length || 0} quiz, ${chapter.flashcards?.length || 0} flashcards)`
+      );
 
       if (i < batch.length - 1) {
-        const pauseMs = Math.floor(5000 + Math.random() * 2500);
+        const pauseMs = Math.floor(5500 + Math.random() * 2500);
         await sleep(pauseMs);
       }
     } catch (err) {

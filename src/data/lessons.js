@@ -133,11 +133,13 @@ function mergeGeneratedLessons(baseLessons, generatedLessons) {
         description: gen.description || existing.description,
         objectives: gen.objectives?.length ? gen.objectives : existing.objectives,
         prerequisites: gen.prerequisites?.length ? gen.prerequisites : existing.prerequisites,
+        ...(gen.diagnosticQuiz?.length ? { diagnosticQuiz: gen.diagnosticQuiz } : {}),
         sections: gen.sections?.length ? gen.sections : existing.sections,
         exercises: gen.exercises?.length ? gen.exercises : existing.exercises,
         quiz: gen.quiz?.length ? gen.quiz : existing.quiz,
         memo: gen.memo?.length ? gen.memo : existing.memo,
         lexicon: gen.lexicon?.length ? gen.lexicon : existing.lexicon,
+        ...(gen.flashcards?.length ? { flashcards: gen.flashcards } : {}),
         metadata_future: gen.metadata_future || existing.metadata_future
       };
     } else {
