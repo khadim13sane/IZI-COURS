@@ -1,120 +1,216 @@
 {
   "id": "tle-maths-06-calcul-integral",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 6,
   "titre_chapitre": "Calcul intégral : primitives, IPP et aires",
-  "duree_heures": 8,
+  "resume_court": "Définition de l’intégrale $\\int_a^b f(t)\\,dt = F(b) - F(a)$, linéarité, relation de Chasles, positivité et inégalité de la moyenne, intégration par parties (IPP), calcul d’aires (en unités d’aire et en $\\text{cm}^2$) et suites d’intégrales.",
+  "duree_heures": 10,
   "objectifs_pedagogiques": [
-    "Calculer des intégrales à l'aide de primitives.",
-    "Appliquer les propriétés fondamentales : linéarité, relation de Chasles, positivité.",
-    "Maîtriser la technique de l'intégration par parties (IPP).",
-    "Calculer des aires de domaines plans délimités par des courbes et des volumes de solides de révolution."
+    "Calculer une intégrale définie à l’aide d’une primitive et appliquer les propriétés fondamentales (linéarité, relation de Chasles, positivité, encadrement).",
+    "Maîtriser la formule d’intégration par parties (IPP) et choisir judicieusement $u$ et $v'$ (règle ALPES).",
+    "Calculer l’aire d’un domaine plan délimité par une ou deux courbes en tenant compte du signe et de l’unité d’aire (u.a. en $\\text{cm}^2$).",
+    "Calculer la valeur moyenne d’une fonction sur $[a ; b]$ et étudier une suite d’intégrales $I_n$ (monotonie, encadrement, récurrence par IPP)."
   ],
   "prerequis": [
-    "Notion de dérivée et calcul de dérivées usuelles.",
-    "Calcul de primitives des fonctions usuelles.",
-    "Continuité d'une fonction sur un intervalle."
+    "Tableau complet des primitives usuelles et composées (Chapitre 3).",
+    "Dérivation et primitives de $\\ln$ et $\\exp$ (Chapitres 4 et 5).",
+    "Étude du signe d’une fonction et position relative de deux courbes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $F$ est une primitive de $f$ sur $[a ; b]$, que vaut $\\int_a^b f(t)\\,dt$ ?",
+      "options": ["$F(a) - F(b)$", "$F(b) - F(a)$", "$f(b) - f(a)$", "$F'(b) - F'(a)$"],
+      "correctIndex": 1,
+      "explanation": "Par définition, $\\int_a^b f(t)\\,dt = [F(t)]_a^b = F(b) - F(a)$ (borne du haut moins borne du bas)."
+    },
+    {
+      "question": "Que vaut $\\int_0^2 3x^2\\,dx$ ?",
+      "options": ["$6$", "$8$", "$12$", "$4$"],
+      "correctIndex": 1,
+      "explanation": "Une primitive de $3x^2$ est $x^3$, donc $[x^3]_0^2 = 2^3 - 0^3 = 8$."
+    },
+    {
+      "question": "Si le repère orthogonal a pour unités $2\\text{ cm}$ sur $(Ox)$ et $3\\text{ cm}$ sur $(Oy)$, que vaut $1$ unité d’aire (1 u.a.) ?",
+      "options": ["$5\\text{ cm}^2$", "$6\\text{ cm}^2$", "$1\\text{ cm}^2$", "$1,5\\text{ cm}^2$"],
+      "correctIndex": 1,
+      "explanation": "$1\\text{ u.a.} = \\|\\vec{i}\\| \\times \\|\\vec{j}\\| = 2 \\times 3 = 6\\text{ cm}^2$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Primitives et intégrale d'une fonction continue",
-      "explication_complete": [
-        "Soit $f$ une fonction continue sur un intervalle $I$ et soit $a$ un réel de $I$. La fonction $F$ définie sur $I$ par $F(x) = \bigintssss_a^x f(t) dt$ est l'unique primitive de $f$ sur $I$ qui s'annule en $a$.",
-        "Cette relation fait le lien fondamental entre le calcul différentiel et le calcul intégral. Pour toute fonction $f$ continue sur $[a, b]$ et toute primitive $F$ de $f$ sur cet intervalle, l'intégrale de $a$ à $b$ de $f(t) dt$ est égale à $F(b) - F(a)$."
+      "titre": "1. Définition et propriétés fondamentales de l’intégrale",
+      "introduction": [
+        "L’intégrale d’une fonction continue sur $[a ; b]$ généralise la notion de somme et permet de mesurer avec exactitude des aires sous courbes, des volumes, des travaux de forces ou des probabilités."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Théorème fondamental de l'analyse",
-          "contenu": "Soit $f$ une fonction continue sur un intervalle $[a, b]$ et $F$ une primitive quelconque de $f$ sur $[a, b]$. Alors : $$\\int_a^b f(t) dt = [F(t)]_a^b = F(b) - F(a)$$"
+          "numero": "1.1",
+          "titre": "Définition et indépendance vis-à-vis de la primitive et de la variable",
+          "contenu": [
+            "Soit $f$ une fonction continue sur un intervalle $I$, et soient $a, b \\in I$. On appelle intégrale de $a$ à $b$ de $f$ le nombre réel $\\int_a^b f(t)\\,dt = F(b) - F(a)$, où $F$ est une primitive quelconque de $f$ sur $I$.",
+            "Ce nombre ne dépend pas du choix de la primitive $F$ (car la constante $C$ s’élimine dans $(F(b)+C) - (F(a)+C)$) ni du nom de la variable d’intégration (variable muette : $\\int_a^b f(t)\\,dt = \\int_a^b f(x)\\,dx$).",
+            "Cas particuliers immédiats : $\\int_a^a f(t)\\,dt = 0$ et $\\int_b^a f(t)\\,dt = -\\int_a^b f(t)\\,dt$."
+          ],
+          "formules": [
+            "\\int_a^b f(t)\\,dt = \\big[F(t)\\big]_a^b = F(b) - F(a)",
+            "\\int_a^b (\\alpha f + \\beta g)(t)\\,dt = \\alpha \\int_a^b f(t)\\,dt + \\beta \\int_a^b g(t)\\,dt",
+            "\\int_a^c f(t)\\,dt + \\int_c^b f(t)\\,dt = \\int_a^b f(t)\\,dt \\quad \\text{(Relation de Chasles)}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul d'une intégrale par recherche de primitive",
-          "contenu": "Pour calculer l'intégrale d'une fonction sur un segment, on cherche d'abord une primitive de cette fonction en s'aidant du tableau des dérivées usuelles, puis on évalue la variation de cette primitive entre les bornes supérieure et inférieure."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul simple avec la fonction exponentielle",
-          "contenu": "Calculons l'intégrale $I = \\int_0^{\\ln(2)} e^{2t} dt$.",
-          "conclusion": "Une primitive de $t \\mapsto e^{2t}$ est $t \\mapsto \\frac{1}{2}e^{2t}$. Ainsi, $I = \\left[ \\frac{1}{2}e^{2t} \\right]_0^{\\ln(2)} = \\frac{1}{2}e^{2\\ln(2)} - \\frac{1}{2}e^{0} = \\frac{1}{2}(4) - \\frac{1}{2}(1) = \\frac{3}{2}$."
+          "numero": "1.2",
+          "titre": "Positivité, comparaison et inégalité de la moyenne",
+          "contenu": [
+            "Lorsque $a \\le b$ (bornes dans l’ordre croissant !), l’intégration conserve l’ordre : si $f \\ge 0$ sur $[a ; b]$, alors $\\int_a^b f(t)\\,dt \\ge 0$ ; si $f \\le g$ sur $[a ; b]$, alors $\\int_a^b f(t)\\,dt \\le \\int_a^b g(t)\\,dt$.",
+            "Inégalité de la moyenne : si $m \\le f(t) \\le M$ pour tout $t \\in [a ; b]$ (avec $a < b$), alors $m(b - a) \\le \\int_a^b f(t)\\,dt \\le M(b - a)$. Le nombre $\\mu = \\frac{1}{b - a} \\int_a^b f(t)\\,dt$ s’appelle la valeur moyenne de $f$ sur $[a ; b]$."
+          ],
+          "formules": [
+            "a \\le b \\text{ et } m \\le f(t) \\le M \\implies m(b - a) \\le \\int_a^b f(t)\\,dt \\le M(b - a)",
+            "\\mu = \\frac{1}{b - a} \\int_a^b f(t)\\,dt, \\qquad \\left|\\int_a^b f(t)\\,dt\\right| \\le \\int_a^b |f(t)|\\,dt \\quad (a \\le b)"
+          ],
+          "attention": "Les propriétés de positivité et de comparaison exigent impérativement que $a \\le b$ ! Si $a > b$, le sens de l’inégalité est inversé."
         }
-      ],
-      "formules": [
-        "\\int_a^b f(t) dt = F(b) - F(a)",
-        "\\int_a^b (\\alpha f(t) + \\beta g(t)) dt = \\alpha \\int_a^b f(t) dt + \\beta \\int_a^b g(t) dt"
       ]
     },
     {
-      "titre": "2. Propriétés fondamentales de l'intégrale",
-      "explication_complete": [
-        "Les propriétés algébriques et topologiques de l'intégrale permettent de simplifier grandement le calcul sur des domaines complexes ou par morceaux.",
-        "La relation de Chasles permet de couper l'intervalle d'intégration en plusieurs sous-intervalles, ce qui est particulièrement utile pour l'étude des fonctions définies par morceaux ou en valeur absolue.",
-        "La positivité et l'inégalité de la moyenne permettent d'encadrer des intégrales complexes sans nécessairement pouvoir expliciter une primitive."
+      "titre": "2. Intégration par parties (IPP)",
+      "introduction": [
+        "Lorsqu’on doit intégrer un produit comme $x e^x$, $\\ln x$, $x\\ln x$ ou $x\\cos x$, aucune primitive directe n’est dans le tableau : on utilise alors la formule d’intégration par parties, véritable pilier du BAC S1/S2."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Relation de Chasles",
-          "contenu": "Pour tous réels $a, b, c$ d'un intervalle $I$ et pour toute fonction $f$ continue sur $I$ : $$\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt$$"
+          "numero": "2.1",
+          "titre": "Théorème d’intégration par parties et démonstration",
+          "contenu": [
+            "Si $u$ et $v$ sont deux fonctions dérivables sur $[a ; b]$ à dérivées $u'$ et $v'$ continues sur $[a ; b]$, alors :",
+            "$\\int_a^b u(t) v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t) v(t)\\,dt$."
+          ],
+          "formules": [
+            "\\int_a^b u(t)\\,v'(t)\\,dt = \\big[u(t)\\,v(t)\\big]_a^b - \\int_a^b u'(t)\\,v(t)\\,dt"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la formule d’intégration par parties",
+            "etapes": [
+              "Pour tout $t \\in [a ; b]$, la dérivée du produit $u \\cdot v$ vaut $(uv)'(t) = u'(t)v(t) + u(t)v'(t)$.",
+              "En isolant $u(t)v'(t)$, on a $u(t)v'(t) = (uv)'(t) - u'(t)v(t)$.",
+              "On intègre les deux membres entre $a$ et $b$ (les fonctions étant continues sur $[a ; b]$) : $\\int_a^b u(t)v'(t)\\,dt = \\int_a^b (uv)'(t)\\,dt - \\int_a^b u'(t)v(t)\\,dt$.",
+              "Comme $uv$ est une primitive de $(uv)'$, le premier terme vaut $[u(t)v(t)]_a^b$."
+            ],
+            "conclusion": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Inversion des bornes",
-          "contenu": "Permuter les bornes d'intégration change le signe de l'intégrale : $\\int_b^a f(t) dt = -\\int_a^b f(t) dt$. En particulier, $\\int_a^a f(t) dt = 0$."
+          "numero": "2.2",
+          "titre": "Comment choisir $u$ et $v'$ à coup sûr (Règle LPE)",
+          "contenu": [
+            "Pour que la nouvelle intégrale $\\int u'v$ soit plus simple que $\\int uv'$, on choisit pour $u$ la fonction qui se SIMPLIFIE en dérivant : en priorité $\\ln$ (qui devient $\\frac{1}{x}$), puis les polynômes (dont le degré baisse), et on laisse $\\exp$, $\\cos$, $\\sin$ pour $v'$ !"
+          ],
+          "tableau": {
+            "headers": ["Type d’intégrale", "Choix de $u(t)$ (à dériver)", "Choix de $v'(t)$ (à primitiver)"],
+            "rows": [
+              ["$\\int P(t)\\ln(t)\\,dt$ ou $\\int \\ln(t)\\,dt$", "$u(t) = \\ln(t)$", "$v'(t) = P(t)$ (ou $1$)"],
+              ["$\\int P(t)e^{at}\\,dt$", "$u(t) = P(t)$", "$v'(t) = e^{at}$"],
+              ["$\\int P(t)\\cos(at)\\,dt$ ou $\\sin(at)$", "$u(t) = P(t)$", "$v'(t) = \\cos(at)$ ou $\\sin(at)$"]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple 1 (Classique BAC) : $I = \\int_1^e \\ln(t)\\,dt$",
+              "enonce": "Calculer $I = \\int_1^e \\ln(t)\\,dt$ par intégration par parties.",
+              "etapes": [
+                "On écrit $\\ln(t) = 1 \\times \\ln(t)$ et on pose $u(t) = \\ln t$ ($u'(t) = \\frac{1}{t}$) et $v'(t) = 1$ ($v(t) = t$).",
+                "$I = [t\\ln t]_1^e - \\int_1^e \\frac{1}{t} \\cdot t\\,dt = (e\\ln e - 1\\ln 1) - \\int_1^e 1\\,dt$.",
+                "$I = e - [t]_1^e = e - (e - 1) = 1$."
+              ],
+              "conclusion": "$\\int_1^e \\ln(t)\\,dt = 1$ (et une primitive de $\\ln x$ est $x\\ln x - x$)."
+            },
+            {
+              "titre": "Exemple 2 : $J = \\int_0^1 t e^t\\,dt$",
+              "enonce": "Calculer $J = \\int_0^1 t e^t\\,dt$.",
+              "etapes": [
+                "Posons $u(t) = t$ ($u'(t) = 1$) et $v'(t) = e^t$ ($v(t) = e^t$).",
+                "$J = [t e^t]_0^1 - \\int_0^1 e^t\\,dt = (1 \\cdot e^1 - 0) - [e^t]_0^1 = e - (e - 1) = 1$."
+              ],
+              "conclusion": "$J = 1$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt",
-        "\\text{Si } f \\ge 0 \\text{ sur } [a, b], \\text{ alors } \\int_a^b f(t) dt \\ge 0"
       ]
     },
     {
-      "titre": "3. Intégration par parties (IPP)",
-      "explication_complete": [
-        "L'intégration par parties est la méthode dérivée de la formule de dérivation d'un produit de fonctions. Elle s'applique lorsque l'intégrale à calculer se présente sous la forme du produit d'une fonction et de la dérivée d'une autre.",
-        "Soit $u$ et $v$ deux fonctions dérivables sur un intervalle $[a, b]$, dont les dérivées $u'$ and $v'$ sont continues sur $[a, b]$. La formule fondamentale s'écrit à partir de la règle de dérivation $(uv)' = u'v + uv'$."
+      "titre": "3. Calcul d’aires planes et unités d’aire",
+      "introduction": [
+        "La toute dernière question d’un problème d’analyse au Baccalauréat sénégalais est presque toujours un calcul d’aire délimitée par la courbe $(\\mathcal{C}_f)$, une asymptote et deux droites verticales $x = a$ et $x = b$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formule d'intégration par parties",
-          "contenu": "$$\\int_a^b u(t)v'(t) dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t) dt$$"
+          "numero": "3.1",
+          "titre": "Aire sous une courbe et aire entre deux courbes",
+          "contenu": [
+            "Une aire est TOUJOURS un nombre POSITIF ou nul ! Si $f(x) \\ge 0$ sur $[a ; b]$, l’aire du domaine compris entre $(\\mathcal{C}_f)$, l’axe $(Ox)$, $x = a$ et $x = b$ vaut $\\mathcal{A} = \\int_a^b f(x)\\,dx$ (en unités d’aire). Si $f(x) \\le 0$ sur $[a ; b]$, elle vaut $\\mathcal{A} = -\\int_a^b f(x)\\,dx = \\int_a^b |f(x)|\\,dx$.",
+            "Plus généralement, l’aire entre deux courbes $(\\mathcal{C}_f)$ et $(\\mathcal{C}_g)$ sur $[a ; b]$ lorsque $(\\mathcal{C}_f)$ est AU-DESSUS de $(\\mathcal{C}_g)$ ($f(x) \\ge g(x)$) vaut : $\\mathcal{A} = \\left(\\int_a^b [f(x) - g(x)]\\,dx\\right) \\times \\text{u.a.}$"
+          ],
+          "formules": [
+            "\\mathcal{A} = \\left(\\int_a^b |f(x) - g(x)|\\,dx\\right) \\times \\|\\vec{i}\\| \\cdot \\|\\vec{j}\\| \\quad (\\text{en cm}^2)"
+          ],
+          "attention": "Piège classique du BAC : oublier de multiplier le résultat de l’intégrale par l’unité d’aire ($1\\text{ u.a.} = \\|\\vec{i}\\| \\times \\|\\vec{j}\\|$) lorsque l’énoncé précise « unité graphique : $2\\text{ cm}$ » (alors $1\\text{ u.a.} = 4\\text{ cm}^2$ !)."
         },
         {
-          "type": "METHODE",
-          "titre": "Choix de u et v'",
-          "contenu": "Pour calculer $\\int P(x)e^{x}dx$, on pose généralement $u(x) = P(x)$ (polynôme à dériver pour abaisser son degré) et $v'(x) = e^x$. Pour les fonctions logarithmes ou trigonométriques inverses, on pose $u(x) = \\ln(x)$. "
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de $\\int_0^1 x e^x dx$",
-          "contenu": "On pose $u(x) = x$ d'où $u'(x) = 1$, et $v'(x) = e^x$ d'où $v(x) = e^x$.",
-          "conclusion": "$\\int_0^1 x e^x dx = [x e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx = (1 \\cdot e^1 - 0) - [e^x]_0^1 = e - (e - 1) = 1$."
+          "numero": "3.2",
+          "titre": "Fonction définie par une intégrale $G(x) = \\int_a^x f(t)\\,dt$",
+          "contenu": [
+            "Si $f$ est continue sur un intervalle $I$ contenant $a$, alors la fonction $G(x) = \\int_a^x f(t)\\,dt$ est l’UNIQUE primitive de $f$ sur $I$ qui s’annule en $a$. En particulier, $G$ est dérivable sur $I$, $G'(x) = f(x)$ et $G(a) = 0$."
+          ],
+          "formules": [
+            "G(x) = \\int_a^x f(t)\\,dt \\implies G'(x) = f(x) \\quad \\text{et} \\quad G(a) = 0"
+          ]
         }
-      ],
-      "formules": [
-        "\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v"
       ]
     },
     {
-      "titre": "4. Calcul d'aires et de volumes de révolution",
-      "explication_complete": [
-        "Géométriquement, si $f$ est une fonction continue et positive sur $[a, b]$, l'intégrale $\\int_a^b f(x) dx$ représente l'aire, exprimée en unités d'aire (u.a.), du domaine délimité par la courbe représentative de $f$, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$.",
-        "Pour le calcul de l'aire entre deux courbes de fonctions $f$ et $g$ telles que $f \\ge g$ sur $[a, b]$, on intègre la différence $f - g$. Le volume d'un solide engendré par la rotation de la courbe autour de l'axe des abscisses s'obtient par la formule $\\pi \\int_a^b [f(x)]^2 dx$."
+      "titre": "4. Suites définies par une intégrale $I_n$",
+      "introduction": [
+        "En Terminale S1 et S2, l’étude d’une suite d’intégrales $I_n = \\int_a^b f_n(t)\\,dt$ combine tous les outils du chapitre : signe, monotonie, encadrement par les gendarmes et relation de récurrence par IPP."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Aire entre deux courbes",
-          "contenu": "L'aire du domaine compris entre les courbes de $f$ et $g$ ($f \\ge g$) et les droites $x=a$ et $x=b$ est donnée par : $$\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx \\text{ (en u.a.)}$$"
+          "numero": "4.1",
+          "titre": "Méthode standard d’étude d’une suite d’intégrales",
+          "contenu": [
+            "Pour étudier $I_n = \\int_a^b f_n(t)\\,dt$, on n’essaie PAS de calculer explicitement $I_n$ (souvent impossible) : on travaille directement sous le signe intégral en utilisant la linéarité et la comparaison."
+          ],
+          "methode": {
+            "titre": "Les 4 réflexes sur une suite d’intégrales $I_n$",
+            "etapes": [
+              "1. Positivité : vérifier $f_n(t) \\ge 0$ sur $[a ; b]$ ($a \\le b$) pour conclure $I_n \\ge 0$.",
+              "2. Monotonie : étudier le signe de $f_{n+1}(t) - f_n(t)$ sur $[a ; b]$ pour trouver le signe de $I_{n+1} - I_n$.",
+              "3. Convergence : une suite décroissante et minorée par $0$ converge vers une limite $\\ell \\ge 0$.",
+              "4. Limite par encadrement : encadrer $f_n(t)$ par une fonction simple (ex. $0 \\le f_n(t) \\le M t^n$), intégrer entre $a$ et $b$, puis appliquer le théorème des gendarmes."
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Exemple résolu complet sur $I_n = \\int_0^1 t^n e^{-t}\\,dt$",
+          "contenu": [
+            "Ce grand classique du Baccalauréat illustre à la fois la monotonie, l’encadrement et la relation de récurrence obtenue par intégration par parties."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple type BAC S1 : $I_n = \\int_0^1 t^n e^{-t}\\,dt$",
+              "enonce": "1) Montrer que $(I_n)$ est positive, décroissante et converge vers $0$.\n2) Établir une relation de récurrence entre $I_{n+1}$ et $I_n$.",
+              "etapes": [
+                "1) Pour $t \\in [0 ; 1]$, $t^n e^{-t} \\ge 0$, donc $I_n \\ge 0$. De plus $I_{n+1} - I_n = \\int_0^1 t^n(t - 1)e^{-t}\\,dt \\le 0$ (car $t - 1 \\le 0$), donc $(I_n)$ est décroissante.",
+                "Encadrement : sur $[0 ; 1]$, $0 < e^{-t} \\le 1 \\implies 0 \\le t^n e^{-t} \\le t^n \\implies 0 \\le I_n \\le \\int_0^1 t^n\\,dt = \\frac{1}{n + 1}$. Par les gendarmes, $\\lim_{n \\to +\\infty} I_n = 0$.",
+                "2) IPP sur $I_{n+1}$ avec $u(t) = t^{n+1}$ ($u'(t) = (n+1)t^n$) et $v'(t) = e^{-t}$ ($v(t) = -e^{-t}$) : $I_{n+1} = [-t^{n+1}e^{-t}]_0^1 + (n+1)\\int_0^1 t^n e^{-t}\\,dt = -e^{-1} + (n+1)I_n$."
+              ],
+              "conclusion": "$\\lim_{n \\to +\\infty} I_n = 0$ et $I_{n+1} = (n + 1)I_n - \\frac{1}{e}$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\mathcal{A} = \\int_a^b |f(x) - g(x)| dx",
-        "\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx"
       ]
     }
   ],
@@ -122,170 +218,173 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul direct de primitives et intégrales usuelles",
-      "enonce": "Calculer les intégrales suivantes : $A = \\int_1^e \\frac{\\ln(x)}{x} dx$ et $B = \\int_0^{\\frac{\\pi}{2}} \\sin(2x) dx$.",
+      "titre": "Calcul direct d’intégrales usuelles",
+      "enonce": "Calculer les intégrales suivantes :\n1) $A = \\int_1^3 (2x - 1)\\,dx$\n2) $B = \\int_0^1 \\frac{2x}{x^2 + 1}\\,dx$\n3) $C = \\int_0^{\\pi/2} \\sin(2x)\\,dx$",
       "corrige_etapes": [
-        "Pour l'intégrale A, on remarque que la fonction à intégrer est de la forme $u'u$ avec $u(x) = \\ln(x)$ et $u'(x) = \\frac{1}{x}$.",
-        "Une primitive de $\\frac{\\ln(x)}{x}$ est donc $\\frac{1}{2}(\\ln(x))^2$.",
-        "On évalue entre 1 et $e$ : $A = \\left[ \\frac{1}{2}(\\ln(x))^2 \\right]_1^e = \\frac{1}{2}(\\ln(e))^2 - \\frac{1}{2}(\\ln(1))^2 = \\frac{1}{2}(1)^2 - 0 = \\frac{1}{2}$.",
-        "Pour l'intégrale B, une primitive de $\\sin(2x)$ est $-\\frac{1}{2}\\cos(2x)$.",
-        "On évalue entre $0$ et $\\frac{\\pi}{2}$ : $B = \\left[ -\\frac{1}{2}\\cos(2x) \\right]_0^{\\frac{\\pi}{2}} = -\\frac{1}{2}\\cos(\\pi) - \\left(-\\frac{1}{2}\\cos(0)\\right) = -\\frac{1}{2}(-1) + \\frac{1}{2}(1) = 1$."
+        "1) $A = [x^2 - x]_1^3 = (9 - 3) - (1 - 1) = 6$.",
+        "2) Forme $\\frac{u'}{u}$ avec $u(x) = x^2 + 1 > 0$ : $B = [\\ln(x^2 + 1)]_0^1 = \\ln 2 - \\ln 1 = \\ln 2$.",
+        "3) $C = \\left[-\\frac{1}{2}\\cos(2x)\\right]_0^{\\pi/2} = -\\frac{1}{2}(\\cos\\pi - \\cos 0) = -\\frac{1}{2}(-1 - 1) = 1$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Utilisation de l'intégration par parties",
-      "enonce": "Soit $I = \\int_0^1 (x+1)e^x dx$. Calculer la valeur exacte de $I$ à l'aide d'une intégration par parties.",
+      "type": "Application",
+      "titre": "Intégration par parties simple",
+      "enonce": "Calculer par intégration par parties :\n1) $I = \\int_0^1 (2x + 1)e^x\\,dx$\n2) $J = \\int_1^e x\\ln x\\,dx$",
       "corrige_etapes": [
-        "On pose $u(x) = x+1$ et $v'(x) = e^x$.",
-        "On dérive $u$ et on intègre $v'$ : $u'(x) = 1$ et $v(x) = e^x$.",
-        "On applique la formule d'intégration par parties : $I = [(x+1)e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx$.",
-        "On calcule le crochet : $[(x+1)e^x]_0^1 = (1+1)e^1 - (0+1)e^0 = 2e - 1$.",
-        "On calcule la nouvelle intégrale : $\\int_0^1 e^x dx = [e^x]_0^1 = e - 1$.",
-        "On assemble les résultats : $I = 2e - 1 - (e - 1) = e$."
+        "1) $u(x) = 2x + 1$ ($u' = 2$), $v'(x) = e^x$ ($v = e^x$) : $I = [(2x + 1)e^x]_0^1 - 2\\int_0^1 e^x\\,dx = (3e - 1) - 2(e - 1) = e + 1$.",
+        "2) $u(x) = \\ln x$ ($u' = \\frac{1}{x}$), $v'(x) = x$ ($v = \\frac{x^2}{2}$) : $J = \\left[\\frac{x^2}{2}\\ln x\\right]_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\left[\\frac{x^2}{4}\\right]_1^e = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Aire d'un domaine plan à Dakar",
-      "enonce": "Dans un marché de Dakar, la forme d'une verrière moderne est modélisée dans un repère orthonormal par les courbes de $f(x) = x^2$ et $g(x) = x+2$ entre leurs points d'intersection. Calculer l'aire de cette verrière en unités d'aire.",
+      "type": "Approfondissement",
+      "titre": "Calcul d’aire entre une courbe et son asymptote oblique",
+      "enonce": "Dans un repère orthogonal d’unités $2\\text{ cm}$ sur $(Ox)$ et $1\\text{ cm}$ sur $(Oy)$, on considère $f(x) = x + 1 + \\frac{2}{x}$ sur $]0 ; +\\infty[$ et son asymptote oblique $(D) : y = x + 1$.\nCalculer en $\\text{cm}^2$ l’aire $\\mathcal{A}$ du domaine délimité par $(\\mathcal{C}_f)$, $(D)$ et les droites $x = 1$ et $x = e$.",
       "corrige_etapes": [
-        "On détermine les abscisses des points d'intersection des deux courbes en résolvant l'équation $f(x) = g(x)$, soit $x^2 = x + 2 \\iff x^2 - x - 2 = 0$.",
-        "Le discriminant est $\\Delta = (-1)^2 - 4(1)(-2) = 9$, d'où les solutions $x_1 = \\frac{1-3}{2} = -1$ et $x_2 = \\frac{1+3}{2} = 2$.",
-        "Sur l'intervalle $[-1, 2]$, la parabole est en dessous de la droite, donc $g(x) \\ge f(x)$.",
-        "L'aire recherchée est $\\mathcal{A} = \\int_{-1}^2 (x + 2 - x^2) dx$.",
-        "On trouve une primitive : $F(x) = \\frac{1}{2}x^2 + 2x - \\frac{1}{3}x^3$.",
-        "On calcule l'aire : $\\mathcal{A} = F(2) - F(-1) = \\left(2 + 4 - \\frac{8}{3}\\right) - \\left(\\frac{1}{2} - 2 + \\frac{1}{3}\\right) = \\frac{10}{3} - \\left(-\\frac{7}{6}\\right) = \\frac{27}{6} = \\frac{9}{2} = 4{,}5$ u.a."
+        "1) Sur $[1 ; e]$, $f(x) - (x + 1) = \\frac{2}{x} > 0$, donc $(\\mathcal{C}_f)$ est au-dessus de $(D)$.",
+        "2) En unités d’aire : $\\int_1^e \\frac{2}{x}\\,dx = [2\\ln x]_1^e = 2(1 - 0) = 2\\text{ u.a.}$",
+        "3) Comme $1\\text{ u.a.} = 2 \\times 1 = 2\\text{ cm}^2$, on obtient $\\mathcal{A} = 2 \\times 2 = 4\\text{ cm}^2$."
       ],
       "necessite_schema": true,
-      "description_schema": "Repère orthonormal représentant la parabole ouverte vers le haut y=x^2 et la droite y=x+2 se coupant en x=-1 et x=2, avec hachures entre les deux courbes."
+      "description_schema": "Domaine hachuré entre la courbe f(x) = x + 1 + 2/x et son asymptote oblique y = x + 1 entre x = 1 et x = e."
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Intégrale récurrente et calcul de volume",
-      "enonce": "On considère la fonction $f(x) = \\sqrt{x}e^x$ sur l'intervalle $[0, 1]$. Déterminer le volume du solide engendré par la rotation de la courbe de $f$ autour de l'axe des abscisses sur $[0, 1]$.",
+      "type": "Approfondissement",
+      "titre": "Double intégration par parties (type BAC S1)",
+      "enonce": "Calculer $K = \\int_0^{\\pi} e^x \\sin x\\,dx$ en effectuant deux intégrations par parties successives.",
       "corrige_etapes": [
-        "La formule du volume de révolution est $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$.",
-        "Ici, $[f(x)]^2 = (\\sqrt{x}e^x)^2 = x e^{2x}$.",
-        "On calcule l'intégrale par IPP en posant $u(x) = x$ et $v'(x) = e^{2x}$, d'où $u'(x) = 1$ et $v(x) = \\frac{1}{2}e^{2x}$.",
-        "$\\int_0^1 x e^{2x} dx = \\left[ \\frac{1}{2}x e^{2x} \\right]_0^1 - \\int_0^1 \\frac{1}{2}e^{2x} dx = \\frac{1}{2}e^2 - \\left[ \\frac{1}{4}e^{2x} \\right]_0^1$",
-        "= $\\frac{1}{2}e^2 - \\left( \\frac{1}{4}e^2 - \\frac{1}{4} \\right) = \\frac{1}{4}e^2 + \\frac{1}{4}$.",
-        "Le volume final est donc $\\mathcal{V} = \\pi \\left( \\frac{1}{4}e^2 + \\frac{1}{4} \\right) = \\frac{\\pi}{4}(e^2 + 1)$ u.v."
+        "1) 1re IPP ($u = \\sin x$, $v' = e^x$) : $K = [e^x\\sin x]_0^\\pi - \\int_0^\\pi e^x\\cos x\\,dx = 0 - \\int_0^\\pi e^x\\cos x\\,dx$.",
+        "2) 2e IPP sur $\\int_0^\\pi e^x\\cos x\\,dx$ ($u = \\cos x$, $v' = e^x$) : $[e^x\\cos x]_0^\\pi + \\int_0^\\pi e^x\\sin x\\,dx = (-e^\\pi - 1) + K$.",
+        "3) On reporte : $K = -((-e^\\pi - 1) + K) = e^\\pi + 1 - K \\implies 2K = e^\\pi + 1 \\implies K = \\frac{e^\\pi + 1}{2}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Valeur moyenne et encadrement d’une intégrale",
+      "enonce": "Soit $I = \\int_0^1 \\frac{1}{1 + x^2}\\,dx$.\n1) Encadrer $\\frac{1}{1 + x^2}$ sur $[0 ; 1]$ et en déduire que $\\frac{1}{2} \\le I \\le 1$.\n2) Calculer la valeur moyenne $\\mu$ de la fonction $f(x) = e^{-x}$ sur $[0 ; \\ln 2]$.",
+      "corrige_etapes": [
+        "1) Pour $x \\in [0 ; 1]$, $0 \\le x^2 \\le 1 \\implies 1 \\le 1 + x^2 \\le 2 \\implies \\frac{1}{2} \\le \\frac{1}{1 + x^2} \\le 1$. Par l’inégalité de la moyenne sur $[0 ; 1]$ (longueur $1$) : $\\frac{1}{2} \\le I \\le 1$.",
+        "2) $\\mu = \\frac{1}{\\ln 2 - 0} \\int_0^{\\ln 2} e^{-x}\\,dx = \\frac{1}{\\ln 2}[-e^{-x}]_0^{\\ln 2} = \\frac{1}{\\ln 2}\\left(-\\frac{1}{2} + 1\\right) = \\frac{1}{2\\ln 2}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Suite d’intégrales $I_n = \\int_1^e (\\ln x)^n\\,dx$ (type BAC S2)",
+      "enonce": "Pour tout entier $n \\ge 1$, on pose $I_n = \\int_1^e (\\ln x)^n\\,dx$.\n1) Calculer $I_1$.\n2) Montrer que pour tout $n \\ge 1$, $I_n \\ge 0$ et $(I_n)$ est décroissante.\n3) Par une intégration par parties, montrer que $I_{n+1} = e - (n + 1)I_n$ et en déduire $I_2$.",
+      "corrige_etapes": [
+        "1) On a vu par IPP que $I_1 = \\int_1^e \\ln x\\,dx = 1$.",
+        "2) Sur $[1 ; e]$, $0 \\le \\ln x \\le 1$, donc $(\\ln x)^n \\ge 0 \\implies I_n \\ge 0$, et $(\\ln x)^{n+1} \\le (\\ln x)^n \\implies I_{n+1} \\le I_n$ : $(I_n)$ est décroissante.",
+        "3) IPP sur $I_{n+1}$ avec $u(x) = (\\ln x)^{n+1}$ ($u'(x) = \\frac{n+1}{x}(\\ln x)^n$) et $v'(x) = 1$ ($v(x) = x$) : $I_{n+1} = [x(\\ln x)^{n+1}]_1^e - (n+1)\\int_1^e (\\ln x)^n\\,dx = e - (n+1)I_n$.",
+        "Pour $n = 1$ : $I_2 = e - 2I_1 = e - 2$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la valeur de $\\int_0^1 3x^2 dx$ ?",
-      "options": [
-        "0",
-        "1",
-        "3",
-        "9"
-      ],
-      "correctIndex": 1,
-      "explanation": "Une primitive de $3x^2$ est $x^3$. Evaluée entre 0 et 1, on obtient $1^3 - 0^3 = 1$."
-    },
-    {
-      "question": "Que vaut $\\int_a^b f(t) dt + \\int_b^c f(t) dt$ ?",
-      "options": [
-        "\\int_c^a f(t) dt",
-        "\\int_a^c f(t) dt",
-        "0",
-        "2 \\int_a^c f(t) dt"
-      ],
-      "correctIndex": 1,
-      "explanation": "C'est la relation de Chasles fondamentale : l'intégrale de a à c est la somme des intégrales de a à b et de b à c."
-    },
-    {
-      "question": "Si $f$ est une fonction impaire continue sur $[-a, a]$, que vaut $\\int_{-a}^a f(t) dt$ ?",
-      "options": [
-        "2 \\int_0^a f(t) dt",
-        "0",
-        "\\int_0^a f(t) dt",
-        "a^2"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'aire sous la courbe d'une fonction impaire entre -a et a s'annule par symétrie par rapport à l'origine."
-    },
-    {
-      "question": "Quelle formule correspond à l'intégration par parties ?",
-      "options": [
-        "\\int uv' = uv - \\int u'v",
-        "\\int uv' = uv + \\int u'v",
-        "\\int uv' = u'v' - \\int uv",
-        "\\int uv' = [uv]' - \\int u'v'"
-      ],
-      "correctIndex": 0,
-      "explanation": "La formule exacte est $\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$."
-    },
-    {
-      "question": "Quel est le résultat de $\\int_1^e \\frac{1}{t} dt$ ?",
-      "options": [
-        "0",
-        "e",
-        "1",
-        "\\ln(e) - 1"
-      ],
+      "question": "Que vaut $\\int_2^2 (x^5 + e^x)\\,dx$ ?",
+      "options": ["$2$", "$e^2$", "$0$", "$32 + e^2$"],
       "correctIndex": 2,
-      "explanation": "Une primitive de $\\frac{1}{t}$ est $\\ln(t)$. $\\ln(e) - \\ln(1) = 1 - 0 = 1$."
+      "explanation": "Lorsque les deux bornes sont égales, $\\int_a^a f(t)\\,dt = F(a) - F(a) = 0$."
     },
     {
-      "question": "Comment calcule-t-on l'aire entre deux courbes $f$ et $g$ avec $f \\ge g$ sur $[a, b]$ ?",
-      "options": [
-        "\\int_a^b f(t)g(t) dt",
-        "\\int_a^b (f(t) + g(t)) dt",
-        "\\int_a^b (f(t) - g(t)) dt",
-        "\\left| \\int_a^b f(t) dt \\right|"
-      ],
+      "question": "Que vaut $\\int_0^1 e^x\\,dx$ ?",
+      "options": ["$e$", "$e - 1$", "$e + 1$", "$1$"],
+      "correctIndex": 1,
+      "explanation": "$[e^x]_0^1 = e^1 - e^0 = e - 1$."
+    },
+    {
+      "question": "Que vaut $\\int_1^e \\frac{1}{x}\\,dx$ ?",
+      "options": ["$e$", "$0$", "$1$", "$e - 1$"],
       "correctIndex": 2,
-      "explanation": "L'aire est l'intégrale de la différence de la fonction supérieure moins la fonction inférieure."
+      "explanation": "$[\\ln x]_1^e = \\ln e - \\ln 1 = 1 - 0 = 1$."
+    },
+    {
+      "question": "Si $\\int_0^2 f(x)\\,dx = 5$ et $\\int_2^5 f(x)\\,dx = -2$, que vaut $\\int_0^5 f(x)\\,dx$ ?",
+      "options": ["$7$", "$3$", "$-10$", "$2$"],
+      "correctIndex": 1,
+      "explanation": "Par la relation de Chasles : $\\int_0^5 f = \\int_0^2 f + \\int_2^5 f = 5 + (-2) = 3$."
+    },
+    {
+      "question": "Dans une IPP pour calculer $\\int_1^e x^2 \\ln x\\,dx$, quel est le meilleur choix pour $u(x)$ ?",
+      "options": ["$u(x) = x^2$", "$u(x) = \\ln x$", "$u(x) = x^2\\ln x$", "$u(x) = 1$"],
+      "correctIndex": 1,
+      "explanation": "On choisit toujours $u(x) = \\ln x$ afin de le dériver en $\\frac{1}{x}$ (qui se simplifie avec $x^3$)."
+    },
+    {
+      "question": "Si $f(x) \\le 0$ sur $[1 ; 4]$ et $\\int_1^4 f(x)\\,dx = -7$, quelle est l’aire entre $(\\mathcal{C}_f)$ et $(Ox)$ sur $[1 ; 4]$ (en u.a.) ?",
+      "options": ["$-7$", "$7$", "$0$", "$3$"],
+      "correctIndex": 1,
+      "explanation": "Une aire est toujours positive : $\\mathcal{A} = -\\int_1^4 f(x)\\,dx = +7\\text{ u.a.}$"
+    },
+    {
+      "question": "Quelle est la valeur moyenne de $f(x) = 2x$ sur $[0 ; 4]$ ?",
+      "options": ["$16$", "$4$", "$8$", "$2$"],
+      "correctIndex": 1,
+      "explanation": "$\\mu = \\frac{1}{4 - 0}\\int_0^4 2x\\,dx = \\frac{1}{4}[x^2]_0^4 = \\frac{16}{4} = 4$."
+    },
+    {
+      "question": "Si $G(x) = \\int_2^x \\frac{e^t}{t}\\,dt$ pour $x > 0$, que vaut $G'(x)$ ?",
+      "options": ["$\\frac{e^x}{x} - \\frac{e^2}{2}$", "$\\frac{e^x}{x}$", "$0$", "$e^x$"],
+      "correctIndex": 1,
+      "explanation": "La dérivée de $x \\mapsto \\int_a^x f(t)\\,dt$ est tout simplement $f(x)$."
+    },
+    {
+      "question": "Que vaut $\\int_1^0 2x\\,dx$ ?",
+      "options": ["$1$", "$-1$", "$2$", "$-2$"],
+      "correctIndex": 1,
+      "explanation": "$[x^2]_1^0 = 0^2 - 1^2 = -1$ (inverser les bornes change le signe)."
+    },
+    {
+      "question": "Si $f$ est paire et continue sur $[-a ; a]$, alors $\\int_{-a}^a f(t)\\,dt$ vaut :",
+      "options": ["$0$", "$2\\int_0^a f(t)\\,dt$", "$\\int_0^a f(t)\\,dt$", "$-2\\int_0^a f(t)\\,dt$"],
+      "correctIndex": 1,
+      "explanation": "Par symétrie par rapport à $(Oy)$, les deux moitiés s’additionnent (pour une fonction impaire, la somme vaut $0$)."
+    },
+    {
+      "question": "Si $2 \\le f(t) \\le 5$ sur $[1 ; 4]$, quel encadrement de $\\int_1^4 f(t)\\,dt$ est garanti ?",
+      "options": ["$2 \\le I \\le 5$", "$6 \\le I \\le 15$", "$8 \\le I \\le 20$", "$3 \\le I \\le 15$"],
+      "correctIndex": 1,
+      "explanation": "Longueur $b - a = 4 - 1 = 3$, donc $2 \\times 3 \\le I \\le 5 \\times 3$, soit $6 \\le I \\le 15$."
+    },
+    {
+      "question": "Dans un repère orthonormé d’unité $2\\text{ cm}$, si $\\int_a^b f(x)\\,dx = 3$ ($f \\ge 0$), l’aire en $\\text{cm}^2$ vaut :",
+      "options": ["$3\\text{ cm}^2$", "$6\\text{ cm}^2$", "$12\\text{ cm}^2$", "$9\\text{ cm}^2$"],
+      "correctIndex": 2,
+      "explanation": "$1\\text{ u.a.} = 2 \\times 2 = 4\\text{ cm}^2$, donc $\\mathcal{A} = 3 \\times 4 = 12\\text{ cm}^2$."
     }
   ],
   "fiche_memo": [
-    "Théorème fondamental : $\\int_a^b f(t) dt = F(b) - F(a)$ où $F$ est une primitive de $f$.",
-    "Linéarité : $\\int_a^b (\\alpha f + \\beta g) = \\alpha \\int_a^b f + \\beta \\int_a^b g$.",
-    "Relation de Chasles : $\\int_a^b f = \\int_a^c f + \\int_c^b f$.",
-    "Intégration par parties : $\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v$.",
-    "Inversion des bornes : $\\int_b^a f = - \\int_a^b f$.",
-    "Aire d'un domaine : $\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx$ en unités d'aire.",
-    "Volume de révolution : $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$."
+    "$\\int_a^b f(t)\\,dt = [F(t)]_a^b = F(b) - F(a)$ ; $\\int_b^a f = -\\int_a^b f$ ; Chasles : $\\int_a^c f + \\int_c^b f = \\int_a^b f$.",
+    "Positivité et comparaison (pour $a \\le b$) : $f \\le g \\implies \\int_a^b f \\le \\int_a^b g$.",
+    "Valeur moyenne sur $[a ; b]$ : $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$.",
+    "Intégration par parties (IPP) : $\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$ (priorité pour $u$ : $\\ln$ puis polynôme).",
+    "Aire entre $(\\mathcal{C}_f)$ et $(\\mathcal{C}_g)$ ($f \\ge g$) : $\\mathcal{A} = \\left(\\int_a^b [f(x) - g(x)]\\,dx\\right) \\times \\|\\vec{i}\\|\\|\\vec{j}\\|$.",
+    "Dérivée d’une fonction intégrale : $\\left(\\int_a^x f(t)\\,dt\\right)' = f(x)$."
   ],
   "lexique": [
-    {
-      "terme": "Primitive",
-      "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
-    },
-    {
-      "terme": "Intégrale définie",
-      "definition": "Nombre réel représentant l'aire algébrique sous la courbe d'une fonction entre deux bornes."
-    },
-    {
-      "terme": "Intégration par parties",
-      "definition": "Méthode de calcul d'intégrale découlant de la règle de dérivation d'un produit de fonctions."
-    },
-    {
-      "terme": "Relation de Chasles",
-      "definition": "Propriété permettant de décomposer une intégrale en la somme de deux intégrales sur des sous-intervalles contigus."
-    },
-    {
-      "terme": "Volume de révolution",
-      "definition": "Volume généré par la rotation d'une surface plane autour d'un axe de l'espace."
-    },
-    {
-      "terme": "Unités d'aire",
-      "definition": "Mesure de surface relative à l'aire du rectangle unitaire formé par les vecteurs de base du repère."
-    }
+    { "terme": "Intégrale définie", "definition": "Nombre réel $F(b) - F(a)$ associé à une fonction continue $f$ sur $[a ; b]$." },
+    { "terme": "Relation de Chasles", "definition": "Propriété d’additivité sur les bornes : $\\int_a^c f + \\int_c^b f = \\int_a^b f$." },
+    { "terme": "Intégration par parties (IPP)", "definition": "Méthode issue de $(uv)' = u'v + uv'$ permettant d’intégrer un produit de fonctions." },
+    { "terme": "Unité d’aire (u.a.)", "definition": "Aire du rectangle construit sur les vecteurs de base du repère : $\\|\\vec{i}\\| \\times \\|\\vec{j}\\|$." },
+    { "terme": "Valeur moyenne", "definition": "Réel $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$ représentant la hauteur moyenne de $f$ sur $[a ; b]$." },
+    { "terme": "Suite d’intégrales", "definition": "Suite $(I_n)$ définie par $I_n = \\int_a^b f_n(t)\\,dt$, étudiée par monotonie, encadrement et IPP." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Analyse",
-  "resume_court": "Etude approfondie du calcul intégral : lien avec les primitives, propriétés algébriques (linéarité, Chasles), méthode d'intégration par parties et applications géométriques aux aires et volumes."
+  "flashcards": [
+    { "tag": "IPP", "front": "Énoncer la formule d’intégration par parties entre $a$ et $b$.", "back": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$." },
+    { "tag": "Astuce IPP", "front": "Dans $\\int x^n \\ln x\\,dx$, choisit-on $u = x^n$ ou $u = \\ln x$ ?", "back": "TOUJOURS $u = \\ln x$ (car $(\\ln x)' = \\frac{1}{x}$ supprime le logarithme !)." },
+    { "tag": "Piège BAC", "front": "Dans un repère orthonormé d’unité $2\\text{ cm}$, combien vaut $1\\text{ u.a.}$ ?", "back": "$1\\text{ u.a.} = 2\\text{ cm} \\times 2\\text{ cm} = 4\\text{ cm}^2$ (et pas $2\\text{ cm}^2$ !)." },
+    { "tag": "Aire", "front": "Comment calculer l’aire si $(\\mathcal{C}_f)$ est en dessous de $(D) : y = ax + b$ sur $[a ; b]$ ?", "back": "On intègre « courbe du haut minus courbe du bas » : $\\int_a^b [(ax + b) - f(x)]\\,dx$." },
+    { "tag": "Fonction intégrale", "front": "Que vaut la dérivée de $G(x) = \\int_1^x e^{-t^2}\\,dt$ ?", "back": "$G'(x) = e^{-x^2}$ (inutile de connaître une primitive explicite !)." },
+    { "tag": "Suites d’intégrales", "front": "Comment montrer que $I_n = \\int_0^1 f_n(t)\\,dt$ est décroissante ?", "back": "En montrant que $f_{n+1}(t) - f_n(t) \\le 0$ pour tout $t \\in [0 ; 1]$, puis en intégrant entre $0$ et $1$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

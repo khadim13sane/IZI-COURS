@@ -1,149 +1,233 @@
 {
   "id": "tle-maths-04-logarithme-neperien",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 4,
   "titre_chapitre": "La fonction logarithme népérien (ln)",
-  "duree_heures": 8,
+  "resume_court": "Définition de $\\ln$ comme primitive de $\\frac{1}{x}$ sur $]0;+\\infty[$ s’annulant en $1$, propriétés algébriques, équations et inéquations logarithmiques, limites de croissances comparées, dérivation de $\\ln(u)$ et $\\ln|u|$, primitives de $\\frac{u'}{u}$ et logarithme décimal $\\log$.",
+  "duree_heures": 10,
   "objectifs_pedagogiques": [
-    "Maîtriser les propriétés algébriques de la fonction logarithme népérien sur l'intervalle ]0 ; +\\infty[",
-    "Connaître les limites usuelles et les croissances comparées associées à la fonction ln",
-    "Dériver et étudier des fonctions comportant le logarithme népérien",
-    "Résoudre rigoureusement des équations et inéquations en tenant compte du domaine de validité"
+    "Définir la fonction logarithme népérien $\\ln$ sur $]0 ; +\\infty[$ et utiliser ses propriétés algébriques (produit, quotient, puissance, racine).",
+    "Résoudre des équations et inéquations comportant $\\ln$ en respectant rigoureusement les conditions d’existence.",
+    "Connaître et appliquer les limites de référence et les croissances comparées ($\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = 1$).",
+    "Dériver $\\ln(u(x))$ et $\\ln|u(x)|$, reconnaître les primitives de $\\frac{u'}{u}$ et étudier une fonction contenant $\\ln$ (type BAC)."
   ],
   "prerequis": [
-    "Propriétés des fonctions dérivées et des primitives",
-    "Continuité et limites de fonctions",
-    "Fonction exponentielle népérienne"
+    "Notion de primitive et unicité avec condition initiale $F(1) = 0$ (Chapitre 3).",
+    "Limites, asymptotes, TVI et théorème de la bijection (Chapitre 1).",
+    "Dérivation d’une fonction composée $(g \\circ u)'$ (Chapitre 2)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Sur quel ensemble la fonction $x \\mapsto \\frac{1}{x}$ admet-elle une primitive s’annulant en $1$ ?",
+      "options": ["$\\mathbb{R}$", "$[0 ; +\\infty[$", "$]0 ; +\\infty[$", "$]-\\infty ; 0[$"],
+      "correctIndex": 2,
+      "explanation": "$x \\mapsto \\frac{1}{x}$ est continue sur l’intervalle $]0 ; +\\infty[$ qui contient $1$ : elle y admet une unique primitive s’annulant en $1$."
+    },
+    {
+      "question": "Pour quels réels $x$ l’expression $\\ln(2x - 6)$ existe-t-elle ?",
+      "options": ["$x \\ge 3$", "$x > 3$", "$x \\neq 3$", "$x > 0$"],
+      "correctIndex": 1,
+      "explanation": "L’argument d’un logarithme doit être STRICTEMENT positif : $2x - 6 > 0 \\iff x > 3$."
+    },
+    {
+      "question": "Que vaut $\\ln(1)$ ?",
+      "options": ["$1$", "$e$", "$0$", "$-1$"],
+      "correctIndex": 2,
+      "explanation": "Par définition même de $\\ln$, $\\ln(1) = 0$ (et $\\ln(e) = 1$)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Définition et propriétés algébriques",
-      "explication_complete": [
-        "La fonction exponentielle est continue et strictement croissante sur \\mathbb{R}, et réalise une bijection de \\mathbb{R} sur l'intervalle ]0 ; +\\infty[. Sa fonction réciproque est appelée fonction logarithme népérien, notée \\ln.",
-        "Par conséquent, pour tout réel $x > 0$ et pour tout réel $y$, l'égalité $y = \\ln(x)$ équivaut à $x = e^y$. De plus, on a la relation fondamentale $\\ln(e) = 1$ et $\\ln(1) = 0$.",
-        "Les propriétés algébriques découlent directement des propriétés de la fonction exponentielle. Elles permettent de transformer des produits en sommes, des quotients en différences et des puissances en produits."
+      "titre": "1. Définition et propriétés algébriques de la fonction $\\ln$",
+      "introduction": [
+        "La fonction $x \\mapsto \\frac{1}{x}$ n’avait pas encore de primitive dans le tableau des puissances (car $\\alpha = -1$ est exclu de $\\frac{x^{\\alpha+1}}{\\alpha+1}$). C’est précisément pour combler ce vide que l’on définit la fonction logarithme népérien $\\ln$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Propriétés algébriques fondamentales",
-          "contenu": "Pour tous réels strictement positifs $a$ et $b$, et pour tout entier relatif $n$ :\n1. $\\ln(a \\times b) = \\ln(a) + \\ln(b)$\n2. $\\ln\\left(\\frac{1}{b}\\right) = -\\ln(b)$\n3. $\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)$\n4. $\\ln(a^n) = n\\ln(a)$\n5. $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln(a)$"
+          "numero": "1.1",
+          "titre": "Définition et relation fonctionnelle fondamentale",
+          "contenu": [
+            "On appelle fonction logarithme népérien, notée $\\ln$, l’unique primitive de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s’annule en $1$. Ainsi, $\\ln$ est définie, continue et dérivable sur $]0 ; +\\infty[$, avec $\\ln(1) = 0$ et $\\ln'(x) = \\frac{1}{x} > 0$.",
+            "Propriété fondamentale : $\\ln$ transforme les produits en sommes ! Pour tous réels strictement positifs $a > 0$ et $b > 0$, $\\ln(a \\times b) = \\ln a + \\ln b$."
+          ],
+          "formules": [
+            "D_{\\ln} = ]0 ; +\\infty[, \\qquad \\ln(1) = 0, \\qquad \\forall x > 0,\\; (\\ln x)' = \\frac{1}{x}",
+            "\\ln(ab) = \\ln a + \\ln b, \\qquad \\ln\\left(\\frac{a}{b}\\right) = \\ln a - \\ln b, \\qquad \\ln\\left(\\frac{1}{b}\\right) = -\\ln b",
+            "\\ln(a^n) = n\\ln a \\quad (n \\in \\mathbb{Z}), \\qquad \\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la relation fondamentale $\\ln(ab) = \\ln a + \\ln b$",
+            "etapes": [
+              "Fixons $a > 0$ et considérons la fonction $g(x) = \\ln(ax) - \\ln(x)$ définie et dérivable sur $]0 ; +\\infty[$.",
+              "En dérivant $g$ (composée) : $g'(x) = \\frac{a}{ax} - \\frac{1}{x} = \\frac{1}{x} - \\frac{1}{x} = 0$ pour tout $x > 0$.",
+              "Comme $]0 ; +\\infty[$ est un intervalle, $g$ est constante : pour tout $x > 0$, $g(x) = g(1) = \\ln(a) - \\ln(1) = \\ln(a)$.",
+              "Pour $x = b > 0$, on obtient $\\ln(ab) - \\ln(b) = \\ln(a)$, soit $\\ln(ab) = \\ln a + \\ln b$."
+            ],
+            "conclusion": "Pour tous $a > 0$ et $b > 0$, $\\ln(ab) = \\ln a + \\ln b$."
+          },
+          "attention": "Piège classique : $\\ln(a + b)$ NE SE SIMPLIFIE PAS ! En particulier, $\\ln(a + b) \\neq \\ln a + \\ln b$. De même, $\\ln(x^2) = 2\\ln|x|$ sur $\\mathbb{R}^*$ (et non $2\\ln x$ si $x < 0$)."
         },
         {
-          "type": "METHODE",
-          "titre": "Simplification d'expressions logarithmiques",
-          "contenu": "Pour simplifier ou calculer la valeur d'une expression contenant des logarithmes, on commence toujours par déterminer son domaine de définition. Ensuite, on décompose les nombres à l'intérieur du logarithme en facteurs premiers pour appliquer les règles sur les produits, quotients et puissances."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Simplification de A",
-          "contenu": "Soit $A = \\ln(8) + \\ln(2) - 3\\ln(2)$. Calculons $A$.\nOn sait que $8 = 2^3$. Donc $\\ln(8) = \\ln(2^3) = 3\\ln(2)$.\nAlors $A = 3\\ln(2) + \\ln(2) - 3\\ln(2) = \\ln(2)$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Erreurs fréquentes",
-          "contenu": "Il ne faut jamais confondre $\\ln(a + b)$ avec $\\ln(a) + \\ln(b)$. Aucune formule algébrique simple n'existe pour le logarithme d'une somme. De même, veillez à toujours vérifier que les arguments des logarithmes sont strictement positifs avant toute manipulation."
+          "numero": "1.2",
+          "titre": "Nombre $e$, signe de $\\ln x$ et résolution d’équations/inéquations",
+          "contenu": [
+            "Comme $\\ln$ est continue et strictement croissante de $-\\infty$ à $+\\infty$ sur $]0 ; +\\infty[$, elle réalise une bijection de $]0 ; +\\infty[$ sur $\\mathbb{R}$. Il existe donc un unique réel noté $e$ (nombre d’Euler, $e \\approx 2,718$) tel que $\\ln(e) = 1$.",
+            "De la stricte croissance de $\\ln$, on déduit immédiatement le signe de $\\ln x$ ainsi que les règles de résolution des équations et inéquations logarithmiques."
+          ],
+          "formules": [
+            "\\ln x < 0 \\iff 0 < x < 1 \\qquad | \\qquad \\ln x = 0 \\iff x = 1 \\qquad | \\qquad \\ln x > 0 \\iff x > 1",
+            "\\text{Pour } a > 0, b > 0 : \\quad \\ln a = \\ln b \\iff a = b \\quad \\text{et} \\quad \\ln a < \\ln b \\iff a < b"
+          ],
+          "methode": {
+            "titre": "Résoudre une équation ou inéquation avec $\\ln$ sans perdre de points",
+            "etapes": [
+              "1. Déterminer d’abord le domaine de validité $D_V$ : TOUS les arguments à l’intérieur des $\\ln$ doivent être strictement positifs.",
+              "2. Regrouper les logarithmes à l’aide de $\\ln A + \\ln B = \\ln(AB)$ et $k = \\ln(e^k)$ pour obtenir $\\ln(U) = \\ln(V)$ ou $\\ln(U) \\le \\ln(V)$.",
+              "3. Supprimer les $\\ln$ par stricte croissance et résoudre l’équation/inéquation algébrique obtenue.",
+              "4. Ne conserver QUE les solutions appartenant au domaine de validité $D_V$ !"
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Résoudre $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$",
+              "enonce": "Résoudre dans $\\mathbb{R}$ l’équation $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$.",
+              "etapes": [
+                "Domaine de validité : $x - 1 > 0$ et $x + 2 > 0 \\iff x > 1$, donc $D_V = ]1 ; +\\infty[$.",
+                "Sur $D_V$ : $\\ln[(x - 1)(x + 2)] = \\ln 4 \\iff (x - 1)(x + 2) = 4 \\iff x^2 + x - 6 = 0$.",
+                "Factorisation : $(x + 3)(x - 2) = 0 \\iff x = -3$ ou $x = 2$.",
+                "Tri avec $D_V$ : $-3 \\notin ]1 ; +\\infty[$ (rejeté), $2 \\in ]1 ; +\\infty[$ (retenu)."
+              ],
+              "conclusion": "$S = \\{2\\}$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\ln(ab) = \\ln(a) + \\ln(b)",
-        "\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)",
-        "\\ln(a^n) = n\\ln(a)"
       ]
     },
     {
-      "titre": "2. Étude analytique : dérivée et variations",
-      "explication_complete": [
-        "Puisque la fonction logarithme népérien est la réciproque de la fonction exponentielle, elle hérite de ses propriétés de dérivabilité. La fonction $\\ln$ est dérivable, et par conséquent continue, sur l'intervalle ouvert ]0 ; +\\infty[.",
-        "Le calcul de la dérivée montre que pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$. Comme $x > 0$, cette dérivée est strictement positive sur tout l'intervalle ]0 ; +\\infty[.",
-        "Cette stricte positivité de la dérivée démontre que la fonction logarithme népérien est strictement croissante sur ]0 ; +\\infty[."
+      "titre": "2. Limites fondamentales, croissances comparées et courbe de $\\ln$",
+      "introduction": [
+        "La fonction $\\ln$ croît infiniment lentement en $+\\infty$ : n’importe quelle puissance positive $x^n$ ($n > 0$) l’emporte sur $\\ln x$ en $+\\infty$ comme en $0^+$. Ces théorèmes de croissances comparées reviennent dans presque tous les sujets du BAC."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Dérivée de la fonction ln et fonctions composées",
-          "contenu": "1. Pour tout $x \\in ]0 ; +\\infty[$, $\\ln'(x) = \\frac{1}{x}$.\n2. Si une fonction $u$ est dérivable et strictement positive sur un intervalle $I$, alors la fonction $\\ln(u)$ est dérivable sur $I$ et sa dérivée est $(\\ln(u))' = \\frac{u'}{u}$.\n3. Plus généralement, si $u$ ne s'annule pas sur $I$, la fonction $\\ln(|u|)$ a pour dérivée $\\frac{u'}{u}$."
+          "numero": "2.1",
+          "titre": "Tableau des limites usuelles et croissances comparées",
+          "contenu": [
+            "En $0^+$, $\\ln x$ tend vers $-\\infty$ : l’axe des ordonnées ($x = 0$) est asymptote verticale à la courbe $(\\mathcal{C}_{\\ln})$. En $+\\infty$, $\\ln x$ tend vers $+\\infty$ mais $\\frac{\\ln x}{x} \\to 0$ : la courbe présente une branche parabolique de direction l’axe des abscisses $(Ox)$."
+          ],
+          "tableau": {
+            "headers": ["Limite à connaître par cœur", "Valeur", "Interprétation / Usage"],
+            "rows": [
+              ["$\\lim_{x \\to 0^+} \\ln x$", "$-\\infty$", "Asymptote verticale $x = 0$"],
+              ["$\\lim_{x \\to +\\infty} \\ln x$", "$+\\infty$", "Croissance non bornée"],
+              ["$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^n}$ ($n > 0$)", "$0$", "Croissance comparée : $x^n$ domine $\\ln x$"],
+              ["$\\lim_{x \\to 0^+} x^n \\ln x$ ($n > 0$)", "$0^-$", "Croissance comparée en $0^+$"],
+              ["$\\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x}$", "$1$", "Nombre dérivé de $\\ln(1+x)$ en $0$"],
+              ["$\\lim_{x \\to 1} \\frac{\\ln x}{x - 1}$", "$1$", "Nombre dérivé de $\\ln x$ en $1$"]
+            ]
+          },
+          "demonstration": {
+            "titre": "Déduction de $\\lim_{x \\to 0^+} x\\ln x = 0$ à partir de $\\lim_{X \\to +\\infty} \\frac{\\ln X}{X} = 0$",
+            "etapes": [
+              "Pour $x > 0$, posons $X = \\frac{1}{x}$. Lorsque $x \\to 0^+$, on a $X \\to +\\infty$.",
+              "Alors $x\\ln x = \\frac{1}{X} \\ln\\left(\\frac{1}{X}\\right) = -\\frac{\\ln X}{X}$.",
+              "Comme $\\lim_{X \\to +\\infty} \\frac{\\ln X}{X} = 0$, on obtient $\\lim_{x \\to 0^+} x\\ln x = 0$."
+            ],
+            "conclusion": "$\\lim_{x \\to 0^+} x\\ln x = 0$."
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Recherche d'une primitive de type u'/u",
-          "contenu": "Pour trouver une primitive d'une fonction rationnelle de la forme $\\frac{u'(x)}{u(x)}$ sur un intervalle où $u$ est strictement positive, on reconnaît immédiatement la forme $\\ln(u(x)) + K$."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Dérivation d'une fonction composée",
-          "contenu": "Soit $f$ définie sur $]1 ; +\\infty[$ par $f(x) = \\ln(x^2 - 1)$.\nPosons $u(x) = x^2 - 1$. Sur $]1 ; +\\infty[$, $u(x) > 0$. $u$ est dérivable et $u'(x) = 2x$.\nPar conséquent, $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{2x}{x^2 - 1}$."
+          "numero": "2.2",
+          "titre": "Levée de formes indéterminées avec $\\ln$",
+          "contenu": [
+            "Pour lever une forme indéterminée comportant $\\ln x$ en $+\\infty$ (comme $x - 3\\ln x$ ou $\\frac{x + \\ln x}{2x - 1}$), le réflexe est de factoriser par le terme dominant $x$ afin de faire apparaître $\\frac{\\ln x}{x} \\to 0$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : $\\lim_{x \\to +\\infty} (x - 2\\ln x)$ et $\\lim_{x \\to 0^+} (x^2 - x\\ln x)$",
+              "enonce": "Calculer $\\lim_{x \\to +\\infty} (x - 2\\ln x)$ et $\\lim_{x \\to 0^+} (x^2 - x\\ln x)$.",
+              "etapes": [
+                "1) Pour $x > 0$, $x - 2\\ln x = x\\left(1 - 2\\frac{\\ln x}{x}\\right)$. Comme $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, la parenthèse tend vers $1$ et $x \\to +\\infty$, donc la limite est $+\\infty$.",
+                "2) En $0^+$, $x^2 \\to 0$ et $x\\ln x \\to 0$, donc $\\lim_{x \\to 0^+} (x^2 - x\\ln x) = 0$."
+              ],
+              "conclusion": "$+\\infty$ en $+\\infty$ et $0$ en $0^+$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "(\\ln(x))' = \\frac{1}{x}",
-        "(\\ln(u))' = \\frac{u'}{u}"
       ]
     },
     {
-      "titre": "3. Limites usuelles et croissances comparées",
-      "explication_complete": [
-        "L'étude aux bornes de l'ensemble de définition ]0 ; +\\infty[ met en évidence deux limites fondamentales : en $0^+$, la fonction tend vers $-\\infty$, et en $+\\infty$, elle tend vers $+\\infty$ de manière très lente.",
-        "Les croissances comparées permettent de lever certaines indéterminations impliquant des puissances de $x$, la fonction exponentielle et la fonction logarithme népérien.",
-        "Ces outils sont indispensables pour l'étude complète des branches infinies et des asymptotes des courbes représentatives."
+      "titre": "3. Dérivée de $\\ln(u)$, $\\ln|u|$ et primitives de $\\frac{u'}{u}$",
+      "introduction": [
+        "La dérivée de $\\ln(u)$ et sa lecture inverse (primitive de $\\frac{u'}{u}$) sont au cœur des calculs d’analyse et d’intégration en Terminale S."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Limites de référence",
-          "contenu": "1. $\\lim_{x \\to 0^+} \\ln(x) = -\\infty$\n2. $\\lim_{x \\to +\\infty} \\ln(x) = +\\infty$\n3. Croissances comparées :\n- Pour tout entier $n \\ge 1$, $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0$\n- $\\lim_{x \\to 0^+} x^n \\ln(x) = 0$"
+          "numero": "3.1",
+          "titre": "Dérivation de $\\ln(u)$ et de $\\ln|u|$",
+          "contenu": [
+            "Si $u$ est dérivable et strictement positive sur un intervalle $I$, alors $\\ln(u)$ est dérivable sur $I$ et $(\\ln u)' = \\frac{u'}{u}$.",
+            "Plus généralement, si $u$ est dérivable et ne s’annule pas sur $I$ (même si $u$ est négative !), alors $\\ln|u|$ est dérivable sur $I$ et sa dérivée vaut toujours $(\\ln|u|)' = \\frac{u'}{u}$."
+          ],
+          "formules": [
+            "(\\ln u)' = \\frac{u'}{u} \\quad (u > 0), \\qquad (\\ln|u|)' = \\frac{u'}{u} \\quad (u \\neq 0)"
+          ],
+          "attention": "Si $u(x) < 0$ sur $I$, la dérivée de $\\ln(-u(x))$ vaut $\\frac{-u'(x)}{-u(x)} = \\frac{u'(x)}{u(x)}$ : les signes « $-$ » se simplifient !"
         },
         {
-          "type": "METHODE",
-          "titre": "Levée d'indétermination par croissance comparée",
-          "contenu": "Face à une forme indéterminée du type $\\frac{\\ln(x)}{x}$ en $+\\infty$, on utilise directement le résultat de cours ou on procède par changement de variable si l'expression comporte des puissances particulières."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul d'une limite avec ln",
-          "contenu": "Calculons $\\lim_{x \\to +\\infty} (x - \\ln(x))$.\nOn factorise par $x$ : $x - \\ln(x) = x\\left(1 - \\frac{\\ln(x)}{x}\\right)$.\nOr $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0$ (croissance comparée). Donc par produit, $\\lim_{x \\to +\\infty} (x - \\ln(x)) = +\\infty$."
+          "numero": "3.2",
+          "titre": "Primitives de la forme $\\frac{u'}{u}$",
+          "contenu": [
+            "Par lecture inverse, toute fonction de la forme $\\frac{u'}{u}$ (où $u$ ne s’annule pas sur un intervalle $I$) admet pour primitive $F(x) = \\ln|u(x)|$ sur $I$.",
+            "On utilise en particulier cette formule pour trouver une primitive de $\\tan x = \\frac{\\sin x}{\\cos x} = -\\frac{(\\cos x)'}{\\cos x}$, qui donne $-\\ln|\\cos x|$ !"
+          ],
+          "formules": [
+            "\\text{Primitive de } \\frac{u'}{u} \\text{ sur } I : \\quad F(x) = \\ln|u(x)| + C",
+            "\\text{Primitive de } \\tan x : \\quad F(x) = -\\ln|\\cos x| + C"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Primitive de $f(x) = \\frac{x}{x^2 + 4}$ et $g(x) = \\frac{1}{2x - 3}$",
+              "enonce": "Déterminer une primitive de $f$ sur $\\mathbb{R}$ et de $g$ sur $]-\\infty ; \\frac{3}{2}[$.",
+              "etapes": [
+                "1) $u(x) = x^2 + 4 > 0$, $u'(x) = 2x$. $f(x) = \\frac{1}{2} \\cdot \\frac{2x}{x^2 + 4} \\implies F(x) = \\frac{1}{2}\\ln(x^2 + 4)$.",
+                "2) Sur $]-\\infty ; \\frac{3}{2}[$, $2x - 3 < 0$. $g(x) = \\frac{1}{2} \\cdot \\frac{2}{2x - 3} \\implies G(x) = \\frac{1}{2}\\ln|2x - 3| = \\frac{1}{2}\\ln(3 - 2x)$."
+              ],
+              "conclusion": "$F(x) = \\frac{1}{2}\\ln(x^2 + 4)$ et $G(x) = \\frac{1}{2}\\ln(3 - 2x)$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\lim_{x \\to 0^+} \\ln(x) = -\\infty",
-        "\\lim_{x \\to +\\infty} \\ln(x) = +\\infty",
-        "\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0"
       ]
     },
     {
-      "titre": "4. Équations, inéquations et systèmes",
-      "explication_complete": [
-        "La résolution d'équations ou d'inéquations comportant des logarithmes népériens requiert une rigueur absolue quant au domaine de validité. Toute solution trouvée doit appartenir strictement à l'ensemble de définition initial.",
-        "L'injectivité de la fonction logarithme népérien permet de transformer une équation de la forme $\\ln(A) = \\ln(B)$ en l'équation algébrique $A = B$, à condition que $A > 0$ et $B > 0$.",
-        "Pour les inéquations, la stricte croissance de la fonction permet de conserver le sens des inégalités lors de l'application de l'exponentielle ou de la comparaison des logarithmes."
+      "titre": "4. Logarithme décimal $\\log$ et applications scientifiques",
+      "introduction": [
+        "En Chimie (calcul du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$), en Acoustique (décibels) et en Sismologie (échelle de Richter), on utilise le logarithme décimal $\\log$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Équivalences fondamentales",
-          "contenu": "Pour tous réels $A > 0$ et $B > 0$ :\n1. $\\ln(A) = \\ln(B) \\iff A = B$\n2. $\\ln(A) \\le \\ln(B) \\iff A \\le B$\n3. $\\ln(A) = b \\iff A = e^b$"
+          "numero": "4.1",
+          "titre": "Définition et propriétés du logarithme décimal $\\log$",
+          "contenu": [
+            "Pour tout $x > 0$, le logarithme décimal de $x$ est défini par $\\log(x) = \\frac{\\ln(x)}{\\ln(10)}$. Il vérifie les mêmes règles algébriques que $\\ln$, avec la propriété remarquable $\\log(10^n) = n$ pour tout $n \\in \\mathbb{Z}$."
+          ],
+          "formules": [
+            "\\log(x) = \\frac{\\ln x}{\\ln 10}, \\qquad \\log(1) = 0, \\qquad \\log(10) = 1, \\qquad \\log(10^n) = n"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Étapes de résolution d'une équation avec ln",
-          "contenu": "1. Déterminer l'ensemble de définition (domaine de validité) où tous les arguments des logarithmes sont strictement positifs.\n2. Regrouper les termes logarithmiques en utilisant les propriétés algébriques pour se ramener à $\\ln(A) = \\ln(B)$ ou $\\ln(A) = c$.\n3. Appliquer l'équivalence et résoudre l'équation algébrique.\n4. Conclure en intersectionnant les solutions obtenues avec le domaine de validité."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Résolution d'une équation",
-          "contenu": "Résoudre dans $\\mathbb{R}$ l'équation : $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$.\n1. Domaine de validité : $x - 1 > 0$ et $x + 2 > 0 \\iff x > 1$. Donc $D = ]1 ; +\\infty[$.\n2. L'équation devient : $\\ln((x - 1)(x + 2)) = \\ln(4)$.\n3. Par injectivité : $(x - 1)(x + 2) = 4 \\iff x^2 + x - 2 = 4 \\iff x^2 + x - 6 = 0$.\n4. Le discriminant est $\\Delta = 1 - 4(1)(-6) = 25$. Les racines sont $x_1 = \\frac{-1-5}{2} = -3$ et $x_2 = \\frac{-1+5}{2} = 2$.\n5. Seul $x = 2$ appartient à $D$. L'ensemble solution est $S = \\{2\\}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Oubli du domaine de validité",
-          "contenu": "Ne jamais omettre de préciser l'ensemble de définition au tout début de la résolution. Accepter une valeur négative ou nulle pour un argument de logarithme invalide l'exercice."
+          "numero": "4.2",
+          "titre": "Inégalité de concavité $\\ln x \\le x - 1$",
+          "contenu": [
+            "Comme $\\ln''(x) = -\\frac{1}{x^2} < 0$ sur $]0 ; +\\infty[$, la fonction $\\ln$ est strictement concave : sa courbe est située entièrement EN DESSOUS de sa tangente au point d’abscisse $1$ (d’équation $y = x - 1$). On en déduit l’inégalité classique : pour tout $x > 0$, $\\ln x \\le x - 1$ (avec égalité uniquement pour $x = 1$)."
+          ],
+          "formules": [
+            "\\forall x > 0, \\qquad \\ln x \\le x - 1"
+          ]
         }
-      ],
-      "formules": [
-        "\\ln(A) = \\ln(B) \\implies A = B \\text{ (sur } ]0;+\\infty[ \\text{)}",
-        "\\ln(x) = b \\iff x = e^b"
       ]
     }
   ],
@@ -151,167 +235,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calculs de base et simplifications",
-      "enonce": "Simplifier les expressions suivantes en précisant le domaine de validité :\na) $A = \\ln(e^3) + \\ln\\left(\\frac{1}{e^2}\\right)$\nb) $B = \\ln(75) - 2\\ln(5) + \\ln\\left(\\frac{1}{3}\\right)$",
+      "titre": "Simplification d’expressions logarithmiques",
+      "enonce": "Exprimer en fonction de $\\ln 2$ et $\\ln 3$ les nombres suivants :\n$A = \\ln 24 - \\ln 9 + \\ln\\left(\\frac{1}{8}\\right)$ et $B = \\ln(\\sqrt{12}) + 2\\ln\\left(\\frac{3}{2}\\right)$.",
       "corrige_etapes": [
-        "Pour l'expression A : $\\ln(e^3) = 3$ et $\\ln(e^{-2}) = -2$. Ainsi $A = 3 - 2 = 1$.",
-        "Pour l'expression B : le domaine de validité est $\\mathbb{R}_+$ car les arguments sont des constantes strictement positives.",
-        "On décompose $75$ en facteurs premiers : $75 = 3 \\times 5^2$.",
-        "On applique les propriétés : $B = \\ln(3) + 2\\ln(5) - 2\\ln(5) - \\ln(3) = 0$."
+        "1) $A = \\ln(2^3 \\times 3) - \\ln(3^2) - \\ln(2^3) = (3\\ln 2 + \\ln 3) - 2\\ln 3 - 3\\ln 2 = -\\ln 3$.",
+        "2) $B = \\frac{1}{2}\\ln(4 \\times 3) + 2(\\ln 3 - \\ln 2) = \\frac{1}{2}(2\\ln 2 + \\ln 3) + 2\\ln 3 - 2\\ln 2 = \\ln 2 + \\frac{1}{2}\\ln 3 + 2\\ln 3 - 2\\ln 2 = \\frac{5}{2}\\ln 3 - \\ln 2$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Étude d'une fonction log à Dakar",
-      "enonce": "Une entreprise de transport à Dakar modélise son chiffre d'affaires (en millions de FCFA) par la fonction $f$ définie sur $]0 ; 10]$ par $f(t) = t^2 \\ln(t)$. Déterminer la fonction dérivée $f'$ et étudier son signe sur l'intervalle d'étude.",
+      "titre": "Équations et inéquations avec $\\ln$",
+      "enonce": "Résoudre dans $\\mathbb{R}$ :\n1) $\\ln(2x - 1) = \\ln(x + 3)$\n2) $(\\ln x)^2 - 3\\ln x + 2 = 0$\n3) $\\ln(3x - 2) \\le 0$",
       "corrige_etapes": [
-        "La fonction $f$ est un produit de deux fonctions dérivables sur $]0 ; 10]$ : $u(t) = t^2$ et $v(t) = \\ln(t)$.",
-        "On a $u'(t) = 2t$ et $v'(t) = \\frac{1}{t}$.",
-        "D'après la formule de dérivée d'un produit $(uv)' = u'v + uv'$ : $f'(t) = 2t\\ln(t) + t^2 \\times \\frac{1}{t} = 2t\\ln(t) + t = t(2\\ln(t) + 1)$.",
-        "Pour tout $t \\in ]0 ; 10]$, $t > 0$. Le signe de $f'(t)$ est donc celui de $2\\ln(t) + 1$.",
-        "$2\\ln(t) + 1 > 0 \\iff \\ln(t) > -\\frac{1}{2} \\iff t > e^{-1/2} = \\frac{1}{\\sqrt{e}}$."
+        "1) Domaine : $2x - 1 > 0$ et $x + 3 > 0 \\iff x > \\frac{1}{2}$. Puis $2x - 1 = x + 3 \\iff x = 4 > \\frac{1}{2}$, donc $S = \\{4\\}$.",
+        "2) Domaine : $x > 0$. Posons $X = \\ln x$ : $X^2 - 3X + 2 = 0 \\iff (X - 1)(X - 2) = 0 \\iff \\ln x = 1$ ou $\\ln x = 2$, soit $S = \\{e ; e^2\\}$.",
+        "3) Domaine : $x > \\frac{2}{3}$. $\\ln(3x - 2) \\le \\ln 1 \\iff 3x - 2 \\le 1 \\iff x \\le 1$. Donc $S = \\left]\\frac{2}{3} ; 1\\right]$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Résolution d'une équation logarithmique",
-      "enonce": "Résoudre dans $\\mathbb{R}$ l'équation suivante : $\\ln(x) + \\ln(x - 3) = \\ln(4x - 12)$.",
+      "type": "Application",
+      "titre": "Calcul de limites avec croissances comparées",
+      "enonce": "Calculer :\n1) $\\lim_{x \\to +\\infty} \\frac{2x - 3\\ln x}{x + 1}$\n2) $\\lim_{x \\to 0^+} (x\\ln x - 2x + 3)$\n3) $\\lim_{x \\to +\\infty} \\ln\\left(\\frac{3x + 1}{x + 2}\\right)$",
       "corrige_etapes": [
-        "1. Détermination du domaine de validité : on doit avoir $x > 0$, $x - 3 > 0$ et $4x - 12 > 0$. Cela donne $x > 3$. Le domaine est $D = ]3 ; +\\infty[$.",
-        "2. Transformation du membre de gauche : $\\ln(x(x - 3)) = \\ln(4x - 12)$.",
-        "3. Par injectivité de la fonction ln : $x(x - 3) = 4x - 12$.",
-        "4. Développement et mise sous forme canonique : $x^2 - 3x = 4x - 12 \\iff x^2 - 7x + 12 = 0$.",
-        "5. Calcul du discriminant : $\\Delta = (-7)^2 - 4(1)(12) = 49 - 48 = 1$.",
-        "6. Racines : $x_1 = \\frac{7 - 1}{2} = 3$ et $x_2 = \\frac{7 + 1}{2} = 4$.",
-        "7. Comparaison avec le domaine $D = ]3 ; +\\infty[$ : $3$ est exclu car l'intervalle est ouvert en $3$. Seul $x = 4$ convient. $S = \\{4\\}$."
+        "1) On factorise par $x$ : $\\frac{2 - 3\\frac{\\ln x}{x}}{1 + \\frac{1}{x}} \\xrightarrow[x \\to +\\infty]{} \\frac{2 - 0}{1 + 0} = 2$.",
+        "2) $\\lim_{0^+} x\\ln x = 0$, donc $\\lim_{x \\to 0^+} (x\\ln x - 2x + 3) = 3$.",
+        "3) $\\lim_{x \\to +\\infty} \\frac{3x + 1}{x + 2} = 3$ et $\\ln$ est continue en $3$, donc la limite vaut $\\ln 3$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Problème type Baccalauréat - Étude complète",
-      "enonce": "Soit la fonction $g$ définie sur $]0 ; +\\infty[$ par $g(x) = 1 - x + x\\ln(x)$.\n1. Calculer les limites de $g$ en $0^+$ et en $+\\infty$.\n2. Calculer $g'(x)$ et en déduire le sens de variation de $g$.\n3. Dresser le tableau de variations complet de $g$.",
+      "type": "Approfondissement",
+      "titre": "Primitives de la forme $\\frac{u'}{u}$",
+      "enonce": "Déterminer une primitive de :\n1) $f(x) = \\frac{3x^2}{x^3 + 2}$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{1}{x\\ln x}$ sur $]1 ; +\\infty[$",
       "corrige_etapes": [
-        "1. Limite en $0^+$ : $\\lim_{x \\to 0^+} x\\ln(x) = 0$ (croissance comparée). Comme $\\lim_{x \\to 0^+} (1 - x) = 1$, on a $\\lim_{x \\to 0^+} g(x) = 1$.",
-        "Limite en $+\\infty$ : $g(x) = 1 + x(\\ln(x) - 1)$. Comme $\\lim_{x \\to +\\infty} x = +\\infty$ et $\\lim_{x \\to +\\infty} (\\ln(x) - 1) +\\infty$, par produit $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
-        "2. Dérivée : $g'(x) = 0 - 1 + (1\\ln(x) + x \\times \\frac{1}{x}) = -1 + \\ln(x) + 1 = \\ln(x)$.",
-        "3. Signe de $g'(x)$ : $\\ln(x) > 0 \\iff x > 1$. La fonction $g$ est donc décroissante sur $]0 ; 1]$ et croissante sur $[1 ; +\\infty[$.",
-        "4. Valeur minimale : $g(1) = 1 - 1 + 1\\ln(1) = 0$."
+        "1) $u(x) = x^3 + 2$, $u'(x) = 3x^2$. Sur un intervalle où $x^3 + 2 \\neq 0$, $F(x) = \\ln|x^3 + 2|$ (sur $]-\\sqrt[3]{2} ; +\\infty[$, $F(x) = \\ln(x^3 + 2)$).",
+        "2) Sur $]1 ; +\\infty[$, posons $u(x) = \\ln x > 0$, alors $u'(x) = \\frac{1}{x}$. Donc $g(x) = \\frac{u'(x)}{u(x)} \\implies G(x) = \\ln(\\ln x)$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Étude complète de $f(x) = x - 1 - 2\\ln x$ (type BAC S2)",
+      "enonce": "Soit $f(x) = x - 1 - 2\\ln x$ sur $]0 ; +\\infty[$.\n1) Calculer les limites de $f$ en $0^+$ et en $+\\infty$.\n2) Calculer $f'(x)$ et dresser le tableau de variations de $f$.\n3) Montrer que l’équation $f(x) = 0$ admet exactement deux solutions : $x_1 = 1$ et une seconde solution $\\alpha \\in ]3 ; 4[$.",
+      "corrige_etapes": [
+        "1) En $0^+$, $-2\\ln x \\to +\\infty$, donc $\\lim_{0^+} f = +\\infty$ (asymptote verticale $x = 0$). En $+\\infty$, $f(x) = x\\left(1 - \\frac{1}{x} - 2\\frac{\\ln x}{x}\\right) \\to +\\infty$.",
+        "2) $f'(x) = 1 - \\frac{2}{x} = \\frac{x - 2}{x}$. $f$ décroît sur $]0 ; 2]$ et croît sur $[2 ; +\\infty[$. Minimum absolu $f(2) = 1 - 2\\ln 2 \\approx -0,39 < 0$.",
+        "3) Sur $]0 ; 2]$, $f$ décroît strictement de $+\\infty$ à $f(2) < 0$ : unique solution $x_1 = 1$ (car $f(1) = 0$). Sur $[2 ; +\\infty[$, $f$ croît strictement de $f(2) < 0$ à $+\\infty$ : unique solution $\\alpha > 2$. Comme $f(3) = 2 - 2\\ln 3 \\approx -0,20 < 0$ et $f(4) = 3 - 4\\ln 2 \\approx +0,23 > 0$, on a bien $3 < \\alpha < 4$."
       ],
       "necessite_schema": true,
-      "description_schema": "Courbe représentative de la fonction g montrant un minimum en (1, 0) et une asymptote verticale cachée par la limite finie en 0."
+      "description_schema": "Courbe de f(x) = x - 1 - 2ln(x) sur ]0 ; +inf[ avec asymptote verticale x = 0, minimum en (2 ; 1 - 2ln2) et deux intersections avec (Ox) en x = 1 et alpha dans ]3 ; 4[."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Application en chimie et finances (Sénégal)",
+      "enonce": "1) Une solution d’acide chlorhydrique au laboratoire du lycée a une concentration $[\\text{H}_3\\text{O}^+] = 2 \\times 10^{-3}\\text{ mol/L}$. Calculer son $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$ (on donne $\\log 2 \\approx 0,30$).\n2) Un capital placé à $6\\%$ l’an à intérêts composés double lorsque $(1,06)^n = 2$. Calculer $n$ à l’aide de $\\ln$ ($\\ln 2 \\approx 0,693$, $\\ln 1,06 \\approx 0,0583$).",
+      "corrige_etapes": [
+        "1) $\\text{pH} = -\\log(2 \\times 10^{-3}) = -(\\log 2 - 3) = 3 - \\log 2 \\approx 3 - 0,30 = 2,70$.",
+        "2) $(1,06)^n = 2 \\iff n\\ln(1,06) = \\ln 2 \\iff n = \\frac{\\ln 2}{\\ln 1,06} \\approx \\frac{0,693}{0,0583} \\approx 11,89$, soit $12$ années entières."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'ensemble de définition de la fonction f définie par f(x) = ln(2 - 3x) ?",
-      "options": [
-        "\\mathbb{R}",
-        "]-\\infty ; \\frac{2}{3}[",
-        "]\\frac{2}{3} ; +\\infty[",
-        "[0 ; +\\infty["
-      ],
+      "question": "Quel est l’ensemble de définition de $f(x) = \\ln(5 - x)$ ?",
+      "options": ["$]5 ; +\\infty[$", "$]-\\infty ; 5[$", "$]-\\infty ; 5]$", "$\\mathbb{R} \\setminus \\{5\\}$"],
       "correctIndex": 1,
-      "explanation": "L'argument du logarithme doit être strictement positif : $2 - 3x > 0 \\iff 3x < 2 \\iff x < \\frac{2}{3}$. L'intervalle est donc $]-\\infty ; \\frac{2}{3}[$."
+      "explanation": "Il faut $5 - x > 0 \\iff x < 5$, soit $]-\\infty ; 5[$."
     },
     {
-      "question": "Que vaut la limite de \\frac{\\ln(x)}{x} lorsque x tend vers +\\infty ?",
-      "options": [
-        "+\\infty",
-        "-\\infty",
-        "0",
-        "1"
-      ],
+      "question": "Que vaut $\\ln(e^3) - \\ln\\left(\\frac{1}{e}\\right)$ ?",
+      "options": ["$2$", "$3$", "$4$", "$e^4$"],
       "correctIndex": 2,
-      "explanation": "C'est un résultat fondamental de croissance comparée : la puissance l'emporte sur le logarithme en $+\\infty$, la limite est donc 0."
+      "explanation": "$\\ln(e^3) = 3$ et $-\\ln(e^{-1}) = +1$, donc $3 + 1 = 4$."
     },
     {
-      "question": "Quelle est la dérivée de la fonction f(x) = \\ln(x^2 + 1) sur \\mathbb{R} ?",
-      "options": [
-        "\\frac{1}{x^2 + 1}",
-        "\\frac{2x}{x^2 + 1}",
-        "\\frac{2x}{2x}",
-        "2x\\ln(x^2 + 1)"
-      ],
+      "question": "Pour $x < 0$, quelle est l’écriture correcte de $\\ln(x^2)$ ?",
+      "options": ["$2\\ln(x)$", "$2\\ln(-x)$", "$-2\\ln(-x)$", "N’existe pas"],
       "correctIndex": 1,
-      "explanation": "On applique la formule $(\\ln(u))' = \\frac{u'}{u}$ avec $u(x) = x^2 + 1$, d'où $u'(x) = 2x$. La dérivée est $\\frac{2x}{x^2 + 1}$."
+      "explanation": "Pour $x < 0$, $x^2 > 0$ donc $\\ln(x^2) = 2\\ln|x| = 2\\ln(-x)$."
     },
     {
-      "question": "Quelle est la solution de l'équation ln(x) = 2 dans \\mathbb{R} ?",
-      "options": [
-        "x = 2",
-        "x = \\ln(2)",
-        "x = e^2",
-        "x = \\sqrt{e}"
-      ],
+      "question": "Que vaut $\\lim_{x \\to 0^+} x\\ln x$ ?",
+      "options": ["$-\\infty$", "$+\\infty$", "$0$", "$-1$"],
       "correctIndex": 2,
-      "explanation": "Par définition de la réciproque, $\\ln(x) = 2 \\iff x = e^2$."
+      "explanation": "Limite de croissance comparée fondamentale : $\\lim_{x \\to 0^+} x\\ln x = 0$."
     },
     {
-      "question": "Parmi ces propositions, laquelle est fausse pour tous a > 0 et b > 0 ?",
-      "options": [
-        "\\ln(ab) = \\ln(a) + \\ln(b)",
-        "\\ln(a+b) = \\ln(a) + \\ln(b)",
-        "\\ln(a^n) = n\\ln(a)",
-        "\\ln(1/a) = -\\ln(a)"
-      ],
+      "question": "Que vaut $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^2}$ ?",
+      "options": ["$0$", "$1$", "$+\\infty$", "$\\frac{1}{2}$"],
+      "correctIndex": 0,
+      "explanation": "En $+\\infty$, toute puissance positive $x^n$ l’emporte sur $\\ln x$."
+    },
+    {
+      "question": "Que vaut $\\lim_{x \\to 0} \\frac{\\ln(1 + 2x)}{x}$ ?",
+      "options": ["$0$", "$1$", "$2$", "$\\frac{1}{2}$"],
+      "correctIndex": 2,
+      "explanation": "$\\frac{\\ln(1 + 2x)}{x} = 2 \\cdot \\frac{\\ln(1 + 2x)}{2x} \\xrightarrow[x \\to 0]{} 2 \\times 1 = 2$."
+    },
+    {
+      "question": "Quelle est la dérivée de $f(x) = \\ln(x^2 + 1)$ sur $\\mathbb{R}$ ?",
+      "options": ["$\\frac{1}{x^2 + 1}$", "$\\frac{2x}{x^2 + 1}$", "$\\frac{2}{x^2 + 1}$", "$2x\\ln(x^2 + 1)$"],
       "correctIndex": 1,
-      "explanation": "Le logarithme d'une somme n'est pas égal à la somme des logarithmes. Cette proposition est fausse."
+      "explanation": "$(\\ln u)' = \\frac{u'}{u} = \\frac{2x}{x^2 + 1}$."
     },
     {
-      "question": "Quelle est la valeur de \\ln(1) ?",
-      "options": [
-        "1",
-        "e",
-        "0",
-        "-\\infty"
-      ],
+      "question": "Une primitive de $f(x) = \\frac{1}{3x + 1}$ sur $\\left]-\\frac{1}{3} ; +\\infty\\right[$ est :",
+      "options": ["$\\ln(3x + 1)$", "$3\\ln(3x + 1)$", "$\\frac{1}{3}\\ln(3x + 1)$", "$-\\frac{1}{(3x + 1)^2}$"],
       "correctIndex": 2,
-      "explanation": "Par définition, puisque $e^0 = 1$, on a $\\ln(1) = 0$."
+      "explanation": "$\\frac{1}{3x + 1} = \\frac{1}{3} \\cdot \\frac{3}{3x + 1} \\mapsto \\frac{1}{3}\\ln(3x + 1)$."
+    },
+    {
+      "question": "Quelles sont les solutions de $\\ln(x) \\ge 1$ ?",
+      "options": ["$[0 ; +\\infty[$", "$[1 ; +\\infty[$", "$[e ; +\\infty[$", "$]0 ; e]$"],
+      "correctIndex": 2,
+      "explanation": "$\\ln x \\ge \\ln e \\iff x \\ge e$."
+    },
+    {
+      "question": "La fonction $\\ln$ est sur $]0 ; +\\infty[$ :",
+      "options": ["Convexe", "Concave", "Affine", "Périodique"],
+      "correctIndex": 1,
+      "explanation": "$\\ln''(x) = -\\frac{1}{x^2} < 0$, donc $\\ln$ est strictement concave (d’où $\\ln x \\le x - 1$)."
+    },
+    {
+      "question": "Une primitive de $\\tan(x)$ sur $\\left]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}\\right[$ est :",
+      "options": ["$\\ln(\\cos x)$", "$-\\ln(\\cos x)$", "$\\ln(\\sin x)$", "$\\frac{1}{\\cos^2 x}$"],
+      "correctIndex": 1,
+      "explanation": "$\\tan x = -\\frac{-\\sin x}{\\cos x} = -\\frac{(\\cos x)'}{\\cos x} \\mapsto -\\ln(\\cos x)$ (car $\\cos x > 0$ sur l’intervalle)."
+    },
+    {
+      "question": "Que vaut $\\log(10^{-4})$ ?",
+      "options": ["$4$", "$-4$", "$\\frac{1}{4}$", "$-4\\ln 10$"],
+      "correctIndex": 1,
+      "explanation": "Par définition du logarithme décimal, $\\log(10^n) = n$, donc $\\log(10^{-4}) = -4$."
     }
   ],
   "fiche_memo": [
-    "La fonction ln est définie, continue et strictement croissante sur ]0 ; +\\infty[.",
-    "Propriétés algébriques clés : \\ln(ab) = \\ln(a) + \\ln(b), \\ln(a/b) = \\ln(a) - \\ln(b), \\ln(a^n) = n\\ln(a).",
-    "Limites aux bornes : \\lim_{x \\to 0^+} \\ln(x) = -\\infty$ et \\lim_{x \\to +\\infty} \\ln(x) = +\\infty$.",
-    "Dérivée usuelle : (\\ln(x))' = \\frac{1}{x} et dérivée composée : (\\ln(u))' = \\frac{u'}{u}.",
-    "Croissance comparée essentielle : \\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0 pour tout n \\ge 1.",
-    "Toujours déterminer le domaine de validité (arguments > 0) avant de résoudre une équation avec ln."
+    "$\\ln$ est définie sur $]0 ; +\\infty[$, $\\ln 1 = 0$, $\\ln e = 1$, $(\\ln x)' = \\frac{1}{x} > 0$.",
+    "Règles algébriques ($a, b > 0$) : $\\ln(ab) = \\ln a + \\ln b$, $\\ln(a/b) = \\ln a - \\ln b$, $\\ln(a^n) = n\\ln a$.",
+    "Limites clés : $\\lim_{0^+} \\ln x = -\\infty$, $\\lim_{+\\infty} \\ln x = +\\infty$, $\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, $\\lim_0 \\frac{\\ln(1+x)}{x} = 1$.",
+    "Dérivées : $(\\ln u)' = \\frac{u'}{u}$ ($u > 0$) et $(\\ln|u|)' = \\frac{u'}{u}$ ($u \\neq 0$).",
+    "Primitive de $\\frac{u'}{u}$ sur un intervalle où $u \\neq 0$ : $\\ln|u| + C$.",
+    "Inégalité de concavité : $\\forall x > 0,\\; \\ln x \\le x - 1$. Logarithme décimal : $\\log(x) = \\frac{\\ln x}{\\ln 10}$."
   ],
   "lexique": [
-    {
-      "terme": "Logarithme népérien",
-      "definition": "Fonction réciproque de la fonction exponentielle népérienne, notée ln."
-    },
-    {
-      "terme": "Domaine de validité",
-      "definition": "Ensemble des valeurs pour lesquelles les expressions sous le logarithme sont strictement positives."
-    },
-    {
-      "terme": "Croissance comparée",
-      "definition": "Étude comparative de la vitesse de variation à l'infini entre fonctions polynomiales, exponentielles et logarithmiques."
-    },
-    {
-      "terme": "Injectivité",
-      "definition": "Propriété d'une fonction pour laquelle des images égales impliquent des antécédents égaux."
-    },
-    {
-      "terme": "Fonction réciproque",
-      "definition": "Fonction qui inverse l'action d'une bijection initiale, transformant l'ensemble de départ en ensemble d'arrivée."
-    },
-    {
-      "terme": "Primitive",
-      "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
-    }
+    { "terme": "Logarithme népérien ($\\ln$)", "definition": "Unique primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s’annule en $1$." },
+    { "terme": "Nombre d’Euler ($e$)", "definition": "Unique réel strictement positif tel que $\\ln(e) = 1$ ($e \\approx 2,71828$)." },
+    { "terme": "Croissance comparée", "definition": "Théorème affirmant que toute puissance $x^n$ ($n > 0$) l’emporte sur $\\ln x$ en $+\\infty$ et en $0^+$." },
+    { "terme": "Domaine de validité ($D_V$)", "definition": "Ensemble des réels rendant strictement positifs tous les arguments de logarithmes d’une équation." },
+    { "terme": "Logarithme décimal ($\\log$)", "definition": "Fonction définie sur $]0 ; +\\infty[$ par $\\log(x) = \\frac{\\ln x}{\\ln 10}$, vérifiant $\\log(10^n) = n$." },
+    { "terme": "Concavité de $\\ln$", "definition": "Propriété issue de $\\ln''(x) = -\\frac{1}{x^2} < 0$, impliquant que la courbe reste sous ses tangentes." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Analyse",
-  "resume_court": "Chapitre complet sur la fonction logarithme népérien : propriétés algébriques, dérivation, limites, croissances comparées et résolution d'équations."
+  "flashcards": [
+    { "tag": "Définition", "front": "Comment est définie la fonction $\\ln$ en Terminale ?", "back": "C’est l’unique primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui vérifie $\\ln(1) = 0$." },
+    { "tag": "Piège BAC", "front": "Quelle est la 1re étape obligatoire avant de résoudre $\\ln(x - 1) + \\ln(x + 2) = \\ln 4$ ?", "back": "Poser le domaine de validité : $x - 1 > 0$ ET $x + 2 > 0 \\iff x > 1$ (sinon on garde la fausse racine $-3$ !)." },
+    { "tag": "Croissances comparées", "front": "Donner les 3 limites fondamentales de $\\ln$ en $0^+$, $+\\infty$ et $0$.", "back": "$\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, et $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = 1$." },
+    { "tag": "Primitives", "front": "Quelle est une primitive de $\\frac{u'}{u}$ sur un intervalle où $u$ ne s’annule pas ?", "back": "$\\ln|u(x)| + C$ (avec valeur absolue si $u$ est négatif !)." },
+    { "tag": "Concavité", "front": "Quelle inégalité célèbre découle de la concavité de $\\ln$ en $1$ ?", "back": "Pour tout $x > 0$, $\\ln x \\le x - 1$ (la courbe est sous sa tangente en $1$)." },
+    { "tag": "Chimie / Maths", "front": "Comment relier $\\log(x)$ et $\\ln(x)$ ?", "back": "$\\log(x) = \\frac{\\ln(x)}{\\ln(10)}$ (et $\\log(10^n) = n$)." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -1,93 +1,241 @@
 {
   "id": "tle-maths-03-primitives-tableau",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 3,
   "titre_chapitre": "Primitives et reconnaissance de formes usuelles",
-  "duree_heures": 6,
+  "resume_court": "Définition et existence d’une primitive sur un intervalle, unicité avec condition initiale $F(x_0) = y_0$, tableau complet des primitives usuelles et composées ($u'u^n$, $\\frac{u'}{\\sqrt{u}}$, $\\frac{u'}{u^n}$, trigonométrie), linéarisation et décomposition en éléments simples.",
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Reconnaître toutes les formes usuelles de primitives (u'u^n, u'/\\sqrt{u}, u'/u, u'e^u, trigonométriques)",
-    "Transformer une fonction pour l'amener à une forme intégrable",
-    "Déterminer l'unique primitive satisfaisant une condition initiale F(x_0) = y_0"
+    "Définir une primitive d’une fonction $f$ sur un intervalle $I$ et justifier l’existence et l’unicité de la primitive vérifiant $F(x_0) = y_0$.",
+    "Connaître et appliquer sans erreur le tableau des primitives usuelles et des formes composées ($u'u^n$, $\\frac{u'}{u^n}$, $\\frac{u'}{\\sqrt{u}}$, $u'\\cos u$, $u'\\sin u$).",
+    "Transformer une expression (ajustement de constante multiplicative, décomposition en éléments simples, linéarisation trigonométrique) pour reconnaître une forme primitivable.",
+    "Vérifier systématiquement toute primitive trouvée en la redérivant."
   ],
   "prerequis": [
-    "Dérivation des fonctions usuelles et composées",
-    "Opérations sur les fonctions dérivables",
-    "Notion de continuité sur un intervalle"
+    "Maîtrise complète des règles de dérivation et de dérivation des fonctions composées (Chapitre 2).",
+    "Formules trigonométriques de duplication ($\\cos(2x) = 2\\cos^2 x - 1 = 1 - 2\\sin^2 x$, $\\sin(2x) = 2\\sin x\\cos x$).",
+    "Division euclidienne et identification de coefficients de polynômes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $F$ est une primitive de $f$ sur un intervalle $I$, quelle relation est vraie sur $I$ ?",
+      "options": ["$f'(x) = F(x)$", "$F'(x) = f(x)$", "$F(x) = f(x) + C$", "$F'(x) = 0$"],
+      "correctIndex": 1,
+      "explanation": "Par définition, $F$ est une primitive de $f$ sur $I$ si $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$."
+    },
+    {
+      "question": "Quelle est une primitive de $f(x) = 3x^2 - 4x + 5$ sur $\\mathbb{R}$ ?",
+      "options": ["$6x - 4$", "$x^3 - 2x^2 + 5x$", "$3x^3 - 4x^2 + 5x$", "$x^3 - 4x^2 + 5x$"],
+      "correctIndex": 1,
+      "explanation": "On vérifie en dérivant : $(x^3 - 2x^2 + 5x)' = 3x^2 - 4x + 5 = f(x)$."
+    },
+    {
+      "question": "Deux primitives d’une même fonction $f$ sur un INTERVALLE $I$ diffèrent :",
+      "options": ["D’un facteur multiplicatif", "D’une fonction affine", "D’une constante réelle $C$", "Elles sont toujours identiques"],
+      "correctIndex": 2,
+      "explanation": "$(G - F)' = f - f = 0$ sur l’intervalle $I$, donc $G(x) - F(x) = C$ (constante)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Définitions et premières propriétés des primitives",
-      "explication_complete": [
-        "Soit $f$ une fonction définie sur un intervalle $I$ de $\\mathbb{R}$. On appelle primitive de $f$ sur $I$ toute fonction $F$ dérivable sur $I$ telle que pour tout $x \\in I$, $F'(x) = f(x)$.",
-        "Cette notion fondamentale constitue l'opération inverse de la dérivation. Cependant, la détermination d'une primitive n'est pas unique. En effet, si $F$ est une primitive de $f$ sur $I$, alors pour toute constante réelle $c$, la fonction $G$ définie par $G(x) = F(x) + c$ est également une primitive de $f$ sur $I$, car $G'(x) = F'(x) + 0 = f(x)$.",
-        "C'est pourquoi l'ensemble des primitives d'une fonction continue sur un intervalle est caractérisé à une constante additive près."
+      "titre": "1. Définition, existence et unicité d’une primitive",
+      "introduction": [
+        "Rechercher une primitive est l’opération inverse de la dérivation. Ce chapitre constitue la passerelle indispensable vers le calcul intégral et la résolution des équations différentielles au Baccalauréat."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Unicité de la primitive avec condition initiale",
-          "contenu": "Si $f$ admet une primitive sur un intervalle $I$, alors elle en admet une infinité. Si de plus on impose une condition initiale de la forme $F(x_0) = y_0$ (où $x_0 \\in I$ et $y_0 \\in \\mathbb{R}$), alors il existe une et une seule primitive $F$ de $f$ sur $I$ vérifiant cette condition."
+          "numero": "1.1",
+          "titre": "Définition et structure de l’ensemble des primitives sur un intervalle",
+          "contenu": [
+            "Soit $f$ une fonction définie sur un intervalle $I$. On appelle primitive de $f$ sur $I$ toute fonction $F$ dérivable sur $I$ telle que, pour tout $x \\in I$, $F'(x) = f(x)$.",
+            "Théorème fondamental (admis) : toute fonction continue sur un intervalle $I$ admet au moins une primitive sur $I$. Si $F_0$ est une primitive particulière de $f$ sur $I$, alors l’ensemble de toutes les primitives de $f$ sur $I$ est constitué des fonctions $F(x) = F_0(x) + C$ où $C \\in \\mathbb{R}$."
+          ],
+          "formules": [
+            "F \\text{ primitive de } f \\text{ sur } I \\iff \\forall x \\in I,\\; F'(x) = f(x)",
+            "\\text{Toutes les primitives sur } I : \\quad F(x) = F_0(x) + C \\quad (C \\in \\mathbb{R})"
+          ],
+          "demonstration": {
+            "titre": "Pourquoi deux primitives sur un intervalle $I$ diffèrent d’une constante",
+            "etapes": [
+              "Soient $F$ et $G$ deux primitives de $f$ sur un intervalle $I$.",
+              "La fonction $H = G - F$ est dérivable sur $I$ et $H'(x) = G'(x) - F'(x) = f(x) - f(x) = 0$ pour tout $x \\in I$.",
+              "Or une fonction de dérivée nulle sur un INTERVALLE $I$ est constante : il existe $C \\in \\mathbb{R}$ tel que $G(x) = F(x) + C$."
+            ],
+            "conclusion": "Sur un intervalle $I$, connaître UNE primitive $F_0$ permet de connaître TOUTES les primitives ($F_0 + C$)."
+          },
+          "attention": "Le résultat « diffèrent d’une constante » exige que $I$ soit un INTERVALLE ! Sur $\\mathbb{R}^* = ]-\\infty ; 0[ \\cup ]0 ; +\\infty[$ (réunion de deux intervalles), la constante peut être différente sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$."
         },
         {
-          "type": "METHODE",
-          "titre": "Détermination d'une primitive avec condition initiale",
-          "contenu": "Pour trouver l'unique primitive $F$ de $f$ sur $I$ telle que $F(x_0) = y_0$, on procède en deux étapes : 1. On détermine la forme générale de la primitive $F_0(x) + c$ sur $I$. 2. On résout l'équation $F_0(x_0) + c = y_0$ d'inconnue $c$ pour obtenir la valeur exacte de la constante."
+          "numero": "1.2",
+          "titre": "Unicité de la primitive vérifiant une condition initiale $F(x_0) = y_0$",
+          "contenu": [
+            "Si $f$ est continue sur un intervalle $I$, pour tout couple $(x_0 ; y_0) \\in I \\times \\mathbb{R}$, il existe une UNIQUE primitive $F$ de $f$ sur $I$ telle que $F(x_0) = y_0$.",
+            "Pour la déterminer, on cherche d’abord une primitive générale $F(x) = F_0(x) + C$, puis on résout l’équation $F_0(x_0) + C = y_0$ pour fixer la constante $C$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Primitive de $f(x) = 3x^2 - 2x + 1$ vérifiant $F(1) = 4$",
+              "enonce": "Déterminer l’unique primitive $F$ de $f$ sur $\\mathbb{R}$ telle que $F(1) = 4$.",
+              "etapes": [
+                "Les primitives de $f$ sur $\\mathbb{R}$ sont de la forme $F(x) = x^3 - x^2 + x + C$ ($C \\in \\mathbb{R}$).",
+                "Condition initiale : $F(1) = 1^3 - 1^2 + 1 + C = 1 + C = 4 \\implies C = 3$."
+              ],
+              "conclusion": "$F(x) = x^3 - x^2 + x + 3$ (vérification : $F'(x) = 3x^2 - 2x + 1$ et $F(1) = 4$)."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "F'(x) = f(x)",
-        "G(x) = F(x) + c",
-        "F(x_0) = y_0"
       ]
     },
     {
-      "titre": "2. Tableau général des primitives composées",
-      "explication_complete": [
-        "La maîtrise du calcul intégral et des équations différentielles repose essentiellement sur la capacité à reconnaître les formes composées issues des formules de dérivation. Lorsqu'on cherche la primitive d'une fonction $f$, il est rare qu'elle se présente sous une forme élémentaire directe.",
-        "Il est donc indispensable de faire apparaître le produit de la dérivée d'une fonction interne $u$ par la fonction évaluée en $u$. Le tableau ci-dessous synthétise les formes usuelles à mémoriser parfaitement pour les épreuves du baccalauréat."
+      "titre": "2. Tableau des primitives usuelles et des formes composées",
+      "introduction": [
+        "La rapidité en calcul intégral dépend de votre capacité à reconnaître instantanément les formes composées $u'u^n$, $\\frac{u'}{u^n}$ et $\\frac{u'}{\\sqrt{u}}$ en ajustant si besoin un coefficient constant."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formules fondamentales des primitives composées",
-          "contenu": "Soit $u$ une fonction dérivable sur un intervalle $I$. \n- $u' u^n$ a pour primitive $\\frac{1}{n+1} u^{n+1}$ (pour $n \\in \\mathbb{R} \\setminus \\{-1\\}$)\n- $\\frac{u'}{u^2}$ a pour primitive $-\\frac{1}{u}$\n- $\\frac{u'}{\\sqrt{u}}$ a pour primitive $2\\sqrt{u}$ (sur $I$ où $u > 0$)\n- $\\frac{u'}{u}$ a pour primitive $\\ln(|u|)$ (sur $I$ où $u \\neq 0$)\n- $u' e^u$ a pour primitive $e^u$"
+          "numero": "2.1",
+          "titre": "Primitives des fonctions élémentaires",
+          "contenu": [
+            "Chaque ligne du tableau des primitives se lit simplement en inversant le tableau des dérivées. En cas de doute à l’examen, redérivez toujours votre proposition : si vous ne retrouvez pas $f(x)$, corrigez immédiatement le coefficient !"
+          ],
+          "tableau": {
+            "headers": ["Fonction $f(x)$", "Une primitive $F(x)$", "Intervalle de validité"],
+            "rows": [
+              ["$k$ (constante)", "$kx$", "$\\mathbb{R}$"],
+              ["$x^n$ ($n \\in \\mathbb{N}$)", "$\\frac{x^{n+1}}{n+1}$", "$\\mathbb{R}$"],
+              ["$\\frac{1}{x^n}$ ($n \\ge 2$)", "$-\\frac{1}{(n-1)x^{n-1}}$", "$]-\\infty;0[$ ou $]0;+\\infty[$"],
+              ["$\\frac{1}{\\sqrt{x}}$", "$2\\sqrt{x}$", "$]0 ; +\\infty[$"],
+              ["$x^\\alpha$ ($\\alpha \\in \\mathbb{R} \\setminus \\{-1\\}$)", "$\\frac{x^{\\alpha+1}}{\\alpha+1}$", "$]0 ; +\\infty[$"],
+              ["$\\cos(ax+b)$ ($a \\neq 0$)", "$\\frac{1}{a}\\sin(ax+b)$", "$\\mathbb{R}$"],
+              ["$\\sin(ax+b)$ ($a \\neq 0$)", "$-\\frac{1}{a}\\cos(ax+b)$", "$\\mathbb{R}$"],
+              ["$\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$", "$\\tan x$", "$\\left]-\\frac{\\pi}{2}+k\\pi ; \\frac{\\pi}{2}+k\\pi\\right[$"]
+            ]
+          },
+          "attention": "Attention au signe de la primitive de $\\sin x$ : c’est $-\\cos x$ (car $(-\\cos x)' = +\\sin x$), alors que la primitive de $\\cos x$ est $+\\sin x$ !"
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application de la forme $u'u^n$",
-          "contenu": "Déterminer les primitives de la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = 6x(3x^2 - 1)^4$.",
-          "conclusion": "En posant $u(x) = 3x^2 - 1$, on a $u'(x) = 6x$. La fonction s'écrit $u'(x)(u(x))^4$. Une primitive est donc $\\frac{1}{5}(3x^2 - 1)^5 + c$ avec $c \\in \\mathbb{R}$."
+          "numero": "2.2",
+          "titre": "Reconnaissance des formes composées ($u'u^n$, $\\frac{u'}{\\sqrt{u}}$, $\\frac{u'}{u^n}$)",
+          "contenu": [
+            "Lorsqu’une fonction n’est pas directement dans le tableau élémentaire, on cherche un bloc intérieur $u(x)$ dont la dérivée $u'(x)$ apparaît (à une constante multiplicative près) en facteur.",
+            "Règle d’or : on peut toujours multiplier et diviser par une CONSTANTE non nulle $k$ ($f = \\frac{1}{k} \\cdot (k f)$), mais on ne peut JAMAIS sortir une variable $x$ d’une primitive !"
+          ],
+          "tableau": {
+            "headers": ["Forme reconnue", "Une primitive $F$", "Condition sur $u$"],
+            "rows": [
+              ["$u' \\cdot u^n$ ($n \\in \\mathbb{N}$)", "$\\frac{u^{n+1}}{n+1}$", "$u$ dérivable sur $I$"],
+              ["$\\frac{u'}{u^n}$ ($n \\ge 2$)", "$-\\frac{1}{(n-1)u^{n-1}}$", "$u$ ne s’annule pas sur $I$"],
+              ["$\\frac{u'}{\\sqrt{u}}$", "$2\\sqrt{u}$", "$u(x) > 0$ sur $I$"],
+              ["$u' \\cdot \\cos(u)$", "$\\sin(u)$", "$u$ dérivable sur $I$"],
+              ["$u' \\cdot \\sin(u)$", "$-\\cos(u)$", "$u$ dérivable sur $I$"]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple 1 (Ajustement de constante) : $f(x) = x(x^2 + 1)^3$",
+              "enonce": "Déterminer une primitive de $f(x) = x(x^2 + 1)^3$ sur $\\mathbb{R}$.",
+              "etapes": [
+                "Posons $u(x) = x^2 + 1$, alors $u'(x) = 2x$.",
+                "On fait apparaître $2x$ en écrivant $f(x) = \\frac{1}{2} \\cdot (2x)(x^2 + 1)^3 = \\frac{1}{2} u'(x) u(x)^3$.",
+                "Une primitive de $u'u^3$ est $\\frac{u^4}{4}$, donc $F(x) = \\frac{1}{2} \\cdot \\frac{(x^2 + 1)^4}{4} = \\frac{1}{8}(x^2 + 1)^4$."
+              ],
+              "conclusion": "$F(x) = \\frac{1}{8}(x^2 + 1)^4$ (vérification : $F'(x) = \\frac{1}{8} \\cdot 4(2x)(x^2+1)^3 = x(x^2+1)^3$)."
+            },
+            {
+              "titre": "Exemple 2 (Forme $\\frac{u'}{\\sqrt{u}}$) : $g(x) = \\frac{3x}{\\sqrt{x^2 + 5}}$",
+              "enonce": "Déterminer une primitive de $g$ sur $\\mathbb{R}$.",
+              "etapes": [
+                "Posons $u(x) = x^2 + 5 > 0$, alors $u'(x) = 2x$.",
+                "On écrit $g(x) = \\frac{3}{2} \\cdot \\frac{2x}{\\sqrt{x^2 + 5}} = \\frac{3}{2} \\cdot \\frac{u'(x)}{\\sqrt{u(x)}}$.",
+                "Comme une primitive de $\\frac{u'}{\\sqrt{u}}$ est $2\\sqrt{u}$, on obtient $G(x) = \\frac{3}{2} \\cdot 2\\sqrt{x^2 + 5} = 3\\sqrt{x^2 + 5}$."
+              ],
+              "conclusion": "$G(x) = 3\\sqrt{x^2 + 5}$."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\int u'(x)[u(x)]^n dx = \\frac{1}{n+1}[u(x)]^{n+1} + c",
-        "\\int \\frac{u'(x)}{u(x)} dx = \\ln(|u(x)|) + c",
-        "\\int u'(x)e^{u(x)} dx = e^{u(x)} + c"
       ]
     },
     {
-      "titre": "3. Techniques de transformation et linéarisation",
-      "explication_complete": [
-        "Dans de nombreux cas, la fonction à intégrer ne présente pas immédiatement une forme usuelle. Il faut alors transformer l'expression algébrique ou trigonométrique.",
-        "Pour les fonctions trigonométriques, on utilise les formules de linéarisation issues d'Euler ou de la trigonométrie classique (comme $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$). Pour les fractions rationnelles, la décomposition en éléments simples est l'outil privilégié en classe terminale scientifique."
+      "titre": "3. Techniques avancées : trigonométrie et fractions rationnelles",
+      "introduction": [
+        "Certaines fonctions au Baccalauréat S1/S2 nécessitent une transformation algébrique ou trigonométrique préalable avant d’appliquer le tableau des primitives."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Domaine de validité",
-          "contenu": "Veillez toujours à préciser l'intervalle $I$ sur lequel la primitive est déterminée, en particulier lorsqu'il s'agit de fonctions logarithmiques $\\ln(|u(x)|)$ ou rationnelles dont le dénominateur peut s'annuler."
+          "numero": "3.1",
+          "titre": "Linéarisation des puissances de $\\cos x$ et $\\sin x$",
+          "contenu": [
+            "Pour trouver une primitive de $\\cos^2 x$, $\\sin^2 x$ ou $\\cos^3 x$, on évite toute erreur en transformant les produits/puissances en somme de termes simples (linéarisation) ou en isolant un facteur $\\cos x$ / $\\sin x$ pour former $u'u^n$."
+          ],
+          "formules": [
+            "\\cos^2 x = \\frac{1 + \\cos(2x)}{2}, \\qquad \\sin^2 x = \\frac{1 - \\cos(2x)}{2}",
+            "\\cos^3 x = \\cos x (1 - \\sin^2 x) = \\cos x - \\cos x \\sin^2 x"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Primitive de $f(x) = \\cos^2 x$ et $g(x) = \\cos^3 x$",
+              "enonce": "Déterminer une primitive sur $\\mathbb{R}$ de $f(x) = \\cos^2 x$ et de $g(x) = \\cos^3 x$.",
+              "etapes": [
+                "1) $f(x) = \\frac{1}{2} + \\frac{1}{2}\\cos(2x) \\implies F(x) = \\frac{x}{2} + \\frac{1}{4}\\sin(2x)$.",
+                "2) $g(x) = \\cos x - \\cos x \\sin^2 x$. En posant $u(x) = \\sin x$ ($u'(x) = \\cos x$), une primitive de $\\cos x \\sin^2 x$ est $\\frac{\\sin^3 x}{3}$.",
+                "Donc $G(x) = \\sin x - \\frac{1}{3}\\sin^3 x$."
+              ],
+              "conclusion": "$F(x) = \\frac{x}{2} + \\frac{1}{4}\\sin(2x)$ et $G(x) = \\sin x - \\frac{1}{3}\\sin^3 x$."
+            }
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Linéarisation pour les fonctions trigonométriques",
-          "contenu": "Pour intégrer $\\cos^2(x)$, on ne dispose pas directement de $u'u^n$ évident. On transforme l'écriture en utilisant $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$, ce qui permet d'intégrer terme à terme."
+          "numero": "3.2",
+          "titre": "Décomposition de fractions rationnelles",
+          "contenu": [
+            "Une fraction rationnelle du type $\\frac{ax^2 + bx + c}{(x - r)^2}$ peut être écrite sous la forme $a + \\frac{\\alpha}{x - r} + \\frac{\\beta}{(x - r)^2}$ (ou $ax + b + \\frac{c}{(x - r)^2}$), dont chaque terme s’intègre immédiatement grâce au tableau."
+          ],
+          "demonstration": {
+            "titre": "Méthode de décomposition pour $f(x) = \\frac{x^2 + 1}{(x - 1)^2}$",
+            "etapes": [
+              "On fait apparaître $(x - 1)$ au numérateur : $x = (x - 1) + 1$, donc $x^2 + 1 = ((x - 1) + 1)^2 + 1 = (x - 1)^2 + 2(x - 1) + 2$.",
+              "En divisant par $(x - 1)^2$ : $f(x) = 1 + \\frac{2}{x - 1} + \\frac{2}{(x - 1)^2}$.",
+              "Sur $]1 ; +\\infty[$, les deux termes $\\frac{2}{x-1}$ (qui donnera $2\\ln(x-1)$ au Chapitre 4) et $\\frac{2}{(x-1)^2}$ (qui donne $-\\frac{2}{x-1}$) deviennent immédiatement primitivables."
+            ],
+            "conclusion": "La décomposition transforme une fraction complexe en somme de termes élémentaires."
+          },
+          "attention": "Ne jamais tenter de primitiver un produit en faisant le produit des primitives : $(FG)' = F'G + FG' \\neq F'G'$ !"
         }
+      ]
+    },
+    {
+      "titre": "4. Vérification et liens avec la physique et l’analyse",
+      "introduction": [
+        "En Physique (cinématique : passage de l’accélération $a(t)$ à la vitesse $v(t)$ puis à la position $x(t)$), déterminer la primitive vérifiant les conditions initiales est une compétence quotidienne en Terminale S."
       ],
-      "formules": [
-        "\\cos^2(x) = \\frac{1+\\cos(2x)}{2}",
-        "\\sin^2(x) = \\frac{1-\\cos(2x)}{2}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Méthode de contrôle systématique par dérivation",
+          "contenu": [
+            "L’avantage exceptionnel des primitives est que vous pouvez vérifier votre réponse à 100 % sur votre brouillon en quelques secondes : il suffit de dériver $F(x)$ et de vérifier qu’on retrouve exactement $f(x)$, puis de vérifier $F(x_0) = y_0$."
+          ],
+          "methode": {
+            "titre": "Contrôle en 2 étapes avant de recopier au propre",
+            "etapes": [
+              "1. Dériver $F(x)$ et vérifier l’égalité exacte $F'(x) = f(x)$ (en particulier les signes et les fractions).",
+              "2. Si une condition initiale $F(x_0) = y_0$ est demandée, remplacer $x$ par $x_0$ dans $F(x)$ et vérifier qu’on trouve bien $y_0$."
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Application en cinématique (chute libre)",
+          "contenu": [
+            "Si un mobile lâché à $t = 0$ d’une hauteur $h_0$ sans vitesse initiale subit une accélération verticale constante $a(t) = -g$, alors $v(t)$ est l’unique primitive de $-g$ telle que $v(0) = 0$, soit $v(t) = -gt$. De même, $z(t)$ est l’unique primitive de $-gt$ telle que $z(0) = h_0$, soit $z(t) = -\\frac{1}{2}gt^2 + h_0$."
+          ],
+          "formules": [
+            "a(t) = -g \\implies v(t) = -gt + v_0 \\implies z(t) = -\\frac{1}{2}gt^2 + v_0 t + z_0"
+          ]
+        }
       ]
     }
   ],
@@ -95,143 +243,172 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance directe de formes usuelles",
-      "enonce": "Déterminer une primitive de chacune des fonctions suivantes sur l'intervalle $I$ précisé :\n1. $f_1(x) = \\frac{2x}{(x^2+3)^3}$ sur $\\mathbb{R}$.\n2. $f_2(x) = \\frac{3x^2}{x^3 - 5}$ sur $] \\sqrt[3]{5}, +\\infty [$.",
+      "titre": "Primitives directes et condition initiale",
+      "enonce": "Déterminer l’unique primitive $F$ sur $\\mathbb{R}$ de $f(x) = 4x^3 - 6x^2 + 2x - 5$ telle que $F(1) = 2$.",
       "corrige_etapes": [
-        "Pour $f_1(x)$, on pose $u(x) = x^2 + 3$, d'où $u'(x) = 2x$. La fonction est de la forme $u'u^{-3}$. Une primitive est $-\\frac{1}{2}(x^2+3)^{-2} = -\\frac{1}{2(x^2+3)^2}.",
-        "Pour $f_2(x)$, on pose $v(x) = x^3 - 5$, d'où $v'(x) = 3x^2$. La fonction est de la forme $\\frac{v'}{v}$. Une primitive est $\\ln(x^3 - 5)$ sur l'intervalle considéré."
+        "1) Forme générale des primitives sur $\\mathbb{R}$ : $F(x) = x^4 - 2x^3 + x^2 - 5x + C$.",
+        "2) Condition initiale : $F(1) = 1 - 2 + 1 - 5 + C = -5 + C = 2 \\implies C = 7$.",
+        "3) Donc $F(x) = x^4 - 2x^3 + x^2 - 5x + 7$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Recherche d'une primitive avec condition initiale au Sénégal",
-      "enonce": "À Dakar, l'évolution du bénéfice marginal d'une entreprise de transport est modélisée par la fonction $g(x) = \\frac{4x}{(x^2 + 1)^2}$ exprimée en millions de FCFA par millier de passagers $x$. Déterminer la fonction de bénéfice total $G$ sachant que pour $x = 0$, le bénéfice total est nul ($G(0) = 0$).",
+      "type": "Application",
+      "titre": "Formes composées $u'u^n$ et $\\frac{u'}{u^n}$",
+      "enonce": "Déterminer une primitive de chacune des fonctions suivantes sur l’intervalle indiqué :\n1) $f(x) = (2x - 3)^5$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{x}{(x^2 + 1)^3}$ sur $\\mathbb{R}$\n3) $h(x) = \\frac{3x^2 - 1}{(x^3 - x + 2)^2}$ sur $]1 ; +\\infty[$",
       "corrige_etapes": [
-        "On cherche une primitive de $g(x) = 4x(x^2 + 1)^{-2}$.",
-        "En posant $u(x) = x^2 + 1$, on a $u'(x) = 2x$. Ainsi $g(x) = 2 \\times [2x(x^2 + 1)^{-2}] = 2u'u^{-2}$.",
-        "Une primitive générale est $G(x) = 2 \\times \\left(-\\frac{1}{x^2 + 1}\\right) + c = -\\frac{2}{x^2 + 1} + c$.",
-        "La condition initiale $G(0) = 0$ donne : $-\\frac{2}{0^2 + 1} + c = 0 \\implies -2 + c = 0 \\implies c = 2$.",
-        "Conclusion : $G(x) = 2 - \\frac{2}{x^2 + 1}$ millions de FCFA."
+        "1) $u(x) = 2x - 3$, $u'(x) = 2$. $f(x) = \\frac{1}{2} u'(x) u(x)^5 \\implies F(x) = \\frac{1}{2} \\cdot \\frac{(2x - 3)^6}{6} = \\frac{1}{12}(2x - 3)^6$.",
+        "2) $u(x) = x^2 + 1$, $u'(x) = 2x$. $g(x) = \\frac{1}{2} \\cdot \\frac{u'}{u^3} \\implies G(x) = \\frac{1}{2} \\left(-\\frac{1}{2(x^2 + 1)^2}\\right) = -\\frac{1}{4(x^2 + 1)^2}$.",
+        "3) $u(x) = x^3 - x + 2$, $u'(x) = 3x^2 - 1$. Forme exacte $\\frac{u'}{u^2} \\implies H(x) = -\\frac{1}{x^3 - x + 2}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Intégration d'une fonction trigonométrique",
-      "enonce": "Soit la fonction $h$ définie sur $\\mathbb{R}$ par $h(x) = \\sin(x)\\cos^3(x)$. \n1. Exprimer $h(x)$ sous la forme $u'(x)[u(x)]^n$ en explicitant $u$. \n2. En déduire la primitive $H$ de $h$ sur $\\mathbb{R}$ qui s'annule en $0$.",
+      "type": "Application",
+      "titre": "Formes avec radicaux $\\frac{u'}{\\sqrt{u}}$",
+      "enonce": "Déterminer une primitive de :\n1) $f(x) = \\frac{4x + 2}{\\sqrt{x^2 + x + 1}}$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{1}{\\sqrt{3x - 2}}$ sur $\\left]\\frac{2}{3} ; +\\infty\\right[$",
       "corrige_etapes": [
-        "1. Posons $u(x) = \\cos(x)$. Sa dérivée est $u'(x) = -\\sin(x)$. On remarque que $h(x) = -(-\\sin(x))\\cos^3(x) = -u'(x)[u(x)]^3$.",
-        "2. Une primitive de $u'u^3$ est $\\frac{1}{4}u^4$. Donc une primitive générale de $h$ est $H_0(x) = -\\frac{1}{4}\\cos^4(x) + c$.",
-        "On applique la condition $H(0) = 0$ : $-\\frac{1}{4}\\cos^4(0) + c = 0 \\implies -\\frac{1}{4}(1) + c = 0 \\implies c = \\frac{1}{4}$.",
-        "Conclusion : $H(x) = \\frac{1}{4}(1 - \\cos^4(x))$. "
+        "1) $u(x) = x^2 + x + 1 > 0$ sur $\\mathbb{R}$ ($\\Delta = -3 < 0$), $u'(x) = 2x + 1$. $f(x) = 2 \\cdot \\frac{u'(x)}{\\sqrt{u(x)}} \\implies F(x) = 2 \\cdot 2\\sqrt{x^2 + x + 1} = 4\\sqrt{x^2 + x + 1}$.",
+        "2) $u(x) = 3x - 2 > 0$, $u'(x) = 3$. $g(x) = \\frac{1}{3} \\cdot \\frac{u'}{\\sqrt{u}} \\implies G(x) = \\frac{2}{3}\\sqrt{3x - 2}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Primitives de fonctions trigonométriques",
+      "enonce": "Déterminer une primitive sur $\\mathbb{R}$ de :\n1) $f(x) = \\sin(3x - \\frac{\\pi}{4})$\n2) $g(x) = \\sin^2(x)$\n3) $h(x) = \\sin(x)\\cos^4(x)$",
+      "corrige_etapes": [
+        "1) $F(x) = -\\frac{1}{3}\\cos(3x - \\frac{\\pi}{4})$.",
+        "2) Linéarisation : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2} \\implies G(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$.",
+        "3) Posons $u(x) = \\cos x$, alors $u'(x) = -\\sin x$. Donc $h(x) = -u'(x) u(x)^4 \\implies H(x) = -\\frac{1}{5}\\cos^5(x)$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Identification de coefficients pour une primitive (type BAC S2)",
+      "enonce": "Soit $f(x) = (2x + 1)\\sqrt{x + 1}$ sur $[-1 ; +\\infty[$.\n1) Déterminer les réels $a$ et $b$ tels que $F(x) = (ax + b)(x + 1)\\sqrt{x + 1}$ soit une primitive de $f$ sur $]-1 ; +\\infty[$.\n2) En déduire la primitive $F_1$ de $f$ vérifiant $F_1(0) = 1$.",
+      "corrige_etapes": [
+        "1) $F(x) = (ax + b)(x + 1)^{3/2}$. En dérivant : $F'(x) = a(x + 1)^{3/2} + \\frac{3}{2}(ax + b)(x + 1)^{1/2} = \\sqrt{x + 1}\\left[a(x + 1) + \\frac{3}{2}(ax + b)\\right] = \\sqrt{x + 1}\\left[\\frac{5}{2}ax + \\left(a + \\frac{3}{2}b\\right)\\right]$.",
+        "2) Par identification avec $(2x + 1)\\sqrt{x + 1}$ : $\\frac{5}{2}a = 2 \\implies a = \\frac{4}{5}$, puis $\\frac{4}{5} + \\frac{3}{2}b = 1 \\implies \\frac{3}{2}b = \\frac{1}{5} \\implies b = \\frac{2}{15}$.",
+        "3) $F(0) = \\frac{2}{15}(1)(1) = \\frac{2}{15}$. Pour $F_1(0) = 1$, on ajoute $C = 1 - \\frac{2}{15} = \\frac{13}{15}$ : $F_1(x) = \\left(\\frac{4}{5}x + \\frac{2}{15}\\right)(x + 1)\\sqrt{x + 1} + \\frac{13}{15}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Modélisation en économie : coût marginal et coût total (Sénégal)",
+      "enonce": "Une usine de Dakar estime son coût marginal (en milliers de FCFA par tonne) par $C_m(q) = 3q^2 - 12q + 20$ pour $q \\in [0 ; 10]$. Sachant que les coûts fixes sont de $C(0) = 50$ milliers de FCFA, déterminer la fonction de coût total $C(q)$ (primitive de $C_m$) puis calculer le coût total pour $q = 4$ tonnes.",
+      "corrige_etapes": [
+        "1) $C(q)$ est la primitive de $C_m(q) = 3q^2 - 12q + 20$ vérifiant $C(0) = 50$.",
+        "2) $C(q) = q^3 - 6q^2 + 20q + K$ ; comme $C(0) = 50$, on a $K = 50$, soit $C(q) = q^3 - 6q^2 + 20q + 50$.",
+        "3) Pour $q = 4$ : $C(4) = 64 - 96 + 80 + 50 = 98$ milliers de FCFA, soit $98\\,000\\text{ FCFA}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la primitive de la fonction $x \\mapsto 2e^{2x}$ sur $\\mathbb{R}$ ?",
-      "options": [
-        "e^{2x}",
-        "2e^{2x}",
-        "\\frac{1}{2}e^{2x}",
-        "4e^{2x}"
-      ],
-      "correctIndex": 0,
-      "explanation": "La fonction est de la forme $u'e^u$ avec $u(x) = 2x$ et $u'(x) = 2$. Sa primitive est donc directement $e^{2x} + c$."
-    },
-    {
-      "question": "Laquelle de ces expressions est une primitive de $\\frac{1}{x}$ sur $]0, +\\infty[$ ?",
-      "options": [
-        "-\\frac{1}{x^2}",
-        "\\ln(x)",
-        "\\frac{1}{x^2}",
-        "e^x"
-      ],
+      "question": "Une primitive de $f(x) = x^4$ sur $\\mathbb{R}$ est :",
+      "options": ["$4x^3$", "$\\frac{x^5}{5}$", "$\\frac{x^4}{4}$", "$5x^5$"],
       "correctIndex": 1,
-      "explanation": "Par définition, la dérivée de $\\ln(x)$ pour $x > 0$ est $\\frac{1}{x}$."
+      "explanation": "Primitive de $x^n$ : $\\frac{x^{n+1}}{n+1}$, donc $\\frac{x^5}{5}$."
     },
     {
-      "question": "Soit $f(x) = 3(3x + 1)^2$. Une primitive de $f$ est :",
-      "options": [
-        "(3x + 1)^3",
-        "\\frac{1}{3}(3x + 1)^3",
-        "9(3x + 1)",
-        "3(3x + 1)^3"
-      ],
-      "correctIndex": 0,
-      "explanation": "Ici $u(x) = 3x+1$ et $u'(x) = 3$. La fonction est $u'u^2$, dont la primitive est $\\frac{1}{3}u^3 = \\frac{1}{3}(3x+1)^3 \\times 3$ ... attention, le coefficient 3 est déjà $u'$, donc la primitive est exactement $(3x+1)^3$."
-    },
-    {
-      "question": "Si $F$ et $G$ sont deux primitives d'une même fonction $f$ sur un intervalle $I$, alors :",
-      "options": [
-        "F(x) = G(x) pour tout x",
-        "F(x) - G(x) est une constante",
-        "F'(x) \\neq G'(x)",
-        "F(x) \\times G(x) = 1"
-      ],
+      "question": "Une primitive de $f(x) = \\frac{1}{x^2}$ sur $]0 ; +\\infty[$ est :",
+      "options": ["$\\frac{1}{x}$", "$-\\frac{1}{x}$", "$-\\frac{2}{x^3}$", "$\\frac{1}{2x}$"],
       "correctIndex": 1,
-      "explanation": "Deux primitives d'une même fonction sur un intervalle diffèrent nécessairement d'une constante réelle."
+      "explanation": "$(-\\frac{1}{x})' = +\\frac{1}{x^2}$."
     },
     {
-      "question": "Quelle est la primitive de $x \\mapsto \\frac{1}{\\sqrt{x}}$ sur $]0, +\\infty[$ ?",
-      "options": [
-        "-\\frac{1}{2\\sqrt{x}}",
-        "\\frac{1}{2}\\sqrt{x}",
-        "2\\sqrt{x}",
-        "\\ln(\\sqrt{x})"
-      ],
+      "question": "Une primitive de $f(x) = \\frac{1}{\\sqrt{x}}$ sur $]0 ; +\\infty[$ est :",
+      "options": ["$\\sqrt{x}$", "$\\frac{1}{2}\\sqrt{x}$", "$2\\sqrt{x}$", "$-2\\sqrt{x}$"],
       "correctIndex": 2,
-      "explanation": "En écrivant la fonction sous la forme $\\frac{u'}{2\\sqrt{u}}$ ou en reconnaissant $u'u^{-1/2}$, on trouve $2\\sqrt{x}$."
+      "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
     },
     {
-      "question": "Combien existe-t-il de primitives d'une fonction continue sur un intervalle vérifiant une condition initiale imposée ?",
-      "options": [
-        "Zéro",
-        "Une seule",
-        "Deux",
-        "Une infinité"
-      ],
+      "question": "Une primitive de $f(x) = \\sin(2x)$ sur $\\mathbb{R}$ est :",
+      "options": ["$\\frac{1}{2}\\cos(2x)$", "$-\\frac{1}{2}\\cos(2x)$", "$-2\\cos(2x)$", "$2\\cos(2x)$"],
       "correctIndex": 1,
-      "explanation": "La condition initiale permet de fixer la constante d'intégration, garantissant ainsi l'unicité de la primitive."
+      "explanation": "$(-\\frac{1}{2}\\cos(2x))' = -\\frac{1}{2}(-2\\sin(2x)) = \\sin(2x)$."
+    },
+    {
+      "question": "Une primitive de $u'u^3$ est :",
+      "options": ["$3u^2$", "$\\frac{u^4}{4}$", "$\\frac{u^3}{3}$", "$4u^4$"],
+      "correctIndex": 1,
+      "explanation": "$\\left(\\frac{u^4}{4}\\right)' = \\frac{4u'u^3}{4} = u'u^3$."
+    },
+    {
+      "question": "Une primitive de $\\frac{u'}{u^3}$ (avec $u \\neq 0$) est :",
+      "options": ["$-\\frac{1}{2u^2}$", "$\\frac{1}{2u^2}$", "$-\\frac{1}{3u^2}$", "$-\\frac{2}{u^2}$"],
+      "correctIndex": 0,
+      "explanation": "Formule $\\frac{u'}{u^n} \\mapsto -\\frac{1}{(n-1)u^{n-1}}$ pour $n = 3$ : $-\\frac{1}{2u^2}$."
+    },
+    {
+      "question": "Quelle est l’unique primitive $F$ de $f(x) = 2x$ sur $\\mathbb{R}$ vérifiant $F(3) = 10$ ?",
+      "options": ["$x^2$", "$x^2 + 1$", "$x^2 + 10$", "$2x + 4$"],
+      "correctIndex": 1,
+      "explanation": "$F(x) = x^2 + C$ et $F(3) = 9 + C = 10 \\implies C = 1$."
+    },
+    {
+      "question": "Comment linéariser $\\cos^2(x)$ pour en trouver une primitive ?",
+      "options": ["$\\frac{1 - \\cos(2x)}{2}$", "$\\frac{1 + \\cos(2x)}{2}$", "$\\frac{1 + \\sin(2x)}{2}$", "$2\\cos(2x) - 1$"],
+      "correctIndex": 1,
+      "explanation": "D’après $\\cos(2x) = 2\\cos^2(x) - 1$, on obtient $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$."
+    },
+    {
+      "question": "Une primitive de $f(x) = \\frac{1}{\\cos^2(x)}$ sur $\\left]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}\\right[$ est :",
+      "options": ["$\\sin(x)$", "$\\tan(x)$", "$-\\tan(x)$", "$\\frac{1}{\\cos(x)}$"],
+      "correctIndex": 1,
+      "explanation": "La dérivée de $\\tan(x)$ est $\\frac{1}{\\cos^2(x)} = 1 + \\tan^2(x)$."
+    },
+    {
+      "question": "Peut-on écrire qu’une primitive de $f(x) \\cdot g(x)$ est $F(x) \\cdot G(x)$ ?",
+      "options": ["Oui, toujours", "Oui, si $f$ et $g$ sont positives", "Non, jamais en général", "Oui, à une constante près"],
+      "correctIndex": 2,
+      "explanation": "La dérivée d’un produit vaut $(FG)' = F'G + FG' \\neq F'G'$."
+    },
+    {
+      "question": "Une primitive de $f(x) = \\frac{2x}{\\sqrt{x^2 + 3}}$ sur $\\mathbb{R}$ est :",
+      "options": ["$\\sqrt{x^2 + 3}$", "$2\\sqrt{x^2 + 3}$", "$\\frac{1}{2}\\sqrt{x^2 + 3}$", "$4\\sqrt{x^2 + 3}$"],
+      "correctIndex": 1,
+      "explanation": "Forme exacte $\\frac{u'}{\\sqrt{u}}$ avec $u = x^2 + 3$, donc primitive $2\\sqrt{x^2 + 3}$."
+    },
+    {
+      "question": "Quelle est la condition suffisante classique garantissant qu’une fonction $f$ admet des primitives sur un intervalle $I$ ?",
+      "options": ["$f$ est positive sur $I$", "$f$ est continue sur $I$", "$f$ est bornée sur $I$", "$f$ s’annule sur $I$"],
+      "correctIndex": 1,
+      "explanation": "Toute fonction continue sur un intervalle $I$ admet au moins une primitive sur $I$."
     }
   ],
   "fiche_memo": [
-    "Une primitive d'une fonction $f$ sur $I$ est une fonction $F$ telle que $F' = f$.",
-    "L'ensemble des primitives s'écrit $F(x) + c$ où $c \\in \\mathbb{R}$.",
-    "Formule clé : $\\int u'u^n dx = \\frac{1}{n+1}u^{n+1} + c$.",
-    "Formule logarithmique : $\\int \\frac{u'}{u} dx = \\ln(|u|) + c$.",
-    "Formule exponentielle : $\\int u'e^u dx = e^u + c$.",
-    "La condition initiale $F(x_0) = y_0$ détermine de manière unique la constante $c$."
+    "$F$ est une primitive de $f$ sur $I \\iff F'(x) = f(x)$ pour tout $x \\in I$.",
+    "Toute fonction continue sur un intervalle $I$ admet des primitives, qui diffèrent toutes d’une constante $C$.",
+    "Une condition initiale $F(x_0) = y_0$ fixe de manière unique la constante $C$.",
+    "Formes composées clés : $u'u^n \\mapsto \\frac{u^{n+1}}{n+1}$ ; $\\frac{u'}{u^n} \\mapsto -\\frac{1}{(n-1)u^{n-1}}$ ($n \\ge 2$) ; $\\frac{u'}{\\sqrt{u}} \\mapsto 2\\sqrt{u}$.",
+    "Linéarisation : $\\cos^2 x = \\frac{1 + \\cos(2x)}{2}$ et $\\sin^2 x = \\frac{1 - \\cos(2x)}{2}$.",
+    "Réflexe systématique : toujours redériver la primitive trouvée pour vérifier les signes et coefficients."
   ],
   "lexique": [
-    {
-      "terme": "Primitive",
-      "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
-    },
-    {
-      "terme": "Condition initiale",
-      "definition": "Valeur imposée à une primitive en un point donné permettant de déterminer la constante d'intégration."
-    },
-    {
-      "terme": "Linéarisation",
-      "definition": "Technique trigonométrique consistant à transformer des produits ou des puissances en sommes de fonctions sinusoïdales simples."
-    },
-    {
-      "terme": "Constante d'intégration",
-      "definition": "Constante réelle additive notée c qui traduit le fait qu'une fonction admet une infinité de primitives."
-    },
-    {
-      "terme": "Forme usuelle",
-      "definition": "Structure algébrique standard répertoriée permettant d'identifier immédiatement une primitive."
-    }
+    { "terme": "Primitive", "definition": "Fonction $F$ dérivable sur un intervalle $I$ telle que $F'(x) = f(x)$ pour tout $x \\in I$." },
+    { "terme": "Condition initiale", "definition": "Valeur imposée $F(x_0) = y_0$ permettant de déterminer l’unique primitive répondant à un problème." },
+    { "terme": "Forme composée", "definition": "Expression du type $u'(x)\\,g'(u(x))$ dont une primitive immédiate est $g(u(x))$." },
+    { "terme": "Linéarisation", "definition": "Transformation d’une puissance ou d’un produit trigonométrique en somme de fonctions $\\cos(kx)$ et $\\sin(kx)$." },
+    { "terme": "Décomposition en éléments simples", "definition": "Réécriture d’une fraction rationnelle en somme de polynôme et de fractions élémentaires primitives." },
+    { "terme": "Coût marginal", "definition": "Dérivée du coût total $C'(q)$ ; inversement, le coût total est la primitive du coût marginal." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Analyse",
-  "resume_court": "Etude approfondie des primitives, des formules de reconnaissance de formes composées (u'u^n, u'/u, u'e^u) et de la détermination de l'unique primitive satisfaisant une condition initiale."
+  "flashcards": [
+    { "tag": "Définition", "front": "Comment vérifier à 100 % que $F$ est une primitive de $f$ sur $I$ ?", "back": "En dérivant $F$ et en vérifiant que $F'(x) = f(x)$ pour tout $x \\in I$." },
+    { "tag": "Piège BAC", "front": "Deux primitives d’une fonction sur $\\mathbb{R}^*$ diffèrent-elles d’une seule constante ?", "back": "NON ! $\\mathbb{R}^* = ]-\\infty;0[ \\cup ]0;+\\infty[$ n’est pas un intervalle : la constante peut différer sur chaque demi-droite." },
+    { "tag": "Formule clé", "front": "Quelle est une primitive de $\\frac{u'}{\\sqrt{u}}$ ($u > 0$) ?", "back": "$2\\sqrt{u}$ (vérification : $(2\\sqrt{u})' = 2 \\cdot \\frac{u'}{2\\sqrt{u}} = \\frac{u'}{\\sqrt{u}}$)." },
+    { "tag": "Formule clé", "front": "Quelle est une primitive de $\\frac{u'}{u^n}$ pour $n \\ge 2$ ?", "back": "$-\\frac{1}{(n-1)u^{n-1}}$." },
+    { "tag": "Trigonométrie", "front": "Comment trouver une primitive de $\\sin^2(x)$ ?", "back": "On linéarise : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$, donc $F(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$." },
+    { "tag": "Méthode", "front": "Que peut-on faire apparaître devant une expression pour reconnaître $u'u^n$ ?", "back": "Uniquement une constante multiplicative non nulle $k$ (en compensant par $\\frac{1}{k}$), jamais la variable $x$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

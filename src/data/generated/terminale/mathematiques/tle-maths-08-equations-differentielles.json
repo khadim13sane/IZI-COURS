@@ -1,114 +1,251 @@
 {
   "id": "tle-maths-08-equations-differentielles",
   "niveau": "terminale",
-  "serie": "S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 8,
   "titre_chapitre": "Équations différentielles linéaires",
+  "resume_court": "Résolution complète des équations différentielles linéaires du premier ordre ($y' = ay$, $y' = ay + b$, $y' - ay = f(x)$) et du second ordre à coefficients constants ($y'' + \\omega^2 y = 0$ et $ay'' + by' + cy = 0$ via l’équation caractéristique), avec conditions initiales et applications physiques.",
   "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Résoudre les équations différentielles du premier ordre $y' = ay$ et $y' = ay + b$ avec ou sans condition initiale.",
-    "Résoudre l'équation différentielle $y'' + \\omega^2 y = 0$ et déterminer les constantes à l'aide des conditions initiales.",
-    "Résoudre l'équation différentielle linéaire homogène du second ordre à coefficients constants $ay'' + by' + cy = 0$ en utilisant l'équation caractéristique $ar^2 + br + c = 0$."
+    "Résoudre sur $\\mathbb{R}$ les équations différentielles du premier ordre $y' = ay$ et $y' = ay + b$ ($a \\neq 0$), puis déterminer l’unique solution vérifiant une condition initiale $y(x_0) = y_0$.",
+    "Résoudre une équation du premier ordre avec second membre fonction $y' - ay = f(x)$ par principe de superposition (solution homogène + solution particulière).",
+    "Résoudre l’équation différentielle de l’oscillateur harmonique $y'' + \\omega^2 y = 0$ ($\\omega > 0$) et l’écrire sous forme $A\\cos(\\omega x) + B\\sin(\\omega x)$ ou $R\\cos(\\omega x + \\varphi)$.",
+    "Résoudre l’équation linéaire homogène du second ordre $ay'' + by' + cy = 0$ à l’aide de l’équation caractéristique $ar^2 + br + c = 0$ dans les trois cas ($\\Delta > 0$, $\\Delta = 0$, $\\Delta < 0$)."
   ],
   "prerequis": [
-    "Calcul intégral et primitives usuelles.",
-    "Nombres complexes (forme exponentielle, résolution d'équations du second ordre à coefficients réels dans $\\mathbb{C}$).",
-    "Limites et continuité des fonctions usuelles."
+    "Fonction exponentielle : $(e^{u})' = u'e^u$ et $e^x > 0$ (Chapitre 5).",
+    "Dérivées des fonctions trigonométriques $\\cos(\\omega x)$ et $\\sin(\\omega x)$.",
+    "Résolution d’une équation du second degré dans $\\mathbb{R}$ et dans $\\mathbb{C}$ (discriminant $\\Delta$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $f(x) = C e^{-3x}$ ($C \\in \\mathbb{R}$), quelle relation lie $f'(x)$ et $f(x)$ ?",
+      "options": ["$f'(x) = 3f(x)$", "$f'(x) = -3f(x)$", "$f'(x) = -\\frac{1}{3}f(x)$", "$f'(x) = f(x) - 3$"],
+      "correctIndex": 1,
+      "explanation": "$f'(x) = C(-3)e^{-3x} = -3f(x)$."
+    },
+    {
+      "question": "Quelle est la dérivée seconde de $g(x) = \\cos(3x)$ ?",
+      "options": ["$3\\cos(3x)$", "$-3\\cos(3x)$", "$-9\\cos(3x)$", "$9\\sin(3x)$"],
+      "correctIndex": 2,
+      "explanation": "$g'(x) = -3\\sin(3x)$ puis $g''(x) = -9\\cos(3x) = -3^2 g(x)$."
+    },
+    {
+      "question": "Quelles sont les racines dans $\\mathbb{C}$ de l’équation $r^2 + 4 = 0$ ?",
+      "options": ["$r = 2$ et $r = -2$", "$r = 2i$ et $r = -2i$", "$r = 4i$ et $r = -4i$", "Aucune racine dans $\\mathbb{C}$"],
+      "correctIndex": 1,
+      "explanation": "$r^2 = -4 = (2i)^2$, donc $r_1 = 2i$ et $r_2 = -2i$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Équations différentielles linéaires du premier ordre",
-      "explication_complete": [
-        "Une équation différentielle est une relation mathématique qui lie une fonction inconnue, notée généralement $y$, et ses dérivées successives $y', y'', \\dots$, ainsi que la variable indépendante $x$ (souvent le temps $t$). Une équation différentielle est dite linéaire si elle s'écrit sous une forme où la fonction inconnue et ses dérivées apparaissent au premier degré et ne sont pas multipliées entre elles.",
-        "Le cas le plus simple d'équation différentielle du premier ordre est l'équation homogène associée $y' = ay$, où $a$ est un nombre réel constant. La résolution de cette équation repose sur l'analyse des propriétés de la fonction exponentielle. En effet, la dérivée de $x \\mapsto e^{ax}$ est $x \\mapsto ae^{ax}$.",
-        "Pour aborder les problèmes physiques ou économiques rencontrés dans les applications pratiques, il est nécessaire d'étendre cette étude au cas général avec second membre constant, c'est-à-dire l'équation $y' = ay + b$, où $a$ et $b$ sont des nombres réels donnés, avec $a \\neq 0$."
+      "titre": "1. Équations différentielles linéaires du premier ordre : $y' = ay$ et $y' = ay + b$",
+      "introduction": [
+        "Une équation différentielle est une relation entre une fonction inconnue $y$ (souvent notée $y(x)$ ou $y(t)$) et ses dérivées successives $y', y'', \\dots$. Résoudre l’équation sur un intervalle $I$, c’est déterminer TOUTES les fonctions dérivables sur $I$ qui vérifient cette relation.",
+        "Les équations du premier ordre modélisent tous les phénomènes dont la vitesse d’évolution est proportionnelle à la grandeur elle-même : décroissance radioactive, charge/décharge d’un condensateur RC, refroidissement d’un corps ou évolution démographique."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Solutions de l'équation homogène $y' = ay$",
-          "contenu": "Soit $a$ un nombre réel. Les solutions de l'équation différentielle $y' = ay$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ définies par : $$y(x) = C e^{ax}$$ où $C$ est une constante réelle arbitraire.",
-          "conclusion": "L'ensemble des solutions est un espace vectoriel de dimension 1 engendré par la fonction $x \\mapsto e^{ax}$."
+          "numero": "1.1",
+          "titre": "Équation homogène $y' = ay$ et condition initiale",
+          "contenu": [
+            "Soit $a \\in \\mathbb{R}$ une constante réelle. On considère l’équation différentielle homogène $(E_0) : y' = ay$ (ou $y' - ay = 0$).",
+            "Les solutions de $(E_0)$ sur $\\mathbb{R}$ sont exactement les fonctions de la forme $x \\mapsto C e^{ax}$, où $C$ est une constante réelle quelconque.",
+            "Théorème de Cauchy (unicité) : pour tout couple $(x_0 ; y_0) \\in \\mathbb{R}^2$, il existe une et une seule solution $y$ de $(E_0)$ vérifiant la condition initiale $y(x_0) = y_0$ ; elle est donnée par $y(x) = y_0 e^{a(x - x_0)}$."
+          ],
+          "formules": [
+            "(E_0) : y' = ay \\iff \\exists\\, C \\in \\mathbb{R},\\; \\forall x \\in \\mathbb{R},\\; y(x) = C e^{ax}",
+            "\\text{Condition initiale } y(x_0) = y_0 \\implies y(x) = y_0 e^{a(x - x_0)}"
+          ],
+          "demonstration": {
+            "titre": "Démonstration complète de la forme générale des solutions de $y' = ay$",
+            "etapes": [
+              "1) Réciproque : si $y(x) = C e^{ax}$, alors $y'(x) = C a e^{ax} = a y(x)$, donc $y$ est bien solution de $(E_0)$.",
+              "2) Sens direct : soit $y$ une solution quelconque de $(E_0)$ sur $\\mathbb{R}$. Posons $z(x) = y(x)e^{-ax}$ (fonction auxiliaire dérivable sur $\\mathbb{R}$).",
+              "3) Dérivons $z$ comme un produit : $z'(x) = y'(x)e^{-ax} + y(x)(-a e^{-ax}) = (y'(x) - ay(x))e^{-ax} = 0$ pour tout $x \\in \\mathbb{R}$.",
+              "4) Comme $\\mathbb{R}$ est un intervalle et $z' = 0$ sur $\\mathbb{R}$, la fonction $z$ est constante : il existe $C \\in \\mathbb{R}$ tel que $z(x) = C$, soit $y(x)e^{-ax} = C$, d’où $y(x) = C e^{ax}$."
+            ],
+            "conclusion": "L’ensemble des solutions de $y' = ay$ sur $\\mathbb{R}$ est exactement $\\{x \\mapsto C e^{ax},\\; C \\in \\mathbb{R}\\}$."
+          }
         },
         {
-          "type": "REGLE",
-          "titre": "Solutions de l'équation avec second membre $y' = ay + b$",
-          "contenu": "Soient $a$ et $b$ des nombres réels avec $a \\neq 0$. Les solutions de l'équation différentielle $y' = ay + b$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ définies par : $$y(x) = C e^{ax} - \\frac{b}{a}$$ où $C$ est une constante réelle arbitraire.",
-          "conclusion": "La solution générale est la somme de la solution générale de l'équation homogène et d'une solution particulière constante."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Résolution avec condition initiale",
-          "contenu": "Pour déterminer la solution unique d'une équation du premier ordre vérifiant une condition initiale du type $y(x_0) = y_0$ : \n1. On écrit la solution générale comportant la constante $C$.\n2. On substitue $x_0$ à $x$ et $y_0$ à $y(x_0)$ dans l'expression générale.\n3. On résout l'équation linéaire d'inconnue $C$ ainsi obtenue.\n4. On réinjecte la valeur de $C$ dans l'expression générale de la solution.",
-          "conclusion": "Cette méthode permet de modéliser mathématiquement des phénomènes physiques précis en fixant l'état initial du système."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Résolution de $2y' - 3y = 6$ avec $y(0) = 1$",
-          "contenu": "L'équation se réécrit sous la forme normalisée : $y' = \\frac{3}{2}y + 3$. Ici, $a = \\frac{3}{2}$ et $b = 3$.\nLa solution particulière constante est $y_p = -\\frac{3}{3/2} = -2$.\nLa solution générale est donc : $$y(x) = C e^{\\frac{3}{2}x} - 2$$\nAppliquons la condition initiale $y(0) = 1$ :\n$$y(0) = C e^{0} - 2 = 1 \\implies C - 2 = 1 \\implies C = 3$$\nLa solution unique recherchée est : $$y(x) = 3 e^{\\frac{3}{2}x} - 2$$",
-          "conclusion": "Le respect des étapes garantit l'exactitude du calcul de la constante d'intégration."
+          "numero": "1.2",
+          "titre": "Équation avec second membre constant $y' = ay + b$ ($a \\neq 0$)",
+          "contenu": [
+            "Soient $a \\in \\mathbb{R}^*$ et $b \\in \\mathbb{R}$. L’équation $(E) : y' = ay + b$ possède une solution particulière constante évidente : si $y_p(x) = k$, alors $0 = ak + b$, d’où $k = -\\frac{b}{a}$.",
+            "Posons $z(x) = y(x) - y_p(x) = y(x) + \\frac{b}{a}$. Alors $y$ est solution de $(E)$ si et seulement si $z' = y' = ay + b = a\\left(z - \\frac{b}{a}\\right) + b = az$. Ainsi $z(x) = C e^{ax}$, et donc $y(x) = C e^{ax} - \\frac{b}{a}$."
+          ],
+          "formules": [
+            "(E) : y' = ay + b \\; (a \\neq 0) \\iff y(x) = C e^{ax} - \\frac{b}{a}, \\quad C \\in \\mathbb{R}"
+          ],
+          "methode": {
+            "titre": "Résoudre $y' = ay + b$ avec condition initiale $y(x_0) = y_0$",
+            "etapes": [
+              "Réécrire l’équation sous la forme standard $y' = ay + b$ (attention au signe de $a$ si l’équation est donnée sous la forme $y' + ky = b$).",
+              "Écrire directement la solution générale : $y(x) = C e^{ax} - \\frac{b}{a}$ (en vérifiant que la constante $-\\frac{b}{a}$ annule $ay + b$).",
+              "Remplacer $x$ par $x_0$ et $y(x_0)$ par $y_0$ pour calculer la constante $C$ (ne jamais confondre $C$ avec $y_0$ quand $b \\neq 0$ !).",
+              "Substituer la valeur trouvée de $C$ dans l’expression finale de $y(x)$."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Charge d’un condensateur dans un laboratoire de lycée à Dakar",
+            "enonce": "Résoudre $(E) : 2y' + y = 12$ avec la condition initiale $y(0) = 0$.",
+            "etapes": [
+              "Mise sous forme standard : $y' = -\\frac{1}{2}y + 6$, donc $a = -\\frac{1}{2}$ et $b = 6$.",
+              "Solution particulière constante : $-\\frac{b}{a} = -\\frac{6}{-1/2} = 12$.",
+              "Solution générale : $y(x) = C e^{-\\frac{1}{2}x} + 12$ ($C \\in \\mathbb{R}$).",
+              "Condition initiale $y(0) = 0 \\implies C e^0 + 12 = 0 \\implies C = -12$."
+            ],
+            "verification": "$y(x) = 12\\left(1 - e^{-\\frac{1}{2}x}\\right)$. On a $y(0) = 0$ et $2y' + y = 2(6e^{-x/2}) + 12 - 12e^{-x/2} = 12$."
+          },
+          "attention": "Ne jamais écrire $C = y(0)$ pour $y' = ay + b$ ! Pour $y(x) = C e^{ax} - \\frac{b}{a}$, on a $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$."
         }
-      ],
-      "formules": [
-        "y' = ay \\implies y(x) = C e^{ax}",
-        "y' = ay + b \\implies y(x) = C e^{ax} - \\frac{b}{a}",
-        "y(x_0) = y_0 \\implies C = \\left(y_0 + \\frac{b}{a}\\right)e^{-ax_0}"
       ]
     },
     {
-      "titre": "2. Oscillateur harmonique : $y'' + \\omega^2 y = 0$",
-      "explication_complete": [
-        "Les équations différentielles du second ordre apparaissent naturellement en mécanique lors de l'étude des mouvements vibratoires et des systèmes oscillants. L'équation fondamentale des oscillateurs harmoniques non amortis est de la forme $y'' + \\omega^2 y = 0$, où $\\omega$ est une constante réelle strictement positive appelée pulsation propre.",
-        "Pour résoudre cette équation linéaire homogène à coefficients constants, on associe l'équation caractéristique du second ordre : $r^2 + \\omega^2 = 0$. Les solutions de cette équation dans le corps des nombres complexes sont des nombres imaginaires purs : $r_1 = i\\omega$ et $r_2 = -i\\omega$.",
-        "En exploitant la théorie des équations différentielles à coefficients réels dont l'équation caractéristique possède des racines complexes conjuguées, la solution générale s'exprime à l'aide des fonctions trigonométriques sinus et cosinus."
+      "titre": "2. Équations du premier ordre avec second membre fonction : $y' - ay = f(x)$",
+      "introduction": [
+        "Au Baccalauréat S1/S2, le second membre n’est pas toujours constant : il peut être un polynôme, une exponentielle ou une fonction trigonométrique. La structure linéaire permet d’appliquer le principe de superposition."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Solution générale de l'oscillateur harmonique",
-          "contenu": "Soit $\\omega > 0$. Les solutions de l'équation différentielle $y'' + \\omega^2 y = 0$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ de la variable réelle $x$ (ou $t$) définies par : $$y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$$ où $A$ et $B$ sont des constantes réelles arbitraires.",
-          "conclusion": "La connaissance de deux conditions initiales (par exemple la position initiale et la vitesse initiale) est nécessaire et suffisante pour déterminer de manière unique $A$ et $B$."
+          "numero": "2.1",
+          "titre": "Principe de superposition",
+          "contenu": [
+            "Soit $(E) : y' - ay = f(x)$ sur un intervalle $I$, et $(E_0) : y' - ay = 0$ l’équation homogène associée.",
+            "Si $y_p$ est UNE solution particulière connue de $(E)$, alors pour toute fonction $y$ dérivable sur $I$ : $y$ est solution de $(E)$ si et seulement si $y - y_p$ est solution de $(E_0)$.",
+            "En effet, $(y - y_p)' - a(y - y_p) = (y' - ay) - (y_p' - a y_p) = f(x) - f(x) = 0$. Par conséquent, la solution générale de $(E)$ est la somme de la solution générale de $(E_0)$ et de la solution particulière $y_p$."
+          ],
+          "formules": [
+            "y_{\\text{générale}}(x) = C e^{ax} + y_p(x), \\qquad C \\in \\mathbb{R}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente sur les dérivées",
-          "contenu": "Lorsqu'on cherche à exploiter une condition sur la dérivée première $y'(x_0)$ avec la solution $y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$, il faut impérativement dériver correctement : $$y'(x) = -A\\omega \\sin(\\omega x) + B\\omega \\cos(\\omega x)$$ Ne pas oublier de multiplier par la pulsation $\\omega$ en appliquant la règle de dérivation d'une fonction composée.",
-          "conclusion": "Une erreur de signe ou d'oubli de $\\omega$ fausse immédiatement le calcul des constantes $A$ et $B$."
+          "numero": "2.2",
+          "titre": "Recherche d’une solution particulière $y_p$ selon la forme de $f(x)$",
+          "contenu": [
+            "Dans les sujets du BAC, la forme de $y_p$ est généralement suggérée par l’énoncé, mais il est indispensable de savoir la reconnaître soi-même par identification des coefficients.",
+            "Le tableau ci-dessous résume les formes d’essai classiques à connaître :"
+          ],
+          "tableau": {
+            "headers": ["Forme du second membre $f(x)$", "Forme d’essai de $y_p(x)$", "Cas particulier (résonance)"],
+            "rows": [
+              ["Polynôme $P(x)$ de degré $n$", "Polynôme $Q(x)$ de degré $n$ (si $a \\neq 0$)", "Si $a = 0$, on intègre directement $P(x)$"],
+              ["Exponentielle $k e^{\\alpha x}$", "$\\lambda e^{\\alpha x}$ si $\\alpha \\neq a$", "Si $\\alpha = a$, essayer $\\lambda x e^{ax}$"],
+              ["$k\\cos(\\omega x) + m\\sin(\\omega x)$", "$\\alpha\\cos(\\omega x) + \\beta\\sin(\\omega x)$", "Toujours garder $\\cos$ ET $\\sin$"]
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Résolution de $y' - 2y = 4x - 2$ avec condition initiale",
+            "enonce": "Résoudre sur $\\mathbb{R}$ l’équation $(E) : y' - 2y = 4x - 2$, puis trouver la solution telle que $y(0) = 3$.",
+            "etapes": [
+              "1) Équation homogène $(E_0) : y' - 2y = 0 \\iff y_h(x) = C e^{2x}$.",
+              "2) Second membre polynôme de degré 1 : on cherche $y_p(x) = mx + p$ (donc $y_p'(x) = m$).",
+              "3) Injection dans $(E)$ : $m - 2(mx + p) = 4x - 2 \\iff -2mx + (m - 2p) = 4x - 2$.",
+              "4) Par identification : $-2m = 4 \\implies m = -2$, puis $-2 - 2p = -2 \\implies p = 0$. Ainsi $y_p(x) = -2x$.",
+              "5) Solution générale : $y(x) = C e^{2x} - 2x$. Condition $y(0) = 3 \\implies C = 3$, d’où $y(x) = 3e^{2x} - 2x$."
+            ],
+            "verification": "$y'(x) - 2y(x) = (6e^{2x} - 2) - 2(3e^{2x} - 2x) = 4x - 2$ et $y(0) = 3$."
+          }
         }
-      ],
-      "formules": [
-        "r^2 + \\omega^2 = 0 \\implies r = \\pm i\\omega",
-        "y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)",
-        "y'(x) = -A\\omega \\sin(\\omega x) + B\\omega \\cos(\\omega x)"
       ]
     },
     {
-      "titre": "3. Équations différentielles linéaires homogènes du second ordre : $ay'' + by' + cy = 0$",
-      "explication_complete": [
-        "On considère l'équation différentielle linéaire homogène du second ordre à coefficients constants : (E) $\\displaystyle a y'' + b y' + c y = 0$, où $a$, $b$ et $c$ sont des nombres réels avec $a \\neq 0$.",
-        "Pour résoudre cette équation, on introduit l'équation caractéristique associée : (EC) $\\displaystyle a r^2 + b r + c = 0$, d'inconnue $r \\in \\mathbb{C}$. Le discriminant de cette équation quadratique est $\\Delta = b^2 - 4ac$.",
-        "La nature des solutions de l'équation différentielle (E) dépend entièrement du signe du discriminant $\\Delta$ de l'équation caractéristique (EC). Trois cas distincts se présentent alors selon que $\\Delta > 0$, $\\Delta = 0$ ou $\\Delta < 0$."
+      "titre": "3. Équation du second ordre $y'' + \\omega^2 y = 0$ (oscillateur harmonique)",
+      "introduction": [
+        "L’équation différentielle $y'' + \\omega^2 y = 0$ ($\\omega > 0$) est fondamentale en physique : elle régit les oscillations libres d’un pendule élastique (système masse-ressort) ou d’un circuit électrique LC idéal."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Forme générale des solutions selon le discriminant",
-          "contenu": "Soit $ar^2 + br + c = 0$ l'équation caractéristique associée à $ay'' + by' + cy = 0$ avec $a \\neq 0$ et $\\Delta = b^2 - 4ac$ :\n1. Si $\\Delta > 0$, l'équation caractéristique admet deux racines réelles distinctes $r_1$ et $r_2$. La solution générale est : $$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$$\n2. Si $\\Delta = 0$, l'équation caractéristique admet une racine réelle double $r_0 = -\\frac{b}{2a}$. La solution générale est : $$y(x) = (C_1 x + C_2) e^{r_0 x}$$\n3. Si $\\Delta < 0$, l'équation caractéristique admet deux racines complexes conjuguées $r_1 = \\alpha + i\\beta$ et $r_2 = \\alpha - i\\beta$. La solution générale est : $$y(x) = e^{\\alpha x} \\left(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x)\\right)$$",
-          "conclusion": "Ces trois cas couvrent l'intégralité des configurations possibles pour les équations homogènes du second ordre au programme du Baccalauréat."
+          "numero": "3.1",
+          "titre": "Forme générale et écriture amplitude-phase",
+          "contenu": [
+            "Soit $\\omega > 0$ un réel strictement positif. Les solutions sur $\\mathbb{R}$ de l’équation différentielle $y'' + \\omega^2 y = 0$ sont exactement les fonctions deux fois dérivables de la forme $y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$, où $(A, B) \\in \\mathbb{R}^2$.",
+            "Pour tout couple $(A, B) \\neq (0, 0)$, on peut factoriser par l’amplitude $R = \\sqrt{A^2 + B^2}$ : comme $\\left(\\frac{A}{R}\\right)^2 + \\left(\\frac{-B}{R}\\right)^2 = 1$, il existe un unique $\\varphi \\in ]-\\pi ; \\pi]$ tel que $\\cos\\varphi = \\frac{A}{R}$ et $\\sin\\varphi = \\frac{-B}{R}$, ce qui donne $y(x) = R\\cos(\\omega x + \\varphi)$."
+          ],
+          "formules": [
+            "y'' + \\omega^2 y = 0 \\; (\\omega > 0) \\iff y(x) = A\\cos(\\omega x) + B\\sin(\\omega x), \\quad (A, B) \\in \\mathbb{R}^2",
+            "y(x) = R\\cos(\\omega x + \\varphi) \\quad \\text{avec } R = \\sqrt{A^2 + B^2},\\; \\cos\\varphi = \\frac{A}{R},\\; \\sin\\varphi = -\\frac{B}{R}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Résolution de $y'' - 4y' + 3y = 0$",
-          "contenu": "L'équation caractéristique est $r^2 - 4r + 3 = 0$.\nLe discriminant est $\\Delta = (-4)^2 - 4(1)(3) = 16 - 12 = 4$.\nPuisque $\\Delta > 0$, l'équation admet deux racines réelles distinctes :\n$$r_1 = \\frac{4 - \\sqrt{4}}{2} = 1 \\quad \\text{et} \\quad r_2 = \\frac{4 + \\sqrt{4}}{2} = 3$$\nLa solution générale de l'équation différentielle est donc : $$y(x) = C_1 e^x + C_2 e^{3x}$$ où $C_1$ et $C_2$ sont des constantes réelles.",
-          "conclusion": "L'utilisation directe des formules du cours permet une résolution rapide et rigoureuse."
+          "numero": "3.2",
+          "titre": "Détermination des constantes $A$ et $B$ avec deux conditions initiales",
+          "contenu": [
+            "Comme il y a deux constantes arbitraires $A$ et $B$, il faut DEUX conditions initiales (typiquement la position $y(x_0)$ et la vitesse $y'(x_0)$) pour déterminer une unique solution.",
+            "En particulier, si les conditions sont données en $x_0 = 0$ : $y(0) = A$ et $y'(x) = -A\\omega\\sin(\\omega x) + B\\omega\\cos(\\omega x)$, donc $y'(0) = B\\omega$, d’où $B = \\frac{y'(0)}{\\omega}$."
+          ],
+          "exemple_resolu": {
+            "titre": "Oscillateur harmonique avec conditions initiales et forme $R\\cos(\\omega x + \\varphi)$",
+            "enonce": "Résoudre $y'' + 4y = 0$ avec $y(0) = 1$ et $y'(0) = -2$, puis mettre la solution sous la forme $R\\cos(\\omega x + \\varphi)$.",
+            "etapes": [
+              "1) On identifie $\\omega^2 = 4$ avec $\\omega > 0$, donc $\\omega = 2$. Solution générale : $y(x) = A\\cos(2x) + B\\sin(2x)$.",
+              "2) Dérivée : $y'(x) = -2A\\sin(2x) + 2B\\cos(2x)$.",
+              "3) Conditions initiales : $y(0) = A = 1$ et $y'(0) = 2B = -2 \\implies B = -1$. Donc $y(x) = \\cos(2x) - \\sin(2x)$.",
+              "4) Amplitude : $R = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$. On a $\\cos\\varphi = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$ et $\\sin\\varphi = \\frac{-(-1)}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$, donc $\\varphi = \\frac{\\pi}{4}$.",
+              "5) Ainsi $y(x) = \\sqrt{2}\\cos\\left(2x + \\frac{\\pi}{4}\\right)$."
+            ],
+            "verification": "$\\sqrt{2}\\cos\\left(2x + \\frac{\\pi}{4}\\right) = \\sqrt{2}\\left(\\cos 2x \\cdot \\frac{\\sqrt{2}}{2} - \\sin 2x \\cdot \\frac{\\sqrt{2}}{2}\\right) = \\cos(2x) - \\sin(2x)$."
+          },
+          "attention": "Attention au signe de $\\omega$ ! Dans $y'' + 4y = 0$, c’est $\\omega^2 = 4$ donc $\\omega = 2$ (et NON $\\omega = 4$). De même, dans $y'' + 5y = 0$, $\\omega = \\sqrt{5}$."
         }
+      ]
+    },
+    {
+      "titre": "4. Équation homogène du second ordre à coefficients constants : $ay'' + by' + cy = 0$",
+      "introduction": [
+        "Généralisons au cas complet $(E_0) : ay'' + by' + cy = 0$, où $a \\in \\mathbb{R}^*$ et $b, c \\in \\mathbb{R}$. La méthode algébrique de l’équation caractéristique ramène la résolution d’une équation différentielle à un simple polynôme du second degré !"
       ],
-      "formules": [
-        "\\Delta = b^2 - 4ac",
-        "y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x} \\quad (\\Delta > 0)",
-        "y(x) = (C_1 x + C_2) e^{r_0 x} \\quad (\\Delta = 0)",
-        "y(x) = e^{\\alpha x} (C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x)) \\quad (\\Delta < 0)"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Équation caractéristique et les trois cas du discriminant $\\Delta$",
+          "contenu": [
+            "On cherche d’abord des solutions exponentielles de la forme $y(x) = e^{rx}$ ($r \\in \\mathbb{C}$). Comme $y' = r e^{rx}$ et $y'' = r^2 e^{rx}$, on obtient : $ay'' + by' + cy = (ar^2 + br + c)e^{rx} = 0$.",
+            "Comme $e^{rx}$ ne s’annule jamais, $e^{rx}$ est solution si et seulement si $r$ est racine de l’équation caractéristique $(EC) : ar^2 + br + c = 0$, de discriminant $\\Delta = b^2 - 4ac$."
+          ],
+          "tableau": {
+            "headers": ["Signe de $\\Delta = b^2 - 4ac$", "Racines de $ar^2 + br + c = 0$", "Solutions réelles générales de $ay'' + by' + cy = 0$"],
+            "rows": [
+              ["$\\Delta > 0$", "Deux racines réelles distinctes $r_1, r_2$", "$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"],
+              ["$\\Delta = 0$", "Une racine réelle double $r_0 = -\\frac{b}{2a}$", "$y(x) = (C_1 x + C_2) e^{r_0 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"],
+              ["$\\Delta < 0$", "Deux racines complexes conjuguées $\\alpha \\pm i\\beta$ ($\\beta > 0$)", "$y(x) = e^{\\alpha x}\\bigl(A\\cos(\\beta x) + B\\sin(\\beta x)\\bigr)$ ($A, B \\in \\mathbb{R}$)"]
+            ]
+          },
+          "demonstration": {
+            "titre": "Justification de la solution réelle dans le cas $\\Delta < 0$",
+            "etapes": [
+              "Si $\\Delta < 0$, les deux racines complexes conjuguées sont $r_1 = \\alpha + i\\beta$ et $r_2 = \\alpha - i\\beta$ avec $\\alpha = -\\frac{b}{2a}$ et $\\beta = \\frac{\\sqrt{-\\Delta}}{2|a|} > 0$.",
+              "Les fonctions complexes $e^{(\\alpha + i\\beta)x} = e^{\\alpha x}(\\cos\\beta x + i\\sin\\beta x)$ et $e^{(\\alpha - i\\beta)x} = e^{\\alpha x}(\\cos\\beta x - i\\sin\\beta x)$ sont solutions.",
+              "Par linéarité, leurs combinaisons réelles $\\frac{e^{r_1 x} + e^{r_2 x}}{2} = e^{\\alpha x}\\cos(\\beta x)$ et $\\frac{e^{r_1 x} - e^{r_2 x}}{2i} = e^{\\alpha x}\\sin(\\beta x)$ sont deux solutions réelles linéairement indépendantes."
+            ],
+            "conclusion": "Toute solution réelle s’écrit donc $y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Résolution complète avec conditions initiales et pièges BAC",
+          "contenu": [
+            "Dans le cas $\\Delta < 0$ (oscillations amorties d’un circuit RLC par exemple), n’oubliez pas le facteur $e^{\\alpha x}$ devant $(A\\cos\\beta x + B\\sin\\beta x)$ et appliquez correctement la dérivée d’un produit $(uv)' = u'v + uv'$ pour exploiter la condition sur $y'(0)$.",
+            "Dans le cas avec second membre $ay'' + by' + cy = f(x)$, le même principe de superposition s’applique : on additionne la solution générale de l’équation homogène et une solution particulière $y_p$."
+          ],
+          "exemple_resolu": {
+            "titre": "Cas $\\Delta < 0$ avec conditions initiales (type BAC S1/S2)",
+            "enonce": "Résoudre $(E) : y'' - 2y' + 5y = 0$ avec $y(0) = 1$ et $y'(0) = 3$.",
+            "etapes": [
+              "1) Équation caractéristique : $r^2 - 2r + 5 = 0$. Discriminant $\\Delta = (-2)^2 - 4(1)(5) = -16 = (4i)^2 < 0$.",
+              "2) Racines : $r_1 = \\frac{2 + 4i}{2} = 1 + 2i$ et $r_2 = 1 - 2i$, donc $\\alpha = 1$ et $\\beta = 2$.",
+              "3) Solution générale : $y(x) = e^x(A\\cos 2x + B\\sin 2x)$.",
+              "4) Dérivée : $y'(x) = e^x(A\\cos 2x + B\\sin 2x) + e^x(-2A\\sin 2x + 2B\\cos 2x) = e^x[(A + 2B)\\cos 2x + (B - 2A)\\sin 2x]$.",
+              "5) Conditions initiales : $y(0) = A = 1$ et $y'(0) = A + 2B = 3 \\implies 1 + 2B = 3 \\implies B = 1$.",
+              "6) Solution unique : $y(x) = e^x(\\cos 2x + \\sin 2x)$."
+            ],
+            "verification": "$y(0) = 1$, $y'(0) = 1 + 2 = 3$, et $(1 + 2i)$ vérifie $r^2 - 2r + 5 = 0$."
+          },
+          "attention": "Piège classique pour $\\Delta = 0$ : oublier le facteur $x$ et écrire $C_1 e^{r_0 x} + C_2 e^{r_0 x}$ (ce qui fusionne en une seule constante !). La forme correcte est impérativement $(C_1 x + C_2) e^{r_0 x}$."
+        }
       ]
     }
   ],
@@ -116,182 +253,174 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Croissance démographique d'une localité",
-      "enonce": "Dans une commune de la région de Thiès, la vitesse d'accroissement de la population $P(t)$ (exprimée en milliers d'habitants) en fonction du temps $t$ (en années) est proportionnelle à la population présente. Des relevés statistiques montrent que la population satisfait à l'équation différentielle $P'(t) = 0{,}03 P(t)$. En l'an 2020 ($t = 0$), la population était de $50$ milliers d'habitants. Déterminer l'expression de $P(t)$ puis estimer la population en l'an 2030 ($t = 10$).",
+      "titre": "Équations du premier ordre $y' = ay$ et $y' = ay + b$",
+      "enonce": "Résoudre sur $\\mathbb{R}$ les équations différentielles suivantes avec la condition initiale indiquée :\n1) $y' + 3y = 0$ et $y(0) = 5$.\n2) $y' - 2y = 6$ et $y(0) = 1$.\n3) $3y' + 6y = 12$ et $y(1) = 4$.",
       "corrige_etapes": [
-        "1. L'équation différentielle est de la forme $y' = ay$ avec $a = 0{,}03$.",
-        "2. La solution générale est $P(t) = C e^{0{,}03 t}$ où $C$ est une constante réelle.",
-        "3. Utilisation de la condition initiale $P(0) = 50$ : $P(0) = C e^{0} = 50 \\implies C = 50$.",
-        "4. L'expression de la population est donc $P(t) = 50 e^{0{,}03 t}$.",
-        "5. Pour l'an 2030, on a $t = 10$ : $P(10) = 50 e^{0{,}03 \\times 10} = 50 e^{0{,}3}$.",
-        "6. En valeur approchée, $e^{0{,}3} \\approx 1{,}3498$, d'où $P(10) \\approx 50 \\times 1{,}3498 = 67{,}49$ milliers d'habitants."
+        "1) $y' = -3y \\implies y(x) = C e^{-3x}$. Avec $y(0) = 5$, $C = 5$, donc $y(x) = 5e^{-3x}$.",
+        "2) $y' = 2y + 6$ ($a = 2, b = 6$, $-\\frac{b}{a} = -3$) $\\implies y(x) = C e^{2x} - 3$. $y(0) = 1 \\implies C - 3 = 1 \\implies C = 4$, donc $y(x) = 4e^{2x} - 3$.",
+        "3) $y' = -2y + 4$ ($a = -2, b = 4$, $-\\frac{b}{a} = 2$) $\\implies y(x) = C e^{-2x} + 2$. $y(1) = 4 \\implies C e^{-2} + 2 = 4 \\implies C = 2e^2$, donc $y(x) = 2e^{2 - 2x} + 2$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Refroidissement d'une boisson à Dakar",
-      "enonce": "Une tasse de café chaud est placée dans une pièce climatisée à Dakar où la température ambiante est maintenue constante à $25\\,^{\\circ}\\text{C}$. La température $T(t)$ du café en fonction du temps $t$ (en minutes) vérifie la loi de refroidissement de Newton modélisée par l'équation différentielle : $T'(t) = -0{,}1 \\left(T(t) - 25\\right)$. À l'instant initial $t = 0$, la température du café est de $85\\,^{\\circ}\\text{C}$. Déterminer l'expression de $T(t)$ pour tout $t \\ge 0$.",
+      "titre": "Les trois cas de $ay'' + by' + cy = 0$",
+      "enonce": "Donner la solution générale réelle sur $\\mathbb{R}$ de chacune des équations :\n1) $y'' - 5y' + 6y = 0$\n2) $y'' + 4y' + 4y = 0$\n3) $y'' + 2y' + 10y = 0$",
       "corrige_etapes": [
-        "1. Posons $y(t) = T(t) - 25$. Alors $y'(t) = T'(t)$.",
-        "2. L'équation devient $y'(t) = -0{,}1 y(t)$, qui est une équation homogène du premier ordre.",
-        "3. La solution générale pour $y(t)$ est $y(t) = C e^{-0{,}1 t}$.",
-        "4. On en déduit l'expression de $T(t)$ : $T(t) = C e^{-0{,}1 t} + 25$.",
-        "5. Utilisation de la condition initiale $T(0) = 85$ : $C e^{0} + 25 = 85 \\implies C = 60$.",
-        "6. La solution unique est $T(t) = 60 e^{-0{,}1 t} + 25$."
+        "1) $r^2 - 5r + 6 = 0 \\iff (r - 2)(r - 3) = 0$ ($\\Delta = 1 > 0$) : $y(x) = C_1 e^{2x} + C_2 e^{3x}$.",
+        "2) $r^2 + 4r + 4 = 0 \\iff (r + 2)^2 = 0$ ($\\Delta = 0$, $r_0 = -2$) : $y(x) = (C_1 x + C_2) e^{-2x}$.",
+        "3) $r^2 + 2r + 10 = 0$, $\\Delta = 4 - 40 = -36 = (6i)^2$, $r = -1 \\pm 3i$ : $y(x) = e^{-x}(A\\cos 3x + B\\sin 3x)$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Étude d'un oscillateur mécanique non amorti",
-      "enonce": "Un solide fixé à un ressort de masse négligeable oscille verticalement sur un axe orienté vers le bas. L'élongation $y(t)$ à l'instant $t$ (en secondes) vérifie l'équation différentielle $y''(t) + 100 y(t) = 0$. À l'instant $t = 0$, le solide est lâché sans vitesse initiale depuis une position située à $0{,}05$ mètre de sa position d'équilibre. Déterminer l'unique fonction $y(t)$ décrivant ce mouvement.",
+      "type": "Application",
+      "titre": "Oscillateur harmonique $y'' + \\omega^2 y = 0$",
+      "enonce": "On considère $(E) : 4y'' + 9y = 0$.\n1) Déterminer la solution générale de $(E)$.\n2) Déterminer la solution $f$ telle que $f(0) = \\sqrt{3}$ et $f'(0) = \\frac{3}{2}$.\n3) Écrire $f(x)$ sous la forme $R\\cos(\\omega x + \\varphi)$.",
       "corrige_etapes": [
-        "1. L'équation caractéristique associée est $r^2 + 100 = 0$, soit $\\omega^2 = 100$ donc $\\omega = 10$ ($\\omega > 0$).",
-        "2. La solution générale de l'équation est $y(t) = A \\cos(10t) + B \\sin(10t)$ avec $A, B \\in \\mathbb{R}$.",
-        "3. La condition initiale sur la position donne $y(0) = 0{,}05$ : $A \\cos(0) + B \\sin(0) = 0{,}05 \\implies A = 0{,}05$.",
-        "4. La dérivée première est $y'(t) = -10A \\sin(10t) + 10B \\cos(10t)$.",
-        "5. La condition initiale sur la vitesse donne $y'(0) = 0$ : $10B \\cos(0) = 0 \\implies B = 0$.",
-        "6. L'élongation du ressort est donc $y(t) = 0{,}05 \\cos(10t)$ mètres."
+        "1) $y'' + \\frac{9}{4}y = 0$, donc $\\omega = \\frac{3}{2}$ et $y(x) = A\\cos\\left(\\frac{3}{2}x\\right) + B\\sin\\left(\\frac{3}{2}x\\right)$.",
+        "2) $f(0) = A = \\sqrt{3}$ et $f'(0) = \\frac{3}{2}B = \\frac{3}{2} \\implies B = 1$. Donc $f(x) = \\sqrt{3}\\cos\\left(\\frac{3}{2}x\\right) + \\sin\\left(\\frac{3}{2}x\\right)$.",
+        "3) $R = \\sqrt{3 + 1} = 2$. $\\cos\\varphi = \\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = -\\frac{1}{2} \\implies \\varphi = -\\frac{\\pi}{6}$. D’où $f(x) = 2\\cos\\left(\\frac{3}{2}x - \\frac{\\pi}{6}\\right)$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Équation du second ordre à discriminant strictement positif",
-      "enonce": "On considère l'équation différentielle (E) : $y'' - 5y' + 6y = 0$.\n1. Déterminer l'équation caractéristique associée à (E) et trouver ses racines.\n2. En déduire la solution générale de l'équation (E).\n3. Déterminer la solution particuliere $f$ de (E) vérifiant les conditions initiales : $f(0) = 1$ et $f'(0) = 0$.",
+      "type": "Approfondissement",
+      "titre": "Second membre exponentiel avec cas de résonance",
+      "enonce": "On considère $(E) : y' - 3y = 5e^{3x}$.\n1) Pourquoi une fonction de la forme $y_p(x) = \\lambda e^{3x}$ ne peut-elle pas être solution de $(E)$ ?\n2) Déterminer $\\lambda \\in \\mathbb{R}$ tel que $y_p(x) = \\lambda x e^{3x}$ soit solution de $(E)$.\n3) En déduire la solution générale de $(E)$, puis celle vérifiant $y(0) = 2$.",
       "corrige_etapes": [
-        "1. L'équation caractéristique est $r^2 - 5r + 6 = 0$. Le discriminant est $\\Delta = (-5)^2 - 4(1)(6) = 25 - 24 = 1 > 0$.",
-        "2. Les racines distinctes sont $r_1 = \\frac{5 - 1}{2} = 2$ et $r_2 = \\frac{5 + 1}{2} = 3$.",
-        "3. La solution générale de (E) est $y(x) = C_1 e^{2x} + C_2 e^{3x}$ où $C_1, C_2 \\in \\mathbb{R}$.",
-        "4. Exprimons la dérivée : $y'(x) = 2C_1 e^{2x} + 3C_2 e^{3x}$.",
-        "5. Appliquons les conditions initiales en $x = 0$ :\n   - $f(0) = 1 \\implies C_1 e^{0} + C_2 e^{0} = 1 \\implies C_1 + C_2 = 1$\n   - $f'(0) = 0 \\implies 2C_1 e^{0} + 3C_2 e^{0} = 0 \\implies 2C_1 + 3C_2 = 0$",
-        "6. Résolvons le système linéaire : \n   De la première équation, $C_1 = 1 - C_2$. En substituant dans la seconde :\n   $2(1 - C_2) + 3C_2 = 0 \\implies 2 + C_2 = 0 \\implies C_2 = -2$.\n   On en déduit $C_1 = 1 - (-2) = 3$.",
-        "7. La solution recherchée est $f(x) = 3 e^{2x} - 2 e^{3x}$."
+        "1) Parce que $\\lambda e^{3x}$ est déjà solution de l’équation homogène $y' - 3y = 0$, donc $(\\lambda e^{3x})' - 3(\\lambda e^{3x}) = 0 \\neq 5e^{3x}$.",
+        "2) $y_p'(x) = \\lambda e^{3x} + 3\\lambda x e^{3x}$, donc $y_p' - 3y_p = \\lambda e^{3x}$. On veut $\\lambda e^{3x} = 5e^{3x}$, soit $\\lambda = 5$ et $y_p(x) = 5x e^{3x}$.",
+        "3) Solution générale : $y(x) = (C + 5x)e^{3x}$. Avec $y(0) = 2$, $C = 2$, d’où $y(x) = (2 + 5x)e^{3x}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Refroidissement d’une boisson (loi de Newton, type BAC S2)",
+      "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
+      "corrige_etapes": [
+        "1) $T' = -0,1 T + 3 \\implies T(t) = C e^{-0,1 t} + 30$. $T(0) = 90 \\implies C + 30 = 90 \\implies C = 60$, donc $T(t) = 30 + 60e^{-0,1 t}$.",
+        "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,^\\circ\\text{C}$.",
+        "3) $30 + 60e^{-0,1 t} = 50 \\iff e^{-0,1 t} = \\frac{20}{60} = \\frac{1}{3} \\iff -0,1 t = -\\ln 3 \\iff t = 10\\ln 3 \\approx 11\\text{ min}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Équation du second ordre avec second membre trigonométrique (type BAC S1)",
+      "enonce": "On considère $(E) : y'' - 3y' + 2y = 10\\cos x$.\n1) Résoudre l’équation homogène $(E_0) : y'' - 3y' + 2y = 0$.\n2) Déterminer deux réels $\\alpha$ et $\\beta$ tels que $y_p(x) = \\alpha\\cos x + \\beta\\sin x$ soit solution de $(E)$.\n3) En déduire toutes les solutions de $(E)$, puis celle vérifiant $y(0) = 1$ et $y'(0) = 0$.",
+      "corrige_etapes": [
+        "1) $r^2 - 3r + 2 = 0 \\iff (r - 1)(r - 2) = 0$, donc $y_h(x) = C_1 e^x + C_2 e^{2x}$.",
+        "2) $y_p' = -\\alpha\\sin x + \\beta\\cos x$ et $y_p'' = -\\alpha\\cos x - \\beta\\sin x$. Ainsi $y_p'' - 3y_p' + 2y_p = (\\alpha - 3\\beta)\\cos x + (3\\alpha + \\beta)\\sin x$.",
+        "On résout $\\begin{cases} \\alpha - 3\\beta = 10 \\\\ 3\\alpha + \\beta = 0 \\end{cases} \\implies \\beta = -3\\alpha \\implies 10\\alpha = 10 \\implies \\alpha = 1$ et $\\beta = -3$. Donc $y_p(x) = \\cos x - 3\\sin x$.",
+        "3) Solution générale : $y(x) = C_1 e^x + C_2 e^{2x} + \\cos x - 3\\sin x$. $y(0) = C_1 + C_2 + 1 = 1 \\implies C_1 + C_2 = 0$. $y'(0) = C_1 + 2C_2 - 3 = 0 \\implies C_1 + 2C_2 = 3$. Par soustraction : $C_2 = 3$ et $C_1 = -3$. Solution unique : $y(x) = -3e^x + 3e^{2x} + \\cos x - 3\\sin x$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la solution générale de l'équation différentielle $y' = 4y$ sur $\\mathbb{R}$ ?",
-      "options": [
-        "$y(x) = C e^{4x}$",
-        "$y(x) = C e^{-4x}$",
-        "$y(x) = 4 e^{Cx}$",
-        "$y(x) = C x^4$"
-      ],
-      "correctIndex": 0,
-      "explanation": "D'après le cours, les solutions de $y' = ay$ sont de la forme $y(x) = C e^{ax}$. Ici $a = 4$, d'où $y(x) = C e^{4x}$."
-    },
-    {
-      "question": "Soit l'équation différentielle $y' = 2y + 6$. Quelle est sa solution particulière constante ?",
-      "options": [
-        "$y_p = 6$",
-        "$y_p = -3$",
-        "$y_p = 3$",
-        "$y_p = -6$"
-      ],
+      "question": "Quelle est la solution générale de $y' + 5y = 0$ sur $\\mathbb{R}$ ?",
+      "options": ["$C e^{5x}$", "$C e^{-5x}$", "$5 e^{Cx}$", "$C x - 5$"],
       "correctIndex": 1,
-      "explanation": "La solution particulière constante d'une équation $y' = ay + b$ est $-b/a$. Ici $a = 2$ et $b = 6$, donc $-\\frac{6}{2} = -3$."
+      "explanation": "$y' + 5y = 0 \\iff y' = -5y$, donc $y(x) = C e^{-5x}$."
     },
     {
-      "question": "Quel est le discriminant de l'équation caractéristique associée à l'équation différentielle $y'' - 4y' + 4y = 0$ ?",
-      "options": [
-        "$\\Delta = 32$",
-        "$\\Delta = 16$",
-        "$\\Delta = 0$",
-        "$\\Delta = -16$"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'équation caractéristique est $r^2 - 4r + 4 = 0$. Le discriminant vaut $\\Delta = (-4)^2 - 4(1)(4) = 16 - 16 = 0$."
-    },
-    {
-      "question": "Si l'équation caractéristique $ar^2 + br + c = 0$ admet deux racines complexes conjuguées $\\alpha \\pm i\\beta$ (avec $\\beta > 0$), quelle est la forme générale des solutions de l'équation différentielle homogène du second ordre ?",
-      "options": [
-        "$y(x) = C_1 e^{\\alpha x} \\cos(\\beta x) + C_2 e^{\\alpha x} \\sin(\\beta x)$",
-        "$y(x) = (C_1 x + C_2) e^{\\alpha x}$",
-        "$y(x) = C_1 e^{(\\alpha + i\\beta)x} + C_2 e^{(\\alpha - i\\beta)x}$",
-        "$y(x) = e^{\\beta x} (C_1 \\cos(\\alpha x) + C_2 \\sin(\\alpha x))$"
-      ],
-      "correctIndex": 0,
-      "explanation": "Pour des racines complexes conjuguées $\\alpha \\pm i\\beta$, la solution générale est $y(x) = e^{\\alpha x}(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x))$. c'est-à-dire l'option 0."
-    },
-    {
-      "question": "Quelle est la solution générale de l'équation différentielle $y'' + 9y = 0$ ?",
-      "options": [
-        "$y(x) = C_1 e^{3x} + C_2 e^{-3x}$",
-        "$y(x) = (C_1 x + C_2) e^{3x}$",
-        "$y(x) = A \\cos(3x) + B \\sin(3x)$",
-        "$y(x) = A \\cos(9x) + B \\sin(9x)$"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'équation est du type $y'' + \\omega^2 y = 0$ avec $\\omega^2 = 9$, soit $\\omega = 3$. La solution générale est $A \\cos(3x) + B \\sin(3x)$."
-    },
-    {
-      "question": "Si l'équation caractéristique d'une équation du second ordre admet une racine double réelle $r_0$, quelle est la structure de la solution générale ?",
-      "options": [
-        "$y(x) = C e^{r_0 x}$",
-        "$y(x) = (C_1 x + C_2) e^{r_0 x}$",
-        "$y(x) = C_1 e^{r_0 x} + C_2 x e^{r_0 x}$",
-        "$y(x) = C_1 \\cos(r_0 x) + C_2 \\sin(r_0 x)$"
-      ],
+      "question": "Quelle est la solution particulière constante de $y' = 4y - 12$ ?",
+      "options": ["$y_p = -3$", "$y_p = 3$", "$y_p = 4$", "$y_p = -12$"],
       "correctIndex": 1,
-      "explanation": "En cas de racine double $r_0$, la solution générale est donnée par $(C_1 x + C_2)e^{r_0 x}$."
+      "explanation": "$0 = 4y_p - 12 \\iff y_p = 3$."
     },
     {
-      "question": "Dans l'équation $y' = ay + b$, si le paramètre $a$ est strictement négatif, quel est le comportement de la solution générale lorsque $x$ tend vers $+\\infty$ ?",
-      "options": [
-        "La solution tend vers $+\\infty$",
-        "La solution tend vers $-\\infty$",
-        "La solution tend vers la valeur constante $-b/a$",
-        "La solution diverge en oscillant"
-      ],
+      "question": "Quelle est la solution de $y' = 2y - 4$ telle que $y(0) = 5$ ?",
+      "options": ["$5e^{2x} + 2$", "$3e^{2x} + 2$", "$5e^{2x} - 2$", "$7e^{2x} - 2$"],
+      "correctIndex": 1,
+      "explanation": "$y(x) = C e^{2x} + 2$. $y(0) = C + 2 = 5 \\implies C = 3$, donc $y(x) = 3e^{2x} + 2$."
+    },
+    {
+      "question": "Quelle est la solution générale de $y'' + 9y = 0$ ?",
+      "options": ["$A\\cos(9x) + B\\sin(9x)$", "$A\\cos(3x) + B\\sin(3x)$", "$C_1 e^{3x} + C_2 e^{-3x}$", "$(C_1 x + C_2)e^{3x}$"],
+      "correctIndex": 1,
+      "explanation": "$\\omega^2 = 9 \\implies \\omega = 3$, donc $y(x) = A\\cos(3x) + B\\sin(3x)$."
+    },
+    {
+      "question": "Quelle est la solution générale de $y'' - 9y = 0$ ?",
+      "options": ["$A\\cos(3x) + B\\sin(3x)$", "$C_1 e^{3x} + C_2 e^{-3x}$", "$C_1 e^{9x} + C_2$", "$(C_1 x + C_2)e^{3x}$"],
+      "correctIndex": 1,
+      "explanation": "Équation caractéristique $r^2 - 9 = 0 \\iff r = 3$ ou $r = -3$ ($\\Delta > 0$), donc $C_1 e^{3x} + C_2 e^{-3x}$."
+    },
+    {
+      "question": "Quelle est l’équation caractéristique de $2y'' - 5y' + 3y = 0$ ?",
+      "options": ["$2r^2 - 5r + 3 = 0$", "$2r - 5 + 3 = 0$", "$r^2 - 5r + 6 = 0$", "$2r^2 + 5r + 3 = 0$"],
+      "correctIndex": 0,
+      "explanation": "On remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par $1$ : $2r^2 - 5r + 3 = 0$."
+    },
+    {
+      "question": "Si l’équation caractéristique admet une racine double $r_0 = -1$, quelle est la solution générale ?",
+      "options": ["$C e^{-x}$", "$(C_1 + C_2)e^{-x}$", "$(C_1 x + C_2)e^{-x}$", "$e^{-x}(A\\cos x + B\\sin x)$"],
       "correctIndex": 2,
-      "explanation": "Puisque $a < 0$, le terme $C e^{ax}$ tend vers $0$ lorsque $x \\to +\\infty$. La solution générale $C e^{ax} - \\frac{b}{a}$ tend donc vers $-\\frac{b}{a}$."
+      "explanation": "Dans le cas $\\Delta = 0$, la solution générale est $(C_1 x + C_2)e^{r_0 x}$."
+    },
+    {
+      "question": "Si les racines caractéristiques sont $r = -2 \\pm 5i$, quelle est la solution générale réelle ?",
+      "options": ["$e^{5x}(A\\cos 2x + B\\sin 2x)$", "$e^{-2x}(A\\cos 5x + B\\sin 5x)$", "$C_1 e^{-2x} + C_2 e^{5x}$", "$(C_1 x + C_2)e^{-2x}$"],
+      "correctIndex": 1,
+      "explanation": "Avec $\\alpha = -2$ et $\\beta = 5$, on a $y(x) = e^{-2x}(A\\cos 5x + B\\sin 5x)$."
+    },
+    {
+      "question": "Combien de conditions initiales faut-il pour déterminer une unique solution d’une équation différentielle du second ordre ?",
+      "options": ["$1$", "$2$", "$3$", "Aucune"],
+      "correctIndex": 1,
+      "explanation": "La solution générale contient 2 constantes arbitraires : il faut donc 2 conditions (ex. $y(x_0)$ et $y'(x_0)$)."
+    },
+    {
+      "question": "Pour $y(x) = 3\\cos(2x) + 4\\sin(2x)$, quelle est l’amplitude $R$ sous forme $R\\cos(2x + \\varphi)$ ?",
+      "options": ["$7$", "$5$", "$\\sqrt{7}$", "$12$"],
+      "correctIndex": 1,
+      "explanation": "$R = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+    },
+    {
+      "question": "Si $y_1$ et $y_2$ sont deux solutions de $y' - ay = f(x)$, alors $y_1 - y_2$ est solution de :",
+      "options": ["$y' - ay = 2f(x)$", "$y' - ay = 0$", "$y' + ay = 0$", "$y' = 0$"],
+      "correctIndex": 1,
+      "explanation": "Par linéarité, $(y_1 - y_2)' - a(y_1 - y_2) = f(x) - f(x) = 0$."
+    },
+    {
+      "question": "Quelle limite a $y(t) = 30 + 60e^{-0,1 t}$ lorsque $t \\to +\\infty$ ?",
+      "options": ["$0$", "$30$", "$60$", "$90$"],
+      "correctIndex": 1,
+      "explanation": "$e^{-0,1 t} \\to 0$ quand $t \\to +\\infty$, donc $y(t) \\to 30$ (équilibre thermique)."
     }
   ],
   "fiche_memo": [
-    "Équation $y' = ay \\implies y(x) = C e^{ax}$ ($C \\in \\mathbb{R}$).",
-    "Équation $y' = ay + b$ ($a \\neq 0$) $\\implies y(x) = C e^{ax} - \\frac{b}{a}$.",
-    "Oscillateur harmonique $y'' + \\omega^2 y = 0$ ($\\omega > 0$) $\\implies y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$.",
-    "Équation du second ordre $ay'' + by' + cy = 0$ : on pose l'équation caractéristique $ar^2 + br + c = 0$ et on calcule $\\Delta = b^2 - 4ac$.",
-    "Si $\\Delta > 0$, deux racines réelles distinctes $r_1, r_2 \\implies y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$.",
-    "Si $\\Delta = 0$, racine double $r_0 \\implies y(x) = (C_1 x + C_2) e^{r_0 x}$.",
-    "Si $\\Delta < 0$, racines complexes conjuguées $\\alpha \\pm i\\beta \\implies y(x) = e^{\\alpha x}(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x))$."
+    "$y' = ay \\iff y(x) = C e^{ax}$ ; $y' = ay + b \\; (a \\neq 0) \\iff y(x) = C e^{ax} - \\frac{b}{a}$.",
+    "Superposition : solution générale de $(E)$ = solution homogène $y_h$ + une solution particulière $y_p$.",
+    "$y'' + \\omega^2 y = 0$ ($\\omega > 0$) $\\iff y(x) = A\\cos(\\omega x) + B\\sin(\\omega x) = R\\cos(\\omega x + \\varphi)$.",
+    "$ay'' + by' + cy = 0$ : résoudre $ar^2 + br + c = 0$ ($\\Delta = b^2 - 4ac$).",
+    "$\\Delta > 0 \\implies C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ; $\\Delta = 0 \\implies (C_1 x + C_2)e^{r_0 x}$ ; $\\Delta < 0 \\implies e^{\\alpha x}(A\\cos\\beta x + B\\sin\\beta x)$.",
+    "Toujours calculer les constantes à la fin à l’aide des conditions initiales $y(x_0)$ (et $y'(x_0)$ au 2nd ordre)."
   ],
   "lexique": [
-    {
-      "terme": "Équation différentielle",
-      "definition": "Relation mathématique liant une fonction inconnue et ses dérivées successives."
-    },
-    {
-      "terme": "Équation homogène",
-      "definition": "Équation différentielle linéaire sans second membre (le terme constant ou fonction indépendante est nul)."
-    },
-    {
-      "terme": "Équation caractéristique",
-      "definition": "Équation algébrique polynomiale associée à une équation différentielle linéaire à coefficients constants permettant de trouver ses solutions."
-    },
-    {
-      "terme": "Condition initiale",
-      "definition": "Donnée supplémentaire fixant la valeur de la solution ou de ses dérivées en un point particulier, permettant de déterminer les constantes d'intégration."
-    },
-    {
-      "terme": "Oscillateur harmonique",
-      "definition": "Système physique ou mathématique régi par l'équation différentielle $y'' + \\omega^2 y = 0$, caractérisé par des oscillations périodiques sinusoïdales."
-    },
-    {
-      "terme": "Discriminant",
-      "definition": "Nombre $\\Delta = b^2 - 4ac$ associé à un polynôme du second ordre ou à une équation caractéristique, déterminant la nature de ses racines."
-    }
+    { "terme": "Équation différentielle homogène", "definition": "Équation sans second membre (membre de droite égal à $0$), dont l’ensemble des solutions est un espace vectoriel." },
+    { "terme": "Condition initiale", "definition": "Valeur imposée à $y(x_0)$ (et $y'(x_0)$ au second ordre) permettant de fixer de manière unique les constantes d’intégration." },
+    { "terme": "Principe de superposition", "definition": "Propriété selon laquelle toute solution de $(E)$ s’écrit $y = y_h + y_p$." },
+    { "terme": "Oscillateur harmonique", "definition": "Système régi par $y'' + \\omega^2 y = 0$, de pulsation $\\omega$ et de période $T = \\frac{2\\pi}{\\omega}$." },
+    { "terme": "Équation caractéristique", "definition": "Équation algébrique $ar^2 + br + c = 0$ associée à $ay'' + by' + cy = 0$." },
+    { "terme": "Résonance (second membre)", "definition": "Situation où le second membre $k e^{\\alpha x}$ est déjà solution de l’équation homogène ($\\alpha = a$), imposant d’essayer $\\lambda x e^{ax}$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude complète des équations différentielles linéaires du premier et du second ordre à coefficients constants, incluant les méthodes de résolution par équation caractéristique et l'exploitation des conditions initiales."
+  "flashcards": [
+    { "tag": "1er ordre", "front": "Quelle est la solution générale de $y' = ay + b$ ($a \\neq 0$) ?", "back": "$y(x) = C e^{ax} - \\frac{b}{a}$ ($C \\in \\mathbb{R}$)." },
+    { "tag": "Piège", "front": "Dans $y' = ay + b$ avec $b \\neq 0$, a-t-on $C = y(0)$ ?", "back": "NON ! $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$." },
+    { "tag": "2nd ordre", "front": "Quelle est la solution générale de $y'' + \\omega^2 y = 0$ ($\\omega > 0$) ?", "back": "$y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$." },
+    { "tag": "Discriminant nul", "front": "Quelle est la solution de $ay'' + by' + cy = 0$ si $\\Delta = 0$ (racine $r_0$) ?", "back": "$y(x) = (C_1 x + C_2) e^{r_0 x}$ (ne jamais oublier le $x$ !)." },
+    { "tag": "Discriminant négatif", "front": "Quelle est la solution réelle si $r = \\alpha \\pm i\\beta$ ($\\beta > 0$) ?", "back": "$y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$." },
+    { "tag": "Superposition", "front": "Comment résoudre $y' - ay = f(x)$ une fois $y_p$ trouvée ?", "back": "On additionne : $y(x) = C e^{ax} + y_p(x)$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

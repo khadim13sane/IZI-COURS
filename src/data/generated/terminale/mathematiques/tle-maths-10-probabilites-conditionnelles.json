@@ -1,114 +1,226 @@
 {
   "id": "tle-maths-10-probabilites-conditionnelles",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "L / S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 2 : Statistiques & Probabilités",
   "numero_chapitre": 10,
   "titre_chapitre": "Probabilités et probabilités conditionnelles",
+  "resume_court": "Modèles de dénombrement (p-listes, arrangements, combinaisons), probabilités en situation d’équiprobabilité, probabilités conditionnelles $P_A(B)$, arbres pondérés, formule des probabilités totales, théorème de Bayes et indépendance de deux événements.",
   "duree_heures": 8.5,
   "objectifs_pedagogiques": [
-    "Calculer des probabilités en situation d’équiprobabilité via le dénombrement",
-    "Utiliser la formule de la probabilité conditionnelle",
-    "Appliquer la formule des probabilités totales et le théorème de Bayes",
-    "Tester l’indépendance de deux événements"
+    "Choisir le bon outil de dénombrement ($n^p$, $A_n^p$, $C_n^p = \\binom{n}{p}$) pour calculer une probabilité en situation d’équiprobabilité.",
+    "Calculer une probabilité conditionnelle $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ et traduire un énoncé par un arbre pondéré rigoureux.",
+    "Appliquer la formule des probabilités totales sur une partition de l’univers et inverser le conditionnement grâce au théorème de Bayes.",
+    "Tester l’indépendance de deux événements ($P(A \\cap B) = P(A)P(B)$) sans jamais la confondre avec l’incompatibilité."
   ],
   "prerequis": [
-    "Vocabulaire des ensembles (union, intersection, complémentaire)",
-    "Dénombrement de base (arrangements, combinaisons, permutations)",
-    "Propriétés fondamentales des probabilités"
+    "Vocabulaire des événements (univers $\\Omega$, événement contraire $\\bar{A}$, réunion $A \\cup B$, intersection $A \\cap B$).",
+    "Notions de base sur la factorielle $n!$ et les coefficients binomiaux $\\binom{n}{p}$.",
+    "Calcul fractionnaire et manipulation de pourcentages."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $P(A) = 0,35$, quelle est la probabilité de l’événement contraire $\\bar{A}$ ?",
+      "options": ["$0,35$", "$0,65$", "$1,35$", "$-0,35$"],
+      "correctIndex": 1,
+      "explanation": "$P(\\bar{A}) = 1 - P(A) = 1 - 0,35 = 0,65$."
+    },
+    {
+      "question": "Que vaut le coefficient binomial $\\binom{5}{2} = C_5^2$ ?",
+      "options": ["$7$", "$10$", "$20$", "$25$"],
+      "correctIndex": 1,
+      "explanation": "$\\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = 10$."
+    },
+    {
+      "question": "Quelle formule relie $P(A \\cup B)$, $P(A)$, $P(B)$ et $P(A \\cap B)$ ?",
+      "options": ["$P(A \\cup B) = P(A) + P(B)$", "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$", "$P(A \\cup B) = P(A) \\times P(B)$", "$P(A \\cup B) = P(A) - P(B)$"],
+      "correctIndex": 1,
+      "explanation": "On retranche $P(A \\cap B)$ pour ne pas compter deux fois les issues communes à $A$ et $B$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Rappels sur le dénombrement et probabilités discrètes",
-      "explication_complete": [
-        "L'étude des probabilités repose sur la modélisation mathématique du hasard par la théorie de la mesure. Soit $\\Omega$ l'univers, c'est-à-dire l'ensemble de tous les résultats possibles d'une expérience aléatoire. Un événement $A$ est une partie de $\\Omega$.",
-        "Dans le cadre d'un univers fini muni d'une situation d'équiprobabilité (chaque issue a la même chance de se réaliser), la probabilité d'un événement $A$ est donnée par le rapport du nombre de cas favorables au nombre de cas possibles.",
-        "Le dénombrement exact des issues utilise les outils combinatoires fondamentaux : les p-uplets (avec ou sans remise), les arrangements et les combinaisons."
+      "titre": "1. Dénombrement et probabilités en situation d’équiprobabilité",
+      "introduction": [
+        "Lorsqu’une expérience aléatoire admet un univers fini $\\Omega$ où toutes les issues élémentaires ont la même probabilité de se réaliser (dé équilibré, tirage au hasard de boules indiscernables au toucher), on parle d’équiprobabilité.",
+        "Dans ce cadre, le calcul de probabilité se ramène à un problème de dénombrement : il faut compter exactement le nombre de cas possibles $\\operatorname{Card}(\\Omega)$ et le nombre de cas favorables $\\operatorname{Card}(A)$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Probabilité en situation d'équiprobabilité",
-          "contenu": "Soit $\\Omega$ un ensemble fini non vide. Pour tout événement $A \\subset \\Omega$, on a : $$P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)} = \\frac{\\text{Nombre d'issues favorables à } A}{\\text{Nombre total d'issues possibles}}$$"
+          "numero": "1.1",
+          "titre": "Les trois modèles fondamentaux de tirage dans une urne",
+          "contenu": [
+            "Pour ne jamais hésiter entre $n^p$, $A_n^p$ et $\\binom{n}{p}$, posez-vous toujours DEUX questions : l’ordre compte-t-il ? Y a-t-il remise (répétition possible) ?",
+            "Le tableau suivant récapitule les trois modèles classiques pour le tirage de $p$ objets parmi $n$ :"
+          ],
+          "tableau": {
+            "headers": ["Type de tirage ($p$ parmi $n$)", "Ordre ?", "Remise ?", "Formule de dénombrement"],
+            "rows": [
+              ["Successif AVEC remise ($p$-liste)", "Oui", "Oui", "$n^p$"],
+              ["Successif SANS remise (arrangement)", "Oui", "Non", "$A_n^p = \\frac{n!}{(n - p)!}$ (si $p = n$ : $n!$)"],
+              ["Simultané (combinaison)", "Non", "Non", "$C_n^p = \\binom{n}{p} = \\frac{n!}{p!(n - p)!}$"]
+            ]
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Choix de l'outil de dénombrement",
-          "contenu": "Pour dénombrer des tirages : \n1. Si l'ordre importe et qu'il y a remise : p-uplet ($n^p$).\n2. Si l'ordre importe sans remise : arrangement ($A_n^p$).\n3. Si l'ordre n'importe pas (tirage simultané) : combinaison ($C_n^p$)."
+          "numero": "1.2",
+          "titre": "Propriétés fondamentales et événement contraire",
+          "contenu": [
+            "En situation d’équiprobabilité, $P(A) = \\frac{\\operatorname{Card}(A)}{\\operatorname{Card}(\\Omega)}$. Pour toute probabilité $P$ sur $\\Omega$, on a $0 \\le P(A) \\le 1$, $P(\\varnothing) = 0$, $P(\\Omega) = 1$, $P(\\bar{A}) = 1 - P(A)$ et $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+            "Réflexe BAC indispensable : dès qu’un énoncé contient l’expression « au moins un(e) », passez par l’événement contraire « aucun(e) » !"
+          ],
+          "formules": [
+            "P(A) = \\frac{\\operatorname{Card}(A)}{\\operatorname{Card}(\\Omega)}, \\qquad P(\\bar{A}) = 1 - P(A), \\qquad P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+          ],
+          "exemple_resolu": {
+            "titre": "Tirage simultané dans une urne (couleurs du drapeau sénégalais)",
+            "enonce": "Une urne contient $6$ boules vertes et $4$ boules jaunes. On tire simultanément $3$ boules au hasard. Calculer la probabilité d’obtenir : 1) $3$ boules vertes ; 2) au moins une boule jaune.",
+            "etapes": [
+              "Tirage simultané $\\implies$ combinaisons : $\\operatorname{Card}(\\Omega) = \\binom{10}{3} = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$.",
+              "1) Événement $V$ (« 3 boules vertes ») : $\\operatorname{Card}(V) = \\binom{6}{3} = 20$, donc $P(V) = \\frac{20}{120} = \\frac{1}{6}$.",
+              "2) Événement $J$ (« au moins une jaune ») : son contraire est $\\bar{J} = V$ (« aucune jaune », soit 3 vertes). Donc $P(J) = 1 - P(V) = 1 - \\frac{1}{6} = \\frac{5}{6}$."
+            ],
+            "verification": "Directement : $\\binom{4}{1}\\binom{6}{2} + \\binom{4}{2}\\binom{6}{1} + \\binom{4}{3} = 60 + 36 + 4 = 100$, et $\\frac{100}{120} = \\frac{5}{6}$."
+          }
         }
-      ],
-      "formules": [
-        "P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}",
-        "C_n^p = \\frac{n!}{p!(n-p)!}"
       ]
     },
     {
-      "titre": "2. Probabilités conditionnelles et arbres pondérés",
-      "explication_complete": [
-        "Soit $A$ un événement de probabilité non nulle. La probabilité conditionnelle de l'événement $B$ sachant que $A$ est réalisé, notée $P_A(B)$ ou $P(B|A)$, est la probabilité que $B$ se produise sous la condition que $A$ soit déjà avéré.",
-        "Cette notion conduit naturellement à la construction d'arbres pondérés (ou arbres de probabilités), où la somme des probabilités des branches issues d'un même nœud est toujours égale à 1.",
-        "La règle du produit permet de calculer la probabilité d'une intersection : $P(A \\cap B) = P(A) \\times P_A(B)$."
+      "titre": "2. Probabilité conditionnelle et arbres pondérés",
+      "introduction": [
+        "La probabilité d’un événement $B$ change souvent lorsqu’on dispose d’une information préalable, à savoir qu’un autre événement $A$ s’est déjà réalisé. C’est l’objet des probabilités conditionnelles."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de la probabilité conditionnelle",
-          "contenu": "Soit $A$ et $B$ deux événements d'un univers $\\Omega$ tels que $P(A) > 0$. La probabilité conditionnelle de $B$ sachant $A$ est définie par : $$P_A(B) = \\frac{P(A \\cap B)}{P(A)}$$"
+          "numero": "2.1",
+          "titre": "Définition de $P_A(B)$ et formule des probabilités composées",
+          "contenu": [
+            "Soit $A$ un événement de probabilité non nulle ($P(A) > 0$). On appelle probabilité conditionnelle de $B$ sachant $A$, notée $P_A(B)$ ou $P(B \\mid A)$, le nombre $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$.",
+            "On en déduit immédiatement la formule des probabilités composées (qui sert à calculer la probabilité d’une intersection) : $P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$.",
+            "L’application $B \\mapsto P_A(B)$ est elle-même une probabilité sur $\\Omega$ : en particulier, $P_A(\\bar{B}) = 1 - P_A(B)$."
+          ],
+          "formules": [
+            "P_A(B) = \\frac{P(A \\cap B)}{P(A)} \\; (P(A) > 0), \\qquad P(A \\cap B) = P(A) \\cdot P_A(B)",
+            "P_A(\\bar{B}) = 1 - P_A(B)"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre $P_A(B)$ et $P_B(A)$",
-          "contenu": "Il ne faut jamais confondre $P_A(B)$ et $P_B(A)$. Leurs dénominateurs diffèrent et leurs significations physiques ou contextuelles sont totalement distinctes."
+          "numero": "2.2",
+          "titre": "Règles de lecture d’un arbre pondéré",
+          "contenu": [
+            "Un arbre pondéré permet de visualiser une expérience en deux étapes (ou une population partitionnée) sans commettre d’erreur :",
+            "- Règle 1 (Nœuds) : la somme des probabilités inscrites sur les branches issues d’un même nœud vaut toujours $1$.",
+            "- Règle 2 (Chemins) : la probabilité de l’intersection des événements rencontrés le long d’un chemin est égale au PRODUIT des probabilités inscrites sur ses branches.",
+            "- Règle 3 (Réunion) : la probabilité d’un événement est la SOMME des probabilités des chemins qui y conduisent."
+          ],
+          "exemple_resolu": {
+            "titre": "Réussite au Baccalauréat dans un lycée de Saint-Louis",
+            "enonce": "Dans un lycée, $60\\,\\%$ des élèves de Terminale sont en série $L$ et $40\\,\\%$ en série $S$. Le taux de réussite au BAC est de $70\\,\\%$ en série $L$ et de $85\\,\\%$ en série $S$. On choisit un élève au hasard. Calculer $P(L \\cap R)$ et $P(S \\cap R)$.",
+            "etapes": [
+              "Données : $P(L) = 0,6$, $P(S) = 0,4$, $P_L(R) = 0,7$ et $P_S(R) = 0,85$.",
+              "$P(L \\cap R) = P(L) \\times P_L(R) = 0,6 \\times 0,7 = 0,42$.",
+              "$P(S \\cap R) = P(S) \\times P_S(R) = 0,4 \\times 0,85 = 0,34$."
+            ],
+            "verification": "Les branches issues de $L$ vérifient $P_L(R) + P_L(\\bar{R}) = 0,7 + 0,3 = 1$."
+          }
         }
-      ],
-      "formules": [
-        "P_A(B) = \\frac{P(A \\cap B)}{P(A)}",
-        "P(A \\cap B) = P(A) \\times P_A(B)"
       ]
     },
     {
       "titre": "3. Formule des probabilités totales et théorème de Bayes",
-      "explication_complete": [
-        "Soit $(A_1, A_2, \\dots, A_n)$ une partition de l'univers $\\Omega$, c'est-à-dire que les événements $A_i$ sont deux à deux disjoints et que leur union est $\\Omega$. Pour tout événement $B$ de $\\Omega$, la formule des probabilités totales permet d'exprimer $P(B)$ à partir des probabilités conditionnelles.",
-        "Le théorème de Bayes, quant à lui, permet de renverser le conditionnement : calculer $P_B(A_i)$ connaissant $P_{A_i}(B)$."
+      "introduction": [
+        "Ces deux résultats constituent le cœur de presque tous les exercices de probabilités du Baccalauréat sénégalais (séries L, S1 et S2)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formule des probabilités totales",
-          "contenu": "Si $(A_1, A_2, \\dots, A_n)$ est une partition de $\\Omega$ constituée d'événements de probabilités non nulles, alors pour tout événement $B$ : $$P(B) = \\sum_{i=1}^{n} P(A_i \\cap B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)$$"
+          "numero": "3.1",
+          "titre": "Partition de l’univers et formule des probabilités totales",
+          "contenu": [
+            "Des événements $A_1, A_2, \\dots, A_n$ (de probabilités non nulles) forment une partition (ou système complet d’événements) de $\\Omega$ lorsqu’ils sont deux à deux incompatibles ($A_i \\cap A_j = \\varnothing$ pour $i \\neq j$) et que leur réunion est $\\Omega$ ($A_1 \\cup \\dots \\cup A_n = \\Omega$).",
+            "Cas le plus fréquent : un événement $A$ et son contraire $\\bar{A}$ forment une partition à deux éléments de $\\Omega$ (si $0 < P(A) < 1$)."
+          ],
+          "formules": [
+            "P(B) = \\sum_{i=1}^n P(A_i \\cap B) = \\sum_{i=1}^n P(A_i) \\cdot P_{A_i}(B)",
+            "\\text{En particulier : } P(B) = P(A)\\,P_A(B) + P(\\bar{A})\\,P_{\\bar{A}}(B)"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la formule des probabilités totales",
+            "etapes": [
+              "Comme $\\Omega = A_1 \\cup A_2 \\cup \\dots \\cup A_n$, on peut écrire $B = B \\cap \\Omega = (B \\cap A_1) \\cup (B \\cap A_2) \\cup \\dots \\cup (B \\cap A_n)$.",
+              "Les événements $A_i$ étant deux à deux incompatibles, les événements $B \\cap A_i$ le sont aussi deux à deux.",
+              "Par additivité d’une probabilité sur des événements incompatibles : $P(B) = \\sum_{i=1}^n P(A_i \\cap B)$.",
+              "On applique enfin $P(A_i \\cap B) = P(A_i)\\,P_{A_i}(B)$ à chaque terme."
+            ],
+            "conclusion": "On obtient $P(B) = \\sum_{i=1}^n P(A_i)\\,P_{A_i}(B)$."
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application du théorème de Bayes",
-          "contenu": "Soit $A$ et $B$ deux événements de probabilités non nulles. On a : $$P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}$$"
+          "numero": "3.2",
+          "titre": "Théorème de Bayes (inversion du conditionnement)",
+          "contenu": [
+            "Le théorème de Bayes permet de « remonter l’arbre » : connaissant $P_{A_i}(B)$ (effet sachant la cause), il permet de calculer $P_B(A_k)$ (probabilité de la cause $A_k$ sachant que l’effet $B$ est observé).",
+            "Il s’obtient simplement en combinant la définition de $P_B(A_k)$ et la formule des probabilités totales au dénominateur."
+          ],
+          "formules": [
+            "P_B(A_k) = \\frac{P(A_k \\cap B)}{P(B)} = \\frac{P(A_k)\\,P_{A_k}(B)}{\\sum_{i=1}^n P(A_i)\\,P_{A_i}(B)}"
+          ],
+          "exemple_resolu": {
+            "titre": "Test de dépistage médical (type BAC S2)",
+            "enonce": "Dans une population, $2\\,\\%$ des personnes sont atteintes d’une maladie $M$. Un test $T$ est positif chez $95\\,\\%$ des malades et chez $5\\,\\%$ des personnes saines (faux positifs). Calculer $P(T)$, puis la probabilité qu’une personne soit réellement malade sachant que son test est positif.",
+            "etapes": [
+              "Données : $P(M) = 0,02$, $P(\\bar{M}) = 0,98$, $P_M(T) = 0,95$, $P_{\\bar{M}}(T) = 0,05$.",
+              "1) Formule des probabilités totales : $P(T) = P(M)P_M(T) + P(\\bar{M})P_{\\bar{M}}(T) = 0,02 \\times 0,95 + 0,98 \\times 0,05 = 0,019 + 0,049 = 0,068$.",
+              "2) Théorème de Bayes : $P_T(M) = \\frac{P(M \\cap T)}{P(T)} = \\frac{0,019}{0,068} = \\frac{19}{68} \\approx 0,279$ (soit environ $27,9\\,\\%$)."
+            ],
+            "verification": "Même avec un test fiable à $95\\,\\%$, une maladie rare ($2\\,\\%$) génère beaucoup de faux positifs parmi les $98\\,\\%$ de personnes saines !"
+          }
         }
-      ],
-      "formules": [
-        "P(B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)",
-        "P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}"
       ]
     },
     {
       "titre": "4. Indépendance de deux événements",
-      "explication_complete": [
-        "Deux événements $A$ et $B$ sont dits indépendants si la réalisation de l'un n'influe pas sur la probabilité de réalisation de l'autre. Mathématiquement, cela se traduit par l'égalité $P(A \\cap B) = P(A) \\times P(B)$.",
-        "Si $P(A) > 0$, dire que $A$ et $B$ sont indépendants équivaut à dire que $P_A(B) = P(B)$."
+      "introduction": [
+        "L’indépendance traduit intuitivement le fait que la réalisation d’un événement $A$ ne modifie en rien la probabilité de réalisation d’un événement $B$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Indépendance statistique",
-          "contenu": "Deux événements $A$ et $B$ sont indépendants si et seulement si : $$P(A \\cap B) = P(A) \\times P(B)$$"
+          "numero": "4.1",
+          "titre": "Définition et stabilité par passage au contraire",
+          "contenu": [
+            "Deux événements $A$ et $B$ sont dits indépendants (pour la probabilité $P$) si et seulement si $P(A \\cap B) = P(A) \\times P(B)$.",
+            "Lorsque $P(A) > 0$, cette condition équivaut à $P_A(B) = P(B)$ (savoir que $A$ est réalisé ne change pas la probabilité de $B$).",
+            "Propriété fondamentale : si $A$ et $B$ sont indépendants, alors $A$ et $\\bar{B}$ sont indépendants, $\\bar{A}$ et $B$ sont indépendants, et $\\bar{A}$ et $\\bar{B}$ sont indépendants."
+          ],
+          "formules": [
+            "A \\text{ et } B \\text{ indépendants} \\iff P(A \\cap B) = P(A) \\times P(B)"
+          ],
+          "demonstration": {
+            "titre": "Démonstration : si $A$ et $B$ sont indépendants, alors $A$ et $\\bar{B}$ le sont aussi",
+            "etapes": [
+              "Les événements $A \\cap B$ et $A \\cap \\bar{B}$ sont incompatibles et leur réunion vaut $A$.",
+              "Donc $P(A) = P(A \\cap B) + P(A \\cap \\bar{B})$, d’où $P(A \\cap \\bar{B}) = P(A) - P(A \\cap B)$.",
+              "Comme $A$ et $B$ sont indépendants, $P(A \\cap B) = P(A)P(B)$, donc $P(A \\cap \\bar{B}) = P(A) - P(A)P(B) = P(A)(1 - P(B)) = P(A)P(\\bar{B})$."
+            ],
+            "conclusion": "Par définition, $A$ et $\\bar{B}$ sont donc indépendants."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Incompatibilité vs Indépendance",
-          "contenu": "Des événements incompatibles ($A \\cap B = \\emptyset$) de probabilités non nulles ne sont jamais indépendants, car $P(A \\cap B) = 0 \\neq P(A) \\times P(B)$."
+          "numero": "4.2",
+          "titre": "Ne jamais confondre indépendance et incompatibilité !",
+          "contenu": [
+            "C’est l’une des confusions les plus sanctionnées au Baccalauréat : deux événements $A$ et $B$ de probabilités non nulles NE PEUVENT PAS être à la fois incompatibles et indépendants !",
+            "En effet, s’ils sont incompatibles, $P(A \\cap B) = 0$, alors que s’ils sont indépendants avec $P(A) > 0$ et $P(B) > 0$, on a $P(A \\cap B) = P(A)P(B) > 0$."
+          ],
+          "tableau": {
+            "headers": ["Notion", "Définition", "Conséquence sur $P(A \\cap B)$", "Conséquence sur $P(A \\cup B)$"],
+            "rows": [
+              ["Incompatibles (disjoints)", "$A \\cap B = \\varnothing$", "$P(A \\cap B) = 0$", "$P(A \\cup B) = P(A) + P(B)$"],
+              ["Indépendants", "$P_A(B) = P(B)$", "$P(A \\cap B) = P(A)P(B)$", "$P(A \\cup B) = P(A) + P(B) - P(A)P(B)$"]
+            ]
+          },
+          "attention": "Toujours bien distinguer dans l’énoncé : « $A$ et $B$ » correspond à l’intersection $P(A \\cap B)$, tandis que « sachant $A$, la probabilité de $B$ » correspond à $P_A(B)$."
         }
-      ],
-      "formules": [
-        "P(A \\cap B) = P(A) \\times P(B)"
       ]
     }
   ],
@@ -116,123 +228,172 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Contrôle qualité dans une usine à Dakar",
-      "enonce": "Une usine de fabrication de pièces électroniques à Dakar dispose de deux machines $M_1$ et $M_2$. La machine $M_1$ produit 60% des pièces et la machine $M_2$ produit le reste. On sait que 2% des pièces issues de $M_1$ sont défectueuses, et 3% de celles issues de $M_2$ le sont. On tire une pièce au hasard.",
+      "titre": "Tirages successifs avec ou sans remise et tirage simultané",
+      "enonce": "Une boîte contient $5$ stylos bleus et $3$ stylos rouges. On tire $2$ stylos.\nCalculer la probabilité d’obtenir $2$ stylos de couleurs différentes dans chacun des trois cas :\n1) Tirage simultané ; 2) Tirage successif sans remise ; 3) Tirage successif avec remise.",
       "corrige_etapes": [
-        "Étape 1 : Définir les notations. Soit $M_1$ et $M_2$ les événements 'la pièce vient de $M_1$' et 'la pièce vient de $M_2$'. Soit $D$ l'événement 'la pièce est défectueuse'.",
-        "Étape 2 : Identifier les probabilités données : $P(M_1) = 0{,}60$, $P(M_2) = 0{,}40$, $P_{M_1}(D) = 0{,}02$ et $P_{M_2}(D) = 0{,}03$.",
-        "Étape 3 : Calculer la probabilité que la pièce soit défectueuse à l'aide des probabilités totales : $P(D) = P(M_1)P_{M_1}(D) + P(M_2)P_{M_2}(D) = (0{,}60 \\times 0{,}02) + (0{,}40 \\times 0{,}03) = 0{,}012 + 0{,}012 = 0{,}024$."
+        "1) Simultané : $\\operatorname{Card}(\\Omega) = \\binom{8}{2} = 28$. Favorables : $\\binom{5}{1}\\binom{3}{1} = 15$, donc $P_1 = \\frac{15}{28}$.",
+        "2) Successif sans remise : $\\operatorname{Card}(\\Omega) = A_8^2 = 56$. Favorables : $5 \\times 3 + 3 \\times 5 = 30$, donc $P_2 = \\frac{30}{56} = \\frac{15}{28}$.",
+        "3) Successif avec remise : $\\operatorname{Card}(\\Omega) = 8^2 = 64$. Favorables : $5 \\times 3 + 3 \\times 5 = 30$, donc $P_3 = \\frac{30}{64} = \\frac{15}{32}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Arbre pondéré à deux niveaux représentant les machines M1 et M2 puis les états défectueux D et non défectueux D barre."
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Dépistage d'une maladie à Thiès",
-      "enonce": "Dans une population à Thiès, une maladie touche 1% des habitants. Un test de dépistage est tel que : s'il y a la maladie, le test est positif dans 95% des cas. S'il n'y a pas la maladie, le test est positif dans 2% des cas (faux positif). Un habitant choisit au hasard subit le test et se révèle positif.",
+      "type": "Application",
+      "titre": "Tableau croisé et probabilités conditionnelles",
+      "enonce": "Sur $200$ élèves d’un lycée de Ziguinchor : $110$ sont des filles ($F$), $120$ pratiquent un sport ($S$), et $70$ filles pratiquent un sport.\nOn choisit un élève au hasard.\n1) Calculer $P(F)$, $P(S)$, $P(F \\cap S)$.\n2) Calculer $P_F(S)$ et $P_S(F)$.\n3) Les événements $F$ et $S$ sont-ils indépendants ?",
       "corrige_etapes": [
-        "Étape 1 : Notations : $M$ 'l'habitant est malade', $T$ 'le test est positif'.",
-        "Étape 2 : Données : $P(M) = 0{,}01$, $P(\\bar{M}) = 0{,}99$, $P_M(T) = 0{,}95$, $P_{\\bar{M}}(T) = 0{,}02$.",
-        "Étape 3 : Calcul de $P(T)$ par les probabilités totales : $P(T) = P(M)P_M(T) + P(\\bar{M})P_{\\bar{M}}(T) = (0{,}01 \\times 0{,}95) + (0{,}99 \\times 0{,}02) = 0{,}0095 + 0{,}0198 = 0{,}0293$.",
-        "Étape 4 : Utilisation de Bayes pour trouver $P_T(M)$ : $P_T(M) = \\frac{P(M \\cap T)}{P(T)} = \\frac{0{,}0095}{0{,}0293} \\approx 0{,}3242$."
+        "1) $P(F) = \\frac{110}{200} = 0,55$, $P(S) = \\frac{120}{200} = 0,60$, $P(F \\cap S) = \\frac{70}{200} = 0,35$.",
+        "2) $P_F(S) = \\frac{70}{110} = \\frac{7}{11} \\approx 0,636$ et $P_S(F) = \\frac{70}{120} = \\frac{7}{12} \\approx 0,583$.",
+        "3) $P(F) \\times P(S) = 0,55 \\times 0,60 = 0,33 \\neq 0,35 = P(F \\cap S)$ : $F$ et $S$ ne sont pas indépendants."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Jeu de cartes et tirages successifs",
-      "enonce": "Une urne contient 5 boules rouges et 3 boules noires indiscernables au toucher. On tire successivements et sans remise 2 boules de l'urne. Calculer la probabilité d'obtenir exactement une boule rouge.",
+      "type": "Application",
+      "titre": "Arbre pondéré, probabilités totales et Bayes",
+      "enonce": "Une usine de Dakar possède deux machines $M_1$ ($60\\,\\%$ de la production) et $M_2$ ($40\\,\\%$). Les taux de pièces défectueuses ($D$) sont $3\\,\\%$ pour $M_1$ et $5\\,\\%$ pour $M_2$.\n1) Calculer $P(D)$.\n2) Une pièce prélevée au hasard est défectueuse. Quelle est la probabilité qu’elle provienne de $M_2$ ?",
       "corrige_etapes": [
-        "Étape 1 : Le nombre total de tirages de 2 boules parmi 8 est donné par $C_8^2 = \\frac{8 \\times 7}{2} = 28$.",
-        "Étape 2 : Obtenir exactement une boule rouge signifie tirer 1 rouge et 1 noire. Le nombre de cas favorables est $C_5^1 \\times C_3^1 = 5 \\times 3 = 15$.",
-        "Étape 3 : La probabilité cherchée est donc $P = \\frac{15}{28}$."
+        "1) Formule des probabilités totales : $P(D) = P(M_1)P_{M_1}(D) + P(M_2)P_{M_2}(D) = 0,6 \\times 0,03 + 0,4 \\times 0,05 = 0,018 + 0,020 = 0,038$.",
+        "2) Théorème de Bayes : $P_D(M_2) = \\frac{P(M_2 \\cap D)}{P(D)} = \\frac{0,020}{0,038} = \\frac{10}{19} \\approx 0,526$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": true,
+      "description_schema": "Arbre pondéré à deux niveaux : M1 (0,6) et M2 (0,4), puis D et D_barre avec leurs probabilités conditionnelles."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Événements indépendants et réunion",
+      "enonce": "Soient $A$ et $B$ deux événements indépendants tels que $P(A) = 0,4$ et $P(A \\cup B) = 0,7$.\n1) Calculer $P(B)$.\n2) Calculer $P(A \\cap \\bar{B})$ et $P(\\bar{A} \\cap \\bar{B})$.",
+      "corrige_etapes": [
+        "1) $P(A \\cup B) = P(A) + P(B) - P(A)P(B) \\implies 0,7 = 0,4 + P(B)(1 - 0,4) \\implies 0,3 = 0,6\\,P(B) \\implies P(B) = 0,5$.",
+        "2) $P(A \\cap \\bar{B}) = P(A)P(\\bar{B}) = 0,4 \\times 0,5 = 0,20$. $P(\\bar{A} \\cap \\bar{B}) = P(\\bar{A})P(\\bar{B}) = 0,6 \\times 0,5 = 0,30$ (ou $1 - P(A \\cup B) = 0,30$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Deux urnes avec transfert d’une boule (type BAC S2)",
+      "enonce": "Une urne $U_1$ contient $3$ boules blanches et $2$ noires. Une urne $U_2$ contient $4$ blanches et $1$ noire. On tire une boule de $U_1$ et on la place dans $U_2$, puis on tire une boule de $U_2$.\n1) Calculer la probabilité que la boule tirée de $U_2$ soit blanche ($B_2$).\n2) Sachant que la boule tirée de $U_2$ est blanche, quelle est la probabilité que la boule transférée ait été blanche ($B_1$) ?",
+      "corrige_etapes": [
+        "1) $P(B_1) = \\frac{3}{5}$, $P(N_1) = \\frac{2}{5}$. Après transfert, $U_2$ contient $6$ boules : si $B_1$, il y a $5$ blanches ($P_{B_1}(B_2) = \\frac{5}{6}$) ; si $N_1$, il y a $4$ blanches ($P_{N_1}(B_2) = \\frac{4}{6}$).",
+        "Probabilités totales : $P(B_2) = \\frac{3}{5} \\times \\frac{5}{6} + \\frac{2}{5} \\times \\frac{4}{6} = \\frac{15 + 8}{30} = \\frac{23}{30}$.",
+        "2) Bayes : $P_{B_2}(B_1) = \\frac{P(B_1 \\cap B_2)}{P(B_2)} = \\frac{15/30}{23/30} = \\frac{15}{23}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Suite récurrente de probabilités (chaîne de Markov à 2 états, type BAC S1/S2)",
+      "enonce": "Chaque jour $n \\ge 1$, un élève va au lycée soit en bus ($B_n$), soit à pied ($\\bar{B}_n$). Le jour $1$, $P(B_1) = 0,8$.\n- S’il prend le bus le jour $n$, il le reprend le lendemain avec probabilité $0,7$.\n- S’il va à pied le jour $n$, il prend le bus le lendemain avec probabilité $0,5$.\nOn note $p_n = P(B_n)$.\n1) Montrer que pour tout $n \\ge 1$, $p_{n+1} = 0,2\\,p_n + 0,5$.\n2) On pose $v_n = p_n - \\frac{5}{8}$. Montrer que $(v_n)$ est géométrique et déterminer $\\lim_{n \\to +\\infty} p_n$.",
+      "corrige_etapes": [
+        "1) Probabilités totales : $p_{n+1} = P(B_n)P_{B_n}(B_{n+1}) + P(\\bar{B}_n)P_{\\bar{B}_n}(B_{n+1}) = 0,7\\,p_n + 0,5(1 - p_n) = 0,2\\,p_n + 0,5$.",
+        "2) $v_{n+1} = p_{n+1} - 0,625 = 0,2\\,p_n - 0,125 = 0,2(p_n - 0,625) = 0,2\\,v_n$. Premier terme $v_1 = 0,8 - 0,625 = 0,175$.",
+        "3) Donc $p_n = 0,625 + 0,175 \\times (0,2)^{n-1} \\xrightarrow[n \\to +\\infty]{} 0,625 = \\frac{5}{8}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Que vaut la somme des probabilités des branches issues d'un même nœud dans un arbre pondéré ?",
-      "options": [
-        "0",
-        "0.5",
-        "1",
-        "Cela dépend du nombre de branches"
-      ],
+      "question": "Quel outil de dénombrement utilise-t-on pour un tirage SIMULTANÉ de $p$ boules parmi $n$ ?",
+      "options": ["$n^p$", "$A_n^p$", "$\\binom{n}{p} = C_n^p$", "$n!$"],
       "correctIndex": 2,
-      "explanation": "La somme des probabilités de toutes les branches issues d'un même nœud est toujours égale à 1."
+      "explanation": "Un tirage simultané est sans ordre et sans remise : on utilise les combinaisons $\\binom{n}{p}$."
     },
     {
-      "question": "Si $A$ et $B$ sont deux événements indépendants de probabilités non nulles, que vaut $P_A(B)$ ?",
-      "options": [
-        "0",
-        "P(B)",
-        "P(A)",
-        "1"
-      ],
+      "question": "Si $P(A) = 0,5$ et $P(A \\cap B) = 0,2$, que vaut $P_A(B)$ ?",
+      "options": ["$0,1$", "$0,4$", "$0,7$", "$2,5$"],
       "correctIndex": 1,
-      "explanation": "Par indépendance, la réalisation de A n'influe pas sur B, donc $P_A(B) = P(B)$."
+      "explanation": "$P_A(B) = \\frac{P(A \\cap B)}{P(A)} = \\frac{0,2}{0,5} = 0,4$."
     },
     {
-      "question": "Quelle est la formule correcte de la probabilité conditionnelle $P_A(B)$ ?",
-      "options": [
-        "P(A) / P(B)",
-        "P(A ∩ B) / P(A)",
-        "P(A ∩ B) / P(B)",
-        "P(A) + P(B) - P(A ∩ B)"
-      ],
+      "question": "Si $P_A(B) = 0,3$, que vaut $P_A(\\bar{B})$ ?",
+      "options": ["$0,3$", "$0,7$", "Impossible à savoir", "$1 - P(A)$"],
       "correctIndex": 1,
-      "explanation": "Par définition, $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ pour $P(A) > 0$."
+      "explanation": "$P_A$ est une probabilité, donc $P_A(\\bar{B}) = 1 - P_A(B) = 0,7$."
     },
     {
-      "question": "Si $A$ et $B$ sont incompatibles ($A \\cap B = \\emptyset$) et de probabilités non nulles, sont-ils indépendants ?",
-      "options": [
-        "Oui toujours",
-        "Non jamais",
-        "Seulement si P(A) = P(B)",
-        "On ne peut pas savoir"
-      ],
+      "question": "Sur un arbre pondéré, la somme des probabilités des branches issues d’un même nœud vaut :",
+      "options": ["$0$", "$0,5$", "$1$", "$P(A)$"],
+      "correctIndex": 2,
+      "explanation": "La somme des probabilités issues de tout nœud est toujours égale à $1$."
+    },
+    {
+      "question": "Si $A$ et $B$ sont indépendants avec $P(A) = 0,6$ et $P(B) = 0,5$, que vaut $P(A \\cap B)$ ?",
+      "options": ["$0,3$", "$1,1$", "$0,1$", "$0$"],
+      "correctIndex": 0,
+      "explanation": "Par indépendance, $P(A \\cap B) = P(A) \\times P(B) = 0,6 \\times 0,5 = 0,3$."
+    },
+    {
+      "question": "Avec les mêmes données ($A, B$ indépendants, $P(A) = 0,6$, $P(B) = 0,5$), que vaut $P(A \\cup B)$ ?",
+      "options": ["$1,1$", "$0,8$", "$0,3$", "$0,55$"],
       "correctIndex": 1,
-      "explanation": "Non, car $P(A \\cap B) = 0$, or $P(A) \\times P(B) \\neq 0$."
+      "explanation": "$P(A \\cup B) = 0,6 + 0,5 - 0,3 = 0,8$."
+    },
+    {
+      "question": "Deux événements $A$ et $B$ de probabilités $0,3$ et $0,4$ sont incompatibles. Sont-ils indépendants ?",
+      "options": ["Oui toujours", "Non jamais", "Seulement si $P(A \\cup B) = 0,7$", "On ne peut pas savoir"],
+      "correctIndex": 1,
+      "explanation": "Incompatibles $\\implies P(A \\cap B) = 0$, alors que $P(A)P(B) = 0,12 \\neq 0$ : ils ne sont donc jamais indépendants."
+    },
+    {
+      "question": "Que donne la formule des probabilités totales pour une partition $(A, \\bar{A})$ ?",
+      "options": ["$P(B) = P(A) + P(\\bar{A})$", "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$", "$P(B) = P_A(B) + P_{\\bar{A}}(B)$", "$P(B) = P(A)P(B)$"],
+      "correctIndex": 1,
+      "explanation": "$P(B) = P(A \\cap B) + P(\\bar{A} \\cap B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$."
+    },
+    {
+      "question": "Si $P(A) = 0,4$, $P_A(B) = 0,5$ et $P(B) = 0,5$, que vaut $P_B(A)$ ?",
+      "options": ["$0,2$", "$0,4$", "$0,8$", "$0,5$"],
+      "correctIndex": 1,
+      "explanation": "$P_B(A) = \\frac{P(A)P_A(B)}{P(B)} = \\frac{0,4 \\times 0,5}{0,5} = 0,4$ (ici $A$ et $B$ sont indépendants !)."
+    },
+    {
+      "question": "Combien y a-t-il de codes PIN à $4$ chiffres (de $0$ à $9$, répétitions autorisées) ?",
+      "options": ["$40$", "$A_{10}^4$", "$10^4 = 10\\,000$", "$\\binom{10}{4}$"],
+      "correctIndex": 2,
+      "explanation": "Ordre important et répétition autorisée ($4$-liste parmi $10$) : $10^4 = 10\\,000$."
+    },
+    {
+      "question": "Si $A$ et $B$ sont indépendants, alors $P(A \\cap \\bar{B})$ est égal à :",
+      "options": ["$P(A)(1 - P(B))$", "$1 - P(A)P(B)$", "$P(A) - P(B)$", "$0$"],
+      "correctIndex": 0,
+      "explanation": "$A$ et $\\bar{B}$ sont aussi indépendants, donc $P(A \\cap \\bar{B}) = P(A)P(\\bar{B}) = P(A)(1 - P(B))$."
+    },
+    {
+      "question": "Pour calculer la probabilité d’obtenir « au moins un $6$ » en lançant $3$ dés, quelle est la méthode la plus rapide ?",
+      "options": ["$1 - \\left(\\frac{5}{6}\\right)^3$", "$3 \\times \\frac{1}{6}$", "$\\left(\\frac{1}{6}\\right)^3$", "$1 - \\left(\\frac{1}{6}\\right)^3$"],
+      "correctIndex": 0,
+      "explanation": "L’événement contraire est « aucun $6$ sur les $3$ lancers », de probabilité $\\left(\\frac{5}{6}\\right)^3$, d’où $1 - \\left(\\frac{5}{6}\\right)^3$."
     }
   ],
   "fiche_memo": [
-    "Probabilité en équiprobabilité : $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$",
-    "Probabilité conditionnelle : $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$",
-    "Formule multiplicative : $P(A \\cap B) = P(A) \\times P_A(B)$",
-    "Probabilités totales : $P(B) = \\sum P(A_i) \\times P_{A_i}(B)$",
-    "Indépendance : $P(A \\cap B) = P(A) \\times P(B)$",
-    "Complémentaire : $P(\\bar{A}) = 1 - P(A)$"
+    "Dénombrement : avec remise + ordre $\\to n^p$ ; sans remise + ordre $\\to A_n^p$ ; simultané $\\to \\binom{n}{p}$.",
+    "Conditionnement : $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ et $P(A \\cap B) = P(A)\\,P_A(B)$.",
+    "Arbre pondéré : somme d’un nœud $= 1$ ; chemin $=$ produit ; événement $=$ somme des chemins.",
+    "Probabilités totales : $P(B) = \\sum P(A_i)\\,P_{A_i}(B)$ sur une partition $(A_i)$ de $\\Omega$.",
+    "Bayes : $P_B(A_k) = \\frac{P(A_k)\\,P_{A_k}(B)}{P(B)}$ (inverser le conditionnement).",
+    "Indépendance : $P(A \\cap B) = P(A)P(B)$ (ne jamais confondre avec incompatibilité $P(A \\cap B) = 0$ !)."
   ],
   "lexique": [
-    {
-      "terme": "Univers",
-      "definition": "Ensemble de toutes les issues possibles d'une expérience aléatoire."
-    },
-    {
-      "terme": "Événement",
-      "definition": "Partie de l'univers, sous-ensemble des issues possibles."
-    },
-    {
-      "terme": "Équiprobabilité",
-      "definition": "Situation où toutes les issues élémentaires ont la même probabilité de se réaliser."
-    },
-    {
-      "terme": "Probabilité conditionnelle",
-      "definition": "Probabilité qu'un événement se réalise sachant qu'un autre est déjà réalisé."
-    },
-    {
-      "terme": "Partition",
-      "definition": "Famille d'événements deux à deux disjoints dont l'union est l'univers tout entier."
-    }
+    { "terme": "Équiprobabilité", "definition": "Situation où toutes les issues élémentaires de l’univers fini $\\Omega$ ont la même probabilité $\\frac{1}{\\operatorname{Card}(\\Omega)}$." },
+    { "terme": "Probabilité conditionnelle $P_A(B)$", "definition": "Probabilité de réalisation de $B$ sachant que l’événement $A$ ($P(A) > 0$) est réalisé." },
+    { "terme": "Partition de $\\Omega$", "definition": "Famille d’événements deux à deux incompatibles, de probabilités non nulles, dont la réunion est $\\Omega$." },
+    { "terme": "Formule des probabilités totales", "definition": "Décomposition de $P(B)$ comme somme des $P(A_i)P_{A_i}(B)$ sur une partition." },
+    { "terme": "Théorème de Bayes", "definition": "Formule permettant de calculer $P_B(A_k)$ à partir des $P(A_i)$ et $P_{A_i}(B)$." },
+    { "terme": "Événements indépendants", "definition": "Événements vérifiant $P(A \\cap B) = P(A) \\times P(B)$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des probabilités, des probabilités conditionnelles, des arbres pondérés, de la formule des probabilités totales, du théorème de Bayes et de l'indépendance."
+  "flashcards": [
+    { "tag": "Dénombrement", "front": "Quand utilise-t-on $n^p$, $A_n^p$ et $\\binom{n}{p}$ ?", "back": "$n^p$ : ordre + remise ; $A_n^p$ : ordre sans remise ; $\\binom{n}{p}$ : simultané (sans ordre ni remise)." },
+    { "tag": "Conditionnement", "front": "Comment traduire « $P(A \\cap B)$ » avec une probabilité conditionnelle ?", "back": "$P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$." },
+    { "tag": "Probabilités totales", "front": "Quelle est la formule des probabilités totales pour $(A, \\bar{A})$ ?", "back": "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$." },
+    { "tag": "Bayes", "front": "Comment calculer $P_B(A)$ à partir de l’arbre donnant $P_A(B)$ ?", "back": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)P_A(B)}{P(B)}$." },
+    { "tag": "Piège BAC", "front": "Deux événements incompatibles de probabilités non nulles sont-ils indépendants ?", "back": "NON, jamais ! Car $P(A \\cap B) = 0$ tandis que $P(A)P(B) > 0$." },
+    { "tag": "Astuce", "front": "Comment calculer $P(\\text{au moins un succès})$ ?", "back": "$1 - P(\\text{aucun succès})$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

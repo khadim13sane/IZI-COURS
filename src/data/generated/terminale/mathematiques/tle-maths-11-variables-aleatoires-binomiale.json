@@ -1,103 +1,221 @@
 {
   "id": "tle-maths-11-variables-aleatoires-binomiale",
   "niveau": "terminale",
-  "serie": "S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 2 : Statistiques & Probabilités",
   "numero_chapitre": 11,
   "titre_chapitre": "Variables aléatoires et loi binomiale",
+  "resume_court": "Variable aléatoire discrète, loi de probabilité, fonction de répartition en escalier, espérance mathématique $E(X)$, variance $V(X)$ et écart-type $\\sigma(X)$, schéma de Bernoulli et loi binomiale $\\mathcal{B}(n ; p)$ avec applications à la recherche de seuil.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Établir la loi de probabilité d'une variable aléatoire discrète et sa fonction de répartition",
-    "Calculer l'espérance mathématique, la variance et l'écart-type d'une variable aléatoire",
-    "Modéliser une situation aléatoire par un schéma de Bernoulli",
-    "Calculer des probabilités à l'aide de la loi binomiale B(n, p)"
+    "Déterminer l’ensemble des valeurs $X(\\Omega)$, établir la loi de probabilité d’une variable aléatoire discrète et tracer sa fonction de répartition $F(x) = P(X \\le x)$.",
+    "Calculer et interpréter l’espérance $E(X)$, la variance $V(X)$ (via Koenig-Huygens) et l’écart-type $\\sigma(X)$, ainsi que $E(aX + b)$ et $V(aX + b)$.",
+    "Reconnaître et justifier un schéma de Bernoulli menant à une loi binomiale $X \\sim \\mathcal{B}(n ; p)$.",
+    "Calculer $P(X = k)$, $P(X \\ge 1)$, $E(X) = np$, $V(X) = np(1 - p)$ et résoudre des problèmes de seuil par le logarithme."
   ],
   "prerequis": [
-    "Calculs de probabilités conditionnelles et formule des probabilités totales",
-    "Dénombrement (arrangements, combinaisons)",
-    "Notions de suite numérique et de somme"
+    "Probabilités en situation d’équiprobabilité et dénombrement ($\\binom{n}{k}$) (Chapitre 10).",
+    "Indépendance d’événements et arbres pondérés.",
+    "Fonction logarithme népérien $\\ln$ pour les inéquations du type $(1 - p)^n \\le \\varepsilon$."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $X$ prend les valeurs $0, 1, 2$ avec $P(X = 0) = 0,2$ et $P(X = 1) = 0,5$, que vaut $P(X = 2)$ ?",
+      "options": ["$0,2$", "$0,3$", "$0,7$", "$1$"],
+      "correctIndex": 1,
+      "explanation": "La somme des probabilités vaut toujours $1$, donc $P(X = 2) = 1 - (0,2 + 0,5) = 0,3$."
+    },
+    {
+      "question": "Que vaut $\\binom{4}{2}$ ?",
+      "options": ["$4$", "$6$", "$8$", "$12$"],
+      "correctIndex": 1,
+      "explanation": "$\\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$."
+    },
+    {
+      "question": "Si un événement a pour probabilité $p = 0,2$ à chaque essai indépendant, quelle est la probabilité de $3$ échecs consécutifs ?",
+      "options": ["$(0,2)^3$", "$(0,8)^3 = 0,512$", "$3 \\times 0,8$", "$1 - (0,2)^3$"],
+      "correctIndex": 1,
+      "explanation": "La probabilité d’un échec est $1 - p = 0,8$. Par indépendance, $3$ échecs ont pour probabilité $(0,8)^3 = 0,512$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Généralités sur les variables aléatoires discrètes",
-      "explication_complete": [
-        "Soit $(\\Omega, \\mathcal{A}, P)$ un espace probabilisé fini, c'est-à-dire que l'univers $\\Omega$ est un ensemble fini muni d'une probabilité $P$.",
-        "Une variable aléatoire discrète $X$ sur $\\Omega$ est une application de $\\Omega$ dans $\\mathbb{R}$ qui à chaque issue $\\omega$ associe un nombre réel $X(\\omega)$.",
-        "L'ensemble des valeurs prises par $X$, noté $X(\\Omega)$ ou $\\{x_1, x_2, \\dots, x_nকারীর\\}$, est un sous-ensemble fini de $\\mathbb{R}$.",
-        "La loi de probabilité (ou distribution de probabilité) de la variable aléatoire $X$ est la donnée de toutes les probabilités $P(X = x_i)$ pour chaque valeur $x_i$ prise par $X$.",
-        "Cette loi vérifie la condition fondamentale de normalisation : la somme de toutes les probabilités des événements élémentaires associés à $X$ est égale à 1."
+      "titre": "1. Variable aléatoire discrète, loi de probabilité et fonction de répartition",
+      "introduction": [
+        "Dans de nombreuses expériences aléatoires, on ne s’intéresse pas directement à l’issue brute (ex. « Rouge puis Verte »), mais à un nombre qui lui est associé : le gain en FCFA à un jeu, le nombre de boules rouges tirées ou le nombre de candidats reçus.",
+        "Une telle grandeur numérique aléatoire s’appelle une variable aléatoire."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Condition de normalisation d'une loi de probabilité",
-          "contenu": "Soit $X$ une variable aléatoire prenant les valeurs $x_1, x_2, \\dots, x_n$. La loi de probabilité de $X$ est définie par les réels $p_i = P(X = x_i)$ tels que : $$\\sum_{i=1}^{n} p_i = p_1 + p_2 + \\dots + p_n = 1$$ et pour tout $i \\in \\{1, \\dots, n\\}$, on a $0 \\le p_i \\le 1$."
+          "numero": "1.1",
+          "titre": "Définition et loi de probabilité",
+          "contenu": [
+            "Soit $\\Omega$ un univers fini muni d’une probabilité $P$. Une variable aléatoire (discrète) est une application $X : \\Omega \\to \\mathbb{R}$. On note $X(\\Omega) = \\{x_1, x_2, \\dots, x_n\\}$ l’ensemble fini des valeurs prises par $X$ (rangées par ordre croissant).",
+            "Pour chaque $x_i \\in X(\\Omega)$, on note $(X = x_i)$ l’événement $\\{\\omega \\in \\Omega \\mid X(\\omega) = x_i\\}$ et $p_i = P(X = x_i)$.",
+            "Déterminer la loi de probabilité de $X$, c’est donner le tableau de tous les couples $(x_i ; p_i)$. Vérification obligatoire : tous les $p_i$ sont dans $[0 ; 1]$ et $\\sum_{i=1}^n p_i = 1$."
+          ],
+          "formules": [
+            "\\forall i \\in \\{1, \\dots, n\\},\\; 0 \\le p_i \\le 1 \\qquad \\text{et} \\qquad \\sum_{i=1}^n P(X = x_i) = 1"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Détermination de la loi de probabilité d'une variable aléatoire",
-          "contenu": "1. Définir clairement l'univers $\\Omega$ et l'équiprobabilité éventuelle.\n2. Recenser toutes les valeurs distinctes $x_i$ que peut prendre la variable $X$.\n3. Pour chaque valeur $x_i$, exprimer l'événement $\\{X = x_i\\}$ en termes d'événements élémentaires.\n4. Calculer la probabilité $P(X = x_i)$ en utilisant les règles de calcul des probabilités.\n5. Présenter les résultats sous forme de tableau."
+          "numero": "1.2",
+          "titre": "Fonction de répartition $F(x) = P(X \\le x)$",
+          "contenu": [
+            "La fonction de répartition de $X$ est la fonction $F : \\mathbb{R} \\to [0 ; 1]$ définie pour tout réel $x$ par $F(x) = P(X \\le x) = \\sum_{x_i \\le x} P(X = x_i)$.",
+            "Propriétés : $F$ est croissante sur $\\mathbb{R}$, constante par morceaux (en escalier), nulle pour $x < x_1$, égale à $1$ pour $x \\ge x_n$, et pour tous $a < b$, $P(a < X \\le b) = F(b) - F(a)$."
+          ],
+          "formules": [
+            "F(x) = P(X \\le x), \\qquad P(a < X \\le b) = F(b) - F(a)"
+          ],
+          "exemple_resolu": {
+            "titre": "Loi de probabilité et fonction de répartition sur un tirage simultané",
+            "enonce": "Une urne contient $3$ boules rouges et $2$ boules vertes. On tire simultanément $2$ boules et on note $X$ le nombre de boules rouges obtenues. Établir la loi de $X$ et sa fonction de répartition $F$.",
+            "etapes": [
+              "Nombre de cas possibles : $\\operatorname{Card}(\\Omega) = \\binom{5}{2} = 10$. Valeurs possibles : $X(\\Omega) = \\{0, 1, 2\\}$.",
+              "$P(X = 0) = \\frac{\\binom{2}{2}}{10} = \\frac{1}{10} = 0,1$ ; $P(X = 1) = \\frac{\\binom{3}{1}\\binom{2}{1}}{10} = \\frac{6}{10} = 0,6$ ; $P(X = 2) = \\frac{\\binom{3}{2}}{10} = \\frac{3}{10} = 0,3$.",
+              "Vérification : $0,1 + 0,6 + 0,3 = 1$.",
+              "Fonction de répartition $F(x)$ : $0$ si $x < 0$ ; $0,1$ si $x \\in [0 ; 1[$ ; $0,7$ si $x \\in [1 ; 2[$ ; $1$ si $x \\ge 2$."
+            ],
+            "verification": "Les sauts de $F$ en $0$, $1$ et $2$ valent respectivement $0,1$, $0,6$ et $0,3$, c’est-à-dire $P(X = x_i)$."
+          }
         }
-      ],
-      "formules": [
-        "\\sum_{i=1}^{n} P(X = x_i) = 1",
-        "P(X \\le x) = \\sum_{x_i \\le x} P(X = x_i)"
       ]
     },
     {
-      "titre": "2. Paramètres caractéristiques d'une variable aléatoire",
-      "explication_complete": [
-        "De même qu'en statistique descriptive on définit des paramètres de position et de dispersion, on définit pour une variable aléatoire des indicateurs numériques fondamentaux.",
-        "L'espérance mathématique $E(X)$ représente la valeur moyenne que l'on peut s'attendre à obtenir si l'on répète un grand nombre de fois l'expérience aléatoire.",
-        "La variance $V(X)$ et l'écart-type $\\sigma(X)$ mesurent la dispersion des valeurs prises par la variable aléatoire autour de son espérance mathématique."
+      "titre": "2. Espérance mathématique, variance et écart-type",
+      "introduction": [
+        "Comme en statistiques, on résume une variable aléatoire par un paramètre de position (son espérance $E(X)$, valeur moyenne théorique sur un très grand nombre de répétitions) et des paramètres de dispersion (sa variance $V(X)$ et son écart-type $\\sigma(X)$)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Espérance, Variance et Écart-type",
-          "contenu": "Soit $X$ une variable aléatoire prenant les valeurs $x_i$ avec les probabilités $p_i = P(X = x_i).\n- Espérance mathématique : $$E(X) = \\sum_{i=1}^{n} x_i P(X = x_i)$$\n- Variance : $$V(X) = \\sum_{i=1}^{n} (x_i - E(X))^2 P(X = x_i) = E(X^2) - (E(X))^2$$\n- Écart-type : $$\\sigma(X) = \\sqrt{V(X)}$$"
+          "numero": "2.1",
+          "titre": "Espérance mathématique $E(X)$ et transformation affine",
+          "contenu": [
+            "L’espérance mathématique de $X$ est le nombre réel $E(X) = \\sum_{i=1}^n x_i p_i$. Dans un jeu de hasard où $X$ représente le gain algébrique (gain moins mise), le jeu est dit équitable si $E(X) = 0$, favorable au joueur si $E(X) > 0$, et défavorable si $E(X) < 0$.",
+            "Linéarité : pour tous réels $a, b$ et toutes variables aléatoires $X, Y$, on a $E(aX + b) = aE(X) + b$ et $E(X + Y) = E(X) + E(Y)$."
+          ],
+          "formules": [
+            "E(X) = \\sum_{i=1}^n x_i P(X = x_i), \\qquad E(aX + b) = a E(X) + b"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul des paramètres d'une variable aléatoire",
-          "contenu": "Soit $X$ une variable aléatoire dont la loi de probabilité est donnée par : P(X = -1) = 0,2 ; P(X = 1) = 0,5 ; P(X = 2) = 0,3.\nCalculons $E(X)$ et $V(X)$.\n- $E(X) = (-1) \\times 0,2 + 1 \\times 0,5 + 2 \\times 0,3 = -0,2 + 0,5 + 0,6 = 0,9$.\n- $E(X^2) = (-1)^2 \\times 0,2 + 1^2 \\times 0,5 + 2^2 \\times 0,3 = 0,2 + 0,5 + 1,2 = 1,9$.\n- $V(X) = E(X^2) - (E(X))^2 = 1,9 - (0,9)^2 = 1,9 - 0,81 = 1,09$.",
-          "conclusion": "L'espérance est 0,9 et la variance est 1,09."
+          "numero": "2.2",
+          "titre": "Variance $V(X)$, formule de Koenig-Huygens et écart-type $\\sigma(X)$",
+          "contenu": [
+            "La variance de $X$ est définie par $V(X) = \\sum_{i=1}^n (x_i - E(X))^2 p_i \\ge 0$, et son écart-type par $\\sigma(X) = \\sqrt{V(X)}$.",
+            "Pour tout changement affine $Y = aX + b$, la constante $b$ ne modifie pas la dispersion : $V(aX + b) = a^2 V(X)$ et $\\sigma(aX + b) = |a|\\,\\sigma(X)$."
+          ],
+          "formules": [
+            "V(X) = \\sum_{i=1}^n x_i^2 p_i - [E(X)]^2 = E(X^2) - [E(X)]^2, \\qquad \\sigma(X) = \\sqrt{V(X)}",
+            "V(aX + b) = a^2 V(X), \\qquad \\sigma(aX + b) = |a|\\,\\sigma(X)"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la formule de Koenig-Huygens $V(X) = E(X^2) - [E(X)]^2$",
+            "etapes": [
+              "Notons $\\mu = E(X)$. On développe $(x_i - \\mu)^2 = x_i^2 - 2\\mu x_i + \\mu^2$.",
+              "En multipliant par $p_i$ et en sommant : $V(X) = \\sum x_i^2 p_i - 2\\mu \\sum x_i p_i + \\mu^2 \\sum p_i$.",
+              "Or $\\sum x_i p_i = \\mu$ et $\\sum p_i = 1$, donc $V(X) = E(X^2) - 2\\mu^2 + \\mu^2 = E(X^2) - \\mu^2$."
+            ],
+            "conclusion": "Finalement, $V(X) = \\sum_{i=1}^n x_i^2 p_i - [E(X)]^2$."
+          },
+          "exemple_resolu": {
+            "titre": "Calcul de $E(X)$, $V(X)$ et $\\sigma(X)$ (suite de l’exemple précédent)",
+            "enonce": "Calculer $E(X)$, $V(X)$ et $\\sigma(X)$ pour la loi : $P(X=0)=0,1$, $P(X=1)=0,6$, $P(X=2)=0,3$.",
+            "etapes": [
+              "$E(X) = 0 \\times 0,1 + 1 \\times 0,6 + 2 \\times 0,3 = 0,6 + 0,6 = 1,2$.",
+              "$E(X^2) = 0^2 \\times 0,1 + 1^2 \\times 0,6 + 2^2 \\times 0,3 = 0,6 + 1,2 = 1,8$.",
+              "$V(X) = E(X^2) - [E(X)]^2 = 1,8 - (1,2)^2 = 1,8 - 1,44 = 0,36$.",
+              "$\\sigma(X) = \\sqrt{0,36} = 0,6$."
+            ],
+            "verification": "Avec la définition : $(0 - 1,2)^2(0,1) + (1 - 1,2)^2(0,6) + (2 - 1,2)^2(0,3) = 0,144 + 0,024 + 0,192 = 0,36$."
+          }
         }
-      ],
-      "formules": [
-        "E(X) = \\sum_{i=1}^{n} x_i p_i",
-        "V(X) = E(X^2) - (E(X))^2",
-        "\\sigma(X) = \\sqrt{V(X)}"
       ]
     },
     {
-      "titre": "3. Schéma de Bernoulli et Loi Binomiale",
-      "explication_complete": [
-        "Une épreuve de Bernoulli est une expérience aléatoire ne comportant que deux issues possibles : le 'succès' (noté S) de probabilité $p$ et l' 'échec' (noté E) de probabilité $q = 1 - p$.",
-        "Un schéma de Bernoulli consiste en la répétition identique et indépendante de $n$ épreuves de Bernoulli.",
-        "Soit $X$ la variable aléatoire qui compte le nombre de succès au cours de ces $n$ épreuves. La loi de probabilité de $X$ est appelée loi binomiale de paramètres $n$ et $p$, notée $\\mathcal{B}(n, p)$."
+      "titre": "3. Schéma de Bernoulli et loi binomiale $\\mathcal{B}(n ; p)$",
+      "introduction": [
+        "La loi binomiale est la loi discrète la plus importante du programme de Terminale. Elle modélise le nombre de succès obtenus lorsqu’on répète plusieurs fois la même épreuve de manière indépendante."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Expression de la loi binomiale",
-          "contenu": "Si $X$ suit la loi binomiale $\\mathcal{B}(n, p)$, alors pour tout entier $k$ tel que $0 \\le k \\le n$, la probabilité d'obtenir exactement $k$ succès est : $$P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}$$ où $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$ représente le nombre de combinaisons de $k$ éléments parmi $n$."
+          "numero": "3.1",
+          "titre": "Épreuve et schéma de Bernoulli",
+          "contenu": [
+            "Une épreuve de Bernoulli de paramètre $p \\in ]0 ; 1[$ est une expérience aléatoire ne comportant que DEUX issues possibles : le « succès » $S$ de probabilité $p$, et l’« échec » $\\bar{S}$ de probabilité $q = 1 - p$.",
+            "Un schéma de Bernoulli de paramètres $(n ; p)$ consiste à répéter $n$ fois ($n \\ge 1$) la même épreuve de Bernoulli de manière IDENTIQUE et INDÉPENDANTE (par exemple un tirage AVEC remise, ou un prélèvement dans une population très grande assimilé à un tirage avec remise)."
+          ],
+          "methode": {
+            "titre": "Rédaction type exigée au BAC pour justifier une loi binomiale",
+            "etapes": [
+              "Identifier clairement l’épreuve de Bernoulli élémentaire et préciser le succès $S$ ainsi que sa probabilité $p$.",
+              "Écrire explicitement : « On répète $n$ fois cette épreuve de Bernoulli de manière identique et indépendante ».",
+              "Définir la variable aléatoire : « $X$ compte le nombre de succès obtenus au cours des $n$ répétitions ».",
+              "Conclure : « Donc $X$ suit la loi binomiale de paramètres $n$ et $p$, notée $X \\sim \\mathcal{B}(n ; p)$ »."
+            ]
+          }
         },
         {
-          "type": "REGLE",
-          "titre": "Espérance et Variance d'une loi binomiale",
-          "contenu": "Si $X$ est une variable aléatoire suivant la loi binomiale $\\mathcal{B}(n, p)$, alors :\n- Espérance : $$E(X) = n p$$\n- Variance : $$V(X) = n p (1-p)$$\n- Écart-type : $$\\sigma(X) = \\sqrt{n p (1-p)}$$"
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Conditions d'application de la loi binomiale",
-          "contenu": "Pour appliquer la loi binomiale, il faut impérativement vérifier deux conditions :\n1. Les épreuves sont identiques et indépendantes.\n2. Chaque épreuve n'a que deux issues (succès/échec) avec une probabilité de succès $p$ constante."
+          "numero": "3.2",
+          "titre": "Formule de la loi binomiale $\\mathcal{B}(n ; p)$",
+          "contenu": [
+            "Si $X \\sim \\mathcal{B}(n ; p)$, alors $X(\\Omega) = \\{0, 1, 2, \\dots, n\\}$ et pour tout entier $k \\in \\{0, 1, \\dots, n\\}$, la probabilité d’obtenir exactement $k$ succès est $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$."
+          ],
+          "formules": [
+            "\\forall k \\in \\{0, 1, \\dots, n\\}, \\qquad P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}"
+          ],
+          "demonstration": {
+            "titre": "Justification de la formule de la loi binomiale par l’arbre pondéré",
+            "etapes": [
+              "Dans l’arbre pondéré à $n$ niveaux, chaque chemin comportant exactement $k$ succès et $(n - k)$ échecs a pour probabilité $p^k (1 - p)^{n - k}$ (par indépendance des $n$ épreuves).",
+              "Le nombre de chemins réalisant exactement $k$ succès parmi $n$ places est égal au nombre de choix de $k$ positions parmi $n$, soit $\\binom{n}{k}$.",
+              "Ces chemins étant incompatibles, on somme leurs probabilités identiques."
+            ],
+            "conclusion": "On obtient $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$ (et la somme vaut $(p + 1 - p)^n = 1$ par la formule du binôme de Newton)."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Paramètres de $\\mathcal{B}(n ; p)$ et problèmes de seuil",
+      "introduction": [
+        "Pour une loi binomiale, on ne recalcule jamais l’espérance et la variance par des sommes : on utilise directement les formules exactes en fonction de $n$ et $p$, et on résout les problèmes de seuil à l’aide du logarithme."
       ],
-      "formules": [
-        "P(X = k) = \\binom{n}{k} p^k q^{n-k}",
-        "E(X) = n p",
-        "V(X) = n p q"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Espérance, variance et écart-type d’une loi binomiale",
+          "contenu": [
+            "Si $X$ suit la loi binomiale $\\mathcal{B}(n ; p)$, alors son espérance vaut $E(X) = np$, sa variance vaut $V(X) = np(1 - p)$ et son écart-type vaut $\\sigma(X) = \\sqrt{np(1 - p)}$.",
+            "Ces formules proviennent du fait que $X = X_1 + X_2 + \\dots + X_n$ où les $X_i$ sont $n$ variables de Bernoulli indépendantes d’espérance $p$ et de variance $p(1 - p)$."
+          ],
+          "formules": [
+            "X \\sim \\mathcal{B}(n ; p) \\implies E(X) = np, \\qquad V(X) = np(1 - p), \\qquad \\sigma(X) = \\sqrt{np(1 - p)}"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Calcul de $P(X \\ge 1)$ et recherche du nombre minimal d’essais $n$",
+          "contenu": [
+            "Un grand classique du BAC : déterminer le nombre minimal $n$ de répétitions pour que la probabilité d’obtenir AU MOINS UN succès dépasse un seuil donné (par exemple $0,99$).",
+            "On utilise l’événement contraire : $P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$, puis on applique $\\ln$ en faisant très attention au signe de $\\ln(1 - p) < 0$ !"
+          ],
+          "exemple_resolu": {
+            "titre": "Contrôle qualité et recherche de seuil (type BAC S2)",
+            "enonce": "La probabilité qu’un tireur atteigne une cible est $p = 0,2$ à chaque tir indépendant. Combien de tirs $n$ faut-il effectuer au minimum pour que la probabilité d’atteindre la cible au moins une fois soit supérieure ou égale à $0,99$ ? (On donne $\\ln(0,01) \\approx -4,605$ et $\\ln(0,8) \\approx -0,223$)",
+            "etapes": [
+              "Soit $X$ le nombre de tirs réussis : $X \\sim \\mathcal{B}(n ; 0,2)$.",
+              "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (0,8)^n$.",
+              "$1 - (0,8)^n \\ge 0,99 \\iff (0,8)^n \\le 0,01 \\iff n\\ln(0,8) \\le \\ln(0,01)$.",
+              "Comme $\\ln(0,8) < 0$, la division CHANGE le sens de l’inégalité : $n \\ge \\frac{\\ln(0,01)}{\\ln(0,8)} \\approx \\frac{-4,605}{-0,223} \\approx 20,65$.",
+              "Comme $n$ est entier, il faut au minimum $n = 21$ tirs."
+            ],
+            "verification": "$1 - (0,8)^{20} \\approx 0,9885 < 0,99$, tandis que $1 - (0,8)^{21} \\approx 0,9908 \\ge 0,99$."
+          },
+          "attention": "Piège mortel au BAC : lorsque vous divisez par $\\ln(1 - p)$ dans $(1 - p)^n \\le \\varepsilon$, n’oubliez JAMAIS que $0 < 1 - p < 1 \\implies \\ln(1 - p) < 0$, ce qui INVERSE le sens de l’inégalité !"
+        }
       ]
     }
   ],
@@ -105,163 +223,174 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Contrôle de qualité à Dakar",
-      "enonce": "Dans une usine de fabrication de pièces électroniques à Dakar, la probabilité qu'une pièce présente un défaut est de $p = 0,05$. On prélève au hasard un échantillon de 10 pièces de la production journalière. La production est suffisamment importante pour assimiler ce prélèvement à des tirages successifs avec remise. Soit $X$ la variable aléatoire représentant le nombre de pièces défectueuses dans l'échantillon.",
+      "titre": "Jeu de hasard et espérance de gain",
+      "enonce": "Un joueur mise $500\\text{ FCFA}$ pour lancer un dé équilibré à $6$ faces. S’il obtient $6$, il reçoit $2\\,000\\text{ FCFA}$ ; s’il obtient $4$ ou $5$, il reçoit $500\\text{ FCFA}$ ; sinon il ne reçoit rien. Soit $G$ le gain algébrique du joueur.\n1) Établir la loi de probabilité de $G$.\n2) Calculer $E(G)$ et $V(G)$. Le jeu est-il équitable ?",
       "corrige_etapes": [
-        "1. Justifier que $X$ suit une loi binomiale en précisant ses paramètres $n$ et $p$. L'expérience consiste en la répétition de $n = 10$ épreuves identiques et indépendantes (tirage avec remise), ayant chacune deux issues : pièce défectueuse (succès, probabilité $p = 0,05$) ou non défectueuse (échec, $q = 0,95$). Donc $X$ suit la loi binomiale $\\mathcal{B}(10, 0,05)$.",
-        "2. Calculer la probabilité qu'exactement 2 pièces soient défectueuses. $P(X = 2) = \\binom{10}{2} (0,05)^2 (0,95)^8$. On a $\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$. Ainsi $P(X = 2) = 45 \\times 0,0025 \\times 0,6633 = 0,0746$.",
-        "3. Calculer l'espérance de $X$. $E(X) = n \\times p = 10 \\times 0,05 = 0,5$."
+        "1) Gains algébriques (reçu $-$ mise) : $G(\\Omega) = \\{-500 ; 0 ; 1500\\}$ avec $P(G = -500) = \\frac{3}{6} = \\frac{1}{2}$, $P(G = 0) = \\frac{2}{6} = \\frac{1}{3}$, $P(G = 1500) = \\frac{1}{6}$.",
+        "2) $E(G) = -500\\left(\\frac{1}{2}\\right) + 0\\left(\\frac{1}{3}\\right) + 1500\\left(\\frac{1}{6}\\right) = -250 + 250 = 0\\text{ FCFA}$ : le jeu est donc équitable !",
+        "$V(G) = (-500)^2\\left(\\frac{1}{2}\\right) + 0 + (1500)^2\\left(\\frac{1}{6}\\right) - 0^2 = 125\\,000 + 375\\,000 = 500\\,000$, et $\\sigma(G) = \\sqrt{500\\,000} \\approx 707,1\\text{ FCFA}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Examen du Baccalauréat à Thiès",
-      "enonce": "Un candidat se présente à un examen de mathématiques sous forme de QCM comprenant 5 questions indépendantes. Pour chaque question, 4 réponses sont proposées, une seule étant exacte. Le candidat répond à toutes les questions au hasard. Soit $X$ le nombre de réponses exactes obtenues par le candidat.",
+      "titre": "Calculs directs avec une loi binomiale $\\mathcal{B}(5 ; 0,4)$",
+      "enonce": "Soit $X \\sim \\mathcal{B}(5 ; 0,4)$.\n1) Calculer $P(X = 0)$, $P(X = 2)$ et $P(X \\ge 1)$.\n2) Calculer $E(X)$, $V(X)$ et $\\sigma(X)$.",
       "corrige_etapes": [
-        "1. Déterminer la loi de probabilité suivie par $X$. Chaque question constitue une épreuve de Bernoulli avec un succès (réponse exacte) de probabilité $p = \\frac{1}{4} = 0,25$ et un échec de probabilité $q = 0,75$. Les 5 questions étant indépendantes, $X$ suit la loi binomiale $\\mathcal{B}(5, 0,25)$.",
-        "2. Calculer la probabilité que le candidat obtienne exactement 3 bonnes réponses. $P(X = 3) = \\binom{5}{3} (0,25)^3 (0,75)^2 = 10 \\times 0,015625 \\times 0,5625 = 0,08789$."
+        "1) $P(X = 0) = (0,6)^5 = 0,07776$. $P(X = 2) = \\binom{5}{2}(0,4)^2(0,6)^3 = 10 \\times 0,16 \\times 0,216 = 0,3456$. $P(X \\ge 1) = 1 - P(X = 0) = 0,92224$.",
+        "2) $E(X) = 5 \\times 0,4 = 2$ ; $V(X) = 5 \\times 0,4 \\times 0,6 = 1,2$ ; $\\sigma(X) = \\sqrt{1,2} \\approx 1,095$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Campagne de vaccination à Saint-Louis",
-      "enonce": "Lors d'une campagne de santé publique à Saint-Louis, la probabilité qu'un habitant soit vacciné contre une épidémie est $p$. On interroge un échantillon de 8 habitants choisis au hasard. On note $X$ le nombre d'habitants vaccinés dans cet échantillon. Sachant que l'espérance de $X$ est égale à 3,2 et que la variance est 1,92, déterminer la probabilité $p$ et le nombre d'habitants interrogés s'il n'était pas connu, ou vérifier la cohérence.",
+      "type": "Application",
+      "titre": "Transformation affine $Y = 3X - 2$",
+      "enonce": "Une variable aléatoire $X$ vérifie $E(X) = 4$ et $\\sigma(X) = 2$. On pose $Y = 3X - 2$ et $Z = -2X + 5$.\nCalculer $E(Y)$, $V(Y)$, $\\sigma(Y)$, puis $E(Z)$, $V(Z)$ et $\\sigma(Z)$.",
       "corrige_etapes": [
-        "1. Rappeler les formules de l'espérance et de la variance pour une loi binomiale : $E(X) = np$ et $V(X) = npq = np(1-p)$.",
-        "2. Utiliser les données de l'énoncé : $np = 3,2$ et $np(1-p) = 1,92$.",
-        "3. Calculer $1-p$ en faisant le rapport $\\frac{V(X)}{E(X)} = \\frac{1,92}{3,2} = 0,6$. Donc $1 - p = 0,6$, ce qui donne $p = 0,4$.",
-        "4. En déduire le nombre $n$ d'habitants interrogés : $n \\times 0,4 = 3,2 \\implies n = \\frac{3,2}{0,4} = 8$."
+        "$V(X) = 2^2 = 4$.",
+        "$E(Y) = 3(4) - 2 = 10$ ; $V(Y) = 3^2 \\times 4 = 36$ ; $\\sigma(Y) = 3 \\times 2 = 6$.",
+        "$E(Z) = -2(4) + 5 = -3$ ; $V(Z) = (-2)^2 \\times 4 = 16$ ; $\\sigma(Z) = |-2| \\times 2 = 4$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Jeu de hasard et espérance de gain en FCFA",
-      "enonce": "Dans une fête organisée à Ziguinchor, un jeu de foire consiste à lancer 4 fois de suite un dé cubique bien équilibré. Obtenir un 6 est considéré comme un succès. Un joueur mise 1000 FCFA pour participer. S'il obtient $k$ succès, il reçoit une prime de $k \\times 600$ FCFA (le gain net étant la prime moins la mise). Soit $X$ le nombre de succès obtenus.",
+      "type": "Approfondissement",
+      "titre": "Déterminer un paramètre inconnu $a$ dans une loi de probabilité",
+      "enonce": "Une variable aléatoire $X$ prend les valeurs $-1, 0, 2, 4$ avec les probabilités respectives $0,2$, $a$, $2a$, $0,2$.\n1) Déterminer la valeur de $a$.\n2) Calculer $E(X)$, $V(X)$ et tracer la fonction de répartition $F$.",
       "corrige_etapes": [
-        "1. Préciser la loi de probabilité de $X$. Le dé est équilibré, donc la probabilité d'obtenir un 6 est $p = \\frac{1}{6}$. Les 4 lancers sont indépendants. $X$ suit la loi binomiale $\\mathcal{B}(4, \\frac{1}{6})$.",
-        "2. Calculer la probabilité de chaque valeur prise par $X$ ($k \\in \\{0, 1, 2, 3, 4\\}$). $P(X=0) = \\binom{4}{0}(\\frac{1}{6})^0(\\frac{5}{6})^4 = \\frac{625}{1296}$. $P(X=1) = 4 \\times \\frac{1}{6} \\times \\frac{125}{216} = \\frac{500}{1296}$. $P(X=2) = 6 \\times \\frac{1}{36} \\times \\frac{25}{36} = \\frac{150}{1296}$. $P(X=3) = 4 \\times \\frac{1}{216} \\times \\frac{5}{6} = \\frac{20}{1296}$. $P(X=4) = \\frac{1}{1296}$.",
-        "3. Soit $G$ le gain algébrique du joueur. Exprimer $G$ en fonction de $X$. $G = 600X - 1000$.",
-        "4. Calculer l'espérance mathématique du gain $E(G)$. $E(G) = E(600X - 1000) = 600 E(X) - 1000$. Or $E(X) = n p = 4 \\times \\frac{1}{6} = \\frac{2}{3}$. Donc $E(G) = 600 \\times \\frac{2}{3} - 1000 = 400 - 1000 = -600$ FCFA."
+        "1) Somme des probabilités $= 1 \\implies 0,2 + a + 2a + 0,2 = 1 \\implies 3a = 0,6 \\implies a = 0,2$.",
+        "2) Loi : $(-1 ; 0,2)$, $(0 ; 0,2)$, $(2 ; 0,4)$, $(4 ; 0,2)$. $E(X) = -0,2 + 0 + 0,8 + 0,8 = 1,4$.",
+        "$E(X^2) = 1(0,2) + 0 + 4(0,4) + 16(0,2) = 0,2 + 1,6 + 3,2 = 5$. $V(X) = 5 - (1,4)^2 = 5 - 1,96 = 3,04$.",
+        "Fonction de répartition $F$ : $0$ sur $]-\\infty ; -1[$ ; $0,2$ sur $[-1 ; 0[$ ; $0,4$ sur $[0 ; 2[$ ; $0,8$ sur $[2 ; 4[$ ; $1$ sur $[4 ; +\\infty[$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe en escalier de la fonction de répartition F(x) avec sauts en x = -1, 0, 2 et 4."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "QCM au hasard et loi binomiale (type BAC S2)",
+      "enonce": "Un QCM comporte $10$ questions indépendantes, chacune ayant $4$ choix dont une seule bonne réponse. Un candidat répond entièrement au hasard. Soit $X$ le nombre de bonnes réponses.\n1) Justifier la loi de $X$ et donner $E(X)$ et $\\sigma(X)$.\n2) Calculer $P(X = 0)$ et la probabilité que le candidat ait au moins $2$ bonnes réponses (arrondir à $10^{-3}$).",
+      "corrige_etapes": [
+        "1) Répétition de $n = 10$ épreuves de Bernoulli identiques et indépendantes (succès : bonne réponse, $p = \\frac{1}{4} = 0,25$) $\\implies X \\sim \\mathcal{B}(10 ; 0,25)$.",
+        "$E(X) = 10 \\times 0,25 = 2,5$ ; $V(X) = 10 \\times 0,25 \\times 0,75 = 1,875$ ; $\\sigma(X) = \\sqrt{1,875} \\approx 1,369$.",
+        "2) $P(X = 0) = (0,75)^{10} \\approx 0,056$. $P(X = 1) = 10(0,25)(0,75)^9 \\approx 0,188$. Donc $P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) \\approx 1 - 0,056 - 0,188 = 0,756$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Probabilités totales puis loi binomiale et seuil (type BAC S1)",
+      "enonce": "Dans un centre d’examen, la probabilité qu’une copie comporte une erreur de saisie est $p = 0,05$. On prélève un lot indépendant de $n$ copies et on note $X$ le nombre de copies erronées.\n1) Pour $n = 20$, calculer $E(X)$ et $P(X \\le 1)$ (à $10^{-3}$ près).\n2) Déterminer le plus petit entier $n$ tel que la probabilité qu’au moins une copie soit erronée dépasse $0,90$. (On donne $\\ln(0,1) \\approx -2,303$ et $\\ln(0,95) \\approx -0,0513$)",
+      "corrige_etapes": [
+        "1) $X \\sim \\mathcal{B}(20 ; 0,05) \\implies E(X) = 20 \\times 0,05 = 1$. $P(X \\le 1) = (0,95)^{20} + 20(0,05)(0,95)^{19} = (0,95)^{19}(0,95 + 1) = 1,95(0,95)^{19} \\approx 0,736$.",
+        "2) $P(X \\ge 1) > 0,90 \\iff 1 - (0,95)^n > 0,90 \\iff (0,95)^n < 0,10 \\iff n\\ln(0,95) < \\ln(0,10)$.",
+        "Comme $\\ln(0,95) < 0$, on inverse le sens : $n > \\frac{\\ln(0,10)}{\\ln(0,95)} \\approx \\frac{-2,303}{-0,0513} \\approx 44,9$. Le plus petit entier est $n = 45$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Soit X une variable aléatoire discrète. Que vaut toujours la somme des probabilités P(X = x_i) pour toutes les valeurs x_i prises par X ?",
-      "options": [
-        "0",
-        "0,5",
-        "1",
-        "L'espérance E(X)"
-      ],
+      "question": "Que vaut la somme $\\sum_{i=1}^n P(X = x_i)$ pour toute variable aléatoire discrète $X$ ?",
+      "options": ["$0$", "$E(X)$", "$1$", "$n$"],
       "correctIndex": 2,
-      "explanation": "La somme des probabilités de toutes les issues possibles d'une loi de probabilité est toujours égale à 1."
+      "explanation": "La somme des probabilités de toutes les valeurs possibles vaut toujours $1$."
     },
     {
-      "question": "Quelle est la formule de l'espérance mathématique d'une variable aléatoire discrète X ?",
-      "options": [
-        "E(X) = \\sum x_i P(X = x_i)",
-        "E(X) = \\sum x_i^2 P(X = x_i)",
-        "E(X) = \\sqrt{\\sum P(X = x_i)}",
-        "E(X) = \\frac{1}{n} \\sum x_i"
-      ],
-      "correctIndex": 0,
-      "explanation": "L'espérance est la somme des produits de chaque valeur par sa probabilité associée."
-    },
-    {
-      "question": "Si X suit la loi binomiale B(n, p), quelle est l'expression de sa variance V(X) ?",
-      "options": [
-        "np",
-        "np(1-p)",
-        "\\sqrt{np(1-p)}",
-        "n^2 p(1-p)"
-      ],
+      "question": "Un jeu de hasard est dit équitable lorsque l’espérance $E(G)$ du gain algébrique vérifie :",
+      "options": ["$E(G) > 0$", "$E(G) = 0$", "$E(G) = 1$", "$V(G) = 0$"],
       "correctIndex": 1,
-      "explanation": "La variance d'une loi binomiale de paramètres n et p est donnée par V(X) = np(1-p)."
+      "explanation": "Un jeu est équitable si l’espérance du gain algébrique est nulle : $E(G) = 0$."
     },
     {
-      "question": "Que représente le coefficient binomial \\binom{n}{k} dans la formule de la loi binomiale ?",
-      "options": [
-        "La probabilité d'avoir k succès",
-        "Le nombre de façons d'obtenir k succès parmi n épreuves",
-        "L'écart-type de la distribution",
-        "La somme des échecs"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le coefficient binomial compte le nombre de configurations possibles pour placer les k succès parmi les n épreuves."
-    },
-    {
-      "question": "Quelle est la valeur de l'espérance d'une variable aléatoire suivant la loi B(50, 0,2) ?",
-      "options": [
-        "10",
-        "8",
-        "0,2",
-        "40"
-      ],
-      "correctIndex": 0,
-      "explanation": "Pour une loi binomiale, E(X) = np. Ici E(X) = 50 \\times 0,2 = 10."
-    },
-    {
-      "question": "Parmi les conditions suivantes, laquelle n'est PAS requise pour un schéma de Bernoulli ?",
-      "options": [
-        "Les épreuves sont indépendantes",
-        "Chaque épreuve a exactement deux issues",
-        "La probabilité de succès varie à chaque épreuve",
-        "L'expérience est répétée n fois à l'identique"
-      ],
+      "question": "Si $V(X) = 9$, que vaut $V(2X + 5)$ ?",
+      "options": ["$18$", "$23$", "$36$", "$41$"],
       "correctIndex": 2,
-      "explanation": "La probabilité de succès p doit rester strictement constante au cours de toutes les épreuves de Bernoulli."
+      "explanation": "$V(aX + b) = a^2 V(X)$, donc $V(2X + 5) = 4 \\times 9 = 36$."
+    },
+    {
+      "question": "Si $E(X) = 3$, que vaut $E(-4X + 7)$ ?",
+      "options": ["$-12$", "$-5$", "$19$", "$5$"],
+      "correctIndex": 1,
+      "explanation": "$E(-4X + 7) = -4(3) + 7 = -12 + 7 = -5$."
+    },
+    {
+      "question": "Pour $X \\sim \\mathcal{B}(n ; p)$, quelle est la formule de $P(X = k)$ ?",
+      "options": ["$p^k (1 - p)^{n-k}$", "$\\binom{n}{k} p^k (1 - p)^{n-k}$", "$\\binom{n}{k} p^{n-k}$", "$n p^k$"],
+      "correctIndex": 1,
+      "explanation": "Il y a $\\binom{n}{k}$ chemins de probabilité $p^k(1 - p)^{n-k}$ chacun."
+    },
+    {
+      "question": "Si $X \\sim \\mathcal{B}(20 ; 0,3)$, que vaut $E(X)$ ?",
+      "options": ["$6$", "$4,2$", "$14$", "$2,05$"],
+      "correctIndex": 0,
+      "explanation": "$E(X) = np = 20 \\times 0,3 = 6$."
+    },
+    {
+      "question": "Si $X \\sim \\mathcal{B}(20 ; 0,3)$, que vaut $V(X)$ ?",
+      "options": ["$6$", "$4,2$", "$1,8$", "$14$"],
+      "correctIndex": 1,
+      "explanation": "$V(X) = np(1 - p) = 20 \\times 0,3 \\times 0,7 = 4,2$."
+    },
+    {
+      "question": "Un tirage SANS remise dans une urne de $5$ boules peut-il être modélisé par une loi binomiale ?",
+      "options": ["Oui toujours", "Non, car les tirages ne sont pas indépendants", "Oui si $n = 2$", "Seulement si $p = 0,5$"],
+      "correctIndex": 1,
+      "explanation": "Sans remise dans un petit effectif, la probabilité change à chaque tirage : il n’y a pas indépendance."
+    },
+    {
+      "question": "Si $X \\sim \\mathcal{B}(n ; p)$, que vaut $P(X \\ge 1)$ ?",
+      "options": ["$1 - p^n$", "$1 - (1 - p)^n$", "$(1 - p)^n$", "$np$"],
+      "correctIndex": 1,
+      "explanation": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$."
+    },
+    {
+      "question": "Comment lit-on $P(a < X \\le b)$ à partir de la fonction de répartition $F$ ?",
+      "options": ["$F(a) + F(b)$", "$F(b) - F(a)$", "$F(a) - F(b)$", "$1 - F(b)$"],
+      "correctIndex": 1,
+      "explanation": "$P(a < X \\le b) = P(X \\le b) - P(X \\le a) = F(b) - F(a)$."
+    },
+    {
+      "question": "Que vaut $E(X^2) - [E(X)]^2$ ?",
+      "options": ["$0$", "$\\sigma(X)$", "$V(X)$", "$E(X)$"],
+      "correctIndex": 2,
+      "explanation": "C’est la formule de Koenig-Huygens pour la variance $V(X)$."
+    },
+    {
+      "question": "En résolvant $(0,7)^n \\le 0,05$, pourquoi inverse-t-on l’inégalité lorsqu’on divise par $\\ln(0,7)$ ?",
+      "options": ["Parce que $n > 0$", "Parce que $\\ln(0,7) < 0$", "Parce que $0,05 > 0$", "Par convention"],
+      "correctIndex": 1,
+      "explanation": "Comme $0 < 0,7 < 1$, on a $\\ln(0,7) < 0$ : diviser par un nombre négatif inverse le sens de l’inégalité."
     }
   ],
   "fiche_memo": [
-    "Une variable aléatoire discrète associe un nombre réel à chaque issue d'un univers fini.",
-    "La somme des probabilités d'une loi de probabilité est toujours égale à 1.",
-    "Espérance mathématique : E(X) = \\sum x_i P(X = x_i).",
-    "Variance : V(X) = E(X^2) - (E(X))^2.",
-    "Schéma de Bernoulli : répétition de n épreuves identiques et indépendantes à deux issues.",
-    "Loi binomiale B(n, p) : P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}.",
-    "Pour une loi binomiale B(n, p) : E(X) = np et V(X) = np(1-p)."
+    "Loi de $X$ : tableau $(x_i ; p_i)$ avec $\\sum p_i = 1$. Fonction de répartition $F(x) = P(X \\le x)$.",
+    "Espérance : $E(X) = \\sum x_i p_i$ ; $E(aX + b) = aE(X) + b$. Jeu équitable $\\iff E(G) = 0$.",
+    "Variance : $V(X) = \\sum x_i^2 p_i - [E(X)]^2$ ; $V(aX + b) = a^2 V(X)$ ; $\\sigma(X) = \\sqrt{V(X)}$.",
+    "Loi binomiale $X \\sim \\mathcal{B}(n ; p)$ : $n$ répétitions identiques et indépendantes d’une épreuve de Bernoulli.",
+    "$P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$ ; $E(X) = np$ ; $V(X) = np(1 - p)$ ; $\\sigma(X) = \\sqrt{np(1 - p)}$.",
+    "Seuil : $P(X \\ge 1) = 1 - (1 - p)^n$ ; attention à inverser l’inégalité en divisant par $\\ln(1 - p) < 0$."
   ],
   "lexique": [
-    {
-      "terme": "Variable aléatoire",
-      "definition": "Application d'un univers ensembliste vers l'ensemble des nombres réels."
-    },
-    {
-      "terme": "Loi de probabilité",
-      "definition": "Ensemble des probabilités associées à chaque valeur prise par une variable aléatoire."
-    },
-    {
-      "terme": "Espérance mathématique",
-      "definition": "Valeur moyenne théorique attendue d'une variable aléatoire sur un grand nombre d'expériences."
-    },
-    {
-      "terme": "Variance",
-      "definition": "Mesure de la dispersion des valeurs d'une variable aléatoire autour de son espérance."
-    },
-    {
-      "terme": "Épreuve de Bernoulli",
-      "definition": "Expérience aléatoire ne comportant que deux issues : le succès et l'échec."
-    },
-    {
-      "terme": "Loi binomiale",
-      "definition": "Loi de probabilité du nombre de succès lors de la répétition d'épreuves de Bernoulli indépendantes."
-    },
-    {
-      "terme": "Coefficient binomial",
-      "definition": "Nombre de combinaisons de k éléments parmi n, noté \\binom{n}{k}."
-    }
+    { "terme": "Variable aléatoire discrète", "definition": "Application $X : \\Omega \\to \\mathbb{R}$ prenant un nombre fini de valeurs $x_1, \\dots, x_n$." },
+    { "terme": "Fonction de répartition $F$", "definition": "Fonction croissante en escalier définie par $F(x) = P(X \\le x)$." },
+    { "terme": "Espérance mathématique $E(X)$", "definition": "Moyenne pondérée des valeurs de $X$ par leurs probabilités : $E(X) = \\sum x_i p_i$." },
+    { "terme": "Épreuve de Bernoulli", "definition": "Expérience aléatoire à exactement deux issues : succès ($p$) et échec ($1 - p$)." },
+    { "terme": "Schéma de Bernoulli", "definition": "Répétition de $n$ épreuves de Bernoulli identiques et indépendantes." },
+    { "terme": "Loi binomiale $\\mathcal{B}(n ; p)$", "definition": "Loi du nombre de succès dans un schéma de Bernoulli de paramètres $n$ et $p$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des variables aléatoires discrètes, de leurs paramètres caractéristiques (espérance, variance, écart-type) et de la loi binomiale applicable aux schémas de Bernoulli."
+  "flashcards": [
+    { "tag": "Koenig-Huygens", "front": "Quelle est la formule rapide de la variance $V(X)$ ?", "back": "$V(X) = E(X^2) - [E(X)]^2 = \\sum x_i^2 p_i - [E(X)]^2$." },
+    { "tag": "Transformation", "front": "Que valent $E(aX + b)$ et $V(aX + b)$ ?", "back": "$E(aX + b) = aE(X) + b$ et $V(aX + b) = a^2 V(X)$." },
+    { "tag": "Justification BAC", "front": "Quels sont les deux mots-clés obligatoires pour justifier une loi binomiale ?", "back": "Répétition de $n$ épreuves de Bernoulli IDENTIQUES et INDÉPENDANTES." },
+    { "tag": "Paramètres", "front": "Que valent $E(X)$ et $V(X)$ pour $X \\sim \\mathcal{B}(n ; p)$ ?", "back": "$E(X) = np$ et $V(X) = np(1 - p)$." },
+    { "tag": "Au moins un", "front": "Comment calculer $P(X \\ge 1)$ pour $X \\sim \\mathcal{B}(n ; p)$ ?", "back": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$." },
+    { "tag": "Jeu équitable", "front": "Quand dit-on qu’un jeu est équitable ?", "back": "Lorsque l’espérance du gain algébrique (gain reçu $-$ mise) est nulle : $E(G) = 0$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

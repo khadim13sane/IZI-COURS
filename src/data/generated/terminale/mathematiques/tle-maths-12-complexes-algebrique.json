@@ -1,127 +1,222 @@
 {
   "id": "tle-maths-12-complexes-algebrique",
   "niveau": "terminale",
-  "serie": "S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 3 : Algèbre & Géométrie",
   "numero_chapitre": 12,
   "titre_chapitre": "Nombres complexes (1) : forme algébrique et géométrie",
+  "resume_court": "Ensemble $\\mathbb{C}$ ($i^2 = -1$), forme algébrique $z = a + ib$, opérations et quotient, conjugué $\\bar{z}$, module $|z|$, affixes de points et vecteurs, lieux géométriques (cercle, médiatrice), équations du second degré dans $\\mathbb{C}$ et racines carrées complexes.",
   "duree_heures": 10,
   "objectifs_pedagogiques": [
-    "Effectuer les opérations algébriques dans $\\mathbb{C}$ ($i^2 = -1$) et mettre un quotient sous forme $a + ib$.",
-    "Utiliser le conjugué $\\bar{z}$ et le module $|z| = \\sqrt{a^2 + b^2}$ pour calculer distances et tester réel/imaginaire pur.",
-    "Résoudre dans $\\mathbb{C}$ toute équation $az^2 + bz + c = 0$ à coefficients réels (même $\\Delta < 0$)."
+    "Maîtriser les calculs sous forme algébrique $z = a + ib$ (addition, multiplication, quotient par multiplication par le conjugué, puissances de $i$).",
+    "Utiliser les propriétés du conjugué $\\bar{z}$ et du module $|z| = \\sqrt{a^2 + b^2}$ pour résoudre des équations et caractériser un réel ou un imaginaire pur.",
+    "Traduire des configurations géométriques en nombres complexes (affixes, distances $AB = |z_B - z_A|$, milieux, cercles, médiatrices).",
+    "Résoudre dans $\\mathbb{C}$ toute équation du second degré $az^2 + bz + c = 0$ (coefficients réels ou complexes via racines carrées algébriques)."
   ],
   "prerequis": [
-    "Calcul vectoriel et géométrie analytique plane.",
-    "Trinôme du second degré à coefficients réels.",
-    "Notions de base sur les ensembles de nombres."
+    "Calcul algébrique et identités remarquables dans $\\mathbb{R}$.",
+    "Résolution d’une équation du second degré dans $\\mathbb{R}$ (forme canonique, discriminant $\\Delta$).",
+    "Repérage dans le plan orthonormé : coordonnées, vecteurs, distance entre deux points."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $i^2 = -1$, que vaut $i^3$ ?",
+      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "correctIndex": 3,
+      "explanation": "$i^3 = i^2 \\times i = (-1) \\times i = -i$."
+    },
+    {
+      "question": "Que vaut le produit $(a + ib)(a - ib)$ pour $a, b \\in \\mathbb{R}$ ?",
+      "options": ["$a^2 - b^2$", "$a^2 + b^2$", "$a^2 + 2iab - b^2$", "$2a$"],
+      "correctIndex": 1,
+      "explanation": "$(a + ib)(a - ib) = a^2 - (ib)^2 = a^2 - i^2 b^2 = a^2 + b^2$."
+    },
+    {
+      "question": "Dans un repère orthonormé, quelle est la distance entre $A(1 ; 2)$ et $B(4 ; 6)$ ?",
+      "options": ["$5$", "$7$", "$\\sqrt{7}$", "$25$"],
+      "correctIndex": 0,
+      "explanation": "$AB = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Construction et forme algébrique des nombres complexes",
-      "explication_complete": [
-        "L'ensemble des nombres réels $\\mathbb{R}$ trouve ses limites lorsque l'on cherche à résoudre des équations polynomiales simples telles que $x^2 + 1 = 0$. Pour combler cette lacune algébrique, les mathématiciens ont imaginé un ensemble plus vaste, noté $\\mathbb{C}$, appelé ensemble des nombres complexes. Cet ensemble est muni d'une addition et d'une multiplication qui prolongent celles de $\\mathbb{R}$, et contient un élément remarquable noté $i$, appelé unité imaginaire, dont la propriété fondamentale est de vérifier l'égalité $i^2 = -1$.",
-        "Tout nombre complexe $z$ s'écrit de manière unique sous la forme $z = a + ib$, où $a$ et $b$ sont des nombres réels. Cette écriture est appelée la forme algébrique du nombre complexe $z$. Le réel $a$ est la partie réelle de $z$, notée $\\text{Re}(z)$, et le réel $b$ est la partie imaginaire de $z$, notée $\\text{Im}(z)$. Il est primordial de souligner que la partie imaginaire d'un nombre complexe est un nombre réel, c'est le coefficient de $i$.",
-        "Deux nombres complexes sont égaux si et seulement si ils ont la même partie réelle et la même partie imaginaire. Ainsi, $a + ib = a' + ib'$ équivaut au système $a = a'$ et $b = b'$. En particulier, un nombre complexe est nul si et seulement si sa partie réelle et sa partie imaginaire sont toutes deux nulles."
+      "titre": "1. Ensemble $\\mathbb{C}$ et forme algébrique $z = a + ib$",
+      "introduction": [
+        "Dans $\\mathbb{R}$, le carré d’un réel est toujours positif : l’équation $x^2 + 1 = 0$ n’a aucune solution réelle. Pour lever cet obstacle, on construit un ensemble plus grand $\\mathbb{C}$ contenant $\\mathbb{R}$ et un nombre $i$ tel que $i^2 = -1$.",
+        "Non seulement toute équation polynomiale y admet des solutions, mais les nombres complexes offrent un outil redoutable pour résoudre des problèmes de géométrie plane."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de l'unité imaginaire et forme algébrique",
-          "contenu": "L'ensemble $\\mathbb{C}$ des nombres complexes contient un élément $i$ tel que $i^2 = -1$. Tout élément $z$ de $\\mathbb{C}$ s'écrit de manière unique sous la forme $z = a + ib$ ($a \\in \\mathbb{R}, b \\in \\mathbb{R}$). On a $\\text{Re}(z) = a$ et $\\text{Im}(z) = b$."
+          "numero": "1.1",
+          "titre": "Définition, unicité et puissances de $i$",
+          "contenu": [
+            "Tout nombre complexe $z \\in \\mathbb{C}$ s’écrit de manière UNIQUE sous la forme algébrique $z = a + ib$, où $a$ et $b$ sont deux nombres RÉELS : $a = \\operatorname{Re}(z)$ est la partie réelle et $b = \\operatorname{Im}(z)$ est la partie imaginaire (attention : $\\operatorname{Im}(z)$ est un réel, SANS le $i$ !).",
+            "Conséquences de l’unicité : $a + ib = a' + ib' \\iff (a = a' \\text{ et } b = b')$ ; $z = 0 \\iff (a = 0 \\text{ et } b = 0)$ ; $z \\in \\mathbb{R} \\iff \\operatorname{Im}(z) = 0$ ; $z \\in i\\mathbb{R}$ (imaginaire pur) $\\iff \\operatorname{Re}(z) = 0$.",
+            "Les puissances de $i$ sont périodiques de période $4$ : $i^0 = 1$, $i^1 = i$, $i^2 = -1$, $i^3 = -i$, et plus généralement $i^{4k + r} = i^r$."
+          ],
+          "formules": [
+            "z = a + ib \\; (a, b \\in \\mathbb{R}), \\qquad i^2 = -1",
+            "z \\in \\mathbb{R} \\iff \\operatorname{Im}(z) = 0, \\qquad z \\in i\\mathbb{R} \\iff \\operatorname{Re}(z) = 0"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Identification de parties réelle et imaginaire",
-          "contenu": "Soit $z = 3 - 5i$. Sa partie réelle est $\\text{Re}(z) = 3$ et sa partie imaginaire est $\\text{Im}(z) = -5$. Pour le nombre $z' = 7i$, on a $\\text{Re}(z') = 0$ et $\\text{Im}(z') = 7$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Piège classique sur la partie imaginaire",
-          "contenu": "La partie imaginaire de $z = 3 - 5i$ est $-5$ et non $-5i$. Le facteur $i$ ne fait pas partie de la partie imaginaire."
+          "numero": "1.2",
+          "titre": "Opérations et mise sous forme algébrique d’un quotient",
+          "contenu": [
+            "Les règles d’addition et de multiplication dans $\\mathbb{C}$ prolongent celles de $\\mathbb{R}$ en remplaçant systématiquement $i^2$ par $-1$ : $(a + ib)(a' + ib') = (aa' - bb') + i(ab' + a'b)$.",
+            "Pour mettre un quotient $\\frac{z}{z'}$ ($z' = c + id \\neq 0$) sous forme algébrique, on multiplie le numérateur et le dénominateur par le conjugué $c - id$ afin de rendre le dénominateur réel égal à $c^2 + d^2$."
+          ],
+          "formules": [
+            "\\frac{1}{c + id} = \\frac{c - id}{c^2 + d^2} = \\frac{c}{c^2 + d^2} - i\\frac{d}{c^2 + d^2}"
+          ],
+          "exemple_resolu": {
+            "titre": "Mise sous forme algébrique d’un quotient et calcul de $i^{2025}$",
+            "enonce": "1) Mettre $Z = \\frac{3 + 2i}{1 - i}$ sous forme algébrique.\n2) Calculer $i^{2025}$.",
+            "etapes": [
+              "1) On multiplie haut et bas par le conjugué $1 + i$ : $Z = \\frac{(3 + 2i)(1 + i)}{(1 - i)(1 + i)} = \\frac{3 + 3i + 2i + 2i^2}{1^2 + 1^2} = \\frac{1 + 5i}{2} = \\frac{1}{2} + \\frac{5}{2}i$.",
+              "2) Division euclidienne de $2025$ par $4$ : $2025 = 4 \\times 506 + 1$, donc $i^{2025} = (i^4)^{506} \\cdot i^1 = 1 \\cdot i = i$."
+            ],
+            "verification": "$(1 - i)\\left(\\frac{1}{2} + \\frac{5}{2}i\\right) = \\frac{1}{2} + \\frac{5}{2}i - \\frac{1}{2}i + \\frac{5}{2} = 3 + 2i$."
+          }
         }
-      ],
-      "formules": [
-        "z = a + ib",
-        "i^2 = -1",
-        "a + ib = a' + ib' \\iff (a = a' \\text{ et } b = b')"
       ]
     },
     {
-      "titre": "2. Opérations algébriques dans $\\mathbb{C}$",
-      "explication_complete": [
-        "Les opérations d'addition, de soustraction et de multiplication dans $\\mathbb{C}$ s'effectuent en utilisant les règles usuelles du calcul algébrique sur les expressions littérales, tout en remplaçant systématiquement $i^2$ par $-1$ dès qu'il apparaît. Soit $z = a + ib$ et $z' = a' + ib'$ deux nombres complexes. Leur somme est définie par $z + z' = (a + a') + i(b + b')$.",
-        "Le produit de deux nombres complexes se développe comme le produit de deux binômes : $zz' = (a + ib)(a' + ib') = aa' + iab' + ia'b + i^2bb'$. En tenant compte de $i^2 = -1$, on obtient la forme algébrique du produit : $zz' = (aa' - bb') + i(ab' + a'b)$.",
-        "La division dans $\\mathbb{C}$ repose sur l'utilisation du conjugué. Le conjugué d'un nombre complexe $z = a + ib$ est le nombre complexe noté $\\bar{z}$ défini par $\\bar{z} = a - ib$. Le produit d'un nombre complexe par son conjugué donne un nombre réel positif : $z\\bar{z} = (a + ib)(a - ib) = a^2 - (ib)^2 = a^2 - i^2b^2 = a^2 + b^2$. Pour diviser $z$ par $z'$ (avec $z' \\neq 0$), on multiplie le numérateur et le dénominateur par le conjugué du dénominateur $\\bar{z}'$, ce qui permet de se ramener à un dénominateur réel."
+      "titre": "2. Conjugué $\\bar{z}$ et module $|z|$",
+      "introduction": [
+        "Le conjugué et le module sont deux outils algébriques essentiels qui simplifient énormément les calculs et font le pont direct avec la géométrie."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Mise sous forme algébrique d'un quotient",
-          "contenu": "Pour écrire le quotient $\\frac{z}{z'}$ sous la forme $a + ib$, on multiplie le numérateur et le dénominateur par le conjugué du dénominateur $\\bar{z}'$ : $\\frac{z}{z'} = \\frac{z\\bar{z}'}{z'\\bar{z}'}$. Le dénominateur devient ainsi un nombre réel strictement positif."
+          "numero": "2.1",
+          "titre": "Propriétés du conjugué $\\bar{z}$",
+          "contenu": [
+            "Le conjugué de $z = a + ib$ est $\\bar{z} = a - ib$. Géométriquement, le point d’affixe $\\bar{z}$ est le symétrique du point d’affixe $z$ par rapport à l’axe réel $(Ox)$.",
+            "Le conjugué est compatible avec TOUTES les opérations algébriques : somme, produit, quotient et puissances. De plus, $z + \\bar{z} = 2\\operatorname{Re}(z)$ et $z - \\bar{z} = 2i\\operatorname{Im}(z)$."
+          ],
+          "formules": [
+            "\\overline{z + z'} = \\bar{z} + \\bar{z}', \\qquad \\overline{z z'} = \\bar{z}\\,\\bar{z}', \\qquad \\overline{\\left(\\frac{z}{z'}\\right)} = \\frac{\\bar{z}}{\\bar{z}'}, \\qquad \\overline{z^n} = (\\bar{z})^n",
+            "z \\in \\mathbb{R} \\iff \\bar{z} = z, \\qquad z \\in i\\mathbb{R} \\iff \\bar{z} = -z"
+          ]
         },
         {
-          "type": "REGLE",
-          "titre": "Propriétés du conjugué",
-          "contenu": "Pour tous nombres complexes $z$ et $z'$ : $\\overline{z + z'} = \\bar{z} + \\bar{z}'$, $\\overline{zz'} = \\bar{z} \\times \\bar{z}'$, $\\overline{\\left(\\frac{z}{z'}\\right)} = \\frac{\\bar{z}}{\\bar{z}'}$ (si $z' \\neq 0$), et $\\overline{\\bar{z}} = z$. De plus, $z$ est réel si et seulement si $z = \\bar{z}$, et $z$ est imaginaire pur si et seulement si $z = -\\bar{z}$ (avec $z \\neq 0$)."
+          "numero": "2.2",
+          "titre": "Module $|z|$ et propriétés fondamentales",
+          "contenu": [
+            "Le module de $z = a + ib$ est le nombre réel positif $|z| = \\sqrt{a^2 + b^2} = \\sqrt{z\\bar{z}}$. Si $z$ est réel, le module coïncide avec la valeur absolue.",
+            "Le module est multiplicatif ($|zz'| = |z||z'|$), mais ATTENTION : il n’est PAS additif ! On a seulement l’inégalité triangulaire $|z + z'| \\le |z| + |z'|$."
+          ],
+          "formules": [
+            "|z|^2 = z\\bar{z} = a^2 + b^2, \\qquad |z z'| = |z|\\,|z'|, \\qquad \\left|\\frac{z}{z'}\\right| = \\frac{|z|}{|z'|}, \\qquad |z^n| = |z|^n",
+            "|z + z'| \\le |z| + |z'| \\quad (\\text{inégalité triangulaire})"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de la multiplicativité du module $|z z'| = |z|\\,|z'|$",
+            "etapes": [
+              "Calculons le carré du module de $z z'$ : $|z z'|^2 = (z z')\\overline{(z z')}$.",
+              "Par propriété du conjugué d’un produit : $\\overline{z z'} = \\bar{z}\\,\\bar{z}'$, donc $|z z'|^2 = z z' \\bar{z} \\bar{z}' = (z\\bar{z})(z'\\bar{z}') = |z|^2 |z'|^2 = (|z|\\,|z'|)^2$.",
+              "Comme $|z z'| \\ge 0$ et $|z|\\,|z'| \\ge 0$, deux réels positifs de même carré sont égaux."
+            ],
+            "conclusion": "Pour tous $z, z' \\in \\mathbb{C}$, $|z z'| = |z|\\,|z'|$."
+          },
+          "attention": "Ne jamais écrire $|a + ib| = \\sqrt{a^2 + (ib)^2} = \\sqrt{a^2 - b^2}$ ! Le module est toujours $\\sqrt{a^2 + b^2}$ (avec un signe $+$ et SANS $i$)."
         }
-      ],
-      "formules": [
-        "z + z' = (a + a') + i(b + b')",
-        "zz' = (aa' - bb') + i(ab' + a'b)",
-        "\\bar{z} = a - ib",
-        "z\\bar{z} = a^2 + b^2",
-        "\\frac{1}{a + ib} = \\frac{a - ib}{a^2 + b^2}"
       ]
     },
     {
-      "titre": "3. Module d'un nombre complexe et interprétation géométrique",
-      "explication_complete": [
-        "Dans le plan muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, à tout nombre complexe $z = a + ib$ on peut associer de manière unique un point $M(a, b)$, appelé image de $z$, ou un vecteur $\\vec{OM}$ de coordonnées $(a, b)$, appelé vecteur image de $z$. Réciproquement, à tout point $M$ de coordonnées $(a, b)$ correspond un unique nombre complexe $z = a + ib$, appelé affix de $M$.",
-        "Le module d'un nombre complexe $z = a + ib$, noté $|z|$, est le nombre réel positif défini par $|z| = \\sqrt{z\\bar{z}} = \\sqrt{a^2 + b^2}$. Géométriquement, si $M$ est le point d'affixe $z$, alors le module $|z|$ représente la distance $OM$ entre l'origine du repère et le point $M$. Plus généralement, si $A$ et $B$ sont deux points d'affixes respectives $z_A$ et $z_B$, la distance $AB$ est égale à $|z_B - z_A|$.",
-        "Le module possède des propriétés fondamentales analogues à celles de la valeur absolue dans $\\R$ : $|zz'| = |z||z'|$, $|z^n| = |z|^n$ pour tout entier naturel $n$, et l'inégalité triangulaire $|z + z'| \\leq |z| + |z'|$."
+      "titre": "3. Interprétation géométrique dans le plan complexe",
+      "introduction": [
+        "Muni d’un repère orthonormé direct $(O ; \\vec{u}, \\vec{v})$, le plan est appelé plan complexe. Chaque point $M(a ; b)$ correspond de manière bijective au nombre complexe $z_M = a + ib$, appelé son affixe."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Module et distance",
-          "contenu": "Soit $z = a + ib$ un nombre complexe. Le module de $z$ est $|z| = \\sqrt{a^2 + b^2}$. Si $A(z_A)$ and $B(z_B)$, alors $AB = |z_B - z_A|$."
+          "numero": "3.1",
+          "titre": "Affixes de vecteurs, distances, milieu et barycentre",
+          "contenu": [
+            "L’affixe du vecteur $\\overrightarrow{AB}$ est $z_{\\overrightarrow{AB}} = z_B - z_A$. La distance entre $A$ et $B$ est $AB = |z_B - z_A|$.",
+            "L’affixe du milieu $I$ de $[AB]$ est $z_I = \\frac{z_A + z_B}{2}$. Plus généralement, l’affixe du barycentre $G$ de $\\{(A, \\alpha), (B, \\beta)\\}$ ($\\alpha + \\beta \\neq 0$) est $z_G = \\frac{\\alpha z_A + \\beta z_B}{\\alpha + \\beta}$."
+          ],
+          "formules": [
+            "z_{\\overrightarrow{AB}} = z_B - z_A, \\qquad AB = |z_B - z_A|, \\qquad z_I = \\frac{z_A + z_B}{2}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul d'une distance dans le plan complexe",
-          "contenu": "Soit $A$ d'affixe $z_A = 1 + 2i$ et $B$ d'affixe $z_B = 4 + 6i$. Calculons la distance $AB$. On a $z_B - z_A = (4 + 6i) - (1 + 2i) = 3 + 4i$. Donc $AB = |3 + 4i| = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+          "numero": "3.2",
+          "titre": "Lieux géométriques classiques dans $\\mathbb{C}$",
+          "contenu": [
+            "Au Baccalauréat, on demande très fréquemment de déterminer l’ensemble des points $M(z)$ vérifiant une relation sur $|z|$ ou sur la partie réelle/imaginaire d’un quotient. Le tableau ci-dessous résume les 4 lieux incontournables :"
+          ],
+          "tableau": {
+            "headers": ["Relation complexe sur $z$ (avec $A(z_A), B(z_B)$)", "Interprétation géométrique", "Ensemble des points $M(z)$"],
+            "rows": [
+              ["$|z - z_A| = R$ ($R > 0$)", "$AM = R$", "Cercle de centre $A$ et de rayon $R$"],
+              ["$|z - z_A| = |z - z_B|$ ($A \\neq B$)", "$AM = BM$", "Médiatrice du segment $[AB]$"],
+              ["$\\frac{z - z_A}{z - z_B} \\in \\mathbb{R}$ ($z \\neq z_B$)", "$\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ colinéaires", "Droite $(AB)$ privée de $B$"],
+              ["$\\frac{z - z_A}{z - z_B} \\in i\\mathbb{R}$ ($z \\neq z_B$)", "$\\overrightarrow{BM} \\perp \\overrightarrow{AM}$", "Cercle de diamètre $[AB]$ privé de $B$"]
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Déterminer un lieu géométrique par méthode géométrique",
+            "enonce": "Déterminer l’ensemble $(E)$ des points $M(z)$ tels que $|z - 2 + i| = |z + 3i|$.",
+            "etapes": [
+              "On réécrit chaque membre sous la forme $|z - z_0|$ : $|z - (2 - i)| = |z - (-3i)|$.",
+              "On introduit les points $A(2 - i)$ et $B(-3i)$.",
+              "L’équation devient $AM = BM$."
+            ],
+            "verification": "$(E)$ est donc la médiatrice du segment $[AB]$ (on peut aussi retrouver son équation cartésienne $x - y - 2 = 0$ en posant $z = x + iy$)."
+          }
         }
-      ],
-      "formules": [
-        "|z| = \\sqrt{a^2 + b^2}",
-        "|zz'| = |z||z'|",
-        "\\left|\\frac{z}{z'}\\right| = \\frac{|z|}{|z'|} \\quad (z' \\neq 0)",
-        "AB = |z_B - z_A|"
       ]
     },
     {
-      "titre": "4. Équations du second degré dans $\\mathbb{C}$ à coefficients réels",
-      "explication_complete": [
-        "Considérons l'équation polynomiale du second degré à coefficients réels : $az^2 + bz + c = 0$, où $a, b, c$ sont des nombres réels avec $a \\neq 0$. Le discriminant de cette équation est le nombre réel $\\Delta = b^2 - 4ac$.",
-        "Si $\\Delta \\geq 0$, l'équation admet dans $\\mathbb{C}$ (qui contient $\\mathbb{R}$) deux solutions réelles distinctes (si $\\Delta > 0$) ou une solution réelle double (si $\\Delta = 0$) données par les formules usuelles $z_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $z_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$.",
-        "Si $\\Delta < 0$, le discriminant est strictement négatif. Dans le corps des nombres réels, cette équation n'admettait aucune solution. Dans $\\mathbb{C}$, on peut écrire $\\Delta = i^2(-\\Delta) = (i\\sqrt{-\\Delta})^2$. L'équation admet alors deux solutions complexes conjuguées distinctes : $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+      "titre": "4. Équations du second degré dans $\\mathbb{C}$ et racines carrées complexes",
+      "introduction": [
+        "Dans $\\mathbb{C}$, toute équation du second degré admet des solutions, même lorsque le discriminant est strictement négatif ou complexe !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Résolution de $az^2 + bz + c = 0$ avec $\\Delta < 0$",
-          "contenu": "1. Calculer le discriminant $\\Delta = b^2 - 4ac$.\n2. Si $\\Delta < 0$, poser $\\delta = i\\sqrt{-\\Delta}$. Les solutions sont alors $z_1 = \\frac{-b - \\delta}{2a}$ et $z_2 = \\frac{-b + \\delta}{2a}$."
+          "numero": "4.1",
+          "titre": "Équation $az^2 + bz + c = 0$ à coefficients réels ($a \\neq 0$)",
+          "contenu": [
+            "Soit $\\Delta = b^2 - 4ac$. Si $\\Delta > 0$, il y a deux racines réelles distinctes ; si $\\Delta = 0$, une racine réelle double $z_0 = -\\frac{b}{2a}$.",
+            "Si $\\Delta < 0$, on écrit $\\Delta = (i\\sqrt{-\\Delta})^2$ : l’équation admet deux racines complexes CONJUGUÉES : $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\overline{z_1} = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+          ],
+          "formules": [
+            "\\Delta < 0 \\implies z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a} \\quad \\text{et} \\quad z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a} = \\overline{z_1}"
+          ],
+          "demonstration": {
+            "titre": "Démonstration par la forme canonique dans le cas $\\Delta < 0$",
+            "etapes": [
+              "$az^2 + bz + c = a\\left[\\left(z + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a^2}\\right]$.",
+              "Comme $\\Delta < 0$, $-\\Delta > 0$, donc $\\frac{\\Delta}{4a^2} = \\left(\\frac{i\\sqrt{-\\Delta}}{2a}\\right)^2$.",
+              "On factorise par $A^2 - B^2 = (A - B)(A + B)$ : $a\\left(z + \\frac{b - i\\sqrt{-\\Delta}}{2a}\\right)\\left(z + \\frac{b + i\\sqrt{-\\Delta}}{2a}\\right) = 0$."
+            ],
+            "conclusion": "Les deux solutions sont exactement $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Résolution de $z^2 - 2z + 5 = 0$",
-          "contenu": "On calcule $\\Delta = (-2)^2 - 4(1)(5) = 4 - 20 = -16$. Puisque $\\Delta < 0$, les solutions dans $\\mathbb{C}$ sont complexes conjuguées. On a $\\sqrt{-\\Delta} = \\sqrt{16} = 4$, donc $\\delta = 4i$. Les solutions sont $z_1 = \\frac{2 - 4i}{2} = 1 - 2i$ et $z_2 = \\frac{2 + 4i}{2} = 1 + 2i$. L'ensemble des solutions est $S = \\{1 - 2i, 1 + 2i\\}$."
+          "numero": "4.2",
+          "titre": "Racines carrées d’un complexe $Z = A + iB$ et équations à coefficients complexes",
+          "contenu": [
+            "Si les coefficients $a, b, c$ sont complexes, le discriminant $\\Delta = b^2 - 4ac$ peut être un nombre complexe non réel $A + iB$. On cherche alors une racine carrée $\\delta = x + iy$ telle que $\\delta^2 = A + iB$ en résolvant le système en $(x, y) \\in \\mathbb{R}^2$ :",
+            "1) $x^2 - y^2 = A$ (parties réelles) ; 2) $x^2 + y^2 = \\sqrt{A^2 + B^2} = |Z|$ (modules) ; 3) $2xy = B$ (signe du produit $xy$)."
+          ],
+          "formules": [
+            "(x + iy)^2 = A + iB \\iff \\begin{cases} x^2 - y^2 = A \\\\ x^2 + y^2 = \\sqrt{A^2 + B^2} \\\\ 2xy = B \\end{cases}"
+          ],
+          "exemple_resolu": {
+            "titre": "Racines carrées de $3 + 4i$ puis résolution d’une équation dans $\\mathbb{C}$",
+            "enonce": "1) Déterminer les racines carrées de $Z = 3 + 4i$.\n2) En déduire les solutions dans $\\mathbb{C}$ de l’équation $z^2 - iz - (1 + i) = 0$.",
+            "etapes": [
+              "1) On pose $\\delta = x + iy$ ($x, y \\in \\mathbb{R}$). On calcule $|Z| = \\sqrt{3^2 + 4^2} = 5$. Le système devient : $x^2 - y^2 = 3$, $x^2 + y^2 = 5$ et $2xy = 4 > 0$.",
+              "Par addition : $2x^2 = 8 \\implies x = \\pm 2$. Par soustraction : $2y^2 = 2 \\implies y = \\pm 1$. Comme $xy > 0$, $x$ et $y$ sont de même signe : $\\delta = 2 + i$ ou $\\delta = -2 - i$.",
+              "2) Pour $z^2 - iz - (1 + i) = 0$ : $\\Delta = (-i)^2 - 4(1)(-1 - i) = -1 + 4 + 4i = 3 + 4i = (2 + i)^2$.",
+              "Les deux solutions sont donc $z_1 = \\frac{i + (2 + i)}{2} = 1 + i$ et $z_2 = \\frac{i - (2 + i)}{2} = -1$."
+            ],
+            "verification": "$(1 + i)^2 - i(1 + i) - 1 - i = 2i - i + 1 - 1 - i = 0$ et $(-1)^2 - i(-1) - 1 - i = 1 + i - 1 - i = 0$."
+          }
         }
-      ],
-      "formules": [
-        "\\Delta = b^2 - 4ac",
-        "z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}, \\quad z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a} \\quad (\\Delta < 0)"
       ]
     }
   ],
@@ -129,163 +224,172 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calculs algébriques basiques à Dakar",
-      "enonce": "À Dakar, un technicien en télécommunications étudie deux signaux électriques représentés par les nombres complexes $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$. Déterminer la forme algébrique de $z_1 + z_2$, $z_1 \\times z_2$ et du quotient $\\frac{z_1}{z_2}$.",
+      "titre": "Forme algébrique, conjugué et module",
+      "enonce": "Mettre sous forme algébrique puis calculer le module de :\n1) $z_1 = (2 - 3i)(1 + 4i)$\n2) $z_2 = \\frac{5 + i}{2 - 3i}$\n3) $z_3 = \\frac{(1 + i)^4}{(1 - i)^2}$",
       "corrige_etapes": [
-        "1. Calcul de la somme : $z_1 + z_2 = (3 + 4i) + (1 - 2i) = (3 + 1) + i(4 - 2) = 4 + 2i$.",
-        "2. Calcul du produit : $z_1 \\times z_2 = (3 + 4i)(1 - 2i) = 3(1) + 3(-2i) + 4i(1) + 4i(-2i) = 3 - 6i + 4i - 8i^2$. Comme $i^2 = -1$, on obtient $3 - 2i + 8 = 11 - 2i$.",
-        "3. Calcul du quotient : $\\frac{z_1}{z_2} = \\frac{3 + 4i}{1 - 2i}$. On multiplie par le conjugué du dénominateur $\\bar{z}_2 = 1 + 2i$. Le dénominateur vaut $1^2 + (-2)^2 = 1 + 4 = 5$. Le numérateur vaut $(3 + 4i)(1 + 2i) = 3 + 6i + 4i + 8i^2 = 3 + 10i - 8 = -5 + 10i$. Ainsi, $\\frac{z_1}{z_2} = \\frac{-5 + 10i}{5} = -1 + 2i$."
+        "1) $z_1 = 2 + 8i - 3i + 12 = 14 + 5i$. $|z_1| = \\sqrt{14^2 + 5^2} = \\sqrt{221}$ (ou $\\sqrt{13}\\sqrt{17} = \\sqrt{221}$).",
+        "2) $z_2 = \\frac{(5 + i)(2 + 3i)}{4 + 9} = \\frac{7 + 17i}{13} = \\frac{7}{13} + \\frac{17}{13}i$. $|z_2| = \\frac{\\sqrt{26}}{\\sqrt{13}} = \\sqrt{2}$.",
+        "3) $(1 + i)^2 = 2i \\implies (1 + i)^4 = -4$, et $(1 - i)^2 = -2i$. Donc $z_3 = \\frac{-4}{-2i} = \\frac{2}{i} = -2i$, $|z_3| = 2$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Module et ensemble de points à Thiès",
-      "enonce": "Dans le plan complexe muni d'un repère orthonormé, on considère les points $A$ et $B$ d'affixes respectives $z_A = -2 + i$ et $z_B = 3 - 3i$. Calculer la distance $AB$ et déterminer l'ensemble des points $M$ d'affixe $z$ tels que $|z + 2 - i| = 3$.",
+      "titre": "Équations du premier degré en $z$ et $\\bar{z}$",
+      "enonce": "Résoudre dans $\\mathbb{C}$ :\n1) $(2 + i)z + 3 - i = 5 + 2i$\n2) $2z + 3\\bar{z} = 10 - i$",
       "corrige_etapes": [
-        "1. Calcul de la distance $AB$ : $AB = |z_B - z_A| = |(3 - 3i) - (-2 + i)| = |3 - 3i + 2 - i| = |5 - 4i| = \\sqrt{5^2 + (-4)^2} = \\sqrt{25 + 16} = \\sqrt{41}$.",
-        "2. Réécriture de l'équation : $|z + 2 - i| = |z - (-2 + i)| = |z - z_A| = 3$.",
-        "3. Interprétation géométrique : Si $M$ est le point d'affixe $z$, alors l'égalité $|z - z_A| = 3$ se traduit par $AM = 3$. L'ensemble des points $M$ est donc le cercle de centre $A(-2 + i)$ et de rayon $R = 3$."
+        "1) $(2 + i)z = 2 + 3i \\implies z = \\frac{(2 + 3i)(2 - i)}{5} = \\frac{7 + 4i}{5} = \\frac{7}{5} + \\frac{4}{5}i$.",
+        "2) Posons $z = x + iy$ ($x, y \\in \\mathbb{R}$) : $2(x + iy) + 3(x - iy) = 5x - iy = 10 - i$. Par unicité : $5x = 10 \\implies x = 2$ et $-y = -1 \\implies y = 1$, donc $z = 2 + i$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Un repère orthonormé représentant le point A(-2 + i) et un cercle de centre A et de rayon 3."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Recherche d'un nombre complexe particulier",
-      "enonce": "Déterminer tous les nombres complexes $z$ tels que $z + 2|z| - i = 0$.",
+      "type": "Application",
+      "titre": "Équations du second degré à coefficients réels",
+      "enonce": "Résoudre dans $\\mathbb{C}$ :\n1) $z^2 - 4z + 13 = 0$\n2) $2z^2 + 2z + 5 = 0$",
       "corrige_etapes": [
-        "1. On pose $z = x + iy$ avec $x$ et $y$ réels. On a $|z| = \\sqrt{x^2 + y^2}$.",
-        "2. L'équation devient $(x + iy) + 2\\sqrt{x^2 + y^2} - i = 0$, soit $(x + 2\\sqrt{x^2 + y^2}) + i(y - 1) = 0$.",
-        "3. Par identification avec un nombre complexe nul, on obtient le système : $\\begin{cases} x + 2\\sqrt{x^2 + y^2} = 0 \\\\ y - 1 = 0 \\end{cases}$.",
-        "4. La seconde équation donne $y = 1$. En reportant dans la première : $x + 2\\sqrt{x^2 + 1^2} = 0 \\iff x = -2\\sqrt{x^2 + 1}$.",
-        "5. Cette condition implique que $x \\leq 0$. En élevant au carré : $x^2 = 4(x^2 + 1) \\iff x^2 = 4x^2 + 4 \\iff 3x^2 = -4$, ce qui est impossible dans $\\mathbb{R}$.",
-        "6. Conclusion : l'équation n'admet aucune solution dans $\\mathbb{C}$."
+        "1) $\\Delta = 16 - 52 = -36 = (6i)^2$. Solutions : $z_1 = \\frac{4 - 6i}{2} = 2 - 3i$ et $z_2 = 2 + 3i$.",
+        "2) $\\Delta = 4 - 40 = -36 = (6i)^2$. Solutions : $z_1 = \\frac{-2 - 6i}{4} = -\\frac{1}{2} - \\frac{3}{2}i$ et $z_2 = -\\frac{1}{2} + \\frac{3}{2}i$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Résolution d'équations et géométrie à Saint-Louis",
-      "enonce": "1. Résoudre dans $\\mathbb{C}$ l'équation $z^2 - 6z + 13 = 0$.\n2. Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère les points $A, B$ et $C$ d'affixes respectives $z_A = 3 + 2i$, $z_B = 3 - 2i$ et $z_C = -1 + 4i$. Calculer les affixes des vecteurs $\\vec{AB}$ et $\\vec{AC}$, puis déterminer la nature du triangle $ABC$.",
+      "type": "Approfondissement",
+      "titre": "Nature d’un triangle et lieux géométriques",
+      "enonce": "Soient $A(1 + i)$, $B(3 + 2i)$ et $C(2 + 4i)$.\n1) Calculer les longueurs $AB$, $BC$ et $AC$. En déduire la nature du triangle $ABC$.\n2) Déterminer l’affixe du point $D$ tel que $ABCD$ soit un carré.",
       "corrige_etapes": [
-        "1. Résolution de $z^2 - 6z + 13 = 0$ : Le discriminant est $\\Delta = (-6)^2 - 4(1)(13) = 36 - 52 = -16$. Puisque $\\Delta < 0$, les solutions sont $z_1 = \\frac{6 - 4i}{2} = 3 - 2i$ et $z_2 = \\frac{6 + 4i}{2} = 3 + 2i$.",
-        "2. Affixes des vecteurs : L'affixe du vecteur $\\vec{AB}$ est $z_B - z_A = (3 - 2i) - (3 + 2i) = -4i$. L'affixe du vecteur $\\vec{AC}$ est $z_C - z_A = (-1 + 4i) - (3 + 2i) = -4 + 2i$.",
-        "3. Calcul des longueurs : $AB = |-4i| = 4$. $AC = |-4 + 2i| = \\sqrt{(-4)^2 + 2^2} = \\sqrt{16 + 4} = \\sqrt{20} = 2\\sqrt{5}$. Pour le troisième côté, $BC = |z_C - z_B| = |(-1 + 4i) - (3 - 2i)| = |-4 + 6i| = \\sqrt{(-4)^2 + 6^2} = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}$.",
-        "4. Vérification du théorème de Pythagore : $AB^2 + AC^2 = 4^2 + (2\\sqrt{5})^2 = 16 + 20 = 36$. Et $BC^2 = (2\\sqrt{13})^2 = 52$. On constate que $AB^2 + AC^2 \\neq BC^2$, le triangle n'est pas rectangle en $A$. En revanche, remarquons que $z_B = \\bar{z}_A$, donc $A$ et $B$ sont symétriques par rapport à l'axe $(O, \\vec{u})$, ce qui simplifie l'étude géométrique."
+        "1) $z_{\\overrightarrow{AB}} = 2 + i \\implies AB = \\sqrt{5}$. $z_{\\overrightarrow{BC}} = -1 + 2i \\implies BC = \\sqrt{5}$. $z_{\\overrightarrow{AC}} = 1 + 3i \\implies AC = \\sqrt{10}$.",
+        "On a $AB = BC$ et $AB^2 + BC^2 = 5 + 5 = 10 = AC^2$ : $ABC$ est rectangle isocèle en $B$.",
+        "2) $ABCD$ carré $\\iff \\overrightarrow{AD} = \\overrightarrow{BC} \\iff z_D - z_A = z_C - z_B \\iff z_D = (1 + i) + (-1 + 2i) = 3i$."
       ],
       "necessite_schema": true,
-      "description_schema": "Repère orthonormé plaçant les points A(3+2i), B(3-2i) et C(-1+4i) formant un triangle."
+      "description_schema": "Carré ABCD dans le plan complexe avec A(1;1), B(3;2), C(2;4) et D(0;3)."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Polynôme de degré 3 avec racine imaginaire pure (type BAC S2)",
+      "enonce": "Soit $P(z) = z^3 - (4 + i)z^2 + (7 + 4i)z - 7i$.\n1) Vérifier que $z_0 = i$ est racine de $P$.\n2) Déterminer $a, b, c$ tels que $P(z) = (z - i)(az^2 + bz + c)$.\n3) Résoudre dans $\\mathbb{C}$ l’équation $P(z) = 0$.",
+      "corrige_etapes": [
+        "1) $P(i) = -i - (4 + i)(-1) + (7 + 4i)i - 7i = -i + 4 + i + 7i - 4 - 7i = 0$.",
+        "2) Par identification : $a = 1$, $c = 7$ (car $-ic = -7i$) et $b - i = -(4 + i) \\implies b = -4$. Donc $P(z) = (z - i)(z^2 - 4z + 7)$.",
+        "3) Pour $z^2 - 4z + 7 = 0$ : $\\Delta = 16 - 28 = -12 = (2i\\sqrt{3})^2$. Solutions : $z_1 = 2 - i\\sqrt{3}$ et $z_2 = 2 + i\\sqrt{3}$. Donc $S = \\{i ; 2 - i\\sqrt{3} ; 2 + i\\sqrt{3}\\}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ensemble de points associé à $Z = \\frac{z - 2i}{z + 1}$ (type BAC S1/S2)",
+      "enonce": "Pour tout $z \\neq -1$, on pose $Z = \\frac{z - 2i}{z + 1}$. On note $A(2i)$ et $B(-1)$.\n1) Déterminer l’ensemble $(E_1)$ des points $M(z)$ tels que $|Z| = 1$.\n2) En posant $z = x + iy$, déterminer l’ensemble $(E_2)$ des points $M(z)$ tels que $Z$ soit imaginaire pur.",
+      "corrige_etapes": [
+        "1) $|Z| = 1 \\iff |z - 2i| = |z + 1| \\iff AM = BM$ : $(E_1)$ est la médiatrice du segment $[AB]$.",
+        "2) $Z = \\frac{x + i(y - 2)}{(x + 1) + iy} = \\frac{[x(x + 1) + y(y - 2)] + i[(x + 1)(y - 2) - xy]}{(x + 1)^2 + y^2}$.",
+        "$Z \\in i\\mathbb{R} \\iff \\operatorname{Re}(Z) = 0$ et $z \\neq -1 \\iff x^2 + x + y^2 - 2y = 0 \\iff \\left(x + \\frac{1}{2}\\right)^2 + (y - 1)^2 = \\frac{5}{4}$ : c’est le cercle de diamètre $[AB]$ privé du point $B(-1 ; 0)$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le résultat de $i^{2025}$ dans $\\mathbb{C}$ ?",
-      "options": [
-        "1",
-        "-1",
-        "i",
-        "-i"
-      ],
-      "correctIndex": 2,
-      "explanation": "On a $2025 = 4 \\times 506 + 1$. Donc $i^{2025} = (i^4)^{506} \\times i^1 = 1^{506} \\times i = i$."
-    },
-    {
-      "question": "Soit $z = 3 - 4i$. Quel est son module $|z|$ ?",
-      "options": [
-        "7",
-        "5",
-        "25",
-        "\\sqrt{7}"
-      ],
+      "question": "Quelle est la partie imaginaire de $z = 5 - 3i$ ?",
+      "options": ["$-3i$", "$-3$", "$3$", "$5$"],
       "correctIndex": 1,
-      "explanation": "$|z| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+      "explanation": "La partie imaginaire $\\operatorname{Im}(z)$ est toujours un nombre RÉEL (sans le $i$) : ici $-3$."
     },
     {
-      "question": "Quel est le conjugué du nombre complexe $z = -2 + 5i$ ?",
-      "options": [
-        "-2 - 5i",
-        "2 + 5i",
-        "2 - 5i",
-        "-2 + 5i"
-      ],
+      "question": "Que vaut $i^{42}$ ?",
+      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "correctIndex": 1,
+      "explanation": "$42 = 4 \\times 10 + 2$, donc $i^{42} = i^2 = -1$."
+    },
+    {
+      "question": "Quel est le conjugué de $z = -4 + 7i$ ?",
+      "options": ["$4 - 7i$", "$-4 - 7i$", "$4 + 7i$", "$7 - 4i$"],
+      "correctIndex": 1,
+      "explanation": "On change uniquement le signe de la partie imaginaire : $\\bar{z} = -4 - 7i$."
+    },
+    {
+      "question": "Quel est le module de $z = 3 - 4i$ ?",
+      "options": ["$7$", "$5$", "$\\sqrt{7}$", "$25$"],
+      "correctIndex": 1,
+      "explanation": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$."
+    },
+    {
+      "question": "À quelle condition sur $\\bar{z}$ le complexe $z$ est-il imaginaire pur ?",
+      "options": ["$\\bar{z} = z$", "$\\bar{z} = -z$", "$\\bar{z} = 0$", "$z\\bar{z} = 1$"],
+      "correctIndex": 1,
+      "explanation": "$a - ib = -(a + ib) \\iff 2a = 0 \\iff a = 0 \\iff z \\in i\\mathbb{R}$."
+    },
+    {
+      "question": "Que vaut $\\frac{1}{i}$ ?",
+      "options": ["$i$", "$-i$", "$-1$", "$1$"],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{i} = \\frac{-i}{i(-i)} = \\frac{-i}{1} = -i$."
+    },
+    {
+      "question": "Quel est le module de $Z = \\frac{(1 + i)^3}{3 + 4i}$ ?",
+      "options": ["$\\frac{2\\sqrt{2}}{5}$", "$\\frac{2}{5}$", "$\\frac{8}{25}$", "$\\frac{\\sqrt{2}}{5}$"],
       "correctIndex": 0,
-      "explanation": "Le conjugué de $a + ib$ est $a - ib$. Ainsi, le conjugué de $-2 + 5i$ est $-2 - 5i$."
+      "explanation": "$|Z| = \\frac{|1 + i|^3}{|3 + 4i|} = \\frac{(\\sqrt{2})^3}{5} = \\frac{2\\sqrt{2}}{5}$."
     },
     {
-      "question": "Si $z$ est un nombre complexe non nul, que vaut $z\\bar{z}$ ?",
-      "options": [
-        "|z|",
-        "Re(z)",
-        "|z|^2",
-        "i|z|"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour tout nombre complexe $z = a + ib$, on a $z\\bar{z} = a^2 + b^2 = |z|^2$."
-    },
-    {
-      "question": "Combien de solutions dans $\\mathbb{C}$ l'équation $z^2 + 4 = 0$ possède-t-elle ?",
-      "options": [
-        "Aucune",
-        "Une solution réelle double",
-        "Deux solutions réelles distinctes",
-        "Deux solutions complexes conjuguées"
-      ],
-      "correctIndex": 3,
-      "explanation": "L'équation s'écrit $z^2 = -4$, ce qui donne $z = 2i$ ou $z = -2i$. Ce sont deux solutions complexes conjuguées."
-    },
-    {
-      "question": "Soient $A(z_A)$ et $B(z_B)$ deux points du plan complexe. Quelle est la formule de la distance $AB$ ?",
-      "options": [
-        "|z_B + z_A|",
-        "|z_B - z_A|",
-        "\\text{Re}(z_B - z_A)",
-        "\\sqrt{z_B z_A}"
-      ],
+      "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - 3 + 2i| = 4$ ?",
+      "options": ["La médiatrice", "Le cercle de centre $A(3 - 2i)$ et de rayon $4$", "Le cercle de centre $A(-3 + 2i)$ et de rayon $4$", "Une droite"],
       "correctIndex": 1,
-      "explanation": "La distance entre deux points $A$ et $B$ d'affixes respectives $z_A$ et $z_B$ est par définition égale à $|z_B - z_A|$."
+      "explanation": "$|z - (3 - 2i)| = 4 \\iff AM = 4$ : cercle de centre $A(3 ; -2)$ et de rayon $4$."
+    },
+    {
+      "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - i| = |z + 2|$ ?",
+      "options": ["Un cercle", "La médiatrice de $[AB]$ avec $A(i)$ et $B(-2)$", "La droite $(AB)$", "Un seul point"],
+      "correctIndex": 1,
+      "explanation": "$|z - i| = |z - (-2)| \\iff AM = BM$ : c’est la médiatrice du segment $[AB]$."
+    },
+    {
+      "question": "Quelles sont les solutions dans $\\mathbb{C}$ de $z^2 + 2z + 5 = 0$ ?",
+      "options": ["$-1 \\pm 2i$", "$1 \\pm 2i$", "$-2 \\pm 4i$", "Aucune solution"],
+      "correctIndex": 0,
+      "explanation": "$\\Delta = 4 - 20 = -16 = (4i)^2$, donc $z = \\frac{-2 \\pm 4i}{2} = -1 \\pm 2i$."
+    },
+    {
+      "question": "Si $z_1$ est racine d’un polynôme à coefficients RÉELS, alors son conjugué $\\overline{z_1}$ est :",
+      "options": ["Toujours nul", "Également racine du polynôme", "L’opposé de la racine", "Jamais racine"],
+      "correctIndex": 1,
+      "explanation": "Comme les coefficients sont réels, $P(\\bar{z}) = \\overline{P(z)} = \\bar{0} = 0$."
+    },
+    {
+      "question": "Que vaut $(1 + i)^2$ ?",
+      "options": ["$2$", "$2i$", "$0$", "$1 - i$"],
+      "correctIndex": 1,
+      "explanation": "$(1 + i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i$."
     }
   ],
   "fiche_memo": [
-    "Forme algébrique : $z = a + ib$ avec $a \\in \\mathbb{R}$ et $b \\in \\mathbb{R}$, et $i^2 = -1$.",
-    "Partie réelle $\\text{Re}(z) = a$ et partie imaginaire $\\text{Im}(z) = b$.",
-    "Conjugué : $\\bar{z} = a - ib$. Propriété clé : $z\\bar{z} = |z|^2 = a^2 + b^2$.",
-    "Module : $|z| = \\sqrt{a^2 + b^2}$. Représente la distance $OM$ dans le plan complexe.",
-    "Distance entre deux points $A(z_A)$ et $B(z_B)$ : $AB = |z_B - z_A|$.",
-    "Équation $az^2 + bz + c = 0$ ($\\Delta < 0$) : solutions complexes conjuguées $z_1, z_2 = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
+    "$z = a + ib$ ($a, b \\in \\mathbb{R}$), $i^2 = -1$ ; $z \\in \\mathbb{R} \\iff \\bar{z} = z$ ; $z \\in i\\mathbb{R} \\iff \\bar{z} = -z$.",
+    "Quotient : multiplier numérateur et dénominateur par $\\bar{z}'$ ($z'\\bar{z}' = |z'|^2$).",
+    "Module : $|z| = \\sqrt{a^2 + b^2} = \\sqrt{z\\bar{z}}$, $|zz'| = |z||z'|$, $|z^n| = |z|^n$, $|z + z'| \\le |z| + |z'|$.",
+    "Géométrie : $z_{\\overrightarrow{AB}} = z_B - z_A$, $AB = |z_B - z_A|$, milieu $z_I = \\frac{z_A + z_B}{2}$.",
+    "Lieux : $|z - z_A| = R$ (cercle) ; $|z - z_A| = |z - z_B|$ (médiatrice de $[AB]$).",
+    "2nd degré ($\\Delta < 0$) : $z_{1,2} = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$. Racines carrées de $A + iB$ : $x^2 - y^2 = A$, $x^2 + y^2 = |Z|$, $2xy = B$."
   ],
   "lexique": [
-    {
-      "terme": "Nombre complexe",
-      "definition": "Nombre s'écrivant sous la forme $a + ib$ où $a$ et $b$ sont des réels et $i^2 = -1$."
-    },
-    {
-      "terme": "Unité imaginaire",
-      "definition": "Nombre complexe $i$ dont le carré est égal à $-1$."
-    },
-    {
-      "terme": "Forme algébrique",
-      "definition": "Écriture d'un nombre complexe sous la forme $a + ib$ avec $a$ et $b$ réels."
-    },
-    {
-      "terme": "Conjugué",
-      "definition": "Nombre complexe associé à $z = a + ib$ défini par $\\bar{z} = a - ib$."
-    },
-    {
-      "terme": "Module",
-      "definition": "Nombre réel positif $|z| = \\sqrt{a^2 + b^2}$ représentant la norme du vecteur image ou la distance à l'origine."
-    },
-    {
-      "terme": "Affixe",
-      "definition": "Nombre complexe associé à un point ou à un vecteur dans le plan muni d'un repère."
-    }
+    { "terme": "Forme algébrique", "definition": "Écriture unique $z = a + ib$ avec $a = \\operatorname{Re}(z) \\in \\mathbb{R}$ et $b = \\operatorname{Im}(z) \\in \\mathbb{R}$." },
+    { "terme": "Conjugué $\\bar{z}$", "definition": "Complexe $a - ib$ symétrique de $z$ par rapport à l’axe réel." },
+    { "terme": "Module $|z|$", "definition": "Distance $OM = \\sqrt{a^2 + b^2}$ du point image $M(z)$ à l’origine $O$." },
+    { "terme": "Affixe d’un point", "definition": "Nombre complexe $z_M = x_M + i y_M$ associé au point $M(x_M ; y_M)$ du plan complexe." },
+    { "terme": "Imaginaire pur", "definition": "Nombre complexe de partie réelle nulle ($z = ib$, $b \\in \\mathbb{R}$), situé sur l’axe $(Oy)$." },
+    { "terme": "Racine carrée complexe", "definition": "Tout complexe $\\delta$ vérifiant $\\delta^2 = Z$ (un complexe non nul en possède toujours deux opposées)." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des nombres complexes sous leur forme algébrique, des opérations fondamentales, du conjugué, du module et de la résolution des équations du second degré dans $\\mathbb{C}$."
+  "flashcards": [
+    { "tag": "Piège classique", "front": "Quelle est la partie imaginaire de $z = 2 - 7i$ ?", "back": "$-7$ (jamais $-7i$ : $\\operatorname{Im}(z)$ est toujours un réel)." },
+    { "tag": "Quotient", "front": "Comment mettre $\\frac{z}{a + ib}$ sous forme algébrique ?", "back": "En multipliant numérateur et dénominateur par $a - ib$, ce qui donne $a^2 + b^2$ au dénominateur." },
+    { "tag": "Module", "front": "Que vaut $|z|^2$ en fonction de $z$ et $\\bar{z}$ ?", "back": "$|z|^2 = z \\cdot \\bar{z}$." },
+    { "tag": "Lieu géométrique", "front": "Quel est l’ensemble des points $M(z)$ tels que $|z - z_A| = |z - z_B|$ ?", "back": "La médiatrice du segment $[AB]$ (car $AM = BM$)." },
+    { "tag": "Second degré", "front": "Si $az^2 + bz + c = 0$ ($a,b,c \\in \\mathbb{R}$) a $\\Delta < 0$, quelles sont ses racines ?", "back": "$z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$ (deux complexes conjugués)." },
+    { "tag": "Racines carrées", "front": "Quel système résout $(x + iy)^2 = A + iB$ ?", "back": "$x^2 - y^2 = A$, $x^2 + y^2 = \\sqrt{A^2 + B^2}$ et $2xy = B$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

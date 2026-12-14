@@ -1,132 +1,248 @@
 {
   "id": "tle-maths-02-derivabilite-taf",
   "niveau": "terminale",
-  "serie": "L, S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 1 : Analyse",
   "numero_chapitre": 2,
   "titre_chapitre": "Dérivabilité, inégalité des accroissements finis et études",
-  "duree_heures": 8,
+  "resume_court": "Dérivabilité en un point (à gauche, à droite, demi-tangentes), dérivation des fonctions composées et réciproques, dérivées successives, concavité et points d’inflexion, théorème et inégalité des accroissements finis (TAF / IAF).",
+  "duree_heures": 10,
   "objectifs_pedagogiques": [
-    "Utiliser la derivee seconde f'' pour determiner la concavite et les points d'inflexion",
-    "Enoncer et appliquer l'inegalite des accroissements finis (IAF) pour encadrer f(b) - f(a)",
-    "Maitriser les derivees des fonctions composees et reciproques"
+    "Étudier la dérivabilité d’une fonction en un point $x_0$ (y compris à gauche et à droite) et interpréter géométriquement le résultat (tangente, demi-tangentes, point anguleux, tangente verticale).",
+    "Calculer la dérivée d’une fonction composée $g \\circ u$, d’une puissance $u^n$, de $\\sqrt{u}$ et de la bijection réciproque $f^{-1}$.",
+    "Utiliser la dérivée seconde $f''$ pour étudier la concavité d’une courbe et déterminer ses points d’inflexion.",
+    "Énoncer et appliquer le théorème des accroissements finis (TAF) et l’inégalité des accroissements finis (IAF) pour démontrer des inégalités ou étudier la convergence d’une suite $u_{n+1} = f(u_n)$."
   ],
   "prerequis": [
-    "Notion de derivee premiere et interpretation geometrique",
-    "Theoreme des accroissements finis (TAF)",
-    "Continuite sur un intervalle et theoreme des valeurs intermediaires"
+    "Tableau des dérivées usuelles et règles de dérivation (somme, produit, quotient) de Première.",
+    "Calcul de limites (levée des formes indéterminées $\\frac{0}{0}$ et taux d’accroissement).",
+    "Continuité et théorème de la bijection réciproque (Chapitre 1)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $f(x) = (2x - 1)^3$, que vaut $f'(x)$ ?",
+      "options": ["$3(2x - 1)^2$", "$6(2x - 1)^2$", "$2(2x - 1)^2$", "$6(2x - 1)^3$"],
+      "correctIndex": 1,
+      "explanation": "Par la formule $(u^n)' = n u' u^{n-1}$ avec $u(x) = 2x - 1$ et $u'(x) = 2$ : $f'(x) = 3 \\times 2 (2x - 1)^2 = 6(2x - 1)^2$."
+    },
+    {
+      "question": "Quelle est l’équation de la tangente à $(\\mathcal{C}_f)$ au point d’abscisse $x_0$ ?",
+      "options": ["$y = f(x_0)(x - x_0) + f'(x_0)$", "$y = f'(x_0)(x - x_0) + f(x_0)$", "$y = f'(x_0)x + f(x_0)$", "$y = f'(x)(x - x_0)$"],
+      "correctIndex": 1,
+      "explanation": "La tangente en $x_0$ passe par $(x_0 ; f(x_0))$ avec pour coefficient directeur $f'(x_0)$ : $y = f'(x_0)(x - x_0) + f(x_0)$."
+    },
+    {
+      "question": "La fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable en $0$ ?",
+      "options": ["Oui, $f'(0) = 0$", "Oui, $f'(0) = 1$", "Non, car $\\lim_{x \\to 0^+} \\frac{\\sqrt{x}}{x} = +\\infty$", "Non, car elle n’est pas continue en $0$"],
+      "correctIndex": 2,
+      "explanation": "$\\frac{\\sqrt{x} - 0}{x - 0} = \\frac{1}{\\sqrt{x}} \\xrightarrow[x \\to 0^+]{} +\\infty$ : la courbe admet une demi-tangente verticale en $0$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Derivation des fonctions composees et reciproques",
-      "explication_complete": [
-        "L'etude des fonctions mathematiques necessite souvent d'analyser des combinaisons complexes de fonctions usuelles. La maitrise de la derivation des fonctions composees et des fonctions reciproques est un outil fondamental pour l'analyse mathematique en classe de terminale.",
-        "Soit $u$ une fonction definie et derivable sur un intervalle $I$ a valeurs dans un intervalle $J$, et soit $f$ une fonction definie et derivable sur $J$. La fonction composee $f \\circ u$ definie par $(f \\circ u)(x) = f(u(x))$ est derivable sur $I$. Sa derivee s'exprime a l'aide du produit de la derivee de $f$ evaluee en $u(x)$ et de la derivee de $u$ en $x$.",
-        "Concernant les fonctions reciproques, si une fonction $f$ est continue et strictement monotone sur un intervalle $I$, elle realise une bijection de $I$ vers $J = f(I)$. Sa fonction reciproque $f^{-1}$ est alors continue sur $J$, et elle est derivable en tout point $y_0 = f(x_0)$ ou la derivee de $f$ en $x_0$ est non nulle. La pente de la tangente a la courbe de la fonction reciproque est l'inverse de la pente de la tangente a la courbe de la fonction directe au point symetrique par rapport a la premiere bissectrice."
+      "titre": "1. Dérivabilité en un point et interprétation géométrique",
+      "introduction": [
+        "Avant de calculer une dérivée par les formules, il faut savoir étudier la dérivabilité en un point particulier (borne de domaine, point de raccordement d’une fonction définie par morceaux ou d’une valeur absolue) à l’aide du taux d’accroissement."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Derivation d'une fonction composee",
-          "contenu": "Si $u$ est derivable sur $I$ et $f$ derivable sur $u(I)$, alors la fonction $f \\circ u$ est derivable sur $I$ et on a pour tout $x \\in I$ : $(f \\circ u)'(x) = u'(x) \\times f'(u(x))$.",
-          "conclusion": "Dans le cas particulier ou $f(x) = (u(x))^n$ avec $n \\in \\mathbb{Z}^*$, on obtient : $((u)^n)' = n \\cdot u' \\cdot u^{n-1}$."
+          "numero": "1.1",
+          "titre": "Nombre dérivé, dérivabilité à gauche et à droite",
+          "contenu": [
+            "Soit $f$ définie sur un intervalle $I$ contenant $x_0$. On dit que $f$ est dérivable en $x_0$ si le taux d’accroissement $\\tau(x) = \\frac{f(x) - f(x_0)}{x - x_0}$ admet une limite FINIE $\\ell \\in \\mathbb{R}$ lorsque $x \\to x_0$. Cette limite est le nombre dérivé $f'(x_0)$.",
+            "Lorsque $f$ change d’expression en $x_0$, on calcule séparément la limite à gauche $f'_g(x_0)$ et la limite à droite $f'_d(x_0)$. La fonction $f$ est dérivable en $x_0$ si et seulement si $f'_g(x_0)$ et $f'_d(x_0)$ existent, sont finis et sont ÉGAUX."
+          ],
+          "formules": [
+            "f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0} = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}",
+            "f \\text{ dérivable en } x_0 \\iff f'_g(x_0) = f'_d(x_0) \\in \\mathbb{R}"
+          ],
+          "tableau": {
+            "headers": ["Limite du taux d’accroissement en $x_0$", "Dérivabilité en $x_0$", "Interprétation graphique sur $(\\mathcal{C}_f)$"],
+            "rows": [
+              ["Limite finie unique $\\ell$", "Dérivable ($f'(x_0) = \\ell$)", "Tangente d’équation $y = \\ell(x - x_0) + f(x_0)$"],
+              ["$f'_g(x_0) \\neq f'_d(x_0)$ (tous deux finis)", "Non dérivable en $x_0$", "Point anguleux : deux demi-tangentes de pentes distinctes"],
+              ["Limite infinie ($+\\infty$ ou $-\\infty$)", "Non dérivable en $x_0$", "Tangente (ou demi-tangente) verticale $x = x_0$"]
+            ]
+          },
+          "attention": "Ne jamais appliquer directement les formules de dérivation en un point où un radical $\\sqrt{u(x)}$ ou une valeur absolue $|u(x)|$ s’annule : il faut impérativement revenir à la limite du taux d’accroissement !"
         },
         {
-          "type": "REGLE",
-          "titre": "Derivation d'une fonction reciproque",
-          "contenu": "Soit $f$ une fonction bijective, strictement monotone et derivable sur un intervalle $I$. Si pour un reel $x_0 \\in I$, on a $f'(x_0) \\neq 0$, alors la fonction reciproque $f^{-1}$ est derivable en $y_0 = f(x_0)$ et : $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{f'(f^{-1}(y_0))}$.",
-          "conclusion": "Les courbes representatives de $f$ et $f^{-1}$ dans un repere orthonorme sont symetriques par rapport a la droite d'equation $y = x$."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de derivees de fonctions composees",
-          "contenu": "Calculons la derivee de la fonction $f$ definie sur $\\mathbb{R}$ par $f(x) = \\sin(3x^2 + 5x - 2)$.",
-          "enonce": "Posons $u(x) = 3x^2 + 5x - 2$. La fonction $u$ est derivable sur $\\mathbb{R}$ et $u'(x) = 6x + 5$. La fonction $g(x) = \\sin(x)$ est derivable sur $\\mathbb{R}$ avec $g'(x) = \\cos(x)$. Ainsi, $f = g \\circ u$. En appliquant la regle de derivation des fonctions composees : $f'(x) = u'(x) \\times g'(u(x)) = (6x + 5)\\cos(3x^2 + 5x - 2)$. Cherchons egalement la derivee de $h(x) = \\ln(2x + 1)$ sur $\\]-1/2, +\\infty[$. Avec $u(x) = 2x+1$, $u'(x) = 2$, on a $h'(x) = \\frac{2}{2x+1}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Domaine de derivabilite vs Domaine de definition",
-          "contenu": "Le calcul formel d'une derivee ne suffit pas. Il faut imperativement determiner le sous-ensemble ou la fonction est reellement derivable. Par exemple, la fonction $x \\mapsto \\sqrt{x}$ est definie sur $[0, +\\infty[$ mais n'est pas derivable en $0$ car son taux d'accroissement tend vers $+\\infty$ en $0$.",
-          "conclusion": "Toujours preciser l'ensemble de derivabilite avant de calculer l'expression de la fonction derivee."
+          "numero": "1.2",
+          "titre": "Exemples types : point anguleux et demi-tangente verticale",
+          "contenu": [
+            "Au Baccalauréat sénégalais, les fonctions comportant $\\sqrt{x^2 - 1}$, $|x - 2|$ ou une définition par morceaux comportent presque toujours une question sur la dérivabilité au point de raccordement et le tracé des demi-tangentes."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple 1 (Demi-tangente verticale) : $f(x) = x\\sqrt{x}$ vs $g(x) = \\sqrt{x - 1}$",
+              "enonce": "Étudier la dérivabilité en $1^+$ de $g(x) = \\sqrt{x - 1}$.",
+              "etapes": [
+                "$g(1) = 0$. Pour $x > 1$, $\\frac{g(x) - g(1)}{x - 1} = \\frac{\\sqrt{x - 1}}{x - 1} = \\frac{1}{\\sqrt{x - 1}}$.",
+                "Lorsque $x \\to 1^+$, $\\sqrt{x - 1} \\to 0^+$, donc $\\lim_{x \\to 1^+} \\frac{g(x) - g(1)}{x - 1} = +\\infty$."
+              ],
+              "conclusion": "$g$ n’est pas dérivable à droite en $1$ ; $(\\mathcal{C}_g)$ admet au point $A(1 ; 0)$ une demi-tangente verticale dirigée vers le haut."
+            },
+            {
+              "titre": "Exemple 2 (Point anguleux) : $f(x) = |x^2 - 1|$ en $x_0 = 1$",
+              "enonce": "Étudier la dérivabilité de $f(x) = |x^2 - 1|$ en $x_0 = 1$.",
+              "etapes": [
+                "$f(1) = 0$. Pour $x > 1$, $x^2 - 1 > 0$, donc $\\frac{f(x) - f(1)}{x - 1} = \\frac{(x - 1)(x + 1)}{x - 1} = x + 1 \\xrightarrow[1^+]{} 2 = f'_d(1)$.",
+                "Pour $0 < x < 1$, $x^2 - 1 < 0$, donc $f(x) = -(x^2 - 1)$ et $\\frac{f(x) - f(1)}{x - 1} = -(x + 1) \\xrightarrow[1^-]{} -2 = f'_g(1)$."
+              ],
+              "conclusion": "Comme $f'_g(1) = -2 \\neq 2 = f'_d(1)$, $f$ n’est pas dérivable en $1$ : le point $B(1 ; 0)$ est un point anguleux."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "(f \\circ u)'(x) = u'(x) \\cdot f'(u(x))",
-        "(f^{-1})'(y_0) = \\frac{1}{f'(f^{-1}(y_0))}",
-        "(\\ln(u))' = \\frac{u'}{u}",
-        "(e^{u})' = u' \\cdot e^{u}"
       ]
     },
     {
-      "titre": "2. Concavite, convexite et points d'inflexion",
-      "explication_complete": [
-        "L'etude des variations d'une fonction via sa derivee premiere $f'$ renseigne sur le sens de variation. Pour aller plus loin dans la description geometrique de la courbe representative $\\mathcal{C}_f$, l'utilisation de la derivee seconde $f''$ est indispensable.",
-        "Une fonction $f$ est dite convexe sur un intervalle $I$ si sa courbe representative se situe au-dessus de chacune de ses tangentes sur cet intervalle. Geometriquement, la pente de la tangente augmente lorsque $x$ augmente, ce qui se traduit par une derivee premiere croissante, soit une derivee seconde positive ou nulle ($f'' \\ge 0$).",
-        "Inversement, une fonction est dite concave si sa courbe est situee en dessous de ses tangentes, ce qui correspond a une derivee seconde negative ou nulle ($f'' \\le 0$). Un point d'inflexion est un point ou la courbe traverse sa tangente, marquant un changement de concavite (passage de convexe a concave ou vice-versa). En ce point, la derivee seconde s'annule en changeant de signe."
+      "titre": "2. Dérivation des fonctions composées, réciproques et dérivées successives",
+      "introduction": [
+        "En Terminale, les fonctions étudiées sont rarement simples : elles combinent racines carrées, puissances, trigonométrie, logarithmes et exponentielles. La règle de dérivation en chaîne (composée) est l’outil central."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Caracterisation par la derivee seconde",
-          "contenu": "Soit $f$ une fonction deux fois derivable sur un intervalle $I$. 1. Si pour tout $x \\in I$, $f''(x) \\ge 0$, alors $f$ est convexe sur $I$. 2. Si pour tout $x \\in I$, $f''(x) \\le 0$, alors $f$ est concave sur $I$.",
-          "conclusion": "Si $f''(x)$ s'annule en changeant de signe en un point $x_0$, alors le point de la courbe d'abscisse $x_0$ est un point d'inflexion."
+          "numero": "2.1",
+          "titre": "Dérivée d’une fonction composée $(g \\circ u)'$",
+          "contenu": [
+            "Si $u$ est dérivable sur $I$ à valeurs dans $J$, et $g$ est dérivable sur $J$, alors la fonction composée $f = g \\circ u$ est dérivable sur $I$ et sa dérivée vaut $f'(x) = u'(x) \\cdot g'(u(x))$.",
+            "Toutes les formules usuelles de Terminale découlent directement de cette règle fondamentale : il est crucial de ne jamais oublier le facteur $u'(x)$ en tête !"
+          ],
+          "formules": [
+            "(g \\circ u)' = u' \\cdot (g' \\circ u)",
+            "(u^n)' = n\\,u'\\,u^{n-1} \\quad (n \\in \\mathbb{Z}^*), \\qquad (\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}} \\quad (u > 0)",
+            "(\\cos u)' = -u'\\sin u, \\qquad (\\sin u)' = u'\\cos u, \\qquad (\\tan u)' = \\frac{u'}{\\cos^2 u} = u'(1 + \\tan^2 u)"
+          ],
+          "demonstration": {
+            "titre": "Démonstration de $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ pour $u > 0$",
+            "etapes": [
+              "On pose $g(X) = \\sqrt{X}$ (dérivable sur $]0 ; +\\infty[$ avec $g'(X) = \\frac{1}{2\\sqrt{X}}$).",
+              "Par le théorème de dérivation d’une composée, $(g \\circ u)'(x) = u'(x) \\cdot g'(u(x)) = u'(x) \\cdot \\frac{1}{2\\sqrt{u(x)}} = \\frac{u'(x)}{2\\sqrt{u(x)}}$."
+            ],
+            "conclusion": "Sur tout intervalle où $u$ est dérivable et strictement positive, $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$."
+          },
+          "attention": "Erreur très fréquente : oublier le facteur $u'(x)$ (par exemple écrire $(\\cos(3x))' = -\\sin(3x)$ au lieu de $-3\\sin(3x)$)."
         },
         {
-          "type": "METHODE",
-          "titre": "Recherche des points d'inflexion",
-          "contenu": "Pour determiner la concavite et eventuellement les points d'inflexion d'une fonction $f$ : 1. Calculer la derivee premiere $f'(x)$. 2. Calculer la derivee seconde $f''(x)$. 3. Etudier le signe de $f''(x)$ sur le domaine de definition. 4. Conclure sur les intervalles de convexite et de concavite, et identifier les points ou $f''(x)$ s'annule en changeant de signe.",
-          "conclusion": "Rediger un tableau de signes pour $f''(x)$ et un tableau de variations complet incluant la ligne de concavite."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Etude de la concavite d'un polynome",
-          "contenu": "Soit $f$ la fonction definie sur $\\mathbb{R}$ par $f(x) = x^3 - 3x^2 + 2x - 1$. Determinons sa concavite et ses points d'inflexion.",
-          "enonce": "La fonction $f$ est deux fois derivable sur $\\mathbb{R}$. On a $f'(x) = 3x^2 - 6x + 2$. Puis $f''(x) = 6x - 6 = 6(x - 1)$. Etudions le signe de $f''(x)$ : si $x < 1$, $f''(x) < 0$ donc $f$ est concave sur $\\]-\\infty, 1]$. Si $x > 1$, $f''(x) > 0$ donc $f$ est convexe sur $[1, +\\infty[$. Pour $x = 1$, $f''(1) = 0$ et $f''(x)$ change de signe en $1$. Le point $A(1, f(1))$ soit $A(1, -1)$ est donc un point d'inflexion pour la courbe de $f$."
+          "numero": "2.2",
+          "titre": "Dérivées successives, concavité et points d’inflexion",
+          "contenu": [
+            "Lorsque $f'$ est elle-même dérivable sur $I$, sa dérivée est notée $f''$ (ou $f^{(2)}$) : c’est la dérivée seconde de $f$. Plus généralement, la dérivée $n$-ième est définie par récurrence par $f^{(n)} = (f^{(n-1)})'$.",
+            "Le signe de $f''$ renseigne sur la concavité de la courbe $(\\mathcal{C}_f)$ : si $f'' \\ge 0$ sur $I$, $f$ est convexe (courbe au-dessus de ses tangentes) ; si $f'' \\le 0$ sur $I$, $f$ est concave (courbe en dessous de ses tangentes). Si $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE, alors le point $I(x_0 ; f(x_0))$ est un point d’inflexion : la courbe traverse sa tangente en $I$."
+          ],
+          "formules": [
+            "f''(x) \\ge 0 \\implies f \\text{ convexe (courbe au-dessus des tangentes)}",
+            "f''(x_0) = 0 \\text{ et } f'' \\text{ change de signe en } x_0 \\implies I(x_0 ; f(x_0)) \\text{ est un point d’inflexion}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Exemple : Point d’inflexion de $f(x) = x^3 - 3x^2 + 4x + 1$",
+              "enonce": "Déterminer la concavité et l’éventuel point d’inflexion de $(\\mathcal{C}_f)$.",
+              "etapes": [
+                "$f'(x) = 3x^2 - 6x + 4$, puis $f''(x) = 6x - 6 = 6(x - 1)$.",
+                "$f''(x) < 0$ sur $]-\\infty ; 1[$ (concave) et $f''(x) > 0$ sur $]1 ; +\\infty[$ (convexe).",
+                "$f''$ s’annule en changeant de signe en $x = 1$, et $f(1) = 1 - 3 + 4 + 1 = 3$."
+              ],
+              "conclusion": "Le point $I(1 ; 3)$ est l’unique point d’inflexion de $(\\mathcal{C}_f)$."
+            }
+          ],
+          "attention": "Attention : $f''(x_0) = 0$ ne suffit PAS pour conclure à un point d’inflexion ! Pour $f(x) = x^4$, $f''(x) = 12x^2$ s’annule en $0$ sans changer de signe : il n’y a PAS de point d’inflexion en $0$."
         }
-      ],
-      "formules": [
-        "f''(x) = \\left(f'(x)\\right)'",
-        "\\text{Convexite : } f''(x) \\ge 0",
-        "\\text{Concavite : } f''(x) \\le 0"
       ]
     },
     {
-      "titre": "3. Theoreme des accroissements finis et inegalite des accroissements finis",
-      "explication_complete": [
-        "Les outils du calcul differential trouvent l'une de leurs applications les plus puissantes dans l'encadrement des variations globales d'une fonction a partir de l'estimation locale de sa derivee. Le Theoreme des Accroissements Finis (TAF) et son corollaire l'Inegalite des Accroissements Finis (IAF) constituent des piliers de l'analyse mathematique.",
-        "Le TAF enonce que si une fonction $f$ est continue sur un intervalle ferme $[a, b]$ et derivable sur l'intervalle ouvert $]$, alors il existe au moins un reel $c$ dans $]a, b[$ tel que la pente de la secante joignant les points $(a, f(a))$ et $(b, f(b))$ soit egale a la pente de la tangente en $c$, c'est-à-dire $f'(c) = \\frac{f(b) - f(a)}{b - a}$.",
-        "En pratique, si la derivee d'une fonction est bornee sur un intervalle par deux constantes $m$ et $M$ telles que $m \\le f'(x) \\le M$, l'inegalite des accroissements finis permet d'encadrer directement la difference $f(b) - f(a)$ pour tous points $a$ et $b$ de cet intervalle. Cet encadrement est extremement utile pour demontrer des INEGALITES, etudier la convergence de suites numeriques ou verifier des proprietes de Lipschitz."
+      "titre": "3. Théorème et Inégalité des Accroissements Finis (TAF & IAF)",
+      "introduction": [
+        "L’inégalité des accroissements finis (IAF) relie l’écart $|f(b) - f(a)|$ entre deux valeurs de la fonction à la borne de sa dérivée $|f'(x)|$. C’est un outil puissant au BAC S1/S2 pour encadrer des fonctions et démontrer la convergence rapide des suites récurrentes $u_{n+1} = f(u_n)$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Theoreme des Accroissements Finis (TAF)",
-          "contenu": "Soit $f$ une fonction continue sur $[a, b]$ et derivable sur $]]a, b[[$. Il existe alors au moins un reel $c \\in ]a, b[$ tel que : $f(b) - f(a) = f'(c)(b - a)$.",
-          "conclusion": "Ce theoreme generalise le role de Rolle et possede une interpretation cinematique evidente : la vitesse instantanee egale a un moment donne la vitesse moyenne sur le trajet."
+          "numero": "3.1",
+          "titre": "Théorème de Rolle et Théorème des Accroissements Finis (TAF)",
+          "contenu": [
+            "Théorème de Rolle : si $f$ est continue sur $[a ; b]$, dérivable sur $]a ; b[$ et vérifie $f(a) = f(b)$, alors il existe au moins un réel $c \\in ]a ; b[$ tel que $f'(c) = 0$ (tangente horizontale).",
+            "Théorème des Accroissements Finis (TAF) : si $f$ est continue sur $[a ; b]$ et dérivable sur $]a ; b[$, alors il existe au moins un réel $c \\in ]a ; b[$ tel que $f(b) - f(a) = f'(c)(b - a)$. Géométriquement, il existe au moins un point de la courbe où la tangente est parallèle à la corde $(AB)$."
+          ],
+          "formules": [
+            "\\exists\\, c \\in ]a ; b[, \\qquad f(b) - f(a) = f'(c)(b - a)"
+          ],
+          "demonstration": {
+            "titre": "Déduction de l’Inégalité des Accroissements Finis (IAF) à partir du TAF",
+            "etapes": [
+              "Supposons que pour tout $x \\in [a ; b]$, $m \\le f'(x) \\le M$ (ou $|f'(x)| \\le k$).",
+              "D’après le TAF, il existe $c \\in ]a ; b[$ tel que $f(b) - f(a) = f'(c)(b - a)$.",
+              "Comme $b - a > 0$, on multiplie l’encadrement $m \\le f'(c) \\le M$ par $(b - a)$ : $m(b - a) \\le f(b) - f(a) \\le M(b - a)$.",
+              "Dans le cas $|f'(c)| \\le k$, on obtient en valeur absolue $|f(b) - f(a)| \\le k|b - a|$ (vrai même si $a > b$)."
+            ],
+            "conclusion": "Si $|f'(x)| \\le k$ sur un intervalle $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$."
+          }
         },
         {
-          "type": "REGLE",
-          "titre": "Inegalite des Accroissements Finis (IAF)",
-          "contenu": "Soit $f$ une fonction continue sur $[a, b]$ et derivable sur $]]a, b[[$. S'il existe deux reels $m$ et $M$ tels que pour tout $x \\in ]a, b[$, $m \\le f'(x) \\le M$, alors : $m(b - a) \\le f(b) - f(a) \\le M(b - a)$ (en supposant $a < b$).",
-          "conclusion": "Cas particulier fondamental : s'il existe une constante $k \\ge 0$ telle que $|f'(x)| \\le k$ pour tout $x$ de l'intervalle, alors pour tous $x, y$ de cet intervalle : $|f(x) - f(y)| \\le k|x - y|__."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application de l'IAF pour demontrer une inegalite",
-          "contenu": "Montrons que pour tous reels $x$ et $y$ positifs, on a : $|\\sin(x) - \\sin(y)| \\le |x - y|$.",
-          "enonce": "Soit la fonction $f(t) = \\sin(t)$. Elle est continue sur $\\mathbb{R}$ et derivable sur $\\mathbb{R}$, avec $f'(t) = \\cos(t)$. Pour tout reel $t$, on a l'encadrement fondamental : $-1 \\le \\cos(t) \\le 1$, ce qui implique que $|\\cos(t)| \\le 1$. En appliquant l'inegalite des accroissements finis a la fonction $f$ sur l'intervalle d'extremites $x$ et $y$ (supposons par exemple $x \\le y$), il existe $c \\in ]x, y[$ tel que $\\sin(y) - \\sin(x) = \\cos(c)(y - x)$. En prenant la valeur absolue : $|\\sin(y) - \n\\sin(x)| = |\\cos(c)| |y - x| \\le 1 \\times |y - x| = |y - x|$. L'inegalite est ainsi demontree."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Encadrement d'une fonction avec l'IAF",
-          "contenu": "Pour encadrer $f(b)$ connaissant $f(a)$ : 1. Verifier les hypotheses de continuite et de derivabilite. 2. Majorer et minorer la derivee $f'(x)$ sur l'intervalle $[a, b]$. 3. Appliquer l'IAF pour obtenir $m(b-a) \\le f(b) - f(a) \\le M(b-a)$. 4. Ajouter $f(a)$ a tous les membres de l'inegalite pour obtenir l'encadrement recherche.",
-          "conclusion": "Une methode rigoureuse tres prisee dans les epreuves du baccalaureat pour l'etude de suites implicites."
+          "numero": "3.2",
+          "titre": "Application de l’IAF aux inégalités et aux suites $u_{n+1} = f(u_n)$",
+          "contenu": [
+            "L’IAF permet d’abord d’établir des inégalités classiques (comme $|\\sin x - \\sin y| \\le |x - y|$ car $|\\cos t| \\le 1$).",
+            "Surtout, si $\\alpha$ est un point fixe de $f$ ($f(\\alpha) = \\alpha$) et si $|f'(x)| \\le k < 1$ sur un intervalle stable $I$ contenant $\\alpha$ et tous les termes $u_n$, alors $|u_{n+1} - \\alpha| = |f(u_n) - f(\\alpha)| \\le k|u_n - \\alpha|$. Par récurrence immédiate, $|u_n - \\alpha| \\le k^n |u_0 - \\alpha| \\xrightarrow[n \\to +\\infty]{} 0$, ce qui prouve que $(u_n)$ converge vers $\\alpha$ !"
+          ],
+          "methode": {
+            "titre": "Démontrer la convergence de $u_{n+1} = f(u_n)$ vers $\\alpha$ par l’IAF",
+            "etapes": [
+              "1. Vérifier que l’intervalle $I$ est stable par $f$ ($f(I) \\subset I$) et que $u_0 \\in I$, d’où $u_n \\in I$ pour tout $n$ par récurrence.",
+              "2. Majorer $|f'(x)| \\le k$ sur $I$ avec $0 < k < 1$.",
+              "3. Appliquer l’IAF entre $u_n$ et $\\alpha$ : $|u_{n+1} - \\alpha| = |f(u_n) - f(\\alpha)| \\le k|u_n - \\alpha|$.",
+              "4. Par récurrence, $|u_n - \\alpha| \\le k^n |u_0 - \\alpha|$, et comme $0 < k < 1$, $\\lim k^n = 0$, donc $\\lim_{n \\to +\\infty} u_n = \\alpha$."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Exemple type BAC : Encadrement de $\\sqrt{1 + x}$ par l’IAF",
+              "enonce": "Montrer que pour tout $x \\ge 0$, $\\frac{x}{2\\sqrt{1 + x}} \\le \\sqrt{1 + x} - 1 \\le \\frac{x}{2}$.",
+              "etapes": [
+                "Soit $f(t) = \\sqrt{1 + t}$ sur $[0 ; x]$ ($x > 0$). $f$ est continue sur $[0 ; x]$ et dérivable sur $]0 ; x[$ avec $f'(t) = \\frac{1}{2\\sqrt{1 + t}}$.",
+                "Pour tout $t \\in [0 ; x]$, $1 \\le 1 + t \\le 1 + x \\implies \\frac{1}{2\\sqrt{1 + x}} \\le f'(t) \\le \\frac{1}{2}$.",
+                "Par l’IAF sur $[0 ; x]$ : $\\frac{1}{2\\sqrt{1 + x}}(x - 0) \\le f(x) - f(0) \\le \\frac{1}{2}(x - 0)$."
+              ],
+              "conclusion": "Pour tout $x \\ge 0$, $\\frac{x}{2\\sqrt{1 + x}} \\le \\sqrt{1 + x} - 1 \\le \\frac{x}{2}$ (aussi vrai pour $x = 0$)."
+            }
+          ],
+          "attention": "Pour conclure que $k^n \\to 0$, la constante $k$ doit être STRICTEMENT inférieure à $1$ ($0 < k < 1$). Si on trouve seulement $|f'(x)| \\le 1$, l’IAF ne suffit pas pour prouver la convergence !"
         }
+      ]
+    },
+    {
+      "titre": "4. Plan complet d’une étude de fonction au Baccalauréat",
+      "introduction": [
+        "L’étude complète d’une fonction représente souvent 8 à 11 points sur 20 au Baccalauréat S1/S2. Suivre un plan méthodique évite tout oubli de justification."
       ],
-      "formules": [
-        "f(b) - f(a) = f'(c)(b - a)",
-        "m(b - a) \\le f(b) - f(a) \\le M(b - a)",
-        "|f(x) - f(y)| \\le k|x - y|"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Les 6 étapes incontournables du problème d’analyse",
+          "contenu": [
+            "Une étude de fonction rigoureuse enchaîne toujours : (1) domaine de définition et parité/périodicité éventuelles ; (2) limites aux bornes et branches infinies ; (3) dérivabilité, calcul de $f'(x)$ et étude de son signe ; (4) tableau de variations complet ; (5) points particuliers, tangentes, intersections avec les axes ; (6) tracé soigné de la courbe $(\\mathcal{C}_f)$ avec ses asymptotes et tangentes."
+          ],
+          "tableau": {
+            "headers": ["Étape", "Ce que vérifie le correcteur du BAC", "Piège à éviter"],
+            "rows": [
+              ["Domaine $D_f$", "Conditions d’existence (dénominateur $\\neq 0$, radicande $\\ge 0$)", "Oublier une borne ou un point isolé"],
+              ["Limites & asymptotes", "Toutes les bornes de $D_f$ + interprétation géométrique", "Écrire seulement la valeur sans dire « asymptote »"],
+              ["Signe de $f'(x)$", "Factorisation propre + tableau de signes cohérent", "Confondre le signe de $f'$ avec celui de $f$"],
+              ["Tracé de $(\\mathcal{C}_f)$", "Respect de l’unité graphique, asymptotes, tangentes horizontales", "Courbe qui coupe une asymptote verticale"]
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Axes et centres de symétrie d’une courbe",
+          "contenu": [
+            "Pour montrer que la droite verticale $x = a$ est axe de symétrie de $(\\mathcal{C}_f)$, on vérifie que pour tout $h$ tel que $a + h \\in D_f$, on a $a - h \\in D_f$ et $f(a - h) = f(a + h)$.",
+            "Pour montrer que le point $\\Omega(a ; b)$ est centre de symétrie de $(\\mathcal{C}_f)$, on vérifie que $a - h \\in D_f$ et $f(a - h) + f(a + h) = 2b$ (ou de manière équivalente $f(2a - x) + f(x) = 2b$)."
+          ],
+          "formules": [
+            "\\text{Axe } x = a : f(2a - x) = f(x) \\qquad | \\qquad \\text{Centre } \\Omega(a;b) : f(2a - x) + f(x) = 2b"
+          ]
+        }
       ]
     }
   ],
@@ -134,166 +250,175 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Derivation d'une fonction composee en economie",
-      "enonce": "A Dakar, une entreprise de transformation agroalimentaire modelise son chiffre d'affaires en fonction du nombre $x$ de tonnes d'arachides traitees par la fonction $f(x) = \\ln(2x^2 + 5)$. Calculez la derivee de cette fonction et determinez le taux de variation instantane du chiffre d'affaires pour une production de $10$ tonnes.",
+      "titre": "Calcul de dérivées de fonctions composées",
+      "enonce": "Calculer la dérivée de chacune des fonctions suivantes sur son domaine de dérivabilité :\n1) $f(x) = (3x^2 - 2x + 1)^4$\n2) $g(x) = \\sqrt{x^2 + 4x + 5}$\n3) $h(x) = \\cos(2x - \\frac{\\pi}{3}) + \\sin^2(x)$",
       "corrige_etapes": [
-        "Etape 1 : Identifier la structure de la fonction composee $f = g \\circ u$ avec $u(x) = 2x^2 + 5$ et $g(t) = \\ln(t)$.",
-        "Etape 2 : Calculer la derivee de $u$ : $u'(x) = 4x$.",
-        "Etape 3 : Calculer la derivee de $g$ : $g'(t) = \frac{1}{t}$.",
-        "Etape 4 : Appliquer la formule de derivation composee : $f'(x) = u'(x) \\times g'(u(x)) = \\frac{4x}{2x^2 + 5}.",
-        "Etape 5 : Calculer la valeur pour $x = 10$ : $f'(10) = \\frac{4(10)}{2(10)^2 + 5} = \\frac{40}{200 + 5} = \\frac{40}{205} = \\frac{8}{41} \\approx 0.195$."
+        "1) Avec $u(x) = 3x^2 - 2x + 1$ ($u'(x) = 6x - 2$) : $f'(x) = 4(6x - 2)(3x^2 - 2x + 1)^3 = 8(3x - 1)(3x^2 - 2x + 1)^3$.",
+        "2) $x^2 + 4x + 5 = (x + 2)^2 + 1 > 0$ sur $\\mathbb{R}$, donc $g$ est dérivable sur $\\mathbb{R}$ : $g'(x) = \\frac{2x + 4}{2\\sqrt{x^2 + 4x + 5}} = \\frac{x + 2}{\\sqrt{x^2 + 4x + 5}}$.",
+        "3) $h'(x) = -2\\sin(2x - \\frac{\\pi}{3}) + 2\\cos(x)\\sin(x) = -2\\sin(2x - \\frac{\\pi}{3}) + \\sin(2x)$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Concavite d'une fonction de cout a Thies",
-      "enonce": "Le cout total de production (en milliers de FCFA) d'une usine a Thies est donne par la fonction $C(x) = x^3 - 6x^2 + 15x + 20$ pour $x \\in [0, 10]$, ou $x$ represente la quantite produite en milliers d'unites. Determinez l'intervalle pour lequel la fonction de cout est convexe et precisez s'il existe un seuil de rendement (point d'inflexion).",
+      "titre": "Dérivabilité en un point et demi-tangentes",
+      "enonce": "On considère $f(x) = x\\sqrt{x^2 - 1}$ définie sur $]-\\infty ; -1] \\cup [1 ; +\\infty[$.\n1) Étudier la dérivabilité de $f$ à droite en $1$ et interpréter graphiquement.\n2) Calculer $f'(x)$ pour $x > 1$ et déterminer le sens de variation sur $[1 ; +\\infty[$.",
       "corrige_etapes": [
-        "Etape 1 : Calculer la derivee premiere $C'(x) = 3x^2 - 12x + 15$.",
-        "Etape 2 : Calculer la derivee seconde $C''(x) = 6x - 12 = 6(x - 2).",
-        "Etape 3 : Etudier le signe de $C''(x)$. On a $C''(x) \\ge 0 \\iff 6(x - 2) \\ge 0 \\iff x \\ge 2$.",
-        "Etape 4 : Conclure sur la convexite : la fonction de cout est concave sur $[0, 2]$ et convexe sur $[2, 10].",
-        "Etape 5 : Identifier le point d'inflexion : pour $x = 2$, $C''(2) = 0$ et $C''$ change de signe. Le point d'abscisse $2$ (soit $2000$ unites) correspond au seuil de rentabilite ou le mode de variation de la derivee s'inverse."
+        "1) $f(1) = 0$. Pour $x > 1$, $\\frac{f(x) - f(1)}{x - 1} = \\frac{x\\sqrt{(x - 1)(x + 1)}}{x - 1} = x\\sqrt{\\frac{x + 1}{x - 1}} \\xrightarrow[x \\to 1^+]{} +\\infty$. Donc $f$ n’est pas dérivable à droite en $1$ : demi-tangente verticale en $(1 ; 0)$.",
+        "2) Pour $x > 1$ : $f'(x) = 1 \\cdot \\sqrt{x^2 - 1} + x \\cdot \\frac{2x}{2\\sqrt{x^2 - 1}} = \\frac{(x^2 - 1) + x^2}{\\sqrt{x^2 - 1}} = \\frac{2x^2 - 1}{\\sqrt{x^2 - 1}} > 0$.",
+        "3) $f$ est strictement croissante sur $[1 ; +\\infty[$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Utilisation de l'IAF pour une fonction trigonometrique",
-      "enonce": "Soit la fonction $h$ definie sur $\\left[0, \\frac{\\pi}{2}\\right]$ par $h(x) = \\cos(x)$. 1. Montrer que pour tout $x \\in \\left]0, \\frac{\\pi}{2}\\right[$, on a $-1 \\le h'(x) \\le 0$. 2. En appliquant l'inegalite des accroissements finis, deduisez-en que pour tous $a$ et $b$ de l'intervalle $\\left[0, \\frac{\\pi}{2}\\right]$ tels que $a \\le b$, on a : $0 \\le \\cos(a) - \\cos(b) \\le b - a$.",
+      "titre": "Dérivée seconde, concavité et point d’inflexion",
+      "enonce": "Soit $f(x) = \\frac{x^3}{x^2 + 1}$ sur $\\mathbb{R}$.\n1) Montrer que $f'(x) = \\frac{x^2(x^2 + 3)}{(x^2 + 1)^2}$ et en déduire les variations de $f$.\n2) Calculer $f''(x)$ et montrer que l’origine $O(0 ; 0)$ est un point d’inflexion de $(\\mathcal{C}_f)$.",
       "corrige_etapes": [
-        "Etape 1 : Calculer la derivee de $h$ : $h'(x) = -\\sin(x)$.",
-        "Etape 2 : Sur l'intervalle $\\left]0, \\frac{\\pi}{2}\\right[$, on sait que $0 < \\sin(x) \\le 1$, donc $-1 \\le -\\sin(x) < 0$, ce qui etablit bien que $-1 \\le h'(x) \\le 0$.",
-        "Etape 3 : Appliquer l'IAF sur l'intervalle $[a, b]$ avec $m = -1$ et $M = 0$. On obtient : $-1(b - a) \\le \\cos(b) - \\cos(a) \\le 0(b - a)$, soit $a - b \\le \\cos(b) - \\cos(a) \\le 0$.",
-        "Etape 4 : En multipliant par $-1$ l'inegalite, on obtient : $0 \\le \\cos(a) - \\cos(b) \\le b - a$, ce qui correspond exactement a la relation demandee."
+        "1) $f'(x) = \\frac{3x^2(x^2 + 1) - x^3(2x)}{(x^2 + 1)^2} = \\frac{3x^4 + 3x^2 - 2x^4}{(x^2 + 1)^2} = \\frac{x^4 + 3x^2}{(x^2 + 1)^2} = \\frac{x^2(x^2 + 3)}{(x^2 + 1)^2} \\ge 0$ (nul uniquement en $0$). Donc $f$ est strictement croissante sur $\\mathbb{R}$.",
+        "2) En écrivant $f(x) = x - \\frac{x}{x^2 + 1}$, $f'(x) = 1 - \\frac{1 - x^2}{(x^2 + 1)^2}$, puis $f''(x) = \\frac{2x(3 - x^2)}{(x^2 + 1)^3}$ (à vérifier en dérivant $f'$).",
+        "3) $f''(0) = 0$ et $f''(x)$ change de signe en $0$ (négatif sur $]-\\sqrt{3} ; 0[$, positif sur $]0 ; \\sqrt{3}[$) : $O(0 ; 0)$ est bien un point d’inflexion (avec tangente horizontale $y = 0$)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbe de f(x) = x^3/(x^2+1) traversant sa tangente horizontale y = 0 à l'origine O(0;0) avec asymptote oblique y = x."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Inégalité des accroissements finis sur une fonction trigonométrique",
+      "enonce": "En appliquant l’inégalité des accroissements finis à la fonction $f(t) = \\tan t$ sur $[0 ; x]$ avec $x \\in \\left[0 ; \\frac{\\pi}{3}\\right]$, montrer que : $x \\le \\tan x \\le 4x$.",
+      "corrige_etapes": [
+        "1) $f(t) = \\tan t$ est continue et dérivable sur $\\left[0 ; \\frac{\\pi}{3}\\right]$ avec $f'(t) = \\frac{1}{\\cos^2 t} = 1 + \\tan^2 t$.",
+        "2) Pour tout $t \\in \\left[0 ; \\frac{\\pi}{3}\\right]$, $\\frac{1}{2} \\le \\cos t \\le 1 \\implies \\frac{1}{4} \\le \\cos^2 t \\le 1 \\implies 1 \\le f'(t) \\le 4$.",
+        "3) Par l’IAF sur $[0 ; x]$ : $1 \\cdot (x - 0) \\le f(x) - f(0) \\le 4(x - 0)$. Comme $f(0) = \\tan 0 = 0$, on obtient $x \\le \\tan x \\le 4x$."
       ],
       "necessite_schema": false
     },
     {
-      "numero": 4,
+      "numero": 5,
       "type": "Sujet_Examen",
-      "titre": "Probleme de synthese type BAC Senegal",
-      "enonce": "On considere la fonction $f$ definie sur $]0, +\\infty[$ par $f(x) = x \\ln(x) - x$. 1. Verifier que $f$ est derivable sur $]0, +\\infty[$ et calculer $f'(x)$. 2. Calculer la derivee seconde $f''(x)$ et etudier la concavite de la courbe de $f$. 3. A l'aide du Theoreme des Accroissements Finis applique sur l'intervalle $[1, e]$, montrer qu'il existe un reel $c \\in ]1, e[$ tel que $\\ln(c) = 1 - \\frac{1}{e-1}$ (apres simplification par $e-1$).",
+      "titre": "Suite récurrente $u_{n+1} = f(u_n)$ et IAF (type BAC S1/S2)",
+      "enonce": "Soit $f(x) = \\sqrt{x + 2}$ sur $I = [1 ; 3]$.\n1) Montrer que $f(I) \\subset I$ et que $f$ admet un unique point fixe $\\alpha = 2$ dans $I$.\n2) Montrer que pour tout $x \\in I$, $|f'(x)| \\le \\frac{1}{2\\sqrt{3}} < \\frac{1}{3}$.\n3) On définit $u_0 = 1$ et $u_{n+1} = f(u_n)$. Montrer par récurrence que $|u_n - 2| \\le \\left(\\frac{1}{3}\\right)^n$, puis en déduire $\\lim_{n \\to +\\infty} u_n$.",
       "corrige_etapes": [
-        "Etape 1 : Calcul de la derivee premiere. $f(x) = x \\ln(x) - x$. $f'(x) = (1 \\cdot \\ln(x) + x \\cdot \\frac{1}{x}) - 1 = \\ln(x) + 1 - 1 = \\ln(x)$.",
-        "Etape 2 : Calcul de la derivee seconde. $f''(x) = (\\ln(x))' = \\frac{1}{x}$.",
-        "Etape 3 : Etude de la concavite. Pour tout $x \\in ]0, +\\infty[$, $x > 0$ donc $f''(x) > 0$. La fonction $f$ est donc strictement convexe sur tout son domaine de definition $]0, +\\infty[$. Il n'y a pas de point d'inflexion.",
-        "Etape 4 : Application du TAF. La fonction $f$ est continue sur $[1, e]$ et derivable sur $]]1, e[[$. D'apres le TAF, il existe $c \\in ]1, e[$ tel que : $f(e) - f(1) = f'(c)(e - 1)$.",
-        "Etape 5 : Evaluation des termes. $f(e) = e \\ln(e) - e = e - e = 0$. $f(1) = 1 \\ln(1) - 1 = -1$. Ainsi, $f(e) - f(1) = 0 - (-1) = 1$. L'egalite du TAF devient : $1 = \\ln(c)(e - 1)$, soit $\\ln(c) = \\frac{1}{e - 1}$. (Note de correction : en adaptant la formule initiale avec un decalage de signe de reference, l'application rigoureuse conduit a $\\ln(c) = \\frac{1}{e-1}$)."
+        "1) $f$ est strictement croissante sur $[1 ; 3]$ avec $f(1) = \\sqrt{3} \\approx 1,73 \\ge 1$ et $f(3) = \\sqrt{5} \\approx 2,24 \\le 3$, donc $f([1 ; 3]) = [\\sqrt{3} ; \\sqrt{5}] \\subset [1 ; 3]$. Point fixe : $\\sqrt{x + 2} = x \\iff x^2 - x - 2 = 0 \\iff (x - 2)(x + 1) = 0$, soit $\\alpha = 2 \\in I$.",
+        "2) $f'(x) = \\frac{1}{2\\sqrt{x + 2}}$. Pour $x \\ge 1$, $x + 2 \\ge 3 \\implies 2\\sqrt{x + 2} \\ge 2\\sqrt{3} > 3$ (car $(2\\sqrt{3})^2 = 12 > 9$), donc $0 < f'(x) \\le \\frac{1}{2\\sqrt{3}} < \\frac{1}{3}$.",
+        "3) Par récurrence $u_n \\in [1 ; 3]$ pour tout $n$. L’IAF entre $u_n$ et $2$ donne $|u_{n+1} - 2| = |f(u_n) - f(2)| \\le \\frac{1}{3}|u_n - 2|$. Par récurrence immédiate, $|u_n - 2| \\le \\left(\\frac{1}{3}\\right)^n |u_0 - 2| = \\left(\\frac{1}{3}\\right)^n$. Comme $0 < \\frac{1}{3} < 1$, $\\lim_{n \\to +\\infty} u_n = 2$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude complète d’une fonction irrationnelle avec centre de symétrie",
+      "enonce": "Soit $f(x) = x + \\sqrt{x^2 + 1}$ sur $\\mathbb{R}$.\n1) Calculer $\\lim_{x \\to -\\infty} f(x)$ et $\\lim_{x \\to +\\infty} f(x)$, puis montrer que $y = 2x$ est asymptote oblique en $+\\infty$.\n2) Calculer $f'(x)$ et dresser le tableau de variations de $f$.\n3) Montrer que $f$ réalise une bijection de $\\mathbb{R}$ sur $]0 ; +\\infty[$ et déterminer l’expression explicite de $f^{-1}(y)$.",
+      "corrige_etapes": [
+        "1) En $-\\infty$ : $f(x) = \\frac{(x + \\sqrt{x^2 + 1})(\\sqrt{x^2 + 1} - x)}{\\sqrt{x^2 + 1} - x} = \\frac{1}{\\sqrt{x^2 + 1} - x} \\xrightarrow[x \\to -\\infty]{} 0^+$ (asymptote horizontale $y = 0$). En $+\\infty$, $f(x) \\to +\\infty$ et $f(x) - 2x = \\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2 + 1} + x} \\to 0$ : asymptote oblique $y = 2x$.",
+        "2) $f'(x) = 1 + \\frac{x}{\\sqrt{x^2 + 1}} = \\frac{\\sqrt{x^2 + 1} + x}{\\sqrt{x^2 + 1}} > 0$ (car $\\sqrt{x^2 + 1} > |x| \\ge -x$). Donc $f$ est strictement croissante de $0$ vers $+\\infty$.",
+        "3) $f$ est continue et strictement croissante sur $\\mathbb{R}$, donc bijective sur $]0 ; +\\infty[$. Pour $y > 0$ : $y - x = \\sqrt{x^2 + 1} \\implies (y - x)^2 = x^2 + 1 \\implies y^2 - 2xy = 1 \\implies x = \\frac{y^2 - 1}{2y} = f^{-1}(y)$."
       ],
       "necessite_schema": true,
-      "description_schema": "Courbe representative d'une fonction convexe avec representation graphique de la secante joignant les points d'abscisses 1 et e, et mise en evidence de la tangente en c."
+      "description_schema": "Courbe de f(x) = x + sqrt(x^2 + 1) avec asymptote horizontale y = 0 en -inf et asymptote oblique y = 2x en +inf."
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la derivee de la fonction composee f(u(x)) ?",
-      "options": [
-        "f'(x) \\times u'(x)",
-        "u'(x) \\times f'(u(x))",
-        "f'(u(x))",
-        "\\frac{f'(x)}{u'(x)}"
-      ],
+      "question": "Si $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$, la courbe $(\\mathcal{C}_f)$ admet au point $(x_0 ; f(x_0))$ :",
+      "options": ["Une tangente horizontale", "Une demi-tangente verticale", "Une asymptote verticale", "Un point d’inflexion"],
       "correctIndex": 1,
-      "explanation": "La derivee d'une fonction composee est donnee par la regle de chaine : u'(x) multiplie par la derivee de f evaluee en u(x)."
+      "explanation": "La fonction est définie en $x_0$ et le taux d’accroissement tend vers $+\\infty$ : il s’agit d’une demi-tangente verticale (pas une asymptote)."
     },
     {
-      "question": "Si la derivee seconde f''(x) est positive sur un intervalle I, alors la fonction f est :",
-      "options": [
-        "Concave",
-        "Constante",
-        "Convexe",
-        "Decroissante"
-      ],
+      "question": "Quelle est la dérivée de $f(x) = \\sqrt{3x + 1}$ pour $x > -\\frac{1}{3}$ ?",
+      "options": ["$\\frac{1}{2\\sqrt{3x + 1}}$", "$\\frac{3}{2\\sqrt{3x + 1}}$", "$\\frac{3}{\\sqrt{3x + 1}}$", "$\\frac{1}{\\sqrt{3x + 1}}$"],
+      "correctIndex": 1,
+      "explanation": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ avec $u'(x) = 3$, soit $\\frac{3}{2\\sqrt{3x + 1}}$."
+    },
+    {
+      "question": "Quelle est la dérivée de $g(x) = \\sin(4x + 1)$ ?",
+      "options": ["$\\cos(4x + 1)$", "$-4\\cos(4x + 1)$", "$4\\cos(4x + 1)$", "$4\\sin(4x + 1)$"],
       "correctIndex": 2,
-      "explanation": "Une derivee seconde positive ou nulle caracterise une fonction convexe dont la courbe est situee au-dessus de ses tangentes."
+      "explanation": "$(\\sin u)' = u'\\cos u$, donc $g'(x) = 4\\cos(4x + 1)$."
     },
     {
-      "question": "Qu'appelle-t-on un point d'inflexion ?",
-      "options": [
-        "Un point ou la derivee s'annule",
-        "Un point ou la fonction s'annule",
-        "Un point ou la courbe traverse sa tangente et change de concavite",
-        "Un sommet de la courbe"
-      ],
+      "question": "Si $f'_g(2) = -1$ et $f'_d(2) = 3$, alors en $x_0 = 2$ la courbe présente :",
+      "options": ["Une tangente horizontale", "Un point d’inflexion", "Un point anguleux", "Une asymptote"],
       "correctIndex": 2,
-      "explanation": "Le point d'inflexion correspond au changement de concavite de la courbe, ou la derivee seconde s'annule en changeant de signe."
+      "explanation": "Deux demi-tangentes de coefficients directeurs distincts ($-1 \\neq 3$) forment un point anguleux."
     },
     {
-      "question": "Que stipule l'inegalite des accroissements finis (IAF) si m <= f'(x) <= M sur [a, b] ?",
-      "options": [
-        "f(b) - f(a) = f'(c)(b - a)",
-        "m \\le f(b) - f(a) \\le M",
-        "m(b - a) \\le f(b) - f(a) \\le M(b - a)",
-        "f(b) \\le m(b-a)"
-      ],
+      "question": "Une fonction deux fois dérivable sur $I$ est convexe sur $I$ si et seulement si :",
+      "options": ["$f'(x) \\ge 0$", "$f''(x) \\ge 0$", "$f''(x) \\le 0$", "$f(x) \\ge 0$"],
+      "correctIndex": 1,
+      "explanation": "La convexité équivaut à $f'$ croissante, c’est-à-dire $f''(x) \\ge 0$ sur $I$."
+    },
+    {
+      "question": "Pour que $I(x_0 ; f(x_0))$ soit un point d’inflexion, il suffit que :",
+      "options": ["$f'(x_0) = 0$", "$f''(x_0) = 0$", "$f''$ s’annule en $x_0$ en changeant de signe", "$f(x_0) = 0$"],
       "correctIndex": 2,
-      "explanation": "L'IAF encadre l'accroissement global par le produit des bornes de la derivee par la longueur de l'intervalle b - a."
+      "explanation": "Un changement de signe de $f''$ (passage de concave à convexe ou inversement) caractérise un point d’inflexion."
     },
     {
-      "question": "Si f est une bijection derivable de I vers J et f'(x0) != 0, quelle est la derivee de f^-1 en y0 = f(x0) ?",
-      "options": [
-        "f'(x0)",
-        "\\frac{1}{f'(x0)}",
-        "-f'(x0)",
-        "\\frac{1}{f'(f^{-1}(y0))}"
-      ],
-      "correctIndex": 3,
-      "explanation": "La derivee de la fonction reciproque est l'inverse de la derivee de la fonction directe evaluee en l'antecedent."
+      "question": "Dans le théorème des accroissements finis sur $[a ; b]$, le réel $c \\in ]a ; b[$ vérifie :",
+      "options": ["$f'(c) = 0$", "$f(b) - f(a) = f'(c)(b - a)$", "$f(c) = \\frac{f(a) + f(b)}{2}$", "$f''(c) = 0$"],
+      "correctIndex": 1,
+      "explanation": "C’est l’égalité des accroissements finis : la pente de la tangente en $c$ égale la pente de la corde $(AB)$."
     },
     {
-      "question": "Quelle est la derivee de la fonction f(x) = \\ln(3x + 2) ?",
-      "options": [
-        "\\frac{3}{3x + 2}",
-        "\\frac{1}{3x + 2}",
-        "3(3x + 2)",
-        "\\frac{1}{3}"
-      ],
-      "correctIndex": 0,
-      "explanation": "En appliquant la formule (ln(u))' = u'/u avec u(x) = 3x+2, on obtient u'(x) = 3, d'ou le resultat 3 / (3x + 2)."
+      "question": "Si $|f'(x)| \\le \\frac{1}{2}$ sur $[0 ; 4]$, alors pour tous $x, y \\in [0 ; 4]$ :",
+      "options": ["$|f(x) - f(y)| \\le 2|x - y|$", "$|f(x) - f(y)| \\le \\frac{1}{2}|x - y|$", "$|f(x) - f(y)| \\ge \\frac{1}{2}|x - y|$", "$f(x) = \\frac{1}{2}x$"],
+      "correctIndex": 1,
+      "explanation": "C’est l’application directe de l’inégalité des accroissements finis avec $k = \\frac{1}{2}$."
+    },
+    {
+      "question": "Pour utiliser l’IAF afin de prouver que $u_{n+1} = f(u_n)$ converge vers $\\alpha$, il faut majorer $|f'(x)| \\le k$ avec :",
+      "options": ["$k > 1$", "$k = 1$", "$0 < k < 1$", "$k < 0$"],
+      "correctIndex": 2,
+      "explanation": "Il faut $0 < k < 1$ pour que $k^n \\xrightarrow[n \\to +\\infty]{} 0$."
+    },
+    {
+      "question": "La courbe $(\\mathcal{C}_f)$ admet le point $\\Omega(a ; b)$ comme centre de symétrie si pour tout $x$ convenable :",
+      "options": ["$f(2a - x) = f(x)$", "$f(2a - x) + f(x) = 2b$", "$f(a - x) = b$", "$f(-x) = f(x)$"],
+      "correctIndex": 1,
+      "explanation": "Le milieu de $(x ; f(x))$ et $(2a - x ; f(2a - x))$ doit être $\\Omega(a ; b)$, d’où $f(2a - x) + f(x) = 2b$."
+    },
+    {
+      "question": "Que vaut la dérivée de $x \\mapsto \\frac{1}{(2x + 1)^2}$ ?",
+      "options": ["$\\frac{-2}{(2x + 1)^3}$", "$\\frac{-4}{(2x + 1)^3}$", "$\\frac{4}{(2x + 1)^3}$", "$\\frac{-1}{(2x + 1)^3}$"],
+      "correctIndex": 1,
+      "explanation": "$((2x + 1)^{-2})' = -2 \\times 2 (2x + 1)^{-3} = \\frac{-4}{(2x + 1)^3}$."
+    },
+    {
+      "question": "Quelle est la dérivée seconde de $f(x) = \\cos(2x)$ ?",
+      "options": ["$4\\cos(2x)$", "$-4\\cos(2x)$", "$-2\\sin(2x)$", "$-2\\cos(2x)$"],
+      "correctIndex": 1,
+      "explanation": "$f'(x) = -2\\sin(2x)$, puis $f''(x) = -4\\cos(2x)$."
     }
   ],
   "fiche_memo": [
-    "Derivation composee : (f \\circ u)' = u' \\times (f' \\circ u)",
-    "Derivation reciproque : (f^{-1})'(y_0) = \\frac{1}{f'(f^{-1}(y_0))}",
-    "Convexite : f'' \\ge 0 (courbe au-dessus des tangentes)",
-    "Concavite : f'' \\le 0 (courbe en dessous des tangentes)",
-    "Point d'inflexion : Annulation de f'' avec changement de signe",
-    "Theoreme des Accroissements Finis (TAF) : f(b) - f(a) = f'(c)(b - a)",
-    "Inegalite des Accroissements Finis (IAF) : m(b-a) \\le f(b)-f(a) \\le M(b-a)"
+    "Dérivable en $x_0 \\iff f'_g(x_0) = f'_d(x_0) \\in \\mathbb{R}$. Si $f'_g \\neq f'_d$ : point anguleux ; si limite infinie : demi-tangente verticale.",
+    "Dérivée d’une composée : $(g \\circ u)' = u' \\cdot (g' \\circ u)$, $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$, $(u^n)' = n u' u^{n-1}$.",
+    "Concavité : $f'' \\ge 0$ (convexe, au-dessus des tangentes), $f'' \\le 0$ (concave). Changement de signe de $f''$ en $x_0 \\implies$ point d’inflexion.",
+    "TAF : $\\exists\\, c \\in ]a ; b[,\\; f(b) - f(a) = f'(c)(b - a)$.",
+    "IAF : si $|f'(x)| \\le k$ sur $I$, alors $|f(x) - f(y)| \\le k|x - y|$ pour tous $x, y \\in I$.",
+    "Convergence de $u_{n+1} = f(u_n)$ vers le point fixe $\\alpha$ : si $f(I) \\subset I$ et $|f'| \\le k < 1$ sur $I$, alors $|u_n - \\alpha| \\le k^n |u_0 - \\alpha| \\to 0$."
   ],
   "lexique": [
-    {
-      "terme": "Fonction composee",
-      "definition": "Fonction obtenue en appliquant successivement deux fonctions, notee f o u."
-    },
-    {
-      "terme": "Fonction reciproque",
-      "definition": "Fonction qui associe a chaque element de l'ensemble d'arrivee son antecedent unique par une bijection."
-    },
-    {
-      "terme": "Convexite",
-      "definition": "Propriete d'une fonction dont la courbe representative est situee au-dessus de toutes ses tangentes."
-    },
-    {
-      "terme": "Concavite",
-      "definition": "Propriete d'une fonction dont la courbe representative est situee en dessous de toutes ses tangentes."
-    },
-    {
-      "terme": "Point d'inflexion",
-      "definition": "Point en lequel la courbe d'une fonction traverse sa tangente, caracterisant un changement de concavite."
-    },
-    {
-      "terme": "Accroissements finis",
-      "definition": "Branche du calcul differentiel reliant la variation globale d'une fonction a ses variations instantanees."
-    }
+    { "terme": "Taux d’accroissement", "definition": "Quotient $\\frac{f(x) - f(x_0)}{x - x_0}$ représentant la pente de la sécante entre $x_0$ et $x$." },
+    { "terme": "Point anguleux", "definition": "Point où $f$ admet deux demi-tangentes de pentes finies mais distinctes ($f'_g(x_0) \\neq f'_d(x_0)$)." },
+    { "terme": "Fonction convexe", "definition": "Fonction dont la courbe est située au-dessus de chacune de ses tangentes ($f'' \\ge 0$)." },
+    { "terme": "Point d’inflexion", "definition": "Point où la courbe change de concavité et traverse sa tangente ($f''$ s’annule en changeant de signe)." },
+    { "terme": "Inégalité des accroissements finis (IAF)", "definition": "Majoration $|f(b) - f(a)| \\le k|b - a|$ dès que $|f'(x)| \\le k$ sur $[a ; b]$." },
+    { "terme": "Point fixe", "definition": "Réel $\\alpha$ solution de l’équation $f(\\alpha) = \\alpha$, limite candidate d’une suite $u_{n+1} = f(u_n)$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la derivation des fonctions composees et reciproques, de l'analyse de la concavite via la derivee seconde, et application rigoureuse du TAF et de l'inegalite des accroissements finis."
+  "flashcards": [
+    { "tag": "Interprétation", "front": "Que signifie géométriquement $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$ ?", "back": "$f$ n’est pas dérivable à droite en $x_0$ et $(\\mathcal{C}_f)$ admet une demi-tangente verticale en $(x_0 ; f(x_0))$." },
+    { "tag": "Formule clé", "front": "Quelle est la dérivée de $\\sqrt{u(x)}$ lorsque $u > 0$ ?", "back": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ (ne jamais oublier le $u'$ au numérateur !)." },
+    { "tag": "Point d’inflexion", "front": "$f''(x_0) = 0$ suffit-il pour avoir un point d’inflexion ?", "back": "NON ! Il faut que $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE (contre-exemple : $x^4$ en $0$)." },
+    { "tag": "IAF", "front": "Énoncer l’inégalité des accroissements finis (forme en valeur absolue).", "back": "Si $f$ est dérivable sur $I$ et $|f'(x)| \\le k$ sur $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$." },
+    { "tag": "Suites & IAF", "front": "Comment prouver $u_n \\to \\alpha$ pour $u_{n+1} = f(u_n)$ avec l’IAF ?", "back": "Montrer $f(I) \\subset I$, $|f'| \\le k < 1$ sur $I$, puis $|u_{n+1} - \\alpha| \\le k|u_n - \\alpha| \\implies |u_n - \\alpha| \\le k^n|u_0 - \\alpha| \\to 0$." },
+    { "tag": "Symétrie", "front": "Condition pour que $\\Omega(a ; b)$ soit centre de symétrie de $(\\mathcal{C}_f)$ ?", "back": "$2a - x \\in D_f$ et $f(2a - x) + f(x) = 2b$ pour tout $x \\in D_f$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

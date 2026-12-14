@@ -1,97 +1,218 @@
 {
   "id": "tle-maths-13-complexes-exponentielle",
   "niveau": "terminale",
-  "serie": "S1-S3, S2-S4",
+  "serie": "S1 / S2",
   "matiere": "mathematiques",
+  "partie": "Partie 3 : Algèbre & Géométrie",
   "numero_chapitre": 13,
   "titre_chapitre": "Nombres complexes (2) : argument et forme exponentielle",
+  "resume_court": "Argument d’un complexe non nul, forme trigonométrique $r(\\cos\\theta + i\\sin\\theta)$ et forme exponentielle $r e^{i\\theta}$, propriétés algébriques des arguments, technique de l’angle moitié, formules de Moivre et d’Euler, linéarisation trigonométrique et racines $n$-ièmes dans $\\mathbb{C}$.",
   "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Passer de la forme algebrique z = a + ib a la forme trigonometrique et exponentielle r e^{i theta}",
-    "Utiliser les proprietes algebriques de l'argument (produit, quotient, puissance)",
-    "Appliquer les formules de Moivre et d'Euler pour la resolution de problemes de trigonometrie et la linearisation"
+    "Déterminer le module $r$ et un argument $\\theta$ d’un complexe non nul pour passer de la forme algébrique à la forme trigonométrique et exponentielle $z = r e^{i\\theta}$.",
+    "Utiliser les propriétés de l’argument et de $e^{i\\theta}$ pour calculer rapidement des produits, quotients et puissances élevées ($z^n$).",
+    "Appliquer la formule de Moivre et les formules d’Euler pour développer $\\cos(n\\theta)$, $\\sin(n\\theta)$ et linéariser $\\cos^n x$, $\\sin^n x$.",
+    "Déterminer et représenter géométriquement les racines $n$-ièmes de l’unité et de tout nombre complexe non nul $Z = R e^{i\\alpha}$."
   ],
   "prerequis": [
-    "Notion de nombre complexe et forme algebrique",
-    "Module d'un nombre complexe et conjugaison",
-    "Trigonometrie circulaire de base et cercle trigonometrique"
+    "Forme algébrique, conjugué et module d’un nombre complexe (Chapitre 12).",
+    "Valeurs remarquables de $\\cos$ et $\\sin$ sur le cercle trigonométrique ($0, \\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}, \\frac{\\pi}{2}$).",
+    "Formules d’addition $\\cos(a + b)$ et $\\sin(a + b)$."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel angle $\\theta \\in ]-\\pi ; \\pi]$ vérifie $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = -\\frac{\\sqrt{3}}{2}$ ?",
+      "options": ["$\\frac{\\pi}{3}$", "$-\\frac{\\pi}{3}$", "$\\frac{2\\pi}{3}$", "$-\\frac{\\pi}{6}$"],
+      "correctIndex": 1,
+      "explanation": "Cosinus positif et sinus négatif : on est dans le 4e quadrant, donc $\\theta = -\\frac{\\pi}{3}$."
+    },
+    {
+      "question": "Quel est le module de $z = 1 - i\\sqrt{3}$ ?",
+      "options": ["$1$", "$\\sqrt{2}$", "$2$", "$4$"],
+      "correctIndex": 2,
+      "explanation": "$|1 - i\\sqrt{3}| = \\sqrt{1^2 + (-\\sqrt{3})^2} = \\sqrt{1 + 3} = 2$."
+    },
+    {
+      "question": "Que vaut $\\cos\\left(\\frac{\\pi}{2}\\right) + i\\sin\\left(\\frac{\\pi}{2}\\right)$ ?",
+      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "correctIndex": 2,
+      "explanation": "$\\cos(\\pi/2) = 0$ et $\\sin(\\pi/2) = 1$, donc le résultat est $i$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Argument d'un nombre complexe non nul",
-      "explication_complete": [
-        "Soit $z$ un nombre complexe non nul d'affixe $M$ dans le plan complexe rapporte a un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. Le module de $z$, note $r = |z|$, represente la distance $OM$. Si $z$ est non nul, le point $M$ est distinct de l'origine $O$, et il est possible de definir l'angle oriente entre le vecteur unitaire de l'axe reel $\\vec{u}$ et le vecteur $\\vec{OM}$.",
-        "On appelle argument de $z$, note $\\arg(z)$, toute mesure en radians de l'angle oriente $(\\vec{u}, \\vec{OM})$. Cet argument n'est pas unique : il est defini modulo $2\\pi$. Ainsi, si $\\theta$ est un argument de $z$, l'ensemble des arguments de $z$ est l'ensemble des reels de la forme $\\theta + 2k\\pi$ ou $k \\in \\mathbb{Z}$. On ecrit $\\arg(z) \\equiv \\theta \\ [2\\pi]$."
+      "titre": "1. Argument, forme trigonométrique et forme exponentielle",
+      "introduction": [
+        "Si la forme algébrique $a + ib$ est idéale pour les additions, elle devient lourde dès qu’on élève un complexe à la puissance $10$ ou qu’on cherche des racines cubiques. La forme exponentielle $r e^{i\\theta}$ rend les multiplications, quotients et puissances instantanés !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Argument d'un nombre complexe non nul",
-          "contenu": "Soit $z = a + ib$ un nombre complexe non nul de module $r$. Un argument $\\theta$ de $z$ verifie les relations :\n$$\\cos(\\theta) = \\frac{a}{r} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{b}{r}$$"
+          "numero": "1.1",
+          "titre": "Argument et forme trigonométrique",
+          "contenu": [
+            "Soit $z = a + ib$ un nombre complexe NON NUL d’image $M$ dans le plan complexe, et $r = |z| = OM > 0$. On appelle argument de $z$, noté $\\arg(z)$, toute mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$. L’argument est défini modulo $2\\pi$ (attention : $0$ n’a PAS d’argument !).",
+            "Tout complexe non nul s’écrit sous forme trigonométrique $z = r(\\cos\\theta + i\\sin\\theta)$ où $r = |z| > 0$, $\\cos\\theta = \\frac{a}{r}$ et $\\sin\\theta = \\frac{b}{r}$."
+          ],
+          "formules": [
+            "z = r(\\cos\\theta + i\\sin\\theta) \\quad \\text{avec } r = |z| > 0,\\; \\cos\\theta = \\frac{a}{r},\\; \\sin\\theta = \\frac{b}{r}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Determination de l'argument d'un nombre complexe",
-          "contenu": "Determinons le module et un argument du nombre complexe $z_1 = 1 + i\\sqrt{3}$.\n1. Module : $|z_1| = \\sqrt{1^2 + (\\sqrt{3})^2} = \\sqrt{1 + 3} = \\sqrt{4} = 2$.\n2. Argument : si $\\theta$ est un argument de $z_1$, alors $\\cos(\\theta) = \\frac{1}{2}$ et $\\sin(\\theta) = \\frac{\\sqrt{3}}{2}$.\nOn en deduit que $\\theta \\equiv \\frac{\\pi}{3} \\ [2\\pi]$."
+          "numero": "1.2",
+          "titre": "Notation $e^{i\\theta}$ et forme exponentielle $z = r e^{i\\theta}$",
+          "contenu": [
+            "Pour tout réel $\\theta$, on pose par définition $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ (complexe de module $1$ et d’argument $\\theta$).",
+            "Tout nombre complexe non nul s’écrit sous forme exponentielle $z = r e^{i\\theta}$ avec $r > 0$. Valeurs à connaître par cœur : $1 = e^{i0}$, $-1 = e^{i\\pi}$ (identité d’Euler $e^{i\\pi} + 1 = 0$), $i = e^{i\\frac{\\pi}{2}}$, $-i = e^{-i\\frac{\\pi}{2}}$."
+          ],
+          "formules": [
+            "e^{i\\theta} = \\cos\\theta + i\\sin\\theta, \\qquad |e^{i\\theta}| = 1, \\qquad e^{i\\pi} + 1 = 0",
+            "z = r e^{i\\theta} \\; (r > 0) \\iff |z| = r \\text{ et } \\arg(z) \\equiv \\theta \\pmod{2\\pi}"
+          ],
+          "exemple_resolu": {
+            "titre": "Passage à la forme exponentielle et calcul d’une grande puissance",
+            "enonce": "Écrire $z = 1 - i\\sqrt{3}$ sous forme exponentielle, puis calculer $z^6$ sous forme algébrique.",
+            "etapes": [
+              "1) Module : $r = |z| = \\sqrt{1^2 + (-\\sqrt{3})^2} = 2$.",
+              "2) Factorisation par $r$ : $z = 2\\left(\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}\\right)$. On reconnaît $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = -\\frac{\\sqrt{3}}{2}$, donc $\\theta = -\\frac{\\pi}{3}$.",
+              "3) Forme exponentielle : $z = 2 e^{-i\\frac{\\pi}{3}}$.",
+              "4) Puissance : $z^6 = 2^6 e^{-i\\frac{6\\pi}{3}} = 64 e^{-2i\\pi} = 64 \\times 1 = 64$."
+            ],
+            "verification": "$z^3 = 8 e^{-i\\pi} = -8$, donc $z^6 = (-8)^2 = 64$."
+          },
+          "attention": "Piège très fréquent : $-2 e^{i\\frac{\\pi}{3}}$ N’EST PAS une forme exponentielle car $-2 < 0$ ! Il faut absorber le signe $-$ grâce à $-1 = e^{i\\pi}$ : $-2 e^{i\\frac{\\pi}{3}} = 2 e^{i\\left(\\frac{\\pi}{3} + \\pi\\right)} = 2 e^{i\\frac{4\\pi}{3}} = 2 e^{-i\\frac{2\\pi}{3}}$."
         }
-      ],
-      "formules": [
-        "\\cos(\\theta) = \\frac{a}{|z|}",
-        "\\sin(\\theta) = \\frac{b}{|z|}",
-        "\\arg(z) \\equiv \\theta \\ [2\\pi]"
       ]
     },
     {
-      "titre": "2. Formes trigonométrique et exponentielle",
-      "explication_complete": [
-        "Tout nombre complexe non nul $z$ peut s'ecrire sous sa forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ ou $r = |z|$ est le module et $\\theta = \\arg(z)$ est un argument. Cette ecriture met en evidence les coordonnees polaires du point image de $z$ dans le plan complexe.",
-        "Par definition, pour tout nombre reel $\\theta$, on pose $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$. Cette notation, due a Leonhard Euler, permet d'introduire la forme exponentielle d'un nombre complexe non nul : $z = r e^{i\\theta}$. Les proprietes de calcul sur cette forme sont identiques a celles des fonctions exponentielles reelles habituelles."
+      "titre": "2. Propriétés algébriques de $e^{i\\theta}$ et technique de l’angle moitié",
+      "introduction": [
+        "La notation $e^{i\\theta}$ n’est pas un hasard : elle obéit exactement aux mêmes règles algébriques que la fonction exponentielle réelle !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Forme exponentielle et proprietes",
-          "contenu": "Soit $z = r e^{i\\theta}$ et $z' = r' e^{i\\theta'}$ deux nombres complexes non nuls.\n- $zz' = rr' e^{i(\\theta + \\theta')}$\n- $\\frac{1}{z} = \\frac{1}{r} e^{-i\\theta}$\n- $\\left(\\frac{z}{z'}\\right) = \\frac{r}{r'} e^{i(\\theta - \\theta')}$\n- $\\bar{z} = r e^{-i\\theta}$\n- $z^n = r^n e^{in\\theta}$ pour tout entier $n \\in \\mathbb{Z}$."
+          "numero": "2.1",
+          "titre": "Règles sur $e^{i\\theta}$ et sur les arguments",
+          "contenu": [
+            "Pour tous réels $\\theta, \\theta'$ et tout entier $n \\in \\mathbb{Z}$ : l’argument transforme les PRODUITS en SOMMES, les QUOTIENTS en DIFFÉRENCES et les PUISSANCES en MULTIPLICATIONS."
+          ],
+          "tableau": {
+            "headers": ["Opération sur $z, z' \\in \\mathbb{C}^*$", "Règle sur $e^{i\\theta}$", "Règle sur $\\arg$ (modulo $2\\pi$)"],
+            "rows": [
+              ["Produit $z z'$", "$e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$", "$\\arg(z z') \\equiv \\arg(z) + \\arg(z')$"],
+              ["Quotient $\\frac{z}{z'}$", "$\\frac{e^{i\\theta}}{e^{i\\theta'}} = e^{i(\\theta - \\theta')}$", "$\\arg\\left(\\frac{z}{z'}\\right) \\equiv \\arg(z) - \\arg(z')$"],
+              ["Puissance $z^n$", "$(e^{i\\theta})^n = e^{i n\\theta}$", "$\\arg(z^n) \\equiv n\\arg(z)$"],
+              ["Conjugué $\\bar{z}$ / Opposé $-z$", "$\\overline{e^{i\\theta}} = e^{-i\\theta}$ ; $-e^{i\\theta} = e^{i(\\theta + \\pi)}$", "$\\arg(\\bar{z}) \\equiv -\\arg(z)$ ; $\\arg(-z) \\equiv \\arg(z) + \\pi$"]
+            ]
+          },
+          "demonstration": {
+            "titre": "Démonstration de $e^{i\\theta} \\cdot e^{i\\theta'} = e^{i(\\theta + \\theta')}$",
+            "etapes": [
+              "$e^{i\\theta} \\cdot e^{i\\theta'} = (\\cos\\theta + i\\sin\\theta)(\\cos\\theta' + i\\sin\\theta')$.",
+              "En développant : $(\\cos\\theta\\cos\\theta' - \\sin\\theta\\sin\\theta') + i(\\sin\\theta\\cos\\theta' + \\cos\\theta\\sin\\theta')$.",
+              "Par les formules d’addition trigonométriques : $\\cos(\\theta + \\theta') + i\\sin(\\theta + \\theta') = e^{i(\\theta + \\theta')}$."
+            ],
+            "conclusion": "La relation fonctionnelle $e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$ est démontrée."
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Passage de la forme algébrique à la forme exponentielle",
-          "contenu": "Pour ecrire $z = a + ib$ sous forme exponentielle :\n1. Calculer le module $r = \\sqrt{a^2 + b^2}$.\n2. Mettre $r$ en facteur : $z = r\\left(\\frac{a}{r} + i\\frac{b}{r}\\right)$.\n3. Identifier l'angle $\\theta$ sur le cercle trigonometrique verifiant $\\cos(\\theta) = \\frac{a}{r}$ et $\\sin(\\theta) = \\frac{b}{r}$.\n4. Conclure par $z = r e^{i\\theta}$."
+          "numero": "2.2",
+          "titre": "Technique de l’angle moitié (incontournable en S1)",
+          "contenu": [
+            "Pour mettre une somme $1 + e^{i\\theta}$ ou $e^{i\\alpha} + e^{i\\beta}$ sous forme exponentielle, on factorise par l’exponentielle de l’angle moyen $e^{i\\frac{\\alpha + \\beta}{2}}$, ce qui fait apparaître un cosinus ou un sinus réel grâce aux formules d’Euler."
+          ],
+          "formules": [
+            "1 + e^{i\\theta} = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} + e^{i\\frac{\\theta}{2}}\\right) = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}",
+            "1 - e^{i\\theta} = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} - e^{i\\frac{\\theta}{2}}\\right) = -2i\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}"
+          ]
         }
-      ],
-      "formules": [
-        "z = r(\\cos(\\theta) + i\\sin(\\theta))",
-        "e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)",
-        "z = r e^{i\\theta}"
       ]
     },
     {
-      "titre": "3. Formules de Moivre et d'Euler",
-      "explication_complete": [
-        "Les formules de Moivre et d'Euler constituent des ponts puissants entre l'analyse complexe et la trigonometrie classique. Elles facilitent grandement le calcul de puissances de nombres complexes ainsi que la linearisation de polynomes trigonometriques.",
-        "La formule de Moivre s'obtient directement par application iterative de la propriete multiplicative de la forme exponentielle. Les formules d'Euler permettent d'exprimer $\\cos(\\theta)$ et $\\sin(\\theta)$ a l'aide des exponentielles complexes pures."
+      "titre": "3. Formules de Moivre et d’Euler : applications à la trigonométrie",
+      "introduction": [
+        "Les nombres complexes permettent de retrouver en quelques lignes toutes les formules trigonométriques (développement de $\\cos(nx)$ et linéarisation de $\\cos^n x$ pour le calcul intégral)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formule de Moivre",
-          "contenu": "Pour tout nombre reel $\\theta$ et pour tout entier relatif $n$, on a :\n$$(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta) \\quad \\text{soit} \\quad (e^{i\\theta})^n = e^{in\\theta}$$"
+          "numero": "3.1",
+          "titre": "Formule de Moivre et développement de $\\cos(n\\theta), \\sin(n\\theta)$",
+          "contenu": [
+            "Pour tout réel $\\theta$ et tout entier $n \\in \\mathbb{Z}$, $(e^{i\\theta})^n = e^{in\\theta}$ se traduit par la formule de Moivre : $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+            "Pour exprimer $\\cos(n\\theta)$ et $\\sin(n\\theta)$, on développe $(\\cos\\theta + i\\sin\\theta)^n$ par le binôme de Newton, puis on identifie la partie réelle ($\\cos(n\\theta)$) et la partie imaginaire ($\\sin(n\\theta)$)."
+          ],
+          "formules": [
+            "(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta) \\quad (\\text{Formule de Moivre})"
+          ]
         },
         {
-          "type": "REGLE",
-          "titre": "Formules d'Euler",
-          "contenu": "Pour tout nombre reel $\\theta$, on a :\n$$\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$$"
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Linéarisation de $\\cos^2(\\theta)$",
-          "contenu": "Linearisons $\\cos^2(\\theta)$ a l'aide des formules d'Euler.\n$\\cos^2(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^2 = \\frac{1}{4} (e^{i2\\theta} + 2 + e^{-i2\\theta}) = \\frac{1}{4} (e^{i2\\theta} + e^{-i2\\theta}) + \\frac{1}{2} = \\frac{2\\cos(2\\theta)}{4} + \\frac{1}{2} = \\frac{1}{2}\\cos(2\\theta) + \\frac{1}{2}$."
+          "numero": "3.2",
+          "titre": "Formules d’Euler et linéarisation de $\\cos^n x, \\sin^n x$",
+          "contenu": [
+            "En additionnant puis en soustrayant $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ et $e^{-i\\theta} = \\cos\\theta - i\\sin\\theta$, on obtient les deux formules d’Euler.",
+            "Linéariser une puissance $\\cos^n x$ (ou $\\sin^n x$), c’est l’écrire comme une somme de $\\cos(kx)$ et $\\sin(kx)$ sans exposant, ce qui permet ensuite de trouver immédiatement une primitive !"
+          ],
+          "formules": [
+            "\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}, \\qquad \\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i} \\quad (\\text{Formules d’Euler})"
+          ],
+          "exemple_resolu": {
+            "titre": "Linéarisation de $\\cos^3 x$ et calcul d’une intégrale",
+            "enonce": "Linéariser $\\cos^3 x$, puis calculer $I = \\int_0^{\\pi/2} \\cos^3 x\\,dx$.",
+            "etapes": [
+              "1) Par Euler : $\\cos^3 x = \\left(\\frac{e^{ix} + e^{-ix}}{2}\\right)^3 = \\frac{1}{8}\\left(e^{3ix} + 3e^{ix} + 3e^{-ix} + e^{-3ix}\\right)$.",
+              "2) Regroupement des termes conjugués : $\\cos^3 x = \\frac{1}{8}\\left[(e^{3ix} + e^{-3ix}) + 3(e^{ix} + e^{-ix})\\right] = \\frac{1}{4}\\cos(3x) + \\frac{3}{4}\\cos x$.",
+              "3) Intégration : $I = \\left[\\frac{1}{12}\\sin(3x) + \\frac{3}{4}\\sin x\\right]_0^{\\pi/2} = \\frac{1}{12}(-1) + \\frac{3}{4}(1) = -\\frac{1}{12} + \\frac{9}{12} = \\frac{2}{3}$."
+            ],
+            "verification": "Pour $x = 0$, $\\frac{1}{4}(1) + \\frac{3}{4}(1) = 1 = \\cos^3(0)$ ; pour $x = \\frac{\\pi}{3}$, $\\frac{1}{4}(-1) + \\frac{3}{4}(0,5) = \\frac{1}{8} = (0,5)^3$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Racines $n$-ièmes dans $\\mathbb{C}$",
+      "introduction": [
+        "Grâce à la forme exponentielle, résoudre $z^n = Z$ pour tout entier $n \\ge 2$ devient un exercice systématique, accompagné d’une très belle interprétation géométrique (polygone régulier à $n$ sommets)."
       ],
-      "formules": [
-        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
-        "\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
-        "\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Racines $n$-ièmes de l’unité ($z^n = 1$)",
+          "contenu": [
+            "L’équation $z^n = 1$ ($n \\ge 2$) possède exactement $n$ solutions distinctes dans $\\mathbb{C}$ : $\\omega_k = e^{i\\frac{2k\\pi}{n}}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$.",
+            "Leurs points images sont les sommets d’un polygone régulier à $n$ côtés inscrit dans le cercle trigonométrique (pour $n = 3$, le triangle équilatéral de sommets $1, j, j^2$ avec $j = e^{i\\frac{2\\pi}{3}} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $1 + j + j^2 = 0$)."
+          ],
+          "formules": [
+            "z^n = 1 \\iff z_k = e^{i\\frac{2k\\pi}{n}}, \\quad k \\in \\{0, 1, \\dots, n - 1\\}, \\qquad \\sum_{k=0}^{n-1} z_k = 0"
+          ],
+          "demonstration": {
+            "titre": "Démonstration : la somme des racines $n$-ièmes de l’unité est nulle",
+            "etapes": [
+              "Posons $\\omega = e^{i\\frac{2\\pi}{n}}$ ($\\omega \\neq 1$ car $n \\ge 2$). Alors $z_k = \\omega^k$ pour $k = 0, \\dots, n - 1$.",
+              "Il s’agit de la somme d’une suite géométrique de raison $\\omega \\neq 1$ : $\\sum_{k=0}^{n-1} \\omega^k = \\frac{1 - \\omega^n}{1 - \\omega}$.",
+              "Or $\\omega^n = e^{i 2\\pi} = 1$, donc $1 - \\omega^n = 0$."
+            ],
+            "conclusion": "Ainsi $\\sum_{k=0}^{n-1} z_k = 0$ (l’origine $O$ est l’isobarycentre du polygone régulier)."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Racines $n$-ièmes d’un complexe non nul $Z = R e^{i\\alpha}$",
+          "contenu": [
+            "Pour résoudre $z^n = Z$ où $Z = R e^{i\\alpha}$ ($R > 0$), on pose $z = r e^{i\\theta}$ ($r > 0$). L’équation équivaut à $r^n = R$ (donc $r = R^{1/n} = \\sqrt[n]{R}$) et $n\\theta \\equiv \\alpha \\pmod{2\\pi}$, soit $\\theta = \\frac{\\alpha}{n} + \\frac{2k\\pi}{n}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$."
+          ],
+          "formules": [
+            "z^n = R e^{i\\alpha} \\iff z_k = \\sqrt[n]{R}\\,e^{i\\left(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n}\\right)}, \\quad k \\in \\{0, 1, \\dots, n - 1\\}"
+          ],
+          "exemple_resolu": {
+            "titre": "Résolution de $z^3 = 8i$ (type BAC S1/S2)",
+            "enonce": "Déterminer sous forme exponentielle puis algébrique les racines cubiques de $Z = 8i$.",
+            "etapes": [
+              "1) Forme exponentielle de $Z$ : $|8i| = 8 = 2^3$ et $\\arg(8i) = \\frac{\\pi}{2}$, donc $8i = 2^3 e^{i\\frac{\\pi}{2}}$.",
+              "2) On pose $z = r e^{i\\theta}$ : $r^3 = 2^3 \\implies r = 2$ et $3\\theta = \\frac{\\pi}{2} + 2k\\pi \\implies \\theta_k = \\frac{\\pi}{6} + \\frac{2k\\pi}{3}$ ($k \\in \\{0, 1, 2\\}$).",
+              "3) Les 3 solutions sont : $z_0 = 2e^{i\\frac{\\pi}{6}} = \\sqrt{3} + i$ ; $z_1 = 2e^{i\\frac{5\\pi}{6}} = -\\sqrt{3} + i$ ; $z_2 = 2e^{-i\\frac{\\pi}{2}} = -2i$."
+            ],
+            "verification": "$z_0 + z_1 + z_2 = (\\sqrt{3} - \\sqrt{3}) + (1 + 1 - 2)i = 0$ et $(-2i)^3 = -8i^3 = 8i$."
+          }
+        }
       ]
     }
   ],
@@ -99,167 +220,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Passage aux formes trigonométrique et exponentielle",
-      "enonce": "Dans une entreprise agroalimentaire a Dakar, on etudie des signaux electriques representes par des nombres complexes. Soit $z_1 = -1 + i$ et $z_2 = -\\sqrt{3} - i$. Determiner le module, un argument, la forme trigonometrique et la forme exponentielle de $z_1$ et de $z_2$.",
+      "titre": "Passer de la forme algébrique à la forme exponentielle",
+      "enonce": "Écrire sous forme exponentielle :\n1) $z_1 = -1 + i$\n2) $z_2 = -\\sqrt{3} - i$\n3) $z_3 = -3 e^{i\\frac{\\pi}{4}}$",
       "corrige_etapes": [
-        "Pour $z_1 = -1 + i$ : Module $r_1 = \\sqrt{(-1)^1 + 1^2} = \\sqrt{2}$.",
-        "On factorise par $\\sqrt{2}$ : $z_1 = \\sqrt{2}\\left(-\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
-        "L'argument $\\theta_1$ verifie $\\cos(\\theta_1) = -\\frac{\\sqrt{2}}{2}$ et $\\sin(\\theta_1) = \\frac{\\sqrt{2}}{2}$, soit $\\theta_1 \\equiv \\frac{3\\pi}{4} \\ [2\\pi]$.",
-        "Forme exponentielle de $z_1$ : $z_1 = \\sqrt{2} e^{i\\frac{3\\pi}{4}}$.",
-        "Pour $z_2 = -\\sqrt{3} - i$ : Module $r_2 = \\sqrt{(-\\sqrt{3})^2 + (-1)^2} = \\sqrt{3 + 1} = 2$.",
-        "On factorise par $2$ : $z_2 = 2\\left(-\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}\\right)$.",
-        "L'argument $\\theta_2$ verifie $\\cos(\\theta_2) = -\\frac{\\sqrt{3}}{2}$ et $\\sin(\\theta_2) = -\\frac{1}{2}$, soit $\\theta_2 \\equiv -\\frac{5\\pi}{6} \\ [2\\pi]$.",
-        "Forme exponentielle de $z_2$ : $z_2 = 2 e^{-i\\frac{5\\pi}{6}}$."
+        "1) $|z_1| = \\sqrt{2}$, $\\cos\\theta = -\\frac{\\sqrt{2}}{2}$, $\\sin\\theta = \\frac{\\sqrt{2}}{2} \\implies z_1 = \\sqrt{2}\\,e^{i\\frac{3\\pi}{4}}$.",
+        "2) $|z_2| = 2$, $\\cos\\theta = -\\frac{\\sqrt{3}}{2}$, $\\sin\\theta = -\\frac{1}{2} \\implies z_2 = 2 e^{-i\\frac{5\\pi}{6}}$.",
+        "3) $-3 = 3 e^{i\\pi} \\implies z_3 = 3 e^{i\\left(\\pi + \\frac{\\pi}{4}\\right)} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Calcul de quotient et de puissance",
-      "enonce": "Soit les nombres complexes $a = 2 e^{i\\frac{\\pi}{3}}$ et $b = \\sqrt{2} e^{i\\frac{\\pi}{4}}$. Calculer sous forme exponentielle le produit $ab$, le quotient $\\frac{a}{b}$, ainsi que $a^6$.",
+      "titre": "Valeurs exactes de $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\sin\\left(\\frac{\\pi}{12}\\right)$",
+      "enonce": "On pose $z_1 = \\sqrt{3} + i$ et $z_2 = 1 + i$.\n1) Calculer $Z = \\frac{z_1}{z_2}$ sous forme algébrique puis sous forme exponentielle.\n2) En déduire les valeurs exactes de $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\sin\\left(\\frac{\\pi}{12}\\right)$.",
       "corrige_etapes": [
-        "Calcul du produit : $ab = (2 \\times \\sqrt{2}) e^{i(\\frac{\\pi}{3} + \\frac{\\pi}{4})} = 2\\sqrt{2} e^{i\\frac{7\\pi}{12}}$ en mettant au meme denominateur.",
-        "Calcul du quotient : $\\frac{a}{b} = \\frac{2}{\\sqrt{2}} e^{i(\\frac{\\pi}{3} - \\frac{\\pi}{4})} = \\sqrt{2} e^{i\\frac{\\pi}{12}}$.",
-        "Calcul de la puissance : $a^6 = (2 e^{i\\frac{\\pi}{3}})^6 = 2^6 e^{i 6 \\times \\frac{\\pi}{3}} = 64 e^{i 2\\pi}$.",
-        "Puisque $e^{i2\\pi} = 1$, on obtient $a^6 = 64$."
+        "1) Forme algébrique : $Z = \\frac{(\\sqrt{3} + i)(1 - i)}{2} = \\frac{(\\sqrt{3} + 1) - i(\\sqrt{3} - 1)}{2}$. Forme exponentielle : $z_1 = 2e^{i\\frac{\\pi}{6}}$ et $z_2 = \\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$, donc $Z = \\frac{2}{\\sqrt{2}}e^{i(\\frac{\\pi}{6} - \\frac{\\pi}{4})} = \\sqrt{2}\\,e^{-i\\frac{\\pi}{12}}$.",
+        "2) En identifiant parties réelles et imaginaires : $\\sqrt{2}\\cos\\left(-\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{3} + 1}{2} \\implies \\cos\\left(\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$, et $\\sqrt{2}\\sin\\left(-\\frac{\\pi}{12}\\right) = -\\frac{\\sqrt{3} - 1}{2} \\implies \\sin\\left(\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{6} - \\sqrt{2}}{4}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Linéarisation trigonométrique",
-      "enonce": "Dans le cadre d'etudes de propagation d'ondes hertziennes a Thies, on souhaite lineariser l'expression $f(\\theta) = \\cos^3(\\theta)\\sin(\\theta)$. Utiliser les formules d'Euler pour exprimer $f(\\theta)$ en fonction de sinus multiples.",
+      "type": "Application",
+      "titre": "Calcul de puissances élevées par Moivre",
+      "enonce": "Calculer sous forme algébrique : $A = (1 + i)^{12}$ et $B = \\left(\\frac{1 + i\\sqrt{3}}{2}\\right)^{2025}$.",
       "corrige_etapes": [
-        "Rappel des formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
-        "On exprime le produit : $f(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^3 \\times \\left(\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}\\right)$.",
-        "Developpement du numerateur : $\\frac{1}{8 \\times 2i} (e^{i3\\theta} + 3e^{i\\theta} + 3e^{-i\\theta} + e^{-i3\\theta})(e^{i\\theta} - e^{-i\\theta})$.",
-        "On developpe le produit des parentheses : $(e^{i4\\theta} - e^{i2\\theta} + 3e^{i2\\theta} - 3 + 3 - 3e^{-i2\\theta} + e^{-i2\\theta} - e^{-i4\\theta}) = e^{i4\\theta} - e^{-i4\\theta} + 2(e^{i2\\theta} - e^{-i2\\theta})$.",
-        "En regroupant avec les sinus d'Euler : $f(\\theta) = \\frac{1}{16i} [2i\\sin(4\\theta) + 4i\\sin(2\\theta)] = \\frac{1}{8}\\sin(4\\theta) + \\frac{1}{4}\\sin(2\\theta)$."
+        "$1 + i = \\sqrt{2}\\,e^{i\\frac{\\pi}{4}} \\implies A = (\\sqrt{2})^{12} e^{i 3\\pi} = 2^6 (-1) = -64$.",
+        "$\\frac{1 + i\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$. Comme $2025 = 6 \\times 337 + 3$, $B = e^{i\\frac{2025\\pi}{3}} = e^{i 675\\pi} = e^{i\\pi} = -1$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Application géométrique et calculs complexes au Baccalauréat",
-      "enonce": "Le plan complexe est muni d'un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. On considere les points $A$, $B$ et $C$ d'affixes respectives $z_A = 2i$, $z_B = -\\sqrt{3} + i$ et $z_C = \\sqrt{3} + i$. \n1. Ecrire $z_A$, $z_B$ et $z_C$ sous forme exponentielle.\n2. Placer les points sur un schema etinterpreter la nature du triangle $ABC$.\n3. Calculer le rapport $\\frac{z_C - z_A}{z_B - z_A}$ et en deduire la nature precise du triangle $ABC$.",
+      "type": "Approfondissement",
+      "titre": "Linéarisation de $\\sin^4 x$ par les formules d’Euler",
+      "enonce": "Linéariser $\\sin^4 x$, puis en déduire la valeur de $\\int_0^{\\pi} \\sin^4 x\\,dx$.",
       "corrige_etapes": [
-        "1. Formes exponentielles : \n- Pour $z_A = 2i$ : module $2$, argument $\\frac{\\pi}{2}$, donc $z_A = 2 e^{i\\frac{\\pi}{2}}$.\n- Pour $z_B = -\\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{5\\pi}{6}$, donc $z_B = 2 e^{i\\frac{5\\pi}{6}}$.\n- Pour $z_C = \\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{\\pi}{6}$, donc $z_C = 2 e^{i\\frac{\\pi}{6}}$.",
-        "2. Schema : les trois points ont pour module 2, ils appartiennent au cercle de centre $O$ et de rayon 2.",
-        "3. Calcul du rapport : $z_C - z_A = \\sqrt{3} + i - 2i = \\sqrt{3} - i$.\n$z_B - z_A = -\\sqrt{3} + i - 2i = -\\sqrt{3} - i$.\nLe rapport $\\frac{\\sqrt{3} - i}{-\\sqrt{3} - i} = \\frac{2 e^{-i\\frac{\\pi}{6}}}{2 e^{-i\\frac{5\\pi}{6}}} = e^{i(\\frac{-\\pi}{6} - (-\\frac{5\\pi}{6}))} = e^{i\\frac{2\\pi}{3}}$.",
-        "Conclusion : Le module du rapport vaut 1 donc $AC = AB$, et l'argument vaut $\\frac{2\\pi}{3}$ donc le triangle $ABC$ est equilateral."
+        "$\\sin^4 x = \\left(\\frac{e^{ix} - e^{-ix}}{2i}\\right)^4 = \\frac{1}{16}\\left(e^{4ix} - 4e^{2ix} + 6 - 4e^{-2ix} + e^{-4ix}\\right)$.",
+        "$\\sin^4 x = \\frac{1}{16}\\left[2\\cos(4x) - 8\\cos(2x) + 6\\right] = \\frac{1}{8}\\cos(4x) - \\frac{1}{2}\\cos(2x) + \\frac{3}{8}$.",
+        "Sur $[0 ; \\pi]$, les intégrales de $\\cos(4x)$ et $\\cos(2x)$ sont nulles, donc $\\int_0^\\pi \\sin^4 x\\,dx = \\frac{3\\pi}{8}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Racines quatrièmes d’un complexe (type BAC S2)",
+      "enonce": "1) Résoudre dans $\\mathbb{C}$ l’équation $z^4 = -16$.\n2) Placer les 4 points images dans le plan complexe et préciser la nature du quadrilatère obtenu.",
+      "corrige_etapes": [
+        "1) $-16 = 16 e^{i\\pi} = 2^4 e^{i\\pi}$. On pose $z = r e^{i\\theta}$ : $r = 2$ et $\\theta_k = \\frac{\\pi}{4} + \\frac{k\\pi}{2}$ ($k \\in \\{0, 1, 2, 3\\}$).",
+        "Solutions : $z_0 = 2e^{i\\frac{\\pi}{4}} = \\sqrt{2} + i\\sqrt{2}$, $z_1 = 2e^{i\\frac{3\\pi}{4}} = -\\sqrt{2} + i\\sqrt{2}$, $z_2 = -\\sqrt{2} - i\\sqrt{2}$, $z_3 = \\sqrt{2} - i\\sqrt{2}$.",
+        "2) Les 4 points sont les sommets d’un carré inscrit dans le cercle de centre $O$ et de rayon $2$."
       ],
       "necessite_schema": true,
-      "description_schema": "Schema du plan complexe montrant le cercle de centre O et de rayon 2, avec les points A(2i), B(-\\sqrt{3}+i) et C(\\sqrt{3}+i) formant un triangle equilateral inscrit."
+      "description_schema": "Carré inscrit dans le cercle de centre O et de rayon 2 aux angles pi/4, 3pi/4, -3pi/4 et -pi/4."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Angle moitié et module/argument de $1 + e^{i\\theta}$ (type BAC S1)",
+      "enonce": "Soit $\\theta \\in ]0 ; 2\\pi[$. On pose $Z = 1 - e^{i\\theta}$.\n1) Factoriser $Z$ par $e^{i\\frac{\\theta}{2}}$ et montrer que $Z = 2\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\left(\\frac{\\theta - \\pi}{2}\\right)}$.\n2) Comme $\\theta \\in ]0 ; 2\\pi[$, quel est le signe de $\\sin\\left(\\frac{\\theta}{2}\\right)$ ? En déduire le module et un argument de $Z$.",
+      "corrige_etapes": [
+        "1) $Z = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} - e^{i\\frac{\\theta}{2}}\\right) = e^{i\\frac{\\theta}{2}}\\left(-2i\\sin\\frac{\\theta}{2}\\right)$. Comme $-i = e^{-i\\frac{\\pi}{2}}$, on obtient $Z = 2\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\left(\\frac{\\theta - \\pi}{2}\\right)}$.",
+        "2) Puisque $0 < \\frac{\\theta}{2} < \\pi$, on a $\\sin\\left(\\frac{\\theta}{2}\\right) > 0$. Ainsi $|Z| = 2\\sin\\left(\\frac{\\theta}{2}\\right)$ et $\\arg(Z) \\equiv \\frac{\\theta - \\pi}{2} \\pmod{2\\pi}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'argument principal du nombre complexe $z = -1$ ?",
-      "options": [
-        "0",
-        "\\frac{\\pi}{2}",
-        "\\pi",
-        "-\\frac{\\pi}{2}"
-      ],
+      "question": "Quel est le module de $e^{i\\theta}$ pour tout réel $\\theta$ ?",
+      "options": ["$\\theta$", "$0$", "$1$", "$e$"],
       "correctIndex": 2,
-      "explanation": "Le nombre $-1$ est sur l'axe reel negatif, son image a pour abscisse $-1$ et ordonnee $0$, son argument principal est donc $\\pi$."
+      "explanation": "$|e^{i\\theta}| = \\sqrt{\\cos^2\\theta + \\sin^2\\theta} = 1$."
     },
     {
-      "question": "Si $z_1 = r_1 e^{i\\theta_1}$ et $z_2 = r_2 e^{i\\theta_2}$, que vaut l'argument du produit $z_1 z_2$ ?",
-      "options": [
-        "\\theta_1 \\times \\theta_2",
-        "\\theta_1 + \\theta_2",
-        "\\theta_1 - \\theta_2",
-        "\\frac{\\theta_1}{\\theta_2}"
-      ],
+      "question": "Quelle est la forme exponentielle de $-i$ ?",
+      "options": ["$e^{i\\frac{\\pi}{2}}$", "$e^{-i\\frac{\\pi}{2}}$", "$e^{i\\pi}$", "$-e^{i\\frac{\\pi}{2}}$"],
       "correctIndex": 1,
-      "explanation": "Par les proprietes de la fonction exponentielle, $z_1 z_2 = r_1 r_2 e^{i(\\theta_1 + \\theta_2)}$, l'argument est donc la somme des arguments."
+      "explanation": "$\\cos(-\\pi/2) + i\\sin(-\\pi/2) = 0 - i = -i$."
     },
     {
-      "question": "Que vaut la quantite $e^{i\\pi}$ selon la formule d'Euler ?",
-      "options": [
-        "1",
-        "i",
-        "-1",
-        "-i"
-      ],
+      "question": "Quelle est la forme exponentielle de $-5 e^{i\\frac{\\pi}{6}}$ ?",
+      "options": ["$-5 e^{i\\frac{\\pi}{6}}$", "$5 e^{-i\\frac{\\pi}{6}}$", "$5 e^{-i\\frac{5\\pi}{6}}$", "$5 e^{i\\frac{5\\pi}{6}}$"],
       "correctIndex": 2,
-      "explanation": "$e^{i\\pi} = \\cos(\\pi) + i\\sin(\\pi) = -1 + i(0) = -1$, ce qui constitue l'identite d'Euler celebre."
+      "explanation": "$-5 e^{i\\frac{\\pi}{6}} = 5 e^{i(\\pi + \\frac{\\pi}{6})} = 5 e^{i\\frac{7\\pi}{6}} = 5 e^{-i\\frac{5\\pi}{6}}$."
     },
     {
-      "question": "Quelle est la formule de Moivre correcte pour tout entier $n$ ?",
-      "options": [
-        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
-        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta^n) + i\\sin(\\theta^n)",
-        "(\\cos(\\theta) + i\\sin(\\theta))^n = n\\cos(\\theta) + in\\sin(\\theta)",
-        "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta) - i\\sin(n\\theta)"
-      ],
-      "correctIndex": 0,
-      "explanation": "La formule de Moivre indique que la puissance $n$-ieme d'un nombre complexe de module 1 eleve son argument en le multipliant par $n$."
-    },
-    {
-      "question": "Comment s'exprime $\\cos(\\theta)$ a l'aide des exponentielles complexes (formule d'Euler) ?",
-      "options": [
-        "\\frac{e^{i\\theta} - e^{-i\\theta}}{2}",
-        "\\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
-        "\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}",
-        "e^{i\\theta} + e^{-i\\theta}"
-      ],
+      "question": "Si $\\arg(z) \\equiv \\frac{\\pi}{4}$ et $\\arg(z') \\equiv \\frac{\\pi}{6}$, que vaut $\\arg\\left(\\frac{z}{z'}\\right)$ ?",
+      "options": ["$\\frac{5\\pi}{12}$", "$\\frac{\\pi}{12}$", "$-\\frac{\\pi}{12}$", "$\\frac{3}{2}$"],
       "correctIndex": 1,
-      "explanation": "Par definition, $\\cos(\\theta)$ est la partie reelle de $e^{i\\theta}$, soit la demi-somme de $e^{i\\theta}$ et $e^{-i\\theta}$."
+      "explanation": "$\\arg(z/z') \\equiv \\frac{\\pi}{4} - \\frac{\\pi}{6} = \\frac{\\pi}{12} \\pmod{2\\pi}$."
     },
     {
-      "question": "Quel est le module du nombre complexe $z = 3 e^{-i\\frac{\\pi}{4}}$ ?",
-      "options": [
-        "-3",
-        "\\frac{\\pi}{4}",
-        "3",
-        "1"
-      ],
+      "question": "Quelle est la formule d’Euler pour $\\sin\\theta$ ?",
+      "options": ["$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$", "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2}$", "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$", "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}$"],
       "correctIndex": 2,
-      "explanation": "Dans l'ecriture exponentielle $r e^{i\\theta}$, le nombre reel positif $r$ represente directement le module, donc ici $r = 3$."
+      "explanation": "Ne jamais oublier le $i$ au dénominateur : $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$."
+    },
+    {
+      "question": "Que donne la formule de Moivre pour $(\\cos\\theta + i\\sin\\theta)^4$ ?",
+      "options": ["$\\cos^4\\theta + i\\sin^4\\theta$", "$4(\\cos\\theta + i\\sin\\theta)$", "$\\cos(4\\theta) + i\\sin(4\\theta)$", "$\\cos(4\\theta) - i\\sin(4\\theta)$"],
+      "correctIndex": 2,
+      "explanation": "$(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$."
+    },
+    {
+      "question": "Combien l’équation $z^5 = 1$ possède-t-elle de solutions distinctes dans $\\mathbb{C}$ ?",
+      "options": ["$1$", "$2$", "$5$", "Une infinité"],
+      "correctIndex": 2,
+      "explanation": "L’équation $z^n = 1$ possède exactement $n$ solutions distinctes dans $\\mathbb{C}$."
+    },
+    {
+      "question": "Que vaut la somme $1 + j + j^2$ où $j = e^{i\\frac{2\\pi}{3}}$ ?",
+      "options": ["$1$", "$0$", "$3$", "$-1$"],
+      "correctIndex": 1,
+      "explanation": "La somme de toutes les racines $n$-ièmes de l’unité ($n \\ge 2$) est toujours nulle."
+    },
+    {
+      "question": "Quelle est la forme exponentielle de $1 + i$ ?",
+      "options": ["$2 e^{i\\frac{\\pi}{4}}$", "$\\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$", "$\\sqrt{2}\\,e^{-i\\frac{\\pi}{4}}$", "$e^{i\\frac{\\pi}{4}}$"],
+      "correctIndex": 1,
+      "explanation": "$|1 + i| = \\sqrt{2}$ et $\\cos\\theta = \\sin\\theta = \\frac{\\sqrt{2}}{2} \\implies \\theta = \\frac{\\pi}{4}$."
+    },
+    {
+      "question": "Quel est un argument de $\\bar{z}$ si $\\arg(z) \\equiv \\frac{\\pi}{3} \\pmod{2\\pi}$ ?",
+      "options": ["$\\frac{\\pi}{3}$", "$-\\frac{\\pi}{3}$", "$\\frac{4\\pi}{3}$", "$\\frac{2\\pi}{3}$"],
+      "correctIndex": 1,
+      "explanation": "$\\arg(\\bar{z}) \\equiv -\\arg(z) \\equiv -\\frac{\\pi}{3} \\pmod{2\\pi}$."
+    },
+    {
+      "question": "Que vaut $e^{i\\pi} + 1$ ?",
+      "options": ["$2$", "$0$", "$2i$", "$-1$"],
+      "correctIndex": 1,
+      "explanation": "$e^{i\\pi} = \\cos\\pi + i\\sin\\pi = -1$, donc $e^{i\\pi} + 1 = 0$ (identité d’Euler)."
+    },
+    {
+      "question": "Quel polygone forment les images des racines $6$-ièmes de l’unité ?",
+      "options": ["Un carré", "Un pentagone régulier", "Un hexagone régulier", "Un triangle équilatéral"],
+      "correctIndex": 2,
+      "explanation": "Les $6$ racines $6$-ièmes de l’unité forment un hexagone régulier inscrit dans le cercle unité."
     }
   ],
   "fiche_memo": [
-    "Forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ avec $r > 0$.",
-    "Forme exponentielle : $z = r e^{i\\theta}$ ou $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$.",
-    "Produit et quotient : $\\arg(z_1 z_2) \\equiv \\arg(z_1) + \\arg(z_2) \\ [2\\pi]$ et $\\arg\\left(\\frac{z_1}{z_2}\\right) \\equiv \\arg(z_1) - \\arg(z_2) \\ [2\\pi]$.",
-    "Forme de Moivre : $(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
-    "Formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
-    "Conjugue et exponentielle : $\\bar{z} = r e^{-i\\theta}$ et $|z|^2 = z\\bar{z}$."
+    "Forme exponentielle : $z = r e^{i\\theta} = r(\\cos\\theta + i\\sin\\theta)$ avec $r = |z| > 0$, $\\cos\\theta = \\frac{a}{r}$, $\\sin\\theta = \\frac{b}{r}$.",
+    "Valeurs clés : $1 = e^{i0}$, $-1 = e^{i\\pi}$, $i = e^{i\\frac{\\pi}{2}}$, $-i = e^{-i\\frac{\\pi}{2}}$.",
+    "Arguments : $\\arg(zz') = \\arg z + \\arg z'$, $\\arg(z/z') = \\arg z - \\arg z'$, $\\arg(z^n) = n\\arg z$, $\\arg(\\bar{z}) = -\\arg z$.",
+    "Moivre : $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+    "Euler : $\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$ (pour linéariser).",
+    "Racines $n$-ièmes de $R e^{i\\alpha}$ : $z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ ($k = 0, \\dots, n - 1$)."
   ],
   "lexique": [
-    {
-      "terme": "Argument",
-      "definition": "Mesure en radians de l'angle oriente entre le vecteur unitaire reel et le vecteur image d'un nombre complexe non nul."
-    },
-    {
-      "terme": "Forme exponentielle",
-      "definition": "Ecriture d'un nombre complexe non nul sous la forme $r e^{i\\theta}$ ou $r$ est le module et $\\theta$ l'argument."
-    },
-    {
-      "terme": "Formule de Moivre",
-      "definition": "Relation liant les puissances entieres d'un nombre complexe de module 1 a la multiplication de son argument."
-    },
-    {
-      "terme": "Formules d'Euler",
-      "definition": "Identites exprimant les fonctions trigonometriques $\\cos$ et $\\sin$ a l'aide d'exponentielles imaginaires pures."
-    },
-    {
-      "terme": "Linearisation",
-      "definition": "Operation trigonometrique consistant a transformer un produit de puissances de $\\cos$ et $\\sin$ en une somme de sinus ou cosinus d'arcs multiples."
-    },
-    {
-      "terme": "Module",
-      "definition": "Distance séparant l'origine du plan complexe du point image associe au nombre complexe."
-    }
+    { "terme": "Argument $\\arg(z)$", "definition": "Mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$ pour $z \\neq 0$, définie modulo $2\\pi$." },
+    { "terme": "Forme exponentielle", "definition": "Écriture $z = r e^{i\\theta}$ avec $r > 0$ (module) et $\\theta \\in \\mathbb{R}$ (argument)." },
+    { "terme": "Formule de Moivre", "definition": "Identité $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$ pour tout $n \\in \\mathbb{Z}$." },
+    { "terme": "Formules d’Euler", "definition": "Expressions de $\\cos\\theta$ et $\\sin\\theta$ à l’aide de $e^{i\\theta}$ et $e^{-i\\theta}$." },
+    { "terme": "Linéarisation", "definition": "Transformation d’une puissance $\\cos^n x$ ou $\\sin^n x$ en somme de $\\cos(kx)$ et $\\sin(kx)$." },
+    { "terme": "Racines $n$-ièmes de l’unité", "definition": "Les $n$ solutions $e^{i\\frac{2k\\pi}{n}}$ de $z^n = 1$, sommets d’un polygone régulier à $n$ côtés." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Analyse et Geometrie",
-  "resume_court": "Approfondissement des nombres complexes : etude detaillee de l'argument, de la forme exponentielle, et application des formules de Moivre et d'Euler pour la resolution d'exercices et la linearisation."
+  "flashcards": [
+    { "tag": "Piège", "front": "Pourquoi $-3 e^{i\\frac{\\pi}{4}}$ n’est-il PAS une forme exponentielle ?", "back": "Parce que le module doit être STRICTEMENT POSITIF : $-3 e^{i\\frac{\\pi}{4}} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$." },
+    { "tag": "Euler", "front": "Quelles sont les deux formules d’Euler ?", "back": "$\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$." },
+    { "tag": "Moivre", "front": "Comment exprimer $\\cos(3\\theta)$ avec Moivre ?", "back": "On prend la partie réelle de $(\\cos\\theta + i\\sin\\theta)^3$ : $\\cos(3\\theta) = 4\\cos^3\\theta - 3\\cos\\theta$." },
+    { "tag": "Angle moitié", "front": "Comment factoriser $1 + e^{i\\theta}$ ?", "back": "$1 + e^{i\\theta} = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}$." },
+    { "tag": "Racines n-ièmes", "front": "Quelles sont les $n$ solutions de $z^n = R e^{i\\alpha}$ ($R > 0$) ?", "back": "$z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$." },
+    { "tag": "Unité", "front": "Que vaut la somme des $n$ racines $n$-ièmes de l’unité ($n \\ge 2$) ?", "back": "Toujours $0$ (car $\\frac{1 - \\omega^n}{1 - \\omega} = 0$)." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -48819,132 +48819,299 @@ export const GENERATED_CHAPTERS_RAW = [
   {
     "id": "tle-maths-02-derivabilite-taf",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 2,
     "titre_chapitre": "Dérivabilité, inégalité des accroissements finis et études",
-    "duree_heures": 8,
+    "resume_court": "Dérivabilité en un point (à gauche, à droite, demi-tangentes), dérivation des fonctions composées et réciproques, dérivées successives, concavité et points d’inflexion, théorème et inégalité des accroissements finis (TAF / IAF).",
+    "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Utiliser la derivee seconde f'' pour determiner la concavite et les points d'inflexion",
-      "Enoncer et appliquer l'inegalite des accroissements finis (IAF) pour encadrer f(b) - f(a)",
-      "Maitriser les derivees des fonctions composees et reciproques"
+      "Étudier la dérivabilité d’une fonction en un point $x_0$ (y compris à gauche et à droite) et interpréter géométriquement le résultat (tangente, demi-tangentes, point anguleux, tangente verticale).",
+      "Calculer la dérivée d’une fonction composée $g \\circ u$, d’une puissance $u^n$, de $\\sqrt{u}$ et de la bijection réciproque $f^{-1}$.",
+      "Utiliser la dérivée seconde $f''$ pour étudier la concavité d’une courbe et déterminer ses points d’inflexion.",
+      "Énoncer et appliquer le théorème des accroissements finis (TAF) et l’inégalité des accroissements finis (IAF) pour démontrer des inégalités ou étudier la convergence d’une suite $u_{n+1} = f(u_n)$."
     ],
     "prerequis": [
-      "Notion de derivee premiere et interpretation geometrique",
-      "Theoreme des accroissements finis (TAF)",
-      "Continuite sur un intervalle et theoreme des valeurs intermediaires"
+      "Tableau des dérivées usuelles et règles de dérivation (somme, produit, quotient) de Première.",
+      "Calcul de limites (levée des formes indéterminées $\\frac{0}{0}$ et taux d’accroissement).",
+      "Continuité et théorème de la bijection réciproque (Chapitre 1)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $f(x) = (2x - 1)^3$, que vaut $f'(x)$ ?",
+        "options": [
+          "$3(2x - 1)^2$",
+          "$6(2x - 1)^2$",
+          "$2(2x - 1)^2$",
+          "$6(2x - 1)^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par la formule $(u^n)' = n u' u^{n-1}$ avec $u(x) = 2x - 1$ et $u'(x) = 2$ : $f'(x) = 3 \\times 2 (2x - 1)^2 = 6(2x - 1)^2$."
+      },
+      {
+        "question": "Quelle est l’équation de la tangente à $(\\mathcal{C}_f)$ au point d’abscisse $x_0$ ?",
+        "options": [
+          "$y = f(x_0)(x - x_0) + f'(x_0)$",
+          "$y = f'(x_0)(x - x_0) + f(x_0)$",
+          "$y = f'(x_0)x + f(x_0)$",
+          "$y = f'(x)(x - x_0)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La tangente en $x_0$ passe par $(x_0 ; f(x_0))$ avec pour coefficient directeur $f'(x_0)$ : $y = f'(x_0)(x - x_0) + f(x_0)$."
+      },
+      {
+        "question": "La fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable en $0$ ?",
+        "options": [
+          "Oui, $f'(0) = 0$",
+          "Oui, $f'(0) = 1$",
+          "Non, car $\\lim_{x \\to 0^+} \\frac{\\sqrt{x}}{x} = +\\infty$",
+          "Non, car elle n’est pas continue en $0$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\frac{\\sqrt{x} - 0}{x - 0} = \\frac{1}{\\sqrt{x}} \\xrightarrow[x \\to 0^+]{} +\\infty$ : la courbe admet une demi-tangente verticale en $0$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Derivation des fonctions composees et reciproques",
-        "explication_complete": [
-          "L'etude des fonctions mathematiques necessite souvent d'analyser des combinaisons complexes de fonctions usuelles. La maitrise de la derivation des fonctions composees et des fonctions reciproques est un outil fondamental pour l'analyse mathematique en classe de terminale.",
-          "Soit $u$ une fonction definie et derivable sur un intervalle $I$ a valeurs dans un intervalle $J$, et soit $f$ une fonction definie et derivable sur $J$. La fonction composee $f \\circ u$ definie par $(f \\circ u)(x) = f(u(x))$ est derivable sur $I$. Sa derivee s'exprime a l'aide du produit de la derivee de $f$ evaluee en $u(x)$ et de la derivee de $u$ en $x$.",
-          "Concernant les fonctions reciproques, si une fonction $f$ est continue et strictement monotone sur un intervalle $I$, elle realise une bijection de $I$ vers $J = f(I)$. Sa fonction reciproque $f^{-1}$ est alors continue sur $J$, et elle est derivable en tout point $y_0 = f(x_0)$ ou la derivee de $f$ en $x_0$ est non nulle. La pente de la tangente a la courbe de la fonction reciproque est l'inverse de la pente de la tangente a la courbe de la fonction directe au point symetrique par rapport a la premiere bissectrice."
+        "titre": "1. Dérivabilité en un point et interprétation géométrique",
+        "introduction": [
+          "Avant de calculer une dérivée par les formules, il faut savoir étudier la dérivabilité en un point particulier (borne de domaine, point de raccordement d’une fonction définie par morceaux ou d’une valeur absolue) à l’aide du taux d’accroissement."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Derivation d'une fonction composee",
-            "contenu": "Si $u$ est derivable sur $I$ et $f$ derivable sur $u(I)$, alors la fonction $f \\circ u$ est derivable sur $I$ et on a pour tout $x \\in I$ : $(f \\circ u)'(x) = u'(x) \\times f'(u(x))$.",
-            "conclusion": "Dans le cas particulier ou $f(x) = (u(x))^n$ avec $n \\in \\mathbb{Z}^*$, on obtient : $((u)^n)' = n \\cdot u' \\cdot u^{n-1}$."
+            "numero": "1.1",
+            "titre": "Nombre dérivé, dérivabilité à gauche et à droite",
+            "contenu": [
+              "Soit $f$ définie sur un intervalle $I$ contenant $x_0$. On dit que $f$ est dérivable en $x_0$ si le taux d’accroissement $\\tau(x) = \\frac{f(x) - f(x_0)}{x - x_0}$ admet une limite FINIE $\\ell \\in \\mathbb{R}$ lorsque $x \\to x_0$. Cette limite est le nombre dérivé $f'(x_0)$.",
+              "Lorsque $f$ change d’expression en $x_0$, on calcule séparément la limite à gauche $f'_g(x_0)$ et la limite à droite $f'_d(x_0)$. La fonction $f$ est dérivable en $x_0$ si et seulement si $f'_g(x_0)$ et $f'_d(x_0)$ existent, sont finis et sont ÉGAUX."
+            ],
+            "formules": [
+              "f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0} = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}",
+              "f \\text{ dérivable en } x_0 \\iff f'_g(x_0) = f'_d(x_0) \\in \\mathbb{R}"
+            ],
+            "tableau": {
+              "headers": [
+                "Limite du taux d’accroissement en $x_0$",
+                "Dérivabilité en $x_0$",
+                "Interprétation graphique sur $(\\mathcal{C}_f)$"
+              ],
+              "rows": [
+                [
+                  "Limite finie unique $\\ell$",
+                  "Dérivable ($f'(x_0) = \\ell$)",
+                  "Tangente d’équation $y = \\ell(x - x_0) + f(x_0)$"
+                ],
+                [
+                  "$f'_g(x_0) \\neq f'_d(x_0)$ (tous deux finis)",
+                  "Non dérivable en $x_0$",
+                  "Point anguleux : deux demi-tangentes de pentes distinctes"
+                ],
+                [
+                  "Limite infinie ($+\\infty$ ou $-\\infty$)",
+                  "Non dérivable en $x_0$",
+                  "Tangente (ou demi-tangente) verticale $x = x_0$"
+                ]
+              ]
+            },
+            "attention": "Ne jamais appliquer directement les formules de dérivation en un point où un radical $\\sqrt{u(x)}$ ou une valeur absolue $|u(x)|$ s’annule : il faut impérativement revenir à la limite du taux d’accroissement !"
           },
           {
-            "type": "REGLE",
-            "titre": "Derivation d'une fonction reciproque",
-            "contenu": "Soit $f$ une fonction bijective, strictement monotone et derivable sur un intervalle $I$. Si pour un reel $x_0 \\in I$, on a $f'(x_0) \\neq 0$, alors la fonction reciproque $f^{-1}$ est derivable en $y_0 = f(x_0)$ et : $(f^{-1})'(y_0) = \\frac{1}{f'(x_0)} = \\frac{1}{f'(f^{-1}(y_0))}$.",
-            "conclusion": "Les courbes representatives de $f$ et $f^{-1}$ dans un repere orthonorme sont symetriques par rapport a la droite d'equation $y = x$."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de derivees de fonctions composees",
-            "contenu": "Calculons la derivee de la fonction $f$ definie sur $\\mathbb{R}$ par $f(x) = \\sin(3x^2 + 5x - 2)$.",
-            "enonce": "Posons $u(x) = 3x^2 + 5x - 2$. La fonction $u$ est derivable sur $\\mathbb{R}$ et $u'(x) = 6x + 5$. La fonction $g(x) = \\sin(x)$ est derivable sur $\\mathbb{R}$ avec $g'(x) = \\cos(x)$. Ainsi, $f = g \\circ u$. En appliquant la regle de derivation des fonctions composees : $f'(x) = u'(x) \\times g'(u(x)) = (6x + 5)\\cos(3x^2 + 5x - 2)$. Cherchons egalement la derivee de $h(x) = \\ln(2x + 1)$ sur $\\]-1/2, +\\infty[$. Avec $u(x) = 2x+1$, $u'(x) = 2$, on a $h'(x) = \\frac{2}{2x+1}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Domaine de derivabilite vs Domaine de definition",
-            "contenu": "Le calcul formel d'une derivee ne suffit pas. Il faut imperativement determiner le sous-ensemble ou la fonction est reellement derivable. Par exemple, la fonction $x \\mapsto \\sqrt{x}$ est definie sur $[0, +\\infty[$ mais n'est pas derivable en $0$ car son taux d'accroissement tend vers $+\\infty$ en $0$.",
-            "conclusion": "Toujours preciser l'ensemble de derivabilite avant de calculer l'expression de la fonction derivee."
+            "numero": "1.2",
+            "titre": "Exemples types : point anguleux et demi-tangente verticale",
+            "contenu": [
+              "Au Baccalauréat sénégalais, les fonctions comportant $\\sqrt{x^2 - 1}$, $|x - 2|$ ou une définition par morceaux comportent presque toujours une question sur la dérivabilité au point de raccordement et le tracé des demi-tangentes."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple 1 (Demi-tangente verticale) : $f(x) = x\\sqrt{x}$ vs $g(x) = \\sqrt{x - 1}$",
+                "enonce": "Étudier la dérivabilité en $1^+$ de $g(x) = \\sqrt{x - 1}$.",
+                "etapes": [
+                  "$g(1) = 0$. Pour $x > 1$, $\\frac{g(x) - g(1)}{x - 1} = \\frac{\\sqrt{x - 1}}{x - 1} = \\frac{1}{\\sqrt{x - 1}}$.",
+                  "Lorsque $x \\to 1^+$, $\\sqrt{x - 1} \\to 0^+$, donc $\\lim_{x \\to 1^+} \\frac{g(x) - g(1)}{x - 1} = +\\infty$."
+                ],
+                "conclusion": "$g$ n’est pas dérivable à droite en $1$ ; $(\\mathcal{C}_g)$ admet au point $A(1 ; 0)$ une demi-tangente verticale dirigée vers le haut."
+              },
+              {
+                "titre": "Exemple 2 (Point anguleux) : $f(x) = |x^2 - 1|$ en $x_0 = 1$",
+                "enonce": "Étudier la dérivabilité de $f(x) = |x^2 - 1|$ en $x_0 = 1$.",
+                "etapes": [
+                  "$f(1) = 0$. Pour $x > 1$, $x^2 - 1 > 0$, donc $\\frac{f(x) - f(1)}{x - 1} = \\frac{(x - 1)(x + 1)}{x - 1} = x + 1 \\xrightarrow[1^+]{} 2 = f'_d(1)$.",
+                  "Pour $0 < x < 1$, $x^2 - 1 < 0$, donc $f(x) = -(x^2 - 1)$ et $\\frac{f(x) - f(1)}{x - 1} = -(x + 1) \\xrightarrow[1^-]{} -2 = f'_g(1)$."
+                ],
+                "conclusion": "Comme $f'_g(1) = -2 \\neq 2 = f'_d(1)$, $f$ n’est pas dérivable en $1$ : le point $B(1 ; 0)$ est un point anguleux."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "(f \\circ u)'(x) = u'(x) \\cdot f'(u(x))",
-          "(f^{-1})'(y_0) = \\frac{1}{f'(f^{-1}(y_0))}",
-          "(\\ln(u))' = \\frac{u'}{u}",
-          "(e^{u})' = u' \\cdot e^{u}"
         ]
       },
       {
-        "titre": "2. Concavite, convexite et points d'inflexion",
-        "explication_complete": [
-          "L'etude des variations d'une fonction via sa derivee premiere $f'$ renseigne sur le sens de variation. Pour aller plus loin dans la description geometrique de la courbe representative $\\mathcal{C}_f$, l'utilisation de la derivee seconde $f''$ est indispensable.",
-          "Une fonction $f$ est dite convexe sur un intervalle $I$ si sa courbe representative se situe au-dessus de chacune de ses tangentes sur cet intervalle. Geometriquement, la pente de la tangente augmente lorsque $x$ augmente, ce qui se traduit par une derivee premiere croissante, soit une derivee seconde positive ou nulle ($f'' \\ge 0$).",
-          "Inversement, une fonction est dite concave si sa courbe est situee en dessous de ses tangentes, ce qui correspond a une derivee seconde negative ou nulle ($f'' \\le 0$). Un point d'inflexion est un point ou la courbe traverse sa tangente, marquant un changement de concavite (passage de convexe a concave ou vice-versa). En ce point, la derivee seconde s'annule en changeant de signe."
+        "titre": "2. Dérivation des fonctions composées, réciproques et dérivées successives",
+        "introduction": [
+          "En Terminale, les fonctions étudiées sont rarement simples : elles combinent racines carrées, puissances, trigonométrie, logarithmes et exponentielles. La règle de dérivation en chaîne (composée) est l’outil central."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Caracterisation par la derivee seconde",
-            "contenu": "Soit $f$ une fonction deux fois derivable sur un intervalle $I$. 1. Si pour tout $x \\in I$, $f''(x) \\ge 0$, alors $f$ est convexe sur $I$. 2. Si pour tout $x \\in I$, $f''(x) \\le 0$, alors $f$ est concave sur $I$.",
-            "conclusion": "Si $f''(x)$ s'annule en changeant de signe en un point $x_0$, alors le point de la courbe d'abscisse $x_0$ est un point d'inflexion."
+            "numero": "2.1",
+            "titre": "Dérivée d’une fonction composée $(g \\circ u)'$",
+            "contenu": [
+              "Si $u$ est dérivable sur $I$ à valeurs dans $J$, et $g$ est dérivable sur $J$, alors la fonction composée $f = g \\circ u$ est dérivable sur $I$ et sa dérivée vaut $f'(x) = u'(x) \\cdot g'(u(x))$.",
+              "Toutes les formules usuelles de Terminale découlent directement de cette règle fondamentale : il est crucial de ne jamais oublier le facteur $u'(x)$ en tête !"
+            ],
+            "formules": [
+              "(g \\circ u)' = u' \\cdot (g' \\circ u)",
+              "(u^n)' = n\\,u'\\,u^{n-1} \\quad (n \\in \\mathbb{Z}^*), \\qquad (\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}} \\quad (u > 0)",
+              "(\\cos u)' = -u'\\sin u, \\qquad (\\sin u)' = u'\\cos u, \\qquad (\\tan u)' = \\frac{u'}{\\cos^2 u} = u'(1 + \\tan^2 u)"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ pour $u > 0$",
+              "etapes": [
+                "On pose $g(X) = \\sqrt{X}$ (dérivable sur $]0 ; +\\infty[$ avec $g'(X) = \\frac{1}{2\\sqrt{X}}$).",
+                "Par le théorème de dérivation d’une composée, $(g \\circ u)'(x) = u'(x) \\cdot g'(u(x)) = u'(x) \\cdot \\frac{1}{2\\sqrt{u(x)}} = \\frac{u'(x)}{2\\sqrt{u(x)}}$."
+              ],
+              "conclusion": "Sur tout intervalle où $u$ est dérivable et strictement positive, $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$."
+            },
+            "attention": "Erreur très fréquente : oublier le facteur $u'(x)$ (par exemple écrire $(\\cos(3x))' = -\\sin(3x)$ au lieu de $-3\\sin(3x)$)."
           },
           {
-            "type": "METHODE",
-            "titre": "Recherche des points d'inflexion",
-            "contenu": "Pour determiner la concavite et eventuellement les points d'inflexion d'une fonction $f$ : 1. Calculer la derivee premiere $f'(x)$. 2. Calculer la derivee seconde $f''(x)$. 3. Etudier le signe de $f''(x)$ sur le domaine de definition. 4. Conclure sur les intervalles de convexite et de concavite, et identifier les points ou $f''(x)$ s'annule en changeant de signe.",
-            "conclusion": "Rediger un tableau de signes pour $f''(x)$ et un tableau de variations complet incluant la ligne de concavite."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Etude de la concavite d'un polynome",
-            "contenu": "Soit $f$ la fonction definie sur $\\mathbb{R}$ par $f(x) = x^3 - 3x^2 + 2x - 1$. Determinons sa concavite et ses points d'inflexion.",
-            "enonce": "La fonction $f$ est deux fois derivable sur $\\mathbb{R}$. On a $f'(x) = 3x^2 - 6x + 2$. Puis $f''(x) = 6x - 6 = 6(x - 1)$. Etudions le signe de $f''(x)$ : si $x < 1$, $f''(x) < 0$ donc $f$ est concave sur $\\]-\\infty, 1]$. Si $x > 1$, $f''(x) > 0$ donc $f$ est convexe sur $[1, +\\infty[$. Pour $x = 1$, $f''(1) = 0$ et $f''(x)$ change de signe en $1$. Le point $A(1, f(1))$ soit $A(1, -1)$ est donc un point d'inflexion pour la courbe de $f$."
+            "numero": "2.2",
+            "titre": "Dérivées successives, concavité et points d’inflexion",
+            "contenu": [
+              "Lorsque $f'$ est elle-même dérivable sur $I$, sa dérivée est notée $f''$ (ou $f^{(2)}$) : c’est la dérivée seconde de $f$. Plus généralement, la dérivée $n$-ième est définie par récurrence par $f^{(n)} = (f^{(n-1)})'$.",
+              "Le signe de $f''$ renseigne sur la concavité de la courbe $(\\mathcal{C}_f)$ : si $f'' \\ge 0$ sur $I$, $f$ est convexe (courbe au-dessus de ses tangentes) ; si $f'' \\le 0$ sur $I$, $f$ est concave (courbe en dessous de ses tangentes). Si $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE, alors le point $I(x_0 ; f(x_0))$ est un point d’inflexion : la courbe traverse sa tangente en $I$."
+            ],
+            "formules": [
+              "f''(x) \\ge 0 \\implies f \\text{ convexe (courbe au-dessus des tangentes)}",
+              "f''(x_0) = 0 \\text{ et } f'' \\text{ change de signe en } x_0 \\implies I(x_0 ; f(x_0)) \\text{ est un point d’inflexion}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Point d’inflexion de $f(x) = x^3 - 3x^2 + 4x + 1$",
+                "enonce": "Déterminer la concavité et l’éventuel point d’inflexion de $(\\mathcal{C}_f)$.",
+                "etapes": [
+                  "$f'(x) = 3x^2 - 6x + 4$, puis $f''(x) = 6x - 6 = 6(x - 1)$.",
+                  "$f''(x) < 0$ sur $]-\\infty ; 1[$ (concave) et $f''(x) > 0$ sur $]1 ; +\\infty[$ (convexe).",
+                  "$f''$ s’annule en changeant de signe en $x = 1$, et $f(1) = 1 - 3 + 4 + 1 = 3$."
+                ],
+                "conclusion": "Le point $I(1 ; 3)$ est l’unique point d’inflexion de $(\\mathcal{C}_f)$."
+              }
+            ],
+            "attention": "Attention : $f''(x_0) = 0$ ne suffit PAS pour conclure à un point d’inflexion ! Pour $f(x) = x^4$, $f''(x) = 12x^2$ s’annule en $0$ sans changer de signe : il n’y a PAS de point d’inflexion en $0$."
           }
-        ],
-        "formules": [
-          "f''(x) = \\left(f'(x)\\right)'",
-          "\\text{Convexite : } f''(x) \\ge 0",
-          "\\text{Concavite : } f''(x) \\le 0"
         ]
       },
       {
-        "titre": "3. Theoreme des accroissements finis et inegalite des accroissements finis",
-        "explication_complete": [
-          "Les outils du calcul differential trouvent l'une de leurs applications les plus puissantes dans l'encadrement des variations globales d'une fonction a partir de l'estimation locale de sa derivee. Le Theoreme des Accroissements Finis (TAF) et son corollaire l'Inegalite des Accroissements Finis (IAF) constituent des piliers de l'analyse mathematique.",
-          "Le TAF enonce que si une fonction $f$ est continue sur un intervalle ferme $[a, b]$ et derivable sur l'intervalle ouvert $]$, alors il existe au moins un reel $c$ dans $]a, b[$ tel que la pente de la secante joignant les points $(a, f(a))$ et $(b, f(b))$ soit egale a la pente de la tangente en $c$, c'est-à-dire $f'(c) = \\frac{f(b) - f(a)}{b - a}$.",
-          "En pratique, si la derivee d'une fonction est bornee sur un intervalle par deux constantes $m$ et $M$ telles que $m \\le f'(x) \\le M$, l'inegalite des accroissements finis permet d'encadrer directement la difference $f(b) - f(a)$ pour tous points $a$ et $b$ de cet intervalle. Cet encadrement est extremement utile pour demontrer des INEGALITES, etudier la convergence de suites numeriques ou verifier des proprietes de Lipschitz."
+        "titre": "3. Théorème et Inégalité des Accroissements Finis (TAF & IAF)",
+        "introduction": [
+          "L’inégalité des accroissements finis (IAF) relie l’écart $|f(b) - f(a)|$ entre deux valeurs de la fonction à la borne de sa dérivée $|f'(x)|$. C’est un outil puissant au BAC S1/S2 pour encadrer des fonctions et démontrer la convergence rapide des suites récurrentes $u_{n+1} = f(u_n)$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Theoreme des Accroissements Finis (TAF)",
-            "contenu": "Soit $f$ une fonction continue sur $[a, b]$ et derivable sur $]]a, b[[$. Il existe alors au moins un reel $c \\in ]a, b[$ tel que : $f(b) - f(a) = f'(c)(b - a)$.",
-            "conclusion": "Ce theoreme generalise le role de Rolle et possede une interpretation cinematique evidente : la vitesse instantanee egale a un moment donne la vitesse moyenne sur le trajet."
+            "numero": "3.1",
+            "titre": "Théorème de Rolle et Théorème des Accroissements Finis (TAF)",
+            "contenu": [
+              "Théorème de Rolle : si $f$ est continue sur $[a ; b]$, dérivable sur $]a ; b[$ et vérifie $f(a) = f(b)$, alors il existe au moins un réel $c \\in ]a ; b[$ tel que $f'(c) = 0$ (tangente horizontale).",
+              "Théorème des Accroissements Finis (TAF) : si $f$ est continue sur $[a ; b]$ et dérivable sur $]a ; b[$, alors il existe au moins un réel $c \\in ]a ; b[$ tel que $f(b) - f(a) = f'(c)(b - a)$. Géométriquement, il existe au moins un point de la courbe où la tangente est parallèle à la corde $(AB)$."
+            ],
+            "formules": [
+              "\\exists\\, c \\in ]a ; b[, \\qquad f(b) - f(a) = f'(c)(b - a)"
+            ],
+            "demonstration": {
+              "titre": "Déduction de l’Inégalité des Accroissements Finis (IAF) à partir du TAF",
+              "etapes": [
+                "Supposons que pour tout $x \\in [a ; b]$, $m \\le f'(x) \\le M$ (ou $|f'(x)| \\le k$).",
+                "D’après le TAF, il existe $c \\in ]a ; b[$ tel que $f(b) - f(a) = f'(c)(b - a)$.",
+                "Comme $b - a > 0$, on multiplie l’encadrement $m \\le f'(c) \\le M$ par $(b - a)$ : $m(b - a) \\le f(b) - f(a) \\le M(b - a)$.",
+                "Dans le cas $|f'(c)| \\le k$, on obtient en valeur absolue $|f(b) - f(a)| \\le k|b - a|$ (vrai même si $a > b$)."
+              ],
+              "conclusion": "Si $|f'(x)| \\le k$ sur un intervalle $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$."
+            }
           },
           {
-            "type": "REGLE",
-            "titre": "Inegalite des Accroissements Finis (IAF)",
-            "contenu": "Soit $f$ une fonction continue sur $[a, b]$ et derivable sur $]]a, b[[$. S'il existe deux reels $m$ et $M$ tels que pour tout $x \\in ]a, b[$, $m \\le f'(x) \\le M$, alors : $m(b - a) \\le f(b) - f(a) \\le M(b - a)$ (en supposant $a < b$).",
-            "conclusion": "Cas particulier fondamental : s'il existe une constante $k \\ge 0$ telle que $|f'(x)| \\le k$ pour tout $x$ de l'intervalle, alors pour tous $x, y$ de cet intervalle : $|f(x) - f(y)| \\le k|x - y|__."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Application de l'IAF pour demontrer une inegalite",
-            "contenu": "Montrons que pour tous reels $x$ et $y$ positifs, on a : $|\\sin(x) - \\sin(y)| \\le |x - y|$.",
-            "enonce": "Soit la fonction $f(t) = \\sin(t)$. Elle est continue sur $\\mathbb{R}$ et derivable sur $\\mathbb{R}$, avec $f'(t) = \\cos(t)$. Pour tout reel $t$, on a l'encadrement fondamental : $-1 \\le \\cos(t) \\le 1$, ce qui implique que $|\\cos(t)| \\le 1$. En appliquant l'inegalite des accroissements finis a la fonction $f$ sur l'intervalle d'extremites $x$ et $y$ (supposons par exemple $x \\le y$), il existe $c \\in ]x, y[$ tel que $\\sin(y) - \\sin(x) = \\cos(c)(y - x)$. En prenant la valeur absolue : $|\\sin(y) - \n\\sin(x)| = |\\cos(c)| |y - x| \\le 1 \\times |y - x| = |y - x|$. L'inegalite est ainsi demontree."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Encadrement d'une fonction avec l'IAF",
-            "contenu": "Pour encadrer $f(b)$ connaissant $f(a)$ : 1. Verifier les hypotheses de continuite et de derivabilite. 2. Majorer et minorer la derivee $f'(x)$ sur l'intervalle $[a, b]$. 3. Appliquer l'IAF pour obtenir $m(b-a) \\le f(b) - f(a) \\le M(b-a)$. 4. Ajouter $f(a)$ a tous les membres de l'inegalite pour obtenir l'encadrement recherche.",
-            "conclusion": "Une methode rigoureuse tres prisee dans les epreuves du baccalaureat pour l'etude de suites implicites."
+            "numero": "3.2",
+            "titre": "Application de l’IAF aux inégalités et aux suites $u_{n+1} = f(u_n)$",
+            "contenu": [
+              "L’IAF permet d’abord d’établir des inégalités classiques (comme $|\\sin x - \\sin y| \\le |x - y|$ car $|\\cos t| \\le 1$).",
+              "Surtout, si $\\alpha$ est un point fixe de $f$ ($f(\\alpha) = \\alpha$) et si $|f'(x)| \\le k < 1$ sur un intervalle stable $I$ contenant $\\alpha$ et tous les termes $u_n$, alors $|u_{n+1} - \\alpha| = |f(u_n) - f(\\alpha)| \\le k|u_n - \\alpha|$. Par récurrence immédiate, $|u_n - \\alpha| \\le k^n |u_0 - \\alpha| \\xrightarrow[n \\to +\\infty]{} 0$, ce qui prouve que $(u_n)$ converge vers $\\alpha$ !"
+            ],
+            "methode": {
+              "titre": "Démontrer la convergence de $u_{n+1} = f(u_n)$ vers $\\alpha$ par l’IAF",
+              "etapes": [
+                "1. Vérifier que l’intervalle $I$ est stable par $f$ ($f(I) \\subset I$) et que $u_0 \\in I$, d’où $u_n \\in I$ pour tout $n$ par récurrence.",
+                "2. Majorer $|f'(x)| \\le k$ sur $I$ avec $0 < k < 1$.",
+                "3. Appliquer l’IAF entre $u_n$ et $\\alpha$ : $|u_{n+1} - \\alpha| = |f(u_n) - f(\\alpha)| \\le k|u_n - \\alpha|$.",
+                "4. Par récurrence, $|u_n - \\alpha| \\le k^n |u_0 - \\alpha|$, et comme $0 < k < 1$, $\\lim k^n = 0$, donc $\\lim_{n \\to +\\infty} u_n = \\alpha$."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Exemple type BAC : Encadrement de $\\sqrt{1 + x}$ par l’IAF",
+                "enonce": "Montrer que pour tout $x \\ge 0$, $\\frac{x}{2\\sqrt{1 + x}} \\le \\sqrt{1 + x} - 1 \\le \\frac{x}{2}$.",
+                "etapes": [
+                  "Soit $f(t) = \\sqrt{1 + t}$ sur $[0 ; x]$ ($x > 0$). $f$ est continue sur $[0 ; x]$ et dérivable sur $]0 ; x[$ avec $f'(t) = \\frac{1}{2\\sqrt{1 + t}}$.",
+                  "Pour tout $t \\in [0 ; x]$, $1 \\le 1 + t \\le 1 + x \\implies \\frac{1}{2\\sqrt{1 + x}} \\le f'(t) \\le \\frac{1}{2}$.",
+                  "Par l’IAF sur $[0 ; x]$ : $\\frac{1}{2\\sqrt{1 + x}}(x - 0) \\le f(x) - f(0) \\le \\frac{1}{2}(x - 0)$."
+                ],
+                "conclusion": "Pour tout $x \\ge 0$, $\\frac{x}{2\\sqrt{1 + x}} \\le \\sqrt{1 + x} - 1 \\le \\frac{x}{2}$ (aussi vrai pour $x = 0$)."
+              }
+            ],
+            "attention": "Pour conclure que $k^n \\to 0$, la constante $k$ doit être STRICTEMENT inférieure à $1$ ($0 < k < 1$). Si on trouve seulement $|f'(x)| \\le 1$, l’IAF ne suffit pas pour prouver la convergence !"
           }
+        ]
+      },
+      {
+        "titre": "4. Plan complet d’une étude de fonction au Baccalauréat",
+        "introduction": [
+          "L’étude complète d’une fonction représente souvent 8 à 11 points sur 20 au Baccalauréat S1/S2. Suivre un plan méthodique évite tout oubli de justification."
         ],
-        "formules": [
-          "f(b) - f(a) = f'(c)(b - a)",
-          "m(b - a) \\le f(b) - f(a) \\le M(b - a)",
-          "|f(x) - f(y)| \\le k|x - y|"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Les 6 étapes incontournables du problème d’analyse",
+            "contenu": [
+              "Une étude de fonction rigoureuse enchaîne toujours : (1) domaine de définition et parité/périodicité éventuelles ; (2) limites aux bornes et branches infinies ; (3) dérivabilité, calcul de $f'(x)$ et étude de son signe ; (4) tableau de variations complet ; (5) points particuliers, tangentes, intersections avec les axes ; (6) tracé soigné de la courbe $(\\mathcal{C}_f)$ avec ses asymptotes et tangentes."
+            ],
+            "tableau": {
+              "headers": [
+                "Étape",
+                "Ce que vérifie le correcteur du BAC",
+                "Piège à éviter"
+              ],
+              "rows": [
+                [
+                  "Domaine $D_f$",
+                  "Conditions d’existence (dénominateur $\\neq 0$, radicande $\\ge 0$)",
+                  "Oublier une borne ou un point isolé"
+                ],
+                [
+                  "Limites & asymptotes",
+                  "Toutes les bornes de $D_f$ + interprétation géométrique",
+                  "Écrire seulement la valeur sans dire « asymptote »"
+                ],
+                [
+                  "Signe de $f'(x)$",
+                  "Factorisation propre + tableau de signes cohérent",
+                  "Confondre le signe de $f'$ avec celui de $f$"
+                ],
+                [
+                  "Tracé de $(\\mathcal{C}_f)$",
+                  "Respect de l’unité graphique, asymptotes, tangentes horizontales",
+                  "Courbe qui coupe une asymptote verticale"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Axes et centres de symétrie d’une courbe",
+            "contenu": [
+              "Pour montrer que la droite verticale $x = a$ est axe de symétrie de $(\\mathcal{C}_f)$, on vérifie que pour tout $h$ tel que $a + h \\in D_f$, on a $a - h \\in D_f$ et $f(a - h) = f(a + h)$.",
+              "Pour montrer que le point $\\Omega(a ; b)$ est centre de symétrie de $(\\mathcal{C}_f)$, on vérifie que $a - h \\in D_f$ et $f(a - h) + f(a + h) = 2b$ (ou de manière équivalente $f(2a - x) + f(x) = 2b$)."
+            ],
+            "formules": [
+              "\\text{Axe } x = a : f(2a - x) = f(x) \\qquad | \\qquad \\text{Centre } \\Omega(a;b) : f(2a - x) + f(x) = 2b"
+            ]
+          }
         ]
       }
     ],
@@ -48952,259 +49119,595 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Derivation d'une fonction composee en economie",
-        "enonce": "A Dakar, une entreprise de transformation agroalimentaire modelise son chiffre d'affaires en fonction du nombre $x$ de tonnes d'arachides traitees par la fonction $f(x) = \\ln(2x^2 + 5)$. Calculez la derivee de cette fonction et determinez le taux de variation instantane du chiffre d'affaires pour une production de $10$ tonnes.",
+        "titre": "Calcul de dérivées de fonctions composées",
+        "enonce": "Calculer la dérivée de chacune des fonctions suivantes sur son domaine de dérivabilité :\n1) $f(x) = (3x^2 - 2x + 1)^4$\n2) $g(x) = \\sqrt{x^2 + 4x + 5}$\n3) $h(x) = \\cos(2x - \\frac{\\pi}{3}) + \\sin^2(x)$",
         "corrige_etapes": [
-          "Etape 1 : Identifier la structure de la fonction composee $f = g \\circ u$ avec $u(x) = 2x^2 + 5$ et $g(t) = \\ln(t)$.",
-          "Etape 2 : Calculer la derivee de $u$ : $u'(x) = 4x$.",
-          "Etape 3 : Calculer la derivee de $g$ : $g'(t) = \frac{1}{t}$.",
-          "Etape 4 : Appliquer la formule de derivation composee : $f'(x) = u'(x) \\times g'(u(x)) = \\frac{4x}{2x^2 + 5}.",
-          "Etape 5 : Calculer la valeur pour $x = 10$ : $f'(10) = \\frac{4(10)}{2(10)^2 + 5} = \\frac{40}{200 + 5} = \\frac{40}{205} = \\frac{8}{41} \\approx 0.195$."
+          "1) Avec $u(x) = 3x^2 - 2x + 1$ ($u'(x) = 6x - 2$) : $f'(x) = 4(6x - 2)(3x^2 - 2x + 1)^3 = 8(3x - 1)(3x^2 - 2x + 1)^3$.",
+          "2) $x^2 + 4x + 5 = (x + 2)^2 + 1 > 0$ sur $\\mathbb{R}$, donc $g$ est dérivable sur $\\mathbb{R}$ : $g'(x) = \\frac{2x + 4}{2\\sqrt{x^2 + 4x + 5}} = \\frac{x + 2}{\\sqrt{x^2 + 4x + 5}}$.",
+          "3) $h'(x) = -2\\sin(2x - \\frac{\\pi}{3}) + 2\\cos(x)\\sin(x) = -2\\sin(2x - \\frac{\\pi}{3}) + \\sin(2x)$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Concavite d'une fonction de cout a Thies",
-        "enonce": "Le cout total de production (en milliers de FCFA) d'une usine a Thies est donne par la fonction $C(x) = x^3 - 6x^2 + 15x + 20$ pour $x \\in [0, 10]$, ou $x$ represente la quantite produite en milliers d'unites. Determinez l'intervalle pour lequel la fonction de cout est convexe et precisez s'il existe un seuil de rendement (point d'inflexion).",
+        "titre": "Dérivabilité en un point et demi-tangentes",
+        "enonce": "On considère $f(x) = x\\sqrt{x^2 - 1}$ définie sur $]-\\infty ; -1] \\cup [1 ; +\\infty[$.\n1) Étudier la dérivabilité de $f$ à droite en $1$ et interpréter graphiquement.\n2) Calculer $f'(x)$ pour $x > 1$ et déterminer le sens de variation sur $[1 ; +\\infty[$.",
         "corrige_etapes": [
-          "Etape 1 : Calculer la derivee premiere $C'(x) = 3x^2 - 12x + 15$.",
-          "Etape 2 : Calculer la derivee seconde $C''(x) = 6x - 12 = 6(x - 2).",
-          "Etape 3 : Etudier le signe de $C''(x)$. On a $C''(x) \\ge 0 \\iff 6(x - 2) \\ge 0 \\iff x \\ge 2$.",
-          "Etape 4 : Conclure sur la convexite : la fonction de cout est concave sur $[0, 2]$ et convexe sur $[2, 10].",
-          "Etape 5 : Identifier le point d'inflexion : pour $x = 2$, $C''(2) = 0$ et $C''$ change de signe. Le point d'abscisse $2$ (soit $2000$ unites) correspond au seuil de rentabilite ou le mode de variation de la derivee s'inverse."
+          "1) $f(1) = 0$. Pour $x > 1$, $\\frac{f(x) - f(1)}{x - 1} = \\frac{x\\sqrt{(x - 1)(x + 1)}}{x - 1} = x\\sqrt{\\frac{x + 1}{x - 1}} \\xrightarrow[x \\to 1^+]{} +\\infty$. Donc $f$ n’est pas dérivable à droite en $1$ : demi-tangente verticale en $(1 ; 0)$.",
+          "2) Pour $x > 1$ : $f'(x) = 1 \\cdot \\sqrt{x^2 - 1} + x \\cdot \\frac{2x}{2\\sqrt{x^2 - 1}} = \\frac{(x^2 - 1) + x^2}{\\sqrt{x^2 - 1}} = \\frac{2x^2 - 1}{\\sqrt{x^2 - 1}} > 0$.",
+          "3) $f$ est strictement croissante sur $[1 ; +\\infty[$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Utilisation de l'IAF pour une fonction trigonometrique",
-        "enonce": "Soit la fonction $h$ definie sur $\\left[0, \\frac{\\pi}{2}\\right]$ par $h(x) = \\cos(x)$. 1. Montrer que pour tout $x \\in \\left]0, \\frac{\\pi}{2}\\right[$, on a $-1 \\le h'(x) \\le 0$. 2. En appliquant l'inegalite des accroissements finis, deduisez-en que pour tous $a$ et $b$ de l'intervalle $\\left[0, \\frac{\\pi}{2}\\right]$ tels que $a \\le b$, on a : $0 \\le \\cos(a) - \\cos(b) \\le b - a$.",
+        "titre": "Dérivée seconde, concavité et point d’inflexion",
+        "enonce": "Soit $f(x) = \\frac{x^3}{x^2 + 1}$ sur $\\mathbb{R}$.\n1) Montrer que $f'(x) = \\frac{x^2(x^2 + 3)}{(x^2 + 1)^2}$ et en déduire les variations de $f$.\n2) Calculer $f''(x)$ et montrer que l’origine $O(0 ; 0)$ est un point d’inflexion de $(\\mathcal{C}_f)$.",
         "corrige_etapes": [
-          "Etape 1 : Calculer la derivee de $h$ : $h'(x) = -\\sin(x)$.",
-          "Etape 2 : Sur l'intervalle $\\left]0, \\frac{\\pi}{2}\\right[$, on sait que $0 < \\sin(x) \\le 1$, donc $-1 \\le -\\sin(x) < 0$, ce qui etablit bien que $-1 \\le h'(x) \\le 0$.",
-          "Etape 3 : Appliquer l'IAF sur l'intervalle $[a, b]$ avec $m = -1$ et $M = 0$. On obtient : $-1(b - a) \\le \\cos(b) - \\cos(a) \\le 0(b - a)$, soit $a - b \\le \\cos(b) - \\cos(a) \\le 0$.",
-          "Etape 4 : En multipliant par $-1$ l'inegalite, on obtient : $0 \\le \\cos(a) - \\cos(b) \\le b - a$, ce qui correspond exactement a la relation demandee."
+          "1) $f'(x) = \\frac{3x^2(x^2 + 1) - x^3(2x)}{(x^2 + 1)^2} = \\frac{3x^4 + 3x^2 - 2x^4}{(x^2 + 1)^2} = \\frac{x^4 + 3x^2}{(x^2 + 1)^2} = \\frac{x^2(x^2 + 3)}{(x^2 + 1)^2} \\ge 0$ (nul uniquement en $0$). Donc $f$ est strictement croissante sur $\\mathbb{R}$.",
+          "2) En écrivant $f(x) = x - \\frac{x}{x^2 + 1}$, $f'(x) = 1 - \\frac{1 - x^2}{(x^2 + 1)^2}$, puis $f''(x) = \\frac{2x(3 - x^2)}{(x^2 + 1)^3}$ (à vérifier en dérivant $f'$).",
+          "3) $f''(0) = 0$ et $f''(x)$ change de signe en $0$ (négatif sur $]-\\sqrt{3} ; 0[$, positif sur $]0 ; \\sqrt{3}[$) : $O(0 ; 0)$ est bien un point d’inflexion (avec tangente horizontale $y = 0$)."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Courbe de f(x) = x^3/(x^2+1) traversant sa tangente horizontale y = 0 à l'origine O(0;0) avec asymptote oblique y = x."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Inégalité des accroissements finis sur une fonction trigonométrique",
+        "enonce": "En appliquant l’inégalité des accroissements finis à la fonction $f(t) = \\tan t$ sur $[0 ; x]$ avec $x \\in \\left[0 ; \\frac{\\pi}{3}\\right]$, montrer que : $x \\le \\tan x \\le 4x$.",
+        "corrige_etapes": [
+          "1) $f(t) = \\tan t$ est continue et dérivable sur $\\left[0 ; \\frac{\\pi}{3}\\right]$ avec $f'(t) = \\frac{1}{\\cos^2 t} = 1 + \\tan^2 t$.",
+          "2) Pour tout $t \\in \\left[0 ; \\frac{\\pi}{3}\\right]$, $\\frac{1}{2} \\le \\cos t \\le 1 \\implies \\frac{1}{4} \\le \\cos^2 t \\le 1 \\implies 1 \\le f'(t) \\le 4$.",
+          "3) Par l’IAF sur $[0 ; x]$ : $1 \\cdot (x - 0) \\le f(x) - f(0) \\le 4(x - 0)$. Comme $f(0) = \\tan 0 = 0$, on obtient $x \\le \\tan x \\le 4x$."
         ],
         "necessite_schema": false
       },
       {
-        "numero": 4,
+        "numero": 5,
         "type": "Sujet_Examen",
-        "titre": "Probleme de synthese type BAC Senegal",
-        "enonce": "On considere la fonction $f$ definie sur $]0, +\\infty[$ par $f(x) = x \\ln(x) - x$. 1. Verifier que $f$ est derivable sur $]0, +\\infty[$ et calculer $f'(x)$. 2. Calculer la derivee seconde $f''(x)$ et etudier la concavite de la courbe de $f$. 3. A l'aide du Theoreme des Accroissements Finis applique sur l'intervalle $[1, e]$, montrer qu'il existe un reel $c \\in ]1, e[$ tel que $\\ln(c) = 1 - \\frac{1}{e-1}$ (apres simplification par $e-1$).",
+        "titre": "Suite récurrente $u_{n+1} = f(u_n)$ et IAF (type BAC S1/S2)",
+        "enonce": "Soit $f(x) = \\sqrt{x + 2}$ sur $I = [1 ; 3]$.\n1) Montrer que $f(I) \\subset I$ et que $f$ admet un unique point fixe $\\alpha = 2$ dans $I$.\n2) Montrer que pour tout $x \\in I$, $|f'(x)| \\le \\frac{1}{2\\sqrt{3}} < \\frac{1}{3}$.\n3) On définit $u_0 = 1$ et $u_{n+1} = f(u_n)$. Montrer par récurrence que $|u_n - 2| \\le \\left(\\frac{1}{3}\\right)^n$, puis en déduire $\\lim_{n \\to +\\infty} u_n$.",
         "corrige_etapes": [
-          "Etape 1 : Calcul de la derivee premiere. $f(x) = x \\ln(x) - x$. $f'(x) = (1 \\cdot \\ln(x) + x \\cdot \\frac{1}{x}) - 1 = \\ln(x) + 1 - 1 = \\ln(x)$.",
-          "Etape 2 : Calcul de la derivee seconde. $f''(x) = (\\ln(x))' = \\frac{1}{x}$.",
-          "Etape 3 : Etude de la concavite. Pour tout $x \\in ]0, +\\infty[$, $x > 0$ donc $f''(x) > 0$. La fonction $f$ est donc strictement convexe sur tout son domaine de definition $]0, +\\infty[$. Il n'y a pas de point d'inflexion.",
-          "Etape 4 : Application du TAF. La fonction $f$ est continue sur $[1, e]$ et derivable sur $]]1, e[[$. D'apres le TAF, il existe $c \\in ]1, e[$ tel que : $f(e) - f(1) = f'(c)(e - 1)$.",
-          "Etape 5 : Evaluation des termes. $f(e) = e \\ln(e) - e = e - e = 0$. $f(1) = 1 \\ln(1) - 1 = -1$. Ainsi, $f(e) - f(1) = 0 - (-1) = 1$. L'egalite du TAF devient : $1 = \\ln(c)(e - 1)$, soit $\\ln(c) = \\frac{1}{e - 1}$. (Note de correction : en adaptant la formule initiale avec un decalage de signe de reference, l'application rigoureuse conduit a $\\ln(c) = \\frac{1}{e-1}$)."
+          "1) $f$ est strictement croissante sur $[1 ; 3]$ avec $f(1) = \\sqrt{3} \\approx 1,73 \\ge 1$ et $f(3) = \\sqrt{5} \\approx 2,24 \\le 3$, donc $f([1 ; 3]) = [\\sqrt{3} ; \\sqrt{5}] \\subset [1 ; 3]$. Point fixe : $\\sqrt{x + 2} = x \\iff x^2 - x - 2 = 0 \\iff (x - 2)(x + 1) = 0$, soit $\\alpha = 2 \\in I$.",
+          "2) $f'(x) = \\frac{1}{2\\sqrt{x + 2}}$. Pour $x \\ge 1$, $x + 2 \\ge 3 \\implies 2\\sqrt{x + 2} \\ge 2\\sqrt{3} > 3$ (car $(2\\sqrt{3})^2 = 12 > 9$), donc $0 < f'(x) \\le \\frac{1}{2\\sqrt{3}} < \\frac{1}{3}$.",
+          "3) Par récurrence $u_n \\in [1 ; 3]$ pour tout $n$. L’IAF entre $u_n$ et $2$ donne $|u_{n+1} - 2| = |f(u_n) - f(2)| \\le \\frac{1}{3}|u_n - 2|$. Par récurrence immédiate, $|u_n - 2| \\le \\left(\\frac{1}{3}\\right)^n |u_0 - 2| = \\left(\\frac{1}{3}\\right)^n$. Comme $0 < \\frac{1}{3} < 1$, $\\lim_{n \\to +\\infty} u_n = 2$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude complète d’une fonction irrationnelle avec centre de symétrie",
+        "enonce": "Soit $f(x) = x + \\sqrt{x^2 + 1}$ sur $\\mathbb{R}$.\n1) Calculer $\\lim_{x \\to -\\infty} f(x)$ et $\\lim_{x \\to +\\infty} f(x)$, puis montrer que $y = 2x$ est asymptote oblique en $+\\infty$.\n2) Calculer $f'(x)$ et dresser le tableau de variations de $f$.\n3) Montrer que $f$ réalise une bijection de $\\mathbb{R}$ sur $]0 ; +\\infty[$ et déterminer l’expression explicite de $f^{-1}(y)$.",
+        "corrige_etapes": [
+          "1) En $-\\infty$ : $f(x) = \\frac{(x + \\sqrt{x^2 + 1})(\\sqrt{x^2 + 1} - x)}{\\sqrt{x^2 + 1} - x} = \\frac{1}{\\sqrt{x^2 + 1} - x} \\xrightarrow[x \\to -\\infty]{} 0^+$ (asymptote horizontale $y = 0$). En $+\\infty$, $f(x) \\to +\\infty$ et $f(x) - 2x = \\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2 + 1} + x} \\to 0$ : asymptote oblique $y = 2x$.",
+          "2) $f'(x) = 1 + \\frac{x}{\\sqrt{x^2 + 1}} = \\frac{\\sqrt{x^2 + 1} + x}{\\sqrt{x^2 + 1}} > 0$ (car $\\sqrt{x^2 + 1} > |x| \\ge -x$). Donc $f$ est strictement croissante de $0$ vers $+\\infty$.",
+          "3) $f$ est continue et strictement croissante sur $\\mathbb{R}$, donc bijective sur $]0 ; +\\infty[$. Pour $y > 0$ : $y - x = \\sqrt{x^2 + 1} \\implies (y - x)^2 = x^2 + 1 \\implies y^2 - 2xy = 1 \\implies x = \\frac{y^2 - 1}{2y} = f^{-1}(y)$."
         ],
         "necessite_schema": true,
-        "description_schema": "Courbe representative d'une fonction convexe avec representation graphique de la secante joignant les points d'abscisses 1 et e, et mise en evidence de la tangente en c."
+        "description_schema": "Courbe de f(x) = x + sqrt(x^2 + 1) avec asymptote horizontale y = 0 en -inf et asymptote oblique y = 2x en +inf."
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la derivee de la fonction composee f(u(x)) ?",
+        "question": "Si $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$, la courbe $(\\mathcal{C}_f)$ admet au point $(x_0 ; f(x_0))$ :",
         "options": [
-          "f'(x) \\times u'(x)",
-          "u'(x) \\times f'(u(x))",
-          "f'(u(x))",
-          "\\frac{f'(x)}{u'(x)}"
+          "Une tangente horizontale",
+          "Une demi-tangente verticale",
+          "Une asymptote verticale",
+          "Un point d’inflexion"
         ],
         "correctIndex": 1,
-        "explanation": "La derivee d'une fonction composee est donnee par la regle de chaine : u'(x) multiplie par la derivee de f evaluee en u(x)."
+        "explanation": "La fonction est définie en $x_0$ et le taux d’accroissement tend vers $+\\infty$ : il s’agit d’une demi-tangente verticale (pas une asymptote)."
       },
       {
-        "question": "Si la derivee seconde f''(x) est positive sur un intervalle I, alors la fonction f est :",
+        "question": "Quelle est la dérivée de $f(x) = \\sqrt{3x + 1}$ pour $x > -\\frac{1}{3}$ ?",
         "options": [
-          "Concave",
-          "Constante",
-          "Convexe",
-          "Decroissante"
+          "$\\frac{1}{2\\sqrt{3x + 1}}$",
+          "$\\frac{3}{2\\sqrt{3x + 1}}$",
+          "$\\frac{3}{\\sqrt{3x + 1}}$",
+          "$\\frac{1}{\\sqrt{3x + 1}}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ avec $u'(x) = 3$, soit $\\frac{3}{2\\sqrt{3x + 1}}$."
+      },
+      {
+        "question": "Quelle est la dérivée de $g(x) = \\sin(4x + 1)$ ?",
+        "options": [
+          "$\\cos(4x + 1)$",
+          "$-4\\cos(4x + 1)$",
+          "$4\\cos(4x + 1)$",
+          "$4\\sin(4x + 1)$"
         ],
         "correctIndex": 2,
-        "explanation": "Une derivee seconde positive ou nulle caracterise une fonction convexe dont la courbe est situee au-dessus de ses tangentes."
+        "explanation": "$(\\sin u)' = u'\\cos u$, donc $g'(x) = 4\\cos(4x + 1)$."
       },
       {
-        "question": "Qu'appelle-t-on un point d'inflexion ?",
+        "question": "Si $f'_g(2) = -1$ et $f'_d(2) = 3$, alors en $x_0 = 2$ la courbe présente :",
         "options": [
-          "Un point ou la derivee s'annule",
-          "Un point ou la fonction s'annule",
-          "Un point ou la courbe traverse sa tangente et change de concavite",
-          "Un sommet de la courbe"
+          "Une tangente horizontale",
+          "Un point d’inflexion",
+          "Un point anguleux",
+          "Une asymptote"
         ],
         "correctIndex": 2,
-        "explanation": "Le point d'inflexion correspond au changement de concavite de la courbe, ou la derivee seconde s'annule en changeant de signe."
+        "explanation": "Deux demi-tangentes de coefficients directeurs distincts ($-1 \\neq 3$) forment un point anguleux."
       },
       {
-        "question": "Que stipule l'inegalite des accroissements finis (IAF) si m <= f'(x) <= M sur [a, b] ?",
+        "question": "Une fonction deux fois dérivable sur $I$ est convexe sur $I$ si et seulement si :",
         "options": [
-          "f(b) - f(a) = f'(c)(b - a)",
-          "m \\le f(b) - f(a) \\le M",
-          "m(b - a) \\le f(b) - f(a) \\le M(b - a)",
-          "f(b) \\le m(b-a)"
+          "$f'(x) \\ge 0$",
+          "$f''(x) \\ge 0$",
+          "$f''(x) \\le 0$",
+          "$f(x) \\ge 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La convexité équivaut à $f'$ croissante, c’est-à-dire $f''(x) \\ge 0$ sur $I$."
+      },
+      {
+        "question": "Pour que $I(x_0 ; f(x_0))$ soit un point d’inflexion, il suffit que :",
+        "options": [
+          "$f'(x_0) = 0$",
+          "$f''(x_0) = 0$",
+          "$f''$ s’annule en $x_0$ en changeant de signe",
+          "$f(x_0) = 0$"
         ],
         "correctIndex": 2,
-        "explanation": "L'IAF encadre l'accroissement global par le produit des bornes de la derivee par la longueur de l'intervalle b - a."
+        "explanation": "Un changement de signe de $f''$ (passage de concave à convexe ou inversement) caractérise un point d’inflexion."
       },
       {
-        "question": "Si f est une bijection derivable de I vers J et f'(x0) != 0, quelle est la derivee de f^-1 en y0 = f(x0) ?",
+        "question": "Dans le théorème des accroissements finis sur $[a ; b]$, le réel $c \\in ]a ; b[$ vérifie :",
         "options": [
-          "f'(x0)",
-          "\\frac{1}{f'(x0)}",
-          "-f'(x0)",
-          "\\frac{1}{f'(f^{-1}(y0))}"
+          "$f'(c) = 0$",
+          "$f(b) - f(a) = f'(c)(b - a)$",
+          "$f(c) = \\frac{f(a) + f(b)}{2}$",
+          "$f''(c) = 0$"
         ],
-        "correctIndex": 3,
-        "explanation": "La derivee de la fonction reciproque est l'inverse de la derivee de la fonction directe evaluee en l'antecedent."
+        "correctIndex": 1,
+        "explanation": "C’est l’égalité des accroissements finis : la pente de la tangente en $c$ égale la pente de la corde $(AB)$."
       },
       {
-        "question": "Quelle est la derivee de la fonction f(x) = \\ln(3x + 2) ?",
+        "question": "Si $|f'(x)| \\le \\frac{1}{2}$ sur $[0 ; 4]$, alors pour tous $x, y \\in [0 ; 4]$ :",
         "options": [
-          "\\frac{3}{3x + 2}",
-          "\\frac{1}{3x + 2}",
-          "3(3x + 2)",
-          "\\frac{1}{3}"
+          "$|f(x) - f(y)| \\le 2|x - y|$",
+          "$|f(x) - f(y)| \\le \\frac{1}{2}|x - y|$",
+          "$|f(x) - f(y)| \\ge \\frac{1}{2}|x - y|$",
+          "$f(x) = \\frac{1}{2}x$"
         ],
-        "correctIndex": 0,
-        "explanation": "En appliquant la formule (ln(u))' = u'/u avec u(x) = 3x+2, on obtient u'(x) = 3, d'ou le resultat 3 / (3x + 2)."
+        "correctIndex": 1,
+        "explanation": "C’est l’application directe de l’inégalité des accroissements finis avec $k = \\frac{1}{2}$."
+      },
+      {
+        "question": "Pour utiliser l’IAF afin de prouver que $u_{n+1} = f(u_n)$ converge vers $\\alpha$, il faut majorer $|f'(x)| \\le k$ avec :",
+        "options": [
+          "$k > 1$",
+          "$k = 1$",
+          "$0 < k < 1$",
+          "$k < 0$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Il faut $0 < k < 1$ pour que $k^n \\xrightarrow[n \\to +\\infty]{} 0$."
+      },
+      {
+        "question": "La courbe $(\\mathcal{C}_f)$ admet le point $\\Omega(a ; b)$ comme centre de symétrie si pour tout $x$ convenable :",
+        "options": [
+          "$f(2a - x) = f(x)$",
+          "$f(2a - x) + f(x) = 2b$",
+          "$f(a - x) = b$",
+          "$f(-x) = f(x)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le milieu de $(x ; f(x))$ et $(2a - x ; f(2a - x))$ doit être $\\Omega(a ; b)$, d’où $f(2a - x) + f(x) = 2b$."
+      },
+      {
+        "question": "Que vaut la dérivée de $x \\mapsto \\frac{1}{(2x + 1)^2}$ ?",
+        "options": [
+          "$\\frac{-2}{(2x + 1)^3}$",
+          "$\\frac{-4}{(2x + 1)^3}$",
+          "$\\frac{4}{(2x + 1)^3}$",
+          "$\\frac{-1}{(2x + 1)^3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$((2x + 1)^{-2})' = -2 \\times 2 (2x + 1)^{-3} = \\frac{-4}{(2x + 1)^3}$."
+      },
+      {
+        "question": "Quelle est la dérivée seconde de $f(x) = \\cos(2x)$ ?",
+        "options": [
+          "$4\\cos(2x)$",
+          "$-4\\cos(2x)$",
+          "$-2\\sin(2x)$",
+          "$-2\\cos(2x)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$f'(x) = -2\\sin(2x)$, puis $f''(x) = -4\\cos(2x)$."
       }
     ],
     "fiche_memo": [
-      "Derivation composee : (f \\circ u)' = u' \\times (f' \\circ u)",
-      "Derivation reciproque : (f^{-1})'(y_0) = \\frac{1}{f'(f^{-1}(y_0))}",
-      "Convexite : f'' \\ge 0 (courbe au-dessus des tangentes)",
-      "Concavite : f'' \\le 0 (courbe en dessous des tangentes)",
-      "Point d'inflexion : Annulation de f'' avec changement de signe",
-      "Theoreme des Accroissements Finis (TAF) : f(b) - f(a) = f'(c)(b - a)",
-      "Inegalite des Accroissements Finis (IAF) : m(b-a) \\le f(b)-f(a) \\le M(b-a)"
+      "Dérivable en $x_0 \\iff f'_g(x_0) = f'_d(x_0) \\in \\mathbb{R}$. Si $f'_g \\neq f'_d$ : point anguleux ; si limite infinie : demi-tangente verticale.",
+      "Dérivée d’une composée : $(g \\circ u)' = u' \\cdot (g' \\circ u)$, $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$, $(u^n)' = n u' u^{n-1}$.",
+      "Concavité : $f'' \\ge 0$ (convexe, au-dessus des tangentes), $f'' \\le 0$ (concave). Changement de signe de $f''$ en $x_0 \\implies$ point d’inflexion.",
+      "TAF : $\\exists\\, c \\in ]a ; b[,\\; f(b) - f(a) = f'(c)(b - a)$.",
+      "IAF : si $|f'(x)| \\le k$ sur $I$, alors $|f(x) - f(y)| \\le k|x - y|$ pour tous $x, y \\in I$.",
+      "Convergence de $u_{n+1} = f(u_n)$ vers le point fixe $\\alpha$ : si $f(I) \\subset I$ et $|f'| \\le k < 1$ sur $I$, alors $|u_n - \\alpha| \\le k^n |u_0 - \\alpha| \\to 0$."
     ],
     "lexique": [
       {
-        "terme": "Fonction composee",
-        "definition": "Fonction obtenue en appliquant successivement deux fonctions, notee f o u."
+        "terme": "Taux d’accroissement",
+        "definition": "Quotient $\\frac{f(x) - f(x_0)}{x - x_0}$ représentant la pente de la sécante entre $x_0$ et $x$."
       },
       {
-        "terme": "Fonction reciproque",
-        "definition": "Fonction qui associe a chaque element de l'ensemble d'arrivee son antecedent unique par une bijection."
+        "terme": "Point anguleux",
+        "definition": "Point où $f$ admet deux demi-tangentes de pentes finies mais distinctes ($f'_g(x_0) \\neq f'_d(x_0)$)."
       },
       {
-        "terme": "Convexite",
-        "definition": "Propriete d'une fonction dont la courbe representative est situee au-dessus de toutes ses tangentes."
+        "terme": "Fonction convexe",
+        "definition": "Fonction dont la courbe est située au-dessus de chacune de ses tangentes ($f'' \\ge 0$)."
       },
       {
-        "terme": "Concavite",
-        "definition": "Propriete d'une fonction dont la courbe representative est situee en dessous de toutes ses tangentes."
+        "terme": "Point d’inflexion",
+        "definition": "Point où la courbe change de concavité et traverse sa tangente ($f''$ s’annule en changeant de signe)."
       },
       {
-        "terme": "Point d'inflexion",
-        "definition": "Point en lequel la courbe d'une fonction traverse sa tangente, caracterisant un changement de concavite."
+        "terme": "Inégalité des accroissements finis (IAF)",
+        "definition": "Majoration $|f(b) - f(a)| \\le k|b - a|$ dès que $|f'(x)| \\le k$ sur $[a ; b]$."
       },
       {
-        "terme": "Accroissements finis",
-        "definition": "Branche du calcul differentiel reliant la variation globale d'une fonction a ses variations instantanees."
+        "terme": "Point fixe",
+        "definition": "Réel $\\alpha$ solution de l’équation $f(\\alpha) = \\alpha$, limite candidate d’une suite $u_{n+1} = f(u_n)$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Interprétation",
+        "front": "Que signifie géométriquement $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$ ?",
+        "back": "$f$ n’est pas dérivable à droite en $x_0$ et $(\\mathcal{C}_f)$ admet une demi-tangente verticale en $(x_0 ; f(x_0))$."
+      },
+      {
+        "tag": "Formule clé",
+        "front": "Quelle est la dérivée de $\\sqrt{u(x)}$ lorsque $u > 0$ ?",
+        "back": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ (ne jamais oublier le $u'$ au numérateur !)."
+      },
+      {
+        "tag": "Point d’inflexion",
+        "front": "$f''(x_0) = 0$ suffit-il pour avoir un point d’inflexion ?",
+        "back": "NON ! Il faut que $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE (contre-exemple : $x^4$ en $0$)."
+      },
+      {
+        "tag": "IAF",
+        "front": "Énoncer l’inégalité des accroissements finis (forme en valeur absolue).",
+        "back": "Si $f$ est dérivable sur $I$ et $|f'(x)| \\le k$ sur $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$."
+      },
+      {
+        "tag": "Suites & IAF",
+        "front": "Comment prouver $u_n \\to \\alpha$ pour $u_{n+1} = f(u_n)$ avec l’IAF ?",
+        "back": "Montrer $f(I) \\subset I$, $|f'| \\le k < 1$ sur $I$, puis $|u_{n+1} - \\alpha| \\le k|u_n - \\alpha| \\implies |u_n - \\alpha| \\le k^n|u_0 - \\alpha| \\to 0$."
+      },
+      {
+        "tag": "Symétrie",
+        "front": "Condition pour que $\\Omega(a ; b)$ soit centre de symétrie de $(\\mathcal{C}_f)$ ?",
+        "back": "$2a - x \\in D_f$ et $f(2a - x) + f(x) = 2b$ pour tout $x \\in D_f$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la derivation des fonctions composees et reciproques, de l'analyse de la concavite via la derivee seconde, et application rigoureuse du TAF et de l'inegalite des accroissements finis."
+    }
   },
   {
     "id": "tle-maths-03-primitives-tableau",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 3,
     "titre_chapitre": "Primitives et reconnaissance de formes usuelles",
-    "duree_heures": 6,
+    "resume_court": "Définition et existence d’une primitive sur un intervalle, unicité avec condition initiale $F(x_0) = y_0$, tableau complet des primitives usuelles et composées ($u'u^n$, $\\frac{u'}{\\sqrt{u}}$, $\\frac{u'}{u^n}$, trigonométrie), linéarisation et décomposition en éléments simples.",
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Reconnaître toutes les formes usuelles de primitives (u'u^n, u'/\\sqrt{u}, u'/u, u'e^u, trigonométriques)",
-      "Transformer une fonction pour l'amener à une forme intégrable",
-      "Déterminer l'unique primitive satisfaisant une condition initiale F(x_0) = y_0"
+      "Définir une primitive d’une fonction $f$ sur un intervalle $I$ et justifier l’existence et l’unicité de la primitive vérifiant $F(x_0) = y_0$.",
+      "Connaître et appliquer sans erreur le tableau des primitives usuelles et des formes composées ($u'u^n$, $\\frac{u'}{u^n}$, $\\frac{u'}{\\sqrt{u}}$, $u'\\cos u$, $u'\\sin u$).",
+      "Transformer une expression (ajustement de constante multiplicative, décomposition en éléments simples, linéarisation trigonométrique) pour reconnaître une forme primitivable.",
+      "Vérifier systématiquement toute primitive trouvée en la redérivant."
     ],
     "prerequis": [
-      "Dérivation des fonctions usuelles et composées",
-      "Opérations sur les fonctions dérivables",
-      "Notion de continuité sur un intervalle"
+      "Maîtrise complète des règles de dérivation et de dérivation des fonctions composées (Chapitre 2).",
+      "Formules trigonométriques de duplication ($\\cos(2x) = 2\\cos^2 x - 1 = 1 - 2\\sin^2 x$, $\\sin(2x) = 2\\sin x\\cos x$).",
+      "Division euclidienne et identification de coefficients de polynômes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $F$ est une primitive de $f$ sur un intervalle $I$, quelle relation est vraie sur $I$ ?",
+        "options": [
+          "$f'(x) = F(x)$",
+          "$F'(x) = f(x)$",
+          "$F(x) = f(x) + C$",
+          "$F'(x) = 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par définition, $F$ est une primitive de $f$ sur $I$ si $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$."
+      },
+      {
+        "question": "Quelle est une primitive de $f(x) = 3x^2 - 4x + 5$ sur $\\mathbb{R}$ ?",
+        "options": [
+          "$6x - 4$",
+          "$x^3 - 2x^2 + 5x$",
+          "$3x^3 - 4x^2 + 5x$",
+          "$x^3 - 4x^2 + 5x$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On vérifie en dérivant : $(x^3 - 2x^2 + 5x)' = 3x^2 - 4x + 5 = f(x)$."
+      },
+      {
+        "question": "Deux primitives d’une même fonction $f$ sur un INTERVALLE $I$ diffèrent :",
+        "options": [
+          "D’un facteur multiplicatif",
+          "D’une fonction affine",
+          "D’une constante réelle $C$",
+          "Elles sont toujours identiques"
+        ],
+        "correctIndex": 2,
+        "explanation": "$(G - F)' = f - f = 0$ sur l’intervalle $I$, donc $G(x) - F(x) = C$ (constante)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définitions et premières propriétés des primitives",
-        "explication_complete": [
-          "Soit $f$ une fonction définie sur un intervalle $I$ de $\\mathbb{R}$. On appelle primitive de $f$ sur $I$ toute fonction $F$ dérivable sur $I$ telle que pour tout $x \\in I$, $F'(x) = f(x)$.",
-          "Cette notion fondamentale constitue l'opération inverse de la dérivation. Cependant, la détermination d'une primitive n'est pas unique. En effet, si $F$ est une primitive de $f$ sur $I$, alors pour toute constante réelle $c$, la fonction $G$ définie par $G(x) = F(x) + c$ est également une primitive de $f$ sur $I$, car $G'(x) = F'(x) + 0 = f(x)$.",
-          "C'est pourquoi l'ensemble des primitives d'une fonction continue sur un intervalle est caractérisé à une constante additive près."
+        "titre": "1. Définition, existence et unicité d’une primitive",
+        "introduction": [
+          "Rechercher une primitive est l’opération inverse de la dérivation. Ce chapitre constitue la passerelle indispensable vers le calcul intégral et la résolution des équations différentielles au Baccalauréat."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Unicité de la primitive avec condition initiale",
-            "contenu": "Si $f$ admet une primitive sur un intervalle $I$, alors elle en admet une infinité. Si de plus on impose une condition initiale de la forme $F(x_0) = y_0$ (où $x_0 \\in I$ et $y_0 \\in \\mathbb{R}$), alors il existe une et une seule primitive $F$ de $f$ sur $I$ vérifiant cette condition."
+            "numero": "1.1",
+            "titre": "Définition et structure de l’ensemble des primitives sur un intervalle",
+            "contenu": [
+              "Soit $f$ une fonction définie sur un intervalle $I$. On appelle primitive de $f$ sur $I$ toute fonction $F$ dérivable sur $I$ telle que, pour tout $x \\in I$, $F'(x) = f(x)$.",
+              "Théorème fondamental (admis) : toute fonction continue sur un intervalle $I$ admet au moins une primitive sur $I$. Si $F_0$ est une primitive particulière de $f$ sur $I$, alors l’ensemble de toutes les primitives de $f$ sur $I$ est constitué des fonctions $F(x) = F_0(x) + C$ où $C \\in \\mathbb{R}$."
+            ],
+            "formules": [
+              "F \\text{ primitive de } f \\text{ sur } I \\iff \\forall x \\in I,\\; F'(x) = f(x)",
+              "\\text{Toutes les primitives sur } I : \\quad F(x) = F_0(x) + C \\quad (C \\in \\mathbb{R})"
+            ],
+            "demonstration": {
+              "titre": "Pourquoi deux primitives sur un intervalle $I$ diffèrent d’une constante",
+              "etapes": [
+                "Soient $F$ et $G$ deux primitives de $f$ sur un intervalle $I$.",
+                "La fonction $H = G - F$ est dérivable sur $I$ et $H'(x) = G'(x) - F'(x) = f(x) - f(x) = 0$ pour tout $x \\in I$.",
+                "Or une fonction de dérivée nulle sur un INTERVALLE $I$ est constante : il existe $C \\in \\mathbb{R}$ tel que $G(x) = F(x) + C$."
+              ],
+              "conclusion": "Sur un intervalle $I$, connaître UNE primitive $F_0$ permet de connaître TOUTES les primitives ($F_0 + C$)."
+            },
+            "attention": "Le résultat « diffèrent d’une constante » exige que $I$ soit un INTERVALLE ! Sur $\\mathbb{R}^* = ]-\\infty ; 0[ \\cup ]0 ; +\\infty[$ (réunion de deux intervalles), la constante peut être différente sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$."
           },
           {
-            "type": "METHODE",
-            "titre": "Détermination d'une primitive avec condition initiale",
-            "contenu": "Pour trouver l'unique primitive $F$ de $f$ sur $I$ telle que $F(x_0) = y_0$, on procède en deux étapes : 1. On détermine la forme générale de la primitive $F_0(x) + c$ sur $I$. 2. On résout l'équation $F_0(x_0) + c = y_0$ d'inconnue $c$ pour obtenir la valeur exacte de la constante."
+            "numero": "1.2",
+            "titre": "Unicité de la primitive vérifiant une condition initiale $F(x_0) = y_0$",
+            "contenu": [
+              "Si $f$ est continue sur un intervalle $I$, pour tout couple $(x_0 ; y_0) \\in I \\times \\mathbb{R}$, il existe une UNIQUE primitive $F$ de $f$ sur $I$ telle que $F(x_0) = y_0$.",
+              "Pour la déterminer, on cherche d’abord une primitive générale $F(x) = F_0(x) + C$, puis on résout l’équation $F_0(x_0) + C = y_0$ pour fixer la constante $C$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Primitive de $f(x) = 3x^2 - 2x + 1$ vérifiant $F(1) = 4$",
+                "enonce": "Déterminer l’unique primitive $F$ de $f$ sur $\\mathbb{R}$ telle que $F(1) = 4$.",
+                "etapes": [
+                  "Les primitives de $f$ sur $\\mathbb{R}$ sont de la forme $F(x) = x^3 - x^2 + x + C$ ($C \\in \\mathbb{R}$).",
+                  "Condition initiale : $F(1) = 1^3 - 1^2 + 1 + C = 1 + C = 4 \\implies C = 3$."
+                ],
+                "conclusion": "$F(x) = x^3 - x^2 + x + 3$ (vérification : $F'(x) = 3x^2 - 2x + 1$ et $F(1) = 4$)."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "F'(x) = f(x)",
-          "G(x) = F(x) + c",
-          "F(x_0) = y_0"
         ]
       },
       {
-        "titre": "2. Tableau général des primitives composées",
-        "explication_complete": [
-          "La maîtrise du calcul intégral et des équations différentielles repose essentiellement sur la capacité à reconnaître les formes composées issues des formules de dérivation. Lorsqu'on cherche la primitive d'une fonction $f$, il est rare qu'elle se présente sous une forme élémentaire directe.",
-          "Il est donc indispensable de faire apparaître le produit de la dérivée d'une fonction interne $u$ par la fonction évaluée en $u$. Le tableau ci-dessous synthétise les formes usuelles à mémoriser parfaitement pour les épreuves du baccalauréat."
+        "titre": "2. Tableau des primitives usuelles et des formes composées",
+        "introduction": [
+          "La rapidité en calcul intégral dépend de votre capacité à reconnaître instantanément les formes composées $u'u^n$, $\\frac{u'}{u^n}$ et $\\frac{u'}{\\sqrt{u}}$ en ajustant si besoin un coefficient constant."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Formules fondamentales des primitives composées",
-            "contenu": "Soit $u$ une fonction dérivable sur un intervalle $I$. \n- $u' u^n$ a pour primitive $\\frac{1}{n+1} u^{n+1}$ (pour $n \\in \\mathbb{R} \\setminus \\{-1\\}$)\n- $\\frac{u'}{u^2}$ a pour primitive $-\\frac{1}{u}$\n- $\\frac{u'}{\\sqrt{u}}$ a pour primitive $2\\sqrt{u}$ (sur $I$ où $u > 0$)\n- $\\frac{u'}{u}$ a pour primitive $\\ln(|u|)$ (sur $I$ où $u \\neq 0$)\n- $u' e^u$ a pour primitive $e^u$"
+            "numero": "2.1",
+            "titre": "Primitives des fonctions élémentaires",
+            "contenu": [
+              "Chaque ligne du tableau des primitives se lit simplement en inversant le tableau des dérivées. En cas de doute à l’examen, redérivez toujours votre proposition : si vous ne retrouvez pas $f(x)$, corrigez immédiatement le coefficient !"
+            ],
+            "tableau": {
+              "headers": [
+                "Fonction $f(x)$",
+                "Une primitive $F(x)$",
+                "Intervalle de validité"
+              ],
+              "rows": [
+                [
+                  "$k$ (constante)",
+                  "$kx$",
+                  "$\\mathbb{R}$"
+                ],
+                [
+                  "$x^n$ ($n \\in \\mathbb{N}$)",
+                  "$\\frac{x^{n+1}}{n+1}$",
+                  "$\\mathbb{R}$"
+                ],
+                [
+                  "$\\frac{1}{x^n}$ ($n \\ge 2$)",
+                  "$-\\frac{1}{(n-1)x^{n-1}}$",
+                  "$]-\\infty;0[$ ou $]0;+\\infty[$"
+                ],
+                [
+                  "$\\frac{1}{\\sqrt{x}}$",
+                  "$2\\sqrt{x}$",
+                  "$]0 ; +\\infty[$"
+                ],
+                [
+                  "$x^\\alpha$ ($\\alpha \\in \\mathbb{R} \\setminus \\{-1\\}$)",
+                  "$\\frac{x^{\\alpha+1}}{\\alpha+1}$",
+                  "$]0 ; +\\infty[$"
+                ],
+                [
+                  "$\\cos(ax+b)$ ($a \\neq 0$)",
+                  "$\\frac{1}{a}\\sin(ax+b)$",
+                  "$\\mathbb{R}$"
+                ],
+                [
+                  "$\\sin(ax+b)$ ($a \\neq 0$)",
+                  "$-\\frac{1}{a}\\cos(ax+b)$",
+                  "$\\mathbb{R}$"
+                ],
+                [
+                  "$\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$",
+                  "$\\tan x$",
+                  "$\\left]-\\frac{\\pi}{2}+k\\pi ; \\frac{\\pi}{2}+k\\pi\\right[$"
+                ]
+              ]
+            },
+            "attention": "Attention au signe de la primitive de $\\sin x$ : c’est $-\\cos x$ (car $(-\\cos x)' = +\\sin x$), alors que la primitive de $\\cos x$ est $+\\sin x$ !"
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Application de la forme $u'u^n$",
-            "contenu": "Déterminer les primitives de la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = 6x(3x^2 - 1)^4$.",
-            "conclusion": "En posant $u(x) = 3x^2 - 1$, on a $u'(x) = 6x$. La fonction s'écrit $u'(x)(u(x))^4$. Une primitive est donc $\\frac{1}{5}(3x^2 - 1)^5 + c$ avec $c \\in \\mathbb{R}$."
+            "numero": "2.2",
+            "titre": "Reconnaissance des formes composées ($u'u^n$, $\\frac{u'}{\\sqrt{u}}$, $\\frac{u'}{u^n}$)",
+            "contenu": [
+              "Lorsqu’une fonction n’est pas directement dans le tableau élémentaire, on cherche un bloc intérieur $u(x)$ dont la dérivée $u'(x)$ apparaît (à une constante multiplicative près) en facteur.",
+              "Règle d’or : on peut toujours multiplier et diviser par une CONSTANTE non nulle $k$ ($f = \\frac{1}{k} \\cdot (k f)$), mais on ne peut JAMAIS sortir une variable $x$ d’une primitive !"
+            ],
+            "tableau": {
+              "headers": [
+                "Forme reconnue",
+                "Une primitive $F$",
+                "Condition sur $u$"
+              ],
+              "rows": [
+                [
+                  "$u' \\cdot u^n$ ($n \\in \\mathbb{N}$)",
+                  "$\\frac{u^{n+1}}{n+1}$",
+                  "$u$ dérivable sur $I$"
+                ],
+                [
+                  "$\\frac{u'}{u^n}$ ($n \\ge 2$)",
+                  "$-\\frac{1}{(n-1)u^{n-1}}$",
+                  "$u$ ne s’annule pas sur $I$"
+                ],
+                [
+                  "$\\frac{u'}{\\sqrt{u}}$",
+                  "$2\\sqrt{u}$",
+                  "$u(x) > 0$ sur $I$"
+                ],
+                [
+                  "$u' \\cdot \\cos(u)$",
+                  "$\\sin(u)$",
+                  "$u$ dérivable sur $I$"
+                ],
+                [
+                  "$u' \\cdot \\sin(u)$",
+                  "$-\\cos(u)$",
+                  "$u$ dérivable sur $I$"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Exemple 1 (Ajustement de constante) : $f(x) = x(x^2 + 1)^3$",
+                "enonce": "Déterminer une primitive de $f(x) = x(x^2 + 1)^3$ sur $\\mathbb{R}$.",
+                "etapes": [
+                  "Posons $u(x) = x^2 + 1$, alors $u'(x) = 2x$.",
+                  "On fait apparaître $2x$ en écrivant $f(x) = \\frac{1}{2} \\cdot (2x)(x^2 + 1)^3 = \\frac{1}{2} u'(x) u(x)^3$.",
+                  "Une primitive de $u'u^3$ est $\\frac{u^4}{4}$, donc $F(x) = \\frac{1}{2} \\cdot \\frac{(x^2 + 1)^4}{4} = \\frac{1}{8}(x^2 + 1)^4$."
+                ],
+                "conclusion": "$F(x) = \\frac{1}{8}(x^2 + 1)^4$ (vérification : $F'(x) = \\frac{1}{8} \\cdot 4(2x)(x^2+1)^3 = x(x^2+1)^3$)."
+              },
+              {
+                "titre": "Exemple 2 (Forme $\\frac{u'}{\\sqrt{u}}$) : $g(x) = \\frac{3x}{\\sqrt{x^2 + 5}}$",
+                "enonce": "Déterminer une primitive de $g$ sur $\\mathbb{R}$.",
+                "etapes": [
+                  "Posons $u(x) = x^2 + 5 > 0$, alors $u'(x) = 2x$.",
+                  "On écrit $g(x) = \\frac{3}{2} \\cdot \\frac{2x}{\\sqrt{x^2 + 5}} = \\frac{3}{2} \\cdot \\frac{u'(x)}{\\sqrt{u(x)}}$.",
+                  "Comme une primitive de $\\frac{u'}{\\sqrt{u}}$ est $2\\sqrt{u}$, on obtient $G(x) = \\frac{3}{2} \\cdot 2\\sqrt{x^2 + 5} = 3\\sqrt{x^2 + 5}$."
+                ],
+                "conclusion": "$G(x) = 3\\sqrt{x^2 + 5}$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\int u'(x)[u(x)]^n dx = \\frac{1}{n+1}[u(x)]^{n+1} + c",
-          "\\int \\frac{u'(x)}{u(x)} dx = \\ln(|u(x)|) + c",
-          "\\int u'(x)e^{u(x)} dx = e^{u(x)} + c"
         ]
       },
       {
-        "titre": "3. Techniques de transformation et linéarisation",
-        "explication_complete": [
-          "Dans de nombreux cas, la fonction à intégrer ne présente pas immédiatement une forme usuelle. Il faut alors transformer l'expression algébrique ou trigonométrique.",
-          "Pour les fonctions trigonométriques, on utilise les formules de linéarisation issues d'Euler ou de la trigonométrie classique (comme $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$). Pour les fractions rationnelles, la décomposition en éléments simples est l'outil privilégié en classe terminale scientifique."
+        "titre": "3. Techniques avancées : trigonométrie et fractions rationnelles",
+        "introduction": [
+          "Certaines fonctions au Baccalauréat S1/S2 nécessitent une transformation algébrique ou trigonométrique préalable avant d’appliquer le tableau des primitives."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Domaine de validité",
-            "contenu": "Veillez toujours à préciser l'intervalle $I$ sur lequel la primitive est déterminée, en particulier lorsqu'il s'agit de fonctions logarithmiques $\\ln(|u(x)|)$ ou rationnelles dont le dénominateur peut s'annuler."
+            "numero": "3.1",
+            "titre": "Linéarisation des puissances de $\\cos x$ et $\\sin x$",
+            "contenu": [
+              "Pour trouver une primitive de $\\cos^2 x$, $\\sin^2 x$ ou $\\cos^3 x$, on évite toute erreur en transformant les produits/puissances en somme de termes simples (linéarisation) ou en isolant un facteur $\\cos x$ / $\\sin x$ pour former $u'u^n$."
+            ],
+            "formules": [
+              "\\cos^2 x = \\frac{1 + \\cos(2x)}{2}, \\qquad \\sin^2 x = \\frac{1 - \\cos(2x)}{2}",
+              "\\cos^3 x = \\cos x (1 - \\sin^2 x) = \\cos x - \\cos x \\sin^2 x"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Primitive de $f(x) = \\cos^2 x$ et $g(x) = \\cos^3 x$",
+                "enonce": "Déterminer une primitive sur $\\mathbb{R}$ de $f(x) = \\cos^2 x$ et de $g(x) = \\cos^3 x$.",
+                "etapes": [
+                  "1) $f(x) = \\frac{1}{2} + \\frac{1}{2}\\cos(2x) \\implies F(x) = \\frac{x}{2} + \\frac{1}{4}\\sin(2x)$.",
+                  "2) $g(x) = \\cos x - \\cos x \\sin^2 x$. En posant $u(x) = \\sin x$ ($u'(x) = \\cos x$), une primitive de $\\cos x \\sin^2 x$ est $\\frac{\\sin^3 x}{3}$.",
+                  "Donc $G(x) = \\sin x - \\frac{1}{3}\\sin^3 x$."
+                ],
+                "conclusion": "$F(x) = \\frac{x}{2} + \\frac{1}{4}\\sin(2x)$ et $G(x) = \\sin x - \\frac{1}{3}\\sin^3 x$."
+              }
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Linéarisation pour les fonctions trigonométriques",
-            "contenu": "Pour intégrer $\\cos^2(x)$, on ne dispose pas directement de $u'u^n$ évident. On transforme l'écriture en utilisant $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$, ce qui permet d'intégrer terme à terme."
+            "numero": "3.2",
+            "titre": "Décomposition de fractions rationnelles",
+            "contenu": [
+              "Une fraction rationnelle du type $\\frac{ax^2 + bx + c}{(x - r)^2}$ peut être écrite sous la forme $a + \\frac{\\alpha}{x - r} + \\frac{\\beta}{(x - r)^2}$ (ou $ax + b + \\frac{c}{(x - r)^2}$), dont chaque terme s’intègre immédiatement grâce au tableau."
+            ],
+            "demonstration": {
+              "titre": "Méthode de décomposition pour $f(x) = \\frac{x^2 + 1}{(x - 1)^2}$",
+              "etapes": [
+                "On fait apparaître $(x - 1)$ au numérateur : $x = (x - 1) + 1$, donc $x^2 + 1 = ((x - 1) + 1)^2 + 1 = (x - 1)^2 + 2(x - 1) + 2$.",
+                "En divisant par $(x - 1)^2$ : $f(x) = 1 + \\frac{2}{x - 1} + \\frac{2}{(x - 1)^2}$.",
+                "Sur $]1 ; +\\infty[$, les deux termes $\\frac{2}{x-1}$ (qui donnera $2\\ln(x-1)$ au Chapitre 4) et $\\frac{2}{(x-1)^2}$ (qui donne $-\\frac{2}{x-1}$) deviennent immédiatement primitivables."
+              ],
+              "conclusion": "La décomposition transforme une fraction complexe en somme de termes élémentaires."
+            },
+            "attention": "Ne jamais tenter de primitiver un produit en faisant le produit des primitives : $(FG)' = F'G + FG' \\neq F'G'$ !"
           }
+        ]
+      },
+      {
+        "titre": "4. Vérification et liens avec la physique et l’analyse",
+        "introduction": [
+          "En Physique (cinématique : passage de l’accélération $a(t)$ à la vitesse $v(t)$ puis à la position $x(t)$), déterminer la primitive vérifiant les conditions initiales est une compétence quotidienne en Terminale S."
         ],
-        "formules": [
-          "\\cos^2(x) = \\frac{1+\\cos(2x)}{2}",
-          "\\sin^2(x) = \\frac{1-\\cos(2x)}{2}"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Méthode de contrôle systématique par dérivation",
+            "contenu": [
+              "L’avantage exceptionnel des primitives est que vous pouvez vérifier votre réponse à 100 % sur votre brouillon en quelques secondes : il suffit de dériver $F(x)$ et de vérifier qu’on retrouve exactement $f(x)$, puis de vérifier $F(x_0) = y_0$."
+            ],
+            "methode": {
+              "titre": "Contrôle en 2 étapes avant de recopier au propre",
+              "etapes": [
+                "1. Dériver $F(x)$ et vérifier l’égalité exacte $F'(x) = f(x)$ (en particulier les signes et les fractions).",
+                "2. Si une condition initiale $F(x_0) = y_0$ est demandée, remplacer $x$ par $x_0$ dans $F(x)$ et vérifier qu’on trouve bien $y_0$."
+              ]
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Application en cinématique (chute libre)",
+            "contenu": [
+              "Si un mobile lâché à $t = 0$ d’une hauteur $h_0$ sans vitesse initiale subit une accélération verticale constante $a(t) = -g$, alors $v(t)$ est l’unique primitive de $-g$ telle que $v(0) = 0$, soit $v(t) = -gt$. De même, $z(t)$ est l’unique primitive de $-gt$ telle que $z(0) = h_0$, soit $z(t) = -\\frac{1}{2}gt^2 + h_0$."
+            ],
+            "formules": [
+              "a(t) = -g \\implies v(t) = -gt + v_0 \\implies z(t) = -\\frac{1}{2}gt^2 + v_0 t + z_0"
+            ]
+          }
         ]
       }
     ],
@@ -49212,292 +49715,552 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance directe de formes usuelles",
-        "enonce": "Déterminer une primitive de chacune des fonctions suivantes sur l'intervalle $I$ précisé :\n1. $f_1(x) = \\frac{2x}{(x^2+3)^3}$ sur $\\mathbb{R}$.\n2. $f_2(x) = \\frac{3x^2}{x^3 - 5}$ sur $] \\sqrt[3]{5}, +\\infty [$.",
+        "titre": "Primitives directes et condition initiale",
+        "enonce": "Déterminer l’unique primitive $F$ sur $\\mathbb{R}$ de $f(x) = 4x^3 - 6x^2 + 2x - 5$ telle que $F(1) = 2$.",
         "corrige_etapes": [
-          "Pour $f_1(x)$, on pose $u(x) = x^2 + 3$, d'où $u'(x) = 2x$. La fonction est de la forme $u'u^{-3}$. Une primitive est $-\\frac{1}{2}(x^2+3)^{-2} = -\\frac{1}{2(x^2+3)^2}.",
-          "Pour $f_2(x)$, on pose $v(x) = x^3 - 5$, d'où $v'(x) = 3x^2$. La fonction est de la forme $\\frac{v'}{v}$. Une primitive est $\\ln(x^3 - 5)$ sur l'intervalle considéré."
+          "1) Forme générale des primitives sur $\\mathbb{R}$ : $F(x) = x^4 - 2x^3 + x^2 - 5x + C$.",
+          "2) Condition initiale : $F(1) = 1 - 2 + 1 - 5 + C = -5 + C = 2 \\implies C = 7$.",
+          "3) Donc $F(x) = x^4 - 2x^3 + x^2 - 5x + 7$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Recherche d'une primitive avec condition initiale au Sénégal",
-        "enonce": "À Dakar, l'évolution du bénéfice marginal d'une entreprise de transport est modélisée par la fonction $g(x) = \\frac{4x}{(x^2 + 1)^2}$ exprimée en millions de FCFA par millier de passagers $x$. Déterminer la fonction de bénéfice total $G$ sachant que pour $x = 0$, le bénéfice total est nul ($G(0) = 0$).",
+        "type": "Application",
+        "titre": "Formes composées $u'u^n$ et $\\frac{u'}{u^n}$",
+        "enonce": "Déterminer une primitive de chacune des fonctions suivantes sur l’intervalle indiqué :\n1) $f(x) = (2x - 3)^5$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{x}{(x^2 + 1)^3}$ sur $\\mathbb{R}$\n3) $h(x) = \\frac{3x^2 - 1}{(x^3 - x + 2)^2}$ sur $]1 ; +\\infty[$",
         "corrige_etapes": [
-          "On cherche une primitive de $g(x) = 4x(x^2 + 1)^{-2}$.",
-          "En posant $u(x) = x^2 + 1$, on a $u'(x) = 2x$. Ainsi $g(x) = 2 \\times [2x(x^2 + 1)^{-2}] = 2u'u^{-2}$.",
-          "Une primitive générale est $G(x) = 2 \\times \\left(-\\frac{1}{x^2 + 1}\\right) + c = -\\frac{2}{x^2 + 1} + c$.",
-          "La condition initiale $G(0) = 0$ donne : $-\\frac{2}{0^2 + 1} + c = 0 \\implies -2 + c = 0 \\implies c = 2$.",
-          "Conclusion : $G(x) = 2 - \\frac{2}{x^2 + 1}$ millions de FCFA."
+          "1) $u(x) = 2x - 3$, $u'(x) = 2$. $f(x) = \\frac{1}{2} u'(x) u(x)^5 \\implies F(x) = \\frac{1}{2} \\cdot \\frac{(2x - 3)^6}{6} = \\frac{1}{12}(2x - 3)^6$.",
+          "2) $u(x) = x^2 + 1$, $u'(x) = 2x$. $g(x) = \\frac{1}{2} \\cdot \\frac{u'}{u^3} \\implies G(x) = \\frac{1}{2} \\left(-\\frac{1}{2(x^2 + 1)^2}\\right) = -\\frac{1}{4(x^2 + 1)^2}$.",
+          "3) $u(x) = x^3 - x + 2$, $u'(x) = 3x^2 - 1$. Forme exacte $\\frac{u'}{u^2} \\implies H(x) = -\\frac{1}{x^3 - x + 2}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Intégration d'une fonction trigonométrique",
-        "enonce": "Soit la fonction $h$ définie sur $\\mathbb{R}$ par $h(x) = \\sin(x)\\cos^3(x)$. \n1. Exprimer $h(x)$ sous la forme $u'(x)[u(x)]^n$ en explicitant $u$. \n2. En déduire la primitive $H$ de $h$ sur $\\mathbb{R}$ qui s'annule en $0$.",
+        "type": "Application",
+        "titre": "Formes avec radicaux $\\frac{u'}{\\sqrt{u}}$",
+        "enonce": "Déterminer une primitive de :\n1) $f(x) = \\frac{4x + 2}{\\sqrt{x^2 + x + 1}}$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{1}{\\sqrt{3x - 2}}$ sur $\\left]\\frac{2}{3} ; +\\infty\\right[$",
         "corrige_etapes": [
-          "1. Posons $u(x) = \\cos(x)$. Sa dérivée est $u'(x) = -\\sin(x)$. On remarque que $h(x) = -(-\\sin(x))\\cos^3(x) = -u'(x)[u(x)]^3$.",
-          "2. Une primitive de $u'u^3$ est $\\frac{1}{4}u^4$. Donc une primitive générale de $h$ est $H_0(x) = -\\frac{1}{4}\\cos^4(x) + c$.",
-          "On applique la condition $H(0) = 0$ : $-\\frac{1}{4}\\cos^4(0) + c = 0 \\implies -\\frac{1}{4}(1) + c = 0 \\implies c = \\frac{1}{4}$.",
-          "Conclusion : $H(x) = \\frac{1}{4}(1 - \\cos^4(x))$. "
+          "1) $u(x) = x^2 + x + 1 > 0$ sur $\\mathbb{R}$ ($\\Delta = -3 < 0$), $u'(x) = 2x + 1$. $f(x) = 2 \\cdot \\frac{u'(x)}{\\sqrt{u(x)}} \\implies F(x) = 2 \\cdot 2\\sqrt{x^2 + x + 1} = 4\\sqrt{x^2 + x + 1}$.",
+          "2) $u(x) = 3x - 2 > 0$, $u'(x) = 3$. $g(x) = \\frac{1}{3} \\cdot \\frac{u'}{\\sqrt{u}} \\implies G(x) = \\frac{2}{3}\\sqrt{3x - 2}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Primitives de fonctions trigonométriques",
+        "enonce": "Déterminer une primitive sur $\\mathbb{R}$ de :\n1) $f(x) = \\sin(3x - \\frac{\\pi}{4})$\n2) $g(x) = \\sin^2(x)$\n3) $h(x) = \\sin(x)\\cos^4(x)$",
+        "corrige_etapes": [
+          "1) $F(x) = -\\frac{1}{3}\\cos(3x - \\frac{\\pi}{4})$.",
+          "2) Linéarisation : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2} \\implies G(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$.",
+          "3) Posons $u(x) = \\cos x$, alors $u'(x) = -\\sin x$. Donc $h(x) = -u'(x) u(x)^4 \\implies H(x) = -\\frac{1}{5}\\cos^5(x)$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Identification de coefficients pour une primitive (type BAC S2)",
+        "enonce": "Soit $f(x) = (2x + 1)\\sqrt{x + 1}$ sur $[-1 ; +\\infty[$.\n1) Déterminer les réels $a$ et $b$ tels que $F(x) = (ax + b)(x + 1)\\sqrt{x + 1}$ soit une primitive de $f$ sur $]-1 ; +\\infty[$.\n2) En déduire la primitive $F_1$ de $f$ vérifiant $F_1(0) = 1$.",
+        "corrige_etapes": [
+          "1) $F(x) = (ax + b)(x + 1)^{3/2}$. En dérivant : $F'(x) = a(x + 1)^{3/2} + \\frac{3}{2}(ax + b)(x + 1)^{1/2} = \\sqrt{x + 1}\\left[a(x + 1) + \\frac{3}{2}(ax + b)\\right] = \\sqrt{x + 1}\\left[\\frac{5}{2}ax + \\left(a + \\frac{3}{2}b\\right)\\right]$.",
+          "2) Par identification avec $(2x + 1)\\sqrt{x + 1}$ : $\\frac{5}{2}a = 2 \\implies a = \\frac{4}{5}$, puis $\\frac{4}{5} + \\frac{3}{2}b = 1 \\implies \\frac{3}{2}b = \\frac{1}{5} \\implies b = \\frac{2}{15}$.",
+          "3) $F(0) = \\frac{2}{15}(1)(1) = \\frac{2}{15}$. Pour $F_1(0) = 1$, on ajoute $C = 1 - \\frac{2}{15} = \\frac{13}{15}$ : $F_1(x) = \\left(\\frac{4}{5}x + \\frac{2}{15}\\right)(x + 1)\\sqrt{x + 1} + \\frac{13}{15}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Modélisation en économie : coût marginal et coût total (Sénégal)",
+        "enonce": "Une usine de Dakar estime son coût marginal (en milliers de FCFA par tonne) par $C_m(q) = 3q^2 - 12q + 20$ pour $q \\in [0 ; 10]$. Sachant que les coûts fixes sont de $C(0) = 50$ milliers de FCFA, déterminer la fonction de coût total $C(q)$ (primitive de $C_m$) puis calculer le coût total pour $q = 4$ tonnes.",
+        "corrige_etapes": [
+          "1) $C(q)$ est la primitive de $C_m(q) = 3q^2 - 12q + 20$ vérifiant $C(0) = 50$.",
+          "2) $C(q) = q^3 - 6q^2 + 20q + K$ ; comme $C(0) = 50$, on a $K = 50$, soit $C(q) = q^3 - 6q^2 + 20q + 50$.",
+          "3) Pour $q = 4$ : $C(4) = 64 - 96 + 80 + 50 = 98$ milliers de FCFA, soit $98\\,000\\text{ FCFA}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la primitive de la fonction $x \\mapsto 2e^{2x}$ sur $\\mathbb{R}$ ?",
+        "question": "Une primitive de $f(x) = x^4$ sur $\\mathbb{R}$ est :",
         "options": [
-          "e^{2x}",
-          "2e^{2x}",
-          "\\frac{1}{2}e^{2x}",
-          "4e^{2x}"
-        ],
-        "correctIndex": 0,
-        "explanation": "La fonction est de la forme $u'e^u$ avec $u(x) = 2x$ et $u'(x) = 2$. Sa primitive est donc directement $e^{2x} + c$."
-      },
-      {
-        "question": "Laquelle de ces expressions est une primitive de $\\frac{1}{x}$ sur $]0, +\\infty[$ ?",
-        "options": [
-          "-\\frac{1}{x^2}",
-          "\\ln(x)",
-          "\\frac{1}{x^2}",
-          "e^x"
+          "$4x^3$",
+          "$\\frac{x^5}{5}$",
+          "$\\frac{x^4}{4}$",
+          "$5x^5$"
         ],
         "correctIndex": 1,
-        "explanation": "Par définition, la dérivée de $\\ln(x)$ pour $x > 0$ est $\\frac{1}{x}$."
+        "explanation": "Primitive de $x^n$ : $\\frac{x^{n+1}}{n+1}$, donc $\\frac{x^5}{5}$."
       },
       {
-        "question": "Soit $f(x) = 3(3x + 1)^2$. Une primitive de $f$ est :",
+        "question": "Une primitive de $f(x) = \\frac{1}{x^2}$ sur $]0 ; +\\infty[$ est :",
         "options": [
-          "(3x + 1)^3",
-          "\\frac{1}{3}(3x + 1)^3",
-          "9(3x + 1)",
-          "3(3x + 1)^3"
-        ],
-        "correctIndex": 0,
-        "explanation": "Ici $u(x) = 3x+1$ et $u'(x) = 3$. La fonction est $u'u^2$, dont la primitive est $\\frac{1}{3}u^3 = \\frac{1}{3}(3x+1)^3 \\times 3$ ... attention, le coefficient 3 est déjà $u'$, donc la primitive est exactement $(3x+1)^3$."
-      },
-      {
-        "question": "Si $F$ et $G$ sont deux primitives d'une même fonction $f$ sur un intervalle $I$, alors :",
-        "options": [
-          "F(x) = G(x) pour tout x",
-          "F(x) - G(x) est une constante",
-          "F'(x) \\neq G'(x)",
-          "F(x) \\times G(x) = 1"
+          "$\\frac{1}{x}$",
+          "$-\\frac{1}{x}$",
+          "$-\\frac{2}{x^3}$",
+          "$\\frac{1}{2x}$"
         ],
         "correctIndex": 1,
-        "explanation": "Deux primitives d'une même fonction sur un intervalle diffèrent nécessairement d'une constante réelle."
+        "explanation": "$(-\\frac{1}{x})' = +\\frac{1}{x^2}$."
       },
       {
-        "question": "Quelle est la primitive de $x \\mapsto \\frac{1}{\\sqrt{x}}$ sur $]0, +\\infty[$ ?",
+        "question": "Une primitive de $f(x) = \\frac{1}{\\sqrt{x}}$ sur $]0 ; +\\infty[$ est :",
         "options": [
-          "-\\frac{1}{2\\sqrt{x}}",
-          "\\frac{1}{2}\\sqrt{x}",
-          "2\\sqrt{x}",
-          "\\ln(\\sqrt{x})"
+          "$\\sqrt{x}$",
+          "$\\frac{1}{2}\\sqrt{x}$",
+          "$2\\sqrt{x}$",
+          "$-2\\sqrt{x}$"
         ],
         "correctIndex": 2,
-        "explanation": "En écrivant la fonction sous la forme $\\frac{u'}{2\\sqrt{u}}$ ou en reconnaissant $u'u^{-1/2}$, on trouve $2\\sqrt{x}$."
+        "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
       },
       {
-        "question": "Combien existe-t-il de primitives d'une fonction continue sur un intervalle vérifiant une condition initiale imposée ?",
+        "question": "Une primitive de $f(x) = \\sin(2x)$ sur $\\mathbb{R}$ est :",
         "options": [
-          "Zéro",
-          "Une seule",
-          "Deux",
-          "Une infinité"
+          "$\\frac{1}{2}\\cos(2x)$",
+          "$-\\frac{1}{2}\\cos(2x)$",
+          "$-2\\cos(2x)$",
+          "$2\\cos(2x)$"
         ],
         "correctIndex": 1,
-        "explanation": "La condition initiale permet de fixer la constante d'intégration, garantissant ainsi l'unicité de la primitive."
+        "explanation": "$(-\\frac{1}{2}\\cos(2x))' = -\\frac{1}{2}(-2\\sin(2x)) = \\sin(2x)$."
+      },
+      {
+        "question": "Une primitive de $u'u^3$ est :",
+        "options": [
+          "$3u^2$",
+          "$\\frac{u^4}{4}$",
+          "$\\frac{u^3}{3}$",
+          "$4u^4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\left(\\frac{u^4}{4}\\right)' = \\frac{4u'u^3}{4} = u'u^3$."
+      },
+      {
+        "question": "Une primitive de $\\frac{u'}{u^3}$ (avec $u \\neq 0$) est :",
+        "options": [
+          "$-\\frac{1}{2u^2}$",
+          "$\\frac{1}{2u^2}$",
+          "$-\\frac{1}{3u^2}$",
+          "$-\\frac{2}{u^2}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Formule $\\frac{u'}{u^n} \\mapsto -\\frac{1}{(n-1)u^{n-1}}$ pour $n = 3$ : $-\\frac{1}{2u^2}$."
+      },
+      {
+        "question": "Quelle est l’unique primitive $F$ de $f(x) = 2x$ sur $\\mathbb{R}$ vérifiant $F(3) = 10$ ?",
+        "options": [
+          "$x^2$",
+          "$x^2 + 1$",
+          "$x^2 + 10$",
+          "$2x + 4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$F(x) = x^2 + C$ et $F(3) = 9 + C = 10 \\implies C = 1$."
+      },
+      {
+        "question": "Comment linéariser $\\cos^2(x)$ pour en trouver une primitive ?",
+        "options": [
+          "$\\frac{1 - \\cos(2x)}{2}$",
+          "$\\frac{1 + \\cos(2x)}{2}$",
+          "$\\frac{1 + \\sin(2x)}{2}$",
+          "$2\\cos(2x) - 1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "D’après $\\cos(2x) = 2\\cos^2(x) - 1$, on obtient $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$."
+      },
+      {
+        "question": "Une primitive de $f(x) = \\frac{1}{\\cos^2(x)}$ sur $\\left]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}\\right[$ est :",
+        "options": [
+          "$\\sin(x)$",
+          "$\\tan(x)$",
+          "$-\\tan(x)$",
+          "$\\frac{1}{\\cos(x)}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dérivée de $\\tan(x)$ est $\\frac{1}{\\cos^2(x)} = 1 + \\tan^2(x)$."
+      },
+      {
+        "question": "Peut-on écrire qu’une primitive de $f(x) \\cdot g(x)$ est $F(x) \\cdot G(x)$ ?",
+        "options": [
+          "Oui, toujours",
+          "Oui, si $f$ et $g$ sont positives",
+          "Non, jamais en général",
+          "Oui, à une constante près"
+        ],
+        "correctIndex": 2,
+        "explanation": "La dérivée d’un produit vaut $(FG)' = F'G + FG' \\neq F'G'$."
+      },
+      {
+        "question": "Une primitive de $f(x) = \\frac{2x}{\\sqrt{x^2 + 3}}$ sur $\\mathbb{R}$ est :",
+        "options": [
+          "$\\sqrt{x^2 + 3}$",
+          "$2\\sqrt{x^2 + 3}$",
+          "$\\frac{1}{2}\\sqrt{x^2 + 3}$",
+          "$4\\sqrt{x^2 + 3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Forme exacte $\\frac{u'}{\\sqrt{u}}$ avec $u = x^2 + 3$, donc primitive $2\\sqrt{x^2 + 3}$."
+      },
+      {
+        "question": "Quelle est la condition suffisante classique garantissant qu’une fonction $f$ admet des primitives sur un intervalle $I$ ?",
+        "options": [
+          "$f$ est positive sur $I$",
+          "$f$ est continue sur $I$",
+          "$f$ est bornée sur $I$",
+          "$f$ s’annule sur $I$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toute fonction continue sur un intervalle $I$ admet au moins une primitive sur $I$."
       }
     ],
     "fiche_memo": [
-      "Une primitive d'une fonction $f$ sur $I$ est une fonction $F$ telle que $F' = f$.",
-      "L'ensemble des primitives s'écrit $F(x) + c$ où $c \\in \\mathbb{R}$.",
-      "Formule clé : $\\int u'u^n dx = \\frac{1}{n+1}u^{n+1} + c$.",
-      "Formule logarithmique : $\\int \\frac{u'}{u} dx = \\ln(|u|) + c$.",
-      "Formule exponentielle : $\\int u'e^u dx = e^u + c$.",
-      "La condition initiale $F(x_0) = y_0$ détermine de manière unique la constante $c$."
+      "$F$ est une primitive de $f$ sur $I \\iff F'(x) = f(x)$ pour tout $x \\in I$.",
+      "Toute fonction continue sur un intervalle $I$ admet des primitives, qui diffèrent toutes d’une constante $C$.",
+      "Une condition initiale $F(x_0) = y_0$ fixe de manière unique la constante $C$.",
+      "Formes composées clés : $u'u^n \\mapsto \\frac{u^{n+1}}{n+1}$ ; $\\frac{u'}{u^n} \\mapsto -\\frac{1}{(n-1)u^{n-1}}$ ($n \\ge 2$) ; $\\frac{u'}{\\sqrt{u}} \\mapsto 2\\sqrt{u}$.",
+      "Linéarisation : $\\cos^2 x = \\frac{1 + \\cos(2x)}{2}$ et $\\sin^2 x = \\frac{1 - \\cos(2x)}{2}$.",
+      "Réflexe systématique : toujours redériver la primitive trouvée pour vérifier les signes et coefficients."
     ],
     "lexique": [
       {
         "terme": "Primitive",
-        "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
+        "definition": "Fonction $F$ dérivable sur un intervalle $I$ telle que $F'(x) = f(x)$ pour tout $x \\in I$."
       },
       {
         "terme": "Condition initiale",
-        "definition": "Valeur imposée à une primitive en un point donné permettant de déterminer la constante d'intégration."
+        "definition": "Valeur imposée $F(x_0) = y_0$ permettant de déterminer l’unique primitive répondant à un problème."
+      },
+      {
+        "terme": "Forme composée",
+        "definition": "Expression du type $u'(x)\\,g'(u(x))$ dont une primitive immédiate est $g(u(x))$."
       },
       {
         "terme": "Linéarisation",
-        "definition": "Technique trigonométrique consistant à transformer des produits ou des puissances en sommes de fonctions sinusoïdales simples."
+        "definition": "Transformation d’une puissance ou d’un produit trigonométrique en somme de fonctions $\\cos(kx)$ et $\\sin(kx)$."
       },
       {
-        "terme": "Constante d'intégration",
-        "definition": "Constante réelle additive notée c qui traduit le fait qu'une fonction admet une infinité de primitives."
+        "terme": "Décomposition en éléments simples",
+        "definition": "Réécriture d’une fraction rationnelle en somme de polynôme et de fractions élémentaires primitives."
       },
       {
-        "terme": "Forme usuelle",
-        "definition": "Structure algébrique standard répertoriée permettant d'identifier immédiatement une primitive."
+        "terme": "Coût marginal",
+        "definition": "Dérivée du coût total $C'(q)$ ; inversement, le coût total est la primitive du coût marginal."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment vérifier à 100 % que $F$ est une primitive de $f$ sur $I$ ?",
+        "back": "En dérivant $F$ et en vérifiant que $F'(x) = f(x)$ pour tout $x \\in I$."
+      },
+      {
+        "tag": "Piège BAC",
+        "front": "Deux primitives d’une fonction sur $\\mathbb{R}^*$ diffèrent-elles d’une seule constante ?",
+        "back": "NON ! $\\mathbb{R}^* = ]-\\infty;0[ \\cup ]0;+\\infty[$ n’est pas un intervalle : la constante peut différer sur chaque demi-droite."
+      },
+      {
+        "tag": "Formule clé",
+        "front": "Quelle est une primitive de $\\frac{u'}{\\sqrt{u}}$ ($u > 0$) ?",
+        "back": "$2\\sqrt{u}$ (vérification : $(2\\sqrt{u})' = 2 \\cdot \\frac{u'}{2\\sqrt{u}} = \\frac{u'}{\\sqrt{u}}$)."
+      },
+      {
+        "tag": "Formule clé",
+        "front": "Quelle est une primitive de $\\frac{u'}{u^n}$ pour $n \\ge 2$ ?",
+        "back": "$-\\frac{1}{(n-1)u^{n-1}}$."
+      },
+      {
+        "tag": "Trigonométrie",
+        "front": "Comment trouver une primitive de $\\sin^2(x)$ ?",
+        "back": "On linéarise : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$, donc $F(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que peut-on faire apparaître devant une expression pour reconnaître $u'u^n$ ?",
+        "back": "Uniquement une constante multiplicative non nulle $k$ (en compensant par $\\frac{1}{k}$), jamais la variable $x$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Analyse",
-    "resume_court": "Etude approfondie des primitives, des formules de reconnaissance de formes composées (u'u^n, u'/u, u'e^u) et de la détermination de l'unique primitive satisfaisant une condition initiale."
+    }
   },
   {
     "id": "tle-maths-04-logarithme-neperien",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 4,
     "titre_chapitre": "La fonction logarithme népérien (ln)",
-    "duree_heures": 8,
+    "resume_court": "Définition de $\\ln$ comme primitive de $\\frac{1}{x}$ sur $]0;+\\infty[$ s’annulant en $1$, propriétés algébriques, équations et inéquations logarithmiques, limites de croissances comparées, dérivation de $\\ln(u)$ et $\\ln|u|$, primitives de $\\frac{u'}{u}$ et logarithme décimal $\\log$.",
+    "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Maîtriser les propriétés algébriques de la fonction logarithme népérien sur l'intervalle ]0 ; +\\infty[",
-      "Connaître les limites usuelles et les croissances comparées associées à la fonction ln",
-      "Dériver et étudier des fonctions comportant le logarithme népérien",
-      "Résoudre rigoureusement des équations et inéquations en tenant compte du domaine de validité"
+      "Définir la fonction logarithme népérien $\\ln$ sur $]0 ; +\\infty[$ et utiliser ses propriétés algébriques (produit, quotient, puissance, racine).",
+      "Résoudre des équations et inéquations comportant $\\ln$ en respectant rigoureusement les conditions d’existence.",
+      "Connaître et appliquer les limites de référence et les croissances comparées ($\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = 1$).",
+      "Dériver $\\ln(u(x))$ et $\\ln|u(x)|$, reconnaître les primitives de $\\frac{u'}{u}$ et étudier une fonction contenant $\\ln$ (type BAC)."
     ],
     "prerequis": [
-      "Propriétés des fonctions dérivées et des primitives",
-      "Continuité et limites de fonctions",
-      "Fonction exponentielle népérienne"
+      "Notion de primitive et unicité avec condition initiale $F(1) = 0$ (Chapitre 3).",
+      "Limites, asymptotes, TVI et théorème de la bijection (Chapitre 1).",
+      "Dérivation d’une fonction composée $(g \\circ u)'$ (Chapitre 2)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Sur quel ensemble la fonction $x \\mapsto \\frac{1}{x}$ admet-elle une primitive s’annulant en $1$ ?",
+        "options": [
+          "$\\mathbb{R}$",
+          "$[0 ; +\\infty[$",
+          "$]0 ; +\\infty[$",
+          "$]-\\infty ; 0[$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$x \\mapsto \\frac{1}{x}$ est continue sur l’intervalle $]0 ; +\\infty[$ qui contient $1$ : elle y admet une unique primitive s’annulant en $1$."
+      },
+      {
+        "question": "Pour quels réels $x$ l’expression $\\ln(2x - 6)$ existe-t-elle ?",
+        "options": [
+          "$x \\ge 3$",
+          "$x > 3$",
+          "$x \\neq 3$",
+          "$x > 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’argument d’un logarithme doit être STRICTEMENT positif : $2x - 6 > 0 \\iff x > 3$."
+      },
+      {
+        "question": "Que vaut $\\ln(1)$ ?",
+        "options": [
+          "$1$",
+          "$e$",
+          "$0$",
+          "$-1$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par définition même de $\\ln$, $\\ln(1) = 0$ (et $\\ln(e) = 1$)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définition et propriétés algébriques",
-        "explication_complete": [
-          "La fonction exponentielle est continue et strictement croissante sur \\mathbb{R}, et réalise une bijection de \\mathbb{R} sur l'intervalle ]0 ; +\\infty[. Sa fonction réciproque est appelée fonction logarithme népérien, notée \\ln.",
-          "Par conséquent, pour tout réel $x > 0$ et pour tout réel $y$, l'égalité $y = \\ln(x)$ équivaut à $x = e^y$. De plus, on a la relation fondamentale $\\ln(e) = 1$ et $\\ln(1) = 0$.",
-          "Les propriétés algébriques découlent directement des propriétés de la fonction exponentielle. Elles permettent de transformer des produits en sommes, des quotients en différences et des puissances en produits."
+        "titre": "1. Définition et propriétés algébriques de la fonction $\\ln$",
+        "introduction": [
+          "La fonction $x \\mapsto \\frac{1}{x}$ n’avait pas encore de primitive dans le tableau des puissances (car $\\alpha = -1$ est exclu de $\\frac{x^{\\alpha+1}}{\\alpha+1}$). C’est précisément pour combler ce vide que l’on définit la fonction logarithme népérien $\\ln$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Propriétés algébriques fondamentales",
-            "contenu": "Pour tous réels strictement positifs $a$ et $b$, et pour tout entier relatif $n$ :\n1. $\\ln(a \\times b) = \\ln(a) + \\ln(b)$\n2. $\\ln\\left(\\frac{1}{b}\\right) = -\\ln(b)$\n3. $\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)$\n4. $\\ln(a^n) = n\\ln(a)$\n5. $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln(a)$"
+            "numero": "1.1",
+            "titre": "Définition et relation fonctionnelle fondamentale",
+            "contenu": [
+              "On appelle fonction logarithme népérien, notée $\\ln$, l’unique primitive de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s’annule en $1$. Ainsi, $\\ln$ est définie, continue et dérivable sur $]0 ; +\\infty[$, avec $\\ln(1) = 0$ et $\\ln'(x) = \\frac{1}{x} > 0$.",
+              "Propriété fondamentale : $\\ln$ transforme les produits en sommes ! Pour tous réels strictement positifs $a > 0$ et $b > 0$, $\\ln(a \\times b) = \\ln a + \\ln b$."
+            ],
+            "formules": [
+              "D_{\\ln} = ]0 ; +\\infty[, \\qquad \\ln(1) = 0, \\qquad \\forall x > 0,\\; (\\ln x)' = \\frac{1}{x}",
+              "\\ln(ab) = \\ln a + \\ln b, \\qquad \\ln\\left(\\frac{a}{b}\\right) = \\ln a - \\ln b, \\qquad \\ln\\left(\\frac{1}{b}\\right) = -\\ln b",
+              "\\ln(a^n) = n\\ln a \\quad (n \\in \\mathbb{Z}), \\qquad \\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la relation fondamentale $\\ln(ab) = \\ln a + \\ln b$",
+              "etapes": [
+                "Fixons $a > 0$ et considérons la fonction $g(x) = \\ln(ax) - \\ln(x)$ définie et dérivable sur $]0 ; +\\infty[$.",
+                "En dérivant $g$ (composée) : $g'(x) = \\frac{a}{ax} - \\frac{1}{x} = \\frac{1}{x} - \\frac{1}{x} = 0$ pour tout $x > 0$.",
+                "Comme $]0 ; +\\infty[$ est un intervalle, $g$ est constante : pour tout $x > 0$, $g(x) = g(1) = \\ln(a) - \\ln(1) = \\ln(a)$.",
+                "Pour $x = b > 0$, on obtient $\\ln(ab) - \\ln(b) = \\ln(a)$, soit $\\ln(ab) = \\ln a + \\ln b$."
+              ],
+              "conclusion": "Pour tous $a > 0$ et $b > 0$, $\\ln(ab) = \\ln a + \\ln b$."
+            },
+            "attention": "Piège classique : $\\ln(a + b)$ NE SE SIMPLIFIE PAS ! En particulier, $\\ln(a + b) \\neq \\ln a + \\ln b$. De même, $\\ln(x^2) = 2\\ln|x|$ sur $\\mathbb{R}^*$ (et non $2\\ln x$ si $x < 0$)."
           },
           {
-            "type": "METHODE",
-            "titre": "Simplification d'expressions logarithmiques",
-            "contenu": "Pour simplifier ou calculer la valeur d'une expression contenant des logarithmes, on commence toujours par déterminer son domaine de définition. Ensuite, on décompose les nombres à l'intérieur du logarithme en facteurs premiers pour appliquer les règles sur les produits, quotients et puissances."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Simplification de A",
-            "contenu": "Soit $A = \\ln(8) + \\ln(2) - 3\\ln(2)$. Calculons $A$.\nOn sait que $8 = 2^3$. Donc $\\ln(8) = \\ln(2^3) = 3\\ln(2)$.\nAlors $A = 3\\ln(2) + \\ln(2) - 3\\ln(2) = \\ln(2)$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Erreurs fréquentes",
-            "contenu": "Il ne faut jamais confondre $\\ln(a + b)$ avec $\\ln(a) + \\ln(b)$. Aucune formule algébrique simple n'existe pour le logarithme d'une somme. De même, veillez à toujours vérifier que les arguments des logarithmes sont strictement positifs avant toute manipulation."
+            "numero": "1.2",
+            "titre": "Nombre $e$, signe de $\\ln x$ et résolution d’équations/inéquations",
+            "contenu": [
+              "Comme $\\ln$ est continue et strictement croissante de $-\\infty$ à $+\\infty$ sur $]0 ; +\\infty[$, elle réalise une bijection de $]0 ; +\\infty[$ sur $\\mathbb{R}$. Il existe donc un unique réel noté $e$ (nombre d’Euler, $e \\approx 2,718$) tel que $\\ln(e) = 1$.",
+              "De la stricte croissance de $\\ln$, on déduit immédiatement le signe de $\\ln x$ ainsi que les règles de résolution des équations et inéquations logarithmiques."
+            ],
+            "formules": [
+              "\\ln x < 0 \\iff 0 < x < 1 \\qquad | \\qquad \\ln x = 0 \\iff x = 1 \\qquad | \\qquad \\ln x > 0 \\iff x > 1",
+              "\\text{Pour } a > 0, b > 0 : \\quad \\ln a = \\ln b \\iff a = b \\quad \\text{et} \\quad \\ln a < \\ln b \\iff a < b"
+            ],
+            "methode": {
+              "titre": "Résoudre une équation ou inéquation avec $\\ln$ sans perdre de points",
+              "etapes": [
+                "1. Déterminer d’abord le domaine de validité $D_V$ : TOUS les arguments à l’intérieur des $\\ln$ doivent être strictement positifs.",
+                "2. Regrouper les logarithmes à l’aide de $\\ln A + \\ln B = \\ln(AB)$ et $k = \\ln(e^k)$ pour obtenir $\\ln(U) = \\ln(V)$ ou $\\ln(U) \\le \\ln(V)$.",
+                "3. Supprimer les $\\ln$ par stricte croissance et résoudre l’équation/inéquation algébrique obtenue.",
+                "4. Ne conserver QUE les solutions appartenant au domaine de validité $D_V$ !"
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Résoudre $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$",
+                "enonce": "Résoudre dans $\\mathbb{R}$ l’équation $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$.",
+                "etapes": [
+                  "Domaine de validité : $x - 1 > 0$ et $x + 2 > 0 \\iff x > 1$, donc $D_V = ]1 ; +\\infty[$.",
+                  "Sur $D_V$ : $\\ln[(x - 1)(x + 2)] = \\ln 4 \\iff (x - 1)(x + 2) = 4 \\iff x^2 + x - 6 = 0$.",
+                  "Factorisation : $(x + 3)(x - 2) = 0 \\iff x = -3$ ou $x = 2$.",
+                  "Tri avec $D_V$ : $-3 \\notin ]1 ; +\\infty[$ (rejeté), $2 \\in ]1 ; +\\infty[$ (retenu)."
+                ],
+                "conclusion": "$S = \\{2\\}$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\ln(ab) = \\ln(a) + \\ln(b)",
-          "\\ln\\left(\\frac{a}{b}\\right) = \\ln(a) - \\ln(b)",
-          "\\ln(a^n) = n\\ln(a)"
         ]
       },
       {
-        "titre": "2. Étude analytique : dérivée et variations",
-        "explication_complete": [
-          "Puisque la fonction logarithme népérien est la réciproque de la fonction exponentielle, elle hérite de ses propriétés de dérivabilité. La fonction $\\ln$ est dérivable, et par conséquent continue, sur l'intervalle ouvert ]0 ; +\\infty[.",
-          "Le calcul de la dérivée montre que pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$. Comme $x > 0$, cette dérivée est strictement positive sur tout l'intervalle ]0 ; +\\infty[.",
-          "Cette stricte positivité de la dérivée démontre que la fonction logarithme népérien est strictement croissante sur ]0 ; +\\infty[."
+        "titre": "2. Limites fondamentales, croissances comparées et courbe de $\\ln$",
+        "introduction": [
+          "La fonction $\\ln$ croît infiniment lentement en $+\\infty$ : n’importe quelle puissance positive $x^n$ ($n > 0$) l’emporte sur $\\ln x$ en $+\\infty$ comme en $0^+$. Ces théorèmes de croissances comparées reviennent dans presque tous les sujets du BAC."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Dérivée de la fonction ln et fonctions composées",
-            "contenu": "1. Pour tout $x \\in ]0 ; +\\infty[$, $\\ln'(x) = \\frac{1}{x}$.\n2. Si une fonction $u$ est dérivable et strictement positive sur un intervalle $I$, alors la fonction $\\ln(u)$ est dérivable sur $I$ et sa dérivée est $(\\ln(u))' = \\frac{u'}{u}$.\n3. Plus généralement, si $u$ ne s'annule pas sur $I$, la fonction $\\ln(|u|)$ a pour dérivée $\\frac{u'}{u}$."
+            "numero": "2.1",
+            "titre": "Tableau des limites usuelles et croissances comparées",
+            "contenu": [
+              "En $0^+$, $\\ln x$ tend vers $-\\infty$ : l’axe des ordonnées ($x = 0$) est asymptote verticale à la courbe $(\\mathcal{C}_{\\ln})$. En $+\\infty$, $\\ln x$ tend vers $+\\infty$ mais $\\frac{\\ln x}{x} \\to 0$ : la courbe présente une branche parabolique de direction l’axe des abscisses $(Ox)$."
+            ],
+            "tableau": {
+              "headers": [
+                "Limite à connaître par cœur",
+                "Valeur",
+                "Interprétation / Usage"
+              ],
+              "rows": [
+                [
+                  "$\\lim_{x \\to 0^+} \\ln x$",
+                  "$-\\infty$",
+                  "Asymptote verticale $x = 0$"
+                ],
+                [
+                  "$\\lim_{x \\to +\\infty} \\ln x$",
+                  "$+\\infty$",
+                  "Croissance non bornée"
+                ],
+                [
+                  "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^n}$ ($n > 0$)",
+                  "$0$",
+                  "Croissance comparée : $x^n$ domine $\\ln x$"
+                ],
+                [
+                  "$\\lim_{x \\to 0^+} x^n \\ln x$ ($n > 0$)",
+                  "$0^-$",
+                  "Croissance comparée en $0^+$"
+                ],
+                [
+                  "$\\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x}$",
+                  "$1$",
+                  "Nombre dérivé de $\\ln(1+x)$ en $0$"
+                ],
+                [
+                  "$\\lim_{x \\to 1} \\frac{\\ln x}{x - 1}$",
+                  "$1$",
+                  "Nombre dérivé de $\\ln x$ en $1$"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Déduction de $\\lim_{x \\to 0^+} x\\ln x = 0$ à partir de $\\lim_{X \\to +\\infty} \\frac{\\ln X}{X} = 0$",
+              "etapes": [
+                "Pour $x > 0$, posons $X = \\frac{1}{x}$. Lorsque $x \\to 0^+$, on a $X \\to +\\infty$.",
+                "Alors $x\\ln x = \\frac{1}{X} \\ln\\left(\\frac{1}{X}\\right) = -\\frac{\\ln X}{X}$.",
+                "Comme $\\lim_{X \\to +\\infty} \\frac{\\ln X}{X} = 0$, on obtient $\\lim_{x \\to 0^+} x\\ln x = 0$."
+              ],
+              "conclusion": "$\\lim_{x \\to 0^+} x\\ln x = 0$."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Recherche d'une primitive de type u'/u",
-            "contenu": "Pour trouver une primitive d'une fonction rationnelle de la forme $\\frac{u'(x)}{u(x)}$ sur un intervalle où $u$ est strictement positive, on reconnaît immédiatement la forme $\\ln(u(x)) + K$."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Dérivation d'une fonction composée",
-            "contenu": "Soit $f$ définie sur $]1 ; +\\infty[$ par $f(x) = \\ln(x^2 - 1)$.\nPosons $u(x) = x^2 - 1$. Sur $]1 ; +\\infty[$, $u(x) > 0$. $u$ est dérivable et $u'(x) = 2x$.\nPar conséquent, $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{2x}{x^2 - 1}$."
+            "numero": "2.2",
+            "titre": "Levée de formes indéterminées avec $\\ln$",
+            "contenu": [
+              "Pour lever une forme indéterminée comportant $\\ln x$ en $+\\infty$ (comme $x - 3\\ln x$ ou $\\frac{x + \\ln x}{2x - 1}$), le réflexe est de factoriser par le terme dominant $x$ afin de faire apparaître $\\frac{\\ln x}{x} \\to 0$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : $\\lim_{x \\to +\\infty} (x - 2\\ln x)$ et $\\lim_{x \\to 0^+} (x^2 - x\\ln x)$",
+                "enonce": "Calculer $\\lim_{x \\to +\\infty} (x - 2\\ln x)$ et $\\lim_{x \\to 0^+} (x^2 - x\\ln x)$.",
+                "etapes": [
+                  "1) Pour $x > 0$, $x - 2\\ln x = x\\left(1 - 2\\frac{\\ln x}{x}\\right)$. Comme $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, la parenthèse tend vers $1$ et $x \\to +\\infty$, donc la limite est $+\\infty$.",
+                  "2) En $0^+$, $x^2 \\to 0$ et $x\\ln x \\to 0$, donc $\\lim_{x \\to 0^+} (x^2 - x\\ln x) = 0$."
+                ],
+                "conclusion": "$+\\infty$ en $+\\infty$ et $0$ en $0^+$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "(\\ln(x))' = \\frac{1}{x}",
-          "(\\ln(u))' = \\frac{u'}{u}"
         ]
       },
       {
-        "titre": "3. Limites usuelles et croissances comparées",
-        "explication_complete": [
-          "L'étude aux bornes de l'ensemble de définition ]0 ; +\\infty[ met en évidence deux limites fondamentales : en $0^+$, la fonction tend vers $-\\infty$, et en $+\\infty$, elle tend vers $+\\infty$ de manière très lente.",
-          "Les croissances comparées permettent de lever certaines indéterminations impliquant des puissances de $x$, la fonction exponentielle et la fonction logarithme népérien.",
-          "Ces outils sont indispensables pour l'étude complète des branches infinies et des asymptotes des courbes représentatives."
+        "titre": "3. Dérivée de $\\ln(u)$, $\\ln|u|$ et primitives de $\\frac{u'}{u}$",
+        "introduction": [
+          "La dérivée de $\\ln(u)$ et sa lecture inverse (primitive de $\\frac{u'}{u}$) sont au cœur des calculs d’analyse et d’intégration en Terminale S."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Limites de référence",
-            "contenu": "1. $\\lim_{x \\to 0^+} \\ln(x) = -\\infty$\n2. $\\lim_{x \\to +\\infty} \\ln(x) = +\\infty$\n3. Croissances comparées :\n- Pour tout entier $n \\ge 1$, $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0$\n- $\\lim_{x \\to 0^+} x^n \\ln(x) = 0$"
+            "numero": "3.1",
+            "titre": "Dérivation de $\\ln(u)$ et de $\\ln|u|$",
+            "contenu": [
+              "Si $u$ est dérivable et strictement positive sur un intervalle $I$, alors $\\ln(u)$ est dérivable sur $I$ et $(\\ln u)' = \\frac{u'}{u}$.",
+              "Plus généralement, si $u$ est dérivable et ne s’annule pas sur $I$ (même si $u$ est négative !), alors $\\ln|u|$ est dérivable sur $I$ et sa dérivée vaut toujours $(\\ln|u|)' = \\frac{u'}{u}$."
+            ],
+            "formules": [
+              "(\\ln u)' = \\frac{u'}{u} \\quad (u > 0), \\qquad (\\ln|u|)' = \\frac{u'}{u} \\quad (u \\neq 0)"
+            ],
+            "attention": "Si $u(x) < 0$ sur $I$, la dérivée de $\\ln(-u(x))$ vaut $\\frac{-u'(x)}{-u(x)} = \\frac{u'(x)}{u(x)}$ : les signes « $-$ » se simplifient !"
           },
           {
-            "type": "METHODE",
-            "titre": "Levée d'indétermination par croissance comparée",
-            "contenu": "Face à une forme indéterminée du type $\\frac{\\ln(x)}{x}$ en $+\\infty$, on utilise directement le résultat de cours ou on procède par changement de variable si l'expression comporte des puissances particulières."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul d'une limite avec ln",
-            "contenu": "Calculons $\\lim_{x \\to +\\infty} (x - \\ln(x))$.\nOn factorise par $x$ : $x - \\ln(x) = x\\left(1 - \\frac{\\ln(x)}{x}\\right)$.\nOr $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0$ (croissance comparée). Donc par produit, $\\lim_{x \\to +\\infty} (x - \\ln(x)) = +\\infty$."
+            "numero": "3.2",
+            "titre": "Primitives de la forme $\\frac{u'}{u}$",
+            "contenu": [
+              "Par lecture inverse, toute fonction de la forme $\\frac{u'}{u}$ (où $u$ ne s’annule pas sur un intervalle $I$) admet pour primitive $F(x) = \\ln|u(x)|$ sur $I$.",
+              "On utilise en particulier cette formule pour trouver une primitive de $\\tan x = \\frac{\\sin x}{\\cos x} = -\\frac{(\\cos x)'}{\\cos x}$, qui donne $-\\ln|\\cos x|$ !"
+            ],
+            "formules": [
+              "\\text{Primitive de } \\frac{u'}{u} \\text{ sur } I : \\quad F(x) = \\ln|u(x)| + C",
+              "\\text{Primitive de } \\tan x : \\quad F(x) = -\\ln|\\cos x| + C"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Primitive de $f(x) = \\frac{x}{x^2 + 4}$ et $g(x) = \\frac{1}{2x - 3}$",
+                "enonce": "Déterminer une primitive de $f$ sur $\\mathbb{R}$ et de $g$ sur $]-\\infty ; \\frac{3}{2}[$.",
+                "etapes": [
+                  "1) $u(x) = x^2 + 4 > 0$, $u'(x) = 2x$. $f(x) = \\frac{1}{2} \\cdot \\frac{2x}{x^2 + 4} \\implies F(x) = \\frac{1}{2}\\ln(x^2 + 4)$.",
+                  "2) Sur $]-\\infty ; \\frac{3}{2}[$, $2x - 3 < 0$. $g(x) = \\frac{1}{2} \\cdot \\frac{2}{2x - 3} \\implies G(x) = \\frac{1}{2}\\ln|2x - 3| = \\frac{1}{2}\\ln(3 - 2x)$."
+                ],
+                "conclusion": "$F(x) = \\frac{1}{2}\\ln(x^2 + 4)$ et $G(x) = \\frac{1}{2}\\ln(3 - 2x)$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\lim_{x \\to 0^+} \\ln(x) = -\\infty",
-          "\\lim_{x \\to +\\infty} \\ln(x) = +\\infty",
-          "\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0"
         ]
       },
       {
-        "titre": "4. Équations, inéquations et systèmes",
-        "explication_complete": [
-          "La résolution d'équations ou d'inéquations comportant des logarithmes népériens requiert une rigueur absolue quant au domaine de validité. Toute solution trouvée doit appartenir strictement à l'ensemble de définition initial.",
-          "L'injectivité de la fonction logarithme népérien permet de transformer une équation de la forme $\\ln(A) = \\ln(B)$ en l'équation algébrique $A = B$, à condition que $A > 0$ et $B > 0$.",
-          "Pour les inéquations, la stricte croissance de la fonction permet de conserver le sens des inégalités lors de l'application de l'exponentielle ou de la comparaison des logarithmes."
+        "titre": "4. Logarithme décimal $\\log$ et applications scientifiques",
+        "introduction": [
+          "En Chimie (calcul du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$), en Acoustique (décibels) et en Sismologie (échelle de Richter), on utilise le logarithme décimal $\\log$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Équivalences fondamentales",
-            "contenu": "Pour tous réels $A > 0$ et $B > 0$ :\n1. $\\ln(A) = \\ln(B) \\iff A = B$\n2. $\\ln(A) \\le \\ln(B) \\iff A \\le B$\n3. $\\ln(A) = b \\iff A = e^b$"
+            "numero": "4.1",
+            "titre": "Définition et propriétés du logarithme décimal $\\log$",
+            "contenu": [
+              "Pour tout $x > 0$, le logarithme décimal de $x$ est défini par $\\log(x) = \\frac{\\ln(x)}{\\ln(10)}$. Il vérifie les mêmes règles algébriques que $\\ln$, avec la propriété remarquable $\\log(10^n) = n$ pour tout $n \\in \\mathbb{Z}$."
+            ],
+            "formules": [
+              "\\log(x) = \\frac{\\ln x}{\\ln 10}, \\qquad \\log(1) = 0, \\qquad \\log(10) = 1, \\qquad \\log(10^n) = n"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Étapes de résolution d'une équation avec ln",
-            "contenu": "1. Déterminer l'ensemble de définition (domaine de validité) où tous les arguments des logarithmes sont strictement positifs.\n2. Regrouper les termes logarithmiques en utilisant les propriétés algébriques pour se ramener à $\\ln(A) = \\ln(B)$ ou $\\ln(A) = c$.\n3. Appliquer l'équivalence et résoudre l'équation algébrique.\n4. Conclure en intersectionnant les solutions obtenues avec le domaine de validité."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution d'une équation",
-            "contenu": "Résoudre dans $\\mathbb{R}$ l'équation : $\\ln(x - 1) + \\ln(x + 2) = \\ln(4)$.\n1. Domaine de validité : $x - 1 > 0$ et $x + 2 > 0 \\iff x > 1$. Donc $D = ]1 ; +\\infty[$.\n2. L'équation devient : $\\ln((x - 1)(x + 2)) = \\ln(4)$.\n3. Par injectivité : $(x - 1)(x + 2) = 4 \\iff x^2 + x - 2 = 4 \\iff x^2 + x - 6 = 0$.\n4. Le discriminant est $\\Delta = 1 - 4(1)(-6) = 25$. Les racines sont $x_1 = \\frac{-1-5}{2} = -3$ et $x_2 = \\frac{-1+5}{2} = 2$.\n5. Seul $x = 2$ appartient à $D$. L'ensemble solution est $S = \\{2\\}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Oubli du domaine de validité",
-            "contenu": "Ne jamais omettre de préciser l'ensemble de définition au tout début de la résolution. Accepter une valeur négative ou nulle pour un argument de logarithme invalide l'exercice."
+            "numero": "4.2",
+            "titre": "Inégalité de concavité $\\ln x \\le x - 1$",
+            "contenu": [
+              "Comme $\\ln''(x) = -\\frac{1}{x^2} < 0$ sur $]0 ; +\\infty[$, la fonction $\\ln$ est strictement concave : sa courbe est située entièrement EN DESSOUS de sa tangente au point d’abscisse $1$ (d’équation $y = x - 1$). On en déduit l’inégalité classique : pour tout $x > 0$, $\\ln x \\le x - 1$ (avec égalité uniquement pour $x = 1$)."
+            ],
+            "formules": [
+              "\\forall x > 0, \\qquad \\ln x \\le x - 1"
+            ]
           }
-        ],
-        "formules": [
-          "\\ln(A) = \\ln(B) \\implies A = B \\text{ (sur } ]0;+\\infty[ \\text{)}",
-          "\\ln(x) = b \\iff x = e^b"
         ]
       }
     ],
@@ -49505,561 +50268,1099 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calculs de base et simplifications",
-        "enonce": "Simplifier les expressions suivantes en précisant le domaine de validité :\na) $A = \\ln(e^3) + \\ln\\left(\\frac{1}{e^2}\\right)$\nb) $B = \\ln(75) - 2\\ln(5) + \\ln\\left(\\frac{1}{3}\\right)$",
+        "titre": "Simplification d’expressions logarithmiques",
+        "enonce": "Exprimer en fonction de $\\ln 2$ et $\\ln 3$ les nombres suivants :\n$A = \\ln 24 - \\ln 9 + \\ln\\left(\\frac{1}{8}\\right)$ et $B = \\ln(\\sqrt{12}) + 2\\ln\\left(\\frac{3}{2}\\right)$.",
         "corrige_etapes": [
-          "Pour l'expression A : $\\ln(e^3) = 3$ et $\\ln(e^{-2}) = -2$. Ainsi $A = 3 - 2 = 1$.",
-          "Pour l'expression B : le domaine de validité est $\\mathbb{R}_+$ car les arguments sont des constantes strictement positives.",
-          "On décompose $75$ en facteurs premiers : $75 = 3 \\times 5^2$.",
-          "On applique les propriétés : $B = \\ln(3) + 2\\ln(5) - 2\\ln(5) - \\ln(3) = 0$."
+          "1) $A = \\ln(2^3 \\times 3) - \\ln(3^2) - \\ln(2^3) = (3\\ln 2 + \\ln 3) - 2\\ln 3 - 3\\ln 2 = -\\ln 3$.",
+          "2) $B = \\frac{1}{2}\\ln(4 \\times 3) + 2(\\ln 3 - \\ln 2) = \\frac{1}{2}(2\\ln 2 + \\ln 3) + 2\\ln 3 - 2\\ln 2 = \\ln 2 + \\frac{1}{2}\\ln 3 + 2\\ln 3 - 2\\ln 2 = \\frac{5}{2}\\ln 3 - \\ln 2$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Étude d'une fonction log à Dakar",
-        "enonce": "Une entreprise de transport à Dakar modélise son chiffre d'affaires (en millions de FCFA) par la fonction $f$ définie sur $]0 ; 10]$ par $f(t) = t^2 \\ln(t)$. Déterminer la fonction dérivée $f'$ et étudier son signe sur l'intervalle d'étude.",
+        "titre": "Équations et inéquations avec $\\ln$",
+        "enonce": "Résoudre dans $\\mathbb{R}$ :\n1) $\\ln(2x - 1) = \\ln(x + 3)$\n2) $(\\ln x)^2 - 3\\ln x + 2 = 0$\n3) $\\ln(3x - 2) \\le 0$",
         "corrige_etapes": [
-          "La fonction $f$ est un produit de deux fonctions dérivables sur $]0 ; 10]$ : $u(t) = t^2$ et $v(t) = \\ln(t)$.",
-          "On a $u'(t) = 2t$ et $v'(t) = \\frac{1}{t}$.",
-          "D'après la formule de dérivée d'un produit $(uv)' = u'v + uv'$ : $f'(t) = 2t\\ln(t) + t^2 \\times \\frac{1}{t} = 2t\\ln(t) + t = t(2\\ln(t) + 1)$.",
-          "Pour tout $t \\in ]0 ; 10]$, $t > 0$. Le signe de $f'(t)$ est donc celui de $2\\ln(t) + 1$.",
-          "$2\\ln(t) + 1 > 0 \\iff \\ln(t) > -\\frac{1}{2} \\iff t > e^{-1/2} = \\frac{1}{\\sqrt{e}}$."
+          "1) Domaine : $2x - 1 > 0$ et $x + 3 > 0 \\iff x > \\frac{1}{2}$. Puis $2x - 1 = x + 3 \\iff x = 4 > \\frac{1}{2}$, donc $S = \\{4\\}$.",
+          "2) Domaine : $x > 0$. Posons $X = \\ln x$ : $X^2 - 3X + 2 = 0 \\iff (X - 1)(X - 2) = 0 \\iff \\ln x = 1$ ou $\\ln x = 2$, soit $S = \\{e ; e^2\\}$.",
+          "3) Domaine : $x > \\frac{2}{3}$. $\\ln(3x - 2) \\le \\ln 1 \\iff 3x - 2 \\le 1 \\iff x \\le 1$. Donc $S = \\left]\\frac{2}{3} ; 1\\right]$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Résolution d'une équation logarithmique",
-        "enonce": "Résoudre dans $\\mathbb{R}$ l'équation suivante : $\\ln(x) + \\ln(x - 3) = \\ln(4x - 12)$.",
+        "type": "Application",
+        "titre": "Calcul de limites avec croissances comparées",
+        "enonce": "Calculer :\n1) $\\lim_{x \\to +\\infty} \\frac{2x - 3\\ln x}{x + 1}$\n2) $\\lim_{x \\to 0^+} (x\\ln x - 2x + 3)$\n3) $\\lim_{x \\to +\\infty} \\ln\\left(\\frac{3x + 1}{x + 2}\\right)$",
         "corrige_etapes": [
-          "1. Détermination du domaine de validité : on doit avoir $x > 0$, $x - 3 > 0$ et $4x - 12 > 0$. Cela donne $x > 3$. Le domaine est $D = ]3 ; +\\infty[$.",
-          "2. Transformation du membre de gauche : $\\ln(x(x - 3)) = \\ln(4x - 12)$.",
-          "3. Par injectivité de la fonction ln : $x(x - 3) = 4x - 12$.",
-          "4. Développement et mise sous forme canonique : $x^2 - 3x = 4x - 12 \\iff x^2 - 7x + 12 = 0$.",
-          "5. Calcul du discriminant : $\\Delta = (-7)^2 - 4(1)(12) = 49 - 48 = 1$.",
-          "6. Racines : $x_1 = \\frac{7 - 1}{2} = 3$ et $x_2 = \\frac{7 + 1}{2} = 4$.",
-          "7. Comparaison avec le domaine $D = ]3 ; +\\infty[$ : $3$ est exclu car l'intervalle est ouvert en $3$. Seul $x = 4$ convient. $S = \\{4\\}$."
+          "1) On factorise par $x$ : $\\frac{2 - 3\\frac{\\ln x}{x}}{1 + \\frac{1}{x}} \\xrightarrow[x \\to +\\infty]{} \\frac{2 - 0}{1 + 0} = 2$.",
+          "2) $\\lim_{0^+} x\\ln x = 0$, donc $\\lim_{x \\to 0^+} (x\\ln x - 2x + 3) = 3$.",
+          "3) $\\lim_{x \\to +\\infty} \\frac{3x + 1}{x + 2} = 3$ et $\\ln$ est continue en $3$, donc la limite vaut $\\ln 3$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème type Baccalauréat - Étude complète",
-        "enonce": "Soit la fonction $g$ définie sur $]0 ; +\\infty[$ par $g(x) = 1 - x + x\\ln(x)$.\n1. Calculer les limites de $g$ en $0^+$ et en $+\\infty$.\n2. Calculer $g'(x)$ et en déduire le sens de variation de $g$.\n3. Dresser le tableau de variations complet de $g$.",
+        "type": "Approfondissement",
+        "titre": "Primitives de la forme $\\frac{u'}{u}$",
+        "enonce": "Déterminer une primitive de :\n1) $f(x) = \\frac{3x^2}{x^3 + 2}$ sur $\\mathbb{R}$\n2) $g(x) = \\frac{1}{x\\ln x}$ sur $]1 ; +\\infty[$",
         "corrige_etapes": [
-          "1. Limite en $0^+$ : $\\lim_{x \\to 0^+} x\\ln(x) = 0$ (croissance comparée). Comme $\\lim_{x \\to 0^+} (1 - x) = 1$, on a $\\lim_{x \\to 0^+} g(x) = 1$.",
-          "Limite en $+\\infty$ : $g(x) = 1 + x(\\ln(x) - 1)$. Comme $\\lim_{x \\to +\\infty} x = +\\infty$ et $\\lim_{x \\to +\\infty} (\\ln(x) - 1) +\\infty$, par produit $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
-          "2. Dérivée : $g'(x) = 0 - 1 + (1\\ln(x) + x \\times \\frac{1}{x}) = -1 + \\ln(x) + 1 = \\ln(x)$.",
-          "3. Signe de $g'(x)$ : $\\ln(x) > 0 \\iff x > 1$. La fonction $g$ est donc décroissante sur $]0 ; 1]$ et croissante sur $[1 ; +\\infty[$.",
-          "4. Valeur minimale : $g(1) = 1 - 1 + 1\\ln(1) = 0$."
+          "1) $u(x) = x^3 + 2$, $u'(x) = 3x^2$. Sur un intervalle où $x^3 + 2 \\neq 0$, $F(x) = \\ln|x^3 + 2|$ (sur $]-\\sqrt[3]{2} ; +\\infty[$, $F(x) = \\ln(x^3 + 2)$).",
+          "2) Sur $]1 ; +\\infty[$, posons $u(x) = \\ln x > 0$, alors $u'(x) = \\frac{1}{x}$. Donc $g(x) = \\frac{u'(x)}{u(x)} \\implies G(x) = \\ln(\\ln x)$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Étude complète de $f(x) = x - 1 - 2\\ln x$ (type BAC S2)",
+        "enonce": "Soit $f(x) = x - 1 - 2\\ln x$ sur $]0 ; +\\infty[$.\n1) Calculer les limites de $f$ en $0^+$ et en $+\\infty$.\n2) Calculer $f'(x)$ et dresser le tableau de variations de $f$.\n3) Montrer que l’équation $f(x) = 0$ admet exactement deux solutions : $x_1 = 1$ et une seconde solution $\\alpha \\in ]3 ; 4[$.",
+        "corrige_etapes": [
+          "1) En $0^+$, $-2\\ln x \\to +\\infty$, donc $\\lim_{0^+} f = +\\infty$ (asymptote verticale $x = 0$). En $+\\infty$, $f(x) = x\\left(1 - \\frac{1}{x} - 2\\frac{\\ln x}{x}\\right) \\to +\\infty$.",
+          "2) $f'(x) = 1 - \\frac{2}{x} = \\frac{x - 2}{x}$. $f$ décroît sur $]0 ; 2]$ et croît sur $[2 ; +\\infty[$. Minimum absolu $f(2) = 1 - 2\\ln 2 \\approx -0,39 < 0$.",
+          "3) Sur $]0 ; 2]$, $f$ décroît strictement de $+\\infty$ à $f(2) < 0$ : unique solution $x_1 = 1$ (car $f(1) = 0$). Sur $[2 ; +\\infty[$, $f$ croît strictement de $f(2) < 0$ à $+\\infty$ : unique solution $\\alpha > 2$. Comme $f(3) = 2 - 2\\ln 3 \\approx -0,20 < 0$ et $f(4) = 3 - 4\\ln 2 \\approx +0,23 > 0$, on a bien $3 < \\alpha < 4$."
         ],
         "necessite_schema": true,
-        "description_schema": "Courbe représentative de la fonction g montrant un minimum en (1, 0) et une asymptote verticale cachée par la limite finie en 0."
+        "description_schema": "Courbe de f(x) = x - 1 - 2ln(x) sur ]0 ; +inf[ avec asymptote verticale x = 0, minimum en (2 ; 1 - 2ln2) et deux intersections avec (Ox) en x = 1 et alpha dans ]3 ; 4[."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Application en chimie et finances (Sénégal)",
+        "enonce": "1) Une solution d’acide chlorhydrique au laboratoire du lycée a une concentration $[\\text{H}_3\\text{O}^+] = 2 \\times 10^{-3}\\text{ mol/L}$. Calculer son $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$ (on donne $\\log 2 \\approx 0,30$).\n2) Un capital placé à $6\\%$ l’an à intérêts composés double lorsque $(1,06)^n = 2$. Calculer $n$ à l’aide de $\\ln$ ($\\ln 2 \\approx 0,693$, $\\ln 1,06 \\approx 0,0583$).",
+        "corrige_etapes": [
+          "1) $\\text{pH} = -\\log(2 \\times 10^{-3}) = -(\\log 2 - 3) = 3 - \\log 2 \\approx 3 - 0,30 = 2,70$.",
+          "2) $(1,06)^n = 2 \\iff n\\ln(1,06) = \\ln 2 \\iff n = \\frac{\\ln 2}{\\ln 1,06} \\approx \\frac{0,693}{0,0583} \\approx 11,89$, soit $12$ années entières."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'ensemble de définition de la fonction f définie par f(x) = ln(2 - 3x) ?",
+        "question": "Quel est l’ensemble de définition de $f(x) = \\ln(5 - x)$ ?",
         "options": [
-          "\\mathbb{R}",
-          "]-\\infty ; \\frac{2}{3}[",
-          "]\\frac{2}{3} ; +\\infty[",
-          "[0 ; +\\infty["
+          "$]5 ; +\\infty[$",
+          "$]-\\infty ; 5[$",
+          "$]-\\infty ; 5]$",
+          "$\\mathbb{R} \\setminus \\{5\\}$"
         ],
         "correctIndex": 1,
-        "explanation": "L'argument du logarithme doit être strictement positif : $2 - 3x > 0 \\iff 3x < 2 \\iff x < \\frac{2}{3}$. L'intervalle est donc $]-\\infty ; \\frac{2}{3}[$."
+        "explanation": "Il faut $5 - x > 0 \\iff x < 5$, soit $]-\\infty ; 5[$."
       },
       {
-        "question": "Que vaut la limite de \\frac{\\ln(x)}{x} lorsque x tend vers +\\infty ?",
+        "question": "Que vaut $\\ln(e^3) - \\ln\\left(\\frac{1}{e}\\right)$ ?",
         "options": [
-          "+\\infty",
-          "-\\infty",
-          "0",
-          "1"
+          "$2$",
+          "$3$",
+          "$4$",
+          "$e^4$"
         ],
         "correctIndex": 2,
-        "explanation": "C'est un résultat fondamental de croissance comparée : la puissance l'emporte sur le logarithme en $+\\infty$, la limite est donc 0."
+        "explanation": "$\\ln(e^3) = 3$ et $-\\ln(e^{-1}) = +1$, donc $3 + 1 = 4$."
       },
       {
-        "question": "Quelle est la dérivée de la fonction f(x) = \\ln(x^2 + 1) sur \\mathbb{R} ?",
+        "question": "Pour $x < 0$, quelle est l’écriture correcte de $\\ln(x^2)$ ?",
         "options": [
-          "\\frac{1}{x^2 + 1}",
-          "\\frac{2x}{x^2 + 1}",
-          "\\frac{2x}{2x}",
-          "2x\\ln(x^2 + 1)"
+          "$2\\ln(x)$",
+          "$2\\ln(-x)$",
+          "$-2\\ln(-x)$",
+          "N’existe pas"
         ],
         "correctIndex": 1,
-        "explanation": "On applique la formule $(\\ln(u))' = \\frac{u'}{u}$ avec $u(x) = x^2 + 1$, d'où $u'(x) = 2x$. La dérivée est $\\frac{2x}{x^2 + 1}$."
+        "explanation": "Pour $x < 0$, $x^2 > 0$ donc $\\ln(x^2) = 2\\ln|x| = 2\\ln(-x)$."
       },
       {
-        "question": "Quelle est la solution de l'équation ln(x) = 2 dans \\mathbb{R} ?",
+        "question": "Que vaut $\\lim_{x \\to 0^+} x\\ln x$ ?",
         "options": [
-          "x = 2",
-          "x = \\ln(2)",
-          "x = e^2",
-          "x = \\sqrt{e}"
+          "$-\\infty$",
+          "$+\\infty$",
+          "$0$",
+          "$-1$"
         ],
         "correctIndex": 2,
-        "explanation": "Par définition de la réciproque, $\\ln(x) = 2 \\iff x = e^2$."
+        "explanation": "Limite de croissance comparée fondamentale : $\\lim_{x \\to 0^+} x\\ln x = 0$."
       },
       {
-        "question": "Parmi ces propositions, laquelle est fausse pour tous a > 0 et b > 0 ?",
+        "question": "Que vaut $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^2}$ ?",
         "options": [
-          "\\ln(ab) = \\ln(a) + \\ln(b)",
-          "\\ln(a+b) = \\ln(a) + \\ln(b)",
-          "\\ln(a^n) = n\\ln(a)",
-          "\\ln(1/a) = -\\ln(a)"
+          "$0$",
+          "$1$",
+          "$+\\infty$",
+          "$\\frac{1}{2}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "En $+\\infty$, toute puissance positive $x^n$ l’emporte sur $\\ln x$."
+      },
+      {
+        "question": "Que vaut $\\lim_{x \\to 0} \\frac{\\ln(1 + 2x)}{x}$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$2$",
+          "$\\frac{1}{2}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\frac{\\ln(1 + 2x)}{x} = 2 \\cdot \\frac{\\ln(1 + 2x)}{2x} \\xrightarrow[x \\to 0]{} 2 \\times 1 = 2$."
+      },
+      {
+        "question": "Quelle est la dérivée de $f(x) = \\ln(x^2 + 1)$ sur $\\mathbb{R}$ ?",
+        "options": [
+          "$\\frac{1}{x^2 + 1}$",
+          "$\\frac{2x}{x^2 + 1}$",
+          "$\\frac{2}{x^2 + 1}$",
+          "$2x\\ln(x^2 + 1)$"
         ],
         "correctIndex": 1,
-        "explanation": "Le logarithme d'une somme n'est pas égal à la somme des logarithmes. Cette proposition est fausse."
+        "explanation": "$(\\ln u)' = \\frac{u'}{u} = \\frac{2x}{x^2 + 1}$."
       },
       {
-        "question": "Quelle est la valeur de \\ln(1) ?",
+        "question": "Une primitive de $f(x) = \\frac{1}{3x + 1}$ sur $\\left]-\\frac{1}{3} ; +\\infty\\right[$ est :",
         "options": [
-          "1",
-          "e",
-          "0",
-          "-\\infty"
+          "$\\ln(3x + 1)$",
+          "$3\\ln(3x + 1)$",
+          "$\\frac{1}{3}\\ln(3x + 1)$",
+          "$-\\frac{1}{(3x + 1)^2}$"
         ],
         "correctIndex": 2,
-        "explanation": "Par définition, puisque $e^0 = 1$, on a $\\ln(1) = 0$."
+        "explanation": "$\\frac{1}{3x + 1} = \\frac{1}{3} \\cdot \\frac{3}{3x + 1} \\mapsto \\frac{1}{3}\\ln(3x + 1)$."
+      },
+      {
+        "question": "Quelles sont les solutions de $\\ln(x) \\ge 1$ ?",
+        "options": [
+          "$[0 ; +\\infty[$",
+          "$[1 ; +\\infty[$",
+          "$[e ; +\\infty[$",
+          "$]0 ; e]$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\ln x \\ge \\ln e \\iff x \\ge e$."
+      },
+      {
+        "question": "La fonction $\\ln$ est sur $]0 ; +\\infty[$ :",
+        "options": [
+          "Convexe",
+          "Concave",
+          "Affine",
+          "Périodique"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\ln''(x) = -\\frac{1}{x^2} < 0$, donc $\\ln$ est strictement concave (d’où $\\ln x \\le x - 1$)."
+      },
+      {
+        "question": "Une primitive de $\\tan(x)$ sur $\\left]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}\\right[$ est :",
+        "options": [
+          "$\\ln(\\cos x)$",
+          "$-\\ln(\\cos x)$",
+          "$\\ln(\\sin x)$",
+          "$\\frac{1}{\\cos^2 x}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\tan x = -\\frac{-\\sin x}{\\cos x} = -\\frac{(\\cos x)'}{\\cos x} \\mapsto -\\ln(\\cos x)$ (car $\\cos x > 0$ sur l’intervalle)."
+      },
+      {
+        "question": "Que vaut $\\log(10^{-4})$ ?",
+        "options": [
+          "$4$",
+          "$-4$",
+          "$\\frac{1}{4}$",
+          "$-4\\ln 10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par définition du logarithme décimal, $\\log(10^n) = n$, donc $\\log(10^{-4}) = -4$."
       }
     ],
     "fiche_memo": [
-      "La fonction ln est définie, continue et strictement croissante sur ]0 ; +\\infty[.",
-      "Propriétés algébriques clés : \\ln(ab) = \\ln(a) + \\ln(b), \\ln(a/b) = \\ln(a) - \\ln(b), \\ln(a^n) = n\\ln(a).",
-      "Limites aux bornes : \\lim_{x \\to 0^+} \\ln(x) = -\\infty$ et \\lim_{x \\to +\\infty} \\ln(x) = +\\infty$.",
-      "Dérivée usuelle : (\\ln(x))' = \\frac{1}{x} et dérivée composée : (\\ln(u))' = \\frac{u'}{u}.",
-      "Croissance comparée essentielle : \\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x^n} = 0 pour tout n \\ge 1.",
-      "Toujours déterminer le domaine de validité (arguments > 0) avant de résoudre une équation avec ln."
+      "$\\ln$ est définie sur $]0 ; +\\infty[$, $\\ln 1 = 0$, $\\ln e = 1$, $(\\ln x)' = \\frac{1}{x} > 0$.",
+      "Règles algébriques ($a, b > 0$) : $\\ln(ab) = \\ln a + \\ln b$, $\\ln(a/b) = \\ln a - \\ln b$, $\\ln(a^n) = n\\ln a$.",
+      "Limites clés : $\\lim_{0^+} \\ln x = -\\infty$, $\\lim_{+\\infty} \\ln x = +\\infty$, $\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, $\\lim_0 \\frac{\\ln(1+x)}{x} = 1$.",
+      "Dérivées : $(\\ln u)' = \\frac{u'}{u}$ ($u > 0$) et $(\\ln|u|)' = \\frac{u'}{u}$ ($u \\neq 0$).",
+      "Primitive de $\\frac{u'}{u}$ sur un intervalle où $u \\neq 0$ : $\\ln|u| + C$.",
+      "Inégalité de concavité : $\\forall x > 0,\\; \\ln x \\le x - 1$. Logarithme décimal : $\\log(x) = \\frac{\\ln x}{\\ln 10}$."
     ],
     "lexique": [
       {
-        "terme": "Logarithme népérien",
-        "definition": "Fonction réciproque de la fonction exponentielle népérienne, notée ln."
+        "terme": "Logarithme népérien ($\\ln$)",
+        "definition": "Unique primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui s’annule en $1$."
       },
       {
-        "terme": "Domaine de validité",
-        "definition": "Ensemble des valeurs pour lesquelles les expressions sous le logarithme sont strictement positives."
+        "terme": "Nombre d’Euler ($e$)",
+        "definition": "Unique réel strictement positif tel que $\\ln(e) = 1$ ($e \\approx 2,71828$)."
       },
       {
         "terme": "Croissance comparée",
-        "definition": "Étude comparative de la vitesse de variation à l'infini entre fonctions polynomiales, exponentielles et logarithmiques."
+        "definition": "Théorème affirmant que toute puissance $x^n$ ($n > 0$) l’emporte sur $\\ln x$ en $+\\infty$ et en $0^+$."
       },
       {
-        "terme": "Injectivité",
-        "definition": "Propriété d'une fonction pour laquelle des images égales impliquent des antécédents égaux."
+        "terme": "Domaine de validité ($D_V$)",
+        "definition": "Ensemble des réels rendant strictement positifs tous les arguments de logarithmes d’une équation."
       },
       {
-        "terme": "Fonction réciproque",
-        "definition": "Fonction qui inverse l'action d'une bijection initiale, transformant l'ensemble de départ en ensemble d'arrivée."
+        "terme": "Logarithme décimal ($\\log$)",
+        "definition": "Fonction définie sur $]0 ; +\\infty[$ par $\\log(x) = \\frac{\\ln x}{\\ln 10}$, vérifiant $\\log(10^n) = n$."
       },
       {
-        "terme": "Primitive",
-        "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
+        "terme": "Concavité de $\\ln$",
+        "definition": "Propriété issue de $\\ln''(x) = -\\frac{1}{x^2} < 0$, impliquant que la courbe reste sous ses tangentes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment est définie la fonction $\\ln$ en Terminale ?",
+        "back": "C’est l’unique primitive de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ qui vérifie $\\ln(1) = 0$."
+      },
+      {
+        "tag": "Piège BAC",
+        "front": "Quelle est la 1re étape obligatoire avant de résoudre $\\ln(x - 1) + \\ln(x + 2) = \\ln 4$ ?",
+        "back": "Poser le domaine de validité : $x - 1 > 0$ ET $x + 2 > 0 \\iff x > 1$ (sinon on garde la fausse racine $-3$ !)."
+      },
+      {
+        "tag": "Croissances comparées",
+        "front": "Donner les 3 limites fondamentales de $\\ln$ en $0^+$, $+\\infty$ et $0$.",
+        "back": "$\\lim_{0^+} x\\ln x = 0$, $\\lim_{+\\infty} \\frac{\\ln x}{x} = 0$, et $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = 1$."
+      },
+      {
+        "tag": "Primitives",
+        "front": "Quelle est une primitive de $\\frac{u'}{u}$ sur un intervalle où $u$ ne s’annule pas ?",
+        "back": "$\\ln|u(x)| + C$ (avec valeur absolue si $u$ est négatif !)."
+      },
+      {
+        "tag": "Concavité",
+        "front": "Quelle inégalité célèbre découle de la concavité de $\\ln$ en $1$ ?",
+        "back": "Pour tout $x > 0$, $\\ln x \\le x - 1$ (la courbe est sous sa tangente en $1$)."
+      },
+      {
+        "tag": "Chimie / Maths",
+        "front": "Comment relier $\\log(x)$ et $\\ln(x)$ ?",
+        "back": "$\\log(x) = \\frac{\\ln(x)}{\\ln(10)}$ (et $\\log(10^n) = n$)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Analyse",
-    "resume_court": "Chapitre complet sur la fonction logarithme népérien : propriétés algébriques, dérivation, limites, croissances comparées et résolution d'équations."
+    }
   },
   {
     "id": "tle-maths-05-exponentielle-puissances",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 5,
     "titre_chapitre": "Fonction exponentielle et fonctions puissances",
-    "duree_heures": 8,
+    "resume_court": "Définition de $\\exp$ comme bijection réciproque de $\\ln$, propriétés algébriques, équations/inéquations, limites de croissances comparées ($\\frac{e^x}{x^n}$ et $x^n e^x$), dérivation de $e^u$, primitives de $u'e^u$, et fonctions puissances $x^\\alpha$ et exponentielles de base $a^x$.",
+    "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Maîtriser la fonction exponentielle comme bijection réciproque de la fonction logarithme népérien.",
-      "Connaître et exploiter les propriétés algébriques, analytiques et graphiques de la fonction exponentielle.",
-      "Maîtriser les limites de référence et les croissances comparées entre la fonction exponentielle, les fonctions puissances et le logarithme.",
-      "Étudier et représenter graphiquement les fonctions puissances d'exposant réel et les fonctions exponentielles de base a."
+      "Définir la fonction exponentielle $\\exp : \\mathbb{R} \\to ]0 ; +\\infty[$ comme bijection réciproque de $\\ln$ et maîtriser ses propriétés algébriques et son signe strictement positif.",
+      "Résoudre des équations et inéquations comportant $e^x$ (y compris par changement de variable $X = e^x > 0$).",
+      "Connaître et appliquer les limites de croissances comparées ($\\lim_{+\\infty} \\frac{e^x}{x^n} = +\\infty$, $\\lim_{-\\infty} x^n e^x = 0$, $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$).",
+      "Dériver $e^{u(x)}$, reconnaître les primitives de $u'e^u$ et étudier les fonctions puissances $x^\\alpha = e^{\\alpha\\ln x}$ et $a^x = e^{x\\ln a}$."
     ],
     "prerequis": [
-      "Propriétés de la fonction logarithme népérien (dérivée, limites, bijection).",
-      "Limites de suites et de fonctions, croissances comparées en zéro et en l'infini.",
-      "Dérivation et étude des variations d'une fonction."
+      "Fonction logarithme népérien $\\ln$ et ses propriétés algébriques (Chapitre 4).",
+      "Théorème de la bijection réciproque et dérivation de $f^{-1}$ (Chapitres 1 et 2).",
+      "Résolution d’équations du second degré et tableaux de signes."
     ],
-    "sections": [
+    "diagnostic_quiz": [
       {
-        "titre": "1. Définition, propriétés algébriques et dérivée de la fonction exponentielle",
-        "explication_complete": [
-          "La fonction logarithme népérien, notée $\\ln$, est une bijection de $]0, ; +\\infty[$ sur $\\mathbb{R}$. Par conséquent, elle admet une fonction réciproque, appelée fonction exponentielle, notée $\\exp$ ou $x \\mapsto e^x$, définie de $\\mathbb{R}$ sur $]0, ; +\\infty[$.",
-          "Cette relation d'inversion se traduit par les equivalences fondamentales : pour tout réel $x$ et pour tout réel strictement positif $y$, $e^x = y \\iff x = \\ln(y)$. De plus, on a $e^{\\ln(x)} = x$ pour tout $x > 0$ et $\\ln(e^x) = x$ pour tout $x \\in \\mathbb{R}$.",
-          "Les propriétés algébriques de la fonction exponentielle découlent directement de celles du logarithme. Ainsi, pour tous réels $a$ et $b$ et pour tout entier relatif $n$ : $e^{a+b} = e^a \\times e^b$, $e^{-a} = \\frac{1}{e^a}$, $e^{a-b} = \\frac{e^a}{e^b}$ et $(e^a)^n = e^{na}$.",
-          "En ce qui concerne l'analyse, la fonction exponentielle est dérivable sur $\\mathbb{R}$ et sa dérivée est égale à elle-même : pour tout $x \\in \\mathbb{R}$, $(e^x)' = e^x$. Cette propriété remarquable en fait l'outil privilégié pour la modélisation des phénomènes d'accroissement proportionnel à la quantité présente."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Propriétés fondamentales de l'exponentielle",
-            "contenu": "Pour tous réels $a$ et $b$ : $e^{a+b} = e^a \\times e^b$, $e^0 = 1$ et $e^1 = e \\approx 2,718$. Pour tout réel $x$, $e^x > 0$."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Résolution d'équations et inéquations",
-            "contenu": "Pour résoudre $e^{f(x)} = e^{g(x)}$, on se ramène à $f(x) = g(x)$. Pour $e^{f(x)} > e^{g(x)}$, on utilise la stricte croissante de la fonction exponentielle pour obtenir $f(x) > g(x)$."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution de l'équation $e^{2x} - 3e^x + 2 = 0$",
-            "contenu": "On pose $X = e^x$ avec $X > 0$. L'équation devient $X^2 - 3X + 2 = 0$. Le discriminant vaut $\\Delta = (-3)^2 - 4(1)(2) = 1$. Les racines sont $X_1 = \\frac{3-1}{2} = 1$ et $X_2 = \\frac{3+1}{2} = 2$. En revenant à l'inconnue $x$, on obtient $e^x = 1 \\implies x = 0$ et $e^x = 2 \\implies x = \\ln(2)$. L'ensemble des solutions est $S = \\{0, \\ln(2)\\}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Erreur fréquente sur les signes",
-            "contenu": "La fonction exponentielle ne s'annule jamais et est strictement positive sur $\\mathbb{R}$. L'écriture $e^x = 0$ n'a aucune solution réelle."
-          }
-        ],
-        "formules": [
-          "e^{\\ln(x)} = x, \\quad \\forall x > 0",
-          "\\ln(e^x) = x, \\quad \\forall x \\in \\mathbb{R}",
-          "(e^u)' = u' \\times e^u"
-        ]
-      },
-      {
-        "titre": "2. Limites de référence et croissances comparées",
-        "explication_complete": [
-          "L'étude aux bornes de l'ensemble de définition $\\mathbb{R}$ met en évidence les limites fondamentales suivantes : $\\lim_{x \\to +\\infty} e^x = +\\infty$ et $\\lim_{x \\to -\\infty} e^x = 0$.",
-          "Les croissances comparées traduisent le fait que la fonction exponentielle l'emporte 'infiniment plus vite' que toute fonction puissance en l'infini. De même, la fonction puissance l'emporte sur la fonction logarithme.",
-          "Ces résultats se généralisent à toute puissance réelle et constituent des outils incontournables pour lever les indéterminations lors de l'étude de branches infinies."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Limites et croissances comparées en $+\\infty$",
-            "contenu": "Pour tout entier naturel $n$ : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^n} = +\\infty$ et $\\lim_{x \\to +\\infty} x^n e^{-x} = 0$. Plus généralement, pour tout réel $\\alpha > 0$, $\\lim_{x \\to +\\infty} \\frac{e^x}{x^\\alpha} = +\\infty$."
-          },
-          {
-            "type": "REGLE",
-            "titre": "Limites en $-\\infty$ et taux de variation",
-            "contenu": "En $-\\infty$, on a $\\lim_{x \\to -\\infty} x e^x = 0$. Le taux de variation en $0$ donne la limite classique : $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$."
-          }
-        ],
-        "formules": [
-          "\\lim_{x \\to +\\infty} e^x = +\\infty, \\quad \\lim_{x \\to -\\infty} e^x = 0",
-          "\\lim_{x \\to +\\infty} \\frac{e^x}{x} = +\\infty",
-          "\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1"
-        ]
-      },
-      {
-        "titre": "3. Fonctions puissances et fonctions exponentielles de base a",
-        "explication_complete": [
-          "Pour tout nombre réel $\\alpha$, la fonction puissance d'exposant $\\alpha$, notée $f_\\alpha$, est définie sur $]0, ; +\\infty[$ par $f_\\alpha(x) = x^\\alpha = e^{\\alpha \\ln(x)}$.",
-          "La dérivation de cette fonction s'obtient en écrivant $x^\\alpha = e^{\\alpha \\ln(x)}$, ce qui donne pour dérivée $(x^\\alpha)' = \\alpha \\frac{1}{x} e^{\\alpha \\ln(x)} = \\alpha x^{\\alpha - 1}$.",
-          "D'autre part, pour tout réel $a > 0$, la fonction exponentielle de base $a$ est définie sur $\\mathbb{R}$ par $a^x = e^{x \\ln(a)}$. Sa dérivée est $(a^x)' = \\ln(a) a^x$. Le sens de variation de cette fonction dépend du signe de $\\ln(a)$ : elle est strictement croissante si $a > 1$ et strictement décroissante si $0 < a < 1$."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Dérivée d'une fonction puissance et d'une base générale",
-            "contenu": "Soit $\\alpha \\in \\mathbb{R}$. La fonction $x \\mapsto x^\\alpha$ est dérivable sur $]0, +\\infty[$ et $(x^\\alpha)' = \\alpha x^{\\alpha-1}$. Pour $a > 0$, $(a^x)' = \\ln(a)a^x$."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Étude d'une fonction puissance",
-            "contenu": "Pour étudier une fonction de la forme $x^\\alpha$, on la transforme systématiquement sous sa forme exponentielle $e^{\\alpha \\ln(x)}$ pour lever les indéterminations ou calculer les dérivées successives."
-          }
-        ],
-        "formules": [
-          "x^\\alpha = e^{\\alpha \\ln(x)}, \\quad \\forall x > 0",
-          "(x^\\alpha)' = \\alpha x^{\\alpha - 1}",
-          "(a^x)' = \\ln(a) a^x"
-        ]
-      }
-    ],
-    "exercices": [
-      {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Étude et représentation d'une fonction avec exponentielle",
-        "enonce": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = (x - 1)e^x + 2$. Déterminer les limites de $f$ en $-\\infty$ et $+\\infty$. Calculer la dérivée $f'(x)$ et dresser le tableau de variations de $f$.",
-        "corrige_etapes": [
-          "1. Limite en $-\\infty$ : $\\lim_{x \\to -\\infty} x e^x = 0$ et $\\lim_{x \\to -\\infty} e^x = 0$, donc $\\lim_{x \\to -\\infty} f(x) = 2$. La droite d'équation $y = 2$ est asymptote horizontale en $-\\infty$.",
-          "2. Limite en $+\\infty$ : $\\lim_{x \\to -\\infty}$ n'est pas le cas, en $+\\infty$, $\\lim_{x \\to +\\infty} (x-1) = +\\infty$ et $\\lim_{x \\to +\\infty} e^x = +\\infty$, donc $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
-          "3. Dérivée : $f(x) = u(v)$ avec $u(x) = x-1$ et $v(x) = e^x$. $f'(x) = 1 \\times e^x + (x - 1)e^x = x e^x$.",
-          "4. Signe de $f'(x)$ : Comme $e^x > 0$, le signe de $f'(x)$ est celui de $x$. $f'(x) < 0$ sur $]-\\infty, 0[$, $f'(0) = 0$ et $f'(x) > 0$ sur $]0, +\\infty[$.",
-          "5. Variations : $f$ est décroissante sur $]-\\infty, 0]$ et croissante sur $[0, +\\infty[$. Le minimum est $f(0) = -1 \\times 1 + 2 = 1$."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Courbe représentative de f dans un repère orthonormal, montrant l'asymptote horizontale y=2 en moins l'infini et la croissance rapide vers plus l'infini."
-      },
-      {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Résolution d'équations différentielles",
-        "enonce": "On considère l'équation différentielle $(E) : y'' - 3y' + 2y = 0$. Déterminer l'unique solution $f$ de $(E)$ telle que $f(0) = 1$ et $f'(0) = 3$.",
-        "corrige_etapes": [
-          "1. L'équation caractéristique associée est $r^2 - 3r + 2 = 0$.",
-          "2. Le discriminant vaut $\\Delta = (-3)^2 - 4(1)(2) = 1$, d'où les racines $r_1 = 1$ et $r_2 = 2$.",
-          "3. La forme générale des solutions de $(E)$ est $f(x) = A e^x + B e^{2x}$ où $A$ et $B$ sont des réels.",
-          "4. Calcul de la dérivée : $f'(x) = A e^x + 2B e^{2x}$.",
-          "5. Utilisation des conditions initiales : $f(0) = A + B = 1$ et $f'(0) = A + 2B = 3$.",
-          "6. Par différence, $B = 2$, ce qui donne $A = -1$. La solution recherchée est donc $f(x) = -e^x + 2e^{2x}$."
-        ],
-        "necessite_schema": false,
-        "description_schema": ""
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Modélisation de la propagation d'une épidémie au Sénégal",
-        "enonce": "Dans une commune de la région de Thiès, le nombre de personnes atteintes d'une infection à un instant $t$ (exprimé en semaines) est modélisé par la fonction $N(t) = \\frac{1500}{1 + 19 e^{-0,5t}}$. Déterminer le nombre initial de cas, la limite du nombre de cas lorsque le temps tend vers l'infini, et le moment où le nombre de cas atteint 750.",
-        "corrige_etapes": [
-          "1. Nombre initial : $N(0) = \\frac{1500}{1 + 19 e^0} = \\frac{1500}{20} = 75$ cas.",
-          "2. Limite en $+\\infty$ : Comme $\\lim_{t \\to +\\infty} e^{-0,5t} = 0$, on a $\\lim_{t \\to +\\infty} N(t) = 1500$. L'épidémie tend vers un seuil de 1500 personnes.",
-          "3. Résolution de $N(t) = 750$ : $\\frac{1500}{1 + 19 e^{-0,5t}} = 750 \\iff 1 + 19 e^{-0,5t} = 2 \\iff 19 e^{-0,5t} = 1 \\iff e^{-0,5t} = \\frac{1}{19}$.",
-          "4. En passant au logarithme : $-0,5t = \\ln\\left(\\frac{1}{19}\\right) = -\\ln(19)$, soit $t = 2\\ln(19) \\approx 5,88$ semaines."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Allure de la courbe logistique croissante partant de 75 et admettant une asymptote horizontale en y=1500."
-      },
-      {
-        "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème type Baccalauréat - Étude complète et calcul d'aire",
-        "enonce": "Soit la fonction $g$ définie sur $\\mathbb{R}$ par $g(x) = x - 1 + xe^{-x}$. 1. Calculer la limite de $g$ en $+\\infty$ et en $-\\infty$. 2. Étudier les variations de $g$ et dresser son tableau de variations. 3. En déduire le signe de $g(x)$ sur $\\mathbb{R}$.",
-        "corrige_etapes": [
-          "1. Limite en $+\\infty$ : $\\lim_{x \\to +\\infty} (x-1) = +\\infty$ et par croissances comparées $\\lim_{x \\to +\\infty} x e^{-x} = 0$, donc $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
-          "2. Limite en $-\\infty$ : $\\lim_{x \\to -\\infty} (x-1) = -\\infty$ et $\\lim_{x \\to -\\infty} x e^{-x} = -\\infty$ (car $x \\to -\\infty$ et $e^{-x} \\to +\\infty$), donc $\\lim_{x \\to -\\infty} g(x) = -\\infty$.",
-          "3. Dérivée : $g'(x) = 1 + 1 \\times e^{-x} + x(-e^{-x}) = 1 + (1-x)e^{-x}$. Pour étudier le signe, on pose $h(x) = g'(x)$. On calcule $h'(x) = -e^{-x} - (1-x)e^{-x} = (x-2)e^{-x}$.",
-          "4. Variations de $h$ : $h'(x)$ s'annule en $x=2$ en changeant de signe de négatif à positif. Le minimum de $h$ est $h(2) = 1 - e^{-2} > 0$. Donc $g'(x) > 0$ sur tout $\\mathbb{R}$.",
-          "5. Variations de $g$ : $g$ est strictement croissante sur $\\mathbb{R}$. Comme $g(1) = 1 - 1 + e^{-1} > 0$ et $g(0) = -1$, par le théorème des valeurs intermédiaires, $g$ s'annule en un unique réel $\\alpha \\in ]0, 1[$. On en déduit le signe de $g(x)$."
-        ],
-        "necessite_schema": false,
-        "description_schema": ""
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quelle est la valeur de la dérivée de la fonction $f(x) = e^{3x}$ sur $\\mathbb{R}$ ?",
+        "question": "Quel est le signe de $e^x$ pour tout nombre réel $x \\in \\mathbb{R}$ ?",
         "options": [
-          "3e^{3x}",
-          "e^{3x}",
-          "3x e^{3x-1}",
-          "\\frac{1}{3}e^{3x}"
+          "Positif ou nul ($e^x \\ge 0$)",
+          "Strictement positif ($e^x > 0$)",
+          "Dépend du signe de $x$",
+          "Toujours supérieur à $1$"
         ],
-        "correctIndex": 0,
-        "explanation": "D'après la formule de dérivation $(e^{u(x)})' = u'(x)e^{u(x)}$, avec $u(x) = 3x$, on a $u'(x) = 3$, d'où la dérivée $3e^{3x}$."
-      },
-      {
-        "question": "Quelle est la limite de $\\frac{e^x}{x}$ lorsque $x$ tend vers $+\\infty$ ?",
-        "options": [
-          "0",
-          "1",
-          "+\\infty",
-          "-\\infty"
-        ],
-        "correctIndex": 2,
-        "explanation": "C'est une limite de référence issue des croissances comparées : la fonction exponentielle l'emporte sur la fonction puissance en l'infini."
-      },
-      {
-        "question": "Quel est l'ensemble de définition de la fonction puissance $x \\mapsto x^{\\sqrt{2}}$ ?",
-        "options": [
-          "\\mathbb{R}",
-          "\\mathbb{R}^*",
-          "]0, +\\infty[",
-          "[0, +\\infty["
-        ],
-        "correctIndex": 2,
-        "explanation": "Par définition, pour un exposant non entier quelconque $\\alpha$, $x^\\alpha = e^{\\alpha \\ln(x)}$, ce qui exige que $x > 0$."
+        "correctIndex": 1,
+        "explanation": "L’image de $\\mathbb{R}$ par $\\exp$ (réciproque de $\\ln$) est $]0 ; +\\infty[$ : $e^x$ est STRICTEMENT positif pour tout réel $x$, même très négatif."
       },
       {
         "question": "Que vaut $e^{\\ln(5)}$ ?",
         "options": [
-          "\\ln(5)",
-          "5",
-          "e^5",
-          "0"
+          "$1$",
+          "$\\ln 5$",
+          "$5$",
+          "$5e$"
         ],
-        "correctIndex": 1,
-        "explanation": "La fonction exponentielle et la fonction logarithme népérien sont des bijections réciproques l'une de l'autre, donc $e^{\\ln(x)} = x$ pour tout $x > 0$."
+        "correctIndex": 2,
+        "explanation": "$\\exp$ et $\\ln$ sont bijections réciproques : pour tout $a > 0$, $e^{\\ln a} = a$, donc $e^{\\ln 5} = 5$."
       },
       {
-        "question": "Quelle est la solution de l'inéquation $e^x < 1$ ?",
+        "question": "Quelle est la dérivée de $f(x) = e^{3x}$ ?",
         "options": [
-          "x > 0",
-          "x < 0",
-          "x > 1",
-          "Pas de solution"
+          "$e^{3x}$",
+          "$3e^{3x}$",
+          "$\\frac{1}{3}e^{3x}$",
+          "$3xe^{3x-1}$"
         ],
         "correctIndex": 1,
-        "explanation": "La fonction exponentielle est strictement croissante et $1 = e^0$. L'inéquation équivaut à $e^x < e^0$, soit $x < 0$."
+        "explanation": "Par $(e^u)' = u'e^u$ avec $u(x) = 3x$, on obtient $f'(x) = 3e^{3x}$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "1. Définition et propriétés algébriques de la fonction exponentielle",
+        "introduction": [
+          "La fonction logarithme népérien $\\ln$ réalise une bijection de $]0 ; +\\infty[$ sur $\\mathbb{R}$. Sa bijection réciproque est la fonction exponentielle, l’une des fonctions les plus importantes de toutes les mathématiques, de la physique (décroissance radioactive, dipôles RC/RL) et de la biologie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition comme réciproque de $\\ln$ et propriétés algébriques",
+            "contenu": [
+              "On appelle fonction exponentielle, notée $\\exp$ ou $x \\mapsto e^x$, la bijection réciproque de la fonction $\\ln$. Elle est définie, continue et strictement croissante sur $\\mathbb{R}$, à valeurs dans $]0 ; +\\infty[$.",
+              "Pour tout $x \\in \\mathbb{R}$ et tout $y > 0$ : $y = e^x \\iff x = \\ln y$. En particulier, $e^0 = 1$, $e^1 = e \\approx 2,718$, $\\ln(e^x) = x$ pour tout $x \\in \\mathbb{R}$, et $e^{\\ln y} = y$ pour tout $y > 0$.",
+              "Propriété fondamentale : l’exponentielle transforme les SOMMES en PRODUITS : pour tous réels $a$ et $b$, $e^{a+b} = e^a \\times e^b$."
+            ],
+            "formules": [
+              "\\forall x \\in \\mathbb{R},\\; e^x > 0, \\qquad e^0 = 1, \\qquad \\ln(e^x) = x",
+              "e^{a+b} = e^a \\cdot e^b, \\qquad e^{a-b} = \\frac{e^a}{e^b}, \\qquad e^{-a} = \\frac{1}{e^a}, \\qquad (e^a)^n = e^{na}"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de $(\\exp)'(x) = \\exp(x)$ par dérivation de la réciproque",
+              "etapes": [
+                "Pour tout $x \\in \\mathbb{R}$, posons $y = e^x > 0$, de sorte que $x = \\ln(y)$.",
+                "Comme $\\ln'(y) = \\frac{1}{y} \\neq 0$, la bijection réciproque $\\exp$ est dérivable en $x$ et :",
+                "$\\exp'(x) = \\frac{1}{\\ln'(\\exp(x))} = \\frac{1}{\\frac{1}{e^x}} = e^x$."
+              ],
+              "conclusion": "La fonction exponentielle est sa propre dérivée : pour tout $x \\in \\mathbb{R}$, $(e^x)' = e^x$."
+            },
+            "attention": "Ne jamais écrire $e^{a+b} = e^a + e^b$ ni $e^{ab} = e^a \\cdot e^b$ ! C’est $e^{a+b} = e^a \\cdot e^b$."
+          },
+          {
+            "numero": "1.2",
+            "titre": "Équations et inéquations exponentielles",
+            "contenu": [
+              "Comme la fonction exponentielle est strictement croissante sur $\\mathbb{R}$, on dispose des équivalences immédiates : $e^A = e^B \\iff A = B$ et $e^A < e^B \\iff A < B$.",
+              "Pour les équations du second degré en $e^x$ (comme $e^{2x} - 5e^x + 6 = 0$), on pose le changement de variable $X = e^x$ en imposant la condition $X > 0$."
+            ],
+            "methode": {
+              "titre": "Résoudre une équation polynomiale en $e^x$",
+              "etapes": [
+                "1. Poser $X = e^x$ en précisant impérativement $X > 0$.",
+                "2. Résoudre l’équation en $X$ (factorisation ou discriminant $\\Delta$).",
+                "3. Écarter toute racine $X \\le 0$ (car $e^x = X$ n’a alors aucune solution).",
+                "4. Pour chaque racine $X_i > 0$, conclure $x_i = \\ln(X_i)$."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Résoudre $e^{2x} - 2e^x - 3 = 0$ et $e^{2x-1} \\le 5$",
+                "enonce": "Résoudre dans $\\mathbb{R}$ : 1) $e^{2x} - 2e^x - 3 = 0$ ; 2) $e^{2x - 1} \\le 5$.",
+                "etapes": [
+                  "1) Posons $X = e^x > 0$ : $X^2 - 2X - 3 = 0 \\iff (X - 3)(X + 1) = 0 \\iff X = 3$ ou $X = -1$.",
+                  "Comme $X > 0$, seule $X = 3$ convient : $e^x = 3 \\iff x = \\ln 3$.",
+                  "2) $e^{2x - 1} \\le e^{\\ln 5} \\iff 2x - 1 \\le \\ln 5 \\iff x \\le \\frac{1 + \\ln 5}{2}$."
+                ],
+                "conclusion": "$S_1 = \\{\\ln 3\\}$ et $S_2 = \\left]-\\infty ; \\frac{1 + \\ln 5}{2}\\right]$."
+              }
+            ]
+          }
+        ]
       },
       {
-        "question": "Quelle est la limite de $x e^x$ lorsque $x$ tend vers $-\\infty$ ?",
-        "options": [
-          "-\\infty",
-          "+\\infty",
-          "1",
-          "0"
+        "titre": "2. Limites fondamentales, croissances comparées et convexité",
+        "introduction": [
+          "À l’inverse de $\\ln x$, la fonction $e^x$ croît infiniment plus vite que n’importe quelle puissance $x^n$ en $+\\infty$ et tend vers $0$ infiniment plus vite que $\\frac{1}{x^n}$ en $-\\infty$."
         ],
-        "correctIndex": 3,
-        "explanation": "C'est une limite de référence fondamentale en $-\\infty$ traduisant le fait que l'exponentielle l'emporte sur le polynôme."
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Tableau des limites usuelles et croissances comparées",
+            "contenu": [
+              "En $-\\infty$, $\\lim_{x \\to -\\infty} e^x = 0^+$ : l’axe des abscisses ($y = 0$) est asymptote horizontale à $(\\mathcal{C}_{\\exp})$. En $+\\infty$, $\\frac{e^x}{x} \\to +\\infty$ : la courbe présente une branche parabolique de direction l’axe des ordonnées $(Oy)$."
+            ],
+            "tableau": {
+              "headers": [
+                "Limite à connaître par cœur",
+                "Valeur",
+                "Interprétation / Usage"
+              ],
+              "rows": [
+                [
+                  "$\\lim_{x \\to +\\infty} e^x$",
+                  "$+\\infty$",
+                  "Croissance exponentielle"
+                ],
+                [
+                  "$\\lim_{x \\to -\\infty} e^x$",
+                  "$0^+$",
+                  "Asymptote horizontale $y = 0$"
+                ],
+                [
+                  "$\\lim_{x \\to +\\infty} \\frac{e^x}{x^n}$ ($n > 0$)",
+                  "$+\\infty$",
+                  "Croissance comparée : $e^x$ domine $x^n$"
+                ],
+                [
+                  "$\\lim_{x \\to -\\infty} x^n e^x$ ($n > 0$)",
+                  "$0$",
+                  "Croissance comparée en $-\\infty$"
+                ],
+                [
+                  "$\\lim_{x \\to 0} \\frac{e^x - 1}{x}$",
+                  "$1$",
+                  "Nombre dérivé de $e^x$ en $0$"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Démonstration de l’inégalité de convexité $e^x \\ge x + 1$",
+              "etapes": [
+                "Considérons $\\varphi(x) = e^x - x - 1$ définie et dérivable sur $\\mathbb{R}$.",
+                "$\\varphi'(x) = e^x - 1$, qui est négatif sur $]-\\infty ; 0[$ et positif sur $]0 ; +\\infty[$.",
+                "Ainsi $\\varphi$ admet un minimum absolu en $0$ valant $\\varphi(0) = e^0 - 0 - 1 = 0$.",
+                "Donc $\\varphi(x) \\ge 0$ pour tout $x \\in \\mathbb{R}$, soit $e^x \\ge x + 1$."
+              ],
+              "conclusion": "Pour tout $x \\in \\mathbb{R}$, $e^x \\ge x + 1$ (la courbe de $\\exp$ est toujours au-dessus de sa tangente en $0$)."
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Levée de formes indéterminées avec $e^x$",
+            "contenu": [
+              "En $+\\infty$, face à une différence comme $e^x - x^2$ ou un quotient comme $\\frac{e^x - 1}{e^x + x}$, on factorise par le terme dominant $e^x$ afin de faire apparaître $\\frac{x^n}{e^x} \\to 0$. En $-\\infty$, on développe pour utiliser $x^n e^x \\to 0$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : $\\lim_{x \\to +\\infty} (e^x - 3x^2)$ et $\\lim_{x \\to -\\infty} (2x - 1)e^x$",
+                "enonce": "Calculer ces deux limites.",
+                "etapes": [
+                  "1) Pour $x > 0$, $e^x - 3x^2 = e^x\\left(1 - 3\\frac{x^2}{e^x}\\right)$. Or $\\lim_{+\\infty} \\frac{x^2}{e^x} = 0$, donc la parenthèse tend vers $1$ et $e^x \\to +\\infty$ : limite $= +\\infty$.",
+                  "2) En $-\\infty$, $(2x - 1)e^x = 2xe^x - e^x$. Comme $\\lim_{-\\infty} xe^x = 0$ et $\\lim_{-\\infty} e^x = 0$, la limite vaut $0$."
+                ],
+                "conclusion": "$+\\infty$ en $+\\infty$ et $0$ en $-\\infty$."
+              }
+            ],
+            "attention": "En $+\\infty$, $xe^{-x} = \\frac{x}{e^x} \\to 0$ (et NON $+\\infty$ !). Toujours vérifier le signe de l’exposant avant d’appliquer la croissance comparée."
+          }
+        ]
+      },
+      {
+        "titre": "3. Dérivation de $e^u$ et primitives de $u'e^u$",
+        "introduction": [
+          "La dérivée d’une fonction composée avec l’exponentielle est remarquablement simple et donne lieu à de nombreux calculs d’études de fonctions et d’intégrales au Baccalauréat."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Formules de dérivation et de primitivation",
+            "contenu": [
+              "Si $u$ est dérivable sur un intervalle $I$, alors $e^u$ est dérivable sur $I$ et $(e^u)' = u' \\cdot e^u$. Comme $e^{u(x)} > 0$ pour tout $x \\in I$, le signe de $(e^u)'$ est toujours celui de $u'$.",
+              "Inversement, toute fonction de la forme $u'e^u$ admet pour primitive sur $I$ la fonction $F(x) = e^{u(x)} + C$."
+            ],
+            "formules": [
+              "(e^u)' = u' \\cdot e^u, \\qquad (e^{ax+b})' = a\\,e^{ax+b}",
+              "\\text{Primitive de } u'e^u : \\quad F(x) = e^{u(x)} + C, \\qquad \\text{Primitive de } e^{ax+b} : \\quad \\frac{1}{a}e^{ax+b} + C"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Dérivée de $f(x) = (2x - 1)e^{-x}$ et primitive de $g(x) = x e^{-x^2}$",
+                "enonce": "1) Calculer $f'(x)$ ; 2) Trouver une primitive $G$ de $g$ sur $\\mathbb{R}$.",
+                "etapes": [
+                  "1) Produit : $f'(x) = 2e^{-x} + (2x - 1)(-e^{-x}) = (2 - 2x + 1)e^{-x} = (3 - 2x)e^{-x}$.",
+                  "2) Posons $u(x) = -x^2$, alors $u'(x) = -2x$. Donc $g(x) = -\\frac{1}{2}(-2x)e^{-x^2} = -\\frac{1}{2}u'(x)e^{u(x)}$.",
+                  "Ainsi $G(x) = -\\frac{1}{2}e^{-x^2}$."
+                ],
+                "conclusion": "$f'(x) = (3 - 2x)e^{-x}$ et $G(x) = -\\frac{1}{2}e^{-x^2}$."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Astuce de factorisation par $e^{u(x)}$ lors d’une étude de signe",
+            "contenu": [
+              "Après avoir dérivé un produit $(ax + b)e^{cx+d}$, factorisez TOUJOURS par $e^{cx+d}$ : comme $e^{cx+d} > 0$, le signe de $f'(x)$ se réduit immédiatement au signe du facteur polynomial !"
+            ],
+            "attention": "Ne jamais laisser une dérivée sous forme développée $2e^{-x} - 2xe^{-x} + e^{-x}$ : factorisez immédiatement en $(3 - 2x)e^{-x}$ pour lire le signe en une seconde."
+          }
+        ]
+      },
+      {
+        "titre": "4. Fonctions exponentielles de base $a$ ($a^x$) et fonctions puissances ($x^\\alpha$)",
+        "introduction": [
+          "Grâce à $\\exp$ et $\\ln$, on peut désormais définir rigoureusement $a^x$ pour tout réel $x$ (même irrationnel) et $x^\\alpha$ pour tout exposant réel $\\alpha$."
+        ],
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Fonction exponentielle de base $a > 0$ : $x \\mapsto a^x$",
+            "contenu": [
+              "Pour tout réel $a > 0$ et tout réel $x \\in \\mathbb{R}$, on pose $a^x = e^{x\\ln a}$. Sa dérivée vaut $(a^x)' = (\\ln a) \\cdot a^x$.",
+              "Le sens de variation dépend de la position de $a$ par rapport à $1$ : si $a > 1$ ($\\ln a > 0$), $a^x$ est strictement croissante de $0$ à $+\\infty$ ; si $0 < a < 1$ ($\\ln a < 0$), $a^x$ est strictement décroissante de $+\\infty$ à $0$."
+            ],
+            "formules": [
+              "a^x = e^{x\\ln a} \\quad (a > 0), \\qquad (a^x)' = (\\ln a)\\,a^x"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Fonctions puissances $x \\mapsto x^\\alpha$ ($\\alpha \\in \\mathbb{R}$)",
+            "contenu": [
+              "Pour tout $x > 0$ et tout $\\alpha \\in \\mathbb{R}$, on pose $x^\\alpha = e^{\\alpha\\ln x}$. Cette fonction est dérivable sur $]0 ; +\\infty[$ et vérifie $(x^\\alpha)' = \\alpha x^{\\alpha - 1}$.",
+              "On retrouve la hiérarchie fondamentale des croissances comparées en $+\\infty$ : $\\ln x \\ll x^\\alpha \\ll e^x$ (pour tout $\\alpha > 0$)."
+            ],
+            "tableau": {
+              "headers": [
+                "Fonction sur $]0 ; +\\infty[$",
+                "Dérivée",
+                "Sens de variation",
+                "Limite en $+\\infty$"
+              ],
+              "rows": [
+                [
+                  "$x^\\alpha$ ($\\alpha > 0$)",
+                  "$\\alpha x^{\\alpha - 1} > 0$",
+                  "Strictement croissante",
+                  "$+\\infty$"
+                ],
+                [
+                  "$x^\\alpha$ ($\\alpha < 0$)",
+                  "$\\alpha x^{\\alpha - 1} < 0$",
+                  "Strictement décroissante",
+                  "$0^+$"
+                ],
+                [
+                  "$a^x$ ($a > 1$)",
+                  "$(\\ln a) a^x > 0$",
+                  "Strictement croissante",
+                  "$+\\infty$"
+                ],
+                [
+                  "$a^x$ ($0 < a < 1$)",
+                  "$(\\ln a) a^x < 0$",
+                  "Strictement décroissante",
+                  "$0^+$"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Équations et inéquations exponentielles",
+        "enonce": "Résoudre dans $\\mathbb{R}$ :\n1) $e^{3x - 2} = e^{x + 4}$\n2) $e^{2x} - 4e^x + 3 = 0$\n3) $2e^x - 6 > 0$",
+        "corrige_etapes": [
+          "1) $3x - 2 = x + 4 \\iff 2x = 6 \\iff x = 3$, donc $S = \\{3\\}$.",
+          "2) Posons $X = e^x > 0$ : $X^2 - 4X + 3 = 0 \\iff (X - 1)(X - 3) = 0 \\iff X = 1$ ou $X = 3$. Ainsi $x = \\ln 1 = 0$ ou $x = \\ln 3$, donc $S = \\{0 ; \\ln 3\\}$.",
+          "3) $e^x > 3 \\iff x > \\ln 3$, donc $S = ]\\ln 3 ; +\\infty[$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calcul de limites avec croissances comparées",
+        "enonce": "Calculer :\n1) $\\lim_{x \\to +\\infty} \\frac{e^x + 2x}{2e^x - x}$\n2) $\\lim_{x \\to +\\infty} (x^2 + 1)e^{-x}$\n3) $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$",
+        "corrige_etapes": [
+          "1) Factorisation par $e^x$ : $\\frac{1 + 2\\frac{x}{e^x}}{2 - \\frac{x}{e^x}} \\xrightarrow[x \\to +\\infty]{} \\frac{1 + 0}{2 - 0} = \\frac{1}{2}$.",
+          "2) $(x^2 + 1)e^{-x} = \\frac{x^2}{e^x} + \\frac{1}{e^x} \\xrightarrow[x \\to +\\infty]{} 0 + 0 = 0$.",
+          "3) $\\frac{e^{3x} - 1}{x} = 3 \\cdot \\frac{e^{3x} - 1}{3x} \\xrightarrow[x \\to 0]{} 3 \\times 1 = 3$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Primitives avec l’exponentielle",
+        "enonce": "Déterminer une primitive sur $\\mathbb{R}$ de :\n1) $f(x) = e^{2x - 5}$\n2) $g(x) = (2x + 1)e^{x^2 + x}$\n3) $h(x) = \\frac{e^x}{e^x + 2}$",
+        "corrige_etapes": [
+          "1) $F(x) = \\frac{1}{2}e^{2x - 5}$.",
+          "2) Forme exacte $u'e^u$ avec $u(x) = x^2 + x$, donc $G(x) = e^{x^2 + x}$.",
+          "3) Forme exacte $\\frac{u'}{u}$ avec $u(x) = e^x + 2 > 0$, donc $H(x) = \\ln(e^x + 2)$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Étude complète de $f(x) = (x - 1)e^{-x}$ (type BAC S2)",
+        "enonce": "Soit $f(x) = (x - 1)e^{-x}$ sur $\\mathbb{R}$.\n1) Calculer les limites de $f$ en $-\\infty$ et en $+\\infty$ et interpréter.\n2) Calculer $f'(x)$ et dresser le tableau de variations de $f$.\n3) Déterminer l’équation de la tangente en $x_0 = 1$ et le point d’inflexion de $(\\mathcal{C}_f)$.",
+        "corrige_etapes": [
+          "1) En $-\\infty$ : $x - 1 \\to -\\infty$ et $e^{-x} \\to +\\infty$, donc $\\lim_{-\\infty} f = -\\infty$. En $+\\infty$ : $f(x) = \\frac{x}{e^x} - \\frac{1}{e^x} \\to 0^+$ (asymptote horizontale $y = 0$).",
+          "2) $f'(x) = 1 \\cdot e^{-x} + (x - 1)(-e^{-x}) = (2 - x)e^{-x}$. $f$ croît sur $]-\\infty ; 2]$ et décroît sur $[2 ; +\\infty[$, avec un maximum $f(2) = e^{-2} = \\frac{1}{e^2}$.",
+          "3) $f(1) = 0$ et $f'(1) = e^{-1}$, donc tangente $(T) : y = \\frac{1}{e}(x - 1)$. Dérivée seconde : $f''(x) = (-1 - (2 - x))e^{-x} = (x - 3)e^{-x}$, qui s’annule en changeant de signe en $x = 3$ : point d’inflexion $I\\left(3 ; \\frac{2}{e^3}\\right)$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Courbe de f(x) = (x - 1)e^(-x) avec asymptote horizontale y = 0 en +inf, maximum en (2 ; e^-2) et point d'inflexion en (3 ; 2e^-3)."
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Modélisation physique : refroidissement et décharge RC",
+        "enonce": "La tension aux bornes d’un condensateur lors de sa décharge est donnée par $u(t) = 12 e^{-0,5 t}$ (en volts, $t$ en secondes).\n1) Calculer $u(0)$ et $\\lim_{t \\to +\\infty} u(t)$.\n2) Déterminer l’instant $t_1$ où la tension est réduite de moitié ($u(t_1) = 6\\text{ V}$). (On donne $\\ln 2 \\approx 0,693$)\n3) Vérifier que $u$ est solution de l’équation différentielle $u'(t) + 0,5\\,u(t) = 0$.",
+        "corrige_etapes": [
+          "1) $u(0) = 12 e^0 = 12\\text{ V}$ et $\\lim_{t \\to +\\infty} u(t) = 0\\text{ V}$.",
+          "2) $12 e^{-0,5 t_1} = 6 \\iff e^{-0,5 t_1} = \\frac{1}{2} \\iff -0,5 t_1 = -\\ln 2 \\iff t_1 = 2\\ln 2 \\approx 1,39\\text{ s}$.",
+          "3) $u'(t) = 12(-0,5)e^{-0,5 t} = -6 e^{-0,5 t} = -0,5\\,u(t)$, donc $u'(t) + 0,5\\,u(t) = 0$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Fonction auxiliaire, TVI et étude avec exponentielle (type BAC S1)",
+        "enonce": "Soit $f(x) = x - 1 + e^{-x}$ sur $\\mathbb{R}$.\n1) Montrer que la droite $(D) : y = x - 1$ est asymptote oblique à $(\\mathcal{C}_f)$ en $+\\infty$ et préciser la position relative.\n2) Étudier les variations de $f$ et montrer que pour tout $x \\in \\mathbb{R}$, $f(x) \\ge 0$.\n3) En déduire l’inégalité $e^x \\le \\frac{1}{1 - x}$ pour tout $x < 1$.",
+        "corrige_etapes": [
+          "1) $f(x) - (x - 1) = e^{-x} \\xrightarrow[x \\to +\\infty]{} 0$, donc $(D) : y = x - 1$ est asymptote oblique en $+\\infty$. Comme $e^{-x} > 0$, $(\\mathcal{C}_f)$ est strictement au-dessus de $(D)$ sur $\\mathbb{R}$.",
+          "2) $f'(x) = 1 - e^{-x}$. $f'(x) \\ge 0 \\iff e^{-x} \\le 1 \\iff x \\ge 0$. Minimum absolu en $x = 0$ : $f(0) = -1 + 1 = 0$, donc $f(x) \\ge 0$ pour tout $x \\in \\mathbb{R}$.",
+          "3) De $x - 1 + e^{-x} \\ge 0$, on tire $e^{-x} \\ge 1 - x$. Pour $x < 1$, on a $1 - x > 0$ ; comme la fonction inverse est strictement décroissante sur $]0 ; +\\infty[$, on obtient $\\frac{1}{e^{-x}} \\le \\frac{1}{1 - x}$, c’est-à-dire $e^x \\le \\frac{1}{1 - x}$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Courbe de f(x) = x - 1 + e^(-x) tangente à l'axe (Ox) en O(0;0) et au-dessus de son asymptote oblique y = x - 1 en +inf."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Pour tout réel $x$, que vaut $e^{-x} \\times e^{3x}$ ?",
+        "options": [
+          "$e^{-3x^2}$",
+          "$e^{2x}$",
+          "$e^{4x}$",
+          "$2e^x$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$e^a \\cdot e^b = e^{a+b}$, donc $e^{-x + 3x} = e^{2x}$."
+      },
+      {
+        "question": "Quelles sont les solutions réelles de $e^x = -2$ ?",
+        "options": [
+          "$\\ln(-2)$",
+          "$-\\ln 2$",
+          "Aucune solution ($S = \\varnothing$)",
+          "$e^{-2}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$e^x$ est strictement positif pour tout $x \\in \\mathbb{R}$, donc $e^x = -2$ n’a aucune solution."
+      },
+      {
+        "question": "Que vaut $\\lim_{x \\to -\\infty} e^x$ ?",
+        "options": [
+          "$-\\infty$",
+          "$0$",
+          "$1$",
+          "$+\\infty$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\lim_{x \\to -\\infty} e^x = 0^+$ (asymptote horizontale $y = 0$)."
+      },
+      {
+        "question": "Que vaut $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3}$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$+\\infty$",
+          "$3$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par croissance comparée, $e^x$ l’emporte toujours sur $x^n$ en $+\\infty$."
+      },
+      {
+        "question": "Que vaut $\\lim_{x \\to -\\infty} x^2 e^x$ ?",
+        "options": [
+          "$+\\infty$",
+          "$-\\infty$",
+          "$0$",
+          "$1$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par croissance comparée en $-\\infty$, $\\lim_{x \\to -\\infty} x^n e^x = 0$."
+      },
+      {
+        "question": "Que vaut $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$e$",
+          "$+\\infty$"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est le taux d’accroissement de $\\exp$ en $0$, qui tend vers $\\exp'(0) = e^0 = 1$."
+      },
+      {
+        "question": "Quelle est la dérivée de $f(x) = e^{-2x + 1}$ ?",
+        "options": [
+          "$e^{-2x + 1}$",
+          "$-2e^{-2x + 1}$",
+          "$-\\frac{1}{2}e^{-2x + 1}$",
+          "$(-2x + 1)e^{-2x}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(e^u)' = u'e^u = -2e^{-2x + 1}$."
+      },
+      {
+        "question": "Une primitive de $f(x) = e^{4x}$ sur $\\mathbb{R}$ est :",
+        "options": [
+          "$4e^{4x}$",
+          "$e^{4x}$",
+          "$\\frac{1}{4}e^{4x}$",
+          "$\\frac{e^{4x+1}}{4x+1}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\left(\\frac{1}{4}e^{4x}\\right)' = \\frac{1}{4} \\cdot 4e^{4x} = e^{4x}$."
+      },
+      {
+        "question": "Quelle inégalité de convexité est vraie pour tout $x \\in \\mathbb{R}$ ?",
+        "options": [
+          "$e^x \\le x + 1$",
+          "$e^x \\ge x + 1$",
+          "$e^x \\ge x^2$",
+          "$e^x \\le 1 - x$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\exp''(x) = e^x > 0$ : la courbe de $\\exp$ est toujours au-dessus de sa tangente en $0$ ($y = x + 1$)."
+      },
+      {
+        "question": "Comment est définie $2^x$ pour tout réel $x \\in \\mathbb{R}$ ?",
+        "options": [
+          "$e^{2\\ln x}$",
+          "$e^{x\\ln 2}$",
+          "$2e^x$",
+          "$\\ln(2x)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pour tout $a > 0$, $a^x = e^{x\\ln a}$, donc $2^x = e^{x\\ln 2}$."
+      },
+      {
+        "question": "Quelle est la dérivée de $x \\mapsto 3^x$ sur $\\mathbb{R}$ ?",
+        "options": [
+          "$x 3^{x-1}$",
+          "$3^x$",
+          "$(\\ln 3) 3^x$",
+          "$\\frac{3^x}{\\ln 3}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$(3^x)' = (e^{x\\ln 3})' = (\\ln 3) e^{x\\ln 3} = (\\ln 3) 3^x$."
+      },
+      {
+        "question": "Quel est le sens de variation de $f(x) = (0,5)^x$ sur $\\mathbb{R}$ ?",
+        "options": [
+          "Strictement croissante",
+          "Strictement décroissante",
+          "Constante",
+          "Décroissante puis croissante"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme $0 < 0,5 < 1$, $\\ln(0,5) < 0$, donc $f'(x) = \\ln(0,5)(0,5)^x < 0$ : strictement décroissante."
       }
     ],
     "fiche_memo": [
-      "La fonction exponentielle est définie sur $\\mathbb{R}$ à valeurs dans $]0, ; +\\infty[$. Elle est notée $x \\mapsto e^x$.",
-      "Relation fondamentale : $e^x = y \\iff x = \\ln(y)$ pour tout $y > 0$.",
-      "Propriété analytique majeure : $(e^x)' = e^x$. La fonction est sa propre dérivée.",
-      "Croissances comparées en $+\\infty$ : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^n} = +\\infty$ pour tout entier $n$.",
-      "Limites aux bornes : $\\lim_{x \\to +\\infty} e^x = +\\infty$ et $\\lim_{x \\to -\\infty} e^x = 0$.",
-      "Fonctions puissances : $x^\\alpha = e^{\\alpha \\ln(x)}$ pour $x > 0$, avec pour dérivée $(x^\\alpha)' = \\alpha x^{\\alpha - 1}$.",
-      "Exponentielle de base $a$ ($a > 0$) : $a^x = e^{x \\ln(a)}$, avec pour dérivée $(a^x)' = \\ln(a)a^x$."
+      "$\\exp : \\mathbb{R} \\to ]0 ; +\\infty[$ est la réciproque de $\\ln$ : $e^x > 0$, $e^0 = 1$, $(e^x)' = e^x$.",
+      "Algèbre : $e^{a+b} = e^a e^b$, $e^{a-b} = \\frac{e^a}{e^b}$, $e^{-a} = \\frac{1}{e^a}$, $(e^a)^n = e^{na}$.",
+      "Limites clés : $\\lim_{-\\infty} e^x = 0$, $\\lim_{+\\infty} \\frac{e^x}{x^n} = +\\infty$, $\\lim_{-\\infty} x^n e^x = 0$, $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$.",
+      "Convexité : $\\forall x \\in \\mathbb{R},\\; e^x \\ge x + 1$.",
+      "Dérivée et primitive : $(e^u)' = u'e^u$ ; primitive de $u'e^u$ : $e^u + C$.",
+      "Base $a > 0$ : $a^x = e^{x\\ln a}$ ; Puissance $\\alpha \\in \\mathbb{R}$ : $x^\\alpha = e^{\\alpha\\ln x}$ ($x > 0$)."
     ],
     "lexique": [
       {
-        "terme": "Bijection réciproque",
-        "definition": "Fonction qui inverse une bijection donnée en associant à chaque image son antécédent unique."
+        "terme": "Fonction exponentielle ($\\exp$)",
+        "definition": "Bijection réciproque de $\\ln$, définie sur $\\mathbb{R}$, strictement positive et égale à sa propre dérivée."
+      },
+      {
+        "terme": "Changement de variable $X = e^x$",
+        "definition": "Technique ramenant une équation polynomiale en $e^x$ à une équation algébrique en $X > 0$."
       },
       {
         "terme": "Croissances comparées",
-        "definition": "Étude comparative du comportement asymptotique de fonctions telles que l'exponentielle, le logarithme et les puissances en l'infini."
+        "definition": "Hiérarchie en $+\\infty$ : $\\ln x \\ll x^\\alpha \\ll e^x$ pour tout $\\alpha > 0$."
       },
       {
-        "terme": "Fonction exponentielle",
-        "definition": "Unique fonction dérivable sur $\\mathbb{R}$ égale à sa dérivée et valant 1 en 0."
+        "terme": "Convexité de $\\exp$",
+        "definition": "Propriété issue de $\\exp''(x) = e^x > 0$, impliquant $e^x \\ge x + 1$ sur $\\mathbb{R}$."
       },
       {
-        "terme": "Fonction puissance",
-        "definition": "Fonction de la forme $x \\mapsto x^\\alpha$ définie sur l'intervalle ouvert $]0, ; +\\infty[$ pour un réel $\\alpha$ quelconque."
+        "terme": "Exponentielle de base $a$",
+        "definition": "Fonction $x \\mapsto a^x = e^{x\\ln a}$ définie pour $a > 0$ et $x \\in \\mathbb{R}$."
       },
       {
-        "terme": "Asymptote",
-        "definition": "Droite vers laquelle la courbe représentative d'une fonction se rapproche indéfiniment lorsque l'abscisse ou l'ordonnée tend vers l'infini."
+        "terme": "Fonction puissance $x^\\alpha$",
+        "definition": "Fonction définie sur $]0 ; +\\infty[$ par $x^\\alpha = e^{\\alpha\\ln x}$ pour tout exposant réel $\\alpha$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété clé",
+        "front": "Pourquoi factoriser systématiquement par $e^{u(x)}$ dans une dérivée ?",
+        "back": "Parce que $e^{u(x)} > 0$ pour tout $x$ : le signe de $f'(x)$ est immédiatement celui du facteur restant."
+      },
+      {
+        "tag": "Croissances comparées",
+        "front": "Que valent $\\lim_{+\\infty} \\frac{e^x}{x^n}$ et $\\lim_{-\\infty} x^n e^x$ ($n > 0$) ?",
+        "back": "$\\lim_{+\\infty} \\frac{e^x}{x^n} = +\\infty$ et $\\lim_{-\\infty} x^n e^x = 0$."
+      },
+      {
+        "tag": "Limite en 0",
+        "front": "Que vaut $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ ?",
+        "back": "$1$ (c’est le nombre dérivé de $\\exp$ en $0$)."
+      },
+      {
+        "tag": "Primitives",
+        "front": "Quelle est une primitive de $e^{ax + b}$ ($a \\neq 0$) ?",
+        "back": "$\\frac{1}{a}e^{ax + b} + C$."
+      },
+      {
+        "tag": "Convexité",
+        "front": "Quelle inégalité lie $e^x$ et $x + 1$ sur $\\mathbb{R}$ ?",
+        "back": "Pour tout $x \\in \\mathbb{R}$, $e^x \\ge x + 1$ (avec égalité seulement en $x = 0$)."
+      },
+      {
+        "tag": "Base a",
+        "front": "Comment dériver $a^x$ ($a > 0$) ?",
+        "back": "Comme $a^x = e^{x\\ln a}$, on a $(a^x)' = (\\ln a)\\,a^x$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la fonction exponentielle, bijection réciproque du logarithme népérien, de ses propriétés algébriques et analytiques, des croissances comparées et des fonctions puissances."
+    }
   },
   {
     "id": "tle-maths-06-calcul-integral",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 6,
     "titre_chapitre": "Calcul intégral : primitives, IPP et aires",
-    "duree_heures": 8,
+    "resume_court": "Définition de l’intégrale $\\int_a^b f(t)\\,dt = F(b) - F(a)$, linéarité, relation de Chasles, positivité et inégalité de la moyenne, intégration par parties (IPP), calcul d’aires (en unités d’aire et en $\\text{cm}^2$) et suites d’intégrales.",
+    "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Calculer des intégrales à l'aide de primitives.",
-      "Appliquer les propriétés fondamentales : linéarité, relation de Chasles, positivité.",
-      "Maîtriser la technique de l'intégration par parties (IPP).",
-      "Calculer des aires de domaines plans délimités par des courbes et des volumes de solides de révolution."
+      "Calculer une intégrale définie à l’aide d’une primitive et appliquer les propriétés fondamentales (linéarité, relation de Chasles, positivité, encadrement).",
+      "Maîtriser la formule d’intégration par parties (IPP) et choisir judicieusement $u$ et $v'$ (règle ALPES).",
+      "Calculer l’aire d’un domaine plan délimité par une ou deux courbes en tenant compte du signe et de l’unité d’aire (u.a. en $\\text{cm}^2$).",
+      "Calculer la valeur moyenne d’une fonction sur $[a ; b]$ et étudier une suite d’intégrales $I_n$ (monotonie, encadrement, récurrence par IPP)."
     ],
     "prerequis": [
-      "Notion de dérivée et calcul de dérivées usuelles.",
-      "Calcul de primitives des fonctions usuelles.",
-      "Continuité d'une fonction sur un intervalle."
+      "Tableau complet des primitives usuelles et composées (Chapitre 3).",
+      "Dérivation et primitives de $\\ln$ et $\\exp$ (Chapitres 4 et 5).",
+      "Étude du signe d’une fonction et position relative de deux courbes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $F$ est une primitive de $f$ sur $[a ; b]$, que vaut $\\int_a^b f(t)\\,dt$ ?",
+        "options": [
+          "$F(a) - F(b)$",
+          "$F(b) - F(a)$",
+          "$f(b) - f(a)$",
+          "$F'(b) - F'(a)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par définition, $\\int_a^b f(t)\\,dt = [F(t)]_a^b = F(b) - F(a)$ (borne du haut moins borne du bas)."
+      },
+      {
+        "question": "Que vaut $\\int_0^2 3x^2\\,dx$ ?",
+        "options": [
+          "$6$",
+          "$8$",
+          "$12$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une primitive de $3x^2$ est $x^3$, donc $[x^3]_0^2 = 2^3 - 0^3 = 8$."
+      },
+      {
+        "question": "Si le repère orthogonal a pour unités $2\\text{ cm}$ sur $(Ox)$ et $3\\text{ cm}$ sur $(Oy)$, que vaut $1$ unité d’aire (1 u.a.) ?",
+        "options": [
+          "$5\\text{ cm}^2$",
+          "$6\\text{ cm}^2$",
+          "$1\\text{ cm}^2$",
+          "$1,5\\text{ cm}^2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$1\\text{ u.a.} = \\|\\vec{i}\\| \\times \\|\\vec{j}\\| = 2 \\times 3 = 6\\text{ cm}^2$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Primitives et intégrale d'une fonction continue",
-        "explication_complete": [
-          "Soit $f$ une fonction continue sur un intervalle $I$ et soit $a$ un réel de $I$. La fonction $F$ définie sur $I$ par $F(x) = \bigintssss_a^x f(t) dt$ est l'unique primitive de $f$ sur $I$ qui s'annule en $a$.",
-          "Cette relation fait le lien fondamental entre le calcul différentiel et le calcul intégral. Pour toute fonction $f$ continue sur $[a, b]$ et toute primitive $F$ de $f$ sur cet intervalle, l'intégrale de $a$ à $b$ de $f(t) dt$ est égale à $F(b) - F(a)$."
+        "titre": "1. Définition et propriétés fondamentales de l’intégrale",
+        "introduction": [
+          "L’intégrale d’une fonction continue sur $[a ; b]$ généralise la notion de somme et permet de mesurer avec exactitude des aires sous courbes, des volumes, des travaux de forces ou des probabilités."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Théorème fondamental de l'analyse",
-            "contenu": "Soit $f$ une fonction continue sur un intervalle $[a, b]$ et $F$ une primitive quelconque de $f$ sur $[a, b]$. Alors : $$\\int_a^b f(t) dt = [F(t)]_a^b = F(b) - F(a)$$"
+            "numero": "1.1",
+            "titre": "Définition et indépendance vis-à-vis de la primitive et de la variable",
+            "contenu": [
+              "Soit $f$ une fonction continue sur un intervalle $I$, et soient $a, b \\in I$. On appelle intégrale de $a$ à $b$ de $f$ le nombre réel $\\int_a^b f(t)\\,dt = F(b) - F(a)$, où $F$ est une primitive quelconque de $f$ sur $I$.",
+              "Ce nombre ne dépend pas du choix de la primitive $F$ (car la constante $C$ s’élimine dans $(F(b)+C) - (F(a)+C)$) ni du nom de la variable d’intégration (variable muette : $\\int_a^b f(t)\\,dt = \\int_a^b f(x)\\,dx$).",
+              "Cas particuliers immédiats : $\\int_a^a f(t)\\,dt = 0$ et $\\int_b^a f(t)\\,dt = -\\int_a^b f(t)\\,dt$."
+            ],
+            "formules": [
+              "\\int_a^b f(t)\\,dt = \\big[F(t)\\big]_a^b = F(b) - F(a)",
+              "\\int_a^b (\\alpha f + \\beta g)(t)\\,dt = \\alpha \\int_a^b f(t)\\,dt + \\beta \\int_a^b g(t)\\,dt",
+              "\\int_a^c f(t)\\,dt + \\int_c^b f(t)\\,dt = \\int_a^b f(t)\\,dt \\quad \\text{(Relation de Chasles)}"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Calcul d'une intégrale par recherche de primitive",
-            "contenu": "Pour calculer l'intégrale d'une fonction sur un segment, on cherche d'abord une primitive de cette fonction en s'aidant du tableau des dérivées usuelles, puis on évalue la variation de cette primitive entre les bornes supérieure et inférieure."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul simple avec la fonction exponentielle",
-            "contenu": "Calculons l'intégrale $I = \\int_0^{\\ln(2)} e^{2t} dt$.",
-            "conclusion": "Une primitive de $t \\mapsto e^{2t}$ est $t \\mapsto \\frac{1}{2}e^{2t}$. Ainsi, $I = \\left[ \\frac{1}{2}e^{2t} \\right]_0^{\\ln(2)} = \\frac{1}{2}e^{2\\ln(2)} - \\frac{1}{2}e^{0} = \\frac{1}{2}(4) - \\frac{1}{2}(1) = \\frac{3}{2}$."
+            "numero": "1.2",
+            "titre": "Positivité, comparaison et inégalité de la moyenne",
+            "contenu": [
+              "Lorsque $a \\le b$ (bornes dans l’ordre croissant !), l’intégration conserve l’ordre : si $f \\ge 0$ sur $[a ; b]$, alors $\\int_a^b f(t)\\,dt \\ge 0$ ; si $f \\le g$ sur $[a ; b]$, alors $\\int_a^b f(t)\\,dt \\le \\int_a^b g(t)\\,dt$.",
+              "Inégalité de la moyenne : si $m \\le f(t) \\le M$ pour tout $t \\in [a ; b]$ (avec $a < b$), alors $m(b - a) \\le \\int_a^b f(t)\\,dt \\le M(b - a)$. Le nombre $\\mu = \\frac{1}{b - a} \\int_a^b f(t)\\,dt$ s’appelle la valeur moyenne de $f$ sur $[a ; b]$."
+            ],
+            "formules": [
+              "a \\le b \\text{ et } m \\le f(t) \\le M \\implies m(b - a) \\le \\int_a^b f(t)\\,dt \\le M(b - a)",
+              "\\mu = \\frac{1}{b - a} \\int_a^b f(t)\\,dt, \\qquad \\left|\\int_a^b f(t)\\,dt\\right| \\le \\int_a^b |f(t)|\\,dt \\quad (a \\le b)"
+            ],
+            "attention": "Les propriétés de positivité et de comparaison exigent impérativement que $a \\le b$ ! Si $a > b$, le sens de l’inégalité est inversé."
           }
-        ],
-        "formules": [
-          "\\int_a^b f(t) dt = F(b) - F(a)",
-          "\\int_a^b (\\alpha f(t) + \\beta g(t)) dt = \\alpha \\int_a^b f(t) dt + \\beta \\int_a^b g(t) dt"
         ]
       },
       {
-        "titre": "2. Propriétés fondamentales de l'intégrale",
-        "explication_complete": [
-          "Les propriétés algébriques et topologiques de l'intégrale permettent de simplifier grandement le calcul sur des domaines complexes ou par morceaux.",
-          "La relation de Chasles permet de couper l'intervalle d'intégration en plusieurs sous-intervalles, ce qui est particulièrement utile pour l'étude des fonctions définies par morceaux ou en valeur absolue.",
-          "La positivité et l'inégalité de la moyenne permettent d'encadrer des intégrales complexes sans nécessairement pouvoir expliciter une primitive."
+        "titre": "2. Intégration par parties (IPP)",
+        "introduction": [
+          "Lorsqu’on doit intégrer un produit comme $x e^x$, $\\ln x$, $x\\ln x$ ou $x\\cos x$, aucune primitive directe n’est dans le tableau : on utilise alors la formule d’intégration par parties, véritable pilier du BAC S1/S2."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Relation de Chasles",
-            "contenu": "Pour tous réels $a, b, c$ d'un intervalle $I$ et pour toute fonction $f$ continue sur $I$ : $$\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt$$"
+            "numero": "2.1",
+            "titre": "Théorème d’intégration par parties et démonstration",
+            "contenu": [
+              "Si $u$ et $v$ sont deux fonctions dérivables sur $[a ; b]$ à dérivées $u'$ et $v'$ continues sur $[a ; b]$, alors :",
+              "$\\int_a^b u(t) v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t) v(t)\\,dt$."
+            ],
+            "formules": [
+              "\\int_a^b u(t)\\,v'(t)\\,dt = \\big[u(t)\\,v(t)\\big]_a^b - \\int_a^b u'(t)\\,v(t)\\,dt"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la formule d’intégration par parties",
+              "etapes": [
+                "Pour tout $t \\in [a ; b]$, la dérivée du produit $u \\cdot v$ vaut $(uv)'(t) = u'(t)v(t) + u(t)v'(t)$.",
+                "En isolant $u(t)v'(t)$, on a $u(t)v'(t) = (uv)'(t) - u'(t)v(t)$.",
+                "On intègre les deux membres entre $a$ et $b$ (les fonctions étant continues sur $[a ; b]$) : $\\int_a^b u(t)v'(t)\\,dt = \\int_a^b (uv)'(t)\\,dt - \\int_a^b u'(t)v(t)\\,dt$.",
+                "Comme $uv$ est une primitive de $(uv)'$, le premier terme vaut $[u(t)v(t)]_a^b$."
+              ],
+              "conclusion": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Inversion des bornes",
-            "contenu": "Permuter les bornes d'intégration change le signe de l'intégrale : $\\int_b^a f(t) dt = -\\int_a^b f(t) dt$. En particulier, $\\int_a^a f(t) dt = 0$."
+            "numero": "2.2",
+            "titre": "Comment choisir $u$ et $v'$ à coup sûr (Règle LPE)",
+            "contenu": [
+              "Pour que la nouvelle intégrale $\\int u'v$ soit plus simple que $\\int uv'$, on choisit pour $u$ la fonction qui se SIMPLIFIE en dérivant : en priorité $\\ln$ (qui devient $\\frac{1}{x}$), puis les polynômes (dont le degré baisse), et on laisse $\\exp$, $\\cos$, $\\sin$ pour $v'$ !"
+            ],
+            "tableau": {
+              "headers": [
+                "Type d’intégrale",
+                "Choix de $u(t)$ (à dériver)",
+                "Choix de $v'(t)$ (à primitiver)"
+              ],
+              "rows": [
+                [
+                  "$\\int P(t)\\ln(t)\\,dt$ ou $\\int \\ln(t)\\,dt$",
+                  "$u(t) = \\ln(t)$",
+                  "$v'(t) = P(t)$ (ou $1$)"
+                ],
+                [
+                  "$\\int P(t)e^{at}\\,dt$",
+                  "$u(t) = P(t)$",
+                  "$v'(t) = e^{at}$"
+                ],
+                [
+                  "$\\int P(t)\\cos(at)\\,dt$ ou $\\sin(at)$",
+                  "$u(t) = P(t)$",
+                  "$v'(t) = \\cos(at)$ ou $\\sin(at)$"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Exemple 1 (Classique BAC) : $I = \\int_1^e \\ln(t)\\,dt$",
+                "enonce": "Calculer $I = \\int_1^e \\ln(t)\\,dt$ par intégration par parties.",
+                "etapes": [
+                  "On écrit $\\ln(t) = 1 \\times \\ln(t)$ et on pose $u(t) = \\ln t$ ($u'(t) = \\frac{1}{t}$) et $v'(t) = 1$ ($v(t) = t$).",
+                  "$I = [t\\ln t]_1^e - \\int_1^e \\frac{1}{t} \\cdot t\\,dt = (e\\ln e - 1\\ln 1) - \\int_1^e 1\\,dt$.",
+                  "$I = e - [t]_1^e = e - (e - 1) = 1$."
+                ],
+                "conclusion": "$\\int_1^e \\ln(t)\\,dt = 1$ (et une primitive de $\\ln x$ est $x\\ln x - x$)."
+              },
+              {
+                "titre": "Exemple 2 : $J = \\int_0^1 t e^t\\,dt$",
+                "enonce": "Calculer $J = \\int_0^1 t e^t\\,dt$.",
+                "etapes": [
+                  "Posons $u(t) = t$ ($u'(t) = 1$) et $v'(t) = e^t$ ($v(t) = e^t$).",
+                  "$J = [t e^t]_0^1 - \\int_0^1 e^t\\,dt = (1 \\cdot e^1 - 0) - [e^t]_0^1 = e - (e - 1) = 1$."
+                ],
+                "conclusion": "$J = 1$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\int_a^b f(t) dt = \\int_a^c f(t) dt + \\int_c^b f(t) dt",
-          "\\text{Si } f \\ge 0 \\text{ sur } [a, b], \\text{ alors } \\int_a^b f(t) dt \\ge 0"
         ]
       },
       {
-        "titre": "3. Intégration par parties (IPP)",
-        "explication_complete": [
-          "L'intégration par parties est la méthode dérivée de la formule de dérivation d'un produit de fonctions. Elle s'applique lorsque l'intégrale à calculer se présente sous la forme du produit d'une fonction et de la dérivée d'une autre.",
-          "Soit $u$ et $v$ deux fonctions dérivables sur un intervalle $[a, b]$, dont les dérivées $u'$ and $v'$ sont continues sur $[a, b]$. La formule fondamentale s'écrit à partir de la règle de dérivation $(uv)' = u'v + uv'$."
+        "titre": "3. Calcul d’aires planes et unités d’aire",
+        "introduction": [
+          "La toute dernière question d’un problème d’analyse au Baccalauréat sénégalais est presque toujours un calcul d’aire délimitée par la courbe $(\\mathcal{C}_f)$, une asymptote et deux droites verticales $x = a$ et $x = b$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Formule d'intégration par parties",
-            "contenu": "$$\\int_a^b u(t)v'(t) dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t) dt$$"
+            "numero": "3.1",
+            "titre": "Aire sous une courbe et aire entre deux courbes",
+            "contenu": [
+              "Une aire est TOUJOURS un nombre POSITIF ou nul ! Si $f(x) \\ge 0$ sur $[a ; b]$, l’aire du domaine compris entre $(\\mathcal{C}_f)$, l’axe $(Ox)$, $x = a$ et $x = b$ vaut $\\mathcal{A} = \\int_a^b f(x)\\,dx$ (en unités d’aire). Si $f(x) \\le 0$ sur $[a ; b]$, elle vaut $\\mathcal{A} = -\\int_a^b f(x)\\,dx = \\int_a^b |f(x)|\\,dx$.",
+              "Plus généralement, l’aire entre deux courbes $(\\mathcal{C}_f)$ et $(\\mathcal{C}_g)$ sur $[a ; b]$ lorsque $(\\mathcal{C}_f)$ est AU-DESSUS de $(\\mathcal{C}_g)$ ($f(x) \\ge g(x)$) vaut : $\\mathcal{A} = \\left(\\int_a^b [f(x) - g(x)]\\,dx\\right) \\times \\text{u.a.}$"
+            ],
+            "formules": [
+              "\\mathcal{A} = \\left(\\int_a^b |f(x) - g(x)|\\,dx\\right) \\times \\|\\vec{i}\\| \\cdot \\|\\vec{j}\\| \\quad (\\text{en cm}^2)"
+            ],
+            "attention": "Piège classique du BAC : oublier de multiplier le résultat de l’intégrale par l’unité d’aire ($1\\text{ u.a.} = \\|\\vec{i}\\| \\times \\|\\vec{j}\\|$) lorsque l’énoncé précise « unité graphique : $2\\text{ cm}$ » (alors $1\\text{ u.a.} = 4\\text{ cm}^2$ !)."
           },
           {
-            "type": "METHODE",
-            "titre": "Choix de u et v'",
-            "contenu": "Pour calculer $\\int P(x)e^{x}dx$, on pose généralement $u(x) = P(x)$ (polynôme à dériver pour abaisser son degré) et $v'(x) = e^x$. Pour les fonctions logarithmes ou trigonométriques inverses, on pose $u(x) = \\ln(x)$. "
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de $\\int_0^1 x e^x dx$",
-            "contenu": "On pose $u(x) = x$ d'où $u'(x) = 1$, et $v'(x) = e^x$ d'où $v(x) = e^x$.",
-            "conclusion": "$\\int_0^1 x e^x dx = [x e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx = (1 \\cdot e^1 - 0) - [e^x]_0^1 = e - (e - 1) = 1$."
+            "numero": "3.2",
+            "titre": "Fonction définie par une intégrale $G(x) = \\int_a^x f(t)\\,dt$",
+            "contenu": [
+              "Si $f$ est continue sur un intervalle $I$ contenant $a$, alors la fonction $G(x) = \\int_a^x f(t)\\,dt$ est l’UNIQUE primitive de $f$ sur $I$ qui s’annule en $a$. En particulier, $G$ est dérivable sur $I$, $G'(x) = f(x)$ et $G(a) = 0$."
+            ],
+            "formules": [
+              "G(x) = \\int_a^x f(t)\\,dt \\implies G'(x) = f(x) \\quad \\text{et} \\quad G(a) = 0"
+            ]
           }
-        ],
-        "formules": [
-          "\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v"
         ]
       },
       {
-        "titre": "4. Calcul d'aires et de volumes de révolution",
-        "explication_complete": [
-          "Géométriquement, si $f$ est une fonction continue et positive sur $[a, b]$, l'intégrale $\\int_a^b f(x) dx$ représente l'aire, exprimée en unités d'aire (u.a.), du domaine délimité par la courbe représentative de $f$, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$.",
-          "Pour le calcul de l'aire entre deux courbes de fonctions $f$ et $g$ telles que $f \\ge g$ sur $[a, b]$, on intègre la différence $f - g$. Le volume d'un solide engendré par la rotation de la courbe autour de l'axe des abscisses s'obtient par la formule $\\pi \\int_a^b [f(x)]^2 dx$."
+        "titre": "4. Suites définies par une intégrale $I_n$",
+        "introduction": [
+          "En Terminale S1 et S2, l’étude d’une suite d’intégrales $I_n = \\int_a^b f_n(t)\\,dt$ combine tous les outils du chapitre : signe, monotonie, encadrement par les gendarmes et relation de récurrence par IPP."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Aire entre deux courbes",
-            "contenu": "L'aire du domaine compris entre les courbes de $f$ et $g$ ($f \\ge g$) et les droites $x=a$ et $x=b$ est donnée par : $$\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx \\text{ (en u.a.)}$$"
+            "numero": "4.1",
+            "titre": "Méthode standard d’étude d’une suite d’intégrales",
+            "contenu": [
+              "Pour étudier $I_n = \\int_a^b f_n(t)\\,dt$, on n’essaie PAS de calculer explicitement $I_n$ (souvent impossible) : on travaille directement sous le signe intégral en utilisant la linéarité et la comparaison."
+            ],
+            "methode": {
+              "titre": "Les 4 réflexes sur une suite d’intégrales $I_n$",
+              "etapes": [
+                "1. Positivité : vérifier $f_n(t) \\ge 0$ sur $[a ; b]$ ($a \\le b$) pour conclure $I_n \\ge 0$.",
+                "2. Monotonie : étudier le signe de $f_{n+1}(t) - f_n(t)$ sur $[a ; b]$ pour trouver le signe de $I_{n+1} - I_n$.",
+                "3. Convergence : une suite décroissante et minorée par $0$ converge vers une limite $\\ell \\ge 0$.",
+                "4. Limite par encadrement : encadrer $f_n(t)$ par une fonction simple (ex. $0 \\le f_n(t) \\le M t^n$), intégrer entre $a$ et $b$, puis appliquer le théorème des gendarmes."
+              ]
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Exemple résolu complet sur $I_n = \\int_0^1 t^n e^{-t}\\,dt$",
+            "contenu": [
+              "Ce grand classique du Baccalauréat illustre à la fois la monotonie, l’encadrement et la relation de récurrence obtenue par intégration par parties."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple type BAC S1 : $I_n = \\int_0^1 t^n e^{-t}\\,dt$",
+                "enonce": "1) Montrer que $(I_n)$ est positive, décroissante et converge vers $0$.\n2) Établir une relation de récurrence entre $I_{n+1}$ et $I_n$.",
+                "etapes": [
+                  "1) Pour $t \\in [0 ; 1]$, $t^n e^{-t} \\ge 0$, donc $I_n \\ge 0$. De plus $I_{n+1} - I_n = \\int_0^1 t^n(t - 1)e^{-t}\\,dt \\le 0$ (car $t - 1 \\le 0$), donc $(I_n)$ est décroissante.",
+                  "Encadrement : sur $[0 ; 1]$, $0 < e^{-t} \\le 1 \\implies 0 \\le t^n e^{-t} \\le t^n \\implies 0 \\le I_n \\le \\int_0^1 t^n\\,dt = \\frac{1}{n + 1}$. Par les gendarmes, $\\lim_{n \\to +\\infty} I_n = 0$.",
+                  "2) IPP sur $I_{n+1}$ avec $u(t) = t^{n+1}$ ($u'(t) = (n+1)t^n$) et $v'(t) = e^{-t}$ ($v(t) = -e^{-t}$) : $I_{n+1} = [-t^{n+1}e^{-t}]_0^1 + (n+1)\\int_0^1 t^n e^{-t}\\,dt = -e^{-1} + (n+1)I_n$."
+                ],
+                "conclusion": "$\\lim_{n \\to +\\infty} I_n = 0$ et $I_{n+1} = (n + 1)I_n - \\frac{1}{e}$."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\mathcal{A} = \\int_a^b |f(x) - g(x)| dx",
-          "\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx"
         ]
       }
     ],
@@ -50067,260 +51368,549 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul direct de primitives et intégrales usuelles",
-        "enonce": "Calculer les intégrales suivantes : $A = \\int_1^e \\frac{\\ln(x)}{x} dx$ et $B = \\int_0^{\\frac{\\pi}{2}} \\sin(2x) dx$.",
+        "titre": "Calcul direct d’intégrales usuelles",
+        "enonce": "Calculer les intégrales suivantes :\n1) $A = \\int_1^3 (2x - 1)\\,dx$\n2) $B = \\int_0^1 \\frac{2x}{x^2 + 1}\\,dx$\n3) $C = \\int_0^{\\pi/2} \\sin(2x)\\,dx$",
         "corrige_etapes": [
-          "Pour l'intégrale A, on remarque que la fonction à intégrer est de la forme $u'u$ avec $u(x) = \\ln(x)$ et $u'(x) = \\frac{1}{x}$.",
-          "Une primitive de $\\frac{\\ln(x)}{x}$ est donc $\\frac{1}{2}(\\ln(x))^2$.",
-          "On évalue entre 1 et $e$ : $A = \\left[ \\frac{1}{2}(\\ln(x))^2 \\right]_1^e = \\frac{1}{2}(\\ln(e))^2 - \\frac{1}{2}(\\ln(1))^2 = \\frac{1}{2}(1)^2 - 0 = \\frac{1}{2}$.",
-          "Pour l'intégrale B, une primitive de $\\sin(2x)$ est $-\\frac{1}{2}\\cos(2x)$.",
-          "On évalue entre $0$ et $\\frac{\\pi}{2}$ : $B = \\left[ -\\frac{1}{2}\\cos(2x) \\right]_0^{\\frac{\\pi}{2}} = -\\frac{1}{2}\\cos(\\pi) - \\left(-\\frac{1}{2}\\cos(0)\\right) = -\\frac{1}{2}(-1) + \\frac{1}{2}(1) = 1$."
+          "1) $A = [x^2 - x]_1^3 = (9 - 3) - (1 - 1) = 6$.",
+          "2) Forme $\\frac{u'}{u}$ avec $u(x) = x^2 + 1 > 0$ : $B = [\\ln(x^2 + 1)]_0^1 = \\ln 2 - \\ln 1 = \\ln 2$.",
+          "3) $C = \\left[-\\frac{1}{2}\\cos(2x)\\right]_0^{\\pi/2} = -\\frac{1}{2}(\\cos\\pi - \\cos 0) = -\\frac{1}{2}(-1 - 1) = 1$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Utilisation de l'intégration par parties",
-        "enonce": "Soit $I = \\int_0^1 (x+1)e^x dx$. Calculer la valeur exacte de $I$ à l'aide d'une intégration par parties.",
+        "type": "Application",
+        "titre": "Intégration par parties simple",
+        "enonce": "Calculer par intégration par parties :\n1) $I = \\int_0^1 (2x + 1)e^x\\,dx$\n2) $J = \\int_1^e x\\ln x\\,dx$",
         "corrige_etapes": [
-          "On pose $u(x) = x+1$ et $v'(x) = e^x$.",
-          "On dérive $u$ et on intègre $v'$ : $u'(x) = 1$ et $v(x) = e^x$.",
-          "On applique la formule d'intégration par parties : $I = [(x+1)e^x]_0^1 - \\int_0^1 1 \\cdot e^x dx$.",
-          "On calcule le crochet : $[(x+1)e^x]_0^1 = (1+1)e^1 - (0+1)e^0 = 2e - 1$.",
-          "On calcule la nouvelle intégrale : $\\int_0^1 e^x dx = [e^x]_0^1 = e - 1$.",
-          "On assemble les résultats : $I = 2e - 1 - (e - 1) = e$."
+          "1) $u(x) = 2x + 1$ ($u' = 2$), $v'(x) = e^x$ ($v = e^x$) : $I = [(2x + 1)e^x]_0^1 - 2\\int_0^1 e^x\\,dx = (3e - 1) - 2(e - 1) = e + 1$.",
+          "2) $u(x) = \\ln x$ ($u' = \\frac{1}{x}$), $v'(x) = x$ ($v = \\frac{x^2}{2}$) : $J = \\left[\\frac{x^2}{2}\\ln x\\right]_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\left[\\frac{x^2}{4}\\right]_1^e = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Aire d'un domaine plan à Dakar",
-        "enonce": "Dans un marché de Dakar, la forme d'une verrière moderne est modélisée dans un repère orthonormal par les courbes de $f(x) = x^2$ et $g(x) = x+2$ entre leurs points d'intersection. Calculer l'aire de cette verrière en unités d'aire.",
+        "type": "Approfondissement",
+        "titre": "Calcul d’aire entre une courbe et son asymptote oblique",
+        "enonce": "Dans un repère orthogonal d’unités $2\\text{ cm}$ sur $(Ox)$ et $1\\text{ cm}$ sur $(Oy)$, on considère $f(x) = x + 1 + \\frac{2}{x}$ sur $]0 ; +\\infty[$ et son asymptote oblique $(D) : y = x + 1$.\nCalculer en $\\text{cm}^2$ l’aire $\\mathcal{A}$ du domaine délimité par $(\\mathcal{C}_f)$, $(D)$ et les droites $x = 1$ et $x = e$.",
         "corrige_etapes": [
-          "On détermine les abscisses des points d'intersection des deux courbes en résolvant l'équation $f(x) = g(x)$, soit $x^2 = x + 2 \\iff x^2 - x - 2 = 0$.",
-          "Le discriminant est $\\Delta = (-1)^2 - 4(1)(-2) = 9$, d'où les solutions $x_1 = \\frac{1-3}{2} = -1$ et $x_2 = \\frac{1+3}{2} = 2$.",
-          "Sur l'intervalle $[-1, 2]$, la parabole est en dessous de la droite, donc $g(x) \\ge f(x)$.",
-          "L'aire recherchée est $\\mathcal{A} = \\int_{-1}^2 (x + 2 - x^2) dx$.",
-          "On trouve une primitive : $F(x) = \\frac{1}{2}x^2 + 2x - \\frac{1}{3}x^3$.",
-          "On calcule l'aire : $\\mathcal{A} = F(2) - F(-1) = \\left(2 + 4 - \\frac{8}{3}\\right) - \\left(\\frac{1}{2} - 2 + \\frac{1}{3}\\right) = \\frac{10}{3} - \\left(-\\frac{7}{6}\\right) = \\frac{27}{6} = \\frac{9}{2} = 4{,}5$ u.a."
+          "1) Sur $[1 ; e]$, $f(x) - (x + 1) = \\frac{2}{x} > 0$, donc $(\\mathcal{C}_f)$ est au-dessus de $(D)$.",
+          "2) En unités d’aire : $\\int_1^e \\frac{2}{x}\\,dx = [2\\ln x]_1^e = 2(1 - 0) = 2\\text{ u.a.}$",
+          "3) Comme $1\\text{ u.a.} = 2 \\times 1 = 2\\text{ cm}^2$, on obtient $\\mathcal{A} = 2 \\times 2 = 4\\text{ cm}^2$."
         ],
         "necessite_schema": true,
-        "description_schema": "Repère orthonormal représentant la parabole ouverte vers le haut y=x^2 et la droite y=x+2 se coupant en x=-1 et x=2, avec hachures entre les deux courbes."
+        "description_schema": "Domaine hachuré entre la courbe f(x) = x + 1 + 2/x et son asymptote oblique y = x + 1 entre x = 1 et x = e."
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Intégrale récurrente et calcul de volume",
-        "enonce": "On considère la fonction $f(x) = \\sqrt{x}e^x$ sur l'intervalle $[0, 1]$. Déterminer le volume du solide engendré par la rotation de la courbe de $f$ autour de l'axe des abscisses sur $[0, 1]$.",
+        "type": "Approfondissement",
+        "titre": "Double intégration par parties (type BAC S1)",
+        "enonce": "Calculer $K = \\int_0^{\\pi} e^x \\sin x\\,dx$ en effectuant deux intégrations par parties successives.",
         "corrige_etapes": [
-          "La formule du volume de révolution est $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$.",
-          "Ici, $[f(x)]^2 = (\\sqrt{x}e^x)^2 = x e^{2x}$.",
-          "On calcule l'intégrale par IPP en posant $u(x) = x$ et $v'(x) = e^{2x}$, d'où $u'(x) = 1$ et $v(x) = \\frac{1}{2}e^{2x}$.",
-          "$\\int_0^1 x e^{2x} dx = \\left[ \\frac{1}{2}x e^{2x} \\right]_0^1 - \\int_0^1 \\frac{1}{2}e^{2x} dx = \\frac{1}{2}e^2 - \\left[ \\frac{1}{4}e^{2x} \\right]_0^1$",
-          "= $\\frac{1}{2}e^2 - \\left( \\frac{1}{4}e^2 - \\frac{1}{4} \\right) = \\frac{1}{4}e^2 + \\frac{1}{4}$.",
-          "Le volume final est donc $\\mathcal{V} = \\pi \\left( \\frac{1}{4}e^2 + \\frac{1}{4} \\right) = \\frac{\\pi}{4}(e^2 + 1)$ u.v."
+          "1) 1re IPP ($u = \\sin x$, $v' = e^x$) : $K = [e^x\\sin x]_0^\\pi - \\int_0^\\pi e^x\\cos x\\,dx = 0 - \\int_0^\\pi e^x\\cos x\\,dx$.",
+          "2) 2e IPP sur $\\int_0^\\pi e^x\\cos x\\,dx$ ($u = \\cos x$, $v' = e^x$) : $[e^x\\cos x]_0^\\pi + \\int_0^\\pi e^x\\sin x\\,dx = (-e^\\pi - 1) + K$.",
+          "3) On reporte : $K = -((-e^\\pi - 1) + K) = e^\\pi + 1 - K \\implies 2K = e^\\pi + 1 \\implies K = \\frac{e^\\pi + 1}{2}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Valeur moyenne et encadrement d’une intégrale",
+        "enonce": "Soit $I = \\int_0^1 \\frac{1}{1 + x^2}\\,dx$.\n1) Encadrer $\\frac{1}{1 + x^2}$ sur $[0 ; 1]$ et en déduire que $\\frac{1}{2} \\le I \\le 1$.\n2) Calculer la valeur moyenne $\\mu$ de la fonction $f(x) = e^{-x}$ sur $[0 ; \\ln 2]$.",
+        "corrige_etapes": [
+          "1) Pour $x \\in [0 ; 1]$, $0 \\le x^2 \\le 1 \\implies 1 \\le 1 + x^2 \\le 2 \\implies \\frac{1}{2} \\le \\frac{1}{1 + x^2} \\le 1$. Par l’inégalité de la moyenne sur $[0 ; 1]$ (longueur $1$) : $\\frac{1}{2} \\le I \\le 1$.",
+          "2) $\\mu = \\frac{1}{\\ln 2 - 0} \\int_0^{\\ln 2} e^{-x}\\,dx = \\frac{1}{\\ln 2}[-e^{-x}]_0^{\\ln 2} = \\frac{1}{\\ln 2}\\left(-\\frac{1}{2} + 1\\right) = \\frac{1}{2\\ln 2}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Suite d’intégrales $I_n = \\int_1^e (\\ln x)^n\\,dx$ (type BAC S2)",
+        "enonce": "Pour tout entier $n \\ge 1$, on pose $I_n = \\int_1^e (\\ln x)^n\\,dx$.\n1) Calculer $I_1$.\n2) Montrer que pour tout $n \\ge 1$, $I_n \\ge 0$ et $(I_n)$ est décroissante.\n3) Par une intégration par parties, montrer que $I_{n+1} = e - (n + 1)I_n$ et en déduire $I_2$.",
+        "corrige_etapes": [
+          "1) On a vu par IPP que $I_1 = \\int_1^e \\ln x\\,dx = 1$.",
+          "2) Sur $[1 ; e]$, $0 \\le \\ln x \\le 1$, donc $(\\ln x)^n \\ge 0 \\implies I_n \\ge 0$, et $(\\ln x)^{n+1} \\le (\\ln x)^n \\implies I_{n+1} \\le I_n$ : $(I_n)$ est décroissante.",
+          "3) IPP sur $I_{n+1}$ avec $u(x) = (\\ln x)^{n+1}$ ($u'(x) = \\frac{n+1}{x}(\\ln x)^n$) et $v'(x) = 1$ ($v(x) = x$) : $I_{n+1} = [x(\\ln x)^{n+1}]_1^e - (n+1)\\int_1^e (\\ln x)^n\\,dx = e - (n+1)I_n$.",
+          "Pour $n = 1$ : $I_2 = e - 2I_1 = e - 2$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la valeur de $\\int_0^1 3x^2 dx$ ?",
+        "question": "Que vaut $\\int_2^2 (x^5 + e^x)\\,dx$ ?",
         "options": [
-          "0",
-          "1",
-          "3",
-          "9"
-        ],
-        "correctIndex": 1,
-        "explanation": "Une primitive de $3x^2$ est $x^3$. Evaluée entre 0 et 1, on obtient $1^3 - 0^3 = 1$."
-      },
-      {
-        "question": "Que vaut $\\int_a^b f(t) dt + \\int_b^c f(t) dt$ ?",
-        "options": [
-          "\\int_c^a f(t) dt",
-          "\\int_a^c f(t) dt",
-          "0",
-          "2 \\int_a^c f(t) dt"
-        ],
-        "correctIndex": 1,
-        "explanation": "C'est la relation de Chasles fondamentale : l'intégrale de a à c est la somme des intégrales de a à b et de b à c."
-      },
-      {
-        "question": "Si $f$ est une fonction impaire continue sur $[-a, a]$, que vaut $\\int_{-a}^a f(t) dt$ ?",
-        "options": [
-          "2 \\int_0^a f(t) dt",
-          "0",
-          "\\int_0^a f(t) dt",
-          "a^2"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'aire sous la courbe d'une fonction impaire entre -a et a s'annule par symétrie par rapport à l'origine."
-      },
-      {
-        "question": "Quelle formule correspond à l'intégration par parties ?",
-        "options": [
-          "\\int uv' = uv - \\int u'v",
-          "\\int uv' = uv + \\int u'v",
-          "\\int uv' = u'v' - \\int uv",
-          "\\int uv' = [uv]' - \\int u'v'"
-        ],
-        "correctIndex": 0,
-        "explanation": "La formule exacte est $\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$."
-      },
-      {
-        "question": "Quel est le résultat de $\\int_1^e \\frac{1}{t} dt$ ?",
-        "options": [
-          "0",
-          "e",
-          "1",
-          "\\ln(e) - 1"
+          "$2$",
+          "$e^2$",
+          "$0$",
+          "$32 + e^2$"
         ],
         "correctIndex": 2,
-        "explanation": "Une primitive de $\\frac{1}{t}$ est $\\ln(t)$. $\\ln(e) - \\ln(1) = 1 - 0 = 1$."
+        "explanation": "Lorsque les deux bornes sont égales, $\\int_a^a f(t)\\,dt = F(a) - F(a) = 0$."
       },
       {
-        "question": "Comment calcule-t-on l'aire entre deux courbes $f$ et $g$ avec $f \\ge g$ sur $[a, b]$ ?",
+        "question": "Que vaut $\\int_0^1 e^x\\,dx$ ?",
         "options": [
-          "\\int_a^b f(t)g(t) dt",
-          "\\int_a^b (f(t) + g(t)) dt",
-          "\\int_a^b (f(t) - g(t)) dt",
-          "\\left| \\int_a^b f(t) dt \\right|"
+          "$e$",
+          "$e - 1$",
+          "$e + 1$",
+          "$1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$[e^x]_0^1 = e^1 - e^0 = e - 1$."
+      },
+      {
+        "question": "Que vaut $\\int_1^e \\frac{1}{x}\\,dx$ ?",
+        "options": [
+          "$e$",
+          "$0$",
+          "$1$",
+          "$e - 1$"
         ],
         "correctIndex": 2,
-        "explanation": "L'aire est l'intégrale de la différence de la fonction supérieure moins la fonction inférieure."
+        "explanation": "$[\\ln x]_1^e = \\ln e - \\ln 1 = 1 - 0 = 1$."
+      },
+      {
+        "question": "Si $\\int_0^2 f(x)\\,dx = 5$ et $\\int_2^5 f(x)\\,dx = -2$, que vaut $\\int_0^5 f(x)\\,dx$ ?",
+        "options": [
+          "$7$",
+          "$3$",
+          "$-10$",
+          "$2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par la relation de Chasles : $\\int_0^5 f = \\int_0^2 f + \\int_2^5 f = 5 + (-2) = 3$."
+      },
+      {
+        "question": "Dans une IPP pour calculer $\\int_1^e x^2 \\ln x\\,dx$, quel est le meilleur choix pour $u(x)$ ?",
+        "options": [
+          "$u(x) = x^2$",
+          "$u(x) = \\ln x$",
+          "$u(x) = x^2\\ln x$",
+          "$u(x) = 1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On choisit toujours $u(x) = \\ln x$ afin de le dériver en $\\frac{1}{x}$ (qui se simplifie avec $x^3$)."
+      },
+      {
+        "question": "Si $f(x) \\le 0$ sur $[1 ; 4]$ et $\\int_1^4 f(x)\\,dx = -7$, quelle est l’aire entre $(\\mathcal{C}_f)$ et $(Ox)$ sur $[1 ; 4]$ (en u.a.) ?",
+        "options": [
+          "$-7$",
+          "$7$",
+          "$0$",
+          "$3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une aire est toujours positive : $\\mathcal{A} = -\\int_1^4 f(x)\\,dx = +7\\text{ u.a.}$"
+      },
+      {
+        "question": "Quelle est la valeur moyenne de $f(x) = 2x$ sur $[0 ; 4]$ ?",
+        "options": [
+          "$16$",
+          "$4$",
+          "$8$",
+          "$2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\mu = \\frac{1}{4 - 0}\\int_0^4 2x\\,dx = \\frac{1}{4}[x^2]_0^4 = \\frac{16}{4} = 4$."
+      },
+      {
+        "question": "Si $G(x) = \\int_2^x \\frac{e^t}{t}\\,dt$ pour $x > 0$, que vaut $G'(x)$ ?",
+        "options": [
+          "$\\frac{e^x}{x} - \\frac{e^2}{2}$",
+          "$\\frac{e^x}{x}$",
+          "$0$",
+          "$e^x$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dérivée de $x \\mapsto \\int_a^x f(t)\\,dt$ est tout simplement $f(x)$."
+      },
+      {
+        "question": "Que vaut $\\int_1^0 2x\\,dx$ ?",
+        "options": [
+          "$1$",
+          "$-1$",
+          "$2$",
+          "$-2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$[x^2]_1^0 = 0^2 - 1^2 = -1$ (inverser les bornes change le signe)."
+      },
+      {
+        "question": "Si $f$ est paire et continue sur $[-a ; a]$, alors $\\int_{-a}^a f(t)\\,dt$ vaut :",
+        "options": [
+          "$0$",
+          "$2\\int_0^a f(t)\\,dt$",
+          "$\\int_0^a f(t)\\,dt$",
+          "$-2\\int_0^a f(t)\\,dt$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par symétrie par rapport à $(Oy)$, les deux moitiés s’additionnent (pour une fonction impaire, la somme vaut $0$)."
+      },
+      {
+        "question": "Si $2 \\le f(t) \\le 5$ sur $[1 ; 4]$, quel encadrement de $\\int_1^4 f(t)\\,dt$ est garanti ?",
+        "options": [
+          "$2 \\le I \\le 5$",
+          "$6 \\le I \\le 15$",
+          "$8 \\le I \\le 20$",
+          "$3 \\le I \\le 15$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Longueur $b - a = 4 - 1 = 3$, donc $2 \\times 3 \\le I \\le 5 \\times 3$, soit $6 \\le I \\le 15$."
+      },
+      {
+        "question": "Dans un repère orthonormé d’unité $2\\text{ cm}$, si $\\int_a^b f(x)\\,dx = 3$ ($f \\ge 0$), l’aire en $\\text{cm}^2$ vaut :",
+        "options": [
+          "$3\\text{ cm}^2$",
+          "$6\\text{ cm}^2$",
+          "$12\\text{ cm}^2$",
+          "$9\\text{ cm}^2$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$1\\text{ u.a.} = 2 \\times 2 = 4\\text{ cm}^2$, donc $\\mathcal{A} = 3 \\times 4 = 12\\text{ cm}^2$."
       }
     ],
     "fiche_memo": [
-      "Théorème fondamental : $\\int_a^b f(t) dt = F(b) - F(a)$ où $F$ est une primitive de $f$.",
-      "Linéarité : $\\int_a^b (\\alpha f + \\beta g) = \\alpha \\int_a^b f + \\beta \\int_a^b g$.",
-      "Relation de Chasles : $\\int_a^b f = \\int_a^c f + \\int_c^b f$.",
-      "Intégration par parties : $\\int_a^b u v' = [uv]_a^b - \\int_a^b u' v$.",
-      "Inversion des bornes : $\\int_b^a f = - \\int_a^b f$.",
-      "Aire d'un domaine : $\\mathcal{A} = \\int_a^b [f(x) - g(x)] dx$ en unités d'aire.",
-      "Volume de révolution : $\\mathcal{V} = \\pi \\int_a^b [f(x)]^2 dx$."
+      "$\\int_a^b f(t)\\,dt = [F(t)]_a^b = F(b) - F(a)$ ; $\\int_b^a f = -\\int_a^b f$ ; Chasles : $\\int_a^c f + \\int_c^b f = \\int_a^b f$.",
+      "Positivité et comparaison (pour $a \\le b$) : $f \\le g \\implies \\int_a^b f \\le \\int_a^b g$.",
+      "Valeur moyenne sur $[a ; b]$ : $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$.",
+      "Intégration par parties (IPP) : $\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$ (priorité pour $u$ : $\\ln$ puis polynôme).",
+      "Aire entre $(\\mathcal{C}_f)$ et $(\\mathcal{C}_g)$ ($f \\ge g$) : $\\mathcal{A} = \\left(\\int_a^b [f(x) - g(x)]\\,dx\\right) \\times \\|\\vec{i}\\|\\|\\vec{j}\\|$.",
+      "Dérivée d’une fonction intégrale : $\\left(\\int_a^x f(t)\\,dt\\right)' = f(x)$."
     ],
     "lexique": [
       {
-        "terme": "Primitive",
-        "definition": "Fonction dont la dérivée est égale à la fonction initiale sur un intervalle donné."
-      },
-      {
         "terme": "Intégrale définie",
-        "definition": "Nombre réel représentant l'aire algébrique sous la courbe d'une fonction entre deux bornes."
-      },
-      {
-        "terme": "Intégration par parties",
-        "definition": "Méthode de calcul d'intégrale découlant de la règle de dérivation d'un produit de fonctions."
+        "definition": "Nombre réel $F(b) - F(a)$ associé à une fonction continue $f$ sur $[a ; b]$."
       },
       {
         "terme": "Relation de Chasles",
-        "definition": "Propriété permettant de décomposer une intégrale en la somme de deux intégrales sur des sous-intervalles contigus."
+        "definition": "Propriété d’additivité sur les bornes : $\\int_a^c f + \\int_c^b f = \\int_a^b f$."
       },
       {
-        "terme": "Volume de révolution",
-        "definition": "Volume généré par la rotation d'une surface plane autour d'un axe de l'espace."
+        "terme": "Intégration par parties (IPP)",
+        "definition": "Méthode issue de $(uv)' = u'v + uv'$ permettant d’intégrer un produit de fonctions."
       },
       {
-        "terme": "Unités d'aire",
-        "definition": "Mesure de surface relative à l'aire du rectangle unitaire formé par les vecteurs de base du repère."
+        "terme": "Unité d’aire (u.a.)",
+        "definition": "Aire du rectangle construit sur les vecteurs de base du repère : $\\|\\vec{i}\\| \\times \\|\\vec{j}\\|$."
+      },
+      {
+        "terme": "Valeur moyenne",
+        "definition": "Réel $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$ représentant la hauteur moyenne de $f$ sur $[a ; b]$."
+      },
+      {
+        "terme": "Suite d’intégrales",
+        "definition": "Suite $(I_n)$ définie par $I_n = \\int_a^b f_n(t)\\,dt$, étudiée par monotonie, encadrement et IPP."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "IPP",
+        "front": "Énoncer la formule d’intégration par parties entre $a$ et $b$.",
+        "back": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$."
+      },
+      {
+        "tag": "Astuce IPP",
+        "front": "Dans $\\int x^n \\ln x\\,dx$, choisit-on $u = x^n$ ou $u = \\ln x$ ?",
+        "back": "TOUJOURS $u = \\ln x$ (car $(\\ln x)' = \\frac{1}{x}$ supprime le logarithme !)."
+      },
+      {
+        "tag": "Piège BAC",
+        "front": "Dans un repère orthonormé d’unité $2\\text{ cm}$, combien vaut $1\\text{ u.a.}$ ?",
+        "back": "$1\\text{ u.a.} = 2\\text{ cm} \\times 2\\text{ cm} = 4\\text{ cm}^2$ (et pas $2\\text{ cm}^2$ !)."
+      },
+      {
+        "tag": "Aire",
+        "front": "Comment calculer l’aire si $(\\mathcal{C}_f)$ est en dessous de $(D) : y = ax + b$ sur $[a ; b]$ ?",
+        "back": "On intègre « courbe du haut minus courbe du bas » : $\\int_a^b [(ax + b) - f(x)]\\,dx$."
+      },
+      {
+        "tag": "Fonction intégrale",
+        "front": "Que vaut la dérivée de $G(x) = \\int_1^x e^{-t^2}\\,dt$ ?",
+        "back": "$G'(x) = e^{-x^2}$ (inutile de connaître une primitive explicite !)."
+      },
+      {
+        "tag": "Suites d’intégrales",
+        "front": "Comment montrer que $I_n = \\int_0^1 f_n(t)\\,dt$ est décroissante ?",
+        "back": "En montrant que $f_{n+1}(t) - f_n(t) \\le 0$ pour tout $t \\in [0 ; 1]$, puis en intégrant entre $0$ et $1$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Analyse",
-    "resume_court": "Etude approfondie du calcul intégral : lien avec les primitives, propriétés algébriques (linéarité, Chasles), méthode d'intégration par parties et applications géométriques aux aires et volumes."
+    }
   },
   {
     "id": "tle-maths-07-suites-numeriques",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 7,
     "titre_chapitre": "Suites numériques : convergence, adjacentes et récurrence",
-    "duree_heures": 8,
+    "resume_court": "Raisonnement par récurrence, suites arithmétiques et géométriques, théorème de convergence monotone, théorèmes de comparaison et des gendarmes, suites adjacentes, et étude complète des suites récurrentes $u_{n+1} = f(u_n)$ (point fixe et IAF).",
+    "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Appliquer les théorèmes de convergence (monotone, gendarmes, suites adjacentes).",
-      "Étudier complètement une suite récurrente u_{n+1} = f(u_n) (récurrence, monotonie, limite L = f(L)).",
-      "Encadrer la limite d'une suite par la méthode des suites adjacentes."
+      "Rédiger rigoureusement un raisonnement par récurrence (initialisation, hérédité, conclusion).",
+      "Utiliser le théorème de convergence monotone (croissante majorée / décroissante minorée) et les théorèmes de comparaison / gendarmes.",
+      "Démontrer que deux suites $(u_n)$ et $(v_n)$ sont adjacentes et en déduire qu’elles convergent vers une même limite $\\ell$.",
+      "Étudier une suite récurrente $u_{n+1} = f(u_n)$ : stabilité d’un intervalle, monotonie, convergence et détermination de la limite via $f(\\ell) = \\ell$."
     ],
     "prerequis": [
-      "Notion de suite numérique et modes de génération explicite et récurrente.",
-      "Limites de suites usuelles et opérations sur les limites.",
-      "Continuité et dérivabilité des fonctions d'une variable réelle."
+      "Suites arithmétiques et géométriques (terme général, somme des termes) vues en Première.",
+      "Continuité, théorème des valeurs intermédiaires et inégalité des accroissements finis (Chapitres 1 et 2).",
+      "Étude du signe d’une fonction et manipulation des inégalités."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Pour quelles valeurs du réel $q$ la suite géométrique $(q^n)$ converge-t-elle vers $0$ ?",
+        "options": [
+          "$q > 1$",
+          "$-1 < q < 1$",
+          "$q \\le 1$",
+          "$q < 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\lim_{n \\to +\\infty} q^n = 0 \\iff -1 < q < 1$ (si $q = 1$, la limite vaut $1$ ; si $q \\le -1$, pas de limite)."
+      },
+      {
+        "question": "Une suite croissante et majorée par $5$ est :",
+        "options": [
+          "Convergente vers $5$",
+          "Convergente vers une limite $\\ell \\le 5$",
+          "Divergente vers $+\\infty$",
+          "Constante à partir d’un certain rang"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par le théorème de convergence monotone, elle converge vers une limite finie $\\ell$ qui vérifie $\\ell \\le 5$ (mais pas forcément égale à $5$ !)."
+      },
+      {
+        "question": "Que vaut la somme $1 + q + q^2 + \\dots + q^n$ pour $q \\neq 1$ ?",
+        "options": [
+          "$\\frac{1 - q^n}{1 - q}$",
+          "$\\frac{1 - q^{n+1}}{1 - q}$",
+          "$\\frac{q^n - 1}{q - 1}$",
+          "$n q$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a $(n + 1)$ termes de $q^0$ à $q^n$, donc la somme vaut $\\frac{1 - q^{n+1}}{1 - q}$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Généralités et théorèmes de convergence fondamentale",
-        "explication_complete": [
-          "L'étude de la convergence d'une suite numérique est un pilier fondamental de l'analyse en classe de terminale scientifique. Lorsqu'une suite n'est pas explicite, il est souvent impossible d'en calculer directement la limite par les opérations usuelles. On fait alors appel à des théorèmes d'existence, dont le théorème de convergence monotone.",
-          "Une suite $(u_n)_{n \\in \\mathbb{N}}$ est dite majorée s'il existe un réel $M$ tel qu'pour tout entier naturel $n$, $u_n \\leq M$. Elle est dite minorée s'il existe un réel $m$ tel qu'pour tout entier naturel $n$, $m \\leq u_n$. Enfin, elle est bornée si elle est à la fois majorée et minorée. Le théorème fondamental énonce que toute suite croissante et majorée est convergente. De même, toute suite décroissante et minorée est convergente."
+        "titre": "1. Raisonnement par récurrence et suites usuelles",
+        "introduction": [
+          "En Terminale S1/S2, la démonstration par récurrence est l’outil incontournable pour prouver qu’une propriété $P(n)$ (encadrement, monotonie, formule explicite ou divisibilité) est vraie pour tout entier $n \\ge n_0$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Théorème de convergence monotone",
-            "contenu": "1. Toute suite croissante et majorée est convergente.\n2. Toute suite décroissante et minorée est convergente.\nAttention : une suite croissante non majorée diverge vers $+\\infty$."
+            "numero": "1.1",
+            "titre": "Principe et rédaction rigoureuse d’une récurrence",
+            "contenu": [
+              "Pour démontrer qu’une proposition $P(n)$ est vraie pour tout entier naturel $n \\ge n_0$, on procède obligatoirement en trois étapes clairement séparées : (1) Initialisation : vérifier que $P(n_0)$ est vraie ; (2) Hérédité : supposer $P(k)$ vraie pour un entier $k \\ge n_0$ fixé (hypothèse de récurrence) et démontrer qu’alors $P(k+1)$ est vraie ; (3) Conclusion : d’après le principe de récurrence, $P(n)$ est vraie pour tout $n \\ge n_0$."
+            ],
+            "methode": {
+              "titre": "Rédaction anti-erreur au Baccalauréat",
+              "etapes": [
+                "1. Énoncer clairement la propriété $P(n)$ avant de commencer.",
+                "2. Initialisation : vérifier concrètement $P(n_0)$ par un calcul explicite.",
+                "3. Hérédité : écrire « Soit $k \\ge n_0$ fixé tel que $P(k)$ soit vraie (HR). Montrons $P(k+1)$ » — ne JAMAIS écrire « supposons $P(n)$ vraie pour tout $n$ » !",
+                "4. Conclure explicitement par le principe de récurrence."
+              ]
+            },
+            "demonstration": {
+              "titre": "Inégalité de Bernoulli : pour $a > 0$ et $n \\in \\mathbb{N}$, $(1 + a)^n \\ge 1 + na$",
+              "etapes": [
+                "Initialisation ($n = 0$) : $(1 + a)^0 = 1$ et $1 + 0 \\cdot a = 1$, donc $P(0)$ est vraie.",
+                "Hérédité : supposons $(1 + a)^k \\ge 1 + ka$ pour un $k \\ge 0$. Comme $1 + a > 0$, on multiplie les deux membres par $(1 + a)$ :",
+                "$(1 + a)^{k+1} \\ge (1 + ka)(1 + a) = 1 + (k + 1)a + ka^2$.",
+                "Comme $ka^2 \\ge 0$, on en déduit $(1 + a)^{k+1} \\ge 1 + (k + 1)a$, soit $P(k+1)$."
+              ],
+              "conclusion": "Pour tout $a > 0$ et tout $n \\in \\mathbb{N}$, $(1 + a)^n \\ge 1 + na$ (ce qui prouve au passage que $\\lim_{n \\to +\\infty} q^n = +\\infty$ dès que $q = 1 + a > 1$)."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Démontrer la convergence d'une suite",
-            "contenu": "Pour démontrer qu'une suite $(u_n)$ converge :\n- Étape 1 : Établir par récurrence que la suite possède une propriété de borne (majorée ou minorée).\n- Étape 2 : Étudier le signe de la différence $u_{n+1} - u_n$ ou comparer le rapport $u_{n+1}/u_n$ à $1$ pour établir la monotonie.\n- Étape 3 : Conclure en invoquant le théorème de convergence monotone."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Existence versus Valeur de la limite",
-            "contenu": "Le théorème de convergence monotone garantit uniquement l'existence de la limite. Il ne donne en aucun cas la valeur numérique de cette limite. Pour trouver la limite, il faut utiliser une équation de continuité ou le théorème du point fixe."
+            "numero": "1.2",
+            "titre": "Rappels essentiels : suites arithmétiques, géométriques et arithmético-géométriques",
+            "contenu": [
+              "Une suite arithmético-géométrique $u_{n+1} = a u_n + b$ ($a \\neq 1$) s’étudie en résolvant l’équation du point fixe $\\ell = a\\ell + b \\iff \\ell = \\frac{b}{1 - a}$, puis en posant la suite auxiliaire $v_n = u_n - \\ell$, qui est géométrique de raison $a$ !"
+            ],
+            "tableau": {
+              "headers": [
+                "Type de suite",
+                "Relation",
+                "Terme général",
+                "Somme $u_0 + \\dots + u_n$"
+              ],
+              "rows": [
+                [
+                  "Arithmétique",
+                  "$u_{n+1} = u_n + r$",
+                  "$u_n = u_0 + nr$",
+                  "$(n + 1)\\frac{u_0 + u_n}{2}$"
+                ],
+                [
+                  "Géométrique ($q \\neq 1$)",
+                  "$u_{n+1} = q u_n$",
+                  "$u_n = u_0 q^n$",
+                  "$u_0 \\frac{1 - q^{n+1}}{1 - q}$"
+                ],
+                [
+                  "Arithmético-géométrique",
+                  "$u_{n+1} = au_n + b$",
+                  "$u_n = \\ell + (u_0 - \\ell)a^n$",
+                  "Utiliser $u_k = \\ell + v_k$"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": [
-          "\\forall n \\in \\mathbb{N}, \\quad u_{n+1} \\geq u_n \\quad (\\text{croissante})",
-          "\\lim_{n \\to +\\infty} u_n = L \\in \\mathbb{R}"
         ]
       },
       {
-        "titre": "2. Étude complète d'une suite récurrente u_{n+1} = f(u_n)",
-        "explication_complete": [
-          "De nombreuses situations concrètes conduisent à des suites définies par une relation de récurrence de la forme $u_{n+1} = f(u_n)$ où $f$ est une fonction numérique. L'étude de telles suites nécessite une méthodologie rigoureuse combinant le raisonnement par récurrence, l'étude des variations de la fonction $f$ et l'analyse topologique de l'intervalle d'étude.",
-          "Supposons qu'on ait démontré que pour tout $n$, $u_n \\in I$ où $I$ est un intervalle stable par $f$ (c'est-à-dire $f(I) \\subset I$). Si la fonction $f$ est continue sur $I$ et si la suite $(u_n)$ converge vers un réel $L$, alors par passage à la limite dans l'égalité $u_{n+1} = f(u_n)$, $L$ vérifie l'équation $f(L) = L$. C'est le théorème du point fixe."
+        "titre": "2. Convergence des suites : théorèmes fondamentaux",
+        "introduction": [
+          "Même sans formule explicite pour $u_n$, trois théorèmes puissants permettent d’établir la convergence d’une suite et souvent de déterminer sa limite exacte."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Étude d'une suite récurrente simple",
-            "contenu": "Soit la suite $(u_n)$ définie par $u_0 = 0$ et pour tout $n \\in \\mathbb{N}$, $u_{n+1} = \\sqrt{2 + u_n}$.\n1. Montrer que pour tout $n$, $0 \\leq u_n \\leq 2$.\n- Initialisation : $0 \\leq u_0 = 0 \\leq 2$ (vrai).\n- Hérédité : Supposons $0 \\leq u_n \\leq 2$. Alors $2 \\leq 2 + u_n \\leq 4$, donc $\\sqrt{2} \\leq \\sqrt{2 + u_n} \\leq 2$, soit $0 \\leq u_{n+1} \\leq 2$.\n2. Étudions la monotonie : $u_{n+1} - u_n = \\sqrt{2 + u_n} - u_n = \\frac{2 + u_n - u_n^2}{\\sqrt{2 + u_n} + u_n} = \\frac{(2 - u_n)(1 + u_n)}{\\sqrt{2 + u_n} + u_n}$.\nPuisque $0 \\leq u_n \\leq 2$, le numérateur est positif et le dénominateur aussi, donc la suite est croissante.",
-            "conclusion": "La suite $(u_n)$ est croissante et majorée par 2. Elle converge donc vers une limite $L$ solution de $L = \\sqrt{2+L}$ sur $[0,2]$, soit $L^2 - L - 2 = 0$, d'où $L = 2$ (car $L \\geq 0$)."
+            "numero": "2.1",
+            "titre": "Théorème de convergence monotone et théorème des gendarmes",
+            "contenu": [
+              "Théorème de convergence monotone : toute suite croissante et majorée converge vers une limite finie $\\ell$ ; toute suite décroissante et minorée converge vers une limite finie $\\ell$. À l’inverse, toute suite croissante et non majorée diverge vers $+\\infty$.",
+              "Théorème des gendarmes : si, à partir d’un certain rang, $v_n \\le u_n \\le w_n$ et si $\\lim v_n = \\lim w_n = \\ell$, alors $(u_n)$ converge et $\\lim u_n = \\ell$."
+            ],
+            "formules": [
+              "(u_n) \\text{ croissante et majorée par } M \\implies (u_n) \\text{ converge vers } \\ell \\le M",
+              "v_n \\le u_n \\le w_n \\text{ et } \\lim v_n = \\lim w_n = \\ell \\implies \\lim u_n = \\ell"
+            ],
+            "attention": "Piège très fréquent au BAC : le théorème de convergence monotone prouve l’EXISTENCE d’une limite $\\ell$, mais ne donne PAS sa valeur ! Si $(u_n)$ est croissante et majorée par $3$, on sait seulement que $\\ell \\le 3$ (et pas forcément $\\ell = 3$)."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Suites adjacentes",
+            "contenu": [
+              "Deux suites $(u_n)$ et $(v_n)$ sont dites adjacentes si et seulement si elles vérifient simultanément les trois conditions : (1) $(u_n)$ est croissante ; (2) $(v_n)$ est décroissante ; (3) $\\lim_{n \\to +\\infty} (v_n - u_n) = 0$.",
+              "Théorème : si $(u_n)$ et $(v_n)$ sont adjacentes, alors elles convergent toutes les deux vers une MÊME limite finie $\\ell$, et pour tout entier $n$, $u_n \\le \\ell \\le v_n$ (encadrement optimal de $\\ell$)."
+            ],
+            "formules": [
+              "(u_n) \\nearrow, \\quad (v_n) \\searrow, \\quad \\lim (v_n - u_n) = 0 \\implies \\lim u_n = \\lim v_n = \\ell \\in [u_n ; v_n]"
+            ],
+            "demonstration": {
+              "titre": "Idée de la preuve du théorème des suites adjacentes",
+              "etapes": [
+                "Posons $w_n = v_n - u_n$. Comme $v_n$ décroît et $u_n$ croît, $w_{n+1} - w_n = (v_{n+1} - v_n) - (u_{n+1} - u_n) \\le 0$, donc $(w_n)$ est décroissante.",
+                "Comme $\\lim w_n = 0$, on a $w_n \\ge 0$ pour tout $n$, c’est-à-dire $u_0 \\le u_n \\le v_n \\le v_0$.",
+                "$(u_n)$ est croissante majorée par $v_0$ donc converge vers $\\ell_1$ ; $(v_n)$ est décroissante minorée par $u_0$ donc converge vers $\\ell_2$.",
+                "Enfin $\\ell_2 - \\ell_1 = \\lim (v_n - u_n) = 0$, donc $\\ell_1 = \\ell_2 = \\ell$."
+              ],
+              "conclusion": "Deux suites adjacentes convergent nécessairement vers la même limite $\\ell$."
+            }
           }
-        ],
-        "formules": [
-          "u_{n+1} = f(u_n)",
-          "f(L) = L"
         ]
       },
       {
-        "titre": "3. Suites adjacentes",
-        "explication_complete": [
-          "Deux suites $(u_n)$ et $(v_n)$ sont dites adjacentes si l'une est croissante, l'autre est décroissante, et la différence $(v_n - u_n)$ tend vers $0$ lorsque $n$ tend vers $+\\infty$.",
-          "Le théorème des suites adjacentes est un outil puissant qui affirme que si deux suites sont adjacentes telles que, pour tout $n$, $u_n \\leq v_n$, alors elles convergent vers la même limite finie $L$, et pour tout entier $n$, on a l'encadrement $u_n \\leq L \\leq v_n$. Cette méthode est particulièrement utilisée pour l'encadrement approché de nombres irréels ou de limites difficiles à calculer directement."
+        "titre": "3. Suites récurrentes $u_{n+1} = f(u_n)$",
+        "introduction": [
+          "L’étude d’une suite définie par $u_{n+1} = f(u_n)$ est l’un des exercices les plus fréquents du Baccalauréat S1/S2, car elle relie l’analyse de fonction ($f$) à la convergence des suites."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition et théorème des suites adjacentes",
-            "contenu": "Soit $(u_n)$ et $(v_n)$ deux suites réelles.\nElles sont adjacentes si :\n1. $(u_n)$ est croissante et $(v_n)$ est décroissante.\n2. $\\lim_{n \\to +\\infty} (v_n - u_n) = 0$.\nAlors $(u_n)$ et $(v_n)$ convergent et ont la même limite $L$. De plus, $\\forall n \\in \\mathbb{N}, u_n \\leq L \\leq v_n$."
+            "numero": "3.1",
+            "titre": "Théorème du point fixe (passage à la limite)",
+            "contenu": [
+              "Si une suite $(u_n)$ définie par $u_{n+1} = f(u_n)$ converge vers une limite finie $\\ell$ et si la fonction $f$ est CONTINUE en $\\ell$, alors $\\ell$ est nécessairement solution de l’équation $f(\\ell) = \\ell$ (point fixe de $f$).",
+              "Attention au sens de l’implication : il faut D’ABORD prouver que $(u_n)$ converge (par convergence monotone ou par l’IAF) AVANT d’écrire $f(\\ell) = \\ell$ !"
+            ],
+            "formules": [
+              "u_{n+1} = f(u_n),\\; \\lim u_n = \\ell \\text{ et } f \\text{ continue en } \\ell \\implies f(\\ell) = \\ell"
+            ],
+            "attention": "Ne jamais écrire $f(\\ell) = \\ell$ sans avoir prouvé au préalable que la limite $\\ell$ existe et que $f$ est continue en $\\ell$ !"
           },
           {
-            "type": "METHODE",
-            "titre": "Démontrer que deux suites sont adjacentes",
-            "contenu": "Pour prouver l'adjacence de $(u_n)$ et $(v_n)$ :\n- Calculer $u_{n+1} - u_n$ pour le signe de la première.\n- Calculer $v_{n+1} - v_n$ pour le signe de la seconde (contraire de la première).\n- Calculer la limite de $v_n - u_n$ et vérifier qu'elle est nulle."
+            "numero": "3.2",
+            "titre": "Monotonie de $(u_n)$ selon le sens de variation de $f$",
+            "contenu": [
+              "Si $f$ est CROISSANTE sur un intervalle stable $I$ contenant $u_0$, alors la suite $(u_n)$ est nécessairement MONOTONE, et son sens de variation est entièrement déterminé par la comparaison des deux premiers termes $u_0$ et $u_1$ : si $u_0 \\le u_1$, $(u_n)$ est croissante ; si $u_0 \\ge u_1$, $(u_n)$ est décroissante (démonstration immédiate par récurrence).",
+              "En revanche, si $f$ est décroissante, $(u_n)$ n’est en général pas monotone : ses sous-suites $(u_{2n})$ et $(u_{2n+1})$ sont souvent adjacentes, ou on utilise l’IAF ($|f'| \\le k < 1$)."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple type BAC : $u_0 = 1$ et $u_{n+1} = \\frac{1}{2}u_n + 3$",
+                "enonce": "Étudier la convergence de $(u_n)$ par deux méthodes (convergence monotone + point fixe).",
+                "etapes": [
+                  "Soit $f(x) = \\frac{1}{2}x + 3$, croissante sur $\\mathbb{R}$. Par récurrence, montrons $1 \\le u_n \\le 6$ : vrai pour $n=0$ ; si $1 \\le u_k \\le 6$, alors $3,5 \\le u_{k+1} \\le 6$, donc $1 \\le u_n \\le 6$.",
+                  "Monotonie : $u_1 = 3,5 \\ge u_0 = 1$, et $f$ est croissante, donc par récurrence $(u_n)$ est croissante.",
+                  "Croissante et majorée par $6$, $(u_n)$ converge vers $\\ell \\in [1 ; 6]$. Comme $f$ est continue, $\\ell = \\frac{1}{2}\\ell + 3 \\iff \\frac{1}{2}\\ell = 3 \\iff \\ell = 6$."
+                ],
+                "conclusion": "$(u_n)$ converge vers $\\ell = 6$."
+              }
+            ]
           }
+        ]
+      },
+      {
+        "titre": "4. Croissances comparées pour les suites et séries partielles",
+        "introduction": [
+          "Pour calculer rapidement les limites de suites comportant $q^n$, $n^p$ ou $\\ln n$, on applique les règles de croissances comparées adaptées aux entiers $n$."
         ],
-        "formules": [
-          "u_{n+1} - u_n \\geq 0 \\quad \\text{et} \\quad v_{n+1} - v_n \\leq 0",
-          "\\lim_{n \\to +\\infty} (v_n - u_n) = 0"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Hiérarchie des limites de suites en $+\\infty$",
+            "contenu": [
+              "Pour tout $q > 1$ et tout $\\alpha > 0$, la croissance géométrique $q^n$ l’emporte toujours sur la croissance polynomiale $n^\\alpha$, qui elle-même l’emporte sur $\\ln n$ : $\\ln n \\ll n^\\alpha \\ll q^n$."
+            ],
+            "tableau": {
+              "headers": [
+                "Expression ($n \\to +\\infty$)",
+                "Condition",
+                "Limite"
+              ],
+              "rows": [
+                [
+                  "$\\frac{q^n}{n^\\alpha}$",
+                  "$q > 1,\\; \\alpha > 0$",
+                  "$+\\infty$"
+                ],
+                [
+                  "$n^\\alpha q^n$",
+                  "$-1 < q < 1,\\; \\alpha > 0$",
+                  "$0$"
+                ],
+                [
+                  "$\\frac{\\ln n}{n^\\alpha}$",
+                  "$\\alpha > 0$",
+                  "$0$"
+                ],
+                [
+                  "$\\frac{q^n}{n!}$",
+                  "$q \\in \\mathbb{R}$",
+                  "$0$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Sommes télescopiques",
+            "contenu": [
+              "Lorsque le terme général peut s’écrire sous la forme $u_k = a_{k+1} - a_k$ (par exemple $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$), la somme $S_n = \\sum_{k=1}^n u_k$ se simplifie en cascade (somme télescopique) pour ne laisser que les termes extrêmes : $S_n = a_{n+1} - a_1$ !"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Exemple : Limite de $S_n = \\sum_{k=1}^n \\frac{1}{k(k+1)}$",
+                "enonce": "Simplifier $S_n$ et calculer sa limite en $+\\infty$.",
+                "etapes": [
+                  "Pour tout $k \\ge 1$, $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$.",
+                  "$S_n = \\left(1 - \\frac{1}{2}\\right) + \\left(\\frac{1}{2} - \\frac{1}{3}\\right) + \\dots + \\left(\\frac{1}{n} - \\frac{1}{n+1}\\right) = 1 - \\frac{1}{n+1}$.",
+                  "Lorsque $n \\to +\\infty$, $\\frac{1}{n+1} \\to 0$."
+                ],
+                "conclusion": "$\\lim_{n \\to +\\infty} S_n = 1$."
+              }
+            ]
+          }
         ]
       }
     ],
@@ -50328,272 +51918,576 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Convergence d'une suite arithmético-géométrique",
-        "enonce": "À Dakar, une entreprise de transport étudie l'évolution de son parc de véhicules. Soit la suite $(u_n)$ définie par $u_0 = 100$ et pour tout $n \\in \\mathbb{N}$, $u_{n+1} = \\frac{1}{2}u_n + 50$. 1. Démontrer par récurrence que pour tout $n \\in \\mathbb{N}$, $u_n < 100$. 2. Étudier la monotonie de la suite $(u_n)$. 3. En déduire que $(u_n)$ est convergente et calculer sa limite.",
+        "titre": "Démonstration par récurrence",
+        "enonce": "Démontrer par récurrence que pour tout entier naturel $n \\ge 1$ :\n$1^2 + 2^2 + \\dots + n^2 = \\frac{n(n + 1)(2n + 1)}{6}$.",
         "corrige_etapes": [
-          "1. Initialisation : Pour $n = 0$, $u_0 = 100$ (non, l'énoncé pose $u_0 = 50$ pour que ce soit strictement inférieur, rectifions : posons $u_0 = 40$). Si $u_0 = 40 < 100$, alors pour l'hérédité, supposons $u_n < 100$. Alors $\\frac{1}{2}u_n < 50$, d'où $\\frac{1}{2}u_n + 50 < 100$, soit $u_{n+1} < 100$.",
-          "2. Monotonie : $u_{n+1} - u_n = \\frac{1}{2}u_n + 50 - u_n = 50 - \\frac{1}{2}u_n = \\frac{1}{2}(100 - u_n)$. Puisque $u_n < 100$, la différence est strictement positive, donc la suite $(u_n)$ est croissante.",
-          "3. Conclusion : $(u_n)$ est croissante et majorée par 100. Elle converge donc vers une limite $L$ telle que $L = \\frac{1}{2}L + 50$, ce qui donne $\\frac{1}{2}L = 50$, soit $L = 100$."
+          "1) Initialisation ($n = 1$) : $1^2 = 1$ et $\\frac{1 \\times 2 \\times 3}{6} = 1$, donc $P(1)$ est vraie.",
+          "2) Hérédité : supposons $P(k)$ vraie pour un $k \\ge 1$. Alors $\\sum_{i=1}^{k+1} i^2 = \\frac{k(k+1)(2k+1)}{6} + (k+1)^2 = \\frac{(k+1)[k(2k+1) + 6(k+1)]}{6} = \\frac{(k+1)(2k^2 + 7k + 6)}{6}$.",
+          "Or $(k + 2)(2k + 3) = 2k^2 + 7k + 6$, donc $\\sum_{i=1}^{k+1} i^2 = \\frac{(k+1)(k+2)(2(k+1)+1)}{6}$, soit $P(k+1)$.",
+          "3) Conclusion : la formule est vraie pour tout $n \\ge 1$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Étude d'une fonction associée et point fixe",
-        "enonce": "Soit la fonction $f$ définie sur $[0, 1]$ par $f(x) = \\frac{3x+2}{x+4}$. On considère la suite $(u_n)$ définie par $u_0 = 0$ et $u_{n+1} = f(u_n)$. 1. Montrer que l'intervalle $[0, 1]$ est stable par $f$. 2. Calculer $f'(x)$ et en déduire le sens de variation de $f$ sur $[0, 1]$. 3. Démontrer par récurrence que pour tout $n \\in \\mathbb{N}$, $0 \\leq u_n \\leq u_{n+1} \\leq 1$. 4. Déterminer la limite de $(u_n)$.",
+        "type": "Application",
+        "titre": "Suite arithmético-géométrique (modèle démographique Sénégal)",
+        "enonce": "Une ville nouvelle de la région de Thiès compte $u_0 = 20\\,000$ habitants. Chaque année, sa population évolue selon $u_{n+1} = 0,9\\,u_n + 5\\,000$.\n1) On pose $v_n = u_n - 50\\,000$. Montrer que $(v_n)$ est géométrique de raison $0,9$.\n2) Exprimer $u_n$ en fonction de $n$ et déterminer $\\lim_{n \\to +\\infty} u_n$.",
         "corrige_etapes": [
-          "1. $f$ est dérivable sur $[0,1]$. $f(0) = \\frac{2}{4} = 0.5$ et $f(1) = \\frac{5}{5} = 1$. Comme $f$ est croissante, pour tout $x \\in [0,1]$, $f(0) \\leq f(x) \\leq f(1)$, soit $0.5 \\leq f(x) \\leq 1 \\subset [0,1]$. L'intervalle est stable.",
-          "2. $f'(x) = \\frac{3(x+4) - 1(3x+2)}{(x+4)^2} = \\frac{3x+12-3x-2}{(x+4)^2} = \\frac{10}{(x+4)^2} > 0$. $f$ est strictement croissante sur $[0,1]$.",
-          "3. Récurrence : $u_0 = 0$ et $u_1 = 0.5$, donc $0 \\leq u_0 \\leq u_1 \\leq 1$. Supposons $u_{n-1} \\leq u_n$. Par croissance de $f$, $f(u_{n-1}) \\leq f(u_n)$, soit $u_n \\leq u_{n+1}$. La majoration par 1 s'obtient par la stabilité de $[0,1]$.",
-          "4. La suite est croissante et majorée par 1, elle converge vers $L$ solution de $L = \\frac{3L+2}{L+4} \\iff L^2 + 4L = 3L + 2 \\iff L^2 + L - 2 = 0$. Les racines sont $1$ et $-2$. Comme $u_n \\geq 0$, $L = 1$."
+          "1) $v_{n+1} = u_{n+1} - 50\\,000 = 0,9\\,u_n - 45\\,000 = 0,9(u_n - 50\\,000) = 0,9\\,v_n$. Premier terme $v_0 = -30\\,000$.",
+          "2) $v_n = -30\\,000 \\times 0,9^n$, donc $u_n = 50\\,000 - 30\\,000 \\times 0,9^n$.",
+          "3) Comme $0 < 0,9 < 1$, $\\lim 0,9^n = 0$, donc la population se stabilise à $50\\,000$ habitants."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Application des suites adjacentes au calcul d'une limite",
-        "enonce": "On considère les suites $(u_n)$ et $(v_n)$ définies pour tout entier $n \\geq 1$ par : $u_n = \\sum_{k=1}^{n} \\frac{1}{k!}$ et $v_n = u_n + \\frac{1}{n \\cdot n!}$. 1. Montrer que la suite $(u_n)$ est croissante et que la suite $(v_n)$ est décroissante. 2. Calculer la limite de la différence $v_n - u_n$ lorsque $n$ tend vers $+\\infty$. 3. Que peut-on en déduire pour les suites $(u_n)$ et $(v_n)$ ? Préciser leur limite commune.",
+        "type": "Application",
+        "titre": "Limites par gendarmes et croissances comparées",
+        "enonce": "Calculer la limite lorsque $n \\to +\\infty$ de :\n1) $u_n = \\frac{3n + (-1)^n}{n + 2}$\n2) $v_n = \\frac{3^n - 2^n}{3^n + 5^n}$",
         "corrige_etapes": [
-          "1. $u_{n+1} - u_n = \\frac{1}{(n+1)!} > 0$, donc $(u_n)$ est croissante. Pour $(v_n)$, $v_{n+1} - v_n = u_{n+1} - u_n + \\frac{1}{(n+1)(n+1)!} - \\frac{1}{n \\cdot n!} = \\frac{1}{(n+1)!} + \\frac{1}{(n+1)(n+1)!} - \\frac{1}{n \\cdot n!} = \\frac{n(n+1) + n - (n+1)^2}{n(n+1)(n+1)!} = \\frac{n^2+n+n-n^2-2n-1}{...} = \\frac{-1}{n(n+1)(n+1)!} < 0$. Donc $(v_n)$ est décroissante.",
-          "2. $v_n - u_n = \\frac{1}{n \\cdot n!}$. Lorsque $n \\to +\\infty$, $\\lim_{n \\to +\\infty} \\frac{1}{n \\cdot n!} = 0$.",
-          "3. Les suites $(u_n)$ et $(v_n)$ sont adjacentes. Elles convergent donc vers la même limite finie $L$ (qui est le nombre $e$)."
+          "1) $-1 \\le (-1)^n \\le 1 \\implies \\frac{3n - 1}{n + 2} \\le u_n \\le \\frac{3n + 1}{n + 2}$. Les deux bornes tendent vers $3$, donc par les gendarmes $\\lim u_n = 3$.",
+          "2) Factorisation par le terme dominant $5^n$ : $v_n = \\frac{(3/5)^n - (2/5)^n}{(3/5)^n + 1} \\xrightarrow[n \\to +\\infty]{} \\frac{0 - 0}{0 + 1} = 0$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
         "type": "Approfondissement",
-        "titre": "Théorème des gendarmes et suite implicite",
-        "enonce": "Soit $(u_n)$ la suite définie par $u_n = \\sum_{k=1}^{n} \\frac{n}{n^2+k}$. 1. Démontrer que pour tout entier $k$ tel que $1 \\leq k \\leq n$, on a : $\\frac{n}{n^2+n} \\leq \\frac{n}{n^2+k} \\leq \\frac{n}{n^2+1}$. 2. En déduire un encadrement de $u_n$ en fonction de $n$. 3. Déterminer la limite de $u_n$ lorsque $n$ tend vers $+\\infty$ en utilisant le théorème des gendarmes.",
+        "titre": "Suites adjacentes et approximation du nombre $e$",
+        "enonce": "Pour tout $n \\ge 1$, on pose $u_n = \\sum_{k=0}^n \\frac{1}{k!}$ et $v_n = u_n + \\frac{1}{n \\cdot n!}$.\nMontrer que les suites $(u_n)$ et $(v_n)$ sont adjacentes.",
         "corrige_etapes": [
-          "1. Pour $1 \\leq k \\leq n$, on a $1 \\leq k \\leq n$, donc $n^2+1 \\leq n^2+k \\leq n^2+n$. En passant à l'inverse, l'ordre s'inverse : $\\frac{1}{n^2+n} \\leq \\frac{1}{n^2+k} \\leq \\frac{1}{n^2+1}$. En multipliant par $n > 0$, on obtient l'inégalité demandée.",
-          "2. En sommant pour $k$ allant de $1$ à $n$ : $\\sum_{k=1}^{n} \\frac{n}{n^2+n} \\leq \\sum_{k=1}^{n} \\frac{n}{n^2+k} \\leq \\sum_{k=1}^{n} \\frac{n}{n^2+1}$, ce qui donne $\\frac{n^2}{n^2+n} \\leq u_n \\leq \\frac{n^2}{n^2+1}$.",
-          "3. Calculons les limites des bornes : $\\lim_{n \\to +\\infty} \\frac{n^2}{n^2+n} = \\lim_{n \\to +\\infty} \\frac{n^2}{n^2} = 1$ et $\\lim_{n \\to +\\infty} \\frac{n^2}{n^2+1} = 1$. Par le théorème des gendarmes, $\\lim_{n \\to +\\infty} u_n = 1$."
+          "1) $u_{n+1} - u_n = \\frac{1}{(n+1)!} > 0$ : $(u_n)$ est strictement croissante.",
+          "2) $v_{n+1} - v_n = \\frac{1}{(n+1)!} + \\frac{1}{(n+1)(n+1)!} - \\frac{1}{n \\cdot n!} = \\frac{n(n+1) + n - (n+1)^2}{n(n+1)(n+1)!} = \\frac{-1}{n(n+1)(n+1)!} < 0$ : $(v_n)$ est strictement décroissante.",
+          "3) $v_n - u_n = \\frac{1}{n \\cdot n!} \\xrightarrow[n \\to +\\infty]{} 0$. Les deux suites sont donc adjacentes (elles convergent toutes deux vers le nombre $e$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Suite récurrente homographique $u_{n+1} = \\frac{4u_n + 2}{u_n + 3}$ (type BAC S2)",
+        "enonce": "Soit $u_0 = 1$ et $u_{n+1} = f(u_n)$ où $f(x) = \\frac{4x + 2}{x + 3}$ sur $[0 ; +\\infty[$.\n1) Étudier les variations de $f$ sur $[0 ; +\\infty[$ et montrer par récurrence que $1 \\le u_n \\le 2$ pour tout $n$.\n2) Montrer que $(u_n)$ est croissante.\n3) En déduire que $(u_n)$ converge et calculer sa limite $\\ell$.",
+        "corrige_etapes": [
+          "1) $f'(x) = \\frac{4(x + 3) - (4x + 2)}{(x + 3)^2} = \\frac{10}{(x + 3)^2} > 0$ : $f$ est strictement croissante. $f(1) = \\frac{6}{4} = 1,5 \\ge 1$ et $f(2) = \\frac{10}{5} = 2$, donc par récurrence $1 \\le u_n \\le 2$.",
+          "2) $u_1 = 1,5 \\ge u_0 = 1$ et $f$ croissante $\\implies$ par récurrence $u_{n+1} \\ge u_n$ : $(u_n)$ est croissante.",
+          "3) Croissante et majorée par $2$, $(u_n)$ converge vers $\\ell \\in [1 ; 2]$. Par continuité de $f$ : $\\ell = \\frac{4\\ell + 2}{\\ell + 3} \\iff \\ell^2 - \\ell - 2 = 0 \\iff (\\ell - 2)(\\ell + 1) = 0$. Comme $\\ell \\ge 1$, $\\ell = 2$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Construction en escalier des premiers termes u0, u1, u2 de la suite u_{n+1} = (4u_n + 2)/(u_n + 3) convergeant vers le point d'intersection (2 ; 2) avec la droite y = x."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Suite récurrente avec logarithme et IAF (type BAC S1)",
+        "enonce": "Soit $f(x) = 2 + \\frac{1}{2}\\ln x$ définie sur $I = [1 ; 4]$, et la suite $(u_n)$ définie par $u_0 = 1$ et $u_{n+1} = f(u_n)$.\n1) Étudier les variations de $f$ sur $I$, montrer que $f(I) \\subset I$ et en déduire que $u_n \\in [1 ; 4]$ pour tout $n \\in \\mathbb{N}$.\n2) On admet que l’équation $f(x) = x$ admet une unique solution $\\alpha \\in [2 ; 3]$. Montrer que pour tout $x \\in I$, $0 < f'(x) \\le \\frac{1}{2}$, puis à l’aide de l’IAF que $|u_{n+1} - \\alpha| \\le \\frac{1}{2}|u_n - \\alpha|$.\n3) En déduire par récurrence que $|u_n - \\alpha| \\le \\frac{3}{2^n}$ et conclure sur la convergence de $(u_n)$.",
+        "corrige_etapes": [
+          "1) Pour $f(x) = 2 + \\frac{1}{2}\\ln x$ sur $I = [1 ; 4]$ : $f'(x) = \\frac{1}{2x} > 0$, $f(1) = 2 \\ge 1$ et $f(4) = 2 + \\ln 2 \\approx 2,69 \\le 4$, donc $f(I) \\subset I$ et $u_n \\in [1 ; 4]$ pour tout $n$.",
+          "2) Sur $I = [1 ; 4]$, $0 < f'(x) = \\frac{1}{2x} \\le \\frac{1}{2}$. Par l’IAF entre $u_n$ et le point fixe unique $\\alpha \\in [2 ; 3]$ : $|u_{n+1} - \\alpha| \\le \\frac{1}{2}|u_n - \\alpha|$.",
+          "3) Par récurrence, $|u_n - \\alpha| \\le \\left(\\frac{1}{2}\\right)^n |u_0 - \\alpha| \\le \\frac{3}{2^n} \\xrightarrow[n \\to +\\infty]{} 0$, donc $(u_n)$ converge vers $\\alpha$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que peut-on affirmer d'une suite croissante et majorée ?",
+        "question": "Dans un raisonnement par récurrence, quelles sont les 3 étapes obligatoires ?",
         "options": [
-          "Elle diverge vers l'infini.",
-          "Elle est nécessairement stationnaire.",
-          "Elle est convergente.",
-          "Elle n'a pas de limite."
-        ],
-        "correctIndex": 2,
-        "explanation": "C'est l'énoncé du théorème de convergence monotone : toute suite croissante et majorée converge."
-      },
-      {
-        "question": "Si une suite $(u_n)$ vérifie $u_{n+1} = f(u_n)$ avec $f$ continue, et si $u_n$ converge vers $L$, que vaut $f(L)$ ?",
-        "options": [
-          "0",
-          "L",
-          "1",
-          "f(0)"
+          "Hypothèse, calcul, résultat",
+          "Initialisation, hérédité, conclusion",
+          "Domaine, dérivée, limite",
+          "Base, somme, convergence"
         ],
         "correctIndex": 1,
-        "explanation": "Par continuité de la fonction f, le passage à la limite dans la relation de récurrence donne f(L) = L."
+        "explanation": "Tout raisonnement par récurrence comporte : Initialisation, Hérédité, Conclusion."
       },
       {
-        "question": "Deux suites $(u_n)$ et $(v_n)$ sont adjacentes si :",
+        "question": "Si $(u_n)$ est décroissante et minorée par $2$, alors :",
         "options": [
-          "Elles sont toutes les deux croissantes et leur différence tend vers 0.",
-          "L'une est croissante, l'autre est décroissante et leur somme tend vers 0.",
-          "L'une est croissante, l'autre est décroissante et leur différence tend vers 0.",
-          "Elles sont toutes les deux minorées par 0."
-        ],
-        "correctIndex": 2,
-        "explanation": "La définition exacte requiert des monotonies contraires et une différence tendant vers 0."
-      },
-      {
-        "question": "Si deux suites adjacentes $(u_n)$ et $(v_n)$ vérifient $u_n \\leq v_n$, alors :",
-        "options": [
-          "Elles convergent vers des limites différentes.",
-          "Elles convergent vers la même limite.",
-          "Elles divergent toutes les deux.",
-          "On ne peut rien dire sur leurs limites."
+          "$\\lim u_n = 2$",
+          "$(u_n)$ converge vers $\\ell \\ge 2$",
+          "$(u_n)$ diverge",
+          "$(u_n)$ converge vers $\\ell \\le 2$"
         ],
         "correctIndex": 1,
-        "explanation": "Le théorème des suites adjacentes garantit qu'elles convergent vers une limite commune L."
+        "explanation": "Théorème de convergence monotone : décroissante et minorée par $2 \\implies$ converge vers une limite $\\ell \\ge 2$."
       },
       {
-        "question": "Quel théorème permet d'encadrer une suite par deux autres suites ayant la même limite ?",
+        "question": "Si $(u_n)$ est croissante et non majorée, alors :",
         "options": [
-          "Le théorème des valeurs intermédiaires",
-          "Le théorème de Rolle",
-          "Le théorème des gendarmes",
-          "Le théorème des accroissements finis"
+          "Elle converge",
+          "Elle oscille",
+          "$\\lim_{n \\to +\\infty} u_n = +\\infty$",
+          "$\\lim_{n \\to +\\infty} u_n = 0$"
         ],
         "correctIndex": 2,
-        "explanation": "Le théorème des gendarmes (ou d'encadrement) permet de conclure sur la limite d'une suite encadrée."
+        "explanation": "Une suite croissante non majorée dépasse tout réel $A$ à partir d’un certain rang : elle diverge vers $+\\infty$."
       },
       {
-        "question": "Soit $u_n = \\frac{(-1)^n}{n}$. Quelle est la nature de cette suite ?",
+        "question": "Pour que deux suites $(u_n)$ et $(v_n)$ soient adjacentes, il faut :",
         "options": [
-          "Convergente vers 0",
-          "Divergente vers $+\\infty$",
-          "Divergente sans limite",
-          "Convergente vers 1"
+          "Toutes deux croissantes",
+          "L’une croissante, l’autre décroissante, et $\\lim(v_n - u_n) = 0$",
+          "$u_n \\le v_n$ seulement",
+          "$\\lim u_n = 0$ et $\\lim v_n = 0$"
         ],
-        "correctIndex": 0,
-        "explanation": "Par minoration par $-1/n$ et majoration par $1/n$, le théorème des gendarmes montre que la limite est 0."
+        "correctIndex": 1,
+        "explanation": "Les trois conditions : $(u_n)$ croissante, $(v_n)$ décroissante et $\\lim (v_n - u_n) = 0$."
+      },
+      {
+        "question": "Si $u_{n+1} = f(u_n)$ converge vers $\\ell$ et $f$ est continue en $\\ell$, alors :",
+        "options": [
+          "$f'(\\ell) = 0$",
+          "$f(\\ell) = 0$",
+          "$f(\\ell) = \\ell$",
+          "$f(\\ell) = 1$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par passage à la limite dans $u_{n+1} = f(u_n)$, on obtient $\\ell = f(\\ell)$."
+      },
+      {
+        "question": "Que vaut $\\lim_{n \\to +\\infty} \\frac{2^n}{n^5}$ ?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$+\\infty$",
+          "$\\frac{2}{5}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par croissance comparée ($q = 2 > 1$), $2^n$ l’emporte sur toute puissance $n^5$."
+      },
+      {
+        "question": "Que vaut $\\lim_{n \\to +\\infty} (-0,8)^n$ ?",
+        "options": [
+          "$+\\infty$",
+          "$-\\infty$",
+          "$0$",
+          "N’existe pas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Comme $-1 < -0,8 < 1$, la suite géométrique $(-0,8)^n$ converge vers $0$."
+      },
+      {
+        "question": "Que vaut la limite de $u_n = \\frac{\\sin(n)}{n}$ quand $n \\to +\\infty$ ?",
+        "options": [
+          "$1$",
+          "$0$",
+          "N’existe pas",
+          "$+\\infty$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$-\\frac{1}{n} \\le \\frac{\\sin n}{n} \\le \\frac{1}{n}$ : par le théorème des gendarmes, $\\lim u_n = 0$."
+      },
+      {
+        "question": "Si $f$ est croissante sur $I$ stable et $u_1 < u_0$, alors la suite $u_{n+1} = f(u_n)$ est :",
+        "options": [
+          "Croissante",
+          "Décroissante",
+          "Constante",
+          "Alternée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Si $u_1 < u_0$ et $f$ croissante, alors $u_2 = f(u_1) \\le f(u_0) = u_1$, et par récurrence $(u_n)$ est décroissante."
+      },
+      {
+        "question": "Pour $u_{n+1} = 0,5 u_n + 4$, quelle est la limite candidate $\\ell$ ?",
+        "options": [
+          "$4$",
+          "$2$",
+          "$8$",
+          "$0,5$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\ell = 0,5\\ell + 4 \\iff 0,5\\ell = 4 \\iff \\ell = 8$."
+      },
+      {
+        "question": "Que vaut la somme $S = 1 + \\frac{1}{2} + \\frac{1}{4} + \\dots + \\frac{1}{2^n}$ lorsque $n \\to +\\infty$ ?",
+        "options": [
+          "$1$",
+          "$2$",
+          "$+\\infty$",
+          "$\\frac{1}{2}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$S_n = \\frac{1 - (1/2)^{n+1}}{1 - 1/2} = 2\\left(1 - \\frac{1}{2^{n+1}}\\right) \\xrightarrow[n \\to +\\infty]{} 2$."
+      },
+      {
+        "question": "Si $(u_n)$ et $(v_n)$ sont adjacentes avec limite commune $\\ell$, quelle double inégalité est vraie pour tout $n$ ?",
+        "options": [
+          "$v_n \\le \\ell \\le u_n$",
+          "$u_n \\le \\ell \\le v_n$",
+          "$0 \\le \\ell \\le u_n$",
+          "$\\ell \\le u_n \\le v_n$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(u_n)$ croît vers $\\ell$ et $(v_n)$ décroît vers $\\ell$, donc $u_n \\le \\ell \\le v_n$ pour tout $n$."
       }
     ],
     "fiche_memo": [
-      "Toute suite croissante et majorée est convergente.",
-      "Toute suite décroissante et minorée est convergente.",
-      "Si $u_{n+1} = f(u_n)$ avec $f$ continue et $(u_n)$ convergente vers $L$, alors $f(L) = L$.",
-      "Deux suites adjacentes ont des monotonies contraires et leur différence tend vers 0.",
-      "Le théorème des gendarmes permet de déterminer une limite par encadrement.",
-      "Une suite géométrique $(q^n)$ converge vers 0 si $|q| < 1$, vers 1 si $q = 1$, et diverge si $q > 1$."
+      "Récurrence : 1) Initialisation ($P(n_0)$) ; 2) Hérédité ($P(k) \\implies P(k+1)$) ; 3) Conclusion.",
+      "Convergence monotone : croissante majorée $\\implies$ converge ; décroissante minorée $\\implies$ converge.",
+      "Suites adjacentes : $(u_n)$ croissante, $(v_n)$ décroissante, $\\lim(v_n - u_n) = 0 \\implies$ même limite $\\ell \\in [u_n ; v_n]$.",
+      "Point fixe : si $u_{n+1} = f(u_n)$ converge vers $\\ell$ et $f$ est continue en $\\ell$, alors $f(\\ell) = \\ell$.",
+      "Croissances comparées en $+\\infty$ : $\\ln n \\ll n^\\alpha \\ll q^n \\ll n!$ ($q > 1, \\alpha > 0$).",
+      "Arithmético-géométrique $u_{n+1} = au_n + b$ ($a \\neq 1$) : poser $v_n = u_n - \\ell$ avec $\\ell = \\frac{b}{1 - a}$."
     ],
     "lexique": [
       {
-        "terme": "Suite convergente",
-        "definition": "Suite dont les termes se rapprochent indéfiniment d'un nombre réel fixe appelé limite."
+        "terme": "Raisonnement par récurrence",
+        "definition": "Méthode de démonstration en 3 étapes permettant de prouver une propriété pour tout entier $n \\ge n_0$."
       },
       {
-        "terme": "Suite majorée",
-        "definition": "Suite dont tous les termes sont inférieurs ou égaux à un même nombre réel M."
-      },
-      {
-        "terme": "Suite minorée",
-        "definition": "Suite dont tous les termes sont supérieurs ou égaux à un même nombre réel m."
+        "terme": "Suite majorée / minorée",
+        "definition": "Suite telle qu’il existe un réel $M$ (ou $m$) vérifiant $u_n \\le M$ (ou $u_n \\ge m$) pour tout $n$."
       },
       {
         "terme": "Suites adjacentes",
-        "definition": "Deux suites de sens de variation contraires dont la différence tend vers zéro."
+        "definition": "Couple de suites dont l’une est croissante, l’autre décroissante, et dont la différence tend vers $0$."
       },
       {
         "terme": "Point fixe",
-        "definition": "Solution de l'équation f(x) = x pour une fonction f donnée."
+        "definition": "Réel $\\ell$ tel que $f(\\ell) = \\ell$, limite nécessaire d’une suite convergente $u_{n+1} = f(u_n)$ si $f$ est continue."
       },
       {
-        "terme": "Théorème des gendarmes",
-        "definition": "Résultat permettant de trouver la limite d'une suite encadrée par deux autres suites de même limite."
+        "terme": "Intervalle stable par $f$",
+        "definition": "Intervalle $I$ vérifiant $f(I) \\subset I$, garantissant que $u_n \\in I$ pour tout $n$ dès que $u_0 \\in I$."
+      },
+      {
+        "terme": "Somme télescopique",
+        "definition": "Somme $\\sum (a_{k+1} - a_k)$ dont les termes intermédiaires s’annulent deux à deux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Piège BAC",
+        "front": "Une suite croissante et majorée par $4$ converge-t-elle forcément vers $4$ ?",
+        "back": "NON ! Elle converge vers une limite $\\ell$ qui vérifie $\\ell \\le 4$ (elle peut valoir $2$ ou $3$)."
+      },
+      {
+        "tag": "Suites adjacentes",
+        "front": "Quelles sont les 3 conditions pour que $(u_n)$ et $(v_n)$ soient adjacentes ?",
+        "back": "1) $(u_n)$ croissante ; 2) $(v_n)$ décroissante ; 3) $\\lim_{n \\to +\\infty} (v_n - u_n) = 0$."
+      },
+      {
+        "tag": "Point fixe",
+        "front": "Peut-on résoudre $f(\\ell) = \\ell$ avant de prouver que $(u_n)$ converge ?",
+        "back": "NON ! Il faut d’abord prouver l’existence de la limite $\\ell$ (convergence monotone ou IAF), puis utiliser la continuité de $f$."
+      },
+      {
+        "tag": "Monotonie",
+        "front": "Si $f$ est croissante sur un intervalle stable, comment connaît-on le sens de variation de $u_{n+1} = f(u_n)$ ?",
+        "back": "En comparant simplement $u_0$ et $u_1$ (puis récurrence) : $u_0 \\le u_1 \\implies$ croissante ; $u_0 \\ge u_1 \\implies$ décroissante."
+      },
+      {
+        "tag": "Suite géométrique",
+        "front": "Quelle est la limite de $q^n$ selon la valeur de $q$ ?",
+        "back": "Si $q > 1$ : $+\\infty$ ; si $q = 1$ : $1$ ; si $-1 < q < 1$ : $0$ ; si $q \\le -1$ : pas de limite."
+      },
+      {
+        "tag": "Arithmético-géométrique",
+        "front": "Comment résoudre $u_{n+1} = a u_n + b$ ($a \\neq 1$) ?",
+        "back": "Calculer $\\ell = \\frac{b}{1 - a}$ et poser $v_n = u_n - \\ell$ : $(v_n)$ est géométrique de raison $a$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Analyse",
-    "resume_court": "Étude approfondie des critères de convergence des suites numériques, des suites récurrentes u_{n+1} = f(u_n) et du théorème des suites adjacentes."
+    }
   },
   {
     "id": "tle-maths-08-equations-differentielles",
     "niveau": "terminale",
-    "serie": "S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 1 : Analyse",
     "numero_chapitre": 8,
     "titre_chapitre": "Équations différentielles linéaires",
+    "resume_court": "Résolution complète des équations différentielles linéaires du premier ordre ($y' = ay$, $y' = ay + b$, $y' - ay = f(x)$) et du second ordre à coefficients constants ($y'' + \\omega^2 y = 0$ et $ay'' + by' + cy = 0$ via l’équation caractéristique), avec conditions initiales et applications physiques.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Résoudre les équations différentielles du premier ordre $y' = ay$ et $y' = ay + b$ avec ou sans condition initiale.",
-      "Résoudre l'équation différentielle $y'' + \\omega^2 y = 0$ et déterminer les constantes à l'aide des conditions initiales.",
-      "Résoudre l'équation différentielle linéaire homogène du second ordre à coefficients constants $ay'' + by' + cy = 0$ en utilisant l'équation caractéristique $ar^2 + br + c = 0$."
+      "Résoudre sur $\\mathbb{R}$ les équations différentielles du premier ordre $y' = ay$ et $y' = ay + b$ ($a \\neq 0$), puis déterminer l’unique solution vérifiant une condition initiale $y(x_0) = y_0$.",
+      "Résoudre une équation du premier ordre avec second membre fonction $y' - ay = f(x)$ par principe de superposition (solution homogène + solution particulière).",
+      "Résoudre l’équation différentielle de l’oscillateur harmonique $y'' + \\omega^2 y = 0$ ($\\omega > 0$) et l’écrire sous forme $A\\cos(\\omega x) + B\\sin(\\omega x)$ ou $R\\cos(\\omega x + \\varphi)$.",
+      "Résoudre l’équation linéaire homogène du second ordre $ay'' + by' + cy = 0$ à l’aide de l’équation caractéristique $ar^2 + br + c = 0$ dans les trois cas ($\\Delta > 0$, $\\Delta = 0$, $\\Delta < 0$)."
     ],
     "prerequis": [
-      "Calcul intégral et primitives usuelles.",
-      "Nombres complexes (forme exponentielle, résolution d'équations du second ordre à coefficients réels dans $\\mathbb{C}$).",
-      "Limites et continuité des fonctions usuelles."
+      "Fonction exponentielle : $(e^{u})' = u'e^u$ et $e^x > 0$ (Chapitre 5).",
+      "Dérivées des fonctions trigonométriques $\\cos(\\omega x)$ et $\\sin(\\omega x)$.",
+      "Résolution d’une équation du second degré dans $\\mathbb{R}$ et dans $\\mathbb{C}$ (discriminant $\\Delta$)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $f(x) = C e^{-3x}$ ($C \\in \\mathbb{R}$), quelle relation lie $f'(x)$ et $f(x)$ ?",
+        "options": [
+          "$f'(x) = 3f(x)$",
+          "$f'(x) = -3f(x)$",
+          "$f'(x) = -\\frac{1}{3}f(x)$",
+          "$f'(x) = f(x) - 3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$f'(x) = C(-3)e^{-3x} = -3f(x)$."
+      },
+      {
+        "question": "Quelle est la dérivée seconde de $g(x) = \\cos(3x)$ ?",
+        "options": [
+          "$3\\cos(3x)$",
+          "$-3\\cos(3x)$",
+          "$-9\\cos(3x)$",
+          "$9\\sin(3x)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$g'(x) = -3\\sin(3x)$ puis $g''(x) = -9\\cos(3x) = -3^2 g(x)$."
+      },
+      {
+        "question": "Quelles sont les racines dans $\\mathbb{C}$ de l’équation $r^2 + 4 = 0$ ?",
+        "options": [
+          "$r = 2$ et $r = -2$",
+          "$r = 2i$ et $r = -2i$",
+          "$r = 4i$ et $r = -4i$",
+          "Aucune racine dans $\\mathbb{C}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$r^2 = -4 = (2i)^2$, donc $r_1 = 2i$ et $r_2 = -2i$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Équations différentielles linéaires du premier ordre",
-        "explication_complete": [
-          "Une équation différentielle est une relation mathématique qui lie une fonction inconnue, notée généralement $y$, et ses dérivées successives $y', y'', \\dots$, ainsi que la variable indépendante $x$ (souvent le temps $t$). Une équation différentielle est dite linéaire si elle s'écrit sous une forme où la fonction inconnue et ses dérivées apparaissent au premier degré et ne sont pas multipliées entre elles.",
-          "Le cas le plus simple d'équation différentielle du premier ordre est l'équation homogène associée $y' = ay$, où $a$ est un nombre réel constant. La résolution de cette équation repose sur l'analyse des propriétés de la fonction exponentielle. En effet, la dérivée de $x \\mapsto e^{ax}$ est $x \\mapsto ae^{ax}$.",
-          "Pour aborder les problèmes physiques ou économiques rencontrés dans les applications pratiques, il est nécessaire d'étendre cette étude au cas général avec second membre constant, c'est-à-dire l'équation $y' = ay + b$, où $a$ et $b$ sont des nombres réels donnés, avec $a \\neq 0$."
+        "titre": "1. Équations différentielles linéaires du premier ordre : $y' = ay$ et $y' = ay + b$",
+        "introduction": [
+          "Une équation différentielle est une relation entre une fonction inconnue $y$ (souvent notée $y(x)$ ou $y(t)$) et ses dérivées successives $y', y'', \\dots$. Résoudre l’équation sur un intervalle $I$, c’est déterminer TOUTES les fonctions dérivables sur $I$ qui vérifient cette relation.",
+          "Les équations du premier ordre modélisent tous les phénomènes dont la vitesse d’évolution est proportionnelle à la grandeur elle-même : décroissance radioactive, charge/décharge d’un condensateur RC, refroidissement d’un corps ou évolution démographique."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Solutions de l'équation homogène $y' = ay$",
-            "contenu": "Soit $a$ un nombre réel. Les solutions de l'équation différentielle $y' = ay$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ définies par : $$y(x) = C e^{ax}$$ où $C$ est une constante réelle arbitraire.",
-            "conclusion": "L'ensemble des solutions est un espace vectoriel de dimension 1 engendré par la fonction $x \\mapsto e^{ax}$."
+            "numero": "1.1",
+            "titre": "Équation homogène $y' = ay$ et condition initiale",
+            "contenu": [
+              "Soit $a \\in \\mathbb{R}$ une constante réelle. On considère l’équation différentielle homogène $(E_0) : y' = ay$ (ou $y' - ay = 0$).",
+              "Les solutions de $(E_0)$ sur $\\mathbb{R}$ sont exactement les fonctions de la forme $x \\mapsto C e^{ax}$, où $C$ est une constante réelle quelconque.",
+              "Théorème de Cauchy (unicité) : pour tout couple $(x_0 ; y_0) \\in \\mathbb{R}^2$, il existe une et une seule solution $y$ de $(E_0)$ vérifiant la condition initiale $y(x_0) = y_0$ ; elle est donnée par $y(x) = y_0 e^{a(x - x_0)}$."
+            ],
+            "formules": [
+              "(E_0) : y' = ay \\iff \\exists\\, C \\in \\mathbb{R},\\; \\forall x \\in \\mathbb{R},\\; y(x) = C e^{ax}",
+              "\\text{Condition initiale } y(x_0) = y_0 \\implies y(x) = y_0 e^{a(x - x_0)}"
+            ],
+            "demonstration": {
+              "titre": "Démonstration complète de la forme générale des solutions de $y' = ay$",
+              "etapes": [
+                "1) Réciproque : si $y(x) = C e^{ax}$, alors $y'(x) = C a e^{ax} = a y(x)$, donc $y$ est bien solution de $(E_0)$.",
+                "2) Sens direct : soit $y$ une solution quelconque de $(E_0)$ sur $\\mathbb{R}$. Posons $z(x) = y(x)e^{-ax}$ (fonction auxiliaire dérivable sur $\\mathbb{R}$).",
+                "3) Dérivons $z$ comme un produit : $z'(x) = y'(x)e^{-ax} + y(x)(-a e^{-ax}) = (y'(x) - ay(x))e^{-ax} = 0$ pour tout $x \\in \\mathbb{R}$.",
+                "4) Comme $\\mathbb{R}$ est un intervalle et $z' = 0$ sur $\\mathbb{R}$, la fonction $z$ est constante : il existe $C \\in \\mathbb{R}$ tel que $z(x) = C$, soit $y(x)e^{-ax} = C$, d’où $y(x) = C e^{ax}$."
+              ],
+              "conclusion": "L’ensemble des solutions de $y' = ay$ sur $\\mathbb{R}$ est exactement $\\{x \\mapsto C e^{ax},\\; C \\in \\mathbb{R}\\}$."
+            }
           },
           {
-            "type": "REGLE",
-            "titre": "Solutions de l'équation avec second membre $y' = ay + b$",
-            "contenu": "Soient $a$ et $b$ des nombres réels avec $a \\neq 0$. Les solutions de l'équation différentielle $y' = ay + b$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ définies par : $$y(x) = C e^{ax} - \\frac{b}{a}$$ où $C$ est une constante réelle arbitraire.",
-            "conclusion": "La solution générale est la somme de la solution générale de l'équation homogène et d'une solution particulière constante."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Résolution avec condition initiale",
-            "contenu": "Pour déterminer la solution unique d'une équation du premier ordre vérifiant une condition initiale du type $y(x_0) = y_0$ : \n1. On écrit la solution générale comportant la constante $C$.\n2. On substitue $x_0$ à $x$ et $y_0$ à $y(x_0)$ dans l'expression générale.\n3. On résout l'équation linéaire d'inconnue $C$ ainsi obtenue.\n4. On réinjecte la valeur de $C$ dans l'expression générale de la solution.",
-            "conclusion": "Cette méthode permet de modéliser mathématiquement des phénomènes physiques précis en fixant l'état initial du système."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution de $2y' - 3y = 6$ avec $y(0) = 1$",
-            "contenu": "L'équation se réécrit sous la forme normalisée : $y' = \\frac{3}{2}y + 3$. Ici, $a = \\frac{3}{2}$ et $b = 3$.\nLa solution particulière constante est $y_p = -\\frac{3}{3/2} = -2$.\nLa solution générale est donc : $$y(x) = C e^{\\frac{3}{2}x} - 2$$\nAppliquons la condition initiale $y(0) = 1$ :\n$$y(0) = C e^{0} - 2 = 1 \\implies C - 2 = 1 \\implies C = 3$$\nLa solution unique recherchée est : $$y(x) = 3 e^{\\frac{3}{2}x} - 2$$",
-            "conclusion": "Le respect des étapes garantit l'exactitude du calcul de la constante d'intégration."
+            "numero": "1.2",
+            "titre": "Équation avec second membre constant $y' = ay + b$ ($a \\neq 0$)",
+            "contenu": [
+              "Soient $a \\in \\mathbb{R}^*$ et $b \\in \\mathbb{R}$. L’équation $(E) : y' = ay + b$ possède une solution particulière constante évidente : si $y_p(x) = k$, alors $0 = ak + b$, d’où $k = -\\frac{b}{a}$.",
+              "Posons $z(x) = y(x) - y_p(x) = y(x) + \\frac{b}{a}$. Alors $y$ est solution de $(E)$ si et seulement si $z' = y' = ay + b = a\\left(z - \\frac{b}{a}\\right) + b = az$. Ainsi $z(x) = C e^{ax}$, et donc $y(x) = C e^{ax} - \\frac{b}{a}$."
+            ],
+            "formules": [
+              "(E) : y' = ay + b \\; (a \\neq 0) \\iff y(x) = C e^{ax} - \\frac{b}{a}, \\quad C \\in \\mathbb{R}"
+            ],
+            "methode": {
+              "titre": "Résoudre $y' = ay + b$ avec condition initiale $y(x_0) = y_0$",
+              "etapes": [
+                "Réécrire l’équation sous la forme standard $y' = ay + b$ (attention au signe de $a$ si l’équation est donnée sous la forme $y' + ky = b$).",
+                "Écrire directement la solution générale : $y(x) = C e^{ax} - \\frac{b}{a}$ (en vérifiant que la constante $-\\frac{b}{a}$ annule $ay + b$).",
+                "Remplacer $x$ par $x_0$ et $y(x_0)$ par $y_0$ pour calculer la constante $C$ (ne jamais confondre $C$ avec $y_0$ quand $b \\neq 0$ !).",
+                "Substituer la valeur trouvée de $C$ dans l’expression finale de $y(x)$."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Charge d’un condensateur dans un laboratoire de lycée à Dakar",
+              "enonce": "Résoudre $(E) : 2y' + y = 12$ avec la condition initiale $y(0) = 0$.",
+              "etapes": [
+                "Mise sous forme standard : $y' = -\\frac{1}{2}y + 6$, donc $a = -\\frac{1}{2}$ et $b = 6$.",
+                "Solution particulière constante : $-\\frac{b}{a} = -\\frac{6}{-1/2} = 12$.",
+                "Solution générale : $y(x) = C e^{-\\frac{1}{2}x} + 12$ ($C \\in \\mathbb{R}$).",
+                "Condition initiale $y(0) = 0 \\implies C e^0 + 12 = 0 \\implies C = -12$."
+              ],
+              "verification": "$y(x) = 12\\left(1 - e^{-\\frac{1}{2}x}\\right)$. On a $y(0) = 0$ et $2y' + y = 2(6e^{-x/2}) + 12 - 12e^{-x/2} = 12$."
+            },
+            "attention": "Ne jamais écrire $C = y(0)$ pour $y' = ay + b$ ! Pour $y(x) = C e^{ax} - \\frac{b}{a}$, on a $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$."
           }
-        ],
-        "formules": [
-          "y' = ay \\implies y(x) = C e^{ax}",
-          "y' = ay + b \\implies y(x) = C e^{ax} - \\frac{b}{a}",
-          "y(x_0) = y_0 \\implies C = \\left(y_0 + \\frac{b}{a}\\right)e^{-ax_0}"
         ]
       },
       {
-        "titre": "2. Oscillateur harmonique : $y'' + \\omega^2 y = 0$",
-        "explication_complete": [
-          "Les équations différentielles du second ordre apparaissent naturellement en mécanique lors de l'étude des mouvements vibratoires et des systèmes oscillants. L'équation fondamentale des oscillateurs harmoniques non amortis est de la forme $y'' + \\omega^2 y = 0$, où $\\omega$ est une constante réelle strictement positive appelée pulsation propre.",
-          "Pour résoudre cette équation linéaire homogène à coefficients constants, on associe l'équation caractéristique du second ordre : $r^2 + \\omega^2 = 0$. Les solutions de cette équation dans le corps des nombres complexes sont des nombres imaginaires purs : $r_1 = i\\omega$ et $r_2 = -i\\omega$.",
-          "En exploitant la théorie des équations différentielles à coefficients réels dont l'équation caractéristique possède des racines complexes conjuguées, la solution générale s'exprime à l'aide des fonctions trigonométriques sinus et cosinus."
+        "titre": "2. Équations du premier ordre avec second membre fonction : $y' - ay = f(x)$",
+        "introduction": [
+          "Au Baccalauréat S1/S2, le second membre n’est pas toujours constant : il peut être un polynôme, une exponentielle ou une fonction trigonométrique. La structure linéaire permet d’appliquer le principe de superposition."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Solution générale de l'oscillateur harmonique",
-            "contenu": "Soit $\\omega > 0$. Les solutions de l'équation différentielle $y'' + \\omega^2 y = 0$ sur $\\mathbb{R}$ sont toutes les fonctions $y$ de la variable réelle $x$ (ou $t$) définies par : $$y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$$ où $A$ et $B$ sont des constantes réelles arbitraires.",
-            "conclusion": "La connaissance de deux conditions initiales (par exemple la position initiale et la vitesse initiale) est nécessaire et suffisante pour déterminer de manière unique $A$ et $B$."
+            "numero": "2.1",
+            "titre": "Principe de superposition",
+            "contenu": [
+              "Soit $(E) : y' - ay = f(x)$ sur un intervalle $I$, et $(E_0) : y' - ay = 0$ l’équation homogène associée.",
+              "Si $y_p$ est UNE solution particulière connue de $(E)$, alors pour toute fonction $y$ dérivable sur $I$ : $y$ est solution de $(E)$ si et seulement si $y - y_p$ est solution de $(E_0)$.",
+              "En effet, $(y - y_p)' - a(y - y_p) = (y' - ay) - (y_p' - a y_p) = f(x) - f(x) = 0$. Par conséquent, la solution générale de $(E)$ est la somme de la solution générale de $(E_0)$ et de la solution particulière $y_p$."
+            ],
+            "formules": [
+              "y_{\\text{générale}}(x) = C e^{ax} + y_p(x), \\qquad C \\in \\mathbb{R}"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente sur les dérivées",
-            "contenu": "Lorsqu'on cherche à exploiter une condition sur la dérivée première $y'(x_0)$ avec la solution $y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$, il faut impérativement dériver correctement : $$y'(x) = -A\\omega \\sin(\\omega x) + B\\omega \\cos(\\omega x)$$ Ne pas oublier de multiplier par la pulsation $\\omega$ en appliquant la règle de dérivation d'une fonction composée.",
-            "conclusion": "Une erreur de signe ou d'oubli de $\\omega$ fausse immédiatement le calcul des constantes $A$ et $B$."
+            "numero": "2.2",
+            "titre": "Recherche d’une solution particulière $y_p$ selon la forme de $f(x)$",
+            "contenu": [
+              "Dans les sujets du BAC, la forme de $y_p$ est généralement suggérée par l’énoncé, mais il est indispensable de savoir la reconnaître soi-même par identification des coefficients.",
+              "Le tableau ci-dessous résume les formes d’essai classiques à connaître :"
+            ],
+            "tableau": {
+              "headers": [
+                "Forme du second membre $f(x)$",
+                "Forme d’essai de $y_p(x)$",
+                "Cas particulier (résonance)"
+              ],
+              "rows": [
+                [
+                  "Polynôme $P(x)$ de degré $n$",
+                  "Polynôme $Q(x)$ de degré $n$ (si $a \\neq 0$)",
+                  "Si $a = 0$, on intègre directement $P(x)$"
+                ],
+                [
+                  "Exponentielle $k e^{\\alpha x}$",
+                  "$\\lambda e^{\\alpha x}$ si $\\alpha \\neq a$",
+                  "Si $\\alpha = a$, essayer $\\lambda x e^{ax}$"
+                ],
+                [
+                  "$k\\cos(\\omega x) + m\\sin(\\omega x)$",
+                  "$\\alpha\\cos(\\omega x) + \\beta\\sin(\\omega x)$",
+                  "Toujours garder $\\cos$ ET $\\sin$"
+                ]
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Résolution de $y' - 2y = 4x - 2$ avec condition initiale",
+              "enonce": "Résoudre sur $\\mathbb{R}$ l’équation $(E) : y' - 2y = 4x - 2$, puis trouver la solution telle que $y(0) = 3$.",
+              "etapes": [
+                "1) Équation homogène $(E_0) : y' - 2y = 0 \\iff y_h(x) = C e^{2x}$.",
+                "2) Second membre polynôme de degré 1 : on cherche $y_p(x) = mx + p$ (donc $y_p'(x) = m$).",
+                "3) Injection dans $(E)$ : $m - 2(mx + p) = 4x - 2 \\iff -2mx + (m - 2p) = 4x - 2$.",
+                "4) Par identification : $-2m = 4 \\implies m = -2$, puis $-2 - 2p = -2 \\implies p = 0$. Ainsi $y_p(x) = -2x$.",
+                "5) Solution générale : $y(x) = C e^{2x} - 2x$. Condition $y(0) = 3 \\implies C = 3$, d’où $y(x) = 3e^{2x} - 2x$."
+              ],
+              "verification": "$y'(x) - 2y(x) = (6e^{2x} - 2) - 2(3e^{2x} - 2x) = 4x - 2$ et $y(0) = 3$."
+            }
           }
-        ],
-        "formules": [
-          "r^2 + \\omega^2 = 0 \\implies r = \\pm i\\omega",
-          "y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)",
-          "y'(x) = -A\\omega \\sin(\\omega x) + B\\omega \\cos(\\omega x)"
         ]
       },
       {
-        "titre": "3. Équations différentielles linéaires homogènes du second ordre : $ay'' + by' + cy = 0$",
-        "explication_complete": [
-          "On considère l'équation différentielle linéaire homogène du second ordre à coefficients constants : (E) $\\displaystyle a y'' + b y' + c y = 0$, où $a$, $b$ et $c$ sont des nombres réels avec $a \\neq 0$.",
-          "Pour résoudre cette équation, on introduit l'équation caractéristique associée : (EC) $\\displaystyle a r^2 + b r + c = 0$, d'inconnue $r \\in \\mathbb{C}$. Le discriminant de cette équation quadratique est $\\Delta = b^2 - 4ac$.",
-          "La nature des solutions de l'équation différentielle (E) dépend entièrement du signe du discriminant $\\Delta$ de l'équation caractéristique (EC). Trois cas distincts se présentent alors selon que $\\Delta > 0$, $\\Delta = 0$ ou $\\Delta < 0$."
+        "titre": "3. Équation du second ordre $y'' + \\omega^2 y = 0$ (oscillateur harmonique)",
+        "introduction": [
+          "L’équation différentielle $y'' + \\omega^2 y = 0$ ($\\omega > 0$) est fondamentale en physique : elle régit les oscillations libres d’un pendule élastique (système masse-ressort) ou d’un circuit électrique LC idéal."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Forme générale des solutions selon le discriminant",
-            "contenu": "Soit $ar^2 + br + c = 0$ l'équation caractéristique associée à $ay'' + by' + cy = 0$ avec $a \\neq 0$ et $\\Delta = b^2 - 4ac$ :\n1. Si $\\Delta > 0$, l'équation caractéristique admet deux racines réelles distinctes $r_1$ et $r_2$. La solution générale est : $$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$$\n2. Si $\\Delta = 0$, l'équation caractéristique admet une racine réelle double $r_0 = -\\frac{b}{2a}$. La solution générale est : $$y(x) = (C_1 x + C_2) e^{r_0 x}$$\n3. Si $\\Delta < 0$, l'équation caractéristique admet deux racines complexes conjuguées $r_1 = \\alpha + i\\beta$ et $r_2 = \\alpha - i\\beta$. La solution générale est : $$y(x) = e^{\\alpha x} \\left(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x)\\right)$$",
-            "conclusion": "Ces trois cas couvrent l'intégralité des configurations possibles pour les équations homogènes du second ordre au programme du Baccalauréat."
+            "numero": "3.1",
+            "titre": "Forme générale et écriture amplitude-phase",
+            "contenu": [
+              "Soit $\\omega > 0$ un réel strictement positif. Les solutions sur $\\mathbb{R}$ de l’équation différentielle $y'' + \\omega^2 y = 0$ sont exactement les fonctions deux fois dérivables de la forme $y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$, où $(A, B) \\in \\mathbb{R}^2$.",
+              "Pour tout couple $(A, B) \\neq (0, 0)$, on peut factoriser par l’amplitude $R = \\sqrt{A^2 + B^2}$ : comme $\\left(\\frac{A}{R}\\right)^2 + \\left(\\frac{-B}{R}\\right)^2 = 1$, il existe un unique $\\varphi \\in ]-\\pi ; \\pi]$ tel que $\\cos\\varphi = \\frac{A}{R}$ et $\\sin\\varphi = \\frac{-B}{R}$, ce qui donne $y(x) = R\\cos(\\omega x + \\varphi)$."
+            ],
+            "formules": [
+              "y'' + \\omega^2 y = 0 \\; (\\omega > 0) \\iff y(x) = A\\cos(\\omega x) + B\\sin(\\omega x), \\quad (A, B) \\in \\mathbb{R}^2",
+              "y(x) = R\\cos(\\omega x + \\varphi) \\quad \\text{avec } R = \\sqrt{A^2 + B^2},\\; \\cos\\varphi = \\frac{A}{R},\\; \\sin\\varphi = -\\frac{B}{R}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution de $y'' - 4y' + 3y = 0$",
-            "contenu": "L'équation caractéristique est $r^2 - 4r + 3 = 0$.\nLe discriminant est $\\Delta = (-4)^2 - 4(1)(3) = 16 - 12 = 4$.\nPuisque $\\Delta > 0$, l'équation admet deux racines réelles distinctes :\n$$r_1 = \\frac{4 - \\sqrt{4}}{2} = 1 \\quad \\text{et} \\quad r_2 = \\frac{4 + \\sqrt{4}}{2} = 3$$\nLa solution générale de l'équation différentielle est donc : $$y(x) = C_1 e^x + C_2 e^{3x}$$ où $C_1$ et $C_2$ sont des constantes réelles.",
-            "conclusion": "L'utilisation directe des formules du cours permet une résolution rapide et rigoureuse."
+            "numero": "3.2",
+            "titre": "Détermination des constantes $A$ et $B$ avec deux conditions initiales",
+            "contenu": [
+              "Comme il y a deux constantes arbitraires $A$ et $B$, il faut DEUX conditions initiales (typiquement la position $y(x_0)$ et la vitesse $y'(x_0)$) pour déterminer une unique solution.",
+              "En particulier, si les conditions sont données en $x_0 = 0$ : $y(0) = A$ et $y'(x) = -A\\omega\\sin(\\omega x) + B\\omega\\cos(\\omega x)$, donc $y'(0) = B\\omega$, d’où $B = \\frac{y'(0)}{\\omega}$."
+            ],
+            "exemple_resolu": {
+              "titre": "Oscillateur harmonique avec conditions initiales et forme $R\\cos(\\omega x + \\varphi)$",
+              "enonce": "Résoudre $y'' + 4y = 0$ avec $y(0) = 1$ et $y'(0) = -2$, puis mettre la solution sous la forme $R\\cos(\\omega x + \\varphi)$.",
+              "etapes": [
+                "1) On identifie $\\omega^2 = 4$ avec $\\omega > 0$, donc $\\omega = 2$. Solution générale : $y(x) = A\\cos(2x) + B\\sin(2x)$.",
+                "2) Dérivée : $y'(x) = -2A\\sin(2x) + 2B\\cos(2x)$.",
+                "3) Conditions initiales : $y(0) = A = 1$ et $y'(0) = 2B = -2 \\implies B = -1$. Donc $y(x) = \\cos(2x) - \\sin(2x)$.",
+                "4) Amplitude : $R = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$. On a $\\cos\\varphi = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$ et $\\sin\\varphi = \\frac{-(-1)}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$, donc $\\varphi = \\frac{\\pi}{4}$.",
+                "5) Ainsi $y(x) = \\sqrt{2}\\cos\\left(2x + \\frac{\\pi}{4}\\right)$."
+              ],
+              "verification": "$\\sqrt{2}\\cos\\left(2x + \\frac{\\pi}{4}\\right) = \\sqrt{2}\\left(\\cos 2x \\cdot \\frac{\\sqrt{2}}{2} - \\sin 2x \\cdot \\frac{\\sqrt{2}}{2}\\right) = \\cos(2x) - \\sin(2x)$."
+            },
+            "attention": "Attention au signe de $\\omega$ ! Dans $y'' + 4y = 0$, c’est $\\omega^2 = 4$ donc $\\omega = 2$ (et NON $\\omega = 4$). De même, dans $y'' + 5y = 0$, $\\omega = \\sqrt{5}$."
           }
+        ]
+      },
+      {
+        "titre": "4. Équation homogène du second ordre à coefficients constants : $ay'' + by' + cy = 0$",
+        "introduction": [
+          "Généralisons au cas complet $(E_0) : ay'' + by' + cy = 0$, où $a \\in \\mathbb{R}^*$ et $b, c \\in \\mathbb{R}$. La méthode algébrique de l’équation caractéristique ramène la résolution d’une équation différentielle à un simple polynôme du second degré !"
         ],
-        "formules": [
-          "\\Delta = b^2 - 4ac",
-          "y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x} \\quad (\\Delta > 0)",
-          "y(x) = (C_1 x + C_2) e^{r_0 x} \\quad (\\Delta = 0)",
-          "y(x) = e^{\\alpha x} (C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x)) \\quad (\\Delta < 0)"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Équation caractéristique et les trois cas du discriminant $\\Delta$",
+            "contenu": [
+              "On cherche d’abord des solutions exponentielles de la forme $y(x) = e^{rx}$ ($r \\in \\mathbb{C}$). Comme $y' = r e^{rx}$ et $y'' = r^2 e^{rx}$, on obtient : $ay'' + by' + cy = (ar^2 + br + c)e^{rx} = 0$.",
+              "Comme $e^{rx}$ ne s’annule jamais, $e^{rx}$ est solution si et seulement si $r$ est racine de l’équation caractéristique $(EC) : ar^2 + br + c = 0$, de discriminant $\\Delta = b^2 - 4ac$."
+            ],
+            "tableau": {
+              "headers": [
+                "Signe de $\\Delta = b^2 - 4ac$",
+                "Racines de $ar^2 + br + c = 0$",
+                "Solutions réelles générales de $ay'' + by' + cy = 0$"
+              ],
+              "rows": [
+                [
+                  "$\\Delta > 0$",
+                  "Deux racines réelles distinctes $r_1, r_2$",
+                  "$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"
+                ],
+                [
+                  "$\\Delta = 0$",
+                  "Une racine réelle double $r_0 = -\\frac{b}{2a}$",
+                  "$y(x) = (C_1 x + C_2) e^{r_0 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"
+                ],
+                [
+                  "$\\Delta < 0$",
+                  "Deux racines complexes conjuguées $\\alpha \\pm i\\beta$ ($\\beta > 0$)",
+                  "$y(x) = e^{\\alpha x}\\bigl(A\\cos(\\beta x) + B\\sin(\\beta x)\\bigr)$ ($A, B \\in \\mathbb{R}$)"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Justification de la solution réelle dans le cas $\\Delta < 0$",
+              "etapes": [
+                "Si $\\Delta < 0$, les deux racines complexes conjuguées sont $r_1 = \\alpha + i\\beta$ et $r_2 = \\alpha - i\\beta$ avec $\\alpha = -\\frac{b}{2a}$ et $\\beta = \\frac{\\sqrt{-\\Delta}}{2|a|} > 0$.",
+                "Les fonctions complexes $e^{(\\alpha + i\\beta)x} = e^{\\alpha x}(\\cos\\beta x + i\\sin\\beta x)$ et $e^{(\\alpha - i\\beta)x} = e^{\\alpha x}(\\cos\\beta x - i\\sin\\beta x)$ sont solutions.",
+                "Par linéarité, leurs combinaisons réelles $\\frac{e^{r_1 x} + e^{r_2 x}}{2} = e^{\\alpha x}\\cos(\\beta x)$ et $\\frac{e^{r_1 x} - e^{r_2 x}}{2i} = e^{\\alpha x}\\sin(\\beta x)$ sont deux solutions réelles linéairement indépendantes."
+              ],
+              "conclusion": "Toute solution réelle s’écrit donc $y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Résolution complète avec conditions initiales et pièges BAC",
+            "contenu": [
+              "Dans le cas $\\Delta < 0$ (oscillations amorties d’un circuit RLC par exemple), n’oubliez pas le facteur $e^{\\alpha x}$ devant $(A\\cos\\beta x + B\\sin\\beta x)$ et appliquez correctement la dérivée d’un produit $(uv)' = u'v + uv'$ pour exploiter la condition sur $y'(0)$.",
+              "Dans le cas avec second membre $ay'' + by' + cy = f(x)$, le même principe de superposition s’applique : on additionne la solution générale de l’équation homogène et une solution particulière $y_p$."
+            ],
+            "exemple_resolu": {
+              "titre": "Cas $\\Delta < 0$ avec conditions initiales (type BAC S1/S2)",
+              "enonce": "Résoudre $(E) : y'' - 2y' + 5y = 0$ avec $y(0) = 1$ et $y'(0) = 3$.",
+              "etapes": [
+                "1) Équation caractéristique : $r^2 - 2r + 5 = 0$. Discriminant $\\Delta = (-2)^2 - 4(1)(5) = -16 = (4i)^2 < 0$.",
+                "2) Racines : $r_1 = \\frac{2 + 4i}{2} = 1 + 2i$ et $r_2 = 1 - 2i$, donc $\\alpha = 1$ et $\\beta = 2$.",
+                "3) Solution générale : $y(x) = e^x(A\\cos 2x + B\\sin 2x)$.",
+                "4) Dérivée : $y'(x) = e^x(A\\cos 2x + B\\sin 2x) + e^x(-2A\\sin 2x + 2B\\cos 2x) = e^x[(A + 2B)\\cos 2x + (B - 2A)\\sin 2x]$.",
+                "5) Conditions initiales : $y(0) = A = 1$ et $y'(0) = A + 2B = 3 \\implies 1 + 2B = 3 \\implies B = 1$.",
+                "6) Solution unique : $y(x) = e^x(\\cos 2x + \\sin 2x)$."
+              ],
+              "verification": "$y(0) = 1$, $y'(0) = 1 + 2 = 3$, et $(1 + 2i)$ vérifie $r^2 - 2r + 5 = 0$."
+            },
+            "attention": "Piège classique pour $\\Delta = 0$ : oublier le facteur $x$ et écrire $C_1 e^{r_0 x} + C_2 e^{r_0 x}$ (ce qui fusionne en une seule constante !). La forme correcte est impérativement $(C_1 x + C_2) e^{r_0 x}$."
+          }
         ]
       }
     ],
@@ -50601,284 +52495,556 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Croissance démographique d'une localité",
-        "enonce": "Dans une commune de la région de Thiès, la vitesse d'accroissement de la population $P(t)$ (exprimée en milliers d'habitants) en fonction du temps $t$ (en années) est proportionnelle à la population présente. Des relevés statistiques montrent que la population satisfait à l'équation différentielle $P'(t) = 0{,}03 P(t)$. En l'an 2020 ($t = 0$), la population était de $50$ milliers d'habitants. Déterminer l'expression de $P(t)$ puis estimer la population en l'an 2030 ($t = 10$).",
+        "titre": "Équations du premier ordre $y' = ay$ et $y' = ay + b$",
+        "enonce": "Résoudre sur $\\mathbb{R}$ les équations différentielles suivantes avec la condition initiale indiquée :\n1) $y' + 3y = 0$ et $y(0) = 5$.\n2) $y' - 2y = 6$ et $y(0) = 1$.\n3) $3y' + 6y = 12$ et $y(1) = 4$.",
         "corrige_etapes": [
-          "1. L'équation différentielle est de la forme $y' = ay$ avec $a = 0{,}03$.",
-          "2. La solution générale est $P(t) = C e^{0{,}03 t}$ où $C$ est une constante réelle.",
-          "3. Utilisation de la condition initiale $P(0) = 50$ : $P(0) = C e^{0} = 50 \\implies C = 50$.",
-          "4. L'expression de la population est donc $P(t) = 50 e^{0{,}03 t}$.",
-          "5. Pour l'an 2030, on a $t = 10$ : $P(10) = 50 e^{0{,}03 \\times 10} = 50 e^{0{,}3}$.",
-          "6. En valeur approchée, $e^{0{,}3} \\approx 1{,}3498$, d'où $P(10) \\approx 50 \\times 1{,}3498 = 67{,}49$ milliers d'habitants."
+          "1) $y' = -3y \\implies y(x) = C e^{-3x}$. Avec $y(0) = 5$, $C = 5$, donc $y(x) = 5e^{-3x}$.",
+          "2) $y' = 2y + 6$ ($a = 2, b = 6$, $-\\frac{b}{a} = -3$) $\\implies y(x) = C e^{2x} - 3$. $y(0) = 1 \\implies C - 3 = 1 \\implies C = 4$, donc $y(x) = 4e^{2x} - 3$.",
+          "3) $y' = -2y + 4$ ($a = -2, b = 4$, $-\\frac{b}{a} = 2$) $\\implies y(x) = C e^{-2x} + 2$. $y(1) = 4 \\implies C e^{-2} + 2 = 4 \\implies C = 2e^2$, donc $y(x) = 2e^{2 - 2x} + 2$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Refroidissement d'une boisson à Dakar",
-        "enonce": "Une tasse de café chaud est placée dans une pièce climatisée à Dakar où la température ambiante est maintenue constante à $25\\,^{\\circ}\\text{C}$. La température $T(t)$ du café en fonction du temps $t$ (en minutes) vérifie la loi de refroidissement de Newton modélisée par l'équation différentielle : $T'(t) = -0{,}1 \\left(T(t) - 25\\right)$. À l'instant initial $t = 0$, la température du café est de $85\\,^{\\circ}\\text{C}$. Déterminer l'expression de $T(t)$ pour tout $t \\ge 0$.",
+        "titre": "Les trois cas de $ay'' + by' + cy = 0$",
+        "enonce": "Donner la solution générale réelle sur $\\mathbb{R}$ de chacune des équations :\n1) $y'' - 5y' + 6y = 0$\n2) $y'' + 4y' + 4y = 0$\n3) $y'' + 2y' + 10y = 0$",
         "corrige_etapes": [
-          "1. Posons $y(t) = T(t) - 25$. Alors $y'(t) = T'(t)$.",
-          "2. L'équation devient $y'(t) = -0{,}1 y(t)$, qui est une équation homogène du premier ordre.",
-          "3. La solution générale pour $y(t)$ est $y(t) = C e^{-0{,}1 t}$.",
-          "4. On en déduit l'expression de $T(t)$ : $T(t) = C e^{-0{,}1 t} + 25$.",
-          "5. Utilisation de la condition initiale $T(0) = 85$ : $C e^{0} + 25 = 85 \\implies C = 60$.",
-          "6. La solution unique est $T(t) = 60 e^{-0{,}1 t} + 25$."
+          "1) $r^2 - 5r + 6 = 0 \\iff (r - 2)(r - 3) = 0$ ($\\Delta = 1 > 0$) : $y(x) = C_1 e^{2x} + C_2 e^{3x}$.",
+          "2) $r^2 + 4r + 4 = 0 \\iff (r + 2)^2 = 0$ ($\\Delta = 0$, $r_0 = -2$) : $y(x) = (C_1 x + C_2) e^{-2x}$.",
+          "3) $r^2 + 2r + 10 = 0$, $\\Delta = 4 - 40 = -36 = (6i)^2$, $r = -1 \\pm 3i$ : $y(x) = e^{-x}(A\\cos 3x + B\\sin 3x)$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Étude d'un oscillateur mécanique non amorti",
-        "enonce": "Un solide fixé à un ressort de masse négligeable oscille verticalement sur un axe orienté vers le bas. L'élongation $y(t)$ à l'instant $t$ (en secondes) vérifie l'équation différentielle $y''(t) + 100 y(t) = 0$. À l'instant $t = 0$, le solide est lâché sans vitesse initiale depuis une position située à $0{,}05$ mètre de sa position d'équilibre. Déterminer l'unique fonction $y(t)$ décrivant ce mouvement.",
+        "type": "Application",
+        "titre": "Oscillateur harmonique $y'' + \\omega^2 y = 0$",
+        "enonce": "On considère $(E) : 4y'' + 9y = 0$.\n1) Déterminer la solution générale de $(E)$.\n2) Déterminer la solution $f$ telle que $f(0) = \\sqrt{3}$ et $f'(0) = \\frac{3}{2}$.\n3) Écrire $f(x)$ sous la forme $R\\cos(\\omega x + \\varphi)$.",
         "corrige_etapes": [
-          "1. L'équation caractéristique associée est $r^2 + 100 = 0$, soit $\\omega^2 = 100$ donc $\\omega = 10$ ($\\omega > 0$).",
-          "2. La solution générale de l'équation est $y(t) = A \\cos(10t) + B \\sin(10t)$ avec $A, B \\in \\mathbb{R}$.",
-          "3. La condition initiale sur la position donne $y(0) = 0{,}05$ : $A \\cos(0) + B \\sin(0) = 0{,}05 \\implies A = 0{,}05$.",
-          "4. La dérivée première est $y'(t) = -10A \\sin(10t) + 10B \\cos(10t)$.",
-          "5. La condition initiale sur la vitesse donne $y'(0) = 0$ : $10B \\cos(0) = 0 \\implies B = 0$.",
-          "6. L'élongation du ressort est donc $y(t) = 0{,}05 \\cos(10t)$ mètres."
+          "1) $y'' + \\frac{9}{4}y = 0$, donc $\\omega = \\frac{3}{2}$ et $y(x) = A\\cos\\left(\\frac{3}{2}x\\right) + B\\sin\\left(\\frac{3}{2}x\\right)$.",
+          "2) $f(0) = A = \\sqrt{3}$ et $f'(0) = \\frac{3}{2}B = \\frac{3}{2} \\implies B = 1$. Donc $f(x) = \\sqrt{3}\\cos\\left(\\frac{3}{2}x\\right) + \\sin\\left(\\frac{3}{2}x\\right)$.",
+          "3) $R = \\sqrt{3 + 1} = 2$. $\\cos\\varphi = \\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = -\\frac{1}{2} \\implies \\varphi = -\\frac{\\pi}{6}$. D’où $f(x) = 2\\cos\\left(\\frac{3}{2}x - \\frac{\\pi}{6}\\right)$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Équation du second ordre à discriminant strictement positif",
-        "enonce": "On considère l'équation différentielle (E) : $y'' - 5y' + 6y = 0$.\n1. Déterminer l'équation caractéristique associée à (E) et trouver ses racines.\n2. En déduire la solution générale de l'équation (E).\n3. Déterminer la solution particuliere $f$ de (E) vérifiant les conditions initiales : $f(0) = 1$ et $f'(0) = 0$.",
+        "type": "Approfondissement",
+        "titre": "Second membre exponentiel avec cas de résonance",
+        "enonce": "On considère $(E) : y' - 3y = 5e^{3x}$.\n1) Pourquoi une fonction de la forme $y_p(x) = \\lambda e^{3x}$ ne peut-elle pas être solution de $(E)$ ?\n2) Déterminer $\\lambda \\in \\mathbb{R}$ tel que $y_p(x) = \\lambda x e^{3x}$ soit solution de $(E)$.\n3) En déduire la solution générale de $(E)$, puis celle vérifiant $y(0) = 2$.",
         "corrige_etapes": [
-          "1. L'équation caractéristique est $r^2 - 5r + 6 = 0$. Le discriminant est $\\Delta = (-5)^2 - 4(1)(6) = 25 - 24 = 1 > 0$.",
-          "2. Les racines distinctes sont $r_1 = \\frac{5 - 1}{2} = 2$ et $r_2 = \\frac{5 + 1}{2} = 3$.",
-          "3. La solution générale de (E) est $y(x) = C_1 e^{2x} + C_2 e^{3x}$ où $C_1, C_2 \\in \\mathbb{R}$.",
-          "4. Exprimons la dérivée : $y'(x) = 2C_1 e^{2x} + 3C_2 e^{3x}$.",
-          "5. Appliquons les conditions initiales en $x = 0$ :\n   - $f(0) = 1 \\implies C_1 e^{0} + C_2 e^{0} = 1 \\implies C_1 + C_2 = 1$\n   - $f'(0) = 0 \\implies 2C_1 e^{0} + 3C_2 e^{0} = 0 \\implies 2C_1 + 3C_2 = 0$",
-          "6. Résolvons le système linéaire : \n   De la première équation, $C_1 = 1 - C_2$. En substituant dans la seconde :\n   $2(1 - C_2) + 3C_2 = 0 \\implies 2 + C_2 = 0 \\implies C_2 = -2$.\n   On en déduit $C_1 = 1 - (-2) = 3$.",
-          "7. La solution recherchée est $f(x) = 3 e^{2x} - 2 e^{3x}$."
+          "1) Parce que $\\lambda e^{3x}$ est déjà solution de l’équation homogène $y' - 3y = 0$, donc $(\\lambda e^{3x})' - 3(\\lambda e^{3x}) = 0 \\neq 5e^{3x}$.",
+          "2) $y_p'(x) = \\lambda e^{3x} + 3\\lambda x e^{3x}$, donc $y_p' - 3y_p = \\lambda e^{3x}$. On veut $\\lambda e^{3x} = 5e^{3x}$, soit $\\lambda = 5$ et $y_p(x) = 5x e^{3x}$.",
+          "3) Solution générale : $y(x) = (C + 5x)e^{3x}$. Avec $y(0) = 2$, $C = 2$, d’où $y(x) = (2 + 5x)e^{3x}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Refroidissement d’une boisson (loi de Newton, type BAC S2)",
+        "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
+        "corrige_etapes": [
+          "1) $T' = -0,1 T + 3 \\implies T(t) = C e^{-0,1 t} + 30$. $T(0) = 90 \\implies C + 30 = 90 \\implies C = 60$, donc $T(t) = 30 + 60e^{-0,1 t}$.",
+          "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,^\\circ\\text{C}$.",
+          "3) $30 + 60e^{-0,1 t} = 50 \\iff e^{-0,1 t} = \\frac{20}{60} = \\frac{1}{3} \\iff -0,1 t = -\\ln 3 \\iff t = 10\\ln 3 \\approx 11\\text{ min}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Équation du second ordre avec second membre trigonométrique (type BAC S1)",
+        "enonce": "On considère $(E) : y'' - 3y' + 2y = 10\\cos x$.\n1) Résoudre l’équation homogène $(E_0) : y'' - 3y' + 2y = 0$.\n2) Déterminer deux réels $\\alpha$ et $\\beta$ tels que $y_p(x) = \\alpha\\cos x + \\beta\\sin x$ soit solution de $(E)$.\n3) En déduire toutes les solutions de $(E)$, puis celle vérifiant $y(0) = 1$ et $y'(0) = 0$.",
+        "corrige_etapes": [
+          "1) $r^2 - 3r + 2 = 0 \\iff (r - 1)(r - 2) = 0$, donc $y_h(x) = C_1 e^x + C_2 e^{2x}$.",
+          "2) $y_p' = -\\alpha\\sin x + \\beta\\cos x$ et $y_p'' = -\\alpha\\cos x - \\beta\\sin x$. Ainsi $y_p'' - 3y_p' + 2y_p = (\\alpha - 3\\beta)\\cos x + (3\\alpha + \\beta)\\sin x$.",
+          "On résout $\\begin{cases} \\alpha - 3\\beta = 10 \\\\ 3\\alpha + \\beta = 0 \\end{cases} \\implies \\beta = -3\\alpha \\implies 10\\alpha = 10 \\implies \\alpha = 1$ et $\\beta = -3$. Donc $y_p(x) = \\cos x - 3\\sin x$.",
+          "3) Solution générale : $y(x) = C_1 e^x + C_2 e^{2x} + \\cos x - 3\\sin x$. $y(0) = C_1 + C_2 + 1 = 1 \\implies C_1 + C_2 = 0$. $y'(0) = C_1 + 2C_2 - 3 = 0 \\implies C_1 + 2C_2 = 3$. Par soustraction : $C_2 = 3$ et $C_1 = -3$. Solution unique : $y(x) = -3e^x + 3e^{2x} + \\cos x - 3\\sin x$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la solution générale de l'équation différentielle $y' = 4y$ sur $\\mathbb{R}$ ?",
+        "question": "Quelle est la solution générale de $y' + 5y = 0$ sur $\\mathbb{R}$ ?",
         "options": [
-          "$y(x) = C e^{4x}$",
-          "$y(x) = C e^{-4x}$",
-          "$y(x) = 4 e^{Cx}$",
-          "$y(x) = C x^4$"
+          "$C e^{5x}$",
+          "$C e^{-5x}$",
+          "$5 e^{Cx}$",
+          "$C x - 5$"
         ],
-        "correctIndex": 0,
-        "explanation": "D'après le cours, les solutions de $y' = ay$ sont de la forme $y(x) = C e^{ax}$. Ici $a = 4$, d'où $y(x) = C e^{4x}$."
+        "correctIndex": 1,
+        "explanation": "$y' + 5y = 0 \\iff y' = -5y$, donc $y(x) = C e^{-5x}$."
       },
       {
-        "question": "Soit l'équation différentielle $y' = 2y + 6$. Quelle est sa solution particulière constante ?",
+        "question": "Quelle est la solution particulière constante de $y' = 4y - 12$ ?",
         "options": [
-          "$y_p = 6$",
           "$y_p = -3$",
           "$y_p = 3$",
-          "$y_p = -6$"
+          "$y_p = 4$",
+          "$y_p = -12$"
         ],
         "correctIndex": 1,
-        "explanation": "La solution particulière constante d'une équation $y' = ay + b$ est $-b/a$. Ici $a = 2$ et $b = 6$, donc $-\\frac{6}{2} = -3$."
+        "explanation": "$0 = 4y_p - 12 \\iff y_p = 3$."
       },
       {
-        "question": "Quel est le discriminant de l'équation caractéristique associée à l'équation différentielle $y'' - 4y' + 4y = 0$ ?",
+        "question": "Quelle est la solution de $y' = 2y - 4$ telle que $y(0) = 5$ ?",
         "options": [
-          "$\\Delta = 32$",
-          "$\\Delta = 16$",
-          "$\\Delta = 0$",
-          "$\\Delta = -16$"
+          "$5e^{2x} + 2$",
+          "$3e^{2x} + 2$",
+          "$5e^{2x} - 2$",
+          "$7e^{2x} - 2$"
         ],
-        "correctIndex": 2,
-        "explanation": "L'équation caractéristique est $r^2 - 4r + 4 = 0$. Le discriminant vaut $\\Delta = (-4)^2 - 4(1)(4) = 16 - 16 = 0$."
+        "correctIndex": 1,
+        "explanation": "$y(x) = C e^{2x} + 2$. $y(0) = C + 2 = 5 \\implies C = 3$, donc $y(x) = 3e^{2x} + 2$."
       },
       {
-        "question": "Si l'équation caractéristique $ar^2 + br + c = 0$ admet deux racines complexes conjuguées $\\alpha \\pm i\\beta$ (avec $\\beta > 0$), quelle est la forme générale des solutions de l'équation différentielle homogène du second ordre ?",
+        "question": "Quelle est la solution générale de $y'' + 9y = 0$ ?",
         "options": [
-          "$y(x) = C_1 e^{\\alpha x} \\cos(\\beta x) + C_2 e^{\\alpha x} \\sin(\\beta x)$",
-          "$y(x) = (C_1 x + C_2) e^{\\alpha x}$",
-          "$y(x) = C_1 e^{(\\alpha + i\\beta)x} + C_2 e^{(\\alpha - i\\beta)x}$",
-          "$y(x) = e^{\\beta x} (C_1 \\cos(\\alpha x) + C_2 \\sin(\\alpha x))$"
+          "$A\\cos(9x) + B\\sin(9x)$",
+          "$A\\cos(3x) + B\\sin(3x)$",
+          "$C_1 e^{3x} + C_2 e^{-3x}$",
+          "$(C_1 x + C_2)e^{3x}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\omega^2 = 9 \\implies \\omega = 3$, donc $y(x) = A\\cos(3x) + B\\sin(3x)$."
+      },
+      {
+        "question": "Quelle est la solution générale de $y'' - 9y = 0$ ?",
+        "options": [
+          "$A\\cos(3x) + B\\sin(3x)$",
+          "$C_1 e^{3x} + C_2 e^{-3x}$",
+          "$C_1 e^{9x} + C_2$",
+          "$(C_1 x + C_2)e^{3x}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Équation caractéristique $r^2 - 9 = 0 \\iff r = 3$ ou $r = -3$ ($\\Delta > 0$), donc $C_1 e^{3x} + C_2 e^{-3x}$."
+      },
+      {
+        "question": "Quelle est l’équation caractéristique de $2y'' - 5y' + 3y = 0$ ?",
+        "options": [
+          "$2r^2 - 5r + 3 = 0$",
+          "$2r - 5 + 3 = 0$",
+          "$r^2 - 5r + 6 = 0$",
+          "$2r^2 + 5r + 3 = 0$"
         ],
         "correctIndex": 0,
-        "explanation": "Pour des racines complexes conjuguées $\\alpha \\pm i\\beta$, la solution générale est $y(x) = e^{\\alpha x}(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x))$. c'est-à-dire l'option 0."
+        "explanation": "On remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par $1$ : $2r^2 - 5r + 3 = 0$."
       },
       {
-        "question": "Quelle est la solution générale de l'équation différentielle $y'' + 9y = 0$ ?",
+        "question": "Si l’équation caractéristique admet une racine double $r_0 = -1$, quelle est la solution générale ?",
         "options": [
-          "$y(x) = C_1 e^{3x} + C_2 e^{-3x}$",
-          "$y(x) = (C_1 x + C_2) e^{3x}$",
-          "$y(x) = A \\cos(3x) + B \\sin(3x)$",
-          "$y(x) = A \\cos(9x) + B \\sin(9x)$"
+          "$C e^{-x}$",
+          "$(C_1 + C_2)e^{-x}$",
+          "$(C_1 x + C_2)e^{-x}$",
+          "$e^{-x}(A\\cos x + B\\sin x)$"
         ],
         "correctIndex": 2,
-        "explanation": "L'équation est du type $y'' + \\omega^2 y = 0$ avec $\\omega^2 = 9$, soit $\\omega = 3$. La solution générale est $A \\cos(3x) + B \\sin(3x)$."
+        "explanation": "Dans le cas $\\Delta = 0$, la solution générale est $(C_1 x + C_2)e^{r_0 x}$."
       },
       {
-        "question": "Si l'équation caractéristique d'une équation du second ordre admet une racine double réelle $r_0$, quelle est la structure de la solution générale ?",
+        "question": "Si les racines caractéristiques sont $r = -2 \\pm 5i$, quelle est la solution générale réelle ?",
         "options": [
-          "$y(x) = C e^{r_0 x}$",
-          "$y(x) = (C_1 x + C_2) e^{r_0 x}$",
-          "$y(x) = C_1 e^{r_0 x} + C_2 x e^{r_0 x}$",
-          "$y(x) = C_1 \\cos(r_0 x) + C_2 \\sin(r_0 x)$"
+          "$e^{5x}(A\\cos 2x + B\\sin 2x)$",
+          "$e^{-2x}(A\\cos 5x + B\\sin 5x)$",
+          "$C_1 e^{-2x} + C_2 e^{5x}$",
+          "$(C_1 x + C_2)e^{-2x}$"
         ],
         "correctIndex": 1,
-        "explanation": "En cas de racine double $r_0$, la solution générale est donnée par $(C_1 x + C_2)e^{r_0 x}$."
+        "explanation": "Avec $\\alpha = -2$ et $\\beta = 5$, on a $y(x) = e^{-2x}(A\\cos 5x + B\\sin 5x)$."
       },
       {
-        "question": "Dans l'équation $y' = ay + b$, si le paramètre $a$ est strictement négatif, quel est le comportement de la solution générale lorsque $x$ tend vers $+\\infty$ ?",
+        "question": "Combien de conditions initiales faut-il pour déterminer une unique solution d’une équation différentielle du second ordre ?",
         "options": [
-          "La solution tend vers $+\\infty$",
-          "La solution tend vers $-\\infty$",
-          "La solution tend vers la valeur constante $-b/a$",
-          "La solution diverge en oscillant"
+          "$1$",
+          "$2$",
+          "$3$",
+          "Aucune"
         ],
-        "correctIndex": 2,
-        "explanation": "Puisque $a < 0$, le terme $C e^{ax}$ tend vers $0$ lorsque $x \\to +\\infty$. La solution générale $C e^{ax} - \\frac{b}{a}$ tend donc vers $-\\frac{b}{a}$."
+        "correctIndex": 1,
+        "explanation": "La solution générale contient 2 constantes arbitraires : il faut donc 2 conditions (ex. $y(x_0)$ et $y'(x_0)$)."
+      },
+      {
+        "question": "Pour $y(x) = 3\\cos(2x) + 4\\sin(2x)$, quelle est l’amplitude $R$ sous forme $R\\cos(2x + \\varphi)$ ?",
+        "options": [
+          "$7$",
+          "$5$",
+          "$\\sqrt{7}$",
+          "$12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$R = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+      },
+      {
+        "question": "Si $y_1$ et $y_2$ sont deux solutions de $y' - ay = f(x)$, alors $y_1 - y_2$ est solution de :",
+        "options": [
+          "$y' - ay = 2f(x)$",
+          "$y' - ay = 0$",
+          "$y' + ay = 0$",
+          "$y' = 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par linéarité, $(y_1 - y_2)' - a(y_1 - y_2) = f(x) - f(x) = 0$."
+      },
+      {
+        "question": "Quelle limite a $y(t) = 30 + 60e^{-0,1 t}$ lorsque $t \\to +\\infty$ ?",
+        "options": [
+          "$0$",
+          "$30$",
+          "$60$",
+          "$90$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$e^{-0,1 t} \\to 0$ quand $t \\to +\\infty$, donc $y(t) \\to 30$ (équilibre thermique)."
       }
     ],
     "fiche_memo": [
-      "Équation $y' = ay \\implies y(x) = C e^{ax}$ ($C \\in \\mathbb{R}$).",
-      "Équation $y' = ay + b$ ($a \\neq 0$) $\\implies y(x) = C e^{ax} - \\frac{b}{a}$.",
-      "Oscillateur harmonique $y'' + \\omega^2 y = 0$ ($\\omega > 0$) $\\implies y(x) = A \\cos(\\omega x) + B \\sin(\\omega x)$.",
-      "Équation du second ordre $ay'' + by' + cy = 0$ : on pose l'équation caractéristique $ar^2 + br + c = 0$ et on calcule $\\Delta = b^2 - 4ac$.",
-      "Si $\\Delta > 0$, deux racines réelles distinctes $r_1, r_2 \\implies y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$.",
-      "Si $\\Delta = 0$, racine double $r_0 \\implies y(x) = (C_1 x + C_2) e^{r_0 x}$.",
-      "Si $\\Delta < 0$, racines complexes conjuguées $\\alpha \\pm i\\beta \\implies y(x) = e^{\\alpha x}(C_1 \\cos(\\beta x) + C_2 \\sin(\\beta x))$."
+      "$y' = ay \\iff y(x) = C e^{ax}$ ; $y' = ay + b \\; (a \\neq 0) \\iff y(x) = C e^{ax} - \\frac{b}{a}$.",
+      "Superposition : solution générale de $(E)$ = solution homogène $y_h$ + une solution particulière $y_p$.",
+      "$y'' + \\omega^2 y = 0$ ($\\omega > 0$) $\\iff y(x) = A\\cos(\\omega x) + B\\sin(\\omega x) = R\\cos(\\omega x + \\varphi)$.",
+      "$ay'' + by' + cy = 0$ : résoudre $ar^2 + br + c = 0$ ($\\Delta = b^2 - 4ac$).",
+      "$\\Delta > 0 \\implies C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ; $\\Delta = 0 \\implies (C_1 x + C_2)e^{r_0 x}$ ; $\\Delta < 0 \\implies e^{\\alpha x}(A\\cos\\beta x + B\\sin\\beta x)$.",
+      "Toujours calculer les constantes à la fin à l’aide des conditions initiales $y(x_0)$ (et $y'(x_0)$ au 2nd ordre)."
     ],
     "lexique": [
       {
-        "terme": "Équation différentielle",
-        "definition": "Relation mathématique liant une fonction inconnue et ses dérivées successives."
-      },
-      {
-        "terme": "Équation homogène",
-        "definition": "Équation différentielle linéaire sans second membre (le terme constant ou fonction indépendante est nul)."
-      },
-      {
-        "terme": "Équation caractéristique",
-        "definition": "Équation algébrique polynomiale associée à une équation différentielle linéaire à coefficients constants permettant de trouver ses solutions."
+        "terme": "Équation différentielle homogène",
+        "definition": "Équation sans second membre (membre de droite égal à $0$), dont l’ensemble des solutions est un espace vectoriel."
       },
       {
         "terme": "Condition initiale",
-        "definition": "Donnée supplémentaire fixant la valeur de la solution ou de ses dérivées en un point particulier, permettant de déterminer les constantes d'intégration."
+        "definition": "Valeur imposée à $y(x_0)$ (et $y'(x_0)$ au second ordre) permettant de fixer de manière unique les constantes d’intégration."
+      },
+      {
+        "terme": "Principe de superposition",
+        "definition": "Propriété selon laquelle toute solution de $(E)$ s’écrit $y = y_h + y_p$."
       },
       {
         "terme": "Oscillateur harmonique",
-        "definition": "Système physique ou mathématique régi par l'équation différentielle $y'' + \\omega^2 y = 0$, caractérisé par des oscillations périodiques sinusoïdales."
+        "definition": "Système régi par $y'' + \\omega^2 y = 0$, de pulsation $\\omega$ et de période $T = \\frac{2\\pi}{\\omega}$."
       },
       {
-        "terme": "Discriminant",
-        "definition": "Nombre $\\Delta = b^2 - 4ac$ associé à un polynôme du second ordre ou à une équation caractéristique, déterminant la nature de ses racines."
+        "terme": "Équation caractéristique",
+        "definition": "Équation algébrique $ar^2 + br + c = 0$ associée à $ay'' + by' + cy = 0$."
+      },
+      {
+        "terme": "Résonance (second membre)",
+        "definition": "Situation où le second membre $k e^{\\alpha x}$ est déjà solution de l’équation homogène ($\\alpha = a$), imposant d’essayer $\\lambda x e^{ax}$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "1er ordre",
+        "front": "Quelle est la solution générale de $y' = ay + b$ ($a \\neq 0$) ?",
+        "back": "$y(x) = C e^{ax} - \\frac{b}{a}$ ($C \\in \\mathbb{R}$)."
+      },
+      {
+        "tag": "Piège",
+        "front": "Dans $y' = ay + b$ avec $b \\neq 0$, a-t-on $C = y(0)$ ?",
+        "back": "NON ! $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$."
+      },
+      {
+        "tag": "2nd ordre",
+        "front": "Quelle est la solution générale de $y'' + \\omega^2 y = 0$ ($\\omega > 0$) ?",
+        "back": "$y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$."
+      },
+      {
+        "tag": "Discriminant nul",
+        "front": "Quelle est la solution de $ay'' + by' + cy = 0$ si $\\Delta = 0$ (racine $r_0$) ?",
+        "back": "$y(x) = (C_1 x + C_2) e^{r_0 x}$ (ne jamais oublier le $x$ !)."
+      },
+      {
+        "tag": "Discriminant négatif",
+        "front": "Quelle est la solution réelle si $r = \\alpha \\pm i\\beta$ ($\\beta > 0$) ?",
+        "back": "$y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$."
+      },
+      {
+        "tag": "Superposition",
+        "front": "Comment résoudre $y' - ay = f(x)$ une fois $y_p$ trouvée ?",
+        "back": "On additionne : $y(x) = C e^{ax} + y_p(x)$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude complète des équations différentielles linéaires du premier et du second ordre à coefficients constants, incluant les méthodes de résolution par équation caractéristique et l'exploitation des conditions initiales."
+    }
   },
   {
     "id": "tle-maths-09-statistiques-doubles",
     "niveau": "terminale",
-    "serie": "L, S2-S4",
+    "serie": "L2 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 2 : Statistiques & Probabilités",
     "numero_chapitre": 9,
     "titre_chapitre": "Statistiques à deux variables et ajustement linéaire",
+    "resume_court": "Nuage de points, point moyen $G(\\bar{x} ; \\bar{y})$, variances $V(X)$ et $V(Y)$, covariance $\\operatorname{Cov}(X, Y)$, méthode de Mayer, droites de régression des moindres carrés $(D_{y/x})$ et $(D_{x/y})$, coefficient de corrélation linéaire $r$ et ajustements exponentiels.",
     "duree_heures": 6,
     "objectifs_pedagogiques": [
-      "Calculer le point moyen G(\\bar{x}, \\bar{y})",
-      "Calculer les variances V(X), V(Y) et la covariance Cov(X, Y)",
-      "Determiner les deux droites de regression D_{y/x} et D_{x/y}",
-      "Calculer et interpreter le coefficient de correlation lineaire r"
+      "Représenter une série statistique double par un nuage de points et calculer les coordonnées du point moyen $G(\\bar{x} ; \\bar{y})$.",
+      "Calculer les variances marginales $V(X), V(Y)$, les écarts-types $\\sigma_X, \\sigma_Y$ et la covariance $\\operatorname{Cov}(X, Y)$ à l’aide des formules de Koenig-Huygens.",
+      "Déterminer les équations des deux droites de régression linéaire $(D_{y/x})$ et $(D_{x/y})$ (moindres carrés) ainsi que la droite de Mayer, et effectuer des prévisions.",
+      "Calculer et interpréter le coefficient de corrélation linéaire $r$, et ramener un ajustement exponentiel ou puissance à un ajustement linéaire par changement de variable."
     ],
     "prerequis": [
-      "Statistiques a une variable",
-      "Calcul algebrique et equations de droites dans le plan",
-      "Notion de fonction affine"
+      "Statistiques à une variable : moyenne, variance et écart-type (Seconde / Première).",
+      "Équation réduite d’une droite dans le plan ($y = ax + b$) et calcul de pente.",
+      "Fonction logarithme népérien $\\ln$ et fonction exponentielle $\\exp$ pour les ajustements non linéaires."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Pour la série $X = \\{2 ; 4 ; 6 ; 8\\}$, quelle est la moyenne $\\bar{x}$ ?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$6$",
+          "$20$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\bar{x} = \\frac{2 + 4 + 6 + 8}{4} = \\frac{20}{4} = 5$."
+      },
+      {
+        "question": "Quelle est la formule développée (Koenig-Huygens) de la variance $V(X)$ ?",
+        "options": [
+          "$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$",
+          "$\\frac{1}{N}\\sum x_i^2 + \\bar{x}^2$",
+          "$\\left(\\frac{1}{N}\\sum x_i\\right)^2$",
+          "$\\frac{1}{N}\\sum (x_i - \\bar{x})$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La formule de Koenig-Huygens est $V(X) = \\overline{X^2} - \\bar{x}^2 = \\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$."
+      },
+      {
+        "question": "Par quel point particulier passe obligatoirement toute droite de régression linéaire ?",
+        "options": [
+          "L’origine $O(0 ; 0)$",
+          "Le premier point $(x_1 ; y_1)$",
+          "Le point moyen $G(\\bar{x} ; \\bar{y})$",
+          "Le dernier point $(x_N ; y_N)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les deux droites de régression $(D_{y/x})$ et $(D_{x/y})$ (ainsi que celle de Mayer) passent toutes par le point moyen $G(\\bar{x} ; \\bar{y})$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Serie statistique double et point moyen",
-        "explication_complete": [
-          "En mathematiques appliquees, l'etude conjointe de deux caracteres quantitatifs $X$ et $Y$ observes sur une meme population de taille $N$ conduit a la notion de serie statistique a deux variables. Chaque individu est caracterise par un couple de valeurs $(x_i, y_i).",
-          "Le plan cartesien muni d'un repère orthogonal permet de representer cette serie par un nuage de points de coordonnees $(x_i, y_i)$. L'analyse de ce nuage permet de degager une tendance globale quant a la liaison statistique entre les deux variables $X$ et $Y$.",
-          "Le point moyen du nuage, note $G$, resume a lui seul la tendance centrale de la distribution bi-dimensionnelle. Ses coordonnees sont les moyennes arithmetiques respectives des series marginales $X$ et $Y$."
+        "titre": "1. Série statistique double, nuage de points et point moyen $G$",
+        "introduction": [
+          "En économie, en agronomie ou en médecine, on mesure souvent simultanément deux grandeurs numériques $X$ et $Y$ sur une même population de taille $N$ (par exemple le rang de l’année et la production agricole au Sénégal, ou le budget publicitaire et le chiffre d’affaires d’une entreprise).",
+          "L’objectif des statistiques à deux variables est d’analyser le lien entre $X$ et $Y$, de le modéliser par une droite (ajustement linéaire) et d’effectuer des prévisions fiables."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Coordonnees du point moyen G",
-            "contenu": "Le point moyen $G$ d'une serie statistique double deffectif total $N$ a pour coordonnees $(\\bar{x}, \\bar{y})$ definies par : $$\\bar{x} = \\frac{1}{N} \\sum_{i=1}^{n} x_i = \\frac{1}{N} \\sum_{j=1}^{p} n_j x_j$$ et $$\\bar{y} = \\frac{1}{N} \\sum_{i=1}^{n} y_i = \\frac{1}{N} \\sum_{k=1}^{q} n_k y_k$$ ou $n_i$ represente les effectifs associes aux valeurs distinctes.",
-            "conclusion": "Le point moyen $G(\\bar{x}, \\bar{y})$ appartient toujours aux deux droites de regression lineaire."
+            "numero": "1.1",
+            "titre": "Représentation par un nuage de points",
+            "contenu": [
+              "Une série statistique double est donnée par une liste de $N$ couples $(x_1 ; y_1), (x_2 ; y_2), \\dots, (x_N ; y_N)$ (ou, dans le cas d’effectifs répétés, par un tableau de contingence donnant l’effectif $n_{ij}$ de chaque couple $(x_i ; y_j)$, avec $\\sum n_{ij} = N$).",
+              "Dans un repère orthogonal du plan, l’ensemble des points $M_i(x_i ; y_i)$ s’appelle le nuage de points associé à la série.",
+              "L’allure du nuage renseigne immédiatement : si les points sont sensiblement alignés le long d’une droite, un ajustement affine (linéaire) est pertinent."
+            ],
+            "formules": [
+              "N = \\sum_{i,j} n_{ij}, \\qquad \\text{Nuage de points } \\mathcal{N} = \\{M_i(x_i ; y_i),\\; 1 \\le i \\le N\\}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul du point moyen pour des donnees economiques",
-            "contenu": "Soit l'etude de la depense en publicite en dizaines de milliers de FCFA ($X$) et le chiffre d'affaires en millions de FCFA ($Y$) de cinq PME dakaroises : $P_1(2, 5)$, $P_2(4, 7)$, $P_3(5, 8)$, $P_4(7, 10)$, $P_5(8, 10)$. Calculons le point moyen $G$.",
-            "conclusion": "\\bar{x} = \\frac{2+4+5+7+8}{5} = \\frac{26}{5} = 5{,}2 \\quad \\text{et} \\quad \\bar{y} = \\frac{5+7+8+10+10}{5} = \\frac{40}{5} = 8$. Donc $G(5{,}2 ; 8)$."
+            "numero": "1.2",
+            "titre": "Point moyen $G(\\bar{x} ; \\bar{y})$",
+            "contenu": [
+              "Le point moyen (ou centre de gravité) du nuage est le point $G$ dont l’abscisse est la moyenne arithmétique $\\bar{x}$ des $x_i$ et l’ordonnée est la moyenne arithmétique $\\bar{y}$ des $y_i$.",
+              "Dans le cas d’un tableau à double entrée d’effectifs marginaux $n_{i\\bullet}$ et $n_{\\bullet j}$, on pondère chaque valeur par son effectif marginal."
+            ],
+            "formules": [
+              "\\bar{x} = \\frac{1}{N}\\sum_{i=1}^N x_i, \\qquad \\bar{y} = \\frac{1}{N}\\sum_{i=1}^N y_i, \\qquad G(\\bar{x} ; \\bar{y})"
+            ],
+            "exemple_resolu": {
+              "titre": "Chiffre d’affaires d’une PME agroalimentaire à Thiès sur 5 ans",
+              "enonce": "On relève le chiffre d’affaires $y_i$ (en millions de FCFA) selon le rang de l’année $x_i$ : $(1 ; 10)$, $(2 ; 12)$, $(3 ; 15)$, $(4 ; 19)$, $(5 ; 24)$. Calculer les coordonnées du point moyen $G$.",
+              "etapes": [
+                "Effectif total : $N = 5$.",
+                "Moyenne des abscisses : $\\bar{x} = \\frac{1 + 2 + 3 + 4 + 5}{5} = \\frac{15}{5} = 3$.",
+                "Moyenne des ordonnées : $\\bar{y} = \\frac{10 + 12 + 15 + 19 + 24}{5} = \\frac{80}{5} = 16$."
+              ],
+              "verification": "Le point moyen du nuage est $G(3 ; 16)$."
+            }
           }
-        ],
-        "formules": [
-          "\\bar{x} = \\frac{1}{N} \\sum_{i=1}^{n} x_i",
-          "\\bar{y} = \\frac{1}{N} \\sum_{i=1}^{n} y_i",
-          "G(\\bar{x}, \\bar{y})"
         ]
       },
       {
-        "titre": "2. Variance, covariance et ecart-type",
-        "explication_complete": [
-          "Pour mesurer la dispersion des valeurs autour de leurs moyennes respectives et apphender la liaison lineaire, il est necessaire d'introduire des parametres de dispersion conjoints tels que la covariance.",
-          "La variance d'une variable mesure sa dispersion. La covariance quant a elle quantifie la variation simultanee de deux variables aleatoires ou statistiques. Une covariance positive indique que lorsque $X$ augmente, $Y$ a tendance a augmenter.",
-          "Le calcul de ces parametres s'appuie sur des formules de Koenig developpees afin de simplifier les operations arithmetiques sur les grands echantillons."
+        "titre": "2. Variances marginales, écarts-types et covariance",
+        "introduction": [
+          "Pour quantifier la dispersion de chaque variable et surtout le sens et l’intensité de leur variation conjointe, on introduit trois paramètres fondamentaux : $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Variance et Covariance",
-            "contenu": "La variance de $X$ est $V(X) = \\frac{1}{N} \\sum_{i=1}^{n} (x_i - \\bar{x})^2 = \\left(\\frac{1}{N} \\sum_{i=1}^{n} x_i^2\\right) - \\bar{x}^2$. De meme pour $Y$: $V(Y) = \\frac{1}{N} \\sum_{i=1}^{n} (y_i - \\bar{y})^2 = \\left(\\frac{1}{N} \\sum_{i=1}^{n} y_i^2\\right) - \\bar{y}^2$. La covariance de $X$ et $Y$ est definie par : $$\\operatorname{Cov}(X,Y) = \\frac{1}{N} \\sum_{i=1}^{n} (x_i - \\bar{x})(y_i - \\bar{y}) = \\left(\\frac{1}{N} \\sum_{i=1}^{n} x_i y_i\\right) - \\bar{x}\\bar{y}$$",
-            "conclusion": "La covariance peut etre positive, negative ou nulle selon le sens de la liaison lineaire."
+            "numero": "2.1",
+            "titre": "Variances $V(X)$, $V(Y)$ et écarts-types $\\sigma_X, \\sigma_Y$",
+            "contenu": [
+              "La variance de $X$ mesure la dispersion des valeurs $x_i$ autour de $\\bar{x}$ ; elle est toujours positive ou nulle. L’écart-type $\\sigma_X = \\sqrt{V(X)}$ s’exprime dans la même unité que $X$.",
+              "En pratique au BAC, la formule développée de Koenig-Huygens est beaucoup plus rapide et moins sujette aux erreurs d’arrondi que la formule de définition."
+            ],
+            "formules": [
+              "V(X) = \\frac{1}{N}\\sum_{i=1}^N (x_i - \\bar{x})^2 = \\frac{1}{N}\\sum_{i=1}^N x_i^2 - \\bar{x}^2, \\qquad \\sigma_X = \\sqrt{V(X)}",
+              "V(Y) = \\frac{1}{N}\\sum_{i=1}^N (y_i - \\bar{y})^2 = \\frac{1}{N}\\sum_{i=1}^N y_i^2 - \\bar{y}^2, \\qquad \\sigma_Y = \\sqrt{V(Y)}"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Unites des parametres statistiques",
-            "contenu": "La covariance possede pour unite le produit des unites des variables $X$ et $Y$. Elle n'est donc pas adimensionnelle, contrairement au coefficient de correlation.",
-            "conclusion": "Soyez vigilants lors de l'analyse dimensionnelle des resultats numeriques."
+            "numero": "2.2",
+            "titre": "Covariance $\\operatorname{Cov}(X, Y)$ et formule de Koenig-Huygens",
+            "contenu": [
+              "La covariance de $(X, Y)$ est la moyenne des produits des écarts à la moyenne : $\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum_{i=1}^N (x_i - \\bar{x})(y_i - \\bar{y})$.",
+              "Contrairement à une variance, la covariance peut être positive (les deux variables tendent à croître ensemble), négative (l’une décroît quand l’autre croît) ou nulle."
+            ],
+            "formules": [
+              "\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum_{i=1}^N (x_i - \\bar{x})(y_i - \\bar{y}) = \\frac{1}{N}\\sum_{i=1}^N x_i y_i - \\bar{x}\\bar{y}"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la formule développée de la covariance",
+              "etapes": [
+                "Développons chaque produit : $(x_i - \\bar{x})(y_i - \\bar{y}) = x_i y_i - \\bar{y} x_i - \\bar{x} y_i + \\bar{x}\\bar{y}$.",
+                "Sommons pour $i$ allant de $1$ à $N$ et divisons par $N$ :",
+                "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{y}\\left(\\frac{1}{N}\\sum x_i\\right) - \\bar{x}\\left(\\frac{1}{N}\\sum y_i\\right) + \\frac{1}{N}(N\\bar{x}\\bar{y})$.",
+                "Comme $\\frac{1}{N}\\sum x_i = \\bar{x}$ et $\\frac{1}{N}\\sum y_i = \\bar{y}$, il vient $\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y} - \\bar{x}\\bar{y} + \\bar{x}\\bar{y}$."
+              ],
+              "conclusion": "Finalement, $\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum_{i=1}^N x_i y_i - \\bar{x}\\bar{y}$."
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$ (suite de l’exemple de Thiès)",
+              "enonce": "Pour les 5 couples $(1;10), (2;12), (3;15), (4;19), (5;24)$ de point moyen $G(3 ; 16)$, calculer $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$.",
+              "etapes": [
+                "$\\sum x_i^2 = 1 + 4 + 9 + 16 + 25 = 55 \\implies V(X) = \\frac{55}{5} - 3^2 = 11 - 9 = 2$ (et $\\sigma_X = \\sqrt{2} \\approx 1,414$).",
+                "$\\sum y_i^2 = 100 + 144 + 225 + 361 + 576 = 1406 \\implies V(Y) = \\frac{1406}{5} - 16^2 = 281,2 - 256 = 25,2$ (et $\\sigma_Y = \\sqrt{25,2} \\approx 5,020$).",
+                "$\\sum x_i y_i = 10 + 24 + 45 + 76 + 120 = 275 \\implies \\operatorname{Cov}(X, Y) = \\frac{275}{5} - 3 \\times 16 = 55 - 48 = 7$."
+              ],
+              "verification": "La covariance est positive ($7 > 0$) : le chiffre d’affaires croît nettement avec les années."
+            }
           }
-        ],
-        "formules": [
-          "V(X) = \\overline{X^2} - (\\bar{x})^2",
-          "V(Y) = \\overline{Y^2} - (\\bar{y})^2",
-          "\\operatorname{Cov}(X,Y) = \\overline{XY} - \\bar{x}\\bar{y}"
         ]
       },
       {
-        "titre": "3. Droites de regression lineaire et coefficient de correlation",
-        "explication_complete": [
-          "L'ajustement lineaire consiste a trouver une fonction affine modelisant au mieux le nuage de points. On distingue deux droites de regression selon le choix de la variable explicative.",
-          "La droite de regression de $Y$ en $X$, noteedominee $D_{y/x}$, minimise la somme des carres des ecarts paralleles a l'axe des ordonnees. Son equation est de la forme $y = ax + b$.",
-          "Le coefficient de correlation lineaire $r$ permet d'evaluer la qualite de l'ajustement affine. Il est compris entre -1 et 1."
+        "titre": "3. Ajustement linéaire : méthode de Mayer et méthode des moindres carrés",
+        "introduction": [
+          "Ajuster un nuage de points par une droite consiste à trouver l’équation d’une droite qui résume au mieux la tendance du nuage afin d’estimer des valeurs intermédiaires (interpolation) ou futures (extrapolation)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Calcul des coefficients des droites de regression",
-            "contenu": "Pour la droite $D_{y/x} : y = ax + b$ : $a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$. La droite passe necessairement par $G(\\bar{x}, \\bar{y})$. Pour la droite $D_{x/y} : x = a'y + b'$ : $a' = \\frac{\\operatorname{Cov}(X,Y)}{V(Y)}$ et $b' = \\bar{x} - a'\\bar{y}$.",
-            "conclusion": "Verifiez systematiquement que le point $G$ verifie les equations de ces deux droites."
+            "numero": "3.1",
+            "titre": "Méthode de Mayer",
+            "contenu": [
+              "On range les points par abscisses croissantes, puis on partage le nuage en deux sous-nuages $E_1$ et $E_2$ de même effectif (ou d’effectifs différant de $1$ si $N$ est impair).",
+              "On calcule les points moyens partiels $G_1(\\bar{x}_1 ; \\bar{y}_1)$ de $E_1$ et $G_2(\\bar{x}_2 ; \\bar{y}_2)$ de $E_2$. La droite de Mayer est la droite $(G_1 G_2)$ ; elle passe toujours par le point moyen global $G$."
+            ],
+            "formules": [
+              "a_{\\text{Mayer}} = \\frac{\\bar{y}_2 - \\bar{y}_1}{\\bar{x}_2 - \\bar{x}_1}, \\qquad y - \\bar{y}_1 = a_{\\text{Mayer}}(x - \\bar{x}_1)"
+            ]
           },
           {
-            "type": "REGLE",
-            "titre": "Coefficient de correlation lineaire de Bravais-Pearson",
-            "contenu": "Le coefficient $r$ est defini par : $$r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma(X)\\sigma(Y)} = \\frac{\\operatorname{Cov}(X,Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$$ avec $r \\in [-1, 1]$.",
-            "conclusion": "Si $|r|$ est proche de 1, la correlation lineaire est forte. Si $r$ est proche de 0, il n'y a pas de liaison lineaire."
+            "numero": "3.2",
+            "titre": "Méthode des moindres carrés : droites de régression $(D_{y/x})$ et $(D_{x/y})$",
+            "contenu": [
+              "La droite de régression de $Y$ en $X$, notée $(D_{y/x})$, est la droite d’équation $y = ax + b$ qui minimise la somme des carrés des écarts verticaux $\\sum_{i=1}^N (y_i - (ax_i + b))^2$. Elle sert à estimer $y$ connaissant $x$.",
+              "Symétriquement, la droite de régression de $X$ en $Y$, notée $(D_{x/y})$, d’équation $x = a'y + b'$, minimise la somme des carrés des écarts horizontaux $\\sum_{i=1}^N (x_i - (a'y_i + b'))^2$. Elle sert à estimer $x$ connaissant $y$.",
+              "Les deux droites se coupent exactement au point moyen $G(\\bar{x} ; \\bar{y})$."
+            ],
+            "formules": [
+              "(D_{y/x}) : y = ax + b \\quad \\text{avec } a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)} \\text{ et } b = \\bar{y} - a\\bar{x}",
+              "(D_{x/y}) : x = a'y + b' \\quad \\text{avec } a' = \\frac{\\operatorname{Cov}(X, Y)}{V(Y)} \\text{ et } b' = \\bar{x} - a'\\bar{y}"
+            ],
+            "methode": {
+              "titre": "Organiser ses calculs dans un tableau complet le jour du BAC",
+              "etapes": [
+                "Construire un tableau à 5 lignes (ou colonnes) : $x_i$, $y_i$, $x_i^2$, $y_i^2$, $x_i y_i$, et calculer soigneusement la somme de chaque ligne.",
+                "Diviser par $N$ pour obtenir $\\bar{x}$, $\\bar{y}$, puis appliquer Koenig-Huygens pour $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$.",
+                "Vérifier que $V(X) > 0$ et $V(Y) > 0$ (si vous trouvez une variance négative, il y a une erreur de calcul !).",
+                "Calculer $a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ puis $b = \\bar{y} - a\\bar{x}$, et écrire explicitement $(D_{y/x}) : y = ax + b$."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Équation de $(D_{y/x})$ et prévision pour l’année 7",
+              "enonce": "En reprenant $G(3 ; 16)$, $V(X) = 2$ et $\\operatorname{Cov}(X, Y) = 7$, déterminer $(D_{y/x})$ et estimer le chiffre d’affaires pour $x = 7$.",
+              "etapes": [
+                "Coefficient directeur : $a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)} = \\frac{7}{2} = 3,5$.",
+                "Ordonnée à l’origine : $b = \\bar{y} - a\\bar{x} = 16 - 3,5 \\times 3 = 16 - 10,5 = 5,5$.",
+                "Équation : $(D_{y/x}) : y = 3,5x + 5,5$.",
+                "Prévision pour $x = 7$ : $y = 3,5 \\times 7 + 5,5 = 24,5 + 5,5 = 30$ millions de FCFA."
+              ],
+              "verification": "Pour $x = \\bar{x} = 3$, $3,5(3) + 5,5 = 16 = \\bar{y}$ : la droite passe bien par $G(3 ; 16)$."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Coefficient de corrélation linéaire $r$ et ajustements non linéaires",
+        "introduction": [
+          "Avant de se fier à une prévision par ajustement linéaire, il est impératif de mesurer la qualité de l’alignement du nuage de points grâce au coefficient de corrélation linéaire $r$."
         ],
-        "formules": [
-          "a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)}",
-          "b = \\bar{y} - a\\bar{x}",
-          "r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Définition, propriétés et interprétation de $r$",
+            "contenu": [
+              "Le coefficient de corrélation linéaire entre $X$ et $Y$ est le nombre sans unité défini (pour $\\sigma_X > 0$ et $\\sigma_Y > 0$) par $r = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y}$.",
+              "Propriétés fondamentales : $r$ a toujours le même signe que $\\operatorname{Cov}(X, Y)$ (donc que $a$ et $a'$), il vérifie $-1 \\le r \\le 1$, et on a la relation remarquable $r^2 = a \\cdot a'$.",
+              "Plus $|r|$ est proche de $1$, plus les points sont alignés et plus les deux droites $(D_{y/x})$ et $(D_{x/y})$ sont proches (elles sont confondues si et seulement si $|r| = 1$)."
+            ],
+            "formules": [
+              "r = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y} = \\frac{\\operatorname{Cov}(X, Y)}{\\sqrt{V(X) \\cdot V(Y)}}, \\qquad -1 \\le r \\le 1, \\qquad r^2 = a \\cdot a'"
+            ],
+            "tableau": {
+              "headers": [
+                "Valeur de $|r|$",
+                "Interprétation statistique",
+                "Validité de l’ajustement linéaire"
+              ],
+              "rows": [
+                [
+                  "$|r| = 1$",
+                  "Points rigoureusement alignés",
+                  "Ajustement linéaire parfait ; $(D_{y/x}) = (D_{x/y})$"
+                ],
+                [
+                  "$0,87 \\le |r| < 1$",
+                  "Forte corrélation linéaire",
+                  "Ajustement affine très fiable et justifié"
+                ],
+                [
+                  "$0,5 \\le |r| < 0,87$",
+                  "Corrélation moyenne",
+                  "Tendance linéaire modérée, prudence sur les prévisions"
+                ],
+                [
+                  "$|r| < 0,5$ (proche de $0$)",
+                  "Corrélation faible ou nulle",
+                  "Ajustement linéaire non pertinent"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Vérification de la relation $r^2 = a \\cdot a'$",
+              "etapes": [
+                "On a $a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ et $a' = \\frac{\\operatorname{Cov}(X, Y)}{V(Y)}$.",
+                "Leur produit vaut $a \\cdot a' = \\frac{(\\operatorname{Cov}(X, Y))^2}{V(X) V(Y)} = \\left(\\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y}\\right)^2 = r^2$."
+              ],
+              "conclusion": "Ainsi $r = \\varepsilon \\sqrt{a \\cdot a'}$ où $\\varepsilon$ est le signe commun de $a$, $a'$ et $\\operatorname{Cov}(X, Y)$."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Ajustements exponentiels et puissances par changement de variable",
+            "contenu": [
+              "Lorsque le nuage de points présente une courbure exponentielle ($y = A e^{bx}$ avec $A > 0$), on effectue le changement de variable $Z = \\ln y$. La relation devient $Z = bx + \\ln A$, qui est une équation affine en $(X, Z)$ !",
+              "On réalise alors l’ajustement linéaire de $Z$ en $X$ pour trouver $Z = bx + c$, puis on revient à $y$ en écrivant $y = e^{bx + c} = e^c e^{bx}$."
+            ],
+            "exemple_resolu": {
+              "titre": "Calcul de $r$ et passage d’un ajustement en $Z = \\ln y$ à $y$",
+              "enonce": "1) Calculer $r$ pour l’exemple de Thiès ($V(X) = 2$, $V(Y) = 25,2$, $\\operatorname{Cov}(X, Y) = 7$) et conclure.\n2) Pour une autre série, l’ajustement de $Z = \\ln y$ en $x$ donne $Z = 0,2x + 1,5$. Exprimer $y$ en fonction de $x$.",
+              "etapes": [
+                "1) $r = \\frac{7}{\\sqrt{2 \\times 25,2}} = \\frac{7}{\\sqrt{50,4}} \\approx \\frac{7}{7,0993} \\approx 0,986$. Comme $0,986 \\ge 0,87$, la corrélation linéaire positive est très forte : l’ajustement affine est pleinement justifié.",
+                "2) $\\ln y = 0,2x + 1,5 \\iff y = e^{0,2x + 1,5} = e^{1,5} e^{0,2x} \\approx 4,48\\,e^{0,2x}$."
+              ],
+              "verification": "Pour $x = 0$, $y = e^{1,5} \\approx 4,48$ et $\\ln(4,48) \\approx 1,5$."
+            },
+            "attention": "Deux pièges fréquents au BAC : 1) Si vous obtenez $|r| > 1$, c’est FORCÉMENT une erreur de calcul (vérifiez $V(X)$ et $\\operatorname{Cov}(X, Y)$). 2) Ne jamais confondre $a$ (pente de $y = ax + b$, divisée par $V(X)$) et $a'$ (pente de $x = a'y + b'$, divisée par $V(Y)$)."
+          }
         ]
       }
     ],
@@ -50886,282 +53052,556 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Etude de serie double simple",
-        "enonce": "On considere la serie statistique double $(X,Y)$ suivante mesuree a Thies : $X_i \\in \\{1, 2, 3, 4, 5\\}$ et $Y_i \\in \\{2, 4, 5, 4, 8\\}$. Calculer les moyennes $\\bar{x}$, $\\bar{y}$, les variances $V(X)$, $V(Y)$, la covariance $\\operatorname{Cov}(X,Y)$ et le coefficient de correlation $r$.",
+        "titre": "Point moyen, variances, covariance et droite $(D_{y/x})$",
+        "enonce": "On considère la série statistique double suivante :\n$x_i : 1, 2, 3, 4, 5$ et $y_i : 3, 5, 6, 9, 12$.\n1) Calculer le point moyen $G(\\bar{x} ; \\bar{y})$.\n2) Calculer $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$.\n3) Déterminer l’équation de $(D_{y/x})$ et le coefficient de corrélation $r$.",
         "corrige_etapes": [
-          "Calcul de $\\bar{x} = (1+2+3+4+5)/5 = 3$.",
-          "Calcul de $\\bar{y} = (2+4+5+4+8)/5 = 23/5 = 4{,}6$.",
-          "Calcul de $\\overline{X^2} = (1+4+9+16+25)/5 = 55/5 = 11$, donc $V(X) = 11 - 3^2 = 2$.",
-          "Calcul de $\\overline{Y^2} = (4+16+25+16+64)/5 = 125/5 = 25$, donc $V(Y) = 25 - 4{,}6^2 = 25 - 21{,}16 = 3{,}84$.",
-          "Calcul de $\\overline{XY} = (2+8+15+16+40)/5 = 81/5 = 16{,}2$.",
-          "Calcul de $\\operatorname{Cov}(X,Y) = 16{,}2 - 3 \\times 4{,}6 = 16{,}2 - 13{,}8 = 2{,}4$.",
-          "Calcul de $r = \\frac{2{,}4}{\\sqrt{2} \\times \\sqrt{3{,}84}} = \\frac{2{,}4}{1{,}414 \\times 1{,}96} \\approx 0{,}866$."
+          "1) $\\bar{x} = \\frac{15}{5} = 3$ ; $\\bar{y} = \\frac{35}{5} = 7$, donc $G(3 ; 7)$.",
+          "2) $\\sum x_i^2 = 55 \\implies V(X) = 11 - 9 = 2$. $\\sum y_i^2 = 9 + 25 + 36 + 81 + 144 = 295 \\implies V(Y) = \\frac{295}{5} - 49 = 59 - 49 = 10$. $\\sum x_i y_i = 3 + 10 + 18 + 36 + 60 = 127 \\implies \\operatorname{Cov}(X, Y) = \\frac{127}{5} - 21 = 25,4 - 21 = 4,4$.",
+          "3) $a = \\frac{4,4}{2} = 2,2$ et $b = 7 - 2,2(3) = 0,4$, donc $(D_{y/x}) : y = 2,2x + 0,4$. $r = \\frac{4,4}{\\sqrt{2 \\times 10}} = \\frac{4,4}{\\sqrt{20}} \\approx 0,984$ (très forte corrélation positive)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Equation de la droite de regression a Dakar",
-        "enonce": "A partir des donnees de l'exercice 1, determiner l'equation de la droite de regression de $Y$ en $X$ noteee $D_{y/x}$ et predire la valeur de $Y$ pour $X = 6$.",
+        "titre": "Méthode de Mayer",
+        "enonce": "On reprend une série de 6 points : $(1;2), (2;5), (3;7), (4;8), (5;11), (6;15)$.\n1) Partager le nuage en deux sous-nuages de 3 points et calculer $G_1$ et $G_2$.\n2) Déterminer l’équation de la droite de Mayer $(G_1 G_2)$ et vérifier qu’elle passe par le point moyen global $G$.",
         "corrige_etapes": [
-          "Rappel de la formule du coefficient directeur : $a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)} = \\frac{2{,}4}{2} = 1{,}2$.",
-          "Calcul de l'ordonnee a l'origine : $b = \\bar{y} - a\\bar{x} = 4{,}6 - (1{,}2 \\times 3) = 4{,}6 - 3{,}6 = 1$.",
-          "Equation de la droite $D_{y/x} : y = 1{,}2x + 1$.",
-          "Prevision pour $X = 6$ : $y = 1{,}2(6) + 1 = 7{,}2 + 1 = 8{,}2$."
+          "1) $G_1$ : $\\bar{x}_1 = \\frac{1+2+3}{3} = 2$, $\\bar{y}_1 = \\frac{2+5+7}{3} = \\frac{14}{3}$. $G_2$ : $\\bar{x}_2 = \\frac{4+5+6}{3} = 5$, $\\bar{y}_2 = \\frac{8+11+15}{3} = \\frac{34}{3}$.",
+          "2) Pente : $a = \\frac{34/3 - 14/3}{5 - 2} = \\frac{20/3}{3} = \\frac{20}{9} \\approx 2,22$. Ordonnée à l’origine : $b = \\frac{14}{3} - \\frac{40}{9} = \\frac{2}{9}$. Droite : $y = \\frac{20}{9}x + \\frac{2}{9}$.",
+          "Point moyen global : $\\bar{x} = 3,5$, $\\bar{y} = \\frac{48}{6} = 8$. Vérification : $\\frac{20}{9}(3,5) + \\frac{2}{9} = \\frac{72}{9} = 8$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Proprietes de symetrie et correlation parfaite",
-        "enonce": "Demontrer que si tous les points du nuage sont alignes sur une droite d'equation $y = mx + p$ avec $m > 0$, alors le coefficient de correlation lineaire $r$ vaut exactement 1.",
+        "type": "Application",
+        "titre": "Exploiter les deux droites de régression $(D_{y/x})$ et $(D_{x/y})$",
+        "enonce": "Pour une série double, on connaît les deux droites de régression : $(D_{y/x}) : y = 0,8x + 4$ et $(D_{x/y}) : x = 1,0125y - 2,125$.\n1) Déterminer les coordonnées du point moyen $G(\\bar{x} ; \\bar{y})$.\n2) Calculer le coefficient de corrélation linéaire $r$.",
         "corrige_etapes": [
-          "Si $y_i = m x_i + p$, alors la moyenne $\\bar{y} = m\\bar{x} + p$.",
-          "On exprime $y_i - \\bar{y} = m(x_i - \\bar{x})$.",
-          "La covariance devient $\\operatorname{Cov}(X,Y) = \\frac{1}{N}\\sum (x_i-\\bar{x})m(x_i-\\bar{x}) = m V(X)$.",
-          "La variance $V(Y)$ vaut $m^2 V(X)$, donc l'ecart-type $\\sigma(Y) = m \\sigma(X)$ (car $m>0$).",
-          "Le coefficient $r = \\frac{m V(X)}{\\sigma(X) \\cdot m \\sigma(X)} = \\frac{m V(X)}{m V(X)} = 1$."
+          "1) $G$ est l’intersection des deux droites : on remplace $y = 0,8x + 4$ dans la seconde équation : $x = 1,0125(0,8x + 4) - 2,125 = 0,81x + 4,05 - 2,125 = 0,81x + 1,925$.",
+          "Donc $0,19x = 1,925 \\implies \\bar{x} \\approx 10,13$ et $\\bar{y} = 0,8(10,13) + 4 \\approx 12,11$.",
+          "2) $a = 0,8 > 0$ et $a' = 1,0125 > 0$, donc $r = +\\sqrt{a \\cdot a'} = \\sqrt{0,8 \\times 1,0125} = \\sqrt{0,81} = 0,9$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Probleme de synthese type BAC Senegal",
-        "enonce": "Un cabinet d'etudes recolte a Saint-Louis les donnees suivantes concernant le revenu mensuel $X$ (en milliers de FCFA) et l'epargne $Y$ (en milliers de FCFA) : $N=10$, $\\sum x_i = 1500$, $\\sum y_i = 300$, $\\sum x_i^2 = 250000$, $\\sum y_i^2 = 11000$, $\\sum x_i y_i = 51000$. 1. Calculer $G(\\bar{x}, \\bar{y})$. 2. Calculer $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X,Y)$. 3. Determiner $D_{y/x}$.",
+        "type": "Approfondissement",
+        "titre": "Corrélation négative : prix et demande sur un marché de Dakar",
+        "enonce": "Un commerçant relève la quantité vendue $y$ (en kg) en fonction du prix $x$ (en centaines de FCFA) : $(2;40), (4;34), (6;26), (8;20)$.\n1) Calculer $G$, $V(X)$, $V(Y)$, $\\operatorname{Cov}(X, Y)$ et $r$.\n2) Déterminer $(D_{y/x})$ et estimer les ventes si le prix passe à $700\\text{ FCFA}$ ($x = 7$).",
         "corrige_etapes": [
-          "1. $\\bar{x} = 1500 / 10 = 150$ et $\\bar{y} = 300 / 10 = 30$. Donc $G(150, 30)$.",
-          "2. $\\overline{X^2} = 250000 / 10 = 25000$. $V(X) = 25000 - 150^2 = 25000 - 22500 = 2500$.",
-          "$\\overline{Y^2} = 11000 / 10 = 1100$. $V(Y) = 1100 - 30^2 = 1100 - 900 = 200$.",
-          "$\\overline{XY} = 51000 / 10 = 5100$. $\\operatorname{Cov}(X,Y) = 5100 - (150 \\times 30) = 5100 - 4500 = 600$.",
-          "3. $a = 600 / 2500 = 0{,}24$. $b = 30 - (0{,}24 \\times 150) = 30 - 36 = -6$.",
-          "Equation $D_{y/x} : y = 0{,}24x - 6$."
+          "1) $\\bar{x} = 5$, $\\bar{y} = 30$, $G(5 ; 30)$. $V(X) = \\frac{4+16+36+64}{4} - 25 = 30 - 25 = 5$. $V(Y) = \\frac{1600+1156+676+400}{4} - 900 = 958 - 900 = 58$.",
+          "$\\operatorname{Cov}(X, Y) = \\frac{80 + 136 + 156 + 160}{4} - 150 = 133 - 150 = -17$. $r = \\frac{-17}{\\sqrt{5 \\times 58}} = \\frac{-17}{\\sqrt{290}} \\approx -0,998$ (très forte corrélation négative).",
+          "2) $a = \\frac{-17}{5} = -3,4$ ; $b = 30 - (-3,4)(5) = 47$, donc $y = -3,4x + 47$. Pour $x = 7$, $y = -23,8 + 47 = 23,2\\text{ kg}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Ajustement exponentiel par changement de variable $Z = \\ln y$ (type BAC S2)",
+        "enonce": "Le nombre d’abonnés mobiles $y_i$ (en milliers) d’un service numérique au Sénégal évolue selon l’année $x_i$ :\n$(1 ; 12)$, $(2 ; 20)$, $(3 ; 33)$, $(4 ; 55)$.\n1) On pose $z_i = \\ln(y_i)$. Calculer les valeurs de $z_i$ à $10^{-2}$ près.\n2) Déterminer la droite de régression de $Z$ en $X$ (donner $a$ et $b$ à $10^{-2}$ près).\n3) En déduire $y$ en fonction de $x$ et prévoir le nombre d’abonnés pour $x = 6$.",
+        "corrige_etapes": [
+          "1) $z_1 = \\ln 12 \\approx 2,48$, $z_2 = \\ln 20 \\approx 3,00$, $z_3 = \\ln 33 \\approx 3,50$, $z_4 = \\ln 55 \\approx 4,01$.",
+          "2) $\\bar{x} = 2,5$, $\\bar{z} = \\frac{12,99}{4} \\approx 3,25$. $V(X) = \\frac{1+4+9+16}{4} - 6,25 = 1,25$. $\\sum x_i z_i \\approx 2,48 + 6,00 + 10,50 + 16,04 = 35,02 \\implies \\operatorname{Cov}(X, Z) \\approx \\frac{35,02}{4} - 2,5(3,25) = 8,755 - 8,125 = 0,63$.",
+          "D’où $a = \\frac{0,63}{1,25} \\approx 0,50$ et $b = 3,25 - 0,50(2,5) = 2,00$, soit $Z = 0,50x + 2,00$.",
+          "3) $y = e^{0,50x + 2,00} = e^2 e^{0,50x} \\approx 7,39\\,e^{0,50x}$. Pour $x = 6$ : $y \\approx e^{5} \\approx 148,4$ milliers d’abonnés."
         ],
         "necessite_schema": true,
-        "description_schema": "Schema cartesien montrant le nuage de points representant l'epargne en fonction du revenu a Saint-Louis, avec la droite de regression lineaire et le point moyen G."
+        "description_schema": "Nuage de points exponentiel (x_i, y_i) comparé au nuage linéarisé (x_i, ln(y_i)) et sa droite d'ajustement."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Tableau à double entrée (contingence) — type BAC L2 / S2",
+        "enonce": "On observe $N = 10$ élèves selon leur temps de révision $X \\in \\{1 ; 3\\}$ (heures/jour) et leur note $Y \\in \\{10 ; 14\\}$ :\n- $4$ élèves ont $(1 ; 10)$, $1$ élève a $(1 ; 14)$, $1$ élève a $(3 ; 10)$ et $4$ élèves ont $(3 ; 14)$.\n1) Calculer $\\bar{x}$, $\\bar{y}$, $V(X)$, $V(Y)$ et $\\operatorname{Cov}(X, Y)$.\n2) Calculer $r$ et l’équation de $(D_{y/x})$.",
+        "corrige_etapes": [
+          "1) Effectifs marginaux : $X = 1$ (eff. $5$), $X = 3$ (eff. $5$) $\\implies \\bar{x} = 2$, $V(X) = \\frac{5(1) + 5(9)}{10} - 4 = 5 - 4 = 1$.",
+          "Pour $Y$ : $Y = 10$ (eff. $5$), $Y = 14$ (eff. $5$) $\\implies \\bar{y} = 12$, $V(Y) = \\frac{5(100) + 5(196)}{10} - 144 = 148 - 144 = 4$.",
+          "Covariance : $\\sum n_{ij} x_i y_j = 4(10) + 1(14) + 1(30) + 4(42) = 40 + 14 + 30 + 168 = 252 \\implies \\operatorname{Cov}(X, Y) = \\frac{252}{10} - 2 \\times 12 = 25,2 - 24 = 1,2$.",
+          "2) $r = \\frac{1,2}{\\sqrt{1 \\times 4}} = \\frac{1,2}{2} = 0,6$. $(D_{y/x}) : a = \\frac{1,2}{1} = 1,2$, $b = 12 - 1,2(2) = 9,6$, donc $y = 1,2x + 9,6$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le point par lequel passent toujours les deux droites de regression D_{y/x} et D_{x/y} ?",
+        "question": "Quel est le point d’intersection des droites $(D_{y/x})$ et $(D_{x/y})$ ?",
         "options": [
-          "L'origine du repere (0, 0)",
-          "Le point moyen G(bar{x}, bar{y})",
-          "Le sommet de la parabole d'ajustement",
-          "Le point de coordonnees (1, 1)"
+          "$O(0 ; 0)$",
+          "$G(\\bar{x} ; \\bar{y})$",
+          "$(V(X) ; V(Y))$",
+          "$(a ; a')$"
         ],
         "correctIndex": 1,
-        "explanation": "Les droites de regression minimisent les carres des ecarts par rapport au point moyen G, elles contiennent donc necessairement G."
+        "explanation": "Les deux droites de régression passent toutes deux par le point moyen $G(\\bar{x} ; \\bar{y})$."
       },
       {
-        "question": "Que vaut le coefficient de correlation lineaire r si les points sont parfaitement alignes sur une droite de pente negative ?",
+        "question": "Si $\\operatorname{Cov}(X, Y) = -8$ et $V(X) = 4$, quel est le coefficient directeur $a$ de $(D_{y/x})$ ?",
         "options": [
-          "1",
-          "0",
-          "-1",
-          "Infini"
-        ],
-        "correctIndex": 2,
-        "explanation": "Une pente negative avec un alignement parfait conduit a un coefficient de correlation egal a -1."
-      },
-      {
-        "question": "Quelle est la formule exacte de la covariance Cov(X, Y) ?",
-        "options": [
-          "overline{X} \\cdot overline{Y} - overline{XY}",
-          "overline{XY} - \\bar{x}\\bar{y}",
-          "V(X) + V(Y)",
-          "\\sigma(X) \\cdot \\sigma(Y)"
-        ],
-        "correctIndex": 1,
-        "explanation": "La covariance se calcule par la moyenne des produits moins le produit des moyennes : Cov(X,Y) = overline{XY} - \\bar{x}\\bar{y}."
-      },
-      {
-        "question": "Si V(X) = 4 et Cov(X,Y) = 6, quel est le coefficient directeur a de la droite D_{y/x} ?",
-        "options": [
-          "1,5",
-          "0,66",
-          "24",
-          "2"
+          "$-2$",
+          "$2$",
+          "$-0,5$",
+          "$-32$"
         ],
         "correctIndex": 0,
-        "explanation": "Le coefficient directeur est a = Cov(X,Y) / V(X) = 6 / 4 = 1,5."
+        "explanation": "$a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)} = \\frac{-8}{4} = -2$."
       },
       {
-        "question": "Dans quel intervalle se trouve toujours le coefficient de correlation lineaire r ?",
+        "question": "Laquelle de ces valeurs est IMPOSSIBLE pour un coefficient de corrélation linéaire $r$ ?",
         "options": [
-          "[0, +infty[",
-          "[-1, 1]",
-          "]-\\infty, +\\infty[",
-          "[0, 100]"
+          "$-0,98$",
+          "$0$",
+          "$1$",
+          "$1,12$"
         ],
-        "correctIndex": 1,
-        "explanation": "Le coefficient de correlation de Bravais-Pearson r est mathematiquement borne entre -1 et 1."
+        "correctIndex": 3,
+        "explanation": "On a toujours $-1 \\le r \\le 1$."
       },
       {
-        "question": "Que signifie un coefficient de correlation r proche de 0 ?",
+        "question": "Si $a = 2$ (pente de $D_{y/x}$) et $a' = 0,32$ (pente de $D_{x/y}$), que vaut $r$ ?",
         "options": [
-          "Une forte liaison lineaire",
-          "Une absence totale de liaison lineaire",
-          "Une erreur de calcul obligatoire",
-          "Une correlation parfaite"
+          "$0,64$",
+          "$0,8$",
+          "$-0,8$",
+          "$0,32$"
         ],
         "correctIndex": 1,
-        "explanation": "Un coefficient r proche de 0 indique qu'il n'y a pas de relation lineaire significative entre les deux variables."
+        "explanation": "$r^2 = a \\cdot a' = 0,64$ et $a > 0$, donc $r = +\\sqrt{0,64} = 0,8$."
+      },
+      {
+        "question": "Que signifie $r = -0,95$ ?",
+        "options": [
+          "Aucune corrélation",
+          "Forte corrélation linéaire décroissante",
+          "Erreur de calcul car $r$ est négatif",
+          "Forte corrélation croissante"
+        ],
+        "correctIndex": 1,
+        "explanation": "$|r| = 0,95 \\ge 0,87$ indique une forte corrélation linéaire ; le signe $-$ signifie que $Y$ décroît quand $X$ croît."
+      },
+      {
+        "question": "Quelle formule donne $\\operatorname{Cov}(X, Y)$ par Koenig-Huygens ?",
+        "options": [
+          "$\\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$",
+          "$\\frac{1}{N}\\sum x_i y_i + \\bar{x}\\bar{y}$",
+          "$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$",
+          "$\\bar{x}\\bar{y}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$."
+      },
+      {
+        "question": "Pour estimer $x$ connaissant une valeur de $y$, quelle droite utilise-t-on en priorité ?",
+        "options": [
+          "$(D_{y/x})$",
+          "$(D_{x/y})$",
+          "La bissectrice $y = x$",
+          "N’importe quelle droite passant par $O$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La droite de régression de $X$ en $Y$, $(D_{x/y})$, est celle qui minimise les erreurs sur $x$."
+      },
+      {
+        "question": "À quelle condition les deux droites $(D_{y/x})$ et $(D_{x/y})$ sont-elles confondues ?",
+        "options": [
+          "$r = 0$",
+          "$|r| = 1$",
+          "$\\bar{x} = \\bar{y}$",
+          "$V(X) = V(Y)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elles coïncident lorsque $a \\cdot a' = 1$, c’est-à-dire $r^2 = 1 \\iff |r| = 1$ (points alignés)."
+      },
+      {
+        "question": "Une variance $V(X)$ peut-elle être strictement négative ?",
+        "options": [
+          "Oui, si les $x_i$ sont négatifs",
+          "Oui, si la corrélation est négative",
+          "Non, jamais ($V(X) \\ge 0$)",
+          "Seulement si $N$ est impair"
+        ],
+        "correctIndex": 2,
+        "explanation": "$V(X) = \\frac{1}{N}\\sum (x_i - \\bar{x})^2$ est une moyenne de carrés, donc toujours $\\ge 0$."
+      },
+      {
+        "question": "Si on pose $Z = \\ln y$ et qu’on obtient $Z = 0,4x + 1$, quelle est l’expression de $y$ ?",
+        "options": [
+          "$y = 0,4e^x + 1$",
+          "$y = e \\cdot e^{0,4x}$",
+          "$y = \\ln(0,4x + 1)$",
+          "$y = 0,4x + e$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\ln y = 0,4x + 1 \\iff y = e^{0,4x + 1} = e^1 \\cdot e^{0,4x}$."
+      },
+      {
+        "question": "Dans la méthode de Mayer, que fait-on des points du nuage avant de le couper en deux ?",
+        "options": [
+          "On les classe par ordonnées décroissantes",
+          "On les classe par abscisses croissantes",
+          "On supprime le point moyen",
+          "On les met dans un ordre aléatoire"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ordonne toujours les couples par abscisses $x_i$ croissantes avant de former $E_1$ et $E_2$."
+      },
+      {
+        "question": "Si $a = -1,5$ et $a' = -0,6$, quel est le signe de $r$ ?",
+        "options": [
+          "Positif",
+          "Négatif",
+          "Nul",
+          "Impossible à déterminer"
+        ],
+        "correctIndex": 1,
+        "explanation": "$r$ a toujours le même signe que $a$, $a'$ et $\\operatorname{Cov}(X, Y)$, donc $r = -\\sqrt{0,9} \\approx -0,949 < 0$."
       }
     ],
     "fiche_memo": [
-      "Coordonnees du point moyen : G(\\bar{x}, \\bar{y}) avec \\bar{x} = \\frac{1}{N}\\sum x_i",
-      "Variance d'une serie : V(X) = \\overline{X^2} - (\\bar{x})^2",
-      "Covariance : \\operatorname{Cov}(X,Y) = \\overline{XY} - \\bar{x}\\bar{y}",
-      "Droite de regression D_{y/x} : y = ax + b avec a = \\frac{\\operatorname{Cov}(X,Y)}{V(X)} et b = \\bar{y} - a\\bar{x}",
-      "Coefficient de correlation : r = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}",
-      "Propriete fondamentale : G appartient a D_{y/x} et a D_{x/y}"
+      "Point moyen : $G(\\bar{x} ; \\bar{y})$ avec $\\bar{x} = \\frac{1}{N}\\sum x_i$ et $\\bar{y} = \\frac{1}{N}\\sum y_i$.",
+      "Koenig-Huygens : $V(X) = \\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$, $\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$.",
+      "$(D_{y/x}) : y = ax + b$ avec $a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ et $b = \\bar{y} - a\\bar{x}$.",
+      "$(D_{x/y}) : x = a'y + b'$ avec $a' = \\frac{\\operatorname{Cov}(X, Y)}{V(Y)}$ et $b' = \\bar{x} - a'\\bar{y}$.",
+      "Corrélation : $r = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y}$, $-1 \\le r \\le 1$, $r^2 = a \\cdot a'$. Forte corrélation si $|r| \\ge 0,87$.",
+      "Ajustement exponentiel : poser $Z = \\ln y$, ajuster $Z = bx + c$, puis $y = e^c e^{bx}$."
     ],
     "lexique": [
       {
-        "terme": "Serie statistique double",
-        "definition": "Ensemble d'observations pour lesquelles chaque individu est caracterise par deux variables numeriques simultanees."
-      },
-      {
         "terme": "Nuage de points",
-        "definition": "Representation graphique d'une serie statistique double dans un repere cartesien."
+        "definition": "Représentation graphique dans un repère orthogonal des couples $(x_i ; y_i)$ d’une série statistique double."
       },
       {
-        "terme": "Point moyen",
-        "definition": "Point du plan dont les coordonnees sont les moyennes arithmetiques des deux series marginales."
+        "terme": "Point moyen $G$",
+        "definition": "Point de coordonnées $(\\bar{x} ; \\bar{y})$ par lequel passent toutes les droites d’ajustement linéaire."
       },
       {
         "terme": "Covariance",
-        "definition": "Mesure statistique de la variation simultanee de deux variables aleatoires ou statistiques."
+        "definition": "Paramètre $\\operatorname{Cov}(X, Y)$ mesurant la variation conjointe de $X$ et $Y$ (positif, négatif ou nul)."
       },
       {
-        "terme": "Ajustement lineaire",
-        "definition": "Methode consistant a modeliser la relation entre deux variables par une fonction affine."
+        "terme": "Droite de régression $(D_{y/x})$",
+        "definition": "Droite des moindres carrés minimisant la somme des carrés des écarts verticaux."
       },
       {
-        "terme": "Coefficient de correlation",
-        "definition": "Valeur numerique mesurant l'intensite et le sens de la liaison lineaire entre deux variables."
+        "terme": "Coefficient de corrélation $r$",
+        "definition": "Nombre compris entre $-1$ et $1$ quantifiant la qualité de l’alignement linéaire du nuage."
+      },
+      {
+        "terme": "Méthode de Mayer",
+        "definition": "Ajustement affine simple obtenu en reliant les points moyens $G_1$ et $G_2$ de deux sous-nuages."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule clé",
+        "front": "Comment calculer la covariance $\\operatorname{Cov}(X, Y)$ rapidement ?",
+        "back": "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$."
+      },
+      {
+        "tag": "Régression",
+        "front": "Quelle est la pente $a$ de la droite $(D_{y/x})$ ?",
+        "back": "$a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ (toujours $V(X)$ au dénominateur !)."
+      },
+      {
+        "tag": "Corrélation",
+        "front": "Quelle relation lie $r$, $a$ et $a'$ ?",
+        "back": "$r^2 = a \\cdot a'$, et $r$ a le même signe que $a$ et $\\operatorname{Cov}(X, Y)$."
+      },
+      {
+        "tag": "Interprétation",
+        "front": "À partir de quel seuil de $|r|$ dit-on que l’ajustement linéaire est fiable ?",
+        "back": "En Terminale au Sénégal, lorsque $|r| \\ge 0,87$ (corrélation forte)."
+      },
+      {
+        "tag": "Point moyen",
+        "front": "Comment retrouver $G$ si on connaît les équations de $(D_{y/x})$ et $(D_{x/y})$ ?",
+        "back": "En résolvant le système formé par les deux équations : $G$ est leur unique point d’intersection."
+      },
+      {
+        "tag": "Non linéaire",
+        "front": "Quel changement de variable linéarise $y = A e^{bx}$ ?",
+        "back": "$Z = \\ln y$, ce qui donne $Z = bx + \\ln A$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des series statistiques a deux variables : calcul du point moyen, des variances, de la covariance, des droites de regression lineaire et du coefficient de correlation de Bravais-Pearson."
+    }
   },
   {
     "id": "tle-maths-10-probabilites-conditionnelles",
     "niveau": "terminale",
-    "serie": "L, S1-S3, S2-S4",
+    "serie": "L / S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 2 : Statistiques & Probabilités",
     "numero_chapitre": 10,
     "titre_chapitre": "Probabilités et probabilités conditionnelles",
+    "resume_court": "Modèles de dénombrement (p-listes, arrangements, combinaisons), probabilités en situation d’équiprobabilité, probabilités conditionnelles $P_A(B)$, arbres pondérés, formule des probabilités totales, théorème de Bayes et indépendance de deux événements.",
     "duree_heures": 8.5,
     "objectifs_pedagogiques": [
-      "Calculer des probabilités en situation d’équiprobabilité via le dénombrement",
-      "Utiliser la formule de la probabilité conditionnelle",
-      "Appliquer la formule des probabilités totales et le théorème de Bayes",
-      "Tester l’indépendance de deux événements"
+      "Choisir le bon outil de dénombrement ($n^p$, $A_n^p$, $C_n^p = \\binom{n}{p}$) pour calculer une probabilité en situation d’équiprobabilité.",
+      "Calculer une probabilité conditionnelle $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ et traduire un énoncé par un arbre pondéré rigoureux.",
+      "Appliquer la formule des probabilités totales sur une partition de l’univers et inverser le conditionnement grâce au théorème de Bayes.",
+      "Tester l’indépendance de deux événements ($P(A \\cap B) = P(A)P(B)$) sans jamais la confondre avec l’incompatibilité."
     ],
     "prerequis": [
-      "Vocabulaire des ensembles (union, intersection, complémentaire)",
-      "Dénombrement de base (arrangements, combinaisons, permutations)",
-      "Propriétés fondamentales des probabilités"
+      "Vocabulaire des événements (univers $\\Omega$, événement contraire $\\bar{A}$, réunion $A \\cup B$, intersection $A \\cap B$).",
+      "Notions de base sur la factorielle $n!$ et les coefficients binomiaux $\\binom{n}{p}$.",
+      "Calcul fractionnaire et manipulation de pourcentages."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $P(A) = 0,35$, quelle est la probabilité de l’événement contraire $\\bar{A}$ ?",
+        "options": [
+          "$0,35$",
+          "$0,65$",
+          "$1,35$",
+          "$-0,35$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(\\bar{A}) = 1 - P(A) = 1 - 0,35 = 0,65$."
+      },
+      {
+        "question": "Que vaut le coefficient binomial $\\binom{5}{2} = C_5^2$ ?",
+        "options": [
+          "$7$",
+          "$10$",
+          "$20$",
+          "$25$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = 10$."
+      },
+      {
+        "question": "Quelle formule relie $P(A \\cup B)$, $P(A)$, $P(B)$ et $P(A \\cap B)$ ?",
+        "options": [
+          "$P(A \\cup B) = P(A) + P(B)$",
+          "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+          "$P(A \\cup B) = P(A) \\times P(B)$",
+          "$P(A \\cup B) = P(A) - P(B)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On retranche $P(A \\cap B)$ pour ne pas compter deux fois les issues communes à $A$ et $B$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Rappels sur le dénombrement et probabilités discrètes",
-        "explication_complete": [
-          "L'étude des probabilités repose sur la modélisation mathématique du hasard par la théorie de la mesure. Soit $\\Omega$ l'univers, c'est-à-dire l'ensemble de tous les résultats possibles d'une expérience aléatoire. Un événement $A$ est une partie de $\\Omega$.",
-          "Dans le cadre d'un univers fini muni d'une situation d'équiprobabilité (chaque issue a la même chance de se réaliser), la probabilité d'un événement $A$ est donnée par le rapport du nombre de cas favorables au nombre de cas possibles.",
-          "Le dénombrement exact des issues utilise les outils combinatoires fondamentaux : les p-uplets (avec ou sans remise), les arrangements et les combinaisons."
+        "titre": "1. Dénombrement et probabilités en situation d’équiprobabilité",
+        "introduction": [
+          "Lorsqu’une expérience aléatoire admet un univers fini $\\Omega$ où toutes les issues élémentaires ont la même probabilité de se réaliser (dé équilibré, tirage au hasard de boules indiscernables au toucher), on parle d’équiprobabilité.",
+          "Dans ce cadre, le calcul de probabilité se ramène à un problème de dénombrement : il faut compter exactement le nombre de cas possibles $\\operatorname{Card}(\\Omega)$ et le nombre de cas favorables $\\operatorname{Card}(A)$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Probabilité en situation d'équiprobabilité",
-            "contenu": "Soit $\\Omega$ un ensemble fini non vide. Pour tout événement $A \\subset \\Omega$, on a : $$P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)} = \\frac{\\text{Nombre d'issues favorables à } A}{\\text{Nombre total d'issues possibles}}$$"
+            "numero": "1.1",
+            "titre": "Les trois modèles fondamentaux de tirage dans une urne",
+            "contenu": [
+              "Pour ne jamais hésiter entre $n^p$, $A_n^p$ et $\\binom{n}{p}$, posez-vous toujours DEUX questions : l’ordre compte-t-il ? Y a-t-il remise (répétition possible) ?",
+              "Le tableau suivant récapitule les trois modèles classiques pour le tirage de $p$ objets parmi $n$ :"
+            ],
+            "tableau": {
+              "headers": [
+                "Type de tirage ($p$ parmi $n$)",
+                "Ordre ?",
+                "Remise ?",
+                "Formule de dénombrement"
+              ],
+              "rows": [
+                [
+                  "Successif AVEC remise ($p$-liste)",
+                  "Oui",
+                  "Oui",
+                  "$n^p$"
+                ],
+                [
+                  "Successif SANS remise (arrangement)",
+                  "Oui",
+                  "Non",
+                  "$A_n^p = \\frac{n!}{(n - p)!}$ (si $p = n$ : $n!$)"
+                ],
+                [
+                  "Simultané (combinaison)",
+                  "Non",
+                  "Non",
+                  "$C_n^p = \\binom{n}{p} = \\frac{n!}{p!(n - p)!}$"
+                ]
+              ]
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Choix de l'outil de dénombrement",
-            "contenu": "Pour dénombrer des tirages : \n1. Si l'ordre importe et qu'il y a remise : p-uplet ($n^p$).\n2. Si l'ordre importe sans remise : arrangement ($A_n^p$).\n3. Si l'ordre n'importe pas (tirage simultané) : combinaison ($C_n^p$)."
+            "numero": "1.2",
+            "titre": "Propriétés fondamentales et événement contraire",
+            "contenu": [
+              "En situation d’équiprobabilité, $P(A) = \\frac{\\operatorname{Card}(A)}{\\operatorname{Card}(\\Omega)}$. Pour toute probabilité $P$ sur $\\Omega$, on a $0 \\le P(A) \\le 1$, $P(\\varnothing) = 0$, $P(\\Omega) = 1$, $P(\\bar{A}) = 1 - P(A)$ et $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+              "Réflexe BAC indispensable : dès qu’un énoncé contient l’expression « au moins un(e) », passez par l’événement contraire « aucun(e) » !"
+            ],
+            "formules": [
+              "P(A) = \\frac{\\operatorname{Card}(A)}{\\operatorname{Card}(\\Omega)}, \\qquad P(\\bar{A}) = 1 - P(A), \\qquad P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+            ],
+            "exemple_resolu": {
+              "titre": "Tirage simultané dans une urne (couleurs du drapeau sénégalais)",
+              "enonce": "Une urne contient $6$ boules vertes et $4$ boules jaunes. On tire simultanément $3$ boules au hasard. Calculer la probabilité d’obtenir : 1) $3$ boules vertes ; 2) au moins une boule jaune.",
+              "etapes": [
+                "Tirage simultané $\\implies$ combinaisons : $\\operatorname{Card}(\\Omega) = \\binom{10}{3} = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$.",
+                "1) Événement $V$ (« 3 boules vertes ») : $\\operatorname{Card}(V) = \\binom{6}{3} = 20$, donc $P(V) = \\frac{20}{120} = \\frac{1}{6}$.",
+                "2) Événement $J$ (« au moins une jaune ») : son contraire est $\\bar{J} = V$ (« aucune jaune », soit 3 vertes). Donc $P(J) = 1 - P(V) = 1 - \\frac{1}{6} = \\frac{5}{6}$."
+              ],
+              "verification": "Directement : $\\binom{4}{1}\\binom{6}{2} + \\binom{4}{2}\\binom{6}{1} + \\binom{4}{3} = 60 + 36 + 4 = 100$, et $\\frac{100}{120} = \\frac{5}{6}$."
+            }
           }
-        ],
-        "formules": [
-          "P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}",
-          "C_n^p = \\frac{n!}{p!(n-p)!}"
         ]
       },
       {
-        "titre": "2. Probabilités conditionnelles et arbres pondérés",
-        "explication_complete": [
-          "Soit $A$ un événement de probabilité non nulle. La probabilité conditionnelle de l'événement $B$ sachant que $A$ est réalisé, notée $P_A(B)$ ou $P(B|A)$, est la probabilité que $B$ se produise sous la condition que $A$ soit déjà avéré.",
-          "Cette notion conduit naturellement à la construction d'arbres pondérés (ou arbres de probabilités), où la somme des probabilités des branches issues d'un même nœud est toujours égale à 1.",
-          "La règle du produit permet de calculer la probabilité d'une intersection : $P(A \\cap B) = P(A) \\times P_A(B)$."
+        "titre": "2. Probabilité conditionnelle et arbres pondérés",
+        "introduction": [
+          "La probabilité d’un événement $B$ change souvent lorsqu’on dispose d’une information préalable, à savoir qu’un autre événement $A$ s’est déjà réalisé. C’est l’objet des probabilités conditionnelles."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de la probabilité conditionnelle",
-            "contenu": "Soit $A$ et $B$ deux événements d'un univers $\\Omega$ tels que $P(A) > 0$. La probabilité conditionnelle de $B$ sachant $A$ est définie par : $$P_A(B) = \\frac{P(A \\cap B)}{P(A)}$$"
+            "numero": "2.1",
+            "titre": "Définition de $P_A(B)$ et formule des probabilités composées",
+            "contenu": [
+              "Soit $A$ un événement de probabilité non nulle ($P(A) > 0$). On appelle probabilité conditionnelle de $B$ sachant $A$, notée $P_A(B)$ ou $P(B \\mid A)$, le nombre $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$.",
+              "On en déduit immédiatement la formule des probabilités composées (qui sert à calculer la probabilité d’une intersection) : $P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$.",
+              "L’application $B \\mapsto P_A(B)$ est elle-même une probabilité sur $\\Omega$ : en particulier, $P_A(\\bar{B}) = 1 - P_A(B)$."
+            ],
+            "formules": [
+              "P_A(B) = \\frac{P(A \\cap B)}{P(A)} \\; (P(A) > 0), \\qquad P(A \\cap B) = P(A) \\cdot P_A(B)",
+              "P_A(\\bar{B}) = 1 - P_A(B)"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre $P_A(B)$ et $P_B(A)$",
-            "contenu": "Il ne faut jamais confondre $P_A(B)$ et $P_B(A)$. Leurs dénominateurs diffèrent et leurs significations physiques ou contextuelles sont totalement distinctes."
+            "numero": "2.2",
+            "titre": "Règles de lecture d’un arbre pondéré",
+            "contenu": [
+              "Un arbre pondéré permet de visualiser une expérience en deux étapes (ou une population partitionnée) sans commettre d’erreur :",
+              "- Règle 1 (Nœuds) : la somme des probabilités inscrites sur les branches issues d’un même nœud vaut toujours $1$.",
+              "- Règle 2 (Chemins) : la probabilité de l’intersection des événements rencontrés le long d’un chemin est égale au PRODUIT des probabilités inscrites sur ses branches.",
+              "- Règle 3 (Réunion) : la probabilité d’un événement est la SOMME des probabilités des chemins qui y conduisent."
+            ],
+            "exemple_resolu": {
+              "titre": "Réussite au Baccalauréat dans un lycée de Saint-Louis",
+              "enonce": "Dans un lycée, $60\\,\\%$ des élèves de Terminale sont en série $L$ et $40\\,\\%$ en série $S$. Le taux de réussite au BAC est de $70\\,\\%$ en série $L$ et de $85\\,\\%$ en série $S$. On choisit un élève au hasard. Calculer $P(L \\cap R)$ et $P(S \\cap R)$.",
+              "etapes": [
+                "Données : $P(L) = 0,6$, $P(S) = 0,4$, $P_L(R) = 0,7$ et $P_S(R) = 0,85$.",
+                "$P(L \\cap R) = P(L) \\times P_L(R) = 0,6 \\times 0,7 = 0,42$.",
+                "$P(S \\cap R) = P(S) \\times P_S(R) = 0,4 \\times 0,85 = 0,34$."
+              ],
+              "verification": "Les branches issues de $L$ vérifient $P_L(R) + P_L(\\bar{R}) = 0,7 + 0,3 = 1$."
+            }
           }
-        ],
-        "formules": [
-          "P_A(B) = \\frac{P(A \\cap B)}{P(A)}",
-          "P(A \\cap B) = P(A) \\times P_A(B)"
         ]
       },
       {
         "titre": "3. Formule des probabilités totales et théorème de Bayes",
-        "explication_complete": [
-          "Soit $(A_1, A_2, \\dots, A_n)$ une partition de l'univers $\\Omega$, c'est-à-dire que les événements $A_i$ sont deux à deux disjoints et que leur union est $\\Omega$. Pour tout événement $B$ de $\\Omega$, la formule des probabilités totales permet d'exprimer $P(B)$ à partir des probabilités conditionnelles.",
-          "Le théorème de Bayes, quant à lui, permet de renverser le conditionnement : calculer $P_B(A_i)$ connaissant $P_{A_i}(B)$."
+        "introduction": [
+          "Ces deux résultats constituent le cœur de presque tous les exercices de probabilités du Baccalauréat sénégalais (séries L, S1 et S2)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Formule des probabilités totales",
-            "contenu": "Si $(A_1, A_2, \\dots, A_n)$ est une partition de $\\Omega$ constituée d'événements de probabilités non nulles, alors pour tout événement $B$ : $$P(B) = \\sum_{i=1}^{n} P(A_i \\cap B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)$$"
+            "numero": "3.1",
+            "titre": "Partition de l’univers et formule des probabilités totales",
+            "contenu": [
+              "Des événements $A_1, A_2, \\dots, A_n$ (de probabilités non nulles) forment une partition (ou système complet d’événements) de $\\Omega$ lorsqu’ils sont deux à deux incompatibles ($A_i \\cap A_j = \\varnothing$ pour $i \\neq j$) et que leur réunion est $\\Omega$ ($A_1 \\cup \\dots \\cup A_n = \\Omega$).",
+              "Cas le plus fréquent : un événement $A$ et son contraire $\\bar{A}$ forment une partition à deux éléments de $\\Omega$ (si $0 < P(A) < 1$)."
+            ],
+            "formules": [
+              "P(B) = \\sum_{i=1}^n P(A_i \\cap B) = \\sum_{i=1}^n P(A_i) \\cdot P_{A_i}(B)",
+              "\\text{En particulier : } P(B) = P(A)\\,P_A(B) + P(\\bar{A})\\,P_{\\bar{A}}(B)"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la formule des probabilités totales",
+              "etapes": [
+                "Comme $\\Omega = A_1 \\cup A_2 \\cup \\dots \\cup A_n$, on peut écrire $B = B \\cap \\Omega = (B \\cap A_1) \\cup (B \\cap A_2) \\cup \\dots \\cup (B \\cap A_n)$.",
+                "Les événements $A_i$ étant deux à deux incompatibles, les événements $B \\cap A_i$ le sont aussi deux à deux.",
+                "Par additivité d’une probabilité sur des événements incompatibles : $P(B) = \\sum_{i=1}^n P(A_i \\cap B)$.",
+                "On applique enfin $P(A_i \\cap B) = P(A_i)\\,P_{A_i}(B)$ à chaque terme."
+              ],
+              "conclusion": "On obtient $P(B) = \\sum_{i=1}^n P(A_i)\\,P_{A_i}(B)$."
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Application du théorème de Bayes",
-            "contenu": "Soit $A$ et $B$ deux événements de probabilités non nulles. On a : $$P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}$$"
+            "numero": "3.2",
+            "titre": "Théorème de Bayes (inversion du conditionnement)",
+            "contenu": [
+              "Le théorème de Bayes permet de « remonter l’arbre » : connaissant $P_{A_i}(B)$ (effet sachant la cause), il permet de calculer $P_B(A_k)$ (probabilité de la cause $A_k$ sachant que l’effet $B$ est observé).",
+              "Il s’obtient simplement en combinant la définition de $P_B(A_k)$ et la formule des probabilités totales au dénominateur."
+            ],
+            "formules": [
+              "P_B(A_k) = \\frac{P(A_k \\cap B)}{P(B)} = \\frac{P(A_k)\\,P_{A_k}(B)}{\\sum_{i=1}^n P(A_i)\\,P_{A_i}(B)}"
+            ],
+            "exemple_resolu": {
+              "titre": "Test de dépistage médical (type BAC S2)",
+              "enonce": "Dans une population, $2\\,\\%$ des personnes sont atteintes d’une maladie $M$. Un test $T$ est positif chez $95\\,\\%$ des malades et chez $5\\,\\%$ des personnes saines (faux positifs). Calculer $P(T)$, puis la probabilité qu’une personne soit réellement malade sachant que son test est positif.",
+              "etapes": [
+                "Données : $P(M) = 0,02$, $P(\\bar{M}) = 0,98$, $P_M(T) = 0,95$, $P_{\\bar{M}}(T) = 0,05$.",
+                "1) Formule des probabilités totales : $P(T) = P(M)P_M(T) + P(\\bar{M})P_{\\bar{M}}(T) = 0,02 \\times 0,95 + 0,98 \\times 0,05 = 0,019 + 0,049 = 0,068$.",
+                "2) Théorème de Bayes : $P_T(M) = \\frac{P(M \\cap T)}{P(T)} = \\frac{0,019}{0,068} = \\frac{19}{68} \\approx 0,279$ (soit environ $27,9\\,\\%$)."
+              ],
+              "verification": "Même avec un test fiable à $95\\,\\%$, une maladie rare ($2\\,\\%$) génère beaucoup de faux positifs parmi les $98\\,\\%$ de personnes saines !"
+            }
           }
-        ],
-        "formules": [
-          "P(B) = \\sum_{i=1}^{n} P(A_i) \\times P_{A_i}(B)",
-          "P_B(A) = \\frac{P(A) \\times P_A(B)}{P(B)}"
         ]
       },
       {
         "titre": "4. Indépendance de deux événements",
-        "explication_complete": [
-          "Deux événements $A$ et $B$ sont dits indépendants si la réalisation de l'un n'influe pas sur la probabilité de réalisation de l'autre. Mathématiquement, cela se traduit par l'égalité $P(A \\cap B) = P(A) \\times P(B)$.",
-          "Si $P(A) > 0$, dire que $A$ et $B$ sont indépendants équivaut à dire que $P_A(B) = P(B)$."
+        "introduction": [
+          "L’indépendance traduit intuitivement le fait que la réalisation d’un événement $A$ ne modifie en rien la probabilité de réalisation d’un événement $B$."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Indépendance statistique",
-            "contenu": "Deux événements $A$ et $B$ sont indépendants si et seulement si : $$P(A \\cap B) = P(A) \\times P(B)$$"
+            "numero": "4.1",
+            "titre": "Définition et stabilité par passage au contraire",
+            "contenu": [
+              "Deux événements $A$ et $B$ sont dits indépendants (pour la probabilité $P$) si et seulement si $P(A \\cap B) = P(A) \\times P(B)$.",
+              "Lorsque $P(A) > 0$, cette condition équivaut à $P_A(B) = P(B)$ (savoir que $A$ est réalisé ne change pas la probabilité de $B$).",
+              "Propriété fondamentale : si $A$ et $B$ sont indépendants, alors $A$ et $\\bar{B}$ sont indépendants, $\\bar{A}$ et $B$ sont indépendants, et $\\bar{A}$ et $\\bar{B}$ sont indépendants."
+            ],
+            "formules": [
+              "A \\text{ et } B \\text{ indépendants} \\iff P(A \\cap B) = P(A) \\times P(B)"
+            ],
+            "demonstration": {
+              "titre": "Démonstration : si $A$ et $B$ sont indépendants, alors $A$ et $\\bar{B}$ le sont aussi",
+              "etapes": [
+                "Les événements $A \\cap B$ et $A \\cap \\bar{B}$ sont incompatibles et leur réunion vaut $A$.",
+                "Donc $P(A) = P(A \\cap B) + P(A \\cap \\bar{B})$, d’où $P(A \\cap \\bar{B}) = P(A) - P(A \\cap B)$.",
+                "Comme $A$ et $B$ sont indépendants, $P(A \\cap B) = P(A)P(B)$, donc $P(A \\cap \\bar{B}) = P(A) - P(A)P(B) = P(A)(1 - P(B)) = P(A)P(\\bar{B})$."
+              ],
+              "conclusion": "Par définition, $A$ et $\\bar{B}$ sont donc indépendants."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Incompatibilité vs Indépendance",
-            "contenu": "Des événements incompatibles ($A \\cap B = \\emptyset$) de probabilités non nulles ne sont jamais indépendants, car $P(A \\cap B) = 0 \\neq P(A) \\times P(B)$."
+            "numero": "4.2",
+            "titre": "Ne jamais confondre indépendance et incompatibilité !",
+            "contenu": [
+              "C’est l’une des confusions les plus sanctionnées au Baccalauréat : deux événements $A$ et $B$ de probabilités non nulles NE PEUVENT PAS être à la fois incompatibles et indépendants !",
+              "En effet, s’ils sont incompatibles, $P(A \\cap B) = 0$, alors que s’ils sont indépendants avec $P(A) > 0$ et $P(B) > 0$, on a $P(A \\cap B) = P(A)P(B) > 0$."
+            ],
+            "tableau": {
+              "headers": [
+                "Notion",
+                "Définition",
+                "Conséquence sur $P(A \\cap B)$",
+                "Conséquence sur $P(A \\cup B)$"
+              ],
+              "rows": [
+                [
+                  "Incompatibles (disjoints)",
+                  "$A \\cap B = \\varnothing$",
+                  "$P(A \\cap B) = 0$",
+                  "$P(A \\cup B) = P(A) + P(B)$"
+                ],
+                [
+                  "Indépendants",
+                  "$P_A(B) = P(B)$",
+                  "$P(A \\cap B) = P(A)P(B)$",
+                  "$P(A \\cup B) = P(A) + P(B) - P(A)P(B)$"
+                ]
+              ]
+            },
+            "attention": "Toujours bien distinguer dans l’énoncé : « $A$ et $B$ » correspond à l’intersection $P(A \\cap B)$, tandis que « sachant $A$, la probabilité de $B$ » correspond à $P_A(B)$."
           }
-        ],
-        "formules": [
-          "P(A \\cap B) = P(A) \\times P(B)"
         ]
       }
     ],
@@ -51169,226 +53609,512 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Contrôle qualité dans une usine à Dakar",
-        "enonce": "Une usine de fabrication de pièces électroniques à Dakar dispose de deux machines $M_1$ et $M_2$. La machine $M_1$ produit 60% des pièces et la machine $M_2$ produit le reste. On sait que 2% des pièces issues de $M_1$ sont défectueuses, et 3% de celles issues de $M_2$ le sont. On tire une pièce au hasard.",
+        "titre": "Tirages successifs avec ou sans remise et tirage simultané",
+        "enonce": "Une boîte contient $5$ stylos bleus et $3$ stylos rouges. On tire $2$ stylos.\nCalculer la probabilité d’obtenir $2$ stylos de couleurs différentes dans chacun des trois cas :\n1) Tirage simultané ; 2) Tirage successif sans remise ; 3) Tirage successif avec remise.",
         "corrige_etapes": [
-          "Étape 1 : Définir les notations. Soit $M_1$ et $M_2$ les événements 'la pièce vient de $M_1$' et 'la pièce vient de $M_2$'. Soit $D$ l'événement 'la pièce est défectueuse'.",
-          "Étape 2 : Identifier les probabilités données : $P(M_1) = 0{,}60$, $P(M_2) = 0{,}40$, $P_{M_1}(D) = 0{,}02$ et $P_{M_2}(D) = 0{,}03$.",
-          "Étape 3 : Calculer la probabilité que la pièce soit défectueuse à l'aide des probabilités totales : $P(D) = P(M_1)P_{M_1}(D) + P(M_2)P_{M_2}(D) = (0{,}60 \\times 0{,}02) + (0{,}40 \\times 0{,}03) = 0{,}012 + 0{,}012 = 0{,}024$."
+          "1) Simultané : $\\operatorname{Card}(\\Omega) = \\binom{8}{2} = 28$. Favorables : $\\binom{5}{1}\\binom{3}{1} = 15$, donc $P_1 = \\frac{15}{28}$.",
+          "2) Successif sans remise : $\\operatorname{Card}(\\Omega) = A_8^2 = 56$. Favorables : $5 \\times 3 + 3 \\times 5 = 30$, donc $P_2 = \\frac{30}{56} = \\frac{15}{28}$.",
+          "3) Successif avec remise : $\\operatorname{Card}(\\Omega) = 8^2 = 64$. Favorables : $5 \\times 3 + 3 \\times 5 = 30$, donc $P_3 = \\frac{30}{64} = \\frac{15}{32}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Arbre pondéré à deux niveaux représentant les machines M1 et M2 puis les états défectueux D et non défectueux D barre."
+        "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Dépistage d'une maladie à Thiès",
-        "enonce": "Dans une population à Thiès, une maladie touche 1% des habitants. Un test de dépistage est tel que : s'il y a la maladie, le test est positif dans 95% des cas. S'il n'y a pas la maladie, le test est positif dans 2% des cas (faux positif). Un habitant choisit au hasard subit le test et se révèle positif.",
+        "type": "Application",
+        "titre": "Tableau croisé et probabilités conditionnelles",
+        "enonce": "Sur $200$ élèves d’un lycée de Ziguinchor : $110$ sont des filles ($F$), $120$ pratiquent un sport ($S$), et $70$ filles pratiquent un sport.\nOn choisit un élève au hasard.\n1) Calculer $P(F)$, $P(S)$, $P(F \\cap S)$.\n2) Calculer $P_F(S)$ et $P_S(F)$.\n3) Les événements $F$ et $S$ sont-ils indépendants ?",
         "corrige_etapes": [
-          "Étape 1 : Notations : $M$ 'l'habitant est malade', $T$ 'le test est positif'.",
-          "Étape 2 : Données : $P(M) = 0{,}01$, $P(\\bar{M}) = 0{,}99$, $P_M(T) = 0{,}95$, $P_{\\bar{M}}(T) = 0{,}02$.",
-          "Étape 3 : Calcul de $P(T)$ par les probabilités totales : $P(T) = P(M)P_M(T) + P(\\bar{M})P_{\\bar{M}}(T) = (0{,}01 \\times 0{,}95) + (0{,}99 \\times 0{,}02) = 0{,}0095 + 0{,}0198 = 0{,}0293$.",
-          "Étape 4 : Utilisation de Bayes pour trouver $P_T(M)$ : $P_T(M) = \\frac{P(M \\cap T)}{P(T)} = \\frac{0{,}0095}{0{,}0293} \\approx 0{,}3242$."
+          "1) $P(F) = \\frac{110}{200} = 0,55$, $P(S) = \\frac{120}{200} = 0,60$, $P(F \\cap S) = \\frac{70}{200} = 0,35$.",
+          "2) $P_F(S) = \\frac{70}{110} = \\frac{7}{11} \\approx 0,636$ et $P_S(F) = \\frac{70}{120} = \\frac{7}{12} \\approx 0,583$.",
+          "3) $P(F) \\times P(S) = 0,55 \\times 0,60 = 0,33 \\neq 0,35 = P(F \\cap S)$ : $F$ et $S$ ne sont pas indépendants."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Jeu de cartes et tirages successifs",
-        "enonce": "Une urne contient 5 boules rouges et 3 boules noires indiscernables au toucher. On tire successivements et sans remise 2 boules de l'urne. Calculer la probabilité d'obtenir exactement une boule rouge.",
+        "type": "Application",
+        "titre": "Arbre pondéré, probabilités totales et Bayes",
+        "enonce": "Une usine de Dakar possède deux machines $M_1$ ($60\\,\\%$ de la production) et $M_2$ ($40\\,\\%$). Les taux de pièces défectueuses ($D$) sont $3\\,\\%$ pour $M_1$ et $5\\,\\%$ pour $M_2$.\n1) Calculer $P(D)$.\n2) Une pièce prélevée au hasard est défectueuse. Quelle est la probabilité qu’elle provienne de $M_2$ ?",
         "corrige_etapes": [
-          "Étape 1 : Le nombre total de tirages de 2 boules parmi 8 est donné par $C_8^2 = \\frac{8 \\times 7}{2} = 28$.",
-          "Étape 2 : Obtenir exactement une boule rouge signifie tirer 1 rouge et 1 noire. Le nombre de cas favorables est $C_5^1 \\times C_3^1 = 5 \\times 3 = 15$.",
-          "Étape 3 : La probabilité cherchée est donc $P = \\frac{15}{28}$."
+          "1) Formule des probabilités totales : $P(D) = P(M_1)P_{M_1}(D) + P(M_2)P_{M_2}(D) = 0,6 \\times 0,03 + 0,4 \\times 0,05 = 0,018 + 0,020 = 0,038$.",
+          "2) Théorème de Bayes : $P_D(M_2) = \\frac{P(M_2 \\cap D)}{P(D)} = \\frac{0,020}{0,038} = \\frac{10}{19} \\approx 0,526$."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": true,
+        "description_schema": "Arbre pondéré à deux niveaux : M1 (0,6) et M2 (0,4), puis D et D_barre avec leurs probabilités conditionnelles."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Événements indépendants et réunion",
+        "enonce": "Soient $A$ et $B$ deux événements indépendants tels que $P(A) = 0,4$ et $P(A \\cup B) = 0,7$.\n1) Calculer $P(B)$.\n2) Calculer $P(A \\cap \\bar{B})$ et $P(\\bar{A} \\cap \\bar{B})$.",
+        "corrige_etapes": [
+          "1) $P(A \\cup B) = P(A) + P(B) - P(A)P(B) \\implies 0,7 = 0,4 + P(B)(1 - 0,4) \\implies 0,3 = 0,6\\,P(B) \\implies P(B) = 0,5$.",
+          "2) $P(A \\cap \\bar{B}) = P(A)P(\\bar{B}) = 0,4 \\times 0,5 = 0,20$. $P(\\bar{A} \\cap \\bar{B}) = P(\\bar{A})P(\\bar{B}) = 0,6 \\times 0,5 = 0,30$ (ou $1 - P(A \\cup B) = 0,30$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Deux urnes avec transfert d’une boule (type BAC S2)",
+        "enonce": "Une urne $U_1$ contient $3$ boules blanches et $2$ noires. Une urne $U_2$ contient $4$ blanches et $1$ noire. On tire une boule de $U_1$ et on la place dans $U_2$, puis on tire une boule de $U_2$.\n1) Calculer la probabilité que la boule tirée de $U_2$ soit blanche ($B_2$).\n2) Sachant que la boule tirée de $U_2$ est blanche, quelle est la probabilité que la boule transférée ait été blanche ($B_1$) ?",
+        "corrige_etapes": [
+          "1) $P(B_1) = \\frac{3}{5}$, $P(N_1) = \\frac{2}{5}$. Après transfert, $U_2$ contient $6$ boules : si $B_1$, il y a $5$ blanches ($P_{B_1}(B_2) = \\frac{5}{6}$) ; si $N_1$, il y a $4$ blanches ($P_{N_1}(B_2) = \\frac{4}{6}$).",
+          "Probabilités totales : $P(B_2) = \\frac{3}{5} \\times \\frac{5}{6} + \\frac{2}{5} \\times \\frac{4}{6} = \\frac{15 + 8}{30} = \\frac{23}{30}$.",
+          "2) Bayes : $P_{B_2}(B_1) = \\frac{P(B_1 \\cap B_2)}{P(B_2)} = \\frac{15/30}{23/30} = \\frac{15}{23}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Suite récurrente de probabilités (chaîne de Markov à 2 états, type BAC S1/S2)",
+        "enonce": "Chaque jour $n \\ge 1$, un élève va au lycée soit en bus ($B_n$), soit à pied ($\\bar{B}_n$). Le jour $1$, $P(B_1) = 0,8$.\n- S’il prend le bus le jour $n$, il le reprend le lendemain avec probabilité $0,7$.\n- S’il va à pied le jour $n$, il prend le bus le lendemain avec probabilité $0,5$.\nOn note $p_n = P(B_n)$.\n1) Montrer que pour tout $n \\ge 1$, $p_{n+1} = 0,2\\,p_n + 0,5$.\n2) On pose $v_n = p_n - \\frac{5}{8}$. Montrer que $(v_n)$ est géométrique et déterminer $\\lim_{n \\to +\\infty} p_n$.",
+        "corrige_etapes": [
+          "1) Probabilités totales : $p_{n+1} = P(B_n)P_{B_n}(B_{n+1}) + P(\\bar{B}_n)P_{\\bar{B}_n}(B_{n+1}) = 0,7\\,p_n + 0,5(1 - p_n) = 0,2\\,p_n + 0,5$.",
+          "2) $v_{n+1} = p_{n+1} - 0,625 = 0,2\\,p_n - 0,125 = 0,2(p_n - 0,625) = 0,2\\,v_n$. Premier terme $v_1 = 0,8 - 0,625 = 0,175$.",
+          "3) Donc $p_n = 0,625 + 0,175 \\times (0,2)^{n-1} \\xrightarrow[n \\to +\\infty]{} 0,625 = \\frac{5}{8}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que vaut la somme des probabilités des branches issues d'un même nœud dans un arbre pondéré ?",
+        "question": "Quel outil de dénombrement utilise-t-on pour un tirage SIMULTANÉ de $p$ boules parmi $n$ ?",
         "options": [
-          "0",
-          "0.5",
-          "1",
-          "Cela dépend du nombre de branches"
+          "$n^p$",
+          "$A_n^p$",
+          "$\\binom{n}{p} = C_n^p$",
+          "$n!$"
         ],
         "correctIndex": 2,
-        "explanation": "La somme des probabilités de toutes les branches issues d'un même nœud est toujours égale à 1."
+        "explanation": "Un tirage simultané est sans ordre et sans remise : on utilise les combinaisons $\\binom{n}{p}$."
       },
       {
-        "question": "Si $A$ et $B$ sont deux événements indépendants de probabilités non nulles, que vaut $P_A(B)$ ?",
+        "question": "Si $P(A) = 0,5$ et $P(A \\cap B) = 0,2$, que vaut $P_A(B)$ ?",
         "options": [
-          "0",
-          "P(B)",
-          "P(A)",
-          "1"
+          "$0,1$",
+          "$0,4$",
+          "$0,7$",
+          "$2,5$"
         ],
         "correctIndex": 1,
-        "explanation": "Par indépendance, la réalisation de A n'influe pas sur B, donc $P_A(B) = P(B)$."
+        "explanation": "$P_A(B) = \\frac{P(A \\cap B)}{P(A)} = \\frac{0,2}{0,5} = 0,4$."
       },
       {
-        "question": "Quelle est la formule correcte de la probabilité conditionnelle $P_A(B)$ ?",
+        "question": "Si $P_A(B) = 0,3$, que vaut $P_A(\\bar{B})$ ?",
         "options": [
-          "P(A) / P(B)",
-          "P(A ∩ B) / P(A)",
-          "P(A ∩ B) / P(B)",
-          "P(A) + P(B) - P(A ∩ B)"
+          "$0,3$",
+          "$0,7$",
+          "Impossible à savoir",
+          "$1 - P(A)$"
         ],
         "correctIndex": 1,
-        "explanation": "Par définition, $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ pour $P(A) > 0$."
+        "explanation": "$P_A$ est une probabilité, donc $P_A(\\bar{B}) = 1 - P_A(B) = 0,7$."
       },
       {
-        "question": "Si $A$ et $B$ sont incompatibles ($A \\cap B = \\emptyset$) et de probabilités non nulles, sont-ils indépendants ?",
+        "question": "Sur un arbre pondéré, la somme des probabilités des branches issues d’un même nœud vaut :",
+        "options": [
+          "$0$",
+          "$0,5$",
+          "$1$",
+          "$P(A)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "La somme des probabilités issues de tout nœud est toujours égale à $1$."
+      },
+      {
+        "question": "Si $A$ et $B$ sont indépendants avec $P(A) = 0,6$ et $P(B) = 0,5$, que vaut $P(A \\cap B)$ ?",
+        "options": [
+          "$0,3$",
+          "$1,1$",
+          "$0,1$",
+          "$0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par indépendance, $P(A \\cap B) = P(A) \\times P(B) = 0,6 \\times 0,5 = 0,3$."
+      },
+      {
+        "question": "Avec les mêmes données ($A, B$ indépendants, $P(A) = 0,6$, $P(B) = 0,5$), que vaut $P(A \\cup B)$ ?",
+        "options": [
+          "$1,1$",
+          "$0,8$",
+          "$0,3$",
+          "$0,55$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(A \\cup B) = 0,6 + 0,5 - 0,3 = 0,8$."
+      },
+      {
+        "question": "Deux événements $A$ et $B$ de probabilités $0,3$ et $0,4$ sont incompatibles. Sont-ils indépendants ?",
         "options": [
           "Oui toujours",
           "Non jamais",
-          "Seulement si P(A) = P(B)",
+          "Seulement si $P(A \\cup B) = 0,7$",
           "On ne peut pas savoir"
         ],
         "correctIndex": 1,
-        "explanation": "Non, car $P(A \\cap B) = 0$, or $P(A) \\times P(B) \\neq 0$."
+        "explanation": "Incompatibles $\\implies P(A \\cap B) = 0$, alors que $P(A)P(B) = 0,12 \\neq 0$ : ils ne sont donc jamais indépendants."
+      },
+      {
+        "question": "Que donne la formule des probabilités totales pour une partition $(A, \\bar{A})$ ?",
+        "options": [
+          "$P(B) = P(A) + P(\\bar{A})$",
+          "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$",
+          "$P(B) = P_A(B) + P_{\\bar{A}}(B)$",
+          "$P(B) = P(A)P(B)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(B) = P(A \\cap B) + P(\\bar{A} \\cap B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$."
+      },
+      {
+        "question": "Si $P(A) = 0,4$, $P_A(B) = 0,5$ et $P(B) = 0,5$, que vaut $P_B(A)$ ?",
+        "options": [
+          "$0,2$",
+          "$0,4$",
+          "$0,8$",
+          "$0,5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P_B(A) = \\frac{P(A)P_A(B)}{P(B)} = \\frac{0,4 \\times 0,5}{0,5} = 0,4$ (ici $A$ et $B$ sont indépendants !)."
+      },
+      {
+        "question": "Combien y a-t-il de codes PIN à $4$ chiffres (de $0$ à $9$, répétitions autorisées) ?",
+        "options": [
+          "$40$",
+          "$A_{10}^4$",
+          "$10^4 = 10\\,000$",
+          "$\\binom{10}{4}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ordre important et répétition autorisée ($4$-liste parmi $10$) : $10^4 = 10\\,000$."
+      },
+      {
+        "question": "Si $A$ et $B$ sont indépendants, alors $P(A \\cap \\bar{B})$ est égal à :",
+        "options": [
+          "$P(A)(1 - P(B))$",
+          "$1 - P(A)P(B)$",
+          "$P(A) - P(B)$",
+          "$0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$A$ et $\\bar{B}$ sont aussi indépendants, donc $P(A \\cap \\bar{B}) = P(A)P(\\bar{B}) = P(A)(1 - P(B))$."
+      },
+      {
+        "question": "Pour calculer la probabilité d’obtenir « au moins un $6$ » en lançant $3$ dés, quelle est la méthode la plus rapide ?",
+        "options": [
+          "$1 - \\left(\\frac{5}{6}\\right)^3$",
+          "$3 \\times \\frac{1}{6}$",
+          "$\\left(\\frac{1}{6}\\right)^3$",
+          "$1 - \\left(\\frac{1}{6}\\right)^3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’événement contraire est « aucun $6$ sur les $3$ lancers », de probabilité $\\left(\\frac{5}{6}\\right)^3$, d’où $1 - \\left(\\frac{5}{6}\\right)^3$."
       }
     ],
     "fiche_memo": [
-      "Probabilité en équiprobabilité : $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$",
-      "Probabilité conditionnelle : $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$",
-      "Formule multiplicative : $P(A \\cap B) = P(A) \\times P_A(B)$",
-      "Probabilités totales : $P(B) = \\sum P(A_i) \\times P_{A_i}(B)$",
-      "Indépendance : $P(A \\cap B) = P(A) \\times P(B)$",
-      "Complémentaire : $P(\\bar{A}) = 1 - P(A)$"
+      "Dénombrement : avec remise + ordre $\\to n^p$ ; sans remise + ordre $\\to A_n^p$ ; simultané $\\to \\binom{n}{p}$.",
+      "Conditionnement : $P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ et $P(A \\cap B) = P(A)\\,P_A(B)$.",
+      "Arbre pondéré : somme d’un nœud $= 1$ ; chemin $=$ produit ; événement $=$ somme des chemins.",
+      "Probabilités totales : $P(B) = \\sum P(A_i)\\,P_{A_i}(B)$ sur une partition $(A_i)$ de $\\Omega$.",
+      "Bayes : $P_B(A_k) = \\frac{P(A_k)\\,P_{A_k}(B)}{P(B)}$ (inverser le conditionnement).",
+      "Indépendance : $P(A \\cap B) = P(A)P(B)$ (ne jamais confondre avec incompatibilité $P(A \\cap B) = 0$ !)."
     ],
     "lexique": [
       {
-        "terme": "Univers",
-        "definition": "Ensemble de toutes les issues possibles d'une expérience aléatoire."
-      },
-      {
-        "terme": "Événement",
-        "definition": "Partie de l'univers, sous-ensemble des issues possibles."
-      },
-      {
         "terme": "Équiprobabilité",
-        "definition": "Situation où toutes les issues élémentaires ont la même probabilité de se réaliser."
+        "definition": "Situation où toutes les issues élémentaires de l’univers fini $\\Omega$ ont la même probabilité $\\frac{1}{\\operatorname{Card}(\\Omega)}$."
       },
       {
-        "terme": "Probabilité conditionnelle",
-        "definition": "Probabilité qu'un événement se réalise sachant qu'un autre est déjà réalisé."
+        "terme": "Probabilité conditionnelle $P_A(B)$",
+        "definition": "Probabilité de réalisation de $B$ sachant que l’événement $A$ ($P(A) > 0$) est réalisé."
       },
       {
-        "terme": "Partition",
-        "definition": "Famille d'événements deux à deux disjoints dont l'union est l'univers tout entier."
+        "terme": "Partition de $\\Omega$",
+        "definition": "Famille d’événements deux à deux incompatibles, de probabilités non nulles, dont la réunion est $\\Omega$."
+      },
+      {
+        "terme": "Formule des probabilités totales",
+        "definition": "Décomposition de $P(B)$ comme somme des $P(A_i)P_{A_i}(B)$ sur une partition."
+      },
+      {
+        "terme": "Théorème de Bayes",
+        "definition": "Formule permettant de calculer $P_B(A_k)$ à partir des $P(A_i)$ et $P_{A_i}(B)$."
+      },
+      {
+        "terme": "Événements indépendants",
+        "definition": "Événements vérifiant $P(A \\cap B) = P(A) \\times P(B)$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Dénombrement",
+        "front": "Quand utilise-t-on $n^p$, $A_n^p$ et $\\binom{n}{p}$ ?",
+        "back": "$n^p$ : ordre + remise ; $A_n^p$ : ordre sans remise ; $\\binom{n}{p}$ : simultané (sans ordre ni remise)."
+      },
+      {
+        "tag": "Conditionnement",
+        "front": "Comment traduire « $P(A \\cap B)$ » avec une probabilité conditionnelle ?",
+        "back": "$P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$."
+      },
+      {
+        "tag": "Probabilités totales",
+        "front": "Quelle est la formule des probabilités totales pour $(A, \\bar{A})$ ?",
+        "back": "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$."
+      },
+      {
+        "tag": "Bayes",
+        "front": "Comment calculer $P_B(A)$ à partir de l’arbre donnant $P_A(B)$ ?",
+        "back": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)P_A(B)}{P(B)}$."
+      },
+      {
+        "tag": "Piège BAC",
+        "front": "Deux événements incompatibles de probabilités non nulles sont-ils indépendants ?",
+        "back": "NON, jamais ! Car $P(A \\cap B) = 0$ tandis que $P(A)P(B) > 0$."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Comment calculer $P(\\text{au moins un succès})$ ?",
+        "back": "$1 - P(\\text{aucun succès})$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des probabilités, des probabilités conditionnelles, des arbres pondérés, de la formule des probabilités totales, du théorème de Bayes et de l'indépendance."
+    }
   },
   {
     "id": "tle-maths-11-variables-aleatoires-binomiale",
     "niveau": "terminale",
-    "serie": "S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 2 : Statistiques & Probabilités",
     "numero_chapitre": 11,
     "titre_chapitre": "Variables aléatoires et loi binomiale",
+    "resume_court": "Variable aléatoire discrète, loi de probabilité, fonction de répartition en escalier, espérance mathématique $E(X)$, variance $V(X)$ et écart-type $\\sigma(X)$, schéma de Bernoulli et loi binomiale $\\mathcal{B}(n ; p)$ avec applications à la recherche de seuil.",
     "duree_heures": 6,
     "objectifs_pedagogiques": [
-      "Établir la loi de probabilité d'une variable aléatoire discrète et sa fonction de répartition",
-      "Calculer l'espérance mathématique, la variance et l'écart-type d'une variable aléatoire",
-      "Modéliser une situation aléatoire par un schéma de Bernoulli",
-      "Calculer des probabilités à l'aide de la loi binomiale B(n, p)"
+      "Déterminer l’ensemble des valeurs $X(\\Omega)$, établir la loi de probabilité d’une variable aléatoire discrète et tracer sa fonction de répartition $F(x) = P(X \\le x)$.",
+      "Calculer et interpréter l’espérance $E(X)$, la variance $V(X)$ (via Koenig-Huygens) et l’écart-type $\\sigma(X)$, ainsi que $E(aX + b)$ et $V(aX + b)$.",
+      "Reconnaître et justifier un schéma de Bernoulli menant à une loi binomiale $X \\sim \\mathcal{B}(n ; p)$.",
+      "Calculer $P(X = k)$, $P(X \\ge 1)$, $E(X) = np$, $V(X) = np(1 - p)$ et résoudre des problèmes de seuil par le logarithme."
     ],
     "prerequis": [
-      "Calculs de probabilités conditionnelles et formule des probabilités totales",
-      "Dénombrement (arrangements, combinaisons)",
-      "Notions de suite numérique et de somme"
+      "Probabilités en situation d’équiprobabilité et dénombrement ($\\binom{n}{k}$) (Chapitre 10).",
+      "Indépendance d’événements et arbres pondérés.",
+      "Fonction logarithme népérien $\\ln$ pour les inéquations du type $(1 - p)^n \\le \\varepsilon$."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $X$ prend les valeurs $0, 1, 2$ avec $P(X = 0) = 0,2$ et $P(X = 1) = 0,5$, que vaut $P(X = 2)$ ?",
+        "options": [
+          "$0,2$",
+          "$0,3$",
+          "$0,7$",
+          "$1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La somme des probabilités vaut toujours $1$, donc $P(X = 2) = 1 - (0,2 + 0,5) = 0,3$."
+      },
+      {
+        "question": "Que vaut $\\binom{4}{2}$ ?",
+        "options": [
+          "$4$",
+          "$6$",
+          "$8$",
+          "$12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$."
+      },
+      {
+        "question": "Si un événement a pour probabilité $p = 0,2$ à chaque essai indépendant, quelle est la probabilité de $3$ échecs consécutifs ?",
+        "options": [
+          "$(0,2)^3$",
+          "$(0,8)^3 = 0,512$",
+          "$3 \\times 0,8$",
+          "$1 - (0,2)^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La probabilité d’un échec est $1 - p = 0,8$. Par indépendance, $3$ échecs ont pour probabilité $(0,8)^3 = 0,512$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Généralités sur les variables aléatoires discrètes",
-        "explication_complete": [
-          "Soit $(\\Omega, \\mathcal{A}, P)$ un espace probabilisé fini, c'est-à-dire que l'univers $\\Omega$ est un ensemble fini muni d'une probabilité $P$.",
-          "Une variable aléatoire discrète $X$ sur $\\Omega$ est une application de $\\Omega$ dans $\\mathbb{R}$ qui à chaque issue $\\omega$ associe un nombre réel $X(\\omega)$.",
-          "L'ensemble des valeurs prises par $X$, noté $X(\\Omega)$ ou $\\{x_1, x_2, \\dots, x_nকারীর\\}$, est un sous-ensemble fini de $\\mathbb{R}$.",
-          "La loi de probabilité (ou distribution de probabilité) de la variable aléatoire $X$ est la donnée de toutes les probabilités $P(X = x_i)$ pour chaque valeur $x_i$ prise par $X$.",
-          "Cette loi vérifie la condition fondamentale de normalisation : la somme de toutes les probabilités des événements élémentaires associés à $X$ est égale à 1."
+        "titre": "1. Variable aléatoire discrète, loi de probabilité et fonction de répartition",
+        "introduction": [
+          "Dans de nombreuses expériences aléatoires, on ne s’intéresse pas directement à l’issue brute (ex. « Rouge puis Verte »), mais à un nombre qui lui est associé : le gain en FCFA à un jeu, le nombre de boules rouges tirées ou le nombre de candidats reçus.",
+          "Une telle grandeur numérique aléatoire s’appelle une variable aléatoire."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Condition de normalisation d'une loi de probabilité",
-            "contenu": "Soit $X$ une variable aléatoire prenant les valeurs $x_1, x_2, \\dots, x_n$. La loi de probabilité de $X$ est définie par les réels $p_i = P(X = x_i)$ tels que : $$\\sum_{i=1}^{n} p_i = p_1 + p_2 + \\dots + p_n = 1$$ et pour tout $i \\in \\{1, \\dots, n\\}$, on a $0 \\le p_i \\le 1$."
+            "numero": "1.1",
+            "titre": "Définition et loi de probabilité",
+            "contenu": [
+              "Soit $\\Omega$ un univers fini muni d’une probabilité $P$. Une variable aléatoire (discrète) est une application $X : \\Omega \\to \\mathbb{R}$. On note $X(\\Omega) = \\{x_1, x_2, \\dots, x_n\\}$ l’ensemble fini des valeurs prises par $X$ (rangées par ordre croissant).",
+              "Pour chaque $x_i \\in X(\\Omega)$, on note $(X = x_i)$ l’événement $\\{\\omega \\in \\Omega \\mid X(\\omega) = x_i\\}$ et $p_i = P(X = x_i)$.",
+              "Déterminer la loi de probabilité de $X$, c’est donner le tableau de tous les couples $(x_i ; p_i)$. Vérification obligatoire : tous les $p_i$ sont dans $[0 ; 1]$ et $\\sum_{i=1}^n p_i = 1$."
+            ],
+            "formules": [
+              "\\forall i \\in \\{1, \\dots, n\\},\\; 0 \\le p_i \\le 1 \\qquad \\text{et} \\qquad \\sum_{i=1}^n P(X = x_i) = 1"
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Détermination de la loi de probabilité d'une variable aléatoire",
-            "contenu": "1. Définir clairement l'univers $\\Omega$ et l'équiprobabilité éventuelle.\n2. Recenser toutes les valeurs distinctes $x_i$ que peut prendre la variable $X$.\n3. Pour chaque valeur $x_i$, exprimer l'événement $\\{X = x_i\\}$ en termes d'événements élémentaires.\n4. Calculer la probabilité $P(X = x_i)$ en utilisant les règles de calcul des probabilités.\n5. Présenter les résultats sous forme de tableau."
+            "numero": "1.2",
+            "titre": "Fonction de répartition $F(x) = P(X \\le x)$",
+            "contenu": [
+              "La fonction de répartition de $X$ est la fonction $F : \\mathbb{R} \\to [0 ; 1]$ définie pour tout réel $x$ par $F(x) = P(X \\le x) = \\sum_{x_i \\le x} P(X = x_i)$.",
+              "Propriétés : $F$ est croissante sur $\\mathbb{R}$, constante par morceaux (en escalier), nulle pour $x < x_1$, égale à $1$ pour $x \\ge x_n$, et pour tous $a < b$, $P(a < X \\le b) = F(b) - F(a)$."
+            ],
+            "formules": [
+              "F(x) = P(X \\le x), \\qquad P(a < X \\le b) = F(b) - F(a)"
+            ],
+            "exemple_resolu": {
+              "titre": "Loi de probabilité et fonction de répartition sur un tirage simultané",
+              "enonce": "Une urne contient $3$ boules rouges et $2$ boules vertes. On tire simultanément $2$ boules et on note $X$ le nombre de boules rouges obtenues. Établir la loi de $X$ et sa fonction de répartition $F$.",
+              "etapes": [
+                "Nombre de cas possibles : $\\operatorname{Card}(\\Omega) = \\binom{5}{2} = 10$. Valeurs possibles : $X(\\Omega) = \\{0, 1, 2\\}$.",
+                "$P(X = 0) = \\frac{\\binom{2}{2}}{10} = \\frac{1}{10} = 0,1$ ; $P(X = 1) = \\frac{\\binom{3}{1}\\binom{2}{1}}{10} = \\frac{6}{10} = 0,6$ ; $P(X = 2) = \\frac{\\binom{3}{2}}{10} = \\frac{3}{10} = 0,3$.",
+                "Vérification : $0,1 + 0,6 + 0,3 = 1$.",
+                "Fonction de répartition $F(x)$ : $0$ si $x < 0$ ; $0,1$ si $x \\in [0 ; 1[$ ; $0,7$ si $x \\in [1 ; 2[$ ; $1$ si $x \\ge 2$."
+              ],
+              "verification": "Les sauts de $F$ en $0$, $1$ et $2$ valent respectivement $0,1$, $0,6$ et $0,3$, c’est-à-dire $P(X = x_i)$."
+            }
           }
-        ],
-        "formules": [
-          "\\sum_{i=1}^{n} P(X = x_i) = 1",
-          "P(X \\le x) = \\sum_{x_i \\le x} P(X = x_i)"
         ]
       },
       {
-        "titre": "2. Paramètres caractéristiques d'une variable aléatoire",
-        "explication_complete": [
-          "De même qu'en statistique descriptive on définit des paramètres de position et de dispersion, on définit pour une variable aléatoire des indicateurs numériques fondamentaux.",
-          "L'espérance mathématique $E(X)$ représente la valeur moyenne que l'on peut s'attendre à obtenir si l'on répète un grand nombre de fois l'expérience aléatoire.",
-          "La variance $V(X)$ et l'écart-type $\\sigma(X)$ mesurent la dispersion des valeurs prises par la variable aléatoire autour de son espérance mathématique."
+        "titre": "2. Espérance mathématique, variance et écart-type",
+        "introduction": [
+          "Comme en statistiques, on résume une variable aléatoire par un paramètre de position (son espérance $E(X)$, valeur moyenne théorique sur un très grand nombre de répétitions) et des paramètres de dispersion (sa variance $V(X)$ et son écart-type $\\sigma(X)$)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Espérance, Variance et Écart-type",
-            "contenu": "Soit $X$ une variable aléatoire prenant les valeurs $x_i$ avec les probabilités $p_i = P(X = x_i).\n- Espérance mathématique : $$E(X) = \\sum_{i=1}^{n} x_i P(X = x_i)$$\n- Variance : $$V(X) = \\sum_{i=1}^{n} (x_i - E(X))^2 P(X = x_i) = E(X^2) - (E(X))^2$$\n- Écart-type : $$\\sigma(X) = \\sqrt{V(X)}$$"
+            "numero": "2.1",
+            "titre": "Espérance mathématique $E(X)$ et transformation affine",
+            "contenu": [
+              "L’espérance mathématique de $X$ est le nombre réel $E(X) = \\sum_{i=1}^n x_i p_i$. Dans un jeu de hasard où $X$ représente le gain algébrique (gain moins mise), le jeu est dit équitable si $E(X) = 0$, favorable au joueur si $E(X) > 0$, et défavorable si $E(X) < 0$.",
+              "Linéarité : pour tous réels $a, b$ et toutes variables aléatoires $X, Y$, on a $E(aX + b) = aE(X) + b$ et $E(X + Y) = E(X) + E(Y)$."
+            ],
+            "formules": [
+              "E(X) = \\sum_{i=1}^n x_i P(X = x_i), \\qquad E(aX + b) = a E(X) + b"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul des paramètres d'une variable aléatoire",
-            "contenu": "Soit $X$ une variable aléatoire dont la loi de probabilité est donnée par : P(X = -1) = 0,2 ; P(X = 1) = 0,5 ; P(X = 2) = 0,3.\nCalculons $E(X)$ et $V(X)$.\n- $E(X) = (-1) \\times 0,2 + 1 \\times 0,5 + 2 \\times 0,3 = -0,2 + 0,5 + 0,6 = 0,9$.\n- $E(X^2) = (-1)^2 \\times 0,2 + 1^2 \\times 0,5 + 2^2 \\times 0,3 = 0,2 + 0,5 + 1,2 = 1,9$.\n- $V(X) = E(X^2) - (E(X))^2 = 1,9 - (0,9)^2 = 1,9 - 0,81 = 1,09$.",
-            "conclusion": "L'espérance est 0,9 et la variance est 1,09."
+            "numero": "2.2",
+            "titre": "Variance $V(X)$, formule de Koenig-Huygens et écart-type $\\sigma(X)$",
+            "contenu": [
+              "La variance de $X$ est définie par $V(X) = \\sum_{i=1}^n (x_i - E(X))^2 p_i \\ge 0$, et son écart-type par $\\sigma(X) = \\sqrt{V(X)}$.",
+              "Pour tout changement affine $Y = aX + b$, la constante $b$ ne modifie pas la dispersion : $V(aX + b) = a^2 V(X)$ et $\\sigma(aX + b) = |a|\\,\\sigma(X)$."
+            ],
+            "formules": [
+              "V(X) = \\sum_{i=1}^n x_i^2 p_i - [E(X)]^2 = E(X^2) - [E(X)]^2, \\qquad \\sigma(X) = \\sqrt{V(X)}",
+              "V(aX + b) = a^2 V(X), \\qquad \\sigma(aX + b) = |a|\\,\\sigma(X)"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la formule de Koenig-Huygens $V(X) = E(X^2) - [E(X)]^2$",
+              "etapes": [
+                "Notons $\\mu = E(X)$. On développe $(x_i - \\mu)^2 = x_i^2 - 2\\mu x_i + \\mu^2$.",
+                "En multipliant par $p_i$ et en sommant : $V(X) = \\sum x_i^2 p_i - 2\\mu \\sum x_i p_i + \\mu^2 \\sum p_i$.",
+                "Or $\\sum x_i p_i = \\mu$ et $\\sum p_i = 1$, donc $V(X) = E(X^2) - 2\\mu^2 + \\mu^2 = E(X^2) - \\mu^2$."
+              ],
+              "conclusion": "Finalement, $V(X) = \\sum_{i=1}^n x_i^2 p_i - [E(X)]^2$."
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de $E(X)$, $V(X)$ et $\\sigma(X)$ (suite de l’exemple précédent)",
+              "enonce": "Calculer $E(X)$, $V(X)$ et $\\sigma(X)$ pour la loi : $P(X=0)=0,1$, $P(X=1)=0,6$, $P(X=2)=0,3$.",
+              "etapes": [
+                "$E(X) = 0 \\times 0,1 + 1 \\times 0,6 + 2 \\times 0,3 = 0,6 + 0,6 = 1,2$.",
+                "$E(X^2) = 0^2 \\times 0,1 + 1^2 \\times 0,6 + 2^2 \\times 0,3 = 0,6 + 1,2 = 1,8$.",
+                "$V(X) = E(X^2) - [E(X)]^2 = 1,8 - (1,2)^2 = 1,8 - 1,44 = 0,36$.",
+                "$\\sigma(X) = \\sqrt{0,36} = 0,6$."
+              ],
+              "verification": "Avec la définition : $(0 - 1,2)^2(0,1) + (1 - 1,2)^2(0,6) + (2 - 1,2)^2(0,3) = 0,144 + 0,024 + 0,192 = 0,36$."
+            }
           }
-        ],
-        "formules": [
-          "E(X) = \\sum_{i=1}^{n} x_i p_i",
-          "V(X) = E(X^2) - (E(X))^2",
-          "\\sigma(X) = \\sqrt{V(X)}"
         ]
       },
       {
-        "titre": "3. Schéma de Bernoulli et Loi Binomiale",
-        "explication_complete": [
-          "Une épreuve de Bernoulli est une expérience aléatoire ne comportant que deux issues possibles : le 'succès' (noté S) de probabilité $p$ et l' 'échec' (noté E) de probabilité $q = 1 - p$.",
-          "Un schéma de Bernoulli consiste en la répétition identique et indépendante de $n$ épreuves de Bernoulli.",
-          "Soit $X$ la variable aléatoire qui compte le nombre de succès au cours de ces $n$ épreuves. La loi de probabilité de $X$ est appelée loi binomiale de paramètres $n$ et $p$, notée $\\mathcal{B}(n, p)$."
+        "titre": "3. Schéma de Bernoulli et loi binomiale $\\mathcal{B}(n ; p)$",
+        "introduction": [
+          "La loi binomiale est la loi discrète la plus importante du programme de Terminale. Elle modélise le nombre de succès obtenus lorsqu’on répète plusieurs fois la même épreuve de manière indépendante."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Expression de la loi binomiale",
-            "contenu": "Si $X$ suit la loi binomiale $\\mathcal{B}(n, p)$, alors pour tout entier $k$ tel que $0 \\le k \\le n$, la probabilité d'obtenir exactement $k$ succès est : $$P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}$$ où $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$ représente le nombre de combinaisons de $k$ éléments parmi $n$."
+            "numero": "3.1",
+            "titre": "Épreuve et schéma de Bernoulli",
+            "contenu": [
+              "Une épreuve de Bernoulli de paramètre $p \\in ]0 ; 1[$ est une expérience aléatoire ne comportant que DEUX issues possibles : le « succès » $S$ de probabilité $p$, et l’« échec » $\\bar{S}$ de probabilité $q = 1 - p$.",
+              "Un schéma de Bernoulli de paramètres $(n ; p)$ consiste à répéter $n$ fois ($n \\ge 1$) la même épreuve de Bernoulli de manière IDENTIQUE et INDÉPENDANTE (par exemple un tirage AVEC remise, ou un prélèvement dans une population très grande assimilé à un tirage avec remise)."
+            ],
+            "methode": {
+              "titre": "Rédaction type exigée au BAC pour justifier une loi binomiale",
+              "etapes": [
+                "Identifier clairement l’épreuve de Bernoulli élémentaire et préciser le succès $S$ ainsi que sa probabilité $p$.",
+                "Écrire explicitement : « On répète $n$ fois cette épreuve de Bernoulli de manière identique et indépendante ».",
+                "Définir la variable aléatoire : « $X$ compte le nombre de succès obtenus au cours des $n$ répétitions ».",
+                "Conclure : « Donc $X$ suit la loi binomiale de paramètres $n$ et $p$, notée $X \\sim \\mathcal{B}(n ; p)$ »."
+              ]
+            }
           },
           {
-            "type": "REGLE",
-            "titre": "Espérance et Variance d'une loi binomiale",
-            "contenu": "Si $X$ est une variable aléatoire suivant la loi binomiale $\\mathcal{B}(n, p)$, alors :\n- Espérance : $$E(X) = n p$$\n- Variance : $$V(X) = n p (1-p)$$\n- Écart-type : $$\\sigma(X) = \\sqrt{n p (1-p)}$$"
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Conditions d'application de la loi binomiale",
-            "contenu": "Pour appliquer la loi binomiale, il faut impérativement vérifier deux conditions :\n1. Les épreuves sont identiques et indépendantes.\n2. Chaque épreuve n'a que deux issues (succès/échec) avec une probabilité de succès $p$ constante."
+            "numero": "3.2",
+            "titre": "Formule de la loi binomiale $\\mathcal{B}(n ; p)$",
+            "contenu": [
+              "Si $X \\sim \\mathcal{B}(n ; p)$, alors $X(\\Omega) = \\{0, 1, 2, \\dots, n\\}$ et pour tout entier $k \\in \\{0, 1, \\dots, n\\}$, la probabilité d’obtenir exactement $k$ succès est $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$."
+            ],
+            "formules": [
+              "\\forall k \\in \\{0, 1, \\dots, n\\}, \\qquad P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}"
+            ],
+            "demonstration": {
+              "titre": "Justification de la formule de la loi binomiale par l’arbre pondéré",
+              "etapes": [
+                "Dans l’arbre pondéré à $n$ niveaux, chaque chemin comportant exactement $k$ succès et $(n - k)$ échecs a pour probabilité $p^k (1 - p)^{n - k}$ (par indépendance des $n$ épreuves).",
+                "Le nombre de chemins réalisant exactement $k$ succès parmi $n$ places est égal au nombre de choix de $k$ positions parmi $n$, soit $\\binom{n}{k}$.",
+                "Ces chemins étant incompatibles, on somme leurs probabilités identiques."
+              ],
+              "conclusion": "On obtient $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$ (et la somme vaut $(p + 1 - p)^n = 1$ par la formule du binôme de Newton)."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Paramètres de $\\mathcal{B}(n ; p)$ et problèmes de seuil",
+        "introduction": [
+          "Pour une loi binomiale, on ne recalcule jamais l’espérance et la variance par des sommes : on utilise directement les formules exactes en fonction de $n$ et $p$, et on résout les problèmes de seuil à l’aide du logarithme."
         ],
-        "formules": [
-          "P(X = k) = \\binom{n}{k} p^k q^{n-k}",
-          "E(X) = n p",
-          "V(X) = n p q"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Espérance, variance et écart-type d’une loi binomiale",
+            "contenu": [
+              "Si $X$ suit la loi binomiale $\\mathcal{B}(n ; p)$, alors son espérance vaut $E(X) = np$, sa variance vaut $V(X) = np(1 - p)$ et son écart-type vaut $\\sigma(X) = \\sqrt{np(1 - p)}$.",
+              "Ces formules proviennent du fait que $X = X_1 + X_2 + \\dots + X_n$ où les $X_i$ sont $n$ variables de Bernoulli indépendantes d’espérance $p$ et de variance $p(1 - p)$."
+            ],
+            "formules": [
+              "X \\sim \\mathcal{B}(n ; p) \\implies E(X) = np, \\qquad V(X) = np(1 - p), \\qquad \\sigma(X) = \\sqrt{np(1 - p)}"
+            ]
+          },
+          {
+            "numero": "4.2",
+            "titre": "Calcul de $P(X \\ge 1)$ et recherche du nombre minimal d’essais $n$",
+            "contenu": [
+              "Un grand classique du BAC : déterminer le nombre minimal $n$ de répétitions pour que la probabilité d’obtenir AU MOINS UN succès dépasse un seuil donné (par exemple $0,99$).",
+              "On utilise l’événement contraire : $P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$, puis on applique $\\ln$ en faisant très attention au signe de $\\ln(1 - p) < 0$ !"
+            ],
+            "exemple_resolu": {
+              "titre": "Contrôle qualité et recherche de seuil (type BAC S2)",
+              "enonce": "La probabilité qu’un tireur atteigne une cible est $p = 0,2$ à chaque tir indépendant. Combien de tirs $n$ faut-il effectuer au minimum pour que la probabilité d’atteindre la cible au moins une fois soit supérieure ou égale à $0,99$ ? (On donne $\\ln(0,01) \\approx -4,605$ et $\\ln(0,8) \\approx -0,223$)",
+              "etapes": [
+                "Soit $X$ le nombre de tirs réussis : $X \\sim \\mathcal{B}(n ; 0,2)$.",
+                "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (0,8)^n$.",
+                "$1 - (0,8)^n \\ge 0,99 \\iff (0,8)^n \\le 0,01 \\iff n\\ln(0,8) \\le \\ln(0,01)$.",
+                "Comme $\\ln(0,8) < 0$, la division CHANGE le sens de l’inégalité : $n \\ge \\frac{\\ln(0,01)}{\\ln(0,8)} \\approx \\frac{-4,605}{-0,223} \\approx 20,65$.",
+                "Comme $n$ est entier, il faut au minimum $n = 21$ tirs."
+              ],
+              "verification": "$1 - (0,8)^{20} \\approx 0,9885 < 0,99$, tandis que $1 - (0,8)^{21} \\approx 0,9908 \\ge 0,99$."
+            },
+            "attention": "Piège mortel au BAC : lorsque vous divisez par $\\ln(1 - p)$ dans $(1 - p)^n \\le \\varepsilon$, n’oubliez JAMAIS que $0 < 1 - p < 1 \\implies \\ln(1 - p) < 0$, ce qui INVERSE le sens de l’inégalité !"
+          }
         ]
       }
     ],
@@ -51396,290 +54122,535 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Contrôle de qualité à Dakar",
-        "enonce": "Dans une usine de fabrication de pièces électroniques à Dakar, la probabilité qu'une pièce présente un défaut est de $p = 0,05$. On prélève au hasard un échantillon de 10 pièces de la production journalière. La production est suffisamment importante pour assimiler ce prélèvement à des tirages successifs avec remise. Soit $X$ la variable aléatoire représentant le nombre de pièces défectueuses dans l'échantillon.",
+        "titre": "Jeu de hasard et espérance de gain",
+        "enonce": "Un joueur mise $500\\text{ FCFA}$ pour lancer un dé équilibré à $6$ faces. S’il obtient $6$, il reçoit $2\\,000\\text{ FCFA}$ ; s’il obtient $4$ ou $5$, il reçoit $500\\text{ FCFA}$ ; sinon il ne reçoit rien. Soit $G$ le gain algébrique du joueur.\n1) Établir la loi de probabilité de $G$.\n2) Calculer $E(G)$ et $V(G)$. Le jeu est-il équitable ?",
         "corrige_etapes": [
-          "1. Justifier que $X$ suit une loi binomiale en précisant ses paramètres $n$ et $p$. L'expérience consiste en la répétition de $n = 10$ épreuves identiques et indépendantes (tirage avec remise), ayant chacune deux issues : pièce défectueuse (succès, probabilité $p = 0,05$) ou non défectueuse (échec, $q = 0,95$). Donc $X$ suit la loi binomiale $\\mathcal{B}(10, 0,05)$.",
-          "2. Calculer la probabilité qu'exactement 2 pièces soient défectueuses. $P(X = 2) = \\binom{10}{2} (0,05)^2 (0,95)^8$. On a $\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$. Ainsi $P(X = 2) = 45 \\times 0,0025 \\times 0,6633 = 0,0746$.",
-          "3. Calculer l'espérance de $X$. $E(X) = n \\times p = 10 \\times 0,05 = 0,5$."
+          "1) Gains algébriques (reçu $-$ mise) : $G(\\Omega) = \\{-500 ; 0 ; 1500\\}$ avec $P(G = -500) = \\frac{3}{6} = \\frac{1}{2}$, $P(G = 0) = \\frac{2}{6} = \\frac{1}{3}$, $P(G = 1500) = \\frac{1}{6}$.",
+          "2) $E(G) = -500\\left(\\frac{1}{2}\\right) + 0\\left(\\frac{1}{3}\\right) + 1500\\left(\\frac{1}{6}\\right) = -250 + 250 = 0\\text{ FCFA}$ : le jeu est donc équitable !",
+          "$V(G) = (-500)^2\\left(\\frac{1}{2}\\right) + 0 + (1500)^2\\left(\\frac{1}{6}\\right) - 0^2 = 125\\,000 + 375\\,000 = 500\\,000$, et $\\sigma(G) = \\sqrt{500\\,000} \\approx 707,1\\text{ FCFA}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Examen du Baccalauréat à Thiès",
-        "enonce": "Un candidat se présente à un examen de mathématiques sous forme de QCM comprenant 5 questions indépendantes. Pour chaque question, 4 réponses sont proposées, une seule étant exacte. Le candidat répond à toutes les questions au hasard. Soit $X$ le nombre de réponses exactes obtenues par le candidat.",
+        "titre": "Calculs directs avec une loi binomiale $\\mathcal{B}(5 ; 0,4)$",
+        "enonce": "Soit $X \\sim \\mathcal{B}(5 ; 0,4)$.\n1) Calculer $P(X = 0)$, $P(X = 2)$ et $P(X \\ge 1)$.\n2) Calculer $E(X)$, $V(X)$ et $\\sigma(X)$.",
         "corrige_etapes": [
-          "1. Déterminer la loi de probabilité suivie par $X$. Chaque question constitue une épreuve de Bernoulli avec un succès (réponse exacte) de probabilité $p = \\frac{1}{4} = 0,25$ et un échec de probabilité $q = 0,75$. Les 5 questions étant indépendantes, $X$ suit la loi binomiale $\\mathcal{B}(5, 0,25)$.",
-          "2. Calculer la probabilité que le candidat obtienne exactement 3 bonnes réponses. $P(X = 3) = \\binom{5}{3} (0,25)^3 (0,75)^2 = 10 \\times 0,015625 \\times 0,5625 = 0,08789$."
+          "1) $P(X = 0) = (0,6)^5 = 0,07776$. $P(X = 2) = \\binom{5}{2}(0,4)^2(0,6)^3 = 10 \\times 0,16 \\times 0,216 = 0,3456$. $P(X \\ge 1) = 1 - P(X = 0) = 0,92224$.",
+          "2) $E(X) = 5 \\times 0,4 = 2$ ; $V(X) = 5 \\times 0,4 \\times 0,6 = 1,2$ ; $\\sigma(X) = \\sqrt{1,2} \\approx 1,095$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Campagne de vaccination à Saint-Louis",
-        "enonce": "Lors d'une campagne de santé publique à Saint-Louis, la probabilité qu'un habitant soit vacciné contre une épidémie est $p$. On interroge un échantillon de 8 habitants choisis au hasard. On note $X$ le nombre d'habitants vaccinés dans cet échantillon. Sachant que l'espérance de $X$ est égale à 3,2 et que la variance est 1,92, déterminer la probabilité $p$ et le nombre d'habitants interrogés s'il n'était pas connu, ou vérifier la cohérence.",
+        "type": "Application",
+        "titre": "Transformation affine $Y = 3X - 2$",
+        "enonce": "Une variable aléatoire $X$ vérifie $E(X) = 4$ et $\\sigma(X) = 2$. On pose $Y = 3X - 2$ et $Z = -2X + 5$.\nCalculer $E(Y)$, $V(Y)$, $\\sigma(Y)$, puis $E(Z)$, $V(Z)$ et $\\sigma(Z)$.",
         "corrige_etapes": [
-          "1. Rappeler les formules de l'espérance et de la variance pour une loi binomiale : $E(X) = np$ et $V(X) = npq = np(1-p)$.",
-          "2. Utiliser les données de l'énoncé : $np = 3,2$ et $np(1-p) = 1,92$.",
-          "3. Calculer $1-p$ en faisant le rapport $\\frac{V(X)}{E(X)} = \\frac{1,92}{3,2} = 0,6$. Donc $1 - p = 0,6$, ce qui donne $p = 0,4$.",
-          "4. En déduire le nombre $n$ d'habitants interrogés : $n \\times 0,4 = 3,2 \\implies n = \\frac{3,2}{0,4} = 8$."
+          "$V(X) = 2^2 = 4$.",
+          "$E(Y) = 3(4) - 2 = 10$ ; $V(Y) = 3^2 \\times 4 = 36$ ; $\\sigma(Y) = 3 \\times 2 = 6$.",
+          "$E(Z) = -2(4) + 5 = -3$ ; $V(Z) = (-2)^2 \\times 4 = 16$ ; $\\sigma(Z) = |-2| \\times 2 = 4$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Jeu de hasard et espérance de gain en FCFA",
-        "enonce": "Dans une fête organisée à Ziguinchor, un jeu de foire consiste à lancer 4 fois de suite un dé cubique bien équilibré. Obtenir un 6 est considéré comme un succès. Un joueur mise 1000 FCFA pour participer. S'il obtient $k$ succès, il reçoit une prime de $k \\times 600$ FCFA (le gain net étant la prime moins la mise). Soit $X$ le nombre de succès obtenus.",
+        "type": "Approfondissement",
+        "titre": "Déterminer un paramètre inconnu $a$ dans une loi de probabilité",
+        "enonce": "Une variable aléatoire $X$ prend les valeurs $-1, 0, 2, 4$ avec les probabilités respectives $0,2$, $a$, $2a$, $0,2$.\n1) Déterminer la valeur de $a$.\n2) Calculer $E(X)$, $V(X)$ et tracer la fonction de répartition $F$.",
         "corrige_etapes": [
-          "1. Préciser la loi de probabilité de $X$. Le dé est équilibré, donc la probabilité d'obtenir un 6 est $p = \\frac{1}{6}$. Les 4 lancers sont indépendants. $X$ suit la loi binomiale $\\mathcal{B}(4, \\frac{1}{6})$.",
-          "2. Calculer la probabilité de chaque valeur prise par $X$ ($k \\in \\{0, 1, 2, 3, 4\\}$). $P(X=0) = \\binom{4}{0}(\\frac{1}{6})^0(\\frac{5}{6})^4 = \\frac{625}{1296}$. $P(X=1) = 4 \\times \\frac{1}{6} \\times \\frac{125}{216} = \\frac{500}{1296}$. $P(X=2) = 6 \\times \\frac{1}{36} \\times \\frac{25}{36} = \\frac{150}{1296}$. $P(X=3) = 4 \\times \\frac{1}{216} \\times \\frac{5}{6} = \\frac{20}{1296}$. $P(X=4) = \\frac{1}{1296}$.",
-          "3. Soit $G$ le gain algébrique du joueur. Exprimer $G$ en fonction de $X$. $G = 600X - 1000$.",
-          "4. Calculer l'espérance mathématique du gain $E(G)$. $E(G) = E(600X - 1000) = 600 E(X) - 1000$. Or $E(X) = n p = 4 \\times \\frac{1}{6} = \\frac{2}{3}$. Donc $E(G) = 600 \\times \\frac{2}{3} - 1000 = 400 - 1000 = -600$ FCFA."
+          "1) Somme des probabilités $= 1 \\implies 0,2 + a + 2a + 0,2 = 1 \\implies 3a = 0,6 \\implies a = 0,2$.",
+          "2) Loi : $(-1 ; 0,2)$, $(0 ; 0,2)$, $(2 ; 0,4)$, $(4 ; 0,2)$. $E(X) = -0,2 + 0 + 0,8 + 0,8 = 1,4$.",
+          "$E(X^2) = 1(0,2) + 0 + 4(0,4) + 16(0,2) = 0,2 + 1,6 + 3,2 = 5$. $V(X) = 5 - (1,4)^2 = 5 - 1,96 = 3,04$.",
+          "Fonction de répartition $F$ : $0$ sur $]-\\infty ; -1[$ ; $0,2$ sur $[-1 ; 0[$ ; $0,4$ sur $[0 ; 2[$ ; $0,8$ sur $[2 ; 4[$ ; $1$ sur $[4 ; +\\infty[$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Courbe en escalier de la fonction de répartition F(x) avec sauts en x = -1, 0, 2 et 4."
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "QCM au hasard et loi binomiale (type BAC S2)",
+        "enonce": "Un QCM comporte $10$ questions indépendantes, chacune ayant $4$ choix dont une seule bonne réponse. Un candidat répond entièrement au hasard. Soit $X$ le nombre de bonnes réponses.\n1) Justifier la loi de $X$ et donner $E(X)$ et $\\sigma(X)$.\n2) Calculer $P(X = 0)$ et la probabilité que le candidat ait au moins $2$ bonnes réponses (arrondir à $10^{-3}$).",
+        "corrige_etapes": [
+          "1) Répétition de $n = 10$ épreuves de Bernoulli identiques et indépendantes (succès : bonne réponse, $p = \\frac{1}{4} = 0,25$) $\\implies X \\sim \\mathcal{B}(10 ; 0,25)$.",
+          "$E(X) = 10 \\times 0,25 = 2,5$ ; $V(X) = 10 \\times 0,25 \\times 0,75 = 1,875$ ; $\\sigma(X) = \\sqrt{1,875} \\approx 1,369$.",
+          "2) $P(X = 0) = (0,75)^{10} \\approx 0,056$. $P(X = 1) = 10(0,25)(0,75)^9 \\approx 0,188$. Donc $P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) \\approx 1 - 0,056 - 0,188 = 0,756$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Probabilités totales puis loi binomiale et seuil (type BAC S1)",
+        "enonce": "Dans un centre d’examen, la probabilité qu’une copie comporte une erreur de saisie est $p = 0,05$. On prélève un lot indépendant de $n$ copies et on note $X$ le nombre de copies erronées.\n1) Pour $n = 20$, calculer $E(X)$ et $P(X \\le 1)$ (à $10^{-3}$ près).\n2) Déterminer le plus petit entier $n$ tel que la probabilité qu’au moins une copie soit erronée dépasse $0,90$. (On donne $\\ln(0,1) \\approx -2,303$ et $\\ln(0,95) \\approx -0,0513$)",
+        "corrige_etapes": [
+          "1) $X \\sim \\mathcal{B}(20 ; 0,05) \\implies E(X) = 20 \\times 0,05 = 1$. $P(X \\le 1) = (0,95)^{20} + 20(0,05)(0,95)^{19} = (0,95)^{19}(0,95 + 1) = 1,95(0,95)^{19} \\approx 0,736$.",
+          "2) $P(X \\ge 1) > 0,90 \\iff 1 - (0,95)^n > 0,90 \\iff (0,95)^n < 0,10 \\iff n\\ln(0,95) < \\ln(0,10)$.",
+          "Comme $\\ln(0,95) < 0$, on inverse le sens : $n > \\frac{\\ln(0,10)}{\\ln(0,95)} \\approx \\frac{-2,303}{-0,0513} \\approx 44,9$. Le plus petit entier est $n = 45$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Soit X une variable aléatoire discrète. Que vaut toujours la somme des probabilités P(X = x_i) pour toutes les valeurs x_i prises par X ?",
+        "question": "Que vaut la somme $\\sum_{i=1}^n P(X = x_i)$ pour toute variable aléatoire discrète $X$ ?",
         "options": [
-          "0",
-          "0,5",
-          "1",
-          "L'espérance E(X)"
+          "$0$",
+          "$E(X)$",
+          "$1$",
+          "$n$"
         ],
         "correctIndex": 2,
-        "explanation": "La somme des probabilités de toutes les issues possibles d'une loi de probabilité est toujours égale à 1."
+        "explanation": "La somme des probabilités de toutes les valeurs possibles vaut toujours $1$."
       },
       {
-        "question": "Quelle est la formule de l'espérance mathématique d'une variable aléatoire discrète X ?",
+        "question": "Un jeu de hasard est dit équitable lorsque l’espérance $E(G)$ du gain algébrique vérifie :",
         "options": [
-          "E(X) = \\sum x_i P(X = x_i)",
-          "E(X) = \\sum x_i^2 P(X = x_i)",
-          "E(X) = \\sqrt{\\sum P(X = x_i)}",
-          "E(X) = \\frac{1}{n} \\sum x_i"
-        ],
-        "correctIndex": 0,
-        "explanation": "L'espérance est la somme des produits de chaque valeur par sa probabilité associée."
-      },
-      {
-        "question": "Si X suit la loi binomiale B(n, p), quelle est l'expression de sa variance V(X) ?",
-        "options": [
-          "np",
-          "np(1-p)",
-          "\\sqrt{np(1-p)}",
-          "n^2 p(1-p)"
+          "$E(G) > 0$",
+          "$E(G) = 0$",
+          "$E(G) = 1$",
+          "$V(G) = 0$"
         ],
         "correctIndex": 1,
-        "explanation": "La variance d'une loi binomiale de paramètres n et p est donnée par V(X) = np(1-p)."
+        "explanation": "Un jeu est équitable si l’espérance du gain algébrique est nulle : $E(G) = 0$."
       },
       {
-        "question": "Que représente le coefficient binomial \\binom{n}{k} dans la formule de la loi binomiale ?",
+        "question": "Si $V(X) = 9$, que vaut $V(2X + 5)$ ?",
         "options": [
-          "La probabilité d'avoir k succès",
-          "Le nombre de façons d'obtenir k succès parmi n épreuves",
-          "L'écart-type de la distribution",
-          "La somme des échecs"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le coefficient binomial compte le nombre de configurations possibles pour placer les k succès parmi les n épreuves."
-      },
-      {
-        "question": "Quelle est la valeur de l'espérance d'une variable aléatoire suivant la loi B(50, 0,2) ?",
-        "options": [
-          "10",
-          "8",
-          "0,2",
-          "40"
-        ],
-        "correctIndex": 0,
-        "explanation": "Pour une loi binomiale, E(X) = np. Ici E(X) = 50 \\times 0,2 = 10."
-      },
-      {
-        "question": "Parmi les conditions suivantes, laquelle n'est PAS requise pour un schéma de Bernoulli ?",
-        "options": [
-          "Les épreuves sont indépendantes",
-          "Chaque épreuve a exactement deux issues",
-          "La probabilité de succès varie à chaque épreuve",
-          "L'expérience est répétée n fois à l'identique"
+          "$18$",
+          "$23$",
+          "$36$",
+          "$41$"
         ],
         "correctIndex": 2,
-        "explanation": "La probabilité de succès p doit rester strictement constante au cours de toutes les épreuves de Bernoulli."
+        "explanation": "$V(aX + b) = a^2 V(X)$, donc $V(2X + 5) = 4 \\times 9 = 36$."
+      },
+      {
+        "question": "Si $E(X) = 3$, que vaut $E(-4X + 7)$ ?",
+        "options": [
+          "$-12$",
+          "$-5$",
+          "$19$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$E(-4X + 7) = -4(3) + 7 = -12 + 7 = -5$."
+      },
+      {
+        "question": "Pour $X \\sim \\mathcal{B}(n ; p)$, quelle est la formule de $P(X = k)$ ?",
+        "options": [
+          "$p^k (1 - p)^{n-k}$",
+          "$\\binom{n}{k} p^k (1 - p)^{n-k}$",
+          "$\\binom{n}{k} p^{n-k}$",
+          "$n p^k$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a $\\binom{n}{k}$ chemins de probabilité $p^k(1 - p)^{n-k}$ chacun."
+      },
+      {
+        "question": "Si $X \\sim \\mathcal{B}(20 ; 0,3)$, que vaut $E(X)$ ?",
+        "options": [
+          "$6$",
+          "$4,2$",
+          "$14$",
+          "$2,05$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$E(X) = np = 20 \\times 0,3 = 6$."
+      },
+      {
+        "question": "Si $X \\sim \\mathcal{B}(20 ; 0,3)$, que vaut $V(X)$ ?",
+        "options": [
+          "$6$",
+          "$4,2$",
+          "$1,8$",
+          "$14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$V(X) = np(1 - p) = 20 \\times 0,3 \\times 0,7 = 4,2$."
+      },
+      {
+        "question": "Un tirage SANS remise dans une urne de $5$ boules peut-il être modélisé par une loi binomiale ?",
+        "options": [
+          "Oui toujours",
+          "Non, car les tirages ne sont pas indépendants",
+          "Oui si $n = 2$",
+          "Seulement si $p = 0,5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sans remise dans un petit effectif, la probabilité change à chaque tirage : il n’y a pas indépendance."
+      },
+      {
+        "question": "Si $X \\sim \\mathcal{B}(n ; p)$, que vaut $P(X \\ge 1)$ ?",
+        "options": [
+          "$1 - p^n$",
+          "$1 - (1 - p)^n$",
+          "$(1 - p)^n$",
+          "$np$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$."
+      },
+      {
+        "question": "Comment lit-on $P(a < X \\le b)$ à partir de la fonction de répartition $F$ ?",
+        "options": [
+          "$F(a) + F(b)$",
+          "$F(b) - F(a)$",
+          "$F(a) - F(b)$",
+          "$1 - F(b)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(a < X \\le b) = P(X \\le b) - P(X \\le a) = F(b) - F(a)$."
+      },
+      {
+        "question": "Que vaut $E(X^2) - [E(X)]^2$ ?",
+        "options": [
+          "$0$",
+          "$\\sigma(X)$",
+          "$V(X)$",
+          "$E(X)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "C’est la formule de Koenig-Huygens pour la variance $V(X)$."
+      },
+      {
+        "question": "En résolvant $(0,7)^n \\le 0,05$, pourquoi inverse-t-on l’inégalité lorsqu’on divise par $\\ln(0,7)$ ?",
+        "options": [
+          "Parce que $n > 0$",
+          "Parce que $\\ln(0,7) < 0$",
+          "Parce que $0,05 > 0$",
+          "Par convention"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme $0 < 0,7 < 1$, on a $\\ln(0,7) < 0$ : diviser par un nombre négatif inverse le sens de l’inégalité."
       }
     ],
     "fiche_memo": [
-      "Une variable aléatoire discrète associe un nombre réel à chaque issue d'un univers fini.",
-      "La somme des probabilités d'une loi de probabilité est toujours égale à 1.",
-      "Espérance mathématique : E(X) = \\sum x_i P(X = x_i).",
-      "Variance : V(X) = E(X^2) - (E(X))^2.",
-      "Schéma de Bernoulli : répétition de n épreuves identiques et indépendantes à deux issues.",
-      "Loi binomiale B(n, p) : P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}.",
-      "Pour une loi binomiale B(n, p) : E(X) = np et V(X) = np(1-p)."
+      "Loi de $X$ : tableau $(x_i ; p_i)$ avec $\\sum p_i = 1$. Fonction de répartition $F(x) = P(X \\le x)$.",
+      "Espérance : $E(X) = \\sum x_i p_i$ ; $E(aX + b) = aE(X) + b$. Jeu équitable $\\iff E(G) = 0$.",
+      "Variance : $V(X) = \\sum x_i^2 p_i - [E(X)]^2$ ; $V(aX + b) = a^2 V(X)$ ; $\\sigma(X) = \\sqrt{V(X)}$.",
+      "Loi binomiale $X \\sim \\mathcal{B}(n ; p)$ : $n$ répétitions identiques et indépendantes d’une épreuve de Bernoulli.",
+      "$P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$ ; $E(X) = np$ ; $V(X) = np(1 - p)$ ; $\\sigma(X) = \\sqrt{np(1 - p)}$.",
+      "Seuil : $P(X \\ge 1) = 1 - (1 - p)^n$ ; attention à inverser l’inégalité en divisant par $\\ln(1 - p) < 0$."
     ],
     "lexique": [
       {
-        "terme": "Variable aléatoire",
-        "definition": "Application d'un univers ensembliste vers l'ensemble des nombres réels."
+        "terme": "Variable aléatoire discrète",
+        "definition": "Application $X : \\Omega \\to \\mathbb{R}$ prenant un nombre fini de valeurs $x_1, \\dots, x_n$."
       },
       {
-        "terme": "Loi de probabilité",
-        "definition": "Ensemble des probabilités associées à chaque valeur prise par une variable aléatoire."
+        "terme": "Fonction de répartition $F$",
+        "definition": "Fonction croissante en escalier définie par $F(x) = P(X \\le x)$."
       },
       {
-        "terme": "Espérance mathématique",
-        "definition": "Valeur moyenne théorique attendue d'une variable aléatoire sur un grand nombre d'expériences."
-      },
-      {
-        "terme": "Variance",
-        "definition": "Mesure de la dispersion des valeurs d'une variable aléatoire autour de son espérance."
+        "terme": "Espérance mathématique $E(X)$",
+        "definition": "Moyenne pondérée des valeurs de $X$ par leurs probabilités : $E(X) = \\sum x_i p_i$."
       },
       {
         "terme": "Épreuve de Bernoulli",
-        "definition": "Expérience aléatoire ne comportant que deux issues : le succès et l'échec."
+        "definition": "Expérience aléatoire à exactement deux issues : succès ($p$) et échec ($1 - p$)."
       },
       {
-        "terme": "Loi binomiale",
-        "definition": "Loi de probabilité du nombre de succès lors de la répétition d'épreuves de Bernoulli indépendantes."
+        "terme": "Schéma de Bernoulli",
+        "definition": "Répétition de $n$ épreuves de Bernoulli identiques et indépendantes."
       },
       {
-        "terme": "Coefficient binomial",
-        "definition": "Nombre de combinaisons de k éléments parmi n, noté \\binom{n}{k}."
+        "terme": "Loi binomiale $\\mathcal{B}(n ; p)$",
+        "definition": "Loi du nombre de succès dans un schéma de Bernoulli de paramètres $n$ et $p$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Koenig-Huygens",
+        "front": "Quelle est la formule rapide de la variance $V(X)$ ?",
+        "back": "$V(X) = E(X^2) - [E(X)]^2 = \\sum x_i^2 p_i - [E(X)]^2$."
+      },
+      {
+        "tag": "Transformation",
+        "front": "Que valent $E(aX + b)$ et $V(aX + b)$ ?",
+        "back": "$E(aX + b) = aE(X) + b$ et $V(aX + b) = a^2 V(X)$."
+      },
+      {
+        "tag": "Justification BAC",
+        "front": "Quels sont les deux mots-clés obligatoires pour justifier une loi binomiale ?",
+        "back": "Répétition de $n$ épreuves de Bernoulli IDENTIQUES et INDÉPENDANTES."
+      },
+      {
+        "tag": "Paramètres",
+        "front": "Que valent $E(X)$ et $V(X)$ pour $X \\sim \\mathcal{B}(n ; p)$ ?",
+        "back": "$E(X) = np$ et $V(X) = np(1 - p)$."
+      },
+      {
+        "tag": "Au moins un",
+        "front": "Comment calculer $P(X \\ge 1)$ pour $X \\sim \\mathcal{B}(n ; p)$ ?",
+        "back": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$."
+      },
+      {
+        "tag": "Jeu équitable",
+        "front": "Quand dit-on qu’un jeu est équitable ?",
+        "back": "Lorsque l’espérance du gain algébrique (gain reçu $-$ mise) est nulle : $E(G) = 0$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des variables aléatoires discrètes, de leurs paramètres caractéristiques (espérance, variance, écart-type) et de la loi binomiale applicable aux schémas de Bernoulli."
+    }
   },
   {
     "id": "tle-maths-12-complexes-algebrique",
     "niveau": "terminale",
-    "serie": "S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 12,
     "titre_chapitre": "Nombres complexes (1) : forme algébrique et géométrie",
+    "resume_court": "Ensemble $\\mathbb{C}$ ($i^2 = -1$), forme algébrique $z = a + ib$, opérations et quotient, conjugué $\\bar{z}$, module $|z|$, affixes de points et vecteurs, lieux géométriques (cercle, médiatrice), équations du second degré dans $\\mathbb{C}$ et racines carrées complexes.",
     "duree_heures": 10,
     "objectifs_pedagogiques": [
-      "Effectuer les opérations algébriques dans $\\mathbb{C}$ ($i^2 = -1$) et mettre un quotient sous forme $a + ib$.",
-      "Utiliser le conjugué $\\bar{z}$ et le module $|z| = \\sqrt{a^2 + b^2}$ pour calculer distances et tester réel/imaginaire pur.",
-      "Résoudre dans $\\mathbb{C}$ toute équation $az^2 + bz + c = 0$ à coefficients réels (même $\\Delta < 0$)."
+      "Maîtriser les calculs sous forme algébrique $z = a + ib$ (addition, multiplication, quotient par multiplication par le conjugué, puissances de $i$).",
+      "Utiliser les propriétés du conjugué $\\bar{z}$ et du module $|z| = \\sqrt{a^2 + b^2}$ pour résoudre des équations et caractériser un réel ou un imaginaire pur.",
+      "Traduire des configurations géométriques en nombres complexes (affixes, distances $AB = |z_B - z_A|$, milieux, cercles, médiatrices).",
+      "Résoudre dans $\\mathbb{C}$ toute équation du second degré $az^2 + bz + c = 0$ (coefficients réels ou complexes via racines carrées algébriques)."
     ],
     "prerequis": [
-      "Calcul vectoriel et géométrie analytique plane.",
-      "Trinôme du second degré à coefficients réels.",
-      "Notions de base sur les ensembles de nombres."
+      "Calcul algébrique et identités remarquables dans $\\mathbb{R}$.",
+      "Résolution d’une équation du second degré dans $\\mathbb{R}$ (forme canonique, discriminant $\\Delta$).",
+      "Repérage dans le plan orthonormé : coordonnées, vecteurs, distance entre deux points."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $i^2 = -1$, que vaut $i^3$ ?",
+        "options": [
+          "$1$",
+          "$-1$",
+          "$i$",
+          "$-i$"
+        ],
+        "correctIndex": 3,
+        "explanation": "$i^3 = i^2 \\times i = (-1) \\times i = -i$."
+      },
+      {
+        "question": "Que vaut le produit $(a + ib)(a - ib)$ pour $a, b \\in \\mathbb{R}$ ?",
+        "options": [
+          "$a^2 - b^2$",
+          "$a^2 + b^2$",
+          "$a^2 + 2iab - b^2$",
+          "$2a$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(a + ib)(a - ib) = a^2 - (ib)^2 = a^2 - i^2 b^2 = a^2 + b^2$."
+      },
+      {
+        "question": "Dans un repère orthonormé, quelle est la distance entre $A(1 ; 2)$ et $B(4 ; 6)$ ?",
+        "options": [
+          "$5$",
+          "$7$",
+          "$\\sqrt{7}$",
+          "$25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$AB = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Construction et forme algébrique des nombres complexes",
-        "explication_complete": [
-          "L'ensemble des nombres réels $\\mathbb{R}$ trouve ses limites lorsque l'on cherche à résoudre des équations polynomiales simples telles que $x^2 + 1 = 0$. Pour combler cette lacune algébrique, les mathématiciens ont imaginé un ensemble plus vaste, noté $\\mathbb{C}$, appelé ensemble des nombres complexes. Cet ensemble est muni d'une addition et d'une multiplication qui prolongent celles de $\\mathbb{R}$, et contient un élément remarquable noté $i$, appelé unité imaginaire, dont la propriété fondamentale est de vérifier l'égalité $i^2 = -1$.",
-          "Tout nombre complexe $z$ s'écrit de manière unique sous la forme $z = a + ib$, où $a$ et $b$ sont des nombres réels. Cette écriture est appelée la forme algébrique du nombre complexe $z$. Le réel $a$ est la partie réelle de $z$, notée $\\text{Re}(z)$, et le réel $b$ est la partie imaginaire de $z$, notée $\\text{Im}(z)$. Il est primordial de souligner que la partie imaginaire d'un nombre complexe est un nombre réel, c'est le coefficient de $i$.",
-          "Deux nombres complexes sont égaux si et seulement si ils ont la même partie réelle et la même partie imaginaire. Ainsi, $a + ib = a' + ib'$ équivaut au système $a = a'$ et $b = b'$. En particulier, un nombre complexe est nul si et seulement si sa partie réelle et sa partie imaginaire sont toutes deux nulles."
+        "titre": "1. Ensemble $\\mathbb{C}$ et forme algébrique $z = a + ib$",
+        "introduction": [
+          "Dans $\\mathbb{R}$, le carré d’un réel est toujours positif : l’équation $x^2 + 1 = 0$ n’a aucune solution réelle. Pour lever cet obstacle, on construit un ensemble plus grand $\\mathbb{C}$ contenant $\\mathbb{R}$ et un nombre $i$ tel que $i^2 = -1$.",
+          "Non seulement toute équation polynomiale y admet des solutions, mais les nombres complexes offrent un outil redoutable pour résoudre des problèmes de géométrie plane."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de l'unité imaginaire et forme algébrique",
-            "contenu": "L'ensemble $\\mathbb{C}$ des nombres complexes contient un élément $i$ tel que $i^2 = -1$. Tout élément $z$ de $\\mathbb{C}$ s'écrit de manière unique sous la forme $z = a + ib$ ($a \\in \\mathbb{R}, b \\in \\mathbb{R}$). On a $\\text{Re}(z) = a$ et $\\text{Im}(z) = b$."
+            "numero": "1.1",
+            "titre": "Définition, unicité et puissances de $i$",
+            "contenu": [
+              "Tout nombre complexe $z \\in \\mathbb{C}$ s’écrit de manière UNIQUE sous la forme algébrique $z = a + ib$, où $a$ et $b$ sont deux nombres RÉELS : $a = \\operatorname{Re}(z)$ est la partie réelle et $b = \\operatorname{Im}(z)$ est la partie imaginaire (attention : $\\operatorname{Im}(z)$ est un réel, SANS le $i$ !).",
+              "Conséquences de l’unicité : $a + ib = a' + ib' \\iff (a = a' \\text{ et } b = b')$ ; $z = 0 \\iff (a = 0 \\text{ et } b = 0)$ ; $z \\in \\mathbb{R} \\iff \\operatorname{Im}(z) = 0$ ; $z \\in i\\mathbb{R}$ (imaginaire pur) $\\iff \\operatorname{Re}(z) = 0$.",
+              "Les puissances de $i$ sont périodiques de période $4$ : $i^0 = 1$, $i^1 = i$, $i^2 = -1$, $i^3 = -i$, et plus généralement $i^{4k + r} = i^r$."
+            ],
+            "formules": [
+              "z = a + ib \\; (a, b \\in \\mathbb{R}), \\qquad i^2 = -1",
+              "z \\in \\mathbb{R} \\iff \\operatorname{Im}(z) = 0, \\qquad z \\in i\\mathbb{R} \\iff \\operatorname{Re}(z) = 0"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Identification de parties réelle et imaginaire",
-            "contenu": "Soit $z = 3 - 5i$. Sa partie réelle est $\\text{Re}(z) = 3$ et sa partie imaginaire est $\\text{Im}(z) = -5$. Pour le nombre $z' = 7i$, on a $\\text{Re}(z') = 0$ et $\\text{Im}(z') = 7$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Piège classique sur la partie imaginaire",
-            "contenu": "La partie imaginaire de $z = 3 - 5i$ est $-5$ et non $-5i$. Le facteur $i$ ne fait pas partie de la partie imaginaire."
+            "numero": "1.2",
+            "titre": "Opérations et mise sous forme algébrique d’un quotient",
+            "contenu": [
+              "Les règles d’addition et de multiplication dans $\\mathbb{C}$ prolongent celles de $\\mathbb{R}$ en remplaçant systématiquement $i^2$ par $-1$ : $(a + ib)(a' + ib') = (aa' - bb') + i(ab' + a'b)$.",
+              "Pour mettre un quotient $\\frac{z}{z'}$ ($z' = c + id \\neq 0$) sous forme algébrique, on multiplie le numérateur et le dénominateur par le conjugué $c - id$ afin de rendre le dénominateur réel égal à $c^2 + d^2$."
+            ],
+            "formules": [
+              "\\frac{1}{c + id} = \\frac{c - id}{c^2 + d^2} = \\frac{c}{c^2 + d^2} - i\\frac{d}{c^2 + d^2}"
+            ],
+            "exemple_resolu": {
+              "titre": "Mise sous forme algébrique d’un quotient et calcul de $i^{2025}$",
+              "enonce": "1) Mettre $Z = \\frac{3 + 2i}{1 - i}$ sous forme algébrique.\n2) Calculer $i^{2025}$.",
+              "etapes": [
+                "1) On multiplie haut et bas par le conjugué $1 + i$ : $Z = \\frac{(3 + 2i)(1 + i)}{(1 - i)(1 + i)} = \\frac{3 + 3i + 2i + 2i^2}{1^2 + 1^2} = \\frac{1 + 5i}{2} = \\frac{1}{2} + \\frac{5}{2}i$.",
+                "2) Division euclidienne de $2025$ par $4$ : $2025 = 4 \\times 506 + 1$, donc $i^{2025} = (i^4)^{506} \\cdot i^1 = 1 \\cdot i = i$."
+              ],
+              "verification": "$(1 - i)\\left(\\frac{1}{2} + \\frac{5}{2}i\\right) = \\frac{1}{2} + \\frac{5}{2}i - \\frac{1}{2}i + \\frac{5}{2} = 3 + 2i$."
+            }
           }
-        ],
-        "formules": [
-          "z = a + ib",
-          "i^2 = -1",
-          "a + ib = a' + ib' \\iff (a = a' \\text{ et } b = b')"
         ]
       },
       {
-        "titre": "2. Opérations algébriques dans $\\mathbb{C}$",
-        "explication_complete": [
-          "Les opérations d'addition, de soustraction et de multiplication dans $\\mathbb{C}$ s'effectuent en utilisant les règles usuelles du calcul algébrique sur les expressions littérales, tout en remplaçant systématiquement $i^2$ par $-1$ dès qu'il apparaît. Soit $z = a + ib$ et $z' = a' + ib'$ deux nombres complexes. Leur somme est définie par $z + z' = (a + a') + i(b + b')$.",
-          "Le produit de deux nombres complexes se développe comme le produit de deux binômes : $zz' = (a + ib)(a' + ib') = aa' + iab' + ia'b + i^2bb'$. En tenant compte de $i^2 = -1$, on obtient la forme algébrique du produit : $zz' = (aa' - bb') + i(ab' + a'b)$.",
-          "La division dans $\\mathbb{C}$ repose sur l'utilisation du conjugué. Le conjugué d'un nombre complexe $z = a + ib$ est le nombre complexe noté $\\bar{z}$ défini par $\\bar{z} = a - ib$. Le produit d'un nombre complexe par son conjugué donne un nombre réel positif : $z\\bar{z} = (a + ib)(a - ib) = a^2 - (ib)^2 = a^2 - i^2b^2 = a^2 + b^2$. Pour diviser $z$ par $z'$ (avec $z' \\neq 0$), on multiplie le numérateur et le dénominateur par le conjugué du dénominateur $\\bar{z}'$, ce qui permet de se ramener à un dénominateur réel."
+        "titre": "2. Conjugué $\\bar{z}$ et module $|z|$",
+        "introduction": [
+          "Le conjugué et le module sont deux outils algébriques essentiels qui simplifient énormément les calculs et font le pont direct avec la géométrie."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Mise sous forme algébrique d'un quotient",
-            "contenu": "Pour écrire le quotient $\\frac{z}{z'}$ sous la forme $a + ib$, on multiplie le numérateur et le dénominateur par le conjugué du dénominateur $\\bar{z}'$ : $\\frac{z}{z'} = \\frac{z\\bar{z}'}{z'\\bar{z}'}$. Le dénominateur devient ainsi un nombre réel strictement positif."
+            "numero": "2.1",
+            "titre": "Propriétés du conjugué $\\bar{z}$",
+            "contenu": [
+              "Le conjugué de $z = a + ib$ est $\\bar{z} = a - ib$. Géométriquement, le point d’affixe $\\bar{z}$ est le symétrique du point d’affixe $z$ par rapport à l’axe réel $(Ox)$.",
+              "Le conjugué est compatible avec TOUTES les opérations algébriques : somme, produit, quotient et puissances. De plus, $z + \\bar{z} = 2\\operatorname{Re}(z)$ et $z - \\bar{z} = 2i\\operatorname{Im}(z)$."
+            ],
+            "formules": [
+              "\\overline{z + z'} = \\bar{z} + \\bar{z}', \\qquad \\overline{z z'} = \\bar{z}\\,\\bar{z}', \\qquad \\overline{\\left(\\frac{z}{z'}\\right)} = \\frac{\\bar{z}}{\\bar{z}'}, \\qquad \\overline{z^n} = (\\bar{z})^n",
+              "z \\in \\mathbb{R} \\iff \\bar{z} = z, \\qquad z \\in i\\mathbb{R} \\iff \\bar{z} = -z"
+            ]
           },
           {
-            "type": "REGLE",
-            "titre": "Propriétés du conjugué",
-            "contenu": "Pour tous nombres complexes $z$ et $z'$ : $\\overline{z + z'} = \\bar{z} + \\bar{z}'$, $\\overline{zz'} = \\bar{z} \\times \\bar{z}'$, $\\overline{\\left(\\frac{z}{z'}\\right)} = \\frac{\\bar{z}}{\\bar{z}'}$ (si $z' \\neq 0$), et $\\overline{\\bar{z}} = z$. De plus, $z$ est réel si et seulement si $z = \\bar{z}$, et $z$ est imaginaire pur si et seulement si $z = -\\bar{z}$ (avec $z \\neq 0$)."
+            "numero": "2.2",
+            "titre": "Module $|z|$ et propriétés fondamentales",
+            "contenu": [
+              "Le module de $z = a + ib$ est le nombre réel positif $|z| = \\sqrt{a^2 + b^2} = \\sqrt{z\\bar{z}}$. Si $z$ est réel, le module coïncide avec la valeur absolue.",
+              "Le module est multiplicatif ($|zz'| = |z||z'|$), mais ATTENTION : il n’est PAS additif ! On a seulement l’inégalité triangulaire $|z + z'| \\le |z| + |z'|$."
+            ],
+            "formules": [
+              "|z|^2 = z\\bar{z} = a^2 + b^2, \\qquad |z z'| = |z|\\,|z'|, \\qquad \\left|\\frac{z}{z'}\\right| = \\frac{|z|}{|z'|}, \\qquad |z^n| = |z|^n",
+              "|z + z'| \\le |z| + |z'| \\quad (\\text{inégalité triangulaire})"
+            ],
+            "demonstration": {
+              "titre": "Démonstration de la multiplicativité du module $|z z'| = |z|\\,|z'|$",
+              "etapes": [
+                "Calculons le carré du module de $z z'$ : $|z z'|^2 = (z z')\\overline{(z z')}$.",
+                "Par propriété du conjugué d’un produit : $\\overline{z z'} = \\bar{z}\\,\\bar{z}'$, donc $|z z'|^2 = z z' \\bar{z} \\bar{z}' = (z\\bar{z})(z'\\bar{z}') = |z|^2 |z'|^2 = (|z|\\,|z'|)^2$.",
+                "Comme $|z z'| \\ge 0$ et $|z|\\,|z'| \\ge 0$, deux réels positifs de même carré sont égaux."
+              ],
+              "conclusion": "Pour tous $z, z' \\in \\mathbb{C}$, $|z z'| = |z|\\,|z'|$."
+            },
+            "attention": "Ne jamais écrire $|a + ib| = \\sqrt{a^2 + (ib)^2} = \\sqrt{a^2 - b^2}$ ! Le module est toujours $\\sqrt{a^2 + b^2}$ (avec un signe $+$ et SANS $i$)."
           }
-        ],
-        "formules": [
-          "z + z' = (a + a') + i(b + b')",
-          "zz' = (aa' - bb') + i(ab' + a'b)",
-          "\\bar{z} = a - ib",
-          "z\\bar{z} = a^2 + b^2",
-          "\\frac{1}{a + ib} = \\frac{a - ib}{a^2 + b^2}"
         ]
       },
       {
-        "titre": "3. Module d'un nombre complexe et interprétation géométrique",
-        "explication_complete": [
-          "Dans le plan muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, à tout nombre complexe $z = a + ib$ on peut associer de manière unique un point $M(a, b)$, appelé image de $z$, ou un vecteur $\\vec{OM}$ de coordonnées $(a, b)$, appelé vecteur image de $z$. Réciproquement, à tout point $M$ de coordonnées $(a, b)$ correspond un unique nombre complexe $z = a + ib$, appelé affix de $M$.",
-          "Le module d'un nombre complexe $z = a + ib$, noté $|z|$, est le nombre réel positif défini par $|z| = \\sqrt{z\\bar{z}} = \\sqrt{a^2 + b^2}$. Géométriquement, si $M$ est le point d'affixe $z$, alors le module $|z|$ représente la distance $OM$ entre l'origine du repère et le point $M$. Plus généralement, si $A$ et $B$ sont deux points d'affixes respectives $z_A$ et $z_B$, la distance $AB$ est égale à $|z_B - z_A|$.",
-          "Le module possède des propriétés fondamentales analogues à celles de la valeur absolue dans $\\R$ : $|zz'| = |z||z'|$, $|z^n| = |z|^n$ pour tout entier naturel $n$, et l'inégalité triangulaire $|z + z'| \\leq |z| + |z'|$."
+        "titre": "3. Interprétation géométrique dans le plan complexe",
+        "introduction": [
+          "Muni d’un repère orthonormé direct $(O ; \\vec{u}, \\vec{v})$, le plan est appelé plan complexe. Chaque point $M(a ; b)$ correspond de manière bijective au nombre complexe $z_M = a + ib$, appelé son affixe."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Module et distance",
-            "contenu": "Soit $z = a + ib$ un nombre complexe. Le module de $z$ est $|z| = \\sqrt{a^2 + b^2}$. Si $A(z_A)$ and $B(z_B)$, alors $AB = |z_B - z_A|$."
+            "numero": "3.1",
+            "titre": "Affixes de vecteurs, distances, milieu et barycentre",
+            "contenu": [
+              "L’affixe du vecteur $\\overrightarrow{AB}$ est $z_{\\overrightarrow{AB}} = z_B - z_A$. La distance entre $A$ et $B$ est $AB = |z_B - z_A|$.",
+              "L’affixe du milieu $I$ de $[AB]$ est $z_I = \\frac{z_A + z_B}{2}$. Plus généralement, l’affixe du barycentre $G$ de $\\{(A, \\alpha), (B, \\beta)\\}$ ($\\alpha + \\beta \\neq 0$) est $z_G = \\frac{\\alpha z_A + \\beta z_B}{\\alpha + \\beta}$."
+            ],
+            "formules": [
+              "z_{\\overrightarrow{AB}} = z_B - z_A, \\qquad AB = |z_B - z_A|, \\qquad z_I = \\frac{z_A + z_B}{2}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul d'une distance dans le plan complexe",
-            "contenu": "Soit $A$ d'affixe $z_A = 1 + 2i$ et $B$ d'affixe $z_B = 4 + 6i$. Calculons la distance $AB$. On a $z_B - z_A = (4 + 6i) - (1 + 2i) = 3 + 4i$. Donc $AB = |3 + 4i| = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+            "numero": "3.2",
+            "titre": "Lieux géométriques classiques dans $\\mathbb{C}$",
+            "contenu": [
+              "Au Baccalauréat, on demande très fréquemment de déterminer l’ensemble des points $M(z)$ vérifiant une relation sur $|z|$ ou sur la partie réelle/imaginaire d’un quotient. Le tableau ci-dessous résume les 4 lieux incontournables :"
+            ],
+            "tableau": {
+              "headers": [
+                "Relation complexe sur $z$ (avec $A(z_A), B(z_B)$)",
+                "Interprétation géométrique",
+                "Ensemble des points $M(z)$"
+              ],
+              "rows": [
+                [
+                  "$|z - z_A| = R$ ($R > 0$)",
+                  "$AM = R$",
+                  "Cercle de centre $A$ et de rayon $R$"
+                ],
+                [
+                  "$|z - z_A| = |z - z_B|$ ($A \\neq B$)",
+                  "$AM = BM$",
+                  "Médiatrice du segment $[AB]$"
+                ],
+                [
+                  "$\\frac{z - z_A}{z - z_B} \\in \\mathbb{R}$ ($z \\neq z_B$)",
+                  "$\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ colinéaires",
+                  "Droite $(AB)$ privée de $B$"
+                ],
+                [
+                  "$\\frac{z - z_A}{z - z_B} \\in i\\mathbb{R}$ ($z \\neq z_B$)",
+                  "$\\overrightarrow{BM} \\perp \\overrightarrow{AM}$",
+                  "Cercle de diamètre $[AB]$ privé de $B$"
+                ]
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Déterminer un lieu géométrique par méthode géométrique",
+              "enonce": "Déterminer l’ensemble $(E)$ des points $M(z)$ tels que $|z - 2 + i| = |z + 3i|$.",
+              "etapes": [
+                "On réécrit chaque membre sous la forme $|z - z_0|$ : $|z - (2 - i)| = |z - (-3i)|$.",
+                "On introduit les points $A(2 - i)$ et $B(-3i)$.",
+                "L’équation devient $AM = BM$."
+              ],
+              "verification": "$(E)$ est donc la médiatrice du segment $[AB]$ (on peut aussi retrouver son équation cartésienne $x - y - 2 = 0$ en posant $z = x + iy$)."
+            }
           }
-        ],
-        "formules": [
-          "|z| = \\sqrt{a^2 + b^2}",
-          "|zz'| = |z||z'|",
-          "\\left|\\frac{z}{z'}\\right| = \\frac{|z|}{|z'|} \\quad (z' \\neq 0)",
-          "AB = |z_B - z_A|"
         ]
       },
       {
-        "titre": "4. Équations du second degré dans $\\mathbb{C}$ à coefficients réels",
-        "explication_complete": [
-          "Considérons l'équation polynomiale du second degré à coefficients réels : $az^2 + bz + c = 0$, où $a, b, c$ sont des nombres réels avec $a \\neq 0$. Le discriminant de cette équation est le nombre réel $\\Delta = b^2 - 4ac$.",
-          "Si $\\Delta \\geq 0$, l'équation admet dans $\\mathbb{C}$ (qui contient $\\mathbb{R}$) deux solutions réelles distinctes (si $\\Delta > 0$) ou une solution réelle double (si $\\Delta = 0$) données par les formules usuelles $z_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $z_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$.",
-          "Si $\\Delta < 0$, le discriminant est strictement négatif. Dans le corps des nombres réels, cette équation n'admettait aucune solution. Dans $\\mathbb{C}$, on peut écrire $\\Delta = i^2(-\\Delta) = (i\\sqrt{-\\Delta})^2$. L'équation admet alors deux solutions complexes conjuguées distinctes : $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+        "titre": "4. Équations du second degré dans $\\mathbb{C}$ et racines carrées complexes",
+        "introduction": [
+          "Dans $\\mathbb{C}$, toute équation du second degré admet des solutions, même lorsque le discriminant est strictement négatif ou complexe !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Résolution de $az^2 + bz + c = 0$ avec $\\Delta < 0$",
-            "contenu": "1. Calculer le discriminant $\\Delta = b^2 - 4ac$.\n2. Si $\\Delta < 0$, poser $\\delta = i\\sqrt{-\\Delta}$. Les solutions sont alors $z_1 = \\frac{-b - \\delta}{2a}$ et $z_2 = \\frac{-b + \\delta}{2a}$."
+            "numero": "4.1",
+            "titre": "Équation $az^2 + bz + c = 0$ à coefficients réels ($a \\neq 0$)",
+            "contenu": [
+              "Soit $\\Delta = b^2 - 4ac$. Si $\\Delta > 0$, il y a deux racines réelles distinctes ; si $\\Delta = 0$, une racine réelle double $z_0 = -\\frac{b}{2a}$.",
+              "Si $\\Delta < 0$, on écrit $\\Delta = (i\\sqrt{-\\Delta})^2$ : l’équation admet deux racines complexes CONJUGUÉES : $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\overline{z_1} = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+            ],
+            "formules": [
+              "\\Delta < 0 \\implies z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a} \\quad \\text{et} \\quad z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a} = \\overline{z_1}"
+            ],
+            "demonstration": {
+              "titre": "Démonstration par la forme canonique dans le cas $\\Delta < 0$",
+              "etapes": [
+                "$az^2 + bz + c = a\\left[\\left(z + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a^2}\\right]$.",
+                "Comme $\\Delta < 0$, $-\\Delta > 0$, donc $\\frac{\\Delta}{4a^2} = \\left(\\frac{i\\sqrt{-\\Delta}}{2a}\\right)^2$.",
+                "On factorise par $A^2 - B^2 = (A - B)(A + B)$ : $a\\left(z + \\frac{b - i\\sqrt{-\\Delta}}{2a}\\right)\\left(z + \\frac{b + i\\sqrt{-\\Delta}}{2a}\\right) = 0$."
+              ],
+              "conclusion": "Les deux solutions sont exactement $z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$."
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Résolution de $z^2 - 2z + 5 = 0$",
-            "contenu": "On calcule $\\Delta = (-2)^2 - 4(1)(5) = 4 - 20 = -16$. Puisque $\\Delta < 0$, les solutions dans $\\mathbb{C}$ sont complexes conjuguées. On a $\\sqrt{-\\Delta} = \\sqrt{16} = 4$, donc $\\delta = 4i$. Les solutions sont $z_1 = \\frac{2 - 4i}{2} = 1 - 2i$ et $z_2 = \\frac{2 + 4i}{2} = 1 + 2i$. L'ensemble des solutions est $S = \\{1 - 2i, 1 + 2i\\}$."
+            "numero": "4.2",
+            "titre": "Racines carrées d’un complexe $Z = A + iB$ et équations à coefficients complexes",
+            "contenu": [
+              "Si les coefficients $a, b, c$ sont complexes, le discriminant $\\Delta = b^2 - 4ac$ peut être un nombre complexe non réel $A + iB$. On cherche alors une racine carrée $\\delta = x + iy$ telle que $\\delta^2 = A + iB$ en résolvant le système en $(x, y) \\in \\mathbb{R}^2$ :",
+              "1) $x^2 - y^2 = A$ (parties réelles) ; 2) $x^2 + y^2 = \\sqrt{A^2 + B^2} = |Z|$ (modules) ; 3) $2xy = B$ (signe du produit $xy$)."
+            ],
+            "formules": [
+              "(x + iy)^2 = A + iB \\iff \\begin{cases} x^2 - y^2 = A \\\\ x^2 + y^2 = \\sqrt{A^2 + B^2} \\\\ 2xy = B \\end{cases}"
+            ],
+            "exemple_resolu": {
+              "titre": "Racines carrées de $3 + 4i$ puis résolution d’une équation dans $\\mathbb{C}$",
+              "enonce": "1) Déterminer les racines carrées de $Z = 3 + 4i$.\n2) En déduire les solutions dans $\\mathbb{C}$ de l’équation $z^2 - iz - (1 + i) = 0$.",
+              "etapes": [
+                "1) On pose $\\delta = x + iy$ ($x, y \\in \\mathbb{R}$). On calcule $|Z| = \\sqrt{3^2 + 4^2} = 5$. Le système devient : $x^2 - y^2 = 3$, $x^2 + y^2 = 5$ et $2xy = 4 > 0$.",
+                "Par addition : $2x^2 = 8 \\implies x = \\pm 2$. Par soustraction : $2y^2 = 2 \\implies y = \\pm 1$. Comme $xy > 0$, $x$ et $y$ sont de même signe : $\\delta = 2 + i$ ou $\\delta = -2 - i$.",
+                "2) Pour $z^2 - iz - (1 + i) = 0$ : $\\Delta = (-i)^2 - 4(1)(-1 - i) = -1 + 4 + 4i = 3 + 4i = (2 + i)^2$.",
+                "Les deux solutions sont donc $z_1 = \\frac{i + (2 + i)}{2} = 1 + i$ et $z_2 = \\frac{i - (2 + i)}{2} = -1$."
+              ],
+              "verification": "$(1 + i)^2 - i(1 + i) - 1 - i = 2i - i + 1 - 1 - i = 0$ et $(-1)^2 - i(-1) - 1 - i = 1 + i - 1 - i = 0$."
+            }
           }
-        ],
-        "formules": [
-          "\\Delta = b^2 - 4ac",
-          "z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}, \\quad z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a} \\quad (\\Delta < 0)"
         ]
       }
     ],
@@ -51687,260 +54658,529 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calculs algébriques basiques à Dakar",
-        "enonce": "À Dakar, un technicien en télécommunications étudie deux signaux électriques représentés par les nombres complexes $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$. Déterminer la forme algébrique de $z_1 + z_2$, $z_1 \\times z_2$ et du quotient $\\frac{z_1}{z_2}$.",
+        "titre": "Forme algébrique, conjugué et module",
+        "enonce": "Mettre sous forme algébrique puis calculer le module de :\n1) $z_1 = (2 - 3i)(1 + 4i)$\n2) $z_2 = \\frac{5 + i}{2 - 3i}$\n3) $z_3 = \\frac{(1 + i)^4}{(1 - i)^2}$",
         "corrige_etapes": [
-          "1. Calcul de la somme : $z_1 + z_2 = (3 + 4i) + (1 - 2i) = (3 + 1) + i(4 - 2) = 4 + 2i$.",
-          "2. Calcul du produit : $z_1 \\times z_2 = (3 + 4i)(1 - 2i) = 3(1) + 3(-2i) + 4i(1) + 4i(-2i) = 3 - 6i + 4i - 8i^2$. Comme $i^2 = -1$, on obtient $3 - 2i + 8 = 11 - 2i$.",
-          "3. Calcul du quotient : $\\frac{z_1}{z_2} = \\frac{3 + 4i}{1 - 2i}$. On multiplie par le conjugué du dénominateur $\\bar{z}_2 = 1 + 2i$. Le dénominateur vaut $1^2 + (-2)^2 = 1 + 4 = 5$. Le numérateur vaut $(3 + 4i)(1 + 2i) = 3 + 6i + 4i + 8i^2 = 3 + 10i - 8 = -5 + 10i$. Ainsi, $\\frac{z_1}{z_2} = \\frac{-5 + 10i}{5} = -1 + 2i$."
+          "1) $z_1 = 2 + 8i - 3i + 12 = 14 + 5i$. $|z_1| = \\sqrt{14^2 + 5^2} = \\sqrt{221}$ (ou $\\sqrt{13}\\sqrt{17} = \\sqrt{221}$).",
+          "2) $z_2 = \\frac{(5 + i)(2 + 3i)}{4 + 9} = \\frac{7 + 17i}{13} = \\frac{7}{13} + \\frac{17}{13}i$. $|z_2| = \\frac{\\sqrt{26}}{\\sqrt{13}} = \\sqrt{2}$.",
+          "3) $(1 + i)^2 = 2i \\implies (1 + i)^4 = -4$, et $(1 - i)^2 = -2i$. Donc $z_3 = \\frac{-4}{-2i} = \\frac{2}{i} = -2i$, $|z_3| = 2$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Module et ensemble de points à Thiès",
-        "enonce": "Dans le plan complexe muni d'un repère orthonormé, on considère les points $A$ et $B$ d'affixes respectives $z_A = -2 + i$ et $z_B = 3 - 3i$. Calculer la distance $AB$ et déterminer l'ensemble des points $M$ d'affixe $z$ tels que $|z + 2 - i| = 3$.",
+        "titre": "Équations du premier degré en $z$ et $\\bar{z}$",
+        "enonce": "Résoudre dans $\\mathbb{C}$ :\n1) $(2 + i)z + 3 - i = 5 + 2i$\n2) $2z + 3\\bar{z} = 10 - i$",
         "corrige_etapes": [
-          "1. Calcul de la distance $AB$ : $AB = |z_B - z_A| = |(3 - 3i) - (-2 + i)| = |3 - 3i + 2 - i| = |5 - 4i| = \\sqrt{5^2 + (-4)^2} = \\sqrt{25 + 16} = \\sqrt{41}$.",
-          "2. Réécriture de l'équation : $|z + 2 - i| = |z - (-2 + i)| = |z - z_A| = 3$.",
-          "3. Interprétation géométrique : Si $M$ est le point d'affixe $z$, alors l'égalité $|z - z_A| = 3$ se traduit par $AM = 3$. L'ensemble des points $M$ est donc le cercle de centre $A(-2 + i)$ et de rayon $R = 3$."
+          "1) $(2 + i)z = 2 + 3i \\implies z = \\frac{(2 + 3i)(2 - i)}{5} = \\frac{7 + 4i}{5} = \\frac{7}{5} + \\frac{4}{5}i$.",
+          "2) Posons $z = x + iy$ ($x, y \\in \\mathbb{R}$) : $2(x + iy) + 3(x - iy) = 5x - iy = 10 - i$. Par unicité : $5x = 10 \\implies x = 2$ et $-y = -1 \\implies y = 1$, donc $z = 2 + i$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Un repère orthonormé représentant le point A(-2 + i) et un cercle de centre A et de rayon 3."
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Recherche d'un nombre complexe particulier",
-        "enonce": "Déterminer tous les nombres complexes $z$ tels que $z + 2|z| - i = 0$.",
+        "type": "Application",
+        "titre": "Équations du second degré à coefficients réels",
+        "enonce": "Résoudre dans $\\mathbb{C}$ :\n1) $z^2 - 4z + 13 = 0$\n2) $2z^2 + 2z + 5 = 0$",
         "corrige_etapes": [
-          "1. On pose $z = x + iy$ avec $x$ et $y$ réels. On a $|z| = \\sqrt{x^2 + y^2}$.",
-          "2. L'équation devient $(x + iy) + 2\\sqrt{x^2 + y^2} - i = 0$, soit $(x + 2\\sqrt{x^2 + y^2}) + i(y - 1) = 0$.",
-          "3. Par identification avec un nombre complexe nul, on obtient le système : $\\begin{cases} x + 2\\sqrt{x^2 + y^2} = 0 \\\\ y - 1 = 0 \\end{cases}$.",
-          "4. La seconde équation donne $y = 1$. En reportant dans la première : $x + 2\\sqrt{x^2 + 1^2} = 0 \\iff x = -2\\sqrt{x^2 + 1}$.",
-          "5. Cette condition implique que $x \\leq 0$. En élevant au carré : $x^2 = 4(x^2 + 1) \\iff x^2 = 4x^2 + 4 \\iff 3x^2 = -4$, ce qui est impossible dans $\\mathbb{R}$.",
-          "6. Conclusion : l'équation n'admet aucune solution dans $\\mathbb{C}$."
+          "1) $\\Delta = 16 - 52 = -36 = (6i)^2$. Solutions : $z_1 = \\frac{4 - 6i}{2} = 2 - 3i$ et $z_2 = 2 + 3i$.",
+          "2) $\\Delta = 4 - 40 = -36 = (6i)^2$. Solutions : $z_1 = \\frac{-2 - 6i}{4} = -\\frac{1}{2} - \\frac{3}{2}i$ et $z_2 = -\\frac{1}{2} + \\frac{3}{2}i$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Résolution d'équations et géométrie à Saint-Louis",
-        "enonce": "1. Résoudre dans $\\mathbb{C}$ l'équation $z^2 - 6z + 13 = 0$.\n2. Dans le plan complexe rapporté à un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$, on considère les points $A, B$ et $C$ d'affixes respectives $z_A = 3 + 2i$, $z_B = 3 - 2i$ et $z_C = -1 + 4i$. Calculer les affixes des vecteurs $\\vec{AB}$ et $\\vec{AC}$, puis déterminer la nature du triangle $ABC$.",
+        "type": "Approfondissement",
+        "titre": "Nature d’un triangle et lieux géométriques",
+        "enonce": "Soient $A(1 + i)$, $B(3 + 2i)$ et $C(2 + 4i)$.\n1) Calculer les longueurs $AB$, $BC$ et $AC$. En déduire la nature du triangle $ABC$.\n2) Déterminer l’affixe du point $D$ tel que $ABCD$ soit un carré.",
         "corrige_etapes": [
-          "1. Résolution de $z^2 - 6z + 13 = 0$ : Le discriminant est $\\Delta = (-6)^2 - 4(1)(13) = 36 - 52 = -16$. Puisque $\\Delta < 0$, les solutions sont $z_1 = \\frac{6 - 4i}{2} = 3 - 2i$ et $z_2 = \\frac{6 + 4i}{2} = 3 + 2i$.",
-          "2. Affixes des vecteurs : L'affixe du vecteur $\\vec{AB}$ est $z_B - z_A = (3 - 2i) - (3 + 2i) = -4i$. L'affixe du vecteur $\\vec{AC}$ est $z_C - z_A = (-1 + 4i) - (3 + 2i) = -4 + 2i$.",
-          "3. Calcul des longueurs : $AB = |-4i| = 4$. $AC = |-4 + 2i| = \\sqrt{(-4)^2 + 2^2} = \\sqrt{16 + 4} = \\sqrt{20} = 2\\sqrt{5}$. Pour le troisième côté, $BC = |z_C - z_B| = |(-1 + 4i) - (3 - 2i)| = |-4 + 6i| = \\sqrt{(-4)^2 + 6^2} = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}$.",
-          "4. Vérification du théorème de Pythagore : $AB^2 + AC^2 = 4^2 + (2\\sqrt{5})^2 = 16 + 20 = 36$. Et $BC^2 = (2\\sqrt{13})^2 = 52$. On constate que $AB^2 + AC^2 \\neq BC^2$, le triangle n'est pas rectangle en $A$. En revanche, remarquons que $z_B = \\bar{z}_A$, donc $A$ et $B$ sont symétriques par rapport à l'axe $(O, \\vec{u})$, ce qui simplifie l'étude géométrique."
+          "1) $z_{\\overrightarrow{AB}} = 2 + i \\implies AB = \\sqrt{5}$. $z_{\\overrightarrow{BC}} = -1 + 2i \\implies BC = \\sqrt{5}$. $z_{\\overrightarrow{AC}} = 1 + 3i \\implies AC = \\sqrt{10}$.",
+          "On a $AB = BC$ et $AB^2 + BC^2 = 5 + 5 = 10 = AC^2$ : $ABC$ est rectangle isocèle en $B$.",
+          "2) $ABCD$ carré $\\iff \\overrightarrow{AD} = \\overrightarrow{BC} \\iff z_D - z_A = z_C - z_B \\iff z_D = (1 + i) + (-1 + 2i) = 3i$."
         ],
         "necessite_schema": true,
-        "description_schema": "Repère orthonormé plaçant les points A(3+2i), B(3-2i) et C(-1+4i) formant un triangle."
+        "description_schema": "Carré ABCD dans le plan complexe avec A(1;1), B(3;2), C(2;4) et D(0;3)."
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Polynôme de degré 3 avec racine imaginaire pure (type BAC S2)",
+        "enonce": "Soit $P(z) = z^3 - (4 + i)z^2 + (7 + 4i)z - 7i$.\n1) Vérifier que $z_0 = i$ est racine de $P$.\n2) Déterminer $a, b, c$ tels que $P(z) = (z - i)(az^2 + bz + c)$.\n3) Résoudre dans $\\mathbb{C}$ l’équation $P(z) = 0$.",
+        "corrige_etapes": [
+          "1) $P(i) = -i - (4 + i)(-1) + (7 + 4i)i - 7i = -i + 4 + i + 7i - 4 - 7i = 0$.",
+          "2) Par identification : $a = 1$, $c = 7$ (car $-ic = -7i$) et $b - i = -(4 + i) \\implies b = -4$. Donc $P(z) = (z - i)(z^2 - 4z + 7)$.",
+          "3) Pour $z^2 - 4z + 7 = 0$ : $\\Delta = 16 - 28 = -12 = (2i\\sqrt{3})^2$. Solutions : $z_1 = 2 - i\\sqrt{3}$ et $z_2 = 2 + i\\sqrt{3}$. Donc $S = \\{i ; 2 - i\\sqrt{3} ; 2 + i\\sqrt{3}\\}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Ensemble de points associé à $Z = \\frac{z - 2i}{z + 1}$ (type BAC S1/S2)",
+        "enonce": "Pour tout $z \\neq -1$, on pose $Z = \\frac{z - 2i}{z + 1}$. On note $A(2i)$ et $B(-1)$.\n1) Déterminer l’ensemble $(E_1)$ des points $M(z)$ tels que $|Z| = 1$.\n2) En posant $z = x + iy$, déterminer l’ensemble $(E_2)$ des points $M(z)$ tels que $Z$ soit imaginaire pur.",
+        "corrige_etapes": [
+          "1) $|Z| = 1 \\iff |z - 2i| = |z + 1| \\iff AM = BM$ : $(E_1)$ est la médiatrice du segment $[AB]$.",
+          "2) $Z = \\frac{x + i(y - 2)}{(x + 1) + iy} = \\frac{[x(x + 1) + y(y - 2)] + i[(x + 1)(y - 2) - xy]}{(x + 1)^2 + y^2}$.",
+          "$Z \\in i\\mathbb{R} \\iff \\operatorname{Re}(Z) = 0$ et $z \\neq -1 \\iff x^2 + x + y^2 - 2y = 0 \\iff \\left(x + \\frac{1}{2}\\right)^2 + (y - 1)^2 = \\frac{5}{4}$ : c’est le cercle de diamètre $[AB]$ privé du point $B(-1 ; 0)$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le résultat de $i^{2025}$ dans $\\mathbb{C}$ ?",
+        "question": "Quelle est la partie imaginaire de $z = 5 - 3i$ ?",
         "options": [
-          "1",
-          "-1",
-          "i",
-          "-i"
-        ],
-        "correctIndex": 2,
-        "explanation": "On a $2025 = 4 \\times 506 + 1$. Donc $i^{2025} = (i^4)^{506} \\times i^1 = 1^{506} \\times i = i$."
-      },
-      {
-        "question": "Soit $z = 3 - 4i$. Quel est son module $|z|$ ?",
-        "options": [
-          "7",
-          "5",
-          "25",
-          "\\sqrt{7}"
+          "$-3i$",
+          "$-3$",
+          "$3$",
+          "$5$"
         ],
         "correctIndex": 1,
-        "explanation": "$|z| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+        "explanation": "La partie imaginaire $\\operatorname{Im}(z)$ est toujours un nombre RÉEL (sans le $i$) : ici $-3$."
       },
       {
-        "question": "Quel est le conjugué du nombre complexe $z = -2 + 5i$ ?",
+        "question": "Que vaut $i^{42}$ ?",
         "options": [
-          "-2 - 5i",
-          "2 + 5i",
-          "2 - 5i",
-          "-2 + 5i"
+          "$1$",
+          "$-1$",
+          "$i$",
+          "$-i$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$42 = 4 \\times 10 + 2$, donc $i^{42} = i^2 = -1$."
+      },
+      {
+        "question": "Quel est le conjugué de $z = -4 + 7i$ ?",
+        "options": [
+          "$4 - 7i$",
+          "$-4 - 7i$",
+          "$4 + 7i$",
+          "$7 - 4i$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On change uniquement le signe de la partie imaginaire : $\\bar{z} = -4 - 7i$."
+      },
+      {
+        "question": "Quel est le module de $z = 3 - 4i$ ?",
+        "options": [
+          "$7$",
+          "$5$",
+          "$\\sqrt{7}$",
+          "$25$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$."
+      },
+      {
+        "question": "À quelle condition sur $\\bar{z}$ le complexe $z$ est-il imaginaire pur ?",
+        "options": [
+          "$\\bar{z} = z$",
+          "$\\bar{z} = -z$",
+          "$\\bar{z} = 0$",
+          "$z\\bar{z} = 1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a - ib = -(a + ib) \\iff 2a = 0 \\iff a = 0 \\iff z \\in i\\mathbb{R}$."
+      },
+      {
+        "question": "Que vaut $\\frac{1}{i}$ ?",
+        "options": [
+          "$i$",
+          "$-i$",
+          "$-1$",
+          "$1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{1}{i} = \\frac{-i}{i(-i)} = \\frac{-i}{1} = -i$."
+      },
+      {
+        "question": "Quel est le module de $Z = \\frac{(1 + i)^3}{3 + 4i}$ ?",
+        "options": [
+          "$\\frac{2\\sqrt{2}}{5}$",
+          "$\\frac{2}{5}$",
+          "$\\frac{8}{25}$",
+          "$\\frac{\\sqrt{2}}{5}$"
         ],
         "correctIndex": 0,
-        "explanation": "Le conjugué de $a + ib$ est $a - ib$. Ainsi, le conjugué de $-2 + 5i$ est $-2 - 5i$."
+        "explanation": "$|Z| = \\frac{|1 + i|^3}{|3 + 4i|} = \\frac{(\\sqrt{2})^3}{5} = \\frac{2\\sqrt{2}}{5}$."
       },
       {
-        "question": "Si $z$ est un nombre complexe non nul, que vaut $z\\bar{z}$ ?",
+        "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - 3 + 2i| = 4$ ?",
         "options": [
-          "|z|",
-          "Re(z)",
-          "|z|^2",
-          "i|z|"
-        ],
-        "correctIndex": 2,
-        "explanation": "Pour tout nombre complexe $z = a + ib$, on a $z\\bar{z} = a^2 + b^2 = |z|^2$."
-      },
-      {
-        "question": "Combien de solutions dans $\\mathbb{C}$ l'équation $z^2 + 4 = 0$ possède-t-elle ?",
-        "options": [
-          "Aucune",
-          "Une solution réelle double",
-          "Deux solutions réelles distinctes",
-          "Deux solutions complexes conjuguées"
-        ],
-        "correctIndex": 3,
-        "explanation": "L'équation s'écrit $z^2 = -4$, ce qui donne $z = 2i$ ou $z = -2i$. Ce sont deux solutions complexes conjuguées."
-      },
-      {
-        "question": "Soient $A(z_A)$ et $B(z_B)$ deux points du plan complexe. Quelle est la formule de la distance $AB$ ?",
-        "options": [
-          "|z_B + z_A|",
-          "|z_B - z_A|",
-          "\\text{Re}(z_B - z_A)",
-          "\\sqrt{z_B z_A}"
+          "La médiatrice",
+          "Le cercle de centre $A(3 - 2i)$ et de rayon $4$",
+          "Le cercle de centre $A(-3 + 2i)$ et de rayon $4$",
+          "Une droite"
         ],
         "correctIndex": 1,
-        "explanation": "La distance entre deux points $A$ et $B$ d'affixes respectives $z_A$ et $z_B$ est par définition égale à $|z_B - z_A|$."
+        "explanation": "$|z - (3 - 2i)| = 4 \\iff AM = 4$ : cercle de centre $A(3 ; -2)$ et de rayon $4$."
+      },
+      {
+        "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - i| = |z + 2|$ ?",
+        "options": [
+          "Un cercle",
+          "La médiatrice de $[AB]$ avec $A(i)$ et $B(-2)$",
+          "La droite $(AB)$",
+          "Un seul point"
+        ],
+        "correctIndex": 1,
+        "explanation": "$|z - i| = |z - (-2)| \\iff AM = BM$ : c’est la médiatrice du segment $[AB]$."
+      },
+      {
+        "question": "Quelles sont les solutions dans $\\mathbb{C}$ de $z^2 + 2z + 5 = 0$ ?",
+        "options": [
+          "$-1 \\pm 2i$",
+          "$1 \\pm 2i$",
+          "$-2 \\pm 4i$",
+          "Aucune solution"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\Delta = 4 - 20 = -16 = (4i)^2$, donc $z = \\frac{-2 \\pm 4i}{2} = -1 \\pm 2i$."
+      },
+      {
+        "question": "Si $z_1$ est racine d’un polynôme à coefficients RÉELS, alors son conjugué $\\overline{z_1}$ est :",
+        "options": [
+          "Toujours nul",
+          "Également racine du polynôme",
+          "L’opposé de la racine",
+          "Jamais racine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme les coefficients sont réels, $P(\\bar{z}) = \\overline{P(z)} = \\bar{0} = 0$."
+      },
+      {
+        "question": "Que vaut $(1 + i)^2$ ?",
+        "options": [
+          "$2$",
+          "$2i$",
+          "$0$",
+          "$1 - i$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(1 + i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i$."
       }
     ],
     "fiche_memo": [
-      "Forme algébrique : $z = a + ib$ avec $a \\in \\mathbb{R}$ et $b \\in \\mathbb{R}$, et $i^2 = -1$.",
-      "Partie réelle $\\text{Re}(z) = a$ et partie imaginaire $\\text{Im}(z) = b$.",
-      "Conjugué : $\\bar{z} = a - ib$. Propriété clé : $z\\bar{z} = |z|^2 = a^2 + b^2$.",
-      "Module : $|z| = \\sqrt{a^2 + b^2}$. Représente la distance $OM$ dans le plan complexe.",
-      "Distance entre deux points $A(z_A)$ et $B(z_B)$ : $AB = |z_B - z_A|$.",
-      "Équation $az^2 + bz + c = 0$ ($\\Delta < 0$) : solutions complexes conjuguées $z_1, z_2 = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
+      "$z = a + ib$ ($a, b \\in \\mathbb{R}$), $i^2 = -1$ ; $z \\in \\mathbb{R} \\iff \\bar{z} = z$ ; $z \\in i\\mathbb{R} \\iff \\bar{z} = -z$.",
+      "Quotient : multiplier numérateur et dénominateur par $\\bar{z}'$ ($z'\\bar{z}' = |z'|^2$).",
+      "Module : $|z| = \\sqrt{a^2 + b^2} = \\sqrt{z\\bar{z}}$, $|zz'| = |z||z'|$, $|z^n| = |z|^n$, $|z + z'| \\le |z| + |z'|$.",
+      "Géométrie : $z_{\\overrightarrow{AB}} = z_B - z_A$, $AB = |z_B - z_A|$, milieu $z_I = \\frac{z_A + z_B}{2}$.",
+      "Lieux : $|z - z_A| = R$ (cercle) ; $|z - z_A| = |z - z_B|$ (médiatrice de $[AB]$).",
+      "2nd degré ($\\Delta < 0$) : $z_{1,2} = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$. Racines carrées de $A + iB$ : $x^2 - y^2 = A$, $x^2 + y^2 = |Z|$, $2xy = B$."
     ],
     "lexique": [
       {
-        "terme": "Nombre complexe",
-        "definition": "Nombre s'écrivant sous la forme $a + ib$ où $a$ et $b$ sont des réels et $i^2 = -1$."
-      },
-      {
-        "terme": "Unité imaginaire",
-        "definition": "Nombre complexe $i$ dont le carré est égal à $-1$."
-      },
-      {
         "terme": "Forme algébrique",
-        "definition": "Écriture d'un nombre complexe sous la forme $a + ib$ avec $a$ et $b$ réels."
+        "definition": "Écriture unique $z = a + ib$ avec $a = \\operatorname{Re}(z) \\in \\mathbb{R}$ et $b = \\operatorname{Im}(z) \\in \\mathbb{R}$."
       },
       {
-        "terme": "Conjugué",
-        "definition": "Nombre complexe associé à $z = a + ib$ défini par $\\bar{z} = a - ib$."
+        "terme": "Conjugué $\\bar{z}$",
+        "definition": "Complexe $a - ib$ symétrique de $z$ par rapport à l’axe réel."
       },
       {
-        "terme": "Module",
-        "definition": "Nombre réel positif $|z| = \\sqrt{a^2 + b^2}$ représentant la norme du vecteur image ou la distance à l'origine."
+        "terme": "Module $|z|$",
+        "definition": "Distance $OM = \\sqrt{a^2 + b^2}$ du point image $M(z)$ à l’origine $O$."
       },
       {
-        "terme": "Affixe",
-        "definition": "Nombre complexe associé à un point ou à un vecteur dans le plan muni d'un repère."
+        "terme": "Affixe d’un point",
+        "definition": "Nombre complexe $z_M = x_M + i y_M$ associé au point $M(x_M ; y_M)$ du plan complexe."
+      },
+      {
+        "terme": "Imaginaire pur",
+        "definition": "Nombre complexe de partie réelle nulle ($z = ib$, $b \\in \\mathbb{R}$), situé sur l’axe $(Oy)$."
+      },
+      {
+        "terme": "Racine carrée complexe",
+        "definition": "Tout complexe $\\delta$ vérifiant $\\delta^2 = Z$ (un complexe non nul en possède toujours deux opposées)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Piège classique",
+        "front": "Quelle est la partie imaginaire de $z = 2 - 7i$ ?",
+        "back": "$-7$ (jamais $-7i$ : $\\operatorname{Im}(z)$ est toujours un réel)."
+      },
+      {
+        "tag": "Quotient",
+        "front": "Comment mettre $\\frac{z}{a + ib}$ sous forme algébrique ?",
+        "back": "En multipliant numérateur et dénominateur par $a - ib$, ce qui donne $a^2 + b^2$ au dénominateur."
+      },
+      {
+        "tag": "Module",
+        "front": "Que vaut $|z|^2$ en fonction de $z$ et $\\bar{z}$ ?",
+        "back": "$|z|^2 = z \\cdot \\bar{z}$."
+      },
+      {
+        "tag": "Lieu géométrique",
+        "front": "Quel est l’ensemble des points $M(z)$ tels que $|z - z_A| = |z - z_B|$ ?",
+        "back": "La médiatrice du segment $[AB]$ (car $AM = BM$)."
+      },
+      {
+        "tag": "Second degré",
+        "front": "Si $az^2 + bz + c = 0$ ($a,b,c \\in \\mathbb{R}$) a $\\Delta < 0$, quelles sont ses racines ?",
+        "back": "$z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$ (deux complexes conjugués)."
+      },
+      {
+        "tag": "Racines carrées",
+        "front": "Quel système résout $(x + iy)^2 = A + iB$ ?",
+        "back": "$x^2 - y^2 = A$, $x^2 + y^2 = \\sqrt{A^2 + B^2}$ et $2xy = B$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie des nombres complexes sous leur forme algébrique, des opérations fondamentales, du conjugué, du module et de la résolution des équations du second degré dans $\\mathbb{C}$."
+    }
   },
   {
     "id": "tle-maths-13-complexes-exponentielle",
     "niveau": "terminale",
-    "serie": "S1-S3, S2-S4",
+    "serie": "S1 / S2",
     "matiere": "mathematiques",
+    "partie": "Partie 3 : Algèbre & Géométrie",
     "numero_chapitre": 13,
     "titre_chapitre": "Nombres complexes (2) : argument et forme exponentielle",
+    "resume_court": "Argument d’un complexe non nul, forme trigonométrique $r(\\cos\\theta + i\\sin\\theta)$ et forme exponentielle $r e^{i\\theta}$, propriétés algébriques des arguments, technique de l’angle moitié, formules de Moivre et d’Euler, linéarisation trigonométrique et racines $n$-ièmes dans $\\mathbb{C}$.",
     "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Passer de la forme algebrique z = a + ib a la forme trigonometrique et exponentielle r e^{i theta}",
-      "Utiliser les proprietes algebriques de l'argument (produit, quotient, puissance)",
-      "Appliquer les formules de Moivre et d'Euler pour la resolution de problemes de trigonometrie et la linearisation"
+      "Déterminer le module $r$ et un argument $\\theta$ d’un complexe non nul pour passer de la forme algébrique à la forme trigonométrique et exponentielle $z = r e^{i\\theta}$.",
+      "Utiliser les propriétés de l’argument et de $e^{i\\theta}$ pour calculer rapidement des produits, quotients et puissances élevées ($z^n$).",
+      "Appliquer la formule de Moivre et les formules d’Euler pour développer $\\cos(n\\theta)$, $\\sin(n\\theta)$ et linéariser $\\cos^n x$, $\\sin^n x$.",
+      "Déterminer et représenter géométriquement les racines $n$-ièmes de l’unité et de tout nombre complexe non nul $Z = R e^{i\\alpha}$."
     ],
     "prerequis": [
-      "Notion de nombre complexe et forme algebrique",
-      "Module d'un nombre complexe et conjugaison",
-      "Trigonometrie circulaire de base et cercle trigonometrique"
+      "Forme algébrique, conjugué et module d’un nombre complexe (Chapitre 12).",
+      "Valeurs remarquables de $\\cos$ et $\\sin$ sur le cercle trigonométrique ($0, \\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}, \\frac{\\pi}{2}$).",
+      "Formules d’addition $\\cos(a + b)$ et $\\sin(a + b)$."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel angle $\\theta \\in ]-\\pi ; \\pi]$ vérifie $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = -\\frac{\\sqrt{3}}{2}$ ?",
+        "options": [
+          "$\\frac{\\pi}{3}$",
+          "$-\\frac{\\pi}{3}$",
+          "$\\frac{2\\pi}{3}$",
+          "$-\\frac{\\pi}{6}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cosinus positif et sinus négatif : on est dans le 4e quadrant, donc $\\theta = -\\frac{\\pi}{3}$."
+      },
+      {
+        "question": "Quel est le module de $z = 1 - i\\sqrt{3}$ ?",
+        "options": [
+          "$1$",
+          "$\\sqrt{2}$",
+          "$2$",
+          "$4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$|1 - i\\sqrt{3}| = \\sqrt{1^2 + (-\\sqrt{3})^2} = \\sqrt{1 + 3} = 2$."
+      },
+      {
+        "question": "Que vaut $\\cos\\left(\\frac{\\pi}{2}\\right) + i\\sin\\left(\\frac{\\pi}{2}\\right)$ ?",
+        "options": [
+          "$1$",
+          "$-1$",
+          "$i$",
+          "$-i$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\cos(\\pi/2) = 0$ et $\\sin(\\pi/2) = 1$, donc le résultat est $i$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Argument d'un nombre complexe non nul",
-        "explication_complete": [
-          "Soit $z$ un nombre complexe non nul d'affixe $M$ dans le plan complexe rapporte a un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. Le module de $z$, note $r = |z|$, represente la distance $OM$. Si $z$ est non nul, le point $M$ est distinct de l'origine $O$, et il est possible de definir l'angle oriente entre le vecteur unitaire de l'axe reel $\\vec{u}$ et le vecteur $\\vec{OM}$.",
-          "On appelle argument de $z$, note $\\arg(z)$, toute mesure en radians de l'angle oriente $(\\vec{u}, \\vec{OM})$. Cet argument n'est pas unique : il est defini modulo $2\\pi$. Ainsi, si $\\theta$ est un argument de $z$, l'ensemble des arguments de $z$ est l'ensemble des reels de la forme $\\theta + 2k\\pi$ ou $k \\in \\mathbb{Z}$. On ecrit $\\arg(z) \\equiv \\theta \\ [2\\pi]$."
+        "titre": "1. Argument, forme trigonométrique et forme exponentielle",
+        "introduction": [
+          "Si la forme algébrique $a + ib$ est idéale pour les additions, elle devient lourde dès qu’on élève un complexe à la puissance $10$ ou qu’on cherche des racines cubiques. La forme exponentielle $r e^{i\\theta}$ rend les multiplications, quotients et puissances instantanés !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Argument d'un nombre complexe non nul",
-            "contenu": "Soit $z = a + ib$ un nombre complexe non nul de module $r$. Un argument $\\theta$ de $z$ verifie les relations :\n$$\\cos(\\theta) = \\frac{a}{r} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{b}{r}$$"
+            "numero": "1.1",
+            "titre": "Argument et forme trigonométrique",
+            "contenu": [
+              "Soit $z = a + ib$ un nombre complexe NON NUL d’image $M$ dans le plan complexe, et $r = |z| = OM > 0$. On appelle argument de $z$, noté $\\arg(z)$, toute mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$. L’argument est défini modulo $2\\pi$ (attention : $0$ n’a PAS d’argument !).",
+              "Tout complexe non nul s’écrit sous forme trigonométrique $z = r(\\cos\\theta + i\\sin\\theta)$ où $r = |z| > 0$, $\\cos\\theta = \\frac{a}{r}$ et $\\sin\\theta = \\frac{b}{r}$."
+            ],
+            "formules": [
+              "z = r(\\cos\\theta + i\\sin\\theta) \\quad \\text{avec } r = |z| > 0,\\; \\cos\\theta = \\frac{a}{r},\\; \\sin\\theta = \\frac{b}{r}"
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Determination de l'argument d'un nombre complexe",
-            "contenu": "Determinons le module et un argument du nombre complexe $z_1 = 1 + i\\sqrt{3}$.\n1. Module : $|z_1| = \\sqrt{1^2 + (\\sqrt{3})^2} = \\sqrt{1 + 3} = \\sqrt{4} = 2$.\n2. Argument : si $\\theta$ est un argument de $z_1$, alors $\\cos(\\theta) = \\frac{1}{2}$ et $\\sin(\\theta) = \\frac{\\sqrt{3}}{2}$.\nOn en deduit que $\\theta \\equiv \\frac{\\pi}{3} \\ [2\\pi]$."
+            "numero": "1.2",
+            "titre": "Notation $e^{i\\theta}$ et forme exponentielle $z = r e^{i\\theta}$",
+            "contenu": [
+              "Pour tout réel $\\theta$, on pose par définition $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ (complexe de module $1$ et d’argument $\\theta$).",
+              "Tout nombre complexe non nul s’écrit sous forme exponentielle $z = r e^{i\\theta}$ avec $r > 0$. Valeurs à connaître par cœur : $1 = e^{i0}$, $-1 = e^{i\\pi}$ (identité d’Euler $e^{i\\pi} + 1 = 0$), $i = e^{i\\frac{\\pi}{2}}$, $-i = e^{-i\\frac{\\pi}{2}}$."
+            ],
+            "formules": [
+              "e^{i\\theta} = \\cos\\theta + i\\sin\\theta, \\qquad |e^{i\\theta}| = 1, \\qquad e^{i\\pi} + 1 = 0",
+              "z = r e^{i\\theta} \\; (r > 0) \\iff |z| = r \\text{ et } \\arg(z) \\equiv \\theta \\pmod{2\\pi}"
+            ],
+            "exemple_resolu": {
+              "titre": "Passage à la forme exponentielle et calcul d’une grande puissance",
+              "enonce": "Écrire $z = 1 - i\\sqrt{3}$ sous forme exponentielle, puis calculer $z^6$ sous forme algébrique.",
+              "etapes": [
+                "1) Module : $r = |z| = \\sqrt{1^2 + (-\\sqrt{3})^2} = 2$.",
+                "2) Factorisation par $r$ : $z = 2\\left(\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}\\right)$. On reconnaît $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = -\\frac{\\sqrt{3}}{2}$, donc $\\theta = -\\frac{\\pi}{3}$.",
+                "3) Forme exponentielle : $z = 2 e^{-i\\frac{\\pi}{3}}$.",
+                "4) Puissance : $z^6 = 2^6 e^{-i\\frac{6\\pi}{3}} = 64 e^{-2i\\pi} = 64 \\times 1 = 64$."
+              ],
+              "verification": "$z^3 = 8 e^{-i\\pi} = -8$, donc $z^6 = (-8)^2 = 64$."
+            },
+            "attention": "Piège très fréquent : $-2 e^{i\\frac{\\pi}{3}}$ N’EST PAS une forme exponentielle car $-2 < 0$ ! Il faut absorber le signe $-$ grâce à $-1 = e^{i\\pi}$ : $-2 e^{i\\frac{\\pi}{3}} = 2 e^{i\\left(\\frac{\\pi}{3} + \\pi\\right)} = 2 e^{i\\frac{4\\pi}{3}} = 2 e^{-i\\frac{2\\pi}{3}}$."
           }
-        ],
-        "formules": [
-          "\\cos(\\theta) = \\frac{a}{|z|}",
-          "\\sin(\\theta) = \\frac{b}{|z|}",
-          "\\arg(z) \\equiv \\theta \\ [2\\pi]"
         ]
       },
       {
-        "titre": "2. Formes trigonométrique et exponentielle",
-        "explication_complete": [
-          "Tout nombre complexe non nul $z$ peut s'ecrire sous sa forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ ou $r = |z|$ est le module et $\\theta = \\arg(z)$ est un argument. Cette ecriture met en evidence les coordonnees polaires du point image de $z$ dans le plan complexe.",
-          "Par definition, pour tout nombre reel $\\theta$, on pose $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$. Cette notation, due a Leonhard Euler, permet d'introduire la forme exponentielle d'un nombre complexe non nul : $z = r e^{i\\theta}$. Les proprietes de calcul sur cette forme sont identiques a celles des fonctions exponentielles reelles habituelles."
+        "titre": "2. Propriétés algébriques de $e^{i\\theta}$ et technique de l’angle moitié",
+        "introduction": [
+          "La notation $e^{i\\theta}$ n’est pas un hasard : elle obéit exactement aux mêmes règles algébriques que la fonction exponentielle réelle !"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Forme exponentielle et proprietes",
-            "contenu": "Soit $z = r e^{i\\theta}$ et $z' = r' e^{i\\theta'}$ deux nombres complexes non nuls.\n- $zz' = rr' e^{i(\\theta + \\theta')}$\n- $\\frac{1}{z} = \\frac{1}{r} e^{-i\\theta}$\n- $\\left(\\frac{z}{z'}\\right) = \\frac{r}{r'} e^{i(\\theta - \\theta')}$\n- $\\bar{z} = r e^{-i\\theta}$\n- $z^n = r^n e^{in\\theta}$ pour tout entier $n \\in \\mathbb{Z}$."
+            "numero": "2.1",
+            "titre": "Règles sur $e^{i\\theta}$ et sur les arguments",
+            "contenu": [
+              "Pour tous réels $\\theta, \\theta'$ et tout entier $n \\in \\mathbb{Z}$ : l’argument transforme les PRODUITS en SOMMES, les QUOTIENTS en DIFFÉRENCES et les PUISSANCES en MULTIPLICATIONS."
+            ],
+            "tableau": {
+              "headers": [
+                "Opération sur $z, z' \\in \\mathbb{C}^*$",
+                "Règle sur $e^{i\\theta}$",
+                "Règle sur $\\arg$ (modulo $2\\pi$)"
+              ],
+              "rows": [
+                [
+                  "Produit $z z'$",
+                  "$e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$",
+                  "$\\arg(z z') \\equiv \\arg(z) + \\arg(z')$"
+                ],
+                [
+                  "Quotient $\\frac{z}{z'}$",
+                  "$\\frac{e^{i\\theta}}{e^{i\\theta'}} = e^{i(\\theta - \\theta')}$",
+                  "$\\arg\\left(\\frac{z}{z'}\\right) \\equiv \\arg(z) - \\arg(z')$"
+                ],
+                [
+                  "Puissance $z^n$",
+                  "$(e^{i\\theta})^n = e^{i n\\theta}$",
+                  "$\\arg(z^n) \\equiv n\\arg(z)$"
+                ],
+                [
+                  "Conjugué $\\bar{z}$ / Opposé $-z$",
+                  "$\\overline{e^{i\\theta}} = e^{-i\\theta}$ ; $-e^{i\\theta} = e^{i(\\theta + \\pi)}$",
+                  "$\\arg(\\bar{z}) \\equiv -\\arg(z)$ ; $\\arg(-z) \\equiv \\arg(z) + \\pi$"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Démonstration de $e^{i\\theta} \\cdot e^{i\\theta'} = e^{i(\\theta + \\theta')}$",
+              "etapes": [
+                "$e^{i\\theta} \\cdot e^{i\\theta'} = (\\cos\\theta + i\\sin\\theta)(\\cos\\theta' + i\\sin\\theta')$.",
+                "En développant : $(\\cos\\theta\\cos\\theta' - \\sin\\theta\\sin\\theta') + i(\\sin\\theta\\cos\\theta' + \\cos\\theta\\sin\\theta')$.",
+                "Par les formules d’addition trigonométriques : $\\cos(\\theta + \\theta') + i\\sin(\\theta + \\theta') = e^{i(\\theta + \\theta')}$."
+              ],
+              "conclusion": "La relation fonctionnelle $e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$ est démontrée."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Passage de la forme algébrique à la forme exponentielle",
-            "contenu": "Pour ecrire $z = a + ib$ sous forme exponentielle :\n1. Calculer le module $r = \\sqrt{a^2 + b^2}$.\n2. Mettre $r$ en facteur : $z = r\\left(\\frac{a}{r} + i\\frac{b}{r}\\right)$.\n3. Identifier l'angle $\\theta$ sur le cercle trigonometrique verifiant $\\cos(\\theta) = \\frac{a}{r}$ et $\\sin(\\theta) = \\frac{b}{r}$.\n4. Conclure par $z = r e^{i\\theta}$."
+            "numero": "2.2",
+            "titre": "Technique de l’angle moitié (incontournable en S1)",
+            "contenu": [
+              "Pour mettre une somme $1 + e^{i\\theta}$ ou $e^{i\\alpha} + e^{i\\beta}$ sous forme exponentielle, on factorise par l’exponentielle de l’angle moyen $e^{i\\frac{\\alpha + \\beta}{2}}$, ce qui fait apparaître un cosinus ou un sinus réel grâce aux formules d’Euler."
+            ],
+            "formules": [
+              "1 + e^{i\\theta} = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} + e^{i\\frac{\\theta}{2}}\\right) = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}",
+              "1 - e^{i\\theta} = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} - e^{i\\frac{\\theta}{2}}\\right) = -2i\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}"
+            ]
           }
-        ],
-        "formules": [
-          "z = r(\\cos(\\theta) + i\\sin(\\theta))",
-          "e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)",
-          "z = r e^{i\\theta}"
         ]
       },
       {
-        "titre": "3. Formules de Moivre et d'Euler",
-        "explication_complete": [
-          "Les formules de Moivre et d'Euler constituent des ponts puissants entre l'analyse complexe et la trigonometrie classique. Elles facilitent grandement le calcul de puissances de nombres complexes ainsi que la linearisation de polynomes trigonometriques.",
-          "La formule de Moivre s'obtient directement par application iterative de la propriete multiplicative de la forme exponentielle. Les formules d'Euler permettent d'exprimer $\\cos(\\theta)$ et $\\sin(\\theta)$ a l'aide des exponentielles complexes pures."
+        "titre": "3. Formules de Moivre et d’Euler : applications à la trigonométrie",
+        "introduction": [
+          "Les nombres complexes permettent de retrouver en quelques lignes toutes les formules trigonométriques (développement de $\\cos(nx)$ et linéarisation de $\\cos^n x$ pour le calcul intégral)."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Formule de Moivre",
-            "contenu": "Pour tout nombre reel $\\theta$ et pour tout entier relatif $n$, on a :\n$$(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta) \\quad \\text{soit} \\quad (e^{i\\theta})^n = e^{in\\theta}$$"
+            "numero": "3.1",
+            "titre": "Formule de Moivre et développement de $\\cos(n\\theta), \\sin(n\\theta)$",
+            "contenu": [
+              "Pour tout réel $\\theta$ et tout entier $n \\in \\mathbb{Z}$, $(e^{i\\theta})^n = e^{in\\theta}$ se traduit par la formule de Moivre : $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+              "Pour exprimer $\\cos(n\\theta)$ et $\\sin(n\\theta)$, on développe $(\\cos\\theta + i\\sin\\theta)^n$ par le binôme de Newton, puis on identifie la partie réelle ($\\cos(n\\theta)$) et la partie imaginaire ($\\sin(n\\theta)$)."
+            ],
+            "formules": [
+              "(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta) \\quad (\\text{Formule de Moivre})"
+            ]
           },
           {
-            "type": "REGLE",
-            "titre": "Formules d'Euler",
-            "contenu": "Pour tout nombre reel $\\theta$, on a :\n$$\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2} \\quad \\text{et} \\quad \\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$$"
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Linéarisation de $\\cos^2(\\theta)$",
-            "contenu": "Linearisons $\\cos^2(\\theta)$ a l'aide des formules d'Euler.\n$\\cos^2(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^2 = \\frac{1}{4} (e^{i2\\theta} + 2 + e^{-i2\\theta}) = \\frac{1}{4} (e^{i2\\theta} + e^{-i2\\theta}) + \\frac{1}{2} = \\frac{2\\cos(2\\theta)}{4} + \\frac{1}{2} = \\frac{1}{2}\\cos(2\\theta) + \\frac{1}{2}$."
+            "numero": "3.2",
+            "titre": "Formules d’Euler et linéarisation de $\\cos^n x, \\sin^n x$",
+            "contenu": [
+              "En additionnant puis en soustrayant $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ et $e^{-i\\theta} = \\cos\\theta - i\\sin\\theta$, on obtient les deux formules d’Euler.",
+              "Linéariser une puissance $\\cos^n x$ (ou $\\sin^n x$), c’est l’écrire comme une somme de $\\cos(kx)$ et $\\sin(kx)$ sans exposant, ce qui permet ensuite de trouver immédiatement une primitive !"
+            ],
+            "formules": [
+              "\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}, \\qquad \\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i} \\quad (\\text{Formules d’Euler})"
+            ],
+            "exemple_resolu": {
+              "titre": "Linéarisation de $\\cos^3 x$ et calcul d’une intégrale",
+              "enonce": "Linéariser $\\cos^3 x$, puis calculer $I = \\int_0^{\\pi/2} \\cos^3 x\\,dx$.",
+              "etapes": [
+                "1) Par Euler : $\\cos^3 x = \\left(\\frac{e^{ix} + e^{-ix}}{2}\\right)^3 = \\frac{1}{8}\\left(e^{3ix} + 3e^{ix} + 3e^{-ix} + e^{-3ix}\\right)$.",
+                "2) Regroupement des termes conjugués : $\\cos^3 x = \\frac{1}{8}\\left[(e^{3ix} + e^{-3ix}) + 3(e^{ix} + e^{-ix})\\right] = \\frac{1}{4}\\cos(3x) + \\frac{3}{4}\\cos x$.",
+                "3) Intégration : $I = \\left[\\frac{1}{12}\\sin(3x) + \\frac{3}{4}\\sin x\\right]_0^{\\pi/2} = \\frac{1}{12}(-1) + \\frac{3}{4}(1) = -\\frac{1}{12} + \\frac{9}{12} = \\frac{2}{3}$."
+              ],
+              "verification": "Pour $x = 0$, $\\frac{1}{4}(1) + \\frac{3}{4}(1) = 1 = \\cos^3(0)$ ; pour $x = \\frac{\\pi}{3}$, $\\frac{1}{4}(-1) + \\frac{3}{4}(0,5) = \\frac{1}{8} = (0,5)^3$."
+            }
           }
+        ]
+      },
+      {
+        "titre": "4. Racines $n$-ièmes dans $\\mathbb{C}$",
+        "introduction": [
+          "Grâce à la forme exponentielle, résoudre $z^n = Z$ pour tout entier $n \\ge 2$ devient un exercice systématique, accompagné d’une très belle interprétation géométrique (polygone régulier à $n$ sommets)."
         ],
-        "formules": [
-          "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
-          "\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
-          "\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}"
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Racines $n$-ièmes de l’unité ($z^n = 1$)",
+            "contenu": [
+              "L’équation $z^n = 1$ ($n \\ge 2$) possède exactement $n$ solutions distinctes dans $\\mathbb{C}$ : $\\omega_k = e^{i\\frac{2k\\pi}{n}}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$.",
+              "Leurs points images sont les sommets d’un polygone régulier à $n$ côtés inscrit dans le cercle trigonométrique (pour $n = 3$, le triangle équilatéral de sommets $1, j, j^2$ avec $j = e^{i\\frac{2\\pi}{3}} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $1 + j + j^2 = 0$)."
+            ],
+            "formules": [
+              "z^n = 1 \\iff z_k = e^{i\\frac{2k\\pi}{n}}, \\quad k \\in \\{0, 1, \\dots, n - 1\\}, \\qquad \\sum_{k=0}^{n-1} z_k = 0"
+            ],
+            "demonstration": {
+              "titre": "Démonstration : la somme des racines $n$-ièmes de l’unité est nulle",
+              "etapes": [
+                "Posons $\\omega = e^{i\\frac{2\\pi}{n}}$ ($\\omega \\neq 1$ car $n \\ge 2$). Alors $z_k = \\omega^k$ pour $k = 0, \\dots, n - 1$.",
+                "Il s’agit de la somme d’une suite géométrique de raison $\\omega \\neq 1$ : $\\sum_{k=0}^{n-1} \\omega^k = \\frac{1 - \\omega^n}{1 - \\omega}$.",
+                "Or $\\omega^n = e^{i 2\\pi} = 1$, donc $1 - \\omega^n = 0$."
+              ],
+              "conclusion": "Ainsi $\\sum_{k=0}^{n-1} z_k = 0$ (l’origine $O$ est l’isobarycentre du polygone régulier)."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Racines $n$-ièmes d’un complexe non nul $Z = R e^{i\\alpha}$",
+            "contenu": [
+              "Pour résoudre $z^n = Z$ où $Z = R e^{i\\alpha}$ ($R > 0$), on pose $z = r e^{i\\theta}$ ($r > 0$). L’équation équivaut à $r^n = R$ (donc $r = R^{1/n} = \\sqrt[n]{R}$) et $n\\theta \\equiv \\alpha \\pmod{2\\pi}$, soit $\\theta = \\frac{\\alpha}{n} + \\frac{2k\\pi}{n}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$."
+            ],
+            "formules": [
+              "z^n = R e^{i\\alpha} \\iff z_k = \\sqrt[n]{R}\\,e^{i\\left(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n}\\right)}, \\quad k \\in \\{0, 1, \\dots, n - 1\\}"
+            ],
+            "exemple_resolu": {
+              "titre": "Résolution de $z^3 = 8i$ (type BAC S1/S2)",
+              "enonce": "Déterminer sous forme exponentielle puis algébrique les racines cubiques de $Z = 8i$.",
+              "etapes": [
+                "1) Forme exponentielle de $Z$ : $|8i| = 8 = 2^3$ et $\\arg(8i) = \\frac{\\pi}{2}$, donc $8i = 2^3 e^{i\\frac{\\pi}{2}}$.",
+                "2) On pose $z = r e^{i\\theta}$ : $r^3 = 2^3 \\implies r = 2$ et $3\\theta = \\frac{\\pi}{2} + 2k\\pi \\implies \\theta_k = \\frac{\\pi}{6} + \\frac{2k\\pi}{3}$ ($k \\in \\{0, 1, 2\\}$).",
+                "3) Les 3 solutions sont : $z_0 = 2e^{i\\frac{\\pi}{6}} = \\sqrt{3} + i$ ; $z_1 = 2e^{i\\frac{5\\pi}{6}} = -\\sqrt{3} + i$ ; $z_2 = 2e^{-i\\frac{\\pi}{2}} = -2i$."
+              ],
+              "verification": "$z_0 + z_1 + z_2 = (\\sqrt{3} - \\sqrt{3}) + (1 + 1 - 2)i = 0$ et $(-2i)^3 = -8i^3 = 8i$."
+            }
+          }
         ]
       }
     ],
@@ -51948,169 +55188,277 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Passage aux formes trigonométrique et exponentielle",
-        "enonce": "Dans une entreprise agroalimentaire a Dakar, on etudie des signaux electriques representes par des nombres complexes. Soit $z_1 = -1 + i$ et $z_2 = -\\sqrt{3} - i$. Determiner le module, un argument, la forme trigonometrique et la forme exponentielle de $z_1$ et de $z_2$.",
+        "titre": "Passer de la forme algébrique à la forme exponentielle",
+        "enonce": "Écrire sous forme exponentielle :\n1) $z_1 = -1 + i$\n2) $z_2 = -\\sqrt{3} - i$\n3) $z_3 = -3 e^{i\\frac{\\pi}{4}}$",
         "corrige_etapes": [
-          "Pour $z_1 = -1 + i$ : Module $r_1 = \\sqrt{(-1)^1 + 1^2} = \\sqrt{2}$.",
-          "On factorise par $\\sqrt{2}$ : $z_1 = \\sqrt{2}\\left(-\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right)$.",
-          "L'argument $\\theta_1$ verifie $\\cos(\\theta_1) = -\\frac{\\sqrt{2}}{2}$ et $\\sin(\\theta_1) = \\frac{\\sqrt{2}}{2}$, soit $\\theta_1 \\equiv \\frac{3\\pi}{4} \\ [2\\pi]$.",
-          "Forme exponentielle de $z_1$ : $z_1 = \\sqrt{2} e^{i\\frac{3\\pi}{4}}$.",
-          "Pour $z_2 = -\\sqrt{3} - i$ : Module $r_2 = \\sqrt{(-\\sqrt{3})^2 + (-1)^2} = \\sqrt{3 + 1} = 2$.",
-          "On factorise par $2$ : $z_2 = 2\\left(-\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}\\right)$.",
-          "L'argument $\\theta_2$ verifie $\\cos(\\theta_2) = -\\frac{\\sqrt{3}}{2}$ et $\\sin(\\theta_2) = -\\frac{1}{2}$, soit $\\theta_2 \\equiv -\\frac{5\\pi}{6} \\ [2\\pi]$.",
-          "Forme exponentielle de $z_2$ : $z_2 = 2 e^{-i\\frac{5\\pi}{6}}$."
+          "1) $|z_1| = \\sqrt{2}$, $\\cos\\theta = -\\frac{\\sqrt{2}}{2}$, $\\sin\\theta = \\frac{\\sqrt{2}}{2} \\implies z_1 = \\sqrt{2}\\,e^{i\\frac{3\\pi}{4}}$.",
+          "2) $|z_2| = 2$, $\\cos\\theta = -\\frac{\\sqrt{3}}{2}$, $\\sin\\theta = -\\frac{1}{2} \\implies z_2 = 2 e^{-i\\frac{5\\pi}{6}}$.",
+          "3) $-3 = 3 e^{i\\pi} \\implies z_3 = 3 e^{i\\left(\\pi + \\frac{\\pi}{4}\\right)} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Calcul de quotient et de puissance",
-        "enonce": "Soit les nombres complexes $a = 2 e^{i\\frac{\\pi}{3}}$ et $b = \\sqrt{2} e^{i\\frac{\\pi}{4}}$. Calculer sous forme exponentielle le produit $ab$, le quotient $\\frac{a}{b}$, ainsi que $a^6$.",
+        "titre": "Valeurs exactes de $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\sin\\left(\\frac{\\pi}{12}\\right)$",
+        "enonce": "On pose $z_1 = \\sqrt{3} + i$ et $z_2 = 1 + i$.\n1) Calculer $Z = \\frac{z_1}{z_2}$ sous forme algébrique puis sous forme exponentielle.\n2) En déduire les valeurs exactes de $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\sin\\left(\\frac{\\pi}{12}\\right)$.",
         "corrige_etapes": [
-          "Calcul du produit : $ab = (2 \\times \\sqrt{2}) e^{i(\\frac{\\pi}{3} + \\frac{\\pi}{4})} = 2\\sqrt{2} e^{i\\frac{7\\pi}{12}}$ en mettant au meme denominateur.",
-          "Calcul du quotient : $\\frac{a}{b} = \\frac{2}{\\sqrt{2}} e^{i(\\frac{\\pi}{3} - \\frac{\\pi}{4})} = \\sqrt{2} e^{i\\frac{\\pi}{12}}$.",
-          "Calcul de la puissance : $a^6 = (2 e^{i\\frac{\\pi}{3}})^6 = 2^6 e^{i 6 \\times \\frac{\\pi}{3}} = 64 e^{i 2\\pi}$.",
-          "Puisque $e^{i2\\pi} = 1$, on obtient $a^6 = 64$."
+          "1) Forme algébrique : $Z = \\frac{(\\sqrt{3} + i)(1 - i)}{2} = \\frac{(\\sqrt{3} + 1) - i(\\sqrt{3} - 1)}{2}$. Forme exponentielle : $z_1 = 2e^{i\\frac{\\pi}{6}}$ et $z_2 = \\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$, donc $Z = \\frac{2}{\\sqrt{2}}e^{i(\\frac{\\pi}{6} - \\frac{\\pi}{4})} = \\sqrt{2}\\,e^{-i\\frac{\\pi}{12}}$.",
+          "2) En identifiant parties réelles et imaginaires : $\\sqrt{2}\\cos\\left(-\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{3} + 1}{2} \\implies \\cos\\left(\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$, et $\\sqrt{2}\\sin\\left(-\\frac{\\pi}{12}\\right) = -\\frac{\\sqrt{3} - 1}{2} \\implies \\sin\\left(\\frac{\\pi}{12}\\right) = \\frac{\\sqrt{6} - \\sqrt{2}}{4}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Linéarisation trigonométrique",
-        "enonce": "Dans le cadre d'etudes de propagation d'ondes hertziennes a Thies, on souhaite lineariser l'expression $f(\\theta) = \\cos^3(\\theta)\\sin(\\theta)$. Utiliser les formules d'Euler pour exprimer $f(\\theta)$ en fonction de sinus multiples.",
+        "type": "Application",
+        "titre": "Calcul de puissances élevées par Moivre",
+        "enonce": "Calculer sous forme algébrique : $A = (1 + i)^{12}$ et $B = \\left(\\frac{1 + i\\sqrt{3}}{2}\\right)^{2025}$.",
         "corrige_etapes": [
-          "Rappel des formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
-          "On exprime le produit : $f(\\theta) = \\left(\\frac{e^{i\\theta} + e^{-i\\theta}}{2}\\right)^3 \\times \\left(\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}\\right)$.",
-          "Developpement du numerateur : $\\frac{1}{8 \\times 2i} (e^{i3\\theta} + 3e^{i\\theta} + 3e^{-i\\theta} + e^{-i3\\theta})(e^{i\\theta} - e^{-i\\theta})$.",
-          "On developpe le produit des parentheses : $(e^{i4\\theta} - e^{i2\\theta} + 3e^{i2\\theta} - 3 + 3 - 3e^{-i2\\theta} + e^{-i2\\theta} - e^{-i4\\theta}) = e^{i4\\theta} - e^{-i4\\theta} + 2(e^{i2\\theta} - e^{-i2\\theta})$.",
-          "En regroupant avec les sinus d'Euler : $f(\\theta) = \\frac{1}{16i} [2i\\sin(4\\theta) + 4i\\sin(2\\theta)] = \\frac{1}{8}\\sin(4\\theta) + \\frac{1}{4}\\sin(2\\theta)$."
+          "$1 + i = \\sqrt{2}\\,e^{i\\frac{\\pi}{4}} \\implies A = (\\sqrt{2})^{12} e^{i 3\\pi} = 2^6 (-1) = -64$.",
+          "$\\frac{1 + i\\sqrt{3}}{2} = e^{i\\frac{\\pi}{3}}$. Comme $2025 = 6 \\times 337 + 3$, $B = e^{i\\frac{2025\\pi}{3}} = e^{i 675\\pi} = e^{i\\pi} = -1$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Application géométrique et calculs complexes au Baccalauréat",
-        "enonce": "Le plan complexe est muni d'un repere orthonormal direct $(O, \\vec{u}, \\vec{v})$. On considere les points $A$, $B$ et $C$ d'affixes respectives $z_A = 2i$, $z_B = -\\sqrt{3} + i$ et $z_C = \\sqrt{3} + i$. \n1. Ecrire $z_A$, $z_B$ et $z_C$ sous forme exponentielle.\n2. Placer les points sur un schema etinterpreter la nature du triangle $ABC$.\n3. Calculer le rapport $\\frac{z_C - z_A}{z_B - z_A}$ et en deduire la nature precise du triangle $ABC$.",
+        "type": "Approfondissement",
+        "titre": "Linéarisation de $\\sin^4 x$ par les formules d’Euler",
+        "enonce": "Linéariser $\\sin^4 x$, puis en déduire la valeur de $\\int_0^{\\pi} \\sin^4 x\\,dx$.",
         "corrige_etapes": [
-          "1. Formes exponentielles : \n- Pour $z_A = 2i$ : module $2$, argument $\\frac{\\pi}{2}$, donc $z_A = 2 e^{i\\frac{\\pi}{2}}$.\n- Pour $z_B = -\\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{5\\pi}{6}$, donc $z_B = 2 e^{i\\frac{5\\pi}{6}}$.\n- Pour $z_C = \\sqrt{3} + i$ : module $\\sqrt{3+1} = 2$, argument $\\frac{\\pi}{6}$, donc $z_C = 2 e^{i\\frac{\\pi}{6}}$.",
-          "2. Schema : les trois points ont pour module 2, ils appartiennent au cercle de centre $O$ et de rayon 2.",
-          "3. Calcul du rapport : $z_C - z_A = \\sqrt{3} + i - 2i = \\sqrt{3} - i$.\n$z_B - z_A = -\\sqrt{3} + i - 2i = -\\sqrt{3} - i$.\nLe rapport $\\frac{\\sqrt{3} - i}{-\\sqrt{3} - i} = \\frac{2 e^{-i\\frac{\\pi}{6}}}{2 e^{-i\\frac{5\\pi}{6}}} = e^{i(\\frac{-\\pi}{6} - (-\\frac{5\\pi}{6}))} = e^{i\\frac{2\\pi}{3}}$.",
-          "Conclusion : Le module du rapport vaut 1 donc $AC = AB$, et l'argument vaut $\\frac{2\\pi}{3}$ donc le triangle $ABC$ est equilateral."
+          "$\\sin^4 x = \\left(\\frac{e^{ix} - e^{-ix}}{2i}\\right)^4 = \\frac{1}{16}\\left(e^{4ix} - 4e^{2ix} + 6 - 4e^{-2ix} + e^{-4ix}\\right)$.",
+          "$\\sin^4 x = \\frac{1}{16}\\left[2\\cos(4x) - 8\\cos(2x) + 6\\right] = \\frac{1}{8}\\cos(4x) - \\frac{1}{2}\\cos(2x) + \\frac{3}{8}$.",
+          "Sur $[0 ; \\pi]$, les intégrales de $\\cos(4x)$ et $\\cos(2x)$ sont nulles, donc $\\int_0^\\pi \\sin^4 x\\,dx = \\frac{3\\pi}{8}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Racines quatrièmes d’un complexe (type BAC S2)",
+        "enonce": "1) Résoudre dans $\\mathbb{C}$ l’équation $z^4 = -16$.\n2) Placer les 4 points images dans le plan complexe et préciser la nature du quadrilatère obtenu.",
+        "corrige_etapes": [
+          "1) $-16 = 16 e^{i\\pi} = 2^4 e^{i\\pi}$. On pose $z = r e^{i\\theta}$ : $r = 2$ et $\\theta_k = \\frac{\\pi}{4} + \\frac{k\\pi}{2}$ ($k \\in \\{0, 1, 2, 3\\}$).",
+          "Solutions : $z_0 = 2e^{i\\frac{\\pi}{4}} = \\sqrt{2} + i\\sqrt{2}$, $z_1 = 2e^{i\\frac{3\\pi}{4}} = -\\sqrt{2} + i\\sqrt{2}$, $z_2 = -\\sqrt{2} - i\\sqrt{2}$, $z_3 = \\sqrt{2} - i\\sqrt{2}$.",
+          "2) Les 4 points sont les sommets d’un carré inscrit dans le cercle de centre $O$ et de rayon $2$."
         ],
         "necessite_schema": true,
-        "description_schema": "Schema du plan complexe montrant le cercle de centre O et de rayon 2, avec les points A(2i), B(-\\sqrt{3}+i) et C(\\sqrt{3}+i) formant un triangle equilateral inscrit."
+        "description_schema": "Carré inscrit dans le cercle de centre O et de rayon 2 aux angles pi/4, 3pi/4, -3pi/4 et -pi/4."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Angle moitié et module/argument de $1 + e^{i\\theta}$ (type BAC S1)",
+        "enonce": "Soit $\\theta \\in ]0 ; 2\\pi[$. On pose $Z = 1 - e^{i\\theta}$.\n1) Factoriser $Z$ par $e^{i\\frac{\\theta}{2}}$ et montrer que $Z = 2\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\left(\\frac{\\theta - \\pi}{2}\\right)}$.\n2) Comme $\\theta \\in ]0 ; 2\\pi[$, quel est le signe de $\\sin\\left(\\frac{\\theta}{2}\\right)$ ? En déduire le module et un argument de $Z$.",
+        "corrige_etapes": [
+          "1) $Z = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} - e^{i\\frac{\\theta}{2}}\\right) = e^{i\\frac{\\theta}{2}}\\left(-2i\\sin\\frac{\\theta}{2}\\right)$. Comme $-i = e^{-i\\frac{\\pi}{2}}$, on obtient $Z = 2\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\left(\\frac{\\theta - \\pi}{2}\\right)}$.",
+          "2) Puisque $0 < \\frac{\\theta}{2} < \\pi$, on a $\\sin\\left(\\frac{\\theta}{2}\\right) > 0$. Ainsi $|Z| = 2\\sin\\left(\\frac{\\theta}{2}\\right)$ et $\\arg(Z) \\equiv \\frac{\\theta - \\pi}{2} \\pmod{2\\pi}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'argument principal du nombre complexe $z = -1$ ?",
+        "question": "Quel est le module de $e^{i\\theta}$ pour tout réel $\\theta$ ?",
         "options": [
-          "0",
-          "\\frac{\\pi}{2}",
-          "\\pi",
-          "-\\frac{\\pi}{2}"
+          "$\\theta$",
+          "$0$",
+          "$1$",
+          "$e$"
         ],
         "correctIndex": 2,
-        "explanation": "Le nombre $-1$ est sur l'axe reel negatif, son image a pour abscisse $-1$ et ordonnee $0$, son argument principal est donc $\\pi$."
+        "explanation": "$|e^{i\\theta}| = \\sqrt{\\cos^2\\theta + \\sin^2\\theta} = 1$."
       },
       {
-        "question": "Si $z_1 = r_1 e^{i\\theta_1}$ et $z_2 = r_2 e^{i\\theta_2}$, que vaut l'argument du produit $z_1 z_2$ ?",
+        "question": "Quelle est la forme exponentielle de $-i$ ?",
         "options": [
-          "\\theta_1 \\times \\theta_2",
-          "\\theta_1 + \\theta_2",
-          "\\theta_1 - \\theta_2",
-          "\\frac{\\theta_1}{\\theta_2}"
+          "$e^{i\\frac{\\pi}{2}}$",
+          "$e^{-i\\frac{\\pi}{2}}$",
+          "$e^{i\\pi}$",
+          "$-e^{i\\frac{\\pi}{2}}$"
         ],
         "correctIndex": 1,
-        "explanation": "Par les proprietes de la fonction exponentielle, $z_1 z_2 = r_1 r_2 e^{i(\\theta_1 + \\theta_2)}$, l'argument est donc la somme des arguments."
+        "explanation": "$\\cos(-\\pi/2) + i\\sin(-\\pi/2) = 0 - i = -i$."
       },
       {
-        "question": "Que vaut la quantite $e^{i\\pi}$ selon la formule d'Euler ?",
+        "question": "Quelle est la forme exponentielle de $-5 e^{i\\frac{\\pi}{6}}$ ?",
         "options": [
-          "1",
-          "i",
-          "-1",
-          "-i"
+          "$-5 e^{i\\frac{\\pi}{6}}$",
+          "$5 e^{-i\\frac{\\pi}{6}}$",
+          "$5 e^{-i\\frac{5\\pi}{6}}$",
+          "$5 e^{i\\frac{5\\pi}{6}}$"
         ],
         "correctIndex": 2,
-        "explanation": "$e^{i\\pi} = \\cos(\\pi) + i\\sin(\\pi) = -1 + i(0) = -1$, ce qui constitue l'identite d'Euler celebre."
+        "explanation": "$-5 e^{i\\frac{\\pi}{6}} = 5 e^{i(\\pi + \\frac{\\pi}{6})} = 5 e^{i\\frac{7\\pi}{6}} = 5 e^{-i\\frac{5\\pi}{6}}$."
       },
       {
-        "question": "Quelle est la formule de Moivre correcte pour tout entier $n$ ?",
+        "question": "Si $\\arg(z) \\equiv \\frac{\\pi}{4}$ et $\\arg(z') \\equiv \\frac{\\pi}{6}$, que vaut $\\arg\\left(\\frac{z}{z'}\\right)$ ?",
         "options": [
-          "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)",
-          "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta^n) + i\\sin(\\theta^n)",
-          "(\\cos(\\theta) + i\\sin(\\theta))^n = n\\cos(\\theta) + in\\sin(\\theta)",
-          "(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(\\theta) - i\\sin(n\\theta)"
-        ],
-        "correctIndex": 0,
-        "explanation": "La formule de Moivre indique que la puissance $n$-ieme d'un nombre complexe de module 1 eleve son argument en le multipliant par $n$."
-      },
-      {
-        "question": "Comment s'exprime $\\cos(\\theta)$ a l'aide des exponentielles complexes (formule d'Euler) ?",
-        "options": [
-          "\\frac{e^{i\\theta} - e^{-i\\theta}}{2}",
-          "\\frac{e^{i\\theta} + e^{-i\\theta}}{2}",
-          "\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}",
-          "e^{i\\theta} + e^{-i\\theta}"
+          "$\\frac{5\\pi}{12}$",
+          "$\\frac{\\pi}{12}$",
+          "$-\\frac{\\pi}{12}$",
+          "$\\frac{3}{2}$"
         ],
         "correctIndex": 1,
-        "explanation": "Par definition, $\\cos(\\theta)$ est la partie reelle de $e^{i\\theta}$, soit la demi-somme de $e^{i\\theta}$ et $e^{-i\\theta}$."
+        "explanation": "$\\arg(z/z') \\equiv \\frac{\\pi}{4} - \\frac{\\pi}{6} = \\frac{\\pi}{12} \\pmod{2\\pi}$."
       },
       {
-        "question": "Quel est le module du nombre complexe $z = 3 e^{-i\\frac{\\pi}{4}}$ ?",
+        "question": "Quelle est la formule d’Euler pour $\\sin\\theta$ ?",
         "options": [
-          "-3",
-          "\\frac{\\pi}{4}",
-          "3",
-          "1"
+          "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$",
+          "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2}$",
+          "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$",
+          "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}$"
         ],
         "correctIndex": 2,
-        "explanation": "Dans l'ecriture exponentielle $r e^{i\\theta}$, le nombre reel positif $r$ represente directement le module, donc ici $r = 3$."
+        "explanation": "Ne jamais oublier le $i$ au dénominateur : $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$."
+      },
+      {
+        "question": "Que donne la formule de Moivre pour $(\\cos\\theta + i\\sin\\theta)^4$ ?",
+        "options": [
+          "$\\cos^4\\theta + i\\sin^4\\theta$",
+          "$4(\\cos\\theta + i\\sin\\theta)$",
+          "$\\cos(4\\theta) + i\\sin(4\\theta)$",
+          "$\\cos(4\\theta) - i\\sin(4\\theta)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$."
+      },
+      {
+        "question": "Combien l’équation $z^5 = 1$ possède-t-elle de solutions distinctes dans $\\mathbb{C}$ ?",
+        "options": [
+          "$1$",
+          "$2$",
+          "$5$",
+          "Une infinité"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’équation $z^n = 1$ possède exactement $n$ solutions distinctes dans $\\mathbb{C}$."
+      },
+      {
+        "question": "Que vaut la somme $1 + j + j^2$ où $j = e^{i\\frac{2\\pi}{3}}$ ?",
+        "options": [
+          "$1$",
+          "$0$",
+          "$3$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La somme de toutes les racines $n$-ièmes de l’unité ($n \\ge 2$) est toujours nulle."
+      },
+      {
+        "question": "Quelle est la forme exponentielle de $1 + i$ ?",
+        "options": [
+          "$2 e^{i\\frac{\\pi}{4}}$",
+          "$\\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$",
+          "$\\sqrt{2}\\,e^{-i\\frac{\\pi}{4}}$",
+          "$e^{i\\frac{\\pi}{4}}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$|1 + i| = \\sqrt{2}$ et $\\cos\\theta = \\sin\\theta = \\frac{\\sqrt{2}}{2} \\implies \\theta = \\frac{\\pi}{4}$."
+      },
+      {
+        "question": "Quel est un argument de $\\bar{z}$ si $\\arg(z) \\equiv \\frac{\\pi}{3} \\pmod{2\\pi}$ ?",
+        "options": [
+          "$\\frac{\\pi}{3}$",
+          "$-\\frac{\\pi}{3}$",
+          "$\\frac{4\\pi}{3}$",
+          "$\\frac{2\\pi}{3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\arg(\\bar{z}) \\equiv -\\arg(z) \\equiv -\\frac{\\pi}{3} \\pmod{2\\pi}$."
+      },
+      {
+        "question": "Que vaut $e^{i\\pi} + 1$ ?",
+        "options": [
+          "$2$",
+          "$0$",
+          "$2i$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$e^{i\\pi} = \\cos\\pi + i\\sin\\pi = -1$, donc $e^{i\\pi} + 1 = 0$ (identité d’Euler)."
+      },
+      {
+        "question": "Quel polygone forment les images des racines $6$-ièmes de l’unité ?",
+        "options": [
+          "Un carré",
+          "Un pentagone régulier",
+          "Un hexagone régulier",
+          "Un triangle équilatéral"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les $6$ racines $6$-ièmes de l’unité forment un hexagone régulier inscrit dans le cercle unité."
       }
     ],
     "fiche_memo": [
-      "Forme trigonometrique : $z = r(\\cos(\\theta) + i\\sin(\\theta))$ avec $r > 0$.",
-      "Forme exponentielle : $z = r e^{i\\theta}$ ou $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$.",
-      "Produit et quotient : $\\arg(z_1 z_2) \\equiv \\arg(z_1) + \\arg(z_2) \\ [2\\pi]$ et $\\arg\\left(\\frac{z_1}{z_2}\\right) \\equiv \\arg(z_1) - \\arg(z_2) \\ [2\\pi]$.",
-      "Forme de Moivre : $(\\cos(\\theta) + i\\sin(\\theta))^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
-      "Formules d'Euler : $\\cos(\\theta) = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin(\\theta) = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$.",
-      "Conjugue et exponentielle : $\\bar{z} = r e^{-i\\theta}$ et $|z|^2 = z\\bar{z}$."
+      "Forme exponentielle : $z = r e^{i\\theta} = r(\\cos\\theta + i\\sin\\theta)$ avec $r = |z| > 0$, $\\cos\\theta = \\frac{a}{r}$, $\\sin\\theta = \\frac{b}{r}$.",
+      "Valeurs clés : $1 = e^{i0}$, $-1 = e^{i\\pi}$, $i = e^{i\\frac{\\pi}{2}}$, $-i = e^{-i\\frac{\\pi}{2}}$.",
+      "Arguments : $\\arg(zz') = \\arg z + \\arg z'$, $\\arg(z/z') = \\arg z - \\arg z'$, $\\arg(z^n) = n\\arg z$, $\\arg(\\bar{z}) = -\\arg z$.",
+      "Moivre : $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+      "Euler : $\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$ (pour linéariser).",
+      "Racines $n$-ièmes de $R e^{i\\alpha}$ : $z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ ($k = 0, \\dots, n - 1$)."
     ],
     "lexique": [
       {
-        "terme": "Argument",
-        "definition": "Mesure en radians de l'angle oriente entre le vecteur unitaire reel et le vecteur image d'un nombre complexe non nul."
+        "terme": "Argument $\\arg(z)$",
+        "definition": "Mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$ pour $z \\neq 0$, définie modulo $2\\pi$."
       },
       {
         "terme": "Forme exponentielle",
-        "definition": "Ecriture d'un nombre complexe non nul sous la forme $r e^{i\\theta}$ ou $r$ est le module et $\\theta$ l'argument."
+        "definition": "Écriture $z = r e^{i\\theta}$ avec $r > 0$ (module) et $\\theta \\in \\mathbb{R}$ (argument)."
       },
       {
         "terme": "Formule de Moivre",
-        "definition": "Relation liant les puissances entieres d'un nombre complexe de module 1 a la multiplication de son argument."
+        "definition": "Identité $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$ pour tout $n \\in \\mathbb{Z}$."
       },
       {
-        "terme": "Formules d'Euler",
-        "definition": "Identites exprimant les fonctions trigonometriques $\\cos$ et $\\sin$ a l'aide d'exponentielles imaginaires pures."
+        "terme": "Formules d’Euler",
+        "definition": "Expressions de $\\cos\\theta$ et $\\sin\\theta$ à l’aide de $e^{i\\theta}$ et $e^{-i\\theta}$."
       },
       {
-        "terme": "Linearisation",
-        "definition": "Operation trigonometrique consistant a transformer un produit de puissances de $\\cos$ et $\\sin$ en une somme de sinus ou cosinus d'arcs multiples."
+        "terme": "Linéarisation",
+        "definition": "Transformation d’une puissance $\\cos^n x$ ou $\\sin^n x$ en somme de $\\cos(kx)$ et $\\sin(kx)$."
       },
       {
-        "terme": "Module",
-        "definition": "Distance séparant l'origine du plan complexe du point image associe au nombre complexe."
+        "terme": "Racines $n$-ièmes de l’unité",
+        "definition": "Les $n$ solutions $e^{i\\frac{2k\\pi}{n}}$ de $z^n = 1$, sommets d’un polygone régulier à $n$ côtés."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Piège",
+        "front": "Pourquoi $-3 e^{i\\frac{\\pi}{4}}$ n’est-il PAS une forme exponentielle ?",
+        "back": "Parce que le module doit être STRICTEMENT POSITIF : $-3 e^{i\\frac{\\pi}{4}} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$."
+      },
+      {
+        "tag": "Euler",
+        "front": "Quelles sont les deux formules d’Euler ?",
+        "back": "$\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$."
+      },
+      {
+        "tag": "Moivre",
+        "front": "Comment exprimer $\\cos(3\\theta)$ avec Moivre ?",
+        "back": "On prend la partie réelle de $(\\cos\\theta + i\\sin\\theta)^3$ : $\\cos(3\\theta) = 4\\cos^3\\theta - 3\\cos\\theta$."
+      },
+      {
+        "tag": "Angle moitié",
+        "front": "Comment factoriser $1 + e^{i\\theta}$ ?",
+        "back": "$1 + e^{i\\theta} = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}$."
+      },
+      {
+        "tag": "Racines n-ièmes",
+        "front": "Quelles sont les $n$ solutions de $z^n = R e^{i\\alpha}$ ($R > 0$) ?",
+        "back": "$z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$."
+      },
+      {
+        "tag": "Unité",
+        "front": "Que vaut la somme des $n$ racines $n$-ièmes de l’unité ($n \\ge 2$) ?",
+        "back": "Toujours $0$ (car $\\frac{1 - \\omega^n}{1 - \\omega} = 0$)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Analyse et Geometrie",
-    "resume_court": "Approfondissement des nombres complexes : etude detaillee de l'argument, de la forme exponentielle, et application des formules de Moivre et d'Euler pour la resolution d'exercices et la linearisation."
+    }
   },
   {
     "id": "tle-maths-14-complexes-geometrie",
