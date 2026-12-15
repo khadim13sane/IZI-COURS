@@ -6,177 +6,430 @@
   "numero_chapitre": 10,
   "titre_chapitre": "Méthodologie du Bac : le résumé de texte",
   "duree_heures": 4,
+  "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+  "resume_court": "Méthodologie officielle du Sujet 1 du Baccalauréat sénégalais (séries L et S) : règles strictes du résumé de texte au quart (± 10 %), fidélité à l’énonciation, techniques de reformulation sans commentaire personnel, décompte exact des mots et articulation avec la discussion.",
   "objectifs_pedagogiques": [
-    "Dégager la structure logique et l’enchaînement des idées d’un texte argumentatif",
-    "Reformuler avec concision en respectant le système d’énonciation de l’auteur",
-    "Respecter scrupuleusement la marge de mots autorisée"
+    "Appliquer les règles officielles du résumé au Baccalauréat sénégalais : réduction au quart avec marge de tolérance de ± 10 %, neutralité absolue et fidélité énonciative",
+    "Dégager la structure argumentative, la thèse et les articulations logiques d’un texte d’idées",
+    "Reformuler avec concision et exactitude en éliminant les exemples illustratifs, les digressions et le collage de phrases",
+    "Maîtriser les règles officielles de décompte des mots (apostrophes, traits d’union, sigles, nombres) pour éviter toute pénalité",
+    "Articuler efficacement le résumé, les questions de vocabulaire éventuelles et la discussion finale du Sujet 1"
   ],
   "prerequis": [
-    "Maîtrise de la lecture analytique",
-    "Identification des connecteurs logiques",
-    "Connaissance des registres de langue"
+    "Maîtrise de la lecture analytique et du repérage des connecteurs logiques",
+    "Connaissance des procédés de nominalisation et de réduction syntaxique",
+    "Pratique de la rédaction d’une discussion argumentée structurée"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Au Baccalauréat sénégalais, un texte support compte 400 mots et la consigne impose un résumé au quart avec une marge de tolérance de ± 10 %. Quelle est la fourchette exacte autorisée ?",
+      "options": [
+        "Entre 80 et 120 mots",
+        "Entre 90 et 110 mots",
+        "Entre 95 et 105 mots",
+        "Exactement 100 mots sans aucune marge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le quart de 400 mots est 100 mots. Une marge de ± 10 % autour de 100 mots donne exactement ± 10 mots, soit entre 90 et 110 mots."
+    },
+    {
+      "question": "Si l’auteur du texte support emploie la première personne (« Je constate que nos écoles... »), comment devez-vous rédiger votre résumé ?",
+      "options": [
+        "À la troisième personne : « L’auteur constate que ses écoles... »",
+        "À la première personne également : « Je constate que nos écoles... » (en reformulant)",
+        "À la deuxième personne du pluriel : « Vous constatez que... »",
+        "Uniquement à l’infinitif sans aucun pronom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le résumé doit respecter scrupuleusement le système d’énonciation du texte original : on parle à la place de l’auteur, jamais à propos de lui."
+    },
+    {
+      "question": "Selon les règles officielles de décompte typographique au Baccalauréat, combien de mots compte le segment « aujourd’hui, l’école s’est transformée » ?",
+      "options": [
+        "4 mots",
+        "6 mots",
+        "5 mots",
+        "8 mots"
+      ],
+      "correctIndex": 1,
+      "explanation": "On compte chaque unité séparée par un espace ou une apostrophe grammaticale : « aujourd’hui » (1 mot lexicalisé) + « l’ » (2) + « école » (3) + « s’ » (4) + « est » (5) + « transformée » (6) = 6 mots."
+    }
   ],
   "sections": [
     {
-      "titre": "Les quatre règles d’or du résumé",
+      "titre": "1. Les lois impératives du résumé au Baccalauréat sénégalais",
       "explication_complete": [
-        "Le résumé de texte au baccalauréat est un exercice d'analyse et de synthèse qui évalue la capacité de l'élève à comprendre un texte argumentatif et à en restituer l'essentiel sans trahir la pensée de l'auteur. La première règle fondamentale est l'objectivité absolue : le candidat doit s'interdire tout commentaire personnel, toute critique, qu'elle soit positive ou négative, et toute adhésion ou rejet explicite des thèses soutenues dans le texte.",
-        "La deuxième règle concerne le respect du système d'énonciation. Le résumé doit être rédigé à la même personne que le texte original. Si l'auteur emploie la première personne du singulier, le rédacteur du résumé doit également utiliser le 'je'. Transformer un texte subjectif en un résumé à la troisième personne constitue une faute méthodologique majeure.",
-        "La troisième règle est la fidélité à la structure et à la progression logique du texte. Le résumé n'est pas un collage de phrases éparpillées, mais une réduction proportionnelle qui suit pas à pas le mouvement de la pensée de l'auteur, en respectant l'ordre des idées.",
-        "Enfin, la quatrième règle est la concision et le respect du volume imposé. Le résumé exige l'élimination des exemples, des illustrations, des citations trop longues, des redondances et des figures de style superflues pour ne conserver que l'ossature argumentative."
+        "Au Baccalauréat sénégalais (séries L et S), le Sujet 1 propose un texte argumentatif contemporain — souvent consacré aux grands enjeux culturels, éducatifs, scientifiques, écologiques ou civiques en Afrique et dans le monde — suivi d’un résumé de texte (généralement noté sur 8 ou 10 points) et d’une discussion (généralement notée sur 10 ou 12 points). Le résumé n’est ni un compte rendu, ni un commentaire, ni un collage de citations : c’est une réduction fidèle, cohérente et autonome du texte original.",
+        "Quatre lois absolues gouvernent l’exercice. Premièrement, la réduction proportionnelle au quart (1/4) avec une marge de tolérance de plus ou moins 10 % (sauf indication contraire de l’énoncé). Si le texte comporte 480 mots, le quart est de 120 mots, et la fourchette légale s’étend de 108 à 132 mots (120 − 12 = 108 ; 120 + 12 = 132). Tout dépassement ou déficit hors de cette marge entraîne une pénalité automatique sur la note, proportionnelle à l’écart constaté.",
+        "Deuxièmement, la fidélité stricte au système d’énonciation : le candidat se glisse intégralement dans la voix de l’auteur. Si le texte est écrit au « je », le résumé emploie le « je » ; s’il utilise le « nous » ou le « on », le résumé conserve ce même pronom et les mêmes temps verbaux dominants. Il est formellement interdit d’employer des formules métatextuelles de compte rendu telles que « L’auteur affirme que... », « Dans ce texte, nous voyons que... » ou « L’écrivain conclut en disant que... ».",
+        "Troisièmement, la neutralité et l’objectivité totales : aucun jugement personnel, aucune critique, aucune adhésion enthousiaste et aucun ajout extérieur ne doivent apparaître dans le résumé (votre opinion personnelle est strictement réservée à la partie Discussion). Quatrièmement, le respect scrupuleux de l’ordre logique du texte : le résumé suit le fil exact de l’argumentation originale, du début à la fin, sans bouleverser l’ordre des paragraphes ni inverser la thèse et les arguments."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les impératifs du résumé",
-          "contenu": "Pas de jugement de valeur, conservation de la personne grammaticale initiale, respect de l'ordre des parties, et élimination des illustrations au profit des concepts fondamentaux."
+          "titre": "Les 4 commandements du résumé au Bac Sénégal",
+          "contenu": "1. Réduire au 1/4 avec une marge stricte de ± 10 %. 2. Garder exactement la personne et la tonalité de l’auteur (zéro « L’auteur dit que »). 3. Respecter l’ordre exact des idées et la logique argumentative. 4. Bannir tout commentaire personnel et toute information absente du texte."
         },
         {
           "type": "ATTENTION",
-          "titre": "Pièges à éviter",
-          "contenu": "Ne jamais utiliser les expressions 'L'auteur pense que...' ou 'Dans ce texte, on voit que...'. Le résumé doit se substituer directement au texte original comme si le rédacteur en était l'auteur condensé."
+          "titre": "L’erreur fatale : confondre résumé et compte rendu",
+          "contenu": "Écrire « Dans le premier paragraphe, l’auteur explique que... puis il ajoute que... » transforme votre résumé en compte rendu et vous fait perdre immédiatement plusieurs points. Le résumé doit pouvoir se lire directement comme une version condensée écrite par l’auteur lui-même."
         }
       ],
-      "formules": [
-        "Volume final = Volume initial / 4 (généralement avec une marge de plus ou moins 10 pourcent)"
-      ]
+      "formules": []
     },
     {
-      "titre": "Technique de contraction et comptage des mots",
+      "titre": "2. Dégager l’ossature argumentative : tri entre essentiel et accessoire",
       "explication_complete": [
-        "La technique de la contraction textuelle repose sur un balisage rigoureux du texte source. Lors de la première lecture, il s'agit de repérer la thèse de l'auteur, le problème posé et les grands axes argumentatifs. La seconde lecture permet de souligner les mots-clés et d'éliminer les éléments périphériques.",
-        "Pour condenser un paragraphe, on procède par nominalisation, par la transformation de propositions subordonnées en groupes nominaux, ou par la substitution de listes d'exemples par un terme générique. Par exemple, si l'auteur cite Dakar, Thiès et Saint-Louis pour illustrer l'urbanisation galopante, le résumé se contentera de mentionner 'les centres urbains'.",
-        "Le comptage des mots obéit à des conventions typographiques strictes fixées par l'Office du Baccalauréat. Tout mot séparé par un espace compte pour un. Les mots composés reliés par un trait d'union comptent généralement pour un seul mot, de même que les contractions avec apostrophe (l'homme = un mot, c'est = un mot)."
+        "La principale difficulté du résumé ne réside pas dans l’écriture, mais dans le tri rigoureux des informations avant de rédiger. Un texte argumentatif de 400 à 600 mots mêle en permanence des idées directrices indispensables et des développements secondaires destinés à illustrer, nuancer ou amplifier. Pour réussir la réduction au quart sans trahir la pensée de l’auteur, il faut opérer une véritable radiographie logique du texte.",
+        "Commencez par numéroter les paragraphes et entourer tous les connecteurs logiques (d’abord, mais, pourtant, en effet, car, dès lors, certes, en somme). Ces mots-outils dessinent l’architecture réelle du texte : ils indiquent où commence une concession, où s’opère une réfutation, où intervient une cause ou une conséquence. Regroupez ensuite les paragraphes qui développent une même étape du raisonnement afin de dégager deux, trois ou quatre grands mouvements.",
+        "À l’intérieur de chaque mouvement, distinguez soigneusement ce qui doit être conservé et ce qui doit être éliminé. On conserve impérativement : la thèse principale, les arguments clés, les nuances majeures (concessions, restrictions) et les liens logiques entre eux. On supprime en revanche : les exemples purement illustratifs, les anecdotes développées, les chiffres détaillés (sauf s’ils fondent à eux seuls l’argument principal, auquel cas on les synthétise par une formule comme « la majorité » ou « un essor massif »), les citations ornementales, les répétitions et les parenthèses digressives.",
+        "Une vigilance particulière s’impose pour les exemples à valeur argumentative : lorsqu’une idée n’est exprimée qu’à travers un exemple concret ou une métaphore centrale, il ne faut pas la supprimer purement et simplement, mais en abstraire le concept général. Par exemple, si un texte énumère « le mil, le sorgho, l’arachide et le niébé menacés par le manque de pluie », le résumé condensera efficacement par « les cultures vivrières et de rente menacées par la sécheresse »."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Méthode de rédaction en trois étapes",
-          "contenu": "1. Repérage des articulations logiques et des thématiques. 2. Rédaction d'un brouillon en reformulant chaque partie avec ses propres mots. 3. Comptage rigoureux et ajustement pour respecter scrupuleusement la consigne chiffrée."
+          "titre": "Calculer un budget de mots proportionnel par partie",
+          "contenu": "Si le texte fait 400 mots (résumé cible : 100 mots) et comporte trois mouvements de 120, 160 et 120 mots, allouez environ 30 mots au premier mouvement, 40 au deuxième et 30 au troisième. Cette proportionnalité évite de dépenser 70 mots sur le début et de bâcler la conclusion."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Éliminer une énumération par un terme générique (hyperonyme)",
+          "contenu": "Texte original (24 mots) : « Qu’ils soient médecins à Dakar, ingénieurs à Saint-Louis, enseignants à Ziguinchor ou chercheurs à l’étranger, les diplômés sénégalais aspirent à servir leur pays. »\nCondensation (10 mots) : « Les cadres sénégalais, au pays comme à l’étranger, veulent servir. » (Gain : 14 mots sans perte de sens.)"
         }
       ],
-      "formules": [
-        "Nombre de mots autorisés = Nombre indicatif - (Nombre indicatif * 0.10) à Nombre indicatif + (Nombre indicatif * 0.10)"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Techniques de reformulation concise et règles exactes de décompte des mots",
+      "explication_complete": [
+        "Le résumé exige une reformulation personnelle : recopier des phrases entières du texte (le « collage » ou « montage ») est lourdement sanctionné, car cela ne prouve pas que le candidat a compris le texte. Toutefois, reformuler ne signifie pas non plus remplacer abusivement les mots-clés ou les concepts techniques indispensables (comme « démocratie », « biodiversité », « francophonie » ou « urbanisation ») par des synonymes approximatifs ou maladroits. On conserve les concepts clés, mais on reconstruit entièrement la syntaxe des phrases.",
+        "Quatre procédés grammaticaux permettent de gagner de précieux mots tout en rendant le style dense et élégant : la nominalisation (transformer une proposition subordonnée en groupe nominal : « parce que les prix augmentent sans cesse » -> « face à l’inflation »), l’emploi de termes génériques ou hyperonymes pour résumer une énumération, la réduction des propositions relatives par un adjectif ou un participe (« les élèves qui travaillent avec régularité » -> « les élèves assidus »), et l’usage de verbes précis et forts à la place de locutions verbales lourdes (« prendre la décision de partir » -> « décider de partir »).",
+        "Une fois le brouillon rédigé, le décompte exact des mots est une étape décisive. Selon la convention typographique appliquée dans les corrections du Baccalauréat : est considéré comme un mot tout ensemble de lettres séparé par un espace, une apostrophe grammaticale ou un trait d’union de séparation syntaxique. Ainsi, « l’école » compte pour 2 mots (l’ + école), « qu’il » = 2 mots, « c’est-à-dire » = 4 mots, « y a-t-il » = 3 mots (le « t » euphonique dans « a-t-il » ne compte généralement pas ou compte selon les grilles ; par prudence, restez toujours au centre de la fourchette plutôt qu’aux bornes extrêmes !).",
+        "Pour les mots composés lexicalisés avec trait d’union (« grand-père », « arc-en-ciel », « aujourd’hui »), les usages tolèrent 1 mot (ou 2/3 selon le trait d’union), mais les sigles (« UEMOA », « ONU »), les dates (« 2025 ») et les nombres en chiffres (« 150 ») comptent pour 1 mot chacun. La meilleure sécurité consiste à viser la cible exacte (le quart pile) et à indiquer honnêtement le nombre exact de mots comptés à la fin du résumé, sans jamais tricher sur le total."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Repères rapides de décompte des mots au Bac",
+          "contenu": "Élision avec apostrophe (l’homme, d’abord, s’il, qu’on) = 2 mots. Mots avec trait d’union syntaxique (peut-être, c’est-à-dire, dit-il) = 2 à 4 mots selon les composants. Aujourd’hui = 1 mot. Sigle (CEDEAO) ou date (1960) ou nombre en chiffres (25 %) = 1 mot (ou 2 avec %). Toujours noter le total exact sous le résumé."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais falsifier le nombre de mots indiqué",
+          "contenu": "Indiquer « 105 mots » alors que votre résumé en compte réellement 135 est immédiatement repéré par le correcteur, qui compte systématiquement les copies douteuses. La fausse déclaration aggrave la pénalité de dépassement."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Articuler le résumé et la discussion dans le Sujet 1 du Baccalauréat",
+      "explication_complete": [
+        "Au Baccalauréat sénégalais, le résumé est presque toujours accompagné d’une seconde partie : la discussion (parfois précédée d’une ou deux questions de vocabulaire en contexte). Cette discussion porte sur une thèse, une formule ou un problème soulevé par le texte support. Comprendre l’articulation entre les deux exercices est essentiel pour optimiser sa note sur 20 et gérer sereinement les quatre heures d’épreuve.",
+        "Sur le plan méthodologique, résumé et discussion obéissent à des règles exactement opposées qu’il ne faut jamais mélanger. Dans le résumé, le candidat s’efface totalement derrière l’auteur, respecte son « je », n’ajoute aucun exemple extérieur et s’interdit toute critique. Dans la discussion, au contraire, le candidat reprend pleinement sa liberté intellectuelle : il examine d’un œil critique l’affirmation de l’auteur, mobilise sa propre culture générale et littéraire, et construit une argumentation personnelle nuancée.",
+        "La discussion suit la même structure rigoureuse qu’une dissertation, sur un format adapté (environ deux à trois pages manuscrites). Elle comprend : une introduction (amorce contextualisée, rappel de la thèse ou de la citation de l’auteur, formulation de la problématique, annonce du plan), un développement structuré en deux ou trois parties équilibrées (souvent plan dialectique : 1. Ce qui valide la pensée de l’auteur ; 2. Les limites, nuances ou contre-arguments ; et éventuellement un dépassement synthétique), illustré par des exemples précis extérieurs au texte support, et une conclusion (bilan, réponse claire à la problématique, ouverture).",
+        "Côté gestion du temps sur 4 heures : consacrez environ 1 h 30 au résumé (25 min de lecture analytique et plan du texte, 35 min de rédaction au brouillon et ajustement du décompte, 25 min de mise au propre et recomptage exact, 5 min de vérification), puis 2 h 15 à la discussion (30 min d’analyse du sujet et plan détaillé, 1 h 30 de rédaction, 15 min de relecture globale de toute la copie). Ne négligez jamais la discussion : elle pèse souvent autant, voire davantage, que le résumé dans le barème final."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Répartition idéale du temps sur le Sujet 1 (4 heures)",
+          "contenu": "0h00–0h25 : Lecture active du texte, découpage logique et tri des idées. 0h25–1h05 : Brouillon du résumé, reformulation et ajustement au 1/4 pile. 1h05–1h30 : Mise au propre du résumé et comptage précis. 1h30–2h00 : Plan détaillé et exemples de la discussion. 2h00–3h45 : Rédaction de la discussion. 3h45–4h00 : Relecture orthographique complète."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Indépendance des exemples dans la discussion",
+          "contenu": "Dans la discussion, évitez de vous contenter de répéter les arguments et exemples du texte que vous venez de résumer. Montrez votre culture en puisant dans les œuvres littéraires du programme, l’histoire africaine et mondiale, les sciences et l’actualité."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Remplacement des illustrations par des concepts",
-      "enonce": "Dans un texte traitant de l'économie informelle à Dakar, l'auteur écrit : 'Qu'il s'agisse des vendeurs à la sauvette du marché Sandaga, des cantines improvisées des Parcelles Assainies ou des ateliers de mécanique informels de Pikine, la débrouillardise est devenue le moteur de la survie urbaine.' Reformulez cette phrase en un seul groupe nominal synthétique.",
+      "titre": "Calculer une fourchette de mots et pratiquer le décompte exact",
+      "enonce": "1) Un texte du Baccalauréat comporte 520 mots. La consigne demande un résumé au quart avec une marge de tolérance de ± 10 %. Calculez le nombre cible exact, la marge autorisée, le minimum et le maximum de mots acceptés.\n2) Comptez le nombre exact de mots dans la phrase suivante selon les règles du Bac : « L’école d’aujourd’hui n’est-elle pas le meilleur levier pour bâtir l’avenir de l’Afrique ? »",
       "corrige_etapes": [
-        "Identifier l'élément commun à toutes ces illustrations géographiques et professionnelles.",
-        "Constater qu'il s'agit des acteurs de l'économie informelle urbaine.",
-        "Proposer la reformulation : 'Les activités de l'économie informelle urbaine constituent le moteur de la survie.'"
+        "Étape 1 (Calcul de la fourchette) : Quart de 520 mots = 520 / 4 = 130 mots (cible idéale). Marge de 10 % de 130 = 13 mots. Minimum autorisé = 130 − 13 = 117 mots. Maximum autorisé = 130 + 13 = 143 mots. Le résumé doit donc impérativement contenir entre 117 et 143 mots.",
+        "Étape 2 (Décompte mot à mot) : L’ (1) école (2) d’ (3) aujourd’hui (4) n’ (5) est (6) elle (7) pas (8) le (9) meilleur (10) levier (11) pour (12) bâtir (13) l’ (14) avenir (15) de (16) l’ (17) Afrique (18). Remarque : « aujourd’hui » compte pour 1 mot (mot lexicalisé) ; chaque article ou particule élidée (L’, d’, n’, l’, l’) compte pour 1 mot ; « est-elle » compte pour 2 mots (verbe + pronom sujet inversé). Total : 18 mots."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Suppression des redondances argumentatives",
-      "enonce": "Soit le passage suivant : 'La culture traditionnelle se meurt, elle dépérit chaque jour un peu sous nos yeux, terrassée par l'invasion des technologies importées qui détruisent irrémédiablement nos valeurs ancestrales.' Réduisez ce segment en éliminant les pléonasmes.",
+      "type": "Application",
+      "titre": "Corriger les fautes méthodologiques d’un brouillon de résumé",
+      "enonce": "Texte original (48 mots) : « Je crois fermement que la lecture de romans reste irremplaçable pour notre jeunesse. Certes, Internet diffuse rapidement le savoir, mais seul le livre, par exemple un roman de Mariama Bâ ou de Balzac, forme durablement la sensibilité, l’imagination et le sens critique. »\nVoici un brouillon d’élève fautif : « L’auteur pense très justement que la lecture de romans comme Mariama Bâ est irremplaçable, car même si Internet va vite, seul le livre forme le sens critique. »\n1) Relevez les trois fautes méthodologiques de ce brouillon. 2) Proposez une version corrigée en 12 à 14 mots.",
       "corrige_etapes": [
-        "Repérer les synonymes et redondances : 'se meurt' et 'dépérit', 'invasion' et 'détruisent irrémédiablement'.",
-        "Ne conserver que l'idée pivot de l'acculturation face à la modernité.",
-        "Proposer la formulation condensée : 'La culture traditionnelle dépérit face à l'impact des technologies modernes.'"
+        "Étape 1 (Trois fautes méthodologiques) : (a) Rupture d’énonciation : « L’auteur pense que » au lieu de conserver le « je » du texte original. (b) Jugement personnel interdit : l’adverbe « très justement » exprime l’avis de l’élève. (c) Maintien d’un exemple illustratif (« comme Mariama Bâ ») et oubli d’une partie de l’idée (« sensibilité, imagination »).",
+        "Étape 2 (Correction en 13 mots) : « Malgré la rapidité d’Internet, je juge le roman irremplaçable pour former l’esprit. » (Décompte : Malgré [1] la [2] rapidité [3] d’ [4] Internet [5] je [6] juge [7] le [8] roman [9] irremplaçable [10] pour [11] former [12] l’ [13] esprit [14] -> 14 mots, soit environ le quart de 48 mots avec fidélité au « je » et suppression de l’exemple)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Entraînement complet au format Baccalauréat",
-      "enonce": "À partir d'un texte support fictif de 600 mots portant sur les enjeux de l'éducation en Afrique subsaharienne, réalisez le résumé en 150 mots (marge de plus ou moins 10 pour cent, soit entre 135 et 165 mots). Le texte insiste sur la nécessité d'adapter les curricula aux réalités locales tout en s'ouvrant aux sciences universelles.",
+      "type": "Approfondissement",
+      "titre": "Condenser un paragraphe par nominalisation et hyperonymes",
+      "enonce": "Réduisez au quart (entre 16 et 20 mots) le paragraphe suivant de 72 mots sans perdre aucune articulation logique et en respectant l’énonciation : « Lorsque les jeunes quittent massivement les villages du Sine, du Cayor ou de la Casamance pour rejoindre Dakar sans qualification professionnelle, ils se heurtent souvent au chômage, à la cherté des loyers et à l’isolement. Pourtant, si l’État et les collectivités investissaient davantage dans l’agriculture moderne, l’artisanat local et les centres de formation ruraux, ces territoires redeviendraient des pôles d’avenir capables de retenir durablement leur jeunesse. »",
       "corrige_etapes": [
-        "Étape 1 : Lecture analytique pour dégager les trois mouvements du texte (constat de l'inadéquation, proposition d'une double ancrage culturel et universel, appel à l'action des politiques publiques).",
-        "Étape 2 : Rédaction synthétique de chaque partie en évitant les citations textuelles trop longues.",
-        "Étape 3 : Comptage mot à mot et lissage final pour atteindre exactement 150 mots."
+        "Étape 1 (Repérage de l’ossature logique) : Mouvement 1 (constat/conséquence) : L’exode rural de jeunes non qualifiés vers Dakar engendre précarité et isolement. Mouvement 2 (opposition « Pourtant » + condition/solution) : Investir dans l’économie et la formation rurales fixerait durablement la jeunesse.",
+        "Étape 2 (Condensation par nominalisation et hyperonymes) : Remplacer « les villages du Sine, du Cayor ou de la Casamance » par « l’exode rural » ; « au chômage, à la cherté des loyers et à l’isolement » par « la précarité urbaine » ; « l’agriculture moderne, l’artisanat local et les centres de formation ruraux » par « l’économie et la formation locales ».",
+        "Étape 3 (Résumé proposé — 18 mots) : « L’exode rural expose les jeunes sans qualification à la précarité urbaine ; pourtant, investir localement les retiendrait durablement. » (Décompte : L’[1] exode[2] rural[3] expose[4] les[5] jeunes[6] sans[7] qualification[8] à[9] la[10] précarité[11] urbaine[12] pourtant[13] investir[14] localement[15] les[16] retiendrait[17] durablement[18] = 18 mots exacts, soit 1/4 de 72 mots)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Respecter une tonalité ironique dans un résumé",
+      "enonce": "Résumez en 18 à 22 mots ce court texte de 80 mots au ton ironique, en conservant son système d’énonciation (« nous ») et sa nuance critique sans jamais écrire « l’auteur ironise » : « Nous sommes décidément une génération prodigieuse : nous prétendons sauver la planète dans des conférences internationales climatisées tout en jetant chaque jour des tonnes de plastique dans nos rues et nos océans. Nous signons des chartes ambitieuses le matin et nous oublions nos promesses dès le soir venu. Si l’écologie se résume à de beaux discours sans actes concrets, nos enfants hériteront non d’une terre fertile, mais d’une décharge parfaitement documentée. »",
+      "corrige_etapes": [
+        "Étape 1 (Identifier les deux idées et la tonalité) : Idée 1 : Contradiction hypocrite entre nos beaux discours écologiques officiels et nos comportements polluants quotidiens. Idée 2 : Sans actions concrètes, nous laisserons une planète dévastée aux générations futures. Énonciation : « nous ».",
+        "Étape 2 (Conserver le « nous » et le mordant critique) : Éviter « L’auteur dénonce l’hypocrisie ». Garder directement le « nous ».",
+        "Étape 3 (Résumé proposé — 20 mots) : « Nous multiplions paradoxalement les grands discours écologiques tout en polluant chaque jour ; sans actes concrets, nous léguerons une planète dévastée. » (Décompte : Nous[1] multiplions[2] paradoxalement[3] les[4] grands[5] discours[6] écologiques[7] tout[8] en[9] polluant[10] chaque[11] jour[12] sans[13] actes[14] concrets[15] nous[16] léguerons[17] une[18] planète[19] dévastée[20] = 20 mots pile)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet complet type Bac Sénégal (Sujet 1 — Partie I : Résumé au 1/4)",
+      "enonce": "Texte support (280 mots) :\n« On entend souvent dire que l’intelligence artificielle va bientôt rendre inutiles l’effort intellectuel et le métier d’enseignant. Cette prophétie hâtive mérite d’être examinée avec sang-froid. Certes, les nouveaux algorithmes rédigent un texte en quelques secondes, traduisent des pages entières et résolvent des équations complexes avec une rapidité vertigineuse. Pour un élève ou un chercheur, ces outils représentent une aide précieuse lorsqu’il s’agit de vérifier une hypothèse, d’explorer une documentation abondante ou de s’exercer à son rythme.\n\nCependant, confondre l’accès instantané à une réponse et la véritable formation de l’esprit constitue un piège redoutable. Une machine calcule et recombine des données existantes, mais elle ne comprend pas le sens humain d’une œuvre, ne partage pas l’émotion d’une classe et ne forme pas la conscience morale. L’élève qui confie systématiquement ses devoirs à un programme automatisé s’illusionne : il obtient peut-être une copie propre aujourd’hui, mais il atrophie sa mémoire, son esprit critique et sa capacité à penser par lui-même demain.\n\nC’est pourquoi le défi de notre école africaine n’est ni de rejeter ces technologies par peur, ni de les subir avec passivité. Nous devons former des enseignants capables d’encadrer leur usage et apprendre aux jeunes à interroger les réponses des machines plutôt qu’à les recopier aveuglément. L’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée. »\n\nConsigne : Résumez ce texte de 280 mots au quart de sa longueur (70 mots, avec une marge de tolérance de ± 10 %, soit entre 63 et 77 mots).",
+      "corrige_etapes": [
+        "Étape 1 (Découpage logique et budget de mots — cible 70 mots) : Paragraphe 1 (~20 mots) : Contrairement aux prophéties annonçant la fin de l’effort et des professeurs, l’IA est une aide rapide et utile pour apprendre. Paragraphe 2 (~25 mots) : Mais réponse instantanée n’est pas formation de l’esprit ; la machine ignore le sens humain, et son usage passif atrophie l’autonomie intellectuelle de l’élève. Paragraphe 3 (~25 mots) : L’école africaine doit donc encadrer l’IA, former les enseignants et cultiver l’esprit critique afin que l’outil serve une intelligence humaine libre.",
+        "Étape 2 (Vérification de l’énonciation) : Le texte passe d’un « On » critique initial à un « nous » inclusif final (« notre école africaine », « Nous devons »). On conserve cette progression neutre puis le « nous » final, sans jamais écrire « l’auteur ».",
+        "Étape 3 (Proposition de résumé rédigé — 73 mots) :\n« L’intelligence artificielle ne condamne pas l’effort ni l’enseignant. Certes, elle aide utilement à s’informer et à s’exercer. Toutefois, obtenir une réponse rapide ne forme pas l’esprit : dépourvue de conscience humaine, la machine atrophie l’autonomie de l’élève trop passif. Notre école africaine ne doit ni rejeter ni subir ces outils, mais former enseignants et jeunes à un usage critique, au service d’une intelligence humaine libre. »",
+        "Étape 4 (Contrôle du décompte) : L’(1) intelligence(2) artificielle(3) ne(4) condamne(5) pas(6) l’(7) effort(8) ni(9) l’(10) enseignant(11) Certes(12) elle(13) aide(14) utilement(15) à(16) s’(17) informer(18) et(19) à(20) s’(21) exercer(22) Toutefois(23) obtenir(24) une(25) réponse(26) rapide(27) ne(28) forme(29) pas(30) l’(31) esprit(32) dépourvue(33) de(34) conscience(35) humaine(36) la(37) machine(38) atrophie(39) l’(40) autonomie(41) de(42) l’(43) élève(44) trop(45) passif(46) Notre(47) école(48) africaine(49) ne(50) doit(51) ni(52) rejeter(53) ni(54) subir(55) ces(56) outils(57) mais(58) former(59) enseignants(60) et(61) jeunes(62) à(63) un(64) usage(65) critique(66) au(67) service(68) d’(69) une(70) intelligence(71) humaine(72) libre(73). Total exact : 73 mots (parfaitement centré dans la fourchette légale 63–77 mots)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet complet type Bac Sénégal (Sujet 1 — Partie II : Discussion argumentée)",
+      "enonce": "Suite du sujet précédent — Discussion (10 points) :\nL’auteur affirme : « L’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée. »\nEn vous appuyant sur votre culture personnelle, vos lectures et l’actualité éducative ou scientifique, discutez cette affirmation dans un développement structuré (introduction, plan détaillé en deux axes avec exemples nouveaux, et conclusion rédigée).",
+      "corrige_etapes": [
+        "Étape 1 (Introduction rédigée) : « L’essor fulgurant des technologies numériques et de l’intelligence artificielle bouleverse aujourd’hui l’école, la recherche et le monde du travail. Face à l’enthousiasme technologique comme aux craintes de remplacement de l’homme, l’auteur rappelle que \"l’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée\". Dès lors, dans quelle mesure le numérique constitue-t-il un véritable facteur de progrès humain, et quelles conditions intellectuelles et éthiques exige-t-il pour ne pas devenir source d’aliénation ? Nous verrons d’abord pourquoi la maîtrise critique humaine est indispensable au progrès numérique, avant d’examiner comment les outils numériques eux-mêmes peuvent enrichir et démocratiser la culture. »",
+        "Étape 2 (Plan détaillé — Axe 1 : Sans exigence intellectuelle humaine, le numérique devient facteur de dépendance) : 1. La perte de l’effort et de la mémoire affaiblit l’esprit critique : copier sans comprendre prive l’élève de l’autonomie de pensée chère aux Lumières (Kant, « Sapere aude » — ose penser par toi-même). 2. Les risques de désinformation, de manipulation algorithmique et de standardisation culturelle menacent la liberté individuelle et collective si le citoyen ne vérifie pas ses sources. 3. Sur le plan éthique, la technique sans conscience morale conduit à des dérives (Rabelais, Pantagruel : « Science sans conscience n’est que ruine de l’âme »).",
+        "Étape 3 (Plan détaillé — Axe 2 : Bien encadré, le numérique est un puissant levier d’émancipation et d’accès au savoir) : 1. Démocratisation de la connaissance : bibliothèques numériques, plateformes éducatives hors ligne et cours en ligne permettent aux lycéens des régions éloignées de Dakar d’accéder aux mêmes ressources que ceux des grandes capitales. 2. Accélération du progrès scientifique et médical : diagnostic médical assisté, prévisions climatiques utiles à l’agriculture sahélienne, valorisation numérique des langues nationales africaines. 3. Complémentarité féconde entre l’enseignant (qui guide, motive et éveille la conscience) et l’outil (qui personnalise l’entraînement).",
+        "Étape 4 (Conclusion rédigée) : « En somme, l’outil numérique n’est ni une menace absolue ni une panacée magique : sa valeur dépend intégralement de la formation, de l’éthique et de la lucidité de ceux qui l’emploient. L’enjeu majeur pour l’école du XXIe siècle est donc de former des esprits solidement cultivés, capables de piloter la technique au lieu de se laisser piloter par elle. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la tolérance standard pour le volume d'un résumé au baccalauréat ?",
+      "question": "Au Baccalauréat sénégalais, quelle est la proportion habituelle de réduction demandée pour un résumé de texte ?",
       "options": [
-        "Plus ou moins 5 pour cent",
-        "Plus ou moins 10 pour cent",
-        "Plus ou moins 20 pour cent",
-        "Aucune tolérance, le chiffre doit être exact"
+        "La moitié du texte (1/2)",
+        "Le tiers du texte (1/3)",
+        "Le quart du texte (1/4) avec une marge de tolérance de ± 10 %",
+        "Un dixième du texte (1/10)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La règle officielle standard du Bac Sénégal est la réduction au quart (1/4) avec une marge de tolérance de ± 10 % autour de ce quart."
+    },
+    {
+      "question": "Un texte de 360 mots doit être résumé au quart (± 10 %). Quelle est la fourchette exacte autorisée ?",
+      "options": [
+        "Entre 81 et 99 mots",
+        "Entre 72 et 108 mots",
+        "Entre 85 et 95 mots",
+        "Entre 90 et 120 mots"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le quart de 360 est 90 mots. 10 % de 90 vaut 9 mots. La fourchette va donc de 90 − 9 = 81 mots à 90 + 9 = 99 mots."
+    },
+    {
+      "question": "Laquelle de ces formulations est STRICTEMENT INTERDITE dans un résumé de texte ?",
+      "options": [
+        "« Pourtant, cette réforme comporte des limites. »",
+        "« L’auteur démontre avec brio dans le deuxième paragraphe que... »",
+        "« Je constate que la lecture recule. » (si le texte est au « je »)",
+        "« Dès lors, nous devons agir ensemble. » (si le texte est au « nous »)"
       ],
       "correctIndex": 1,
-      "explanation": "La règle officielle tolère une variation de plus ou moins 10 pour cent par rapport au nombre de mots exigé."
+      "explanation": "« L’auteur démontre avec brio... » cumule deux fautes majeures : rupture d’énonciation (style compte rendu) et jugement personnel (« avec brio »)."
     },
     {
-      "question": "Peut-on donner son avis personnel dans la conclusion du résumé ?",
+      "question": "Que doit faire le candidat lorsque le texte original contient une série de quatre exemples illustrant une même idée ?",
       "options": [
-        "Oui, pour nuancer la pensée de l'auteur",
-        "Oui, si le texte est polémique",
-        "Non, l'objectivité et l'interdiction de tout commentaire sont absolues",
-        "Uniquement dans les séries littéraires"
+        "Recopier intégralement les quatre exemples",
+        "Supprimer les exemples purement illustratifs et conserver uniquement l’idée générale qu’ils prouvent",
+        "Ajouter deux exemples personnels supplémentaires",
+        "Supprimer à la fois les exemples et l’idée générale"
       ],
-      "correctIndex": 2,
-      "explanation": "Le résumé exige une neutralité totale. Le candidat ne doit jamais exprimer son opinion."
+      "correctIndex": 1,
+      "explanation": "Le résumé élimine les illustrations secondaires pour ne retenir que l’idée directrice (ou condense par un hyperonyme si l’exemple porte l’idée)."
     },
     {
-      "question": "Comment doit-on traiter les exemples fournis par l'auteur dans le texte original ?",
+      "question": "Quelle règle concerne l’ordre des idées dans un résumé de texte ?",
       "options": [
-        "Il faut tous les conserver pour prouver qu'on a bien lu",
-        "Il faut les remplacer par des exemples encore plus modernes",
-        "Il faut les éliminer ou les condenser en concepts généraux",
-        "Il faut les placer entre guillemets à la fin du texte"
+        "On peut librement réorganiser les idées de la fin vers le début",
+        "Il faut suivre fidèlement l’ordre et la progression logique du texte original",
+        "On doit toujours placer la conclusion au tout début du résumé",
+        "On regroupe toutes les phrases négatives ensemble puis les affirmatives"
       ],
-      "correctIndex": 2,
-      "explanation": "Les exemples et illustrations sont sacrifiés au profit des idées abstraites et générales qu'ils soutiennent."
+      "correctIndex": 1,
+      "explanation": "Le résumé suit pas à pas le mouvement argumentatif du texte d’origine sans bouleverser l’ordre des parties."
     },
     {
-      "question": "Quel pronom personnel doit-on employer si l'auteur utilise la première personne du singulier ?",
+      "question": "Combien de mots compte le segment « c’est-à-dire l’école » selon les règles de décompte typographique du Bac ?",
       "options": [
-        "On",
-        "Il ou Elle",
-        "Je",
-        "Nous"
+        "2 mots",
+        "4 mots",
+        "6 mots",
+        "3 mots"
       ],
       "correctIndex": 2,
-      "explanation": "Le résumé doit respecter strictement le système d'énonciation initial. Si l'auteur dit 'je', le résumé doit conserver le 'je'."
+      "explanation": "c’ (1) + est (2) + à (3) + dire (4) + l’ (5) + école (6) = 6 mots."
+    },
+    {
+      "question": "Quel procédé grammatical consiste à transformer la proposition « parce que les villes grandissent très vite » en « face à la croissance urbaine » ?",
+      "options": [
+        "La parodie",
+        "La nominalisation",
+        "L’antiphrase",
+        "La focalisation externe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La nominalisation condense une proposition verbale en un groupe nominal compact, outil très efficace pour le résumé."
+    },
+    {
+      "question": "Qu’est-ce qu’un « hyperonyme » utile dans un résumé ?",
+      "options": [
+        "Un mot qui exagère la réalité",
+        "Un terme générique englobant plusieurs mots spécifiques (ex. « céréales » pour « mil, maïs, riz et sorgho »)",
+        "Un mot inventé par le candidat",
+        "Une figure d’opposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’hyperonyme remplace avantageusement une énumération longue par un seul terme précis et englobant."
+    },
+    {
+      "question": "Peut-on réutiliser un mot-clé technique ou conceptuel du texte (comme « mondialisation » ou « démocratie ») dans son résumé ?",
+      "options": [
+        "Non, il est interdit de reprendre le moindre mot du texte",
+        "Oui, les concepts clés indispensables peuvent être conservés, mais la construction des phrases doit être personnellement reformulée",
+        "Oui, on peut recopier des paragraphes entiers sans rien changer",
+        "Uniquement si on les met entre parenthèses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reformuler signifie reconstruire personnellement les phrases sans dénaturer les concepts centraux par des synonymes maladroits."
+    },
+    {
+      "question": "Pourquoi faut-il indiquer honnêtement le nombre de mots à la fin du résumé ?",
+      "options": [
+        "Parce que la consigne l’exige et qu’une fausse déclaration est immédiatement repérée et sanctionnée par le correcteur",
+        "Pour montrer que l’on sait faire une multiplication",
+        "Ce n’est jamais utile au Baccalauréat",
+        "Pour éviter que le correcteur lise la discussion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le décompte exact manifeste votre rigueur méthodologique ; mentir sur le total aggrave la sanction."
+    },
+    {
+      "question": "Quelle est la différence fondamentale de posture entre le résumé et la discussion du Sujet 1 ?",
+      "options": [
+        "Le résumé impose la neutralité absolue dans la voix de l’auteur ; la discussion demande une réflexion personnelle critique et nuancée avec des exemples nouveaux",
+        "Il faut donner son avis personnel dans le résumé et rester neutre dans la discussion",
+        "Les deux exercices interdisent tout exemple extérieur au texte",
+        "La discussion doit également être réduite au quart du texte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le résumé restitue fidèlement la pensée d’autrui sans la juger ; la discussion l’examine de façon critique et personnelle."
+    },
+    {
+      "question": "Comment éviter de dépasser la limite de mots dès le début de la rédaction du résumé ?",
+      "options": [
+        "En supprimant complètement la dernière partie du texte",
+        "En attribuant un budget de mots proportionnel à chaque grand mouvement du texte avant de rédiger",
+        "En écrivant sans aucun article ni préposition",
+        "En ne mettant aucune ponctuation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Répartir proportionnellement le budget de mots entre les mouvements du texte garantit un résumé équilibré de bout en bout."
     }
   ],
   "fiche_memo": [
-    "Respecter scrupuleusement la marge de plus ou moins 10 pour cent sur le nombre de mots.",
-    "Proscrire tout jugement personnel ou critique de la pensée de l'auteur.",
-    "Maintenir le système d'énonciation d'origine de l'auteur.",
-    "Éliminer les exemples, citations et figures de style accessoires.",
-    "Restituer fidèlement l'ordre logique et la progression des idées du texte source.",
-    "Compter rigoureusement les mots selon les normes en vigueur de l'Office du Bac."
+    "Règle officielle du Bac Sénégal : réduction au quart (1/4) avec une marge de tolérance stricte de ± 10 % (viser le quart pile pour rester en sécurité).",
+    "Fidélité énonciative absolue : garder le même pronom (« je », « nous », « on ») et le même ton que l’auteur ; zéro formule « L’auteur dit que... ».",
+    "Neutralité totale dans le résumé : aucun jugement personnel, aucun ajout extérieur ; toute critique est réservée à la Discussion.",
+    "Suivre scrupuleusement l’ordre logique du texte original et allouer un budget de mots proportionnel à chaque mouvement.",
+    "Éliminer les exemples purement illustratifs, les digressions et les redondances ; condenser les énumérations grâce aux hyperonymes et à la nominalisation.",
+    "Reformuler la syntaxe avec ses propres mots (zéro collage de phrases) tout en conservant les concepts clés exacts.",
+    "Maîtriser le décompte typographique : l’école = 2 mots, c’est-à-dire = 4 mots, aujourd’hui = 1 mot, sigle/date = 1 mot ; toujours indiquer le total honnête.",
+    "Sur 4 heures (Sujet 1), consacrer environ 1 h 30 au résumé et 2 h 15 à la discussion, qui doit mobiliser des exemples personnels extérieurs au texte."
   ],
   "lexique": [
     {
-      "terme": "Contraction",
-      "definition": "Action de réduire un texte en conservant ses articulations logiques et ses idées directrices."
+      "terme": "Réduction au quart (± 10 %)",
+      "definition": "Contrainte quantitative officielle du résumé au Baccalauréat imposant un texte environ quatre fois plus court que l’original, avec une tolérance de plus ou moins 10 %."
     },
     {
-      "terme": "Objectivité",
-      "definition": "Caractère de ce qui est indépendant de tout jugement de valeur ou de toute subjectivité personnelle."
+      "terme": "Fidélité énonciative",
+      "definition": "Obligation de conserver dans le résumé la même personne grammaticale, les mêmes temps dominants et la même tonalité que dans le texte-source."
     },
     {
-      "terme": "Système d'énonciation",
-      "definition": "Ensemble des marques grammaticales (personnes, temps, lieux) par lesquelles l'énonciateur s'inscrit dans son discours."
+      "terme": "Formule métatextuelle",
+      "definition": "Expression parlant du texte de l’extérieur (« L’auteur affirme que... », « Dans ce texte... »), admise dans le compte rendu mais interdite dans le résumé."
     },
     {
       "terme": "Nominalisation",
-      "definition": "Procédé syntaxique consistant à transformer un verbe ou une proposition en un groupe nominal."
+      "definition": "Procédé de condensation syntaxique transformant un verbe ou une proposition en groupe nominal (ex. « que la population augmente » -> « la croissance démographique »)."
     },
     {
-      "terme": "Marge de tolérance",
-      "definition": "Pourcentage de mots en plus ou en moins autorisé par rapport au volume exigé pour le résumé."
+      "terme": "Hyperonyme",
+      "definition": "Terme de sens général incluant plusieurs termes plus spécifiques, très utile pour résumer une énumération en un seul mot."
+    },
+    {
+      "terme": "Collage (ou montage)",
+      "definition": "Défaut sanctionné consistant à juxtaposer des fragments de phrases recopiées du texte-source au lieu de reformuler personnellement."
+    },
+    {
+      "terme": "Ossature argumentative",
+      "definition": "Structure logique essentielle d’un texte (thèse, arguments majeurs, concessions, liens logiques) dégagée après suppression des détails accessoires."
+    },
+    {
+      "terme": "Discussion (Sujet 1)",
+      "definition": "Seconde partie de l’épreuve du Sujet 1 au Baccalauréat, invitant le candidat à examiner de manière critique et personnelle une thèse issue du texte résumé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle Bac Sénégal",
+      "front": "Quelle est la fourchette autorisée pour résumer au quart (± 10 %) un texte de 440 mots ?",
+      "back": "Quart = 110 mots. 10 % = 11 mots. Fourchette exacte : entre 99 et 121 mots."
+    },
+    {
+      "tag": "Énonciation",
+      "front": "Pourquoi ne doit-on jamais écrire « L’auteur pense que... » dans un résumé ?",
+      "back": "Parce que le résumé doit se substituer directement au texte original en conservant son système d’énonciation (« je », « nous », « on »), contrairement au compte rendu."
+    },
+    {
+      "tag": "Tri des idées",
+      "front": "Que supprime-t-on et que conserve-t-on dans un résumé ?",
+      "back": "On conserve la thèse, les arguments clés, les nuances et les liens logiques. On supprime les exemples illustratifs, anecdotes, citations ornementales et répétitions."
+    },
+    {
+      "tag": "Reformulation",
+      "front": "Citez deux procédés grammaticaux efficaces pour condenser une phrase.",
+      "back": "La nominalisation (proposition -> groupe nominal) et l’emploi d’un hyperonyme (terme générique remplaçant une énumération)."
+    },
+    {
+      "tag": "Décompte",
+      "front": "Combien de mots comptent « l’école », « c’est-à-dire » et « aujourd’hui » ?",
+      "back": "« l’école » = 2 mots ; « c’est-à-dire » = 4 mots ; « aujourd’hui » = 1 mot."
+    },
+    {
+      "tag": "Sujet 1",
+      "front": "Quelle est la différence de posture entre le résumé et la discussion ?",
+      "back": "Résumé = neutralité totale dans la voix de l’auteur, sans ajout. Discussion = prise de position personnelle nuancée, illustrée par des exemples extérieurs au texte."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la méthodologie du résumé de texte au baccalauréat, axée sur les quatre règles d'or, la technique de contraction et le respect des normes d'examen."
+  }
 }

@@ -6,192 +6,435 @@
   "numero_chapitre": 7,
   "titre_chapitre": "Lire une œuvre intégrale : fiche et compte rendu de lecture",
   "duree_heures": 4,
+  "partie": "Partie II — Argumentation et maîtrise de la langue",
+  "resume_court": "Méthode complète pour lire, analyser et exploiter une œuvre intégrale au programme de Terminale au Sénégal (Une si longue lettre, L’Aventure ambiguë, Les Bouts de bois de Dieu) : fiche de lecture structurée, compte rendu objectif et critique, et banque de citations.",
   "objectifs_pedagogiques": [
-    "Construire une fiche de lecture rigoureuse et exploitable pour le Bac",
-    "Rédiger un compte rendu de lecture objectif puis critique",
-    "Repérer les axes thématiques et citations clés d’une œuvre au programme"
+    "Lire une œuvre intégrale de manière active en repérant sa structure, ses enjeux idéologiques et ses choix esthétiques",
+    "Élaborer une fiche de lecture synthétique, rigoureuse et directement réutilisable pour les révisions du Baccalauréat",
+    "Rédiger un compte rendu de lecture articulant présentation objective et appréciation critique argumentée",
+    "Analyser le système des personnages, l’espace-temps et les thèmes majeurs d’œuvres emblématiques du programme sénégalais",
+    "Sélectionner et mobiliser avec justesse des citations précises dans une dissertation littéraire"
   ],
   "prerequis": [
-    "Techniques de résumé et de contraction de texte",
-    "Capacité à identifier la thèse et les arguments d'un auteur",
-    "Connaissance des genres littéraires majeurs (roman, théâtre, poésie)"
+    "Connaissance des grands genres littéraires (roman, théâtre, poésie, essai)",
+    "Capacité à résumer un récit sans se perdre dans les détails secondaires",
+    "Maîtrise des notions de thème, thèse, registre et point de vue narratif"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la fonction principale d’une fiche de lecture en classe de Terminale ?",
+      "options": [
+        "Recopier intégralement les chapitres les plus longs du livre",
+        "Synthétiser les repères contextuels, structurels, thématiques et des citations clés pour les mobiliser à l’examen",
+        "Remplacer totalement la lecture du livre par un résumé de dix lignes",
+        "Donner uniquement un avis personnel sans aucune référence au texte"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fiche de lecture est un outil analytique et mnémotechnique permettant de réactiver rapidement les idées, personnages et citations d’une œuvre intégrale le jour du Bac."
+    },
+    {
+      "question": "Quelle est la différence majeure entre la fiche de lecture et le compte rendu de lecture ?",
+      "options": [
+        "La fiche de lecture est structurée en rubriques synthétiques ; le compte rendu est un texte entièrement rédigé mêlant synthèse objective et jugement critique",
+        "Le compte rendu ne mentionne jamais le nom de l’auteur",
+        "La fiche de lecture est réservée à la poésie et le compte rendu au roman",
+        "Il n’existe aucune différence entre les deux exercices"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fiche de lecture adopte une présentation tabulaire ou par rubriques pour les révisions ; le compte rendu est un écrit suivi, composé d’une introduction, d’un développement objectif puis critique, et d’une conclusion."
+    },
+    {
+      "question": "Dans L’Aventure ambiguë de Cheikh Hamidou Kane, quel conflit central traverse le parcours de Samba Diallo ?",
+      "options": [
+        "Une rivalité commerciale entre deux marchands de Saint-Louis",
+        "Le déchirement culturel et spirituel entre l’éducation coranique traditionnelle des Diallobé et l’école occidentale matérialiste",
+        "Une intrigue policière se déroulant dans le Dakar contemporain",
+        "Un conflit générationnel autour du mariage forcé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Samba Diallo incarne le dilemme tragique de l’intellectuel africain partagé entre la spiritualité du Foyer-Ardent (Thierno) et le rationalisme de l’école étrangère en France."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure de la fiche de lecture",
+      "titre": "1. Lire activement une œuvre intégrale : de la découverte à l’analyse",
       "explication_complete": [
-        "La fiche de lecture constitue l'outil fondamental de mémorisation et d'appropriation d'une œuvre intégrale en classe de Terminale. Loin d'être un simple résumé narratif, elle se structure selon des axes rigoureux permettant de saisir la complexité de l'objet littéraire et de mobiliser des citations pertinentes lors des épreuves du baccalauréat.",
-        "Le premier volet de la fiche est l'identification contextuelle et bibliographique. Il s'agit de consigner le nom de l'auteur, la date de publication, le mouvement littéraire ou le contexte historique de production (par exemple, la période postcoloniale pour les lettres africaines). Cette mise en perspective éclaire la genèse de l'œuvre et ses intentions esthétiques ou politiques.",
-        "Le second volet réside dans la cartographie thématique et formelle. L'élève doit répertorier les personnages principaux avec leur fonction symbolique, repérer l'espace et le temps de l'action, et synthétiser les grands thèmes traversés. Enfin, la sélection de citations mémorables, associées à leur numéro de page ou de chapitre, garantit l'exactitude de l'argumentation lors de la dissertation ou du commentaire composé."
+        "En Terminale, lire une œuvre intégrale ne signifie pas parcourir passivement une histoire pour se distraire : il s’agit de mener une lecture analytique capable de saisir le projet global de l’écrivain. Avant même d’ouvrir le premier chapitre, l’élève doit examiner le paratexte : le titre (souvent programmatique, comme Une si longue lettre de Mariama Bâ ou L’Aventure ambiguë de Cheikh Hamidou Kane), la date de publication, l’éditeur, l’épigraphe ou la dédicace éventuelle, ainsi que la table des matières ou le découpage en parties. Ces premiers indices ancrent l’œuvre dans un contexte historique et littéraire précis.",
+        "Pendant la lecture, il est indispensable de lire un crayon ou un carnet à la main. L’élève relève au fil des pages la progression de l’intrigue, les tournants dramatiques (ruptures, révélations, voyages, conflits) et les passages particulièrement denses sur le plan stylistique ou idéologique. Dans L’Aventure ambiguë (1961), par exemple, le découpage en deux grandes parties reflète spatialement et spirituellement le destin du héros : la première partie ancre Samba Diallo au pays des Diallobé, entre le Foyer-Ardent de Thierno et la décision décisive de la Grande Royale ; la seconde le projette à Paris, lieu de l’exil intellectuel et de la crise de foi, avant le retour tragique.",
+        "De même, dans Une si longue lettre (1979), le choix de la forme épistolaire (une longue lettre écrite par Ramatoulaye à son amie Aïssatou durant sa retraite de veuvage de quarante jours, le mirasse) n’est jamais un simple décor. La lettre fonctionne à la fois comme un journal intime, un exutoire thérapeutique et un réquisitoire lucide contre les dérives de la polygamie, le poids des castes et l’hypocrisie sociale au Sénégal post-indépendance.",
+        "Lire activement suppose enfin de repérer les réseaux de sens récurrents : motifs symboliques (la lumière et l’ombre, la parole et le silence, l’école et la maison), oppositions structurantes et évolution morale des personnages. Ce travail préparatoire rend la construction de la fiche de lecture rapide, exacte et personnelle."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La méthode du carnet de lecture en 4 repères",
+          "contenu": "À la fin de chaque chapitre ou séquence, notez sur quatre lignes : 1. Le résumé de l’action en deux phrases. 2. Les personnages présents et leur évolution. 3. Le thème majeur abordé (tradition, émancipation, justice, exil...). 4. Une citation brève avec son numéro de page."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter le piège du résumé trouvé sur Internet",
+          "contenu": "Les résumés génériques ignorent les nuances stylistiques et les citations exactes. Au Bac, un correcteur repère immédiatement un candidat qui n’a pas fréquenté le texte : les exemples restent vagues, les noms de personnages sont écorchés et l’argumentation tourne au hors-sujet."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Construire une fiche de lecture rigoureuse et exploitable pour le Bac",
+      "explication_complete": [
+        "La fiche de lecture est un document de synthèse structuré en rubriques claires, d’une longueur idéale de deux à trois pages manuscrites. Elle n’a pas vocation à tout raconter, mais à offrir une vue panoramique et immédiatement mobilisable lors des révisions de dissertation littéraire ou d’entretien oral. Sa première rubrique présente la carte d’identité de l’œuvre : auteur (avec quelques repères biographiques utiles, sans biographie fleuve), titre complet, date de première publication, genre littéraire (roman épistolaire, roman d’apprentissage, roman social, tragédie, recueil poétique) et mouvement littéraire ou contexte socio-historique.",
+        "La deuxième rubrique retrace la structure et le résumé analytique. Plutôt qu’un récit linéaire encombré de détails anecdotiques, l’élève découpe l’œuvre en grands mouvements (par exemple, pour Une si longue lettre : la mort de Modou Fall et le mirasse ; le retour mémoriel sur la jeunesse et les deux mariages ; la trahison de Modou et la divergence entre la rupture d’Aïssatou et la résistance intérieure de Ramatoulaye ; la reconstruction personnelle et les défis éducatifs de la nouvelle génération). Ce découpage met en évidence la logique interne du livre.",
+        "La troisième rubrique dresse le système des personnages et le cadre spatio-temporel. Un personnage ne s’étudie jamais isolément, mais dans le réseau de relations qui l’unit ou l’oppose aux autres. Dans L’Aventure ambiguë, l’architecture des personnages est hautement symbolique : Thierno incarne la rigueur mystique de la tradition, la Grande Royale le pragmatisme politique lucide (« aller apprendre chez eux l’art de vaincre sans avoir raison »), le Chevalier la tentative de synthèse humaniste, le Fou la blessure irréparable de la rencontre coloniale, et Samba Diallo l’être hybride déchiré entre deux mondes.",
+        "Les deux dernières rubriques sont les plus précieuses pour le Baccalauréat : la cartographie des thèmes majeurs (associés chacun à un enjeu de dissertation : condition féminine, choc des cultures, engagement politique, rôle de l’école, tradition et modernité) et un florilège de 8 à 12 citations courtes, classées par thème, parfaitement mémorisables et accompagnées de leur contexte précis."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les composantes incontournables de la fiche",
-          "contenu": "Une fiche de lecture efficace ne doit pas dépasser deux à trois pages manuscrites. Elle comprend obligatoirement : l'identité de l'œuvre, le résumé analytique des parties ou chapitres, le système des personnages, la typologie des thèmes et un répertoire thématique de citations."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Comment prélever les citations",
-          "contenu": "Ne recopiez jamais de longs passages. Privilégiez des fragments de phrases percutants, des figures de style remarquables ou des formules philosophiques. Notez immédiatement le numéro de page pour faciliter le travail de restitution ultérieur."
-        }
-      ],
-      "formules": [
-        "Identification + Contextualisation + Structure + Thématiques + Citations clés = Fiche exploitable"
-      ]
-    },
-    {
-      "titre": "2. Du compte rendu objectif au jugement critique",
-      "explication_complete": [
-        "Le compte rendu de lecture se distingue de la fiche par sa forme rédigée et sa double exigence : restituer fidèlement la pensée de l'auteur sans trahir son propos, puis porter un regard critique argumenté sur la valeur littéraire, stylistique et idéologique de l'œuvre.",
-        "La phase objective, ou compte rendu informatif, s'attache à exposer la structure générale de l'ouvrage et l'évolution de la thèse défendue. Le rédacteur adopte une posture neutre, en évitant l'utilisation excessive de pronoms personnels de subjectivité comme 'je'. Il s'agit de répondre à la question : que dit le texte et comment est-il agencé ?",
-        "La phase critique introduit l'évaluation personnelle et intellectuelle. L'élève est invité à analyser la portée de l'œuvre, à interroger son efficacité argumentative ou narrative, et à confronter la vision du monde de l'auteur à d'autres lectures ou à des problématiques contemporaines, qu'elles soient ancrées dans la société sénégalaise ou universelles."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Le piège de la paraphrase",
-          "contenu": "Le compte rendu critique n'est pas un résumé linéaire exhaustif. Il sélectionne les nœuds dramatiques ou argumentatifs essentiels pour nourrir une réflexion problématisée."
+          "titre": "Les 6 rubriques obligatoires d’une fiche de lecture modèle",
+          "contenu": "1. Identification et contexte historique/littéraire. 2. Structure et résumé analytique par grands mouvements. 3. Système des personnages et relations symboliques. 4. Espace, temps et choix d’écriture (narration, registres, style). 5. Grands thèmes et portée idéologique. 6. Banque thématique de citations clés."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Transition entre objectivité et critique",
-          "contenu": "Si le roman de Sembène Ousmane met en lumière avec une acuité remarquable les contradictions sociales nées de la colonisation, on peut toutefois s'interroger sur la schématisation de certains personnages manichéens."
+          "titre": "Extrait de rubrique « Système des personnages » pour Une si longue lettre",
+          "contenu": "Ramatoulaye (narratrice, institutrice, fidèle à ses convictions morales et à son foyer malgré la blessure de la polygamie) forme un couple en miroir avec Aïssatou (destinataire, fille de bijoutier qui refuse la soumission face à Mawdo Bâ, divorce, étudie et devient interprète aux États-Unis). Ce contraste illustre deux voies distinctes mais solidaires de la dignité féminine."
         }
       ],
-      "formules": [
-        "Compte rendu = Restitution neutre (Synthèse) + Discussion argumentée (Jugement critique)"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Rédiger un compte rendu de lecture objectif puis critique",
+      "explication_complete": [
+        "Contrairement à la fiche de lecture qui fonctionne par rubriques et tirets, le compte rendu de lecture est un texte entièrement rédigé, fluide et cohérent, destiné à informer un lecteur qui ne connaît pas nécessairement l’œuvre tout en lui proposant une mise en perspective critique. Il obéit à une architecture rigoureuse en quatre temps : introduction, présentation objective, analyse critique et conclusion.",
+        "L’introduction situe brièvement l’auteur, le titre souligné, la date de publication, le genre et le contexte d’apparition, avant d’énoncer la problématique centrale de l’œuvre et d’annoncer le mouvement du compte rendu. La première grande partie, strictement objective, présente la matière du livre : le cadre spatio-temporel, les principaux personnages, la trame narrative (en évitant de raconter platement chaque épisode) et les grands axes thématiques. Le ton y reste neutre, précis et fidèle à la pensée de l’auteur, au présent de narration.",
+        "La deuxième grande partie constitue le versant critique du compte rendu : c’est là que l’élève démontre sa maturité de lecteur de Terminale. Porter un jugement critique ne consiste pas à écrire « j’ai beaucoup aimé ce livre parce qu’il est intéressant ». Il faut formuler une appréciation argumentée portant sur deux plans complémentaires : la portée idéologique et humaine de l’œuvre (actualité des thèmes, nuance ou radicalité du propos, capacité à interroger la société sénégalaise ou universelle) et ses qualités esthétiques (construction narrative, force des dialogues, richesse des images, efficacité des registres).",
+        "La conclusion fait le bilan de l’intérêt majeur de l’œuvre, rappelle sa place dans l’histoire littéraire (par exemple le rôle fondateur de Mariama Bâ dans la littérature féminine africaine francophone, couronnée par le prix Noma en 1980) et propose une ouverture pertinente vers une autre œuvre traitant d’un enjeu voisin (par exemple rapprocher Une si longue lettre de Sous l’orage de Seydou Badian ou de Rebelle de Fatou Keïta)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Critères d’un jugement critique de niveau Terminale",
+          "contenu": "Appuyez toujours votre appréciation sur des critères précis : 1. Originalité de la forme (lettre, polyphonie, structure en deux temps). 2. Complexité psychologique des personnages (évitent-ils le manichéisme ?). 3. Efficacité stylistique (registres, symboles, rythme). 4. Résonance contemporaine des questions soulevées."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreur fréquente : confondre compte rendu et simple résumé",
+          "contenu": "Un compte rendu qui consacre 90 % de sa longueur à raconter l’histoire sans analyser ni les procédés d’écriture ni les enjeux critiques est hors-barème. La synthèse narrative ne doit pas dépasser la moitié du devoir ; le reste appartient à l’analyse thématique et critique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Mobiliser les œuvres intégrales et leurs citations à l’écrit du Bac",
+      "explication_complete": [
+        "Au Baccalauréat sénégalais, l’étude d’œuvres intégrales trouve son aboutissement concret dans la dissertation littéraire (Sujet 3) et dans la discussion qui accompagne le résumé (Sujet 1). Une copie brillante se reconnaît à la précision et à la variété de ses références culturelles : au lieu d’aligner des généralités abstraites sur « la littérature engagée » ou « le conflit entre tradition et modernité », le candidat convoque des scènes précises, des personnages nommés et des citations exactes tirées de ses fiches de lecture.",
+        "Pour qu’un exemple tiré d’une œuvre intégrale soit réellement probant dans une dissertation, il doit être analysé et non simplement mentionné en passant. Écrire « On le voit aussi dans Les Bouts de bois de Dieu d’Ousmane Sembène » ne rapporte presque rien. Il faut expliciter l’exemple en trois étapes : situer précisément l’épisode (la grève des cheminots du Dakar-Niger en 1947-1948 et la marche des femmes de Thiès à Dakar menée par Penda), montrer comment il illustre l’argument développé (l’émancipation collective et la prise de parole politique des femmes dans la lutte anticoloniale), puis relier cet exemple à la problématique du sujet.",
+        "L’insertion d’une citation obéit à des règles typographiques et syntaxiques strictes. Une citation doit être brève (une phrase ou un fragment percutant), placée entre guillemets français, intégrée grammaticalement à la phrase du candidat et toujours commentée. Par exemple, dans une dissertation sur le rôle de l’école ou du métissage culturel, citer la célèbre formule de la Grande Royale dans L’Aventure ambiguë — « aller apprendre chez eux l’art de vaincre sans avoir raison » — puis en dégager le paradoxe lucide démontre une maîtrise remarquable du programme.",
+        "Enfin, il est recommandé de constituer dès le deuxième trimestre un tableau transversal croisant les grandes thématiques du Bac (engagement de l’écrivain, tradition et modernité, condition féminine, pouvoir de la parole, quête identitaire, fonction de la poésie) avec des exemples issus d’au moins quatre œuvres intégrales d’aires culturelles complémentaires (littérature sénégalaise et africaine, littérature française et francophone)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Présentation typographique des titres et citations",
+          "contenu": "Dans une copie manuscrite, le titre d’une œuvre intégrale (roman, pièce, recueil) doit impérativement être souligné (en imprimé, il est en italique). Le titre d’un poème ou d’un chapitre se place entre guillemets. Une citation doit être exacte ; si vous n’êtes plus sûr d’un mot, reformulez l’idée sans guillemets."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Intégration réussie d’une référence en dissertation",
+          "contenu": "« La littérature ne se contente pas de refléter les souffrances sociales ; elle donne une voix à celles que la coutume réduit au silence. Ainsi, dans Une si longue lettre (1979), Mariama Bâ fait de l’écriture épistolaire de Ramatoulaye un espace de lucidité où la douleur intime devient critique sociale : \"Les livres m’ont sauvée\", confie la narratrice, prouvant que la culture est un levier concret d’émancipation intérieure. »"
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Élaboration d'une carte d'identité textuelle",
-      "enonce": "À partir de votre lecture d'une œuvre intégrale au programme (par exemple 'Une si longue lettre' de Mariama Bâ), rédigez la fiche d'identité et le système des personnages principaux en respectant les normes méthodologiques.",
+      "titre": "Élaborer la fiche d’identité et les axes thématiques d’Une si longue lettre",
+      "enonce": "À partir de vos connaissances sur Une si longue lettre de Mariama Bâ, rédigez deux rubriques complètes de fiche de lecture : 1) Identification et contexte ; 2) Quatre thèmes majeurs accompagnés chacun d’une justification précise tirée du roman.",
       "corrige_etapes": [
-        "Étape 1 : Noter le titre exact, l'auteur, la maison d'édition et la date de parution (1979).",
-        "Étape 2 : Identifier le genre (roman épistolaire) et le cadre spatial (Dakar, Sénégal).",
-        "Étape 3 : Présenter Ramatoulaye comme narratrice et focalisatrice, Aïssatou comme double et contrepoint, et modéliser l'opposition entre tradition et modernité."
+        "Étape 1 (Identification et contexte) : Auteur : Mariama Bâ (1929-1981), écrivaine et institutrice sénégalaise. Titre : Une si longue lettre. Date de publication : 1979 (Nouvelles Éditions Africaines, Dakar), lauréat du premier Prix Noma (1980). Genre : roman épistolaire. Contexte : Sénégal post-indépendance des années 1970, marqué par les tensions entre valeurs traditionnelles, islam vécu, modernisation urbaine et aspirations des femmes instruites.",
+        "Étape 2 (Thèmes 1 et 2) : (a) La condition féminine et la polygamie : vécue comme une trahison morale et affective lorsque Modou Fall épouse en secret la jeune Binetou, amie de sa propre fille Daba. (b) L’amitié féminine et la solidarité : la correspondance entre Ramatoulaye et Aïssatou offre un refuge moral et une force de résilience.",
+        "Étape 3 (Thèmes 3 et 4) : (c) Le poids des castes et des préjugés sociaux : illustré par l’acharnement de Tante Nabou contre Aïssatou, fille de bijoutier, qui détruit le mariage de son fils Mawdo Bâ. (d) L’éducation et l’émancipation par l’école : l’école coloniale puis moderne forme des femmes autonomes (Ramatoulaye, Aïssatou, Daba) capables de repenser l’égalité dans le couple et la cité."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Sélection et analyse de citations thématiques",
-      "enonce": "Choisissez trois citations majeures tirées d'une pièce de théâtre ou d'un roman étudiés en classe. Expliquez pour chacune d'elles leur portée littéraire et leur utilité dans le cadre d'un sujet de dissertation portant sur la condition féminine ou l'engagement.",
+      "type": "Application",
+      "titre": "Analyser le système des personnages dans L’Aventure ambiguë",
+      "enonce": "Classez les cinq personnages suivants de L’Aventure ambiguë de Cheikh Hamidou Kane selon leur position face à la rencontre entre la tradition des Diallobé et l’école occidentale : Thierno, la Grande Royale, le Chevalier, Samba Diallo et le Fou. Rédigez une phrase synthétique pour chacun.",
       "corrige_etapes": [
-        "Étape 1 : Isoler une citation brève et marquante.",
-        "Étape 2 : Préciser le contexte d'énonciation au sein de l'œuvre.",
-        "Étape 3 : Démontrer en quoi cette citation illustre une problématique littéraire générale exploitable au baccalauréat."
+        "Étape 1 (Pôle de la tradition spirituelle absolue) : Thierno, le maître du Foyer-Ardent, incarne la fidélité intransigeante à la quête de Dieu et redoute que l’école étrangère n’efface l’âme des Diallobé au profit du seul souci matériel.",
+        "Étape 2 (Pôle du pragmatisme politique et de la médiation) : La Grande Royale, consciente que le refus mènerait à la disparition de son peuple, impose l’envoi des enfants à l’école nouvelle pour apprendre « l’art de vaincre sans avoir raison ». Le Chevalier, père de Samba Diallo, espère une synthèse harmonieuse entre la foi spirituelle et la rationalité occidentale.",
+        "Étape 3 (Pôle de la fracture tragique) : Samba Diallo vit de l’intérieur le déchirement irréconciliable entre ses racines mystiques et sa formation philosophique à Paris, jusqu’à se sentir « hybride ». Le Fou, ancien tirailleur revenu traumatisé d’Europe, symbolise la conscience brisée par le choc colonial et précipite le dénouement tragique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Rédaction d'un paragraphe de critique littéraire",
-      "enonce": "Dans le cadre d'un atelier littéraire à l'université de Cheikh Anta Diop de Dakar, on vous demande de rédiger un paragraphe critique évaluant la fin d'une œuvre lue dans l'année. Rédigez ce paragraphe en articulant rigoureusement objectivité et subjectivité critique.",
+      "type": "Approfondissement",
+      "titre": "Distinguer rédaction objective et appréciation critique",
+      "enonce": "Voici trois phrases extraites de copies d’élèves sur Les Bouts de bois de Dieu d’Ousmane Sembène. Classez chaque phrase (objective correcte / critique argumentée / critique maladroite à réécrire) puis améliorez la ou les phrases défectueuses :\na) « Le roman relate la grève historique des cheminots de la ligne Dakar-Niger entre octobre 1947 et mars 1948, à travers plusieurs foyers comme Bamako, Thiès et Dakar. »\nb) « J’ai trop aimé ce livre parce que les femmes sont vraiment fortes et l’histoire est super émouvante. »\nc) « Par sa construction polyphonique qui refuse un héros unique au profit d’un protagoniste collectif, Sembène renouvelle le réalisme social et confère à la lutte ouvrière une véritable souffle épique. »",
       "corrige_etapes": [
-        "Étape 1 : Rappeler brièvement la résolution de l'intrigue (objectivité).",
-        "Étape 2 : Introduire une nuance critique sur le caractère inattendu ou réaliste de cette fin.",
-        "Étape 3 : Conclure par une ouverture sur la portée universelle du message de l'auteur."
+        "Étape 1 (Phrase a) : Phrase objective correcte. Elle fournit des repères historiques, spatiaux et factuels précis au présent de narration, sans jugement de valeur.",
+        "Étape 2 (Phrase c) : Phrase critique argumentée de niveau Terminale. Elle s’appuie sur un choix esthétique précis (construction polyphonique, héros collectif) pour évaluer la portée littéraire et idéologique de l’œuvre (réalisme social, registre épique).",
+        "Étape 3 (Phrase b — maladroite à réécrire) : Registre familier (« trop aimé », « super ») et jugement purement subjectif sans justification textuelle. Réécriture proposée : « L’une des forces majeures du roman réside dans la mise en valeur de la solidarité féminine : à travers des figures comme Penda ou Ramatoulaye, Sembène montre avec émotion et vigueur comment la lutte sociale devient le creuset de l’émancipation des femmes. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Exploiter une citation d’œuvre intégrale dans un paragraphe argumenté",
+      "enonce": "En vous appuyant sur la célèbre phrase de la Grande Royale dans L’Aventure ambiguë — « L’école où je pousse nos enfants tuera en eux ce qu’aujourd’hui nous aimons et conservons avec soin, à juste titre » — rédigez un paragraphe argumenté (10 à 12 lignes) montrant que l’école moderne est présentée dans la littérature africaine comme une chance ambiguë.",
+      "corrige_etapes": [
+        "Étape 1 (Idée directrice) : L’école moderne apparaît dans le roman africain postcolonial comme un instrument ambivalent, simultanément indispensable à la survie collective et porteur d’une menace d’aliénation culturelle.",
+        "Étape 2 (Explication et contextualisation) : Dans L’Aventure ambiguë de Cheikh Hamidou Kane, le peuple des Diallobé doit choisir entre le repli fidèle aux valeurs du Foyer-Ardent et l’adaptation au monde technique imposé par la colonisation.",
+        "Étape 3 (Insertion et commentaire de la citation) : La Grande Royale formule ce dilemme avec une lucidité tragique devant l’assemblée : « L’école où je pousse nos enfants tuera en eux ce qu’aujourd’hui nous aimons et conservons avec soin, à juste titre. » Le verbe brutal « tuera » souligne le prix spirituel de l’acculturation, mais le choix même de « pousser » les enfants révèle un sacrifice jugé nécessaire pour éviter la soumission durable.",
+        "Étape 4 (Conclusion partielle) : Ainsi, loin d’une vision simpliste, l’œuvre met en scène le défi permanent d’un dialogue équilibré entre enracinement et ouverture."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac : Rédiger un compte rendu critique complet d’une œuvre intégrale",
+      "enonce": "Sujet : Rédigez le plan détaillé puis l’introduction et la partie critique d’un compte rendu de lecture portant sur Une si longue lettre de Mariama Bâ (environ 25 à 30 lignes pour les parties rédigées).",
+      "corrige_etapes": [
+        "Étape 1 (Plan détaillé du compte rendu) : Introduction (auteur, titre, 1979, genre épistolaire, problématique de la dignité féminine entre tradition et modernité). I. Présentation objective (le cadre dakarois du mirasse ; les destins croisés de Ramatoulaye et Aïssatou ; les thèmes de la polygamie, des castes et de l’éducation). II. Analyse critique (1. Une écriture épistolaire qui conjugue intimité lyrique et réquisitoire social ; 2. Une réflexion nuancée qui refuse le rejet brutal des valeurs africaines et prône une modernité enracinée ; 3. Limites éventuelles : point de vue centré sur une élite intellectuelle urbaine). Conclusion (place fondatrice dans la littérature africaine francophone et ouverture vers Sous l’orage de Seydou Badian).",
+        "Étape 2 (Introduction rédigée) : « Publié en 1979 à Dakar et couronné par le premier prix Noma, Une si longue lettre de Mariama Bâ s’impose comme un texte fondateur de la littérature africaine francophone. À travers la correspondance fictive d’une veuve dakaroise adressée à son amie d’enfance, ce roman épistolaire interroge la condition de la femme sénégalaise au lendemain des indépendances, partagée entre le poids des coutumes et l’exigence d’émancipation. Après avoir présenté l’architecture et les thèmes essentiels du récit, nous évaluerons la portée esthétique et critique de cette œuvre majeure. »",
+        "Étape 3 (Partie critique rédigée) : « La réussite d’Une si longue lettre tient d’abord à la justesse de son dispositif narratif. En choisissant la forme d’une lettre écrite durant la retraite de veuvage, Mariama Bâ confère au récit une authenticité bouleversante où le registre lyrique se mêle constamment à la satire sociale. Loin de réduire son livre à un pamphlet manichéen, l’auteure nuance son propos en confrontant deux choix de vie dignes : la rupture libératrice d’Aïssatou et la fidélité lucide de Ramatoulaye. Si le regard porté sur la société demeure principalement celui de femmes instruites issues de la classe moyenne urbaine, la force morale des questions soulevées — respect dans le couple, refus des castes, responsabilité éducative — confère au roman une actualité intacte. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac : Mobiliser deux œuvres intégrales dans une dissertation littéraire",
+      "enonce": "Sujet de dissertation type Bac Sénégal : « Selon vous, la littérature africaine d’expression française a-t-elle pour seule mission de dénoncer les injustices sociales et politiques ? » En vous appuyant précisément sur deux œuvres intégrales étudiées (par exemple Les Bouts de bois de Dieu et L’Aventure ambiguë ou Une si longue lettre), construisez deux paragraphes argumentés opposés (un pour la thèse de l’engagement dénonciateur, un pour la nuance esthétique et existentielle).",
+      "corrige_etapes": [
+        "Étape 1 (Paragraphe 1 — Mission de dénonciation sociale et politique) : Il est indéniable que de nombreuses œuvres africaines francophones assument une fonction de combat et de dévoilement des injustices. Dans Les Bouts de bois de Dieu (1960), Ousmane Sembène retrace la grève des cheminots du Dakar-Niger pour dénoncer l’exploitation coloniale, les discriminations salariales et la brutalité de la répression. À travers des scènes saisissantes comme le procès de Diara ou la marche des femmes vers Dakar, le roman devient une tribune qui réveille la conscience politique et célèbre la dignité des opprimés.",
+        "Étape 2 (Paragraphe 2 — Nuance : quête spirituelle, psychologique et esthétique) : Toutefois, réduire la littérature africaine à une seule fonction protestataire reviendrait à ignorer sa richesse philosophique et artistique. Dans L’Aventure ambiguë (1961), Cheikh Hamidou Kane dépasse la simple dénonciation politique du colonialisme pour conduire une méditation métaphysique universelle sur la foi, la mort et la rencontre des civilisations. De même, la beauté stylistique et la profondeur psychologique de la confession de Ramatoulaye dans Une si longue lettre rappellent que le roman est aussi un art du langage et une exploration intime de la condition humaine.",
+        "Étape 3 (Transition de synthèse) : Les deux œuvres montrent ainsi que l’engagement le plus durable en littérature est indissociable d’une exigence esthétique et d’une interrogation sur le sens de l’existence."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la principale finalité d'une fiche de lecture pour l'élève de Terminale ?",
+      "question": "Que désigne le « paratexte » d’une œuvre intégrale ?",
       "options": [
-        "Remplacer entièrement la lecture de l'œuvre originale",
-        "Constituer un outil synthétique de mémorisation et de repérage de citations",
-        "Servir de brouillon pour le sujet d'invention",
-        "Établir la biographie exhaustive de l'éditeur"
+        "Les chapitres situés au milieu du roman",
+        "L’ensemble des éléments qui entourent le texte principal (titre, couverture, préface, épigraphe, date d’édition)",
+        "Les dialogues entre personnages secondaires",
+        "La bibliographie des ouvrages du même éditeur"
       ],
       "correctIndex": 1,
-      "explanation": "La fiche de lecture synthétise les éléments clés et répertorie les citations utiles pour les épreuves."
+      "explanation": "Le paratexte comprend tous les seuils du livre (titre, dédicace, préface, quatrième de couverture, date) qui orientent la lecture."
     },
     {
-      "question": "Dans un compte rendu de lecture, que doit éviter la partie objective ?",
+      "question": "Quelle longueur est recommandée pour une fiche de lecture efficace en Terminale ?",
       "options": [
-        "L'utilisation de citations",
-        "La présentation de la structure de l'œuvre",
-        "L'expression de jugements de valeur personnels",
-        "Le résumé des grands thèmes"
+        "Une demi-page de mots-clés sans phrases",
+        "Deux à trois pages structurées en rubriques claires",
+        "Quinze pages recopiant les meilleurs chapitres",
+        "Uniquement une liste de noms de personnages"
       ],
-      "correctIndex": 2,
-      "explanation": "La partie objective doit s'abstenir de tout jugement de valeur personnel, réservé à la partie critique."
+      "correctIndex": 1,
+      "explanation": "Une fiche de 2 à 3 pages reste suffisamment concise pour être révisée rapidement tout en contenant l’essentiel (contexte, structure, thèmes, citations)."
     },
     {
-      "question": "Quel élément ne figure généralement pas dans la fiche d'identité d'un roman ?",
+      "question": "Dans une copie manuscrite du Baccalauréat, comment doit-on présenter le titre d’une œuvre intégrale comme Une si longue lettre ?",
       "options": [
-        "Le nombre exact de mots du manuscrit original",
-        "La date de publication",
-        "Le contexte historique",
-        "Le genre littéraire"
+        "Entre parenthèses uniquement",
+        "Souligné (équivalent manuscrit de l’italique)",
+        "En lettres majuscules sans ponctuation",
+        "Sans aucune marque typographique"
+      ],
+      "correctIndex": 1,
+      "explanation": "À la main, le titre d’une œuvre intégrale se souligne ; les guillemets sont réservés aux citations et aux titres de poèmes ou de chapitres."
+    },
+    {
+      "question": "Quelle forme littéraire Mariama Bâ a-t-elle choisie pour Une si longue lettre ?",
+      "options": [
+        "La tragédie en cinq actes",
+        "Le roman épistolaire",
+        "Le conte fantastique",
+        "L’épopée en vers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le roman est constitué d’une longue lettre écrite par Ramatoulaye à son amie Aïssatou durant sa retraite de veuvage."
+    },
+    {
+      "question": "Dans Une si longue lettre, quel personnage choisit de divorcer pour préserver sa dignité face à la polygamie imposée par sa belle-mère ?",
+      "options": [
+        "Ramatoulaye",
+        "Aïssatou",
+        "Tante Nabou",
+        "Binetou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aïssatou quitte Mawdo Bâ lorsqu’il accepte d’épouser la petite Nabou imposée par Tante Nabou, puis réussit brillamment sa vie professionnelle."
+    },
+    {
+      "question": "Dans L’Aventure ambiguë, qui prononce la phrase célèbre invitant à envoyer les enfants à l’école étrangère pour apprendre « l’art de vaincre sans avoir raison » ?",
+      "options": [
+        "Thierno",
+        "La Grande Royale",
+        "Le Fou",
+        "Jean Lacroix"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Grande Royale, sœur du chef des Diallobé, impose ce choix pragmatique malgré la douleur qu’il représente pour la tradition."
+    },
+    {
+      "question": "Quelle est la structure globale d’un compte rendu de lecture réussi ?",
+      "options": [
+        "Un résumé intégral suivi d’une seule phrase d’appréciation",
+        "Introduction, présentation objective de l’œuvre, analyse critique argumentée et conclusion",
+        "Une biographie complète de l’auteur sans parler du livre",
+        "Une suite de citations recopiées sans commentaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le compte rendu combine toujours deux volets équilibrés : rendre compte fidèlement de l’œuvre, puis en proposer une évaluation critique fondée."
+    },
+    {
+      "question": "Quel temps verbal emploie-t-on généralement pour résumer l’intrigue d’une œuvre dans un compte rendu de lecture ?",
+      "options": [
+        "Le présent de narration",
+        "Le futur antérieur",
+        "Le passé antérieur",
+        "Le subjonctif imparfait"
       ],
       "correctIndex": 0,
-      "explanation": "Le nombre de mots n'a aucune pertinence littéraire pour l'analyse au baccalauréat."
+      "explanation": "Le présent de narration rend la présentation vivante, claire et conforme aux usages académiques."
     },
     {
-      "question": "Comment qualifie-t-on une citation sélectionnée pour une fiche de lecture ?",
+      "question": "Que faut-il faire si l’on a un doute sur les mots exacts d’une citation lors de l’épreuve du Bac ?",
       "options": [
-        "Longue et exhaustive",
-        "Brève, percutante et référencée",
-        "Modifiée pour les besoins de la cause",
-        "Anonyme"
+        "Inventer des mots entre guillemets pour faire illusion",
+        "Reformuler fidèlement l’idée de l’auteur sans mettre de guillemets",
+        "Supprimer complètement la référence à l’œuvre",
+        "Écrire uniquement le numéro de page"
       ],
       "correctIndex": 1,
-      "explanation": "Une bonne citation doit être courte, significative et pourvue de sa référence précise."
+      "explanation": "Les guillemets engagent la fidélité littérale : en cas de doute, une reformulation précise sans guillemets est parfaitement admise et préférable à une fausse citation."
     },
     {
-      "question": "Quel est le rôle du jugement critique dans le compte rendu ?",
+      "question": "Dans Les Bouts de bois de Dieu d’Ousmane Sembène, quelle est la particularité du système des personnages ?",
       "options": [
-        "Dénigrer systématiquement l'auteur",
-        "Évaluer la portée esthétique, thématique et argumentative de l'ouvrage",
-        "Corriger les fautes d'orthographe du texte",
-        "Traduire l'œuvre en langue nationale"
+        "Il repose sur un héros solitaire qui agit seul",
+        "Il met en scène un héros collectif incarné par la communauté des cheminots et des femmes en lutte",
+        "Il ne comporte aucun personnage féminin",
+        "Il met uniquement en scène des personnages mythologiques"
       ],
       "correctIndex": 1,
-      "explanation": "Le jugement critique évalue la valeur et la portée littéraire et idéologique de l'œuvre."
+      "explanation": "Sembène multiplie les figures (Bakayoko, Penda, Ramatoulaye, Fa Keïta, Tiémoko) pour montrer que la force de la grève est collective."
+    },
+    {
+      "question": "Pourquoi faut-il analyser un personnage en relation avec les autres dans une fiche de lecture ?",
+      "options": [
+        "Parce que le sens d’un personnage naît des oppositions, alliances et contrastes qui forment le système des personnages",
+        "Pour rallonger artificiellement la fiche",
+        "Parce qu’un roman ne possède jamais de personnage principal",
+        "Pour éviter de lire la fin du livre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le système des personnages révèle les tensions idéologiques de l’œuvre (ex. Ramatoulaye/Aïssatou, Thierno/Grande Royale)."
+    },
+    {
+      "question": "Quel défaut invalide la partie critique d’un compte rendu de lecture ?",
+      "options": [
+        "Analyser l’efficacité d’un registre ou d’une structure narrative",
+        "Se contenter d’un jugement vague et affectif (« c’est bien écrit et passionnant ») sans preuves textuelles",
+        "Rapprocher l’œuvre d’un autre roman au programme",
+        "Discuter l’actualité des thèmes abordés"
+      ],
+      "correctIndex": 1,
+      "explanation": "En Terminale, tout jugement critique doit être motivé par des arguments précis tirés du fond et de la forme de l’œuvre."
     }
   ],
   "fiche_memo": [
-    "La fiche de lecture est un pont entre la lecture solitaire et l'exercice académique du baccalauréat.",
-    "L'objectivité du compte rendu exige l'effacement du 'je' narratif au profit d'une analyse neutre de la structure.",
-    "Le système des personnages se lit à travers leur rôle actantiel et leur portée symbolique.",
-    "La citation doit être exacte, courte et systématiquement associée à sa référence de page.",
-    "Le jugement critique argumenté met en perspective l'œuvre avec son contexte et sa réception.",
-    "Évitez la paraphrase excessive lors de la synthèse des chapitres."
+    "Lire une œuvre intégrale au Bac suppose une lecture active crayon en main, en commençant par l’examen du paratexte.",
+    "La fiche de lecture (2-3 pages) comporte 6 rubriques : identité/contexte, structure/résumé analytique, système des personnages, espace-temps/style, thèmes, citations.",
+    "Le compte rendu de lecture est un texte rédigé en 4 temps : introduction, synthèse objective, analyse critique argumentée, conclusion avec ouverture.",
+    "Ne jamais confondre critique argumentée (fondée sur le style, la structure et la portée des idées) et simple réaction affective (« j’ai aimé »).",
+    "Exemples clés du programme Sénégal : Une si longue lettre (Mariama Bâ, 1979), L’Aventure ambiguë (Cheikh Hamidou Kane, 1961), Les Bouts de bois de Dieu (Ousmane Sembène, 1960).",
+    "À la main, le titre d’une œuvre intégrale se souligne toujours ; les citations courtes se placent entre guillemets et sont commentées.",
+    "En dissertation, un exemple d’œuvre intégrale doit être situé, analysé et relié explicitement à l’argument défendu.",
+    "Croiser ses fiches dans un tableau thématique transversal prépare efficacement tous les sujets de dissertation."
   ],
   "lexique": [
     {
-      "terme": "Fiche de lecture",
-      "definition": "Document synthétique regroupant les informations clés, la structure, les thèmes et les citations d'une œuvre."
+      "terme": "Paratexte",
+      "definition": "Ensemble des éléments périphériques qui accompagnent un livre (titre, préface, épigraphe, date, quatrième de couverture) et éclairent sa lecture."
     },
     {
-      "terme": "Compte rendu",
-      "definition": "Récit argumenté et structuré qui expose le contenu d'une œuvre avant d'en proposer une analyse critique."
+      "terme": "Système des personnages",
+      "definition": "Organisation des relations d’opposition, de complémentarité ou de hiérarchie entre les personnages d’une œuvre."
     },
     {
-      "terme": "Paraphrase",
-      "definition": "Action de répéter un texte en d'autres termes sans y apporter d'analyse critique ou de recul."
+      "terme": "Roman épistolaire",
+      "definition": "Roman composé d’une ou de plusieurs lettres fictives échangées entre des personnages (ex. Une si longue lettre)."
     },
     {
-      "terme": "Portée littéraire",
-      "definition": "Valeur esthétique, stylistique et universelle d'une œuvre au sein de l'histoire de la littérature."
+      "terme": "Compte rendu critique",
+      "definition": "Texte rédigé qui expose objectivement le contenu d’une œuvre puis en propose une évaluation argumentée sur le fond et la forme."
     },
     {
-      "terme": "Contexte de production",
-      "definition": "Ensemble des conditions historiques, sociales, politiques et culturelles qui entourent la création d'une œuvre."
+      "terme": "Incipit",
+      "definition": "Premières lignes ou premières pages d’un récit, qui mettent en place le cadre, les personnages et le pacte de lecture."
+    },
+    {
+      "terme": "Excipit",
+      "definition": "Dernières lignes d’une œuvre narrative, qui clôturent l’intrigue et fixent la portée finale du texte."
+    },
+    {
+      "terme": "Polyphonie narrative",
+      "definition": "Procédé consistant à faire entendre plusieurs voix, consciences ou points de vue complémentaires au sein d’une même œuvre."
+    },
+    {
+      "terme": "Acculturation",
+      "definition": "Processus de modification culturelle résultant du contact prolongé entre deux cultures, souvent vécu comme un déchirement en contexte colonial."
+    },
+    {
+      "terme": "Littérature engagée",
+      "definition": "Littérature par laquelle l’écrivain met son art au service d’une cause sociale, politique, morale ou humaniste."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quelles sont les 6 rubriques d’une fiche de lecture complète ?",
+      "back": "1. Identité et contexte ; 2. Structure et résumé analytique ; 3. Système des personnages ; 4. Espace-temps et écriture ; 5. Thèmes majeurs ; 6. Citations clés."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelle est la différence entre fiche de lecture et compte rendu de lecture ?",
+      "back": "La fiche est un outil synthétique par rubriques pour réviser ; le compte rendu est un texte entièrement rédigé articulant présentation objective et analyse critique."
+    },
+    {
+      "tag": "Œuvre clé",
+      "front": "Pourquoi Mariama Bâ choisit-elle la forme épistolaire dans Une si longue lettre ?",
+      "back": "La lettre adressée à Aïssatou pendant le mirasse permet d’unir confession intime, solidarité féminine et critique lucide de la polygamie et des castes."
+    },
+    {
+      "tag": "Œuvre clé",
+      "front": "Que symbolise le découpage en deux parties de L’Aventure ambiguë ?",
+      "back": "Il matérialise le déchirement de Samba Diallo entre le monde spirituel des Diallobé (1re partie) et l’exil rationaliste à Paris (2e partie)."
+    },
+    {
+      "tag": "Typographie",
+      "front": "Comment présenter un titre de roman et une citation dans une copie manuscrite ?",
+      "back": "Le titre d’une œuvre intégrale se souligne ; la citation exacte se place entre guillemets français et doit toujours être commentée."
+    },
+    {
+      "tag": "Dissertation",
+      "front": "Comment rendre un exemple littéraire vraiment convaincant au Bac ?",
+      "back": "Ne jamais se contenter de citer un titre : il faut situer un épisode précis, expliquer son sens et montrer en quoi il prouve l’argument du paragraphe."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Méthodologie rigoureuse pour concevoir une fiche de lecture exploitable au baccalauréat et rédiger un compte rendu articulant objectivité et jugement critique."
+  }
 }

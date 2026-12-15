@@ -6,84 +6,140 @@
   "numero_chapitre": 8,
   "titre_chapitre": "Le texte suivi de questions",
   "duree_heures": 4,
+  "partie": "Partie II — Argumentation et maîtrise de la langue",
+  "resume_court": "Méthodologie rigoureuse du Texte Suivi de Questions (TSQ) en Terminale : stratégie de lecture analytique, traitement des questions de compréhension explicite et implicite, explication lexicale et stylistique en contexte, et rédaction de la question de réflexion finale.",
   "objectifs_pedagogiques": [
-    "Répondre avec précision et en phrases rédigées aux questions de compréhension",
-    "Expliquer le sens d un mot ou d une expression selon son contexte précis",
-    "Rédiger une réponse argumentée claire à la question de réflexion finale"
+    "Appliquer une stratégie de lecture stratifiée permettant de dégager la structure, le thème et la thèse d’un texte",
+    "Répondre en phrases complètes, précises et justifiées aux questions de compréhension explicite et implicite",
+    "Expliquer le sens d’un mot ou d’une expression en contexte et analyser les faits de langue (grammaire, énonciation, style)",
+    "Rédiger une réponse argumentée structurée à la question de réflexion ou de discussion finale",
+    "Gérer efficacement son temps et éviter la paraphrase, le hors-sujet et les réponses télégraphiques"
   ],
   "prerequis": [
-    "Maîtrise des techniques de lecture méthodique et analytique",
-    "Connaissance des grands mouvements littéraires et des enjeux de civilisation",
-    "Aptitude à la rédaction de paragraphes argumentés"
+    "Maîtrise des outils d’analyse stylistique, énonciative et grammaticale",
+    "Capacité à distinguer thème, thèse, arguments et exemples dans un texte",
+    "Pratique de la rédaction de paragraphes argumentés cohérents"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un Texte Suivi de Questions, pourquoi est-il interdit de répondre simplement par « Oui », « Non » ou une liste de mots sans verbe ?",
+      "options": [
+        "Parce que les questions portent toujours sur la poésie",
+        "Parce que l’exercice évalue la maîtrise de la langue écrite : chaque réponse doit être une phrase complète, autonome et justifiée par le texte",
+        "Parce que le barème n’accorde des points qu’à la longueur de la copie",
+        "Parce que les textes supports sont toujours trop courts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au lycée et à l’examen, toute réponse doit reprendre les termes de la question dans une syntaxe complète et s’appuyer sur une justification textuelle précise."
+    },
+    {
+      "question": "Lorsqu’une question demande d’expliquer le sens d’une expression « selon le contexte », que faut-il éviter absolument ?",
+      "options": [
+        "De relire la phrase qui précède et celle qui suit l’expression",
+        "De donner une définition générale de dictionnaire déconnectée du sens précis pris dans le passage",
+        "De proposer un synonyme adapté à la phrase",
+        "De préciser si le sens est propre ou figuré"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un même mot change de nuance ou de valeur selon le contexte (sens figuré, ironique, péjoratif). Il faut toujours expliquer ce que le terme signifie précisément dans cet extrait."
+    },
+    {
+      "question": "Que désigne le « sens implicite » dans une question de compréhension ?",
+      "options": [
+        "Une information recopiée mot pour mot dans le premier paragraphe",
+        "Ce qui est suggéré entre les lignes (sous-entendu, présupposé, ironie) sans être affirmé directement",
+        "La date de publication du texte dans le paratexte",
+        "La nature grammaticale d’un mot souligné"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’implicite regroupe les présupposés et sous-entendus que le lecteur doit déduire à partir d’indices lexicaux, grammaticaux ou stylistiques."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Approche globale et analyse des questions de compréhension",
+      "titre": "1. La lecture active et le décodage du questionnaire",
       "explication_complete": [
-        "L épreuve du texte suivi de questions constitue la première partie de l examen du baccalauréat en français. Elle évalue l aptitude du candidat à lire attentivement un texte littéraire ou argumentatif, à en saisir la structure et à restituer les informations textuelles avec rigueur et concision.",
-        "La première étape indispensable avant toute rédaction consiste en une lecture active et stratifiée du texte support. Cette lecture doit être doublée d un survol attentif du questionnaire afin d identifier les grands axes d évaluation : repérage d informations explicites, analyse implicite et interprétation contextuelle."
+        "L’exercice du Texte Suivi de Questions (TSQ), très pratiqué dans les devoirs surveillés de Terminale et présent sous forme de questions de vocabulaire, de compréhension et de discussion dans l’épreuve du Baccalauréat, évalue simultanément la finesse de lecture, la rigueur linguistique et l’aptitude à argumenter. Beaucoup d’élèves perdent des points précieux non par manque de compréhension, mais parce qu’ils se précipitent sur la première question sans avoir saisi l’architecture globale du texte.",
+        "La réussite du TSQ repose sur la méthode des trois lectures. La première lecture, rapide et continue, vise à identifier le paratexte (auteur, titre, date, source), le genre (article de presse, essai, extrait romanesque, discours), le thème général et la tonalité d’ensemble. La deuxième lecture se fait crayon en main : l’élève numérote les paragraphes, entoure les connecteurs logiques (mais, cependant, en effet, dès lors), souligne la thèse défendue et repère les ruptures de ton ou de point de vue.",
+        "La troisième lecture intervient après un examen attentif de l’ensemble du questionnaire. Lire toutes les questions d’un seul tenant avant de rédiger la première réponse offre un double avantage : d’une part, l’ordre des questions éclaire souvent la progression logique du texte ; d’autre part, on évite de se répéter d’une réponse à l’autre ou de traiter dans la question 1 ce qui est explicitement demandé à la question 3.",
+        "Chaque consigne doit enfin être décodée à partir de son verbe directeur. « Relevez » demande une citation exacte entre guillemets (avec le numéro de ligne si le texte est numéroté) ; « Expliquez » attend une reformulation claire et développée ; « Justifiez » impose d’apporter une preuve textuelle précise ; « Analysez » ou « Commentez » exige d’identifier des procédés d’écriture et d’en dégager l’effet de sens ; « Discutez » appelle une réflexion nuancée confrontant plusieurs points de vue."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "La stratégie des trois lectures",
-          "contenu": "Effectuez une première lecture rapide pour saisir le thème général et la tonalité. Procédez à une deuxième lecture minutieuse crayon en main pour souligner les connecteurs logiques, les champs lexicaux dominants et les articulations du texte. Enfin, lisez l ensemble des questions pour relier chaque interrogation à une portion précise du corpus textuel."
-        },
-        {
-          "type": "REGLE",
-          "titre": "L exigence de la rédaction complète",
-          "contenu": "Il est strictement proscrit de répondre aux questions sous forme de notes, de tirets ou de phrases nominales tronquées, sauf mention explicite contraire. Chaque réponse doit constituer un énoncé syntaxiquement autonome, reprenant les termes de la question pour ancrer le propos."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. L analyse lexicale et sémantique en contexte",
-      "explication_complete": [
-        "L une des difficultés majeures de cette épreuve réside dans l explication de mots ou d expressions. Le correcteur n attend pas une définition de dictionnaire abstraite ou décontextualisée, mais bien la mise en lumière de la valeur sémique que revêt le terme à l intérieur précis du texte proposé.",
-        "Pour réussir cette sous-épreuve, le candidat doit observer la nature grammaticale du mot, son étymologie apparente si elle éclaire son sens, mais surtout son voisinage syntaxique et sémantique."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Traitement d un terme polysémique",
-          "contenu": "Face à l expression 'cette liberté pesante' extraite d un réquisitoire contre l exil, il convient d expliquer que le qualificatif 'pesante' ne relève pas de la masse physique, mais métaphorique, traduisant le fardeau psychologique et la responsabilité morale qu implique l affranchissement des traditions.",
-          "conclusion": "L explication contextuelle prime toujours sur le sens premier du dictionnaire."
+          "titre": "Décoder les verbes de consigne au TSQ",
+          "contenu": "Relever = citer fidèlement entre guillemets. Reformuler = dire avec ses propres mots sans plagier. Justifier = prouver par un indice du texte. Analyser = identifier un procédé (lexique, syntaxe, figure) et interpréter son effet. Apprécier / Discuter = argumenter personnellement avec nuances et exemples."
         },
         {
           "type": "ATTENTION",
-          "titre": "Les pièges du contresens sémantique",
-          "contenu": "Ne confondez jamais le sens dénoté d un mot avec sa connotation littéraire dans le texte. Un terme apparemment neutre peut se charger d une ironie mordante ou d une gravité pathétique selon le projet de l auteur."
+          "titre": "Le piège de la précipitation",
+          "contenu": "Ne répondez jamais à la question 1 avant d’avoir lu la dernière question du sujet. Un coup d’œil global sur le questionnaire (3 minutes) évite les redites et révèle la logique d’ensemble attendue par le concepteur du sujet."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La question de réflexion finale et l argumentation",
+      "titre": "2. Traiter les questions de compréhension : explicite, implicite et anti-paraphrase",
       "explication_complete": [
-        "Couronnement de l exercice, la question de réflexion invite le candidat à prendre position par rapport à une problématique soulevée par le texte. Elle exige une mini-dissertation condensée comportant une introduction partielle, un développement argumenté illustré par des exemples précis et une conclusion synthétique.",
-        "La pertinence des arguments doit s appuyer sur la culture littéraire, historique et philosophique acquise tout au long du cycle secondaire, tout en maintenant un lien constant avec le texte d origine."
+        "Les questions de compréhension se répartissent généralement en deux niveaux de difficulté. Le premier niveau porte sur l’explicite : il s’agit de repérer la thèse principale, les arguments avancés, les causes ou conséquences d’un phénomène, ou encore l’attitude d’un personnage. Même lorsque l’information figure clairement dans le texte, l’élève ne doit jamais recopier brutalement deux phrases du texte en guise de réponse : c’est la paraphrase servile, lourdement sanctionnée.",
+        "Pour éviter la paraphrase, il faut reformuler l’idée avec un vocabulaire personnel et précis, puis — et seulement ensuite — appuyer sa reformulation par une courte citation ciblée (deux à six mots entre guillemets). Par exemple, au lieu de recopier toute une phrase d’un texte sur l’exode rural, on écrira : « L’auteur attribue le départ des jeunes vers Dakar à l’absence de perspectives économiques durables dans les campagnes, évoquant \"l’asphyxie des terres\" et \"l’illusion des lumières urbaines\". »",
+        "Le second niveau porte sur l’implicite : présupposés, sous-entendus, ironie, non-dits ou prise de position indirecte. Un présupposé est inscrit dans la langue même (dire « l’école sénégalaise a cessé d’être le seul lieu de transmission » présuppose qu’elle l’a été autrefois). Un sous-entendu dépend de la situation d’énonciation et du contexte culturel : si un personnage dit d’un dirigeant corrompu qu’il possède « un sens aigu de ses intérêts particuliers », le sous-entendu ironique dénonce son égoïsme.",
+        "Enfin, toute réponse de compréhension doit respecter trois règles formelles : reprendre dans la phrase d’attaque les mots-clés de la question pour rendre la copie lisible sans le sujet, structurer la réponse lorsqu’elle comporte plusieurs éléments (d’abord, ensuite, enfin), et veiller à une correction orthographique et syntaxique irréprochable."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure de la réponse argumentée",
-          "contenu": "La réponse doit s articuler en trois mouvements : 1) Affirmation de la thèse ou de la position adoptée. 2) Justification par des arguments logiques étayés d exemples culturels ou textuels. 3) Bilan intermédiaire confirmant la portée de la réflexion."
+          "titre": "La formule gagnante d’une réponse de compréhension",
+          "contenu": "Reprise des termes de la question + réponse reformulée avec vos propres mots + justification par une courte citation entre guillemets (ou référence précise au paragraphe). Cette structure garantit clarté, rigueur et absence de paraphrase."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Corriger une réponse paraphrasée",
+          "contenu": "Question : « Pourquoi l’auteur critique-t-il l’usage excessif des réseaux sociaux chez les jeunes ? » Mauvaise réponse : « Parce que \"les écrans dévorent leurs nuits et brisent leur concentration\". » Bonne réponse : « L’auteur critique l’usage excessif des réseaux sociaux parce qu’il nuit à la fois à la santé physique des jeunes, en réduisant leur temps de sommeil (\"dévorent leurs nuits\"), et à leurs capacités intellectuelles en fragmentant leur attention (\"brisent leur concentration\"). »"
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. Soigner la présentation, la correction linguistique et la gestion du temps",
+      "titre": "3. Questions de vocabulaire en contexte, de grammaire et de style",
       "explication_complete": [
-        "La qualité intrinséque d une copie s évalue également à l aune de sa présentation matérielle et de sa correction grammaticale et orthographique. Un devoir truffé de ratures, manquant d alinéas ou présentant des fautes d accord rédhibitoires perd de sa force persuasive.",
-        "La gestion du temps est un facteur clé de réussite : il est conseillé de consacrer un quart du temps imparti à la lecture et au brouillon, et le reste à la rédaction soignée et à la relecture minutieuse."
+        "Le deuxième volet du Texte Suivi de Questions évalue la maîtrise fine de la langue : vocabulaire en contexte, faits grammaticaux et procédés stylistiques. En vocabulaire, la consigne la plus fréquente consiste à expliquer un mot, une locution ou une image « selon le contexte ». Il faut systématiquement observer la classe grammaticale du terme, sa formation étymologique éventuelle (préfixe, radical, suffixe) et surtout son environnement immédiat dans la phrase.",
+        "Une explication lexicale complète procède en trois étapes : d’abord indiquer si le terme est employé au sens propre ou au sens figuré (métaphorique, ironique, péjoratif) ; ensuite proposer un équivalent ou une périphrase exacte de même classe grammaticale ; enfin montrer ce que ce choix lexical apporte au sens du passage. Par exemple, dans l’expression « une jeunesse enchaînée par le mimétisme », le participe passé « enchaînée » est pris au sens figuré : il signifie « privée de liberté intellectuelle, soumise », et l’image des chaînes souligne la violence aliénante de l’imitation aveugle.",
+        "Les questions de grammaire en Terminale portent fréquemment sur la valeur des temps et des modes (imparfait descriptif ou itératif, conditionnel d’atténuation ou de doute, présent de vérité générale), sur la nature et la fonction d’une proposition subordonnée (relative, complétive, circonstancielle de cause, de concession ou de conséquence), sur les valeurs des connecteurs logiques ou sur la transformation d’un discours rapporté. Là encore, la règle est d’identifier exactement le fait grammatical puis d’expliquer son rôle dans l’argumentation.",
+        "Quant aux questions stylistiques (registres, figures de style, champs lexicaux, indices d’énonciation), elles exigent la même discipline : relever des indices précis, nommer techniquement le procédé sans approximation, et conclure sur son effet persuasif ou émotionnel."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Le chronogramme de l épreuve",
-          "contenu": "Sur une durée globale de deux heures, prévoyez 30 minutes pour l analyse du texte et la formulation des réponses au brouillon, 1 heure et 15 minutes pour la rédaction propre sur la copie, et 15 minutes indispensables pour la relecture orthographique."
+          "titre": "Expliquer un mot en contexte en 3 étapes",
+          "contenu": "1. Vérifier la nature grammaticale (un nom s’explique par un nom, un adjectif par un adjectif, un verbe par un verbe). 2. Préciser la valeur (sens propre/figuré, mélioratif/péjoratif). 3. Donner une reformulation exacte adaptée à la phrase du texte et commenter la nuance apportée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais confondre nature et fonction grammaticale",
+          "contenu": "La nature (ou classe grammaticale) est l’identité permanente d’un mot ou d’une proposition (nom, adjectif, proposition subordonnée conjonctive). La fonction est le rôle qu’il joue dans la phrase (sujet, COD, complément circonstanciel de concession). Lisez toujours attentivement si la question demande l’une, l’autre, ou les deux."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Réussir la question de réflexion finale (mini-dissertation)",
+      "explication_complete": [
+        "Le Texte Suivi de Questions s’achève presque toujours par une question de réflexion personnelle (notée sur 6 à 10 points selon les devoirs, proche par son esprit de la discussion qui suit le résumé au Baccalauréat). Elle invite le candidat à prolonger, nuancer ou discuter une affirmation tirée du texte support, dans un développement organisé de 25 à 40 lignes.",
+        "Même si son format est plus resserré qu’une dissertation complète de quatre heures, la question de réflexion exige une véritable architecture argumentative. Elle s’ouvre par une brève introduction de 4 à 6 lignes qui rappelle le thème et l’affirmation de l’auteur, formule une problématique claire et annonce les deux mouvements de la réponse. Elle se termine par une courte conclusion de 3 à 5 lignes qui synthétise la position personnelle du candidat et ouvre brièvement la réflexion.",
+        "Le corps du développement s’organise idéalement en deux parties équilibrées (souvent selon un plan dialectique « Oui, mais... » ou un plan analytique « Causes / Solutions » ou « Enjeux / Limites » selon la formulation du sujet). Chaque partie comprend un ou deux paragraphes structurés : une idée directrice claire, une explication logique, et au moins un exemple précis emprunté à la littérature (œuvres au programme), à l’histoire, à l’actualité sénégalaise ou à la culture générale.",
+        "Une attention particulière doit être portée aux transitions et aux connecteurs logiques qui rendent visible la progression de la pensée (Certes, Toutefois, En outre, Force est de constater que, Dès lors). Le candidat veille à adopter un ton mesuré, nuancé et personnel, sans jamais tomber dans la caricature, le ton moralisateur ou la simple répétition des exemples déjà présents dans le texte support."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Ne jamais recycler les exemples du texte support",
+          "contenu": "Dans la question de réflexion finale, vous devez montrer votre culture personnelle : appuyez-vous sur des exemples nouveaux (œuvres étudiées en classe, faits historiques, réalités contemporaines du Sénégal et du monde) et non sur les illustrations déjà fournies par l’auteur du texte."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Gérer son temps sur un TSQ de 2 heures",
+          "contenu": "15 min : les trois lectures et le brouillon des réponses courtes. 45 min : rédaction soignée des questions de compréhension, vocabulaire, grammaire et style. 15 min : plan détaillé et recherche d’exemples pour la question de réflexion. 35 min : rédaction de la question de réflexion. 10 min : relecture orthographique et syntaxique."
         }
       ],
       "formules": []
@@ -93,146 +149,294 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Repérage des informations explicites et reformulation",
-      "enonce": "À partir d un extrait d œuvre sénégalaise abordant l exode rural vers Dakar, relevez les trois causes économiques majeures mentionnées par l auteur et reformulez-les en une seule phrase rédigée.",
+      "titre": "Expliquer des mots et expressions en contexte",
+      "enonce": "Lisez cet extrait : « Face à la désertification culturelle que provoque la consommation passive d’images éphémères, la bibliothèque scolaire demeure un rempart modeste mais irremplaçable. » Expliquez précisément, selon le contexte, les trois expressions soulignées : 1) « désertification culturelle » ; 2) « images éphémères » ; 3) « un rempart ».",
       "corrige_etapes": [
-        "Étape 1 : Localiser dans le texte les paragraphes traitant des motivations du départ des campagnes.",
-        "Étape 2 : Extraire les éléments bruts : la récurrence des sécheresses, la paupérisation des sols agricoles et l illusion d un eldorado urbain.",
-        "Étape 3 : Rédiger la réponse en assemblant ces éléments sous une forme synthétique et correcte : 'Les causes économiques du départ résident dans la dégradation des conditions agraires due aux aléas climatiques, l effondrement des revenus ruraux et l attrait exercé par le miroir aux alouettes de la capitale.'"
+        "Étape 1 (« désertification culturelle ») : Emploi métaphorique (sens figuré) du nom « désertification » (qui désigne au sens propre l’appauvrissement et l’assèchement d’un sol). En contexte, l’expression signifie l’appauvrissement progressif et inquiétant de la vie intellectuelle, de l’imaginaire et de la culture générale.",
+        "Étape 2 (« images éphémères ») : L’adjectif « éphémères » signifie « de très courte durée, fugaces, aussitôt oubliées ». Associé à « consommation passive », il désigne les contenus numériques rapides (vidéos courtes, flux continus) qui sollicitent l’attention sans laisser de trace durable ni nourrir la réflexion.",
+        "Étape 3 (« un rempart ») : Emploi métaphorique (sens figuré). Au sens propre, un rempart est un mur de fortification protégeant une cité ; en contexte, il désigne une protection solide, un lieu de résistance intellectuelle contre l’appauvrissement culturel."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Explication de texte et contextualisation lexicale",
-      "enonce": "Dans un texte argumentatif, l auteur qualifie l engagement intellectuel de 'sacerdoce incommodant'. Expliquez cette expression en tenant compte du contexte de contestation politique à Saint-Louis.",
+      "titre": "Identifier nature, fonction et valeur argumentative d’une subordonnée",
+      "enonce": "Soit la phrase : « Bien que les outils numériques facilitent l’accès immédiat à l’information, ils ne sauraient remplacer le patient apprentissage de l’esprit critique. » 1) Donnez la nature et la fonction de la proposition « Bien que les outils numériques facilitent l’accès immédiat à l’information ». 2) Expliquez la valeur du conditionnel « ne sauraient » et la stratégie argumentative de la phrase.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le terme 'sacerdoce' en dégageant l idée de don de soi, de mission sacrée et de sacrifice au service d une communauté.",
-        "Étape 2 : Analyser l adjectif 'incommodant' qui renvoie à la gêne, aux tracasseries policières et aux persécutions subies par l opposant politique.",
-        "Étape 3 : Synthétiser l ensemble : l expression désigne la mission exigeante et douloureuse de l intellectuel qui choisit de dire la vérité au pouvoir au péril de sa tranquillité personnelle."
+        "Étape 1 (Nature et fonction) : « Bien que les outils numériques facilitent l’accès immédiat à l’information » est une proposition subordonnée conjonctive (introduite par la locution conjonctive « bien que », suivie du subjonctif « facilitent »), ayant pour fonction complément circonstanciel d’opposition / de concession du verbe principal « ne sauraient remplacer ».",
+        "Étape 2 (Valeur du conditionnel) : Dans la locution soutenue « ne sauraient + infinitif », le conditionnel exprime une impossibilité catégorique formulée avec élégance et nuance (équivalent de « ne peuvent en aucun cas »).",
+        "Étape 3 (Stratégie argumentative) : L’auteur recourt à une concession stratégique : il commence par reconnaître un mérite indéniable du numérique (rapidité d’accès au savoir) afin de paraître objectif et de rendre d’autant plus forte sa réfutation principale (la primauté irremplaçable de l’esprit critique)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Rédaction d une réponse argumentée sur la tradition et la modernité",
-      "enonce": "Face au dilemme de la déculturation évoqué dans le corpus textuel, rédigez une réponse argumentative d une quinzaine de lignes démontrant si la jeunesse africaine peut concilier héritage culturel et exigences technologiques mondiales.",
+      "titre": "Repérer l’implicite (présupposé et sous-entendu)",
+      "enonce": "Analysez l’implicite dans chacun des deux énoncés suivants en distinguant présupposé et sous-entendu : a) « Enfin, cette municipalité commence à s’intéresser à l’assainissement des quartiers périphériques. » b) « Pour un ministre chargé de la jeunesse, il connaît remarquablement bien les salons climatisés de la capitale. »",
       "corrige_etapes": [
-        "Étape 1 : Poser clairement la problématique de la double appartenance de la jeunesse entre enracinement et ouverture.",
-        "Étape 2 : Avancer l argument selon lequel les technologies de l information ne détruisent pas l identité si elles sont domestiquées par les valeurs de solidarité et de sagesse ancestrale.",
-        "Étape 3 : Conclure en affirmant que la modernité réussie est une synthèse originale et non une aliénation mimétique."
+        "Étape 1 (Énoncé a) : Le verbe d’aspect « commence à » présuppose logiquement que la municipalité ne s’y intéressait pas auparavant. L’adverbe exclamatif/modal « Enfin » introduit un sous-entendu critique : cette action arrive avec un retard coupable après une longue négligence.",
+        "Étape 2 (Énoncé b) : L’antiphrase et le décalage ironique (« connaît remarquablement bien les salons climatisés ») créent un sous-entendu satirique : le ministre reste enfermé dans son confort bureaucratique à Dakar au lieu d’aller sur le terrain écouter les réalités des jeunes dans les régions.",
+        "Étape 3 (Bilan) : Dans les deux cas, l’implicite permet au locuteur de formuler une critique acerbe sans attaque frontale explicite, en sollicitant la complicité intellectuelle du lecteur."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Épreuve complète de synthèse et de réflexion",
-      "enonce": "Traitez le sujet type bac portant sur un texte engagé : après avoir identifié la thèse principale de l auteur, expliquez le champ lexical de la souffrance et rédigez un paragraphe argumenté sur la légitimité de l art engagé en Afrique.",
+      "type": "Approfondissement",
+      "titre": "Construire le plan détaillé d’une question de réflexion",
+      "enonce": "Question de réflexion finale d’un TSQ : « Pensez-vous, comme l’auteur, que la réussite professionnelle dépende avant tout des diplômes universitaires ? » Proposez une problématique claire, un plan détaillé en deux axes (avec deux arguments et deux exemples précis par axe) et une phrase d’ouverture pour la conclusion.",
       "corrige_etapes": [
-        "Étape 1 : Restitution fidèle de la thèse centrale par une citation courte et encadrée.",
-        "Étape 2 : Relevé rigoureux des termes pathétiques et analyse de leur impact émotionnel sur le lecteur.",
-        "Étape 3 : Rédaction de la réflexion finale en articulant l art à la fonction sociale de veille citoyenne."
+        "Étape 1 (Problématique) : Si le diplôme universitaire constitue un passeport reconnu vers l’emploi qualifié, suffit-il à garantir la réussite professionnelle dans une économie contemporaine en mutation rapide ?",
+        "Étape 2 (Axe 1 — Le diplôme reste un levier fondamental) : Arg. 1 : Il certifie des compétences techniques et scientifiques indispensables dans les métiers réglementés (médecine, ingénierie, magistrature, enseignement). Exemple : l’accès aux concours de la fonction publique ou aux hôpitaux universitaires de Dakar exige des titres académiques précis. Arg. 2 : Il développe la rigueur méthodologique, l’esprit de synthèse et la capacité d’adaptation à long terme.",
+        "Étape 3 (Axe 2 — La réussite repose aussi sur d’autres facteurs décisifs) : Arg. 1 : L’esprit d’initiative, la formation professionnelle pratique et les savoir-faire artisanaux ou numériques créent de nombreux emplois. Exemple : l’essor des entrepreneurs sénégalais dans l’agro-industrie, le numérique ou la couture contemporaine. Arg. 2 : Les qualités humaines (persévérance, sens du collectif, éthique, réseau) sont déterminantes pour durer et évoluer.",
+        "Étape 4 (Ouverture) : Dès lors, l’enjeu majeur pour l’école et l’université au Sénégal n’est-il pas d’articuler plus étroitement l’exigence académique des diplômes et l’acquisition de compétences pratiques ?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet complet type Bac : Texte Suivi de Questions (Partie Compréhension, Vocabulaire et Langue)",
+      "enonce": "Texte support :\n« Dans nos villes africaines en pleine effervescence, l’arbre est trop souvent traité comme un obstacle gênant sur le chemin du béton. Dès qu’une avenue s’élargit ou qu’un immeuble s’élève, les tronçonneuses effacent en quelques heures des décennies d’ombre et de mémoire. Pourtant, sous nos latitudes où la chaleur devient chaque année plus accablante, abattre un baobab ou un caïlcédrat n’est pas un simple geste technique : c’est une mutilation écologique et sociale. Car l’arbre n’offre pas seulement de la fraîcheur ; il protège les sols, purifie l’air et demeure le lieu fraternel où se tissent le dialogue des générations et la paix du quartier. Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer. »\n\nQuestions (12 points) :\n1. Quelle est la thèse défendue par l’auteur ? Reformulez-la sans recopier le texte. (3 pts)\n2. Relevez deux arguments précis par lesquels l’auteur justifie la valeur de l’arbre en ville. (3 pts)\n3. Expliquez en contexte l’expression « une mutilation écologique et sociale ». (3 pts)\n4. Identifiez et analysez deux figures de style présentes dans la dernière phrase du texte. (3 pts)",
+      "corrige_etapes": [
+        "Étape 1 (Réponse Q1 — Thèse) : L’auteur soutient que l’urbanisation moderne en Afrique commet une grave erreur en sacrifiant les arbres au profit du béton, car la végétation est indispensable à la fois à l’équilibre climatique et au lien social dans la cité.",
+        "Étape 2 (Réponse Q2 — Deux arguments) : Premièrement, l’auteur avance un argument environnemental et sanitaire : face au réchauffement climatique, l’arbre rafraîchit la ville, préserve les sols et assainit l’atmosphère (« protège les sols, purifie l’air »). Deuxièmement, il avance un argument culturel et communautaire : l’arbre constitue un espace de sociabilité intergénérationnelle et d’harmonie urbaine (« où se tissent le dialogue des générations et la paix du quartier »).",
+        "Étape 3 (Réponse Q3 — Vocabulaire en contexte) : Le nom « mutilation » est employé au sens figuré (métaphore corporelle). Au sens propre, il désigne l’amputation violente d’un membre ; ici, il souligne que la coupe d’arbres anciens blesse gravement la ville dans son intégrité vitale. Les deux adjectifs précisent cette double blessure : « écologique » renvoie à la destruction de l’écosystème et de la fraîcheur naturelle, tandis que « sociale » désigne la disparition d’un lieu de rencontre et de mémoire collective.",
+        "Étape 4 (Réponse Q4 — Figures de style) : Dans la dernière phrase (« Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer »), on relève d’abord une métaphore antithétique — « désert de pierre » — qui associe la ville bétonnée à un espace stérile et inhabitable, en contradiction avec l’idée même de « cité moderne ». On relève ensuite une hyperbole (ou métaphore physiologique) avec le verbe « suffoquer », qui dramatise l’asphyxie physique et morale des habitants privés de nature afin d’alerter les décideurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet complet type Bac : Question de réflexion finale rédigée sur le texte précédent",
+      "enonce": "Suite du sujet précédent (8 points) : « Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer. » Dans un développement structuré de 25 à 35 lignes, vous vous demanderez comment concilier l’essor urbain nécessaire des villes africaines avec la préservation de l’environnement.",
+      "corrige_etapes": [
+        "Étape 1 (Introduction rédigée) : « Face à une croissance démographique rapide, les métropoles africaines comme Dakar, Abidjan ou Lagos doivent multiplier les logements et les infrastructures routières. Pourtant, comme le rappelle l’auteur, un urbanisme réduit au seul béton risque de rendre la ville invivable. Dès lors, comment répondre aux besoins légitimes de modernisation urbaine tout en préservant les espaces verts et l’équilibre écologique ? Nous montrerons d’abord pourquoi la croissance urbaine menace aujourd’hui la nature en ville, avant d’explorer les solutions permettant de bâtir des cités africaines durables. »",
+        "Étape 2 (Premier axe — Les contraintes réelles de l’urbanisation) : « Il convient d’abord de reconnaître que l’extension rapide des villes répond à des urgences sociales réelles : loger une population jeune, désenclaver les quartiers périphériques par des routes et des transports collectifs (comme le TER ou le BRT à Dakar), et bâtir des écoles ou des hôpitaux. Cependant, lorsque cette expansion s’effectue sans planification rigoureuse, la spéculation foncière conduit à l’abattage massif d’arbres, à l’imperméabilisation des sols — qui aggrave les inondations durant l’hivernage — et à la création d’îlots de chaleur urbains. »",
+        "Étape 3 (Deuxième axe — Les voies d’un urbanisme vert et inclusif) : « Modernité et écologie ne sont pourtant nullement incompatibles, à condition de repenser l’aménagement urbain. Premièrement, les pouvoirs publics peuvent imposer des quotas d’espaces verts dans chaque nouveau pôle urbain (à l’image des parcs urbains et des corridors boisés intégrés dans les villes nouvelles) et privilégier des essences locales résistantes à la sécheresse comme le baobab, le neem ou le filao. Deuxièmement, l’architecture bioclimatique utilisant des matériaux locaux (terre crue stabilisée, brique de typha) réduit naturellement la chaleur intérieure. Enfin, la sensibilisation citoyenne dans les écoles et les quartiers permet de faire de chaque habitant le gardien de son cadre de vie. »",
+        "Étape 4 (Conclusion rédigée) : « En définitive, une cité véritablement moderne ne se mesure pas à la seule hauteur de ses tours de béton, mais à la qualité de vie qu’elle offre à ses habitants. Concilier infrastructures et verdure constitue aujourd’hui un impératif sanitaire, climatique et culturel pour l’avenir des villes africaines. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle doit être la forme générale d une réponse à une question de compréhension ?",
+      "question": "Combien de lectures successives recommande la méthode efficace du Texte Suivi de Questions avant de commencer à rédiger ?",
       "options": [
-        "Une liste de mots clés",
-        "Une phrase nominale courte",
-        "Une phrase rédigée syntaxiquement complète",
-        "Un résumé global sans ponctuation"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les correcteurs exigent des phrases rédigées et complètes qui reprennent les termes de la question."
-    },
-    {
-      "question": "Comment doit-on expliquer un mot selon son contexte ?",
-      "options": [
-        "En recopiant la première définition du dictionnaire",
-        "En analysant sa valeur précise et sa fonction dans le texte étudié",
-        "En inventant un sens métaphorique personnel",
-        "En ignorant la nature grammaticale du mot"
+        "Une seule lecture très rapide",
+        "Trois lectures : survol global, lecture analytique crayon en main, puis lecture ciblée après découverte du questionnaire",
+        "Lire uniquement les questions sans lire le texte",
+        "Lire uniquement le premier et le dernier paragraphe"
       ],
       "correctIndex": 1,
-      "explanation": "Le contexte prime : le mot prend sa signification pleine en fonction de son environnement textuel."
+      "explanation": "La stratégie des trois lectures garantit la compréhension globale, le repérage de la structure et l’articulation cohérente des réponses."
     },
     {
-      "question": "Que doit contenir principalement la question de réflexion finale ?",
+      "question": "Quelle est la meilleure attitude face au questionnaire d’un TSQ ?",
       "options": [
-        "Un simple avis personnel sans argumentation",
-        "Une redite du texte d origine",
-        "Une mini-dissertation structurée avec thèse, arguments et exemples",
-        "Une biographie détaillée de l auteur"
+        "Lire toutes les questions avant de répondre à la première pour éviter les redites et saisir la progression attendue",
+        "Découvrir chaque question l’une après l’autre sans regarder la suite",
+        "Répondre aux questions dans le désordre sans les numéroter",
+        "Recopier intégralement le texte avant de répondre"
       ],
-      "correctIndex": 2,
-      "explanation": "La question de réflexion évalue l aptitude à argumenter de manière méthodique et structurée."
+      "correctIndex": 0,
+      "explanation": "Le survol préalable du questionnaire révèle la logique du sujet et évite d’empiéter dans une réponse sur la question suivante."
     },
     {
-      "question": "Quel est le principal piège à éviter lors de la lecture du texte support ?",
+      "question": "Que signifie le verbe de consigne « Relevez » dans une question de compréhension ou de style ?",
       "options": [
-        "La lecture active et sélective",
-        "La lecture superficielle menant à des contresens",
-        "Le repérage des connecteurs logiques",
-        "L observation de la structure des paragraphes"
+        "Donner son opinion personnelle",
+        "Citer exactement des mots ou expressions du texte entre guillemets",
+        "Résumer tout le texte en un quart",
+        "Inventer un exemple extérieur au texte"
       ],
       "correctIndex": 1,
-      "explanation": "Une lecture superficielle conduit inévitablement à des erreurs d interprétation lors du traitement des questions."
+      "explanation": "« Relevez » exige un prélèvement textuel fidèle, placé entre guillemets (et accompagné du numéro de ligne si disponible)."
     },
     {
-      "question": "Quelle est la durée conseillée pour la relecture à la fin de l épreuve ?",
+      "question": "Qu’est-ce que la paraphrase dans une réponse de compréhension ?",
       "options": [
-        "Aucune minute",
-        "Une heure entière",
-        "Environ 10 à 15 minutes",
-        "La moitié du temps global"
+        "Une explication claire et personnelle appuyée sur une brève citation",
+        "La simple recopie ou le décalque maladroit des phrases du texte sans véritable reformulation",
+        "L’identification d’une métaphore filée",
+        "L’ajout d’une citation d’un autre auteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "La paraphrase consiste à redire le texte presque mot pour mot sans démontrer qu’on l’a réellement compris et analysé."
+    },
+    {
+      "question": "Dans la phrase « Mamadou a enfin compris la méthode du résumé », quel est le présupposé ?",
+      "options": [
+        "Mamadou n’avait pas encore compris la méthode auparavant",
+        "Mamadou n’aime pas le français",
+        "La méthode du résumé est facile",
+        "Mamadou passera le Bac l’an prochain"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’adverbe « enfin » associé au passé composé présuppose que l’action n’était pas réalisée auparavant."
+    },
+    {
+      "question": "Pour expliquer un adjectif qualificatif en contexte, quelle règle grammaticale faut-il respecter ?",
+      "options": [
+        "L’expliquer par un verbe à l’infinitif",
+        "Proposer un synonyme ou une périphrase de même classe grammaticale (adjectif ou groupe adjectival) adaptée au contexte",
+        "Recopier l’article complet du dictionnaire",
+        "Donner uniquement son antonyme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Respecter la classe grammaticale (adjectif -> adjectif, nom -> nom) garantit la précision linguistique de l’explication."
+    },
+    {
+      "question": "Quelle est la différence entre la nature et la fonction d’un groupe de mots ?",
+      "options": [
+        "Il n’y a aucune différence",
+        "La nature désigne la classe grammaticale fixe du mot/groupe ; la fonction désigne son rôle syntaxique dans une phrase donnée",
+        "La nature dépend de la ponctuation et la fonction dépend de l’orthographe",
+        "La fonction ne concerne que les verbes conjugués"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par exemple, « les élèves » a toujours pour nature « groupe nominal », mais sa fonction peut être sujet, COD ou attribut selon la phrase."
+    },
+    {
+      "question": "Dans une question de compréhension, comment doit débuter votre réponse ?",
+      "options": [
+        "Par « Parce que... » ou « Oui, ... »",
+        "Par une phrase complète qui reprend les termes essentiels de la question",
+        "Par un simple tiret suivi de deux mots",
+        "Par « Je crois que peut-être... »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reprendre les termes de la question dans une phrase autonome rend la copie immédiatement compréhensible et élégante."
+    },
+    {
+      "question": "Dans la question de réflexion finale d’un TSQ, d’où doivent provenir vos exemples ?",
+      "options": [
+        "Uniquement du texte support recopié",
+        "De votre culture personnelle (œuvres littéraires étudiées, histoire, actualité, réalités sociales)",
+        "D’anecdotes inventées sans rapport avec le sujet",
+        "Il ne faut jamais mettre d’exemples dans une question de réflexion"
+      ],
+      "correctIndex": 1,
+      "explanation": "La question de réflexion évalue la capacité du candidat à élargir le débat avec des références personnelles et précises."
+    },
+    {
+      "question": "Quelle structure convient le mieux à la question de réflexion finale (25 à 35 lignes) ?",
+      "options": [
+        "Un seul bloc compact sans alinéa",
+        "Une brève introduction, un développement en deux parties équilibrées avec transitions, et une courte conclusion",
+        "Une liste de dix phrases numérotées",
+        "Uniquement une introduction et une citation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La question de réflexion fonctionne comme une mini-dissertation structurée, claire et nuancée."
+    },
+    {
+      "question": "Quelle valeur exprime la locution conjonctive « bien que » suivie du subjonctif ?",
+      "options": [
+        "La cause",
+        "La conséquence",
+        "La concession (ou l’opposition)",
+        "Le but"
       ],
       "correctIndex": 2,
-      "explanation": "Un quart d heure de relecture permet de corriger les fautes d orthographe et d inattention."
+      "explanation": "« Bien que » introduit une subordonnée circonstancielle de concession, reconnaissant un fait qui n’empêche pas la réalisation de la principale."
+    },
+    {
+      "question": "Pourquoi faut-il réserver 10 minutes de relecture à la fin d’un Texte Suivi de Questions ?",
+      "options": [
+        "Pour ajouter des questions inventées",
+        "Pour vérifier les accords, la ponctuation, la présence des guillemets autour des citations et la clarté des réponses",
+        "Pour effacer toutes les citations",
+        "Pour changer complètement de thèse à la dernière minute"
+      ],
+      "correctIndex": 1,
+      "explanation": "La correction de la langue (orthographe, syntaxe, ponctuation) pèse directement dans l’évaluation de chaque réponse."
     }
   ],
   "fiche_memo": [
-    "Toujours lire le questionnaire avant d entamer la seconde lecture approfondie du texte.",
-    "Bannir les réponses sous forme de tirets ou de notes de brouillon.",
-    "Justifier toute explication de mot par des indices précis prélevés dans le texte.",
-    "Structurer la question de réflexion en trois temps : affirmation, argumentation, conclusion.",
-    "Soigner l écriture, la présentation et veiller à l absence de ratures excessives.",
-    "Gérer rigoureusement son temps entre l analyse, la rédaction et la relecture finale."
+    "Toujours appliquer les trois lectures : survol paratextuel, lecture crayon en main (connecteurs, thèse), puis lecture orientée par le questionnaire.",
+    "Lire l’intégralité des questions avant de rédiger la première réponse afin d’éviter les répétitions et les hors-sujets.",
+    "Répondre exclusivement en phrases complètes, autonomes et syntaxiquement correctes reprenant les termes de la question.",
+    "Bannir la paraphrase : reformuler avec ses propres mots puis justifier par de courtes citations entre guillemets.",
+    "Distinguer l’explicite (dit clairement) de l’implicite (présupposés grammaticaux et sous-entendus contextuels).",
+    "En vocabulaire, toujours respecter la classe grammaticale du mot et expliquer son sens précis (propre ou figuré) dans le contexte du passage.",
+    "En grammaire et style, ne jamais confondre nature et fonction, et toujours relier le procédé identifié à son effet argumentatif.",
+    "La question de réflexion finale se rédige comme une mini-dissertation : brève introduction, deux axes nuancés avec exemples nouveaux, courte conclusion."
   ],
   "lexique": [
     {
-      "terme": "Explicite",
-      "definition": "Qui est clairement exprimé et formulé de manière manifeste dans le texte."
+      "terme": "Paraphrase",
+      "definition": "Défaut d’analyse consistant à recopier ou à décalquer maladroitement les phrases du texte sans véritable reformulation personnelle."
     },
     {
-      "terme": "Implicite",
-      "definition": "Ce qui est suggéré ou sous-entendu sans être formellement dit."
+      "terme": "Présupposé",
+      "definition": "Information implicite inscrite directement dans la structure linguistique d’un énoncé (ex. « il a cessé de fumer » présuppose qu’il fumait)."
     },
     {
-      "terme": "Contexte",
-      "definition": "Ensemble des éléments environnants (linguistiques ou historiques) qui éclairent le sens d un énoncé."
+      "terme": "Sous-entendu",
+      "definition": "Signification implicite suggérée par le contexte, le ton ou l’ironie, que le lecteur doit déduire entre les lignes."
     },
     {
-      "terme": "Argumentation",
-      "definition": "Ensemble de raisons et d arguments ordonnés pour convaincre ou persuader un auditoire ou un lecteur."
+      "terme": "Sens dénoté",
+      "definition": "Sens premier, objectif et neutre d’un mot tel qu’il est défini dans le dictionnaire."
     },
     {
-      "terme": "Champ lexical",
-      "definition": "Ensemble de mots qui, dans un texte, se rapportent à une même idée ou à un même thème."
+      "terme": "Sens connoté",
+      "definition": "Ensemble des valeurs affectives, culturelles, mélioratives ou péjoratives qui s’ajoutent au sens premier d’un mot en contexte."
     },
     {
-      "terme": "Synthèse",
-      "definition": "Opération intellectuelle consistant à rassembler des éléments divers en un tout cohérent et concis."
+      "terme": "Concession argumentative",
+      "definition": "Stratégie consistant à admettre provisoirement un argument adverse (« certes », « bien que ») pour mieux renforcer ensuite sa propre thèse."
+    },
+    {
+      "terme": "Connecteur logique",
+      "definition": "Mot ou locution (car, mais, pourtant, donc, en effet) qui marque la relation logique entre deux propositions ou deux paragraphes."
+    },
+    {
+      "terme": "Verbe de consigne",
+      "definition": "Verbe directeur d’une question (relever, expliquer, justifier, analyser, discuter) qui fixe exactement la nature de la tâche attendue."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question directrice qui met en lumière la tension ou le paradoxe d’un sujet de réflexion et organise le plan de la réponse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode TSQ",
+      "front": "Quelles sont les trois étapes de la stratégie de lecture au TSQ ?",
+      "back": "1. Survol global (paratexte, thème, ton). 2. Lecture analytique crayon en main (connecteurs, thèse). 3. Lecture du questionnaire entier puis repérage ciblé."
+    },
+    {
+      "tag": "Compréhension",
+      "front": "Quelle est la formule d’une réponse de compréhension sans paraphrase ?",
+      "back": "Reprise des mots de la question + reformulation personnelle claire + justification par une courte citation entre guillemets."
+    },
+    {
+      "tag": "Implicite",
+      "front": "Comment distinguer un présupposé d’un sous-entendu ?",
+      "back": "Le présupposé est inscrit dans les mots mêmes de la phrase (« il ne vient plus ») ; le sous-entendu dépend du contexte, de la situation ou de l’ironie."
+    },
+    {
+      "tag": "Vocabulaire",
+      "front": "Comment expliquer un mot « selon le contexte » ?",
+      "back": "Respecter sa nature grammaticale, préciser s’il est au sens propre ou figuré, proposer un équivalent adapté à la phrase et expliquer la nuance."
+    },
+    {
+      "tag": "Grammaire",
+      "front": "Quelle différence entre nature et fonction grammaticale ?",
+      "back": "La nature est la classe grammaticale permanente du mot ou de la proposition ; la fonction est son rôle précis dans la phrase (sujet, COD, CC...)."
+    },
+    {
+      "tag": "Réflexion",
+      "front": "Comment structurer la question de réflexion finale du TSQ ?",
+      "back": "Brève introduction (thème + problématique), deux parties argumentées illustrées d’exemples extérieurs au texte, et courte conclusion."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Méthodologie approfondie de l épreuve du texte suivi de questions en classe de terminale littéraire et scientifique."
+  }
 }

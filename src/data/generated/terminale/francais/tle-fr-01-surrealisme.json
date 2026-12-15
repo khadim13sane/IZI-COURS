@@ -6,76 +6,139 @@
   "numero_chapitre": 1,
   "titre_chapitre": "Le surréalisme : principes et poétique",
   "duree_heures": 4,
+  "partie": "Partie I — Mouvements et esthétique des genres",
+  "resume_court": "Né en 1924 autour d'André Breton, le surréalisme révolutionne la poésie du XXe siècle en libérant l'inconscient, le rêve et l'image poétique, tout en offrant à Aimé Césaire et aux poètes de la Négritude une arme décisive contre l'aliénation coloniale.",
   "objectifs_pedagogiques": [
-    "Définir le surréalisme et ses fondements historiques",
-    "Analyser les procédés surréalistes majeurs",
-    "Comprendre les liens entre surréalisme et poésie de la Négritude"
+    "Situer dans l'histoire littéraire du XXe siècle, définir le surréalisme, ses origines (Dada, psychanalyse freudienne, traumatisme de 1914-1918) et ses principes fondateurs",
+    "Maîtriser les procédés poétiques surréalistes : écriture automatique, image surréaliste, hasard objectif, merveilleux quotidien et amour fou",
+    "Analyser la fécondité du dialogue entre le surréalisme européen (André Breton, Paul Éluard, Louis Aragon, Robert Desnos) et la poésie de la Négritude (Aimé Césaire, Léopold Sédar Senghor, Léon-Gontran Damas)",
+    "Mobiliser la poétique surréaliste dans une dissertation littéraire et un commentaire composé conformes aux exigences du Baccalauréat sénégalais (séries L et S)"
   ],
   "prerequis": [
-    "Notions de versification et de figures de style",
-    "Connaissance générale des mouvements littéraires du XXe siècle"
+    "Maîtrise des notions fondamentales de versification, de rythme et de figures de style (métaphore, comparaison, oxymore, anaphore)",
+    "Connaissance des grands mouvements poétiques du XIXe siècle (romantisme, symbolisme, Baudelaire, Rimbaud, Lautréamont)",
+    "Capacité à structurer un paragraphe argumentatif illustré de citations précises"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année André Breton publie-t-il le premier Manifeste du surréalisme ?",
+      "options": [
+        "1916",
+        "1924",
+        "1939",
+        "1945"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le premier Manifeste du surréalisme paraît en octobre 1924 à Paris, consacrant la rupture avec Dada et la fondation doctrinale du mouvement."
+    },
+    {
+      "question": "Quel procédé consiste à écrire le plus vite possible sans contrôle de la raison ni préoccupation esthétique ou morale ?",
+      "options": [
+        "Le vers régulier",
+        "L'écriture automatique",
+        "La focalisation externe",
+        "La périphrase classique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'écriture automatique, expérimentée dès 1919 par André Breton et Philippe Soupault dans Les Champs magnétiques, vise à capter le flux brut de l'inconscient."
+    },
+    {
+      "question": "Quel poète martiniquais André Breton salue-t-il en 1943 comme « un grand poète noir » dans sa préface au Cahier d'un retour au pays natal ?",
+      "options": [
+        "Birago Diop",
+        "Aimé Césaire",
+        "David Diop",
+        "Cheikh Hamidou Kane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Découvrant la revue Tropiques à Fort-de-France en 1941, André Breton s'enthousiasme pour Aimé Césaire et préface l'édition de 1947 du Cahier d'un retour au pays natal (« Un grand poète noir »)."
+    }
   ],
   "sections": [
     {
-      "titre": "Origines historiques et esthétique du surréalisme",
+      "titre": "1. Genèse historique et fondements philosophiques du surréalisme",
       "explication_complete": [
-        "Le surréalisme naît officiellement en 1924 avec la publication du premier Manifeste par André Breton. Issu des ruines morales et physiques de la Première Guerre mondiale et prolongeant les subversions de Dada, ce mouvement cherche à briser le carcan de la raison bourgeoise et du rationalisme triomphant jugés responsables du carnage européen.",
-        "Les surréalistes puisent dans la psychanalyse naissante de Sigmund Freud l'idée que l'inconscient est un continent inexploré, supérieur à la conscience éveillée. Libérer la parole poétique, c'est donc court-circuiter la censure logique pour atteindre une 'surréalité' où le rêve et la réalité se fondent en un tout absolu."
+        "Le surréalisme surgit au lendemain de la Première Guerre mondiale (1914-1918), dans une Europe traumatisée par la faillite de la raison positiviste et du progrès technique qui ont conduit aux tranchées et à la mort de millions d'hommes. D'abord proches du mouvement Dada fondé à Zurich en 1916 par Tristan Tzara — mouvement de révolte nihiliste qui tourne en dérision l'art, la logique et le langage bourgeois —, de jeunes écrivains français comme André Breton, Louis Aragon, Paul Éluard et Philippe Soupault refusent toutefois de s'en tenir à la pure destruction. Ils veulent bâtir une nouvelle manière de connaître le monde et de « changer la vie » (Arthur Rimbaud) tout en cherchant à « transformer le monde » (Karl Marx).",
+        "En octobre 1924, André Breton publie le premier Manifeste du surréalisme, qui fixe l'acte de naissance officiel du mouvement. Médecin auxiliaire durant la guerre dans des centres neuropsychiatriques, Breton a découvert les travaux de Sigmund Freud sur l'inconscient, le refoulement et l'interprétation des rêves. Il en tire une conviction radicale : la raison logique et utilitaire mutile l'esprit humain. La véritable connaissance exige de réconcilier le rêve et la réalité, le conscient et l'inconscient, dans une synthèse supérieure que Breton nomme la « surréalité ».",
+        "Le surréalisme se revendique aussi d'une lignée de précurseurs rebelles du XIXe siècle : Gérard de Nerval pour son exploration du rêve, Charles Baudelaire pour les correspondances, Arthur Rimbaud pour le « dérèglement de tous les sens », et surtout Isidore Ducasse, dit Lautréamont, dont Les Chants de Maldoror fournissent l'emblème de la beauté surréaliste : « beau comme la rencontre fortuite sur une table de dissection d'une machine à coudre et d'un parapluie ». Le mouvement déborde vite la littérature pour irriguer la peinture (Salvador Dalí, René Magritte, Max Ernst, Joan Miró), la photographie (Man Ray) et le cinéma (Luis Buñuel).",
+        "À partir de 1929 (Second Manifeste du surréalisme), le mouvement se politise fortement : la revue La Révolution surréaliste devient Le Surréalisme au service de la Révolution. Même si les relations avec le Parti communiste sont orageuses — provoquant la rupture d'Aragon en 1932 et d'Éluard plus tard —, les surréalistes mènent un combat anticolonialiste constant dès 1925 (guerre du Rif) et 1931 (tract « Ne visitez pas l'Exposition coloniale »). C'est précisément cette radicalité anticoloniale et émancipatrice qui rendra le surréalisme si fécond pour les intellectuels noirs réunis à Paris dans les années 1930."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition d'Andre Breton",
-          "contenu": "Le surréalisme se définit comme un automatisme psychique pur, par lequel on se propose d'exprimer, soit verbalement, soit par écrit, le fonctionnement réel de la pensée."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyser une image surréaliste",
-          "contenu": "Pour analyser une image surréaliste en dissertation ou en commentaire, il faut identifier le choc visuel ou conceptuel né du rapprochement de deux réalités éloignées, selon la célèbre formule de Pierre Reverdy.",
-          "conclusion": "L'analyse doit montrer comment l'incongruité libère un sens nouveau."
-        }
-      ],
-      "formules": [
-        "Automatisme psychique + Absence de contrôle de la raison = Surréalité"
-      ]
-    },
-    {
-      "titre": "Les procédés d'écriture : écriture automatique et cadavre exquis",
-      "explication_complete": [
-        "L'écriture automatique est la pierre angulaire de la méthode surréaliste. Elle consiste à écrire le plus vite possible sans sujet préconçu, sans laisser le temps au cerveau de censurer les mots, permettant ainsi à l'inconscient de faire surface.",
-        "Le cadavre exquis est un jeu collectif inventé à Paris qui illustre la mise en commun des forces inconscientes. Chaque participant écrit un mot sur une feuille pliée avant de la passer au suivant sans voir ce qui précède, donnant naissance à des phrases énigmatiques et poétiques comme 'Le cadavre exquis boira le vin nouveau'."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de distorsion syntaxique",
-          "contenu": "Dans 'Pleine marge' d'André Breton, la syntaxe classique est bousculée pour faire surgir des associations inédites.",
-          "conclusion": "La rupture syntaxique mime le désordre libérateur de la pensée."
+          "titre": "La définition canonique d'André Breton (Manifeste du surréalisme, 1924)",
+          "contenu": "« SURRÉALISME, n. m. Automatisme psychique pur par lequel on se propose d'exprimer, soit verbalement, soit par écrit, soit de toute autre manière, le fonctionnement réel de la pensée. Dictée de la pensée, en l'absence de tout contrôle exercé par la raison, en dehors de toute préoccupation esthétique ou morale. » Retenez les trois piliers : automatisme, suspension de la raison, affranchissement moral et académique."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piege a eviter",
-          "contenu": "Ne pas confondre l'automatisme surréaliste avec le simple flux de conscience romanesque ou le délire gratuit. Le surréalisme vise une haute conscience poétique."
+          "titre": "Ne pas confondre Dada et Surréalisme",
+          "contenu": "Dada (1916-1922) est une insurrection négative et ironique contre toutes les valeurs établies, y compris la littérature elle-même. Le surréalisme (à partir de 1924) hérite de cet esprit de révolte mais poursuit un projet constructif : explorer l'inconscient, réenchanter le réel par le merveilleux et libérer l'homme par la poésie et la révolution."
         }
       ],
       "formules": []
     },
     {
-      "titre": "Surréalisme et Négritude : une convergence révolutionnaire",
+      "titre": "2. Poétique surréaliste : écriture automatique, image et merveilleux",
       "explication_complete": [
-        "Le mouvement de la Négritude, fondé à Paris dans les années 1930 par Aimé Césaire, Léopold Sédar Senghor et Léon-Gontran Damas, a trouvé dans le surréalisme une arme puissante contre l'assimilation culturelle coloniale.",
-        "Aimé Césaire l'a affirmé avec force : le surréalisme a été pour les poètes noirs un 'taupe-cul' redoutable pour saper les fondements de la culture occidentale dominante. L'image surréaliste permettait de renouer avec le cosmos, les forces mythiques et la mémoire africaine refoulée par le rationalisme européen."
+        "Pour court-circuiter la censure de la logique, les surréalistes inventent des pratiques expérimentales qui renouvellent profondément la création littéraire. La plus célèbre est l'écriture automatique, inaugurée dès 1919 dans Les Champs magnétiques (André Breton et Philippe Soupault) : le poète écrit sans relire, sans corriger, à une vitesse qui empêche la conscience critique d'intervenir. À cette technique s'ajoutent les récits de rêves, les sommeils hypnotiques pratiqués par Robert Desnos et les jeux collectifs comme le « cadavre exquis » (chaque joueur écrit un mot sans voir les précédents, engendrant des phrases imprévisibles telles que « Le cadavre exquis boira le vin nouveau »).",
+        "Le cœur stylistique du surréalisme réside dans l'image surréaliste, théorisée à partir d'une formule du poète Pierre Reverdy (1918) : « Plus les rapports des deux réalités rapprochées seront lointains et justes, plus l'image sera forte. » Contrairement à la métaphore classique fondée sur une analogie évidente et raisonnée, l'image surréaliste naît d'un télescopage fulgurant qui produit une « étincelle » poétique. Lorsque Paul Éluard écrit dans L'Amour la poésie (1929) « La terre est bleue comme une orange », le vers brise la logique référentielle tout en unifiant la sphéricité de la planète, la couleur du ciel ou de la mer et la saveur lumineuse du fruit.",
+        "Sur le plan formel, la poétique surréaliste bouscule les cadres hérités : généralisation du vers libre, suppression fréquente de la ponctuation (dans la lignée d'Apollinaire), pratique du poème en prose, énumérations vertigineuses, associations sonores et jeux de mots (Robert Desnos dans Corps et biens). Le langage cesse d'être un simple instrument de communication utilitaire ; selon la formule de Breton, « les mots font l'amour » et engendrent des significations neuves, irréductibles à la paraphrase.",
+        "Enfin, le surréalisme place au centre de son imaginaire deux thèmes majeurs : le « hasard objectif » et l'« amour fou ». Dans Nadja (1928) d'André Breton ou Le Paysan de Paris (1926) de Louis Aragon, la promenade urbaine fait surgir l'insolite et le merveilleux au cœur du quotidien. La femme aimée, célébrée par Breton (L'Union libre, 1931) et par Paul Éluard (Capitale de la douleur, 1926), devient la médiatrice privilégiée entre le poète et le cosmos, capable de transfigurer le réel par la puissance du désir."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser une image surréaliste au Baccalauréat",
+          "contenu": "1. Identifier les deux réalités rapprochées (comparé et comparant) et montrer leur éloignement logique. 2. Repérer le lien souterrain (forme, couleur, sonorité, sensation, désir) qui rend la rencontre poétiquement « juste ». 3. Expliquer l'effet produit : choc perceptif, déstabilisation du lecteur, création d'un univers neuf où les frontières entre humain, minéral, végétal et cosmique s'abolissent."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse brève de L'Union libre (André Breton, 1931)",
+          "contenu": "« Ma femme à la chevelure de feu de bois / Aux pensées d'éclairs de chaleur / À la taille de sablier » : l'anaphore incantatoire « Ma femme à... » rythme un blason moderne. Chaque métaphore unit le corps féminin aux éléments cosmiques (feu, éclair) ou à un objet du temps (sablier). L'amour fou fait de la femme le centre magnétique de l'univers."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Engagement politique et résistance poétique : d'Éluard à Desnos",
+      "explication_complete": [
+        "Loin de se réduire à un jeu gratuit ou à une fuite dans le rêve, le surréalisme a constamment lié la libération de l'imaginaire à la libération humaine et sociale. Dès les années 1930, les poètes issus du mouvement s'interrogent sur la responsabilité de l'artiste face à la montée des fascismes en Europe et à la violence coloniale outre-mer. La poésie n'est plus un ornement de salon : elle devient un acte de résistance contre toutes les formes d'oppression.",
+        "L'exemple le plus emblématique de cette poésie engagée issue du surréalisme est « Liberté » de Paul Éluard, publié en 1942 dans le recueil clandestin Poésie et Vérité sous l'Occupation allemande et parachuté en tracts par la Royal Air Force. Le poème détourne une technique typiquement surréaliste — la litanie anaphorique (« Sur mes cahiers d'écolier / Sur mon pupitre et les arbres... J'écris ton nom ») — qui semblait d'abord destinée à une femme aimée, avant que la chute finale ne révèle le véritable destinataire : le mot « Liberté ». L'amour individuel se fond ainsi dans l'espérance collective.",
+        "De la même manière, Louis Aragon (Le Crève-Cœur, Les Yeux d'Elsa) et Robert Desnos — qui mourra déporté au camp de Terezin en 1945 — mettent la musique du vers et la force incantatoire des images au service de la dignité humaine. Ces œuvres démontrent aux candidats du Baccalauréat qu'il n'existe aucune contradiction entre recherche esthétique audacieuse et engagement historique : c'est précisément la beauté neuve des images qui donne au cri politique sa portée universelle.",
+        "Pour les lecteurs africains et caribéens, cette articulation entre révolution du langage et combat pour la liberté constitue un pont décisif. En s'attaquant à la raison cartésienne qui servait d'alibi à la prétendue « mission civilisatrice » de l'Occident, les surréalistes ouvraient une brèche philosophique dans laquelle les poètes de la Négritude allaient s'engouffrer avec une puissance originale."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "D'un poème d'amour à un hymne de résistance : « Liberté » (Éluard, 1942)",
+          "contenu": "Dans « Liberté », vingt et un quatrains énumèrent des lieux quotidiens, cosmiques et intimes avant la strophe conclusive : « Et par le pouvoir d'un mot / Je recommence ma vie / Je suis né pour te connaître / Pour te nommer / Liberté. » Le poème illustre la foi surréaliste dans le pouvoir performatif et libérateur de la parole poétique."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Double exigence du surréalisme",
+          "contenu": "Selon le mot d'ordre synthétisé par André Breton en 1935 : « Transformer le monde, a dit Marx ; changer la vie, a dit Rimbaud : ces deux mots d'ordre pour nous n'en font qu'un. » La révolution politique et la révolution poétique sont indissociables."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Surréalisme et Négritude : Césaire, Senghor et la subversion de la langue",
+      "explication_complete": [
+        "Au Sénégal et dans l'ensemble du monde francophone, l'étude du surréalisme est indissociable de sa rencontre féconde avec le mouvement de la Négritude. Dès 1932, la revue étudiante Légitime Défense (Étienne Léro, René Ménil, Jules Monnerot) revendique ouvertement l'héritage de Breton, Freud et Marx pour rejeter la poésie antillaise d'imitation coloniale. Quelques années plus tard, Aimé Césaire (Martinique), Léopold Sédar Senghor (Sénégal) et Léon-Gontran Damas (Guyane) fondent L'Étudiant noir (1935) et forgent la Négritude comme affirmation de l'identité culturelle noire et lutte contre l'assimilation.",
+        "C'est chez Aimé Césaire que la filiation surréaliste atteint son incandescent sommet. Dans Cahier d'un retour au pays natal (1939, puis éditions augmentées de 1947 et 1956) et Les Armes miraculeuses (1946), Césaire qualifie le surréalisme d'« arme miraculeuse » qui lui permet de « faire sauter » la syntaxe française et d'atteindre les couches profondes de l'être africain refoulé par l'esclavage et la colonisation. Son écriture volcanique multiplie les néologismes, les images fulgurantes, les ruptures de rythme et les anaphores telluriques (« Au bout du petit matin... », « Par-dessus bord mes richesses pérégrines »).",
+        "Toutefois, comme le souligne Léopold Sédar Senghor dans ses essais (Liberté I : Négritude et Humanisme), le surréalisme nègre ne se confond pas avec le surréalisme européen. Là où le surréalisme européen est avant tout empirique et psychologique (explorateur de l'inconscient individuel), le surréalisme négro-africain est, selon Senghor, « mystique et métaphysique » : il relie l'homme aux forces vitales du cosmos et aux ancêtres. Dans Chants d'ombre (1945) et Hosties noires (1948), Senghor privilégie le verset ample rythmé par le tam-tam, la kora et le khalam, et l'image analogique où le signe sensible renvoie à un ordre sacré, comme dans « Femme noire » ou « Nuit de Sine ».",
+        "De même, chez Léon-Gontran Damas (Pigments, 1937) ou chez David Diop (Coups de pilon, 1956), la liberté formelle héritée de la modernité poétique (vers libre, syncopes jazz, répétitions obsédantes, violence des images) se met au service d'une parole de dignité et de combat. Ainsi, loin d'être une simple imitation de Paris, le surréalisme a été réapproprié et réinventé par les poètes noirs pour faire de la langue française elle-même le lieu d'une décolonisation esthétique et spirituelle."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La citation d'Aime Cesaire",
-          "contenu": "Le surréalisme m'a aidé à faire total état de mon inconscient : je saluais l'insepable mien. C'était l'appel au grand aplanissement."
+          "titre": "La distinction de Léopold Sédar Senghor",
+          "contenu": "« Le surréalisme européen est empirique. Le surréalisme africain est mystique et métaphysique. » (L. S. Senghor). Retenez cette formule précieuse en dissertation : elle permet de nuancer les liens entre Breton, Césaire et Senghor sans réduire la Négritude à un sous-produit du surréalisme européen."
         },
         {
           "type": "METHODE",
-          "titre": "Aborder la poesie engagee",
-          "contenu": "Dans l'épreuve de français, relier le surréalisme à la Négritude exige de montrer comment la technique formelle européenne est détournée et mise au service d'une libération politique et identitaire."
+          "titre": "Citer Aimé Césaire à bon escient au Baccalauréat",
+          "contenu": "Pour illustrer le surréalisme comme arme de libération, appuyez-vous sur Cahier d'un retour au pays natal : la révolte contre la misère (« Au bout du petit matin »), la revendication de la folie poétique (« Parce que nous vous haïssons vous et votre raison, nous nous réclamons de la démence précoce, de la folie flambante ») et l'ouverture humaniste finale (« Ma bouche sera la bouche des malheurs qui n'ont point de bouche »)."
         }
       ],
       "formules": []
@@ -85,119 +148,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des procédés",
-      "enonce": "Lisez l'extrait suivant : 'La terre est bleue comme une orange'. Expliquez en deux lignes le procédé surréaliste à l'œuvre.",
+      "titre": "Identifier les procédés surréalistes dans un corpus de vers",
+      "enonce": "Pour chacun des quatre extraits suivants, identifiez le procédé surréaliste dominant et expliquez en 3 à 4 lignes l'effet poétique produit :\n1. « La terre est bleue comme une orange » (Paul Éluard, L'Amour la poésie).\n2. « Ma femme aux cils de bâtons d'écriture d'enfant / Aux sourcils de bord de nid d'hirondelle » (André Breton, L'Union libre).\n3. « Sur mes cahiers d'écolier / Sur mon pupitre et les arbres / Sur le sable sur la neige / J'écris ton nom » (Paul Éluard, « Liberté »).\n4. « des mots ? Ah oui, des mots ! mais des mots de sang frais, des mots qui sont des raz-de-marée et des érésipèles » (Aimé Césaire, Cahier d'un retour au pays natal).",
       "corrige_etapes": [
-        "Identifier la métaphore paradoxale de Paul Éluard.",
-        "Montrer que l'association de la terre (solide, vaste) et de l'orange (fruit, rondeur) brise la logique référentielle.",
-        "Conclure sur la création d'une réalité nouvelle."
+        "1. Image surréaliste fondée sur une comparaison paradoxale (contradiction chromatique « bleue » / « orange »). L'effet est un choc perceptif qui réconcilie la sphéricité cosmique et la plénitude sensuelle, libérant le regard de la logique utilitaire.",
+        "2. Anaphore incantatoire (« Ma femme aux... ») combinée à des métaphores inattendues rapprochant le visage humain de l'enfance et de la nature. L'effet est une transfiguration cosmique de la femme aimée dans le cadre de l'amour fou.",
+        "3. Litanie anaphorique (« Sur... ») associée à l'absence de ponctuation et au vers libre. L'accumulation élargit progressivement l'espace de l'intime au monde entier, transformant l'écriture poétique en acte de résistance universelle.",
+        "4. Métaphore organique et tellurique doublée d'une accumulation rythmique et de lexique rare/médical (« érésipèles »). Chez Césaire, le verbe surréaliste cesse d'être ornemental : il devient une force physique, violente et purificatrice contre l'oppression coloniale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'automatisme psychique",
-      "enonce": "Dans un style inspiré des premiers exercices du groupe de Dakar, rédigez un paragraphe en écriture automatique sur le thème de la saison des pluies (hivernage) en Afrique de l'Ouest.",
+      "type": "Application",
+      "titre": "Comparer image classique et image surréaliste",
+      "enonce": "Comparez ces deux énoncés poétiques :\n- A : « La lune, comme une faucille d'or dans le champ des étoiles » (Victor Hugo, « Booz endormi »).\n- B : « Un soir j'ai assis la Beauté sur mes genoux — Et je l'ai trouvée amère » (Arthur Rimbaud) / « La courbe de tes yeux fait le tour de mon cœur » (Paul Éluard).\nExpliquez ce qui distingue l'image analogique traditionnelle de l'image surréaliste, puis rédigez un paragraphe argumenté illustré d'un exemple tiré de Senghor ou de Césaire.",
       "corrige_etapes": [
-        "Se placer en état de non-censure en écrivant sans lever la plume.",
-        "Laisser affluer les images d'eau, de tonnerre, de toges de terre et de vent.",
-        "Vérifier l'absence de relecture logique immédiate."
+        "Étape 1 (Image traditionnelle) : chez Hugo, la comparaison « comme une faucille d'or » repose sur une ressemblance visuelle immédiatement vérifiable (la forme courbe du croissant lunaire et son éclat jaune) qui s'harmonise avec le champ lexical pastoral de la moisson.",
+        "Étape 2 (Image surréaliste) : chez Éluard, « La courbe de tes yeux fait le tour de mon cœur » défie l'anatomie et la géométrie réelle. L'image crée un espace affectif absolu où le regard de l'être aimé enveloppe tout l'être du poète.",
+        "Étape 3 (Prolongement africain/antillais) : chez Césaire, l'image surréaliste dynamite la logique coloniale (« des mots qui sont des raz-de-marée ») ; chez Senghor, l'image analogique reste ancrée dans une vision mystique du monde où la femme noire est « savane aux horizons purs », unissant beauté charnelle et terre ancestrale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Commentaire composé et Négritude",
-      "enonce": "Dissertation : Dans quelle mesure le surréalisme a-t-il constitué un levier d'émancipation pour les poètes de la Négritude comme Aimé Césaire ?",
+      "type": "Approfondissement",
+      "titre": "Révolte contre la raison et émancipation poétique",
+      "enonce": "Dans le Cahier d'un retour au pays natal (1939), Aimé Césaire écrit : « Parce que nous vous haïssons vous et votre raison, nous nous réclamons de la démence précoce, de la folie flambante, du cannibalisme tenace. »\n1. Quelle « raison » Césaire dénonce-t-il ici ?\n2. En quoi cette revendication de la « folie flambante » rejoint-elle le premier Manifeste du surréalisme d'André Breton ?\n3. Montrez que cette révolte verbale vise en réalité un humanisme plus authentique.",
       "corrige_etapes": [
-        "Introduction : poser le contexte historique, définir le surréalisme et la Négritude, formuler la problématique.",
-        "Première partie : Le surréalisme comme arme de déconstruction de la rationalité occidentale oppressive.",
-        "Deuxième partie : Le surréalisme comme réhabilitation de l'imaginaire mythique et ancestral noir.",
-        "Conclusion : Bilan synthétique et ouverture sur la poésie contemporaine."
+        "1. Césaire vise la raison occidentale instrumentale et ethnocentrique qui a servi à justifier la traite négrière, le Code noir et la colonisation au nom de la « civilisation » et du progrès.",
+        "2. Comme Breton qui refuse le « règne de la logique » responsable de la boucherie de 1914-1918 et valorise l'imagination, le rêve et la folie créatrice, Césaire revendique le délire poétique comme seul moyen de briser le carcan mental imposé au colonisé.",
+        "3. Loin de prôner une barbarie réelle, Césaire retourne les stigmates racistes (« démence », « cannibalisme ») par l'ironie tragique. Cette destruction de la fausse raison prépare l'avènement d'un véritable universalisme (« il est place pour tous au rendez-vous de la conquête »)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Surréalisme européen et surréalisme négro-africain selon Senghor",
+      "enonce": "Expliquez et discutez cette affirmation de Léopold Sédar Senghor : « Le surréalisme européen est empirique. Le surréalisme africain est mystique et métaphysique. » Vous appuierez votre réponse sur deux œuvres précises (l'une européenne, l'autre africaine ou antillaise).",
+      "corrige_etapes": [
+        "Étape 1 (Sens de la distinction) : Senghor reconnaît la parenté entre la poésie surréaliste (rejet du réalisme plat, puissance de l'image) et la poésie négro-africaine. Mais il note que Breton et les siens s'appuient sur la psychanalyse freudienne (inconscient psychique) pour explorer le « sous-réel » individuel.",
+        "Étape 2 (Spécificité africaine) : dans la cosmogonie négro-africaine (illustrée par Chants d'ombre de Senghor ou « Souffles » de Birago Diop), le monde visible est le signe d'un monde invisible habité par les forces vitales et les ancêtres. L'image n'est pas un choc arbitraire : elle révèle une unité ontologique entre l'homme et le cosmos.",
+        "Étape 3 (Nuance et synthèse) : Aimé Césaire opère une synthèse originale entre les deux pôles : son écriture utilise le choc verbal surréaliste le plus radical tout en plongeant dans la mémoire collective africaine et l'histoire antillaise."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation littéraire (type BAC Sénégal) — Le surréalisme : fuite hors du réel ou arme pour le transformer ?",
+      "enonce": "Sujet : On reproche parfois aux poètes surréalistes de s'évader dans le rêve et l'irrationnel au détriment des réalités du monde. Pourtant, Aimé Césaire affirmait que le surréalisme fut pour lui « une arme miraculeuse ».\nEn vous appuyant sur vos connaissances du surréalisme et de la poésie moderne (française, antillaise et africaine), vous vous demanderez si la poétique surréaliste est une fuite hors du réel ou un moyen puissant d'agir sur le monde et de libérer l'homme.",
+      "corrige_etapes": [
+        "Problématique : Comment un mouvement poétique qui revendique le rêve, l'inconscient et le rejet de la logique rationnelle peut-il, loin de se couper du réel, devenir un instrument privilégié de lucidité et d'émancipation humaine ?",
+        "Introduction rédigée : Né en 1924 sur les décombres moraux de la Première Guerre mondiale sous l'impulsion d'André Breton, le surréalisme a profondément bouleversé la conception moderne de la poésie en faisant de l'inconscient et du rêve les sources premières de la création. Face à cette esthétique de l'étrange et de l'irrationnel, certains critiques y ont vu une évasion gratuite loin des urgences de l'histoire. Pourtant, le poète martiniquais Aimé Césaire n'hésite pas à voir dans le surréalisme « une arme miraculeuse » au service de la libération. Dès lors, la poétique surréaliste constitue-t-elle une fuite hors du réel ou, au contraire, un levier décisif pour transformer le monde et affranchir l'homme ? Nous montrerons d'abord pourquoi le surréalisme peut apparaître comme une rupture avec le réel ordinaire, avant d'établir qu'il forge une arme esthétique et politique redoutable, notamment dans la Résistance et dans la Négritude.",
+        "Axe I — En apparence, le surréalisme opère une rupture radicale avec le réel rationnel et quotidien : (1) Le refus du réalisme descriptif et de la logique bourgeoise (Breton condamne le roman réaliste dans le Manifeste de 1924) ; (2) Le refuge dans l'inconscient, le rêve et l'écriture automatique (Les Champs magnétiques, les sommeils hypnotiques de Desnos) ; (3) Des images hermétiques qui déroutent le lecteur ordinaire (« La terre est bleue comme une orange » d'Éluard, L'Union libre de Breton).",
+        "Axe II — Mais loin d'être une fuite, cette révolution poétique vise à approfondir le réel et à libérer l'homme : (1) La « surréalité » n'abolit pas le réel, elle l'élargit par le merveilleux quotidien et le hasard objectif (Nadja de Breton, Le Paysan de Paris d'Aragon) ; (2) La parole surréaliste s'engage directement dans les combats historiques contre l'oppression et le fascisme (« Liberté » de Paul Éluard en 1942, le combat anticolonialiste des surréalistes dès 1931) ; (3) Chez Aimé Césaire (Cahier d'un retour au pays natal) et les poètes de la Négritude, la subversion de la langue française devient « l'arme miraculeuse » qui brise l'aliénation coloniale et restitue au sujet noir sa dignité souveraine.",
+        "Axe III (Nuance et dépassement) — Les limites d'un automatisme absolu et l'originalité des voies africaines : si l'écriture automatique pure risque parfois l'obscurité, les plus grandes œuvres (Éluard, Césaire, Senghor) allient liberté surréaliste et maîtrise rythmique consciente. Comme le rappelle Léopold Sédar Senghor, la poésie africaine transforme le surréalisme empirique en un surréalisme mystique enraciné dans la communauté.",
+        "Conclusion rédigée : Au terme de cette réflexion, il apparaît que le reproche d'évasion adressé au surréalisme repose sur une lecture superficielle. Si André Breton et ses compagnons tournent le dos au réalisme étroit et à la raison calculatrice, c'est pour mieux réveiller les puissances créatrices de l'esprit humain. De la Résistance française avec Paul Éluard au cri anticolonial d'Aimé Césaire, le surréalisme a prouvé que libérer le langage est la condition première de toute libération politique et spirituelle. Il ouvre ainsi la voie à toute la poésie engagée du XXe siècle, où le verbe ne se contente plus de refléter le monde mais contribue à le réinventer."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé (type BAC Sénégal) — Paul Éluard, « La courbe de tes yeux... » (Capitale de la douleur, 1926)",
+      "enonce": "Texte support (extrait) :\n« La courbe de tes yeux fait le tour de mon cœur,\nUn rond de danse et de douceur,\nAuréole du temps, berceau nocturne et sûr,\nEt si je ne sais plus tout ce que j'ai vécu\nC'est que tes yeux ne m'ont pas toujours vu.\n\nFeuilles de jour et mousse de rosée,\nRoseaux du vent, sourires parfumés,\nAiles couvrant le monde de lumière,\nBateaux chargés du ciel et de la mer,\nChasseurs des bruits et sources des couleurs... »\n(Paul Éluard, Capitale de la douleur, 1926.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez par exemple montrer comment le poète renouvelle le lyrisme amoureux grâce aux procédés surréalistes, en faisant du regard de la femme aimée le principe créateur d'un univers harmonieux.",
+      "corrige_etapes": [
+        "Introduction : Présentation de Paul Éluard, figure majeure du surréalisme et poète de l'amour fou ; situation de l'extrait dans Capitale de la douleur (1926). Projet de lecture : montrer comment Éluard dépasse le blason amoureux traditionnel pour faire du regard féminin le centre cosmique d'une renaissance poétique.",
+        "Axe I — Un lyrisme amoureux renouvelé par la circularité et l'intimité protectrice : (1) Le motif géométrique du cercle (« courbe », « tour », « rond », « Auréole », « berceau ») qui suggère la plénitude et la protection maternelle/amoureuse ; (2) La musicalité douce des sonorités liquides et sifflantes (allitérations en [r], [s], [d] dans « danse et de douceur ») et l'alternance souple entre alexandrins et octosyllabes ; (3) La redéfinition existentielle du passé (v. 4-5) : le poète n'existe véritablement que sous le regard de l'aimée, marquant une renaissance absolue.",
+        "Axe II — La puissance transfiguratrice des images surréalistes : du regard au cosmos : (1) La seconde strophe déploie une cascade de métaphores apposées sans verbe conjugué, créant une vision pure et intemporelle ; (2) Les alliances inattendues (« Feuilles de jour », « sourires parfumés », « Bateaux chargés du ciel et de la mer ») mêlent les sens (synesthésies : vue, odorat, ouïe) et les quatre éléments (terre, air, eau, lumière) ; (3) Le regard féminin devient démiurgique (« sources des couleurs », « couvrant le monde de lumière ») : fidèle à la poétique surréaliste, l'amour fou réenchante l'univers entier.",
+        "Conclusion : Synthèse des deux axes montrant que chez Éluard, la simplicité limpide du lexique s'allie à l'audace des images surréalistes pour chanter un amour qui fonde le monde. Ouverture possible vers L'Union libre d'André Breton ou « Femme noire » de Léopold Sédar Senghor, où la femme aimée incarne également une totalité cosmique."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année est publié le premier Manifeste du surréalisme ?",
+      "question": "Quel ouvrage publié en 1919 par André Breton et Philippe Soupault est considéré comme le premier texte d'écriture automatique ?",
       "options": [
-        "1919",
-        "1924",
-        "1932",
-        "1945"
+        "Nadja",
+        "Les Champs magnétiques",
+        "Capitale de la douleur",
+        "Les Fleurs du mal"
       ],
       "correctIndex": 1,
-      "explanation": "André Breton publie le Manifeste du surréalisme en 1924."
+      "explanation": "Les Champs magnétiques (écrit en 1919, publié en 1920) constitue l'expérience fondatrice de l'écriture automatique."
     },
     {
-      "question": "Quel auteur a qualifié le surréalisme de 'taupe-cul' pour la conscience noire ?",
+      "question": "Quel penseur a directement inspiré l'intérêt des surréalistes pour l'inconscient et le rêve ?",
       "options": [
-        "Léopold Sédar Senghor",
-        "Aimé Césaire",
-        "André Breton",
-        "Louis Aragon"
+        "René Descartes",
+        "Sigmund Freud",
+        "Auguste Comte",
+        "Nicolas Boileau"
       ],
       "correctIndex": 1,
-      "explanation": "C'est Aimé Césaire qui a reconnu l'apport libérateur du surréalisme pour les poètes noirs."
+      "explanation": "Les théories psychanalytiques de Sigmund Freud sur l'inconscient et l'interprétation des rêves sont au cœur du premier Manifeste du surréalisme."
     },
     {
-      "question": "Qu'est-ce que le cadavre exquis ?",
+      "question": "De quel poète André Breton reprend-il la définition de l'image comme rapprochement de « deux réalités plus ou moins éloignées » ?",
       "options": [
-        "Un poème funèbre",
-        "Un jeu collectif d'écriture automatique",
-        "Une technique de peinture de Dalí",
-        "Un essai de psychanalyse de Freud"
+        "Pierre Reverdy",
+        "Victor Hugo",
+        "Alphonse de Lamartine",
+        "Jean Racine"
       ],
-      "correctIndex": 1,
-      "explanation": "Le cadavre exquis est un jeu littéraire collectif inventé par les surréalistes."
+      "correctIndex": 0,
+      "explanation": "Dans le Manifeste de 1924, Breton cite la formule publiée par Pierre Reverdy dans la revue Nord-Sud en 1918."
     },
     {
-      "question": "Quelle influence majeure nourrit les recherches surréalistes sur l'esprit ?",
+      "question": "Quel jeu collectif surréaliste consiste à composer une phrase ou un dessin à plusieurs sans voir ce que les précédents ont produit ?",
       "options": [
-        "La physique quantique",
-        "La psychanalyse de Sigmund Freud",
-        "L'économie marxiste",
-        "La sociologie durkheimienne"
+        "L'alexandrin brisé",
+        "Le cadavre exquis",
+        "Le calligramme",
+        "Le sonnet renversé"
       ],
       "correctIndex": 1,
-      "explanation": "Les surréalistes s'inspirent directement de la découverte de l'inconscient par Freud."
+      "explanation": "Le cadavre exquis tire son nom de la première phrase ainsi obtenue : « Le cadavre exquis boira le vin nouveau »."
+    },
+    {
+      "question": "Quel poète est l'auteur du vers célèbre « La terre est bleue comme une orange » ?",
+      "options": [
+        "Louis Aragon",
+        "Paul Éluard",
+        "Robert Desnos",
+        "Tristan Tzara"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ce vers ouvre le poème VII de L'Amour la poésie (1929) de Paul Éluard."
+    },
+    {
+      "question": "Dans quel contexte historique Paul Éluard publie-t-il le poème « Liberté » en 1942 ?",
+      "options": [
+        "La Révolution française",
+        "La Première Guerre mondiale",
+        "L'Occupation allemande durant la Seconde Guerre mondiale",
+        "La guerre d'Algérie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Écrit sous l'Occupation, « Liberté » paraît clandestinement dans Poésie et Vérité (1942) et devient un hymne de la Résistance."
+    },
+    {
+      "question": "Que désigne la notion bretonienne de « hasard objectif » ?",
+      "options": [
+        "L'absence totale de sens dans l'univers",
+        "La coïncidence troublante entre un désir intérieur et un événement extérieur",
+        "Le tirage au sort des rimes d'un sonnet",
+        "La fatalité tragique du théâtre grec"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Nadja ou L'Amour fou, le hasard objectif révèle une correspondance mystérieuse entre la nécessité extérieure et le désir inconscient."
+    },
+    {
+      "question": "Pourquoi Aimé Césaire qualifie-t-il le surréalisme d'« arme miraculeuse » ?",
+      "options": [
+        "Parce qu'il permet de respecter les règles classiques de Boileau",
+        "Parce qu'il libère la parole refoulée du colonisé et subvertit la langue du colonisateur",
+        "Parce qu'il interdit tout engagement politique",
+        "Parce qu'il impose d'écrire uniquement en prose réaliste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Césaire, le surréalisme fait sauter les verrous de la raison coloniale et fait surgir l'identité profonde de l'homme noir."
+    },
+    {
+      "question": "Selon Léopold Sédar Senghor, comment se distingue le surréalisme africain du surréalisme européen ?",
+      "options": [
+        "Il est uniquement comique",
+        "Il est mystique et métaphysique, et non seulement empirique",
+        "Il refuse toute image poétique",
+        "Il est exclusivement écrit en alexandrins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Senghor oppose le surréalisme européen, empirique et psychologique, au surréalisme négro-africain, mystique et relié aux forces vitales."
+    },
+    {
+      "question": "Quelle revue étudiante publiée en 1932 par des Antillais à Paris revendique explicitement le surréalisme ?",
+      "options": [
+        "Légitime Défense",
+        "Présence Africaine",
+        "La Pléiade",
+        "Le Mercure de France"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le numéro unique de Légitime Défense (juin 1932) marque l'entrée fracassante du surréalisme et du marxisme dans la contestation antillaise."
+    },
+    {
+      "question": "Quel précurseur du XIXe siècle a écrit la phrase emblématique sur la rencontre d'une machine à coudre et d'un parapluie sur une table de dissection ?",
+      "options": [
+        "Stéphane Mallarmé",
+        "Lautréamont",
+        "Alfred de Musset",
+        "Théophile Gautier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cette image célèbre est tirée des Chants de Maldoror (chant VI) d'Isidore Ducasse, comte de Lautréamont."
+    },
+    {
+      "question": "Quel récit d'André Breton (1928) illustre la quête du merveilleux quotidien dans les rues de Paris ?",
+      "options": [
+        "Nadja",
+        "Madame Bovary",
+        "Le Père Goriot",
+        "L'Étranger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nadja mêle récit autobiographique, errance parisienne, photographies et réflexion sur le hasard objectif et la folie."
     }
   ],
   "fiche_memo": [
-    "Le surréalisme naît en 1924 avec le Manifeste d'André Breton.",
-    "Il prône l'automatisme psychique et le refus du rationalisme bourgeois.",
-    "L'image poétique surréaliste repose sur le rapprochement de réalités éloignées.",
-    "Les poètes de la Négritude utilisent le surréalisme pour exprimer leur révolte anticoloniale.",
-    "Aimé Césaire voit dans le surréalisme un outil pour réveiller la conscience noire."
+    "1924 : André Breton publie le premier Manifeste du surréalisme, prolongeant et dépassant la révolte Dada (1916).",
+    "Objectif central : libérer l'inconscient (Freud), réconcilier rêve et réalité dans une « surréalité » et abolir le carcan de la raison bourgeoise.",
+    "Procédés majeurs : écriture automatique (Les Champs magnétiques, 1919), cadavre exquis, récits de rêves, vers libre, suppression de la ponctuation.",
+    "Image surréaliste (Reverdy / Breton) : rapprochement fulgurant de deux réalités éloignées produisant une étincelle poétique (« La terre est bleue comme une orange », Éluard).",
+    "Thèmes essentiels : l'amour fou (Breton, L'Union libre ; Éluard, Capitale de la douleur), le merveilleux quotidien et le hasard objectif (Nadja).",
+    "Engagement historique : « Transformer le monde » (Marx) et « changer la vie » (Rimbaud) ; poésie de Résistance (« Liberté » d'Éluard, 1942) et lutte anticoloniale.",
+    "Surréalisme et Négritude : Aimé Césaire (Cahier d'un retour au pays natal, Les Armes miraculeuses) en fait une arme de décolonisation du langage.",
+    "Nuance de Senghor : le surréalisme européen est empirique, tandis que le surréalisme négro-africain est « mystique et métaphysique »."
   ],
   "lexique": [
     {
-      "terme": "Automatisme psychique",
-      "definition": "Fonctionnement de la pensée en l'absence de tout contrôle exercé par la raison."
+      "terme": "Surréalité",
+      "definition": "Résolution future des deux états en apparence contradictoires que sont le rêve et la réalité en une réalité absolue, selon André Breton."
+    },
+    {
+      "terme": "Écriture automatique",
+      "definition": "Pratique consistant à écrire le plus rapidement possible, sans plan ni censure logique, morale ou esthétique, afin de capter le flux brut de l'inconscient."
+    },
+    {
+      "terme": "Image surréaliste",
+      "definition": "Métaphore ou comparaison audacieuse rapprochant deux réalités très éloignées pour provoquer un choc sensible et créer un sens neuf."
+    },
+    {
+      "terme": "Hasard objectif",
+      "definition": "Rencontre apparemment fortuite entre un événement extérieur et un désir profond de l'inconscient, révélant le merveilleux au cœur du réel."
     },
     {
       "terme": "Cadavre exquis",
-      "definition": "Jeu littéraire consistant à faire composer une phrase par plusieurs personnes sans qu'aucune puisse voir la précédente."
+      "definition": "Jeu collectif surréaliste où chaque participant écrit un fragment de phrase (ou dessine) sur un papier plié sans connaître les contributions précédentes."
     },
     {
-      "terme": "Inconscient",
-      "definition": "Partie de la vie psychique échappant à la conscience et explorée par la psychanalyse."
+      "terme": "Amour fou",
+      "definition": "Conception surréaliste de la passion amoureuse comme force absolue de révélation, de libération et de transfiguration du monde."
+    },
+    {
+      "terme": "Dadaïsme",
+      "definition": "Mouvement artistique et littéraire né en 1916 à Zurich autour de Tristan Tzara, fondé sur la dérision, la provocation et le rejet des valeurs responsables de la guerre."
+    },
+    {
+      "terme": "Merveilleux quotidien",
+      "definition": "Capacité du regard poétique à découvrir l'insolite, le mystère et la magie dans les objets et les lieux les plus ordinaires de la vie moderne."
     },
     {
       "terme": "Négritude",
-      "definition": "Mouvement littéraire et politique fondé par Césaire, Senghor et Damas valorisant l'identité noire."
+      "definition": "Mouvement littéraire et politique des années 1930 (Césaire, Senghor, Damas) revendiquant la dignité et les valeurs culturelles du monde noir contre l'assimilation coloniale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Histoire littéraire",
+      "front": "Quelle est la date et l'œuvre fondatrice du surréalisme ?",
+      "back": "Octobre 1924 : publication du premier Manifeste du surréalisme par André Breton, qui définit le mouvement comme un « automatisme psychique pur »."
     },
     {
-      "terme": "Surréalité",
-      "definition": "Réalité supérieure englobant le rêve et la vie éveillée."
+      "tag": "Poétique",
+      "front": "Comment fonctionne l'image surréaliste selon Pierre Reverdy et André Breton ?",
+      "back": "Elle rapproche deux réalités très éloignées mais poétiquement justes, provoquant une « étincelle » (ex. « La terre est bleue comme une orange », Éluard)."
+    },
+    {
+      "tag": "Procédés",
+      "front": "Quels sont les quatre grands procédés expérimentaux du surréalisme ?",
+      "back": "L'écriture automatique, les récits de rêves, les sommeils hypnotiques (Desnos) et les jeux collectifs comme le cadavre exquis."
+    },
+    {
+      "tag": "Engagement",
+      "front": "Comment Paul Éluard unit-il poétique surréaliste et Résistance dans « Liberté » (1942) ?",
+      "back": "Par une litanie anaphorique (« Sur... J'écris ton nom ») sans ponctuation qui transforme un chant d'amour apparent en hymne universel à la liberté."
+    },
+    {
+      "tag": "Négritude",
+      "front": "Pourquoi Aimé Césaire qualifie-t-il le surréalisme d'« arme miraculeuse » ?",
+      "back": "Parce qu'il lui permet de briser la raison coloniale et la syntaxe académique pour libérer la parole noire refoulée (Cahier d'un retour au pays natal)."
+    },
+    {
+      "tag": "Nuance BAC",
+      "front": "Comment Léopold Sédar Senghor distingue-t-il surréalisme européen et surréalisme africain ?",
+      "back": "Le surréalisme européen est « empirique » (psychologique), alors que le surréalisme négro-africain est « mystique et métaphysique » (relié au cosmos et aux ancêtres)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du surréalisme, de ses fondements théoriques (1924) à son rôle émancipateur dans la poésie de la Négritude."
+  }
 }

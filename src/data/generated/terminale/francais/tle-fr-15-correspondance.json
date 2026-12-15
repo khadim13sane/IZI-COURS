@@ -6,241 +6,438 @@
   "numero_chapitre": 15,
   "titre_chapitre": "La correspondance : lettre administrative et lettre de motivation",
   "duree_heures": 4,
+  "partie": "Partie IV — Écrits professionnels et fonctionnels",
+  "resume_court": "Guide complet de la correspondance officielle et professionnelle au Sénégal : mise en page normée de la lettre administrative (timbre, lieu/date, suscription, voie hiérarchique, objet, référence, formule d'appel et formule de politesse graduée), rédaction stratégique de la lettre de motivation selon la méthode Vous-Moi-Nous, et élaboration d'un Curriculum Vitae (CV) clair et percutant.",
   "objectifs_pedagogiques": [
-    "Respecter la mise en page normée d’une lettre administrative ou officielle",
-    "Maîtriser les formules d’appel et de politesse selon le destinataire",
-    "Rédiger une lettre de motivation convaincante en suivant la structure Vous, Moi, Nous"
+    "Appliquer scrupuleusement la mise en page normée d’une lettre administrative sénégalaise (timbre, lieu/date, destinataire, voie hiérarchique, objet, référence, PJ, signature).",
+    "Respecter le protocole hiérarchique et choisir la formule d’appel et la formule de politesse exactes selon le rang du destinataire.",
+    "Rédiger une lettre administrative claire, courtoise, concise et conforme aux usages de la fonction publique et des établissements.",
+    "Construire une lettre de motivation convaincante et personnalisée en suivant la démarche structurée Vous – Moi – Nous.",
+    "Concevoir un Curriculum Vitae (CV) lisible, antéchronologique et cohérent avec la lettre de motivation pour l’entrée dans l’enseignement supérieur ou la recherche de stage."
   ],
   "prerequis": [
-    "Maîtrise de la langue française écrite et de la syntaxe",
-    "Connaissance des types de discours et de la rhétorique persuasive",
-    "Notions de base sur les documents professionnels"
+    "Maîtrise des registres de langue (courant et soutenu) et de la syntaxe de la phrase complexe.",
+    "Connaissance des techniques d’argumentation persuasive (valorisation d’arguments et d’exemples concrets).",
+    "Notions fondamentales de présentation et d’orthographe des écrits professionnels."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans une lettre administrative sénégalaise, où place-t-on respectivement le timbre (ou les coordonnées de l'expéditeur) et le lieu/la date ?",
+      "options": [
+        "Le timbre en haut à droite et la date en haut à gauche.",
+        "Le timbre en haut à gauche et le lieu/la date en haut à droite.",
+        "Les deux en bas de la page.",
+        "Au centre, juste avant la signature."
+      ],
+      "correctIndex": 1,
+      "explanation": "La norme administrative place toujours l'émetteur (timbre ou coordonnées) en haut à gauche et le lieu suivi de la date (« Dakar, le... ») en haut à droite."
+    },
+    {
+      "question": "Que signifie la mention « S/C » (Sous couvert de) dans l'en-tête d'une lettre administrative ?",
+      "options": [
+        "Sans copie.",
+        "Sous couvert de la voie hiérarchique : la lettre transite obligatoirement par les supérieurs directs du rédacteur.",
+        "Service confidentiel.",
+        "Signature confirmée."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans l'administration publique, la voie hiérarchique impose de faire viser et transmettre sa correspondance par ses supérieurs successifs (« S/C de M. le Proviseur »)."
+    },
+    {
+      "question": "Dans la méthode « Vous – Moi – Nous » de la lettre de motivation, à quoi correspond le paragraphe « Vous » ?",
+      "options": [
+        "À la liste des diplômes obtenus par le candidat.",
+        "À la présentation de l’organisme, de l’université ou de l’entreprise visée pour montrer qu’on en connaît les attentes.",
+        "À la formule de politesse finale.",
+        "Aux coordonnées postales du destinataire."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « Vous » prouve au recruteur ou au jury que la candidature est ciblée et réfléchie, et non copiée-collée."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Présentation et règles de la lettre administrative",
+      "titre": "1. Normes et architecture de la lettre administrative sénégalaise",
       "explication_complete": [
-        "La lettre administrative est un écrit officiel codifié par des usages stricts qui régissent les relations entre les administrations, ou entre un usager et une autorité publique. Contrairement à la correspondance privée ou commerciale, elle obéit à des impératifs d'impersonnalité, de rigueur et de hiérarchie.",
-        "La structure de la lettre administrative se caractérise par des mentions obligatoires disposées selon un ordre précis : le timbre, le lieu et la date, l'objet, les références, la voie hiérarchique, les formules d'appel et de politesse. Chaque élément joue un rôle fonctionnel précis pour assurer le traitement efficace du dossier par l'administration sénégalaise.",
-        "Le ton employé doit être strictement neutre,courtois et dénué de toute familiarité ou emphase lyrique. Le rédacteur s'efface derrière l'institution qu'il représente ou qu'il saisit, en employant de préférence la première personne du pluriel ou des tournures impersonnelles."
+        "La lettre administrative est un écrit officiel soumis à une codification stricte qui assure la traçabilité, la courtoisie et l'efficacité du traitement des dossiers dans l'administration publique sénégalaise (ministères, inspections d'académie, universités, mairies, Office du Baccalauréat). On distingue deux formes principales : la lettre entre services (échangée entre deux administrations d'un même État, sans formule d'appel ni formule de politesse) et la lettre administrative en forme personnelle (adressée par un citoyen, un élève ou un agent à une autorité administrative, ou inversement, qui comporte obligatoirement une formule d'appel et une formule de politesse).",
+        "La mise en page obéit à une géométrie immuable qu'un candidat de Terminale doit connaître parfaitement. En haut à gauche figure le timbre (pour un service public : République du Sénégal / Un Peuple – Un But – Une Foi / Ministère / Direction ou Établissement) ou les coordonnées complètes de l'expéditeur particulier (prénom, nom, classe ou qualité, adresse, téléphone, courriel). En haut à droite se placent le lieu et la date (« Dakar, le 14 avril 2026 »), suivis en dessous par la suscription (l'identification précise du destinataire : « À Monsieur le Directeur de l'Office du Baccalauréat »).",
+        "Sous l'en-tête, à gauche, apparaissent trois mentions fonctionnelles capitales : l'Objet (qui résume en une ligne nominale sans article inutile le motif exact de la demande, ex. : « Objet : Demande de rectification d'état civil sur le relevé de notes »), la Référence éventuelle (qui rappelle le numéro et la date d'un courrier précédent ou d'un texte réglementaire, ex. : « Réf. : Votre lettre n° 042/MEN/IA-DK du 10 février 2026 ») et les Pièces jointes (PJ : liste exacte des justificatifs annexés, comme une copie de la carte nationale d'identité ou un certificat de scolarité).",
+        "Le corps de la lettre se structure en trois paragraphes brefs et clairs : l'exposition directe du motif dès la première phrase (« J'ai l'honneur de solliciter de votre haute bienveillance... »), le développement factuel et justifié de la requête (dates, numéros de dossier, arguments précis), et la formule de politesse finale avant la signature manuscrite accompagnée du nom complet en bas à droite."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les mentions obligatoires de l'en-tête",
-          "contenu": "Le timbre (Ministère, Direction) figure en haut à gauche. La date et le lieu (Dakar, le...) se placent en haut à droite. L'objet résume en une ligne le motif de la correspondance. Les références rappellent le numéro du document précédent en cas de réponse."
+          "titre": "Les 8 mentions incontournables d’une lettre administrative personnelle",
+          "contenu": "1. Expéditeur (haut gauche) ; 2. Lieu et date (haut droite) ; 3. Destinataire / Suscription (haut droite, sous la date) ; 4. Voie hiérarchique « S/C » si l'expéditeur est un agent public ; 5. Objet (nominal et concis) ; 6. Référence et PJ (si applicables) ; 7. Formule d'appel (« Monsieur le Proviseur, ») ; 8. Formule de politesse + signature."
         },
         {
           "type": "METHODE",
-          "titre": "La rédaction de l'objet et de la référence",
-          "contenu": "L'objet doit commencer par un nom ou un groupe nominal sans article, par exemple : 'Demande de rectification de note d'examen'. La référence mentionne la lettre reçue : 'Votre lettre n° 123/MEN/DFP du 12 janvier 2024'."
+          "titre": "Comment bien rédiger l’Objet et la mention S/C ?",
+          "contenu": "- Objet : toujours un groupe nominal précis, sans verbe conjugué : « Objet : Demande d'autorisation d'absence », « Objet : Candidature au poste de... ».\n- Voie hiérarchique : « À Monsieur le Ministre de l'Éducation nationale / S/C de Monsieur l'Inspecteur d'Académie de Thiès / S/C de Monsieur le Proviseur du Lycée Malick Sy »."
         }
       ],
-      "formules": [
-        "Objet : Demande de..."
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Pièges à éviter dans la politesse et la hiérarchie",
+      "titre": "2. Voie hiérarchique, civilité et gradation des formules de politesse",
       "explication_complete": [
-        "L'un des écueils majeurs dans la rédaction administrative réside dans le maniement des formules de courtoisie et le respect de la voie hiérarchique. Une formule inadéquate constitue une entorse au protocole républicain et peut entraîner le rejet pur et simple de la requête.",
-        "La voie hiérarchique est une règle d'or dans l'administration publique au Sénégal. Tout agent de l'État doit adresser sa correspondance à son supérieur direct, qui la transmet à son tour à l'autorité compétente, sous peine de voir sa demande classée sans suite pour vice de forme.",
-        "Il convient d'établir une distinction rigoureuse entre la civilité adressée à un subalterne, à un supérieur ou à une autorité politique. Les formules de politesse doivent refléter la considération due à la fonction tout en restant strictement institutionnelles."
+        "Dans l'administration sénégalaise, le respect de la voie hiérarchique constitue un principe d'ordre public administratif. Un fonctionnaire, un enseignant ou un élève-délégué ne saisit jamais directement une haute autorité (Ministre, Recteur, Gouverneur, Inspecteur d'Académie) en court-circuitant ses supérieurs immédiats : la lettre porte la mention « S/C » (Sous couvert de) afin que chaque échelon intermédiaire puisse apposer son visa et son avis motivé. Omettre la voie hiérarchique expose la demande à un rejet immédiat pour vice de forme.",
+        "La courtoisie administrative s'exprime à travers deux éléments strictement codifiés : la formule d'appel (en tête du texte) et la formule de politesse (en clôture). La règle d'or est l'accord parfait entre les deux : la formule de politesse doit impérativement reprendre exactement le titre employé dans la formule d'appel. Ainsi, si la lettre commence par « Monsieur le Proviseur, », elle doit impérativement se clore par « ... je vous prie d'agréer, Monsieur le Proviseur, ... » — jamais par un simple « Monsieur » qui serait ressenti comme une baisse de déférence.",
+        "L'adjectif possessif « cher » (« Cher Monsieur le Directeur ») est rigoureusement proscrit dans la correspondance administrative officielle, car il introduit une familiarité déplacée ; il ne s'emploie qu'entre collègues ou proches. De même, on n'écrit jamais « Monsieur Diop » dans une formule d'appel officielle si l'on connaît la fonction : on s'adresse à la fonction (« Monsieur le Maire », « Madame la Directrice », « Monsieur le Doyen »), non à la personne privée.",
+        "Enfin, le choix du substantif final de la formule de politesse obéit à une gradation précise selon le rang hiérarchique : on adresse « l'hommage de mon très respectueux dévouement » ou « l'assurance de ma très haute considération » à un Ministre, un Ambassadeur ou un Gouverneur ; « l'expression de ma haute considération » ou « de mon profond respect » à un Directeur, un Proviseur ou un Doyen ; « l'expression de ma considération distinguée » ou « de mes salutations distinguées » à un égal, un responsable d'entreprise ou un interlocuteur extérieur."
       ],
       "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Gradation exacte des formules de politesse",
+          "contenu": "- Haute autorité (Ministre, Recteur, Gouverneur) : « Je vous prie d'agréer, Monsieur le Ministre, l'hommage de mon très respectueux dévouement (ou l'assurance de ma très haute considération). »\n- Supérieur / Autorité scolaire (Proviseur, Directeur, Doyen) : « Je vous prie de bien vouloir agréer, Monsieur le Proviseur, l'expression de mon profond respect (ou de ma considération distinguée). »\n- Partenaire / Recruteur / Égal : « Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. »"
+        },
         {
           "type": "ATTENTION",
-          "titre": "Le respect absolu de la voie hiérarchique",
-          "contenu": "Ne jamais s'adresser directement au Ministre si l'on est professeur dans un lycée sans passer par le Proviseur et l'Inspecteur d'Académie. Omettre cette étape annule la validité administrative de la requête."
-        },
-        {
-          "type": "REGLE",
-          "titre": "Adéquation du destinataire et de la formule finale",
-          "contenu": "On n'écrit pas 'Veuillez agréer' de la même manière à un Directeur général qu'à un subordonné. La formule finale doit reprendre exactement le titre de la fonction occupée par le destinataire."
+          "titre": "Trois fautes de langue classiques dans les formules de politesse",
+          "contenu": "1. Écrire « Je vous prie de croire en l'expression de... » : FAUX ! On écrit « croire à l'assurance de... » ou « agréer l'expression de... » (on agrée une expression, on croit à une assurance).\n2. Employer « sentiments dévoués » envers un supérieur féminin ou inconnu : préférez toujours « considération » ou « salutations distinguées ».\n3. Oublier de répéter le titre (« Monsieur le Directeur ») au milieu de la formule finale."
         }
       ],
-      "formules": [
-        "J'ai l'honneur de porter à votre connaissance...",
-        "Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée."
-      ]
+      "formules": []
     },
     {
-      "titre": "3. La lettre de motivation : méthodologie et stratégie",
+      "titre": "3. La lettre de motivation : convaincre avec la méthode Vous – Moi – Nous",
       "explication_complete": [
-        "La lettre de motivation, bien que distincte de la lettre administrative par sa finalité de séduction professionnelle ou académique, requiert une rigueur formelle similaire. Elle accompagne un curriculum vitae pour candidater à un emploi, une bourse d'études ou une formation supérieure.",
-        "La stratégie argumentative repose sur la célèbre triade méthodologique : Vous, Moi, Nous. Le 'Vous' consiste à analyser les besoins et les attentes de l'organisation destinataire. Le 'Moi' met en valeur le parcours, les compétences et les acquis du candidat. Le 'Nous' démontre la synergie fructueuse entre les deux parties.",
-        "La mise en page doit être soignée, tenant strictement sur une seule page, dactylographiée avec une police professionnelle. L'argumentation doit être percutante, illustrée par des exemples précis tirés du parcours scolaire ou extrascolaire du candidat."
+        "À la différence de la lettre administrative qui expose une demande réglementaire dans un ton neutre, la lettre de motivation est un écrit argumentatif et persuasif. Elle accompagne presque toujours un Curriculum Vitae (CV) pour candidater à une université ou une école supérieure (ESP de Dakar, UCAD, UGB, ENSAE, classes préparatoires), à une bourse d'excellence, à un stage ou à un premier emploi. Son but précis n'est pas de résumer tout le CV, mais de donner envie au lecteur de vous recevoir en entretien ou de retenir votre dossier.",
+        "La structure la plus efficace et la plus reconnue repose sur la progression logique « Vous – Moi – Nous », précédée d'une accroche ciblée et suivie d'une demande d'entretien. Après l'en-tête normé (vos coordonnées en haut à gauche, lieu/date et destinataire en haut à droite, objet précis tel que « Objet : Candidature en Licence 1 d'Informatique – Rentrée 2026 »), l'entrée en matière indique clairement qui vous êtes et pourquoi vous écrivez.",
+        "Le premier paragraphe (« VOUS ») montre que vous vous êtes sérieusement renseigné sur l'établissement, le programme ou l'entreprise visée : vous citez un atout précis (qualité de la formation, réputation d'un laboratoire, valeurs de l'entreprise, projet récent) qui justifie votre choix. Le deuxième paragraphe (« MOI ») valorise votre parcours et vos atouts sans prétention mais avec des preuves concrètes : résultats scolaires réguliers en Terminale, rigueur méthodologique, maîtrise de langues ou d'outils numériques, responsabilités associatives ou projets menés au lycée. Le troisième paragraphe (« NOUS ») projette la collaboration future : il montre ce que vous apporterez à l'institution et en quoi cette formation ou ce stage s'inscrit dans votre projet professionnel cohérent.",
+        "Sur la forme, la lettre de motivation doit impérativement tenir sur une seule page (200 à 300 mots environ), être aérée en trois ou quatre paragraphes équilibrés, dactylographiée sobrement (ou écrite d'une écriture manuscrite irréprochable si cela est exigé), et exempte de toute faute d'orthographe — une seule faute grossière suffisant souvent à écarter une candidature sélective."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "La structure Vous - Moi - Nous",
-          "contenu": "1. Vous : Démontrer une connaissance approfondie de l'entreprise ou de l'université visée. 2. Moi : Exposer clairement ce que vous pouvez apporter grâce à vos compétences. 3. Nous : Conclure sur l'objectif commun et solliciter un entretien."
+          "titre": "Architecture d’une lettre de motivation en 4 paragraphes",
+          "contenu": "1. Accroche + VOUS : Situer votre profil actuel et montrer pourquoi cet établissement/cette entreprise précise vous attire.\n2. MOI : Mettre en avant 2 ou 3 compétences ou réussites prouvées par des faits (notes, projets, engagements).\n3. NOUS : Montrer l'adéquation entre vos qualités, leurs attentes et votre projet d'avenir.\n4. Clôture : Solliciter courtoisement un entretien (« Je reste à votre entière disposition pour un entretien... ») + formule de politesse sobre."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter les clichés creux et le « copier-coller »",
+          "contenu": "Bannissez les phrases passe-partout sans preuve (« Je suis dynamique, motivé et sérieux ») et le ton suppliant (« Je vous supplie de m'accepter »). Prouvez chaque qualité par un fait concret : « Trésorier du club scientifique de mon lycée pendant deux ans, j'ai appris à gérer un budget et à travailler en équipe. »"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Associer un Curriculum Vitae (CV) clair, normé et cohérent",
+      "explication_complete": [
+        "La lettre de motivation ne voyage presque jamais seule : elle forme un duo indissociable avec le Curriculum Vitae (CV). Alors que le CV présente de façon synthétique, visuelle et factuelle le parcours du candidat (un recruteur y consacre souvent moins de trente secondes lors d'un premier tri), la lettre de motivation explique le sens, la cohérence et l'élan de ce parcours. Les deux documents doivent donc se compléter sans se répéter mot pour mot.",
+        "Pour un bachelier ou un étudiant sénégalais, un CV professionnel tient strictement sur une seule page et s'organise en cinq rubriques hiérarchisées : 1) L'en-tête (prénom, nom, téléphone joignable, adresse courriel professionnelle du type prenom.nom@..., ville de résidence ; photo sobre facultative mais recommandée si demandée) ; 2) Un titre précis indiquant l'objectif (« Candidat en Licence de Génie civil » ou « Élève de Terminale S2 – Candidat à une bourse d'excellence ») ; 3) La rubrique « Formation », présentée obligatoirement dans l'ordre antéchronologique (du diplôme le plus récent, le Baccalauréat en cours ou obtenu avec mention, au plus ancien, le BFEM) ; 4) Les « Expériences et engagements » (stages, projets scolaires, responsabilités de délégué de classe, bénévolat associatif) ; 5) Les « Compétences » (langues parlées et niveau : français, anglais, wolof/pulaar/sérère ; informatique : bureautique, programmation) et les « Centres d'intérêt » précis.",
+        "La présentation graphique du CV doit privilégier la sobriété et la lisibilité : une police moderne et lisible (Calibri, Arial, Inter ou Georgia), au maximum deux couleurs harmonieuses, des marges régulières, des puces courtes commençant par des noms d'action ou des verbes à l'infinitif, et un alignement impeccable des dates.",
+        "Enfin, la règle d'honnêteté est absolue : ne jamais inventer un diplôme, un stage ou un niveau d'anglais que l'on ne possède pas, car toute information figurant sur le CV peut être vérifiée en quelques secondes lors de l'entretien oral."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Ordre antéchronologique et adresse courriel professionnelle",
+          "contenu": "Dans un CV, les formations et expériences se classent toujours de la plus récente en haut à la plus ancienne en bas (ordre antéchronologique). Utilisez impérativement une adresse courriel sérieuse (ex. : aminata.diop@...) et bannissez les pseudonymes fantaisistes."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Extrait de l'introduction d'une lettre de motivation",
-          "contenu": "Monsieur le Directeur, Actuellement élève en classe de Terminale S au Lycée Blaise Diagne de Dakar, je souhaite intégrer votre classe préparatoire. Votre établissement, reconnu pour l'excellence de son encadrement, correspond parfaitement à mes ambitions académiques."
+          "titre": "Extrait modèle de rubrique « Formation et Compétences » d’un bachelier",
+          "contenu": "FORMATION\n- 2025 – 2026 : Terminale S2, Lycée Seydina Limamou Laye, Guédiawaye (Candidat au Baccalauréat ; moyenne annuelle : 15,8/20).\n- 2022 – 2023 : Brevet de Fin d'Études Moyennes (BFEM), Mention Bien, CEM Pikine.\nCOMPÉTENCES\n- Langues : Français (courant), Anglais (intermédiaire B1), Wolof (langue maternelle).\n- Informatique : Suite bureautique (Word, Excel, PowerPoint), bases de Python."
         }
       ],
-      "formules": [
-        "Dans l'attente de votre réponse, je reste à votre entière disposition pour un entretien.",
-        "Je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations distinguées."
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Correction des mentions d'en-tête",
-      "enonce": "Identifiez et corrigez les erreurs de forme dans l'en-tête suivant rédigé par un élève : 'Dakar, le 14 octobre 2024. Cher Monsieur l'Inspecteur, Objet : Demande de stage'.",
+      "titre": "Corriger les erreurs d’en-tête et de civilité d’une lettre administrative",
+      "enonce": "Un élève de Terminale a rédigé le début et la fin d'une lettre adressée au Proviseur de son lycée :\n- Haut gauche : « Thiès, le 12 mars 2026 »\n- Haut droite : « Moussa Fall, Terminale L2 »\n- Objet : « Je voudrais vous demander une autorisation d'absence pour raison médicale »\n- Appel : « Cher Monsieur le Proviseur, »\n- Clôture : « Je vous prie de croire en l'expression de mes sentiments amicaux. »\nRelevez les cinq fautes commises et proposez pour chacune la formulation réglementaire exacte.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le placement du lieu et de la date (correct en haut à droite).",
-        "Étape 2 : Repérer l'erreur dans la formule d'appel ('Cher Monsieur' est trop familier pour un inspecteur).",
-        "Étape 3 : Remplacer par la formule institutionnelle correcte 'Monsieur l'Inspecteur' ou 'Monsieur l'Inspecteur d'Académie'.",
-        "Étape 4 : Vérifier l'objet qui doit être formulé sans article superflu."
+        "1. Inversion de l'en-tête : les coordonnées de l'expéditeur (Moussa Fall, Terminale L2, téléphone) doivent être en haut à gauche, et le lieu/la date (« Thiès, le 12 mars 2026 ») en haut à droite.",
+        "2. Absence de suscription (destinataire) : il faut ajouter « À Monsieur le Proviseur du Lycée [Nom] » en haut à droite, sous la date.",
+        "3. Objet trop long et verbal : remplacer par un groupe nominal concis sans article superflu : « Objet : Demande d'autorisation d'absence pour motif médical ».",
+        "4. Formule d'appel familière : supprimer « Cher » et écrire simplement « Monsieur le Proviseur, ».",
+        "5. Formule de politesse doublement fautive (syntaxe « croire en l'expression » + familiarité « sentiments amicaux » + oubli du titre) : remplacer par « Je vous prie de bien vouloir agréer, Monsieur le Proviseur, l'expression de mon profond respect. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Choix de la formule de politesse",
-      "enonce": "Associez chaque destinataire à sa formule finale correcte : a) Le Ministre de l'Éducation nationale ; b) Un collègue enseignant ; c) Le Directeur d'un centre de formation.",
+      "titre": "Choisir la formule d’appel et la formule de politesse adaptées au destinataire",
+      "enonce": "Associez à chacun des trois destinataires suivants la formule d'appel et la formule de politesse réglementaires :\n1. Madame la Ministre de l'Éducation nationale (lettre adressée par un enseignant via la voie hiérarchique).\n2. Monsieur le Directeur général d'une banque à Dakar (lettre de candidature à un stage).\n3. Monsieur le Doyen de la Faculté des Lettres et Sciences humaines de l'UCAD (demande de dérogation d'inscription par un bachelier).",
       "corrige_etapes": [
-        "Étape 1 : Pour le Ministre, autorité supérieure, employer le respect déférent : 'Je vous prie d'agréer, Monsieur le Ministre, l'hommage de mon respectueux dévouement'.",
-        "Étape 2 : Pour le Directeur, autorité administrative : 'Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée'.",
-        "Étape 3 : Pour un collègue, relation professionnelle équilibrée : 'Je vous prie de bien vouloir agréer, cher collègue, mes salutations distinguées'."
+        "1. Ministre : Appel = « Madame la Ministre, » — Politesse = « Je vous prie d'agréer, Madame la Ministre, l'hommage de mon très respectueux dévouement (ou l'assurance de ma très haute considération). »",
+        "2. Directeur général d'entreprise : Appel = « Monsieur le Directeur général, » — Politesse = « Je vous prie d'agréer, Monsieur le Directeur général, l'expression de mes salutations distinguées (ou de ma considération distinguée). »",
+        "3. Doyen d'université : Appel = « Monsieur le Doyen, » — Politesse = « Je vous prie de bien vouloir agréer, Monsieur le Doyen, l'expression de mon profond respect (ou de ma haute considération). »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Rédaction d'une réclamation administrative",
-      "enonce": "Rédigez l'introduction et l'objet d'une lettre adressée au Directeur de l'Office du Baccalauréat à Dakar par un candidat libre sollicitant la correction d'une erreur matérielle sur son relevé de notes de l'épreuve anticipée de français.",
+      "titre": "Améliorer un paragraphe « Moi » trop vague dans une lettre de motivation",
+      "enonce": "Voici le paragraphe « Moi » rédigé par une candidate pour entrer en classe préparatoire scientifique à Dakar : « Je suis une élève très sérieuse, motivée et travailleuse. J'aime beaucoup les sciences depuis que je suis petite et je suis sûre que je vais bien réussir chez vous parce que je ne baisse jamais les bras. »\n1. Expliquez en deux phrases pourquoi ce paragraphe est peu convaincant pour un jury.\n2. Réécrivez-le (8 à 10 lignes) en remplaçant les affirmations gratuites par des preuves concrètes et mesurables.",
       "corrige_etapes": [
-        "Étape 1 : Inscrire les mentions réglementaires en haut à gauche et à droite (Timbre, Dakar, le...).",
-        "Étape 2 : Formuler l'objet de manière concise : 'Objet : Demande de rectification de note à l'épreuve anticipée de français'.",
-        "Étape 3 : Rédiger l'introduction en respectant la voie hiérarchique et le ton impersonnel : 'J'ai l'honneur de solliciter auprès de votre haute bienveillance la rectification d'une erreur matérielle constatée sur mon relevé de notes du Baccalauréat (session 2024, numéro de table 4589).'"
+        "1. Critique : le paragraphe accumule des adjectifs vagues et autocentrés (« très sérieuse, motivée, travailleuse ») sans apporter la moindre preuve factuelle (notes, réalisations, méthodes de travail), et adopte un ton familier (« depuis que je suis petite »).",
+        "2. Réécriture convaincante : « Actuellement élève en Terminale S1 au Lycée Valdiodio Ndiaye de Kaolack, j'ai maintenu une moyenne générale supérieure à 16/20 au cours des deux dernières années, avec une rigueur particulière en Mathématiques et en Sciences physiques. Lauréate du concours régional de mathématiques en classe de Première et animatrice du club scientifique de mon établissement, j'ai développé une méthode de travail régulière, le goût de la démonstration rigoureuse et la capacité à collaborer efficacement sur des problèmes complexes. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Lettre de motivation pour une bourse d'études",
-      "enonce": "Dans le cadre de votre entrée dans l'enseignement supérieur, rédigez le paragraphe central ('Moi') d'une lettre de motivation pour l'obtention d'une bourse d'excellence au Sénégal, en valorisant vos résultats scolaires en classe de Terminale.",
+      "type": "Approfondissement",
+      "titre": "Rédiger un extrait structuré de Curriculum Vitae (CV) de bachelier",
+      "enonce": "Vous êtes élève en Terminale L2 à Saint-Louis (vous préparez le Baccalauréat 2026), vous avez obtenu le BFEM avec Mention Assez Bien en 2023, vous avez été délégué(e) de classe en Première et Terminale, vous avez participé à l'organisation du festival littéraire du lycée en 2025, vous parlez couramment français et wolof, anglais niveau B1, et vous maîtrisez Word, PowerPoint et Canva.\nPrésentez les rubriques « Titre », « Formation », « Engagements » et « Compétences » de votre CV en respectant strictement l'ordre antéchronologique et la concision professionnelle.",
       "corrige_etapes": [
-        "Étape 1 : Rappeler le contexte académique (cursus au Sénégal, mentions obtenues, régularité des efforts).",
-        "Étape 2 : Mettre en avant les compétences spécifiques acquises (rigueur scientifique ou littéraire, esprit d'analyse).",
-        "Étape 3 : Lier ces acquis aux exigences de la formation visée pour prouver l'adéquation du profil."
+        "Titre : « Candidat(e) en Licence 1 de Lettres modernes et Communication — Élève de Terminale L2 ».",
+        "Formation (ordre antéchronologique) : « 2025 – 2026 : Terminale L2, Lycée Charles de Gaulle, Saint-Louis (Préparation du Baccalauréat). / 2022 – 2023 : Brevet de Fin d'Études Moyennes (BFEM), Mention Assez Bien, Saint-Louis. »",
+        "Engagements et expériences : « 2024 – 2026 : Délégué(e) de classe (Première et Terminale) — Représentation des élèves au conseil de classe et médiation pédagogique. / Avril 2025 : Membre du comité d'organisation du Festival littéraire du lycée — Rédaction des programmes et accueil des auteurs invités. »",
+        "Compétences : « Langues : Français (courant), Wolof (langue maternelle), Anglais (intermédiaire B1). / Outils numériques : Traitement de texte (Word), présentations (PowerPoint), création graphique (Canva). »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Lettre administrative complète (modèle rédigé Sénégal)",
+      "enonce": "Vous venez de constater une erreur matérielle sur l'orthographe de votre nom de famille figurant sur votre convocation officielle aux épreuves du Baccalauréat (session 2026, centre de Dakar, numéro de table 14820). Rédigez intégralement la lettre administrative adressée à Monsieur le Directeur de l'Office du Baccalauréat à Dakar, en respectant scrupuleusement toutes les mentions réglementaires, la mise en page, les pièces jointes et les formules consacrées.",
+      "corrige_etapes": [
+        "1. En-tête complet (gauche / droite) : En haut à gauche : « Fatou Binetou NDIAYE / Élève en classe de Terminale S2 / Lycée John Fitzgerald Kennedy / Dakar — Tél. : 77 000 00 00 — Courriel : fatou.ndiaye@exemple.sn ». En haut à droite : « Dakar, le 22 mai 2026 / À Monsieur le Directeur de l'Office du Baccalauréat / Université Cheikh Anta Diop — Dakar ».",
+        "2. Mentions fonctionnelles : « Objet : Demande de rectification d'erreur matérielle sur ma convocation au Baccalauréat (session 2026) / Réf. : Convocation n° 14820 — Centre de Dakar / PJ : Copie légalisée de la Carte nationale d'identité ; copie de l'extrait de naissance ; copie de la convocation erronée. »",
+        "3. Corps de la lettre rédigé : « Monsieur le Directeur,\nJ'ai l'honneur de solliciter de votre haute bienveillance la rectification d'une erreur matérielle relevée sur ma convocation aux épreuves du Baccalauréat, session de juillet 2026.\nEn effet, inscrite en série S2 sous le numéro de table 14820 au centre du Lycée John Fitzgerald Kennedy de Dakar, j'ai constaté que mon nom de famille a été orthographié « NDIAY » au lieu de « NDIAYE », tel qu'il figure sur mon extrait de naissance et ma carte nationale d'identité. Afin d'éviter toute difficulté lors du contrôle d'identité en salle d'examen et lors de l'établissement ultérieur du diplôme, je vous saurais gré de bien vouloir procéder à cette correction.\nVous trouverez ci-joint les pièces justificatives attestant mon état civil exact. »",
+        "4. Formule de politesse et signature : « Dans l'attente d'une suite favorable, je vous prie de bien vouloir agréer, Monsieur le Directeur, l'expression de mon profond respect.\n[Signature manuscrite]\nFatou Binetou NDIAYE »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Lettre de motivation complète (méthode Vous – Moi – Nous)",
+      "enonce": "Élève en Terminale S2 (ou L2), vous candidatez à l'entrée en première année de l'École Supérieure Polytechnique (ESP) de Dakar (ou d'une grande école / filière sélective sénégalaise de votre choix). Rédigez intégralement votre lettre de motivation sur une page en appliquant rigoureusement la mise en page normée et la stratégie argumentative « Vous – Moi – Nous ».",
+      "corrige_etapes": [
+        "1. En-tête et objet : Haut gauche : « Mamadou Lamine SALL / Élève en Terminale S2 — Lycée Seydina Limamou Laye / Guédiawaye, Dakar / Tél. : 78 000 00 00 — mamadou.sall@exemple.sn ». Haut droite : « Dakar, le 15 mai 2026 / À Monsieur le Directeur de l'École Supérieure Polytechnique (ESP) / UCAD — Dakar ». Objet : « Candidature en 1re année de Diplôme Universitaire de Technologie (DUT) — Génie informatique. PJ : Curriculum Vitae, relevés de notes de Première et de Terminale. »",
+        "2. Accroche + Paragraphe VOUS : « Monsieur le Directeur,\nActuellement élève en classe de Terminale S2 au Lycée Seydina Limamou Laye de Guédiawaye, je souhaite intégrer dès la rentrée prochaine le département Génie informatique de l'École Supérieure Polytechnique de Dakar.\nReconnue en Afrique de l'Ouest pour l'excellence de son encadrement scientifique et l'équilibre entre enseignements théoriques et travaux pratiques, l'ESP constitue pour moi le cadre idéal pour acquérir des compétences techniques solides et directement opérationnelles dans le domaine du développement logiciel. »",
+        "3. Paragraphe MOI : « Passionné par les sciences exactes et les technologies numériques, j'ai maintenu tout au long du second cycle des résultats réguliers et solides en Mathématiques et en Sciences physiques (moyenne annuelle de 15,6/20 en Terminale). En parallèle de mes cours, je me suis initié en autonomie aux langages Python et HTML/CSS, et j'ai co-animé le club informatique de mon lycée où nous avons conçu un site d'entraide pour préparer le Baccalauréat. Ces expériences m'ont appris la rigueur logique, l'autonomie et l'esprit d'équipe. »",
+        "4. Paragraphe NOUS + Clôture et signature : « Intégrer votre promotion me permettrait de mettre cette détermination et ma capacité de travail au service de vos projets collectifs, tout en concrétisant mon ambition de devenir ingénieur en systèmes numériques au service de la transformation digitale au Sénégal.\nJe reste à votre entière disposition pour tout entretien ou test complémentaire que vous jugerez utile, et vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations respectueuses.\n[Signature manuscrite]\nMamadou Lamine SALL »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Où place-t-on traditionnellement le lieu et la date dans une lettre administrative ?",
+      "question": "Dans la mise en page d'une lettre administrative au Sénégal, où se place le timbre (ou les coordonnées de l'expéditeur) ?",
       "options": [
-        "En haut à gauche",
-        "En haut à droite",
-        "En bas à gauche",
-        "Au centre de la page"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le lieu et la date se placent toujours en haut à droite dans la correspondance administrative et officielle."
-    },
-    {
-      "question": "Quelle est la règle d'or à respecter pour un agent de l'État qui saisit sa hiérarchie ?",
-      "options": [
-        "La voie hiérarchique",
-        "L'utilisation de la couleur rouge",
-        "L'envoi par courrier électronique uniquement",
-        "L'anonymat obligatoire"
+        "En haut à gauche.",
+        "En haut à droite.",
+        "En bas à gauche.",
+        "Au centre, sous l’objet."
       ],
       "correctIndex": 0,
-      "explanation": "La voie hiérarchique impose de transmettre sa correspondance par l'intermédiaire de ses supérieurs successifs."
+      "explanation": "Le timbre administratif ou les coordonnées de l'expéditeur se placent toujours en haut à gauche de la feuille."
     },
     {
-      "question": "Que signifie le 'Vous' dans la méthode de la lettre de motivation ?",
+      "question": "Comment doit être formulé l'objet d'une lettre administrative ?",
       "options": [
-        "Parler de ses propres loisirs",
-        "Analyser et valoriser l'organisation destinataire",
-        "Critiquer les défauts de l'entreprise",
-        "S'adresser à ses parents"
+        "Par une longue phrase conjuguée racontant toute la demande.",
+        "Par un groupe nominal concis et précis (ex. : « Demande d’attestation de réussite »).",
+        "Par une question rhétorique.",
+        "Par un seul mot vague comme « Urgent »."
       ],
       "correctIndex": 1,
-      "explanation": "Le 'Vous' consiste à montrer que l'on connaît l'organisme destinataire et que l'on a compris ses besoins."
+      "explanation": "L'objet résume immédiatement en une ligne nominale le motif exact du courrier pour faciliter son classement."
     },
     {
-      "question": "Comment doit être rédigé l'objet d'une lettre administrative ?",
+      "question": "Que doit impérativement faire un professeur de lycée qui écrit au Ministre de l'Éducation nationale ?",
       "options": [
-        "Sous forme d'une longue phrase complexe",
-        "Sous forme d'une question ouverte",
-        "De manière concise, commençant par un nom sans article",
-        "En vers rimés"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'objet résume la demande en une ligne, de façon nominale et directe."
-    },
-    {
-      "question": "Quelle formule finale convient le mieux pour un supérieur hiérarchique élevé ?",
-      "options": [
-        "Salut amical",
-        "Je vous prie d'agréer l'expression de mon respectueux dévouement",
-        "À plus tard",
-        "Crois en mon amitié"
+        "Envoyer sa lettre directement sans prévenir son établissement.",
+        "Respecter la voie hiérarchique en indiquant « S/C » (Sous couvert) du Proviseur et de l’Inspecteur d’Académie.",
+        "Écrire « Cher Monsieur le Ministre ».",
+        "Ne pas signer sa lettre."
       ],
       "correctIndex": 1,
-      "explanation": "Le respectueux dévouement est réservé aux autorités hiérarchiques supérieures."
+      "explanation": "La voie hiérarchique est une obligation stricte dans la fonction publique sénégalaise."
     },
     {
-      "question": "La lettre administrative doit-elle être rédigée à la première personne du singulier (je) ?",
+      "question": "Quelle est la règle d'accord entre la formule d'appel et la formule de politesse ?",
       "options": [
-        "Oui, toujours",
-        "Non, on privilégie l'impersonnel ou le nous de modestie",
-        "Uniquement en vers",
-        "Il est interdit d'écrire"
+        "Il n’existe aucun lien entre les deux.",
+        "La formule de politesse doit reprendre exactement le titre utilisé dans la formule d’appel.",
+        "On supprime toujours le titre dans la formule de politesse.",
+        "On tutoie le destinataire en fin de lettre."
       ],
       "correctIndex": 1,
-      "explanation": "L'administration privilégie l'impersonnalité ou le 'nous' pour marquer la neutralité de la fonction."
+      "explanation": "Si la lettre débute par « Madame la Directrice, », la formule finale doit impérativement répéter « Madame la Directrice »."
+    },
+    {
+      "question": "Parmi ces formules de politesse, laquelle est grammaticalement correcte ?",
+      "options": [
+        "« Je vous prie de croire en l’expression de mes salutations. »",
+        "« Je vous prie d’agréer, Monsieur le Proviseur, l’expression de mon profond respect. »",
+        "« Veuillez agréer à mes salutations distinguées. »",
+        "« Je vous prie d’agréer, Cher Proviseur, mes amitiés. »"
+      ],
+      "correctIndex": 1,
+      "explanation": "On « agrée l'expression » (sans préposition « à ») et on « croit à l'assurance » ; de plus, le titre exact est repris sans familiarité."
+    },
+    {
+      "question": "Quelle est la différence entre une lettre administrative « entre services » et une lettre « en forme personnelle » ?",
+      "options": [
+        "La lettre entre services ne comporte ni formule d’appel ni formule de politesse, contrairement à la lettre en forme personnelle.",
+        "La lettre entre services s’écrit uniquement à la main.",
+        "La lettre en forme personnelle ne comporte pas de date.",
+        "Il n’y a aucune différence."
+      ],
+      "correctIndex": 0,
+      "explanation": "La correspondance interne entre services publics supprime les civilités d'appel et de clôture ; la lettre adressée par ou à un particulier/agent en forme personnelle les conserve."
+    },
+    {
+      "question": "Dans la lettre de motivation, que signifie la structure « Vous – Moi – Nous » ?",
+      "options": [
+        "Parler d’abord de ses loisirs, puis de sa famille, puis du salaire.",
+        "Montrer qu’on connaît l’organisme visé (Vous), valoriser ses propres atouts prouvés (Moi), puis projeter la collaboration future (Nous).",
+        "Répéter trois fois les mêmes diplômes.",
+        "Copier intégralement son CV en trois paragraphes."
+      ],
+      "correctIndex": 1,
+      "explanation": "La progression Vous-Moi-Nous structure une argumentation équilibrée, ciblée et orientée vers la valeur ajoutée du candidat."
+    },
+    {
+      "question": "Quelle longueur maximale doit respecter une lettre de motivation ou un CV de bachelier ?",
+      "options": [
+        "Trois pages minimum.",
+        "Strictement une seule page.",
+        "Cinq lignes au total.",
+        "Quatre pages recto-verso."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une lettre de motivation et un CV de débutant ou bachelier doivent impérativement tenir sur une seule page claire et aérée."
+    },
+    {
+      "question": "Dans quel ordre classe-t-on les diplômes et formations dans un Curriculum Vitae (CV) ?",
+      "options": [
+        "Dans l’ordre alphabétique des établissements.",
+        "Dans l’ordre antéchronologique (du diplôme le plus récent en haut au plus ancien en bas).",
+        "Dans l’ordre aléatoire.",
+        "En commençant par l’école primaire."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ordre antéchronologique permet au recruteur ou au jury de voir immédiatement le niveau d'études actuel du candidat."
+    },
+    {
+      "question": "À quoi sert la mention « PJ » dans l'en-tête d'une lettre administrative ou de motivation ?",
+      "options": [
+        "À indiquer le nombre de pages jaunes.",
+        "À lister les pièces jointes (justificatifs, CV, relevés de notes) annexées au courrier.",
+        "À préciser la profession du père.",
+        "À remplacer la signature."
+      ],
+      "correctIndex": 1,
+      "explanation": "La mention PJ (Pièces jointes) signale précisément les documents accompagnant la lettre pour éviter toute perte dans le traitement du dossier."
+    },
+    {
+      "question": "Pourquoi faut-il éviter d'écrire « Je suis très motivé et dynamique » sans autre précision dans une lettre de motivation ?",
+      "options": [
+        "Parce que ces mots sont interdits par la loi.",
+        "Parce que ce sont des affirmations vagues non prouvées ; il faut les illustrer par des faits concrets (résultats, projets, engagements).",
+        "Parce qu’il ne faut jamais utiliser le pronom « je » dans une lettre de motivation.",
+        "Parce qu’un recruteur ne lit jamais le paragraphe « Moi »."
+      ],
+      "correctIndex": 1,
+      "explanation": "Des preuves concrètes (moyenne, projet réalisé, responsabilité associative) sont infiniment plus persuasives que des adjectifs généraux."
+    },
+    {
+      "question": "Quelle est la principale règle concernant l'adresse courriel inscrite sur un CV ou une lettre officielle ?",
+      "options": [
+        "Utiliser un surnom amusant pour se démarquer.",
+        "Utiliser une adresse sobre et professionnelle composée du prénom et du nom.",
+        "Ne jamais indiquer de courriel ni de téléphone.",
+        "Indiquer uniquement un compte sur un réseau social."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une adresse courriel sobre (prenom.nom@...) reflète immédiatement le sérieux professionnel du candidat."
     }
   ],
   "fiche_memo": [
-    "Respecter scrupuleusement la mise en page normée de la lettre administrative (timbre, lieu, date, objet).",
-    "Toujours passer par la voie hiérarchique dans la fonction publique.",
-    "Formuler l'objet de manière concise et nominale.",
-    "Adapter la formule de politesse au rang et à la fonction du destinataire.",
-    "Appliquer la méthode Vous - Moi - Nous pour la lettre de motivation.",
-    "Bannir tout lyrisme et familiarité dans le style administratif."
+    "Mise en page administrative : Expéditeur/Timbre en haut à gauche ; Lieu/Date et Destinataire en haut à droite ; Objet, Réf. et PJ à gauche sous l'en-tête.",
+    "Voie hiérarchique (« S/C de... ») obligatoire pour tout agent public s'adressant à une autorité supérieure.",
+    "Objet toujours nominal, bref et sans verbe conjugué (« Objet : Demande de... »).",
+    "Accord strict entre formule d'appel et formule de politesse : répéter exactement le titre du destinataire et bannir « Cher » dans l'administratif officiel.",
+    "Syntaxe de politesse : on « agrée l'expression » et on « croit à l'assurance » (jamais « croire en l'expression »).",
+    "Lettre de motivation (1 page max) : suivre la stratégie argumentative Vous (l'institution) -> Moi (compétences prouvées par des faits) -> Nous (projet commun) + demande d'entretien.",
+    "Curriculum Vitae (CV, 1 page max) : rubriques claires, ordre antéchronologique (du plus récent au plus ancien), courriel professionnel et honnêteté absolue.",
+    "Relire impérativement pour éliminer toute faute d'orthographe, critère éliminatoire dans les candidatures sélectives."
   ],
   "lexique": [
     {
-      "terme": "Voie hiérarchique",
-      "definition": "Obligation réglementaire de transmettre un document ou une demande en respectant l'ordre des échelons administratifs."
+      "terme": "Timbre",
+      "definition": "Mention officielle placée en haut à gauche d'un document administratif identifiant l'État, le ministère et le service émetteur."
     },
     {
-      "terme": "Timbre",
-      "definition": "Mention figurant en haut à gauche d'un document administratif indiquant l'administration ou le service émetteur."
+      "terme": "Suscription",
+      "definition": "Indication complète du destinataire (titre, fonction et adresse administrative) placée en haut à droite sous la date."
+    },
+    {
+      "terme": "Voie hiérarchique (S/C)",
+      "definition": "Obligation pour un agent public de transmettre sa correspondance par l'intermédiaire (« Sous couvert ») de ses supérieurs directs."
     },
     {
       "terme": "Objet",
-      "definition": "Résumé synthétique du motif de la correspondance administrative."
+      "definition": "Groupe nominal synthétique résumant en une ligne le motif exact d'une lettre administrative ou de candidature."
     },
     {
-      "terme": "Formule d'appel",
-      "definition": "Interpellation courtoise placée au début de la lettre (ex : Monsieur le Proviseur)."
+      "terme": "Référence (Réf.)",
+      "definition": "Mention rappelant le numéro et la date d'une lettre antérieure, d'une convocation ou d'un texte réglementaire lié au dossier."
+    },
+    {
+      "terme": "Formule d’appel",
+      "definition": "Civilité placée en ouverture de la lettre nommant la fonction exacte du destinataire (ex. : « Monsieur le Proviseur, »)."
     },
     {
       "terme": "Formule de politesse",
-      "definition": "Phrase de clôture codifiée exprimant le respect envers le destinataire."
+      "definition": "Phrase finale codifiée graduée selon le rang hiérarchique et reprenant impérativement le titre de la formule d'appel."
+    },
+    {
+      "terme": "Méthode Vous – Moi – Nous",
+      "definition": "Plan argumentatif de la lettre de motivation articulant la connaissance de l'organisme (Vous), les atouts prouvés du candidat (Moi) et le projet commun (Nous)."
+    },
+    {
+      "terme": "Ordre antéchronologique",
+      "definition": "Classement des formations et expériences dans un CV du plus récent (en haut) au plus ancien (en bas)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mise en page",
+      "front": "Où se placent le timbre, le lieu/la date et le destinataire dans une lettre administrative ?",
+      "back": "Timbre (ou expéditeur) en haut à gauche ; lieu et date en haut à droite ; destinataire (suscription) en haut à droite sous la date."
+    },
+    {
+      "tag": "Hiérarchie",
+      "front": "Que signifie « S/C » et quand cette mention est-elle obligatoire ?",
+      "back": "« Sous couvert de » : elle marque le respect de la voie hiérarchique dès qu'un agent public écrit à une autorité supérieure en passant par ses responsables directs."
+    },
+    {
+      "tag": "Politesse",
+      "front": "Quelle faute syntaxique fréquente faut-il éviter dans la formule de politesse ?",
+      "back": "Ne jamais écrire « croire en l'expression ». On écrit toujours « agréer l'expression de... » ou « croire à l'assurance de... », en répétant exactement le titre du destinataire."
+    },
+    {
+      "tag": "Motivation",
+      "front": "Que contient chacun des trois paragraphes « Vous – Moi – Nous » d’une lettre de motivation ?",
+      "back": "Vous = ce qui vous attire dans l'organisme ; Moi = vos compétences prouvées par des faits concrets ; Nous = ce que votre collaboration apportera."
+    },
+    {
+      "tag": "CV",
+      "front": "Dans quel ordre classe-t-on les diplômes dans un Curriculum Vitae ?",
+      "back": "Dans l'ordre antéchronologique : du diplôme ou de la classe la plus récente en haut (Terminale / Bac) au plus ancien en bas (BFEM)."
+    },
+    {
+      "tag": "Objet",
+      "front": "Comment rédiger un objet conforme aux normes administratives ?",
+      "back": "Par un groupe nominal bref, précis et sans verbe conjugué (ex. : « Objet : Demande de rectification de note au Baccalauréat »)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la correspondance administrative et de la lettre de motivation, incluant les règles normées de rédaction, le respect de la voie hiérarchique et la méthode Vous-Moi-Nous."
+  }
 }

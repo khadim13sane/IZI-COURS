@@ -6,93 +6,140 @@
   "numero_chapitre": 13,
   "titre_chapitre": "La synthèse de documents",
   "duree_heures": 4,
+  "partie": "Partie IV — Écrits professionnels et fonctionnels",
+  "resume_court": "Maîtrise complète de la synthèse de documents en classe de Terminale et pour les concours post-Bac : exigences d'objectivité absolue et d'effacement du rédacteur, lecture analytique d'un corpus hétérogène (articles, essais, graphiques, images), élaboration du tableau de confrontation (convergences et divergences), construction d'un plan thématique croisé sans juxtaposition, et rédaction rigoureuse.",
   "objectifs_pedagogiques": [
-    "Confronter un corpus de trois ou quatre documents autour d'une problematique commune.",
-    "Organiser un plan thematique croisant les documents et rejetant l'analyse juxtaposee.",
-    "Restituer les informations avec objectivite en eliminant tout jugement de valeur.",
-    "Rediger un texte synthetique respectant les proportions et les normes de l'epreuve du baccalaureat."
+    "Comprendre les règles impératives de la synthèse de documents : objectivité absolue, concision, fidélité au corpus et refus de tout apport personnel.",
+    "Construire un tableau de confrontation méthodique permettant de croiser des documents de natures variées (textes, statistiques, dessins de presse).",
+    "Élaborer un plan thématique qui confronte les documents dans chaque partie en proscrivant la juxtaposition linéaire.",
+    "Rédiger une synthèse fluide, reformulée avec rigueur, comportant une introduction normée, des transitions logiques et une conclusion strictement objective.",
+    "Vérifier l’exploitation équilibrée de l’ensemble du corpus et corriger toute trace de subjectivité lors de la relecture."
   ],
   "prerequis": [
-    "Capacite a lire et a analyser des textes argumentatifs ou informatifs.",
-    "Maîtrise de la technique du resume de texte.",
-    "Connaissance des connecteurs logiques et des outils de la cohesion textuelle."
+    "Maîtrise de la contraction et du résumé de texte (reformulation fidèle sans copier le texte source).",
+    "Capacité à dégager la thèse, les arguments et la tonalité d’un texte informatif ou argumentatif.",
+    "Connaissance des connecteurs logiques permettant d’exprimer l’accord, la nuance, l’opposition et la conséquence."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans une synthèse de documents, le rédacteur a-t-il le droit d'ajouter un exemple tiré de sa culture personnelle pour enrichir le dossier ?",
+      "options": [
+        "Oui, c’est vivement encouragé pour montrer sa culture générale.",
+        "Non, c’est strictement interdit : toutes les idées doivent provenir exclusivement du corpus fourni.",
+        "Oui, uniquement dans la conclusion.",
+        "Oui, à condition de citer un auteur sénégalais."
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement à la dissertation, la synthèse interdit tout apport extérieur au dossier. Le rédacteur rend compte uniquement des documents fournis."
+    },
+    {
+      "question": "Quelle erreur grave appelle-t-on « la juxtaposition » en synthèse de documents ?",
+      "options": [
+        "Comparer deux auteurs qui ont la même opinion.",
+        "Résumer successivement le Document 1, puis le Document 2, puis le Document 3 sans les croiser.",
+        "Utiliser un tableau au brouillon.",
+        "Citer le nom des auteurs dans le développement."
+      ],
+      "correctIndex": 1,
+      "explanation": "La juxtaposition (ou plan « tiroir » document par document) détruit le principe même de la synthèse, qui exige une confrontation thématique croisée."
+    },
+    {
+      "question": "Quel type de conclusion est exigé à la fin d'une synthèse de documents ?",
+      "options": [
+        "Une prise de position personnelle tranchée.",
+        "Un bilan objectif et synthétique des points clés du dossier, sans avis personnel ni ouverture speculative.",
+        "Une nouvelle question philosophique sans lien avec le corpus.",
+        "Une critique sévère du document le moins convaincant."
+      ],
+      "correctIndex": 1,
+      "explanation": "La conclusion de la synthèse reste rigoureusement neutre : elle dresse le bilan des convergences et tensions du dossier sans jamais exprimer l'opinion du candidat."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Nature et exigences de l'exercice de synthese",
+      "titre": "1. Nature, finalité et lois d'or de la synthèse de documents",
       "explication_complete": [
-        "La synthese de documents est une epreuve exigeante qui evalue l'aptitude du candidat a traiter un dossier compose de plusieurs textes et eventuellement de documents iconographiques ou statistiques. Contrairement a la dissertation, elle n'autorise aucune expression d'un avis personnel, d'une critique ou d'un apport exterieur au corpus. Le candidat se trouve dans la position d'un redacteur qui doit rendre compte objectivement des idees directrices emises par differents auteurs.",
-        "L'exercice repose sur l'etude d'une problematique centrale qui traverse l'ensemble des documents proposes. Cette problematique n'est pas toujours explicite dans les consignes, mais elle se revele par la confrontation des points de convergence et des divergences. Chaque document apporte un eclairage particulier, nuance ou contradictoire, qu'il convient d'integrer dans une reflexion d'ensemble.",
-        "Le respect de la neutralite est la regle d'or de la synthese. Le redacteur doit s'effacer completement derriere les auteurs etudiés. L'usage de la premiere personne du singulier est rigoureusement banni. Les reformulations doivent etre fideles aux pensees d'origine, sans trahir la nuance des propos mais en eliminant les redondances et les exemples superflus."
+        "La synthèse de documents est un écrit fonctionnel et universitaire majeur, indispensable aussi bien dans les formations supérieures (UCAD, UGB, écoles de commerce, instituts de journalisme et d'administration) que dans la vie professionnelle. Elle consiste à rendre compte, dans un texte unique, organisé et concis, d'un dossier composé de trois à cinq documents de natures diverses — articles de presse, extraits d'essais, textes littéraires, tableaux statistiques, graphiques ou dessins de presse — réunis autour d'une même problématique.",
+        "Trois lois d'or régissent absolument cet exercice : l'objectivité, la fidélité et la concision. L'objectivité impose l'effacement total du rédacteur : les pronoms « je », « moi », « à mon avis », ainsi que tout adverbe ou adjectif axiologique (« heureusement », « malheureusement », « à tort », « brillamment ») sont rigoureusement bannis. Le candidat ne juge jamais les auteurs du dossier ; il met en scène leur dialogue intellectuel avec une neutralité de journaliste ou d'analyste institutionnel.",
+        "La fidélité interdit aussi bien la déformation des thèses que l'ajout d'informations extérieures. Même si le candidat possède de solides connaissances sur le sujet du dossier (par exemple l'urbanisation à Dakar, l'énergie solaire au Sénégal ou l'éducation numérique en Afrique de l'Ouest), il doit se limiter strictement aux données présentes dans les documents. En parallèle, la concision exige de reformuler les idées essentielles avec ses propres mots, en éliminant les anecdotes secondaires, les redondances et les citations longues.",
+        "Enfin, la synthèse exige une véritable confrontation : il ne s'agit pas de coller bout à bout plusieurs résumés séparés (ce qui constitue l'erreur rédhibitoire de la juxtaposition), mais de tisser ensemble les apports de chaque document au sein d'une réflexion unifiée qui répond à la problématique commune du dossier."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les interdits majeurs de la synthese",
-          "contenu": "Il est strictement interdit d'ajouter des connaissances personnelles, de citer directement les textes du corpus entre guillemets de maniere abondante, d'emettre un jugement critique sur les auteurs et de proceder a une etude lineaire ou document par document."
+          "titre": "Les quatre interdits absolus de la synthèse",
+          "contenu": "1. Interdiction de donner son avis personnel ou d'utiliser la première personne (« je », « nous »).\n2. Interdiction d'introduire des connaissances ou exemples absents du dossier.\n3. Interdiction de traiter les documents un par un (juxtaposition).\n4. Interdiction de recopier des phrases entières du corpus (plagiat) ou de multiplier les citations entre guillemets."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le piege de la juxtaposition",
-          "contenu": "Presenter les documents les uns apres les autres en disant d'abord ce que dit le document A, puis le document B, constitue une faute eliminatoire. La synthese exige un plan thematique ou chaque partie confronte les auteurs sur un aspect precis du sujet."
+          "titre": "Ne pas confondre synthèse de documents et écriture personnelle",
+          "contenu": "Dans certains concours ou examens, une question d'écriture personnelle (proche de la discussion) peut suivre la synthèse. Les deux exercices restent strictement séparés : dans la synthèse, neutralité absolue ; dans la discussion séparée seulement, l'opinion personnelle est autorisée."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Methodologie de confrontation et elaboration du tableau",
+      "titre": "2. Lire le corpus et construire le tableau de confrontation",
       "explication_complete": [
-        "La phase preparatoire est determinante pour la reussite de la synthese. Elle debute par une lecture attentive et comparative de l'ensemble du corpus. Le candidat doit repérer pour chaque texte la these defendue, les arguments principaux et la tonalite generale. Il s'agit de comprendre comment les documents dialoguent entre eux.",
-        "Pour structurer cette masse d'informations, l'elaboration d'un tableau de confrontation est une etape methodologique incontournable. Ce tableau met en colonnes les differents documents du corpus et en lignes les grandes axes thematiques ou problematiques identifies lors de la lecture. A l'intersection, le candidat resume succinctement la position de chaque auteur sur le theme concerne.",
-        "Ce travail de mise en relation permet de faire surgir les convergences, c'est-a-dire les points sur lesquels les auteurs s'accordent, et les divergences, qui marquent les oppositions ou les nuances notables. C'est a partir de la structure de ce tableau que le plan de la synthese se dessine naturellement."
+        "La qualité d'une synthèse dépend à 70 % du travail préparatoire au brouillon. On commence par une lecture de survol du dossier : identifier le paratexte de chaque pièce (nom de l'auteur, titre, source, date, nature du document) afin de repérer immédiatement le thème général et le point de vue disciplinaire de chaque intervenant (un économiste, un sociologue, un écrivain et un statisticien n'éclairent pas un phénomène sous le même angle).",
+        "On procède ensuite à une lecture analytique approfondie en commençant par le document le plus long ou le plus structuré (souvent le texte pivot du dossier). Pour chaque document, on note au brouillon la thèse centrale, les idées directrices et les chiffres ou constats majeurs. Lorsqu'un document est non textuel (un tableau de l'ANSD sur la démographie, un graphique sur l'accès à Internet, une caricature de presse), il doit être lu avec autant de sérieux que les textes : on dégage la tendance globale, l'écart significatif ou le message satirique qu'il illustre.",
+        "L'outil indispensable de cette étape est le tableau de confrontation à double entrée. On trace autant de colonnes que de documents (Doc. 1, Doc. 2, Doc. 3, Doc. 4) et une colonne de synthèse thématique à gauche. Au fil de la lecture, on place sur une même ligne horizontale toutes les idées des différents documents qui abordent le même aspect du problème (par exemple : causes économiques, conséquences sociales, solutions institutionnelles). Les cases vides signalent qu'un document n'aborde pas ce point précis.",
+        "Une fois le tableau rempli, il suffit de le lire horizontalement pour voir apparaître avec clarté les convergences (les points d'accord entre auteurs), les complémentarités (ce qu'un document ajoute à un autre) et les divergences (les oppositions franches ou les nuances). En regroupant ces lignes horizontales en deux ou trois grandes familles cohérentes, on obtient directement la problématique et le plan thématique de la synthèse."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Etapes de construction du tableau de confrontation",
-          "contenu": "1. Numeroter et identifier chaque document (auteur, titre, source, date).\n2. Isoler la these de chaque document.\n3. Degager les grands axes communs (generalement 2 ou 3).\n4. Croiser les documents dans un tableau a double entree pour reperer les accords et les desaccords sur chaque axe."
+          "titre": "Construire un tableau de confrontation efficace (45 minutes)",
+          "contenu": "1. Préparer une feuille de brouillon au format paysage avec 1 colonne par document.\n2. Noter en tête de chaque colonne : auteur, source, date, nature et thèse globale.\n3. Remplir la colonne du document pivot par idées-clés numérotées.\n4. Lire les autres documents et aligner leurs idées face aux lignes correspondantes (avec des symboles : = accord, ≠ opposition, + complément), ou créer une nouvelle ligne si une idée neuve apparaît.\n5. Regrouper les lignes par couleurs pour former les 2 ou 3 grandes parties du plan."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Extrait type de tableau de confrontation",
-          "contenu": "Thematique : L'impact du numerique sur la jeunesse.\n- Document 1 (Sociologue) : Perte du lien social direct, developpement de l'isolement.\n- Document 2 (Informaticien) : Democratisation du savoir, creation de communautes globales.\n- Document 3 (Educateur) : Necessite d'un encadrement parental pour eviter l'addiction."
+          "titre": "Extrait de tableau de confrontation (corpus sur le secteur informel à Dakar)",
+          "contenu": "Ligne 1 — Rôle économique : Doc. 1 (Économiste) = amortisseur social créant des emplois pour les jeunes ; Doc. 2 (Tableau statistique) = représente plus de 80 % des emplois urbains non agricoles ; Doc. 3 (Reportage) = dynamisme des marchands de Sandaga.\nLigne 2 — Limites et fragilités : Doc. 1 ≠ faible couverture sociale et manque à gagner fiscal ; Doc. 3 = précarité quotidienne et insécurité ; Doc. 4 (Juriste) + nécessité d'une formalisation progressive adaptée."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Construction du plan thematique et redaction",
+      "titre": "3. Organiser le plan thématique croisé et rédiger avec fluidité",
       "explication_complete": [
-        "Le plan de la synthese doit comporter deux ou trois parties equilibrees, subdivisees en sous-parties. Chaque partie correspond a un aspect de la problematique globale et integre simultaneament les references aux differents documents du corpus. La transition entre les parties assure la fluidite du raisonnement.",
-        "L'introduction se compose de trois elements essentiels : l'amorce qui situe le sujet dans son contexte general, la presentation rapide et conjointe des documents du corpus, et l'annonce du plan de la synthese. Aucune prise de position ne doit y figurer.",
-        "Le developpement se redacte d'une seule traitee, sans sauts de ligne excessifs entre les paragraphes consacres aux differentes sources. Les citations textuelles doivent etre extremement rares, courtes et integrees grammaticalement dans la phrase. La conclusion, quant a elle, dresse un bilan synthetique des developpements precedents et s'acheve sans ouverture speculative ou personnelle."
+        "À partir du tableau de confrontation, le rédacteur construit un plan thématique rigoureux en deux ou trois parties équilibrées (souvent deux parties en trois sous-parties ou trois parties en deux sous-parties). Chaque partie correspond à un axe de la problématique (par exemple : I. Un diagnostic partagé sur l'ampleur du phénomène ; II. Des interprétations divergentes sur ses effets ; III. Les voies d'action envisagées). La règle absolue est que chaque grande partie — et idéalement chaque sous-partie — croise au moins deux documents du corpus.",
+        "L'introduction de la synthèse est brève, précise et structurée en quatre temps : 1) une phrase d'amorce neutre qui situe le sujet dans son actualité ; 2) la problématique commune dégagée du dossier ; 3) la présentation conjointe et synthétique des documents (auteur, nature, date ou titre) sans en faire une liste mécanique ; 4) l'annonce claire du plan suivi. Contrairement à la dissertation, on ne cherche pas l'effet littéraire ou lyrique : on vise la sobriété et la précision informative.",
+        "Dans le développement, la rédaction doit être fluide et continue. Pour attribuer chaque idée à sa source sans lourdeur, on varie les procédés de référence : nom de l'auteur (« Selon Aminata Diallo... », « Pour l'économiste... »), nature du document (« L'article du Soleil souligne que... », « Le graphique statistique confirme... »), et verbes introducteurs neutres et précis (constate, souligne, nuance, objecte, corrobore, réfute, illustre). Les connecteurs de confrontation (de même, parallèlement, à l'inverse, cependant, tandis que, en revanche) mettent en relief le dialogue entre les sources.",
+        "La reformulation doit être constante : on traduit la pensée des auteurs avec son propre vocabulaire précis, en ne conservant entre guillemets que de rarissimes expressions irremplaçables ou des concepts clés (deux à quatre mots maximum). Enfin, la conclusion dresse en cinq à huit lignes un bilan net et impartial de la confrontation : elle rappelle les principaux points d'accord et les tensions persistantes du dossier, sans jamais trancher personnellement ni ouvrir sur une réflexion extérieure."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Normes de citation et references",
-          "contenu": "Lorsque l'on fait reference a un document, on utilise des formulas neutres telles que 'selon le document 1', 'l'auteur du second texte souligne que', ou 'le tableau statistique montre'. Les citations directes ne doivent pas depasser quelques mots et necessitent des guillemets."
+          "type": "METHODE",
+          "titre": "Boîte à outils linguistique pour croiser les documents",
+          "contenu": "- Marquer la convergence : À l'instar de [Auteur 1], [Auteur 2] souligne que... ; Ce constat est corroboré par les données du document 3 ; Les deux observateurs s'accordent sur...\n- Marquer la nuance ou le complément : Toutefois, [Auteur 2] précise que... ; Si le document 1 insiste sur..., le document 3 élargit l'analyse en montrant...\n- Marquer la divergence : À l'opposé de cette analyse, [Auteur 3] estime que... ; Contrairement à..., le sociologue conteste..."
         },
         {
-          "type": "METHODE",
-          "titre": "Redaction des transitions",
-          "contenu": "Les transitions permettent de lier les parties du plan. Par exemple, apres avoir montre les bienfaits techniques evoques par les documents, la transition doit annoncer l'examen inevitable des risques sociaux souleves par les memes auteurs."
+          "type": "REGLE",
+          "titre": "Présentation matérielle de la synthèse",
+          "contenu": "Comme en dissertation, la synthèse ne comporte pas de titres apparents ni de tirets. La structure apparaît grâce aux sauts de lignes (deux lignes entre introduction, grandes parties et conclusion ; un alinéa entre les sous-parties) et aux transitions rédigées."
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. Verification et relecture critique",
+      "titre": "4. Calibrer la longueur, vérifier l’équilibre et relire efficacement",
       "explication_complete": [
-        "La derniere etape de l'epreuve consiste en une relecture attentive du texte redige. Cette verification doit porter sur plusieurs criteres fondamentaux : le respect de la neutralite, l'equilibre des parties, l'exactitude des references aux documents et la correction de la langue.",
-        "Le candidat doit verifier qu'aucune opinion personnelle ne s'est glissee dans la redaction. De meme, il importe de s'assurer que tous les documents du corpus ont ete exploites de maniere equitable, sans qu'un texte ne soit monopolise au detriment des autres.",
-        "Enfin, la correction orthographique, grammaticale et syntaxique est sanctionnee severement. Les tournures lourdes, les repetitions de vocabulaire et les approximations de sens doivent etre corrigees avant la remise de la copie."
+        "Une synthèse de documents réussie se reconnaît aussi à sa maîtrise du volume et de l'équilibre. Sauf indication chiffrée spécifique de l'énoncé (par exemple « en 350 mots ± 10 % »), une synthèse complète tient généralement en trois à quatre pages manuscrites (environ 600 à 900 mots), soit environ le quart ou le cinquième du volume cumulé du corpus. Un texte trop long bascule vers la paraphrase détaillée ; un texte trop court sacrifie des nuances indispensables.",
+        "L'un des critères majeurs des grilles de correction est l'exploitation intégrale et équilibrée du dossier. Oublier totalement un document (souvent un graphique ou un dessin de presse que l'on croit accessoire) entraîne une lourde pénalité. De même, consacrer 80 % de sa copie au Document 1 en mentionnant à peine les autres déséquilibre gravement la synthèse. Avant de recopier au propre, le candidat doit vérifier sur son plan détaillé que chaque document apparaît à plusieurs reprises ou au moins dans les axes où il est pertinent.",
+        "La relecture finale (15 à 20 minutes) s'effectue selon une liste de contrôle précise : traquer et supprimer toute marque résiduelle de subjectivité (« il est évident que », « malheureusement », « on doit ») ; vérifier l'orthographe exacte des noms propres d'auteurs et des titres de journaux ou d'ouvrages cités ; contrôler la concordance des temps (le présent de vérité générale est le temps privilégié de la synthèse) et la ponctuation.",
+        "Enfin, une attention particulière est portée à la qualité de l'expression française : phrases claires, syntaxe rigoureuse, absence de répétitions lourdes (« le document 1 dit que... puis le document 2 dit que... »). Une synthèse précise, dense et parfaitement neutre témoigne d'une maturité intellectuelle très appréciée dans l'enseignement supérieur."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "L'oubli d'un document",
-          "contenu": "Ne pas exploiter l'integralite des documents constituant le corpus est une faute grave qui entraine une penalite majeure sur la note globale de l'epreuve de synthese."
+          "titre": "Le piège du document iconographique ou statistique négligé",
+          "contenu": "Lorsqu'un corpus comporte un tableau chiffré, un graphique ou un dessin de presse, ne le reléguez jamais à une simple parenthèse en fin de devoir. Intégrez-le activement dans votre confrontation : un chiffre confirme une thèse, une caricature accentue une critique déjà présente dans un article."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Grille de relecture express en 5 points avant de rendre sa copie",
+          "contenu": "1. Tous les documents du corpus sont-ils nommés en introduction et exploités dans le développement ?\n2. Chaque grande partie croise-t-elle au moins deux documents ?\n3. Ai-je éliminé tout « je », tout jugement de valeur et tout exemple extérieur au dossier ?\n4. Les noms d'auteurs et les chiffres sont-ils rigoureusement exacts ?\n5. L'orthographe, les accords et la ponctuation sont-ils irréprochables ?"
         }
       ],
       "formules": []
@@ -102,160 +149,291 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des positions d'un corpus",
-      "enonce": "Dans le cadre d'une etude sur l'urbanisation a Dakar, vous disposez de trois courts extraits. Le texte A insiste sur l'exode rural massif et la saturation des infrastructures. Le texte B valorise le dynamisme economique des marchands ambulants dans les rues dakaroises. Le texte C presente l'urbanisation spontanee comme une forme d'autogestion populaire. Dégagez les convergences et les divergences sous forme de tableau.",
+      "titre": "Supprimer la subjectivité et les ajouts personnels",
+      "enonce": "Voici quatre phrases extraites de brouillons de synthèse sur le thème « Jeunesse et réseaux sociaux au Sénégal ». Pour chacune, identifiez la faute méthodologique (jugement de valeur, première personne, ajout personnel ou conformité) et proposez une reformulation strictement objective :\n1. « Malheureusement, les jeunes Dakarois passent beaucoup trop de temps sur TikTok au lieu de réviser leurs leçons. »\n2. « Selon le sociologue du document 2, les réseaux sociaux constituent un nouvel espace de sociabilité et d'expression citoyenne. »\n3. « Comme on l'a vu dans mon lycée à Kaolack, le téléphone portable distrait énormément les élèves en classe. »\n4. « Je trouve que l'auteur du document 1 exagère lorsqu'il accuse Internet de détruire les liens familiaux. »",
       "corrige_etapes": [
-        "Etape 1 : Identifier le theme central qui est l'urbanisation rapide de la ville de Dakar et ses consequences.",
-        "Etape 2 : Analyser le Texte A pour isoler l'idee directrice : la saturation et la crise des infrastructures urbaines face a l'exode rural.",
-        "Etape 3 : Analyser le Texte B et le Texte C pour reperer la nuance : ils ne nient pas les difficultes mais mettent en avant la capacite d'adaptation et le dynamisme economique des populations.",
-        "Etape 4 : Conclure sur la convergence (la realite de l'expansion demographique) et la divergence (la vision negative de la crise versus la vision positive de la resilence economique)."
+        "1. Faute : jugement de valeur (« Malheureusement », « beaucoup trop »). Reformulation : « Le document 1 souligne que le temps consacré par les jeunes aux plateformes vidéo empiète sur le temps dédié au travail scolaire. »",
+        "2. Conforme : phrase neutre, précise, qui attribue correctement l'idée à sa source sans aucun jugement personnel. Aucune correction nécessaire.",
+        "3. Faute : ajout d'un exemple personnel extérieur au corpus (« dans mon lycée à Kaolack ») et usage de la première personne (« mon »). Reformulation : « L'article du document 3 relève que l'usage non encadré du téléphone portable en milieu scolaire nuit à la concentration des élèves. »",
+        "4. Faute : première personne (« Je trouve ») et critique personnelle de l'auteur (« exagère »). Reformulation : « Si l'auteur du document 1 estime qu'Internet affaiblit les liens familiaux, le document 2 nuance cette approche en montrant que la messagerie rapproche les familles éloignées. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Elimination des jugements de valeur",
-      "enonce": "Parmi les phrases suivantes redigees par des eleves pour une synthese sur l'exode rural, identifiez celles qui violent la regle de neutralite et proposez une reformulation objective.\n1. 'Heureusement que les jeunes villageois fuient la misere pour trouver du travail a Thies.'\n2. 'Le texte 1 montre que l'exode rural entraine une desertification des campagnes.'\n3. 'A mon avis, les autorites ont completement echoue dans la gestion des villes.'",
+      "titre": "Transformer une juxtaposition en paragraphe confronté",
+      "enonce": "Un élève a rédigé le paragraphe suivant (juxtaposition) : « Le document 1 dit que le transport urbain à Dakar est saturé à cause du nombre élevé de voitures particulières. Le document 2 montre que le TER et le BRT permettent de réduire le temps de trajet entre la banlieue et le Plateau. Le document 3 explique que le prix des tickets reste parfois élevé pour les ménages modestes. »\nRéécrivez ce passage en un paragraphe synthétique fluide qui confronte réellement les trois documents à l'aide de connecteurs logiques et de verbes variés.",
       "corrige_etapes": [
-        "Etape 1 : Examiner la phrase 1. Elle contient l'adverbe 'Heureusement', ce qui constitue un jugement de valeur personnel. Reformulation objective : 'Le document met en evidence le mouvement migratoire des jeunes vers la ville de Thies a la recherche d'opportunites economiques.'",
-        "Etape 2 : Examiner la phrase 2. Elle est neutre, respecte les exigences de l'epreuve et attribue correctement l'idee au document 1. Aucune modification n'est necessaire.",
-        "Etape 3 : Examiner la phrase 3. Elle emploie l'expression 'A mon avis' et un jugement pejoratif ('ont completement echoue'). Reformulation objective : 'Les documents soulignent les difficultes rencontrees par les institutions dans la gestion de l'expansion urbaine.'"
+        "Étape 1 : Repérer la logique qui relie les trois documents : constat de saturation (Doc. 1) -> réponse par les transports collectifs modernes (Doc. 2) -> limite socio-économique (Doc. 3).",
+        "Étape 2 : Rédiger le paragraphe confronté : « Face à la congestion chronique de la circulation dakaroise, attribuée par le premier document à la multiplication des véhicules individuels, les nouvelles infrastructures de transport de masse — telles que le TER et le BRT — apparaissent, selon le second texte, comme une réponse efficace pour raccourcir les trajets entre la banlieue et le centre-ville. Toutefois, le troisième document vient nuancer cet enthousiasme en soulignant que le coût de ces déplacements demeure un frein d'accessibilité pour une partie des ménages aux revenus modestes. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Elaboration d'un plan thematique croise",
-      "enonce": "A partir de quatre documents fictifs abordant le theme de la preservation des traditions face a la mondialisation au Senegal (Doc 1 : perte des valeurs ancestrales ; Doc 2 : hybridite culturelle et modernite ; Doc 3 : repli identitaire et resistance ; Doc 4 : commercialisation du patrimoine), elaborez un plan en deux parties equilibrees avec sous-parties.",
+      "titre": "Construire un tableau de confrontation sur la préservation du patrimoine",
+      "enonce": "Soit un corpus de quatre documents portant sur « Le patrimoine culturel africain face à la mondialisation » :\n- Doc. 1 (Historien) : dénonce la disparition des savoirs oraux et le pillage ancien des œuvres d'art.\n- Doc. 2 (Muséologue, Dakar) : met en valeur le rôle du Musée des Civilisations noires et la restitution des œuvres comme moteurs de fierté et de transmission.\n- Doc. 3 (Économiste du tourisme) : souligne les retombées financières du patrimoine (Saint-Louis, Gorée) mais alerte sur le risque de folklorisation commerciale.\n- Doc. 4 (Jeune créateur numérique) : explique comment les podcasts, les jeux vidéo et les archives numériques renouvellent l'intérêt de la jeunesse pour l'histoire africaine.\n1. Dressez le tableau de confrontation en dégageant trois axes thématiques.\n2. Formulez la problématique commune du dossier.",
       "corrige_etapes": [
-        "Etape 1 : Analyser les apports des quatre documents pour reperer les axes de convergence. D'un cote, les risques de denaturation et de disparition des reperes traditionnels (Doc 1 et Doc 4). De l'autre, les reactions d'adaptation, de metissage ou de resistance active (Doc 2 et Doc 3).",
-        "Etape 2 : Batir la premiere partie sur la menace de dissolution des traditions. Sous-partie A : La marchandisation de la culture (Doc 4). Sous-partie B : L'effritement des valeurs anciennes face a la standardisation globale (Doc 1).",
-        "Etape 3 : Batir la seconde partie sur les strategies de reponse et de mutation. Sous-partie A : L'emergence d'une identite hybride et dynamique (Doc 2). Sous-partie B : Le repli identitaire comme forme de protection (Doc 3).",
-        "Etape 4 : Verifier que chaque sous-partie croise effectivement plusieurs documents sans proceder par une presentation lineaire."
+        "1. Tableau de confrontation (lecture horizontale) : Axe A (Menaces sur le patrimoine) = Doc. 1 (perte de l'oralité, spoliation historique) + Doc. 3 (dérive marchande et folklorisation touristique). Axe B (Enjeux identitaires et économiques) = Doc. 2 (mémoire, dignité, restitution) + Doc. 3 (levier de développement économique local). Axe C (Stratégies contemporaines de sauvegarde et transmission) = Doc. 2 (institutions muséales comme le MCN) + Doc. 4 (outils numériques et création culturelle pour la jeunesse).",
+        "2. Problématique commune : « Comment préserver et transmettre la richesse du patrimoine culturel africain face aux menaces de l'oubli et de la marchandisation dans un monde globalisé ? »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Redaction d'une introduction de synthese",
-      "enonce": "Redigez l'introduction complete d'une synthese portant sur le role des nouvelles technologies dans l'education en Afrique de l'Ouest, en vous basant sur un corpus de trois documents (un article de presse sur l'e-learning, un rapport officiel sur la fracture numerique et un texte philosophique sur la transmission du savoir).",
+      "type": "Approfondissement",
+      "titre": "Rédiger une introduction et une conclusion de synthèse normées",
+      "enonce": "En reprenant le corpus de l'exercice 3 (les 4 documents sur « Le patrimoine culturel africain face à la mondialisation »), rédigez intégralement :\n1. L'introduction complète de la synthèse (amorce, problématique, présentation conjointe des 4 documents, annonce du plan).\n2. La conclusion complète (bilan strictement neutre sans avis personnel).",
       "corrige_etapes": [
-        "Etape 1 : Rediger l'amorce en situant le developpement des technologies numeriques et son integration progressive dans le systeme educatif ouest-africain.",
-        "Etape 2 : Introduire le corpus en nommant la nature des trois documents (l'article de presse, le rapport officiel et l'essai philosophique) sans les juxtaposer lourdement.",
-        "Etape 3 : Formuler la problematique centrale : dans quelle mesure le numerique transforme-t-il la pedagogie tout en revelant des inegalites structurelles d'acces au savoir ?",
-        "Etape 4 : Annoncer le plan de maniere fluide (dans un premier temps, l'examen des potentialites educatives ; dans un second temps, les limites et les defis de la fracture numerique)."
+        "1. Introduction rédigée : « À l'heure de la mondialisation culturelle et des débats internationaux sur la restitution des biens culturels, la sauvegarde de l'héritage matériel et immatériel de l'Afrique occupe une place centrale. Comment préserver et transmettre la richesse du patrimoine africain sans qu'elle ne se dissolve dans l'oubli ou la marchandisation ? C'est à cette interrogation que répondent, sous des angles complémentaires, quatre documents : l'analyse d'un historien alertant sur l'érosion de la mémoire, le témoignage d'un muséologue dakarois consacré aux institutions patrimoniales, l'étude d'un économiste sur les effets ambivalents du tourisme culturel, et la tribune d'un créateur numérique dédiée aux nouveaux supports de transmission. Après avoir dressé l'état des menaces qui pèsent sur ce patrimoine, nous examinerons les enjeux identitaires et économiques de sa valorisation, avant de présenter les leviers institutionnels et numériques envisagés pour assurer sa pérennité. »",
+        "2. Conclusion rédigée : « En définitive, l'ensemble du dossier s'accorde à reconnaître que le patrimoine culturel africain traverse une période charnière, fragilisé à la fois par l'affaiblissement de la transmission orale et par les excès d'une exploitation purement commerciale. Néanmoins, loin de céder au fatalisme, les différents intervenants mettent en lumière la complémentarité des réponses actuelles : la consolidation des musées, la restitution des œuvres historiques et l'appropriation des médias numériques dessinent autant de voies convergentes pour faire du patrimoine une ressource vivante, porteuse de mémoire et de développement. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Synthèse complète sur le numérique dans l’éducation en Afrique de l’Ouest",
+      "enonce": "Corpus :\n- Doc. 1 : Article de presse (2024) présentant l'essor des plateformes de révision mobile et hors ligne au Sénégal, qui démocratisent l'accès aux cours de qualité dans les zones éloignées.\n- Doc. 2 : Extrait d'un rapport institutionnel (2023) chiffrant la fracture numérique (accès inégal à l'électricité, coût des données mobiles, manque d'équipements dans les lycées ruraux).\n- Doc. 3 : Essai d'un pédagogue (2024) rappelant que l'outil numérique ne peut jamais remplacer la relation humaine entre l'enseignant et l'élève, mais qu'il libère du temps pour l'accompagnement individualisé.\nTravail demandé : Élaborez le plan détaillé croisé en deux parties, puis rédigez intégralement l'introduction, la première grande partie développée, la transition et la conclusion.",
+      "corrige_etapes": [
+        "1. Plan détaillé croisé : I. Les promesses pédagogiques du numérique éducatif (A. Élargir l'accès aux ressources de qualité : Doc. 1 + Doc. 3 ; B. Renouveler la posture de l'enseignant vers l'accompagnement : Doc. 3 + Doc. 1). II. Les obstacles structurels et humains à surmonter (A. La persistance d'une fracture matérielle et territoriale : Doc. 2 + nuance du Doc. 1 sur le hors-ligne ; B. Le refus de substituer la machine à la médiation humaine : Doc. 3 + Doc. 2).",
+        "2. Introduction rédigée : « L'intégration rapide des technologies numériques dans les systèmes scolaires ouest-africains suscite à la fois de vifs espoirs et de sérieuses interrogations. Dans quelle mesure le numérique transforme-t-il l'accès au savoir et la pédagogie, tout en se heurtant à des limites matérielles et humaines ? Trois documents récents éclairent ce débat : un article de presse de 2024 consacré aux plateformes mobiles de révision au Sénégal, un rapport institutionnel de 2023 évaluant la fracture numérique dans les établissements, et un essai pédagogique de 2024 portant sur la place de l'enseignant. Nous analyserons d'abord les atouts du numérique en faveur de la démocratisation et de l'accompagnement scolaire, avant d'examiner les obstacles structurels et pédagogiques qui conditionnent sa réussite. »",
+        "3. Partie I intégralement rédigée : « Les documents du dossier soulignent d'abord le potentiel du numérique pour élargir l'accès au savoir. Ainsi, l'article de presse de 2024 met en évidence le rôle décisif des applications mobiles conçues pour fonctionner hors ligne, qui permettent aux élèves des régions éloignées de disposer des mêmes supports structurés que ceux des grands centres urbains. Cette démocratisation technique s'accompagne, selon le pédagogue du troisième document, d'une évolution féconde des pratiques de classe : en facilitant la consultation autonome des cours et des exercices de base, les outils numériques dégagent un temps précieux que le professeur peut consacrer à la remédiation et au dialogue avec les élèves en difficulté. Loin de se limiter à un simple support de diffusion, la technologie apparaît donc dans ces deux sources comme un levier de personnalisation des apprentissages. »",
+        "4. Transition et Conclusion rédigées : Transition : « Toutefois, si ces avancées ouvrent des perspectives prometteuses pour l'école ouest-africaine, les auteurs du dossier rappellent avec insistance que le déploiement du numérique se heurte encore à de profondes inégalités matérielles et à des limites pédagogiques incontournables. »\nConclusion : « Au terme de cette confrontation, il ressort que le numérique éducatif en Afrique de l'Ouest offre un levier réel de démocratisation du savoir et de soutien à l'enseignement, notamment grâce aux solutions mobiles adaptées. Cependant, le rapport institutionnel et l'essai pédagogique convergent pour montrer que ces bénéfices demeurent tributaires de la résorption de la fracture énergétique et matérielle, ainsi que du maintien de la relation humaine au cœur de l'acte d'enseigner. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Synthèse complète sur les langues nationales et le français à l’école",
+      "enonce": "Corpus :\n- Doc. 1 : Linguiste sénégalais (2023) démontrant par des enquêtes de terrain que l'apprentissage initial de la lecture dans la langue maternelle (wolof, pulaar, sérère, diola...) accélère la compréhension et réduit l'échec scolaire.\n- Doc. 2 : Écrivain francophone (2022) défendant la maîtrise du français comme langue d'ouverture internationale, scientifique et universitaire, tout en rejetant toute hiérarchie entre les langues.\n- Doc. 3 : Rapport éducatif (2024) soulignant les défis pratiques du bilinguisme scolaire : formation des enseignants, production de manuels standardisés et financement public.\nTravail demandé : Rédigez intégralement la synthèse structurée (introduction, deux parties croisées avec transition, conclusion) en 300 à 350 mots environ, dans une neutralité absolue.",
+      "corrige_etapes": [
+        "1. Introduction : « La place respective des langues nationales et du français dans le système éducatif sénégalais fait l'objet d'un débat récurrent entre impératifs pédagogiques, identitaires et internationaux. Comment articuler efficacement l'enseignement des langues maternelles et celui du français à l'école ? Trois sources récentes examinent cette question : une étude de linguiste de 2023 sur les acquis précoces en langue maternelle, la réflexion d'un écrivain francophone de 2022 sur le rôle du français, et un rapport éducatif de 2024 consacré aux contraintes de mise en œuvre. Nous étudierons d'abord la complémentarité pédagogique et culturelle des deux langues, puis les conditions pratiques nécessaires à la réussite d'une école bilingue. »",
+        "2. Développement — Partie I : « Loin d'opposer frontalement langues nationales et français, les deux premiers documents mettent en lumière leurs fonctions complémentaires. S'appuyant sur des enquêtes de terrain, le linguiste du document 1 établit que l'alphabétisation initiale dans la langue maternelle de l'enfant facilite l'assimilation des concepts fondamentaux et limite le décrochage scolaire. Parallèlement, l'écrivain du second texte refuse toute hiérarchie culturelle entre les idiomes, mais rappelle que la maîtrise solide du français demeure indispensable pour accéder aux échanges scientifiques, universitaires et internationaux. Ainsi se dessine une convergence en faveur d'un bilinguisme additif plutôt que d'une exclusion mutuelle. »",
+        "3. Transition + Développement — Partie II : « Néanmoins, le passage de ce principe consensuel à sa généralisation dans les salles de classe soulève des défis logistiques considérables. Comme le souligne le rapport éducatif de 2024, l'introduction durable des langues nationales exige des investissements financiers soutenus, l'édition de manuels scolaires standardisés dans les différentes langues codifiées et, surtout, une formation initiale et continue adaptée pour le corps enseignant. Sans ces préalables matériels et humains, les bénéfices cognitifs observés par le linguiste risquent de rester confinés à des projets pilotes. »",
+        "4. Conclusion : « En somme, le dossier converge vers l'idée d'une complémentarité féconde entre l'enracinement linguistique par les langues nationales et l'ouverture mondiale assurée par le français, tout en rappelant que le succès d'un tel modèle repose sur une planification rigoureuse des moyens pédagogiques et financiers. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le statut du redacteur dans une synthese de documents ?",
+      "question": "Quel est l'objectif principal d'une synthèse de documents ?",
       "options": [
-        "Il donne son avis critique sur les auteurs du corpus.",
-        "Il synthetise de maniere neutre et objective les idees des documents.",
-        "Il complete les lacunes des textes par ses propres connaissances.",
-        "Il developpe une argumentation personnelle inspiree des textes."
+        "Défendre son opinion personnelle face aux auteurs.",
+        "Rendre compte de façon objective, concise et structurée des idées d’un corpus en confrontant les documents.",
+        "Recopier les meilleurs paragraphes de chaque document.",
+        "Résumer uniquement le texte le plus long."
       ],
       "correctIndex": 1,
-      "explanation": "Le redacteur doit observer une neutralite absolue et s'effacer derriere les auteurs du corpus sans emettre d'avis personnel."
+      "explanation": "La synthèse met en dialogue l'ensemble des documents du dossier de manière neutre, fidèle et organisée autour d'un plan thématique."
     },
     {
-      "question": "Qu'appelle-t-on la methode de la 'juxtaposition' dans une synthese ?",
+      "question": "Quel pronom personnel est strictement banni dans une synthèse de documents ?",
       "options": [
-        "Une methode recommandée pour croiser les sources.",
-        "Une analyse qui consiste a etudier les documents l'un apres l'autre sans les croiser.",
-        "Une technique de citation directe des textes.",
-        "Un procede pour introduire des exemples exterieurs."
+        "Il / Elle (renvoyant à un auteur).",
+        "Je (exprimant le point de vue du rédacteur).",
+        "Ils / Elles (désignant les auteurs).",
+        "On (tournure impersonnelle neutre)."
       ],
       "correctIndex": 1,
-      "explanation": "La juxtaposition consiste a traiter les documents separement (d'abord le texte A, puis le texte B), ce qui constitue une faute methodologique majeure."
+      "explanation": "Le rédacteur s'efface totalement : l'usage du « je » et de toute marque de subjectivité personnelle est interdit."
     },
     {
-      "question": "Quel type de plan doit-on adopter obligatoirement pour une synthese ?",
+      "question": "À quoi sert le tableau de confrontation réalisé au brouillon ?",
       "options": [
-        "Un plan chronologique suivant la date de publication des textes.",
-        "Un plan lineaire suivant l'ordre des documents du dossier.",
-        "Un plan thematique croisant les apports des differents documents.",
-        "Un plan dialectique personnel avec these, antithese et synthese."
+        "À recopier intégralement le texte des documents.",
+        "À croiser les idées des différents documents par thèmes pour repérer convergences, complémentarités et divergences.",
+        "À compter le nombre de mots de chaque article.",
+        "À rédiger directement la conclusion."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tableau à double entrée permet de visualiser immédiatement sur quels points les auteurs s'accordent, se complètent ou s'opposent."
+    },
+    {
+      "question": "Que doit-on faire si le dossier contient un tableau statistique ou un dessin de presse ?",
+      "options": [
+        "L’ignorer car ce n’est pas un texte rédigé.",
+        "Le traiter uniquement dans une phrase à la fin de la conclusion.",
+        "L’analyser pleinement et l’intégrer dans la confrontation thématique au même titre que les textes.",
+        "Le redessiner sur la copie."
       ],
       "correctIndex": 2,
-      "explanation": "Le plan doit etre thematique et confronter les auteurs autour d'axes communs et non document par document."
+      "explanation": "Tous les documents du corpus doivent être exploités : un graphique confirme ou nuance une thèse, un dessin illustre une critique."
     },
     {
-      "question": "Est-il permis d'utiliser des citations directes abondantes dans la synthese ?",
+      "question": "Quelle est la règle concernant les citations directes entre guillemets dans une synthèse ?",
       "options": [
-        "Oui, pour prouver que l'on a lu les textes originaux.",
-        "Non, les citations doivent etre extremement rares, courtes et integrees.",
-        "Oui, a condition de citer au moins un tiers de chaque document.",
-        "Non, toute citation est totalement interdite."
+        "Il faut citer au moins trois lignes par paragraphe.",
+        "Elles doivent être rarissimes et très courtes (mots-clés irremplaçables), car la synthèse repose sur la reformulation.",
+        "Il faut copier la première phrase de chaque texte.",
+        "Il faut citer sans jamais mettre de guillemets."
       ],
       "correctIndex": 1,
-      "explanation": "Les citations textuelles doivent etre tres limitees et courtes ; la synthese repose essentiellement sur la reformulation."
+      "explanation": "La synthèse évalue la capacité à reformuler fidèlement ; les citations directes restent exceptionnelles et très brèves."
     },
     {
-      "question": "Quel element ne doit jamais figurer dans une conclusion de synthese ?",
+      "question": "Parmi ces plans, lequel est une faute méthodologique (juxtaposition) ?",
       "options": [
-        "Le bilan des developpements precedents.",
-        "La synthese des points de convergence et de divergence.",
-        "Une ouverture personnelle ou un jugement de valeur sur le sujet.",
-        "Le rappel de la problematique generale."
+        "I. Constats partagés ; II. Divergences d’interprétation ; III. Pistes d’action.",
+        "I. Analyse du Document 1 ; II. Analyse du Document 2 ; III. Analyse du Document 3.",
+        "I. Les bénéfices du phénomène ; II. Ses limites et risques.",
+        "I. Causes économiques ; II. Conséquences sociales."
+      ],
+      "correctIndex": 1,
+      "explanation": "Un plan qui suit l'ordre des documents (I = Doc 1, II = Doc 2...) juxtapose les sources au lieu de les confronter."
+    },
+    {
+      "question": "Que doit contenir l'introduction d'une synthèse de documents ?",
+      "options": [
+        "L’avis personnel du candidat dès la première phrase.",
+        "Amorce neutre, problématique commune, présentation conjointe des documents et annonce du plan.",
+        "Le résumé détaillé du premier document.",
+        "Uniquement la liste des titres des documents avec des puces."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction présente le sujet, la problématique, le corpus et le plan avec sobriété et neutralité."
+    },
+    {
+      "question": "Quel temps verbal est généralement privilégié pour rédiger le corps d'une synthèse ?",
+      "options": [
+        "Le passé simple littéraire.",
+        "Le présent de l’indicatif (présent d’énonciation / de vérité générale).",
+        "Le futur antérieur.",
+        "L’imparfait du subjonctif."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le présent de l'indicatif assure la clarté et l'actualité de l'exposé des idées des auteurs (« L'auteur souligne que... »)."
+    },
+    {
+      "question": "Parmi ces verbes introducteurs, lequel rompt la neutralité obligatoire ?",
+      "options": [
+        "Souligne que...",
+        "Nuance en précisant que...",
+        "Affirme brillamment et avec raison que...",
+        "Objecte que..."
       ],
       "correctIndex": 2,
-      "explanation": "La conclusion doit se limiter a un bilan objectif et ne pas comporter d'ouverture speculative ou d'avis personnel."
+      "explanation": "Les mots « brillamment » et « avec raison » expriment un jugement de valeur favorable du rédacteur, ce qui est interdit."
     },
     {
-      "question": "Comment doit-on designer les documents dans le corps du texte redige ?",
+      "question": "Dans une synthèse, comment traite-t-on une divergence franche entre le Document 1 et le Document 2 ?",
       "options": [
-        "En utilisant des references neutres comme 'le premier texte' ou 'l'auteur du document 2'.",
-        "En citant uniquement le nom des auteurs sans faire reference aux documents.",
-        "En donnant des surnoms familiers aux auteurs.",
-        "En omettant toute reference aux sources pour laisser couler le texte."
+        "On choisit le document qui semble avoir raison et on supprime l’autre.",
+        "On expose objectivement l’opposition à l’aide de connecteurs (en revanche, à l’inverse, contrairement à) sans trancher.",
+        "On invente un troisième auteur pour les départager.",
+        "On écrit que le Document 2 se trompe."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rédacteur met en lumière la divergence de façon impartiale sans jamais donner raison à l'un ou à l'autre."
+    },
+    {
+      "question": "Qu'arrive-t-il si le candidat oublie d'exploiter un des quatre documents du corpus ?",
+      "options": [
+        "Ce n’est pas grave si les trois autres sont bien résumés.",
+        "C’est une faute majeure lourdement sanctionnée par le barème.",
+        "Cela rapporte un bonus de concision.",
+        "Le correcteur ajoute le document manquant."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'exploitation complète et équilibrée du corpus est un critère fondamental de l'évaluation d'une synthèse."
+    },
+    {
+      "question": "Pourquoi faut-il proscrire une « ouverture personnelle » en conclusion de synthèse ?",
+      "options": [
+        "Parce qu’elle risquerait d’introduire des éléments extérieurs au corpus ou un avis subjectif.",
+        "Parce que la conclusion est facultative.",
+        "Parce qu’on ne doit jamais dépasser deux lignes en conclusion.",
+        "Parce que les ouvertures sont réservées au compte rendu."
       ],
       "correctIndex": 0,
-      "explanation": "L'utilisation de references neutres et rigoureuses permet d'identifier clairement l'origine des idees sans rompre la fluidite de la demonstration."
+      "explanation": "Toute idée absente du corpus étant interdite, la conclusion doit rester strictement fidèle au bilan objectif du dossier."
     }
   ],
   "fiche_memo": [
-    "Objectivité absolue : bannir l'utilisation de la premiere personne ('je', 'nous') et tout jugement personnel.",
-    "Prohiber la juxtaposition : croiser obligatoirement les documents autour d'un plan thématique.",
-    "Tableau de confrontation : outil préparatoire indispensable pour repérer convergences et divergences.",
-    "Plan thématique : composer deux ou trois parties équilibrées subdivisées en sous-parties.",
-    "Citations rarissimes : privilégier la reformulation fidèle et éliminer les exemples superflus.",
-    "Exploitation intégrale : tous les documents du corpus doivent impérativement être pris en compte."
+    "Objectivité absolue : bannir « je », « à mon avis » et tout adverbe ou adjectif axiologique (heureusement, à tort, brillamment).",
+    "Fidélité stricte au corpus : zéro connaissance extérieure, zéro exemple personnel hors dossier.",
+    "Proscrire la juxtaposition (Doc 1 puis Doc 2) : bâtir un plan thématique qui croise les documents dans chaque partie.",
+    "Utiliser au brouillon un tableau de confrontation à double entrée (documents en colonnes, thèmes en lignes).",
+    "Exploiter l'intégralité du corpus de manière équilibrée, y compris les tableaux chiffrés, graphiques et dessins de presse.",
+    "Reformuler constamment les idées avec ses propres mots ; limiter les citations entre guillemets à quelques mots-clés irremplaçables.",
+    "Introduction sobre en 4 temps : amorce neutre, problématique, présentation conjointe du corpus, annonce du plan.",
+    "Conclusion brève et objective : bilan des convergences et tensions du dossier, sans prise de position ni ouverture extérieure."
   ],
   "lexique": [
     {
       "terme": "Corpus",
-      "definition": "Ensemble cohérent de textes et de documents iconographiques ou statistiques soumis à l'étude."
+      "definition": "Ensemble cohérent de documents de natures variées (textes, tableaux, graphiques, images) réunis autour d'une problématique commune."
     },
     {
-      "terme": "Problématique",
-      "definition": "Fil conducteur ou question centrale qui sous-tend l'analyse et relie l'ensemble des documents du dossier."
+      "terme": "Tableau de confrontation",
+      "definition": "Grille préparatoire à double entrée qui aligne horizontalement les positions des différents documents sur chaque aspect du sujet."
     },
     {
       "terme": "Juxtaposition",
-      "definition": "Erreur méthodologique consistant à analyser les documents les uns après les autres sans les croiser."
+      "definition": "Erreur méthodologique majeure consistant à analyser les documents successivement les uns après les autres sans les croiser."
     },
     {
       "terme": "Convergence",
-      "definition": "Point d'accord ou de ressemblance entre les thèses défendues par différents auteurs du corpus."
+      "definition": "Point d'accord ou constat partagé entre deux ou plusieurs documents du corpus."
     },
     {
       "terme": "Divergence",
-      "definition": "Point de contradiction, d'opposition ou de nuance prononcée entre les documents du dossier."
+      "definition": "Opposition, contradiction ou désaccord net entre les thèses défendues par différents auteurs du dossier."
     },
     {
-      "terme": "Neutralité",
-      "definition": "Principe fondamental exigeant l'effacement total du rédacteur et l'absence de tout avis personnel."
+      "terme": "Reformulation",
+      "definition": "Réécriture fidèle d'une idée avec ses propres mots afin de synthétiser le propos sans recopier le texte source."
+    },
+    {
+      "terme": "Neutralité énonciative",
+      "definition": "Effacement complet du rédacteur qui s'interdit tout pronom de la première personne et tout jugement de valeur."
+    },
+    {
+      "terme": "Document pivot",
+      "definition": "Document le plus riche ou le plus structuré du corpus, analysé en premier pour dégager les principaux axes du tableau de confrontation."
+    },
+    {
+      "terme": "Axiologique (terme)",
+      "definition": "Mot ou expression portant un jugement de valeur positif ou négatif (ex. : « admirablement », « hélas »), strictement interdit en synthèse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règles d’or",
+      "front": "Quelles sont les trois lois fondamentales de la synthèse de documents ?",
+      "back": "Objectivité (effacement total du rédacteur), fidélité (aucun apport extérieur au corpus) et concision (reformulation sans plagiat)."
+    },
+    {
+      "tag": "Piège majeur",
+      "front": "Qu’est-ce que la juxtaposition et comment l’éviter ?",
+      "back": "C'est le fait de résumer les documents un par un. On l'évite en bâtissant un tableau de confrontation et un plan thématique où chaque partie croise au moins deux documents."
+    },
+    {
+      "tag": "Brouillon",
+      "front": "Comment s’organise un tableau de confrontation ?",
+      "back": "Les documents sont placés en colonnes et les axes thématiques en lignes horizontales, ce qui fait apparaître immédiatement accords (=), oppositions (≠) et compléments (+)."
+    },
+    {
+      "tag": "Corpus varié",
+      "front": "Comment exploiter un graphique ou une caricature dans une synthèse ?",
+      "back": "On dégage la tendance chiffrée ou le message satirique et on l'intègre directement dans les parties du plan pour confirmer, nuancer ou contredire les textes."
+    },
+    {
+      "tag": "Citations",
+      "front": "Quelle est la règle sur les citations entre guillemets en synthèse ?",
+      "back": "Elles doivent être rarissimes et très brèves (2 à 4 mots clés irremplaçables) ; le reste doit être intégralement reformulé."
+    },
+    {
+      "tag": "Conclusion",
+      "front": "En quoi la conclusion d’une synthèse diffère-t-elle de celle d’une dissertation ?",
+      "back": "Elle reste strictement neutre, ne contient aucun avis personnel et ne propose pas d'ouverture extérieure au dossier."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la methode de la synthese de documents au baccalaureat, axee sur la neutralite, le tableau de confrontation et l'elaboration d'un plan thematique croise."
+  }
 }

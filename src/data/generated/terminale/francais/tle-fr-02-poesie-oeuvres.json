@@ -6,212 +6,437 @@
   "numero_chapitre": 2,
   "titre_chapitre": "Esthétique des genres : la poésie (française et africaine)",
   "duree_heures": 6,
+  "partie": "Partie I — Mouvements et esthétique des genres",
+  "resume_court": "De la versification classique au verset négro-africain et au vers libre moderne, ce chapitre étudie les outils formels de la poésie et les grandes fonctions du poème (lyrique, sacrée, engagée) dans les traditions française et africaine.",
   "objectifs_pedagogiques": [
-    "Maîtriser les outils d’analyse poétique (vers, rimes, rythme, sonorités, images)",
-    "Comparer la tradition poétique française et africaine",
-    "Relier forme poétique et portée lyrique, sacrée ou politique"
+    "Maîtriser les outils précis d'analyse poétique : versification, rythme, coupes, sonorités, images et formes fixes ou libres",
+    "Retracer l'évolution de la poésie française, du lyrisme romantique (Hugo, Lamartine) à la modernité (Baudelaire, Rimbaud, Verlaine, Éluard)",
+    "Analyser la richesse et l'originalité de la poésie africaine et de la Négritude (Léopold Sédar Senghor, Birago Diop, David Diop, Aimé Césaire)",
+    "Articuler l'étude de la forme poétique avec sa portée lyrique, métaphysique ou politique en dissertation et en commentaire composé (BAC L et S)"
   ],
   "prerequis": [
-    "Notions de versification classique (alexandrin, césure, rimes)",
-    "Connaissance générale du mouvement romantique et de la Négritude",
-    "Capacité à rédiger un commentaire composé littéraire"
+    "Notions de versification classique (alexandrin, césure, rimes, strophes)",
+    "Connaissance des figures de style essentielles (métaphore, comparaison, personnification, anaphore, antithèse)",
+    "Connaissance de base du mouvement de la Négritude et de son contexte colonial"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un alexandrin classique de 12 syllabes, comment appelle-t-on la pause principale placée après la 6e syllabe ?",
+      "options": [
+        "L'enjambement",
+        "La césure à l'hémistiche",
+        "L'assonance",
+        "La diérèse"
+      ],
+      "correctIndex": 1,
+      "explanation": "La césure coupe l'alexandrin en deux hémistiches de six syllabes (6/6), structurant la respiration du vers classique."
+    },
+    {
+      "question": "Quel poète sénégalais a écrit le célèbre poème « Souffles » (« Écoute plus souvent les choses que les êtres... ») ?",
+      "options": [
+        "David Diop",
+        "Birago Diop",
+        "Cheikh Hamidou Kane",
+        "Sembène Ousmane"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Souffles », publié dans Leurres et Lueurs (1960) et repris dans Les Contes d'Amadou Koumba, est l'un des textes majeurs de Birago Diop."
+    },
+    {
+      "question": "Quel recueil de David Diop (1956) incarne la poésie anticoloniale de combat par sa violence rythmique et son lyrisme de révolte ?",
+      "options": [
+        "Chants d'ombre",
+        "Coups de pilon",
+        "Hosties noires",
+        "Pigments"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coups de pilon (1956) est l'unique recueil publié par David Diop avant sa disparition tragique en 1960 ; il renferme des poèmes célèbres comme « Afrique » et « Les Vautours »."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Formes, rythmes et sonorités du poème",
+      "titre": "1. L'atelier du poème : versification, rythme, sonorités et images",
       "explication_complete": [
-        "La poésie se distingue de la prose par sa mise en forme particulière, le vers, et par l'exploitation intensive des ressources sonores et rythmiques de la langue. L'analyse poétique commence par l'étude de la versification, qui englobe le décompte des syllabes, la nature des rimes et la disposition des strophes.",
-        "Le rythme poétique naît de la tension entre la structure métrique et la syntaxe. La césure dans l'alexandrin, par exemple, divise le vers en deux hémistiches. L'enjambement, le rejet et le contre-rejet brisent la monotonie du mètre régulier pour créer des effets de surprise ou insister sur une idée.",
-        "Les sonorités jouent un rôle fondamental dans la création du sens poétique. L'allitération (répétition de consonnes) et l'assonance (répétition de voyelles) agissent comme une musique sous-jacente qui renforce la charge émotionnelle ou évocatrice du texte."
+        "Étymologiquement issu du grec poiein (« créer », « fabriquer »), le poème est un art du langage qui travaille la matière sonore, rythmique et visuelle des mots. Dans la tradition versifiée française, l'analyse commence par le mètre (nombre de syllabes) : l'alexandrin (12 syllabes), le décasyllabe (10) et l'octosyllabe (8) sont les plus fréquents. Le décompte exige de maîtriser le « e » muet (qui se prononce devant une consonne à l'intérieur du vers, mais s'élide devant une voyelle et en fin de vers) ainsi que la diérèse (prononciation en deux syllabes d'un groupe vocalique, ex. « pas-si-on ») qui ralentit et solennise le mot.",
+        "Le rythme poétique naît de l'accord ou de la tension entre la structure du vers et celle de la phrase. Lorsque la syntaxe déborde d'un vers sur le suivant, on observe un enjambement ; si un élément court est isolé au début du vers suivant, il s'agit d'un rejet ; s'il est annoncé à la fin du vers précédent, d'un contre-rejet. Ces discordances brisent la régularité mécanique pour mimer un élan émotionnel, une chute, une révolte ou un essoufflement. Quant aux formes fixes — sonnet (deux quatrains et deux tercets), ballade, rondeau — elles imposent une contrainte musicale qui stimule l'invention, avant que le XIXe et le XXe siècles n'émancipent le poème grâce au poème en prose (Baudelaire, Rimbaud), au verset (Claudel, Senghor) et au vers libre (Apollinaire, Éluard, Césaire).",
+        "La musique du poème repose également sur les rimes (disposées en rimes plates AABB, croisées ABAB ou embrassées ABBA ; pauvres, suffisantes ou riches selon le nombre de phonèmes communs) et sur les sonorités internes : l'allitération (répétition de consonnes) et l'assonance (répétition de voyelles). Une allitération en sifflantes [s] peut évoquer le vent, le serpent ou la douceur ; des occlusives [p], [t], [k] suggèrent le choc, la colère ou le martèlement du pilon.",
+        "Enfin, l'image poétique (comparaison, métaphore filée, personnification, oxymore, synesthésie) permet au poète de révéler des correspondances cachées dans le réel. Au Baccalauréat, on ne se contente jamais de nommer une figure ou une sonorité : il faut toujours relier le procédé formel à l'effet de sens produit dans le contexte précis du poème."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le décompte des syllabes en français",
-          "contenu": "Le 'e' muet (ou caduc) se prononce s'il est suivi d'une consonne, mais s'élide (ne se prononce pas) s'il est suivi d'une voyelle ou s'il se trouve en fin de vers."
+          "titre": "Règle d'or du commentaire poétique : Forme = Sens",
+          "contenu": "Ne relevez jamais un procédé (alexandrin, allitération, métaphore, anaphore) de manière isolée ou mécanique. Formulez toujours la chaîne complète : [Procédé nommé avec précision] + [Citation exacte entre guillemets] + [Effet rythmique, sonore ou symbolique relié à l'axe d'étude]."
         },
         {
           "type": "METHODE",
-          "titre": "Comment analyser le rythme d'un poème",
-          "contenu": "Repérez d'abord la coupe principale (la césure pour l'alexandrin). Ensuite, observez les rejets et enjambements pour voir comment la phrase s'affranchit ou respecte la structure métrique. Enfin, étudiez les coupes secondaires qui rythment l'hémistiche."
+          "titre": "Lire un poème en vers libres ou en versets",
+          "contenu": "Même sans rimes ni mètre fixe (chez Senghor, Césaire ou Éluard), un poème possède une architecture rigoureuse. Observez : 1. La longueur variable des versets ou des lignes (ampleur épique vs brièveté haletante). 2. Les répétitions (anaphores, refrains, parallélismes syntaxiques). 3. La ponctuation (ou son absence) et les blancs typographiques qui guident la voix."
         }
       ],
-      "formules": [
-        "Alexandrin = 12 syllabes (généralement coupé en 6/6)",
-        "Décasyllabe = 10 syllabes (généralement coupé en 4/6 ou 5/5)",
-        "Rimes plates (AABB), croisées (ABAB), embrassées (ABBA)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Poésie de l’oralité et de la résistance",
+      "titre": "2. Évolution de la poésie française : du lyrisme romantique à la modernité",
       "explication_complete": [
-        "La poésie africaine de langue française, particulièrement incarnée par le mouvement de la Négritude, opère une révolution esthétique en renouant avec les traditions de l'oralité. Contrairement à une poésie française parfois jugée trop académique ou intellectualisée, la poésie de Léopold Sédar Senghor ou de David Diop fait entendre le rythme du tam-tam et le souffle de la parole proférée.",
-        "Cette poésie est indissociable de la résistance politique et culturelle face à l'assimilation coloniale. Elle utilise le verbe non seulement comme un instrument de beauté, mais comme une arme de combat pour réhabiliter la dignité de l'homme noir, chanter la beauté de la terre natale et dénoncer l'oppression.",
-        "Les figures de l'analogie, telles que la métaphore filée et la synesthésie, y occupent une place centrale. Elles permettent de tisser des liens étroits entre l'homme, la nature et le cosmos, caractéristique majeure de la vision du monde traditionnelle africaine."
+        "Au XIXe siècle, la poésie française connaît une mutation décisive avec le romantisme (Lamartine, Victor Hugo, Alfred de Musset, Alfred de Vigny). Rompant avec la froideur néoclassique, le poète romantique revendique l'expression personnelle du « moi », la mélancolie face au temps qui passe, la communion avec la nature et l'exaltation de la passion. Chez Victor Hugo, le lyrisme intime des Contemplations (1856, marqué par le deuil de sa fille Léopoldine dans « Demain, dès l'aube... ») s'unit à une mission prophétique et politique : dans Les Châtiments (1853), le poète se fait « mage » et guide des peuples contre la tyrannie de Napoléon III.",
+        "En 1857, Charles Baudelaire inaugure la modernité poétique avec Les Fleurs du mal. Refusant la naïveté sentimentale autant que le moralisme bourgeois, Baudelaire extrait la beauté de la laideur urbaine, du mal et du « Spleen » (angoisse existentielle), tout en aspirant à l'« Idéal ». Dans le sonnet « Correspondances », la nature devient un « temple » de « forêts de symboles » que le poète déchiffre grâce aux synesthésies. Il invente aussi le poème en prose dans Le Spleen de Paris, affranchissant la poésie du monopole du vers.",
+        "Dans le sillage baudelairien, les poètes symbolistes et « voyants » de la fin du XIXe siècle poussent plus loin la révolution du langage. Paul Verlaine place la musicalité au-dessus de tout (« De la musique avant toute chose », Art poétique) et privilégie les mètres impairs et les demi-teintes. Arthur Rimbaud, dans sa lettre du « Voyant » (1871), assigne au poète la tâche d'atteindre « l'inconnu » par « un long, immense et raisonné dérèglement de tous les sens » (Illuminations, Une saison en enfer). Stéphane Mallarmé, enfin, fait du poème une alchimie verbale où le silence et la suggestion priment sur la description.",
+        "Au XXe siècle, Guillaume Apollinaire (Alcools, 1913 ; Calligrammes, 1918) supprime la ponctuation et célèbre le monde moderne, ouvrant la voie au surréalisme (Breton, Éluard, Aragon) puis aux poètes de la Résistance et de la conscience contemporaine (René Char, Francis Ponge, Yves Bonnefoy). Ce panorama français montre une tension féconde et constante entre l'intime (lyrisme) et le collectif (engagement), entre la contrainte musicale et la liberté formelle."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse du rythme incantatoire chez Senghor",
-          "contenu": "Dans 'Chant de printemps', Senghor utilise des anaphores et des participes présents pour imiter la litanie des incantations coutumières. L'effet produit est celui d'une danse ou d'une prière qui unit le poète à ses ancêtres.",
-          "conclusion": "La forme poétique devient le véhicule d'une mémoire collective retrouvée."
+          "titre": "Deux conceptions complémentaires du poète au XIXe siècle",
+          "contenu": "Chez Victor Hugo (« Fonction du poète », Les Rayons et les Ombres), le poète est un flambeau civique : « Le poète en des jours impies / Vient préparer des jours meilleurs. » Chez Charles Baudelaire (« L'Albatros », Les Fleurs du mal), le poète est un exilé incompris dont les « ailes de géant l'empêchent de marcher » dans une société matérialiste. Ces deux figures nourrissent de nombreux sujets de dissertation au BAC."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège à éviter dans l'analyse de la poésie engagée",
-          "contenu": "Ne réduisez pas la poésie de la Négritude à un simple manifeste politique. Même lorsqu'elle est militante, elle demeure avant tout une création esthétique hautement symbolique et musicale."
+          "titre": "Ne pas confondre lyrisme et romantisme",
+          "contenu": "Le romantisme est un mouvement littéraire historique (première moitié du XIXe siècle). Le lyrisme est un registre transversal présent à toutes les époques (de Ronsard et Du Bellay jusqu'à Senghor et Éluard) qui exprime les émotions personnelles du sujet sur un mode musical."
         }
       ],
-      "formules": [
-        "Poésie engagée = Fonction conative + Fonction poétique",
-        "Oralité + Écriture = Hybridation culturelle et littéraire"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Esthétique de la poésie africaine : oralité, rythme et sacralité",
+      "explication_complete": [
+        "La poésie africaine francophone ne naît pas d'un vide culturel : elle plonge ses racines profondes dans la tradition orale millénaire des griots, des chanteurs de louanges, des conteurs et des cérémonies rituelles. En Afrique traditionnelle, la parole poétique est inséparable de la voix, du souffle, du corps et de l'instrument de musique (kora, balafon, khalam, tam-tam, riti). Elle remplit une fonction communautaire, mémorielle et sacrée : célébrer les lignages, invoquer les ancêtres, accompagner les travaux des champs et transmettre la sagesse collective.",
+        "Léopold Sédar Senghor, premier poète africain entré à l'Académie française et figure tutélaire des lettres sénégalaises, transpose magistralement cette esthétique orale dans la langue française. Dans Chants d'ombre (1945), Hosties noires (1948), Éthiopiques (1956) et Nocturnes (1961), il adopte le verset ample, respiratoire et incantatoire, indiquant même en tête de certains poèmes l'instrument d'accompagnement (« Pour kora et balafong », « Pour trois koras et un balafong »). Dans « Femme noire » ou « Nuit de Sine », la répétition, les allitérations, les vocatifs (« Femme nue, femme noire ») et les métaphores sensorielles réhabilitent la beauté africaine et recréent l'atmosphère sacrée du royaume d'enfance à Joal.",
+        "Chez Birago Diop, cette dimension métaphysique et animiste atteint une intensité exemplaire dans le célèbre poème « Souffles » (Leurres et Lueurs, 1960). Par un refrain litanique obsédant — « Ceux qui sont morts ne sont jamais partis » —, le poète exprime la croyance négro-africaine en la présence permanente des ancêtres dans les éléments naturels (le vent, l'eau, le feu, l'arbre, le rocher). La poésie devient alors une médiation entre le monde des vivants et le monde invisible, rappelant que le cosmos tout entier est vivant et parlant.",
+        "Cette poétique du rythme et de l'image analogique confère à la poésie africaine une identité irréductible : comme l'écrit Senghor, « le rythme est l'architecture de l'être ». Loin d'être un simple ornement, la cadence incantatoire permet la participation émotionnelle de l'auditeur et la communion spirituelle avec la terre ancestrale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois traits majeurs de l'esthétique poétique négro-africaine",
+          "contenu": "1. L'oralité et la musicalité : importance de la voix, de l'adresse directe, des refrains et de la référence aux instruments traditionnels (kora, khalam, tam-tam). 2. La puissance du rythme : versets amples, anaphores et parallélismes. 3. La vision cosmique et sacrée : unité entre l'homme, la nature et les ancêtres (« Souffles » de Birago Diop)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse d'un extrait de « Nuit de Sine » (L. S. Senghor, Chants d'ombre)",
+          "contenu": "« Femme, pose sur mon front tes mains balsamiques, tes mains douces plus que fourrure. » L'impératif d'apaisement, l'adjectif rare « balsamiques » (parfumé et guérisseur), la reprise rythmique « tes mains... tes mains... » et la comparaison tactile créent une berceuse incantatoire où la femme incarne le refuge maternel et la sérénité de la terre sérère."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Poésie de combat, mémoire coloniale et ouverture humaniste",
+      "explication_complete": [
+        "Si la poésie africaine et antillaise célèbre la beauté du patrimoine ancestral, elle est aussi — et indissociablement — une poésie de combat forgée dans l'épreuve de la colonisation, du racisme et de l'exploitation. La génération de la Négritude a compris que la parole poétique devait d'abord éveiller les consciences, dénoncer l'injustice et briser le complexe d'infériorité entretenu par l'ordre colonial.",
+        "Chez David Diop, dans Coups de pilon (1956), le ton est d'une virulence et d'une clarté saisissantes. Contrairement au verset majestueux et conciliant de Senghor, David Diop privilégie un vers libre nerveux, haché, percutant comme le pilon dans le mortier. Dans « Les Vautours », il fustige la complicité entre violence militaire et aliénation religieuse (« En ce temps-là / À coups de gueule de civilisation / À coups d'eau bénite sur les fronts domestiqués »). Dans « Afrique », il adresse un hymne vibrant au continent meurtri (« Afrique mon Afrique / Afrique des fiers guerriers dans les savanes ancestrales ») qui s'achève sur la promesse irrépressible de l'indépendance, « cet arbre splendide » qui « repousse patiemment obstinément / Et dont les fruits ont peu à peu / L'amère saveur de la liberté ».",
+        "Chez Léopold Sédar Senghor lui-même, le recueil Hosties noires (1948) porte un engagement profondément poignant en rendant hommage aux tirailleurs sénégalais morts pour la France durant la Seconde Guerre mondiale. Dans « Poème liminaire » et « Prière de paix », Senghor refuse qu'on réduise ces soldats à la caricature raciste de l'affiche « Banania » (« Je déchirerai les rires banania sur tous les murs de France »), tout en choisissant finalement la voie du pardon exigeant et de la « Civilisation de l'Universel ».",
+        "De son côté, Aimé Césaire (Cahier d'un retour au pays natal) allie l'imprécation la plus farouche contre l'esclavage à un universalisme fraternel qui refuse toute haine raciale : « Ce n'est point par haine des autres races / que je m'exige bêcheur de cette unique race. » Ainsi, qu'elle soit élégiaque, sacrée ou militante, la grande poésie — française comme africaine — dépasse toujours le repli sur soi pour parler à l'humanité entière."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comparer Senghor et David Diop dans une dissertation sur la poésie engagée",
+          "contenu": "Opposez de manière nuancée deux esthétiques complémentaires de l'engagement africain : Senghor (Hosties noires) allie dénonciation digne, verset solennel et appel final à la réconciliation humaniste ; David Diop (Coups de pilon) adopte une parole incisive, satirique et révolutionnaire, tournée vers la rupture anticoloniale immédiate."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter l'écueil du résumé thématique en commentaire",
+          "contenu": "Face à un poème engagé (David Diop, Hugo, Éluard, Césaire), ne vous contentez pas de paraphraser les idées politiques. Montrez par quels moyens proprement poétiques (apostrophes, impératifs, rythmes martelés, antithèses, métaphores de la lumière et du sang) le poète transforme un message politique en œuvre d'art mémorable."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance des structures métriques",
-      "enonce": "Soit le vers de Victor Hugo : 'La pale aubépine est blanche'. Comptez les syllabes et identifiez le type de vers.",
+      "titre": "Scansion, rythme et sonorités dans un quatrain classique",
+      "enonce": "Étudiez la versification, le rythme et les sonorités du quatrain suivant extrait de « Demain, dès l'aube... » (Victor Hugo, Les Contemplations, 1856) :\n« Demain, dès l'aube, à l'heure où blanchit la campagne,\nJe partirai. Vois-tu, je sais que tu m'attends.\nJ'irai par la forêt, j'irai par la montagne.\nJe ne puis demeurer loin de toi plus longtemps. »\n1. Identifiez le mètre et la disposition des rimes.\n2. Repérez le rejet au début du vers 2 et expliquez son effet.\n3. Analysez le parallélisme du vers 3 et les pronoms personnels.",
       "corrige_etapes": [
-        "1. Isoler le vers : La pale aubépine est blanche.",
-        "2. Compter les syllabes en tenant compte du 'e' muet : La (1) pale (2) au- (3) bé- (4) pine (5) est (6) blanche (7).",
-        "3. Conclusion : Ce vers comporte 7 syllabes, c'est un heptasyllabe."
+        "1. Le quatrain est composé d'alexandrins (12 syllabes) à rimes croisées (ABAB : campagne / m'attends / montagne / longtemps), alternant rimes féminines (terminées par un « e » muet) et masculines.",
+        "2. Le verbe « Je partirai. » est placé en rejet au début du vers 2, suivi d'une pause forte (point). Ce rejet met en valeur la résolution irrévocable du père en deuil qui part en pèlerinage vers la tombe de sa fille Léopoldine.",
+        "3. Le parallélisme symétrique à l'hémistiche « J'irai par la forêt, // j'irai par la montagne » (6/6) mime la marche régulière et obstinée du voyageur. L'omniprésence du couple « je » / « tu » crée un dialogue intime au-delà de la mort."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Étude des sonorités",
-      "enonce": "Dans le vers de Baudelaire 'Les sanglots longs / des violons / de l'automne', relevez les figures sonores dominantes et expliquez leur effet.",
+      "titre": "Oralité et rythme dans « Souffles » de Birago Diop",
+      "enonce": "Observez cet extrait de « Souffles » (Birago Diop, Leurres et Lueurs) :\n« Écoute plus souvent\nLes choses que les êtres\nLa voix du feu s'entend,\nEntends la voix de l'eau.\nÉcoute dans le vent\nLe buisson en sanglots :\nC'est le souffle des ancêtres. »\nRelevez trois procédés qui rattachent ce texte à la tradition orale africaine et expliquez la vision du monde qu'ils expriment.",
       "corrige_etapes": [
-        "1. Identifier la répétition du son [õ] (longs, violons, automne).",
-        "2. Nommer la figure : il s'agit d'une assonance marquée en fin de mots.",
-        "3. Analyser l'effet : ce son nasal et étiré imite la plainte lancinante et monotone des violons ainsi que la mélancolie de la saison."
+        "1. L'injonction directe à l'auditeur par les impératifs sensoriels répétés (« Écoute », « Entends », « Écoute ») instaure la situation de parole d'un sage ou d'un griot transmettant une initiation.",
+        "2. Le chiasme sonore et lexical (« La voix du feu s'entend, / Entends la voix de l'eau ») et les mètres courts (hexasyllabes) confèrent au passage une cadence musicale proche de la psalmodie.",
+        "3. Les personnifications (« voix du feu », « voix de l'eau », « buisson en sanglots ») traduisent une cosmogonie animiste : la nature n'est pas inerte, elle est habitée par la présence vivante des ancêtres."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Comparaison de deux visions poétiques",
-      "enonce": "Comparez la fonction de la nature chez un poète romantique français (ex: Lamartine) et chez un poète de la Négritude (ex: Senghor).",
+      "titre": "Comparer le lyrisme amoureux chez Ronsard/Baudelaire et Senghor",
+      "enonce": "Dans « Femme noire » (Chants d'ombre, 1945), Léopold Sédar Senghor célèbre la femme africaine (« Femme nue, femme noire / Vêtue de ta couleur qui est vie, de ta forme qui est beauté ! »).\nEn quoi cet hymne reprend-il des motifs universels du lyrisme amoureux tout en opérant une révolution esthétique et culturelle spécifique au contexte colonial ?",
       "corrige_etapes": [
-        "1. Chez Lamartine, la nature est un miroir de l'âme humaine et le lieu d'épanchement du sentiment lyrique individuel.",
-        "2. Chez Senghor, la nature (la savane, le fleuve) est une entité vivante, matrice ancestrale et collective qui participe à la communion universelle.",
-        "3. Synthèse : Le lyrisme romantique est introspectif, tandis que le lyrisme de la Négritude est cosmique et enraciné."
+        "Étape 1 (Héritage universel du lyrisme) : comme dans la tradition française (Ronsard, Baudelaire), Senghor célèbre la beauté charnelle, la grâce sensorielle et le pouvoir d'immortalisation du chant poétique face au temps qui passe (« Je chante ta beauté qui passe, forme que je fixe dans l'Éternel »).",
+        "Étape 2 (Révolution culturelle anticoloniale) : alors que les canons esthétiques coloniaux associaient le noir aux ténèbres et à la laideur, Senghor renverse radicalement la symbolique en identifiant la couleur noire à la « vie », à la lumière et à la souveraineté.",
+        "Étape 3 (Dimension identitaire et maternelle) : la femme noire n'est pas seulement l'amante individuelle ; elle est à la fois mère protectrice, terre africaine (« savane aux horizons purs ») et symbole de la civilisation négro-africaine réhabilitée."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Commentaire composé d'un poème de David Diop",
-      "enonce": "À partir du poème 'Télégramme' de David Diop, rédigez l'introduction et le plan détaillé d'un commentaire composé axé sur la dénonciation de l'acculturation.",
+      "type": "Approfondissement",
+      "titre": "La poésie engagée risque-t-elle de perdre sa valeur artistique ?",
+      "enonce": "On oppose parfois la « poésie pure » (centrée sur la beauté musicale et l'intime) à la « poésie engagée » (au service d'une cause politique). Construisez un plan détaillé en deux ou trois axes (avec arguments et exemples précis issus de la poésie française et africaine) pour répondre à cette question : l'engagement politique nuit-il à la qualité esthétique d'un poème ?",
       "corrige_etapes": [
-        "1. Introduction : Amener le sujet par la poésie de combat, situer l'auteur (David Diop, figure de la Négritude), présenter le poème et formuler la problématique (Comment le poète transforme-t-il le constat de l'aliénation en un appel vibrant à la reconquête identitaire ?), annoncer le plan.",
-        "2. Axe 1 : Le constat amer de l'assimilation et de la perte des repères traditionnels.",
-        "3. Axe 2 : La violence de la dénonciation et le sursaut salvateur de la conscience nègre."
+        "Axe I (Les risques d'un engagement utilitaire) : lorsqu'un poème se réduit à un slogan partisan ou à une propagande simpliste, il perd sa puissance de suggestion, sa musique et sa portée durable ; c'est ce que redoutaient les tenants de l'Art pour l'Art (Théophile Gautier, Mallarmé).",
+        "Axe II (L'alliance féconde de la beauté et du combat) : les plus grands poèmes engagés tirent précisément leur efficacité politique de leur perfection formelle — la satire épique des Châtiments de Victor Hugo, la litanie musicale de « Liberté » d'Éluard, le rythme percutant de Coups de pilon de David Diop et la majesté incantatoire d'Hosties noires de Senghor.",
+        "Axe III (Synthèse) : tout grand poème, même intimiste, est déjà une forme d'engagement pour la dignité de la langue et de la sensibilité humaine face à la barbarie et à l'indifférence."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation littéraire (type BAC Sénégal) — La poésie : refuge de l'intime ou voix de la communauté ?",
+      "enonce": "Sujet : Léopold Sédar Senghor affirmait que la poésie négro-africaine est « parole communautaire », alors que de nombreux lecteurs associent d'abord la poésie à la solitude et à l'expression des sentiments intimes.\nDans un développement organisé illustré d'œuvres précises issues des poésies française et africaine, vous vous demanderez si la poésie a avant tout pour vocation d'exprimer le « moi » solitaire ou de porter la voix d'une communauté tout entière.",
+      "corrige_etapes": [
+        "Problématique : Comment la poésie, art de la subjectivité et de la confidence intime, parvient-elle à dépasser la solitude du « je » pour devenir la mémoire, le chant et la conscience d'un peuple ?",
+        "Introduction rédigée : Depuis l'Antiquité, la figure du poète oscille entre celle du solitaire retiré du monde pour chanter ses peines et celle du barde ou du griot qui rassemble la cité autour d'une parole partagée. Ainsi, si le lecteur moderne associe volontiers la poésie à l'effusion intime du « moi », Léopold Sédar Senghor rappelle que la poésie négro-africaine est essentiellement « parole communautaire ». Dès lors, la poésie a-t-elle avant tout pour vocation d'explorer l'intériorité individuelle ou de se faire la voix d'une collectivité ? Après avoir montré que le lyrisme personnel constitue une source majeure de l'émotion poétique, nous verrons que le poème s'affirme aussi comme un lien social, sacré et politique, avant de montrer que c'est précisément en creusant l'intime que le poète rejoint l'universel.",
+        "Axe I — La poésie comme espace privilégié de l'intime et de la solitude : (1) L'expression du deuil, de l'amour et du temps qui fuit dans le lyrisme romantique (« Le Lac » de Lamartine, « Demain, dès l'aube... » de Victor Hugo) ; (2) La solitude douloureuse du poète moderne face à une société matérialiste (« L'Albatros » et le « Spleen » de Charles Baudelaire) ; (3) La nostalgie personnelle du « royaume d'enfance » et de l'exil chez Senghor (« Nuit de Sine » dans Chants d'ombre).",
+        "Axe II — La poésie comme parole communautaire, sacrée et militante : (1) En Afrique, l'héritage de l'oralité fait du poème une célébration partagée qui relie les vivants aux ancêtres (« Souffles » de Birago Diop, « Femme noire » de Senghor) ; (2) La poésie de combat donne une voix aux peuples opprimés : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche » (Aimé Césaire, Cahier d'un retour au pays natal), la révolte anticoloniale de David Diop (Coups de pilon) et l'hommage aux tirailleurs dans Hosties noires ; (3) Dans la tradition française aussi, le poète se fait conscience civique (Les Châtiments de Hugo, « Liberté » de Paul Éluard sous l'Occupation).",
+        "Axe III — Dépassement : l'intime comme chemin vers l'universel : comme l'écrit Victor Hugo dans la préface des Contemplations, « Ah ! insensé, qui crois que je ne suis pas toi ! ». Lorsqu'un poète dit authentiquement sa douleur, son amour ou sa révolte (Baudelaire, Senghor, Césaire), son « je » devient un miroir où chaque lecteur, au-delà des frontières, reconnaît sa propre condition humaine.",
+        "Conclusion rédigée : Loin de s'opposer, la vocation intime et la vocation communautaire de la poésie se nourrissent mutuellement. Si le poème naît souvent dans le silence d'une conscience solitaire — deuil de Hugo, spleen de Baudelaire, exil de Senghor —, il s'élargit naturellement en chant collectif pour célébrer les ancêtres, défendre la liberté ou éveiller les peuples. C'est dans cette alchimie entre singularité d'une voix et fraternité humaine que réside la permanence de la poésie, véritable mémoire vivante des civilisations."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé (type BAC Sénégal) — David Diop, « Afrique » (Coups de pilon, 1956)",
+      "enonce": "Texte support (extrait) :\n« Afrique mon Afrique\nAfrique des fiers guerriers dans les savanes ancestrales\nAfrique que chante ma grand-mère\nAu bord de son fleuve lointain\nJe ne t'ai jamais connue\nMais mon regard est plein de ton sang\nTon beau sang noir à travers les champs répandu\nLe sang de ta sueur\nLa sueur de ton travail\nLe travail de l'esclavage\nL'esclavage de tes enfants\nAfrique dis-moi Afrique\nEst-ce donc toi ce dos qui se courbe\nEt se couche sous le poids de l'humilité\nCe dos tremblant à zébrures rouges\nQui dit oui au fouet sur les routes de midi... »\n(David Diop, Coups de pilon, Présence Africaine, 1956.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment David Diop mêle le chant lyrique de l'attachement filial à une dénonciation implacable de l'exploitation coloniale pour éveiller la conscience africaine.",
+      "corrige_etapes": [
+        "Introduction : Présentation de David Diop, voix majeure de la seconde génération de la Négritude, et de son unique recueil Coups de pilon (1956). Situation du poème « Afrique », écrit par un poète né en France d'un père sénégalais et d'une mère camerounaise qui revendique charnellement son appartenance au continent. Projet de lecture : montrer comment le texte associe l'hommage lyrique à une Afrique mythique et la dénonciation violente de la souffrance coloniale.",
+        "Axe I — Un hymne lyrique et filial à une Afrique glorieuse et intériorisée : (1) L'apostrophe affective et l'anaphore incantatoire « Afrique mon Afrique / Afrique... » qui personnifient le continent en figure maternelle et héroïque ; (2) La valorisation d'un passé noble transmis par la mémoire orale (« fiers guerriers », « savanes ancestrales », « que chante ma grand-mère ») ; (3) Le paradoxe de la filiation charnelle (v. 5-7) : malgré l'éloignement géographique (« Je ne t'ai jamais connue »), l'adversatif « Mais » affirme une communion viscérale (« mon regard est plein de ton sang / Ton beau sang noir »).",
+        "Axe II — Une dénonciation implacable de l'exploitation et un appel à la dignité : (1) L'anadiplose (enchaînement en cascade des vers 8 à 11 : sang -> sueur -> travail -> esclavage) qui mime l'engrenage implacable de la servitude coloniale et fait résonner le rythme martelé du pilon ; (2) Le tableau réaliste et pathétique du corps supplicié (« dos qui se courbe », « dos tremblant à zébrures rouges », « fouet sur les routes de midi ») ; (3) L'interrogation rhétorique indignée (« Est-ce donc toi... ») qui refuse la résignation (« Qui dit oui au fouet ») et prépare le sursaut libérateur de la fin du poème.",
+        "Conclusion : Synthèse montrant l'efficacité du vers libre, de l'anadiplose et de la personnification au service d'une poésie militante qui refuse le fatalisme. Ouverture vers Aimé Césaire (Cahier d'un retour au pays natal) ou Léopold Sédar Senghor (Hosties noires), qui poursuivent le même combat pour la dignité africaine avec d'autres registres."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Comment appelle-t-on un vers de douze syllabes ?",
+      "question": "Combien de syllabes compte un alexandrin classique ?",
       "options": [
-        "Un décasyllabe",
-        "Un alexandrin",
-        "Un octosyllabe",
-        "Un heptasyllabe"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'alexandrin est le vers classique par excellence en français, comportant traditionnellement douze syllabes."
-    },
-    {
-      "question": "Qu'est-ce qu'une assonance ?",
-      "options": [
-        "La répétition d'un même son consonantique",
-        "La répétition d'un même son vocalique",
-        "Une coupe au milieu du vers",
-        "Une rime pauvre"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'assonance est la répétition d'une même voyelle à l'intérieur d'un vers ou d'une phrase."
-    },
-    {
-      "question": "Quel mouvement littéraire Léopold Sédar Senghor a-t-il cofondé ?",
-      "options": [
-        "Le Surréalisme",
-        "Le Romantisme",
-        "La Négritude",
-        "Le Parnasse"
+        "8 syllabes",
+        "10 syllabes",
+        "12 syllabes",
+        "14 syllabes"
       ],
       "correctIndex": 2,
-      "explanation": "Senghor, avec Aimé Césaire et Léon-Gontran Damas, a fondé le mouvement de la Négritude dans les années 1930 à Paris."
+      "explanation": "L'alexandrin est un vers de douze syllabes, traditionnellement divisé par une césure en deux hémistiches de six syllabes (6/6)."
     },
     {
-      "question": "Que désigne le terme 'enjambement' en poésie ?",
+      "question": "Comment appelle-t-on le procédé qui consiste à rejeter un mot ou un groupe court au début du vers suivant pour le mettre en relief ?",
       "options": [
-        "Le rejet d'un mot au vers suivant sans pause syntaxique",
-        "La rime entre deux strophes",
-        "La césure au milieu de l'alexandrin",
-        "L'absence totale de ponctuation"
+        "Le rejet",
+        "La diérèse",
+        "L'assonance",
+        "La rime embrassée"
       ],
       "correctIndex": 0,
-      "explanation": "L'enjambement se produit lorsque la phrase se poursuit au vers suivant sans que la fin du premier vers coïncide avec une pause syntaxique."
+      "explanation": "Le rejet place un élément syntaxique bref au début du vers suivant (ex. « Je partirai. » dans « Demain, dès l'aube... » de Hugo)."
     },
     {
-      "question": "Quelle est la principale caractéristique de la poésie de l'oralité en Afrique ?",
+      "question": "Quelle figure sonore désigne la répétition d'un même son consonantique dans un vers ou une strophe ?",
       "options": [
-        "Le respect strict des règles de Malherbe",
-        "L'incorporation des rythmes du tambour et du souffle de la parole dite",
-        "L'utilisation exclusive de vers de huit pieds",
-        "L'absence totale d'images poétiques"
+        "L'assonance",
+        "L'allitération",
+        "L'anaphore",
+        "L'antithèse"
       ],
       "correctIndex": 1,
-      "explanation": "La poésie de l'oralité puise sa force dans la musicalité inspirée des traditions orales, des contes et des chants coutumiers."
+      "explanation": "L'allitération répète des consonnes (ex. [s], [r], [p]), tandis que l'assonance répète des voyelles."
+    },
+    {
+      "question": "Quel recueil de Charles Baudelaire (1857) marque l'avènement de la modernité poétique française ?",
+      "options": [
+        "Les Contemplations",
+        "Les Fleurs du mal",
+        "Alcools",
+        "Poésies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Fleurs du mal explorent la tension entre Spleen et Idéal et renouvellent profondément l'esthétique poétique."
+    },
+    {
+      "question": "De quel poète français est la célèbre formule « De la musique avant toute chose » ?",
+      "options": [
+        "Paul Verlaine",
+        "Victor Hugo",
+        "Arthur Rimbaud",
+        "Stéphane Mallarmé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce vers ouvre le poème « Art poétique » de Paul Verlaine (recueil Jadis et Naguère)."
+    },
+    {
+      "question": "Quelle forme de vers Léopold Sédar Senghor privilégie-t-il pour restituer le souffle de l'oralité africaine ?",
+      "options": [
+        "Le sonnet régulier",
+        "Le verset ample et rythmé",
+        "Le distique octosyllabique",
+        "Le calligramme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Influencé à la fois par les griots sérères et par Saint-John Perse ou Claudel, Senghor utilise un verset ample souvent accompagné d'indications d'instruments (kora, khalam, balafong)."
+    },
+    {
+      "question": "Dans quel recueil de Léopold Sédar Senghor trouve-t-on les poèmes « Femme noire » et « Nuit de Sine » ?",
+      "options": [
+        "Hosties noires",
+        "Chants d'ombre",
+        "Nocturnes",
+        "Lettres d'hivernage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chants d'ombre (1945) est le premier grand recueil publié par Senghor ; il célèbre le royaume d'enfance et la beauté africaine."
+    },
+    {
+      "question": "À qui Léopold Sédar Senghor rend-il principalement hommage dans son recueil Hosties noires (1948) ?",
+      "options": [
+        "Aux rois de France",
+        "Aux tirailleurs sénégalais morts pendant la Seconde Guerre mondiale",
+        "Aux poètes surréalistes parisiens",
+        "Aux marins bretons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hosties noires honore le sacrifice des tirailleurs sénégalais et dénonce l'ingratitude coloniale tout en appelant à la paix."
+    },
+    {
+      "question": "Quel thème central exprime le poème « Souffles » de Birago Diop ?",
+      "options": [
+        "La satire politique des indépendances",
+        "La présence vivante des ancêtres dans tous les éléments de la nature",
+        "La découverte de la ville industrielle",
+        "Le chagrin d'un amour trahi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le refrain « Ceux qui sont morts ne sont jamais partis » illustre la vision négro-africaine de la continuité entre les morts, les vivants et le cosmos."
+    },
+    {
+      "question": "Quelle figure de style structure les vers « Le sang de ta sueur / La sueur de ton travail / Le travail de l'esclavage » dans « Afrique » de David Diop ?",
+      "options": [
+        "L'oxymore",
+        "L'anadiplose",
+        "La litote",
+        "L'euphémisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'anadiplose reprend au début d'un vers le dernier mot du vers précédent, soulignant ici l'engrenage implacable de l'exploitation coloniale."
+    },
+    {
+      "question": "Comment dispose-t-on les rimes dans le schéma ABBA ?",
+      "options": [
+        "Rimes plates",
+        "Rimes croisées",
+        "Rimes embrassées",
+        "Rimes libres"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les rimes embrassées (ABBA) encadrent deux vers de rime B par deux vers de rime A, schéma classique des quatrains du sonnet."
+    },
+    {
+      "question": "Quelle formule de Victor Hugo résume le lien entre expérience intime du poète et condition humaine universelle ?",
+      "options": [
+        "« Je est un autre »",
+        "« Ah ! insensé, qui crois que je ne suis pas toi ! »",
+        "« La terre est bleue comme une orange »",
+        "« Le rythme est l'architecture de l'être »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans la préface des Contemplations (1856), Victor Hugo montre que l'autobiographie poétique d'une âme reflète l'humanité entière."
     }
   ],
   "fiche_memo": [
-    "Le vers est l'unité rythmique de base du poème, caractérisé par sa longueur (mètre) et ses rimes.",
-    "L'alexandrin (12 syllabes) comporte une césure principale qui le divise en deux hémistiches.",
-    "Les figures de son (allitération, assonance) renforcent la musicalité et la charge émotive du texte.",
-    "La Négritude réinvente la poésie en y insufflant les rythmes de l'oralité africaine et une thématique de résistance.",
-    "La métaphore et la synesthésie permettent de créer des ponts entre l'homme et l'univers.",
-    "Le commentaire composé en poésie exige d'analyser conjointement la forme (le signifiant) et le fond (le signifié)."
+    "En poésie, la forme crée le sens : toujours relier mètre, rythme, sonorités (allitérations, assonances) et images à l'interprétation.",
+    "Versification classique : alexandrin (12 syllabes, césure 6/6), rimes plates (AABB), croisées (ABAB) ou embrassées (ABBA), rejet et enjambement.",
+    "Évolution française : romantisme lyrique et prophétique (Hugo, Lamartine), modernité du Spleen et des Correspondances (Baudelaire), musique (Verlaine), voyance (Rimbaud), vers libre (Apollinaire, Éluard).",
+    "Oralité africaine : la poésie négro-africaine puise dans la parole du griot, le souffle, le rythme et les instruments traditionnels (kora, khalam, tam-tam).",
+    "Léopold Sédar Senghor : verset ample, royaume d'enfance et beauté noire (Chants d'ombre, 1945), hommage aux tirailleurs et humanisme (Hosties noires, 1948).",
+    "Birago Diop (« Souffles ») : poésie sacrée et animiste célébrant la présence des ancêtres dans les éléments naturels.",
+    "David Diop (Coups de pilon, 1956) : vers libre nerveux, anadiploses et satire anticoloniale vibrante (« Afrique », « Les Vautours »).",
+    "Dissertation BAC : le grand poème dépasse l'opposition entre lyrisme intime et parole communautaire en faisant de la voix singulière un chant universel."
   ],
   "lexique": [
     {
       "terme": "Alexandrin",
-      "definition": "Vers français de douze syllabes, dominant dans la poésie classique et romantique."
+      "definition": "Vers de douze syllabes, généralement divisé en deux hémistiches de six syllabes par une césure médiane."
     },
     {
       "terme": "Césure",
-      "definition": "Coupe principale qui divise un vers en deux parties égales ou inégales."
+      "definition": "Pause rythmique principale à l'intérieur d'un vers long (après la 6e syllabe dans l'alexandrin classique)."
     },
     {
-      "terme": "Assonance",
-      "definition": "Répétition d'un même son voyelle dans un groupe de mots."
+      "terme": "Enjambement / Rejet",
+      "definition": "Débordement de la phrase d'un vers sur le suivant ; le rejet isole un élément bref en début de vers suivant pour le mettre en relief."
     },
     {
-      "terme": "Allitération",
-      "definition": "Répétition d'un même son consonne pour créer un effet musical ou expressif."
+      "terme": "Allitération / Assonance",
+      "definition": "Répétition expressive d'un même son consonantique (allitération) ou vocalique (assonance) créant une harmonie imitative ou suggestive."
     },
     {
-      "terme": "Négritude",
-      "definition": "Mouvement littéraire et politique de valorisation de l'identité noire et de résistance à l'assimilation."
+      "terme": "Verset",
+      "definition": "Longue unité rythmique non soumise au décompte syllabique fixe, calquée sur le souffle de la voix (utilisée par Claudel et Senghor)."
     },
     {
-      "terme": "Enjambement",
-      "definition": "Procédé métrique où la phrase syntaxique déborde sur le vers suivant."
+      "terme": "Anadiplose",
+      "definition": "Figure de répétition qui reprend au début d'une proposition ou d'un vers le dernier mot du vers précédent (ex. David Diop dans « Afrique »)."
+    },
+    {
+      "terme": "Lyrisme",
+      "definition": "Registre poétique centré sur l'expression musicale des sentiments personnels (amour, deuil, nostalgie, joie, révolte)."
+    },
+    {
+      "terme": "Synesthésie",
+      "definition": "Association poétique de sensations relevant de sens différents (vue, ouïe, odorat, toucher), centrale dans les « Correspondances » de Baudelaire."
+    },
+    {
+      "terme": "Oralité",
+      "definition": "Ensemble des procédés issus de la tradition parlée et chantée (apostrophes, refrains, rythmes percussifs, accompagnement musical) intégrés au texte écrit."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Versification",
+      "front": "Quelle est la différence entre enjambement, rejet et contre-rejet ?",
+      "back": "L'enjambement fait déborder la phrase sur le vers suivant ; le rejet isole un court groupe au début du vers suivant ; le contre-rejet lance un court groupe à la fin du vers précédent."
+    },
+    {
+      "tag": "Poésie française",
+      "front": "Comment Charles Baudelaire renouvelle-t-il la poésie dans Les Fleurs du mal (1857) ?",
+      "back": "Il explore la tension entre Spleen et Idéal, tire la beauté de la laideur moderne, développe les « Correspondances » (synesthésies) et inaugure le poème en prose."
+    },
+    {
+      "tag": "Poésie africaine",
+      "front": "Quels traits caractérisent l'esthétique poétique de Léopold Sédar Senghor ?",
+      "back": "Le verset ample rythmé comme la parole orale, la référence aux instruments africains (kora, khalam), les images analogiques et l'alliance entre enracinement et ouverture humaniste."
+    },
+    {
+      "tag": "Sacralité",
+      "front": "Que signifie le refrain « Ceux qui sont morts ne sont jamais partis » dans « Souffles » de Birago Diop ?",
+      "back": "Il traduit la cosmogonie négro-africaine selon laquelle les ancêtres demeurent présents dans le feu, l'eau, le vent et les arbres, guidant les vivants."
+    },
+    {
+      "tag": "Engagement",
+      "front": "En quoi le style de David Diop (Coups de pilon) se distingue-t-il de celui de Senghor ?",
+      "back": "David Diop emploie un vers libre court, haletant, satirique et percutant (anadiploses, imprécations) au service d'une rupture anticoloniale radicale."
+    },
+    {
+      "tag": "Méthode BAC",
+      "front": "Quelle est la règle d'or pour commenter un procédé poétique au Baccalauréat ?",
+      "back": "Toujours lier forme et sens : nommer le procédé exact, citer le vers entre guillemets et expliquer l'effet produit (émotion, rythme, portée symbolique ou politique)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre explore l'esthétique poétique à travers l'étude de la versification, du rythme et des sonorités, en comparant la tradition classique française et la poésie engagée de la Négritude."
+  }
 }

@@ -6,255 +6,442 @@
   "numero_chapitre": 3,
   "titre_chapitre": "Esthétique des genres : le roman (français et africain)",
   "duree_heures": 8,
+  "partie": "Partie I — Mouvements et esthétique des genres",
+  "resume_court": "Genre protéiforme par excellence, le roman explore la société et la conscience humaine. Ce chapitre maîtrise les outils narratologiques (narrateur, focalisations, temps, paroles rapportées) et compare les grandes trajectoires du roman français (Balzac, Flaubert, Zola) et du roman africain (Cheikh Hamidou Kane, Sembène Ousmane, Mariama Bâ, Aminata Sow Fall, Ahmadou Kourouma).",
   "objectifs_pedagogiques": [
-    "Analyser la structure narrative d’un roman en maîtrisant les notions de narrateur, de focalisations et de temporalité",
-    "Connaître l’évolution du roman français à travers ses grands mouvements esthétiques",
-    "Retracer l’évolution historique et thématique du roman africain, de la contestation anticoloniale aux désenchantements post-indépendances",
-    "S'approprier la méthodologie de l'épreuve de contraction de texte et de dissertation littéraire"
+    "Maîtriser avec précision les outils d'analyse romanesque : instances narratives, focalisations, temporalité, paroles rapportées et statut du personnage",
+    "Retracer les grandes esthétiques du roman français (réalisme de Balzac et Flaubert, naturalisme de Zola, renouvellements du XXe siècle)",
+    "Analyser les grandes étapes du roman africain : identité et choc colonial (Cheikh Hamidou Kane, Sembène Ousmane), désenchantement des indépendances (Ahmadou Kourouma, Aminata Sow Fall) et voix féminines (Mariama Bâ)",
+    "Exploiter l'esthétique romanesque dans une dissertation littéraire et un commentaire composé conformes au Baccalauréat sénégalais (séries L et S)"
   ],
   "prerequis": [
-    "Maîtrise des genres littéraires fondamentaux (théâtre, poésie, roman)",
-    "Connaissance des figures de style de base et de l'analyse linéaire",
-    "Notions d'histoire littéraire occidentale et de l'histoire coloniale africaine"
+    "Connaissance de la structure d'un récit (schéma narratif, incipit, péripéties, dénouement)",
+    "Distinction de base entre auteur, narrateur et personnage",
+    "Repères historiques sur le XIXe siècle européen et sur la colonisation et les indépendances africaines"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle focalisation limite la perception du récit aux pensées, aux sentiments et au champ de vision d'un seul personnage ?",
+      "options": [
+        "La focalisation zéro",
+        "La focalisation interne",
+        "La focalisation externe",
+        "La focalisation omnisciente"
+      ],
+      "correctIndex": 1,
+      "explanation": "En focalisation interne (Narrateur = Personnage), le lecteur découvre les événements à travers le prisme subjectif de la conscience d'un personnage."
+    },
+    {
+      "question": "Quel roman de Sembène Ousmane (1960) retrace la grande grève des cheminots du Dakar-Niger en 1947-1948 ?",
+      "options": [
+        "L'Aventure ambiguë",
+        "Les Bouts de bois de Dieu",
+        "La Grève des bàttu",
+        "Les Soleils des indépendances"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Bouts de bois de Dieu (1960) de Sembène Ousmane est une fresque épique et sociale de la grève historique des cheminots entre Dakar, Thiès et Bamako."
+    },
+    {
+      "question": "Quel procédé narratif utilise Mariama Bâ dans Une si longue lettre (1979) ?",
+      "options": [
+        "Le roman policier à énigme",
+        "Le roman épistolaire (une longue lettre-journal écrite par Ramatoulaye à son amie Aïssatou)",
+        "La narration exclusivement en focalisation externe",
+        "Le monologue absurde sans destinataire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une si longue lettre prend la forme d'une longue lettre rédigée par Ramatoulaye pendant sa période de viduité à Dakar, adressée à sa confidente Aïssatou."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Outils d’analyse romanesque",
+      "titre": "1. Architecture du récit : narrateur, focalisations, temps et paroles rapportées",
       "explication_complete": [
-        "L'étude du genre romanesque exige la maîtrise d'un outillage critique rigoureux permettant de disséquer l'architecture d'une œuvre de fiction. Le pacte romanesque, tel que défini par Philippe Lejeune, distingue la fiction de l'autobiographie, même si le roman puise constamment dans le réel.",
-        "La voix narrative constitue le premier pilier de l'analyse. Il convient de ne jamais assimiler l'auteur (l'écrivain réel) au narrateur (l'instance fictive qui prend en charge le récit). Le narrateur peut être extradiégétique (absent de l'histoire qu'il raconte, souvent à la troisième personne) ou intradiégétique (personnage impliqué dans l'histoire, recourant à la première personne).",
-        "La focalisation, ou perspective narrative, détermine le filtre à travers lequel le lecteur perçoit les événements. La focalisation zéro (ou omnisciente) offre une vision surplombante où le narrateur sait tout des personnages. La focalisation interne restreint le champ de vision à la conscience d'un personnage particulier. Enfin, la focalisation externe adopte la neutralité d'une caméra, décrivant uniquement les faits extérieurs sans accès aux pensées.",
-        "Le temps romanesque se divise en temps de l'histoire (la chronologie des événements) et temps du récit (l'ordre textuel). Les anachronismes structurants se manifestent par des analepses (retours en arrière) et des prolepses (anticipations), tandis que la vitesse du récit module le rythme par la pause, la scène, le sommaire ou l'ellipse."
+        "L'analyse scientifique du roman repose sur la narratologie (Gérard Genette). La règle fondatrice consiste à ne jamais confondre l'auteur (personne réelle ayant écrit le livre), le narrateur (instance fictive qui raconte l'histoire) et le personnage (être de papier qui agit dans l'intrigue). Le narrateur est dit extradiégétique-hétérodiégétique lorsqu'il est extérieur à l'histoire qu'il raconte à la troisième personne (comme chez Balzac ou Zola), et intradiégétique ou homodiégétique lorsqu'il est lui-même personnage du récit à la première personne (comme Ramatoulaye dans Une si longue lettre de Mariama Bâ).",
+        "La focalisation (ou point de vue) détermine qui perçoit la scène. Dans la focalisation zéro (dite omnisciente), le narrateur en sait plus que tous les personnages : il connaît leurs pensées secrètes, leur passé et leur avenir (Balzac décrivant la pension Vauquer dans Le Père Goriot). Dans la focalisation interne, le récit épouse la conscience d'un personnage précis, rendant sensibles ses illusions ou ses angoisses (Emma Bovary chez Flaubert, Samba Diallo chez Cheikh Hamidou Kane). Dans la focalisation externe, le narrateur agit comme une caméra neutre qui observe les gestes et les paroles de l'extérieur sans accès aux pensées, créant mystère ou effet d'étrangeté.",
+        "La temporalité romanesque distingue le temps de l'histoire (chronologie réelle des faits) du temps du récit (ordre et durée dans le texte). Le romancier joue sur l'ordre par des analepses (retours en arrière, comme les souvenirs de jeunesse de Ramatoulaye) et des prolepses (anticipations). Il module le rythme par quatre vitesses : la pause descriptive (le temps de l'histoire s'arrête pour décrire un lieu), la scène (dialogue en temps réel), le sommaire (résumé rapide de plusieurs mois ou années) et l'ellipse (saut temporel passé sous silence).",
+        "Enfin, l'étude des paroles et pensées rapportées révèle la subtilité psychologique du roman : le discours direct restitue fidèlement les voix (vivacité dramatique), le discours indirect intègre les propos dans la syntaxe du narrateur, et le discours indirect libre — maîtrisé à la perfection par Gustave Flaubert dans Madame Bovary et par Émile Zola — fusionne sans guillemets ni verbe introducteur la voix du narrateur et les pensées intimes du personnage, favorisant soit l'empathie soit une ironie mordante."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Distinction fondamentale de l'énonciation romanesque",
-          "contenu": "Ne confondez jamais l'Auteur (personne réelle), le Narrateur (voix fictive) et le Personnage (agent de l'intrigue). Un narrateur à la première personne n'est pas nécessairement l'auteur de l'œuvre.",
-          "conclusion": "L'analyse doit toujours préciser le statut exact du narrateur avant d'aborder la focalisation."
+          "titre": "Les trois focalisations selon Gérard Genette",
+          "contenu": "Focalisation zéro (omnisciente) : Narrateur > Personnage. Focalisation interne : Narrateur = Personnage. Focalisation externe : Narrateur < Personnage. Un même roman peut alterner plusieurs focalisations au sein d'un seul chapitre pour varier les effets de vérité."
         },
         {
           "type": "METHODE",
-          "titre": "Comment identifier la focalisation dans un texte",
-          "contenu": "Posez-vous la question : qui perçoit ? Si le narrateur en sait plus que les personnages, il s'agit de la focalisation zéro. Si le narrateur en sait autant qu'un personnage unique, c'est la focalisation interne. Si le narrateur en sait moins et se limite aux apparences, c'est la focalisation externe."
+          "titre": "Repérer le discours indirect libre dans un extrait",
+          "contenu": "Cherchez l'absence de guillemets et de verbe introducteur (« il dit que »), combinée à l'imparfait ou au conditionnel, aux pronoms de 3e personne et aux marques d'oralité ou d'émotion propres au personnage (points d'exclamation, interrogations directes, lexique familier). Exemple type chez Flaubert : « Elle songeait parfois que c'étaient là pourtant les plus beaux jours de sa vie, la lune de miel, comme on disait. »"
         }
       ],
-      "formules": [
-        "Vitesse du récit = Temps du récit / Temps de l'histoire",
-        "Focalisation = Choix de la restriction ou de l'élargissement du point de vue"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Roman social et polyphonie",
+      "titre": "2. Le roman français : du miroir réaliste à la crise du personnage",
       "explication_complete": [
-        "Le roman du XIXe siècle français, illustré par Honoré de Balzac et Émile Zola, se fait le miroir des mutations de la société bourgeoise et industrielle. Balzac, avec La Comédie humaine, ambitionne de faire concurrence à l'état civil en dressant un inventaire exhaustif des mœurs et des passions. Zola, chef de file du naturalisme, applique la méthode expérimentale au roman, montrant comment le milieu et l'hérédité déterminent la destinée humaine.",
-        "La polyphonie, concept théorisé par Mikhaïl Bakhtine, désigne la pluralité des voix et des consciences autonomes au sein d'un même roman, sans qu'aucune voix auctoriale ne vienne totalement étouffer les autres. Dans le roman moderne, le personnage n'est plus un simple type social figé, mais une conscience en crise.",
-        "Albert Camus, dans L'Étranger ou La Peste, renouvelle l'esthétique romanesque par l'écriture blanche, un style neutre et dépouillé qui traduit l'absurdité de la condition humaine. Le roman devient alors le lieu privilégié d'une interrogation philosophique et existentielle.",
-        "Le roman africain s'inscrit dans cette dynamique d'exploration sociale, mais en subordonnant d'abord l'esthétique aux impératifs de la lutte anticoloniale. Il passe d'une fonction de témoignage militant à une critique acerbe des dérives des régimes post-indépendances."
+        "Si le roman existe depuis le Moyen Âge et s'illustre au XVIIe siècle (La Princesse de Clèves de Madame de La Fayette) puis au XVIIIe siècle (roman épistolaire et philosophique), c'est au XIXe siècle qu'il devient le genre roi. Honoré de Balzac conçoit La Comédie humaine comme une fresque totale destinée à « faire concurrence à l'état civil ». Dans Le Père Goriot (1835) ou Eugénie Grandet, les descriptions minutieuses des lieux (la pension Vauquer) reflètent directement la condition sociale et morale des habitants : le milieu explique l'individu, et l'argent règne en maître sur la société parisienne.",
+        "Gustave Flaubert approfondit le réalisme tout en le soumettant à une exigence stylistique absolue (le « mot juste » et l'impersonnalité du narrateur). Dans Madame Bovary (1857), il dissèque le bovarysme — cet écart douloureux entre les rêves romanesques nourris par les lectures et la médiocrité grise de la vie provinciale — en utilisant le discours indirect libre pour osciller constamment entre compassion et ironie critique. Stendhal (Le Rouge et le Noir, 1830) avait déjà comparé le roman à « un miroir qu'on promène le long d'un chemin », mêlant analyse psychologique aiguë et satire politique.",
+        "Dans le dernier tiers du XIXe siècle, Émile Zola fonde le naturalisme, qui applique au roman les méthodes des sciences expérimentales et les théories de l'hérédité et du déterminisme social. Dans le cycle des Rougon-Macquart — et particulièrement dans Germinal (1885), consacré à une grève ouvrière dans les mines du Nord —, Zola documente minutieusement le travail ouvrier, fait de la foule un personnage collectif et élève la misère sociale à la dimension du mythe épique (la mine du Voreux comparée à un monstre dévorant les hommes).",
+        "Au XXe siècle, le roman français remet en cause les certitudes du réalisme balzacien. Marcel Proust explore la mémoire involontaire (À la recherche du temps perdu), André Malraux et Albert Camus (L'Étranger, 1942 ; La Peste, 1947) interrogent l'absurde et la solidarité humaine, tandis que le Nouveau Roman des années 1950 (Alain Robbe-Grillet, Nathalie Sarraute) proclame l'« ère du soupçon » envers le personnage traditionnel et l'intrigue linéaire."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'analyse de la polyphonie chez Balzac",
-          "contenu": "Dans Le Père Goriot, Balzac fait s'entcroiser des registres de langue et des visions du monde radicalement opposés : le cynisme de Vautrin, la naïveté sacrificielle de Goriot et l'ambition dévorante de Rastignac. Cette confrontation de discours caractérise la structure polyphonique du roman réaliste.",
-          "conclusion": "Le sens du roman naît de la confrontation dialectique de ces voix et non d'une morale assénée par le narrateur."
+          "titre": "Réalisme balzacien vs Naturalisme zolien",
+          "contenu": "Balzac (Le Père Goriot) s'intéresse à l'ascension sociale, aux passions et à la bourgeoisie parisienne à travers des types sociaux forts (Rastignac, Vautrin, Goriot). Zola (Germinal) prolonge le réalisme en y ajoutant le poids scientifique de l'hérédité, l'enquête quasi journalistique sur le prolétariat ouvrier et une puissance visionnaire qui rapproche Germinal des Bouts de bois de Dieu de Sembène Ousmane."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent en dissertation",
-          "contenu": "Réduire le roman réaliste à un simple reportage photographique ou journalistique est une erreur majeure. Le réalisme est une construction esthétique et stylistique, non une simple copie conforme du réel."
+          "titre": "Le réalisme n'est jamais une copie photographique",
+          "contenu": "Comme le rappelle Guy de Maupassant dans la préface de Pierre et Jean (1888), le romancier réaliste ne copie pas tout le réel : il choisit, organise et compose pour créer « l'illusion complète du vrai ». Le réalisme est donc une esthétique construite, pas une simple transcription brute."
         }
       ],
-      "formules": [
-        "Polyphonie = Pluralité des voix autonomes et dialogisme",
-        "Naturalisme = Réalisme + Déterminisme scientifique et biologique"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Évolution du roman africain : de la contestation aux désenchantements",
+      "titre": "3. Le roman africain de l'époque coloniale : identité, foi et lutte sociale",
       "explication_complete": [
-        "L'émergence du roman africain d'expression française s'affirme au milieu du XXe siècle, portée par la prise de conscience anticoloniale et le mouvement de la Négritude. Les premières œuvres ont une fonction essentiellement contestataire et ethnographique.",
-        "L'Aventure ambigüe de Cheikh Hamidou Kane (1961) marque un tournant philosophique et métaphysique majeur. Le roman explore le déchirement de l'Afrique tiraillée entre la civilisation traditionnelle spirituelle (la dialectique de la terre et de l'Islam) et la modernité technique occidentale matérialiste incarnée par l'école européenne.",
-        "Avec les indépendances, le roman africain subit une mutation thématique profonde. Les écrivains troquent la critique du colonisateur blanc contre la dénonciation des dictatures nationales, de la corruption endémique et des désillusions du peuple. C'est l'ère du roman des désenchantements, illustré par Ahmadou Kourouma avec Les Soleils des indépendances ou Sembène Ousmane avec Xala.",
-        "Sur le plan formel, ces romanciers subvertissent la langue française académique en y greffant les rythmes, les proverbes et la syntaxe des langues maternelles (wolof, malinké, wolof, etc.), créant ainsi une esthétique hybride et authentiquement novatrice."
+        "Apparu dans les années 1920-1950 et épanoui à la veille des indépendances, le roman africain francophone s'empare du genre romanesque pour témoigner de l'intérieur des bouleversements imposés par la colonisation. Deux chefs-d'œuvre sénégalais inscrits au cœur du programme de Terminale illustrent magistralement deux faces complémentaires de cette période : le drame spirituel et identitaire chez Cheikh Hamidou Kane, et l'épopée sociale et collective chez Sembène Ousmane.",
+        "Dans L'Aventure ambiguë (1961), Cheikh Hamidou Kane raconte le destin tragique de Samba Diallo, jeune noble peul du pays des Diallobé. D'abord formé à l'école coranique par le Maître Thierno dans l'exigence mystique de l'absolu, l'enfant est envoyé à « l'école nouvelle » (l'école coloniale française) sur décision de la Grande Royale, qui prononce une phrase célèbre : il faut aller apprendre chez les colonisateurs « l'art de vaincre sans avoir raison ». Envoyé à Paris pour étudier la philosophie, Samba Diallo se retrouve déchiré entre deux univers — la spiritualité du Foyer Ardent et le matérialisme rationaliste occidental — jusqu'à perdre sa plénitude intérieure et trouver une mort symbolique sous les coups du Fou à son retour au pays.",
+        "Dans Les Bouts de bois de Dieu (1960), Sembène Ousmane adopte une esthétique tout autre, proche du réalisme épique et social de Germinal d'Émile Zola. Le roman relate la grève historique des cheminots du Dakar-Niger (1947-1948) qui paralyse le réseau de Dakar à Bamako en passant par Thiès. Il n'y a pas ici de héros solitaire : le véritable protagoniste est le peuple en lutte (Bakayoko, le stratège syndical, mais surtout les femmes — Penda, Ramatoulaye, Maimouna l'aveugle — dont la marche héroïque de Thiès à Dakar renverse les rapports de pouvoir coloniaux et patriarcaux).",
+        "À ces deux sommets s'ajoutent les romans satiriques de la dénonciation coloniale comme Une vie de boy (1956) de Ferdinand Oyono ou Le Pauvre Christ de Bomba (1956) de Mongo Beti, qui utilisent l'ironie et le regard naïf d'un jeune narrateur pour dévoiler l'hypocrisie de l'administration et de la mission coloniale."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La rupture esthétique post-indépendance",
-          "contenu": "La littérature africaine passe d'une esthétique de la revendication identitaire (reconnaissance de l'humanité du Noir) à une esthétique de l'autocritique politique et sociale.",
-          "conclusion": "Le romancier se fait le porte-parole des sans-voix et le gardien de la mémoire collective."
+          "titre": "Deux voies majeures du roman africain anticolonial",
+          "contenu": "1. La voie philosophique et identitaire (Cheikh Hamidou Kane, L'Aventure ambiguë) : tragédie intérieure de l'acculturation et du dialogue difficile entre tradition spirituelle et modernité occidentale. 2. La voie réaliste, sociale et épique (Sembène Ousmane, Les Bouts de bois de Dieu) : lutte collective, syndicalisme et émancipation des femmes face à l'exploitation coloniale."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser l'hybridation linguistique",
-          "contenu": "Repérez les calques syntaxiques, les expressions vernaculaires et les proverbes intégrés dans le texte romanesque. Expliquez en quoi cette décantation de la langue française enrichit la portée littéraire et culturelle de l'œuvre."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La parole de la Grande Royale dans L'Aventure ambiguë",
+          "contenu": "En déclarant devant l'assemblée des Diallobé que « l'école où je pousse nos enfants tuera en eux ce qu'aujourd'hui nous aimons et conservons avec soin », la Grande Royale formule tout le paradoxe tragique de la modernité coloniale : accepter une part de perte culturelle pour éviter la disparition totale du peuple."
         }
       ],
-      "formules": [
-        "Roman anticolonial = Témoignage + Revendication identitaire",
-        "Roman post-indépendance = Contestation politique + Hybridation stylistique"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Le roman africain postcolonial : désenchantement, satire et voix féminines",
+      "explication_complete": [
+        "Après 1960, l'euphorie des indépendances laisse rapidement place à la désillusion face aux dérives autoritaires, à la corruption des nouvelles élites et à la persistance des injustices sociales. Le roman africain opère alors un tournant critique majeur, inauguré en 1968 par Les Soleils des indépendances d'Ahmadou Kourouma. À travers la déchéance du prince malinké Fama Doumbouya, réduit à mendier dans la République de la Côte des Ébènes, Kourouma invente une langue révolutionnaire qui « malinkise » le français, mêlant proverbes, oralité truculente et ironie féroce.",
+        "Au Sénégal, cette critique sociale postcoloniale trouve deux voix féminines majeures d'une portée internationale. En 1979, Aminata Sow Fall publie La Grève des bàttu (couronné par le Grand Prix littéraire d'Afrique noire). Sous la forme d'une fable satirique percutante, le roman raconte comment Mour Ndiaye, directeur de la Salubrité publique qui rêve de devenir vice-président, fait chasser les mendiants (les boroom bàttu) des rues de Dakar pour plaire aux touristes. Mais les mendiants, menés par la lucide Salla Niang, décident de faire grève et de refuser les aumônes : or, selon le marabout Kéba/Sérigne Birama, Mour Ndiaye doit impérativement distribuer un sacrifice aux pauvres pour accéder au pouvoir. Le roman dénonce ainsi l'hypocrisie des puissants, qui ont besoin des pauvres pour acheter leur propre salut social et religieux.",
+        "La même année, en 1979, Mariama Bâ révolutionne les lettres africaines avec Une si longue lettre (Prix Noma). Dans cette confession épistolaire adressée par l'institutrice dakaroise Ramatoulaye à son amie d'enfance Aïssatou, l'auteure met en scène deux trajectoires féminines face à la polygamie et à la trahison conjugale : tandis qu'Aïssatou choisit la rupture radicale et l'exil aux États-Unis après le remariage de Mawdo Bâ, Ramatoulaye choisit de rester fidèle à son foyer malgré la blessure infligée par Modou Fall qui épouse la jeune Binetou, camarade de classe de sa propre fille. Sans rejeter l'islam ni la culture sénégalaise, Mariama Bâ plaide pour l'instruction, la dignité et la liberté de choix des femmes.",
+        "Ainsi, de Balzac et Zola à Cheikh Hamidou Kane, Sembène Ousmane, Kourouma, Aminata Sow Fall et Mariama Bâ, le roman s'impose comme un laboratoire irremplaçable de lucidité : il donne à voir les conflits d'une époque, fait entendre les voix marginalisées et invite le lecteur à interroger sa propre société."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Exploiter les romans sénégalais en dissertation au BAC",
+          "contenu": "Constituez-vous un répertoire précis de scènes clés : la mort de Samba Diallo et le débat avec la Grande Royale (Kane), la marche des femmes de Thiès à Dakar (Sembène Ousmane), le refus des aumônes organisé par Salla Niang face à Mour Ndiaye (Aminata Sow Fall), le contraste entre Ramatoulaye et Aïssatou face à la polygamie (Mariama Bâ)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Fonctions majeures du roman",
+          "contenu": "Le roman remplit conjointement quatre fonctions essentielles à mobiliser dans vos plans : (1) fonction réaliste et documentaire (miroir social), (2) fonction psychologique et existentielle (exploration de la conscience), (3) fonction critique et engagée (satire, dénonciation), (4) fonction esthétique et ludique (plaisir du récit et renouvellement du langage)."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des focalisations romanesques",
-      "enonce": "Soit l'extrait suivant inspiré d'un roman sénégalais contemporain : 'Mamadou traversa le marché Kermel d'un pas décidé. Il ignorait que derrière l'étal de poisson, son créancier l'observait avec un sourire narquois. Les étalages croulaient sous les mangues et le vacarme assourdissant des marchands ambulants couvrait ses pensées.' Déterminez la focalisation de cet extrait en justifiant votre réponse à l'aide d'indices précis.",
+      "titre": "Identifier narrateur, focalisation et discours rapporté",
+      "enonce": "Lisez les trois courts extraits suivants et précisez pour chacun : (a) le statut du narrateur, (b) la focalisation dominante, (c) le procédé de parole ou pensée rapportée.\n1. « Cette pension appartient à madame Vauquer, née de Conflans. C'est une vieille femme qui, depuis quarante ans, tient à Paris une pension bourgeoise... Toute sa personne explique la pension, comme la pension implique sa personne. » (Balzac, Le Père Goriot).\n2. « Aïssatou, mon amie, je t'écris ce cahier, point d'appui dans mon désarroi : notre longue pratique m'a enseigné que la confidence noie la douleur. » (Mariama Bâ, Une si longue lettre).\n3. « Pourquoi donc s'était-elle mariée ? Elle songeait parfois que c'étaient là pourtant les plus beaux jours de sa vie, la lune de miel, comme on disait. » (Flaubert, Madame Bovary).",
       "corrige_etapes": [
-        "Étape 1 : Analyser la quantité d'informations détenue par le narrateur par rapport aux personnages.",
-        "Étape 2 : Constater que le narrateur sait que Mamadou ignore la présence de son créancier ('Il ignorait que...'), ce qu'aucun des personnages ne peut percevoir visuellement à cet instant précis.",
-        "Étape 3 : Conclure qu'il s'agit d'une focalisation zéro (ou omnisciente), car le narrateur surplombe la scène et pénètre la conscience du personnage tout en décrivant le décor extérieur."
+        "1. Balzac : narrateur extérieur (hétérodiégétique, 3e personne) ; focalisation zéro (omnisciente : le narrateur connaît le passé de Mme Vauquer et formule un jugement synthétique sur le lien milieu/personnage) ; récit pur avec commentaire auctorial.",
+        "2. Mariama Bâ : narratrice personnage (homodiégétique, 1re personne, Ramatoulaye) s'adressant à une narrataire (Aïssatou) ; focalisation interne assumée (accès direct à son « désarroi ») ; forme épistolaire / discours direct écrit.",
+        "3. Flaubert : narrateur extérieur (3e personne) ; focalisation interne sur la conscience d'Emma Bovary ; discours indirect libre (« Pourquoi donc s'était-elle mariée ? » sans guillemets, à la 3e personne et au plus-que-parfait, mêlant la voix d'Emma et l'ironie discrète du narrateur)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Analyse du temps du récit et vitesse narrative",
-      "enonce": "Dans un roman de Sembène Ousmane, un chapitre entier est consacré à la description minutieuse d'une réunion syndicale qui dure exactement vingt minutes dans l'histoire, tandis que le chapitre suivant expédie en une seule phrase dix années de transition politique. Nommez les procédés de vitesse narrative utilisés et expliquez leur portée littéraire.",
+      "titre": "Analyser la vitesse du récit (pause, scène, sommaire, ellipse)",
+      "enonce": "Expliquez la différence entre pause descriptive, scène, sommaire et ellipse, puis indiquez quel effet romanesque produit chacun de ces quatre rythmes dans un roman réaliste ou africain de votre choix.",
       "corrige_etapes": [
-        "Étape 1 : Identifier le premier procédé où le temps du récit est supérieur au temps de l'histoire (étirement de la durée) : il s'agit de la scène (ralentissement ou description analytique).",
-        "Étape 2 : Identifier le second procédé où un vaste laps de temps est résumé en une fraction de texte : il s'agit de l'ellipse narrative.",
-        "Étape 3 : Expliquer la portée : la scène donne de l'intensité dramatique à la lutte sociale de l'union des travailleurs, tandis que l'ellipse permet d'écarter les longueurs inutiles pour se concentrer sur les moments charnières de l'intrigue."
+        "Pause descriptive (temps du récit > temps de l'histoire = 0) : ralentit l'action pour ancrer le décor et révéler la psychologie ou la classe sociale des personnages (ex. la description de la pension Vauquer dans Le Père Goriot).",
+        "Scène (temps du récit = temps de l'histoire) : généralement un dialogue qui rend l'action vivante et dramatique (ex. les assemblées des cheminots ou la confrontation des femmes dans Les Bouts de bois de Dieu).",
+        "Sommaire (temps du récit < temps de l'histoire) : résume en quelques lignes plusieurs mois ou années pour faire avancer l'intrigue vers les crises majeures (ex. le résumé des années de mariage heureux de Ramatoulaye avant la trahison de Modou dans Une si longue lettre).",
+        "Ellipse (temps du récit = 0) : passe sous silence une période entière pour créer un choc, un suspense ou marquer une rupture brutale dans la vie d'un personnage."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "La fonction sociale du roman réaliste et naturaliste",
-      "enonce": "En vous appuyant sur vos connaissances des littératures française et africaine, rédigez un paragraphe argumenté montrant en quoi le roman peut constituer une arme redoutable de critique sociale et politique.",
+      "titre": "Comparer la représentation de la grève chez Zola et Sembène Ousmane",
+      "enonce": "Germinal (Émile Zola, 1885) et Les Bouts de bois de Dieu (Sembène Ousmane, 1960) mettent tous deux en scène une grande grève ouvrière.\nMontrez en trois points structurés ce qui rapproche ces deux fresques sociales et ce qui fait l'originalité propre du roman de Sembène Ousmane.",
       "corrige_etapes": [
-        "Étape 1 : Formuler une introduction partielle affirmant que le roman n'est pas un simple divertissement mais un laboratoire des mœurs.",
-        "Étape 2 : Convoquer l'exemple du naturalisme français (Zola dans Germinal) qui expose la misère ouvrière pour exiger des réformes.",
-        "Étape 3 : Élargir au roman africain post-colonial (Kourouma dans Les Soleils des indépendances) qui dénonce l'arbitraire du pouvoir autoritaire et la paupérisation des masses.",
-        "Étape 4 : Conclure sur la permanence de la fonction cathartique et subversive du roman à travers les âges."
+        "1. Des points communs puissants : refus du héros individuel unique au profit d'un personnage collectif (les mineurs du Nord / les cheminots du Dakar-Niger), peinture réaliste et sans fard de la faim et de la répression, et souffle épique qui grandit le combat des humbles.",
+        "2. L'originalité anticoloniale de Sembène Ousmane : la lutte des classes se double chez lui d'une lutte raciale et anticoloniale contre les dirigeants blancs de la régie (Dejean, Isnard) qui refusent aux Africains les mêmes droits qu'aux ouvriers français.",
+        "3. Le rôle émancipateur inédit des femmes africaines : à travers Ramatoulaye, Penda et Maimouna, Sembène Ousmane montre que la grève transforme de l'intérieur la société africaine en faisant des femmes des actrices politiques à part entière (la marche de Thiès à Dakar)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation littéraire sur l'évolution du roman africain",
-      "enonce": "Sujet : Un critique littéraire affirmait : 'Le roman africain a troqué sa mission de réhabilitation identitaire contre un réquisitoire sans concession contre les pouvoirs africains post-indépendances.' Dans quelle mesure cette assertion rend-elle compte de l'évolution de la prose romanesque en Afrique francophone ? Rédigez le plan détaillé de cette dissertation.",
+      "type": "Approfondissement",
+      "titre": "Satire et ironie dans le roman postcolonial africain",
+      "enonce": "À partir de La Grève des bàttu d'Aminata Sow Fall et des Soleils des indépendances d'Ahmadou Kourouma, montrez comment l'ironie et la satire permettent au romancier postcolonial de dénoncer les dérives du pouvoir et l'hypocrisie sociale.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le sujet en définissant les deux mouvements : la période coloniale/anticoloniale (Négritude, réhabilitation culturelle) et la période post-coloniale (désenchantements, critique des élites locales).",
-        "Étape 2 : Élaborer la première partie (thèse) : Démontrer que les pionniers ont utilisé le roman comme tribune de légitimation culturelle et de contestation de l'assimilation coloniale (ex: Camara Laye, Cheikh Hamidou Kane).",
-        "Étape 3 : Élaborer la seconde partie (antithèse) : Montrer le basculement thématique vers la satire politique et sociale face aux désillusions des indépendances et aux dictatures (ex: Ahmadou Kourouma, Sembène Ousmane, Sony Labou Tansi).",
-        "Étape 4 : Élaborer la troisième partie (synthèse) : Montrer que ces deux mouvements ne s'excluent pas mais se complètent, constituant une fresque continue de la conscience historique africaine en quête de liberté et de dignité."
+        "Étape 1 (Renversement satirique chez Aminata Sow Fall) : en imaginant une « grève » des mendiants qui prive Mour Ndiaye des pauvres indispensables à son sacrifice propitiatoire, Aminata Sow Fall renverse comiquement la hiérarchie sociale et dévoile l'hypocrisie d'une élite avide qui instrumentalise la religion.",
+        "Étape 2 (Subversion linguistique et tragique chez Kourouma) : par une langue française réinventée à partir du malinké et par la dérision du destin de Fama (prince déchu devenu « vautour » des funérailles), Kourouma fustige la brutalité des partis uniques et la confiscation des indépendances.",
+        "Étape 3 (Portée morale) : loin d'être un simple amusement, le rire satirique éveille l'esprit critique du lecteur et redonne voix aux laissés-pour-compte."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation littéraire (type BAC Sénégal) — Le roman : simple miroir du réel ou instrument de transformation de la société ?",
+      "enonce": "Sujet : Stendhal définissait le roman comme « un miroir qu'on promène le long d'un chemin ». Pourtant, de nombreux romanciers français et africains ne se contentent pas de refléter le monde tel qu'il est : ils cherchent à éveiller les consciences et à transformer la société.\nEn vous appuyant sur des œuvres romanesques précises (françaises et africaines), vous discuterez cette double vocation du roman.",
+      "corrige_etapes": [
+        "Problématique : Le roman doit-il se limiter à observer et refléter fidèlement la réalité sociale, ou sa grandeur réside-t-elle dans sa capacité à critiquer le réel pour ouvrir des chemins d'émancipation ?",
+        "Introduction rédigée : Genre le plus populaire depuis le XIXe siècle, le roman entretient un rapport privilégié avec la réalité humaine et sociale. Dans une formule célèbre du Rouge et le Noir, Stendhal le compare à « un miroir qu'on promène le long d'un chemin », suggérant que le romancier a d'abord pour tâche de refléter fidèlement son époque. Toutefois, de Zola à Sembène Ousmane, de Mariama Bâ à Aminata Sow Fall, l'histoire littéraire montre que le roman dépasse largement le simple constat pour dénoncer les injustices et interpeller la conscience collective. Dès lors, le roman est-il un simple miroir du réel ou un véritable instrument de transformation sociale ? Nous examinerons d'abord sa fonction mimétique et documentaire, avant de montrer comment il devient une arme critique et émancipatrice, pour enfin souligner que c'est par la force de la fiction et de l'art qu'il agit le plus durablement sur les esprits.",
+        "Axe I — Le roman comme miroir lucide des réalités sociales et psychologiques : (1) Le réalisme balzacien peint la société de la Restauration, ses milieux et le règne de l'argent (Le Père Goriot) ; (2) Flaubert scrute avec une précision clinique les désillusions de la province et de la conscience (Madame Bovary) ; (3) Le roman africain offre un témoignage irremplaçable sur les bouleversements historiques et culturels : le déchirement identitaire face à l'école coloniale dans L'Aventure ambiguë de Cheikh Hamidou Kane, ou le quotidien des femmes dakaroises dans Une si longue lettre de Mariama Bâ.",
+        "Axe II — Le roman comme instrument critique de prise de conscience et de changement : (1) Le roman social donne voix aux opprimés et dénonce l'exploitation : Émile Zola dans Germinal révèle la condition inhumaine des mineurs, et Sembène Ousmane dans Les Bouts de bois de Dieu célèbre la solidarité ouvrière et l'émancipation des femmes africaines ; (2) Le roman satirique postcolonial fustige la corruption et l'hypocrisie des élites : Aminata Sow Fall dans La Grève des bàttu et Ahmadou Kourouma dans Les Soleils des indépendances ; (3) Le roman féminin interroge les pesanteurs patriarcales et la polygamie (Mariama Bâ) pour défendre la dignité et la liberté individuelle.",
+        "Axe III — Synthèse : le pouvoir spécifique de la fiction : le roman ne transforme pas la société par des lois ni par des slogans, mais en modifiant le regard du lecteur par l'émotion, l'empathie et l'art du récit. Même le « miroir » stendhalien n'est jamais neutre : choisir ce que l'on montre, c'est déjà juger le monde et inviter à le changer.",
+        "Conclusion rédigée : Ainsi, opposer la fonction de miroir et la vocation transformatrice du roman serait artificiel. En reflétant avec lucidité les contradictions d'une époque — qu'il s'agisse de la misère ouvrière chez Zola, de la lutte anticoloniale chez Sembène Ousmane ou des combats des femmes chez Mariama Bâ —, le romancier oblige la société à se regarder en face. Par la puissance de l'imaginaire et la richesse de ses personnages, le roman demeure l'un des plus sûrs vecteurs d'éveil critique et de progrès humain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire composé (type BAC Sénégal) — Mariama Bâ, Une si longue lettre (1979)",
+      "enonce": "Texte support (extrait adapté de l'ouverture) :\n« Aïssatou,\nJ'ai reçu ton mot. En guise de réponse, j'ouvre ce cahier, point d'appui dans mon désarroi : notre longue pratique m'a enseigné que la confidence noie la douleur.\nTon existence dans ma vie n'est point hasard. Nos grand-mères dont les concessions étaient séparées par une tapade échangeaient journellement des messages. Nos mères se disputaient la garde de nos oncles et tantes. Nous, nous avons usé pagnes et sandales sur le même chemin caillouteux de l'école coranique. Nous avons enfoui, dans les mêmes trous, nos dents de lait, en implorant Fée-Souris de nous les restituer plus belles.\nSi les rêves meurent en traversant les ans et les réalités, je garde intacts mes souvenirs, sel de ma mémoire. »\n(Mariama Bâ, Une si longue lettre, Nouvelles Éditions Africaines, 1979.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment l'écriture épistolaire remplit une fonction thérapeutique face au deuil tout en célébrant une amitié féminine enracinée dans la mémoire culturelle sénégalaise.",
+      "corrige_etapes": [
+        "Introduction : Présentation de Mariama Bâ et de l'importance d'Une si longue lettre (1979), œuvre fondatrice de la littérature féminine sénégalaise. Situation de l'extrait : incipit du roman où Ramatoulaye, frappée par la mort soudaine de son mari Modou Fall, entame une longue lettre-journal adressée à sa meilleure amie Aïssatou. Projet de lecture : montrer comment cet incipit fait de l'écriture épistolaire un refuge contre la souffrance et un hymne à une amitié intergénérationnelle.",
+        "Axe I — Une écriture épistolaire à valeur cathartique et thérapeutique : (1) L'adresse directe et intime dès le premier mot (« Aïssatou ») et l'échange réciproque (« J'ai reçu ton mot. En guise de réponse... ») installent immédiatement le pacte épistolaire ; (2) Les métaphores du soutien et de l'apaisement (« ce cahier, point d'appui dans mon désarroi », « la confidence noie la douleur ») montrent que l'écriture permet de survivre au choc du veuvage et de la trahison conjugale ; (3) Le rythme mesuré et sentencieux de la dernière phrase (« Si les rêves meurent... je garde intacts mes souvenirs, sel de ma mémoire ») oppose la fragilité des illusions à la permanence vitale de la mémoire (« sel » = ce qui conserve et donne saveur).",
+        "Axe II — La célébration d'une amitié féminine enracinée dans l'enfance et la tradition sénégalaise : (1) La profondeur généalogique du lien : trois générations se succèdent dans une progression ternaire et anaphorique (« Nos grand-mères... Nos mères... Nous, nous... »), prouvant que leur amitié « n'est point hasard » ; (2) L'ancrage culturel concret dans le Sénégal traditionnel (« concessions », « tapade », « pagnes et sandales », « école coranique », rituel enfantin de « Fée-Souris » pour les dents de lait) qui confère au texte authenticité et tendresse nostalgique ; (3) Le parallélisme « sur le même chemin caillouteux... dans les mêmes trous » souligne l'identité de destin initiale des deux amies, avant que la vie adulte ne les sépare.",
+        "Conclusion : Synthèse montrant que cet incipit pose déjà les fondations du roman : une parole féminine lucide, pudique et enracinée qui trouve dans l'écriture et la solidarité féminine la force de traverser les épreuves. Ouverture possible vers L'Aventure ambiguë de Cheikh Hamidou Kane pour le thème du souvenir de l'école coranique, ou vers La Grève des bàttu d'Aminata Sow Fall pour la force des figures féminines sénégalaises."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel critique littéraire a formalisé la notion de polyphonie romanesque ?",
+      "question": "Quelle distinction fondamentale la narratologie établit-elle ?",
       "options": [
-        "Roland Barthes",
-        "Mikhaïl Bakhtine",
-        "Gérard Genette",
-        "Philippe Lejeune"
+        "Entre le roman et le poème uniquement",
+        "Entre l'auteur (personne réelle), le narrateur (instance qui raconte) et le personnage",
+        "Entre les chapitres pairs et impairs",
+        "Entre les phrases courtes et les phrases longues"
       ],
       "correctIndex": 1,
-      "explanation": "Mikhaïl Bakhtine est le théoricien de la polyphonie et du dialogisme dans l'analyse du roman, notamment à propos de l'œuvre de Dostoïevski."
+      "explanation": "Même dans un roman à la première personne, le narrateur est une création littéraire distincte de l'auteur réel."
     },
     {
-      "question": "Comment qualifie-t-on une focalisation où le narrateur en sait moins que les personnages et se limite aux faits extérieurs ?",
+      "question": "Dans quelle focalisation le narrateur connaît-il les pensées secrètes, le passé et l'avenir de tous les personnages ?",
       "options": [
-        "Focalisation zéro",
-        "Focalisation interne",
         "Focalisation externe",
-        "Focalisation omnisciente"
+        "Focalisation interne",
+        "Focalisation zéro (omnisciente)",
+        "Focalisation épistolaire"
       ],
       "correctIndex": 2,
-      "explanation": "La focalisation externe se caractérise par la neutralité de la description, semblable à l'objectif d'une caméra."
+      "explanation": "En focalisation zéro, le narrateur surplombe son univers romanesque (Narrateur > Personnages)."
     },
     {
-      "question": "Quel auteur incarne le mouvement naturaliste en France au XIXe siècle ?",
+      "question": "Comment appelle-t-on un retour en arrière dans la chronologie du récit ?",
       "options": [
-        "Honoré de Balzac",
-        "Albert Camus",
-        "Émile Zola",
-        "Gustave Flaubert"
+        "Une prolepse",
+        "Une analepse",
+        "Une ellipse",
+        "Une pause"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'analepse (flash-back) évoque un événement antérieur au moment présent du récit ; la prolepse anticipe un événement futur."
+    },
+    {
+      "question": "Quel romancier français est le maître du discours indirect libre dans Madame Bovary (1857) ?",
+      "options": [
+        "Gustave Flaubert",
+        "Victor Hugo",
+        "Jean-Jacques Rousseau",
+        "Albert Camus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Flaubert utilise magistralement le discours indirect libre pour faire entendre les illusions d'Emma Bovary avec une distance ironique."
+    },
+    {
+      "question": "Quel courant littéraire Émile Zola fonde-t-il avec le cycle des Rougon-Macquart (dont Germinal) ?",
+      "options": [
+        "Le romantisme",
+        "Le surréalisme",
+        "Le naturalisme",
+        "Le classicisme"
       ],
       "correctIndex": 2,
-      "explanation": "Émile Zola est le chef de file du naturalisme, appliquant la méthode expérimentale et l'étude des tares héréditaires au roman."
+      "explanation": "Le naturalisme prolonge le réalisme en intégrant l'observation scientifique, l'hérédité et le déterminisme du milieu social."
     },
     {
-      "question": "Quelle œuvre majeure de Cheikh Hamidou Kane aborde le dilemme de l'acculturation et de l'école occidentale ?",
+      "question": "Quel personnage de L'Aventure ambiguë (Cheikh Hamidou Kane) décide d'envoyer les enfants diallobé à l'école coloniale pour apprendre « l'art de vaincre sans avoir raison » ?",
       "options": [
+        "Le Maître Thierno",
+        "La Grande Royale",
+        "Le Chevalier",
+        "Le Fou"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Grande Royale, sœur du chef des Diallobé, fait preuve d'un pragmatisme tragique en poussant son peuple vers l'école étrangère."
+    },
+    {
+      "question": "Quel est le véritable protagoniste des Bouts de bois de Dieu (1960) de Sembène Ousmane ?",
+      "options": [
+        "Un prince solitaire en exil",
+        "Le peuple collectif des cheminots et des femmes en grève sur la ligne Dakar-Niger",
+        "Un gouverneur colonial français",
+        "Un étudiant à Paris"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sembène Ousmane construit un roman choral où la masse des cheminots et des femmes (Penda, Ramatoulaye, Maimouna) forme le héros collectif."
+    },
+    {
+      "question": "Dans La Grève des bàttu (1979) d'Aminata Sow Fall, pourquoi la grève des mendiants bloque-t-elle l'ambition politique de Mour Ndiaye ?",
+      "options": [
+        "Parce que les mendiants bloquent les trains",
+        "Parce qu'il a besoin d'eux pour distribuer le sacrifice prescrit par son marabout afin d'accéder à la vice-présidence",
+        "Parce que les mendiants se présentent aux élections",
+        "Parce qu'ils refusent de payer l'impôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "La satire d'Aminata Sow Fall montre que les riches et les puissants dépendent spirituellement et socialement des pauvres qu'ils méprisent."
+    },
+    {
+      "question": "Comment réagissent respectivement Aïssatou et Ramatoulaye face à la polygamie dans Une si longue lettre (Mariama Bâ) ?",
+      "options": [
+        "Elles acceptent toutes les deux sans rien dire",
+        "Aïssatou divorce et part aux États-Unis ; Ramatoulaye choisit de rester fidèle à son foyer tout en souffrant dignement",
+        "Elles quittent toutes les deux le Sénégal ensemble",
+        "Ramatoulaye divorce immédiatement et Aïssatou reste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mariama Bâ confronte deux réponses féminines dignes et réfléchies face à la même blessure conjugale."
+    },
+    {
+      "question": "Quel roman d'Ahmadou Kourouma (1968) marque le tournant du désenchantement postcolonial et de la réinvention du français par la langue malinké ?",
+      "options": [
+        "L'Enfant noir",
         "Les Soleils des indépendances",
-        "L'Aventure ambigüe",
-        "Xala",
-        "Sous l'orage"
+        "Le Vieux Nègre et la Médaille",
+        "Karim"
       ],
       "correctIndex": 1,
-      "explanation": "L'Aventure ambigüe (1961) relate le parcours de Samba Diallo tiraillé entre la tradition dialectique africaine et la rationalité occidentale."
+      "explanation": "Les Soleils des indépendances raconte la déchéance du prince Fama Doumbouya dans une langue française rythmée par la syntaxe et les proverbes malinké."
     },
     {
-      "question": "Qu'est-ce qu'une analepse dans la structure temporelle d'un roman ?",
+      "question": "À quoi Stendhal compare-t-il le roman dans Le Rouge et le Noir ?",
       "options": [
-        "Une anticipation d'un événement futur",
-        "Un retour en arrière dans la chronologie de l'histoire",
-        "Une ellipse temporelle majeure",
-        "Une pause descriptive"
+        "À un palais de cristal",
+        "À un miroir qu'on promène le long d'un chemin",
+        "À un orchestre symphonique",
+        "À une lettre anonyme"
       ],
       "correctIndex": 1,
-      "explanation": "L'analepse est un saut en arrière qui éclaire le présent du récit par des éléments du passé."
+      "explanation": "Cette métaphore célèbre illustre l'ambition réaliste du roman de refléter aussi bien l'azur du ciel que la boue de la route."
     },
     {
-      "question": "Quel trait caractérise principalement le roman africain post-indépendance ?",
+      "question": "Que désigne le terme « bovarysme », inspiré du roman de Flaubert ?",
       "options": [
-        "L'apologie béate de la colonisation",
-        "Le repli sur le folklore pur et simple",
-        "La dénonciation des dictatures et de la corruption des élites locales",
-        "L'abandon total de la langue française"
+        "L'amour passionné du travail agricole",
+        "L'insatisfaction chronique née du décalage entre des rêves romanesques et une réalité médiocre",
+        "La critique des régimes politiques postcoloniaux",
+        "L'usage exclusif de la focalisation externe"
       ],
-      "correctIndex": 2,
-      "explanation": "Le roman post-indépendance est marqué par le désenchantement et la critique acerbe des dérives autocratiques des nouveaux régimes africains."
+      "correctIndex": 1,
+      "explanation": "Forgé par Jules de Gaultier à partir d'Emma Bovary, le bovarysme désigne la faculté de se concevoir autre qu'on n'est et la fuite dans l'illusion."
     }
   ],
   "fiche_memo": [
-    "Le narrateur n'est jamais l'auteur : distinction impérative entre instance réelle et instance textuelle.",
-    "Les trois types de focalisation : zéro (omnisciente), interne (filtrée par un personnage), externe (objective).",
-    "Le temps du roman se module par l'ellipse, le sommaire, la scène et la pause.",
-    "Le réalisme et le naturalisme du XIXe siècle font du roman un outil d'investigation sociale et scientifique.",
-    "L'évolution du roman africain : de la Négritude et de la contestation anticoloniale vers le roman des désenchantements post-indépendances.",
-    "L'hybridation stylistique : intégration des rythmes et proverbes vernaculaires dans la prose française par les auteurs africains.",
-    "La polyphonie : pluralité des voix et confrontation des visions du monde au sein d'une même structure romanesque."
+    "Narratologie : ne jamais confondre Auteur, Narrateur (hétérodiégétique ou homodiégétique) et Personnage.",
+    "Trois focalisations : zéro (omnisciente, N > P), interne (N = P), externe (caméra neutre, N < P).",
+    "Temporalité : ordre (analepse = retour en arrière, prolepse = anticipation) et vitesse (pause, scène, sommaire, ellipse).",
+    "Paroles rapportées : discours direct, indirect et discours indirect libre (fusion de la voix du narrateur et des pensées du personnage, maître : Flaubert).",
+    "Roman français du XIXe : réalisme social de Balzac (Le Père Goriot), réalisme ironique de Flaubert (Madame Bovary), naturalisme social et épique de Zola (Germinal).",
+    "Roman africain colonial : drame spirituel et acculturation chez Cheikh Hamidou Kane (L'Aventure ambiguë, 1961) ; épopée collective anticoloniale chez Sembène Ousmane (Les Bouts de bois de Dieu, 1960).",
+    "Roman africain postcolonial : désenchantement et langue réinventée chez Ahmadou Kourouma (Les Soleils des indépendances, 1968) ; satire sociale chez Aminata Sow Fall (La Grève des bàttu, 1979).",
+    "Voix féminine sénégalaise : Mariama Bâ (Une si longue lettre, 1979) utilise le roman épistolaire pour défendre la dignité, l'instruction et la liberté des femmes."
   ],
   "lexique": [
     {
+      "terme": "Narrateur",
+      "definition": "Instance fictive qui raconte l'histoire, distincte de l'auteur réel. Il peut être extérieur (hétérodiégétique) ou personnage (homodiégétique)."
+    },
+    {
       "terme": "Focalisation",
-      "definition": "Perspective narrative ou point de vue adopté par le narrateur pour raconter l'histoire."
+      "definition": "Point de vue adopté pour filtrer les informations du récit : zéro (omnisciente), interne (à travers un personnage) ou externe (observation neutre)."
     },
     {
-      "terme": "Polyphonie",
-      "definition": "Pluralité des voix et des consciences autonomes qui s'expriment dans un roman sans qu'une autorité unique n'impose sa vérité."
+      "terme": "Analepse / Prolepse",
+      "definition": "Anachronies narratives : l'analepse est un retour en arrière (souvenir), la prolepse est une anticipation d'un événement futur."
     },
     {
-      "terme": "Analepse",
-      "definition": "Figure de construction temporelle consistant à raconter un événement antérieur au moment présent de l'histoire."
+      "terme": "Ellipse narrative",
+      "definition": "Procédé qui consiste à passer sous silence une portion plus ou moins longue du temps de l'histoire pour accélérer le rythme."
     },
     {
-      "terme": "Prolepse",
-      "definition": "Anticipation narrative d'un événement ultérieur dans le déroulement du récit."
+      "terme": "Discours indirect libre",
+      "definition": "Manière de rapporter les paroles ou pensées d'un personnage sans guillemets ni verbe introducteur, en mêlant les temps du récit et l'expressivité du personnage."
+    },
+    {
+      "terme": "Réalisme",
+      "definition": "Mouvement du XIXe siècle (Balzac, Stendhal, Flaubert) qui vise à représenter fidèlement la société contemporaine, ses milieux et ses conflits."
     },
     {
       "terme": "Naturalisme",
-      "definition": "Mouvement littéraire du XIXe siècle prolongeant le réalisme en soumettant les personnages aux lois de la biologie, de l'hérédité et du milieu social."
+      "definition": "Prolongement du réalisme théorisé par Émile Zola, intégrant l'observation documentaire, l'hérédité et le déterminisme social."
     },
     {
-      "terme": "Hybridation",
-      "definition": "Procédé stylistique par lequel un auteur métisse la langue française avec les structures syntaxiques et lexicales des langues africaines locales."
+      "terme": "Bovarysme",
+      "definition": "État d'insatisfaction douloureuse causé par le décalage entre les rêves romanesques d'un personnage et la médiocrité du réel (d'après Madame Bovary)."
+    },
+    {
+      "terme": "Roman épistolaire",
+      "definition": "Roman composé d'une ou plusieurs lettres échangées entre personnages (ex. Une si longue lettre de Mariama Bâ)."
+    },
+    {
+      "terme": "Acculturation",
+      "definition": "Processus de transformation et parfois de déchirement identitaire né de la rencontre inégale entre deux cultures, au cœur de L'Aventure ambiguë."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Narratologie",
+      "front": "Comment distinguer focalisation zéro, interne et externe ?",
+      "back": "Zéro (omnisciente) : le narrateur sait tout (N > P). Interne : on perçoit par la conscience d'un personnage (N = P). Externe : observation neutre de l'extérieur (N < P)."
+    },
+    {
+      "tag": "Style romanesque",
+      "front": "Qu'est-ce que le discours indirect libre et quel effet produit-il chez Flaubert ?",
+      "back": "Il rapporte les pensées d'un personnage sans guillemets ni verbe introducteur, en gardant les temps du récit (imparfait) et les exclamations du personnage, créant empathie ou ironie."
+    },
+    {
+      "tag": "Roman français",
+      "front": "Qu'est-ce qui distingue le naturalisme de Zola (Germinal) du réalisme de Balzac (Le Père Goriot) ?",
+      "back": "Zola ajoute au réalisme balzacien une méthode quasi scientifique fondée sur l'enquête documentaire, le déterminisme du milieu prolétarien et l'hérédité."
+    },
+    {
+      "tag": "Roman sénégalais",
+      "front": "Quel dilemme tragique incarne Samba Diallo dans L'Aventure ambiguë de Cheikh Hamidou Kane ?",
+      "back": "Le déchirement entre la spiritualité traditionnelle du Foyer Ardent (école coranique) et le rationalisme matérialiste de l'école occidentale coloniale."
+    },
+    {
+      "tag": "Roman engagé",
+      "front": "Quel rôle jouent les femmes dans Les Bouts de bois de Dieu de Sembène Ousmane ?",
+      "back": "Penda, Ramatoulaye et Maimouna passent de la sphère domestique à l'action politique décisive, incarnant par la marche de Thiès à Dakar la force vitale de la grève."
+    },
+    {
+      "tag": "Postcolonial",
+      "front": "Quelle satire porte La Grève des bàttu d'Aminata Sow Fall ?",
+      "back": "En mettant les mendiants de Dakar en grève, elle dénonce l'hypocrisie des puissants (Mour Ndiaye) qui méprisent les pauvres tout en ayant besoin d'eux pour acheter leur réussite par l'aumône."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Chapitre approfondi sur l'esthétique du roman français et africain, couvrant les outils d'analyse narrative (narrateur, focalisation, temps), le roman social et polyphonique, ainsi que l'évolution historique de la prose africaine de la contestation anticoloniale aux désenchantements post-indépendances."
+  }
 }

@@ -6,227 +6,435 @@
   "numero_chapitre": 14,
   "titre_chapitre": "Le compte rendu et le rapport",
   "duree_heures": 4,
+  "partie": "Partie IV — Écrits professionnels et fonctionnels",
+  "resume_court": "Maîtrise complète de deux écrits administratifs et professionnels majeurs : le compte rendu (relation fidèle, impartiale et objective des faits ou d'une réunion) et le rapport (étude analytique approfondie débouchant obligatoirement sur des recommandations opérationnelles d'aide à la décision), avec leurs normes de présentation au Sénégal et leur style administratif rigoureux.",
   "objectifs_pedagogiques": [
-    "Distinguer les fonctions fondamentales du compte rendu et du rapport dans le cadre professionnel et administratif.",
-    "Maîtriser la structure formelle et les mentions d'en-tête de ces deux écrits.",
-    "Adopter un niveau de langue rigoureux, impersonnel, clair et adapté à la communication administrative."
+    "Distinguer avec précision le compte rendu (informatif et neutre), le rapport (analytique et prescriptif) et le procès-verbal (officiel et juridique).",
+    "Maîtriser les mentions réglementaires de mise en page et d’en-tête dans la pratique administrative sénégalaise.",
+    "Rédiger un compte rendu de réunion ou d’événement au style indirect, en restituant les faits sans aucun jugement de valeur.",
+    "Construire un rapport structuré (constat, analyse des causes, conséquences et recommandations concrètes) destiné à éclairer une décision hiérarchique.",
+    "Employer un style professionnel clair, concis et impersonnel en évitant les lourdeurs administratives et la subjectivité."
   ],
   "prerequis": [
-    "Maîtrise des techniques de résumé et de synthèse de textes.",
-    "Connaissance des registres de langue (courant et soutenu) et de la syntaxe de la phrase impersonnelle."
+    "Maîtrise du discours rapporté (discours indirect) et de la concordance des temps.",
+    "Capacité à hiérarchiser des informations essentielles (prise de notes et synthèse).",
+    "Connaissance des registres de langue courant et soutenu, ainsi que des tournures impersonnelles."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la différence majeure entre un compte rendu et un rapport ?",
+      "options": [
+        "Le compte rendu est toujours plus long que le rapport.",
+        "Le compte rendu relate objectivement des faits sans jugement, tandis que le rapport analyse une situation et propose des solutions.",
+        "Le rapport interdit toute analyse des causes.",
+        "Le compte rendu s’écrit uniquement à la première personne du singulier."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le compte rendu a une fonction purement informative et mémorielle ; le rapport est un outil d'analyse et d'aide à la décision qui s'achève par des recommandations."
+    },
+    {
+      "question": "Laquelle de ces phrases est conforme aux règles d'objectivité d'un compte rendu de réunion ?",
+      "options": [
+        "« La réunion a été très ennuyeuse et certains membres ont parlé pour ne rien dire. »",
+        "« J’ai personnellement trouvé que le trésorier avait tort sur le budget. »",
+        "« Le trésorier a présenté le bilan financier ; deux membres ont demandé un délai supplémentaire pour examiner les justificatifs. »",
+        "« Heureusement, le président a imposé la meilleure solution. »"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cette phrase rapporte des faits vérifiables, au style indirect, sans aucune marque de jugement personnel."
+    },
+    {
+      "question": "Que doit impérativement contenir la conclusion d'un rapport administratif ou professionnel ?",
+      "options": [
+        "La liste alphabétique de tous les élèves de l’établissement.",
+        "Des propositions ou recommandations concrètes destinées à guider la décision du destinataire.",
+        "Une citation poétique sans lien avec le dossier.",
+        "La seule heure de levée de séance."
+      ],
+      "correctIndex": 1,
+      "explanation": "Un rapport sans recommandations finales manque sa finalité principale : éclairer et orienter l'action de l'autorité décisionnaire."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Distinctions fondamentales : Compte rendu et Rapport",
+      "titre": "1. Distinguer compte rendu, rapport et procès-verbal",
       "explication_complete": [
-        "Dans la pratique administrative et professionnelle, le compte rendu et le rapport sont deux écrits indispensables mais aux finalités bien distinctes. Il importe de ne point les confondre, car leur structure et leur exigence intellectuelle diffèrent profondément.",
-        "Le compte rendu est, par definition, une relation objective, fidèle et neutre d'un événement, d'une réunion, d'un incident ou d'une visite. Le rédacteur endosse le rôle d'un observateur impartial qui consigne par écrit les faits sans y ajouter ni avis personnel, ni interprétation, ni proposition de solution. Sa valeur est essentiellement mémorielle et informative.",
-        "À l'inverse, le rapport est une étude approfondie d'une question, d'un problème ou d'une situation complexe. Il ne se limite pas à exposer les faits : il les analyse, en tire des conclusions et s'achève obligatoirement par des propositions ou des suggestions destinées à guider la prise de décision de l'autorité compétente."
+        "Dans la vie administrative, associative et professionnelle au Sénégal (établissements scolaires, ministères, collectivités territoriales, entreprises), savoir choisir le bon type d'écrit en fonction de l'objectif poursuivi est une compétence fondamentale. Le compte rendu, le rapport et le procès-verbal sont souvent confondus par les élèves, alors qu'ils répondent à des finalités nettement distinctes.",
+        "Le compte rendu est un document informatif qui relate de manière fidèle, exacte et impartiale un événement déjà accompli : une réunion du conseil d'établissement, une visite pédagogique, une mission sur le terrain ou un incident ponctuel. Le rédacteur se comporte comme un témoin neutre : il sélectionne l'essentiel, restitue les faits et les échanges avec exactitude, mais s'interdit formellement tout commentaire personnel, toute interprétation psychologique et toute proposition d'action.",
+        "Le rapport, en revanche, est un document d'étude et d'aide à la décision adressé le plus souvent à un supérieur hiérarchique (Proviseur, Inspecteur d'Académie, Maire, Directeur général). S'il part bien d'un constat factuel et vérifiable, il va beaucoup plus loin que le compte rendu : il décortique les causes d'un dysfonctionnement ou les enjeux d'un projet, en évalue les conséquences chiffrées ou humaines, et s'achève obligatoirement par des recommandations concrètes, hiérarchisées et réalistes soumises à l'approbation du destinataire.",
+        "Il convient enfin de ne pas confondre le compte rendu avec le procès-verbal (PV). Le procès-verbal est un acte officiel à valeur juridique ou probatoire (PV de délibération du Baccalauréat, PV d'assemblée générale, PV de constat de police) établi par une personne habilitée, qui engage officiellement les signataires et obéit à des formules consacrées très strictes (« L'an deux mille vingt-six et le... »)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La règle d'or de l'impartialité",
-          "contenu": "Le compte rendu exclut tout pronom de la première personne (je, nous) et tout jugement de valeur. Le rapport, tout en restant objectif dans son analyse, peut utiliser la troisième personne du singulier et introduire des recommandations argumentées."
+          "titre": "Tableau comparatif rapide : Compte rendu vs Rapport",
+          "contenu": "- Finalité : Compte rendu = Informer et garder une trace fidèle / Rapport = Analyser et aider à décider.\n- Posture du rédacteur : Compte rendu = Observateur neutre et effacé / Rapport = Analyste rigoureux qui formule un diagnostic.\n- Conclusion : Compte rendu = Heure de clôture ou bilan factuel sans avis / Rapport = Propositions et mesures concrètes soumises à décision."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion fréquente entre faits et avis",
-          "contenu": "Dans un compte rendu, écrire 'La réunion a été houleuse et peu productive' constitue une faute méthodologique grave. Il convient d'écrire : 'La discussion a duré deux heures et les participants n'ont pu trouver un accord sur le budget.'"
+          "titre": "Ne jamais confondre fait observable et jugement subjectif",
+          "contenu": "Dans un compte rendu, écrire « Les délégués se sont montrés agressifs et indisciplinés » est un jugement subjectif fautif. Il faut consigner le fait brut : « Trois délégués ont pris la parole simultanément et contesté le calendrier proposé ; le président de séance a suspendu les débats pendant dix minutes. »"
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "2. Structure et normes rédactionnelles du compte rendu",
+      "titre": "2. Structure, mentions réglementaires et rédaction du compte rendu",
       "explication_complete": [
-        "Le compte rendu obéit à une mise en page normalisée et rigoureuse. L'en-tête doit comporter les mentions administratives usuelles permettant d'identifier l'institution, le service émetteur, la date et l'objet précis du document.",
-        "Le corps du texte s'articule généralement selon un plan chronologique ou thématique. S'il s'agit d'une réunion, le rédacteur suit l'ordre de l'ordre du jour : adoption du procès-verbal précédent, communications, questions inscrites à l'ordre du jour, divers.",
-        "La rédaction doit se faire au style indirect et au passé (passé composé ou imparfait), en restituant fidèlement l'essentiel des interventions sans pour autant verser dans le sténogramme exhaustif."
+        "La présentation d'un compte rendu administratif obéit à des normes précises qui facilitent son archivage et sa lecture rapide. L'en-tête comporte en haut à gauche le timbre de l'institution ou de l'établissement (par exemple : République du Sénégal — Ministère de l'Éducation nationale — Inspection d'Académie de Thiès — Lycée Malick Sy), en haut à droite le lieu et la date de rédaction, puis un titre centré et explicite (« COMPTE RENDU DE LA RÉUNION DU CONSEIL DE GESTION DU 14 NOVEMBRE 2025 »).",
+        "L'introduction du compte rendu de réunion réunit systématiquement les informations de cadrage : la date, l'heure d'ouverture, le lieu exact, le nom et la fonction du président de séance, la liste (ou le nombre) des présents, excusés et absents (souvent renvoyée en annexe si l'assemblée est nombreuse), ainsi que le rappel exact des points inscrits à l'ordre du jour.",
+        "Le corps du texte peut suivre deux organisations selon la nature de l'événement : le plan chronologique (qui suit point par point l'ordre du jour d'une réunion ou le déroulement horaire d'une visite) ou le plan thématique/analytique (qui regroupe les interventions par grands dossiers lorsqu'une discussion a été dense et foisonnante). Attention : un bon compte rendu n'est jamais une transcription mot à mot (sténographie) ; il synthétise les prises de parole au discours indirect (« Monsieur Diop a rappelé que... », « La commission pédagogique a souligné... ») en faisant ressortir clairement les décisions actées.",
+        "La conclusion est brève et strictement factuelle : elle mentionne que l'ordre du jour est épuisé, indique l'heure exacte de levée de la séance et, le cas échéant, la date retenue pour la prochaine rencontre. Le document se termine en bas à droite par la signature du rédacteur (secrétaire de séance) et, si nécessaire, le visa du président de séance en bas à gauche."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Méthode de rédaction d'un compte rendu de réunion",
-          "contenu": "1. Collecter les notes de manière scrupuleuse. 2. Classer les informations par thèmes ou chronologiquement. 3. Rédiger l'introduction en rappelant le cadre, la date, le lieu et la présidence. 4. Développer chaque point de l'ordre du jour avec neutralité. 5. Conclure par l'heure de levée de la séance et la date de la prochaine réunion."
+          "titre": "Les 5 étapes pour réussir un compte rendu de réunion",
+          "contenu": "1. Préparer une feuille de prise de notes reprenant l'ordre du jour et la liste des participants.\n2. Noter les faits clés, les chiffres précis, les noms des intervenants et surtout les décisions votées ou arrêtées.\n3. Rédiger rapidement après la réunion pendant que les échanges sont frais.\n4. Employer le discours indirect et les temps du passé (passé composé / imparfait) ou le présent de narration cohérent.\n5. Relire pour vérifier l'absence totale d'opinion personnelle et l'exactitude des noms et chiffres."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Extrait d'en-tête de compte rendu",
-          "contenu": "MINISTÈRE DE L'ÉDUCATION NATIONALE\nInspection d'Académie de Dakar\nLycée Lamine Senghor\nObjet : Compte rendu de la première réunion du Conseil d'établissement\nDate : 12 novembre 2023"
+          "titre": "En-tête et introduction types d’un compte rendu scolaire au Sénégal",
+          "contenu": "RÉPUBLIQUE DU SÉNÉGAL\nMinistère de l'Éducation nationale\nInspection d'Académie de Dakar — Lycée Lamine Guèye\nDakar, le 18 janvier 2026\n\nCOMPTE RENDU DE LA RÉUNION DE PRÉPARATION DU BAC BLANC\n\nLe samedi 17 janvier 2026, à 10 heures, s'est tenue dans la salle des professeurs du Lycée Lamine Guèye la réunion consacrée à l'organisation du Baccalauréat blanc, sous la présidence de M. le Proviseur. Étaient présents vingt-quatre enseignants de Terminale et les trois censeurs (liste d'émargement en annexe). Trois points figuraient à l'ordre du jour : 1. Calendrier des épreuves ; 2. Harmonisation des sujets ; 3. Organisation de la surveillance."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Structure et exigences méthodologiques du rapport",
+      "titre": "3. Architecture et démarche analytique du rapport",
       "explication_complete": [
-        "Le rapport est un document d'aide à la décision par excellence. Sa structure est plus élaborée que celle du compte rendu et s'apparente à une dissertation structurée adaptée aux normes professionnelles.",
-        "Il comprend généralement un titre explicite, une introduction qui pose le problème et annonce le plan, un développement divisé en parties analytiques (constat, analyse des causes, conséquences), et enfin une conclusion assortie de propositions concrètes et opérationnelles.",
-        "Le style doit être rigoureux, le vocabulaire précis et technique, et la syntaxe parfaitement maîtrisée. L'argumentation repose sur des faits vérifiables, des chiffres et des données objectives."
+        "Contrairement au compte rendu qui regarde vers le passé pour témoigner, le rapport est tourné vers l'action future : il sert à éclairer la décision d'un responsable. On distingue couramment le rapport d'activité (bilan annuel d'un club, d'un service ou d'une association), le rapport de stage (bilan réflexif d'une immersion professionnelle), le rapport d'incident (analyse d'une panne, d'un accident ou d'une perturbation) et le rapport d'étude ou de mission (prospection avant un projet).",
+        "L'en-tête du rapport précise clairement l'émetteur (service ou auteur), le destinataire (« Rapport à l'attention de Monsieur le Proviseur » ou « à Monsieur le Maire de Saint-Louis »), le lieu et la date, ainsi qu'un objet formulé de façon nominale et précise (« Objet : Rapport relatif à la dégradation des équipements informatiques de la salle multimédia »).",
+        "Le corps du rapport obéit à une progression logique et démonstrative en trois temps, clairement structurée par des titres et sous-titres explicites (à la différence de la dissertation littéraire, les écrits professionnels utilisent des intertitres numérotés pour permettre une lecture rapide par le décideur) : 1) L'exposé objectif des faits (le constat chiffré, daté et vérifiable) ; 2) L'analyse approfondie (les causes structurelles ou ponctuelles et les conséquences mesurables) ; 3) Les recommandations opérationnelles, classées par ordre de priorité (court terme / moyen terme) et accompagnées si possible d'une estimation de coût (en FCFA) ou de délai.",
+        "La conclusion du rapport résume l'urgence ou l'intérêt stratégique du dossier et invite respectueusement le destinataire à valider les mesures suggérées, en recourant à une formule d'usage sobre telle que : « Telles sont les observations et les propositions que j'ai l'honneur de soumettre à votre haute appréciation. »"
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'obligation de proposition dans le rapport",
-          "contenu": "Un rapport sans propositions finales perd sa raison d'être. L'analyste doit impérativement guider l'autorité en suggérant des mesures correctives ou des orientations stratégiques."
+          "titre": "Les critères d’une bonne recommandation dans un rapport",
+          "contenu": "Une recommandation efficace ne reste jamais vague (« il faudrait faire mieux »). Elle doit être concrète, réaliste, chiffrée ou datée, et indiquer qui agit : ex. « Allouer un budget de 350 000 FCFA pour le remplacement des six onduleurs défectueux avant le 15 mars et instaurer un cahier de suivi quotidien tenu par le responsable de la salle. »"
+        },
+        {
+          "type": "METHODE",
+          "titre": "Plan type d’un rapport d’incident ou d’étude",
+          "contenu": "Introduction : rappel de la mission ou du fait déclencheur + problématique opérationnelle + annonce du plan.\nI. État des lieux et constat chiffré des faits.\nII. Analyse des causes et évaluation des conséquences.\nIII. Propositions de mesures correctives et calendrier de mise en œuvre.\nConclusion : synthèse et soumission respectueuse à la décision du destinataire."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "4. Le niveau de langue et le style professionnel",
+      "titre": "4. Maîtriser le style administratif : clarté, impersonnalité et concision",
       "explication_complete": [
-        "Qu'il s'agisse d'un compte rendu ou d'un rapport, la qualité de la langue est un critère d'évaluation déterminant. Le locuteur doit bannir tout familiarisme, toute expression triviale ou régionale non consacrée.",
-        "L'utilisation de la voix passive et des tournures impersonnelles (Il convient de, Il est apparu que, Il a été décidé) garantit la distance nécessaire et l'objectivité requise pour ces écrits administratifs.",
-        "L'orthographe, la ponctuation et la mise en page participent pleinement à la lisibilité et à la crédibilité du document produit."
+        "La crédibilité d'un compte rendu ou d'un rapport repose autant sur la justesse de son contenu que sur la rigueur de son écriture. Le style administratif et professionnel obéit à quatre exigences cardinales : la courtoisie, l'objectivité, la clarté et la concision. Tout familiarisme, toute exclamation émotionnelle, toute métaphore lyrique et tout jugement ad hominem (attaque visant une personne) en sont strictement exclus.",
+        "Pour maintenir la distance institutionnelle requise, le rédacteur privilégie les tournures impersonnelles (« Il convient de noter que... », « Il ressort de l'enquête que... », « Il a été convenu de... ») et un usage mesuré de la voix passive (« Une commission a été mise en place »). Dans le rapport, lorsque le rédacteur s'exprime en tant que responsable chargé de la mission, l'emploi sobre du « je » de fonction est admis dans les formules consacrées d'ouverture ou de clôture (« J'ai l'honneur de vous soumettre... »), mais le corps analytique reste dominé par les faits objectifs et les formulations neutres.",
+        "La précision lexicale est indispensable : on remplace les termes vagues (« beaucoup de problèmes », « plusieurs trucs », « très grave ») par des données exactes (« trois coupures électriques d'une durée moyenne de quatre heures », « un déficit budgétaire de 12 % »). De même, les verbes introducteurs du discours indirect doivent traduire finement l'intention des intervenants : déclarer, préciser, souligner, rappeler, objecter, proposer, adopter, rejeter.",
+        "Enfin, il faut se garder du « jargon administratif » excessif et des phrases interminables surchargées de participes présents ou de formules archaïques. Une phrase professionnelle efficace est directe (sujet + verbe + complément), parfaitement ponctuée et aérée par des paragraphes courts et des listes numérotées lorsqu'il s'agit d'énumérer des décisions ou des propositions."
       ],
       "encadres": [
         {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Formules professionnelles utiles pour le compte rendu et le rapport",
+          "contenu": "- Ouvrir un compte rendu : « La séance a été ouverte à... sous la présidence de... »\n- Introduire une décision : « À l'issue des échanges, il a été décidé à l'unanimité de... »\n- Introduire un constat de rapport : « L'examen des relevés fait apparaître que... »\n- Formuler une proposition : « Afin de remédier à cette situation, il est recommandé de... »\n- Clore un rapport : « Je reste à votre disposition pour tout complément d'information et soumets ces propositions à votre haute appréciation. »"
+        },
+        {
           "type": "ATTENTION",
-          "titre": "Les pièges de la syntaxe impersonnelle",
-          "contenu": "Veillez à ne pas abuser de la voix passive au point de rendre la phrase obscure ou alourdie. La clarté et la concision demeurent les meilleures alliées du rédacteur professionnel."
+          "titre": "Éviter la lourdeur et les pléonasmes administratifs",
+          "contenu": "Bannissez les lourdeurs inutiles comme « au jour d'aujourd'hui » (préférez « actuellement »), « suite à » en début de phrase (préférez « à la suite de »), « s'avérer vrai » (pléonasme : préférez « s'avérer exact » ou « se confirmer »), et évitez d'empiler trois passifs dans la même phrase."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Distinction entre fait et avis",
-      "enonce": "Parmi les phrases suivantes, indiquez si elles relèvent d'un compte rendu (fait objectif) ou d'un rapport (analyse/jugement), et justifiez votre réponse en une phrase : a) Le taux de réussite au baccalauréat a baissé de 5 % dans la région de Thiès. b) Cette baisse s'explique par le manque cruel de manuels scolaires dans les établissements publics.",
+      "titre": "Classer des énoncés : Compte rendu, Rapport ou Faute de subjectivité",
+      "enonce": "Classez chacune des quatre phrases suivantes dans la catégorie appropriée (Compte rendu objectif / Rapport analytique / Faute de subjectivité à bannir) et justifiez en une phrase :\n1. « Le taux de fréquentation de la bibliothèque du lycée de Kaolack a reculé de 18 % entre octobre et décembre 2025. »\n2. « Ce recul s'explique principalement par la réduction des horaires d'ouverture et l'absence de manuels de Terminale conformes au nouveau programme ; il convient donc d'allonger la plage horaire jusqu'à 18 heures. »\n3. « Les responsables de la bibliothèque ne font aucun effort et c'est vraiment honteux pour un si grand établissement. »\n4. « Lors de la réunion du 5 février, le proviseur a annoncé l'achat de cent nouveaux ouvrages scientifiques. »",
       "corrige_etapes": [
-        "Phrase a : Compte rendu. Justification : Elle énonce un fait chiffré, vérifiable et neutre, sans interprétation.",
-        "Phrase b : Rapport. Justification : Elle pose un diagnostic et émet une explication causale qui relève de l'analyse."
+        "1. Compte rendu objectif : énonce un fait chiffré, daté et vérifiable, sans interprétation ni proposition.",
+        "2. Rapport analytique : identifie des causes précises et formule une recommandation opérationnelle d'aide à la décision.",
+        "3. Faute de subjectivité à bannir : jugement de valeur injurieux (« ne font aucun effort », « vraiment honteux ») incompatible avec tout écrit administratif.",
+        "4. Compte rendu objectif : relate fidèlement au passé une information annoncée lors d'une réunion, sans commentaire personnel."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Correction d'un style subjectif",
-      "enonce": "Réécrivez la phrase suivante pour la rendre conforme aux exigences d'un compte rendu administratif : 'J'ai trouvé lamentable que les professeurs arrivent en retard à la réunion de concertation organisée à Dakar.'",
+      "titre": "Réécrire un extrait familier en style administratif impersonnel",
+      "enonce": "Un élève secrétaire du club environnement a pris les notes suivantes à chaud : « Aujourd'hui on s'est réunis dans la salle 12 à 16h. Presque personne n'est venu à l'heure, c'était n'importe quoi. Fatou a dit qu'on manque de poubelles dans la cour et que c'est sale partout. À la fin on a décidé de demander de l'argent au proviseur. »\nRéécrivez ce passage sous la forme d'un court extrait de compte rendu conforme aux normes administratives (style indirect, neutralité, registre soutenu).",
       "corrige_etapes": [
-        "Identifier les termes subjectifs : 'J'ai trouvé lamentable' et l'utilisation du pronom personnel 'j''.",
-        "Remplacer par une formulation impersonnelle et neutre rapportant le fait brut.",
-        "Proposition de corrigé : 'Il a été constaté un retard des enseignants lors de la réunion de concertation organisée à Dakar.'"
+        "Étape 1 : Supprimer les marques familières (« on », « c'était n'importe quoi », « c'est sale partout », « demander de l'argent ») et les jugements subjectifs.",
+        "Étape 2 : Structurer les faits au passé et au style indirect : « Le [date], à 16 heures, les membres du club Environnement se sont réunis en salle 12. Après un retard constaté en début de séance, les échanges ont porté sur la propreté de la cour de l'établissement. Mlle Fatou [Nom] a signalé l'insuffisance du nombre de bacs à ordures et l'accumulation de déchets dans les espaces communs. À l'issue de la discussion, il a été décidé de solliciter une subvention auprès de M. le Proviseur afin d'acquérir de nouvelles poubelles. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Structure d'un rapport d'incident",
-      "enonce": "Rédigez l'introduction et l'annonce du plan d'un rapport adressé au Proviseur du lycée de Saint-Louis suite à une coupure d'eau prolongée ayant perturbé la cantine scolaire.",
+      "titre": "Transformer un constat brut en diagnostic et recommandations de rapport",
+      "enonce": "Vous êtes responsable du comité d'organisation de la journée culturelle de votre lycée à Saint-Louis. Lors de l'édition précédente, trois dysfonctionnements ont été constatés : (1) la sonorisation est tombée en panne pendant 45 minutes faute de groupe électrogène de secours ; (2) les files d'attente à l'entrée ont dépassé 40 minutes ; (3) le budget initial de 400 000 FCFA a été dépassé de 85 000 FCFA par manque de devis préalables.\nRédigez la partie « III. Recommandations pour la prochaine édition » de votre rapport au Proviseur en proposant trois mesures concrètes, réalistes et vérifiables.",
       "corrige_etapes": [
-        "Rédiger l'en-tête réglementaire (Émetteur, Destinataire, Objet, Référence).",
-        "Rédiger l'introduction situant le contexte de la panne et son impact immédiat sur le service de la cantine.",
-        "Annoncer clairement le plan en deux parties : 1. Constat et dysfonctionnements constatés. 2. Propositions pour parer à de futures pannes."
+        "Mesure 1 (Sécurisation technique) : « Prévoir systématiquement la location d'un groupe électrogène de secours et réaliser un test complet de la sonorisation 24 heures avant l'ouverture de la cérémonie. »",
+        "Mesure 2 (Fluidification de l'accueil) : « Ouvrir deux points de contrôle distincts (un pour les élèves munis de leur carte scolaire, un pour les invités extérieurs) et mobiliser une équipe de dix élèves volontaires formés à l'accueil dès 8 h 30. »",
+        "Mesure 3 (Rigueur budgétaire) : « Exiger au moins deux devis comparatifs pour chaque poste de dépense (sonorisation, logistique, restauration) quinze jours avant l'événement, et réserver une ligne d'imprévus plafonnée à 10 % du budget total (40 000 FCFA) soumise au visa préalable de l'intendant. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Élaboration de propositions dans un rapport",
-      "enonce": "Dans le cadre d'un rapport sur la gestion des déchets plastiques dans le marché de Tilène à Ziguinchor, rédigez la conclusion comprenant trois propositions concrètes et mesurables.",
+      "type": "Approfondissement",
+      "titre": "Rédiger l’en-tête et l’introduction d’un rapport d’incident",
+      "enonce": "Une coupure d'eau prolongée de 48 heures a perturbé le fonctionnement de la cantine et des sanitaires du Lycée de Ziguinchor les 10 et 11 février 2026. En qualité de surveillant général, rédigez l'en-tête administratif complet, l'introduction et l'annonce du plan du rapport adressé à Monsieur le Proviseur.",
       "corrige_etapes": [
-        "Faire le bilan synthétique de la situation alarmante relevée dans l'analyse.",
-        "Formuler la première proposition axée sur la sensibilisation des commerçants.",
-        "Formuler la deuxième proposition concernant l'installation de bacs de tri sélectif.",
-        "Formuler la troisième proposition relative à des sanctions administratives en cas de non-respect des règles d'hygiène."
+        "1. En-tête : « RÉPUBLIQUE DU SÉNÉGAL / Ministère de l'Éducation nationale / Inspection d'Académie de Ziguinchor / Lycée Djignabo de Ziguinchor — Ziguinchor, le 12 février 2026 — De : Le Surveillant général — À : Monsieur le Proviseur — Objet : Rapport d'incident relatif à la coupure d'eau des 10 et 11 février 2026. »",
+        "2. Introduction et annonce du plan : « Monsieur le Proviseur, à la suite de l'interruption prolongée de l'alimentation en eau potable survenue dans l'établissement les 10 et 11 février 2026, j'ai l'honneur de vous soumettre le présent rapport destiné à dresser le bilan exact de cet incident et à prévenir de futures perturbations. Après avoir exposé la chronologie des faits et leurs répercussions immédiates sur la cantine scolaire et les sanitaires (I), nous analyserons les causes techniques de cette vulnérabilité (II), avant de vous proposer un ensemble de mesures préventives applicables à court terme (III). »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Compte rendu intégral de réunion (modèle rédigé)",
+      "enonce": "Vous êtes secrétaire de séance lors de la réunion du Conseil des élèves du Lycée Blaise Diagne de Dakar, tenue le mercredi 4 mars 2026 de 15 h à 16 h 30 en salle polyvalente, sous la présidence de M. Ousmane Ndiaye, Censeur, en présence de 18 délégués de classe (2 absents excusés). Ordre du jour : 1. Bilan des résultats du premier semestre ; 2. Mise en place de groupes d'entraide pour les candidats au Baccalauréat ; 3. Préparation de la journée de reboisement de la cour.\nTravail demandé : Rédigez le compte rendu intégral en respectant toutes les normes formelles et stylistiques.",
+      "corrige_etapes": [
+        "1. En-tête et titre : « RÉPUBLIQUE DU SÉNÉGAL — Ministère de l'Éducation nationale — Inspection d'Académie de Dakar — Lycée Blaise Diagne — Dakar, le 5 mars 2026. COMPTE RENDU DE LA RÉUNION DU CONSEIL DES ÉLÈVES DU 4 MARS 2026. »",
+        "2. Ouverture et cadre : « Le mercredi 4 mars 2026, à 15 heures, le Conseil des élèves du Lycée Blaise Diagne s'est réuni en salle polyvalente sous la présidence de M. Ousmane Ndiaye, Censeur. Dix-huit délégués de classe étaient présents et deux étaient absents excusés (feuille d'émargement jointe en annexe). L'ordre du jour comportait trois points : le bilan des résultats du premier semestre, l'organisation de groupes d'entraide pour les classes de Terminale, et la préparation de la journée de reboisement. »",
+        "3. Corps du compte rendu (points 1 à 3) : « 1. Bilan du premier semestre : M. le Censeur a présenté les moyennes générales par niveau, faisant apparaître une progression de 4 % du taux de réussite en Seconde et une fragilité persistante en Mathématiques et en Philosophie dans les classes de Terminale. Les délégués de Terminale ont confirmé les difficultés rencontrées lors des devoirs surveillés.\n2. Groupes d'entraide pour le Baccalauréat : À la suite des échanges, il a été décidé de créer six groupes de révision par série (L1, L2, S1, S2), encadrés chaque samedi matin de 9 h à 12 h par des élèves volontaires et des enseignants référents. La liste des salles attribuées sera affichée dès le lundi 9 mars.\n3. Journée de reboisement : La déléguée chargée de l'environnement, Mlle Awa Diop, a indiqué que cinquante plants d'arbres seront fournis par la direction des Eaux et Forêts. La date de l'opération a été fixée au samedi 21 mars 2026 à 8 h 30. »",
+        "4. Clôture et signatures : « L'ordre du jour étant épuisé, M. le Censeur a levé la séance à 16 h 30. La prochaine réunion du Conseil des élèves est fixée au mercredi 15 avril 2026.\nLe Secrétaire de séance (Nom, signature) — Vu par le Président de séance, M. Ousmane Ndiaye, Censeur. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Examen — Rapport analytique complet avec recommandations (modèle rédigé)",
+      "enonce": "En qualité de représentant des élèves au Comité de gestion du Lycée de Thiès, vous êtes chargé de rédiger un rapport à l'attention de Monsieur le Proviseur portant sur « L'absentéisme et les retards fréquents des élèves lors des cours de 8 heures ».\nTravail demandé : Rédigez un rapport complet et structuré comprenant l'en-tête réglementaire, l'introduction, trois parties titrées (I. Constat chiffré ; II. Analyse des causes ; III. Recommandations opérationnelles) et la conclusion.",
+      "corrige_etapes": [
+        "1. En-tête et introduction : « RÉPUBLIQUE DU SÉNÉGAL — MEN — IA de Thiès — Lycée Malick Sy — Thiès, le 19 mars 2026 — De : Le Représentant des élèves au Comité de gestion — À : Monsieur le Proviseur — Objet : Rapport sur les retards et absences aux cours de 8 heures.\nMonsieur le Proviseur, conformément au mandat confié par le Comité de gestion lors de sa session du 10 mars 2026, j'ai l'honneur de vous présenter le présent rapport relatif à la recrudescence des retards et des absences observés au premier créneau horaire (8 h – 9 h). Cette étude dresse d'abord un constat chiffré de la situation (I), en analyse ensuite les causes principales (II), avant de soumettre des mesures correctives pragmatiques (III). »",
+        "2. Parties I et II : « I. Constat chiffré : L'exploitation des registres de la surveillance générale sur les quatre dernières semaines révèle une moyenne quotidienne de 64 élèves retardataires après 8 h 05, dont 58 % appartiennent aux classes de Seconde et de Première. Ce phénomène entraîne la perte cumulée de près de 35 heures de cours par classe sur le trimestre et perturbe le démarrage des séances pédagogiques.\nII. Analyse des causes : L'enquête menée auprès de 120 élèves identifie trois facteurs majeurs. Premièrement, les difficultés de transport urbain et l'engorgement des axes périphériques entre 7 h 15 et 7 h 55 touchent 48 % des élèves concernés. Deuxièmement, le manque de sommeil lié à l'usage nocturne des smartphones est reconnu par 32 % des répondants. Troisièmement, l'absence de notification rapide aux familles réduit l'effet dissuasif des contrôles à la porte. »",
+        "3. Partie III (Recommandations) : « III. Recommandations opérationnelles : Afin de réduire durablement ces retards, trois actions complémentaires sont proposées : 1) Mettre en place une campagne de sensibilisation associant les professeurs principaux et l'association des parents d'élèves sur l'hygiène du sommeil et la ponctualité dès le mois d'avril ; 2) Instaurer un système d'alerte SMS ou WhatsApp adressé aux parents dès le troisième retard mensuel (coût estimatif : 25 000 FCFA par trimestre pour le forfait de messagerie) ; 3) Engager un dialogue avec la mairie et le syndicat local des transporteurs pour renforcer la desserte matinale sur les deux lignes desservant les quartiers périphériques. »",
+        "4. Conclusion : « En conclusion, la résorption des retards de 8 heures exige une réponse équilibrée combinant suivi rigoureux, implication des familles et amélioration de la desserte matinale. Telles sont les observations et les propositions que j'ai l'honneur de soumettre à votre haute appréciation.\n[Signature et nom du rédacteur] »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la principale caractéristique d'un compte rendu ?",
+      "question": "Quelle est la fonction première d'un compte rendu administratif ?",
       "options": [
-        "Il contient des propositions personnelles.",
-        "Il est une relation fidèle, objective et neutre des faits.",
-        "Il analyse en profondeur les causes d'un problème.",
-        "Il est rédigé obligatoirement à la première personne du pluriel."
+        "Convaincre un supérieur d’adopter une réforme budgétaire.",
+        "Relater fidèlement et objectivement des faits, une réunion ou un événement sans jugement personnel.",
+        "Sanctionner juridiquement un employé.",
+        "Exprimer le ressenti émotionnel du rédacteur."
       ],
       "correctIndex": 1,
-      "explanation": "Le compte rendu consigne les faits de manière strictement neutre sans y ajouter d'avis personnel."
+      "explanation": "Le compte rendu a une fonction informative et mémorielle : il restitue les faits avec une neutralité absolue."
     },
     {
-      "question": "Que doit obligatoirement contenir la fin d'un rapport professionnel ?",
+      "question": "Quel élément caractérise spécifiquement un rapport par rapport à un compte rendu ?",
       "options": [
-        "Une liste de présence",
-        "Un résumé des chapitres précédents",
-        "Des propositions ou suggestions pour l'action",
-        "Une bibliographie exhaustive"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le rapport est un outil d'aide à la décision ; il s'achève donc par des propositions concrètes."
-    },
-    {
-      "question": "Quel niveau de langue est exigé dans la rédaction administrative ?",
-      "options": [
-        "Le langage familier",
-        "L'argot professionnel",
-        "Le langage courant ou soutenu, impersonnel et précis",
-        "Le langage poétique et métaphorique"
-      ],
-      "correctIndex": 2,
-      "explanation": "La clarté, la correction et l'impersonnalité imposent un usage rigoureux du registre courant ou soutenu."
-    },
-    {
-      "question": "L'utilisation du pronom 'je' est-elle recommandée dans un compte rendu ?",
-      "options": [
-        "Oui, pour montrer que l'on était présent.",
-        "Non, le compte rendu exige l'effacement de l'énonciateur (objectivité).",
-        "Oui, systématiquement dans l'introduction.",
-        "Cela n'a aucune importance."
+        "La présence d’une date en haut de page.",
+        "L’analyse des causes/conséquences et la formulation de recommandations concrètes.",
+        "L’usage de phrases grammaticalement correctes.",
+        "La mention du nom de l’établissement."
       ],
       "correctIndex": 1,
-      "explanation": "Le compte rendu exclut la subjectivité et les pronoms de la première personne."
+      "explanation": "Le rapport est un outil d'aide à la décision : il analyse une situation et propose des solutions opérationnelles."
     },
     {
-      "question": "Quelle mention ne figure pas obligatoirement dans l'en-tête d'un document administratif ?",
+      "question": "En quoi le procès-verbal (PV) se distingue-t-il du simple compte rendu ?",
       "options": [
-        "L'objet",
-        "Le service émetteur",
-        "La biographie de l'auteur",
-        "La date"
+        "Le PV est un document informel envoyé entre amis.",
+        "Le PV possède une valeur officielle ou juridique (preuve) et est établi par une personne habilitée selon des formes strictes.",
+        "Le PV ne comporte jamais de signature.",
+        "Le PV est toujours rédigé au futur."
       ],
-      "correctIndex": 2,
-      "explanation": "La biographie n'a aucun rapport avec les normes d'en-tête d'un écrit professionnel."
+      "correctIndex": 1,
+      "explanation": "Le procès-verbal (ex. PV de délibération d'examen ou d'assemblée générale) fait foi officiellement et engage ses signataires."
+    },
+    {
+      "question": "Dans un compte rendu de réunion, quel discours rapporté utilise-t-on pour restituer les interventions ?",
+      "options": [
+        "Le discours direct intégral mot à mot comme au théâtre.",
+        "Le discours indirect synthétique (ex. : « M. Diallo a souligné que... »).",
+        "Le monologue intérieur.",
+        "La poésie versifiée."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le discours indirect permet de synthétiser fidèlement les propos sans alourdir le texte par une transcription mot à mot."
+    },
+    {
+      "question": "Contrairement à la dissertation littéraire, le rapport professionnel autorise-t-il l'emploi de titres et sous-titres numérotés ?",
+      "options": [
+        "Non, c’est strictement interdit.",
+        "Oui, les intertitres numérotés sont recommandés pour faciliter la lecture rapide par le décideur.",
+        "Uniquement si le rapport fait moins de dix lignes.",
+        "Uniquement dans la conclusion."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un écrit professionnel comme le rapport, une structuration visible avec titres numérotés améliore la lisibilité et l'efficacité."
+    },
+    {
+      "question": "Que doit contenir l'introduction d'un compte rendu de réunion ?",
+      "options": [
+        "Une accroche philosophique sur l’humanité.",
+        "La date, l’heure, le lieu, la présidence, les participants (présents/absents) et l’ordre du jour.",
+        "Les recommandations budgétaires détaillées.",
+        "La biographie du président de séance."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ces informations de cadrage situent exactement la réunion et donnent sa légitimité documentaire au compte rendu."
+    },
+    {
+      "question": "Quelle est la qualité principale d'une bonne recommandation à la fin d'un rapport ?",
+      "options": [
+        "Être très vague pour ne froisser personne.",
+        "Être concrète, réaliste, opérationnelle (si possible chiffrée ou datée) et directement liée aux causes identifiées.",
+        "Critiquer violemment la direction.",
+        "Répéter le constat sans proposer d’action."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une recommandation utile répond précisément aux causes analysées et permet au destinataire de prendre une décision immédiate."
+    },
+    {
+      "question": "Comment se termine habituellement un compte rendu de réunion ?",
+      "options": [
+        "Par une ouverture littéraire sur un roman.",
+        "Par la mention de l’épuisement de l’ordre du jour, l’heure de levée de séance et la signature du rédacteur.",
+        "Par une formule amicale (« Bien à vous »).",
+        "Par une liste de proverbes."
+      ],
+      "correctIndex": 1,
+      "explanation": "La clôture d'un compte rendu est brève et factuelle : heure de fin, date éventuelle de la prochaine séance et signature."
+    },
+    {
+      "question": "Quelle tournure illustre le mieux le style impersonnel administratif ?",
+      "options": [
+        "« Moi je pense franchement qu’il faut acheter des chaises. »",
+        "« Il a été convenu de procéder à l’acquisition de trente tables-bancs avant la rentrée. »",
+        "« On va voir comment on fait pour les chaises. »",
+        "« C’est super urgent d’avoir des chaises ! »"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tournure impersonnelle « Il a été convenu de... » garantit distance, clarté et rigueur institutionnelle."
+    },
+    {
+      "question": "Dans l'en-tête d'un document administratif sénégalais, où place-t-on le timbre (République du Sénégal, Ministère, Établissement) ?",
+      "options": [
+        "En haut à gauche.",
+        "En bas à droite.",
+        "Au milieu de la dernière page.",
+        "Dans la marge inférieure."
+      ],
+      "correctIndex": 0,
+      "explanation": "Selon la norme administrative sénégalaise, le timbre figure toujours en haut à gauche, tandis que le lieu et la date se placent en haut à droite."
+    },
+    {
+      "question": "Parmi ces formules de clôture, laquelle convient parfaitement à la fin d'un rapport adressé à un supérieur hiérarchique ?",
+      "options": [
+        "« Merci d’avance et à très bientôt ! »",
+        "« Telles sont les observations et propositions que j’ai l’honneur de soumettre à votre haute appréciation. »",
+        "« Faites ce que vous voulez de ce papier. »",
+        "« La séance est levée à 16 h 30. »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cette formule sobre, respectueuse et codifiée rappelle la finalité d'aide à la décision du rapport tout en respectant l'autorité du destinataire."
+    },
+    {
+      "question": "Pourquoi doit-on éviter les adverbes comme « heureusement » ou « lamentablement » dans un compte rendu ?",
+      "options": [
+        "Parce qu’ils sont difficiles à orthographier.",
+        "Parce qu’ils traduisent un jugement subjectif qui viole la règle d’impartialité du compte rendu.",
+        "Parce que tous les adverbes sont interdits en français administratif.",
+        "Parce qu’ils allongent trop le texte."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ces modalisateurs axiologiques introduisent l'opinion personnelle du rédacteur au lieu de s'en tenir aux faits objectifs."
     }
   ],
   "fiche_memo": [
-    "Le compte rendu restitue fidèlement et objectivement des faits sans jugement de valeur.",
-    "Le rapport analyse une situation complexe et formule des propositions concrètes.",
-    "L'en-tête administratif comprend l'émetteur, le destinataire, la date et l'objet.",
-    "Le style administratif privilégie l'impersonnalité, la clarté et la concision.",
-    "Le compte rendu s'écrit au passé et au style indirect.",
-    "Le rapport s'articule autour d'une introduction, d'un développement analytique et d'une conclusion avec recommandations."
+    "Compte rendu = relation fidèle, impartiale et objective d'un fait ou d'une réunion (zéro jugement, zéro proposition).",
+    "Rapport = étude analytique d'une situation (constat + causes + conséquences) s'achevant obligatoirement par des recommandations concrètes.",
+    "Procès-verbal (PV) = acte officiel à valeur probatoire et juridique rédigé par une autorité habilitée.",
+    "En-tête normé : timbre en haut à gauche, lieu et date en haut à droite, destinataire et objet nominal précis.",
+    "Compte rendu de réunion : rappeler date, heure, lieu, présidence, participants et ordre du jour ; rédiger au discours indirect et clore par l'heure de levée de séance.",
+    "Rapport structuré : utiliser des intertitres numérotés clairs (I. Constat ; II. Analyse ; III. Recommandations) pour faciliter la décision.",
+    "Recommandations efficaces : concrètes, réalistes, priorisées et si possible chiffrées (FCFA) ou datées.",
+    "Style administratif : clarté, concision, courtoisie, tournures impersonnelles (« Il convient de », « Il a été décidé ») et zéro familiarité."
   ],
   "lexique": [
     {
       "terme": "Compte rendu",
-      "definition": "Écrit administratif ou professionnel destiné à relater fidèlement et objectivement des faits, une réunion ou un événement."
+      "definition": "Écrit informatif relatant de manière fidèle, synthétique et impartiale une réunion, une visite ou un événement sans jugement personnel."
     },
     {
       "terme": "Rapport",
-      "definition": "Étude circonstanciée et argumentée d'une question, s'achevant par des propositions destinées à éclairer une décision."
+      "definition": "Document analytique d'aide à la décision qui expose des faits vérifiés, en étudie les causes et propose des recommandations opérationnelles."
+    },
+    {
+      "terme": "Procès-verbal (PV)",
+      "definition": "Acte écrit officiel à valeur juridique ou probatoire consignant des délibérations ou un constat, signé par des personnes habilitées."
+    },
+    {
+      "terme": "Ordre du jour",
+      "definition": "Liste officielle et hiérarchisée des points prévus pour être examinés et débattus au cours d'une réunion."
+    },
+    {
+      "terme": "Discours indirect",
+      "definition": "Procédé permettant de rapporter les propos d'un intervenant dans une proposition subordonnée sans les citer mot à mot."
     },
     {
       "terme": "Impartialité",
-      "definition": "Qualité d'un observateur qui traite un sujet sans parti pris ni subjectivité."
+      "definition": "Attitude d'objectivité absolue qui consiste à exposer les faits et les points de vue sans parti pris ni jugement de valeur."
     },
     {
-      "terme": "En-tête",
-      "definition": "Ensemble des mentions administratives situées au sommet d'un document officiel (émetteur, objet, date)."
+      "terme": "Recommandation",
+      "definition": "Proposition d'action concrète, réaliste et argumentée formulée à la fin d'un rapport pour éclairer la décision de l'autorité."
+    },
+    {
+      "terme": "Feuille d’émargement",
+      "definition": "Liste nominative signée par chaque participant à une réunion afin d'attester officiellement sa présence."
     },
     {
       "terme": "Tournure impersonnelle",
-      "definition": "Construction syntaxique utilisant le pronom 'il' neutre (ex: 'il convient de') pour gommer la présence du sujet parlant."
+      "definition": "Construction grammaticale utilisant le pronom neutre « il » (ex. : « il ressort de », « il convient de ») pour garantir la distance administrative."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Distinction",
+      "front": "Quelle est la différence fondamentale entre un compte rendu et un rapport ?",
+      "back": "Le compte rendu informe objectivement sur un fait passé sans avis ni proposition ; le rapport analyse un problème et formule des recommandations d'aide à la décision."
+    },
+    {
+      "tag": "Compte rendu",
+      "front": "Quelles informations doivent impérativement figurer dans l’introduction d’un compte rendu de réunion ?",
+      "back": "La date, l'heure d'ouverture, le lieu, le nom du président de séance, les présents/absents excusés et l'ordre du jour."
+    },
+    {
+      "tag": "Rapport",
+      "front": "Quel est le plan type en trois parties d’un rapport analytique ?",
+      "back": "I. Constat objectif et chiffré des faits ; II. Analyse des causes et conséquences ; III. Recommandations opérationnelles et calendrier."
+    },
+    {
+      "tag": "Style",
+      "front": "Quel discours rapporté et quel ton exige le compte rendu de réunion ?",
+      "back": "Le discours indirect synthétique (pas de sténographie mot à mot) et un ton strictement neutre, impartial et impersonnel."
+    },
+    {
+      "tag": "Procès-verbal",
+      "front": "En quoi le procès-verbal (PV) diffère-t-il du compte rendu ordinaire ?",
+      "back": "Le PV est un acte officiel à valeur juridique/probatoire rédigé par une personne habilitée et soumis à des formes strictes (ex. PV du Baccalauréat)."
+    },
+    {
+      "tag": "Clôture",
+      "front": "Comment clore respectivement un compte rendu de réunion et un rapport ?",
+      "back": "Compte rendu : mention de l'épuisement de l'ordre du jour + heure de levée de séance + signatures. Rapport : formule respectueuse soumettant les propositions à la haute appréciation du destinataire."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des techniques de rédaction du compte rendu (relation objective des faits) et du rapport (analyse et propositions d'aide à la décision) dans le cadre de l'écrit professionnel et administratif."
+  }
 }

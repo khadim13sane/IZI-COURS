@@ -6,220 +6,435 @@
   "numero_chapitre": 11,
   "titre_chapitre": "Méthodologie du Bac : dissertation et discussion",
   "duree_heures": 4,
+  "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+  "resume_court": "Maîtrise intégrale de la dissertation littéraire et du sujet de discussion au Baccalauréat sénégalais (séries L et S) : décryptage du libellé, choix du plan (dialectique, thématique, analytique), construction des paragraphes argumentés, transitions fluides, mobilisation des citations africaines et françaises, et rédaction soignée de l'introduction et de la conclusion.",
   "objectifs_pedagogiques": [
-    "Distinguer le sujet de dissertation littéraire et le sujet de discussion",
-    "Construire une introduction complète comprenant accroche, analyse du sujet, problématique et annonce du plan",
-    "Rédiger des paragraphes argumentés appuyés sur des références littéraires précises",
-    "Maîtriser la transition dialectique (thèse, antithèse, synthèse)"
+    "Analyser méthodiquement tout libellé de dissertation littéraire ou de sujet de discussion afin de dégager une problématique pertinente sans hors-sujet.",
+    "Choisir et bâtir un plan adapté à la consigne : plan dialectique (thèse, antithèse, synthèse), plan thématique ou plan analytique.",
+    "Rédiger des paragraphes argumentés structurés (idée directrice, explication, exemple littéraire analysé, micro-conclusion) en mobilisant avec justesse les auteurs africains et français.",
+    "Maîtriser l'art de l'introduction en quatre temps, des transitions articulées et de la conclusion-bilan ouverte.",
+    "Gérer son temps sur les 4 heures de l'épreuve du Baccalauréat sénégalais et éviter les écueils majeurs (catalogue, paraphrase, hors-sujet, ton polémique)."
   ],
   "prerequis": [
-    "Maîtrise des genres littéraires (roman, poésie, théâtre, essai)",
-    "Techniques de l'argumentation (thèse, argument, exemple)",
-    "Lecture méthodique et analyse de texte"
+    "Connaissance approfondie des genres littéraires (poésie, roman, théâtre, essai) et des œuvres au programme de Terminale.",
+    "Maîtrise des notions fondamentales de l'argumentation (thèse, argument, exemple, connecteurs logiques, concession et réfutation).",
+    "Pratique de la lecture analytique permettant de citer et de commenter précisément un passage ou un personnage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Face à la consigne « Discutez cette affirmation de Jean-Paul Sartre », quel plan s'impose en priorité au Baccalauréat ?",
+      "options": [
+        "Un plan chronologique retraçant la vie de Sartre de sa jeunesse à sa mort.",
+        "Un plan dialectique (thèse, antithèse, synthèse) examinant la validité puis les limites du propos.",
+        "Un plan purement descriptif résumant trois romans au hasard.",
+        "Un plan en une seule partie pour montrer une adhésion totale."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe « discuter » invite à évaluer la portée d'une thèse, à en montrer les limites ou les nuances dans une antithèse, puis à dépasser l'opposition dans une synthèse."
+    },
+    {
+      "question": "Quelle est l'erreur la plus fréquente lors de l'utilisation d'un exemple littéraire en dissertation ?",
+      "options": [
+        "Préciser le nom de l'auteur et le titre souligné de l'œuvre.",
+        "Raconter longuement l'intrigue du roman sans la relier à l'argument défendu.",
+        "Analyser un procédé ou un comportement de personnage précis.",
+        "S'appuyer à la fois sur des auteurs africains et des auteurs français."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'exemple n'est ni un résumé d'intrigue ni un simple titre plaqué : il doit être analysé avec précision pour prouver l'argument du paragraphe."
+    },
+    {
+      "question": "Dans l'introduction d'une dissertation, dans quel ordre exact doivent s'enchaîner les quatre étapes ?",
+      "options": [
+        "Annonce du plan, problématique, sujet, accroche.",
+        "Sujet, accroche, annonce du plan, problématique.",
+        "Accroche, présentation/reformulation du sujet, problématique, annonce du plan.",
+        "Problématique, biographie complète, exemples, annonce du plan."
+      ],
+      "correctIndex": 2,
+      "explanation": "L'introduction progresse du général au particulier : accroche (mise en contexte), insertion/analyse du sujet, formulation de la problématique, puis annonce fluide du plan."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Analyser le libellé et choisir le bon plan",
+      "titre": "1. Décrypter le sujet et distinguer dissertation littéraire et discussion",
       "explication_complete": [
-        "L'épreuve de dissertation littéraire ou de discussion au baccalauréat exige, avant toute rédaction, une analyse minutieuse et rigoureuse du libellé du sujet. Cette phase préliminaire conditionne la pertinence de toute la copie. Le candidat doit identifier la nature exacte de la consigne et le type de problématique sous-jacent.",
-        "On distingue généralement le sujet d'analyse pure, le sujet d'illustration et le sujet de discussion critique. Le sujet de discussion (très fréquent au Sénégal, notamment en liaison avec l'étude des œuvres au programme comme celles de Léopold Sédar Senghor, Mariama Bâ ou Albert Camus) invite le candidat à se positionner par rapport à une opinion tranchée formulée par un auteur ou un critique.",
-        "Le choix du plan découle directement de cette analyse. Pour un sujet de discussion, le plan dialectique (thèse, antithèse, synthèse) s'impose le plus souvent. Il ne s'agit pas de dire tout et son contraire par simple opportunisme, mais d'examiner la pertinence d'une affirmation, d'en montrer les limites ou les excès dans l'antithèse, pour enfin dépasser la contradiction dans une synthèse nuancée."
+        "Au Baccalauréat sénégalais (séries L et S), le troisième sujet proposé au choix du candidat est la dissertation littéraire — parfois appelée sujet de discussion lorsqu'elle porte sur une question de société ou de culture générale en lien avec le texte d'appui ou une citation d'auteur. Si la dissertation littéraire exige une argumentation appuyée prioritairement sur les œuvres littéraires (poésie négro-africaine, roman africain et français, théâtre, essai), le sujet de discussion ouvre le champ à des références historiques, sociologiques ou culturelles, sans jamais renoncer à la rigueur démonstrative et aux exemples littéraires qui valorisent considérablement la copie.",
+        "La réussite de l'épreuve se joue dans les trente premières minutes consacrées à l'analyse du libellé au brouillon. Un sujet comporte presque toujours deux composantes : une citation ou une opinion (le thème et la thèse de départ) et une consigne (l'orientation du travail demandé). Il faut impérativement repérer chaque mot-clé, définir ses nuances sémantiques, identifier les présupposés cachés ainsi que les termes restrictifs ou absolus (« seulement », « uniquement », « toujours », « jamais », « rien d'autre que »), car ce sont eux qui signalent immédiatement le terrain de la discussion critique.",
+        "Une fois les mots-clés élucidés et reformulés, le candidat doit formuler la problématique. Celle-ci n'est pas la simple répétition du sujet avec un point d'interrogation : c'est la tension intellectuelle, le paradoxe ou l'enjeu profond que soulève l'énoncé. Par exemple, si un sujet affirme que « la littérature n'est qu'un divertissement », la problématique consiste à se demander si l'écriture se réduit à une évasion esthétique ou si, au contraire, elle constitue un instrument de connaissance, d'éveil des consciences et de transformation sociale.",
+        "Ce travail préparatoire prémunit contre les deux fautes les plus lourdement sanctionnées par les jurys de l'Office du Baccalauréat : le hors-sujet (traiter un thème voisin au lieu de répondre à la question précise) et le sujet traité partiellement (ignorer un terme clé de la citation). Prendre le temps de questionner chaque mot garantit une copie ciblée, pertinente et fidèle aux attentes des correcteurs."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Protocole d’analyse d’un sujet en 4 étapes (20 minutes)",
+          "contenu": "1. Recopier la citation au brouillon et encadrer les mots-clés (noms, verbes d'action, adverbes restrictifs).\n2. Définir chaque mot-clé, trouver ses synonymes et ses antonymes pour faire surgir les tensions.\n3. Repérer le verbe de consigne : « Discutez », « Qu'en pensez-vous ? », « Dans quelle mesure... » appellent un examen critique ; « Montrez », « Analysez », « Expliquez » appellent un approfondissement organisé.\n4. Formuler une problématique centrale claire qui servira de boussole à tout le devoir."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Attention aux mots restrictifs dans les citations du Bac",
+          "contenu": "Lorsqu'un sujet déclare que « le poète n'a pour seule mission que de chanter la beauté » ou que « le roman africain ne sert qu'à dénoncer la colonisation », le piège est d'oublier « seule » ou « ne... que ». C'est précisément cette exclusivité qui rend l'affirmation discutable et justifie l'antithèse."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Choisir et bâtir le plan adapté : dialectique, thématique ou analytique",
+      "explication_complete": [
+        "Le plan est l'architecture logique de la dissertation. Il n'existe pas de plan unique valable pour tous les sujets : la structure doit toujours découler de la consigne et de la problématique dégagée. Au lycée, trois grands modèles de plans dominent les sujets du Baccalauréat : le plan dialectique, le plan thématique et le plan analytique.",
+        "Le plan dialectique (thèse, antithèse, synthèse) convient aux sujets qui invitent à prendre position sur une opinion discutable (« Pensez-vous que... ? », « Discutez cette affirmation... », « Partagez-vous ce point de vue ? »). La première partie (thèse) examine honnêtement ce qui justifie l'affirmation proposée ; la deuxième partie (antithèse) en révèle les limites, les insuffisances ou les contre-exemples majeurs ; la troisième partie (synthèse ou dépassement) ne consiste jamais à couper la poire en deux, mais à résoudre la contradiction en montrant comment les deux dimensions s'enrichissent mutuellement (par exemple, en montrant que la véritable grandeur d'une œuvre réside dans l'alliance indissociable de l'engagement et de la beauté esthétique). Lorsque le temps ou la matière invite à deux grandes parties, la synthèse peut être intégrée à la fin de la deuxième partie ou dans la conclusion, mais le plan en trois parties équilibrées reste la référence d'excellence en série L.",
+        "Le plan thématique (ou explicatif) s'applique aux sujets ouverts qui interrogent les aspects, les fonctions ou les formes d'un phénomène littéraire (« Quelles sont les fonctions du héros romanesque ? », « Comment la poésie négro-africaine exprime-t-elle la quête identitaire ? »). Chaque grande partie explore un domaine distinct mais complémentaire, organisé selon une progression logique — du plus évident au plus profond, de l'individuel au collectif, ou du réel au symbolique. Par exemple, sur les fonctions du roman : I. Un miroir critique de la société ; II. Un laboratoire d'exploration psychologique ; III. Un espace de rêve et de création esthétique.",
+        "Le plan analytique (constat / causes / conséquences ou solutions) est privilégié pour les sujets de discussion portant sur un fait de société ou une crise culturelle (désaffection de la lecture chez les jeunes, place des langues nationales, influence des réseaux sociaux sur l'écriture). Il permet d'établir d'abord un diagnostic précis et nuancé, d'en analyser ensuite les causes profondes, puis d'en mesurer les enjeux et d'esquisser des perspectives constructives. Quel que soit le plan choisi, chaque grande partie doit comporter deux ou trois sous-parties clairement distinctes, reliées entre elles par une progression cohérente."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La règle d'or du sujet de discussion",
-          "contenu": "Face à une citation péremptoire ou à une opinion marquée, le candidat ne doit jamais adopter une adhésion béate ni un rejet systématique et agressif. La nuance est la marque de l'esprit critique attendu au niveau terminal."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Les étapes de l'analyse du sujet",
-          "contenu": "1. Isoler les mots-clés et définir leur sens exact dans le contexte.\n2. Repérer les connecteurs logiques ou les adverbes de restriction.\n3. Formuler la problématique sous forme de question centrale.\n4. Ébaucher le plan détaillé au brouillon avant toute rédaction."
-        }
-      ],
-      "formules": [
-        "Problématique = Tension + Enjeu littéraire ou philosophique",
-        "Plan dialectique standard = Thèse (Adhésion nuancée) + Antithèse (Limites et contre-arguments) + Synthèse (Dépassement)"
-      ]
-    },
-    {
-      "titre": "2. Mobiliser ses lectures et construire l'argumentation",
-      "explication_complete": [
-        "Une dissertation littéraire sans références textuelles précises perd toute sa valeur argumentative. Au baccalauréat, l'examinateur recherche la preuve que le candidat a lu, analysé et intégré les œuvres au programme de l'année, ainsi que ses lectures personnelles.",
-        "Il ne suffit pas de mentionner vaguement le titre d'un roman ou d'une pièce de théâtre. Il convient de citer l'auteur, de situer l'œuvre, d'évoquer un personnage ou une situation précise, voire de restituer fidèlement l'esprit d'une citation pertinente. L'exemple littéraire doit être analysé et commenté : il ne doit jamais être plaqué comme une simple illustration décorative.",
-        "L'argumentation doit progresser selon un rythme logique. Chaque paragraphe d'argumentation doit obéir à la structure de l'unité argumentative : un énoncé clair de l'idée directrice (l'argument), l'explication théorique de cet argument, l'apport de l'exemple littéraire précis, et enfin une micro-conclusion ou transition vers l'argument suivant."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Le piège de l'accumulation d'exemples",
-          "contenu": "Évitez le catalogue d'œuvres. Mieux vaut analyser en profondeur deux exemples solides et pertinents que d'aligner dix titres de romans ou de pièces de théâtre sans aucune analyse textuelle."
+          "titre": "Équilibre et non-contradiction dans le plan dialectique",
+          "contenu": "Dans un plan dialectique, la thèse ne doit jamais être présentée comme une vérité absolue que l'antithèse viendrait brutalement détruire. Annoncez dès la thèse la validité relative du point de vue (« Il est indéniable que... », « Dans une large mesure... ») afin que le passage à l'antithèse apparaisse comme un approfondissement logique et non comme une contradiction absurde."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration de l'argumentation sur la fonction de la poésie",
-          "contenu": "Sujet : La poésie doit-elle être engagée dans les combats de son temps ?\nArgument : La poésie lyrique, apparemment gratuite, possède une force subversive en exaltant la liberté humaine face à l'oppression.\nExemple : Dans 'Chants d'Ombre' de Léopold Sédar Senghor, le chant mélancolique se fait l'écho de la conscience noire blessée mais debout, réhabilitant la dignité humaine bafouée par la colonisation."
+          "titre": "Plan dialectique sur la fonction de la poésie (type Bac Sénégal)",
+          "contenu": "Sujet : « Le poète doit-il se contenter d'exprimer ses sentiments personnels ou s'engager dans les luttes de son peuple ? »\nI. La poésie comme expression privilégiée de l'intimité et de la sensibilité humaine (lyrisme de Lamartine, nostalgie de l'enfance chez Senghor dans « Joal »).\nII. La poésie comme arme de combat, de révolte et d'éveil des consciences (David Diop dans « Coups de pilon », Aimé Césaire dans « Cahier d'un retour au pays natal », Victor Hugo dans « Les Châtiments »).\nIII. Vers une synthèse : une poésie totale où le « je » intime se fait la voix du « nous » collectif, car la beauté du chant décuple la force du message (Birago Diop, « Souffles » ; Senghor, « Hosties noires »)."
         }
       ],
-      "formules": [
-        "Argument + Explication + Exemple littéraire analysé = Paragraphe argumenté valide"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Rédiger l'introduction et la conclusion",
+      "titre": "3. Construire le paragraphe argumenté, réussir les transitions et mobiliser les citations",
       "explication_complete": [
-        "L'introduction est la vitrine de la copie. Elle se rédige entièrement au brouillon et doit conduire le lecteur du général au particulier en quatre étapes indissociables : l'accroche, la mise en place du sujet, la problématique et l'annonce du plan.",
-        "L'accroche part d'un fait historique, littéraire, culturel ou d'une citation connexe pour amener le sujet en douceur. Ensuite, le sujet est amené, soit par citation directe, soit par reformulation exacte. Vvient ensuite la problématique, qui soulève le débat intellectuel soulevé par le libellé. Enfin, l'annonce du plan présente de manière fluide les grandes étapes de la démonstration sans utiliser de formules scolaires lourdes.",
-        "La conclusion, quant à elle, dresse le bilan synthétique de la démarche accomplie dans le corps du devoir. Elle résume les principales articulations de la démonstration et s'achève par une ouverture, c'est-à-dire une perspective élargie sur une question connexe, littéraire ou culturelle."
+        "La valeur d'une dissertation se mesure concrètement à la solidité de ses paragraphes argumentés. Un paragraphe réussi n'est ni un bloc théorique abstrait ni un récit d'intrigue : c'est une unité de démonstration construite en quatre temps précis. Il s'ouvre par l'énoncé net de l'argument (une idée directrice qui répond directement à l'axe de la partie), se poursuit par son explication ou son approfondissement conceptuel, s'appuie ensuite sur un ou deux exemples littéraires précis et commentés, et s'achève par une phrase de bilan partiel qui reconduit l'exemple à la problématique.",
+        "La richesse culturelle d'un candidat au Baccalauréat sénégalais se manifeste par sa capacité à faire dialoguer la littérature africaine et la littérature française ou universelle. Citer avec précision Léopold Sédar Senghor (« Chants d'ombre », « Hosties noires »), Birago Diop (« Leurres et lueurs », « Les Contes d'Amadou Koumba »), David Diop (« Coups de pilon »), Mariama Bâ (« Une si longue lettre »), Cheikh Hamidou Kane (« L'Aventure ambiguë »), Sembène Ousmane (« Les Bouts de bois de Dieu », « Le Mandat »), Aminata Sow Fall (« La Grève des Bàttu »), Aimé Césaire (« Cahier d'un retour au pays natal ») aux côtés de Victor Hugo, Honoré de Balzac, Émile Zola, Charles Baudelaire, Albert Camus ou Molière prouve une culture vivante et maîtrisée. Attention toutefois à l'exactitude : les titres d'œuvres se soulignent sur une copie manuscrite (et s'écrivent en italique à l'imprimé), tandis que les titres de poèmes ou de chapitres se placent entre guillemets.",
+        "Lorsqu'on intègre une citation d'auteur, celle-ci doit être brève, exacte et grammaticalement fondue dans la phrase, puis commentée. Il vaut mieux reformuler fidèlement une scène précise — comme la détermination des femmes de Thiès marchant jusqu'à Dakar dans « Les Bouts de bois de Dieu » ou le dilemme intérieur de Samba Diallo déchiré entre le foyer ardent de Thierno et l'école nouvelle dans « L'Aventure ambiguë » — que d'inventer une fausse citation entre guillemets.",
+        "Entre les grandes parties, la transition joue le rôle d'articulation vitale. Une transition réussie comporte toujours deux mouvements : un bilan synthétique de la partie qui s'achève (« Ainsi, le roman apparaît-il comme un miroir fidèle des injustices sociales... ») suivi d'une relance interrogative ou concessive qui justifie la partie suivante (« Toutefois, réduire l'écriture romanesque à cette seule fonction documentaire ne risque-t-il pas d'occulter sa puissance esthétique et imaginaire ? »). À l'intérieur d'une même partie, les connecteurs logiques (d'abord, en outre, de plus, certes, cependant, en revanche, par conséquent) assurent la fluidité du raisonnement et guident le correcteur sans effort."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Structure type d'une introduction",
-          "contenu": "1. Accroche (contextualisation).\n2. Citation ou présentation du sujet.\n3. Problématique (questionnement sous forme interrogative).\n4. Annonce du plan (indications claires des axes)."
+          "titre": "La formule du paragraphe argumenté (I-E-E-B)",
+          "contenu": "I (Idée directrice) : Annoncer l'argument dès la première phrase.\nE (Explication) : Développer le mécanisme logique ou esthétique de cet argument.\nE (Exemple analysé) : Mobiliser une œuvre précise (auteur, titre, personnage, épisode ou citation courte) et montrer en quoi elle prouve l'idée.\nB (Bilan partiel) : Reformuler en une phrase ce que cet exemple apporte à la réponse globale."
         },
         {
-          "type": "REGLE",
-          "titre": "L'interdiction de la conclusion abrupte",
-          "contenu": "Ne jamais introduire d'argument nouveau ou d'exemple inédit dans la conclusion. Celle-ci doit clore le débat et non en ouvrir un autre sans l'avoir traité."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Banque de citations clés à mobiliser au Bac (Sénégal & France)",
+          "contenu": "- Victor Hugo (Les Contemplations) : « Insensé, qui crois que je ne suis pas toi ! » (universalité du lyrisme).\n- Stendhal (Le Rouge et le Noir) : « Un roman est un miroir qui se promène sur une grande route » (réalisme).\n- Aimé Césaire (Cahier d'un retour au pays natal) : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche » (engagement).\n- Léopold Sédar Senghor : « La poésie ne doit pas périr. Car alors où serait l'espoir du monde ? » (humanisme poétique).\n- Mariama Bâ (Une si longue lettre) : « Les livres nous unissent » (pouvoir émancipateur de la lecture et de l'écriture)."
         }
       ],
-      "formules": [
-        "Introduction = Accroche -> Sujet -> Problématique -> Plan",
-        "Conclusion = Bilan des axes -> Réponse finale -> Ouverture"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Rédiger l'introduction, la conclusion et maîtriser la gestion des 4 heures",
+      "explication_complete": [
+        "L'introduction et la conclusion sont les deux moments où l'attention du correcteur est maximale : l'introduction crée la première impression et fixe le cap de la copie ; la conclusion scelle la note finale en montrant que le candidat a mené sa démonstration à terme avec maîtrise. Toutes deux doivent être intégralement rédigées au brouillon avant d'être recopiées au propre, sans jamais être sacrifiées faute de temps.",
+        "L'introduction forme un seul paragraphe continu (environ 12 à 18 lignes) structuré en quatre mouvements enchaînés avec souplesse : 1) l'accroche, qui part d'un constat littéraire, historique ou culturel pertinent (éviter absolument les formules banales comme « Depuis la nuit des temps... » ou « De nos jours... ») ; 2) l'insertion du sujet, qui cite intégralement le libellé s'il est bref ou le reformule fidèlement s'il est long, en soulignant ses enjeux ; 3) la problématique, formulée sous forme d'une question centrale précise (ou de deux questions complémentaires) ; 4) l'annonce du plan, qui expose clairement les grandes étapes du devoir en évitant les tournures mécaniques (« Dans une première partie nous verrons... ») au profit de phrases élégantes (« Il conviendra d'abord d'examiner..., avant de montrer en quoi..., afin de dégager enfin... »).",
+        "La conclusion forme également un paragraphe dense (environ 10 à 12 lignes) en trois temps : 1) le bilan synthétique qui rappelle le cheminement accompli sans répéter mot pour mot le développement ; 2) la réponse claire, nuancée et définitive à la problématique posée en introduction ; 3) l'ouverture, qui élargit la réflexion vers une œuvre connexe, un autre genre artistique (cinéma de Sembène Ousmane, musique, théâtre) ou une question contemporaine pertinente, sans jamais lancer un nouveau sujet hors de propos ni introduire d'argument oublié.",
+        "Sur le plan pratique, la gestion des 4 heures d'épreuve au Baccalauréat obéit à une discipline rigoureuse : 25 minutes pour analyser le sujet et choisir la problématique ; 45 minutes pour bâtir le plan détaillé avec tous les arguments et exemples précis ; 20 minutes pour rédiger au brouillon l'introduction et la conclusion ; 2 heures 10 pour rédiger soigneusement au propre en sautant deux lignes entre l'introduction, les grandes parties et la conclusion, et une ligne entre les sous-parties ; enfin, 20 minutes impératives de relecture consacrée à l'orthographe, aux accords, à la ponctuation et à la propreté de la présentation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Présentation matérielle et interdit des titres apparents",
+          "contenu": "En dissertation littéraire au Baccalauréat, on ne met JAMAIS de titres apparents (pas de « I. Thèse », pas de « Introduction », pas de puces). La structure doit apparaître visuellement par les alinéas et les sauts de lignes, et intellectuellement par la clarté des phrases d'accroche et des transitions."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les 4 erreurs qui font chuter la note sous la moyenne",
+          "contenu": "1. Le hors-sujet ou le placage d'un cours appris par cœur sans lien avec la citation.\n2. L'absence d'exemples littéraires précis ou l'accumulation de titres non analysés.\n3. La conclusion bâclée ou absente par manque de gestion du temps.\n4. Une langue relâchée, l'usage abusif du « je » personnel ou des fautes d'orthographe répétées."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance du type de sujet",
-      "enonce": "Analysez les libellés suivants et indiquez s'il s'agit d'un sujet d'analyse, d'illustration ou de discussion : 1. 'Le roman est un miroir que l'on promène le long d'un chemin.' Discutez cette affirmation de Stendhal. 2. En vous appuyant sur vos lectures, analysez comment la poésie négro-africaine exprime la quête d'identité. 3. Pensez-vous que le théâtre tragique doive nécessairement se terminer par la mort du héros ?",
+      "titre": "Identifier la consigne et choisir le plan adéquat",
+      "enonce": "Pour chacun des trois sujets suivants, identifiez les mots-clés, le type de consigne et le type de plan le plus pertinent (dialectique, thématique ou analytique) en justifiant votre choix :\n1. « Le théâtre n'a d'autre but que de faire rire le spectateur pour lui faire oublier ses soucis quotidiens. » Discutez cette opinion.\n2. En vous appuyant sur les œuvres étudiées, montrez comment les écrivains africains représentent le conflit entre tradition et modernité.\n3. On constate aujourd'hui une baisse de la lecture de livres imprimés chez les lycéens au profit des écrans. Analysez ce phénomène et proposez des pistes pour redonner le goût de lire.",
       "corrige_etapes": [
-        "1. Le premier sujet invite à discuter une citation célèbre : c'est un sujet de discussion classique nécessitant un plan dialectique.",
-        "2. Le deuxième sujet demande d'analyser un procédé et un thème à travers un corpus : c'est un sujet d'analyse thématique et stylistique.",
-        "3. Le troisième sujet pose une question directe ouvrant sur un débat esthétique : c'est un sujet de discussion nécessitant l'examen des fonctions de la tragédie."
+        "Sujet 1 : Mots-clés = « théâtre », « n'a d'autre but que » (restriction forte), « faire rire », « oublier ses soucis ». Consigne = « Discutez ». Plan adapté = Plan dialectique : I. Le théâtre comme espace de divertissement et de comique libérateur (Molière, comédie satirique) ; II. Les limites de cette vision : le théâtre instruit, dénonce et émeut (tragédie, drame social, Aimé Césaire dans La Tragédie du roi Christophe) ; III. Synthèse : le rire lui-même est une arme critique (« Castigat ridendo mores », corriger les mœurs par le rire).",
+        "Sujet 2 : Mots-clés = « écrivains africains », « représentent », « conflit », « tradition », « modernité ». Consigne = « Montrez comment » (sujet d'analyse ouverte). Plan adapté = Plan thématique : I. L'attachement aux valeurs ancestrales et à la mémoire collective (Birago Diop, Senghor) ; II. Le choc de la modernité coloniale et postcoloniale sources de déchirement (Cheikh Hamidou Kane, L'Aventure ambiguë) ; III. La recherche d'une synthèse féconde et d'une modernité enracinée (Mariama Bâ, Une si longue lettre).",
+        "Sujet 3 : Mots-clés = « baisse de la lecture », « lycéens », « écrans », « pistes ». Consigne = « Analysez ce phénomène et proposez des pistes » (sujet de discussion socioculturelle). Plan adapté = Plan analytique : I. Constat nuancé de la mutation des pratiques de lecture chez les jeunes ; II. Les causes majeures (attrait des réseaux sociaux, coût des livres, déficit de bibliothèques de proximité) ; III. Des pistes concrètes (clubs de lecture scolaires, bibliothèques numériques, valorisation des auteurs locaux)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Rédaction d'une introduction complète",
-      "enonce": "Rédigez l'introduction complète (environ 15 lignes) du sujet suivant, proposé dans un lycée de Dakar : 'Certains pensent que la littérature africaine ne doit servir que de tribune politique pour éveiller les consciences. Qu'en pensez-vous ?'",
+      "type": "Application",
+      "titre": "Corriger et améliorer une transition entre deux parties",
+      "enonce": "Un élève de Terminale L a écrit la transition suivante entre sa thèse (la littérature engagée défend les opprimés) et son antithèse (la littérature vise aussi la beauté esthétique) : « Après avoir vu que la littérature est engagée, nous allons maintenant voir dans une deuxième partie qu'elle est aussi esthétique. »\n1. Relevez les deux défauts majeurs de cette transition.\n2. Proposez une réécriture fluide et élégante digne du Baccalauréat.",
       "corrige_etapes": [
-        "1. Accroche : Partir de la mission originelle des écrivains africains au lendemain des indépendances (la lutte contre l'aliénation).",
-        "2. Présentation du sujet : Exposer la vision utilitariste de la littérature selon laquelle l'art doit être au service de la cité.",
-        "3. Problématique : Se demander si la fonction politique et sociale de l'écriture n'étouffe pas sa dimension esthétique et universelle.",
-        "4. Annonce du plan : Montrer dans un premier temps la nécessité de l'engagement littéraire, puis nuancer en soulignant la primauté de la liberté esthétique de l'écrivain."
+        "1. Défauts relevés : d'une part, la formulation est lourde et scolaire (« Après avoir vu... nous allons maintenant voir dans une deuxième partie... ») ; d'autre part, il n'y a aucun lien logique ni aucun questionnement qui explique pourquoi l'on passe de l'engagement à l'esthétique.",
+        "2. Proposition de réécriture : « Ainsi, la littérature s'affirme-t-elle comme une tribune irremplaçable qui donne voix aux sans-voix et éclaire les combats historiques. Cependant, à vouloir réduire l'œuvre littéraire à sa seule utilité politique ou sociale, ne risque-t-on pas d'oublier que c'est d'abord par le travail de la langue, la puissance de l'imaginaire et la quête de la beauté qu'un texte traverse les siècles ? »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Élaboration d'un paragraphe argumenté",
-      "enonce": "Dans le cadre de la préparation au Baccalauréat littéraire, rédigez un paragraphe argumenté (environ 20 lignes) illustrant l'idée selon laquelle le roman d'analyse psychologique permet de sonder les profondeurs de l'âme humaine, en prenant appui sur une œuvre au programme (par exemple 'Une si longue lettre' de Mariama Bâ).",
+      "type": "Approfondissement",
+      "titre": "Rédiger un paragraphe argumenté complet (méthode I-E-E-B)",
+      "enonce": "Dans le cadre d'une dissertation sur le sujet : « Le roman est-il un instrument efficace pour dénoncer les dysfonctionnements de la société ? », rédigez un paragraphe argumenté complet (18 à 22 lignes) en appliquant la structure Idée directrice + Explication + Exemple littéraire analysé (sénégalais ou français) + Bilan partiel.",
       "corrige_etapes": [
-        "1. Énoncer l'idée directrice : Le roman épistolaire ou psychologique lève le voile sur les tourments intérieurs et la complexité des sentiments féminins face à l'épreuve du deuil et de la polygamie.",
-        "2. Apporter l'explication théorique : La forme épistolaire permet une plongée intime dans la conscience de la locutrice, Ramatoulaye.",
-        "3. Mobiliser l'exemple littéraire précis : Analyser la posture de Ramatoulaye écrivant à Aïssatou dans 'Une si longue lettre', consignant ses réflexions sur la solitude, la dignité et la condition de la femme sénégalaise moderne.",
-        "4. Conclure le paragraphe en montrant comment cette introspection dépasse le cas individuel pour atteindre une portée universelle."
+        "Étape 1 (Idée directrice) : En donnant chair à des personnages confrontés aux abus de pouvoir et aux inégalités, le roman rend visibles et sensibles les tares sociales que les discours officiels cherchent souvent à masquer.",
+        "Étape 2 (Explication) : Contrairement au traité théorique qui s'adresse à la seule raison abstraite, le récit romanesque mobilise l'émotion, l'ironie et l'identification. En suivant le parcours d'individus ordinaires broyés par un système injuste, le lecteur est amené à juger par lui-même l'hypocrisie des puissants.",
+        "Étape 3 (Exemple littéraire analysé) : C'est précisément la force de « La Grève des Bàttu » (1979) de la romancière sénégalaise Aminata Sow Fall. À travers le personnage de Mour Ndiaye, directeur de la Salubrité publique qui chasse brutalement les mendiants des rues de Dakar pour plaire aux touristes et obtenir le poste de vice-président, l'autrice dévoile le cynisme d'une élite opportuniste. Lorsque les mendiants, conduits par Salla Niang, décident de faire grève et privent les notables de l'aumône rituelle nécessaire à leurs sacrifices, la satire renverse les rapports de force et expose l'hypocrisie religieuse et politique de la bourgeoisie urbaine.",
+        "Étape 4 (Bilan partiel) : Par le biais de la fiction satirique, le roman ne se contente donc pas de refléter le réel : il en révèle les contradictions cachées et invite le lecteur à une prise de conscience citoyenne."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger une introduction défaillante",
+      "enonce": "Voici l'introduction rédigée par un candidat sur le sujet : « Lire des romans, est-ce fuir la réalité ou mieux la comprendre ? »\nTexte de l'élève : « Depuis la nuit des temps, les hommes aiment lire des livres. Aujourd'hui, beaucoup de gens disent que lire des romans fait fuir la réalité. Mais est-ce vrai ? Dans une première partie je vais dire que le roman fait rêver et dans une deuxième partie je vais dire qu'il explique la vie. »\n1. Identifiez quatre erreurs méthodologiques dans cette introduction.\n2. Rédigez une introduction corrigée conforme aux exigences du Bac.",
+      "corrige_etapes": [
+        "1. Erreurs identifiées : (a) Accroche cliché (« Depuis la nuit des temps ») ; (b) Reformulation imprécise et familière (« beaucoup de gens disent ») ; (c) Problématique trop pauvre et fermée (« Mais est-ce vrai ? ») ; (d) Annonce du plan scolaire et à la première personne (« Dans une première partie je vais dire... »).",
+        "2. Introduction modèle rédigée : « Genre protée par excellence, le roman n'a cessé, depuis son essor moderne, de susciter des jugements contradictoires : tantôt suspecté de détourner l'esprit vers des chimères, tantôt célébré comme le plus lucide des miroirs humains. C'est cette ambivalence fondamentale que pose la question de savoir si la lecture romanesque constitue une fuite hors du réel ou, au contraire, un moyen privilégié de le comprendre. Dès lors, comment une œuvre fondée sur la fiction et l'imaginaire peut-elle éclairer la vérité du monde sans nous en éloigner ? Pour répondre à cette interrogation, il conviendra d'abord d'examiner en quoi le roman offre une évasion salvatrice loin des pesanteurs du quotidien, avant de montrer qu'il demeure un puissant outil d'analyse psychologique et sociale, afin de souligner enfin que le détour par l'imaginaire est précisément la condition d'une compréhension plus profonde de la réalité. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac Sénégal (Série L) — Engagement et esthétique en littérature",
+      "enonce": "Sujet : Dans un entretien célèbre, un critique contemporain affirme : « L'écrivain africain n'a pas le droit de se réfugier dans le rêve ou la recherche de la beauté ; sa plume doit être exclusivement une arme au service des combats de son peuple. »\nEn vous appuyant sur vos lectures littéraires, discutez cette affirmation.\nTravail demandé : Rédigez intégralement l'analyse du sujet, l'introduction complète, le plan détaillé avec exemples précis, ainsi que la conclusion rédigée.",
+      "corrige_etapes": [
+        "1. Analyse du sujet : Mots-clés = « écrivain africain », « pas le droit », « rêve / beauté » (fonction esthétique et lyrique), « exclusivement » (terme restrictif central), « arme / combats de son peuple » (fonction engagée). Tension : Faut-il opposer l'utilité sociale de la littérature africaine à sa liberté esthétique ? Plan dialectique en 3 parties.",
+        "2. Introduction intégralement rédigée : « Née dans le creuset de l'histoire coloniale et des luttes d'émancipation, la littérature africaine d'expression française s'est très tôt imposée comme une parole de résistance et de dignité. C'est fort de cet héritage qu'un critique contemporain soutient que l'écrivain africain « n'a pas le droit de se réfugier dans le rêve ou la recherche de la beauté », sa plume devant servir « exclusivement » d'arme pour les combats de son peuple. Une telle exigence, aussi noble soit-elle, soulève toutefois un débat essentiel : la mission sociale et politique de l'écrivain africain doit-elle exclure la liberté créatrice et la quête esthétique ? Si l'histoire montre à quel point la littérature africaine a joué un rôle décisif dans l'éveil des consciences, il convient néanmoins de reconnaître que la réduire à un simple instrument de combat risquerait d'appauvrir sa richesse humaine et artistique ; nous verrons enfin que c'est précisément l'alliance de la beauté formelle et de l'engagement qui confère aux grandes œuvres leur portée universelle. »",
+        "3. Plan détaillé avec exemples : I. La légitimité historique et morale d'une littérature de combat — A. Dénoncer l'oppression coloniale et réhabiliter l'identité bafouée (David Diop, « Coups de pilon », poème « Afrique » ; Aimé Césaire, « Cahier d'un retour au pays natal »). B. Critiquer les dérives postcoloniales et défendre les droits humains (Sembène Ousmane, « Les Bouts de bois de Dieu » sur la grève du Dakar-Niger ; Mariama Bâ, « Une si longue lettre » sur la condition féminine ; Aminata Sow Fall, « La Grève des Bàttu »).\nII. Les limites d'une conception exclusivement utilitariste de l'écriture — A. Le risque de réduire l'œuvre à un tract idéologique éphémère qui disparaît avec l'actualité qui l'a fait naître. B. Le droit inaliénable de l'écrivain d'explorer l'intime, le rêve, le merveilleux et la beauté du monde (Birago Diop, « Les Contes d'Amadou Koumba » ; Léopold Sédar Senghor célébrant la nuit africaine et la féminité dans « Femme noire » ; l'universalité du lyrisme chez Baudelaire).\nIII. Synthèse : l'esthétique comme condition de la véritable efficacité de l'engagement — A. Une œuvre touche durablement les consciences parce qu'elle est portée par une langue puissante, des images neuves et un rythme singulier (le verset senghorien dans « Hosties noires » ; le tragique intériorisé de Samba Diallo dans « L'Aventure ambiguë » de Cheikh Hamidou Kane). B. L'écrivain sert le mieux son peuple en demeurant libre de créer des œuvres durables qui dialoguent avec toute l'humanité.",
+        "4. Conclusion intégralement rédigée : « Au terme de cette réflexion, il apparaît que l'affirmation du critique rend justement hommage à la vocation historique de la littérature africaine, qui a su accompagner les combats pour la liberté, la justice sociale et la dignité. Cependant, enfermer l'écrivain dans le seul rôle de militant et lui interdire le rêve ou la recherche esthétique serait méconnaître la nature profonde de l'art littéraire. Loin de s'opposer, engagement et beauté se renforcent mutuellement : c'est la force poétique d'un texte qui assure la survie et le rayonnement de son message. À l'heure où le cinéma africain, de Sembène Ousmane à Djibril Diop Mambéty, conjugue lui aussi regard critique et audace esthétique, la création artistique demeure avant tout un espace de liberté souveraine. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac Sénégal (Séries S & L) — Discussion sur le progrès numérique et le livre",
+      "enonce": "Sujet de discussion : « Avec l'essor d'Internet, des smartphones et de l'intelligence artificielle, le livre imprimé est condamné à disparaître et la lecture approfondie n'a plus d'avenir chez les jeunes générations. »\nPartagez-vous ce constat pessimiste ? Vous développerez une réflexion organisée appuyée sur des exemples précis tirés de votre culture et de l'actualité.\nTravail demandé : Rédigez l'introduction complète, le plan détaillé argumenté et la conclusion complète.",
+      "corrige_etapes": [
+        "1. Analyse du sujet : Sujet de discussion sur un enjeu culturel contemporain. Mots-clés = « Internet / smartphones / IA », « livre imprimé condamné à disparaître », « lecture approfondie n'a plus d'avenir ». Consigne = « Partagez-vous ce constat pessimiste ? » -> Plan dialectique.",
+        "2. Introduction rédigée : « L'entrée fulgurante du numérique, des smartphones et des outils d'intelligence artificielle dans le quotidien des lycéens, à Dakar comme partout dans le monde, bouleverse profondément notre rapport au savoir et à l'écrit. Devant la place croissante des écrans, certains observateurs estiment avec pessimisme que le livre imprimé est voué à disparaître et que la lecture longue n'a plus d'avenir chez les jeunes générations. Ce diagnostic alarmiste reflète-t-il une fatalité inéluctable, ou assistons-nous plutôt à une recomposition des pratiques de lecture où le papier et le numérique peuvent coexister ? Il conviendra d'abord de comprendre sur quels constats réels repose cette inquiétude, avant de montrer que le livre imprimé et la lecture approfondie conservent des atouts irremplaçables, afin d'envisager enfin une complémentarité féconde entre culture du livre et outils numériques. »",
+        "3. Plan détaillé : I. Les fondements du constat pessimiste : une concurrence réelle des écrans — A. La fragmentation de l'attention favorisée par les vidéos courtes et les notifications incessantes, qui rend plus ardu l'effort de concentration exigé par un roman long. B. L'accès immédiat aux résumés automatisés par l'IA, qui tente certains élèves de contourner la lecture intégrale des œuvres au programme.\nII. Les limites de cette prophétie : la vitalité persistante du livre et de la lecture — A. Le livre imprimé reste un objet affectif, durable et accessible sans électricité ni connexion Internet, un avantage décisif dans de nombreuses localités du Sénégal. B. Le renouveau des salons du livre (comme la FILDAK à Dakar), des clubs de lecture scolaires et de l'édition africaine contemporaine prouve l'appétit des jeunes pour les grandes histoires et la réflexion approfondie (succès des romanciers sénégalais contemporains, de Ken Bugul à Mohamed Mbougar Sarr).\nIII. Dépassement : vers une alliance intelligente entre numérique et lecture approfondie — A. Le numérique lui-même peut devenir un tremplin vers le livre (bibliothèques numériques, plateformes éducatives hors ligne, partage de coups de cœur littéraires sur les réseaux). B. L'école et la famille ont un rôle clé pour apprendre aux jeunes à utiliser l'IA comme un tuteur et non comme un substitut de la pensée personnelle.",
+        "4. Conclusion rédigée : « En définitive, si l'omniprésence des écrans et des technologies nouvelles fragilise effectivement le temps consacré à la lecture longue, annoncer la mort du livre imprimé relève d'un pessimisme excessif. De même que la télévision n'a pas tué le cinéma ni la radio, le numérique ne supprime pas le besoin humain d'habiter un texte lentement et en profondeur. L'enjeu de notre génération n'est donc pas de choisir entre le livre et l'écran, mais d'éduquer à un usage équilibré où la technologie élargit l'accès à la culture écrite. Comme le rappelait Mariama Bâ dans « Une si longue lettre », les livres demeurent une arme pacifique irremplaçable pour former des esprits libres et critiques. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel type de plan convient le mieux à un sujet de discussion ?",
+      "question": "Quelle est la principale différence entre une dissertation littéraire et un sujet de discussion au Baccalauréat ?",
       "options": [
-        "Un plan thématique en trois parties sans opposition",
-        "Un plan dialectique (thèse, antithèse, synthèse)",
-        "Un plan chronologique retraçant l'histoire littéraire",
-        "Un résumé linéaire du texte"
+        "La dissertation littéraire ne comporte pas de problématique.",
+        "La dissertation littéraire s’appuie prioritairement sur des œuvres littéraires, tandis que la discussion ouvre sur des enjeux socioculturels plus larges.",
+        "Le sujet de discussion interdit toute référence à des auteurs.",
+        "La dissertation littéraire s’écrit sous forme de dialogue."
       ],
       "correctIndex": 1,
-      "explanation": "Le sujet de discussion invite à examiner le pour et le contre d'une opinion, ce qui justifie l'emploi du plan dialectique."
+      "explanation": "Les deux exercices partagent la même rigueur argumentative, mais la dissertation littéraire mobilise avant tout la culture littéraire, alors que la discussion peut aussi intégrer des références historiques, sociales ou culturelles."
     },
     {
-      "question": "Que doit contenir impérativement l'introduction avant l'annonce du plan ?",
+      "question": "Pourquoi faut-il repérer les adverbes restrictifs (« seulement », « uniquement », « ne... que ») dans un libellé ?",
       "options": [
-        "La biographie complète de l'auteur de la citation",
-        "La correction de tous les exercices du devoir",
-        "La problématique sous forme de questionnement",
-        "Le résumé détaillé des œuvres lues"
+        "Pour les supprimer en recopiant la citation.",
+        "Parce qu’ils signalent le caractère excessif ou absolu d’une thèse et ouvrent la voie à la discussion.",
+        "Parce qu’ils imposent obligatoirement un plan analytique.",
+        "Parce qu’ils interdisent de nuancer le propos."
       ],
-      "correctIndex": 2,
-      "explanation": "La problématique est l'élément central de l'introduction qui pose le problème intellectuel à résoudre."
+      "correctIndex": 1,
+      "explanation": "Un terme restrictif rend souvent une affirmation trop exclusive ; c'est le levier idéal pour construire la problématique et l'antithèse."
     },
     {
-      "question": "Comment doit-on utiliser un exemple littéraire dans le corps du devoir ?",
+      "question": "Dans un plan dialectique, quel est le rôle véritable de la troisième partie (la synthèse) ?",
       "options": [
-        "Le citer en bloc sans explication",
-        "Le mentionner uniquement par son titre",
-        "L'analyser et l'expliquer en l'articulant à l'argument",
-        "Le recopier intégralement de mémoire"
+        "Répéter exactement les mêmes exemples que dans la première partie.",
+        "Contredire totalement la thèse et l’antithèse sans logique.",
+        "Dépasser l’opposition apparente en montrant comment les deux aspects s’articulent à un niveau supérieur.",
+        "Ajouter des citations oubliées en vrac."
       ],
       "correctIndex": 2,
-      "explanation": "L'exemple littéraire doit toujours être analysé pour prouver l'argument développé et non servir de simple décoration."
+      "explanation": "La synthèse n'est pas un compromis mou : elle résout la tension en formulant une perspective plus haute qui intègre la part de vérité de chaque partie."
     },
     {
-      "question": "Quelle est la fonction de la conclusion ?",
+      "question": "Quel plan convient le mieux au sujet : « Quelles sont les différentes fonctions du personnage de roman ? »",
       "options": [
-        "Introduire un argument inédit non traité",
-        "Critiquer sévèrement les auteurs cités",
-        "Dresser le bilan de la démonstration et ouvrir sur une perspective",
-        "S'excuser pour les fautes d'orthographe"
+        "Un plan thématique explorant plusieurs fonctions complémentaires.",
+        "Un plan chronologique siècle par siècle.",
+        "Un plan uniquement polémique.",
+        "Un résumé de deux romans."
       ],
-      "correctIndex": 2,
-      "explanation": "La conclusion résume les grands axes du devoir et propose une ouverture culturelle ou littéraire."
+      "correctIndex": 0,
+      "explanation": "La question ouverte « Quelles sont les différentes fonctions... » appelle un plan thématique organisé en axes progressifs."
     },
     {
-      "question": "Dans un sujet de discussion, quelle attitude le candidat doit-il adopter face à une citation provocante ?",
+      "question": "Comment doit-on présenter un titre d'œuvre complète sur une copie manuscrite du Baccalauréat ?",
       "options": [
-        "Une adhésion aveugle et laudative",
-        "Un rejet total et injurieux",
-        "Une analyse nuancée et critique",
-        "L'ignorer complètement et changer de sujet"
+        "Entre parenthèses uniquement.",
+        "En le soulignant soigneusement.",
+        "En majuscules sans accents.",
+        "Sans aucun signe distinctif."
       ],
-      "correctIndex": 2,
-      "explanation": "L'esprit critique au baccalauréat exige la nuance, l'examen des limites et le dépassement de la position initiale."
+      "correctIndex": 1,
+      "explanation": "Dans un devoir manuscrit, on souligne toujours les titres d'œuvres complètes (ex. : Une si longue lettre) et on met entre guillemets les titres de poèmes ou de chapitres."
+    },
+    {
+      "question": "Quels sont les quatre éléments constitutifs d'un paragraphe argumenté complet ?",
+      "options": [
+        "Titre, citation, résumé, ouverture.",
+        "Idée directrice, explication, exemple littéraire analysé, bilan partiel.",
+        "Accroche, problématique, plan, conclusion.",
+        "Biographie, date de naissance, titre, morale."
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure I-E-E-B (Idée, Explication, Exemple analysé, Bilan) garantit des paragraphes démonstratifs, riches et structurés."
+    },
+    {
+      "question": "Quelle est la règle concernant les titres apparents (« I. Thèse », « Conclusion ») en dissertation littéraire ?",
+      "options": [
+        "Ils sont obligatoires et notés sur 2 points.",
+        "Ils sont proscrits : la structure doit ressortir par les alinéas, les sauts de lignes et les transitions.",
+        "Ils sont autorisés uniquement en série S.",
+        "Il faut les écrire au stylo rouge."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une dissertation littéraire est un texte continu et élégant ; on ne met jamais de titres apparents ni de listes à puces."
+    },
+    {
+      "question": "À quoi sert une phrase de transition entre la première et la deuxième grande partie ?",
+      "options": [
+        "À allonger artificiellement la copie.",
+        "À dresser le bilan de la partie achevée et à introduire logiquement la partie suivante.",
+        "À présenter l’auteur de la citation.",
+        "À remplacer la conclusion finale."
+      ],
+      "correctIndex": 1,
+      "explanation": "La transition assure la continuité logique : elle clôt un moment de la démonstration tout en justifiant l'ouverture du suivant."
+    },
+    {
+      "question": "Parmi ces accroches d'introduction, laquelle faut-il absolument éviter ?",
+      "options": [
+        "Partir d’un paradoxe littéraire précis.",
+        "Commencer par « Depuis la nuit des temps, les hommes écrivent des livres ».",
+        "Évoquer le contexte historique d’un mouvement littéraire.",
+        "S’appuyer sur une citation connexe éclairante."
+      ],
+      "correctIndex": 1,
+      "explanation": "Les formules clichés et trop vagues (« Depuis la nuit des temps », « De tout temps ») donnent immédiatement une impression de banalité au correcteur."
+    },
+    {
+      "question": "Quelle œuvre sénégalaise illustre particulièrement bien la satire sociale de l'hypocrisie des élites urbaines ?",
+      "options": [
+        "La Grève des Bàttu d’Aminata Sow Fall.",
+        "Les Contemplations de Victor Hugo.",
+        "Les Fleurs du mal de Charles Baudelaire.",
+        "Le Cid de Pierre Corneille."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans La Grève des Bàttu (1979), Aminata Sow Fall met en scène la grève des mendiants face au cynisme du haut fonctionnaire Mour Ndiaye."
+    },
+    {
+      "question": "Que doit contenir impérativement la conclusion d'une dissertation ?",
+      "options": [
+        "Un nouvel argument oublié dans le développement.",
+        "Le bilan du raisonnement, la réponse claire à la problématique et une ouverture pertinente.",
+        "Une longue citation non commentée.",
+        "Une demande d’indulgence adressée au correcteur."
+      ],
+      "correctIndex": 1,
+      "explanation": "La conclusion clôt définitivement le débat par un bilan synthétique, une réponse nuancée à la problématique et une ouverture culturelle mesurée."
+    },
+    {
+      "question": "Quelle durée est recommandée pour la relecture finale sur une épreuve de 4 heures ?",
+      "options": [
+        "Aucune, il faut écrire jusqu’à la dernière seconde.",
+        "Environ 15 à 20 minutes dédiées à l’orthographe, la syntaxe et la ponctuation.",
+        "Une heure complète.",
+        "Deux minutes pour compter les pages."
+      ],
+      "correctIndex": 1,
+      "explanation": "Garder 15 à 20 minutes de relecture permet d'éliminer de nombreuses fautes d'inattention et de soigner la clarté de l'expression, critère majeur au Bac."
     }
   ],
   "fiche_memo": [
-    "L'analyse du libellé est l'étape fondatrice : repérer les mots-clés, les restrictions et les présupposés.",
-    "Le plan dialectique (thèse, antithèse, synthèse) est l'ossature privilégiée du sujet de discussion.",
-    "L'introduction suit une progression rigoureuse : accroche, sujet, problématique, annonce du plan.",
-    "Un paragraphe argumenté exige l'association étroite d'un argument théorique et d'un exemple littéraire analysé.",
-    "Les exemples doivent être précis (noms d'auteurs, titres d'œuvres, situations, personnages) et jamais approximatifs.",
-    "La conclusion récapitule les étapes du devoir et s'achève par une ouverture pertinente."
+    "Analyser le sujet 20 minutes au brouillon : isoler les mots-clés, repérer les adverbes restrictifs (« seulement », « ne... que ») et formuler une problématique précise.",
+    "Choisir le plan d'après la consigne : dialectique (discuter/examiner une thèse), thématique (explorer des fonctions/aspects), analytique (constat, causes, solutions).",
+    "Introduction en 4 temps (un seul paragraphe) : Accroche -> Insertion/reformulation du sujet -> Problématique -> Annonce fluide du plan.",
+    "Paragraphe argumenté (I-E-E-B) : Idée directrice + Explication + Exemple littéraire précis et analysé + Bilan partiel.",
+    "Croiser intelligemment les références africaines (Senghor, Birago Diop, David Diop, Mariama Bâ, Cheikh Hamidou Kane, Sembène Ousmane, Aminata Sow Fall, Césaire) et françaises (Hugo, Balzac, Zola, Baudelaire, Camus, Molière).",
+    "Soigner les transitions : bilan de la partie achevée + relance logique annonçant la partie suivante.",
+    "Présentation sans titres apparents : utiliser les alinéas et les sauts de lignes ; souligner les titres d'œuvres complètes.",
+    "Conclusion en 3 temps : Bilan synthétique -> Réponse claire à la problématique -> Ouverture pertinente (zéro nouvel argument)."
   ],
   "lexique": [
     {
-      "terme": "Dissertation",
-      "definition": "Exercice écrit qui consiste à traiter de manière méthodique et argumentée un sujet littéraire ou philosophique."
-    },
-    {
       "terme": "Problématique",
-      "definition": "Ensemble des questions posées par un sujet et qui orientent toute la démonstration du devoir."
+      "definition": "Question centrale qui révèle la tension, le paradoxe ou l'enjeu intellectuel d'un sujet et guide toute la démonstration."
     },
     {
       "terme": "Plan dialectique",
-      "definition": "Structure argumentative en trois temps consistant à exposer une thèse, à lui opposer une antithèse, puis à les dépasser dans une synthèse."
+      "definition": "Progression argumentative en trois mouvements : thèse (validité de l'opinion), antithèse (limites et nuances) et synthèse (dépassement)."
     },
     {
-      "terme": "Argument",
-      "definition": "Idée directrice ou raison avancée pour démontrer la valadité d'une thèse."
+      "terme": "Plan thématique",
+      "definition": "Organisation du devoir par grands domaines ou fonctions complémentaires répondant à une question ouverte."
+    },
+    {
+      "terme": "Plan analytique",
+      "definition": "Démarche fondée sur le constat d'un phénomène, l'examen de ses causes et l'analyse de ses conséquences ou solutions."
+    },
+    {
+      "terme": "Transition",
+      "definition": "Paragraphe ou phrase charnière reliant deux grandes parties en résumant l'acquis précédent et en ouvrant l'étape suivante."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Procédé argumentatif qui consiste à reconnaître partiellement la valeur d'un point de vue (« Certes... ») avant de le nuancer ou de le dépasser (« Toutefois... »)."
+    },
+    {
+      "terme": "Catalogue d’exemples",
+      "definition": "Défaut consistant à accumuler des titres d'œuvres ou des noms d'auteurs sans les analyser ni les relier précisément à l'argument."
+    },
+    {
+      "terme": "Hors-sujet",
+      "definition": "Erreur grave qui consiste à traiter un thème voisin ou à réciter un cours au lieu de répondre exactement à la question posée."
     },
     {
       "terme": "Ouverture",
-      "definition": "Dernière phrase de la conclusion qui élargit la perspective du sujet vers un horizon littéraire, philosophique ou culturel plus vaste."
+      "definition": "Dernière phrase de la conclusion élargissant la réflexion vers une œuvre connexe, un autre art ou un enjeu contemporain pertinent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Introduction",
+      "front": "Quelles sont les 4 étapes obligatoires d’une introduction de dissertation ?",
+      "back": "1. Accroche (mise en contexte sans cliché) ; 2. Insertion ou reformulation fidèle du sujet ; 3. Problématique ; 4. Annonce fluide du plan."
+    },
+    {
+      "tag": "Plans",
+      "front": "Quand choisir le plan dialectique plutôt que le plan thématique ?",
+      "back": "Le plan dialectique (thèse, antithèse, synthèse) s'impose face à une opinion discutable (« Discutez », « Pensez-vous que... »). Le plan thématique répond à une question ouverte (« Quelles sont les fonctions de... ? »)."
+    },
+    {
+      "tag": "Paragraphe",
+      "front": "Que signifie la structure I-E-E-B d’un paragraphe argumenté ?",
+      "back": "Idée directrice (argument) + Explication théorique + Exemple littéraire précis et analysé + Bilan partiel ramenant à la problématique."
+    },
+    {
+      "tag": "Transitions",
+      "front": "Quels sont les deux mouvements d’une transition réussie ?",
+      "back": "1. Bilan rapide de la partie qui vient de s'achever (« Ainsi... ») ; 2. Relance nuancée ou interrogative qui justifie la partie suivante (« Toutefois, ne convient-il pas... ? »)."
+    },
+    {
+      "tag": "Normes",
+      "front": "Comment distinguer un titre d’œuvre complète d’un titre de poème sur une copie manuscrite ?",
+      "back": "On souligne les titres d'œuvres complètes (ex. : Chants d'ombre) et on place entre guillemets les titres de poèmes ou chapitres (ex. : « Femme noire »)."
+    },
+    {
+      "tag": "Conclusion",
+      "front": "Qu’est-il strictement interdit de faire dans la conclusion d’une dissertation ?",
+      "back": "Introduire un nouvel argument non traité dans le développement ou relancer un débat contradictoire qui annule la démonstration."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Méthodologie approfondie de la dissertation littéraire et du sujet de discussion au baccalauréat, de l'analyse du libellé à la rédaction de la conclusion."
+  }
 }

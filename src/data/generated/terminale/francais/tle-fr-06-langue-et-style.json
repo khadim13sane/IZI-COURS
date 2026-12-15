@@ -6,237 +6,440 @@
   "numero_chapitre": 6,
   "titre_chapitre": "Les ressources de la langue et du style",
   "duree_heures": 4,
+  "partie": "Partie II — Argumentation et maîtrise de la langue",
+  "resume_court": "Maîtrise des outils d’analyse linguistique et stylistique exigés au Baccalauréat : figures de style, registres littéraires, situation d’énonciation, modalisation, points de vue narratifs et discours rapportés.",
   "objectifs_pedagogiques": [
-    "Analyser la situation d'énonciation et identifier les marques de subjectivité",
-    "Maîtriser les principales figures de style et leur fonction argumentative",
-    "Reconnaître et interpréter les tonalités littéraires dans un texte d'examen",
-    "Répondre avec rigueur aux questions de grammaire et de stylistique du baccalauréat"
+    "Identifier et interpréter avec précision les figures de style (analogie, opposition, insistance, atténuation, substitution) dans leur portée argumentative",
+    "Caractériser les principales tonalités littéraires (lyrique, tragique, épique, pathétique, satirique, ironique, polémique, didactique) à partir d’indices textuels concordants",
+    "Analyser la situation d’énonciation, la modalisation et les formes de discours rapportés pour dégager la position de l’énonciateur",
+    "Distinguer les trois focalisations narratives (zéro, interne, externe) et en mesurer les effets sur le lecteur",
+    "Mobiliser ces outils dans le commentaire composé, le texte suivi de questions et la dissertation du Baccalauréat"
   ],
   "prerequis": [
-    "Notions de grammaire de phrase",
-    "Identification des classes grammaticales",
-    "Premières approches de l'analyse linéaire"
+    "Maîtrise des classes grammaticales et des fonctions syntaxiques de base",
+    "Distinction entre sens dénoté et sens connoté d’un terme",
+    "Notions fondamentales de lecture analytique (thème, thèse, champs lexicaux)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans la phrase « Cette obscure clarté qui tombe des étoiles » (Corneille), quelle figure de style associe deux termes antonymes dans un même syntagme ?",
+      "options": [
+        "Une antithèse",
+        "Un oxymore",
+        "Une litote",
+        "Une antiphrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’oxymore réunit deux mots de sens opposé à l’intérieur d’un même groupe grammatical (« obscure clarté »), contrairement à l’antithèse qui les oppose à distance dans la phrase."
+    },
+    {
+      "question": "Quel terme désigne l’ensemble des procédés linguistiques qui manifestent la subjectivité et le degré de certitude du locuteur ?",
+      "options": [
+        "La focalisation",
+        "La modalisation",
+        "La parataxe",
+        "La diégèse"
+      ],
+      "correctIndex": 1,
+      "explanation": "La modalisation regroupe les indices lexicaux (adjectifs évaluatifs, verbes d’opinion) et grammaticaux (adverbes modaux, conditionnel, types de phrases) par lesquels le locuteur s’implique dans son énoncé."
+    },
+    {
+      "question": "Lorsque le narrateur ne sait que ce que voit, ressent ou pense un seul personnage, de quelle focalisation s’agit-il ?",
+      "options": [
+        "La focalisation zéro",
+        "La focalisation externe",
+        "La focalisation interne",
+        "La focalisation omnisciente"
+      ],
+      "correctIndex": 2,
+      "explanation": "En focalisation interne, le récit est filtré par la conscience et les perceptions d’un personnage précis ; le lecteur découvre la scène à travers son regard."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Situation d'énonciation et modalisation",
+      "titre": "1. Les grandes familles de figures de style et leur valeur argumentative",
       "explication_complete": [
-        "L'énonciation est l'acte de production d'un énoncé individuel. Analyser la situation d'énonciation consiste à repérer le je, le ici et le maintenant qui structurent le discours. Dans tout texte argumentatif ou littéraire, l'émetteur ne se contente pas de transmettre une information brute : il s'implique dans son discours, prend position et cherche à influencer le récepteur. Cette empreinte de la subjectivité se nomme la modalisation.",
-        "Les modalisateurs sont l'ensemble des procédés linguistiques par lesquels le locuteur exprime son jugement, son degré de certitude ou ses émotions. On distingue traditionnellement les modalisateurs lexicaux (verbes d'opinion comme 'penser', 'croire', adjectifs évaluatifs comme 'remarquable', 'abject', noms dépréciatifs ou mélioratifs) et les modalisateurs grammaticaux (auxiliaires modaux, modes et temps verbaux, adverbes de doute ou de certitude comme 'peut-être', 'assurément', phrases interrogatives ou exclamatives)."
+        "Au Baccalauréat sénégalais (séries L et S), la connaissance des figures de style ne vise jamais un simple étiquetage mécanique. Une figure de style est un écart expressif par rapport à l’usage ordinaire de la langue, conçu pour produire un effet de sens, d’émotion ou de persuasion. On regroupe généralement les figures les plus fréquentes en cinq familles opérationnelles : les figures d’analogie, d’opposition, d’insistance (ou d’amplification), d’atténuation et de substitution. Savoir les classer par effet recherché évite les confusions et oriente immédiatement l’interprétation.",
+        "Les figures d’analogie rapprochent deux réalités pour éclairer l’une par l’autre. La comparaison relie explicitement un comparé et un comparant au moyen d’un outil comparatif (comme, tel, semblable à, pareil à). La métaphore supprime cet outil pour fusionner les deux univers ; lorsqu’elle se déploie sur plusieurs phrases autour d’un même champ lexical, on parle de métaphore filée. La personnification attribue des traits, des sentiments ou des actions humaines à un objet, un animal ou un élément naturel (ainsi la locomotive « vivante » dans Les Bouts de bois de Dieu d’Ousmane Sembène). L’allégorie, enfin, incarne une idée abstraite (la Justice, la Mort, la Liberté) sous les traits concrets d’un être animé ou d’une scène développée.",
+        "Les figures d’opposition mettent en tension des réalités contraires pour souligner un conflit moral, social ou esthétique. L’antithèse oppose deux termes ou deux propositions de sens contraire dans une même phrase ou un même paragraphe (« Être ou ne pas être » ; la tradition et la modernité chez Cheikh Hamidou Kane). L’oxymore resserre cette contradiction dans un seul syntagme (« un silence assourdissant », « soleil noir ») afin de traduire un paradoxe vécu. Le chiasme croise symétriquement les termes selon le schéma AB/BA (« Il faut manger pour vivre et non vivre pour manger »), créant un effet de clausule frappante ou d’enfermement. L’antiphrase, ressort privilégié de l’ironie, consiste à dire exactement le contraire de ce que l’on pense pour mieux dénoncer.",
+        "Les figures d’insistance et d’atténuation modulent l’intensité du propos. L’hyperbole exagère démesurément la réalité pour frapper l’imagination ; l’anaphore répète un même mot ou groupe de mots en tête de phrase ou de vers pour créer un martèlement incantatoire ou polémique ; la gradation ordonne les termes selon une intensité croissante ou décroissante. À l’opposé, la litote consiste à dire le moins pour suggérer le plus (« Va, je ne te hais point » signifie « je t’aime »), tandis que l’euphémisme adoucit une réalité jugée brutale ou taboue (« il nous a quittés » pour « il est mort »). Quant aux figures de substitution, la métonymie remplace un terme par un autre qui lui est lié logiquement (le contenant pour le contenu : « boire un verre » ; le lieu pour l’institution : « le Palais a décidé »), et la synecdoque désigne le tout par la partie ou la partie par le tout (« une voile à l’horizon » pour un navire)."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Les indices de l'énonciation",
-          "contenu": "Repérer l'énonciation implique de traquer les pronoms personnels de 1ère et 2ème personnes (je, tu, nous, vous), les indices spatiotemporels ancrés dans la situation (ici, maintenant, hier, demain) par opposition aux temps du récit (passé simple, imparfait) et au système du discours (présent, passé composé, futur)."
-        },
-        {
           "type": "METHODE",
-          "titre": "Comment analyser la modalisation dans une copie d'examen",
-          "contenu": "1. Relever les termes mélioratifs ou péjoratifs qui trahissent la partialité du locuteur. 2. Repérer les adverbes modaux qui nuancent l'affirmation. 3. Interpréter la visée argumentative : le locuteur cherche-t-il à convaincre par la raison ou à persuader par l'émotion ?"
+          "titre": "La démarche en trois temps pour commenter une figure de style",
+          "contenu": "1. Relever et citer précisément le segment textuel entre guillemets. 2. Nommer exactement le procédé (métaphore filée, antithèse, antiphrase, hyperbole...). 3. Interpréter sa fonction dans le contexte : quel sentiment, quelle critique sociale ou quelle thèse cette figure renforce-t-elle ? Bannir toute formule vide du type « pour embellir le texte »."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application sur un extrait de discours",
-          "contenu": "Dans la phrase 'Il est absolument intolérable que cette situation perdure dans nos banlieues dakaroises', le modalisateur lexical 'intolérable' (adjectif qualificatif à valeur péjorative) et l'adverbe 'absolument' (modalisateur grammatical de renforcement) traduisent l'indignation vive de l'énonciateur.",
-          "conclusion": "La subjectivité est ici manifeste et vise à susciter la révolte du lecteur."
+          "titre": "Analyse stylistique d’un passage d’Une si longue lettre",
+          "contenu": "Lorsque Ramatoulaye écrit que la polygamie s’est abattue sur son foyer « comme un coup de tonnerre dans un ciel serein », la comparaison associe la trahison conjugale à un cataclysme atmosphérique brutal et imprévisible. L’opposition implicite entre « coup de tonnerre » (violence, fracas) et « ciel serein » (calme, confiance de vingt-cinq années de mariage) dramatise la rupture et suscite d’emblée la compassion du lecteur."
         }
       ],
-      "formules": [
-        "Modalisateur = Élément linguistique révélant la subjectivité du locuteur.",
-        "Discours vs Récit = Présence vs Absence d'ancrage dans la situation d'énonciation."
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les tonalités littéraires",
+      "titre": "2. Les registres littéraires (tonalités) et leur identification",
       "explication_complete": [
-        "La tonalité (ou registre) correspond à l'effet recherché sur le lecteur, à l'atmosphère dominante d'un texte. Elle naît de l'interaction entre le lexique, la syntaxe, les figures de style et la thématique abordée. Un même texte peut mêler plusieurs registres, bien que l'un d'eux s'avère généralement dominant.",
-        "Parmi les tonalités exigées au baccalauréat, le registre lyrique exprime les sentiments intimes (mélancolie, amour, mort) avec une forte présence de la première personne. Le registre tragique confronte l'homme à une fatalité incontournable, suscitant la terreur et la pitié. Le registre épique célèbre des exploits surhumains en amplifiant la réalité. Le registre satirique moque les travers d'une époque ou d'un individu par le rire ou l'ironie. Le registre polémique vise l'attaque frontale et le débat d'idées agressif. Enfin, le registre pathétique émeut profondément le lecteur face à la souffrance imméritée."
+        "Le registre littéraire — également appelé tonalité — désigne l’effet dominant qu’un texte cherche à produire sur la sensibilité ou l’intelligence du lecteur. Il ne se confond ni avec le genre littéraire (roman, théâtre, poésie, essai), ni avec le niveau de langue (familier, courant, soutenu). Un même genre peut mobiliser plusieurs registres : une pièce de théâtre peut mêler le tragique et le lyrique, et un roman social comme Les Bouts de bois de Dieu alterne entre le registre épique, le registre pathétique et le registre satirique.",
+        "Certains registres visent prioritairement l’émotion. Le registre lyrique exprime l’épanchement des sentiments intimes (amour, nostalgie, douleur, communion avec la nature) ; il se reconnaît à l’omniprésence de la première personne, aux champs lexicaux de la sensibilité, aux exclamations et à la musicalité du rythme (anaphores, assonances, comme dans les poèmes de Léopold Sédar Senghor). Le registre pathétique cherche à éveiller une profonde pitié devant une souffrance humaine imméritée, en accumulant les détails concrets de la détresse, les exclamations et les métaphores de la douleur. Le registre tragique, souvent confondu avec le pathétique, se distingue par la présence d’une fatalité écrasante (destin, loi divine, conflit culturel insoluble) contre laquelle le héros lutte en vain, ce qui inspire à la fois terreur et pitié.",
+        "D’autres registres relèvent de la célébration ou du combat d’idées. Le registre épique grandit les hommes et les événements au-delà de la mesure ordinaire : il recourt aux hyperboles, aux pluriels collectifs, aux comparaisons grandioses et aux gradations pour transformer une lutte (comme la marche des femmes de Thiès à Dakar) en geste héroïque. Le registre polémique engage un affrontement direct et violent contre un adversaire ou une idéologie : questions rhétoriques pressantes, lexique péjoratif, apostrophes, rythme binaire ou ternaire incisif.",
+        "Enfin, les registres critiques et pédagogiques sollicitent le recul intellectuel. Le registre satirique dénonce les vices d’une société ou d’un individu en les tournant en ridicule par la caricature et l’exagération. Le registre ironique, plus subtil, feint d’approuver ce qu’il condamne grâce à l’antiphrase, au décalage entre le fond et la forme, et à la connivence avec un lecteur lucide (comme chez Voltaire ou Mongo Beti). Le registre didactique, quant à lui, vise à instruire ou à convaincre méthodiquement par la clarté des définitions, des connecteurs logiques et des exemples."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre pathétique, tragique et lyrique",
+          "contenu": "Un texte triste n’est pas automatiquement tragique. Le lyrique met l’accent sur la subjectivité et le chant intérieur du « je » ; le pathétique cherche à arracher des larmes devant la misère ou l’injustice ; le tragique suppose une impasse absolue dictée par une force supérieure (fatalité, mort inéluctable, dilemme sans issue)."
+        },
+        {
+          "type": "REGLE",
+          "titre": "La preuve par faisceau d’indices",
+          "contenu": "Un registre ne se décrète jamais par intuition : il se démontre par au moins trois indices convergents relevant de domaines distincts (un champ lexical dominant, une ponctuation ou une syntaxe particulière, et une ou deux figures de style caractéristiques)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Situation d’énonciation, modalisation et discours rapportés",
+      "explication_complete": [
+        "Tout texte est le produit d’un acte de parole inscrit dans une situation d’énonciation précise : qui parle (l’énonciateur ou locuteur) ? À qui s’adresse-t-il (le destinataire ou allocutaire) ? Où et quand parle-t-il ? Le linguiste Émile Benveniste distingue deux grands plans d’énonciation. Le discours est ancré dans la situation d’énonciation : il multiplie les embrayeurs (pronoms je/tu/nous/vous, déictiques spatio-temporels ici, maintenant, aujourd’hui, demain) et privilégie le présent, le passé composé et le futur. Le récit (ou histoire), coupé de la situation présente, efface les marques de l’énonciateur au profit de la troisième personne, du passé simple, de l’imparfait et d’indicateurs absolus (ce jour-là, la veille, à Saint-Louis).",
+        "À l’intérieur du discours comme du récit, la modalisation désigne l’ensemble des marques par lesquelles le locuteur exprime son point de vue, son jugement de valeur ou son degré de certitude vis-à-vis de ce qu’il énonce. Les modalisateurs lexicaux incluent les termes mélioratifs (admirable, lucide, courageux) ou péjoratifs (méprisable, archaïque, absurde), ainsi que les verbes d’opinion et de sentiment (croire, craindre, déplorer, estimer). Les modalisateurs grammaticaux comprennent les adverbes modaux (certes, sans doute, malheureusement, assurément), les modes verbaux (le conditionnel de doute ou d’hypothèse, le subjonctif du souhait, l’impératif de l’injonction), les verbes modaux (devoir, pouvoir, falloir) et les types de phrases (interrogations rhétoriques, exclamations).",
+        "L’analyse énonciative porte également sur la polyphonie, c’est-à-dire la manière dont un texte fait entendre plusieurs voix grâce aux discours rapportés. Le discours direct reproduit fidèlement les paroles prononcées, encadrées par des guillemets ou introduites par un tiret : il crée un effet de vivacité, de réalisme et d’authenticité. Le discours indirect intègre les paroles dans une proposition subordonnée complétive ou interrogative indirecte, avec transposition des pronoms, des temps et des repères temporels : il permet au narrateur de résumer, de filtrer et de garder le contrôle sur les propos rapportés.",
+        "Le discours indirect libre, particulièrement prisé des romanciers réalistes et contemporains, combine la syntaxe du récit (troisième personne, imparfait ou conditionnel, absence de guillemets et de verbe introducteur) avec les marques expressives de l’oralité du personnage (exclamations, questions, lexique familier ou affectif). Il abolit la frontière entre la voix du narrateur et les pensées intimes du personnage, favorisant soit l’empathie, soit une distance ironique subtile."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Identification d'une tonalité",
-          "contenu": "On ne décrète jamais une tonalité : on la démontre en relevant un faisceau d'indices concordants (champs lexicaux, types de phrases, figures d'amplification ou d'atténuation)."
+          "titre": "Distinguer discours indirect et discours indirect libre",
+          "contenu": "Discours indirect : « Modou affirma qu’il ne reviendrait pas le lendemain. » (verbe de parole + subordonnée). Discours indirect libre : « Non, il ne reviendrait pas demain ! À quoi bon s’expliquer encore ? » (aucune subordination, mais conservation de l’imparfait/conditionnel et de la 3e personne avec l’expressivité du personnage)."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusions fréquentes entre registres",
-          "contenu": "Ne pas confondre le pathétique (qui attend la compassion face au malheur) et le tragique (qui enferme le héros dans un destin inexorable sans issue heureuse possible)."
+          "type": "METHODE",
+          "titre": "Exploiter l’énonciation dans un texte argumentatif",
+          "contenu": "Observez l’évolution des pronoms : un « je » témoigne d’un engagement personnel ; un « nous » inclusif associe le lecteur à la cause défendue ; un « on » indéfini peut exprimer une vérité générale ou prendre une distance méprisante envers les adversaires visés."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Les figures de style incontournables au Bac",
+      "titre": "4. Focalisations narratives, rythme et syntaxe expressive",
       "explication_complete": [
-        "Les figures de style ne sont pas de simples parures ornementales ou des ornements creux : elles constituent le cœur de la force expressive et argumentative du texte littéraire. L'examinateur du baccalauréat attend du candidat qu'il sache identifier la figure, la nommer précisément, mais surtout interpréter sa fonction au service du sens global.",
-        "On classe traditionnellement les figures en quatre grandes catégories : les figures par analogie (comparaison, métaphore, personnification, allégorie), les figures de substitution (métonymie, synecdoque, antonomase), les figures d'opposition (antithèse, oxymore, antiphrase) et les figures d'amplification ou d'atténuation (hyperbole, gradation, litote, euphémisme)."
+        "Dans un texte narratif, il convient de ne jamais confondre la voix narrative (qui parle ? un narrateur personnage à la 1re personne ou un narrateur extérieur à la 3e personne) et la focalisation, appelée aussi point de vue (qui perçoit la scène ?). La focalisation zéro (ou point de vue omniscient) caractérise un narrateur qui en sait plus que tous les personnages : il connaît leur passé, leurs pensées secrètes, leur avenir, et peut passer librement d’un lieu à un autre. Ce choix confère au récit une autorité souveraine et une vision panoramique des enjeux sociaux ou historiques.",
+        "La focalisation interne limite le champ de perception à un seul personnage à la fois : le narrateur ne dit que ce que ce personnage voit, entend, pense ou ressent. Elle se signale par des verbes de perception (voir, apercevoir, entendre), des verbes de pensée et des modalisateurs subjectifs. Ce point de vue favorise l’identification du lecteur et crée du suspense, puisque le lecteur partage l’ignorance ou les erreurs d’interprétation du personnage. À l’inverse, la focalisation externe adopte le regard neutre d’une caméra : le narrateur décrit uniquement les gestes, les paroles et l’apparence extérieure sans jamais pénétrer dans les consciences, ce qui produit un effet d’énigme, d’objectivité glaciale ou d’étrangeté.",
+        "Au-delà des figures et des points de vue, la syntaxe et le rythme constituent des ressources stylistiques majeures trop souvent négligées dans les copies du Bac. La longueur des phrases traduit un état d’esprit ou une dynamique : une phrase courte, nominale ou brisée (parataxe, juxtaposition sans mots de liaison) exprime l’urgence, le choc émotionnel ou la sécheresse d’un constat ; une phrase longue et périodique, riche en subordonnées, épouse le déploiement d’une démonstration complexe, la majesté d’un souvenir ou l’ampleur d’une méditation.",
+        "Enfin, le jeu des rythmes binaire (deux groupes équilibrés qui opposent ou associent deux notions) et ternaire (trois éléments successifs qui créent un effet d’ampleur oratoire, d’accumulation ou de solennité) structure puissamment la prose argumentative comme le vers poétique. En poésie, l’enjambement, le rejet et le contre-rejet brisent la coïncidence entre la syntaxe et le mètre pour mettre en relief un mot essentiel ou mimer un mouvement d’élan ou de rupture."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "La règle d'or de l'analyse stylistique",
-          "contenu": "Ne jamais écrire 'L'auteur utilise une métaphore pour faire joli'. Il faut impérativement lier la figure au contexte : 'Cette métaphore filée assimile la corruption à un cancer dévorant, soulignant ainsi la gravité du mal qui ronge les institutions'."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identifier un changement de focalisation",
+          "contenu": "Si un narrateur à la 3e personne écrit : « Samba Diallo s’arrêta devant la porte ; son cœur battait à rompre et il lui semblait que la voix du maître résonnait encore dans la nuit », la focalisation est interne (verbe « il lui semblait », accès aux sensations intimes de Samba Diallo). Si le narrateur ajoute : « Il ignorait que, des années plus tard, ce souvenir guiderait son dernier choix », il passe en focalisation zéro (anticipation omnisciente)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège classique : 1re personne ne veut pas dire autobiographie",
+          "contenu": "Dans un roman à la première personne (comme Une si longue lettre), le « je » est celui de la narratrice fictive Ramatoulaye, et non directement celui de Mariama Bâ. De même, un récit à la 3e personne peut parfaitement adopter une focalisation interne."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Repérage des modalisateurs dans un éditorial",
-      "enonce": "Lisez l'extrait suivant inspiré de la presse dakaroise : 'Il me paraît manifestement illusoire de croire que la jeunesse acceptera passivement cette politique injuste.' Relevez et classemant tous les modalisateurs présents.",
+      "titre": "Repérage et classement des modalisateurs",
+      "enonce": "Lisez cet extrait d’éditorial sur l’école sénégalaise : « Il me semble véritablement urgent de réhabiliter le goût de la lecture chez nos lycéens. Certes, les écrans offrent des ressources précieuses, mais cette dépendance numérique risque malheureusement d’appauvrir leur maîtrise de la langue. » Relevez six modalisateurs différents, classez-les (lexicaux ou grammaticaux) et indiquez la nuance exprimée par chacun.",
       "corrige_etapes": [
-        "Étape 1 : Repérage des verbes d'opinion et de sentiment -> 'paraît' (verbe d'opinion exprimant la prudence dubitative), 'croire' (verbe marquant l'incertitude ou le jugement).",
-        "Étape 2 : Repérage des modalisateurs lexicaux -> 'illusoire' (adjectif péjoratif), 'injuste' (adjectif évaluatif péjoratif).",
-        "Étape 3 : Repérage des modalisateurs grammaticaux -> 'manifestement' (adverbe de certitude renforçant le jugement), 'passivement' (adverbe de manière orienté)."
+        "Étape 1 : Identifier les modalisateurs lexicaux : « urgent » (adjectif évaluatif soulignant la gravité), « précieuses » (adjectif mélioratif reconnaissant un avantage), « dépendance » (nom péjoratif dénonçant un excès), « appauvrir » (verbe à connotation négative).",
+        "Étape 2 : Identifier les modalisateurs grammaticaux et de jugement : « Il me semble » (tournure impersonnelle + verbe d’opinion marquant une prise de position nuancée), « véritablement » (adverbe d’intensité/certitude), « Certes » (adverbe concessif), « risque » (verbe modal exprimant une éventualité redoutée), « malheureusement » (adverbe modal traduisant le regret).",
+        "Étape 3 : Synthétiser la visée : le locuteur adopte une posture mesurée (concession avec « Certes », prudence avec « il me semble ») pour rendre son alerte d’autant plus crédible et convaincante."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Identification de figures de style",
-      "enonce": "Identifiez la figure de style dans les énoncés suivants et précisez leur effet : a) 'Cette ville est un véritable fournaise en plein mois de mai.' b) 'Le sourd grondement de la mer en colère menaçait les pirogues de Guet Ndar.'",
+      "titre": "Identifier et interpréter des figures de style variées",
+      "enonce": "Pour chacun des quatre énoncés suivants, nommez précisément la figure de style dominante puis expliquez en deux phrases l’effet produit : a) « Dakar ne dort jamais : ses avenues respirent au rythme des klaxons. » b) « Ce silence bruyant pesait sur toute la salle d’examen. » c) « Il n’est pas mauvais en mathématiques, ce candidat qui vient de décrocher la mention Très Bien. » d) « Quelle brillante idée d’avoir oublié sa convocation le matin du Bac ! »",
       "corrige_etapes": [
-        "Étape 1 : Analyse de l'énoncé a -> 'Cette ville est un fournaise'. Il s'agit d'une métaphore in praesentia qui assimile la chaleur excessive de la ville à un four, accentuant l'idée d'étouffement.",
-        "Étape 2 : Analyse de l'énoncé b -> 'La mer en colère'. Il s'agit d'une personnification qui attribue un sentiment humain (la colère) à un élément naturel, dramatisant ainsi le danger encouru par les pêcheurs de Saint-Louis."
+        "Étape 1 (a) : Personnification (et métonymie de lieu avec « Dakar » pour ses habitants). La ville est dotée de comportements humains (« ne dort jamais », « respirent »), ce qui met en valeur sa vitalité permanente et son effervescence urbaine.",
+        "Étape 2 (b) : Oxymore (« silence bruyant »). Le rapprochement de deux antonymes dans un même groupe nominal traduit la tension psychologique extrême : le silence extérieur est traversé par l’agitation intérieure des candidats.",
+        "Étape 3 (c) : Litote (« n’est pas mauvais »). En disant moins pour suggérer beaucoup plus (il est excellent), le locuteur introduit une nuance d’admiration teintée d’humour discret.",
+        "Étape 4 (d) : Antiphrase (à valeur ironique). L’adjectif mélioratif « brillante » désigne en réalité une négligence catastrophique, ce qui accentue le reproche par le décalage comique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'une tonalité pathétique",
-      "enonce": "Dans un texte évoquant la sécheresse au Sahel, un auteur écrit : 'Les mères, le regard vide, serraient contre leurs poitrines desséchées des nourrissons silencieux comme des ombres.' Analysez les ressorts du registre pathétique dans ce passage.",
+      "titre": "Transposition entre discours direct, indirect et indirect libre",
+      "enonce": "Soit le passage au discours direct : « Le proviseur déclara aux élèves de Terminale : \"Vous avez encore trois mois avant les épreuves. Ne cédez pas à la panique, mais travaillez avec méthode dès aujourd’hui !\" » 1) Transposez ce passage au discours indirect en effectuant toutes les modifications nécessaires. 2) Transposez-le ensuite au discours indirect libre et comparez l’effet stylistique des deux versions.",
       "corrige_etapes": [
-        "Étape 1 : Relever le champ lexical de la souffrance et de la détresse ('regard vide', 'poitrines desséchées', 'nourrissons silencieux').",
-        "Étape 2 : Analyser la comparaison ('comme des ombres') qui déshumanise les enfants pour mieux souligner leur proximité avec la mort.",
-        "Étape 3 : Montrer comment l'accumulation de ces détails misérables suscite la pitié et l'empathie irrésistible du lecteur."
+        "Étape 1 (Discours indirect) : « Le proviseur déclara aux élèves de Terminale qu’ils avaient encore trois mois avant les épreuves et leur demanda de ne pas céder à la panique, mais de travailler avec méthode dès ce jour-là. » (Changements : pronoms « vous » -> « ils » ; temps « avez » -> « avaient » ; impératifs -> infinitifs introduits par « de » ; déictique « aujourd’hui » -> « ce jour-là »).",
+        "Étape 2 (Discours indirect libre) : « Le proviseur s’adressa aux élèves de Terminale. Ils avaient encore trois mois avant les épreuves. Qu’ils ne cèdent pas à la panique, mais qu’ils travaillent avec méthode dès ce jour-là ! » (Ou : « Il ne fallait pas céder à la panique, mais travailler avec méthode ! »).",
+        "Étape 3 (Comparaison des effets) : Le discours indirect met les propos à distance sous le contrôle grammatical du narrateur, produisant un compte rendu sobre et neutre. Le discours indirect libre restitue l’intonation exhortative et l’énergie du proviseur tout en maintenant la fluidité du récit à la 3e personne."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Commentaire composé et analyse stylistique (Sujet type Bac)",
-      "enonce": "À partir d'un poème engagé de Birago Diop ou de Léopold Sédar Senghor, comment les choix stylistiques et lexicaux traduisent-ils la nostalgie et la revendication identitaire ?",
+      "type": "Approfondissement",
+      "titre": "Croiser tonalités et focalisation dans un récit engagé",
+      "enonce": "Lisez ce court extrait inspiré d’un récit de grève ferroviaire : « Sous le soleil de plomb, la foule avançait comme une marée invincible. Les femmes chantaient, le visage brûlé par la poussière, les yeux fixés sur l’horizon. Pour Penda, chaque pas arraché à la route brûlante était une victoire sur la faim et le mépris. » Analysez successivement : 1) la focalisation et son évolution ; 2) le registre dominant et ses indices textuels.",
       "corrige_etapes": [
-        "Étape 1 : Introduction posant la problématique de l'union entre esthétique et engagement.",
-        "Étape 2 : Premier axe sur l'utilisation des figures de l'analogie (métaphores de la terre natale) ancrant la poésie dans le terroir sénégalais.",
-        "Étape 3 : Second axe sur la modalisation et la tonalité lyrique et épique qui confèrent au poème sa portée universelle.",
-        "Étape 4 : Conclusion synthétisant l'apport stylistique à la force du message."
+        "Étape 1 (Focalisation) : Les deux premières phrases relèvent d’une focalisation externe ou panoramique (description visuelle et auditive de la foule : « avançait », « chantaient », « visage brûlé »). La troisième phrase bascule en focalisation interne sur le personnage de Penda (« Pour Penda, chaque pas... était une victoire »), permettant au lecteur d’accéder à sa perception intime et au sens moral qu’elle donne à la marche.",
+        "Étape 2 (Registre dominant) : Le registre dominant est le registre épique, nuancé de pathétique. Les indices épiques sont la comparaison amplifiante (« comme une marée invincible »), le collectif unifié (« la foule », « Les femmes »), l’hyperbole métaphorique (« soleil de plomb », « route brûlante ») et le vocabulaire du combat héroïque (« invincible », « victoire »).",
+        "Étape 3 (Nuance et interprétation) : Les notations de souffrance physique (« visage brûlé par la poussière », « la faim et le mépris ») introduisent une touche pathétique qui grandit encore le courage des marcheuses : leur dignité triomphe de l’adversité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac : Analyse stylistique et énonciative d’un texte polémique",
+      "enonce": "Texte support : « On nous répète sur tous les tons que la modernité exige l’oubli de nos langues nationales. Quelle merveilleuse logique ! Ainsi, pour devenir citoyen du monde, il faudrait d’abord devenir étranger à sa propre mère, renier les proverbes qui ont bercé notre enfance et réduire nos cultures à des pièces de musée. Non, mille fois non ! Un peuple qui perd sa voix ne s’ouvre pas à l’universel : il s’efface de l’histoire. »\nQuestions type Bac (10 points) :\n1. Étudiez le système d’énonciation (pronoms, types de phrases, modalisateurs) et montrez comment l’auteur implique son lecteur.\n2. Relevez et analysez trois figures de style distinctes en expliquant comment elles servent la thèse défendue.\n3. Identifiez les deux registres qui s’articulent dans ce passage et justifiez votre réponse.",
+      "corrige_etapes": [
+        "Étape 1 (Système d’énonciation) : L’auteur oppose un « on » anonyme et péjoratif (les partisans de l’acculturation, tenus à distance) à un « nous » inclusif (« nous répète », « nos langues », « notre enfance », « nos cultures ») qui soude l’énonciateur et le lecteur dans une communauté de destin. Les types de phrases (exclamations « Quelle merveilleuse logique ! », « Non, mille fois non ! ») et les modalisateurs (« faudrait » au conditionnel de mise à distance, verbes péjoratifs « renier », « réduire ») manifestent un engagement passionné.",
+        "Étape 2 (Trois figures de style) : (a) Antiphrase ironique : « Quelle merveilleuse logique ! » ridiculise l’absurdité du raisonnement adverse. (b) Gradation ternaire : « devenir étranger à sa propre mère, renier les proverbes..., réduire nos cultures à des pièces de musée » amplifie dramatiquement les conséquences de l’abandon linguistique, avec la métaphore dévalorisante « pièces de musée » (culture figée, morte). (c) Antithèse et hyperbole : « Non, mille fois non ! » (hyperbole de refus) suivie de l’antithèse finale « ne s’ouvre pas à l’universel : il s’efface de l’histoire » (renforcée par la métonymie « sa voix » pour sa langue et son identité).",
+        "Étape 3 (Registres) : Le passage combine le registre ironique (dans la réfutation par l’absurde : « Quelle merveilleuse logique ! », « Ainsi... il faudrait ») et le registre polémique (attaque frontale, exclamation de rejet « Non, mille fois non ! », formule sentencieuse finale à valeur d’avertissement). L’alliance des deux registres discrédite l’adversaire tout en mobilisant la fierté culturelle du lecteur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac : Micro-commentaire rédigé sur un passage lyrique et élégiaque",
+      "enonce": "Consigne type Bac : Rédigez un paragraphe de commentaire composé (15 à 20 lignes) analysant la manière dont l’écriture associe nostalgie et espoir dans ce passage : « Le fleuve emporte lentement les reflets d’or du crépuscule, comme le temps emporte nos visages d’autrefois. Ici, sur la berge de Saint-Louis, j’écoute encore les voix que la mort croyait avoir tues ; elles murmurent dans le vent salé que rien de ce qui fut aimé ne périt tout à fait. »",
+      "corrige_etapes": [
+        "Étape 1 (Idée directrice du paragraphe) : Annoncer clairement l’axe d’analyse : l’extrait déploie une écriture lyrique qui, loin de s’enfermer dans la tristesse de la perte, transfigure la fuite du temps en promesse de permanence.",
+        "Étape 2 (Analyse de la nostalgie élégiaque) : Dans la première phrase, la comparaison « comme le temps emporte nos visages d’autrefois » associe le motif traditionnel de l’eau courante à l’écoulement irréversible de la vie. L’adverbe « lentement » et la métaphore lumineuse « reflets d’or du crépuscule » confèrent à cette fuite une beauté mélancolique plutôt que brutale, typique du registre élégiaque.",
+        "Étape 3 (Analyse du renversement vers l’espoir) : La deuxième phrase ancre le discours dans un présent de mémoire (« Ici, sur la berge de Saint-Louis, j’écoute encore »). La personnification de la mort (« que la mort croyait avoir tues ») et celle des disparus (« elles murmurent dans le vent salé ») opèrent un renversement spirituel : la nature devient le vecteur d’une présence invisible. Enfin, la litote négative finale (« rien de ce qui fut aimé ne périt tout à fait ») donne à la méditation une portée universelle et consolatrice.",
+        "Étape 4 (Bilan de transition) : Conclure le paragraphe en soulignant comment l’alliance des figures d’analogie, de l’ancrage énonciatif intime et de la musicalité fluide fait du paysage un véritable sanctuaire de la mémoire."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un modalisateur lexical ?",
+      "question": "Quelle figure de style consiste à remplacer un mot par un autre qui lui est lié par un rapport logique (contenant/contenu, cause/effet, lieu/institution) ?",
       "options": [
-        "Un verbe d'action au passé simple",
-        "Un mot (nom, adjectif, verbe, adverbe) exprimant un jugement ou une évaluation",
-        "Une ponctuation expressive",
-        "Un pronom démonstratif"
+        "La métaphore",
+        "La métonymie",
+        "L’oxymore",
+        "L’euphémisme"
       ],
       "correctIndex": 1,
-      "explanation": "Les modalisateurs lexicaux appartiennent aux classes de mots pleins et portent directement l'évaluation ou le sentiment du locuteur."
+      "explanation": "La métonymie opère une substitution fondée sur un lien logique (ex. « lire Mariama Bâ » pour lire les œuvres de Mariama Bâ)."
     },
     {
-      "question": "Quel registre domine dans un texte qui cherche à provoquer l'indignation et à attaquer un adversaire ?",
+      "question": "Quelle différence distingue la synecdoque de la métonymie ?",
       "options": [
-        "Le lyrique",
-        "Le polémique",
-        "Le comique",
-        "Le réaliste"
+        "La synecdoque est une variété de métonymie fondée sur le rapport d’inclusion (la partie pour le tout ou le tout pour la partie)",
+        "La synecdoque utilise toujours l’outil « comme »",
+        "La synecdoque appartient uniquement à la poésie",
+        "La synecdoque exprime toujours le contraire de ce que l’on pense"
+      ],
+      "correctIndex": 0,
+      "explanation": "La synecdoque désigne le tout par la partie (« vingt voiles » pour vingt navires) ou la partie par le tout."
+    },
+    {
+      "question": "Dans « Il ne m’est pas indifférent », quelle figure d’atténuation suggère en réalité un sentiment fort ?",
+      "options": [
+        "L’euphémisme",
+        "La litote",
+        "L’hyperbole",
+        "Le pléonasme"
       ],
       "correctIndex": 1,
-      "explanation": "Le registre polémique est caractérisé par la virulence de l'attaque verbale et la volonté de terrasser l'adversaire intellectuel ou politique."
+      "explanation": "La litote dit le moins (souvent par une tournure négative) pour laisser entendre beaucoup plus."
     },
     {
-      "question": "Quelle est la nature de la figure de style : 'Il a bu un bon verre' pour désigner le contenu ?",
+      "question": "Quelle figure structure la phrase « On doit travailler pour réussir, non réussir sans travailler » selon le schéma AB/BA ?",
       "options": [
-        "Une métaphore",
-        "Une métonymie (le contenant pour le contenu)",
-        "Une antithèse",
-        "Une hyperbole"
+        "Une anaphore",
+        "Un chiasme",
+        "Une gradation",
+        "Une allégorie"
       ],
       "correctIndex": 1,
-      "explanation": "Il s'agit d'une métonymie classique où l'on nomme le contenant (le verre) pour désigner ce qu'il contient (la boisson)."
+      "explanation": "Le chiasme croise symétriquement deux groupes de termes (travailler/réussir puis réussir/travailler) selon la disposition AB/BA."
     },
     {
-      "question": "Qu'exprime fondamentalement la tonalité tragique ?",
+      "question": "Quel registre littéraire met en scène un héros écrasé par une fatalité implacable contre laquelle sa volonté demeure impuissante ?",
       "options": [
-        "La joie de vivre",
-        "La dérision face aux petits problèmes du quotidien",
-        "L'implacabilité d'un destin qui écrase l'homme",
-        "La nostalgie d'un amour perdu"
+        "Le registre satirique",
+        "Le registre didactique",
+        "Le registre tragique",
+        "Le registre épique"
       ],
       "correctIndex": 2,
-      "explanation": "Le tragique se définit par l'affrontement de l'homme contre une force supérieure (destin, dieux, lois) qui le condamne inévitablement."
+      "explanation": "Le registre tragique se définit par la confrontation de l’être humain à un destin inéluctable qui suscite terreur et pitié."
     },
     {
-      "question": "Quelle est la fonction première d'une figure de style dans une épreuve de dissertation ou de commentaire au bac ?",
+      "question": "Quel est le procédé central du registre ironique ?",
       "options": [
-        "Embellir inutilement le texte",
-        "Servir de prétexte à du par cœur",
-        "Éclairer le sens et renforcer la portée argumentative ou esthétique du texte",
-        "Remplacer les arguments logiques"
+        "L’antiphrase et le décalage critique entre ce qui est dit et ce qui est pensé",
+        "L’accumulation d’adjectifs mélioratifs sincères",
+        "L’usage exclusif du passé simple",
+        "La répétition de lamentations personnelles"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ironie repose sur la distanciation et l’antiphrase : l’énonciateur feint d’adhérer à une idée pour mieux en révéler l’absurdité."
+    },
+    {
+      "question": "Selon Émile Benveniste, quels temps verbaux caractérisent prioritairement le plan du récit coupé de la situation d’énonciation ?",
+      "options": [
+        "Le présent et le futur simple",
+        "Le passé composé et l’impératif",
+        "Le passé simple et l’imparfait",
+        "Le présent et le passé composé"
       ],
       "correctIndex": 2,
-      "explanation": "Au baccalauréat, une figure de style doit toujours être analysée dans sa fonction sémiotique et argumentative."
+      "explanation": "Le système du récit privilégie le passé simple (premier plan) et l’imparfait (arrière-plan), associés à la 3e personne."
     },
     {
-      "question": "Qu'appelle-t-on 'modalisateur grammatical' ?",
+      "question": "Lequel de ces éléments est un modalisateur grammatical ?",
       "options": [
-        "Un adjectif qualificatif péjoratif",
-        "Des structures syntaxiques ou des adverbes modifiant la valeur de vérité de l'énoncé",
-        "Un accord en genre et en nombre",
-        "Une proposition subordonnée relative"
+        "L’adjectif « admirable »",
+        "Le nom « désastre »",
+        "Le conditionnel dans « Cette réforme pourrait aboutir »",
+        "Le verbe « manger » au présent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le conditionnel exprime l’incertitude ou l’hypothèse du locuteur : c’est un modalisateur grammatical."
+    },
+    {
+      "question": "Comment reconnaît-on le discours indirect libre dans un roman ?",
+      "options": [
+        "Par la présence obligatoire de guillemets et de deux-points",
+        "Par une proposition subordonnée introduite par « que »",
+        "Par l’absence de verbe introducteur et de subordination, tout en mêlant temps du récit (3e personne, imparfait) et expressivité du personnage",
+        "Par l’usage exclusif du présent de vérité générale"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le discours indirect libre fusionne la voix du narrateur (3e personne, imparfait/conditionnel) et les marques expressives du personnage (exclamations, questions, lexique)."
+    },
+    {
+      "question": "Un narrateur décrit les gestes d’un inconnu dans une gare sans jamais révéler ses pensées ni son passé. Quelle focalisation emploie-t-il ?",
+      "options": [
+        "Focalisation zéro",
+        "Focalisation interne",
+        "Focalisation externe",
+        "Focalisation subjective"
+      ],
+      "correctIndex": 2,
+      "explanation": "La focalisation externe adopte le point de vue d’un observateur extérieur (effet caméra) qui n’accède pas à l’intériorité des personnages."
+    },
+    {
+      "question": "Que désigne le terme « anaphore » en stylistique ?",
+      "options": [
+        "La répétition d’un même mot ou groupe de mots en début de phrase, de proposition ou de vers",
+        "L’atténuation d’une réalité pénible",
+        "Le rapprochement de deux mots contraires",
+        "La suppression de tous les connecteurs logiques"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’anaphore martèle un début de phrase ou de vers pour créer un effet d’insistance, de lyrisme ou de solennité oratoire."
+    },
+    {
+      "question": "Dans une copie de Bac, quelle est l’erreur la plus pénalisante lors de l’analyse d’une figure de style ?",
+      "options": [
+        "Citer le texte entre guillemets",
+        "Nommer la figure sans jamais expliquer son effet de sens dans le contexte du passage",
+        "Relier la figure au registre du texte",
+        "Distinguer le comparé et le comparant"
       ],
       "correctIndex": 1,
-      "explanation": "Les modalisateurs grammaticaux incluent les modes verbaux, les tournures impersonnelles et les adverbes de modalité."
+      "explanation": "Le simple repérage technique (catalogue de procédés) n’a aucune valeur s’il n’est pas suivi d’une interprétation rigoureuse au service du sens."
     }
   ],
   "fiche_memo": [
-    "L'énonciation relie le texte à sa situation de production (je, ici, maintenant).",
-    "Les modalisateurs trahissent la subjectivité (lexicaux : adjectifs/noms ; grammaticaux : adverbes/modes).",
-    "Le registre lyrique exprime l'épanchement des sentiments intimes.",
-    "Le registre pathétique suscite la pitié et l'attendrissement face au malheur.",
-    "La métaphore établit une analogie sans outil de comparaison explicite.",
-    "L'oxymore rapproche deux mots de sens contraires dans un même syntagme.",
-    "Toujours relier l'analyse d'une figure de style à l'interprétation globale du texte."
+    "Toujours appliquer la triade d’analyse stylistique : citer le texte -> nommer exactement le procédé -> interpréter son effet dans le contexte.",
+    "Figures d’analogie : comparaison (avec outil), métaphore (sans outil, parfois filée), personnification, allégorie.",
+    "Figures d’opposition : antithèse (à distance), oxymore (dans un même syntagme), chiasme (AB/BA), antiphrase (dire l’inverse pour ironiser).",
+    "Figures d’intensité : hyperbole, gradation, anaphore (insistance) vs litote (dire moins pour suggérer plus) et euphémisme (adoucir un choc).",
+    "Un registre littéraire (lyrique, pathétique, tragique, épique, polémique, satirique, ironique, didactique) se prouve toujours par un faisceau d’indices.",
+    "Énonciation : le discours (je/tu, ici/maintenant, présent) s’oppose au récit coupé de la situation d’énonciation (il, passé simple/imparfait).",
+    "Modalisation : ensemble des indices lexicaux et grammaticaux qui révèlent le jugement, l’émotion ou le degré de certitude du locuteur.",
+    "Ne jamais confondre voix narrative (qui parle ?) et focalisation (qui perçoit : zéro/omnisciente, interne ou externe ?)."
   ],
   "lexique": [
     {
       "terme": "Modalisation",
-      "definition": "Ensemble des procédés linguistiques par lesquels le locuteur exprime son attitude, son jugement ou son degré d'adhésion par rapport à son énoncé."
+      "definition": "Ensemble des moyens lexicaux et grammaticaux par lesquels un locuteur manifeste sa subjectivité, son jugement ou son degré de certitude."
     },
     {
-      "terme": "Tonalité",
-      "definition": "Atmosphère ou effet psychologique et émotionnel dominant recherché par l'auteur d'un texte."
-    },
-    {
-      "terme": "Métaphore",
-      "definition": "Figure d'analogie qui associe un comparé à un comparant sans outil de comparaison explicite."
+      "terme": "Métaphore filée",
+      "definition": "Métaphore qui se développe sur plusieurs propositions ou phrases autour d’un même champ lexical comparant."
     },
     {
       "terme": "Oxymore",
-      "definition": "Figure d'opposition qui réunit dans un même groupe de mots deux termes antonymes."
+      "definition": "Figure d’opposition réunissant deux termes de sens contraires au sein d’un même syntagme grammatical."
     },
     {
-      "terme": "Registre polémique",
-      "definition": "Tonalité agressive propre à la confrontation violente des idées et à la critique ouverte."
+      "terme": "Litote",
+      "definition": "Figure d’atténuation apparente qui consiste à dire le moins pour laisser entendre beaucoup plus."
+    },
+    {
+      "terme": "Antiphrase",
+      "definition": "Procédé ironique consistant à énoncer le contraire de ce que l’on pense tout en laissant percevoir son intention critique."
     },
     {
       "terme": "Métonymie",
-      "definition": "Figure de substitution désignant un objet par un autre qui lui est lié par un rapport logique (contenant/contenu, cause/effet)."
+      "definition": "Figure de substitution qui remplace un terme par un autre entretenant avec lui un lien logique (contenant/contenu, lieu/institution)."
+    },
+    {
+      "terme": "Registre (ou tonalité)",
+      "definition": "Effet émotionnel, esthétique ou critique dominant que cherche à produire un texte sur le lecteur."
+    },
+    {
+      "terme": "Discours indirect libre",
+      "definition": "Mode de discours rapporté qui insère les paroles ou pensées d’un personnage dans le récit sans guillemets ni subordination, en gardant son expressivité."
+    },
+    {
+      "terme": "Focalisation",
+      "definition": "Angle de perception choisi par le narrateur pour raconter les événements (focalisation zéro, interne ou externe)."
+    },
+    {
+      "terme": "Parataxe",
+      "definition": "Juxtaposition de propositions sans mots de liaison explicites, créant un rythme vif, haché ou dramatique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Figures de style",
+      "front": "Quelle est la différence entre une antithèse et un oxymore ?",
+      "back": "L’antithèse oppose deux termes contraires à distance dans la phrase ; l’oxymore les colle dans un même groupe grammatical (ex. « obscure clarté »)."
+    },
+    {
+      "tag": "Figures de style",
+      "front": "Comment distinguer litote et euphémisme ?",
+      "back": "L’euphémisme adoucit une réalité brutale (« il s’est éteint » pour il est mort) ; la litote dit moins pour suggérer beaucoup plus (« je ne te hais point » = je t’aime)."
+    },
+    {
+      "tag": "Registres",
+      "front": "Qu’est-ce qui différencie le registre pathétique du registre tragique ?",
+      "back": "Le pathétique suscite la pitié devant une souffrance imméritée ; le tragique montre un héros écrasé par une fatalité inexorable, inspirant terreur et pitié."
+    },
+    {
+      "tag": "Énonciation",
+      "front": "Quels sont les indices du plan du discours chez Benveniste ?",
+      "back": "Présence des pronoms je/tu/nous/vous, des déictiques (ici, maintenant, demain) et des temps présent, passé composé et futur."
+    },
+    {
+      "tag": "Narratologie",
+      "front": "Quelles sont les trois focalisations narratives ?",
+      "back": "Focalisation zéro (narrateur omniscient), focalisation interne (perception limitée à un personnage) et focalisation externe (regard neutre de caméra)."
+    },
+    {
+      "tag": "Discours rapportés",
+      "front": "Quel est l’intérêt stylistique du discours indirect libre ?",
+      "back": "Il mêle la voix du narrateur et les pensées du personnage sans lourdeur de subordination, créant soit une empathie immédiate, soit une distance ironique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la situation d'énonciation, des modalisateurs, des tonalités littéraires et des principales figures de style requises pour les épreuves de français du baccalauréat."
+  }
 }

@@ -6,263 +6,436 @@
   "numero_chapitre": 12,
   "titre_chapitre": "Commentaire suivi et commentaire composé",
   "duree_heures": 4,
+  "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+  "resume_court": "Méthodologie complète du commentaire littéraire au Baccalauréat sénégalais (séries L et S) : distinction entre commentaire composé et commentaire suivi (linéaire), construction de la problématique et des axes de lecture, maîtrise des procédés stylistiques (énonciation, champs lexicaux, figures, registres, versification), fusion fond-forme sans paraphrase ni catalogue, et modèles rédigés sur des textes africains et français.",
   "objectifs_pedagogiques": [
-    "Distinguer le commentaire suivi de la progression linéaire et le commentaire composé à plan thématique.",
-    "Formuler un projet de lecture pertinent après un repérage rigoureux des procédés stylistiques et rhétoriques.",
-    "Fusionner constamment l'analyse du fond (le sens) et de la forme (les procédés) dans chaque sous-partie.",
-    "Éviter les écueils majeurs de la paraphrase et du catalogue stylistique."
+    "Distinguer rigoureusement le commentaire composé (plan thématique en axes) et le commentaire suivi (analyse linéaire respectant le mouvement du texte).",
+    "Élaborer un projet de lecture et une problématique singulière à partir d’une lecture analytique outillée du texte.",
+    "Identifier et interpréter avec justesse les procédés stylistiques, grammaticaux, lexicaux et prosodiques en fusionnant constamment le fond et la forme.",
+    "Construire des paragraphes analytiques cohérents en évitant les deux écueils majeurs : la paraphrase et le catalogue stylistique.",
+    "Rédiger une introduction complète, des transitions fluides et une conclusion ouverte conformes aux attentes du Baccalauréat."
   ],
   "prerequis": [
-    "Maîtrise des figures de style fondamentales et des registres littéraires.",
-    "Capacité à structurer une argumentation écrite selon les normes de la dissertation.",
-    "Connaissance des genres littéraires (poésie, roman, théâtre, essai)."
+    "Connaissance des principales figures de style (analogie, opposition, amplification, atténuation) et des registres littéraires.",
+    "Notions de versification (mètres, rimes, rythmes, verset) et de narratologie (points de vue, discours rapportés).",
+    "Maîtrise de la rédaction structurée (introduction, développement, transitions, conclusion)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la différence fondamentale d'organisation entre le commentaire composé et le commentaire suivi ?",
+      "options": [
+        "Le commentaire composé ne cite jamais le texte, contrairement au commentaire suivi.",
+        "Le commentaire composé regroupe les analyses par axes thématiques, tandis que le commentaire suivi étudie le texte mouvement par mouvement dans son ordre linéaire.",
+        "Le commentaire suivi est réservé uniquement à la poésie.",
+        "Le commentaire composé ne nécessite pas de problématique."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire composé réorganise les observations autour de deux ou trois grands axes de lecture ; le commentaire suivi (ou linéaire) accompagne pas à pas la progression interne du texte."
+    },
+    {
+      "question": "Pourquoi la paraphrase est-elle lourdement sanctionnée au Baccalauréat ?",
+      "options": [
+        "Parce qu’elle utilise trop de termes techniques de grammaire.",
+        "Parce qu’elle se contente de redire le contenu du texte avec d’autres mots sans expliquer comment le sens est construit.",
+        "Parce qu’elle oblige à citer trop de vers.",
+        "Parce qu’elle est réservée à la dissertation."
+      ],
+      "correctIndex": 1,
+      "explanation": "Commenter un texte, ce n'est pas le raconter ou le traduire en français courant : c'est montrer comment les choix formels de l'auteur produisent un sens et un effet sur le lecteur."
+    },
+    {
+      "question": "Dans un paragraphe de commentaire composé, quel enchaînement garantit la fusion du fond et de la forme ?",
+      "options": [
+        "Une longue citation suivie d’un point final.",
+        "Idée interprétative + Citation brève intégrée + Identification du procédé + Effet de sens produit.",
+        "Une liste de cinq figures de style sans citation.",
+        "Un résumé biographique de l’auteur."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'unité d'analyse repose toujours sur le lien indissociable entre une idée de sens, une citation précise, le procédé observé et son effet interprétatif."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Commentaire composé versus commentaire suivi : fondements et choix méthodologiques",
+      "titre": "1. Commentaire composé et commentaire suivi : deux démarches complémentaires",
       "explication_complete": [
-        "L'exercice du commentaire littéraire en classe de terminale se scinde traditionnellement en deux approches distinctes : le commentaire suivi et le commentaire composé. Le choix de l'une ou l'autre méthode dépend de la nature du texte proposé à l'étude et des intentions du candidat, bien que l'épreuve du baccalauréat privilégie très largement le commentaire composé.",
-        "Le commentaire suivi, que l'on nomme également linéaire, épouse fidèlement le mouvement du texte de l'introduction à la conclusion. Il s'attache à suivre la progression logique et chronologique des strophes, des paragraphes ou des répliques. Cette méthode s'avère particulièrement pertinente pour les textes argumentatifs ou narratifs où l'évolution de la pensée ou de l'action suit un fil d'Ariane qu'il convient de restituer pas à pas.",
-        "À l'inverse, le commentaire composé organise la réflexion autour d'un plan thématique. Loin de respecter l'ordre linéaire du texte, il regroupe les observations selon deux ou trois axes directeurs qui répondent à une problématique globale. Chaque axe éclaire le texte sous un angle spécifique, obligeant le correcteur à constater une synthèse des faits textuels. Cette démarche exige une maîtrise parfaite de la structure textuelle afin d'éviter le morcellement injustifié des citations."
+        "Au Baccalauréat sénégalais, le deuxième sujet au choix est le commentaire de texte littéraire (poème, extrait de roman, scène de théâtre ou essai). La consigne précise souvent : « Vous ferez de ce texte un commentaire suivi ou composé ». Savoir distinguer ces deux méthodes et choisir la plus efficace selon le texte proposé est un atout décisif pour obtenir une excellente note.",
+        "Le commentaire composé est la démarche reine à l'écrit du Baccalauréat. Il repose sur un plan synthétique et thématique composé de deux ou trois grands axes de lecture (eux-mêmes divisés en deux ou trois sous-parties). Plutôt que de suivre le texte ligne par ligne, le candidat rassemble les éléments disséminés dans l'ensemble de l'extrait qui concourent à un même effet ou à un même enjeu. Par exemple, dans un poème de Léopold Sédar Senghor ou de Birago Diop où des images, des sonorités et des thèmes se répondent de la première à la dernière strophe, le commentaire composé permet de faire ressortir l'architecture profonde et la cohérence symbolique du texte.",
+        "Le commentaire suivi — également appelé commentaire linéaire — respecte quant à lui la progression chronologique et logique de l'extrait. Attention : il ne s'agit jamais d'expliquer le texte phrase par phrase de manière mécanique ! Le candidat commence par découper le passage en deux, trois ou quatre grands mouvements cohérents (par exemple : I. Une exposition paisible, vers 1 à 6 ; II. La rupture dramatique, vers 7 à 14 ; III. L'exhortation finale, vers 15 à 20), puis analyse chaque mouvement en croisant fond et forme. Cette approche se révèle particulièrement judicieuse pour un texte narratif marqué par une forte progression dramatique, une tirade théâtrale qui évolue d'un sentiment à un autre, ou un texte argumentatif structuré en étapes serrées.",
+        "Quel que soit le choix retenu, les exigences de fond demeurent identiques : les deux exercices imposent une introduction complète avec problématique, une analyse précise des procédés d'écriture, un refus absolu de la paraphrase, des transitions soignées entre les parties et une conclusion dressant le bilan de la lecture."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Règle d'or du choix de la méthode",
-          "contenu": "Le candidat opte pour le commentaire composé par défaut, sauf si la consigne explicite du sujet impose le commentaire suivi ou si la structure du texte (comme un plaidoyer argumentatif serré) rend la linéarité indispensable à la compréhension."
+          "titre": "Comment choisir entre commentaire composé et suivi le jour du Bac ?",
+          "contenu": "Privilégiez le commentaire composé dès que le texte présente des thèmes transversaux, des réseaux d'images récurrents ou plusieurs niveaux de lecture (poésie lyrique/engagée, portrait romanesque, scène satirique). Choisissez le commentaire suivi si le texte repose sur une progression dramatique ou argumentative très nette qu'un découpage thématique risquerait de briser."
         },
         {
-          "type": "METHODE",
-          "titre": "Construction du plan thématique pour le commentaire composé",
-          "contenu": "Un plan de commentaire composé comporte impérativement deux ou trois axes. Chaque axe se divise en deux ou trois sous-parties. Chaque sous-partie s'articule autour d'une idée directrice, d'une citation précise et d'une analyse stylistique croisée."
+          "type": "ATTENTION",
+          "titre": "Ne jamais mélanger les deux méthodes",
+          "contenu": "Une erreur fréquente consiste à annoncer un commentaire composé puis à commenter la strophe 1 dans l'axe I, la strophe 2 dans l'axe II et la strophe 3 dans l'axe III. Un axe composé doit impérativement traverser l'ensemble du texte et mobiliser des citations issues de différents endroits de l'extrait."
         }
       ],
-      "formules": [
-        "Axe = Idée directrice + Procédés dominants + Effet de sens"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. La problématique et le projet de lecture : le cœur de l'exercice",
+      "titre": "2. Construire la problématique et bâtir des axes de lecture progressifs",
       "explication_complete": [
-        "Qu'il soit suivi ou composé, le commentaire ne saurait être une simple récitation de connaissances théoriques ou une suite de remarques éparses. Il doit répondre à une problématique rigoureuse, c'est-à-dire une question centrale qui soulève les tensions, les paradoxes ou la singularité esthétique et idéologique du texte soumis.",
-        "La formulation de la problématique découle directement du projet de lecture. Ce dernier est élaboré lors de la phase de brouillon grâce à un repérage méthodique des particularités lexicales, grammaticales, syntaxiques et rhétoriques. Le candidat doit se demander non seulement ce que le texte dit, mais surtout comment il le dit pour produire un effet précis sur le lecteur.",
-        "Ainsi, la fusion du fond et de la forme devient une exigence impérative. Une analyse de contenu isolée de ses outils formels se réduit à de la paraphrase ; une accumulation de figures de style sans finalité argumentative se transforme en un catalogue stérile."
+        "Avant de rédiger la moindre ligne, le candidat doit consacrer une heure environ à l'exploration approfondie du texte. Cette phase commence par une lecture attentive du paratexte (auteur, titre de l'œuvre, date de publication, genre, éventuelle note introductive), suivie de deux ou trois lectures crayon en main. On note d'abord ses premières impressions de lecteur : quelle émotion domine ? Quelle est la tonalité (lyrique, tragique, satirique, épique, pathétique, ironique) ? Y a-t-il une tension, un contraste ou une évolution au fil du passage ?",
+        "De cette observation naît la problématique (ou projet de lecture). Une bonne problématique ne se contente pas d'être vague (« Comment l'auteur parle-t-il de la nature ? ») ; elle met au jour la singularité du texte et l'articulation entre un thème et une écriture. Par exemple, devant un extrait des « Bouts de bois de Dieu » de Sembène Ousmane décrivant la marche des femmes de Thiès vers Dakar, on formulera : « Comment le romancier transforme-t-il une marche de protestation ouvrière en une véritable épopée collective qui consacre l'émancipation des femmes africaines ? »",
+        "Les axes de lecture (deux axes développés ou trois axes équilibrés) répondent directement à cette problématique selon une logique d'approfondissement : on va toujours du plus visible au plus profond, du descriptif au symbolique, du particulier à l'universel. Ainsi, dans l'exemple précédent : Axe I. Le récit réaliste d'une épreuve physique et sociale (la chaleur, la faim, la tension face aux forces de l'ordre) ; Axe II. La transfiguration épique et symbolique des marcheuses en héroïnes de la liberté. Chaque axe se divise lui-même en deux ou trois sous-parties clairement hiérarchisées.",
+        "Pour éviter les axes « tiroirs » (un axe sur le fond et un axe sur la forme, ce qui est une faute méthodologique grave), chaque axe et chaque sous-partie doivent associer une idée de sens à des procédés d'écriture précis. On ne fait jamais un I sur « les thèmes » et un II sur « les figures de style » : le style sert le sens à chaque ligne du devoir."
       ],
       "encadres": [
         {
-          "type": "ATTENTION",
-          "titre": "Piège de la problématique plaquée",
-          "contenu": "Ne choisissez jamais une problématique passe-partout du type 'En quoi ce texte est-il beau ?'. La problématique doit être intrinsèquement liée au texte et annoncer la couleur des axes retenus pour y répondre."
+          "type": "METHODE",
+          "titre": "La grille d’analyse au brouillon en 5 entrées",
+          "contenu": "Pour ne rien manquer lors de l'analyse au brouillon, interrogez systématiquement le texte selon 5 angles :\n1. Énonciation : qui parle à qui ? Pronoms (je/tu/nous/ils), temps verbaux, modalisateurs.\n2. Lexique : champs lexicaux dominants, connotations mélioratives ou péjoratives, niveaux de langue.\n3. Syntaxe et rythme : phrases longues/courtes, ponctuation expressive, parallélismes, anaphores.\n4. Figures de style et images : métaphores, comparaisons, antithèses, hyperboles, ironie, personnifications.\n5. Spécificités du genre : versification et sonorités (poésie), focalisation et narration (roman), didascalies et stichomythie (théâtre)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de formulation de problématique",
-          "contenu": "Face à un poème engagé de Léopold Sédar Senghor célébrant la terre natale, la problématique peut être la suivante : 'Comment le poète parvient-il à transfigurer la douleur de l'exil en un chant fusionnel de reconquête identitaire à travers l'alliance du rythme incantatoire et de la mémoire sénégalaise ?'"
+          "titre": "Du constat brut au plan composé (poème « Afrique » de David Diop)",
+          "contenu": "Problématique : Comment David Diop fait-il de son poème un chant à la fois douloureux et prophétique qui transforme la mémoire de l'oppression en promesse de renaissance ?\n- Axe I : Une Afrique meurtrie par l'histoire coloniale (1. L'évocation fière d'une Afrique ancestrale et mythique ; 2. La violence brutale de l'humiliation et de l'esclavage traduite par un lexique sanglant et des rythmes heurtés).\n- Axe II : Le surgissement d'une Afrique debout et victorieuse (1. L'apostrophe lyrique et la personnification d'un continent indomptable ; 2. La métaphore finale de l'arbre jeune et splendide annonçant la liberté reconquise)."
         }
       ],
-      "formules": [
-        "Problématique = Tension interne + Spécificité textuelle + Orientation de lecture"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Éviter les deux grands écueils : la paraphrase et le catalogue stylistique",
+      "titre": "3. Maîtriser les procédés stylistiques et réussir la fusion fond-forme",
       "explication_complete": [
-        "L'évaluation des copies de baccalauréat révèle de manière récurrente deux défauts majeurs qui pénalisent lourdement les candidats : la paraphrase et le catalogue stylistique.",
-        "La paraphrase consiste à redire le texte avec d'autres mots, plus simples ou plus longs, sans apporter d'explication critique ni d'analyse formelle. Le correcteur a alors l'impression de lire un résumé redondant. Pour conjurer ce travers, chaque citation doit être immédiatement suivie de l'identification du procédé et de son interprétation thématisée.",
-        "Le catalogue stylistique, quant à lui, pèche par excès inverse. Le candidat repère consciencieusement des figures de style (métaphores, anaphores, hyperbole), mais les énumère les unes après les autres sans jamais expliquer leur rôle dans la construction du sens global. L'analyse se résume à une nomenclature grammaticale stérile."
+        "La réussite d'un commentaire littéraire repose sur une règle d'or : la fusion permanente du fond (le sens, les idées, les émotions) et de la forme (les outils linguistiques et littéraires employés par l'auteur). Cette fusion permet d'échapper simultanément aux deux écueils qui plombent la majorité des copies du Baccalauréat : la paraphrase (qui ne parle que du fond sans outils d'analyse) et le catalogue stylistique (qui aligne des étiquettes techniques sans interpréter leur effet).",
+        "Pour réussir chaque paragraphe d'analyse, le candidat applique le triptyque analytique : 1) formuler une idée interprétative précise rattachée à la sous-partie ; 2) justifier cette idée par une ou plusieurs citations brèves, exactes, encadrées de guillemets et intégrées dans la syntaxe de la phrase (en indiquant si possible le numéro du vers ou de la ligne) ; 3) nommer avec justesse le procédé observé (champ lexical, métaphore filée, antithèse, rythme ternaire, enjambement, focalisation interne, imparfait duratif, allitération) et expliquer immédiatement l'effet qu'il produit sur le sens et la sensibilité du lecteur.",
+        "Il est essentiel de ne jamais surestimer un procédé isolé : une analyse convaincante croise plusieurs indices convergents. Par exemple, dans « Une si longue lettre » de Mariama Bâ, la solitude de Ramatoulaye durant la période de réclusion du deuil (mirasse) ne se lit pas seulement dans le mot « solitude » ; elle se révèle dans l'association du champ lexical du silence et des murs clos, de l'usage des phrases nominales brèves qui miment l'accablement, et de l'adresse épistolaire constante à Aïssatou qui fait de la lettre un exutoire vital.",
+        "De même, en poésie, l'étude des sonorités (assonances et allitérations) et de la versification (alexandrin classique, vers libre, verset ample hérité du tam-tam chez Senghor, césure, rejet) ne vaut que si elle éclaire le sens : une allitération en occlusives [k], [t], [p] n'a d'intérêt que si elle renforce concrètement la brutalité d'une scène de violence ou le martèlement d'une révolte ; un verset long et rythmé chez Senghor traduit le souffle solennel de la célébration et de la prière."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La règle du triptyque analytique",
-          "contenu": "Chaque paragraphe argumentatif du commentaire doit obéir à l'enchaînement strict : Affirmation de l'idée (fond) + Citation précise encadrée de guillemets + Analyse du procédé formel et de son effet (forme)."
+          "titre": "Les verbes d’analyse pour bannir la paraphrase",
+          "contenu": "Remplacez les verbes plats (« l'auteur dit que », « l'auteur parle de », « on voit que ») par des verbes analytiques précis : suggère, met en relief, dramatise, amplifie, ironise sur, subvertit, transfigure, met en scène, souligne, dénonce, traduit, crée un effet de contraste."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation d’une paraphrase en analyse fond-forme",
+          "contenu": "Paraphrase à proscrire : « Dans ce vers, Birago Diop dit que les morts sont toujours là dans le vent et dans le feu, qu'ils ne sont pas vraiment partis. »\nAnalyse réussie : « Par le paradoxe saisissant du refrain « Les morts ne sont pas morts », immédiatement relayé par l'anaphore incantatoire « Ils sont dans... » associée aux éléments naturels (« le vent », « le feu », « l'eau »), Birago Diop inscrit la présence des ancêtres au cœur même du cosmos. La répétition rythmique confère au poème une valeur quasi liturgique qui abolit la frontière occidentale entre vie et mort. »"
         }
       ],
-      "formules": [
-        "Argumentation valide = Idée + Citation + Analyse stylistique"
-      ]
+      "formules": []
     },
     {
-      "titre": "4. La rédaction et la mise en page de l'épreuve",
+      "titre": "4. Rédiger le commentaire : introduction, transitions, conclusion et gestion du temps",
       "explication_complete": [
-        "La dernière étape de la maîtrise du commentaire réside dans la mise en forme rédactionnelle. L'introduction se compose de quatre mouvements obligatoires : l'amorce (situation historique, culturelle ou littéraire), la présentation de l'auteur et de l'œuvre, la citation ou la délimitation du texte, et enfin l'annonce du plan.",
-        "Les transitions entre les parties et les sous-parties jouent un rôle de charnière indispensable. Elles permettent de faire le bilan de ce qui vient d'être démontré tout en ouvrant l'horizon sur l'argument qui va suivre.",
-        "La conclusion dresse le bilan synthétique des acquis de la démonstration et propose une ouverture culturelle ou littéraire pertinente vers une autre œuvre ou un autre auteur partageant des préoccupations analogues."
+        "La mise en rédaction du commentaire obéit à des codes précis qui garantissent la clarté et l'élégance de la copie. L'introduction forme un paragraphe unique en quatre temps : 1) une amorce qui situe le courant littéraire, le thème ou le contexte historique de l'œuvre ; 2) la présentation précise de l'auteur, du titre souligné de l'œuvre, de la date de publication et de la situation de l'extrait (sujet principal du passage) ; 3) la formulation de la problématique sous forme d'une question claire ; 4) l'annonce fluide des grands axes du commentaire composé (ou des grands mouvements du commentaire suivi).",
+        "Dans le développement, la mise en page doit rendre la structure immédiatement lisible sans recourir à des titres apparents ni à des listes à puces. On saute deux lignes après l'introduction, entre chaque grand axe et avant la conclusion ; on va simplement à la ligne avec un alinéa entre les sous-parties. Chaque grand axe s'ouvre par une phrase chapeau qui annonce son orientation générale et se clôt par une transition bilan-relance qui fait le point sur ce qui vient d'être démontré tout en ouvrant naturellement vers l'axe suivant.",
+        "La conclusion, rédigée en un paragraphe soigné, comporte trois étapes indissociables : 1) le bilan synthétique qui rassemble les acquis des différents axes sans se répéter lourdement ; 2) la réponse nette et nuancée à la problématique initiale, en soulignant l'intérêt esthétique et humain de l'extrait ; 3) l'ouverture, qui rapproche pertinemment le texte étudié d'un autre passage de la même œuvre, d'une œuvre d'un autre auteur partageant la même thématique ou d'une autre forme artistique.",
+        "Sur les 4 heures imparties au Baccalauréat, une répartition équilibrée sécurise la copie : 1 heure 15 pour lire le texte, l'annoter selon la grille en 5 entrées, formuler la problématique et bâtir le plan détaillé avec toutes les citations ; 20 minutes pour rédiger l'introduction et la conclusion au brouillon ; 2 heures 05 pour rédiger le développement au propre avec rigueur et fluidité ; enfin, 20 minutes de relecture attentive dédiée à l'exactitude des citations, à l'orthographe et à la correction syntaxique."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Protocole de rédaction de l'introduction",
-          "contenu": "1. Amorce générale. 2. Auteur, œuvre, date. 3. Problématique explicite. 4. Annonce claire des axes du plan."
+          "titre": "Comment citer correctement un texte dans un commentaire ?",
+          "contenu": "- Citez de courts segments significatifs (un mot, un groupe nominal, un hémistiche, une phrase brève) plutôt que des blocs de cinq lignes.\n- Intégrez la citation dans la grammaire de votre phrase.\n- Utilisez la barre oblique (/) pour signaler un passage à la ligne entre deux vers.\n- Utilisez les crochets [...] si vous supprimez un fragment non indispensable au milieu d'une citation."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges classiques de la conclusion de commentaire",
+          "contenu": "Évitez les ouvertures artificielles qui n'ont aucun lien avec le texte, ainsi que les jugements subjectifs naïfs (« Ce texte m'a beaucoup plu car il est très beau »). Préférez une appréciation littéraire objective mettant en valeur la portée esthétique et universelle de la page étudiée."
         }
       ],
-      "formules": [
-        "Introduction = Amorce + Auteur/Œuvre + Problématique + Plan"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Distinction des méthodes et repérage des axes",
-      "enonce": "Soit un poème de Birago Diop évoquant la voix des ancêtres. Proposez deux axes directeurs pour un commentaire composé et justifiez pourquoi le commentaire suivi conviendrait moins à ce texte lyrique et symbolique.",
+      "titre": "Identifier les procédés stylistiques et leur effet de sens",
+      "enonce": "Pour chacun des trois courts extraits ci-dessous, nommez précisément le ou les procédés d'écriture employés, puis rédigez une phrase d'interprétation reliant forme et sens :\n1. « Femme nue, femme noire / Vêtue de ta couleur qui est vie, de ta forme qui est beauté ! » (Léopold Sédar Senghor, Chants d'ombre)\n2. « L'Afrique que chantait ma grand-mère / Sur les bords du fleuve lointain / Je ne t'ai jamais connue / Mais mon regard est plein de ton sang » (David Diop, Coups de pilon)\n3. « Le soleil tapait dur sur les tôles ondulées ; la poussière rouge étouffait les gorges et brûlait les paupières. » (phrase narrative réaliste)",
       "corrige_etapes": [
-        "Étape 1 : Analyser la nature du texte. Le poème est ancré dans la cosmogonie négro-africaine et utilise des symboles récurrents (le vent, le feu, les morts qui ne sont pas morts).",
-        "Étape 2 : Écarter le commentaire suivi si la progression n'est pas narrative mais circulaire et incantatoire.",
-        "Étape 3 : Proposer l'Axe 1 : Une présence invisible mais agissante des ancêtres dans le quotidien. Axe 2 : Le poète en tant que héraut et gardien de la mémoire collective.",
-        "Étape 4 : Conclure sur la pertinence du plan thématique pour embrasser la portée philosophique du texte."
+        "1. Procédés : apostrophe lyrique, anaphore (« Femme »), parallélisme de construction (« de ta couleur qui est vie, de ta forme qui est beauté »), antithèse/oxymore implicite (« nue » / « Vêtue de ta couleur »), ponctuation exclamative. Effet : le poète célèbre la beauté africaine sur un ton d'hymne solennel, faisant de la peau noire un vêtement royal et un principe de vie.",
+        "2. Procédés : apostrophe à l'Afrique personnifiée (« Je ne t'ai jamais connue »), opposition marquée par « Mais », métaphore puissante « mon regard est plein de ton sang ». Effet : malgré l'éloignement géographique et l'exil, le poète affirme une filiation charnelle, viscérale et douloureuse avec le continent africain.",
+        "3. Procédés : personnifications (« tapait », « étouffait », « brûlait »), champ lexical de la chaleur agressive et de la souffrance physique, rythme binaire équilibré. Effet : le décor cesse d'être passif pour devenir un adversaire hostile qui accentue le réalisme éprouvant de la scène."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Éradication de la paraphrase",
-      "enonce": "Transformez la phrase paraphrasée suivante en une analyse stylistique rigoureuse : 'L'auteur montre que le personnage souffre beaucoup car il pleure sans s'arrêter dans sa chambre sombre.'",
+      "titre": "Éliminer la paraphrase et le catalogue stylistique",
+      "enonce": "Voici deux phrases extraites de copies d'élèves. Indiquez pour chacune s'il s'agit de paraphrase ou de catalogue stylistique, puis réécrivez-les en fusionnant fond et forme :\nA. « Dans ce passage, l'auteur utilise une métaphore, une hyperbole, un champ lexical de la nuit et une allitération en [s]. »\nB. « Le personnage de Samba Diallo est très triste parce qu'il se sent partagé entre sa culture traditionnelle et l'école française, et il ne sait plus qui il est. »",
       "corrige_etapes": [
-        "Étape 1 : Identifier le défaut. La phrase reformule simplement le texte sans nommer aucun procédé littéraire.",
-        "Étape 2 : Rechercher les procédés potentiels (lexique de la douleur, hyperbole, allitérations en sifflantes, champ lexical de l'obscurité).",
-        "Étape 3 : Rédiger l'analyse corrigée : 'L'expression de la souffrance intime se traduit par l'accumulation de termes doloristes associés au champ lexical du renfermement, traduisant l'enfermement psychologique du protagoniste.'"
+        "Phrase A — Défaut : catalogue stylistique (énumération sèche d'outils sans aucune citation ni interprétation). Réécriture : « À travers le champ lexical de l'ombre, amplifié par une métaphore nocturne et une allitération sifflante en [s], le poète crée une atmosphère inquiétante qui traduit le trouble intérieur du locuteur. »",
+        "Phrase B — Défaut : paraphrase (résumé psychologique banal sans aucun appui textuel ni analyse formelle). Réécriture : « Le déchirement identitaire de Samba Diallo se manifeste par la multiplication des antithèses opposant le « foyer ardent » à « l'école nouvelle », tandis que les interrogations rhétoriques soulignent son vertige existentiel. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Élaboration d'une problématique à partir d'un extrait théâtral",
-      "enonce": "Dans une scène de comédie satirique se déroulant à Dakar, un notable critique l'hypocrisie de son entourage. Formulez une problématique pertinente et dressez le plan détaillé en deux axes du commentaire composé correspondant.",
+      "titre": "Construire une problématique et un plan composé à partir d’un extrait poétique",
+      "enonce": "On vous propose d'étudier un poème de Birago Diop extrait de « Leurres et lueurs » (« Souffles ») dans lequel le poète invite l'homme à écouter plus souvent « les choses que les êtres » parce que « les morts ne sont pas morts » et se manifestent dans le vent, le feu, l'eau, l'arbre et le sein de la femme.\n1. Justifiez pourquoi le commentaire composé est préférable au commentaire suivi pour ce texte.\n2. Formulez une problématique précise.\n3. Proposez un plan détaillé en deux axes (avec deux sous-parties par axe) prêts à être rédigés.",
       "corrige_etapes": [
-        "Étape 1 : Repérer les registres comique, satirique et polémique.",
-        "Étape 2 : Formuler la problématique : 'Comment le dramaturge met-il au service de la satire sociale un comique de connivence pour dénoncer les travers de la notabilité dakaroise ?'",
-        "Étape 3 : Bâtir l'Axe 1 : Les ressorts d'une critique acerbe des mœurs bourgeoises. Axe 4 : La dimension cathartique et esthétique du rire théâtral."
+        "1. Choix de la méthode : le poème « Souffles » est bâti sur un mouvement circulaire et incantatoire (retour du refrain et des mêmes motifs cosmiques). Un commentaire suivi exposerait à de lourdes répétitions, alors que le commentaire composé permet de regrouper les procédés par enjeux thématiques et esthétiques.",
+        "2. Problématique : « Comment Birago Diop recourt-il à une écriture incantatoire et à la symbolique des éléments naturels pour révéler la permanence spirituelle des ancêtres dans la cosmogonie négro-africaine ? »",
+        "3. Plan détaillé : Axe I. Une vision animiste du monde où les ancêtres habitent la nature — A. La présence diffuse des morts au cœur des éléments cosmiques (champ lexical de la nature : vent, feu, eau, rocher, arbre). B. La fusion du monde des vivants et du monde des morts (paradoxe « Les morts ne sont pas morts », négation qui inverse la conception occidentale du trépas).\nAxe II. Une parole poétique incantatoire, trait d'union entre les générations — A. Un poème-leçon à valeur initiatique (impératif « Écoute plus souvent », tonalité didactique et solennelle). B. Une musicalité envoûtante héritée de l'oralité africaine (refrain, anaphores « Ils sont dans... », parallélismes et rythme binaire qui miment le souffle vital)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Rédaction d'un paragraphe argumenté de commentaire composé",
-      "enonce": "À partir d'un extrait de roman sénégalais abordant l'exode rural vers la capitale, rédigez un paragraphe complet intégrant une citation, l'identification d'une métaphore filée et l'analyse de son impact psychologique sur le personnage.",
+      "type": "Approfondissement",
+      "titre": "Choisir et découper un texte pour un commentaire suivi (linéaire)",
+      "enonce": "Dans une scène de théâtre classique (ou moderne), un jeune homme annonce d'abord calmement son départ à son père (lignes 1 à 8), puis le père éclate de colère et lui reproche son ingratitude (lignes 9 à 18), avant que le fils ne réaffirme sa liberté dans une tirade digne et émouvante (lignes 19 à 28).\n1. Expliquez pourquoi le commentaire suivi est ici particulièrement pertinent.\n2. Proposez le découpage en trois mouvements titrés et indiquez, pour chaque mouvement, deux procédés théâtraux clés à analyser.",
       "corrige_etapes": [
-        "Étape 1 : Poser l'affirmation directrice sur le sentiment de dépaysement du paysan face à la ville.",
-        "Étape 2 : Intégrer la citation exacte tirée de l'œuvre.",
-        "Étape 3 : Analyser la métaphore filée de la jungle ou du monstre de béton.",
-        "Étape 4 : Conclure sur l'angoisse existentielle du personnage."
+        "1. Pertinence du commentaire suivi : la scène suit une courbe dramatique ascendante (calme -> crise -> résolution morale). Le commentaire suivi permet d'épouser cette tension progressive et de montrer comment le rapport de force bascule d'une réplique à l'autre.",
+        "2. Mouvement 1 (l. 1-8) : Une annonce mesurée et respectueuse — Procédés : vouvoiement déférent, phrases construites et euphémismes traduisant la prudence filiale ; didascalies éventuelles marquant la retenue.",
+        "3. Mouvement 2 (l. 9-18) : L'explosion de la colère paternelle — Procédés : ponctuation exclamative et interrogative, impératifs autoritaires, interruption de parole ou rythme saccadé (stichomythie), lexique du reproche et de l'autorité bafouée.",
+        "4. Mouvement 3 (l. 19-28) : L'affirmation digne de la liberté du fils — Procédés : allongement de la réplique (tirade), antithèses entre obéissance et devoir personnel, registre pathétique et noble traduisant l'émancipation morale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac Sénégal — Commentaire composé d’un poème engagé (modèle rédigé)",
+      "enonce": "Texte d'appui (extrait synthétique de référence) : Dans un poème de la Négritude célébrant la mémoire des tirailleurs sénégalais morts pour la France (type « Poème liminaire » / « Hosties noires » de Léopold Sédar Senghor), le poète rejette les discours hypocrites, refuse qu'on laisse les « tirailleurs sénégalais » dans l'oubli ou la caricature, et proclame qu'il déchirera « les rires banania sur tous les murs de France » pour leur offrir sa voix fraternelle.\nTravail demandé : Rédigez intégralement l'introduction complète, un paragraphe analytique développé de l'Axe I, la transition entre l'Axe I et l'Axe II, et la conclusion complète.",
+      "corrige_etapes": [
+        "1. Introduction intégralement rédigée : « Publié en 1948 au lendemain de la Seconde Guerre mondiale, le recueil « Hosties noires » de Léopold Sédar Senghor rassemble des poèmes profondément marqués par l'expérience de la guerre, de la captivité et du sacrifice des soldats africains. Dans ce poème liminaire adressé aux tirailleurs sénégalais, le poète prend solennellement la parole pour arracher ses frères d'armes à l'ingratitude et aux clichés coloniaux. Dès lors, comment Senghor parvient-il à conjuguer la véhémence de la révolte anticoloniale et la ferveur d'un hommage fraternel pour restaurer la dignité bafouée des tirailleurs ? Nous verrons d'abord comment le poème dresse un réquisitoire implacable contre l'oubli et la caricature raciste, avant d'analyser la manière dont la parole poétique transfigure le sacrifice des soldats en un chant de mémoire et d'honneur. »",
+        "2. Paragraphe analytique développé (Axe I — Dénonciation de la caricature) : « L'indignation du poète vise d'abord l'image dégradante que la propagande coloniale renvoie du soldat africain. En promettant avec vigueur de « déchirer les rires banania sur tous les murs de France », Senghor recourt à une métaphore concrète et violente : le verbe d'action « déchirer », conjugué au futur catégorique, traduit une rupture définitive avec le stéréotype du Noir naïf et soumis véhiculé par l'affiche publicitaire. L'adjectif indéfini « tous » et le pluriel « murs » soulignent l'omniprésence humiliante de cette caricature dans l'espace public métropolitain. Le contraste implicite entre ce « rire » figé de l'affiche et le sang réellement versé sur les champs de bataille crée une ironie tragique qui met à nu l'ingratitude de la puissance coloniale. »",
+        "3. Transition rédigée : « Ainsi, loin de se cantonner à une plainte résignée, le poète brise avec colère le masque caricatural imposé aux soldats africains. Toutefois, cette dénonciation n'est que le revers d'un geste plus profond : si Senghor rejette les honneurs hypocrites, c'est pour ériger par son propre chant un véritable tombeau poétique à la hauteur du sacrifice de ses frères. »",
+        "4. Conclusion intégralement rédigée : « Au terme de cette étude, il apparaît que cet extrait d'« Hosties noires » illustre avec une force remarquable l'alliage singulier de la colère politique et de la noblesse élégiaque chez Léopold Sédar Senghor. En dénonçant les clichés coloniaux tout en célébrant la grandeur morale des tirailleurs par l'ampleur du verset et la ferveur de l'apostrophe, le poète accomplit un véritable acte de justice mémorielle. Cette quête de réhabilitation historique fait écho au combat cinématographique mené plus tard par Sembène Ousmane dans « Camp de Thiaroye » (1988), qui redonne à son tour visage et dignité aux combattants africains sacrifiés. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type Bac Sénégal — Commentaire composé d’un extrait romanesque (modèle rédigé)",
+      "enonce": "Texte d'appui (situation type d'« Une si longue lettre » de Mariama Bâ) : Dans les premières lettres adressées à son amie Aïssatou après la mort soudaine de son mari Modou Fall, Ramatoulaye décrit sa réclusion rituelle, le va-et-vient bruyant de la foule venue présenter ses condoléances, le partage des biens et sa solitude intérieure face à la trahison passée de son époux.\nTravail demandé : Élaborez la problématique, le plan détaillé en deux axes, un paragraphe analytique rédigé sur le contraste entre l'agitation extérieure et la solitude intérieure, ainsi que la conclusion rédigée.",
+      "corrige_etapes": [
+        "1. Problématique : « Comment Mariama Bâ utilise-t-elle la forme épistolaire pour opposer le poids étouffant des rites sociaux du deuil à la lucidité douloureuse d'une femme en quête de vérité intérieure ? »",
+        "2. Plan détaillé : Axe I. Le tableau critique d'un rituel social envahissant — A. L'omniprésence de la foule et du bruit (accumulations, champ lexical du tumulte, focalisation interne critique). B. La dénonciation discrète de l'hypocrisie et de la cupidité entourant le deuil (antithèses, ironie contenue). Axe II. La lettre comme refuge intime et espace d'émancipation — A. L'expression d'une solitude blessée et d'une mémoire vive (lexique affectif, retours en arrière, ponctuation expressive). B. L'amitié féminine et l'écriture comme instruments de survie et de dignité (apostrophe à Aïssatou, tonalité réflexive).",
+        "3. Paragraphe analytique rédigé : « L'écriture de Mariama Bâ excelle à faire ressortir l'isolement moral de la narratrice au cœur même de l'agitation collective. Alors que la maison résonne des allées et venues, des murmures et des gestes codifiés du deuil — rendus par des énumérations rapides qui donnent une impression d'étouffement —, la focalisation interne nous enferme dans la conscience lucide de Ramatoulaye. Ce contraste entre le tumulte extérieur et le silence intérieur s'exprime à travers une opposition constante entre le « ils » anonyme de l'assemblée et le « je » vulnérable de la veuve. Loin de la réconforter, la présence sociale accuse son dénuement affectif et transforme le cahier adressé à Aïssatou en seul véritable espace de respiration et de sincérité. »",
+        "4. Conclusion rédigée : « En définitive, cette page inaugurale d'« Une si longue lettre » dépasse largement le simple récit autobiographique d'un veuvage. En confrontant avec finesse les contraintes collectives de la société dakaroise à la voix intime et lucide d'une femme blessée, Mariama Bâ fait du roman épistolaire un instrument à la fois psychologique et critique. Par la justesse de ce regard féminin qui refuse le silence, l'œuvre rejoint la grande tradition des récits d'introspection et de résistance, de « La Princesse de Clèves » de Madame de La Fayette aux romans africains contemporains consacrés à l'émancipation des femmes. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la principale caractéristique du commentaire composé ?",
+      "question": "Dans un commentaire composé, combien de grands axes de lecture est-il recommandé de construire ?",
       "options": [
-        "Il suit strictement l'ordre chronologique des lignes du texte.",
-        "Il s'organise autour d'un plan thématique structuré en axes directeurs.",
-        "Il se limite à résumer l'histoire sans analyser la forme.",
-        "Il supprime totalement l'usage des citations textuelles."
+        "Un seul axe très long.",
+        "Deux ou trois axes équilibrés, chacun divisé en deux ou trois sous-parties.",
+        "Six axes courts d’un paragraphe chacun.",
+        "Autant d’axes que de phrases dans le texte."
       ],
       "correctIndex": 1,
-      "explanation": "Le commentaire composé repose sur un plan thématique en axes qui répond à une problématique, s'affranchissant de l'ordre linéaire."
+      "explanation": "Deux axes approfondis ou trois axes équilibrés constituent l'architecture idéale d'un commentaire composé au Baccalauréat."
     },
     {
-      "question": "Qu'appelle-t-on la paraphrase dans un devoir de français ?",
+      "question": "Pourquoi est-il interdit de consacrer l'Axe I au « fond » (les thèmes) et l'Axe II à la « forme » (le style) ?",
       "options": [
-        "Une analyse brillante des figures de style.",
-        "Une citation parfaitement mise en valeur par des guillemets.",
-        "Le fait de redire le texte avec d'autres mots sans apporter d'analyse critique.",
-        "La conclusion de l'introduction."
+        "Parce que le style n’a aucune importance au Baccalauréat.",
+        "Parce que le fond et la forme sont indissociables et doivent être analysés ensemble dans chaque sous-partie.",
+        "Parce que cela oblige à faire un commentaire suivi.",
+        "Parce que les thèmes doivent être traités en conclusion."
       ],
-      "correctIndex": 2,
-      "explanation": "La paraphrase est un défaut majeur qui consiste à répéter le sens du texte sans l'analyser ni le croiser avec les procédés stylistiques."
+      "correctIndex": 1,
+      "explanation": "Séparer le fond et la forme conduit mécaniquement à la paraphrase dans le I et au catalogue stylistique dans le II."
     },
     {
-      "question": "Que doit contenir obligatoirement chaque paragraphe d'argumentation ?",
+      "question": "Qu'est-ce que le « commentaire suivi » ?",
       "options": [
-        "Une idée, une citation et une analyse du procédé formel.",
-        "Uniquement des citations sans aucun commentaire.",
-        "Une biographie détaillée de l'auteur.",
-        "Une critique politique de l'époque."
+        "Un commentaire qui suit les idées personnelles du candidat sans lire le texte.",
+        "Une analyse linéaire qui étudie le texte mouvement par mouvement en respectant sa progression.",
+        "Un résumé du texte en dix lignes.",
+        "Une suite de définitions du dictionnaire."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire suivi (linéaire) découpe le texte en grands mouvements cohérents et analyse leur progression dans l'ordre du texte."
+    },
+    {
+      "question": "Comment repère-t-on un « catalogue stylistique » dans une copie ?",
+      "options": [
+        "À la présence de citations courtes et analysées.",
+        "À une accumulation d’étiquettes grammaticales ou de figures de style non reliées au sens du texte.",
+        "À l’usage d’un plan en deux axes.",
+        "À la présence d’une problématique."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nommer une métaphore ou une anaphore sans expliquer quel effet elle produit dans le passage constitue un catalogue stérile."
+    },
+    {
+      "question": "Quelle est la règle typographique lorsqu'on cite deux vers consécutifs à l'intérieur d'une phrase de commentaire ?",
+      "options": [
+        "On les colle sans aucun signe de séparation.",
+        "On les sépare par une barre oblique (/) entre guillemets.",
+        "On les écrit en majuscules.",
+        "On supprime toute ponctuation."
+      ],
+      "correctIndex": 1,
+      "explanation": "La barre oblique (/) signale le passage à la ligne d'un vers à l'autre dans une citation intégrée (ex. : « Femme nue, femme noire / Vêtue de ta couleur... »)."
+    },
+    {
+      "question": "Quel élément du paratexte est particulièrement utile pour rédiger l'introduction d'un commentaire ?",
+      "options": [
+        "Le nom de l’imprimeur du sujet.",
+        "Le nom de l’auteur, le titre de l’œuvre, la date de publication et le genre littéraire.",
+        "Le nombre exact de lettres du texte.",
+        "La police de caractères utilisée sur la feuille d’examen."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le paratexte permet de situer exactement le texte dans son mouvement littéraire, son époque et l'œuvre dont il est extrait."
+    },
+    {
+      "question": "Que signifie la « focalisation interne » dans un extrait romanesque ?",
+      "options": [
+        "Le narrateur sait tout de tous les personnages à la fois.",
+        "La scène est perçue à travers le regard, les pensées et les émotions d’un personnage précis.",
+        "Le narrateur décrit uniquement l’extérieur comme une caméra neutre.",
+        "Le texte est écrit uniquement sous forme de dialogue."
+      ],
+      "correctIndex": 1,
+      "explanation": "En focalisation interne, le lecteur partage la subjectivité, les perceptions et les sentiments d'un personnage particulier."
+    },
+    {
+      "question": "Quelle formule est à proscrire absolument dans une analyse littéraire ?",
+      "options": [
+        "« Cette antithèse met en relief le déchirement du héros. »",
+        "« L’auteur veut dire que le personnage est triste. »",
+        "« Le rythme ternaire amplifie la solennité de l’évocation. »",
+        "« Le champ lexical de la lumière suggère l’espérance. »"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tournure « L'auteur veut dire que... » est typique de la paraphrase ; il faut toujours analyser le procédé qui produit le sens."
+    },
+    {
+      "question": "Dans l'introduction d'un commentaire, que fait-on juste après la présentation de l'auteur, de l'œuvre et du passage ?",
+      "options": [
+        "On recopie tout le texte.",
+        "On formule la problématique, puis on annonce les axes (ou mouvements) du plan.",
+        "On donne son avis personnel sur l’auteur.",
+        "On passe directement à la conclusion."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'introduction enchaîne : amorce, présentation du texte (auteur, œuvre, date, situation), problématique et annonce du plan."
+    },
+    {
+      "question": "Dans le poème « Souffles » de Birago Diop, quel procédé dominant crée l'effet incantatoire et musical ?",
+      "options": [
+        "L’absence totale de répétitions.",
+        "Le refrain « Les morts ne sont pas morts » et l’anaphore « Ils sont dans... ».",
+        "L’utilisation exclusive de phrases interrogatives.",
+        "Le recours à un vocabulaire scientifique."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le refrain et les anaphores confèrent au poème un rythme cyclique et liturgique hérité de la tradition orale africaine."
+    },
+    {
+      "question": "À quoi sert une transition entre l'Axe I et l'Axe II d'un commentaire composé ?",
+      "options": [
+        "À faire le bilan de l’Axe I et à introduire logiquement l’Axe II.",
+        "À citer la biographie complète de l’auteur.",
+        "À résumer une autre œuvre du programme.",
+        "À remplacer la problématique."
       ],
       "correctIndex": 0,
-      "explanation": "Le triptyque 'idée, citation, analyse' garantit la fusion du fond et de la forme."
+      "explanation": "La transition montre la progression du raisonnement : elle synthétise ce qui vient d'être établi et justifie l'approfondissement de l'axe suivant."
     },
     {
-      "question": "Quel écueil consiste à lister des figures de style sans expliquer leur utilité dans le texte ?",
+      "question": "Quelle ouverture est la plus pertinente à la fin d'un commentaire sur un extrait dénonçant la condition féminine dans « Une si longue lettre » ?",
       "options": [
-        "La paraphrase",
-        "Le contre-sens",
-        "Le catalogue stylistique",
-        "L'anachronisme"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le catalogue stylistique est une accumulation stérile d'outils formels déconnectés de la construction du sens."
-    },
-    {
-      "question": "Combien de mouvements comporte l'introduction d'un commentaire ?",
-      "options": [
-        "Deux mouvements",
-        "Quatre mouvements",
-        "Six mouvements",
-        "Un seul mouvement"
+        "Parler des règles du football moderne.",
+        "Rapprocher le texte d’un autre roman traitant de l’émancipation féminine ou des contraintes sociales (ex. : Aminata Sow Fall ou Flaubert).",
+        "Écrire : « J’ai beaucoup aimé ce texte très intéressant. »",
+        "Poser une question sans rapport avec la littérature."
       ],
       "correctIndex": 1,
-      "explanation": "L'introduction comporte l'amorce, la présentation de l'auteur/œuvre, la problématique et l'annonce du plan."
-    },
-    {
-      "question": "Dans quel cas privilégie-t-on le commentaire suivi ?",
-      "options": [
-        "Jamais au baccalauréat.",
-        "Quand le texte présente une progression argumentative linéaire très serrée qu'il est indispensable de respecter pas à pas.",
-        "Uniquement pour les poèmes en vers libres.",
-        "Quand le candidat ne maîtrise pas son cours."
-      ],
-      "correctIndex": 1,
-      "explanation": "Le commentaire suivi s'applique de préférence aux textes dont la progression logique ou narrative doit être restituée fidèlement de bout en bout."
+      "explanation": "Une ouverture réussie établit un lien culturel ou littéraire pertinent avec une autre œuvre partageant des enjeux thématiques ou esthétiques voisins."
     }
   ],
   "fiche_memo": [
-    "Le commentaire composé privilégie un plan thématique en deux ou trois axes fondé sur une problématique.",
-    "Le commentaire suivi respecte la chronologie et la linéarité du texte de départ.",
-    "La règle d'or impose la fusion constante entre l'analyse du fond (le sens) et de la forme (les procédés).",
-    "Éviter absolument la paraphrase qui se contente de répéter le texte sans l'interpréter.",
-    "Bannir le catalogue stylistique qui accumule les figures de style sans expliquer leur portée.",
-    "L'introduction se structure en quatre étapes précises : amorce, présentation, problématique et annonce du plan.",
-    "La conclusion dresse le bilan synthétique et propose une ouverture culturelle pertinente."
+    "Commentaire composé = plan thématique en 2 ou 3 axes traversant tout le texte ; Commentaire suivi = étude linéaire découpée en 2 à 4 grands mouvements.",
+    "Ne jamais faire un axe « Fond » et un axe « Forme » : chaque sous-partie fusionne sens et procédés stylistiques.",
+    "Au brouillon, explorer le texte via 5 entrées : Énonciation, Lexique, Syntaxe/Rythme, Figures de style, Spécificités du genre.",
+    "Appliquer le triptyque analytique dans chaque paragraphe : Idée interprétative + Citation brève intégrée + Procédé nommé et effet de sens.",
+    "Bannir la paraphrase (« l'auteur dit que... ») et le catalogue stylistique (lister des figures sans les interpréter).",
+    "Soigner les citations : guillemets, intégration syntaxique, barre oblique (/) entre deux vers, crochets [...] pour les coupures.",
+    "Introduction en 4 temps : Amorce -> Auteur/Œuvre/Date/Situation -> Problématique -> Annonce du plan.",
+    "Conclusion en 3 temps : Bilan des axes -> Réponse claire à la problématique -> Ouverture littéraire ou artistique pertinente."
   ],
   "lexique": [
     {
       "terme": "Commentaire composé",
-      "definition": "Exercice littéraire consistant à analyser un texte en l'organisant selon un plan thématique en axes directeurs."
+      "definition": "Étude méthodique d'un texte littéraire organisée selon un plan thématique en deux ou trois axes répondant à une problématique."
     },
     {
-      "terme": "Commentaire suivi",
-      "definition": "Approche linéaire du texte qui épouse pas à pas la progression chronologique ou logique de l'extrait."
-    },
-    {
-      "terme": "Problématique",
-      "definition": "Question directrice et centrale autour de laquelle s'organise l'ensemble de la démonstration du commentaire."
-    },
-    {
-      "terme": "Paraphrase",
-      "definition": "Défaut rédactionnel consistant à répéter le contenu du texte sans apporter d'analyse critique ni stylistique."
-    },
-    {
-      "terme": "Catalogue stylistique",
-      "definition": "Énumération stérile de figures de style déconnectées de la construction du sens global."
+      "terme": "Commentaire suivi (linéaire)",
+      "definition": "Analyse littéraire qui accompagne la progression interne du texte en le découpant en grands mouvements cohérents."
     },
     {
       "terme": "Projet de lecture",
-      "definition": "Intention directrice que se fixe le lecteur-analyste pour guider son étude méthodique du texte."
+      "definition": "Hypothèse interprétative directrice dégagée au brouillon pour orienter la problématique et le choix des axes."
     },
     {
-      "terme": "Procédé stylistique",
-      "definition": "Outil formel (lexical, grammatical, rhétorique) employé par l'auteur pour produire un effet particulier."
+      "terme": "Paraphrase",
+      "definition": "Défaut consistant à répéter ou résumer le sens du texte sans analyser les procédés formels qui construisent ce sens."
+    },
+    {
+      "terme": "Catalogue stylistique",
+      "definition": "Énumération mécanique de procédés ou de figures de style sans explication de leur effet sur le lecteur."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble des mots et expressions qui, dans un texte, se rapportent à une même notion ou à un même thème."
+    },
+    {
+      "terme": "Énonciation",
+      "definition": "Ensemble des marques qui signalent la présence du locuteur et du destinataire dans le texte (pronoms, temps verbaux, modalisateurs)."
+    },
+    {
+      "terme": "Registre littéraire",
+      "definition": "Tonalité dominante d'un texte produisant un effet particulier sur le lecteur (lyrique, tragique, épique, pathétique, satirique, ironique, polémique)."
+    },
+    {
+      "terme": "Verset",
+      "definition": "Unité poétique ample, non soumise au compte strict des syllabes, rythmée par le souffle et les reprises, caractéristique de Léopold Sédar Senghor."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthodes",
+      "front": "Quelle est la différence clé entre commentaire composé et commentaire suivi ?",
+      "back": "Le commentaire composé organise l'analyse par axes thématiques transversaux ; le commentaire suivi étudie le texte dans sa progression, mouvement par mouvement."
+    },
+    {
+      "tag": "Fond & Forme",
+      "front": "Quelle est la formule du triptyque analytique d’un paragraphe de commentaire ?",
+      "back": "Idée interprétative (sens) + Citation brève entre guillemets + Identification du procédé stylistique et explication de son effet."
+    },
+    {
+      "tag": "Écueils",
+      "front": "Comment distinguer la paraphrase du catalogue stylistique ?",
+      "back": "La paraphrase redit le fond sans analyser la forme ; le catalogue stylistique liste des procédés formels sans expliquer leur sens ni leur effet."
+    },
+    {
+      "tag": "Brouillon",
+      "front": "Quelles sont les 5 entrées de la grille d’analyse au brouillon ?",
+      "back": "1. Énonciation ; 2. Lexique ; 3. Syntaxe et rythme ; 4. Figures de style et images ; 5. Spécificités du genre (poésie, roman, théâtre)."
+    },
+    {
+      "tag": "Citations",
+      "front": "Comment marquer le passage à la ligne entre deux vers dans une citation intégrée ?",
+      "back": "On utilise une barre oblique (/) encadrée d'espaces entre les deux vers, à l'intérieur des guillemets."
+    },
+    {
+      "tag": "Structure",
+      "front": "Pourquoi ne faut-il jamais faire un Axe I « Le fond » et un Axe II « La forme » ?",
+      "back": "Parce que le sens et le style sont indissociables : les séparer produit mécaniquement de la paraphrase dans le I et un catalogue stylistique dans le II."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Chapitre méthodologique complet consacré à la maîtrise du commentaire suivi et du commentaire composé, mettant l'accent sur la formulation de la problématique, la fusion du fond et de la forme, et l'évitement des écueils de la paraphrase."
+  }
 }

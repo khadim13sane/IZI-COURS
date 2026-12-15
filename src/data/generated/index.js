@@ -36261,76 +36261,139 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 1,
     "titre_chapitre": "Le surréalisme : principes et poétique",
     "duree_heures": 4,
+    "partie": "Partie I — Mouvements et esthétique des genres",
+    "resume_court": "Né en 1924 autour d'André Breton, le surréalisme révolutionne la poésie du XXe siècle en libérant l'inconscient, le rêve et l'image poétique, tout en offrant à Aimé Césaire et aux poètes de la Négritude une arme décisive contre l'aliénation coloniale.",
     "objectifs_pedagogiques": [
-      "Définir le surréalisme et ses fondements historiques",
-      "Analyser les procédés surréalistes majeurs",
-      "Comprendre les liens entre surréalisme et poésie de la Négritude"
+      "Situer dans l'histoire littéraire du XXe siècle, définir le surréalisme, ses origines (Dada, psychanalyse freudienne, traumatisme de 1914-1918) et ses principes fondateurs",
+      "Maîtriser les procédés poétiques surréalistes : écriture automatique, image surréaliste, hasard objectif, merveilleux quotidien et amour fou",
+      "Analyser la fécondité du dialogue entre le surréalisme européen (André Breton, Paul Éluard, Louis Aragon, Robert Desnos) et la poésie de la Négritude (Aimé Césaire, Léopold Sédar Senghor, Léon-Gontran Damas)",
+      "Mobiliser la poétique surréaliste dans une dissertation littéraire et un commentaire composé conformes aux exigences du Baccalauréat sénégalais (séries L et S)"
     ],
     "prerequis": [
-      "Notions de versification et de figures de style",
-      "Connaissance générale des mouvements littéraires du XXe siècle"
+      "Maîtrise des notions fondamentales de versification, de rythme et de figures de style (métaphore, comparaison, oxymore, anaphore)",
+      "Connaissance des grands mouvements poétiques du XIXe siècle (romantisme, symbolisme, Baudelaire, Rimbaud, Lautréamont)",
+      "Capacité à structurer un paragraphe argumentatif illustré de citations précises"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "En quelle année André Breton publie-t-il le premier Manifeste du surréalisme ?",
+        "options": [
+          "1916",
+          "1924",
+          "1939",
+          "1945"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le premier Manifeste du surréalisme paraît en octobre 1924 à Paris, consacrant la rupture avec Dada et la fondation doctrinale du mouvement."
+      },
+      {
+        "question": "Quel procédé consiste à écrire le plus vite possible sans contrôle de la raison ni préoccupation esthétique ou morale ?",
+        "options": [
+          "Le vers régulier",
+          "L'écriture automatique",
+          "La focalisation externe",
+          "La périphrase classique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'écriture automatique, expérimentée dès 1919 par André Breton et Philippe Soupault dans Les Champs magnétiques, vise à capter le flux brut de l'inconscient."
+      },
+      {
+        "question": "Quel poète martiniquais André Breton salue-t-il en 1943 comme « un grand poète noir » dans sa préface au Cahier d'un retour au pays natal ?",
+        "options": [
+          "Birago Diop",
+          "Aimé Césaire",
+          "David Diop",
+          "Cheikh Hamidou Kane"
+        ],
+        "correctIndex": 1,
+        "explanation": "Découvrant la revue Tropiques à Fort-de-France en 1941, André Breton s'enthousiasme pour Aimé Césaire et préface l'édition de 1947 du Cahier d'un retour au pays natal (« Un grand poète noir »)."
+      }
     ],
     "sections": [
       {
-        "titre": "Origines historiques et esthétique du surréalisme",
+        "titre": "1. Genèse historique et fondements philosophiques du surréalisme",
         "explication_complete": [
-          "Le surréalisme naît officiellement en 1924 avec la publication du premier Manifeste par André Breton. Issu des ruines morales et physiques de la Première Guerre mondiale et prolongeant les subversions de Dada, ce mouvement cherche à briser le carcan de la raison bourgeoise et du rationalisme triomphant jugés responsables du carnage européen.",
-          "Les surréalistes puisent dans la psychanalyse naissante de Sigmund Freud l'idée que l'inconscient est un continent inexploré, supérieur à la conscience éveillée. Libérer la parole poétique, c'est donc court-circuiter la censure logique pour atteindre une 'surréalité' où le rêve et la réalité se fondent en un tout absolu."
+          "Le surréalisme surgit au lendemain de la Première Guerre mondiale (1914-1918), dans une Europe traumatisée par la faillite de la raison positiviste et du progrès technique qui ont conduit aux tranchées et à la mort de millions d'hommes. D'abord proches du mouvement Dada fondé à Zurich en 1916 par Tristan Tzara — mouvement de révolte nihiliste qui tourne en dérision l'art, la logique et le langage bourgeois —, de jeunes écrivains français comme André Breton, Louis Aragon, Paul Éluard et Philippe Soupault refusent toutefois de s'en tenir à la pure destruction. Ils veulent bâtir une nouvelle manière de connaître le monde et de « changer la vie » (Arthur Rimbaud) tout en cherchant à « transformer le monde » (Karl Marx).",
+          "En octobre 1924, André Breton publie le premier Manifeste du surréalisme, qui fixe l'acte de naissance officiel du mouvement. Médecin auxiliaire durant la guerre dans des centres neuropsychiatriques, Breton a découvert les travaux de Sigmund Freud sur l'inconscient, le refoulement et l'interprétation des rêves. Il en tire une conviction radicale : la raison logique et utilitaire mutile l'esprit humain. La véritable connaissance exige de réconcilier le rêve et la réalité, le conscient et l'inconscient, dans une synthèse supérieure que Breton nomme la « surréalité ».",
+          "Le surréalisme se revendique aussi d'une lignée de précurseurs rebelles du XIXe siècle : Gérard de Nerval pour son exploration du rêve, Charles Baudelaire pour les correspondances, Arthur Rimbaud pour le « dérèglement de tous les sens », et surtout Isidore Ducasse, dit Lautréamont, dont Les Chants de Maldoror fournissent l'emblème de la beauté surréaliste : « beau comme la rencontre fortuite sur une table de dissection d'une machine à coudre et d'un parapluie ». Le mouvement déborde vite la littérature pour irriguer la peinture (Salvador Dalí, René Magritte, Max Ernst, Joan Miró), la photographie (Man Ray) et le cinéma (Luis Buñuel).",
+          "À partir de 1929 (Second Manifeste du surréalisme), le mouvement se politise fortement : la revue La Révolution surréaliste devient Le Surréalisme au service de la Révolution. Même si les relations avec le Parti communiste sont orageuses — provoquant la rupture d'Aragon en 1932 et d'Éluard plus tard —, les surréalistes mènent un combat anticolonialiste constant dès 1925 (guerre du Rif) et 1931 (tract « Ne visitez pas l'Exposition coloniale »). C'est précisément cette radicalité anticoloniale et émancipatrice qui rendra le surréalisme si fécond pour les intellectuels noirs réunis à Paris dans les années 1930."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Definition d'Andre Breton",
-            "contenu": "Le surréalisme se définit comme un automatisme psychique pur, par lequel on se propose d'exprimer, soit verbalement, soit par écrit, le fonctionnement réel de la pensée."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Analyser une image surréaliste",
-            "contenu": "Pour analyser une image surréaliste en dissertation ou en commentaire, il faut identifier le choc visuel ou conceptuel né du rapprochement de deux réalités éloignées, selon la célèbre formule de Pierre Reverdy.",
-            "conclusion": "L'analyse doit montrer comment l'incongruité libère un sens nouveau."
-          }
-        ],
-        "formules": [
-          "Automatisme psychique + Absence de contrôle de la raison = Surréalité"
-        ]
-      },
-      {
-        "titre": "Les procédés d'écriture : écriture automatique et cadavre exquis",
-        "explication_complete": [
-          "L'écriture automatique est la pierre angulaire de la méthode surréaliste. Elle consiste à écrire le plus vite possible sans sujet préconçu, sans laisser le temps au cerveau de censurer les mots, permettant ainsi à l'inconscient de faire surface.",
-          "Le cadavre exquis est un jeu collectif inventé à Paris qui illustre la mise en commun des forces inconscientes. Chaque participant écrit un mot sur une feuille pliée avant de la passer au suivant sans voir ce qui précède, donnant naissance à des phrases énigmatiques et poétiques comme 'Le cadavre exquis boira le vin nouveau'."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Exemple de distorsion syntaxique",
-            "contenu": "Dans 'Pleine marge' d'André Breton, la syntaxe classique est bousculée pour faire surgir des associations inédites.",
-            "conclusion": "La rupture syntaxique mime le désordre libérateur de la pensée."
+            "titre": "La définition canonique d'André Breton (Manifeste du surréalisme, 1924)",
+            "contenu": "« SURRÉALISME, n. m. Automatisme psychique pur par lequel on se propose d'exprimer, soit verbalement, soit par écrit, soit de toute autre manière, le fonctionnement réel de la pensée. Dictée de la pensée, en l'absence de tout contrôle exercé par la raison, en dehors de toute préoccupation esthétique ou morale. » Retenez les trois piliers : automatisme, suspension de la raison, affranchissement moral et académique."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piege a eviter",
-            "contenu": "Ne pas confondre l'automatisme surréaliste avec le simple flux de conscience romanesque ou le délire gratuit. Le surréalisme vise une haute conscience poétique."
+            "titre": "Ne pas confondre Dada et Surréalisme",
+            "contenu": "Dada (1916-1922) est une insurrection négative et ironique contre toutes les valeurs établies, y compris la littérature elle-même. Le surréalisme (à partir de 1924) hérite de cet esprit de révolte mais poursuit un projet constructif : explorer l'inconscient, réenchanter le réel par le merveilleux et libérer l'homme par la poésie et la révolution."
           }
         ],
         "formules": []
       },
       {
-        "titre": "Surréalisme et Négritude : une convergence révolutionnaire",
+        "titre": "2. Poétique surréaliste : écriture automatique, image et merveilleux",
         "explication_complete": [
-          "Le mouvement de la Négritude, fondé à Paris dans les années 1930 par Aimé Césaire, Léopold Sédar Senghor et Léon-Gontran Damas, a trouvé dans le surréalisme une arme puissante contre l'assimilation culturelle coloniale.",
-          "Aimé Césaire l'a affirmé avec force : le surréalisme a été pour les poètes noirs un 'taupe-cul' redoutable pour saper les fondements de la culture occidentale dominante. L'image surréaliste permettait de renouer avec le cosmos, les forces mythiques et la mémoire africaine refoulée par le rationalisme européen."
+          "Pour court-circuiter la censure de la logique, les surréalistes inventent des pratiques expérimentales qui renouvellent profondément la création littéraire. La plus célèbre est l'écriture automatique, inaugurée dès 1919 dans Les Champs magnétiques (André Breton et Philippe Soupault) : le poète écrit sans relire, sans corriger, à une vitesse qui empêche la conscience critique d'intervenir. À cette technique s'ajoutent les récits de rêves, les sommeils hypnotiques pratiqués par Robert Desnos et les jeux collectifs comme le « cadavre exquis » (chaque joueur écrit un mot sans voir les précédents, engendrant des phrases imprévisibles telles que « Le cadavre exquis boira le vin nouveau »).",
+          "Le cœur stylistique du surréalisme réside dans l'image surréaliste, théorisée à partir d'une formule du poète Pierre Reverdy (1918) : « Plus les rapports des deux réalités rapprochées seront lointains et justes, plus l'image sera forte. » Contrairement à la métaphore classique fondée sur une analogie évidente et raisonnée, l'image surréaliste naît d'un télescopage fulgurant qui produit une « étincelle » poétique. Lorsque Paul Éluard écrit dans L'Amour la poésie (1929) « La terre est bleue comme une orange », le vers brise la logique référentielle tout en unifiant la sphéricité de la planète, la couleur du ciel ou de la mer et la saveur lumineuse du fruit.",
+          "Sur le plan formel, la poétique surréaliste bouscule les cadres hérités : généralisation du vers libre, suppression fréquente de la ponctuation (dans la lignée d'Apollinaire), pratique du poème en prose, énumérations vertigineuses, associations sonores et jeux de mots (Robert Desnos dans Corps et biens). Le langage cesse d'être un simple instrument de communication utilitaire ; selon la formule de Breton, « les mots font l'amour » et engendrent des significations neuves, irréductibles à la paraphrase.",
+          "Enfin, le surréalisme place au centre de son imaginaire deux thèmes majeurs : le « hasard objectif » et l'« amour fou ». Dans Nadja (1928) d'André Breton ou Le Paysan de Paris (1926) de Louis Aragon, la promenade urbaine fait surgir l'insolite et le merveilleux au cœur du quotidien. La femme aimée, célébrée par Breton (L'Union libre, 1931) et par Paul Éluard (Capitale de la douleur, 1926), devient la médiatrice privilégiée entre le poète et le cosmos, capable de transfigurer le réel par la puissance du désir."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Comment analyser une image surréaliste au Baccalauréat",
+            "contenu": "1. Identifier les deux réalités rapprochées (comparé et comparant) et montrer leur éloignement logique. 2. Repérer le lien souterrain (forme, couleur, sonorité, sensation, désir) qui rend la rencontre poétiquement « juste ». 3. Expliquer l'effet produit : choc perceptif, déstabilisation du lecteur, création d'un univers neuf où les frontières entre humain, minéral, végétal et cosmique s'abolissent."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Analyse brève de L'Union libre (André Breton, 1931)",
+            "contenu": "« Ma femme à la chevelure de feu de bois / Aux pensées d'éclairs de chaleur / À la taille de sablier » : l'anaphore incantatoire « Ma femme à... » rythme un blason moderne. Chaque métaphore unit le corps féminin aux éléments cosmiques (feu, éclair) ou à un objet du temps (sablier). L'amour fou fait de la femme le centre magnétique de l'univers."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Engagement politique et résistance poétique : d'Éluard à Desnos",
+        "explication_complete": [
+          "Loin de se réduire à un jeu gratuit ou à une fuite dans le rêve, le surréalisme a constamment lié la libération de l'imaginaire à la libération humaine et sociale. Dès les années 1930, les poètes issus du mouvement s'interrogent sur la responsabilité de l'artiste face à la montée des fascismes en Europe et à la violence coloniale outre-mer. La poésie n'est plus un ornement de salon : elle devient un acte de résistance contre toutes les formes d'oppression.",
+          "L'exemple le plus emblématique de cette poésie engagée issue du surréalisme est « Liberté » de Paul Éluard, publié en 1942 dans le recueil clandestin Poésie et Vérité sous l'Occupation allemande et parachuté en tracts par la Royal Air Force. Le poème détourne une technique typiquement surréaliste — la litanie anaphorique (« Sur mes cahiers d'écolier / Sur mon pupitre et les arbres... J'écris ton nom ») — qui semblait d'abord destinée à une femme aimée, avant que la chute finale ne révèle le véritable destinataire : le mot « Liberté ». L'amour individuel se fond ainsi dans l'espérance collective.",
+          "De la même manière, Louis Aragon (Le Crève-Cœur, Les Yeux d'Elsa) et Robert Desnos — qui mourra déporté au camp de Terezin en 1945 — mettent la musique du vers et la force incantatoire des images au service de la dignité humaine. Ces œuvres démontrent aux candidats du Baccalauréat qu'il n'existe aucune contradiction entre recherche esthétique audacieuse et engagement historique : c'est précisément la beauté neuve des images qui donne au cri politique sa portée universelle.",
+          "Pour les lecteurs africains et caribéens, cette articulation entre révolution du langage et combat pour la liberté constitue un pont décisif. En s'attaquant à la raison cartésienne qui servait d'alibi à la prétendue « mission civilisatrice » de l'Occident, les surréalistes ouvraient une brèche philosophique dans laquelle les poètes de la Négritude allaient s'engouffrer avec une puissance originale."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "D'un poème d'amour à un hymne de résistance : « Liberté » (Éluard, 1942)",
+            "contenu": "Dans « Liberté », vingt et un quatrains énumèrent des lieux quotidiens, cosmiques et intimes avant la strophe conclusive : « Et par le pouvoir d'un mot / Je recommence ma vie / Je suis né pour te connaître / Pour te nommer / Liberté. » Le poème illustre la foi surréaliste dans le pouvoir performatif et libérateur de la parole poétique."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Double exigence du surréalisme",
+            "contenu": "Selon le mot d'ordre synthétisé par André Breton en 1935 : « Transformer le monde, a dit Marx ; changer la vie, a dit Rimbaud : ces deux mots d'ordre pour nous n'en font qu'un. » La révolution politique et la révolution poétique sont indissociables."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Surréalisme et Négritude : Césaire, Senghor et la subversion de la langue",
+        "explication_complete": [
+          "Au Sénégal et dans l'ensemble du monde francophone, l'étude du surréalisme est indissociable de sa rencontre féconde avec le mouvement de la Négritude. Dès 1932, la revue étudiante Légitime Défense (Étienne Léro, René Ménil, Jules Monnerot) revendique ouvertement l'héritage de Breton, Freud et Marx pour rejeter la poésie antillaise d'imitation coloniale. Quelques années plus tard, Aimé Césaire (Martinique), Léopold Sédar Senghor (Sénégal) et Léon-Gontran Damas (Guyane) fondent L'Étudiant noir (1935) et forgent la Négritude comme affirmation de l'identité culturelle noire et lutte contre l'assimilation.",
+          "C'est chez Aimé Césaire que la filiation surréaliste atteint son incandescent sommet. Dans Cahier d'un retour au pays natal (1939, puis éditions augmentées de 1947 et 1956) et Les Armes miraculeuses (1946), Césaire qualifie le surréalisme d'« arme miraculeuse » qui lui permet de « faire sauter » la syntaxe française et d'atteindre les couches profondes de l'être africain refoulé par l'esclavage et la colonisation. Son écriture volcanique multiplie les néologismes, les images fulgurantes, les ruptures de rythme et les anaphores telluriques (« Au bout du petit matin... », « Par-dessus bord mes richesses pérégrines »).",
+          "Toutefois, comme le souligne Léopold Sédar Senghor dans ses essais (Liberté I : Négritude et Humanisme), le surréalisme nègre ne se confond pas avec le surréalisme européen. Là où le surréalisme européen est avant tout empirique et psychologique (explorateur de l'inconscient individuel), le surréalisme négro-africain est, selon Senghor, « mystique et métaphysique » : il relie l'homme aux forces vitales du cosmos et aux ancêtres. Dans Chants d'ombre (1945) et Hosties noires (1948), Senghor privilégie le verset ample rythmé par le tam-tam, la kora et le khalam, et l'image analogique où le signe sensible renvoie à un ordre sacré, comme dans « Femme noire » ou « Nuit de Sine ».",
+          "De même, chez Léon-Gontran Damas (Pigments, 1937) ou chez David Diop (Coups de pilon, 1956), la liberté formelle héritée de la modernité poétique (vers libre, syncopes jazz, répétitions obsédantes, violence des images) se met au service d'une parole de dignité et de combat. Ainsi, loin d'être une simple imitation de Paris, le surréalisme a été réapproprié et réinventé par les poètes noirs pour faire de la langue française elle-même le lieu d'une décolonisation esthétique et spirituelle."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La citation d'Aime Cesaire",
-            "contenu": "Le surréalisme m'a aidé à faire total état de mon inconscient : je saluais l'insepable mien. C'était l'appel au grand aplanissement."
+            "titre": "La distinction de Léopold Sédar Senghor",
+            "contenu": "« Le surréalisme européen est empirique. Le surréalisme africain est mystique et métaphysique. » (L. S. Senghor). Retenez cette formule précieuse en dissertation : elle permet de nuancer les liens entre Breton, Césaire et Senghor sans réduire la Négritude à un sous-produit du surréalisme européen."
           },
           {
             "type": "METHODE",
-            "titre": "Aborder la poesie engagee",
-            "contenu": "Dans l'épreuve de français, relier le surréalisme à la Négritude exige de montrer comment la technique formelle européenne est détournée et mise au service d'une libération politique et identitaire."
+            "titre": "Citer Aimé Césaire à bon escient au Baccalauréat",
+            "contenu": "Pour illustrer le surréalisme comme arme de libération, appuyez-vous sur Cahier d'un retour au pays natal : la révolte contre la misère (« Au bout du petit matin »), la revendication de la folie poétique (« Parce que nous vous haïssons vous et votre raison, nous nous réclamons de la démence précoce, de la folie flambante ») et l'ouverture humaniste finale (« Ma bouche sera la bouche des malheurs qui n'ont point de bouche »)."
           }
         ],
         "formules": []
@@ -36340,121 +36403,298 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des procédés",
-        "enonce": "Lisez l'extrait suivant : 'La terre est bleue comme une orange'. Expliquez en deux lignes le procédé surréaliste à l'œuvre.",
+        "titre": "Identifier les procédés surréalistes dans un corpus de vers",
+        "enonce": "Pour chacun des quatre extraits suivants, identifiez le procédé surréaliste dominant et expliquez en 3 à 4 lignes l'effet poétique produit :\n1. « La terre est bleue comme une orange » (Paul Éluard, L'Amour la poésie).\n2. « Ma femme aux cils de bâtons d'écriture d'enfant / Aux sourcils de bord de nid d'hirondelle » (André Breton, L'Union libre).\n3. « Sur mes cahiers d'écolier / Sur mon pupitre et les arbres / Sur le sable sur la neige / J'écris ton nom » (Paul Éluard, « Liberté »).\n4. « des mots ? Ah oui, des mots ! mais des mots de sang frais, des mots qui sont des raz-de-marée et des érésipèles » (Aimé Césaire, Cahier d'un retour au pays natal).",
         "corrige_etapes": [
-          "Identifier la métaphore paradoxale de Paul Éluard.",
-          "Montrer que l'association de la terre (solide, vaste) et de l'orange (fruit, rondeur) brise la logique référentielle.",
-          "Conclure sur la création d'une réalité nouvelle."
+          "1. Image surréaliste fondée sur une comparaison paradoxale (contradiction chromatique « bleue » / « orange »). L'effet est un choc perceptif qui réconcilie la sphéricité cosmique et la plénitude sensuelle, libérant le regard de la logique utilitaire.",
+          "2. Anaphore incantatoire (« Ma femme aux... ») combinée à des métaphores inattendues rapprochant le visage humain de l'enfance et de la nature. L'effet est une transfiguration cosmique de la femme aimée dans le cadre de l'amour fou.",
+          "3. Litanie anaphorique (« Sur... ») associée à l'absence de ponctuation et au vers libre. L'accumulation élargit progressivement l'espace de l'intime au monde entier, transformant l'écriture poétique en acte de résistance universelle.",
+          "4. Métaphore organique et tellurique doublée d'une accumulation rythmique et de lexique rare/médical (« érésipèles »). Chez Césaire, le verbe surréaliste cesse d'être ornemental : il devient une force physique, violente et purificatrice contre l'oppression coloniale."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "L'automatisme psychique",
-        "enonce": "Dans un style inspiré des premiers exercices du groupe de Dakar, rédigez un paragraphe en écriture automatique sur le thème de la saison des pluies (hivernage) en Afrique de l'Ouest.",
+        "type": "Application",
+        "titre": "Comparer image classique et image surréaliste",
+        "enonce": "Comparez ces deux énoncés poétiques :\n- A : « La lune, comme une faucille d'or dans le champ des étoiles » (Victor Hugo, « Booz endormi »).\n- B : « Un soir j'ai assis la Beauté sur mes genoux — Et je l'ai trouvée amère » (Arthur Rimbaud) / « La courbe de tes yeux fait le tour de mon cœur » (Paul Éluard).\nExpliquez ce qui distingue l'image analogique traditionnelle de l'image surréaliste, puis rédigez un paragraphe argumenté illustré d'un exemple tiré de Senghor ou de Césaire.",
         "corrige_etapes": [
-          "Se placer en état de non-censure en écrivant sans lever la plume.",
-          "Laisser affluer les images d'eau, de tonnerre, de toges de terre et de vent.",
-          "Vérifier l'absence de relecture logique immédiate."
+          "Étape 1 (Image traditionnelle) : chez Hugo, la comparaison « comme une faucille d'or » repose sur une ressemblance visuelle immédiatement vérifiable (la forme courbe du croissant lunaire et son éclat jaune) qui s'harmonise avec le champ lexical pastoral de la moisson.",
+          "Étape 2 (Image surréaliste) : chez Éluard, « La courbe de tes yeux fait le tour de mon cœur » défie l'anatomie et la géométrie réelle. L'image crée un espace affectif absolu où le regard de l'être aimé enveloppe tout l'être du poète.",
+          "Étape 3 (Prolongement africain/antillais) : chez Césaire, l'image surréaliste dynamite la logique coloniale (« des mots qui sont des raz-de-marée ») ; chez Senghor, l'image analogique reste ancrée dans une vision mystique du monde où la femme noire est « savane aux horizons purs », unissant beauté charnelle et terre ancestrale."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Commentaire composé et Négritude",
-        "enonce": "Dissertation : Dans quelle mesure le surréalisme a-t-il constitué un levier d'émancipation pour les poètes de la Négritude comme Aimé Césaire ?",
+        "type": "Approfondissement",
+        "titre": "Révolte contre la raison et émancipation poétique",
+        "enonce": "Dans le Cahier d'un retour au pays natal (1939), Aimé Césaire écrit : « Parce que nous vous haïssons vous et votre raison, nous nous réclamons de la démence précoce, de la folie flambante, du cannibalisme tenace. »\n1. Quelle « raison » Césaire dénonce-t-il ici ?\n2. En quoi cette revendication de la « folie flambante » rejoint-elle le premier Manifeste du surréalisme d'André Breton ?\n3. Montrez que cette révolte verbale vise en réalité un humanisme plus authentique.",
         "corrige_etapes": [
-          "Introduction : poser le contexte historique, définir le surréalisme et la Négritude, formuler la problématique.",
-          "Première partie : Le surréalisme comme arme de déconstruction de la rationalité occidentale oppressive.",
-          "Deuxième partie : Le surréalisme comme réhabilitation de l'imaginaire mythique et ancestral noir.",
-          "Conclusion : Bilan synthétique et ouverture sur la poésie contemporaine."
+          "1. Césaire vise la raison occidentale instrumentale et ethnocentrique qui a servi à justifier la traite négrière, le Code noir et la colonisation au nom de la « civilisation » et du progrès.",
+          "2. Comme Breton qui refuse le « règne de la logique » responsable de la boucherie de 1914-1918 et valorise l'imagination, le rêve et la folie créatrice, Césaire revendique le délire poétique comme seul moyen de briser le carcan mental imposé au colonisé.",
+          "3. Loin de prôner une barbarie réelle, Césaire retourne les stigmates racistes (« démence », « cannibalisme ») par l'ironie tragique. Cette destruction de la fausse raison prépare l'avènement d'un véritable universalisme (« il est place pour tous au rendez-vous de la conquête »)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Surréalisme européen et surréalisme négro-africain selon Senghor",
+        "enonce": "Expliquez et discutez cette affirmation de Léopold Sédar Senghor : « Le surréalisme européen est empirique. Le surréalisme africain est mystique et métaphysique. » Vous appuierez votre réponse sur deux œuvres précises (l'une européenne, l'autre africaine ou antillaise).",
+        "corrige_etapes": [
+          "Étape 1 (Sens de la distinction) : Senghor reconnaît la parenté entre la poésie surréaliste (rejet du réalisme plat, puissance de l'image) et la poésie négro-africaine. Mais il note que Breton et les siens s'appuient sur la psychanalyse freudienne (inconscient psychique) pour explorer le « sous-réel » individuel.",
+          "Étape 2 (Spécificité africaine) : dans la cosmogonie négro-africaine (illustrée par Chants d'ombre de Senghor ou « Souffles » de Birago Diop), le monde visible est le signe d'un monde invisible habité par les forces vitales et les ancêtres. L'image n'est pas un choc arbitraire : elle révèle une unité ontologique entre l'homme et le cosmos.",
+          "Étape 3 (Nuance et synthèse) : Aimé Césaire opère une synthèse originale entre les deux pôles : son écriture utilise le choc verbal surréaliste le plus radical tout en plongeant dans la mémoire collective africaine et l'histoire antillaise."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation littéraire (type BAC Sénégal) — Le surréalisme : fuite hors du réel ou arme pour le transformer ?",
+        "enonce": "Sujet : On reproche parfois aux poètes surréalistes de s'évader dans le rêve et l'irrationnel au détriment des réalités du monde. Pourtant, Aimé Césaire affirmait que le surréalisme fut pour lui « une arme miraculeuse ».\nEn vous appuyant sur vos connaissances du surréalisme et de la poésie moderne (française, antillaise et africaine), vous vous demanderez si la poétique surréaliste est une fuite hors du réel ou un moyen puissant d'agir sur le monde et de libérer l'homme.",
+        "corrige_etapes": [
+          "Problématique : Comment un mouvement poétique qui revendique le rêve, l'inconscient et le rejet de la logique rationnelle peut-il, loin de se couper du réel, devenir un instrument privilégié de lucidité et d'émancipation humaine ?",
+          "Introduction rédigée : Né en 1924 sur les décombres moraux de la Première Guerre mondiale sous l'impulsion d'André Breton, le surréalisme a profondément bouleversé la conception moderne de la poésie en faisant de l'inconscient et du rêve les sources premières de la création. Face à cette esthétique de l'étrange et de l'irrationnel, certains critiques y ont vu une évasion gratuite loin des urgences de l'histoire. Pourtant, le poète martiniquais Aimé Césaire n'hésite pas à voir dans le surréalisme « une arme miraculeuse » au service de la libération. Dès lors, la poétique surréaliste constitue-t-elle une fuite hors du réel ou, au contraire, un levier décisif pour transformer le monde et affranchir l'homme ? Nous montrerons d'abord pourquoi le surréalisme peut apparaître comme une rupture avec le réel ordinaire, avant d'établir qu'il forge une arme esthétique et politique redoutable, notamment dans la Résistance et dans la Négritude.",
+          "Axe I — En apparence, le surréalisme opère une rupture radicale avec le réel rationnel et quotidien : (1) Le refus du réalisme descriptif et de la logique bourgeoise (Breton condamne le roman réaliste dans le Manifeste de 1924) ; (2) Le refuge dans l'inconscient, le rêve et l'écriture automatique (Les Champs magnétiques, les sommeils hypnotiques de Desnos) ; (3) Des images hermétiques qui déroutent le lecteur ordinaire (« La terre est bleue comme une orange » d'Éluard, L'Union libre de Breton).",
+          "Axe II — Mais loin d'être une fuite, cette révolution poétique vise à approfondir le réel et à libérer l'homme : (1) La « surréalité » n'abolit pas le réel, elle l'élargit par le merveilleux quotidien et le hasard objectif (Nadja de Breton, Le Paysan de Paris d'Aragon) ; (2) La parole surréaliste s'engage directement dans les combats historiques contre l'oppression et le fascisme (« Liberté » de Paul Éluard en 1942, le combat anticolonialiste des surréalistes dès 1931) ; (3) Chez Aimé Césaire (Cahier d'un retour au pays natal) et les poètes de la Négritude, la subversion de la langue française devient « l'arme miraculeuse » qui brise l'aliénation coloniale et restitue au sujet noir sa dignité souveraine.",
+          "Axe III (Nuance et dépassement) — Les limites d'un automatisme absolu et l'originalité des voies africaines : si l'écriture automatique pure risque parfois l'obscurité, les plus grandes œuvres (Éluard, Césaire, Senghor) allient liberté surréaliste et maîtrise rythmique consciente. Comme le rappelle Léopold Sédar Senghor, la poésie africaine transforme le surréalisme empirique en un surréalisme mystique enraciné dans la communauté.",
+          "Conclusion rédigée : Au terme de cette réflexion, il apparaît que le reproche d'évasion adressé au surréalisme repose sur une lecture superficielle. Si André Breton et ses compagnons tournent le dos au réalisme étroit et à la raison calculatrice, c'est pour mieux réveiller les puissances créatrices de l'esprit humain. De la Résistance française avec Paul Éluard au cri anticolonial d'Aimé Césaire, le surréalisme a prouvé que libérer le langage est la condition première de toute libération politique et spirituelle. Il ouvre ainsi la voie à toute la poésie engagée du XXe siècle, où le verbe ne se contente plus de refléter le monde mais contribue à le réinventer."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire composé (type BAC Sénégal) — Paul Éluard, « La courbe de tes yeux... » (Capitale de la douleur, 1926)",
+        "enonce": "Texte support (extrait) :\n« La courbe de tes yeux fait le tour de mon cœur,\nUn rond de danse et de douceur,\nAuréole du temps, berceau nocturne et sûr,\nEt si je ne sais plus tout ce que j'ai vécu\nC'est que tes yeux ne m'ont pas toujours vu.\n\nFeuilles de jour et mousse de rosée,\nRoseaux du vent, sourires parfumés,\nAiles couvrant le monde de lumière,\nBateaux chargés du ciel et de la mer,\nChasseurs des bruits et sources des couleurs... »\n(Paul Éluard, Capitale de la douleur, 1926.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez par exemple montrer comment le poète renouvelle le lyrisme amoureux grâce aux procédés surréalistes, en faisant du regard de la femme aimée le principe créateur d'un univers harmonieux.",
+        "corrige_etapes": [
+          "Introduction : Présentation de Paul Éluard, figure majeure du surréalisme et poète de l'amour fou ; situation de l'extrait dans Capitale de la douleur (1926). Projet de lecture : montrer comment Éluard dépasse le blason amoureux traditionnel pour faire du regard féminin le centre cosmique d'une renaissance poétique.",
+          "Axe I — Un lyrisme amoureux renouvelé par la circularité et l'intimité protectrice : (1) Le motif géométrique du cercle (« courbe », « tour », « rond », « Auréole », « berceau ») qui suggère la plénitude et la protection maternelle/amoureuse ; (2) La musicalité douce des sonorités liquides et sifflantes (allitérations en [r], [s], [d] dans « danse et de douceur ») et l'alternance souple entre alexandrins et octosyllabes ; (3) La redéfinition existentielle du passé (v. 4-5) : le poète n'existe véritablement que sous le regard de l'aimée, marquant une renaissance absolue.",
+          "Axe II — La puissance transfiguratrice des images surréalistes : du regard au cosmos : (1) La seconde strophe déploie une cascade de métaphores apposées sans verbe conjugué, créant une vision pure et intemporelle ; (2) Les alliances inattendues (« Feuilles de jour », « sourires parfumés », « Bateaux chargés du ciel et de la mer ») mêlent les sens (synesthésies : vue, odorat, ouïe) et les quatre éléments (terre, air, eau, lumière) ; (3) Le regard féminin devient démiurgique (« sources des couleurs », « couvrant le monde de lumière ») : fidèle à la poétique surréaliste, l'amour fou réenchante l'univers entier.",
+          "Conclusion : Synthèse des deux axes montrant que chez Éluard, la simplicité limpide du lexique s'allie à l'audace des images surréalistes pour chanter un amour qui fonde le monde. Ouverture possible vers L'Union libre d'André Breton ou « Femme noire » de Léopold Sédar Senghor, où la femme aimée incarne également une totalité cosmique."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "En quelle année est publié le premier Manifeste du surréalisme ?",
+        "question": "Quel ouvrage publié en 1919 par André Breton et Philippe Soupault est considéré comme le premier texte d'écriture automatique ?",
         "options": [
-          "1919",
-          "1924",
-          "1932",
-          "1945"
+          "Nadja",
+          "Les Champs magnétiques",
+          "Capitale de la douleur",
+          "Les Fleurs du mal"
         ],
         "correctIndex": 1,
-        "explanation": "André Breton publie le Manifeste du surréalisme en 1924."
+        "explanation": "Les Champs magnétiques (écrit en 1919, publié en 1920) constitue l'expérience fondatrice de l'écriture automatique."
       },
       {
-        "question": "Quel auteur a qualifié le surréalisme de 'taupe-cul' pour la conscience noire ?",
+        "question": "Quel penseur a directement inspiré l'intérêt des surréalistes pour l'inconscient et le rêve ?",
         "options": [
-          "Léopold Sédar Senghor",
-          "Aimé Césaire",
-          "André Breton",
-          "Louis Aragon"
+          "René Descartes",
+          "Sigmund Freud",
+          "Auguste Comte",
+          "Nicolas Boileau"
         ],
         "correctIndex": 1,
-        "explanation": "C'est Aimé Césaire qui a reconnu l'apport libérateur du surréalisme pour les poètes noirs."
+        "explanation": "Les théories psychanalytiques de Sigmund Freud sur l'inconscient et l'interprétation des rêves sont au cœur du premier Manifeste du surréalisme."
       },
       {
-        "question": "Qu'est-ce que le cadavre exquis ?",
+        "question": "De quel poète André Breton reprend-il la définition de l'image comme rapprochement de « deux réalités plus ou moins éloignées » ?",
         "options": [
-          "Un poème funèbre",
-          "Un jeu collectif d'écriture automatique",
-          "Une technique de peinture de Dalí",
-          "Un essai de psychanalyse de Freud"
+          "Pierre Reverdy",
+          "Victor Hugo",
+          "Alphonse de Lamartine",
+          "Jean Racine"
         ],
-        "correctIndex": 1,
-        "explanation": "Le cadavre exquis est un jeu littéraire collectif inventé par les surréalistes."
+        "correctIndex": 0,
+        "explanation": "Dans le Manifeste de 1924, Breton cite la formule publiée par Pierre Reverdy dans la revue Nord-Sud en 1918."
       },
       {
-        "question": "Quelle influence majeure nourrit les recherches surréalistes sur l'esprit ?",
+        "question": "Quel jeu collectif surréaliste consiste à composer une phrase ou un dessin à plusieurs sans voir ce que les précédents ont produit ?",
         "options": [
-          "La physique quantique",
-          "La psychanalyse de Sigmund Freud",
-          "L'économie marxiste",
-          "La sociologie durkheimienne"
+          "L'alexandrin brisé",
+          "Le cadavre exquis",
+          "Le calligramme",
+          "Le sonnet renversé"
         ],
         "correctIndex": 1,
-        "explanation": "Les surréalistes s'inspirent directement de la découverte de l'inconscient par Freud."
+        "explanation": "Le cadavre exquis tire son nom de la première phrase ainsi obtenue : « Le cadavre exquis boira le vin nouveau »."
+      },
+      {
+        "question": "Quel poète est l'auteur du vers célèbre « La terre est bleue comme une orange » ?",
+        "options": [
+          "Louis Aragon",
+          "Paul Éluard",
+          "Robert Desnos",
+          "Tristan Tzara"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ce vers ouvre le poème VII de L'Amour la poésie (1929) de Paul Éluard."
+      },
+      {
+        "question": "Dans quel contexte historique Paul Éluard publie-t-il le poème « Liberté » en 1942 ?",
+        "options": [
+          "La Révolution française",
+          "La Première Guerre mondiale",
+          "L'Occupation allemande durant la Seconde Guerre mondiale",
+          "La guerre d'Algérie"
+        ],
+        "correctIndex": 2,
+        "explanation": "Écrit sous l'Occupation, « Liberté » paraît clandestinement dans Poésie et Vérité (1942) et devient un hymne de la Résistance."
+      },
+      {
+        "question": "Que désigne la notion bretonienne de « hasard objectif » ?",
+        "options": [
+          "L'absence totale de sens dans l'univers",
+          "La coïncidence troublante entre un désir intérieur et un événement extérieur",
+          "Le tirage au sort des rimes d'un sonnet",
+          "La fatalité tragique du théâtre grec"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans Nadja ou L'Amour fou, le hasard objectif révèle une correspondance mystérieuse entre la nécessité extérieure et le désir inconscient."
+      },
+      {
+        "question": "Pourquoi Aimé Césaire qualifie-t-il le surréalisme d'« arme miraculeuse » ?",
+        "options": [
+          "Parce qu'il permet de respecter les règles classiques de Boileau",
+          "Parce qu'il libère la parole refoulée du colonisé et subvertit la langue du colonisateur",
+          "Parce qu'il interdit tout engagement politique",
+          "Parce qu'il impose d'écrire uniquement en prose réaliste"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pour Césaire, le surréalisme fait sauter les verrous de la raison coloniale et fait surgir l'identité profonde de l'homme noir."
+      },
+      {
+        "question": "Selon Léopold Sédar Senghor, comment se distingue le surréalisme africain du surréalisme européen ?",
+        "options": [
+          "Il est uniquement comique",
+          "Il est mystique et métaphysique, et non seulement empirique",
+          "Il refuse toute image poétique",
+          "Il est exclusivement écrit en alexandrins"
+        ],
+        "correctIndex": 1,
+        "explanation": "Senghor oppose le surréalisme européen, empirique et psychologique, au surréalisme négro-africain, mystique et relié aux forces vitales."
+      },
+      {
+        "question": "Quelle revue étudiante publiée en 1932 par des Antillais à Paris revendique explicitement le surréalisme ?",
+        "options": [
+          "Légitime Défense",
+          "Présence Africaine",
+          "La Pléiade",
+          "Le Mercure de France"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le numéro unique de Légitime Défense (juin 1932) marque l'entrée fracassante du surréalisme et du marxisme dans la contestation antillaise."
+      },
+      {
+        "question": "Quel précurseur du XIXe siècle a écrit la phrase emblématique sur la rencontre d'une machine à coudre et d'un parapluie sur une table de dissection ?",
+        "options": [
+          "Stéphane Mallarmé",
+          "Lautréamont",
+          "Alfred de Musset",
+          "Théophile Gautier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cette image célèbre est tirée des Chants de Maldoror (chant VI) d'Isidore Ducasse, comte de Lautréamont."
+      },
+      {
+        "question": "Quel récit d'André Breton (1928) illustre la quête du merveilleux quotidien dans les rues de Paris ?",
+        "options": [
+          "Nadja",
+          "Madame Bovary",
+          "Le Père Goriot",
+          "L'Étranger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nadja mêle récit autobiographique, errance parisienne, photographies et réflexion sur le hasard objectif et la folie."
       }
     ],
     "fiche_memo": [
-      "Le surréalisme naît en 1924 avec le Manifeste d'André Breton.",
-      "Il prône l'automatisme psychique et le refus du rationalisme bourgeois.",
-      "L'image poétique surréaliste repose sur le rapprochement de réalités éloignées.",
-      "Les poètes de la Négritude utilisent le surréalisme pour exprimer leur révolte anticoloniale.",
-      "Aimé Césaire voit dans le surréalisme un outil pour réveiller la conscience noire."
+      "1924 : André Breton publie le premier Manifeste du surréalisme, prolongeant et dépassant la révolte Dada (1916).",
+      "Objectif central : libérer l'inconscient (Freud), réconcilier rêve et réalité dans une « surréalité » et abolir le carcan de la raison bourgeoise.",
+      "Procédés majeurs : écriture automatique (Les Champs magnétiques, 1919), cadavre exquis, récits de rêves, vers libre, suppression de la ponctuation.",
+      "Image surréaliste (Reverdy / Breton) : rapprochement fulgurant de deux réalités éloignées produisant une étincelle poétique (« La terre est bleue comme une orange », Éluard).",
+      "Thèmes essentiels : l'amour fou (Breton, L'Union libre ; Éluard, Capitale de la douleur), le merveilleux quotidien et le hasard objectif (Nadja).",
+      "Engagement historique : « Transformer le monde » (Marx) et « changer la vie » (Rimbaud) ; poésie de Résistance (« Liberté » d'Éluard, 1942) et lutte anticoloniale.",
+      "Surréalisme et Négritude : Aimé Césaire (Cahier d'un retour au pays natal, Les Armes miraculeuses) en fait une arme de décolonisation du langage.",
+      "Nuance de Senghor : le surréalisme européen est empirique, tandis que le surréalisme négro-africain est « mystique et métaphysique »."
     ],
     "lexique": [
       {
-        "terme": "Automatisme psychique",
-        "definition": "Fonctionnement de la pensée en l'absence de tout contrôle exercé par la raison."
+        "terme": "Surréalité",
+        "definition": "Résolution future des deux états en apparence contradictoires que sont le rêve et la réalité en une réalité absolue, selon André Breton."
+      },
+      {
+        "terme": "Écriture automatique",
+        "definition": "Pratique consistant à écrire le plus rapidement possible, sans plan ni censure logique, morale ou esthétique, afin de capter le flux brut de l'inconscient."
+      },
+      {
+        "terme": "Image surréaliste",
+        "definition": "Métaphore ou comparaison audacieuse rapprochant deux réalités très éloignées pour provoquer un choc sensible et créer un sens neuf."
+      },
+      {
+        "terme": "Hasard objectif",
+        "definition": "Rencontre apparemment fortuite entre un événement extérieur et un désir profond de l'inconscient, révélant le merveilleux au cœur du réel."
       },
       {
         "terme": "Cadavre exquis",
-        "definition": "Jeu littéraire consistant à faire composer une phrase par plusieurs personnes sans qu'aucune puisse voir la précédente."
+        "definition": "Jeu collectif surréaliste où chaque participant écrit un fragment de phrase (ou dessine) sur un papier plié sans connaître les contributions précédentes."
       },
       {
-        "terme": "Inconscient",
-        "definition": "Partie de la vie psychique échappant à la conscience et explorée par la psychanalyse."
+        "terme": "Amour fou",
+        "definition": "Conception surréaliste de la passion amoureuse comme force absolue de révélation, de libération et de transfiguration du monde."
+      },
+      {
+        "terme": "Dadaïsme",
+        "definition": "Mouvement artistique et littéraire né en 1916 à Zurich autour de Tristan Tzara, fondé sur la dérision, la provocation et le rejet des valeurs responsables de la guerre."
+      },
+      {
+        "terme": "Merveilleux quotidien",
+        "definition": "Capacité du regard poétique à découvrir l'insolite, le mystère et la magie dans les objets et les lieux les plus ordinaires de la vie moderne."
       },
       {
         "terme": "Négritude",
-        "definition": "Mouvement littéraire et politique fondé par Césaire, Senghor et Damas valorisant l'identité noire."
+        "definition": "Mouvement littéraire et politique des années 1930 (Césaire, Senghor, Damas) revendiquant la dignité et les valeurs culturelles du monde noir contre l'assimilation coloniale."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Histoire littéraire",
+        "front": "Quelle est la date et l'œuvre fondatrice du surréalisme ?",
+        "back": "Octobre 1924 : publication du premier Manifeste du surréalisme par André Breton, qui définit le mouvement comme un « automatisme psychique pur »."
       },
       {
-        "terme": "Surréalité",
-        "definition": "Réalité supérieure englobant le rêve et la vie éveillée."
+        "tag": "Poétique",
+        "front": "Comment fonctionne l'image surréaliste selon Pierre Reverdy et André Breton ?",
+        "back": "Elle rapproche deux réalités très éloignées mais poétiquement justes, provoquant une « étincelle » (ex. « La terre est bleue comme une orange », Éluard)."
+      },
+      {
+        "tag": "Procédés",
+        "front": "Quels sont les quatre grands procédés expérimentaux du surréalisme ?",
+        "back": "L'écriture automatique, les récits de rêves, les sommeils hypnotiques (Desnos) et les jeux collectifs comme le cadavre exquis."
+      },
+      {
+        "tag": "Engagement",
+        "front": "Comment Paul Éluard unit-il poétique surréaliste et Résistance dans « Liberté » (1942) ?",
+        "back": "Par une litanie anaphorique (« Sur... J'écris ton nom ») sans ponctuation qui transforme un chant d'amour apparent en hymne universel à la liberté."
+      },
+      {
+        "tag": "Négritude",
+        "front": "Pourquoi Aimé Césaire qualifie-t-il le surréalisme d'« arme miraculeuse » ?",
+        "back": "Parce qu'il lui permet de briser la raison coloniale et la syntaxe académique pour libérer la parole noire refoulée (Cahier d'un retour au pays natal)."
+      },
+      {
+        "tag": "Nuance BAC",
+        "front": "Comment Léopold Sédar Senghor distingue-t-il surréalisme européen et surréalisme africain ?",
+        "back": "Le surréalisme européen est « empirique » (psychologique), alors que le surréalisme négro-africain est « mystique et métaphysique » (relié au cosmos et aux ancêtres)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie du surréalisme, de ses fondements théoriques (1924) à son rôle émancipateur dans la poésie de la Négritude."
+    }
   },
   {
     "id": "tle-fr-02-poesie-oeuvres",
@@ -36464,214 +36704,439 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 2,
     "titre_chapitre": "Esthétique des genres : la poésie (française et africaine)",
     "duree_heures": 6,
+    "partie": "Partie I — Mouvements et esthétique des genres",
+    "resume_court": "De la versification classique au verset négro-africain et au vers libre moderne, ce chapitre étudie les outils formels de la poésie et les grandes fonctions du poème (lyrique, sacrée, engagée) dans les traditions française et africaine.",
     "objectifs_pedagogiques": [
-      "Maîtriser les outils d’analyse poétique (vers, rimes, rythme, sonorités, images)",
-      "Comparer la tradition poétique française et africaine",
-      "Relier forme poétique et portée lyrique, sacrée ou politique"
+      "Maîtriser les outils précis d'analyse poétique : versification, rythme, coupes, sonorités, images et formes fixes ou libres",
+      "Retracer l'évolution de la poésie française, du lyrisme romantique (Hugo, Lamartine) à la modernité (Baudelaire, Rimbaud, Verlaine, Éluard)",
+      "Analyser la richesse et l'originalité de la poésie africaine et de la Négritude (Léopold Sédar Senghor, Birago Diop, David Diop, Aimé Césaire)",
+      "Articuler l'étude de la forme poétique avec sa portée lyrique, métaphysique ou politique en dissertation et en commentaire composé (BAC L et S)"
     ],
     "prerequis": [
-      "Notions de versification classique (alexandrin, césure, rimes)",
-      "Connaissance générale du mouvement romantique et de la Négritude",
-      "Capacité à rédiger un commentaire composé littéraire"
+      "Notions de versification classique (alexandrin, césure, rimes, strophes)",
+      "Connaissance des figures de style essentielles (métaphore, comparaison, personnification, anaphore, antithèse)",
+      "Connaissance de base du mouvement de la Négritude et de son contexte colonial"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un alexandrin classique de 12 syllabes, comment appelle-t-on la pause principale placée après la 6e syllabe ?",
+        "options": [
+          "L'enjambement",
+          "La césure à l'hémistiche",
+          "L'assonance",
+          "La diérèse"
+        ],
+        "correctIndex": 1,
+        "explanation": "La césure coupe l'alexandrin en deux hémistiches de six syllabes (6/6), structurant la respiration du vers classique."
+      },
+      {
+        "question": "Quel poète sénégalais a écrit le célèbre poème « Souffles » (« Écoute plus souvent les choses que les êtres... ») ?",
+        "options": [
+          "David Diop",
+          "Birago Diop",
+          "Cheikh Hamidou Kane",
+          "Sembène Ousmane"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Souffles », publié dans Leurres et Lueurs (1960) et repris dans Les Contes d'Amadou Koumba, est l'un des textes majeurs de Birago Diop."
+      },
+      {
+        "question": "Quel recueil de David Diop (1956) incarne la poésie anticoloniale de combat par sa violence rythmique et son lyrisme de révolte ?",
+        "options": [
+          "Chants d'ombre",
+          "Coups de pilon",
+          "Hosties noires",
+          "Pigments"
+        ],
+        "correctIndex": 1,
+        "explanation": "Coups de pilon (1956) est l'unique recueil publié par David Diop avant sa disparition tragique en 1960 ; il renferme des poèmes célèbres comme « Afrique » et « Les Vautours »."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Formes, rythmes et sonorités du poème",
+        "titre": "1. L'atelier du poème : versification, rythme, sonorités et images",
         "explication_complete": [
-          "La poésie se distingue de la prose par sa mise en forme particulière, le vers, et par l'exploitation intensive des ressources sonores et rythmiques de la langue. L'analyse poétique commence par l'étude de la versification, qui englobe le décompte des syllabes, la nature des rimes et la disposition des strophes.",
-          "Le rythme poétique naît de la tension entre la structure métrique et la syntaxe. La césure dans l'alexandrin, par exemple, divise le vers en deux hémistiches. L'enjambement, le rejet et le contre-rejet brisent la monotonie du mètre régulier pour créer des effets de surprise ou insister sur une idée.",
-          "Les sonorités jouent un rôle fondamental dans la création du sens poétique. L'allitération (répétition de consonnes) et l'assonance (répétition de voyelles) agissent comme une musique sous-jacente qui renforce la charge émotionnelle ou évocatrice du texte."
+          "Étymologiquement issu du grec poiein (« créer », « fabriquer »), le poème est un art du langage qui travaille la matière sonore, rythmique et visuelle des mots. Dans la tradition versifiée française, l'analyse commence par le mètre (nombre de syllabes) : l'alexandrin (12 syllabes), le décasyllabe (10) et l'octosyllabe (8) sont les plus fréquents. Le décompte exige de maîtriser le « e » muet (qui se prononce devant une consonne à l'intérieur du vers, mais s'élide devant une voyelle et en fin de vers) ainsi que la diérèse (prononciation en deux syllabes d'un groupe vocalique, ex. « pas-si-on ») qui ralentit et solennise le mot.",
+          "Le rythme poétique naît de l'accord ou de la tension entre la structure du vers et celle de la phrase. Lorsque la syntaxe déborde d'un vers sur le suivant, on observe un enjambement ; si un élément court est isolé au début du vers suivant, il s'agit d'un rejet ; s'il est annoncé à la fin du vers précédent, d'un contre-rejet. Ces discordances brisent la régularité mécanique pour mimer un élan émotionnel, une chute, une révolte ou un essoufflement. Quant aux formes fixes — sonnet (deux quatrains et deux tercets), ballade, rondeau — elles imposent une contrainte musicale qui stimule l'invention, avant que le XIXe et le XXe siècles n'émancipent le poème grâce au poème en prose (Baudelaire, Rimbaud), au verset (Claudel, Senghor) et au vers libre (Apollinaire, Éluard, Césaire).",
+          "La musique du poème repose également sur les rimes (disposées en rimes plates AABB, croisées ABAB ou embrassées ABBA ; pauvres, suffisantes ou riches selon le nombre de phonèmes communs) et sur les sonorités internes : l'allitération (répétition de consonnes) et l'assonance (répétition de voyelles). Une allitération en sifflantes [s] peut évoquer le vent, le serpent ou la douceur ; des occlusives [p], [t], [k] suggèrent le choc, la colère ou le martèlement du pilon.",
+          "Enfin, l'image poétique (comparaison, métaphore filée, personnification, oxymore, synesthésie) permet au poète de révéler des correspondances cachées dans le réel. Au Baccalauréat, on ne se contente jamais de nommer une figure ou une sonorité : il faut toujours relier le procédé formel à l'effet de sens produit dans le contexte précis du poème."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Le décompte des syllabes en français",
-            "contenu": "Le 'e' muet (ou caduc) se prononce s'il est suivi d'une consonne, mais s'élide (ne se prononce pas) s'il est suivi d'une voyelle ou s'il se trouve en fin de vers."
+            "titre": "Règle d'or du commentaire poétique : Forme = Sens",
+            "contenu": "Ne relevez jamais un procédé (alexandrin, allitération, métaphore, anaphore) de manière isolée ou mécanique. Formulez toujours la chaîne complète : [Procédé nommé avec précision] + [Citation exacte entre guillemets] + [Effet rythmique, sonore ou symbolique relié à l'axe d'étude]."
           },
           {
             "type": "METHODE",
-            "titre": "Comment analyser le rythme d'un poème",
-            "contenu": "Repérez d'abord la coupe principale (la césure pour l'alexandrin). Ensuite, observez les rejets et enjambements pour voir comment la phrase s'affranchit ou respecte la structure métrique. Enfin, étudiez les coupes secondaires qui rythment l'hémistiche."
+            "titre": "Lire un poème en vers libres ou en versets",
+            "contenu": "Même sans rimes ni mètre fixe (chez Senghor, Césaire ou Éluard), un poème possède une architecture rigoureuse. Observez : 1. La longueur variable des versets ou des lignes (ampleur épique vs brièveté haletante). 2. Les répétitions (anaphores, refrains, parallélismes syntaxiques). 3. La ponctuation (ou son absence) et les blancs typographiques qui guident la voix."
           }
         ],
-        "formules": [
-          "Alexandrin = 12 syllabes (généralement coupé en 6/6)",
-          "Décasyllabe = 10 syllabes (généralement coupé en 4/6 ou 5/5)",
-          "Rimes plates (AABB), croisées (ABAB), embrassées (ABBA)"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Poésie de l’oralité et de la résistance",
+        "titre": "2. Évolution de la poésie française : du lyrisme romantique à la modernité",
         "explication_complete": [
-          "La poésie africaine de langue française, particulièrement incarnée par le mouvement de la Négritude, opère une révolution esthétique en renouant avec les traditions de l'oralité. Contrairement à une poésie française parfois jugée trop académique ou intellectualisée, la poésie de Léopold Sédar Senghor ou de David Diop fait entendre le rythme du tam-tam et le souffle de la parole proférée.",
-          "Cette poésie est indissociable de la résistance politique et culturelle face à l'assimilation coloniale. Elle utilise le verbe non seulement comme un instrument de beauté, mais comme une arme de combat pour réhabiliter la dignité de l'homme noir, chanter la beauté de la terre natale et dénoncer l'oppression.",
-          "Les figures de l'analogie, telles que la métaphore filée et la synesthésie, y occupent une place centrale. Elles permettent de tisser des liens étroits entre l'homme, la nature et le cosmos, caractéristique majeure de la vision du monde traditionnelle africaine."
+          "Au XIXe siècle, la poésie française connaît une mutation décisive avec le romantisme (Lamartine, Victor Hugo, Alfred de Musset, Alfred de Vigny). Rompant avec la froideur néoclassique, le poète romantique revendique l'expression personnelle du « moi », la mélancolie face au temps qui passe, la communion avec la nature et l'exaltation de la passion. Chez Victor Hugo, le lyrisme intime des Contemplations (1856, marqué par le deuil de sa fille Léopoldine dans « Demain, dès l'aube... ») s'unit à une mission prophétique et politique : dans Les Châtiments (1853), le poète se fait « mage » et guide des peuples contre la tyrannie de Napoléon III.",
+          "En 1857, Charles Baudelaire inaugure la modernité poétique avec Les Fleurs du mal. Refusant la naïveté sentimentale autant que le moralisme bourgeois, Baudelaire extrait la beauté de la laideur urbaine, du mal et du « Spleen » (angoisse existentielle), tout en aspirant à l'« Idéal ». Dans le sonnet « Correspondances », la nature devient un « temple » de « forêts de symboles » que le poète déchiffre grâce aux synesthésies. Il invente aussi le poème en prose dans Le Spleen de Paris, affranchissant la poésie du monopole du vers.",
+          "Dans le sillage baudelairien, les poètes symbolistes et « voyants » de la fin du XIXe siècle poussent plus loin la révolution du langage. Paul Verlaine place la musicalité au-dessus de tout (« De la musique avant toute chose », Art poétique) et privilégie les mètres impairs et les demi-teintes. Arthur Rimbaud, dans sa lettre du « Voyant » (1871), assigne au poète la tâche d'atteindre « l'inconnu » par « un long, immense et raisonné dérèglement de tous les sens » (Illuminations, Une saison en enfer). Stéphane Mallarmé, enfin, fait du poème une alchimie verbale où le silence et la suggestion priment sur la description.",
+          "Au XXe siècle, Guillaume Apollinaire (Alcools, 1913 ; Calligrammes, 1918) supprime la ponctuation et célèbre le monde moderne, ouvrant la voie au surréalisme (Breton, Éluard, Aragon) puis aux poètes de la Résistance et de la conscience contemporaine (René Char, Francis Ponge, Yves Bonnefoy). Ce panorama français montre une tension féconde et constante entre l'intime (lyrisme) et le collectif (engagement), entre la contrainte musicale et la liberté formelle."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse du rythme incantatoire chez Senghor",
-            "contenu": "Dans 'Chant de printemps', Senghor utilise des anaphores et des participes présents pour imiter la litanie des incantations coutumières. L'effet produit est celui d'une danse ou d'une prière qui unit le poète à ses ancêtres.",
-            "conclusion": "La forme poétique devient le véhicule d'une mémoire collective retrouvée."
+            "titre": "Deux conceptions complémentaires du poète au XIXe siècle",
+            "contenu": "Chez Victor Hugo (« Fonction du poète », Les Rayons et les Ombres), le poète est un flambeau civique : « Le poète en des jours impies / Vient préparer des jours meilleurs. » Chez Charles Baudelaire (« L'Albatros », Les Fleurs du mal), le poète est un exilé incompris dont les « ailes de géant l'empêchent de marcher » dans une société matérialiste. Ces deux figures nourrissent de nombreux sujets de dissertation au BAC."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège à éviter dans l'analyse de la poésie engagée",
-            "contenu": "Ne réduisez pas la poésie de la Négritude à un simple manifeste politique. Même lorsqu'elle est militante, elle demeure avant tout une création esthétique hautement symbolique et musicale."
+            "titre": "Ne pas confondre lyrisme et romantisme",
+            "contenu": "Le romantisme est un mouvement littéraire historique (première moitié du XIXe siècle). Le lyrisme est un registre transversal présent à toutes les époques (de Ronsard et Du Bellay jusqu'à Senghor et Éluard) qui exprime les émotions personnelles du sujet sur un mode musical."
           }
         ],
-        "formules": [
-          "Poésie engagée = Fonction conative + Fonction poétique",
-          "Oralité + Écriture = Hybridation culturelle et littéraire"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Esthétique de la poésie africaine : oralité, rythme et sacralité",
+        "explication_complete": [
+          "La poésie africaine francophone ne naît pas d'un vide culturel : elle plonge ses racines profondes dans la tradition orale millénaire des griots, des chanteurs de louanges, des conteurs et des cérémonies rituelles. En Afrique traditionnelle, la parole poétique est inséparable de la voix, du souffle, du corps et de l'instrument de musique (kora, balafon, khalam, tam-tam, riti). Elle remplit une fonction communautaire, mémorielle et sacrée : célébrer les lignages, invoquer les ancêtres, accompagner les travaux des champs et transmettre la sagesse collective.",
+          "Léopold Sédar Senghor, premier poète africain entré à l'Académie française et figure tutélaire des lettres sénégalaises, transpose magistralement cette esthétique orale dans la langue française. Dans Chants d'ombre (1945), Hosties noires (1948), Éthiopiques (1956) et Nocturnes (1961), il adopte le verset ample, respiratoire et incantatoire, indiquant même en tête de certains poèmes l'instrument d'accompagnement (« Pour kora et balafong », « Pour trois koras et un balafong »). Dans « Femme noire » ou « Nuit de Sine », la répétition, les allitérations, les vocatifs (« Femme nue, femme noire ») et les métaphores sensorielles réhabilitent la beauté africaine et recréent l'atmosphère sacrée du royaume d'enfance à Joal.",
+          "Chez Birago Diop, cette dimension métaphysique et animiste atteint une intensité exemplaire dans le célèbre poème « Souffles » (Leurres et Lueurs, 1960). Par un refrain litanique obsédant — « Ceux qui sont morts ne sont jamais partis » —, le poète exprime la croyance négro-africaine en la présence permanente des ancêtres dans les éléments naturels (le vent, l'eau, le feu, l'arbre, le rocher). La poésie devient alors une médiation entre le monde des vivants et le monde invisible, rappelant que le cosmos tout entier est vivant et parlant.",
+          "Cette poétique du rythme et de l'image analogique confère à la poésie africaine une identité irréductible : comme l'écrit Senghor, « le rythme est l'architecture de l'être ». Loin d'être un simple ornement, la cadence incantatoire permet la participation émotionnelle de l'auditeur et la communion spirituelle avec la terre ancestrale."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Les trois traits majeurs de l'esthétique poétique négro-africaine",
+            "contenu": "1. L'oralité et la musicalité : importance de la voix, de l'adresse directe, des refrains et de la référence aux instruments traditionnels (kora, khalam, tam-tam). 2. La puissance du rythme : versets amples, anaphores et parallélismes. 3. La vision cosmique et sacrée : unité entre l'homme, la nature et les ancêtres (« Souffles » de Birago Diop)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Analyse d'un extrait de « Nuit de Sine » (L. S. Senghor, Chants d'ombre)",
+            "contenu": "« Femme, pose sur mon front tes mains balsamiques, tes mains douces plus que fourrure. » L'impératif d'apaisement, l'adjectif rare « balsamiques » (parfumé et guérisseur), la reprise rythmique « tes mains... tes mains... » et la comparaison tactile créent une berceuse incantatoire où la femme incarne le refuge maternel et la sérénité de la terre sérère."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Poésie de combat, mémoire coloniale et ouverture humaniste",
+        "explication_complete": [
+          "Si la poésie africaine et antillaise célèbre la beauté du patrimoine ancestral, elle est aussi — et indissociablement — une poésie de combat forgée dans l'épreuve de la colonisation, du racisme et de l'exploitation. La génération de la Négritude a compris que la parole poétique devait d'abord éveiller les consciences, dénoncer l'injustice et briser le complexe d'infériorité entretenu par l'ordre colonial.",
+          "Chez David Diop, dans Coups de pilon (1956), le ton est d'une virulence et d'une clarté saisissantes. Contrairement au verset majestueux et conciliant de Senghor, David Diop privilégie un vers libre nerveux, haché, percutant comme le pilon dans le mortier. Dans « Les Vautours », il fustige la complicité entre violence militaire et aliénation religieuse (« En ce temps-là / À coups de gueule de civilisation / À coups d'eau bénite sur les fronts domestiqués »). Dans « Afrique », il adresse un hymne vibrant au continent meurtri (« Afrique mon Afrique / Afrique des fiers guerriers dans les savanes ancestrales ») qui s'achève sur la promesse irrépressible de l'indépendance, « cet arbre splendide » qui « repousse patiemment obstinément / Et dont les fruits ont peu à peu / L'amère saveur de la liberté ».",
+          "Chez Léopold Sédar Senghor lui-même, le recueil Hosties noires (1948) porte un engagement profondément poignant en rendant hommage aux tirailleurs sénégalais morts pour la France durant la Seconde Guerre mondiale. Dans « Poème liminaire » et « Prière de paix », Senghor refuse qu'on réduise ces soldats à la caricature raciste de l'affiche « Banania » (« Je déchirerai les rires banania sur tous les murs de France »), tout en choisissant finalement la voie du pardon exigeant et de la « Civilisation de l'Universel ».",
+          "De son côté, Aimé Césaire (Cahier d'un retour au pays natal) allie l'imprécation la plus farouche contre l'esclavage à un universalisme fraternel qui refuse toute haine raciale : « Ce n'est point par haine des autres races / que je m'exige bêcheur de cette unique race. » Ainsi, qu'elle soit élégiaque, sacrée ou militante, la grande poésie — française comme africaine — dépasse toujours le repli sur soi pour parler à l'humanité entière."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Comparer Senghor et David Diop dans une dissertation sur la poésie engagée",
+            "contenu": "Opposez de manière nuancée deux esthétiques complémentaires de l'engagement africain : Senghor (Hosties noires) allie dénonciation digne, verset solennel et appel final à la réconciliation humaniste ; David Diop (Coups de pilon) adopte une parole incisive, satirique et révolutionnaire, tournée vers la rupture anticoloniale immédiate."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Éviter l'écueil du résumé thématique en commentaire",
+            "contenu": "Face à un poème engagé (David Diop, Hugo, Éluard, Césaire), ne vous contentez pas de paraphraser les idées politiques. Montrez par quels moyens proprement poétiques (apostrophes, impératifs, rythmes martelés, antithèses, métaphores de la lumière et du sang) le poète transforme un message politique en œuvre d'art mémorable."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance des structures métriques",
-        "enonce": "Soit le vers de Victor Hugo : 'La pale aubépine est blanche'. Comptez les syllabes et identifiez le type de vers.",
+        "titre": "Scansion, rythme et sonorités dans un quatrain classique",
+        "enonce": "Étudiez la versification, le rythme et les sonorités du quatrain suivant extrait de « Demain, dès l'aube... » (Victor Hugo, Les Contemplations, 1856) :\n« Demain, dès l'aube, à l'heure où blanchit la campagne,\nJe partirai. Vois-tu, je sais que tu m'attends.\nJ'irai par la forêt, j'irai par la montagne.\nJe ne puis demeurer loin de toi plus longtemps. »\n1. Identifiez le mètre et la disposition des rimes.\n2. Repérez le rejet au début du vers 2 et expliquez son effet.\n3. Analysez le parallélisme du vers 3 et les pronoms personnels.",
         "corrige_etapes": [
-          "1. Isoler le vers : La pale aubépine est blanche.",
-          "2. Compter les syllabes en tenant compte du 'e' muet : La (1) pale (2) au- (3) bé- (4) pine (5) est (6) blanche (7).",
-          "3. Conclusion : Ce vers comporte 7 syllabes, c'est un heptasyllabe."
+          "1. Le quatrain est composé d'alexandrins (12 syllabes) à rimes croisées (ABAB : campagne / m'attends / montagne / longtemps), alternant rimes féminines (terminées par un « e » muet) et masculines.",
+          "2. Le verbe « Je partirai. » est placé en rejet au début du vers 2, suivi d'une pause forte (point). Ce rejet met en valeur la résolution irrévocable du père en deuil qui part en pèlerinage vers la tombe de sa fille Léopoldine.",
+          "3. Le parallélisme symétrique à l'hémistiche « J'irai par la forêt, // j'irai par la montagne » (6/6) mime la marche régulière et obstinée du voyageur. L'omniprésence du couple « je » / « tu » crée un dialogue intime au-delà de la mort."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Étude des sonorités",
-        "enonce": "Dans le vers de Baudelaire 'Les sanglots longs / des violons / de l'automne', relevez les figures sonores dominantes et expliquez leur effet.",
+        "titre": "Oralité et rythme dans « Souffles » de Birago Diop",
+        "enonce": "Observez cet extrait de « Souffles » (Birago Diop, Leurres et Lueurs) :\n« Écoute plus souvent\nLes choses que les êtres\nLa voix du feu s'entend,\nEntends la voix de l'eau.\nÉcoute dans le vent\nLe buisson en sanglots :\nC'est le souffle des ancêtres. »\nRelevez trois procédés qui rattachent ce texte à la tradition orale africaine et expliquez la vision du monde qu'ils expriment.",
         "corrige_etapes": [
-          "1. Identifier la répétition du son [õ] (longs, violons, automne).",
-          "2. Nommer la figure : il s'agit d'une assonance marquée en fin de mots.",
-          "3. Analyser l'effet : ce son nasal et étiré imite la plainte lancinante et monotone des violons ainsi que la mélancolie de la saison."
+          "1. L'injonction directe à l'auditeur par les impératifs sensoriels répétés (« Écoute », « Entends », « Écoute ») instaure la situation de parole d'un sage ou d'un griot transmettant une initiation.",
+          "2. Le chiasme sonore et lexical (« La voix du feu s'entend, / Entends la voix de l'eau ») et les mètres courts (hexasyllabes) confèrent au passage une cadence musicale proche de la psalmodie.",
+          "3. Les personnifications (« voix du feu », « voix de l'eau », « buisson en sanglots ») traduisent une cosmogonie animiste : la nature n'est pas inerte, elle est habitée par la présence vivante des ancêtres."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Comparaison de deux visions poétiques",
-        "enonce": "Comparez la fonction de la nature chez un poète romantique français (ex: Lamartine) et chez un poète de la Négritude (ex: Senghor).",
+        "titre": "Comparer le lyrisme amoureux chez Ronsard/Baudelaire et Senghor",
+        "enonce": "Dans « Femme noire » (Chants d'ombre, 1945), Léopold Sédar Senghor célèbre la femme africaine (« Femme nue, femme noire / Vêtue de ta couleur qui est vie, de ta forme qui est beauté ! »).\nEn quoi cet hymne reprend-il des motifs universels du lyrisme amoureux tout en opérant une révolution esthétique et culturelle spécifique au contexte colonial ?",
         "corrige_etapes": [
-          "1. Chez Lamartine, la nature est un miroir de l'âme humaine et le lieu d'épanchement du sentiment lyrique individuel.",
-          "2. Chez Senghor, la nature (la savane, le fleuve) est une entité vivante, matrice ancestrale et collective qui participe à la communion universelle.",
-          "3. Synthèse : Le lyrisme romantique est introspectif, tandis que le lyrisme de la Négritude est cosmique et enraciné."
+          "Étape 1 (Héritage universel du lyrisme) : comme dans la tradition française (Ronsard, Baudelaire), Senghor célèbre la beauté charnelle, la grâce sensorielle et le pouvoir d'immortalisation du chant poétique face au temps qui passe (« Je chante ta beauté qui passe, forme que je fixe dans l'Éternel »).",
+          "Étape 2 (Révolution culturelle anticoloniale) : alors que les canons esthétiques coloniaux associaient le noir aux ténèbres et à la laideur, Senghor renverse radicalement la symbolique en identifiant la couleur noire à la « vie », à la lumière et à la souveraineté.",
+          "Étape 3 (Dimension identitaire et maternelle) : la femme noire n'est pas seulement l'amante individuelle ; elle est à la fois mère protectrice, terre africaine (« savane aux horizons purs ») et symbole de la civilisation négro-africaine réhabilitée."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Commentaire composé d'un poème de David Diop",
-        "enonce": "À partir du poème 'Télégramme' de David Diop, rédigez l'introduction et le plan détaillé d'un commentaire composé axé sur la dénonciation de l'acculturation.",
+        "type": "Approfondissement",
+        "titre": "La poésie engagée risque-t-elle de perdre sa valeur artistique ?",
+        "enonce": "On oppose parfois la « poésie pure » (centrée sur la beauté musicale et l'intime) à la « poésie engagée » (au service d'une cause politique). Construisez un plan détaillé en deux ou trois axes (avec arguments et exemples précis issus de la poésie française et africaine) pour répondre à cette question : l'engagement politique nuit-il à la qualité esthétique d'un poème ?",
         "corrige_etapes": [
-          "1. Introduction : Amener le sujet par la poésie de combat, situer l'auteur (David Diop, figure de la Négritude), présenter le poème et formuler la problématique (Comment le poète transforme-t-il le constat de l'aliénation en un appel vibrant à la reconquête identitaire ?), annoncer le plan.",
-          "2. Axe 1 : Le constat amer de l'assimilation et de la perte des repères traditionnels.",
-          "3. Axe 2 : La violence de la dénonciation et le sursaut salvateur de la conscience nègre."
+          "Axe I (Les risques d'un engagement utilitaire) : lorsqu'un poème se réduit à un slogan partisan ou à une propagande simpliste, il perd sa puissance de suggestion, sa musique et sa portée durable ; c'est ce que redoutaient les tenants de l'Art pour l'Art (Théophile Gautier, Mallarmé).",
+          "Axe II (L'alliance féconde de la beauté et du combat) : les plus grands poèmes engagés tirent précisément leur efficacité politique de leur perfection formelle — la satire épique des Châtiments de Victor Hugo, la litanie musicale de « Liberté » d'Éluard, le rythme percutant de Coups de pilon de David Diop et la majesté incantatoire d'Hosties noires de Senghor.",
+          "Axe III (Synthèse) : tout grand poème, même intimiste, est déjà une forme d'engagement pour la dignité de la langue et de la sensibilité humaine face à la barbarie et à l'indifférence."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation littéraire (type BAC Sénégal) — La poésie : refuge de l'intime ou voix de la communauté ?",
+        "enonce": "Sujet : Léopold Sédar Senghor affirmait que la poésie négro-africaine est « parole communautaire », alors que de nombreux lecteurs associent d'abord la poésie à la solitude et à l'expression des sentiments intimes.\nDans un développement organisé illustré d'œuvres précises issues des poésies française et africaine, vous vous demanderez si la poésie a avant tout pour vocation d'exprimer le « moi » solitaire ou de porter la voix d'une communauté tout entière.",
+        "corrige_etapes": [
+          "Problématique : Comment la poésie, art de la subjectivité et de la confidence intime, parvient-elle à dépasser la solitude du « je » pour devenir la mémoire, le chant et la conscience d'un peuple ?",
+          "Introduction rédigée : Depuis l'Antiquité, la figure du poète oscille entre celle du solitaire retiré du monde pour chanter ses peines et celle du barde ou du griot qui rassemble la cité autour d'une parole partagée. Ainsi, si le lecteur moderne associe volontiers la poésie à l'effusion intime du « moi », Léopold Sédar Senghor rappelle que la poésie négro-africaine est essentiellement « parole communautaire ». Dès lors, la poésie a-t-elle avant tout pour vocation d'explorer l'intériorité individuelle ou de se faire la voix d'une collectivité ? Après avoir montré que le lyrisme personnel constitue une source majeure de l'émotion poétique, nous verrons que le poème s'affirme aussi comme un lien social, sacré et politique, avant de montrer que c'est précisément en creusant l'intime que le poète rejoint l'universel.",
+          "Axe I — La poésie comme espace privilégié de l'intime et de la solitude : (1) L'expression du deuil, de l'amour et du temps qui fuit dans le lyrisme romantique (« Le Lac » de Lamartine, « Demain, dès l'aube... » de Victor Hugo) ; (2) La solitude douloureuse du poète moderne face à une société matérialiste (« L'Albatros » et le « Spleen » de Charles Baudelaire) ; (3) La nostalgie personnelle du « royaume d'enfance » et de l'exil chez Senghor (« Nuit de Sine » dans Chants d'ombre).",
+          "Axe II — La poésie comme parole communautaire, sacrée et militante : (1) En Afrique, l'héritage de l'oralité fait du poème une célébration partagée qui relie les vivants aux ancêtres (« Souffles » de Birago Diop, « Femme noire » de Senghor) ; (2) La poésie de combat donne une voix aux peuples opprimés : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche » (Aimé Césaire, Cahier d'un retour au pays natal), la révolte anticoloniale de David Diop (Coups de pilon) et l'hommage aux tirailleurs dans Hosties noires ; (3) Dans la tradition française aussi, le poète se fait conscience civique (Les Châtiments de Hugo, « Liberté » de Paul Éluard sous l'Occupation).",
+          "Axe III — Dépassement : l'intime comme chemin vers l'universel : comme l'écrit Victor Hugo dans la préface des Contemplations, « Ah ! insensé, qui crois que je ne suis pas toi ! ». Lorsqu'un poète dit authentiquement sa douleur, son amour ou sa révolte (Baudelaire, Senghor, Césaire), son « je » devient un miroir où chaque lecteur, au-delà des frontières, reconnaît sa propre condition humaine.",
+          "Conclusion rédigée : Loin de s'opposer, la vocation intime et la vocation communautaire de la poésie se nourrissent mutuellement. Si le poème naît souvent dans le silence d'une conscience solitaire — deuil de Hugo, spleen de Baudelaire, exil de Senghor —, il s'élargit naturellement en chant collectif pour célébrer les ancêtres, défendre la liberté ou éveiller les peuples. C'est dans cette alchimie entre singularité d'une voix et fraternité humaine que réside la permanence de la poésie, véritable mémoire vivante des civilisations."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire composé (type BAC Sénégal) — David Diop, « Afrique » (Coups de pilon, 1956)",
+        "enonce": "Texte support (extrait) :\n« Afrique mon Afrique\nAfrique des fiers guerriers dans les savanes ancestrales\nAfrique que chante ma grand-mère\nAu bord de son fleuve lointain\nJe ne t'ai jamais connue\nMais mon regard est plein de ton sang\nTon beau sang noir à travers les champs répandu\nLe sang de ta sueur\nLa sueur de ton travail\nLe travail de l'esclavage\nL'esclavage de tes enfants\nAfrique dis-moi Afrique\nEst-ce donc toi ce dos qui se courbe\nEt se couche sous le poids de l'humilité\nCe dos tremblant à zébrures rouges\nQui dit oui au fouet sur les routes de midi... »\n(David Diop, Coups de pilon, Présence Africaine, 1956.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment David Diop mêle le chant lyrique de l'attachement filial à une dénonciation implacable de l'exploitation coloniale pour éveiller la conscience africaine.",
+        "corrige_etapes": [
+          "Introduction : Présentation de David Diop, voix majeure de la seconde génération de la Négritude, et de son unique recueil Coups de pilon (1956). Situation du poème « Afrique », écrit par un poète né en France d'un père sénégalais et d'une mère camerounaise qui revendique charnellement son appartenance au continent. Projet de lecture : montrer comment le texte associe l'hommage lyrique à une Afrique mythique et la dénonciation violente de la souffrance coloniale.",
+          "Axe I — Un hymne lyrique et filial à une Afrique glorieuse et intériorisée : (1) L'apostrophe affective et l'anaphore incantatoire « Afrique mon Afrique / Afrique... » qui personnifient le continent en figure maternelle et héroïque ; (2) La valorisation d'un passé noble transmis par la mémoire orale (« fiers guerriers », « savanes ancestrales », « que chante ma grand-mère ») ; (3) Le paradoxe de la filiation charnelle (v. 5-7) : malgré l'éloignement géographique (« Je ne t'ai jamais connue »), l'adversatif « Mais » affirme une communion viscérale (« mon regard est plein de ton sang / Ton beau sang noir »).",
+          "Axe II — Une dénonciation implacable de l'exploitation et un appel à la dignité : (1) L'anadiplose (enchaînement en cascade des vers 8 à 11 : sang -> sueur -> travail -> esclavage) qui mime l'engrenage implacable de la servitude coloniale et fait résonner le rythme martelé du pilon ; (2) Le tableau réaliste et pathétique du corps supplicié (« dos qui se courbe », « dos tremblant à zébrures rouges », « fouet sur les routes de midi ») ; (3) L'interrogation rhétorique indignée (« Est-ce donc toi... ») qui refuse la résignation (« Qui dit oui au fouet ») et prépare le sursaut libérateur de la fin du poème.",
+          "Conclusion : Synthèse montrant l'efficacité du vers libre, de l'anadiplose et de la personnification au service d'une poésie militante qui refuse le fatalisme. Ouverture vers Aimé Césaire (Cahier d'un retour au pays natal) ou Léopold Sédar Senghor (Hosties noires), qui poursuivent le même combat pour la dignité africaine avec d'autres registres."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Comment appelle-t-on un vers de douze syllabes ?",
+        "question": "Combien de syllabes compte un alexandrin classique ?",
         "options": [
-          "Un décasyllabe",
-          "Un alexandrin",
-          "Un octosyllabe",
-          "Un heptasyllabe"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'alexandrin est le vers classique par excellence en français, comportant traditionnellement douze syllabes."
-      },
-      {
-        "question": "Qu'est-ce qu'une assonance ?",
-        "options": [
-          "La répétition d'un même son consonantique",
-          "La répétition d'un même son vocalique",
-          "Une coupe au milieu du vers",
-          "Une rime pauvre"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'assonance est la répétition d'une même voyelle à l'intérieur d'un vers ou d'une phrase."
-      },
-      {
-        "question": "Quel mouvement littéraire Léopold Sédar Senghor a-t-il cofondé ?",
-        "options": [
-          "Le Surréalisme",
-          "Le Romantisme",
-          "La Négritude",
-          "Le Parnasse"
+          "8 syllabes",
+          "10 syllabes",
+          "12 syllabes",
+          "14 syllabes"
         ],
         "correctIndex": 2,
-        "explanation": "Senghor, avec Aimé Césaire et Léon-Gontran Damas, a fondé le mouvement de la Négritude dans les années 1930 à Paris."
+        "explanation": "L'alexandrin est un vers de douze syllabes, traditionnellement divisé par une césure en deux hémistiches de six syllabes (6/6)."
       },
       {
-        "question": "Que désigne le terme 'enjambement' en poésie ?",
+        "question": "Comment appelle-t-on le procédé qui consiste à rejeter un mot ou un groupe court au début du vers suivant pour le mettre en relief ?",
         "options": [
-          "Le rejet d'un mot au vers suivant sans pause syntaxique",
-          "La rime entre deux strophes",
-          "La césure au milieu de l'alexandrin",
-          "L'absence totale de ponctuation"
+          "Le rejet",
+          "La diérèse",
+          "L'assonance",
+          "La rime embrassée"
         ],
         "correctIndex": 0,
-        "explanation": "L'enjambement se produit lorsque la phrase se poursuit au vers suivant sans que la fin du premier vers coïncide avec une pause syntaxique."
+        "explanation": "Le rejet place un élément syntaxique bref au début du vers suivant (ex. « Je partirai. » dans « Demain, dès l'aube... » de Hugo)."
       },
       {
-        "question": "Quelle est la principale caractéristique de la poésie de l'oralité en Afrique ?",
+        "question": "Quelle figure sonore désigne la répétition d'un même son consonantique dans un vers ou une strophe ?",
         "options": [
-          "Le respect strict des règles de Malherbe",
-          "L'incorporation des rythmes du tambour et du souffle de la parole dite",
-          "L'utilisation exclusive de vers de huit pieds",
-          "L'absence totale d'images poétiques"
+          "L'assonance",
+          "L'allitération",
+          "L'anaphore",
+          "L'antithèse"
         ],
         "correctIndex": 1,
-        "explanation": "La poésie de l'oralité puise sa force dans la musicalité inspirée des traditions orales, des contes et des chants coutumiers."
+        "explanation": "L'allitération répète des consonnes (ex. [s], [r], [p]), tandis que l'assonance répète des voyelles."
+      },
+      {
+        "question": "Quel recueil de Charles Baudelaire (1857) marque l'avènement de la modernité poétique française ?",
+        "options": [
+          "Les Contemplations",
+          "Les Fleurs du mal",
+          "Alcools",
+          "Poésies"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les Fleurs du mal explorent la tension entre Spleen et Idéal et renouvellent profondément l'esthétique poétique."
+      },
+      {
+        "question": "De quel poète français est la célèbre formule « De la musique avant toute chose » ?",
+        "options": [
+          "Paul Verlaine",
+          "Victor Hugo",
+          "Arthur Rimbaud",
+          "Stéphane Mallarmé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce vers ouvre le poème « Art poétique » de Paul Verlaine (recueil Jadis et Naguère)."
+      },
+      {
+        "question": "Quelle forme de vers Léopold Sédar Senghor privilégie-t-il pour restituer le souffle de l'oralité africaine ?",
+        "options": [
+          "Le sonnet régulier",
+          "Le verset ample et rythmé",
+          "Le distique octosyllabique",
+          "Le calligramme"
+        ],
+        "correctIndex": 1,
+        "explanation": "Influencé à la fois par les griots sérères et par Saint-John Perse ou Claudel, Senghor utilise un verset ample souvent accompagné d'indications d'instruments (kora, khalam, balafong)."
+      },
+      {
+        "question": "Dans quel recueil de Léopold Sédar Senghor trouve-t-on les poèmes « Femme noire » et « Nuit de Sine » ?",
+        "options": [
+          "Hosties noires",
+          "Chants d'ombre",
+          "Nocturnes",
+          "Lettres d'hivernage"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chants d'ombre (1945) est le premier grand recueil publié par Senghor ; il célèbre le royaume d'enfance et la beauté africaine."
+      },
+      {
+        "question": "À qui Léopold Sédar Senghor rend-il principalement hommage dans son recueil Hosties noires (1948) ?",
+        "options": [
+          "Aux rois de France",
+          "Aux tirailleurs sénégalais morts pendant la Seconde Guerre mondiale",
+          "Aux poètes surréalistes parisiens",
+          "Aux marins bretons"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hosties noires honore le sacrifice des tirailleurs sénégalais et dénonce l'ingratitude coloniale tout en appelant à la paix."
+      },
+      {
+        "question": "Quel thème central exprime le poème « Souffles » de Birago Diop ?",
+        "options": [
+          "La satire politique des indépendances",
+          "La présence vivante des ancêtres dans tous les éléments de la nature",
+          "La découverte de la ville industrielle",
+          "Le chagrin d'un amour trahi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le refrain « Ceux qui sont morts ne sont jamais partis » illustre la vision négro-africaine de la continuité entre les morts, les vivants et le cosmos."
+      },
+      {
+        "question": "Quelle figure de style structure les vers « Le sang de ta sueur / La sueur de ton travail / Le travail de l'esclavage » dans « Afrique » de David Diop ?",
+        "options": [
+          "L'oxymore",
+          "L'anadiplose",
+          "La litote",
+          "L'euphémisme"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'anadiplose reprend au début d'un vers le dernier mot du vers précédent, soulignant ici l'engrenage implacable de l'exploitation coloniale."
+      },
+      {
+        "question": "Comment dispose-t-on les rimes dans le schéma ABBA ?",
+        "options": [
+          "Rimes plates",
+          "Rimes croisées",
+          "Rimes embrassées",
+          "Rimes libres"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les rimes embrassées (ABBA) encadrent deux vers de rime B par deux vers de rime A, schéma classique des quatrains du sonnet."
+      },
+      {
+        "question": "Quelle formule de Victor Hugo résume le lien entre expérience intime du poète et condition humaine universelle ?",
+        "options": [
+          "« Je est un autre »",
+          "« Ah ! insensé, qui crois que je ne suis pas toi ! »",
+          "« La terre est bleue comme une orange »",
+          "« Le rythme est l'architecture de l'être »"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans la préface des Contemplations (1856), Victor Hugo montre que l'autobiographie poétique d'une âme reflète l'humanité entière."
       }
     ],
     "fiche_memo": [
-      "Le vers est l'unité rythmique de base du poème, caractérisé par sa longueur (mètre) et ses rimes.",
-      "L'alexandrin (12 syllabes) comporte une césure principale qui le divise en deux hémistiches.",
-      "Les figures de son (allitération, assonance) renforcent la musicalité et la charge émotive du texte.",
-      "La Négritude réinvente la poésie en y insufflant les rythmes de l'oralité africaine et une thématique de résistance.",
-      "La métaphore et la synesthésie permettent de créer des ponts entre l'homme et l'univers.",
-      "Le commentaire composé en poésie exige d'analyser conjointement la forme (le signifiant) et le fond (le signifié)."
+      "En poésie, la forme crée le sens : toujours relier mètre, rythme, sonorités (allitérations, assonances) et images à l'interprétation.",
+      "Versification classique : alexandrin (12 syllabes, césure 6/6), rimes plates (AABB), croisées (ABAB) ou embrassées (ABBA), rejet et enjambement.",
+      "Évolution française : romantisme lyrique et prophétique (Hugo, Lamartine), modernité du Spleen et des Correspondances (Baudelaire), musique (Verlaine), voyance (Rimbaud), vers libre (Apollinaire, Éluard).",
+      "Oralité africaine : la poésie négro-africaine puise dans la parole du griot, le souffle, le rythme et les instruments traditionnels (kora, khalam, tam-tam).",
+      "Léopold Sédar Senghor : verset ample, royaume d'enfance et beauté noire (Chants d'ombre, 1945), hommage aux tirailleurs et humanisme (Hosties noires, 1948).",
+      "Birago Diop (« Souffles ») : poésie sacrée et animiste célébrant la présence des ancêtres dans les éléments naturels.",
+      "David Diop (Coups de pilon, 1956) : vers libre nerveux, anadiploses et satire anticoloniale vibrante (« Afrique », « Les Vautours »).",
+      "Dissertation BAC : le grand poème dépasse l'opposition entre lyrisme intime et parole communautaire en faisant de la voix singulière un chant universel."
     ],
     "lexique": [
       {
         "terme": "Alexandrin",
-        "definition": "Vers français de douze syllabes, dominant dans la poésie classique et romantique."
+        "definition": "Vers de douze syllabes, généralement divisé en deux hémistiches de six syllabes par une césure médiane."
       },
       {
         "terme": "Césure",
-        "definition": "Coupe principale qui divise un vers en deux parties égales ou inégales."
+        "definition": "Pause rythmique principale à l'intérieur d'un vers long (après la 6e syllabe dans l'alexandrin classique)."
       },
       {
-        "terme": "Assonance",
-        "definition": "Répétition d'un même son voyelle dans un groupe de mots."
+        "terme": "Enjambement / Rejet",
+        "definition": "Débordement de la phrase d'un vers sur le suivant ; le rejet isole un élément bref en début de vers suivant pour le mettre en relief."
       },
       {
-        "terme": "Allitération",
-        "definition": "Répétition d'un même son consonne pour créer un effet musical ou expressif."
+        "terme": "Allitération / Assonance",
+        "definition": "Répétition expressive d'un même son consonantique (allitération) ou vocalique (assonance) créant une harmonie imitative ou suggestive."
       },
       {
-        "terme": "Négritude",
-        "definition": "Mouvement littéraire et politique de valorisation de l'identité noire et de résistance à l'assimilation."
+        "terme": "Verset",
+        "definition": "Longue unité rythmique non soumise au décompte syllabique fixe, calquée sur le souffle de la voix (utilisée par Claudel et Senghor)."
       },
       {
-        "terme": "Enjambement",
-        "definition": "Procédé métrique où la phrase syntaxique déborde sur le vers suivant."
+        "terme": "Anadiplose",
+        "definition": "Figure de répétition qui reprend au début d'une proposition ou d'un vers le dernier mot du vers précédent (ex. David Diop dans « Afrique »)."
+      },
+      {
+        "terme": "Lyrisme",
+        "definition": "Registre poétique centré sur l'expression musicale des sentiments personnels (amour, deuil, nostalgie, joie, révolte)."
+      },
+      {
+        "terme": "Synesthésie",
+        "definition": "Association poétique de sensations relevant de sens différents (vue, ouïe, odorat, toucher), centrale dans les « Correspondances » de Baudelaire."
+      },
+      {
+        "terme": "Oralité",
+        "definition": "Ensemble des procédés issus de la tradition parlée et chantée (apostrophes, refrains, rythmes percussifs, accompagnement musical) intégrés au texte écrit."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Versification",
+        "front": "Quelle est la différence entre enjambement, rejet et contre-rejet ?",
+        "back": "L'enjambement fait déborder la phrase sur le vers suivant ; le rejet isole un court groupe au début du vers suivant ; le contre-rejet lance un court groupe à la fin du vers précédent."
+      },
+      {
+        "tag": "Poésie française",
+        "front": "Comment Charles Baudelaire renouvelle-t-il la poésie dans Les Fleurs du mal (1857) ?",
+        "back": "Il explore la tension entre Spleen et Idéal, tire la beauté de la laideur moderne, développe les « Correspondances » (synesthésies) et inaugure le poème en prose."
+      },
+      {
+        "tag": "Poésie africaine",
+        "front": "Quels traits caractérisent l'esthétique poétique de Léopold Sédar Senghor ?",
+        "back": "Le verset ample rythmé comme la parole orale, la référence aux instruments africains (kora, khalam), les images analogiques et l'alliance entre enracinement et ouverture humaniste."
+      },
+      {
+        "tag": "Sacralité",
+        "front": "Que signifie le refrain « Ceux qui sont morts ne sont jamais partis » dans « Souffles » de Birago Diop ?",
+        "back": "Il traduit la cosmogonie négro-africaine selon laquelle les ancêtres demeurent présents dans le feu, l'eau, le vent et les arbres, guidant les vivants."
+      },
+      {
+        "tag": "Engagement",
+        "front": "En quoi le style de David Diop (Coups de pilon) se distingue-t-il de celui de Senghor ?",
+        "back": "David Diop emploie un vers libre court, haletant, satirique et percutant (anadiploses, imprécations) au service d'une rupture anticoloniale radicale."
+      },
+      {
+        "tag": "Méthode BAC",
+        "front": "Quelle est la règle d'or pour commenter un procédé poétique au Baccalauréat ?",
+        "back": "Toujours lier forme et sens : nommer le procédé exact, citer le vers entre guillemets et expliquer l'effet produit (émotion, rythme, portée symbolique ou politique)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Ce chapitre explore l'esthétique poétique à travers l'étude de la versification, du rythme et des sonorités, en comparant la tradition classique française et la poésie engagée de la Négritude."
+    }
   },
   {
     "id": "tle-fr-03-roman-oeuvres",
@@ -36681,257 +37146,444 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 3,
     "titre_chapitre": "Esthétique des genres : le roman (français et africain)",
     "duree_heures": 8,
+    "partie": "Partie I — Mouvements et esthétique des genres",
+    "resume_court": "Genre protéiforme par excellence, le roman explore la société et la conscience humaine. Ce chapitre maîtrise les outils narratologiques (narrateur, focalisations, temps, paroles rapportées) et compare les grandes trajectoires du roman français (Balzac, Flaubert, Zola) et du roman africain (Cheikh Hamidou Kane, Sembène Ousmane, Mariama Bâ, Aminata Sow Fall, Ahmadou Kourouma).",
     "objectifs_pedagogiques": [
-      "Analyser la structure narrative d’un roman en maîtrisant les notions de narrateur, de focalisations et de temporalité",
-      "Connaître l’évolution du roman français à travers ses grands mouvements esthétiques",
-      "Retracer l’évolution historique et thématique du roman africain, de la contestation anticoloniale aux désenchantements post-indépendances",
-      "S'approprier la méthodologie de l'épreuve de contraction de texte et de dissertation littéraire"
+      "Maîtriser avec précision les outils d'analyse romanesque : instances narratives, focalisations, temporalité, paroles rapportées et statut du personnage",
+      "Retracer les grandes esthétiques du roman français (réalisme de Balzac et Flaubert, naturalisme de Zola, renouvellements du XXe siècle)",
+      "Analyser les grandes étapes du roman africain : identité et choc colonial (Cheikh Hamidou Kane, Sembène Ousmane), désenchantement des indépendances (Ahmadou Kourouma, Aminata Sow Fall) et voix féminines (Mariama Bâ)",
+      "Exploiter l'esthétique romanesque dans une dissertation littéraire et un commentaire composé conformes au Baccalauréat sénégalais (séries L et S)"
     ],
     "prerequis": [
-      "Maîtrise des genres littéraires fondamentaux (théâtre, poésie, roman)",
-      "Connaissance des figures de style de base et de l'analyse linéaire",
-      "Notions d'histoire littéraire occidentale et de l'histoire coloniale africaine"
+      "Connaissance de la structure d'un récit (schéma narratif, incipit, péripéties, dénouement)",
+      "Distinction de base entre auteur, narrateur et personnage",
+      "Repères historiques sur le XIXe siècle européen et sur la colonisation et les indépendances africaines"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle focalisation limite la perception du récit aux pensées, aux sentiments et au champ de vision d'un seul personnage ?",
+        "options": [
+          "La focalisation zéro",
+          "La focalisation interne",
+          "La focalisation externe",
+          "La focalisation omnisciente"
+        ],
+        "correctIndex": 1,
+        "explanation": "En focalisation interne (Narrateur = Personnage), le lecteur découvre les événements à travers le prisme subjectif de la conscience d'un personnage."
+      },
+      {
+        "question": "Quel roman de Sembène Ousmane (1960) retrace la grande grève des cheminots du Dakar-Niger en 1947-1948 ?",
+        "options": [
+          "L'Aventure ambiguë",
+          "Les Bouts de bois de Dieu",
+          "La Grève des bàttu",
+          "Les Soleils des indépendances"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les Bouts de bois de Dieu (1960) de Sembène Ousmane est une fresque épique et sociale de la grève historique des cheminots entre Dakar, Thiès et Bamako."
+      },
+      {
+        "question": "Quel procédé narratif utilise Mariama Bâ dans Une si longue lettre (1979) ?",
+        "options": [
+          "Le roman policier à énigme",
+          "Le roman épistolaire (une longue lettre-journal écrite par Ramatoulaye à son amie Aïssatou)",
+          "La narration exclusivement en focalisation externe",
+          "Le monologue absurde sans destinataire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une si longue lettre prend la forme d'une longue lettre rédigée par Ramatoulaye pendant sa période de viduité à Dakar, adressée à sa confidente Aïssatou."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Outils d’analyse romanesque",
+        "titre": "1. Architecture du récit : narrateur, focalisations, temps et paroles rapportées",
         "explication_complete": [
-          "L'étude du genre romanesque exige la maîtrise d'un outillage critique rigoureux permettant de disséquer l'architecture d'une œuvre de fiction. Le pacte romanesque, tel que défini par Philippe Lejeune, distingue la fiction de l'autobiographie, même si le roman puise constamment dans le réel.",
-          "La voix narrative constitue le premier pilier de l'analyse. Il convient de ne jamais assimiler l'auteur (l'écrivain réel) au narrateur (l'instance fictive qui prend en charge le récit). Le narrateur peut être extradiégétique (absent de l'histoire qu'il raconte, souvent à la troisième personne) ou intradiégétique (personnage impliqué dans l'histoire, recourant à la première personne).",
-          "La focalisation, ou perspective narrative, détermine le filtre à travers lequel le lecteur perçoit les événements. La focalisation zéro (ou omnisciente) offre une vision surplombante où le narrateur sait tout des personnages. La focalisation interne restreint le champ de vision à la conscience d'un personnage particulier. Enfin, la focalisation externe adopte la neutralité d'une caméra, décrivant uniquement les faits extérieurs sans accès aux pensées.",
-          "Le temps romanesque se divise en temps de l'histoire (la chronologie des événements) et temps du récit (l'ordre textuel). Les anachronismes structurants se manifestent par des analepses (retours en arrière) et des prolepses (anticipations), tandis que la vitesse du récit module le rythme par la pause, la scène, le sommaire ou l'ellipse."
+          "L'analyse scientifique du roman repose sur la narratologie (Gérard Genette). La règle fondatrice consiste à ne jamais confondre l'auteur (personne réelle ayant écrit le livre), le narrateur (instance fictive qui raconte l'histoire) et le personnage (être de papier qui agit dans l'intrigue). Le narrateur est dit extradiégétique-hétérodiégétique lorsqu'il est extérieur à l'histoire qu'il raconte à la troisième personne (comme chez Balzac ou Zola), et intradiégétique ou homodiégétique lorsqu'il est lui-même personnage du récit à la première personne (comme Ramatoulaye dans Une si longue lettre de Mariama Bâ).",
+          "La focalisation (ou point de vue) détermine qui perçoit la scène. Dans la focalisation zéro (dite omnisciente), le narrateur en sait plus que tous les personnages : il connaît leurs pensées secrètes, leur passé et leur avenir (Balzac décrivant la pension Vauquer dans Le Père Goriot). Dans la focalisation interne, le récit épouse la conscience d'un personnage précis, rendant sensibles ses illusions ou ses angoisses (Emma Bovary chez Flaubert, Samba Diallo chez Cheikh Hamidou Kane). Dans la focalisation externe, le narrateur agit comme une caméra neutre qui observe les gestes et les paroles de l'extérieur sans accès aux pensées, créant mystère ou effet d'étrangeté.",
+          "La temporalité romanesque distingue le temps de l'histoire (chronologie réelle des faits) du temps du récit (ordre et durée dans le texte). Le romancier joue sur l'ordre par des analepses (retours en arrière, comme les souvenirs de jeunesse de Ramatoulaye) et des prolepses (anticipations). Il module le rythme par quatre vitesses : la pause descriptive (le temps de l'histoire s'arrête pour décrire un lieu), la scène (dialogue en temps réel), le sommaire (résumé rapide de plusieurs mois ou années) et l'ellipse (saut temporel passé sous silence).",
+          "Enfin, l'étude des paroles et pensées rapportées révèle la subtilité psychologique du roman : le discours direct restitue fidèlement les voix (vivacité dramatique), le discours indirect intègre les propos dans la syntaxe du narrateur, et le discours indirect libre — maîtrisé à la perfection par Gustave Flaubert dans Madame Bovary et par Émile Zola — fusionne sans guillemets ni verbe introducteur la voix du narrateur et les pensées intimes du personnage, favorisant soit l'empathie soit une ironie mordante."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Distinction fondamentale de l'énonciation romanesque",
-            "contenu": "Ne confondez jamais l'Auteur (personne réelle), le Narrateur (voix fictive) et le Personnage (agent de l'intrigue). Un narrateur à la première personne n'est pas nécessairement l'auteur de l'œuvre.",
-            "conclusion": "L'analyse doit toujours préciser le statut exact du narrateur avant d'aborder la focalisation."
+            "titre": "Les trois focalisations selon Gérard Genette",
+            "contenu": "Focalisation zéro (omnisciente) : Narrateur > Personnage. Focalisation interne : Narrateur = Personnage. Focalisation externe : Narrateur < Personnage. Un même roman peut alterner plusieurs focalisations au sein d'un seul chapitre pour varier les effets de vérité."
           },
           {
             "type": "METHODE",
-            "titre": "Comment identifier la focalisation dans un texte",
-            "contenu": "Posez-vous la question : qui perçoit ? Si le narrateur en sait plus que les personnages, il s'agit de la focalisation zéro. Si le narrateur en sait autant qu'un personnage unique, c'est la focalisation interne. Si le narrateur en sait moins et se limite aux apparences, c'est la focalisation externe."
+            "titre": "Repérer le discours indirect libre dans un extrait",
+            "contenu": "Cherchez l'absence de guillemets et de verbe introducteur (« il dit que »), combinée à l'imparfait ou au conditionnel, aux pronoms de 3e personne et aux marques d'oralité ou d'émotion propres au personnage (points d'exclamation, interrogations directes, lexique familier). Exemple type chez Flaubert : « Elle songeait parfois que c'étaient là pourtant les plus beaux jours de sa vie, la lune de miel, comme on disait. »"
           }
         ],
-        "formules": [
-          "Vitesse du récit = Temps du récit / Temps de l'histoire",
-          "Focalisation = Choix de la restriction ou de l'élargissement du point de vue"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Roman social et polyphonie",
+        "titre": "2. Le roman français : du miroir réaliste à la crise du personnage",
         "explication_complete": [
-          "Le roman du XIXe siècle français, illustré par Honoré de Balzac et Émile Zola, se fait le miroir des mutations de la société bourgeoise et industrielle. Balzac, avec La Comédie humaine, ambitionne de faire concurrence à l'état civil en dressant un inventaire exhaustif des mœurs et des passions. Zola, chef de file du naturalisme, applique la méthode expérimentale au roman, montrant comment le milieu et l'hérédité déterminent la destinée humaine.",
-          "La polyphonie, concept théorisé par Mikhaïl Bakhtine, désigne la pluralité des voix et des consciences autonomes au sein d'un même roman, sans qu'aucune voix auctoriale ne vienne totalement étouffer les autres. Dans le roman moderne, le personnage n'est plus un simple type social figé, mais une conscience en crise.",
-          "Albert Camus, dans L'Étranger ou La Peste, renouvelle l'esthétique romanesque par l'écriture blanche, un style neutre et dépouillé qui traduit l'absurdité de la condition humaine. Le roman devient alors le lieu privilégié d'une interrogation philosophique et existentielle.",
-          "Le roman africain s'inscrit dans cette dynamique d'exploration sociale, mais en subordonnant d'abord l'esthétique aux impératifs de la lutte anticoloniale. Il passe d'une fonction de témoignage militant à une critique acerbe des dérives des régimes post-indépendances."
+          "Si le roman existe depuis le Moyen Âge et s'illustre au XVIIe siècle (La Princesse de Clèves de Madame de La Fayette) puis au XVIIIe siècle (roman épistolaire et philosophique), c'est au XIXe siècle qu'il devient le genre roi. Honoré de Balzac conçoit La Comédie humaine comme une fresque totale destinée à « faire concurrence à l'état civil ». Dans Le Père Goriot (1835) ou Eugénie Grandet, les descriptions minutieuses des lieux (la pension Vauquer) reflètent directement la condition sociale et morale des habitants : le milieu explique l'individu, et l'argent règne en maître sur la société parisienne.",
+          "Gustave Flaubert approfondit le réalisme tout en le soumettant à une exigence stylistique absolue (le « mot juste » et l'impersonnalité du narrateur). Dans Madame Bovary (1857), il dissèque le bovarysme — cet écart douloureux entre les rêves romanesques nourris par les lectures et la médiocrité grise de la vie provinciale — en utilisant le discours indirect libre pour osciller constamment entre compassion et ironie critique. Stendhal (Le Rouge et le Noir, 1830) avait déjà comparé le roman à « un miroir qu'on promène le long d'un chemin », mêlant analyse psychologique aiguë et satire politique.",
+          "Dans le dernier tiers du XIXe siècle, Émile Zola fonde le naturalisme, qui applique au roman les méthodes des sciences expérimentales et les théories de l'hérédité et du déterminisme social. Dans le cycle des Rougon-Macquart — et particulièrement dans Germinal (1885), consacré à une grève ouvrière dans les mines du Nord —, Zola documente minutieusement le travail ouvrier, fait de la foule un personnage collectif et élève la misère sociale à la dimension du mythe épique (la mine du Voreux comparée à un monstre dévorant les hommes).",
+          "Au XXe siècle, le roman français remet en cause les certitudes du réalisme balzacien. Marcel Proust explore la mémoire involontaire (À la recherche du temps perdu), André Malraux et Albert Camus (L'Étranger, 1942 ; La Peste, 1947) interrogent l'absurde et la solidarité humaine, tandis que le Nouveau Roman des années 1950 (Alain Robbe-Grillet, Nathalie Sarraute) proclame l'« ère du soupçon » envers le personnage traditionnel et l'intrigue linéaire."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "L'analyse de la polyphonie chez Balzac",
-            "contenu": "Dans Le Père Goriot, Balzac fait s'entcroiser des registres de langue et des visions du monde radicalement opposés : le cynisme de Vautrin, la naïveté sacrificielle de Goriot et l'ambition dévorante de Rastignac. Cette confrontation de discours caractérise la structure polyphonique du roman réaliste.",
-            "conclusion": "Le sens du roman naît de la confrontation dialectique de ces voix et non d'une morale assénée par le narrateur."
+            "titre": "Réalisme balzacien vs Naturalisme zolien",
+            "contenu": "Balzac (Le Père Goriot) s'intéresse à l'ascension sociale, aux passions et à la bourgeoisie parisienne à travers des types sociaux forts (Rastignac, Vautrin, Goriot). Zola (Germinal) prolonge le réalisme en y ajoutant le poids scientifique de l'hérédité, l'enquête quasi journalistique sur le prolétariat ouvrier et une puissance visionnaire qui rapproche Germinal des Bouts de bois de Dieu de Sembène Ousmane."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège fréquent en dissertation",
-            "contenu": "Réduire le roman réaliste à un simple reportage photographique ou journalistique est une erreur majeure. Le réalisme est une construction esthétique et stylistique, non une simple copie conforme du réel."
+            "titre": "Le réalisme n'est jamais une copie photographique",
+            "contenu": "Comme le rappelle Guy de Maupassant dans la préface de Pierre et Jean (1888), le romancier réaliste ne copie pas tout le réel : il choisit, organise et compose pour créer « l'illusion complète du vrai ». Le réalisme est donc une esthétique construite, pas une simple transcription brute."
           }
         ],
-        "formules": [
-          "Polyphonie = Pluralité des voix autonomes et dialogisme",
-          "Naturalisme = Réalisme + Déterminisme scientifique et biologique"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Évolution du roman africain : de la contestation aux désenchantements",
+        "titre": "3. Le roman africain de l'époque coloniale : identité, foi et lutte sociale",
         "explication_complete": [
-          "L'émergence du roman africain d'expression française s'affirme au milieu du XXe siècle, portée par la prise de conscience anticoloniale et le mouvement de la Négritude. Les premières œuvres ont une fonction essentiellement contestataire et ethnographique.",
-          "L'Aventure ambigüe de Cheikh Hamidou Kane (1961) marque un tournant philosophique et métaphysique majeur. Le roman explore le déchirement de l'Afrique tiraillée entre la civilisation traditionnelle spirituelle (la dialectique de la terre et de l'Islam) et la modernité technique occidentale matérialiste incarnée par l'école européenne.",
-          "Avec les indépendances, le roman africain subit une mutation thématique profonde. Les écrivains troquent la critique du colonisateur blanc contre la dénonciation des dictatures nationales, de la corruption endémique et des désillusions du peuple. C'est l'ère du roman des désenchantements, illustré par Ahmadou Kourouma avec Les Soleils des indépendances ou Sembène Ousmane avec Xala.",
-          "Sur le plan formel, ces romanciers subvertissent la langue française académique en y greffant les rythmes, les proverbes et la syntaxe des langues maternelles (wolof, malinké, wolof, etc.), créant ainsi une esthétique hybride et authentiquement novatrice."
+          "Apparu dans les années 1920-1950 et épanoui à la veille des indépendances, le roman africain francophone s'empare du genre romanesque pour témoigner de l'intérieur des bouleversements imposés par la colonisation. Deux chefs-d'œuvre sénégalais inscrits au cœur du programme de Terminale illustrent magistralement deux faces complémentaires de cette période : le drame spirituel et identitaire chez Cheikh Hamidou Kane, et l'épopée sociale et collective chez Sembène Ousmane.",
+          "Dans L'Aventure ambiguë (1961), Cheikh Hamidou Kane raconte le destin tragique de Samba Diallo, jeune noble peul du pays des Diallobé. D'abord formé à l'école coranique par le Maître Thierno dans l'exigence mystique de l'absolu, l'enfant est envoyé à « l'école nouvelle » (l'école coloniale française) sur décision de la Grande Royale, qui prononce une phrase célèbre : il faut aller apprendre chez les colonisateurs « l'art de vaincre sans avoir raison ». Envoyé à Paris pour étudier la philosophie, Samba Diallo se retrouve déchiré entre deux univers — la spiritualité du Foyer Ardent et le matérialisme rationaliste occidental — jusqu'à perdre sa plénitude intérieure et trouver une mort symbolique sous les coups du Fou à son retour au pays.",
+          "Dans Les Bouts de bois de Dieu (1960), Sembène Ousmane adopte une esthétique tout autre, proche du réalisme épique et social de Germinal d'Émile Zola. Le roman relate la grève historique des cheminots du Dakar-Niger (1947-1948) qui paralyse le réseau de Dakar à Bamako en passant par Thiès. Il n'y a pas ici de héros solitaire : le véritable protagoniste est le peuple en lutte (Bakayoko, le stratège syndical, mais surtout les femmes — Penda, Ramatoulaye, Maimouna l'aveugle — dont la marche héroïque de Thiès à Dakar renverse les rapports de pouvoir coloniaux et patriarcaux).",
+          "À ces deux sommets s'ajoutent les romans satiriques de la dénonciation coloniale comme Une vie de boy (1956) de Ferdinand Oyono ou Le Pauvre Christ de Bomba (1956) de Mongo Beti, qui utilisent l'ironie et le regard naïf d'un jeune narrateur pour dévoiler l'hypocrisie de l'administration et de la mission coloniale."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La rupture esthétique post-indépendance",
-            "contenu": "La littérature africaine passe d'une esthétique de la revendication identitaire (reconnaissance de l'humanité du Noir) à une esthétique de l'autocritique politique et sociale.",
-            "conclusion": "Le romancier se fait le porte-parole des sans-voix et le gardien de la mémoire collective."
+            "titre": "Deux voies majeures du roman africain anticolonial",
+            "contenu": "1. La voie philosophique et identitaire (Cheikh Hamidou Kane, L'Aventure ambiguë) : tragédie intérieure de l'acculturation et du dialogue difficile entre tradition spirituelle et modernité occidentale. 2. La voie réaliste, sociale et épique (Sembène Ousmane, Les Bouts de bois de Dieu) : lutte collective, syndicalisme et émancipation des femmes face à l'exploitation coloniale."
           },
           {
-            "type": "METHODE",
-            "titre": "Analyser l'hybridation linguistique",
-            "contenu": "Repérez les calques syntaxiques, les expressions vernaculaires et les proverbes intégrés dans le texte romanesque. Expliquez en quoi cette décantation de la langue française enrichit la portée littéraire et culturelle de l'œuvre."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "La parole de la Grande Royale dans L'Aventure ambiguë",
+            "contenu": "En déclarant devant l'assemblée des Diallobé que « l'école où je pousse nos enfants tuera en eux ce qu'aujourd'hui nous aimons et conservons avec soin », la Grande Royale formule tout le paradoxe tragique de la modernité coloniale : accepter une part de perte culturelle pour éviter la disparition totale du peuple."
           }
         ],
-        "formules": [
-          "Roman anticolonial = Témoignage + Revendication identitaire",
-          "Roman post-indépendance = Contestation politique + Hybridation stylistique"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "4. Le roman africain postcolonial : désenchantement, satire et voix féminines",
+        "explication_complete": [
+          "Après 1960, l'euphorie des indépendances laisse rapidement place à la désillusion face aux dérives autoritaires, à la corruption des nouvelles élites et à la persistance des injustices sociales. Le roman africain opère alors un tournant critique majeur, inauguré en 1968 par Les Soleils des indépendances d'Ahmadou Kourouma. À travers la déchéance du prince malinké Fama Doumbouya, réduit à mendier dans la République de la Côte des Ébènes, Kourouma invente une langue révolutionnaire qui « malinkise » le français, mêlant proverbes, oralité truculente et ironie féroce.",
+          "Au Sénégal, cette critique sociale postcoloniale trouve deux voix féminines majeures d'une portée internationale. En 1979, Aminata Sow Fall publie La Grève des bàttu (couronné par le Grand Prix littéraire d'Afrique noire). Sous la forme d'une fable satirique percutante, le roman raconte comment Mour Ndiaye, directeur de la Salubrité publique qui rêve de devenir vice-président, fait chasser les mendiants (les boroom bàttu) des rues de Dakar pour plaire aux touristes. Mais les mendiants, menés par la lucide Salla Niang, décident de faire grève et de refuser les aumônes : or, selon le marabout Kéba/Sérigne Birama, Mour Ndiaye doit impérativement distribuer un sacrifice aux pauvres pour accéder au pouvoir. Le roman dénonce ainsi l'hypocrisie des puissants, qui ont besoin des pauvres pour acheter leur propre salut social et religieux.",
+          "La même année, en 1979, Mariama Bâ révolutionne les lettres africaines avec Une si longue lettre (Prix Noma). Dans cette confession épistolaire adressée par l'institutrice dakaroise Ramatoulaye à son amie d'enfance Aïssatou, l'auteure met en scène deux trajectoires féminines face à la polygamie et à la trahison conjugale : tandis qu'Aïssatou choisit la rupture radicale et l'exil aux États-Unis après le remariage de Mawdo Bâ, Ramatoulaye choisit de rester fidèle à son foyer malgré la blessure infligée par Modou Fall qui épouse la jeune Binetou, camarade de classe de sa propre fille. Sans rejeter l'islam ni la culture sénégalaise, Mariama Bâ plaide pour l'instruction, la dignité et la liberté de choix des femmes.",
+          "Ainsi, de Balzac et Zola à Cheikh Hamidou Kane, Sembène Ousmane, Kourouma, Aminata Sow Fall et Mariama Bâ, le roman s'impose comme un laboratoire irremplaçable de lucidité : il donne à voir les conflits d'une époque, fait entendre les voix marginalisées et invite le lecteur à interroger sa propre société."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Exploiter les romans sénégalais en dissertation au BAC",
+            "contenu": "Constituez-vous un répertoire précis de scènes clés : la mort de Samba Diallo et le débat avec la Grande Royale (Kane), la marche des femmes de Thiès à Dakar (Sembène Ousmane), le refus des aumônes organisé par Salla Niang face à Mour Ndiaye (Aminata Sow Fall), le contraste entre Ramatoulaye et Aïssatou face à la polygamie (Mariama Bâ)."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Fonctions majeures du roman",
+            "contenu": "Le roman remplit conjointement quatre fonctions essentielles à mobiliser dans vos plans : (1) fonction réaliste et documentaire (miroir social), (2) fonction psychologique et existentielle (exploration de la conscience), (3) fonction critique et engagée (satire, dénonciation), (4) fonction esthétique et ludique (plaisir du récit et renouvellement du langage)."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des focalisations romanesques",
-        "enonce": "Soit l'extrait suivant inspiré d'un roman sénégalais contemporain : 'Mamadou traversa le marché Kermel d'un pas décidé. Il ignorait que derrière l'étal de poisson, son créancier l'observait avec un sourire narquois. Les étalages croulaient sous les mangues et le vacarme assourdissant des marchands ambulants couvrait ses pensées.' Déterminez la focalisation de cet extrait en justifiant votre réponse à l'aide d'indices précis.",
+        "titre": "Identifier narrateur, focalisation et discours rapporté",
+        "enonce": "Lisez les trois courts extraits suivants et précisez pour chacun : (a) le statut du narrateur, (b) la focalisation dominante, (c) le procédé de parole ou pensée rapportée.\n1. « Cette pension appartient à madame Vauquer, née de Conflans. C'est une vieille femme qui, depuis quarante ans, tient à Paris une pension bourgeoise... Toute sa personne explique la pension, comme la pension implique sa personne. » (Balzac, Le Père Goriot).\n2. « Aïssatou, mon amie, je t'écris ce cahier, point d'appui dans mon désarroi : notre longue pratique m'a enseigné que la confidence noie la douleur. » (Mariama Bâ, Une si longue lettre).\n3. « Pourquoi donc s'était-elle mariée ? Elle songeait parfois que c'étaient là pourtant les plus beaux jours de sa vie, la lune de miel, comme on disait. » (Flaubert, Madame Bovary).",
         "corrige_etapes": [
-          "Étape 1 : Analyser la quantité d'informations détenue par le narrateur par rapport aux personnages.",
-          "Étape 2 : Constater que le narrateur sait que Mamadou ignore la présence de son créancier ('Il ignorait que...'), ce qu'aucun des personnages ne peut percevoir visuellement à cet instant précis.",
-          "Étape 3 : Conclure qu'il s'agit d'une focalisation zéro (ou omnisciente), car le narrateur surplombe la scène et pénètre la conscience du personnage tout en décrivant le décor extérieur."
+          "1. Balzac : narrateur extérieur (hétérodiégétique, 3e personne) ; focalisation zéro (omnisciente : le narrateur connaît le passé de Mme Vauquer et formule un jugement synthétique sur le lien milieu/personnage) ; récit pur avec commentaire auctorial.",
+          "2. Mariama Bâ : narratrice personnage (homodiégétique, 1re personne, Ramatoulaye) s'adressant à une narrataire (Aïssatou) ; focalisation interne assumée (accès direct à son « désarroi ») ; forme épistolaire / discours direct écrit.",
+          "3. Flaubert : narrateur extérieur (3e personne) ; focalisation interne sur la conscience d'Emma Bovary ; discours indirect libre (« Pourquoi donc s'était-elle mariée ? » sans guillemets, à la 3e personne et au plus-que-parfait, mêlant la voix d'Emma et l'ironie discrète du narrateur)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Analyse du temps du récit et vitesse narrative",
-        "enonce": "Dans un roman de Sembène Ousmane, un chapitre entier est consacré à la description minutieuse d'une réunion syndicale qui dure exactement vingt minutes dans l'histoire, tandis que le chapitre suivant expédie en une seule phrase dix années de transition politique. Nommez les procédés de vitesse narrative utilisés et expliquez leur portée littéraire.",
+        "titre": "Analyser la vitesse du récit (pause, scène, sommaire, ellipse)",
+        "enonce": "Expliquez la différence entre pause descriptive, scène, sommaire et ellipse, puis indiquez quel effet romanesque produit chacun de ces quatre rythmes dans un roman réaliste ou africain de votre choix.",
         "corrige_etapes": [
-          "Étape 1 : Identifier le premier procédé où le temps du récit est supérieur au temps de l'histoire (étirement de la durée) : il s'agit de la scène (ralentissement ou description analytique).",
-          "Étape 2 : Identifier le second procédé où un vaste laps de temps est résumé en une fraction de texte : il s'agit de l'ellipse narrative.",
-          "Étape 3 : Expliquer la portée : la scène donne de l'intensité dramatique à la lutte sociale de l'union des travailleurs, tandis que l'ellipse permet d'écarter les longueurs inutiles pour se concentrer sur les moments charnières de l'intrigue."
+          "Pause descriptive (temps du récit > temps de l'histoire = 0) : ralentit l'action pour ancrer le décor et révéler la psychologie ou la classe sociale des personnages (ex. la description de la pension Vauquer dans Le Père Goriot).",
+          "Scène (temps du récit = temps de l'histoire) : généralement un dialogue qui rend l'action vivante et dramatique (ex. les assemblées des cheminots ou la confrontation des femmes dans Les Bouts de bois de Dieu).",
+          "Sommaire (temps du récit < temps de l'histoire) : résume en quelques lignes plusieurs mois ou années pour faire avancer l'intrigue vers les crises majeures (ex. le résumé des années de mariage heureux de Ramatoulaye avant la trahison de Modou dans Une si longue lettre).",
+          "Ellipse (temps du récit = 0) : passe sous silence une période entière pour créer un choc, un suspense ou marquer une rupture brutale dans la vie d'un personnage."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "La fonction sociale du roman réaliste et naturaliste",
-        "enonce": "En vous appuyant sur vos connaissances des littératures française et africaine, rédigez un paragraphe argumenté montrant en quoi le roman peut constituer une arme redoutable de critique sociale et politique.",
+        "titre": "Comparer la représentation de la grève chez Zola et Sembène Ousmane",
+        "enonce": "Germinal (Émile Zola, 1885) et Les Bouts de bois de Dieu (Sembène Ousmane, 1960) mettent tous deux en scène une grande grève ouvrière.\nMontrez en trois points structurés ce qui rapproche ces deux fresques sociales et ce qui fait l'originalité propre du roman de Sembène Ousmane.",
         "corrige_etapes": [
-          "Étape 1 : Formuler une introduction partielle affirmant que le roman n'est pas un simple divertissement mais un laboratoire des mœurs.",
-          "Étape 2 : Convoquer l'exemple du naturalisme français (Zola dans Germinal) qui expose la misère ouvrière pour exiger des réformes.",
-          "Étape 3 : Élargir au roman africain post-colonial (Kourouma dans Les Soleils des indépendances) qui dénonce l'arbitraire du pouvoir autoritaire et la paupérisation des masses.",
-          "Étape 4 : Conclure sur la permanence de la fonction cathartique et subversive du roman à travers les âges."
+          "1. Des points communs puissants : refus du héros individuel unique au profit d'un personnage collectif (les mineurs du Nord / les cheminots du Dakar-Niger), peinture réaliste et sans fard de la faim et de la répression, et souffle épique qui grandit le combat des humbles.",
+          "2. L'originalité anticoloniale de Sembène Ousmane : la lutte des classes se double chez lui d'une lutte raciale et anticoloniale contre les dirigeants blancs de la régie (Dejean, Isnard) qui refusent aux Africains les mêmes droits qu'aux ouvriers français.",
+          "3. Le rôle émancipateur inédit des femmes africaines : à travers Ramatoulaye, Penda et Maimouna, Sembène Ousmane montre que la grève transforme de l'intérieur la société africaine en faisant des femmes des actrices politiques à part entière (la marche de Thiès à Dakar)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation littéraire sur l'évolution du roman africain",
-        "enonce": "Sujet : Un critique littéraire affirmait : 'Le roman africain a troqué sa mission de réhabilitation identitaire contre un réquisitoire sans concession contre les pouvoirs africains post-indépendances.' Dans quelle mesure cette assertion rend-elle compte de l'évolution de la prose romanesque en Afrique francophone ? Rédigez le plan détaillé de cette dissertation.",
+        "type": "Approfondissement",
+        "titre": "Satire et ironie dans le roman postcolonial africain",
+        "enonce": "À partir de La Grève des bàttu d'Aminata Sow Fall et des Soleils des indépendances d'Ahmadou Kourouma, montrez comment l'ironie et la satire permettent au romancier postcolonial de dénoncer les dérives du pouvoir et l'hypocrisie sociale.",
         "corrige_etapes": [
-          "Étape 1 : Analyser le sujet en définissant les deux mouvements : la période coloniale/anticoloniale (Négritude, réhabilitation culturelle) et la période post-coloniale (désenchantements, critique des élites locales).",
-          "Étape 2 : Élaborer la première partie (thèse) : Démontrer que les pionniers ont utilisé le roman comme tribune de légitimation culturelle et de contestation de l'assimilation coloniale (ex: Camara Laye, Cheikh Hamidou Kane).",
-          "Étape 3 : Élaborer la seconde partie (antithèse) : Montrer le basculement thématique vers la satire politique et sociale face aux désillusions des indépendances et aux dictatures (ex: Ahmadou Kourouma, Sembène Ousmane, Sony Labou Tansi).",
-          "Étape 4 : Élaborer la troisième partie (synthèse) : Montrer que ces deux mouvements ne s'excluent pas mais se complètent, constituant une fresque continue de la conscience historique africaine en quête de liberté et de dignité."
+          "Étape 1 (Renversement satirique chez Aminata Sow Fall) : en imaginant une « grève » des mendiants qui prive Mour Ndiaye des pauvres indispensables à son sacrifice propitiatoire, Aminata Sow Fall renverse comiquement la hiérarchie sociale et dévoile l'hypocrisie d'une élite avide qui instrumentalise la religion.",
+          "Étape 2 (Subversion linguistique et tragique chez Kourouma) : par une langue française réinventée à partir du malinké et par la dérision du destin de Fama (prince déchu devenu « vautour » des funérailles), Kourouma fustige la brutalité des partis uniques et la confiscation des indépendances.",
+          "Étape 3 (Portée morale) : loin d'être un simple amusement, le rire satirique éveille l'esprit critique du lecteur et redonne voix aux laissés-pour-compte."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation littéraire (type BAC Sénégal) — Le roman : simple miroir du réel ou instrument de transformation de la société ?",
+        "enonce": "Sujet : Stendhal définissait le roman comme « un miroir qu'on promène le long d'un chemin ». Pourtant, de nombreux romanciers français et africains ne se contentent pas de refléter le monde tel qu'il est : ils cherchent à éveiller les consciences et à transformer la société.\nEn vous appuyant sur des œuvres romanesques précises (françaises et africaines), vous discuterez cette double vocation du roman.",
+        "corrige_etapes": [
+          "Problématique : Le roman doit-il se limiter à observer et refléter fidèlement la réalité sociale, ou sa grandeur réside-t-elle dans sa capacité à critiquer le réel pour ouvrir des chemins d'émancipation ?",
+          "Introduction rédigée : Genre le plus populaire depuis le XIXe siècle, le roman entretient un rapport privilégié avec la réalité humaine et sociale. Dans une formule célèbre du Rouge et le Noir, Stendhal le compare à « un miroir qu'on promène le long d'un chemin », suggérant que le romancier a d'abord pour tâche de refléter fidèlement son époque. Toutefois, de Zola à Sembène Ousmane, de Mariama Bâ à Aminata Sow Fall, l'histoire littéraire montre que le roman dépasse largement le simple constat pour dénoncer les injustices et interpeller la conscience collective. Dès lors, le roman est-il un simple miroir du réel ou un véritable instrument de transformation sociale ? Nous examinerons d'abord sa fonction mimétique et documentaire, avant de montrer comment il devient une arme critique et émancipatrice, pour enfin souligner que c'est par la force de la fiction et de l'art qu'il agit le plus durablement sur les esprits.",
+          "Axe I — Le roman comme miroir lucide des réalités sociales et psychologiques : (1) Le réalisme balzacien peint la société de la Restauration, ses milieux et le règne de l'argent (Le Père Goriot) ; (2) Flaubert scrute avec une précision clinique les désillusions de la province et de la conscience (Madame Bovary) ; (3) Le roman africain offre un témoignage irremplaçable sur les bouleversements historiques et culturels : le déchirement identitaire face à l'école coloniale dans L'Aventure ambiguë de Cheikh Hamidou Kane, ou le quotidien des femmes dakaroises dans Une si longue lettre de Mariama Bâ.",
+          "Axe II — Le roman comme instrument critique de prise de conscience et de changement : (1) Le roman social donne voix aux opprimés et dénonce l'exploitation : Émile Zola dans Germinal révèle la condition inhumaine des mineurs, et Sembène Ousmane dans Les Bouts de bois de Dieu célèbre la solidarité ouvrière et l'émancipation des femmes africaines ; (2) Le roman satirique postcolonial fustige la corruption et l'hypocrisie des élites : Aminata Sow Fall dans La Grève des bàttu et Ahmadou Kourouma dans Les Soleils des indépendances ; (3) Le roman féminin interroge les pesanteurs patriarcales et la polygamie (Mariama Bâ) pour défendre la dignité et la liberté individuelle.",
+          "Axe III — Synthèse : le pouvoir spécifique de la fiction : le roman ne transforme pas la société par des lois ni par des slogans, mais en modifiant le regard du lecteur par l'émotion, l'empathie et l'art du récit. Même le « miroir » stendhalien n'est jamais neutre : choisir ce que l'on montre, c'est déjà juger le monde et inviter à le changer.",
+          "Conclusion rédigée : Ainsi, opposer la fonction de miroir et la vocation transformatrice du roman serait artificiel. En reflétant avec lucidité les contradictions d'une époque — qu'il s'agisse de la misère ouvrière chez Zola, de la lutte anticoloniale chez Sembène Ousmane ou des combats des femmes chez Mariama Bâ —, le romancier oblige la société à se regarder en face. Par la puissance de l'imaginaire et la richesse de ses personnages, le roman demeure l'un des plus sûrs vecteurs d'éveil critique et de progrès humain."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire composé (type BAC Sénégal) — Mariama Bâ, Une si longue lettre (1979)",
+        "enonce": "Texte support (extrait adapté de l'ouverture) :\n« Aïssatou,\nJ'ai reçu ton mot. En guise de réponse, j'ouvre ce cahier, point d'appui dans mon désarroi : notre longue pratique m'a enseigné que la confidence noie la douleur.\nTon existence dans ma vie n'est point hasard. Nos grand-mères dont les concessions étaient séparées par une tapade échangeaient journellement des messages. Nos mères se disputaient la garde de nos oncles et tantes. Nous, nous avons usé pagnes et sandales sur le même chemin caillouteux de l'école coranique. Nous avons enfoui, dans les mêmes trous, nos dents de lait, en implorant Fée-Souris de nous les restituer plus belles.\nSi les rêves meurent en traversant les ans et les réalités, je garde intacts mes souvenirs, sel de ma mémoire. »\n(Mariama Bâ, Une si longue lettre, Nouvelles Éditions Africaines, 1979.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment l'écriture épistolaire remplit une fonction thérapeutique face au deuil tout en célébrant une amitié féminine enracinée dans la mémoire culturelle sénégalaise.",
+        "corrige_etapes": [
+          "Introduction : Présentation de Mariama Bâ et de l'importance d'Une si longue lettre (1979), œuvre fondatrice de la littérature féminine sénégalaise. Situation de l'extrait : incipit du roman où Ramatoulaye, frappée par la mort soudaine de son mari Modou Fall, entame une longue lettre-journal adressée à sa meilleure amie Aïssatou. Projet de lecture : montrer comment cet incipit fait de l'écriture épistolaire un refuge contre la souffrance et un hymne à une amitié intergénérationnelle.",
+          "Axe I — Une écriture épistolaire à valeur cathartique et thérapeutique : (1) L'adresse directe et intime dès le premier mot (« Aïssatou ») et l'échange réciproque (« J'ai reçu ton mot. En guise de réponse... ») installent immédiatement le pacte épistolaire ; (2) Les métaphores du soutien et de l'apaisement (« ce cahier, point d'appui dans mon désarroi », « la confidence noie la douleur ») montrent que l'écriture permet de survivre au choc du veuvage et de la trahison conjugale ; (3) Le rythme mesuré et sentencieux de la dernière phrase (« Si les rêves meurent... je garde intacts mes souvenirs, sel de ma mémoire ») oppose la fragilité des illusions à la permanence vitale de la mémoire (« sel » = ce qui conserve et donne saveur).",
+          "Axe II — La célébration d'une amitié féminine enracinée dans l'enfance et la tradition sénégalaise : (1) La profondeur généalogique du lien : trois générations se succèdent dans une progression ternaire et anaphorique (« Nos grand-mères... Nos mères... Nous, nous... »), prouvant que leur amitié « n'est point hasard » ; (2) L'ancrage culturel concret dans le Sénégal traditionnel (« concessions », « tapade », « pagnes et sandales », « école coranique », rituel enfantin de « Fée-Souris » pour les dents de lait) qui confère au texte authenticité et tendresse nostalgique ; (3) Le parallélisme « sur le même chemin caillouteux... dans les mêmes trous » souligne l'identité de destin initiale des deux amies, avant que la vie adulte ne les sépare.",
+          "Conclusion : Synthèse montrant que cet incipit pose déjà les fondations du roman : une parole féminine lucide, pudique et enracinée qui trouve dans l'écriture et la solidarité féminine la force de traverser les épreuves. Ouverture possible vers L'Aventure ambiguë de Cheikh Hamidou Kane pour le thème du souvenir de l'école coranique, ou vers La Grève des bàttu d'Aminata Sow Fall pour la force des figures féminines sénégalaises."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel critique littéraire a formalisé la notion de polyphonie romanesque ?",
+        "question": "Quelle distinction fondamentale la narratologie établit-elle ?",
         "options": [
-          "Roland Barthes",
-          "Mikhaïl Bakhtine",
-          "Gérard Genette",
-          "Philippe Lejeune"
+          "Entre le roman et le poème uniquement",
+          "Entre l'auteur (personne réelle), le narrateur (instance qui raconte) et le personnage",
+          "Entre les chapitres pairs et impairs",
+          "Entre les phrases courtes et les phrases longues"
         ],
         "correctIndex": 1,
-        "explanation": "Mikhaïl Bakhtine est le théoricien de la polyphonie et du dialogisme dans l'analyse du roman, notamment à propos de l'œuvre de Dostoïevski."
+        "explanation": "Même dans un roman à la première personne, le narrateur est une création littéraire distincte de l'auteur réel."
       },
       {
-        "question": "Comment qualifie-t-on une focalisation où le narrateur en sait moins que les personnages et se limite aux faits extérieurs ?",
+        "question": "Dans quelle focalisation le narrateur connaît-il les pensées secrètes, le passé et l'avenir de tous les personnages ?",
         "options": [
-          "Focalisation zéro",
-          "Focalisation interne",
           "Focalisation externe",
-          "Focalisation omnisciente"
+          "Focalisation interne",
+          "Focalisation zéro (omnisciente)",
+          "Focalisation épistolaire"
         ],
         "correctIndex": 2,
-        "explanation": "La focalisation externe se caractérise par la neutralité de la description, semblable à l'objectif d'une caméra."
+        "explanation": "En focalisation zéro, le narrateur surplombe son univers romanesque (Narrateur > Personnages)."
       },
       {
-        "question": "Quel auteur incarne le mouvement naturaliste en France au XIXe siècle ?",
+        "question": "Comment appelle-t-on un retour en arrière dans la chronologie du récit ?",
         "options": [
-          "Honoré de Balzac",
-          "Albert Camus",
-          "Émile Zola",
-          "Gustave Flaubert"
+          "Une prolepse",
+          "Une analepse",
+          "Une ellipse",
+          "Une pause"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'analepse (flash-back) évoque un événement antérieur au moment présent du récit ; la prolepse anticipe un événement futur."
+      },
+      {
+        "question": "Quel romancier français est le maître du discours indirect libre dans Madame Bovary (1857) ?",
+        "options": [
+          "Gustave Flaubert",
+          "Victor Hugo",
+          "Jean-Jacques Rousseau",
+          "Albert Camus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Flaubert utilise magistralement le discours indirect libre pour faire entendre les illusions d'Emma Bovary avec une distance ironique."
+      },
+      {
+        "question": "Quel courant littéraire Émile Zola fonde-t-il avec le cycle des Rougon-Macquart (dont Germinal) ?",
+        "options": [
+          "Le romantisme",
+          "Le surréalisme",
+          "Le naturalisme",
+          "Le classicisme"
         ],
         "correctIndex": 2,
-        "explanation": "Émile Zola est le chef de file du naturalisme, appliquant la méthode expérimentale et l'étude des tares héréditaires au roman."
+        "explanation": "Le naturalisme prolonge le réalisme en intégrant l'observation scientifique, l'hérédité et le déterminisme du milieu social."
       },
       {
-        "question": "Quelle œuvre majeure de Cheikh Hamidou Kane aborde le dilemme de l'acculturation et de l'école occidentale ?",
+        "question": "Quel personnage de L'Aventure ambiguë (Cheikh Hamidou Kane) décide d'envoyer les enfants diallobé à l'école coloniale pour apprendre « l'art de vaincre sans avoir raison » ?",
         "options": [
+          "Le Maître Thierno",
+          "La Grande Royale",
+          "Le Chevalier",
+          "Le Fou"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Grande Royale, sœur du chef des Diallobé, fait preuve d'un pragmatisme tragique en poussant son peuple vers l'école étrangère."
+      },
+      {
+        "question": "Quel est le véritable protagoniste des Bouts de bois de Dieu (1960) de Sembène Ousmane ?",
+        "options": [
+          "Un prince solitaire en exil",
+          "Le peuple collectif des cheminots et des femmes en grève sur la ligne Dakar-Niger",
+          "Un gouverneur colonial français",
+          "Un étudiant à Paris"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sembène Ousmane construit un roman choral où la masse des cheminots et des femmes (Penda, Ramatoulaye, Maimouna) forme le héros collectif."
+      },
+      {
+        "question": "Dans La Grève des bàttu (1979) d'Aminata Sow Fall, pourquoi la grève des mendiants bloque-t-elle l'ambition politique de Mour Ndiaye ?",
+        "options": [
+          "Parce que les mendiants bloquent les trains",
+          "Parce qu'il a besoin d'eux pour distribuer le sacrifice prescrit par son marabout afin d'accéder à la vice-présidence",
+          "Parce que les mendiants se présentent aux élections",
+          "Parce qu'ils refusent de payer l'impôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "La satire d'Aminata Sow Fall montre que les riches et les puissants dépendent spirituellement et socialement des pauvres qu'ils méprisent."
+      },
+      {
+        "question": "Comment réagissent respectivement Aïssatou et Ramatoulaye face à la polygamie dans Une si longue lettre (Mariama Bâ) ?",
+        "options": [
+          "Elles acceptent toutes les deux sans rien dire",
+          "Aïssatou divorce et part aux États-Unis ; Ramatoulaye choisit de rester fidèle à son foyer tout en souffrant dignement",
+          "Elles quittent toutes les deux le Sénégal ensemble",
+          "Ramatoulaye divorce immédiatement et Aïssatou reste"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mariama Bâ confronte deux réponses féminines dignes et réfléchies face à la même blessure conjugale."
+      },
+      {
+        "question": "Quel roman d'Ahmadou Kourouma (1968) marque le tournant du désenchantement postcolonial et de la réinvention du français par la langue malinké ?",
+        "options": [
+          "L'Enfant noir",
           "Les Soleils des indépendances",
-          "L'Aventure ambigüe",
-          "Xala",
-          "Sous l'orage"
+          "Le Vieux Nègre et la Médaille",
+          "Karim"
         ],
         "correctIndex": 1,
-        "explanation": "L'Aventure ambigüe (1961) relate le parcours de Samba Diallo tiraillé entre la tradition dialectique africaine et la rationalité occidentale."
+        "explanation": "Les Soleils des indépendances raconte la déchéance du prince Fama Doumbouya dans une langue française rythmée par la syntaxe et les proverbes malinké."
       },
       {
-        "question": "Qu'est-ce qu'une analepse dans la structure temporelle d'un roman ?",
+        "question": "À quoi Stendhal compare-t-il le roman dans Le Rouge et le Noir ?",
         "options": [
-          "Une anticipation d'un événement futur",
-          "Un retour en arrière dans la chronologie de l'histoire",
-          "Une ellipse temporelle majeure",
-          "Une pause descriptive"
+          "À un palais de cristal",
+          "À un miroir qu'on promène le long d'un chemin",
+          "À un orchestre symphonique",
+          "À une lettre anonyme"
         ],
         "correctIndex": 1,
-        "explanation": "L'analepse est un saut en arrière qui éclaire le présent du récit par des éléments du passé."
+        "explanation": "Cette métaphore célèbre illustre l'ambition réaliste du roman de refléter aussi bien l'azur du ciel que la boue de la route."
       },
       {
-        "question": "Quel trait caractérise principalement le roman africain post-indépendance ?",
+        "question": "Que désigne le terme « bovarysme », inspiré du roman de Flaubert ?",
         "options": [
-          "L'apologie béate de la colonisation",
-          "Le repli sur le folklore pur et simple",
-          "La dénonciation des dictatures et de la corruption des élites locales",
-          "L'abandon total de la langue française"
+          "L'amour passionné du travail agricole",
+          "L'insatisfaction chronique née du décalage entre des rêves romanesques et une réalité médiocre",
+          "La critique des régimes politiques postcoloniaux",
+          "L'usage exclusif de la focalisation externe"
         ],
-        "correctIndex": 2,
-        "explanation": "Le roman post-indépendance est marqué par le désenchantement et la critique acerbe des dérives autocratiques des nouveaux régimes africains."
+        "correctIndex": 1,
+        "explanation": "Forgé par Jules de Gaultier à partir d'Emma Bovary, le bovarysme désigne la faculté de se concevoir autre qu'on n'est et la fuite dans l'illusion."
       }
     ],
     "fiche_memo": [
-      "Le narrateur n'est jamais l'auteur : distinction impérative entre instance réelle et instance textuelle.",
-      "Les trois types de focalisation : zéro (omnisciente), interne (filtrée par un personnage), externe (objective).",
-      "Le temps du roman se module par l'ellipse, le sommaire, la scène et la pause.",
-      "Le réalisme et le naturalisme du XIXe siècle font du roman un outil d'investigation sociale et scientifique.",
-      "L'évolution du roman africain : de la Négritude et de la contestation anticoloniale vers le roman des désenchantements post-indépendances.",
-      "L'hybridation stylistique : intégration des rythmes et proverbes vernaculaires dans la prose française par les auteurs africains.",
-      "La polyphonie : pluralité des voix et confrontation des visions du monde au sein d'une même structure romanesque."
+      "Narratologie : ne jamais confondre Auteur, Narrateur (hétérodiégétique ou homodiégétique) et Personnage.",
+      "Trois focalisations : zéro (omnisciente, N > P), interne (N = P), externe (caméra neutre, N < P).",
+      "Temporalité : ordre (analepse = retour en arrière, prolepse = anticipation) et vitesse (pause, scène, sommaire, ellipse).",
+      "Paroles rapportées : discours direct, indirect et discours indirect libre (fusion de la voix du narrateur et des pensées du personnage, maître : Flaubert).",
+      "Roman français du XIXe : réalisme social de Balzac (Le Père Goriot), réalisme ironique de Flaubert (Madame Bovary), naturalisme social et épique de Zola (Germinal).",
+      "Roman africain colonial : drame spirituel et acculturation chez Cheikh Hamidou Kane (L'Aventure ambiguë, 1961) ; épopée collective anticoloniale chez Sembène Ousmane (Les Bouts de bois de Dieu, 1960).",
+      "Roman africain postcolonial : désenchantement et langue réinventée chez Ahmadou Kourouma (Les Soleils des indépendances, 1968) ; satire sociale chez Aminata Sow Fall (La Grève des bàttu, 1979).",
+      "Voix féminine sénégalaise : Mariama Bâ (Une si longue lettre, 1979) utilise le roman épistolaire pour défendre la dignité, l'instruction et la liberté des femmes."
     ],
     "lexique": [
       {
+        "terme": "Narrateur",
+        "definition": "Instance fictive qui raconte l'histoire, distincte de l'auteur réel. Il peut être extérieur (hétérodiégétique) ou personnage (homodiégétique)."
+      },
+      {
         "terme": "Focalisation",
-        "definition": "Perspective narrative ou point de vue adopté par le narrateur pour raconter l'histoire."
+        "definition": "Point de vue adopté pour filtrer les informations du récit : zéro (omnisciente), interne (à travers un personnage) ou externe (observation neutre)."
       },
       {
-        "terme": "Polyphonie",
-        "definition": "Pluralité des voix et des consciences autonomes qui s'expriment dans un roman sans qu'une autorité unique n'impose sa vérité."
+        "terme": "Analepse / Prolepse",
+        "definition": "Anachronies narratives : l'analepse est un retour en arrière (souvenir), la prolepse est une anticipation d'un événement futur."
       },
       {
-        "terme": "Analepse",
-        "definition": "Figure de construction temporelle consistant à raconter un événement antérieur au moment présent de l'histoire."
+        "terme": "Ellipse narrative",
+        "definition": "Procédé qui consiste à passer sous silence une portion plus ou moins longue du temps de l'histoire pour accélérer le rythme."
       },
       {
-        "terme": "Prolepse",
-        "definition": "Anticipation narrative d'un événement ultérieur dans le déroulement du récit."
+        "terme": "Discours indirect libre",
+        "definition": "Manière de rapporter les paroles ou pensées d'un personnage sans guillemets ni verbe introducteur, en mêlant les temps du récit et l'expressivité du personnage."
+      },
+      {
+        "terme": "Réalisme",
+        "definition": "Mouvement du XIXe siècle (Balzac, Stendhal, Flaubert) qui vise à représenter fidèlement la société contemporaine, ses milieux et ses conflits."
       },
       {
         "terme": "Naturalisme",
-        "definition": "Mouvement littéraire du XIXe siècle prolongeant le réalisme en soumettant les personnages aux lois de la biologie, de l'hérédité et du milieu social."
+        "definition": "Prolongement du réalisme théorisé par Émile Zola, intégrant l'observation documentaire, l'hérédité et le déterminisme social."
       },
       {
-        "terme": "Hybridation",
-        "definition": "Procédé stylistique par lequel un auteur métisse la langue française avec les structures syntaxiques et lexicales des langues africaines locales."
+        "terme": "Bovarysme",
+        "definition": "État d'insatisfaction douloureuse causé par le décalage entre les rêves romanesques d'un personnage et la médiocrité du réel (d'après Madame Bovary)."
+      },
+      {
+        "terme": "Roman épistolaire",
+        "definition": "Roman composé d'une ou plusieurs lettres échangées entre personnages (ex. Une si longue lettre de Mariama Bâ)."
+      },
+      {
+        "terme": "Acculturation",
+        "definition": "Processus de transformation et parfois de déchirement identitaire né de la rencontre inégale entre deux cultures, au cœur de L'Aventure ambiguë."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Narratologie",
+        "front": "Comment distinguer focalisation zéro, interne et externe ?",
+        "back": "Zéro (omnisciente) : le narrateur sait tout (N > P). Interne : on perçoit par la conscience d'un personnage (N = P). Externe : observation neutre de l'extérieur (N < P)."
+      },
+      {
+        "tag": "Style romanesque",
+        "front": "Qu'est-ce que le discours indirect libre et quel effet produit-il chez Flaubert ?",
+        "back": "Il rapporte les pensées d'un personnage sans guillemets ni verbe introducteur, en gardant les temps du récit (imparfait) et les exclamations du personnage, créant empathie ou ironie."
+      },
+      {
+        "tag": "Roman français",
+        "front": "Qu'est-ce qui distingue le naturalisme de Zola (Germinal) du réalisme de Balzac (Le Père Goriot) ?",
+        "back": "Zola ajoute au réalisme balzacien une méthode quasi scientifique fondée sur l'enquête documentaire, le déterminisme du milieu prolétarien et l'hérédité."
+      },
+      {
+        "tag": "Roman sénégalais",
+        "front": "Quel dilemme tragique incarne Samba Diallo dans L'Aventure ambiguë de Cheikh Hamidou Kane ?",
+        "back": "Le déchirement entre la spiritualité traditionnelle du Foyer Ardent (école coranique) et le rationalisme matérialiste de l'école occidentale coloniale."
+      },
+      {
+        "tag": "Roman engagé",
+        "front": "Quel rôle jouent les femmes dans Les Bouts de bois de Dieu de Sembène Ousmane ?",
+        "back": "Penda, Ramatoulaye et Maimouna passent de la sphère domestique à l'action politique décisive, incarnant par la marche de Thiès à Dakar la force vitale de la grève."
+      },
+      {
+        "tag": "Postcolonial",
+        "front": "Quelle satire porte La Grève des bàttu d'Aminata Sow Fall ?",
+        "back": "En mettant les mendiants de Dakar en grève, elle dénonce l'hypocrisie des puissants (Mour Ndiaye) qui méprisent les pauvres tout en ayant besoin d'eux pour acheter leur réussite par l'aumône."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Chapitre approfondi sur l'esthétique du roman français et africain, couvrant les outils d'analyse narrative (narrateur, focalisation, temps), le roman social et polyphonique, ainsi que l'évolution historique de la prose africaine de la contestation anticoloniale aux désenchantements post-indépendances."
+    }
   },
   {
     "id": "tle-fr-04-theatre-oeuvres",
@@ -36941,217 +37593,441 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 4,
     "titre_chapitre": "Esthétique des genres : le théâtre (français et africain)",
     "duree_heures": 6,
+    "partie": "Partie I — Mouvements et esthétique des genres",
+    "resume_court": "Art double du texte et de la représentation, le théâtre obéit aux lois de la double énonciation et du conflit dramatique. Ce chapitre étudie les codes dramaturgiques, la tradition française (Molière, Racine, drame romantique, absurde) et la vitalité du théâtre négro-africain et antillais (Aimé Césaire, Cheik Aliou Ndao, Marouba Fall).",
     "objectifs_pedagogiques": [
-      "Maitriser les codes de l'ecriture dramatique (didascalies, tirade, stichomythie, quiproquo)",
-      "Distinguer theatre classique (regle des trois unites, Moliere, Racine) et theatre contemporain/absurde",
-      "Decouvrir les grandes figures du theatre africain (Aime Cesaire, Cheik Aliou Ndao, Guillaume Oyono Mbia)"
+      "Maîtriser les codes spécifiques de l'écriture théâtrale : double énonciation, didascalies, tirade, monologue, aparté, stichomythie, quiproquo et ironie dramatique",
+      "Distinguer les grandes esthétiques du théâtre français : tragédie classique (Racine), comédie de mœurs (Molière), drame romantique (Hugo) et théâtre de l'absurde (Beckett, Ionesco)",
+      "Analyser les formes et les enjeux du théâtre africain et antillais : théâtre historique et héroïque (Cheik Aliou Ndao, Aimé Césaire), satire sociale (Marouba Fall, Guillaume Oyono Mbia) et intégration de l'oralité",
+      "Mobiliser la culture théâtrale dans une dissertation littéraire et un commentaire composé conformes au Baccalauréat sénégalais (séries L et S)"
     ],
     "prerequis": [
-      "Connaissance des genres litteraires fondamentaux",
-      "Notions de base sur la enonce et la communication litteraire",
-      "Lecture d'œuvres integrales au programme de premiere"
+      "Distinction fondamentale entre texte narratif (roman) et texte dialogué destiné à la scène (théâtre)",
+      "Connaissance des principaux registres littéraires (comique, tragique, pathétique, satirique, épique)",
+      "Repères historiques sur le XVIIe siècle français et sur la décolonisation et l'histoire précoloniale ouest-africaine"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu'appelle-t-on la « double énonciation » au théâtre ?",
+        "options": [
+          "Le fait qu'un acteur répète deux fois chaque réplique",
+          "Le fait que toute parole sur scène s'adresse à la fois à un autre personnage (niveau interne) et au public dans la salle (niveau externe)",
+          "L'alternance entre vers et prose dans une même pièce",
+          "Le dialogue entre le metteur en scène et le décorateur"
+        ],
+        "correctIndex": 1,
+        "explanation": "La double énonciation est la loi fondatrice du théâtre : le dramaturge parle au public à travers le dialogue des personnages sur scène."
+      },
+      {
+        "question": "Quelle pièce de Cheik Aliou Ndao (1967) met en scène la résistance digne du dernier Bourba du Djolof face à la conquête coloniale française ?",
+        "options": [
+          "La Tragédie du roi Christophe",
+          "L'Exil d'Albouri",
+          "Le Cid",
+          "Trois Prétendants... un mari"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'Exil d'Albouri (1967) de l'écrivain sénégalais Cheik Aliou Ndao célèbre le choix héroïque du roi Albouri Ndiaye de partir en exil plutôt que de se soumettre."
+      },
+      {
+        "question": "Quel procédé dramatique consiste en un échange rapide de répliques très brèves (souvent vers pour vers) qui intensifie un affrontement verbal ?",
+        "options": [
+          "La tirade",
+          "La stichomythie",
+          "Le monologue délibératif",
+          "La didascalie"
+        ],
+        "correctIndex": 1,
+        "explanation": "La stichomythie crée un duel verbal haletant, fréquent dans les scènes de conflit chez Racine, Corneille ou Cheik Aliou Ndao."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Specificite du texte de theatre : la double enonciation et les codes dramatiques",
+        "titre": "1. Spécificité du texte théâtral : double énonciation, parole et mise en scène",
         "explication_complete": [
-          "Le texte de theatre se caracterise d'emblee par sa double enonciation dramaturgique. Contrairement au roman ou a la poesie qui etablissent un pacte de communication lineaire entre l'auteur et le lecteur, le texte dramatique est concu pour etre joue. Il implique un emetteur premier (l'auteur), un emetteur second (les personnages sur scene) qui s'adressent a des destinataires internes (les autres personnages) et externes (le public dans la salle).",
-          "Cette specificite textuelle impose l'utilisation d'outils scripturaux particuliers que sont le dialogue et les didascalies. Le dialogue porte l'action, developpe les conflits et revele la psychologie des protagonistes. Les didascalies, quant a elles, constituent le paratexte scènique : elles renseignent sur les gestes, les deplacements, les tons et les décors, guidant la mise en scene tout en offrant au lecteur des cles d'interpretation essentielles.",
-          "Parmi les formes d'echange verbal, la tirade se distingue par sa longueur et sa charge emotionnelle ou argumentative, permettant a un personnage d'exposer une pensee complexe sans interruption. A l'oppose, la stichomythie accelere le rythme du dialogue par l'alternance de vers ou de repliques tres courtes, creant une tension dramatique maximale semblable a un duel verbal."
+          "Contrairement au roman qui passe par la médiation d'un narrateur, le théâtre est un art double : à la fois texte littéraire et spectacle vivant destiné à être incarné sur scène par des comédiens devant un public. Cette nature scénique fonde la loi de la double énonciation : chaque réplique prononcée par un personnage est reçue simultanément par son interlocuteur sur scène (circuit interne) et par les spectateurs dans la salle (circuit externe). C'est cette double adresse qui rend possibles l'ironie dramatique (le spectateur possède une information que le personnage ignore, créant tension tragique ou comique) et l'aparté (parole dite à part, censée être entendue du seul public).",
+          "Le texte théâtral se compose de deux strates indissociables : les répliques (le texte dit) et les didascalies (le texte non dit, imprimé en italique : noms des personnages, décors, costumes, gestes, intonations, déplacements). Loin d'être de simples notes techniques, les didascalies portent une charge psychologique et symbolique capitale, notamment dans le théâtre moderne et africain où elles décrivent les rythmes de tam-tam, les chants, les lumières et les postures royales.",
+          "Les formes de la parole dramatique reflètent les rapports de force entre les personnages. La tirade est une longue réplique ininterrompue où un personnage développe une argumentation, une passion ou un récit décisif (ex. le récit de Théramène dans Phèdre, ou les discours souverains d'Albouri et de Christophe). Le monologue permet à un personnage seul en scène d'exprimer son dilemme intérieur ou sa souffrance. À l'inverse, la stichomythie (enchaînement rapide de répliques brèves, vers contre vers) accélère brutalement le rythme comme un duel à l'épée.",
+          "L'architecture dramatique traditionnelle s'organise autour d'une exposition (qui informe le public du lieu, des personnages et de la crise naissante sans artificialité), d'un nœud (l'obstacle ou le conflit central), de péripéties (rebondissements, coups de théâtre, quiproquos) et d'un dénouement (heureux dans la comédie, funeste ou sacrificiel dans la tragédie). Au théâtre, « parler, c'est agir » : la parole est une force performative qui fait basculer les destins."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La double enonciation theatrale",
-            "contenu": "Tout enonce prononce sur scene possede deux destinateurs et deux destinataires simultanes : le niveau interne (personnage a personnage) et le niveau externe (acteur au public)."
+            "titre": "Les quatre ressorts du comique (utiles pour Molière et Marouba Fall)",
+            "contenu": "1. Comique de mots (jeux de mots, répétitions, jargon). 2. Comique de gestes (coups de bâton, mimiques, chutes). 3. Comique de situation (quiproquo, personnage caché sous une table comme Orgon dans Tartuffe, arroseur arrosé). 4. Comique de caractère (obsession ridicule d'un vice : avarice d'Harpagon, hypocrisie de Tartuffe, vanité politique)."
           },
           {
             "type": "METHODE",
-            "titre": "Analyser une didascalie dans l'explication de texte",
-            "contenu": "Ne jamais ignorer les didascalies. Il faut les analyser comme des indices psychologiques ou symboliques qui eclairent la replique qui precede ou qui suit, et non comme de simples elements techniques."
+            "titre": "Commenter une scène de théâtre au Baccalauréat",
+            "contenu": "Ne lisez jamais une scène de théâtre comme un texte plat : visualisez toujours le plateau ! Interrogez-vous sur : 1. Le rapport de force (qui domine la parole ? longueur des répliques ? interruptions ?). 2. Le jeu scénique indiqué par les didascalies. 3. L'effet sur le spectateur (double énonciation, ironie dramatique, catharsis ou rire critique)."
           }
         ],
-        "formules": [
-          "Communication theatrale = Auteur -> [Acteur/Personnage -> Personnage] -> Public"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Du theatre classique europeen au bouleversement des formes",
+        "titre": "2. Le théâtre français : de la rigueur classique aux ruptures modernes",
         "explication_complete": [
-          "Le theatre classique francais du XVIIe siecle, illustre par des maitres comme Moliere dans le registre comique et Racine dans le registre tragique, obeit a des regles strictes destinees a produire l'illusion comique ou tragique. La plus celebre demeure la regle des trois unites : l'unite de temps (l'action doit se derouler en vingt-quatre heures maximum), l'unite de lieu (un decor unique pour toute la piece) et l'unite d'action (une seule intrigue principale sans episodes secondaires superflus).",
-          "Cette esthetique de la mesure et de la vraisemblance vise a susciter la catharsis, c'est-a-dire la purgation des passions du spectateur par la pitié et la terreur dans la tragedie, ou la correction des mœurs par le rire dans la comedie. Les bienséances interdisent par ailleurs de representer la violence physique sur scene.",
-          "Au XXe siecle, le theatre rompt radicalement avec ces canons traditionnels. Avec le theatre de l'absurde (Beckett, Ionesco), l'intrigue se disloque, le langage perd sa fonction communicative et l'homme fait face au vide de son existence. Cette evolution montre que le genre dramatique est en perpetuel renouvellement, s'adaptant aux crises de la conscience humaine."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "La regle des trois unites",
-            "contenu": "Temps (24h), Lieu (espace unique), Action (intrigue centrale unique) : le triptyque fondateur de la tragedie classique francaise."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Confondre comique et burlesque",
-            "contenu": "Le theatre classique de Moliere utilise des registres varies (comique de geste, de mots, de situation, de caractere) qui servent une visee morale, contrairement au simple divertissement farceur."
-          }
-        ],
-        "formules": [
-          "Catharsis = Purgation des passions par la pitié et la terreur"
-        ]
-      },
-      {
-        "titre": "3. Le theatre africain : entre tradition orale, tribunal et memoire collective",
-        "explication_complete": [
-          "Le theatre africain francophone n'est pas une simple imitation du modele occidental ; il plonge ses racines dans les traditions orales du continent, les rituels, les contes et les spectacles des griots. Il remplit d'emblee une fonction sociale et politique majeure : il est a la fois le tribunal ou l'on juge les tares de la societe contemporaine et la memoire qui preserve l'identite culturelle.",
-          "Aime Cesaire, figure majeure de la negritude, utilise le theatre comme une arme politique anti-coloniale (Une tempete, La Tragedie du roi Christophe), relecture de l'histoire pour questionner la liberte et l'alienation. Au Senegal, Cheik Aliou Ndao, dans L'Exil de Albouri, revisite l'epopee du Jolof face a la penetration coloniale pour exalter la dignite souveraine et la resistance face a la compromission.",
-          "D'autres auteurs, comme Guillaume Oyono Mbia au Cameroun, privilegient la satire sociale et l'ironie pour depeindre les travers de la bureaucracy post-coloniale et les chocs culturels entre tradition et modernite urbaine, demontrant la plasticite remarquable du genre dramatique en Afrique."
+          "Au XVIIe siècle, le théâtre classique français codifie rigoureusement la scène sous l'influence d'Aristote et de Nicolas Boileau (L'Art poétique, 1674). La règle des trois unités exige « qu'en un lieu, en un jour, un seul fait accompli / Tienne jusqu'à la fin le théâtre rempli » (unité d'action, de temps — 24 heures — et de lieu). S'y ajoutent la vraisemblance (l'action doit paraître crédible) et la bienséance (interdiction de montrer sur scène la violence sanglante, la mort ou l'indécence, remplacées par le récit). La tragédie classique vise la catharsis : en inspirant « terreur et pitié » face à des héros nobles écrasés par la fatalité ou la passion, elle purifie les passions du spectateur.",
+          "Deux géants incarnent les deux versants du classicisme. Jean Racine porte la tragédie à sa perfection psychologique et musicale : dans Andromaque (1667) et surtout Phèdre (1677), la fatalité n'est plus seulement divine mais intérieure — la passion coupable dévore l'héroïne dans la splendeur limpide de l'alexandrin. Pierre Corneille, avant lui (Le Cid, 1637 ; Horace), avait illustré le dilemme héroïque entre l'amour et l'honneur. De son côté, Molière élève la comédie au rang de grande œuvre morale et sociale : fidèle à la devise castigat ridendo mores (« corriger les mœurs par le rire »), il démasque l'hypocrisie religieuse (Tartuffe, 1664), le libertinage aristocratique (Dom Juan, 1665) et la tyrannie de l'argent (L'Avare, 1668).",
+          "Au XIXe siècle, le drame romantique — théorisé par Victor Hugo dans la célèbre Préface de Cromwell (1827) et mis en œuvre dans Hernani (1830) et Ruy Blas (1838) — brise le carcan classique : il abolit les unités de temps et de lieu, revendique le mélange des genres et des registres (le sublime et le grotesque) et ouvre largement la scène à l'Histoire et au peuple.",
+          "Au XXe siècle, après les traumatismes des deux guerres mondiales, le théâtre de l'absurde (Samuel Beckett, En attendant Godot, 1953 ; Eugène Ionesco, La Cantatrice chauve, 1950 ; Rhinocéros, 1959) dynamite l'intrigue, la psychologie et le langage lui-même pour refléter le non-sens de la condition humaine et la menace du conformisme totalitaire. Parallèlement, des dramaturges comme Jean Anouilh (Antigone) ou Jean-Paul Sartre (Les Mains sales) font de la scène un lieu de débat philosophique et politique sur la liberté."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "La fonction tribunicienne du theatre africain",
-            "contenu": "Dans 'L'Exil de Albouri' de Cheik Aliou Ndao, la scene du choix de l'exil plutot que de la soumission fonctionne comme un tribunal de l'histoire ou le heroisme traditionnel interroge les independances africaines contemporaines."
+            "titre": "Plaire et instruire chez Molière : l'exemple de Tartuffe (1664)",
+            "contenu": "Dans la célèbre scène de la table (acte IV, scène 5), Elmire cache son mari crédule Orgon sous la table pour lui faire entendre les avances hypocrites du faux dévot Tartuffe. La situation est irrésistiblement comique (quiproquo, gestes, toux d'Elmire), mais la portée est gravement satirique : Molière dénonce les imposteurs qui instrumentalisent la religion pour s'emparer des biens et du pouvoir."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre tragique et pathétique",
+            "contenu": "Le pathétique cherche à émouvoir et à faire pleurer devant une souffrance humaine. Le tragique implique en plus le sentiment d'une fatalité inéluctable (destin, passion irrésistible, devoir historique) qui écrase un héros lucide malgré sa grandeur morale (ex. Phèdre chez Racine, le roi Christophe chez Césaire)."
           }
         ],
-        "formules": [
-          "Theatre africain = Tradition orale + Conscience politique + Memoire collective"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Le théâtre historique africain et antillais : mémoire, pouvoir et tragédie",
+        "explication_complete": [
+          "En Afrique, le théâtre contemporain s'enracine dans des pratiques spectaculaires anciennes (veillées de contes mimés, cérémonies masquées, performances des griots, kotéba malien) où la frontière entre acteurs et spectateurs est poreuse et où parole, chant, danse et percussion forment un art total. À partir des années 1930 (théâtre de l'École normale William-Ponty à Gorée puis Sébikotane) et surtout après les indépendances de 1960, le théâtre francophone noir connaît un essor prodigieux, dominé d'abord par le théâtre historique et politique.",
+          "En 1963, Aimé Césaire publie La Tragédie du roi Christophe, chef-d'œuvre incontournable du programme de Terminale au Sénégal. Inspirée de l'histoire réelle d'Henri Christophe, ancien esclave devenu roi du nord d'Haïti après l'indépendance de 1804, la pièce interroge le défi vertigineux de la décolonisation. Obsédé par la volonté de hisser son peuple humilié au niveau des grandes nations et de bâtir la gigantesque Citadelle Laferrière, Christophe bascule peu à peu de l'héroïsme bâtisseur à la tyrannie implacable, s'aliénant son propre peuple jusqu'au suicide final. Césaire y mêle le souffle de la tragédie shakespearienne et grecque, l'humour populaire haïtien, les chants vaudous et un langage poétique incandescent pour méditer sur les dérives du pouvoir postcolonial.",
+          "Au Sénégal, Cheik Aliou Ndao fonde le grand théâtre historique national avec L'Exil d'Albouri (1967, Prix du Festival panafricain d'Alger). La pièce met en scène le dernier Bourba (roi) du Djolof, Albouri Ndiaye, confronté en 1890 à l'avancée des troupes coloniales françaises. Face au prince Beuleup qui prône la soumission réaliste, Albouri choisit l'exil volontaire vers l'Est pour poursuivre la résistance et sauver l'honneur de son peuple : « L'exil n'est pas la fuite ! » L'œuvre intègre magistralement le griot Samba, gardien de la mémoire et conscience chorale, les proverbes wolofs transposés en français et un souffle épique qui réhabilite les héros de la résistance africaine.",
+          "Cette veine historique et tragique, illustrée aussi par Bernard Dadié, Seydou Badian (La Mort de Chaka) ou Marouba Fall (Chaka ou le roi visionnaire), ne relève pas d'une simple nostalgie du passé : elle offre aux citoyens africains contemporains un miroir critique pour réfléchir au sens de la souveraineté, du courage politique et de la responsabilité des dirigeants."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "L'esthétique du théâtre total africain",
+            "contenu": "Contrairement au théâtre classique européen centré sur le seul texte parlé et la séparation scène/salle, le théâtre négro-africain (Césaire, Cheik Aliou Ndao, Marouba Fall) associe intimement le verbe dramatique, la figure du griot ou du chœur, la musique (tam-tam, kora), le chant, la danse et la participation directe du public."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Le sens tragique de La Tragédie du roi Christophe (Aimé Césaire)",
+            "contenu": "Christophe n'est pas un tyran vulgaire : son drame est authentiquement tragique parce qu'il veut sincèrement la grandeur de son peuple noir (« À nous la revanche ! »), mais qu'il prétend imposer la liberté par la contrainte brutale, oubliant le rythme humain de son peuple. La Citadelle devient à la fois le monument de son orgueil (hybris) et son tombeau."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Satire sociale et théâtre contemporain africain : rire pour éveiller les consciences",
+        "explication_complete": [
+          "À côté de la tragédie historique, le théâtre africain développe une brillante tradition de comédie satirique héritière à la fois de Molière et de la verve ironique des conteurs traditionnels. Son objectif est clair : utiliser le rire populaire pour dénoncer les travers sociaux, le conflit entre tradition et modernité, le clientélisme politique, la corruption et les abus de pouvoir.",
+          "Au Sénégal, le dramaturge Marouba Fall occupe une place essentielle dans ce paysage théâtral contemporain. Dans des pièces engagées et incisives comme Adja Militante du G.R.A.S. (1985) ou Le Retour de l'immigré, il brosse avec un humour acéré le portrait des dérives politiciennes, du populisme, du goût ostentatoire pour l'argent facile et de l'exploitation de la crédulité populaire. En donnant la parole à des personnages hauts en couleur ancrés dans la réalité dakaroise, Marouba Fall prolonge la mission civique de Molière : corriger les mœurs de la cité postcoloniale par la lucidité du rire.",
+          "À l'échelle du continent, Guillaume Oyono Mbia (Trois Prétendants... un mari, 1964) connaît un immense succès en tournant en dérision la vénalité de la dot et l'hypocrisie des notables villageois face à la jeune Juliette qui refuse d'être vendue au plus offrant. De son côté, le Congolais Sony Labou Tansi ou le Burkinabè Jean-Pierre Guingané renouvellent la scène africaine par la farce politique, le grotesque et le théâtre-forum destiné à faire débattre directement les communautés.",
+          "Qu'il fasse pleurer devant la chute d'un souverain (Racine, Césaire, Ndao) ou rire devant la bêtise d'un imposteur (Molière, Marouba Fall, Oyono Mbia), le théâtre demeure le lieu démocratique par excellence où une société se rassemble pour se regarder, se juger et inventer son avenir."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Croiser théâtre français et théâtre africain en dissertation",
+            "contenu": "Pour un sujet sur la fonction morale ou politique du théâtre, créez des passerelles fécondes : rapprochez la satire de l'hypocrisie chez Molière (Tartuffe) de la satire politique chez Marouba Fall (Adja Militante du G.R.A.S.) ou sociale chez Oyono Mbia ; rapprochez la grandeur tragique et l'hybris chez Racine ou Corneille de La Tragédie du roi Christophe de Césaire et de L'Exil d'Albouri de Cheik Aliou Ndao."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Les grandes missions du théâtre",
+            "contenu": "1. Divertir et émouvoir (plaisir du spectacle, rire, catharsis). 2. Instruire et corriger les mœurs (Molière, Marouba Fall, Oyono Mbia). 3. Éveiller la conscience historique et politique (Césaire, Cheik Aliou Ndao, Victor Hugo, Sartre)."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des didascalies et de la double enonciation",
-        "enonce": "Soit l'extrait suivant d'une piece contemporaine : '(Le personnage se tourne brusquement vers le public, l'air defiant) Vous croyez que tout est joue ? Attendez la suite.' Analysez la portee de la didascalie et montrez comment s'exerce la double enonciation.",
+        "titre": "Repérer les codes dramaturgiques dans une scène classique",
+        "enonce": "Analysez ce bref échange tiré du Cid (Pierre Corneille, acte II, scène 2, affrontement entre Rodrigue et le Comte Don Gomès) :\nLE COMTE : « Sais-tu bien qui je suis ? »\nRODRIGUE : « Oui ; tout autre que moi / Au seul bruit de ton nom pourrait trembler d'effroi. »\nLE COMTE : « Sais-tu que ce vieillard fut la même vertu, / La vaillance et l'honneur de son temps ? Le sais-tu ? »\nRODRIGUE : « Peut-être. »\nLE COMTE : « Cette ardeur que dans les yeux je porte, / Sais-tu que c'est son sang ? Le sais-tu ? »\nRODRIGUE : « Que m'importe ? »\n1. Quel procédé rythmique caractérise cet échange ?\n2. Comment évolue le rapport de force à travers la longueur et le ton des répliques ?\n3. En quoi la parole prépare-t-elle ici l'action ?",
         "corrige_etapes": [
-          "Etape 1 : Relever la didascalie 'se tourne brusquement vers le public, l'air defiant' qui indique la posture physique et psychologique de l'acteur.",
-          "Etape 2 : Identifier l'adresse directe au public, brisant le quatrieme mur theatral.",
-          "Etape 3 : Montrer la double enonciation : le personnage parle aux spectateurs presents dans la salle tout en vehiculant le message metatextuel de l'auteur sur l'illusion dramatique."
+          "1. L'échange illustre la stichomythie (répliques très brèves, parfois réduites à un hémistiche ou deux mots comme « Peut-être. » / « Que m'importe ? ») qui mime un véritable duel verbal avant le duel à l'épée.",
+          "2. Le Comte tente d'écraser le jeune Rodrigue par la répétition arrogante de l'interrogation « Sais-tu... ? » ; mais Rodrigue inverse le rapport de force par son sang-froid laconique et tranchant, prouvant sa maturité héroïque.",
+          "3. Au théâtre, « parler, c'est agir » : cet affrontement verbal rend le duel physique inévitable et noue le dilemme tragique de Rodrigue (tuer le père de Chimène pour venger son propre père)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Comparaison de la fonction du heros tragique et du heros epique africain",
-        "enonce": "Comparez la conception de la fatalite chez Racine et la conception du destin historique chez Cheik Aliou Ndao dans le theatre post-colonial.",
+        "type": "Application",
+        "titre": "Analyser le rôle du griot dans le théâtre historique africain",
+        "enonce": "Dans L'Exil d'Albouri de Cheik Aliou Ndao, le griot Samba intervient tout au long de l'action pour chanter les généalogies, commenter les décisions politiques et encourager le roi.\nComparez en un paragraphe structuré le rôle de ce griot avec celui du chœur dans la tragédie grecque antique, puis expliquez en quoi il renouvelle l'esthétique théâtrale francophone.",
         "corrige_etapes": [
-          "Etape 1 : Definir la fatalite tragique chez Racine (pression des dieux, passions devorantes, impasse psychologique).",
-          "Etape 2 : Analyser le heros chez Cheik Aliou Ndao (Albouri face a la colonisation, choix politique conscient, responsabilite collective).",
-          "Etape 3 : Conclure sur la difference fondamentale : le tragique classique enferme l'homme dans sa psyché, le drame historique africain le responsabilise face a son histoire."
+          "Étape 1 (Parenté avec le chœur antique) : comme le chœur chez Sophocle ou Euripide, le griot Samba est la voix de la mémoire collective, il éclaire le sens moral des événements et fait le lien entre le drame royal et le peuple.",
+          "Étape 2 (Spécificité africaine) : le griot est aussi un artiste vivant (parole rythmée, proverbes, musique) qui ancre la pièce dans l'histoire authentique du Djolof et fait du spectacle un rituel communautaire.",
+          "Étape 3 (Renouvellement esthétique) : il brise le réalisme psychologique étroit du théâtre européen classique pour instaurer un « théâtre total » mêlant épopée, musique et conscience politique."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Commentaire compose d'un extrait de theatre engage",
-        "enonce": "Redigez l'introduction et le plan detaille d'un commentaire compose d'une scene de confrontation entre un colonisateur et un resistant africain tiree d'une piece de theatre au programme.",
+        "type": "Approfondissement",
+        "titre": "L'hybris du pouvoir dans La Tragédie du roi Christophe (Aimé Césaire)",
+        "enonce": "Dans La Tragédie du roi Christophe (1963), Aimé Césaire montre comment un libérateur devient progressivement un despote obsédé par la construction de la Citadelle.\n1. Pourquoi peut-on parler d'une véritable « tragédie » et non d'une simple caricature de dictateur ?\n2. En quoi la pièce d'Aimé Césaire résonnait-elle directement avec l'actualité des jeunes États africains indépendants des années 1960 ?",
         "corrige_etapes": [
-          "Etape 1 : Rediger l'amorce evoquant l'emergence du theatre historique africain, presenter l'auteur et l'œuvre, situer l'extrait et formuler la problematique (comment la scene met-elle en tension deux visions irreconciliables de la souverainete?).",
-          "Etape 2 : Elaborer la premiere partie axee sur la rhetorique du pouvoir colonial et ses arguments d'assimilation.",
-          "Etape 3 : Elaborer la seconde partie centree sur la fierte identitaire et le refus de la compromission par le personnage africain.",
-          "Etape 4 : Proposer une conclusion synthetique et une ouverture sur la fonction actuelle du theatre en Afrique."
+          "1. Christophe possède la grandeur du héros tragique : son but initial est noble (relever un peuple brisé par l'esclavage et lui donner une dignité indestructible), mais sa démesure (hybris) et son impatience le coupent du peuple et précipitent sa chute lucide.",
+          "2. Écrite en 1963, au lendemain des indépendances africaines, la pièce met en garde les nouveaux chefs d'État contre deux pièges opposés : l'imitation servile des anciennes puissances coloniales et la dérive autoritaire qui sacrifie le peuple au nom du développement forcé."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le théâtre comique : simple divertissement ou arme critique ?",
+        "enonce": "À partir de Molière (Tartuffe ou L'Avare), de Guillaume Oyono Mbia (Trois Prétendants... un mari) et de Marouba Fall (Adja Militante du G.R.A.S.), montrez en deux temps comment le rire au théâtre permet à la fois de divertir le spectateur et de dénoncer les travers de la société.",
+        "corrige_etapes": [
+          "Temps 1 (Le plaisir du spectacle et les mécanismes du rire) : les dramaturges mobilisent quiproquos, caricatures savoureuses, comique de gestes et verve langagière pour captiver la salle et désarmer les résistances du public.",
+          "Temps 2 (La portée satirique et civique) : derrière le rire se cache une critique lucide — l'hypocrisie dévote et l'avarice bourgeoise chez Molière, la cupidité liée à la dot chez Oyono Mbia, le clientélisme politicien et la manipulation électorale chez Marouba Fall. Le spectateur rit d'abord, puis réfléchit."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation littéraire (type BAC Sénégal) — Le théâtre doit-il d'abord divertir ou éveiller la conscience politique et morale du spectateur ?",
+        "enonce": "Sujet : Molière affirmait que « la grande règle de toutes les règles est de plaire », tandis que des dramaturges comme Aimé Césaire ou Cheik Aliou Ndao conçoivent la scène comme un lieu d'éveil historique et politique.\nEn vous appuyant sur des pièces précises du théâtre français et du théâtre africain, vous vous demanderez si la vocation première du théâtre est de divertir le public ou d'éveiller sa conscience morale et citoyenne.",
+        "corrige_etapes": [
+          "Problématique : Le plaisir spectaculaire et le divertissement sont-ils incompatibles avec l'engagement moral et politique au théâtre, ou constituent-ils au contraire la condition même de son efficacité sur le public ?",
+          "Introduction rédigée : Art de la rencontre vivante entre une scène et une salle, le théâtre a de tout temps suscité un débat sur sa finalité. Pour Molière, dramaturge et chef de troupe, « la grande règle de toutes les règles est de plaire », rappelant qu'une pièce sans plaisir spectaculaire échoue à réunir son public. À l'inverse, les grands dramaturges africains et antillais comme Aimé Césaire ou Cheik Aliou Ndao assignent à la scène une mission grave d'éveil historique et de lucidité politique. Dès lors, le théâtre doit-il d'abord divertir le spectateur ou former sa conscience morale et citoyenne ? Nous montrerons dans un premier temps que le plaisir esthétique et le divertissement sont consubstantiels à l'art dramatique, avant d'établir que le théâtre s'est toujours affirmé comme une tribune morale et politique, pour enfin montrer que les chefs-d'œuvre réconcilient indissolublement le plaisir du jeu et la force de la réflexion.",
+          "Axe I — Le divertissement et l'émotion esthétique, fondements indispensables du théâtre : (1) Le théâtre naît du jeu, du spectacle visuel et sonore (décors, costumes, rythmes, chants et danses dans le théâtre africain) ; (2) Le rire libérateur de la comédie (quiproquos et farces de Molière dans L'Avare, situations cocasses de Trois Prétendants... un mari de Guillaume Oyono Mbia) offre au public une détente salutaire ; (3) Même la tragédie (Phèdre de Racine) procure un plaisir esthétique intense lié à la beauté des vers et à la catharsis des passions.",
+          "Axe II — Le théâtre comme école des mœurs et tribune politique : (1) La comédie satirique « corrige les mœurs par le rire » : Molière démasque l'imposture religieuse dans Tartuffe, et Marouba Fall fustige les dérives politiciennes dans Adja Militante du G.R.A.S. ; (2) Le théâtre historique réhabilite la mémoire collective et forge la dignité nationale : Cheik Aliou Ndao dans L'Exil d'Albouri célèbre le refus de la soumission coloniale ; (3) Le théâtre tragique contemporain interroge les dérives du pouvoir et de la liberté : Aimé Césaire dans La Tragédie du roi Christophe analyse l'hybris postcoloniale, et Jean Anouilh (Antigone) ou Eugène Ionesco (Rhinocéros) mettent en garde contre la soumission totalitaire.",
+          "Axe III — Synthèse : plaire pour mieux convaincre : une pièce purement moralisatrice ou propagandiste ennuie et manque sa cible. C'est précisément parce que le spectateur est captivé par la beauté du verbe, la vivacité du rire ou l'intensité du conflit dramatique qu'il accepte de remettre en cause ses préjugés.",
+          "Conclusion rédigée : En définitive, divertissement et éveil des consciences ne s'opposent pas au théâtre : ils forment les deux versants d'un même art. Qu'il s'agisse de la satire brillante de Molière et de Marouba Fall ou de la gravité tragique de Racine, d'Aimé Césaire et de Cheik Aliou Ndao, le grand théâtre commence par séduire et émouvoir la salle pour mieux l'inviter à la lucidité. Lieu de communion et de débat, la scène demeure ainsi le miroir vivant où chaque communauté interroge ses valeurs et son destin."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire composé (type BAC Sénégal) — Cheik Aliou Ndao, L'Exil d'Albouri (1967)",
+        "enonce": "Texte support (extrait adapté de la confrontation décisive entre Albouri et le Prince Beuleup) :\nLE PRINCE : « Roi, la sagesse commande de plier devant l'orage. Les blancs ont des canons qui crachent la foudre ; nos lances ne peuvent rien contre leurs murailles de feu. Reste à Yang-Yang, signe le traité, et ton peuple vivra en paix. »\nALBOURI (se redressant avec majesté) : « Vivre en paix ? Quelle paix, Prince ? Celle de l'esclave qui courbe l'échine sous le fouet du maître et oublie jusqu'au nom de ses pères ? Non ! Un Bourba ne brade pas la terre de ses ancêtres contre quelques jours de honte. Si Yang-Yang doit tomber aujourd'hui, l'honneur du Djolof ne tombera pas avec ses murs ! Nous partons vers l'Est, là où d'autres frères luttent encore. L'exil n'est pas la fuite : c'est la graine que l'on emporte pour semer la liberté demain ! »\n(D'après Cheik Aliou Ndao, L'Exil d'Albouri, P. J. Oswald / Présence Africaine, 1967.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment cet affrontement dramatique oppose deux visions irréconciliables du pouvoir et grandit Albouri en figure héroïque et prophétique de la résistance africaine.",
+        "corrige_etapes": [
+          "Introduction : Présentation de Cheik Aliou Ndao et de L'Exil d'Albouri (1967), œuvre majeure du théâtre historique sénégalais évoquant la résistance du dernier Bourba du Djolof en 1890. Situation de l'extrait : confrontation dramatique entre le réalisme résigné du Prince et la détermination inflexible d'Albouri. Projet de lecture : montrer comment la scène met en conflit deux conceptions du devoir politique tout en forgeant la stature épique et prophétique du souverain résistant.",
+          "Axe I — Un affrontement dramatique entre deux visions du pouvoir et de la survie : (1) Le pragmatisme défaitiste du Prince : métaphore météorologique de l'inéluctable (« plier devant l'orage »), hyperbole sur la supériorité matérielle coloniale (« canons qui crachent la foudre », « murailles de feu ») opposée à la faiblesse apparente (« nos lances ne peuvent rien »), impératifs de reddition (« Reste... signe ») ; (2) Le retournement dialectique opéré par Albouri dès la reprise interrogative indignée (« Vivre en paix ? Quelle paix, Prince ? ») et la négation catégorique (« Non ! ») ; (3) L'opposition radicale entre la survie biologique humiliée (« esclave qui courbe l'échine », « jours de honte ») et la fidélité morale aux ancêtres (« terre de ses ancêtres », « honneur du Djolof »).",
+          "Axe II — La transfiguration héroïque et prophétique d'Albouri : (1) La didascalie initiale (« se redressant avec majesté ») traduit visuellement la verticalité morale du roi face à la courbure de la soumission ; (2) Le ton solennel et sentencieux de la tirade, marqué par la troisième personne de majesté (« Un Bourba ne brade pas... ») et l'antithèse entre les murs matériels qui peuvent tomber et l'honneur impérissable ; (3) La redéfinition finale par la métaphore agricole et panafricaine (« vers l'Est, là où d'autres frères luttent encore », « la graine que l'on emporte pour semer la liberté demain ») : par la double énonciation, Albouri ne parle plus seulement à son peuple de 1890, mais aux spectateurs africains contemporains.",
+          "Conclusion : Synthèse montrant comment Cheik Aliou Ndao utilise la tension dramatique, la rhétorique héroïque et la métaphore de la graine pour transformer une défaite militaire en victoire morale. Ouverture vers La Tragédie du roi Christophe d'Aimé Césaire ou Le Cid de Corneille, qui interrogent également le prix de l'honneur et du devoir souverain."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on 'double enonciation' au theatre ?",
+        "question": "Que désignent les didascalies dans un texte de théâtre ?",
         "options": [
-          "Le fait qu'un acteur joue deux roles differents dans la meme piece",
-          "La communication simultanee entre personnages sur scene et de la scene vers le public",
-          "L'obligation de repeter chaque texte deux fois avant la representation",
-          "Le dialogue entre le metteur en scene et les comediens"
+          "Les répliques les plus longues d'un personnage",
+          "Les indications scéniques (gestes, décors, tons, déplacements) non prononcées par les acteurs",
+          "Les rimes finales des alexandrins",
+          "Les résumés écrits par les critiques"
         ],
         "correctIndex": 1,
-        "explanation": "La double enonciation caracterise le texte dramatique ou les paroles echangees entre personnages sont egalement destinees au public de la salle."
+        "explanation": "Les didascalies (généralement en italique) guident la mise en scène et éclairent la psychologie ou la symbolique des personnages."
       },
       {
-        "question": "Quelle regle n'appartient PAS au theatre classique francais ?",
+        "question": "Quelles sont les trois unités du théâtre classique français codifiées par Boileau ?",
         "options": [
-          "L'unite de temps",
-          "L'unite de lieu",
-          "L'unite d'action",
-          "L'unite de style en prose uniquement"
-        ],
-        "correctIndex": 3,
-        "explanation": "Le theatre classique s'ecrit traditionnellement en vers (alexandrins), et non en prose uniquement."
-      },
-      {
-        "question": "Quel auteur est une figure majeure de la negritude et du theatre politique antillais/africain ?",
-        "options": [
-          "Moliere",
-          "Aime Cesaire",
-          "Jean Racine",
-          "Eugene Ionesco"
+          "Unité de rime, de rythme et de strophe",
+          "Unité d'action, de temps (24 heures) et de lieu",
+          "Unité de décor, de musique et de danse",
+          "Unité de narrateur, de focalisation et d'époque"
         ],
         "correctIndex": 1,
-        "explanation": "Aime Cesaire a ecrit des œuvres dramatiques majeures liees a l'identite noire et a la critique coloniale."
+        "explanation": "La règle des trois unités (action, temps, lieu) concentre la tension dramatique dans la tragédie et la comédie classiques du XVIIe siècle."
       },
       {
-        "question": "A quoi sert une didascalie ?",
+        "question": "Que signifie la notion aristotélicienne de « catharsis » dans la tragédie ?",
         "options": [
-          "A chanter les intermèdes musicaux",
-          "A indiquer les repliques des acteurs",
-          "A renseigner sur les gestes, les deplacements et le decor",
-          "A diviser la piece en chapitres numerotes"
-        ],
-        "correctIndex": 2,
-        "explanation": "La didascalie est le texte non prononce par les acteurs qui guide la mise en scene et l'imagination du lecteur."
-      },
-      {
-        "question": "Que cherche a provoquer la tragedie classique selon Aristote ?",
-        "options": [
-          "Le rire et la joie de vivre",
-          "La catharsis par la pitie et la terreur",
-          "La revolte armée contre le pouvoir royal",
-          "L'indifference philosophique"
+          "Le rire provoqué par un quiproquo",
+          "La purification des passions du spectateur par la terreur et la pitié",
+          "L'interdiction de jouer en extérieur",
+          "La division de la pièce en cinq actes"
         ],
         "correctIndex": 1,
-        "explanation": "La catharsis est la purgation des passions du spectateur grace aux sentiments de pitie et de terreur inspires par le spectacle tragique."
+        "explanation": "En contemplant le destin tragique d'un héros comme Phèdre ou Œdipe, le spectateur éprouve terreur et pitié et s'en trouve moralement purifié."
+      },
+      {
+        "question": "Quelle devise latine résume la fonction morale de la comédie chez Molière ?",
+        "options": [
+          "Carpe diem",
+          "Castigat ridendo mores (elle corrige les mœurs par le rire)",
+          "Veni, vidi, vici",
+          "Cogito, ergo sum"
+        ],
+        "correctIndex": 1,
+        "explanation": "Molière utilise le rire pour dénoncer les vices sociaux et humains (hypocrisie dans Tartuffe, avarice dans L'Avare, vanité dans Le Bourgeois gentilhomme)."
+      },
+      {
+        "question": "Quel texte théorique de Victor Hugo (1827) rejette les règles classiques et fonde le drame romantique ?",
+        "options": [
+          "L'Art poétique",
+          "La Préface de Cromwell",
+          "Le Manifeste du surréalisme",
+          "La Poétique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans la Préface de Cromwell, Hugo abolit les unités de temps et de lieu et prône le mélange du sublime et du grotesque."
+      },
+      {
+        "question": "Quels dramaturges sont les figures majeures du théâtre de l'absurde dans les années 1950 ?",
+        "options": [
+          "Corneille et Racine",
+          "Samuel Beckett (En attendant Godot) et Eugène Ionesco (La Cantatrice chauve, Rhinocéros)",
+          "Balzac et Zola",
+          "Marivaux et Beaumarchais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Beckett et Ionesco remettent en cause le langage, l'intrigue logique et le sens de l'existence humaine au lendemain de 1945."
+      },
+      {
+        "question": "Dans La Tragédie du roi Christophe (1963) d'Aimé Césaire, quel monument gigantesque symbolise à la fois l'ambition et l'hybris du souverain ?",
+        "options": [
+          "La Tour Eiffel",
+          "La Citadelle Laferrière",
+          "Le Palais de Versailles",
+          "La Porte de Gorée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Construite au prix de souffrances terribles imposées au peuple haïtien, la Citadelle symbolise la démesure tragique de Christophe."
+      },
+      {
+        "question": "Pourquoi le roi Albouri choisit-il l'exil dans L'Exil d'Albouri de Cheik Aliou Ndao ?",
+        "options": [
+          "Par lâcheté face aux combats",
+          "Pour refuser la soumission coloniale, préserver l'honneur du Djolof et poursuivre la lutte",
+          "Pour aller commercer en Europe",
+          "Parce que son griot lui ordonne d'abandonner son peuple"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chez Cheik Aliou Ndao, l'exil d'Albouri Ndiaye est un acte de résistance morale et politique, jamais une fuite."
+      },
+      {
+        "question": "Quel dramaturge sénégalais est célèbre pour ses comédies satiriques sur les dérives politiciennes contemporaines comme Adja Militante du G.R.A.S. ?",
+        "options": [
+          "Marouba Fall",
+          "Birago Diop",
+          "David Diop",
+          "Cheikh Hamidou Kane"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marouba Fall allie verve populaire sénégalaise et satire politique incisive dans Adja Militante du G.R.A.S. et ses autres pièces."
+      },
+      {
+        "question": "Qu'est-ce qu'un aparté au théâtre ?",
+        "options": [
+          "Une réplique prononcée à part, censée être entendue du seul public et non des autres personnages présents sur scène",
+          "Un long discours prononcé devant toute une armée",
+          "L'entracte entre l'acte II et l'acte III",
+          "Une scène entièrement muette"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'aparté repose sur la convention de la double énonciation et crée une complicité immédiate entre le personnage et les spectateurs."
+      },
+      {
+        "question": "Qu'appelle-t-on « l'ironie dramatique » ?",
+        "options": [
+          "Un jeu de mots comique sur un nom propre",
+          "Une situation où le public possède une information capitale qu'un personnage sur scène ignore encore",
+          "Une pièce qui ne comporte aucun dialogue",
+          "La critique d'un spectacle par un journaliste"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'ironie dramatique accentue la tension (ex. le spectateur sait que Tartuffe est un escroc alors qu'Orgon l'admire aveuglément)."
+      },
+      {
+        "question": "Quel rôle joue le griot Samba dans L'Exil d'Albouri de Cheik Aliou Ndao ?",
+        "options": [
+          "Un simple serviteur muet",
+          "Le gardien de la mémoire, conscience chorale et lien vivant entre la tradition orale et le drame historique",
+          "Un officier de l'armée coloniale",
+          "Un marchand étranger"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le griot inscrit la pièce dans l'esthétique du théâtre total africain, mêlant mémoire généalogique, chant et conscience collective."
       }
     ],
     "fiche_memo": [
-      "Le texte de theatre repose sur la double enonciation : echange intra-diegetique et adresse au public.",
-      "Les didascalies constituent le paratexte scènique indispensable a la comprehension de l'action.",
-      "La regle des trois unites (temps, lieu, action) structure la tragedie classique du XVIIe siecle.",
-      "La catharsis est l'effet recherche par la tragedie : purger les passions du spectateur.",
-      "Le theatre africain francophone herite de la tradition orale et des griots tout en integrant les enjeux politiques post-coloniaux.",
-      "Cheik Aliou Ndao et Aime Cesaire utilisent le drame historique pour interroger la memoire et la resistance."
+      "Loi fondatrice du théâtre : la double énonciation (le dialogue des personnages s'adresse simultanément au public).",
+      "Outils d'analyse indispensables : didascalies, tirade, monologue, aparté, stichomythie, quiproquo, ironie dramatique.",
+      "Théâtre classique français (XVIIe) : règle des trois unités (action, temps, lieu), vraisemblance, bienséance ; tragédie et catharsis (Racine, Phèdre), comédie morale (Molière, Tartuffe, L'Avare).",
+      "Ruptures modernes : drame romantique de Victor Hugo (Préface de Cromwell, 1827 : mélange du sublime et du grotesque) et théâtre de l'absurde (Beckett, Ionesco).",
+      "Théâtre total africain : alliance du texte, du griot/chœur, du chant, de la danse et des percussions.",
+      "Aimé Césaire (La Tragédie du roi Christophe, 1963) : tragédie de la décolonisation et de l'hybris du pouvoir postcolonial (la Citadelle).",
+      "Cheik Aliou Ndao (L'Exil d'Albouri, 1967) : théâtre historique sénégalais célébrant la dignité et la résistance anticoloniale du dernier Bourba du Djolof.",
+      "Satire sociale africaine : Marouba Fall (Adja Militante du G.R.A.S.) et Guillaume Oyono Mbia (Trois Prétendants... un mari) corrigent les travers contemporains par le rire."
     ],
     "lexique": [
       {
+        "terme": "Double énonciation",
+        "definition": "Principe selon lequel toute parole prononcée sur scène a deux destinataires simultanés : le personnage interlocuteur (interne) et le spectateur (externe)."
+      },
+      {
         "terme": "Didascalie",
-        "definition": "Indication scenique ecrite en italique par l'auteur pour guider le jeu des acteurs et la mise en scene."
-      },
-      {
-        "terme": "Catharsis",
-        "definition": "Purgation des passions (pitie et terreur) eprouvee par le spectateur d'une tragedie."
-      },
-      {
-        "terme": "Stichomythie",
-        "definition": "Enchainement de repliques tres courtes alternees qui donne un rythme vif et tendu au dialogue."
-      },
-      {
-        "terme": "Quiproquo",
-        "definition": "Malentendu comique reposant sur le fait qu'un personnage prend une personne ou une chose pour une autre."
-      },
-      {
-        "terme": "Negritude",
-        "definition": "Mouvement litteraire et politique de rehabilitation des valeurs culturelles noires, illustre au theatre par Aime Cesaire."
+        "definition": "Indication scénique non prononcée (nom, décor, geste, ton, musique), généralement en italique, qui guide le jeu et l'interprétation."
       },
       {
         "terme": "Tirade",
-        "definition": "Longue replique prononcee sans interruption par un personnage au cours d'une scene."
+        "definition": "Longue réplique ininterrompue prononcée par un personnage devant d'autres personnages pour convaincre, accuser ou raconter un événement."
+      },
+      {
+        "terme": "Stichomythie",
+        "definition": "Enchaînement rapide de répliques très courtes (souvent vers contre vers) traduisant un conflit verbal intense."
+      },
+      {
+        "terme": "Aparté",
+        "definition": "Parole dite à part par un personnage et censée n'être entendue que du public, créant une complicité ironique."
+      },
+      {
+        "terme": "Catharsis",
+        "definition": "Purification morale et affective des passions du spectateur suscitée par la terreur et la pitié devant une tragédie (Aristote)."
+      },
+      {
+        "terme": "Quiproquo",
+        "definition": "Malentendu comique ou dramatique par lequel un personnage prend une personne ou une situation pour une autre."
+      },
+      {
+        "terme": "Ironie dramatique",
+        "definition": "Décalage de savoir entre le public, qui connaît une vérité cachée, et un personnage sur scène qui l'ignore."
+      },
+      {
+        "terme": "Hybris",
+        "definition": "Démesure orgueilleuse d'un héros tragique qui croit pouvoir défier les limites humaines ou divines et précipite sa chute (ex. le roi Christophe)."
+      },
+      {
+        "terme": "Théâtre total",
+        "definition": "Esthétique scénique, très vivante en Afrique, qui unit parole dramatique, musique, chant, danse, chœur et participation du public."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Codes théâtraux",
+        "front": "Quelle est la différence entre un monologue, une tirade et un aparté ?",
+        "back": "Monologue : personnage seul en scène. Tirade : longue réplique adressée à d'autres personnages présents. Aparté : brève parole dite à part, entendue du seul public."
+      },
+      {
+        "tag": "Classicisme",
+        "front": "Quelles sont les trois grandes règles du théâtre classique français ?",
+        "back": "La règle des trois unités (une action, un jour, un lieu), la vraisemblance (crédibilité) et la bienséance (pas de violence sanglante ni d'indécence sur scène)."
+      },
+      {
+        "tag": "Molière",
+        "front": "Comment Molière concilie-t-il divertissement et critique sociale ?",
+        "back": "Par la devise « castigat ridendo mores » (corriger les mœurs par le rire) : il utilise quiproquos, caractères excessifs et comique de situation pour dénoncer l'hypocrisie (Tartuffe) ou l'avarice (L'Avare)."
+      },
+      {
+        "tag": "Théâtre antillais",
+        "front": "Quel est l'enjeu politique et tragique de La Tragédie du roi Christophe d'Aimé Césaire ?",
+        "back": "La pièce montre comment un héros de l'indépendance haïtienne bascule dans la tyrannie par démesure (hybris) en voulant imposer par la force la grandeur à son peuple."
+      },
+      {
+        "tag": "Théâtre sénégalais",
+        "front": "Quelle leçon porte L'Exil d'Albouri de Cheik Aliou Ndao ?",
+        "back": "Le refus de la soumission coloniale : pour le Bourba Albouri Ndiaye, l'exil volontaire n'est pas une fuite mais la préservation de l'honneur et la promesse de la liberté future."
+      },
+      {
+        "tag": "Satire contemporaine",
+        "front": "Comment Marouba Fall renouvelle-t-il la comédie satirique au Sénégal ?",
+        "back": "Dans des pièces comme Adja Militante du G.R.A.S., il utilise l'humour populaire et des types sociaux dakarois pour dénoncer le clientélisme politique et l'opportunisme."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de l'esthetique theatrale, de la double enonciation et des codes classiques jusqu'aux fonctions tribuniciennes et matorielles du theatre africain."
+    }
   },
   {
     "id": "tle-fr-05-texte-argumentatif",
@@ -37161,228 +38037,439 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 5,
     "titre_chapitre": "Le texte argumentatif : thèses, arguments et stratégies",
     "duree_heures": 4,
+    "partie": "Partie II — Argumentation et maîtrise de la langue",
+    "resume_court": "Au cœur des épreuves du Baccalauréat (résumé suivi de discussion, dissertation, commentaire d'un texte d'idées), l'argumentation mobilise des thèses, des raisonnements logiques, des stratégies directes ou indirectes et des ressources rhétoriques précises, de Voltaire et Montesquieu à Aimé Césaire et Cheikh Anta Diop.",
     "objectifs_pedagogiques": [
-      "Identifier thèse défendue, thèse réfutée, arguments et exemples dans un texte d'idées",
-      "Distinguer convaincre (raison) et persuader (émotion, rhétorique)",
-      "Repérer les connecteurs logiques et les raisonnements (déductif, inductif, par l'absurde, concessif)"
+      "Identifier avec précision le thème, la thèse défendue, la thèse réfutée, la progression des arguments et le statut des exemples dans un texte d'idées",
+      "Distinguer convaincre (appel à la raison), persuader (appel à l'émotion et à la rhétorique) et délibérer, ainsi que l'argumentation directe et indirecte",
+      "Reconnaître et manier les grands types de raisonnement (déductif, inductif, analogique, concessif, par l'absurde) et les connecteurs logiques",
+      "Analyser l'énonciation, la modalisation et l'ironie dans les essais et textes engagés (Lumières françaises, Aimé Césaire, Léopold Sédar Senghor, Cheikh Anta Diop, Mariama Bâ)"
     ],
     "prerequis": [
-      "Notions de base sur la structure d'un texte informatif ou narratif",
-      "Maîtrise élémentaire des articulateurs logiques",
-      "Capacité à identifier le thème général d'un texte"
+      "Capacité à distinguer thème général et prise de position personnelle dans un texte",
+      "Maîtrise des principales classes de connecteurs logiques (cause, conséquence, opposition, concession)",
+      "Notions de base sur les figures de style argumentatives (ironie, antithèse, question rhétorique, hyperbole)"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la différence fondamentale entre « convaincre » et « persuader » ?",
+        "options": [
+          "Convaincre utilise uniquement des images ; persuader utilise des chiffres",
+          "Convaincre fait appel à la raison et aux preuves logiques ; persuader fait appel aux sentiments, aux valeurs et à la rhétorique",
+          "Convaincre est réservé au théâtre ; persuader au roman",
+          "Il n'y a aucune différence entre les deux notions"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans un texte argumentatif efficace, l'auteur combine souvent la rigueur logique (convaincre) et la force émotionnelle ou stylistique (persuader)."
+      },
+      {
+        "question": "Quel type de raisonnement consiste à admettre provisoirement un argument adverse (« certes... ») pour mieux le dépasser ensuite (« mais... ») ?",
+        "options": [
+          "Le raisonnement inductif",
+          "Le raisonnement par l'absurde",
+          "Le raisonnement concessif",
+          "Le raisonnement par analogie"
+        ],
+        "correctIndex": 2,
+        "explanation": "La concession renforce la crédibilité de l'orateur en montrant sa nuance et son honnêteté intellectuelle avant d'imposer sa propre thèse."
+      },
+      {
+        "question": "Quel essai majeur d'Aimé Césaire (1950) constitue un modèle d'argumentation directe et polémique contre le colonialisme ?",
+        "options": [
+          "Candide",
+          "Discours sur le colonialisme",
+          "Les Lettres persanes",
+          "Chants d'ombre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans le Discours sur le colonialisme (1950), Aimé Césaire déconstruit méthodiquement l'hypocrisie de la prétendue « mission civilisatrice » par l'ironie, l'anaphore et la rigueur historique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. L'architecture d'une argumentation : thèses, arguments et exemples",
+        "titre": "1. Architecture du discours argumentatif : thème, thèses, arguments et exemples",
         "explication_complete": [
-          "Le texte argumentatif a pour fonction primordiale de convaincre, persuader ou délibérer. Pour atteindre cet objectif, l'émetteur élabore une stratégie discursive rigoureuse articulée autour d'un système d'idées et de preuves.",
-          "La pierre angulaire de toute argumentation réside dans la formulation claire de la thèse. On distingue généralement la thèse défendue (ou position adoptée par l'auteur) et la thèse réfutée (ou position adverse que l'on cherche à détruire ou nuancer). L'identification de ces deux thèses constitue la première étape indispensable à l'explication de texte ou à la dissertation.",
-          "Pour soutenir la thèse défendue, l'auteur mobilise des arguments. L'argument est une idée générale, abstraite, qui vient appuyer la thèse. Toutefois, un argument abstrait demeure insuffisant s'il n'est pas incarné. C'est ici qu'intervient l'exemple : l'exemple est un fait précis, une citation, une statistique ou une anecdote ancrée dans le réel qui vient illustrer ou prouver l'argument."
+          "Tout texte argumentatif vise à modifier les convictions, les opinions ou les comportements d'un destinataire. Pour l'analyser rigoureusement — en vue d'un résumé suivi de discussion ou d'un commentaire — il faut d'abord distinguer le thème (le sujet général abordé, ex. « l'éducation des filles » ou « la colonisation ») de la thèse (la position précise défendue par l'énonciateur sur ce thème). Souvent, l'auteur construit son propos en opposition à une thèse adverse, dite thèse réfutée, qu'il cite, résume ou tourne en dérision avant d'exposer sa propre position.",
+          "La thèse défendue s'appuie sur un réseau d'arguments : un argument est une idée générale, rationnelle ou axiologique (fondée sur des valeurs), destinée à justifier la thèse. On distingue les arguments logiques (cause à effet, faits vérifiables), les arguments d'autorité (référence à un penseur, un texte reconnu ou une institution — à manier avec esprit critique), les arguments d'expérience et les arguments ad hominem (qui attaquent la contradiction de l'adversaire). Dans Discours sur le colonialisme (1950), Aimé Césaire accumule ainsi des arguments historiques, moraux et politiques pour démontrer que « colonisation = chosification ».",
+          "L'exemple occupe deux statuts qu'il convient de bien différencier au Baccalauréat : l'exemple illustratif vient concrétiser un argument déjà formulé pour le rendre clair et vivant, tandis que l'exemple argumentatif (ou probant) sert lui-même de preuve décisive pour fonder une loi générale (un fait historique précis, une donnée chiffrée, un événement littéraire). Une argumentation abstraite sans exemples reste floue ; une suite d'anecdotes sans arguments manque de portée intellectuelle.",
+          "Enfin, l'architecture logique d'un texte d'idées est rendue visible par les connecteurs logiques (articulant addition, cause, conséquence, opposition, concession, but) et par la progression thématique des paragraphes. Repérer cette ossature est la clé absolue pour réussir l'épreuve de résumé de texte au Baccalauréat : un bon résumé suit fidèlement le mouvement logique de l'auteur sans ajouter d'idées extérieures ni se perdre dans les détails illustratifs."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La triade argumentative",
-            "contenu": "Un texte argumentatif repose sur l'interaction constante entre la thèse (ce que l'on démontre), l'argument (la raison logique avancée) et l'exemple (la concrétisation matérielle). L'argument sans exemple est abstrait et peu convaincant ; l'exemple sans argument n'a pas de portée générale."
+            "titre": "La triade argumentative fondamentale",
+            "contenu": "Thèse (ce que l'auteur veut prouver) + Arguments (les raisons générales qui la fondent) + Exemples (les faits, œuvres ou situations qui l'incarnent ou la prouvent). Vérifiez toujours si la thèse est explicite (clairement énoncée au début ou à la fin) ou implicite (suggérée par l'ironie ou par un récit)."
           },
           {
             "type": "METHODE",
-            "titre": "Comment identifier la thèse et les arguments dans un texte",
-            "contenu": "1. Repérer les indices d'énonciation : la présence de pronoms de la première personne ou, au contraire, l'objectivité feinte. 2. Analyser les modalisateurs (adverbes, conditionnel) qui trahissent l'engagement de l'auteur. 3. Repérer les connecteurs d'opposition (mais, cependant, en revanche) qui marquent souvent le passage de la thèse réfutée à la thèse défendue."
+            "titre": "Dégager le circuit argumentatif d'un texte en 3 étapes",
+            "contenu": "1. Encadrez tous les connecteurs logiques d'opposition et de conclusion (« mais », « cependant », « or », « donc », « en réalité ») : ils signalent les charnières du raisonnement. 2. Soulignez en deux couleurs la thèse réfutée et la thèse défendue. 3. Reformulez chaque paragraphe en une phrase nominale ou verbale qui résume son idée directrice (et non ses exemples)."
           }
         ],
-        "formules": [
-          "Thèse + Arguments + Exemples = Discours argumentatif cohérent"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Convaincre et persuader : les registres de la persuasion",
+        "titre": "2. Convaincre, persuader, délibérer : les grands types de raisonnement",
         "explication_complete": [
-          "Dans l'art rhétorique, il est capital de bien distinguer l'acte de convaincre de celui de persuader. Bien que les deux visent à obtenir l'adhésion d'un auditoire ou d'un lecteur, leurs mécanismes psychologiques et logiques diffèrent profondément.",
-          "Convaincre relève de l'intellect et de la raison. L'auteur fait appel à la logique, aux démonstrations mathématiques ou scientifiques, aux faits vérifiables et aux syllogismes. Le lecteur cède à la force de la preuve et à la rigueur du raisonnement.",
-          "Persuader, en revanche, s'adresse à la sensibilité, aux émotions et à l'imagination. L'auteur utilise les figures de rhétorique (métaphore, hyperbole, ironie), le registre pathétique ou lyrique, et joue sur la complicité affective avec le destinataire. La persuasion cherche à émouvoir pour mieux faire plier l'opinion."
+          "La rhétorique classique (Aristote) distingue trois ressorts complémentaires pour emporter l'adhésion d'un auditoire : le logos (la logique rationnelle, qui sert à convaincre), le pathos (l'appel aux émotions — indignation, pitié, fierté, crainte — qui sert à persuader) et l'ethos (l'image de sérieux, de probité ou de sagesse que l'orateur donne de lui-même). Lorsqu'un locuteur pèse le pour et le contre avant de prendre une décision — comme la Grande Royale et le Chef des Diallobé débattant de l'école nouvelle dans L'Aventure ambiguë de Cheikh Hamidou Kane —, on parle de discours délibératif.",
+          "Pour convaincre, l'auteur mobilise cinq grands types de raisonnement que tout élève de Terminale doit savoir reconnaître et pratiquer : (1) Le raisonnement déductif part d'une loi ou d'un principe général pour en tirer une conséquence particulière (syllogisme) ; (2) Le raisonnement inductif fait le chemin inverse : il part d'observations ou d'exemples particuliers pour dégager une règle générale ; (3) Le raisonnement par analogie rapproche deux domaines différents mais comparables afin d'éclairer une réalité complexe par une image familière (par exemple, comparer une nation à un organisme vivant ou à un baobab dont les racines nourrissent les branches).",
+          "Deux autres raisonnements se révèlent particulièrement efficaces en dissertation et en polémique : (4) Le raisonnement concessif admet d'abord la part de vérité de la thèse adverse (« Certes... Il est vrai que... ») pour mieux la limiter et la dépasser (« Toutefois... Cependant... »), ce qui désarme l'adversaire et manifeste l'esprit de nuance ; (5) Le raisonnement par l'absurde feint d'accepter un instant la thèse adverse pour en déduire une conséquence manifestement ridicule, contradictoire ou odieuse, ce qui la détruit de l'intérieur.",
+          "C'est ce raisonnement par l'absurde, allié à une ironie cinglante, qu'emploie Montesquieu dans le célèbre texte « De l'esclavage des Nègres » (De l'esprit des lois, XV, 5, 1748) : en feignant d'énoncer de prétendus « arguments » esclavagistes absurdes (« Le sucre serait trop cher si l'on ne faisait travailler la plante qui le produit par des esclaves »), il conduit le lecteur à s'indigner lui-même contre l'inhumanité de la traite."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration de la distinction",
-            "contenu": "Un texte démontrant par des chiffres macroéconomiques que l'agriculture biologique améliore la balance commerciale relève de la tentative de convaincre. Un texte décrivant avec lyrisme la souffrance de la terre desséchée et la détresse des paysans cherche à persuader."
+            "titre": "Raisonnement par l'absurde et antiphrase chez Montesquieu (1748)",
+            "contenu": "« Il est impossible que nous supposions que ces gens-là soient des hommes ; parce que, si nous les supposions des hommes, on commencerait à croire que nous ne sommes pas nous-mêmes chrétiens. » En poussant la logique esclavagiste jusqu'à sa contradiction morale flagrante, Montesquieu détruit la thèse adverse bien plus puissamment que par un sermon direct."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège fréquent dans les copies",
-            "contenu": "Ne confondez pas 'convaincre' et 'persuader' dans vos analyses littéraires. Un texte peut utiliser les deux stratégies simultanément : une base logique (convaincre) enrobée d'une rhétorique pathétique (persuader)."
+            "titre": "Éviter les sophismes dans vos propres dissertations",
+            "contenu": "Un sophisme est un raisonnement faux qui a l'apparence de la logique (généralisation abusive à partir d'un seul cas, attaque personnelle hors sujet, faux dilemme réduisant une question complexe à deux extrêmes caricaturaux). Au Baccalauréat, privilégiez toujours le raisonnement concessif et les preuves vérifiées."
           }
         ],
-        "formules": [
-          "Convaincre = Raison + Logique + Preuves",
-          "Persuader = Émotion + Rhétorique + Sensibilité"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Les types de raisonnements logiques",
+        "titre": "3. Stratégies argumentatives : argumentation directe et argumentation indirecte",
         "explication_complete": [
-          "La construction logique d'un texte argumentatif obéit à des schémas de pensée précis appelés types de raisonnements. Le raisonnement déductif part d'une règle générale ou d'un principe universel pour arriver à une conclusion particulière. C'est le mouvement du général au particulier.",
-          "Le raisonnement inductif effectue la démarche inverse : il part de l'observation de faits particuliers, d'expériences ou d'exemples précis pour induire une loi générale ou une conclusion globale. C'est la méthode privilégiée par les sciences expérimentales.",
-          "Le raisonnement par l'absurde consiste à supposer vraie la thèse opposée à celle que l'on défend, pour en montrer les conséquences ridicules, immorales ou impossibles, ruinant ainsi cette thèse adverse par contamination logique. Enfin, le raisonnement concessif (ou par concession) admet provisoirement tout ou partie de l'argument de l'adversaire avant de le retourner ou de lui opposer un argument plus fort (structure 'Certes... mais...')."
+          "Un écrivain peut défendre ses idées selon deux grandes stratégies complémentaires. L'argumentation directe expose explicitement la thèse et les arguments dans des genres non fictionnels : l'essai (Montaigne, Léopold Sédar Senghor dans Liberté I, Cheikh Anta Diop dans Nations nègres et culture), le manifeste (André Breton), le pamphlet ou le discours polémique (Aimé Césaire dans Discours sur le colonialisme, Émile Zola dans « J'accuse...! »), la préface ou la lettre ouverte. Sa force réside dans la clarté conceptuelle, la rigueur démonstrative et l'engagement assumé de l'auteur.",
+          "L'argumentation indirecte, quant à elle, fait passer les idées à travers le détour de la fiction, du récit ou du spectacle : la fable (Jean de La Fontaine), le conte philosophique (Voltaire dans Candide, 1759), le roman à thèse ou satirique (Aminata Sow Fall dans La Grève des bàttu, Sembène Ousmane dans Les Bouts de bois de Dieu, Mariama Bâ dans Une si longue lettre), l'utopie ou la pièce de théâtre (Molière, Aimé Césaire, Marouba Fall). Historiquement, ce détour a souvent permis aux écrivains de contourner la censure royale, coloniale ou dictatoriale tout en touchant un public bien plus vaste que celui des traités savants.",
+          "L'efficacité propre de l'argumentation indirecte tient à sa capacité à plaire et à émouvoir : le lecteur s'identifie à Candide face aux horreurs de la guerre, à Ramatoulaye face à l'abandon conjugal, ou sourit devant la déconvenue de Mour Ndiaye privé de ses mendiants. La leçon morale ou politique s'imprime alors durablement dans l'imaginaire sans donner l'impression d'un cours magistral autoritaire.",
+          "Dans la tradition africaine, cette argumentation indirecte est au cœur même de la pédagogie ancestrale : le conte (Birago Diop, Les Contes d'Amadou Koumba) et le proverbe transmettent la morale communautaire par le biais d'animaux rusés (Leuk le Lièvre, Bouki l'Hyène) ou d'énigmes qui invitent l'auditeur à réfléchir par lui-même."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La structure du raisonnement concessif",
-            "contenu": "La concession permet à l'orateur de faire preuve d'objectivité apparente en validant un aspect mineur de la thèse adverse, tout en renforçant sa propre position dans un second temps grâce à l'articulateur 'mais' ou 'néanmoins'."
+            "titre": "Argumentation directe vs indirecte : avantages comparés",
+            "contenu": "Argumentation directe (essai, discours, pamphlet) : clarté, précision théorique, frontalité du combat (Césaire, Cheikh Anta Diop, Zola). Argumentation indirecte (fable, conte philosophique, roman, théâtre) : plaisir esthétique, émotion, contournement de la censure, portée universelle (Voltaire, La Fontaine, Birago Diop, Aminata Sow Fall, Mariama Bâ)."
           },
           {
             "type": "METHODE",
-            "titre": "Reconnaître le raisonnement par l'absurde",
-            "contenu": "Cherchez les tournures hypothétiques telles que 'Admettons que...', 'Si l'on suivait cette logique, alors...' suivies d'une conséquence absurde ou inacceptable."
+            "titre": "Répondre au sujet classique : « Vaut-il mieux argumenter directement ou passer par la fiction ? »",
+            "contenu": "Ne choisissez jamais un camp de façon simpliste. Montrez I. La puissance de clarté et de rigueur de l'argumentation directe ; II. La force de séduction, d'émotion et de subversion de l'argumentation indirecte ; III. Leur complémentarité : les plus grands auteurs (Voltaire, Victor Hugo, Aimé Césaire, Sembène Ousmane) ont pratiqué les deux voies selon le public et l'urgence historique."
           }
         ],
-        "formules": [
-          "Déduction : Règle générale -> Cas particulier -> Conclusion",
-          "Induction : Cas particuliers multiples -> Observation -> Règle générale"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "4. Énonciation, modalisation, registres et rhétorique de la persuasion",
+        "explication_complete": [
+          "L'analyse fine d'un texte argumentatif exige d'étudier les marques de l'énonciation : qui parle et à qui ? L'emploi du « je » manifeste un engagement personnel et une responsabilité assumée (Zola, Mariama Bâ) ; le « nous » inclusif associe le lecteur à la cause défendue (Senghor, Césaire) ; le « vous » ou l'impératif interpelle directement l'adversaire ou la conscience du public ; à l'inverse, le « on » indéfini ou la tournure impersonnelle (« il est évident que ») crée un effet d'objectivité ou, au contraire, de distance méprisante envers l'adversaire.",
+          "La modalisation rassemble tous les indices linguistiques par lesquels l'auteur exprime son jugement, sa certitude, son doute ou ses sentiments : vocabulaire mélioratif (valorisant) ou péjoratif (dévalorisant), adverbes d'opinion (« heureusement », « prétendument », « incontestablement »), verbes de jugement (« prétendre » qui discrédite la parole adverse vs « démontrer » qui la valide), mode conditionnel (mise à distance d'une affirmation douteuse) et ponctuation expressive (points d'exclamation, interrogations rhétoriques).",
+          "Les registres littéraires modulent puissamment la force persuasive du discours : le registre polémique attaque frontalement une injustice par des termes violents, des antithèses et des anaphores (Aimé Césaire martelant dans le Discours sur le colonialisme : « Moi, je parle de sociétés vidées d'elles-mêmes, de cultures piétinées, d'institutions minées... ») ; le registre ironique dit le contraire de ce qu'il pense (antiphrase) pour créer une complicité intelligente avec le lecteur (Voltaire, Montesquieu) ; le registre pathétique émeut pour susciter la solidarité (Victor Hugo contre la peine de mort dans Le Dernier Jour d'un condamné) ; le registre didactique vise à instruire avec clarté et mesure (Cheikh Anta Diop démontrant l'antériorité des civilisations africaines).",
+          "Enfin, la rhétorique met au service de l'idée des figures de style ciblées : l'anaphore martèle une conviction, la gradation dramatise un constat, la question rhétorique contraint le lecteur à adhérer à une évidence, l'antithèse clarifie un choix moral, et la métaphore grave l'argument dans la mémoire. Maîtriser ces outils permet non seulement de décrypter n'importe quel texte d'idées, mais aussi d'écrire soi-même des discussions et dissertations convaincantes et nuancées."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Analyse stylistique d'un extrait du Discours sur le colonialisme (Aimé Césaire, 1950)",
+            "contenu": "« On me parle de progrès, de réalisations, de maladies guéries, de niveaux de vie élevés au-dessus d'eux-mêmes. Moi, je parle de sociétés vidées d'elles-mêmes, de cultures piétinées, d'institutions minées... » : notez l'opposition énonciative (« On » anonyme et hypocrite vs « Moi, je » assumé), les guillemets ironiques implicites sur le lexique colonial, l'anaphore « je parle de » et l'accumulation de participes passés à valeur destructrice (« vidées », « piétinées », « minées »)."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Boîte à outils des connecteurs logiques pour le BAC",
+            "contenu": "Cause : car, parce que, en effet, puisque. Conséquence : donc, ainsi, par conséquent, si bien que. Opposition : mais, en revanche, pourtant, au contraire. Concession : certes... mais, bien que (+ subjonctif), quoique, néanmoins, toutefois. Addition / gradation : de plus, en outre, qui plus est, voire."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des thèses dans un texte sur le numérique",
-        "enonce": "Soit l'extrait suivant : 'Beaucoup soutiennent que l'intelligence artificielle mènera inévitablement à l'obsolescence de l'esprit humain, privant les jeunes générations de tout effort intellectuel. C'est faire peu de cas de la plasticité de notre cerveau. En réalité, l'IA libère l'apprenant des tâches répétitives pour le propulser vers des sommets de créativité inédits.' Identifiez la thèse réfutée, la thèse défendue et l'articulateur de transition.",
+        "titre": "Identifier thèse réfutée, thèse défendue et connecteurs logiques",
+        "enonce": "Lisez ce court texte d'idées et répondez aux questions :\n« On entend souvent affirmer que les langues africaines nationales ne seraient pas aptes à exprimer les sciences modernes et la philosophie. Certes, leur enseignement écrit a longtemps été marginalisé par l'histoire coloniale. Toutefois, comme l'a magistralement démontré le savant sénégalais Cheikh Anta Diop en traduisant la théorie de la relativité d'Einstein en wolof, aucune langue humaine n'est naturellement inférieure à une autre. Par conséquent, promouvoir les langues nationales aux côtés du français constitue non un repli, mais un levier décisif de réussite scolaire et de souveraineté culturelle. »\n1. Quel est le thème du texte ?\n2. Formulez la thèse réfutée et la thèse défendue.\n3. Identifiez le type de raisonnement employé et relevez les connecteurs et modalisateurs clés.",
         "corrige_etapes": [
-          "Étape 1 : Repérer la thèse réfutée introduite par la doxa ou l'opinion adverse. Ici : 'L'intelligence artificielle mènera inévitablement à l'obsolescence de l'esprit humain.'",
-          "Étape 2 : Repérer l'articulateur de rupture ou d'opposition. Ici : 'C'est faire peu de cas...' et 'En réalité...'.",
-          "Étape 3 : Isoler la thèse défendue par l'auteur. Ici : 'L'IA libère l'apprenant des tâches répétitives pour le propulser vers des sommets de créativité inédits.'"
+          "1. Thème : la place et la capacité scientifique des langues africaines nationales (en particulier au Sénégal).",
+          "2. Thèse réfutée : les langues africaines seraient incapables d'exprimer la science moderne et la philosophie. Thèse défendue : toutes les langues sont capables de porter la pensée scientifique, et la promotion des langues nationales aux côtés du français favorise la réussite scolaire et la souveraineté culturelle.",
+          "3. Raisonnement concessif (« Certes... Toutefois... ») appuyé par un exemple argumentatif précis (Cheikh Anta Diop traduisant Einstein en wolof) et suivi d'une conclusion déductive (« Par conséquent... »). Modalisateurs : mise à distance de la thèse adverse par « On entend souvent » et le conditionnel « ne seraient pas » ; valorisation de la thèse défendue par « magistralement démontré » et « levier décisif »."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse d'un raisonnement concessif appliqué au commerce équitable",
-        "enonce": "Dans un marché dakarois, un commerçant discute du commerce équitable : 'Certes, les labels éthiques garantissent un revenu décent aux producteurs de mangues de la Casamance, mais les coûts de certification élèvent tellement le prix final que les consommateurs locaux ne peuvent plus se l'offrir.' Analysez la stratégie argumentative utilisée.",
+        "type": "Application",
+        "titre": "Repérer les procédés de l'ironie et du registre polémique",
+        "enonce": "Observez ces deux courts extraits :\n- Extrait A (Voltaire, Candide, ch. 3) : « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. Les trompettes, les fifres, les hautbois, les tambours, les canons formaient une harmonie telle qu'il n'y en eut jamais en enfer. »\n- Extrait B (Aimé Césaire, Discours sur le colonialisme) : « Entre colonisateur et colonisé, il n'y a de place que pour la corvée, l'intimidation, la pression, la police, l'impôt, le vol, le viol, les cultures obligatoires, le mépris, la méfiance, la morgue... »\nComparez les stratégies argumentatives (directe/indirecte), les registres et les figures de style utilisées par Voltaire et par Césaire.",
         "corrige_etapes": [
-          "Étape 1 : Identifier la concession. Le locuteur commence par accorder du crédit à l'adversaire via le mot 'Certes' ('les labels garantissent un revenu décent...').",
-          "Étape 2 : Identifier le pivot logique. Le mot 'mais' marque la rupture.",
-          "Étape 3 : Dégager l'argument principal du locuteur. L'argument massue porte sur l'exclusion des consommateurs locaux en raison des surcoûts induits."
+          "Extrait A (Voltaire) : argumentation indirecte (conte philosophique) et registre ironique. L'accumulation d'adjectifs mélioratifs (« beau, leste, brillant ») et l'énumération d'instruments musicaux sont brusquement brisées par l'intrus « les canons » et la chute « en enfer » : l'antiphrase ridiculise l'horreur absurde de la guerre.",
+          "Extrait B (Césaire) : argumentation directe (discours polémique). L'énumération accumulative sans conjonction (asyndète), la paronomase choc (« le vol, le viol ») et le lexique péjoratif martèlent sans détour la violence structurelle du système colonial.",
+          "Synthèse : Voltaire détruit par le sourire complice de l'ironie ; Césaire accuse frontalement par la véhémence polémique. Tous deux visent à éveiller la conscience morale du lecteur."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation et repérage des registres (Convaincre vs Persuader)",
-        "enonce": "À partir de vos connaissances sur l'argumentation, expliquez comment un auteur engagé dans la lutte contre l'exode rural au Sénégal peut combiner des arguments économiques (convaincre) et un plaidoyer lyrique sur la terre ancestrale (persuader). Illustrez votre propos par une structure de plan.",
+        "type": "Approfondissement",
+        "titre": "Transformer une opinion brute en paragraphe argumentatif concessif",
+        "enonce": "Sujet de discussion : « Les réseaux sociaux et les écrans numériques éloignent-ils définitivement la jeunesse africaine de la lecture et de la culture ? »\nRédigez un paragraphe argumentatif complet (12 à 15 lignes) adoptant un raisonnement concessif (« Certes... Toutefois... »), contenant au moins deux arguments hiérarchisés, un exemple précis ancré dans la réalité sénégalaise ou littéraire, et des connecteurs logiques rigoureux.",
         "corrige_etapes": [
-          "Étape 1 : Définir l'axe de la conviction (statistiques sur la pauvreté urbaine, rendements agricoles potentiels dans la Vallée du fleuve Sénégal).",
-          "Étape 2 : Définir l'axe de la persuasion (utilisation de métaphores organiques sur la mère-patrie, le cordon ombilical de la terre).",
-          "Étape 3 : Montrer la complémentarité des deux approches pour emporter l'adhésion totale du lecteur."
+          "Critère 1 (Concession initiale) : reconnaître honnêtement que l'usage excessif et passif des réseaux sociaux fragmente l'attention des lycéens et concurrence le temps consacré aux livres papier.",
+          "Critère 2 (Pivot concessif + arguments) : introduire la nuance (« Toutefois », « Cependant ») pour montrer que le numérique ne tue pas la lecture mais en transforme les supports : bibliothèques numériques accessibles sur smartphone, plateformes éducatives hors ligne, clubs de lecture en ligne permettant aux élèves de Dakar, Thiès ou Ziguinchor d'accéder aux œuvres de Mariama Bâ, Cheikh Hamidou Kane ou Senghor.",
+          "Critère 3 (Conclusion partielle) : conclure que le véritable enjeu n'est pas de condamner l'outil numérique, mais d'éduquer l'esprit critique pour faire des écrans des alliés du livre."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Résumer un paragraphe argumentatif au quart de sa longueur",
+        "enonce": "Texte à résumer (environ 120 mots) :\n« L'éducation ne saurait se réduire à l'accumulation mécanique de diplômes destinés à obtenir un emploi rémunérateur. Certes, la formation professionnelle demeure indispensable pour permettre à chaque jeune de subvenir dignement à ses besoins et de participer au développement économique de son pays. Cependant, une école qui oublierait la littérature, l'histoire et la philosophie risquerait de former des techniciens habiles mais dépourvus d'esprit critique et de mémoire collective. C'est pourquoi, comme le soulignait déjà Montaigne en préférant une \"tête bien faite\" à une \"tête bien pleine\", l'enseignement véritable doit unir la compétence pratique et la formation morale du citoyen libre. »\nConsigne : Résumez ce texte en 30 mots environ (tolérance +/- 10 %), en respectant l'énonciation et le mouvement logique, sans recopier de phrases entières.",
+        "corrige_etapes": [
+          "Étape 1 (Repérage du plan logique) : Thèse réfutée (école réduite au diplôme) -> Concession (utilité économique de la formation professionnelle) -> Opposition (danger d'oublier les humanités : perte d'esprit critique) -> Conclusion (unir compétence technique et formation citoyenne).",
+          "Étape 2 (Proposition de résumé en 32 mots) : « Bien que la formation professionnelle soit nécessaire au développement économique, l'école ne doit pas se limiter aux diplômes : elle doit aussi cultiver les humanités pour former des citoyens lucides et libres. »",
+          "Étape 3 (Vérification BAC) : pas de formule méta (« L'auteur dit que... »), respect de la progression concessive, suppression de l'exemple/citation de Montaigne, respect strict de la limite de mots."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation littéraire (type BAC Sénégal) — Pour défendre une cause juste, faut-il préférer la force directe du discours ou le détour de la fiction ?",
+        "enonce": "Sujet : Pour dénoncer les injustices et faire progresser les idées, certains écrivains choisissent l'argumentation directe (essais, discours, pamphlets), tandis que d'autres préfèrent le détour de la fiction (contes, romans, pièces de théâtre).\nEn vous appuyant sur des œuvres précises issues des littératures française et africaine, vous vous demanderez laquelle de ces deux voies est la plus efficace pour éveiller les consciences.",
+        "corrige_etapes": [
+          "Problématique : L'argumentation directe, par sa clarté rationnelle et sa franchise polémique, est-elle plus apte à convaincre et mobiliser que l'argumentation indirecte, qui séduit l'imaginaire et touche le cœur par la fiction ?",
+          "Introduction rédigée : De tout temps, les écrivains engagés ont cherché les moyens les plus sûrs de combattre l'injustice, l'intolérance ou l'oppression. Face à l'urgence morale et politique, deux grandes stratégies s'offrent à eux : l'argumentation directe, qui expose frontalement thèses et preuves dans des essais ou des discours, et l'argumentation indirecte, qui emprunte les détours de la fable, du roman ou du théâtre. Dès lors, laquelle de ces deux voies se révèle la plus efficace pour éveiller durablement les consciences ? Nous analyserons d'abord la puissance rationnelle et mobilisatrice de l'argumentation directe, puis les vertus persuasives et subversives de la fiction, avant de montrer que les combats les plus féconds reposent sur la complémentarité de ces deux armes littéraires.",
+          "Axe I — La force de clarté et de rigueur de l'argumentation directe : (1) L'essai et le traité apportent des preuves vérifiables qui parlent à la raison (convaincre) : Cheikh Anta Diop démontre scientifiquement la place de l'Afrique dans l'histoire universelle (Nations nègres et culture), Léopold Sédar Senghor théorise la Négritude et la Civilisation de l'Universel dans Liberté I ; (2) Le discours polémique et la lettre ouverte frappent l'opinion publique sans ambiguïté face à une urgence historique : Émile Zola dans « J'accuse...! » (1898) et Aimé Césaire dans le Discours sur le colonialisme (1950) nomment frontalement les coupables ; (3) Limite : l'essai reste parfois réservé à un public déjà lettré et peut braquer un lecteur attaché à ses préjugés, ou se heurter brutalement à la censure.",
+          "Axe II — L'efficacité subtile et universelle de l'argumentation indirecte : (1) La fiction contourne la censure et désarme la méfiance du lecteur par le plaisir esthétique : les Fables de La Fontaine et le conte philosophique Candide de Voltaire font rire tout en détruisant l'intolérance et la guerre ; (2) Le roman et le théâtre touchent le cœur (persuader) par l'empathie avec des personnages inoubliables : la douleur lucide de Ramatoulaye dans Une si longue lettre de Mariama Bâ, l'héroïsme des femmes cheminotes dans Les Bouts de bois de Dieu de Sembène Ousmane, la satire de Mour Ndiaye dans La Grève des bàttu d'Aminata Sow Fall ou le rire critique de Molière (Tartuffe) et de Marouba Fall ; (3) Limite : l'ironie ou l'allégorie risquent parfois d'être mal comprises si le lecteur s'arrête au premier degré.",
+          "Axe III — Dépassement : une complémentarité nécessaire : loin de s'exclure, les deux stratégies se renforcent mutuellement. Les plus grands esprits ont joué sur les deux tableaux : Voltaire écrit à la fois le Traité sur la tolérance (direct) et Candide (indirect) ; Aimé Césaire publie le Discours sur le colonialisme (direct) et La Tragédie du roi Christophe (indirect) ; Victor Hugo conjugue discours à l'Assemblée et grands romans sociaux (Les Misérables).",
+          "Conclusion rédigée : En somme, il n'existe pas de supériorité absolue d'une forme argumentative sur l'autre. Si l'argumentation directe s'impose par sa précision intellectuelle et son courage frontal face à l'urgence politique, l'argumentation indirecte possède le privilège irremplaçable d'émouvoir, de divertir et d'inscrire les idées dans la mémoire collective à travers des personnages vivants. C'est en unissant la lumière de la raison et la magie de la fiction que la littérature accomplit pleinement sa mission d'émancipation humaine."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire composé (type BAC Sénégal) — Aimé Césaire, Discours sur le colonialisme (1950)",
+        "enonce": "Texte support (extrait) :\n« On me parle de progrès, de \"réalisations\", de maladies guéries, de niveaux de vie élevés au-dessus d'eux-mêmes.\nMoi, je parle de sociétés vidées d'elles-mêmes, de cultures piétinées, d'institutions minées, de terres confisquées, de religions assassinées, de magnificences artistiques anéanties, d'extraordinaires possibilités supprimées.\nOn me lance à la tête des faits, des statistiques, des kilométrages de routes, de canaux, de chemins de fer.\nMoi, je parle de milliers d'hommes sacrifiés au Congo-Océan. Je parle de ceux qui, à l'heure où j'écris, sont en train de creuser à la main le port d'Abidjan. Je parle de millions d'hommes arrachés à leurs dieux, à leur terre, à leurs habitudes, à leur vie, à la vie, à la danse, à la sagesse. »\n(Aimé Césaire, Discours sur le colonialisme, Présence Africaine, 1950 / 1955.)\n\nConsigne : Vous ferez de cet extrait un commentaire composé. Vous pourrez montrer comment Aimé Césaire organise une réfutation méthodique de l'apologie coloniale en opposant la froide propagande matérielle à une dénonciation passionnée et humaniste des crimes du colonialisme.",
+        "corrige_etapes": [
+          "Introduction : Présentation d'Aimé Césaire, poète, dramaturge et député martiniquais, et du Discours sur le colonialisme (1950), réquisitoire majeur contre l'impérialisme européen. Situation de l'extrait : Césaire y réfute l'argument classique des « bienfaits matériels » de la colonisation. Projet de lecture : montrer comment la construction antithétique du texte démonte la propagande coloniale tout en faisant entendre un vibrant réquisitoire humaniste.",
+          "Axe I — Une architecture antithétique qui démonte la propagande coloniale : (1) L'alternance symétrique et frontale entre deux instances d'énonciation : le « On » anonyme, collectif et impersonnel des propagandistes coloniaux (« On me parle... On me lance à la tête... ») face au « Moi, je » vigoureux, courageux et engagé de l'orateur ; (2) La mise à distance ironique du discours colonial : guillemets critiques sur « \"réalisations\" », accumulation technocratique froide et inhumaine (« statistiques », « kilométrages de routes, de canaux, de chemins de fer ») qui réduit le progrès à du béton ; (3) Le verbe violent « On me lance à la tête » dévoile l'agressivité rhétorique d'une propagande qui cherche à assommer l'esprit critique.",
+          "Axe II — Un réquisitoire polémique et pathétique au service de la dignité humaine : (1) L'anaphore martelée « Moi, je parle de... Je parle de... » donne au texte le souffle d'un grand discours judiciaire ; (2) La gradation tragique du bilan culturel et humain : dans le deuxième paragraphe, sept groupes nominaux suivis de participes passés évoquent une destruction systématique (« vidées », « piétinées », « minées », « confisquées », « assassinées », « anéanties », « supprimées ») ; (3) Le passage du constat général aux exemples probants concrets et actuels (« Congo-Océan », « port d'Abidjan », « à l'heure où j'écris ») puis l'élargissement pathétique aux « millions d'hommes » dépouillés de leur être même (« à leur vie, à la vie, à la danse, à la sagesse »), prouvant que la colonisation détruit des civilisations entières.",
+          "Conclusion : Synthèse montrant comment Césaire allie rigueur réfutative (convaincre par les faits précis) et puissance rythmique et émotionnelle (persuader par l'anaphore et l'antithèse). Ouverture possible vers « De l'esclavage des Nègres » de Montesquieu (autre réquisitoire célèbre, mais sur le mode ironique) ou vers Coups de pilon de David Diop."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on 'thèse réfutée' dans un texte argumentatif ?",
+        "question": "Dans l'analyse d'un texte argumentatif, comment distingue-t-on le thème de la thèse ?",
         "options": [
-          "La position que l'auteur défend farouchement",
-          "La position adverse que l'auteur combat ou contredit",
-          "L'exemple concret utilisé pour illustrer un argument",
-          "La conclusion générale du texte"
+          "Le thème est la conclusion ; la thèse est le titre",
+          "Le thème est le sujet général abordé ; la thèse est la prise de position précise de l'auteur sur ce sujet",
+          "Le thème concerne les exemples ; la thèse concerne uniquement les connecteurs",
+          "Ce sont deux synonymes exacts"
         ],
         "correctIndex": 1,
-        "explanation": "La thèse réfutée est l'idée ou l'opinion que l'auteur attaque et cherche à détruire au fil de son argumentation."
+        "explanation": "Sur un même thème (ex. la colonisation ou l'éducation), deux auteurs peuvent défendre des thèses radicalement opposées."
       },
       {
-        "question": "Quelle est la principale différence entre convaincre et persuader ?",
+        "question": "Quelle notion rhétorique d'Aristote désigne l'appel à la raison et à la rigueur logique (convaincre) ?",
         "options": [
-          "Convaincre utilise la logique et la raison, persuader fait appel aux émotions.",
-          "Convaincre est réservé aux textes poétiques, persuader aux textes scientifiques.",
-          "Il n'y a aucune différence théorique.",
-          "Convaincre s'adresse aux enfants, persuader aux adultes."
+          "Le pathos",
+          "Le logos",
+          "L'ethos",
+          "L'hybris"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le logos repose sur la logique et les preuves ; le pathos mobilise les émotions ; l'ethos construit la crédibilité morale de l'orateur."
+      },
+      {
+        "question": "Quel type de raisonnement part d'une loi ou d'un principe général pour en tirer une conséquence particulière ?",
+        "options": [
+          "Le raisonnement inductif",
+          "Le raisonnement déductif",
+          "Le raisonnement par analogie",
+          "Le raisonnement concessif"
+        ],
+        "correctIndex": 1,
+        "explanation": "La déduction descend du général au particulier (ex. le syllogisme), tandis que l'induction remonte de cas particuliers vers une règle générale."
+      },
+      {
+        "question": "Quel texte célèbre de Montesquieu (1748) utilise l'ironie et le raisonnement par l'absurde pour dénoncer la traite négrière ?",
+        "options": [
+          "« De l'esclavage des Nègres » (De l'esprit des lois)",
+          "Le Contrat social",
+          "Les Essais",
+          "La Préface de Cromwell"
         ],
         "correctIndex": 0,
-        "explanation": "Convaincre s'adresse à l'intellect par des preuves rationnelles, tandis que persuader mobilise la sensibilité et la rhétorique émotive."
+        "explanation": "Montesquieu feint d'énumérer les « raisons » absurdes des esclavagistes pour en démontrer la monstruosité morale."
       },
       {
-        "question": "Qu'est-ce qu'un raisonnement inductif ?",
+        "question": "Lequel de ces genres relève de l'argumentation INDIRECTE ?",
         "options": [
-          "Passer d'une règle générale à un cas particulier",
-          "Partir de faits particuliers pour aboutir à une loi générale",
-          "Supposer le contraire de ce que l'on veut prouver",
-          "Refuser d'admettre les arguments de son adversaire"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'induction procède du particulier au général, contrairement à la déduction."
-      },
-      {
-        "question": "Dans une structure concessive (type 'Certes... mais...'), à quoi sert le 'certes' ?",
-        "options": [
-          "À rejeter totalement l'avis du lecteur",
-          "À admettre provisoirement un argument adverse pour mieux le nuancer ou le contrer",
-          "À conclure définitivement le débat",
-          "À introduire un exemple historique"
-        ],
-        "correctIndex": 1,
-        "explanation": "La concession permet d'accorder un point à l'adversaire pour paraître objectif avant d'avancer son argument principal."
-      },
-      {
-        "question": "Quel élément joue le rôle de l'illustration concrète dans l'argumentation ?",
-        "options": [
-          "L'argument",
-          "La thèse",
-          "L'exemple",
-          "Le modalisateur"
+          "L'essai philosophique",
+          "Le manifeste littéraire",
+          "Le conte philosophique (ex. Candide de Voltaire)",
+          "La lettre ouverte"
         ],
         "correctIndex": 2,
-        "explanation": "L'exemple concrétise l'argument abstrait en le rattachant à un fait réel ou vérifiable."
+        "explanation": "Le conte philosophique, la fable, le roman et le théâtre argumentent indirectement en passant par la fiction et les personnages."
+      },
+      {
+        "question": "Quelle est la fonction principale des connecteurs « certes... toutefois... » ?",
+        "options": [
+          "Marquer une simple addition",
+          "Introduire un raisonnement concessif (admettre partiellement avant de nuancer ou réfuter)",
+          "Exprimer uniquement la cause",
+          "Annoncer un exemple illustratif"
+        ],
+        "correctIndex": 1,
+        "explanation": "La paire « certes... toutefois / mais / cependant » est la marque canonique de la concession."
+      },
+      {
+        "question": "Quel est l'effet produit par le verbe « prétendre » dans la phrase « Certains prétendent que la lecture disparaît » ?",
+        "options": [
+          "Il valide pleinement la thèse citée",
+          "C'est un modalisateur qui discrédite et met à distance la thèse adverse",
+          "Il exprime une certitude scientifique",
+          "Il introduit une métaphore"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Prétendre » signale que l'auteur considère l'affirmation rapportée comme fausse ou infondée, à l'inverse de « démontrer »."
+      },
+      {
+        "question": "Qu'est-ce qu'une question rhétorique (ou fausse question) ?",
+        "options": [
+          "Une question dont l'auteur ignore réellement la réponse",
+          "Une question qui contient implicitement sa réponse évidente afin de forcer l'adhésion du lecteur",
+          "Une question posée uniquement dans un dialogue de théâtre",
+          "Une question portant sur une règle de grammaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "La question rhétorique interpelle vivement le destinataire tout en présentant l'opinion de l'auteur comme une évidence."
+      },
+      {
+        "question": "Dans le Discours sur le colonialisme, comment Aimé Césaire oppose-t-il sa voix à la propagande coloniale ?",
+        "options": [
+          "En utilisant uniquement la 3e personne neutre",
+          "Par l'antithèse énonciative entre « On me parle... » (anonyme) et « Moi, je parle de... » (engagé)",
+          "En écrivant un sonnet en alexandrins",
+          "En citant uniquement des fables animalières"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cette opposition frontale met face à face l'hypocrisie impersonnelle de la propagande et le témoignage courageux du poète anticolonialiste."
+      },
+      {
+        "question": "Quelle est la règle essentielle à respecter dans l'épreuve de résumé de texte au Baccalauréat ?",
+        "options": [
+          "Commencer par « Dans ce texte, l'auteur pense que... » et donner son avis personnel",
+          "Suivre fidèlement le mouvement logique du texte en reformulant avec ses propres mots, sans commentaire personnel",
+          "Recopier mot pour mot les exemples les plus longs",
+          "Remplacer tous les arguments par des citations d'autres livres"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le résumé adopte l'énonciation même du texte source, suit son ordre logique, reformule sans plagier et s'interdit tout jugement personnel (réservé à la discussion)."
+      },
+      {
+        "question": "Qu'est-ce qu'un sophisme ?",
+        "options": [
+          "Une figure de style poétique",
+          "Un raisonnement fallacieux qui a l'apparence de la logique mais repose sur une erreur ou une manipulation",
+          "Un synonyme de syllogisme rigoureux",
+          "Un exemple tiré de la littérature africaine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Savoir repérer les sophismes (généralisation hâtive, faux dilemme, attaque personnelle) est essentiel pour développer son esprit critique."
+      },
+      {
+        "question": "Quel rôle joue un exemple « argumentatif » (ou probant) par rapport à un exemple simplement « illustratif » ?",
+        "options": [
+          "Il sert lui-même de preuve décisive pour établir ou réfuter une thèse (ex. Cheikh Anta Diop traduisant Einstein en wolof)",
+          "Il sert uniquement à allonger la copie",
+          "Il est toujours inventé",
+          "Il ne doit jamais être utilisé en dissertation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un exemple probant a une valeur de démonstration réelle, tandis qu'un exemple illustratif éclaire concrètement une idée déjà démontrée."
       }
     ],
     "fiche_memo": [
-      "La thèse défendue est la position centrale adoptée et soutenue par l'auteur.",
-      "L'argument est l'idée abstraite et logique qui justifie la thèse.",
-      "L'exemple est le fait précis qui illustre et prouve l'argument.",
-      "Convaincre = mobiliser la raison et la logique pure.",
-      "Persuader = mobiliser les émotions, les sentiments et la rhétorique.",
-      "Le raisonnement déductif va du général au particulier.",
-      "Le raisonnement inductif va du particulier au général."
+      "Architecture de base : distinguer Thème (sujet), Thèse défendue, Thèse réfutée, Arguments (idées générales) et Exemples (illustratifs ou probants).",
+      "Trois visées : Convaincre (raison, logos), Persuader (émotion, pathos, rhétorique), Délibérer (peser le pour et le contre).",
+      "Cinq raisonnements majeurs : déductif (général -> particulier), inductif (particulier -> général), par analogie (comparaison), concessif (certes... mais), par l'absurde (Montesquieu).",
+      "Argumentation directe (essai, discours, pamphlet : Césaire, Senghor, Cheikh Anta Diop, Zola) vs indirecte (fable, conte philosophique, roman, théâtre : Voltaire, La Fontaine, Birago Diop, Mariama Bâ, Aminata Sow Fall).",
+      "Énonciation et modalisation : observer les pronoms (« je », « nous », « on »), le lexique mélioratif/péjoratif, le conditionnel de distance et les verbes de jugement (« prétendre » vs « démontrer »).",
+      "Registres persuasifs : polémique (attaque frontale, Césaire), ironique (antiphrase complice, Voltaire/Montesquieu), pathétique (émotion, Hugo), didactique (enseignement clair).",
+      "Connecteurs logiques : ils forment le squelette du texte ; les repérer permet de réussir aussi bien le résumé que la dissertation.",
+      "Méthode BAC : dans un résumé, reformuler fidèlement sans commentaire personnel ; dans une discussion/dissertation, privilégier le raisonnement concessif et les exemples littéraires précis."
     ],
     "lexique": [
       {
         "terme": "Thèse",
-        "definition": "Opinion ou position adoptée et défendue par un auteur au sein d'un texte argumentatif."
+        "definition": "Position ou opinion précise que l'énonciateur cherche à défendre (thèse défendue) ou à combattre (thèse réfutée) à propos d'un thème donné."
       },
       {
-        "terme": "Argument",
-        "definition": "Idée générale et logique avancée pour prouver ou appuyer une thèse."
+        "terme": "Convaincre / Persuader",
+        "definition": "Convaincre fait appel à la raison et aux preuves logiques (logos) ; persuader fait appel à la sensibilité, aux valeurs et aux émotions (pathos)."
       },
       {
-        "terme": "Exemple",
-        "definition": "Fait concret, citation ou situation précise servant à illustrer un argument."
+        "terme": "Raisonnement concessif",
+        "definition": "Démarche argumentative qui admet provisoirement la validité partielle d'un argument adverse (« certes ») avant de le dépasser (« toutefois », « mais »)."
       },
       {
-        "terme": "Convaincre",
-        "definition": "Obtenir l'adhésion d'autrui en faisant appel à sa raison et à sa logique."
+        "terme": "Raisonnement par l'absurde",
+        "definition": "Procédé qui feint d'adopter la thèse adverse pour en déduire des conséquences ridicules ou inhumaines qui la détruisent (ex. Montesquieu sur l'esclavage)."
       },
       {
-        "terme": "Persuader",
-        "definition": "Obtenir l'adhésion d'autrui en faisant appel à sa sensibilité et à ses émotions."
+        "terme": "Argumentation indirecte",
+        "definition": "Stratégie consistant à défendre une thèse à travers la fiction (fable, conte philosophique, roman, théâtre) pour plaire, émouvoir ou contourner la censure."
       },
       {
-        "terme": "Concession",
-        "definition": "Action d'admettre provisoirement un argument adverse avant de le nuancer."
+        "terme": "Modalisation",
+        "definition": "Ensemble des indices linguistiques (adverbes, conditionnel, lexique évaluatif, guillemets) marquant le degré de certitude ou le jugement de l'énonciateur."
       },
       {
-        "terme": "Réfutation",
-        "definition": "Ensemble des arguments visant à détruire la thèse adverse."
+        "terme": "Ironie / Antiphrase",
+        "definition": "Procédé consistant à dire le contraire de ce que l'on pense réellement tout en laissant des indices permettant au lecteur complice de décoder la critique."
+      },
+      {
+        "terme": "Registre polémique",
+        "definition": "Tonalité combative et véhémente qui attaque frontalement une thèse ou une injustice (ex. Aimé Césaire dans le Discours sur le colonialisme)."
+      },
+      {
+        "terme": "Sophisme",
+        "definition": "Raisonnement fallacieux ayant l'apparence de la rigueur logique mais destiné à tromper ou reposant sur un biais (généralisation abusive, faux dilemme)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notions clés",
+        "front": "Quelle est la différence entre convaincre, persuader et délibérer ?",
+        "back": "Convaincre : faire appel à la raison (logos). Persuader : toucher les émotions et les valeurs (pathos). Délibérer : examiner le pour et le contre avant de choisir."
+      },
+      {
+        "tag": "Raisonnements",
+        "front": "Comment fonctionne un raisonnement par l'absurde ? Donnez un exemple célèbre.",
+        "back": "On feint d'accepter la thèse adverse pour en tirer une conséquence odieuse ou ridicule. Exemple : Montesquieu dans « De l'esclavage des Nègres » (De l'esprit des lois, 1748)."
+      },
+      {
+        "tag": "Stratégies",
+        "front": "Quels sont les atouts de l'argumentation indirecte (fiction) par rapport à l'essai direct ?",
+        "back": "Elle contourne la censure, désarme les préjugés par le plaisir du récit, émeut par des personnages vivants et touche un large public (Voltaire, La Fontaine, Mariama Bâ, Aminata Sow Fall)."
+      },
+      {
+        "tag": "Énonciation",
+        "front": "Comment la modalisation trahit-elle la prise de position d'un auteur ?",
+        "back": "Par le lexique mélioratif/péjoratif, les guillemets ironiques, le conditionnel de mise à distance (« serait ») et les verbes de jugement (« prétendre » vs « démontrer »)."
+      },
+      {
+        "tag": "Œuvre BAC",
+        "front": "Quelle stratégie utilise Aimé Césaire dans le Discours sur le colonialisme (1950) ?",
+        "back": "Une argumentation directe et polémique opposant le « On » hypocrite de la propagande coloniale au « Moi, je » engagé, appuyée par l'anaphore, l'antithèse et des faits précis."
+      },
+      {
+        "tag": "Méthode BAC",
+        "front": "Quelle règle d'or faut-il respecter pour réussir un résumé de texte au Baccalauréat ?",
+        "back": "Suivre l'ordre logique du texte, reformuler les idées principales avec ses propres mots sans plagier ni ajouter d'avis personnel, et respecter strictement le nombre de mots."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de l'architecture argumentative, distinction entre convaincre et persuader, et analyse des principaux types de raisonnements logiques."
+    }
   },
   {
     "id": "tle-fr-06-langue-et-style",
@@ -37392,239 +38479,442 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 6,
     "titre_chapitre": "Les ressources de la langue et du style",
     "duree_heures": 4,
+    "partie": "Partie II — Argumentation et maîtrise de la langue",
+    "resume_court": "Maîtrise des outils d’analyse linguistique et stylistique exigés au Baccalauréat : figures de style, registres littéraires, situation d’énonciation, modalisation, points de vue narratifs et discours rapportés.",
     "objectifs_pedagogiques": [
-      "Analyser la situation d'énonciation et identifier les marques de subjectivité",
-      "Maîtriser les principales figures de style et leur fonction argumentative",
-      "Reconnaître et interpréter les tonalités littéraires dans un texte d'examen",
-      "Répondre avec rigueur aux questions de grammaire et de stylistique du baccalauréat"
+      "Identifier et interpréter avec précision les figures de style (analogie, opposition, insistance, atténuation, substitution) dans leur portée argumentative",
+      "Caractériser les principales tonalités littéraires (lyrique, tragique, épique, pathétique, satirique, ironique, polémique, didactique) à partir d’indices textuels concordants",
+      "Analyser la situation d’énonciation, la modalisation et les formes de discours rapportés pour dégager la position de l’énonciateur",
+      "Distinguer les trois focalisations narratives (zéro, interne, externe) et en mesurer les effets sur le lecteur",
+      "Mobiliser ces outils dans le commentaire composé, le texte suivi de questions et la dissertation du Baccalauréat"
     ],
     "prerequis": [
-      "Notions de grammaire de phrase",
-      "Identification des classes grammaticales",
-      "Premières approches de l'analyse linéaire"
+      "Maîtrise des classes grammaticales et des fonctions syntaxiques de base",
+      "Distinction entre sens dénoté et sens connoté d’un terme",
+      "Notions fondamentales de lecture analytique (thème, thèse, champs lexicaux)"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans la phrase « Cette obscure clarté qui tombe des étoiles » (Corneille), quelle figure de style associe deux termes antonymes dans un même syntagme ?",
+        "options": [
+          "Une antithèse",
+          "Un oxymore",
+          "Une litote",
+          "Une antiphrase"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’oxymore réunit deux mots de sens opposé à l’intérieur d’un même groupe grammatical (« obscure clarté »), contrairement à l’antithèse qui les oppose à distance dans la phrase."
+      },
+      {
+        "question": "Quel terme désigne l’ensemble des procédés linguistiques qui manifestent la subjectivité et le degré de certitude du locuteur ?",
+        "options": [
+          "La focalisation",
+          "La modalisation",
+          "La parataxe",
+          "La diégèse"
+        ],
+        "correctIndex": 1,
+        "explanation": "La modalisation regroupe les indices lexicaux (adjectifs évaluatifs, verbes d’opinion) et grammaticaux (adverbes modaux, conditionnel, types de phrases) par lesquels le locuteur s’implique dans son énoncé."
+      },
+      {
+        "question": "Lorsque le narrateur ne sait que ce que voit, ressent ou pense un seul personnage, de quelle focalisation s’agit-il ?",
+        "options": [
+          "La focalisation zéro",
+          "La focalisation externe",
+          "La focalisation interne",
+          "La focalisation omnisciente"
+        ],
+        "correctIndex": 2,
+        "explanation": "En focalisation interne, le récit est filtré par la conscience et les perceptions d’un personnage précis ; le lecteur découvre la scène à travers son regard."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Situation d'énonciation et modalisation",
+        "titre": "1. Les grandes familles de figures de style et leur valeur argumentative",
         "explication_complete": [
-          "L'énonciation est l'acte de production d'un énoncé individuel. Analyser la situation d'énonciation consiste à repérer le je, le ici et le maintenant qui structurent le discours. Dans tout texte argumentatif ou littéraire, l'émetteur ne se contente pas de transmettre une information brute : il s'implique dans son discours, prend position et cherche à influencer le récepteur. Cette empreinte de la subjectivité se nomme la modalisation.",
-          "Les modalisateurs sont l'ensemble des procédés linguistiques par lesquels le locuteur exprime son jugement, son degré de certitude ou ses émotions. On distingue traditionnellement les modalisateurs lexicaux (verbes d'opinion comme 'penser', 'croire', adjectifs évaluatifs comme 'remarquable', 'abject', noms dépréciatifs ou mélioratifs) et les modalisateurs grammaticaux (auxiliaires modaux, modes et temps verbaux, adverbes de doute ou de certitude comme 'peut-être', 'assurément', phrases interrogatives ou exclamatives)."
+          "Au Baccalauréat sénégalais (séries L et S), la connaissance des figures de style ne vise jamais un simple étiquetage mécanique. Une figure de style est un écart expressif par rapport à l’usage ordinaire de la langue, conçu pour produire un effet de sens, d’émotion ou de persuasion. On regroupe généralement les figures les plus fréquentes en cinq familles opérationnelles : les figures d’analogie, d’opposition, d’insistance (ou d’amplification), d’atténuation et de substitution. Savoir les classer par effet recherché évite les confusions et oriente immédiatement l’interprétation.",
+          "Les figures d’analogie rapprochent deux réalités pour éclairer l’une par l’autre. La comparaison relie explicitement un comparé et un comparant au moyen d’un outil comparatif (comme, tel, semblable à, pareil à). La métaphore supprime cet outil pour fusionner les deux univers ; lorsqu’elle se déploie sur plusieurs phrases autour d’un même champ lexical, on parle de métaphore filée. La personnification attribue des traits, des sentiments ou des actions humaines à un objet, un animal ou un élément naturel (ainsi la locomotive « vivante » dans Les Bouts de bois de Dieu d’Ousmane Sembène). L’allégorie, enfin, incarne une idée abstraite (la Justice, la Mort, la Liberté) sous les traits concrets d’un être animé ou d’une scène développée.",
+          "Les figures d’opposition mettent en tension des réalités contraires pour souligner un conflit moral, social ou esthétique. L’antithèse oppose deux termes ou deux propositions de sens contraire dans une même phrase ou un même paragraphe (« Être ou ne pas être » ; la tradition et la modernité chez Cheikh Hamidou Kane). L’oxymore resserre cette contradiction dans un seul syntagme (« un silence assourdissant », « soleil noir ») afin de traduire un paradoxe vécu. Le chiasme croise symétriquement les termes selon le schéma AB/BA (« Il faut manger pour vivre et non vivre pour manger »), créant un effet de clausule frappante ou d’enfermement. L’antiphrase, ressort privilégié de l’ironie, consiste à dire exactement le contraire de ce que l’on pense pour mieux dénoncer.",
+          "Les figures d’insistance et d’atténuation modulent l’intensité du propos. L’hyperbole exagère démesurément la réalité pour frapper l’imagination ; l’anaphore répète un même mot ou groupe de mots en tête de phrase ou de vers pour créer un martèlement incantatoire ou polémique ; la gradation ordonne les termes selon une intensité croissante ou décroissante. À l’opposé, la litote consiste à dire le moins pour suggérer le plus (« Va, je ne te hais point » signifie « je t’aime »), tandis que l’euphémisme adoucit une réalité jugée brutale ou taboue (« il nous a quittés » pour « il est mort »). Quant aux figures de substitution, la métonymie remplace un terme par un autre qui lui est lié logiquement (le contenant pour le contenu : « boire un verre » ; le lieu pour l’institution : « le Palais a décidé »), et la synecdoque désigne le tout par la partie ou la partie par le tout (« une voile à l’horizon » pour un navire)."
         ],
         "encadres": [
           {
-            "type": "REGLE",
-            "titre": "Les indices de l'énonciation",
-            "contenu": "Repérer l'énonciation implique de traquer les pronoms personnels de 1ère et 2ème personnes (je, tu, nous, vous), les indices spatiotemporels ancrés dans la situation (ici, maintenant, hier, demain) par opposition aux temps du récit (passé simple, imparfait) et au système du discours (présent, passé composé, futur)."
-          },
-          {
             "type": "METHODE",
-            "titre": "Comment analyser la modalisation dans une copie d'examen",
-            "contenu": "1. Relever les termes mélioratifs ou péjoratifs qui trahissent la partialité du locuteur. 2. Repérer les adverbes modaux qui nuancent l'affirmation. 3. Interpréter la visée argumentative : le locuteur cherche-t-il à convaincre par la raison ou à persuader par l'émotion ?"
+            "titre": "La démarche en trois temps pour commenter une figure de style",
+            "contenu": "1. Relever et citer précisément le segment textuel entre guillemets. 2. Nommer exactement le procédé (métaphore filée, antithèse, antiphrase, hyperbole...). 3. Interpréter sa fonction dans le contexte : quel sentiment, quelle critique sociale ou quelle thèse cette figure renforce-t-elle ? Bannir toute formule vide du type « pour embellir le texte »."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Application sur un extrait de discours",
-            "contenu": "Dans la phrase 'Il est absolument intolérable que cette situation perdure dans nos banlieues dakaroises', le modalisateur lexical 'intolérable' (adjectif qualificatif à valeur péjorative) et l'adverbe 'absolument' (modalisateur grammatical de renforcement) traduisent l'indignation vive de l'énonciateur.",
-            "conclusion": "La subjectivité est ici manifeste et vise à susciter la révolte du lecteur."
+            "titre": "Analyse stylistique d’un passage d’Une si longue lettre",
+            "contenu": "Lorsque Ramatoulaye écrit que la polygamie s’est abattue sur son foyer « comme un coup de tonnerre dans un ciel serein », la comparaison associe la trahison conjugale à un cataclysme atmosphérique brutal et imprévisible. L’opposition implicite entre « coup de tonnerre » (violence, fracas) et « ciel serein » (calme, confiance de vingt-cinq années de mariage) dramatise la rupture et suscite d’emblée la compassion du lecteur."
           }
         ],
-        "formules": [
-          "Modalisateur = Élément linguistique révélant la subjectivité du locuteur.",
-          "Discours vs Récit = Présence vs Absence d'ancrage dans la situation d'énonciation."
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Les tonalités littéraires",
+        "titre": "2. Les registres littéraires (tonalités) et leur identification",
         "explication_complete": [
-          "La tonalité (ou registre) correspond à l'effet recherché sur le lecteur, à l'atmosphère dominante d'un texte. Elle naît de l'interaction entre le lexique, la syntaxe, les figures de style et la thématique abordée. Un même texte peut mêler plusieurs registres, bien que l'un d'eux s'avère généralement dominant.",
-          "Parmi les tonalités exigées au baccalauréat, le registre lyrique exprime les sentiments intimes (mélancolie, amour, mort) avec une forte présence de la première personne. Le registre tragique confronte l'homme à une fatalité incontournable, suscitant la terreur et la pitié. Le registre épique célèbre des exploits surhumains en amplifiant la réalité. Le registre satirique moque les travers d'une époque ou d'un individu par le rire ou l'ironie. Le registre polémique vise l'attaque frontale et le débat d'idées agressif. Enfin, le registre pathétique émeut profondément le lecteur face à la souffrance imméritée."
+          "Le registre littéraire — également appelé tonalité — désigne l’effet dominant qu’un texte cherche à produire sur la sensibilité ou l’intelligence du lecteur. Il ne se confond ni avec le genre littéraire (roman, théâtre, poésie, essai), ni avec le niveau de langue (familier, courant, soutenu). Un même genre peut mobiliser plusieurs registres : une pièce de théâtre peut mêler le tragique et le lyrique, et un roman social comme Les Bouts de bois de Dieu alterne entre le registre épique, le registre pathétique et le registre satirique.",
+          "Certains registres visent prioritairement l’émotion. Le registre lyrique exprime l’épanchement des sentiments intimes (amour, nostalgie, douleur, communion avec la nature) ; il se reconnaît à l’omniprésence de la première personne, aux champs lexicaux de la sensibilité, aux exclamations et à la musicalité du rythme (anaphores, assonances, comme dans les poèmes de Léopold Sédar Senghor). Le registre pathétique cherche à éveiller une profonde pitié devant une souffrance humaine imméritée, en accumulant les détails concrets de la détresse, les exclamations et les métaphores de la douleur. Le registre tragique, souvent confondu avec le pathétique, se distingue par la présence d’une fatalité écrasante (destin, loi divine, conflit culturel insoluble) contre laquelle le héros lutte en vain, ce qui inspire à la fois terreur et pitié.",
+          "D’autres registres relèvent de la célébration ou du combat d’idées. Le registre épique grandit les hommes et les événements au-delà de la mesure ordinaire : il recourt aux hyperboles, aux pluriels collectifs, aux comparaisons grandioses et aux gradations pour transformer une lutte (comme la marche des femmes de Thiès à Dakar) en geste héroïque. Le registre polémique engage un affrontement direct et violent contre un adversaire ou une idéologie : questions rhétoriques pressantes, lexique péjoratif, apostrophes, rythme binaire ou ternaire incisif.",
+          "Enfin, les registres critiques et pédagogiques sollicitent le recul intellectuel. Le registre satirique dénonce les vices d’une société ou d’un individu en les tournant en ridicule par la caricature et l’exagération. Le registre ironique, plus subtil, feint d’approuver ce qu’il condamne grâce à l’antiphrase, au décalage entre le fond et la forme, et à la connivence avec un lecteur lucide (comme chez Voltaire ou Mongo Beti). Le registre didactique, quant à lui, vise à instruire ou à convaincre méthodiquement par la clarté des définitions, des connecteurs logiques et des exemples."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre pathétique, tragique et lyrique",
+            "contenu": "Un texte triste n’est pas automatiquement tragique. Le lyrique met l’accent sur la subjectivité et le chant intérieur du « je » ; le pathétique cherche à arracher des larmes devant la misère ou l’injustice ; le tragique suppose une impasse absolue dictée par une force supérieure (fatalité, mort inéluctable, dilemme sans issue)."
+          },
+          {
+            "type": "REGLE",
+            "titre": "La preuve par faisceau d’indices",
+            "contenu": "Un registre ne se décrète jamais par intuition : il se démontre par au moins trois indices convergents relevant de domaines distincts (un champ lexical dominant, une ponctuation ou une syntaxe particulière, et une ou deux figures de style caractéristiques)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Situation d’énonciation, modalisation et discours rapportés",
+        "explication_complete": [
+          "Tout texte est le produit d’un acte de parole inscrit dans une situation d’énonciation précise : qui parle (l’énonciateur ou locuteur) ? À qui s’adresse-t-il (le destinataire ou allocutaire) ? Où et quand parle-t-il ? Le linguiste Émile Benveniste distingue deux grands plans d’énonciation. Le discours est ancré dans la situation d’énonciation : il multiplie les embrayeurs (pronoms je/tu/nous/vous, déictiques spatio-temporels ici, maintenant, aujourd’hui, demain) et privilégie le présent, le passé composé et le futur. Le récit (ou histoire), coupé de la situation présente, efface les marques de l’énonciateur au profit de la troisième personne, du passé simple, de l’imparfait et d’indicateurs absolus (ce jour-là, la veille, à Saint-Louis).",
+          "À l’intérieur du discours comme du récit, la modalisation désigne l’ensemble des marques par lesquelles le locuteur exprime son point de vue, son jugement de valeur ou son degré de certitude vis-à-vis de ce qu’il énonce. Les modalisateurs lexicaux incluent les termes mélioratifs (admirable, lucide, courageux) ou péjoratifs (méprisable, archaïque, absurde), ainsi que les verbes d’opinion et de sentiment (croire, craindre, déplorer, estimer). Les modalisateurs grammaticaux comprennent les adverbes modaux (certes, sans doute, malheureusement, assurément), les modes verbaux (le conditionnel de doute ou d’hypothèse, le subjonctif du souhait, l’impératif de l’injonction), les verbes modaux (devoir, pouvoir, falloir) et les types de phrases (interrogations rhétoriques, exclamations).",
+          "L’analyse énonciative porte également sur la polyphonie, c’est-à-dire la manière dont un texte fait entendre plusieurs voix grâce aux discours rapportés. Le discours direct reproduit fidèlement les paroles prononcées, encadrées par des guillemets ou introduites par un tiret : il crée un effet de vivacité, de réalisme et d’authenticité. Le discours indirect intègre les paroles dans une proposition subordonnée complétive ou interrogative indirecte, avec transposition des pronoms, des temps et des repères temporels : il permet au narrateur de résumer, de filtrer et de garder le contrôle sur les propos rapportés.",
+          "Le discours indirect libre, particulièrement prisé des romanciers réalistes et contemporains, combine la syntaxe du récit (troisième personne, imparfait ou conditionnel, absence de guillemets et de verbe introducteur) avec les marques expressives de l’oralité du personnage (exclamations, questions, lexique familier ou affectif). Il abolit la frontière entre la voix du narrateur et les pensées intimes du personnage, favorisant soit l’empathie, soit une distance ironique subtile."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Identification d'une tonalité",
-            "contenu": "On ne décrète jamais une tonalité : on la démontre en relevant un faisceau d'indices concordants (champs lexicaux, types de phrases, figures d'amplification ou d'atténuation)."
+            "titre": "Distinguer discours indirect et discours indirect libre",
+            "contenu": "Discours indirect : « Modou affirma qu’il ne reviendrait pas le lendemain. » (verbe de parole + subordonnée). Discours indirect libre : « Non, il ne reviendrait pas demain ! À quoi bon s’expliquer encore ? » (aucune subordination, mais conservation de l’imparfait/conditionnel et de la 3e personne avec l’expressivité du personnage)."
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusions fréquentes entre registres",
-            "contenu": "Ne pas confondre le pathétique (qui attend la compassion face au malheur) et le tragique (qui enferme le héros dans un destin inexorable sans issue heureuse possible)."
+            "type": "METHODE",
+            "titre": "Exploiter l’énonciation dans un texte argumentatif",
+            "contenu": "Observez l’évolution des pronoms : un « je » témoigne d’un engagement personnel ; un « nous » inclusif associe le lecteur à la cause défendue ; un « on » indéfini peut exprimer une vérité générale ou prendre une distance méprisante envers les adversaires visés."
           }
-        ]
+        ],
+        "formules": []
       },
       {
-        "titre": "3. Les figures de style incontournables au Bac",
+        "titre": "4. Focalisations narratives, rythme et syntaxe expressive",
         "explication_complete": [
-          "Les figures de style ne sont pas de simples parures ornementales ou des ornements creux : elles constituent le cœur de la force expressive et argumentative du texte littéraire. L'examinateur du baccalauréat attend du candidat qu'il sache identifier la figure, la nommer précisément, mais surtout interpréter sa fonction au service du sens global.",
-          "On classe traditionnellement les figures en quatre grandes catégories : les figures par analogie (comparaison, métaphore, personnification, allégorie), les figures de substitution (métonymie, synecdoque, antonomase), les figures d'opposition (antithèse, oxymore, antiphrase) et les figures d'amplification ou d'atténuation (hyperbole, gradation, litote, euphémisme)."
+          "Dans un texte narratif, il convient de ne jamais confondre la voix narrative (qui parle ? un narrateur personnage à la 1re personne ou un narrateur extérieur à la 3e personne) et la focalisation, appelée aussi point de vue (qui perçoit la scène ?). La focalisation zéro (ou point de vue omniscient) caractérise un narrateur qui en sait plus que tous les personnages : il connaît leur passé, leurs pensées secrètes, leur avenir, et peut passer librement d’un lieu à un autre. Ce choix confère au récit une autorité souveraine et une vision panoramique des enjeux sociaux ou historiques.",
+          "La focalisation interne limite le champ de perception à un seul personnage à la fois : le narrateur ne dit que ce que ce personnage voit, entend, pense ou ressent. Elle se signale par des verbes de perception (voir, apercevoir, entendre), des verbes de pensée et des modalisateurs subjectifs. Ce point de vue favorise l’identification du lecteur et crée du suspense, puisque le lecteur partage l’ignorance ou les erreurs d’interprétation du personnage. À l’inverse, la focalisation externe adopte le regard neutre d’une caméra : le narrateur décrit uniquement les gestes, les paroles et l’apparence extérieure sans jamais pénétrer dans les consciences, ce qui produit un effet d’énigme, d’objectivité glaciale ou d’étrangeté.",
+          "Au-delà des figures et des points de vue, la syntaxe et le rythme constituent des ressources stylistiques majeures trop souvent négligées dans les copies du Bac. La longueur des phrases traduit un état d’esprit ou une dynamique : une phrase courte, nominale ou brisée (parataxe, juxtaposition sans mots de liaison) exprime l’urgence, le choc émotionnel ou la sécheresse d’un constat ; une phrase longue et périodique, riche en subordonnées, épouse le déploiement d’une démonstration complexe, la majesté d’un souvenir ou l’ampleur d’une méditation.",
+          "Enfin, le jeu des rythmes binaire (deux groupes équilibrés qui opposent ou associent deux notions) et ternaire (trois éléments successifs qui créent un effet d’ampleur oratoire, d’accumulation ou de solennité) structure puissamment la prose argumentative comme le vers poétique. En poésie, l’enjambement, le rejet et le contre-rejet brisent la coïncidence entre la syntaxe et le mètre pour mettre en relief un mot essentiel ou mimer un mouvement d’élan ou de rupture."
         ],
         "encadres": [
           {
-            "type": "METHODE",
-            "titre": "La règle d'or de l'analyse stylistique",
-            "contenu": "Ne jamais écrire 'L'auteur utilise une métaphore pour faire joli'. Il faut impérativement lier la figure au contexte : 'Cette métaphore filée assimile la corruption à un cancer dévorant, soulignant ainsi la gravité du mal qui ronge les institutions'."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Identifier un changement de focalisation",
+            "contenu": "Si un narrateur à la 3e personne écrit : « Samba Diallo s’arrêta devant la porte ; son cœur battait à rompre et il lui semblait que la voix du maître résonnait encore dans la nuit », la focalisation est interne (verbe « il lui semblait », accès aux sensations intimes de Samba Diallo). Si le narrateur ajoute : « Il ignorait que, des années plus tard, ce souvenir guiderait son dernier choix », il passe en focalisation zéro (anticipation omnisciente)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Piège classique : 1re personne ne veut pas dire autobiographie",
+            "contenu": "Dans un roman à la première personne (comme Une si longue lettre), le « je » est celui de la narratrice fictive Ramatoulaye, et non directement celui de Mariama Bâ. De même, un récit à la 3e personne peut parfaitement adopter une focalisation interne."
           }
-        ]
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Repérage des modalisateurs dans un éditorial",
-        "enonce": "Lisez l'extrait suivant inspiré de la presse dakaroise : 'Il me paraît manifestement illusoire de croire que la jeunesse acceptera passivement cette politique injuste.' Relevez et classemant tous les modalisateurs présents.",
+        "titre": "Repérage et classement des modalisateurs",
+        "enonce": "Lisez cet extrait d’éditorial sur l’école sénégalaise : « Il me semble véritablement urgent de réhabiliter le goût de la lecture chez nos lycéens. Certes, les écrans offrent des ressources précieuses, mais cette dépendance numérique risque malheureusement d’appauvrir leur maîtrise de la langue. » Relevez six modalisateurs différents, classez-les (lexicaux ou grammaticaux) et indiquez la nuance exprimée par chacun.",
         "corrige_etapes": [
-          "Étape 1 : Repérage des verbes d'opinion et de sentiment -> 'paraît' (verbe d'opinion exprimant la prudence dubitative), 'croire' (verbe marquant l'incertitude ou le jugement).",
-          "Étape 2 : Repérage des modalisateurs lexicaux -> 'illusoire' (adjectif péjoratif), 'injuste' (adjectif évaluatif péjoratif).",
-          "Étape 3 : Repérage des modalisateurs grammaticaux -> 'manifestement' (adverbe de certitude renforçant le jugement), 'passivement' (adverbe de manière orienté)."
+          "Étape 1 : Identifier les modalisateurs lexicaux : « urgent » (adjectif évaluatif soulignant la gravité), « précieuses » (adjectif mélioratif reconnaissant un avantage), « dépendance » (nom péjoratif dénonçant un excès), « appauvrir » (verbe à connotation négative).",
+          "Étape 2 : Identifier les modalisateurs grammaticaux et de jugement : « Il me semble » (tournure impersonnelle + verbe d’opinion marquant une prise de position nuancée), « véritablement » (adverbe d’intensité/certitude), « Certes » (adverbe concessif), « risque » (verbe modal exprimant une éventualité redoutée), « malheureusement » (adverbe modal traduisant le regret).",
+          "Étape 3 : Synthétiser la visée : le locuteur adopte une posture mesurée (concession avec « Certes », prudence avec « il me semble ») pour rendre son alerte d’autant plus crédible et convaincante."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Identification de figures de style",
-        "enonce": "Identifiez la figure de style dans les énoncés suivants et précisez leur effet : a) 'Cette ville est un véritable fournaise en plein mois de mai.' b) 'Le sourd grondement de la mer en colère menaçait les pirogues de Guet Ndar.'",
+        "titre": "Identifier et interpréter des figures de style variées",
+        "enonce": "Pour chacun des quatre énoncés suivants, nommez précisément la figure de style dominante puis expliquez en deux phrases l’effet produit : a) « Dakar ne dort jamais : ses avenues respirent au rythme des klaxons. » b) « Ce silence bruyant pesait sur toute la salle d’examen. » c) « Il n’est pas mauvais en mathématiques, ce candidat qui vient de décrocher la mention Très Bien. » d) « Quelle brillante idée d’avoir oublié sa convocation le matin du Bac ! »",
         "corrige_etapes": [
-          "Étape 1 : Analyse de l'énoncé a -> 'Cette ville est un fournaise'. Il s'agit d'une métaphore in praesentia qui assimile la chaleur excessive de la ville à un four, accentuant l'idée d'étouffement.",
-          "Étape 2 : Analyse de l'énoncé b -> 'La mer en colère'. Il s'agit d'une personnification qui attribue un sentiment humain (la colère) à un élément naturel, dramatisant ainsi le danger encouru par les pêcheurs de Saint-Louis."
+          "Étape 1 (a) : Personnification (et métonymie de lieu avec « Dakar » pour ses habitants). La ville est dotée de comportements humains (« ne dort jamais », « respirent »), ce qui met en valeur sa vitalité permanente et son effervescence urbaine.",
+          "Étape 2 (b) : Oxymore (« silence bruyant »). Le rapprochement de deux antonymes dans un même groupe nominal traduit la tension psychologique extrême : le silence extérieur est traversé par l’agitation intérieure des candidats.",
+          "Étape 3 (c) : Litote (« n’est pas mauvais »). En disant moins pour suggérer beaucoup plus (il est excellent), le locuteur introduit une nuance d’admiration teintée d’humour discret.",
+          "Étape 4 (d) : Antiphrase (à valeur ironique). L’adjectif mélioratif « brillante » désigne en réalité une négligence catastrophique, ce qui accentue le reproche par le décalage comique."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Analyse d'une tonalité pathétique",
-        "enonce": "Dans un texte évoquant la sécheresse au Sahel, un auteur écrit : 'Les mères, le regard vide, serraient contre leurs poitrines desséchées des nourrissons silencieux comme des ombres.' Analysez les ressorts du registre pathétique dans ce passage.",
+        "titre": "Transposition entre discours direct, indirect et indirect libre",
+        "enonce": "Soit le passage au discours direct : « Le proviseur déclara aux élèves de Terminale : \"Vous avez encore trois mois avant les épreuves. Ne cédez pas à la panique, mais travaillez avec méthode dès aujourd’hui !\" » 1) Transposez ce passage au discours indirect en effectuant toutes les modifications nécessaires. 2) Transposez-le ensuite au discours indirect libre et comparez l’effet stylistique des deux versions.",
         "corrige_etapes": [
-          "Étape 1 : Relever le champ lexical de la souffrance et de la détresse ('regard vide', 'poitrines desséchées', 'nourrissons silencieux').",
-          "Étape 2 : Analyser la comparaison ('comme des ombres') qui déshumanise les enfants pour mieux souligner leur proximité avec la mort.",
-          "Étape 3 : Montrer comment l'accumulation de ces détails misérables suscite la pitié et l'empathie irrésistible du lecteur."
+          "Étape 1 (Discours indirect) : « Le proviseur déclara aux élèves de Terminale qu’ils avaient encore trois mois avant les épreuves et leur demanda de ne pas céder à la panique, mais de travailler avec méthode dès ce jour-là. » (Changements : pronoms « vous » -> « ils » ; temps « avez » -> « avaient » ; impératifs -> infinitifs introduits par « de » ; déictique « aujourd’hui » -> « ce jour-là »).",
+          "Étape 2 (Discours indirect libre) : « Le proviseur s’adressa aux élèves de Terminale. Ils avaient encore trois mois avant les épreuves. Qu’ils ne cèdent pas à la panique, mais qu’ils travaillent avec méthode dès ce jour-là ! » (Ou : « Il ne fallait pas céder à la panique, mais travailler avec méthode ! »).",
+          "Étape 3 (Comparaison des effets) : Le discours indirect met les propos à distance sous le contrôle grammatical du narrateur, produisant un compte rendu sobre et neutre. Le discours indirect libre restitue l’intonation exhortative et l’énergie du proviseur tout en maintenant la fluidité du récit à la 3e personne."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Commentaire composé et analyse stylistique (Sujet type Bac)",
-        "enonce": "À partir d'un poème engagé de Birago Diop ou de Léopold Sédar Senghor, comment les choix stylistiques et lexicaux traduisent-ils la nostalgie et la revendication identitaire ?",
+        "type": "Approfondissement",
+        "titre": "Croiser tonalités et focalisation dans un récit engagé",
+        "enonce": "Lisez ce court extrait inspiré d’un récit de grève ferroviaire : « Sous le soleil de plomb, la foule avançait comme une marée invincible. Les femmes chantaient, le visage brûlé par la poussière, les yeux fixés sur l’horizon. Pour Penda, chaque pas arraché à la route brûlante était une victoire sur la faim et le mépris. » Analysez successivement : 1) la focalisation et son évolution ; 2) le registre dominant et ses indices textuels.",
         "corrige_etapes": [
-          "Étape 1 : Introduction posant la problématique de l'union entre esthétique et engagement.",
-          "Étape 2 : Premier axe sur l'utilisation des figures de l'analogie (métaphores de la terre natale) ancrant la poésie dans le terroir sénégalais.",
-          "Étape 3 : Second axe sur la modalisation et la tonalité lyrique et épique qui confèrent au poème sa portée universelle.",
-          "Étape 4 : Conclusion synthétisant l'apport stylistique à la force du message."
+          "Étape 1 (Focalisation) : Les deux premières phrases relèvent d’une focalisation externe ou panoramique (description visuelle et auditive de la foule : « avançait », « chantaient », « visage brûlé »). La troisième phrase bascule en focalisation interne sur le personnage de Penda (« Pour Penda, chaque pas... était une victoire »), permettant au lecteur d’accéder à sa perception intime et au sens moral qu’elle donne à la marche.",
+          "Étape 2 (Registre dominant) : Le registre dominant est le registre épique, nuancé de pathétique. Les indices épiques sont la comparaison amplifiante (« comme une marée invincible »), le collectif unifié (« la foule », « Les femmes »), l’hyperbole métaphorique (« soleil de plomb », « route brûlante ») et le vocabulaire du combat héroïque (« invincible », « victoire »).",
+          "Étape 3 (Nuance et interprétation) : Les notations de souffrance physique (« visage brûlé par la poussière », « la faim et le mépris ») introduisent une touche pathétique qui grandit encore le courage des marcheuses : leur dignité triomphe de l’adversité."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Analyse stylistique et énonciative d’un texte polémique",
+        "enonce": "Texte support : « On nous répète sur tous les tons que la modernité exige l’oubli de nos langues nationales. Quelle merveilleuse logique ! Ainsi, pour devenir citoyen du monde, il faudrait d’abord devenir étranger à sa propre mère, renier les proverbes qui ont bercé notre enfance et réduire nos cultures à des pièces de musée. Non, mille fois non ! Un peuple qui perd sa voix ne s’ouvre pas à l’universel : il s’efface de l’histoire. »\nQuestions type Bac (10 points) :\n1. Étudiez le système d’énonciation (pronoms, types de phrases, modalisateurs) et montrez comment l’auteur implique son lecteur.\n2. Relevez et analysez trois figures de style distinctes en expliquant comment elles servent la thèse défendue.\n3. Identifiez les deux registres qui s’articulent dans ce passage et justifiez votre réponse.",
+        "corrige_etapes": [
+          "Étape 1 (Système d’énonciation) : L’auteur oppose un « on » anonyme et péjoratif (les partisans de l’acculturation, tenus à distance) à un « nous » inclusif (« nous répète », « nos langues », « notre enfance », « nos cultures ») qui soude l’énonciateur et le lecteur dans une communauté de destin. Les types de phrases (exclamations « Quelle merveilleuse logique ! », « Non, mille fois non ! ») et les modalisateurs (« faudrait » au conditionnel de mise à distance, verbes péjoratifs « renier », « réduire ») manifestent un engagement passionné.",
+          "Étape 2 (Trois figures de style) : (a) Antiphrase ironique : « Quelle merveilleuse logique ! » ridiculise l’absurdité du raisonnement adverse. (b) Gradation ternaire : « devenir étranger à sa propre mère, renier les proverbes..., réduire nos cultures à des pièces de musée » amplifie dramatiquement les conséquences de l’abandon linguistique, avec la métaphore dévalorisante « pièces de musée » (culture figée, morte). (c) Antithèse et hyperbole : « Non, mille fois non ! » (hyperbole de refus) suivie de l’antithèse finale « ne s’ouvre pas à l’universel : il s’efface de l’histoire » (renforcée par la métonymie « sa voix » pour sa langue et son identité).",
+          "Étape 3 (Registres) : Le passage combine le registre ironique (dans la réfutation par l’absurde : « Quelle merveilleuse logique ! », « Ainsi... il faudrait ») et le registre polémique (attaque frontale, exclamation de rejet « Non, mille fois non ! », formule sentencieuse finale à valeur d’avertissement). L’alliance des deux registres discrédite l’adversaire tout en mobilisant la fierté culturelle du lecteur."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Micro-commentaire rédigé sur un passage lyrique et élégiaque",
+        "enonce": "Consigne type Bac : Rédigez un paragraphe de commentaire composé (15 à 20 lignes) analysant la manière dont l’écriture associe nostalgie et espoir dans ce passage : « Le fleuve emporte lentement les reflets d’or du crépuscule, comme le temps emporte nos visages d’autrefois. Ici, sur la berge de Saint-Louis, j’écoute encore les voix que la mort croyait avoir tues ; elles murmurent dans le vent salé que rien de ce qui fut aimé ne périt tout à fait. »",
+        "corrige_etapes": [
+          "Étape 1 (Idée directrice du paragraphe) : Annoncer clairement l’axe d’analyse : l’extrait déploie une écriture lyrique qui, loin de s’enfermer dans la tristesse de la perte, transfigure la fuite du temps en promesse de permanence.",
+          "Étape 2 (Analyse de la nostalgie élégiaque) : Dans la première phrase, la comparaison « comme le temps emporte nos visages d’autrefois » associe le motif traditionnel de l’eau courante à l’écoulement irréversible de la vie. L’adverbe « lentement » et la métaphore lumineuse « reflets d’or du crépuscule » confèrent à cette fuite une beauté mélancolique plutôt que brutale, typique du registre élégiaque.",
+          "Étape 3 (Analyse du renversement vers l’espoir) : La deuxième phrase ancre le discours dans un présent de mémoire (« Ici, sur la berge de Saint-Louis, j’écoute encore »). La personnification de la mort (« que la mort croyait avoir tues ») et celle des disparus (« elles murmurent dans le vent salé ») opèrent un renversement spirituel : la nature devient le vecteur d’une présence invisible. Enfin, la litote négative finale (« rien de ce qui fut aimé ne périt tout à fait ») donne à la méditation une portée universelle et consolatrice.",
+          "Étape 4 (Bilan de transition) : Conclure le paragraphe en soulignant comment l’alliance des figures d’analogie, de l’ancrage énonciatif intime et de la musicalité fluide fait du paysage un véritable sanctuaire de la mémoire."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce qu'un modalisateur lexical ?",
+        "question": "Quelle figure de style consiste à remplacer un mot par un autre qui lui est lié par un rapport logique (contenant/contenu, cause/effet, lieu/institution) ?",
         "options": [
-          "Un verbe d'action au passé simple",
-          "Un mot (nom, adjectif, verbe, adverbe) exprimant un jugement ou une évaluation",
-          "Une ponctuation expressive",
-          "Un pronom démonstratif"
+          "La métaphore",
+          "La métonymie",
+          "L’oxymore",
+          "L’euphémisme"
         ],
         "correctIndex": 1,
-        "explanation": "Les modalisateurs lexicaux appartiennent aux classes de mots pleins et portent directement l'évaluation ou le sentiment du locuteur."
+        "explanation": "La métonymie opère une substitution fondée sur un lien logique (ex. « lire Mariama Bâ » pour lire les œuvres de Mariama Bâ)."
       },
       {
-        "question": "Quel registre domine dans un texte qui cherche à provoquer l'indignation et à attaquer un adversaire ?",
+        "question": "Quelle différence distingue la synecdoque de la métonymie ?",
         "options": [
-          "Le lyrique",
-          "Le polémique",
-          "Le comique",
-          "Le réaliste"
+          "La synecdoque est une variété de métonymie fondée sur le rapport d’inclusion (la partie pour le tout ou le tout pour la partie)",
+          "La synecdoque utilise toujours l’outil « comme »",
+          "La synecdoque appartient uniquement à la poésie",
+          "La synecdoque exprime toujours le contraire de ce que l’on pense"
+        ],
+        "correctIndex": 0,
+        "explanation": "La synecdoque désigne le tout par la partie (« vingt voiles » pour vingt navires) ou la partie par le tout."
+      },
+      {
+        "question": "Dans « Il ne m’est pas indifférent », quelle figure d’atténuation suggère en réalité un sentiment fort ?",
+        "options": [
+          "L’euphémisme",
+          "La litote",
+          "L’hyperbole",
+          "Le pléonasme"
         ],
         "correctIndex": 1,
-        "explanation": "Le registre polémique est caractérisé par la virulence de l'attaque verbale et la volonté de terrasser l'adversaire intellectuel ou politique."
+        "explanation": "La litote dit le moins (souvent par une tournure négative) pour laisser entendre beaucoup plus."
       },
       {
-        "question": "Quelle est la nature de la figure de style : 'Il a bu un bon verre' pour désigner le contenu ?",
+        "question": "Quelle figure structure la phrase « On doit travailler pour réussir, non réussir sans travailler » selon le schéma AB/BA ?",
         "options": [
-          "Une métaphore",
-          "Une métonymie (le contenant pour le contenu)",
-          "Une antithèse",
-          "Une hyperbole"
+          "Une anaphore",
+          "Un chiasme",
+          "Une gradation",
+          "Une allégorie"
         ],
         "correctIndex": 1,
-        "explanation": "Il s'agit d'une métonymie classique où l'on nomme le contenant (le verre) pour désigner ce qu'il contient (la boisson)."
+        "explanation": "Le chiasme croise symétriquement deux groupes de termes (travailler/réussir puis réussir/travailler) selon la disposition AB/BA."
       },
       {
-        "question": "Qu'exprime fondamentalement la tonalité tragique ?",
+        "question": "Quel registre littéraire met en scène un héros écrasé par une fatalité implacable contre laquelle sa volonté demeure impuissante ?",
         "options": [
-          "La joie de vivre",
-          "La dérision face aux petits problèmes du quotidien",
-          "L'implacabilité d'un destin qui écrase l'homme",
-          "La nostalgie d'un amour perdu"
+          "Le registre satirique",
+          "Le registre didactique",
+          "Le registre tragique",
+          "Le registre épique"
         ],
         "correctIndex": 2,
-        "explanation": "Le tragique se définit par l'affrontement de l'homme contre une force supérieure (destin, dieux, lois) qui le condamne inévitablement."
+        "explanation": "Le registre tragique se définit par la confrontation de l’être humain à un destin inéluctable qui suscite terreur et pitié."
       },
       {
-        "question": "Quelle est la fonction première d'une figure de style dans une épreuve de dissertation ou de commentaire au bac ?",
+        "question": "Quel est le procédé central du registre ironique ?",
         "options": [
-          "Embellir inutilement le texte",
-          "Servir de prétexte à du par cœur",
-          "Éclairer le sens et renforcer la portée argumentative ou esthétique du texte",
-          "Remplacer les arguments logiques"
+          "L’antiphrase et le décalage critique entre ce qui est dit et ce qui est pensé",
+          "L’accumulation d’adjectifs mélioratifs sincères",
+          "L’usage exclusif du passé simple",
+          "La répétition de lamentations personnelles"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’ironie repose sur la distanciation et l’antiphrase : l’énonciateur feint d’adhérer à une idée pour mieux en révéler l’absurdité."
+      },
+      {
+        "question": "Selon Émile Benveniste, quels temps verbaux caractérisent prioritairement le plan du récit coupé de la situation d’énonciation ?",
+        "options": [
+          "Le présent et le futur simple",
+          "Le passé composé et l’impératif",
+          "Le passé simple et l’imparfait",
+          "Le présent et le passé composé"
         ],
         "correctIndex": 2,
-        "explanation": "Au baccalauréat, une figure de style doit toujours être analysée dans sa fonction sémiotique et argumentative."
+        "explanation": "Le système du récit privilégie le passé simple (premier plan) et l’imparfait (arrière-plan), associés à la 3e personne."
       },
       {
-        "question": "Qu'appelle-t-on 'modalisateur grammatical' ?",
+        "question": "Lequel de ces éléments est un modalisateur grammatical ?",
         "options": [
-          "Un adjectif qualificatif péjoratif",
-          "Des structures syntaxiques ou des adverbes modifiant la valeur de vérité de l'énoncé",
-          "Un accord en genre et en nombre",
-          "Une proposition subordonnée relative"
+          "L’adjectif « admirable »",
+          "Le nom « désastre »",
+          "Le conditionnel dans « Cette réforme pourrait aboutir »",
+          "Le verbe « manger » au présent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le conditionnel exprime l’incertitude ou l’hypothèse du locuteur : c’est un modalisateur grammatical."
+      },
+      {
+        "question": "Comment reconnaît-on le discours indirect libre dans un roman ?",
+        "options": [
+          "Par la présence obligatoire de guillemets et de deux-points",
+          "Par une proposition subordonnée introduite par « que »",
+          "Par l’absence de verbe introducteur et de subordination, tout en mêlant temps du récit (3e personne, imparfait) et expressivité du personnage",
+          "Par l’usage exclusif du présent de vérité générale"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le discours indirect libre fusionne la voix du narrateur (3e personne, imparfait/conditionnel) et les marques expressives du personnage (exclamations, questions, lexique)."
+      },
+      {
+        "question": "Un narrateur décrit les gestes d’un inconnu dans une gare sans jamais révéler ses pensées ni son passé. Quelle focalisation emploie-t-il ?",
+        "options": [
+          "Focalisation zéro",
+          "Focalisation interne",
+          "Focalisation externe",
+          "Focalisation subjective"
+        ],
+        "correctIndex": 2,
+        "explanation": "La focalisation externe adopte le point de vue d’un observateur extérieur (effet caméra) qui n’accède pas à l’intériorité des personnages."
+      },
+      {
+        "question": "Que désigne le terme « anaphore » en stylistique ?",
+        "options": [
+          "La répétition d’un même mot ou groupe de mots en début de phrase, de proposition ou de vers",
+          "L’atténuation d’une réalité pénible",
+          "Le rapprochement de deux mots contraires",
+          "La suppression de tous les connecteurs logiques"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’anaphore martèle un début de phrase ou de vers pour créer un effet d’insistance, de lyrisme ou de solennité oratoire."
+      },
+      {
+        "question": "Dans une copie de Bac, quelle est l’erreur la plus pénalisante lors de l’analyse d’une figure de style ?",
+        "options": [
+          "Citer le texte entre guillemets",
+          "Nommer la figure sans jamais expliquer son effet de sens dans le contexte du passage",
+          "Relier la figure au registre du texte",
+          "Distinguer le comparé et le comparant"
         ],
         "correctIndex": 1,
-        "explanation": "Les modalisateurs grammaticaux incluent les modes verbaux, les tournures impersonnelles et les adverbes de modalité."
+        "explanation": "Le simple repérage technique (catalogue de procédés) n’a aucune valeur s’il n’est pas suivi d’une interprétation rigoureuse au service du sens."
       }
     ],
     "fiche_memo": [
-      "L'énonciation relie le texte à sa situation de production (je, ici, maintenant).",
-      "Les modalisateurs trahissent la subjectivité (lexicaux : adjectifs/noms ; grammaticaux : adverbes/modes).",
-      "Le registre lyrique exprime l'épanchement des sentiments intimes.",
-      "Le registre pathétique suscite la pitié et l'attendrissement face au malheur.",
-      "La métaphore établit une analogie sans outil de comparaison explicite.",
-      "L'oxymore rapproche deux mots de sens contraires dans un même syntagme.",
-      "Toujours relier l'analyse d'une figure de style à l'interprétation globale du texte."
+      "Toujours appliquer la triade d’analyse stylistique : citer le texte -> nommer exactement le procédé -> interpréter son effet dans le contexte.",
+      "Figures d’analogie : comparaison (avec outil), métaphore (sans outil, parfois filée), personnification, allégorie.",
+      "Figures d’opposition : antithèse (à distance), oxymore (dans un même syntagme), chiasme (AB/BA), antiphrase (dire l’inverse pour ironiser).",
+      "Figures d’intensité : hyperbole, gradation, anaphore (insistance) vs litote (dire moins pour suggérer plus) et euphémisme (adoucir un choc).",
+      "Un registre littéraire (lyrique, pathétique, tragique, épique, polémique, satirique, ironique, didactique) se prouve toujours par un faisceau d’indices.",
+      "Énonciation : le discours (je/tu, ici/maintenant, présent) s’oppose au récit coupé de la situation d’énonciation (il, passé simple/imparfait).",
+      "Modalisation : ensemble des indices lexicaux et grammaticaux qui révèlent le jugement, l’émotion ou le degré de certitude du locuteur.",
+      "Ne jamais confondre voix narrative (qui parle ?) et focalisation (qui perçoit : zéro/omnisciente, interne ou externe ?)."
     ],
     "lexique": [
       {
         "terme": "Modalisation",
-        "definition": "Ensemble des procédés linguistiques par lesquels le locuteur exprime son attitude, son jugement ou son degré d'adhésion par rapport à son énoncé."
+        "definition": "Ensemble des moyens lexicaux et grammaticaux par lesquels un locuteur manifeste sa subjectivité, son jugement ou son degré de certitude."
       },
       {
-        "terme": "Tonalité",
-        "definition": "Atmosphère ou effet psychologique et émotionnel dominant recherché par l'auteur d'un texte."
-      },
-      {
-        "terme": "Métaphore",
-        "definition": "Figure d'analogie qui associe un comparé à un comparant sans outil de comparaison explicite."
+        "terme": "Métaphore filée",
+        "definition": "Métaphore qui se développe sur plusieurs propositions ou phrases autour d’un même champ lexical comparant."
       },
       {
         "terme": "Oxymore",
-        "definition": "Figure d'opposition qui réunit dans un même groupe de mots deux termes antonymes."
+        "definition": "Figure d’opposition réunissant deux termes de sens contraires au sein d’un même syntagme grammatical."
       },
       {
-        "terme": "Registre polémique",
-        "definition": "Tonalité agressive propre à la confrontation violente des idées et à la critique ouverte."
+        "terme": "Litote",
+        "definition": "Figure d’atténuation apparente qui consiste à dire le moins pour laisser entendre beaucoup plus."
+      },
+      {
+        "terme": "Antiphrase",
+        "definition": "Procédé ironique consistant à énoncer le contraire de ce que l’on pense tout en laissant percevoir son intention critique."
       },
       {
         "terme": "Métonymie",
-        "definition": "Figure de substitution désignant un objet par un autre qui lui est lié par un rapport logique (contenant/contenu, cause/effet)."
+        "definition": "Figure de substitution qui remplace un terme par un autre entretenant avec lui un lien logique (contenant/contenu, lieu/institution)."
+      },
+      {
+        "terme": "Registre (ou tonalité)",
+        "definition": "Effet émotionnel, esthétique ou critique dominant que cherche à produire un texte sur le lecteur."
+      },
+      {
+        "terme": "Discours indirect libre",
+        "definition": "Mode de discours rapporté qui insère les paroles ou pensées d’un personnage dans le récit sans guillemets ni subordination, en gardant son expressivité."
+      },
+      {
+        "terme": "Focalisation",
+        "definition": "Angle de perception choisi par le narrateur pour raconter les événements (focalisation zéro, interne ou externe)."
+      },
+      {
+        "terme": "Parataxe",
+        "definition": "Juxtaposition de propositions sans mots de liaison explicites, créant un rythme vif, haché ou dramatique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Figures de style",
+        "front": "Quelle est la différence entre une antithèse et un oxymore ?",
+        "back": "L’antithèse oppose deux termes contraires à distance dans la phrase ; l’oxymore les colle dans un même groupe grammatical (ex. « obscure clarté »)."
+      },
+      {
+        "tag": "Figures de style",
+        "front": "Comment distinguer litote et euphémisme ?",
+        "back": "L’euphémisme adoucit une réalité brutale (« il s’est éteint » pour il est mort) ; la litote dit moins pour suggérer beaucoup plus (« je ne te hais point » = je t’aime)."
+      },
+      {
+        "tag": "Registres",
+        "front": "Qu’est-ce qui différencie le registre pathétique du registre tragique ?",
+        "back": "Le pathétique suscite la pitié devant une souffrance imméritée ; le tragique montre un héros écrasé par une fatalité inexorable, inspirant terreur et pitié."
+      },
+      {
+        "tag": "Énonciation",
+        "front": "Quels sont les indices du plan du discours chez Benveniste ?",
+        "back": "Présence des pronoms je/tu/nous/vous, des déictiques (ici, maintenant, demain) et des temps présent, passé composé et futur."
+      },
+      {
+        "tag": "Narratologie",
+        "front": "Quelles sont les trois focalisations narratives ?",
+        "back": "Focalisation zéro (narrateur omniscient), focalisation interne (perception limitée à un personnage) et focalisation externe (regard neutre de caméra)."
+      },
+      {
+        "tag": "Discours rapportés",
+        "front": "Quel est l’intérêt stylistique du discours indirect libre ?",
+        "back": "Il mêle la voix du narrateur et les pensées du personnage sans lourdeur de subordination, créant soit une empathie immédiate, soit une distance ironique."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la situation d'énonciation, des modalisateurs, des tonalités littéraires et des principales figures de style requises pour les épreuves de français du baccalauréat."
+    }
   },
   {
     "id": "tle-fr-07-oeuvre-integrale",
@@ -37634,194 +38924,437 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 7,
     "titre_chapitre": "Lire une œuvre intégrale : fiche et compte rendu de lecture",
     "duree_heures": 4,
+    "partie": "Partie II — Argumentation et maîtrise de la langue",
+    "resume_court": "Méthode complète pour lire, analyser et exploiter une œuvre intégrale au programme de Terminale au Sénégal (Une si longue lettre, L’Aventure ambiguë, Les Bouts de bois de Dieu) : fiche de lecture structurée, compte rendu objectif et critique, et banque de citations.",
     "objectifs_pedagogiques": [
-      "Construire une fiche de lecture rigoureuse et exploitable pour le Bac",
-      "Rédiger un compte rendu de lecture objectif puis critique",
-      "Repérer les axes thématiques et citations clés d’une œuvre au programme"
+      "Lire une œuvre intégrale de manière active en repérant sa structure, ses enjeux idéologiques et ses choix esthétiques",
+      "Élaborer une fiche de lecture synthétique, rigoureuse et directement réutilisable pour les révisions du Baccalauréat",
+      "Rédiger un compte rendu de lecture articulant présentation objective et appréciation critique argumentée",
+      "Analyser le système des personnages, l’espace-temps et les thèmes majeurs d’œuvres emblématiques du programme sénégalais",
+      "Sélectionner et mobiliser avec justesse des citations précises dans une dissertation littéraire"
     ],
     "prerequis": [
-      "Techniques de résumé et de contraction de texte",
-      "Capacité à identifier la thèse et les arguments d'un auteur",
-      "Connaissance des genres littéraires majeurs (roman, théâtre, poésie)"
+      "Connaissance des grands genres littéraires (roman, théâtre, poésie, essai)",
+      "Capacité à résumer un récit sans se perdre dans les détails secondaires",
+      "Maîtrise des notions de thème, thèse, registre et point de vue narratif"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la fonction principale d’une fiche de lecture en classe de Terminale ?",
+        "options": [
+          "Recopier intégralement les chapitres les plus longs du livre",
+          "Synthétiser les repères contextuels, structurels, thématiques et des citations clés pour les mobiliser à l’examen",
+          "Remplacer totalement la lecture du livre par un résumé de dix lignes",
+          "Donner uniquement un avis personnel sans aucune référence au texte"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fiche de lecture est un outil analytique et mnémotechnique permettant de réactiver rapidement les idées, personnages et citations d’une œuvre intégrale le jour du Bac."
+      },
+      {
+        "question": "Quelle est la différence majeure entre la fiche de lecture et le compte rendu de lecture ?",
+        "options": [
+          "La fiche de lecture est structurée en rubriques synthétiques ; le compte rendu est un texte entièrement rédigé mêlant synthèse objective et jugement critique",
+          "Le compte rendu ne mentionne jamais le nom de l’auteur",
+          "La fiche de lecture est réservée à la poésie et le compte rendu au roman",
+          "Il n’existe aucune différence entre les deux exercices"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fiche de lecture adopte une présentation tabulaire ou par rubriques pour les révisions ; le compte rendu est un écrit suivi, composé d’une introduction, d’un développement objectif puis critique, et d’une conclusion."
+      },
+      {
+        "question": "Dans L’Aventure ambiguë de Cheikh Hamidou Kane, quel conflit central traverse le parcours de Samba Diallo ?",
+        "options": [
+          "Une rivalité commerciale entre deux marchands de Saint-Louis",
+          "Le déchirement culturel et spirituel entre l’éducation coranique traditionnelle des Diallobé et l’école occidentale matérialiste",
+          "Une intrigue policière se déroulant dans le Dakar contemporain",
+          "Un conflit générationnel autour du mariage forcé"
+        ],
+        "correctIndex": 1,
+        "explanation": "Samba Diallo incarne le dilemme tragique de l’intellectuel africain partagé entre la spiritualité du Foyer-Ardent (Thierno) et le rationalisme de l’école étrangère en France."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Structure de la fiche de lecture",
+        "titre": "1. Lire activement une œuvre intégrale : de la découverte à l’analyse",
         "explication_complete": [
-          "La fiche de lecture constitue l'outil fondamental de mémorisation et d'appropriation d'une œuvre intégrale en classe de Terminale. Loin d'être un simple résumé narratif, elle se structure selon des axes rigoureux permettant de saisir la complexité de l'objet littéraire et de mobiliser des citations pertinentes lors des épreuves du baccalauréat.",
-          "Le premier volet de la fiche est l'identification contextuelle et bibliographique. Il s'agit de consigner le nom de l'auteur, la date de publication, le mouvement littéraire ou le contexte historique de production (par exemple, la période postcoloniale pour les lettres africaines). Cette mise en perspective éclaire la genèse de l'œuvre et ses intentions esthétiques ou politiques.",
-          "Le second volet réside dans la cartographie thématique et formelle. L'élève doit répertorier les personnages principaux avec leur fonction symbolique, repérer l'espace et le temps de l'action, et synthétiser les grands thèmes traversés. Enfin, la sélection de citations mémorables, associées à leur numéro de page ou de chapitre, garantit l'exactitude de l'argumentation lors de la dissertation ou du commentaire composé."
+          "En Terminale, lire une œuvre intégrale ne signifie pas parcourir passivement une histoire pour se distraire : il s’agit de mener une lecture analytique capable de saisir le projet global de l’écrivain. Avant même d’ouvrir le premier chapitre, l’élève doit examiner le paratexte : le titre (souvent programmatique, comme Une si longue lettre de Mariama Bâ ou L’Aventure ambiguë de Cheikh Hamidou Kane), la date de publication, l’éditeur, l’épigraphe ou la dédicace éventuelle, ainsi que la table des matières ou le découpage en parties. Ces premiers indices ancrent l’œuvre dans un contexte historique et littéraire précis.",
+          "Pendant la lecture, il est indispensable de lire un crayon ou un carnet à la main. L’élève relève au fil des pages la progression de l’intrigue, les tournants dramatiques (ruptures, révélations, voyages, conflits) et les passages particulièrement denses sur le plan stylistique ou idéologique. Dans L’Aventure ambiguë (1961), par exemple, le découpage en deux grandes parties reflète spatialement et spirituellement le destin du héros : la première partie ancre Samba Diallo au pays des Diallobé, entre le Foyer-Ardent de Thierno et la décision décisive de la Grande Royale ; la seconde le projette à Paris, lieu de l’exil intellectuel et de la crise de foi, avant le retour tragique.",
+          "De même, dans Une si longue lettre (1979), le choix de la forme épistolaire (une longue lettre écrite par Ramatoulaye à son amie Aïssatou durant sa retraite de veuvage de quarante jours, le mirasse) n’est jamais un simple décor. La lettre fonctionne à la fois comme un journal intime, un exutoire thérapeutique et un réquisitoire lucide contre les dérives de la polygamie, le poids des castes et l’hypocrisie sociale au Sénégal post-indépendance.",
+          "Lire activement suppose enfin de repérer les réseaux de sens récurrents : motifs symboliques (la lumière et l’ombre, la parole et le silence, l’école et la maison), oppositions structurantes et évolution morale des personnages. Ce travail préparatoire rend la construction de la fiche de lecture rapide, exacte et personnelle."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "La méthode du carnet de lecture en 4 repères",
+            "contenu": "À la fin de chaque chapitre ou séquence, notez sur quatre lignes : 1. Le résumé de l’action en deux phrases. 2. Les personnages présents et leur évolution. 3. Le thème majeur abordé (tradition, émancipation, justice, exil...). 4. Une citation brève avec son numéro de page."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Éviter le piège du résumé trouvé sur Internet",
+            "contenu": "Les résumés génériques ignorent les nuances stylistiques et les citations exactes. Au Bac, un correcteur repère immédiatement un candidat qui n’a pas fréquenté le texte : les exemples restent vagues, les noms de personnages sont écorchés et l’argumentation tourne au hors-sujet."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. Construire une fiche de lecture rigoureuse et exploitable pour le Bac",
+        "explication_complete": [
+          "La fiche de lecture est un document de synthèse structuré en rubriques claires, d’une longueur idéale de deux à trois pages manuscrites. Elle n’a pas vocation à tout raconter, mais à offrir une vue panoramique et immédiatement mobilisable lors des révisions de dissertation littéraire ou d’entretien oral. Sa première rubrique présente la carte d’identité de l’œuvre : auteur (avec quelques repères biographiques utiles, sans biographie fleuve), titre complet, date de première publication, genre littéraire (roman épistolaire, roman d’apprentissage, roman social, tragédie, recueil poétique) et mouvement littéraire ou contexte socio-historique.",
+          "La deuxième rubrique retrace la structure et le résumé analytique. Plutôt qu’un récit linéaire encombré de détails anecdotiques, l’élève découpe l’œuvre en grands mouvements (par exemple, pour Une si longue lettre : la mort de Modou Fall et le mirasse ; le retour mémoriel sur la jeunesse et les deux mariages ; la trahison de Modou et la divergence entre la rupture d’Aïssatou et la résistance intérieure de Ramatoulaye ; la reconstruction personnelle et les défis éducatifs de la nouvelle génération). Ce découpage met en évidence la logique interne du livre.",
+          "La troisième rubrique dresse le système des personnages et le cadre spatio-temporel. Un personnage ne s’étudie jamais isolément, mais dans le réseau de relations qui l’unit ou l’oppose aux autres. Dans L’Aventure ambiguë, l’architecture des personnages est hautement symbolique : Thierno incarne la rigueur mystique de la tradition, la Grande Royale le pragmatisme politique lucide (« aller apprendre chez eux l’art de vaincre sans avoir raison »), le Chevalier la tentative de synthèse humaniste, le Fou la blessure irréparable de la rencontre coloniale, et Samba Diallo l’être hybride déchiré entre deux mondes.",
+          "Les deux dernières rubriques sont les plus précieuses pour le Baccalauréat : la cartographie des thèmes majeurs (associés chacun à un enjeu de dissertation : condition féminine, choc des cultures, engagement politique, rôle de l’école, tradition et modernité) et un florilège de 8 à 12 citations courtes, classées par thème, parfaitement mémorisables et accompagnées de leur contexte précis."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les composantes incontournables de la fiche",
-            "contenu": "Une fiche de lecture efficace ne doit pas dépasser deux à trois pages manuscrites. Elle comprend obligatoirement : l'identité de l'œuvre, le résumé analytique des parties ou chapitres, le système des personnages, la typologie des thèmes et un répertoire thématique de citations."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Comment prélever les citations",
-            "contenu": "Ne recopiez jamais de longs passages. Privilégiez des fragments de phrases percutants, des figures de style remarquables ou des formules philosophiques. Notez immédiatement le numéro de page pour faciliter le travail de restitution ultérieur."
-          }
-        ],
-        "formules": [
-          "Identification + Contextualisation + Structure + Thématiques + Citations clés = Fiche exploitable"
-        ]
-      },
-      {
-        "titre": "2. Du compte rendu objectif au jugement critique",
-        "explication_complete": [
-          "Le compte rendu de lecture se distingue de la fiche par sa forme rédigée et sa double exigence : restituer fidèlement la pensée de l'auteur sans trahir son propos, puis porter un regard critique argumenté sur la valeur littéraire, stylistique et idéologique de l'œuvre.",
-          "La phase objective, ou compte rendu informatif, s'attache à exposer la structure générale de l'ouvrage et l'évolution de la thèse défendue. Le rédacteur adopte une posture neutre, en évitant l'utilisation excessive de pronoms personnels de subjectivité comme 'je'. Il s'agit de répondre à la question : que dit le texte et comment est-il agencé ?",
-          "La phase critique introduit l'évaluation personnelle et intellectuelle. L'élève est invité à analyser la portée de l'œuvre, à interroger son efficacité argumentative ou narrative, et à confronter la vision du monde de l'auteur à d'autres lectures ou à des problématiques contemporaines, qu'elles soient ancrées dans la société sénégalaise ou universelles."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "Le piège de la paraphrase",
-            "contenu": "Le compte rendu critique n'est pas un résumé linéaire exhaustif. Il sélectionne les nœuds dramatiques ou argumentatifs essentiels pour nourrir une réflexion problématisée."
+            "titre": "Les 6 rubriques obligatoires d’une fiche de lecture modèle",
+            "contenu": "1. Identification et contexte historique/littéraire. 2. Structure et résumé analytique par grands mouvements. 3. Système des personnages et relations symboliques. 4. Espace, temps et choix d’écriture (narration, registres, style). 5. Grands thèmes et portée idéologique. 6. Banque thématique de citations clés."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Transition entre objectivité et critique",
-            "contenu": "Si le roman de Sembène Ousmane met en lumière avec une acuité remarquable les contradictions sociales nées de la colonisation, on peut toutefois s'interroger sur la schématisation de certains personnages manichéens."
+            "titre": "Extrait de rubrique « Système des personnages » pour Une si longue lettre",
+            "contenu": "Ramatoulaye (narratrice, institutrice, fidèle à ses convictions morales et à son foyer malgré la blessure de la polygamie) forme un couple en miroir avec Aïssatou (destinataire, fille de bijoutier qui refuse la soumission face à Mawdo Bâ, divorce, étudie et devient interprète aux États-Unis). Ce contraste illustre deux voies distinctes mais solidaires de la dignité féminine."
           }
         ],
-        "formules": [
-          "Compte rendu = Restitution neutre (Synthèse) + Discussion argumentée (Jugement critique)"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Rédiger un compte rendu de lecture objectif puis critique",
+        "explication_complete": [
+          "Contrairement à la fiche de lecture qui fonctionne par rubriques et tirets, le compte rendu de lecture est un texte entièrement rédigé, fluide et cohérent, destiné à informer un lecteur qui ne connaît pas nécessairement l’œuvre tout en lui proposant une mise en perspective critique. Il obéit à une architecture rigoureuse en quatre temps : introduction, présentation objective, analyse critique et conclusion.",
+          "L’introduction situe brièvement l’auteur, le titre souligné, la date de publication, le genre et le contexte d’apparition, avant d’énoncer la problématique centrale de l’œuvre et d’annoncer le mouvement du compte rendu. La première grande partie, strictement objective, présente la matière du livre : le cadre spatio-temporel, les principaux personnages, la trame narrative (en évitant de raconter platement chaque épisode) et les grands axes thématiques. Le ton y reste neutre, précis et fidèle à la pensée de l’auteur, au présent de narration.",
+          "La deuxième grande partie constitue le versant critique du compte rendu : c’est là que l’élève démontre sa maturité de lecteur de Terminale. Porter un jugement critique ne consiste pas à écrire « j’ai beaucoup aimé ce livre parce qu’il est intéressant ». Il faut formuler une appréciation argumentée portant sur deux plans complémentaires : la portée idéologique et humaine de l’œuvre (actualité des thèmes, nuance ou radicalité du propos, capacité à interroger la société sénégalaise ou universelle) et ses qualités esthétiques (construction narrative, force des dialogues, richesse des images, efficacité des registres).",
+          "La conclusion fait le bilan de l’intérêt majeur de l’œuvre, rappelle sa place dans l’histoire littéraire (par exemple le rôle fondateur de Mariama Bâ dans la littérature féminine africaine francophone, couronnée par le prix Noma en 1980) et propose une ouverture pertinente vers une autre œuvre traitant d’un enjeu voisin (par exemple rapprocher Une si longue lettre de Sous l’orage de Seydou Badian ou de Rebelle de Fatou Keïta)."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Critères d’un jugement critique de niveau Terminale",
+            "contenu": "Appuyez toujours votre appréciation sur des critères précis : 1. Originalité de la forme (lettre, polyphonie, structure en deux temps). 2. Complexité psychologique des personnages (évitent-ils le manichéisme ?). 3. Efficacité stylistique (registres, symboles, rythme). 4. Résonance contemporaine des questions soulevées."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Erreur fréquente : confondre compte rendu et simple résumé",
+            "contenu": "Un compte rendu qui consacre 90 % de sa longueur à raconter l’histoire sans analyser ni les procédés d’écriture ni les enjeux critiques est hors-barème. La synthèse narrative ne doit pas dépasser la moitié du devoir ; le reste appartient à l’analyse thématique et critique."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Mobiliser les œuvres intégrales et leurs citations à l’écrit du Bac",
+        "explication_complete": [
+          "Au Baccalauréat sénégalais, l’étude d’œuvres intégrales trouve son aboutissement concret dans la dissertation littéraire (Sujet 3) et dans la discussion qui accompagne le résumé (Sujet 1). Une copie brillante se reconnaît à la précision et à la variété de ses références culturelles : au lieu d’aligner des généralités abstraites sur « la littérature engagée » ou « le conflit entre tradition et modernité », le candidat convoque des scènes précises, des personnages nommés et des citations exactes tirées de ses fiches de lecture.",
+          "Pour qu’un exemple tiré d’une œuvre intégrale soit réellement probant dans une dissertation, il doit être analysé et non simplement mentionné en passant. Écrire « On le voit aussi dans Les Bouts de bois de Dieu d’Ousmane Sembène » ne rapporte presque rien. Il faut expliciter l’exemple en trois étapes : situer précisément l’épisode (la grève des cheminots du Dakar-Niger en 1947-1948 et la marche des femmes de Thiès à Dakar menée par Penda), montrer comment il illustre l’argument développé (l’émancipation collective et la prise de parole politique des femmes dans la lutte anticoloniale), puis relier cet exemple à la problématique du sujet.",
+          "L’insertion d’une citation obéit à des règles typographiques et syntaxiques strictes. Une citation doit être brève (une phrase ou un fragment percutant), placée entre guillemets français, intégrée grammaticalement à la phrase du candidat et toujours commentée. Par exemple, dans une dissertation sur le rôle de l’école ou du métissage culturel, citer la célèbre formule de la Grande Royale dans L’Aventure ambiguë — « aller apprendre chez eux l’art de vaincre sans avoir raison » — puis en dégager le paradoxe lucide démontre une maîtrise remarquable du programme.",
+          "Enfin, il est recommandé de constituer dès le deuxième trimestre un tableau transversal croisant les grandes thématiques du Bac (engagement de l’écrivain, tradition et modernité, condition féminine, pouvoir de la parole, quête identitaire, fonction de la poésie) avec des exemples issus d’au moins quatre œuvres intégrales d’aires culturelles complémentaires (littérature sénégalaise et africaine, littérature française et francophone)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Présentation typographique des titres et citations",
+            "contenu": "Dans une copie manuscrite, le titre d’une œuvre intégrale (roman, pièce, recueil) doit impérativement être souligné (en imprimé, il est en italique). Le titre d’un poème ou d’un chapitre se place entre guillemets. Une citation doit être exacte ; si vous n’êtes plus sûr d’un mot, reformulez l’idée sans guillemets."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Intégration réussie d’une référence en dissertation",
+            "contenu": "« La littérature ne se contente pas de refléter les souffrances sociales ; elle donne une voix à celles que la coutume réduit au silence. Ainsi, dans Une si longue lettre (1979), Mariama Bâ fait de l’écriture épistolaire de Ramatoulaye un espace de lucidité où la douleur intime devient critique sociale : \"Les livres m’ont sauvée\", confie la narratrice, prouvant que la culture est un levier concret d’émancipation intérieure. »"
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Élaboration d'une carte d'identité textuelle",
-        "enonce": "À partir de votre lecture d'une œuvre intégrale au programme (par exemple 'Une si longue lettre' de Mariama Bâ), rédigez la fiche d'identité et le système des personnages principaux en respectant les normes méthodologiques.",
+        "titre": "Élaborer la fiche d’identité et les axes thématiques d’Une si longue lettre",
+        "enonce": "À partir de vos connaissances sur Une si longue lettre de Mariama Bâ, rédigez deux rubriques complètes de fiche de lecture : 1) Identification et contexte ; 2) Quatre thèmes majeurs accompagnés chacun d’une justification précise tirée du roman.",
         "corrige_etapes": [
-          "Étape 1 : Noter le titre exact, l'auteur, la maison d'édition et la date de parution (1979).",
-          "Étape 2 : Identifier le genre (roman épistolaire) et le cadre spatial (Dakar, Sénégal).",
-          "Étape 3 : Présenter Ramatoulaye comme narratrice et focalisatrice, Aïssatou comme double et contrepoint, et modéliser l'opposition entre tradition et modernité."
+          "Étape 1 (Identification et contexte) : Auteur : Mariama Bâ (1929-1981), écrivaine et institutrice sénégalaise. Titre : Une si longue lettre. Date de publication : 1979 (Nouvelles Éditions Africaines, Dakar), lauréat du premier Prix Noma (1980). Genre : roman épistolaire. Contexte : Sénégal post-indépendance des années 1970, marqué par les tensions entre valeurs traditionnelles, islam vécu, modernisation urbaine et aspirations des femmes instruites.",
+          "Étape 2 (Thèmes 1 et 2) : (a) La condition féminine et la polygamie : vécue comme une trahison morale et affective lorsque Modou Fall épouse en secret la jeune Binetou, amie de sa propre fille Daba. (b) L’amitié féminine et la solidarité : la correspondance entre Ramatoulaye et Aïssatou offre un refuge moral et une force de résilience.",
+          "Étape 3 (Thèmes 3 et 4) : (c) Le poids des castes et des préjugés sociaux : illustré par l’acharnement de Tante Nabou contre Aïssatou, fille de bijoutier, qui détruit le mariage de son fils Mawdo Bâ. (d) L’éducation et l’émancipation par l’école : l’école coloniale puis moderne forme des femmes autonomes (Ramatoulaye, Aïssatou, Daba) capables de repenser l’égalité dans le couple et la cité."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Sélection et analyse de citations thématiques",
-        "enonce": "Choisissez trois citations majeures tirées d'une pièce de théâtre ou d'un roman étudiés en classe. Expliquez pour chacune d'elles leur portée littéraire et leur utilité dans le cadre d'un sujet de dissertation portant sur la condition féminine ou l'engagement.",
+        "type": "Application",
+        "titre": "Analyser le système des personnages dans L’Aventure ambiguë",
+        "enonce": "Classez les cinq personnages suivants de L’Aventure ambiguë de Cheikh Hamidou Kane selon leur position face à la rencontre entre la tradition des Diallobé et l’école occidentale : Thierno, la Grande Royale, le Chevalier, Samba Diallo et le Fou. Rédigez une phrase synthétique pour chacun.",
         "corrige_etapes": [
-          "Étape 1 : Isoler une citation brève et marquante.",
-          "Étape 2 : Préciser le contexte d'énonciation au sein de l'œuvre.",
-          "Étape 3 : Démontrer en quoi cette citation illustre une problématique littéraire générale exploitable au baccalauréat."
+          "Étape 1 (Pôle de la tradition spirituelle absolue) : Thierno, le maître du Foyer-Ardent, incarne la fidélité intransigeante à la quête de Dieu et redoute que l’école étrangère n’efface l’âme des Diallobé au profit du seul souci matériel.",
+          "Étape 2 (Pôle du pragmatisme politique et de la médiation) : La Grande Royale, consciente que le refus mènerait à la disparition de son peuple, impose l’envoi des enfants à l’école nouvelle pour apprendre « l’art de vaincre sans avoir raison ». Le Chevalier, père de Samba Diallo, espère une synthèse harmonieuse entre la foi spirituelle et la rationalité occidentale.",
+          "Étape 3 (Pôle de la fracture tragique) : Samba Diallo vit de l’intérieur le déchirement irréconciliable entre ses racines mystiques et sa formation philosophique à Paris, jusqu’à se sentir « hybride ». Le Fou, ancien tirailleur revenu traumatisé d’Europe, symbolise la conscience brisée par le choc colonial et précipite le dénouement tragique."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Rédaction d'un paragraphe de critique littéraire",
-        "enonce": "Dans le cadre d'un atelier littéraire à l'université de Cheikh Anta Diop de Dakar, on vous demande de rédiger un paragraphe critique évaluant la fin d'une œuvre lue dans l'année. Rédigez ce paragraphe en articulant rigoureusement objectivité et subjectivité critique.",
+        "type": "Approfondissement",
+        "titre": "Distinguer rédaction objective et appréciation critique",
+        "enonce": "Voici trois phrases extraites de copies d’élèves sur Les Bouts de bois de Dieu d’Ousmane Sembène. Classez chaque phrase (objective correcte / critique argumentée / critique maladroite à réécrire) puis améliorez la ou les phrases défectueuses :\na) « Le roman relate la grève historique des cheminots de la ligne Dakar-Niger entre octobre 1947 et mars 1948, à travers plusieurs foyers comme Bamako, Thiès et Dakar. »\nb) « J’ai trop aimé ce livre parce que les femmes sont vraiment fortes et l’histoire est super émouvante. »\nc) « Par sa construction polyphonique qui refuse un héros unique au profit d’un protagoniste collectif, Sembène renouvelle le réalisme social et confère à la lutte ouvrière une véritable souffle épique. »",
         "corrige_etapes": [
-          "Étape 1 : Rappeler brièvement la résolution de l'intrigue (objectivité).",
-          "Étape 2 : Introduire une nuance critique sur le caractère inattendu ou réaliste de cette fin.",
-          "Étape 3 : Conclure par une ouverture sur la portée universelle du message de l'auteur."
+          "Étape 1 (Phrase a) : Phrase objective correcte. Elle fournit des repères historiques, spatiaux et factuels précis au présent de narration, sans jugement de valeur.",
+          "Étape 2 (Phrase c) : Phrase critique argumentée de niveau Terminale. Elle s’appuie sur un choix esthétique précis (construction polyphonique, héros collectif) pour évaluer la portée littéraire et idéologique de l’œuvre (réalisme social, registre épique).",
+          "Étape 3 (Phrase b — maladroite à réécrire) : Registre familier (« trop aimé », « super ») et jugement purement subjectif sans justification textuelle. Réécriture proposée : « L’une des forces majeures du roman réside dans la mise en valeur de la solidarité féminine : à travers des figures comme Penda ou Ramatoulaye, Sembène montre avec émotion et vigueur comment la lutte sociale devient le creuset de l’émancipation des femmes. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Exploiter une citation d’œuvre intégrale dans un paragraphe argumenté",
+        "enonce": "En vous appuyant sur la célèbre phrase de la Grande Royale dans L’Aventure ambiguë — « L’école où je pousse nos enfants tuera en eux ce qu’aujourd’hui nous aimons et conservons avec soin, à juste titre » — rédigez un paragraphe argumenté (10 à 12 lignes) montrant que l’école moderne est présentée dans la littérature africaine comme une chance ambiguë.",
+        "corrige_etapes": [
+          "Étape 1 (Idée directrice) : L’école moderne apparaît dans le roman africain postcolonial comme un instrument ambivalent, simultanément indispensable à la survie collective et porteur d’une menace d’aliénation culturelle.",
+          "Étape 2 (Explication et contextualisation) : Dans L’Aventure ambiguë de Cheikh Hamidou Kane, le peuple des Diallobé doit choisir entre le repli fidèle aux valeurs du Foyer-Ardent et l’adaptation au monde technique imposé par la colonisation.",
+          "Étape 3 (Insertion et commentaire de la citation) : La Grande Royale formule ce dilemme avec une lucidité tragique devant l’assemblée : « L’école où je pousse nos enfants tuera en eux ce qu’aujourd’hui nous aimons et conservons avec soin, à juste titre. » Le verbe brutal « tuera » souligne le prix spirituel de l’acculturation, mais le choix même de « pousser » les enfants révèle un sacrifice jugé nécessaire pour éviter la soumission durable.",
+          "Étape 4 (Conclusion partielle) : Ainsi, loin d’une vision simpliste, l’œuvre met en scène le défi permanent d’un dialogue équilibré entre enracinement et ouverture."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Rédiger un compte rendu critique complet d’une œuvre intégrale",
+        "enonce": "Sujet : Rédigez le plan détaillé puis l’introduction et la partie critique d’un compte rendu de lecture portant sur Une si longue lettre de Mariama Bâ (environ 25 à 30 lignes pour les parties rédigées).",
+        "corrige_etapes": [
+          "Étape 1 (Plan détaillé du compte rendu) : Introduction (auteur, titre, 1979, genre épistolaire, problématique de la dignité féminine entre tradition et modernité). I. Présentation objective (le cadre dakarois du mirasse ; les destins croisés de Ramatoulaye et Aïssatou ; les thèmes de la polygamie, des castes et de l’éducation). II. Analyse critique (1. Une écriture épistolaire qui conjugue intimité lyrique et réquisitoire social ; 2. Une réflexion nuancée qui refuse le rejet brutal des valeurs africaines et prône une modernité enracinée ; 3. Limites éventuelles : point de vue centré sur une élite intellectuelle urbaine). Conclusion (place fondatrice dans la littérature africaine francophone et ouverture vers Sous l’orage de Seydou Badian).",
+          "Étape 2 (Introduction rédigée) : « Publié en 1979 à Dakar et couronné par le premier prix Noma, Une si longue lettre de Mariama Bâ s’impose comme un texte fondateur de la littérature africaine francophone. À travers la correspondance fictive d’une veuve dakaroise adressée à son amie d’enfance, ce roman épistolaire interroge la condition de la femme sénégalaise au lendemain des indépendances, partagée entre le poids des coutumes et l’exigence d’émancipation. Après avoir présenté l’architecture et les thèmes essentiels du récit, nous évaluerons la portée esthétique et critique de cette œuvre majeure. »",
+          "Étape 3 (Partie critique rédigée) : « La réussite d’Une si longue lettre tient d’abord à la justesse de son dispositif narratif. En choisissant la forme d’une lettre écrite durant la retraite de veuvage, Mariama Bâ confère au récit une authenticité bouleversante où le registre lyrique se mêle constamment à la satire sociale. Loin de réduire son livre à un pamphlet manichéen, l’auteure nuance son propos en confrontant deux choix de vie dignes : la rupture libératrice d’Aïssatou et la fidélité lucide de Ramatoulaye. Si le regard porté sur la société demeure principalement celui de femmes instruites issues de la classe moyenne urbaine, la force morale des questions soulevées — respect dans le couple, refus des castes, responsabilité éducative — confère au roman une actualité intacte. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Mobiliser deux œuvres intégrales dans une dissertation littéraire",
+        "enonce": "Sujet de dissertation type Bac Sénégal : « Selon vous, la littérature africaine d’expression française a-t-elle pour seule mission de dénoncer les injustices sociales et politiques ? » En vous appuyant précisément sur deux œuvres intégrales étudiées (par exemple Les Bouts de bois de Dieu et L’Aventure ambiguë ou Une si longue lettre), construisez deux paragraphes argumentés opposés (un pour la thèse de l’engagement dénonciateur, un pour la nuance esthétique et existentielle).",
+        "corrige_etapes": [
+          "Étape 1 (Paragraphe 1 — Mission de dénonciation sociale et politique) : Il est indéniable que de nombreuses œuvres africaines francophones assument une fonction de combat et de dévoilement des injustices. Dans Les Bouts de bois de Dieu (1960), Ousmane Sembène retrace la grève des cheminots du Dakar-Niger pour dénoncer l’exploitation coloniale, les discriminations salariales et la brutalité de la répression. À travers des scènes saisissantes comme le procès de Diara ou la marche des femmes vers Dakar, le roman devient une tribune qui réveille la conscience politique et célèbre la dignité des opprimés.",
+          "Étape 2 (Paragraphe 2 — Nuance : quête spirituelle, psychologique et esthétique) : Toutefois, réduire la littérature africaine à une seule fonction protestataire reviendrait à ignorer sa richesse philosophique et artistique. Dans L’Aventure ambiguë (1961), Cheikh Hamidou Kane dépasse la simple dénonciation politique du colonialisme pour conduire une méditation métaphysique universelle sur la foi, la mort et la rencontre des civilisations. De même, la beauté stylistique et la profondeur psychologique de la confession de Ramatoulaye dans Une si longue lettre rappellent que le roman est aussi un art du langage et une exploration intime de la condition humaine.",
+          "Étape 3 (Transition de synthèse) : Les deux œuvres montrent ainsi que l’engagement le plus durable en littérature est indissociable d’une exigence esthétique et d’une interrogation sur le sens de l’existence."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la principale finalité d'une fiche de lecture pour l'élève de Terminale ?",
+        "question": "Que désigne le « paratexte » d’une œuvre intégrale ?",
         "options": [
-          "Remplacer entièrement la lecture de l'œuvre originale",
-          "Constituer un outil synthétique de mémorisation et de repérage de citations",
-          "Servir de brouillon pour le sujet d'invention",
-          "Établir la biographie exhaustive de l'éditeur"
+          "Les chapitres situés au milieu du roman",
+          "L’ensemble des éléments qui entourent le texte principal (titre, couverture, préface, épigraphe, date d’édition)",
+          "Les dialogues entre personnages secondaires",
+          "La bibliographie des ouvrages du même éditeur"
         ],
         "correctIndex": 1,
-        "explanation": "La fiche de lecture synthétise les éléments clés et répertorie les citations utiles pour les épreuves."
+        "explanation": "Le paratexte comprend tous les seuils du livre (titre, dédicace, préface, quatrième de couverture, date) qui orientent la lecture."
       },
       {
-        "question": "Dans un compte rendu de lecture, que doit éviter la partie objective ?",
+        "question": "Quelle longueur est recommandée pour une fiche de lecture efficace en Terminale ?",
         "options": [
-          "L'utilisation de citations",
-          "La présentation de la structure de l'œuvre",
-          "L'expression de jugements de valeur personnels",
-          "Le résumé des grands thèmes"
+          "Une demi-page de mots-clés sans phrases",
+          "Deux à trois pages structurées en rubriques claires",
+          "Quinze pages recopiant les meilleurs chapitres",
+          "Uniquement une liste de noms de personnages"
         ],
-        "correctIndex": 2,
-        "explanation": "La partie objective doit s'abstenir de tout jugement de valeur personnel, réservé à la partie critique."
+        "correctIndex": 1,
+        "explanation": "Une fiche de 2 à 3 pages reste suffisamment concise pour être révisée rapidement tout en contenant l’essentiel (contexte, structure, thèmes, citations)."
       },
       {
-        "question": "Quel élément ne figure généralement pas dans la fiche d'identité d'un roman ?",
+        "question": "Dans une copie manuscrite du Baccalauréat, comment doit-on présenter le titre d’une œuvre intégrale comme Une si longue lettre ?",
         "options": [
-          "Le nombre exact de mots du manuscrit original",
-          "La date de publication",
-          "Le contexte historique",
-          "Le genre littéraire"
+          "Entre parenthèses uniquement",
+          "Souligné (équivalent manuscrit de l’italique)",
+          "En lettres majuscules sans ponctuation",
+          "Sans aucune marque typographique"
+        ],
+        "correctIndex": 1,
+        "explanation": "À la main, le titre d’une œuvre intégrale se souligne ; les guillemets sont réservés aux citations et aux titres de poèmes ou de chapitres."
+      },
+      {
+        "question": "Quelle forme littéraire Mariama Bâ a-t-elle choisie pour Une si longue lettre ?",
+        "options": [
+          "La tragédie en cinq actes",
+          "Le roman épistolaire",
+          "Le conte fantastique",
+          "L’épopée en vers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le roman est constitué d’une longue lettre écrite par Ramatoulaye à son amie Aïssatou durant sa retraite de veuvage."
+      },
+      {
+        "question": "Dans Une si longue lettre, quel personnage choisit de divorcer pour préserver sa dignité face à la polygamie imposée par sa belle-mère ?",
+        "options": [
+          "Ramatoulaye",
+          "Aïssatou",
+          "Tante Nabou",
+          "Binetou"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aïssatou quitte Mawdo Bâ lorsqu’il accepte d’épouser la petite Nabou imposée par Tante Nabou, puis réussit brillamment sa vie professionnelle."
+      },
+      {
+        "question": "Dans L’Aventure ambiguë, qui prononce la phrase célèbre invitant à envoyer les enfants à l’école étrangère pour apprendre « l’art de vaincre sans avoir raison » ?",
+        "options": [
+          "Thierno",
+          "La Grande Royale",
+          "Le Fou",
+          "Jean Lacroix"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Grande Royale, sœur du chef des Diallobé, impose ce choix pragmatique malgré la douleur qu’il représente pour la tradition."
+      },
+      {
+        "question": "Quelle est la structure globale d’un compte rendu de lecture réussi ?",
+        "options": [
+          "Un résumé intégral suivi d’une seule phrase d’appréciation",
+          "Introduction, présentation objective de l’œuvre, analyse critique argumentée et conclusion",
+          "Une biographie complète de l’auteur sans parler du livre",
+          "Une suite de citations recopiées sans commentaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le compte rendu combine toujours deux volets équilibrés : rendre compte fidèlement de l’œuvre, puis en proposer une évaluation critique fondée."
+      },
+      {
+        "question": "Quel temps verbal emploie-t-on généralement pour résumer l’intrigue d’une œuvre dans un compte rendu de lecture ?",
+        "options": [
+          "Le présent de narration",
+          "Le futur antérieur",
+          "Le passé antérieur",
+          "Le subjonctif imparfait"
         ],
         "correctIndex": 0,
-        "explanation": "Le nombre de mots n'a aucune pertinence littéraire pour l'analyse au baccalauréat."
+        "explanation": "Le présent de narration rend la présentation vivante, claire et conforme aux usages académiques."
       },
       {
-        "question": "Comment qualifie-t-on une citation sélectionnée pour une fiche de lecture ?",
+        "question": "Que faut-il faire si l’on a un doute sur les mots exacts d’une citation lors de l’épreuve du Bac ?",
         "options": [
-          "Longue et exhaustive",
-          "Brève, percutante et référencée",
-          "Modifiée pour les besoins de la cause",
-          "Anonyme"
+          "Inventer des mots entre guillemets pour faire illusion",
+          "Reformuler fidèlement l’idée de l’auteur sans mettre de guillemets",
+          "Supprimer complètement la référence à l’œuvre",
+          "Écrire uniquement le numéro de page"
         ],
         "correctIndex": 1,
-        "explanation": "Une bonne citation doit être courte, significative et pourvue de sa référence précise."
+        "explanation": "Les guillemets engagent la fidélité littérale : en cas de doute, une reformulation précise sans guillemets est parfaitement admise et préférable à une fausse citation."
       },
       {
-        "question": "Quel est le rôle du jugement critique dans le compte rendu ?",
+        "question": "Dans Les Bouts de bois de Dieu d’Ousmane Sembène, quelle est la particularité du système des personnages ?",
         "options": [
-          "Dénigrer systématiquement l'auteur",
-          "Évaluer la portée esthétique, thématique et argumentative de l'ouvrage",
-          "Corriger les fautes d'orthographe du texte",
-          "Traduire l'œuvre en langue nationale"
+          "Il repose sur un héros solitaire qui agit seul",
+          "Il met en scène un héros collectif incarné par la communauté des cheminots et des femmes en lutte",
+          "Il ne comporte aucun personnage féminin",
+          "Il met uniquement en scène des personnages mythologiques"
         ],
         "correctIndex": 1,
-        "explanation": "Le jugement critique évalue la valeur et la portée littéraire et idéologique de l'œuvre."
+        "explanation": "Sembène multiplie les figures (Bakayoko, Penda, Ramatoulaye, Fa Keïta, Tiémoko) pour montrer que la force de la grève est collective."
+      },
+      {
+        "question": "Pourquoi faut-il analyser un personnage en relation avec les autres dans une fiche de lecture ?",
+        "options": [
+          "Parce que le sens d’un personnage naît des oppositions, alliances et contrastes qui forment le système des personnages",
+          "Pour rallonger artificiellement la fiche",
+          "Parce qu’un roman ne possède jamais de personnage principal",
+          "Pour éviter de lire la fin du livre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le système des personnages révèle les tensions idéologiques de l’œuvre (ex. Ramatoulaye/Aïssatou, Thierno/Grande Royale)."
+      },
+      {
+        "question": "Quel défaut invalide la partie critique d’un compte rendu de lecture ?",
+        "options": [
+          "Analyser l’efficacité d’un registre ou d’une structure narrative",
+          "Se contenter d’un jugement vague et affectif (« c’est bien écrit et passionnant ») sans preuves textuelles",
+          "Rapprocher l’œuvre d’un autre roman au programme",
+          "Discuter l’actualité des thèmes abordés"
+        ],
+        "correctIndex": 1,
+        "explanation": "En Terminale, tout jugement critique doit être motivé par des arguments précis tirés du fond et de la forme de l’œuvre."
       }
     ],
     "fiche_memo": [
-      "La fiche de lecture est un pont entre la lecture solitaire et l'exercice académique du baccalauréat.",
-      "L'objectivité du compte rendu exige l'effacement du 'je' narratif au profit d'une analyse neutre de la structure.",
-      "Le système des personnages se lit à travers leur rôle actantiel et leur portée symbolique.",
-      "La citation doit être exacte, courte et systématiquement associée à sa référence de page.",
-      "Le jugement critique argumenté met en perspective l'œuvre avec son contexte et sa réception.",
-      "Évitez la paraphrase excessive lors de la synthèse des chapitres."
+      "Lire une œuvre intégrale au Bac suppose une lecture active crayon en main, en commençant par l’examen du paratexte.",
+      "La fiche de lecture (2-3 pages) comporte 6 rubriques : identité/contexte, structure/résumé analytique, système des personnages, espace-temps/style, thèmes, citations.",
+      "Le compte rendu de lecture est un texte rédigé en 4 temps : introduction, synthèse objective, analyse critique argumentée, conclusion avec ouverture.",
+      "Ne jamais confondre critique argumentée (fondée sur le style, la structure et la portée des idées) et simple réaction affective (« j’ai aimé »).",
+      "Exemples clés du programme Sénégal : Une si longue lettre (Mariama Bâ, 1979), L’Aventure ambiguë (Cheikh Hamidou Kane, 1961), Les Bouts de bois de Dieu (Ousmane Sembène, 1960).",
+      "À la main, le titre d’une œuvre intégrale se souligne toujours ; les citations courtes se placent entre guillemets et sont commentées.",
+      "En dissertation, un exemple d’œuvre intégrale doit être situé, analysé et relié explicitement à l’argument défendu.",
+      "Croiser ses fiches dans un tableau thématique transversal prépare efficacement tous les sujets de dissertation."
     ],
     "lexique": [
       {
-        "terme": "Fiche de lecture",
-        "definition": "Document synthétique regroupant les informations clés, la structure, les thèmes et les citations d'une œuvre."
+        "terme": "Paratexte",
+        "definition": "Ensemble des éléments périphériques qui accompagnent un livre (titre, préface, épigraphe, date, quatrième de couverture) et éclairent sa lecture."
       },
       {
-        "terme": "Compte rendu",
-        "definition": "Récit argumenté et structuré qui expose le contenu d'une œuvre avant d'en proposer une analyse critique."
+        "terme": "Système des personnages",
+        "definition": "Organisation des relations d’opposition, de complémentarité ou de hiérarchie entre les personnages d’une œuvre."
       },
       {
-        "terme": "Paraphrase",
-        "definition": "Action de répéter un texte en d'autres termes sans y apporter d'analyse critique ou de recul."
+        "terme": "Roman épistolaire",
+        "definition": "Roman composé d’une ou de plusieurs lettres fictives échangées entre des personnages (ex. Une si longue lettre)."
       },
       {
-        "terme": "Portée littéraire",
-        "definition": "Valeur esthétique, stylistique et universelle d'une œuvre au sein de l'histoire de la littérature."
+        "terme": "Compte rendu critique",
+        "definition": "Texte rédigé qui expose objectivement le contenu d’une œuvre puis en propose une évaluation argumentée sur le fond et la forme."
       },
       {
-        "terme": "Contexte de production",
-        "definition": "Ensemble des conditions historiques, sociales, politiques et culturelles qui entourent la création d'une œuvre."
+        "terme": "Incipit",
+        "definition": "Premières lignes ou premières pages d’un récit, qui mettent en place le cadre, les personnages et le pacte de lecture."
+      },
+      {
+        "terme": "Excipit",
+        "definition": "Dernières lignes d’une œuvre narrative, qui clôturent l’intrigue et fixent la portée finale du texte."
+      },
+      {
+        "terme": "Polyphonie narrative",
+        "definition": "Procédé consistant à faire entendre plusieurs voix, consciences ou points de vue complémentaires au sein d’une même œuvre."
+      },
+      {
+        "terme": "Acculturation",
+        "definition": "Processus de modification culturelle résultant du contact prolongé entre deux cultures, souvent vécu comme un déchirement en contexte colonial."
+      },
+      {
+        "terme": "Littérature engagée",
+        "definition": "Littérature par laquelle l’écrivain met son art au service d’une cause sociale, politique, morale ou humaniste."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quelles sont les 6 rubriques d’une fiche de lecture complète ?",
+        "back": "1. Identité et contexte ; 2. Structure et résumé analytique ; 3. Système des personnages ; 4. Espace-temps et écriture ; 5. Thèmes majeurs ; 6. Citations clés."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelle est la différence entre fiche de lecture et compte rendu de lecture ?",
+        "back": "La fiche est un outil synthétique par rubriques pour réviser ; le compte rendu est un texte entièrement rédigé articulant présentation objective et analyse critique."
+      },
+      {
+        "tag": "Œuvre clé",
+        "front": "Pourquoi Mariama Bâ choisit-elle la forme épistolaire dans Une si longue lettre ?",
+        "back": "La lettre adressée à Aïssatou pendant le mirasse permet d’unir confession intime, solidarité féminine et critique lucide de la polygamie et des castes."
+      },
+      {
+        "tag": "Œuvre clé",
+        "front": "Que symbolise le découpage en deux parties de L’Aventure ambiguë ?",
+        "back": "Il matérialise le déchirement de Samba Diallo entre le monde spirituel des Diallobé (1re partie) et l’exil rationaliste à Paris (2e partie)."
+      },
+      {
+        "tag": "Typographie",
+        "front": "Comment présenter un titre de roman et une citation dans une copie manuscrite ?",
+        "back": "Le titre d’une œuvre intégrale se souligne ; la citation exacte se place entre guillemets français et doit toujours être commentée."
+      },
+      {
+        "tag": "Dissertation",
+        "front": "Comment rendre un exemple littéraire vraiment convaincant au Bac ?",
+        "back": "Ne jamais se contenter de citer un titre : il faut situer un épisode précis, expliquer son sens et montrer en quoi il prouve l’argument du paragraphe."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Méthodologie rigoureuse pour concevoir une fiche de lecture exploitable au baccalauréat et rédiger un compte rendu articulant objectivité et jugement critique."
+    }
   },
   {
     "id": "tle-fr-08-texte-suivi-questions",
@@ -37831,84 +39364,140 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 8,
     "titre_chapitre": "Le texte suivi de questions",
     "duree_heures": 4,
+    "partie": "Partie II — Argumentation et maîtrise de la langue",
+    "resume_court": "Méthodologie rigoureuse du Texte Suivi de Questions (TSQ) en Terminale : stratégie de lecture analytique, traitement des questions de compréhension explicite et implicite, explication lexicale et stylistique en contexte, et rédaction de la question de réflexion finale.",
     "objectifs_pedagogiques": [
-      "Répondre avec précision et en phrases rédigées aux questions de compréhension",
-      "Expliquer le sens d un mot ou d une expression selon son contexte précis",
-      "Rédiger une réponse argumentée claire à la question de réflexion finale"
+      "Appliquer une stratégie de lecture stratifiée permettant de dégager la structure, le thème et la thèse d’un texte",
+      "Répondre en phrases complètes, précises et justifiées aux questions de compréhension explicite et implicite",
+      "Expliquer le sens d’un mot ou d’une expression en contexte et analyser les faits de langue (grammaire, énonciation, style)",
+      "Rédiger une réponse argumentée structurée à la question de réflexion ou de discussion finale",
+      "Gérer efficacement son temps et éviter la paraphrase, le hors-sujet et les réponses télégraphiques"
     ],
     "prerequis": [
-      "Maîtrise des techniques de lecture méthodique et analytique",
-      "Connaissance des grands mouvements littéraires et des enjeux de civilisation",
-      "Aptitude à la rédaction de paragraphes argumentés"
+      "Maîtrise des outils d’analyse stylistique, énonciative et grammaticale",
+      "Capacité à distinguer thème, thèse, arguments et exemples dans un texte",
+      "Pratique de la rédaction de paragraphes argumentés cohérents"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un Texte Suivi de Questions, pourquoi est-il interdit de répondre simplement par « Oui », « Non » ou une liste de mots sans verbe ?",
+        "options": [
+          "Parce que les questions portent toujours sur la poésie",
+          "Parce que l’exercice évalue la maîtrise de la langue écrite : chaque réponse doit être une phrase complète, autonome et justifiée par le texte",
+          "Parce que le barème n’accorde des points qu’à la longueur de la copie",
+          "Parce que les textes supports sont toujours trop courts"
+        ],
+        "correctIndex": 1,
+        "explanation": "Au lycée et à l’examen, toute réponse doit reprendre les termes de la question dans une syntaxe complète et s’appuyer sur une justification textuelle précise."
+      },
+      {
+        "question": "Lorsqu’une question demande d’expliquer le sens d’une expression « selon le contexte », que faut-il éviter absolument ?",
+        "options": [
+          "De relire la phrase qui précède et celle qui suit l’expression",
+          "De donner une définition générale de dictionnaire déconnectée du sens précis pris dans le passage",
+          "De proposer un synonyme adapté à la phrase",
+          "De préciser si le sens est propre ou figuré"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un même mot change de nuance ou de valeur selon le contexte (sens figuré, ironique, péjoratif). Il faut toujours expliquer ce que le terme signifie précisément dans cet extrait."
+      },
+      {
+        "question": "Que désigne le « sens implicite » dans une question de compréhension ?",
+        "options": [
+          "Une information recopiée mot pour mot dans le premier paragraphe",
+          "Ce qui est suggéré entre les lignes (sous-entendu, présupposé, ironie) sans être affirmé directement",
+          "La date de publication du texte dans le paratexte",
+          "La nature grammaticale d’un mot souligné"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’implicite regroupe les présupposés et sous-entendus que le lecteur doit déduire à partir d’indices lexicaux, grammaticaux ou stylistiques."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Approche globale et analyse des questions de compréhension",
+        "titre": "1. La lecture active et le décodage du questionnaire",
         "explication_complete": [
-          "L épreuve du texte suivi de questions constitue la première partie de l examen du baccalauréat en français. Elle évalue l aptitude du candidat à lire attentivement un texte littéraire ou argumentatif, à en saisir la structure et à restituer les informations textuelles avec rigueur et concision.",
-          "La première étape indispensable avant toute rédaction consiste en une lecture active et stratifiée du texte support. Cette lecture doit être doublée d un survol attentif du questionnaire afin d identifier les grands axes d évaluation : repérage d informations explicites, analyse implicite et interprétation contextuelle."
+          "L’exercice du Texte Suivi de Questions (TSQ), très pratiqué dans les devoirs surveillés de Terminale et présent sous forme de questions de vocabulaire, de compréhension et de discussion dans l’épreuve du Baccalauréat, évalue simultanément la finesse de lecture, la rigueur linguistique et l’aptitude à argumenter. Beaucoup d’élèves perdent des points précieux non par manque de compréhension, mais parce qu’ils se précipitent sur la première question sans avoir saisi l’architecture globale du texte.",
+          "La réussite du TSQ repose sur la méthode des trois lectures. La première lecture, rapide et continue, vise à identifier le paratexte (auteur, titre, date, source), le genre (article de presse, essai, extrait romanesque, discours), le thème général et la tonalité d’ensemble. La deuxième lecture se fait crayon en main : l’élève numérote les paragraphes, entoure les connecteurs logiques (mais, cependant, en effet, dès lors), souligne la thèse défendue et repère les ruptures de ton ou de point de vue.",
+          "La troisième lecture intervient après un examen attentif de l’ensemble du questionnaire. Lire toutes les questions d’un seul tenant avant de rédiger la première réponse offre un double avantage : d’une part, l’ordre des questions éclaire souvent la progression logique du texte ; d’autre part, on évite de se répéter d’une réponse à l’autre ou de traiter dans la question 1 ce qui est explicitement demandé à la question 3.",
+          "Chaque consigne doit enfin être décodée à partir de son verbe directeur. « Relevez » demande une citation exacte entre guillemets (avec le numéro de ligne si le texte est numéroté) ; « Expliquez » attend une reformulation claire et développée ; « Justifiez » impose d’apporter une preuve textuelle précise ; « Analysez » ou « Commentez » exige d’identifier des procédés d’écriture et d’en dégager l’effet de sens ; « Discutez » appelle une réflexion nuancée confrontant plusieurs points de vue."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "La stratégie des trois lectures",
-            "contenu": "Effectuez une première lecture rapide pour saisir le thème général et la tonalité. Procédez à une deuxième lecture minutieuse crayon en main pour souligner les connecteurs logiques, les champs lexicaux dominants et les articulations du texte. Enfin, lisez l ensemble des questions pour relier chaque interrogation à une portion précise du corpus textuel."
-          },
-          {
-            "type": "REGLE",
-            "titre": "L exigence de la rédaction complète",
-            "contenu": "Il est strictement proscrit de répondre aux questions sous forme de notes, de tirets ou de phrases nominales tronquées, sauf mention explicite contraire. Chaque réponse doit constituer un énoncé syntaxiquement autonome, reprenant les termes de la question pour ancrer le propos."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. L analyse lexicale et sémantique en contexte",
-        "explication_complete": [
-          "L une des difficultés majeures de cette épreuve réside dans l explication de mots ou d expressions. Le correcteur n attend pas une définition de dictionnaire abstraite ou décontextualisée, mais bien la mise en lumière de la valeur sémique que revêt le terme à l intérieur précis du texte proposé.",
-          "Pour réussir cette sous-épreuve, le candidat doit observer la nature grammaticale du mot, son étymologie apparente si elle éclaire son sens, mais surtout son voisinage syntaxique et sémantique."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Traitement d un terme polysémique",
-            "contenu": "Face à l expression 'cette liberté pesante' extraite d un réquisitoire contre l exil, il convient d expliquer que le qualificatif 'pesante' ne relève pas de la masse physique, mais métaphorique, traduisant le fardeau psychologique et la responsabilité morale qu implique l affranchissement des traditions.",
-            "conclusion": "L explication contextuelle prime toujours sur le sens premier du dictionnaire."
+            "titre": "Décoder les verbes de consigne au TSQ",
+            "contenu": "Relever = citer fidèlement entre guillemets. Reformuler = dire avec ses propres mots sans plagier. Justifier = prouver par un indice du texte. Analyser = identifier un procédé (lexique, syntaxe, figure) et interpréter son effet. Apprécier / Discuter = argumenter personnellement avec nuances et exemples."
           },
           {
             "type": "ATTENTION",
-            "titre": "Les pièges du contresens sémantique",
-            "contenu": "Ne confondez jamais le sens dénoté d un mot avec sa connotation littéraire dans le texte. Un terme apparemment neutre peut se charger d une ironie mordante ou d une gravité pathétique selon le projet de l auteur."
+            "titre": "Le piège de la précipitation",
+            "contenu": "Ne répondez jamais à la question 1 avant d’avoir lu la dernière question du sujet. Un coup d’œil global sur le questionnaire (3 minutes) évite les redites et révèle la logique d’ensemble attendue par le concepteur du sujet."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. La question de réflexion finale et l argumentation",
+        "titre": "2. Traiter les questions de compréhension : explicite, implicite et anti-paraphrase",
         "explication_complete": [
-          "Couronnement de l exercice, la question de réflexion invite le candidat à prendre position par rapport à une problématique soulevée par le texte. Elle exige une mini-dissertation condensée comportant une introduction partielle, un développement argumenté illustré par des exemples précis et une conclusion synthétique.",
-          "La pertinence des arguments doit s appuyer sur la culture littéraire, historique et philosophique acquise tout au long du cycle secondaire, tout en maintenant un lien constant avec le texte d origine."
+          "Les questions de compréhension se répartissent généralement en deux niveaux de difficulté. Le premier niveau porte sur l’explicite : il s’agit de repérer la thèse principale, les arguments avancés, les causes ou conséquences d’un phénomène, ou encore l’attitude d’un personnage. Même lorsque l’information figure clairement dans le texte, l’élève ne doit jamais recopier brutalement deux phrases du texte en guise de réponse : c’est la paraphrase servile, lourdement sanctionnée.",
+          "Pour éviter la paraphrase, il faut reformuler l’idée avec un vocabulaire personnel et précis, puis — et seulement ensuite — appuyer sa reformulation par une courte citation ciblée (deux à six mots entre guillemets). Par exemple, au lieu de recopier toute une phrase d’un texte sur l’exode rural, on écrira : « L’auteur attribue le départ des jeunes vers Dakar à l’absence de perspectives économiques durables dans les campagnes, évoquant \"l’asphyxie des terres\" et \"l’illusion des lumières urbaines\". »",
+          "Le second niveau porte sur l’implicite : présupposés, sous-entendus, ironie, non-dits ou prise de position indirecte. Un présupposé est inscrit dans la langue même (dire « l’école sénégalaise a cessé d’être le seul lieu de transmission » présuppose qu’elle l’a été autrefois). Un sous-entendu dépend de la situation d’énonciation et du contexte culturel : si un personnage dit d’un dirigeant corrompu qu’il possède « un sens aigu de ses intérêts particuliers », le sous-entendu ironique dénonce son égoïsme.",
+          "Enfin, toute réponse de compréhension doit respecter trois règles formelles : reprendre dans la phrase d’attaque les mots-clés de la question pour rendre la copie lisible sans le sujet, structurer la réponse lorsqu’elle comporte plusieurs éléments (d’abord, ensuite, enfin), et veiller à une correction orthographique et syntaxique irréprochable."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Structure de la réponse argumentée",
-            "contenu": "La réponse doit s articuler en trois mouvements : 1) Affirmation de la thèse ou de la position adoptée. 2) Justification par des arguments logiques étayés d exemples culturels ou textuels. 3) Bilan intermédiaire confirmant la portée de la réflexion."
+            "titre": "La formule gagnante d’une réponse de compréhension",
+            "contenu": "Reprise des termes de la question + réponse reformulée avec vos propres mots + justification par une courte citation entre guillemets (ou référence précise au paragraphe). Cette structure garantit clarté, rigueur et absence de paraphrase."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Corriger une réponse paraphrasée",
+            "contenu": "Question : « Pourquoi l’auteur critique-t-il l’usage excessif des réseaux sociaux chez les jeunes ? » Mauvaise réponse : « Parce que \"les écrans dévorent leurs nuits et brisent leur concentration\". » Bonne réponse : « L’auteur critique l’usage excessif des réseaux sociaux parce qu’il nuit à la fois à la santé physique des jeunes, en réduisant leur temps de sommeil (\"dévorent leurs nuits\"), et à leurs capacités intellectuelles en fragmentant leur attention (\"brisent leur concentration\"). »"
           }
         ],
         "formules": []
       },
       {
-        "titre": "4. Soigner la présentation, la correction linguistique et la gestion du temps",
+        "titre": "3. Questions de vocabulaire en contexte, de grammaire et de style",
         "explication_complete": [
-          "La qualité intrinséque d une copie s évalue également à l aune de sa présentation matérielle et de sa correction grammaticale et orthographique. Un devoir truffé de ratures, manquant d alinéas ou présentant des fautes d accord rédhibitoires perd de sa force persuasive.",
-          "La gestion du temps est un facteur clé de réussite : il est conseillé de consacrer un quart du temps imparti à la lecture et au brouillon, et le reste à la rédaction soignée et à la relecture minutieuse."
+          "Le deuxième volet du Texte Suivi de Questions évalue la maîtrise fine de la langue : vocabulaire en contexte, faits grammaticaux et procédés stylistiques. En vocabulaire, la consigne la plus fréquente consiste à expliquer un mot, une locution ou une image « selon le contexte ». Il faut systématiquement observer la classe grammaticale du terme, sa formation étymologique éventuelle (préfixe, radical, suffixe) et surtout son environnement immédiat dans la phrase.",
+          "Une explication lexicale complète procède en trois étapes : d’abord indiquer si le terme est employé au sens propre ou au sens figuré (métaphorique, ironique, péjoratif) ; ensuite proposer un équivalent ou une périphrase exacte de même classe grammaticale ; enfin montrer ce que ce choix lexical apporte au sens du passage. Par exemple, dans l’expression « une jeunesse enchaînée par le mimétisme », le participe passé « enchaînée » est pris au sens figuré : il signifie « privée de liberté intellectuelle, soumise », et l’image des chaînes souligne la violence aliénante de l’imitation aveugle.",
+          "Les questions de grammaire en Terminale portent fréquemment sur la valeur des temps et des modes (imparfait descriptif ou itératif, conditionnel d’atténuation ou de doute, présent de vérité générale), sur la nature et la fonction d’une proposition subordonnée (relative, complétive, circonstancielle de cause, de concession ou de conséquence), sur les valeurs des connecteurs logiques ou sur la transformation d’un discours rapporté. Là encore, la règle est d’identifier exactement le fait grammatical puis d’expliquer son rôle dans l’argumentation.",
+          "Quant aux questions stylistiques (registres, figures de style, champs lexicaux, indices d’énonciation), elles exigent la même discipline : relever des indices précis, nommer techniquement le procédé sans approximation, et conclure sur son effet persuasif ou émotionnel."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Le chronogramme de l épreuve",
-            "contenu": "Sur une durée globale de deux heures, prévoyez 30 minutes pour l analyse du texte et la formulation des réponses au brouillon, 1 heure et 15 minutes pour la rédaction propre sur la copie, et 15 minutes indispensables pour la relecture orthographique."
+            "titre": "Expliquer un mot en contexte en 3 étapes",
+            "contenu": "1. Vérifier la nature grammaticale (un nom s’explique par un nom, un adjectif par un adjectif, un verbe par un verbe). 2. Préciser la valeur (sens propre/figuré, mélioratif/péjoratif). 3. Donner une reformulation exacte adaptée à la phrase du texte et commenter la nuance apportée."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais confondre nature et fonction grammaticale",
+            "contenu": "La nature (ou classe grammaticale) est l’identité permanente d’un mot ou d’une proposition (nom, adjectif, proposition subordonnée conjonctive). La fonction est le rôle qu’il joue dans la phrase (sujet, COD, complément circonstanciel de concession). Lisez toujours attentivement si la question demande l’une, l’autre, ou les deux."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Réussir la question de réflexion finale (mini-dissertation)",
+        "explication_complete": [
+          "Le Texte Suivi de Questions s’achève presque toujours par une question de réflexion personnelle (notée sur 6 à 10 points selon les devoirs, proche par son esprit de la discussion qui suit le résumé au Baccalauréat). Elle invite le candidat à prolonger, nuancer ou discuter une affirmation tirée du texte support, dans un développement organisé de 25 à 40 lignes.",
+          "Même si son format est plus resserré qu’une dissertation complète de quatre heures, la question de réflexion exige une véritable architecture argumentative. Elle s’ouvre par une brève introduction de 4 à 6 lignes qui rappelle le thème et l’affirmation de l’auteur, formule une problématique claire et annonce les deux mouvements de la réponse. Elle se termine par une courte conclusion de 3 à 5 lignes qui synthétise la position personnelle du candidat et ouvre brièvement la réflexion.",
+          "Le corps du développement s’organise idéalement en deux parties équilibrées (souvent selon un plan dialectique « Oui, mais... » ou un plan analytique « Causes / Solutions » ou « Enjeux / Limites » selon la formulation du sujet). Chaque partie comprend un ou deux paragraphes structurés : une idée directrice claire, une explication logique, et au moins un exemple précis emprunté à la littérature (œuvres au programme), à l’histoire, à l’actualité sénégalaise ou à la culture générale.",
+          "Une attention particulière doit être portée aux transitions et aux connecteurs logiques qui rendent visible la progression de la pensée (Certes, Toutefois, En outre, Force est de constater que, Dès lors). Le candidat veille à adopter un ton mesuré, nuancé et personnel, sans jamais tomber dans la caricature, le ton moralisateur ou la simple répétition des exemples déjà présents dans le texte support."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Ne jamais recycler les exemples du texte support",
+            "contenu": "Dans la question de réflexion finale, vous devez montrer votre culture personnelle : appuyez-vous sur des exemples nouveaux (œuvres étudiées en classe, faits historiques, réalités contemporaines du Sénégal et du monde) et non sur les illustrations déjà fournies par l’auteur du texte."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Gérer son temps sur un TSQ de 2 heures",
+            "contenu": "15 min : les trois lectures et le brouillon des réponses courtes. 45 min : rédaction soignée des questions de compréhension, vocabulaire, grammaire et style. 15 min : plan détaillé et recherche d’exemples pour la question de réflexion. 35 min : rédaction de la question de réflexion. 10 min : relecture orthographique et syntaxique."
           }
         ],
         "formules": []
@@ -37918,148 +39507,296 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Repérage des informations explicites et reformulation",
-        "enonce": "À partir d un extrait d œuvre sénégalaise abordant l exode rural vers Dakar, relevez les trois causes économiques majeures mentionnées par l auteur et reformulez-les en une seule phrase rédigée.",
+        "titre": "Expliquer des mots et expressions en contexte",
+        "enonce": "Lisez cet extrait : « Face à la désertification culturelle que provoque la consommation passive d’images éphémères, la bibliothèque scolaire demeure un rempart modeste mais irremplaçable. » Expliquez précisément, selon le contexte, les trois expressions soulignées : 1) « désertification culturelle » ; 2) « images éphémères » ; 3) « un rempart ».",
         "corrige_etapes": [
-          "Étape 1 : Localiser dans le texte les paragraphes traitant des motivations du départ des campagnes.",
-          "Étape 2 : Extraire les éléments bruts : la récurrence des sécheresses, la paupérisation des sols agricoles et l illusion d un eldorado urbain.",
-          "Étape 3 : Rédiger la réponse en assemblant ces éléments sous une forme synthétique et correcte : 'Les causes économiques du départ résident dans la dégradation des conditions agraires due aux aléas climatiques, l effondrement des revenus ruraux et l attrait exercé par le miroir aux alouettes de la capitale.'"
+          "Étape 1 (« désertification culturelle ») : Emploi métaphorique (sens figuré) du nom « désertification » (qui désigne au sens propre l’appauvrissement et l’assèchement d’un sol). En contexte, l’expression signifie l’appauvrissement progressif et inquiétant de la vie intellectuelle, de l’imaginaire et de la culture générale.",
+          "Étape 2 (« images éphémères ») : L’adjectif « éphémères » signifie « de très courte durée, fugaces, aussitôt oubliées ». Associé à « consommation passive », il désigne les contenus numériques rapides (vidéos courtes, flux continus) qui sollicitent l’attention sans laisser de trace durable ni nourrir la réflexion.",
+          "Étape 3 (« un rempart ») : Emploi métaphorique (sens figuré). Au sens propre, un rempart est un mur de fortification protégeant une cité ; en contexte, il désigne une protection solide, un lieu de résistance intellectuelle contre l’appauvrissement culturel."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Explication de texte et contextualisation lexicale",
-        "enonce": "Dans un texte argumentatif, l auteur qualifie l engagement intellectuel de 'sacerdoce incommodant'. Expliquez cette expression en tenant compte du contexte de contestation politique à Saint-Louis.",
+        "titre": "Identifier nature, fonction et valeur argumentative d’une subordonnée",
+        "enonce": "Soit la phrase : « Bien que les outils numériques facilitent l’accès immédiat à l’information, ils ne sauraient remplacer le patient apprentissage de l’esprit critique. » 1) Donnez la nature et la fonction de la proposition « Bien que les outils numériques facilitent l’accès immédiat à l’information ». 2) Expliquez la valeur du conditionnel « ne sauraient » et la stratégie argumentative de la phrase.",
         "corrige_etapes": [
-          "Étape 1 : Analyser le terme 'sacerdoce' en dégageant l idée de don de soi, de mission sacrée et de sacrifice au service d une communauté.",
-          "Étape 2 : Analyser l adjectif 'incommodant' qui renvoie à la gêne, aux tracasseries policières et aux persécutions subies par l opposant politique.",
-          "Étape 3 : Synthétiser l ensemble : l expression désigne la mission exigeante et douloureuse de l intellectuel qui choisit de dire la vérité au pouvoir au péril de sa tranquillité personnelle."
+          "Étape 1 (Nature et fonction) : « Bien que les outils numériques facilitent l’accès immédiat à l’information » est une proposition subordonnée conjonctive (introduite par la locution conjonctive « bien que », suivie du subjonctif « facilitent »), ayant pour fonction complément circonstanciel d’opposition / de concession du verbe principal « ne sauraient remplacer ».",
+          "Étape 2 (Valeur du conditionnel) : Dans la locution soutenue « ne sauraient + infinitif », le conditionnel exprime une impossibilité catégorique formulée avec élégance et nuance (équivalent de « ne peuvent en aucun cas »).",
+          "Étape 3 (Stratégie argumentative) : L’auteur recourt à une concession stratégique : il commence par reconnaître un mérite indéniable du numérique (rapidité d’accès au savoir) afin de paraître objectif et de rendre d’autant plus forte sa réfutation principale (la primauté irremplaçable de l’esprit critique)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Rédaction d une réponse argumentée sur la tradition et la modernité",
-        "enonce": "Face au dilemme de la déculturation évoqué dans le corpus textuel, rédigez une réponse argumentative d une quinzaine de lignes démontrant si la jeunesse africaine peut concilier héritage culturel et exigences technologiques mondiales.",
+        "titre": "Repérer l’implicite (présupposé et sous-entendu)",
+        "enonce": "Analysez l’implicite dans chacun des deux énoncés suivants en distinguant présupposé et sous-entendu : a) « Enfin, cette municipalité commence à s’intéresser à l’assainissement des quartiers périphériques. » b) « Pour un ministre chargé de la jeunesse, il connaît remarquablement bien les salons climatisés de la capitale. »",
         "corrige_etapes": [
-          "Étape 1 : Poser clairement la problématique de la double appartenance de la jeunesse entre enracinement et ouverture.",
-          "Étape 2 : Avancer l argument selon lequel les technologies de l information ne détruisent pas l identité si elles sont domestiquées par les valeurs de solidarité et de sagesse ancestrale.",
-          "Étape 3 : Conclure en affirmant que la modernité réussie est une synthèse originale et non une aliénation mimétique."
+          "Étape 1 (Énoncé a) : Le verbe d’aspect « commence à » présuppose logiquement que la municipalité ne s’y intéressait pas auparavant. L’adverbe exclamatif/modal « Enfin » introduit un sous-entendu critique : cette action arrive avec un retard coupable après une longue négligence.",
+          "Étape 2 (Énoncé b) : L’antiphrase et le décalage ironique (« connaît remarquablement bien les salons climatisés ») créent un sous-entendu satirique : le ministre reste enfermé dans son confort bureaucratique à Dakar au lieu d’aller sur le terrain écouter les réalités des jeunes dans les régions.",
+          "Étape 3 (Bilan) : Dans les deux cas, l’implicite permet au locuteur de formuler une critique acerbe sans attaque frontale explicite, en sollicitant la complicité intellectuelle du lecteur."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Épreuve complète de synthèse et de réflexion",
-        "enonce": "Traitez le sujet type bac portant sur un texte engagé : après avoir identifié la thèse principale de l auteur, expliquez le champ lexical de la souffrance et rédigez un paragraphe argumenté sur la légitimité de l art engagé en Afrique.",
+        "type": "Approfondissement",
+        "titre": "Construire le plan détaillé d’une question de réflexion",
+        "enonce": "Question de réflexion finale d’un TSQ : « Pensez-vous, comme l’auteur, que la réussite professionnelle dépende avant tout des diplômes universitaires ? » Proposez une problématique claire, un plan détaillé en deux axes (avec deux arguments et deux exemples précis par axe) et une phrase d’ouverture pour la conclusion.",
         "corrige_etapes": [
-          "Étape 1 : Restitution fidèle de la thèse centrale par une citation courte et encadrée.",
-          "Étape 2 : Relevé rigoureux des termes pathétiques et analyse de leur impact émotionnel sur le lecteur.",
-          "Étape 3 : Rédaction de la réflexion finale en articulant l art à la fonction sociale de veille citoyenne."
+          "Étape 1 (Problématique) : Si le diplôme universitaire constitue un passeport reconnu vers l’emploi qualifié, suffit-il à garantir la réussite professionnelle dans une économie contemporaine en mutation rapide ?",
+          "Étape 2 (Axe 1 — Le diplôme reste un levier fondamental) : Arg. 1 : Il certifie des compétences techniques et scientifiques indispensables dans les métiers réglementés (médecine, ingénierie, magistrature, enseignement). Exemple : l’accès aux concours de la fonction publique ou aux hôpitaux universitaires de Dakar exige des titres académiques précis. Arg. 2 : Il développe la rigueur méthodologique, l’esprit de synthèse et la capacité d’adaptation à long terme.",
+          "Étape 3 (Axe 2 — La réussite repose aussi sur d’autres facteurs décisifs) : Arg. 1 : L’esprit d’initiative, la formation professionnelle pratique et les savoir-faire artisanaux ou numériques créent de nombreux emplois. Exemple : l’essor des entrepreneurs sénégalais dans l’agro-industrie, le numérique ou la couture contemporaine. Arg. 2 : Les qualités humaines (persévérance, sens du collectif, éthique, réseau) sont déterminantes pour durer et évoluer.",
+          "Étape 4 (Ouverture) : Dès lors, l’enjeu majeur pour l’école et l’université au Sénégal n’est-il pas d’articuler plus étroitement l’exigence académique des diplômes et l’acquisition de compétences pratiques ?"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet complet type Bac : Texte Suivi de Questions (Partie Compréhension, Vocabulaire et Langue)",
+        "enonce": "Texte support :\n« Dans nos villes africaines en pleine effervescence, l’arbre est trop souvent traité comme un obstacle gênant sur le chemin du béton. Dès qu’une avenue s’élargit ou qu’un immeuble s’élève, les tronçonneuses effacent en quelques heures des décennies d’ombre et de mémoire. Pourtant, sous nos latitudes où la chaleur devient chaque année plus accablante, abattre un baobab ou un caïlcédrat n’est pas un simple geste technique : c’est une mutilation écologique et sociale. Car l’arbre n’offre pas seulement de la fraîcheur ; il protège les sols, purifie l’air et demeure le lieu fraternel où se tissent le dialogue des générations et la paix du quartier. Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer. »\n\nQuestions (12 points) :\n1. Quelle est la thèse défendue par l’auteur ? Reformulez-la sans recopier le texte. (3 pts)\n2. Relevez deux arguments précis par lesquels l’auteur justifie la valeur de l’arbre en ville. (3 pts)\n3. Expliquez en contexte l’expression « une mutilation écologique et sociale ». (3 pts)\n4. Identifiez et analysez deux figures de style présentes dans la dernière phrase du texte. (3 pts)",
+        "corrige_etapes": [
+          "Étape 1 (Réponse Q1 — Thèse) : L’auteur soutient que l’urbanisation moderne en Afrique commet une grave erreur en sacrifiant les arbres au profit du béton, car la végétation est indispensable à la fois à l’équilibre climatique et au lien social dans la cité.",
+          "Étape 2 (Réponse Q2 — Deux arguments) : Premièrement, l’auteur avance un argument environnemental et sanitaire : face au réchauffement climatique, l’arbre rafraîchit la ville, préserve les sols et assainit l’atmosphère (« protège les sols, purifie l’air »). Deuxièmement, il avance un argument culturel et communautaire : l’arbre constitue un espace de sociabilité intergénérationnelle et d’harmonie urbaine (« où se tissent le dialogue des générations et la paix du quartier »).",
+          "Étape 3 (Réponse Q3 — Vocabulaire en contexte) : Le nom « mutilation » est employé au sens figuré (métaphore corporelle). Au sens propre, il désigne l’amputation violente d’un membre ; ici, il souligne que la coupe d’arbres anciens blesse gravement la ville dans son intégrité vitale. Les deux adjectifs précisent cette double blessure : « écologique » renvoie à la destruction de l’écosystème et de la fraîcheur naturelle, tandis que « sociale » désigne la disparition d’un lieu de rencontre et de mémoire collective.",
+          "Étape 4 (Réponse Q4 — Figures de style) : Dans la dernière phrase (« Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer »), on relève d’abord une métaphore antithétique — « désert de pierre » — qui associe la ville bétonnée à un espace stérile et inhabitable, en contradiction avec l’idée même de « cité moderne ». On relève ensuite une hyperbole (ou métaphore physiologique) avec le verbe « suffoquer », qui dramatise l’asphyxie physique et morale des habitants privés de nature afin d’alerter les décideurs."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet complet type Bac : Question de réflexion finale rédigée sur le texte précédent",
+        "enonce": "Suite du sujet précédent (8 points) : « Bâtir une cité moderne sans verdure, c’est construire un désert de pierre où l’homme finit par suffoquer. » Dans un développement structuré de 25 à 35 lignes, vous vous demanderez comment concilier l’essor urbain nécessaire des villes africaines avec la préservation de l’environnement.",
+        "corrige_etapes": [
+          "Étape 1 (Introduction rédigée) : « Face à une croissance démographique rapide, les métropoles africaines comme Dakar, Abidjan ou Lagos doivent multiplier les logements et les infrastructures routières. Pourtant, comme le rappelle l’auteur, un urbanisme réduit au seul béton risque de rendre la ville invivable. Dès lors, comment répondre aux besoins légitimes de modernisation urbaine tout en préservant les espaces verts et l’équilibre écologique ? Nous montrerons d’abord pourquoi la croissance urbaine menace aujourd’hui la nature en ville, avant d’explorer les solutions permettant de bâtir des cités africaines durables. »",
+          "Étape 2 (Premier axe — Les contraintes réelles de l’urbanisation) : « Il convient d’abord de reconnaître que l’extension rapide des villes répond à des urgences sociales réelles : loger une population jeune, désenclaver les quartiers périphériques par des routes et des transports collectifs (comme le TER ou le BRT à Dakar), et bâtir des écoles ou des hôpitaux. Cependant, lorsque cette expansion s’effectue sans planification rigoureuse, la spéculation foncière conduit à l’abattage massif d’arbres, à l’imperméabilisation des sols — qui aggrave les inondations durant l’hivernage — et à la création d’îlots de chaleur urbains. »",
+          "Étape 3 (Deuxième axe — Les voies d’un urbanisme vert et inclusif) : « Modernité et écologie ne sont pourtant nullement incompatibles, à condition de repenser l’aménagement urbain. Premièrement, les pouvoirs publics peuvent imposer des quotas d’espaces verts dans chaque nouveau pôle urbain (à l’image des parcs urbains et des corridors boisés intégrés dans les villes nouvelles) et privilégier des essences locales résistantes à la sécheresse comme le baobab, le neem ou le filao. Deuxièmement, l’architecture bioclimatique utilisant des matériaux locaux (terre crue stabilisée, brique de typha) réduit naturellement la chaleur intérieure. Enfin, la sensibilisation citoyenne dans les écoles et les quartiers permet de faire de chaque habitant le gardien de son cadre de vie. »",
+          "Étape 4 (Conclusion rédigée) : « En définitive, une cité véritablement moderne ne se mesure pas à la seule hauteur de ses tours de béton, mais à la qualité de vie qu’elle offre à ses habitants. Concilier infrastructures et verdure constitue aujourd’hui un impératif sanitaire, climatique et culturel pour l’avenir des villes africaines. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle doit être la forme générale d une réponse à une question de compréhension ?",
+        "question": "Combien de lectures successives recommande la méthode efficace du Texte Suivi de Questions avant de commencer à rédiger ?",
         "options": [
-          "Une liste de mots clés",
-          "Une phrase nominale courte",
-          "Une phrase rédigée syntaxiquement complète",
-          "Un résumé global sans ponctuation"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les correcteurs exigent des phrases rédigées et complètes qui reprennent les termes de la question."
-      },
-      {
-        "question": "Comment doit-on expliquer un mot selon son contexte ?",
-        "options": [
-          "En recopiant la première définition du dictionnaire",
-          "En analysant sa valeur précise et sa fonction dans le texte étudié",
-          "En inventant un sens métaphorique personnel",
-          "En ignorant la nature grammaticale du mot"
+          "Une seule lecture très rapide",
+          "Trois lectures : survol global, lecture analytique crayon en main, puis lecture ciblée après découverte du questionnaire",
+          "Lire uniquement les questions sans lire le texte",
+          "Lire uniquement le premier et le dernier paragraphe"
         ],
         "correctIndex": 1,
-        "explanation": "Le contexte prime : le mot prend sa signification pleine en fonction de son environnement textuel."
+        "explanation": "La stratégie des trois lectures garantit la compréhension globale, le repérage de la structure et l’articulation cohérente des réponses."
       },
       {
-        "question": "Que doit contenir principalement la question de réflexion finale ?",
+        "question": "Quelle est la meilleure attitude face au questionnaire d’un TSQ ?",
         "options": [
-          "Un simple avis personnel sans argumentation",
-          "Une redite du texte d origine",
-          "Une mini-dissertation structurée avec thèse, arguments et exemples",
-          "Une biographie détaillée de l auteur"
+          "Lire toutes les questions avant de répondre à la première pour éviter les redites et saisir la progression attendue",
+          "Découvrir chaque question l’une après l’autre sans regarder la suite",
+          "Répondre aux questions dans le désordre sans les numéroter",
+          "Recopier intégralement le texte avant de répondre"
         ],
-        "correctIndex": 2,
-        "explanation": "La question de réflexion évalue l aptitude à argumenter de manière méthodique et structurée."
+        "correctIndex": 0,
+        "explanation": "Le survol préalable du questionnaire révèle la logique du sujet et évite d’empiéter dans une réponse sur la question suivante."
       },
       {
-        "question": "Quel est le principal piège à éviter lors de la lecture du texte support ?",
+        "question": "Que signifie le verbe de consigne « Relevez » dans une question de compréhension ou de style ?",
         "options": [
-          "La lecture active et sélective",
-          "La lecture superficielle menant à des contresens",
-          "Le repérage des connecteurs logiques",
-          "L observation de la structure des paragraphes"
+          "Donner son opinion personnelle",
+          "Citer exactement des mots ou expressions du texte entre guillemets",
+          "Résumer tout le texte en un quart",
+          "Inventer un exemple extérieur au texte"
         ],
         "correctIndex": 1,
-        "explanation": "Une lecture superficielle conduit inévitablement à des erreurs d interprétation lors du traitement des questions."
+        "explanation": "« Relevez » exige un prélèvement textuel fidèle, placé entre guillemets (et accompagné du numéro de ligne si disponible)."
       },
       {
-        "question": "Quelle est la durée conseillée pour la relecture à la fin de l épreuve ?",
+        "question": "Qu’est-ce que la paraphrase dans une réponse de compréhension ?",
         "options": [
-          "Aucune minute",
-          "Une heure entière",
-          "Environ 10 à 15 minutes",
-          "La moitié du temps global"
+          "Une explication claire et personnelle appuyée sur une brève citation",
+          "La simple recopie ou le décalque maladroit des phrases du texte sans véritable reformulation",
+          "L’identification d’une métaphore filée",
+          "L’ajout d’une citation d’un autre auteur"
+        ],
+        "correctIndex": 1,
+        "explanation": "La paraphrase consiste à redire le texte presque mot pour mot sans démontrer qu’on l’a réellement compris et analysé."
+      },
+      {
+        "question": "Dans la phrase « Mamadou a enfin compris la méthode du résumé », quel est le présupposé ?",
+        "options": [
+          "Mamadou n’avait pas encore compris la méthode auparavant",
+          "Mamadou n’aime pas le français",
+          "La méthode du résumé est facile",
+          "Mamadou passera le Bac l’an prochain"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’adverbe « enfin » associé au passé composé présuppose que l’action n’était pas réalisée auparavant."
+      },
+      {
+        "question": "Pour expliquer un adjectif qualificatif en contexte, quelle règle grammaticale faut-il respecter ?",
+        "options": [
+          "L’expliquer par un verbe à l’infinitif",
+          "Proposer un synonyme ou une périphrase de même classe grammaticale (adjectif ou groupe adjectival) adaptée au contexte",
+          "Recopier l’article complet du dictionnaire",
+          "Donner uniquement son antonyme"
+        ],
+        "correctIndex": 1,
+        "explanation": "Respecter la classe grammaticale (adjectif -> adjectif, nom -> nom) garantit la précision linguistique de l’explication."
+      },
+      {
+        "question": "Quelle est la différence entre la nature et la fonction d’un groupe de mots ?",
+        "options": [
+          "Il n’y a aucune différence",
+          "La nature désigne la classe grammaticale fixe du mot/groupe ; la fonction désigne son rôle syntaxique dans une phrase donnée",
+          "La nature dépend de la ponctuation et la fonction dépend de l’orthographe",
+          "La fonction ne concerne que les verbes conjugués"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par exemple, « les élèves » a toujours pour nature « groupe nominal », mais sa fonction peut être sujet, COD ou attribut selon la phrase."
+      },
+      {
+        "question": "Dans une question de compréhension, comment doit débuter votre réponse ?",
+        "options": [
+          "Par « Parce que... » ou « Oui, ... »",
+          "Par une phrase complète qui reprend les termes essentiels de la question",
+          "Par un simple tiret suivi de deux mots",
+          "Par « Je crois que peut-être... »"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reprendre les termes de la question dans une phrase autonome rend la copie immédiatement compréhensible et élégante."
+      },
+      {
+        "question": "Dans la question de réflexion finale d’un TSQ, d’où doivent provenir vos exemples ?",
+        "options": [
+          "Uniquement du texte support recopié",
+          "De votre culture personnelle (œuvres littéraires étudiées, histoire, actualité, réalités sociales)",
+          "D’anecdotes inventées sans rapport avec le sujet",
+          "Il ne faut jamais mettre d’exemples dans une question de réflexion"
+        ],
+        "correctIndex": 1,
+        "explanation": "La question de réflexion évalue la capacité du candidat à élargir le débat avec des références personnelles et précises."
+      },
+      {
+        "question": "Quelle structure convient le mieux à la question de réflexion finale (25 à 35 lignes) ?",
+        "options": [
+          "Un seul bloc compact sans alinéa",
+          "Une brève introduction, un développement en deux parties équilibrées avec transitions, et une courte conclusion",
+          "Une liste de dix phrases numérotées",
+          "Uniquement une introduction et une citation"
+        ],
+        "correctIndex": 1,
+        "explanation": "La question de réflexion fonctionne comme une mini-dissertation structurée, claire et nuancée."
+      },
+      {
+        "question": "Quelle valeur exprime la locution conjonctive « bien que » suivie du subjonctif ?",
+        "options": [
+          "La cause",
+          "La conséquence",
+          "La concession (ou l’opposition)",
+          "Le but"
         ],
         "correctIndex": 2,
-        "explanation": "Un quart d heure de relecture permet de corriger les fautes d orthographe et d inattention."
+        "explanation": "« Bien que » introduit une subordonnée circonstancielle de concession, reconnaissant un fait qui n’empêche pas la réalisation de la principale."
+      },
+      {
+        "question": "Pourquoi faut-il réserver 10 minutes de relecture à la fin d’un Texte Suivi de Questions ?",
+        "options": [
+          "Pour ajouter des questions inventées",
+          "Pour vérifier les accords, la ponctuation, la présence des guillemets autour des citations et la clarté des réponses",
+          "Pour effacer toutes les citations",
+          "Pour changer complètement de thèse à la dernière minute"
+        ],
+        "correctIndex": 1,
+        "explanation": "La correction de la langue (orthographe, syntaxe, ponctuation) pèse directement dans l’évaluation de chaque réponse."
       }
     ],
     "fiche_memo": [
-      "Toujours lire le questionnaire avant d entamer la seconde lecture approfondie du texte.",
-      "Bannir les réponses sous forme de tirets ou de notes de brouillon.",
-      "Justifier toute explication de mot par des indices précis prélevés dans le texte.",
-      "Structurer la question de réflexion en trois temps : affirmation, argumentation, conclusion.",
-      "Soigner l écriture, la présentation et veiller à l absence de ratures excessives.",
-      "Gérer rigoureusement son temps entre l analyse, la rédaction et la relecture finale."
+      "Toujours appliquer les trois lectures : survol paratextuel, lecture crayon en main (connecteurs, thèse), puis lecture orientée par le questionnaire.",
+      "Lire l’intégralité des questions avant de rédiger la première réponse afin d’éviter les répétitions et les hors-sujets.",
+      "Répondre exclusivement en phrases complètes, autonomes et syntaxiquement correctes reprenant les termes de la question.",
+      "Bannir la paraphrase : reformuler avec ses propres mots puis justifier par de courtes citations entre guillemets.",
+      "Distinguer l’explicite (dit clairement) de l’implicite (présupposés grammaticaux et sous-entendus contextuels).",
+      "En vocabulaire, toujours respecter la classe grammaticale du mot et expliquer son sens précis (propre ou figuré) dans le contexte du passage.",
+      "En grammaire et style, ne jamais confondre nature et fonction, et toujours relier le procédé identifié à son effet argumentatif.",
+      "La question de réflexion finale se rédige comme une mini-dissertation : brève introduction, deux axes nuancés avec exemples nouveaux, courte conclusion."
     ],
     "lexique": [
       {
-        "terme": "Explicite",
-        "definition": "Qui est clairement exprimé et formulé de manière manifeste dans le texte."
+        "terme": "Paraphrase",
+        "definition": "Défaut d’analyse consistant à recopier ou à décalquer maladroitement les phrases du texte sans véritable reformulation personnelle."
       },
       {
-        "terme": "Implicite",
-        "definition": "Ce qui est suggéré ou sous-entendu sans être formellement dit."
+        "terme": "Présupposé",
+        "definition": "Information implicite inscrite directement dans la structure linguistique d’un énoncé (ex. « il a cessé de fumer » présuppose qu’il fumait)."
       },
       {
-        "terme": "Contexte",
-        "definition": "Ensemble des éléments environnants (linguistiques ou historiques) qui éclairent le sens d un énoncé."
+        "terme": "Sous-entendu",
+        "definition": "Signification implicite suggérée par le contexte, le ton ou l’ironie, que le lecteur doit déduire entre les lignes."
       },
       {
-        "terme": "Argumentation",
-        "definition": "Ensemble de raisons et d arguments ordonnés pour convaincre ou persuader un auditoire ou un lecteur."
+        "terme": "Sens dénoté",
+        "definition": "Sens premier, objectif et neutre d’un mot tel qu’il est défini dans le dictionnaire."
       },
       {
-        "terme": "Champ lexical",
-        "definition": "Ensemble de mots qui, dans un texte, se rapportent à une même idée ou à un même thème."
+        "terme": "Sens connoté",
+        "definition": "Ensemble des valeurs affectives, culturelles, mélioratives ou péjoratives qui s’ajoutent au sens premier d’un mot en contexte."
       },
       {
-        "terme": "Synthèse",
-        "definition": "Opération intellectuelle consistant à rassembler des éléments divers en un tout cohérent et concis."
+        "terme": "Concession argumentative",
+        "definition": "Stratégie consistant à admettre provisoirement un argument adverse (« certes », « bien que ») pour mieux renforcer ensuite sa propre thèse."
+      },
+      {
+        "terme": "Connecteur logique",
+        "definition": "Mot ou locution (car, mais, pourtant, donc, en effet) qui marque la relation logique entre deux propositions ou deux paragraphes."
+      },
+      {
+        "terme": "Verbe de consigne",
+        "definition": "Verbe directeur d’une question (relever, expliquer, justifier, analyser, discuter) qui fixe exactement la nature de la tâche attendue."
+      },
+      {
+        "terme": "Problématique",
+        "definition": "Question directrice qui met en lumière la tension ou le paradoxe d’un sujet de réflexion et organise le plan de la réponse."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode TSQ",
+        "front": "Quelles sont les trois étapes de la stratégie de lecture au TSQ ?",
+        "back": "1. Survol global (paratexte, thème, ton). 2. Lecture analytique crayon en main (connecteurs, thèse). 3. Lecture du questionnaire entier puis repérage ciblé."
+      },
+      {
+        "tag": "Compréhension",
+        "front": "Quelle est la formule d’une réponse de compréhension sans paraphrase ?",
+        "back": "Reprise des mots de la question + reformulation personnelle claire + justification par une courte citation entre guillemets."
+      },
+      {
+        "tag": "Implicite",
+        "front": "Comment distinguer un présupposé d’un sous-entendu ?",
+        "back": "Le présupposé est inscrit dans les mots mêmes de la phrase (« il ne vient plus ») ; le sous-entendu dépend du contexte, de la situation ou de l’ironie."
+      },
+      {
+        "tag": "Vocabulaire",
+        "front": "Comment expliquer un mot « selon le contexte » ?",
+        "back": "Respecter sa nature grammaticale, préciser s’il est au sens propre ou figuré, proposer un équivalent adapté à la phrase et expliquer la nuance."
+      },
+      {
+        "tag": "Grammaire",
+        "front": "Quelle différence entre nature et fonction grammaticale ?",
+        "back": "La nature est la classe grammaticale permanente du mot ou de la proposition ; la fonction est son rôle précis dans la phrase (sujet, COD, CC...)."
+      },
+      {
+        "tag": "Réflexion",
+        "front": "Comment structurer la question de réflexion finale du TSQ ?",
+        "back": "Brève introduction (thème + problématique), deux parties argumentées illustrées d’exemples extérieurs au texte, et courte conclusion."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Méthodologie approfondie de l épreuve du texte suivi de questions en classe de terminale littéraire et scientifique."
+    }
   },
   {
     "id": "tle-fr-09-ecriture-invention",
@@ -38069,223 +39806,436 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 9,
     "titre_chapitre": "L’écriture d’invention : pastiche et parodie",
     "duree_heures": 4,
+    "partie": "Partie II — Argumentation et maîtrise de la langue",
+    "resume_court": "Maîtrise complète de l’écriture d’invention en Terminale : distinction rigoureuse entre pastiche et parodie, analyse stylistique préalable du texte-source, respect des contraintes d’énonciation, de genre et de registre, et entraînement sur sujets types.",
     "objectifs_pedagogiques": [
-      "Distinguer le pastiche et la parodie dans leurs intentions et leurs procédés",
-      "Analyser les traits stylistiques, lexicaux et syntaxiques d'un auteur",
-      "Maîtriser la méthodologie de l'écriture d'invention au baccalauréat",
-      "Respecter les contraintes d'énonciation, de genre et de registre"
+      "Distinguer avec précision le pastiche (imitation stylistique sérieuse ou ludique) de la parodie (détournement comique, satirique ou critique)",
+      "Analyser méthodiquement les traits stylistiques, lexicaux, syntaxiques et rythmiques d’un texte-source avant de rédiger",
+      "Respecter scrupuleusement les contraintes d’énonciation, de genre (lettre, discours, dialogue, article, suite de texte) et de registre imposées par le sujet",
+      "Produire un texte d’invention cohérent, expressif et fidèle à l’intention argumentative ou littéraire demandée",
+      "Auto-évaluer sa production écrite selon les critères de réussite des devoirs de Terminale"
     ],
     "prerequis": [
-      "Maîtrise des registres littéraires (comique, satirique, lyrique, polémique)",
-      "Connaissance des figures de style fondamentales",
-      "Lecture analytique et identification des indices d'énonciation"
+      "Maîtrise des registres littéraires (comique, satirique, ironique, lyrique, épique, polémique)",
+      "Connaissance des principales figures de style et des niveaux de langue",
+      "Identification précise de la situation d’énonciation et des codes des grands genres"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle différence fondamentale distingue le pastiche de la parodie ?",
+        "options": [
+          "Le pastiche imite le style d’un auteur ou d’un genre sans intention moqueuse agressive ; la parodie détourne un texte précis pour provoquer le rire ou la critique",
+          "Le pastiche s’écrit uniquement en vers et la parodie uniquement en prose",
+          "La parodie interdit toute référence au texte-source",
+          "Il s’agit de deux synonymes exacts en littérature"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pastiche reproduit la « manière » (le style) d’un écrivain comme un exercice d’admiration ou de virtuosité, tandis que la parodie transforme un texte connu pour en subvertir le sens ou le tourner en dérision."
+      },
+      {
+        "question": "En théorie littéraire (Gérard Genette), comment appelle-t-on le texte d’origine sur lequel s’appuie un pastiche ou une parodie ?",
+        "options": [
+          "L’hypertexte",
+          "L’hypotexte",
+          "Le paratexte",
+          "Le métatexte"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hypotexte est le texte-source (antérieur), et l’hypertexte est le texte nouveau produit par imitation ou transformation."
+      },
+      {
+        "question": "Avant de rédiger un devoir d’écriture d’invention, quelle étape est absolument indispensable ?",
+        "options": [
+          "Commencer immédiatement à écrire sans brouillon pour rester spontané",
+          "Dresser la liste complète des contraintes du sujet (énonciateur, destinataire, genre, registre, thèse) et relever les traits stylistiques du texte-source",
+          "Recopier la moitié du texte-source dans sa copie",
+          "Rédiger une dissertation en trois parties"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’écriture d’invention est un exercice strictement encadré : oublier une contrainte d’énonciation, de genre ou de registre entraîne une lourde pénalité."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définitions et distinctions fondamentales : Pastiche versus Parodie",
+        "titre": "1. Pastiche et parodie : définitions, frontières et enjeux littéraires",
         "explication_complete": [
-          "L’écriture d’invention au baccalauréat de français exige souvent de se glisser dans la peau d’un auteur ou de détourner une œuvre connue. Pour réussir cet exercice redoutable, il convient d'abord de bien cerner la frontière poreuse mais réelle qui sépare le pastiche de la parodie.",
-          "Le pastiche se définit comme l'imitation du style, de la langue, des procédés d'écriture d'un auteur ou d'une époque, sans intention agressive ou moqueuse. C'est un exercice d'admiration, un hommage textuel qui nécessite une observation clinique de la grammaire, du lexique et de la syntaxe du modèle. Le pasticheur endosse un masque stylistique et reproduit la mélodie d'une écriture.",
-          "À l'inverse, la parodie cherche le détournement, le comique ou la satire. Elle prend appui sur un texte source célèbre, reconnaissable entre tous, pour en subvertir le sens, ridiculiser les thèses ou accentuer les défauts jusqu'à la caricature. Si le pastiche respecte l'esprit du modèle en imitant la lettre, la parodie trahit la lettre pour subvertir l'esprit et provoquer le rire ou l'indignation critique."
+          "La littérature ne naît jamais du néant : les écrivains dialoguent sans cesse avec les œuvres qui les ont précédés. Le théoricien Gérard Genette nomme « hypertextualité » toute relation unissant un texte nouveau (l’hypertexte) à un texte antérieur (l’hypotexte) qu’il imite ou transforme. En classe de Terminale, l’écriture d’invention mobilise deux pratiques majeures de cette réécriture : le pastiche et la parodie, qu’il est essentiel de ne jamais confondre.",
+          "Le pastiche consiste à imiter la manière d’écrire d’un auteur, d’un mouvement littéraire ou d’un genre précis (« à la manière de... ») sur un sujet nouveau, sans intention malveillante ni destruction du modèle. Marcel Proust a ainsi rendu célèbre l’art du pastiche en racontant un même fait divers dans le style de Balzac, Flaubert ou Saint-Simon. Réussir un pastiche demande une admiration lucide : il faut capter les tics de langage, la cadence des phrases, les métaphores favorites et la vision du monde de l’écrivain imité, par exemple écrire une lettre à la manière de Ramatoulaye dans Une si longue lettre ou un poème célébrant la nature à la manière de Léopold Sédar Senghor.",
+          "La parodie, à l’inverse, est une transformation ludique, comique ou satirique d’un texte-source précis et célèbre, que le lecteur doit immédiatement reconnaître. Elle joue sur le décalage : soit elle traite un sujet banal ou dérisoire dans un style noble et solennel (c’est le procédé héroï-comique : raconter une panne de courant ou une dispute pour une place de car rapide dans le style d’une épopée antique), soit elle rabaisse un sujet élevé dans un langage familier et terre-à-terre (c’est le burlesque).",
+          "Au-delà du jeu verbal, la parodie possède souvent une portée argumentative et critique redoutable. En détournant un discours officiel creux, une publicité mensongère ou un texte colonial condescendant, l’écrivain met en lumière l’absurdité des clichés et réveille l’esprit critique du lecteur. Ainsi, pastiche et parodie prouvent tous deux qu’écrire « d’après » un modèle exige d’abord une lecture d’une extrême précision."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Règle d'or de l'écriture d'imitation",
-            "contenu": "Le pastiche imite pour célébrer ; la parodie détourne pour dénoncer ou faire rire. Dans les deux cas, la réussite de l'exercice dépend de la précision de l'analyse préalable du texte source."
+            "titre": "Tableau synthétique : Pastiche vs Parodie",
+            "contenu": "Pastiche : imitation du STYLE d’un auteur/genre -> visée d’hommage, de virtuosité ou de prolongement fidèle -> tonalité souvent fidèle au modèle. Parodie : transformation d’un TEXTE PRÉCIS -> visée comique, ironique ou satirique -> tonalité décalée (héroï-comique ou burlesque)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège à éviter dans l'épreuve",
-            "contenu": "Ne confondez pas la caricature graphique et la parodie littéraire. La parodie littéraire exige le maintien d'une cohérence stylistique interne tout en introduisant le grain de sable critique ou comique."
+            "titre": "Ne pas confondre parodie et simple moquerie vulgaire",
+            "contenu": "Une parodie réussie ne tombe jamais dans la grossièreté ni le hors-sujet. Sa force comique et critique vient précisément de la finesse avec laquelle elle conserve la structure et les tics du texte-source tout en y glissant un décalage inattendu."
           }
         ],
-        "formules": [
-          "Pastiche = Imitation stylistique + Respect de l'œuvre originale",
-          "Parodie = Détournement sémantique + Registre comique ou satirique"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. L’anatomie du style : Repérage et réinvestissement",
+        "titre": "2. Analyser la « signature stylistique » du texte-source",
         "explication_complete": [
-          "Pour rédiger un pastiche convaincant, le candidat doit se livrer à un véritable travail de détective littéraire. Il s'agit d'identifier la grille stylistique de l'auteur à imiter à travers quatre axes fondamentaux : le lexique, la syntaxe, les figures de prédilection et la tonalité générale.",
-          "Sur le plan lexical, observez le niveau de langue (soutenu, familier, archaïsque, argotique), la récurrence de certains champs lexicaux (la mer, la science, la misère urbaine) et l'utilisation d'adjectifs spécifiques. Un auteur comme Albert Camus privilégie la clarté nominale et la sécheresse solaire, tandis qu'un écrivain comme Aimé Césaire déploie un lyrisme cosmique et des accumulations vertigineuses.",
-          "Sur le plan syntaxique, analysez la longueur des phrases. S'agit-il de phrases amples, balancées, aux subordonnées nombreuses (style périodique hérité de Cicéron ou de Bossuet) ? Ou au contraire de phrases hachées, nominales, paratactiques ? Enfin, repérez les tics d'écriture : adverbes favoris, incises narratives, types de phrases interrogatives ou exclamatives."
+          "On ne peut ni pasticher ni parodier efficacement un auteur sans avoir d’abord établi son « portrait stylistique » au brouillon. Cette radiographie du texte-source porte sur quatre niveaux complémentaires : le lexique, la syntaxe et le rythme, les figures de style privilégiées, et le système d’énonciation associé au registre dominant.",
+          "Sur le plan lexical, l’élève repère les champs lexicaux récurrents, le niveau de langue (soutenu, courant, oralisé, archaïque) et les mots-signatures. Par exemple, le style de Senghor dans Chants d’ombre se reconnaît aux termes sensoriels (rythme, tam-tam, crépuscule, ombre, sang, bronze), aux noms propres ancrés dans le terroir sérère (Joal, Sine, Dyilôr) et aux composés poétiques. Le style d’un fabuliste comme La Fontaine ou Birago Diop mêle au contraire vivacité familière, archaïsmes savoureux et maximes morales frappantes.",
+          "Sur le plan syntaxique et rythmique, il faut observer la longueur et la construction des phrases. Certains écrivains privilégient les phrases amples, balancées par des rythmes ternaires, des anaphores et des incises ; d’autres préfèrent les phrases brèves, coupantes, proches de la maxime ou du dialogue vif. Dans Une si longue lettre, Mariama Bâ alterne des phrases lyriques amples, ponctuées d’exclamations et d’apostrophes à « Aïssatou, mon amie », avec des formules brèves et sentencieuses qui condensent une vérité morale.",
+          "Enfin, l’élève repère les procédés récurrents (questions rhétoriques, comparaisons empruntées à la nature, ironie voltairienne par antiphrase, prosopopée) et le pacte énonciatif (qui parle à qui ?). Relever six à huit traits stylistiques précis au brouillon et s’imposer d’en réemployer au moins cinq dans sa copie transforme une rédaction banale en un véritable pastiche ou une parodie convaincante."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Grille d'analyse stylistique avant rédaction",
-            "contenu": "1. Lexique : repérer 3 mots-clés et le niveau de langue. 2. Syntaxe : mesurer la longueur moyenne des propositions. 3. Figures : identifier la métaphore ou l'oxymore dominant. 4. Énonciation : noter la présence ou l'absence du narrateur."
+            "titre": "La grille des 5 marqueurs à relever avant d’imiter",
+            "contenu": "1. Niveau de langue et champs lexicaux dominants. 2. Longueur et rythme des phrases (courtes/amples, anaphores, parallélismes). 3. Ponctuation expressive (exclamations, questions rhétoriques, tirets). 4. Deux ou trois figures de style favorites de l’auteur. 5. Posture d’énonciation (interpellation du lecteur, « je » intime, « nous » solennel)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Signature stylistique d’une fable (La Fontaine / Birago Diop)",
+            "contenu": "Marqueurs clés : récit bref mettant en scène des animaux dotés de travers humains (allégorie), alternance de narration vive au présent de narration et de dialogues incisifs au discours direct, verbes d’action expressifs, pointes d’ironie du narrateur, et moralité finale concise en une ou deux phrases."
           }
         ],
-        "formules": [
-          "Style = Lexique + Syntaxe + Rythme + Figures imposées"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Méthodologie rigoureuse de l’épreuve d’écriture d’invention",
+        "titre": "3. Respecter les contraintes de genre, d’énonciation et de registre",
         "explication_complete": [
-          "L'épreuve d'écriture d'invention au baccalauréat sénégalais est encadrée par des consignes strictes qu'il est impératif de respecter sous peine de hors-sujet. La méthode se décompose en trois étapes chronologiques : la phase préparatoire, la phase de rédaction et la phase de relecture.",
-          "Durant la phase préparatoire (environ 45 minutes), lisez attentivement la consigne pour isoler les contraintes impératives : le format du texte (lettre, article, conte, plaidoyer), le point de vue énonciatif (première ou troisième personne), le registre exigé et le nombre de mots approximatif. Analysez ensuite le texte d'appui pour en extraire les marqueurs stylistiques.",
-          "La phase de rédaction exige de veiller à la fluidité de la transition entre l'originalité de l'invention et le respect rigoureux du modèle demandé. Le candidat doit faire preuve d'imagination tout en restant prisonnier consentant des contraintes formelles fixées par le sujet."
+          "L’écriture d’invention au lycée et au Baccalauréat n’est jamais une rédaction libre : elle repose sur un cahier des charges strict contenu dans l’énoncé du sujet. Toute copie doit respecter scrupuleusement quatre paramètres : le statut de l’énonciateur, l’identité du destinataire, les codes matériels du genre imposé, et le registre attendu.",
+          "Les genres les plus fréquemment demandés sont la lettre (lettre ouverte publiée dans un journal, lettre intime d’un personnage à un autre), le discours oratoire (plaidoyer, réquisitoire, discours devant une assemblée), le dialogue argumentatif (entre deux personnages aux thèses opposées, parfois théâtral avec didascalies), l’article de presse (éditorial, chronique satirique, critique littéraire) et la suite ou réécriture de texte (changement de point de vue, pastiche d’un chapitre, parodie d’une scène célèbre).",
+          "Chacun de ces genres impose des codes formels non négociables. Une lettre comporte un lieu et une date, une formule d’appel adaptée au destinataire (« Ma chère Aïssatou », « Monsieur le Maire »), une présence constante des pronoms de 1re et 2e personnes, et une formule finale suivie d’une signature fictive (jamais le vrai nom du candidat à l’examen !). Un discours multiplie les apostrophes (« Mesdames, Messieurs », « Chers camarades »), les questions rhétoriques, les anaphores et s’achève sur une péroraison mobilisatrice. Un dialogue théâtral présente le nom des personnages en majuscules, des répliques équilibrées et vivantes, ainsi que des didascalies en italique ou entre parenthèses.",
+          "Enfin, le candidat doit veiller à la cohérence historique et culturelle : si le sujet demande de faire parler un personnage du XVIIe siècle ou du Sénégal de 1960, il faut éviter tout anachronisme involontaire (sauf si le sujet demande explicitement une parodie moderne transposée dans le Dakar d’aujourd’hui)."
         ],
         "encadres": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration méthodologique",
-            "contenu": "Sujet : 'Écrivez un réquisitoire contre la vie chère à Dakar sous la plume de Jean de La Fontaine.' Analyse : Format = fable en vers ou prose poétique ; Registre = satirique et didactique ; Contrainte = moralité finale obligatoire.",
-            "conclusion": "Le respect des codes du genre (ici la fable classique) prime sur la simple accumulation de doléances modernes."
+            "type": "REGLE",
+            "titre": "Anonymat et codes formels à l’examen",
+            "contenu": "Dans une lettre ou un article d’invention, n’écrivez jamais votre propre nom en signature : utilisez le nom du personnage imposé par le sujet ou un pseudonyme cohérent (« Un lycéen de Dakar », « Awa Ndiaye »). Respectez scrupuleusement la mise en page du genre demandé."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Le piège du dialogue déséquilibré",
+            "contenu": "Dans un dialogue argumentatif, évitez de faire parler un seul personnage pendant vingt lignes pendant que l’autre répond uniquement « Oui, tu as raison ». Les deux interlocuteurs doivent défendre des arguments solides, s’interrompre, nuancer et faire progresser le débat."
           }
         ],
-        "formules": [
-          "Réussite = Respect des consignes formelles + Créativité stylistique + Correction grammaticale"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "4. Méthode complète de rédaction et grille d’auto-évaluation",
+        "explication_complete": [
+          "Pour réussir un sujet d’écriture d’invention (pastiche, parodie ou réécriture argumentative) en deux à quatre heures, une démarche méthodique en quatre phases évite le syndrome de la page blanche comme la dérive hors-sujet. Phase 1 (analyse du sujet, 15 minutes) : souligner chaque mot-clé de la consigne et dresser un tableau des contraintes (qui écrit ? à qui ? dans quel genre ? avec quelle intention ? en imitant ou parodiant quel texte ?).",
+          "Phase 2 (préparation au brouillon, 30 minutes) : relever les marqueurs stylistiques du texte-source, rassembler 3 ou 4 arguments ou idées directrices qui structureront le texte d’invention (car même une parodie ou une lettre fictive doit suivre une progression logique), et noter quelques formules, images ou traits d’esprit caractéristiques à intégrer.",
+          "Phase 3 (rédaction progressive, 60 à 90 minutes) : soigner particulièrement l’entrée en matière (qui doit installer immédiatement le ton et la reconnaissance du modèle) et la chute finale (qui doit frapper le lecteur par une formule synthétique, une pointe ironique ou un appel vibrant). L’élève veille à varier ses connecteurs, à soigner la ponctuation expressive et à maintenir la justesse du registre du début à la fin sans relâchement.",
+          "Phase 4 (relecture critique, 15 minutes) : vérifier systématiquement sa copie à l’aide d’une grille d’auto-évaluation en cinq points : toutes les contraintes d’énonciation et de genre sont-elles respectées ? Le lien avec le texte-source (imitation ou détournement) est-il immédiatement reconnaissable ? Le propos est-il riche et progressif ? Le niveau de langue est-il maîtrisé ? L’orthographe et la syntaxe sont-elles irréprochables ?"
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Les deux moments décisifs : l’attaque et la chute",
+            "contenu": "Les trois premières lignes d’un pastiche ou d’une parodie doivent immédiatement faire reconnaître le modèle (cadence, formule d’ouverture, registre). Les trois dernières lignes doivent offrir une chute mémorable (moralité, antithèse, pointe satirique ou clausule lyrique)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Exemple de début héroï-comique (parodie d’épopée)",
+            "contenu": "Sujet : Parodier le style épique pour raconter la montée dans un bus bondé à Dakar à l’heure de pointe.\nDébut : « Ô Muse, chante la colère héroïque des voyageurs de Colobane ! Dès l’aube ardente, telle une marée indomptable, la cohorte des braves se pressait sur le trottoir brûlant, le sac en bandoulière tel un bouclier, prête à livrer l’assaut suprême dès que surgirait le char rugissant de la ligne 7. »"
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des genres : Pastiche ou Parodie",
-        "enonce": "Lisez les deux extraits suivants attribués à des copies d'élèves. Extrait A : 'Le soleil brillait sur la place de l'Indépendance à Dakar, indifférent aux cris des marchands ambulants qui proposaient des arachides grillées.' Extrait B : 'Mieux vaut allumer une bougie que de maudire l'obscurité, surtout quand la SENELEC coupe le courant en plein match de l'équipe nationale.' Indiquez pour chaque extrait s'il s'agit d'un pastiche ou d'une parodie et justifiez votre réponse en une phrase.",
+        "titre": "Identifier pastiche, parodie héroï-comique et parodie burlesque",
+        "enonce": "Pour chacun des trois projets d’écriture suivants, indiquez s’il relève du pastiche, de la parodie héroï-comique ou de la parodie burlesque, et justifiez en deux phrases :\na) Raconter la préparation du thé (ataya) dans une cour de Thiès en imitant la solennité d’une épopée homérique (invocations aux dieux, comparaisons guerrières).\nb) Écrire une page de journal intime d’un jeune diplômé sénégalais en reproduisant fidèlement la sobriété, le lyrisme digne et la tendresse épistolaire de Mariama Bâ.\nc) Réécrire le monologue tragique d’un grand roi classique en lui faisant employer un langage familier et des préoccupations mesquines de la vie quotidienne.",
         "corrige_etapes": [
-          "Analyser l'extrait A : Il reprend la structure inaugurale et le ton neutre et solaire de 'L'Étranger' d'Albert Camus sans intention moqueuse. C'est un pastiche.",
-          "Analyser l'extrait B : Il détourne un proverbe célèbre en l'appliquant à une situation quotidienne locale (coupure de courant) avec une visée humoristique et critique. C'est une parodie."
+          "Étape 1 (Projet a) : Parodie héroï-comique. On applique un style noble, élevé et grandiose (l’épopée) à un sujet humble et familier du quotidien (la préparation de l’ataya), créant un comique de décalage.",
+          "Étape 2 (Projet b) : Pastiche. L’objectif est d’imiter avec respect et fidélité la manière d’écrire de Mariama Bâ (tonalité, syntaxe, sensibilité) sur un sujet nouveau, sans intention moqueuse.",
+          "Étape 3 (Projet c) : Parodie burlesque. On opère le mouvement inverse de l’héroï-comique : un sujet et un personnage nobles (un roi tragique) sont rabaissés par un langage familier et des soucis triviaux."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse des procédés stylistiques",
-        "enonce": "Extrait à imiter : 'Ah ! La misère est un monstre aux mille têtes qui dévore le cœur des pauvres gens dans les ruelles sombres de la Médina.' Identifiez trois procédés stylistiques majeurs utilisés dans cette phrase et montrez comment les reproduire.",
+        "type": "Application",
+        "titre": "Relever les marqueurs stylistiques avant un pastiche",
+        "enonce": "Lisez cet extrait inspiré du style épistolaire de Mariama Bâ : « Amie, amie, amie ! Je t’appelle trois fois. Hier, j’ai fermé les yeux sur tant de silences ; aujourd’hui, ma plume refuse de se taire. L’habitude endort les douleurs, mais elle ne guérit jamais les blessures de la dignité. » Relevez quatre procédés stylistiques caractéristiques que vous devriez réutiliser dans un pastiche de ce texte.",
         "corrige_etapes": [
-          "Repérage de l'interjection pathétique ('Ah !').",
-          "Identification de la métaphore filée personnifiée ('la misère est un monstre aux mille têtes').",
-          "Repérage du groupe nominal à valeur pathétique ('les ruelles sombres de la Médina').",
-          "Conclusion sur la nécessité d'utiliser un registre pathétique et des images fortes pour pasticher ce style."
+          "Étape 1 (Apostrophe et répétition affective) : « Amie, amie, amie ! Je t’appelle trois fois. » Le rythme ternaire et l’exclamation manifestent l’urgence de la confidence et la force du lien épistolaire.",
+          "Étape 2 (Antithèse temporelle et symétrie) : « Hier, j’ai fermé les yeux... ; aujourd’hui, ma plume refuse de se taire. » Le parallélisme oppose la patience passée à la libération présente par l’écriture.",
+          "Étape 3 (Métonymie et personnification) : « ma plume refuse de se taire » (la plume désigne l’écriture et devient un sujet résolu qui impose la vérité).",
+          "Étape 4 (Formule sentencieuse et métaphore morale) : « L’habitude endort les douleurs, mais elle ne guérit jamais les blessures de la dignité. » Le présent de vérité générale et la métaphore médicale (« guérit », « blessures ») donnent à la confidence une portée universelle."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Rédaction d'un pastiche philosophique",
-        "enonce": "Dans le style incisif et provocateur de Voltaire dans ses 'Contes philosophiques', rédigez un court apologue (15 à 20 lignes) mettant en scène un jeune étudiant dakarois découvrant les réalités de l'inflation au marché Sandaga.",
+        "type": "Approfondissement",
+        "titre": "Écrire une courte parodie satirique d’un slogan publicitaire",
+        "enonce": "Voici un texte publicitaire vantant un smartphone : « Avec le nouveau NovaPhone X, ne vivez plus dans le passé : tenez l’univers au creux de votre main, multipliez vos amis par mille et touchez enfin le bonheur absolu ! » Rédigez une courte parodie satirique (8 à 10 lignes) conservant la structure enthousiaste de la publicité mais en retournant son sens pour dénoncer la dépendance aux écrans.",
         "corrige_etapes": [
-          "Adopter un ton faussement naïf et ironique caractéristique du conte voltairien.",
-          "Mettre en scène un personnage candide confronté à l'absurdité des prix des denrées de première nécessité (riz, oignons, huile).",
-          "Conclure par une maxime philosophique teintée de scepticisme ou d'ironie amère sur la marche du monde.",
-          "Vérifier la correction de la langue et la vivacité du rythme narratif."
+          "Étape 1 (Conserver le cadre énonciatif publicitaire) : Garder l’impératif commercial, l’adresse directe (« vous »), les hyperboles et le rythme ternaire enthousiaste.",
+          "Étape 2 (Introduire le renversement ironique) : Remplacer les promesses de liberté et de bonheur par leurs effets réels (isolement, insomnie, perte de concentration) formulés sur le même ton euphorique.",
+          "Étape 3 (Proposition de parodie rédigée) : « Avec le prodigieux HypnoPhone X, ne perdez plus une seule minute à regarder les visages autour de vous ! Tenez l’ennui du monde entier au creux de votre main, remplacez trois vrais amis par mille inconnus indifférents et savourez enfin le bonheur absolu de vérifier vos notifications à trois heures du matin ! Grâce à sa batterie infatigable, oubliez vos cours, ignorez vos proches et offrez-vous dès aujourd’hui une servitude dernier cri ! »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Détournement parodique d'un texte poétique",
-        "enonce": "Transformez le vers célèbre de Joachim du Bellay 'Heureux qui, comme Ulysse, a fait un beau voyage...' en une parodie humoristique évoquant les galères d'un usager des transports en commun sur la route nationale à l'heure de pointe.",
+        "type": "Approfondissement",
+        "titre": "Transposer un conte moral en parodie moderne",
+        "enonce": "En vous inspirant librement de la structure du Corbeau et du Renard de La Fontaine (rencontre, flatterie hyperbolique, naïveté de la dupe, perte du bien, moralité finale), rédigez un bref récit en prose (12 à 15 lignes) mettant en scène un élève trop vantard trompé par un camarade flatteur sur les réseaux sociaux.",
         "corrige_etapes": [
-          "Isoler la structure du vers alexandrin original.",
-          "Remplacer les éléments nobles (Ulysse, toison) par des éléments prosaïques (le car rapide, la bousculade, les embouteillages de Pikine).",
-          "Conserver la rime et la métrique pour accentuer l'effet comique du décalage stylistique."
+          "Étape 1 (Respecter les 5 étapes de l’hypotexte) : 1. Situation initiale (un élève fier de son nouveau téléphone ou de ses notes). 2. Arrivée du flatteur. 3. Discours élogieux hyperbolique. 4. Erreur de vanité de la dupe. 5. Moralité concise.",
+          "Étape 2 (Proposition de réécriture rédigée) : « Maître Moussa, assis sur le banc de la cour, tenait fièrement sa tablette neuve où brillait son exposé d’histoire, fruit d’une semaine de travail. Maître Samba, par l’odeur d’une bonne note alléché, s’approcha d’un pas velouté : \"Salut, grand génie de la Terminale ! Que ton style est lumineux ! Si ton fichier partagé vaut la réputation de ton esprit, tu es sans conteste le phénix de tout le lycée.\" À ces mots, Moussa, gonflé d’orgueil, voulut prouver sa supériorité : il transféra aussitôt tout son dossier sur le téléphone de son admirateur. Samba s’en saisit, sourit poliment et s’éloigna : \"Mon bon ami, apprends que tout flatteur vit aux dépens de celui qui l’écoute et lui envoie ses fichiers sans réfléchir.\" Moussa, honteux et confus, jura, mais un peu tard, qu’on ne le prendrait plus à confondre flatterie et amitié. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Pastiche d’une lettre à la manière de Mariama Bâ",
+        "enonce": "Sujet : À la manière de Ramatoulaye dans Une si longue lettre de Mariama Bâ, rédigez une lettre (25 à 30 lignes) adressée par une mère sénégalaise d’aujourd’hui à son amie d’enfance, dans laquelle elle confie son inquiétude mais aussi son espoir face aux choix de vie de sa fille lycéenne, attirée par la réussite moderne mais confrontée aux pressions sociales. Vous veillerez à respecter les codes de la lettre et les principaux traits stylistiques de Mariama Bâ.",
+        "corrige_etapes": [
+          "Étape 1 (Cahier des charges et marqueurs) : Genre : lettre intime (lieu, date, formule d’appel, signature fictive). Énonciation : « je » maternel s’adressant à « tu » (l’amie fidèle). Style de Mariama Bâ : apostrophes tendres, alliance du lyrisme et de la lucidité sociale, rythme ternaire, métaphores concrètes, maximes au présent de vérité générale.",
+          "Étape 2 (Proposition de pastiche rédigé) :\n« Dakar, le 14 mai\n\nKhady, ma sœur, ma confidente de toujours,\n\nJe t’écris tard dans la nuit, alors que le silence a enfin apaisé le vacarme de la rue. Comme autrefois sur les bancs de notre lycée, j’ai besoin de déposer devant toi le poids de mes pensées. Tu connais ma fille Aminata : vive, curieuse, habitée par cette soif d’apprendre qui jadis faisait briller nos propres yeux. À la veille de son baccalauréat scientifique, elle rêve d’ingénierie et d’indépendance.\n\nPourtant, ma chère amie, que de murmures autour d’elle ! Ici, une tante lui répète qu’une femme trop diplômée effraie les prétendants ; là, les écrans lui renvoient l’image trompeuse de réussites faciles où l’apparence remplace le mérite. Parfois, je la vois hésiter, prise entre deux courants contraires comme une pirogue à l’embouchure du fleuve. Mon cœur de mère tremble devant tant de pièges.\n\nMais sais-tu ce qui me rassure ? Hier soir, je l’ai surprise penchée sur ses cahiers, le front résolu, refusant de céder au découragement. Alors j’ai compris que notre génération n’avait pas lutté en vain. Les coutumes justes nous enracinent, mais l’instruction donne des ailes : elle seule protège une femme contre les caprices du sort. Je continuerai donc de veiller sur sa route, sans étouffer sa liberté.\n\nÉcris-moi vite, Khady ; tes mots sont toujours une lampe dans mes heures de doute.\n\nAvec toute ma fidèle tendresse,\nNdèye »",
+          "Étape 3 (Vérification des critères) : Codes épistolaires complets, tonalité lyrique et réflexive fidèle à Mariama Bâ, emploi de la comparaison maritime (« comme une pirogue »), de l’antithèse et de maximes morales, ancrage sénégalais authentique."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac : Parodie d’un discours officiel (éloge paradoxal et ironique)",
+        "enonce": "Sujet : À la manière de l’ironie voltairienne ou d’un discours officiel parodique, rédigez un discours (25 à 30 lignes) prononcé par un prétendu « Président de l’Association pour la Défense de la Paresse Scolaire » qui fait l’éloge paradoxal du manque de travail et de la tricherie avant les examens, de manière à ridiculiser ces comportements aux yeux d’un auditoire lucide.",
+        "corrige_etapes": [
+          "Étape 1 (Stratégie parodique) : Adopter les codes solennels d’un discours officiel (« Mesdames, Messieurs, chers collègues », rythme ternaire, anaphores, vocabulaire noble) tout en défendant par antiphrase et raisonnement par l’absurde une cause indéfendable (la paresse et la tricherie), afin que le lecteur comprenne exactement le contraire.",
+          "Étape 2 (Proposition de parodie rédigée) :\n« Mesdames, Messieurs, honorables membres du comité,\n\nC’est avec une émotion solennelle que je prends aujourd’hui la parole pour défendre une valeur injustement persécutée dans nos lycées : la noble et paisible paresse. Trop longtemps, des professeurs acharnés ont voulu nous faire croire que l’effort, la lecture et la réflexion personnelle menaient à la réussite. Quelle étrange superstition ! Ne voyons-nous pas que réfléchir fatigue inutilement le cerveau et risque de provoquer de dangereuses idées personnelles ?\n\nNotre glorieuse association propose donc un programme lumineux à la veille du Baccalauréat. Premièrement, laissez vos manuels reposer dans la poussière : les livres sont des objets lourds qui menacent votre confort. Deuxièmement, consacrez vos soirées entières aux rumeurs de fuites d’épreuves et aux antisèches microscopiques : quoi de plus admirable que de passer six heures à fabriquer un papier illisible pour éviter d’apprendre une leçon en deux heures ? Troisièmement, si par malheur le surveillant découvre votre chef-d’œuvre et annule votre examen pour cinq ans, consolez-vous : vous aurez ainsi gagné de longues vacances imprévues !\n\nChers amis, continuons donc de combattre vaillamment le savoir et l’honnêteté : grâce à cette méthode infaillible, nous bâtirons demain une génération parfaitement incapable de lire un contrat ou de résoudre le moindre problème. Vive l’ignorance triomphante ! »",
+          "Étape 3 (Bilan critique) : Le décalage entre la rhétorique pompeuse (« émotion solennelle », « programme lumineux », « chef-d’œuvre ») et l’absurdité des conséquences (« cinq ans d’annulation », « génération incapable ») réalise une satire incisive qui défend indirectement le travail et l’intégrité."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce qui distingue principalement le pastiche de la parodie ?",
+        "question": "Quel est le but premier d’un pastiche littéraire ?",
         "options": [
-          "Le pastiche est toujours plus long que la parodie.",
-          "Le pastiche imite par admiration sans intention moqueuse, tandis que la parodie détourne pour faire rire ou critiquer.",
-          "La parodie n'utilise jamais de figures de style.",
-          "Le pastiche s'adresse exclusivement aux scientifiques."
+          "Insulter un écrivain célèbre",
+          "Imiter fidèlement le style et les procédés d’un auteur ou d’un genre sur un sujet nouveau, sans intention agressive",
+          "Résumer un roman en dix lignes",
+          "Traduire un texte dans une langue étrangère"
         ],
         "correctIndex": 1,
-        "explanation": "Le pastiche est un hommage stylistique neutre ou admiratif, alors que la parodie vise la satire et le détournement comique."
+        "explanation": "Le pastiche est un exercice d’imitation stylistique qui reproduit la « manière » d’un modèle."
       },
       {
-        "question": "Quel est l'objectif premier lors de l'analyse d'un texte avant un pastiche ?",
+        "question": "Qu’est-ce qui caractérise principalement la parodie ?",
         "options": [
-          "Recopier entièrement le texte mot à mot.",
-          "Identifier les tics stylistiques, le lexique et la syntaxe de l'auteur modèle.",
-          "Trouver les fautes d'orthographe de l'auteur.",
-          "Traduire le texte en langue wolof."
+          "Le détournement comique, ironique ou satirique d’un texte précis et reconnaissable",
+          "L’absence totale de lien avec un texte antérieur",
+          "L’usage obligatoire du registre tragique",
+          "La recopie intégrale sans modification"
         ],
-        "correctIndex": 1,
-        "explanation": "L'analyse stylistique préalable permet de repérer les invariants formels indispensables pour réussir l'imitation."
+        "correctIndex": 0,
+        "explanation": "La parodie transforme un hypotexte connu pour créer un décalage comique ou une critique satirique."
       },
       {
-        "question": "Dans quel type d'exercice classe-t-on le détournement d'une chanson célèbre pour critiquer la cherté de la vie au Sénégal ?",
+        "question": "Comment appelle-t-on le procédé parodique qui consiste à traiter un sujet banal dans un style noble et solennel (comme l’épopée) ?",
         "options": [
-          "Un pastiche",
-          "Une parodie",
-          "Un résumé",
-          "Une dissertation"
+          "Le burlesque",
+          "L’héroï-comique",
+          "Le lyrisme",
+          "Le naturalisme"
         ],
         "correctIndex": 1,
-        "explanation": "Le détournement satirique d'une œuvre connue relève directement de la parodie."
+        "explanation": "L’héroï-comique élève un sujet humble (une dispute banale, un trajet en bus) au rang d’une épopée solennelle."
       },
       {
-        "question": "Quelle contrainte est impérative dans une épreuve d'écriture d'invention ?",
+        "question": "Comment appelle-t-on le procédé inverse qui consiste à traiter un sujet noble dans un style familier et trivial ?",
         "options": [
-          "Écrire obligatoirement en vers",
-          "Respecter strictement le genre, le registre et le point de vue imposés",
-          "Inventer un nouveau dictionnaire",
-          "Utiliser uniquement le passé simple"
+          "Le burlesque",
+          "L’élégie",
+          "L’héroï-comique",
+          "L’apologue"
         ],
-        "correctIndex": 1,
-        "explanation": "Le respect des consignes formelles (genre, registre, énonciation) est le premier critère d'évaluation de l'examinateur."
+        "correctIndex": 0,
+        "explanation": "Le burlesque rabaisse un thème élevé ou héroïque en le racontant dans un registre bas et familier."
       },
       {
-        "question": "Quel auteur français est particulièrement célèbre pour ses pastiches littéraires réunis dans le 'Pastiches et mélanges' ?",
+        "question": "Dans la terminologie de Gérard Genette, comment nomme-t-on le texte nouveau issu de l’imitation ou de la transformation d’un texte antérieur ?",
         "options": [
-          "Victor Hugo",
-          "Marcel Proust",
-          "Molière",
-          "Jean Racine"
+          "L’hypotexte",
+          "L’hypertexte",
+          "L’épitexte",
+          "Le contexte"
         ],
         "correctIndex": 1,
-        "explanation": "Marcel Proust s'est illustré dans l'exercice redoutable du pastiche à travers l'affaire Lemoine et ses mélanges."
+        "explanation": "L’hypertexte est le texte dérivé (le pastiche ou la parodie) ; l’hypotexte est le texte-source."
+      },
+      {
+        "question": "Qu’est-ce qu’un « éloge paradoxal » utilisé dans la parodie ironique ?",
+        "options": [
+          "Un texte qui loue sincèrement un grand savant",
+          "Un discours qui feint de faire l’éloge d’un défaut ou d’une chose absurde (la paresse, la guerre) pour mieux la ridiculiser",
+          "Une biographie chronologique d’un roi",
+          "Un poème célébrant la nature"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’éloge paradoxal (comme l’Éloge de la folie d’Érasme ou certaines pages de Voltaire) utilise l’ironie pour dénoncer ce qu’il semble louer."
+      },
+      {
+        "question": "Dans un devoir d’écriture d’invention prenant la forme d’une lettre, quelle règle d’examen faut-il impérativement respecter pour la signature ?",
+        "options": [
+          "Signer de son vrai nom et prénom complets",
+          "Ne jamais signer",
+          "Utiliser le nom du personnage demandé par le sujet ou un pseudonyme fictif pour respecter l’anonymat",
+          "Indiquer son numéro de table"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’anonymat des copies interdit de signer de son véritable nom ; la signature doit correspondre à l’énonciateur fictif du sujet."
+      },
+      {
+        "question": "Quel élément n’appartient PAS aux codes formels d’un discours oratoire ?",
+        "options": [
+          "Les apostrophes à l’auditoire (« Mesdames, Messieurs »)",
+          "Les questions rhétoriques et les anaphores",
+          "Les didascalies décrivant le décor de théâtre entre parenthèses",
+          "La péroraison finale appelant à l’action ou à l’adhésion"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les didascalies appartiennent au genre théâtral, non au discours oratoire."
+      },
+      {
+        "question": "Pourquoi faut-il analyser la « signature stylistique » du texte-source avant de rédiger un pastiche ?",
+        "options": [
+          "Pour repérer le lexique, la syntaxe, le rythme et les figures propres à l’auteur afin de les reproduire avec justesse",
+          "Pour recopier mot pour mot les paragraphes les plus longs",
+          "Pour prouver que l’auteur a fait des fautes d’orthographe",
+          "Pour éviter d’utiliser la moindre figure de style"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un pastiche crédible repose sur l’observation clinique et le réemploi cohérent des marqueurs stylistiques du modèle."
+      },
+      {
+        "question": "Quel défaut compromet le plus souvent un dialogue argumentatif en écriture d’invention ?",
+        "options": [
+          "Opposer deux thèses clairement identifiables",
+          "Donner toute la parole à un personnage pendant que l’autre se contente d’approuver passivement",
+          "Utiliser des tirets ou les noms des personnages",
+          "Faire progresser le débat vers une nuance finale"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un bon dialogue argumentatif exige de véritables échanges où chaque interlocuteur avance des arguments et réagit aux objections de l’autre."
+      },
+      {
+        "question": "Quel risque guette un candidat qui écrit un pastiche d’un auteur du XVIIe siècle sans vigilance historique ?",
+        "options": [
+          "L’anachronisme (introduire des réalités ou un vocabulaire modernes incompatibles avec l’époque)",
+          "Le respect de la syntaxe classique",
+          "L’emploi d’une comparaison",
+          "La présence d’une formule de politesse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sauf consigne explicite de transposition contemporaine, tout anachronisme brise la vraisemblance du pastiche."
+      },
+      {
+        "question": "Pourquoi l’attaque et la chute d’un texte d’invention sont-elles particulièrement importantes ?",
+        "options": [
+          "Parce que le correcteur ne lit pas le milieu de la copie",
+          "Parce que l’attaque installe immédiatement le genre et le modèle imité, et la chute laisse une impression finale forte et mémorable",
+          "Parce qu’elles doivent obligatoirement être en vers",
+          "Parce qu’elles remplacent l’orthographe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une ouverture reconnaissable et une clausule frappante signent la maîtrise stylistique du texte d’invention."
       }
     ],
     "fiche_memo": [
-      "Pastiche : imitation admirative ou neutre du style d'un auteur.",
-      "Parodie : détournement comique, satirique ou critique d'une œuvre originale.",
-      "Analyse stylistique : repérage préalable du lexique, de la syntaxe et des figures de l'auteur.",
-      "Contraintes formelles : respect absolu du genre (lettre, conte, article) et du registre (comique, pathétique, polémique).",
-      "Énonciation : maîtrise des pronoms personnels et du point de vue narratif imposé par le sujet.",
-      "Créativité contrôlée : équilibre entre l'originalité du propos et la fidélité aux codes du modèle."
+      "Pastiche = imitation du style d’un auteur ou d’un genre sur un sujet nouveau (visée d’hommage ou de virtuosité, sans intention destructive).",
+      "Parodie = transformation comique, ironique ou satirique d’un texte précis et célèbre (détournement du sens).",
+      "Deux ressorts majeurs de la parodie : l’héroï-comique (sujet banal en style noble) et le burlesque (sujet noble en style familier).",
+      "Vocabulaire critique (Genette) : l’hypotexte est le texte-source ; l’hypertexte est le texte nouveau qui l’imite ou le transforme.",
+      "Avant de rédiger, toujours relever 5 marqueurs stylistiques du modèle : niveau de langue, champs lexicaux, rythme syntaxique, figures favorites, énonciation.",
+      "Respecter intégralement les contraintes du sujet : énonciateur, destinataire, genre (lettre, discours, dialogue, article), registre et anonymat.",
+      "Une parodie satirique ou un éloge paradoxal convainc par l’ironie et le décalage subtil, jamais par la vulgarité.",
+      "Soigner particulièrement les trois premières lignes (installation du modèle) et la chute finale (pointe, maxime ou péroraison)."
     ],
     "lexique": [
       {
         "terme": "Pastiche",
-        "definition": "Imitation consciente du style, de la langue et des procédés d'un écrivain sans intention satirique."
+        "definition": "Imitation fidèle et consciente du style, de la syntaxe et des procédés d’un auteur ou d’un genre, sans visée agressive."
       },
       {
         "terme": "Parodie",
-        "definition": "Imitation satirique ou comique d'une œuvre sérieuse dont elle détourne le sens."
+        "definition": "Réécriture comique, ironique ou satirique d’un texte précis et connu dont on détourne le sens ou la tonalité."
       },
       {
-        "terme": "Stylistique",
-        "definition": "Étude des procédés d'expression et des choix linguistiques caractéristiques d'un texte ou d'un auteur."
+        "terme": "Hypotexte",
+        "definition": "Texte antérieur servant de modèle ou de point de départ à une réécriture (pastiche, parodie, transposition)."
       },
       {
-        "terme": "Subversion",
-        "definition": "Action de renverser l'ordre établi, les valeurs ou le sens d'un texte d'origine dans la parodie."
+        "terme": "Hypertexte",
+        "definition": "Texte nouveau produit par imitation ou transformation d’un texte antérieur (l’hypotexte)."
       },
       {
-        "terme": "Aplogue",
-        "definition": "Récit narratif court à visée argumentative et morale, souvent utilisé par les auteurs classiques."
+        "terme": "Héroï-comique",
+        "definition": "Procédé parodique consistant à traiter un sujet trivial ou quotidien dans un style élevé et épique."
+      },
+      {
+        "terme": "Burlesque",
+        "definition": "Procédé parodique consistant à traiter un sujet noble ou sérieux dans un langage bas et familier."
+      },
+      {
+        "terme": "Éloge paradoxal",
+        "definition": "Discours ironique qui feint de louer une réalité généralement blâmée (paresse, folie, injustice) pour mieux la critiquer."
+      },
+      {
+        "terme": "Anachronisme",
+        "definition": "Erreur chronologique consistant à placer un objet, une idée ou un mot dans une époque où il n’existait pas."
+      },
+      {
+        "terme": "Péroraison",
+        "definition": "Conclusion vibrante d’un discours oratoire destinée à emporter l’adhésion émotionnelle et intellectuelle de l’auditoire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Distinction clé",
+        "front": "Quelle est la différence essentielle entre pastiche et parodie ?",
+        "back": "Le pastiche imite le style d’un auteur/genre sans le moquer ; la parodie détourne un texte précis pour faire rire ou critiquer."
+      },
+      {
+        "tag": "Théorie littéraire",
+        "front": "Que désignent « hypotexte » et « hypertexte » chez Gérard Genette ?",
+        "back": "L’hypotexte est le texte-source antérieur ; l’hypertexte est le texte nouveau qui l’imite (pastiche) ou le transforme (parodie)."
+      },
+      {
+        "tag": "Procédés",
+        "front": "Distinguez héroï-comique et burlesque.",
+        "back": "Héroï-comique = sujet banal en style grandiose/épique. Burlesque = sujet noble en style familier/bas."
+      },
+      {
+        "tag": "Préparation",
+        "front": "Quels marqueurs relever sur un texte-source avant un pastiche ?",
+        "back": "Niveau de langue et champs lexicaux, longueur/rythme des phrases, ponctuation expressive, figures de style favorites et posture énonciative."
+      },
+      {
+        "tag": "Codes des genres",
+        "front": "Quels éléments obligatoires doit comporter une lettre en écriture d’invention ?",
+        "back": "Lieu et date, formule d’appel, adresse constante au destinataire (« tu » ou « vous »), formule finale et signature fictive (jamais son vrai nom)."
+      },
+      {
+        "tag": "Ironie",
+        "front": "Comment fonctionne un éloge paradoxal ?",
+        "back": "L’énonciateur fait semblant de vanter un défaut ou une absurdité avec un style solennel afin que le lecteur lucide en mesure le ridicule."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Ce chapitre approfondit les notions de pastiche (imitation stylistique admirative) et de parodie (détournement satirique), tout en fournissant la méthodologie rigoureuse indispensable pour réussir l'épreuve d'écriture d'invention au baccalauréat."
+    }
   },
   {
     "id": "tle-fr-10-resume",
@@ -38295,179 +40245,432 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 10,
     "titre_chapitre": "Méthodologie du Bac : le résumé de texte",
     "duree_heures": 4,
+    "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+    "resume_court": "Méthodologie officielle du Sujet 1 du Baccalauréat sénégalais (séries L et S) : règles strictes du résumé de texte au quart (± 10 %), fidélité à l’énonciation, techniques de reformulation sans commentaire personnel, décompte exact des mots et articulation avec la discussion.",
     "objectifs_pedagogiques": [
-      "Dégager la structure logique et l’enchaînement des idées d’un texte argumentatif",
-      "Reformuler avec concision en respectant le système d’énonciation de l’auteur",
-      "Respecter scrupuleusement la marge de mots autorisée"
+      "Appliquer les règles officielles du résumé au Baccalauréat sénégalais : réduction au quart avec marge de tolérance de ± 10 %, neutralité absolue et fidélité énonciative",
+      "Dégager la structure argumentative, la thèse et les articulations logiques d’un texte d’idées",
+      "Reformuler avec concision et exactitude en éliminant les exemples illustratifs, les digressions et le collage de phrases",
+      "Maîtriser les règles officielles de décompte des mots (apostrophes, traits d’union, sigles, nombres) pour éviter toute pénalité",
+      "Articuler efficacement le résumé, les questions de vocabulaire éventuelles et la discussion finale du Sujet 1"
     ],
     "prerequis": [
-      "Maîtrise de la lecture analytique",
-      "Identification des connecteurs logiques",
-      "Connaissance des registres de langue"
+      "Maîtrise de la lecture analytique et du repérage des connecteurs logiques",
+      "Connaissance des procédés de nominalisation et de réduction syntaxique",
+      "Pratique de la rédaction d’une discussion argumentée structurée"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Au Baccalauréat sénégalais, un texte support compte 400 mots et la consigne impose un résumé au quart avec une marge de tolérance de ± 10 %. Quelle est la fourchette exacte autorisée ?",
+        "options": [
+          "Entre 80 et 120 mots",
+          "Entre 90 et 110 mots",
+          "Entre 95 et 105 mots",
+          "Exactement 100 mots sans aucune marge"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le quart de 400 mots est 100 mots. Une marge de ± 10 % autour de 100 mots donne exactement ± 10 mots, soit entre 90 et 110 mots."
+      },
+      {
+        "question": "Si l’auteur du texte support emploie la première personne (« Je constate que nos écoles... »), comment devez-vous rédiger votre résumé ?",
+        "options": [
+          "À la troisième personne : « L’auteur constate que ses écoles... »",
+          "À la première personne également : « Je constate que nos écoles... » (en reformulant)",
+          "À la deuxième personne du pluriel : « Vous constatez que... »",
+          "Uniquement à l’infinitif sans aucun pronom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le résumé doit respecter scrupuleusement le système d’énonciation du texte original : on parle à la place de l’auteur, jamais à propos de lui."
+      },
+      {
+        "question": "Selon les règles officielles de décompte typographique au Baccalauréat, combien de mots compte le segment « aujourd’hui, l’école s’est transformée » ?",
+        "options": [
+          "4 mots",
+          "6 mots",
+          "5 mots",
+          "8 mots"
+        ],
+        "correctIndex": 1,
+        "explanation": "On compte chaque unité séparée par un espace ou une apostrophe grammaticale : « aujourd’hui » (1 mot lexicalisé) + « l’ » (2) + « école » (3) + « s’ » (4) + « est » (5) + « transformée » (6) = 6 mots."
+      }
     ],
     "sections": [
       {
-        "titre": "Les quatre règles d’or du résumé",
+        "titre": "1. Les lois impératives du résumé au Baccalauréat sénégalais",
         "explication_complete": [
-          "Le résumé de texte au baccalauréat est un exercice d'analyse et de synthèse qui évalue la capacité de l'élève à comprendre un texte argumentatif et à en restituer l'essentiel sans trahir la pensée de l'auteur. La première règle fondamentale est l'objectivité absolue : le candidat doit s'interdire tout commentaire personnel, toute critique, qu'elle soit positive ou négative, et toute adhésion ou rejet explicite des thèses soutenues dans le texte.",
-          "La deuxième règle concerne le respect du système d'énonciation. Le résumé doit être rédigé à la même personne que le texte original. Si l'auteur emploie la première personne du singulier, le rédacteur du résumé doit également utiliser le 'je'. Transformer un texte subjectif en un résumé à la troisième personne constitue une faute méthodologique majeure.",
-          "La troisième règle est la fidélité à la structure et à la progression logique du texte. Le résumé n'est pas un collage de phrases éparpillées, mais une réduction proportionnelle qui suit pas à pas le mouvement de la pensée de l'auteur, en respectant l'ordre des idées.",
-          "Enfin, la quatrième règle est la concision et le respect du volume imposé. Le résumé exige l'élimination des exemples, des illustrations, des citations trop longues, des redondances et des figures de style superflues pour ne conserver que l'ossature argumentative."
+          "Au Baccalauréat sénégalais (séries L et S), le Sujet 1 propose un texte argumentatif contemporain — souvent consacré aux grands enjeux culturels, éducatifs, scientifiques, écologiques ou civiques en Afrique et dans le monde — suivi d’un résumé de texte (généralement noté sur 8 ou 10 points) et d’une discussion (généralement notée sur 10 ou 12 points). Le résumé n’est ni un compte rendu, ni un commentaire, ni un collage de citations : c’est une réduction fidèle, cohérente et autonome du texte original.",
+          "Quatre lois absolues gouvernent l’exercice. Premièrement, la réduction proportionnelle au quart (1/4) avec une marge de tolérance de plus ou moins 10 % (sauf indication contraire de l’énoncé). Si le texte comporte 480 mots, le quart est de 120 mots, et la fourchette légale s’étend de 108 à 132 mots (120 − 12 = 108 ; 120 + 12 = 132). Tout dépassement ou déficit hors de cette marge entraîne une pénalité automatique sur la note, proportionnelle à l’écart constaté.",
+          "Deuxièmement, la fidélité stricte au système d’énonciation : le candidat se glisse intégralement dans la voix de l’auteur. Si le texte est écrit au « je », le résumé emploie le « je » ; s’il utilise le « nous » ou le « on », le résumé conserve ce même pronom et les mêmes temps verbaux dominants. Il est formellement interdit d’employer des formules métatextuelles de compte rendu telles que « L’auteur affirme que... », « Dans ce texte, nous voyons que... » ou « L’écrivain conclut en disant que... ».",
+          "Troisièmement, la neutralité et l’objectivité totales : aucun jugement personnel, aucune critique, aucune adhésion enthousiaste et aucun ajout extérieur ne doivent apparaître dans le résumé (votre opinion personnelle est strictement réservée à la partie Discussion). Quatrièmement, le respect scrupuleux de l’ordre logique du texte : le résumé suit le fil exact de l’argumentation originale, du début à la fin, sans bouleverser l’ordre des paragraphes ni inverser la thèse et les arguments."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les impératifs du résumé",
-            "contenu": "Pas de jugement de valeur, conservation de la personne grammaticale initiale, respect de l'ordre des parties, et élimination des illustrations au profit des concepts fondamentaux."
+            "titre": "Les 4 commandements du résumé au Bac Sénégal",
+            "contenu": "1. Réduire au 1/4 avec une marge stricte de ± 10 %. 2. Garder exactement la personne et la tonalité de l’auteur (zéro « L’auteur dit que »). 3. Respecter l’ordre exact des idées et la logique argumentative. 4. Bannir tout commentaire personnel et toute information absente du texte."
           },
           {
             "type": "ATTENTION",
-            "titre": "Pièges à éviter",
-            "contenu": "Ne jamais utiliser les expressions 'L'auteur pense que...' ou 'Dans ce texte, on voit que...'. Le résumé doit se substituer directement au texte original comme si le rédacteur en était l'auteur condensé."
+            "titre": "L’erreur fatale : confondre résumé et compte rendu",
+            "contenu": "Écrire « Dans le premier paragraphe, l’auteur explique que... puis il ajoute que... » transforme votre résumé en compte rendu et vous fait perdre immédiatement plusieurs points. Le résumé doit pouvoir se lire directement comme une version condensée écrite par l’auteur lui-même."
           }
         ],
-        "formules": [
-          "Volume final = Volume initial / 4 (généralement avec une marge de plus ou moins 10 pourcent)"
-        ]
+        "formules": []
       },
       {
-        "titre": "Technique de contraction et comptage des mots",
+        "titre": "2. Dégager l’ossature argumentative : tri entre essentiel et accessoire",
         "explication_complete": [
-          "La technique de la contraction textuelle repose sur un balisage rigoureux du texte source. Lors de la première lecture, il s'agit de repérer la thèse de l'auteur, le problème posé et les grands axes argumentatifs. La seconde lecture permet de souligner les mots-clés et d'éliminer les éléments périphériques.",
-          "Pour condenser un paragraphe, on procède par nominalisation, par la transformation de propositions subordonnées en groupes nominaux, ou par la substitution de listes d'exemples par un terme générique. Par exemple, si l'auteur cite Dakar, Thiès et Saint-Louis pour illustrer l'urbanisation galopante, le résumé se contentera de mentionner 'les centres urbains'.",
-          "Le comptage des mots obéit à des conventions typographiques strictes fixées par l'Office du Baccalauréat. Tout mot séparé par un espace compte pour un. Les mots composés reliés par un trait d'union comptent généralement pour un seul mot, de même que les contractions avec apostrophe (l'homme = un mot, c'est = un mot)."
+          "La principale difficulté du résumé ne réside pas dans l’écriture, mais dans le tri rigoureux des informations avant de rédiger. Un texte argumentatif de 400 à 600 mots mêle en permanence des idées directrices indispensables et des développements secondaires destinés à illustrer, nuancer ou amplifier. Pour réussir la réduction au quart sans trahir la pensée de l’auteur, il faut opérer une véritable radiographie logique du texte.",
+          "Commencez par numéroter les paragraphes et entourer tous les connecteurs logiques (d’abord, mais, pourtant, en effet, car, dès lors, certes, en somme). Ces mots-outils dessinent l’architecture réelle du texte : ils indiquent où commence une concession, où s’opère une réfutation, où intervient une cause ou une conséquence. Regroupez ensuite les paragraphes qui développent une même étape du raisonnement afin de dégager deux, trois ou quatre grands mouvements.",
+          "À l’intérieur de chaque mouvement, distinguez soigneusement ce qui doit être conservé et ce qui doit être éliminé. On conserve impérativement : la thèse principale, les arguments clés, les nuances majeures (concessions, restrictions) et les liens logiques entre eux. On supprime en revanche : les exemples purement illustratifs, les anecdotes développées, les chiffres détaillés (sauf s’ils fondent à eux seuls l’argument principal, auquel cas on les synthétise par une formule comme « la majorité » ou « un essor massif »), les citations ornementales, les répétitions et les parenthèses digressives.",
+          "Une vigilance particulière s’impose pour les exemples à valeur argumentative : lorsqu’une idée n’est exprimée qu’à travers un exemple concret ou une métaphore centrale, il ne faut pas la supprimer purement et simplement, mais en abstraire le concept général. Par exemple, si un texte énumère « le mil, le sorgho, l’arachide et le niébé menacés par le manque de pluie », le résumé condensera efficacement par « les cultures vivrières et de rente menacées par la sécheresse »."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Méthode de rédaction en trois étapes",
-            "contenu": "1. Repérage des articulations logiques et des thématiques. 2. Rédaction d'un brouillon en reformulant chaque partie avec ses propres mots. 3. Comptage rigoureux et ajustement pour respecter scrupuleusement la consigne chiffrée."
+            "titre": "Calculer un budget de mots proportionnel par partie",
+            "contenu": "Si le texte fait 400 mots (résumé cible : 100 mots) et comporte trois mouvements de 120, 160 et 120 mots, allouez environ 30 mots au premier mouvement, 40 au deuxième et 30 au troisième. Cette proportionnalité évite de dépenser 70 mots sur le début et de bâcler la conclusion."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Éliminer une énumération par un terme générique (hyperonyme)",
+            "contenu": "Texte original (24 mots) : « Qu’ils soient médecins à Dakar, ingénieurs à Saint-Louis, enseignants à Ziguinchor ou chercheurs à l’étranger, les diplômés sénégalais aspirent à servir leur pays. »\nCondensation (10 mots) : « Les cadres sénégalais, au pays comme à l’étranger, veulent servir. » (Gain : 14 mots sans perte de sens.)"
           }
         ],
-        "formules": [
-          "Nombre de mots autorisés = Nombre indicatif - (Nombre indicatif * 0.10) à Nombre indicatif + (Nombre indicatif * 0.10)"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Techniques de reformulation concise et règles exactes de décompte des mots",
+        "explication_complete": [
+          "Le résumé exige une reformulation personnelle : recopier des phrases entières du texte (le « collage » ou « montage ») est lourdement sanctionné, car cela ne prouve pas que le candidat a compris le texte. Toutefois, reformuler ne signifie pas non plus remplacer abusivement les mots-clés ou les concepts techniques indispensables (comme « démocratie », « biodiversité », « francophonie » ou « urbanisation ») par des synonymes approximatifs ou maladroits. On conserve les concepts clés, mais on reconstruit entièrement la syntaxe des phrases.",
+          "Quatre procédés grammaticaux permettent de gagner de précieux mots tout en rendant le style dense et élégant : la nominalisation (transformer une proposition subordonnée en groupe nominal : « parce que les prix augmentent sans cesse » -> « face à l’inflation »), l’emploi de termes génériques ou hyperonymes pour résumer une énumération, la réduction des propositions relatives par un adjectif ou un participe (« les élèves qui travaillent avec régularité » -> « les élèves assidus »), et l’usage de verbes précis et forts à la place de locutions verbales lourdes (« prendre la décision de partir » -> « décider de partir »).",
+          "Une fois le brouillon rédigé, le décompte exact des mots est une étape décisive. Selon la convention typographique appliquée dans les corrections du Baccalauréat : est considéré comme un mot tout ensemble de lettres séparé par un espace, une apostrophe grammaticale ou un trait d’union de séparation syntaxique. Ainsi, « l’école » compte pour 2 mots (l’ + école), « qu’il » = 2 mots, « c’est-à-dire » = 4 mots, « y a-t-il » = 3 mots (le « t » euphonique dans « a-t-il » ne compte généralement pas ou compte selon les grilles ; par prudence, restez toujours au centre de la fourchette plutôt qu’aux bornes extrêmes !).",
+          "Pour les mots composés lexicalisés avec trait d’union (« grand-père », « arc-en-ciel », « aujourd’hui »), les usages tolèrent 1 mot (ou 2/3 selon le trait d’union), mais les sigles (« UEMOA », « ONU »), les dates (« 2025 ») et les nombres en chiffres (« 150 ») comptent pour 1 mot chacun. La meilleure sécurité consiste à viser la cible exacte (le quart pile) et à indiquer honnêtement le nombre exact de mots comptés à la fin du résumé, sans jamais tricher sur le total."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Repères rapides de décompte des mots au Bac",
+            "contenu": "Élision avec apostrophe (l’homme, d’abord, s’il, qu’on) = 2 mots. Mots avec trait d’union syntaxique (peut-être, c’est-à-dire, dit-il) = 2 à 4 mots selon les composants. Aujourd’hui = 1 mot. Sigle (CEDEAO) ou date (1960) ou nombre en chiffres (25 %) = 1 mot (ou 2 avec %). Toujours noter le total exact sous le résumé."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais falsifier le nombre de mots indiqué",
+            "contenu": "Indiquer « 105 mots » alors que votre résumé en compte réellement 135 est immédiatement repéré par le correcteur, qui compte systématiquement les copies douteuses. La fausse déclaration aggrave la pénalité de dépassement."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Articuler le résumé et la discussion dans le Sujet 1 du Baccalauréat",
+        "explication_complete": [
+          "Au Baccalauréat sénégalais, le résumé est presque toujours accompagné d’une seconde partie : la discussion (parfois précédée d’une ou deux questions de vocabulaire en contexte). Cette discussion porte sur une thèse, une formule ou un problème soulevé par le texte support. Comprendre l’articulation entre les deux exercices est essentiel pour optimiser sa note sur 20 et gérer sereinement les quatre heures d’épreuve.",
+          "Sur le plan méthodologique, résumé et discussion obéissent à des règles exactement opposées qu’il ne faut jamais mélanger. Dans le résumé, le candidat s’efface totalement derrière l’auteur, respecte son « je », n’ajoute aucun exemple extérieur et s’interdit toute critique. Dans la discussion, au contraire, le candidat reprend pleinement sa liberté intellectuelle : il examine d’un œil critique l’affirmation de l’auteur, mobilise sa propre culture générale et littéraire, et construit une argumentation personnelle nuancée.",
+          "La discussion suit la même structure rigoureuse qu’une dissertation, sur un format adapté (environ deux à trois pages manuscrites). Elle comprend : une introduction (amorce contextualisée, rappel de la thèse ou de la citation de l’auteur, formulation de la problématique, annonce du plan), un développement structuré en deux ou trois parties équilibrées (souvent plan dialectique : 1. Ce qui valide la pensée de l’auteur ; 2. Les limites, nuances ou contre-arguments ; et éventuellement un dépassement synthétique), illustré par des exemples précis extérieurs au texte support, et une conclusion (bilan, réponse claire à la problématique, ouverture).",
+          "Côté gestion du temps sur 4 heures : consacrez environ 1 h 30 au résumé (25 min de lecture analytique et plan du texte, 35 min de rédaction au brouillon et ajustement du décompte, 25 min de mise au propre et recomptage exact, 5 min de vérification), puis 2 h 15 à la discussion (30 min d’analyse du sujet et plan détaillé, 1 h 30 de rédaction, 15 min de relecture globale de toute la copie). Ne négligez jamais la discussion : elle pèse souvent autant, voire davantage, que le résumé dans le barème final."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Répartition idéale du temps sur le Sujet 1 (4 heures)",
+            "contenu": "0h00–0h25 : Lecture active du texte, découpage logique et tri des idées. 0h25–1h05 : Brouillon du résumé, reformulation et ajustement au 1/4 pile. 1h05–1h30 : Mise au propre du résumé et comptage précis. 1h30–2h00 : Plan détaillé et exemples de la discussion. 2h00–3h45 : Rédaction de la discussion. 3h45–4h00 : Relecture orthographique complète."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Indépendance des exemples dans la discussion",
+            "contenu": "Dans la discussion, évitez de vous contenter de répéter les arguments et exemples du texte que vous venez de résumer. Montrez votre culture en puisant dans les œuvres littéraires du programme, l’histoire africaine et mondiale, les sciences et l’actualité."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Remplacement des illustrations par des concepts",
-        "enonce": "Dans un texte traitant de l'économie informelle à Dakar, l'auteur écrit : 'Qu'il s'agisse des vendeurs à la sauvette du marché Sandaga, des cantines improvisées des Parcelles Assainies ou des ateliers de mécanique informels de Pikine, la débrouillardise est devenue le moteur de la survie urbaine.' Reformulez cette phrase en un seul groupe nominal synthétique.",
+        "titre": "Calculer une fourchette de mots et pratiquer le décompte exact",
+        "enonce": "1) Un texte du Baccalauréat comporte 520 mots. La consigne demande un résumé au quart avec une marge de tolérance de ± 10 %. Calculez le nombre cible exact, la marge autorisée, le minimum et le maximum de mots acceptés.\n2) Comptez le nombre exact de mots dans la phrase suivante selon les règles du Bac : « L’école d’aujourd’hui n’est-elle pas le meilleur levier pour bâtir l’avenir de l’Afrique ? »",
         "corrige_etapes": [
-          "Identifier l'élément commun à toutes ces illustrations géographiques et professionnelles.",
-          "Constater qu'il s'agit des acteurs de l'économie informelle urbaine.",
-          "Proposer la reformulation : 'Les activités de l'économie informelle urbaine constituent le moteur de la survie.'"
+          "Étape 1 (Calcul de la fourchette) : Quart de 520 mots = 520 / 4 = 130 mots (cible idéale). Marge de 10 % de 130 = 13 mots. Minimum autorisé = 130 − 13 = 117 mots. Maximum autorisé = 130 + 13 = 143 mots. Le résumé doit donc impérativement contenir entre 117 et 143 mots.",
+          "Étape 2 (Décompte mot à mot) : L’ (1) école (2) d’ (3) aujourd’hui (4) n’ (5) est (6) elle (7) pas (8) le (9) meilleur (10) levier (11) pour (12) bâtir (13) l’ (14) avenir (15) de (16) l’ (17) Afrique (18). Remarque : « aujourd’hui » compte pour 1 mot (mot lexicalisé) ; chaque article ou particule élidée (L’, d’, n’, l’, l’) compte pour 1 mot ; « est-elle » compte pour 2 mots (verbe + pronom sujet inversé). Total : 18 mots."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Suppression des redondances argumentatives",
-        "enonce": "Soit le passage suivant : 'La culture traditionnelle se meurt, elle dépérit chaque jour un peu sous nos yeux, terrassée par l'invasion des technologies importées qui détruisent irrémédiablement nos valeurs ancestrales.' Réduisez ce segment en éliminant les pléonasmes.",
+        "type": "Application",
+        "titre": "Corriger les fautes méthodologiques d’un brouillon de résumé",
+        "enonce": "Texte original (48 mots) : « Je crois fermement que la lecture de romans reste irremplaçable pour notre jeunesse. Certes, Internet diffuse rapidement le savoir, mais seul le livre, par exemple un roman de Mariama Bâ ou de Balzac, forme durablement la sensibilité, l’imagination et le sens critique. »\nVoici un brouillon d’élève fautif : « L’auteur pense très justement que la lecture de romans comme Mariama Bâ est irremplaçable, car même si Internet va vite, seul le livre forme le sens critique. »\n1) Relevez les trois fautes méthodologiques de ce brouillon. 2) Proposez une version corrigée en 12 à 14 mots.",
         "corrige_etapes": [
-          "Repérer les synonymes et redondances : 'se meurt' et 'dépérit', 'invasion' et 'détruisent irrémédiablement'.",
-          "Ne conserver que l'idée pivot de l'acculturation face à la modernité.",
-          "Proposer la formulation condensée : 'La culture traditionnelle dépérit face à l'impact des technologies modernes.'"
+          "Étape 1 (Trois fautes méthodologiques) : (a) Rupture d’énonciation : « L’auteur pense que » au lieu de conserver le « je » du texte original. (b) Jugement personnel interdit : l’adverbe « très justement » exprime l’avis de l’élève. (c) Maintien d’un exemple illustratif (« comme Mariama Bâ ») et oubli d’une partie de l’idée (« sensibilité, imagination »).",
+          "Étape 2 (Correction en 13 mots) : « Malgré la rapidité d’Internet, je juge le roman irremplaçable pour former l’esprit. » (Décompte : Malgré [1] la [2] rapidité [3] d’ [4] Internet [5] je [6] juge [7] le [8] roman [9] irremplaçable [10] pour [11] former [12] l’ [13] esprit [14] -> 14 mots, soit environ le quart de 48 mots avec fidélité au « je » et suppression de l’exemple)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Entraînement complet au format Baccalauréat",
-        "enonce": "À partir d'un texte support fictif de 600 mots portant sur les enjeux de l'éducation en Afrique subsaharienne, réalisez le résumé en 150 mots (marge de plus ou moins 10 pour cent, soit entre 135 et 165 mots). Le texte insiste sur la nécessité d'adapter les curricula aux réalités locales tout en s'ouvrant aux sciences universelles.",
+        "type": "Approfondissement",
+        "titre": "Condenser un paragraphe par nominalisation et hyperonymes",
+        "enonce": "Réduisez au quart (entre 16 et 20 mots) le paragraphe suivant de 72 mots sans perdre aucune articulation logique et en respectant l’énonciation : « Lorsque les jeunes quittent massivement les villages du Sine, du Cayor ou de la Casamance pour rejoindre Dakar sans qualification professionnelle, ils se heurtent souvent au chômage, à la cherté des loyers et à l’isolement. Pourtant, si l’État et les collectivités investissaient davantage dans l’agriculture moderne, l’artisanat local et les centres de formation ruraux, ces territoires redeviendraient des pôles d’avenir capables de retenir durablement leur jeunesse. »",
         "corrige_etapes": [
-          "Étape 1 : Lecture analytique pour dégager les trois mouvements du texte (constat de l'inadéquation, proposition d'une double ancrage culturel et universel, appel à l'action des politiques publiques).",
-          "Étape 2 : Rédaction synthétique de chaque partie en évitant les citations textuelles trop longues.",
-          "Étape 3 : Comptage mot à mot et lissage final pour atteindre exactement 150 mots."
+          "Étape 1 (Repérage de l’ossature logique) : Mouvement 1 (constat/conséquence) : L’exode rural de jeunes non qualifiés vers Dakar engendre précarité et isolement. Mouvement 2 (opposition « Pourtant » + condition/solution) : Investir dans l’économie et la formation rurales fixerait durablement la jeunesse.",
+          "Étape 2 (Condensation par nominalisation et hyperonymes) : Remplacer « les villages du Sine, du Cayor ou de la Casamance » par « l’exode rural » ; « au chômage, à la cherté des loyers et à l’isolement » par « la précarité urbaine » ; « l’agriculture moderne, l’artisanat local et les centres de formation ruraux » par « l’économie et la formation locales ».",
+          "Étape 3 (Résumé proposé — 18 mots) : « L’exode rural expose les jeunes sans qualification à la précarité urbaine ; pourtant, investir localement les retiendrait durablement. » (Décompte : L’[1] exode[2] rural[3] expose[4] les[5] jeunes[6] sans[7] qualification[8] à[9] la[10] précarité[11] urbaine[12] pourtant[13] investir[14] localement[15] les[16] retiendrait[17] durablement[18] = 18 mots exacts, soit 1/4 de 72 mots)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Respecter une tonalité ironique dans un résumé",
+        "enonce": "Résumez en 18 à 22 mots ce court texte de 80 mots au ton ironique, en conservant son système d’énonciation (« nous ») et sa nuance critique sans jamais écrire « l’auteur ironise » : « Nous sommes décidément une génération prodigieuse : nous prétendons sauver la planète dans des conférences internationales climatisées tout en jetant chaque jour des tonnes de plastique dans nos rues et nos océans. Nous signons des chartes ambitieuses le matin et nous oublions nos promesses dès le soir venu. Si l’écologie se résume à de beaux discours sans actes concrets, nos enfants hériteront non d’une terre fertile, mais d’une décharge parfaitement documentée. »",
+        "corrige_etapes": [
+          "Étape 1 (Identifier les deux idées et la tonalité) : Idée 1 : Contradiction hypocrite entre nos beaux discours écologiques officiels et nos comportements polluants quotidiens. Idée 2 : Sans actions concrètes, nous laisserons une planète dévastée aux générations futures. Énonciation : « nous ».",
+          "Étape 2 (Conserver le « nous » et le mordant critique) : Éviter « L’auteur dénonce l’hypocrisie ». Garder directement le « nous ».",
+          "Étape 3 (Résumé proposé — 20 mots) : « Nous multiplions paradoxalement les grands discours écologiques tout en polluant chaque jour ; sans actes concrets, nous léguerons une planète dévastée. » (Décompte : Nous[1] multiplions[2] paradoxalement[3] les[4] grands[5] discours[6] écologiques[7] tout[8] en[9] polluant[10] chaque[11] jour[12] sans[13] actes[14] concrets[15] nous[16] léguerons[17] une[18] planète[19] dévastée[20] = 20 mots pile)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet complet type Bac Sénégal (Sujet 1 — Partie I : Résumé au 1/4)",
+        "enonce": "Texte support (280 mots) :\n« On entend souvent dire que l’intelligence artificielle va bientôt rendre inutiles l’effort intellectuel et le métier d’enseignant. Cette prophétie hâtive mérite d’être examinée avec sang-froid. Certes, les nouveaux algorithmes rédigent un texte en quelques secondes, traduisent des pages entières et résolvent des équations complexes avec une rapidité vertigineuse. Pour un élève ou un chercheur, ces outils représentent une aide précieuse lorsqu’il s’agit de vérifier une hypothèse, d’explorer une documentation abondante ou de s’exercer à son rythme.\n\nCependant, confondre l’accès instantané à une réponse et la véritable formation de l’esprit constitue un piège redoutable. Une machine calcule et recombine des données existantes, mais elle ne comprend pas le sens humain d’une œuvre, ne partage pas l’émotion d’une classe et ne forme pas la conscience morale. L’élève qui confie systématiquement ses devoirs à un programme automatisé s’illusionne : il obtient peut-être une copie propre aujourd’hui, mais il atrophie sa mémoire, son esprit critique et sa capacité à penser par lui-même demain.\n\nC’est pourquoi le défi de notre école africaine n’est ni de rejeter ces technologies par peur, ni de les subir avec passivité. Nous devons former des enseignants capables d’encadrer leur usage et apprendre aux jeunes à interroger les réponses des machines plutôt qu’à les recopier aveuglément. L’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée. »\n\nConsigne : Résumez ce texte de 280 mots au quart de sa longueur (70 mots, avec une marge de tolérance de ± 10 %, soit entre 63 et 77 mots).",
+        "corrige_etapes": [
+          "Étape 1 (Découpage logique et budget de mots — cible 70 mots) : Paragraphe 1 (~20 mots) : Contrairement aux prophéties annonçant la fin de l’effort et des professeurs, l’IA est une aide rapide et utile pour apprendre. Paragraphe 2 (~25 mots) : Mais réponse instantanée n’est pas formation de l’esprit ; la machine ignore le sens humain, et son usage passif atrophie l’autonomie intellectuelle de l’élève. Paragraphe 3 (~25 mots) : L’école africaine doit donc encadrer l’IA, former les enseignants et cultiver l’esprit critique afin que l’outil serve une intelligence humaine libre.",
+          "Étape 2 (Vérification de l’énonciation) : Le texte passe d’un « On » critique initial à un « nous » inclusif final (« notre école africaine », « Nous devons »). On conserve cette progression neutre puis le « nous » final, sans jamais écrire « l’auteur ».",
+          "Étape 3 (Proposition de résumé rédigé — 73 mots) :\n« L’intelligence artificielle ne condamne pas l’effort ni l’enseignant. Certes, elle aide utilement à s’informer et à s’exercer. Toutefois, obtenir une réponse rapide ne forme pas l’esprit : dépourvue de conscience humaine, la machine atrophie l’autonomie de l’élève trop passif. Notre école africaine ne doit ni rejeter ni subir ces outils, mais former enseignants et jeunes à un usage critique, au service d’une intelligence humaine libre. »",
+          "Étape 4 (Contrôle du décompte) : L’(1) intelligence(2) artificielle(3) ne(4) condamne(5) pas(6) l’(7) effort(8) ni(9) l’(10) enseignant(11) Certes(12) elle(13) aide(14) utilement(15) à(16) s’(17) informer(18) et(19) à(20) s’(21) exercer(22) Toutefois(23) obtenir(24) une(25) réponse(26) rapide(27) ne(28) forme(29) pas(30) l’(31) esprit(32) dépourvue(33) de(34) conscience(35) humaine(36) la(37) machine(38) atrophie(39) l’(40) autonomie(41) de(42) l’(43) élève(44) trop(45) passif(46) Notre(47) école(48) africaine(49) ne(50) doit(51) ni(52) rejeter(53) ni(54) subir(55) ces(56) outils(57) mais(58) former(59) enseignants(60) et(61) jeunes(62) à(63) un(64) usage(65) critique(66) au(67) service(68) d’(69) une(70) intelligence(71) humaine(72) libre(73). Total exact : 73 mots (parfaitement centré dans la fourchette légale 63–77 mots)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet complet type Bac Sénégal (Sujet 1 — Partie II : Discussion argumentée)",
+        "enonce": "Suite du sujet précédent — Discussion (10 points) :\nL’auteur affirme : « L’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée. »\nEn vous appuyant sur votre culture personnelle, vos lectures et l’actualité éducative ou scientifique, discutez cette affirmation dans un développement structuré (introduction, plan détaillé en deux axes avec exemples nouveaux, et conclusion rédigée).",
+        "corrige_etapes": [
+          "Étape 1 (Introduction rédigée) : « L’essor fulgurant des technologies numériques et de l’intelligence artificielle bouleverse aujourd’hui l’école, la recherche et le monde du travail. Face à l’enthousiasme technologique comme aux craintes de remplacement de l’homme, l’auteur rappelle que \"l’outil numérique n’est un progrès que s’il reste au service d’une intelligence humaine libre, exigeante et cultivée\". Dès lors, dans quelle mesure le numérique constitue-t-il un véritable facteur de progrès humain, et quelles conditions intellectuelles et éthiques exige-t-il pour ne pas devenir source d’aliénation ? Nous verrons d’abord pourquoi la maîtrise critique humaine est indispensable au progrès numérique, avant d’examiner comment les outils numériques eux-mêmes peuvent enrichir et démocratiser la culture. »",
+          "Étape 2 (Plan détaillé — Axe 1 : Sans exigence intellectuelle humaine, le numérique devient facteur de dépendance) : 1. La perte de l’effort et de la mémoire affaiblit l’esprit critique : copier sans comprendre prive l’élève de l’autonomie de pensée chère aux Lumières (Kant, « Sapere aude » — ose penser par toi-même). 2. Les risques de désinformation, de manipulation algorithmique et de standardisation culturelle menacent la liberté individuelle et collective si le citoyen ne vérifie pas ses sources. 3. Sur le plan éthique, la technique sans conscience morale conduit à des dérives (Rabelais, Pantagruel : « Science sans conscience n’est que ruine de l’âme »).",
+          "Étape 3 (Plan détaillé — Axe 2 : Bien encadré, le numérique est un puissant levier d’émancipation et d’accès au savoir) : 1. Démocratisation de la connaissance : bibliothèques numériques, plateformes éducatives hors ligne et cours en ligne permettent aux lycéens des régions éloignées de Dakar d’accéder aux mêmes ressources que ceux des grandes capitales. 2. Accélération du progrès scientifique et médical : diagnostic médical assisté, prévisions climatiques utiles à l’agriculture sahélienne, valorisation numérique des langues nationales africaines. 3. Complémentarité féconde entre l’enseignant (qui guide, motive et éveille la conscience) et l’outil (qui personnalise l’entraînement).",
+          "Étape 4 (Conclusion rédigée) : « En somme, l’outil numérique n’est ni une menace absolue ni une panacée magique : sa valeur dépend intégralement de la formation, de l’éthique et de la lucidité de ceux qui l’emploient. L’enjeu majeur pour l’école du XXIe siècle est donc de former des esprits solidement cultivés, capables de piloter la technique au lieu de se laisser piloter par elle. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la tolérance standard pour le volume d'un résumé au baccalauréat ?",
+        "question": "Au Baccalauréat sénégalais, quelle est la proportion habituelle de réduction demandée pour un résumé de texte ?",
         "options": [
-          "Plus ou moins 5 pour cent",
-          "Plus ou moins 10 pour cent",
-          "Plus ou moins 20 pour cent",
-          "Aucune tolérance, le chiffre doit être exact"
+          "La moitié du texte (1/2)",
+          "Le tiers du texte (1/3)",
+          "Le quart du texte (1/4) avec une marge de tolérance de ± 10 %",
+          "Un dixième du texte (1/10)"
+        ],
+        "correctIndex": 2,
+        "explanation": "La règle officielle standard du Bac Sénégal est la réduction au quart (1/4) avec une marge de tolérance de ± 10 % autour de ce quart."
+      },
+      {
+        "question": "Un texte de 360 mots doit être résumé au quart (± 10 %). Quelle est la fourchette exacte autorisée ?",
+        "options": [
+          "Entre 81 et 99 mots",
+          "Entre 72 et 108 mots",
+          "Entre 85 et 95 mots",
+          "Entre 90 et 120 mots"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le quart de 360 est 90 mots. 10 % de 90 vaut 9 mots. La fourchette va donc de 90 − 9 = 81 mots à 90 + 9 = 99 mots."
+      },
+      {
+        "question": "Laquelle de ces formulations est STRICTEMENT INTERDITE dans un résumé de texte ?",
+        "options": [
+          "« Pourtant, cette réforme comporte des limites. »",
+          "« L’auteur démontre avec brio dans le deuxième paragraphe que... »",
+          "« Je constate que la lecture recule. » (si le texte est au « je »)",
+          "« Dès lors, nous devons agir ensemble. » (si le texte est au « nous »)"
         ],
         "correctIndex": 1,
-        "explanation": "La règle officielle tolère une variation de plus ou moins 10 pour cent par rapport au nombre de mots exigé."
+        "explanation": "« L’auteur démontre avec brio... » cumule deux fautes majeures : rupture d’énonciation (style compte rendu) et jugement personnel (« avec brio »)."
       },
       {
-        "question": "Peut-on donner son avis personnel dans la conclusion du résumé ?",
+        "question": "Que doit faire le candidat lorsque le texte original contient une série de quatre exemples illustrant une même idée ?",
         "options": [
-          "Oui, pour nuancer la pensée de l'auteur",
-          "Oui, si le texte est polémique",
-          "Non, l'objectivité et l'interdiction de tout commentaire sont absolues",
-          "Uniquement dans les séries littéraires"
+          "Recopier intégralement les quatre exemples",
+          "Supprimer les exemples purement illustratifs et conserver uniquement l’idée générale qu’ils prouvent",
+          "Ajouter deux exemples personnels supplémentaires",
+          "Supprimer à la fois les exemples et l’idée générale"
         ],
-        "correctIndex": 2,
-        "explanation": "Le résumé exige une neutralité totale. Le candidat ne doit jamais exprimer son opinion."
+        "correctIndex": 1,
+        "explanation": "Le résumé élimine les illustrations secondaires pour ne retenir que l’idée directrice (ou condense par un hyperonyme si l’exemple porte l’idée)."
       },
       {
-        "question": "Comment doit-on traiter les exemples fournis par l'auteur dans le texte original ?",
+        "question": "Quelle règle concerne l’ordre des idées dans un résumé de texte ?",
         "options": [
-          "Il faut tous les conserver pour prouver qu'on a bien lu",
-          "Il faut les remplacer par des exemples encore plus modernes",
-          "Il faut les éliminer ou les condenser en concepts généraux",
-          "Il faut les placer entre guillemets à la fin du texte"
+          "On peut librement réorganiser les idées de la fin vers le début",
+          "Il faut suivre fidèlement l’ordre et la progression logique du texte original",
+          "On doit toujours placer la conclusion au tout début du résumé",
+          "On regroupe toutes les phrases négatives ensemble puis les affirmatives"
         ],
-        "correctIndex": 2,
-        "explanation": "Les exemples et illustrations sont sacrifiés au profit des idées abstraites et générales qu'ils soutiennent."
+        "correctIndex": 1,
+        "explanation": "Le résumé suit pas à pas le mouvement argumentatif du texte d’origine sans bouleverser l’ordre des parties."
       },
       {
-        "question": "Quel pronom personnel doit-on employer si l'auteur utilise la première personne du singulier ?",
+        "question": "Combien de mots compte le segment « c’est-à-dire l’école » selon les règles de décompte typographique du Bac ?",
         "options": [
-          "On",
-          "Il ou Elle",
-          "Je",
-          "Nous"
+          "2 mots",
+          "4 mots",
+          "6 mots",
+          "3 mots"
         ],
         "correctIndex": 2,
-        "explanation": "Le résumé doit respecter strictement le système d'énonciation initial. Si l'auteur dit 'je', le résumé doit conserver le 'je'."
+        "explanation": "c’ (1) + est (2) + à (3) + dire (4) + l’ (5) + école (6) = 6 mots."
+      },
+      {
+        "question": "Quel procédé grammatical consiste à transformer la proposition « parce que les villes grandissent très vite » en « face à la croissance urbaine » ?",
+        "options": [
+          "La parodie",
+          "La nominalisation",
+          "L’antiphrase",
+          "La focalisation externe"
+        ],
+        "correctIndex": 1,
+        "explanation": "La nominalisation condense une proposition verbale en un groupe nominal compact, outil très efficace pour le résumé."
+      },
+      {
+        "question": "Qu’est-ce qu’un « hyperonyme » utile dans un résumé ?",
+        "options": [
+          "Un mot qui exagère la réalité",
+          "Un terme générique englobant plusieurs mots spécifiques (ex. « céréales » pour « mil, maïs, riz et sorgho »)",
+          "Un mot inventé par le candidat",
+          "Une figure d’opposition"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hyperonyme remplace avantageusement une énumération longue par un seul terme précis et englobant."
+      },
+      {
+        "question": "Peut-on réutiliser un mot-clé technique ou conceptuel du texte (comme « mondialisation » ou « démocratie ») dans son résumé ?",
+        "options": [
+          "Non, il est interdit de reprendre le moindre mot du texte",
+          "Oui, les concepts clés indispensables peuvent être conservés, mais la construction des phrases doit être personnellement reformulée",
+          "Oui, on peut recopier des paragraphes entiers sans rien changer",
+          "Uniquement si on les met entre parenthèses"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reformuler signifie reconstruire personnellement les phrases sans dénaturer les concepts centraux par des synonymes maladroits."
+      },
+      {
+        "question": "Pourquoi faut-il indiquer honnêtement le nombre de mots à la fin du résumé ?",
+        "options": [
+          "Parce que la consigne l’exige et qu’une fausse déclaration est immédiatement repérée et sanctionnée par le correcteur",
+          "Pour montrer que l’on sait faire une multiplication",
+          "Ce n’est jamais utile au Baccalauréat",
+          "Pour éviter que le correcteur lise la discussion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le décompte exact manifeste votre rigueur méthodologique ; mentir sur le total aggrave la sanction."
+      },
+      {
+        "question": "Quelle est la différence fondamentale de posture entre le résumé et la discussion du Sujet 1 ?",
+        "options": [
+          "Le résumé impose la neutralité absolue dans la voix de l’auteur ; la discussion demande une réflexion personnelle critique et nuancée avec des exemples nouveaux",
+          "Il faut donner son avis personnel dans le résumé et rester neutre dans la discussion",
+          "Les deux exercices interdisent tout exemple extérieur au texte",
+          "La discussion doit également être réduite au quart du texte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le résumé restitue fidèlement la pensée d’autrui sans la juger ; la discussion l’examine de façon critique et personnelle."
+      },
+      {
+        "question": "Comment éviter de dépasser la limite de mots dès le début de la rédaction du résumé ?",
+        "options": [
+          "En supprimant complètement la dernière partie du texte",
+          "En attribuant un budget de mots proportionnel à chaque grand mouvement du texte avant de rédiger",
+          "En écrivant sans aucun article ni préposition",
+          "En ne mettant aucune ponctuation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Répartir proportionnellement le budget de mots entre les mouvements du texte garantit un résumé équilibré de bout en bout."
       }
     ],
     "fiche_memo": [
-      "Respecter scrupuleusement la marge de plus ou moins 10 pour cent sur le nombre de mots.",
-      "Proscrire tout jugement personnel ou critique de la pensée de l'auteur.",
-      "Maintenir le système d'énonciation d'origine de l'auteur.",
-      "Éliminer les exemples, citations et figures de style accessoires.",
-      "Restituer fidèlement l'ordre logique et la progression des idées du texte source.",
-      "Compter rigoureusement les mots selon les normes en vigueur de l'Office du Bac."
+      "Règle officielle du Bac Sénégal : réduction au quart (1/4) avec une marge de tolérance stricte de ± 10 % (viser le quart pile pour rester en sécurité).",
+      "Fidélité énonciative absolue : garder le même pronom (« je », « nous », « on ») et le même ton que l’auteur ; zéro formule « L’auteur dit que... ».",
+      "Neutralité totale dans le résumé : aucun jugement personnel, aucun ajout extérieur ; toute critique est réservée à la Discussion.",
+      "Suivre scrupuleusement l’ordre logique du texte original et allouer un budget de mots proportionnel à chaque mouvement.",
+      "Éliminer les exemples purement illustratifs, les digressions et les redondances ; condenser les énumérations grâce aux hyperonymes et à la nominalisation.",
+      "Reformuler la syntaxe avec ses propres mots (zéro collage de phrases) tout en conservant les concepts clés exacts.",
+      "Maîtriser le décompte typographique : l’école = 2 mots, c’est-à-dire = 4 mots, aujourd’hui = 1 mot, sigle/date = 1 mot ; toujours indiquer le total honnête.",
+      "Sur 4 heures (Sujet 1), consacrer environ 1 h 30 au résumé et 2 h 15 à la discussion, qui doit mobiliser des exemples personnels extérieurs au texte."
     ],
     "lexique": [
       {
-        "terme": "Contraction",
-        "definition": "Action de réduire un texte en conservant ses articulations logiques et ses idées directrices."
+        "terme": "Réduction au quart (± 10 %)",
+        "definition": "Contrainte quantitative officielle du résumé au Baccalauréat imposant un texte environ quatre fois plus court que l’original, avec une tolérance de plus ou moins 10 %."
       },
       {
-        "terme": "Objectivité",
-        "definition": "Caractère de ce qui est indépendant de tout jugement de valeur ou de toute subjectivité personnelle."
+        "terme": "Fidélité énonciative",
+        "definition": "Obligation de conserver dans le résumé la même personne grammaticale, les mêmes temps dominants et la même tonalité que dans le texte-source."
       },
       {
-        "terme": "Système d'énonciation",
-        "definition": "Ensemble des marques grammaticales (personnes, temps, lieux) par lesquelles l'énonciateur s'inscrit dans son discours."
+        "terme": "Formule métatextuelle",
+        "definition": "Expression parlant du texte de l’extérieur (« L’auteur affirme que... », « Dans ce texte... »), admise dans le compte rendu mais interdite dans le résumé."
       },
       {
         "terme": "Nominalisation",
-        "definition": "Procédé syntaxique consistant à transformer un verbe ou une proposition en un groupe nominal."
+        "definition": "Procédé de condensation syntaxique transformant un verbe ou une proposition en groupe nominal (ex. « que la population augmente » -> « la croissance démographique »)."
       },
       {
-        "terme": "Marge de tolérance",
-        "definition": "Pourcentage de mots en plus ou en moins autorisé par rapport au volume exigé pour le résumé."
+        "terme": "Hyperonyme",
+        "definition": "Terme de sens général incluant plusieurs termes plus spécifiques, très utile pour résumer une énumération en un seul mot."
+      },
+      {
+        "terme": "Collage (ou montage)",
+        "definition": "Défaut sanctionné consistant à juxtaposer des fragments de phrases recopiées du texte-source au lieu de reformuler personnellement."
+      },
+      {
+        "terme": "Ossature argumentative",
+        "definition": "Structure logique essentielle d’un texte (thèse, arguments majeurs, concessions, liens logiques) dégagée après suppression des détails accessoires."
+      },
+      {
+        "terme": "Discussion (Sujet 1)",
+        "definition": "Seconde partie de l’épreuve du Sujet 1 au Baccalauréat, invitant le candidat à examiner de manière critique et personnelle une thèse issue du texte résumé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle Bac Sénégal",
+        "front": "Quelle est la fourchette autorisée pour résumer au quart (± 10 %) un texte de 440 mots ?",
+        "back": "Quart = 110 mots. 10 % = 11 mots. Fourchette exacte : entre 99 et 121 mots."
+      },
+      {
+        "tag": "Énonciation",
+        "front": "Pourquoi ne doit-on jamais écrire « L’auteur pense que... » dans un résumé ?",
+        "back": "Parce que le résumé doit se substituer directement au texte original en conservant son système d’énonciation (« je », « nous », « on »), contrairement au compte rendu."
+      },
+      {
+        "tag": "Tri des idées",
+        "front": "Que supprime-t-on et que conserve-t-on dans un résumé ?",
+        "back": "On conserve la thèse, les arguments clés, les nuances et les liens logiques. On supprime les exemples illustratifs, anecdotes, citations ornementales et répétitions."
+      },
+      {
+        "tag": "Reformulation",
+        "front": "Citez deux procédés grammaticaux efficaces pour condenser une phrase.",
+        "back": "La nominalisation (proposition -> groupe nominal) et l’emploi d’un hyperonyme (terme générique remplaçant une énumération)."
+      },
+      {
+        "tag": "Décompte",
+        "front": "Combien de mots comptent « l’école », « c’est-à-dire » et « aujourd’hui » ?",
+        "back": "« l’école » = 2 mots ; « c’est-à-dire » = 4 mots ; « aujourd’hui » = 1 mot."
+      },
+      {
+        "tag": "Sujet 1",
+        "front": "Quelle est la différence de posture entre le résumé et la discussion ?",
+        "back": "Résumé = neutralité totale dans la voix de l’auteur, sans ajout. Discussion = prise de position personnelle nuancée, illustrée par des exemples extérieurs au texte."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la méthodologie du résumé de texte au baccalauréat, axée sur les quatre règles d'or, la technique de contraction et le respect des normes d'examen."
+    }
   },
   {
     "id": "tle-fr-11-dissertation-discussion",
@@ -38477,222 +40680,437 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 11,
     "titre_chapitre": "Méthodologie du Bac : dissertation et discussion",
     "duree_heures": 4,
+    "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+    "resume_court": "Maîtrise intégrale de la dissertation littéraire et du sujet de discussion au Baccalauréat sénégalais (séries L et S) : décryptage du libellé, choix du plan (dialectique, thématique, analytique), construction des paragraphes argumentés, transitions fluides, mobilisation des citations africaines et françaises, et rédaction soignée de l'introduction et de la conclusion.",
     "objectifs_pedagogiques": [
-      "Distinguer le sujet de dissertation littéraire et le sujet de discussion",
-      "Construire une introduction complète comprenant accroche, analyse du sujet, problématique et annonce du plan",
-      "Rédiger des paragraphes argumentés appuyés sur des références littéraires précises",
-      "Maîtriser la transition dialectique (thèse, antithèse, synthèse)"
+      "Analyser méthodiquement tout libellé de dissertation littéraire ou de sujet de discussion afin de dégager une problématique pertinente sans hors-sujet.",
+      "Choisir et bâtir un plan adapté à la consigne : plan dialectique (thèse, antithèse, synthèse), plan thématique ou plan analytique.",
+      "Rédiger des paragraphes argumentés structurés (idée directrice, explication, exemple littéraire analysé, micro-conclusion) en mobilisant avec justesse les auteurs africains et français.",
+      "Maîtriser l'art de l'introduction en quatre temps, des transitions articulées et de la conclusion-bilan ouverte.",
+      "Gérer son temps sur les 4 heures de l'épreuve du Baccalauréat sénégalais et éviter les écueils majeurs (catalogue, paraphrase, hors-sujet, ton polémique)."
     ],
     "prerequis": [
-      "Maîtrise des genres littéraires (roman, poésie, théâtre, essai)",
-      "Techniques de l'argumentation (thèse, argument, exemple)",
-      "Lecture méthodique et analyse de texte"
+      "Connaissance approfondie des genres littéraires (poésie, roman, théâtre, essai) et des œuvres au programme de Terminale.",
+      "Maîtrise des notions fondamentales de l'argumentation (thèse, argument, exemple, connecteurs logiques, concession et réfutation).",
+      "Pratique de la lecture analytique permettant de citer et de commenter précisément un passage ou un personnage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Face à la consigne « Discutez cette affirmation de Jean-Paul Sartre », quel plan s'impose en priorité au Baccalauréat ?",
+        "options": [
+          "Un plan chronologique retraçant la vie de Sartre de sa jeunesse à sa mort.",
+          "Un plan dialectique (thèse, antithèse, synthèse) examinant la validité puis les limites du propos.",
+          "Un plan purement descriptif résumant trois romans au hasard.",
+          "Un plan en une seule partie pour montrer une adhésion totale."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le verbe « discuter » invite à évaluer la portée d'une thèse, à en montrer les limites ou les nuances dans une antithèse, puis à dépasser l'opposition dans une synthèse."
+      },
+      {
+        "question": "Quelle est l'erreur la plus fréquente lors de l'utilisation d'un exemple littéraire en dissertation ?",
+        "options": [
+          "Préciser le nom de l'auteur et le titre souligné de l'œuvre.",
+          "Raconter longuement l'intrigue du roman sans la relier à l'argument défendu.",
+          "Analyser un procédé ou un comportement de personnage précis.",
+          "S'appuyer à la fois sur des auteurs africains et des auteurs français."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'exemple n'est ni un résumé d'intrigue ni un simple titre plaqué : il doit être analysé avec précision pour prouver l'argument du paragraphe."
+      },
+      {
+        "question": "Dans l'introduction d'une dissertation, dans quel ordre exact doivent s'enchaîner les quatre étapes ?",
+        "options": [
+          "Annonce du plan, problématique, sujet, accroche.",
+          "Sujet, accroche, annonce du plan, problématique.",
+          "Accroche, présentation/reformulation du sujet, problématique, annonce du plan.",
+          "Problématique, biographie complète, exemples, annonce du plan."
+        ],
+        "correctIndex": 2,
+        "explanation": "L'introduction progresse du général au particulier : accroche (mise en contexte), insertion/analyse du sujet, formulation de la problématique, puis annonce fluide du plan."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Analyser le libellé et choisir le bon plan",
+        "titre": "1. Décrypter le sujet et distinguer dissertation littéraire et discussion",
         "explication_complete": [
-          "L'épreuve de dissertation littéraire ou de discussion au baccalauréat exige, avant toute rédaction, une analyse minutieuse et rigoureuse du libellé du sujet. Cette phase préliminaire conditionne la pertinence de toute la copie. Le candidat doit identifier la nature exacte de la consigne et le type de problématique sous-jacent.",
-          "On distingue généralement le sujet d'analyse pure, le sujet d'illustration et le sujet de discussion critique. Le sujet de discussion (très fréquent au Sénégal, notamment en liaison avec l'étude des œuvres au programme comme celles de Léopold Sédar Senghor, Mariama Bâ ou Albert Camus) invite le candidat à se positionner par rapport à une opinion tranchée formulée par un auteur ou un critique.",
-          "Le choix du plan découle directement de cette analyse. Pour un sujet de discussion, le plan dialectique (thèse, antithèse, synthèse) s'impose le plus souvent. Il ne s'agit pas de dire tout et son contraire par simple opportunisme, mais d'examiner la pertinence d'une affirmation, d'en montrer les limites ou les excès dans l'antithèse, pour enfin dépasser la contradiction dans une synthèse nuancée."
+          "Au Baccalauréat sénégalais (séries L et S), le troisième sujet proposé au choix du candidat est la dissertation littéraire — parfois appelée sujet de discussion lorsqu'elle porte sur une question de société ou de culture générale en lien avec le texte d'appui ou une citation d'auteur. Si la dissertation littéraire exige une argumentation appuyée prioritairement sur les œuvres littéraires (poésie négro-africaine, roman africain et français, théâtre, essai), le sujet de discussion ouvre le champ à des références historiques, sociologiques ou culturelles, sans jamais renoncer à la rigueur démonstrative et aux exemples littéraires qui valorisent considérablement la copie.",
+          "La réussite de l'épreuve se joue dans les trente premières minutes consacrées à l'analyse du libellé au brouillon. Un sujet comporte presque toujours deux composantes : une citation ou une opinion (le thème et la thèse de départ) et une consigne (l'orientation du travail demandé). Il faut impérativement repérer chaque mot-clé, définir ses nuances sémantiques, identifier les présupposés cachés ainsi que les termes restrictifs ou absolus (« seulement », « uniquement », « toujours », « jamais », « rien d'autre que »), car ce sont eux qui signalent immédiatement le terrain de la discussion critique.",
+          "Une fois les mots-clés élucidés et reformulés, le candidat doit formuler la problématique. Celle-ci n'est pas la simple répétition du sujet avec un point d'interrogation : c'est la tension intellectuelle, le paradoxe ou l'enjeu profond que soulève l'énoncé. Par exemple, si un sujet affirme que « la littérature n'est qu'un divertissement », la problématique consiste à se demander si l'écriture se réduit à une évasion esthétique ou si, au contraire, elle constitue un instrument de connaissance, d'éveil des consciences et de transformation sociale.",
+          "Ce travail préparatoire prémunit contre les deux fautes les plus lourdement sanctionnées par les jurys de l'Office du Baccalauréat : le hors-sujet (traiter un thème voisin au lieu de répondre à la question précise) et le sujet traité partiellement (ignorer un terme clé de la citation). Prendre le temps de questionner chaque mot garantit une copie ciblée, pertinente et fidèle aux attentes des correcteurs."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Protocole d’analyse d’un sujet en 4 étapes (20 minutes)",
+            "contenu": "1. Recopier la citation au brouillon et encadrer les mots-clés (noms, verbes d'action, adverbes restrictifs).\n2. Définir chaque mot-clé, trouver ses synonymes et ses antonymes pour faire surgir les tensions.\n3. Repérer le verbe de consigne : « Discutez », « Qu'en pensez-vous ? », « Dans quelle mesure... » appellent un examen critique ; « Montrez », « Analysez », « Expliquez » appellent un approfondissement organisé.\n4. Formuler une problématique centrale claire qui servira de boussole à tout le devoir."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Attention aux mots restrictifs dans les citations du Bac",
+            "contenu": "Lorsqu'un sujet déclare que « le poète n'a pour seule mission que de chanter la beauté » ou que « le roman africain ne sert qu'à dénoncer la colonisation », le piège est d'oublier « seule » ou « ne... que ». C'est précisément cette exclusivité qui rend l'affirmation discutable et justifie l'antithèse."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. Choisir et bâtir le plan adapté : dialectique, thématique ou analytique",
+        "explication_complete": [
+          "Le plan est l'architecture logique de la dissertation. Il n'existe pas de plan unique valable pour tous les sujets : la structure doit toujours découler de la consigne et de la problématique dégagée. Au lycée, trois grands modèles de plans dominent les sujets du Baccalauréat : le plan dialectique, le plan thématique et le plan analytique.",
+          "Le plan dialectique (thèse, antithèse, synthèse) convient aux sujets qui invitent à prendre position sur une opinion discutable (« Pensez-vous que... ? », « Discutez cette affirmation... », « Partagez-vous ce point de vue ? »). La première partie (thèse) examine honnêtement ce qui justifie l'affirmation proposée ; la deuxième partie (antithèse) en révèle les limites, les insuffisances ou les contre-exemples majeurs ; la troisième partie (synthèse ou dépassement) ne consiste jamais à couper la poire en deux, mais à résoudre la contradiction en montrant comment les deux dimensions s'enrichissent mutuellement (par exemple, en montrant que la véritable grandeur d'une œuvre réside dans l'alliance indissociable de l'engagement et de la beauté esthétique). Lorsque le temps ou la matière invite à deux grandes parties, la synthèse peut être intégrée à la fin de la deuxième partie ou dans la conclusion, mais le plan en trois parties équilibrées reste la référence d'excellence en série L.",
+          "Le plan thématique (ou explicatif) s'applique aux sujets ouverts qui interrogent les aspects, les fonctions ou les formes d'un phénomène littéraire (« Quelles sont les fonctions du héros romanesque ? », « Comment la poésie négro-africaine exprime-t-elle la quête identitaire ? »). Chaque grande partie explore un domaine distinct mais complémentaire, organisé selon une progression logique — du plus évident au plus profond, de l'individuel au collectif, ou du réel au symbolique. Par exemple, sur les fonctions du roman : I. Un miroir critique de la société ; II. Un laboratoire d'exploration psychologique ; III. Un espace de rêve et de création esthétique.",
+          "Le plan analytique (constat / causes / conséquences ou solutions) est privilégié pour les sujets de discussion portant sur un fait de société ou une crise culturelle (désaffection de la lecture chez les jeunes, place des langues nationales, influence des réseaux sociaux sur l'écriture). Il permet d'établir d'abord un diagnostic précis et nuancé, d'en analyser ensuite les causes profondes, puis d'en mesurer les enjeux et d'esquisser des perspectives constructives. Quel que soit le plan choisi, chaque grande partie doit comporter deux ou trois sous-parties clairement distinctes, reliées entre elles par une progression cohérente."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La règle d'or du sujet de discussion",
-            "contenu": "Face à une citation péremptoire ou à une opinion marquée, le candidat ne doit jamais adopter une adhésion béate ni un rejet systématique et agressif. La nuance est la marque de l'esprit critique attendu au niveau terminal."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Les étapes de l'analyse du sujet",
-            "contenu": "1. Isoler les mots-clés et définir leur sens exact dans le contexte.\n2. Repérer les connecteurs logiques ou les adverbes de restriction.\n3. Formuler la problématique sous forme de question centrale.\n4. Ébaucher le plan détaillé au brouillon avant toute rédaction."
-          }
-        ],
-        "formules": [
-          "Problématique = Tension + Enjeu littéraire ou philosophique",
-          "Plan dialectique standard = Thèse (Adhésion nuancée) + Antithèse (Limites et contre-arguments) + Synthèse (Dépassement)"
-        ]
-      },
-      {
-        "titre": "2. Mobiliser ses lectures et construire l'argumentation",
-        "explication_complete": [
-          "Une dissertation littéraire sans références textuelles précises perd toute sa valeur argumentative. Au baccalauréat, l'examinateur recherche la preuve que le candidat a lu, analysé et intégré les œuvres au programme de l'année, ainsi que ses lectures personnelles.",
-          "Il ne suffit pas de mentionner vaguement le titre d'un roman ou d'une pièce de théâtre. Il convient de citer l'auteur, de situer l'œuvre, d'évoquer un personnage ou une situation précise, voire de restituer fidèlement l'esprit d'une citation pertinente. L'exemple littéraire doit être analysé et commenté : il ne doit jamais être plaqué comme une simple illustration décorative.",
-          "L'argumentation doit progresser selon un rythme logique. Chaque paragraphe d'argumentation doit obéir à la structure de l'unité argumentative : un énoncé clair de l'idée directrice (l'argument), l'explication théorique de cet argument, l'apport de l'exemple littéraire précis, et enfin une micro-conclusion ou transition vers l'argument suivant."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "Le piège de l'accumulation d'exemples",
-            "contenu": "Évitez le catalogue d'œuvres. Mieux vaut analyser en profondeur deux exemples solides et pertinents que d'aligner dix titres de romans ou de pièces de théâtre sans aucune analyse textuelle."
+            "titre": "Équilibre et non-contradiction dans le plan dialectique",
+            "contenu": "Dans un plan dialectique, la thèse ne doit jamais être présentée comme une vérité absolue que l'antithèse viendrait brutalement détruire. Annoncez dès la thèse la validité relative du point de vue (« Il est indéniable que... », « Dans une large mesure... ») afin que le passage à l'antithèse apparaisse comme un approfondissement logique et non comme une contradiction absurde."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration de l'argumentation sur la fonction de la poésie",
-            "contenu": "Sujet : La poésie doit-elle être engagée dans les combats de son temps ?\nArgument : La poésie lyrique, apparemment gratuite, possède une force subversive en exaltant la liberté humaine face à l'oppression.\nExemple : Dans 'Chants d'Ombre' de Léopold Sédar Senghor, le chant mélancolique se fait l'écho de la conscience noire blessée mais debout, réhabilitant la dignité humaine bafouée par la colonisation."
+            "titre": "Plan dialectique sur la fonction de la poésie (type Bac Sénégal)",
+            "contenu": "Sujet : « Le poète doit-il se contenter d'exprimer ses sentiments personnels ou s'engager dans les luttes de son peuple ? »\nI. La poésie comme expression privilégiée de l'intimité et de la sensibilité humaine (lyrisme de Lamartine, nostalgie de l'enfance chez Senghor dans « Joal »).\nII. La poésie comme arme de combat, de révolte et d'éveil des consciences (David Diop dans « Coups de pilon », Aimé Césaire dans « Cahier d'un retour au pays natal », Victor Hugo dans « Les Châtiments »).\nIII. Vers une synthèse : une poésie totale où le « je » intime se fait la voix du « nous » collectif, car la beauté du chant décuple la force du message (Birago Diop, « Souffles » ; Senghor, « Hosties noires »)."
           }
         ],
-        "formules": [
-          "Argument + Explication + Exemple littéraire analysé = Paragraphe argumenté valide"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Rédiger l'introduction et la conclusion",
+        "titre": "3. Construire le paragraphe argumenté, réussir les transitions et mobiliser les citations",
         "explication_complete": [
-          "L'introduction est la vitrine de la copie. Elle se rédige entièrement au brouillon et doit conduire le lecteur du général au particulier en quatre étapes indissociables : l'accroche, la mise en place du sujet, la problématique et l'annonce du plan.",
-          "L'accroche part d'un fait historique, littéraire, culturel ou d'une citation connexe pour amener le sujet en douceur. Ensuite, le sujet est amené, soit par citation directe, soit par reformulation exacte. Vvient ensuite la problématique, qui soulève le débat intellectuel soulevé par le libellé. Enfin, l'annonce du plan présente de manière fluide les grandes étapes de la démonstration sans utiliser de formules scolaires lourdes.",
-          "La conclusion, quant à elle, dresse le bilan synthétique de la démarche accomplie dans le corps du devoir. Elle résume les principales articulations de la démonstration et s'achève par une ouverture, c'est-à-dire une perspective élargie sur une question connexe, littéraire ou culturelle."
+          "La valeur d'une dissertation se mesure concrètement à la solidité de ses paragraphes argumentés. Un paragraphe réussi n'est ni un bloc théorique abstrait ni un récit d'intrigue : c'est une unité de démonstration construite en quatre temps précis. Il s'ouvre par l'énoncé net de l'argument (une idée directrice qui répond directement à l'axe de la partie), se poursuit par son explication ou son approfondissement conceptuel, s'appuie ensuite sur un ou deux exemples littéraires précis et commentés, et s'achève par une phrase de bilan partiel qui reconduit l'exemple à la problématique.",
+          "La richesse culturelle d'un candidat au Baccalauréat sénégalais se manifeste par sa capacité à faire dialoguer la littérature africaine et la littérature française ou universelle. Citer avec précision Léopold Sédar Senghor (« Chants d'ombre », « Hosties noires »), Birago Diop (« Leurres et lueurs », « Les Contes d'Amadou Koumba »), David Diop (« Coups de pilon »), Mariama Bâ (« Une si longue lettre »), Cheikh Hamidou Kane (« L'Aventure ambiguë »), Sembène Ousmane (« Les Bouts de bois de Dieu », « Le Mandat »), Aminata Sow Fall (« La Grève des Bàttu »), Aimé Césaire (« Cahier d'un retour au pays natal ») aux côtés de Victor Hugo, Honoré de Balzac, Émile Zola, Charles Baudelaire, Albert Camus ou Molière prouve une culture vivante et maîtrisée. Attention toutefois à l'exactitude : les titres d'œuvres se soulignent sur une copie manuscrite (et s'écrivent en italique à l'imprimé), tandis que les titres de poèmes ou de chapitres se placent entre guillemets.",
+          "Lorsqu'on intègre une citation d'auteur, celle-ci doit être brève, exacte et grammaticalement fondue dans la phrase, puis commentée. Il vaut mieux reformuler fidèlement une scène précise — comme la détermination des femmes de Thiès marchant jusqu'à Dakar dans « Les Bouts de bois de Dieu » ou le dilemme intérieur de Samba Diallo déchiré entre le foyer ardent de Thierno et l'école nouvelle dans « L'Aventure ambiguë » — que d'inventer une fausse citation entre guillemets.",
+          "Entre les grandes parties, la transition joue le rôle d'articulation vitale. Une transition réussie comporte toujours deux mouvements : un bilan synthétique de la partie qui s'achève (« Ainsi, le roman apparaît-il comme un miroir fidèle des injustices sociales... ») suivi d'une relance interrogative ou concessive qui justifie la partie suivante (« Toutefois, réduire l'écriture romanesque à cette seule fonction documentaire ne risque-t-il pas d'occulter sa puissance esthétique et imaginaire ? »). À l'intérieur d'une même partie, les connecteurs logiques (d'abord, en outre, de plus, certes, cependant, en revanche, par conséquent) assurent la fluidité du raisonnement et guident le correcteur sans effort."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Structure type d'une introduction",
-            "contenu": "1. Accroche (contextualisation).\n2. Citation ou présentation du sujet.\n3. Problématique (questionnement sous forme interrogative).\n4. Annonce du plan (indications claires des axes)."
+            "titre": "La formule du paragraphe argumenté (I-E-E-B)",
+            "contenu": "I (Idée directrice) : Annoncer l'argument dès la première phrase.\nE (Explication) : Développer le mécanisme logique ou esthétique de cet argument.\nE (Exemple analysé) : Mobiliser une œuvre précise (auteur, titre, personnage, épisode ou citation courte) et montrer en quoi elle prouve l'idée.\nB (Bilan partiel) : Reformuler en une phrase ce que cet exemple apporte à la réponse globale."
           },
           {
-            "type": "REGLE",
-            "titre": "L'interdiction de la conclusion abrupte",
-            "contenu": "Ne jamais introduire d'argument nouveau ou d'exemple inédit dans la conclusion. Celle-ci doit clore le débat et non en ouvrir un autre sans l'avoir traité."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Banque de citations clés à mobiliser au Bac (Sénégal & France)",
+            "contenu": "- Victor Hugo (Les Contemplations) : « Insensé, qui crois que je ne suis pas toi ! » (universalité du lyrisme).\n- Stendhal (Le Rouge et le Noir) : « Un roman est un miroir qui se promène sur une grande route » (réalisme).\n- Aimé Césaire (Cahier d'un retour au pays natal) : « Ma bouche sera la bouche des malheurs qui n'ont point de bouche » (engagement).\n- Léopold Sédar Senghor : « La poésie ne doit pas périr. Car alors où serait l'espoir du monde ? » (humanisme poétique).\n- Mariama Bâ (Une si longue lettre) : « Les livres nous unissent » (pouvoir émancipateur de la lecture et de l'écriture)."
           }
         ],
-        "formules": [
-          "Introduction = Accroche -> Sujet -> Problématique -> Plan",
-          "Conclusion = Bilan des axes -> Réponse finale -> Ouverture"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "4. Rédiger l'introduction, la conclusion et maîtriser la gestion des 4 heures",
+        "explication_complete": [
+          "L'introduction et la conclusion sont les deux moments où l'attention du correcteur est maximale : l'introduction crée la première impression et fixe le cap de la copie ; la conclusion scelle la note finale en montrant que le candidat a mené sa démonstration à terme avec maîtrise. Toutes deux doivent être intégralement rédigées au brouillon avant d'être recopiées au propre, sans jamais être sacrifiées faute de temps.",
+          "L'introduction forme un seul paragraphe continu (environ 12 à 18 lignes) structuré en quatre mouvements enchaînés avec souplesse : 1) l'accroche, qui part d'un constat littéraire, historique ou culturel pertinent (éviter absolument les formules banales comme « Depuis la nuit des temps... » ou « De nos jours... ») ; 2) l'insertion du sujet, qui cite intégralement le libellé s'il est bref ou le reformule fidèlement s'il est long, en soulignant ses enjeux ; 3) la problématique, formulée sous forme d'une question centrale précise (ou de deux questions complémentaires) ; 4) l'annonce du plan, qui expose clairement les grandes étapes du devoir en évitant les tournures mécaniques (« Dans une première partie nous verrons... ») au profit de phrases élégantes (« Il conviendra d'abord d'examiner..., avant de montrer en quoi..., afin de dégager enfin... »).",
+          "La conclusion forme également un paragraphe dense (environ 10 à 12 lignes) en trois temps : 1) le bilan synthétique qui rappelle le cheminement accompli sans répéter mot pour mot le développement ; 2) la réponse claire, nuancée et définitive à la problématique posée en introduction ; 3) l'ouverture, qui élargit la réflexion vers une œuvre connexe, un autre genre artistique (cinéma de Sembène Ousmane, musique, théâtre) ou une question contemporaine pertinente, sans jamais lancer un nouveau sujet hors de propos ni introduire d'argument oublié.",
+          "Sur le plan pratique, la gestion des 4 heures d'épreuve au Baccalauréat obéit à une discipline rigoureuse : 25 minutes pour analyser le sujet et choisir la problématique ; 45 minutes pour bâtir le plan détaillé avec tous les arguments et exemples précis ; 20 minutes pour rédiger au brouillon l'introduction et la conclusion ; 2 heures 10 pour rédiger soigneusement au propre en sautant deux lignes entre l'introduction, les grandes parties et la conclusion, et une ligne entre les sous-parties ; enfin, 20 minutes impératives de relecture consacrée à l'orthographe, aux accords, à la ponctuation et à la propreté de la présentation."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Présentation matérielle et interdit des titres apparents",
+            "contenu": "En dissertation littéraire au Baccalauréat, on ne met JAMAIS de titres apparents (pas de « I. Thèse », pas de « Introduction », pas de puces). La structure doit apparaître visuellement par les alinéas et les sauts de lignes, et intellectuellement par la clarté des phrases d'accroche et des transitions."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Les 4 erreurs qui font chuter la note sous la moyenne",
+            "contenu": "1. Le hors-sujet ou le placage d'un cours appris par cœur sans lien avec la citation.\n2. L'absence d'exemples littéraires précis ou l'accumulation de titres non analysés.\n3. La conclusion bâclée ou absente par manque de gestion du temps.\n4. Une langue relâchée, l'usage abusif du « je » personnel ou des fautes d'orthographe répétées."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance du type de sujet",
-        "enonce": "Analysez les libellés suivants et indiquez s'il s'agit d'un sujet d'analyse, d'illustration ou de discussion : 1. 'Le roman est un miroir que l'on promène le long d'un chemin.' Discutez cette affirmation de Stendhal. 2. En vous appuyant sur vos lectures, analysez comment la poésie négro-africaine exprime la quête d'identité. 3. Pensez-vous que le théâtre tragique doive nécessairement se terminer par la mort du héros ?",
+        "titre": "Identifier la consigne et choisir le plan adéquat",
+        "enonce": "Pour chacun des trois sujets suivants, identifiez les mots-clés, le type de consigne et le type de plan le plus pertinent (dialectique, thématique ou analytique) en justifiant votre choix :\n1. « Le théâtre n'a d'autre but que de faire rire le spectateur pour lui faire oublier ses soucis quotidiens. » Discutez cette opinion.\n2. En vous appuyant sur les œuvres étudiées, montrez comment les écrivains africains représentent le conflit entre tradition et modernité.\n3. On constate aujourd'hui une baisse de la lecture de livres imprimés chez les lycéens au profit des écrans. Analysez ce phénomène et proposez des pistes pour redonner le goût de lire.",
         "corrige_etapes": [
-          "1. Le premier sujet invite à discuter une citation célèbre : c'est un sujet de discussion classique nécessitant un plan dialectique.",
-          "2. Le deuxième sujet demande d'analyser un procédé et un thème à travers un corpus : c'est un sujet d'analyse thématique et stylistique.",
-          "3. Le troisième sujet pose une question directe ouvrant sur un débat esthétique : c'est un sujet de discussion nécessitant l'examen des fonctions de la tragédie."
+          "Sujet 1 : Mots-clés = « théâtre », « n'a d'autre but que » (restriction forte), « faire rire », « oublier ses soucis ». Consigne = « Discutez ». Plan adapté = Plan dialectique : I. Le théâtre comme espace de divertissement et de comique libérateur (Molière, comédie satirique) ; II. Les limites de cette vision : le théâtre instruit, dénonce et émeut (tragédie, drame social, Aimé Césaire dans La Tragédie du roi Christophe) ; III. Synthèse : le rire lui-même est une arme critique (« Castigat ridendo mores », corriger les mœurs par le rire).",
+          "Sujet 2 : Mots-clés = « écrivains africains », « représentent », « conflit », « tradition », « modernité ». Consigne = « Montrez comment » (sujet d'analyse ouverte). Plan adapté = Plan thématique : I. L'attachement aux valeurs ancestrales et à la mémoire collective (Birago Diop, Senghor) ; II. Le choc de la modernité coloniale et postcoloniale sources de déchirement (Cheikh Hamidou Kane, L'Aventure ambiguë) ; III. La recherche d'une synthèse féconde et d'une modernité enracinée (Mariama Bâ, Une si longue lettre).",
+          "Sujet 3 : Mots-clés = « baisse de la lecture », « lycéens », « écrans », « pistes ». Consigne = « Analysez ce phénomène et proposez des pistes » (sujet de discussion socioculturelle). Plan adapté = Plan analytique : I. Constat nuancé de la mutation des pratiques de lecture chez les jeunes ; II. Les causes majeures (attrait des réseaux sociaux, coût des livres, déficit de bibliothèques de proximité) ; III. Des pistes concrètes (clubs de lecture scolaires, bibliothèques numériques, valorisation des auteurs locaux)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Rédaction d'une introduction complète",
-        "enonce": "Rédigez l'introduction complète (environ 15 lignes) du sujet suivant, proposé dans un lycée de Dakar : 'Certains pensent que la littérature africaine ne doit servir que de tribune politique pour éveiller les consciences. Qu'en pensez-vous ?'",
+        "type": "Application",
+        "titre": "Corriger et améliorer une transition entre deux parties",
+        "enonce": "Un élève de Terminale L a écrit la transition suivante entre sa thèse (la littérature engagée défend les opprimés) et son antithèse (la littérature vise aussi la beauté esthétique) : « Après avoir vu que la littérature est engagée, nous allons maintenant voir dans une deuxième partie qu'elle est aussi esthétique. »\n1. Relevez les deux défauts majeurs de cette transition.\n2. Proposez une réécriture fluide et élégante digne du Baccalauréat.",
         "corrige_etapes": [
-          "1. Accroche : Partir de la mission originelle des écrivains africains au lendemain des indépendances (la lutte contre l'aliénation).",
-          "2. Présentation du sujet : Exposer la vision utilitariste de la littérature selon laquelle l'art doit être au service de la cité.",
-          "3. Problématique : Se demander si la fonction politique et sociale de l'écriture n'étouffe pas sa dimension esthétique et universelle.",
-          "4. Annonce du plan : Montrer dans un premier temps la nécessité de l'engagement littéraire, puis nuancer en soulignant la primauté de la liberté esthétique de l'écrivain."
+          "1. Défauts relevés : d'une part, la formulation est lourde et scolaire (« Après avoir vu... nous allons maintenant voir dans une deuxième partie... ») ; d'autre part, il n'y a aucun lien logique ni aucun questionnement qui explique pourquoi l'on passe de l'engagement à l'esthétique.",
+          "2. Proposition de réécriture : « Ainsi, la littérature s'affirme-t-elle comme une tribune irremplaçable qui donne voix aux sans-voix et éclaire les combats historiques. Cependant, à vouloir réduire l'œuvre littéraire à sa seule utilité politique ou sociale, ne risque-t-on pas d'oublier que c'est d'abord par le travail de la langue, la puissance de l'imaginaire et la quête de la beauté qu'un texte traverse les siècles ? »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Élaboration d'un paragraphe argumenté",
-        "enonce": "Dans le cadre de la préparation au Baccalauréat littéraire, rédigez un paragraphe argumenté (environ 20 lignes) illustrant l'idée selon laquelle le roman d'analyse psychologique permet de sonder les profondeurs de l'âme humaine, en prenant appui sur une œuvre au programme (par exemple 'Une si longue lettre' de Mariama Bâ).",
+        "type": "Approfondissement",
+        "titre": "Rédiger un paragraphe argumenté complet (méthode I-E-E-B)",
+        "enonce": "Dans le cadre d'une dissertation sur le sujet : « Le roman est-il un instrument efficace pour dénoncer les dysfonctionnements de la société ? », rédigez un paragraphe argumenté complet (18 à 22 lignes) en appliquant la structure Idée directrice + Explication + Exemple littéraire analysé (sénégalais ou français) + Bilan partiel.",
         "corrige_etapes": [
-          "1. Énoncer l'idée directrice : Le roman épistolaire ou psychologique lève le voile sur les tourments intérieurs et la complexité des sentiments féminins face à l'épreuve du deuil et de la polygamie.",
-          "2. Apporter l'explication théorique : La forme épistolaire permet une plongée intime dans la conscience de la locutrice, Ramatoulaye.",
-          "3. Mobiliser l'exemple littéraire précis : Analyser la posture de Ramatoulaye écrivant à Aïssatou dans 'Une si longue lettre', consignant ses réflexions sur la solitude, la dignité et la condition de la femme sénégalaise moderne.",
-          "4. Conclure le paragraphe en montrant comment cette introspection dépasse le cas individuel pour atteindre une portée universelle."
+          "Étape 1 (Idée directrice) : En donnant chair à des personnages confrontés aux abus de pouvoir et aux inégalités, le roman rend visibles et sensibles les tares sociales que les discours officiels cherchent souvent à masquer.",
+          "Étape 2 (Explication) : Contrairement au traité théorique qui s'adresse à la seule raison abstraite, le récit romanesque mobilise l'émotion, l'ironie et l'identification. En suivant le parcours d'individus ordinaires broyés par un système injuste, le lecteur est amené à juger par lui-même l'hypocrisie des puissants.",
+          "Étape 3 (Exemple littéraire analysé) : C'est précisément la force de « La Grève des Bàttu » (1979) de la romancière sénégalaise Aminata Sow Fall. À travers le personnage de Mour Ndiaye, directeur de la Salubrité publique qui chasse brutalement les mendiants des rues de Dakar pour plaire aux touristes et obtenir le poste de vice-président, l'autrice dévoile le cynisme d'une élite opportuniste. Lorsque les mendiants, conduits par Salla Niang, décident de faire grève et privent les notables de l'aumône rituelle nécessaire à leurs sacrifices, la satire renverse les rapports de force et expose l'hypocrisie religieuse et politique de la bourgeoisie urbaine.",
+          "Étape 4 (Bilan partiel) : Par le biais de la fiction satirique, le roman ne se contente donc pas de refléter le réel : il en révèle les contradictions cachées et invite le lecteur à une prise de conscience citoyenne."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger une introduction défaillante",
+        "enonce": "Voici l'introduction rédigée par un candidat sur le sujet : « Lire des romans, est-ce fuir la réalité ou mieux la comprendre ? »\nTexte de l'élève : « Depuis la nuit des temps, les hommes aiment lire des livres. Aujourd'hui, beaucoup de gens disent que lire des romans fait fuir la réalité. Mais est-ce vrai ? Dans une première partie je vais dire que le roman fait rêver et dans une deuxième partie je vais dire qu'il explique la vie. »\n1. Identifiez quatre erreurs méthodologiques dans cette introduction.\n2. Rédigez une introduction corrigée conforme aux exigences du Bac.",
+        "corrige_etapes": [
+          "1. Erreurs identifiées : (a) Accroche cliché (« Depuis la nuit des temps ») ; (b) Reformulation imprécise et familière (« beaucoup de gens disent ») ; (c) Problématique trop pauvre et fermée (« Mais est-ce vrai ? ») ; (d) Annonce du plan scolaire et à la première personne (« Dans une première partie je vais dire... »).",
+          "2. Introduction modèle rédigée : « Genre protée par excellence, le roman n'a cessé, depuis son essor moderne, de susciter des jugements contradictoires : tantôt suspecté de détourner l'esprit vers des chimères, tantôt célébré comme le plus lucide des miroirs humains. C'est cette ambivalence fondamentale que pose la question de savoir si la lecture romanesque constitue une fuite hors du réel ou, au contraire, un moyen privilégié de le comprendre. Dès lors, comment une œuvre fondée sur la fiction et l'imaginaire peut-elle éclairer la vérité du monde sans nous en éloigner ? Pour répondre à cette interrogation, il conviendra d'abord d'examiner en quoi le roman offre une évasion salvatrice loin des pesanteurs du quotidien, avant de montrer qu'il demeure un puissant outil d'analyse psychologique et sociale, afin de souligner enfin que le détour par l'imaginaire est précisément la condition d'une compréhension plus profonde de la réalité. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac Sénégal (Série L) — Engagement et esthétique en littérature",
+        "enonce": "Sujet : Dans un entretien célèbre, un critique contemporain affirme : « L'écrivain africain n'a pas le droit de se réfugier dans le rêve ou la recherche de la beauté ; sa plume doit être exclusivement une arme au service des combats de son peuple. »\nEn vous appuyant sur vos lectures littéraires, discutez cette affirmation.\nTravail demandé : Rédigez intégralement l'analyse du sujet, l'introduction complète, le plan détaillé avec exemples précis, ainsi que la conclusion rédigée.",
+        "corrige_etapes": [
+          "1. Analyse du sujet : Mots-clés = « écrivain africain », « pas le droit », « rêve / beauté » (fonction esthétique et lyrique), « exclusivement » (terme restrictif central), « arme / combats de son peuple » (fonction engagée). Tension : Faut-il opposer l'utilité sociale de la littérature africaine à sa liberté esthétique ? Plan dialectique en 3 parties.",
+          "2. Introduction intégralement rédigée : « Née dans le creuset de l'histoire coloniale et des luttes d'émancipation, la littérature africaine d'expression française s'est très tôt imposée comme une parole de résistance et de dignité. C'est fort de cet héritage qu'un critique contemporain soutient que l'écrivain africain « n'a pas le droit de se réfugier dans le rêve ou la recherche de la beauté », sa plume devant servir « exclusivement » d'arme pour les combats de son peuple. Une telle exigence, aussi noble soit-elle, soulève toutefois un débat essentiel : la mission sociale et politique de l'écrivain africain doit-elle exclure la liberté créatrice et la quête esthétique ? Si l'histoire montre à quel point la littérature africaine a joué un rôle décisif dans l'éveil des consciences, il convient néanmoins de reconnaître que la réduire à un simple instrument de combat risquerait d'appauvrir sa richesse humaine et artistique ; nous verrons enfin que c'est précisément l'alliance de la beauté formelle et de l'engagement qui confère aux grandes œuvres leur portée universelle. »",
+          "3. Plan détaillé avec exemples : I. La légitimité historique et morale d'une littérature de combat — A. Dénoncer l'oppression coloniale et réhabiliter l'identité bafouée (David Diop, « Coups de pilon », poème « Afrique » ; Aimé Césaire, « Cahier d'un retour au pays natal »). B. Critiquer les dérives postcoloniales et défendre les droits humains (Sembène Ousmane, « Les Bouts de bois de Dieu » sur la grève du Dakar-Niger ; Mariama Bâ, « Une si longue lettre » sur la condition féminine ; Aminata Sow Fall, « La Grève des Bàttu »).\nII. Les limites d'une conception exclusivement utilitariste de l'écriture — A. Le risque de réduire l'œuvre à un tract idéologique éphémère qui disparaît avec l'actualité qui l'a fait naître. B. Le droit inaliénable de l'écrivain d'explorer l'intime, le rêve, le merveilleux et la beauté du monde (Birago Diop, « Les Contes d'Amadou Koumba » ; Léopold Sédar Senghor célébrant la nuit africaine et la féminité dans « Femme noire » ; l'universalité du lyrisme chez Baudelaire).\nIII. Synthèse : l'esthétique comme condition de la véritable efficacité de l'engagement — A. Une œuvre touche durablement les consciences parce qu'elle est portée par une langue puissante, des images neuves et un rythme singulier (le verset senghorien dans « Hosties noires » ; le tragique intériorisé de Samba Diallo dans « L'Aventure ambiguë » de Cheikh Hamidou Kane). B. L'écrivain sert le mieux son peuple en demeurant libre de créer des œuvres durables qui dialoguent avec toute l'humanité.",
+          "4. Conclusion intégralement rédigée : « Au terme de cette réflexion, il apparaît que l'affirmation du critique rend justement hommage à la vocation historique de la littérature africaine, qui a su accompagner les combats pour la liberté, la justice sociale et la dignité. Cependant, enfermer l'écrivain dans le seul rôle de militant et lui interdire le rêve ou la recherche esthétique serait méconnaître la nature profonde de l'art littéraire. Loin de s'opposer, engagement et beauté se renforcent mutuellement : c'est la force poétique d'un texte qui assure la survie et le rayonnement de son message. À l'heure où le cinéma africain, de Sembène Ousmane à Djibril Diop Mambéty, conjugue lui aussi regard critique et audace esthétique, la création artistique demeure avant tout un espace de liberté souveraine. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac Sénégal (Séries S & L) — Discussion sur le progrès numérique et le livre",
+        "enonce": "Sujet de discussion : « Avec l'essor d'Internet, des smartphones et de l'intelligence artificielle, le livre imprimé est condamné à disparaître et la lecture approfondie n'a plus d'avenir chez les jeunes générations. »\nPartagez-vous ce constat pessimiste ? Vous développerez une réflexion organisée appuyée sur des exemples précis tirés de votre culture et de l'actualité.\nTravail demandé : Rédigez l'introduction complète, le plan détaillé argumenté et la conclusion complète.",
+        "corrige_etapes": [
+          "1. Analyse du sujet : Sujet de discussion sur un enjeu culturel contemporain. Mots-clés = « Internet / smartphones / IA », « livre imprimé condamné à disparaître », « lecture approfondie n'a plus d'avenir ». Consigne = « Partagez-vous ce constat pessimiste ? » -> Plan dialectique.",
+          "2. Introduction rédigée : « L'entrée fulgurante du numérique, des smartphones et des outils d'intelligence artificielle dans le quotidien des lycéens, à Dakar comme partout dans le monde, bouleverse profondément notre rapport au savoir et à l'écrit. Devant la place croissante des écrans, certains observateurs estiment avec pessimisme que le livre imprimé est voué à disparaître et que la lecture longue n'a plus d'avenir chez les jeunes générations. Ce diagnostic alarmiste reflète-t-il une fatalité inéluctable, ou assistons-nous plutôt à une recomposition des pratiques de lecture où le papier et le numérique peuvent coexister ? Il conviendra d'abord de comprendre sur quels constats réels repose cette inquiétude, avant de montrer que le livre imprimé et la lecture approfondie conservent des atouts irremplaçables, afin d'envisager enfin une complémentarité féconde entre culture du livre et outils numériques. »",
+          "3. Plan détaillé : I. Les fondements du constat pessimiste : une concurrence réelle des écrans — A. La fragmentation de l'attention favorisée par les vidéos courtes et les notifications incessantes, qui rend plus ardu l'effort de concentration exigé par un roman long. B. L'accès immédiat aux résumés automatisés par l'IA, qui tente certains élèves de contourner la lecture intégrale des œuvres au programme.\nII. Les limites de cette prophétie : la vitalité persistante du livre et de la lecture — A. Le livre imprimé reste un objet affectif, durable et accessible sans électricité ni connexion Internet, un avantage décisif dans de nombreuses localités du Sénégal. B. Le renouveau des salons du livre (comme la FILDAK à Dakar), des clubs de lecture scolaires et de l'édition africaine contemporaine prouve l'appétit des jeunes pour les grandes histoires et la réflexion approfondie (succès des romanciers sénégalais contemporains, de Ken Bugul à Mohamed Mbougar Sarr).\nIII. Dépassement : vers une alliance intelligente entre numérique et lecture approfondie — A. Le numérique lui-même peut devenir un tremplin vers le livre (bibliothèques numériques, plateformes éducatives hors ligne, partage de coups de cœur littéraires sur les réseaux). B. L'école et la famille ont un rôle clé pour apprendre aux jeunes à utiliser l'IA comme un tuteur et non comme un substitut de la pensée personnelle.",
+          "4. Conclusion rédigée : « En définitive, si l'omniprésence des écrans et des technologies nouvelles fragilise effectivement le temps consacré à la lecture longue, annoncer la mort du livre imprimé relève d'un pessimisme excessif. De même que la télévision n'a pas tué le cinéma ni la radio, le numérique ne supprime pas le besoin humain d'habiter un texte lentement et en profondeur. L'enjeu de notre génération n'est donc pas de choisir entre le livre et l'écran, mais d'éduquer à un usage équilibré où la technologie élargit l'accès à la culture écrite. Comme le rappelait Mariama Bâ dans « Une si longue lettre », les livres demeurent une arme pacifique irremplaçable pour former des esprits libres et critiques. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel type de plan convient le mieux à un sujet de discussion ?",
+        "question": "Quelle est la principale différence entre une dissertation littéraire et un sujet de discussion au Baccalauréat ?",
         "options": [
-          "Un plan thématique en trois parties sans opposition",
-          "Un plan dialectique (thèse, antithèse, synthèse)",
-          "Un plan chronologique retraçant l'histoire littéraire",
-          "Un résumé linéaire du texte"
+          "La dissertation littéraire ne comporte pas de problématique.",
+          "La dissertation littéraire s’appuie prioritairement sur des œuvres littéraires, tandis que la discussion ouvre sur des enjeux socioculturels plus larges.",
+          "Le sujet de discussion interdit toute référence à des auteurs.",
+          "La dissertation littéraire s’écrit sous forme de dialogue."
         ],
         "correctIndex": 1,
-        "explanation": "Le sujet de discussion invite à examiner le pour et le contre d'une opinion, ce qui justifie l'emploi du plan dialectique."
+        "explanation": "Les deux exercices partagent la même rigueur argumentative, mais la dissertation littéraire mobilise avant tout la culture littéraire, alors que la discussion peut aussi intégrer des références historiques, sociales ou culturelles."
       },
       {
-        "question": "Que doit contenir impérativement l'introduction avant l'annonce du plan ?",
+        "question": "Pourquoi faut-il repérer les adverbes restrictifs (« seulement », « uniquement », « ne... que ») dans un libellé ?",
         "options": [
-          "La biographie complète de l'auteur de la citation",
-          "La correction de tous les exercices du devoir",
-          "La problématique sous forme de questionnement",
-          "Le résumé détaillé des œuvres lues"
+          "Pour les supprimer en recopiant la citation.",
+          "Parce qu’ils signalent le caractère excessif ou absolu d’une thèse et ouvrent la voie à la discussion.",
+          "Parce qu’ils imposent obligatoirement un plan analytique.",
+          "Parce qu’ils interdisent de nuancer le propos."
         ],
-        "correctIndex": 2,
-        "explanation": "La problématique est l'élément central de l'introduction qui pose le problème intellectuel à résoudre."
+        "correctIndex": 1,
+        "explanation": "Un terme restrictif rend souvent une affirmation trop exclusive ; c'est le levier idéal pour construire la problématique et l'antithèse."
       },
       {
-        "question": "Comment doit-on utiliser un exemple littéraire dans le corps du devoir ?",
+        "question": "Dans un plan dialectique, quel est le rôle véritable de la troisième partie (la synthèse) ?",
         "options": [
-          "Le citer en bloc sans explication",
-          "Le mentionner uniquement par son titre",
-          "L'analyser et l'expliquer en l'articulant à l'argument",
-          "Le recopier intégralement de mémoire"
+          "Répéter exactement les mêmes exemples que dans la première partie.",
+          "Contredire totalement la thèse et l’antithèse sans logique.",
+          "Dépasser l’opposition apparente en montrant comment les deux aspects s’articulent à un niveau supérieur.",
+          "Ajouter des citations oubliées en vrac."
         ],
         "correctIndex": 2,
-        "explanation": "L'exemple littéraire doit toujours être analysé pour prouver l'argument développé et non servir de simple décoration."
+        "explanation": "La synthèse n'est pas un compromis mou : elle résout la tension en formulant une perspective plus haute qui intègre la part de vérité de chaque partie."
       },
       {
-        "question": "Quelle est la fonction de la conclusion ?",
+        "question": "Quel plan convient le mieux au sujet : « Quelles sont les différentes fonctions du personnage de roman ? »",
         "options": [
-          "Introduire un argument inédit non traité",
-          "Critiquer sévèrement les auteurs cités",
-          "Dresser le bilan de la démonstration et ouvrir sur une perspective",
-          "S'excuser pour les fautes d'orthographe"
+          "Un plan thématique explorant plusieurs fonctions complémentaires.",
+          "Un plan chronologique siècle par siècle.",
+          "Un plan uniquement polémique.",
+          "Un résumé de deux romans."
         ],
-        "correctIndex": 2,
-        "explanation": "La conclusion résume les grands axes du devoir et propose une ouverture culturelle ou littéraire."
+        "correctIndex": 0,
+        "explanation": "La question ouverte « Quelles sont les différentes fonctions... » appelle un plan thématique organisé en axes progressifs."
       },
       {
-        "question": "Dans un sujet de discussion, quelle attitude le candidat doit-il adopter face à une citation provocante ?",
+        "question": "Comment doit-on présenter un titre d'œuvre complète sur une copie manuscrite du Baccalauréat ?",
         "options": [
-          "Une adhésion aveugle et laudative",
-          "Un rejet total et injurieux",
-          "Une analyse nuancée et critique",
-          "L'ignorer complètement et changer de sujet"
+          "Entre parenthèses uniquement.",
+          "En le soulignant soigneusement.",
+          "En majuscules sans accents.",
+          "Sans aucun signe distinctif."
         ],
-        "correctIndex": 2,
-        "explanation": "L'esprit critique au baccalauréat exige la nuance, l'examen des limites et le dépassement de la position initiale."
+        "correctIndex": 1,
+        "explanation": "Dans un devoir manuscrit, on souligne toujours les titres d'œuvres complètes (ex. : Une si longue lettre) et on met entre guillemets les titres de poèmes ou de chapitres."
+      },
+      {
+        "question": "Quels sont les quatre éléments constitutifs d'un paragraphe argumenté complet ?",
+        "options": [
+          "Titre, citation, résumé, ouverture.",
+          "Idée directrice, explication, exemple littéraire analysé, bilan partiel.",
+          "Accroche, problématique, plan, conclusion.",
+          "Biographie, date de naissance, titre, morale."
+        ],
+        "correctIndex": 1,
+        "explanation": "La structure I-E-E-B (Idée, Explication, Exemple analysé, Bilan) garantit des paragraphes démonstratifs, riches et structurés."
+      },
+      {
+        "question": "Quelle est la règle concernant les titres apparents (« I. Thèse », « Conclusion ») en dissertation littéraire ?",
+        "options": [
+          "Ils sont obligatoires et notés sur 2 points.",
+          "Ils sont proscrits : la structure doit ressortir par les alinéas, les sauts de lignes et les transitions.",
+          "Ils sont autorisés uniquement en série S.",
+          "Il faut les écrire au stylo rouge."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une dissertation littéraire est un texte continu et élégant ; on ne met jamais de titres apparents ni de listes à puces."
+      },
+      {
+        "question": "À quoi sert une phrase de transition entre la première et la deuxième grande partie ?",
+        "options": [
+          "À allonger artificiellement la copie.",
+          "À dresser le bilan de la partie achevée et à introduire logiquement la partie suivante.",
+          "À présenter l’auteur de la citation.",
+          "À remplacer la conclusion finale."
+        ],
+        "correctIndex": 1,
+        "explanation": "La transition assure la continuité logique : elle clôt un moment de la démonstration tout en justifiant l'ouverture du suivant."
+      },
+      {
+        "question": "Parmi ces accroches d'introduction, laquelle faut-il absolument éviter ?",
+        "options": [
+          "Partir d’un paradoxe littéraire précis.",
+          "Commencer par « Depuis la nuit des temps, les hommes écrivent des livres ».",
+          "Évoquer le contexte historique d’un mouvement littéraire.",
+          "S’appuyer sur une citation connexe éclairante."
+        ],
+        "correctIndex": 1,
+        "explanation": "Les formules clichés et trop vagues (« Depuis la nuit des temps », « De tout temps ») donnent immédiatement une impression de banalité au correcteur."
+      },
+      {
+        "question": "Quelle œuvre sénégalaise illustre particulièrement bien la satire sociale de l'hypocrisie des élites urbaines ?",
+        "options": [
+          "La Grève des Bàttu d’Aminata Sow Fall.",
+          "Les Contemplations de Victor Hugo.",
+          "Les Fleurs du mal de Charles Baudelaire.",
+          "Le Cid de Pierre Corneille."
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans La Grève des Bàttu (1979), Aminata Sow Fall met en scène la grève des mendiants face au cynisme du haut fonctionnaire Mour Ndiaye."
+      },
+      {
+        "question": "Que doit contenir impérativement la conclusion d'une dissertation ?",
+        "options": [
+          "Un nouvel argument oublié dans le développement.",
+          "Le bilan du raisonnement, la réponse claire à la problématique et une ouverture pertinente.",
+          "Une longue citation non commentée.",
+          "Une demande d’indulgence adressée au correcteur."
+        ],
+        "correctIndex": 1,
+        "explanation": "La conclusion clôt définitivement le débat par un bilan synthétique, une réponse nuancée à la problématique et une ouverture culturelle mesurée."
+      },
+      {
+        "question": "Quelle durée est recommandée pour la relecture finale sur une épreuve de 4 heures ?",
+        "options": [
+          "Aucune, il faut écrire jusqu’à la dernière seconde.",
+          "Environ 15 à 20 minutes dédiées à l’orthographe, la syntaxe et la ponctuation.",
+          "Une heure complète.",
+          "Deux minutes pour compter les pages."
+        ],
+        "correctIndex": 1,
+        "explanation": "Garder 15 à 20 minutes de relecture permet d'éliminer de nombreuses fautes d'inattention et de soigner la clarté de l'expression, critère majeur au Bac."
       }
     ],
     "fiche_memo": [
-      "L'analyse du libellé est l'étape fondatrice : repérer les mots-clés, les restrictions et les présupposés.",
-      "Le plan dialectique (thèse, antithèse, synthèse) est l'ossature privilégiée du sujet de discussion.",
-      "L'introduction suit une progression rigoureuse : accroche, sujet, problématique, annonce du plan.",
-      "Un paragraphe argumenté exige l'association étroite d'un argument théorique et d'un exemple littéraire analysé.",
-      "Les exemples doivent être précis (noms d'auteurs, titres d'œuvres, situations, personnages) et jamais approximatifs.",
-      "La conclusion récapitule les étapes du devoir et s'achève par une ouverture pertinente."
+      "Analyser le sujet 20 minutes au brouillon : isoler les mots-clés, repérer les adverbes restrictifs (« seulement », « ne... que ») et formuler une problématique précise.",
+      "Choisir le plan d'après la consigne : dialectique (discuter/examiner une thèse), thématique (explorer des fonctions/aspects), analytique (constat, causes, solutions).",
+      "Introduction en 4 temps (un seul paragraphe) : Accroche -> Insertion/reformulation du sujet -> Problématique -> Annonce fluide du plan.",
+      "Paragraphe argumenté (I-E-E-B) : Idée directrice + Explication + Exemple littéraire précis et analysé + Bilan partiel.",
+      "Croiser intelligemment les références africaines (Senghor, Birago Diop, David Diop, Mariama Bâ, Cheikh Hamidou Kane, Sembène Ousmane, Aminata Sow Fall, Césaire) et françaises (Hugo, Balzac, Zola, Baudelaire, Camus, Molière).",
+      "Soigner les transitions : bilan de la partie achevée + relance logique annonçant la partie suivante.",
+      "Présentation sans titres apparents : utiliser les alinéas et les sauts de lignes ; souligner les titres d'œuvres complètes.",
+      "Conclusion en 3 temps : Bilan synthétique -> Réponse claire à la problématique -> Ouverture pertinente (zéro nouvel argument)."
     ],
     "lexique": [
       {
-        "terme": "Dissertation",
-        "definition": "Exercice écrit qui consiste à traiter de manière méthodique et argumentée un sujet littéraire ou philosophique."
-      },
-      {
         "terme": "Problématique",
-        "definition": "Ensemble des questions posées par un sujet et qui orientent toute la démonstration du devoir."
+        "definition": "Question centrale qui révèle la tension, le paradoxe ou l'enjeu intellectuel d'un sujet et guide toute la démonstration."
       },
       {
         "terme": "Plan dialectique",
-        "definition": "Structure argumentative en trois temps consistant à exposer une thèse, à lui opposer une antithèse, puis à les dépasser dans une synthèse."
+        "definition": "Progression argumentative en trois mouvements : thèse (validité de l'opinion), antithèse (limites et nuances) et synthèse (dépassement)."
       },
       {
-        "terme": "Argument",
-        "definition": "Idée directrice ou raison avancée pour démontrer la valadité d'une thèse."
+        "terme": "Plan thématique",
+        "definition": "Organisation du devoir par grands domaines ou fonctions complémentaires répondant à une question ouverte."
+      },
+      {
+        "terme": "Plan analytique",
+        "definition": "Démarche fondée sur le constat d'un phénomène, l'examen de ses causes et l'analyse de ses conséquences ou solutions."
+      },
+      {
+        "terme": "Transition",
+        "definition": "Paragraphe ou phrase charnière reliant deux grandes parties en résumant l'acquis précédent et en ouvrant l'étape suivante."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Procédé argumentatif qui consiste à reconnaître partiellement la valeur d'un point de vue (« Certes... ») avant de le nuancer ou de le dépasser (« Toutefois... »)."
+      },
+      {
+        "terme": "Catalogue d’exemples",
+        "definition": "Défaut consistant à accumuler des titres d'œuvres ou des noms d'auteurs sans les analyser ni les relier précisément à l'argument."
+      },
+      {
+        "terme": "Hors-sujet",
+        "definition": "Erreur grave qui consiste à traiter un thème voisin ou à réciter un cours au lieu de répondre exactement à la question posée."
       },
       {
         "terme": "Ouverture",
-        "definition": "Dernière phrase de la conclusion qui élargit la perspective du sujet vers un horizon littéraire, philosophique ou culturel plus vaste."
+        "definition": "Dernière phrase de la conclusion élargissant la réflexion vers une œuvre connexe, un autre art ou un enjeu contemporain pertinent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Introduction",
+        "front": "Quelles sont les 4 étapes obligatoires d’une introduction de dissertation ?",
+        "back": "1. Accroche (mise en contexte sans cliché) ; 2. Insertion ou reformulation fidèle du sujet ; 3. Problématique ; 4. Annonce fluide du plan."
+      },
+      {
+        "tag": "Plans",
+        "front": "Quand choisir le plan dialectique plutôt que le plan thématique ?",
+        "back": "Le plan dialectique (thèse, antithèse, synthèse) s'impose face à une opinion discutable (« Discutez », « Pensez-vous que... »). Le plan thématique répond à une question ouverte (« Quelles sont les fonctions de... ? »)."
+      },
+      {
+        "tag": "Paragraphe",
+        "front": "Que signifie la structure I-E-E-B d’un paragraphe argumenté ?",
+        "back": "Idée directrice (argument) + Explication théorique + Exemple littéraire précis et analysé + Bilan partiel ramenant à la problématique."
+      },
+      {
+        "tag": "Transitions",
+        "front": "Quels sont les deux mouvements d’une transition réussie ?",
+        "back": "1. Bilan rapide de la partie qui vient de s'achever (« Ainsi... ») ; 2. Relance nuancée ou interrogative qui justifie la partie suivante (« Toutefois, ne convient-il pas... ? »)."
+      },
+      {
+        "tag": "Normes",
+        "front": "Comment distinguer un titre d’œuvre complète d’un titre de poème sur une copie manuscrite ?",
+        "back": "On souligne les titres d'œuvres complètes (ex. : Chants d'ombre) et on place entre guillemets les titres de poèmes ou chapitres (ex. : « Femme noire »)."
+      },
+      {
+        "tag": "Conclusion",
+        "front": "Qu’est-il strictement interdit de faire dans la conclusion d’une dissertation ?",
+        "back": "Introduire un nouvel argument non traité dans le développement ou relancer un débat contradictoire qui annule la démonstration."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Méthodologie approfondie de la dissertation littéraire et du sujet de discussion au baccalauréat, de l'analyse du libellé à la rédaction de la conclusion."
+    }
   },
   {
     "id": "tle-fr-12-commentaire-compose",
@@ -38702,265 +41120,438 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 12,
     "titre_chapitre": "Commentaire suivi et commentaire composé",
     "duree_heures": 4,
+    "partie": "Partie III — Méthodologie des épreuves du Baccalauréat",
+    "resume_court": "Méthodologie complète du commentaire littéraire au Baccalauréat sénégalais (séries L et S) : distinction entre commentaire composé et commentaire suivi (linéaire), construction de la problématique et des axes de lecture, maîtrise des procédés stylistiques (énonciation, champs lexicaux, figures, registres, versification), fusion fond-forme sans paraphrase ni catalogue, et modèles rédigés sur des textes africains et français.",
     "objectifs_pedagogiques": [
-      "Distinguer le commentaire suivi de la progression linéaire et le commentaire composé à plan thématique.",
-      "Formuler un projet de lecture pertinent après un repérage rigoureux des procédés stylistiques et rhétoriques.",
-      "Fusionner constamment l'analyse du fond (le sens) et de la forme (les procédés) dans chaque sous-partie.",
-      "Éviter les écueils majeurs de la paraphrase et du catalogue stylistique."
+      "Distinguer rigoureusement le commentaire composé (plan thématique en axes) et le commentaire suivi (analyse linéaire respectant le mouvement du texte).",
+      "Élaborer un projet de lecture et une problématique singulière à partir d’une lecture analytique outillée du texte.",
+      "Identifier et interpréter avec justesse les procédés stylistiques, grammaticaux, lexicaux et prosodiques en fusionnant constamment le fond et la forme.",
+      "Construire des paragraphes analytiques cohérents en évitant les deux écueils majeurs : la paraphrase et le catalogue stylistique.",
+      "Rédiger une introduction complète, des transitions fluides et une conclusion ouverte conformes aux attentes du Baccalauréat."
     ],
     "prerequis": [
-      "Maîtrise des figures de style fondamentales et des registres littéraires.",
-      "Capacité à structurer une argumentation écrite selon les normes de la dissertation.",
-      "Connaissance des genres littéraires (poésie, roman, théâtre, essai)."
+      "Connaissance des principales figures de style (analogie, opposition, amplification, atténuation) et des registres littéraires.",
+      "Notions de versification (mètres, rimes, rythmes, verset) et de narratologie (points de vue, discours rapportés).",
+      "Maîtrise de la rédaction structurée (introduction, développement, transitions, conclusion)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la différence fondamentale d'organisation entre le commentaire composé et le commentaire suivi ?",
+        "options": [
+          "Le commentaire composé ne cite jamais le texte, contrairement au commentaire suivi.",
+          "Le commentaire composé regroupe les analyses par axes thématiques, tandis que le commentaire suivi étudie le texte mouvement par mouvement dans son ordre linéaire.",
+          "Le commentaire suivi est réservé uniquement à la poésie.",
+          "Le commentaire composé ne nécessite pas de problématique."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le commentaire composé réorganise les observations autour de deux ou trois grands axes de lecture ; le commentaire suivi (ou linéaire) accompagne pas à pas la progression interne du texte."
+      },
+      {
+        "question": "Pourquoi la paraphrase est-elle lourdement sanctionnée au Baccalauréat ?",
+        "options": [
+          "Parce qu’elle utilise trop de termes techniques de grammaire.",
+          "Parce qu’elle se contente de redire le contenu du texte avec d’autres mots sans expliquer comment le sens est construit.",
+          "Parce qu’elle oblige à citer trop de vers.",
+          "Parce qu’elle est réservée à la dissertation."
+        ],
+        "correctIndex": 1,
+        "explanation": "Commenter un texte, ce n'est pas le raconter ou le traduire en français courant : c'est montrer comment les choix formels de l'auteur produisent un sens et un effet sur le lecteur."
+      },
+      {
+        "question": "Dans un paragraphe de commentaire composé, quel enchaînement garantit la fusion du fond et de la forme ?",
+        "options": [
+          "Une longue citation suivie d’un point final.",
+          "Idée interprétative + Citation brève intégrée + Identification du procédé + Effet de sens produit.",
+          "Une liste de cinq figures de style sans citation.",
+          "Un résumé biographique de l’auteur."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'unité d'analyse repose toujours sur le lien indissociable entre une idée de sens, une citation précise, le procédé observé et son effet interprétatif."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Commentaire composé versus commentaire suivi : fondements et choix méthodologiques",
+        "titre": "1. Commentaire composé et commentaire suivi : deux démarches complémentaires",
         "explication_complete": [
-          "L'exercice du commentaire littéraire en classe de terminale se scinde traditionnellement en deux approches distinctes : le commentaire suivi et le commentaire composé. Le choix de l'une ou l'autre méthode dépend de la nature du texte proposé à l'étude et des intentions du candidat, bien que l'épreuve du baccalauréat privilégie très largement le commentaire composé.",
-          "Le commentaire suivi, que l'on nomme également linéaire, épouse fidèlement le mouvement du texte de l'introduction à la conclusion. Il s'attache à suivre la progression logique et chronologique des strophes, des paragraphes ou des répliques. Cette méthode s'avère particulièrement pertinente pour les textes argumentatifs ou narratifs où l'évolution de la pensée ou de l'action suit un fil d'Ariane qu'il convient de restituer pas à pas.",
-          "À l'inverse, le commentaire composé organise la réflexion autour d'un plan thématique. Loin de respecter l'ordre linéaire du texte, il regroupe les observations selon deux ou trois axes directeurs qui répondent à une problématique globale. Chaque axe éclaire le texte sous un angle spécifique, obligeant le correcteur à constater une synthèse des faits textuels. Cette démarche exige une maîtrise parfaite de la structure textuelle afin d'éviter le morcellement injustifié des citations."
+          "Au Baccalauréat sénégalais, le deuxième sujet au choix est le commentaire de texte littéraire (poème, extrait de roman, scène de théâtre ou essai). La consigne précise souvent : « Vous ferez de ce texte un commentaire suivi ou composé ». Savoir distinguer ces deux méthodes et choisir la plus efficace selon le texte proposé est un atout décisif pour obtenir une excellente note.",
+          "Le commentaire composé est la démarche reine à l'écrit du Baccalauréat. Il repose sur un plan synthétique et thématique composé de deux ou trois grands axes de lecture (eux-mêmes divisés en deux ou trois sous-parties). Plutôt que de suivre le texte ligne par ligne, le candidat rassemble les éléments disséminés dans l'ensemble de l'extrait qui concourent à un même effet ou à un même enjeu. Par exemple, dans un poème de Léopold Sédar Senghor ou de Birago Diop où des images, des sonorités et des thèmes se répondent de la première à la dernière strophe, le commentaire composé permet de faire ressortir l'architecture profonde et la cohérence symbolique du texte.",
+          "Le commentaire suivi — également appelé commentaire linéaire — respecte quant à lui la progression chronologique et logique de l'extrait. Attention : il ne s'agit jamais d'expliquer le texte phrase par phrase de manière mécanique ! Le candidat commence par découper le passage en deux, trois ou quatre grands mouvements cohérents (par exemple : I. Une exposition paisible, vers 1 à 6 ; II. La rupture dramatique, vers 7 à 14 ; III. L'exhortation finale, vers 15 à 20), puis analyse chaque mouvement en croisant fond et forme. Cette approche se révèle particulièrement judicieuse pour un texte narratif marqué par une forte progression dramatique, une tirade théâtrale qui évolue d'un sentiment à un autre, ou un texte argumentatif structuré en étapes serrées.",
+          "Quel que soit le choix retenu, les exigences de fond demeurent identiques : les deux exercices imposent une introduction complète avec problématique, une analyse précise des procédés d'écriture, un refus absolu de la paraphrase, des transitions soignées entre les parties et une conclusion dressant le bilan de la lecture."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Règle d'or du choix de la méthode",
-            "contenu": "Le candidat opte pour le commentaire composé par défaut, sauf si la consigne explicite du sujet impose le commentaire suivi ou si la structure du texte (comme un plaidoyer argumentatif serré) rend la linéarité indispensable à la compréhension."
+            "titre": "Comment choisir entre commentaire composé et suivi le jour du Bac ?",
+            "contenu": "Privilégiez le commentaire composé dès que le texte présente des thèmes transversaux, des réseaux d'images récurrents ou plusieurs niveaux de lecture (poésie lyrique/engagée, portrait romanesque, scène satirique). Choisissez le commentaire suivi si le texte repose sur une progression dramatique ou argumentative très nette qu'un découpage thématique risquerait de briser."
           },
           {
-            "type": "METHODE",
-            "titre": "Construction du plan thématique pour le commentaire composé",
-            "contenu": "Un plan de commentaire composé comporte impérativement deux ou trois axes. Chaque axe se divise en deux ou trois sous-parties. Chaque sous-partie s'articule autour d'une idée directrice, d'une citation précise et d'une analyse stylistique croisée."
+            "type": "ATTENTION",
+            "titre": "Ne jamais mélanger les deux méthodes",
+            "contenu": "Une erreur fréquente consiste à annoncer un commentaire composé puis à commenter la strophe 1 dans l'axe I, la strophe 2 dans l'axe II et la strophe 3 dans l'axe III. Un axe composé doit impérativement traverser l'ensemble du texte et mobiliser des citations issues de différents endroits de l'extrait."
           }
         ],
-        "formules": [
-          "Axe = Idée directrice + Procédés dominants + Effet de sens"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. La problématique et le projet de lecture : le cœur de l'exercice",
+        "titre": "2. Construire la problématique et bâtir des axes de lecture progressifs",
         "explication_complete": [
-          "Qu'il soit suivi ou composé, le commentaire ne saurait être une simple récitation de connaissances théoriques ou une suite de remarques éparses. Il doit répondre à une problématique rigoureuse, c'est-à-dire une question centrale qui soulève les tensions, les paradoxes ou la singularité esthétique et idéologique du texte soumis.",
-          "La formulation de la problématique découle directement du projet de lecture. Ce dernier est élaboré lors de la phase de brouillon grâce à un repérage méthodique des particularités lexicales, grammaticales, syntaxiques et rhétoriques. Le candidat doit se demander non seulement ce que le texte dit, mais surtout comment il le dit pour produire un effet précis sur le lecteur.",
-          "Ainsi, la fusion du fond et de la forme devient une exigence impérative. Une analyse de contenu isolée de ses outils formels se réduit à de la paraphrase ; une accumulation de figures de style sans finalité argumentative se transforme en un catalogue stérile."
+          "Avant de rédiger la moindre ligne, le candidat doit consacrer une heure environ à l'exploration approfondie du texte. Cette phase commence par une lecture attentive du paratexte (auteur, titre de l'œuvre, date de publication, genre, éventuelle note introductive), suivie de deux ou trois lectures crayon en main. On note d'abord ses premières impressions de lecteur : quelle émotion domine ? Quelle est la tonalité (lyrique, tragique, satirique, épique, pathétique, ironique) ? Y a-t-il une tension, un contraste ou une évolution au fil du passage ?",
+          "De cette observation naît la problématique (ou projet de lecture). Une bonne problématique ne se contente pas d'être vague (« Comment l'auteur parle-t-il de la nature ? ») ; elle met au jour la singularité du texte et l'articulation entre un thème et une écriture. Par exemple, devant un extrait des « Bouts de bois de Dieu » de Sembène Ousmane décrivant la marche des femmes de Thiès vers Dakar, on formulera : « Comment le romancier transforme-t-il une marche de protestation ouvrière en une véritable épopée collective qui consacre l'émancipation des femmes africaines ? »",
+          "Les axes de lecture (deux axes développés ou trois axes équilibrés) répondent directement à cette problématique selon une logique d'approfondissement : on va toujours du plus visible au plus profond, du descriptif au symbolique, du particulier à l'universel. Ainsi, dans l'exemple précédent : Axe I. Le récit réaliste d'une épreuve physique et sociale (la chaleur, la faim, la tension face aux forces de l'ordre) ; Axe II. La transfiguration épique et symbolique des marcheuses en héroïnes de la liberté. Chaque axe se divise lui-même en deux ou trois sous-parties clairement hiérarchisées.",
+          "Pour éviter les axes « tiroirs » (un axe sur le fond et un axe sur la forme, ce qui est une faute méthodologique grave), chaque axe et chaque sous-partie doivent associer une idée de sens à des procédés d'écriture précis. On ne fait jamais un I sur « les thèmes » et un II sur « les figures de style » : le style sert le sens à chaque ligne du devoir."
         ],
         "encadres": [
           {
-            "type": "ATTENTION",
-            "titre": "Piège de la problématique plaquée",
-            "contenu": "Ne choisissez jamais une problématique passe-partout du type 'En quoi ce texte est-il beau ?'. La problématique doit être intrinsèquement liée au texte et annoncer la couleur des axes retenus pour y répondre."
+            "type": "METHODE",
+            "titre": "La grille d’analyse au brouillon en 5 entrées",
+            "contenu": "Pour ne rien manquer lors de l'analyse au brouillon, interrogez systématiquement le texte selon 5 angles :\n1. Énonciation : qui parle à qui ? Pronoms (je/tu/nous/ils), temps verbaux, modalisateurs.\n2. Lexique : champs lexicaux dominants, connotations mélioratives ou péjoratives, niveaux de langue.\n3. Syntaxe et rythme : phrases longues/courtes, ponctuation expressive, parallélismes, anaphores.\n4. Figures de style et images : métaphores, comparaisons, antithèses, hyperboles, ironie, personnifications.\n5. Spécificités du genre : versification et sonorités (poésie), focalisation et narration (roman), didascalies et stichomythie (théâtre)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Exemple de formulation de problématique",
-            "contenu": "Face à un poème engagé de Léopold Sédar Senghor célébrant la terre natale, la problématique peut être la suivante : 'Comment le poète parvient-il à transfigurer la douleur de l'exil en un chant fusionnel de reconquête identitaire à travers l'alliance du rythme incantatoire et de la mémoire sénégalaise ?'"
+            "titre": "Du constat brut au plan composé (poème « Afrique » de David Diop)",
+            "contenu": "Problématique : Comment David Diop fait-il de son poème un chant à la fois douloureux et prophétique qui transforme la mémoire de l'oppression en promesse de renaissance ?\n- Axe I : Une Afrique meurtrie par l'histoire coloniale (1. L'évocation fière d'une Afrique ancestrale et mythique ; 2. La violence brutale de l'humiliation et de l'esclavage traduite par un lexique sanglant et des rythmes heurtés).\n- Axe II : Le surgissement d'une Afrique debout et victorieuse (1. L'apostrophe lyrique et la personnification d'un continent indomptable ; 2. La métaphore finale de l'arbre jeune et splendide annonçant la liberté reconquise)."
           }
         ],
-        "formules": [
-          "Problématique = Tension interne + Spécificité textuelle + Orientation de lecture"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Éviter les deux grands écueils : la paraphrase et le catalogue stylistique",
+        "titre": "3. Maîtriser les procédés stylistiques et réussir la fusion fond-forme",
         "explication_complete": [
-          "L'évaluation des copies de baccalauréat révèle de manière récurrente deux défauts majeurs qui pénalisent lourdement les candidats : la paraphrase et le catalogue stylistique.",
-          "La paraphrase consiste à redire le texte avec d'autres mots, plus simples ou plus longs, sans apporter d'explication critique ni d'analyse formelle. Le correcteur a alors l'impression de lire un résumé redondant. Pour conjurer ce travers, chaque citation doit être immédiatement suivie de l'identification du procédé et de son interprétation thématisée.",
-          "Le catalogue stylistique, quant à lui, pèche par excès inverse. Le candidat repère consciencieusement des figures de style (métaphores, anaphores, hyperbole), mais les énumère les unes après les autres sans jamais expliquer leur rôle dans la construction du sens global. L'analyse se résume à une nomenclature grammaticale stérile."
+          "La réussite d'un commentaire littéraire repose sur une règle d'or : la fusion permanente du fond (le sens, les idées, les émotions) et de la forme (les outils linguistiques et littéraires employés par l'auteur). Cette fusion permet d'échapper simultanément aux deux écueils qui plombent la majorité des copies du Baccalauréat : la paraphrase (qui ne parle que du fond sans outils d'analyse) et le catalogue stylistique (qui aligne des étiquettes techniques sans interpréter leur effet).",
+          "Pour réussir chaque paragraphe d'analyse, le candidat applique le triptyque analytique : 1) formuler une idée interprétative précise rattachée à la sous-partie ; 2) justifier cette idée par une ou plusieurs citations brèves, exactes, encadrées de guillemets et intégrées dans la syntaxe de la phrase (en indiquant si possible le numéro du vers ou de la ligne) ; 3) nommer avec justesse le procédé observé (champ lexical, métaphore filée, antithèse, rythme ternaire, enjambement, focalisation interne, imparfait duratif, allitération) et expliquer immédiatement l'effet qu'il produit sur le sens et la sensibilité du lecteur.",
+          "Il est essentiel de ne jamais surestimer un procédé isolé : une analyse convaincante croise plusieurs indices convergents. Par exemple, dans « Une si longue lettre » de Mariama Bâ, la solitude de Ramatoulaye durant la période de réclusion du deuil (mirasse) ne se lit pas seulement dans le mot « solitude » ; elle se révèle dans l'association du champ lexical du silence et des murs clos, de l'usage des phrases nominales brèves qui miment l'accablement, et de l'adresse épistolaire constante à Aïssatou qui fait de la lettre un exutoire vital.",
+          "De même, en poésie, l'étude des sonorités (assonances et allitérations) et de la versification (alexandrin classique, vers libre, verset ample hérité du tam-tam chez Senghor, césure, rejet) ne vaut que si elle éclaire le sens : une allitération en occlusives [k], [t], [p] n'a d'intérêt que si elle renforce concrètement la brutalité d'une scène de violence ou le martèlement d'une révolte ; un verset long et rythmé chez Senghor traduit le souffle solennel de la célébration et de la prière."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La règle du triptyque analytique",
-            "contenu": "Chaque paragraphe argumentatif du commentaire doit obéir à l'enchaînement strict : Affirmation de l'idée (fond) + Citation précise encadrée de guillemets + Analyse du procédé formel et de son effet (forme)."
+            "titre": "Les verbes d’analyse pour bannir la paraphrase",
+            "contenu": "Remplacez les verbes plats (« l'auteur dit que », « l'auteur parle de », « on voit que ») par des verbes analytiques précis : suggère, met en relief, dramatise, amplifie, ironise sur, subvertit, transfigure, met en scène, souligne, dénonce, traduit, crée un effet de contraste."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Transformation d’une paraphrase en analyse fond-forme",
+            "contenu": "Paraphrase à proscrire : « Dans ce vers, Birago Diop dit que les morts sont toujours là dans le vent et dans le feu, qu'ils ne sont pas vraiment partis. »\nAnalyse réussie : « Par le paradoxe saisissant du refrain « Les morts ne sont pas morts », immédiatement relayé par l'anaphore incantatoire « Ils sont dans... » associée aux éléments naturels (« le vent », « le feu », « l'eau »), Birago Diop inscrit la présence des ancêtres au cœur même du cosmos. La répétition rythmique confère au poème une valeur quasi liturgique qui abolit la frontière occidentale entre vie et mort. »"
           }
         ],
-        "formules": [
-          "Argumentation valide = Idée + Citation + Analyse stylistique"
-        ]
+        "formules": []
       },
       {
-        "titre": "4. La rédaction et la mise en page de l'épreuve",
+        "titre": "4. Rédiger le commentaire : introduction, transitions, conclusion et gestion du temps",
         "explication_complete": [
-          "La dernière étape de la maîtrise du commentaire réside dans la mise en forme rédactionnelle. L'introduction se compose de quatre mouvements obligatoires : l'amorce (situation historique, culturelle ou littéraire), la présentation de l'auteur et de l'œuvre, la citation ou la délimitation du texte, et enfin l'annonce du plan.",
-          "Les transitions entre les parties et les sous-parties jouent un rôle de charnière indispensable. Elles permettent de faire le bilan de ce qui vient d'être démontré tout en ouvrant l'horizon sur l'argument qui va suivre.",
-          "La conclusion dresse le bilan synthétique des acquis de la démonstration et propose une ouverture culturelle ou littéraire pertinente vers une autre œuvre ou un autre auteur partageant des préoccupations analogues."
+          "La mise en rédaction du commentaire obéit à des codes précis qui garantissent la clarté et l'élégance de la copie. L'introduction forme un paragraphe unique en quatre temps : 1) une amorce qui situe le courant littéraire, le thème ou le contexte historique de l'œuvre ; 2) la présentation précise de l'auteur, du titre souligné de l'œuvre, de la date de publication et de la situation de l'extrait (sujet principal du passage) ; 3) la formulation de la problématique sous forme d'une question claire ; 4) l'annonce fluide des grands axes du commentaire composé (ou des grands mouvements du commentaire suivi).",
+          "Dans le développement, la mise en page doit rendre la structure immédiatement lisible sans recourir à des titres apparents ni à des listes à puces. On saute deux lignes après l'introduction, entre chaque grand axe et avant la conclusion ; on va simplement à la ligne avec un alinéa entre les sous-parties. Chaque grand axe s'ouvre par une phrase chapeau qui annonce son orientation générale et se clôt par une transition bilan-relance qui fait le point sur ce qui vient d'être démontré tout en ouvrant naturellement vers l'axe suivant.",
+          "La conclusion, rédigée en un paragraphe soigné, comporte trois étapes indissociables : 1) le bilan synthétique qui rassemble les acquis des différents axes sans se répéter lourdement ; 2) la réponse nette et nuancée à la problématique initiale, en soulignant l'intérêt esthétique et humain de l'extrait ; 3) l'ouverture, qui rapproche pertinemment le texte étudié d'un autre passage de la même œuvre, d'une œuvre d'un autre auteur partageant la même thématique ou d'une autre forme artistique.",
+          "Sur les 4 heures imparties au Baccalauréat, une répartition équilibrée sécurise la copie : 1 heure 15 pour lire le texte, l'annoter selon la grille en 5 entrées, formuler la problématique et bâtir le plan détaillé avec toutes les citations ; 20 minutes pour rédiger l'introduction et la conclusion au brouillon ; 2 heures 05 pour rédiger le développement au propre avec rigueur et fluidité ; enfin, 20 minutes de relecture attentive dédiée à l'exactitude des citations, à l'orthographe et à la correction syntaxique."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Protocole de rédaction de l'introduction",
-            "contenu": "1. Amorce générale. 2. Auteur, œuvre, date. 3. Problématique explicite. 4. Annonce claire des axes du plan."
+            "titre": "Comment citer correctement un texte dans un commentaire ?",
+            "contenu": "- Citez de courts segments significatifs (un mot, un groupe nominal, un hémistiche, une phrase brève) plutôt que des blocs de cinq lignes.\n- Intégrez la citation dans la grammaire de votre phrase.\n- Utilisez la barre oblique (/) pour signaler un passage à la ligne entre deux vers.\n- Utilisez les crochets [...] si vous supprimez un fragment non indispensable au milieu d'une citation."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Pièges classiques de la conclusion de commentaire",
+            "contenu": "Évitez les ouvertures artificielles qui n'ont aucun lien avec le texte, ainsi que les jugements subjectifs naïfs (« Ce texte m'a beaucoup plu car il est très beau »). Préférez une appréciation littéraire objective mettant en valeur la portée esthétique et universelle de la page étudiée."
           }
         ],
-        "formules": [
-          "Introduction = Amorce + Auteur/Œuvre + Problématique + Plan"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Distinction des méthodes et repérage des axes",
-        "enonce": "Soit un poème de Birago Diop évoquant la voix des ancêtres. Proposez deux axes directeurs pour un commentaire composé et justifiez pourquoi le commentaire suivi conviendrait moins à ce texte lyrique et symbolique.",
+        "titre": "Identifier les procédés stylistiques et leur effet de sens",
+        "enonce": "Pour chacun des trois courts extraits ci-dessous, nommez précisément le ou les procédés d'écriture employés, puis rédigez une phrase d'interprétation reliant forme et sens :\n1. « Femme nue, femme noire / Vêtue de ta couleur qui est vie, de ta forme qui est beauté ! » (Léopold Sédar Senghor, Chants d'ombre)\n2. « L'Afrique que chantait ma grand-mère / Sur les bords du fleuve lointain / Je ne t'ai jamais connue / Mais mon regard est plein de ton sang » (David Diop, Coups de pilon)\n3. « Le soleil tapait dur sur les tôles ondulées ; la poussière rouge étouffait les gorges et brûlait les paupières. » (phrase narrative réaliste)",
         "corrige_etapes": [
-          "Étape 1 : Analyser la nature du texte. Le poème est ancré dans la cosmogonie négro-africaine et utilise des symboles récurrents (le vent, le feu, les morts qui ne sont pas morts).",
-          "Étape 2 : Écarter le commentaire suivi si la progression n'est pas narrative mais circulaire et incantatoire.",
-          "Étape 3 : Proposer l'Axe 1 : Une présence invisible mais agissante des ancêtres dans le quotidien. Axe 2 : Le poète en tant que héraut et gardien de la mémoire collective.",
-          "Étape 4 : Conclure sur la pertinence du plan thématique pour embrasser la portée philosophique du texte."
+          "1. Procédés : apostrophe lyrique, anaphore (« Femme »), parallélisme de construction (« de ta couleur qui est vie, de ta forme qui est beauté »), antithèse/oxymore implicite (« nue » / « Vêtue de ta couleur »), ponctuation exclamative. Effet : le poète célèbre la beauté africaine sur un ton d'hymne solennel, faisant de la peau noire un vêtement royal et un principe de vie.",
+          "2. Procédés : apostrophe à l'Afrique personnifiée (« Je ne t'ai jamais connue »), opposition marquée par « Mais », métaphore puissante « mon regard est plein de ton sang ». Effet : malgré l'éloignement géographique et l'exil, le poète affirme une filiation charnelle, viscérale et douloureuse avec le continent africain.",
+          "3. Procédés : personnifications (« tapait », « étouffait », « brûlait »), champ lexical de la chaleur agressive et de la souffrance physique, rythme binaire équilibré. Effet : le décor cesse d'être passif pour devenir un adversaire hostile qui accentue le réalisme éprouvant de la scène."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Éradication de la paraphrase",
-        "enonce": "Transformez la phrase paraphrasée suivante en une analyse stylistique rigoureuse : 'L'auteur montre que le personnage souffre beaucoup car il pleure sans s'arrêter dans sa chambre sombre.'",
+        "titre": "Éliminer la paraphrase et le catalogue stylistique",
+        "enonce": "Voici deux phrases extraites de copies d'élèves. Indiquez pour chacune s'il s'agit de paraphrase ou de catalogue stylistique, puis réécrivez-les en fusionnant fond et forme :\nA. « Dans ce passage, l'auteur utilise une métaphore, une hyperbole, un champ lexical de la nuit et une allitération en [s]. »\nB. « Le personnage de Samba Diallo est très triste parce qu'il se sent partagé entre sa culture traditionnelle et l'école française, et il ne sait plus qui il est. »",
         "corrige_etapes": [
-          "Étape 1 : Identifier le défaut. La phrase reformule simplement le texte sans nommer aucun procédé littéraire.",
-          "Étape 2 : Rechercher les procédés potentiels (lexique de la douleur, hyperbole, allitérations en sifflantes, champ lexical de l'obscurité).",
-          "Étape 3 : Rédiger l'analyse corrigée : 'L'expression de la souffrance intime se traduit par l'accumulation de termes doloristes associés au champ lexical du renfermement, traduisant l'enfermement psychologique du protagoniste.'"
+          "Phrase A — Défaut : catalogue stylistique (énumération sèche d'outils sans aucune citation ni interprétation). Réécriture : « À travers le champ lexical de l'ombre, amplifié par une métaphore nocturne et une allitération sifflante en [s], le poète crée une atmosphère inquiétante qui traduit le trouble intérieur du locuteur. »",
+          "Phrase B — Défaut : paraphrase (résumé psychologique banal sans aucun appui textuel ni analyse formelle). Réécriture : « Le déchirement identitaire de Samba Diallo se manifeste par la multiplication des antithèses opposant le « foyer ardent » à « l'école nouvelle », tandis que les interrogations rhétoriques soulignent son vertige existentiel. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Élaboration d'une problématique à partir d'un extrait théâtral",
-        "enonce": "Dans une scène de comédie satirique se déroulant à Dakar, un notable critique l'hypocrisie de son entourage. Formulez une problématique pertinente et dressez le plan détaillé en deux axes du commentaire composé correspondant.",
+        "titre": "Construire une problématique et un plan composé à partir d’un extrait poétique",
+        "enonce": "On vous propose d'étudier un poème de Birago Diop extrait de « Leurres et lueurs » (« Souffles ») dans lequel le poète invite l'homme à écouter plus souvent « les choses que les êtres » parce que « les morts ne sont pas morts » et se manifestent dans le vent, le feu, l'eau, l'arbre et le sein de la femme.\n1. Justifiez pourquoi le commentaire composé est préférable au commentaire suivi pour ce texte.\n2. Formulez une problématique précise.\n3. Proposez un plan détaillé en deux axes (avec deux sous-parties par axe) prêts à être rédigés.",
         "corrige_etapes": [
-          "Étape 1 : Repérer les registres comique, satirique et polémique.",
-          "Étape 2 : Formuler la problématique : 'Comment le dramaturge met-il au service de la satire sociale un comique de connivence pour dénoncer les travers de la notabilité dakaroise ?'",
-          "Étape 3 : Bâtir l'Axe 1 : Les ressorts d'une critique acerbe des mœurs bourgeoises. Axe 4 : La dimension cathartique et esthétique du rire théâtral."
+          "1. Choix de la méthode : le poème « Souffles » est bâti sur un mouvement circulaire et incantatoire (retour du refrain et des mêmes motifs cosmiques). Un commentaire suivi exposerait à de lourdes répétitions, alors que le commentaire composé permet de regrouper les procédés par enjeux thématiques et esthétiques.",
+          "2. Problématique : « Comment Birago Diop recourt-il à une écriture incantatoire et à la symbolique des éléments naturels pour révéler la permanence spirituelle des ancêtres dans la cosmogonie négro-africaine ? »",
+          "3. Plan détaillé : Axe I. Une vision animiste du monde où les ancêtres habitent la nature — A. La présence diffuse des morts au cœur des éléments cosmiques (champ lexical de la nature : vent, feu, eau, rocher, arbre). B. La fusion du monde des vivants et du monde des morts (paradoxe « Les morts ne sont pas morts », négation qui inverse la conception occidentale du trépas).\nAxe II. Une parole poétique incantatoire, trait d'union entre les générations — A. Un poème-leçon à valeur initiatique (impératif « Écoute plus souvent », tonalité didactique et solennelle). B. Une musicalité envoûtante héritée de l'oralité africaine (refrain, anaphores « Ils sont dans... », parallélismes et rythme binaire qui miment le souffle vital)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Rédaction d'un paragraphe argumenté de commentaire composé",
-        "enonce": "À partir d'un extrait de roman sénégalais abordant l'exode rural vers la capitale, rédigez un paragraphe complet intégrant une citation, l'identification d'une métaphore filée et l'analyse de son impact psychologique sur le personnage.",
+        "type": "Approfondissement",
+        "titre": "Choisir et découper un texte pour un commentaire suivi (linéaire)",
+        "enonce": "Dans une scène de théâtre classique (ou moderne), un jeune homme annonce d'abord calmement son départ à son père (lignes 1 à 8), puis le père éclate de colère et lui reproche son ingratitude (lignes 9 à 18), avant que le fils ne réaffirme sa liberté dans une tirade digne et émouvante (lignes 19 à 28).\n1. Expliquez pourquoi le commentaire suivi est ici particulièrement pertinent.\n2. Proposez le découpage en trois mouvements titrés et indiquez, pour chaque mouvement, deux procédés théâtraux clés à analyser.",
         "corrige_etapes": [
-          "Étape 1 : Poser l'affirmation directrice sur le sentiment de dépaysement du paysan face à la ville.",
-          "Étape 2 : Intégrer la citation exacte tirée de l'œuvre.",
-          "Étape 3 : Analyser la métaphore filée de la jungle ou du monstre de béton.",
-          "Étape 4 : Conclure sur l'angoisse existentielle du personnage."
+          "1. Pertinence du commentaire suivi : la scène suit une courbe dramatique ascendante (calme -> crise -> résolution morale). Le commentaire suivi permet d'épouser cette tension progressive et de montrer comment le rapport de force bascule d'une réplique à l'autre.",
+          "2. Mouvement 1 (l. 1-8) : Une annonce mesurée et respectueuse — Procédés : vouvoiement déférent, phrases construites et euphémismes traduisant la prudence filiale ; didascalies éventuelles marquant la retenue.",
+          "3. Mouvement 2 (l. 9-18) : L'explosion de la colère paternelle — Procédés : ponctuation exclamative et interrogative, impératifs autoritaires, interruption de parole ou rythme saccadé (stichomythie), lexique du reproche et de l'autorité bafouée.",
+          "4. Mouvement 3 (l. 19-28) : L'affirmation digne de la liberté du fils — Procédés : allongement de la réplique (tirade), antithèses entre obéissance et devoir personnel, registre pathétique et noble traduisant l'émancipation morale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac Sénégal — Commentaire composé d’un poème engagé (modèle rédigé)",
+        "enonce": "Texte d'appui (extrait synthétique de référence) : Dans un poème de la Négritude célébrant la mémoire des tirailleurs sénégalais morts pour la France (type « Poème liminaire » / « Hosties noires » de Léopold Sédar Senghor), le poète rejette les discours hypocrites, refuse qu'on laisse les « tirailleurs sénégalais » dans l'oubli ou la caricature, et proclame qu'il déchirera « les rires banania sur tous les murs de France » pour leur offrir sa voix fraternelle.\nTravail demandé : Rédigez intégralement l'introduction complète, un paragraphe analytique développé de l'Axe I, la transition entre l'Axe I et l'Axe II, et la conclusion complète.",
+        "corrige_etapes": [
+          "1. Introduction intégralement rédigée : « Publié en 1948 au lendemain de la Seconde Guerre mondiale, le recueil « Hosties noires » de Léopold Sédar Senghor rassemble des poèmes profondément marqués par l'expérience de la guerre, de la captivité et du sacrifice des soldats africains. Dans ce poème liminaire adressé aux tirailleurs sénégalais, le poète prend solennellement la parole pour arracher ses frères d'armes à l'ingratitude et aux clichés coloniaux. Dès lors, comment Senghor parvient-il à conjuguer la véhémence de la révolte anticoloniale et la ferveur d'un hommage fraternel pour restaurer la dignité bafouée des tirailleurs ? Nous verrons d'abord comment le poème dresse un réquisitoire implacable contre l'oubli et la caricature raciste, avant d'analyser la manière dont la parole poétique transfigure le sacrifice des soldats en un chant de mémoire et d'honneur. »",
+          "2. Paragraphe analytique développé (Axe I — Dénonciation de la caricature) : « L'indignation du poète vise d'abord l'image dégradante que la propagande coloniale renvoie du soldat africain. En promettant avec vigueur de « déchirer les rires banania sur tous les murs de France », Senghor recourt à une métaphore concrète et violente : le verbe d'action « déchirer », conjugué au futur catégorique, traduit une rupture définitive avec le stéréotype du Noir naïf et soumis véhiculé par l'affiche publicitaire. L'adjectif indéfini « tous » et le pluriel « murs » soulignent l'omniprésence humiliante de cette caricature dans l'espace public métropolitain. Le contraste implicite entre ce « rire » figé de l'affiche et le sang réellement versé sur les champs de bataille crée une ironie tragique qui met à nu l'ingratitude de la puissance coloniale. »",
+          "3. Transition rédigée : « Ainsi, loin de se cantonner à une plainte résignée, le poète brise avec colère le masque caricatural imposé aux soldats africains. Toutefois, cette dénonciation n'est que le revers d'un geste plus profond : si Senghor rejette les honneurs hypocrites, c'est pour ériger par son propre chant un véritable tombeau poétique à la hauteur du sacrifice de ses frères. »",
+          "4. Conclusion intégralement rédigée : « Au terme de cette étude, il apparaît que cet extrait d'« Hosties noires » illustre avec une force remarquable l'alliage singulier de la colère politique et de la noblesse élégiaque chez Léopold Sédar Senghor. En dénonçant les clichés coloniaux tout en célébrant la grandeur morale des tirailleurs par l'ampleur du verset et la ferveur de l'apostrophe, le poète accomplit un véritable acte de justice mémorielle. Cette quête de réhabilitation historique fait écho au combat cinématographique mené plus tard par Sembène Ousmane dans « Camp de Thiaroye » (1988), qui redonne à son tour visage et dignité aux combattants africains sacrifiés. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Bac Sénégal — Commentaire composé d’un extrait romanesque (modèle rédigé)",
+        "enonce": "Texte d'appui (situation type d'« Une si longue lettre » de Mariama Bâ) : Dans les premières lettres adressées à son amie Aïssatou après la mort soudaine de son mari Modou Fall, Ramatoulaye décrit sa réclusion rituelle, le va-et-vient bruyant de la foule venue présenter ses condoléances, le partage des biens et sa solitude intérieure face à la trahison passée de son époux.\nTravail demandé : Élaborez la problématique, le plan détaillé en deux axes, un paragraphe analytique rédigé sur le contraste entre l'agitation extérieure et la solitude intérieure, ainsi que la conclusion rédigée.",
+        "corrige_etapes": [
+          "1. Problématique : « Comment Mariama Bâ utilise-t-elle la forme épistolaire pour opposer le poids étouffant des rites sociaux du deuil à la lucidité douloureuse d'une femme en quête de vérité intérieure ? »",
+          "2. Plan détaillé : Axe I. Le tableau critique d'un rituel social envahissant — A. L'omniprésence de la foule et du bruit (accumulations, champ lexical du tumulte, focalisation interne critique). B. La dénonciation discrète de l'hypocrisie et de la cupidité entourant le deuil (antithèses, ironie contenue). Axe II. La lettre comme refuge intime et espace d'émancipation — A. L'expression d'une solitude blessée et d'une mémoire vive (lexique affectif, retours en arrière, ponctuation expressive). B. L'amitié féminine et l'écriture comme instruments de survie et de dignité (apostrophe à Aïssatou, tonalité réflexive).",
+          "3. Paragraphe analytique rédigé : « L'écriture de Mariama Bâ excelle à faire ressortir l'isolement moral de la narratrice au cœur même de l'agitation collective. Alors que la maison résonne des allées et venues, des murmures et des gestes codifiés du deuil — rendus par des énumérations rapides qui donnent une impression d'étouffement —, la focalisation interne nous enferme dans la conscience lucide de Ramatoulaye. Ce contraste entre le tumulte extérieur et le silence intérieur s'exprime à travers une opposition constante entre le « ils » anonyme de l'assemblée et le « je » vulnérable de la veuve. Loin de la réconforter, la présence sociale accuse son dénuement affectif et transforme le cahier adressé à Aïssatou en seul véritable espace de respiration et de sincérité. »",
+          "4. Conclusion rédigée : « En définitive, cette page inaugurale d'« Une si longue lettre » dépasse largement le simple récit autobiographique d'un veuvage. En confrontant avec finesse les contraintes collectives de la société dakaroise à la voix intime et lucide d'une femme blessée, Mariama Bâ fait du roman épistolaire un instrument à la fois psychologique et critique. Par la justesse de ce regard féminin qui refuse le silence, l'œuvre rejoint la grande tradition des récits d'introspection et de résistance, de « La Princesse de Clèves » de Madame de La Fayette aux romans africains contemporains consacrés à l'émancipation des femmes. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la principale caractéristique du commentaire composé ?",
+        "question": "Dans un commentaire composé, combien de grands axes de lecture est-il recommandé de construire ?",
         "options": [
-          "Il suit strictement l'ordre chronologique des lignes du texte.",
-          "Il s'organise autour d'un plan thématique structuré en axes directeurs.",
-          "Il se limite à résumer l'histoire sans analyser la forme.",
-          "Il supprime totalement l'usage des citations textuelles."
+          "Un seul axe très long.",
+          "Deux ou trois axes équilibrés, chacun divisé en deux ou trois sous-parties.",
+          "Six axes courts d’un paragraphe chacun.",
+          "Autant d’axes que de phrases dans le texte."
         ],
         "correctIndex": 1,
-        "explanation": "Le commentaire composé repose sur un plan thématique en axes qui répond à une problématique, s'affranchissant de l'ordre linéaire."
+        "explanation": "Deux axes approfondis ou trois axes équilibrés constituent l'architecture idéale d'un commentaire composé au Baccalauréat."
       },
       {
-        "question": "Qu'appelle-t-on la paraphrase dans un devoir de français ?",
+        "question": "Pourquoi est-il interdit de consacrer l'Axe I au « fond » (les thèmes) et l'Axe II à la « forme » (le style) ?",
         "options": [
-          "Une analyse brillante des figures de style.",
-          "Une citation parfaitement mise en valeur par des guillemets.",
-          "Le fait de redire le texte avec d'autres mots sans apporter d'analyse critique.",
-          "La conclusion de l'introduction."
+          "Parce que le style n’a aucune importance au Baccalauréat.",
+          "Parce que le fond et la forme sont indissociables et doivent être analysés ensemble dans chaque sous-partie.",
+          "Parce que cela oblige à faire un commentaire suivi.",
+          "Parce que les thèmes doivent être traités en conclusion."
         ],
-        "correctIndex": 2,
-        "explanation": "La paraphrase est un défaut majeur qui consiste à répéter le sens du texte sans l'analyser ni le croiser avec les procédés stylistiques."
+        "correctIndex": 1,
+        "explanation": "Séparer le fond et la forme conduit mécaniquement à la paraphrase dans le I et au catalogue stylistique dans le II."
       },
       {
-        "question": "Que doit contenir obligatoirement chaque paragraphe d'argumentation ?",
+        "question": "Qu'est-ce que le « commentaire suivi » ?",
         "options": [
-          "Une idée, une citation et une analyse du procédé formel.",
-          "Uniquement des citations sans aucun commentaire.",
-          "Une biographie détaillée de l'auteur.",
-          "Une critique politique de l'époque."
+          "Un commentaire qui suit les idées personnelles du candidat sans lire le texte.",
+          "Une analyse linéaire qui étudie le texte mouvement par mouvement en respectant sa progression.",
+          "Un résumé du texte en dix lignes.",
+          "Une suite de définitions du dictionnaire."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le commentaire suivi (linéaire) découpe le texte en grands mouvements cohérents et analyse leur progression dans l'ordre du texte."
+      },
+      {
+        "question": "Comment repère-t-on un « catalogue stylistique » dans une copie ?",
+        "options": [
+          "À la présence de citations courtes et analysées.",
+          "À une accumulation d’étiquettes grammaticales ou de figures de style non reliées au sens du texte.",
+          "À l’usage d’un plan en deux axes.",
+          "À la présence d’une problématique."
+        ],
+        "correctIndex": 1,
+        "explanation": "Nommer une métaphore ou une anaphore sans expliquer quel effet elle produit dans le passage constitue un catalogue stérile."
+      },
+      {
+        "question": "Quelle est la règle typographique lorsqu'on cite deux vers consécutifs à l'intérieur d'une phrase de commentaire ?",
+        "options": [
+          "On les colle sans aucun signe de séparation.",
+          "On les sépare par une barre oblique (/) entre guillemets.",
+          "On les écrit en majuscules.",
+          "On supprime toute ponctuation."
+        ],
+        "correctIndex": 1,
+        "explanation": "La barre oblique (/) signale le passage à la ligne d'un vers à l'autre dans une citation intégrée (ex. : « Femme nue, femme noire / Vêtue de ta couleur... »)."
+      },
+      {
+        "question": "Quel élément du paratexte est particulièrement utile pour rédiger l'introduction d'un commentaire ?",
+        "options": [
+          "Le nom de l’imprimeur du sujet.",
+          "Le nom de l’auteur, le titre de l’œuvre, la date de publication et le genre littéraire.",
+          "Le nombre exact de lettres du texte.",
+          "La police de caractères utilisée sur la feuille d’examen."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le paratexte permet de situer exactement le texte dans son mouvement littéraire, son époque et l'œuvre dont il est extrait."
+      },
+      {
+        "question": "Que signifie la « focalisation interne » dans un extrait romanesque ?",
+        "options": [
+          "Le narrateur sait tout de tous les personnages à la fois.",
+          "La scène est perçue à travers le regard, les pensées et les émotions d’un personnage précis.",
+          "Le narrateur décrit uniquement l’extérieur comme une caméra neutre.",
+          "Le texte est écrit uniquement sous forme de dialogue."
+        ],
+        "correctIndex": 1,
+        "explanation": "En focalisation interne, le lecteur partage la subjectivité, les perceptions et les sentiments d'un personnage particulier."
+      },
+      {
+        "question": "Quelle formule est à proscrire absolument dans une analyse littéraire ?",
+        "options": [
+          "« Cette antithèse met en relief le déchirement du héros. »",
+          "« L’auteur veut dire que le personnage est triste. »",
+          "« Le rythme ternaire amplifie la solennité de l’évocation. »",
+          "« Le champ lexical de la lumière suggère l’espérance. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "La tournure « L'auteur veut dire que... » est typique de la paraphrase ; il faut toujours analyser le procédé qui produit le sens."
+      },
+      {
+        "question": "Dans l'introduction d'un commentaire, que fait-on juste après la présentation de l'auteur, de l'œuvre et du passage ?",
+        "options": [
+          "On recopie tout le texte.",
+          "On formule la problématique, puis on annonce les axes (ou mouvements) du plan.",
+          "On donne son avis personnel sur l’auteur.",
+          "On passe directement à la conclusion."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'introduction enchaîne : amorce, présentation du texte (auteur, œuvre, date, situation), problématique et annonce du plan."
+      },
+      {
+        "question": "Dans le poème « Souffles » de Birago Diop, quel procédé dominant crée l'effet incantatoire et musical ?",
+        "options": [
+          "L’absence totale de répétitions.",
+          "Le refrain « Les morts ne sont pas morts » et l’anaphore « Ils sont dans... ».",
+          "L’utilisation exclusive de phrases interrogatives.",
+          "Le recours à un vocabulaire scientifique."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le refrain et les anaphores confèrent au poème un rythme cyclique et liturgique hérité de la tradition orale africaine."
+      },
+      {
+        "question": "À quoi sert une transition entre l'Axe I et l'Axe II d'un commentaire composé ?",
+        "options": [
+          "À faire le bilan de l’Axe I et à introduire logiquement l’Axe II.",
+          "À citer la biographie complète de l’auteur.",
+          "À résumer une autre œuvre du programme.",
+          "À remplacer la problématique."
         ],
         "correctIndex": 0,
-        "explanation": "Le triptyque 'idée, citation, analyse' garantit la fusion du fond et de la forme."
+        "explanation": "La transition montre la progression du raisonnement : elle synthétise ce qui vient d'être établi et justifie l'approfondissement de l'axe suivant."
       },
       {
-        "question": "Quel écueil consiste à lister des figures de style sans expliquer leur utilité dans le texte ?",
+        "question": "Quelle ouverture est la plus pertinente à la fin d'un commentaire sur un extrait dénonçant la condition féminine dans « Une si longue lettre » ?",
         "options": [
-          "La paraphrase",
-          "Le contre-sens",
-          "Le catalogue stylistique",
-          "L'anachronisme"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le catalogue stylistique est une accumulation stérile d'outils formels déconnectés de la construction du sens."
-      },
-      {
-        "question": "Combien de mouvements comporte l'introduction d'un commentaire ?",
-        "options": [
-          "Deux mouvements",
-          "Quatre mouvements",
-          "Six mouvements",
-          "Un seul mouvement"
+          "Parler des règles du football moderne.",
+          "Rapprocher le texte d’un autre roman traitant de l’émancipation féminine ou des contraintes sociales (ex. : Aminata Sow Fall ou Flaubert).",
+          "Écrire : « J’ai beaucoup aimé ce texte très intéressant. »",
+          "Poser une question sans rapport avec la littérature."
         ],
         "correctIndex": 1,
-        "explanation": "L'introduction comporte l'amorce, la présentation de l'auteur/œuvre, la problématique et l'annonce du plan."
-      },
-      {
-        "question": "Dans quel cas privilégie-t-on le commentaire suivi ?",
-        "options": [
-          "Jamais au baccalauréat.",
-          "Quand le texte présente une progression argumentative linéaire très serrée qu'il est indispensable de respecter pas à pas.",
-          "Uniquement pour les poèmes en vers libres.",
-          "Quand le candidat ne maîtrise pas son cours."
-        ],
-        "correctIndex": 1,
-        "explanation": "Le commentaire suivi s'applique de préférence aux textes dont la progression logique ou narrative doit être restituée fidèlement de bout en bout."
+        "explanation": "Une ouverture réussie établit un lien culturel ou littéraire pertinent avec une autre œuvre partageant des enjeux thématiques ou esthétiques voisins."
       }
     ],
     "fiche_memo": [
-      "Le commentaire composé privilégie un plan thématique en deux ou trois axes fondé sur une problématique.",
-      "Le commentaire suivi respecte la chronologie et la linéarité du texte de départ.",
-      "La règle d'or impose la fusion constante entre l'analyse du fond (le sens) et de la forme (les procédés).",
-      "Éviter absolument la paraphrase qui se contente de répéter le texte sans l'interpréter.",
-      "Bannir le catalogue stylistique qui accumule les figures de style sans expliquer leur portée.",
-      "L'introduction se structure en quatre étapes précises : amorce, présentation, problématique et annonce du plan.",
-      "La conclusion dresse le bilan synthétique et propose une ouverture culturelle pertinente."
+      "Commentaire composé = plan thématique en 2 ou 3 axes traversant tout le texte ; Commentaire suivi = étude linéaire découpée en 2 à 4 grands mouvements.",
+      "Ne jamais faire un axe « Fond » et un axe « Forme » : chaque sous-partie fusionne sens et procédés stylistiques.",
+      "Au brouillon, explorer le texte via 5 entrées : Énonciation, Lexique, Syntaxe/Rythme, Figures de style, Spécificités du genre.",
+      "Appliquer le triptyque analytique dans chaque paragraphe : Idée interprétative + Citation brève intégrée + Procédé nommé et effet de sens.",
+      "Bannir la paraphrase (« l'auteur dit que... ») et le catalogue stylistique (lister des figures sans les interpréter).",
+      "Soigner les citations : guillemets, intégration syntaxique, barre oblique (/) entre deux vers, crochets [...] pour les coupures.",
+      "Introduction en 4 temps : Amorce -> Auteur/Œuvre/Date/Situation -> Problématique -> Annonce du plan.",
+      "Conclusion en 3 temps : Bilan des axes -> Réponse claire à la problématique -> Ouverture littéraire ou artistique pertinente."
     ],
     "lexique": [
       {
         "terme": "Commentaire composé",
-        "definition": "Exercice littéraire consistant à analyser un texte en l'organisant selon un plan thématique en axes directeurs."
+        "definition": "Étude méthodique d'un texte littéraire organisée selon un plan thématique en deux ou trois axes répondant à une problématique."
       },
       {
-        "terme": "Commentaire suivi",
-        "definition": "Approche linéaire du texte qui épouse pas à pas la progression chronologique ou logique de l'extrait."
-      },
-      {
-        "terme": "Problématique",
-        "definition": "Question directrice et centrale autour de laquelle s'organise l'ensemble de la démonstration du commentaire."
-      },
-      {
-        "terme": "Paraphrase",
-        "definition": "Défaut rédactionnel consistant à répéter le contenu du texte sans apporter d'analyse critique ni stylistique."
-      },
-      {
-        "terme": "Catalogue stylistique",
-        "definition": "Énumération stérile de figures de style déconnectées de la construction du sens global."
+        "terme": "Commentaire suivi (linéaire)",
+        "definition": "Analyse littéraire qui accompagne la progression interne du texte en le découpant en grands mouvements cohérents."
       },
       {
         "terme": "Projet de lecture",
-        "definition": "Intention directrice que se fixe le lecteur-analyste pour guider son étude méthodique du texte."
+        "definition": "Hypothèse interprétative directrice dégagée au brouillon pour orienter la problématique et le choix des axes."
       },
       {
-        "terme": "Procédé stylistique",
-        "definition": "Outil formel (lexical, grammatical, rhétorique) employé par l'auteur pour produire un effet particulier."
+        "terme": "Paraphrase",
+        "definition": "Défaut consistant à répéter ou résumer le sens du texte sans analyser les procédés formels qui construisent ce sens."
+      },
+      {
+        "terme": "Catalogue stylistique",
+        "definition": "Énumération mécanique de procédés ou de figures de style sans explication de leur effet sur le lecteur."
+      },
+      {
+        "terme": "Champ lexical",
+        "definition": "Ensemble des mots et expressions qui, dans un texte, se rapportent à une même notion ou à un même thème."
+      },
+      {
+        "terme": "Énonciation",
+        "definition": "Ensemble des marques qui signalent la présence du locuteur et du destinataire dans le texte (pronoms, temps verbaux, modalisateurs)."
+      },
+      {
+        "terme": "Registre littéraire",
+        "definition": "Tonalité dominante d'un texte produisant un effet particulier sur le lecteur (lyrique, tragique, épique, pathétique, satirique, ironique, polémique)."
+      },
+      {
+        "terme": "Verset",
+        "definition": "Unité poétique ample, non soumise au compte strict des syllabes, rythmée par le souffle et les reprises, caractéristique de Léopold Sédar Senghor."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthodes",
+        "front": "Quelle est la différence clé entre commentaire composé et commentaire suivi ?",
+        "back": "Le commentaire composé organise l'analyse par axes thématiques transversaux ; le commentaire suivi étudie le texte dans sa progression, mouvement par mouvement."
+      },
+      {
+        "tag": "Fond & Forme",
+        "front": "Quelle est la formule du triptyque analytique d’un paragraphe de commentaire ?",
+        "back": "Idée interprétative (sens) + Citation brève entre guillemets + Identification du procédé stylistique et explication de son effet."
+      },
+      {
+        "tag": "Écueils",
+        "front": "Comment distinguer la paraphrase du catalogue stylistique ?",
+        "back": "La paraphrase redit le fond sans analyser la forme ; le catalogue stylistique liste des procédés formels sans expliquer leur sens ni leur effet."
+      },
+      {
+        "tag": "Brouillon",
+        "front": "Quelles sont les 5 entrées de la grille d’analyse au brouillon ?",
+        "back": "1. Énonciation ; 2. Lexique ; 3. Syntaxe et rythme ; 4. Figures de style et images ; 5. Spécificités du genre (poésie, roman, théâtre)."
+      },
+      {
+        "tag": "Citations",
+        "front": "Comment marquer le passage à la ligne entre deux vers dans une citation intégrée ?",
+        "back": "On utilise une barre oblique (/) encadrée d'espaces entre les deux vers, à l'intérieur des guillemets."
+      },
+      {
+        "tag": "Structure",
+        "front": "Pourquoi ne faut-il jamais faire un Axe I « Le fond » et un Axe II « La forme » ?",
+        "back": "Parce que le sens et le style sont indissociables : les séparer produit mécaniquement de la paraphrase dans le I et un catalogue stylistique dans le II."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Chapitre méthodologique complet consacré à la maîtrise du commentaire suivi et du commentaire composé, mettant l'accent sur la formulation de la problématique, la fusion du fond et de la forme, et l'évitement des écueils de la paraphrase."
+    }
   },
   {
     "id": "tle-fr-13-synthese-documents",
@@ -38970,93 +41561,140 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 13,
     "titre_chapitre": "La synthèse de documents",
     "duree_heures": 4,
+    "partie": "Partie IV — Écrits professionnels et fonctionnels",
+    "resume_court": "Maîtrise complète de la synthèse de documents en classe de Terminale et pour les concours post-Bac : exigences d'objectivité absolue et d'effacement du rédacteur, lecture analytique d'un corpus hétérogène (articles, essais, graphiques, images), élaboration du tableau de confrontation (convergences et divergences), construction d'un plan thématique croisé sans juxtaposition, et rédaction rigoureuse.",
     "objectifs_pedagogiques": [
-      "Confronter un corpus de trois ou quatre documents autour d'une problematique commune.",
-      "Organiser un plan thematique croisant les documents et rejetant l'analyse juxtaposee.",
-      "Restituer les informations avec objectivite en eliminant tout jugement de valeur.",
-      "Rediger un texte synthetique respectant les proportions et les normes de l'epreuve du baccalaureat."
+      "Comprendre les règles impératives de la synthèse de documents : objectivité absolue, concision, fidélité au corpus et refus de tout apport personnel.",
+      "Construire un tableau de confrontation méthodique permettant de croiser des documents de natures variées (textes, statistiques, dessins de presse).",
+      "Élaborer un plan thématique qui confronte les documents dans chaque partie en proscrivant la juxtaposition linéaire.",
+      "Rédiger une synthèse fluide, reformulée avec rigueur, comportant une introduction normée, des transitions logiques et une conclusion strictement objective.",
+      "Vérifier l’exploitation équilibrée de l’ensemble du corpus et corriger toute trace de subjectivité lors de la relecture."
     ],
     "prerequis": [
-      "Capacite a lire et a analyser des textes argumentatifs ou informatifs.",
-      "Maîtrise de la technique du resume de texte.",
-      "Connaissance des connecteurs logiques et des outils de la cohesion textuelle."
+      "Maîtrise de la contraction et du résumé de texte (reformulation fidèle sans copier le texte source).",
+      "Capacité à dégager la thèse, les arguments et la tonalité d’un texte informatif ou argumentatif.",
+      "Connaissance des connecteurs logiques permettant d’exprimer l’accord, la nuance, l’opposition et la conséquence."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans une synthèse de documents, le rédacteur a-t-il le droit d'ajouter un exemple tiré de sa culture personnelle pour enrichir le dossier ?",
+        "options": [
+          "Oui, c’est vivement encouragé pour montrer sa culture générale.",
+          "Non, c’est strictement interdit : toutes les idées doivent provenir exclusivement du corpus fourni.",
+          "Oui, uniquement dans la conclusion.",
+          "Oui, à condition de citer un auteur sénégalais."
+        ],
+        "correctIndex": 1,
+        "explanation": "Contrairement à la dissertation, la synthèse interdit tout apport extérieur au dossier. Le rédacteur rend compte uniquement des documents fournis."
+      },
+      {
+        "question": "Quelle erreur grave appelle-t-on « la juxtaposition » en synthèse de documents ?",
+        "options": [
+          "Comparer deux auteurs qui ont la même opinion.",
+          "Résumer successivement le Document 1, puis le Document 2, puis le Document 3 sans les croiser.",
+          "Utiliser un tableau au brouillon.",
+          "Citer le nom des auteurs dans le développement."
+        ],
+        "correctIndex": 1,
+        "explanation": "La juxtaposition (ou plan « tiroir » document par document) détruit le principe même de la synthèse, qui exige une confrontation thématique croisée."
+      },
+      {
+        "question": "Quel type de conclusion est exigé à la fin d'une synthèse de documents ?",
+        "options": [
+          "Une prise de position personnelle tranchée.",
+          "Un bilan objectif et synthétique des points clés du dossier, sans avis personnel ni ouverture speculative.",
+          "Une nouvelle question philosophique sans lien avec le corpus.",
+          "Une critique sévère du document le moins convaincant."
+        ],
+        "correctIndex": 1,
+        "explanation": "La conclusion de la synthèse reste rigoureusement neutre : elle dresse le bilan des convergences et tensions du dossier sans jamais exprimer l'opinion du candidat."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Nature et exigences de l'exercice de synthese",
+        "titre": "1. Nature, finalité et lois d'or de la synthèse de documents",
         "explication_complete": [
-          "La synthese de documents est une epreuve exigeante qui evalue l'aptitude du candidat a traiter un dossier compose de plusieurs textes et eventuellement de documents iconographiques ou statistiques. Contrairement a la dissertation, elle n'autorise aucune expression d'un avis personnel, d'une critique ou d'un apport exterieur au corpus. Le candidat se trouve dans la position d'un redacteur qui doit rendre compte objectivement des idees directrices emises par differents auteurs.",
-          "L'exercice repose sur l'etude d'une problematique centrale qui traverse l'ensemble des documents proposes. Cette problematique n'est pas toujours explicite dans les consignes, mais elle se revele par la confrontation des points de convergence et des divergences. Chaque document apporte un eclairage particulier, nuance ou contradictoire, qu'il convient d'integrer dans une reflexion d'ensemble.",
-          "Le respect de la neutralite est la regle d'or de la synthese. Le redacteur doit s'effacer completement derriere les auteurs etudiés. L'usage de la premiere personne du singulier est rigoureusement banni. Les reformulations doivent etre fideles aux pensees d'origine, sans trahir la nuance des propos mais en eliminant les redondances et les exemples superflus."
+          "La synthèse de documents est un écrit fonctionnel et universitaire majeur, indispensable aussi bien dans les formations supérieures (UCAD, UGB, écoles de commerce, instituts de journalisme et d'administration) que dans la vie professionnelle. Elle consiste à rendre compte, dans un texte unique, organisé et concis, d'un dossier composé de trois à cinq documents de natures diverses — articles de presse, extraits d'essais, textes littéraires, tableaux statistiques, graphiques ou dessins de presse — réunis autour d'une même problématique.",
+          "Trois lois d'or régissent absolument cet exercice : l'objectivité, la fidélité et la concision. L'objectivité impose l'effacement total du rédacteur : les pronoms « je », « moi », « à mon avis », ainsi que tout adverbe ou adjectif axiologique (« heureusement », « malheureusement », « à tort », « brillamment ») sont rigoureusement bannis. Le candidat ne juge jamais les auteurs du dossier ; il met en scène leur dialogue intellectuel avec une neutralité de journaliste ou d'analyste institutionnel.",
+          "La fidélité interdit aussi bien la déformation des thèses que l'ajout d'informations extérieures. Même si le candidat possède de solides connaissances sur le sujet du dossier (par exemple l'urbanisation à Dakar, l'énergie solaire au Sénégal ou l'éducation numérique en Afrique de l'Ouest), il doit se limiter strictement aux données présentes dans les documents. En parallèle, la concision exige de reformuler les idées essentielles avec ses propres mots, en éliminant les anecdotes secondaires, les redondances et les citations longues.",
+          "Enfin, la synthèse exige une véritable confrontation : il ne s'agit pas de coller bout à bout plusieurs résumés séparés (ce qui constitue l'erreur rédhibitoire de la juxtaposition), mais de tisser ensemble les apports de chaque document au sein d'une réflexion unifiée qui répond à la problématique commune du dossier."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les interdits majeurs de la synthese",
-            "contenu": "Il est strictement interdit d'ajouter des connaissances personnelles, de citer directement les textes du corpus entre guillemets de maniere abondante, d'emettre un jugement critique sur les auteurs et de proceder a une etude lineaire ou document par document."
+            "titre": "Les quatre interdits absolus de la synthèse",
+            "contenu": "1. Interdiction de donner son avis personnel ou d'utiliser la première personne (« je », « nous »).\n2. Interdiction d'introduire des connaissances ou exemples absents du dossier.\n3. Interdiction de traiter les documents un par un (juxtaposition).\n4. Interdiction de recopier des phrases entières du corpus (plagiat) ou de multiplier les citations entre guillemets."
           },
           {
             "type": "ATTENTION",
-            "titre": "Le piege de la juxtaposition",
-            "contenu": "Presenter les documents les uns apres les autres en disant d'abord ce que dit le document A, puis le document B, constitue une faute eliminatoire. La synthese exige un plan thematique ou chaque partie confronte les auteurs sur un aspect precis du sujet."
+            "titre": "Ne pas confondre synthèse de documents et écriture personnelle",
+            "contenu": "Dans certains concours ou examens, une question d'écriture personnelle (proche de la discussion) peut suivre la synthèse. Les deux exercices restent strictement séparés : dans la synthèse, neutralité absolue ; dans la discussion séparée seulement, l'opinion personnelle est autorisée."
           }
         ],
         "formules": []
       },
       {
-        "titre": "2. Methodologie de confrontation et elaboration du tableau",
+        "titre": "2. Lire le corpus et construire le tableau de confrontation",
         "explication_complete": [
-          "La phase preparatoire est determinante pour la reussite de la synthese. Elle debute par une lecture attentive et comparative de l'ensemble du corpus. Le candidat doit repérer pour chaque texte la these defendue, les arguments principaux et la tonalite generale. Il s'agit de comprendre comment les documents dialoguent entre eux.",
-          "Pour structurer cette masse d'informations, l'elaboration d'un tableau de confrontation est une etape methodologique incontournable. Ce tableau met en colonnes les differents documents du corpus et en lignes les grandes axes thematiques ou problematiques identifies lors de la lecture. A l'intersection, le candidat resume succinctement la position de chaque auteur sur le theme concerne.",
-          "Ce travail de mise en relation permet de faire surgir les convergences, c'est-a-dire les points sur lesquels les auteurs s'accordent, et les divergences, qui marquent les oppositions ou les nuances notables. C'est a partir de la structure de ce tableau que le plan de la synthese se dessine naturellement."
+          "La qualité d'une synthèse dépend à 70 % du travail préparatoire au brouillon. On commence par une lecture de survol du dossier : identifier le paratexte de chaque pièce (nom de l'auteur, titre, source, date, nature du document) afin de repérer immédiatement le thème général et le point de vue disciplinaire de chaque intervenant (un économiste, un sociologue, un écrivain et un statisticien n'éclairent pas un phénomène sous le même angle).",
+          "On procède ensuite à une lecture analytique approfondie en commençant par le document le plus long ou le plus structuré (souvent le texte pivot du dossier). Pour chaque document, on note au brouillon la thèse centrale, les idées directrices et les chiffres ou constats majeurs. Lorsqu'un document est non textuel (un tableau de l'ANSD sur la démographie, un graphique sur l'accès à Internet, une caricature de presse), il doit être lu avec autant de sérieux que les textes : on dégage la tendance globale, l'écart significatif ou le message satirique qu'il illustre.",
+          "L'outil indispensable de cette étape est le tableau de confrontation à double entrée. On trace autant de colonnes que de documents (Doc. 1, Doc. 2, Doc. 3, Doc. 4) et une colonne de synthèse thématique à gauche. Au fil de la lecture, on place sur une même ligne horizontale toutes les idées des différents documents qui abordent le même aspect du problème (par exemple : causes économiques, conséquences sociales, solutions institutionnelles). Les cases vides signalent qu'un document n'aborde pas ce point précis.",
+          "Une fois le tableau rempli, il suffit de le lire horizontalement pour voir apparaître avec clarté les convergences (les points d'accord entre auteurs), les complémentarités (ce qu'un document ajoute à un autre) et les divergences (les oppositions franches ou les nuances). En regroupant ces lignes horizontales en deux ou trois grandes familles cohérentes, on obtient directement la problématique et le plan thématique de la synthèse."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Etapes de construction du tableau de confrontation",
-            "contenu": "1. Numeroter et identifier chaque document (auteur, titre, source, date).\n2. Isoler la these de chaque document.\n3. Degager les grands axes communs (generalement 2 ou 3).\n4. Croiser les documents dans un tableau a double entree pour reperer les accords et les desaccords sur chaque axe."
+            "titre": "Construire un tableau de confrontation efficace (45 minutes)",
+            "contenu": "1. Préparer une feuille de brouillon au format paysage avec 1 colonne par document.\n2. Noter en tête de chaque colonne : auteur, source, date, nature et thèse globale.\n3. Remplir la colonne du document pivot par idées-clés numérotées.\n4. Lire les autres documents et aligner leurs idées face aux lignes correspondantes (avec des symboles : = accord, ≠ opposition, + complément), ou créer une nouvelle ligne si une idée neuve apparaît.\n5. Regrouper les lignes par couleurs pour former les 2 ou 3 grandes parties du plan."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Extrait type de tableau de confrontation",
-            "contenu": "Thematique : L'impact du numerique sur la jeunesse.\n- Document 1 (Sociologue) : Perte du lien social direct, developpement de l'isolement.\n- Document 2 (Informaticien) : Democratisation du savoir, creation de communautes globales.\n- Document 3 (Educateur) : Necessite d'un encadrement parental pour eviter l'addiction."
+            "titre": "Extrait de tableau de confrontation (corpus sur le secteur informel à Dakar)",
+            "contenu": "Ligne 1 — Rôle économique : Doc. 1 (Économiste) = amortisseur social créant des emplois pour les jeunes ; Doc. 2 (Tableau statistique) = représente plus de 80 % des emplois urbains non agricoles ; Doc. 3 (Reportage) = dynamisme des marchands de Sandaga.\nLigne 2 — Limites et fragilités : Doc. 1 ≠ faible couverture sociale et manque à gagner fiscal ; Doc. 3 = précarité quotidienne et insécurité ; Doc. 4 (Juriste) + nécessité d'une formalisation progressive adaptée."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Construction du plan thematique et redaction",
+        "titre": "3. Organiser le plan thématique croisé et rédiger avec fluidité",
         "explication_complete": [
-          "Le plan de la synthese doit comporter deux ou trois parties equilibrees, subdivisees en sous-parties. Chaque partie correspond a un aspect de la problematique globale et integre simultaneament les references aux differents documents du corpus. La transition entre les parties assure la fluidite du raisonnement.",
-          "L'introduction se compose de trois elements essentiels : l'amorce qui situe le sujet dans son contexte general, la presentation rapide et conjointe des documents du corpus, et l'annonce du plan de la synthese. Aucune prise de position ne doit y figurer.",
-          "Le developpement se redacte d'une seule traitee, sans sauts de ligne excessifs entre les paragraphes consacres aux differentes sources. Les citations textuelles doivent etre extremement rares, courtes et integrees grammaticalement dans la phrase. La conclusion, quant a elle, dresse un bilan synthetique des developpements precedents et s'acheve sans ouverture speculative ou personnelle."
+          "À partir du tableau de confrontation, le rédacteur construit un plan thématique rigoureux en deux ou trois parties équilibrées (souvent deux parties en trois sous-parties ou trois parties en deux sous-parties). Chaque partie correspond à un axe de la problématique (par exemple : I. Un diagnostic partagé sur l'ampleur du phénomène ; II. Des interprétations divergentes sur ses effets ; III. Les voies d'action envisagées). La règle absolue est que chaque grande partie — et idéalement chaque sous-partie — croise au moins deux documents du corpus.",
+          "L'introduction de la synthèse est brève, précise et structurée en quatre temps : 1) une phrase d'amorce neutre qui situe le sujet dans son actualité ; 2) la problématique commune dégagée du dossier ; 3) la présentation conjointe et synthétique des documents (auteur, nature, date ou titre) sans en faire une liste mécanique ; 4) l'annonce claire du plan suivi. Contrairement à la dissertation, on ne cherche pas l'effet littéraire ou lyrique : on vise la sobriété et la précision informative.",
+          "Dans le développement, la rédaction doit être fluide et continue. Pour attribuer chaque idée à sa source sans lourdeur, on varie les procédés de référence : nom de l'auteur (« Selon Aminata Diallo... », « Pour l'économiste... »), nature du document (« L'article du Soleil souligne que... », « Le graphique statistique confirme... »), et verbes introducteurs neutres et précis (constate, souligne, nuance, objecte, corrobore, réfute, illustre). Les connecteurs de confrontation (de même, parallèlement, à l'inverse, cependant, tandis que, en revanche) mettent en relief le dialogue entre les sources.",
+          "La reformulation doit être constante : on traduit la pensée des auteurs avec son propre vocabulaire précis, en ne conservant entre guillemets que de rarissimes expressions irremplaçables ou des concepts clés (deux à quatre mots maximum). Enfin, la conclusion dresse en cinq à huit lignes un bilan net et impartial de la confrontation : elle rappelle les principaux points d'accord et les tensions persistantes du dossier, sans jamais trancher personnellement ni ouvrir sur une réflexion extérieure."
         ],
         "encadres": [
           {
-            "type": "REGLE",
-            "titre": "Normes de citation et references",
-            "contenu": "Lorsque l'on fait reference a un document, on utilise des formulas neutres telles que 'selon le document 1', 'l'auteur du second texte souligne que', ou 'le tableau statistique montre'. Les citations directes ne doivent pas depasser quelques mots et necessitent des guillemets."
+            "type": "METHODE",
+            "titre": "Boîte à outils linguistique pour croiser les documents",
+            "contenu": "- Marquer la convergence : À l'instar de [Auteur 1], [Auteur 2] souligne que... ; Ce constat est corroboré par les données du document 3 ; Les deux observateurs s'accordent sur...\n- Marquer la nuance ou le complément : Toutefois, [Auteur 2] précise que... ; Si le document 1 insiste sur..., le document 3 élargit l'analyse en montrant...\n- Marquer la divergence : À l'opposé de cette analyse, [Auteur 3] estime que... ; Contrairement à..., le sociologue conteste..."
           },
           {
-            "type": "METHODE",
-            "titre": "Redaction des transitions",
-            "contenu": "Les transitions permettent de lier les parties du plan. Par exemple, apres avoir montre les bienfaits techniques evoques par les documents, la transition doit annoncer l'examen inevitable des risques sociaux souleves par les memes auteurs."
+            "type": "REGLE",
+            "titre": "Présentation matérielle de la synthèse",
+            "contenu": "Comme en dissertation, la synthèse ne comporte pas de titres apparents ni de tirets. La structure apparaît grâce aux sauts de lignes (deux lignes entre introduction, grandes parties et conclusion ; un alinéa entre les sous-parties) et aux transitions rédigées."
           }
         ],
         "formules": []
       },
       {
-        "titre": "4. Verification et relecture critique",
+        "titre": "4. Calibrer la longueur, vérifier l’équilibre et relire efficacement",
         "explication_complete": [
-          "La derniere etape de l'epreuve consiste en une relecture attentive du texte redige. Cette verification doit porter sur plusieurs criteres fondamentaux : le respect de la neutralite, l'equilibre des parties, l'exactitude des references aux documents et la correction de la langue.",
-          "Le candidat doit verifier qu'aucune opinion personnelle ne s'est glissee dans la redaction. De meme, il importe de s'assurer que tous les documents du corpus ont ete exploites de maniere equitable, sans qu'un texte ne soit monopolise au detriment des autres.",
-          "Enfin, la correction orthographique, grammaticale et syntaxique est sanctionnee severement. Les tournures lourdes, les repetitions de vocabulaire et les approximations de sens doivent etre corrigees avant la remise de la copie."
+          "Une synthèse de documents réussie se reconnaît aussi à sa maîtrise du volume et de l'équilibre. Sauf indication chiffrée spécifique de l'énoncé (par exemple « en 350 mots ± 10 % »), une synthèse complète tient généralement en trois à quatre pages manuscrites (environ 600 à 900 mots), soit environ le quart ou le cinquième du volume cumulé du corpus. Un texte trop long bascule vers la paraphrase détaillée ; un texte trop court sacrifie des nuances indispensables.",
+          "L'un des critères majeurs des grilles de correction est l'exploitation intégrale et équilibrée du dossier. Oublier totalement un document (souvent un graphique ou un dessin de presse que l'on croit accessoire) entraîne une lourde pénalité. De même, consacrer 80 % de sa copie au Document 1 en mentionnant à peine les autres déséquilibre gravement la synthèse. Avant de recopier au propre, le candidat doit vérifier sur son plan détaillé que chaque document apparaît à plusieurs reprises ou au moins dans les axes où il est pertinent.",
+          "La relecture finale (15 à 20 minutes) s'effectue selon une liste de contrôle précise : traquer et supprimer toute marque résiduelle de subjectivité (« il est évident que », « malheureusement », « on doit ») ; vérifier l'orthographe exacte des noms propres d'auteurs et des titres de journaux ou d'ouvrages cités ; contrôler la concordance des temps (le présent de vérité générale est le temps privilégié de la synthèse) et la ponctuation.",
+          "Enfin, une attention particulière est portée à la qualité de l'expression française : phrases claires, syntaxe rigoureuse, absence de répétitions lourdes (« le document 1 dit que... puis le document 2 dit que... »). Une synthèse précise, dense et parfaitement neutre témoigne d'une maturité intellectuelle très appréciée dans l'enseignement supérieur."
         ],
         "encadres": [
           {
             "type": "ATTENTION",
-            "titre": "L'oubli d'un document",
-            "contenu": "Ne pas exploiter l'integralite des documents constituant le corpus est une faute grave qui entraine une penalite majeure sur la note globale de l'epreuve de synthese."
+            "titre": "Le piège du document iconographique ou statistique négligé",
+            "contenu": "Lorsqu'un corpus comporte un tableau chiffré, un graphique ou un dessin de presse, ne le reléguez jamais à une simple parenthèse en fin de devoir. Intégrez-le activement dans votre confrontation : un chiffre confirme une thèse, une caricature accentue une critique déjà présente dans un article."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Grille de relecture express en 5 points avant de rendre sa copie",
+            "contenu": "1. Tous les documents du corpus sont-ils nommés en introduction et exploités dans le développement ?\n2. Chaque grande partie croise-t-elle au moins deux documents ?\n3. Ai-je éliminé tout « je », tout jugement de valeur et tout exemple extérieur au dossier ?\n4. Les noms d'auteurs et les chiffres sont-ils rigoureusement exacts ?\n5. L'orthographe, les accords et la ponctuation sont-ils irréprochables ?"
           }
         ],
         "formules": []
@@ -39066,162 +41704,293 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des positions d'un corpus",
-        "enonce": "Dans le cadre d'une etude sur l'urbanisation a Dakar, vous disposez de trois courts extraits. Le texte A insiste sur l'exode rural massif et la saturation des infrastructures. Le texte B valorise le dynamisme economique des marchands ambulants dans les rues dakaroises. Le texte C presente l'urbanisation spontanee comme une forme d'autogestion populaire. Dégagez les convergences et les divergences sous forme de tableau.",
+        "titre": "Supprimer la subjectivité et les ajouts personnels",
+        "enonce": "Voici quatre phrases extraites de brouillons de synthèse sur le thème « Jeunesse et réseaux sociaux au Sénégal ». Pour chacune, identifiez la faute méthodologique (jugement de valeur, première personne, ajout personnel ou conformité) et proposez une reformulation strictement objective :\n1. « Malheureusement, les jeunes Dakarois passent beaucoup trop de temps sur TikTok au lieu de réviser leurs leçons. »\n2. « Selon le sociologue du document 2, les réseaux sociaux constituent un nouvel espace de sociabilité et d'expression citoyenne. »\n3. « Comme on l'a vu dans mon lycée à Kaolack, le téléphone portable distrait énormément les élèves en classe. »\n4. « Je trouve que l'auteur du document 1 exagère lorsqu'il accuse Internet de détruire les liens familiaux. »",
         "corrige_etapes": [
-          "Etape 1 : Identifier le theme central qui est l'urbanisation rapide de la ville de Dakar et ses consequences.",
-          "Etape 2 : Analyser le Texte A pour isoler l'idee directrice : la saturation et la crise des infrastructures urbaines face a l'exode rural.",
-          "Etape 3 : Analyser le Texte B et le Texte C pour reperer la nuance : ils ne nient pas les difficultes mais mettent en avant la capacite d'adaptation et le dynamisme economique des populations.",
-          "Etape 4 : Conclure sur la convergence (la realite de l'expansion demographique) et la divergence (la vision negative de la crise versus la vision positive de la resilence economique)."
+          "1. Faute : jugement de valeur (« Malheureusement », « beaucoup trop »). Reformulation : « Le document 1 souligne que le temps consacré par les jeunes aux plateformes vidéo empiète sur le temps dédié au travail scolaire. »",
+          "2. Conforme : phrase neutre, précise, qui attribue correctement l'idée à sa source sans aucun jugement personnel. Aucune correction nécessaire.",
+          "3. Faute : ajout d'un exemple personnel extérieur au corpus (« dans mon lycée à Kaolack ») et usage de la première personne (« mon »). Reformulation : « L'article du document 3 relève que l'usage non encadré du téléphone portable en milieu scolaire nuit à la concentration des élèves. »",
+          "4. Faute : première personne (« Je trouve ») et critique personnelle de l'auteur (« exagère »). Reformulation : « Si l'auteur du document 1 estime qu'Internet affaiblit les liens familiaux, le document 2 nuance cette approche en montrant que la messagerie rapproche les familles éloignées. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Elimination des jugements de valeur",
-        "enonce": "Parmi les phrases suivantes redigees par des eleves pour une synthese sur l'exode rural, identifiez celles qui violent la regle de neutralite et proposez une reformulation objective.\n1. 'Heureusement que les jeunes villageois fuient la misere pour trouver du travail a Thies.'\n2. 'Le texte 1 montre que l'exode rural entraine une desertification des campagnes.'\n3. 'A mon avis, les autorites ont completement echoue dans la gestion des villes.'",
+        "titre": "Transformer une juxtaposition en paragraphe confronté",
+        "enonce": "Un élève a rédigé le paragraphe suivant (juxtaposition) : « Le document 1 dit que le transport urbain à Dakar est saturé à cause du nombre élevé de voitures particulières. Le document 2 montre que le TER et le BRT permettent de réduire le temps de trajet entre la banlieue et le Plateau. Le document 3 explique que le prix des tickets reste parfois élevé pour les ménages modestes. »\nRéécrivez ce passage en un paragraphe synthétique fluide qui confronte réellement les trois documents à l'aide de connecteurs logiques et de verbes variés.",
         "corrige_etapes": [
-          "Etape 1 : Examiner la phrase 1. Elle contient l'adverbe 'Heureusement', ce qui constitue un jugement de valeur personnel. Reformulation objective : 'Le document met en evidence le mouvement migratoire des jeunes vers la ville de Thies a la recherche d'opportunites economiques.'",
-          "Etape 2 : Examiner la phrase 2. Elle est neutre, respecte les exigences de l'epreuve et attribue correctement l'idee au document 1. Aucune modification n'est necessaire.",
-          "Etape 3 : Examiner la phrase 3. Elle emploie l'expression 'A mon avis' et un jugement pejoratif ('ont completement echoue'). Reformulation objective : 'Les documents soulignent les difficultes rencontrees par les institutions dans la gestion de l'expansion urbaine.'"
+          "Étape 1 : Repérer la logique qui relie les trois documents : constat de saturation (Doc. 1) -> réponse par les transports collectifs modernes (Doc. 2) -> limite socio-économique (Doc. 3).",
+          "Étape 2 : Rédiger le paragraphe confronté : « Face à la congestion chronique de la circulation dakaroise, attribuée par le premier document à la multiplication des véhicules individuels, les nouvelles infrastructures de transport de masse — telles que le TER et le BRT — apparaissent, selon le second texte, comme une réponse efficace pour raccourcir les trajets entre la banlieue et le centre-ville. Toutefois, le troisième document vient nuancer cet enthousiasme en soulignant que le coût de ces déplacements demeure un frein d'accessibilité pour une partie des ménages aux revenus modestes. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Elaboration d'un plan thematique croise",
-        "enonce": "A partir de quatre documents fictifs abordant le theme de la preservation des traditions face a la mondialisation au Senegal (Doc 1 : perte des valeurs ancestrales ; Doc 2 : hybridite culturelle et modernite ; Doc 3 : repli identitaire et resistance ; Doc 4 : commercialisation du patrimoine), elaborez un plan en deux parties equilibrees avec sous-parties.",
+        "titre": "Construire un tableau de confrontation sur la préservation du patrimoine",
+        "enonce": "Soit un corpus de quatre documents portant sur « Le patrimoine culturel africain face à la mondialisation » :\n- Doc. 1 (Historien) : dénonce la disparition des savoirs oraux et le pillage ancien des œuvres d'art.\n- Doc. 2 (Muséologue, Dakar) : met en valeur le rôle du Musée des Civilisations noires et la restitution des œuvres comme moteurs de fierté et de transmission.\n- Doc. 3 (Économiste du tourisme) : souligne les retombées financières du patrimoine (Saint-Louis, Gorée) mais alerte sur le risque de folklorisation commerciale.\n- Doc. 4 (Jeune créateur numérique) : explique comment les podcasts, les jeux vidéo et les archives numériques renouvellent l'intérêt de la jeunesse pour l'histoire africaine.\n1. Dressez le tableau de confrontation en dégageant trois axes thématiques.\n2. Formulez la problématique commune du dossier.",
         "corrige_etapes": [
-          "Etape 1 : Analyser les apports des quatre documents pour reperer les axes de convergence. D'un cote, les risques de denaturation et de disparition des reperes traditionnels (Doc 1 et Doc 4). De l'autre, les reactions d'adaptation, de metissage ou de resistance active (Doc 2 et Doc 3).",
-          "Etape 2 : Batir la premiere partie sur la menace de dissolution des traditions. Sous-partie A : La marchandisation de la culture (Doc 4). Sous-partie B : L'effritement des valeurs anciennes face a la standardisation globale (Doc 1).",
-          "Etape 3 : Batir la seconde partie sur les strategies de reponse et de mutation. Sous-partie A : L'emergence d'une identite hybride et dynamique (Doc 2). Sous-partie B : Le repli identitaire comme forme de protection (Doc 3).",
-          "Etape 4 : Verifier que chaque sous-partie croise effectivement plusieurs documents sans proceder par une presentation lineaire."
+          "1. Tableau de confrontation (lecture horizontale) : Axe A (Menaces sur le patrimoine) = Doc. 1 (perte de l'oralité, spoliation historique) + Doc. 3 (dérive marchande et folklorisation touristique). Axe B (Enjeux identitaires et économiques) = Doc. 2 (mémoire, dignité, restitution) + Doc. 3 (levier de développement économique local). Axe C (Stratégies contemporaines de sauvegarde et transmission) = Doc. 2 (institutions muséales comme le MCN) + Doc. 4 (outils numériques et création culturelle pour la jeunesse).",
+          "2. Problématique commune : « Comment préserver et transmettre la richesse du patrimoine culturel africain face aux menaces de l'oubli et de la marchandisation dans un monde globalisé ? »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Redaction d'une introduction de synthese",
-        "enonce": "Redigez l'introduction complete d'une synthese portant sur le role des nouvelles technologies dans l'education en Afrique de l'Ouest, en vous basant sur un corpus de trois documents (un article de presse sur l'e-learning, un rapport officiel sur la fracture numerique et un texte philosophique sur la transmission du savoir).",
+        "type": "Approfondissement",
+        "titre": "Rédiger une introduction et une conclusion de synthèse normées",
+        "enonce": "En reprenant le corpus de l'exercice 3 (les 4 documents sur « Le patrimoine culturel africain face à la mondialisation »), rédigez intégralement :\n1. L'introduction complète de la synthèse (amorce, problématique, présentation conjointe des 4 documents, annonce du plan).\n2. La conclusion complète (bilan strictement neutre sans avis personnel).",
         "corrige_etapes": [
-          "Etape 1 : Rediger l'amorce en situant le developpement des technologies numeriques et son integration progressive dans le systeme educatif ouest-africain.",
-          "Etape 2 : Introduire le corpus en nommant la nature des trois documents (l'article de presse, le rapport officiel et l'essai philosophique) sans les juxtaposer lourdement.",
-          "Etape 3 : Formuler la problematique centrale : dans quelle mesure le numerique transforme-t-il la pedagogie tout en revelant des inegalites structurelles d'acces au savoir ?",
-          "Etape 4 : Annoncer le plan de maniere fluide (dans un premier temps, l'examen des potentialites educatives ; dans un second temps, les limites et les defis de la fracture numerique)."
+          "1. Introduction rédigée : « À l'heure de la mondialisation culturelle et des débats internationaux sur la restitution des biens culturels, la sauvegarde de l'héritage matériel et immatériel de l'Afrique occupe une place centrale. Comment préserver et transmettre la richesse du patrimoine africain sans qu'elle ne se dissolve dans l'oubli ou la marchandisation ? C'est à cette interrogation que répondent, sous des angles complémentaires, quatre documents : l'analyse d'un historien alertant sur l'érosion de la mémoire, le témoignage d'un muséologue dakarois consacré aux institutions patrimoniales, l'étude d'un économiste sur les effets ambivalents du tourisme culturel, et la tribune d'un créateur numérique dédiée aux nouveaux supports de transmission. Après avoir dressé l'état des menaces qui pèsent sur ce patrimoine, nous examinerons les enjeux identitaires et économiques de sa valorisation, avant de présenter les leviers institutionnels et numériques envisagés pour assurer sa pérennité. »",
+          "2. Conclusion rédigée : « En définitive, l'ensemble du dossier s'accorde à reconnaître que le patrimoine culturel africain traverse une période charnière, fragilisé à la fois par l'affaiblissement de la transmission orale et par les excès d'une exploitation purement commerciale. Néanmoins, loin de céder au fatalisme, les différents intervenants mettent en lumière la complémentarité des réponses actuelles : la consolidation des musées, la restitution des œuvres historiques et l'appropriation des médias numériques dessinent autant de voies convergentes pour faire du patrimoine une ressource vivante, porteuse de mémoire et de développement. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Synthèse complète sur le numérique dans l’éducation en Afrique de l’Ouest",
+        "enonce": "Corpus :\n- Doc. 1 : Article de presse (2024) présentant l'essor des plateformes de révision mobile et hors ligne au Sénégal, qui démocratisent l'accès aux cours de qualité dans les zones éloignées.\n- Doc. 2 : Extrait d'un rapport institutionnel (2023) chiffrant la fracture numérique (accès inégal à l'électricité, coût des données mobiles, manque d'équipements dans les lycées ruraux).\n- Doc. 3 : Essai d'un pédagogue (2024) rappelant que l'outil numérique ne peut jamais remplacer la relation humaine entre l'enseignant et l'élève, mais qu'il libère du temps pour l'accompagnement individualisé.\nTravail demandé : Élaborez le plan détaillé croisé en deux parties, puis rédigez intégralement l'introduction, la première grande partie développée, la transition et la conclusion.",
+        "corrige_etapes": [
+          "1. Plan détaillé croisé : I. Les promesses pédagogiques du numérique éducatif (A. Élargir l'accès aux ressources de qualité : Doc. 1 + Doc. 3 ; B. Renouveler la posture de l'enseignant vers l'accompagnement : Doc. 3 + Doc. 1). II. Les obstacles structurels et humains à surmonter (A. La persistance d'une fracture matérielle et territoriale : Doc. 2 + nuance du Doc. 1 sur le hors-ligne ; B. Le refus de substituer la machine à la médiation humaine : Doc. 3 + Doc. 2).",
+          "2. Introduction rédigée : « L'intégration rapide des technologies numériques dans les systèmes scolaires ouest-africains suscite à la fois de vifs espoirs et de sérieuses interrogations. Dans quelle mesure le numérique transforme-t-il l'accès au savoir et la pédagogie, tout en se heurtant à des limites matérielles et humaines ? Trois documents récents éclairent ce débat : un article de presse de 2024 consacré aux plateformes mobiles de révision au Sénégal, un rapport institutionnel de 2023 évaluant la fracture numérique dans les établissements, et un essai pédagogique de 2024 portant sur la place de l'enseignant. Nous analyserons d'abord les atouts du numérique en faveur de la démocratisation et de l'accompagnement scolaire, avant d'examiner les obstacles structurels et pédagogiques qui conditionnent sa réussite. »",
+          "3. Partie I intégralement rédigée : « Les documents du dossier soulignent d'abord le potentiel du numérique pour élargir l'accès au savoir. Ainsi, l'article de presse de 2024 met en évidence le rôle décisif des applications mobiles conçues pour fonctionner hors ligne, qui permettent aux élèves des régions éloignées de disposer des mêmes supports structurés que ceux des grands centres urbains. Cette démocratisation technique s'accompagne, selon le pédagogue du troisième document, d'une évolution féconde des pratiques de classe : en facilitant la consultation autonome des cours et des exercices de base, les outils numériques dégagent un temps précieux que le professeur peut consacrer à la remédiation et au dialogue avec les élèves en difficulté. Loin de se limiter à un simple support de diffusion, la technologie apparaît donc dans ces deux sources comme un levier de personnalisation des apprentissages. »",
+          "4. Transition et Conclusion rédigées : Transition : « Toutefois, si ces avancées ouvrent des perspectives prometteuses pour l'école ouest-africaine, les auteurs du dossier rappellent avec insistance que le déploiement du numérique se heurte encore à de profondes inégalités matérielles et à des limites pédagogiques incontournables. »\nConclusion : « Au terme de cette confrontation, il ressort que le numérique éducatif en Afrique de l'Ouest offre un levier réel de démocratisation du savoir et de soutien à l'enseignement, notamment grâce aux solutions mobiles adaptées. Cependant, le rapport institutionnel et l'essai pédagogique convergent pour montrer que ces bénéfices demeurent tributaires de la résorption de la fracture énergétique et matérielle, ainsi que du maintien de la relation humaine au cœur de l'acte d'enseigner. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Synthèse complète sur les langues nationales et le français à l’école",
+        "enonce": "Corpus :\n- Doc. 1 : Linguiste sénégalais (2023) démontrant par des enquêtes de terrain que l'apprentissage initial de la lecture dans la langue maternelle (wolof, pulaar, sérère, diola...) accélère la compréhension et réduit l'échec scolaire.\n- Doc. 2 : Écrivain francophone (2022) défendant la maîtrise du français comme langue d'ouverture internationale, scientifique et universitaire, tout en rejetant toute hiérarchie entre les langues.\n- Doc. 3 : Rapport éducatif (2024) soulignant les défis pratiques du bilinguisme scolaire : formation des enseignants, production de manuels standardisés et financement public.\nTravail demandé : Rédigez intégralement la synthèse structurée (introduction, deux parties croisées avec transition, conclusion) en 300 à 350 mots environ, dans une neutralité absolue.",
+        "corrige_etapes": [
+          "1. Introduction : « La place respective des langues nationales et du français dans le système éducatif sénégalais fait l'objet d'un débat récurrent entre impératifs pédagogiques, identitaires et internationaux. Comment articuler efficacement l'enseignement des langues maternelles et celui du français à l'école ? Trois sources récentes examinent cette question : une étude de linguiste de 2023 sur les acquis précoces en langue maternelle, la réflexion d'un écrivain francophone de 2022 sur le rôle du français, et un rapport éducatif de 2024 consacré aux contraintes de mise en œuvre. Nous étudierons d'abord la complémentarité pédagogique et culturelle des deux langues, puis les conditions pratiques nécessaires à la réussite d'une école bilingue. »",
+          "2. Développement — Partie I : « Loin d'opposer frontalement langues nationales et français, les deux premiers documents mettent en lumière leurs fonctions complémentaires. S'appuyant sur des enquêtes de terrain, le linguiste du document 1 établit que l'alphabétisation initiale dans la langue maternelle de l'enfant facilite l'assimilation des concepts fondamentaux et limite le décrochage scolaire. Parallèlement, l'écrivain du second texte refuse toute hiérarchie culturelle entre les idiomes, mais rappelle que la maîtrise solide du français demeure indispensable pour accéder aux échanges scientifiques, universitaires et internationaux. Ainsi se dessine une convergence en faveur d'un bilinguisme additif plutôt que d'une exclusion mutuelle. »",
+          "3. Transition + Développement — Partie II : « Néanmoins, le passage de ce principe consensuel à sa généralisation dans les salles de classe soulève des défis logistiques considérables. Comme le souligne le rapport éducatif de 2024, l'introduction durable des langues nationales exige des investissements financiers soutenus, l'édition de manuels scolaires standardisés dans les différentes langues codifiées et, surtout, une formation initiale et continue adaptée pour le corps enseignant. Sans ces préalables matériels et humains, les bénéfices cognitifs observés par le linguiste risquent de rester confinés à des projets pilotes. »",
+          "4. Conclusion : « En somme, le dossier converge vers l'idée d'une complémentarité féconde entre l'enracinement linguistique par les langues nationales et l'ouverture mondiale assurée par le français, tout en rappelant que le succès d'un tel modèle repose sur une planification rigoureuse des moyens pédagogiques et financiers. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le statut du redacteur dans une synthese de documents ?",
+        "question": "Quel est l'objectif principal d'une synthèse de documents ?",
         "options": [
-          "Il donne son avis critique sur les auteurs du corpus.",
-          "Il synthetise de maniere neutre et objective les idees des documents.",
-          "Il complete les lacunes des textes par ses propres connaissances.",
-          "Il developpe une argumentation personnelle inspiree des textes."
+          "Défendre son opinion personnelle face aux auteurs.",
+          "Rendre compte de façon objective, concise et structurée des idées d’un corpus en confrontant les documents.",
+          "Recopier les meilleurs paragraphes de chaque document.",
+          "Résumer uniquement le texte le plus long."
         ],
         "correctIndex": 1,
-        "explanation": "Le redacteur doit observer une neutralite absolue et s'effacer derriere les auteurs du corpus sans emettre d'avis personnel."
+        "explanation": "La synthèse met en dialogue l'ensemble des documents du dossier de manière neutre, fidèle et organisée autour d'un plan thématique."
       },
       {
-        "question": "Qu'appelle-t-on la methode de la 'juxtaposition' dans une synthese ?",
+        "question": "Quel pronom personnel est strictement banni dans une synthèse de documents ?",
         "options": [
-          "Une methode recommandée pour croiser les sources.",
-          "Une analyse qui consiste a etudier les documents l'un apres l'autre sans les croiser.",
-          "Une technique de citation directe des textes.",
-          "Un procede pour introduire des exemples exterieurs."
+          "Il / Elle (renvoyant à un auteur).",
+          "Je (exprimant le point de vue du rédacteur).",
+          "Ils / Elles (désignant les auteurs).",
+          "On (tournure impersonnelle neutre)."
         ],
         "correctIndex": 1,
-        "explanation": "La juxtaposition consiste a traiter les documents separement (d'abord le texte A, puis le texte B), ce qui constitue une faute methodologique majeure."
+        "explanation": "Le rédacteur s'efface totalement : l'usage du « je » et de toute marque de subjectivité personnelle est interdit."
       },
       {
-        "question": "Quel type de plan doit-on adopter obligatoirement pour une synthese ?",
+        "question": "À quoi sert le tableau de confrontation réalisé au brouillon ?",
         "options": [
-          "Un plan chronologique suivant la date de publication des textes.",
-          "Un plan lineaire suivant l'ordre des documents du dossier.",
-          "Un plan thematique croisant les apports des differents documents.",
-          "Un plan dialectique personnel avec these, antithese et synthese."
+          "À recopier intégralement le texte des documents.",
+          "À croiser les idées des différents documents par thèmes pour repérer convergences, complémentarités et divergences.",
+          "À compter le nombre de mots de chaque article.",
+          "À rédiger directement la conclusion."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le tableau à double entrée permet de visualiser immédiatement sur quels points les auteurs s'accordent, se complètent ou s'opposent."
+      },
+      {
+        "question": "Que doit-on faire si le dossier contient un tableau statistique ou un dessin de presse ?",
+        "options": [
+          "L’ignorer car ce n’est pas un texte rédigé.",
+          "Le traiter uniquement dans une phrase à la fin de la conclusion.",
+          "L’analyser pleinement et l’intégrer dans la confrontation thématique au même titre que les textes.",
+          "Le redessiner sur la copie."
         ],
         "correctIndex": 2,
-        "explanation": "Le plan doit etre thematique et confronter les auteurs autour d'axes communs et non document par document."
+        "explanation": "Tous les documents du corpus doivent être exploités : un graphique confirme ou nuance une thèse, un dessin illustre une critique."
       },
       {
-        "question": "Est-il permis d'utiliser des citations directes abondantes dans la synthese ?",
+        "question": "Quelle est la règle concernant les citations directes entre guillemets dans une synthèse ?",
         "options": [
-          "Oui, pour prouver que l'on a lu les textes originaux.",
-          "Non, les citations doivent etre extremement rares, courtes et integrees.",
-          "Oui, a condition de citer au moins un tiers de chaque document.",
-          "Non, toute citation est totalement interdite."
+          "Il faut citer au moins trois lignes par paragraphe.",
+          "Elles doivent être rarissimes et très courtes (mots-clés irremplaçables), car la synthèse repose sur la reformulation.",
+          "Il faut copier la première phrase de chaque texte.",
+          "Il faut citer sans jamais mettre de guillemets."
         ],
         "correctIndex": 1,
-        "explanation": "Les citations textuelles doivent etre tres limitees et courtes ; la synthese repose essentiellement sur la reformulation."
+        "explanation": "La synthèse évalue la capacité à reformuler fidèlement ; les citations directes restent exceptionnelles et très brèves."
       },
       {
-        "question": "Quel element ne doit jamais figurer dans une conclusion de synthese ?",
+        "question": "Parmi ces plans, lequel est une faute méthodologique (juxtaposition) ?",
         "options": [
-          "Le bilan des developpements precedents.",
-          "La synthese des points de convergence et de divergence.",
-          "Une ouverture personnelle ou un jugement de valeur sur le sujet.",
-          "Le rappel de la problematique generale."
+          "I. Constats partagés ; II. Divergences d’interprétation ; III. Pistes d’action.",
+          "I. Analyse du Document 1 ; II. Analyse du Document 2 ; III. Analyse du Document 3.",
+          "I. Les bénéfices du phénomène ; II. Ses limites et risques.",
+          "I. Causes économiques ; II. Conséquences sociales."
+        ],
+        "correctIndex": 1,
+        "explanation": "Un plan qui suit l'ordre des documents (I = Doc 1, II = Doc 2...) juxtapose les sources au lieu de les confronter."
+      },
+      {
+        "question": "Que doit contenir l'introduction d'une synthèse de documents ?",
+        "options": [
+          "L’avis personnel du candidat dès la première phrase.",
+          "Amorce neutre, problématique commune, présentation conjointe des documents et annonce du plan.",
+          "Le résumé détaillé du premier document.",
+          "Uniquement la liste des titres des documents avec des puces."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'introduction présente le sujet, la problématique, le corpus et le plan avec sobriété et neutralité."
+      },
+      {
+        "question": "Quel temps verbal est généralement privilégié pour rédiger le corps d'une synthèse ?",
+        "options": [
+          "Le passé simple littéraire.",
+          "Le présent de l’indicatif (présent d’énonciation / de vérité générale).",
+          "Le futur antérieur.",
+          "L’imparfait du subjonctif."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le présent de l'indicatif assure la clarté et l'actualité de l'exposé des idées des auteurs (« L'auteur souligne que... »)."
+      },
+      {
+        "question": "Parmi ces verbes introducteurs, lequel rompt la neutralité obligatoire ?",
+        "options": [
+          "Souligne que...",
+          "Nuance en précisant que...",
+          "Affirme brillamment et avec raison que...",
+          "Objecte que..."
         ],
         "correctIndex": 2,
-        "explanation": "La conclusion doit se limiter a un bilan objectif et ne pas comporter d'ouverture speculative ou d'avis personnel."
+        "explanation": "Les mots « brillamment » et « avec raison » expriment un jugement de valeur favorable du rédacteur, ce qui est interdit."
       },
       {
-        "question": "Comment doit-on designer les documents dans le corps du texte redige ?",
+        "question": "Dans une synthèse, comment traite-t-on une divergence franche entre le Document 1 et le Document 2 ?",
         "options": [
-          "En utilisant des references neutres comme 'le premier texte' ou 'l'auteur du document 2'.",
-          "En citant uniquement le nom des auteurs sans faire reference aux documents.",
-          "En donnant des surnoms familiers aux auteurs.",
-          "En omettant toute reference aux sources pour laisser couler le texte."
+          "On choisit le document qui semble avoir raison et on supprime l’autre.",
+          "On expose objectivement l’opposition à l’aide de connecteurs (en revanche, à l’inverse, contrairement à) sans trancher.",
+          "On invente un troisième auteur pour les départager.",
+          "On écrit que le Document 2 se trompe."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le rédacteur met en lumière la divergence de façon impartiale sans jamais donner raison à l'un ou à l'autre."
+      },
+      {
+        "question": "Qu'arrive-t-il si le candidat oublie d'exploiter un des quatre documents du corpus ?",
+        "options": [
+          "Ce n’est pas grave si les trois autres sont bien résumés.",
+          "C’est une faute majeure lourdement sanctionnée par le barème.",
+          "Cela rapporte un bonus de concision.",
+          "Le correcteur ajoute le document manquant."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'exploitation complète et équilibrée du corpus est un critère fondamental de l'évaluation d'une synthèse."
+      },
+      {
+        "question": "Pourquoi faut-il proscrire une « ouverture personnelle » en conclusion de synthèse ?",
+        "options": [
+          "Parce qu’elle risquerait d’introduire des éléments extérieurs au corpus ou un avis subjectif.",
+          "Parce que la conclusion est facultative.",
+          "Parce qu’on ne doit jamais dépasser deux lignes en conclusion.",
+          "Parce que les ouvertures sont réservées au compte rendu."
         ],
         "correctIndex": 0,
-        "explanation": "L'utilisation de references neutres et rigoureuses permet d'identifier clairement l'origine des idees sans rompre la fluidite de la demonstration."
+        "explanation": "Toute idée absente du corpus étant interdite, la conclusion doit rester strictement fidèle au bilan objectif du dossier."
       }
     ],
     "fiche_memo": [
-      "Objectivité absolue : bannir l'utilisation de la premiere personne ('je', 'nous') et tout jugement personnel.",
-      "Prohiber la juxtaposition : croiser obligatoirement les documents autour d'un plan thématique.",
-      "Tableau de confrontation : outil préparatoire indispensable pour repérer convergences et divergences.",
-      "Plan thématique : composer deux ou trois parties équilibrées subdivisées en sous-parties.",
-      "Citations rarissimes : privilégier la reformulation fidèle et éliminer les exemples superflus.",
-      "Exploitation intégrale : tous les documents du corpus doivent impérativement être pris en compte."
+      "Objectivité absolue : bannir « je », « à mon avis » et tout adverbe ou adjectif axiologique (heureusement, à tort, brillamment).",
+      "Fidélité stricte au corpus : zéro connaissance extérieure, zéro exemple personnel hors dossier.",
+      "Proscrire la juxtaposition (Doc 1 puis Doc 2) : bâtir un plan thématique qui croise les documents dans chaque partie.",
+      "Utiliser au brouillon un tableau de confrontation à double entrée (documents en colonnes, thèmes en lignes).",
+      "Exploiter l'intégralité du corpus de manière équilibrée, y compris les tableaux chiffrés, graphiques et dessins de presse.",
+      "Reformuler constamment les idées avec ses propres mots ; limiter les citations entre guillemets à quelques mots-clés irremplaçables.",
+      "Introduction sobre en 4 temps : amorce neutre, problématique, présentation conjointe du corpus, annonce du plan.",
+      "Conclusion brève et objective : bilan des convergences et tensions du dossier, sans prise de position ni ouverture extérieure."
     ],
     "lexique": [
       {
         "terme": "Corpus",
-        "definition": "Ensemble cohérent de textes et de documents iconographiques ou statistiques soumis à l'étude."
+        "definition": "Ensemble cohérent de documents de natures variées (textes, tableaux, graphiques, images) réunis autour d'une problématique commune."
       },
       {
-        "terme": "Problématique",
-        "definition": "Fil conducteur ou question centrale qui sous-tend l'analyse et relie l'ensemble des documents du dossier."
+        "terme": "Tableau de confrontation",
+        "definition": "Grille préparatoire à double entrée qui aligne horizontalement les positions des différents documents sur chaque aspect du sujet."
       },
       {
         "terme": "Juxtaposition",
-        "definition": "Erreur méthodologique consistant à analyser les documents les uns après les autres sans les croiser."
+        "definition": "Erreur méthodologique majeure consistant à analyser les documents successivement les uns après les autres sans les croiser."
       },
       {
         "terme": "Convergence",
-        "definition": "Point d'accord ou de ressemblance entre les thèses défendues par différents auteurs du corpus."
+        "definition": "Point d'accord ou constat partagé entre deux ou plusieurs documents du corpus."
       },
       {
         "terme": "Divergence",
-        "definition": "Point de contradiction, d'opposition ou de nuance prononcée entre les documents du dossier."
+        "definition": "Opposition, contradiction ou désaccord net entre les thèses défendues par différents auteurs du dossier."
       },
       {
-        "terme": "Neutralité",
-        "definition": "Principe fondamental exigeant l'effacement total du rédacteur et l'absence de tout avis personnel."
+        "terme": "Reformulation",
+        "definition": "Réécriture fidèle d'une idée avec ses propres mots afin de synthétiser le propos sans recopier le texte source."
+      },
+      {
+        "terme": "Neutralité énonciative",
+        "definition": "Effacement complet du rédacteur qui s'interdit tout pronom de la première personne et tout jugement de valeur."
+      },
+      {
+        "terme": "Document pivot",
+        "definition": "Document le plus riche ou le plus structuré du corpus, analysé en premier pour dégager les principaux axes du tableau de confrontation."
+      },
+      {
+        "terme": "Axiologique (terme)",
+        "definition": "Mot ou expression portant un jugement de valeur positif ou négatif (ex. : « admirablement », « hélas »), strictement interdit en synthèse."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règles d’or",
+        "front": "Quelles sont les trois lois fondamentales de la synthèse de documents ?",
+        "back": "Objectivité (effacement total du rédacteur), fidélité (aucun apport extérieur au corpus) et concision (reformulation sans plagiat)."
+      },
+      {
+        "tag": "Piège majeur",
+        "front": "Qu’est-ce que la juxtaposition et comment l’éviter ?",
+        "back": "C'est le fait de résumer les documents un par un. On l'évite en bâtissant un tableau de confrontation et un plan thématique où chaque partie croise au moins deux documents."
+      },
+      {
+        "tag": "Brouillon",
+        "front": "Comment s’organise un tableau de confrontation ?",
+        "back": "Les documents sont placés en colonnes et les axes thématiques en lignes horizontales, ce qui fait apparaître immédiatement accords (=), oppositions (≠) et compléments (+)."
+      },
+      {
+        "tag": "Corpus varié",
+        "front": "Comment exploiter un graphique ou une caricature dans une synthèse ?",
+        "back": "On dégage la tendance chiffrée ou le message satirique et on l'intègre directement dans les parties du plan pour confirmer, nuancer ou contredire les textes."
+      },
+      {
+        "tag": "Citations",
+        "front": "Quelle est la règle sur les citations entre guillemets en synthèse ?",
+        "back": "Elles doivent être rarissimes et très brèves (2 à 4 mots clés irremplaçables) ; le reste doit être intégralement reformulé."
+      },
+      {
+        "tag": "Conclusion",
+        "front": "En quoi la conclusion d’une synthèse diffère-t-elle de celle d’une dissertation ?",
+        "back": "Elle reste strictement neutre, ne contient aucun avis personnel et ne propose pas d'ouverture extérieure au dossier."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la methode de la synthese de documents au baccalaureat, axee sur la neutralite, le tableau de confrontation et l'elaboration d'un plan thematique croise."
+    }
   },
   {
     "id": "tle-fr-14-compte-rendu-rapport",
@@ -39231,229 +42000,437 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 14,
     "titre_chapitre": "Le compte rendu et le rapport",
     "duree_heures": 4,
+    "partie": "Partie IV — Écrits professionnels et fonctionnels",
+    "resume_court": "Maîtrise complète de deux écrits administratifs et professionnels majeurs : le compte rendu (relation fidèle, impartiale et objective des faits ou d'une réunion) et le rapport (étude analytique approfondie débouchant obligatoirement sur des recommandations opérationnelles d'aide à la décision), avec leurs normes de présentation au Sénégal et leur style administratif rigoureux.",
     "objectifs_pedagogiques": [
-      "Distinguer les fonctions fondamentales du compte rendu et du rapport dans le cadre professionnel et administratif.",
-      "Maîtriser la structure formelle et les mentions d'en-tête de ces deux écrits.",
-      "Adopter un niveau de langue rigoureux, impersonnel, clair et adapté à la communication administrative."
+      "Distinguer avec précision le compte rendu (informatif et neutre), le rapport (analytique et prescriptif) et le procès-verbal (officiel et juridique).",
+      "Maîtriser les mentions réglementaires de mise en page et d’en-tête dans la pratique administrative sénégalaise.",
+      "Rédiger un compte rendu de réunion ou d’événement au style indirect, en restituant les faits sans aucun jugement de valeur.",
+      "Construire un rapport structuré (constat, analyse des causes, conséquences et recommandations concrètes) destiné à éclairer une décision hiérarchique.",
+      "Employer un style professionnel clair, concis et impersonnel en évitant les lourdeurs administratives et la subjectivité."
     ],
     "prerequis": [
-      "Maîtrise des techniques de résumé et de synthèse de textes.",
-      "Connaissance des registres de langue (courant et soutenu) et de la syntaxe de la phrase impersonnelle."
+      "Maîtrise du discours rapporté (discours indirect) et de la concordance des temps.",
+      "Capacité à hiérarchiser des informations essentielles (prise de notes et synthèse).",
+      "Connaissance des registres de langue courant et soutenu, ainsi que des tournures impersonnelles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la différence majeure entre un compte rendu et un rapport ?",
+        "options": [
+          "Le compte rendu est toujours plus long que le rapport.",
+          "Le compte rendu relate objectivement des faits sans jugement, tandis que le rapport analyse une situation et propose des solutions.",
+          "Le rapport interdit toute analyse des causes.",
+          "Le compte rendu s’écrit uniquement à la première personne du singulier."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le compte rendu a une fonction purement informative et mémorielle ; le rapport est un outil d'analyse et d'aide à la décision qui s'achève par des recommandations."
+      },
+      {
+        "question": "Laquelle de ces phrases est conforme aux règles d'objectivité d'un compte rendu de réunion ?",
+        "options": [
+          "« La réunion a été très ennuyeuse et certains membres ont parlé pour ne rien dire. »",
+          "« J’ai personnellement trouvé que le trésorier avait tort sur le budget. »",
+          "« Le trésorier a présenté le bilan financier ; deux membres ont demandé un délai supplémentaire pour examiner les justificatifs. »",
+          "« Heureusement, le président a imposé la meilleure solution. »"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cette phrase rapporte des faits vérifiables, au style indirect, sans aucune marque de jugement personnel."
+      },
+      {
+        "question": "Que doit impérativement contenir la conclusion d'un rapport administratif ou professionnel ?",
+        "options": [
+          "La liste alphabétique de tous les élèves de l’établissement.",
+          "Des propositions ou recommandations concrètes destinées à guider la décision du destinataire.",
+          "Une citation poétique sans lien avec le dossier.",
+          "La seule heure de levée de séance."
+        ],
+        "correctIndex": 1,
+        "explanation": "Un rapport sans recommandations finales manque sa finalité principale : éclairer et orienter l'action de l'autorité décisionnaire."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Distinctions fondamentales : Compte rendu et Rapport",
+        "titre": "1. Distinguer compte rendu, rapport et procès-verbal",
         "explication_complete": [
-          "Dans la pratique administrative et professionnelle, le compte rendu et le rapport sont deux écrits indispensables mais aux finalités bien distinctes. Il importe de ne point les confondre, car leur structure et leur exigence intellectuelle diffèrent profondément.",
-          "Le compte rendu est, par definition, une relation objective, fidèle et neutre d'un événement, d'une réunion, d'un incident ou d'une visite. Le rédacteur endosse le rôle d'un observateur impartial qui consigne par écrit les faits sans y ajouter ni avis personnel, ni interprétation, ni proposition de solution. Sa valeur est essentiellement mémorielle et informative.",
-          "À l'inverse, le rapport est une étude approfondie d'une question, d'un problème ou d'une situation complexe. Il ne se limite pas à exposer les faits : il les analyse, en tire des conclusions et s'achève obligatoirement par des propositions ou des suggestions destinées à guider la prise de décision de l'autorité compétente."
+          "Dans la vie administrative, associative et professionnelle au Sénégal (établissements scolaires, ministères, collectivités territoriales, entreprises), savoir choisir le bon type d'écrit en fonction de l'objectif poursuivi est une compétence fondamentale. Le compte rendu, le rapport et le procès-verbal sont souvent confondus par les élèves, alors qu'ils répondent à des finalités nettement distinctes.",
+          "Le compte rendu est un document informatif qui relate de manière fidèle, exacte et impartiale un événement déjà accompli : une réunion du conseil d'établissement, une visite pédagogique, une mission sur le terrain ou un incident ponctuel. Le rédacteur se comporte comme un témoin neutre : il sélectionne l'essentiel, restitue les faits et les échanges avec exactitude, mais s'interdit formellement tout commentaire personnel, toute interprétation psychologique et toute proposition d'action.",
+          "Le rapport, en revanche, est un document d'étude et d'aide à la décision adressé le plus souvent à un supérieur hiérarchique (Proviseur, Inspecteur d'Académie, Maire, Directeur général). S'il part bien d'un constat factuel et vérifiable, il va beaucoup plus loin que le compte rendu : il décortique les causes d'un dysfonctionnement ou les enjeux d'un projet, en évalue les conséquences chiffrées ou humaines, et s'achève obligatoirement par des recommandations concrètes, hiérarchisées et réalistes soumises à l'approbation du destinataire.",
+          "Il convient enfin de ne pas confondre le compte rendu avec le procès-verbal (PV). Le procès-verbal est un acte officiel à valeur juridique ou probatoire (PV de délibération du Baccalauréat, PV d'assemblée générale, PV de constat de police) établi par une personne habilitée, qui engage officiellement les signataires et obéit à des formules consacrées très strictes (« L'an deux mille vingt-six et le... »)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La règle d'or de l'impartialité",
-            "contenu": "Le compte rendu exclut tout pronom de la première personne (je, nous) et tout jugement de valeur. Le rapport, tout en restant objectif dans son analyse, peut utiliser la troisième personne du singulier et introduire des recommandations argumentées."
+            "titre": "Tableau comparatif rapide : Compte rendu vs Rapport",
+            "contenu": "- Finalité : Compte rendu = Informer et garder une trace fidèle / Rapport = Analyser et aider à décider.\n- Posture du rédacteur : Compte rendu = Observateur neutre et effacé / Rapport = Analyste rigoureux qui formule un diagnostic.\n- Conclusion : Compte rendu = Heure de clôture ou bilan factuel sans avis / Rapport = Propositions et mesures concrètes soumises à décision."
           },
           {
             "type": "ATTENTION",
-            "titre": "Confusion fréquente entre faits et avis",
-            "contenu": "Dans un compte rendu, écrire 'La réunion a été houleuse et peu productive' constitue une faute méthodologique grave. Il convient d'écrire : 'La discussion a duré deux heures et les participants n'ont pu trouver un accord sur le budget.'"
+            "titre": "Ne jamais confondre fait observable et jugement subjectif",
+            "contenu": "Dans un compte rendu, écrire « Les délégués se sont montrés agressifs et indisciplinés » est un jugement subjectif fautif. Il faut consigner le fait brut : « Trois délégués ont pris la parole simultanément et contesté le calendrier proposé ; le président de séance a suspendu les débats pendant dix minutes. »"
           }
-        ]
+        ],
+        "formules": []
       },
       {
-        "titre": "2. Structure et normes rédactionnelles du compte rendu",
+        "titre": "2. Structure, mentions réglementaires et rédaction du compte rendu",
         "explication_complete": [
-          "Le compte rendu obéit à une mise en page normalisée et rigoureuse. L'en-tête doit comporter les mentions administratives usuelles permettant d'identifier l'institution, le service émetteur, la date et l'objet précis du document.",
-          "Le corps du texte s'articule généralement selon un plan chronologique ou thématique. S'il s'agit d'une réunion, le rédacteur suit l'ordre de l'ordre du jour : adoption du procès-verbal précédent, communications, questions inscrites à l'ordre du jour, divers.",
-          "La rédaction doit se faire au style indirect et au passé (passé composé ou imparfait), en restituant fidèlement l'essentiel des interventions sans pour autant verser dans le sténogramme exhaustif."
+          "La présentation d'un compte rendu administratif obéit à des normes précises qui facilitent son archivage et sa lecture rapide. L'en-tête comporte en haut à gauche le timbre de l'institution ou de l'établissement (par exemple : République du Sénégal — Ministère de l'Éducation nationale — Inspection d'Académie de Thiès — Lycée Malick Sy), en haut à droite le lieu et la date de rédaction, puis un titre centré et explicite (« COMPTE RENDU DE LA RÉUNION DU CONSEIL DE GESTION DU 14 NOVEMBRE 2025 »).",
+          "L'introduction du compte rendu de réunion réunit systématiquement les informations de cadrage : la date, l'heure d'ouverture, le lieu exact, le nom et la fonction du président de séance, la liste (ou le nombre) des présents, excusés et absents (souvent renvoyée en annexe si l'assemblée est nombreuse), ainsi que le rappel exact des points inscrits à l'ordre du jour.",
+          "Le corps du texte peut suivre deux organisations selon la nature de l'événement : le plan chronologique (qui suit point par point l'ordre du jour d'une réunion ou le déroulement horaire d'une visite) ou le plan thématique/analytique (qui regroupe les interventions par grands dossiers lorsqu'une discussion a été dense et foisonnante). Attention : un bon compte rendu n'est jamais une transcription mot à mot (sténographie) ; il synthétise les prises de parole au discours indirect (« Monsieur Diop a rappelé que... », « La commission pédagogique a souligné... ») en faisant ressortir clairement les décisions actées.",
+          "La conclusion est brève et strictement factuelle : elle mentionne que l'ordre du jour est épuisé, indique l'heure exacte de levée de la séance et, le cas échéant, la date retenue pour la prochaine rencontre. Le document se termine en bas à droite par la signature du rédacteur (secrétaire de séance) et, si nécessaire, le visa du président de séance en bas à gauche."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Méthode de rédaction d'un compte rendu de réunion",
-            "contenu": "1. Collecter les notes de manière scrupuleuse. 2. Classer les informations par thèmes ou chronologiquement. 3. Rédiger l'introduction en rappelant le cadre, la date, le lieu et la présidence. 4. Développer chaque point de l'ordre du jour avec neutralité. 5. Conclure par l'heure de levée de la séance et la date de la prochaine réunion."
+            "titre": "Les 5 étapes pour réussir un compte rendu de réunion",
+            "contenu": "1. Préparer une feuille de prise de notes reprenant l'ordre du jour et la liste des participants.\n2. Noter les faits clés, les chiffres précis, les noms des intervenants et surtout les décisions votées ou arrêtées.\n3. Rédiger rapidement après la réunion pendant que les échanges sont frais.\n4. Employer le discours indirect et les temps du passé (passé composé / imparfait) ou le présent de narration cohérent.\n5. Relire pour vérifier l'absence totale d'opinion personnelle et l'exactitude des noms et chiffres."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Extrait d'en-tête de compte rendu",
-            "contenu": "MINISTÈRE DE L'ÉDUCATION NATIONALE\nInspection d'Académie de Dakar\nLycée Lamine Senghor\nObjet : Compte rendu de la première réunion du Conseil d'établissement\nDate : 12 novembre 2023"
+            "titre": "En-tête et introduction types d’un compte rendu scolaire au Sénégal",
+            "contenu": "RÉPUBLIQUE DU SÉNÉGAL\nMinistère de l'Éducation nationale\nInspection d'Académie de Dakar — Lycée Lamine Guèye\nDakar, le 18 janvier 2026\n\nCOMPTE RENDU DE LA RÉUNION DE PRÉPARATION DU BAC BLANC\n\nLe samedi 17 janvier 2026, à 10 heures, s'est tenue dans la salle des professeurs du Lycée Lamine Guèye la réunion consacrée à l'organisation du Baccalauréat blanc, sous la présidence de M. le Proviseur. Étaient présents vingt-quatre enseignants de Terminale et les trois censeurs (liste d'émargement en annexe). Trois points figuraient à l'ordre du jour : 1. Calendrier des épreuves ; 2. Harmonisation des sujets ; 3. Organisation de la surveillance."
           }
-        ]
+        ],
+        "formules": []
       },
       {
-        "titre": "3. Structure et exigences méthodologiques du rapport",
+        "titre": "3. Architecture et démarche analytique du rapport",
         "explication_complete": [
-          "Le rapport est un document d'aide à la décision par excellence. Sa structure est plus élaborée que celle du compte rendu et s'apparente à une dissertation structurée adaptée aux normes professionnelles.",
-          "Il comprend généralement un titre explicite, une introduction qui pose le problème et annonce le plan, un développement divisé en parties analytiques (constat, analyse des causes, conséquences), et enfin une conclusion assortie de propositions concrètes et opérationnelles.",
-          "Le style doit être rigoureux, le vocabulaire précis et technique, et la syntaxe parfaitement maîtrisée. L'argumentation repose sur des faits vérifiables, des chiffres et des données objectives."
+          "Contrairement au compte rendu qui regarde vers le passé pour témoigner, le rapport est tourné vers l'action future : il sert à éclairer la décision d'un responsable. On distingue couramment le rapport d'activité (bilan annuel d'un club, d'un service ou d'une association), le rapport de stage (bilan réflexif d'une immersion professionnelle), le rapport d'incident (analyse d'une panne, d'un accident ou d'une perturbation) et le rapport d'étude ou de mission (prospection avant un projet).",
+          "L'en-tête du rapport précise clairement l'émetteur (service ou auteur), le destinataire (« Rapport à l'attention de Monsieur le Proviseur » ou « à Monsieur le Maire de Saint-Louis »), le lieu et la date, ainsi qu'un objet formulé de façon nominale et précise (« Objet : Rapport relatif à la dégradation des équipements informatiques de la salle multimédia »).",
+          "Le corps du rapport obéit à une progression logique et démonstrative en trois temps, clairement structurée par des titres et sous-titres explicites (à la différence de la dissertation littéraire, les écrits professionnels utilisent des intertitres numérotés pour permettre une lecture rapide par le décideur) : 1) L'exposé objectif des faits (le constat chiffré, daté et vérifiable) ; 2) L'analyse approfondie (les causes structurelles ou ponctuelles et les conséquences mesurables) ; 3) Les recommandations opérationnelles, classées par ordre de priorité (court terme / moyen terme) et accompagnées si possible d'une estimation de coût (en FCFA) ou de délai.",
+          "La conclusion du rapport résume l'urgence ou l'intérêt stratégique du dossier et invite respectueusement le destinataire à valider les mesures suggérées, en recourant à une formule d'usage sobre telle que : « Telles sont les observations et les propositions que j'ai l'honneur de soumettre à votre haute appréciation. »"
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "L'obligation de proposition dans le rapport",
-            "contenu": "Un rapport sans propositions finales perd sa raison d'être. L'analyste doit impérativement guider l'autorité en suggérant des mesures correctives ou des orientations stratégiques."
+            "titre": "Les critères d’une bonne recommandation dans un rapport",
+            "contenu": "Une recommandation efficace ne reste jamais vague (« il faudrait faire mieux »). Elle doit être concrète, réaliste, chiffrée ou datée, et indiquer qui agit : ex. « Allouer un budget de 350 000 FCFA pour le remplacement des six onduleurs défectueux avant le 15 mars et instaurer un cahier de suivi quotidien tenu par le responsable de la salle. »"
+          },
+          {
+            "type": "METHODE",
+            "titre": "Plan type d’un rapport d’incident ou d’étude",
+            "contenu": "Introduction : rappel de la mission ou du fait déclencheur + problématique opérationnelle + annonce du plan.\nI. État des lieux et constat chiffré des faits.\nII. Analyse des causes et évaluation des conséquences.\nIII. Propositions de mesures correctives et calendrier de mise en œuvre.\nConclusion : synthèse et soumission respectueuse à la décision du destinataire."
           }
-        ]
+        ],
+        "formules": []
       },
       {
-        "titre": "4. Le niveau de langue et le style professionnel",
+        "titre": "4. Maîtriser le style administratif : clarté, impersonnalité et concision",
         "explication_complete": [
-          "Qu'il s'agisse d'un compte rendu ou d'un rapport, la qualité de la langue est un critère d'évaluation déterminant. Le locuteur doit bannir tout familiarisme, toute expression triviale ou régionale non consacrée.",
-          "L'utilisation de la voix passive et des tournures impersonnelles (Il convient de, Il est apparu que, Il a été décidé) garantit la distance nécessaire et l'objectivité requise pour ces écrits administratifs.",
-          "L'orthographe, la ponctuation et la mise en page participent pleinement à la lisibilité et à la crédibilité du document produit."
+          "La crédibilité d'un compte rendu ou d'un rapport repose autant sur la justesse de son contenu que sur la rigueur de son écriture. Le style administratif et professionnel obéit à quatre exigences cardinales : la courtoisie, l'objectivité, la clarté et la concision. Tout familiarisme, toute exclamation émotionnelle, toute métaphore lyrique et tout jugement ad hominem (attaque visant une personne) en sont strictement exclus.",
+          "Pour maintenir la distance institutionnelle requise, le rédacteur privilégie les tournures impersonnelles (« Il convient de noter que... », « Il ressort de l'enquête que... », « Il a été convenu de... ») et un usage mesuré de la voix passive (« Une commission a été mise en place »). Dans le rapport, lorsque le rédacteur s'exprime en tant que responsable chargé de la mission, l'emploi sobre du « je » de fonction est admis dans les formules consacrées d'ouverture ou de clôture (« J'ai l'honneur de vous soumettre... »), mais le corps analytique reste dominé par les faits objectifs et les formulations neutres.",
+          "La précision lexicale est indispensable : on remplace les termes vagues (« beaucoup de problèmes », « plusieurs trucs », « très grave ») par des données exactes (« trois coupures électriques d'une durée moyenne de quatre heures », « un déficit budgétaire de 12 % »). De même, les verbes introducteurs du discours indirect doivent traduire finement l'intention des intervenants : déclarer, préciser, souligner, rappeler, objecter, proposer, adopter, rejeter.",
+          "Enfin, il faut se garder du « jargon administratif » excessif et des phrases interminables surchargées de participes présents ou de formules archaïques. Une phrase professionnelle efficace est directe (sujet + verbe + complément), parfaitement ponctuée et aérée par des paragraphes courts et des listes numérotées lorsqu'il s'agit d'énumérer des décisions ou des propositions."
         ],
         "encadres": [
           {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Formules professionnelles utiles pour le compte rendu et le rapport",
+            "contenu": "- Ouvrir un compte rendu : « La séance a été ouverte à... sous la présidence de... »\n- Introduire une décision : « À l'issue des échanges, il a été décidé à l'unanimité de... »\n- Introduire un constat de rapport : « L'examen des relevés fait apparaître que... »\n- Formuler une proposition : « Afin de remédier à cette situation, il est recommandé de... »\n- Clore un rapport : « Je reste à votre disposition pour tout complément d'information et soumets ces propositions à votre haute appréciation. »"
+          },
+          {
             "type": "ATTENTION",
-            "titre": "Les pièges de la syntaxe impersonnelle",
-            "contenu": "Veillez à ne pas abuser de la voix passive au point de rendre la phrase obscure ou alourdie. La clarté et la concision demeurent les meilleures alliées du rédacteur professionnel."
+            "titre": "Éviter la lourdeur et les pléonasmes administratifs",
+            "contenu": "Bannissez les lourdeurs inutiles comme « au jour d'aujourd'hui » (préférez « actuellement »), « suite à » en début de phrase (préférez « à la suite de »), « s'avérer vrai » (pléonasme : préférez « s'avérer exact » ou « se confirmer »), et évitez d'empiler trois passifs dans la même phrase."
           }
-        ]
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Distinction entre fait et avis",
-        "enonce": "Parmi les phrases suivantes, indiquez si elles relèvent d'un compte rendu (fait objectif) ou d'un rapport (analyse/jugement), et justifiez votre réponse en une phrase : a) Le taux de réussite au baccalauréat a baissé de 5 % dans la région de Thiès. b) Cette baisse s'explique par le manque cruel de manuels scolaires dans les établissements publics.",
+        "titre": "Classer des énoncés : Compte rendu, Rapport ou Faute de subjectivité",
+        "enonce": "Classez chacune des quatre phrases suivantes dans la catégorie appropriée (Compte rendu objectif / Rapport analytique / Faute de subjectivité à bannir) et justifiez en une phrase :\n1. « Le taux de fréquentation de la bibliothèque du lycée de Kaolack a reculé de 18 % entre octobre et décembre 2025. »\n2. « Ce recul s'explique principalement par la réduction des horaires d'ouverture et l'absence de manuels de Terminale conformes au nouveau programme ; il convient donc d'allonger la plage horaire jusqu'à 18 heures. »\n3. « Les responsables de la bibliothèque ne font aucun effort et c'est vraiment honteux pour un si grand établissement. »\n4. « Lors de la réunion du 5 février, le proviseur a annoncé l'achat de cent nouveaux ouvrages scientifiques. »",
         "corrige_etapes": [
-          "Phrase a : Compte rendu. Justification : Elle énonce un fait chiffré, vérifiable et neutre, sans interprétation.",
-          "Phrase b : Rapport. Justification : Elle pose un diagnostic et émet une explication causale qui relève de l'analyse."
+          "1. Compte rendu objectif : énonce un fait chiffré, daté et vérifiable, sans interprétation ni proposition.",
+          "2. Rapport analytique : identifie des causes précises et formule une recommandation opérationnelle d'aide à la décision.",
+          "3. Faute de subjectivité à bannir : jugement de valeur injurieux (« ne font aucun effort », « vraiment honteux ») incompatible avec tout écrit administratif.",
+          "4. Compte rendu objectif : relate fidèlement au passé une information annoncée lors d'une réunion, sans commentaire personnel."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Correction d'un style subjectif",
-        "enonce": "Réécrivez la phrase suivante pour la rendre conforme aux exigences d'un compte rendu administratif : 'J'ai trouvé lamentable que les professeurs arrivent en retard à la réunion de concertation organisée à Dakar.'",
+        "titre": "Réécrire un extrait familier en style administratif impersonnel",
+        "enonce": "Un élève secrétaire du club environnement a pris les notes suivantes à chaud : « Aujourd'hui on s'est réunis dans la salle 12 à 16h. Presque personne n'est venu à l'heure, c'était n'importe quoi. Fatou a dit qu'on manque de poubelles dans la cour et que c'est sale partout. À la fin on a décidé de demander de l'argent au proviseur. »\nRéécrivez ce passage sous la forme d'un court extrait de compte rendu conforme aux normes administratives (style indirect, neutralité, registre soutenu).",
         "corrige_etapes": [
-          "Identifier les termes subjectifs : 'J'ai trouvé lamentable' et l'utilisation du pronom personnel 'j''.",
-          "Remplacer par une formulation impersonnelle et neutre rapportant le fait brut.",
-          "Proposition de corrigé : 'Il a été constaté un retard des enseignants lors de la réunion de concertation organisée à Dakar.'"
+          "Étape 1 : Supprimer les marques familières (« on », « c'était n'importe quoi », « c'est sale partout », « demander de l'argent ») et les jugements subjectifs.",
+          "Étape 2 : Structurer les faits au passé et au style indirect : « Le [date], à 16 heures, les membres du club Environnement se sont réunis en salle 12. Après un retard constaté en début de séance, les échanges ont porté sur la propreté de la cour de l'établissement. Mlle Fatou [Nom] a signalé l'insuffisance du nombre de bacs à ordures et l'accumulation de déchets dans les espaces communs. À l'issue de la discussion, il a été décidé de solliciter une subvention auprès de M. le Proviseur afin d'acquérir de nouvelles poubelles. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Structure d'un rapport d'incident",
-        "enonce": "Rédigez l'introduction et l'annonce du plan d'un rapport adressé au Proviseur du lycée de Saint-Louis suite à une coupure d'eau prolongée ayant perturbé la cantine scolaire.",
+        "titre": "Transformer un constat brut en diagnostic et recommandations de rapport",
+        "enonce": "Vous êtes responsable du comité d'organisation de la journée culturelle de votre lycée à Saint-Louis. Lors de l'édition précédente, trois dysfonctionnements ont été constatés : (1) la sonorisation est tombée en panne pendant 45 minutes faute de groupe électrogène de secours ; (2) les files d'attente à l'entrée ont dépassé 40 minutes ; (3) le budget initial de 400 000 FCFA a été dépassé de 85 000 FCFA par manque de devis préalables.\nRédigez la partie « III. Recommandations pour la prochaine édition » de votre rapport au Proviseur en proposant trois mesures concrètes, réalistes et vérifiables.",
         "corrige_etapes": [
-          "Rédiger l'en-tête réglementaire (Émetteur, Destinataire, Objet, Référence).",
-          "Rédiger l'introduction situant le contexte de la panne et son impact immédiat sur le service de la cantine.",
-          "Annoncer clairement le plan en deux parties : 1. Constat et dysfonctionnements constatés. 2. Propositions pour parer à de futures pannes."
+          "Mesure 1 (Sécurisation technique) : « Prévoir systématiquement la location d'un groupe électrogène de secours et réaliser un test complet de la sonorisation 24 heures avant l'ouverture de la cérémonie. »",
+          "Mesure 2 (Fluidification de l'accueil) : « Ouvrir deux points de contrôle distincts (un pour les élèves munis de leur carte scolaire, un pour les invités extérieurs) et mobiliser une équipe de dix élèves volontaires formés à l'accueil dès 8 h 30. »",
+          "Mesure 3 (Rigueur budgétaire) : « Exiger au moins deux devis comparatifs pour chaque poste de dépense (sonorisation, logistique, restauration) quinze jours avant l'événement, et réserver une ligne d'imprévus plafonnée à 10 % du budget total (40 000 FCFA) soumise au visa préalable de l'intendant. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Élaboration de propositions dans un rapport",
-        "enonce": "Dans le cadre d'un rapport sur la gestion des déchets plastiques dans le marché de Tilène à Ziguinchor, rédigez la conclusion comprenant trois propositions concrètes et mesurables.",
+        "type": "Approfondissement",
+        "titre": "Rédiger l’en-tête et l’introduction d’un rapport d’incident",
+        "enonce": "Une coupure d'eau prolongée de 48 heures a perturbé le fonctionnement de la cantine et des sanitaires du Lycée de Ziguinchor les 10 et 11 février 2026. En qualité de surveillant général, rédigez l'en-tête administratif complet, l'introduction et l'annonce du plan du rapport adressé à Monsieur le Proviseur.",
         "corrige_etapes": [
-          "Faire le bilan synthétique de la situation alarmante relevée dans l'analyse.",
-          "Formuler la première proposition axée sur la sensibilisation des commerçants.",
-          "Formuler la deuxième proposition concernant l'installation de bacs de tri sélectif.",
-          "Formuler la troisième proposition relative à des sanctions administratives en cas de non-respect des règles d'hygiène."
+          "1. En-tête : « RÉPUBLIQUE DU SÉNÉGAL / Ministère de l'Éducation nationale / Inspection d'Académie de Ziguinchor / Lycée Djignabo de Ziguinchor — Ziguinchor, le 12 février 2026 — De : Le Surveillant général — À : Monsieur le Proviseur — Objet : Rapport d'incident relatif à la coupure d'eau des 10 et 11 février 2026. »",
+          "2. Introduction et annonce du plan : « Monsieur le Proviseur, à la suite de l'interruption prolongée de l'alimentation en eau potable survenue dans l'établissement les 10 et 11 février 2026, j'ai l'honneur de vous soumettre le présent rapport destiné à dresser le bilan exact de cet incident et à prévenir de futures perturbations. Après avoir exposé la chronologie des faits et leurs répercussions immédiates sur la cantine scolaire et les sanitaires (I), nous analyserons les causes techniques de cette vulnérabilité (II), avant de vous proposer un ensemble de mesures préventives applicables à court terme (III). »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Compte rendu intégral de réunion (modèle rédigé)",
+        "enonce": "Vous êtes secrétaire de séance lors de la réunion du Conseil des élèves du Lycée Blaise Diagne de Dakar, tenue le mercredi 4 mars 2026 de 15 h à 16 h 30 en salle polyvalente, sous la présidence de M. Ousmane Ndiaye, Censeur, en présence de 18 délégués de classe (2 absents excusés). Ordre du jour : 1. Bilan des résultats du premier semestre ; 2. Mise en place de groupes d'entraide pour les candidats au Baccalauréat ; 3. Préparation de la journée de reboisement de la cour.\nTravail demandé : Rédigez le compte rendu intégral en respectant toutes les normes formelles et stylistiques.",
+        "corrige_etapes": [
+          "1. En-tête et titre : « RÉPUBLIQUE DU SÉNÉGAL — Ministère de l'Éducation nationale — Inspection d'Académie de Dakar — Lycée Blaise Diagne — Dakar, le 5 mars 2026. COMPTE RENDU DE LA RÉUNION DU CONSEIL DES ÉLÈVES DU 4 MARS 2026. »",
+          "2. Ouverture et cadre : « Le mercredi 4 mars 2026, à 15 heures, le Conseil des élèves du Lycée Blaise Diagne s'est réuni en salle polyvalente sous la présidence de M. Ousmane Ndiaye, Censeur. Dix-huit délégués de classe étaient présents et deux étaient absents excusés (feuille d'émargement jointe en annexe). L'ordre du jour comportait trois points : le bilan des résultats du premier semestre, l'organisation de groupes d'entraide pour les classes de Terminale, et la préparation de la journée de reboisement. »",
+          "3. Corps du compte rendu (points 1 à 3) : « 1. Bilan du premier semestre : M. le Censeur a présenté les moyennes générales par niveau, faisant apparaître une progression de 4 % du taux de réussite en Seconde et une fragilité persistante en Mathématiques et en Philosophie dans les classes de Terminale. Les délégués de Terminale ont confirmé les difficultés rencontrées lors des devoirs surveillés.\n2. Groupes d'entraide pour le Baccalauréat : À la suite des échanges, il a été décidé de créer six groupes de révision par série (L1, L2, S1, S2), encadrés chaque samedi matin de 9 h à 12 h par des élèves volontaires et des enseignants référents. La liste des salles attribuées sera affichée dès le lundi 9 mars.\n3. Journée de reboisement : La déléguée chargée de l'environnement, Mlle Awa Diop, a indiqué que cinquante plants d'arbres seront fournis par la direction des Eaux et Forêts. La date de l'opération a été fixée au samedi 21 mars 2026 à 8 h 30. »",
+          "4. Clôture et signatures : « L'ordre du jour étant épuisé, M. le Censeur a levé la séance à 16 h 30. La prochaine réunion du Conseil des élèves est fixée au mercredi 15 avril 2026.\nLe Secrétaire de séance (Nom, signature) — Vu par le Président de séance, M. Ousmane Ndiaye, Censeur. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Rapport analytique complet avec recommandations (modèle rédigé)",
+        "enonce": "En qualité de représentant des élèves au Comité de gestion du Lycée de Thiès, vous êtes chargé de rédiger un rapport à l'attention de Monsieur le Proviseur portant sur « L'absentéisme et les retards fréquents des élèves lors des cours de 8 heures ».\nTravail demandé : Rédigez un rapport complet et structuré comprenant l'en-tête réglementaire, l'introduction, trois parties titrées (I. Constat chiffré ; II. Analyse des causes ; III. Recommandations opérationnelles) et la conclusion.",
+        "corrige_etapes": [
+          "1. En-tête et introduction : « RÉPUBLIQUE DU SÉNÉGAL — MEN — IA de Thiès — Lycée Malick Sy — Thiès, le 19 mars 2026 — De : Le Représentant des élèves au Comité de gestion — À : Monsieur le Proviseur — Objet : Rapport sur les retards et absences aux cours de 8 heures.\nMonsieur le Proviseur, conformément au mandat confié par le Comité de gestion lors de sa session du 10 mars 2026, j'ai l'honneur de vous présenter le présent rapport relatif à la recrudescence des retards et des absences observés au premier créneau horaire (8 h – 9 h). Cette étude dresse d'abord un constat chiffré de la situation (I), en analyse ensuite les causes principales (II), avant de soumettre des mesures correctives pragmatiques (III). »",
+          "2. Parties I et II : « I. Constat chiffré : L'exploitation des registres de la surveillance générale sur les quatre dernières semaines révèle une moyenne quotidienne de 64 élèves retardataires après 8 h 05, dont 58 % appartiennent aux classes de Seconde et de Première. Ce phénomène entraîne la perte cumulée de près de 35 heures de cours par classe sur le trimestre et perturbe le démarrage des séances pédagogiques.\nII. Analyse des causes : L'enquête menée auprès de 120 élèves identifie trois facteurs majeurs. Premièrement, les difficultés de transport urbain et l'engorgement des axes périphériques entre 7 h 15 et 7 h 55 touchent 48 % des élèves concernés. Deuxièmement, le manque de sommeil lié à l'usage nocturne des smartphones est reconnu par 32 % des répondants. Troisièmement, l'absence de notification rapide aux familles réduit l'effet dissuasif des contrôles à la porte. »",
+          "3. Partie III (Recommandations) : « III. Recommandations opérationnelles : Afin de réduire durablement ces retards, trois actions complémentaires sont proposées : 1) Mettre en place une campagne de sensibilisation associant les professeurs principaux et l'association des parents d'élèves sur l'hygiène du sommeil et la ponctualité dès le mois d'avril ; 2) Instaurer un système d'alerte SMS ou WhatsApp adressé aux parents dès le troisième retard mensuel (coût estimatif : 25 000 FCFA par trimestre pour le forfait de messagerie) ; 3) Engager un dialogue avec la mairie et le syndicat local des transporteurs pour renforcer la desserte matinale sur les deux lignes desservant les quartiers périphériques. »",
+          "4. Conclusion : « En conclusion, la résorption des retards de 8 heures exige une réponse équilibrée combinant suivi rigoureux, implication des familles et amélioration de la desserte matinale. Telles sont les observations et les propositions que j'ai l'honneur de soumettre à votre haute appréciation.\n[Signature et nom du rédacteur] »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la principale caractéristique d'un compte rendu ?",
+        "question": "Quelle est la fonction première d'un compte rendu administratif ?",
         "options": [
-          "Il contient des propositions personnelles.",
-          "Il est une relation fidèle, objective et neutre des faits.",
-          "Il analyse en profondeur les causes d'un problème.",
-          "Il est rédigé obligatoirement à la première personne du pluriel."
+          "Convaincre un supérieur d’adopter une réforme budgétaire.",
+          "Relater fidèlement et objectivement des faits, une réunion ou un événement sans jugement personnel.",
+          "Sanctionner juridiquement un employé.",
+          "Exprimer le ressenti émotionnel du rédacteur."
         ],
         "correctIndex": 1,
-        "explanation": "Le compte rendu consigne les faits de manière strictement neutre sans y ajouter d'avis personnel."
+        "explanation": "Le compte rendu a une fonction informative et mémorielle : il restitue les faits avec une neutralité absolue."
       },
       {
-        "question": "Que doit obligatoirement contenir la fin d'un rapport professionnel ?",
+        "question": "Quel élément caractérise spécifiquement un rapport par rapport à un compte rendu ?",
         "options": [
-          "Une liste de présence",
-          "Un résumé des chapitres précédents",
-          "Des propositions ou suggestions pour l'action",
-          "Une bibliographie exhaustive"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le rapport est un outil d'aide à la décision ; il s'achève donc par des propositions concrètes."
-      },
-      {
-        "question": "Quel niveau de langue est exigé dans la rédaction administrative ?",
-        "options": [
-          "Le langage familier",
-          "L'argot professionnel",
-          "Le langage courant ou soutenu, impersonnel et précis",
-          "Le langage poétique et métaphorique"
-        ],
-        "correctIndex": 2,
-        "explanation": "La clarté, la correction et l'impersonnalité imposent un usage rigoureux du registre courant ou soutenu."
-      },
-      {
-        "question": "L'utilisation du pronom 'je' est-elle recommandée dans un compte rendu ?",
-        "options": [
-          "Oui, pour montrer que l'on était présent.",
-          "Non, le compte rendu exige l'effacement de l'énonciateur (objectivité).",
-          "Oui, systématiquement dans l'introduction.",
-          "Cela n'a aucune importance."
+          "La présence d’une date en haut de page.",
+          "L’analyse des causes/conséquences et la formulation de recommandations concrètes.",
+          "L’usage de phrases grammaticalement correctes.",
+          "La mention du nom de l’établissement."
         ],
         "correctIndex": 1,
-        "explanation": "Le compte rendu exclut la subjectivité et les pronoms de la première personne."
+        "explanation": "Le rapport est un outil d'aide à la décision : il analyse une situation et propose des solutions opérationnelles."
       },
       {
-        "question": "Quelle mention ne figure pas obligatoirement dans l'en-tête d'un document administratif ?",
+        "question": "En quoi le procès-verbal (PV) se distingue-t-il du simple compte rendu ?",
         "options": [
-          "L'objet",
-          "Le service émetteur",
-          "La biographie de l'auteur",
-          "La date"
+          "Le PV est un document informel envoyé entre amis.",
+          "Le PV possède une valeur officielle ou juridique (preuve) et est établi par une personne habilitée selon des formes strictes.",
+          "Le PV ne comporte jamais de signature.",
+          "Le PV est toujours rédigé au futur."
         ],
-        "correctIndex": 2,
-        "explanation": "La biographie n'a aucun rapport avec les normes d'en-tête d'un écrit professionnel."
+        "correctIndex": 1,
+        "explanation": "Le procès-verbal (ex. PV de délibération d'examen ou d'assemblée générale) fait foi officiellement et engage ses signataires."
+      },
+      {
+        "question": "Dans un compte rendu de réunion, quel discours rapporté utilise-t-on pour restituer les interventions ?",
+        "options": [
+          "Le discours direct intégral mot à mot comme au théâtre.",
+          "Le discours indirect synthétique (ex. : « M. Diallo a souligné que... »).",
+          "Le monologue intérieur.",
+          "La poésie versifiée."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le discours indirect permet de synthétiser fidèlement les propos sans alourdir le texte par une transcription mot à mot."
+      },
+      {
+        "question": "Contrairement à la dissertation littéraire, le rapport professionnel autorise-t-il l'emploi de titres et sous-titres numérotés ?",
+        "options": [
+          "Non, c’est strictement interdit.",
+          "Oui, les intertitres numérotés sont recommandés pour faciliter la lecture rapide par le décideur.",
+          "Uniquement si le rapport fait moins de dix lignes.",
+          "Uniquement dans la conclusion."
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans un écrit professionnel comme le rapport, une structuration visible avec titres numérotés améliore la lisibilité et l'efficacité."
+      },
+      {
+        "question": "Que doit contenir l'introduction d'un compte rendu de réunion ?",
+        "options": [
+          "Une accroche philosophique sur l’humanité.",
+          "La date, l’heure, le lieu, la présidence, les participants (présents/absents) et l’ordre du jour.",
+          "Les recommandations budgétaires détaillées.",
+          "La biographie du président de séance."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ces informations de cadrage situent exactement la réunion et donnent sa légitimité documentaire au compte rendu."
+      },
+      {
+        "question": "Quelle est la qualité principale d'une bonne recommandation à la fin d'un rapport ?",
+        "options": [
+          "Être très vague pour ne froisser personne.",
+          "Être concrète, réaliste, opérationnelle (si possible chiffrée ou datée) et directement liée aux causes identifiées.",
+          "Critiquer violemment la direction.",
+          "Répéter le constat sans proposer d’action."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une recommandation utile répond précisément aux causes analysées et permet au destinataire de prendre une décision immédiate."
+      },
+      {
+        "question": "Comment se termine habituellement un compte rendu de réunion ?",
+        "options": [
+          "Par une ouverture littéraire sur un roman.",
+          "Par la mention de l’épuisement de l’ordre du jour, l’heure de levée de séance et la signature du rédacteur.",
+          "Par une formule amicale (« Bien à vous »).",
+          "Par une liste de proverbes."
+        ],
+        "correctIndex": 1,
+        "explanation": "La clôture d'un compte rendu est brève et factuelle : heure de fin, date éventuelle de la prochaine séance et signature."
+      },
+      {
+        "question": "Quelle tournure illustre le mieux le style impersonnel administratif ?",
+        "options": [
+          "« Moi je pense franchement qu’il faut acheter des chaises. »",
+          "« Il a été convenu de procéder à l’acquisition de trente tables-bancs avant la rentrée. »",
+          "« On va voir comment on fait pour les chaises. »",
+          "« C’est super urgent d’avoir des chaises ! »"
+        ],
+        "correctIndex": 1,
+        "explanation": "La tournure impersonnelle « Il a été convenu de... » garantit distance, clarté et rigueur institutionnelle."
+      },
+      {
+        "question": "Dans l'en-tête d'un document administratif sénégalais, où place-t-on le timbre (République du Sénégal, Ministère, Établissement) ?",
+        "options": [
+          "En haut à gauche.",
+          "En bas à droite.",
+          "Au milieu de la dernière page.",
+          "Dans la marge inférieure."
+        ],
+        "correctIndex": 0,
+        "explanation": "Selon la norme administrative sénégalaise, le timbre figure toujours en haut à gauche, tandis que le lieu et la date se placent en haut à droite."
+      },
+      {
+        "question": "Parmi ces formules de clôture, laquelle convient parfaitement à la fin d'un rapport adressé à un supérieur hiérarchique ?",
+        "options": [
+          "« Merci d’avance et à très bientôt ! »",
+          "« Telles sont les observations et propositions que j’ai l’honneur de soumettre à votre haute appréciation. »",
+          "« Faites ce que vous voulez de ce papier. »",
+          "« La séance est levée à 16 h 30. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cette formule sobre, respectueuse et codifiée rappelle la finalité d'aide à la décision du rapport tout en respectant l'autorité du destinataire."
+      },
+      {
+        "question": "Pourquoi doit-on éviter les adverbes comme « heureusement » ou « lamentablement » dans un compte rendu ?",
+        "options": [
+          "Parce qu’ils sont difficiles à orthographier.",
+          "Parce qu’ils traduisent un jugement subjectif qui viole la règle d’impartialité du compte rendu.",
+          "Parce que tous les adverbes sont interdits en français administratif.",
+          "Parce qu’ils allongent trop le texte."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ces modalisateurs axiologiques introduisent l'opinion personnelle du rédacteur au lieu de s'en tenir aux faits objectifs."
       }
     ],
     "fiche_memo": [
-      "Le compte rendu restitue fidèlement et objectivement des faits sans jugement de valeur.",
-      "Le rapport analyse une situation complexe et formule des propositions concrètes.",
-      "L'en-tête administratif comprend l'émetteur, le destinataire, la date et l'objet.",
-      "Le style administratif privilégie l'impersonnalité, la clarté et la concision.",
-      "Le compte rendu s'écrit au passé et au style indirect.",
-      "Le rapport s'articule autour d'une introduction, d'un développement analytique et d'une conclusion avec recommandations."
+      "Compte rendu = relation fidèle, impartiale et objective d'un fait ou d'une réunion (zéro jugement, zéro proposition).",
+      "Rapport = étude analytique d'une situation (constat + causes + conséquences) s'achevant obligatoirement par des recommandations concrètes.",
+      "Procès-verbal (PV) = acte officiel à valeur probatoire et juridique rédigé par une autorité habilitée.",
+      "En-tête normé : timbre en haut à gauche, lieu et date en haut à droite, destinataire et objet nominal précis.",
+      "Compte rendu de réunion : rappeler date, heure, lieu, présidence, participants et ordre du jour ; rédiger au discours indirect et clore par l'heure de levée de séance.",
+      "Rapport structuré : utiliser des intertitres numérotés clairs (I. Constat ; II. Analyse ; III. Recommandations) pour faciliter la décision.",
+      "Recommandations efficaces : concrètes, réalistes, priorisées et si possible chiffrées (FCFA) ou datées.",
+      "Style administratif : clarté, concision, courtoisie, tournures impersonnelles (« Il convient de », « Il a été décidé ») et zéro familiarité."
     ],
     "lexique": [
       {
         "terme": "Compte rendu",
-        "definition": "Écrit administratif ou professionnel destiné à relater fidèlement et objectivement des faits, une réunion ou un événement."
+        "definition": "Écrit informatif relatant de manière fidèle, synthétique et impartiale une réunion, une visite ou un événement sans jugement personnel."
       },
       {
         "terme": "Rapport",
-        "definition": "Étude circonstanciée et argumentée d'une question, s'achevant par des propositions destinées à éclairer une décision."
+        "definition": "Document analytique d'aide à la décision qui expose des faits vérifiés, en étudie les causes et propose des recommandations opérationnelles."
+      },
+      {
+        "terme": "Procès-verbal (PV)",
+        "definition": "Acte écrit officiel à valeur juridique ou probatoire consignant des délibérations ou un constat, signé par des personnes habilitées."
+      },
+      {
+        "terme": "Ordre du jour",
+        "definition": "Liste officielle et hiérarchisée des points prévus pour être examinés et débattus au cours d'une réunion."
+      },
+      {
+        "terme": "Discours indirect",
+        "definition": "Procédé permettant de rapporter les propos d'un intervenant dans une proposition subordonnée sans les citer mot à mot."
       },
       {
         "terme": "Impartialité",
-        "definition": "Qualité d'un observateur qui traite un sujet sans parti pris ni subjectivité."
+        "definition": "Attitude d'objectivité absolue qui consiste à exposer les faits et les points de vue sans parti pris ni jugement de valeur."
       },
       {
-        "terme": "En-tête",
-        "definition": "Ensemble des mentions administratives situées au sommet d'un document officiel (émetteur, objet, date)."
+        "terme": "Recommandation",
+        "definition": "Proposition d'action concrète, réaliste et argumentée formulée à la fin d'un rapport pour éclairer la décision de l'autorité."
+      },
+      {
+        "terme": "Feuille d’émargement",
+        "definition": "Liste nominative signée par chaque participant à une réunion afin d'attester officiellement sa présence."
       },
       {
         "terme": "Tournure impersonnelle",
-        "definition": "Construction syntaxique utilisant le pronom 'il' neutre (ex: 'il convient de') pour gommer la présence du sujet parlant."
+        "definition": "Construction grammaticale utilisant le pronom neutre « il » (ex. : « il ressort de », « il convient de ») pour garantir la distance administrative."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Distinction",
+        "front": "Quelle est la différence fondamentale entre un compte rendu et un rapport ?",
+        "back": "Le compte rendu informe objectivement sur un fait passé sans avis ni proposition ; le rapport analyse un problème et formule des recommandations d'aide à la décision."
+      },
+      {
+        "tag": "Compte rendu",
+        "front": "Quelles informations doivent impérativement figurer dans l’introduction d’un compte rendu de réunion ?",
+        "back": "La date, l'heure d'ouverture, le lieu, le nom du président de séance, les présents/absents excusés et l'ordre du jour."
+      },
+      {
+        "tag": "Rapport",
+        "front": "Quel est le plan type en trois parties d’un rapport analytique ?",
+        "back": "I. Constat objectif et chiffré des faits ; II. Analyse des causes et conséquences ; III. Recommandations opérationnelles et calendrier."
+      },
+      {
+        "tag": "Style",
+        "front": "Quel discours rapporté et quel ton exige le compte rendu de réunion ?",
+        "back": "Le discours indirect synthétique (pas de sténographie mot à mot) et un ton strictement neutre, impartial et impersonnel."
+      },
+      {
+        "tag": "Procès-verbal",
+        "front": "En quoi le procès-verbal (PV) diffère-t-il du compte rendu ordinaire ?",
+        "back": "Le PV est un acte officiel à valeur juridique/probatoire rédigé par une personne habilitée et soumis à des formes strictes (ex. PV du Baccalauréat)."
+      },
+      {
+        "tag": "Clôture",
+        "front": "Comment clore respectivement un compte rendu de réunion et un rapport ?",
+        "back": "Compte rendu : mention de l'épuisement de l'ordre du jour + heure de levée de séance + signatures. Rapport : formule respectueuse soumettant les propositions à la haute appréciation du destinataire."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie des techniques de rédaction du compte rendu (relation objective des faits) et du rapport (analyse et propositions d'aide à la décision) dans le cadre de l'écrit professionnel et administratif."
+    }
   },
   {
     "id": "tle-fr-15-correspondance",
@@ -39463,243 +42440,440 @@ export const GENERATED_CHAPTERS_RAW = [
     "numero_chapitre": 15,
     "titre_chapitre": "La correspondance : lettre administrative et lettre de motivation",
     "duree_heures": 4,
+    "partie": "Partie IV — Écrits professionnels et fonctionnels",
+    "resume_court": "Guide complet de la correspondance officielle et professionnelle au Sénégal : mise en page normée de la lettre administrative (timbre, lieu/date, suscription, voie hiérarchique, objet, référence, formule d'appel et formule de politesse graduée), rédaction stratégique de la lettre de motivation selon la méthode Vous-Moi-Nous, et élaboration d'un Curriculum Vitae (CV) clair et percutant.",
     "objectifs_pedagogiques": [
-      "Respecter la mise en page normée d’une lettre administrative ou officielle",
-      "Maîtriser les formules d’appel et de politesse selon le destinataire",
-      "Rédiger une lettre de motivation convaincante en suivant la structure Vous, Moi, Nous"
+      "Appliquer scrupuleusement la mise en page normée d’une lettre administrative sénégalaise (timbre, lieu/date, destinataire, voie hiérarchique, objet, référence, PJ, signature).",
+      "Respecter le protocole hiérarchique et choisir la formule d’appel et la formule de politesse exactes selon le rang du destinataire.",
+      "Rédiger une lettre administrative claire, courtoise, concise et conforme aux usages de la fonction publique et des établissements.",
+      "Construire une lettre de motivation convaincante et personnalisée en suivant la démarche structurée Vous – Moi – Nous.",
+      "Concevoir un Curriculum Vitae (CV) lisible, antéchronologique et cohérent avec la lettre de motivation pour l’entrée dans l’enseignement supérieur ou la recherche de stage."
     ],
     "prerequis": [
-      "Maîtrise de la langue française écrite et de la syntaxe",
-      "Connaissance des types de discours et de la rhétorique persuasive",
-      "Notions de base sur les documents professionnels"
+      "Maîtrise des registres de langue (courant et soutenu) et de la syntaxe de la phrase complexe.",
+      "Connaissance des techniques d’argumentation persuasive (valorisation d’arguments et d’exemples concrets).",
+      "Notions fondamentales de présentation et d’orthographe des écrits professionnels."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans une lettre administrative sénégalaise, où place-t-on respectivement le timbre (ou les coordonnées de l'expéditeur) et le lieu/la date ?",
+        "options": [
+          "Le timbre en haut à droite et la date en haut à gauche.",
+          "Le timbre en haut à gauche et le lieu/la date en haut à droite.",
+          "Les deux en bas de la page.",
+          "Au centre, juste avant la signature."
+        ],
+        "correctIndex": 1,
+        "explanation": "La norme administrative place toujours l'émetteur (timbre ou coordonnées) en haut à gauche et le lieu suivi de la date (« Dakar, le... ») en haut à droite."
+      },
+      {
+        "question": "Que signifie la mention « S/C » (Sous couvert de) dans l'en-tête d'une lettre administrative ?",
+        "options": [
+          "Sans copie.",
+          "Sous couvert de la voie hiérarchique : la lettre transite obligatoirement par les supérieurs directs du rédacteur.",
+          "Service confidentiel.",
+          "Signature confirmée."
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans l'administration publique, la voie hiérarchique impose de faire viser et transmettre sa correspondance par ses supérieurs successifs (« S/C de M. le Proviseur »)."
+      },
+      {
+        "question": "Dans la méthode « Vous – Moi – Nous » de la lettre de motivation, à quoi correspond le paragraphe « Vous » ?",
+        "options": [
+          "À la liste des diplômes obtenus par le candidat.",
+          "À la présentation de l’organisme, de l’université ou de l’entreprise visée pour montrer qu’on en connaît les attentes.",
+          "À la formule de politesse finale.",
+          "Aux coordonnées postales du destinataire."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le « Vous » prouve au recruteur ou au jury que la candidature est ciblée et réfléchie, et non copiée-collée."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Présentation et règles de la lettre administrative",
+        "titre": "1. Normes et architecture de la lettre administrative sénégalaise",
         "explication_complete": [
-          "La lettre administrative est un écrit officiel codifié par des usages stricts qui régissent les relations entre les administrations, ou entre un usager et une autorité publique. Contrairement à la correspondance privée ou commerciale, elle obéit à des impératifs d'impersonnalité, de rigueur et de hiérarchie.",
-          "La structure de la lettre administrative se caractérise par des mentions obligatoires disposées selon un ordre précis : le timbre, le lieu et la date, l'objet, les références, la voie hiérarchique, les formules d'appel et de politesse. Chaque élément joue un rôle fonctionnel précis pour assurer le traitement efficace du dossier par l'administration sénégalaise.",
-          "Le ton employé doit être strictement neutre,courtois et dénué de toute familiarité ou emphase lyrique. Le rédacteur s'efface derrière l'institution qu'il représente ou qu'il saisit, en employant de préférence la première personne du pluriel ou des tournures impersonnelles."
+          "La lettre administrative est un écrit officiel soumis à une codification stricte qui assure la traçabilité, la courtoisie et l'efficacité du traitement des dossiers dans l'administration publique sénégalaise (ministères, inspections d'académie, universités, mairies, Office du Baccalauréat). On distingue deux formes principales : la lettre entre services (échangée entre deux administrations d'un même État, sans formule d'appel ni formule de politesse) et la lettre administrative en forme personnelle (adressée par un citoyen, un élève ou un agent à une autorité administrative, ou inversement, qui comporte obligatoirement une formule d'appel et une formule de politesse).",
+          "La mise en page obéit à une géométrie immuable qu'un candidat de Terminale doit connaître parfaitement. En haut à gauche figure le timbre (pour un service public : République du Sénégal / Un Peuple – Un But – Une Foi / Ministère / Direction ou Établissement) ou les coordonnées complètes de l'expéditeur particulier (prénom, nom, classe ou qualité, adresse, téléphone, courriel). En haut à droite se placent le lieu et la date (« Dakar, le 14 avril 2026 »), suivis en dessous par la suscription (l'identification précise du destinataire : « À Monsieur le Directeur de l'Office du Baccalauréat »).",
+          "Sous l'en-tête, à gauche, apparaissent trois mentions fonctionnelles capitales : l'Objet (qui résume en une ligne nominale sans article inutile le motif exact de la demande, ex. : « Objet : Demande de rectification d'état civil sur le relevé de notes »), la Référence éventuelle (qui rappelle le numéro et la date d'un courrier précédent ou d'un texte réglementaire, ex. : « Réf. : Votre lettre n° 042/MEN/IA-DK du 10 février 2026 ») et les Pièces jointes (PJ : liste exacte des justificatifs annexés, comme une copie de la carte nationale d'identité ou un certificat de scolarité).",
+          "Le corps de la lettre se structure en trois paragraphes brefs et clairs : l'exposition directe du motif dès la première phrase (« J'ai l'honneur de solliciter de votre haute bienveillance... »), le développement factuel et justifié de la requête (dates, numéros de dossier, arguments précis), et la formule de politesse finale avant la signature manuscrite accompagnée du nom complet en bas à droite."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les mentions obligatoires de l'en-tête",
-            "contenu": "Le timbre (Ministère, Direction) figure en haut à gauche. La date et le lieu (Dakar, le...) se placent en haut à droite. L'objet résume en une ligne le motif de la correspondance. Les références rappellent le numéro du document précédent en cas de réponse."
+            "titre": "Les 8 mentions incontournables d’une lettre administrative personnelle",
+            "contenu": "1. Expéditeur (haut gauche) ; 2. Lieu et date (haut droite) ; 3. Destinataire / Suscription (haut droite, sous la date) ; 4. Voie hiérarchique « S/C » si l'expéditeur est un agent public ; 5. Objet (nominal et concis) ; 6. Référence et PJ (si applicables) ; 7. Formule d'appel (« Monsieur le Proviseur, ») ; 8. Formule de politesse + signature."
           },
           {
             "type": "METHODE",
-            "titre": "La rédaction de l'objet et de la référence",
-            "contenu": "L'objet doit commencer par un nom ou un groupe nominal sans article, par exemple : 'Demande de rectification de note d'examen'. La référence mentionne la lettre reçue : 'Votre lettre n° 123/MEN/DFP du 12 janvier 2024'."
+            "titre": "Comment bien rédiger l’Objet et la mention S/C ?",
+            "contenu": "- Objet : toujours un groupe nominal précis, sans verbe conjugué : « Objet : Demande d'autorisation d'absence », « Objet : Candidature au poste de... ».\n- Voie hiérarchique : « À Monsieur le Ministre de l'Éducation nationale / S/C de Monsieur l'Inspecteur d'Académie de Thiès / S/C de Monsieur le Proviseur du Lycée Malick Sy »."
           }
         ],
-        "formules": [
-          "Objet : Demande de..."
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Pièges à éviter dans la politesse et la hiérarchie",
+        "titre": "2. Voie hiérarchique, civilité et gradation des formules de politesse",
         "explication_complete": [
-          "L'un des écueils majeurs dans la rédaction administrative réside dans le maniement des formules de courtoisie et le respect de la voie hiérarchique. Une formule inadéquate constitue une entorse au protocole républicain et peut entraîner le rejet pur et simple de la requête.",
-          "La voie hiérarchique est une règle d'or dans l'administration publique au Sénégal. Tout agent de l'État doit adresser sa correspondance à son supérieur direct, qui la transmet à son tour à l'autorité compétente, sous peine de voir sa demande classée sans suite pour vice de forme.",
-          "Il convient d'établir une distinction rigoureuse entre la civilité adressée à un subalterne, à un supérieur ou à une autorité politique. Les formules de politesse doivent refléter la considération due à la fonction tout en restant strictement institutionnelles."
+          "Dans l'administration sénégalaise, le respect de la voie hiérarchique constitue un principe d'ordre public administratif. Un fonctionnaire, un enseignant ou un élève-délégué ne saisit jamais directement une haute autorité (Ministre, Recteur, Gouverneur, Inspecteur d'Académie) en court-circuitant ses supérieurs immédiats : la lettre porte la mention « S/C » (Sous couvert de) afin que chaque échelon intermédiaire puisse apposer son visa et son avis motivé. Omettre la voie hiérarchique expose la demande à un rejet immédiat pour vice de forme.",
+          "La courtoisie administrative s'exprime à travers deux éléments strictement codifiés : la formule d'appel (en tête du texte) et la formule de politesse (en clôture). La règle d'or est l'accord parfait entre les deux : la formule de politesse doit impérativement reprendre exactement le titre employé dans la formule d'appel. Ainsi, si la lettre commence par « Monsieur le Proviseur, », elle doit impérativement se clore par « ... je vous prie d'agréer, Monsieur le Proviseur, ... » — jamais par un simple « Monsieur » qui serait ressenti comme une baisse de déférence.",
+          "L'adjectif possessif « cher » (« Cher Monsieur le Directeur ») est rigoureusement proscrit dans la correspondance administrative officielle, car il introduit une familiarité déplacée ; il ne s'emploie qu'entre collègues ou proches. De même, on n'écrit jamais « Monsieur Diop » dans une formule d'appel officielle si l'on connaît la fonction : on s'adresse à la fonction (« Monsieur le Maire », « Madame la Directrice », « Monsieur le Doyen »), non à la personne privée.",
+          "Enfin, le choix du substantif final de la formule de politesse obéit à une gradation précise selon le rang hiérarchique : on adresse « l'hommage de mon très respectueux dévouement » ou « l'assurance de ma très haute considération » à un Ministre, un Ambassadeur ou un Gouverneur ; « l'expression de ma haute considération » ou « de mon profond respect » à un Directeur, un Proviseur ou un Doyen ; « l'expression de ma considération distinguée » ou « de mes salutations distinguées » à un égal, un responsable d'entreprise ou un interlocuteur extérieur."
         ],
         "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Gradation exacte des formules de politesse",
+            "contenu": "- Haute autorité (Ministre, Recteur, Gouverneur) : « Je vous prie d'agréer, Monsieur le Ministre, l'hommage de mon très respectueux dévouement (ou l'assurance de ma très haute considération). »\n- Supérieur / Autorité scolaire (Proviseur, Directeur, Doyen) : « Je vous prie de bien vouloir agréer, Monsieur le Proviseur, l'expression de mon profond respect (ou de ma considération distinguée). »\n- Partenaire / Recruteur / Égal : « Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. »"
+          },
           {
             "type": "ATTENTION",
-            "titre": "Le respect absolu de la voie hiérarchique",
-            "contenu": "Ne jamais s'adresser directement au Ministre si l'on est professeur dans un lycée sans passer par le Proviseur et l'Inspecteur d'Académie. Omettre cette étape annule la validité administrative de la requête."
-          },
-          {
-            "type": "REGLE",
-            "titre": "Adéquation du destinataire et de la formule finale",
-            "contenu": "On n'écrit pas 'Veuillez agréer' de la même manière à un Directeur général qu'à un subordonné. La formule finale doit reprendre exactement le titre de la fonction occupée par le destinataire."
+            "titre": "Trois fautes de langue classiques dans les formules de politesse",
+            "contenu": "1. Écrire « Je vous prie de croire en l'expression de... » : FAUX ! On écrit « croire à l'assurance de... » ou « agréer l'expression de... » (on agrée une expression, on croit à une assurance).\n2. Employer « sentiments dévoués » envers un supérieur féminin ou inconnu : préférez toujours « considération » ou « salutations distinguées ».\n3. Oublier de répéter le titre (« Monsieur le Directeur ») au milieu de la formule finale."
           }
         ],
-        "formules": [
-          "J'ai l'honneur de porter à votre connaissance...",
-          "Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée."
-        ]
+        "formules": []
       },
       {
-        "titre": "3. La lettre de motivation : méthodologie et stratégie",
+        "titre": "3. La lettre de motivation : convaincre avec la méthode Vous – Moi – Nous",
         "explication_complete": [
-          "La lettre de motivation, bien que distincte de la lettre administrative par sa finalité de séduction professionnelle ou académique, requiert une rigueur formelle similaire. Elle accompagne un curriculum vitae pour candidater à un emploi, une bourse d'études ou une formation supérieure.",
-          "La stratégie argumentative repose sur la célèbre triade méthodologique : Vous, Moi, Nous. Le 'Vous' consiste à analyser les besoins et les attentes de l'organisation destinataire. Le 'Moi' met en valeur le parcours, les compétences et les acquis du candidat. Le 'Nous' démontre la synergie fructueuse entre les deux parties.",
-          "La mise en page doit être soignée, tenant strictement sur une seule page, dactylographiée avec une police professionnelle. L'argumentation doit être percutante, illustrée par des exemples précis tirés du parcours scolaire ou extrascolaire du candidat."
+          "À la différence de la lettre administrative qui expose une demande réglementaire dans un ton neutre, la lettre de motivation est un écrit argumentatif et persuasif. Elle accompagne presque toujours un Curriculum Vitae (CV) pour candidater à une université ou une école supérieure (ESP de Dakar, UCAD, UGB, ENSAE, classes préparatoires), à une bourse d'excellence, à un stage ou à un premier emploi. Son but précis n'est pas de résumer tout le CV, mais de donner envie au lecteur de vous recevoir en entretien ou de retenir votre dossier.",
+          "La structure la plus efficace et la plus reconnue repose sur la progression logique « Vous – Moi – Nous », précédée d'une accroche ciblée et suivie d'une demande d'entretien. Après l'en-tête normé (vos coordonnées en haut à gauche, lieu/date et destinataire en haut à droite, objet précis tel que « Objet : Candidature en Licence 1 d'Informatique – Rentrée 2026 »), l'entrée en matière indique clairement qui vous êtes et pourquoi vous écrivez.",
+          "Le premier paragraphe (« VOUS ») montre que vous vous êtes sérieusement renseigné sur l'établissement, le programme ou l'entreprise visée : vous citez un atout précis (qualité de la formation, réputation d'un laboratoire, valeurs de l'entreprise, projet récent) qui justifie votre choix. Le deuxième paragraphe (« MOI ») valorise votre parcours et vos atouts sans prétention mais avec des preuves concrètes : résultats scolaires réguliers en Terminale, rigueur méthodologique, maîtrise de langues ou d'outils numériques, responsabilités associatives ou projets menés au lycée. Le troisième paragraphe (« NOUS ») projette la collaboration future : il montre ce que vous apporterez à l'institution et en quoi cette formation ou ce stage s'inscrit dans votre projet professionnel cohérent.",
+          "Sur la forme, la lettre de motivation doit impérativement tenir sur une seule page (200 à 300 mots environ), être aérée en trois ou quatre paragraphes équilibrés, dactylographiée sobrement (ou écrite d'une écriture manuscrite irréprochable si cela est exigé), et exempte de toute faute d'orthographe — une seule faute grossière suffisant souvent à écarter une candidature sélective."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "La structure Vous - Moi - Nous",
-            "contenu": "1. Vous : Démontrer une connaissance approfondie de l'entreprise ou de l'université visée. 2. Moi : Exposer clairement ce que vous pouvez apporter grâce à vos compétences. 3. Nous : Conclure sur l'objectif commun et solliciter un entretien."
+            "titre": "Architecture d’une lettre de motivation en 4 paragraphes",
+            "contenu": "1. Accroche + VOUS : Situer votre profil actuel et montrer pourquoi cet établissement/cette entreprise précise vous attire.\n2. MOI : Mettre en avant 2 ou 3 compétences ou réussites prouvées par des faits (notes, projets, engagements).\n3. NOUS : Montrer l'adéquation entre vos qualités, leurs attentes et votre projet d'avenir.\n4. Clôture : Solliciter courtoisement un entretien (« Je reste à votre entière disposition pour un entretien... ») + formule de politesse sobre."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Éviter les clichés creux et le « copier-coller »",
+            "contenu": "Bannissez les phrases passe-partout sans preuve (« Je suis dynamique, motivé et sérieux ») et le ton suppliant (« Je vous supplie de m'accepter »). Prouvez chaque qualité par un fait concret : « Trésorier du club scientifique de mon lycée pendant deux ans, j'ai appris à gérer un budget et à travailler en équipe. »"
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Associer un Curriculum Vitae (CV) clair, normé et cohérent",
+        "explication_complete": [
+          "La lettre de motivation ne voyage presque jamais seule : elle forme un duo indissociable avec le Curriculum Vitae (CV). Alors que le CV présente de façon synthétique, visuelle et factuelle le parcours du candidat (un recruteur y consacre souvent moins de trente secondes lors d'un premier tri), la lettre de motivation explique le sens, la cohérence et l'élan de ce parcours. Les deux documents doivent donc se compléter sans se répéter mot pour mot.",
+          "Pour un bachelier ou un étudiant sénégalais, un CV professionnel tient strictement sur une seule page et s'organise en cinq rubriques hiérarchisées : 1) L'en-tête (prénom, nom, téléphone joignable, adresse courriel professionnelle du type prenom.nom@..., ville de résidence ; photo sobre facultative mais recommandée si demandée) ; 2) Un titre précis indiquant l'objectif (« Candidat en Licence de Génie civil » ou « Élève de Terminale S2 – Candidat à une bourse d'excellence ») ; 3) La rubrique « Formation », présentée obligatoirement dans l'ordre antéchronologique (du diplôme le plus récent, le Baccalauréat en cours ou obtenu avec mention, au plus ancien, le BFEM) ; 4) Les « Expériences et engagements » (stages, projets scolaires, responsabilités de délégué de classe, bénévolat associatif) ; 5) Les « Compétences » (langues parlées et niveau : français, anglais, wolof/pulaar/sérère ; informatique : bureautique, programmation) et les « Centres d'intérêt » précis.",
+          "La présentation graphique du CV doit privilégier la sobriété et la lisibilité : une police moderne et lisible (Calibri, Arial, Inter ou Georgia), au maximum deux couleurs harmonieuses, des marges régulières, des puces courtes commençant par des noms d'action ou des verbes à l'infinitif, et un alignement impeccable des dates.",
+          "Enfin, la règle d'honnêteté est absolue : ne jamais inventer un diplôme, un stage ou un niveau d'anglais que l'on ne possède pas, car toute information figurant sur le CV peut être vérifiée en quelques secondes lors de l'entretien oral."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Ordre antéchronologique et adresse courriel professionnelle",
+            "contenu": "Dans un CV, les formations et expériences se classent toujours de la plus récente en haut à la plus ancienne en bas (ordre antéchronologique). Utilisez impérativement une adresse courriel sérieuse (ex. : aminata.diop@...) et bannissez les pseudonymes fantaisistes."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Extrait de l'introduction d'une lettre de motivation",
-            "contenu": "Monsieur le Directeur, Actuellement élève en classe de Terminale S au Lycée Blaise Diagne de Dakar, je souhaite intégrer votre classe préparatoire. Votre établissement, reconnu pour l'excellence de son encadrement, correspond parfaitement à mes ambitions académiques."
+            "titre": "Extrait modèle de rubrique « Formation et Compétences » d’un bachelier",
+            "contenu": "FORMATION\n- 2025 – 2026 : Terminale S2, Lycée Seydina Limamou Laye, Guédiawaye (Candidat au Baccalauréat ; moyenne annuelle : 15,8/20).\n- 2022 – 2023 : Brevet de Fin d'Études Moyennes (BFEM), Mention Bien, CEM Pikine.\nCOMPÉTENCES\n- Langues : Français (courant), Anglais (intermédiaire B1), Wolof (langue maternelle).\n- Informatique : Suite bureautique (Word, Excel, PowerPoint), bases de Python."
           }
         ],
-        "formules": [
-          "Dans l'attente de votre réponse, je reste à votre entière disposition pour un entretien.",
-          "Je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations distinguées."
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Correction des mentions d'en-tête",
-        "enonce": "Identifiez et corrigez les erreurs de forme dans l'en-tête suivant rédigé par un élève : 'Dakar, le 14 octobre 2024. Cher Monsieur l'Inspecteur, Objet : Demande de stage'.",
+        "titre": "Corriger les erreurs d’en-tête et de civilité d’une lettre administrative",
+        "enonce": "Un élève de Terminale a rédigé le début et la fin d'une lettre adressée au Proviseur de son lycée :\n- Haut gauche : « Thiès, le 12 mars 2026 »\n- Haut droite : « Moussa Fall, Terminale L2 »\n- Objet : « Je voudrais vous demander une autorisation d'absence pour raison médicale »\n- Appel : « Cher Monsieur le Proviseur, »\n- Clôture : « Je vous prie de croire en l'expression de mes sentiments amicaux. »\nRelevez les cinq fautes commises et proposez pour chacune la formulation réglementaire exacte.",
         "corrige_etapes": [
-          "Étape 1 : Analyser le placement du lieu et de la date (correct en haut à droite).",
-          "Étape 2 : Repérer l'erreur dans la formule d'appel ('Cher Monsieur' est trop familier pour un inspecteur).",
-          "Étape 3 : Remplacer par la formule institutionnelle correcte 'Monsieur l'Inspecteur' ou 'Monsieur l'Inspecteur d'Académie'.",
-          "Étape 4 : Vérifier l'objet qui doit être formulé sans article superflu."
+          "1. Inversion de l'en-tête : les coordonnées de l'expéditeur (Moussa Fall, Terminale L2, téléphone) doivent être en haut à gauche, et le lieu/la date (« Thiès, le 12 mars 2026 ») en haut à droite.",
+          "2. Absence de suscription (destinataire) : il faut ajouter « À Monsieur le Proviseur du Lycée [Nom] » en haut à droite, sous la date.",
+          "3. Objet trop long et verbal : remplacer par un groupe nominal concis sans article superflu : « Objet : Demande d'autorisation d'absence pour motif médical ».",
+          "4. Formule d'appel familière : supprimer « Cher » et écrire simplement « Monsieur le Proviseur, ».",
+          "5. Formule de politesse doublement fautive (syntaxe « croire en l'expression » + familiarité « sentiments amicaux » + oubli du titre) : remplacer par « Je vous prie de bien vouloir agréer, Monsieur le Proviseur, l'expression de mon profond respect. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Choix de la formule de politesse",
-        "enonce": "Associez chaque destinataire à sa formule finale correcte : a) Le Ministre de l'Éducation nationale ; b) Un collègue enseignant ; c) Le Directeur d'un centre de formation.",
+        "titre": "Choisir la formule d’appel et la formule de politesse adaptées au destinataire",
+        "enonce": "Associez à chacun des trois destinataires suivants la formule d'appel et la formule de politesse réglementaires :\n1. Madame la Ministre de l'Éducation nationale (lettre adressée par un enseignant via la voie hiérarchique).\n2. Monsieur le Directeur général d'une banque à Dakar (lettre de candidature à un stage).\n3. Monsieur le Doyen de la Faculté des Lettres et Sciences humaines de l'UCAD (demande de dérogation d'inscription par un bachelier).",
         "corrige_etapes": [
-          "Étape 1 : Pour le Ministre, autorité supérieure, employer le respect déférent : 'Je vous prie d'agréer, Monsieur le Ministre, l'hommage de mon respectueux dévouement'.",
-          "Étape 2 : Pour le Directeur, autorité administrative : 'Je vous prie d'agréer, Monsieur le Directeur, l'expression de ma considération distinguée'.",
-          "Étape 3 : Pour un collègue, relation professionnelle équilibrée : 'Je vous prie de bien vouloir agréer, cher collègue, mes salutations distinguées'."
+          "1. Ministre : Appel = « Madame la Ministre, » — Politesse = « Je vous prie d'agréer, Madame la Ministre, l'hommage de mon très respectueux dévouement (ou l'assurance de ma très haute considération). »",
+          "2. Directeur général d'entreprise : Appel = « Monsieur le Directeur général, » — Politesse = « Je vous prie d'agréer, Monsieur le Directeur général, l'expression de mes salutations distinguées (ou de ma considération distinguée). »",
+          "3. Doyen d'université : Appel = « Monsieur le Doyen, » — Politesse = « Je vous prie de bien vouloir agréer, Monsieur le Doyen, l'expression de mon profond respect (ou de ma haute considération). »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Rédaction d'une réclamation administrative",
-        "enonce": "Rédigez l'introduction et l'objet d'une lettre adressée au Directeur de l'Office du Baccalauréat à Dakar par un candidat libre sollicitant la correction d'une erreur matérielle sur son relevé de notes de l'épreuve anticipée de français.",
+        "titre": "Améliorer un paragraphe « Moi » trop vague dans une lettre de motivation",
+        "enonce": "Voici le paragraphe « Moi » rédigé par une candidate pour entrer en classe préparatoire scientifique à Dakar : « Je suis une élève très sérieuse, motivée et travailleuse. J'aime beaucoup les sciences depuis que je suis petite et je suis sûre que je vais bien réussir chez vous parce que je ne baisse jamais les bras. »\n1. Expliquez en deux phrases pourquoi ce paragraphe est peu convaincant pour un jury.\n2. Réécrivez-le (8 à 10 lignes) en remplaçant les affirmations gratuites par des preuves concrètes et mesurables.",
         "corrige_etapes": [
-          "Étape 1 : Inscrire les mentions réglementaires en haut à gauche et à droite (Timbre, Dakar, le...).",
-          "Étape 2 : Formuler l'objet de manière concise : 'Objet : Demande de rectification de note à l'épreuve anticipée de français'.",
-          "Étape 3 : Rédiger l'introduction en respectant la voie hiérarchique et le ton impersonnel : 'J'ai l'honneur de solliciter auprès de votre haute bienveillance la rectification d'une erreur matérielle constatée sur mon relevé de notes du Baccalauréat (session 2024, numéro de table 4589).'"
+          "1. Critique : le paragraphe accumule des adjectifs vagues et autocentrés (« très sérieuse, motivée, travailleuse ») sans apporter la moindre preuve factuelle (notes, réalisations, méthodes de travail), et adopte un ton familier (« depuis que je suis petite »).",
+          "2. Réécriture convaincante : « Actuellement élève en Terminale S1 au Lycée Valdiodio Ndiaye de Kaolack, j'ai maintenu une moyenne générale supérieure à 16/20 au cours des deux dernières années, avec une rigueur particulière en Mathématiques et en Sciences physiques. Lauréate du concours régional de mathématiques en classe de Première et animatrice du club scientifique de mon établissement, j'ai développé une méthode de travail régulière, le goût de la démonstration rigoureuse et la capacité à collaborer efficacement sur des problèmes complexes. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Lettre de motivation pour une bourse d'études",
-        "enonce": "Dans le cadre de votre entrée dans l'enseignement supérieur, rédigez le paragraphe central ('Moi') d'une lettre de motivation pour l'obtention d'une bourse d'excellence au Sénégal, en valorisant vos résultats scolaires en classe de Terminale.",
+        "type": "Approfondissement",
+        "titre": "Rédiger un extrait structuré de Curriculum Vitae (CV) de bachelier",
+        "enonce": "Vous êtes élève en Terminale L2 à Saint-Louis (vous préparez le Baccalauréat 2026), vous avez obtenu le BFEM avec Mention Assez Bien en 2023, vous avez été délégué(e) de classe en Première et Terminale, vous avez participé à l'organisation du festival littéraire du lycée en 2025, vous parlez couramment français et wolof, anglais niveau B1, et vous maîtrisez Word, PowerPoint et Canva.\nPrésentez les rubriques « Titre », « Formation », « Engagements » et « Compétences » de votre CV en respectant strictement l'ordre antéchronologique et la concision professionnelle.",
         "corrige_etapes": [
-          "Étape 1 : Rappeler le contexte académique (cursus au Sénégal, mentions obtenues, régularité des efforts).",
-          "Étape 2 : Mettre en avant les compétences spécifiques acquises (rigueur scientifique ou littéraire, esprit d'analyse).",
-          "Étape 3 : Lier ces acquis aux exigences de la formation visée pour prouver l'adéquation du profil."
+          "Titre : « Candidat(e) en Licence 1 de Lettres modernes et Communication — Élève de Terminale L2 ».",
+          "Formation (ordre antéchronologique) : « 2025 – 2026 : Terminale L2, Lycée Charles de Gaulle, Saint-Louis (Préparation du Baccalauréat). / 2022 – 2023 : Brevet de Fin d'Études Moyennes (BFEM), Mention Assez Bien, Saint-Louis. »",
+          "Engagements et expériences : « 2024 – 2026 : Délégué(e) de classe (Première et Terminale) — Représentation des élèves au conseil de classe et médiation pédagogique. / Avril 2025 : Membre du comité d'organisation du Festival littéraire du lycée — Rédaction des programmes et accueil des auteurs invités. »",
+          "Compétences : « Langues : Français (courant), Wolof (langue maternelle), Anglais (intermédiaire B1). / Outils numériques : Traitement de texte (Word), présentations (PowerPoint), création graphique (Canva). »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Lettre administrative complète (modèle rédigé Sénégal)",
+        "enonce": "Vous venez de constater une erreur matérielle sur l'orthographe de votre nom de famille figurant sur votre convocation officielle aux épreuves du Baccalauréat (session 2026, centre de Dakar, numéro de table 14820). Rédigez intégralement la lettre administrative adressée à Monsieur le Directeur de l'Office du Baccalauréat à Dakar, en respectant scrupuleusement toutes les mentions réglementaires, la mise en page, les pièces jointes et les formules consacrées.",
+        "corrige_etapes": [
+          "1. En-tête complet (gauche / droite) : En haut à gauche : « Fatou Binetou NDIAYE / Élève en classe de Terminale S2 / Lycée John Fitzgerald Kennedy / Dakar — Tél. : 77 000 00 00 — Courriel : fatou.ndiaye@exemple.sn ». En haut à droite : « Dakar, le 22 mai 2026 / À Monsieur le Directeur de l'Office du Baccalauréat / Université Cheikh Anta Diop — Dakar ».",
+          "2. Mentions fonctionnelles : « Objet : Demande de rectification d'erreur matérielle sur ma convocation au Baccalauréat (session 2026) / Réf. : Convocation n° 14820 — Centre de Dakar / PJ : Copie légalisée de la Carte nationale d'identité ; copie de l'extrait de naissance ; copie de la convocation erronée. »",
+          "3. Corps de la lettre rédigé : « Monsieur le Directeur,\nJ'ai l'honneur de solliciter de votre haute bienveillance la rectification d'une erreur matérielle relevée sur ma convocation aux épreuves du Baccalauréat, session de juillet 2026.\nEn effet, inscrite en série S2 sous le numéro de table 14820 au centre du Lycée John Fitzgerald Kennedy de Dakar, j'ai constaté que mon nom de famille a été orthographié « NDIAY » au lieu de « NDIAYE », tel qu'il figure sur mon extrait de naissance et ma carte nationale d'identité. Afin d'éviter toute difficulté lors du contrôle d'identité en salle d'examen et lors de l'établissement ultérieur du diplôme, je vous saurais gré de bien vouloir procéder à cette correction.\nVous trouverez ci-joint les pièces justificatives attestant mon état civil exact. »",
+          "4. Formule de politesse et signature : « Dans l'attente d'une suite favorable, je vous prie de bien vouloir agréer, Monsieur le Directeur, l'expression de mon profond respect.\n[Signature manuscrite]\nFatou Binetou NDIAYE »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type Examen — Lettre de motivation complète (méthode Vous – Moi – Nous)",
+        "enonce": "Élève en Terminale S2 (ou L2), vous candidatez à l'entrée en première année de l'École Supérieure Polytechnique (ESP) de Dakar (ou d'une grande école / filière sélective sénégalaise de votre choix). Rédigez intégralement votre lettre de motivation sur une page en appliquant rigoureusement la mise en page normée et la stratégie argumentative « Vous – Moi – Nous ».",
+        "corrige_etapes": [
+          "1. En-tête et objet : Haut gauche : « Mamadou Lamine SALL / Élève en Terminale S2 — Lycée Seydina Limamou Laye / Guédiawaye, Dakar / Tél. : 78 000 00 00 — mamadou.sall@exemple.sn ». Haut droite : « Dakar, le 15 mai 2026 / À Monsieur le Directeur de l'École Supérieure Polytechnique (ESP) / UCAD — Dakar ». Objet : « Candidature en 1re année de Diplôme Universitaire de Technologie (DUT) — Génie informatique. PJ : Curriculum Vitae, relevés de notes de Première et de Terminale. »",
+          "2. Accroche + Paragraphe VOUS : « Monsieur le Directeur,\nActuellement élève en classe de Terminale S2 au Lycée Seydina Limamou Laye de Guédiawaye, je souhaite intégrer dès la rentrée prochaine le département Génie informatique de l'École Supérieure Polytechnique de Dakar.\nReconnue en Afrique de l'Ouest pour l'excellence de son encadrement scientifique et l'équilibre entre enseignements théoriques et travaux pratiques, l'ESP constitue pour moi le cadre idéal pour acquérir des compétences techniques solides et directement opérationnelles dans le domaine du développement logiciel. »",
+          "3. Paragraphe MOI : « Passionné par les sciences exactes et les technologies numériques, j'ai maintenu tout au long du second cycle des résultats réguliers et solides en Mathématiques et en Sciences physiques (moyenne annuelle de 15,6/20 en Terminale). En parallèle de mes cours, je me suis initié en autonomie aux langages Python et HTML/CSS, et j'ai co-animé le club informatique de mon lycée où nous avons conçu un site d'entraide pour préparer le Baccalauréat. Ces expériences m'ont appris la rigueur logique, l'autonomie et l'esprit d'équipe. »",
+          "4. Paragraphe NOUS + Clôture et signature : « Intégrer votre promotion me permettrait de mettre cette détermination et ma capacité de travail au service de vos projets collectifs, tout en concrétisant mon ambition de devenir ingénieur en systèmes numériques au service de la transformation digitale au Sénégal.\nJe reste à votre entière disposition pour tout entretien ou test complémentaire que vous jugerez utile, et vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations respectueuses.\n[Signature manuscrite]\nMamadou Lamine SALL »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Où place-t-on traditionnellement le lieu et la date dans une lettre administrative ?",
+        "question": "Dans la mise en page d'une lettre administrative au Sénégal, où se place le timbre (ou les coordonnées de l'expéditeur) ?",
         "options": [
-          "En haut à gauche",
-          "En haut à droite",
-          "En bas à gauche",
-          "Au centre de la page"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le lieu et la date se placent toujours en haut à droite dans la correspondance administrative et officielle."
-      },
-      {
-        "question": "Quelle est la règle d'or à respecter pour un agent de l'État qui saisit sa hiérarchie ?",
-        "options": [
-          "La voie hiérarchique",
-          "L'utilisation de la couleur rouge",
-          "L'envoi par courrier électronique uniquement",
-          "L'anonymat obligatoire"
+          "En haut à gauche.",
+          "En haut à droite.",
+          "En bas à gauche.",
+          "Au centre, sous l’objet."
         ],
         "correctIndex": 0,
-        "explanation": "La voie hiérarchique impose de transmettre sa correspondance par l'intermédiaire de ses supérieurs successifs."
+        "explanation": "Le timbre administratif ou les coordonnées de l'expéditeur se placent toujours en haut à gauche de la feuille."
       },
       {
-        "question": "Que signifie le 'Vous' dans la méthode de la lettre de motivation ?",
+        "question": "Comment doit être formulé l'objet d'une lettre administrative ?",
         "options": [
-          "Parler de ses propres loisirs",
-          "Analyser et valoriser l'organisation destinataire",
-          "Critiquer les défauts de l'entreprise",
-          "S'adresser à ses parents"
+          "Par une longue phrase conjuguée racontant toute la demande.",
+          "Par un groupe nominal concis et précis (ex. : « Demande d’attestation de réussite »).",
+          "Par une question rhétorique.",
+          "Par un seul mot vague comme « Urgent »."
         ],
         "correctIndex": 1,
-        "explanation": "Le 'Vous' consiste à montrer que l'on connaît l'organisme destinataire et que l'on a compris ses besoins."
+        "explanation": "L'objet résume immédiatement en une ligne nominale le motif exact du courrier pour faciliter son classement."
       },
       {
-        "question": "Comment doit être rédigé l'objet d'une lettre administrative ?",
+        "question": "Que doit impérativement faire un professeur de lycée qui écrit au Ministre de l'Éducation nationale ?",
         "options": [
-          "Sous forme d'une longue phrase complexe",
-          "Sous forme d'une question ouverte",
-          "De manière concise, commençant par un nom sans article",
-          "En vers rimés"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'objet résume la demande en une ligne, de façon nominale et directe."
-      },
-      {
-        "question": "Quelle formule finale convient le mieux pour un supérieur hiérarchique élevé ?",
-        "options": [
-          "Salut amical",
-          "Je vous prie d'agréer l'expression de mon respectueux dévouement",
-          "À plus tard",
-          "Crois en mon amitié"
+          "Envoyer sa lettre directement sans prévenir son établissement.",
+          "Respecter la voie hiérarchique en indiquant « S/C » (Sous couvert) du Proviseur et de l’Inspecteur d’Académie.",
+          "Écrire « Cher Monsieur le Ministre ».",
+          "Ne pas signer sa lettre."
         ],
         "correctIndex": 1,
-        "explanation": "Le respectueux dévouement est réservé aux autorités hiérarchiques supérieures."
+        "explanation": "La voie hiérarchique est une obligation stricte dans la fonction publique sénégalaise."
       },
       {
-        "question": "La lettre administrative doit-elle être rédigée à la première personne du singulier (je) ?",
+        "question": "Quelle est la règle d'accord entre la formule d'appel et la formule de politesse ?",
         "options": [
-          "Oui, toujours",
-          "Non, on privilégie l'impersonnel ou le nous de modestie",
-          "Uniquement en vers",
-          "Il est interdit d'écrire"
+          "Il n’existe aucun lien entre les deux.",
+          "La formule de politesse doit reprendre exactement le titre utilisé dans la formule d’appel.",
+          "On supprime toujours le titre dans la formule de politesse.",
+          "On tutoie le destinataire en fin de lettre."
         ],
         "correctIndex": 1,
-        "explanation": "L'administration privilégie l'impersonnalité ou le 'nous' pour marquer la neutralité de la fonction."
+        "explanation": "Si la lettre débute par « Madame la Directrice, », la formule finale doit impérativement répéter « Madame la Directrice »."
+      },
+      {
+        "question": "Parmi ces formules de politesse, laquelle est grammaticalement correcte ?",
+        "options": [
+          "« Je vous prie de croire en l’expression de mes salutations. »",
+          "« Je vous prie d’agréer, Monsieur le Proviseur, l’expression de mon profond respect. »",
+          "« Veuillez agréer à mes salutations distinguées. »",
+          "« Je vous prie d’agréer, Cher Proviseur, mes amitiés. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "On « agrée l'expression » (sans préposition « à ») et on « croit à l'assurance » ; de plus, le titre exact est repris sans familiarité."
+      },
+      {
+        "question": "Quelle est la différence entre une lettre administrative « entre services » et une lettre « en forme personnelle » ?",
+        "options": [
+          "La lettre entre services ne comporte ni formule d’appel ni formule de politesse, contrairement à la lettre en forme personnelle.",
+          "La lettre entre services s’écrit uniquement à la main.",
+          "La lettre en forme personnelle ne comporte pas de date.",
+          "Il n’y a aucune différence."
+        ],
+        "correctIndex": 0,
+        "explanation": "La correspondance interne entre services publics supprime les civilités d'appel et de clôture ; la lettre adressée par ou à un particulier/agent en forme personnelle les conserve."
+      },
+      {
+        "question": "Dans la lettre de motivation, que signifie la structure « Vous – Moi – Nous » ?",
+        "options": [
+          "Parler d’abord de ses loisirs, puis de sa famille, puis du salaire.",
+          "Montrer qu’on connaît l’organisme visé (Vous), valoriser ses propres atouts prouvés (Moi), puis projeter la collaboration future (Nous).",
+          "Répéter trois fois les mêmes diplômes.",
+          "Copier intégralement son CV en trois paragraphes."
+        ],
+        "correctIndex": 1,
+        "explanation": "La progression Vous-Moi-Nous structure une argumentation équilibrée, ciblée et orientée vers la valeur ajoutée du candidat."
+      },
+      {
+        "question": "Quelle longueur maximale doit respecter une lettre de motivation ou un CV de bachelier ?",
+        "options": [
+          "Trois pages minimum.",
+          "Strictement une seule page.",
+          "Cinq lignes au total.",
+          "Quatre pages recto-verso."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une lettre de motivation et un CV de débutant ou bachelier doivent impérativement tenir sur une seule page claire et aérée."
+      },
+      {
+        "question": "Dans quel ordre classe-t-on les diplômes et formations dans un Curriculum Vitae (CV) ?",
+        "options": [
+          "Dans l’ordre alphabétique des établissements.",
+          "Dans l’ordre antéchronologique (du diplôme le plus récent en haut au plus ancien en bas).",
+          "Dans l’ordre aléatoire.",
+          "En commençant par l’école primaire."
+        ],
+        "correctIndex": 1,
+        "explanation": "L'ordre antéchronologique permet au recruteur ou au jury de voir immédiatement le niveau d'études actuel du candidat."
+      },
+      {
+        "question": "À quoi sert la mention « PJ » dans l'en-tête d'une lettre administrative ou de motivation ?",
+        "options": [
+          "À indiquer le nombre de pages jaunes.",
+          "À lister les pièces jointes (justificatifs, CV, relevés de notes) annexées au courrier.",
+          "À préciser la profession du père.",
+          "À remplacer la signature."
+        ],
+        "correctIndex": 1,
+        "explanation": "La mention PJ (Pièces jointes) signale précisément les documents accompagnant la lettre pour éviter toute perte dans le traitement du dossier."
+      },
+      {
+        "question": "Pourquoi faut-il éviter d'écrire « Je suis très motivé et dynamique » sans autre précision dans une lettre de motivation ?",
+        "options": [
+          "Parce que ces mots sont interdits par la loi.",
+          "Parce que ce sont des affirmations vagues non prouvées ; il faut les illustrer par des faits concrets (résultats, projets, engagements).",
+          "Parce qu’il ne faut jamais utiliser le pronom « je » dans une lettre de motivation.",
+          "Parce qu’un recruteur ne lit jamais le paragraphe « Moi »."
+        ],
+        "correctIndex": 1,
+        "explanation": "Des preuves concrètes (moyenne, projet réalisé, responsabilité associative) sont infiniment plus persuasives que des adjectifs généraux."
+      },
+      {
+        "question": "Quelle est la principale règle concernant l'adresse courriel inscrite sur un CV ou une lettre officielle ?",
+        "options": [
+          "Utiliser un surnom amusant pour se démarquer.",
+          "Utiliser une adresse sobre et professionnelle composée du prénom et du nom.",
+          "Ne jamais indiquer de courriel ni de téléphone.",
+          "Indiquer uniquement un compte sur un réseau social."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une adresse courriel sobre (prenom.nom@...) reflète immédiatement le sérieux professionnel du candidat."
       }
     ],
     "fiche_memo": [
-      "Respecter scrupuleusement la mise en page normée de la lettre administrative (timbre, lieu, date, objet).",
-      "Toujours passer par la voie hiérarchique dans la fonction publique.",
-      "Formuler l'objet de manière concise et nominale.",
-      "Adapter la formule de politesse au rang et à la fonction du destinataire.",
-      "Appliquer la méthode Vous - Moi - Nous pour la lettre de motivation.",
-      "Bannir tout lyrisme et familiarité dans le style administratif."
+      "Mise en page administrative : Expéditeur/Timbre en haut à gauche ; Lieu/Date et Destinataire en haut à droite ; Objet, Réf. et PJ à gauche sous l'en-tête.",
+      "Voie hiérarchique (« S/C de... ») obligatoire pour tout agent public s'adressant à une autorité supérieure.",
+      "Objet toujours nominal, bref et sans verbe conjugué (« Objet : Demande de... »).",
+      "Accord strict entre formule d'appel et formule de politesse : répéter exactement le titre du destinataire et bannir « Cher » dans l'administratif officiel.",
+      "Syntaxe de politesse : on « agrée l'expression » et on « croit à l'assurance » (jamais « croire en l'expression »).",
+      "Lettre de motivation (1 page max) : suivre la stratégie argumentative Vous (l'institution) -> Moi (compétences prouvées par des faits) -> Nous (projet commun) + demande d'entretien.",
+      "Curriculum Vitae (CV, 1 page max) : rubriques claires, ordre antéchronologique (du plus récent au plus ancien), courriel professionnel et honnêteté absolue.",
+      "Relire impérativement pour éliminer toute faute d'orthographe, critère éliminatoire dans les candidatures sélectives."
     ],
     "lexique": [
       {
-        "terme": "Voie hiérarchique",
-        "definition": "Obligation réglementaire de transmettre un document ou une demande en respectant l'ordre des échelons administratifs."
+        "terme": "Timbre",
+        "definition": "Mention officielle placée en haut à gauche d'un document administratif identifiant l'État, le ministère et le service émetteur."
       },
       {
-        "terme": "Timbre",
-        "definition": "Mention figurant en haut à gauche d'un document administratif indiquant l'administration ou le service émetteur."
+        "terme": "Suscription",
+        "definition": "Indication complète du destinataire (titre, fonction et adresse administrative) placée en haut à droite sous la date."
+      },
+      {
+        "terme": "Voie hiérarchique (S/C)",
+        "definition": "Obligation pour un agent public de transmettre sa correspondance par l'intermédiaire (« Sous couvert ») de ses supérieurs directs."
       },
       {
         "terme": "Objet",
-        "definition": "Résumé synthétique du motif de la correspondance administrative."
+        "definition": "Groupe nominal synthétique résumant en une ligne le motif exact d'une lettre administrative ou de candidature."
       },
       {
-        "terme": "Formule d'appel",
-        "definition": "Interpellation courtoise placée au début de la lettre (ex : Monsieur le Proviseur)."
+        "terme": "Référence (Réf.)",
+        "definition": "Mention rappelant le numéro et la date d'une lettre antérieure, d'une convocation ou d'un texte réglementaire lié au dossier."
+      },
+      {
+        "terme": "Formule d’appel",
+        "definition": "Civilité placée en ouverture de la lettre nommant la fonction exacte du destinataire (ex. : « Monsieur le Proviseur, »)."
       },
       {
         "terme": "Formule de politesse",
-        "definition": "Phrase de clôture codifiée exprimant le respect envers le destinataire."
+        "definition": "Phrase finale codifiée graduée selon le rang hiérarchique et reprenant impérativement le titre de la formule d'appel."
+      },
+      {
+        "terme": "Méthode Vous – Moi – Nous",
+        "definition": "Plan argumentatif de la lettre de motivation articulant la connaissance de l'organisme (Vous), les atouts prouvés du candidat (Moi) et le projet commun (Nous)."
+      },
+      {
+        "terme": "Ordre antéchronologique",
+        "definition": "Classement des formations et expériences dans un CV du plus récent (en haut) au plus ancien (en bas)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mise en page",
+        "front": "Où se placent le timbre, le lieu/la date et le destinataire dans une lettre administrative ?",
+        "back": "Timbre (ou expéditeur) en haut à gauche ; lieu et date en haut à droite ; destinataire (suscription) en haut à droite sous la date."
+      },
+      {
+        "tag": "Hiérarchie",
+        "front": "Que signifie « S/C » et quand cette mention est-elle obligatoire ?",
+        "back": "« Sous couvert de » : elle marque le respect de la voie hiérarchique dès qu'un agent public écrit à une autorité supérieure en passant par ses responsables directs."
+      },
+      {
+        "tag": "Politesse",
+        "front": "Quelle faute syntaxique fréquente faut-il éviter dans la formule de politesse ?",
+        "back": "Ne jamais écrire « croire en l'expression ». On écrit toujours « agréer l'expression de... » ou « croire à l'assurance de... », en répétant exactement le titre du destinataire."
+      },
+      {
+        "tag": "Motivation",
+        "front": "Que contient chacun des trois paragraphes « Vous – Moi – Nous » d’une lettre de motivation ?",
+        "back": "Vous = ce qui vous attire dans l'organisme ; Moi = vos compétences prouvées par des faits concrets ; Nous = ce que votre collaboration apportera."
+      },
+      {
+        "tag": "CV",
+        "front": "Dans quel ordre classe-t-on les diplômes dans un Curriculum Vitae ?",
+        "back": "Dans l'ordre antéchronologique : du diplôme ou de la classe la plus récente en haut (Terminale / Bac) au plus ancien en bas (BFEM)."
+      },
+      {
+        "tag": "Objet",
+        "front": "Comment rédiger un objet conforme aux normes administratives ?",
+        "back": "Par un groupe nominal bref, précis et sans verbe conjugué (ex. : « Objet : Demande de rectification de note au Baccalauréat »)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la correspondance administrative et de la lettre de motivation, incluant les règles normées de rédaction, le respect de la voie hiérarchique et la méthode Vous-Moi-Nous."
+    }
   },
   {
     "id": "tle-geo-01-systeme-monde",
