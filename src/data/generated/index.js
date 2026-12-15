@@ -14828,101 +14828,161 @@ export const GENERATED_CHAPTERS_RAW = [
   {
     "id": "3eme-pc-01-lentilles-minces",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 1,
     "titre_chapitre": "P1. Lentilles minces",
     "duree_heures": 4,
+    "partie": "Partie 1 : Physique — Optique",
+    "resume_court": "Étude complète des lentilles minces convergentes et divergentes, calcul de la vergence et de la distance focale, construction géométrique et grandissement des images, fonctionnement de la loupe et correction optique des défauts de la vision (myopie, hypermétropie).",
     "objectifs_pedagogiques": [
-      "Distinguer lentille convergente (bords minces) et divergente (bords épais).",
-      "Calculer la vergence C = 1/f (f en mètres) et tracer l'image A'B' d'un objet AB.",
-      "Relier lentilles convergentes/divergentes à l'hypermétropie et à la myopie."
+      "Distinguer expérimentalement et schématiquement une lentille convergente (bords minces) d’une lentille divergente (bords épais).",
+      "Définir le centre optique, l’axe optique, les foyers objet et image, la distance focale et calculer la vergence $C = \\frac{1}{f}$ ainsi que celle de deux lentilles accolées.",
+      "Construire géométriquement l’image $A'B'$ d’un objet plan $AB$ à l’aide des trois rayons particuliers et déterminer ses caractéristiques (nature, sens, taille, position).",
+      "Expliquer le principe de la loupe et décrire le modèle de l’œil réduit (cristallin, rétine, accommodation).",
+      "Identifier les défauts de la vision (myopie, hypermétropie, presbytie) et préciser le type de lentille correctrice adapté."
     ],
     "prerequis": [
-      "Notion de propagation rectiligne de la lumière.",
-      "Faisceaux lumineux et rayons lumineux.",
-      "Lois de la réfraction de Snell-Descartes (qualitativement)."
+      "Propagation rectiligne de la lumière dans un milieu transparent et homogène.",
+      "Notion de rayon lumineux et de faisceau lumineux (parallèle, convergent, divergent).",
+      "Phénomène qualitatif de réfraction de la lumière au passage entre deux milieux transparents (air et verre)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment reconnaît-on au toucher une lentille convergente ?",
+        "options": [
+          "Ses bords sont plus épais que son centre",
+          "Ses bords sont plus minces que son centre",
+          "Elle possède exactement la même épaisseur partout",
+          "Elle est obligatoirement fabriquée en plastique opaque"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une lentille convergente est toujours plus épaisse au centre qu’aux bords (lentille à bords minces)."
+      },
+      {
+        "question": "Dans l’air, comment se propage la lumière issue d’une source ponctuelle ?",
+        "options": [
+          "En ligne droite",
+          "En spirale",
+          "Uniquement vers le bas",
+          "En zigzag permanent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans un milieu transparent et homogène comme l’air, la lumière se propage en ligne droite."
+      },
+      {
+        "question": "Dans le modèle réduit de l’œil, quel organe joue le rôle de l’écran sur lequel se forme l’image ?",
+        "options": [
+          "L’iris",
+          "La pupille",
+          "Le cristallin",
+          "La rétine"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le cristallin joue le rôle de la lentille convergente et la rétine joue le rôle de l’écran où se forme l’image nette."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Lentilles convergentes, divergentes et vergence",
+        "titre": "1. Classification des lentilles minces, foyers et vergence",
         "explication_complete": [
-          "Une lentille est un milieu transparent limité par deux surfaces sphériques ou par une surface plane et une surface sphérique. En physique-chimie, les lentilles minces sont celles dont l'épaisseur au centre est très faible devant les rayons de courbure de leurs faces. Suivant la forme de leurs bords par rapport au centre, on distingue deux grandes catégories de lentilles.",
-          "Les lentilles convergentes possèdent des bords plus minces que leur centre. Lorsqu'un faisceau de lumière parallèle (comme les rayons du Soleil) traverse une lentille convergente, les rayons lumineux sortent de la lentille en se rapprochant les uns des autres : ils se croisent en un point unique appelé le foyer image. Ce type de lentille est schématisé par un segment de droite terminé par deux flèches pointant vers l'extérieur.",
-          "À l'inverse, les lentilles divergentes possèdent des bords plus épais que leur centre. Un faisceau de lumière parallèle qui les traverse est écarté, les rayons lumineux semblant provenir d'un point virtuel situé du même côté que la source. Le symbole schématique d'une lentille divergente est un segment terminé par deux flèches pointant vers l'intérieur.",
-          "L'aptitude d'une lentille à faire converger ou diverger la lumière est mesurée par sa vergence, notée $C$. La vergence est liée à la distance focale $f$, qui est la distance séparant le centre optique de la lentille $O$ et le foyer image $F'$. Son unité légale est la dioptrie, de symbole $\\delta$. Plus une lentille est convergente, plus sa distance focale est courte et plus sa vergence est grande."
+          "Une lentille est un bloc de milieu transparent (verre ou matière plastique) limité par deux surfaces sphériques, ou par une surface plane et une surface sphérique. Une lentille est dite mince lorsque son épaisseur au centre est négligeable devant les rayons de courbure de ses faces et devant son diamètre. En classe de 3ème, on modélise toute lentille mince par un segment perpendiculaire à un axe de symétrie appelé axe optique principal, passant par le centre optique $O$ de la lentille.",
+          "On distingue deux familles de lentilles minces selon leur géométrie et leur action sur un faisceau de lumière parallèle à l’axe optique. Les lentilles convergentes ont des bords plus minces que leur centre (lentilles biconvexes, plan-convexes ou ménisques convergents) ; elles font converger un faisceau lumineux parallèle en un point unique appelé foyer image, noté $F'$. Les lentilles divergentes ont des bords plus épais que leur centre (biconcaves, plan-concaves ou ménisques divergents) ; elles écartent un faisceau lumineux parallèle de sorte que les rayons émergents semblent provenir d’un point virtuel $F'$ situé avant la lentille.",
+          "La distance séparant le centre optique $O$ et le foyer image $F'$ est appelée distance focale, notée $f = OF'$. Pour une lentille convergente, le foyer image $F'$ est réel (situé après la lentille dans le sens de propagation de la lumière) et le foyer objet $F$ est son symétrique par rapport à $O$ ($OF = OF' = f$). Par convention algébrique, on attribue une distance focale positive ($f > 0$) à une lentille convergente et négative ($f < 0$) à une lentille divergente.",
+          "Pour comparer l’aptitude de différentes lentilles à faire converger ou diverger la lumière, on définit la vergence $C$, égale à l’inverse de la distance focale exprimée en mètres : $C = \\frac{1}{f}$. L’unité légale de vergence est la dioptrie, notée $\\delta$ (ou $\\text{m}^{-1}$). Plus la distance focale d’une lentille convergente est petite, plus sa vergence est grande et plus elle dévie fortement les rayons lumineux. Lorsque deux lentilles minces $L_1$ et $L_2$ de vergences respectives $C_1$ et $C_2$ sont accolées (leurs centres optiques coïncident), l’ensemble se comporte comme une lentille unique de vergence $C = C_1 + C_2$."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Expression de la vergence et unités",
-            "contenu": "La vergence $C$ d'une lentille mince s'exprime par la relation mathématique : $$C = \\frac{1}{f}$$ où $C$ s'exprime en dioptries ($\\delta$) et $f$ (la distance focale) s'exprime obligatoirement en mètres ($\\text{m}$). Pour une lentille convergente, $C > 0$ et $f > 0$. Pour une lentille divergente, $C < 0$ et $f < 0$."
+            "titre": "Vergence, distance focale et lentilles accolées",
+            "contenu": "La vergence $C$ d’une lentille mince est donnée par : $$C = \\frac{1}{f} \\quad \\Longleftrightarrow \\quad f = \\frac{1}{C}$$ avec $f$ obligatoirement en mètres ($\\text{m}$) et $C$ en dioptries ($\\delta$). Pour une lentille convergente, $C > 0$ ; pour une lentille divergente, $C < 0$. Pour deux lentilles minces accolées : $$C = C_1 + C_2$$"
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de la vergence d'une lentille",
-            "contenu": "Calculer la vergence d'une lentille convergente dont la distance focale est de $f = 20\\text{ cm}$.",
-            "conclusion": "1. Convertir la distance focale en mètres : $f = 20\\text{ cm} = 0,2\\text{ m}$. 2. Appliquer la formule : $C = \\frac{1}{0,2} = +5\\text{ \\delta}$. La vergence de cette lentille est de $+5$ dioptries."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent sur les unités",
-            "contenu": "Ne jamais utiliser des centimètres dans la formule $C = \\frac{1}{f}$. Si $f$ est en centimètres, il faut impérativement diviser par 100 avant d'effectuer le calcul de l'inverse."
+            "titre": "Calcul de vergence et association de deux lentilles",
+            "contenu": "Une lentille convergente $L_1$ a une distance focale $f_1 = 25\\text{ cm}$. On lui accole une lentille divergente $L_2$ de vergence $C_2 = -1,5\\,\\delta$. Calculer $C_1$, la vergence totale $C$ et la distance focale équivalente $f$.",
+            "conclusion": "1. Conversion : $f_1 = 25\\text{ cm} = 0,25\\text{ m}$. Donc $C_1 = \\frac{1}{0,25} = +4\\,\\delta$. 2. Lentilles accolées : $C = C_1 + C_2 = 4 + (-1,5) = +2,5\\,\\delta$. 3. Distance focale équivalente : $f = \\frac{1}{2,5} = 0,40\\text{ m} = 40\\text{ cm}$. Comme $C > 0$, le système équivalent est convergent."
           }
         ],
         "formules": [
           "C = \\frac{1}{f}",
-          "f = \\frac{1}{C}"
+          "f = \\frac{1}{C}",
+          "C_{\\text{accolées}} = C_1 + C_2"
         ]
       },
       {
-        "titre": "2. Construction géométrique de l'image d'un objet",
+        "titre": "2. Construction géométrique de l’image et grandissement",
         "explication_complete": [
-          "Pour déterminer graphiquement la position, la taille et le sens de l'image $A'B'$ d'un objet lumineux plan $AB$ perpendiculaire à l'axe optique, on utilise les propriétés fondamentales de trois rayons particuliers issus du point $B$ (situé hors de l'axe optique). Le croisement de ces rayons après traversée de la lentille convergente donne le point image $B'$.",
-          "Le premier rayon remarquable est le rayon incident passant par le centre optique $O$ de la lentille. Ce rayon traverse la lentille sans être dévié. Le deuxième rayon remarquable est le rayon incident parallèle à l'axe optique. Après traversée d'une lentille convergente, ce rayon émerge en passant obligatoirement par le foyer image $F'$.",
-          "Le troisième rayon remarquable est le rayon incident qui passe par le foyer objet $F$ de la lentille (situé du même côté que l'objet). Ce rayon émerge de la lentille en étant parallèle à l'axe optique. En pratique, deux de ces trois rayons suffisent amplement pour localiser l'image $B'$. Le troisième rayon sert de vérification de tracé.",
-          "Suivant la position de l'objet par rapport au foyer objet $F$, l'image obtenue peut être réelle (formée sur un écran) ou virtuelle, droite ou renversée, plus grande ou plus petite que l'objet initial."
+          "Pour obtenir l’image $A'B'$ d’un objet lumineux droit $AB$ placé perpendiculairement à l’axe optique (avec $A$ sur l’axe optique) devant une lentille convergente, on utilise les propriétés de trois rayons particuliers issus du point $B$. Le point $B'$, image de $B$, se trouve à l’intersection des rayons émergents (ou de leurs prolongements en pointillés si l’image est virtuelle). Le point $A'$ s’obtient en abaissant la perpendiculaire à l’axe optique passant par $B'$.",
+          "Les trois rayons particuliers à connaître parfaitement pour le BFEM sont les suivants : (1) tout rayon incident passant par le centre optique $O$ traverse la lentille sans être dévié ; (2) tout rayon incident parallèle à l’axe optique émerge en passant par le foyer image $F'$ ; (3) tout rayon incident passant par le foyer objet $F$ émerge parallèlement à l’axe optique. Deux de ces trois rayons suffisent pour localiser $B'$, le troisième permettant de vérifier la précision du tracé.",
+          "La nature, le sens et la taille de l’image $A'B'$ dépendent directement de la distance $OA$ entre l’objet et la lentille comparée à la distance focale $f$. Si $OA > 2f$, l’image est réelle (recueillie sur un écran), renversée et plus petite que l’objet ($A'B' < AB$). Si $OA = 2f$, l’image est réelle, renversée, de même taille que l’objet ($A'B' = AB$) et située à $OA' = 2f$. Si $f < OA < 2f$, l’image est réelle, renversée et plus grande que l’objet ($A'B' > AB$). Si l’objet est exactement dans le plan focal objet ($OA = f$), les rayons émergents sont parallèles entre eux et l’image est rejetée à l’infini.",
+          "Pour comparer quantitativement la taille de l’image à celle de l’objet, on utilise le grandissement (ou rapport de grandissement) $\\gamma$, défini sans unité par $\\gamma = \\frac{A'B'}{AB}$. D’après le théorème de Thalès appliqué aux triangles rectangles $OAB$ et $OA'B'$, on obtient également $\\gamma = \\frac{OA'}{OA}$. Si $\\gamma > 1$, l’image est agrandie ; si $\\gamma < 1$, elle est réduite ; si $\\gamma = 1$, elle a la même taille que l’objet."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Étapes pour réaliser une construction géométrique rigoureuse",
-            "contenu": "1. Tracer l'axe optique orienté avec une flèche. 2. Placer le centre optique $O$, le foyer objet $F$ et le foyer image $F'$ en respectant l'échelle choisie (par exemple $1\\text{ cm}$ pour $10\\text{ cm}$). 3. Placer l'objet $AB$ perpendiculairement à l'axe optique, le point $A$ étant sur l'axe. 4. Tracer les rayons lumineux particuliers issus de $B$. 5. Identifier l'intersection des rayons émergents pour obtenir le point $B'$. 6. Abaisser la perpendiculaire à l'axe optique depuis $B'$ pour trouver $A'$."
+            "titre": "Réussir un tracé optique à l’échelle au BFEM",
+            "contenu": "1. Lire attentivement les échelles imposées (souvent une échelle horizontale sur l’axe optique et une échelle verticale pour la hauteur $AB$, parfois différentes). 2. Tracer l’axe optique horizontal orienté de gauche à droite, puis la lentille convergente perpendiculaire en $O$. 3. Placer $F$ à gauche de $O$ et $F'$ à droite de $O$ à la distance $f$ convertie à l’échelle. 4. Placer l’objet $AB$ puis tracer deux rayons particuliers munis de flèches indiquant le sens de la lumière. 5. Mesurer sur le schéma les longueurs $OA'$ et $A'B'$, puis les reconvertir en valeurs réelles grâce aux échelles."
           },
           {
-            "type": "REGLE",
-            "titre": "Nature des images",
-            "contenu": "Une image est dite réelle lorsqu'elle peut être recueillie sur un écran (elle se forme après la lentille pour un objet réel). Elle est dite virtuelle lorsqu'on ne peut pas la projeter sur un écran (les prolongements des rayons se coupent)."
+            "type": "ATTENTION",
+            "titre": "Échelles horizontale et verticale différentes",
+            "contenu": "Dans de nombreux sujets de BFEM, l’échelle horizontale (ex. $1\\text{ cm}$ pour $10\\text{ cm}$) est différente de l’échelle verticale (ex. $1\\text{ cm}$ pour $1\\text{ cm}$). Il ne faut jamais utiliser l’échelle horizontale pour calculer la taille réelle $A'B'$, ni l’échelle verticale pour calculer la distance $OA'$."
           }
         ],
         "formules": [
-          "A'B' \\perp \\text{axe optique}",
-          "OA' : \\text{distance image}"
+          "\\gamma = \\frac{A'B'}{AB} = \\frac{OA'}{OA}",
+          "OF = OF' = f"
         ]
       },
       {
-        "titre": "3. L'œil et les défauts de vision",
+        "titre": "3. Fonctionnement de la loupe et applications optiques",
         "explication_complete": [
-          "L'œil humain est un système optique complexe comparable à une chambre noire. La cornée et le cristallin jouent le rôle d'une lentille convergente modulable (grâce au phénomène d'accommodation) qui projette une image nette, renversée et réduite des objets extérieurs sur la rétine, qui joue le rôle d'écran. La rétine transmet ensuite les informations au cerveau via le nerf optique.",
-          "Chez un œil normal (emmétrope), l'image d'un objet situé à l'infini se forme exactement sur la rétine au repos. Cependant, de nombreux individus souffrent de défauts visuels qu'il est possible de corriger grâce à l'optique géométrique.",
-          "Le premier défaut majeur est la myopie. L'œil myope est trop long ou le cristallin est trop convergent. Par conséquent, l'image d'un objet éloigné se forme en avant de la rétine. L'œil myope voit flou de loin. Ce défaut se corrige en plaçant devant l'œil une lentille divergente qui décale l'image vers l'arrière pour qu'elle se forme précisément sur la rétine.",
-          "Le second défaut est l'hypermétropie. L'œil hypermétrope est trop court ou insuffisamment convergent. L'image d'un objet se forme en arrière de la rétine. L'œil voit flou de près et doit fournir un effort excessif d'accommodation. Ce défaut se corrige à l'aide d'une lentille convergente qui renforce la convergence globale du système optique oculaire."
+          "Une loupe est simplement une lentille convergente de courte distance focale (généralement comprise entre $2\\text{ cm}$ et $10\\text{ cm}$, soit une vergence élevée comprise entre $+10\\,\\delta$ et $+50\\,\\delta$). Elle permet d’observer avec précision de petits objets (insectes, détails d’une plante en SVT, composants d’une montre ou timbres).",
+          "Pour qu’une lentille convergente joue le rôle de loupe, l’objet $AB$ doit impérativement être placé entre le centre optique $O$ et le foyer objet $F$, c’est-à-dire à une distance $OA < f$. Dans cette configuration particulière, les rayons lumineux issus de $B$ qui traversent la lentille ne se croisent pas après celle-ci : ils divergent à la sortie de la lentille.",
+          "Cependant, pour un observateur placé derrière la lentille, ces rayons émergents semblent provenir d’un même point $B'$ situé du même côté que l’objet. On obtient ce point $B'$ en prolongeant les rayons émergents vers l’arrière en traits pointillés. L’image $A'B'$ ainsi formée est virtuelle (on ne peut pas la projeter sur un écran), droite (de même sens que l’objet) et nettement plus grande que l’objet ($A'B' > AB$).",
+          "Les lentilles convergentes interviennent également dans d’autres appareils optiques courants. Dans un appareil photographique, l’objectif (équivalent à une lentille convergente) forme d’un objet éloigné ($OA > 2f$) une image réelle, renversée et réduite sur le capteur numérique (ou la pellicule). Dans un vidéoprojecteur, la diapositive ou la matrice LCD est placée entre $F$ et $2F$ ($f < OA < 2f$) afin de projeter sur l’écran une image réelle, renversée et fortement agrandie."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Résumé des corrections optiques des défauts de l'œil",
-            "contenu": "- Myopie : image en avant de la rétine $\\rightarrow$ correction par lentille divergente ($C < 0$).\n- Hypermétropie : image en arrière de la rétine $\\rightarrow$ correction par lentille convergente ($C > 0$)."
+            "titre": "Condition d’utilisation d’une loupe",
+            "contenu": "Une lentille convergente fonctionne comme une loupe lorsque l’objet est situé entre le foyer objet $F$ et le centre optique $O$ ($OA < f$). L’image $A'B'$ est alors virtuelle, droite, agrandie et située du même côté que l’objet."
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente entre myopie et hypermétropie",
-            "contenu": "Ne pas inverser les corrections : un myope a besoin de diverger les rayons pour reculer l'image (verres concaves / divergentes), tandis qu'un hypermétrope a besoin de faire converger davantage les rayons pour avancer l'image sur la rétine (verres convexes / convergentes)."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Observation d’une graine d’arachide à la loupe",
+            "contenu": "Un élève observe une petite graine de taille $AB = 4\\text{ mm}$ avec une loupe de vergence $C = +20\\,\\delta$. Où doit-il placer la graine pour la voir agrandie et droite ?",
+            "conclusion": "On calcule d’abord la distance focale de la loupe : $f = \\frac{1}{C} = \\frac{1}{20} = 0,05\\text{ m} = 5\\text{ cm}$. Pour obtenir une image virtuelle, droite et agrandie, la graine doit être placée à une distance $OA$ strictement inférieure à $5\\text{ cm}$ du centre optique de la loupe."
           }
         ],
         "formules": [
-          "C_{\\text{myopie}} < 0",
-          "C_{\\text{hypermétropie}} > 0"
+          "OA < f \\implies \\text{image virtuelle, droite et agrandie}"
+        ]
+      },
+      {
+        "titre": "4. L’œil réduit et la correction des défauts de la vision",
+        "explication_complete": [
+          "D’un point de vue optique, l’œil humain peut être modélisé par un système simple appelé œil réduit. Dans ce modèle, l’iris et la pupille jouent le rôle du diaphragme qui régule la quantité de lumière entrante ; l’ensemble cornée et cristallin joue le rôle d’une lentille convergente de distance focale variable ; enfin, la rétine, tapissée de cellules sensibles à la lumière, joue le rôle de l’écran sur lequel se forme une image réelle et renversée, que le cerveau interprète ensuite à l’endroit.",
+          "Pour voir nettement aussi bien un arbre éloigné qu’un cahier proche, l’œil normal (dit œil emmétrope) adapte la courbure de son cristallin grâce aux muscles ciliaires : c’est le phénomène d’accommodation. Au repos (sans accommoder), un œil normal voit nettement à l’infini car son foyer image $F'$ se situe exactement sur la rétine. Lorsqu’un objet se rapproche, le cristallin se bombe pour devenir plus convergent (sa vergence augmente et sa distance focale diminue) afin de maintenir l’image sur la rétine.",
+          "La myopie est un défaut de vision caractérisé par une vision floue de loin mais nette de près. L’œil myope est soit trop long, soit trop convergent : au repos, l’image d’un objet éloigné se forme en avant de la rétine. Pour corriger la myopie, il faut diminuer la convergence totale de l’œil afin de repousser l’image vers l’arrière, jusque sur la rétine. L’opticien prescrit donc des verres correcteurs constitués de lentilles divergentes ($C < 0$).",
+          "L’hypermétropie est le défaut inverse : l’œil hypermétrope est soit trop court, soit insuffisamment convergent. Au repos, l’image d’un objet éloigné se forme en arrière de la rétine. Pour voir net de loin comme de près, l’hypermétrope doit accommoder en permanence, ce qui entraîne une fatigue visuelle et une vision floue de près. On corrige l’hypermétropie à l’aide de lentilles convergentes ($C > 0$) qui augmentent la convergence de l’œil pour ramener l’image sur la rétine. Avec l’âge (vers 45 ans), le cristallin perd de sa souplesse et n’arrive plus à accommoder de près : c’est la presbytie, qui se corrige également par des lentilles convergentes pour la lecture."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Tableau de synthèse des défauts de la vision",
+            "contenu": "1. Œil myope : trop convergent (ou trop long) $\\rightarrow$ image en avant de la rétine $\\rightarrow$ voit flou de loin $\\rightarrow$ correction par lentille divergente ($C < 0$). 2. Œil hypermétrope : pas assez convergent (ou trop court) $\\rightarrow$ image en arrière de la rétine $\\rightarrow$ fatigue et vision floue de près $\\rightarrow$ correction par lentille convergente ($C > 0$). 3. Œil presbyte : perte d’accommodation liée à l’âge $\\rightarrow$ correction de près par lentille convergente ($C > 0$)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre cause et correction",
+            "contenu": "Un œil myope est déjà trop convergent : il ne faut surtout pas lui ajouter une lentille convergente ! On corrige un excès de convergence par une lentille divergente, et un manque de convergence (hypermétropie) par une lentille convergente."
+          }
+        ],
+        "formules": [
+          "C_{\\text{myopie}} < 0 \\quad (\\text{lentille divergente})",
+          "C_{\\text{hypermétropie}} > 0 \\quad (\\text{lentille convergente})"
         ]
       }
     ],
@@ -14930,790 +14990,927 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de vergence et identification",
-        "enonce": "Un opticien installé au marché Sandaga à Dakar prépare des verres correcteurs pour un client. Il dispose de deux lentilles : la lentille $L_1$ d'épaisseur centrale $2\\text{ mm}$ et de bords $4\\text{ mm}$, et la lentille $L_2$ de distance focale $f_2 = 50\\text{ cm}$. 1. Classer chaque lentille en convergente ou divergente. 2. Calculer la vergence de la lentille $L_2$.",
+        "titre": "Identification de lentilles et calcul de vergence",
+        "enonce": "Dans un cabinet d’optique à Dakar (Plateau), un technicien dispose de trois lentilles minces : $L_1$ possède des bords plus épais que le centre et une distance focale de valeur absolue $20\\text{ cm}$ ; $L_2$ est une lentille convergente de distance focale $f_2 = 40\\text{ cm}$ ; $L_3$ a une vergence $C_3 = +8\\,\\delta$. 1. Préciser la nature (convergente ou divergente) de chaque lentille. 2. Calculer les vergences $C_1$ et $C_2$ des lentilles $L_1$ et $L_2$. 3. Calculer la distance focale $f_3$ de $L_3$ en mètres puis en centimètres. 4. Quelle est la lentille la plus convergente ?",
         "corrige_etapes": [
-          "1. Pour la lentille $L_1$, les bords ($4\\text{ mm}$) sont plus épais que le centre ($2\\text{ mm}$). Il s'agit donc d'une lentille divergente.",
-          "Pour la lentille $L_2$, sa distance focale est positive ($f_2 = 50\\text{ cm}$), c'est une lentille convergente.",
-          "2. Conversion de la distance focale en mètres : $f_2 = 50\\text{ cm} = 0,5\\text{ m}$.",
-          "Application de la formule de la vergence : $C_2 = \\frac{1}{f_2} = \\frac{1}{0,5} = +2\\text{ \\delta}$."
+          "1. Nature des lentilles : $L_1$ a des bords plus épais que son centre, c’est donc une lentille divergente. $L_2$ est annoncée convergente. $L_3$ a une vergence positive ($C_3 = +8\\,\\delta > 0$), c’est donc une lentille convergente.",
+          "2. Calcul de $C_1$ : pour une lentille divergente, $f_1 = -20\\text{ cm} = -0,20\\text{ m}$. Ainsi $C_1 = \\frac{1}{f_1} = \\frac{1}{-0,20} = -5\\,\\delta$.",
+          "Calcul de $C_2$ : $f_2 = +40\\text{ cm} = +0,40\\text{ m}$. Ainsi $C_2 = \\frac{1}{f_2} = \\frac{1}{0,40} = +2,5\\,\\delta$.",
+          "3. Calcul de $f_3$ : $f_3 = \\frac{1}{C_3} = \\frac{1}{8} = 0,125\\text{ m} = 12,5\\text{ cm}$.",
+          "4. La lentille la plus convergente est celle qui a la plus grande vergence positive (et donc la plus courte distance focale) : il s’agit de $L_3$ ($+8\\,\\delta > +2,5\\,\\delta$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Tracé géométrique d'un objet réel",
-        "enonce": "On considère une lentille convergente $L$ de distance focale $f = 4\\text{ cm}$. Un objet lumineux $AB$ de taille $1,5\\text{ cm}$ est placé perpendiculairement à l'axe optique à une distance $OA = -6\\text{ cm}$ du centre optique. Réaliser la construction géométrique et déterminer la nature de l'image obtenue.",
+        "titre": "Association de lentilles minces accolées",
+        "enonce": "Au laboratoire de sciences physiques du CEM de Rufisque, un groupe d’élèves accole deux lentilles minces $L_a$ et $L_b$. La lentille $L_a$ est convergente de distance focale $f_a = 10\\text{ cm}$ et la lentille $L_b$ est divergente de vergence $C_b = -6\\,\\delta$. 1. Calculer la vergence $C_a$ de la lentille $L_a$. 2. Déterminer la vergence $C$ du système constitué des deux lentilles accolées. 3. Ce système est-il équivalent à une lentille convergente ou divergente ? 4. Calculer sa distance focale équivalente $f$ en centimètres.",
         "corrige_etapes": [
-          "1. On trace l'axe optique et on positionne le centre $O$, le foyer objet $F$ à $-4\\text{ cm}$ et le foyer image $F'$ à $+4\\text{ cm}$.",
-          "2. On place l'objet $AB$ à $6\\text{ cm}$ en amont de $O$, avec $AB = 1,5\\text{ cm}$ vers le haut.",
-          "3. On trace le rayon issu de $B$ passant par $O$ (non dévié).",
-          "4. On trace le rayon issu de $B$ parallèle à l'axe optique, qui émerge en passant par $F'$.",
-          "5. L'intersection des deux rayons émergents donne le point image $B'$. Par projection sur l'axe optique, on obtient $A'$.",
-          "6. L'image $A'B'$ est réelle, renversée et plus grande que l'objet."
+          "1. Conversion : $f_a = 10\\text{ cm} = 0,10\\text{ m}$. La vergence vaut $C_a = \\frac{1}{0,10} = +10\\,\\delta$.",
+          "2. La vergence de deux lentilles minces accolées est égale à la somme algébrique de leurs vergences : $C = C_a + C_b = +10 + (-6) = +4\\,\\delta$.",
+          "3. Comme $C = +4\\,\\delta > 0$, le système accolé est équivalent à une lentille convergente.",
+          "4. Distance focale équivalente : $f = \\frac{1}{C} = \\frac{1}{4} = 0,25\\text{ m} = 25\\text{ cm}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma représentant un banc d'optique avec une lentille convergente, les foyers F et F', un objet AB dressé avant le foyer objet, et les rayons lumineux caractéristiques menant à l'image renversée A'B'."
+        "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Vergence d'un système et choix de verres",
-        "enonce": "Un élève du lycée de Saint-Louis étudie un système optique constitué de deux lentilles minces accolées. La première lentille $L_a$ a une vergence $C_a = +3\\text{ \\delta}$ et la seconde $L_b$ a une vergence $C_b = -1,5\\text{ \\delta}$. 1. Calculer la vergence totale $C$ du système accolé. 2. En déduire la distance focale globale $f$ du système. 3. Ce système global se comporte-t-il comme une lentille convergente ou divergente ?",
+        "titre": "Construction géométrique et grandissement d’une image réelle",
+        "enonce": "Une lentille convergente $L$ a une vergence $C = +5\\,\\delta$. On place un objet lumineux $AB$ de hauteur $AB = 2\\text{ cm}$, perpendiculairement à l’axe optique ($A$ sur l’axe), à une distance $OA = 30\\text{ cm}$ devant la lentille. 1. Calculer la distance focale $f$ de la lentille en centimètres. 2. Comparer $OA$ à $f$ et $2f$ pour prévoir qualitativement les caractéristiques de l’image $A'B'$. 3. Décrire les étapes de construction à l’échelle $1/10$ horizontalement ($1\\text{ cm}$ sur la feuille représente $10\\text{ cm}$) et $1/1$ verticalement. 4. L’image se forme à $OA' = 60\\text{ cm}$ après la lentille. Calculer le grandissement $\\gamma$ et la taille réelle $A'B'$ de l’image.",
         "corrige_etapes": [
-          "1. Pour deux lentilles minces accolées, la vergence totale est la somme algébrique des vergences : $C = C_a + C_b$.",
-          "A.N. : $C = (+3) + (-1,5) = +1,5\\text{ \\delta}$.",
-          "2. La distance focale globale est donnée par $f = \\frac{1}{C}$.",
-          "A.N. : $f = \\frac{1}{1,5} \\approx 0,667\\text{ m}$ soit $66,7\\text{ cm}$.",
-          "3. La vergence totale étant strictement positive ($C > 1,5 > 0$), le système global se comporte comme une lentille convergente."
+          "1. Distance focale : $f = \\frac{1}{C} = \\frac{1}{5} = 0,20\\text{ m} = 20\\text{ cm}$.",
+          "2. On a $f = 20\\text{ cm}$ et $2f = 40\\text{ cm}$. Comme $OA = 30\\text{ cm}$, on a $f < OA < 2f$. L’image $A'B'$ sera donc réelle, renversée et plus grande que l’objet.",
+          "3. À l’échelle $1/10$ sur l’axe optique : $OF = OF' = 2\\text{ cm}$ et $OA = 3\\text{ cm}$. À l’échelle $1/1$ verticalement : $AB = 2\\text{ cm}$. On trace le rayon issu de $B$ passant par $O$ (non dévié) et le rayon issu de $B$ parallèle à l’axe optique (qui émerge en passant par $F'$). Ils se coupent en $B'$ à $6\\text{ cm}$ après $O$ (soit $60\\text{ cm}$ réels) et à $4\\text{ cm}$ sous l’axe.",
+          "4. Grandissement : $\\gamma = \\frac{OA'}{OA} = \\frac{60}{30} = 2$ (sans unité).",
+          "Taille réelle de l’image : $A'B' = \\gamma \\times AB = 2 \\times 2 = 4\\text{ cm}$. L’image est deux fois plus grande que l’objet."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude complète d'un défaut visuel au BFEM",
-        "enonce": "Fatou, élève en classe de troisième à Thiès, éprouve des difficultés croissantes à lire au tableau noir pendant les cours de mathématiques, bien qu'elle voie parfaitement bien lorsqu'elle lit son cahier de texte de près. 1. Quel est le défaut de vision dont souffre Fatou ? Justifiez la réponse. 2. Expliquer l'origine anatomique de ce défaut par rapport à la position de l'image sur la rétine. 3. Quel type de verre correcteur l'opticien doit-il lui prescrire ? 4. Si la vergence de la correction nécessaire est de $-2,5\\text{ \\delta}$, calculez la distance focale de la lentille correctrice en centimètres.",
+        "type": "Approfondissement",
+        "titre": "Utilisation d’une lentille convergente en mode loupe",
+        "enonce": "Pour examiner les nervures d’une feuille de baobab en cours de SVT à Thiès, Mariama utilise une lentille convergente de distance focale $f = 8\\text{ cm}$. Elle place un petit détail de hauteur $AB = 0,5\\text{ cm}$ à une distance $OA = 4\\text{ cm}$ du centre optique de la lentille. 1. Calculer la vergence $C$ de cette loupe. 2. Justifier pourquoi cette lentille fonctionne ici comme une loupe. 3. Donner les trois caractéristiques de l’image $A'B'$ observée. 4. Sur la construction géométrique à l’échelle $1/1$, les prolongements des rayons émergents se coupent à $OA' = 8\\text{ cm}$ avant la lentille. Calculer le grandissement $\\gamma$ et la hauteur $A'B'$ de l’image.",
         "corrige_etapes": [
-          "1. Fatou voit bien de près mais mal de loin (le tableau noir). Elle est atteinte de myopie.",
-          "2. Chez le myope, l'œil est trop long ou trop convergent. L'image d'un objet éloigné se forme en avant de la rétine au lieu de se former exactement sur celle-ci.",
-          "3. L'opticien doit prescrire des verres constitués de lentilles divergentes pour reculer l'image sur la rétine.",
-          "4. Calcul de la distance focale : $C = -2,5\\text{ \\delta}$. La formule est $f = \\frac{1}{C}$.",
-          "A.N. : $f = \\frac{1}{-2,5} = -0,4\\text{ m}$.",
-          "Conversion en centimètres : $f = -0,4 \\times 100 = -40\\text{ cm}$. La distance focale est de $-40\\text{ cm}$."
+          "1. Conversion : $f = 8\\text{ cm} = 0,08\\text{ m}$. Vergence : $C = \\frac{1}{0,08} = +12,5\\,\\delta$.",
+          "2. On compare la distance objet-lentille à la distance focale : $OA = 4\\text{ cm} < f = 8\\text{ cm}$. L’objet étant situé entre le centre optique $O$ et le foyer objet $F$, la lentille fonctionne bien en mode loupe.",
+          "3. L’image $A'B'$ obtenue est virtuelle (non projetable sur un écran), droite (de même sens que l’objet) et agrandie (plus grande que l’objet).",
+          "4. Grandissement : $\\gamma = \\frac{OA'}{OA} = \\frac{8}{4} = 2$. Hauteur de l’image : $A'B' = \\gamma \\times AB = 2 \\times 0,5 = 1,0\\text{ cm}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Banc d’optique et lentille inconnue",
+        "enonce": "Lors d’une séance de travaux pratiques au CEM de Kaolack, on place un objet lumineux $AB$ de hauteur $AB = 3\\text{ cm}$ perpendiculairement à l’axe optique d’une lentille convergente $L$. On obtient sur un écran placé à une distance $D = 80\\text{ cm}$ de l’objet une image nette $A'B'$, renversée et de même taille que l’objet ($A'B' = 3\\text{ cm}$). 1. Indiquer si l’image est réelle ou virtuelle. Justifier. 2. En utilisant le grandissement $\\gamma = \\frac{A'B'}{AB} = \\frac{OA'}{OA}$, montrer que $OA = OA'$ et calculer les distances $OA$ et $OA'$. 3. Sachant que lorsque l’image réelle a la même taille que l’objet, on a $OA = 2f$, calculer la distance focale $f$ de la lentille en centimètres puis en mètres. 4. En déduire la vergence $C$ de cette lentille. 5. On rapproche l’objet jusqu’à $OA = 15\\text{ cm}$. Peut-on encore recueillir l’image sur l’écran ? Justifier.",
+        "corrige_etapes": [
+          "1. L’image est recueillie nettement sur un écran : c’est donc une image réelle.",
+          "2. Le grandissement vaut $\\gamma = \\frac{A'B'}{AB} = \\frac{3}{3} = 1$. Or $\\gamma = \\frac{OA'}{OA} = 1$, donc $OA' = OA$. Comme la distance totale objet-écran vaut $D = OA + OA' = 80\\text{ cm}$, on a $2 \\times OA = 80\\text{ cm}$, soit $OA = OA' = 40\\text{ cm}$.",
+          "3. Puisque $OA = 2f$, on obtient $f = \\frac{OA}{2} = \\frac{40}{2} = 20\\text{ cm} = 0,20\\text{ m}$.",
+          "4. Vergence de la lentille : $C = \\frac{1}{f} = \\frac{1}{0,20} = +5\\,\\delta$.",
+          "5. Si $OA = 15\\text{ cm}$, alors $OA < f$ ($15\\text{ cm} < 20\\text{ cm}$). L’objet est situé entre le foyer objet $F$ et le centre optique $O$ : la lentille joue le rôle de loupe et donne une image virtuelle. On ne peut donc plus la recueillir sur un écran."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Diagnostic et correction de défauts visuels",
+        "enonce": "Dans une famille de Saint-Louis, deux membres consultent un ophtalmologue. Abdou, élève en 3ème, lit aisément son manuel sur son bureau mais distingue mal les inscriptions au tableau au fond de la classe. Son oncle Moussa, âgé de 48 ans, distingue bien les panneaux routiers au loin mais doit éloigner son journal à bout de bras pour arriver à lire les petits caractères. L’ophtalmologue délivre deux ordonnances : Ordonnance A portant la mention « $+2,5\\,\\delta$ » et Ordonnance B portant la mention « $-2,0\\,\\delta$ ». 1. De quel défaut de la vision souffre Abdou ? Expliquer où se forme l’image d’un objet éloigné dans son œil au repos. 2. Quel défaut touche son oncle Moussa ? Expliquer brièvement son origine. 3. Attribuer à chacun son ordonnance en justifiant la nature des lentilles prescrites. 4. Calculer en centimètres la distance focale de chacune des deux lentilles prescrites.",
+        "corrige_etapes": [
+          "1. Abdou voit bien de près mais mal de loin : il souffre de myopie. Son œil est trop convergent (ou trop long), de sorte que l’image d’un objet éloigné se forme en avant de la rétine au repos.",
+          "2. Moussa voit bien de loin mais mal de près à 48 ans : il souffre de presbytie (lié au vieillissement du cristallin qui perd sa souplesse et n’accommode plus suffisamment de près, ce qui rejette l’image d’un objet proche en arrière de la rétine).",
+          "3. La myopie d’Abdou se corrige avec une lentille divergente (vergence négative) : il reçoit donc l’Ordonnance B ($-2,0\\,\\delta$). La presbytie de Moussa se corrige pour la lecture avec une lentille convergente (vergence positive) : il reçoit donc l’Ordonnance A ($+2,5\\,\\delta$).",
+          "4. Calcul des distances focales : pour l’Ordonnance A ($C_A = +2,5\\,\\delta$), $f_A = \\frac{1}{2,5} = +0,40\\text{ m} = +40\\text{ cm}$. Pour l’Ordonnance B ($C_B = -2,0\\,\\delta$), $f_B = \\frac{1}{-2,0} = -0,50\\text{ m} = -50\\text{ cm}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce qui caractérise une lentille convergente ?",
+        "question": "Comment reconnaît-on une lentille convergente par sa forme géométrique ?",
         "options": [
-          "Des bords plus épais que son centre",
-          "Des bords plus minces que son centre",
-          "Une épaisseur constante partout",
-          "Une surface opaque"
+          "Ses bords sont plus épais que son centre",
+          "Ses bords sont plus minces que son centre",
+          "Ses deux faces sont strictement parallèles",
+          "Elle possède une face noire absorbante"
         ],
         "correctIndex": 1,
-        "explanation": "Une lentille convergente a des bords plus minces que son centre, contrairement à la lentille divergente."
+        "explanation": "Une lentille convergente a toujours des bords plus minces que son centre."
       },
       {
-        "question": "Quelle est l'unité officielle de la vergence d'une lentille ?",
+        "question": "Quelle est l’unité légale de la vergence $C$ d’une lentille mince ?",
         "options": [
-          "Le mètre (m)",
-          "La dioptrie (δ)",
-          "Le centimètre (cm)",
-          "Le lumen (lm)"
-        ],
-        "correctIndex": 1,
-        "explanation": "La vergence s'exprime en dioptries (symbole δ), qui correspond à l'inverse d'une distance en mètres."
-      },
-      {
-        "question": "Si la distance focale d'une lentille est de f = +0,25 m, quelle est sa vergence ?",
-        "options": [
-          "+0,25 δ",
-          "-4,0 δ",
-          "+4,0 δ",
-          "not, null"
+          "Le mètre ($\\text{m}$)",
+          "Le centimètre ($\\text{cm}$)",
+          "La dioptrie ($\\delta$)",
+          "Le watt ($\\text{W}$)"
         ],
         "correctIndex": 2,
-        "explanation": "C = 1 / f = 1 / 0,25 = +4,0 δ."
+        "explanation": "La vergence s’exprime en dioptries, de symbole $\\delta$ (équivalent à $\\text{m}^{-1}$)."
       },
       {
-        "question": "Quel rayon lumineux traversant une lentille convergente émerge en passant par le foyer image F' ?",
+        "question": "Quelle est la vergence d’une lentille convergente de distance focale $f = 20\\text{ cm}$ ?",
         "options": [
-          "Le rayon passant par le centre optique",
-          "Le rayon parallèle à l'axe optique",
-          "Le rayon passant par le foyer objet F",
-          "Le rayon inclinée à 45 degrés"
+          "$+0,05\\,\\delta$",
+          "$+5\\,\\delta$",
+          "$-5\\,\\delta$",
+          "$+20\\,\\delta$"
         ],
         "correctIndex": 1,
-        "explanation": "Tout rayon incident parallèle à l'axe optique émerge d'une lentille convergente en passant par le foyer image F'."
+        "explanation": "On convertit d’abord $f = 20\\text{ cm} = 0,20\\text{ m}$, puis $C = \\frac{1}{0,20} = +5\\,\\delta$."
       },
       {
-        "question": "Comment corrige-t-on la myopie ?",
+        "question": "Une lentille a une vergence $C = -4\\,\\delta$. Quelle est sa nature et sa distance focale ?",
         "options": [
-          "À l'aide d'une lentille convergente",
-          "À l'aide d'une lentille divergente",
-          "À l'aide d'un miroir plan",
-          "Aucune correction n'est possible"
+          "Convergente, $f = +25\\text{ cm}$",
+          "Divergente, $f = -25\\text{ cm}$",
+          "Divergente, $f = -4\\text{ cm}$",
+          "Convergente, $f = +40\\text{ cm}$"
         ],
         "correctIndex": 1,
-        "explanation": "La myopie se corrige par une lentille divergente pour reculer l'image sur la rétine."
+        "explanation": "Comme $C < 0$, la lentille est divergente et $f = \\frac{1}{-4} = -0,25\\text{ m} = -25\\text{ cm}$."
       },
       {
-        "question": "Où se forme l'image d'un objet distant chez un œil atteint d'hypermétropie au repos ?",
+        "question": "On accole une lentille $L_1$ ($+6\\,\\delta$) et une lentille $L_2$ ($-2\\,\\delta$). Quelle est la vergence de l’ensemble ?",
+        "options": [
+          "$+8\\,\\delta$",
+          "$-12\\,\\delta$",
+          "$+4\\,\\delta$",
+          "$-4\\,\\delta$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pour deux lentilles minces accolées, les vergences s’additionnent algébriquement : $C = +6 + (-2) = +4\\,\\delta$."
+      },
+      {
+        "question": "Que devient un rayon lumineux incident qui passe par le centre optique $O$ d’une lentille mince ?",
+        "options": [
+          "Il émerge parallèlement à l’axe optique",
+          "Il passe par le foyer image $F'$",
+          "Il traverse la lentille sans être dévié",
+          "Il est totalement réfléchi vers la source"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tout rayon passant par le centre optique $O$ d’une lentille mince n’est pas dévié."
+      },
+      {
+        "question": "Que devient un rayon lumineux incident parallèle à l’axe optique après traversée d’une lentille convergente ?",
+        "options": [
+          "Il continue parallèlement à l’axe optique",
+          "Il émerge en passant par le foyer image $F'$",
+          "Il passe par le foyer objet $F$",
+          "Il disparaît dans la lentille"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tout rayon incident parallèle à l’axe optique émerge d’une lentille convergente en passant par le foyer image $F'$."
+      },
+      {
+        "question": "Un objet $AB$ est placé à une distance $OA = 2f$ d’une lentille convergente. Comment est l’image $A'B'$ ?",
+        "options": [
+          "Virtuelle, droite et agrandie",
+          "Réelle, renversée et de même taille que l’objet",
+          "Rejetée à l’infini",
+          "Réelle, droite et réduite"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lorsque $OA = 2f$, on a $OA' = 2f$ et $\\gamma = 1$ : l’image est réelle, renversée et de même taille que l’objet."
+      },
+      {
+        "question": "Pour qu’une lentille convergente de distance focale $f$ serve de loupe, où doit-on placer l’objet $AB$ ?",
+        "options": [
+          "À une distance $OA > 2f$",
+          "Exactement au foyer objet ($OA = f$)",
+          "Entre le foyer objet $F$ et le centre optique $O$ ($OA < f$)",
+          "Derrière la lentille, au foyer image $F'$"
+        ],
+        "correctIndex": 2,
+        "explanation": "En mode loupe ($OA < f$), la lentille donne une image virtuelle, droite et agrandie."
+      },
+      {
+        "question": "Dans le modèle réduit de l’œil, quel élément est assimilé à une lentille convergente ?",
+        "options": [
+          "La rétine",
+          "Le nerf optique",
+          "Le cristallin",
+          "La paupière"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le cristallin (avec la cornée) joue le rôle de lentille convergente et la rétine joue le rôle d’écran."
+      },
+      {
+        "question": "Dans un œil myope au repos, où se forme l’image d’un objet éloigné ?",
         "options": [
           "En avant de la rétine",
           "Exactement sur la rétine",
           "En arrière de la rétine",
-          "À l'extérieur de l'œil"
+          "Devant le cristallin"
         ],
-        "correctIndex": 2,
-        "explanation": "Chez l'hypermétrope, l'œil est trop court et l'image se forme en arrière de la rétine."
+        "correctIndex": 0,
+        "explanation": "L’œil myope est trop convergent (ou trop long) : l’image se forme en avant de la rétine. On la corrige par une lentille divergente."
+      },
+      {
+        "question": "Quel type de lentille corrige l’hypermétropie ?",
+        "options": [
+          "Une lentille divergente ($C < 0$)",
+          "Une lentille convergente ($C > 0$)",
+          "Une lame de verre à faces parallèles",
+          "Un prisme en verre"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’œil hypermétrope n’est pas assez convergent : une lentille convergente ($C > 0$) ramène l’image vers l’avant, sur la rétine."
       }
     ],
     "fiche_memo": [
-      "Une lentille convergente a des bords minces et une vergence positive (C > 0).",
-      "Une lentille divergente a des bords épais et une vergence négative (C < 0).",
-      "La formule de la vergence est C = 1 / f (avec f en mètres et C en dioptries δ).",
-      "Le rayon passant par le centre optique d'une lentille mince n'est pas dévié.",
-      "Le rayon parallèle à l'axe optique émerge en passant par le foyer image F' pour une lentille convergente.",
-      "La myopie se corrige avec une lentille divergente.",
-      "L'hypermétropie se corrige avec une lentille convergente."
+      "Lentille convergente : bords minces, $f > 0$, $C > 0$. Lentille divergente : bords épais, $f < 0$, $C < 0$.",
+      "Vergence : $C = \\frac{1}{f}$ avec $f$ obligatoirement en mètres ($\\text{m}$) et $C$ en dioptries ($\\delta$).",
+      "Deux lentilles minces accolées : $C = C_1 + C_2$.",
+      "Trois rayons particuliers (lentille convergente) : passant par $O$ (non dévié), parallèle à l’axe ($\\rightarrow$ passe par $F'$), passant par $F$ ($\\rightarrow$ émerge parallèle à l’axe).",
+      "Grandissement : $\\gamma = \\frac{A'B'}{AB} = \\frac{OA'}{OA}$ (sans unité).",
+      "Condition de loupe : $OA < f \\implies$ image virtuelle, droite et agrandie.",
+      "Modèle de l’œil : cristallin = lentille convergente ; rétine = écran ; iris = diaphragme.",
+      "Myopie (image avant la rétine) $\\rightarrow$ lentille divergente ($C < 0$). Hypermétropie / Presbytie (image après la rétine) $\\rightarrow$ lentille convergente ($C > 0$)."
     ],
     "lexique": [
       {
         "terme": "Lentille mince",
-        "definition": "Milieu transparent limité par deux surfaces sphériques ou une surface plane et une sphérique, dont l'épaisseur est faible."
+        "definition": "Milieu transparent limité par deux surfaces (dont au moins une est sphérique) d’épaisseur négligeable devant son diamètre."
       },
       {
-        "terme": "Centre optique",
-        "definition": "Point central O d'une lentille mince par lequel tous les rayons passent sans être déviés."
+        "terme": "Centre optique ($O$)",
+        "definition": "Point central d’une lentille mince que tout rayon lumineux traverse sans subir de déviation."
       },
       {
-        "terme": "Foyer image",
-        "definition": "Point F' situé sur l'axe optique où convergent les rayons lumineux issus d'un faisceau parallèle après traversée d'une lentille convergente."
+        "terme": "Foyer image ($F'$)",
+        "definition": "Point de l’axe optique où convergent les rayons émergents d’un faisceau incident parallèle à l’axe (pour une lentille convergente)."
       },
       {
-        "terme": "Vergence",
-        "definition": "Grandeur physique mesurant la capacité d'une lentille à faire converger ou diverger la lumière, exprimée en dioptries."
+        "terme": "Distance focale ($f$)",
+        "definition": "Distance séparant le centre optique $O$ et le foyer image $F'$, exprimée en mètres dans le Système International."
+      },
+      {
+        "terme": "Vergence ($C$)",
+        "definition": "Inverse de la distance focale exprimée en mètres ($C = 1/f$), mesurée en dioptries ($\\delta$)."
+      },
+      {
+        "terme": "Grandissement ($\\gamma$)",
+        "definition": "Rapport sans unité entre la taille de l’image et la taille de l’objet ($\\gamma = A'B'/AB = OA'/OA$)."
+      },
+      {
+        "terme": "Image réelle / virtuelle",
+        "definition": "Une image réelle peut être recueillie sur un écran ; une image virtuelle ne peut être observée qu’à travers la lentille (elle résulte du prolongement des rayons)."
+      },
+      {
+        "terme": "Accommodation",
+        "definition": "Déformation réflexe du cristallin qui modifie sa vergence pour maintenir nette sur la rétine l’image d’objets situés à différentes distances."
       },
       {
         "terme": "Myopie",
-        "definition": "Défaut de vision caractérisé par une vision floue de loin, l'image se formant en avant de la rétine."
+        "definition": "Défaut de l’œil trop convergent ou trop long : la vision de loin est floue car l’image se forme en avant de la rétine."
       },
       {
         "terme": "Hypermétropie",
-        "definition": "Défaut de vision caractérisé par une vision floue de près, l'image se formant en arrière de la rétine."
+        "definition": "Défaut de l’œil insuffisamment convergent ou trop court : l’image au repos se forme en arrière de la rétine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Quelle est la formule de la vergence $C$ d’une lentille mince et quelles sont les unités ?",
+        "back": "$C = \\frac{1}{f}$ avec $C$ en dioptries ($\\delta$) et la distance focale $f$ obligatoirement en mètres ($\\text{m}$)."
+      },
+      {
+        "tag": "Optique",
+        "front": "Quels sont les trois rayons particuliers pour construire l’image par une lentille convergente ?",
+        "back": "1. Rayon passant par $O$ : non dévié. 2. Rayon parallèle à l’axe : émerge par $F'$. 3. Rayon passant par $F$ : émerge parallèle à l’axe."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment s’exprime le grandissement $\\gamma$ d’une image $A'B'$ d’un objet $AB$ ?",
+        "back": "$\\gamma = \\frac{A'B'}{AB} = \\frac{OA'}{OA}$ (grandeur sans unité)."
+      },
+      {
+        "tag": "Loupe",
+        "front": "Où placer un objet devant une lentille convergente pour l’utiliser en loupe, et comment est l’image ?",
+        "back": "Il faut placer l’objet entre $O$ et $F$ ($OA < f$). L’image est alors virtuelle, droite et agrandie."
+      },
+      {
+        "tag": "Vision",
+        "front": "Où se forme l’image dans un œil myope au repos et comment la corrige-t-on ?",
+        "back": "L’image se forme en avant de la rétine (œil trop convergent). On corrige la myopie avec une lentille divergente ($C < 0$)."
+      },
+      {
+        "tag": "Vision",
+        "front": "Où se forme l’image dans un œil hypermétrope au repos et comment la corrige-t-on ?",
+        "back": "L’image se forme en arrière de la rétine (œil pas assez convergent). On corrige l’hypermétropie avec une lentille convergente ($C > 0$)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Physique — Optique",
-    "resume_court": "Étude des lentilles minces convergentes et divergentes, calcul de la vergence C = 1/f, tracés géométriques de l'image d'un objet et analyse optique de la myopie et de l'hypermétropie."
+    }
   },
   {
     "id": "3eme-pc-02-dispersion-lumiere",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 2,
     "titre_chapitre": "P2. Dispersion de la lumière blanche",
     "duree_heures": 3,
+    "partie": "Partie 1 : Physique — Optique",
+    "resume_court": "Décomposition de la lumière blanche par un prisme, étude du spectre continu visible, explication de l’arc-en-ciel, recomposition de la lumière blanche, filtres colorés, synthèse additive et synthèse soustractive des couleurs.",
     "objectifs_pedagogiques": [
-      "Expliquer le phénomène de dispersion de la lumière blanche par un prisme.",
-      "Distinguer lumière monochromatique et polychromatique.",
-      "Expliquer la formation de l'arc-en-ciel et la couleur des objets."
+      "Décrire l’expérience de dispersion de la lumière blanche par un prisme et ordonner les sept radiations principales du spectre continu visible.",
+      "Distinguer une lumière polychromatique (complexe) d’une lumière monochromatique (simple).",
+      "Expliquer la formation naturelle de l’arc-en-ciel ainsi que la recomposition de la lumière blanche (disque de Newton, second prisme).",
+      "Appliquer les lois de la synthèse additive (lumières colorées : Rouge, Vert, Bleu) et prévoir l’action d’un filtre coloré.",
+      "Expliquer la synthèse soustractive (pigments : Cyan, Magenta, Jaune) et déterminer la couleur perçue d’un objet selon la lumière qui l’éclaire."
     ],
     "prerequis": [
-      "Propagation rectiligne de la lumière",
-      "Notion de rayon lumineux",
-      "Lois de la réflexion et de la réfraction"
+      "Propagation rectiligne de la lumière dans un milieu homogène et transparent.",
+      "Notion qualitative de réfraction (changement de direction d’un rayon lumineux au passage air-verre ou air-eau).",
+      "Distinction entre source primaire de lumière (Soleil, lampe) et objet diffusant (feuille, tissu, mur)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "De quoi est composée la lumière blanche issue du Soleil ou d’une lampe à incandescence ?",
+        "options": [
+          "D’une seule couleur pure, le blanc",
+          "D’une infinité de radiations lumineuses colorées allant du rouge au violet",
+          "Uniquement de lumière jaune et bleue",
+          "Uniquement de rayons invisibles"
+        ],
+        "correctIndex": 1,
+        "explanation": "La lumière blanche est polychromatique : elle est composée d’un spectre continu de radiations colorées allant du rouge au violet."
+      },
+      {
+        "question": "Quel instrument optique simple permet de décomposer la lumière blanche au laboratoire ?",
+        "options": [
+          "Un miroir plan",
+          "Un prisme en verre",
+          "Un écran noir mat",
+          "Un dynamomètre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un prisme en verre (ou un réseau) dévie différemment chaque radiation colorée et sépare les composantes de la lumière blanche."
+      },
+      {
+        "question": "Dans quelles conditions météorologiques observe-t-on un arc-en-ciel ?",
+        "options": [
+          "Par nuit noire sans nuages",
+          "Lorsque le Soleil éclaire un rideau de gouttes de pluie en face de l’observateur",
+          "Uniquement en pleine sécheresse sans humidité",
+          "Lorsque le Soleil se trouve directement devant l’observateur derrière un mur"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’arc-en-ciel apparaît lorsque le Soleil, situé dans le dos de l’observateur, éclaire des gouttes d’eau en suspension qui dispersent la lumière."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Décomposition de la lumière blanche par un prisme",
+        "titre": "1. Dispersion de la lumière blanche par un prisme et spectre continu",
         "explication_complete": [
-          "La lumière blanche, telle que celle émise par le Soleil ou par une lampe à incandescence classique, apparaît incolore à l'œil humain. Pourtant, elle recèle en son sein une infinité de nuances colorées que l'on peut mettre en évidence grâce à un dispositif optique approprié : le prisme.",
-          "Un prisme est un milieu transparent et homogène, limité par deux faces planes non parallèles appelées faces dièdres. L'intersection de ces deux faces forme l'arête du prisme, et l'angle formé par ces faces est l'angle au sommet du prisme, noté $A$.",
-          "Lorsqu'un faisceau étroit de lumière blanche traverse un prisme, il subit deux réfractions successives : une première en entrant dans le prisme (de l'air vers le verre) et une seconde en sortant (du verre vers l'air). À la sortie du prisme, on observe sur un écran blanc placé à distance une bande multicolore étalée qui reproduit les couleurs de l'arc-en-ciel dans un ordre immuable : du rouge au violet, en passant par l'orange, le jaune, le vert, le bleu et l'indigo.",
-          "Ce phénomène de mise en évidence des différentes radiations constituant la lumière blanche est appelé la dispersion de la lumière. La figure colorée ainsi obtenue sur l'écran est le spectre de la lumière blanche. C'est un spectre continu, car toutes les couleurs se fondent les unes dans les autres sans interruption.",
-          "L'explication physique de ce phénomène repose sur la nature de la lumière et sur les propriétés du verre. La lumière blanche est dite polychromatique car elle est constituée de la superposition de plusieurs lumières colorées simples, appelées lumières monochromatiques. Chaque radiation monochromatique possède sa propre longueur d'onde dans le vide (ou dans l'air). Lorsque ces différentes radiations pénètrent dans le verre du prisme, elles ne se propagent pas à la même vitesse : l'indice de refration du verre $n$ dépend de la longueur d'onde de la lumière. Les radiations les plus déviées sont les radiations violettes (plus courte longueur d'onde), tandis que les moins déviées sont les radiations rouges (plus grande longueur d'onde). C'est cette différence de déviation qui sépare les couleurs et produit le spectre."
+          "Un prisme optique est un bloc transparent (généralement en verre ou en plexiglas) limité par deux faces planes non parallèles qui se coupent suivant une arête. Lorsqu’un faisceau fin de lumière blanche (émis par le Soleil ou une lampe halogène) traverse un prisme dans une salle sombre, on observe sur un écran placé derrière le prisme non pas une tache blanche, mais une bande lumineuse multicolore continue : c’est le spectre de la lumière blanche. Ce phénomène de séparation des différentes radiations qui composent la lumière est appelé la dispersion.",
+          "L’analyse de ce spectre montre une transition continue et progressive entre sept couleurs principales que l’on retient dans l’ordre de déviation croissante : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet. Le prisme ne crée pas ces couleurs ; comme l’a démontré Isaac Newton en 1666, il ne fait que séparer les radiations colorées déjà présentes dans la lumière blanche. En traversant le verre du prisme, la lumière subit deux réfractions successives (entrée air-verre puis sortie verre-air) qui la dévient vers la base du prisme.",
+          "La séparation des couleurs s’explique par le fait que l’indice de réfraction du verre dépend de la couleur (c’est-à-dire de la longueur d’onde $\\lambda$) de la radiation lumineuse. La radiation rouge (grande longueur d’onde, $\\lambda \\approx 700\\text{ nm}$) est la moins déviée par le prisme, tandis que la radiation violette (petite longueur d’onde, $\\lambda \\approx 400\\text{ nm}$) est la plus fortement déviée.",
+          "Cette expérience permet de distinguer deux types de lumières. Une lumière est dite polychromatique (ou complexe) lorsqu’elle est composée de plusieurs radiations et peut être dispersée par un prisme : c’est le cas de la lumière blanche du Soleil. Une lumière est dite monochromatique (ou simple) lorsqu’elle n’est constituée que d’une seule radiation et ne peut donc pas être décomposée par un prisme : un faisceau laser rouge, par exemple, est dévié par un prisme sans être étalé en plusieurs couleurs."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Ordre des couleurs dans le spectre",
-            "contenu": "Dans le spectre de la lumière blanche obtenu par un prisme, les couleurs se classent toujours dans le même ordre de la base du prisme vers le sommet (ou du moins dévié au plus dévié) : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet (souvent retenu par l'acronyme ROYGBIV)."
+            "titre": "Ordre des couleurs du spectre continu et déviation",
+            "contenu": "Du moins dévié au plus dévié par le prisme, le spectre visible de la lumière blanche s’étend continûment du Rouge au Violet : Rouge – Orange – Jaune – Vert – Bleu – Indigo – Violet ($\\lambda$ de $700\\text{ nm}$ à $400\\text{ nm}$). La lumière blanche est polychromatique ; un faisceau laser est monochromatique."
           },
           {
             "type": "ATTENTION",
-            "titre": "Nature du prisme et de la source",
-            "contenu": "Le prisme ne \"crée\" pas les couleurs : il se contente de séparer des composantes qui existaient déjà à l'état mélangé dans la lumière blanche incidente. Une lumière monochromatique (comme celle d'un laser) traversant un prisme est déviée mais ne subit aucune dispersion."
+            "titre": "Ne pas confondre déviation et dispersion",
+            "contenu": "Un prisme dévie toute lumière (même monochromatique comme un laser) vers sa base. En revanche, il ne disperse que les lumières polychromatiques (composées de plusieurs radiations). Si un faisceau n’est que dévié sans s’étaler en bande colorée, il est monochromatique."
           }
         ],
         "formules": [
-          "n = \\frac{\\sin(i)}{\\sin(r)}"
+          "400\\text{ nm (violet)} \\le \\lambda_{\\text{visible}} \\le 700\\text{ nm (rouge)}",
+          "D_{\\text{rouge}} < D_{\\text{jaune}} < D_{\\text{vert}} < D_{\\text{bleu}} < D_{\\text{violet}}"
         ]
       },
       {
-        "titre": "2. L’arc-en-ciel et la synthèse des lumières",
+        "titre": "2. L’arc-en-ciel et la recomposition de la lumière blanche",
         "explication_complete": [
-          "L'arc-en-ciel est l'un des spectacles optiques naturels les plus grandioses et les plus fréquents après une averse dans des régions comme le Sénégal méridional en saison des pluies. Il se manifeste lorsque le Soleil brille pendant ou juste après la pluie.",
-          "Le mécanisme physique à l'origine de l'arc-en-ciel combine la réfraction, la réflexion totale interne et la dispersion de la lumière du Soleil par des millions de petites gouttes d'eau sphériques en suspension dans l'atmosphère. Chaque goutte d'eau joue exactement le rôle d'un miniprisme : la lumière du Soleil pénètre dans la goutte, subit une première réfraction et une décomposition en ses différentes couleurs, se réfléchit sur la face interne de la goutte, puis ressort par la face avant en subissant une seconde réfraction.",
-          "L'observateur positionné dos au Soleil et face à la pluie voit converger vers ses yeux les rayons lumineux d'une couleur déterminée provenant d'un arc de cercle de gouttes d'eau. C'est pourquoi l'arc-en-ciel apparaît toujours sous la forme d'un arc circulaire dont le centre est l'anti-hélie (le point diamétralement opposé au Soleil par rapport à l'observateur).",
-          "Pour comprendre comment notre œil perçoit ces couleurs et comment on peut reconstituer de la lumière blanche ou d'autres teintes, on étudie la synthèse des lumières. La synthèse additive concerne le mélange de lumières colorées. Les trois couleurs primaires en synthèse additive sont le Rouge, le Vert et le Bleu (RVB).",
-          "En superposant des faisceaux de ces trois couleurs primaires avec des intensités bien réglées, on peut obtenir toutes les autres couleurs, y compris le blanc par la superposition des trois à intensité maximale. Le mélange de deux couleurs primaires donne une couleur secondaire : Rouge + Vert = Jaune ; Rouge + Bleu = Magenta ; Vert + Bleu = Cyan."
+          "L’arc-en-ciel est l’illustration naturelle la plus spectaculaire de la dispersion de la lumière blanche du Soleil. Au Sénégal, on l’observe fréquemment pendant l’hivernage, lorsqu’une averse s’éloigne alors que le Soleil perce les nuages. Pour observer un arc-en-ciel, l’observateur doit tourner le dos au Soleil et regarder en direction du rideau de gouttes d’eau.",
+          "Chaque goutte d’eau sphérique en suspension dans l’atmosphère joue simultanément le rôle d’un minuscule prisme et d’un miroir. Un rayon de lumière solaire pénètre dans la goutte en subissant une première réfraction qui commence à disperser les couleurs, subit ensuite une réflexion sur la face interne arrière de la goutte, puis ressort vers l’observateur en subissant une seconde réfraction qui accentue encore la séparation des radiations. L’arc principal présente ainsi le rouge à l’extérieur de l’arc (angle d’environ $42^{\\circ}$) et le violet à l’intérieur (angle d’environ $40^{\\circ}$).",
+          "Réciproquement, il est possible de réaliser la synthèse (ou recomposition) de la lumière blanche à partir des radiations colorées du spectre. Une première méthode consiste à placer une lentille convergente sur le trajet du faisceau dispersé par un premier prisme : les différentes radiations convergent sur un écran placé dans le plan focal et y reforment une tache de lumière blanche. On obtient le même résultat en plaçant un second prisme identique, mais inversé (tête-bêche), juste derrière le premier.",
+          "Une deuxième expérience historique est celle du disque de Newton : un disque divisé en secteurs peints aux couleurs du spectre (rouge, orange, jaune, vert, bleu, indigo, violet) est mis en rotation rapide. En raison de la persistance rétinienne (l’œil garde une impression lumineuse pendant environ $0,1\\text{ s}$), le cerveau superpose toutes les sensations colorées reçues successivement et perçoit le disque comme blanc (ou gris très clair)."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Interprétation de l'arc-en-ciel",
-            "contenu": "Pour expliquer la formation de l'arc-en-ciel lors d'un examen, il faut impérativement mentionner trois étapes clés pour une goutte d'eau : 1. Entrée de la lumière avec réfraction et dispersion ; 2. Réflexion sur la paroi interne de la goutte ; 3. Sortie avec réfraction finale vers l'observateur."
+            "titre": "Expliquer l’arc-en-ciel en trois étapes au BFEM",
+            "contenu": "1. Réfraction à l’entrée de la goutte d’eau (début de dispersion de la lumière solaire). 2. Réflexion interne sur la paroi arrière de la goutte. 3. Deuxième réfraction à la sortie de la goutte (accentuation de la dispersion). Le rouge sort à l’extérieur de l’arc et le violet à l’intérieur."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Synthèse additive des couleurs",
-            "contenu": "Un projecteur émet une lumière rouge et un autre une lumière verte sur un écran blanc. Quelle couleur perçoit-on sur la zone de chevauchement ? \\nCorrection : D'après les lois de la synthèse additive, le mélange de la lumière rouge et de la lumière verte produit du jaune."
+            "titre": "Interprétation du disque de Newton",
+            "contenu": "Pourquoi un disque de Newton immobile apparaît-il multicolore, alors qu’il paraît blanc lorsqu’il tourne très vite ?",
+            "conclusion": "À l’arrêt, l’œil distingue séparément la lumière diffusée par chaque secteur coloré. En rotation rapide, les secteurs défilent devant l’œil en moins de $0,1\\text{ s}$. Grâce à la persistance rétinienne, les sensations lumineuses des sept couleurs se superposent sur la rétine et recomposent la sensation de lumière blanche."
           }
         ],
         "formules": [
-          "\\text{Rouge} + \\text{Vert} = \\text{Jaune}",
-          "\\text{Rouge} + \\text{Bleu} = \\text{Magenta}",
-          "\\text{Vert} + \\text{Bleu} = \\text{Cyan}",
-          "\\text{Rouge} + \\text{Vert} + \\text{Bleu} = \\text{Blanc}"
+          "\\text{Lumière blanche} \\xrightarrow{\\text{prisme}} \\text{Spectre continu (R, O, J, V, B, I, V)}",
+          "\\text{Spectre continu} \\xrightarrow{\\text{lentille ou disque de Newton}} \\text{Lumière blanche}"
         ]
       },
       {
-        "titre": "3. Lumière monochromatique, lumière polychromatique et couleur des objets",
+        "titre": "3. Synthèse additive des lumières colorées et filtres colorés",
         "explication_complete": [
-          "Une lumière est dite monochromatique lorsqu'elle est constituée d'une seule radiation colorée caractérisée par une seule longueur d'onde bien déterminée. La lumière émise par un stylo laser rouge ou par une lampe à vapeur de sodium (lumière jaune orangé) constitue de bons exemples de lumières monochromatiques. Elles ne peuvent pas être décomposées davantage par un prisme.",
-          "À l'inverse, une lumière polychromatique est un rayonnement composé de plusieurs lumières monochromatiques. La lumière blanche en est l'exemple le plus parfait. Le passage par un prisme permet de trancher immédiatement entre ces deux types de lumière.",
-          "La couleur d'un objet éclairé dépend à la fois de la nature de la lumière qui l'éclaire (lumière incidente) et de la nature chimique de sa surface qui absorbe ou diffuse certaines radiations.",
-          "Un objet opaque éclairé en lumière blanche absorbe certaines radiations de son spectre et diffuse (renvoie) les autres vers l'œil de l'observateur. La couleur propre (ou couleur apparente) d'un objet éclairé en lumière blanche est celle de la lumière qu'il diffuse. Par exemple, un tissu rouge éclairé par la lumière du Soleil diffuse la lumière rouge et absorbe toutes les autres composantes (bleu, vert, etc.).",
-          "Si l'on éclaire ce même objet rouge avec une lumière monochromatique bleue, l'objet ne peut diffuser aucune lumière (car il ne contient pas de rouge dans l'éclairage et ne sait pas diffuser le bleu). L'objet apparaît alors noir. Un objet noir absorbe toutes les radiations qu'il reçoit, tandis qu'un objet blanc diffuse toutes les radiations de la lumière blanche."
+          "L’œil humain possède sur sa rétine trois types de cellules sensibles aux couleurs, appelées cônes : des cônes sensibles principalement au Rouge ($R$), au Vert ($V$) et au Bleu ($B$). Grâce à cette propriété physiologique, il n’est pas nécessaire de superposer les sept couleurs du spectre pour obtenir de la lumière blanche : la superposition de seulement trois faisceaux lumineux rouge, vert et bleu suffit. Ces trois couleurs sont appelées les couleurs primaires de la synthèse additive.",
+          "La synthèse additive consiste à superposer sur un écran blanc diffusant plusieurs faisceaux de lumières colorées (comme sur un écran de télévision, de smartphone ou d’ordinateur composé de pixels RVB). En additionnant deux à deux les lumières primaires à intensités égales, on obtient trois lumières secondaires : Rouge + Vert = Jaune ($R + V = J$) ; Rouge + Bleu = Magenta ($R + B = M$) ; Vert + Bleu = Cyan ($V + B = C$). La superposition des trois primaires donne la lumière blanche ($R + V + B = \\text{Blanc}$).",
+          "Deux lumières colorées sont dites complémentaires lorsque leur superposition (synthèse additive) redonne de la lumière blanche. Ainsi, le Jaune ($R + V$) est complémentaire du Bleu ($B$) car $J + B = (R + V) + B = \\text{Blanc}$. De même, le Magenta ($R + B$) est complémentaire du Vert ($V$), et le Cyan ($V + B$) est complémentaire du Rouge ($R$).",
+          "Un filtre coloré est une lame transparente qui ne laisse passer que certaines radiations lumineuses et absorbe toutes les autres. Un filtre idéal de couleur primaire (par exemple un filtre rouge) éclairé en lumière blanche absorbe le vert et le bleu et ne transmet que la lumière rouge. Un filtre de couleur secondaire (par exemple un filtre jaune) absorbe uniquement sa couleur complémentaire (le bleu) et laisse passer le rouge et le vert, dont l’addition donne du jaune. Si l’on place deux filtres primaires différents (par exemple un filtre rouge suivi d’un filtre vert) sur le trajet de la lumière blanche, aucune lumière ne passe : on obtient du noir."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Couleur d'un objet en lumière colorée",
-            "contenu": "Un objet coloré éclairé par une lumière monochromatique autre que sa couleur propre apparaîtra noir s'il ne contient pas la radiation incidente dans son spectre de diffusion."
+            "titre": "Équations de la synthèse additive (lumières)",
+            "contenu": "Couleurs primaires : Rouge ($R$), Vert ($V$), Bleu ($B$). Équations fondamentales : $$R + V = \\text{Jaune} \\quad ; \\quad R + B = \\text{Magenta} \\quad ; \\quad V + B = \\text{Cyan}$$ $$R + V + B = \\text{Blanc}$$ Couleurs complémentaires : Jaune et Bleu ; Magenta et Vert ; Cyan et Rouge."
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre couleur apparente et couleur pigmentaire",
-            "contenu": "Ne pas confondre la synthèse additive (lumières) et la synthèse soustractive (peintures, filtres). En optique géométrique au BFEM, on étudie principalement la lumière et la vision des objets par diffusion."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Lumière transmise par une succession de deux filtres",
+            "contenu": "Un faisceau de lumière blanche ($R + V + B$) traverse successivement un filtre jaune puis un filtre cyan. Quelle est la couleur de la lumière transmise ?",
+            "conclusion": "Le filtre jaune laisse passer le Rouge et le Vert ($R + V$) et absorbe le Bleu. Ce faisceau ($R + V$) arrive ensuite sur le filtre cyan, qui ne laisse passer que le Vert et le Bleu ($V + B$) et absorbe le Rouge. Seule la radiation commune, le Vert ($V$), traverse les deux filtres : la lumière émergente est verte."
           }
         ],
-        "formules": []
+        "formules": [
+          "R + V = \\text{Jaune}",
+          "R + B = \\text{Magenta}",
+          "V + B = \\text{Cyan}",
+          "R + V + B = \\text{Blanc}"
+        ]
+      },
+      {
+        "titre": "4. Synthèse soustractive et couleur des objets éclairés",
+        "explication_complete": [
+          "Contrairement aux écrans qui émettent et additionnent de la lumière, les encres d’imprimante, les peintures et les teintures fonctionnent par absorption partielle de la lumière blanche : c’est la synthèse soustractive. Chaque pigment soustrait (absorbe) une partie du spectre de la lumière blanche et diffuse le reste vers notre œil. Les trois couleurs primaires de la synthèse soustractive sont le Cyan ($C$), le Magenta ($M$) et le Jaune ($J$).",
+          "En mélangeant deux pigments primaires sur une feuille blanche éclairée en lumière blanche, on additionne leurs absorptions : le Cyan absorbe le Rouge, le Magenta absorbe le Vert, et le Jaune absorbe le Bleu. Par conséquent : le mélange Cyan + Jaune absorbe le Rouge et le Bleu et ne diffuse que le Vert ; le mélange Magenta + Jaune absorbe le Vert et le Bleu et ne diffuse que le Rouge ; le mélange Cyan + Magenta absorbe le Rouge et le Vert et ne diffuse que le Bleu. Le mélange des trois pigments ($C + M + J$) absorbe les trois composantes ($R, V, B$) et donne du Noir.",
+          "La couleur apparente d’un objet opaque (comme un maillot de sport, un fruit ou un cahier) ne dépend pas uniquement de sa propre nature, mais de deux facteurs : les radiations qu’il est capable de diffuser (et celles qu’il absorbe) ET la composition de la lumière qui l’éclaire. Un objet apparaît blanc en lumière blanche lorsqu’il diffuse toutes les radiations ($R, V, B$) ; il apparaît noir lorsqu’il absorbe toutes les radiations reçues.",
+          "Pour prévoir la couleur apparente d’un objet éclairé par une lumière colorée, on écrit la décomposition RVB de la lumière incidente et celle que l’objet peut diffuser. L’objet ne renvoie vers l’œil que les radiations présentes À LA FOIS dans la lumière incidente et dans ce que l’objet sait diffuser. Par exemple, un drapeau jaune (qui diffuse $R + V$ et absorbe $B$) éclairé en lumière rouge ($R$) apparaît rouge ; éclairé en lumière verte ($V$), il apparaît vert ; éclairé en lumière bleue ($B$), il absorbe le bleu et apparaît noir !"
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Déterminer la couleur perçue d’un objet éclairé",
+            "contenu": "1. Décomposer la lumière qui éclaire l’objet en composantes primaires ($R, V, B$). 2. Identifier les composantes que l’objet est capable de diffuser (sa couleur en lumière blanche). 3. Prendre l’intersection (les composantes communes). S’il n’y a aucune composante commune, l’objet absorbe toute la lumière reçue et apparaît noir."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Synthèse soustractive (peinture, imprimerie)",
+            "contenu": "Couleurs primaires soustractives : Cyan ($C$), Magenta ($M$), Jaune ($J$). Mélanges : $C + J \\rightarrow \\text{Vert}$ ; $M + J \\rightarrow \\text{Rouge}$ ; $C + M \\rightarrow \\text{Bleu}$ ; $C + M + J \\rightarrow \\text{Noir}$."
+          }
+        ],
+        "formules": [
+          "\\text{Cyan} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Vert}",
+          "\\text{Magenta} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Rouge}",
+          "\\text{Cyan} + \\text{Magenta} \\xrightarrow{\\text{soustractive}} \\text{Bleu}",
+          "\\text{Cyan} + \\text{Magenta} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Noir}"
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Analyse d'un faisceau lumineux",
-        "enonce": "Un élève de troisième à Dakar dispose de deux sources lumineuses : une lampe à incandescence ordinaire et un pointeur laser émettant une lumière verte. Il fait traverser chaque faisceau par un prisme en verre. \\n1. Qu'observe-t-on sur l'écran placé après le prisme pour la lampe à incandescence ? Nommer le phénomène observé. \\n2. Qu'observe-t-on pour le faisceau du pointeur laser ? En déduire la nature de chacune des deux lumières.",
+        "titre": "Analyse du spectre d’un prisme et nature de la lumière",
+        "enonce": "Au laboratoire du CEM de Mbour, un professeur envoie d’abord un faisceau de lumière blanche, puis un faisceau laser vert sur un prisme en verre placé devant un écran blanc. 1. Qu’observe-t-on sur l’écran avec la lumière blanche ? Nommer le phénomène physique observé. 2. Citer dans l’ordre, de la moins déviée à la plus déviée, les sept couleurs principales obtenues. 3. Qu’observe-t-on avec le faisceau laser vert ? Justifier en utilisant les termes « polychromatique » et « monochromatique ».",
         "corrige_etapes": [
-          "1. Pour la lampe à incandescence, on observe une bande multicolore étalée allant du rouge au violet. C'est le spectre continu de la lumière blanche. Le phénomène mis en jeu est la dispersion de la lumière.",
-          "2. Pour le pointeur laser, le faisceau est simplement dévié mais ne se décompose pas : on observe une unique tache verte sur l'écran.",
-          "3. Conclusion : La lumière de la lampe à incandescence est polychromatique, tandis que la lumière du laser est monochromatique."
+          "1. Avec la lumière blanche, on observe sur l’écran une bande lumineuse multicolore continue appelée spectre de la lumière blanche. Ce phénomène est la dispersion de la lumière.",
+          "2. Dans l’ordre de déviation croissante (de la moins déviée à la plus déviée vers la base du prisme) : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet.",
+          "3. Avec le laser vert, on observe sur l’écran une unique tache verte déviée vers la base du prisme, sans étalement coloré. En effet, la lumière blanche est polychromatique (composée d’une infinité de radiations), alors que la lumière d’un laser est monochromatique (constituée d’une seule radiation qui ne peut pas être décomposée)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Couleur d'un habit sous un éclairage spécial",
-        "enonce": "Fatou porte une jupe bleue et un corsage rouge lors d'une fête de quartier à Saint-Louis. Elle entre dans une salle éclairée uniquement par une lampe à vapeur de sodium (qui émet une lumière jaune monochromatique). \\n1. Quelle est la couleur apparente de sa jupe bleue sous cet éclairage ? Justifier. \\n2. Quelle est la couleur apparente de son corsage rouge ? Justifier.",
+        "titre": "Superposition de projecteurs de spectacle (synthèse additive)",
+        "enonce": "Lors d’un concert au Grand Théâtre de Dakar, un technicien éclaire un fond de scène blanc avec trois projecteurs : un projecteur Rouge ($R$), un projecteur Vert ($V$) et un projecteur Bleu ($B$). 1. De quelle synthèse des couleurs s’agit-il ? 2. Quelle couleur observe-t-on sur la zone éclairée uniquement par : a) $R$ et $V$ ; b) $V$ et $B$ ; c) $R$ et $B$ ; d) $R$, $V$ et $B$ simultanément ? 3. Quelle couleur complémentaire faut-il ajouter à la lumière jaune pour obtenir de la lumière blanche ?",
         "corrige_etapes": [
-          "1. La jupe est bleue, ce qui signifie qu'en lumière blanche elle diffuse la lumière bleue et absorbe les autres. Éclairée par une lumière jaune (qui ne contient aucune composante bleue), la jupe ne peut rien diffuser : elle apparaît noire.",
-          "2. Le corsage est rouge, il absorbe la lumière jaune émise par la lampe à sodium sans la diffuser. Le corsage apparaît donc également noir."
+          "1. On superpose des faisceaux lumineux sur un écran blanc : il s’agit de la synthèse additive des couleurs.",
+          "2. Couleurs obtenues par superposition : a) $R + V = \\text{Jaune}$ ; b) $V + B = \\text{Cyan}$ ; c) $R + B = \\text{Magenta}$ ; d) $R + V + B = \\text{Blanc}$.",
+          "3. Comme $\\text{Jaune} = R + V$, il manque la composante bleue pour reformer $R + V + B = \\text{Blanc}$. La couleur complémentaire du jaune est donc le Bleu."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Synthèse additive et projecteurs de scène",
-        "enonce": "Dans le cadre de la fête de l'indépendance, un metteur en scène utilise trois projecteurs de théâtre réglables émettant respectivement les trois couleurs primaires de la synthèse additive : un projecteur Rouge (R), un projecteur Vert (V) et un projecteur Bleu (B). \\n1. Le régisseur allume simultanément les projecteurs R et V sur un panneau blanc. Quelle couleur obtient-on ? \\n2. Il superpose ensuite les faisceaux R, V et B à pleine puissance. Quelle est la couleur résultante sur le panneau ? \\n3. Pour simuler une ambiance mystérieuse, il souhaite obtenir du cyan. Quels projecteurs doit-il allumer ?",
+        "titre": "Action de filtres colorés en cascade",
+        "enonce": "Une lampe de poche émet de la lumière blanche ($R + V + B$). On interpose sur le trajet du faisceau différents filtres idéaux. 1. Quelle couleur obtient-on après un filtre magenta ? Quelle radiation est absorbée ? 2. On place derrière le filtre magenta un filtre jaune. Quelle couleur émerge de l’ensemble des deux filtres ? Justifier étape par étape. 3. On remplace le filtre jaune par un filtre vert derrière le filtre magenta. Qu’observe-t-on sur l’écran ? Justifier.",
         "corrige_etapes": [
-          "1. D'après les règles de la synthèse additive, le mélange du Rouge et du Vert produit du Jaune.",
-          "2. La superposition des trois couleurs primaires (Rouge + Vert + Bleu) à intensité égale donne du Blanc.",
-          "3. Le cyan étant une couleur secondaire issue du mélange du vert et du bleu, le régisseur doit allumer simultanément le projecteur Vert et le projecteur Bleu."
+          "1. Un filtre magenta laisse passer le Rouge et le Bleu ($R + B$) et absorbe la radiation verte ($V$). La lumière transmise est donc magenta.",
+          "2. Le faisceau issu du filtre magenta contient $R + B$. Il arrive sur le filtre jaune qui ne transmet que le Rouge et le Vert ($R + V$) et absorbe le Bleu. La seule radiation commune transmise par les deux filtres est le Rouge ($R$). La lumière émergente est rouge.",
+          "3. Le filtre magenta ne transmet que $R + B$. Le filtre vert ne transmet que $V$ (il absorbe $R$ et $B$). Aucune radiation n’est commune aux deux filtres : aucune lumière ne sort et l’écran reste noir."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude complète d'un dispositif de dispersion au BFEM",
-        "enonce": "Un faisceau de lumière solaire arrive sur la face d'un prisme en flint sous un angle d'incidence i. Un écran placé à la sortie permet d'observer le spectre lumineux. \\n1. Reproduire schématiquement le trajet d'un rayon de lumière blanche traversant le prisme et indiquer la position des radiations rouge et violette sur l'écran. \\n2. Lequel des deux rayons (rouge ou violet) est le plus dévié par le prisme ? Quel est le lien avec la vitesse de propagation de ces lumières dans le verre ? \\n3. Expliquer brièvement pourquoi le ciel sénégalais offre parfois un arc-en-ciel splendide après une forte pluie orageuse.",
+        "type": "Approfondissement",
+        "titre": "Le drapeau du Sénégal sous différents éclairages",
+        "enonce": "Le drapeau du Sénégal est composé de trois bandes verticales : une bande verte (à gauche), une bande jaune frappée d’une étoile verte (au centre) et une bande rouge (à droite). On l’observe successivement sous trois éclairages différents dans une salle obscure. 1. Quelles radiations primaires ($R, V, B$) diffuse chaque partie du drapeau lorsqu’il est éclairé en lumière blanche ? 2. Comment apparaît le drapeau (couleur de chaque bande et visibilité de l’étoile) lorsqu’il est éclairé en lumière rouge ? 3. Comment apparaît-il lorsqu’il est éclairé en lumière verte ? 4. Comment apparaît-il lorsqu’il est éclairé en lumière bleue ?",
         "corrige_etapes": [
-          "1. Schéma avec un triangle représentant le prisme. Le rayon blanc arrive sur la première face, se décompose et émerge par la deuxième face en s'étalant. Le rouge est dévié vers le haut (proche de la direction incidente) et le violet vers le bas (plus grand angle de déviation).",
-          "2. Le rayon violet est le plus dévié. Cela s'explique par le fait que l'indice de réfraction du verre est plus grand pour le violet que pour le rouge, ce qui signifie que la lumière violette se propage un peu moins vite dans le verre que la lumière rouge.",
-          "3. L'arc-en-ciel est dû à la dispersion de la lumière solaire par les gouttes de pluie agissant comme des prismes microscopiques combinant réfraction, réflexion interne et réfraction finale."
+          "1. En lumière blanche ($R + V + B$) : la bande verte diffuse $V$ ; la bande jaune diffuse $R + V$ ; l’étoile verte diffuse $V$ ; la bande rouge diffuse $R$.",
+          "2. Sous un éclairage rouge ($R$ uniquement) : la bande verte absorbe $R$ et apparaît noire ; la bande jaune diffuse $R$ et apparaît rouge ; l’étoile verte absorbe $R$ et apparaît noire (donc visible en noir sur fond rouge) ; la bande rouge diffuse $R$ et apparaît rouge. Les bandes centrale et droite se confondent en rouge.",
+          "3. Sous un éclairage vert ($V$ uniquement) : la bande verte diffuse $V$ (verte) ; la bande jaune diffuse $V$ (verte) ; l’étoile verte diffuse $V$ (verte, donc invisible car fondue dans la bande centrale devenue verte) ; la bande rouge absorbe $V$ et apparaît noire.",
+          "4. Sous un éclairage bleu ($B$ uniquement) : aucune partie du drapeau ne diffuse le bleu ($V$, $R + V$, $R$ ne contiennent pas $B$). Toutes les bandes et l’étoile absorbent la lumière bleue : le drapeau apparaît entièrement noir."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma d'un prisme triangulaire d'angle A recevant un rayon de lumière blanche, montrant le spectre émergent étalé entre le rouge (en haut) et le violet (en bas)."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Prisme, arc-en-ciel et recomposition",
+        "enonce": "Après une pluie d’hivernage à Ziguinchor, Fatou observe un magnifique arc-en-ciel à l’horizon alors que le Soleil brille derrière elle. De retour en classe, son professeur reproduit le phénomène à l’aide d’un faisceau de lumière blanche, d’un prisme en verre $P_1$ et d’un écran. 1. Quel élément naturel joue le rôle du prisme dans la formation de l’arc-en-ciel ? 2. Citer les trois phénomènes optiques successifs subis par un rayon solaire dans cet élément naturel. 3. Entre le rouge et le violet, quelle radiation est la plus déviée par le prisme $P_1$ ? En déduire la position du rouge dans l’arc-en-ciel principal. 4. Proposer deux méthodes expérimentales permettant de recomposer la lumière blanche à partir de ses radiations colorées. 5. Si l’on éclaire le prisme $P_1$ avec une lumière jaune issue d’un mélange de lumière rouge et de lumière verte ($R + V$), qu’observe-t-on sur l’écran ? Comparer avec une lumière jaune monochromatique (lampe au sodium).",
+        "corrige_etapes": [
+          "1. Dans la nature, ce sont les gouttes d’eau de pluie en suspension dans l’air qui jouent le rôle de prismes dispersifs.",
+          "2. Un rayon solaire subit successivement : une première réfraction à l’entrée de la goutte d’eau, une réflexion interne sur la paroi arrière de la goutte, puis une seconde réfraction à la sortie de la goutte.",
+          "3. Le violet est plus dévié que le rouge par le verre (et par l’eau). Dans l’arc-en-ciel principal, le rouge se situe à l’extérieur de l’arc et le violet à l’intérieur.",
+          "4. Deux méthodes de recomposition : (a) placer une lentille convergente (ou un second prisme inversé tête-bêche) à la sortie du prisme $P_1$ pour superposer les radiations sur un écran ; (b) faire tourner rapidement un disque de Newton peint aux sept couleurs du spectre (effet de la persistance rétinienne).",
+          "5. Le jaune obtenu par superposition $R + V$ est polychromatique : le prisme $P_1$ sépare ses deux composantes et donne deux taches distinctes sur l’écran, une rouge et une verte. En revanche, la lumière jaune d’une lampe au sodium est monochromatique : elle est déviée sans être décomposée et donne une unique tache jaune."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Imprimerie, écrans et vision des couleurs",
+        "enonce": "Dans un atelier de sérigraphie à Dakar, un graphiste conçoit une affiche sur son ordinateur avant de l’imprimer sur papier blanc. 1. Sur l’écran de son ordinateur, quelles sont les trois couleurs primaires utilisées pour afficher toutes les teintes ? Nommer le type de synthèse correspondant. 2. Dans son imprimante couleur, les cartouches d’encre sont Cyan, Magenta et Jaune. Nommer le type de synthèse utilisé sur papier et expliquer comment l’imprimante obtient : a) du vert ; b) du rouge ; c) du bleu ; d) du noir. 3. L’affiche terminée comporte un titre écrit en bleu sur un fond cyan. Un commerçant éclaire cette affiche la nuit avec un projecteur diffusant uniquement une lumière jaune ($R + V$). De quelle couleur apparaissent le fond et le titre ? Le titre reste-t-il lisible ?",
+        "corrige_etapes": [
+          "1. Un écran d’ordinateur utilise la synthèse additive à partir des trois couleurs primaires : Rouge ($R$), Vert ($V$) et Bleu ($B$).",
+          "2. Sur papier blanc, l’imprimante utilise la synthèse soustractive (par absorption de lumière blanche). On obtient : a) Vert = Cyan + Jaune ; b) Rouge = Magenta + Jaune ; c) Bleu = Cyan + Magenta ; d) Noir = Cyan + Magenta + Jaune.",
+          "3. Analyse sous éclairage jaune ($R + V$) : le fond cyan diffuse normalement $V + B$ (il absorbe $R$). Sous lumière jaune ($R + V$), seule la composante verte ($V$) est commune : le fond apparaît donc vert.",
+          "Le titre bleu ne diffuse normalement que $B$ (il absorbe $R$ et $V$). Sous lumière jaune ($R + V$), aucune radiation n’est diffusée : le titre apparaît noir.",
+          "Conclusion : on lit un titre noir sur un fond vert ; le contraste étant fort, le titre reste parfaitement lisible."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on lumière polychromatique ?",
+        "question": "Comment appelle-t-on le phénomène de séparation des couleurs de la lumière blanche par un prisme ?",
         "options": [
-          "Une lumière constituée d'une seule couleur",
-          "Une lumière composée de plusieurs radiations colorées",
-          "Une lumière invisible à l'œil nu",
-          "Une lumière émise uniquement par les lasers"
+          "La réflexion totale",
+          "La dispersion",
+          "La diffraction acoustique",
+          "L’électrisation"
         ],
         "correctIndex": 1,
-        "explanation": "Une lumière polychromatique est formée de la superposition de plusieurs lumières monochromatiques."
+        "explanation": "Un prisme sépare les différentes radiations constituant la lumière blanche : ce phénomène est la dispersion."
       },
       {
-        "question": "Quel est l'ordre des couleurs dans le spectre de la lumière blanche, de la moins déviée à la plus déviée ?",
+        "question": "Dans le spectre de la lumière blanche obtenu par un prisme, quelle radiation est la moins déviée ?",
         "options": [
-          "Violet, Indigo, Bleu, Vert, Jaune, Orange, Rouge",
-          "Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet",
-          "Vert, Rouge, Bleu, Jaune, Violet, Orange, Indigo",
-          "Blanc, Gris, Noir, Rouge, Vert, Bleu, Jaune"
+          "Le violet",
+          "Le bleu",
+          "Le vert",
+          "Le rouge"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le rouge est la radiation visible la moins déviée par le prisme, et le violet est la plus déviée."
+      },
+      {
+        "question": "Quelle affirmation définit correctement une lumière monochromatique ?",
+        "options": [
+          "Une lumière composée de sept couleurs",
+          "Une lumière composée d’une seule radiation qui ne peut pas être décomposée par un prisme",
+          "Une lumière qui apparaît blanche à l’œil nu",
+          "Une lumière émise uniquement par le Soleil"
         ],
         "correctIndex": 1,
-        "explanation": "Le rouge est le moins dévié et le violet est le plus dévié (ROYGBIV)."
+        "explanation": "Une lumière monochromatique (comme un laser) ne contient qu’une seule radiation et n’est pas dispersée par un prisme."
       },
       {
-        "question": "Que donne la synthèse additive des lumières rouge et verte ?",
+        "question": "Quelle est la couleur située à l’extérieur de l’arc-en-ciel principal ?",
+        "options": [
+          "Le violet",
+          "Le bleu",
+          "Le rouge",
+          "Le vert"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dans l’arc-en-ciel principal, le rouge est à l’extérieur et le violet à l’intérieur."
+      },
+      {
+        "question": "Quel phénomène physiologique explique que le disque de Newton en rotation rapide apparaisse blanc ?",
+        "options": [
+          "La myopie",
+          "La persistance rétinienne",
+          "L’effet Joule",
+          "La poussée d’Archimède"
+        ],
+        "correctIndex": 1,
+        "explanation": "La persistance rétinienne superpose sur la rétine les impressions colorées reçues en moins de $0,1\\text{ s}$, ce qui recompose le blanc."
+      },
+      {
+        "question": "Quelles sont les trois couleurs primaires de la synthèse additive (lumières colorées) ?",
+        "options": [
+          "Cyan, Magenta, Jaune",
+          "Rouge, Jaune, Bleu",
+          "Rouge, Vert, Bleu",
+          "Rouge, Blanc, Noir"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les trois couleurs primaires de la synthèse additive sont le Rouge ($R$), le Vert ($V$) et le Bleu ($B$)."
+      },
+      {
+        "question": "En synthèse additive, quelle couleur obtient-on en superposant une lumière rouge et une lumière verte ?",
         "options": [
           "Du cyan",
           "Du magenta",
           "Du jaune",
-          "Du blanc"
+          "Du noir"
         ],
         "correctIndex": 2,
-        "explanation": "Rouge + Vert = Jaune en synthèse additive."
+        "explanation": "En synthèse additive : Rouge + Vert = Jaune ($R + V = J$)."
       },
       {
-        "question": "Quelle est la couleur apparente d'un objet vert éclairé par une lumière rouge monochromatique ?",
+        "question": "Quelle est la couleur complémentaire de la lumière cyan ($V + B$) ?",
         "options": [
+          "Le vert",
+          "Le rouge",
+          "Le bleu",
+          "Le jaune"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cyan ($V + B$) + Rouge ($R$) = $R + V + B$ = Blanc. Le rouge est donc complémentaire du cyan."
+      },
+      {
+        "question": "Un faisceau de lumière blanche traverse un filtre bleu puis un filtre rouge. Qu’observe-t-on à la sortie ?",
+        "options": [
+          "De la lumière magenta",
+          "De la lumière blanche",
+          "Aucune lumière (noir)",
+          "De la lumière jaune"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le filtre bleu ne laisse passer que le bleu, qui est ensuite totalement absorbé par le filtre rouge : on obtient du noir."
+      },
+      {
+        "question": "Quelles sont les trois couleurs primaires de la synthèse soustractive (imprimerie, peinture) ?",
+        "options": [
+          "Rouge, Vert, Bleu",
+          "Cyan, Magenta, Jaune",
+          "Orange, Vert, Violet",
+          "Blanc, Gris, Noir"
+        ],
+        "correctIndex": 1,
+        "explanation": "La synthèse soustractive repose sur les trois pigments primaires Cyan, Magenta et Jaune."
+      },
+      {
+        "question": "En peinture (synthèse soustractive), quelle couleur obtient-on en mélangeant du cyan et du jaune ?",
+        "options": [
+          "Du rouge",
+          "Du vert",
+          "Du bleu",
+          "Du blanc"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le cyan absorbe le rouge et le jaune absorbe le bleu : seule la radiation verte est diffusée."
+      },
+      {
+        "question": "De quelle couleur apparaît un citron jaune (qui diffuse $R + V$) lorsqu’on l’éclaire uniquement en lumière bleue ?",
+        "options": [
+          "Jaune",
           "Vert",
           "Blanc",
-          "Rouge",
           "Noir"
         ],
         "correctIndex": 3,
-        "explanation": "L'objet vert absorbe le rouge et ne diffusant rien, il apparaît noir."
-      },
-      {
-        "question": "Quel est le rôle principal d'un prisme en optique ?",
-        "options": [
-          "Amplifier l'intensité lumineuse",
-          "Décomposer la lumière blanche par réfraction",
-          "Réfléchir totalement la lumière comme un miroir",
-          "Changer la température de la source lumineuse"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le prisme sépare les différentes radiations d'une lumière polychromatique grâce à la réfraction."
-      },
-      {
-        "question": "Quelles sont les trois couleurs primaires en synthèse additive ?",
-        "options": [
-          "Cyan, Magenta, Jaune",
-          "Rouge, Vert, Bleu",
-          "Noir, Blanc, Gris",
-          "Orange, Violet, Vert"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les couleurs primaires de la synthèse additive sont le Rouge, le Vert et le Bleu."
+        "explanation": "Un objet jaune absorbe la lumière bleue. Éclairé uniquement en bleu, il ne diffuse aucune lumière et apparaît noir."
       }
     ],
     "fiche_memo": [
-      "La lumière blanche est une lumière polychromatique composée d'une infinité de radiations monochromatiques.",
-      "Le prisme décompose la lumière blanche en un spectre continu allant du rouge au violet.",
-      "Le rayonnement rouge est le moins dévié par le prisme, le violet est le plus dévié.",
-      "L'arc-en-ciel résulte de la dispersion, de la réfraction et de la réflexion de la lumière solaire par les gouttes d'eau de pluie.",
-      "Synthèse additive : Rouge + Vert = Jaune ; Rouge + Bleu = Magenta ; Vert + Bleu = Cyan.",
-      "La couleur d'un objet opaque dépend de la lumière qu'il diffuse lorsqu'il est éclairé.",
-      "Un objet éclairé par une lumière colorée qui ne correspond pas à sa couleur propre apparaît noir."
+      "La lumière blanche est polychromatique : un prisme la disperse en un spectre continu de 7 couleurs principales (Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet).",
+      "Le rouge est la radiation la moins déviée par le prisme ; le violet est la plus déviée.",
+      "Une lumière monochromatique (ex. laser) ne contient qu’une seule radiation et n’est pas dispersée par un prisme.",
+      "L’arc-en-ciel résulte de la dispersion de la lumière solaire par les gouttes de pluie (réfraction $\\rightarrow$ réflexion interne $\\rightarrow$ réfraction).",
+      "Recomposition de la lumière blanche : second prisme inversé, lentille convergente ou disque de Newton (persistance rétinienne).",
+      "Synthèse additive (lumières, écrans) : primaires $R, V, B$ ; $R+V=\\text{Jaune}$, $R+B=\\text{Magenta}$, $V+B=\\text{Cyan}$, $R+V+B=\\text{Blanc}$.",
+      "Synthèse soustractive (encres, filtres) : primaires $C, M, J$ ; $C+J=\\text{Vert}$, $M+J=\\text{Rouge}$, $C+M=\\text{Bleu}$, $C+M+J=\\text{Noir}$.",
+      "Un objet éclairé ne renvoie que les radiations présentes à la fois dans la lumière incidente et dans ce qu’il est capable de diffuser."
     ],
     "lexique": [
       {
-        "terme": "Prisme",
-        "definition": "Milieu transparent et homogène limité par deux faces planes non parallèles, servant à dévier et décomposer la lumière."
-      },
-      {
         "terme": "Dispersion",
-        "definition": "Phénomène de séparation des différentes radiations constituant une lumière polychromatique."
-      },
-      {
-        "terme": "Lumière monochromatique",
-        "definition": "Lumière constituée d'une seule radiation et caractérisée par une seule longueur d'onde."
-      },
-      {
-        "terme": "Lumière polychromatique",
-        "definition": "Lumière formée de la superposition de plusieurs lumières monochromatiques."
+        "definition": "Phénomène de séparation des différentes radiations colorées constituant une lumière polychromatique (par exemple à travers un prisme)."
       },
       {
         "terme": "Spectre continu",
-        "definition": "Ensemble des radiations colorées obtenu sans interruption, caractéristique de la lumière blanche dispersive."
+        "definition": "Ensemble continu et sans interruption des radiations colorées obtenues lors de la dispersion de la lumière blanche, du rouge au violet."
+      },
+      {
+        "terme": "Lumière polychromatique",
+        "definition": "Lumière composée de plusieurs radiations de couleurs différentes et décomposable par un prisme (ex. lumière blanche)."
+      },
+      {
+        "terme": "Lumière monochromatique",
+        "definition": "Lumière constituée d’une seule radiation lumineuse, non décomposable par un prisme (ex. faisceau laser)."
+      },
+      {
+        "terme": "Disque de Newton",
+        "definition": "Disque peint aux couleurs du spectre qui, mis en rotation rapide, paraît blanc grâce à la persistance rétinienne."
       },
       {
         "terme": "Synthèse additive",
-        "definition": "Procédé consistant à superposer des faisceaux de lumières colorées pour obtenir de nouvelles teintes."
+        "definition": "Superposition de plusieurs faisceaux de lumières colorées (primaires Rouge, Vert, Bleu) permettant de reconstituer toutes les teintes dont le blanc."
+      },
+      {
+        "terme": "Synthèse soustractive",
+        "definition": "Mélange de pigments ou superposition de filtres (primaires Cyan, Magenta, Jaune) qui absorbent chacun une partie de la lumière blanche."
+      },
+      {
+        "terme": "Couleurs complémentaires",
+        "definition": "Deux lumières colorées dont la superposition en synthèse additive donne de la lumière blanche (ex. Jaune et Bleu)."
+      },
+      {
+        "terme": "Filtre coloré",
+        "definition": "Milieu transparent qui absorbe certaines radiations lumineuses et ne transmet que celles correspondant à sa propre couleur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Spectre",
+        "front": "Dans quel ordre apparaissent les 7 couleurs du spectre de la lumière blanche, de la moins déviée à la plus déviée ?",
+        "back": "Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet (le rouge est le moins dévié, le violet est le plus dévié)."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle est la différence entre une lumière polychromatique et une lumière monochromatique ?",
+        "back": "Une lumière polychromatique est composée de plusieurs radiations (décomposable par un prisme) ; une lumière monochromatique ne contient qu’une seule radiation (non décomposable)."
+      },
+      {
+        "tag": "Nature",
+        "front": "Quelles sont les 3 étapes subies par un rayon solaire dans une goutte d’eau pour former un arc-en-ciel ?",
+        "back": "1. Réfraction à l’entrée de la goutte. 2. Réflexion interne sur la paroi arrière. 3. Seconde réfraction à la sortie."
+      },
+      {
+        "tag": "Synthèse additive",
+        "front": "Quelles sont les couleurs secondaires obtenues par $R+V$, $R+B$ et $V+B$ ?",
+        "back": "$R + V = \\text{Jaune}$ ; $R + B = \\text{Magenta}$ ; $V + B = \\text{Cyan}$ (et $R + V + B = \\text{Blanc}$)."
+      },
+      {
+        "tag": "Synthèse soustractive",
+        "front": "Quelles sont les trois couleurs primaires en imprimerie/peinture et que donne leur mélange total ?",
+        "back": "Cyan, Magenta et Jaune. Le mélange des trois absorbe toutes les radiations et donne du Noir."
+      },
+      {
+        "tag": "Couleur des objets",
+        "front": "De quelle couleur apparaît une feuille verte éclairée uniquement par une lumière rouge ?",
+        "back": "Elle apparaît noire, car une feuille verte ne diffuse que le vert et absorbe totalement la lumière rouge."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Physique — Optique",
-    "resume_court": "Étude de la décomposition de la lumière blanche par un prisme, distinction entre lumières monochromatiques et polychromatiques, formation de l'arc-en-ciel et vision des couleurs des objets."
+    }
   },
   {
     "id": "3eme-pc-03-forces",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 3,
     "titre_chapitre": "P3. Forces",
     "duree_heures": 4,
+    "partie": "Partie 2 : Physique — Mécanique",
+    "resume_court": "Modélisation vectorielle des forces, caractéristiques et mesure au dynamomètre, étude du poids ($P = mg$), de la tension, de la réaction et de la poussée d’Archimède, et conditions d’équilibre d’un solide soumis à deux ou trois forces.",
     "objectifs_pedagogiques": [
-      "Modéliser une action mécanique par une force et donner ses quatre caractéristiques.",
-      "Représenter une force par un vecteur à une échelle donnée.",
-      "Énoncer et exploiter la condition d'équilibre d'un solide soumis à deux forces.",
-      "Identifier et caractériser les forces usuelles : poids, tension d'un fil, réaction du support et poussée d'Archimède."
+      "Identifier une action mécanique (de contact ou à distance) et la modéliser par un vecteur force $\\vec{F}$ défini par ses quatre caractéristiques.",
+      "Représenter graphiquement une force à une échelle donnée et mesurer son intensité en newtons ($\\text{N}$) à l’aide d’un dynamomètre.",
+      "Calculer le poids d’un corps ($P = m \\cdot g$), la tension d’un ressort ($T = k \\cdot \\Delta l$) et identifier la réaction d’un support.",
+      "Déterminer l’intensité de la poussée d’Archimède ($P_A = P - P_{\\text{app}} = \\rho \\cdot V_i \\cdot g$) et prévoir si un solide flotte ou coule.",
+      "Énoncer et appliquer les conditions d’équilibre d’un solide soumis à deux forces, puis à trois forces coplanaires non parallèles."
     ],
     "prerequis": [
-      "Notion d'action mécanique (contact et distance)",
-      "Distinction entre masse et poids",
-      "Repérage dans l'espace et notions élémentaires sur les vecteurs"
+      "Notion de masse ($\\text{kg}$), de volume ($\\text{m}^3$, $\\text{L}$) et de masse volumique ($\\rho = m / V$).",
+      "Opérations élémentaires sur les vecteurs du plan (représentation, somme graphique par la règle du parallélogramme ou du polygone).",
+      "Utilisation d’une échelle de proportionnalité en géométrie."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est l’unité légale d’intensité d’une force dans le Système International ?",
+        "options": [
+          "Le kilogramme ($\\text{kg}$)",
+          "Le newton ($\\text{N}$)",
+          "Le joule ($\\text{J}$)",
+          "Le watt ($\\text{W}$)"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’intensité d’une force se mesure en newtons (symbole $\\text{N}$) à l’aide d’un dynamomètre."
+      },
+      {
+        "question": "Quelle différence fondamentale existe-t-il entre la masse $m$ et le poids $P$ d’un objet ?",
+        "options": [
+          "Ce sont deux noms différents pour exactement la même grandeur",
+          "La masse dépend du lieu alors que le poids est invariable",
+          "La masse (en $\\text{kg}$) est invariable alors que le poids (en $\\text{N}$) est une force qui dépend du lieu",
+          "La masse se mesure au dynamomètre et le poids à la balance"
+        ],
+        "correctIndex": 2,
+        "explanation": "La masse $m$ (mesurée à la balance en $\\text{kg}$) est invariable ; le poids $P = m \\cdot g$ (mesuré au dynamomètre en $\\text{N}$) varie selon l’intensité de la pesanteur $g$."
+      },
+      {
+        "question": "Lorsqu’un solide immobile est posé sur une table horizontale, quelles sont les deux forces principales qui s’exercent sur lui ?",
+        "options": [
+          "Uniquement son poids",
+          "Son poids (vers le bas) et la réaction de la table (vers le haut)",
+          "La poussée d’Archimède et la force magnétique",
+          "Aucune force ne s’exerce sur lui"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le solide est soumis à son poids $\\vec{P}$ (dirigé vers le bas) compensé par la réaction normale $\\vec{R}$ exercée par la table (dirigée vers le haut)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Modéliser une action mécanique par une force",
+        "titre": "1. Notion de force, actions mécaniques et modélisation vectorielle",
         "explication_complete": [
-          "En physique, une action mécanique exercée par un objet A sur un objet B est modélisée par une grandeur physique vectorielle appelée force. On la note généralement par une lettre surmontée d'une flèche, par exemple $\\vec{F}_{A/B}$.",
-          "Une force n'est pas directement visible, mais on observe ses effets sur le corps qui la subit : elle peut modifier son état de mouvement (mise en mouvement, modification de la vitesse, arrêt) ou provoquer sa déformation (élastique ou plastique).",
-          "Les actions mécaniques se classent en deux catégories principales : les actions de contact, où les deux objets se touchent (comme un joueur de football qui frappe un ballon sur un terrain à Dakar), et les actions à distance, où les objets ne sont pas en contact direct (comme l'attraction gravitationnelle ou magnétique)."
+          "En mécanique, on appelle force toute cause capable de mettre un corps en mouvement, de modifier son mouvement (accélération, freinage ou changement de trajectoire : effet dynamique) ou de le déformer ou le maintenir en équilibre (effet statique). Une force modélise toujours une action mécanique exercée par un objet (l’acteur) sur un autre objet (le receveur).",
+          "On classe les actions mécaniques en deux grandes catégories. Les actions de contact nécessitent un contact direct entre l’acteur et le receveur : elles peuvent être localisées en un point (fil qui tire une charge, pointe d’un clou) ou réparties sur une surface (action du vent sur la voile d’une pirogue à Mbour, pression de l’eau sur une coque). Les actions à distance s’exercent sans contact matériel et sont toujours réparties dans tout le volume du corps : c’est le cas du poids (attraction gravitationnelle terrestre), des forces magnétiques (aimant sur du fer) et des forces électriques.",
+          "Une force est une grandeur vectorielle notée $\\vec{F}$ et entièrement définie par quatre caractéristiques : (1) son point d’application (point où la force s’exerce, par exemple le centre de gravité $G$ pour le poids) ; (2) sa direction ou droite d’action (droite suivant laquelle elle agit : verticale, horizontale ou oblique) ; (3) son sens (orientation sur la droite d’action : vers le haut, vers le bas, vers la droite...) ; (4) son intensité (ou norme), notée $F$ (sans flèche), qui est un nombre positif exprimé en newtons ($\\text{N}$) et mesuré à l’aide d’un dynamomètre.",
+          "Pour représenter une force $\\vec{F}$ sur un schéma, on trace un segment fléché ayant pour origine le point d’application, porté par la droite d’action, orienté dans le sens de la force, et dont la longueur $l$ (en $\\text{cm}$) est proportionnelle à son intensité $F$ selon une échelle choisie ou imposée (par exemple $1\\text{ cm} \\leftrightarrow 10\\text{ N}$)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les quatre caractéristiques d'une force",
-            "contenu": "Une force $\\vec{F}$ est caractérisée par : \\n1. Son point d'application : l'endroit précis où la force s'exerce. \\n2. Sa droite d'action (ou ligne d'action) : la direction (horizontale, verticale, inclinée) suivant laquelle la force s'exerce. \\n3. Son sens : l'orientation de l'action (vers le haut, vers le bas, vers la gauche, vers la droite). \\n4. Son intensité (ou norme) : la grandeur de la force, mesurée en newtons ($\\text{N}$) à l'aide d'un dynamomètre."
+            "titre": "Les quatre caractéristiques d’une force $\\vec{F}$",
+            "contenu": "Toute force $\\vec{F}$ est caractérisée par : 1. Point d’application ; 2. Direction (droite d’action) ; 3. Sens ; 4. Intensité $F$ en newtons ($\\text{N}$). Sa représentation graphique utilise une échelle de force : si $1\\text{ cm}$ représente $E$ newtons, la longueur de la flèche vaut $$l = \\frac{F}{E}$$"
           },
           {
             "type": "METHODE",
-            "titre": "Représentation graphique d'une force",
-            "contenu": "Pour représenter une force par un vecteur, on choisit une échelle adaptée (par exemple $1\\text{ cm}$ pour $10\\text{ N}$). Le vecteur a pour origine le point d'application, pour direction la droite d'action, pour sens celui de la force, et pour longueur la valeur de l'intensité divisée par l'échelle."
+            "titre": "Faire le bilan des forces extérieures sur un système",
+            "contenu": "1. Délimiter clairement le système étudié (ex. « le seau d’eau »). 2. Recenser d’abord les forces à distance (en 3ème, presque toujours le poids $\\vec{P}$). 3. Faire le tour complet du système pour repérer tous les objets en contact direct avec lui (fil, support, fluide...) : chaque contact correspond à une force de contact."
           }
         ],
         "formules": [
-          "\\vec{F}",
-          "1\\text{ cm} \\leftrightarrow x\\text{ N}"
+          "F \\text{ en newtons (N)}",
+          "l_{\\text{flèche}} = \\frac{F}{\\text{échelle}}"
         ]
       },
       {
-        "titre": "2. Exemples de forces usuelles",
+        "titre": "2. Forces usuelles : poids, tension et réaction d’un support",
         "explication_complete": [
-          "Parmi les forces rencontrées au quotidien dans notre environnement, certaines jouent un rôle fondamental en mécanique. Le poids d'un corps, noté $\\vec{P}$, est l'action exercée par la Terre sur ce corps. C'est une action à distance, verticale, dirigée vers le centre de la Terre, dont le point d'application est le centre de gravité du corps et dont l'intensité est $P = m \\times g$ (avec $m$ la masse en $\\text{kg}$ et $g$ l'intensité de la pesanteur, environ $9{,}8\\text{ N/kg}$ au Sénégal).",
-          "La tension d'un fil ou d'un ressort, notée $\\vec{T}$, est une force de contact exercée par un fil tendu sur un objet accroché à son extrémité. Sa direction est celle du fil, son sens va de l'objet vers le point d'attache.",
-          "La réaction d'un support, notée $\\vec{R}$, est l'action exercée par une surface (comme une table ou le sol de la classe) sur un objet posé. Si le contact est sans frottement, la réaction est perpendiculaire au plan de contact."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul du poids d'un sac de riz",
-            "contenu": "Un sac de riz de la région de la Casamance a une masse $m = 50\\text{ kg}$. Sachant que l'intensité de la pesanteur est $g = 9{,}8\\text{ N/kg}$, calculons son poids $\\mathbf{P}$. \\n\\n**Résolution :** \\nOn applique la formule du poids : \\n$$P = m \\times g$$ \\n$$P = 50\\text{ kg} \\times 9{,}8\\text{ N/kg} = 490\\text{ N}$$ \\nLe poids de ce sac de riz est donc de $490\\text{ N}$.",
-            "conclusion": "Le poids dépend directement de la masse et du lieu (valeur de g)."
-          }
-        ],
-        "formules": [
-          "P = m \\times g"
-        ]
-      },
-      {
-        "titre": "3. Équilibre d’un solide soumis à deux forces",
-        "explication_complete": [
-          "Un solide est en équilibre lorsqu'il reste au repos ou poursuit un mouvement de translation rectiligne uniforme dans un référentiel galiléen. L'étude de l'équilibre des solides soumis à l'action de deux forces est un cas fondamental en physique.",
-          "Imaginons un casier de pêche suspendu à un fil vertical ou une bille immobile sur une table horizontale plane. Dans ces situations, le solide est soumis à deux forces distinctes.",
-          "L'expérience montre que pour qu'un tel solide soit en équilibre, les deux forces doivent nécessairement posséder certaines propriétés vectorielles très strictes."
+          "Le poids d’un corps, noté $\\vec{P}$, est la force d’attraction gravitationnelle exercée par la Terre sur ce corps. Ses quatre caractéristiques sont toujours les suivantes : point d’application au centre de gravité $G$ du corps ; direction verticale (donnée par le fil à plomb) ; sens du haut vers le bas (vers le centre de la Terre) ; intensité proportionnelle à la masse $m$ du corps selon la relation $P = m \\cdot g$, où $m$ s’exprime en kilogrammes ($\\text{kg}$) et $g$ est l’intensité de la pesanteur en newtons par kilogramme ($\\text{N/kg}$, soit environ $9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$ au Sénégal).",
+          "Il ne faut jamais confondre la masse et le poids. La masse $m$ mesure la quantité de matière d’un objet : elle est invariable quel que soit le lieu (sur Terre ou sur la Lune) et se mesure avec une balance en kilogrammes. Le poids $P$ est une force qui dépend de l’astre et de l’altitude : sur la Lune, où $g_L \\approx 1,6\\text{ N/kg}$, un objet garde la même masse mais son poids est environ six fois plus faible que sur Terre.",
+          "La tension d’un fil ou d’un ressort, notée $\\vec{T}$, est la force de contact exercée par le fil (tendu) ou le ressort sur le solide qui y est attaché. Son point d’application est le point d’attache $A$, sa direction est celle du fil ou de l’axe du ressort, et son sens est toujours dirigé vers le fil ou le ressort (le fil tire le solide). Pour un ressort à spires non jointives dans son domaine élastique, l’intensité de la tension est proportionnelle à son allongement $\\Delta l = l - l_0$ : $T = k \\cdot \\Delta l$, où $k$ est la constante de raideur du ressort en $\\text{N/m}$ (ou $\\text{N/cm}$).",
+          "La réaction d’un support (table, sol, plan incliné), notée $\\vec{R}$, est la force de contact répartie exercée par le support qui empêche le solide de s’enfoncer. En l’absence de frottement (contact lisse), la réaction $\\vec{R}$ est perpendiculaire au support et dirigée vers le solide : on parle de réaction normale. En présence de frottements, $\\vec{R}$ est inclinée en sens opposé au mouvement (ou à la tendance au mouvement) et se décompose en une composante normale $\\vec{R}_N$ et une force de frottement $\\vec{f}$ parallèle au support."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Condition d'équilibre d'un solide soumis à deux forces",
-            "contenu": "Si un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ est en équilibre, alors ces deux forces ont : \\n1. La même droite d'action (opposées le long de la même ligne). \\n2. Des sens contraires. \\n3. La même intensité : $F_1 = F_2$. \\n\\nVectoriellement, cette condition s'écrit : \\n$$\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$$"
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Erreurs fréquentes sur l'équilibre",
-            "contenu": "Ne pas confondre 'même droite d'action' et 'même point d'application'. Les deux forces agissent sur le même solide mais n'ont pas forcément le même point d'application."
-          }
-        ],
-        "formules": [
-          "\\vec{F}_1 + \\vec{F}_2 = \\vec{0}",
-          "F_1 = F_2"
-        ]
-      },
-      {
-        "titre": "4. Poussée d'Archimède",
-        "explication_complete": [
-          "La poussée d'Archimède, notée $\\vec{\\Pi}$ ou $\\vec{F}_{a}$, est une force verticale, dirigée vers le haut, exercée par un fluide (liquide ou gaz) sur un objet immergé en tout ou en partie.",
-          "Cette force trouve son origine dans la différence de pression exercée par le fluide entre la partie inférieure et la partie supérieure de l'objet immergé. C'est grâce à cette poussée que les pirogues traditionnelles flottent sur les fleuves Sénégal et Casamance, ou que les navires naviguent dans le port autonome de Dakar.",
-          "L'intensité de la poussée d'Archimède est égale au poids du volume de fluide déplacé par l'objet immergé."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Expression de la poussée d'Archimède",
-            "contenu": "L'intensité de la poussée d'Archimède est donnée par la relation : \\n$$\\Pi = \\rho_{\\text{fluide}} \\times V_{\\text{immerge}} \\times g$$ \\nOù : \\n- $\\rho_{\\text{fluide}}$ est la masse volumique du fluide (en $\\text{kg/m}^3$). \\n- $V_{\\text{immerge}}$ est le volume de la partie immergée du corps (en $\\text{m}^3$). \\n- $g$ est l'intensité de la pesanteur (en $\\text{N/kg}$)."
-          }
-        ],
-        "formules": [
-          "\\Pi = \\rho_{\\text{fluide}} \\cdot V_{\\text{immerge}} \\cdot g"
-        ]
-      }
-    ],
-    "exercices": [
-      {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Caractérisation et représentation d'une force",
-        "enonce": "Un câble métallique soutient une lanterne suspendue dans une salle de classe à Saint-Louis. La tension exercée par le câble sur la lanterne vaut $T = 30\\text{ N}$. La direction est verticale et le sens est dirigé vers le haut. 1. Donner les quatre caractéristiques de cette force. 2. Représenter cette force en utilisant l'échelle $1\\text{ cm}$ pour $10\\text{ N}$.",
-        "corrige_etapes": [
-          "1. Identification des caractéristiques : Point d'application : point de contact entre le câble et la lanterne. Droite d'action : verticale. Sens : vers le haut. Intensité : $30\\text{ N}$.",
-          "2. Calcul de la longueur du vecteur : Avec l'échelle $1\\text{ cm} \\leftrightarrow 10\\text{ N}$, la longueur du vecteur représentant $30\\text{ N}$ est $L = \\frac{30}{10} = 3\\text{ cm}$.",
-          "3. Tracé : On trace un segment orienté vertical vers le haut de $3\\text{ cm}$ de long à partir du point d'attache."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma montrant un point d'accroche avec un vecteur vertical orienté vers le haut, longueur 3 cm."
-      },
-      {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Poids d'un objet et masse",
-        "enonce": "Sur un marché de Thiès, un vendeur utilise une balance pour peser un régime de bananes de masse $m = 12\\text{ kg}$. On prend $g = 9{,}8\\text{ N/kg}$. 1. Calculer l'intensité du poids de ce régime de bananes. 2. Quelles sont les caractéristiques de ce poids ?",
-        "corrige_etapes": [
-          "1. Calcul du poids : $P = m \\times g = 12 \\times 9{,}8 = 117{,}6\\text{ N}$.",
-          "2. Caractéristiques du poids : Point d'application : centre de gravité du régime. Droite d'action : verticale (passant par le centre de la Terre). Sens : vers le bas. Intensité : $117{,}6\\text{ N}$."
-        ],
-        "necessite_schema": false,
-        "description_schema": ""
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Équilibre d'une bille sur un plan",
-        "enonce": "Une bille en acier de masse $m = 200\\text{ g}$ est posée sur une table horizontale parfaitement lisse. Elle est immobile. On prend $g = 10\\text{ N/kg}$. 1. Identifier les forces qui s'exercent sur la bille. 2. Écrire la condition d'équilibre de la bille. 3. Calculer l'intensité de chacune de ces forces.",
-        "corrige_etapes": [
-          "1. Les forces s'exerçant sur la bille sont : son poids $\\vec{P}$ et la réaction de la table $\\vec{R}$.",
-          "2. La bille étant en équilibre sous l'action de deux forces, on a : $\\vec{P} + \\vec{R} = \\vec{0}$, ce qui implique $P = R$ et des directions opposées sur la même verticale.",
-          "3. Calcul du poids : $P = m \\times g = 0{,}2\\text{ kg} \\times 10\\text{ N/kg} = 2\\text{ N}$. Par conséquent, $R = P = 2\\text{ N}$."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Bille posée sur une table plane avec un vecteur poids vers le bas et un vecteur réaction vers le haut."
-      },
-      {
-        "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Flottaison d'un corps et poussée d'Archimède",
-        "enonce": "Un morceau de bois cubique de volume $V = 0{,}002\\text{ m}^3$ flotte sur l'eau douce d'un bassin. La masse volumique de l'eau est $\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$ et $g = 10\\text{ N/kg}$. Le cube est entièrement immergé par une force extérieure ou flotte partiellement en équilibre. Supposons ici que le volume immergé est $V_{\\text{immerge}} = 0{,}0015\\text{ m}^3$. 1. Calculer l'intensité de la poussée d'Archimède s'exerçant sur ce bloc de bois. 2. Sachant que le bloc est en équilibre, quelle est la valeur de son poids ?",
-        "corrige_etapes": [
-          "1. Application de la formule de la poussée d'Archimède : $\\Pi = \\rho_{\\text{eau}} \\times V_{\\text{immerge}} \\times g$.",
-          "A.N. : $\\Pi = 1000 \\times 0{,}0015 \\times 10 = 15\\text{ N}$.",
-          "2. Le bloc de bois flotte en équilibre sous l'action de deux forces verticales : son poids $\\vec{P}$ vers le bas et la poussée d'Archimède $\\vec{\\Pi}$ vers le haut. Donc $\\vec{P} + \\vec{\\Pi} = \\vec{0}$, soit $P = \\Pi = 15\\text{ N}$."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Cube partiellement immergé dans un liquide avec vecteur poids vers le bas et poussée d'Archimède vers le haut."
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Qu'est-ce qui caractérise une action mécanique ?",
-        "options": [
-          "Une vitesse constante",
-          "Une force modélisant cette action",
-          "Une masse en mouvement",
-          "Une température élevée"
-        ],
-        "correctIndex": 1,
-        "explanation": "Une action mécanique est modélisée par une grandeur vectorielle appelée force."
-      },
-      {
-        "question": "Combien de caractéristiques possède une force ?",
-        "options": [
-          "2",
-          "3",
-          "4",
-          "5"
-        ],
-        "correctIndex": 2,
-        "explanation": "Une force possède 4 caractéristiques : point d'application, droite d'action, sens et intensité."
-      },
-      {
-        "question": "Quelle est l'unité légale de l'intensité d'une force dans le système international ?",
-        "options": [
-          "Le kilogramme (kg)",
-          "Le joule (J)",
-          "Le newton (N)",
-          "Le mètre par seconde (m/s)"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'intensité d'une force se mesure en newtons (N)."
-      },
-      {
-        "question": "Quelle est la relation correcte entre le poids P et la masse m ?",
-        "options": [
-          "P = m + g",
-          "P = m / g",
-          "P = g / m",
-          "P = m * g"
-        ],
-        "correctIndex": 3,
-        "explanation": "Le poids est égal au produit de la masse par l'intensité de la pesanteur : P = m * g."
-      },
-      {
-        "question": "Quelle est la condition d'équilibre d'un solide soumis à deux forces F1 et F2 ?",
-        "options": [
-          "F1 + F2 = 0 (en vecteur)",
-          "F1 = 2 * F2",
-          "F1 et F2 ont le même sens",
-          "F1 - F2 = 1"
-        ],
-        "correctIndex": 0,
-        "explanation": "La somme vectorielle des deux forces doit être nulle : F1 + F2 = 0."
-      },
-      {
-        "question": "Vers où est dirigée la poussée d'Archimède exercée par un fluide sur un objet immergé ?",
-        "options": [
-          "Vers le bas",
-          "Horizontalement vers la droite",
-          "Vers le haut",
-          "Dans le sens du courant"
-        ],
-        "correctIndex": 2,
-        "explanation": "La poussée d'Archimède est toujours une force verticale dirigée vers le haut."
-      }
-    ],
-    "fiche_memo": [
-      "Une action mécanique est modélisée par une force notée par un vecteur.",
-      "Les 4 caractéristiques d'une force sont : point d'application, droite d'action, sens et intensité.",
-      "L'unité d'une force est le newton (N), mesurée avec un dynamomètre.",
-      "Le poids d'un corps se calcule par la formule P = m * g.",
-      "Condition d'équilibre à deux forces : même droite d'action, sens contraires, même intensité (vect(F1) + vect(F2) = vect(0)).",
-      "La poussée d'Archimède est verticale, dirigée vers le haut, et son intensité dépend du volume de fluide déplacé."
-    ],
-    "lexique": [
-      {
-        "terme": "Force",
-        "definition": "Grandeur physique vectorielle modélisant une action mécanique capable de modifier le mouvement d'un corps ou de le déformer."
-      },
-      {
-        "terme": "Dynamomètre",
-        "definition": "Instrument de mesure servant à déterminer l'intensité d'une force, exprimée en newtons."
-      },
-      {
-        "terme": "Poids",
-        "definition": "Force d'attraction gravitationnelle exercée par la Terre sur tout corps situé à proximité de sa surface."
-      },
-      {
-        "terme": "Centre de gravité",
-        "definition": "Point d'application du poids d'un corps."
-      },
-      {
-        "terme": "Équilibre",
-        "definition": "État d'un solide au repos ou en mouvement rectiligne uniforme dans un référentiel donné."
-      },
-      {
-        "terme": "Poussée d'Archimède",
-        "definition": "Force verticale exercée par un fluide sur un corps immergé, dirigée de bas en haut."
-      }
-    ],
-    "metadata_future": {
-      "wolof_pret": false
-    },
-    "partie": "Partie 2 : Physique — Mécanique",
-    "resume_court": "Étude des actions mécaniques modélisées par des forces, leurs caractéristiques, les exemples usuels (poids, tension, réaction, poussée d'Archimède) et la condition d'équilibre d'un solide soumis à deux forces."
-  },
-  {
-    "id": "3eme-pc-04-travail-puissance",
-    "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
-    "matiere": "physique-chimie",
-    "numero_chapitre": 4,
-    "titre_chapitre": "P4. Travail et puissance mécaniques",
-    "duree_heures": 4,
-    "objectifs_pedagogiques": [
-      "Calculer le travail d'une force constante colinéaire au déplacement W = F \\times d",
-      "Calculer le travail du poids d'un corps W = \\pm m \\cdot g \\cdot h",
-      "Distinguer travail moteur, travail résistant et travail nul",
-      "Calculer une puissance mécanique P = \\frac{W}{t} ou P = F \\times v",
-      "Résoudre des problèmes de mécanique ancrés dans le contexte quotidien sénégalais"
-    ],
-    "prerequis": [
-      "Notion de force et caractérisation d'une force (point d'application, direction, sens, intensité)",
-      "Unités du système international et conversions (masses en kg, distances en m)",
-      "Calcul algébrique de base et manipulation des formules"
-    ],
-    "sections": [
-      {
-        "titre": "1. Travail d'une force constante",
-        "explication_complete": [
-          "En physique, le terme travail possède une acception scientifique très précise qui diffère du sens usuel. Lorsqu'un objet se déplace sous l'action d'une force, cette dernière fournit un travail mécanique si son point d'application se déplace dans la direction de la force. Pour un solide en translation rectiligne soumis à une force constante, c'est-à-dire dont l'intensité, la direction et le sens ne varient pas au cours du mouvement, le calcul du travail est direct.",
-          "Considérons un corps qui se déplace en ligne droite d'un point $A$ vers un point $B$. Le vecteur déplacement est noté $\\vec{AB}$ et sa valeur algébrique ou norme est la distance $d = AB$ exprimée en mètres ($m$). Si le corps est soumis à une force constante $\\vec{F}$ dont la droite d'action est strictement colinéaire au déplacement et orientée dans le même sens, le travail $W_{AB}(\\vec{F})$ de cette force est défini par le produit de l'intensité de la force par la distance parcourue.",
-          "Selon le signe de ce travail, on distingue trois situations fondamentales en mécanique. Lorsque la force favorise le mouvement, le travail est positif ($W > 0$) : on dit qu'il est moteur. Lorsque la force s'oppose au mouvement (par exemple les forces de frottement), le travail est négatif ($W < 0$) : il est résistant. Enfin, si la force est perpendiculaire au déplacement, son travail est nul ($W = 0$) car elle ne contribue ni à avancer ni à freiner le système."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Expression du travail d'une force constante colinéaire",
-            "contenu": "Le travail $W_{AB}(\\vec{F})$ d'une force constante $\\vec{F}$ colinéaire au déplacement de $A$ vers $B$ s'exprime par la relation : $$W_{AB}(\\vec{F}) = F \\times d$$ où $F$ représente l'intensité de la force en newtons ($N$), $d$ la distance parcourue en mètres ($m$), et $W$ le travail exprimé en joules ($J$).",
-            "conclusion": "Dans le Système International (SI), l'unité du travail mécanique est le joule, de symbole $J$, en hommage au physicien James Prescott Joule."
+            "titre": "Formules du poids et de la tension d’un ressort",
+            "contenu": "Poids d’un corps : $$P = m \\cdot g$$ avec $P$ en $\\text{N}$, $m$ en $\\text{kg}$ et $g$ en $\\text{N/kg}$ ($g \\approx 9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$). Tension d’un ressort de raideur $k$ : $$T = k \\cdot (l - l_0) = k \\cdot \\Delta l$$ avec $k$ en $\\text{N/m}$ et $\\Delta l$ en $\\text{m}$."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Traction d'une caisse de mangues au marché de Tilène à Ziguinchor",
-            "contenu": "Un marchand exerce une force horizontale constante d'intensité $F = 40\\text{ N}$ pour déplacer une caisse de mangues sur une distance rectiligne $d = 5\\text{ m}$ sur le sol horizontal. Calculer le travail fourni par cette force.",
-            "conclusion": "On applique la relation du travail d'une force constante : $$W = F \\times d = 40 \\times 5 = 200\\text{ J}$$ Le travail fourni par la force de traction est de $200\\text{ J}$. Il s'agit d'un travail moteur."
-          }
-        ],
-        "formules": [
-          "W_{AB}(\\vec{F}) = F \\times d",
-          "[W] = [F] \\times [d] = \\text{N} \\cdot \\text{m} = \\text{J}"
-        ]
-      },
-      {
-        "titre": "2. Travail du poids d'un corps",
-        "explication_complete": [
-          "Le poids d'un corps est la force gravitationnelle exercée par la Terre sur ce corps au voisinage de sa surface. Sa valeur est donnée par la formule $P = m \\times g$, où $m$ est la masse du corps en kilogrammes ($kg$) et $g$ l'intensité de la pesanteur, généralement prise égale à $9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$ au Sénégal. Le poids est une force verticale, dirigée toujours vers le centre de la Terre.",
-          "Lorsque le corps se déplace, son altitude varie. Le travail du poids ne dépend que de la variation de la hauteur entre le point de départ et le point d'arrivée, et non de la trajectoire suivie. C'est une propriété remarquable des forces conservatives. Soit un corps de masse $m$ qui passe d'une altitude initiale $z_A$ à une altitude finale $z_B$.",
-          "Si le corps descend, la hauteur diminue ($h = z_A - z_B > 0$), le poids aide le mouvement : le travail est moteur et s'écrit $W = +m \\cdot g \\cdot h$. Si le corps monte, la hauteur augmente ($z_B > z_A$), le poids s'oppose au mouvement : le travail est résistant et s'écrit $W = -m \\cdot g \\cdot h$. Si le déplacement se fait à altitude constante, le travail du poids est strictement nul."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Expression générale du travail du poids",
-            "contenu": "Le travail du poids d'un corps de masse $m$ lors d'un déplacement vertical ou incliné entre deux niveaux séparés par une hauteur $h$ est donné par l'expression algébrique : $$W_{AB}(\\vec{P}) = \\pm m \\cdot g \\cdot h$$ Avec $m$ en kg, $g$ en N/kg et $h$ en mètres.",
-            "conclusion": "Le signe est positif ($+$) si le corps descend (travail moteur) et négatif ($-$) si le corps monte (travail résistant)."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Piège classique sur la trajectoire",
-            "contenu": "Le travail du poids ne dépend en aucun cas de la forme de la trajectoire (plan incliné, escalier, chute libre). Seule compte la dénivellation verticale $h$ entre le point de départ et le point d'arrivée.",
-            "conclusion": "Ne jamais multiplier le poids par la longueur de la pente si celle-ci n'est pas verticale ; il faut bien utiliser la hauteur $h = l \\times \\sin(\\alpha)$ ou lue directement."
+            "titre": "Allongement d’un ressort portant une masse marquée",
+            "contenu": "Un ressort de longueur à vide $l_0 = 15\\text{ cm}$ et de raideur $k = 50\\text{ N/m}$ soutient verticalement un solide de masse $m = 400\\text{ g}$ ($g = 10\\text{ N/kg}$). Calculer la longueur finale $l$ du ressort à l’équilibre.",
+            "conclusion": "1. Conversion : $m = 400\\text{ g} = 0,4\\text{ kg}$. Poids : $P = m \\cdot g = 0,4 \\times 10 = 4\\text{ N}$. 2. À l’équilibre, $T = P = 4\\text{ N}$. 3. Allongement : $\\Delta l = \\frac{T}{k} = \\frac{4}{50} = 0,08\\text{ m} = 8\\text{ cm}$. 4. Longueur finale : $l = l_0 + \\Delta l = 15 + 8 = 23\\text{ cm}$."
           }
         ],
         "formules": [
           "P = m \\cdot g",
-          "W_{AB}(\\vec{P}) = m \\cdot g \\cdot (z_A - z_B) = \\pm m \\cdot g \\cdot h"
+          "T = k \\cdot \\Delta l = k \\cdot (l - l_0)"
         ]
       },
       {
-        "titre": "3. Puissance mécanique",
+        "titre": "3. La poussée d’Archimède dans les fluides",
         "explication_complete": [
-          "Deux grues de chantier peuvent lever exactement la même charge de ciment à la même hauteur, fournissant ainsi le même travail mécanique. Cependant, l'une peut effectuer cette tâche en quelques secondes tandis que l'autre met plusieurs minutes. Pour rendre compte de cette efficacité temporelle, on introduit la notion physique de puissance mécanique.",
-          "La puissance mesure la rapidité avec laquelle un travail est effectué ou échangé. Plus le temps nécessaire pour accomplir un travail donné est court, plus la puissance développée est grande. On définit ainsi la puissance moyenne $P$ comme le quotient du travail $W$ par la durée $t$ pendant laquelle ce travail a été fourni.",
-          "Dans le cas particulier d'un solide en mouvement rectiligne à vitesse constante sous l'action d'une force motrice colinéaire, la puissance peut également s'exprimer en fonction de cette force et de la vitesse instantanée du mobile. Cette relation est particulièrement utile en cinématique pour étudier les véhicules."
+          "Tout corps plongé (partiellement ou totalement) dans un fluide au repos (liquide comme l’eau, l’huile, l’alcool, ou gaz comme l’air) subit de la part de ce fluide une force verticale dirigée vers le haut appelée poussée d’Archimède, notée $\\vec{P}_A$ (ou $\\vec{F}_A$). C’est cette force qui explique pourquoi un navire en acier flotte au port de Dakar, pourquoi un seau rempli d’eau semble plus léger tant qu’il reste immergé dans un puits, ou pourquoi une montgolfière s’élève dans l’air.",
+          "D’après le principe d’Archimède, l’intensité de la poussée d’Archimède est égale au poids du volume de fluide déplacé par le corps. Elle s’exprime par la relation fondamentale : $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$, où $\\rho_{\\text{fluide}}$ est la masse volumique du fluide (en $\\text{kg/m}^3$), $V_i$ est le volume immergé du solide (en $\\text{m}^3$) et $g$ est l’intensité de la pesanteur (en $\\text{N/kg}$). Le point d’application de $\\vec{P}_A$ est le centre de poussée $C$ (centre géométrique de la partie immergée), sa direction est verticale et son sens est du bas vers le haut.",
+          "Expérimentalement, pour mesurer la poussée d’Archimède sur un solide totalement immergé, on mesure d’abord son poids réel $P$ dans l’air à l’aide d’un dynamomètre, puis on immerge le solide dans le liquide tout en le laissant suspendu au dynamomètre : celui-ci indique alors une valeur plus petite appelée poids apparent, noté $P_{\\text{app}}$. La poussée d’Archimède est simplement égale à la différence : $P_A = P - P_{\\text{app}}$.",
+          "La comparaison entre le poids réel $P = \\rho_s \\cdot V \\cdot g$ d’un solide homogène et la poussée d’Archimède maximale $P_{A,\\max} = \\rho_f \\cdot V \\cdot g$ permet de prévoir son comportement dans le liquide. Si $\\rho_s > \\rho_f$ (donc $P > P_{A,\\max}$), le solide coule au fond du récipient. Si $\\rho_s = \\rho_f$, le solide reste en équilibre entre deux eaux. Si $\\rho_s < \\rho_f$, le solide remonte à la surface et flotte en équilibre partiellement immergé : à la flottaison, le poids est exactement compensé par la poussée d’Archimède ($P = P_A$), ce qui donne $\\frac{V_i}{V} = \\frac{\\rho_s}{\\rho_f}$."
         ],
         "encadres": [
           {
-            "type": "METHODE",
-            "titre": "Calcul de la puissance mécanique",
-            "contenu": "La puissance moyenne $P$ s'obtient par la formule : $$P = \\frac{W}{t}$$ où $P$ est en watts ($\\text{W}$), $W$ en joules ($\\text{J}$) et $t$ en secondes ($\\text{s}$). Lorsque le système se déplace à vitesse constante $v$ sous l'effet d'une force $\\vec{F}$, on a aussi : $$P = F \\times v$$ avec $F$ en newtons ($\\text{N}$) et $v$ en mètres par seconde ($\\text{m/s}$).",
-            "conclusion": "L'unité légale de la puissance est le watt ($\\text{W}$). On utilise fréquemment le kilowatt ($\\text{kW}$) tel que $1\\text{ kW} = 1000\\text{ W}$."
+            "type": "REGLE",
+            "titre": "Expressions de la poussée d’Archimède",
+            "contenu": "1. Formule théorique : $$P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$$ avec $\\rho_{\\text{fluide}}$ en $\\text{kg/m}^3$, $V_i$ (volume immergé) en $\\text{m}^3$ et $g$ en $\\text{N/kg}$. 2. Formule expérimentale (dynamomètre) : $$P_A = P - P_{\\text{app}}$$ 3. Pour un corps flottant librement à la surface : $P_A = P$."
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Puissance d'un monte-charge au port de Dakar",
-            "contenu": "Un monte-charge élève un conteneur en exerçant un travail total de $15000\\text{ J}$ en une durée de $30\\text{ s}$. Calculer la puissance mécanique développée par ce dispositif.",
-            "conclusion": "On applique la définition de la puissance : $$P = \\frac{W}{t} = \\frac{15000}{30} = 500\\text{ W}$$ La puissance mécanique du monte-charge est de $500\\text{ W}$ (soit $0,5\\text{ kW}$)."
+            "type": "ATTENTION",
+            "titre": "Conversions des volumes et masses volumiques",
+            "contenu": "Rappels indispensables au BFEM : $1\\text{ m}^3 = 1000\\text{ L} = 1000\\text{ dm}^3 = 10^6\\text{ cm}^3$. Donc $1\\text{ L} = 10^{-3}\\text{ m}^3$ et $1\\text{ cm}^3 = 10^{-6}\\text{ m}^3$. Pour l’eau douce, $\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3 = 1\\text{ kg/L} = 1\\text{ g/cm}^3$. Vérifier que $\\rho$ et $V_i$ utilisent des unités cohérentes !"
           }
         ],
         "formules": [
-          "P = \\frac{W}{t}",
-          "P = F \\times v"
+          "P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g",
+          "P_A = P - P_{\\text{app}}",
+          "\\text{Flottaison : } P_A = P \\implies \\frac{V_i}{V} = \\frac{\\rho_{\\text{solide}}}{\\rho_{\\text{fluide}}}"
+        ]
+      },
+      {
+        "titre": "4. Équilibre d’un solide soumis à deux ou trois forces",
+        "explication_complete": [
+          "Un solide est en équilibre (par rapport à un référentiel terrestre) lorsqu’il reste immobile au cours du temps. L’étude des conditions d’équilibre permet de déterminer graphiquement ou par le calcul les caractéristiques d’une force inconnue (comme une tension de câble ou une réaction de support).",
+          "Condition d’équilibre d’un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ : un solide soumis uniquement à deux forces est en équilibre si et seulement si ces deux forces ont : (1) la même droite d’action (même direction) ; (2) des sens opposés ; (3) la même intensité ($F_1 = F_2$). Ces trois conditions se résument par l’équation vectorielle $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$, soit $\\vec{F}_1 = -\\vec{F}_2$. C’est le cas d’un lustre suspendu à un fil vertical ($\\vec{P} + \\vec{T} = \\vec{0}$) ou d’une caisse posée sur un sol horizontal ($\\vec{P} + \\vec{R} = \\vec{0}$).",
+          "Condition d’équilibre d’un solide soumis à trois forces non parallèles $\\vec{F}_1$, $\\vec{F}_2$ et $\\vec{F}_3$ : un solide soumis à trois forces non parallèles est en équilibre si et seulement si : (1) les trois forces sont coplanaires (situées dans un même plan) ; (2) leurs droites d’action sont concourantes en un même point $I$ ; (3) la somme vectorielle des trois forces est nulle : $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$.",
+          "Géométriquement, la relation $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ signifie que lorsqu’on trace les trois vecteurs forces bout à bout à la même échelle, ils forment un triangle fermé (appelé dynamique des forces ou polygone fermé). On peut aussi utiliser la méthode de la résultante : la somme de deux forces $\\vec{F}_1 + \\vec{F}_2$ (construite par la règle du parallélogramme) est directement opposée à la troisième force $\\vec{F}_3$, soit $\\vec{F}_1 + \\vec{F}_2 = -\\vec{F}_3$. En classe de 3ème, cette méthode graphique (ou trigonométrique dans un triangle rectangle) est un grand classique du BFEM."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Conditions d’équilibre (2 forces et 3 forces)",
+            "contenu": "Deux forces : même droite d’action, sens opposés, même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$). Trois forces non parallèles : coplanaires, droites d’action concourantes en un point $I$, et somme vectorielle nulle ($\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$, dynamique triangulaire fermé)."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Résoudre un problème d’équilibre à 3 forces au BFEM",
+            "contenu": "1. Faire le bilan des 3 forces appliquées au solide (souvent $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$). 2. Repérer la force entièrement connue (en général le poids $\\vec{P}$) et les directions connues des deux autres. 3. Tracer $\\vec{P}$ à l’échelle, puis fermer le triangle dynamique en traçant par l’origine et l’extrémité de $\\vec{P}$ deux droites parallèles aux directions de $\\vec{T}$ et $\\vec{R}$. 4. Mesurer les côtés du triangle et reconvertir en newtons (ou utiliser $\\sin$, $\\cos$, $\\tan$ si le triangle est rectangle)."
+          }
+        ],
+        "formules": [
+          "\\vec{F}_1 + \\vec{F}_2 = \\vec{0} \\implies F_1 = F_2",
+          "\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}"
         ]
       }
     ],
@@ -15721,279 +15918,928 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Le transporteur de pirogues à Saint-Louis",
-        "enonce": "Sur les berges du fleuve Sénégal à Saint-Louis, un artisan tire une barque en bois sur le sable sur une distance horizontale $d = 12\\text{ m}$ en appliquant une force constante d'intensité $F = 250\\text{ N}$ dirigée selon le déplacement. 1. Calculer le travail fourni par cette force. 2. S'agit-il d'un travail moteur ou résistant ? Justifier.",
+        "titre": "Poids d’un sac de riz sur Terre et sur la Lune",
+        "enonce": "Un commerçant du marché Tilène à Dakar soulève un sac de riz brisé de masse $m = 50\\text{ kg}$. On donne l’intensité de la pesanteur à Dakar $g_T = 9,8\\text{ N/kg}$ et sur la Lune $g_L = 1,6\\text{ N/kg}$. 1. Donner les quatre caractéristiques du poids $\\vec{P}$ de ce sac de riz à Dakar. 2. Calculer son intensité $P_T$ à Dakar. 3. Quelle serait la longueur de la flèche représentant $\\vec{P}$ à l’échelle $1\\text{ cm}$ pour $100\\text{ N}$ ? 4. Si ce sac était transporté sur la Lune, que deviendraient sa masse et son poids $P_L$ ?",
         "corrige_etapes": [
-          "1. Application directe de la formule du travail d'une force constante : $W = F \\times d$.",
-          "A.N. : $W = 250 \\times 12 = 3000\\text{ J}$.",
-          "2. Le travail est positif ($3000\\text{ J} > 0$), la force favorise le déplacement de la barque : il s'agit d'un travail moteur."
+          "1. Caractéristiques du poids $\\vec{P}$ : point d’application = centre de gravité $G$ du sac ; direction = verticale ; sens = du haut vers le bas ; intensité = $P_T = 490\\text{ N}$.",
+          "2. Calcul de l’intensité à Dakar : $P_T = m \\cdot g_T = 50 \\times 9,8 = 490\\text{ N}$.",
+          "3. Longueur du vecteur à l’échelle $1\\text{ cm} \\leftrightarrow 100\\text{ N}$ : $l = \\frac{490}{100} = 4,9\\text{ cm}$.",
+          "4. Sur la Lune, la masse est une grandeur invariable : elle reste égale à $m = 50\\text{ kg}$. En revanche, le poids devient $P_L = m \\cdot g_L = 50 \\times 1,6 = 80\\text{ N}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Chute d'une noix de coco à Fatick",
-        "enonce": "Une noix de coco de masse $m = 1,5\\text{ kg}$ tombe d'un cocotier depuis une hauteur $h = 8\\text{ m}$ jusqu'au sol. On prendra $g = 10\\text{ N/kg}$. 1. Calculer le poids de la noix de coco. 2. Calculer le travail de son poids au cours de cette chute. 3. Ce travail est-il moteur ou résistant ?",
+        "titre": "Étalonnage d’un ressort et équilibre à deux forces",
+        "enonce": "Un ressort vertical a une longueur à vide $l_0 = 12\\text{ cm}$. Lorsqu’on accroche à son extrémité inférieure une boule métallique de masse $m = 250\\text{ g}$, il s’allonge et sa longueur à l’équilibre devient $l = 17\\text{ cm}$. On prend $g = 10\\text{ N/kg}$. 1. Faire le bilan des deux forces exercées sur la boule à l’équilibre. 2. Écrire la condition d’équilibre et en déduire l’intensité de la tension $T$ du ressort. 3. Calculer la constante de raideur $k$ du ressort en $\\text{N/m}$. 4. Quelle serait la longueur $l'$ du ressort si l’on remplaçait la boule par une masse de $400\\text{ g}$ ?",
         "corrige_etapes": [
-          "1. Calcul du poids : $P = m \\times g = 1,5 \\times 10 = 15\\text{ N}$.",
-          "2. Calcul du travail du poids lors de la descente : $W(\\vec{P}) = + m \\cdot g \\cdot h$.",
-          "A.N. : $W(\\vec{P}) = 1,5 \\times 10 \\times 8 = 120\\text{ J}$.",
-          "3. Le travail est positif, le poids aide la chute : c'est un travail moteur."
+          "1. La boule est soumise à deux forces : son poids $\\vec{P}$ (force à distance, verticale vers le bas) et la tension $\\vec{T}$ du ressort (force de contact, verticale vers le haut).",
+          "2. Condition d’équilibre à deux forces : $\\vec{P} + \\vec{T} = \\vec{0}$, donc $T = P$. Calcul de $P$ : $m = 250\\text{ g} = 0,25\\text{ kg}$, d’où $T = P = 0,25 \\times 10 = 2,5\\text{ N}$.",
+          "3. Allongement : $\\Delta l = l - l_0 = 17 - 12 = 5\\text{ cm} = 0,05\\text{ m}$. Raideur : $k = \\frac{T}{\\Delta l} = \\frac{2,5}{0,05} = 50\\text{ N/m}$.",
+          "4. Pour $m' = 400\\text{ g} = 0,4\\text{ kg}$, on a $T' = P' = 0,4 \\times 10 = 4\\text{ N}$. Le nouvel allongement vaut $\\Delta l' = \\frac{T'}{k} = \\frac{4}{50} = 0,08\\text{ m} = 8\\text{ cm}$. La nouvelle longueur est $l' = l_0 + \\Delta l' = 12 + 8 = 20\\text{ cm}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "La pompe à eau villageoise",
-        "enonce": "Dans un village de la région de Thiès, une pompe hydraulique soulève de l'eau d'un puits. La masse d'eau pompée par minute est de $m = 60\\text{ kg}$ et la profondeur du puits est $h = 15\\text{ m}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail effectué par le poids de cette masse d'eau lors de sa montée (attention au sens). 2. En déduire le travail minimal que doit fournir la pompe pour remonter cette eau. 3. Calculer la puissance mécanique développée par la pompe.",
+        "titre": "Poussée d’Archimède et identification d’un métal",
+        "enonce": "Un cylindre métallique homogène suspendu à un dynamomètre indique $P = 5,4\\text{ N}$ dans l’air. Lorsqu’on l’immerge totalement dans l’eau douce ($\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$), le dynamomètre n’indique plus que $P_{\\text{app}} = 3,4\\text{ N}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer l’intensité de la poussée d’Archimède $P_A$ subie par le cylindre. 2. En déduire le volume $V$ du cylindre en $\\text{m}^3$ puis en $\\text{cm}^3$. 3. Calculer la masse $m$ puis la masse volumique $\\rho$ de ce métal en $\\text{kg/m}^3$ et en $\\text{g/cm}^3$. 4. Sachant que $\\rho_{\\text{aluminium}} = 2700\\text{ kg/m}^3$ et $\\rho_{\\text{fer}} = 7800\\text{ kg/m}^3$, identifier ce métal.",
         "corrige_etapes": [
-          "1. Lors de la montée de l'eau, le poids s'oppose au déplacement : $W_{monte}(\\vec{P}) = - m \\cdot g \\cdot h$.",
-          "A.N. : $W_{monte}(\\vec{P}) = - 60 \\times 10 \\times 15 = -9000\\text{ J}$.",
-          "2. La force exercée par la pompe doit compenser le poids en valeur, donc le travail moteur fourni par la pompe est l'opposé du travail du poids : $W_{pompe} = +9000\\text{ J}$.",
-          "3. La durée est d'une minute, soit $t = 60\\text{ s}$. La puissance est $P = \\frac{W}{t} = \\frac{9000}{60} = 150\\text{ W}$."
+          "1. Poussée d’Archimède : $P_A = P - P_{\\text{app}} = 5,4 - 3,4 = 2,0\\text{ N}$.",
+          "2. Comme le cylindre est totalement immergé ($V_i = V$), on a $P_A = \\rho_{\\text{eau}} \\cdot V \\cdot g$, d’où $V = \\frac{P_A}{\\rho_{\\text{eau}} \\cdot g} = \\frac{2,0}{1000 \\times 10} = 2,0 \\times 10^{-4}\\text{ m}^3$.",
+          "Conversion en $\\text{cm}^3$ : $V = 2,0 \\times 10^{-4} \\times 10^6 = 200\\text{ cm}^3$.",
+          "3. Masse du cylindre : $m = \\frac{P}{g} = \\frac{5,4}{10} = 0,54\\text{ kg} = 540\\text{ g}$. Masse volumique : $\\rho = \\frac{m}{V} = \\frac{0,54}{2,0 \\times 10^{-4}} = 2700\\text{ kg/m}^3 = 2,7\\text{ g/cm}^3$.",
+          "4. Cette masse volumique correspond exactement à celle de l’aluminium : le cylindre est en aluminium."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté montrant un puits de profondeur h, un seau d'eau de masse m en mouvement vertical ascendant soumis à la force de traction de la pompe et à son poids vertical vers le bas."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse BFEM : Le transport de marchandises sur plan incliné",
-        "enonce": "Un chargement de caisses de arachides de masse totale $m = 100\\text{ kg}$ est poussé le long d'une passerelle inclinée de longueur $l = 5\\text{ m}$ faisant une dénivellation de $h = 3\\text{ m}$ par rapport au sol. Un ouvrier exerce une force constante $\\vec{F}$ parallèle à la passerelle d'intensité $F = 700\\text{ N}$. Les frottements exercés par la rampe sont modélisés par une force constante $\\vec{f}$ opposée au mouvement d'intensité $f = 100\\text{ N}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail de la force motrice $\\vec{F}$ sur les $5\\text{ m}$. 2. Calculer le travail des forces de frottement $\\vec{f}$. 3. Calculer le travail du poids $\\vec{P}$ du chargement lors de cette montée. 4. Calculer le travail total reçu par le chargement.",
+        "type": "Approfondissement",
+        "titre": "Flottaison d’un bloc de bois sur le fleuve Sénégal",
+        "enonce": "Un bloc parallélépipédique de bois sec de volume total $V = 40\\text{ dm}^3$ et de masse volumique $\\rho_b = 650\\text{ kg/m}^3$ est posé délicatement à la surface de l’eau douce du fleuve Sénégal ($\\rho_e = 1000\\text{ kg/m}^3$, $g = 10\\text{ N/kg}$). 1. Justifier sans calcul que ce bloc flotte. 2. Calculer la masse $m$ et le poids $P$ du bloc de bois. 3. Quelle est l’intensité de la poussée d’Archimède $P_A$ à l’équilibre de flottaison ? 4. Calculer le volume immergé $V_i$ (en $\\text{dm}^3$) et le pourcentage du volume du bloc qui dépasse au-dessus de l’eau (volume émergé).",
         "corrige_etapes": [
-          "1. Travail de la force motrice : $W(\\vec{F}) = F \\times l = 700 \\times 5 = 3500\\text{ J}$ (moteur).",
-          "2. Travail des frottements : $W(\\vec{f}) = - f \\times l = - 100 \\times 5 = - 500\\text{ J}$ (résistant).",
-          "3. Travail du poids lors de la montée : $W(\\vec{P}) = - m \\cdot g \\cdot h = - 100 \\times 10 \\times 3 = - 3000\\text{ J}$ (résistant).",
-          "4. Travail total : $W_{total} = W(\\vec{F}) + W(\\vec{f}) + W(\\vec{P}) = 3500 - 500 - 3000 = 0\\text{ J}$."
+          "1. Comme la masse volumique du bois est inférieure à celle de l’eau ($\\rho_b = 650\\text{ kg/m}^3 < \\rho_e = 1000\\text{ kg/m}^3$), le bloc de bois flotte à la surface de l’eau.",
+          "2. Conversion : $V = 40\\text{ dm}^3 = 0,040\\text{ m}^3$. Masse : $m = \\rho_b \\cdot V = 650 \\times 0,040 = 26\\text{ kg}$. Poids : $P = m \\cdot g = 26 \\times 10 = 260\\text{ N}$.",
+          "3. Le bloc flottant librement est en équilibre sous l’action de deux forces ($\\vec{P}$ et $\\vec{P}_A$) : donc $\\vec{P} + \\vec{P}_A = \\vec{0}$, soit $P_A = P = 260\\text{ N}$.",
+          "4. Volume immergé : $V_i = \\frac{P_A}{\\rho_e \\cdot g} = \\frac{260}{1000 \\times 10} = 0,026\\text{ m}^3 = 26\\text{ dm}^3$ (soit $65\\%$ du volume total). Le volume émergé vaut $V_e = V - V_i = 40 - 26 = 14\\text{ dm}^3$, soit $\\frac{14}{40} \\times 100 = 35\\%$ du volume total."
         ],
-        "necessite_schema": true,
-        "description_schema": "Plan incliné de longueur l et de hauteur h, sur lequel un bloc de masse m est soumis à une force parallèle F vers le haut, au poids P vertical vers le bas et aux frottements f le long de la pente vers le bas."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Équilibre d’un chariot sur un plan incliné lisse",
+        "enonce": "Sur un chantier de construction à Diamniadio, un chariot de masse $m = 40\\text{ kg}$ est maintenu immobile sur une rampe parfaitement lisse (frottements négligeables) inclinée d’un angle $\\alpha = 30^{\\circ}$ par rapport à l’horizontale, grâce à un câble tendu parallèlement à la rampe. On prend $g = 10\\text{ N/kg}$, $\\sin 30^{\\circ} = 0,5$ et $\\cos 30^{\\circ} \\approx 0,866$. 1. Faire le bilan des trois forces extérieures qui s’exercent sur le chariot et préciser leur direction. 2. Calculer l’intensité du poids $P$ du chariot. 3. Écrire la condition vectorielle d’équilibre du chariot et justifier que le dynamique des trois forces forme un triangle rectangle. 4. Déterminer par le calcul (trigonométrie dans le triangle rectangle) l’intensité de la tension $T$ du câble et celle de la réaction normale $R$ de la rampe.",
+        "corrige_etapes": [
+          "1. Bilan des trois forces : le poids $\\vec{P}$ (vertical, vers le bas), la tension $\\vec{T}$ du câble (parallèle à la rampe, vers le haut) et la réaction normale $\\vec{R}$ de la rampe (perpendiculaire à la rampe, vers le haut car il n’y a pas de frottement).",
+          "2. Intensité du poids : $P = m \\cdot g = 40 \\times 10 = 400\\text{ N}$.",
+          "3. Condition d’équilibre à trois forces non parallèles : $\\vec{P} + \\vec{T} + \\vec{R} = \\vec{0}$ (forces coplanaires et concourantes). Comme $\\vec{T}$ est parallèle à la rampe et $\\vec{R}$ est perpendiculaire à la rampe, les directions de $\\vec{T}$ et $\\vec{R}$ sont perpendiculaires entre elles : le triangle dynamique fermé formé par $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$ est donc rectangle (d’hypoténuse $P$), et l’angle entre la verticale ($\\vec{P}$) et la normale ($\\vec{R}$) vaut $\\alpha = 30^{\\circ}$.",
+          "4. Calcul de $T$ et $R$ dans ce triangle rectangle : $T = P \\cdot \\sin \\alpha = 400 \\times 0,5 = 200\\text{ N}$ ; $R = P \\cdot \\cos \\alpha = 400 \\times 0,866 = 346,4\\text{ N}$.",
+          "Vérification par Pythagore : $\\sqrt{T^2 + R^2} = \\sqrt{200^2 + 346,4^2} \\approx \\sqrt{40000 + 120000} = 400\\text{ N} = P$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Solide immergé et poussée d’Archimède dans deux liquides",
+        "enonce": "Une boule pleine en acier de masse $m = 1,56\\text{ kg}$ et de masse volumique $\\rho_a = 7800\\text{ kg/m}^3$ est suspendue à un dynamomètre. On prend $g = 10\\text{ N/kg}$. 1. Calculer le poids réel $P$ de la boule dans l’air et son volume $V$ en $\\text{m}^3$ puis en $\\text{cm}^3$. 2. On immerge entièrement la boule dans l’eau douce ($\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$). Calculer la poussée d’Archimède $P_{A1}$ et l’indication $P_{\\text{app1}}$ du dynamomètre. 3. On immerge ensuite la même boule entièrement dans l’eau de mer du port de Dakar dont le dynamomètre indique alors $P_{\\text{app2}} = 13,54\\text{ N}$. Calculer la nouvelle poussée d’Archimède $P_{A2}$ et en déduire la masse volumique $\\rho_{\\text{mer}}$ de cette eau de mer en $\\text{kg/m}^3$. 4. Pourquoi un nageur flotte-t-il plus facilement dans l’eau de mer (et encore plus dans le Lac Rose) que dans l’eau douce ?",
+        "corrige_etapes": [
+          "1. Poids réel : $P = m \\cdot g = 1,56 \\times 10 = 15,6\\text{ N}$. Volume : $V = \\frac{m}{\\rho_a} = \\frac{1,56}{7800} = 2,0 \\times 10^{-4}\\text{ m}^3 = 200\\text{ cm}^3$.",
+          "2. Dans l’eau douce : $P_{A1} = \\rho_{\\text{eau}} \\cdot V \\cdot g = 1000 \\times 2,0 \\times 10^{-4} \\times 10 = 2,0\\text{ N}$. Indication du dynamomètre : $P_{\\text{app1}} = P - P_{A1} = 15,6 - 2,0 = 13,6\\text{ N}$.",
+          "3. Dans l’eau de mer : $P_{A2} = P - P_{\\text{app2}} = 15,6 - 13,54 = 2,06\\text{ N}$. Or $P_{A2} = \\rho_{\\text{mer}} \\cdot V \\cdot g$, donc $\\rho_{\\text{mer}} = \\frac{P_{A2}}{V \\cdot g} = \\frac{2,06}{2,0 \\times 10^{-4} \\times 10} = 1030\\text{ kg/m}^3$.",
+          "4. L’eau salée (eau de mer ou eau très salée du Lac Rose) a une masse volumique $\\rho$ supérieure à celle de l’eau douce. Pour un même volume immergé, la poussée d’Archimède $P_A = \\rho \\cdot V_i \\cdot g$ est donc plus grande, ce qui facilite la flottaison."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est l'unité légale du travail mécanique dans le Système International ?",
+        "question": "Combien de caractéristiques définissent entièrement une force $\\vec{F}$ ?",
         "options": [
-          "Le watt (W)",
-          "Le joule (J)",
-          "Le newton (N)",
-          "Le kilogramme (kg)"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le travail mécanique s'exprime en joules (J), qui correspond à des newtons multipliés par des mètres (N·m)."
-      },
-      {
-        "question": "Quel est le signe du travail d'une force qui s'oppose au déplacement d'un corps ?",
-        "options": [
-          "Positif",
-          "Nul",
-          "Négatif",
-          "Constant"
+          "Deux (direction et intensité)",
+          "Trois (direction, sens et intensité)",
+          "Quatre (point d’application, direction, sens et intensité)",
+          "Cinq (point, direction, sens, masse et volume)"
         ],
         "correctIndex": 2,
-        "explanation": "Une force qui s'oppose au mouvement (comme les frottements) effectue un travail résistant, donc négatif."
+        "explanation": "Une force est définie par 4 caractéristiques : son point d’application, sa direction (droite d’action), son sens et son intensité en newtons."
       },
       {
-        "question": "Quelle est la formule correcte pour calculer le travail du poids d'un corps en chute libre de hauteur h ?",
+        "question": "Quel appareil sert à mesurer l’intensité d’une force ?",
         "options": [
-          "W = F \\times d",
-          "W = m \\cdot g \\cdot h",
-          "W = \\frac{m \\cdot g}{h}",
-          "W = \\frac{1}{2} m v^2"
+          "Une balance de Roberval",
+          "Un dynamomètre",
+          "Un ampèremètre",
+          "Un thermomètre"
         ],
         "correctIndex": 1,
-        "explanation": "Le travail du poids lors d'une chute (descente) est positif et vaut W = m·g·h."
+        "explanation": "Le dynamomètre mesure l’intensité d’une force en newtons ($\\text{N}$)."
       },
       {
-        "question": "Si une force est perpendiculaire à la direction du déplacement, son travail vaut :",
+        "question": "Quelle force est une action mécanique à distance ?",
         "options": [
-          "Infini",
-          "1 J",
-          "Positif",
-          "0 J"
-        ],
-        "correctIndex": 3,
-        "explanation": "Une force perpendiculaire au déplacement ne fournit aucun travail ; son travail est nul (0 J)."
-      },
-      {
-        "question": "Quelle relation relie la puissance P, le travail W et la durée t ?",
-        "options": [
-          "P = W \\times t",
-          "P = \\frac{t}{W}",
-          "P = \\frac{W}{t}",
-          "P = W - t"
+          "La tension d’un fil",
+          "La réaction d’une table",
+          "Le poids d’un corps",
+          "La force de frottement d’un pneu"
         ],
         "correctIndex": 2,
-        "explanation": "La puissance mécanique est le rapport entre le travail fourni et la durée nécessaire pour l'accomplir : P = W / t."
+        "explanation": "Le poids est une force d’attraction gravitationnelle qui s’exerce à distance, sans contact matériel."
       },
       {
-        "question": "Quelle est l'unité de la puissance mécanique dans le SI ?",
+        "question": "Quel est le poids d’un élève de masse $m = 52\\text{ kg}$ dans un lieu où $g = 10\\text{ N/kg}$ ?",
         "options": [
-          "Le joule (J)",
-          "Le watt (W)",
-          "Le volt (V)",
-          "L'ampère (A)"
+          "$5,2\\text{ N}$",
+          "$52\\text{ N}$",
+          "$520\\text{ N}$",
+          "$5200\\text{ N}$"
         ],
-        "correctIndex": 1,
-        "explanation": "La puissance s'exprime en watts (W), équivalant à des joules par seconde (J/s)."
+        "correctIndex": 2,
+        "explanation": "$P = m \\cdot g = 52 \\times 10 = 520\\text{ N}$."
       },
       {
-        "question": "Un ascenseur monte une charge à vitesse constante. Le travail du poids de la charge est :",
+        "question": "Un ressort de raideur $k = 40\\text{ N/m}$ s’allonge de $\\Delta l = 10\\text{ cm}$. Quelle est l’intensité de sa tension $T$ ?",
         "options": [
-          "Moteur",
-          "Résistant",
-          "Nul",
-          "Indépendant de la hauteur"
+          "$400\\text{ N}$",
+          "$4\\text{ N}$",
+          "$0,4\\text{ N}$",
+          "$40\\text{ N}$"
         ],
         "correctIndex": 1,
-        "explanation": "Puisque la charge monte, le poids est dirigé vers le bas tandis que le déplacement est vers le haut : le travail du poids est résistant (négatif)."
+        "explanation": "On convertit $\\Delta l = 10\\text{ cm} = 0,10\\text{ m}$, puis $T = k \\cdot \\Delta l = 40 \\times 0,10 = 4\\text{ N}$."
+      },
+      {
+        "question": "Quel est le sens de la poussée d’Archimède exercée par un liquide sur un objet immergé ?",
+        "options": [
+          "Verticale, du haut vers le bas",
+          "Verticale, du bas vers le haut",
+          "Horizontale, vers la droite",
+          "Oblique vers le fond du récipient"
+        ],
+        "correctIndex": 1,
+        "explanation": "La poussée d’Archimède est toujours verticale et dirigée du bas vers le haut."
+      },
+      {
+        "question": "Un objet pèse $8\\text{ N}$ dans l’air et son poids apparent dans l’eau est de $5,5\\text{ N}$. Que vaut la poussée d’Archimède ?",
+        "options": [
+          "$13,5\\text{ N}$",
+          "$2,5\\text{ N}$",
+          "$5,5\\text{ N}$",
+          "$44\\text{ N}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P_A = P - P_{\\text{app}} = 8 - 5,5 = 2,5\\text{ N}$."
+      },
+      {
+        "question": "Quelle est la poussée d’Archimède subie par un objet de volume $V = 2\\text{ L}$ totalement immergé dans l’eau ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ N/kg}$) ?",
+        "options": [
+          "$2\\text{ N}$",
+          "$20\\text{ N}$",
+          "$200\\text{ N}$",
+          "$2000\\text{ N}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$V = 2\\text{ L} = 2 \\times 10^{-3}\\text{ m}^3$, donc $P_A = 1000 \\times 2 \\times 10^{-3} \\times 10 = 20\\text{ N}$."
+      },
+      {
+        "question": "Un solide homogène de masse volumique $\\rho_s$ flotte à la surface d’un liquide de masse volumique $\\rho_f$ lorsque :",
+        "options": [
+          "$\\rho_s > \\rho_f$",
+          "$\\rho_s < \\rho_f$",
+          "$\\rho_s = 2 \\cdot \\rho_f$",
+          "Son poids est supérieur à la poussée d’Archimède maximale"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un solide homogène flotte lorsque sa masse volumique est strictement inférieure à celle du liquide ($\\rho_s < \\rho_f$)."
+      },
+      {
+        "question": "Un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ est en équilibre si et seulement si :",
+        "options": [
+          "Les deux forces sont perpendiculaires et égales",
+          "Elles ont même droite d’action, même sens et même intensité",
+          "Elles ont même droite d’action, des sens opposés et même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$)",
+          "L’une des deux forces est toujours nulle"
+        ],
+        "correctIndex": 2,
+        "explanation": "À l’équilibre sous deux forces, $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$ : même droite d’action, sens opposés et même intensité."
+      },
+      {
+        "question": "Pour qu’un solide soumis à trois forces non parallèles soit en équilibre, comment doivent être leurs droites d’action ?",
+        "options": [
+          "Parallèles entre elles",
+          "Coplanaires et concourantes en un même point",
+          "Situées dans trois plans perpendiculaires",
+          "Aucune condition sur les droites d’action n’est nécessaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pour un équilibre à trois forces non parallèles, les forces doivent être coplanaires, concourantes en un même point et de somme vectorielle nulle."
+      },
+      {
+        "question": "Sur un dynamique graphique fermé représentant l’équilibre d’un solide soumis à trois forces $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$, quelle figure géométrique obtient-on ?",
+        "options": [
+          "Un cercle",
+          "Un triangle fermé",
+          "Deux segments parallèles",
+          "Un carré ouvert"
+        ],
+        "correctIndex": 1,
+        "explanation": "La condition $\\vec{P} + \\vec{T} + \\vec{R} = \\vec{0}$ se traduit graphiquement par un triangle fermé lorsque les trois vecteurs sont tracés bout à bout."
       }
     ],
     "fiche_memo": [
-      "Le travail d'une force constante colinéaire est W = F \\times d (W en J, F en N, d en m).",
-      "Le travail du poids est W = \\pm m \\cdot g \\cdot h (+ si le corps descend, - si le corps monte).",
-      "Travail moteur : W > 0 (la force aide le mouvement). Travail résistant : W < 0 (la force freine le mouvement).",
-      "Le travail du poids ne dépend pas de la trajectoire, mais uniquement de la dénivellation h.",
-      "La puissance moyenne est P = \\frac{W}{t} (P en W, W en J, t en s).",
-      "Pour un mouvement à vitesse constante, la puissance s'exprime aussi par P = F \\times v.",
-      "1 kilowatt (kW) equivaut à 1000 watts (W)."
+      "Une force $\\vec{F}$ a 4 caractéristiques : point d’application, direction, sens, intensité $F$ en newtons ($\\text{N}$).",
+      "Poids : $P = m \\cdot g$ ($m$ en $\\text{kg}$, $g \\approx 9,8$ ou $10\\text{ N/kg}$). Appliqué au centre de gravité $G$, vertical vers le bas.",
+      "Tension d’un ressort élastique : $T = k \\cdot \\Delta l = k \\cdot (l - l_0)$ ($k$ en $\\text{N/m}$, $\\Delta l$ en $\\text{m}$).",
+      "Réaction normale $\\vec{R}$ d’un support lisse : perpendiculaire au support, dirigée vers le solide.",
+      "Poussée d’Archimède : $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g = P - P_{\\text{app}}$ (verticale vers le haut).",
+      "Condition de flottaison : $\\rho_{\\text{solide}} < \\rho_{\\text{fluide}}$ ; à l’équilibre flottant, $P_A = P$.",
+      "Équilibre à 2 forces : même droite d’action, sens opposés, même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$).",
+      "Équilibre à 3 forces non parallèles : coplanaires, droites d’action concourantes, et $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ (triangle dynamique fermé)."
     ],
     "lexique": [
       {
-        "terme": "Travail mécanique",
-        "definition": "Grandeur physique traduisant l'effet d'une force dont le punto d'application se déplace. Exprimé en joules (J)."
+        "terme": "Force",
+        "definition": "Action mécanique exercée par un corps sur un autre, capable de le déformer, de le mettre en mouvement ou de modifier son mouvement."
       },
       {
-        "terme": "Force constante",
-        "definition": "Force dont la valeur, la direction et le sens restent inchangés au cours du temps et du mouvement."
+        "terme": "Dynamomètre",
+        "definition": "Instrument de mesure comportant un ressort étalonné permettant de mesurer l’intensité d’une force en newtons ($\\text{N}$)."
       },
       {
-        "terme": "Travail moteur",
-        "definition": "Travail d'une force dont le sens est le même que celui du déplacement (W > 0)."
+        "terme": "Poids ($\\vec{P}$)",
+        "definition": "Force d’attraction gravitationnelle exercée par la Terre sur tout corps possédant une masse ($P = m \\cdot g$)."
       },
       {
-        "terme": "Travail résistant",
-        "definition": "Travail d'une force s'opposant au sens du déplacement (W < 0)."
+        "terme": "Centre de gravité ($G$)",
+        "definition": "Point d’application du poids d’un solide ; pour un solide homogène et symétrique, il coïncide avec son centre géométrique."
       },
       {
-        "terme": "Puissance mécanique",
-        "definition": "Quantité de travail fourni par unité de temps. Exprimée en watts (W)."
+        "terme": "Constante de raideur ($k$)",
+        "definition": "Coefficient de proportionnalité reliant la tension d’un ressort à son allongement ($k = T / \\Delta l$), exprimé en $\\text{N/m}$."
       },
       {
-        "terme": "Poids",
-        "definition": "Force d'attraction gravitationnelle exercée par la Terre sur un corps, de formule P = m \\cdot g."
+        "terme": "Réaction d’un support ($\\vec{R}$)",
+        "definition": "Force de contact exercée par un support (table, sol, plan incliné) sur un solide qui repose dessus."
+      },
+      {
+        "terme": "Poussée d’Archimède ($\\vec{P}_A$)",
+        "definition": "Force verticale dirigée vers le haut exercée par un fluide sur tout corps qui y est immergé, égale au poids du volume de fluide déplacé."
+      },
+      {
+        "terme": "Poids apparent ($P_{\\text{app}}$)",
+        "definition": "Intensité indiquée par un dynamomètre lorsqu’un solide suspendu est immergé dans un fluide ($P_{\\text{app}} = P - P_A$)."
+      },
+      {
+        "terme": "Forces concourantes",
+        "definition": "Forces dont les droites d’action se coupent en un même point."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quelles sont les 4 caractéristiques d’une force $\\vec{F}$ ?",
+        "back": "1. Point d’application ; 2. Direction (droite d’action) ; 3. Sens ; 4. Intensité $F$ en newtons ($\\text{N}$)."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle formule relie le poids $P$ à la masse $m$ et quelles sont les unités SI ?",
+        "back": "$P = m \\cdot g$ avec $P$ en newtons ($\\text{N}$), $m$ en kilogrammes ($\\text{kg}$) et $g$ en $\\text{N/kg}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelles sont les deux formules permettant de calculer la poussée d’Archimède $P_A$ ?",
+        "back": "1. $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$ (poids du fluide déplacé). 2. $P_A = P - P_{\\text{app}}$ (différence entre poids réel et poids apparent)."
+      },
+      {
+        "tag": "Ressort",
+        "front": "Comment calcule-t-on la tension $T$ d’un ressort de raideur $k$ ?",
+        "back": "$T = k \\cdot \\Delta l = k \\cdot (l - l_0)$ avec $k$ en $\\text{N/m}$ et l’allongement $\\Delta l$ en mètres."
+      },
+      {
+        "tag": "Équilibre",
+        "front": "Quelle est la condition d’équilibre d’un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ ?",
+        "back": "Même droite d’action, sens opposés et même intensité : $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$ (soit $F_1 = F_2$)."
+      },
+      {
+        "tag": "Équilibre",
+        "front": "Quelles sont les conditions d’équilibre d’un solide soumis à trois forces non parallèles ?",
+        "back": "Les trois forces doivent être coplanaires, leurs droites d’action doivent être concourantes en un point, et $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ (triangle fermé)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
+    }
+  },
+  {
+    "id": "3eme-pc-04-travail-puissance",
+    "niveau": "3eme",
+    "serie": "Collège — BFEM",
+    "matiere": "physique-chimie",
+    "numero_chapitre": 4,
+    "titre_chapitre": "P4. Travail et puissance mécaniques",
+    "duree_heures": 4,
     "partie": "Partie 2 : Physique — Mécanique",
-    "resume_court": "Étude rigoureuse du travail d'une force constante, du travail du poids (moteur et résistant) et de la puissance mécanique, illustrée par des applications pratiques."
+    "resume_court": "Définition et calcul du travail mécanique d’une force constante en translation ($W = F \\cdot L$), travail moteur, résistant ou nul, travail du poids ($W(\\vec{P}) = \\pm mgh$), travail en rotation (treuil, poulie) et puissance mécanique ($\\mathcal{P} = W/t = F \\cdot v$).",
+    "objectifs_pedagogiques": [
+      "Calculer le travail mécanique $W = F \\cdot L$ d’une force constante colinéaire au déplacement et distinguer travail moteur, travail résistant et travail nul.",
+      "Calculer le travail du poids $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ et justifier son indépendance vis-à-vis du chemin suivi.",
+      "Calculer le travail d’une force de moment constant au cours d’un mouvement de rotation (treuil, manivelle, poulie).",
+      "Définir et calculer la puissance mécanique en translation ($\\mathcal{P} = \\frac{W}{t} = F \\cdot v$) et en rotation ($\\mathcal{P} = \\mathcal{M} \\cdot \\omega$).",
+      "Maîtriser les conversions d’unités de travail ($\\text{J}$, $\\text{kJ}$, $\\text{Wh}$, $\\text{kWh}$) et de puissance ($\\text{W}$, $\\text{kW}$, $\\text{MW}$, cheval-vapeur $\\text{ch}$)."
+    ],
+    "prerequis": [
+      "Notion de force, poids $P = m \\cdot g$ et représentation vectorielle d’une force.",
+      "Vitesse moyenne et uniforme $v = \\frac{d}{t}$ et conversion entre $\\text{km/h}$ et $\\text{m/s}$.",
+      "Périmètre d’un cercle ($2\\pi R$) et trigonométrie élémentaire dans le triangle rectangle ($\\sin \\alpha = h / L$)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un porteur tient une valise immobile à bout de bras pendant 3 minutes. Quel est le travail mécanique de la force qu’il exerce ?",
+        "options": [
+          "Très grand car il se fatigue",
+          "Nul ($W = 0\\text{ J}$) car il n’y a aucun déplacement",
+          "Égal au poids multiplié par 3 minutes",
+          "Toujours négatif"
+        ],
+        "correctIndex": 1,
+        "explanation": "En physique, une force ne travaille que si son point d’application se déplace ($L \\neq 0$). Si la valise reste immobile, $W = 0\\text{ J}$."
+      },
+      {
+        "question": "Quelle est l’unité légale du travail mécanique (et de l’énergie) dans le Système International ?",
+        "options": [
+          "Le newton ($\\text{N}$)",
+          "Le watt ($\\text{W}$)",
+          "Le joule ($\\text{J}$)",
+          "Le mètre par seconde ($\\text{m/s}$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le travail mécanique est un transfert d’énergie ; son unité légale est le joule ($\\text{J}$), avec $1\\text{ J} = 1\\text{ N} \\cdot \\text{m}$."
+      },
+      {
+        "question": "Comment convertit-on une vitesse exprimée en $\\text{km/h}$ en $\\text{m/s}$ ?",
+        "options": [
+          "En multipliant par $3,6$",
+          "En divisant par $3,6$",
+          "En divisant par $60$",
+          "En multipliant par $1000$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Puisque $1\\text{ km} = 1000\\text{ m}$ et $1\\text{ h} = 3600\\text{ s}$, on divise la vitesse en $\\text{km/h}$ par $3,6$ pour l’obtenir en $\\text{m/s}$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "1. Travail mécanique d’une force constante en translation",
+        "explication_complete": [
+          "En physique, une force $\\vec{F}$ effectue un travail mécanique lorsqu’elle provoque ou accompagne le déplacement de son point d’application d’un point $A$ à un point $B$ sur une distance $L = AB$. Contrairement au langage courant, un effort musculaire sans déplacement (tenir une charge immobile ou pousser un mur qui ne bouge pas) correspond à un travail mécanique rigoureusement nul.",
+          "Considérons une force constante $\\vec{F}$ (même direction, même sens, même intensité $F$) agissant sur un solide en translation rectiligne de longueur $L = AB$. Lorsque la force $\\vec{F}$ est colinéaire au déplacement (même direction) et de même sens que le mouvement, elle favorise le déplacement : son travail est dit moteur et est compté positivement : $W(\\vec{F}) = +F \\cdot L$. Par exemple, la force de traction d’un cheval tirant une charrette à Louga effectue un travail moteur.",
+          "Lorsque la force constante $\\vec{F}$ est colinéaire au déplacement mais de sens opposé au mouvement, elle s’oppose au déplacement : son travail est dit résistant et est compté négativement : $W(\\vec{F}) = -F \\cdot L$. C’est le cas des forces de frottement d’une route ou de l’air sur un véhicule, ou encore de la force de freinage. Enfin, lorsque la force $\\vec{F}$ est perpendiculaire à la direction du déplacement (comme la réaction normale $\\vec{R}_N$ d’une route horizontale ou le poids $\\vec{P}$ lors d’un trajet horizontal), son travail est nul : $W(\\vec{F}) = 0\\text{ J}$.",
+          "Dans le Système International (SI), le travail $W$ s’exprime en joules ($\\text{J}$), la force $F$ en newtons ($\\text{N}$) et la longueur du déplacement $L$ en mètres ($\\text{m}$). Un joule correspond au travail effectué par une force constante de $1\\text{ N}$ dont le point d’application se déplace de $1\\text{ m}$ dans sa propre direction ($1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$). On utilise souvent des multiples : le kilojoule ($1\\text{ kJ} = 10^3\\text{ J}$) et le mégajoule ($1\\text{ MJ} = 10^6\\text{ J}$)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Signe et formule du travail en translation rectiligne",
+            "contenu": "Pour une force constante $\\vec{F}$ lors d’un déplacement rectiligne de longueur $L$ : 1. Force dans le sens du mouvement (travail moteur) : $$W(\\vec{F}) = +F \\cdot L > 0$$ 2. Force en sens opposé au mouvement (travail résistant) : $$W(\\vec{F}) = -F \\cdot L < 0$$ 3. Force perpendiculaire au mouvement : $$W(\\vec{F}) = 0\\text{ J}$$ Unités SI : $F$ en $\\text{N}$, $L$ en $\\text{m}$, $W$ en $\\text{J}$."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Travail moteur et travail résistant sur une charrette",
+            "contenu": "Un charretier tire une charrette sur une route horizontale longue de $L = 250\\text{ m}$ avec une force horizontale constante $F = 180\\text{ N}$. Les frottements horizontaux s’opposent au mouvement avec une intensité $f = 50\\text{ N}$. Calculer le travail de $\\vec{F}$, celui de $\\vec{f}$ et celui du poids $\\vec{P}$.",
+            "conclusion": "Travail moteur de $\\vec{F}$ : $W(\\vec{F}) = +F \\cdot L = 180 \\times 250 = +45\\,000\\text{ J} = +45\\text{ kJ}$. Travail résistant de $\\vec{f}$ : $W(\\vec{f}) = -f \\cdot L = -50 \\times 250 = -12\\,500\\text{ J} = -12,5\\text{ kJ}$. Travail du poids $\\vec{P}$ : le déplacement étant horizontal et $\\vec{P}$ vertical ($\\vec{P} \\perp \\vec{AB}$), $W(\\vec{P}) = 0\\text{ J}$."
+          }
+        ],
+        "formules": [
+          "W(\\vec{F}) = F \\cdot L \\quad (\\text{moteur})",
+          "W(\\vec{F}) = -F \\cdot L \\quad (\\text{résistant})",
+          "W(\\vec{F}) = 0 \\quad (\\vec{F} \\perp \\text{déplacement})"
+        ]
+      },
+      {
+        "titre": "2. Travail du poids d’un corps",
+        "explication_complete": [
+          "Le poids $\\vec{P}$ d’un corps de masse $m$ est une force constante (verticale, dirigée vers le bas, d’intensité $P = m \\cdot g$). Lorsqu’un corps se déplace d’un point de départ $A$ (d’altitude $z_A$) à un point d’arrivée $B$ (d’altitude $z_B$), on note $h = |z_A - z_B|$ la dénivellation (différence d’altitude verticale entre le départ et l’arrivée).",
+          "Une propriété fondamentale du poids est que son travail ne dépend pas du chemin suivi (ligne droite, escalier, rampe inclinée ou virages en lacets), mais uniquement de la masse $m$ du corps, de l’intensité de la pesanteur $g$ et de la dénivellation verticale $h$ entre le point de départ et le point d’arrivée.",
+          "Lorsque le corps descend (le point d’arrivée est plus bas que le point de départ), le poids aide le mouvement : son travail est moteur (positif) et vaut $W(\\vec{P}) = +P \\cdot h = +m \\cdot g \\cdot h$. Lorsque le corps monte (comme un élève qui grimpe un escalier ou un seau d’eau tiré d’un puits), le poids s’oppose au mouvement : son travail est résistant (négatif) et vaut $W(\\vec{P}) = -P \\cdot h = -m \\cdot g \\cdot h$. Enfin, sur un trajet horizontal ($h = 0$), le travail du poids est nul.",
+          "Sur un plan incliné de longueur $L$ faisant un angle $\\alpha$ avec l’horizontale, la dénivellation verticale $h$ est reliée à la longueur $L$ par la relation trigonométrique $h = L \\cdot \\sin \\alpha$. Par conséquent, le travail du poids le long du plan incliné s’écrit $W(\\vec{P}) = \\pm m \\cdot g \\cdot L \\cdot \\sin \\alpha$. Par exemple, si un camion monte une côte de $L = 200\\text{ m}$ inclinée à $30^{\\circ}$ ($\\sin 30^{\\circ} = 0,5$), son altitude augmente de $h = 200 \\times 0,5 = 100\\text{ m}$."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Travail du poids et indépendance du chemin suivi",
+            "contenu": "Le travail du poids d’un corps de masse $m$ entre deux points de dénivellation verticale $h$ ne dépend pas du chemin suivi : $$W(\\vec{P}) = +m \\cdot g \\cdot h \\quad (\\text{descente, moteur})$$ $$W(\\vec{P}) = -m \\cdot g \\cdot h \\quad (\\text{montée, résistant})$$ Sur un plan incliné de longueur $L$ et d’angle $\\alpha$ : $h = L \\cdot \\sin \\alpha$."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre la longueur $L$ de la pente et la hauteur $h$",
+            "contenu": "Dans la formule $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$, $h$ est TOUJOURS la hauteur verticale (dénivellation), jamais la distance parcourue le long de la rampe inclinée ! Si l’énoncé donne la longueur $L$ et l’angle $\\alpha$, il faut impérativement calculer d’abord $h = L \\cdot \\sin \\alpha$."
+          }
+        ],
+        "formules": [
+          "W(\\vec{P}) = \\pm m \\cdot g \\cdot h",
+          "h = L \\cdot \\sin \\alpha"
+        ]
+      },
+      {
+        "titre": "3. Travail mécanique en rotation (treuil, manivelle, poulie)",
+        "explication_complete": [
+          "De nombreuses machines simples utilisées au quotidien au Sénégal fonctionnent par rotation autour d’un axe fixe : le treuil d’un puits dans un village du Sine-Saloum, le pédalier d’un vélo, la manivelle d’un moulin à mil ou une poulie de chantier. Lorsqu’une force $\\vec{F}$ d’intensité constante reste constamment tangente à la trajectoire circulaire de rayon $R$ (c’est-à-dire perpendiculaire au bras de levier $R$), elle exerce un moment constant par rapport à l’axe de rotation, défini par $\\mathcal{M} = F \\cdot R$ (en $\\text{N}\\cdot\\text{m}$).",
+          "Lorsque le point d’application de cette force effectue $n$ tours complets autour de l’axe, la distance circulaire parcourue vaut $L = n \\times (2\\pi R) = 2\\pi \\cdot R \\cdot n$. Le travail effectué par la force $\\vec{F}$ au cours de ces $n$ tours s’écrit alors : $W(\\vec{F}) = F \\cdot L = F \\cdot 2\\pi R n$.",
+          "Comme le produit $F \\cdot R$ représente le moment $\\mathcal{M}$ de la force et que l’angle total de rotation exprimé en radians vaut $\\theta = 2\\pi n$, on obtient la formule générale du travail d’une force de moment constant en rotation : $W = \\mathcal{M} \\cdot \\theta = \\mathcal{M} \\cdot 2\\pi n$. Cette relation s’applique également au travail d’un couple de forces de moment constant $\\mathcal{M}$.",
+          "Dans le cas d’un treuil idéal (sans frottements) servant à remonter un seau d’eau de poids $P$ à vitesse constante, le tambour sur lequel s’enroule la corde a un rayon $r$ tandis que la manivelle a un bras de levier $R > r$. Lorsque l’utilisateur fait $n$ tours de manivelle, la corde s’enroule sur une longueur $h = 2\\pi r n$. Le principe de conservation du travail ($W_{\\text{moteur}} = |W_{\\text{résistant}}|$) donne $F \\cdot 2\\pi R n = P \\cdot 2\\pi r n$, d’où $F \\cdot R = P \\cdot r$, soit $F = P \\cdot \\frac{r}{R}$. Comme $r < R$, la force $F$ à exercer est plus petite que le poids $P$ : le treuil réduit l’effort à fournir, sans toutefois diminuer le travail total !"
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Travail en rotation et équilibre d’un treuil idéal",
+            "contenu": "Pour une force tangentielle constante $F$ agissant à la distance $R$ de l’axe pendant $n$ tours : $$\\mathcal{M} = F \\cdot R \\quad ; \\quad W = F \\cdot 2\\pi R n = \\mathcal{M} \\cdot 2\\pi n$$ Pour un treuil sans frottement (tambour de rayon $r$, manivelle de rayon $R$) remontant une charge $P$ à vitesse constante : $$F \\cdot R = P \\cdot r$$"
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Remontée d’un seau d’eau à l’aide d’un treuil",
+            "contenu": "Un treuil sans frottement possède un tambour de rayon $r = 10\\text{ cm}$ et une manivelle de longueur $R = 40\\text{ cm}$. On remonte un seau d’eau de masse $m = 16\\text{ kg}$ ($g = 10\\text{ N/kg}$) d’un puits profond de $h = 12,56\\text{ m}$ ($\\pi \\approx 3,14$). Calculer la force $F$ exercée sur la manivelle et le nombre de tours $n$.",
+            "conclusion": "1. Poids du seau : $P = m \\cdot g = 16 \\times 10 = 160\\text{ N}$. 2. Relation du treuil : $F = P \\cdot \\frac{r}{R} = 160 \\times \\frac{10}{40} = 40\\text{ N}$ (effort divisé par 4). 3. En un tour, la corde monte de $2\\pi r = 2 \\times 3,14 \\times 0,10 = 0,628\\text{ m}$. Nombre de tours : $n = \\frac{h}{2\\pi r} = \\frac{12,56}{0,628} = 20\\text{ tours}$."
+          }
+        ],
+        "formules": [
+          "\\mathcal{M} = F \\cdot R",
+          "W = \\mathcal{M} \\cdot \\theta = 2\\pi n \\cdot \\mathcal{M} = 2\\pi n \\cdot F \\cdot R",
+          "F \\cdot R = P \\cdot r \\quad (\\text{treuil idéal})"
+        ]
+      },
+      {
+        "titre": "4. Puissance mécanique et unités usuelles",
+        "explication_complete": [
+          "Pour comparer l’efficacité de deux machines (ou de deux moteurs) qui fournissent le même travail mécanique, il faut tenir compte de la durée $t$ nécessaire à l’exécution de ce travail. Une grue capable de hisser une charge de $500\\text{ kg}$ à $10\\text{ m}$ en $5\\text{ s}$ est beaucoup plus puissante qu’un ouvrier qui mettrait $5\\text{ min}$ pour accomplir exactement le même travail.",
+          "La puissance mécanique moyenne $\\mathcal{P}$ d’une force (ou d’une machine) est égale au quotient du travail $W$ effectué par la durée $t$ mise pour l’accomplir : $\\mathcal{P} = \\frac{W}{t}$. Dans le Système International, le travail $W$ s’exprime en joules ($\\text{J}$), la durée $t$ en secondes ($\\text{s}$) et la puissance $\\mathcal{P}$ en watts ($\\text{W}$), avec $1\\text{ W} = 1\\text{ J/s}$. On utilise couramment le kilowatt ($1\\text{ kW} = 10^3\\text{ W}$), le mégawatt ($1\\text{ MW} = 10^6\\text{ W}$) et, pour les moteurs automobiles ou agricoles, le cheval-vapeur ($1\\text{ ch} = 736\\text{ W}$).",
+          "Lorsqu’un solide se déplace en translation rectiligne uniforme à la vitesse constante $v = \\frac{L}{t}$ sous l’action d’une force constante colinéaire $F$, la puissance mécanique se réécrit : $\\mathcal{P} = \\frac{F \\cdot L}{t} = F \\cdot v$ (avec $F$ en $\\text{N}$ et $v$ obligatoirement en $\\text{m/s}$). De manière analogue, pour un solide en rotation uniforme à la fréquence de rotation $N$ (en tours par seconde, $\\text{tr/s}$), on a $\\mathcal{P} = \\frac{2\\pi n \\cdot \\mathcal{M}}{t} = 2\\pi N \\cdot \\mathcal{M} = \\mathcal{M} \\cdot \\omega$, où $\\omega = 2\\pi N$ est la vitesse angulaire en $\\text{rad/s}$.",
+          "De la relation $W = \\mathcal{P} \\cdot t$ découlent des unités pratiques d’énergie très utilisées sur les factures SENELEC : le wattheure ($1\\text{ Wh} = 1\\text{ W} \\times 3600\\text{ s} = 3600\\text{ J}$) et le kilowattheure ($1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3,6 \\times 10^6\\text{ J}$). Enfin, dans une machine réelle soumise à des frottements, le travail utile $W_u$ récupéré est toujours inférieur au travail moteur fourni $W_m$ ; on définit le rendement $\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m} < 1$ (souvent exprimé en pourcentage)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Formules de la puissance mécanique et conversions clés",
+            "contenu": "Puissance moyenne : $$\\mathcal{P} = \\frac{W}{t}$$ En translation uniforme : $$\\mathcal{P} = F \\cdot v \\quad (v \\text{ en m/s})$$ En rotation uniforme : $$\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N \\quad (N \\text{ en tr/s})$$ Conversions : $1\\text{ kW} = 1000\\text{ W}$ ; $1\\text{ ch} = 736\\text{ W}$ ; $1\\text{ Wh} = 3600\\text{ J}$ ; $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Pièges classiques sur les unités de temps et de vitesse",
+            "contenu": "Dans $\\mathcal{P} = \\frac{W}{t}$, le temps $t$ doit être en secondes (si $t$ est en minutes, multiplier par $60$). Dans $\\mathcal{P} = F \\cdot v$, la vitesse $v$ doit être en $\\text{m/s}$ (diviser par $3,6$ si elle est en $\\text{km/h}$). Dans $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N$, $N$ doit être en $\\text{tr/s}$ (diviser par $60$ si elle est en $\\text{tr/min}$)."
+          }
+        ],
+        "formules": [
+          "\\mathcal{P} = \\frac{W}{t}",
+          "\\mathcal{P} = F \\cdot v",
+          "\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = \\mathcal{M} \\cdot \\omega",
+          "\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Travail et puissance d’une grue au port de Dakar",
+        "enonce": "Une grue du port autonome de Dakar soulève verticalement à vitesse constante un conteneur de masse $m = 2,4\\text{ tonnes}$ sur une hauteur $h = 15\\text{ m}$ en une durée $t = 20\\text{ s}$. On prend $g = 10\\text{ N/kg}$. 1. Convertir la masse en kilogrammes et calculer le poids $P$ du conteneur. 2. Calculer le travail du poids $W(\\vec{P})$ au cours de cette montée et préciser s’il est moteur ou résistant. 3. Calculer le travail utile $W_u$ fourni par le câble de la grue. 4. Calculer la puissance utile $\\mathcal{P}_u$ développée par la grue en watts, en kilowatts et en chevaux-vapeur ($1\\text{ ch} = 736\\text{ W}$).",
+        "corrige_etapes": [
+          "1. Conversion : $m = 2,4\\text{ t} = 2400\\text{ kg}$. Poids : $P = m \\cdot g = 2400 \\times 10 = 24\\,000\\text{ N}$.",
+          "2. Comme le conteneur monte, le poids s’oppose au déplacement (travail résistant) : $W(\\vec{P}) = -m \\cdot g \\cdot h = -24\\,000 \\times 15 = -360\\,000\\text{ J} = -360\\text{ kJ}$.",
+          "3. À vitesse constante, la tension du câble compense le poids ($T = P = 24\\,000\\text{ N}$) et est dirigée dans le sens du mouvement : $W_u = +T \\cdot h = +360\\,000\\text{ J} = +360\\text{ kJ}$.",
+          "4. Puissance utile : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{360\\,000}{20} = 18\\,000\\text{ W} = 18\\text{ kW}$. En chevaux-vapeur : $\\mathcal{P}_u = \\frac{18\\,000}{736} \\approx 24,46\\text{ ch}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Puissance de traction du TER Dakar–Diamniadio",
+        "enonce": "Le Train Express Régional (TER) circule sur un tronçon rectiligne et horizontal à la vitesse constante $v = 108\\text{ km/h}$. La force de traction constante développée par ses moteurs électriques vaut $F = 25\\text{ kN}$. 1. Convertir la vitesse $v$ en $\\text{m/s}$ et la force $F$ en newtons. 2. Calculer la puissance mécanique $\\mathcal{P}$ développée par la force de traction en watts puis en mégawatts. 3. Quel est le travail effectué par cette force de traction sur une distance de $L = 6\\text{ km}$ ? 4. Quelle est la valeur du travail du poids du train sur ce tronçon horizontal ?",
+        "corrige_etapes": [
+          "1. Conversions : $v = \\frac{108}{3,6} = 30\\text{ m/s}$ et $F = 25\\text{ kN} = 25\\,000\\text{ N}$.",
+          "2. Puissance mécanique : $\\mathcal{P} = F \\cdot v = 25\\,000 \\times 30 = 750\\,000\\text{ W} = 750\\text{ kW} = 0,75\\text{ MW}$.",
+          "3. Travail sur $L = 6\\text{ km} = 6000\\text{ m}$ : $W(\\vec{F}) = F \\cdot L = 25\\,000 \\times 6000 = 1,5 \\times 10^8\\text{ J} = 150\\text{ MJ}$.",
+          "4. Le tronçon étant horizontal, la dénivellation est nulle ($h = 0$) et le poids est perpendiculaire au déplacement : $W(\\vec{P}) = 0\\text{ J}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "type": "Approfondissement",
+        "titre": "Montée d’un véhicule sur une côte inclinée",
+        "enonce": "Un camion de livraison de masse totale $m = 4\\text{ tonnes}$ gravit à la vitesse constante $v = 36\\text{ km/h}$ une côte rectiligne de longueur $L = 500\\text{ m}$ inclinée d’un angle $\\alpha$ tel que $\\sin \\alpha = 0,08$. L’ensemble des forces de frottement équivaut à une force constante $f = 800\\text{ N}$ opposée au mouvement. On prend $g = 10\\text{ N/kg}$. 1. Calculer la dénivellation verticale $h$ gravie par le camion. 2. Calculer le travail du poids $W(\\vec{P})$ et le travail des frottements $W(\\vec{f})$. 3. À vitesse constante, la somme des travaux des forces appliquées est nulle ($W(\\vec{F}_m) + W(\\vec{P}) + W(\\vec{f}) = 0$). En déduire le travail $W(\\vec{F}_m)$ de la force motrice, puis son intensité $F_m$. 4. Calculer la puissance développée par le moteur en $\\text{kW}$.",
+        "corrige_etapes": [
+          "1. Dénivellation verticale : $h = L \\cdot \\sin \\alpha = 500 \\times 0,08 = 40\\text{ m}$.",
+          "2. Masse : $m = 4000\\text{ kg}$. Travail résistant du poids : $W(\\vec{P}) = -m \\cdot g \\cdot h = -4000 \\times 10 \\times 40 = -1\\,600\\,000\\text{ J} = -1,6\\text{ MJ}$. Travail résistant des frottements : $W(\\vec{f}) = -f \\cdot L = -800 \\times 500 = -400\\,000\\text{ J} = -0,4\\text{ MJ}$.",
+          "3. Travail moteur : $W(\\vec{F}_m) = -W(\\vec{P}) - W(\\vec{f}) = 1\\,600\\,000 + 400\\,000 = +2\\,000\\,000\\text{ J} = +2,0\\text{ MJ}$. Intensité de la force motrice : $F_m = \\frac{W(\\vec{F}_m)}{L} = \\frac{2\\,000\\,000}{500} = 4000\\text{ N}$.",
+          "4. Conversion de la vitesse : $v = \\frac{36}{3,6} = 10\\text{ m/s}$. Puissance motrice : $\\mathcal{P}_m = F_m \\cdot v = 4000 \\times 10 = 40\\,000\\text{ W} = 40\\text{ kW}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Puissance d’un moteur de moulin à mil en rotation",
+        "enonce": "Dans un village près de Diourbel, le moteur d’un moulin à mil entraîne une poulie de rayon $R = 15\\text{ cm}$ à la fréquence de rotation constante $N = 600\\text{ tr/min}$. La courroie exerce sur la jante de la poulie une force tangentielle constante d’intensité $F = 200\\text{ N}$. On prend $\\pi \\approx 3,14$. 1. Calculer le moment $\\mathcal{M}$ de cette force par rapport à l’axe de rotation. 2. Convertir la fréquence de rotation $N$ en tours par seconde ($\\text{tr/s}$). 3. Calculer la puissance mécanique $\\mathcal{P}$ transmise à la poulie en watts et en kilowatts. 4. Calculer le travail mécanique fourni par la courroie en $10\\text{ minutes}$ de fonctionnement, en joules puis en kilowattheures ($\\text{kWh}$).",
+        "corrige_etapes": [
+          "1. Conversion : $R = 15\\text{ cm} = 0,15\\text{ m}$. Moment de la force : $\\mathcal{M} = F \\cdot R = 200 \\times 0,15 = 30\\text{ N}\\cdot\\text{m}$.",
+          "2. Fréquence de rotation en $\\text{tr/s}$ : $N = \\frac{600}{60} = 10\\text{ tr/s}$.",
+          "3. Puissance mécanique en rotation : $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = 30 \\times 2 \\times 3,14 \\times 10 = 1884\\text{ W} = 1,884\\text{ kW}$.",
+          "4. Durée : $t = 10\\text{ min} = 600\\text{ s}$. Travail fourni : $W = \\mathcal{P} \\cdot t = 1884 \\times 600 = 1\\,130\\,400\\text{ J} \\approx 1,13\\text{ MJ}$. En kilowattheures : $W = \\frac{1\\,130\\,400}{3,6 \\times 10^6} = 0,314\\text{ kWh}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Pompage d’eau d’un puits par treuil et rendement",
+        "enonce": "Dans une exploitation maraîchère des Niayes, un cultivateur utilise un treuil pour remonter un seau rempli d’eau de masse totale $m = 20\\text{ kg}$ d’un puits de profondeur $h = 18,84\\text{ m}$ en une durée $t = 30\\text{ s}$. Le tambour du treuil a un rayon $r = 15\\text{ cm}$ et la manivelle a une longueur $R = 50\\text{ cm}$. On donne $g = 10\\text{ N/kg}$ et $\\pi \\approx 3,14$. 1. Calculer le poids $P$ du seau plein et le travail utile $W_u$ nécessaire pour le remonter de la profondeur $h$. 2. Calculer la puissance utile $\\mathcal{P}_u$ développée. 3. Combien de tours $n$ de manivelle le cultivateur doit-il effectuer pour remonter le seau ? 4. En raison des frottements sur l’axe du treuil, le cultivateur exerce en réalité une force tangentielle constante $F = 75\\text{ N}$ perpendiculaire à la manivelle. Calculer le travail moteur $W_m$ réellement fourni par le cultivateur. 5. En déduire le rendement $\\eta$ de ce treuil en pourcentage.",
+        "corrige_etapes": [
+          "1. Poids du seau : $P = m \\cdot g = 20 \\times 10 = 200\\text{ N}$. Travail utile pour vaincre le poids : $W_u = P \\cdot h = 200 \\times 18,84 = 3768\\text{ J}$.",
+          "2. Puissance utile : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{3768}{30} = 125,6\\text{ W}$.",
+          "3. Longueur de corde enroulée en un tour de tambour : $l_1 = 2\\pi r = 2 \\times 3,14 \\times 0,15 = 0,942\\text{ m}$. Nombre de tours : $n = \\frac{h}{l_1} = \\frac{18,84}{0,942} = 20\\text{ tours}$.",
+          "4. Travail moteur réellement fourni par la main sur la manivelle ($R = 0,50\\text{ m}$) : $W_m = F \\cdot 2\\pi R n = 75 \\times 2 \\times 3,14 \\times 0,50 \\times 20 = 4710\\text{ J}$.",
+          "5. Rendement du treuil : $\\eta = \\frac{W_u}{W_m} = \\frac{3768}{4710} = 0,80$, soit $\\eta = 80\\%$. (Les $20\\%$ restants sont dissipés en chaleur par les frottements)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Motopompe agricole dans la vallée du fleuve Sénégal",
+        "enonce": "Une motopompe thermique puise de l’eau dans le fleuve Sénégal pour irriguer une rizière à Richard-Toll. Elle élève un volume d’eau $V = 18\\text{ m}^3$ par heure d’une hauteur verticale $h = 12\\text{ m}$. On donne la masse volumique de l’eau $\\rho = 1000\\text{ kg/m}^3$ et $g = 10\\text{ N/kg}$. 1. Calculer la masse $m$ et le poids $P$ de l’eau pompée en une heure. 2. Calculer le travail utile $W_u$ accompli par la motopompe en une heure (en joules puis en $\\text{kWh}$). 3. Calculer la puissance utile $\\mathcal{P}_u$ de la motopompe en watts. 4. Sachant que le moteur thermique de la motopompe fournit une puissance mécanique de $\\mathcal{P}_m = 1,2\\text{ kW}$, calculer le rendement $\\eta$ de la pompe. 5. Quelle quantité d’énergie (en $\\text{kJ}$) est perdue par frottements en une heure de fonctionnement ?",
+        "corrige_etapes": [
+          "1. Masse d’eau pompée en $1\\text{ h}$ : $m = \\rho \\cdot V = 1000 \\times 18 = 18\\,000\\text{ kg}$. Poids de cette eau : $P = m \\cdot g = 18\\,000 \\times 10 = 180\\,000\\text{ N}$.",
+          "2. Travail utile en $1\\text{ h}$ : $W_u = P \\cdot h = 180\\,000 \\times 12 = 2\\,160\\,000\\text{ J} = 2160\\text{ kJ}$. En $\\text{kWh}$ : $W_u = \\frac{2\\,160\\,000}{3,6 \\times 10^6} = 0,60\\text{ kWh}$.",
+          "3. Puissance utile ($1\\text{ h} = 3600\\text{ s}$) : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{2\\,160\\,000}{3600} = 600\\text{ W} = 0,6\\text{ kW}$.",
+          "4. Rendement de la pompe : $\\eta = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m} = \\frac{600}{1200} = 0,50$, soit $50\\%$.",
+          "5. Travail fourni par le moteur en $1\\text{ h}$ : $W_m = \\mathcal{P}_m \\cdot t = 1200 \\times 3600 = 4\\,320\\,000\\text{ J} = 4320\\text{ kJ}$. Énergie perdue : $W_{\\text{perdue}} = W_m - W_u = 4320 - 2160 = 2160\\text{ kJ}$."
+        ],
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quand le travail d’une force constante $\\vec{F}$ est-il qualifié de moteur ?",
+        "options": [
+          "Lorsque la force est perpendiculaire au déplacement",
+          "Lorsque la force s’oppose au déplacement",
+          "Lorsque la force agit dans le sens du déplacement ($W > 0$)",
+          "Lorsque le solide reste immobile"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un travail est moteur ($W > 0$) lorsque la force favorise le mouvement en agissant dans le sens du déplacement."
+      },
+      {
+        "question": "Une force horizontale de $50\\text{ N}$ déplace une caisse de $8\\text{ m}$ dans le même sens. Quel est son travail ?",
+        "options": [
+          "$58\\text{ J}$",
+          "$400\\text{ J}$",
+          "$-400\\text{ J}$",
+          "$6,25\\text{ J}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le travail est moteur : $W = +F \\cdot L = 50 \\times 8 = +400\\text{ J}$."
+      },
+      {
+        "question": "Une force de frottement constante de $15\\text{ N}$ s’oppose au déplacement d’un chariot sur $20\\text{ m}$. Que vaut son travail ?",
+        "options": [
+          "$+300\\text{ J}$",
+          "$0\\text{ J}$",
+          "$-300\\text{ J}$",
+          "$-35\\text{ J}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les frottements s’opposent au mouvement : leur travail est résistant, $W = -f \\cdot L = -15 \\times 20 = -300\\text{ J}$."
+      },
+      {
+        "question": "De quoi dépend le travail du poids d’un corps se déplaçant d’un point $A$ à un point $B$ ?",
+        "options": [
+          "De la longueur exacte du chemin sinueux parcouru",
+          "Uniquement de la masse $m$, de $g$ et de la dénivellation verticale $h$ entre $A$ et $B$",
+          "De la vitesse du corps",
+          "De la durée du trajet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le travail du poids ($W = \\pm mgh$) est indépendant du chemin suivi : il ne dépend que de $m$, $g$ et la différence d’altitude $h$."
+      },
+      {
+        "question": "Un fruit de masse $m = 200\\text{ g}$ tombe verticalement d’un manguier de hauteur $h = 5\\text{ m}$ ($g = 10\\text{ N/kg}$). Que vaut le travail de son poids ?",
+        "options": [
+          "$-10\\text{ J}$",
+          "$+10\\text{ J}$",
+          "$+1000\\text{ J}$",
+          "$+10\\,000\\text{ J}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conversion : $m = 0,2\\text{ kg}$. Le fruit descend (travail moteur) : $W(\\vec{P}) = +0,2 \\times 10 \\times 5 = +10\\text{ J}$."
+      },
+      {
+        "question": "Quelle est l’unité légale de la puissance mécanique dans le Système International ?",
+        "options": [
+          "Le joule ($\\text{J}$)",
+          "Le newton ($\\text{N}$)",
+          "Le watt ($\\text{W}$)",
+          "Le kilowattheure ($\\text{kWh}$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "La puissance s’exprime en watts ($\\text{W}$), avec $1\\text{ W} = 1\\text{ J/s}$. Le kilowattheure est une unité d’énergie/travail."
+      },
+      {
+        "question": "Une machine effectue un travail de $12\\,000\\text{ J}$ en $1\\text{ minute}$. Quelle est sa puissance moyenne ?",
+        "options": [
+          "$12\\,000\\text{ W}$",
+          "$200\\text{ W}$",
+          "$720\\,000\\text{ W}$",
+          "$20\\text{ W}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$t = 1\\text{ min} = 60\\text{ s}$, donc $\\mathcal{P} = \\frac{W}{t} = \\frac{12\\,000}{60} = 200\\text{ W}$."
+      },
+      {
+        "question": "Quelle est la relation entre la puissance $\\mathcal{P}$, une force constante $F$ et la vitesse uniforme $v$ en translation ?",
+        "options": [
+          "$\\mathcal{P} = \\frac{F}{v}$",
+          "$\\mathcal{P} = F \\cdot v$",
+          "$\\mathcal{P} = F + v$",
+          "$\\mathcal{P} = \\frac{v}{F}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "En translation uniforme, $\\mathcal{P} = \\frac{F \\cdot L}{t} = F \\cdot v$ (avec $v$ en $\\text{m/s}$)."
+      },
+      {
+        "question": "Combien de joules vaut $1\\text{ kilowattheure}$ ($1\\text{ kWh}$) ?",
+        "options": [
+          "$1000\\text{ J}$",
+          "$3600\\text{ J}$",
+          "$3,6 \\times 10^6\\text{ J}$",
+          "$736\\text{ J}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3\\,600\\,000\\text{ J} = 3,6 \\times 10^6\\text{ J}$."
+      },
+      {
+        "question": "Un moteur automobile développe une puissance de $50\\text{ ch}$. À combien de watts cela correspond-il ($1\\text{ ch} = 736\\text{ W}$) ?",
+        "options": [
+          "$3680\\text{ W}$",
+          "$36\\,800\\text{ W}$",
+          "$14,72\\text{ W}$",
+          "$786\\text{ W}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\mathcal{P} = 50 \\times 736 = 36\\,800\\text{ W} = 36,8\\text{ kW}$."
+      },
+      {
+        "question": "Quelle est l’expression du travail $W$ d’une force de moment constant $\\mathcal{M}$ pendant $n$ tours complets ?",
+        "options": [
+          "$W = \\mathcal{M} \\cdot n$",
+          "$W = 2\\pi n \\cdot \\mathcal{M}$",
+          "$W = \\frac{\\mathcal{M}}{2\\pi n}$",
+          "$W = \\pi R^2 \\cdot \\mathcal{M}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’angle de rotation pour $n$ tours est $\\theta = 2\\pi n$ radians, d’où $W = \\mathcal{M} \\cdot \\theta = 2\\pi n \\cdot \\mathcal{M}$."
+      },
+      {
+        "question": "Une grue fournit un travail moteur de $50\\text{ kJ}$ pour produire un travail utile de $40\\text{ kJ}$. Quel est son rendement ?",
+        "options": [
+          "$125\\%$",
+          "$80\\%$",
+          "$20\\%$",
+          "$90\\%$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\eta = \\frac{W_u}{W_m} = \\frac{40}{50} = 0,80 = 80\\%$."
+      }
+    ],
+    "fiche_memo": [
+      "Travail en translation rectiligne : $W(\\vec{F}) = +F \\cdot L$ (moteur), $-F \\cdot L$ (résistant), $0$ si $\\vec{F} \\perp$ déplacement.",
+      "Travail du poids : $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ ($+$ en descente, $-$ en montée), indépendant du chemin suivi.",
+      "Sur un plan incliné de longueur $L$ et d’angle $\\alpha$ : $h = L \\cdot \\sin \\alpha$.",
+      "Moment d’une force tangentielle : $\\mathcal{M} = F \\cdot R$ (en $\\text{N}\\cdot\\text{m}$). Travail sur $n$ tours : $W = 2\\pi n \\cdot \\mathcal{M} = 2\\pi n \\cdot F \\cdot R$.",
+      "Treuil idéal (sans frottement) : $F \\cdot R = P \\cdot r$ ($R$ rayon de manivelle, $r$ rayon du tambour).",
+      "Puissance moyenne : $\\mathcal{P} = \\frac{W}{t}$ (en watts $\\text{W}$). En translation uniforme : $\\mathcal{P} = F \\cdot v$ ($v$ en $\\text{m/s}$).",
+      "Puissance en rotation uniforme : $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = \\mathcal{M} \\cdot \\omega$ ($N$ en $\\text{tr/s}$).",
+      "Conversions clés : $1\\text{ ch} = 736\\text{ W}$ ; $1\\text{ Wh} = 3600\\text{ J}$ ; $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$ ; rendement $\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}$."
+    ],
+    "lexique": [
+      {
+        "terme": "Travail mécanique ($W$)",
+        "definition": "Énergie transférée à un solide par une force dont le point d’application se déplace, exprimée en joules ($\\text{J}$)."
+      },
+      {
+        "terme": "Travail moteur",
+        "definition": "Travail compté positivement ($W > 0$) lorsque la force agit dans le sens du déplacement et favorise le mouvement."
+      },
+      {
+        "terme": "Travail résistant",
+        "definition": "Travail compté négativement ($W < 0$) lorsque la force agit en sens opposé au déplacement et freine le mouvement."
+      },
+      {
+        "terme": "Dénivellation ($h$)",
+        "definition": "Différence d’altitude verticale entre la position de départ et la position d’arrivée d’un corps."
+      },
+      {
+        "terme": "Moment d’une force ($\\mathcal{M}$)",
+        "definition": "Grandeur traduisant l’efficacité d’une force à faire tourner un solide autour d’un axe fixe ($\\mathcal{M} = F \\cdot R$ en $\\text{N}\\cdot\\text{m}$)."
+      },
+      {
+        "terme": "Puissance mécanique ($\\mathcal{P}$)",
+        "definition": "Travail effectué par unité de temps ($\\mathcal{P} = W / t$), exprimée en watts ($\\text{W}$)."
+      },
+      {
+        "terme": "Cheval-vapeur ($\\text{ch}$)",
+        "definition": "Unité usuelle de puissance utilisée pour les moteurs thermiques : $1\\text{ ch} = 736\\text{ W}$."
+      },
+      {
+        "terme": "Kilowattheure ($\\text{kWh}$)",
+        "definition": "Unité pratique d’énergie égale au travail fourni pendant une heure par une puissance de $1\\text{ kW}$ ($3,6 \\times 10^6\\text{ J}$)."
+      },
+      {
+        "terme": "Rendement ($\\eta$)",
+        "definition": "Rapport sans unité (souvent en pourcentage) entre le travail (ou la puissance) utile et le travail (ou la puissance) moteur fourni."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on le travail d’une force constante colinéaire au déplacement ?",
+        "back": "$W = +F \\cdot L$ si la force est dans le sens du mouvement (moteur), $W = -F \\cdot L$ si elle est en sens opposé (résistant), avec $F$ en $\\text{N}$, $L$ en $\\text{m}$, $W$ en $\\text{J}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle est la formule du travail du poids et de quoi dépend-il ?",
+        "back": "$W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ ($+$ à la descente, $-$ à la montée). Il est indépendant du chemin suivi."
+      },
+      {
+        "tag": "Rotation",
+        "front": "Quelle est la formule du travail d’une force tangentielle $F$ sur un rayon $R$ pendant $n$ tours ?",
+        "back": "$W = 2\\pi n \\cdot F \\cdot R = 2\\pi n \\cdot \\mathcal{M}$ où $\\mathcal{M} = F \\cdot R$ est le moment de la force."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelles sont les deux formules de la puissance mécanique en translation ?",
+        "back": "$\\mathcal{P} = \\frac{W}{t}$ (avec $W$ en $\\text{J}$, $t$ en $\\text{s}$) et $\\mathcal{P} = F \\cdot v$ (avec $F$ en $\\text{N}$, $v$ en $\\text{m/s}$)."
+      },
+      {
+        "tag": "Conversions",
+        "front": "Combien valent $1\\text{ ch}$ en watts et $1\\text{ kWh}$ en joules ?",
+        "back": "$1\\text{ ch} = 736\\text{ W}$ et $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$ ($1\\text{ Wh} = 3600\\text{ J}$)."
+      },
+      {
+        "tag": "Machine",
+        "front": "Comment définit-on le rendement $\\eta$ d’une machine mécanique ?",
+        "back": "$\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}$ (toujours inférieur à $1$ ou $100\\%$ à cause des frottements)."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    }
   },
   {
     "id": "3eme-pc-05-electrisation-courant",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 5,
     "titre_chapitre": "P5. Électrisation par frottement, le courant électrique",
     "duree_heures": 4,
+    "partie": "Partie 3 : Physique — Électricité",
+    "resume_court": "Phénomènes d’électrisation (frottement, contact, influence), deux espèces de charges électriques, interprétation électronique ($e = 1,6 \\times 10^{-19}\\text{ C}$), nature du courant électrique dans les métaux et les électrolytes, sens conventionnel contre sens des électrons, quantité d’électricité et intensité ($Q = I \\cdot t = n \\cdot e$).",
     "objectifs_pedagogiques": [
-      "Expliquer l'électrisation par frottement par un transfert d'électrons.",
-      "Distinguer sens conventionnel du courant et sens réel des électrons dans les métaux.",
-      "Appliquer la formule Q = I * t pour calculer la quantité d'électricité.",
-      "Appliquer les lois des nœuds et des mailles dans les circuits électriques."
+      "Décrire les trois modes d’électrisation d’un corps (par frottement, par contact et par influence) et énoncer les lois d’attraction et de répulsion électrostatiques.",
+      "Expliquer l’électrisation par un transfert d’électrons et calculer une charge électrique $q = \\pm n \\cdot e$.",
+      "Expliquer la nature du courant électrique dans les conducteurs métalliques (déplacement d’électrons libres) et dans les électrolytes (double migration d’ions).",
+      "Distinguer le sens conventionnel du courant électrique du sens réel de déplacement des électrons à l’extérieur d’un générateur.",
+      "Appliquer la relation $Q = I \\cdot t = n \\cdot e$, mesurer une intensité à l’ampèremètre et utiliser les lois des intensités (unicité en série, loi des nœuds)."
     ],
     "prerequis": [
-      "Notions de base sur les circuits électriques en classe de 4ème (générateur, récepteur, interrupteur).",
-      "Structure de l'atome (noyau et électrons) vue en chimie.",
-      "Utilisation des appareils de mesure (ampèremètre, voltmètre)."
+      "Circuit électrique simple (générateur, lampe, interrupteur, fils de connexion) et distinction entre conducteurs et isolants.",
+      "Branchement en série et branchement en dérivation (parallèle).",
+      "Écriture scientifique et calcul avec les puissances de dix ($10^{-19}$, $10^{18}$, etc.)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que se passe-t-il lorsqu’on approche une règle en plastique frottée sur un chiffon sec de petits bouts de papier ?",
+        "options": [
+          "Les bouts de papier sont repoussés immédiatement",
+          "Les bouts de papier sont attirés par la règle",
+          "La règle devient chaude et fond",
+          "Rien ne se passe jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Frottée sur un tissu sec, la règle en plastique s’électrise et attire des corps légers neutres comme de petits morceaux de papier."
+      },
+      {
+        "question": "Comment branche-t-on un ampèremètre dans un circuit pour mesurer l’intensité du courant ?",
+        "options": [
+          "En dérivation aux bornes de la pile",
+          "En série dans la branche traversée par le courant à mesurer",
+          "Sans le relier au circuit",
+          "Uniquement sur la borne négative"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un ampèremètre se branche toujours en série dans le circuit, le courant entrant par sa borne $+$ (ou $\\text{A/mA}$) et sortant par sa borne $\\text{COM}$."
+      },
+      {
+        "question": "Quelle est l’unité légale de l’intensité du courant électrique ?",
+        "options": [
+          "Le volt ($\\text{V}$)",
+          "L’ohm ($\\Omega$)",
+          "L’ampère ($\\text{A}$)",
+          "Le watt ($\\text{W}$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’intensité du courant électrique se mesure en ampères, de symbole $\\text{A}$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Électrisation par frottement et structure électrique de la matière",
+        "titre": "1. Modes d’électrisation et deux espèces d’électricité",
         "explication_complete": [
-          "L'électrisation est un phénomène physique par lequel un corps acquiert des propriétés électriques, le plus souvent suite à un frottement. Par exemple, si l'on frotte une règle en plastique ou un stylo à bille contre un tissu en laine ou contre des cheveux secs, ce stylo attire de petits morceaux de papier. Ce phénomène, observé dès l'Antiquité avec l'ambre, trouve sa pleine explication dans la structure microscopique de la matière.",
-          "Tout corps est constitué d'atomes. Un atome est formé d'un noyau central chargé positivement et d'électrons en mouvement autour de ce noyau, porteurs d'une charge électrique élémentaire négative. Dans les conditions ordinaires, un atome est électriquement neutre car il possède autant de charges positives dans son noyau que d'électrons autour.",
-          "Lorsque l'on frotte deux corps de natures différentes, les forces de frottement arrachent des électrons à l'un des matériaux pour les transférer sur l'autre. Le corps qui cède des électrons se retrouve en défaut d'électrons : il possède plus de charges positives que de charges négatives, il est chargé positivement. Le corps qui reçoit les électrons se trouve en excès d'électrons : il est chargé négativement.",
-          "Il existe ainsi deux espèces d'électricité : l'électricité positive et l'électricité négative. Deux corps portant des charges de même signe se repoussent, tandis que deux corps portant des charges de signes contraires s'attirent."
+          "Un corps est dit électrisé lorsqu’il acquiert la propriété d’attirer des objets très légers (petits morceaux de papier, moelle de sureau, cheveux) sans les toucher. On distingue trois modes principaux d’électrisation : l’électrisation par frottement (en frottant vigoureusement une règle en PVC, une baguette d’ébonite ou de verre avec un chiffon sec en laine ou en soie), l’électrisation par contact (lorsqu’un corps déjà électrisé touche un corps neutre, lui cédant une partie de sa charge) et l’électrisation par influence (lorsqu’un corps chargé approché sans contact d’un conducteur neutre provoque une séparation locale des charges à l’intérieur de ce conducteur).",
+          "Des expériences simples menées avec un pendule électrostatique (petite boule légère recouverte d’aluminium suspendue à un fil isolant) et deux baguettes électrisées montrent qu’il existe exactement deux espèces d’électricité, appelées par convention électricité positive ($+$) et électricité négative ($-$).",
+          "Par convention historique : une baguette de verre frottée avec un tissu de soie (ou de laine) porte une charge positive ($+$) ; une baguette d’ébonite ou une règle en plastique (PVC) frottée avec une peau de chat ou de la laine porte une charge négative ($-$). L’expérience met en évidence la loi fondamentale des interactions électrostatiques : deux corps portant des charges de même signe se repoussent ($+$ repousse $+$ ; $-$ repousse $-$), tandis que deux corps portant des charges de signes contraires s’attirent ($+$ attire $-$).",
+          "Un électroscope à feuilles d’or (ou d’aluminium) permet de détecter si un corps est électrisé : lorsqu’on touche le plateau métallique supérieur avec une baguette chargée, les charges se répartissent jusqu’aux deux fines feuilles métalliques qui, portant désormais des charges de même signe, s’écartent l’une de l’autre par répulsion. Enfin, si l’on tient une tige métallique à la main et qu’on la frotte, les charges s’écoulent immédiatement à travers le corps humain (conducteur) vers la Terre : pour électriser un conducteur, il faut le tenir par un manche isolant."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Loi des interactions électriques",
-            "contenu": "Des charges de même signe se repoussent (répulsion), tandis que des charges de signes contraires s'attirent (attraction)."
+            "titre": "Conventions de signes et loi des interactions électrostatiques",
+            "contenu": "1. Verre frotté sur de la laine/soie $\\rightarrow$ charge positive ($+$). 2. Ébonite ou PVC frotté sur de la laine/peau de chat $\\rightarrow$ charge négative ($-$). 3. Interactions : deux charges de même signe se repoussent ; deux charges de signes contraires s’attirent."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Frottement d'une baguette en verre et d'une règle en plastique",
-            "contenu": "Une baguette en verre frottée avec de la soie cède des électrons à la soie : le verre devient chargé positivement. En revanche, une règle en plastique frottée avec de la laine arrache des électrons à la laine : le plastique devient chargé négativement."
+            "titre": "Interprétation du comportement d’un pendule électrostatique",
+            "contenu": "On approche une baguette en PVC frottée d’une boule de pendule électrostatique neutre. Décrire et expliquer ce qui se passe avant puis après le contact.",
+            "conclusion": "1. Avant le contact : la baguette négative attire la boule neutre par influence (les charges positives de la boule se rapprochent de la baguette). 2. Au contact : la boule se charge par contact et acquiert une charge de même signe (négative) que la baguette. 3. Après le contact : la baguette et la boule portant toutes deux des charges négatives, elles se repoussent vivement."
+          }
+        ],
+        "formules": [
+          "(+) \\longleftrightarrow (-) : \\text{attraction}",
+          "(+) \\longleftarrow \\longrightarrow (+) \\quad \\text{et} \\quad (-) \\longleftarrow \\longrightarrow (-) : \\text{répulsion}"
+        ]
+      },
+      {
+        "titre": "2. Interprétation électronique de l’électrisation",
+        "explication_complete": [
+          "Toute matière est constituée d’atomes. Un atome est composé d’un noyau central chargé positivement (contenant des protons positifs et des neutrons neutres) autour duquel gravitent des électrons chargés négativement. À l’état normal, un atome possède autant de charges positives dans son noyau que d’électrons autour : il est électriquement neutre.",
+          "L’électron porte la plus petite charge électrique libre existant dans la nature, appelée charge élémentaire et notée $e$. Sa valeur absolue est $e = 1,6 \\times 10^{-19}\\text{ C}$ (coulombs). La charge d’un électron est donc $q_{e^-} = -e = -1,6 \\times 10^{-19}\\text{ C}$, et celle d’un proton est $q_{p^+} = +e = +1,6 \\times 10^{-19}\\text{ C}$.",
+          "Les noyaux des atomes étant solidement liés dans la matière solide, l’électrisation d’un corps ne résulte JAMAIS d’un déplacement de protons, mais uniquement d’un transfert d’électrons entre deux corps. Un corps qui gagne $n$ électrons présente un excès d’électrons : il se charge négativement, avec une charge totale $q = -n \\cdot e$. Inversement, un corps qui perd $n$ électrons présente un défaut d’électrons : il se charge positivement, avec une charge totale $q = +n \\cdot e$.",
+          "Ainsi, lorsqu’on frotte une baguette d’ébonite avec un chiffon de laine, des électrons sont arrachés à la laine et transférés sur l’ébonite : l’ébonite (excès d’électrons) devient négative et la laine (défaut d’électrons) devient positive. Lorsqu’on frotte une baguette de verre avec un chiffon, des électrons passent du verre vers le chiffon : le verre (défaut d’électrons) devient positif et le chiffon devient négatif. La charge électrique totale du système isolé (baguette + chiffon) reste toujours conservée."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Quantification de la charge électrique",
+            "contenu": "Charge élémentaire : $$e = 1,6 \\times 10^{-19}\\text{ C}$$ Corps ayant gagné $n$ électrons (excès) : $$q = -n \\cdot e < 0$$ Corps ayant perdu $n$ électrons (défaut) : $$q = +n \\cdot e > 0$$ Dans tous les cas, le nombre d’électrons transférés vaut $n = \\frac{|q|}{e}$."
           },
           {
             "type": "ATTENTION",
-            "titre": "Ce qui se déplace",
-            "contenu": "Seuls les électrons (particules périphériques légères) sont mobiles et peuvent être transférés lors d'une électrisation par frottement. Les protons, situés au cœur du noyau atomique, ne bougent jamais."
+            "titre": "Les protons ne se déplacent jamais lors d’une électrisation",
+            "contenu": "Ne jamais écrire qu’un corps positif « a gagné des protons » ! Un corps est chargé positivement parce qu’il a PERDU des électrons (défaut d’électrons). Seuls les électrons sont transférés d’un solide à un autre."
           }
         ],
         "formules": [
-          "q_e = -1{,}6 \\times 10^{-19} \\text{ C}"
+          "e = 1,6 \\times 10^{-19}\\text{ C}",
+          "q = \\pm n \\cdot e",
+          "n = \\frac{|q|}{e}"
         ]
       },
       {
-        "titre": "2. Nature du courant électrique et quantité d'électricité",
+        "titre": "3. Nature du courant électrique et sens de circulation",
         "explication_complete": [
-          "Dans les métaux solides (comme le cuivre ou l'aluminium utilisés dans les installations électriques des habitations à Dakar ou à Thiès), les atomes libèrent un ou plusieurs électrons de leur couche externe qui deviennent libres. Ces électrons libres se déplacent de manière désordonnée dans tout le réseau cristallin du métal en l'absence de générateur.",
-          "Lorsqu'on branche un générateur (pile, accumulateur), celui-ci crée une différence de potentiel (tension) entre ses bornes. Il impose un champ électrique qui force l'ensemble des électrons libres à dériver collectivement. Ce mouvement d'ensemble ordonné des électrons libres constitue le courant électrique dans les métaux.",
-          "Par convention historique, fixée par le physicien Benjamin Franklin avant la découverte de l'électron, on a décrété que le courant électrique circule de la borne positive (+) vers la borne négative (-) du générateur. C'est le sens conventionnel du courant. Or, les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative : le sens réel du déplacement des électrons est donc strictement opposé au sens conventionnel, c'est-à-dire de la borne (-) vers la borne (+).",
-          "La quantité d'électricité $Q$ (ou charge électrique) transportée à travers une section de conducteur pendant un intervalle de temps $\\Delta t$ est proportionnelle à l'intensité du courant $I$ qui traverse ce conducteur."
+          "Un courant électrique est un déplacement ordonné (mouvement d’ensemble) de porteurs de charges électriques dans un circuit conducteur fermé contenant un générateur. La nature de ces porteurs de charges dépend du milieu traversé par le courant.",
+          "Dans les conducteurs métalliques (fils de cuivre, d’aluminium, de fer) et le graphite, certains électrons périphériques des atomes sont très faiblement liés au noyau : ce sont les électrons libres. En l’absence de générateur, ces électrons libres s’agitent de façon désordonnée en tous sens (courant nul). Dès que le circuit est fermé avec un générateur (pile, batterie, prise SENELEC), le générateur impose un mouvement d’ensemble ordonné aux électrons libres : ils circulent de la borne négative ($-$) vers la borne positive ($+$) à l’extérieur du générateur.",
+          "Dans les solutions aqueuses conductrices appelées électrolytes (eau salée, solution de sulfate de cuivre, solution d’acide chlorhydrique ou de soude), il n’y a pas d’électrons libres : les porteurs de charges sont des ions (atomes ou groupes d’atomes ayant perdu ou gagné un ou plusieurs électrons). Lorsqu’on plonge deux électrodes reliées à un générateur dans un électrolyte, le courant électrique correspond à une double migration en sens inverses : les cations (ions positifs, ex. $\\text{Cu}^{2+}$, $\\text{Na}^+$) se déplacent vers la cathode (électrode reliée à la borne $-$), tandis que les anions (ions négatifs, ex. $\\text{SO}_4^{2-}$, $\\text{Cl}^-$) se déplacent vers l’anode (électrode reliée à la borne $+$).",
+          "Bien avant la découverte de l’électron (1897), les physiciens avaient fixé par convention le sens du courant électrique : à l’extérieur d’un générateur, le sens conventionnel du courant électrique va toujours de la borne positive ($+$) vers la borne négative ($-$). Dans un conducteur métallique, le sens réel de déplacement des électrons est donc toujours OPPOSE au sens conventionnel du courant électrique."
         ],
         "encadres": [
           {
-            "type": "METHODE",
-            "titre": "Calcul de la quantité d'électricité",
-            "contenu": "Pour calculer la quantité d'électricité $Q$ en coulombs (C), on utilise la formule $$Q = I \\times t$$ où $I$ est l'intensité du courant en ampères (A) et $t$ la durée en secondes (s)."
+            "type": "REGLE",
+            "titre": "Sens conventionnel du courant vs sens des électrons",
+            "contenu": "À l’extérieur du générateur : 1. Sens conventionnel du courant électrique : de la borne $+$ vers la borne $-$. 2. Sens de déplacement réel des électrons dans les métaux : de la borne $-$ vers la borne $+$. 3. Dans un électrolyte : les cations ($+$) vont dans le sens conventionnel (vers la cathode $-$), et les anions ($-$) en sens inverse (vers l’anode $+$)."
           },
           {
-            "type": "REGLE",
-            "titre": "Sens du courant vs Sens des électrons",
-            "contenu": "Le sens conventionnel va de (+) vers (-). Le sens réel des électrons va de (-) vers (+)."
+            "type": "ATTENTION",
+            "titre": "Distinguer isolants, métaux et électrolytes",
+            "contenu": "Un liquide pur comme l’eau distillée, l’huile ou l’eau sucrée ne contient pas d’ions mobiles : c’est un isolant électrique. Pour qu’une solution aqueuse conduise le courant, elle doit contenir des ions (solution ionique / électrolyte)."
           }
         ],
         "formules": [
-          "Q = I \\cdot t",
-          "I = \\frac{Q}{t}"
+          "\\text{Sens conventionnel : } (+) \\longrightarrow (-)",
+          "\\text{Sens des électrons : } (-) \\longrightarrow (+)"
         ]
       },
       {
-        "titre": "3. Lois de l'intensité et de la tension (Nœuds et Mailles)",
+        "titre": "4. Quantité d’électricité, intensité du courant et lois des circuits",
         "explication_complete": [
-          "Pour analyser un circuit électrique complexe, on utilise des lois fondamentales concernant l'intensité du courant et la tension électrique. Un nœud est un point d'un circuit électrique où convergent au moins trois fils conducteurs. Une maille est un chemin fermé constitué d'une succession de branches d'un circuit.",
-          "La loi des nœuds (première loi de Kirchhoff) exprime la conservation de la charge électrique : dans un circuit en régime stationnaire, la somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités des courants qui en repartent. Mathématiquement, $\\sum I_{\\text{arrivant}} = \\sum I_{\\text{repartant}}$.",
-          "Dans un circuit en série (qui ne comporte qu'une seule maille), l'intensité du courant est la même en tout point : c'est la loi d'unicité de l'intensité. Pour les tensions, la loi d'additivité des tensions (loi des mailles) stipule que dans une maille fermée, la tension aux bornes du générateur est égale à la somme des tensions aux bornes de tous les récepteurs branchés en série.",
-          "Dans un circuit en dérivation, la tension est la même aux bornes de chaque branche (loi d'unicité de la tension) et l'intensité dans la branche principale est la somme des intensités dans les branches dérivées (loi d'additivité des intensités)."
+          "L’intensité $I$ d’un courant continu mesure le débit de charges électriques traversant une section droite d’un conducteur par unité de temps. Si une quantité d’électricité (charge totale) $Q$, exprimée en coulombs ($\\text{C}$), traverse une section du fil pendant une durée $t$, exprimée en secondes ($\\text{s}$), alors l’intensité $I$ exprimée en ampères ($\\text{A}$) vaut $I = \\frac{Q}{t}$, ce qui s’écrit aussi $Q = I \\cdot t$.",
+          "Comme cette quantité d’électricité $Q$ correspond au passage de $n$ électrons portant chacun la charge élémentaire $e = 1,6 \\times 10^{-19}\\text{ C}$, on obtient la double relation fondamentale du programme de 3ème : $Q = I \\cdot t = n \\cdot e$. Cette formule permet de calculer le nombre considérable d’électrons qui traversent un fil en quelques secondes. Pour les batteries (téléphones, voitures, panneaux solaires), la quantité d’électricité s’exprime souvent en ampères-heures ($\\text{Ah}$) ou milliampères-heures ($\\text{mAh}$), avec $1\\text{ Ah} = 1\\text{ A} \\times 3600\\text{ s} = 3600\\text{ C}$.",
+          "On mesure l’intensité $I$ avec un ampèremètre branché en série dans la branche étudiée. Sur un ampèremètre à aiguille possédant un calibre $C$, un nombre total de divisions $N$ et une lecture $n$ divisions, l’intensité mesurée vaut $I = \\frac{C \\times n}{N}$. Il faut toujours choisir le calibre immédiatement supérieur à l’intensité à mesurer pour obtenir la meilleure précision sans détériorer l’appareil.",
+          "Enfin, deux lois régissent les intensités dans un circuit électrique en régime continu. Dans un circuit en série (une seule boucle sans embranchement), l’intensité du courant est la même en tout point du circuit : $I_1 = I_2 = I_3$ (loi d’unicité de l’intensité). Dans un circuit comportant des dérivations, en tout nœud (point de jonction d’au moins trois fils), la somme des intensités des courants qui arrivent au nœud est égale à la somme des intensités des courants qui en repartent : $\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$ (loi des nœuds)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Loi des nœuds",
-            "contenu": "Somme des courants entrants = Somme des courants sortants."
+            "titre": "Quantité d’électricité, ampèremètre et loi des nœuds",
+            "contenu": "Double relation fondamentale : $$Q = I \\cdot t = n \\cdot e$$ avec $Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$ et $e = 1,6 \\times 10^{-19}\\text{ C}$. Lecture sur ampèremètre à aiguille : $$I = \\frac{C \\times n}{N}$$ Loi des nœuds : $$\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$$"
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Application de la loi des nœuds",
-            "contenu": "Soit un nœud où arrivent deux courants de $I_1 = 2\\text{ A}$ et $I_2 = 1{,}5\\text{ A}$ et d'où part un courant $I_3$. On a $I_3 = I_1 + I_2 = 2 + 1{,}5 = 3{,}5\\text{ A}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Unités et conversions",
-            "contenu": "Veillez toujours à convertir le temps en secondes (s) et l'intensité en ampères (A) avant d'appliquer la formule $Q = I \\cdot t$."
+            "titre": "Nombre d’électrons traversant une lampe en 2 minutes",
+            "contenu": "Une lampe de poche est traversée par un courant continu d’intensité $I = 400\\text{ mA}$ pendant $t = 2\\text{ min}$. Calculer la quantité d’électricité $Q$ et le nombre $n$ d’électrons ayant traversé le filament.",
+            "conclusion": "1. Conversions SI : $I = 400\\text{ mA} = 0,4\\text{ A}$ et $t = 2\\text{ min} = 120\\text{ s}$. 2. Quantité d’électricité : $Q = I \\cdot t = 0,4 \\times 120 = 48\\text{ C}$. 3. Nombre d’électrons : $n = \\frac{Q}{e} = \\frac{48}{1,6 \\times 10^{-19}} = 3,0 \\times 10^{20}\\text{ électrons}$."
           }
         ],
         "formules": [
-          "\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}",
-          "U_{\\text{gen}} = U_1 + U_2 + \\dots"
+          "Q = I \\cdot t = n \\cdot e",
+          "1\\text{ Ah} = 3600\\text{ C}",
+          "I = \\frac{C \\times n}{N}",
+          "\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}"
         ]
       }
     ],
@@ -16001,287 +16847,462 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de charge dans un atelier à Dakar",
-        "enonce": "Un technicien répare une machine à coudre à Dakar. Le moteur de la machine est traversé par un courant d'intensité constante $I = 1{,}5\\text{ A}$ pendant une durée de 20 minutes. Calcule la quantité d'électricité $Q$ ayant traversé une section du fil conducteur pendant ce laps de temps.",
+        "titre": "Transfert d’électrons lors d’une électrisation par frottement",
+        "enonce": "On frotte une baguette d’ébonite avec un morceau de laine sèche. La baguette acquiert une charge électrique $q = -4,8 \\times 10^{-9}\\text{ C}$. On donne la charge élémentaire $e = 1,6 \\times 10^{-19}\\text{ C}$. 1. La baguette d’ébonite présente-t-elle un excès ou un défaut d’électrons ? Justifier. 2. Calculer le nombre $n$ d’électrons transférés au cours du frottement. 3. Préciser le sens du transfert d’électrons (de la laine vers l’ébonite ou de l’ébonite vers la laine). 4. Quelle est la charge électrique $q'$ portée par le morceau de laine après le frottement ?",
         "corrige_etapes": [
-          "1. Identifier les grandeurs données : $I = 1{,}5\\text{ A}$ et $t = 20\\text{ min}$.",
-          "2. Convertir la durée en secondes : $t = 20 \\times 60 = 1200\\text{ s}$.",
-          "3. Rappeler la formule de la quantité d'électricité : $Q = I \\times t$.",
-          "4. Effectuer l'application numérique : $Q = 1{,}5 \\times 1200 = 1800\\text{ C}$.",
-          "5. Conclure : La quantité d'électricité est de 1800 coulombs."
+          "1. La charge $q$ est négative ($q < 0$). Comme les électrons sont chargés négativement, la baguette d’ébonite présente un excès d’électrons.",
+          "2. Nombre d’électrons transférés : $n = \\frac{|q|}{e} = \\frac{4,8 \\times 10^{-9}}{1,6 \\times 10^{-19}} = 3,0 \\times 10^{10}\\text{ électrons}$.",
+          "3. Les électrons ont été arrachés au morceau de laine et transférés vers la baguette d’ébonite.",
+          "4. Par conservation de la charge électrique du système (laine + ébonite), le morceau de laine ayant perdu $3,0 \\times 10^{10}$ électrons porte une charge opposée : $q' = +4,8 \\times 10^{-9}\\text{ C}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Nombre d'électrons transportés",
-        "enonce": "Sachant que la charge élémentaire d'un électron est $e = 1{,}6 \\times 10^{-19}\\text{ C}$, détermine le nombre d'électrons $N$ qui ont traversé le fil de l'exercice précédent pour fournir la quantité d'électricité de $1800\\text{ C}$.",
+        "titre": "Lecture d’un ampèremètre à aiguille et quantité d’électricité",
+        "enonce": "Au laboratoire du CEM de Thiès, un élève mesure l’intensité du courant continu traversant un petit moteur à l’aide d’un ampèremètre analogique réglé sur le calibre $C = 500\\text{ mA}$. Le cadran comporte $N = 100\\text{ divisions}$ et l’aiguille s’immobilise sur la graduation $n = 64\\text{ divisions}$. 1. Calculer l’intensité $I$ du courant en milliampères puis en ampères. 2. Le moteur fonctionne pendant une durée $t = 5\\text{ minutes}$. Calculer la quantité d’électricité $Q$ qui le traverse en coulombs. 3. Quel est le nombre $n_e$ d’électrons ayant traversé le moteur pendant cette durée ($e = 1,6 \\times 10^{-19}\\text{ C}$) ?",
         "corrige_etapes": [
-          "1. Rappeler la relation entre la charge totale $Q$, le nombre d'électrons $N$ et la charge élémentaire $e$ : $Q = N \\times e$.",
-          "2. Isoler le nombre d'électrons : $N = \\frac{Q}{e}$.",
-          "3. Remplacer par les valeurs numériques : $N = \\frac{1800}{1{,}6 \\times 10^{-19}}$.",
-          "4. Calculer le résultat : $N = 1{,}125 \\times 10^{22}$ électrons.",
-          "5. Conclure : Environ $1{,}125 \\times 10^{22}$ électrons ont circulé dans le circuit."
+          "1. Intensité mesurée : $I = \\frac{C \\times n}{N} = \\frac{500 \\times 64}{100} = 320\\text{ mA} = 0,32\\text{ A}$.",
+          "2. Conversion de la durée : $t = 5\\text{ min} = 5 \\times 60 = 300\\text{ s}$. Quantité d’électricité : $Q = I \\cdot t = 0,32 \\times 300 = 96\\text{ C}$.",
+          "3. Nombre d’électrons : $n_e = \\frac{Q}{e} = \\frac{96}{1,6 \\times 10^{-19}} = 6,0 \\times 10^{20}\\text{ électrons}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Analyse d'un nœud dans un circuit à Saint-Louis",
-        "enonce": "Dans une installation électrique domestique à Saint-Louis, un nœud $N$ relie quatre conducteurs. Le courant $I_1$ de $3\\text{ A}$ arrive au nœud. Le courant $I_2$ de $1{,}2\\text{ A}$ arrive également au nœud. Un troisième courant $I_3$ de $2\\text{ A}$ quitte le nœud. Détermine l'intensité et le sens du quatrième courant $I_4$ qui quitte ou arrive au nœud.",
+        "titre": "Interactions entre trois pendules électrostatiques",
+        "enonce": "On dispose de trois petites boules légères électrisées $A$, $B$ et $C$ suspendues à des fils isolants. On approche une baguette de verre frottée sur de la soie près de la boule $A$ et on observe une répulsion. Ensuite, on constate que $A$ attire $B$, et que $B$ repousse $C$. 1. Quel est le signe de la charge portée par la baguette de verre frottée ? 2. Déterminer, en justifiant chaque étape, le signe de la charge portée par chacune des boules $A$, $B$ et $C$. 3. Quelle interaction observe-t-on si l’on approche directement $A$ de $C$ ? 4. Sachant que la boule $A$ porte une charge $|q_A| = 3,2 \\times 10^{-10}\\text{ C}$, indiquer si elle a gagné ou perdu des électrons et calculer leur nombre.",
         "corrige_etapes": [
-          "1. Appliquer la loi des nœuds : la somme des courants entrants est égale à la somme des courants sortants.",
-          "2. Poser l'équation en supposant que $I_4$ quitte le nœud : $I_1 + I_2 = I_3 + I_4$.",
-          "3. Remplacer par les valeurs connues : $3 + 1{,}2 = 2 + I_4$.",
-          "4. Résoudre l'équation : $4{,}2 = 2 + I_4 \\implies I_4 = 4{,}2 - 2 = 2{,}2\\text{ A}$.",
-          "5. Conclure : Le courant $I_4$ a une intensité de $2{,}2\\text{ A}$ et quitte le nœud."
+          "1. Par convention, une baguette de verre frottée sur de la soie porte une charge positive ($+$).",
+          "2. La baguette ($+$) repousse $A$ : deux charges qui se repoussent sont de même signe, donc $A$ est chargée positivement ($+$). $A$ ($+$) attire $B$ : deux charges qui s’attirent sont de signes contraires, donc $B$ est chargée négativement ($-$). $B$ ($-$) repousse $C$ : donc $C$ est de même signe que $B$, soit négative ($-$).",
+          "3. $A$ étant positive ($+$) et $C$ négative ($-$), elles portent des charges de signes contraires : $A$ et $C$ s’attirent.",
+          "4. Comme $A$ est chargée positivement ($q_A = +3,2 \\times 10^{-10}\\text{ C}$), elle a perdu des électrons (défaut d’électrons). Leur nombre vaut $n = \\frac{3,2 \\times 10^{-10}}{1,6 \\times 10^{-19}} = 2,0 \\times 10^9\\text{ électrons}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma représentant un point central N avec quatre flèches : deux flèches entrantes I1 et I2, et deux flèches sortantes I3 et I4."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Vérification des lois des circuits au BFEM",
-        "enonce": "Un montage en série comporte un générateur de tension $U_G = 12\\text{ V}$, une lampe $L_1$ aux bornes de laquelle la tension vaut $U_1 = 4{,}5\\text{ V}$ et un moteur électrique $M$. 1. Calcule la tension $U_2$ aux bornes du moteur en appliquant la loi des mailles. 2. Si l'intensité mesurée dans le circuit est $I = 250\\text{ mA}$, calcule la charge électrique qui traverse le moteur en 1 heure.",
+        "type": "Approfondissement",
+        "titre": "Application de la loi des nœuds dans un circuit mixte",
+        "enonce": "Un circuit électrique alimenté par une batterie de $12\\text{ V}$ comporte un générateur débitant un courant principal d’intensité $I = 1,8\\text{ A}$ qui traverse d’abord une lampe $L_1$, puis arrive à un nœud $A$ où le circuit se divise en trois branches dérivées contenant respectivement les lampes $L_2$, $L_3$ et $L_4$. Les intensités dans les branches de $L_2$ et $L_3$ valent respectivement $I_2 = 0,55\\text{ A}$ et $I_3 = 0,45\\text{ A}$. Les trois branches se rejoignent au nœud $B$ avant de retourner à la borne négative de la batterie. 1. Quelle est l’intensité $I_1$ du courant traversant la lampe $L_1$ ? Justifier. 2. Appliquer la loi des nœuds en $A$ pour calculer l’intensité $I_4$ traversant $L_4$. 3. Quelle est l’intensité du courant qui repart du nœud $B$ vers la batterie ? 4. Calculer le nombre d’électrons qui sortent de la borne négative de la batterie chaque seconde.",
         "corrige_etapes": [
-          "1. Pour la question 1, appliquer la loi d'additivité des tensions (loi des mailles) : $U_G = U_1 + U_2$.",
-          "2. Isoler $U_2$ : $U_2 = U_G - U_1 = 12 - 4{,}5 = 7{,}5\\text{ V}$.",
-          "3. Pour la question 2, convertir l'intensité en ampères : $I = 250\\text{ mA} = 0{,}25\\text{ A}$.",
-          "4. Convertir la durée en secondes : $t = 1\\text{ h} = 3600\\text{ s}$.",
-          "5. Calculer la quantité d'électricité : $Q = I \\times t = 0{,}25 \\times 3600 = 900\\text{ C}$.",
-          "6. Conclure : La tension aux bornes du moteur est $7{,}5\\text{ V}$ et la charge transportée est $900\\text{ C}$."
+          "1. La lampe $L_1$ est placée dans la branche principale en série avec le générateur : d’après la loi d’unicité de l’intensité, $I_1 = I = 1,8\\text{ A}$.",
+          "2. Loi des nœuds au nœud $A$ : le courant entrant $I_1$ se partage en trois courants sortants $I_2$, $I_3$ et $I_4$, donc $I_1 = I_2 + I_3 + I_4$. Ainsi $I_4 = I_1 - (I_2 + I_3) = 1,8 - (0,55 + 0,45) = 1,8 - 1,0 = 0,80\\text{ A}$.",
+          "3. Au nœud $B$, les trois courants $I_2$, $I_3$ et $I_4$ arrivent et forment le courant sortant $I_B = I_2 + I_3 + I_4 = 1,8\\text{ A}$ (égal au courant principal $I$).",
+          "4. En $t = 1\\text{ s}$, la quantité d’électricité débitée par la batterie vaut $Q = I \\cdot t = 1,8 \\times 1 = 1,8\\text{ C}$. Le nombre d’électrons sortant par la borne négative chaque seconde est $n = \\frac{1,8}{1,6 \\times 10^{-19}} = 1,125 \\times 10^{19}\\text{ électrons}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma d'un circuit en série comprenant un générateur, une lampe L1 et un moteur M, avec des indications de tension."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Batterie solaire domestique et quantité d’électricité",
+        "enonce": "Dans une maison équipée de panneaux solaires à Fatick, une batterie porte l’indication « $12\\text{ V} \\; - \\; 60\\text{ Ah}$ ». Le soir, elle alimente en dérivation trois ampoules LED identiques absorbant chacune une intensité $I_L = 0,8\\text{ A}$ et un petit ventilateur absorbant une intensité $I_V = 1,6\\text{ A}$. 1. Que représente l’indication $60\\text{ Ah}$ ? Convertir cette quantité d’électricité maximale $Q_{\\max}$ en coulombs. 2. Calculer l’intensité totale $I$ débitée par la batterie lorsque les trois ampoules et le ventilateur fonctionnent simultanément. 3. Dans les fils en cuivre reliant la batterie aux appareils, indiquer la nature des porteurs de charges et comparer leur sens de déplacement au sens conventionnel du courant. 4. Calculer en heures la durée maximale $t_{\\max}$ pendant laquelle la batterie complètement chargée peut alimenter cet ensemble. 5. Calculer le nombre total $n$ d’électrons mis en circulation pendant une durée de fonctionnement de $30\\text{ minutes}$ ($e = 1,6 \\times 10^{-19}\\text{ C}$).",
+        "corrige_etapes": [
+          "1. L’indication $60\\text{ Ah}$ représente la capacité (quantité d’électricité maximale) stockable par la batterie. Conversion en coulombs : $Q_{\\max} = 60 \\times 3600 = 216\\,000\\text{ C} = 2,16 \\times 10^5\\text{ C}$.",
+          "2. Les appareils étant branchés en dérivation, la loi des nœuds donne : $I = 3 \\times I_L + I_V = 3 \\times 0,8 + 1,6 = 2,4 + 1,6 = 4,0\\text{ A}$.",
+          "3. Dans les fils de cuivre (métal), les porteurs de charges sont les électrons libres. Ils se déplacent de la borne négative ($-$) vers la borne positive ($+$) de la batterie à l’extérieur du générateur, soit en sens inverse du sens conventionnel du courant (qui va de $+$ vers $-$).",
+          "4. Durée maximale de fonctionnement : $t_{\\max} = \\frac{Q_{\\max}}{I} = \\frac{60\\text{ Ah}}{4,0\\text{ A}} = 15\\text{ heures}$ (ou en secondes : $\\frac{216\\,000}{4,0} = 54\\,000\\text{ s} = 15\\text{ h}$).",
+          "5. En $t = 30\\text{ min} = 1800\\text{ s}$, la quantité d’électricité vaut $Q = I \\cdot t = 4,0 \\times 1800 = 7200\\text{ C}$. Nombre d’électrons : $n = \\frac{7200}{1,6 \\times 10^{-19}} = 4,5 \\times 10^{22}\\text{ électrons}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Passage du courant dans un électrolyte et un métal",
+        "enonce": "On réalise un circuit en série comprenant un générateur de tension continue, un interrupteur, un ampèremètre et un électrolyseur contenant une solution aqueuse de sulfate de cuivre ($\\text{Cu}^{2+} + \\text{SO}_4^{2-}$) dans laquelle plongent deux électrodes en graphite $A$ (reliée à la borne $+$ du générateur) et $B$ (reliée à la borne $-$). On ferme l’interrupteur pendant $t = 16\\text{ min } 40\\text{ s}$ ; l’ampèremètre indique $I = 0,24\\text{ A}$. 1. Nommer les électrodes $A$ et $B$ (anode et cathode). 2. Quelle est la nature des porteurs de charges : a) dans les fils de connexion en cuivre ; b) dans la solution de sulfate de cuivre ? 3. Préciser vers quelle électrode ($A$ ou $B$) migre chacun des deux ions $\\text{Cu}^{2+}$ et $\\text{SO}_4^{2-}$. 4. Convertir la durée $t$ en secondes et calculer la quantité d’électricité $Q$ qui a traversé le circuit. 5. En déduire le nombre $n$ d’électrons qui ont traversé une section du fil de cuivre pendant cette expérience ($e = 1,6 \\times 10^{-19}\\text{ C}$).",
+        "corrige_etapes": [
+          "1. L’électrode $A$, reliée à la borne positive ($+$) du générateur, est l’anode. L’électrode $B$, reliée à la borne négative ($-$), est la cathode.",
+          "2. Porteurs de charges : a) dans les fils de cuivre, ce sont les électrons libres ; b) dans la solution aqueuse de sulfate de cuivre (électrolyte), ce sont les ions $\\text{Cu}^{2+}$ (cations) et $\\text{SO}_4^{2-}$ (anions).",
+          "3. Les cations positifs $\\text{Cu}^{2+}$ sont attirés par la cathode $B$ (négative) et se déplacent dans le sens conventionnel du courant. Les anions négatifs $\\text{SO}_4^{2-}$ sont attirés par l’anode $A$ (positive) et se déplacent en sens inverse.",
+          "4. Conversion de la durée : $t = 16 \\times 60 + 40 = 960 + 40 = 1000\\text{ s}$. Quantité d’électricité : $Q = I \\cdot t = 0,24 \\times 1000 = 240\\text{ C}$.",
+          "5. Nombre d’électrons traversant le fil de cuivre : $n = \\frac{Q}{e} = \\frac{240}{1,6 \\times 10^{-19}} = 1,5 \\times 10^{21}\\text{ électrons}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le signe de la charge acquise par une règle en plastique frottée avec de la laine ?",
+        "question": "Quel signe de charge électrique porte par convention une baguette de verre frottée sur de la soie ?",
         "options": [
-          "Positif",
-          "Négatif",
-          "Neutre",
-          "Alternatif"
+          "Négatif ($-$)",
+          "Positif ($+$)",
+          "Neutre ($0$)",
+          "Alternativement positif et négatif"
         ],
         "correctIndex": 1,
-        "explanation": "La règle en plastique arrache des électrons à la laine, elle possède donc un excès d'électrons et devient chargée négativement."
+        "explanation": "Par convention, le verre frotté porte une charge positive ($+$) et l’ébonite (ou PVC) frottée porte une charge négative ($-$)."
       },
       {
-        "question": "Quelle particule est responsable de l'électrisation par frottement ?",
+        "question": "Pourquoi un corps initialement neutre devient-il chargé positivement après frottement ?",
         "options": [
-          "Le proton",
-          "Le neutron",
-          "L'électron",
-          "Le noyau"
+          "Parce qu’il a gagné des protons",
+          "Parce qu’il a gagné des électrons",
+          "Parce qu’il a perdu des électrons",
+          "Parce que ses atomes ont disparu"
         ],
         "correctIndex": 2,
-        "explanation": "Seuls les électrons périphériques, mobiles, peuvent être arrachés ou ajoutés lors du frottement."
+        "explanation": "Un corps chargé positivement présente un défaut d’électrons : il a perdu des électrons au profit d’un autre corps."
       },
       {
-        "question": "Quel est le sens conventionnel du courant électrique dans un circuit ?",
+        "question": "Quelle est la valeur de la charge élémentaire $e$ ?",
         "options": [
-          "De la borne (-) vers la borne (+)",
-          "De la borne (+) vers la borne (-)",
-          "Du milieu vers l'extérieur",
-          "Aléatoire"
+          "$e = 1,6 \\times 10^{19}\\text{ C}$",
+          "$e = 1,6 \\times 10^{-19}\\text{ C}$",
+          "$e = 9,8\\text{ C}$",
+          "$e = 3600\\text{ C}$"
         ],
         "correctIndex": 1,
-        "explanation": "Par convention historique, le courant circule de la borne positive vers la borne négative à l'extérieur du générateur."
+        "explanation": "La charge élémentaire vaut $e = 1,6 \\times 10^{-19}\\text{ C}$. Un électron porte la charge $-e$."
       },
       {
-        "question": "Quel est le sens réel du déplacement des électrons libres dans un métal ?",
+        "question": "Deux corps électrisés portant tous les deux des charges négatives :",
         "options": [
-          "De la borne (+) vers la borne (-)",
-          "De la borne (-) vers la borne (+)",
-          "Dans le sens des aiguilles d'une montre uniquement",
-          "Ils ne se déplacent pas"
+          "S’attirent fortement",
+          "Se repoussent",
+          "N’exercent aucune force l’un sur l’autre",
+          "Deviennent immédiatement neutres à distance"
         ],
         "correctIndex": 1,
-        "explanation": "Les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative, se déplaçant ainsi de (-) vers (+)."
+        "explanation": "Deux charges électriques de même signe ($+$ et $+$, ou $-$ et $-$) se repoussent toujours."
       },
       {
-        "question": "Quelle est l'unité de la quantité d'électricité Q ?",
+        "question": "Quels sont les porteurs de charges responsables du courant électrique dans un fil de cuivre ?",
         "options": [
-          "L'ampère (A)",
-          "Le volt (V)",
-          "Le coulomb (C)",
-          "Le joule (J)"
+          "Les protons du noyau",
+          "Les ions positifs et négatifs",
+          "Les électrons libres",
+          "Les neutrons"
         ],
         "correctIndex": 2,
-        "explanation": "La quantité d'électricité (ou charge) se mesure en coulombs (C)."
+        "explanation": "Dans tous les conducteurs métalliques (cuivre, aluminium, fer), le courant électrique est dû au déplacement d’ensemble des électrons libres."
       },
       {
-        "question": "Que stipule la loi des nœuds ?",
+        "question": "À l’extérieur d’un générateur, quel est le sens réel de déplacement des électrons dans un fil métallique ?",
         "options": [
-          "La somme des tensions dans une maille est nulle.",
-          "La somme des intensités des courants arrivant à un nœud est égale à la somme des intensités qui en repartent.",
-          "L'intensité est la même en tout point d'un circuit en série.",
-          "La tension est la même dans toutes les branches."
+          "De la borne positive ($+$) vers la borne négative ($-$)",
+          "De la borne négative ($-$) vers la borne positive ($+$)",
+          "Dans les deux sens en même temps",
+          "Les électrons ne bougent pas"
         ],
         "correctIndex": 1,
-        "explanation": "La loi des nœuds exprime la conservation de la charge : ce qui arrive à un nœud doit obligatoirement en repartir."
+        "explanation": "Les électrons (négatifs) sont repoussés par la borne $-$ et attirés par la borne $+$ : ils vont de $-$ vers $+$, en sens opposé au sens conventionnel."
       },
       {
-        "question": "Si un courant de 2 A traverse un dipôle pendant 10 secondes, quelle est la quantité d'électricité transportée ?",
+        "question": "Dans une solution électrolytique traversée par un courant, vers quelle électrode migrent les cations (ions positifs) ?",
         "options": [
-          "5 C",
-          "12 C",
-          "20 C",
-          "200 C"
+          "Vers l’anode (reliée à la borne $+$)",
+          "Vers la cathode (reliée à la borne $-$)",
+          "Ils restent immobiles",
+          "Vers la surface libre uniquement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les cations (positifs) sont attirés par la cathode (reliée à la borne $-$ du générateur)."
+      },
+      {
+        "question": "Quelle relation relie la quantité d’électricité $Q$, l’intensité $I$ et la durée $t$ ?",
+        "options": [
+          "$Q = \\frac{I}{t}$",
+          "$Q = I \\cdot t$",
+          "$I = Q \\cdot t$",
+          "$Q = I + t$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La quantité d’électricité (en coulombs) vaut $Q = I \\cdot t$ (avec $I$ en ampères et $t$ en secondes)."
+      },
+      {
+        "question": "Un courant de $0,5\\text{ A}$ circule pendant $1\\text{ minute}$. Quelle quantité d’électricité a traversé le circuit ?",
+        "options": [
+          "$0,5\\text{ C}$",
+          "$30\\text{ C}$",
+          "$120\\text{ C}$",
+          "$300\\text{ C}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$t = 1\\text{ min} = 60\\text{ s}$, donc $Q = I \\cdot t = 0,5 \\times 60 = 30\\text{ C}$."
+      },
+      {
+        "question": "Combien de coulombs vaut $1\\text{ ampère-heure}$ ($1\\text{ Ah}$) ?",
+        "options": [
+          "$60\\text{ C}$",
+          "$1000\\text{ C}$",
+          "$3600\\text{ C}$",
+          "$1,6 \\times 10^{-19}\\text{ C}$"
         ],
         "correctIndex": 2,
-        "explanation": "Q = I * t = 2 A * 10 s = 20 C."
+        "explanation": "$1\\text{ Ah} = 1\\text{ A} \\times 3600\\text{ s} = 3600\\text{ C}$."
+      },
+      {
+        "question": "Dans un circuit en série comportant une pile et deux lampes différentes $L_1$ et $L_2$, comment sont les intensités $I_1$ et $I_2$ ?",
+        "options": [
+          "$I_1 > I_2$ car le courant s’use dans la première lampe",
+          "$I_1 = I_2$ (loi d’unicité de l’intensité)",
+          "$I_1 + I_2 = 0$",
+          "$I_2 = 2 \\cdot I_1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans un circuit en série, l’intensité du courant est la même en tout point : le courant ne s’use pas."
+      },
+      {
+        "question": "Au nœud $A$ d’un circuit, un courant de $2,5\\text{ A}$ arrive et se divise en deux branches. Si la première branche reçoit $0,9\\text{ A}$, combien reçoit la seconde ?",
+        "options": [
+          "$3,4\\text{ A}$",
+          "$1,6\\text{ A}$",
+          "$2,5\\text{ A}$",
+          "$0,9\\text{ A}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "D’après la loi des nœuds : $I_2 = 2,5 - 0,9 = 1,6\\text{ A}$."
       }
     ],
     "fiche_memo": [
-      "L'électrisation par frottement résulte d'un transfert d'électrons entre deux corps.",
-      "Il existe deux espèces d'électricité : positive (+) et négative (-).",
-      "Le sens conventionnel du courant va de (+) vers (-), tandis que le sens réel des électrons va de (-) vers (+).",
-      "La quantité d'électricité se calcule par la formule Q = I * t (Q en coulombs, I en ampères, t en secondes).",
-      "La charge élémentaire de l'électron vaut e = 1,6 * 10^-19 C.",
-      "Loi des nœuds : somme des courants entrants = somme des courants sortants.",
-      "Loi des mailles (additivité des tensions) : U_gen = U_1 + U_2 + ..."
+      "Trois modes d’électrisation : par frottement, par contact et par influence.",
+      "Deux espèces de charges : verre frotté ($+$), ébonite/PVC frotté ($-$). Même signe $\\rightarrow$ répulsion ; signes contraires $\\rightarrow$ attraction.",
+      "Charge élémentaire : $e = 1,6 \\times 10^{-19}\\text{ C}$. Excès de $n$ électrons $\\rightarrow q = -n \\cdot e$ ; défaut de $n$ électrons $\\rightarrow q = +n \\cdot e$.",
+      "Nature du courant : électrons libres dans les métaux ; double migration d’ions (cations vers cathode $-$, anions vers anode $+$) dans les électrolytes.",
+      "À l’extérieur du générateur : sens conventionnel du courant de $+$ vers $-$ ; sens réel des électrons de $-$ vers $+$.",
+      "Quantité d’électricité : $Q = I \\cdot t = n \\cdot e$ ($Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$) ; $1\\text{ Ah} = 3600\\text{ C}$.",
+      "Ampèremètre branché en série : lecture $I = \\frac{C \\times n}{N}$ ($C$ calibre, $n$ lecture, $N$ nombre total de divisions).",
+      "Lois des intensités : unicité en série ($I_1 = I_2$) ; loi des nœuds en dérivation ($\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$)."
     ],
     "lexique": [
       {
         "terme": "Électrisation",
-        "definition": "Phénomène par lequel un corps acquiert une charge électrique par gain ou perte d'électrons."
+        "definition": "Phénomène par lequel un corps neutre acquiert une charge électrique positive ou négative par transfert d’électrons."
       },
       {
-        "terme": "Électron libre",
-        "definition": "Électron de la couche externe d'un atome métallique qui peut se déplacer librement dans le réseau cristallin."
+        "terme": "Charge élémentaire ($e$)",
+        "definition": "Plus petite quantité de charge électrique libre dans la nature : $e = 1,6 \\times 10^{-19}\\text{ C}$."
       },
       {
-        "terme": "Sens conventionnel",
-        "definition": "Sens du courant choisi arbitrairement de la borne positive vers la borne négative."
+        "terme": "Électrons libres",
+        "definition": "Électrons faiblement liés aux atomes d’un métal qui peuvent se déplacer dans tout le conducteur pour assurer le passage du courant."
       },
       {
-        "terme": "Quantité d'électricité",
-        "definition": "Mesure de la charge électrique transportée par un courant, exprimée en coulombs (C)."
+        "terme": "Électrolyte",
+        "definition": "Solution aqueuse contenant des ions mobiles (cations et anions) capable de conduire le courant électrique."
       },
       {
-        "terme": "Nœud",
-        "definition": "Point d'un circuit électrique où sont connectés au moins trois fils conducteurs."
+        "terme": "Sens conventionnel du courant",
+        "definition": "Sens défini par convention de la borne positive ($+$) vers la borne négative ($-$) à l’extérieur du générateur."
       },
       {
-        "terme": "Maille",
-        "definition": "Chemin fermé constitué d'une succession de branches dans un circuit électrique."
+        "terme": "Intensité du courant ($I$)",
+        "definition": "Débit de charges électriques traversant une section d’un conducteur par seconde ($I = Q / t$), exprimé en ampères ($\\text{A}$)."
+      },
+      {
+        "terme": "Quantité d’électricité ($Q$)",
+        "definition": "Charge électrique totale transportée par un courant pendant une durée $t$ ($Q = I \\cdot t = n \\cdot e$), exprimée en coulombs ($\\text{C}$)."
+      },
+      {
+        "terme": "Ampèremètre",
+        "definition": "Appareil de mesure branché en série dans un circuit pour mesurer l’intensité du courant électrique."
+      },
+      {
+        "terme": "Nœud électrique",
+        "definition": "Point d’un circuit où se rejoignent au moins trois fils conducteurs."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Électrostatique",
+        "front": "Comment s’explique l’électrisation positive ou négative d’un corps au niveau microscopique ?",
+        "back": "Par un transfert d’électrons : un excès d’électrons donne une charge négative ($q = -ne$) et un défaut d’électrons donne une charge positive ($q = +ne$)."
+      },
+      {
+        "tag": "Constante",
+        "front": "Quelle est la valeur de la charge élémentaire $e$ ?",
+        "back": "$e = 1,6 \\times 10^{-19}\\text{ C}$ (coulombs)."
+      },
+      {
+        "tag": "Courant",
+        "front": "Quels sont le sens conventionnel du courant et le sens réel des électrons à l’extérieur du générateur ?",
+        "back": "Sens conventionnel : de la borne $+$ vers la borne $-$. Sens réel des électrons : de la borne $-$ vers la borne $+$ (sens opposé)."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle double relation relie la quantité d’électricité $Q$, l’intensité $I$, la durée $t$ et le nombre d’électrons $n$ ?",
+        "back": "$Q = I \\cdot t = n \\cdot e$ (avec $Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$)."
+      },
+      {
+        "tag": "Mesure",
+        "front": "Comment calcule-t-on l’intensité $I$ sur un ampèremètre à aiguille de calibre $C$, de $N$ divisions totales et de lecture $n$ ?",
+        "back": "$I = \\frac{C \\times n}{N}$ (en branchant toujours l’ampèremètre en série)."
+      },
+      {
+        "tag": "Loi des circuits",
+        "front": "Que dit la loi des nœuds dans un circuit électrique comportant des dérivations ?",
+        "back": "En tout nœud, la somme des intensités des courants qui entrent est égale à la somme des intensités des courants qui sortent : $\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Physique — Électricité",
-    "resume_court": "Étude de l'électrisation par frottement, de la nature microscopique du courant électrique dans les métaux (déplacement d'électrons), du calcul de la charge Q = I * t, ainsi que des lois des nœuds et des mailles."
+    }
   },
   {
     "id": "3eme-pc-06-resistance-electrique",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 6,
     "titre_chapitre": "P6. Résistance électrique",
     "duree_heures": 4,
+    "partie": "Partie 3 : Physique — Électricité",
+    "resume_court": "Loi d’Ohm pour un conducteur ohmique ($U = R \\cdot I$), caractéristique $U = f(I)$, mesure de résistance, facteurs influençant la résistance d’un fil et code des couleurs, associations en série et en parallèle, et montage diviseur de tension.",
     "objectifs_pedagogiques": [
-      "Appliquer la loi d'Ohm U = R x I et tracer/exploiter la caractéristique U(I).",
-      "Calculer la résistance équivalente en série et en dérivation.",
-      "Comprendre le fonctionnement du pont diviseur de tension."
+      "Énoncer et appliquer la loi d’Ohm $U = R \\cdot I$ pour un conducteur ohmique et exploiter sa caractéristique tension-intensité $U = f(I)$.",
+      "Déterminer la valeur d’une résistance par mesure directe (ohmmètre), par méthode voltampèremétrique et par lecture du code des couleurs.",
+      "Expliquer l’influence de la longueur, de la section et de la nature du matériau sur la résistance d’un fil conducteur ($R = \\rho \\frac{L}{S}$).",
+      "Calculer la résistance équivalente d’une association de conducteurs ohmiques en série ($R_{\\text{eq}} = R_1 + R_2$) et en parallèle ($R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2}$).",
+      "Étudier le montage diviseur de tension ($U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$) et expliquer son utilité pratique en électronique."
     ],
     "prerequis": [
-      "Notion de tension électrique et d'intensité du courant électrique.",
-      "Utilisation du multimètre (voltmètre et ampèremètre).",
-      "Lois générales des circuits en série et en dérivation."
+      "Mesure de l’intensité $I$ (ampèremètre en série) et de la tension $U$ (voltmètre en dérivation).",
+      "Loi d’unicité de l’intensité en série, loi des nœuds et loi d’additivité des tensions en série.",
+      "Proportionnalité directe, coefficient directeur d’une droite passant par l’origine et calcul fractionnaire."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est l’unité légale de la résistance électrique $R$ ?",
+        "options": [
+          "Le volt ($\\text{V}$)",
+          "L’ampère ($\\text{A}$)",
+          "L’ohm ($\\Omega$)",
+          "Le coulomb ($\\text{C}$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "La résistance électrique s’exprime en ohms, de symbole $\\Omega$ (lettre grecque oméga majuscule)."
+      },
+      {
+        "question": "Quel est l’effet de l’insertion d’un conducteur ohmique (résistor) en série dans un circuit électrique ?",
+        "options": [
+          "Il augmente l’intensité du courant",
+          "Il diminue l’intensité du courant en s’opposant partiellement à son passage",
+          "Il augmente la tension de la pile",
+          "Il n’a aucun effet sur le circuit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un conducteur ohmique s’oppose au passage du courant électrique : plus sa résistance $R$ est grande, plus l’intensité $I$ dans le circuit diminue."
+      },
+      {
+        "question": "Comment branche-t-on un voltmètre pour mesurer la tension $U$ aux bornes d’un dipôle ?",
+        "options": [
+          "En série avec le dipôle",
+          "En dérivation (en parallèle) aux bornes du dipôle",
+          "Uniquement sur l’interrupteur ouvert",
+          "À la place du générateur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un voltmètre se branche toujours en dérivation (parallèle) aux bornes du dipôle dont on veut mesurer la tension."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Le dipôle résistor et la loi d'Ohm",
+        "titre": "1. Conducteur ohmique, loi d’Ohm et caractéristique",
         "explication_complete": [
-          "Un conducteur ohmique, plus communément appelé résistor, est un dipôle passif caractérisé par son aptitude à s'opposer au passage du courant électrique. Cette opposition est mesurée par une grandeur physique appelée résistance électrique, notée R et exprimée en ohms ($̇Ω$).",
-          "Lorsqu'un courant d'intensité I traverse un résistor, une tension U apparaît à ses bornes. La relation mathématique unissant ces trois grandeurs a été établie par le physicien allemand Georg Simon Ohm. Elle constitue la loi d'Ohm pour un conducteur ohmique."
+          "Un conducteur ohmique (souvent appelé résistor en électronique) est un dipôle passif et symétrique caractérisé par une grandeur physique appelée résistance électrique, notée $R$ et exprimée en ohms ($\\Omega$). Son rôle principal dans un circuit est de limiter l’intensité du courant électrique afin de protéger des composants fragiles (comme une DEL) ou de produire de la chaleur par effet Joule (fer à repasser, chauffe-eau, résistance de four). On utilise couramment ses multiples : le kilo-ohm ($1\\text{ k}\\Omega = 10^3\\,\\Omega$) et le méga-ohm ($1\\text{ M}\\Omega = 10^6\\,\\Omega$).",
+          "Pour étudier expérimentalement un conducteur ohmique, on réalise un montage voltampèremétrique comprenant un générateur de tension réglable, un ampèremètre en série (mesurant $I$) et un voltmètre en dérivation aux bornes du résistor (mesurant $U$). En faisant varier la tension $U$ et en relevant les intensités $I$ correspondantes, on constate que le quotient $\\frac{U}{I}$ reste constant : cette constante est précisément la résistance $R$ du conducteur ohmique.",
+          "La loi d’Ohm s’énonce ainsi : la tension $U$ aux bornes d’un conducteur ohmique est proportionnelle à l’intensité $I$ du courant qui le traverse : $U = R \\cdot I$, où $U$ s’exprime en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$). On en déduit immédiatement les deux formes inverses : $I = \\frac{U}{R}$ et $R = \\frac{U}{I}$.",
+          "Si l’on trace le graphique représentant la tension $U$ en ordonnée en fonction de l’intensité $I$ en abscisse — appelé caractéristique $U = f(I)$ du conducteur ohmique — on obtient une droite passant par l’origine $O(0\\,;\\,0)$. Le coefficient directeur (ou pente) de cette droite est égal à la résistance $R$ du résistor : $R = \\frac{U_B - U_A}{I_B - I_A}$ pour deux points quelconques $A$ et $B$ de la droite. En revanche, un dipôle dont la caractéristique n’est pas une droite passant par l’origine (comme une lampe à incandescence dont le filament chauffe ou une diode) n’est pas un conducteur ohmique."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Loi d'Ohm",
-            "contenu": "La tension U aux bornes d'un résistor est directement proportionnelle à l'intensité I du courant qui le traverse. La relation s'écrit : $$U = R \\times I$$ avec U en volts (V), R en ohms ($Ω$) et I en ampères (A)."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Tracé et exploitation de la caractéristique U(I)",
-            "contenu": "Pour tracer la caractéristique d'un résistor, on relève les valeurs de U pour différentes valeurs de I. On obtient une droite passant par l'origine. Le coefficient directeur de cette droite représente la valeur de la résistance R."
+            "titre": "Loi d’Ohm et caractéristique d’un conducteur ohmique",
+            "contenu": "Loi d’Ohm : $$U = R \\cdot I \\quad \\Longleftrightarrow \\quad I = \\frac{U}{R} \\quad \\Longleftrightarrow \\quad R = \\frac{U}{I}$$ avec $U$ en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$). La caractéristique $U = f(I)$ d’un conducteur ohmique est une droite passant par l’origine, de coefficient directeur $R$."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de tension",
-            "contenu": "Un résistor de résistance $R = 100\\,\\Omega$ est traversé par un courant d'intensité $I = 0,05\\,\\text{A}$. Calculer la tension U à ses bornes.",
-            "conclusion": "D'après la loi d'Ohm : $U = R \\times I = 100 \\times 0,05 = 5\\,\\text{V}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Unités légales",
-            "contenu": "Il est impératif d'utiliser les unités du système international (SI) dans les calculs : l'intensité en ampères (A) et non en milliampères (mA), sauf si l'on effectue la conversion préalable."
+            "titre": "Détermination de $R$ et calcul d’intensité",
+            "contenu": "Aux bornes d’un conducteur ohmique, une tension $U_1 = 6\\text{ V}$ fait circuler un courant d’intensité $I_1 = 150\\text{ mA}$. 1. Calculer sa résistance $R$. 2. Quelle intensité $I_2$ le traverse sous $U_2 = 10\\text{ V}$ ?",
+            "conclusion": "1. Conversion : $I_1 = 150\\text{ mA} = 0,15\\text{ A}$. Loi d’Ohm : $R = \\frac{U_1}{I_1} = \\frac{6}{0,15} = 40\\,\\Omega$. 2. Sous $U_2 = 10\\text{ V}$, la résistance reste constante : $I_2 = \\frac{U_2}{R} = \\frac{10}{40} = 0,25\\text{ A} = 250\\text{ mA}$."
           }
         ],
         "formules": [
-          "U = R \\times I",
+          "U = R \\cdot I",
           "R = \\frac{U}{I}",
           "I = \\frac{U}{R}"
         ]
       },
       {
-        "titre": "2. Association de résistors",
+        "titre": "2. Résistance d’un fil conducteur et code des couleurs",
         "explication_complete": [
-          "Dans les circuits électroniques complexes, il est souvent nécessaire d'associer plusieurs résistors pour obtenir une valeur de résistance spécifique qui n'est pas disponible commercialement. On distingue l'association en série et l'association en dérivation.",
-          "Lorsque des résistors sont montés en série, le même courant les traverse. La résistance équivalente est alors supérieure à la plus grande des résistances individuelles. En revanche, lorsqu'ils sont montés en dérivation, la tension à leurs bornes est identique et l'inverse de la résistance équivalente est égal à la somme des inverses des résistances individuelles."
+          "Un fil métallique cylindrique et homogène de longueur $L$ (en mètres) et d’aire de section droite $S$ (en $\\text{m}^2$) oppose lui aussi une résistance au passage du courant. L’expérience montre que sa résistance $R$ augmente proportionnellement à sa longueur $L$, diminue lorsque sa section $S$ augmente, et dépend de la nature du métal caractérisée par sa résistivité électrique $\\rho$ (exprimée en $\\Omega\\cdot\\text{m}$) : $R = \\rho \\cdot \\frac{L}{S}$.",
+          "C’est pourquoi les câbles de transport d’électricité de la SENELEC sont fabriqués en métaux de très faible résistivité (cuivre ou aluminium) et possèdent une grande section $S$ : cela réduit leur résistance $R$ et limite ainsi les pertes d’énergie par échauffement (effet Joule) sur de longues distances.",
+          "En électronique, les petits conducteurs ohmiques (résistors) portent sur leur boîtier cylindrique quatre anneaux colorés qui permettent de lire leur valeur nominale sans ohmmètre : c’est le code des couleurs. Chaque couleur correspond à un chiffre de $0$ à $9$ : Noir ($0$), Marron ($1$), Rouge ($2$), Orange ($3$), Jaune ($4$), Vert ($5$), Bleu ($6$), Violet ($7$), Gris ($8$), Blanc ($9$). On retient facilement cet ordre avec la phrase mnémotechnique : « Ne Manger Rien Ou Jeûner Voilà Bien Votre Grande Bêtise ».",
+          "Pour lire la résistance, on place l’anneau isolé de tolérance (souvent Or $\\pm 5\\%$ ou Argent $\\pm 10\\%$) à droite et on lit les trois premiers anneaux de gauche à droite : le 1er anneau donne le premier chiffre significatif ($a$), le 2ème anneau donne le deuxième chiffre significatif ($b$), et le 3ème anneau donne le multiplicateur ($10^c$, soit le nombre de zéros à ajouter). La valeur nominale vaut $R = (10a + b) \\times 10^c\\,\\Omega$. On peut aussi mesurer directement $R$ à l’aide d’un ohmmètre branché aux bornes du résistor HORS CIRCUIT."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Association en série",
-            "contenu": "La résistance équivalente $R_{eq}$ de plusieurs résistors montés en série est égale à la somme de leurs résistances : $$R_{eq} = R_1 + R_2 + R_3 + \\dots$$"
-          },
-          {
-            "type": "REGLE",
-            "titre": "Association en dérivation",
-            "contenu": "L'inverse de la résistance équivalente $R_{eq}$ de résistors montés en dérivation est égal à la somme des inverses de chaque résistance : $$\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots$$"
+            "titre": "Résistance d’un fil et formule du code des couleurs",
+            "contenu": "Résistance d’un fil cylindrique : $$R = \\rho \\cdot \\frac{L}{S}$$ ($\\rho$ en $\\Omega\\cdot\\text{m}$, $L$ en $\\text{m}$, $S$ en $\\text{m}^2$). Code des couleurs à 4 anneaux ($a, b, c$ puis tolérance) : $$R = \\overline{ab} \\times 10^c\\,\\Omega$$ Couleurs : $0$ Noir, $1$ Marron, $2$ Rouge, $3$ Orange, $4$ Jaune, $5$ Vert, $6$ Bleu, $7$ Violet, $8$ Gris, $9$ Blanc ; tolérance Or $\\pm 5\\%$, Argent $\\pm 10\\%$."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Association mixte",
-            "contenu": "Calculer la résistance équivalente de deux résistors de $R_1 = 30\\,\\Omega$ et $R_2 = 60\\,\\Omega$ montés en dérivation.",
-            "conclusion": "$\\frac{1}{R_{eq}} = \\frac{1}{30} + \\frac{1}{60} = \\frac{2}{60} + \\frac{1}{60} = \\frac{3}{60} = \\frac{1}{20}$. D'où $R_{eq} = 20\\,\\Omega$."
+            "titre": "Lecture d’un résistor par le code des couleurs",
+            "contenu": "Un résistor porte dans l’ordre les anneaux : Jaune – Violet – Rouge – Or. Déterminer sa valeur nominale $R$ et l’encadrement de sa valeur réelle.",
+            "conclusion": "Jaune $\\rightarrow 4$, Violet $\\rightarrow 7$, Rouge $\\rightarrow 2$ (soit $\\times 10^2$), Or $\\rightarrow \\pm 5\\%$. Donc $R = 47 \\times 10^2 = 4700\\,\\Omega = 4,7\\text{ k}\\Omega$. Tolérance : $5\\%$ de $4700\\,\\Omega = 235\\,\\Omega$. La valeur réelle est comprise entre $4465\\,\\Omega$ et $4935\\,\\Omega$."
           }
         ],
         "formules": [
-          "R_{eq} = R_1 + R_2 \\quad (\\text{série})",
-          "\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} \\quad (\\text{dérivation})"
+          "R = \\rho \\cdot \\frac{L}{S}",
+          "R = (10a + b) \\times 10^c\\,\\Omega"
         ]
       },
       {
-        "titre": "3. Diviseur de tension",
+        "titre": "3. Associations de conducteurs ohmiques en série et en parallèle",
         "explication_complete": [
-          "Le montage diviseur de tension est un circuit fondamental en électrocinétique. Il permet d'obtenir, à partir d'une tension d'alimentation principale, une tension plus faible ajustable selon les valeurs des résistances utilisées.",
-          "Considérons deux résistors de résistances $R_1$ et $R_2$ branchés en série aux bornes d'une tension totale $U_{tot}$. Le courant I qui traverse le circuit est unique. La loi d'Ohm appliquée à chaque résistor permet de déterminer l'expression des tensions partielles."
+          "Dans un circuit électrique, on est souvent amené à associer plusieurs conducteurs ohmiques afin d’obtenir une résistance globale précise. On appelle résistance équivalente $R_{\\text{eq}}$ la valeur de la résistance unique qui, placée entre les deux mêmes points $A$ et $B$ à la place de l’association, serait traversée par la même intensité $I$ sous la même tension $U_{AB}$.",
+          "Association en série : lorsque deux conducteurs ohmiques $R_1$ et $R_2$ sont branchés l’un à la suite de l’autre (en série), ils sont traversés par le même courant d’intensité $I$ et, d’après la loi d’additivité des tensions, la tension totale vaut $U = U_1 + U_2$. En appliquant la loi d’Ohm ($U_1 = R_1 I$ et $U_2 = R_2 I$), on obtient $U = (R_1 + R_2) \\cdot I = R_{\\text{eq}} \\cdot I$. Par conséquent, la résistance équivalente d’une association en série est égale à la somme des résistances : $R_{\\text{eq}} = R_1 + R_2$. Elle est toujours supérieure à la plus grande des résistances associées.",
+          "Association en parallèle (ou en dérivation) : lorsque deux conducteurs ohmiques $R_1$ et $R_2$ sont branchés entre deux mêmes nœuds $A$ et $B$, ils sont soumis à la même tension $U$, tandis que d’après la loi des nœuds le courant principal se partage : $I = I_1 + I_2$. La loi d’Ohm donne $\\frac{U}{R_{\\text{eq}}} = \\frac{U}{R_1} + \\frac{U}{R_2}$. En simplifiant par $U$, on obtient la loi d’association en parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$.",
+          "Pour exactement deux résistances $R_1$ et $R_2$ en parallèle, on réduit au même dénominateur pour obtenir la formule très pratique (produit sur somme) : $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$. La résistance équivalente en parallèle est toujours strictement INFÉRIEURE à la plus petite des résistances associées ! Dans le cas particulier de $n$ résistances identiques de valeur $R$ branchées en parallèle, on obtient simplement $R_{\\text{eq}} = \\frac{R}{n}$."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Formule du diviseur de tension",
-            "contenu": "La tension $U_2$ aux bornes du résistor $R_2$ dans un ensemble de deux résistors en série alimentés par U est donnée par : $$U_2 = U \\times \\frac{R_2}{R_1 + R_2}$$"
+            "titre": "Résistance équivalente en série et en parallèle",
+            "contenu": "En série : $$R_{\\text{eq}} = R_1 + R_2 \\quad (R_{\\text{eq}} > R_1 \\text{ et } R_{\\text{eq}} > R_2)$$ En parallèle (dérivation) : $$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2} \\quad \\Longleftrightarrow \\quad R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2} \\quad (R_{\\text{eq}} < \\min(R_1, R_2))$$"
           },
           {
-            "type": "METHODE",
-            "titre": "Utilisation pratique",
-            "contenu": "Le pont diviseur est largement utilisé pour adapter les niveaux de tension dans les capteurs et les circuits de commande au Sénégal (par exemple, dans les systèmes d'alarme ou les mini-stations solaires)."
+            "type": "ATTENTION",
+            "titre": "Ne jamais oublier d’inverser à la fin en parallèle !",
+            "contenu": "Avec $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, l’erreur la plus fréquente au BFEM consiste à calculer $\\frac{1}{R_1} + \\frac{1}{R_2}$ et à oublier de prendre l’inverse pour trouver $R_{\\text{eq}}$. Pour deux résistances, privilégier $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$ et vérifier que le résultat est bien plus petit que $R_1$ et $R_2$."
           }
         ],
         "formules": [
-          "U_2 = U \\times \\frac{R_2}{R_1 + R_2}",
-          "U_1 = U \\times \\frac{R_1}{R_1 + R_2}"
+          "R_{\\text{eq, série}} = R_1 + R_2",
+          "\\frac{1}{R_{\\text{eq, parallèle}}} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+          "R_{\\text{eq, parallèle}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}"
+        ]
+      },
+      {
+        "titre": "4. Montage diviseur de tension et applications pratiques",
+        "explication_complete": [
+          "Le montage diviseur de tension (ou pont diviseur de tension) est l’une des applications les plus importantes de l’association en série de deux conducteurs ohmiques $R_1$ et $R_2$. Il permet, à partir d’une tension d’entrée fixe $U_e$ délivrée par un générateur (par exemple une batterie de $12\\text{ V}$), d’obtenir en sortie une tension plus faible $U_s$ adaptée à un composant électronique précis (par exemple $3\\text{ V}$ ou $5\\text{ V}$).",
+          "Dans un pont diviseur de tension, $R_1$ et $R_2$ sont montés en série aux bornes du générateur de tension d’entrée $U_e$. La tension de sortie $U_s$ est prélevée aux bornes de la résistance $R_2$ (à vide, c’est-à-dire sans autre appareil branché en parallèle sur $R_2$). D’après la loi d’Ohm appliquée à l’association série, l’intensité unique circulant dans les deux résistances vaut $I = \\frac{U_e}{R_1 + R_2}$.",
+          "En appliquant ensuite la loi d’Ohm aux bornes de $R_2$, on trouve immédiatement la relation fondamentale du diviseur de tension : $U_s = R_2 \\cdot I = U_e \\cdot \\frac{R_2}{R_1 + R_2}$. De même, la tension aux bornes de $R_1$ vaut $U_1 = U_e \\cdot \\frac{R_1}{R_1 + R_2}$. On vérifie bien que $U_1 + U_2 = U_e$ et que le rapport des tensions est égal au rapport des résistances : $\\frac{U_1}{U_2} = \\frac{R_1}{R_2}$ (la plus grande résistance prend la plus grande part de la tension).",
+          "Pour faire varier continûment la tension de sortie $U_s$ entre $0\\text{ V}$ et $U_e$, on utilise un potentiomètre (ou un rhéostat monté en potentiomètre) : un curseur mobile $C$ glisse le long d’une piste résistive de résistance totale $R_{AB}$ et la partage en deux portions en série $R_{AC}$ et $R_{CB}$. Lorsque le curseur est en $B$, $U_s = 0\\text{ V}$ ; lorsqu’il est en $A$, $U_s = U_e$. On utilise aussi un simple résistor en série comme résistance de protection pour limiter le courant dans une DEL (diode électroluminescente) et éviter qu’elle ne grille."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Formule du pont diviseur de tension",
+            "contenu": "Pour deux conducteurs ohmiques $R_1$ et $R_2$ en série sous une tension d’entrée $U_e$, la tension de sortie $U_s$ prélevée aux bornes de $R_2$ (à vide) vaut : $$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$$ Si $R_1 = R_2$, alors $U_s = \\frac{U_e}{2}$."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Calcul de la tension de sortie d’un diviseur de tension",
+            "contenu": "On monte en série $R_1 = 300\\,\\Omega$ et $R_2 = 100\\,\\Omega$ aux bornes d’une batterie de tension $U_e = 12\\text{ V}$. Calculer l’intensité $I$ du courant et la tension de sortie $U_s$ aux bornes de $R_2$.",
+            "conclusion": "1. Résistance équivalente série : $R_{\\text{eq}} = R_1 + R_2 = 300 + 100 = 400\\,\\Omega$. Intensité : $I = \\frac{U_e}{R_{\\text{eq}}} = \\frac{12}{400} = 0,03\\text{ A} = 30\\text{ mA}$. 2. Tension de sortie : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2} = 12 \\times \\frac{100}{400} = 3\\text{ V}$ (on vérifie $U_s = R_2 \\cdot I = 100 \\times 0,03 = 3\\text{ V}$)."
+          }
+        ],
+        "formules": [
+          "U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}",
+          "\\frac{U_1}{U_2} = \\frac{R_1}{R_2}"
         ]
       }
     ],
@@ -16289,260 +17310,462 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Vérification de la loi d'Ohm à Dakar",
-        "enonce": "Dans un laboratoire de collège à Dakar, un élève mesure la tension aux bornes d'un résistor et trouve $U = 12\\,\\text{V}$ lorsque l'intensité du courant est $I = 0,15\\,\\text{A}$. 1. Calculer la valeur de la résistance R de ce résistor. 2. Quelle serait l'intensité du courant si la tension passait à $20\\,\\text{V}$ ?",
+        "titre": "Exploitation d’un tableau de mesures et loi d’Ohm",
+        "enonce": "Lors d’un TP au CEM de Pikine, un élève mesure la tension $U$ aux bornes d’un dipôle $D$ en fonction de l’intensité $I$ qui le traverse et obtient : pour $I = 0\\text{ mA}$, $U = 0\\text{ V}$ ; pour $I = 50\\text{ mA}$, $U = 1,5\\text{ V}$ ; pour $I = 100\\text{ mA}$, $U = 3,0\\text{ V}$ ; pour $I = 200\\text{ mA}$, $U = 6,0\\text{ V}$. 1. Calculer le rapport $\\frac{U}{I}$ (avec $I$ en ampères) pour chaque couple de valeurs non nulles. 2. En déduire la nature du dipôle $D$ et la valeur de sa résistance $R$. 3. Quelle serait l’allure de la caractéristique $U = f(I)$ ? 4. Calculer l’intensité du courant qui traverserait $D$ sous une tension de $U = 9\\text{ V}$.",
         "corrige_etapes": [
-          "1. Application de la formule de la résistance : $R = \\frac{U}{I} = \\frac{12}{0,15} = 80\\,\\Omega$.",
-          "2. Calcul de la nouvelle intensité avec la loi d'Ohm sous forme $I = \\frac{U}{R}$ : $I = \\frac{20}{80} = 0,25\\,\\text{A}$."
+          "1. Conversions en ampères et rapports : $\\frac{1,5}{0,050} = 30\\,\\Omega$ ; $\\frac{3,0}{0,100} = 30\\,\\Omega$ ; $\\frac{6,0}{0,200} = 30\\,\\Omega$.",
+          "2. Le rapport $\\frac{U}{I}$ est constant et égal à $30\\,\\Omega$ : $U$ est proportionnelle à $I$. Le dipôle $D$ est donc un conducteur ohmique de résistance $R = 30\\,\\Omega$.",
+          "3. La caractéristique $U = f(I)$ est une droite passant par l’origine $O(0\\,;\\,0)$ de coefficient directeur égal à $R = 30\\,\\Omega$.",
+          "4. D’après la loi d’Ohm, pour $U = 9\\text{ V}$ : $I = \\frac{U}{R} = \\frac{9}{30} = 0,30\\text{ A} = 300\\text{ mA}$."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Association de résistances pour un montage",
-        "enonce": "Un technicien à Thiès dispose de trois résistors de résistances respectives $R_1 = 40\\,\\Omega$, $R_2 = 60\\,\\Omega$ et $R_3 = 100\\,\\Omega$. 1. Calcule la résistance équivalente si on les associe en série. 2. Calcule la résistance équivalente si on associe $R_1$ et $R_2$ en dérivation.",
+        "titre": "Code des couleurs et résistance d’un fil de cuivre",
+        "enonce": "Partie A : Un technicien en réparation électronique à Sandaga examine deux résistors : $R_1$ porte les anneaux « Marron – Noir – Rouge – Or » et $R_2$ porte les anneaux « Orange – Orange – Marron – Argent ». 1. Déterminer la valeur nominale et la tolérance de $R_1$ et $R_2$. Partie B : Un fil de cuivre de longueur $L = 200\\text{ m}$ a une section droite $S = 1,7\\text{ mm}^2$ et une résistivité $\\rho = 1,7 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$. 2. Convertir $S$ en $\\text{m}^2$ et calculer la résistance $R_{\\text{fil}}$ de ce fil.",
         "corrige_etapes": [
-          "1. En série : $R_{eq} = R_1 + R_2 + R_3 = 40 + 60 + 100 = 200\\,\\Omega$.",
-          "2. En dérivation pour $R_1$ et $R_2$ : $\\frac{1}{R_{eq}} = \\frac{1}{40} + \\frac{1}{60} = \\frac{3}{120} + \\frac{2}{120} = \\frac{5}{120}$. Donc $R_{eq} = \\frac{120}{5} = 24\\,\\Omega$."
+          "1. Pour $R_1$ (Marron = 1, Noir = 0, Rouge = 2, Or = $\\pm 5\\%$) : $R_1 = 10 \\times 10^2 = 1000\\,\\Omega = 1\\text{ k}\\Omega \\pm 5\\%$.",
+          "Pour $R_2$ (Orange = 3, Orange = 3, Marron = 1, Argent = $\\pm 10\\%$) : $R_2 = 33 \\times 10^1 = 330\\,\\Omega \\pm 10\\%$.",
+          "2. Conversion de la section : $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$, donc $S = 1,7 \\times 10^{-6}\\text{ m}^2$.",
+          "Résistance du fil : $R_{\\text{fil}} = \\rho \\cdot \\frac{L}{S} = 1,7 \\times 10^{-8} \\times \\frac{200}{1,7 \\times 10^{-6}} = 10^{-2} \\times 200 = 2,0\\,\\Omega$."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Étude d'un pont diviseur de tension",
-        "enonce": "On considère un circuit alimenté par une pile de tension $U = 12\\,\\text{V}$. Ce circuit comporte deux résistors en série : $R_1 = 220\\,\\Omega$ et $R_2 = 330\\,\\Omega$. 1. Calculer la résistance équivalente du circuit. 2. Calculer l'intensité du courant principal. 3. Déterminer les tensions $U_1$ et $U_2$ aux bornes de chaque résistor en utilisant la formule du diviseur de tension.",
+        "titre": "Associations série et parallèle de deux conducteurs ohmiques",
+        "enonce": "On dispose de deux conducteurs ohmiques de résistances $R_1 = 60\\,\\Omega$ et $R_2 = 30\\,\\Omega$, ainsi que d’un générateur de tension continue $U = 18\\text{ V}$. 1. On associe d’abord $R_1$ et $R_2$ en série aux bornes du générateur. Calculer la résistance équivalente $R_s$, l’intensité $I_s$ du courant et les tensions $U_1$ et $U_2$ aux bornes de chaque résistor. 2. On associe ensuite $R_1$ et $R_2$ en parallèle aux bornes du même générateur. Calculer la résistance équivalente $R_p$, les intensités $I_1$ et $I_2$ dans chaque branche, puis l’intensité principale $I_p$ par deux méthodes différentes.",
         "corrige_etapes": [
-          "1. $R_{eq} = 220 + 330 = 550\\,\\Omega$.",
-          "2. $I = \\frac{U}{R_{eq}} = \\frac{12}{550} \\approx 0,0218\\,\\text{A}$ soit environ $21,8\\,\\text{mA}$.",
-          "3. $U_1 = 12 \\times \\frac{220}{550} = 12 \\times 0,4 = 4,8\\,\\text{V}$. $U_2 = 12 \\times \\frac{330}{550} = 12 \\times 0,6 = 7,2\\,\\text{V}$ (on vérifie que $4,8 + 7,2 = 12\\,\\text{V}$)."
+          "1. En série : $R_s = R_1 + R_2 = 60 + 30 = 90\\,\\Omega$. Intensité : $I_s = \\frac{U}{R_s} = \\frac{18}{90} = 0,20\\text{ A}$. Tensions : $U_1 = R_1 \\cdot I_s = 60 \\times 0,20 = 12\\text{ V}$ et $U_2 = R_2 \\cdot I_s = 30 \\times 0,20 = 6\\text{ V}$ (vérification : $12 + 6 = 18\\text{ V}$).",
+          "2. En parallèle : $R_p = \\frac{R_1 \\cdot R_2}{R_1 + R_2} = \\frac{60 \\times 30}{60 + 30} = \\frac{1800}{90} = 20\\,\\Omega$ (bien inférieur à $30\\,\\Omega$).",
+          "Intensités dans les branches (même tension $U = 18\\text{ V}$) : $I_1 = \\frac{U}{R_1} = \\frac{18}{60} = 0,30\\text{ A}$ et $I_2 = \\frac{U}{R_2} = \\frac{18}{30} = 0,60\\text{ A}$.",
+          "Intensité principale $I_p$ : Méthode 1 (loi des nœuds) : $I_p = I_1 + I_2 = 0,30 + 0,60 = 0,90\\text{ A}$. Méthode 2 (résistance équivalente) : $I_p = \\frac{U}{R_p} = \\frac{18}{20} = 0,90\\text{ A}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma d'un générateur de 12V branché en série avec deux résistors R1 et R2."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème type BFEM - Caractéristique et association",
-        "enonce": "Au cours d'une séance de travaux pratiques en classe de troisième à Saint-Louis, les élèves relèvent les mesures de la tension U aux bornes d'un résistor mystère et de l'intensité I correspondante : - Pour $I_1 = 0,02\\,\\text{A}$, $U_1 = 1\\,\\text{V}$. - Pour $I_2 = 0,06\\,\\text{A}$, $U_2 = 3\\,\\text{V}$. - Pour $I_3 = 0,10\\,\\text{A}$, $U_3 = 5\\,\\text{V}$. 1. Trace l'allure de la caractéristique $U(I)$ (Échelle : 1 cm pour 0,02 A et 1 cm pour 1 V). 2. Détermine graphiquement ou par calcul la valeur de la résistance R. 3. Ce résistor est maintenant associé en série avec un second résistor de résistance $R' = 30\\,\\Omega$ sous une tension totale de $12\\,\\text{V}$. Calcule l'intensité du nouveau courant dans le circuit.",
+        "type": "Approfondissement",
+        "titre": "Protection d’une DEL par un conducteur ohmique en série",
+        "enonce": "Une diode électroluminescente (DEL) rouge fonctionne normalement sous une tension $U_{\\text{DEL}} = 2,0\\text{ V}$ lorsqu’elle est traversée par un courant d’intensité maximale $I = 20\\text{ mA}$. On souhaite l’alimenter à partir d’une pile plate de tension $U_G = 9,0\\text{ V}$ en plaçant un conducteur ohmique de protection $R$ en série avec la DEL. 1. Pourquoi ne faut-il pas brancher la DEL directement sur la pile de $9\\text{ V}$ ? 2. Calculer la tension $U_R$ qui doit exister aux bornes du résistor $R$. 3. En appliquant la loi d’Ohm, calculer la valeur minimale de la résistance $R$ à choisir. 4. Indiquer les trois premiers anneaux du code des couleurs correspondant à cette valeur exacte.",
         "corrige_etapes": [
-          "1. Tracé de la droite passant par l'origine et les points de coordonnées (0,02;1), (0,06;3), (0,10;5).",
-          "2. Calcul de R : $R = \\frac{U_3}{I_3} = \\frac{5}{0,10} = 50\\,\\Omega$.",
-          "3. Résistance équivalente en série : $R_{tot} = R + R' = 50 + 30 = 80\\,\\Omega$. Intensité du courant : $I = \\frac{12}{80} = 0,15\\,\\text{A}$."
+          "1. Si l’on branche directement la DEL sur $9\\text{ V}$ (bien au-dessus de sa tension nominale de $2\\text{ V}$), l’intensité qui la traverse devient très élevée et détruit immédiatement la DEL.",
+          "2. Dans le circuit en série (pile, résistor $R$, DEL), la loi d’additivité des tensions donne $U_G = U_R + U_{\\text{DEL}}$, soit $U_R = U_G - U_{\\text{DEL}} = 9,0 - 2,0 = 7,0\\text{ V}$.",
+          "3. Conversion : $I = 20\\text{ mA} = 0,020\\text{ A}$. Loi d’Ohm aux bornes de $R$ : $R = \\frac{U_R}{I} = \\frac{7,0}{0,020} = 350\\,\\Omega$.",
+          "4. Pour $R = 350\\,\\Omega = 35 \\times 10^1\\,\\Omega$ : $3 \\rightarrow$ Orange, $5 \\rightarrow$ Vert, $1 \\rightarrow$ Marron. Les trois premiers anneaux sont Orange – Vert – Marron."
         ],
-        "necessite_schema": true,
-        "description_schema": "Repère orthonormé représentant la caractéristique U en fonction de I avec une droite croissante."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Association mixte de trois conducteurs ohmiques",
+        "enonce": "On considère une portion de circuit $AB$ alimentée sous une tension continue constante $U_{AB} = 24\\text{ V}$. Elle comprend un conducteur ohmique $R_1 = 20\\,\\Omega$ monté en série avec un ensemble constitué de deux conducteurs ohmiques $R_2 = 60\\,\\Omega$ et $R_3 = 30\\,\\Omega$ branchés en parallèle entre deux nœuds $C$ et $B$. 1. Calculer la résistance équivalente $R_{CB}$ de l’association en parallèle de $R_2$ et $R_3$. 2. En déduire la résistance équivalente totale $R_{AB}$ entre $A$ et $B$. 3. Calculer l’intensité principale $I_1$ du courant traversant $R_1$. 4. Calculer la tension $U_{AC}$ aux bornes de $R_1$, puis la tension $U_{CB}$ aux bornes de l’association en parallèle. 5. En déduire les intensités $I_2$ et $I_3$ traversant respectivement $R_2$ et $R_3$, et vérifier la loi des nœuds en $C$.",
+        "corrige_etapes": [
+          "1. Résistance équivalente de $R_2$ et $R_3$ en parallèle : $R_{CB} = \\frac{R_2 \\cdot R_3}{R_2 + R_3} = \\frac{60 \\times 30}{60 + 30} = \\frac{1800}{90} = 20\\,\\Omega$.",
+          "2. $R_1$ étant en série avec $R_{CB}$, la résistance totale vaut : $R_{AB} = R_1 + R_{CB} = 20 + 20 = 40\\,\\Omega$.",
+          "3. Intensité principale : $I_1 = \\frac{U_{AB}}{R_{AB}} = \\frac{24}{40} = 0,60\\text{ A}$.",
+          "4. Tension aux bornes de $R_1$ : $U_{AC} = R_1 \\cdot I_1 = 20 \\times 0,60 = 12\\text{ V}$. Tension aux bornes de l’association parallèle : $U_{CB} = U_{AB} - U_{AC} = 24 - 12 = 12\\text{ V}$ (ou $U_{CB} = R_{CB} \\cdot I_1 = 20 \\times 0,60 = 12\\text{ V}$).",
+          "5. Intensités dérivées : $I_2 = \\frac{U_{CB}}{R_2} = \\frac{12}{60} = 0,20\\text{ A}$ et $I_3 = \\frac{U_{CB}}{R_3} = \\frac{12}{30} = 0,40\\text{ A}$. Vérification de la loi des nœuds en $C$ : $I_2 + I_3 = 0,20 + 0,40 = 0,60\\text{ A} = I_1$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Diviseur de tension pour capteur électronique",
+        "enonce": "Dans un projet de station météo scolaire à Saint-Louis, des élèves doivent alimenter un capteur électronique qui nécessite une tension exacte $U_s = 4,5\\text{ V}$ à partir d’une batterie de tension $U_e = 12\\text{ V}$. Ils réalisent un montage diviseur de tension composé de deux résistances $R_1$ et $R_2$ en série, la tension de sortie $U_s$ étant prélevée à vide aux bornes de $R_2$. On choisit $R_2 = 150\\,\\Omega$. 1. Rappeler l’expression littérale de $U_s$ en fonction de $U_e$, $R_1$ et $R_2$. 2. Calculer la valeur de la résistance $R_1$ à placer en série avec $R_2$ pour obtenir exactement $U_s = 4,5\\text{ V}$. 3. Calculer la tension $U_1$ aux bornes de $R_1$ et l’intensité $I$ du courant débité par la batterie. 4. On dispose au laboratoire uniquement de deux résistors de $500\\,\\Omega$ chacun. Comment les associer (série ou parallèle) pour réaliser la résistance $R_1$ calculée à la question 2 ? Justifier par le calcul.",
+        "corrige_etapes": [
+          "1. Relation du pont diviseur de tension : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$.",
+          "2. Calcul de $R_1$ : $\\frac{U_s}{U_e} = \\frac{R_2}{R_1 + R_2} \\implies R_1 + R_2 = R_2 \\cdot \\frac{U_e}{U_s} = 150 \\times \\frac{12}{4,5} = 400\\,\\Omega$. Donc $R_1 = 400 - 150 = 250\\,\\Omega$.",
+          "3. Tension aux bornes de $R_1$ : $U_1 = U_e - U_s = 12 - 4,5 = 7,5\\text{ V}$. Intensité du courant : $I = \\frac{U_e}{R_1 + R_2} = \\frac{12}{400} = 0,030\\text{ A} = 30\\text{ mA}$.",
+          "4. Pour obtenir $250\\,\\Omega$ à partir de deux résistors identiques de $500\\,\\Omega$, il faut les associer en PARALLÈLE : $R_{\\text{eq}} = \\frac{500}{2} = 250\\,\\Omega = R_1$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est l'unité légale de la résistance électrique ?",
+        "question": "Quelle relation traduit la loi d’Ohm pour un conducteur ohmique de résistance $R$ ?",
         "options": [
-          "Le volt (V)",
-          "L'ampère (A)",
-          "L'ohm ($Ω$)",
-          "Le watt (W)"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'ohm, symbolisé par la lettre grecque oméga ($Ω$), est l'unité internationale de la résistance électrique."
-      },
-      {
-        "question": "Que vaut la résistance équivalente de deux résistors de 50 ohms montés en série ?",
-        "options": [
-          "25 ohms",
-          "50 ohms",
-          "100 ohms",
-          "0 ohm"
-        ],
-        "correctIndex": 2,
-        "explanation": "Pour un montage en série, les résistances s'ajoutent : R_eq = 50 + 50 = 100 ohms."
-      },
-      {
-        "question": "Si la tension aux bornes d'un résistor double, que fait l'intensité du courant qui le traverse ?",
-        "options": [
-          "Elle est divisée par deux",
-          "Elle double",
-          "Elle reste constante",
-          "Elle devient nulle"
+          "$I = U \\cdot R$",
+          "$U = R \\cdot I$",
+          "$R = U \\cdot I$",
+          "$U = \\frac{R}{I}$"
         ],
         "correctIndex": 1,
-        "explanation": "D'après la loi d'Ohm U = R x I, la tension et l'intensité sont proportionnelles. Si U double, I double également."
+        "explanation": "La loi d’Ohm s’écrit $U = R \\cdot I$ (avec $U$ en $\\text{V}$, $R$ en $\\Omega$ et $I$ en $\\text{A}$)."
       },
       {
-        "question": "La caractéristique U(I) d'un conducteur ohmique est :",
+        "question": "Quelle est l’allure de la caractéristique $U = f(I)$ d’un conducteur ohmique ?",
         "options": [
           "Une parabole",
-          "Une droite passant par l'origine",
-          "Une sinusoïde",
-          "Une droite ne passant pas par l'origine"
-        ],
-        "correctIndex": 1,
-        "explanation": "Puisque U est proportionnel à I, la courbe représentative est une droite linéaire passant par l'origine du repère."
-      },
-      {
-        "question": "Comment calcule-t-on la résistance équivalente de deux résistors R1 et R2 en dérivation ?",
-        "options": [
-          "R_eq = R1 + R2",
-          "R_eq = (R1 x R2) / (R1 + R2)",
-          "R_eq = R1 - R2",
-          "R_eq = R1 / R2"
-        ],
-        "correctIndex": 1,
-        "explanation": "En partant de 1/R_eq = 1/R1 + 1/R2, en réduisant au même dénominateur, on obtient R_eq = (R1 x R2) / (R1 + R2)."
-      },
-      {
-        "question": "Quel appareil utilise-t-on pour mesurer la tension aux bornes d'un résistor ?",
-        "options": [
-          "Un ampèremètre branché en série",
-          "Un ohmmètre",
-          "Un voltmètre branché en dérivation",
-          "Un wattmètre"
+          "Une droite horizontale",
+          "Une droite passant par l’origine $O(0\\,;\\,0)$",
+          "Un cercle centré sur l’origine"
         ],
         "correctIndex": 2,
-        "explanation": "Le voltmètre se branche toujours en dérivation (en parallèle) aux bornes du dipôle dont on veut mesurer la tension."
+        "explanation": "Comme $U$ est proportionnelle à $I$, la caractéristique $U = f(I)$ est une droite passant par l’origine dont la pente vaut $R$."
+      },
+      {
+        "question": "Un conducteur ohmique de résistance $R = 50\\,\\Omega$ est traversé par un courant $I = 200\\text{ mA}$. Quelle tension $U$ existe à ses bornes ?",
+        "options": [
+          "$10\\,000\\text{ V}$",
+          "$10\\text{ V}$",
+          "$250\\text{ V}$",
+          "$4\\text{ V}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conversion : $I = 200\\text{ mA} = 0,20\\text{ A}$. Loi d’Ohm : $U = R \\cdot I = 50 \\times 0,20 = 10\\text{ V}$."
+      },
+      {
+        "question": "Comment mesure-t-on directement la résistance d’un résistor avec un ohmmètre ?",
+        "options": [
+          "En le laissant branché sur la pile allumée",
+          "En le débranchant du circuit (hors tension) et en reliant ses bornes à l’ohmmètre",
+          "En le plongeant dans l’eau salée",
+          "En branchant un ampèremètre en parallèle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un ohmmètre s’utilise toujours sur un composant isolé, hors circuit et hors tension."
+      },
+      {
+        "question": "Si l’on double la longueur $L$ d’un fil métallique homogène sans changer sa section $S$, que devient sa résistance $R$ ?",
+        "options": [
+          "Elle est divisée par 2",
+          "Elle reste inchangée",
+          "Elle est multipliée par 2",
+          "Elle est multipliée par 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "D’après $R = \\rho \\frac{L}{S}$, la résistance est proportionnelle à la longueur $L$ : si $L$ double, $R$ double."
+      },
+      {
+        "question": "Dans le code des couleurs, quelle est la valeur nominale d’un résistor portant les anneaux Rouge (2) – Noir (0) – Marron (1) ?",
+        "options": [
+          "$201\\,\\Omega$",
+          "$200\\,\\Omega$",
+          "$20\\,\\Omega$",
+          "$2000\\,\\Omega$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rouge = 2, Noir = 0, Marron = $\\times 10^1$, donc $R = 20 \\times 10^1 = 200\\,\\Omega$."
+      },
+      {
+        "question": "Quelle est la résistance équivalente de deux résistors $R_1 = 47\\,\\Omega$ et $R_2 = 33\\,\\Omega$ branchés en série ?",
+        "options": [
+          "$14\\,\\Omega$",
+          "$80\\,\\Omega$",
+          "$19,4\\,\\Omega$",
+          "$1551\\,\\Omega$"
+        ],
+        "correctIndex": 1,
+        "explanation": "En série, les résistances s’additionnent : $R_{\\text{eq}} = 47 + 33 = 80\\,\\Omega$."
+      },
+      {
+        "question": "Quelle est la résistance équivalente de deux résistors $R_1 = 60\\,\\Omega$ et $R_2 = 60\\,\\Omega$ branchés en parallèle ?",
+        "options": [
+          "$120\\,\\Omega$",
+          "$60\\,\\Omega$",
+          "$30\\,\\Omega$",
+          "$1\\,\\Omega$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pour deux résistances identiques en parallèle : $R_{\\text{eq}} = \\frac{60 \\times 60}{60 + 60} = \\frac{60}{2} = 30\\,\\Omega$."
+      },
+      {
+        "question": "Deux résistances $R_1 = 10\\,\\Omega$ et $R_2 = 1000\\,\\Omega$ sont branchées en parallèle. Que peut-on affirmer immédiatement sur $R_{\\text{eq}}$ ?",
+        "options": [
+          "$R_{\\text{eq}} > 1000\\,\\Omega$",
+          "$R_{\\text{eq}} = 505\\,\\Omega$",
+          "$R_{\\text{eq}} < 10\\,\\Omega$",
+          "$R_{\\text{eq}} = 1010\\,\\Omega$"
+        ],
+        "correctIndex": 2,
+        "explanation": "En parallèle, la résistance équivalente est toujours strictement inférieure à la plus petite des résistances ($R_{\\text{eq}} < 10\\,\\Omega$)."
+      },
+      {
+        "question": "Dans un pont diviseur de tension ($R_1$ et $R_2$ en série sous $U_e$), quelle formule donne la tension de sortie $U_s$ aux bornes de $R_2$ ?",
+        "options": [
+          "$U_s = U_e \\cdot \\frac{R_1}{R_2}$",
+          "$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$",
+          "$U_s = U_e \\cdot (R_1 + R_2)$",
+          "$U_s = U_e \\cdot \\frac{R_1 + R_2}{R_2}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La formule du diviseur de tension aux bornes de $R_2$ est $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$."
+      },
+      {
+        "question": "Un diviseur de tension utilise $R_1 = 200\\,\\Omega$ et $R_2 = 200\\,\\Omega$ sous une tension d’entrée $U_e = 10\\text{ V}$. Quelle est la tension $U_s$ aux bornes de $R_2$ ?",
+        "options": [
+          "$10\\text{ V}$",
+          "$5\\text{ V}$",
+          "$2,5\\text{ V}$",
+          "$0\\text{ V}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lorsque $R_1 = R_2$, la tension d’entrée se partage exactement en deux parts égales : $U_s = \\frac{10}{2} = 5\\text{ V}$."
+      },
+      {
+        "question": "Quel composant permet d’obtenir une tension de sortie réglable continûment entre $0\\text{ V}$ et $U_e$ ?",
+        "options": [
+          "Un interrupteur simple",
+          "Un potentiomètre",
+          "Un fusible",
+          "Un ampèremètre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un potentiomètre est une résistance variable à trois bornes (avec curseur mobile) utilisée en diviseur de tension réglable."
       }
     ],
     "fiche_memo": [
-      "La loi d'Ohm s'exprime par la formule U = R x I (avec U en volts, R en ohms et I en ampères).",
-      "La caractéristique U(I) d'un résistor est une droite linéaire passant par l'origine.",
-      "Pour des résistors en série : R_eq = R1 + R2 + ...",
-      "Pour des résistors en dérivation : 1/R_eq = 1/R1 + 1/R2 + ...",
-      "Le pont diviseur de tension permet de répartir la tension d'alimentation proportionnellement aux valeurs des résistances.",
-      "Les conversions d'unités sont indispensables : 1 mA = 0,001 A et 1 kΩ = 1000 Ω."
+      "Loi d’Ohm : $U = R \\cdot I$ ($U$ en $\\text{V}$, $R$ en $\\Omega$, $I$ en $\\text{A}$).",
+      "La caractéristique $U = f(I)$ d’un conducteur ohmique est une droite passant par l’origine, de pente égale à $R$.",
+      "Résistance d’un fil cylindrique homogène : $R = \\rho \\cdot \\frac{L}{S}$ ($\\rho$ résistivité, $L$ longueur, $S$ section).",
+      "Code des couleurs à 4 anneaux : $R = (10a + b) \\times 10^c\\,\\Omega$ (0 Noir, 1 Marron, 2 Rouge, 3 Orange, 4 Jaune, 5 Vert, 6 Bleu, 7 Violet, 8 Gris, 9 Blanc ; tolérance Or $\\pm 5\\%$, Argent $\\pm 10\\%$).",
+      "Association en série : $R_{\\text{eq}} = R_1 + R_2$ (toujours plus grande que chaque résistance).",
+      "Association en parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, soit pour deux résistances $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$ (toujours plus petite que la plus petite résistance).",
+      "Diviseur de tension (à vide aux bornes de $R_2$) : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$.",
+      "Mesure directe à l’ohmmètre : toujours débrancher le conducteur ohmique du circuit (hors tension)."
     ],
     "lexique": [
       {
-        "terme": "Résistor",
-        "definition": "Dipôle électrique passif conçu pour présenter une résistance déterminée au passage du courant."
+        "terme": "Conducteur ohmique (résistor)",
+        "definition": "Dipôle passif et symétrique qui obéit à la loi d’Ohm ($U = R \\cdot I$) et limite l’intensité du courant."
       },
       {
-        "terme": "Résistance électrique",
-        "definition": "Grandeur physique caractérisant l'aptitude d'un conducteur à s'opposer au passage du courant électrique."
+        "terme": "Résistance électrique ($R$)",
+        "definition": "Grandeur physique mesurant l’opposition d’un conducteur au passage du courant électrique, exprimée en ohms ($\\Omega$)."
       },
       {
-        "terme": "Loi d'Ohm",
-        "definition": "Loi physique stipulant que la tension aux bornes d'un résistor est égale au produit de sa résistance par l'intensité du courant."
+        "terme": "Loi d’Ohm",
+        "definition": "Relation de proportionnalité entre la tension $U$ aux bornes d’un conducteur ohmique et l’intensité $I$ qui le traverse : $U = R \\cdot I$."
       },
       {
-        "terme": "Caractéristique U(I)",
-        "definition": "Courbe représentant les variations de la tension U aux bornes d'un dipôle en fonction de l'intensité I du courant."
+        "terme": "Caractéristique $U = f(I)$",
+        "definition": "Courbe représentant les variations de la tension $U$ aux bornes d’un dipôle en fonction de l’intensité $I$ qui le traverse."
       },
       {
-        "terme": "Résistance équivalente",
-        "definition": "Valeur d'une résistance unique qui pourrait remplacer un groupement de plusieurs résistances sans modifier l'état du circuit."
+        "terme": "Ohmmètre",
+        "definition": "Appareil de mesure permettant de lire directement la valeur d’une résistance électrique hors circuit."
+      },
+      {
+        "terme": "Résistivité ($\\rho$)",
+        "definition": "Propriété propre à chaque matériau traduisant sa capacité à s’opposer au passage du courant, exprimée en $\\Omega\\cdot\\text{m}$."
+      },
+      {
+        "terme": "Résistance équivalente ($R_{\\text{eq}}$)",
+        "definition": "Valeur de la résistance unique qui peut remplacer une association de résistors sans modifier l’intensité principale ni la tension globale."
       },
       {
         "terme": "Diviseur de tension",
-        "definition": "Montage électrique simple permettant de diviser une tension d'entrée en plusieurs tensions de sorties plus faibles."
+        "definition": "Montage de deux résistances en série permettant d’obtenir une tension de sortie inférieure et proportionnelle à la tension d’entrée."
+      },
+      {
+        "terme": "Potentiomètre",
+        "definition": "Résistance variable à trois bornes dotée d’un curseur mobile permettant de faire varier continûment une tension de sortie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Énonce la loi d’Ohm et précise les trois formes de la formule ainsi que les unités SI.",
+        "back": "$U = R \\cdot I$, $I = \\frac{U}{R}$, $R = \\frac{U}{I}$ avec $U$ en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$)."
+      },
+      {
+        "tag": "Graphique",
+        "front": "Quelle est l’allure de la caractéristique $U = f(I)$ d’un conducteur ohmique et que représente sa pente ?",
+        "back": "C’est une droite passant par l’origine $O(0\\,;\\,0)$ ; son coefficient directeur (pente) est égal à la résistance $R$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on la résistance d’un fil cylindrique de longueur $L$, de section $S$ et de résistivité $\\rho$ ?",
+        "back": "$R = \\rho \\cdot \\frac{L}{S}$ (avec $\\rho$ en $\\Omega\\cdot\\text{m}$, $L$ en $\\text{m}$ et $S$ en $\\text{m}^2$)."
+      },
+      {
+        "tag": "Association",
+        "front": "Quelles sont les formules de la résistance équivalente pour $R_1$ et $R_2$ en série puis en parallèle ?",
+        "back": "En série : $R_{\\text{eq}} = R_1 + R_2$. En parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, soit $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle est la formule du pont diviseur de tension donnant $U_s$ aux bornes de $R_2$ ?",
+        "back": "$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$ (montage à vide, $R_1$ et $R_2$ en série sous $U_e$)."
+      },
+      {
+        "tag": "Code couleurs",
+        "front": "Comment lit-on la valeur d’un résistor à 4 anneaux ($a, b, c$, tolérance) ?",
+        "back": "$R = (10a + b) \\times 10^c\\,\\Omega$ (les deux premiers anneaux donnent les deux chiffres, le troisième donne le nombre de zéros, le quatrième la tolérance)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Physique — Électricité",
-    "resume_court": "Étude complète du résistor, de la loi d'Ohm U = R x I, des méthodes d'association des résistances en série et en dérivation, ainsi que du principe du diviseur de tension."
+    }
   },
   {
     "id": "3eme-pc-07-energie-rendement",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 7,
     "titre_chapitre": "P7. Énergie et rendement",
     "duree_heures": 4.5,
+    "partie": "Partie 4 : Physique — Énergie",
+    "resume_court": "Étude complète de l'énergie mécanique (cinétique, potentielle de pesanteur et conservation), de l'énergie électrique (E = P·t, effet Joule E = R·I²·t, facture Senelec en kWh et FCFA) et du rendement énergétique des convertisseurs.",
     "objectifs_pedagogiques": [
-      "Calculer une énergie électrique E = P * t en joules et en wattheures ou kilowattheures",
-      "Comprendre le fonctionnement et les applications de l'effet Joule dans le contexte domestique",
-      "Calculer le rendement énergétique d'un appareil ou d'un système de conversion d'énergie"
+      "Calculer l'énergie cinétique $E_c = \\frac{1}{2} m v^2$, l'énergie potentielle de pesanteur $E_p = m g h$ et l'énergie mécanique $E_m = E_c + E_p$ d'un solide",
+      "Expliquer les transformations mutuelles entre énergie cinétique et énergie potentielle ainsi que la conservation de l'énergie mécanique en l'absence de frottements",
+      "Calculer l'énergie électrique $E = P \\cdot t = U \\cdot I \\cdot t$ en joules (J), wattheures (Wh) et kilowattheures (kWh) et établir une facture Senelec en FCFA",
+      "Appliquer la loi de Joule $E_J = R \\cdot I^2 \\cdot t$ et identifier ses applications utiles et ses pertes dans les installations électriques",
+      "Déterminer le rendement énergétique $\\eta = E_u / E_a = P_u / P_a$ d'un appareil ou d'une chaîne énergétique"
     ],
     "prerequis": [
-      "Notion de puissance électrique P = U * I",
-      "Unités légales du Système International (Joule, Watt, Seconde)",
-      "Loi d'ohm et résistances électriques"
+      "Expression du travail mécanique $W = F \\cdot d$ et de la puissance mécanique $P = W / t$",
+      "Puissance électrique $P = U \\cdot I$ et loi d'Ohm $U = R \\cdot I$",
+      "Conversions d’unités de vitesse ($\\text{km/h}$ en $\\text{m/s}$), de temps (heures, minutes, secondes) et de masse ($\\text{g}$ en $\\text{kg}$)"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est l'unité légale (Système International) de toute forme d'énergie ?",
+        "options": [
+          "Le watt (W)",
+          "Le joule (J)",
+          "Le kilowattheure (kWh)",
+          "Le newton (N)"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans le Système International (SI), toute énergie (mécanique, électrique, thermique) s'exprime en joules (J). Le watt est l'unité de puissance et le kWh est une unité pratique d'énergie."
+      },
+      {
+        "question": "Un appareil électrique de puissance $P = 1000\\,\\text{W}$ fonctionne pendant $2\\,\\text{h}$. Quelle énergie consomme-t-il ?",
+        "options": [
+          "$2000\\,\\text{J}$",
+          "$2\\,\\text{kWh}$",
+          "$500\\,\\text{Wh}$",
+          "$2\\,\\text{W}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P = 1000\\,\\text{W} = 1\\,\\text{kW}$. Donc $E = P \\cdot t = 1\\,\\text{kW} \\times 2\\,\\text{h} = 2\\,\\text{kWh} = 2000\\,\\text{Wh}$."
+      },
+      {
+        "question": "Comment convertit-on une vitesse de $72\\,\\text{km/h}$ en $\\text{m/s}$ ?",
+        "options": [
+          "On multiplie par $3,6$ : $259,2\\,\\text{m/s}$",
+          "On divise par $3,6$ : $20\\,\\text{m/s}$",
+          "On divise par $60$ : $1,2\\,\\text{m/s}$",
+          "On multiplie par $1000$ : $72000\\,\\text{m/s}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comme $1\\,\\text{km} = 1000\\,\\text{m}$ et $1\\,\\text{h} = 3600\\,\\text{s}$, on divise par $3,6$ : $72 / 3,6 = 20\\,\\text{m/s}$."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Puissance et énergie électrique",
+        "titre": "1. Énergie cinétique, énergie potentielle de pesanteur et énergie mécanique",
         "explication_complete": [
-          "L'énergie électrique consommée par un appareil dépend à la fois de sa puissance nominale et de la durée pendant laquelle il fonctionne. La puissance électrique $P$ représente la vitesse à laquelle l'énergie est consommée ou transférée.",
-          "Pour exprimer l'énergie électrique $E$ reçue ou fournie par un appareil de puissance $P$ pendant un intervalle de temps $t$, on utilise la relation fondamentale : $E = P \\times t$. Si la puissance est exprimée en watts ($W$) et le temps en secondes ($s$), l'énergie est obtenue en joules ($J$).",
-          "Dans la vie quotidienne, notamment pour la facturation de l'électricité par la Senelec, l'utilisation du joule est peu pratique en raison de sa trop petite valeur. On utilise alors le kilowattheure ($kWh$), qui correspond à l'énergie consommée par un appareil d'une puissance de $1\\,kW$ fonctionnant pendant $1\\,heure$."
+          "Un corps possède de l'énergie lorsqu'il est capable d'effectuer un travail mécanique, de produire de la chaleur ou de déformer un autre objet. En mécanique, on distingue deux formes fondamentales : l'énergie cinétique, liée au mouvement, et l'énergie potentielle de pesanteur, liée à la position en altitude par rapport à un niveau de référence (généralement le sol).",
+          "L'énergie cinétique $E_c$ d'un solide de masse $m$ (en kilogrammes, $\\text{kg}$) animé d'une vitesse $v$ (en mètres par seconde, $\\text{m/s}$) est donnée par la relation $$E_c = \\frac{1}{2} m v^2$$. Elle est proportionnelle à la masse et au carré de la vitesse : si la vitesse d'un véhicule sur l'autoroute à péage Dakar-Diamniadio double, son énergie cinétique est multipliée par $4$, ce qui explique pourquoi la distance de freinage augmente très rapidement avec la vitesse.",
+          "L'énergie potentielle de pesanteur $E_p$ d'un corps de masse $m$ situé à une altitude $h$ (en mètres, $\\text{m}$) au-dessus du niveau de référence où $E_p = 0$ vaut $$E_p = m \\cdot g \\cdot h = P \\cdot h$$ où $g$ est l'intensité de la pesanteur ($g \\approx 9,8\\,\\text{N/kg}$ ou $10\\,\\text{N/kg}$ au Sénégal) et $P = m \\cdot g$ le poids du corps. Par exemple, l'eau stockée dans un château d'eau à Thiès possède une grande énergie potentielle de pesanteur.",
+          "L'énergie mécanique totale $E_m$ d'un solide est la somme de son énergie cinétique et de son énergie potentielle de pesanteur : $$E_m = E_c + E_p$$. Lors d'une chute libre sans frottements (ou sur un plan incliné parfaitement lisse), l'énergie mécanique se conserve : $E_m = \\text{constante}$. L'énergie potentielle diminue au fur et à mesure que l'objet descend et se transforme intégralement en énergie cinétique. En présence de frottements (air, sol), une partie de l'énergie mécanique se transforme en énergie thermique (chaleur) et $E_m$ diminue."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Expression de l'énergie électrique",
-            "contenu": "L'énergie électrique $E$ consommée par un appareil s'écrit : $E = P \\times t = U \\times I \\times t$. Avec $E$ en joules ($J$), $P$ en watts ($W$), $U$ en volts ($V$), $I$ en ampères ($A$) et $t$ en secondes ($s$). Si $P$ est en kilowatts ($kW$) et $t$ en heures ($h$), $E$ est en kilowattheures ($kWh$)."
+            "titre": "Formules et conservation de l’énergie mécanique",
+            "contenu": "Pour un solide de masse $m$ (en $\\text{kg}$), de vitesse $v$ (en $\\text{m/s}$) à l'altitude $h$ (en $\\text{m}$) : $E_c = \\frac{1}{2} m v^2$, $E_p = m g h$ et $E_m = E_c + E_p$ (en joules, $\\text{J}$). Sans frottements, $E_m$ reste constante : $E_{c1} + E_{p1} = E_{c2} + E_{p2}$."
           },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Chute d’une mangue dans un verger à Ziguinchor",
+            "contenu": "Une mangue de masse $m = 400\\,\\text{g}$ se détache sans vitesse initiale d'une branche située à $h = 5\\,\\text{m}$ du sol. On néglige la résistance de l'air et on prend $g = 10\\,\\text{N/kg}$. Calculer son énergie mécanique au départ, puis sa vitesse juste avant de toucher le sol.",
+            "conclusion": "Conversion : $m = 400\\,\\text{g} = 0,4\\,\\text{kg}$. Au sommet : $v_1 = 0$ donc $E_{c1} = 0\\,\\text{J}$ et $E_{p1} = m g h = 0,4 \\times 10 \\times 5 = 20\\,\\text{J}$, d'où $E_m = 20\\,\\text{J}$. Au sol ($h_2 = 0$) : $E_{p2} = 0\\,\\text{J}$, et par conservation $E_{c2} = E_m = 20\\,\\text{J}$. Or $\\frac{1}{2} m v_2^2 = 20 \\Rightarrow v_2^2 = \\frac{2 \\times 20}{0,4} = 100 \\Rightarrow v_2 = \\sqrt{100} = 10\\,\\text{m/s}$."
+          }
+        ],
+        "formules": [
+          "E_c = \\frac{1}{2} m v^2",
+          "E_p = m \\cdot g \\cdot h",
+          "E_m = E_c + E_p"
+        ]
+      },
+      {
+        "titre": "2. Énergie électrique et facturation Senelec",
+        "explication_complete": [
+          "Lorsqu'un appareil électrique de puissance nominale $P$ fonctionne pendant une durée $t$, il consomme une énergie électrique $E$ proportionnelle à $P$ et à $t$ : $$E = P \\cdot t$$. En courant continu ou pour un appareil purement résistif (lampe à incandescence, fer à repasser, bouilloire) soumis à une tension $U$ et traversé par une intensité $I$, la puissance vaut $P = U \\cdot I$, ce qui donne $$E = U \\cdot I \\cdot t$$.",
+          "Le choix des unités est essentiel dans les calculs du BFEM. Si $P$ est exprimée en watts ($\\text{W}$) et $t$ en secondes ($\\text{s}$), l'énergie $E$ est obtenue en joules ($\\text{J}$). Dans la vie courante et sur les compteurs électriques (classiques ou prépayés Woyofal de la Senelec), le joule est une unité trop petite : on utilise le wattheure ($\\text{Wh}$) ou le kilowattheure ($\\text{kWh}$). Si $P$ est en $\\text{kW}$ et $t$ en heures ($\\text{h}$), alors $E$ est directement en $\\text{kWh}$.",
+          "Les relations de conversion entre ces unités doivent être maîtrisées sans hésitation : $1\\,\\text{Wh} = 1\\,\\text{W} \\times 3600\\,\\text{s} = 3600\\,\\text{J}$, et comme $1\\,\\text{kWh} = 1000\\,\\text{Wh}$, on obtient $$1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J} = 3,6 \\times 10^6\\,\\text{J}$$. Sur un compteur électrique à disque ou numérique, l'énergie consommée sur une période correspond à la différence entre le nouvel index et l'ancien index : $E = \\text{Index}_{\\text{nouveau}} - \\text{Index}_{\\text{ancien}}$.",
+          "Pour calculer le coût d'une consommation d'électricité au Sénégal (facture Senelec), on multiplie l'énergie totale consommée en $\\text{kWh}$ par le prix unitaire du kilowattheure en francs CFA (par exemple autour de $95$ à $120\\,\\text{FCFA/kWh}$ selon la tranche sociale ou domestique), puis on ajoute éventuellement la redevance fixe et les taxes (TVA, taxe communale) si l'énoncé les précise. L'utilisation de lampes LED basse consommation ($10\\,\\text{W}$ au lieu de $60\\,\\text{W}$) permet de réduire fortement cette facture."
+        ],
+        "encadres": [
           {
             "type": "METHODE",
-            "titre": "Conversion entre Joules et kilowattheures",
-            "contenu": "Pour convertir des kilowattheures en joules, on se rappelle que $1\\,kWh = 1000\\,W \\times 3600\\,s = 3\\,600\\,000\\,J = 3,6 \\times 10^6\\,J$. Inversement, pour passer des joules aux kilowattheures, on divise par $3\\,600\\,000$."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de la consommation d'un climatiseur à Dakar",
-            "contenu": "Un climatiseur de puissance $P = 1500\\,W$ fonctionne pendant $4\\,h$ par jour dans une maison à Ouakam. 1) Calculer l'énergie consommée en wattheures ($Wh$). 2) Calculer cette même énergie en joules ($J$).",
-            "conclusion": "1) $E = P \\times t = 1500\\,W \\times 4\\,h = 6000\\,Wh = 6\\,kWh$. 2) $E = 6000\\,Wh \\times 3600\\,s = 21\\,600\\,000\\,J = 2,16 \\times 10^7\\,J$."
+            "titre": "Choisir les bonnes unités pour E = P · t",
+            "contenu": "Pour obtenir $E$ en joules ($\\text{J}$), convertir $P$ en $\\text{W}$ et $t$ en $\\text{s}$ ($1\\,\\text{min} = 60\\,\\text{s}$, $1\\,\\text{h} = 3600\\,\\text{s}$). Pour obtenir $E$ en $\\text{kWh}$, convertir $P$ en $\\text{kW}$ (diviser par $1000$) et $t$ en $\\text{h}$ (diviser les minutes par $60$). Retenir : $1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}$."
           },
           {
             "type": "ATTENTION",
-            "titre": "Attention aux unités de temps",
-            "contenu": "Ne jamais multiplier directement des watts par des heures pour obtenir des joules. Les watts doivent impérativement être multipliés par des secondes, ou les kilowatts par des heures."
+            "titre": "Ne pas confondre puissance (W) et énergie (Wh ou J)",
+            "contenu": "Une plaque signalétique indiquant « $220\\,\\text{V} - 1200\\,\\text{W}$ » donne la tension nominale et la puissance nominale, jamais l'énergie. De même, ne multipliez jamais des watts par des minutes ou des heures pour prétendre obtenir des joules."
           }
         ],
         "formules": [
-          "E = P \\times t",
-          "E = U \\times I \\times t",
-          "1\\,kWh = 3,6 \\times 10^6\\,J"
+          "E = P \\cdot t = U \\cdot I \\cdot t",
+          "1\\,\\text{Wh} = 3600\\,\\text{J}",
+          "1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}"
         ]
       },
       {
-        "titre": "2. Effet Joule et énergie thermique",
+        "titre": "3. Effet Joule et énergie thermique",
         "explication_complete": [
-          "Lorsqu'un courant électrique traverse un conducteur ohmique de résistance $R$, une partie de l'énergie électrique est intégralement convertie en énergie thermique (chaleur). Ce phénomène physique universel est appelé l'effet Joule.",
-          "L'énergie thermique dégagée par effet Joule s'exprime par la relation : $E_j = R \\times I^2 \\times t$. Cette conversion peut être souhaitée (dans le cas des radiateurs, fers à repasser, bouilloires électriques) ou redoutée (pertes d'énergie dans les lignes à haute tension de transport de l'électricité)."
+          "Lorsqu'un courant électrique d'intensité $I$ traverse un conducteur ohmique (résistor) de résistance $R$, celui-ci s'échauffe : l'énergie électrique reçue est intégralement transformée en énergie thermique (chaleur). Ce phénomène physique est appelé effet Joule.",
+          "En combinant la relation de l'énergie électrique $E = U \\cdot I \\cdot t$ avec la loi d'Ohm $U = R \\cdot I$, on obtient l'expression de la loi de Joule : $$E_J = R \\cdot I^2 \\cdot t$$ où $E_J$ est l'énergie thermique dégagée en joules ($\\text{J}$), $R$ la résistance en ohms ($\\Omega$), $I$ l'intensité en ampères ($\\text{A}$) et $t$ la durée en secondes ($\\text{s}$). On peut également exprimer la puissance thermique dissipée par effet Joule : $P_J = R \\cdot I^2 = \\frac{U^2}{R}$.",
+          "L'effet Joule présente des applications utiles très répandues dans les foyers sénégalais : le fer à repasser, la bouilloire électrique, le chauffe-eau, le four électrique, le sèche-cheveux ou encore le fusible de protection (qui fond lorsque l'intensité dépasse une valeur limite afin d'éviter un incendie). Dans tous ces appareils chauffants, l'énergie thermique est l'énergie utile recherchée.",
+          "En revanche, dans d'autres dispositifs, l'effet Joule est un effet nuisible qui entraîne des pertes d'énergie et un risque d'échauffement dangereux : moteurs électriques (ventilateurs, pompes à eau), transformateurs, ordinateurs et lignes de transport haute tension reliant les centrales (Cap des Biches, Sendou, centrale solaire de Bokhol) aux villes. Comme $P_J = R \\cdot I^2$ dépend du carré de l'intensité, la Senelec transporte l'électricité sous très haute tension afin de diminuer $I$ et réduire drastiquement les pertes en ligne."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Loi de Joule",
-            "contenu": "L'énergie thermique $E_j$ dissipée par effet Joule dans un conducteur de résistance $R$ parcouru par un courant d'intensité $I$ pendant une durée $t$ est : $E_j = R \\times I^2 \\times t$, exprimée en joules ($J$)."
+            "titre": "Loi de Joule dans un conducteur ohmique",
+            "contenu": "L'énergie thermique dégagée par effet Joule dans un conducteur de résistance $R$ parcouru par un courant d'intensité $I$ pendant une durée $t$ vaut : $E_J = R \\cdot I^2 \\cdot t$ (ou $E_J = \\frac{U^2}{R} \\cdot t$), avec $R$ en $\\Omega$, $I$ en $\\text{A}$, $t$ en $\\text{s}$ et $E_J$ en $\\text{J}$."
           },
           {
-            "type": "ATTENTION",
-            "titre": "Effets indésirables",
-            "contenu": "Dans les transformateurs et les câbles de transport d'énergie, l'effet Joule provoque un échauffement excessif qui peut détériorer les isolants et constitue une perte d'énergie financière et technique."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Énergie dissipée par un thermo-plongeur",
+            "contenu": "Un thermo-plongeur de résistance $R = 44\\,\\Omega$ est branché sous une tension $U = 220\\,\\text{V}$ pendant $5\\,\\text{min}$. Calculer l'intensité $I$ qui le traverse puis l'énergie thermique $E_J$ dégagée.",
+            "conclusion": "D'après la loi d'Ohm, $I = \\frac{U}{R} = \\frac{220}{44} = 5\\,\\text{A}$. La durée vaut $t = 5 \\times 60 = 300\\,\\text{s}$. L'énergie thermique est $E_J = R \\cdot I^2 \\cdot t = 44 \\times 5^2 \\times 300 = 44 \\times 25 \\times 300 = 330\\,000\\,\\text{J} = 330\\,\\text{kJ}$."
           }
         ],
         "formules": [
-          "E_j = R \\times I^2 \\times t"
+          "E_J = R \\cdot I^2 \\cdot t",
+          "P_J = R \\cdot I^2 = \\frac{U^2}{R}"
         ]
       },
       {
-        "titre": "3. Rendement d’une conversion énergétique",
+        "titre": "4. Chaînes énergétiques et rendement d’une conversion",
         "explication_complete": [
-          "Aucun système de conversion d'énergie n'est parfait. Lorsqu'un appareil reçoit une énergie totale $E_{\\text{reçue}}$ (ou énergie absorbée), il la restitue partiellement sous forme d'énergie utile $E_{\\text{utile}}$, le reste étant généralement dissipé sous forme d'énergie thermique par frottement ou par effet Joule ($E_{\\text{perdue}}$).",
-          "Le rendement énergétique, noté $\\eta$ (lettre grecque êta), est le rapport entre l'énergie utile et l'énergie reçue. Étant un rapport de deux grandeurs de même nature, il s'exprime sans unité ou en pourcentage (%) et est toujours inférieur à $1$ (ou $100\\%$)."
+          "Un convertisseur d'énergie est un dispositif qui transforme une forme d'énergie reçue (dite énergie absorbée $E_a$) en une autre forme d'énergie souhaitée (dite énergie utile $E_u$). Par exemple, un moteur électrique convertit l'énergie électrique en énergie mécanique ; un panneau solaire photovoltaïque convertit l'énergie lumineuse (rayonnante) en énergie électrique ; un alternateur convertit l'énergie mécanique en énergie électrique.",
+          "D'après le principe de conservation de l'énergie, l'énergie ne se crée pas et ne se détruit pas : elle se transforme. Lors de toute conversion réelle, une partie de l'énergie absorbée est dissipée sous forme de pertes $E_p$ (généralement de la chaleur due aux frottements mécaniques ou à l'effet Joule). On écrit le bilan énergétique : $$E_a = E_u + E_{\\text{perdue}}$$ et de même pour les puissances : $P_a = P_u + P_{\\text{perdue}}$.",
+          "Pour évaluer l'efficacité d'un convertisseur, on définit son rendement énergétique, noté $\\eta$ (lettre grecque « êta ») ou $r$, comme le rapport de l'énergie utile sur l'énergie absorbée pendant la même durée : $$\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$$. Le rendement est un nombre sans unité, toujours strictement inférieur à $1$ (ou à $100\\%$) pour un appareil réel, car les pertes ne sont jamais totalement nulles.",
+          "Dans le cas d'une chaîne comprenant plusieurs convertisseurs en série (par exemple une pompe solaire dans les Niayes : panneau solaire de rendement $\\eta_1$ suivi d'une motopompe de rendement $\\eta_2$), le rendement global de la chaîne est le produit des rendements individuels : $$\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2$$. Cette relation montre pourquoi il est important de choisir des équipements performants à chaque maillon d'une installation."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Formule du rendement énergétique",
-            "contenu": "Le rendement $\\eta$ est défini par la relation : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{P_{\\text{utile}}}{P_{\\text{reçue}}}$. Sa valeur est comprise entre $0$ et $1$ (ou entre $0\\%$ et $100\\%$)."
+            "titre": "Rendement énergétique et bilan",
+            "contenu": "Le rendement d'un convertisseur vaut $\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$ (avec $E_u$ et $E_a$ dans la même unité). Il s'exprime en nombre décimal ($0 < \\eta < 1$) ou en pourcentage ($\\eta_{\\%} = \\frac{E_u}{E_a} \\times 100$). Les pertes valent $E_{\\text{perdue}} = E_a - E_u$."
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul du rendement d'un chauffe-eau électrique",
-            "contenu": "Un chauffe-eau électrique à Saint-Louis reçoit une énergie électrique de $5\\,kWh$ de la part du réseau. Il restitue effectivement $4\\,kWh$ sous forme d'énergie thermique pour chauffer l'eau. Déterminer son rendement énergétique.",
-            "conclusion": "$\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{4\\,kWh}{5\\,kWh} = 0,8$. Le rendement est de $80\\%$."
+            "type": "ATTENTION",
+            "titre": "Vérifier la cohérence du résultat",
+            "contenu": "Si votre calcul donne un rendement supérieur à $1$ (ou à $100\\%$), vous avez inversé le numérateur et le dénominateur ! L'énergie utile $E_u$ est toujours plus petite que l'énergie absorbée $E_a$."
           }
         ],
         "formules": [
-          "\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}}"
+          "E_a = E_u + E_{\\text{perdue}}",
+          "\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}",
+          "\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2"
         ]
       }
     ],
@@ -16550,261 +17773,457 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Facturation Senelec d'un foyer à Thiès",
-        "enonce": "Dans une maison à Thiès, on utilise chaque jour un réfrigérateur de puissance moyenne $200\\,W$ (fonctionnement continu $24h/24$) et un fer à repasser de $1200\\,W$ pendant $30\\,min$. Calculer l'énergie totale consommée par ces deux appareils en kilowattheures sur un mois de $30$ jours.",
+        "titre": "Énergie cinétique et potentielle d’un camion sur la RN1",
+        "enonce": "Un camion de masse $m = 4\\,\\text{tonnes}$ roule sur une route horizontale entre Dakar et Thiès à la vitesse constante de $72\\,\\text{km/h}$.\n1. Convertir la masse en kilogrammes et la vitesse en mètres par seconde.\n2. Calculer son énergie cinétique $E_c$ en joules, puis en kilojoules ($\\text{kJ}$).\n3. Le camion aborde ensuite une côte et atteint une altitude $h = 25\\,\\text{m}$ au-dessus de la plaine de départ. Calculer son énergie potentielle de pesanteur $E_p$ par rapport à la plaine (on donne $g = 10\\,\\text{N/kg}$).",
         "corrige_etapes": [
-          "1. Calculer l'énergie journalière du réfrigérateur : $E_1 = P_1 \\times t_1 = 0,2\\,kW \\times 24\\,h = 4,8\\,kWh$.",
-          "2. Calculer l'énergie journalière du fer à repasser : $E_2 = P_2 \\times t_2 = 1,2\\,kW \\times 0,5\\,h = 0,6\\,kWh$.",
-          "3. Calculer l'énergie journalière totale : $E_{\\text{jour}} = 4,8 + 0,6 = 5,4\\,kWh$.",
-          "4. Calculer l'énergie mensuelle pour $30$ jours : $E_{\\text{mois}} = 5,4 \\times 30 = 162\\,kWh$."
+          "1. Conversions : $m = 4\\,\\text{t} = 4000\\,\\text{kg}$ ; $v = \\frac{72}{3,6} = 20\\,\\text{m/s}$.",
+          "2. Calcul de l'énergie cinétique : $E_c = \\frac{1}{2} m v^2 = \\frac{1}{2} \\times 4000 \\times 20^2 = 2000 \\times 400 = 800\\,000\\,\\text{J} = 800\\,\\text{kJ}$.",
+          "3. Calcul de l'énergie potentielle de pesanteur : $E_p = m \\cdot g \\cdot h = 4000 \\times 10 \\times 25 = 1\\,000\\,000\\,\\text{J} = 1000\\,\\text{kJ}$ (soit $1\\,\\text{MJ}$).",
+          "Résultats : $E_c = 800\\,\\text{kJ}$ et $E_p = 1000\\,\\text{kJ}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Dissipation thermique dans un radiateur",
-        "enonce": "Un radiateur électrique de résistance $R = 50\\,\\Omega$ est traversé par un courant d'intensité $I = 4\\,A$ pendant une durée de $2\\,h$. Calculer l'énergie thermique dissipée par effet Joule en joules, puis en kilowattheures.",
+        "titre": "Effet Joule dans un fer à repasser",
+        "enonce": "Un fer à repasser portant les indications nominales ($220\\,\\text{V} - 1100\\,\\text{W}$) fonctionne normalement pendant $45\\,\\text{min}$.\n1. Calculer l'intensité $I$ du courant qui le traverse.\n2. Calculer la résistance électrique $R$ de son élément chauffant.\n3. Calculer l'énergie thermique $E_J$ dégagée par effet Joule en joules, puis en kilowattheures ($\\text{kWh}$).",
         "corrige_etapes": [
-          "1. Convertir le temps en secondes : $t = 2 \\times 3600 = 7200\\,s$.",
-          "2. Appliquer la formule de l'effet Joule : $E_j = R \\times I^2 \\times t = 50 \\times (4)^2 \\times 7200$.",
-          "3. Calculer la valeur en joules : $E_j = 50 \\times 16 \\times 7200 = 5\\,760\\,000\\,J$.",
-          "4. Convertir en kilowattheures : $E_j = \\frac{5\\,760\\,000}{3\\,600\\,000} = 1,6\\,kWh$."
+          "1. Intensité du courant : $P = U \\cdot I \\Rightarrow I = \\frac{P}{U} = \\frac{1100}{220} = 5\\,\\text{A}$.",
+          "2. Résistance électrique (loi d'Ohm) : $R = \\frac{U}{I} = \\frac{220}{5} = 44\\,\\Omega$.",
+          "3. Durée en secondes : $t = 45 \\times 60 = 2700\\,\\text{s}$. Par la loi de Joule : $E_J = R \\cdot I^2 \\cdot t = 44 \\times 5^2 \\times 2700 = 44 \\times 25 \\times 2700 = 2\\,970\\,000\\,\\text{J} = 2,97 \\times 10^6\\,\\text{J}$.",
+          "4. Conversion en kilowattheures : $E_J = \\frac{2\\,970\\,000}{3\\,600\\,000} = 0,825\\,\\text{kWh}$ (vérification : $1,1\\,\\text{kW} \\times 0,75\\,\\text{h} = 0,825\\,\\text{kWh}$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Rendement d'un moteur électrique de pompe",
-        "enonce": "Une pompe à eau électrique installée dans un champ maraîcher à Mboro est alimentée sous une tension de $220\\,V$ et est parcourue par un courant de $5\\,A$. Pendant $1\\,h$ de fonctionnement, elle fournit une énergie mécanique utile de $2,5 \\times 10^6\\,J$. 1) Calculer l'énergie électrique reçue par la pompe en joules. 2) Déterminer le rendement énergétique de cette pompe.",
+        "titre": "Consommation mensuelle et facture Senelec d’une famille à Kaolack",
+        "enonce": "Dans une maison à Kaolack, le compteur électrique alimente quotidiennement :\n- $6$ lampes LED de $12\\,\\text{W}$ chacune fonctionnant $5\\,\\text{h}$ par jour ;\n- $1$ réfrigérateur de puissance moyenne $150\\,\\text{W}$ fonctionnant $24\\,\\text{h}$ sur $24$ ;\n- $2$ ventilateurs de $60\\,\\text{W}$ chacun fonctionnant $8\\,\\text{h}$ par jour ;\n- $1$ téléviseur de $90\\,\\text{W}$ fonctionnant $4\\,\\text{h}$ par jour.\n1. Calculer en $\\text{Wh}$ puis en $\\text{kWh}$ l'énergie journalière totale consommée par la maison.\n2. En déduire l'énergie consommée sur un bimestre de $60$ jours.\n3. Le prix moyen du kilowattheure est de $110\\,\\text{FCFA}$ et la redevance fixe bimestrielle s'élève à $2\\,500\\,\\text{FCFA}$. Calculer le montant total de la facture Senelec.",
         "corrige_etapes": [
-          "1. Calculer la puissance électrique reçue : $P = U \\times I = 220 \\times 5 = 1100\\,W$.",
-          "2. Calculer l'énergie électrique reçue pendant $1\\,h$ ($3600\\,s$) : $E_{\\text{reçue}} = 1100 \\times 3600 = 3\\,960\\,000\\,J$.",
-          "3. Appliquer la formule du rendement : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{2,5 \\times 10^6}{3,960\\,000}$.",
-          "4. Calculer le résultat final : $\\eta \\approx 0,6313$ soit environ $63,1\\%$."
+          "1. Calcul des énergies journalières en $\\text{Wh}$ :\n- Lampes : $E_1 = 6 \\times 12\\,\\text{W} \\times 5\\,\\text{h} = 360\\,\\text{Wh}$.\n- Réfrigérateur : $E_2 = 150\\,\\text{W} \\times 24\\,\\text{h} = 3600\\,\\text{Wh}$.\n- Ventilateurs : $E_3 = 2 \\times 60\\,\\text{W} \\times 8\\,\\text{h} = 960\\,\\text{Wh}$.\n- Téléviseur : $E_4 = 90\\,\\text{W} \\times 4\\,\\text{h} = 360\\,\\text{Wh}$.",
+          "Énergie journalière totale : $E_{\\text{jour}} = 360 + 3600 + 960 + 360 = 5280\\,\\text{Wh} = 5,28\\,\\text{kWh}$.",
+          "2. Énergie sur $60$ jours : $E_{60} = 5,28 \\times 60 = 316,8\\,\\text{kWh}$.",
+          "3. Coût de la consommation : $316,8 \\times 110 = 34\\,848\\,\\text{FCFA}$. Montant total de la facture : $34\\,848 + 2\\,500 = 37\\,348\\,\\text{FCFA}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel du moteur de pompe montrant l'énergie électrique reçue, l'énergie utile sur l'arbre et les pertes thermiques."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème de synthèse BFEM : Facture et pertes",
-        "enonce": "Un atelier de menuiserie à Dakar utilise une machine à bois de puissance $3\\,kW$ durant $2\\,h$ chaque jour ouvrable ($20$ jours par mois). La Senelec facture le kilowattheure à $100\\,FCFA$. 1) Quelle est l'énergie mensuelle consommée par cette machine en $kWh$ ? 2) Calculer le montant de la facture correspondante hors taxes. 3) En réalité, en raison des frottements mécaniques, le rendement de la machine est de $75\\%$. Quelle est l'énergie utile réellement convertie par la machine en un mois ?",
+        "type": "Approfondissement",
+        "titre": "Rendement d’une bouilloire électrique",
+        "enonce": "Pour préparer le thé (ataya) dans un atelier à Rufisque, on chauffe $1\\,\\text{L}$ d'eau (masse $m = 1\\,\\text{kg}$) de la température initiale $25\\,^{\\circ}\\text{C}$ à $100\\,^{\\circ}\\text{C}$ à l'aide d'une bouilloire électrique de puissance $P = 2000\\,\\text{W}$. On rappelle que l'énergie thermique utile nécessaire pour élever de $1\\,^{\\circ}\\text{C}$ la température de $1\\,\\text{kg}$ d'eau est $c = 4180\\,\\text{J/(kg}\\cdot^{\\circ}\\text{C)}$. Le chauffage dure $3\\,\\text{min}\\,15\\,\\text{s}$.\n1. Calculer l'énergie thermique utile $E_u = m \\cdot c \\cdot (\\theta_f - \\theta_i)$ reçue par l'eau.\n2. Calculer l'énergie électrique absorbée $E_a$ par la bouilloire pendant la durée du chauffage.\n3. En déduire le rendement $\\eta$ de la bouilloire en pourcentage et l'énergie perdue dans l'air et les parois.",
         "corrige_etapes": [
-          "1. Calculer l'énergie mensuelle : $E = P \\times t = 3\\,kW \\times (2\\,h \\times 20) = 3 \\times 40 = 120\\,kWh$.",
-          "2. Calculer le montant de la facture : $\\text{Montant} = 120\\,kWh \\times 100\\,FCFA/kWh = 12\\,000\\,FCFA$.",
-          "3. Calculer l'énergie utile à partir du rendement : $E_{\\text{utile}} = \\eta \\times E_{\\text{reçue}} = 0,75 \\times 120\\,kWh = 90\\,kWh$."
+          "1. Énergie utile reçue par l'eau : $E_u = 1 \\times 4180 \\times (100 - 25) = 4180 \\times 75 = 313\\,500\\,\\text{J}$.",
+          "2. Durée en secondes : $t = 3 \\times 60 + 15 = 195\\,\\text{s}$. Énergie électrique absorbée : $E_a = P \\cdot t = 2000 \\times 195 = 390\\,000\\,\\text{J}$.",
+          "3. Rendement de la bouilloire : $\\eta = \\frac{E_u}{E_a} = \\frac{313\\,500}{390\\,000} \\approx 0,8038$, soit $\\eta \\approx 80,4\\%$.",
+          "4. Énergie perdue : $E_{\\text{perdue}} = E_a - E_u = 390\\,000 - 313\\,500 = 76\\,500\\,\\text{J} = 76,5\\,\\text{kJ}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Pompe électrique d’irrigation dans les Niayes",
+        "enonce": "Un maraîcher de la zone des Niayes utilise une pompe électrique alimentée sous une tension $U = 220\\,\\text{V}$ et traversée par un courant d'intensité $I = 5\\,\\text{A}$ pour remonter de l'eau d'un puits de profondeur $h = 12\\,\\text{m}$ vers un bassin de stockage. En $10\\,\\text{min}$ de fonctionnement, la pompe remonte un volume de $4000\\,\\text{L}$ d'eau (masse volumique de l'eau : $1\\,\\text{kg/L}$). On prend $g = 10\\,\\text{N/kg}$.\n1. Calculer la puissance électrique absorbée $P_a$ par la pompe et l'énergie électrique absorbée $E_a$ en $10\\,\\text{min}$ (en joules).\n2. Calculer la masse $m$ et le poids $P$ de l'eau remontée.\n3. Calculer l'énergie mécanique utile $E_u$ (travail du poids pour élever l'eau de $h = 12\\,\\text{m}$).\n4. Déterminer le rendement $\\eta$ de la pompe électrique.\n5. Calculer l'énergie perdue par effet Joule et frottements durant ces $10\\,\\text{min}$.",
+        "corrige_etapes": [
+          "1. Puissance absorbée : $P_a = U \\cdot I = 220 \\times 5 = 1100\\,\\text{W}$. Durée : $t = 10 \\times 60 = 600\\,\\text{s}$. Énergie absorbée : $E_a = P_a \\cdot t = 1100 \\times 600 = 660\\,000\\,\\text{J} = 660\\,\\text{kJ}$.",
+          "2. Masse d'eau : $m = 4000\\,\\text{L} \\times 1\\,\\text{kg/L} = 4000\\,\\text{kg}$. Poids de l'eau : $P = m \\cdot g = 4000 \\times 10 = 40\\,000\\,\\text{N}$.",
+          "3. Énergie mécanique utile : $E_u = m \\cdot g \\cdot h = P \\cdot h = 40\\,000 \\times 12 = 480\\,000\\,\\text{J} = 480\\,\\text{kJ}$.",
+          "4. Rendement de la pompe : $\\eta = \\frac{E_u}{E_a} = \\frac{480\\,000}{660\\,000} = \\frac{8}{11} \\approx 0,727$, soit $\\eta \\approx 72,7\\%$.",
+          "5. Énergie perdue : $E_{\\text{perdue}} = E_a - E_u = 660\\,000 - 480\\,000 = 180\\,000\\,\\text{J} = 180\\,\\text{kJ}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Grue de chantier à Diamniadio et conservation mécanique",
+        "enonce": "Sur un chantier à Diamniadio, une grue électrique soulève une charge de ciment de masse $m = 500\\,\\text{kg}$ d'une hauteur $h = 18\\,\\text{m}$ à vitesse constante en $30\\,\\text{s}$. Le moteur de la grue a un rendement $\\eta = 75\\%$ et fonctionne sous $U = 400\\,\\text{V}$. On donne $g = 10\\,\\text{N/kg}$.\n1. Calculer le travail mécanique utile $E_u$ effectué par la grue pour soulever la charge.\n2. En déduire la puissance mécanique utile $P_u$ développée par la grue.\n3. Calculer la puissance électrique absorbée $P_a$ par le moteur et l'énergie électrique $E_a$ consommée pendant l'opération.\n4. Calculer l'intensité $I$ du courant absorbé par le moteur.\n5. Une fois à $h = 18\\,\\text{m}$, un sac de $50\\,\\text{kg}$ se détache accidentellement sans vitesse initiale. En négligeant les frottements de l'air, calculer son énergie mécanique et sa vitesse lorsqu'il passe à $h' = 5,2\\,\\text{m}$ du sol.",
+        "corrige_etapes": [
+          "1. Énergie utile (augmentation d'énergie potentielle) : $E_u = m \\cdot g \\cdot h = 500 \\times 10 \\times 18 = 90\\,000\\,\\text{J} = 90\\,\\text{kJ}$.",
+          "2. Puissance mécanique utile : $P_u = \\frac{E_u}{t} = \\frac{90\\,000}{30} = 3000\\,\\text{W} = 3\\,\\text{kW}$.",
+          "3. Puissance électrique absorbée : $\\eta = \\frac{P_u}{P_a} \\Rightarrow P_a = \\frac{P_u}{\\eta} = \\frac{3000}{0,75} = 4000\\,\\text{W} = 4\\,\\text{kW}$. Énergie absorbée : $E_a = P_a \\cdot t = 4000 \\times 30 = 120\\,000\\,\\text{J} = 120\\,\\text{kJ}$.",
+          "4. Intensité du courant : $I = \\frac{P_a}{U} = \\frac{4000}{400} = 10\\,\\text{A}$.",
+          "5. Pour le sac ($m_s = 50\\,\\text{kg}$) au départ ($h = 18\\,\\text{m}, v = 0$) : $E_m = E_p = 50 \\times 10 \\times 18 = 9000\\,\\text{J}$. À $h' = 5,2\\,\\text{m}$ : $E_p' = 50 \\times 10 \\times 5,2 = 2600\\,\\text{J}$. Par conservation : $E_c' = E_m - E_p' = 9000 - 2600 = 6400\\,\\text{J}$. Or $\\frac{1}{2} m_s v'^2 = 6400 \\Rightarrow v'^2 = \\frac{2 \\times 6400}{50} = 256 \\Rightarrow v' = \\sqrt{256} = 16\\,\\text{m/s}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est l'unité légale de l'énergie dans le Système International ?",
+        "question": "Quelle est l'expression de l'énergie cinétique d'un corps de masse $m$ se déplaçant à la vitesse $v$ ?",
         "options": [
-          "Le Watt (W)",
-          "Le Joule (J)",
-          "Le Kilowattheure (kWh)",
-          "Le Volt (V)"
+          "$E_c = m \\cdot v^2$",
+          "$E_c = \\frac{1}{2} m v^2$",
+          "$E_c = \\frac{1}{2} m v$",
+          "$E_c = m \\cdot g \\cdot v$"
         ],
         "correctIndex": 1,
-        "explanation": "L'unité légale internationale de l'énergie est le Joule (J)."
+        "explanation": "L'énergie cinétique vaut $E_c = \\frac{1}{2} m v^2$, avec $m$ en $\\text{kg}$ et $v$ en $\\text{m/s}$."
       },
       {
-        "question": "À combien de joules équivaut un kilowattheure (1 kWh) ?",
+        "question": "Si la vitesse d'une voiture est multipliée par $3$, par combien est multipliée son énergie cinétique ?",
         "options": [
-          "3 600 J",
-          "1 000 J",
-          "3 600 000 J",
-          "60 000 J"
+          "Par $3$",
+          "Par $6$",
+          "Par $9$",
+          "Elle ne change pas"
         ],
         "correctIndex": 2,
-        "explanation": "1 kWh = 1000 W * 3600 s = 3 600 000 J = 3,6 * 10^6 J."
+        "explanation": "$E_c$ est proportionnelle au carré de la vitesse ($v^2$). Si $v$ est multipliée par $3$, $v^2$ est multipliée par $3^2 = 9$."
       },
       {
-        "question": "L'expression mathématique de l'effet Joule dans un conducteur de résistance R est :",
+        "question": "Un objet de masse $2\\,\\text{kg}$ est placé à $3\\,\\text{m}$ du sol ($g = 10\\,\\text{N/kg}$). Quelle est son énergie potentielle de pesanteur ?",
         "options": [
-          "E = R * I * t",
-          "E = R * I^2 * t",
-          "E = U^2 / R",
-          "E = P / t"
+          "$6\\,\\text{J}$",
+          "$60\\,\\text{J}$",
+          "$30\\,\\text{J}$",
+          "$180\\,\\text{J}$"
         ],
         "correctIndex": 1,
-        "explanation": "L'énergie thermique dissipée par effet Joule est donnée par la relation E = R * I^2 * t."
+        "explanation": "$E_p = m \\cdot g \\cdot h = 2 \\times 10 \\times 3 = 60\\,\\text{J}$."
       },
       {
-        "question": "Le rendement énergétique d'un système réel peut-il être supérieur à 1 (ou 100 %) ?",
+        "question": "Lors d'une chute libre sans frottements, comment évoluent $E_p$, $E_c$ et $E_m$ ?",
         "options": [
-          "Oui, si l'appareil est très performant",
-          "Oui, en l'absence de frottements",
-          "Non, l'énergie utile est toujours inférieure à l'énergie reçue",
-          "Cela dépend de la tension du secteur"
+          "$E_p$ augmente, $E_c$ diminue, $E_m$ augmente",
+          "$E_p$ diminue, $E_c$ augmente, $E_m$ reste constante",
+          "$E_p$ et $E_c$ diminuent toutes les deux",
+          "$E_p$ reste constante et $E_c$ augmente"
+        ],
+        "correctIndex": 1,
+        "explanation": "En l'absence de frottements, $E_p$ se convertit intégralement en $E_c$ et la somme $E_m = E_c + E_p$ reste constante."
+      },
+      {
+        "question": "Combien de joules vaut $1\\,\\text{kWh}$ ?",
+        "options": [
+          "$3600\\,\\text{J}$",
+          "$3,6 \\times 10^5\\,\\text{J}$",
+          "$3,6 \\times 10^6\\,\\text{J}$",
+          "$1000\\,\\text{J}$"
         ],
         "correctIndex": 2,
-        "explanation": "En raison des pertes inévitables (chaleur, frottements), l'énergie utile est toujours inférieure à l'énergie reçue, donc le rendement est toujours inférieur à 1."
+        "explanation": "$1\\,\\text{kWh} = 1000\\,\\text{W} \\times 3600\\,\\text{s} = 3\\,600\\,000\\,\\text{J} = 3,6 \\times 10^6\\,\\text{J}$."
       },
       {
-        "question": "Un appareil de 2 kW fonctionne pendant 3 heures. Quelle est l'énergie consommée ?",
+        "question": "Un climatiseur de $1,5\\,\\text{kW}$ fonctionne pendant $4\\,\\text{h}$. Quelle énergie électrique consomme-t-il ?",
         "options": [
-          "6 kWh",
-          "0,66 kWh",
-          "6000 Wh",
-          "Les réponses A et C sont correctes"
-        ],
-        "correctIndex": 3,
-        "explanation": "E = 2 kW * 3 h = 6 kWh. Sachant que 1 kWh = 1000 Wh, 6 kWh = 6000 Wh. Les réponses A et C sont donc toutes les deux exactes."
-      },
-      {
-        "question": "Si l'énergie reçue par un moteur est de 500 J et son énergie utile de 400 J, quel est son rendement ?",
-        "options": [
-          "0,8",
-          "1,25",
-          "0,2",
-          "80 J"
+          "$6\\,\\text{kWh}$",
+          "$6000\\,\\text{J}$",
+          "$0,375\\,\\text{kWh}$",
+          "$60\\,\\text{kWh}$"
         ],
         "correctIndex": 0,
-        "explanation": "Le rendement est η = 400 / 500 = 0,8 (soit 80 %)."
+        "explanation": "$E = P \\cdot t = 1,5\\,\\text{kW} \\times 4\\,\\text{h} = 6\\,\\text{kWh}$."
+      },
+      {
+        "question": "Quelle formule exprime la loi de Joule dans un conducteur ohmique de résistance $R$ ?",
+        "options": [
+          "$E_J = R \\cdot I \\cdot t$",
+          "$E_J = R \\cdot I^2 \\cdot t$",
+          "$E_J = R^2 \\cdot I \\cdot t$",
+          "$E_J = \\frac{I^2}{R} \\cdot t$"
+        ],
+        "correctIndex": 1,
+        "explanation": "D'après la loi de Joule, l'énergie thermique dégagée vaut $E_J = R \\cdot I^2 \\cdot t$."
+      },
+      {
+        "question": "Pourquoi transporte-t-on l'électricité sur de longues distances sous très haute tension ?",
+        "options": [
+          "Pour augmenter l’intensité dans les câbles",
+          "Pour diminuer l’intensité et réduire les pertes par effet Joule",
+          "Pour augmenter la résistance des câbles",
+          "Pour que les lampes brillent plus fort"
+        ],
+        "correctIndex": 1,
+        "explanation": "À puissance transportée $P = U \\cdot I$ constante, augmenter $U$ diminue $I$, ce qui réduit fortement les pertes $P_J = R \\cdot I^2$."
+      },
+      {
+        "question": "Un moteur absorbe une puissance de $500\\,\\text{W}$ et fournit une puissance mécanique utile de $400\\,\\text{W}$. Quel est son rendement ?",
+        "options": [
+          "$125\\%$",
+          "$20\\%$",
+          "$80\\%$",
+          "$40\\%$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\eta = \\frac{P_u}{P_a} = \\frac{400}{500} = 0,80 = 80\\%$."
+      },
+      {
+        "question": "Dans un appareil réel, le rendement énergétique $\\eta$ vérifie toujours :",
+        "options": [
+          "$\\eta > 1$",
+          "$\\eta = 1$",
+          "$0 < \\eta < 1$",
+          "$\\eta < 0$"
+        ],
+        "correctIndex": 2,
+        "explanation": "En raison des pertes inévitables (chaleur, frottements), $E_u < E_a$, donc $0 < \\eta < 1$ (entre $0\\%$ et $100\\%$)."
+      },
+      {
+        "question": "Sur une facture Senelec, l'ancien index est $1420\\,\\text{kWh}$ et le nouvel index est $1670\\,\\text{kWh}$. Au tarif de $100\\,\\text{FCFA/kWh}$, combien coûte la consommation (hors redevance) ?",
+        "options": [
+          "$16\\,700\\,\\text{FCFA}$",
+          "$25\\,000\\,\\text{FCFA}$",
+          "$30\\,900\\,\\text{FCFA}$",
+          "$2\\,500\\,\\text{FCFA}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$E = 1670 - 1420 = 250\\,\\text{kWh}$. Coût : $250 \\times 100 = 25\\,000\\,\\text{FCFA}$."
+      },
+      {
+        "question": "Une chaîne énergétique comporte deux convertisseurs en série de rendements $\\eta_1 = 80\\%$ et $\\eta_2 = 50\\%$. Quel est le rendement global ?",
+        "options": [
+          "$130\\%$",
+          "$65\\%$",
+          "$40\\%$",
+          "$30\\%$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2 = 0,80 \\times 0,50 = 0,40 = 40\\%$."
       }
     ],
     "fiche_memo": [
-      "L'énergie électrique se calcule par la formule E = P * t ou E = U * I * t.",
-      "1 kWh correspond à l'énergie consommée par un appareil de 1 kW pendant 1 heure.",
-      "La conversion standard est : 1 kWh = 3,6 * 10^6 J.",
-      "L'effet Joule correspond à la conversion de l'énergie électrique en énergie thermique : E_j = R * I^2 * t.",
-      "Le rendement énergétique η est le rapport sans unité entre l'énergie utile et l'énergie reçue : η = E_utile / E_reçue.",
-      "Le rendement est toujours strictement inférieur à 1 (ou 100 %) dans les systèmes réels."
+      "Énergie cinétique : $E_c = \\frac{1}{2} m v^2$ ($m$ en $\\text{kg}$, $v$ en $\\text{m/s}$, $E_c$ en $\\text{J}$). Conversion : $v(\\text{m/s}) = v(\\text{km/h}) / 3,6$.",
+      "Énergie potentielle de pesanteur : $E_p = m \\cdot g \\cdot h$ ($h$ en $\\text{m}$, $g \\approx 10\\,\\text{N/kg}$).",
+      "Énergie mécanique : $E_m = E_c + E_p$. Sans frottements, $E_m$ se conserve.",
+      "Énergie électrique : $E = P \\cdot t = U \\cdot I \\cdot t$ (en $\\text{J}$ si $P$ en $\\text{W}$ et $t$ en $\\text{s}$ ; en $\\text{kWh}$ si $P$ en $\\text{kW}$ et $t$ en $\\text{h}$).",
+      "Conversions indispensables : $1\\,\\text{Wh} = 3600\\,\\text{J}$ et $1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}$.",
+      "Loi de Joule : $E_J = R \\cdot I^2 \\cdot t$ et puissance dissipée $P_J = R \\cdot I^2 = U^2 / R$.",
+      "Rendement énergétique : $\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$ (toujours inférieur à $1$ ou $100\\%$), avec $E_a = E_u + E_{\\text{perdue}}$.",
+      "Chaîne de convertisseurs en série : $\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2 \\times \\dots$"
     ],
     "lexique": [
       {
-        "terme": "Énergie électrique",
-        "definition": "Énergie fournie par un courant électrique ou consommée par un appareil électrique."
+        "terme": "Énergie cinétique ($E_c$)",
+        "definition": "Énergie que possède un corps du fait de sa vitesse, égale à $\\frac{1}{2} m v^2$."
       },
       {
-        "terme": "Effet Joule",
-        "definition": "Phénomène d'échauffement d'un conducteur ohmique traversé par un courant électrique."
+        "terme": "Énergie potentielle de pesanteur ($E_p$)",
+        "definition": "Énergie que possède un corps du fait de son altitude $h$ par rapport à un niveau de référence, égale à $m g h$."
       },
       {
-        "terme": "Rendement énergétique",
-        "definition": "Rapport entre l'énergie utile restituée par un système et l'énergie totale qui lui est fournie."
+        "terme": "Énergie mécanique ($E_m$)",
+        "definition": "Somme de l'énergie cinétique et de l'énergie potentielle d'un système : $E_m = E_c + E_p$."
+      },
+      {
+        "terme": "Joule (J)",
+        "definition": "Unité légale du Système International pour toute forme d'énergie et de travail."
       },
       {
         "terme": "Kilowattheure (kWh)",
-        "definition": "Unité pratique d'énergie électrique équivalente à un kilowatt de puissance pendant une heure."
+        "definition": "Unité usuelle d'énergie électrique facturée par la Senelec, valant $3,6 \\times 10^6\\,\\text{J}$."
       },
       {
-        "terme": "Puissance nominale",
-        "definition": "Puissance électrique indiquée par le fabricant sur un appareil lorsqu'il fonctionne dans des conditions normales."
+        "terme": "Effet Joule",
+        "definition": "Transformation intégrale de l'énergie électrique en énergie thermique (chaleur) lors du passage du courant dans une résistance."
+      },
+      {
+        "terme": "Convertisseur d’énergie",
+        "definition": "Dispositif qui transforme une forme d'énergie reçue en une autre forme d'énergie utile (moteur, alternateur, panneau solaire, lampe)."
+      },
+      {
+        "terme": "Rendement énergétique ($\\eta$)",
+        "definition": "Rapport sans unité entre l'énergie utile restituée par un système et l'énergie totale absorbée : $\\eta = E_u / E_a$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mécanique",
+        "front": "Quelle est la formule de l'énergie cinétique et quelles sont les unités SI ?",
+        "back": "$E_c = \\frac{1}{2} m v^2$, avec $m$ en $\\text{kg}$, $v$ en $\\text{m/s}$ et $E_c$ en joules ($\\text{J}$)."
+      },
+      {
+        "tag": "Mécanique",
+        "front": "Que vaut l'énergie mécanique $E_m$ et quand se conserve-t-elle ?",
+        "back": "$E_m = E_c + E_p = \\frac{1}{2} m v^2 + m g h$. Elle se conserve lorsqu'il n'y a aucun frottement."
+      },
+      {
+        "tag": "Électricité",
+        "front": "Comment convertir des $\\text{kWh}$ en joules ($\\text{J}$) ?",
+        "back": "On multiplie par $3,6 \\times 10^6$ car $1\\,\\text{kWh} = 1000\\,\\text{W} \\times 3600\\,\\text{s} = 3,6 \\times 10^6\\,\\text{J}$."
+      },
+      {
+        "tag": "Effet Joule",
+        "front": "Énoncer la loi de Joule et donner deux applications utiles.",
+        "back": "$E_J = R \\cdot I^2 \\cdot t$ (en $\\text{J}$). Applications utiles : fer à repasser, bouilloire électrique, fusible, four électrique."
+      },
+      {
+        "tag": "Rendement",
+        "front": "Comment calcule-t-on le rendement $\\eta$ d'un convertisseur ?",
+        "back": "$\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$. Il est sans unité (ou en $\\%$) et toujours compris entre $0$ et $1$."
+      },
+      {
+        "tag": "Senelec",
+        "front": "Comment calcule-t-on le coût d'une consommation électrique sur un compteur ?",
+        "back": "On calcule $E = \\text{Index}_{\\text{nouveau}} - \\text{Index}_{\\text{ancien}}$ (en $\\text{kWh}$), puis on multiplie $E$ par le prix unitaire en $\\text{FCFA/kWh}$."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 4 : Physique — Énergie",
-    "resume_court": "Étude quantitative de l'énergie électrique (E = P * t, conversion J et kWh), de l'effet Joule et du calcul du rendement énergétique des systèmes."
+    }
   },
   {
     "id": "3eme-pc-08-solutions-aqueuses",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 8,
     "titre_chapitre": "C1. Solutions aqueuses",
     "duree_heures": 4,
+    "partie": "Partie 5 : Chimie",
+    "resume_court": "Étude des solutions aqueuses : soluté, solvant, saturation, concentration massique (Cm = m/V), quantité de matière (n = m/M), concentration molaire (C = n/V), relation Cm = C·M et protocole de dilution (C1·V1 = C2·V2).",
     "objectifs_pedagogiques": [
-      "Distinguer solvant, soluté et solution aqueuse",
-      "Calculer la concentration massique C_m = m / V et la concentration molaire C = n / V",
-      "Relier la concentration massique et la concentration molaire par la relation C_m = C \\times M",
-      "Préparer une solution par dissolution d'un soluté solide",
-      "Préparer une solution par dilution en utilisant la conservation de la quantité de matière C_1 V_1 = C_2 V_2",
-      "Expliquer les notions de solubilité et de saturation"
+      "Définir soluté, solvant, solution aqueuse, dissolution et solution saturée",
+      "Calculer la concentration massique $C_m = m / V$ et la masse de soluté dissous",
+      "Calculer la masse molaire $M$, la quantité de matière $n = m / M$ et la concentration molaire $C = n / V$",
+      "Utiliser la relation entre concentration massique et concentration molaire : $C_m = C \\cdot M$",
+      "Préparer une solution par dissolution ou par dilution en appliquant la relation $C_1 V_1 = C_2 V_2$"
     ],
     "prerequis": [
-      "Notion d'atome, de molécule et d'ion",
-      "Masse molaire atomique et moléculaire ($M$ en $\\text{g/mol}$)",
-      "Quantité de matière ($n = \\frac{m}{M}$)",
-      "Volume et unités de volume (litre, millilitre, mètre cube)"
+      "Notions d’atome, de molécule, de formule chimique et de masse atomique molaire",
+      "Conversions de volumes ($1\\,\\text{L} = 1000\\,\\text{mL} = 1000\\,\\text{cm}^3$) et de masses ($1\\,\\text{kg} = 1000\\,\\text{g}$)",
+      "Calculs de proportionnalité et manipulation d’équations simples"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans de l'eau sucrée (comme le jus de bissap préparé à la maison), quel est le solvant ?",
+        "options": [
+          "Le sucre",
+          "L'eau",
+          "Le mélange obtenu",
+          "Le sel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le solvant est le liquide majoritaire qui dissout le soluté. Pour une solution aqueuse, le solvant est toujours l'eau."
+      },
+      {
+        "question": "À combien de litres correspond un volume de $250\\,\\text{mL}$ ?",
+        "options": [
+          "$2,5\\,\\text{L}$",
+          "$0,025\\,\\text{L}$",
+          "$0,25\\,\\text{L}$",
+          "$25\\,\\text{L}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Comme $1\\,\\text{L} = 1000\\,\\text{mL}$, on divise par $1000$ : $250 / 1000 = 0,25\\,\\text{L}$."
+      },
+      {
+        "question": "Si l'on ajoute de l'eau distillée dans une solution d'eau salée, que devient sa concentration ?",
+        "options": [
+          "Elle augmente",
+          "Elle diminue",
+          "Elle reste identique",
+          "Elle devient nulle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ajouter du solvant (dilution) augmente le volume total sans changer la quantité de soluté, donc la concentration diminue."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Concentrations massique et molaire",
+        "titre": "1. Solution aqueuse, dissolution et saturation",
         "explication_complete": [
-          "Une solution aqueuse est un mélange homogène obtenu par dissolution d'une espèce chimique, appelée soluté (solide, liquide ou gaz), dans de l'eau, qui joue le rôle de solvant. Le soluté peut se présenter sous forme moléculaire ou ionique. Lorsque l'eau est le solvant, la solution est qualifiée d'aqueuse.",
-          "Pour caractériser la composition d'une solution aqueuse, on utilise couramment deux grandeurs fondamentales : la concentration massique et la concentration molaire. La concentration massique, notée $C_m$, exprime la masse de soluté dissous par unité de volume de solution. Elle s'exprime généralement en grammes par litre ($\\text{g/L}$).",
-          "La concentration molaire, notée $C$, exprime quant à elle la quantité de matière de soluté dissous par unité de volume de solution. Son unité officielle dans le Système International est la mole par mètre cube ($\\text{mol/m}^3$), mais on utilise presque toujours la mole par litre ($\\text{mol/L}$).",
-          "Il existe une relation mathématique directe entre la concentration massique $C_m$, la concentration molaire $C$ et la masse molaire $M$ du soluté. En effet, puisque la quantité de matière est $n = \\frac{m}{M}$, on a $C = \\frac{n}{V} = \\frac{m}{M \\times V} = \\frac{C_m}{M}$. On en déduit la formule fondamentale $C_m = C \\times M$."
+          "Une solution est un mélange homogène obtenu en dissolvant une ou plusieurs espèces chimiques appelées solutés (solide comme le sel de cuisine $\\text{NaCl}$ ou le sucre, liquide comme l'alcool, ou gaz comme le chlorure d'hydrogène $\\text{HCl}$) dans un liquide majoritaire appelé solvant. Lorsque le solvant est l'eau, la solution obtenue est qualifiée de solution aqueuse.",
+          "La dissolution peut être moléculaire (comme le saccharose $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$ qui reste sous forme de molécules dispersées dans l'eau : la solution ne conduit pas le courant électrique) ou ionique (comme le chlorure de sodium $\\text{NaCl}$ ou la soude $\\text{NaOH}$ qui se dissocient en ions $\\text{Na}^+$, $\\text{Cl}^-$, $\\text{OH}^-$ : la solution est un électrolyte qui conduit le courant électrique).",
+          "À une température donnée, on ne peut pas dissoudre une quantité infinie de soluté dans un volume fixé d'eau. Lorsque l'eau ne peut plus dissoudre davantage de soluté et qu'un dépôt solide persiste au fond du récipient malgré l'agitation, on dit que la solution est saturée. La masse maximale de soluté que l'on peut dissoudre dans un litre d'eau à une température donnée s'appelle la solubilité $s$ (en $\\text{g/L}$).",
+          "Par exemple, à $20\\,^{\\circ}\\text{C}$, la solubilité du sel de cuisine ($\\text{NaCl}$) récolté au Lac Rose est d'environ $360\\,\\text{g/L}$. Si l'on verse $400\\,\\text{g}$ de sel dans $1\\,\\text{L}$ d'eau à $20\\,^{\\circ}\\text{C}$, seuls $360\\,\\text{g}$ se dissolvent et $40\\,\\text{g}$ restent au fond sous forme solide. En général, la solubilité d'un solide augmente avec la température de l'eau."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Définitions et formules des concentrations",
-            "contenu": "La concentration massique est donnée par la relation $$C_m = \\frac{m}{V}$$ avec $C_m$ en $\\text{g/L}$, $m$ en $\\text{g}$ et $V$ en $\\text{L}$. La concentration molaire est donnée par $$C = \\frac{n}{V}$$ avec $C$ en $\\text{mol/L}$, $n$ en $\\text{mol}$ et $V$ en $\\text{L}$. La relation de conversion est $$C_m = C \\times M$$ où $M$ est la masse molaire du soluté en $\\text{g/mol}$."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de concentrations pour une solution de sel",
-            "contenu": "On dissout une masse $m = 5,85\\text{ g}$ de chlorure de sodium $\\text{NaCl}$ dans de l'eau distillée pour obtenir un volume $V = 250\\text{ mL}$ de solution. Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35,5\\text{ g/mol}$. 1) Calculer la masse molaire de $\\text{NaCl}$. 2) Calculer la concentration massique $C_m$. 3) Calculer la concentration molaire $C$.",
-            "conclusion": "1) $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\text{ g/mol}$. 2) $V = 250\\text{ mL} = 0,250\\text{ L}$. $C_m = \\frac{5,85}{0,250} = 23,4\\text{ g/L}$. 3) $C = \\frac{C_m}{M} = \\frac{23,4}{58,5} = 0,40\\text{ mol/L}$ (ou par $n = \\frac{5,85}{58,5} = 0,1\\text{ mol}$, puis $C = \\frac{0,1}{0,250} = 0,40\\text{ mol/L}$)."
+            "titre": "Vocabulaire fondamental des solutions",
+            "contenu": "Solution aqueuse = solvant (eau) + soluté(s). Une solution est saturée lorsque la masse de soluté ajoutée dépasse la solubilité $s$ : le surplus non dissous forme un dépôt solide au fond du bécher."
           },
           {
             "type": "ATTENTION",
-            "titre": "Pièges sur les unités",
-            "contenu": "Veillez toujours à convertir le volume en litres ($\\text{L}$) et non en millilitres ($\\text{mL}$) ou en centimètres cubes ($\\text{cm}^3$) lors du calcul direct des concentrations. Rappel : $1\\text{ L} = 1000\\text{ mL} = 1\\text{ dm}^3$ et $1\\text{ mL} = 1\\text{ cm}^3$."
+            "titre": "Ne pas confondre dissolution et fusion",
+            "contenu": "Mettre du sucre dans du thé chaud est une dissolution (dispersion du soluté dans un solvant liquide), et non une fusion (changement d'état solide vers liquide sous l'effet de la chaleur seule, sans solvant)."
+          }
+        ],
+        "formules": [
+          "\\text{Solution} = \\text{Solvant} + \\text{Soluté}",
+          "\\text{NaCl}_{(s)} \\xrightarrow{\\text{eau}} \\text{Na}^+_{(aq)} + \\text{Cl}^-_{(aq)}"
+        ]
+      },
+      {
+        "titre": "2. Concentration massique d’une solution",
+        "explication_complete": [
+          "Pour savoir si une solution est peu concentrée (diluée) ou très concentrée, les chimistes mesurent la masse de soluté dissous par unité de volume de solution. Cette grandeur s'appelle la concentration massique (ou titre massique), notée $C_m$ (ou $t$).",
+          "Par définition, la concentration massique $C_m$ d'une solution de volume $V$ contenant une masse $m$ de soluté dissous est donnée par la relation : $$C_m = \\frac{m}{V}$$. Dans la pratique courante au lycée et au BFEM, la masse $m$ est exprimée en grammes ($\\text{g}$), le volume $V$ de la solution en litres ($\\text{L}$) et la concentration massique $C_m$ en grammes par litre ($\\text{g/L}$ ou $\\text{g}\\cdot\\text{L}^{-1}$).",
+          "À partir de cette formule, on déduit deux relations très fréquemment utilisées dans les exercices : la masse de soluté nécessaire pour préparer un volume $V$ de solution de concentration $C_m$ vaut $$m = C_m \\cdot V$$, et le volume de solution contenant une masse $m$ de soluté vaut $$V = \\frac{m}{C_m}$$. Attention à toujours convertir les volumes donnés en $\\text{mL}$ ou $\\text{cm}^3$ en litres ($1\\,\\text{mL} = 1\\,\\text{cm}^3 = 10^{-3}\\,\\text{L}$) avant d'effectuer le calcul.",
+          "Il est essentiel de ne pas confondre la concentration massique $C_m = m_{\\text{soluté}} / V_{\\text{solution}}$ avec la masse volumique $\\rho = m_{\\text{solution}} / V_{\\text{solution}}$. La concentration massique ne prend en compte que la masse du soluté dissous, alors que la masse volumique considère la masse totale du liquide (solvant + soluté)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Concentration massique",
+            "contenu": "La concentration massique vaut $C_m = \\frac{m}{V}$, avec $m$ la masse de soluté dissous (en $\\text{g}$), $V$ le volume de la solution (en $\\text{L}$) et $C_m$ en $\\text{g/L}$. On en tire $m = C_m \\cdot V$ et $V = \\frac{m}{C_m}$."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Solution de réhydratation orale (SRO) dans un poste de santé",
+            "contenu": "Un infirmier dissout un sachet contenant $2,6\\,\\text{g}$ de chlorure de sodium ($\\text{NaCl}$) dans de l'eau potable pour obtenir $V = 500\\,\\text{mL}$ de solution. Calculer la concentration massique en $\\text{NaCl}$ de cette solution.",
+            "conclusion": "On convertit d'abord le volume en litres : $V = 500\\,\\text{mL} = 0,5\\,\\text{L}$. Puis $C_m = \\frac{m}{V} = \\frac{2,6}{0,5} = 5,2\\,\\text{g/L}$."
           }
         ],
         "formules": [
           "C_m = \\frac{m}{V}",
-          "C = \\frac{n}{V}",
-          "C_m = C \\times M",
-          "n = \\frac{m}{M}"
+          "m = C_m \\cdot V"
         ]
       },
       {
-        "titre": "2. Préparation d'une solution par dissolution et par dilution",
+        "titre": "3. Quantité de matière, concentration molaire et relation Cm = C · M",
         "explication_complete": [
-          "La préparation d'une solution aqueuse au laboratoire peut s'effectuer selon deux méthodes principales : la dissolution d'un corps pur solide et la dilution d'une solution mère plus concentrée.",
-          "La dissolution consiste à dissoudre une masse précise de soluté solide dans un volume d'eau distillée inférieur au volume final de la fiole jaugée. Les étapes expérimentales rigoureuses sont : pesée de la masse de solide sur une balance de précision, introduction dans une fiole jaugée, ajout d'eau aux trois quarts, agitation pour dissoudre complètement le solide, puis ajustement précis du trait de jauge avec de l'eau distillée en utilisant une pipette, et enfin homogénéisation par retournement.",
-          "La dilution consiste à préparer une solution fille (moins concentrée) à partir d'une solution mère (plus concentrée) par ajout d'eau distillée. Au cours d'une dilution, la quantité de matière $n$ de soluté se conserve : la quantité de matière présente dans la prise d'essai de solution mère est strictement égale à celle présente dans la solution fille finale. On obtient ainsi la relation fondamentale des dilutions : $C_1 \\times V_1 = C_2 \\times V_2$, où $C_1$ et $V_1$ sont respectivement la concentration et le volume prélevé de la solution mère, et $C_2$ et $V_2$ la concentration et le volume de la solution fille."
+          "En chimie, les atomes et les molécules sont tellement petits qu'on les compte par paquets appelés moles (symbole $\\text{mol}$). Une mole contient $N_A = 6,02 \\times 10^{23}$ entités élémentaires (nombre d'Avogadro). La masse d'une mole d'une espèce chimique est sa masse molaire $M$ (en $\\text{g/mol}$), qui se calcule en additionnant les masses molaires atomiques des éléments présents dans la formule chimique. Par exemple, pour la soude $\\text{NaOH}$ : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+          "La quantité de matière $n$ (en $\\text{mol}$) contenue dans un échantillon de masse $m$ (en $\\text{g}$) d'une espèce de masse molaire $M$ (en $\\text{g/mol}$) est donnée par : $$n = \\frac{m}{M}$$ ce qui permet aussi de calculer la masse $m = n \\cdot M$.",
+          "La concentration molaire (ou molarité) $C$ d'une solution représente la quantité de matière $n$ de soluté dissous par litre de solution : $$C = \\frac{n}{V}$$ avec $n$ en $\\text{mol}$, $V$ en $\\text{L}$ et $C$ en $\\text{mol/L}$ (ou $\\text{mol}\\cdot\\text{L}^{-1}$). On en déduit la relation fondamentale de la quantité de matière en solution : $$n = C \\cdot V$$.",
+          "En remplaçant $n$ par $\\frac{m}{M}$ dans l'expression de $C$, on obtient $C = \\frac{m}{M \\cdot V} = \\frac{C_m}{M}$, d'où la relation capitale reliant concentration massique et concentration molaire : $$C_m = C \\cdot M \\quad \\text{et} \\quad C = \\frac{C_m}{M}$$. Cette formule fait le pont direct entre les masses pesées au laboratoire et les quantités de matière nécessaires aux bilans chimiques."
         ],
         "encadres": [
           {
-            "type": "METHODE",
-            "titre": "Protocole opératoire d'une dilution",
-            "contenu": "Pour préparer un volume $V_2$ de solution fille de concentration $C_2$ à partir d'une solution mère $C_1$ : 1) Calculer le volume $V_1$ à prélever avec la formule $V_1 = \\frac{C_2 \\times V_2}{C_1}$. 2) Prélever le volume $V_1$ de solution mère à l'aide d'une pipette jaugée munie d'une propipette. 3) Verser ce prélèvement dans une fiole jaugée propre de volume $V_2$. 4) Ajouter de l'eau distillée jusqu'à mi-hauteur, agiter. 5) Compléter délicatement avec de l'eau distillée jusqu'au trait de jauge. 6) Boucher et homogénéiser."
+            "type": "REGLE",
+            "titre": "Triplet fondamental de la chimie en solution",
+            "contenu": "Quantité de matière : $n = \\frac{m}{M} = C \\cdot V$. Concentration molaire : $C = \\frac{n}{V}$ (en $\\text{mol/L}$). Lien entre concentrations : $C_m = C \\cdot M$ (avec $C_m$ en $\\text{g/L}$, $C$ en $\\text{mol/L}$ et $M$ en $\\text{g/mol}$)."
           },
           {
-            "type": "REGLE",
-            "titre": "Conservation de la matière lors de la dilution",
-            "contenu": "La quantité de matière de soluté ne change pas lors de l'adjonction d'eau. On écrit l'égalité : $$n_{\\text{avant}} = n_{\\text{après}} \\implies C_1 V_1 = C_2 V_2$$ Cette formule est indispensable pour tous les exercices de dilution."
+            "type": "METHODE",
+            "titre": "Calculer une masse molaire sans erreur",
+            "contenu": "Multiplier la masse molaire atomique de chaque élément par son indice dans la formule. Exemple pour l'acide sulfurique $\\text{H}_2\\text{SO}_4$ : $M = 2 M(\\text{H}) + M(\\text{S}) + 4 M(\\text{O}) = 2(1) + 32 + 4(16) = 98\\,\\text{g/mol}$."
           }
         ],
         "formules": [
-          "C_1 V_1 = C_2 V_2",
-          "V_1 = \\frac{C_2 V_2}{C_1}"
+          "n = \\frac{m}{M}",
+          "C = \\frac{n}{V}",
+          "C_m = C \\cdot M"
         ]
       },
       {
-        "titre": "3. Solubilité et saturation",
+        "titre": "4. Préparation d’une solution : dissolution et dilution",
         "explication_complete": [
-          "La capacité d'un solvant à dissoudre un soluté n'est pas infinie. Si l'on continue d'ajouter du sel ou du sucre dans un verre d'eau en agitant, arrive un moment où le soluté ne se dissout plus et se dépose au fond du récipient. La solution est alors saturée.",
-          "On appelle solubilité, notée $s$, la concentration massique maximale d'un soluté que l'on peut dissoudre dans un volume donné de solvant (généralement en $\\text{g/L}$ ou en $\\text{mol/L}$) à une température donnée. Si la concentration en soluté est inférieure à la solubilité, la solution est non saturée. Si elle est égale à la solubilité, la solution est saturée.",
-          "La solubilité dépend de plusieurs facteurs physiques, en particulier de la température. Pour la plupart des solides ioniques ou moléculaires, la solubilité augmente lorsque la température augmente. Pour les gaz dissous dans l'eau (comme le dioxygène ou le dioxyde de carbone), la solubilité diminue au contraire lorsque la température augmente."
+          "Au laboratoire du collège, il existe deux méthodes principales pour préparer une solution aqueuse de volume $V$ et de concentration molaire $C$ précis : la dissolution d'un soluté solide et la dilution d'une solution mère plus concentrée.",
+          "Pour préparer une solution par dissolution, on calcule d'abord la masse de solide à peser : $m = n \\cdot M = C \\cdot V \\cdot M$. On pèse cette masse à l'aide d'une balance électronique dans une coupelle, on l'introduit dans une fiole jaugée de volume $V$ à l'aide d'un entonnoir, on rince la coupelle à l'eau distillée, on remplit la fiole aux deux tiers, on agite jusqu'à dissolution complète, puis on complète avec de l'eau distillée jusqu'au trait de jauge (bas du ménisque) et on homogénéise.",
+          "Diluer une solution mère (concentration $C_1$, volume prélevé $V_1$) consiste à lui ajouter de l'eau distillée pour obtenir une solution fille moins concentrée (concentration $C_2 < C_1$, volume final $V_2 > V_1$). Au cours d'une dilution, la quantité de matière de soluté ne varie pas : $n_1 = n_2$. On obtient ainsi la loi fondamentale de la dilution : $$C_1 \\cdot V_1 = C_2 \\cdot V_2$$ (et de même pour les concentrations massiques : $C_{m1} \\cdot V_1 = C_{m2} \\cdot V_2$).",
+          "Le volume d'eau distillée à ajouter vaut $V_{\\text{eau}} = V_2 - V_1$. On définit également le facteur de dilution $F$ (toujours supérieur à $1$) : $$F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$$. Pour réaliser pratiquement une dilution, on prélève le volume $V_1$ de solution mère à l'aide d'une pipette jaugée munie d'une propipette, on le verse dans une fiole jaugée de volume $V_2$, puis on complète à l'eau distillée jusqu'au trait de jauge et on agite."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Seuil de saturation",
-            "contenu": "Une solution est saturée lorsque la quantité de soluté dissous atteint la valeur maximale possible, appelée solubilité $s$. Tout ajout supplémentaire de soluté reste à l'état solide non dissous au fond du récipient."
+            "titre": "Loi de conservation lors d’une dilution",
+            "contenu": "Lors d'une dilution, la quantité de matière de soluté se conserve : $n_{\\text{mère}} = n_{\\text{fille}} \\Rightarrow C_1 \\cdot V_1 = C_2 \\cdot V_2$. Le volume d'eau ajouté est $V_{\\text{eau}} = V_2 - V_1$ et le facteur de dilution vaut $F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$."
           },
           {
             "type": "ATTENTION",
-            "titre": "Influence de la température",
-            "contenu": "La solubilité d'un corps solide dépend de la température. Préciser toujours la température lors de l'étude de la solubilité d'une substance chimique."
+            "titre": "Sécurité lors de la dilution d’un acide concentré",
+            "contenu": "On ne verse JAMAIS d'eau dans un acide concentré (risque de projections brûlantes par réaction très exothermique). On verse toujours l'acide lentement dans l'eau déjà présente dans la fiole."
           }
         ],
         "formules": [
-          "s = \\frac{m_{\\text{max}}}{V}"
+          "C_1 \\cdot V_1 = C_2 \\cdot V_2",
+          "V_{\\text{eau}} = V_2 - V_1",
+          "F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}"
         ]
       }
     ],
@@ -16812,305 +18231,460 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Préparation d'une solution de permanganate de potassium",
-        "enonce": "Au laboratoire de chimie du lycée de Pikine à Dakar, un élève souhaite préparer un volume $V = 200\\text{ mL}$ de solution aqueuse de permanganate de potassium ($\\text{KMnO}_4$) de concentration molaire $C = 0,05\\text{ mol/L}$. Données : $M(\\text{K}) = 39\\text{ g/mol}$, $M(\\text{Mn}) = 55\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$. 1) Calculer la masse molaire $M$ du permanganate de potassium. 2) Déterminer la quantité de matière $n$ de soluté nécessaire. 3) Calculer la masse $m$ de $\\text{KMnO}_4$ à peser.",
+        "titre": "Concentration massique et molaire d’une solution de soude",
+        "enonce": "On dissout $m = 8\\,\\text{g}$ d'hydroxyde de sodium ($\\text{NaOH}$) dans de l'eau distillée pour obtenir $V = 500\\,\\text{mL}$ de solution.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaOH})$.\n2. Calculer la concentration massique $C_m$ de la solution en $\\text{g/L}$.\n3. Calculer la quantité de matière $n$ de $\\text{NaOH}$ dissous, puis la concentration molaire $C$ de la solution.",
         "corrige_etapes": [
-          "1) Calcul de la masse molaire : $M(\\text{KMnO}_4) = 39 + 55 + (16 \\times 4) = 94 + 64 = 158\\text{ g/mol}$.",
-          "2) Calcul de la quantité de matière : $n = C \\times V = 0,05\\text{ mol/L} \\times 0,200\\text{ L} = 0,010\\text{ mol}$.",
-          "3) Calcul de la masse : $m = n \\times M = 0,010\\text{ mol} \\times 158\\text{ g/mol} = 1,58\\text{ g}$. L'élève doit donc peser $1,58\\text{ g}$ de $\\text{KMnO}_4$."
+          "1. Masse molaire de $\\text{NaOH}$ : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+          "2. Volume en litres : $V = 500\\,\\text{mL} = 0,5\\,\\text{L}$. Concentration massique : $C_m = \\frac{m}{V} = \\frac{8}{0,5} = 16\\,\\text{g/L}$.",
+          "3. Quantité de matière : $n = \\frac{m}{M} = \\frac{8}{40} = 0,2\\,\\text{mol}$.",
+          "4. Concentration molaire : $C = \\frac{n}{V} = \\frac{0,2}{0,5} = 0,4\\,\\text{mol/L}$ (vérification : $C = \\frac{C_m}{M} = \\frac{16}{40} = 0,4\\,\\text{mol/L}$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Dilution d'un antiseptique",
-        "enonce": "Une infirmière dans un poste de santé à Thiès dispose d'une solution mère antiseptique de concentration molaire $C_1 = 0,20\\text{ mol/L}$. Elle souhaite préparer un volume $V_2 = 250\\text{ mL}$ de solution fille diluée de concentration $C_2 = 0,04\\text{ mol/L}$. Calculer le volume $V_1$ de solution mère à prélever.",
+        "titre": "Préparation d’une solution de chlorure de sodium par dissolution",
+        "enonce": "Un élève de 3ème au CEM de Saint-Louis souhaite préparer $V = 250\\,\\text{mL}$ d'une solution aqueuse de chlorure de sodium ($\\text{NaCl}$) de concentration molaire $C = 0,2\\,\\text{mol/L}$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaCl})$.\n2. Calculer la quantité de matière $n$ de $\\text{NaCl}$ nécessaire.\n3. Calculer la masse $m$ de sel à peser.\n4. Citer deux instruments de verrerie indispensables pour préparer cette solution avec précision.",
         "corrige_etapes": [
-          "1) Rappeler la formule de conservation de la quantité de matière lors de la dilution : $C_1 \\times V_1 = C_2 \\times V_2$.",
-          "2) Isoler le volume $V_1$ : $V_1 = \\frac{C_2 \\times V_2}{C_1}$.",
-          "3) Effectuer l'application numérique avec $V_2$ en millilitres ou en litres (ici $V_2 = 250\\text{ mL}$) : $V_1 = \\frac{0,04 \\times 250}{0,20} = \\frac{10}{0,20} = 50\\text{ mL}$.",
-          "4) Conclusion : L'infirmière doit prélever $50\\text{ mL}$ de solution mère à l'aide d'une pipette jaugée et compléter avec de l'eau distillée dans une fiole jaugée de $250\\text{ mL}$."
+          "1. Masse molaire : $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\,\\text{g/mol}$.",
+          "2. Volume en litres : $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Quantité de matière : $n = C \\cdot V = 0,2 \\times 0,25 = 0,05\\,\\text{mol}$.",
+          "3. Masse de sel à peser : $m = n \\cdot M = 0,05 \\times 58,5 = 2,925\\,\\text{g}$.",
+          "4. Matériel indispensable : une fiole jaugée de $250\\,\\text{mL}$ et un entonnoir (en plus de la balance électronique et de la pissette d'eau distillée)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté montrant une pipette jaugée prélevant 50 mL d'un bécher vers une fiole jaugée de 250 mL."
+        "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Sérum physiologique et concentrations",
-        "enonce": "Le sérum physiologique utilisé en médecine est une solution aqueuse de chlorure de sodium ($\\text{NaCl}$) de concentration massique $C_m = 9,0\\text{ g/L}$. 1) Calculer la concentration molaire $C$ de cette solution. Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35,5\\text{ g/mol}$. 2) Quel volume d'eau faut-il ajouter à $V_1 = 100\\text{ mL}$ de ce sérum pour obtenir une solution de concentration molaire $C_2 = 0,030\\text{ mol/L}$ ?",
+        "titre": "Dilution d’une solution d’acide chlorhydrique",
+        "enonce": "On dispose au laboratoire d'une solution mère $S_1$ d'acide chlorhydrique de concentration molaire $C_1 = 2\\,\\text{mol/L}$. On veut préparer un volume $V_2 = 500\\,\\text{mL}$ d'une solution fille $S_2$ de concentration $C_2 = 0,1\\,\\text{mol/L}$.\n1. Calculer le facteur de dilution $F$.\n2. Calculer le volume $V_1$ de solution mère à prélever (en $\\text{mL}$).\n3. Quel volume d'eau distillée $V_{\\text{eau}}$ faudra-t-il ajouter ?\n4. Calculer la concentration massique $C_{m2}$ de la solution fille $S_2$. Données : $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.",
         "corrige_etapes": [
-          "1) Masse molaire de $\\text{NaCl}$ : $M = 23 + 35,5 = 58,5\\text{ g/mol}$.",
-          "2) Concentration molaire $C_1$ : $C_1 = \\frac{C_m}{M} = \\frac{9,0}{58,5} \\approx 0,154\\text{ mol/L}$.",
-          "3) Calcul du volume de la solution fille $V_2$ par conservation : $C_1 V_1 = C_2 V_2 \\implies V_2 = \\frac{C_1 V_1}{C_2} = \\frac{0,154 \\times 100}{0,030} \\approx 513,3\\text{ mL}$.",
-          "4) Calcul du volume d'eau à ajouter : $V_{\\text{eau}} = V_2 - V_1 = 513,3 - 100 = 413,3\\text{ mL}$."
+          "1. Facteur de dilution : $F = \\frac{C_1}{C_2} = \\frac{2}{0,1} = 20$ (on dilue $20$ fois).",
+          "2. D'après la loi de dilution $C_1 V_1 = C_2 V_2$ : $V_1 = \\frac{C_2 \\cdot V_2}{C_1} = \\frac{0,1 \\times 500}{2} = 25\\,\\text{mL}$.",
+          "3. Volume d'eau distillée ajouté : $V_{\\text{eau}} = V_2 - V_1 = 500 - 25 = 475\\,\\text{mL}$.",
+          "4. Masse molaire : $M(\\text{HCl}) = 1 + 35,5 = 36,5\\,\\text{g/mol}$. Concentration massique : $C_{m2} = C_2 \\cdot M(\\text{HCl}) = 0,1 \\times 36,5 = 3,65\\,\\text{g/L}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Problème de synthèse inspiré du BFEM",
-        "enonce": "Au cours d'une séance de travaux pratiques au Sénégal, un groupe d'élèves prépare une solution aqueuse de sulfate de cuivre pentahydraté ($\\text{CuSO}_4, 5\\text{H}_2\\text{O}$) en dissolvant une masse $m = 12,5\\text{ g}$ de ce solide dans de l'eau distillée pour obtenir un volume $V = 500\\text{ mL}$ de solution. Données : $M(\\text{Cu}) = 63,5\\text{ g/mol}$, $M(\\text{S}) = 32\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$, $M(\\text{H}) = 1\\text{ g/mol}$. 1) Calculer la masse molaire moléculaire du sulfate de cuivre pentahydraté. 2) Déterminer la concentration massique $C_m$ de la solution obtenue. 3) En déduire sa concentration molaire $C$. 4) On prélève $V_A = 20\\text{ mL}$ de cette solution que l'on verse dans une fiole jaugée de $V_B = 100\\text{ mL}$ avant d'ajuster au trait de jauge. Quelle est la concentration molaire $C_B$ de la nouvelle solution ?",
+        "type": "Approfondissement",
+        "titre": "Solubilité et saturation d’une eau salée",
+        "enonce": "À $20\\,^{\\circ}\\text{C}$, la solubilité du sulfate de cuivre anhydre ($\\text{CuSO}_4$) dans l'eau est $s = 200\\,\\text{g/L}$. On introduit $m = 60\\,\\text{g}$ de $\\text{CuSO}_4$ dans $V = 250\\,\\text{mL}$ d'eau distillée à $20\\,^{\\circ}\\text{C}$ et on agite longuement.\nDonnées : $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Quelle est la masse maximale $m_{\\max}$ de $\\text{CuSO}_4$ que l'on peut dissoudre dans $250\\,\\text{mL}$ d'eau ?\n2. La solution obtenue est-elle saturée ? Justifier et calculer la masse de solide non dissous restant au fond du bécher.\n3. Calculer la concentration massique et la concentration molaire de la solution filtrée.",
         "corrige_etapes": [
-          "1) Masse molaire : $M = 63,5 + 32 + (16 \\times 4) + 5 \\times (2 \\times 1 + 16) = 63,5 + 32 + 64 + 5 \\times 18 = 159,5 + 90 = 249,5\\text{ g/mol}$.",
-          "2) Concentration massique : $C_m = \\frac{m}{V} = \\frac{12,5\\text{ g}}{0,500\\text{ L}} = 25,0\\text{ g/L}$.",
-          "3) Concentration molaire : $C = \\frac{C_m}{M} = \\frac{25,0}{249,5} \\approx 0,10\\text{ mol/L}$.",
-          "4) Concentration de la solution diluée : par conservation $C_A V_A = C_B V_B \\implies C_B = \\frac{C_A \\times V_A}{V_B} = \\frac{0,10 \\times 20}{100} = 0,02\\text{ mol/L}$."
+          "1. Volume en litres : $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Masse maximale dissoluble : $m_{\\max} = s \\cdot V = 200 \\times 0,25 = 50\\,\\text{g}$.",
+          "2. Comme on a introduit $60\\,\\text{g} > 50\\,\\text{g}$, la solution est saturée. Masse de solide non dissous : $m_{\\text{dépôt}} = 60 - 50 = 10\\,\\text{g}$.",
+          "3. Après filtration, la solution contient exactement $50\\,\\text{g}$ dans $0,25\\,\\text{L}$, donc $C_m = s = 200\\,\\text{g/L}$.",
+          "4. Masse molaire : $M(\\text{CuSO}_4) = 63,5 + 32 + 4 \\times 16 = 159,5\\,\\text{g/mol}$. Concentration molaire : $C = \\frac{C_m}{M} = \\frac{200}{159,5} \\approx 1,25\\,\\text{mol/L}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Étude d’une solution d’acide sulfurique",
+        "enonce": "On prépare une solution aqueuse $S_1$ en dissolvant $m = 4,9\\,\\text{g}$ d'acide sulfurique pur ($\\text{H}_2\\text{SO}_4$) dans de l'eau distillée pour obtenir un volume $V_1 = 200\\,\\text{mL}$.\nDonnées : $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{H}_2\\text{SO}_4)$.\n2. Calculer la concentration massique $C_{m1}$ et la concentration molaire $C_1$ de la solution $S_1$.\n3. On prélève $V_p = 40\\,\\text{mL}$ de la solution $S_1$ que l'on introduit dans une fiole jaugée de $200\\,\\text{mL}$, puis on complète jusqu'au trait de jauge avec de l'eau distillée. On obtient une solution $S_2$.\n   a) Quelle est la quantité de matière d'acide sulfurique contenue dans les $40\\,\\text{mL}$ prélevés ?\n   b) Calculer la concentration molaire $C_2$ et la concentration massique $C_{m2}$ de la solution $S_2$.",
+        "corrige_etapes": [
+          "1. Masse molaire : $M(\\text{H}_2\\text{SO}_4) = 2 \\times 1 + 32 + 4 \\times 16 = 98\\,\\text{g/mol}$.",
+          "2. Volume $V_1 = 200\\,\\text{mL} = 0,2\\,\\text{L}$. Concentration massique : $C_{m1} = \\frac{m}{V_1} = \\frac{4,9}{0,2} = 24,5\\,\\text{g/L}$. Concentration molaire : $C_1 = \\frac{C_{m1}}{M} = \\frac{24,5}{98} = 0,25\\,\\text{mol/L}$.",
+          "3. a) Dans $V_p = 40\\,\\text{mL} = 0,04\\,\\text{L}$ : $n_p = C_1 \\cdot V_p = 0,25 \\times 0,04 = 0,01\\,\\text{mol}$.",
+          "3. b) Par conservation de la quantité de matière lors de la dilution dans $V_2 = 200\\,\\text{mL} = 0,2\\,\\text{L}$ : $C_2 = \\frac{n_p}{V_2} = \\frac{0,01}{0,2} = 0,05\\,\\text{mol/L}$ (ou $C_2 = C_1 \\cdot \\frac{V_p}{V_2} = 0,25 \\times \\frac{40}{200} = 0,05\\,\\text{mol/L}$). Concentration massique : $C_{m2} = C_2 \\cdot M = 0,05 \\times 98 = 4,9\\,\\text{g/L}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Mélange de deux solutions de même soluté",
+        "enonce": "Au laboratoire de chimie d'un lycée de Dakar, on mélange :\n- $V_1 = 100\\,\\text{mL}$ d'une solution $S_1$ d'hydroxyde de potassium ($\\text{KOH}$) de concentration molaire $C_1 = 0,4\\,\\text{mol/L}$ ;\n- $V_2 = 150\\,\\text{mL}$ d'une solution $S_2$ de même soluté ($\\text{KOH}$) de concentration massique $C_{m2} = 11,2\\,\\text{g/L}$.\nDonnées : $M(\\text{K}) = 39\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{KOH})$.\n2. Calculer la concentration molaire $C_2$ de la solution $S_2$.\n3. Calculer les quantités de matière $n_1$ et $n_2$ de $\\text{KOH}$ apportées respectivement par $S_1$ et $S_2$.\n4. En déduire la concentration molaire $C$ et la concentration massique $C_m$ du mélange final (on suppose les volumes additifs : $V = V_1 + V_2$).",
+        "corrige_etapes": [
+          "1. Masse molaire : $M(\\text{KOH}) = 39 + 16 + 1 = 56\\,\\text{g/mol}$.",
+          "2. Concentration molaire de $S_2$ : $C_2 = \\frac{C_{m2}}{M} = \\frac{11,2}{56} = 0,2\\,\\text{mol/L}$.",
+          "3. Quantités de matière :\n- $n_1 = C_1 \\cdot V_1 = 0,4 \\times 0,100 = 0,04\\,\\text{mol}$.\n- $n_2 = C_2 \\cdot V_2 = 0,2 \\times 0,150 = 0,03\\,\\text{mol}$.",
+          "4. Quantité totale : $n = n_1 + n_2 = 0,04 + 0,03 = 0,07\\,\\text{mol}$. Volume total : $V = 100 + 150 = 250\\,\\text{mL} = 0,25\\,\\text{L}$.",
+          "Concentration molaire du mélange : $C = \\frac{n}{V} = \\frac{0,07}{0,25} = 0,28\\,\\text{mol/L}$. Concentration massique : $C_m = C \\cdot M = 0,28 \\times 56 = 15,68\\,\\text{g/L}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on soluté dans une solution aqueuse ?",
+        "question": "Dans une solution aqueuse de sulfate de cuivre, quel est le soluté ?",
         "options": [
-          "Le liquide majoritaire qui dissout les autres substances",
-          "L'espèce chimique dissoute dans le solvant",
-          "Le mélange homogène obtenu",
-          "Le récipient utilisé pour la dissolution"
+          "L'eau",
+          "Le sulfate de cuivre",
+          "Le bécher",
+          "L'air"
         ],
         "correctIndex": 1,
-        "explanation": "Le soluté est l'espèce chimique (solide, liquide ou gaz) qui est dissoute par le solvant."
+        "explanation": "Le soluté est l'espèce dissoute (ici le sulfate de cuivre) et le solvant est l'eau."
       },
       {
-        "question": "Quelle est l'unité légale de la concentration massique C_m ?",
+        "question": "Quelle est l'unité usuelle de la concentration massique $C_m$ ?",
         "options": [
-          "mol/L",
-          "g/mol",
-          "g/L",
-          "L/mol"
+          "$\\text{mol/L}$",
+          "$\\text{g/mol}$",
+          "$\\text{g/L}$",
+          "$\\text{kg/m}^3$ uniquement"
         ],
         "correctIndex": 2,
-        "explanation": "La concentration massique exprime une masse par unité de volume, son unité usuelle est le g/L."
+        "explanation": "La concentration massique $C_m = m / V$ s'exprime couramment en grammes par litre ($\\text{g/L}$)."
       },
       {
-        "question": "Quelle relation lie la concentration massique C_m, la concentration molaire C et la masse molaire M ?",
+        "question": "On dissout $15\\,\\text{g}$ de sucre dans $500\\,\\text{mL}$ d'eau. Quelle est la concentration massique de la solution ?",
         "options": [
-          "C_m = C \\times M",
-          "C = C_m \\times M",
-          "C_m = \\frac{M}{C}",
-          "C = \\frac{M}{C_m}"
+          "$7,5\\,\\text{g/L}$",
+          "$30\\,\\text{g/L}$",
+          "$0,03\\,\\text{g/L}$",
+          "$15\\,\\text{g/L}$"
         ],
-        "correctIndex": 0,
-        "explanation": "La relation est C_m = C \\times M, car C_m = m/V et C = n/V avec n = m/M."
+        "correctIndex": 1,
+        "explanation": "$V = 500\\,\\text{mL} = 0,5\\,\\text{L}$, donc $C_m = 15 / 0,5 = 30\\,\\text{g/L}$."
       },
       {
-        "question": "Au cours d'une dilution, quelle grandeur se conserve ?",
+        "question": "Quelle est la masse molaire de l'hydroxyde de sodium $\\text{NaOH}$ ($M(\\text{Na})=23, M(\\text{O})=16, M(\\text{H})=1$) ?",
         "options": [
-          "Le volume total de la solution",
-          "La concentration molaire",
+          "$39\\,\\text{g/mol}$",
+          "$40\\,\\text{g/mol}$",
+          "$58,5\\,\\text{g/mol}$",
+          "$24\\,\\text{g/mol}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$."
+      },
+      {
+        "question": "Quelle est la quantité de matière contenue dans $20\\,\\text{g}$ de $\\text{NaOH}$ ($M = 40\\,\\text{g/mol}$) ?",
+        "options": [
+          "$2\\,\\text{mol}$",
+          "$0,5\\,\\text{mol}$",
+          "$800\\,\\text{mol}$",
+          "$0,2\\,\\text{mol}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$n = m / M = 20 / 40 = 0,5\\,\\text{mol}$."
+      },
+      {
+        "question": "Quelle relation relie la concentration massique $C_m$, la concentration molaire $C$ et la masse molaire $M$ ?",
+        "options": [
+          "$C_m = C / M$",
+          "$C_m = C \\cdot M$",
+          "$C = C_m \\cdot M$",
+          "$M = C \\cdot C_m$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Puisque $m = n \\cdot M$, en divisant par $V$ on obtient $C_m = C \\cdot M$."
+      },
+      {
+        "question": "Quelle est la concentration molaire d'une solution de $\\text{NaOH}$ ($M = 40\\,\\text{g/mol}$) de concentration massique $C_m = 8\\,\\text{g/L}$ ?",
+        "options": [
+          "$320\\,\\text{mol/L}$",
+          "$5\\,\\text{mol/L}$",
+          "$0,2\\,\\text{mol/L}$",
+          "$0,5\\,\\text{mol/L}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$C = C_m / M = 8 / 40 = 0,2\\,\\text{mol/L}$."
+      },
+      {
+        "question": "Que se conserve-t-il au cours de la dilution d'une solution aqueuse ?",
+        "options": [
+          "Le volume",
+          "La concentration",
           "La quantité de matière de soluté",
-          "La masse du solvant pur"
+          "La masse de solvant"
         ],
         "correctIndex": 2,
-        "explanation": "Ajouter de l'eau ne modifie pas la quantité de matière n de soluté présente dans la fiole."
+        "explanation": "Lorsqu'on ajoute de l'eau, on n'ajoute pas de soluté : $n_1 = n_2$, soit $C_1 V_1 = C_2 V_2$."
       },
       {
-        "question": "Quelle formule utilise-t-on pour calculer le volume à prélever lors d'une dilution ?",
+        "question": "On dilue $20\\,\\text{mL}$ d'une solution de concentration $1\\,\\text{mol/L}$ pour obtenir $100\\,\\text{mL}$ de solution fille. Quelle est la nouvelle concentration ?",
         "options": [
-          "V_1 = \\frac{C_1 V_2}{C_2}",
-          "V_1 = \\frac{C_2 V_2}{C_1}",
-          "V_1 = C_1 C_2 V_2",
-          "V_1 = \\frac{C_1 C_2}{V_2}"
+          "$5\\,\\text{mol/L}$",
+          "$0,2\\,\\text{mol/L}$",
+          "$0,5\\,\\text{mol/L}$",
+          "$0,02\\,\\text{mol/L}$"
         ],
         "correctIndex": 1,
-        "explanation": "D'après C_1 V_1 = C_2 V_2, on isole V_1 = (C_2 V_2) / C_1."
+        "explanation": "$C_2 = C_1 V_1 / V_2 = (1 \\times 20) / 100 = 0,2\\,\\text{mol/L}$."
       },
       {
-        "question": "Quand dit-on qu'une solution est saturée ?",
+        "question": "Dans la question précédente, quel volume d'eau distillée a-t-on ajouté ?",
         "options": [
-          "Lorsqu'elle ne contient aucun soluté",
-          "Lorsque le solvant a entièrement disparu par évaporation",
-          "Lorsque la quantité de soluté dissous atteint la valeur maximale de solubilité",
-          "Lorsque la température est exactement de 25 degrés Celsius"
+          "$100\\,\\text{mL}$",
+          "$80\\,\\text{mL}$",
+          "$20\\,\\text{mL}$",
+          "$120\\,\\text{mL}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$V_{\\text{eau}} = V_2 - V_1 = 100 - 20 = 80\\,\\text{mL}$."
+      },
+      {
+        "question": "Quelle verrerie utilise-t-on pour mesurer avec précision le volume final d'une solution préparée par dissolution ou dilution ?",
+        "options": [
+          "Un bécher",
+          "Un erlenmeyer",
+          "Une fiole jaugée",
+          "Un tube à essais"
         ],
         "correctIndex": 2,
-        "explanation": "Une solution est saturée lorsque le maximum de soluté a été dissous et qu'un excédent commence à se déposer."
+        "explanation": "La fiole jaugée possède un trait de jauge précis permettant d'ajuster exactement le volume final de la solution."
       },
       {
-        "question": "Si l'on double le volume d'eau en conservant la même masse de soluté, que devient la concentration massique ?",
+        "question": "Quand dit-on qu'une solution aqueuse est saturée ?",
         "options": [
-          "Elle est multipliée par 2",
-          "Elle est divisée par 2",
-          "Elle reste inchangée",
-          "Elle est multipliée par 4"
+          "Quand elle est très diluée",
+          "Quand l'eau ne peut plus dissoudre de soluté supplémentaire à cette température",
+          "Quand elle est transparente",
+          "Quand sa concentration vaut $1\\,\\text{mol/L}$"
         ],
         "correctIndex": 1,
-        "explanation": "Puisque C_m = m / V, si le volume V est doublé, la concentration massique est divisée par 2."
+        "explanation": "Une solution est saturée lorsque la solubilité maximale du soluté dans le solvant est atteinte et qu'un excès reste solide."
       }
     ],
     "fiche_memo": [
-      "Une solution aqueuse est composée d'un soluté dissous dans l'eau (solvant).",
-      "Concentration massique : C_m = \\frac{m}{V} (en g/L).",
-      "Concentration molaire : C = \\frac{n}{V} (en mol/L).",
-      "Relation fondamentale : C_m = C \\times M.",
-      "Conservation lors d'une dilution : C_1 V_1 = C_2 V_2.",
-      "Volume à prélever pour une dilution : V_1 = \\frac{C_2 V_2}{C_1}.",
-      "Une solution est saturée lorsque la concentration en soluté atteint sa solubilité maximale s."
+      "Solution aqueuse : mélange homogène constitué d’un soluté dissous dans l’eau (solvant).",
+      "Concentration massique : $C_m = \\frac{m}{V}$ (en $\\text{g/L}$), d’où $m = C_m \\cdot V$.",
+      "Quantité de matière : $n = \\frac{m}{M}$ (en $\\text{mol}$), où $M$ est la masse molaire en $\\text{g/mol}$.",
+      "Concentration molaire : $C = \\frac{n}{V}$ (en $\\text{mol/L}$), d’où $n = C \\cdot V$.",
+      "Relation entre les deux concentrations : $C_m = C \\cdot M$ et $C = \\frac{C_m}{M}$.",
+      "Loi de dilution : $C_1 \\cdot V_1 = C_2 \\cdot V_2$ (conservation de la quantité de matière de soluté).",
+      "Volume d’eau ajouté lors d’une dilution : $V_{\\text{eau}} = V_2 - V_1$ ; facteur de dilution : $F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$.",
+      "Conversions clés : $1\\,\\text{L} = 1000\\,\\text{mL} = 1000\\,\\text{cm}^3$ ; toujours verser l’acide dans l’eau, jamais l’inverse."
     ],
     "lexique": [
       {
-        "terme": "Solution aqueuse",
-        "definition": "Mélange homogène obtenu par dissolution d'un soluté dans l'eau."
+        "terme": "Solvant",
+        "definition": "Liquide majoritaire capable de dissoudre d'autres substances. Pour une solution aqueuse, le solvant est l'eau."
       },
       {
         "terme": "Soluté",
         "definition": "Espèce chimique (solide, liquide ou gaz) dissoute dans un solvant."
       },
       {
-        "terme": "Solvant",
-        "definition": "Substance, le plus souvent liquide (ici l'eau), qui dissout le soluté."
+        "terme": "Solution saturée",
+        "definition": "Solution qui contient la masse maximale de soluté qu'elle peut dissoudre à une température donnée."
       },
       {
-        "terme": "Concentration massique",
-        "definition": "Masse de soluté dissous par litre de solution (exprimée en g/L)."
+        "terme": "Solubilité ($s$)",
+        "definition": "Masse maximale de soluté que l'on peut dissoudre dans $1\\,\\text{L}$ de solvant à une température fixée (en $\\text{g/L}$)."
       },
       {
-        "terme": "Concentration molaire",
-        "definition": "Quantité de matière de soluté dissous par litre de solution (exprimée en mol/L)."
+        "terme": "Concentration massique ($C_m$)",
+        "definition": "Masse de soluté dissous par litre de solution : $C_m = m / V$ (en $\\text{g/L}$)."
+      },
+      {
+        "terme": "Mole (mol)",
+        "definition": "Unité SI de quantité de matière correspondant à $6,02 \\times 10^{23}$ entités chimiques."
+      },
+      {
+        "terme": "Masse molaire ($M$)",
+        "definition": "Masse d'une mole d'une espèce chimique, exprimée en $\\text{g/mol}$."
+      },
+      {
+        "terme": "Concentration molaire ($C$)",
+        "definition": "Quantité de matière de soluté dissous par litre de solution : $C = n / V$ (en $\\text{mol/L}$)."
       },
       {
         "terme": "Dilution",
-        "definition": "Opération consistant à diminuer la concentration d'une solution par ajout d'eau distillée."
+        "definition": "Opération consistant à ajouter du solvant à une solution mère pour diminuer sa concentration sans changer la quantité de soluté."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Quelle est la formule de la concentration massique $C_m$ ?",
+        "back": "$C_m = \\frac{m}{V}$, avec $m$ en grammes ($\\text{g}$), $V$ en litres ($\\text{L}$) et $C_m$ en $\\text{g/L}$."
       },
       {
-        "terme": "Solubilité",
-        "definition": "Quantité maximale de soluté que l'on peut dissoudre dans un volume donné de solvant à une température donnée."
+        "tag": "Formule",
+        "front": "Quelle est la formule de la concentration molaire $C$ ?",
+        "back": "$C = \\frac{n}{V}$, avec $n = \\frac{m}{M}$ en moles ($\\text{mol}$), $V$ en litres ($\\text{L}$) et $C$ en $\\text{mol/L}$."
+      },
+      {
+        "tag": "Relation clé",
+        "front": "Comment passer directement de $C$ à $C_m$ ?",
+        "back": "$C_m = C \\cdot M$ (et inversement $C = \\frac{C_m}{M}$), où $M$ est la masse molaire du soluté en $\\text{g/mol}$."
+      },
+      {
+        "tag": "Dilution",
+        "front": "Énoncer la loi de la dilution et la formule du volume d’eau ajouté.",
+        "back": "$C_1 \\cdot V_1 = C_2 \\cdot V_2$ (conservation de $n$), et $V_{\\text{eau}} = V_2 - V_1$."
+      },
+      {
+        "tag": "Verrerie",
+        "front": "Quels instruments précis utilise-t-on pour réaliser une dilution ?",
+        "back": "Une pipette jaugée (avec propipette) pour prélever $V_1$ et une fiole jaugée de volume $V_2$ pour ajuster avec de l’eau distillée."
+      },
+      {
+        "tag": "Sécurité",
+        "front": "Quelle règle de sécurité respecter pour diluer un acide concentré ?",
+        "back": "Toujours verser l'acide dans l'eau (jamais l'eau dans l'acide) pour éviter les projections brûlantes."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 5 : Chimie",
-    "resume_court": "Etude approfondie des solutions aqueuses : calculs des concentrations massique et molaire, relation C_m = C x M, protocoles expérimentaux de dissolution et de dilution (C_1 V_1 = C_2 V_2), et notions de solubilité et de saturation."
+    }
   },
   {
     "id": "3eme-pc-09-acides-bases",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 9,
     "titre_chapitre": "C2. Acides et bases",
     "duree_heures": 4,
+    "partie": "Partie 5 : Chimie",
+    "resume_court": "Étude des solutions acides, basiques et neutres : échelle de pH, indicateurs colorés (BBT), ions H+ et OH-, dilution, réaction de neutralisation acide-base (H+ + OH- -> H2O) et dosage volumétrique (Ca·Va = Cb·Vb).",
     "objectifs_pedagogiques": [
-      "Classer une solution aqueuse selon son pH (acide, neutre, basique)",
-      "Associer la nature de la solution aux concentrations en ions $H^+$ et $OH^-$",
-      "Connaître les zones de virements des indicateurs colorés usuels",
-      "Écrire l'équation ionique de la neutralisation acido-basique",
-      "Exploiter la relation d'équivalence $C_a \\cdot V_a = C_b \\cdot V_b$ lors d'un dosage",
-      "Appliquer les règles de sécurité lors de la dilution d'un acide fort"
+      "Classer une solution aqueuse (acide, neutre, basique) à partir de son pH et de la teinte du bleu de bromothymol (BBT)",
+      "Identifier les ions responsables du caractère acide ($\\text{H}^+$ ou $\\text{H}_3\\text{O}^+$) et du caractère basique ($\\text{OH}^-$)",
+      "Prévoir le sens de variation du pH lors de la dilution d’une solution acide ou basique",
+      "Écrire l’équation bilan de la réaction acide-base ($\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$) et reconnaître le sel formé",
+      "Réaliser les calculs d’un dosage acido-basique à l’équivalence grâce à la relation $C_a V_a = C_b V_b$"
     ],
     "prerequis": [
-      "Notions de solution aqueuse, de soluté et de solvant",
-      "Test d'identification de quelques ions (ions hydrogène et hydroxyde)",
-      "Manipulation de la verrerie jaugée et des balances de laboratoire"
+      "Concentration molaire $C = n / V$ et préparation de solutions par dilution",
+      "Notion d’ion positif (cation) et d’ion négatif (anion) en solution aqueuse",
+      "Équilibrage d’équations chimiques simples"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Sur l'échelle de pH (à $25\\,^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
+        "options": [
+          "Entre $7$ et $14$",
+          "Entre $0$ et $7$ (strictement inférieur à $7$)",
+          "Égal à $7$",
+          "Supérieur à $14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une solution aqueuse est acide si $0 \\le \\text{pH} < 7$, neutre si $\\text{pH} = 7$, et basique si $7 < \\text{pH} \\le 14$."
+      },
+      {
+        "question": "Parmi les liquides du quotidien au Sénégal suivants, lequel est acide ?",
+        "options": [
+          "L'eau distillée",
+          "Le jus de citron ou de tamarin",
+          "L'eau de Javel",
+          "Une solution de soude"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le jus de citron (pH $\\approx 2,3$) et le jus de tamarin (dakar) sont riches en acides organiques, donc acides."
+      },
+      {
+        "question": "Quel ion est présent dans toutes les solutions acides ?",
+        "options": [
+          "L'ion sodium $\\text{Na}^+$",
+          "L'ion chlorure $\\text{Cl}^-$",
+          "L'ion hydrogène $\\text{H}^+$",
+          "L'ion hydroxyde $\\text{OH}^-$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le caractère acide d'une solution aqueuse est dû à la présence majoritaire d'ions hydrogène $\\text{H}^+$ (notés aussi ions hydronium $\\text{H}_3\\text{O}^+$)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Échelle de pH et nature des solutions aqueuses",
+        "titre": "1. Solutions acides, basiques et neutres : ions et échelle de pH",
         "explication_complete": [
-          "Dans la vie courante et dans l'industrie, nous sommes fréquemment en contact avec des solutions chimiques dont le caractère peut être acide, neutre ou basique. Pour caractériser quantitativement ce comportement, on utilise une grandeur sans dimension appelée le potentiel hydrogène, notée pH. L'échelle de pH s'étend de $0$ à $14$ à la température de $25\\,^{\\circ}\\text{C}$.",
-          "Une solution est dite acide si son pH est strictement inférieur à $7$ ($pH < 7$). Plus le pH est faible, plus la solution est fortement acide. Inversement, une solution est dite basique (ou alcaline) si son pH est strictement supérieur à $7$ ($pH > 7$). Plus le pH se rapproche de $14$, plus la solution est fortement basique. Enfin, une solution dont le pH est exactement égal à $7$ à $25\\,^{\\circ}\\text{C}$ est qualifiée de neutre, comme c'est le cas de l'eau pure.",
-          "Au niveau microscopique, le caractère acide d'une solution aqueuse est dû à la présence majoritaire d'ions oxonium, notés simplement ions hydrogène $H^+_{(aq)}$ (ou plus rigoureusement $H_3O^+$). En revanche, le caractère basique est lié à la prédominance des ions hydroxyde $OH^-_{(aq)}$. Dans une solution neutre, les concentrations de ces deux entités ioniques sont rigoureusement égales."
+          "Toutes les solutions aqueuses contiennent des ions hydrogène $\\text{H}^+$ (également notés ions hydronium $\\text{H}_3\\text{O}^+$) et des ions hydroxyde $\\text{OH}^-$. C'est la proportion relative de ces deux ions qui détermine la nature acide, neutre ou basique de la solution.",
+          "Une solution est acide lorsqu'elle contient plus d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$. Exemples courants : acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$), acide sulfurique ($2\\text{H}^+ + \\text{SO}_4^{2-}$), jus de citron, vinaigre, jus de bissap. Une solution est basique lorsqu'elle contient plus d'ions $\\text{OH}^-$ que d'ions $\\text{H}^+$. Exemples : soude ou hydroxyde de sodium ($\\text{Na}^+ + \\text{OH}^-$), potasse ($\\text{K}^+ + \\text{OH}^-$), eau de Javel, eau de chaux, eau savonneuse. Une solution est neutre lorsqu'elle contient autant d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$ (eau pure, eau salée $\\text{NaCl}$).",
+          "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
+          "Au laboratoire, on mesure le pH de deux façons : à l'aide de papier pH (qui prend une couleur comparée à un nuancier, donnant une valeur approchée à l'unité près) ou à l'aide d'un pH-mètre électronique (qui donne une mesure précise au dixième ou au centième près). Les acides et bases concentrés sont corrosifs : il faut porter blouse, gants et lunettes de protection lors de leur manipulation."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Classification selon l'échelle de pH",
-            "contenu": "À $25\\,^{\\circ}\\text{C}$ : \\n- Si $0 \\le pH < 7$ : la solution est acide ($[H^+] > [OH^-]$). \\n- Si $pH = 7$ : la solution est neutre ($[H^+] = [OH^-]$). \\n- Si $7 < pH \\le 14$ : la solution est basique ($[H^+] < [OH^-]$)."
+            "titre": "Classification selon le pH (à 25 °C)",
+            "contenu": "Acide : $0 \\le \\text{pH} < 7$ (majorité d'ions $\\text{H}^+$). Neutre : $\\text{pH} = 7$ (autant de $\\text{H}^+$ que de $\\text{OH}^-$). Basique : $7 < \\text{pH} \\le 14$ (majorité d'ions $\\text{OH}^-$)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Sens de variation de l’acidité",
+            "contenu": "Attention : plus un acide est fort ou concentré, plus son pH est PETIT (proche de $0$). Une solution de $\\text{pH} = 1$ est beaucoup plus acide qu'une solution de $\\text{pH} = 5$."
+          }
+        ],
+        "formules": [
+          "\\text{Acide} : \\text{pH} < 7 \\quad (\\text{ions } \\text{H}^+)",
+          "\\text{Neutre} : \\text{pH} = 7",
+          "\\text{Basique} : \\text{pH} > 7 \\quad (\\text{ions } \\text{OH}^-)"
+        ]
+      },
+      {
+        "titre": "2. Indicateurs colorés (BBT) et effet de la dilution sur le pH",
+        "explication_complete": [
+          "Un indicateur coloré acido-basique est une substance chimique qui change de couleur selon la nature acide, neutre ou basique du milieu dans lequel on verse quelques gouttes. Il permet de reconnaître rapidement le caractère d'une solution sans appareil électrique.",
+          "L'indicateur le plus étudié au programme du BFEM Sénégal est le bleu de bromothymol (BBT). Ses trois teintes caractéristiques doivent être connues par cœur : le BBT est JAUNE en milieu acide ($\\text{pH} < 6$), VERT en milieu neutre (autour de $\\text{pH} = 7$) et BLEU en milieu basique ($\\text{pH} > 7,6$). D'autres indicateurs existent, comme la phénolphtaléine (incolore en milieu acide ou neutre, rose violacé en milieu basique) ou l'hélianthine (rouge en milieu acide, jaune en milieu basique).",
+          "Lorsqu'on dilue une solution acide en ajoutant de l'eau distillée, la concentration en ions $\\text{H}^+$ diminue : la solution devient moins acide, donc son pH AUGMENTE en se rapprochant de $7$, sans jamais dépasser $7$ (une solution acide diluée reste toujours acide).",
+          "Inversement, lorsqu'on dilue une solution basique en ajoutant de l'eau distillée, la concentration en ions $\\text{OH}^-$ diminue : la solution devient moins basique, donc son pH DIMINUE en se rapprochant de $7$, sans jamais descendre en dessous de $7$. Dans les deux cas, la dilution rapproche le pH de la neutralité ($7$)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Couleurs du Bleu de Bromothymol (BBT)",
+            "contenu": "Milieu acide : BBT JAUNE. Milieu neutre : BBT VERT. Milieu basique : BBT BLEU. Retenir l'ordre : Jaune (acide) - Vert (neutre) - Bleu (basique)."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Prévoir l’évolution du pH lors d’une dilution",
+            "contenu": "La dilution rapproche toujours le pH de $7$ sans jamais franchir la frontière $\\text{pH} = 7$ : pour un acide, le pH augmente vers $7$ ; pour une base, le pH diminue vers $7$."
+          }
+        ],
+        "formules": [
+          "\\text{Dilution acide} : \\text{pH} \\nearrow 7",
+          "\\text{Dilution base} : \\text{pH} \\searrow 7"
+        ]
+      },
+      {
+        "titre": "3. Réaction entre un acide et une base (neutralisation)",
+        "explication_complete": [
+          "Lorsqu'on mélange une solution d'acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$) et une solution d'hydroxyde de sodium ou soude ($\\text{Na}^+ + \\text{OH}^-$), on observe une élévation de température du mélange : la réaction acido-basique est exothermique (elle dégage de la chaleur).",
+          "Si l'on suit la réaction à l'aide de quelques gouttes de BBT, la couleur passe progressivement du jaune au vert (neutralité exacte) puis au bleu si l'on continue à verser de la soude. Lorsque le mélange devient neutre (BBT vert, $\\text{pH} = 7$), tous les ions $\\text{H}^+$ apportés par l'acide ont réagi avec tous les ions $\\text{OH}^-$ apportés par la base pour former des molécules d'eau.",
+          "L'équation bilan ionique simplifiée de toute réaction entre un acide fort et une base forte s'écrit : $$\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$$ (ou avec les ions hydronium : $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\text{H}_2\\text{O}$). Les ions $\\text{Na}^+$ et $\\text{Cl}^-$ ne participent pas à la réaction : ce sont des ions spectateurs (ou indifférents).",
+          "Si l'on fait évaporer l'eau de la solution neutre obtenue, il reste au fond du récipient un dépôt solide blanc de chlorure de sodium ($\\text{NaCl}$), qui n'est autre que le sel de cuisine. L'équation globale de la réaction s'écrit : $$\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$$. Plus généralement, la réaction entre un acide et une base produit un sel et de l'eau."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Équation de la réaction acide-base",
+            "contenu": "Équation ionique essentielle : $\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$. Équation globale avec $\\text{HCl}$ et $\\text{NaOH}$ : $(\\text{H}^+ + \\text{Cl}^-) + (\\text{Na}^+ + \\text{OH}^-) \\to (\\text{Na}^+ + \\text{Cl}^-) + \\text{H}_2\\text{O}$. La réaction est totale, rapide et exothermique."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Identification du pH d'un produit domestique",
-            "contenu": "Un berlingot d'acide chlorhydrique utilisé pour détartrer les sanitaires au Sénégal présente un pH égal à $1$. Du jus de citron fraîchement pressé à Dakar a un pH d'environ $2{,}5$. De l'eau de Javel commerciale possède un pH voisin de $12$.",
-            "conclusion": "L'acide chlorhydrique et le jus de citron sont des solutions acides (pH < 7), l'eau de Javel est une solution basique (pH > 7)."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Limites de l'échelle de pH",
-            "contenu": "L'échelle de pH de $0$ à $14$ n'est valable qu'à la température ordinaire de $25\\,^{\\circ}\\text{C}$. Pour des solutions extrêmement concentrées, le pH peut théoriquement devenir négatif ou dépasser $14$."
+            "titre": "Nature d’un mélange acide-base hors équivalence",
+            "contenu": "On mélange $20\\,\\text{mL}$ d'acide chlorhydrique de concentration $0,1\\,\\text{mol/L}$ avec $30\\,\\text{mL}$ de soude de concentration $0,1\\,\\text{mol/L}$. Quelle est la nature du mélange final et quelle couleur prend le BBT ?",
+            "conclusion": "Quantités initiales : $n(\\text{H}^+) = 0,1 \\times 0,020 = 0,002\\,\\text{mol}$ et $n(\\text{OH}^-) = 0,1 \\times 0,030 = 0,003\\,\\text{mol}$. Comme $n(\\text{OH}^-) > n(\\text{H}^+)$, les ions $\\text{OH}^-$ sont en excès ($0,001\\,\\text{mol}$ restant). Le mélange final est donc basique ($\\text{pH} > 7$) et le BBT prend une teinte BLEUE."
           }
         ],
         "formules": [
-          "pH < 7 \\implies [H^+] > [OH^-]",
-          "pH = 7 \\implies [H^+] = [OH^-]",
-          "pH > 7 \\implies [H^+] < [OH^-]"
+          "\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}",
+          "\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}"
         ]
       },
       {
-        "titre": "2. Indicateurs colorés usuels",
+        "titre": "4. Dosage (titrage) acido-basique et relation à l’équivalence",
         "explication_complete": [
-          "Pour mesurer de manière précise le pH d'une solution, on utilise un pH-mètre ou du papier pH. Cependant, en milieu scolaire ou lors d'expériences qualitatives, on emploie souvent des indicateurs colorés. Un indicateur coloré acido-basique est une substance organique dont la couleur dépend du pH de la solution dans laquelle elle est introduite.",
-          "Chaque indicateur change de couleur dans une zone de pH spécifique appelée zone de virage. Parmi les indicateurs les plus couramment utilisés dans les laboratoires des collèges et lycées du Sénégal, on trouve le Bleu de Bromothymol (BBT), l'hélianthine et la phénolphtaléine.",
-          "Le BBT est jaune en milieu acide, vert à la neutralité (autour de pH 7) et bleu en milieu basique. L'hélianthine est rouge en milieu fortement acide et jaune en milieu basique. Quant à la phénolphtaléine, elle est incolore en milieu acide ou neutre, et prend une teinte rose fuchsia en milieu basique."
+          "Le dosage (ou titrage) acido-basique est une technique expérimentale permettant de déterminer la concentration molaire inconnue d'une solution acide (ou basique) en la faisant réagir avec une solution basique (ou acide) de concentration connue, appelée solution titrante.",
+          "Dans le dispositif classique du dosage de l'acide chlorhydrique par la soude, on place un volume précis $V_a$ de solution acide (mesuré à la pipette jaugée) dans un bécher ou un erlenmeyer, et on y ajoute quelques gouttes de BBT (la solution devient jaune). On remplit une burette graduée avec la solution de soude de concentration connue $C_b$, puis on verse la soude goutte à goutte tout en agitant.",
+          "L'équivalence acido-basique est atteinte à la goutte près lorsque le BBT vire au VERT (neutralisation exacte). On lit alors sur la burette le volume $V_b$ de base versé. À l'équivalence, les quantités de matière d'ions $\\text{H}^+$ et d'ions $\\text{OH}^-$ sont exactement égales : $$n(\\text{H}^+) = n(\\text{OH}^-)$$.",
+          "Pour un monoacide ($\\text{HCl}$, $\\text{HNO}_3$) dosé par une monobase ($\\text{NaOH}$, $\\text{KOH}$), on a $n(\\text{H}^+) = C_a \\cdot V_a$ et $n(\\text{OH}^-) = C_b \\cdot V_b$, d'où la relation fondamentale à l'équivalence : $$C_a \\cdot V_a = C_b \\cdot V_b$$. Cette relation permet de calculer directement la concentration inconnue : $C_a = \\frac{C_b \\cdot V_b}{V_a}$. Remarque : dans le cas d'un diacide comme l'acide sulfurique $\\text{H}_2\\text{SO}_4$ (qui libère $2$ ions $\\text{H}^+$ par molécule), la relation devient $2 C_a V_a = C_b V_b$."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Teintes des indicateurs colorés usuels",
-            "contenu": "1. Bleu de Bromothymol (BBT) : Jaune ($pH < 6{,}0$) | Vert ($6{,}0 \\le pH \\le 7{,}6$) | Bleu ($pH > 7{,}6$). \\n2. Hélianthine : Rouge ($pH < 3{,}1$) | Orange ($3{,}1 \\le pH \\le 4{,}4$) | Jaune ($pH > 4{,}4$). \\n3. Phénolphtaléine : Incolore ($pH < 8{,}2$) | Rose ($8{,}2 \\le pH \\le 10{,}0$) | Fuchsia ($pH > 10{,}0$)."
+            "titre": "Relation à l’équivalence d’un dosage",
+            "contenu": "Pour un monoacide ($\\text{HCl}$) et une monobase ($\\text{NaOH}$), à l'équivalence : $n_a = n_b \\Rightarrow C_a \\cdot V_a = C_b \\cdot V_b$. Les volumes $V_a$ et $V_b$ peuvent être laissés tous les deux en $\\text{mL}$ (ou tous les deux en $\\text{L}$) dans le rapport."
           },
           {
             "type": "METHODE",
-            "titre": "Choisir un indicateur coloré pour un titrage",
-            "contenu": "Pour qu'un indicateur coloré permette de repérer précisément l'équivalence lors d'un dosage acido-basique, il faut impérativement que sa zone de virage contienne le pH à l'équivalence de la réaction étudiée."
+            "titre": "Réussir un exercice de dosage au BFEM",
+            "contenu": "1) Identifier la solution dosée et la solution titrante. 2) Écrire l'équation bilan $\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$. 3) Écrire la relation à l'équivalence $C_a V_a = C_b V_b$. 4) Isoler l'inconnue, vérifier l'homogénéité des unités et calculer la concentration massique $C_m = C \\cdot M$ si demandée."
           }
         ],
         "formules": [
-          "BBT : \\text{Jaune} \\xrightarrow{6{,}0 - 7{,}6} \\text{Bleu}",
-          "Phénolphtaléine : \\text{Incolore} \\xrightarrow{8{,}2 - 10{,}0} \\text{Rose}"
-        ]
-      },
-      {
-        "titre": "3. Réaction acido-basique et principe du dosage",
-        "explication_complete": [
-          "Mettre en contact une solution acide et une solution basique provoque une réaction chimique appelée réaction acido-basique ou neutralisation. Au cours de cette transformation, les ions hydrogène $H^+_{(aq)}$ fournis par l'acide réagissent avec les ions hydroxyde $OH^-_{(aq)}$ fournis par la base pour former des molécules d'eau neutres.",
-          "L'équation ionique bilan simplifiée de cette réaction exprime l'essentiel du phénomène : $$H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}$$",
-          "Le dosage (ou titrage) acido-basique est une technique expérimentale qui permet de déterminer la concentration molaire inconnue d'une solution en réagissant un volume mesuré de cette solution avec une autre solution de concentration parfaitement connue, appelée solution titrante. On atteint le point d'équivalence lorsque les réactifs ont été mélangés dans des proportions stœchiométriques exactes.",
-          "À l'équivalence pour un monoacide et une monobase, la quantité de matière d'ions $H^+$ introduite est égale à la quantité de matière d'ions $OH^-$ apportée : $n(H^াইভ) = n(OH^-)$. Cela se traduit par la relation fondamentale des dosages : $$C_a \\cdot V_a = C_b \\cdot V_b$$ où $C_a$ et $V_a$ représentent respectivement la concentration molaire et le volume de la solution acide, et $C_b, V_b$ ceux de la solution basique."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Relation d'équivalence acido-basique",
-            "contenu": "À l'équivalence d'un dosage entre un acide fort et une base forte (monobase et monoacide) : $$C_a \\cdot V_a = C_b \\cdot V_b$$"
-          },
-          {
-            "type": "METHODE",
-            "titre": "Conduite pratique d'un titrage colorimétrique",
-            "contenu": "1. Remplir la burette graduée avec la solution titrante. \\n2. Prélever un volume précis $V_a$ (ou $V_b$) de la solution à doser à l'aide d'une pipette jaugée et le verser dans un Erlenmeyer. \\n3. Ajouter quelques gouttes d'indicateur coloré adapté. \\n4. Verser progressivement la solution titrante jusqu'au virage de l'indicateur (point d'équivalence)."
-          }
-        ],
-        "formules": [
-          "H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}",
+          "n(\\text{H}^+) = n(\\text{OH}^-)",
           "C_a \\cdot V_a = C_b \\cdot V_b",
           "C_a = \\frac{C_b \\cdot V_b}{V_a}"
-        ]
-      },
-      {
-        "titre": "4. Sécurité au laboratoire et dilution d'un acide",
-        "explication_complete": [
-          "Les solutions acides et basiques concentrées manipulées dans les laboratoires de chimie présentent des risques majeurs de brûlures chimiques graves pour la peau et les yeux. Le port de la blouse en coton, des lunettes de protection et des gants est donc strictement obligatoire.",
-          "La règle d'or indérogeable en matière de dilution est de toujours verser l'acide concentré dans l'eau, et JAMAIS l'eau dans l'acide. En effet, la dissolution d'un acide fort dans l'eau est un phénomène fortement exothermique (qui dégage beaucoup de chaleur). Verser de l'eau dans l'acide provoquerait une ébullition brutale locale et des projections d'acide corrosif.",
-          "Lors de la dilution d'une solution, la quantité de matière de soluté se conserve : $n_{\\text{initiale}} = n_{\\text{finale}}$. Par conséquent, si on prélève un volume $V_0$ d'une solution mère de concentration $C_0$ pour obtenir un volume $V_1$ de solution fille, on a la relation : $C_0 \\cdot V_0 = C_1 \\cdot V_1$."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "Règle absolue de sécurité",
-            "contenu": "J'ajoute TOUJOURS l'acide dans l'eau (AAAA : Asperger l'Acide dans l'Eau est Absurde ? Non : Toujours Verser l'Acide dans l'Eau)."
-          },
-          {
-            "type": "REGLE",
-            "titre": "Conservation de la quantité de matière lors d'une dilution",
-            "contenu": "$$C_0 \\cdot V_0 = C_1 \\cdot V_1$$"
-          }
-        ],
-        "formules": [
-          "n_{\\text{initiale}} = n_{\\text{finale}}",
-          "C_0 \\cdot V_0 = C_1 \\cdot V_1"
         ]
       }
     ],
@@ -17118,258 +18692,457 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Classification de solutions usuelles à Dakar",
-        "enonce": "Au cours d'une séance de travaux pratiques au lycée de Grand Yoff à Dakar, un groupe d'élèves mesure le pH de trois solutions prélevées dans l'environnement quotidien : Solution A (eau de source du Fouta) : pH = 6,5 ; Solution B (vinaigre blanc) : pH = 2,8 ; Solution C (lait de chaux) : pH = 11,5. Classer ces solutions en acides, neutres ou basiques et indiquer la nature des ions prédominants dans chacune d'elles.",
+        "titre": "Classement de solutions et teinte du BBT",
+        "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
         "corrige_etapes": [
-          "Solution A (pH = 6,5) : Le pH est inférieur à 7, donc la solution A est acide. Les ions majoritaires sont les ions hydrogène $H^+$.",
-          "Solution B (pH = 2,8) : Le pH est inférieur à 7, donc la solution B est acide. Les ions majoritaires sont les ions hydrogène $H^+$.",
-          "Solution C (pH = 11,5) : Le pH est supérieur à 7, donc la solution C est basique. Les ions majoritaires sont les ions hydroxyde $OH^-$."
+          "1. Classement : solutions acides : A ($\\text{pH} = 3,2$) et D ($\\text{pH} = 1,0$) ; solution neutre : C ($\\text{pH} = 7,0$) ; solutions basiques : B ($\\text{pH} = 10,8$) et E ($\\text{pH} = 13,0$).",
+          "2. La solution la plus acide est celle dont le pH est le plus petit : solution D ($\\text{pH} = 1,0$). La solution la plus basique est celle dont le pH est le plus grand : solution E ($\\text{pH} = 13,0$).",
+          "3. Teinte du BBT : jaune dans A (acide), bleu dans B (basique), vert dans C (neutre).",
+          "4. En diluant la solution acide D, son pH augmente et se rapproche de $7$ sans jamais atteindre ni dépasser $7$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Virage d'un indicateur coloré",
-        "enonce": "On ajoute quelques gouttes de Bleu de Bromothymol (BBT) dans un bécher contenant une solution d'acide chlorhydrique de pH = 2. Quelle est la couleur observée ? On verse ensuite progressivement de la soude (hydroxyde de sodium) jusqu'à obtenir un pH de 8,5. Quelle est la nouvelle couleur observée ?",
+        "titre": "Dosage direct d’un acide chlorhydrique par la soude",
+        "enonce": "Pour déterminer la concentration molaire $C_a$ d'une solution d'acide chlorhydrique, on en prélève un volume $V_a = 20\\,\\text{mL}$ auquel on ajoute quelques gouttes de BBT. On verse ensuite une solution d'hydroxyde de sodium (soude) de concentration $C_b = 0,2\\,\\text{mol/L}$. Le BBT vire au vert lorsqu'on a versé un volume $V_b = 15\\,\\text{mL}$ de soude.\n1. Quelle était la couleur du BBT avant le début du versement ?\n2. Écrire l'équation bilan ionique de la réaction qui se produit.\n3. Calculer la concentration molaire $C_a$ de la solution d'acide chlorhydrique.\n4. Calculer sa concentration massique $C_{ma}$ (on donne $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$).",
         "corrige_etapes": [
-          "À pH = 2, la solution est acide. Le BBT en milieu acide (pH < 6,0) prend une teinte jaune.",
-          "Après addition de soude, le pH passe à 8,5. À ce pH supérieur à 7,6, le BBT vire au bleu."
+          "1. Avant le versement de soude, la solution est acide : le BBT est jaune.",
+          "2. Équation bilan ionique : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$.",
+          "3. À l'équivalence : $C_a \\cdot V_a = C_b \\cdot V_b \\Rightarrow C_a = \\frac{C_b \\cdot V_b}{V_a} = \\frac{0,2 \\times 15}{20} = 0,15\\,\\text{mol/L}$.",
+          "4. Masse molaire : $M(\\text{HCl}) = 1 + 35,5 = 36,5\\,\\text{g/mol}$. Concentration massique : $C_{ma} = C_a \\cdot M(\\text{HCl}) = 0,15 \\times 36,5 = 5,475\\,\\text{g/L}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Dosage d'un détartrant ménager",
-        "enonce": "Un laboratoire de contrôle qualité à Thiès souhaite déterminer la concentration molaire $C_a$ en ions $H^+$ d'un détartrant liquide. Pour cela, on prélève un volume $V_a = 10\\,\\text{mL}$ de ce détartrant que l'on dose par une solution aqueuse d'hydroxyde de sodium (soude) de concentration molaire $C_b = 0{,}10\\,\\text{mol/L}$. L'équivalence acido-basique est atteinte lorsqu'on a versé un volume de soude $V_b = 15\\,\\text{mL}$. 1. Écrire l'équation ionique de la réaction. 2. Calculer la concentration $C_a$ du détartrant.",
+        "titre": "Mélange acide-base non équivalent et recherche de la neutralité",
+        "enonce": "On mélange un volume $V_a = 40\\,\\text{mL}$ d'acide chlorhydrique de concentration $C_a = 0,25\\,\\text{mol/L}$ avec un volume $V_b = 30\\,\\text{mL}$ de soude de concentration $C_b = 0,2\\,\\text{mol/L}$.\n1. Calculer les quantités de matière initiales $n_a$ d'ions $\\text{H}^+$ et $n_b$ d'ions $\\text{OH}^-$ mises en présence.\n2. Le mélange obtenu est-il acide, neutre ou basique ? Justifier.\n3. Quelle couleur prend le BBT dans ce mélange ?\n4. Quel volume supplémentaire $V'_b$ de la même solution de soude ($C_b = 0,2\\,\\text{mol/L}$) faut-il ajouter pour atteindre exactement la neutralité ?",
         "corrige_etapes": [
-          "1. Équation de la neutralisation : $$H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}$$",
-          "2. À l'équivalence : $C_a \\cdot V_a = C_b \\cdot V_b$.",
-          "On isole $C_a$ : $$C_a = \\frac{C_b \\cdot V_b}{V_a}$$",
-          "A.N. : $C_a = \\frac{0{,}10 \\times 15}{10} = 0{,}15\\,\\text{mol/L}$."
+          "1. Conversions : $V_a = 0,040\\,\\text{L}$ et $V_b = 0,030\\,\\text{L}$.\n- $n_a = C_a \\cdot V_a = 0,25 \\times 0,040 = 0,010\\,\\text{mol}$.\n- $n_b = C_b \\cdot V_b = 0,2 \\times 0,030 = 0,006\\,\\text{mol}$.",
+          "2. Comme $n_a > n_b$ ($0,010 > 0,006$), les ions $\\text{H}^+$ sont en excès : il reste $n(\\text{H}^+)_{\\text{excès}} = 0,010 - 0,006 = 0,004\\,\\text{mol}$. Le mélange est donc acide.",
+          "3. En milieu acide, le BBT prend une coloration jaune.",
+          "4. Pour neutraliser les $0,004\\,\\text{mol}$ d'ions $\\text{H}^+$ en excès, il faut apporter $n'_b = 0,004\\,\\text{mol}$ d'ions $\\text{OH}^-$ : $V'_b = \\frac{n'_b}{C_b} = \\frac{0,004}{0,2} = 0,020\\,\\text{L} = 20\\,\\text{mL}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté d'un dispositif de dosage acido-basique comportant une burette graduée contenant la soude, un agitateur magnétique, un erlenmeyer contenant le détartrant et le BBT."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Préparation d'une solution diluée pour analyse (BFEM)",
-        "enonce": "Dans une industrie chimique à Rufisque, on dispose d'une solution mère d'acide sulfurique de concentration $C_0 = 2{,}0\\,\\text{mol/L}$. On désire préparer $V_1 = 500\\,\\text{mL}$ d'une solution fille de concentration $C_1 = 0{,}05\\,\\text{mol/L}$. 1. Calculer le volume $V_0$ de solution mère à prélever. 2. Décrire brièvement le mode opératoire en insistant sur la règle de sécurité à respecter lors de la manipulation de cet acide.",
+        "type": "Approfondissement",
+        "titre": "Masse de sel formé après neutralisation",
+        "enonce": "On neutralise exactement $V_a = 50\\,\\text{mL}$ d'une solution d'acide chlorhydrique de concentration $C_a = 0,4\\,\\text{mol/L}$ par une solution d'hydroxyde de sodium ($\\text{NaOH}$) de concentration $C_b = 0,5\\,\\text{mol/L}$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer le volume $V_b$ de solution de soude nécessaire à la neutralisation.\n2. Écrire l'équation bilan globale de la réaction et nommer le sel formé.\n3. Calculer la quantité de matière de sel formé, puis la masse $m$ de sel que l'on recueille après évaporation complète de l'eau.",
         "corrige_etapes": [
-          "1. Conservation de la quantité de matière : $C_0 \\cdot V_0 = C_1 \\cdot V_1$.",
-          "On tire $V_0$ : $$V_0 = \\frac{C_1 \\cdot V_1}{C_0}$$",
-          "A.N. : $V_0 = \\frac{0{,}05 \\times 500}{2{,}0} = 12{,}5\\,\\text{mL}$.",
-          "2. Mode opératoire et sécurité : À l'aide d'une pipette jaugée munie d'une propipette, prélever $12{,}5\\,\\text{mL}$ de solution mère. Les verser lentement et avec agitation dans une fiole jaugée de $500\\,\\text{mL}$ contenant déjà un peu d'eau distillée, en respectant la règle de sécurité fondamentale : toujours verser l'acide dans l'eau et jamais l'inverse. Compléter ensuite jusqu'au trait de jauge."
+          "1. À l'équivalence : $C_a V_a = C_b V_b \\Rightarrow V_b = \\frac{C_a \\cdot V_a}{C_b} = \\frac{0,4 \\times 50}{0,5} = 40\\,\\text{mL}$.",
+          "2. Équation bilan : $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$. Le sel formé est le chlorure de sodium ($\\text{NaCl}$).",
+          "3. D'après la stœchiométrie, $1\\,\\text{mol}$ de $\\text{HCl}$ donne $1\\,\\text{mol}$ de $\\text{NaCl}$. Donc $n(\\text{NaCl}) = n_a = C_a \\cdot V_a = 0,4 \\times 0,050 = 0,02\\,\\text{mol}$.",
+          "4. Masse molaire : $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\,\\text{g/mol}$. Masse de sel recueillie : $m = n \\cdot M = 0,02 \\times 58,5 = 1,17\\,\\text{g}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Préparation d’une solution de soude et dosage",
+        "enonce": "Un laborantin du lycée Blaise Diagne de Dakar dissout une masse $m = 2\\,\\text{g}$ de pastilles d'hydroxyde de sodium ($\\text{NaOH}$) dans de l'eau distillée pour obtenir un volume $V = 250\\,\\text{mL}$ d'une solution basique $S_b$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaOH})$.\n2. Calculer la concentration massique $C_{mb}$ et la concentration molaire $C_b$ de la solution $S_b$.\n3. On utilise $S_b$ pour doser $V_a = 25\\,\\text{mL}$ d'une solution d'acide chlorhydrique $S_a$ de concentration inconnue $C_a$ en présence de BBT. Le virage au vert est observé pour un volume versé $V_b = 15\\,\\text{mL}$.\n   a) Écrire l'équation bilan de la réaction de dosage.\n   b) Calculer la concentration molaire $C_a$ puis la concentration massique $C_{ma}$ de $S_a$.\n4. Si l'on verse $2\\,\\text{mL}$ de soude en plus après l'équivalence, quelle couleur prend la solution ? Pourquoi ?",
+        "corrige_etapes": [
+          "1. Masse molaire : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+          "2. Volume $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Concentration massique : $C_{mb} = \\frac{2}{0,25} = 8\\,\\text{g/L}$. Concentration molaire : $C_b = \\frac{C_{mb}}{M} = \\frac{8}{40} = 0,2\\,\\text{mol/L}$.",
+          "3. a) Équation bilan : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (ou $\\text{HCl} + \\text{NaOH} \\to \\text{NaCl} + \\text{H}_2\\text{O}$).",
+          "3. b) À l'équivalence : $C_a V_a = C_b V_b \\Rightarrow C_a = \\frac{0,2 \\times 15}{25} = 0,12\\,\\text{mol/L}$. Avec $M(\\text{HCl}) = 36,5\\,\\text{g/mol}$ : $C_{ma} = 0,12 \\times 36,5 = 4,38\\,\\text{g/L}$.",
+          "4. En ajoutant $2\\,\\text{mL}$ de soude supplémentaires, les ions $\\text{OH}^-$ deviennent majoritaires : la solution devient basique et le BBT vire au bleu."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Contrôle d’un acide chlorhydrique commercial après dilution",
+        "enonce": "Une bouteille d'acide chlorhydrique commercial $S_0$ ne porte plus d'étiquette lisible. Pour déterminer sa concentration $C_0$, on dilue $10$ fois cette solution afin d'obtenir une solution diluée $S_1$ de concentration $C_1 = C_0 / 10$.\n1. Comment procéder pour préparer $V_1 = 200\\,\\text{mL}$ de la solution diluée $S_1$ à partir de $S_0$ ? Calculer le volume $V_0$ à prélever et rappeler la consigne de sécurité essentielle.\n2. On dose $V_a = 20\\,\\text{mL}$ de la solution diluée $S_1$ par une solution d'hydroxyde de potassium ($\\text{KOH}$) de concentration $C_b = 0,25\\,\\text{mol/L}$. L'équivalence est obtenue pour $V_b = 24\\,\\text{mL}$.\n   a) Calculer la concentration molaire $C_1$ de la solution diluée $S_1$.\n   b) En déduire la concentration molaire $C_0$ et la concentration massique $C_{m0}$ de l'acide commercial $S_0$.\n3. Quelle est la masse de chlorure de potassium ($\\text{KCl}$) formée dans le bécher à l'équivalence ? Données : $M(\\text{H}) = 1$, $M(\\text{Cl}) = 35,5$, $M(\\text{K}) = 39\\,\\text{g/mol}$.",
+        "corrige_etapes": [
+          "1. Facteur de dilution $F = 10$ : $V_0 = \\frac{V_1}{10} = \\frac{200}{10} = 20\\,\\text{mL}$. On prélève $20\\,\\text{mL}$ de $S_0$ à la pipette jaugée et on les verse lentement dans une fiole jaugée de $200\\,\\text{mL}$ contenant déjà un fond d'eau distillée, puis on complète jusqu'au trait de jauge. Sécurité : toujours verser l'acide dans l'eau, jamais l'inverse.",
+          "2. a) À l'équivalence : $C_1 V_a = C_b V_b \\Rightarrow C_1 = \\frac{0,25 \\times 24}{20} = 0,30\\,\\text{mol/L}$.",
+          "2. b) Concentration de l'acide commercial : $C_0 = 10 \\times C_1 = 3,0\\,\\text{mol/L}$. Concentration massique : $C_{m0} = C_0 \\cdot M(\\text{HCl}) = 3,0 \\times 36,5 = 109,5\\,\\text{g/L}$.",
+          "3. Quantité de $\\text{KCl}$ formée à l'équivalence : $n(\\text{KCl}) = C_b \\cdot V_b = 0,25 \\times 0,024 = 0,006\\,\\text{mol}$. Masse molaire : $M(\\text{KCl}) = 39 + 35,5 = 74,5\\,\\text{g/mol}$. Masse de sel : $m(\\text{KCl}) = 0,006 \\times 74,5 = 0,447\\,\\text{g}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la valeur du pH d'une solution neutre à 25 °C ?",
+        "question": "Quelle est la couleur du bleu de bromothymol (BBT) dans une solution basique ?",
         "options": [
-          "0",
-          "7",
-          "14",
-          "1"
-        ],
-        "correctIndex": 1,
-        "explanation": "À 25 °C, le pH d'une solution neutre est exactement égal à 7."
-      },
-      {
-        "question": "Quels sont les ions majoritaires dans une solution basique ?",
-        "options": [
-          "Les ions hydrogène H⁺",
-          "Les ions chlorure Cl⁻",
-          "Les ions hydroxyde OH⁻",
-          "Les ions sodium Na⁺"
+          "Jaune",
+          "Vert",
+          "Bleu",
+          "Incolore"
         ],
         "correctIndex": 2,
-        "explanation": "Les solutions basiques se caractérisent par une concentration en ions hydroxyde OH⁻ supérieure à celle des ions H⁺."
+        "explanation": "Le BBT est jaune en milieu acide, vert en milieu neutre et bleu en milieu basique."
       },
       {
-        "question": "Quelle est la couleur du Bleu de Bromothymol (BBT) en milieu acide ?",
+        "question": "Quelle est la couleur du BBT dans une solution acide ?",
         "options": [
           "Bleu",
-          "Incolore",
+          "Vert",
           "Jaune",
-          "Rose fuchsia"
+          "Rouge"
         ],
         "correctIndex": 2,
-        "explanation": "Le BBT est jaune en milieu acide (pH < 6,0), vert à la neutralité et bleu en milieu basique."
+        "explanation": "En milieu acide ($\\text{pH} < 6$), le BBT prend une coloration jaune."
       },
       {
-        "question": "Quelle est l'équation ionique simplifiée d'une réaction acido-basique ?",
+        "question": "Quel ion est responsable du caractère basique d'une solution aqueuse ?",
         "options": [
-          "H⁺ + OH⁻ → H₂O",
-          "Na⁺ + Cl⁻ → NaCl",
-          "2 H₂ + O₂ → 2 H₂O",
-          "CO₂ + H₂O → H₂CO₃"
-        ],
-        "correctIndex": 0,
-        "explanation": "La neutralisation met en jeu la combinaison des ions H⁺ et OH⁻ pour donner de l'eau."
-      },
-      {
-        "question": "À l'équivalence d'un dosage entre un monoacide et une monobase, quelle relation est exacte ?",
-        "options": [
-          "Ca + Va = Cb + Vb",
-          "Ca / Va = Cb / Vb",
-          "Ca · Va = Cb · Vb",
-          "Ca · Vb = Cb · Va"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'égalité des quantités de matière à l'équivalence s'écrit Ca · Va = Cb · Vb."
-      },
-      {
-        "question": "Quelle règle de sécurité impérative doit-on respecter lors de la dilution d'un acide fort ?",
-        "options": [
-          "Verser l'eau dans l'acide",
-          "Verser l'acide dans l'eau",
-          "Travailler sans gants",
-          "Chauffer le mélange à ébullition"
+          "L'ion hydrogène $\\text{H}^+$",
+          "L'ion hydroxyde $\\text{OH}^-$",
+          "L'ion chlorure $\\text{Cl}^-$",
+          "L'ion sodium $\\text{Na}^+$"
         ],
         "correctIndex": 1,
-        "explanation": "Il faut toujours verser l'acide dans l'eau pour éviter les projections dues au dégagement de chaleur."
+        "explanation": "Les solutions basiques contiennent un excès d'ions hydroxyde $\\text{OH}^-$."
+      },
+      {
+        "question": "Une solution aqueuse a un $\\text{pH} = 11,5$. Cette solution est :",
+        "options": [
+          "Acide",
+          "Neutre",
+          "Basique",
+          "Impossible à classer"
+        ],
+        "correctIndex": 2,
+        "explanation": "Comme $\\text{pH} > 7$, la solution est basique."
+      },
+      {
+        "question": "Lorsqu'on dilue une solution de soude ($\\text{pH} = 12$) avec de l'eau distillée, son pH :",
+        "options": [
+          "Augmente vers $14$",
+          "Diminue vers $7$",
+          "Passe en dessous de $7$",
+          "Reste exactement égal à $12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dilution d'une base diminue sa basicité : le pH diminue et tend vers $7$ sans jamais devenir inférieur à $7$."
+      },
+      {
+        "question": "Lorsqu'on dilue une solution d'acide chlorhydrique ($\\text{pH} = 2$) avec de l'eau distillée, son pH :",
+        "options": [
+          "Diminue vers $0$",
+          "Augmente vers $7$",
+          "Dépasse $7$",
+          "Ne change pas"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dilution d'un acide diminue son acidité : le pH augmente et se rapproche de $7$ sans jamais dépasser $7$."
+      },
+      {
+        "question": "Quelle est l'équation bilan ionique simplifiée de la réaction entre un acide et une base ?",
+        "options": [
+          "$\\text{Na}^+ + \\text{Cl}^- \\to \\text{NaCl}$",
+          "$\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$",
+          "$\\text{H}_2 + \\text{O}_2 \\to \\text{H}_2\\text{O}$",
+          "$\\text{H}^+ + \\text{Cl}^- \\to \\text{HCl}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La neutralisation acide-base correspond à la réaction entre les ions $\\text{H}^+$ et les ions $\\text{OH}^-$ formant de l'eau $\\text{H}_2\\text{O}$."
+      },
+      {
+        "question": "La réaction entre l'acide chlorhydrique et la soude dégage de la chaleur. On dit qu'elle est :",
+        "options": [
+          "Endothermique",
+          "Exothermique",
+          "Athermique",
+          "Lente"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une réaction chimique qui libère de la chaleur (élévation de température) est dite exothermique."
+      },
+      {
+        "question": "Quel sel obtient-on en évaporant l'eau après neutralisation exacte de $\\text{HCl}$ par $\\text{NaOH}$ ?",
+        "options": [
+          "Du sulfate de sodium",
+          "Du chlorure de sodium ($\\text{NaCl}$)",
+          "De la soude solide",
+          "Du chlorure de potassium"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les ions spectateurs $\\text{Na}^+$ et $\\text{Cl}^-$ s'associent lors de l'évaporation pour former des cristaux de chlorure de sodium $\\text{NaCl}$."
+      },
+      {
+        "question": "À l'équivalence du dosage de $\\text{HCl}$ par $\\text{NaOH}$, quelle relation est vérifiée ?",
+        "options": [
+          "$C_a / V_a = C_b / V_b$",
+          "$C_a \\cdot V_a = C_b \\cdot V_b$",
+          "$C_a + V_a = C_b + V_b$",
+          "$C_a \\cdot V_b = C_b \\cdot V_a$"
+        ],
+        "correctIndex": 1,
+        "explanation": "À l'équivalence, $n(\\text{H}^+) = n(\\text{OH}^-)$, soit $C_a \\cdot V_a = C_b \\cdot V_b$."
+      },
+      {
+        "question": "On dose $10\\,\\text{mL}$ d'acide chlorhydrique par de la soude à $0,1\\,\\text{mol/L}$. L'équivalence a lieu pour $V_b = 20\\,\\text{mL}$. Que vaut $C_a$ ?",
+        "options": [
+          "$0,05\\,\\text{mol/L}$",
+          "$0,2\\,\\text{mol/L}$",
+          "$0,1\\,\\text{mol/L}$",
+          "$2\\,\\text{mol/L}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$C_a = C_b \\cdot V_b / V_a = (0,1 \\times 20) / 10 = 0,2\\,\\text{mol/L}$."
+      },
+      {
+        "question": "Quel instrument permet de mesurer le pH d'une solution avec la meilleure précision ?",
+        "options": [
+          "Le BBT",
+          "Le papier pH",
+          "Le pH-mètre",
+          "Le thermomètre"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le pH-mètre électronique fournit une mesure numérique précise (au dixième ou au centième près), contrairement au papier pH."
       }
     ],
     "fiche_memo": [
-      "L'échelle de pH varie de 0 à 14 à 25 °C : acide si pH < 7, neutre si pH = 7, basique si pH > 7.",
-      "Les solutions acides contiennent plus d'ions H⁺ que d'ions OH⁻.",
-      "Les solutions basiques contiennent plus d'ions OH⁻ que d'ions H⁺.",
-      "Indicateurs colorés : BBT (jaune/vert/bleu), Hélianthine (rouge/jaune), Phénolphtaléine (incolore/rose).",
-      "Équation de neutralisation : H⁺ + OH⁻ → H₂O.",
-      "Relation de dosage : Ca · Va = Cb · Vb.",
-      "Sécurité : Toujours verser l'acide dans l'eau."
+      "Échelle de pH (à $25\\,^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
+      "Ions caractéristiques : les acides contiennent des ions $\\text{H}^+$ (ou $\\text{H}_3\\text{O}^+$) ; les bases contiennent des ions $\\text{OH}^-$.",
+      "Couleurs du BBT : Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique.",
+      "Effet de la dilution : le pH se rapproche toujours de $7$ sans jamais le traverser (il augmente pour un acide, il diminue pour une base).",
+      "Équation bilan ionique de neutralisation : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (réaction totale, rapide et exothermique).",
+      "Neutralisation $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$ : formation de sel et d’eau.",
+      "Relation à l’équivalence d’un dosage (monoacide / monobase) : $C_a \\cdot V_a = C_b \\cdot V_b$.",
+      "Pour un diacide ($\\text{H}_2\\text{SO}_4$) dosé par une monobase ($\\text{NaOH}$) : $2 C_a \\cdot V_a = C_b \\cdot V_b$."
     ],
     "lexique": [
       {
-        "terme": "Acide",
-        "definition": "Espèce chimique ou solution aqueuse dont le pH est inférieur à 7 et qui libère des ions H⁺."
+        "terme": "pH (potentiel hydrogène)",
+        "definition": "Grandeur sans unité comprise entre $0$ et $14$ permettant de mesurer l'acidité ou la basicité d'une solution aqueuse."
       },
       {
-        "terme": "Base",
-        "definition": "Espèce chimique ou solution aqueuse dont le pH est supérieur à 7 et qui libère ou capte des ions OH⁻."
+        "terme": "Solution acide",
+        "definition": "Solution aqueuse de $\\text{pH} < 7$ contenant davantage d'ions hydrogène $\\text{H}^+$ que d'ions hydroxyde $\\text{OH}^-$."
       },
       {
-        "terme": "pH",
-        "definition": "Potentiel hydrogène, grandeur sans dimension mesurant l'acidité ou la basicité d'une solution."
+        "terme": "Solution basique",
+        "definition": "Solution aqueuse de $\\text{pH} > 7$ contenant davantage d'ions hydroxyde $\\text{OH}^-$ que d'ions hydrogène $\\text{H}^+$."
       },
       {
-        "terme": "Indicateur coloré",
-        "definition": "Substance dont la couleur change selon le pH du milieu dans lequel elle se trouve."
+        "terme": "Bleu de bromothymol (BBT)",
+        "definition": "Indicateur coloré acido-basique : jaune en milieu acide, vert en milieu neutre et bleu en milieu basique."
+      },
+      {
+        "terme": "Réaction exothermique",
+        "definition": "Transformation chimique qui libère de la chaleur dans le milieu extérieur."
+      },
+      {
+        "terme": "Ions spectateurs",
+        "definition": "Ions présents dans le mélange réactionnel qui ne participent pas à la réaction chimique (ex. $\\text{Na}^+$ et $\\text{Cl}^-$)."
+      },
+      {
+        "terme": "Dosage (titrage)",
+        "definition": "Technique expérimentale permettant de déterminer la concentration inconnue d'une solution grâce à une réaction chimique."
       },
       {
         "terme": "Équivalence",
-        "definition": "État d'un système chimique lors d'un dosage où les réactifs ont été mélangés dans les proportions stœchiométriques."
+        "definition": "Instant précis du dosage où les réactifs ont été mélangés dans les proportions exactes de l'équation bilan ($n_a = n_b$)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "pH",
+        "front": "Comment classer une solution selon son pH à $25\\,^{\\circ}\\text{C}$ ?",
+        "back": "Acide si $\\text{pH} < 7$, neutre si $\\text{pH} = 7$, basique si $\\text{pH} > 7$."
       },
       {
-        "terme": "Neutralisation",
-        "definition": "Réaction chimique entre un acide et une base conduisant à la formation d'eau et d'un sel."
+        "tag": "Indicateur",
+        "front": "Quelles sont les trois couleurs du BBT ?",
+        "back": "Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique."
       },
       {
-        "terme": "Dilution",
-        "definition": "Opération consistant à ajouter de l'eau à une solution pour en diminuer la concentration."
+        "tag": "Dilution",
+        "front": "Comment évolue le pH quand on dilue un acide ? Et une base ?",
+        "back": "Le pH se rapproche toujours de $7$ : il augmente pour un acide et diminue pour une base, sans jamais franchir $7$."
+      },
+      {
+        "tag": "Réaction",
+        "front": "Quelle est l'équation ionique de la réaction acide-base ?",
+        "back": "$\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (réaction rapide, totale et exothermique)."
+      },
+      {
+        "tag": "Dosage",
+        "front": "Quelle relation s'applique à l'équivalence du dosage de $\\text{HCl}$ par $\\text{NaOH}$ ?",
+        "back": "$C_a \\cdot V_a = C_b \\cdot V_b$, traduisant l’égalité $n(\\text{H}^+) = n(\\text{OH}^-)$."
+      },
+      {
+        "tag": "Expérience",
+        "front": "Qu'obtient-on si l'on évapore l'eau d'un mélange neutre de $\\text{HCl}$ et $\\text{NaOH}$ ?",
+        "back": "Un solide blanc cristallisé : le chlorure de sodium $\\text{NaCl}$ (sel de cuisine)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 5 : Chimie",
-    "resume_court": "Étude complète de l'échelle de pH, des indicateurs colorés, de la réaction de neutralisation acido-basique et des techniques de dosage et de dilution sécurisée."
+    }
   },
   {
     "id": "3eme-pc-10-metaux-usuels",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 10,
     "titre_chapitre": "C3. Propriétés chimiques des métaux usuels (Al, Zn, Fe, Pb, Cu)",
     "duree_heures": 4,
+    "partie": "Partie 5 : Chimie",
+    "resume_court": "Étude des cinq métaux usuels (Al, Zn, Fe, Pb, Cu) : propriétés physiques, oxydation à froid (corrosion, rouille, couches protectrices) et à chaud (oxydes métalliques), action des acides dilués à froid et de l'acide nitrique, protection contre la corrosion.",
     "objectifs_pedagogiques": [
-      "Reconnaître les 5 métaux usuels (Al, Zn, Fe, Pb, Cu) par leurs propriétés physiques distinctes.",
-      "Comprendre l'action de l'air et du dioxygène sur les métaux usuels et l'oxydation.",
-      "Maîtriser l'action des acides dilués sur les métaux et identifier le dihydrogène.",
-      "Écrire et équilibrer les équations bilans et les équations ioniques simplifiées.",
-      "Réaliser les tests caractéristiques des ions métalliques à l'aide d'une solution d'hydroxyde de sodium."
+      "Reconnaître les cinq métaux usuels (Al, Zn, Fe, Pb, Cu) à partir de leurs propriétés physiques et de leurs usages au Sénégal",
+      "Comparer le comportement des métaux usuels face à l’air humide (oxydation à froid) et distinguer couche poreuse (rouille) et couche protectrice",
+      "Écrire et équilibrer les équations bilans des oxydations à chaud des métaux dans le dioxygène",
+      "Écrire et équilibrer les équations bilans de l’action des acides chlorhydrique et sulfurique dilués à froid sur Al, Zn, Fe, Pb et expliquer le cas particulier du cuivre",
+      "Identifier les ions métalliques formés, le test du dihydrogène et les moyens de protection contre la corrosion"
     ],
     "prerequis": [
-      "Notions de corps purs simples et de composés chimiques.",
-      "Connaissance des ions usuels et de leurs tests d'identification.",
-      "Manipulation de base des solutions acides et de la verrerie de laboratoire."
+      "Formules chimiques des ions usuels ($\\text{Fe}^{2+}$, $\\text{Al}^{3+}$, $\\text{Zn}^{2+}$, $\\text{Pb}^{2+}$, $\\text{Cu}^{2+}$, $\\text{H}^+$)",
+      "Notion de réaction chimique, réactifs, produits et conservation des atomes",
+      "Quantité de matière $n = m / M$ et volume molaire gazeux $V_m$"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Parmi les cinq métaux usuels (Al, Zn, Fe, Pb, Cu), lequel est reconnaissable immédiatement à sa couleur rouge orangé ?",
+        "options": [
+          "L'aluminium (Al)",
+          "Le zinc (Zn)",
+          "Le cuivre (Cu)",
+          "Le plomb (Pb)"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le cuivre (Cu) est le seul métal usuel de couleur rouge saumon / rouge orangé, utilisé notamment dans les câbles électriques."
+      },
+      {
+        "question": "Quel métal est attiré par un aimant ?",
+        "options": [
+          "Le fer (Fe)",
+          "L'aluminium (Al)",
+          "Le cuivre (Cu)",
+          "Le plomb (Pb)"
+        ],
+        "correctIndex": 0,
+        "explanation": "Parmi les cinq métaux usuels du programme, seul le fer (et ses alliages comme l'acier) est ferromagnétique (attiré par un aimant)."
+      },
+      {
+        "question": "Quel gaz provoque une petite détonation (aboiement) à l'approche d'une flamme ?",
+        "options": [
+          "Le dioxygène ($\\text{O}_2$)",
+          "Le dioxyde de carbone ($\\text{CO}_2$)",
+          "Le dihydrogène ($\\text{H}_2$)",
+          "Le diazote ($\\text{N}_2$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le dihydrogène ($\\text{H}_2$) brûle vivement dans l'air en produisant une petite détonation caractéristique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Reconnaissance physique et action de l'air sur les métaux usuels",
+        "titre": "1. Propriétés physiques et usages des métaux usuels (Al, Zn, Fe, Pb, Cu)",
         "explication_complete": [
-          "Les métaux usuels étudiés au programme du BFEM sont au nombre de cinq : l'aluminium ($\text{Al}$), le zinc ($\text{Zn}$), le fer ($\text{Fe}$), le plomb ($\text{Pb}$) et le cuivre ($\text{Cu}$). Chacun d'eux possède des propriétés physiques macroscopiques et microscopiques qui permettent de les identifier sans équivoque en laboratoire.",
-          "Le cuivre se distingue immédiatement par sa couleur rouge orangé caractéristique et sa densité élevée. L'aluminium est un métal blanc, très léger, bon conducteur thermique et électrique. Le fer est un métal gris, magnétique, très sensible à la corrosion en milieu humide. Le zinc est un métal blanc bleuté, malléable à chaud. Le plomb est un métal gris terne, très lourd, facilement rayable à l'ongle en raison de sa grande tendreté.",
-          "Au contact de l'air, ces métaux subissent des modifications de surface plus ou moins prononcées sous l'action du dioxygène ($\text{O}_2$) et de l'humidité. L'aluminium s'oxyde rapidement en surface, mais la fine couche d'alumine ($\text{Al}_2\text{O}_3$) ainsi formée est imperméable et protège le métal sous-jacent d'une oxydation en profondeur. Le fer, en revanche, s'oxyde lentement à l'air humide pour donner de la rouille, un oxyde hydraté poreux ($\text{Fe}_2\text{O}_3, x\text{H}_2\text{O}$) qui ne protège pas le métal : la corrosion se poursuit jusqu'à la destruction complète de la pièce métallique."
+          "Les cinq métaux usuels étudiés en classe de 3ème sont le fer ($\\text{Fe}$), l'aluminium ($\\text{Al}$), le zinc ($\\text{Zn}$), le plomb ($\\text{Pb}$) et le cuivre ($\\text{Cu}$). Tous les métaux possèdent des propriétés communes : ils sont bons conducteurs de la chaleur et du courant électrique, possèdent un éclat métallique lorsqu'ils sont fraîchement décapés, et sont malléables ou ductiles.",
+          "On les distingue aisément par quelques propriétés physiques simples : la couleur (le cuivre est rouge orangé, les quatre autres sont gris plus ou moins brillants), l'action de l'aimant (seul le fer est attiré par un aimant), la dureté (le plomb est mou et se raye à l'ongle) et la masse volumique. L'aluminium est très léger ($\\rho = 2,7\\,\\text{g/cm}^3$), le zinc ($7,1\\,\\text{g/cm}^3$), le fer ($7,9\\,\\text{g/cm}^3$) et le cuivre ($8,9\\,\\text{g/cm}^3$) ont une densité moyenne, tandis que le plomb est très lourd ($11,3\\,\\text{g/cm}^3$).",
+          "Au Sénégal, chaque métal répond à des usages précis en fonction de ses propriétés : le fer et l'acier servent pour le fer à béton, les portails et les charpentes ; l'aluminium est utilisé pour les marmites locales, les menuiseries (fenêtres, portes) et les câbles aériens haute tension grâce à sa légèreté ; le cuivre équipe les fils électriques domestiques et la plomberie ; le zinc recouvre les tôles galvanisées des toitures ; le plomb sert dans les plaques de batteries automobiles et les plombs de pêche à Soumbédioune ou Saint-Louis.",
+          "Sur le plan chimique, ces métaux ne réagissent pas tous avec la même facilité : certains s'oxydent très vite et sont facilement attaqués par les acides (Al, Zn, Fe), tandis que d'autres sont beaucoup moins réactifs, en particulier le cuivre."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Couleur et aspect des métaux usuels",
-            "contenu": "Cuivre ($\text{Cu}$) : rouge orangé. Or et argent exclus du programme. Aluminium ($\text{Al}$) : gris argenté, très léger. Fer ($\text{Fe}$) : gris sombre, attiré par l'aimant. Zinc ($\text{Zn}$) : blanc bleuté. Plomb ($\text{Pb}$) : gris terne, mou et très dense."
+            "titre": "Clé d’identification rapide des 5 métaux",
+            "contenu": "Cuivre (Cu) : rouge orangé. Fer (Fe) : gris, attiré par un aimant. Aluminium (Al) : gris blanc, très léger ($2,7\\,\\text{g/cm}^3$). Plomb (Pb) : gris bleu, très lourd ($11,3\\,\\text{g/cm}^3$) et mou. Zinc (Zn) : gris bleuâtre, densité moyenne ($7,1\\,\\text{g/cm}^3$)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Protection de l'aluminium vs Corrosion du fer",
-            "contenu": "La couche d'oxyde sur l'aluminium est protectrice (passivation). La rouille sur le fer est poreuse et laisse pénétrer l'humidité, ce qui provoque la destruction continue du matériau."
+            "titre": "Toxicité du plomb",
+            "contenu": "Le plomb et ses composés sont toxiques pour le système nerveux (saturnisme). C'est pourquoi on ne l'utilise plus dans les canalisations d'eau potable ni dans les peintures modernes."
           }
         ],
         "formules": [
-          "4\\text{Al} + 3\\text{O}_2 \\rightarrow 2\\text{Al}_2\\text{O}_3",
-          "4\\text{Fe} + 3\\text{O}_2 + x\\text{H}_2\\text{O} \\rightarrow 2\\text{Fe}_2\\text{O}_3, x\\text{H}_2\\text{O}"
+          "\\rho(\\text{Al}) = 2,7\\,\\text{g/cm}^3 < \\rho(\\text{Zn}) < \\rho(\\text{Fe}) < \\rho(\\text{Cu}) < \\rho(\\text{Pb}) = 11,3\\,\\text{g/cm}^3"
         ]
       },
       {
-        "titre": "2. Action de l'acide chlorhydrique dilué sur les métaux",
+        "titre": "2. Oxydation à froid (air humide) et protection contre la corrosion",
         "explication_complete": [
-          "L'action d'une solution d'acide chlorhydrique dilué ($\text{H}^+_(\text{aq}) + \text{Cl}^-_(\text{aq})$) sur les métaux usuels met en évidence leur réactivité chimique. Lorsque l'on plonge de l'aluminium, du zinc, du fer ou du plomb dans l'acide chlorhydrique dilué, on observe une effervescence due au dégagement d'un gaz incolore et inodore.",
-          "Ce gaz produit une détonation caractéristique (« aboiement ») lorsqu'on approche une allumette enflammée de l'embouchure du tube à essai : il s'agit du dihydrogène ($\text{H}_2$). En revanche, le cuivre placé dans l'acide chlorhydrique dilué ne manifeste aucune réaction visible ; il n'y a ni effervescence ni dissolution du métal. Le cuivre est donc classé parmi les métaux non réactifs vis-à-vis des acides non oxydants.",
-          "Les réactions chimiques s'accompagnent de la formation d'ions métalliques en solution. Par exemple, l'attaque du fer par l'acide chlorhydrique produit des ions ferreux ou fer (II) ($\text{Fe}^{2+}$) et du dihydrogène. L'équation-bilan globale et l'équation ionique simplifiée traduisent rigoureusement ces transferts."
+          "Exposés à l'air libre et humide (notamment dans les zones côtières salines comme Dakar, Saint-Louis ou Rufisque), les métaux usuels subissent une oxydation lente appelée oxydation à froid ou corrosion atmosphérique.",
+          "Le cas du fer est particulièrement destructeur : en présence de dioxygène ($\\text{O}_2$) et d'humidité ($\\text{H}_2\\text{O}$), le fer se recouvre d'une couche brun-rougeâtre friable appelée rouille, constituée essentiellement d'oxyde ferrique hydraté ($\\text{Fe}_2\\text{O}_3$). Comme la rouille est poreuse, elle laisse passer l'air et l'eau : l'attaque se poursuit en profondeur jusqu'à la destruction complète de l'objet en fer. L'équation simplifiée de formation de l'oxyde ferrique est : $$4\\text{Fe} + 3\\text{O}_2 \\longrightarrow 2\\text{Fe}_2\\text{O}_3$$.",
+          "À l'inverse, l'aluminium, le zinc, le plomb et le cuivre se protègent eux-mêmes ! À l'air libre, l'aluminium se recouvre instantanément d'une fine couche imperméable et adhérente d'alumine ($\\text{Al}_2\\text{O}_3$) qui empêche l'oxydation en profondeur. Le zinc et le plomb se recouvrent d'une couche grise imperméable d'hydrocarbonate de zinc ou de plomb. Le cuivre se recouvre lentement d'une couche verte protectrice appelée vert-de-gris.",
+          "Pour protéger le fer et l'acier contre la rouille, il faut empêcher le contact du métal avec l'air humide : on applique une couche de peinture antirouille, de graisse ou de vernis ; on recouvre le fer d'une fine couche de zinc (galvanisation des tôles et seaux) ou d'étain ; ou on fabrique des alliages résistants comme l'acier inoxydable (fer + chrome + nickel)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Réactivité face aux acides",
-            "contenu": "Les métaux $\text{Al}$, $\text{Zn}$, $\text{Fe}$ et $\text{Pb}$ réagissent avec l'acide chlorhydrique dilué en libérant du dihydrogène ($\text{H}_2$) et en formant des ions métalliques. Le cuivre ($\text{Cu}$) ne réagit pas."
+            "titre": "Couche poreuse vs couche protectrice",
+            "contenu": "Le fer forme de la rouille ($\\text{Fe}_2\\text{O}_3$) poreuse : la corrosion continue jusqu'à destruction. Al ($\\text{Al}_2\\text{O}_3$), Zn, Pb et Cu forment une couche imperméable qui protège le métal en profondeur."
           },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Équation de la réaction du fer avec l'acide chlorhydrique",
-            "contenu": "Équation bilan : $\\text{Fe}_{(\\text{s})} + 2\\text{HCl}_{(\\text{aq})} \\rightarrow \\text{FeCl}_{2(\\text{aq})} + \\text{H}_{2(\\text{g})}$\nÉquation ionique simplifiée : $\\text{Fe}_{(\\text{s})} + 2\\text{H}^+_{(\\text{aq})} \\rightarrow \\text{Fe}^{2+}_{(\\text{aq})} + \\text{H}_{2(\\text{g})}$"
-          }
-        ],
-        "formules": [
-          "\\text{Zn}_{(\\text{s})} + 2\\text{H}^+_{(\\text{aq})} \\rightarrow \\text{Zn}^{2+}_{(\\text{aq})} + \\text{H}_{2(\\text{g})}",
-          "2\\text{Al}_{(\\text{s})} + 6\\text{H}^+_{(\\text{aq})} \\rightarrow 2\\text{Al}^{3+}_{(\\text{aq})} + 3\\text{H}_{2(\\text{g})}"
-        ]
-      },
-      {
-        "titre": "3. Tests d'identification des ions métalliques à la soude",
-        "explication_complete": [
-          "Pour identifier les ions métalliques formés lors de l'attaque des métaux par les acides, on utilise une solution aqueuse d'hydroxyde de sodium ($\text{Na}^+_(\text{aq})} + \text{HO}^-_(\text{aq})$), communément appelée soude caustique. L'ajout de quelques gouttes de cette solution dans le filtrat ou la solution contenant les ions métalliques provoque l'apparition de précipités caractéristiques par leur couleur et leur consistance.",
-          "Les ions cuivre ($\text{Cu}^{2+}$) réagissent avec les ions hydroxyde ($\text{HO}^-$) pour former un précipité gélatineux de couleur bleu clair (ou bleu turquin). Les ions fer (II) ($\text{Fe}^{2+}$) donnent un précipité vert sombre (ou vert gel). Les ions fer (III) ($\text{Fe}^{3+}$), souvent présents par oxydation secondaire, forment un précipité rouille ou brun-rouge. Les ions zinc ($\text{Zn}^{2+}$) et aluminium ($\text{Al}^{3+}$) forment des précipités gélatineux blancs, solubles dans un excès de soude.",
-          "Ces tests constituent des outils indispensables en chimie analytique qualitative pour caractériser la nature du métal initialement dissout."
-        ],
-        "encadres": [
           {
             "type": "METHODE",
-            "titre": "Identification par la soude",
-            "contenu": "1. Prélever 2 mL de solution ionique dans un tube à essai.\n2. Ajouter 2 à 3 gouttes de solution d'hydroxyde de sodium.\n3. Observer la couleur du précipité formé.\n4. Tester l'excès de soude si le précipité est blanc pour différencier $\\text{Zn}^{2+}$ et $\\text{Al}^{3+}$."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Précipités blancs amphotères",
-            "contenu": "Les hydroxydes de zinc et d'aluminium sont amphotères : ils se dissolvent en présence d'un excès d'ions $\\text{HO}^-$, contrairement aux hydroxydes de fer et de cuivre."
+            "titre": "Protéger un objet en fer contre la rouille",
+            "contenu": "Citer toujours au moins deux moyens concrets au BFEM : 1) peinture antirouille ou vernis ; 2) galvanisation (dépôt de zinc) ; 3) graissage/huilage (pièces mécaniques) ; 4) utilisation d'acier inoxydable."
           }
         ],
         "formules": [
-          "\\text{Cu}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Cu(OH)}_{2(\\text{s})} \\quad \\text{(Précipité bleu)}",
-          "\\text{Fe}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Fe(OH)}_{2(\\text{s})} \\quad \\text{(Précipité vert)}"
+          "4\\text{Fe} + 3\\text{O}_2 \\longrightarrow 2\\text{Fe}_2\\text{O}_3 \\quad (\\text{rouille})",
+          "4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3 \\quad (\\text{alumine})"
+        ]
+      },
+      {
+        "titre": "3. Oxydation à chaud des métaux dans le dioxygène",
+        "explication_complete": [
+          "Lorsqu'on chauffe fortement un métal usuel dans l'air ou dans du dioxygène pur ($\\text{O}_2$), il subit une oxydation vive (combustion) qui conduit à la formation d'un oxyde métallique solide. Ces réactions dégagent de la chaleur et parfois une lumière vive.",
+          "Le fer (en paille de fer ou limaille) brûle dans le dioxygène avec de vives étincelles en formant de l'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$), solide gris-noir attiré par un aimant : $$3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$$. L'aluminium (en poudre) brûle avec une flamme blanche éblouissante en donnant de l'oxyde d'aluminium ou alumine ($\\text{Al}_2\\text{O}_3$), poudre blanche : $$4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$$.",
+          "Le zinc brûle avec une flamme blanc-bleuâtre en produisant une fumée blanche d'oxyde de zinc ($\\text{ZnO}$) : $$2\\text{Zn} + \\text{O}_2 \\longrightarrow 2\\text{ZnO}$$. Le plomb chauffé dans l'air s'oxyde en surface et forme de l'oxyde de plomb jaune appelé massicot ou litharge ($\\text{PbO}$) : $$2\\text{Pb} + \\text{O}_2 \\longrightarrow 2\\text{PbO}$$.",
+          "Enfin, le cuivre chauffé à la flamme ne brûle pas avec flamme mais noircit rapidement en surface en se recouvrant d'une pellicule noire d'oxyde de cuivre II ($\\text{CuO}$) : $$2\\text{Cu} + \\text{O}_2 \\longrightarrow 2\\text{CuO}$$. Toutes ces équations doivent être parfaitement équilibrées en conservant le nombre d'atomes de chaque élément."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Les 5 équations d’oxydation à chaud à maîtriser",
+            "contenu": "$3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$ (oxyde magnétique) ; $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$ (alumine) ; $2\\text{Zn} + \\text{O}_2 \\to 2\\text{ZnO}$ ; $2\\text{Pb} + \\text{O}_2 \\to 2\\text{PbO}$ (massicot) ; $2\\text{Cu} + \\text{O}_2 \\to 2\\text{CuO}$ (noir)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre Fe2O3 et Fe3O4",
+            "contenu": "À froid (rouille), le fer forme l'oxyde ferrique $\\text{Fe}_2\\text{O}_3$ (brun-rouge). À chaud (combustion vive dans $\\text{O}_2$), le fer forme l'oxyde magnétique $\\text{Fe}_3\\text{O}_4$ (gris-noir)."
+          }
+        ],
+        "formules": [
+          "3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4",
+          "4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3",
+          "2\\text{Zn} + \\text{O}_2 \\longrightarrow 2\\text{ZnO}",
+          "2\\text{Pb} + \\text{O}_2 \\longrightarrow 2\\text{PbO}",
+          "2\\text{Cu} + \\text{O}_2 \\longrightarrow 2\\text{CuO}"
+        ]
+      },
+      {
+        "titre": "4. Action des acides dilués à froid et de l’acide nitrique sur les métaux",
+        "explication_complete": [
+          "Lorsqu'on verse de l'acide chlorhydrique dilué ($\\text{H}^+ + \\text{Cl}^-$) ou de l'acide sulfurique dilué ($2\\text{H}^+ + \\text{SO}_4^{2-}$) à froid sur les cinq métaux usuels, quatre d'entre eux sont attaqués : l'aluminium (réaction très vive), le zinc (vive), le fer (modérée) et le plomb (très lente, rapidement stoppée par un dépôt peu soluble de chlorure ou sulfate de plomb). Le cuivre ($\\text{Cu}$), lui, n'est PAS attaqué par les acides chlorhydrique et sulfurique dilués à froid.",
+          "Dans chaque réaction d'attaque, on observe une effervescence (dégagement gazeux) et la disparition progressive du métal. Le gaz dégagé est du dihydrogène ($\\text{H}_2$), mis en évidence par une petite détonation à l'approche d'une flamme. Le métal se transforme en ions métalliques en solution : $\\text{Al}^{3+}$ (incolore), $\\text{Zn}^{2+}$ (incolore), $\\text{Fe}^{2+}$ (vert pâle) ou $\\text{Pb}^{2+}$ (incolore).",
+          "Les équations bilans ioniques (valables avec $\\text{HCl}$ ou $\\text{H}_2\\text{SO}_4$ dilués) sont :\n- Aluminium : $$2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2$$\n- Zinc : $$\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$$\n- Fer : $$\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2$$\n- Plomb : $$\\text{Pb} + 2\\text{H}^+ \\longrightarrow \\text{Pb}^{2+} + \\text{H}_2$$. Avec l'acide chlorhydrique, les équations moléculaires correspondantes donnent les chlorures métalliques ($\\text{AlCl}_3$, $\\text{ZnCl}_2$, $\\text{FeCl}_2$, $\\text{PbCl}_2$).",
+          "Cas particulier de l'acide nitrique ($\\text{HNO}_3$) : contrairement aux acides précédents, l'acide nitrique concentré attaque violemment le cuivre ! Il se forme une solution bleue contenant des ions cuivre II ($\\text{Cu}^{2+}$) et un dégagement de vapeurs rousses toxiques de dioxyde d'azote ($\\text{NO}_2$). Il n'y a pas de dégagement de dihydrogène. Ce test permet d'identifier ou d'attaquer le cuivre au laboratoire."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Action de HCl dilué sur les 5 métaux",
+            "contenu": "Al, Zn, Fe et Pb réagissent avec $\\text{HCl}$ dilué en formant du dihydrogène $\\text{H}_2$ et des ions métalliques ($\\text{Al}^{3+}$, $\\text{Zn}^{2+}$, $\\text{Fe}^{2+}$, $\\text{Pb}^{2+}$). Le cuivre ($\\text{Cu}$) ne réagit PAS avec $\\text{HCl}$ ni $\\text{H}_2\\text{SO}_4$ dilués à froid."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Test des ions métalliques à la soude (NaOH)",
+            "contenu": "En ajoutant quelques gouttes de soude ($\\text{NaOH}$) dans la solution obtenue : précipité vert pour $\\text{Fe}^{2+}$ ; précipité bleu pour $\\text{Cu}^{2+}$ ; précipité blanc pour $\\text{Zn}^{2+}$ et $\\text{Al}^{3+}$ ; précipité rouille pour $\\text{Fe}^{3+}$."
+          }
+        ],
+        "formules": [
+          "2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2",
+          "\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2",
+          "\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2",
+          "\\text{Cu} + \\text{HCl}_{\\text{(dilué)}} \\longrightarrow \\text{Pas de réaction}"
         ]
       }
     ],
@@ -17377,251 +19150,452 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance d'un métal inconnu à Dakar",
-        "enonce": "Un élève de troisième dans un collège à Dakar trouve un clou métallique brillant dans la cour de l'école. Intrigué, il réalise des tests au laboratoire. Le clou est attiré par un aimant. Lorsqu'il ajoute quelques millilitres d'acide chlorhydrique dilué sur un morceau de ce clou, il observe un dégagement gazeux qui fait « pop » à l'approche d'une flamme. Enfin, l'ajout de soude sur la solution obtenue produit un précipité vert. Quel est ce métal ?",
+        "titre": "Équilibrage d’équations et identification de métaux",
+        "enonce": "1. Compléter et équilibrer les équations bilans suivantes :\n   a) $\\dots \\text{Fe} + \\dots \\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$\n   b) $\\dots \\text{Al} + \\dots \\text{O}_2 \\longrightarrow \\dots \\text{Al}_2\\text{O}_3$\n   c) $\\dots \\text{Al} + \\dots \\text{HCl} \\longrightarrow \\dots \\text{AlCl}_3 + \\dots \\text{H}_2$\n   d) $\\text{Zn} + \\dots \\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\dots$\n2. On dispose de trois plaques métalliques non étiquetées : fer, aluminium et cuivre. Proposer deux tests simples (sans acide) permettant de les distinguer sans ambiguïté.",
         "corrige_etapes": [
-          "Étape 1 : L'attraction par l'aimant indique qu'il s'agit très probablement du fer.",
-          "Étape 2 : Le dégagement gazeux faisant 'pop' confirme qu'il y a production de dihydrogène par action de l'acide chlorhydrique.",
-          "Étape 3 : Le précipité vert obtenu avec la soude caractérise la présence d'ions fer II ($\\text{Fe}^{2+}$).",
-          "Conclusion : Le métal analysé est bien le fer (\\text{Fe})."
+          "1. Équations équilibrées :\n- a) $3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$\n- b) $4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$\n- c) $2\\text{Al} + 6\\text{HCl} \\longrightarrow 2\\text{AlCl}_3 + 3\\text{H}_2$\n- d) $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$",
+          "2. Test 1 (couleur) : la plaque de couleur rouge orangé est le cuivre ($\\text{Cu}$).",
+          "3. Test 2 (aimant) : parmi les deux plaques grises restantes, celle qui est attirée par un aimant est le fer ($\\text{Fe}$) ; l'autre, non attirée et beaucoup plus légère, est l'aluminium ($\\text{Al}$)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Action de l'acide sur le zinc",
-        "enonce": "On introduit une masse $m = 1,3\\text{ g}$ de poudre de zinc ($\\text{Zn}$) dans un tube à essai contenant un volume excédentaire d'acide chlorhydrique dilué. 1) Écrire l'équation-bilan de la réaction chimique. 2) Calculer le volume de dihydrogène dégagé dans les conditions normales de température et de pression, sachant que le volume molaire gazeux est $V_m = 24\\text{ L/mol}$ (Masse molaire du zinc : $M(\\text{Zn}) = 65\\text{ g/mol}$).",
+        "titre": "Action de l’acide chlorhydrique sur le zinc",
+        "enonce": "On introduit une masse $m = 6,5\\,\\text{g}$ de grenaille de zinc ($\\text{Zn}$) dans un excès d'acide chlorhydrique dilué.\nDonnées : $M(\\text{Zn}) = 65\\,\\text{g/mol}$ ; volume molaire des gaz $V_m = 24\\,\\text{L/mol}$.\n1. Écrire l'équation bilan ionique et l'équation moléculaire de la réaction.\n2. Comment identifie-t-on le gaz dégagé ?\n3. Calculer la quantité de matière $n(\\text{Zn})$ de zinc consommé.\n4. Calculer le volume $V(\\text{H}_2)$ de dihydrogène dégagé.",
         "corrige_etapes": [
-          "Étape 1 : Écriture de l'équation bilan : $\\text{Zn}_{(\\text{s})} + 2\\text{HCl}_{(\\text{aq})} \\rightarrow \\text{ZnCl}_{2(\\text{aq})} + \\text{H}_{2(\\text{g})}$.",
-          "Étape 2 : Calcul du nombre de moles de zinc : $n(\\text{Zn}) = \\frac{m}{M} = \\frac{1,3}{65} = 0,02\\text{ mol}$.",
-          "Étape 3 : D'après les coefficients stœchiométriques, $n(\\text{H}_2) = n(\\text{Zn}) = 0,02\\text{ mol}$.",
-          "Étape 4 : Calcul du volume de dihydrogène : $V(\\text{H}_2) = n(\\text{H}_2) \\times V_m = 0,02 \\times 24 = 0,48\\text{ L} = 480\\text{ mL}$."
+          "1. Équation ionique : $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$. Équation moléculaire : $\\text{Zn} + 2\\text{HCl} \\longrightarrow \\text{ZnCl}_2 + \\text{H}_2$.",
+          "2. Le gaz dégagé est le dihydrogène ($\\text{H}_2$), identifié par une petite détonation à l'approche d'une flamme.",
+          "3. Quantité de matière de zinc : $n(\\text{Zn}) = \\frac{m}{M(\\text{Zn})} = \\frac{6,5}{65} = 0,1\\,\\text{mol}$.",
+          "4. D'après l'équation bilan, $n(\\text{H}_2) = n(\\text{Zn}) = 0,1\\,\\text{mol}$. Volume de dihydrogène : $V(\\text{H}_2) = n(\\text{H}_2) \\cdot V_m = 0,1 \\times 24 = 2,4\\,\\text{L}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Analyse d'un échantillon à Thiès",
-        "enonce": "Dans une entreprise métallurgique à Thiès, on dispose de trois plaques métalliques non étiquetées : l'une en aluminium, l'autre en cuivre et la troisième en plomb. Propose un protocole expérimental rigoureux permettant d'identifier sans ambiguïté chaque plaque en utilisant uniquement de l'acide chlorhydrique dilué et de l'eau savonneuse ou de la soude.",
+        "titre": "Combustion de la paille de fer dans le dioxygène",
+        "enonce": "On réalise la combustion complète d'une masse $m = 8,4\\,\\text{g}$ de fer dans un flacon contenant un excès de dioxygène pur.\nDonnées : $M(\\text{Fe}) = 56\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Nommer le produit formé et écrire l'équation bilan équilibrée de la réaction.\n2. Calculer la quantité de matière de fer brûlé.\n3. Calculer le volume de dioxygène $V(\\text{O}_2)$ consommé.\n4. Calculer la masse d'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$) obtenue.",
         "corrige_etapes": [
-          "Étape 1 : Observer l'aspect physique. La plaque rouge orangé est immédiatement identifiée comme étant le cuivre.",
-          "Étape 2 : Pour départager l'aluminium et le plomb, ajouter quelques gouttes d'acide chlorhydrique dilué sur les deux plaques restantes.",
-          "Étape 3 : L'aluminium réagit beaucoup plus vigoureusement que le plomb en dégageant du dihydrogène.",
-          "Étape 4 : Confirmer par le test à la soude : la solution issue de l'aluminium forme un précipité blanc gélatineux soluble en excès de soude."
+          "1. Le produit formé est l'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$). Équation bilan : $3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$.",
+          "2. Quantité de matière de fer : $n(\\text{Fe}) = \\frac{8,4}{56} = 0,15\\,\\text{mol}$.",
+          "3. D'après les coefficients stœchiométriques : $\\frac{n(\\text{Fe})}{3} = \\frac{n(\\text{O}_2)}{2} \\Rightarrow n(\\text{O}_2) = \\frac{2}{3} \\times 0,15 = 0,10\\,\\text{mol}$. Volume : $V(\\text{O}_2) = 0,10 \\times 24 = 2,4\\,\\text{L}$.",
+          "4. Quantité d'oxyde : $n(\\text{Fe}_3\\text{O}_4) = \\frac{n(\\text{Fe})}{3} = \\frac{0,15}{3} = 0,05\\,\\text{mol}$. Masse molaire : $M(\\text{Fe}_3\\text{O}_4) = 3 \\times 56 + 4 \\times 16 = 168 + 64 = 232\\,\\text{g/mol}$. Masse formée : $m = 0,05 \\times 232 = 11,6\\,\\text{g}$."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté de trois tubes à essai contenant respectivement de l'aluminium, du plomb et du cuivre avec de l'acide chlorhydrique."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse BFEM - Propriétés des métaux",
-        "enonce": "Un tube contenant une solution aqueuse $S$ issue de l'attaque d'un métal par l'acide chlorhydrique donne un précipité bleu lorsqu'on y verse de la solution de soude. 1) Quel est l'ion présent dans la solution $S$ ? 2) Quel est le métal à l'origine de cette solution ? 3) Écrire l'équation ionique de la formation du précipité. 4) Que se passerait-il si l'on mettait ce même métal directement en contact avec l'acide chlorhydrique ?",
+        "type": "Approfondissement",
+        "titre": "Action de l’acide chlorhydrique sur l’aluminium",
+        "enonce": "On fait réagir complètement $m = 5,4\\,\\text{g}$ de poudre d'aluminium ($\\text{Al}$) avec un volume $V = 200\\,\\text{mL}$ d'acide chlorhydrique en excès.\nDonnées : $M(\\text{Al}) = 27\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$ ; $V_m = 22,4\\,\\text{L/mol}$.\n1. Écrire l'équation bilan de la réaction.\n2. Calculer la quantité de matière d'aluminium consommé.\n3. Calculer le volume de dihydrogène dégagé.\n4. Calculer la masse de chlorure d'aluminium ($\\text{AlCl}_3$) formée.",
         "corrige_etapes": [
-          "Étape 1 : Le précipité bleu caractérise la présence d'ions cuivre $\\text{Cu}^{2+}$.",
-          "Étape 2 : Le métal à l'origine de ces ions est le cuivre $\\text{Cu}$.",
-          "Étape 3 : Équation ionique du précipité : $\\text{Cu}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Cu(OH)}_{2(\\text{s})}$.",
-          "Étape 4 : Le cuivre ne réagit pas avec l'acide chlorhydrique dilué ; il n'y aurait aucune réaction chimique ni dégagement de dihydrogène."
+          "1. Équation bilan : $2\\text{Al} + 6\\text{HCl} \\longrightarrow 2\\text{AlCl}_3 + 3\\text{H}_2$ (ou $2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$).",
+          "2. Quantité d'aluminium : $n(\\text{Al}) = \\frac{5,4}{27} = 0,2\\,\\text{mol}$.",
+          "3. Bilan molaire : $\\frac{n(\\text{Al})}{2} = \\frac{n(\\text{H}_2)}{3} \\Rightarrow n(\\text{H}_2) = \\frac{3}{2} \\times 0,2 = 0,3\\,\\text{mol}$. Volume dégagé : $V(\\text{H}_2) = 0,3 \\times 22,4 = 6,72\\,\\text{L}$.",
+          "4. Quantité de chlorure d'aluminium : $n(\\text{AlCl}_3) = n(\\text{Al}) = 0,2\\,\\text{mol}$. Masse molaire : $M(\\text{AlCl}_3) = 27 + 3 \\times 35,5 = 133,5\\,\\text{g/mol}$. Masse : $m(\\text{AlCl}_3) = 0,2 \\times 133,5 = 26,7\\,\\text{g}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Analyse d’un mélange de poudre de fer et de cuivre",
+        "enonce": "On dispose d'un mélange de poudres de fer ($\\text{Fe}$) et de cuivre ($\\text{Cu}$) de masse totale $m = 10\\,\\text{g}$. On verse sur ce mélange un excès d'acide chlorhydrique dilué à froid. Un gaz se dégage et on recueille un volume $V = 2,4\\,\\text{L}$ de ce gaz. Après réaction, un résidu solide rouge reste au fond du bécher.\nDonnées : $M(\\text{Fe}) = 56\\,\\text{g/mol}$ ; $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Quel métal est attaqué par l'acide chlorhydrique ? Quel est le résidu solide rouge ?\n2. Écrire l'équation bilan de la réaction qui se produit.\n3. Calculer la quantité de matière de dihydrogène dégagé, puis la masse de fer contenue dans le mélange.\n4. En déduire la masse de cuivre et le pourcentage massique de chaque métal dans le mélange.\n5. Comment caractériser les ions métalliques présents dans la solution verte obtenue ?",
+        "corrige_etapes": [
+          "1. Seul le fer ($\\text{Fe}$) est attaqué par l'acide chlorhydrique dilué à froid. Le cuivre ne réagit pas : le résidu solide rouge est donc le cuivre ($\\text{Cu}$).",
+          "2. Équation bilan : $\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2$ (ou $\\text{Fe} + 2\\text{HCl} \\to \\text{FeCl}_2 + \\text{H}_2$).",
+          "3. Quantité de dihydrogène : $n(\\text{H}_2) = \\frac{V}{V_m} = \\frac{2,4}{24} = 0,1\\,\\text{mol}$. D'après l'équation, $n(\\text{Fe}) = n(\\text{H}_2) = 0,1\\,\\text{mol}$. Masse de fer : $m(\\text{Fe}) = 0,1 \\times 56 = 5,6\\,\\text{g}$.",
+          "4. Masse de cuivre : $m(\\text{Cu}) = 10 - 5,6 = 4,4\\,\\text{g}$. Pourcentages massiques : $\\%\\text{Fe} = \\frac{5,6}{10} \\times 100 = 56\\%$ et $\\%\\text{Cu} = \\frac{4,4}{10} \\times 100 = 44\\%$.",
+          "5. En ajoutant quelques gouttes de soude ($\\text{NaOH}$) dans la solution verte, on obtient un précipité vert d'hydroxyde de fer II ($\\text{Fe(OH)}_2$), caractérisant les ions $\\text{Fe}^{2+}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Corrosion d’une tôle galvanisée et réaction avec un acide",
+        "enonce": "Sur le littoral de Dakar, les artisans utilisent des tôles en fer recouvertes de zinc (tôles galvanisées) pour les toitures afin d'éviter la rouille.\n1. Pourquoi le fer non protégé rouille-t-il rapidement à Dakar ? Citer les deux facteurs indispensables à la formation de la rouille.\n2. Pourquoi le zinc protège-t-il efficacement le fer contre la corrosion atmosphérique ?\n3. On verse $V_a = 100\\,\\text{mL}$ d'une solution d'acide chlorhydrique de concentration $C_a = 1\\,\\text{mol/L}$ sur $m = 3,9\\,\\text{g}$ de zinc pur.\nDonnées : $M(\\text{Zn}) = 65\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n   a) Écrire l'équation bilan de la réaction.\n   b) Calculer les quantités de matière initiales de zinc et d'ions $\\text{H}^+$. Quel est le réactif limitant ?\n   c) Calculer le volume de dihydrogène dégagé et la masse de zinc restant éventuellement à la fin de la réaction.",
+        "corrige_etapes": [
+          "1. La rouille se forme par oxydation du fer en présence de deux facteurs indispensables : le dioxygène de l'air ($\\text{O}_2$) et l'eau/humidité ($\\text{H}_2\\text{O}$), accélérée par le sel marin sur la côte.",
+          "2. Le zinc forme à l'air humide une couche imperméable et adhérente d'hydrocarbonate de zinc qui isole le métal de l'air et empêche la corrosion en profondeur.",
+          "3. a) Équation bilan : $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$.",
+          "3. b) Quantités initiales : $n_0(\\text{Zn}) = \\frac{3,9}{65} = 0,06\\,\\text{mol}$ ; $n_0(\\text{H}^+) = C_a \\cdot V_a = 1 \\times 0,100 = 0,10\\,\\text{mol}$. D'après l'équation, pour consommer $0,06\\,\\text{mol}$ de $\\text{Zn}$, il faudrait $2 \\times 0,06 = 0,12\\,\\text{mol}$ de $\\text{H}^+$. Or on ne dispose que de $0,10\\,\\text{mol}$ de $\\text{H}^+$ : l'acide ($\\text{H}^+$) est donc le réactif limitant.",
+          "3. c) Quantité de $\\text{H}_2$ formée : $n(\\text{H}_2) = \\frac{n_0(\\text{H}^+)}{2} = \\frac{0,10}{2} = 0,05\\,\\text{mol}$, soit $V(\\text{H}_2) = 0,05 \\times 24 = 1,2\\,\\text{L}$. Quantité de zinc consommée : $0,05\\,\\text{mol}$, donc il reste $0,06 - 0,05 = 0,01\\,\\text{mol}$ de zinc, soit $m_{\\text{restante}} = 0,01 \\times 65 = 0,65\\,\\text{g}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la couleur caractéristique du cuivre solide ?",
-        "options": [
-          "Gris argenté",
-          "Rouge orangé",
-          "Blanc bleuté",
-          "Vert sombre"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le cuivre est un métal facilement identifiable par sa couleur rouge orangé unique parmi les métaux usuels."
-      },
-      {
-        "question": "Quel métal usuel ne réagit pas avec l'acide chlorhydrique dilué ?",
+        "question": "Quel est le métal le plus léger parmi les cinq métaux usuels (Al, Zn, Fe, Pb, Cu) ?",
         "options": [
           "Le fer",
           "L'aluminium",
+          "Le zinc",
+          "Le plomb"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'aluminium a une masse volumique de $2,7\\,\\text{g/cm}^3$, bien inférieure aux quatre autres métaux."
+      },
+      {
+        "question": "Quel est le métal le plus lourd (plus dense) parmi les cinq métaux usuels ?",
+        "options": [
           "Le cuivre",
+          "Le fer",
+          "Le plomb",
           "Le zinc"
         ],
         "correctIndex": 2,
-        "explanation": "Le cuivre ne possède pas un potentiel électrochimique permettant de réduire les ions $\\text{H}^+$ de l'acide chlorhydrique dilué."
+        "explanation": "Le plomb a une masse volumique très élevée : $11,3\\,\\text{g/cm}^3$."
       },
       {
-        "question": "Quel gaz est libéré lors de l'action de l'acide chlorhydrique sur le zinc ?",
+        "question": "Quelle est la formule chimique principale de la rouille (oxyde ferrique) ?",
         "options": [
-          "Le dioxygène",
-          "Le dihydrogène",
-          "Le dioxyde de carbone",
-          "Le dichlore"
+          "$\\text{Fe}_3\\text{O}_4$",
+          "$\\text{Fe}_2\\text{O}_3$",
+          "$\\text{FeO}$",
+          "$\\text{FeCl}_2$"
         ],
         "correctIndex": 1,
-        "explanation": "L'action des acides sur les métaux non nobles produit toujours du dihydrogène $\\text{H}_2$ caractérisé par la détonation 'pop'."
+        "explanation": "La rouille est constituée principalement d'oxyde ferrique hydraté de formule $\\text{Fe}_2\\text{O}_3$."
       },
       {
-        "question": "Quel est le résultat du test à la soude sur une solution contenant des ions fer II (\\text{Fe}^{2+}) ?",
+        "question": "Pourquoi la rouille détruit-elle le fer jusqu'au cœur ?",
         "options": [
-          "Un précipité bleu",
-          "Un précipité blanc",
-          "Un précipité vert",
-          "Un précipité rouge brique"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les ions $\\text{Fe}^{2+}$ forment un hydroxyde de fer (II) qui se présente sous la forme d'un précipité vert."
-      },
-      {
-        "question": "L'oxyde formé à la surface de l'aluminium (l'alumine) a pour propriété :",
-        "options": [
-          "D'être poreux et de détruire le métal",
-          "D'être imperméable et de protéger le métal",
-          "De s'enflammer spontanément à l'air",
-          "De se dissoudre dans l'eau pure"
+          "Parce qu’elle est imperméable",
+          "Parce qu’elle est poreuse et laisse passer l’air et l’eau",
+          "Parce qu’elle est attirée par les aimants",
+          "Parce qu’elle fond au soleil"
         ],
         "correctIndex": 1,
-        "explanation": "L'alumine forme une couche protectrice et étanche qui protège l'aluminium de la corrosion en profondeur."
+        "explanation": "La rouille est une couche poreuse et friable : elle n'isole pas le fer de l'air humide."
       },
       {
-        "question": "Quel ion donne un précipité bleu en présence d'hydroxyde de sodium ?",
+        "question": "Quel oxyde se forme lors de la combustion vive du fer dans le dioxygène ?",
         "options": [
-          "\\text{Al}^{3+}",
-          "\\text{Fe}^{3+}",
-          "\\text{Cu}^{2+}",
-          "\\text{Zn}^{2+}"
+          "$\\text{Fe}_2\\text{O}_3$",
+          "$\\text{Fe}_3\\text{O}_4$",
+          "$\\text{Fe(OH)}_2$",
+          "$\\text{FeS}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "À chaud dans $\\text{O}_2$, le fer forme l'oxyde magnétique de fer : $3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$."
+      },
+      {
+        "question": "Quelle est la formule de l'alumine, couche protectrice qui se forme sur l'aluminium ?",
+        "options": [
+          "$\\text{AlO}$",
+          "$\\text{AlO}_2$",
+          "$\\text{Al}_2\\text{O}_3$",
+          "$\\text{Al}_3\\text{O}_2$"
         ],
         "correctIndex": 2,
-        "explanation": "L'hydroxyde de cuivre (II) formé est un précipité gélatineux de couleur bleue."
+        "explanation": "L'oxydation de l'aluminium donne l'alumine de formule $\\text{Al}_2\\text{O}_3$ : $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$."
+      },
+      {
+        "question": "Quelle couleur prend le cuivre lorsqu'il est fortement chauffé dans l'air ?",
+        "options": [
+          "Blanc",
+          "Noir",
+          "Jaune",
+          "Vert"
+        ],
+        "correctIndex": 1,
+        "explanation": "À chaud, le cuivre s'oxyde en oxyde de cuivre II ($\\text{CuO}$) de couleur noire."
+      },
+      {
+        "question": "Lequel de ces métaux n'est PAS attaqué par l'acide chlorhydrique dilué à froid ?",
+        "options": [
+          "Le fer (Fe)",
+          "Le zinc (Zn)",
+          "L'aluminium (Al)",
+          "Le cuivre (Cu)"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le cuivre ne réagit ni avec l'acide chlorhydrique dilué ni avec l'acide sulfurique dilué à froid."
+      },
+      {
+        "question": "Quel gaz se dégage lorsqu'on verse de l'acide chlorhydrique sur du zinc ou du fer ?",
+        "options": [
+          "Du dioxygène ($\\text{O}_2$)",
+          "Du dihydrogène ($\\text{H}_2$)",
+          "Du dichlore ($\\text{Cl}_2$)",
+          "Du dioxyde de carbone ($\\text{CO}_2$)"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'action des acides dilués sur Al, Zn, Fe et Pb dégage du dihydrogène $\\text{H}_2$."
+      },
+      {
+        "question": "Quels coefficients équilibrent l'équation : $a\\text{Al} + b\\text{H}^+ \\to c\\text{Al}^{3+} + d\\text{H}_2$ ?",
+        "options": [
+          "$1, 2, 1, 1$",
+          "$2, 6, 2, 3$",
+          "$2, 3, 2, 3$",
+          "$1, 3, 1, 2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$ assure la conservation des atomes ($2$ Al, $6$ H) et des charges ($+6$ de chaque côté)."
+      },
+      {
+        "question": "Qu'observe-t-on lorsqu'on verse de l'acide nitrique concentré sur du cuivre ?",
+        "options": [
+          "Aucune réaction",
+          "Une solution bleue et des vapeurs rousses toxiques ($\\text{NO}_2$)",
+          "Une solution verte et du dihydrogène",
+          "Un dépôt blanc"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'acide nitrique attaque le cuivre en donnant des ions $\\text{Cu}^{2+}$ (solution bleue) et du dioxyde d'azote $\\text{NO}_2$ (vapeurs rousses)."
+      },
+      {
+        "question": "En quoi consiste la galvanisation d'une tôle en fer ?",
+        "options": [
+          "À la recouvrir d’une fine couche de zinc",
+          "À la chauffer au rouge",
+          "À la tremper dans l’acide chlorhydrique",
+          "À la peindre en rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "La galvanisation consiste à déposer une couche protectrice de zinc sur le fer ou l'acier pour empêcher la rouille."
       }
     ],
     "fiche_memo": [
-      "Les cinq métaux usuels au programme sont l'aluminium, le zinc, le fer, le plomb et le cuivre.",
-      "Le cuivre est rouge orangé, l'aluminium est léger et gris argenté, le fer est magnétique.",
-      "L'action de l'acide chlorhydrique dilué sur Al, Zn, Fe et Pb produit du dihydrogène ($\\text{H}_2$).",
-      "Le cuivre ($\\text{Cu}$) ne réagit pas avec l'acide chlorhydrique dilué.",
-      "Test des ions fer II ($\\text{Fe}^{2+}$) : précipité vert avec la soude.",
-      "Test des ions cuivre II ($\\text{Cu}^{2+}$) : précipité bleu avec la soude.",
-      "Test des ions zinc ($\\text{Zn}^{2+}$) et aluminium ($\\text{Al}^{3+}$) : précipité blanc soluble en excès de soude."
+      "Reconnaissance physique : Cu (rouge), Fe (attiré par aimant), Al (très léger, $2,7\\,\\text{g/cm}^3$), Pb (très lourd, $11,3\\,\\text{g/cm}^3$, mou), Zn (gris bleu, $7,1\\,\\text{g/cm}^3$).",
+      "Oxydation à froid : le fer forme de la rouille poreuse ($\\text{Fe}_2\\text{O}_3$) ; Al ($\\text{Al}_2\\text{O}_3$), Zn, Pb et Cu (vert-de-gris) forment une couche protectrice imperméable.",
+      "Oxydations à chaud : $3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$ ; $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$ ; $2\\text{Zn} + \\text{O}_2 \\to 2\\text{ZnO}$ ; $2\\text{Pb} + \\text{O}_2 \\to 2\\text{PbO}$ ; $2\\text{Cu} + \\text{O}_2 \\to 2\\text{CuO}$.",
+      "Action de $\\text{HCl}$ ou $\\text{H}_2\\text{SO}_4$ dilués à froid : attaque de Al, Zn, Fe et Pb avec dégagement de $\\text{H}_2$ (détonation à la flamme).",
+      "Équations ioniques : $2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$ ; $\\text{Zn} + 2\\text{H}^+ \\to \\text{Zn}^{2+} + \\text{H}_2$ ; $\\text{Fe} + 2\\text{H}^+ \\to \\text{Fe}^{2+} + \\text{H}_2$.",
+      "Le cuivre ($\\text{Cu}$) n’est PAS attaqué par $\\text{HCl}$ ni $\\text{H}_2\\text{SO}_4$ dilués à froid, mais il est attaqué par l’acide nitrique ($\\text{HNO}_3$) en donnant une solution bleue ($\\text{Cu}^{2+}$) et des vapeurs rousses ($\\text{NO}_2$).",
+      "Protection du fer : peinture antirouille, graissage, galvanisation (zinc), étamage ou alliage inoxydable."
     ],
     "lexique": [
       {
-        "terme": "Effervescence",
-        "definition": "Dégagement bouillonnant de bulles de gaz au sein d'un liquide lors d'une réaction chimique."
+        "terme": "Corrosion",
+        "definition": "Altération lente d'un métal sous l'action chimique de son environnement (air humide, eau salée, acides)."
       },
       {
-        "terme": "Oxydation",
-        "definition": "Réaction chimique d'un corps avec le dioxygène de l'air."
+        "terme": "Rouille",
+        "definition": "Couche brun-rougeâtre poreuse d'oxyde ferrique hydraté ($\\text{Fe}_2\\text{O}_3$) qui se forme sur le fer à l'air humide."
       },
       {
-        "terme": "Précipité",
-        "definition": "Formation de particules solides en suspension dans un liquide lors d'une réaction chimique en solution."
+        "terme": "Alumine ($\\text{Al}_2\\text{O}_3$)",
+        "definition": "Fine couche imperméable d'oxyde d'aluminium qui protège naturellement l'aluminium contre la corrosion en profondeur."
       },
       {
-        "terme": "Amphotère",
-        "definition": "Qualifie un hydroxyde métallique capable de se dissoudre à la fois dans les acides et dans les bases fortes en excès."
+        "terme": "Oxyde magnétique ($\\text{Fe}_3\\text{O}_4$)",
+        "definition": "Oxyde gris-noir attiré par l'aimant, formé lors de la combustion vive du fer dans le dioxygène."
       },
       {
-        "terme": "Dihydrogène",
-        "definition": "Gaz diatomique $\\text{H}_2$, inflammable, produisant une détonation au contact d'une flamme."
+        "terme": "Vert-de-gris",
+        "definition": "Couche verte protectrice qui se forme lentement sur le cuivre exposé à l'air humide."
       },
       {
-        "terme": "Passivation",
-        "definition": "Phénomène par lequel un métal se recouverte d'une couche d'oxyde protectrice qui bloque l'oxydation ultérieure."
+        "terme": "Galvanisation",
+        "definition": "Procédé industriel consistant à recouvrir le fer ou l'acier d'une couche de zinc pour le protéger de la rouille."
+      },
+      {
+        "terme": "Dihydrogène ($\\text{H}_2$)",
+        "definition": "Gaz incolore très léger dégagé lors de l'action d'un acide dilué sur Al, Zn, Fe ou Pb ; il détone à l'approche d'une flamme."
+      },
+      {
+        "terme": "Alliage",
+        "definition": "Matériau métallique obtenu en mélangeant un métal majoritaire avec d'autres éléments (ex. acier = fer + carbone)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Oxydation à chaud",
+        "front": "Écrire l'équation bilan de la combustion du fer dans le dioxygène.",
+        "back": "$3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$ (oxyde magnétique de fer)."
+      },
+      {
+        "tag": "Oxydation à chaud",
+        "front": "Écrire l'équation bilan de l'oxydation de l'aluminium.",
+        "back": "$4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$ (alumine, poudre blanche)."
+      },
+      {
+        "tag": "Acides",
+        "front": "Écrire l'équation bilan ionique de l'action de HCl sur l'aluminium.",
+        "back": "$2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2$."
+      },
+      {
+        "tag": "Acides",
+        "front": "Comment se comporte le cuivre face à HCl dilué ? Et face à l'acide nitrique ?",
+        "back": "Il ne réagit pas avec $\\text{HCl}$ dilué à froid. Avec $\\text{HNO}_3$, il donne une solution bleue ($\\text{Cu}^{2+}$) et des vapeurs rousses ($\\text{NO}_2$)."
+      },
+      {
+        "tag": "Corrosion",
+        "front": "Quelle différence entre l'oxydation à froid du fer et celle de l'aluminium ?",
+        "back": "La rouille ($\\text{Fe}_2\\text{O}_3$) est poreuse et détruit le fer en profondeur ; l'alumine ($\\text{Al}_2\\text{O}_3$) est imperméable et protège l'aluminium."
+      },
+      {
+        "tag": "Identification",
+        "front": "Comment identifier le gaz dégagé par réaction entre le zinc et un acide ?",
+        "back": "C'est le dihydrogène ($\\text{H}_2$) : il produit une petite détonation caractéristique à l'approche d'une flamme."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 5 : Chimie",
-    "resume_court": "Étude approfondie des propriétés physiques et chimiques des métaux usuels (Al, Zn, Fe, Pb, Cu), de leur oxydation à l'air, de leur réaction avec l'acide chlorhydrique et des tests d'identification des ions par la soude."
+    }
   },
   {
     "id": "3eme-pc-11-hydrocarbures",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "physique-chimie",
     "numero_chapitre": 11,
     "titre_chapitre": "C4. Les hydrocarbures",
     "duree_heures": 4,
+    "partie": "Partie 5 : Chimie",
+    "resume_court": "Étude des hydrocarbures (alcanes CnH2n+2, alcènes CnH2n, alcynes CnH2n-2), de leurs formules et nomenclatures de base, des combustions complètes et incomplètes, et de leurs enjeux énergétiques et sécuritaires au Sénégal (butane, SAR, Sangomar, GTA).",
     "objectifs_pedagogiques": [
-      "Identifier la formule generale et le nom des premiers alcanes, alcènes et alcynes.",
-      "Ecrire et equilibrer l’equation de combustion complete d’un alcane.",
-      "Expliquer les dangers d’une combustion incomplete (monoxyde de carbone CO et suies)."
+      "Définir un hydrocarbure et reconnaître ses trois grandes familles : alcanes ($\\text{C}_n\\text{H}_{2n+2}$), alcènes ($\\text{C}_n\\text{H}_{2n}$) et alcynes ($\\text{C}_n\\text{H}_{2n-2}$)",
+      "Nommer et écrire les formules brutes et développées des premiers alcanes (méthane, éthane, propane, butane), de l’éthylène ($\\text{C}_2\\text{H}_4$) et de l’acétylène ($\\text{C}_2\\text{H}_2$)",
+      "Écrire et équilibrer l’équation bilan de la combustion complète d’un hydrocarbure et réaliser les calculs stœchiométriques associés",
+      "Distinguer combustion complète (flamme bleue) et combustion incomplète (flamme jaune fuligineuse, formation de $\\text{C}$ et de $\\text{CO}$ toxique)",
+      "Relier le cours aux usages et enjeux au Sénégal : gaz butane domestique, raffinage (SAR), pétrole de Sangomar, gaz GTA et règles de sécurité"
     ],
     "prerequis": [
-      "Notions d'atome et de molecule",
-      "Conservation de la matiere lors d'une reaction chimique",
-      "Equilibrage des equations bilan"
+      "Représentation des molécules et valence des atomes de carbone ($4$ liaisons) et d’hydrogène ($1$ liaison)",
+      "Tests d’identification du dioxyde de carbone (eau de chaux) et de l’eau (buée, sulfate de cuivre anhydre)",
+      "Quantité de matière $n = m / M = V / V_m$ et équilibrage d’équations chimiques"
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "De quels éléments chimiques est exclusivement constitué un hydrocarbure ?",
+        "options": [
+          "Carbone et oxygène",
+          "Carbone et hydrogène",
+          "Hydrogène et oxygène",
+          "Carbone, hydrogène et oxygène"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un hydrocarbure est un composé organique formé uniquement d'atomes de carbone (C) et d'hydrogène (H), de formule générale $\\text{C}_x\\text{H}_y$."
+      },
+      {
+        "question": "Quel test permet d'identifier le dioxyde de carbone ($\\text{CO}_2$) produit lors d'une combustion ?",
+        "options": [
+          "Il rallume une bûchette incandescente",
+          "Il trouble l’eau de chaux",
+          "Il provoque une détonation à la flamme",
+          "Il bleuit le BBT"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le dioxyde de carbone ($\\text{CO}_2$) réagit avec l'eau de chaux limpide en la troublant (formation d'un précipité blanc de carbonate de calcium)."
+      },
+      {
+        "question": "Quel gaz remplit principalement les bouteilles de gaz domestique de $6\\,\\text{kg}$ ou $9\\,\\text{kg}$ utilisées dans les cuisines au Sénégal ?",
+        "options": [
+          "Le méthane",
+          "Le butane",
+          "Le dioxygène",
+          "L'acétylène"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les bouteilles de gaz domestique vendues au Sénégal contiennent principalement du butane ($\\text{C}_4\\text{H}_{10}$) liquéfié sous pression."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les familles d’hydrocarbures (Carbone et Hydrogène uniquement)",
+        "titre": "1. Définition des hydrocarbures et famille des alcanes",
         "explication_complete": [
-          "Un hydrocarbure est un compose organique constitue exclusivement de deux elements chimiques : le carbone ($C$) et l'hydrogene ($H$). Ces molecules jouent un role central dans notre vie quotidienne, que ce soit comme sources d'energie (combustibles domestiques et industriels) ou comme matieres premieres pour la synthese de materiaux plastiques.",
-          "Selon la nature des liaisons chimiques qui relient les atomes de carbone entre eux, on distingue trois grandes familles principales d'hydrocarbures aliphatiques : les alcanes, les alcenes et les alcynes. Chacune de ces familles possede une formule generale propre qui permet de determiner le nombre d'atomes d'hydrogene connaissant le nombre d'atomes de carbone."
+          "Les hydrocarbures sont des composés organiques constitués exclusivement d'atomes de carbone ($\\text{C}$) et d'hydrogène ($\\text{H}$), de formule brute générale $\\text{C}_x\\text{H}_y$. Dans toutes les molécules organiques, chaque atome de carbone est tétravalent (il forme exactement $4$ liaisons covalentes) et chaque atome d'hydrogène est monovalent (il forme exactement $1$ liaison covalente).",
+          "La première grande famille d'hydrocarbures est celle des alcanes : ce sont des hydrocarbures saturés à chaîne ouverte, c'est-à-dire que tous les atomes de carbone y sont reliés uniquement par des liaisons covalentes simples ($\\text{C}-\\text{C}$). Leur formule générale est : $$\\text{C}_n\\text{H}_{2n+2} \\quad (n \\ge 1)$$ où $n$ est le nombre d'atomes de carbone.",
+          "Il faut connaître parfaitement les noms et formules des quatre premiers alcanes (qui sont tous gazeux à température ordinaire) :\n- $n = 1$ : le méthane ($\\text{CH}_4$), principal constituant du gaz naturel ;\n- $n = 2$ : l'éthane ($\\text{C}_2\\text{H}_6$) ;\n- $n = 3$ : le propane ($\\text{C}_3\\text{H}_8$) ;\n- $n = 4$ : le butane ($\\text{C}_4\\text{H}_{10}$), gaz de cuisine très utilisé au Sénégal.",
+          "À partir de $n = 4$ (butane $\\text{C}_4\\text{H}_{10}$), plusieurs arrangements différents des atomes sont possibles pour une même formule brute : on parle d'isomérie. Le butane possède ainsi deux isomères : le butane normal (chaîne linéaire $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_3$) et l'isobutane ou méthylpropane (chaîne ramifiée). Les alcanes de $n = 5$ (pentane) à $n = 16$ sont liquides (constituants de l'essence, du kérosène et du gasoil) ; au-delà, ils sont solides (paraffine des bougies)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Formules generales des hydrocarbures",
-            "contenu": "Les alcanes sont des hydrocarbures satures de formule generale $C_nH_{2n+2}$ (avec $n \\ge 1$). Les alcenes possedent une double liaison carbone-carbone et ont pour formule $C_nH_{2n}$ (avec $n \\ge 2$). Les alcynes possedent une triple liaison carbone-carbone et ont pour formule $C_nH_{2n-2}$ (avec $n \\ge 2$)."
+            "titre": "Formule générale et premiers alcanes",
+            "contenu": "Les alcanes sont des hydrocarbures saturés de formule générale $\\text{C}_n\\text{H}_{2n+2}$ : méthane ($\\text{CH}_4$), éthane ($\\text{C}_2\\text{H}_6$), propane ($\\text{C}_3\\text{H}_8$), butane ($\\text{C}_4\\text{H}_{10}$). Leur nom se termine toujours par le suffixe « -ane »."
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Nommer et ecrire les molecules de base",
-            "contenu": "Pour $n=1$, l'alcane correspondant est le methane de formule $CH_4$. Pour $n=2$, l'alcane est l'ethane $C_2H_6$, le propane pour $n=3$ ($C_3H_8$) et le butane pour $n=4$ ($C_4H_{10}$). Pour les alcenes, le premier representant est l'ethylene (ou ethene) de formule $C_2H_4$. Pour les alcynes, il s'agit de l' acetylene (ou ethyne) de formule $C_2H_2$."
+            "type": "METHODE",
+            "titre": "Retrouver n à partir de la masse molaire d’un alcane",
+            "contenu": "La masse molaire d'un alcane $\\text{C}_n\\text{H}_{2n+2}$ vaut $M = 12n + 1(2n+2) = 14n + 2$ (en $\\text{g/mol}$). Exemple : si $M = 58\\,\\text{g/mol}$, alors $14n + 2 = 58 \\Rightarrow 14n = 56 \\Rightarrow n = 4$ (butane $\\text{C}_4\\text{H}_{10}$)."
           }
         ],
         "formules": [
-          "C_n H_{2n+2}",
-          "C_n H_{2n}",
-          "C_n H_{2n-2}"
+          "\\text{Alcanes} : \\text{C}_n\\text{H}_{2n+2} \\quad (M = 14n + 2)",
+          "\\text{CH}_4,\\; \\text{C}_2\\text{H}_6,\\; \\text{C}_3\\text{H}_8,\\; \\text{C}_4\\text{H}_{10}"
         ]
       },
       {
-        "titre": "2. Combustion complète des hydrocarbures",
+        "titre": "2. Hydrocarbures insaturés : alcènes et alcynes",
         "explication_complete": [
-          "La combustion est une reaction chimique exothermique au cours de laquelle un combustible (ici, l'hydrocarbure) reagit avec un comburant (le dioxygene $O_2$ de l'air). On parle de combustion complete lorsque le dioxygene est en exces ou apporte en quantite suffisante pour oxyder totalement le carbone en dioxyde de carbone ($CO_2$) et l'hydrogene en eau ($H_2O$).",
-          "Dans les foyers au Senegal, la bouteille de gaz butane utilisee pour la cuisson est un exemple typique de combustion complete lorsque le bruleur est bien regle (la flamme est alors bleue et chaude). L'equation bilan de la combustion complete d'un alcane s'ecrit de maniere generale en respectant la loi de conservation des atomes."
+          "Contrairement aux alcanes qui ne comportent que des liaisons simples, les hydrocarbures insaturés possèdent au moins une liaison multiple (double ou triple) entre deux atomes de carbone. On distingue principalement les alcènes et les alcynes.",
+          "Les alcènes sont des hydrocarbures insaturés possédant une double liaison carbone-carbone ($\\text{C}=\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n$. Leur nom se termine par « -ène ». Le plus simple des alcènes ($n = 2$) est l'éthène (appelé couramment éthylène), de formule $\\text{C}_2\\text{H}_4$ ($\\text{CH}_2=\\text{CH}_2$). L'éthylène est une matière première majeure de l'industrie pétrochimique permettant de fabriquer le polyéthylène (sachets, bidons, tuyaux plastiques). Pour $n = 3$, on a le propène ($\\text{C}_3\\text{H}_6$).",
+          "Les alcynes sont des hydrocarbures insaturés possédant une triple liaison carbone-carbone ($\\text{C}\\equiv\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n-2} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n - 2$. Leur nom se termine par « -yne ». Le plus simple ($n = 2$) est l'éthyne, universellement connu sous le nom d'acétylène, de formule $\\text{C}_2\\text{H}_2$ ($\\text{CH}\\equiv\\text{CH}$).",
+          "Au Sénégal, l'acétylène est très utilisé par les soudeurs métalliques dans les ateliers (chalumeau oxyacétylénique) car sa combustion dans le dioxygène atteint une température très élevée (plus de $3000\\,^{\\circ}\\text{C}$), suffisante pour couper ou souder le fer et l'acier. On peut aussi produire de l'acétylène en versant de l'eau sur du carbure de calcium ($\\text{CaC}_2$)."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Tableau comparatif des trois familles d’hydrocarbures",
+            "contenu": "Alcanes (liaisons simples) : $\\text{C}_n\\text{H}_{2n+2}$ ($M = 14n+2$). Alcènes (1 double liaison $\\text{C}=\\text{C}$) : $\\text{C}_n\\text{H}_{2n}$ ($M = 14n$, ex. éthylène $\\text{C}_2\\text{H}_4$). Alcynes (1 triple liaison $\\text{C}\\equiv\\text{C}$) : $\\text{C}_n\\text{H}_{2n-2}$ ($M = 14n-2$, ex. acétylène $\\text{C}_2\\text{H}_2$)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Pas d’alcène ni d’alcyne pour n = 1",
+            "contenu": "Pour former une double ou une triple liaison entre deux atomes de carbone, il faut au minimum $2$ atomes de carbone ($n \\ge 2$). Le méthène et le méthyne n'existent donc pas."
+          }
+        ],
+        "formules": [
+          "\\text{Alcènes} : \\text{C}_n\\text{H}_{2n} \\quad (\\text{ex. } \\text{C}_2\\text{H}_4)",
+          "\\text{Alcynes} : \\text{C}_n\\text{H}_{2n-2} \\quad (\\text{ex. } \\text{C}_2\\text{H}_2)"
+        ]
+      },
+      {
+        "titre": "3. Combustions complète et incomplète des hydrocarbures",
+        "explication_complete": [
+          "Les hydrocarbures sont d'excellents combustibles : leur combustion dans le dioxygène de l'air est fortement exothermique (elle dégage une grande quantité de chaleur). Selon la quantité de dioxygène disponible, la combustion peut être complète ou incomplète.",
+          "Lorsque le dioxygène est en quantité suffisante (en excès), la combustion est complète : la flamme est BLEUE, très chaude et ne produit pas de fumée noire. Les seuls produits formés sont le dioxyde de carbone ($\\text{CO}_2$, qui trouble l'eau de chaux) et la vapeur d'eau ($\\text{H}_2\\text{O}$, qui forme de la buée sur une paroi froide). L'équation générale de la combustion complète d'un hydrocarbure $\\text{C}_x\\text{H}_y$ s'écrit : $$\\text{C}_x\\text{H}_y + \\left(x + \\frac{y}{4}\\right)\\text{O}_2 \\longrightarrow x\\text{CO}_2 + \\frac{y}{2}\\text{H}_2\\text{O}$$.",
+          "Exemples fondamentaux à savoir équilibrer pour le BFEM :\n- Méthane : $\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$\n- Propane : $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\longrightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$\n- Butane : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$\n- Acétylène : $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
+          "Lorsque le dioxygène est en défaut (brûleur encrassé, pièce mal aérée), la combustion devient incomplète : la flamme est JAUNE, éclairante et fuligineuse (elle noircit le fond des marmites). En plus de $\\text{CO}_2$ et $\\text{H}_2\\text{O}$, il se forme du carbone solide ($\\text{C}$, suie noire) et surtout du monoxyde de carbone ($\\text{CO}$), un gaz incolore, inodore et extrêmement TOXIQUE pouvant entraîner l'asphyxie mortelle."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Equilibrer une equation de combustion complete",
-            "contenu": "1. Ecrire les reactifs ($C_nH_{2n+2} + O_2$) et les produits ($CO_2 + H_2O$). 2. Equilibrer le nombre de carbones en placant un coefficient $n$ devant $CO_2$. 3. Equilibrer le nombre d'hydrogenes en placant $(n+1)$ devant $H_2O$. 4. Ajuster le nombre de molecules de $O_2$ en fonction du nombre total d'atomes d'oxygene dans les produits."
+            "titre": "Équilibrer rapidement une combustion complète",
+            "contenu": "Respecter toujours l'ordre C, puis H, puis O : 1) Placer $x$ devant $\\text{CO}_2$. 2) Placer $y/2$ devant $\\text{H}_2\\text{O}$. 3) Compter les atomes d'oxygène à droite et diviser par $2$ pour trouver le coefficient de $\\text{O}_2$. Si ce coefficient est fractionnaire (ex. $13/2$ pour le butane), multiplier toute l'équation par $2$."
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Cas du propane ($C_3H_8$)",
-            "contenu": "L'equation bilan de la combustion complete du propane s'etablit ainsi : $$C_3H_8 + 5O_2 \\rightarrow 3CO_2 + 4H_2O$$. Verifions : 3 atomes de $C$ de chaque cote, 8 atomes de $H$ de chaque cote, et $(3 \\times 2) + (4 \\times 1) = 10$ atomes d'oxygene du cote des reactifs ($5 \\times 2 = 10$) comme des produits."
+            "type": "ATTENTION",
+            "titre": "Danger mortel du monoxyde de carbone (CO)",
+            "contenu": "Une flamme jaune sur une gazinière indique un manque d'air (combustion incomplète) : il faut nettoyer le brûleur et aérer la cuisine pour éviter toute intoxication au monoxyde de carbone ($\\text{CO}$)."
           }
         ],
         "formules": [
-          "C_n H_{2n+2} + \\frac{3n+1}{2} O_2 \\rightarrow n CO_2 + (n+1) H_2O"
+          "\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}",
+          "2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}",
+          "2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}"
         ]
       },
       {
-        "titre": "3. Danger de la combustion incomplète",
+        "titre": "4. Pétrole, gaz naturel et enjeux énergétiques au Sénégal",
         "explication_complete": [
-          "Lorsque l'arrivee d'air (ou de dioxygene) est insuffisante, la combustion devient incomplete. Cela se traduit visuellement par une flamme jaune, eclairante mais peu chaude, qui produit de la suie (carbone pur $C$) et un gaz extremement toxique, le monoxyde de carbone ($CO$).",
-          "Le monoxyde de carbone est un gaz insipide, inodore et invisible, ce qui le rend particuliere dangereux. Inhale, il se fixe sur l'hemoglobine du sang a la place du dioxygénée, empechant l'oxygénation des tissus et entrainant l'asphyxie (maux de tete, vertiges, perte de connaissance, voire la mort en quelques minutes). C'est pourquoi il est imperatif d'assurer une bonne ventilation des pieces d'habitation lors de l'utilisation de rechauds a gaz ou de charbon."
+          "Dans la nature, les hydrocarbures proviennent essentiellement du pétrole brut et du gaz naturel, formés il y a des millions d'années par la décomposition lente de matière organique enfouie dans les roches sédimentaires : ce sont des énergies fossiles non renouvelables.",
+          "Le pétrole brut est un mélange complexe de nombreux hydrocarbures. Pour le valoriser, on le soumet à une distillation fractionnée dans une raffinerie — au Sénégal, la Société Africaine de Raffinage (SAR) située à Mbao (Dakar). Cette séparation, basée sur les différences de température d'ébullition, permet d'obtenir par ordre croissant de température : les gaz (butane, propane), l'essence, le kérosène (aviation), le gasoil (transports et centrales électriques), le fioul lourd et le bitume (routes).",
+          "Le Sénégal est entré dans une nouvelle ère énergétique avec l'exploitation des gisements offshore de pétrole de Sangomar (au large de Mbour/Dakar) et de gaz naturel de Grand Tortue Ahmeyim (GTA, à la frontière maritime Sénégal-Mauritanie) ainsi que Yakaar-Teranga. Le gaz naturel (riche en méthane $\\text{CH}_4$) est utilisé pour produire de l'électricité à moindre coût et développer l'industrie locale.",
+          "Sur le plan environnemental, la combustion massive des hydrocarbures libère d'importantes quantités de dioxyde de carbone ($\\text{CO}_2$), un gaz à effet de serre responsable du réchauffement climatique. D'où l'importance, au Sénégal comme ailleurs, de combiner l'exploitation responsable des hydrocarbures avec le développement des énergies renouvelables (centrales solaires de Bokhol, Malicounda, Kahone, et parc éolien de Taïba Ndiaye) et les gestes d'économie d'énergie."
         ],
         "encadres": [
           {
-            "type": "ATTENTION",
-            "titre": "Risque d'intoxication au monoxyde de carbone",
-            "contenu": "Ne jamais utiliser un appareil a combustion (rechaud, generateur) dans une piece confineé et sans aeration. Les flammes jaunes ou l'apparition de depots noirs de suie sur les ustensiles de cuisine signalent un danger imminent."
+            "type": "REGLE",
+            "titre": "Raffinage du pétrole brut (distillation fractionnée)",
+            "contenu": "La distillation fractionnée sépare les hydrocarbures du pétrole selon leur température d'ébullition : des plus légers en haut de la colonne (gaz butane, essence) aux plus lourds en bas (gasoil, fioul, bitume)."
           },
           {
-            "type": "REGLE",
-            "titre": "Equation d'une combustion incomplete",
-            "contenu": "Exemple pour le methane avec defaut de dioxygene : $$2CH_4 + 3O_2 \\rightarrow 2CO + 4H_2O$$ ou avec formation de carbone solide : $$CH_4 + O_2 \\rightarrow C + 2H_2O$$."
+            "type": "ATTENTION",
+            "titre": "Sécurité domestique avec le gaz butane",
+            "contenu": "Le gaz butane est plus lourd que l'air : en cas de fuite, il s'accumule au ras du sol. En cas d'odeur de gaz (due au mercaptan ajouté par sécurité), fermer immédiatement le robinet de la bouteille, ouvrir portes et fenêtres, et ne jamais allumer d'interrupteur ni d'allumette."
           }
         ],
         "formules": [
-          "2CH_4 + 3O_2 \\rightarrow 2CO + 4H_2O"
+          "V_{\\text{air}} = 5 \\times V(\\text{O}_2) \\quad (\\text{l'air contient } 20\\% \\text{ de } \\text{O}_2)"
         ]
       }
     ],
@@ -17629,164 +19603,301 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification et classification d'hydrocarbures",
-        "enonce": "On considere les especes chimiques suivantes : $C_4H_{10}$, $C_3H_6$, $C_2H_2$, $C_5H_{12}$. 1. Donner le nom de chacune de ces molecules. 2. A quelle famille d'hydrocarbures appartient chacune d'elles ?",
+        "titre": "Identification de familles d’hydrocarbures",
+        "enonce": "On considère les hydrocarbures de formules brutes suivantes : $\\text{C}_3\\text{H}_8$, $\\text{C}_2\\text{H}_4$, $\\text{C}_4\\text{H}_{10}$, $\\text{C}_2\\text{H}_2$, $\\text{C}_5\\text{H}_{10}$, $\\text{CH}_4$, $\\text{C}_3\\text{H}_4$.\n1. Classer ces molécules en alcanes, alcènes et alcynes en justifiant à l'aide des formules générales.\n2. Donner le nom des quatre molécules suivantes : $\\text{CH}_4$, $\\text{C}_3\\text{H}_8$, $\\text{C}_2\\text{H}_4$ et $\\text{C}_2\\text{H}_2$.\n3. Déterminer la formule brute et le nom de l'alcane possédant $4$ atomes de carbone.",
         "corrige_etapes": [
-          "Identifier la formule generale pour chaque compose.",
-          "$C_4H_{10}$ est de la forme $C_nH_{2n+2}$ avec $n=4$, il s'agit du butane (Alcane).",
-          "$C_3H_6$ est de la forme $C_nH_{2n}$ avec $n=3$, il s'agit du propene (Alcene).",
-          "$C_2H_2$ est de la forme $C_nH_{2n-2}$ avec $n=2$, il s'agit de l' acetylene (Alcyne).",
-          "$C_5H_{12}$ est de la forme $C_nH_{2n+2}$ avec $n=5$, il s'agit du pentane (Alcane)."
+          "1. Classement :\n- Alcanes ($\\text{C}_n\\text{H}_{2n+2}$) : $\\text{CH}_4$ ($n=1$), $\\text{C}_3\\text{H}_8$ ($n=3$), $\\text{C}_4\\text{H}_{10}$ ($n=4$).\n- Alcènes ($\\text{C}_n\\text{H}_{2n}$) : $\\text{C}_2\\text{H}_4$ ($n=2$), $\\text{C}_5\\text{H}_{10}$ ($n=5$).\n- Alcynes ($\\text{C}_n\\text{H}_{2n-2}$) : $\\text{C}_2\\text{H}_2$ ($n=2$), $\\text{C}_3\\text{H}_4$ ($n=3$).",
+          "2. Noms : $\\text{CH}_4$ : méthane ; $\\text{C}_3\\text{H}_8$ : propane ; $\\text{C}_2\\text{H}_4$ : éthène (ou éthylène) ; $\\text{C}_2\\text{H}_2$ : éthyne (ou acétylène).",
+          "3. Pour $n = 4$, un alcane a pour formule $\\text{C}_4\\text{H}_{2(4)+2} = \\text{C}_4\\text{H}_{10}$ : c'est le butane."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Combustion d'une bouteille de butane a Dakar",
-        "enonce": "Dans un foyer a Dakar, on utilise une bouteille de butane ($C_4H_{10}$). 1. Ecrire l'equation bilan de la combustion complete du butane. 2. Sachant qu'on brule 2 moles de butane, calculer le nombre de moles de dioxygene necessaire.",
+        "titre": "Combustion complète du propane",
+        "enonce": "On réalise la combustion complète de $V = 10\\,\\text{L}$ de propane ($\\text{C}_3\\text{H}_8$) dans le dioxygène.\nDonnées : volume molaire $V_m = 24\\,\\text{L/mol}$ ; l'air contient en volume $20\\%$ de dioxygène.\n1. Écrire l'équation bilan équilibrée de la combustion complète du propane.\n2. Calculer le volume de dioxygène $V(\\text{O}_2)$ nécessaire à cette combustion.\n3. En déduire le volume d'air $V_{\\text{air}}$ nécessaire.\n4. Calculer le volume de dioxyde de carbone $V(\\text{CO}_2)$ dégagé.",
         "corrige_etapes": [
-          "Ecrire l'equation non equilibree : $C_4H_{10} + O_2 \\rightarrow CO_2 + H_2O$.",
-          "Equilibrer l'equation : $2C_4H_{10} + 13O_2 \\rightarrow 8CO_2 + 10H_2O$.",
-          "D'apres les coefficients stoechiometriques, 2 moles de $C_4H_{10}$ reagissent exactement avec 13 moles de $O_2$.",
-          "Conclusion : Il faut 13 moles de dioxygene."
+          "1. Équation bilan équilibrée : $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\longrightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$.",
+          "2. Pour des gaz mesurés dans les mêmes conditions, les volumes sont proportionnels aux coefficients stœchiométriques : $V(\\text{O}_2) = 5 \\times V(\\text{C}_3\\text{H}_8) = 5 \\times 10 = 50\\,\\text{L}$.",
+          "3. Comme l'air contient $20\\%$ (soit $1/5$) de dioxygène : $V_{\\text{air}} = 5 \\times V(\\text{O}_2) = 5 \\times 50 = 250\\,\\text{L}$.",
+          "4. Volume de dioxyde de carbone dégagé : $V(\\text{CO}_2) = 3 \\times V(\\text{C}_3\\text{H}_8) = 3 \\times 10 = 30\\,\\text{L}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Analyse d'une combustion dans un local mal-aere",
-        "enonce": "Fatou prepare du attaya dans sa cuisine a Saint-Louis. La fenetre est fermee et le bruleur produit une flamme jaune avec des depot de suie noire sur la theiere. 1. Quel type de combustion se produit-il ? Justifier. 2. Quels sont les gaz toxiques potentiellement liberes dans la piece ? 3. Quel conseil de securite donneriez-vous a Fatou ?",
+        "titre": "Détermination de la formule d’un alcane par sa masse molaire",
+        "enonce": "Un alcane $A$ a une masse molaire moléculaire $M = 58\\,\\text{g/mol}$.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Rappeler la formule générale d'un alcane et exprimer sa masse molaire $M$ en fonction de $n$.\n2. Déterminer la valeur de $n$, la formule brute et le nom de l'alcane $A$.\n3. Écrire l'équation bilan de sa combustion complète.\n4. On brûle complètement une masse $m = 116\\,\\text{g}$ de cet alcane. Calculer le volume de dioxyde de carbone dégagé et la masse d'eau formée.",
         "corrige_etapes": [
-          "Il s'agit d'une combustion incomplete car la flamme est jaune et il y a formation de suie (carbone).",
-          "Les produits toxiques liberes sont le monoxyde de carbone ($CO$) et eventuellement des suies irritantes pour les voies respiratoires.",
-          "Conseil : Ouvrir immediatement la fenetre pour aerer la piece, nettoyer le bruleur du rechaud pour ameliorer l'entree d'air."
+          "1. Formule générale : $\\text{C}_n\\text{H}_{2n+2}$. Masse molaire : $M = 12n + 2n + 2 = 14n + 2$.",
+          "2. $14n + 2 = 58 \\Rightarrow 14n = 56 \\Rightarrow n = 4$. La formule brute est $\\text{C}_4\\text{H}_{10}$ : c'est le butane.",
+          "3. Équation bilan : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+          "4. Quantité de butane : $n(\\text{C}_4\\text{H}_{10}) = \\frac{116}{58} = 2\\,\\text{mol}$. D'après l'équation bilan :\n- $n(\\text{CO}_2) = 4 \\times n(\\text{C}_4\\text{H}_{10}) = 8\\,\\text{mol}$, soit $V(\\text{CO}_2) = 8 \\times 24 = 192\\,\\text{L}$.\n- $n(\\text{H}_2\\text{O}) = 5 \\times n(\\text{C}_4\\text{H}_{10}) = 10\\,\\text{mol}$. Avec $M(\\text{H}_2\\text{O}) = 18\\,\\text{g/mol}$, la masse d'eau vaut $m(\\text{H}_2\\text{O}) = 10 \\times 18 = 180\\,\\text{g}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Etude complete d'un alcane au BFEM",
-        "enonce": "Un alcane de formule brute $C_nHI_{2n+2}$ a une masse molaire moleculaire $M = 58\\text{ g/mol}$. On donne les masses molaires atomiques : $M(C) = 12\\text{ g/mol}$ et $M(H) = 1\\text{ g/mol}$. 1. Determiner la valeur de l'entier $n$. 2. En deduire la formule brute et le nom de cet alcane. 3. Ecrire l'equation de sa combustion complete. 4. Quel volume de dioxyde de carbone (en conditions normales) est libere par la combustion de 0,5 mole de cet alcane ?",
+        "type": "Approfondissement",
+        "titre": "Soudure au chalumeau oxyacétylénique dans un atelier à Thiès",
+        "enonce": "Un ferronnier à Thiès utilise un chalumeau fonctionnant à l'acétylène ($\\text{C}_2\\text{H}_2$) et au dioxygène pur. Pour souder un portail, il consomme une masse $m = 130\\,\\text{g}$ d'acétylène.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. À quelle famille d'hydrocarbures appartient l'acétylène ? Justifier.\n2. Écrire l'équation bilan de la combustion complète de l'acétylène.\n3. Calculer la quantité de matière d'acétylène brûlé.\n4. Calculer le volume de dioxygène consommé et la masse de dioxyde de carbone produite.",
         "corrige_etapes": [
-          "Exprimer la masse molaire en fonction de $n$ : $M = 12n + 1(2n+2) = 14n + 2$.",
-          "Resoudre l'equation $14n + 2 = 58 \\implies 14n = 56 \\implies n = 4$.",
-          "La formule brute est $C_4H_{10}$ (butane).",
-          "Equation : $2C_4H_{10} + 13O_2 \\rightarrow 8CO_2 + 10H_2O$.",
-          "D'apres l'equation, 2 moles de butane donnent 8 moles de $CO_2$ (soit 4 moles de $CO_2$ par mole de butane). Pour 0,5 mole de butane, on obtient $0,5 \\times 4 = 2$ moles de $CO_2$."
+          "1. L'acétylène ($\\text{C}_2\\text{H}_2$) vérifie la formule $\\text{C}_n\\text{H}_{2n-2}$ pour $n = 2$ : c'est un alcyne (hydrocarbure insaturé à triple liaison).",
+          "2. Équation bilan : $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
+          "3. Masse molaire : $M(\\text{C}_2\\text{H}_2) = 2 \\times 12 + 2 \\times 1 = 26\\,\\text{g/mol}$. Quantité : $n(\\text{C}_2\\text{H}_2) = \\frac{130}{26} = 5\\,\\text{mol}$.",
+          "4. Bilan molaire :\n- $n(\\text{O}_2) = \\frac{5}{2} \\times n(\\text{C}_2\\text{H}_2) = 2,5 \\times 5 = 12,5\\,\\text{mol}$, soit $V(\\text{O}_2) = 12,5 \\times 24 = 300\\,\\text{L}$.\n- $n(\\text{CO}_2) = 2 \\times n(\\text{C}_2\\text{H}_2) = 10\\,\\text{mol}$. Avec $M(\\text{CO}_2) = 44\\,\\text{g/mol}$, $m(\\text{CO}_2) = 10 \\times 44 = 440\\,\\text{g}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Bouteille de gaz butane domestique au Sénégal",
+        "enonce": "Une famille à Dakar utilise une bouteille de gaz butane ($\\text{C}_4\\text{H}_{10}$) de masse utile $m = 6\\,\\text{kg}$ pour la cuisine. La combustion est supposée complète.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. À quelle famille appartient le butane ? Quelle doit être la couleur de la flamme pour que la combustion soit complète ?\n2. Écrire l'équation bilan de la combustion complète du butane.\n3. Calculer la quantité de matière de butane contenue dans $580\\,\\text{g}$ de gaz (consommation de quelques jours).\n4. Calculer pour ces $580\\,\\text{g}$ de butane brûlés :\n   a) le volume de dioxygène consommé et le volume d'air correspondant ;\n   b) la masse de dioxyde de carbone ($\\text{CO}_2$) rejetée dans l'atmosphère.\n5. Un jour, le fond de la marmite devient noir et la flamme devient jaune. Expliquer ce phénomène et nommer le gaz très toxique susceptible de se former.",
+        "corrige_etapes": [
+          "1. Le butane ($\\text{C}_4\\text{H}_{10}$) est un alcane ($\\text{C}_n\\text{H}_{2n+2}$ avec $n=4$). Pour une combustion complète, la flamme doit être bleue.",
+          "2. Équation bilan : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+          "3. Masse molaire : $M(\\text{C}_4\\text{H}_{10}) = 4 \\times 12 + 10 \\times 1 = 58\\,\\text{g/mol}$. Quantité : $n(\\text{C}_4\\text{H}_{10}) = \\frac{580}{58} = 10\\,\\text{mol}$.",
+          "4. a) $n(\\text{O}_2) = \\frac{13}{2} \\times 10 = 65\\,\\text{mol}$. Volume de dioxygène : $V(\\text{O}_2) = 65 \\times 24 = 1560\\,\\text{L}$. Volume d'air : $V_{\\text{air}} = 5 \\times 1560 = 7800\\,\\text{L}$ (soit $7,8\\,\\text{m}^3$).",
+          "4. b) $n(\\text{CO}_2) = 4 \\times 10 = 40\\,\\text{mol}$. Masse de $\\text{CO}_2$ ($M = 44\\,\\text{g/mol}$) : $m(\\text{CO}_2) = 40 \\times 44 = 1760\\,\\text{g} = 1,76\\,\\text{kg}$.",
+          "5. La flamme jaune et le dépôt noir (suie de carbone $\\text{C}$) indiquent une combustion incomplète due à un manque de dioxygène (brûleur encrassé ou cuisine mal aérée). Le gaz très toxique qui se forme est le monoxyde de carbone ($\\text{CO}$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Identification d’un alcane par sa combustion complète",
+        "enonce": "La combustion complète de $0,5\\,\\text{mol}$ d'un alcane $A$ de formule $\\text{C}_n\\text{H}_{2n+2}$ dans le dioxygène produit $36\\,\\text{L}$ de dioxyde de carbone ($\\text{CO}_2$), volume mesuré dans des conditions où $V_m = 24\\,\\text{L/mol}$.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Écrire l'équation bilan générale de la combustion complète d'un alcane $\\text{C}_n\\text{H}_{2n+2}$ en fonction de $n$.\n2. Calculer la quantité de matière de dioxyde de carbone produite.\n3. En utilisant l'équation bilan, montrer que $n = 3$. En déduire la formule brute et le nom de l'alcane $A$.\n4. Calculer la masse d'alcane $A$ brûlée ainsi que la masse d'eau formée lors de cette combustion.",
+        "corrige_etapes": [
+          "1. Équation bilan générale : $\\text{C}_n\\text{H}_{2n+2} + \\frac{3n+1}{2}\\text{O}_2 \\longrightarrow n\\text{CO}_2 + (n+1)\\text{H}_2\\text{O}$.",
+          "2. Quantité de dioxyde de carbone produite : $n(\\text{CO}_2) = \\frac{V(\\text{CO}_2)}{V_m} = \\frac{36}{24} = 1,5\\,\\text{mol}$.",
+          "3. D'après l'équation bilan, $1\\,\\text{mol}$ d'alcane donne $n\\,\\text{mol}$ de $\\text{CO}_2$, donc $n(\\text{CO}_2) = n \\times n(\\text{alcane}) \\Rightarrow 1,5 = n \\times 0,5 \\Rightarrow n = \\frac{1,5}{0,5} = 3$. Formule brute : $\\text{C}_3\\text{H}_8$ (propane).",
+          "4. Masse molaire du propane : $M(\\text{C}_3\\text{H}_8) = 3 \\times 12 + 8 \\times 1 = 44\\,\\text{g/mol}$. Masse brûlée : $m = 0,5 \\times 44 = 22\\,\\text{g}$.",
+          "5. Quantité d'eau formée : $n(\\text{H}_2\\text{O}) = (n+1) \\times 0,5 = 4 \\times 0,5 = 2\\,\\text{mol}$. Masse d'eau ($M = 18\\,\\text{g/mol}$) : $m(\\text{H}_2\\text{O}) = 2 \\times 18 = 36\\,\\text{g}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la formule generale des alcanes ?",
+        "question": "Quelle est la formule générale des alcanes ?",
         "options": [
-          "C_n H_{2n}",
-          "C_n H_{2n+2}",
-          "C_n H_{2n-2}",
-          "C_n H_{n+2}"
+          "$\\text{C}_n\\text{H}_{2n}$",
+          "$\\text{C}_n\\text{H}_{2n+2}$",
+          "$\\text{C}_n\\text{H}_{2n-2}$",
+          "$\\text{C}_n\\text{H}_n$"
         ],
         "correctIndex": 1,
-        "explanation": "Les alcanes sont des hydrocarbures satures dont la formule generale est C_n H_{2n+2}."
+        "explanation": "Les alcanes sont des hydrocarbures saturés de formule générale $\\text{C}_n\\text{H}_{2n+2}$."
       },
       {
-        "question": "Quel est le nom de l'alcane possedant un seul atome de carbone ?",
+        "question": "Quelle est la formule brute du butane ?",
         "options": [
-          "Ethane",
-          "Propane",
-          "Methane",
-          "Butane"
+          "$\\text{CH}_4$",
+          "$\\text{C}_2\\text{H}_6$",
+          "$\\text{C}_3\\text{H}_8$",
+          "$\\text{C}_4\\text{H}_{10}$"
         ],
-        "correctIndex": 2,
-        "explanation": "Pour n=1, l'alcane est le methane de formule CH_4."
+        "correctIndex": 3,
+        "explanation": "Le butane est l'alcane à $4$ atomes de carbone : $\\text{C}_4\\text{H}_{2(4)+2} = \\text{C}_4\\text{H}_{10}$."
       },
       {
-        "question": "Quels sont les produits d'une combustion complete d'un hydrocarbure ?",
+        "question": "À quelle famille appartient l'éthylène ($\\text{C}_2\\text{H}_4$) ?",
         "options": [
-          "Monoxyde de carbone et eau",
-          "Carbone et dioxyde de carbone",
-          "Dioxyde de carbone et eau",
-          "Carbone et monoxyde de carbone"
-        ],
-        "correctIndex": 2,
-        "explanation": "Une combustion complete produit exclusivement du dioxyde de carbone (CO_2) et de l'eau (H_2O)."
-      },
-      {
-        "question": "Pourquoi la combustion incomplete est-elle dangereuse ?",
-        "options": [
-          "Elle produit trop de chaleur",
-          "Elle libere du monoxyde de carbone (CO) toxique",
-          "Elle consomme trop de dioxygene",
-          "Elle eteint immediatement le feu"
+          "Les alcanes",
+          "Les alcènes",
+          "Les alcynes",
+          "Les alcools"
         ],
         "correctIndex": 1,
-        "explanation": "Le monoxyde de carbone est un gaz mortel qui se fixe sur l'hemoglobine du sang."
+        "explanation": "$\\text{C}_2\\text{H}_4$ suit la formule $\\text{C}_n\\text{H}_{2n}$ (avec une double liaison $\\text{C}=\\text{C}$) : c'est un alcène."
       },
       {
-        "question": "Quelle est la couleur caracteristique d'une flamme de combustion incomplete ?",
+        "question": "Quelle est la formule brute de l'acétylène (éthyne), utilisé dans les chalumeaux ?",
         "options": [
+          "$\\text{C}_2\\text{H}_6$",
+          "$\\text{C}_2\\text{H}_4$",
+          "$\\text{C}_2\\text{H}_2$",
+          "$\\text{CH}_4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'acétylène est le premier alcyne ($\\text{C}_n\\text{H}_{2n-2}$ pour $n = 2$), de formule $\\text{C}_2\\text{H}_2$."
+      },
+      {
+        "question": "Combien de liaisons covalentes forme toujours un atome de carbone dans un hydrocarbure ?",
+        "options": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$4$"
+        ],
+        "correctIndex": 3,
+        "explanation": "L'atome de carbone est tétravalent : il établit toujours $4$ liaisons covalentes."
+      },
+      {
+        "question": "Quelle est la couleur de la flamme lors d'une combustion complète d'un hydrocarbure ?",
+        "options": [
+          "Jaune fuligineuse",
           "Bleue",
-          "Transparente",
-          "Jaune",
-          "Verte"
-        ],
-        "correctIndex": 2,
-        "explanation": "La flamme jaune temoigne d'un manque de dioxygene et d'une combustion incomplete."
-      },
-      {
-        "question": "Quel compose est un alcene ?",
-        "options": [
-          "C_2H_6",
-          "C_2H_4",
-          "C_2H_2",
-          "CH_4"
+          "Verte",
+          "Rouge sombre"
         ],
         "correctIndex": 1,
-        "explanation": "L'ethylene C_2H_4 respecte la formule generale C_n H_{2n} des alcenes."
+        "explanation": "En présence d'un excès de dioxygène, la combustion complète donne une flamme bleue et chaude."
+      },
+      {
+        "question": "Quels sont les deux seuls produits de la combustion complète d'un hydrocarbure ?",
+        "options": [
+          "$\\text{CO}$ et $\\text{H}_2\\text{O}$",
+          "$\\text{CO}_2$ et $\\text{H}_2\\text{O}$",
+          "$\\text{C}$ et $\\text{H}_2\\text{O}$",
+          "$\\text{CO}_2$ et $\\text{H}_2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La combustion complète de tout hydrocarbure produit uniquement du dioxyde de carbone ($\\text{CO}_2$) et de l'eau ($\\text{H}_2\\text{O}$)."
+      },
+      {
+        "question": "Quel gaz incolore, inodore et mortel se forme lors d'une combustion incomplète ?",
+        "options": [
+          "Le dioxygène ($\\text{O}_2$)",
+          "Le monoxyde de carbone ($\\text{CO}$)",
+          "Le diazote ($\\text{N}_2$)",
+          "Le méthane ($\\text{CH}_4$)"
+        ],
+        "correctIndex": 1,
+        "explanation": "En manque de dioxygène, la combustion incomplète produit du carbone (suie) et du monoxyde de carbone ($\\text{CO}$), gaz très toxique."
+      },
+      {
+        "question": "Dans l'équation équilibrée de la combustion complète du butane : $2\\text{C}_4\\text{H}_{10} + a\\text{O}_2 \\to 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$, que vaut $a$ ?",
+        "options": [
+          "$8$",
+          "$10$",
+          "$13$",
+          "$26$"
+        ],
+        "correctIndex": 2,
+        "explanation": "À droite, il y a $8 \\times 2 + 10 \\times 1 = 26$ atomes d'oxygène, soit $13$ molécules de $\\text{O}_2$ ($a = 13$)."
+      },
+      {
+        "question": "Un alcane a une masse molaire de $44\\,\\text{g/mol}$. De quel alcane s'agit-il ?",
+        "options": [
+          "Méthane ($\\text{CH}_4$)",
+          "Éthane ($\\text{C}_2\\text{H}_6$)",
+          "Propane ($\\text{C}_3\\text{H}_8$)",
+          "Butane ($\\text{C}_4\\text{H}_{10}$)"
+        ],
+        "correctIndex": 2,
+        "explanation": "$14n + 2 = 44 \\Rightarrow 14n = 42 \\Rightarrow n = 3$, soit le propane $\\text{C}_3\\text{H}_8$."
+      },
+      {
+        "question": "Quel procédé permet de séparer les différents hydrocarbures du pétrole brut à la raffinerie SAR de Mbao ?",
+        "options": [
+          "La filtration",
+          "La distillation fractionnée",
+          "La décantation simple",
+          "Le dosage"
+        ],
+        "correctIndex": 1,
+        "explanation": "La distillation fractionnée sépare les constituants du pétrole brut selon leurs températures d'ébullition."
+      },
+      {
+        "question": "Sachant que l'air contient $20\\%$ de dioxygène, quel volume d'air faut-il pour apporter $40\\,\\text{L}$ de dioxygène ?",
+        "options": [
+          "$8\\,\\text{L}$",
+          "$80\\,\\text{L}$",
+          "$200\\,\\text{L}$",
+          "$400\\,\\text{L}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$V_{\\text{air}} = 5 \\times V(\\text{O}_2) = 5 \\times 40 = 200\\,\\text{L}$."
       }
     ],
     "fiche_memo": [
-      "Un hydrocarbure ne contient que des atomes de carbone (C) et d'hydrogene (H).",
-      "Alcanes (C_n H_{2n+2}) : liaisons simples ; Alcenes (C_n H_{2n}) : une double liaison ; Alcynes (C_n H_{2n-2}) : une triple liaison.",
-      "Combustion complete : necessite un exces de dioxygene, flamme bleue, produits = CO_2 + H_2O.",
-      "Combustion incomplete : defaut de dioxygene, flamme jaune, produits = C (suie) + CO + H_2O.",
-      "Le monoxyde de carbone (CO) est un gaz inodore, insipide et extremement toxique.",
-      "Toujours verifier l'egalite du nombre d'atomes de chaque element chimique lors de l'equilibrage d'une equation."
+      "Un hydrocarbure ne contient que du carbone ($\\text{C}$, $4$ liaisons) et de l’hydrogène ($\\text{H}$, $1$ liaison) : formule $\\text{C}_x\\text{H}_y$.",
+      "Alcanes (saturés, liaisons simples) : $\\text{C}_n\\text{H}_{2n+2}$, masse molaire $M = 14n + 2$ ($\\text{CH}_4$, $\\text{C}_2\\text{H}_6$, $\\text{C}_3\\text{H}_8$, $\\text{C}_4\\text{H}_{10}$).",
+      "Alcènes (1 double liaison $\\text{C}=\\text{C}$) : $\\text{C}_n\\text{H}_{2n}$, $M = 14n$ (ex. éthylène $\\text{C}_2\\text{H}_4$).",
+      "Alcynes (1 triple liaison $\\text{C}\\equiv\\text{C}$) : $\\text{C}_n\\text{H}_{2n-2}$, $M = 14n - 2$ (ex. acétylène $\\text{C}_2\\text{H}_2$).",
+      "Combustion complète (excès de $\\text{O}_2$, flamme bleue) : produit uniquement $\\text{CO}_2$ (trouble l’eau de chaux) et $\\text{H}_2\\text{O}$.",
+      "Équations clés : $\\text{CH}_4 + 2\\text{O}_2 \\to \\text{CO}_2 + 2\\text{H}_2\\text{O}$ ; $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\to 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$ ; $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\to 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+      "Combustion incomplète (manque de $\\text{O}_2$, flamme jaune fuligineuse) : forme de la suie ($\\text{C}$) et du monoxyde de carbone ($\\text{CO}$) mortel.",
+      "Volume d’air nécessaire : $V_{\\text{air}} = 5 \\times V(\\text{O}_2)$ car l’air contient $20\\%$ de dioxygène."
     ],
     "lexique": [
       {
         "terme": "Hydrocarbure",
-        "definition": "Compose organique forme exclusivement d'atomes de carbone et d'hydrogene."
+        "definition": "Composé organique constitué uniquement d'atomes de carbone et d'hydrogène ($\\text{C}_x\\text{H}_y$)."
       },
       {
         "terme": "Alcane",
-        "definition": "Hydrocarbure sature ne comportant que des liaisons simples carbone-carbone."
+        "definition": "Hydrocarbure saturé ne comportant que des liaisons simples carbone-carbone, de formule $\\text{C}_n\\text{H}_{2n+2}$."
       },
       {
-        "terme": "Combustion",
-        "definition": "Reaction chimique exothermique d'oxydation d'un combustible par un comburant."
+        "terme": "Alcène",
+        "definition": "Hydrocarbure insaturé comportant une double liaison carbone-carbone ($\\text{C}=\\text{C}$), de formule $\\text{C}_n\\text{H}_{2n}$."
       },
       {
-        "terme": "Monoxyde de carbone",
-        "definition": "Gaz toxique (CO) issu des combustions incompletes, empechant l'oxygénation du sang."
+        "terme": "Alcyne",
+        "definition": "Hydrocarbure insaturé comportant une triple liaison carbone-carbone ($\\text{C}\\equiv\\text{C}$), de formule $\\text{C}_n\\text{H}_{2n-2}$."
       },
       {
-        "terme": "Stoechiometrie",
-        "definition": "Etude des proportions quantitatives des reactifs et des produits dans une reaction chimique."
+        "terme": "Isomères",
+        "definition": "Molécules ayant la même formule brute mais des formules développées (arrangements des atomes) différentes."
       },
       {
-        "terme": "Alcene",
-        "definition": "Hydrocarbure insature possedant une double liaison carbone-carbone."
+        "terme": "Combustion complète",
+        "definition": "Combustion d'un hydrocarbure dans un excès de dioxygène, à flamme bleue, produisant uniquement $\\text{CO}_2$ et $\\text{H}_2\\text{O}$."
+      },
+      {
+        "terme": "Combustion incomplète",
+        "definition": "Combustion en défaut de dioxygène, à flamme jaune fuligineuse, produisant du carbone ($\\text{C}$) et du monoxyde de carbone ($\\text{CO}$) toxique."
+      },
+      {
+        "terme": "Distillation fractionnée",
+        "definition": "Technique de raffinage permettant de séparer les hydrocarbures du pétrole brut selon leurs températures d'ébullition."
+      },
+      {
+        "terme": "Gaz à effet de serre",
+        "definition": "Gaz (tel que $\\text{CO}_2$ ou $\\text{CH}_4$) retenant la chaleur dans l'atmosphère et contribuant au réchauffement climatique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Familles",
+        "front": "Quelles sont les formules générales des alcanes, alcènes et alcynes ?",
+        "back": "Alcanes : $\\text{C}_n\\text{H}_{2n+2}$ ; Alcènes : $\\text{C}_n\\text{H}_{2n}$ ; Alcynes : $\\text{C}_n\\text{H}_{2n-2}$."
+      },
+      {
+        "tag": "Nomenclature",
+        "front": "Citer les quatre premiers alcanes et leurs formules brutes.",
+        "back": "Méthane ($\\text{CH}_4$), éthane ($\\text{C}_2\\text{H}_6$), propane ($\\text{C}_3\\text{H}_8$), butane ($\\text{C}_4\\text{H}_{10}$)."
+      },
+      {
+        "tag": "Insaturés",
+        "front": "Quelles sont les formules de l'éthylène et de l'acétylène ?",
+        "back": "Éthylène (éthène) : $\\text{C}_2\\text{H}_4$ (double liaison) ; Acétylène (éthyne) : $\\text{C}_2\\text{H}_2$ (triple liaison)."
+      },
+      {
+        "tag": "Combustion",
+        "front": "Écrire l'équation bilan de la combustion complète du butane.",
+        "back": "$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$."
+      },
+      {
+        "tag": "Sécurité",
+        "front": "Comment reconnaît-on une combustion incomplète et quel est son principal danger ?",
+        "back": "Flamme jaune fuligineuse qui noircit les marmites. Danger : formation de monoxyde de carbone ($\\text{CO}$), gaz inodore et mortel."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on le volume d’air à partir du volume de dioxygène ?",
+        "back": "$V_{\\text{air}} = 5 \\times V(\\text{O}_2)$ car l'air contient environ $20\\%$ (soit $1/5$) de dioxygène."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 5 : Chimie",
-    "resume_court": "Etude des familles d'hydrocarbures (alcanes, alcenes, alcynes), de leurs formules generales et analyse detaillee des combustions completes et incompletes avec leurs impacts securitaires."
+    }
   },
   {
     "id": "3eme-svt-01-systeme-nerveux",

@@ -1,100 +1,165 @@
 {
   "id": "3eme-pc-04-travail-puissance",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 4,
   "titre_chapitre": "P4. Travail et puissance mécaniques",
   "duree_heures": 4,
+  "partie": "Partie 2 : Physique — Mécanique",
+  "resume_court": "Définition et calcul du travail mécanique d’une force constante en translation ($W = F \\cdot L$), travail moteur, résistant ou nul, travail du poids ($W(\\vec{P}) = \\pm mgh$), travail en rotation (treuil, poulie) et puissance mécanique ($\\mathcal{P} = W/t = F \\cdot v$).",
   "objectifs_pedagogiques": [
-    "Calculer le travail d'une force constante colinéaire au déplacement W = F \\times d",
-    "Calculer le travail du poids d'un corps W = \\pm m \\cdot g \\cdot h",
-    "Distinguer travail moteur, travail résistant et travail nul",
-    "Calculer une puissance mécanique P = \\frac{W}{t} ou P = F \\times v",
-    "Résoudre des problèmes de mécanique ancrés dans le contexte quotidien sénégalais"
+    "Calculer le travail mécanique $W = F \\cdot L$ d’une force constante colinéaire au déplacement et distinguer travail moteur, travail résistant et travail nul.",
+    "Calculer le travail du poids $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ et justifier son indépendance vis-à-vis du chemin suivi.",
+    "Calculer le travail d’une force de moment constant au cours d’un mouvement de rotation (treuil, manivelle, poulie).",
+    "Définir et calculer la puissance mécanique en translation ($\\mathcal{P} = \\frac{W}{t} = F \\cdot v$) et en rotation ($\\mathcal{P} = \\mathcal{M} \\cdot \\omega$).",
+    "Maîtriser les conversions d’unités de travail ($\\text{J}$, $\\text{kJ}$, $\\text{Wh}$, $\\text{kWh}$) et de puissance ($\\text{W}$, $\\text{kW}$, $\\text{MW}$, cheval-vapeur $\\text{ch}$)."
   ],
   "prerequis": [
-    "Notion de force et caractérisation d'une force (point d'application, direction, sens, intensité)",
-    "Unités du système international et conversions (masses en kg, distances en m)",
-    "Calcul algébrique de base et manipulation des formules"
+    "Notion de force, poids $P = m \\cdot g$ et représentation vectorielle d’une force.",
+    "Vitesse moyenne et uniforme $v = \\frac{d}{t}$ et conversion entre $\\text{km/h}$ et $\\text{m/s}$.",
+    "Périmètre d’un cercle ($2\\pi R$) et trigonométrie élémentaire dans le triangle rectangle ($\\sin \\alpha = h / L$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un porteur tient une valise immobile à bout de bras pendant 3 minutes. Quel est le travail mécanique de la force qu’il exerce ?",
+      "options": [
+        "Très grand car il se fatigue",
+        "Nul ($W = 0\\text{ J}$) car il n’y a aucun déplacement",
+        "Égal au poids multiplié par 3 minutes",
+        "Toujours négatif"
+      ],
+      "correctIndex": 1,
+      "explanation": "En physique, une force ne travaille que si son point d’application se déplace ($L \\neq 0$). Si la valise reste immobile, $W = 0\\text{ J}$."
+    },
+    {
+      "question": "Quelle est l’unité légale du travail mécanique (et de l’énergie) dans le Système International ?",
+      "options": [
+        "Le newton ($\\text{N}$)",
+        "Le watt ($\\text{W}$)",
+        "Le joule ($\\text{J}$)",
+        "Le mètre par seconde ($\\text{m/s}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le travail mécanique est un transfert d’énergie ; son unité légale est le joule ($\\text{J}$), avec $1\\text{ J} = 1\\text{ N} \\cdot \\text{m}$."
+    },
+    {
+      "question": "Comment convertit-on une vitesse exprimée en $\\text{km/h}$ en $\\text{m/s}$ ?",
+      "options": [
+        "En multipliant par $3,6$",
+        "En divisant par $3,6$",
+        "En divisant par $60$",
+        "En multipliant par $1000$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque $1\\text{ km} = 1000\\text{ m}$ et $1\\text{ h} = 3600\\text{ s}$, on divise la vitesse en $\\text{km/h}$ par $3,6$ pour l’obtenir en $\\text{m/s}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Travail d'une force constante",
+      "titre": "1. Travail mécanique d’une force constante en translation",
       "explication_complete": [
-        "En physique, le terme travail possède une acception scientifique très précise qui diffère du sens usuel. Lorsqu'un objet se déplace sous l'action d'une force, cette dernière fournit un travail mécanique si son point d'application se déplace dans la direction de la force. Pour un solide en translation rectiligne soumis à une force constante, c'est-à-dire dont l'intensité, la direction et le sens ne varient pas au cours du mouvement, le calcul du travail est direct.",
-        "Considérons un corps qui se déplace en ligne droite d'un point $A$ vers un point $B$. Le vecteur déplacement est noté $\\vec{AB}$ et sa valeur algébrique ou norme est la distance $d = AB$ exprimée en mètres ($m$). Si le corps est soumis à une force constante $\\vec{F}$ dont la droite d'action est strictement colinéaire au déplacement et orientée dans le même sens, le travail $W_{AB}(\\vec{F})$ de cette force est défini par le produit de l'intensité de la force par la distance parcourue.",
-        "Selon le signe de ce travail, on distingue trois situations fondamentales en mécanique. Lorsque la force favorise le mouvement, le travail est positif ($W > 0$) : on dit qu'il est moteur. Lorsque la force s'oppose au mouvement (par exemple les forces de frottement), le travail est négatif ($W < 0$) : il est résistant. Enfin, si la force est perpendiculaire au déplacement, son travail est nul ($W = 0$) car elle ne contribue ni à avancer ni à freiner le système."
+        "En physique, une force $\\vec{F}$ effectue un travail mécanique lorsqu’elle provoque ou accompagne le déplacement de son point d’application d’un point $A$ à un point $B$ sur une distance $L = AB$. Contrairement au langage courant, un effort musculaire sans déplacement (tenir une charge immobile ou pousser un mur qui ne bouge pas) correspond à un travail mécanique rigoureusement nul.",
+        "Considérons une force constante $\\vec{F}$ (même direction, même sens, même intensité $F$) agissant sur un solide en translation rectiligne de longueur $L = AB$. Lorsque la force $\\vec{F}$ est colinéaire au déplacement (même direction) et de même sens que le mouvement, elle favorise le déplacement : son travail est dit moteur et est compté positivement : $W(\\vec{F}) = +F \\cdot L$. Par exemple, la force de traction d’un cheval tirant une charrette à Louga effectue un travail moteur.",
+        "Lorsque la force constante $\\vec{F}$ est colinéaire au déplacement mais de sens opposé au mouvement, elle s’oppose au déplacement : son travail est dit résistant et est compté négativement : $W(\\vec{F}) = -F \\cdot L$. C’est le cas des forces de frottement d’une route ou de l’air sur un véhicule, ou encore de la force de freinage. Enfin, lorsque la force $\\vec{F}$ est perpendiculaire à la direction du déplacement (comme la réaction normale $\\vec{R}_N$ d’une route horizontale ou le poids $\\vec{P}$ lors d’un trajet horizontal), son travail est nul : $W(\\vec{F}) = 0\\text{ J}$.",
+        "Dans le Système International (SI), le travail $W$ s’exprime en joules ($\\text{J}$), la force $F$ en newtons ($\\text{N}$) et la longueur du déplacement $L$ en mètres ($\\text{m}$). Un joule correspond au travail effectué par une force constante de $1\\text{ N}$ dont le point d’application se déplace de $1\\text{ m}$ dans sa propre direction ($1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$). On utilise souvent des multiples : le kilojoule ($1\\text{ kJ} = 10^3\\text{ J}$) et le mégajoule ($1\\text{ MJ} = 10^6\\text{ J}$)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Expression du travail d'une force constante colinéaire",
-          "contenu": "Le travail $W_{AB}(\\vec{F})$ d'une force constante $\\vec{F}$ colinéaire au déplacement de $A$ vers $B$ s'exprime par la relation : $$W_{AB}(\\vec{F}) = F \\times d$$ où $F$ représente l'intensité de la force en newtons ($N$), $d$ la distance parcourue en mètres ($m$), et $W$ le travail exprimé en joules ($J$).",
-          "conclusion": "Dans le Système International (SI), l'unité du travail mécanique est le joule, de symbole $J$, en hommage au physicien James Prescott Joule."
+          "titre": "Signe et formule du travail en translation rectiligne",
+          "contenu": "Pour une force constante $\\vec{F}$ lors d’un déplacement rectiligne de longueur $L$ : 1. Force dans le sens du mouvement (travail moteur) : $$W(\\vec{F}) = +F \\cdot L > 0$$ 2. Force en sens opposé au mouvement (travail résistant) : $$W(\\vec{F}) = -F \\cdot L < 0$$ 3. Force perpendiculaire au mouvement : $$W(\\vec{F}) = 0\\text{ J}$$ Unités SI : $F$ en $\\text{N}$, $L$ en $\\text{m}$, $W$ en $\\text{J}$."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Traction d'une caisse de mangues au marché de Tilène à Ziguinchor",
-          "contenu": "Un marchand exerce une force horizontale constante d'intensité $F = 40\\text{ N}$ pour déplacer une caisse de mangues sur une distance rectiligne $d = 5\\text{ m}$ sur le sol horizontal. Calculer le travail fourni par cette force.",
-          "conclusion": "On applique la relation du travail d'une force constante : $$W = F \\times d = 40 \\times 5 = 200\\text{ J}$$ Le travail fourni par la force de traction est de $200\\text{ J}$. Il s'agit d'un travail moteur."
+          "titre": "Travail moteur et travail résistant sur une charrette",
+          "contenu": "Un charretier tire une charrette sur une route horizontale longue de $L = 250\\text{ m}$ avec une force horizontale constante $F = 180\\text{ N}$. Les frottements horizontaux s’opposent au mouvement avec une intensité $f = 50\\text{ N}$. Calculer le travail de $\\vec{F}$, celui de $\\vec{f}$ et celui du poids $\\vec{P}$.",
+          "conclusion": "Travail moteur de $\\vec{F}$ : $W(\\vec{F}) = +F \\cdot L = 180 \\times 250 = +45\\,000\\text{ J} = +45\\text{ kJ}$. Travail résistant de $\\vec{f}$ : $W(\\vec{f}) = -f \\cdot L = -50 \\times 250 = -12\\,500\\text{ J} = -12,5\\text{ kJ}$. Travail du poids $\\vec{P}$ : le déplacement étant horizontal et $\\vec{P}$ vertical ($\\vec{P} \\perp \\vec{AB}$), $W(\\vec{P}) = 0\\text{ J}$."
         }
       ],
       "formules": [
-        "W_{AB}(\\vec{F}) = F \\times d",
-        "[W] = [F] \\times [d] = \\text{N} \\cdot \\text{m} = \\text{J}"
+        "W(\\vec{F}) = F \\cdot L \\quad (\\text{moteur})",
+        "W(\\vec{F}) = -F \\cdot L \\quad (\\text{résistant})",
+        "W(\\vec{F}) = 0 \\quad (\\vec{F} \\perp \\text{déplacement})"
       ]
     },
     {
-      "titre": "2. Travail du poids d'un corps",
+      "titre": "2. Travail du poids d’un corps",
       "explication_complete": [
-        "Le poids d'un corps est la force gravitationnelle exercée par la Terre sur ce corps au voisinage de sa surface. Sa valeur est donnée par la formule $P = m \\times g$, où $m$ est la masse du corps en kilogrammes ($kg$) et $g$ l'intensité de la pesanteur, généralement prise égale à $9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$ au Sénégal. Le poids est une force verticale, dirigée toujours vers le centre de la Terre.",
-        "Lorsque le corps se déplace, son altitude varie. Le travail du poids ne dépend que de la variation de la hauteur entre le point de départ et le point d'arrivée, et non de la trajectoire suivie. C'est une propriété remarquable des forces conservatives. Soit un corps de masse $m$ qui passe d'une altitude initiale $z_A$ à une altitude finale $z_B$.",
-        "Si le corps descend, la hauteur diminue ($h = z_A - z_B > 0$), le poids aide le mouvement : le travail est moteur et s'écrit $W = +m \\cdot g \\cdot h$. Si le corps monte, la hauteur augmente ($z_B > z_A$), le poids s'oppose au mouvement : le travail est résistant et s'écrit $W = -m \\cdot g \\cdot h$. Si le déplacement se fait à altitude constante, le travail du poids est strictement nul."
+        "Le poids $\\vec{P}$ d’un corps de masse $m$ est une force constante (verticale, dirigée vers le bas, d’intensité $P = m \\cdot g$). Lorsqu’un corps se déplace d’un point de départ $A$ (d’altitude $z_A$) à un point d’arrivée $B$ (d’altitude $z_B$), on note $h = |z_A - z_B|$ la dénivellation (différence d’altitude verticale entre le départ et l’arrivée).",
+        "Une propriété fondamentale du poids est que son travail ne dépend pas du chemin suivi (ligne droite, escalier, rampe inclinée ou virages en lacets), mais uniquement de la masse $m$ du corps, de l’intensité de la pesanteur $g$ et de la dénivellation verticale $h$ entre le point de départ et le point d’arrivée.",
+        "Lorsque le corps descend (le point d’arrivée est plus bas que le point de départ), le poids aide le mouvement : son travail est moteur (positif) et vaut $W(\\vec{P}) = +P \\cdot h = +m \\cdot g \\cdot h$. Lorsque le corps monte (comme un élève qui grimpe un escalier ou un seau d’eau tiré d’un puits), le poids s’oppose au mouvement : son travail est résistant (négatif) et vaut $W(\\vec{P}) = -P \\cdot h = -m \\cdot g \\cdot h$. Enfin, sur un trajet horizontal ($h = 0$), le travail du poids est nul.",
+        "Sur un plan incliné de longueur $L$ faisant un angle $\\alpha$ avec l’horizontale, la dénivellation verticale $h$ est reliée à la longueur $L$ par la relation trigonométrique $h = L \\cdot \\sin \\alpha$. Par conséquent, le travail du poids le long du plan incliné s’écrit $W(\\vec{P}) = \\pm m \\cdot g \\cdot L \\cdot \\sin \\alpha$. Par exemple, si un camion monte une côte de $L = 200\\text{ m}$ inclinée à $30^{\\circ}$ ($\\sin 30^{\\circ} = 0,5$), son altitude augmente de $h = 200 \\times 0,5 = 100\\text{ m}$."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Expression générale du travail du poids",
-          "contenu": "Le travail du poids d'un corps de masse $m$ lors d'un déplacement vertical ou incliné entre deux niveaux séparés par une hauteur $h$ est donné par l'expression algébrique : $$W_{AB}(\\vec{P}) = \\pm m \\cdot g \\cdot h$$ Avec $m$ en kg, $g$ en N/kg et $h$ en mètres.",
-          "conclusion": "Le signe est positif ($+$) si le corps descend (travail moteur) et négatif ($-$) si le corps monte (travail résistant)."
+          "titre": "Travail du poids et indépendance du chemin suivi",
+          "contenu": "Le travail du poids d’un corps de masse $m$ entre deux points de dénivellation verticale $h$ ne dépend pas du chemin suivi : $$W(\\vec{P}) = +m \\cdot g \\cdot h \\quad (\\text{descente, moteur})$$ $$W(\\vec{P}) = -m \\cdot g \\cdot h \\quad (\\text{montée, résistant})$$ Sur un plan incliné de longueur $L$ et d’angle $\\alpha$ : $h = L \\cdot \\sin \\alpha$."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège classique sur la trajectoire",
-          "contenu": "Le travail du poids ne dépend en aucun cas de la forme de la trajectoire (plan incliné, escalier, chute libre). Seule compte la dénivellation verticale $h$ entre le point de départ et le point d'arrivée.",
-          "conclusion": "Ne jamais multiplier le poids par la longueur de la pente si celle-ci n'est pas verticale ; il faut bien utiliser la hauteur $h = l \\times \\sin(\\alpha)$ ou lue directement."
+          "titre": "Ne pas confondre la longueur $L$ de la pente et la hauteur $h$",
+          "contenu": "Dans la formule $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$, $h$ est TOUJOURS la hauteur verticale (dénivellation), jamais la distance parcourue le long de la rampe inclinée ! Si l’énoncé donne la longueur $L$ et l’angle $\\alpha$, il faut impérativement calculer d’abord $h = L \\cdot \\sin \\alpha$."
         }
       ],
       "formules": [
-        "P = m \\cdot g",
-        "W_{AB}(\\vec{P}) = m \\cdot g \\cdot (z_A - z_B) = \\pm m \\cdot g \\cdot h"
+        "W(\\vec{P}) = \\pm m \\cdot g \\cdot h",
+        "h = L \\cdot \\sin \\alpha"
       ]
     },
     {
-      "titre": "3. Puissance mécanique",
+      "titre": "3. Travail mécanique en rotation (treuil, manivelle, poulie)",
       "explication_complete": [
-        "Deux grues de chantier peuvent lever exactement la même charge de ciment à la même hauteur, fournissant ainsi le même travail mécanique. Cependant, l'une peut effectuer cette tâche en quelques secondes tandis que l'autre met plusieurs minutes. Pour rendre compte de cette efficacité temporelle, on introduit la notion physique de puissance mécanique.",
-        "La puissance mesure la rapidité avec laquelle un travail est effectué ou échangé. Plus le temps nécessaire pour accomplir un travail donné est court, plus la puissance développée est grande. On définit ainsi la puissance moyenne $P$ comme le quotient du travail $W$ par la durée $t$ pendant laquelle ce travail a été fourni.",
-        "Dans le cas particulier d'un solide en mouvement rectiligne à vitesse constante sous l'action d'une force motrice colinéaire, la puissance peut également s'exprimer en fonction de cette force et de la vitesse instantanée du mobile. Cette relation est particulièrement utile en cinématique pour étudier les véhicules."
+        "De nombreuses machines simples utilisées au quotidien au Sénégal fonctionnent par rotation autour d’un axe fixe : le treuil d’un puits dans un village du Sine-Saloum, le pédalier d’un vélo, la manivelle d’un moulin à mil ou une poulie de chantier. Lorsqu’une force $\\vec{F}$ d’intensité constante reste constamment tangente à la trajectoire circulaire de rayon $R$ (c’est-à-dire perpendiculaire au bras de levier $R$), elle exerce un moment constant par rapport à l’axe de rotation, défini par $\\mathcal{M} = F \\cdot R$ (en $\\text{N}\\cdot\\text{m}$).",
+        "Lorsque le point d’application de cette force effectue $n$ tours complets autour de l’axe, la distance circulaire parcourue vaut $L = n \\times (2\\pi R) = 2\\pi \\cdot R \\cdot n$. Le travail effectué par la force $\\vec{F}$ au cours de ces $n$ tours s’écrit alors : $W(\\vec{F}) = F \\cdot L = F \\cdot 2\\pi R n$.",
+        "Comme le produit $F \\cdot R$ représente le moment $\\mathcal{M}$ de la force et que l’angle total de rotation exprimé en radians vaut $\\theta = 2\\pi n$, on obtient la formule générale du travail d’une force de moment constant en rotation : $W = \\mathcal{M} \\cdot \\theta = \\mathcal{M} \\cdot 2\\pi n$. Cette relation s’applique également au travail d’un couple de forces de moment constant $\\mathcal{M}$.",
+        "Dans le cas d’un treuil idéal (sans frottements) servant à remonter un seau d’eau de poids $P$ à vitesse constante, le tambour sur lequel s’enroule la corde a un rayon $r$ tandis que la manivelle a un bras de levier $R > r$. Lorsque l’utilisateur fait $n$ tours de manivelle, la corde s’enroule sur une longueur $h = 2\\pi r n$. Le principe de conservation du travail ($W_{\\text{moteur}} = |W_{\\text{résistant}}|$) donne $F \\cdot 2\\pi R n = P \\cdot 2\\pi r n$, d’où $F \\cdot R = P \\cdot r$, soit $F = P \\cdot \\frac{r}{R}$. Comme $r < R$, la force $F$ à exercer est plus petite que le poids $P$ : le treuil réduit l’effort à fournir, sans toutefois diminuer le travail total !"
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Calcul de la puissance mécanique",
-          "contenu": "La puissance moyenne $P$ s'obtient par la formule : $$P = \\frac{W}{t}$$ où $P$ est en watts ($\\text{W}$), $W$ en joules ($\\text{J}$) et $t$ en secondes ($\\text{s}$). Lorsque le système se déplace à vitesse constante $v$ sous l'effet d'une force $\\vec{F}$, on a aussi : $$P = F \\times v$$ avec $F$ en newtons ($\\text{N}$) et $v$ en mètres par seconde ($\\text{m/s}$).",
-          "conclusion": "L'unité légale de la puissance est le watt ($\\text{W}$). On utilise fréquemment le kilowatt ($\\text{kW}$) tel que $1\\text{ kW} = 1000\\text{ W}$."
+          "type": "REGLE",
+          "titre": "Travail en rotation et équilibre d’un treuil idéal",
+          "contenu": "Pour une force tangentielle constante $F$ agissant à la distance $R$ de l’axe pendant $n$ tours : $$\\mathcal{M} = F \\cdot R \\quad ; \\quad W = F \\cdot 2\\pi R n = \\mathcal{M} \\cdot 2\\pi n$$ Pour un treuil sans frottement (tambour de rayon $r$, manivelle de rayon $R$) remontant une charge $P$ à vitesse constante : $$F \\cdot R = P \\cdot r$$"
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Puissance d'un monte-charge au port de Dakar",
-          "contenu": "Un monte-charge élève un conteneur en exerçant un travail total de $15000\\text{ J}$ en une durée de $30\\text{ s}$. Calculer la puissance mécanique développée par ce dispositif.",
-          "conclusion": "On applique la définition de la puissance : $$P = \\frac{W}{t} = \\frac{15000}{30} = 500\\text{ W}$$ La puissance mécanique du monte-charge est de $500\\text{ W}$ (soit $0,5\\text{ kW}$)."
+          "titre": "Remontée d’un seau d’eau à l’aide d’un treuil",
+          "contenu": "Un treuil sans frottement possède un tambour de rayon $r = 10\\text{ cm}$ et une manivelle de longueur $R = 40\\text{ cm}$. On remonte un seau d’eau de masse $m = 16\\text{ kg}$ ($g = 10\\text{ N/kg}$) d’un puits profond de $h = 12,56\\text{ m}$ ($\\pi \\approx 3,14$). Calculer la force $F$ exercée sur la manivelle et le nombre de tours $n$.",
+          "conclusion": "1. Poids du seau : $P = m \\cdot g = 16 \\times 10 = 160\\text{ N}$. 2. Relation du treuil : $F = P \\cdot \\frac{r}{R} = 160 \\times \\frac{10}{40} = 40\\text{ N}$ (effort divisé par 4). 3. En un tour, la corde monte de $2\\pi r = 2 \\times 3,14 \\times 0,10 = 0,628\\text{ m}$. Nombre de tours : $n = \\frac{h}{2\\pi r} = \\frac{12,56}{0,628} = 20\\text{ tours}$."
         }
       ],
       "formules": [
-        "P = \\frac{W}{t}",
-        "P = F \\times v"
+        "\\mathcal{M} = F \\cdot R",
+        "W = \\mathcal{M} \\cdot \\theta = 2\\pi n \\cdot \\mathcal{M} = 2\\pi n \\cdot F \\cdot R",
+        "F \\cdot R = P \\cdot r \\quad (\\text{treuil idéal})"
+      ]
+    },
+    {
+      "titre": "4. Puissance mécanique et unités usuelles",
+      "explication_complete": [
+        "Pour comparer l’efficacité de deux machines (ou de deux moteurs) qui fournissent le même travail mécanique, il faut tenir compte de la durée $t$ nécessaire à l’exécution de ce travail. Une grue capable de hisser une charge de $500\\text{ kg}$ à $10\\text{ m}$ en $5\\text{ s}$ est beaucoup plus puissante qu’un ouvrier qui mettrait $5\\text{ min}$ pour accomplir exactement le même travail.",
+        "La puissance mécanique moyenne $\\mathcal{P}$ d’une force (ou d’une machine) est égale au quotient du travail $W$ effectué par la durée $t$ mise pour l’accomplir : $\\mathcal{P} = \\frac{W}{t}$. Dans le Système International, le travail $W$ s’exprime en joules ($\\text{J}$), la durée $t$ en secondes ($\\text{s}$) et la puissance $\\mathcal{P}$ en watts ($\\text{W}$), avec $1\\text{ W} = 1\\text{ J/s}$. On utilise couramment le kilowatt ($1\\text{ kW} = 10^3\\text{ W}$), le mégawatt ($1\\text{ MW} = 10^6\\text{ W}$) et, pour les moteurs automobiles ou agricoles, le cheval-vapeur ($1\\text{ ch} = 736\\text{ W}$).",
+        "Lorsqu’un solide se déplace en translation rectiligne uniforme à la vitesse constante $v = \\frac{L}{t}$ sous l’action d’une force constante colinéaire $F$, la puissance mécanique se réécrit : $\\mathcal{P} = \\frac{F \\cdot L}{t} = F \\cdot v$ (avec $F$ en $\\text{N}$ et $v$ obligatoirement en $\\text{m/s}$). De manière analogue, pour un solide en rotation uniforme à la fréquence de rotation $N$ (en tours par seconde, $\\text{tr/s}$), on a $\\mathcal{P} = \\frac{2\\pi n \\cdot \\mathcal{M}}{t} = 2\\pi N \\cdot \\mathcal{M} = \\mathcal{M} \\cdot \\omega$, où $\\omega = 2\\pi N$ est la vitesse angulaire en $\\text{rad/s}$.",
+        "De la relation $W = \\mathcal{P} \\cdot t$ découlent des unités pratiques d’énergie très utilisées sur les factures SENELEC : le wattheure ($1\\text{ Wh} = 1\\text{ W} \\times 3600\\text{ s} = 3600\\text{ J}$) et le kilowattheure ($1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3,6 \\times 10^6\\text{ J}$). Enfin, dans une machine réelle soumise à des frottements, le travail utile $W_u$ récupéré est toujours inférieur au travail moteur fourni $W_m$ ; on définit le rendement $\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m} < 1$ (souvent exprimé en pourcentage)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formules de la puissance mécanique et conversions clés",
+          "contenu": "Puissance moyenne : $$\\mathcal{P} = \\frac{W}{t}$$ En translation uniforme : $$\\mathcal{P} = F \\cdot v \\quad (v \\text{ en m/s})$$ En rotation uniforme : $$\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N \\quad (N \\text{ en tr/s})$$ Conversions : $1\\text{ kW} = 1000\\text{ W}$ ; $1\\text{ ch} = 736\\text{ W}$ ; $1\\text{ Wh} = 3600\\text{ J}$ ; $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges classiques sur les unités de temps et de vitesse",
+          "contenu": "Dans $\\mathcal{P} = \\frac{W}{t}$, le temps $t$ doit être en secondes (si $t$ est en minutes, multiplier par $60$). Dans $\\mathcal{P} = F \\cdot v$, la vitesse $v$ doit être en $\\text{m/s}$ (diviser par $3,6$ si elle est en $\\text{km/h}$). Dans $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N$, $N$ doit être en $\\text{tr/s}$ (diviser par $60$ si elle est en $\\text{tr/min}$)."
+        }
+      ],
+      "formules": [
+        "\\mathcal{P} = \\frac{W}{t}",
+        "\\mathcal{P} = F \\cdot v",
+        "\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = \\mathcal{M} \\cdot \\omega",
+        "\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}"
       ]
     }
   ],
@@ -102,174 +167,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Le transporteur de pirogues à Saint-Louis",
-      "enonce": "Sur les berges du fleuve Sénégal à Saint-Louis, un artisan tire une barque en bois sur le sable sur une distance horizontale $d = 12\\text{ m}$ en appliquant une force constante d'intensité $F = 250\\text{ N}$ dirigée selon le déplacement. 1. Calculer le travail fourni par cette force. 2. S'agit-il d'un travail moteur ou résistant ? Justifier.",
+      "titre": "Travail et puissance d’une grue au port de Dakar",
+      "enonce": "Une grue du port autonome de Dakar soulève verticalement à vitesse constante un conteneur de masse $m = 2,4\\text{ tonnes}$ sur une hauteur $h = 15\\text{ m}$ en une durée $t = 20\\text{ s}$. On prend $g = 10\\text{ N/kg}$. 1. Convertir la masse en kilogrammes et calculer le poids $P$ du conteneur. 2. Calculer le travail du poids $W(\\vec{P})$ au cours de cette montée et préciser s’il est moteur ou résistant. 3. Calculer le travail utile $W_u$ fourni par le câble de la grue. 4. Calculer la puissance utile $\\mathcal{P}_u$ développée par la grue en watts, en kilowatts et en chevaux-vapeur ($1\\text{ ch} = 736\\text{ W}$).",
       "corrige_etapes": [
-        "1. Application directe de la formule du travail d'une force constante : $W = F \\times d$.",
-        "A.N. : $W = 250 \\times 12 = 3000\\text{ J}$.",
-        "2. Le travail est positif ($3000\\text{ J} > 0$), la force favorise le déplacement de la barque : il s'agit d'un travail moteur."
+        "1. Conversion : $m = 2,4\\text{ t} = 2400\\text{ kg}$. Poids : $P = m \\cdot g = 2400 \\times 10 = 24\\,000\\text{ N}$.",
+        "2. Comme le conteneur monte, le poids s’oppose au déplacement (travail résistant) : $W(\\vec{P}) = -m \\cdot g \\cdot h = -24\\,000 \\times 15 = -360\\,000\\text{ J} = -360\\text{ kJ}$.",
+        "3. À vitesse constante, la tension du câble compense le poids ($T = P = 24\\,000\\text{ N}$) et est dirigée dans le sens du mouvement : $W_u = +T \\cdot h = +360\\,000\\text{ J} = +360\\text{ kJ}$.",
+        "4. Puissance utile : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{360\\,000}{20} = 18\\,000\\text{ W} = 18\\text{ kW}$. En chevaux-vapeur : $\\mathcal{P}_u = \\frac{18\\,000}{736} \\approx 24,46\\text{ ch}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Chute d'une noix de coco à Fatick",
-      "enonce": "Une noix de coco de masse $m = 1,5\\text{ kg}$ tombe d'un cocotier depuis une hauteur $h = 8\\text{ m}$ jusqu'au sol. On prendra $g = 10\\text{ N/kg}$. 1. Calculer le poids de la noix de coco. 2. Calculer le travail de son poids au cours de cette chute. 3. Ce travail est-il moteur ou résistant ?",
+      "titre": "Puissance de traction du TER Dakar–Diamniadio",
+      "enonce": "Le Train Express Régional (TER) circule sur un tronçon rectiligne et horizontal à la vitesse constante $v = 108\\text{ km/h}$. La force de traction constante développée par ses moteurs électriques vaut $F = 25\\text{ kN}$. 1. Convertir la vitesse $v$ en $\\text{m/s}$ et la force $F$ en newtons. 2. Calculer la puissance mécanique $\\mathcal{P}$ développée par la force de traction en watts puis en mégawatts. 3. Quel est le travail effectué par cette force de traction sur une distance de $L = 6\\text{ km}$ ? 4. Quelle est la valeur du travail du poids du train sur ce tronçon horizontal ?",
       "corrige_etapes": [
-        "1. Calcul du poids : $P = m \\times g = 1,5 \\times 10 = 15\\text{ N}$.",
-        "2. Calcul du travail du poids lors de la descente : $W(\\vec{P}) = + m \\cdot g \\cdot h$.",
-        "A.N. : $W(\\vec{P}) = 1,5 \\times 10 \\times 8 = 120\\text{ J}$.",
-        "3. Le travail est positif, le poids aide la chute : c'est un travail moteur."
+        "1. Conversions : $v = \\frac{108}{3,6} = 30\\text{ m/s}$ et $F = 25\\text{ kN} = 25\\,000\\text{ N}$.",
+        "2. Puissance mécanique : $\\mathcal{P} = F \\cdot v = 25\\,000 \\times 30 = 750\\,000\\text{ W} = 750\\text{ kW} = 0,75\\text{ MW}$.",
+        "3. Travail sur $L = 6\\text{ km} = 6000\\text{ m}$ : $W(\\vec{F}) = F \\cdot L = 25\\,000 \\times 6000 = 1,5 \\times 10^8\\text{ J} = 150\\text{ MJ}$.",
+        "4. Le tronçon étant horizontal, la dénivellation est nulle ($h = 0$) et le poids est perpendiculaire au déplacement : $W(\\vec{P}) = 0\\text{ J}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "La pompe à eau villageoise",
-      "enonce": "Dans un village de la région de Thiès, une pompe hydraulique soulève de l'eau d'un puits. La masse d'eau pompée par minute est de $m = 60\\text{ kg}$ et la profondeur du puits est $h = 15\\text{ m}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail effectué par le poids de cette masse d'eau lors de sa montée (attention au sens). 2. En déduire le travail minimal que doit fournir la pompe pour remonter cette eau. 3. Calculer la puissance mécanique développée par la pompe.",
+      "titre": "Montée d’un véhicule sur une côte inclinée",
+      "enonce": "Un camion de livraison de masse totale $m = 4\\text{ tonnes}$ gravit à la vitesse constante $v = 36\\text{ km/h}$ une côte rectiligne de longueur $L = 500\\text{ m}$ inclinée d’un angle $\\alpha$ tel que $\\sin \\alpha = 0,08$. L’ensemble des forces de frottement équivaut à une force constante $f = 800\\text{ N}$ opposée au mouvement. On prend $g = 10\\text{ N/kg}$. 1. Calculer la dénivellation verticale $h$ gravie par le camion. 2. Calculer le travail du poids $W(\\vec{P})$ et le travail des frottements $W(\\vec{f})$. 3. À vitesse constante, la somme des travaux des forces appliquées est nulle ($W(\\vec{F}_m) + W(\\vec{P}) + W(\\vec{f}) = 0$). En déduire le travail $W(\\vec{F}_m)$ de la force motrice, puis son intensité $F_m$. 4. Calculer la puissance développée par le moteur en $\\text{kW}$.",
       "corrige_etapes": [
-        "1. Lors de la montée de l'eau, le poids s'oppose au déplacement : $W_{monte}(\\vec{P}) = - m \\cdot g \\cdot h$.",
-        "A.N. : $W_{monte}(\\vec{P}) = - 60 \\times 10 \\times 15 = -9000\\text{ J}$.",
-        "2. La force exercée par la pompe doit compenser le poids en valeur, donc le travail moteur fourni par la pompe est l'opposé du travail du poids : $W_{pompe} = +9000\\text{ J}$.",
-        "3. La durée est d'une minute, soit $t = 60\\text{ s}$. La puissance est $P = \\frac{W}{t} = \\frac{9000}{60} = 150\\text{ W}$."
+        "1. Dénivellation verticale : $h = L \\cdot \\sin \\alpha = 500 \\times 0,08 = 40\\text{ m}$.",
+        "2. Masse : $m = 4000\\text{ kg}$. Travail résistant du poids : $W(\\vec{P}) = -m \\cdot g \\cdot h = -4000 \\times 10 \\times 40 = -1\\,600\\,000\\text{ J} = -1,6\\text{ MJ}$. Travail résistant des frottements : $W(\\vec{f}) = -f \\cdot L = -800 \\times 500 = -400\\,000\\text{ J} = -0,4\\text{ MJ}$.",
+        "3. Travail moteur : $W(\\vec{F}_m) = -W(\\vec{P}) - W(\\vec{f}) = 1\\,600\\,000 + 400\\,000 = +2\\,000\\,000\\text{ J} = +2,0\\text{ MJ}$. Intensité de la force motrice : $F_m = \\frac{W(\\vec{F}_m)}{L} = \\frac{2\\,000\\,000}{500} = 4000\\text{ N}$.",
+        "4. Conversion de la vitesse : $v = \\frac{36}{3,6} = 10\\text{ m/s}$. Puissance motrice : $\\mathcal{P}_m = F_m \\cdot v = 4000 \\times 10 = 40\\,000\\text{ W} = 40\\text{ kW}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté montrant un puits de profondeur h, un seau d'eau de masse m en mouvement vertical ascendant soumis à la force de traction de la pompe et à son poids vertical vers le bas."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse BFEM : Le transport de marchandises sur plan incliné",
-      "enonce": "Un chargement de caisses de arachides de masse totale $m = 100\\text{ kg}$ est poussé le long d'une passerelle inclinée de longueur $l = 5\\text{ m}$ faisant une dénivellation de $h = 3\\text{ m}$ par rapport au sol. Un ouvrier exerce une force constante $\\vec{F}$ parallèle à la passerelle d'intensité $F = 700\\text{ N}$. Les frottements exercés par la rampe sont modélisés par une force constante $\\vec{f}$ opposée au mouvement d'intensité $f = 100\\text{ N}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer le travail de la force motrice $\\vec{F}$ sur les $5\\text{ m}$. 2. Calculer le travail des forces de frottement $\\vec{f}$. 3. Calculer le travail du poids $\\vec{P}$ du chargement lors de cette montée. 4. Calculer le travail total reçu par le chargement.",
+      "type": "Approfondissement",
+      "titre": "Puissance d’un moteur de moulin à mil en rotation",
+      "enonce": "Dans un village près de Diourbel, le moteur d’un moulin à mil entraîne une poulie de rayon $R = 15\\text{ cm}$ à la fréquence de rotation constante $N = 600\\text{ tr/min}$. La courroie exerce sur la jante de la poulie une force tangentielle constante d’intensité $F = 200\\text{ N}$. On prend $\\pi \\approx 3,14$. 1. Calculer le moment $\\mathcal{M}$ de cette force par rapport à l’axe de rotation. 2. Convertir la fréquence de rotation $N$ en tours par seconde ($\\text{tr/s}$). 3. Calculer la puissance mécanique $\\mathcal{P}$ transmise à la poulie en watts et en kilowatts. 4. Calculer le travail mécanique fourni par la courroie en $10\\text{ minutes}$ de fonctionnement, en joules puis en kilowattheures ($\\text{kWh}$).",
       "corrige_etapes": [
-        "1. Travail de la force motrice : $W(\\vec{F}) = F \\times l = 700 \\times 5 = 3500\\text{ J}$ (moteur).",
-        "2. Travail des frottements : $W(\\vec{f}) = - f \\times l = - 100 \\times 5 = - 500\\text{ J}$ (résistant).",
-        "3. Travail du poids lors de la montée : $W(\\vec{P}) = - m \\cdot g \\cdot h = - 100 \\times 10 \\times 3 = - 3000\\text{ J}$ (résistant).",
-        "4. Travail total : $W_{total} = W(\\vec{F}) + W(\\vec{f}) + W(\\vec{P}) = 3500 - 500 - 3000 = 0\\text{ J}$."
+        "1. Conversion : $R = 15\\text{ cm} = 0,15\\text{ m}$. Moment de la force : $\\mathcal{M} = F \\cdot R = 200 \\times 0,15 = 30\\text{ N}\\cdot\\text{m}$.",
+        "2. Fréquence de rotation en $\\text{tr/s}$ : $N = \\frac{600}{60} = 10\\text{ tr/s}$.",
+        "3. Puissance mécanique en rotation : $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = 30 \\times 2 \\times 3,14 \\times 10 = 1884\\text{ W} = 1,884\\text{ kW}$.",
+        "4. Durée : $t = 10\\text{ min} = 600\\text{ s}$. Travail fourni : $W = \\mathcal{P} \\cdot t = 1884 \\times 600 = 1\\,130\\,400\\text{ J} \\approx 1,13\\text{ MJ}$. En kilowattheures : $W = \\frac{1\\,130\\,400}{3,6 \\times 10^6} = 0,314\\text{ kWh}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Plan incliné de longueur l et de hauteur h, sur lequel un bloc de masse m est soumis à une force parallèle F vers le haut, au poids P vertical vers le bas et aux frottements f le long de la pente vers le bas."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Pompage d’eau d’un puits par treuil et rendement",
+      "enonce": "Dans une exploitation maraîchère des Niayes, un cultivateur utilise un treuil pour remonter un seau rempli d’eau de masse totale $m = 20\\text{ kg}$ d’un puits de profondeur $h = 18,84\\text{ m}$ en une durée $t = 30\\text{ s}$. Le tambour du treuil a un rayon $r = 15\\text{ cm}$ et la manivelle a une longueur $R = 50\\text{ cm}$. On donne $g = 10\\text{ N/kg}$ et $\\pi \\approx 3,14$. 1. Calculer le poids $P$ du seau plein et le travail utile $W_u$ nécessaire pour le remonter de la profondeur $h$. 2. Calculer la puissance utile $\\mathcal{P}_u$ développée. 3. Combien de tours $n$ de manivelle le cultivateur doit-il effectuer pour remonter le seau ? 4. En raison des frottements sur l’axe du treuil, le cultivateur exerce en réalité une force tangentielle constante $F = 75\\text{ N}$ perpendiculaire à la manivelle. Calculer le travail moteur $W_m$ réellement fourni par le cultivateur. 5. En déduire le rendement $\\eta$ de ce treuil en pourcentage.",
+      "corrige_etapes": [
+        "1. Poids du seau : $P = m \\cdot g = 20 \\times 10 = 200\\text{ N}$. Travail utile pour vaincre le poids : $W_u = P \\cdot h = 200 \\times 18,84 = 3768\\text{ J}$.",
+        "2. Puissance utile : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{3768}{30} = 125,6\\text{ W}$.",
+        "3. Longueur de corde enroulée en un tour de tambour : $l_1 = 2\\pi r = 2 \\times 3,14 \\times 0,15 = 0,942\\text{ m}$. Nombre de tours : $n = \\frac{h}{l_1} = \\frac{18,84}{0,942} = 20\\text{ tours}$.",
+        "4. Travail moteur réellement fourni par la main sur la manivelle ($R = 0,50\\text{ m}$) : $W_m = F \\cdot 2\\pi R n = 75 \\times 2 \\times 3,14 \\times 0,50 \\times 20 = 4710\\text{ J}$.",
+        "5. Rendement du treuil : $\\eta = \\frac{W_u}{W_m} = \\frac{3768}{4710} = 0,80$, soit $\\eta = 80\\%$. (Les $20\\%$ restants sont dissipés en chaleur par les frottements)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Motopompe agricole dans la vallée du fleuve Sénégal",
+      "enonce": "Une motopompe thermique puise de l’eau dans le fleuve Sénégal pour irriguer une rizière à Richard-Toll. Elle élève un volume d’eau $V = 18\\text{ m}^3$ par heure d’une hauteur verticale $h = 12\\text{ m}$. On donne la masse volumique de l’eau $\\rho = 1000\\text{ kg/m}^3$ et $g = 10\\text{ N/kg}$. 1. Calculer la masse $m$ et le poids $P$ de l’eau pompée en une heure. 2. Calculer le travail utile $W_u$ accompli par la motopompe en une heure (en joules puis en $\\text{kWh}$). 3. Calculer la puissance utile $\\mathcal{P}_u$ de la motopompe en watts. 4. Sachant que le moteur thermique de la motopompe fournit une puissance mécanique de $\\mathcal{P}_m = 1,2\\text{ kW}$, calculer le rendement $\\eta$ de la pompe. 5. Quelle quantité d’énergie (en $\\text{kJ}$) est perdue par frottements en une heure de fonctionnement ?",
+      "corrige_etapes": [
+        "1. Masse d’eau pompée en $1\\text{ h}$ : $m = \\rho \\cdot V = 1000 \\times 18 = 18\\,000\\text{ kg}$. Poids de cette eau : $P = m \\cdot g = 18\\,000 \\times 10 = 180\\,000\\text{ N}$.",
+        "2. Travail utile en $1\\text{ h}$ : $W_u = P \\cdot h = 180\\,000 \\times 12 = 2\\,160\\,000\\text{ J} = 2160\\text{ kJ}$. En $\\text{kWh}$ : $W_u = \\frac{2\\,160\\,000}{3,6 \\times 10^6} = 0,60\\text{ kWh}$.",
+        "3. Puissance utile ($1\\text{ h} = 3600\\text{ s}$) : $\\mathcal{P}_u = \\frac{W_u}{t} = \\frac{2\\,160\\,000}{3600} = 600\\text{ W} = 0,6\\text{ kW}$.",
+        "4. Rendement de la pompe : $\\eta = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m} = \\frac{600}{1200} = 0,50$, soit $50\\%$.",
+        "5. Travail fourni par le moteur en $1\\text{ h}$ : $W_m = \\mathcal{P}_m \\cdot t = 1200 \\times 3600 = 4\\,320\\,000\\text{ J} = 4320\\text{ kJ}$. Énergie perdue : $W_{\\text{perdue}} = W_m - W_u = 4320 - 2160 = 2160\\text{ kJ}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'unité légale du travail mécanique dans le Système International ?",
+      "question": "Quand le travail d’une force constante $\\vec{F}$ est-il qualifié de moteur ?",
       "options": [
-        "Le watt (W)",
-        "Le joule (J)",
-        "Le newton (N)",
-        "Le kilogramme (kg)"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le travail mécanique s'exprime en joules (J), qui correspond à des newtons multipliés par des mètres (N·m)."
-    },
-    {
-      "question": "Quel est le signe du travail d'une force qui s'oppose au déplacement d'un corps ?",
-      "options": [
-        "Positif",
-        "Nul",
-        "Négatif",
-        "Constant"
+        "Lorsque la force est perpendiculaire au déplacement",
+        "Lorsque la force s’oppose au déplacement",
+        "Lorsque la force agit dans le sens du déplacement ($W > 0$)",
+        "Lorsque le solide reste immobile"
       ],
       "correctIndex": 2,
-      "explanation": "Une force qui s'oppose au mouvement (comme les frottements) effectue un travail résistant, donc négatif."
+      "explanation": "Un travail est moteur ($W > 0$) lorsque la force favorise le mouvement en agissant dans le sens du déplacement."
     },
     {
-      "question": "Quelle est la formule correcte pour calculer le travail du poids d'un corps en chute libre de hauteur h ?",
+      "question": "Une force horizontale de $50\\text{ N}$ déplace une caisse de $8\\text{ m}$ dans le même sens. Quel est son travail ?",
       "options": [
-        "W = F \\times d",
-        "W = m \\cdot g \\cdot h",
-        "W = \\frac{m \\cdot g}{h}",
-        "W = \\frac{1}{2} m v^2"
+        "$58\\text{ J}$",
+        "$400\\text{ J}$",
+        "$-400\\text{ J}$",
+        "$6,25\\text{ J}$"
       ],
       "correctIndex": 1,
-      "explanation": "Le travail du poids lors d'une chute (descente) est positif et vaut W = m·g·h."
+      "explanation": "Le travail est moteur : $W = +F \\cdot L = 50 \\times 8 = +400\\text{ J}$."
     },
     {
-      "question": "Si une force est perpendiculaire à la direction du déplacement, son travail vaut :",
+      "question": "Une force de frottement constante de $15\\text{ N}$ s’oppose au déplacement d’un chariot sur $20\\text{ m}$. Que vaut son travail ?",
       "options": [
-        "Infini",
-        "1 J",
-        "Positif",
-        "0 J"
-      ],
-      "correctIndex": 3,
-      "explanation": "Une force perpendiculaire au déplacement ne fournit aucun travail ; son travail est nul (0 J)."
-    },
-    {
-      "question": "Quelle relation relie la puissance P, le travail W et la durée t ?",
-      "options": [
-        "P = W \\times t",
-        "P = \\frac{t}{W}",
-        "P = \\frac{W}{t}",
-        "P = W - t"
+        "$+300\\text{ J}$",
+        "$0\\text{ J}$",
+        "$-300\\text{ J}$",
+        "$-35\\text{ J}$"
       ],
       "correctIndex": 2,
-      "explanation": "La puissance mécanique est le rapport entre le travail fourni et la durée nécessaire pour l'accomplir : P = W / t."
+      "explanation": "Les frottements s’opposent au mouvement : leur travail est résistant, $W = -f \\cdot L = -15 \\times 20 = -300\\text{ J}$."
     },
     {
-      "question": "Quelle est l'unité de la puissance mécanique dans le SI ?",
+      "question": "De quoi dépend le travail du poids d’un corps se déplaçant d’un point $A$ à un point $B$ ?",
       "options": [
-        "Le joule (J)",
-        "Le watt (W)",
-        "Le volt (V)",
-        "L'ampère (A)"
+        "De la longueur exacte du chemin sinueux parcouru",
+        "Uniquement de la masse $m$, de $g$ et de la dénivellation verticale $h$ entre $A$ et $B$",
+        "De la vitesse du corps",
+        "De la durée du trajet"
       ],
       "correctIndex": 1,
-      "explanation": "La puissance s'exprime en watts (W), équivalant à des joules par seconde (J/s)."
+      "explanation": "Le travail du poids ($W = \\pm mgh$) est indépendant du chemin suivi : il ne dépend que de $m$, $g$ et la différence d’altitude $h$."
     },
     {
-      "question": "Un ascenseur monte une charge à vitesse constante. Le travail du poids de la charge est :",
+      "question": "Un fruit de masse $m = 200\\text{ g}$ tombe verticalement d’un manguier de hauteur $h = 5\\text{ m}$ ($g = 10\\text{ N/kg}$). Que vaut le travail de son poids ?",
       "options": [
-        "Moteur",
-        "Résistant",
-        "Nul",
-        "Indépendant de la hauteur"
+        "$-10\\text{ J}$",
+        "$+10\\text{ J}$",
+        "$+1000\\text{ J}$",
+        "$+10\\,000\\text{ J}$"
       ],
       "correctIndex": 1,
-      "explanation": "Puisque la charge monte, le poids est dirigé vers le bas tandis que le déplacement est vers le haut : le travail du poids est résistant (négatif)."
+      "explanation": "Conversion : $m = 0,2\\text{ kg}$. Le fruit descend (travail moteur) : $W(\\vec{P}) = +0,2 \\times 10 \\times 5 = +10\\text{ J}$."
+    },
+    {
+      "question": "Quelle est l’unité légale de la puissance mécanique dans le Système International ?",
+      "options": [
+        "Le joule ($\\text{J}$)",
+        "Le newton ($\\text{N}$)",
+        "Le watt ($\\text{W}$)",
+        "Le kilowattheure ($\\text{kWh}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La puissance s’exprime en watts ($\\text{W}$), avec $1\\text{ W} = 1\\text{ J/s}$. Le kilowattheure est une unité d’énergie/travail."
+    },
+    {
+      "question": "Une machine effectue un travail de $12\\,000\\text{ J}$ en $1\\text{ minute}$. Quelle est sa puissance moyenne ?",
+      "options": [
+        "$12\\,000\\text{ W}$",
+        "$200\\text{ W}$",
+        "$720\\,000\\text{ W}$",
+        "$20\\text{ W}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$t = 1\\text{ min} = 60\\text{ s}$, donc $\\mathcal{P} = \\frac{W}{t} = \\frac{12\\,000}{60} = 200\\text{ W}$."
+    },
+    {
+      "question": "Quelle est la relation entre la puissance $\\mathcal{P}$, une force constante $F$ et la vitesse uniforme $v$ en translation ?",
+      "options": [
+        "$\\mathcal{P} = \\frac{F}{v}$",
+        "$\\mathcal{P} = F \\cdot v$",
+        "$\\mathcal{P} = F + v$",
+        "$\\mathcal{P} = \\frac{v}{F}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En translation uniforme, $\\mathcal{P} = \\frac{F \\cdot L}{t} = F \\cdot v$ (avec $v$ en $\\text{m/s}$)."
+    },
+    {
+      "question": "Combien de joules vaut $1\\text{ kilowattheure}$ ($1\\text{ kWh}$) ?",
+      "options": [
+        "$1000\\text{ J}$",
+        "$3600\\text{ J}$",
+        "$3,6 \\times 10^6\\text{ J}$",
+        "$736\\text{ J}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3\\,600\\,000\\text{ J} = 3,6 \\times 10^6\\text{ J}$."
+    },
+    {
+      "question": "Un moteur automobile développe une puissance de $50\\text{ ch}$. À combien de watts cela correspond-il ($1\\text{ ch} = 736\\text{ W}$) ?",
+      "options": [
+        "$3680\\text{ W}$",
+        "$36\\,800\\text{ W}$",
+        "$14,72\\text{ W}$",
+        "$786\\text{ W}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\mathcal{P} = 50 \\times 736 = 36\\,800\\text{ W} = 36,8\\text{ kW}$."
+    },
+    {
+      "question": "Quelle est l’expression du travail $W$ d’une force de moment constant $\\mathcal{M}$ pendant $n$ tours complets ?",
+      "options": [
+        "$W = \\mathcal{M} \\cdot n$",
+        "$W = 2\\pi n \\cdot \\mathcal{M}$",
+        "$W = \\frac{\\mathcal{M}}{2\\pi n}$",
+        "$W = \\pi R^2 \\cdot \\mathcal{M}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’angle de rotation pour $n$ tours est $\\theta = 2\\pi n$ radians, d’où $W = \\mathcal{M} \\cdot \\theta = 2\\pi n \\cdot \\mathcal{M}$."
+    },
+    {
+      "question": "Une grue fournit un travail moteur de $50\\text{ kJ}$ pour produire un travail utile de $40\\text{ kJ}$. Quel est son rendement ?",
+      "options": [
+        "$125\\%$",
+        "$80\\%$",
+        "$20\\%$",
+        "$90\\%$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\eta = \\frac{W_u}{W_m} = \\frac{40}{50} = 0,80 = 80\\%$."
     }
   ],
   "fiche_memo": [
-    "Le travail d'une force constante colinéaire est W = F \\times d (W en J, F en N, d en m).",
-    "Le travail du poids est W = \\pm m \\cdot g \\cdot h (+ si le corps descend, - si le corps monte).",
-    "Travail moteur : W > 0 (la force aide le mouvement). Travail résistant : W < 0 (la force freine le mouvement).",
-    "Le travail du poids ne dépend pas de la trajectoire, mais uniquement de la dénivellation h.",
-    "La puissance moyenne est P = \\frac{W}{t} (P en W, W en J, t en s).",
-    "Pour un mouvement à vitesse constante, la puissance s'exprime aussi par P = F \\times v.",
-    "1 kilowatt (kW) equivaut à 1000 watts (W)."
+    "Travail en translation rectiligne : $W(\\vec{F}) = +F \\cdot L$ (moteur), $-F \\cdot L$ (résistant), $0$ si $\\vec{F} \\perp$ déplacement.",
+    "Travail du poids : $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ ($+$ en descente, $-$ en montée), indépendant du chemin suivi.",
+    "Sur un plan incliné de longueur $L$ et d’angle $\\alpha$ : $h = L \\cdot \\sin \\alpha$.",
+    "Moment d’une force tangentielle : $\\mathcal{M} = F \\cdot R$ (en $\\text{N}\\cdot\\text{m}$). Travail sur $n$ tours : $W = 2\\pi n \\cdot \\mathcal{M} = 2\\pi n \\cdot F \\cdot R$.",
+    "Treuil idéal (sans frottement) : $F \\cdot R = P \\cdot r$ ($R$ rayon de manivelle, $r$ rayon du tambour).",
+    "Puissance moyenne : $\\mathcal{P} = \\frac{W}{t}$ (en watts $\\text{W}$). En translation uniforme : $\\mathcal{P} = F \\cdot v$ ($v$ en $\\text{m/s}$).",
+    "Puissance en rotation uniforme : $\\mathcal{P} = \\mathcal{M} \\cdot 2\\pi N = \\mathcal{M} \\cdot \\omega$ ($N$ en $\\text{tr/s}$).",
+    "Conversions clés : $1\\text{ ch} = 736\\text{ W}$ ; $1\\text{ Wh} = 3600\\text{ J}$ ; $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$ ; rendement $\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}$."
   ],
   "lexique": [
     {
-      "terme": "Travail mécanique",
-      "definition": "Grandeur physique traduisant l'effet d'une force dont le punto d'application se déplace. Exprimé en joules (J)."
-    },
-    {
-      "terme": "Force constante",
-      "definition": "Force dont la valeur, la direction et le sens restent inchangés au cours du temps et du mouvement."
+      "terme": "Travail mécanique ($W$)",
+      "definition": "Énergie transférée à un solide par une force dont le point d’application se déplace, exprimée en joules ($\\text{J}$)."
     },
     {
       "terme": "Travail moteur",
-      "definition": "Travail d'une force dont le sens est le même que celui du déplacement (W > 0)."
+      "definition": "Travail compté positivement ($W > 0$) lorsque la force agit dans le sens du déplacement et favorise le mouvement."
     },
     {
       "terme": "Travail résistant",
-      "definition": "Travail d'une force s'opposant au sens du déplacement (W < 0)."
+      "definition": "Travail compté négativement ($W < 0$) lorsque la force agit en sens opposé au déplacement et freine le mouvement."
     },
     {
-      "terme": "Puissance mécanique",
-      "definition": "Quantité de travail fourni par unité de temps. Exprimée en watts (W)."
+      "terme": "Dénivellation ($h$)",
+      "definition": "Différence d’altitude verticale entre la position de départ et la position d’arrivée d’un corps."
     },
     {
-      "terme": "Poids",
-      "definition": "Force d'attraction gravitationnelle exercée par la Terre sur un corps, de formule P = m \\cdot g."
+      "terme": "Moment d’une force ($\\mathcal{M}$)",
+      "definition": "Grandeur traduisant l’efficacité d’une force à faire tourner un solide autour d’un axe fixe ($\\mathcal{M} = F \\cdot R$ en $\\text{N}\\cdot\\text{m}$)."
+    },
+    {
+      "terme": "Puissance mécanique ($\\mathcal{P}$)",
+      "definition": "Travail effectué par unité de temps ($\\mathcal{P} = W / t$), exprimée en watts ($\\text{W}$)."
+    },
+    {
+      "terme": "Cheval-vapeur ($\\text{ch}$)",
+      "definition": "Unité usuelle de puissance utilisée pour les moteurs thermiques : $1\\text{ ch} = 736\\text{ W}$."
+    },
+    {
+      "terme": "Kilowattheure ($\\text{kWh}$)",
+      "definition": "Unité pratique d’énergie égale au travail fourni pendant une heure par une puissance de $1\\text{ kW}$ ($3,6 \\times 10^6\\text{ J}$)."
+    },
+    {
+      "terme": "Rendement ($\\eta$)",
+      "definition": "Rapport sans unité (souvent en pourcentage) entre le travail (ou la puissance) utile et le travail (ou la puissance) moteur fourni."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on le travail d’une force constante colinéaire au déplacement ?",
+      "back": "$W = +F \\cdot L$ si la force est dans le sens du mouvement (moteur), $W = -F \\cdot L$ si elle est en sens opposé (résistant), avec $F$ en $\\text{N}$, $L$ en $\\text{m}$, $W$ en $\\text{J}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est la formule du travail du poids et de quoi dépend-il ?",
+      "back": "$W(\\vec{P}) = \\pm m \\cdot g \\cdot h$ ($+$ à la descente, $-$ à la montée). Il est indépendant du chemin suivi."
+    },
+    {
+      "tag": "Rotation",
+      "front": "Quelle est la formule du travail d’une force tangentielle $F$ sur un rayon $R$ pendant $n$ tours ?",
+      "back": "$W = 2\\pi n \\cdot F \\cdot R = 2\\pi n \\cdot \\mathcal{M}$ où $\\mathcal{M} = F \\cdot R$ est le moment de la force."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelles sont les deux formules de la puissance mécanique en translation ?",
+      "back": "$\\mathcal{P} = \\frac{W}{t}$ (avec $W$ en $\\text{J}$, $t$ en $\\text{s}$) et $\\mathcal{P} = F \\cdot v$ (avec $F$ en $\\text{N}$, $v$ en $\\text{m/s}$)."
+    },
+    {
+      "tag": "Conversions",
+      "front": "Combien valent $1\\text{ ch}$ en watts et $1\\text{ kWh}$ en joules ?",
+      "back": "$1\\text{ ch} = 736\\text{ W}$ et $1\\text{ kWh} = 3,6 \\times 10^6\\text{ J}$ ($1\\text{ Wh} = 3600\\text{ J}$)."
+    },
+    {
+      "tag": "Machine",
+      "front": "Comment définit-on le rendement $\\eta$ d’une machine mécanique ?",
+      "back": "$\\eta = \\frac{W_u}{W_m} = \\frac{\\mathcal{P}_u}{\\mathcal{P}_m}$ (toujours inférieur à $1$ ou $100\\%$ à cause des frottements)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Physique — Mécanique",
-  "resume_court": "Étude rigoureuse du travail d'une force constante, du travail du poids (moteur et résistant) et de la puissance mécanique, illustrée par des applications pratiques."
+  }
 }

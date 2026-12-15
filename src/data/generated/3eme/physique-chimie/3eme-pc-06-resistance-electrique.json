@@ -1,107 +1,164 @@
 {
   "id": "3eme-pc-06-resistance-electrique",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 6,
   "titre_chapitre": "P6. Résistance électrique",
   "duree_heures": 4,
+  "partie": "Partie 3 : Physique — Électricité",
+  "resume_court": "Loi d’Ohm pour un conducteur ohmique ($U = R \\cdot I$), caractéristique $U = f(I)$, mesure de résistance, facteurs influençant la résistance d’un fil et code des couleurs, associations en série et en parallèle, et montage diviseur de tension.",
   "objectifs_pedagogiques": [
-    "Appliquer la loi d'Ohm U = R x I et tracer/exploiter la caractéristique U(I).",
-    "Calculer la résistance équivalente en série et en dérivation.",
-    "Comprendre le fonctionnement du pont diviseur de tension."
+    "Énoncer et appliquer la loi d’Ohm $U = R \\cdot I$ pour un conducteur ohmique et exploiter sa caractéristique tension-intensité $U = f(I)$.",
+    "Déterminer la valeur d’une résistance par mesure directe (ohmmètre), par méthode voltampèremétrique et par lecture du code des couleurs.",
+    "Expliquer l’influence de la longueur, de la section et de la nature du matériau sur la résistance d’un fil conducteur ($R = \\rho \\frac{L}{S}$).",
+    "Calculer la résistance équivalente d’une association de conducteurs ohmiques en série ($R_{\\text{eq}} = R_1 + R_2$) et en parallèle ($R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2}$).",
+    "Étudier le montage diviseur de tension ($U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$) et expliquer son utilité pratique en électronique."
   ],
   "prerequis": [
-    "Notion de tension électrique et d'intensité du courant électrique.",
-    "Utilisation du multimètre (voltmètre et ampèremètre).",
-    "Lois générales des circuits en série et en dérivation."
+    "Mesure de l’intensité $I$ (ampèremètre en série) et de la tension $U$ (voltmètre en dérivation).",
+    "Loi d’unicité de l’intensité en série, loi des nœuds et loi d’additivité des tensions en série.",
+    "Proportionnalité directe, coefficient directeur d’une droite passant par l’origine et calcul fractionnaire."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l’unité légale de la résistance électrique $R$ ?",
+      "options": [
+        "Le volt ($\\text{V}$)",
+        "L’ampère ($\\text{A}$)",
+        "L’ohm ($\\Omega$)",
+        "Le coulomb ($\\text{C}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La résistance électrique s’exprime en ohms, de symbole $\\Omega$ (lettre grecque oméga majuscule)."
+    },
+    {
+      "question": "Quel est l’effet de l’insertion d’un conducteur ohmique (résistor) en série dans un circuit électrique ?",
+      "options": [
+        "Il augmente l’intensité du courant",
+        "Il diminue l’intensité du courant en s’opposant partiellement à son passage",
+        "Il augmente la tension de la pile",
+        "Il n’a aucun effet sur le circuit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un conducteur ohmique s’oppose au passage du courant électrique : plus sa résistance $R$ est grande, plus l’intensité $I$ dans le circuit diminue."
+    },
+    {
+      "question": "Comment branche-t-on un voltmètre pour mesurer la tension $U$ aux bornes d’un dipôle ?",
+      "options": [
+        "En série avec le dipôle",
+        "En dérivation (en parallèle) aux bornes du dipôle",
+        "Uniquement sur l’interrupteur ouvert",
+        "À la place du générateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un voltmètre se branche toujours en dérivation (parallèle) aux bornes du dipôle dont on veut mesurer la tension."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le dipôle résistor et la loi d'Ohm",
+      "titre": "1. Conducteur ohmique, loi d’Ohm et caractéristique",
       "explication_complete": [
-        "Un conducteur ohmique, plus communément appelé résistor, est un dipôle passif caractérisé par son aptitude à s'opposer au passage du courant électrique. Cette opposition est mesurée par une grandeur physique appelée résistance électrique, notée R et exprimée en ohms ($̇Ω$).",
-        "Lorsqu'un courant d'intensité I traverse un résistor, une tension U apparaît à ses bornes. La relation mathématique unissant ces trois grandeurs a été établie par le physicien allemand Georg Simon Ohm. Elle constitue la loi d'Ohm pour un conducteur ohmique."
+        "Un conducteur ohmique (souvent appelé résistor en électronique) est un dipôle passif et symétrique caractérisé par une grandeur physique appelée résistance électrique, notée $R$ et exprimée en ohms ($\\Omega$). Son rôle principal dans un circuit est de limiter l’intensité du courant électrique afin de protéger des composants fragiles (comme une DEL) ou de produire de la chaleur par effet Joule (fer à repasser, chauffe-eau, résistance de four). On utilise couramment ses multiples : le kilo-ohm ($1\\text{ k}\\Omega = 10^3\\,\\Omega$) et le méga-ohm ($1\\text{ M}\\Omega = 10^6\\,\\Omega$).",
+        "Pour étudier expérimentalement un conducteur ohmique, on réalise un montage voltampèremétrique comprenant un générateur de tension réglable, un ampèremètre en série (mesurant $I$) et un voltmètre en dérivation aux bornes du résistor (mesurant $U$). En faisant varier la tension $U$ et en relevant les intensités $I$ correspondantes, on constate que le quotient $\\frac{U}{I}$ reste constant : cette constante est précisément la résistance $R$ du conducteur ohmique.",
+        "La loi d’Ohm s’énonce ainsi : la tension $U$ aux bornes d’un conducteur ohmique est proportionnelle à l’intensité $I$ du courant qui le traverse : $U = R \\cdot I$, où $U$ s’exprime en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$). On en déduit immédiatement les deux formes inverses : $I = \\frac{U}{R}$ et $R = \\frac{U}{I}$.",
+        "Si l’on trace le graphique représentant la tension $U$ en ordonnée en fonction de l’intensité $I$ en abscisse — appelé caractéristique $U = f(I)$ du conducteur ohmique — on obtient une droite passant par l’origine $O(0\\,;\\,0)$. Le coefficient directeur (ou pente) de cette droite est égal à la résistance $R$ du résistor : $R = \\frac{U_B - U_A}{I_B - I_A}$ pour deux points quelconques $A$ et $B$ de la droite. En revanche, un dipôle dont la caractéristique n’est pas une droite passant par l’origine (comme une lampe à incandescence dont le filament chauffe ou une diode) n’est pas un conducteur ohmique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Loi d'Ohm",
-          "contenu": "La tension U aux bornes d'un résistor est directement proportionnelle à l'intensité I du courant qui le traverse. La relation s'écrit : $$U = R \\times I$$ avec U en volts (V), R en ohms ($Ω$) et I en ampères (A)."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Tracé et exploitation de la caractéristique U(I)",
-          "contenu": "Pour tracer la caractéristique d'un résistor, on relève les valeurs de U pour différentes valeurs de I. On obtient une droite passant par l'origine. Le coefficient directeur de cette droite représente la valeur de la résistance R."
+          "titre": "Loi d’Ohm et caractéristique d’un conducteur ohmique",
+          "contenu": "Loi d’Ohm : $$U = R \\cdot I \\quad \\Longleftrightarrow \\quad I = \\frac{U}{R} \\quad \\Longleftrightarrow \\quad R = \\frac{U}{I}$$ avec $U$ en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$). La caractéristique $U = f(I)$ d’un conducteur ohmique est une droite passant par l’origine, de coefficient directeur $R$."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de tension",
-          "contenu": "Un résistor de résistance $R = 100\\,\\Omega$ est traversé par un courant d'intensité $I = 0,05\\,\\text{A}$. Calculer la tension U à ses bornes.",
-          "conclusion": "D'après la loi d'Ohm : $U = R \\times I = 100 \\times 0,05 = 5\\,\\text{V}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Unités légales",
-          "contenu": "Il est impératif d'utiliser les unités du système international (SI) dans les calculs : l'intensité en ampères (A) et non en milliampères (mA), sauf si l'on effectue la conversion préalable."
+          "titre": "Détermination de $R$ et calcul d’intensité",
+          "contenu": "Aux bornes d’un conducteur ohmique, une tension $U_1 = 6\\text{ V}$ fait circuler un courant d’intensité $I_1 = 150\\text{ mA}$. 1. Calculer sa résistance $R$. 2. Quelle intensité $I_2$ le traverse sous $U_2 = 10\\text{ V}$ ?",
+          "conclusion": "1. Conversion : $I_1 = 150\\text{ mA} = 0,15\\text{ A}$. Loi d’Ohm : $R = \\frac{U_1}{I_1} = \\frac{6}{0,15} = 40\\,\\Omega$. 2. Sous $U_2 = 10\\text{ V}$, la résistance reste constante : $I_2 = \\frac{U_2}{R} = \\frac{10}{40} = 0,25\\text{ A} = 250\\text{ mA}$."
         }
       ],
       "formules": [
-        "U = R \\times I",
+        "U = R \\cdot I",
         "R = \\frac{U}{I}",
         "I = \\frac{U}{R}"
       ]
     },
     {
-      "titre": "2. Association de résistors",
+      "titre": "2. Résistance d’un fil conducteur et code des couleurs",
       "explication_complete": [
-        "Dans les circuits électroniques complexes, il est souvent nécessaire d'associer plusieurs résistors pour obtenir une valeur de résistance spécifique qui n'est pas disponible commercialement. On distingue l'association en série et l'association en dérivation.",
-        "Lorsque des résistors sont montés en série, le même courant les traverse. La résistance équivalente est alors supérieure à la plus grande des résistances individuelles. En revanche, lorsqu'ils sont montés en dérivation, la tension à leurs bornes est identique et l'inverse de la résistance équivalente est égal à la somme des inverses des résistances individuelles."
+        "Un fil métallique cylindrique et homogène de longueur $L$ (en mètres) et d’aire de section droite $S$ (en $\\text{m}^2$) oppose lui aussi une résistance au passage du courant. L’expérience montre que sa résistance $R$ augmente proportionnellement à sa longueur $L$, diminue lorsque sa section $S$ augmente, et dépend de la nature du métal caractérisée par sa résistivité électrique $\\rho$ (exprimée en $\\Omega\\cdot\\text{m}$) : $R = \\rho \\cdot \\frac{L}{S}$.",
+        "C’est pourquoi les câbles de transport d’électricité de la SENELEC sont fabriqués en métaux de très faible résistivité (cuivre ou aluminium) et possèdent une grande section $S$ : cela réduit leur résistance $R$ et limite ainsi les pertes d’énergie par échauffement (effet Joule) sur de longues distances.",
+        "En électronique, les petits conducteurs ohmiques (résistors) portent sur leur boîtier cylindrique quatre anneaux colorés qui permettent de lire leur valeur nominale sans ohmmètre : c’est le code des couleurs. Chaque couleur correspond à un chiffre de $0$ à $9$ : Noir ($0$), Marron ($1$), Rouge ($2$), Orange ($3$), Jaune ($4$), Vert ($5$), Bleu ($6$), Violet ($7$), Gris ($8$), Blanc ($9$). On retient facilement cet ordre avec la phrase mnémotechnique : « Ne Manger Rien Ou Jeûner Voilà Bien Votre Grande Bêtise ».",
+        "Pour lire la résistance, on place l’anneau isolé de tolérance (souvent Or $\\pm 5\\%$ ou Argent $\\pm 10\\%$) à droite et on lit les trois premiers anneaux de gauche à droite : le 1er anneau donne le premier chiffre significatif ($a$), le 2ème anneau donne le deuxième chiffre significatif ($b$), et le 3ème anneau donne le multiplicateur ($10^c$, soit le nombre de zéros à ajouter). La valeur nominale vaut $R = (10a + b) \\times 10^c\\,\\Omega$. On peut aussi mesurer directement $R$ à l’aide d’un ohmmètre branché aux bornes du résistor HORS CIRCUIT."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Association en série",
-          "contenu": "La résistance équivalente $R_{eq}$ de plusieurs résistors montés en série est égale à la somme de leurs résistances : $$R_{eq} = R_1 + R_2 + R_3 + \\dots$$"
-        },
-        {
-          "type": "REGLE",
-          "titre": "Association en dérivation",
-          "contenu": "L'inverse de la résistance équivalente $R_{eq}$ de résistors montés en dérivation est égal à la somme des inverses de chaque résistance : $$\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots$$"
+          "titre": "Résistance d’un fil et formule du code des couleurs",
+          "contenu": "Résistance d’un fil cylindrique : $$R = \\rho \\cdot \\frac{L}{S}$$ ($\\rho$ en $\\Omega\\cdot\\text{m}$, $L$ en $\\text{m}$, $S$ en $\\text{m}^2$). Code des couleurs à 4 anneaux ($a, b, c$ puis tolérance) : $$R = \\overline{ab} \\times 10^c\\,\\Omega$$ Couleurs : $0$ Noir, $1$ Marron, $2$ Rouge, $3$ Orange, $4$ Jaune, $5$ Vert, $6$ Bleu, $7$ Violet, $8$ Gris, $9$ Blanc ; tolérance Or $\\pm 5\\%$, Argent $\\pm 10\\%$."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Association mixte",
-          "contenu": "Calculer la résistance équivalente de deux résistors de $R_1 = 30\\,\\Omega$ et $R_2 = 60\\,\\Omega$ montés en dérivation.",
-          "conclusion": "$\\frac{1}{R_{eq}} = \\frac{1}{30} + \\frac{1}{60} = \\frac{2}{60} + \\frac{1}{60} = \\frac{3}{60} = \\frac{1}{20}$. D'où $R_{eq} = 20\\,\\Omega$."
+          "titre": "Lecture d’un résistor par le code des couleurs",
+          "contenu": "Un résistor porte dans l’ordre les anneaux : Jaune – Violet – Rouge – Or. Déterminer sa valeur nominale $R$ et l’encadrement de sa valeur réelle.",
+          "conclusion": "Jaune $\\rightarrow 4$, Violet $\\rightarrow 7$, Rouge $\\rightarrow 2$ (soit $\\times 10^2$), Or $\\rightarrow \\pm 5\\%$. Donc $R = 47 \\times 10^2 = 4700\\,\\Omega = 4,7\\text{ k}\\Omega$. Tolérance : $5\\%$ de $4700\\,\\Omega = 235\\,\\Omega$. La valeur réelle est comprise entre $4465\\,\\Omega$ et $4935\\,\\Omega$."
         }
       ],
       "formules": [
-        "R_{eq} = R_1 + R_2 \\quad (\\text{série})",
-        "\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} \\quad (\\text{dérivation})"
+        "R = \\rho \\cdot \\frac{L}{S}",
+        "R = (10a + b) \\times 10^c\\,\\Omega"
       ]
     },
     {
-      "titre": "3. Diviseur de tension",
+      "titre": "3. Associations de conducteurs ohmiques en série et en parallèle",
       "explication_complete": [
-        "Le montage diviseur de tension est un circuit fondamental en électrocinétique. Il permet d'obtenir, à partir d'une tension d'alimentation principale, une tension plus faible ajustable selon les valeurs des résistances utilisées.",
-        "Considérons deux résistors de résistances $R_1$ et $R_2$ branchés en série aux bornes d'une tension totale $U_{tot}$. Le courant I qui traverse le circuit est unique. La loi d'Ohm appliquée à chaque résistor permet de déterminer l'expression des tensions partielles."
+        "Dans un circuit électrique, on est souvent amené à associer plusieurs conducteurs ohmiques afin d’obtenir une résistance globale précise. On appelle résistance équivalente $R_{\\text{eq}}$ la valeur de la résistance unique qui, placée entre les deux mêmes points $A$ et $B$ à la place de l’association, serait traversée par la même intensité $I$ sous la même tension $U_{AB}$.",
+        "Association en série : lorsque deux conducteurs ohmiques $R_1$ et $R_2$ sont branchés l’un à la suite de l’autre (en série), ils sont traversés par le même courant d’intensité $I$ et, d’après la loi d’additivité des tensions, la tension totale vaut $U = U_1 + U_2$. En appliquant la loi d’Ohm ($U_1 = R_1 I$ et $U_2 = R_2 I$), on obtient $U = (R_1 + R_2) \\cdot I = R_{\\text{eq}} \\cdot I$. Par conséquent, la résistance équivalente d’une association en série est égale à la somme des résistances : $R_{\\text{eq}} = R_1 + R_2$. Elle est toujours supérieure à la plus grande des résistances associées.",
+        "Association en parallèle (ou en dérivation) : lorsque deux conducteurs ohmiques $R_1$ et $R_2$ sont branchés entre deux mêmes nœuds $A$ et $B$, ils sont soumis à la même tension $U$, tandis que d’après la loi des nœuds le courant principal se partage : $I = I_1 + I_2$. La loi d’Ohm donne $\\frac{U}{R_{\\text{eq}}} = \\frac{U}{R_1} + \\frac{U}{R_2}$. En simplifiant par $U$, on obtient la loi d’association en parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$.",
+        "Pour exactement deux résistances $R_1$ et $R_2$ en parallèle, on réduit au même dénominateur pour obtenir la formule très pratique (produit sur somme) : $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$. La résistance équivalente en parallèle est toujours strictement INFÉRIEURE à la plus petite des résistances associées ! Dans le cas particulier de $n$ résistances identiques de valeur $R$ branchées en parallèle, on obtient simplement $R_{\\text{eq}} = \\frac{R}{n}$."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Formule du diviseur de tension",
-          "contenu": "La tension $U_2$ aux bornes du résistor $R_2$ dans un ensemble de deux résistors en série alimentés par U est donnée par : $$U_2 = U \\times \\frac{R_2}{R_1 + R_2}$$"
+          "titre": "Résistance équivalente en série et en parallèle",
+          "contenu": "En série : $$R_{\\text{eq}} = R_1 + R_2 \\quad (R_{\\text{eq}} > R_1 \\text{ et } R_{\\text{eq}} > R_2)$$ En parallèle (dérivation) : $$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2} \\quad \\Longleftrightarrow \\quad R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2} \\quad (R_{\\text{eq}} < \\min(R_1, R_2))$$"
         },
         {
-          "type": "METHODE",
-          "titre": "Utilisation pratique",
-          "contenu": "Le pont diviseur est largement utilisé pour adapter les niveaux de tension dans les capteurs et les circuits de commande au Sénégal (par exemple, dans les systèmes d'alarme ou les mini-stations solaires)."
+          "type": "ATTENTION",
+          "titre": "Ne jamais oublier d’inverser à la fin en parallèle !",
+          "contenu": "Avec $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, l’erreur la plus fréquente au BFEM consiste à calculer $\\frac{1}{R_1} + \\frac{1}{R_2}$ et à oublier de prendre l’inverse pour trouver $R_{\\text{eq}}$. Pour deux résistances, privilégier $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$ et vérifier que le résultat est bien plus petit que $R_1$ et $R_2$."
         }
       ],
       "formules": [
-        "U_2 = U \\times \\frac{R_2}{R_1 + R_2}",
-        "U_1 = U \\times \\frac{R_1}{R_1 + R_2}"
+        "R_{\\text{eq, série}} = R_1 + R_2",
+        "\\frac{1}{R_{\\text{eq, parallèle}}} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+        "R_{\\text{eq, parallèle}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}"
+      ]
+    },
+    {
+      "titre": "4. Montage diviseur de tension et applications pratiques",
+      "explication_complete": [
+        "Le montage diviseur de tension (ou pont diviseur de tension) est l’une des applications les plus importantes de l’association en série de deux conducteurs ohmiques $R_1$ et $R_2$. Il permet, à partir d’une tension d’entrée fixe $U_e$ délivrée par un générateur (par exemple une batterie de $12\\text{ V}$), d’obtenir en sortie une tension plus faible $U_s$ adaptée à un composant électronique précis (par exemple $3\\text{ V}$ ou $5\\text{ V}$).",
+        "Dans un pont diviseur de tension, $R_1$ et $R_2$ sont montés en série aux bornes du générateur de tension d’entrée $U_e$. La tension de sortie $U_s$ est prélevée aux bornes de la résistance $R_2$ (à vide, c’est-à-dire sans autre appareil branché en parallèle sur $R_2$). D’après la loi d’Ohm appliquée à l’association série, l’intensité unique circulant dans les deux résistances vaut $I = \\frac{U_e}{R_1 + R_2}$.",
+        "En appliquant ensuite la loi d’Ohm aux bornes de $R_2$, on trouve immédiatement la relation fondamentale du diviseur de tension : $U_s = R_2 \\cdot I = U_e \\cdot \\frac{R_2}{R_1 + R_2}$. De même, la tension aux bornes de $R_1$ vaut $U_1 = U_e \\cdot \\frac{R_1}{R_1 + R_2}$. On vérifie bien que $U_1 + U_2 = U_e$ et que le rapport des tensions est égal au rapport des résistances : $\\frac{U_1}{U_2} = \\frac{R_1}{R_2}$ (la plus grande résistance prend la plus grande part de la tension).",
+        "Pour faire varier continûment la tension de sortie $U_s$ entre $0\\text{ V}$ et $U_e$, on utilise un potentiomètre (ou un rhéostat monté en potentiomètre) : un curseur mobile $C$ glisse le long d’une piste résistive de résistance totale $R_{AB}$ et la partage en deux portions en série $R_{AC}$ et $R_{CB}$. Lorsque le curseur est en $B$, $U_s = 0\\text{ V}$ ; lorsqu’il est en $A$, $U_s = U_e$. On utilise aussi un simple résistor en série comme résistance de protection pour limiter le courant dans une DEL (diode électroluminescente) et éviter qu’elle ne grille."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule du pont diviseur de tension",
+          "contenu": "Pour deux conducteurs ohmiques $R_1$ et $R_2$ en série sous une tension d’entrée $U_e$, la tension de sortie $U_s$ prélevée aux bornes de $R_2$ (à vide) vaut : $$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$$ Si $R_1 = R_2$, alors $U_s = \\frac{U_e}{2}$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Calcul de la tension de sortie d’un diviseur de tension",
+          "contenu": "On monte en série $R_1 = 300\\,\\Omega$ et $R_2 = 100\\,\\Omega$ aux bornes d’une batterie de tension $U_e = 12\\text{ V}$. Calculer l’intensité $I$ du courant et la tension de sortie $U_s$ aux bornes de $R_2$.",
+          "conclusion": "1. Résistance équivalente série : $R_{\\text{eq}} = R_1 + R_2 = 300 + 100 = 400\\,\\Omega$. Intensité : $I = \\frac{U_e}{R_{\\text{eq}}} = \\frac{12}{400} = 0,03\\text{ A} = 30\\text{ mA}$. 2. Tension de sortie : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2} = 12 \\times \\frac{100}{400} = 3\\text{ V}$ (on vérifie $U_s = R_2 \\cdot I = 100 \\times 0,03 = 3\\text{ V}$)."
+        }
+      ],
+      "formules": [
+        "U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}",
+        "\\frac{U_1}{U_2} = \\frac{R_1}{R_2}"
       ]
     }
   ],
@@ -109,159 +166,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vérification de la loi d'Ohm à Dakar",
-      "enonce": "Dans un laboratoire de collège à Dakar, un élève mesure la tension aux bornes d'un résistor et trouve $U = 12\\,\\text{V}$ lorsque l'intensité du courant est $I = 0,15\\,\\text{A}$. 1. Calculer la valeur de la résistance R de ce résistor. 2. Quelle serait l'intensité du courant si la tension passait à $20\\,\\text{V}$ ?",
+      "titre": "Exploitation d’un tableau de mesures et loi d’Ohm",
+      "enonce": "Lors d’un TP au CEM de Pikine, un élève mesure la tension $U$ aux bornes d’un dipôle $D$ en fonction de l’intensité $I$ qui le traverse et obtient : pour $I = 0\\text{ mA}$, $U = 0\\text{ V}$ ; pour $I = 50\\text{ mA}$, $U = 1,5\\text{ V}$ ; pour $I = 100\\text{ mA}$, $U = 3,0\\text{ V}$ ; pour $I = 200\\text{ mA}$, $U = 6,0\\text{ V}$. 1. Calculer le rapport $\\frac{U}{I}$ (avec $I$ en ampères) pour chaque couple de valeurs non nulles. 2. En déduire la nature du dipôle $D$ et la valeur de sa résistance $R$. 3. Quelle serait l’allure de la caractéristique $U = f(I)$ ? 4. Calculer l’intensité du courant qui traverserait $D$ sous une tension de $U = 9\\text{ V}$.",
       "corrige_etapes": [
-        "1. Application de la formule de la résistance : $R = \\frac{U}{I} = \\frac{12}{0,15} = 80\\,\\Omega$.",
-        "2. Calcul de la nouvelle intensité avec la loi d'Ohm sous forme $I = \\frac{U}{R}$ : $I = \\frac{20}{80} = 0,25\\,\\text{A}$."
+        "1. Conversions en ampères et rapports : $\\frac{1,5}{0,050} = 30\\,\\Omega$ ; $\\frac{3,0}{0,100} = 30\\,\\Omega$ ; $\\frac{6,0}{0,200} = 30\\,\\Omega$.",
+        "2. Le rapport $\\frac{U}{I}$ est constant et égal à $30\\,\\Omega$ : $U$ est proportionnelle à $I$. Le dipôle $D$ est donc un conducteur ohmique de résistance $R = 30\\,\\Omega$.",
+        "3. La caractéristique $U = f(I)$ est une droite passant par l’origine $O(0\\,;\\,0)$ de coefficient directeur égal à $R = 30\\,\\Omega$.",
+        "4. D’après la loi d’Ohm, pour $U = 9\\text{ V}$ : $I = \\frac{U}{R} = \\frac{9}{30} = 0,30\\text{ A} = 300\\text{ mA}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Association de résistances pour un montage",
-      "enonce": "Un technicien à Thiès dispose de trois résistors de résistances respectives $R_1 = 40\\,\\Omega$, $R_2 = 60\\,\\Omega$ et $R_3 = 100\\,\\Omega$. 1. Calcule la résistance équivalente si on les associe en série. 2. Calcule la résistance équivalente si on associe $R_1$ et $R_2$ en dérivation.",
+      "titre": "Code des couleurs et résistance d’un fil de cuivre",
+      "enonce": "Partie A : Un technicien en réparation électronique à Sandaga examine deux résistors : $R_1$ porte les anneaux « Marron – Noir – Rouge – Or » et $R_2$ porte les anneaux « Orange – Orange – Marron – Argent ». 1. Déterminer la valeur nominale et la tolérance de $R_1$ et $R_2$. Partie B : Un fil de cuivre de longueur $L = 200\\text{ m}$ a une section droite $S = 1,7\\text{ mm}^2$ et une résistivité $\\rho = 1,7 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$. 2. Convertir $S$ en $\\text{m}^2$ et calculer la résistance $R_{\\text{fil}}$ de ce fil.",
       "corrige_etapes": [
-        "1. En série : $R_{eq} = R_1 + R_2 + R_3 = 40 + 60 + 100 = 200\\,\\Omega$.",
-        "2. En dérivation pour $R_1$ et $R_2$ : $\\frac{1}{R_{eq}} = \\frac{1}{40} + \\frac{1}{60} = \\frac{3}{120} + \\frac{2}{120} = \\frac{5}{120}$. Donc $R_{eq} = \\frac{120}{5} = 24\\,\\Omega$."
+        "1. Pour $R_1$ (Marron = 1, Noir = 0, Rouge = 2, Or = $\\pm 5\\%$) : $R_1 = 10 \\times 10^2 = 1000\\,\\Omega = 1\\text{ k}\\Omega \\pm 5\\%$.",
+        "Pour $R_2$ (Orange = 3, Orange = 3, Marron = 1, Argent = $\\pm 10\\%$) : $R_2 = 33 \\times 10^1 = 330\\,\\Omega \\pm 10\\%$.",
+        "2. Conversion de la section : $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$, donc $S = 1,7 \\times 10^{-6}\\text{ m}^2$.",
+        "Résistance du fil : $R_{\\text{fil}} = \\rho \\cdot \\frac{L}{S} = 1,7 \\times 10^{-8} \\times \\frac{200}{1,7 \\times 10^{-6}} = 10^{-2} \\times 200 = 2,0\\,\\Omega$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Étude d'un pont diviseur de tension",
-      "enonce": "On considère un circuit alimenté par une pile de tension $U = 12\\,\\text{V}$. Ce circuit comporte deux résistors en série : $R_1 = 220\\,\\Omega$ et $R_2 = 330\\,\\Omega$. 1. Calculer la résistance équivalente du circuit. 2. Calculer l'intensité du courant principal. 3. Déterminer les tensions $U_1$ et $U_2$ aux bornes de chaque résistor en utilisant la formule du diviseur de tension.",
+      "titre": "Associations série et parallèle de deux conducteurs ohmiques",
+      "enonce": "On dispose de deux conducteurs ohmiques de résistances $R_1 = 60\\,\\Omega$ et $R_2 = 30\\,\\Omega$, ainsi que d’un générateur de tension continue $U = 18\\text{ V}$. 1. On associe d’abord $R_1$ et $R_2$ en série aux bornes du générateur. Calculer la résistance équivalente $R_s$, l’intensité $I_s$ du courant et les tensions $U_1$ et $U_2$ aux bornes de chaque résistor. 2. On associe ensuite $R_1$ et $R_2$ en parallèle aux bornes du même générateur. Calculer la résistance équivalente $R_p$, les intensités $I_1$ et $I_2$ dans chaque branche, puis l’intensité principale $I_p$ par deux méthodes différentes.",
       "corrige_etapes": [
-        "1. $R_{eq} = 220 + 330 = 550\\,\\Omega$.",
-        "2. $I = \\frac{U}{R_{eq}} = \\frac{12}{550} \\approx 0,0218\\,\\text{A}$ soit environ $21,8\\,\\text{mA}$.",
-        "3. $U_1 = 12 \\times \\frac{220}{550} = 12 \\times 0,4 = 4,8\\,\\text{V}$. $U_2 = 12 \\times \\frac{330}{550} = 12 \\times 0,6 = 7,2\\,\\text{V}$ (on vérifie que $4,8 + 7,2 = 12\\,\\text{V}$)."
+        "1. En série : $R_s = R_1 + R_2 = 60 + 30 = 90\\,\\Omega$. Intensité : $I_s = \\frac{U}{R_s} = \\frac{18}{90} = 0,20\\text{ A}$. Tensions : $U_1 = R_1 \\cdot I_s = 60 \\times 0,20 = 12\\text{ V}$ et $U_2 = R_2 \\cdot I_s = 30 \\times 0,20 = 6\\text{ V}$ (vérification : $12 + 6 = 18\\text{ V}$).",
+        "2. En parallèle : $R_p = \\frac{R_1 \\cdot R_2}{R_1 + R_2} = \\frac{60 \\times 30}{60 + 30} = \\frac{1800}{90} = 20\\,\\Omega$ (bien inférieur à $30\\,\\Omega$).",
+        "Intensités dans les branches (même tension $U = 18\\text{ V}$) : $I_1 = \\frac{U}{R_1} = \\frac{18}{60} = 0,30\\text{ A}$ et $I_2 = \\frac{U}{R_2} = \\frac{18}{30} = 0,60\\text{ A}$.",
+        "Intensité principale $I_p$ : Méthode 1 (loi des nœuds) : $I_p = I_1 + I_2 = 0,30 + 0,60 = 0,90\\text{ A}$. Méthode 2 (résistance équivalente) : $I_p = \\frac{U}{R_p} = \\frac{18}{20} = 0,90\\text{ A}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'un générateur de 12V branché en série avec deux résistors R1 et R2."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Problème type BFEM - Caractéristique et association",
-      "enonce": "Au cours d'une séance de travaux pratiques en classe de troisième à Saint-Louis, les élèves relèvent les mesures de la tension U aux bornes d'un résistor mystère et de l'intensité I correspondante : - Pour $I_1 = 0,02\\,\\text{A}$, $U_1 = 1\\,\\text{V}$. - Pour $I_2 = 0,06\\,\\text{A}$, $U_2 = 3\\,\\text{V}$. - Pour $I_3 = 0,10\\,\\text{A}$, $U_3 = 5\\,\\text{V}$. 1. Trace l'allure de la caractéristique $U(I)$ (Échelle : 1 cm pour 0,02 A et 1 cm pour 1 V). 2. Détermine graphiquement ou par calcul la valeur de la résistance R. 3. Ce résistor est maintenant associé en série avec un second résistor de résistance $R' = 30\\,\\Omega$ sous une tension totale de $12\\,\\text{V}$. Calcule l'intensité du nouveau courant dans le circuit.",
+      "type": "Approfondissement",
+      "titre": "Protection d’une DEL par un conducteur ohmique en série",
+      "enonce": "Une diode électroluminescente (DEL) rouge fonctionne normalement sous une tension $U_{\\text{DEL}} = 2,0\\text{ V}$ lorsqu’elle est traversée par un courant d’intensité maximale $I = 20\\text{ mA}$. On souhaite l’alimenter à partir d’une pile plate de tension $U_G = 9,0\\text{ V}$ en plaçant un conducteur ohmique de protection $R$ en série avec la DEL. 1. Pourquoi ne faut-il pas brancher la DEL directement sur la pile de $9\\text{ V}$ ? 2. Calculer la tension $U_R$ qui doit exister aux bornes du résistor $R$. 3. En appliquant la loi d’Ohm, calculer la valeur minimale de la résistance $R$ à choisir. 4. Indiquer les trois premiers anneaux du code des couleurs correspondant à cette valeur exacte.",
       "corrige_etapes": [
-        "1. Tracé de la droite passant par l'origine et les points de coordonnées (0,02;1), (0,06;3), (0,10;5).",
-        "2. Calcul de R : $R = \\frac{U_3}{I_3} = \\frac{5}{0,10} = 50\\,\\Omega$.",
-        "3. Résistance équivalente en série : $R_{tot} = R + R' = 50 + 30 = 80\\,\\Omega$. Intensité du courant : $I = \\frac{12}{80} = 0,15\\,\\text{A}$."
+        "1. Si l’on branche directement la DEL sur $9\\text{ V}$ (bien au-dessus de sa tension nominale de $2\\text{ V}$), l’intensité qui la traverse devient très élevée et détruit immédiatement la DEL.",
+        "2. Dans le circuit en série (pile, résistor $R$, DEL), la loi d’additivité des tensions donne $U_G = U_R + U_{\\text{DEL}}$, soit $U_R = U_G - U_{\\text{DEL}} = 9,0 - 2,0 = 7,0\\text{ V}$.",
+        "3. Conversion : $I = 20\\text{ mA} = 0,020\\text{ A}$. Loi d’Ohm aux bornes de $R$ : $R = \\frac{U_R}{I} = \\frac{7,0}{0,020} = 350\\,\\Omega$.",
+        "4. Pour $R = 350\\,\\Omega = 35 \\times 10^1\\,\\Omega$ : $3 \\rightarrow$ Orange, $5 \\rightarrow$ Vert, $1 \\rightarrow$ Marron. Les trois premiers anneaux sont Orange – Vert – Marron."
       ],
-      "necessite_schema": true,
-      "description_schema": "Repère orthonormé représentant la caractéristique U en fonction de I avec une droite croissante."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Association mixte de trois conducteurs ohmiques",
+      "enonce": "On considère une portion de circuit $AB$ alimentée sous une tension continue constante $U_{AB} = 24\\text{ V}$. Elle comprend un conducteur ohmique $R_1 = 20\\,\\Omega$ monté en série avec un ensemble constitué de deux conducteurs ohmiques $R_2 = 60\\,\\Omega$ et $R_3 = 30\\,\\Omega$ branchés en parallèle entre deux nœuds $C$ et $B$. 1. Calculer la résistance équivalente $R_{CB}$ de l’association en parallèle de $R_2$ et $R_3$. 2. En déduire la résistance équivalente totale $R_{AB}$ entre $A$ et $B$. 3. Calculer l’intensité principale $I_1$ du courant traversant $R_1$. 4. Calculer la tension $U_{AC}$ aux bornes de $R_1$, puis la tension $U_{CB}$ aux bornes de l’association en parallèle. 5. En déduire les intensités $I_2$ et $I_3$ traversant respectivement $R_2$ et $R_3$, et vérifier la loi des nœuds en $C$.",
+      "corrige_etapes": [
+        "1. Résistance équivalente de $R_2$ et $R_3$ en parallèle : $R_{CB} = \\frac{R_2 \\cdot R_3}{R_2 + R_3} = \\frac{60 \\times 30}{60 + 30} = \\frac{1800}{90} = 20\\,\\Omega$.",
+        "2. $R_1$ étant en série avec $R_{CB}$, la résistance totale vaut : $R_{AB} = R_1 + R_{CB} = 20 + 20 = 40\\,\\Omega$.",
+        "3. Intensité principale : $I_1 = \\frac{U_{AB}}{R_{AB}} = \\frac{24}{40} = 0,60\\text{ A}$.",
+        "4. Tension aux bornes de $R_1$ : $U_{AC} = R_1 \\cdot I_1 = 20 \\times 0,60 = 12\\text{ V}$. Tension aux bornes de l’association parallèle : $U_{CB} = U_{AB} - U_{AC} = 24 - 12 = 12\\text{ V}$ (ou $U_{CB} = R_{CB} \\cdot I_1 = 20 \\times 0,60 = 12\\text{ V}$).",
+        "5. Intensités dérivées : $I_2 = \\frac{U_{CB}}{R_2} = \\frac{12}{60} = 0,20\\text{ A}$ et $I_3 = \\frac{U_{CB}}{R_3} = \\frac{12}{30} = 0,40\\text{ A}$. Vérification de la loi des nœuds en $C$ : $I_2 + I_3 = 0,20 + 0,40 = 0,60\\text{ A} = I_1$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Diviseur de tension pour capteur électronique",
+      "enonce": "Dans un projet de station météo scolaire à Saint-Louis, des élèves doivent alimenter un capteur électronique qui nécessite une tension exacte $U_s = 4,5\\text{ V}$ à partir d’une batterie de tension $U_e = 12\\text{ V}$. Ils réalisent un montage diviseur de tension composé de deux résistances $R_1$ et $R_2$ en série, la tension de sortie $U_s$ étant prélevée à vide aux bornes de $R_2$. On choisit $R_2 = 150\\,\\Omega$. 1. Rappeler l’expression littérale de $U_s$ en fonction de $U_e$, $R_1$ et $R_2$. 2. Calculer la valeur de la résistance $R_1$ à placer en série avec $R_2$ pour obtenir exactement $U_s = 4,5\\text{ V}$. 3. Calculer la tension $U_1$ aux bornes de $R_1$ et l’intensité $I$ du courant débité par la batterie. 4. On dispose au laboratoire uniquement de deux résistors de $500\\,\\Omega$ chacun. Comment les associer (série ou parallèle) pour réaliser la résistance $R_1$ calculée à la question 2 ? Justifier par le calcul.",
+      "corrige_etapes": [
+        "1. Relation du pont diviseur de tension : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$.",
+        "2. Calcul de $R_1$ : $\\frac{U_s}{U_e} = \\frac{R_2}{R_1 + R_2} \\implies R_1 + R_2 = R_2 \\cdot \\frac{U_e}{U_s} = 150 \\times \\frac{12}{4,5} = 400\\,\\Omega$. Donc $R_1 = 400 - 150 = 250\\,\\Omega$.",
+        "3. Tension aux bornes de $R_1$ : $U_1 = U_e - U_s = 12 - 4,5 = 7,5\\text{ V}$. Intensité du courant : $I = \\frac{U_e}{R_1 + R_2} = \\frac{12}{400} = 0,030\\text{ A} = 30\\text{ mA}$.",
+        "4. Pour obtenir $250\\,\\Omega$ à partir de deux résistors identiques de $500\\,\\Omega$, il faut les associer en PARALLÈLE : $R_{\\text{eq}} = \\frac{500}{2} = 250\\,\\Omega = R_1$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'unité légale de la résistance électrique ?",
+      "question": "Quelle relation traduit la loi d’Ohm pour un conducteur ohmique de résistance $R$ ?",
       "options": [
-        "Le volt (V)",
-        "L'ampère (A)",
-        "L'ohm ($Ω$)",
-        "Le watt (W)"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'ohm, symbolisé par la lettre grecque oméga ($Ω$), est l'unité internationale de la résistance électrique."
-    },
-    {
-      "question": "Que vaut la résistance équivalente de deux résistors de 50 ohms montés en série ?",
-      "options": [
-        "25 ohms",
-        "50 ohms",
-        "100 ohms",
-        "0 ohm"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour un montage en série, les résistances s'ajoutent : R_eq = 50 + 50 = 100 ohms."
-    },
-    {
-      "question": "Si la tension aux bornes d'un résistor double, que fait l'intensité du courant qui le traverse ?",
-      "options": [
-        "Elle est divisée par deux",
-        "Elle double",
-        "Elle reste constante",
-        "Elle devient nulle"
+        "$I = U \\cdot R$",
+        "$U = R \\cdot I$",
+        "$R = U \\cdot I$",
+        "$U = \\frac{R}{I}$"
       ],
       "correctIndex": 1,
-      "explanation": "D'après la loi d'Ohm U = R x I, la tension et l'intensité sont proportionnelles. Si U double, I double également."
+      "explanation": "La loi d’Ohm s’écrit $U = R \\cdot I$ (avec $U$ en $\\text{V}$, $R$ en $\\Omega$ et $I$ en $\\text{A}$)."
     },
     {
-      "question": "La caractéristique U(I) d'un conducteur ohmique est :",
+      "question": "Quelle est l’allure de la caractéristique $U = f(I)$ d’un conducteur ohmique ?",
       "options": [
         "Une parabole",
-        "Une droite passant par l'origine",
-        "Une sinusoïde",
-        "Une droite ne passant pas par l'origine"
-      ],
-      "correctIndex": 1,
-      "explanation": "Puisque U est proportionnel à I, la courbe représentative est une droite linéaire passant par l'origine du repère."
-    },
-    {
-      "question": "Comment calcule-t-on la résistance équivalente de deux résistors R1 et R2 en dérivation ?",
-      "options": [
-        "R_eq = R1 + R2",
-        "R_eq = (R1 x R2) / (R1 + R2)",
-        "R_eq = R1 - R2",
-        "R_eq = R1 / R2"
-      ],
-      "correctIndex": 1,
-      "explanation": "En partant de 1/R_eq = 1/R1 + 1/R2, en réduisant au même dénominateur, on obtient R_eq = (R1 x R2) / (R1 + R2)."
-    },
-    {
-      "question": "Quel appareil utilise-t-on pour mesurer la tension aux bornes d'un résistor ?",
-      "options": [
-        "Un ampèremètre branché en série",
-        "Un ohmmètre",
-        "Un voltmètre branché en dérivation",
-        "Un wattmètre"
+        "Une droite horizontale",
+        "Une droite passant par l’origine $O(0\\,;\\,0)$",
+        "Un cercle centré sur l’origine"
       ],
       "correctIndex": 2,
-      "explanation": "Le voltmètre se branche toujours en dérivation (en parallèle) aux bornes du dipôle dont on veut mesurer la tension."
+      "explanation": "Comme $U$ est proportionnelle à $I$, la caractéristique $U = f(I)$ est une droite passant par l’origine dont la pente vaut $R$."
+    },
+    {
+      "question": "Un conducteur ohmique de résistance $R = 50\\,\\Omega$ est traversé par un courant $I = 200\\text{ mA}$. Quelle tension $U$ existe à ses bornes ?",
+      "options": [
+        "$10\\,000\\text{ V}$",
+        "$10\\text{ V}$",
+        "$250\\text{ V}$",
+        "$4\\text{ V}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conversion : $I = 200\\text{ mA} = 0,20\\text{ A}$. Loi d’Ohm : $U = R \\cdot I = 50 \\times 0,20 = 10\\text{ V}$."
+    },
+    {
+      "question": "Comment mesure-t-on directement la résistance d’un résistor avec un ohmmètre ?",
+      "options": [
+        "En le laissant branché sur la pile allumée",
+        "En le débranchant du circuit (hors tension) et en reliant ses bornes à l’ohmmètre",
+        "En le plongeant dans l’eau salée",
+        "En branchant un ampèremètre en parallèle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un ohmmètre s’utilise toujours sur un composant isolé, hors circuit et hors tension."
+    },
+    {
+      "question": "Si l’on double la longueur $L$ d’un fil métallique homogène sans changer sa section $S$, que devient sa résistance $R$ ?",
+      "options": [
+        "Elle est divisée par 2",
+        "Elle reste inchangée",
+        "Elle est multipliée par 2",
+        "Elle est multipliée par 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "D’après $R = \\rho \\frac{L}{S}$, la résistance est proportionnelle à la longueur $L$ : si $L$ double, $R$ double."
+    },
+    {
+      "question": "Dans le code des couleurs, quelle est la valeur nominale d’un résistor portant les anneaux Rouge (2) – Noir (0) – Marron (1) ?",
+      "options": [
+        "$201\\,\\Omega$",
+        "$200\\,\\Omega$",
+        "$20\\,\\Omega$",
+        "$2000\\,\\Omega$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rouge = 2, Noir = 0, Marron = $\\times 10^1$, donc $R = 20 \\times 10^1 = 200\\,\\Omega$."
+    },
+    {
+      "question": "Quelle est la résistance équivalente de deux résistors $R_1 = 47\\,\\Omega$ et $R_2 = 33\\,\\Omega$ branchés en série ?",
+      "options": [
+        "$14\\,\\Omega$",
+        "$80\\,\\Omega$",
+        "$19,4\\,\\Omega$",
+        "$1551\\,\\Omega$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En série, les résistances s’additionnent : $R_{\\text{eq}} = 47 + 33 = 80\\,\\Omega$."
+    },
+    {
+      "question": "Quelle est la résistance équivalente de deux résistors $R_1 = 60\\,\\Omega$ et $R_2 = 60\\,\\Omega$ branchés en parallèle ?",
+      "options": [
+        "$120\\,\\Omega$",
+        "$60\\,\\Omega$",
+        "$30\\,\\Omega$",
+        "$1\\,\\Omega$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour deux résistances identiques en parallèle : $R_{\\text{eq}} = \\frac{60 \\times 60}{60 + 60} = \\frac{60}{2} = 30\\,\\Omega$."
+    },
+    {
+      "question": "Deux résistances $R_1 = 10\\,\\Omega$ et $R_2 = 1000\\,\\Omega$ sont branchées en parallèle. Que peut-on affirmer immédiatement sur $R_{\\text{eq}}$ ?",
+      "options": [
+        "$R_{\\text{eq}} > 1000\\,\\Omega$",
+        "$R_{\\text{eq}} = 505\\,\\Omega$",
+        "$R_{\\text{eq}} < 10\\,\\Omega$",
+        "$R_{\\text{eq}} = 1010\\,\\Omega$"
+      ],
+      "correctIndex": 2,
+      "explanation": "En parallèle, la résistance équivalente est toujours strictement inférieure à la plus petite des résistances ($R_{\\text{eq}} < 10\\,\\Omega$)."
+    },
+    {
+      "question": "Dans un pont diviseur de tension ($R_1$ et $R_2$ en série sous $U_e$), quelle formule donne la tension de sortie $U_s$ aux bornes de $R_2$ ?",
+      "options": [
+        "$U_s = U_e \\cdot \\frac{R_1}{R_2}$",
+        "$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$",
+        "$U_s = U_e \\cdot (R_1 + R_2)$",
+        "$U_s = U_e \\cdot \\frac{R_1 + R_2}{R_2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La formule du diviseur de tension aux bornes de $R_2$ est $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$."
+    },
+    {
+      "question": "Un diviseur de tension utilise $R_1 = 200\\,\\Omega$ et $R_2 = 200\\,\\Omega$ sous une tension d’entrée $U_e = 10\\text{ V}$. Quelle est la tension $U_s$ aux bornes de $R_2$ ?",
+      "options": [
+        "$10\\text{ V}$",
+        "$5\\text{ V}$",
+        "$2,5\\text{ V}$",
+        "$0\\text{ V}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorsque $R_1 = R_2$, la tension d’entrée se partage exactement en deux parts égales : $U_s = \\frac{10}{2} = 5\\text{ V}$."
+    },
+    {
+      "question": "Quel composant permet d’obtenir une tension de sortie réglable continûment entre $0\\text{ V}$ et $U_e$ ?",
+      "options": [
+        "Un interrupteur simple",
+        "Un potentiomètre",
+        "Un fusible",
+        "Un ampèremètre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un potentiomètre est une résistance variable à trois bornes (avec curseur mobile) utilisée en diviseur de tension réglable."
     }
   ],
   "fiche_memo": [
-    "La loi d'Ohm s'exprime par la formule U = R x I (avec U en volts, R en ohms et I en ampères).",
-    "La caractéristique U(I) d'un résistor est une droite linéaire passant par l'origine.",
-    "Pour des résistors en série : R_eq = R1 + R2 + ...",
-    "Pour des résistors en dérivation : 1/R_eq = 1/R1 + 1/R2 + ...",
-    "Le pont diviseur de tension permet de répartir la tension d'alimentation proportionnellement aux valeurs des résistances.",
-    "Les conversions d'unités sont indispensables : 1 mA = 0,001 A et 1 kΩ = 1000 Ω."
+    "Loi d’Ohm : $U = R \\cdot I$ ($U$ en $\\text{V}$, $R$ en $\\Omega$, $I$ en $\\text{A}$).",
+    "La caractéristique $U = f(I)$ d’un conducteur ohmique est une droite passant par l’origine, de pente égale à $R$.",
+    "Résistance d’un fil cylindrique homogène : $R = \\rho \\cdot \\frac{L}{S}$ ($\\rho$ résistivité, $L$ longueur, $S$ section).",
+    "Code des couleurs à 4 anneaux : $R = (10a + b) \\times 10^c\\,\\Omega$ (0 Noir, 1 Marron, 2 Rouge, 3 Orange, 4 Jaune, 5 Vert, 6 Bleu, 7 Violet, 8 Gris, 9 Blanc ; tolérance Or $\\pm 5\\%$, Argent $\\pm 10\\%$).",
+    "Association en série : $R_{\\text{eq}} = R_1 + R_2$ (toujours plus grande que chaque résistance).",
+    "Association en parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, soit pour deux résistances $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$ (toujours plus petite que la plus petite résistance).",
+    "Diviseur de tension (à vide aux bornes de $R_2$) : $U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$.",
+    "Mesure directe à l’ohmmètre : toujours débrancher le conducteur ohmique du circuit (hors tension)."
   ],
   "lexique": [
     {
-      "terme": "Résistor",
-      "definition": "Dipôle électrique passif conçu pour présenter une résistance déterminée au passage du courant."
+      "terme": "Conducteur ohmique (résistor)",
+      "definition": "Dipôle passif et symétrique qui obéit à la loi d’Ohm ($U = R \\cdot I$) et limite l’intensité du courant."
     },
     {
-      "terme": "Résistance électrique",
-      "definition": "Grandeur physique caractérisant l'aptitude d'un conducteur à s'opposer au passage du courant électrique."
+      "terme": "Résistance électrique ($R$)",
+      "definition": "Grandeur physique mesurant l’opposition d’un conducteur au passage du courant électrique, exprimée en ohms ($\\Omega$)."
     },
     {
-      "terme": "Loi d'Ohm",
-      "definition": "Loi physique stipulant que la tension aux bornes d'un résistor est égale au produit de sa résistance par l'intensité du courant."
+      "terme": "Loi d’Ohm",
+      "definition": "Relation de proportionnalité entre la tension $U$ aux bornes d’un conducteur ohmique et l’intensité $I$ qui le traverse : $U = R \\cdot I$."
     },
     {
-      "terme": "Caractéristique U(I)",
-      "definition": "Courbe représentant les variations de la tension U aux bornes d'un dipôle en fonction de l'intensité I du courant."
+      "terme": "Caractéristique $U = f(I)$",
+      "definition": "Courbe représentant les variations de la tension $U$ aux bornes d’un dipôle en fonction de l’intensité $I$ qui le traverse."
     },
     {
-      "terme": "Résistance équivalente",
-      "definition": "Valeur d'une résistance unique qui pourrait remplacer un groupement de plusieurs résistances sans modifier l'état du circuit."
+      "terme": "Ohmmètre",
+      "definition": "Appareil de mesure permettant de lire directement la valeur d’une résistance électrique hors circuit."
+    },
+    {
+      "terme": "Résistivité ($\\rho$)",
+      "definition": "Propriété propre à chaque matériau traduisant sa capacité à s’opposer au passage du courant, exprimée en $\\Omega\\cdot\\text{m}$."
+    },
+    {
+      "terme": "Résistance équivalente ($R_{\\text{eq}}$)",
+      "definition": "Valeur de la résistance unique qui peut remplacer une association de résistors sans modifier l’intensité principale ni la tension globale."
     },
     {
       "terme": "Diviseur de tension",
-      "definition": "Montage électrique simple permettant de diviser une tension d'entrée en plusieurs tensions de sorties plus faibles."
+      "definition": "Montage de deux résistances en série permettant d’obtenir une tension de sortie inférieure et proportionnelle à la tension d’entrée."
+    },
+    {
+      "terme": "Potentiomètre",
+      "definition": "Résistance variable à trois bornes dotée d’un curseur mobile permettant de faire varier continûment une tension de sortie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Énonce la loi d’Ohm et précise les trois formes de la formule ainsi que les unités SI.",
+      "back": "$U = R \\cdot I$, $I = \\frac{U}{R}$, $R = \\frac{U}{I}$ avec $U$ en volts ($\\text{V}$), $I$ en ampères ($\\text{A}$) et $R$ en ohms ($\\Omega$)."
+    },
+    {
+      "tag": "Graphique",
+      "front": "Quelle est l’allure de la caractéristique $U = f(I)$ d’un conducteur ohmique et que représente sa pente ?",
+      "back": "C’est une droite passant par l’origine $O(0\\,;\\,0)$ ; son coefficient directeur (pente) est égal à la résistance $R$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on la résistance d’un fil cylindrique de longueur $L$, de section $S$ et de résistivité $\\rho$ ?",
+      "back": "$R = \\rho \\cdot \\frac{L}{S}$ (avec $\\rho$ en $\\Omega\\cdot\\text{m}$, $L$ en $\\text{m}$ et $S$ en $\\text{m}^2$)."
+    },
+    {
+      "tag": "Association",
+      "front": "Quelles sont les formules de la résistance équivalente pour $R_1$ et $R_2$ en série puis en parallèle ?",
+      "back": "En série : $R_{\\text{eq}} = R_1 + R_2$. En parallèle : $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, soit $R_{\\text{eq}} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est la formule du pont diviseur de tension donnant $U_s$ aux bornes de $R_2$ ?",
+      "back": "$U_s = U_e \\cdot \\frac{R_2}{R_1 + R_2}$ (montage à vide, $R_1$ et $R_2$ en série sous $U_e$)."
+    },
+    {
+      "tag": "Code couleurs",
+      "front": "Comment lit-on la valeur d’un résistor à 4 anneaux ($a, b, c$, tolérance) ?",
+      "back": "$R = (10a + b) \\times 10^c\\,\\Omega$ (les deux premiers anneaux donnent les deux chiffres, le troisième donne le nombre de zéros, le quatrième la tolérance)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Physique — Électricité",
-  "resume_court": "Étude complète du résistor, de la loi d'Ohm U = R x I, des méthodes d'association des résistances en série et en dérivation, ainsi que du principe du diviseur de tension."
+  }
 }

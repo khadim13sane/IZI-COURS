@@ -1,104 +1,162 @@
 {
   "id": "3eme-pc-08-solutions-aqueuses",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 8,
   "titre_chapitre": "C1. Solutions aqueuses",
   "duree_heures": 4,
+  "partie": "Partie 5 : Chimie",
+  "resume_court": "Étude des solutions aqueuses : soluté, solvant, saturation, concentration massique (Cm = m/V), quantité de matière (n = m/M), concentration molaire (C = n/V), relation Cm = C·M et protocole de dilution (C1·V1 = C2·V2).",
   "objectifs_pedagogiques": [
-    "Distinguer solvant, soluté et solution aqueuse",
-    "Calculer la concentration massique C_m = m / V et la concentration molaire C = n / V",
-    "Relier la concentration massique et la concentration molaire par la relation C_m = C \\times M",
-    "Préparer une solution par dissolution d'un soluté solide",
-    "Préparer une solution par dilution en utilisant la conservation de la quantité de matière C_1 V_1 = C_2 V_2",
-    "Expliquer les notions de solubilité et de saturation"
+    "Définir soluté, solvant, solution aqueuse, dissolution et solution saturée",
+    "Calculer la concentration massique $C_m = m / V$ et la masse de soluté dissous",
+    "Calculer la masse molaire $M$, la quantité de matière $n = m / M$ et la concentration molaire $C = n / V$",
+    "Utiliser la relation entre concentration massique et concentration molaire : $C_m = C \\cdot M$",
+    "Préparer une solution par dissolution ou par dilution en appliquant la relation $C_1 V_1 = C_2 V_2$"
   ],
   "prerequis": [
-    "Notion d'atome, de molécule et d'ion",
-    "Masse molaire atomique et moléculaire ($M$ en $\\text{g/mol}$)",
-    "Quantité de matière ($n = \\frac{m}{M}$)",
-    "Volume et unités de volume (litre, millilitre, mètre cube)"
+    "Notions d’atome, de molécule, de formule chimique et de masse atomique molaire",
+    "Conversions de volumes ($1\\,\\text{L} = 1000\\,\\text{mL} = 1000\\,\\text{cm}^3$) et de masses ($1\\,\\text{kg} = 1000\\,\\text{g}$)",
+    "Calculs de proportionnalité et manipulation d’équations simples"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans de l'eau sucrée (comme le jus de bissap préparé à la maison), quel est le solvant ?",
+      "options": [
+        "Le sucre",
+        "L'eau",
+        "Le mélange obtenu",
+        "Le sel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le solvant est le liquide majoritaire qui dissout le soluté. Pour une solution aqueuse, le solvant est toujours l'eau."
+    },
+    {
+      "question": "À combien de litres correspond un volume de $250\\,\\text{mL}$ ?",
+      "options": [
+        "$2,5\\,\\text{L}$",
+        "$0,025\\,\\text{L}$",
+        "$0,25\\,\\text{L}$",
+        "$25\\,\\text{L}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Comme $1\\,\\text{L} = 1000\\,\\text{mL}$, on divise par $1000$ : $250 / 1000 = 0,25\\,\\text{L}$."
+    },
+    {
+      "question": "Si l'on ajoute de l'eau distillée dans une solution d'eau salée, que devient sa concentration ?",
+      "options": [
+        "Elle augmente",
+        "Elle diminue",
+        "Elle reste identique",
+        "Elle devient nulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ajouter du solvant (dilution) augmente le volume total sans changer la quantité de soluté, donc la concentration diminue."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Concentrations massique et molaire",
+      "titre": "1. Solution aqueuse, dissolution et saturation",
       "explication_complete": [
-        "Une solution aqueuse est un mélange homogène obtenu par dissolution d'une espèce chimique, appelée soluté (solide, liquide ou gaz), dans de l'eau, qui joue le rôle de solvant. Le soluté peut se présenter sous forme moléculaire ou ionique. Lorsque l'eau est le solvant, la solution est qualifiée d'aqueuse.",
-        "Pour caractériser la composition d'une solution aqueuse, on utilise couramment deux grandeurs fondamentales : la concentration massique et la concentration molaire. La concentration massique, notée $C_m$, exprime la masse de soluté dissous par unité de volume de solution. Elle s'exprime généralement en grammes par litre ($\\text{g/L}$).",
-        "La concentration molaire, notée $C$, exprime quant à elle la quantité de matière de soluté dissous par unité de volume de solution. Son unité officielle dans le Système International est la mole par mètre cube ($\\text{mol/m}^3$), mais on utilise presque toujours la mole par litre ($\\text{mol/L}$).",
-        "Il existe une relation mathématique directe entre la concentration massique $C_m$, la concentration molaire $C$ et la masse molaire $M$ du soluté. En effet, puisque la quantité de matière est $n = \\frac{m}{M}$, on a $C = \\frac{n}{V} = \\frac{m}{M \\times V} = \\frac{C_m}{M}$. On en déduit la formule fondamentale $C_m = C \\times M$."
+        "Une solution est un mélange homogène obtenu en dissolvant une ou plusieurs espèces chimiques appelées solutés (solide comme le sel de cuisine $\\text{NaCl}$ ou le sucre, liquide comme l'alcool, ou gaz comme le chlorure d'hydrogène $\\text{HCl}$) dans un liquide majoritaire appelé solvant. Lorsque le solvant est l'eau, la solution obtenue est qualifiée de solution aqueuse.",
+        "La dissolution peut être moléculaire (comme le saccharose $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$ qui reste sous forme de molécules dispersées dans l'eau : la solution ne conduit pas le courant électrique) ou ionique (comme le chlorure de sodium $\\text{NaCl}$ ou la soude $\\text{NaOH}$ qui se dissocient en ions $\\text{Na}^+$, $\\text{Cl}^-$, $\\text{OH}^-$ : la solution est un électrolyte qui conduit le courant électrique).",
+        "À une température donnée, on ne peut pas dissoudre une quantité infinie de soluté dans un volume fixé d'eau. Lorsque l'eau ne peut plus dissoudre davantage de soluté et qu'un dépôt solide persiste au fond du récipient malgré l'agitation, on dit que la solution est saturée. La masse maximale de soluté que l'on peut dissoudre dans un litre d'eau à une température donnée s'appelle la solubilité $s$ (en $\\text{g/L}$).",
+        "Par exemple, à $20\\,^{\\circ}\\text{C}$, la solubilité du sel de cuisine ($\\text{NaCl}$) récolté au Lac Rose est d'environ $360\\,\\text{g/L}$. Si l'on verse $400\\,\\text{g}$ de sel dans $1\\,\\text{L}$ d'eau à $20\\,^{\\circ}\\text{C}$, seuls $360\\,\\text{g}$ se dissolvent et $40\\,\\text{g}$ restent au fond sous forme solide. En général, la solubilité d'un solide augmente avec la température de l'eau."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définitions et formules des concentrations",
-          "contenu": "La concentration massique est donnée par la relation $$C_m = \\frac{m}{V}$$ avec $C_m$ en $\\text{g/L}$, $m$ en $\\text{g}$ et $V$ en $\\text{L}$. La concentration molaire est donnée par $$C = \\frac{n}{V}$$ avec $C$ en $\\text{mol/L}$, $n$ en $\\text{mol}$ et $V$ en $\\text{L}$. La relation de conversion est $$C_m = C \\times M$$ où $M$ est la masse molaire du soluté en $\\text{g/mol}$."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de concentrations pour une solution de sel",
-          "contenu": "On dissout une masse $m = 5,85\\text{ g}$ de chlorure de sodium $\\text{NaCl}$ dans de l'eau distillée pour obtenir un volume $V = 250\\text{ mL}$ de solution. Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35,5\\text{ g/mol}$. 1) Calculer la masse molaire de $\\text{NaCl}$. 2) Calculer la concentration massique $C_m$. 3) Calculer la concentration molaire $C$.",
-          "conclusion": "1) $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\text{ g/mol}$. 2) $V = 250\\text{ mL} = 0,250\\text{ L}$. $C_m = \\frac{5,85}{0,250} = 23,4\\text{ g/L}$. 3) $C = \\frac{C_m}{M} = \\frac{23,4}{58,5} = 0,40\\text{ mol/L}$ (ou par $n = \\frac{5,85}{58,5} = 0,1\\text{ mol}$, puis $C = \\frac{0,1}{0,250} = 0,40\\text{ mol/L}$)."
+          "titre": "Vocabulaire fondamental des solutions",
+          "contenu": "Solution aqueuse = solvant (eau) + soluté(s). Une solution est saturée lorsque la masse de soluté ajoutée dépasse la solubilité $s$ : le surplus non dissous forme un dépôt solide au fond du bécher."
         },
         {
           "type": "ATTENTION",
-          "titre": "Pièges sur les unités",
-          "contenu": "Veillez toujours à convertir le volume en litres ($\\text{L}$) et non en millilitres ($\\text{mL}$) ou en centimètres cubes ($\\text{cm}^3$) lors du calcul direct des concentrations. Rappel : $1\\text{ L} = 1000\\text{ mL} = 1\\text{ dm}^3$ et $1\\text{ mL} = 1\\text{ cm}^3$."
+          "titre": "Ne pas confondre dissolution et fusion",
+          "contenu": "Mettre du sucre dans du thé chaud est une dissolution (dispersion du soluté dans un solvant liquide), et non une fusion (changement d'état solide vers liquide sous l'effet de la chaleur seule, sans solvant)."
+        }
+      ],
+      "formules": [
+        "\\text{Solution} = \\text{Solvant} + \\text{Soluté}",
+        "\\text{NaCl}_{(s)} \\xrightarrow{\\text{eau}} \\text{Na}^+_{(aq)} + \\text{Cl}^-_{(aq)}"
+      ]
+    },
+    {
+      "titre": "2. Concentration massique d’une solution",
+      "explication_complete": [
+        "Pour savoir si une solution est peu concentrée (diluée) ou très concentrée, les chimistes mesurent la masse de soluté dissous par unité de volume de solution. Cette grandeur s'appelle la concentration massique (ou titre massique), notée $C_m$ (ou $t$).",
+        "Par définition, la concentration massique $C_m$ d'une solution de volume $V$ contenant une masse $m$ de soluté dissous est donnée par la relation : $$C_m = \\frac{m}{V}$$. Dans la pratique courante au lycée et au BFEM, la masse $m$ est exprimée en grammes ($\\text{g}$), le volume $V$ de la solution en litres ($\\text{L}$) et la concentration massique $C_m$ en grammes par litre ($\\text{g/L}$ ou $\\text{g}\\cdot\\text{L}^{-1}$).",
+        "À partir de cette formule, on déduit deux relations très fréquemment utilisées dans les exercices : la masse de soluté nécessaire pour préparer un volume $V$ de solution de concentration $C_m$ vaut $$m = C_m \\cdot V$$, et le volume de solution contenant une masse $m$ de soluté vaut $$V = \\frac{m}{C_m}$$. Attention à toujours convertir les volumes donnés en $\\text{mL}$ ou $\\text{cm}^3$ en litres ($1\\,\\text{mL} = 1\\,\\text{cm}^3 = 10^{-3}\\,\\text{L}$) avant d'effectuer le calcul.",
+        "Il est essentiel de ne pas confondre la concentration massique $C_m = m_{\\text{soluté}} / V_{\\text{solution}}$ avec la masse volumique $\\rho = m_{\\text{solution}} / V_{\\text{solution}}$. La concentration massique ne prend en compte que la masse du soluté dissous, alors que la masse volumique considère la masse totale du liquide (solvant + soluté)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Concentration massique",
+          "contenu": "La concentration massique vaut $C_m = \\frac{m}{V}$, avec $m$ la masse de soluté dissous (en $\\text{g}$), $V$ le volume de la solution (en $\\text{L}$) et $C_m$ en $\\text{g/L}$. On en tire $m = C_m \\cdot V$ et $V = \\frac{m}{C_m}$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Solution de réhydratation orale (SRO) dans un poste de santé",
+          "contenu": "Un infirmier dissout un sachet contenant $2,6\\,\\text{g}$ de chlorure de sodium ($\\text{NaCl}$) dans de l'eau potable pour obtenir $V = 500\\,\\text{mL}$ de solution. Calculer la concentration massique en $\\text{NaCl}$ de cette solution.",
+          "conclusion": "On convertit d'abord le volume en litres : $V = 500\\,\\text{mL} = 0,5\\,\\text{L}$. Puis $C_m = \\frac{m}{V} = \\frac{2,6}{0,5} = 5,2\\,\\text{g/L}$."
         }
       ],
       "formules": [
         "C_m = \\frac{m}{V}",
-        "C = \\frac{n}{V}",
-        "C_m = C \\times M",
-        "n = \\frac{m}{M}"
+        "m = C_m \\cdot V"
       ]
     },
     {
-      "titre": "2. Préparation d'une solution par dissolution et par dilution",
+      "titre": "3. Quantité de matière, concentration molaire et relation Cm = C · M",
       "explication_complete": [
-        "La préparation d'une solution aqueuse au laboratoire peut s'effectuer selon deux méthodes principales : la dissolution d'un corps pur solide et la dilution d'une solution mère plus concentrée.",
-        "La dissolution consiste à dissoudre une masse précise de soluté solide dans un volume d'eau distillée inférieur au volume final de la fiole jaugée. Les étapes expérimentales rigoureuses sont : pesée de la masse de solide sur une balance de précision, introduction dans une fiole jaugée, ajout d'eau aux trois quarts, agitation pour dissoudre complètement le solide, puis ajustement précis du trait de jauge avec de l'eau distillée en utilisant une pipette, et enfin homogénéisation par retournement.",
-        "La dilution consiste à préparer une solution fille (moins concentrée) à partir d'une solution mère (plus concentrée) par ajout d'eau distillée. Au cours d'une dilution, la quantité de matière $n$ de soluté se conserve : la quantité de matière présente dans la prise d'essai de solution mère est strictement égale à celle présente dans la solution fille finale. On obtient ainsi la relation fondamentale des dilutions : $C_1 \\times V_1 = C_2 \\times V_2$, où $C_1$ et $V_1$ sont respectivement la concentration et le volume prélevé de la solution mère, et $C_2$ et $V_2$ la concentration et le volume de la solution fille."
+        "En chimie, les atomes et les molécules sont tellement petits qu'on les compte par paquets appelés moles (symbole $\\text{mol}$). Une mole contient $N_A = 6,02 \\times 10^{23}$ entités élémentaires (nombre d'Avogadro). La masse d'une mole d'une espèce chimique est sa masse molaire $M$ (en $\\text{g/mol}$), qui se calcule en additionnant les masses molaires atomiques des éléments présents dans la formule chimique. Par exemple, pour la soude $\\text{NaOH}$ : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+        "La quantité de matière $n$ (en $\\text{mol}$) contenue dans un échantillon de masse $m$ (en $\\text{g}$) d'une espèce de masse molaire $M$ (en $\\text{g/mol}$) est donnée par : $$n = \\frac{m}{M}$$ ce qui permet aussi de calculer la masse $m = n \\cdot M$.",
+        "La concentration molaire (ou molarité) $C$ d'une solution représente la quantité de matière $n$ de soluté dissous par litre de solution : $$C = \\frac{n}{V}$$ avec $n$ en $\\text{mol}$, $V$ en $\\text{L}$ et $C$ en $\\text{mol/L}$ (ou $\\text{mol}\\cdot\\text{L}^{-1}$). On en déduit la relation fondamentale de la quantité de matière en solution : $$n = C \\cdot V$$.",
+        "En remplaçant $n$ par $\\frac{m}{M}$ dans l'expression de $C$, on obtient $C = \\frac{m}{M \\cdot V} = \\frac{C_m}{M}$, d'où la relation capitale reliant concentration massique et concentration molaire : $$C_m = C \\cdot M \\quad \\text{et} \\quad C = \\frac{C_m}{M}$$. Cette formule fait le pont direct entre les masses pesées au laboratoire et les quantités de matière nécessaires aux bilans chimiques."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Protocole opératoire d'une dilution",
-          "contenu": "Pour préparer un volume $V_2$ de solution fille de concentration $C_2$ à partir d'une solution mère $C_1$ : 1) Calculer le volume $V_1$ à prélever avec la formule $V_1 = \\frac{C_2 \\times V_2}{C_1}$. 2) Prélever le volume $V_1$ de solution mère à l'aide d'une pipette jaugée munie d'une propipette. 3) Verser ce prélèvement dans une fiole jaugée propre de volume $V_2$. 4) Ajouter de l'eau distillée jusqu'à mi-hauteur, agiter. 5) Compléter délicatement avec de l'eau distillée jusqu'au trait de jauge. 6) Boucher et homogénéiser."
+          "type": "REGLE",
+          "titre": "Triplet fondamental de la chimie en solution",
+          "contenu": "Quantité de matière : $n = \\frac{m}{M} = C \\cdot V$. Concentration molaire : $C = \\frac{n}{V}$ (en $\\text{mol/L}$). Lien entre concentrations : $C_m = C \\cdot M$ (avec $C_m$ en $\\text{g/L}$, $C$ en $\\text{mol/L}$ et $M$ en $\\text{g/mol}$)."
         },
         {
-          "type": "REGLE",
-          "titre": "Conservation de la matière lors de la dilution",
-          "contenu": "La quantité de matière de soluté ne change pas lors de l'adjonction d'eau. On écrit l'égalité : $$n_{\\text{avant}} = n_{\\text{après}} \\implies C_1 V_1 = C_2 V_2$$ Cette formule est indispensable pour tous les exercices de dilution."
+          "type": "METHODE",
+          "titre": "Calculer une masse molaire sans erreur",
+          "contenu": "Multiplier la masse molaire atomique de chaque élément par son indice dans la formule. Exemple pour l'acide sulfurique $\\text{H}_2\\text{SO}_4$ : $M = 2 M(\\text{H}) + M(\\text{S}) + 4 M(\\text{O}) = 2(1) + 32 + 4(16) = 98\\,\\text{g/mol}$."
         }
       ],
       "formules": [
-        "C_1 V_1 = C_2 V_2",
-        "V_1 = \\frac{C_2 V_2}{C_1}"
+        "n = \\frac{m}{M}",
+        "C = \\frac{n}{V}",
+        "C_m = C \\cdot M"
       ]
     },
     {
-      "titre": "3. Solubilité et saturation",
+      "titre": "4. Préparation d’une solution : dissolution et dilution",
       "explication_complete": [
-        "La capacité d'un solvant à dissoudre un soluté n'est pas infinie. Si l'on continue d'ajouter du sel ou du sucre dans un verre d'eau en agitant, arrive un moment où le soluté ne se dissout plus et se dépose au fond du récipient. La solution est alors saturée.",
-        "On appelle solubilité, notée $s$, la concentration massique maximale d'un soluté que l'on peut dissoudre dans un volume donné de solvant (généralement en $\\text{g/L}$ ou en $\\text{mol/L}$) à une température donnée. Si la concentration en soluté est inférieure à la solubilité, la solution est non saturée. Si elle est égale à la solubilité, la solution est saturée.",
-        "La solubilité dépend de plusieurs facteurs physiques, en particulier de la température. Pour la plupart des solides ioniques ou moléculaires, la solubilité augmente lorsque la température augmente. Pour les gaz dissous dans l'eau (comme le dioxygène ou le dioxyde de carbone), la solubilité diminue au contraire lorsque la température augmente."
+        "Au laboratoire du collège, il existe deux méthodes principales pour préparer une solution aqueuse de volume $V$ et de concentration molaire $C$ précis : la dissolution d'un soluté solide et la dilution d'une solution mère plus concentrée.",
+        "Pour préparer une solution par dissolution, on calcule d'abord la masse de solide à peser : $m = n \\cdot M = C \\cdot V \\cdot M$. On pèse cette masse à l'aide d'une balance électronique dans une coupelle, on l'introduit dans une fiole jaugée de volume $V$ à l'aide d'un entonnoir, on rince la coupelle à l'eau distillée, on remplit la fiole aux deux tiers, on agite jusqu'à dissolution complète, puis on complète avec de l'eau distillée jusqu'au trait de jauge (bas du ménisque) et on homogénéise.",
+        "Diluer une solution mère (concentration $C_1$, volume prélevé $V_1$) consiste à lui ajouter de l'eau distillée pour obtenir une solution fille moins concentrée (concentration $C_2 < C_1$, volume final $V_2 > V_1$). Au cours d'une dilution, la quantité de matière de soluté ne varie pas : $n_1 = n_2$. On obtient ainsi la loi fondamentale de la dilution : $$C_1 \\cdot V_1 = C_2 \\cdot V_2$$ (et de même pour les concentrations massiques : $C_{m1} \\cdot V_1 = C_{m2} \\cdot V_2$).",
+        "Le volume d'eau distillée à ajouter vaut $V_{\\text{eau}} = V_2 - V_1$. On définit également le facteur de dilution $F$ (toujours supérieur à $1$) : $$F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$$. Pour réaliser pratiquement une dilution, on prélève le volume $V_1$ de solution mère à l'aide d'une pipette jaugée munie d'une propipette, on le verse dans une fiole jaugée de volume $V_2$, puis on complète à l'eau distillée jusqu'au trait de jauge et on agite."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Seuil de saturation",
-          "contenu": "Une solution est saturée lorsque la quantité de soluté dissous atteint la valeur maximale possible, appelée solubilité $s$. Tout ajout supplémentaire de soluté reste à l'état solide non dissous au fond du récipient."
+          "titre": "Loi de conservation lors d’une dilution",
+          "contenu": "Lors d'une dilution, la quantité de matière de soluté se conserve : $n_{\\text{mère}} = n_{\\text{fille}} \\Rightarrow C_1 \\cdot V_1 = C_2 \\cdot V_2$. Le volume d'eau ajouté est $V_{\\text{eau}} = V_2 - V_1$ et le facteur de dilution vaut $F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$."
         },
         {
           "type": "ATTENTION",
-          "titre": "Influence de la température",
-          "contenu": "La solubilité d'un corps solide dépend de la température. Préciser toujours la température lors de l'étude de la solubilité d'une substance chimique."
+          "titre": "Sécurité lors de la dilution d’un acide concentré",
+          "contenu": "On ne verse JAMAIS d'eau dans un acide concentré (risque de projections brûlantes par réaction très exothermique). On verse toujours l'acide lentement dans l'eau déjà présente dans la fiole."
         }
       ],
       "formules": [
-        "s = \\frac{m_{\\text{max}}}{V}"
+        "C_1 \\cdot V_1 = C_2 \\cdot V_2",
+        "V_{\\text{eau}} = V_2 - V_1",
+        "F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}"
       ]
     }
   ],
@@ -106,177 +164,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Préparation d'une solution de permanganate de potassium",
-      "enonce": "Au laboratoire de chimie du lycée de Pikine à Dakar, un élève souhaite préparer un volume $V = 200\\text{ mL}$ de solution aqueuse de permanganate de potassium ($\\text{KMnO}_4$) de concentration molaire $C = 0,05\\text{ mol/L}$. Données : $M(\\text{K}) = 39\\text{ g/mol}$, $M(\\text{Mn}) = 55\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$. 1) Calculer la masse molaire $M$ du permanganate de potassium. 2) Déterminer la quantité de matière $n$ de soluté nécessaire. 3) Calculer la masse $m$ de $\\text{KMnO}_4$ à peser.",
+      "titre": "Concentration massique et molaire d’une solution de soude",
+      "enonce": "On dissout $m = 8\\,\\text{g}$ d'hydroxyde de sodium ($\\text{NaOH}$) dans de l'eau distillée pour obtenir $V = 500\\,\\text{mL}$ de solution.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaOH})$.\n2. Calculer la concentration massique $C_m$ de la solution en $\\text{g/L}$.\n3. Calculer la quantité de matière $n$ de $\\text{NaOH}$ dissous, puis la concentration molaire $C$ de la solution.",
       "corrige_etapes": [
-        "1) Calcul de la masse molaire : $M(\\text{KMnO}_4) = 39 + 55 + (16 \\times 4) = 94 + 64 = 158\\text{ g/mol}$.",
-        "2) Calcul de la quantité de matière : $n = C \\times V = 0,05\\text{ mol/L} \\times 0,200\\text{ L} = 0,010\\text{ mol}$.",
-        "3) Calcul de la masse : $m = n \\times M = 0,010\\text{ mol} \\times 158\\text{ g/mol} = 1,58\\text{ g}$. L'élève doit donc peser $1,58\\text{ g}$ de $\\text{KMnO}_4$."
+        "1. Masse molaire de $\\text{NaOH}$ : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+        "2. Volume en litres : $V = 500\\,\\text{mL} = 0,5\\,\\text{L}$. Concentration massique : $C_m = \\frac{m}{V} = \\frac{8}{0,5} = 16\\,\\text{g/L}$.",
+        "3. Quantité de matière : $n = \\frac{m}{M} = \\frac{8}{40} = 0,2\\,\\text{mol}$.",
+        "4. Concentration molaire : $C = \\frac{n}{V} = \\frac{0,2}{0,5} = 0,4\\,\\text{mol/L}$ (vérification : $C = \\frac{C_m}{M} = \\frac{16}{40} = 0,4\\,\\text{mol/L}$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Dilution d'un antiseptique",
-      "enonce": "Une infirmière dans un poste de santé à Thiès dispose d'une solution mère antiseptique de concentration molaire $C_1 = 0,20\\text{ mol/L}$. Elle souhaite préparer un volume $V_2 = 250\\text{ mL}$ de solution fille diluée de concentration $C_2 = 0,04\\text{ mol/L}$. Calculer le volume $V_1$ de solution mère à prélever.",
+      "titre": "Préparation d’une solution de chlorure de sodium par dissolution",
+      "enonce": "Un élève de 3ème au CEM de Saint-Louis souhaite préparer $V = 250\\,\\text{mL}$ d'une solution aqueuse de chlorure de sodium ($\\text{NaCl}$) de concentration molaire $C = 0,2\\,\\text{mol/L}$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaCl})$.\n2. Calculer la quantité de matière $n$ de $\\text{NaCl}$ nécessaire.\n3. Calculer la masse $m$ de sel à peser.\n4. Citer deux instruments de verrerie indispensables pour préparer cette solution avec précision.",
       "corrige_etapes": [
-        "1) Rappeler la formule de conservation de la quantité de matière lors de la dilution : $C_1 \\times V_1 = C_2 \\times V_2$.",
-        "2) Isoler le volume $V_1$ : $V_1 = \\frac{C_2 \\times V_2}{C_1}$.",
-        "3) Effectuer l'application numérique avec $V_2$ en millilitres ou en litres (ici $V_2 = 250\\text{ mL}$) : $V_1 = \\frac{0,04 \\times 250}{0,20} = \\frac{10}{0,20} = 50\\text{ mL}$.",
-        "4) Conclusion : L'infirmière doit prélever $50\\text{ mL}$ de solution mère à l'aide d'une pipette jaugée et compléter avec de l'eau distillée dans une fiole jaugée de $250\\text{ mL}$."
+        "1. Masse molaire : $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\,\\text{g/mol}$.",
+        "2. Volume en litres : $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Quantité de matière : $n = C \\cdot V = 0,2 \\times 0,25 = 0,05\\,\\text{mol}$.",
+        "3. Masse de sel à peser : $m = n \\cdot M = 0,05 \\times 58,5 = 2,925\\,\\text{g}$.",
+        "4. Matériel indispensable : une fiole jaugée de $250\\,\\text{mL}$ et un entonnoir (en plus de la balance électronique et de la pissette d'eau distillée)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté montrant une pipette jaugée prélevant 50 mL d'un bécher vers une fiole jaugée de 250 mL."
+      "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Sérum physiologique et concentrations",
-      "enonce": "Le sérum physiologique utilisé en médecine est une solution aqueuse de chlorure de sodium ($\\text{NaCl}$) de concentration massique $C_m = 9,0\\text{ g/L}$. 1) Calculer la concentration molaire $C$ de cette solution. Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35,5\\text{ g/mol}$. 2) Quel volume d'eau faut-il ajouter à $V_1 = 100\\text{ mL}$ de ce sérum pour obtenir une solution de concentration molaire $C_2 = 0,030\\text{ mol/L}$ ?",
+      "titre": "Dilution d’une solution d’acide chlorhydrique",
+      "enonce": "On dispose au laboratoire d'une solution mère $S_1$ d'acide chlorhydrique de concentration molaire $C_1 = 2\\,\\text{mol/L}$. On veut préparer un volume $V_2 = 500\\,\\text{mL}$ d'une solution fille $S_2$ de concentration $C_2 = 0,1\\,\\text{mol/L}$.\n1. Calculer le facteur de dilution $F$.\n2. Calculer le volume $V_1$ de solution mère à prélever (en $\\text{mL}$).\n3. Quel volume d'eau distillée $V_{\\text{eau}}$ faudra-t-il ajouter ?\n4. Calculer la concentration massique $C_{m2}$ de la solution fille $S_2$. Données : $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.",
       "corrige_etapes": [
-        "1) Masse molaire de $\\text{NaCl}$ : $M = 23 + 35,5 = 58,5\\text{ g/mol}$.",
-        "2) Concentration molaire $C_1$ : $C_1 = \\frac{C_m}{M} = \\frac{9,0}{58,5} \\approx 0,154\\text{ mol/L}$.",
-        "3) Calcul du volume de la solution fille $V_2$ par conservation : $C_1 V_1 = C_2 V_2 \\implies V_2 = \\frac{C_1 V_1}{C_2} = \\frac{0,154 \\times 100}{0,030} \\approx 513,3\\text{ mL}$.",
-        "4) Calcul du volume d'eau à ajouter : $V_{\\text{eau}} = V_2 - V_1 = 513,3 - 100 = 413,3\\text{ mL}$."
+        "1. Facteur de dilution : $F = \\frac{C_1}{C_2} = \\frac{2}{0,1} = 20$ (on dilue $20$ fois).",
+        "2. D'après la loi de dilution $C_1 V_1 = C_2 V_2$ : $V_1 = \\frac{C_2 \\cdot V_2}{C_1} = \\frac{0,1 \\times 500}{2} = 25\\,\\text{mL}$.",
+        "3. Volume d'eau distillée ajouté : $V_{\\text{eau}} = V_2 - V_1 = 500 - 25 = 475\\,\\text{mL}$.",
+        "4. Masse molaire : $M(\\text{HCl}) = 1 + 35,5 = 36,5\\,\\text{g/mol}$. Concentration massique : $C_{m2} = C_2 \\cdot M(\\text{HCl}) = 0,1 \\times 36,5 = 3,65\\,\\text{g/L}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Problème de synthèse inspiré du BFEM",
-      "enonce": "Au cours d'une séance de travaux pratiques au Sénégal, un groupe d'élèves prépare une solution aqueuse de sulfate de cuivre pentahydraté ($\\text{CuSO}_4, 5\\text{H}_2\\text{O}$) en dissolvant une masse $m = 12,5\\text{ g}$ de ce solide dans de l'eau distillée pour obtenir un volume $V = 500\\text{ mL}$ de solution. Données : $M(\\text{Cu}) = 63,5\\text{ g/mol}$, $M(\\text{S}) = 32\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$, $M(\\text{H}) = 1\\text{ g/mol}$. 1) Calculer la masse molaire moléculaire du sulfate de cuivre pentahydraté. 2) Déterminer la concentration massique $C_m$ de la solution obtenue. 3) En déduire sa concentration molaire $C$. 4) On prélève $V_A = 20\\text{ mL}$ de cette solution que l'on verse dans une fiole jaugée de $V_B = 100\\text{ mL}$ avant d'ajuster au trait de jauge. Quelle est la concentration molaire $C_B$ de la nouvelle solution ?",
+      "type": "Approfondissement",
+      "titre": "Solubilité et saturation d’une eau salée",
+      "enonce": "À $20\\,^{\\circ}\\text{C}$, la solubilité du sulfate de cuivre anhydre ($\\text{CuSO}_4$) dans l'eau est $s = 200\\,\\text{g/L}$. On introduit $m = 60\\,\\text{g}$ de $\\text{CuSO}_4$ dans $V = 250\\,\\text{mL}$ d'eau distillée à $20\\,^{\\circ}\\text{C}$ et on agite longuement.\nDonnées : $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Quelle est la masse maximale $m_{\\max}$ de $\\text{CuSO}_4$ que l'on peut dissoudre dans $250\\,\\text{mL}$ d'eau ?\n2. La solution obtenue est-elle saturée ? Justifier et calculer la masse de solide non dissous restant au fond du bécher.\n3. Calculer la concentration massique et la concentration molaire de la solution filtrée.",
       "corrige_etapes": [
-        "1) Masse molaire : $M = 63,5 + 32 + (16 \\times 4) + 5 \\times (2 \\times 1 + 16) = 63,5 + 32 + 64 + 5 \\times 18 = 159,5 + 90 = 249,5\\text{ g/mol}$.",
-        "2) Concentration massique : $C_m = \\frac{m}{V} = \\frac{12,5\\text{ g}}{0,500\\text{ L}} = 25,0\\text{ g/L}$.",
-        "3) Concentration molaire : $C = \\frac{C_m}{M} = \\frac{25,0}{249,5} \\approx 0,10\\text{ mol/L}$.",
-        "4) Concentration de la solution diluée : par conservation $C_A V_A = C_B V_B \\implies C_B = \\frac{C_A \\times V_A}{V_B} = \\frac{0,10 \\times 20}{100} = 0,02\\text{ mol/L}$."
+        "1. Volume en litres : $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Masse maximale dissoluble : $m_{\\max} = s \\cdot V = 200 \\times 0,25 = 50\\,\\text{g}$.",
+        "2. Comme on a introduit $60\\,\\text{g} > 50\\,\\text{g}$, la solution est saturée. Masse de solide non dissous : $m_{\\text{dépôt}} = 60 - 50 = 10\\,\\text{g}$.",
+        "3. Après filtration, la solution contient exactement $50\\,\\text{g}$ dans $0,25\\,\\text{L}$, donc $C_m = s = 200\\,\\text{g/L}$.",
+        "4. Masse molaire : $M(\\text{CuSO}_4) = 63,5 + 32 + 4 \\times 16 = 159,5\\,\\text{g/mol}$. Concentration molaire : $C = \\frac{C_m}{M} = \\frac{200}{159,5} \\approx 1,25\\,\\text{mol/L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Étude d’une solution d’acide sulfurique",
+      "enonce": "On prépare une solution aqueuse $S_1$ en dissolvant $m = 4,9\\,\\text{g}$ d'acide sulfurique pur ($\\text{H}_2\\text{SO}_4$) dans de l'eau distillée pour obtenir un volume $V_1 = 200\\,\\text{mL}$.\nDonnées : $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{H}_2\\text{SO}_4)$.\n2. Calculer la concentration massique $C_{m1}$ et la concentration molaire $C_1$ de la solution $S_1$.\n3. On prélève $V_p = 40\\,\\text{mL}$ de la solution $S_1$ que l'on introduit dans une fiole jaugée de $200\\,\\text{mL}$, puis on complète jusqu'au trait de jauge avec de l'eau distillée. On obtient une solution $S_2$.\n   a) Quelle est la quantité de matière d'acide sulfurique contenue dans les $40\\,\\text{mL}$ prélevés ?\n   b) Calculer la concentration molaire $C_2$ et la concentration massique $C_{m2}$ de la solution $S_2$.",
+      "corrige_etapes": [
+        "1. Masse molaire : $M(\\text{H}_2\\text{SO}_4) = 2 \\times 1 + 32 + 4 \\times 16 = 98\\,\\text{g/mol}$.",
+        "2. Volume $V_1 = 200\\,\\text{mL} = 0,2\\,\\text{L}$. Concentration massique : $C_{m1} = \\frac{m}{V_1} = \\frac{4,9}{0,2} = 24,5\\,\\text{g/L}$. Concentration molaire : $C_1 = \\frac{C_{m1}}{M} = \\frac{24,5}{98} = 0,25\\,\\text{mol/L}$.",
+        "3. a) Dans $V_p = 40\\,\\text{mL} = 0,04\\,\\text{L}$ : $n_p = C_1 \\cdot V_p = 0,25 \\times 0,04 = 0,01\\,\\text{mol}$.",
+        "3. b) Par conservation de la quantité de matière lors de la dilution dans $V_2 = 200\\,\\text{mL} = 0,2\\,\\text{L}$ : $C_2 = \\frac{n_p}{V_2} = \\frac{0,01}{0,2} = 0,05\\,\\text{mol/L}$ (ou $C_2 = C_1 \\cdot \\frac{V_p}{V_2} = 0,25 \\times \\frac{40}{200} = 0,05\\,\\text{mol/L}$). Concentration massique : $C_{m2} = C_2 \\cdot M = 0,05 \\times 98 = 4,9\\,\\text{g/L}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Mélange de deux solutions de même soluté",
+      "enonce": "Au laboratoire de chimie d'un lycée de Dakar, on mélange :\n- $V_1 = 100\\,\\text{mL}$ d'une solution $S_1$ d'hydroxyde de potassium ($\\text{KOH}$) de concentration molaire $C_1 = 0,4\\,\\text{mol/L}$ ;\n- $V_2 = 150\\,\\text{mL}$ d'une solution $S_2$ de même soluté ($\\text{KOH}$) de concentration massique $C_{m2} = 11,2\\,\\text{g/L}$.\nDonnées : $M(\\text{K}) = 39\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{KOH})$.\n2. Calculer la concentration molaire $C_2$ de la solution $S_2$.\n3. Calculer les quantités de matière $n_1$ et $n_2$ de $\\text{KOH}$ apportées respectivement par $S_1$ et $S_2$.\n4. En déduire la concentration molaire $C$ et la concentration massique $C_m$ du mélange final (on suppose les volumes additifs : $V = V_1 + V_2$).",
+      "corrige_etapes": [
+        "1. Masse molaire : $M(\\text{KOH}) = 39 + 16 + 1 = 56\\,\\text{g/mol}$.",
+        "2. Concentration molaire de $S_2$ : $C_2 = \\frac{C_{m2}}{M} = \\frac{11,2}{56} = 0,2\\,\\text{mol/L}$.",
+        "3. Quantités de matière :\n- $n_1 = C_1 \\cdot V_1 = 0,4 \\times 0,100 = 0,04\\,\\text{mol}$.\n- $n_2 = C_2 \\cdot V_2 = 0,2 \\times 0,150 = 0,03\\,\\text{mol}$.",
+        "4. Quantité totale : $n = n_1 + n_2 = 0,04 + 0,03 = 0,07\\,\\text{mol}$. Volume total : $V = 100 + 150 = 250\\,\\text{mL} = 0,25\\,\\text{L}$.",
+        "Concentration molaire du mélange : $C = \\frac{n}{V} = \\frac{0,07}{0,25} = 0,28\\,\\text{mol/L}$. Concentration massique : $C_m = C \\cdot M = 0,28 \\times 56 = 15,68\\,\\text{g/L}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'appelle-t-on soluté dans une solution aqueuse ?",
+      "question": "Dans une solution aqueuse de sulfate de cuivre, quel est le soluté ?",
       "options": [
-        "Le liquide majoritaire qui dissout les autres substances",
-        "L'espèce chimique dissoute dans le solvant",
-        "Le mélange homogène obtenu",
-        "Le récipient utilisé pour la dissolution"
+        "L'eau",
+        "Le sulfate de cuivre",
+        "Le bécher",
+        "L'air"
       ],
       "correctIndex": 1,
-      "explanation": "Le soluté est l'espèce chimique (solide, liquide ou gaz) qui est dissoute par le solvant."
+      "explanation": "Le soluté est l'espèce dissoute (ici le sulfate de cuivre) et le solvant est l'eau."
     },
     {
-      "question": "Quelle est l'unité légale de la concentration massique C_m ?",
+      "question": "Quelle est l'unité usuelle de la concentration massique $C_m$ ?",
       "options": [
-        "mol/L",
-        "g/mol",
-        "g/L",
-        "L/mol"
+        "$\\text{mol/L}$",
+        "$\\text{g/mol}$",
+        "$\\text{g/L}$",
+        "$\\text{kg/m}^3$ uniquement"
       ],
       "correctIndex": 2,
-      "explanation": "La concentration massique exprime une masse par unité de volume, son unité usuelle est le g/L."
+      "explanation": "La concentration massique $C_m = m / V$ s'exprime couramment en grammes par litre ($\\text{g/L}$)."
     },
     {
-      "question": "Quelle relation lie la concentration massique C_m, la concentration molaire C et la masse molaire M ?",
+      "question": "On dissout $15\\,\\text{g}$ de sucre dans $500\\,\\text{mL}$ d'eau. Quelle est la concentration massique de la solution ?",
       "options": [
-        "C_m = C \\times M",
-        "C = C_m \\times M",
-        "C_m = \\frac{M}{C}",
-        "C = \\frac{M}{C_m}"
+        "$7,5\\,\\text{g/L}$",
+        "$30\\,\\text{g/L}$",
+        "$0,03\\,\\text{g/L}$",
+        "$15\\,\\text{g/L}$"
       ],
-      "correctIndex": 0,
-      "explanation": "La relation est C_m = C \\times M, car C_m = m/V et C = n/V avec n = m/M."
+      "correctIndex": 1,
+      "explanation": "$V = 500\\,\\text{mL} = 0,5\\,\\text{L}$, donc $C_m = 15 / 0,5 = 30\\,\\text{g/L}$."
     },
     {
-      "question": "Au cours d'une dilution, quelle grandeur se conserve ?",
+      "question": "Quelle est la masse molaire de l'hydroxyde de sodium $\\text{NaOH}$ ($M(\\text{Na})=23, M(\\text{O})=16, M(\\text{H})=1$) ?",
       "options": [
-        "Le volume total de la solution",
-        "La concentration molaire",
+        "$39\\,\\text{g/mol}$",
+        "$40\\,\\text{g/mol}$",
+        "$58,5\\,\\text{g/mol}$",
+        "$24\\,\\text{g/mol}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$."
+    },
+    {
+      "question": "Quelle est la quantité de matière contenue dans $20\\,\\text{g}$ de $\\text{NaOH}$ ($M = 40\\,\\text{g/mol}$) ?",
+      "options": [
+        "$2\\,\\text{mol}$",
+        "$0,5\\,\\text{mol}$",
+        "$800\\,\\text{mol}$",
+        "$0,2\\,\\text{mol}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$n = m / M = 20 / 40 = 0,5\\,\\text{mol}$."
+    },
+    {
+      "question": "Quelle relation relie la concentration massique $C_m$, la concentration molaire $C$ et la masse molaire $M$ ?",
+      "options": [
+        "$C_m = C / M$",
+        "$C_m = C \\cdot M$",
+        "$C = C_m \\cdot M$",
+        "$M = C \\cdot C_m$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque $m = n \\cdot M$, en divisant par $V$ on obtient $C_m = C \\cdot M$."
+    },
+    {
+      "question": "Quelle est la concentration molaire d'une solution de $\\text{NaOH}$ ($M = 40\\,\\text{g/mol}$) de concentration massique $C_m = 8\\,\\text{g/L}$ ?",
+      "options": [
+        "$320\\,\\text{mol/L}$",
+        "$5\\,\\text{mol/L}$",
+        "$0,2\\,\\text{mol/L}$",
+        "$0,5\\,\\text{mol/L}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$C = C_m / M = 8 / 40 = 0,2\\,\\text{mol/L}$."
+    },
+    {
+      "question": "Que se conserve-t-il au cours de la dilution d'une solution aqueuse ?",
+      "options": [
+        "Le volume",
+        "La concentration",
         "La quantité de matière de soluté",
-        "La masse du solvant pur"
+        "La masse de solvant"
       ],
       "correctIndex": 2,
-      "explanation": "Ajouter de l'eau ne modifie pas la quantité de matière n de soluté présente dans la fiole."
+      "explanation": "Lorsqu'on ajoute de l'eau, on n'ajoute pas de soluté : $n_1 = n_2$, soit $C_1 V_1 = C_2 V_2$."
     },
     {
-      "question": "Quelle formule utilise-t-on pour calculer le volume à prélever lors d'une dilution ?",
+      "question": "On dilue $20\\,\\text{mL}$ d'une solution de concentration $1\\,\\text{mol/L}$ pour obtenir $100\\,\\text{mL}$ de solution fille. Quelle est la nouvelle concentration ?",
       "options": [
-        "V_1 = \\frac{C_1 V_2}{C_2}",
-        "V_1 = \\frac{C_2 V_2}{C_1}",
-        "V_1 = C_1 C_2 V_2",
-        "V_1 = \\frac{C_1 C_2}{V_2}"
+        "$5\\,\\text{mol/L}$",
+        "$0,2\\,\\text{mol/L}$",
+        "$0,5\\,\\text{mol/L}$",
+        "$0,02\\,\\text{mol/L}$"
       ],
       "correctIndex": 1,
-      "explanation": "D'après C_1 V_1 = C_2 V_2, on isole V_1 = (C_2 V_2) / C_1."
+      "explanation": "$C_2 = C_1 V_1 / V_2 = (1 \\times 20) / 100 = 0,2\\,\\text{mol/L}$."
     },
     {
-      "question": "Quand dit-on qu'une solution est saturée ?",
+      "question": "Dans la question précédente, quel volume d'eau distillée a-t-on ajouté ?",
       "options": [
-        "Lorsqu'elle ne contient aucun soluté",
-        "Lorsque le solvant a entièrement disparu par évaporation",
-        "Lorsque la quantité de soluté dissous atteint la valeur maximale de solubilité",
-        "Lorsque la température est exactement de 25 degrés Celsius"
+        "$100\\,\\text{mL}$",
+        "$80\\,\\text{mL}$",
+        "$20\\,\\text{mL}$",
+        "$120\\,\\text{mL}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V_{\\text{eau}} = V_2 - V_1 = 100 - 20 = 80\\,\\text{mL}$."
+    },
+    {
+      "question": "Quelle verrerie utilise-t-on pour mesurer avec précision le volume final d'une solution préparée par dissolution ou dilution ?",
+      "options": [
+        "Un bécher",
+        "Un erlenmeyer",
+        "Une fiole jaugée",
+        "Un tube à essais"
       ],
       "correctIndex": 2,
-      "explanation": "Une solution est saturée lorsque le maximum de soluté a été dissous et qu'un excédent commence à se déposer."
+      "explanation": "La fiole jaugée possède un trait de jauge précis permettant d'ajuster exactement le volume final de la solution."
     },
     {
-      "question": "Si l'on double le volume d'eau en conservant la même masse de soluté, que devient la concentration massique ?",
+      "question": "Quand dit-on qu'une solution aqueuse est saturée ?",
       "options": [
-        "Elle est multipliée par 2",
-        "Elle est divisée par 2",
-        "Elle reste inchangée",
-        "Elle est multipliée par 4"
+        "Quand elle est très diluée",
+        "Quand l'eau ne peut plus dissoudre de soluté supplémentaire à cette température",
+        "Quand elle est transparente",
+        "Quand sa concentration vaut $1\\,\\text{mol/L}$"
       ],
       "correctIndex": 1,
-      "explanation": "Puisque C_m = m / V, si le volume V est doublé, la concentration massique est divisée par 2."
+      "explanation": "Une solution est saturée lorsque la solubilité maximale du soluté dans le solvant est atteinte et qu'un excès reste solide."
     }
   ],
   "fiche_memo": [
-    "Une solution aqueuse est composée d'un soluté dissous dans l'eau (solvant).",
-    "Concentration massique : C_m = \\frac{m}{V} (en g/L).",
-    "Concentration molaire : C = \\frac{n}{V} (en mol/L).",
-    "Relation fondamentale : C_m = C \\times M.",
-    "Conservation lors d'une dilution : C_1 V_1 = C_2 V_2.",
-    "Volume à prélever pour une dilution : V_1 = \\frac{C_2 V_2}{C_1}.",
-    "Une solution est saturée lorsque la concentration en soluté atteint sa solubilité maximale s."
+    "Solution aqueuse : mélange homogène constitué d’un soluté dissous dans l’eau (solvant).",
+    "Concentration massique : $C_m = \\frac{m}{V}$ (en $\\text{g/L}$), d’où $m = C_m \\cdot V$.",
+    "Quantité de matière : $n = \\frac{m}{M}$ (en $\\text{mol}$), où $M$ est la masse molaire en $\\text{g/mol}$.",
+    "Concentration molaire : $C = \\frac{n}{V}$ (en $\\text{mol/L}$), d’où $n = C \\cdot V$.",
+    "Relation entre les deux concentrations : $C_m = C \\cdot M$ et $C = \\frac{C_m}{M}$.",
+    "Loi de dilution : $C_1 \\cdot V_1 = C_2 \\cdot V_2$ (conservation de la quantité de matière de soluté).",
+    "Volume d’eau ajouté lors d’une dilution : $V_{\\text{eau}} = V_2 - V_1$ ; facteur de dilution : $F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}$.",
+    "Conversions clés : $1\\,\\text{L} = 1000\\,\\text{mL} = 1000\\,\\text{cm}^3$ ; toujours verser l’acide dans l’eau, jamais l’inverse."
   ],
   "lexique": [
     {
-      "terme": "Solution aqueuse",
-      "definition": "Mélange homogène obtenu par dissolution d'un soluté dans l'eau."
+      "terme": "Solvant",
+      "definition": "Liquide majoritaire capable de dissoudre d'autres substances. Pour une solution aqueuse, le solvant est l'eau."
     },
     {
       "terme": "Soluté",
       "definition": "Espèce chimique (solide, liquide ou gaz) dissoute dans un solvant."
     },
     {
-      "terme": "Solvant",
-      "definition": "Substance, le plus souvent liquide (ici l'eau), qui dissout le soluté."
+      "terme": "Solution saturée",
+      "definition": "Solution qui contient la masse maximale de soluté qu'elle peut dissoudre à une température donnée."
     },
     {
-      "terme": "Concentration massique",
-      "definition": "Masse de soluté dissous par litre de solution (exprimée en g/L)."
+      "terme": "Solubilité ($s$)",
+      "definition": "Masse maximale de soluté que l'on peut dissoudre dans $1\\,\\text{L}$ de solvant à une température fixée (en $\\text{g/L}$)."
     },
     {
-      "terme": "Concentration molaire",
-      "definition": "Quantité de matière de soluté dissous par litre de solution (exprimée en mol/L)."
+      "terme": "Concentration massique ($C_m$)",
+      "definition": "Masse de soluté dissous par litre de solution : $C_m = m / V$ (en $\\text{g/L}$)."
+    },
+    {
+      "terme": "Mole (mol)",
+      "definition": "Unité SI de quantité de matière correspondant à $6,02 \\times 10^{23}$ entités chimiques."
+    },
+    {
+      "terme": "Masse molaire ($M$)",
+      "definition": "Masse d'une mole d'une espèce chimique, exprimée en $\\text{g/mol}$."
+    },
+    {
+      "terme": "Concentration molaire ($C$)",
+      "definition": "Quantité de matière de soluté dissous par litre de solution : $C = n / V$ (en $\\text{mol/L}$)."
     },
     {
       "terme": "Dilution",
-      "definition": "Opération consistant à diminuer la concentration d'une solution par ajout d'eau distillée."
+      "definition": "Opération consistant à ajouter du solvant à une solution mère pour diminuer sa concentration sans changer la quantité de soluté."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Quelle est la formule de la concentration massique $C_m$ ?",
+      "back": "$C_m = \\frac{m}{V}$, avec $m$ en grammes ($\\text{g}$), $V$ en litres ($\\text{L}$) et $C_m$ en $\\text{g/L}$."
     },
     {
-      "terme": "Solubilité",
-      "definition": "Quantité maximale de soluté que l'on peut dissoudre dans un volume donné de solvant à une température donnée."
+      "tag": "Formule",
+      "front": "Quelle est la formule de la concentration molaire $C$ ?",
+      "back": "$C = \\frac{n}{V}$, avec $n = \\frac{m}{M}$ en moles ($\\text{mol}$), $V$ en litres ($\\text{L}$) et $C$ en $\\text{mol/L}$."
+    },
+    {
+      "tag": "Relation clé",
+      "front": "Comment passer directement de $C$ à $C_m$ ?",
+      "back": "$C_m = C \\cdot M$ (et inversement $C = \\frac{C_m}{M}$), où $M$ est la masse molaire du soluté en $\\text{g/mol}$."
+    },
+    {
+      "tag": "Dilution",
+      "front": "Énoncer la loi de la dilution et la formule du volume d’eau ajouté.",
+      "back": "$C_1 \\cdot V_1 = C_2 \\cdot V_2$ (conservation de $n$), et $V_{\\text{eau}} = V_2 - V_1$."
+    },
+    {
+      "tag": "Verrerie",
+      "front": "Quels instruments précis utilise-t-on pour réaliser une dilution ?",
+      "back": "Une pipette jaugée (avec propipette) pour prélever $V_1$ et une fiole jaugée de volume $V_2$ pour ajuster avec de l’eau distillée."
+    },
+    {
+      "tag": "Sécurité",
+      "front": "Quelle règle de sécurité respecter pour diluer un acide concentré ?",
+      "back": "Toujours verser l'acide dans l'eau (jamais l'eau dans l'acide) pour éviter les projections brûlantes."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 5 : Chimie",
-  "resume_court": "Etude approfondie des solutions aqueuses : calculs des concentrations massique et molaire, relation C_m = C x M, protocoles expérimentaux de dissolution et de dilution (C_1 V_1 = C_2 V_2), et notions de solubilité et de saturation."
+  }
 }

@@ -1,105 +1,164 @@
 {
   "id": "3eme-pc-05-electrisation-courant",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 5,
   "titre_chapitre": "P5. Électrisation par frottement, le courant électrique",
   "duree_heures": 4,
+  "partie": "Partie 3 : Physique — Électricité",
+  "resume_court": "Phénomènes d’électrisation (frottement, contact, influence), deux espèces de charges électriques, interprétation électronique ($e = 1,6 \\times 10^{-19}\\text{ C}$), nature du courant électrique dans les métaux et les électrolytes, sens conventionnel contre sens des électrons, quantité d’électricité et intensité ($Q = I \\cdot t = n \\cdot e$).",
   "objectifs_pedagogiques": [
-    "Expliquer l'électrisation par frottement par un transfert d'électrons.",
-    "Distinguer sens conventionnel du courant et sens réel des électrons dans les métaux.",
-    "Appliquer la formule Q = I * t pour calculer la quantité d'électricité.",
-    "Appliquer les lois des nœuds et des mailles dans les circuits électriques."
+    "Décrire les trois modes d’électrisation d’un corps (par frottement, par contact et par influence) et énoncer les lois d’attraction et de répulsion électrostatiques.",
+    "Expliquer l’électrisation par un transfert d’électrons et calculer une charge électrique $q = \\pm n \\cdot e$.",
+    "Expliquer la nature du courant électrique dans les conducteurs métalliques (déplacement d’électrons libres) et dans les électrolytes (double migration d’ions).",
+    "Distinguer le sens conventionnel du courant électrique du sens réel de déplacement des électrons à l’extérieur d’un générateur.",
+    "Appliquer la relation $Q = I \\cdot t = n \\cdot e$, mesurer une intensité à l’ampèremètre et utiliser les lois des intensités (unicité en série, loi des nœuds)."
   ],
   "prerequis": [
-    "Notions de base sur les circuits électriques en classe de 4ème (générateur, récepteur, interrupteur).",
-    "Structure de l'atome (noyau et électrons) vue en chimie.",
-    "Utilisation des appareils de mesure (ampèremètre, voltmètre)."
+    "Circuit électrique simple (générateur, lampe, interrupteur, fils de connexion) et distinction entre conducteurs et isolants.",
+    "Branchement en série et branchement en dérivation (parallèle).",
+    "Écriture scientifique et calcul avec les puissances de dix ($10^{-19}$, $10^{18}$, etc.)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que se passe-t-il lorsqu’on approche une règle en plastique frottée sur un chiffon sec de petits bouts de papier ?",
+      "options": [
+        "Les bouts de papier sont repoussés immédiatement",
+        "Les bouts de papier sont attirés par la règle",
+        "La règle devient chaude et fond",
+        "Rien ne se passe jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frottée sur un tissu sec, la règle en plastique s’électrise et attire des corps légers neutres comme de petits morceaux de papier."
+    },
+    {
+      "question": "Comment branche-t-on un ampèremètre dans un circuit pour mesurer l’intensité du courant ?",
+      "options": [
+        "En dérivation aux bornes de la pile",
+        "En série dans la branche traversée par le courant à mesurer",
+        "Sans le relier au circuit",
+        "Uniquement sur la borne négative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un ampèremètre se branche toujours en série dans le circuit, le courant entrant par sa borne $+$ (ou $\\text{A/mA}$) et sortant par sa borne $\\text{COM}$."
+    },
+    {
+      "question": "Quelle est l’unité légale de l’intensité du courant électrique ?",
+      "options": [
+        "Le volt ($\\text{V}$)",
+        "L’ohm ($\\Omega$)",
+        "L’ampère ($\\text{A}$)",
+        "Le watt ($\\text{W}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’intensité du courant électrique se mesure en ampères, de symbole $\\text{A}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Électrisation par frottement et structure électrique de la matière",
+      "titre": "1. Modes d’électrisation et deux espèces d’électricité",
       "explication_complete": [
-        "L'électrisation est un phénomène physique par lequel un corps acquiert des propriétés électriques, le plus souvent suite à un frottement. Par exemple, si l'on frotte une règle en plastique ou un stylo à bille contre un tissu en laine ou contre des cheveux secs, ce stylo attire de petits morceaux de papier. Ce phénomène, observé dès l'Antiquité avec l'ambre, trouve sa pleine explication dans la structure microscopique de la matière.",
-        "Tout corps est constitué d'atomes. Un atome est formé d'un noyau central chargé positivement et d'électrons en mouvement autour de ce noyau, porteurs d'une charge électrique élémentaire négative. Dans les conditions ordinaires, un atome est électriquement neutre car il possède autant de charges positives dans son noyau que d'électrons autour.",
-        "Lorsque l'on frotte deux corps de natures différentes, les forces de frottement arrachent des électrons à l'un des matériaux pour les transférer sur l'autre. Le corps qui cède des électrons se retrouve en défaut d'électrons : il possède plus de charges positives que de charges négatives, il est chargé positivement. Le corps qui reçoit les électrons se trouve en excès d'électrons : il est chargé négativement.",
-        "Il existe ainsi deux espèces d'électricité : l'électricité positive et l'électricité négative. Deux corps portant des charges de même signe se repoussent, tandis que deux corps portant des charges de signes contraires s'attirent."
+        "Un corps est dit électrisé lorsqu’il acquiert la propriété d’attirer des objets très légers (petits morceaux de papier, moelle de sureau, cheveux) sans les toucher. On distingue trois modes principaux d’électrisation : l’électrisation par frottement (en frottant vigoureusement une règle en PVC, une baguette d’ébonite ou de verre avec un chiffon sec en laine ou en soie), l’électrisation par contact (lorsqu’un corps déjà électrisé touche un corps neutre, lui cédant une partie de sa charge) et l’électrisation par influence (lorsqu’un corps chargé approché sans contact d’un conducteur neutre provoque une séparation locale des charges à l’intérieur de ce conducteur).",
+        "Des expériences simples menées avec un pendule électrostatique (petite boule légère recouverte d’aluminium suspendue à un fil isolant) et deux baguettes électrisées montrent qu’il existe exactement deux espèces d’électricité, appelées par convention électricité positive ($+$) et électricité négative ($-$).",
+        "Par convention historique : une baguette de verre frottée avec un tissu de soie (ou de laine) porte une charge positive ($+$) ; une baguette d’ébonite ou une règle en plastique (PVC) frottée avec une peau de chat ou de la laine porte une charge négative ($-$). L’expérience met en évidence la loi fondamentale des interactions électrostatiques : deux corps portant des charges de même signe se repoussent ($+$ repousse $+$ ; $-$ repousse $-$), tandis que deux corps portant des charges de signes contraires s’attirent ($+$ attire $-$).",
+        "Un électroscope à feuilles d’or (ou d’aluminium) permet de détecter si un corps est électrisé : lorsqu’on touche le plateau métallique supérieur avec une baguette chargée, les charges se répartissent jusqu’aux deux fines feuilles métalliques qui, portant désormais des charges de même signe, s’écartent l’une de l’autre par répulsion. Enfin, si l’on tient une tige métallique à la main et qu’on la frotte, les charges s’écoulent immédiatement à travers le corps humain (conducteur) vers la Terre : pour électriser un conducteur, il faut le tenir par un manche isolant."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Loi des interactions électriques",
-          "contenu": "Des charges de même signe se repoussent (répulsion), tandis que des charges de signes contraires s'attirent (attraction)."
+          "titre": "Conventions de signes et loi des interactions électrostatiques",
+          "contenu": "1. Verre frotté sur de la laine/soie $\\rightarrow$ charge positive ($+$). 2. Ébonite ou PVC frotté sur de la laine/peau de chat $\\rightarrow$ charge négative ($-$). 3. Interactions : deux charges de même signe se repoussent ; deux charges de signes contraires s’attirent."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Frottement d'une baguette en verre et d'une règle en plastique",
-          "contenu": "Une baguette en verre frottée avec de la soie cède des électrons à la soie : le verre devient chargé positivement. En revanche, une règle en plastique frottée avec de la laine arrache des électrons à la laine : le plastique devient chargé négativement."
+          "titre": "Interprétation du comportement d’un pendule électrostatique",
+          "contenu": "On approche une baguette en PVC frottée d’une boule de pendule électrostatique neutre. Décrire et expliquer ce qui se passe avant puis après le contact.",
+          "conclusion": "1. Avant le contact : la baguette négative attire la boule neutre par influence (les charges positives de la boule se rapprochent de la baguette). 2. Au contact : la boule se charge par contact et acquiert une charge de même signe (négative) que la baguette. 3. Après le contact : la baguette et la boule portant toutes deux des charges négatives, elles se repoussent vivement."
+        }
+      ],
+      "formules": [
+        "(+) \\longleftrightarrow (-) : \\text{attraction}",
+        "(+) \\longleftarrow \\longrightarrow (+) \\quad \\text{et} \\quad (-) \\longleftarrow \\longrightarrow (-) : \\text{répulsion}"
+      ]
+    },
+    {
+      "titre": "2. Interprétation électronique de l’électrisation",
+      "explication_complete": [
+        "Toute matière est constituée d’atomes. Un atome est composé d’un noyau central chargé positivement (contenant des protons positifs et des neutrons neutres) autour duquel gravitent des électrons chargés négativement. À l’état normal, un atome possède autant de charges positives dans son noyau que d’électrons autour : il est électriquement neutre.",
+        "L’électron porte la plus petite charge électrique libre existant dans la nature, appelée charge élémentaire et notée $e$. Sa valeur absolue est $e = 1,6 \\times 10^{-19}\\text{ C}$ (coulombs). La charge d’un électron est donc $q_{e^-} = -e = -1,6 \\times 10^{-19}\\text{ C}$, et celle d’un proton est $q_{p^+} = +e = +1,6 \\times 10^{-19}\\text{ C}$.",
+        "Les noyaux des atomes étant solidement liés dans la matière solide, l’électrisation d’un corps ne résulte JAMAIS d’un déplacement de protons, mais uniquement d’un transfert d’électrons entre deux corps. Un corps qui gagne $n$ électrons présente un excès d’électrons : il se charge négativement, avec une charge totale $q = -n \\cdot e$. Inversement, un corps qui perd $n$ électrons présente un défaut d’électrons : il se charge positivement, avec une charge totale $q = +n \\cdot e$.",
+        "Ainsi, lorsqu’on frotte une baguette d’ébonite avec un chiffon de laine, des électrons sont arrachés à la laine et transférés sur l’ébonite : l’ébonite (excès d’électrons) devient négative et la laine (défaut d’électrons) devient positive. Lorsqu’on frotte une baguette de verre avec un chiffon, des électrons passent du verre vers le chiffon : le verre (défaut d’électrons) devient positif et le chiffon devient négatif. La charge électrique totale du système isolé (baguette + chiffon) reste toujours conservée."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Quantification de la charge électrique",
+          "contenu": "Charge élémentaire : $$e = 1,6 \\times 10^{-19}\\text{ C}$$ Corps ayant gagné $n$ électrons (excès) : $$q = -n \\cdot e < 0$$ Corps ayant perdu $n$ électrons (défaut) : $$q = +n \\cdot e > 0$$ Dans tous les cas, le nombre d’électrons transférés vaut $n = \\frac{|q|}{e}$."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ce qui se déplace",
-          "contenu": "Seuls les électrons (particules périphériques légères) sont mobiles et peuvent être transférés lors d'une électrisation par frottement. Les protons, situés au cœur du noyau atomique, ne bougent jamais."
+          "titre": "Les protons ne se déplacent jamais lors d’une électrisation",
+          "contenu": "Ne jamais écrire qu’un corps positif « a gagné des protons » ! Un corps est chargé positivement parce qu’il a PERDU des électrons (défaut d’électrons). Seuls les électrons sont transférés d’un solide à un autre."
         }
       ],
       "formules": [
-        "q_e = -1{,}6 \\times 10^{-19} \\text{ C}"
+        "e = 1,6 \\times 10^{-19}\\text{ C}",
+        "q = \\pm n \\cdot e",
+        "n = \\frac{|q|}{e}"
       ]
     },
     {
-      "titre": "2. Nature du courant électrique et quantité d'électricité",
+      "titre": "3. Nature du courant électrique et sens de circulation",
       "explication_complete": [
-        "Dans les métaux solides (comme le cuivre ou l'aluminium utilisés dans les installations électriques des habitations à Dakar ou à Thiès), les atomes libèrent un ou plusieurs électrons de leur couche externe qui deviennent libres. Ces électrons libres se déplacent de manière désordonnée dans tout le réseau cristallin du métal en l'absence de générateur.",
-        "Lorsqu'on branche un générateur (pile, accumulateur), celui-ci crée une différence de potentiel (tension) entre ses bornes. Il impose un champ électrique qui force l'ensemble des électrons libres à dériver collectivement. Ce mouvement d'ensemble ordonné des électrons libres constitue le courant électrique dans les métaux.",
-        "Par convention historique, fixée par le physicien Benjamin Franklin avant la découverte de l'électron, on a décrété que le courant électrique circule de la borne positive (+) vers la borne négative (-) du générateur. C'est le sens conventionnel du courant. Or, les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative : le sens réel du déplacement des électrons est donc strictement opposé au sens conventionnel, c'est-à-dire de la borne (-) vers la borne (+).",
-        "La quantité d'électricité $Q$ (ou charge électrique) transportée à travers une section de conducteur pendant un intervalle de temps $\\Delta t$ est proportionnelle à l'intensité du courant $I$ qui traverse ce conducteur."
+        "Un courant électrique est un déplacement ordonné (mouvement d’ensemble) de porteurs de charges électriques dans un circuit conducteur fermé contenant un générateur. La nature de ces porteurs de charges dépend du milieu traversé par le courant.",
+        "Dans les conducteurs métalliques (fils de cuivre, d’aluminium, de fer) et le graphite, certains électrons périphériques des atomes sont très faiblement liés au noyau : ce sont les électrons libres. En l’absence de générateur, ces électrons libres s’agitent de façon désordonnée en tous sens (courant nul). Dès que le circuit est fermé avec un générateur (pile, batterie, prise SENELEC), le générateur impose un mouvement d’ensemble ordonné aux électrons libres : ils circulent de la borne négative ($-$) vers la borne positive ($+$) à l’extérieur du générateur.",
+        "Dans les solutions aqueuses conductrices appelées électrolytes (eau salée, solution de sulfate de cuivre, solution d’acide chlorhydrique ou de soude), il n’y a pas d’électrons libres : les porteurs de charges sont des ions (atomes ou groupes d’atomes ayant perdu ou gagné un ou plusieurs électrons). Lorsqu’on plonge deux électrodes reliées à un générateur dans un électrolyte, le courant électrique correspond à une double migration en sens inverses : les cations (ions positifs, ex. $\\text{Cu}^{2+}$, $\\text{Na}^+$) se déplacent vers la cathode (électrode reliée à la borne $-$), tandis que les anions (ions négatifs, ex. $\\text{SO}_4^{2-}$, $\\text{Cl}^-$) se déplacent vers l’anode (électrode reliée à la borne $+$).",
+        "Bien avant la découverte de l’électron (1897), les physiciens avaient fixé par convention le sens du courant électrique : à l’extérieur d’un générateur, le sens conventionnel du courant électrique va toujours de la borne positive ($+$) vers la borne négative ($-$). Dans un conducteur métallique, le sens réel de déplacement des électrons est donc toujours OPPOSE au sens conventionnel du courant électrique."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Calcul de la quantité d'électricité",
-          "contenu": "Pour calculer la quantité d'électricité $Q$ en coulombs (C), on utilise la formule $$Q = I \\times t$$ où $I$ est l'intensité du courant en ampères (A) et $t$ la durée en secondes (s)."
+          "type": "REGLE",
+          "titre": "Sens conventionnel du courant vs sens des électrons",
+          "contenu": "À l’extérieur du générateur : 1. Sens conventionnel du courant électrique : de la borne $+$ vers la borne $-$. 2. Sens de déplacement réel des électrons dans les métaux : de la borne $-$ vers la borne $+$. 3. Dans un électrolyte : les cations ($+$) vont dans le sens conventionnel (vers la cathode $-$), et les anions ($-$) en sens inverse (vers l’anode $+$)."
         },
         {
-          "type": "REGLE",
-          "titre": "Sens du courant vs Sens des électrons",
-          "contenu": "Le sens conventionnel va de (+) vers (-). Le sens réel des électrons va de (-) vers (+)."
+          "type": "ATTENTION",
+          "titre": "Distinguer isolants, métaux et électrolytes",
+          "contenu": "Un liquide pur comme l’eau distillée, l’huile ou l’eau sucrée ne contient pas d’ions mobiles : c’est un isolant électrique. Pour qu’une solution aqueuse conduise le courant, elle doit contenir des ions (solution ionique / électrolyte)."
         }
       ],
       "formules": [
-        "Q = I \\cdot t",
-        "I = \\frac{Q}{t}"
+        "\\text{Sens conventionnel : } (+) \\longrightarrow (-)",
+        "\\text{Sens des électrons : } (-) \\longrightarrow (+)"
       ]
     },
     {
-      "titre": "3. Lois de l'intensité et de la tension (Nœuds et Mailles)",
+      "titre": "4. Quantité d’électricité, intensité du courant et lois des circuits",
       "explication_complete": [
-        "Pour analyser un circuit électrique complexe, on utilise des lois fondamentales concernant l'intensité du courant et la tension électrique. Un nœud est un point d'un circuit électrique où convergent au moins trois fils conducteurs. Une maille est un chemin fermé constitué d'une succession de branches d'un circuit.",
-        "La loi des nœuds (première loi de Kirchhoff) exprime la conservation de la charge électrique : dans un circuit en régime stationnaire, la somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités des courants qui en repartent. Mathématiquement, $\\sum I_{\\text{arrivant}} = \\sum I_{\\text{repartant}}$.",
-        "Dans un circuit en série (qui ne comporte qu'une seule maille), l'intensité du courant est la même en tout point : c'est la loi d'unicité de l'intensité. Pour les tensions, la loi d'additivité des tensions (loi des mailles) stipule que dans une maille fermée, la tension aux bornes du générateur est égale à la somme des tensions aux bornes de tous les récepteurs branchés en série.",
-        "Dans un circuit en dérivation, la tension est la même aux bornes de chaque branche (loi d'unicité de la tension) et l'intensité dans la branche principale est la somme des intensités dans les branches dérivées (loi d'additivité des intensités)."
+        "L’intensité $I$ d’un courant continu mesure le débit de charges électriques traversant une section droite d’un conducteur par unité de temps. Si une quantité d’électricité (charge totale) $Q$, exprimée en coulombs ($\\text{C}$), traverse une section du fil pendant une durée $t$, exprimée en secondes ($\\text{s}$), alors l’intensité $I$ exprimée en ampères ($\\text{A}$) vaut $I = \\frac{Q}{t}$, ce qui s’écrit aussi $Q = I \\cdot t$.",
+        "Comme cette quantité d’électricité $Q$ correspond au passage de $n$ électrons portant chacun la charge élémentaire $e = 1,6 \\times 10^{-19}\\text{ C}$, on obtient la double relation fondamentale du programme de 3ème : $Q = I \\cdot t = n \\cdot e$. Cette formule permet de calculer le nombre considérable d’électrons qui traversent un fil en quelques secondes. Pour les batteries (téléphones, voitures, panneaux solaires), la quantité d’électricité s’exprime souvent en ampères-heures ($\\text{Ah}$) ou milliampères-heures ($\\text{mAh}$), avec $1\\text{ Ah} = 1\\text{ A} \\times 3600\\text{ s} = 3600\\text{ C}$.",
+        "On mesure l’intensité $I$ avec un ampèremètre branché en série dans la branche étudiée. Sur un ampèremètre à aiguille possédant un calibre $C$, un nombre total de divisions $N$ et une lecture $n$ divisions, l’intensité mesurée vaut $I = \\frac{C \\times n}{N}$. Il faut toujours choisir le calibre immédiatement supérieur à l’intensité à mesurer pour obtenir la meilleure précision sans détériorer l’appareil.",
+        "Enfin, deux lois régissent les intensités dans un circuit électrique en régime continu. Dans un circuit en série (une seule boucle sans embranchement), l’intensité du courant est la même en tout point du circuit : $I_1 = I_2 = I_3$ (loi d’unicité de l’intensité). Dans un circuit comportant des dérivations, en tout nœud (point de jonction d’au moins trois fils), la somme des intensités des courants qui arrivent au nœud est égale à la somme des intensités des courants qui en repartent : $\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$ (loi des nœuds)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Loi des nœuds",
-          "contenu": "Somme des courants entrants = Somme des courants sortants."
+          "titre": "Quantité d’électricité, ampèremètre et loi des nœuds",
+          "contenu": "Double relation fondamentale : $$Q = I \\cdot t = n \\cdot e$$ avec $Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$ et $e = 1,6 \\times 10^{-19}\\text{ C}$. Lecture sur ampèremètre à aiguille : $$I = \\frac{C \\times n}{N}$$ Loi des nœuds : $$\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$$"
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application de la loi des nœuds",
-          "contenu": "Soit un nœud où arrivent deux courants de $I_1 = 2\\text{ A}$ et $I_2 = 1{,}5\\text{ A}$ et d'où part un courant $I_3$. On a $I_3 = I_1 + I_2 = 2 + 1{,}5 = 3{,}5\\text{ A}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Unités et conversions",
-          "contenu": "Veillez toujours à convertir le temps en secondes (s) et l'intensité en ampères (A) avant d'appliquer la formule $Q = I \\cdot t$."
+          "titre": "Nombre d’électrons traversant une lampe en 2 minutes",
+          "contenu": "Une lampe de poche est traversée par un courant continu d’intensité $I = 400\\text{ mA}$ pendant $t = 2\\text{ min}$. Calculer la quantité d’électricité $Q$ et le nombre $n$ d’électrons ayant traversé le filament.",
+          "conclusion": "1. Conversions SI : $I = 400\\text{ mA} = 0,4\\text{ A}$ et $t = 2\\text{ min} = 120\\text{ s}$. 2. Quantité d’électricité : $Q = I \\cdot t = 0,4 \\times 120 = 48\\text{ C}$. 3. Nombre d’électrons : $n = \\frac{Q}{e} = \\frac{48}{1,6 \\times 10^{-19}} = 3,0 \\times 10^{20}\\text{ électrons}$."
         }
       ],
       "formules": [
-        "\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}",
-        "U_{\\text{gen}} = U_1 + U_2 + \\dots"
+        "Q = I \\cdot t = n \\cdot e",
+        "1\\text{ Ah} = 3600\\text{ C}",
+        "I = \\frac{C \\times n}{N}",
+        "\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}"
       ]
     }
   ],
@@ -107,180 +166,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul de charge dans un atelier à Dakar",
-      "enonce": "Un technicien répare une machine à coudre à Dakar. Le moteur de la machine est traversé par un courant d'intensité constante $I = 1{,}5\\text{ A}$ pendant une durée de 20 minutes. Calcule la quantité d'électricité $Q$ ayant traversé une section du fil conducteur pendant ce laps de temps.",
+      "titre": "Transfert d’électrons lors d’une électrisation par frottement",
+      "enonce": "On frotte une baguette d’ébonite avec un morceau de laine sèche. La baguette acquiert une charge électrique $q = -4,8 \\times 10^{-9}\\text{ C}$. On donne la charge élémentaire $e = 1,6 \\times 10^{-19}\\text{ C}$. 1. La baguette d’ébonite présente-t-elle un excès ou un défaut d’électrons ? Justifier. 2. Calculer le nombre $n$ d’électrons transférés au cours du frottement. 3. Préciser le sens du transfert d’électrons (de la laine vers l’ébonite ou de l’ébonite vers la laine). 4. Quelle est la charge électrique $q'$ portée par le morceau de laine après le frottement ?",
       "corrige_etapes": [
-        "1. Identifier les grandeurs données : $I = 1{,}5\\text{ A}$ et $t = 20\\text{ min}$.",
-        "2. Convertir la durée en secondes : $t = 20 \\times 60 = 1200\\text{ s}$.",
-        "3. Rappeler la formule de la quantité d'électricité : $Q = I \\times t$.",
-        "4. Effectuer l'application numérique : $Q = 1{,}5 \\times 1200 = 1800\\text{ C}$.",
-        "5. Conclure : La quantité d'électricité est de 1800 coulombs."
+        "1. La charge $q$ est négative ($q < 0$). Comme les électrons sont chargés négativement, la baguette d’ébonite présente un excès d’électrons.",
+        "2. Nombre d’électrons transférés : $n = \\frac{|q|}{e} = \\frac{4,8 \\times 10^{-9}}{1,6 \\times 10^{-19}} = 3,0 \\times 10^{10}\\text{ électrons}$.",
+        "3. Les électrons ont été arrachés au morceau de laine et transférés vers la baguette d’ébonite.",
+        "4. Par conservation de la charge électrique du système (laine + ébonite), le morceau de laine ayant perdu $3,0 \\times 10^{10}$ électrons porte une charge opposée : $q' = +4,8 \\times 10^{-9}\\text{ C}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Nombre d'électrons transportés",
-      "enonce": "Sachant que la charge élémentaire d'un électron est $e = 1{,}6 \\times 10^{-19}\\text{ C}$, détermine le nombre d'électrons $N$ qui ont traversé le fil de l'exercice précédent pour fournir la quantité d'électricité de $1800\\text{ C}$.",
+      "titre": "Lecture d’un ampèremètre à aiguille et quantité d’électricité",
+      "enonce": "Au laboratoire du CEM de Thiès, un élève mesure l’intensité du courant continu traversant un petit moteur à l’aide d’un ampèremètre analogique réglé sur le calibre $C = 500\\text{ mA}$. Le cadran comporte $N = 100\\text{ divisions}$ et l’aiguille s’immobilise sur la graduation $n = 64\\text{ divisions}$. 1. Calculer l’intensité $I$ du courant en milliampères puis en ampères. 2. Le moteur fonctionne pendant une durée $t = 5\\text{ minutes}$. Calculer la quantité d’électricité $Q$ qui le traverse en coulombs. 3. Quel est le nombre $n_e$ d’électrons ayant traversé le moteur pendant cette durée ($e = 1,6 \\times 10^{-19}\\text{ C}$) ?",
       "corrige_etapes": [
-        "1. Rappeler la relation entre la charge totale $Q$, le nombre d'électrons $N$ et la charge élémentaire $e$ : $Q = N \\times e$.",
-        "2. Isoler le nombre d'électrons : $N = \\frac{Q}{e}$.",
-        "3. Remplacer par les valeurs numériques : $N = \\frac{1800}{1{,}6 \\times 10^{-19}}$.",
-        "4. Calculer le résultat : $N = 1{,}125 \\times 10^{22}$ électrons.",
-        "5. Conclure : Environ $1{,}125 \\times 10^{22}$ électrons ont circulé dans le circuit."
+        "1. Intensité mesurée : $I = \\frac{C \\times n}{N} = \\frac{500 \\times 64}{100} = 320\\text{ mA} = 0,32\\text{ A}$.",
+        "2. Conversion de la durée : $t = 5\\text{ min} = 5 \\times 60 = 300\\text{ s}$. Quantité d’électricité : $Q = I \\cdot t = 0,32 \\times 300 = 96\\text{ C}$.",
+        "3. Nombre d’électrons : $n_e = \\frac{Q}{e} = \\frac{96}{1,6 \\times 10^{-19}} = 6,0 \\times 10^{20}\\text{ électrons}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'un nœud dans un circuit à Saint-Louis",
-      "enonce": "Dans une installation électrique domestique à Saint-Louis, un nœud $N$ relie quatre conducteurs. Le courant $I_1$ de $3\\text{ A}$ arrive au nœud. Le courant $I_2$ de $1{,}2\\text{ A}$ arrive également au nœud. Un troisième courant $I_3$ de $2\\text{ A}$ quitte le nœud. Détermine l'intensité et le sens du quatrième courant $I_4$ qui quitte ou arrive au nœud.",
+      "titre": "Interactions entre trois pendules électrostatiques",
+      "enonce": "On dispose de trois petites boules légères électrisées $A$, $B$ et $C$ suspendues à des fils isolants. On approche une baguette de verre frottée sur de la soie près de la boule $A$ et on observe une répulsion. Ensuite, on constate que $A$ attire $B$, et que $B$ repousse $C$. 1. Quel est le signe de la charge portée par la baguette de verre frottée ? 2. Déterminer, en justifiant chaque étape, le signe de la charge portée par chacune des boules $A$, $B$ et $C$. 3. Quelle interaction observe-t-on si l’on approche directement $A$ de $C$ ? 4. Sachant que la boule $A$ porte une charge $|q_A| = 3,2 \\times 10^{-10}\\text{ C}$, indiquer si elle a gagné ou perdu des électrons et calculer leur nombre.",
       "corrige_etapes": [
-        "1. Appliquer la loi des nœuds : la somme des courants entrants est égale à la somme des courants sortants.",
-        "2. Poser l'équation en supposant que $I_4$ quitte le nœud : $I_1 + I_2 = I_3 + I_4$.",
-        "3. Remplacer par les valeurs connues : $3 + 1{,}2 = 2 + I_4$.",
-        "4. Résoudre l'équation : $4{,}2 = 2 + I_4 \\implies I_4 = 4{,}2 - 2 = 2{,}2\\text{ A}$.",
-        "5. Conclure : Le courant $I_4$ a une intensité de $2{,}2\\text{ A}$ et quitte le nœud."
+        "1. Par convention, une baguette de verre frottée sur de la soie porte une charge positive ($+$).",
+        "2. La baguette ($+$) repousse $A$ : deux charges qui se repoussent sont de même signe, donc $A$ est chargée positivement ($+$). $A$ ($+$) attire $B$ : deux charges qui s’attirent sont de signes contraires, donc $B$ est chargée négativement ($-$). $B$ ($-$) repousse $C$ : donc $C$ est de même signe que $B$, soit négative ($-$).",
+        "3. $A$ étant positive ($+$) et $C$ négative ($-$), elles portent des charges de signes contraires : $A$ et $C$ s’attirent.",
+        "4. Comme $A$ est chargée positivement ($q_A = +3,2 \\times 10^{-10}\\text{ C}$), elle a perdu des électrons (défaut d’électrons). Leur nombre vaut $n = \\frac{3,2 \\times 10^{-10}}{1,6 \\times 10^{-19}} = 2,0 \\times 10^9\\text{ électrons}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma représentant un point central N avec quatre flèches : deux flèches entrantes I1 et I2, et deux flèches sortantes I3 et I4."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Vérification des lois des circuits au BFEM",
-      "enonce": "Un montage en série comporte un générateur de tension $U_G = 12\\text{ V}$, une lampe $L_1$ aux bornes de laquelle la tension vaut $U_1 = 4{,}5\\text{ V}$ et un moteur électrique $M$. 1. Calcule la tension $U_2$ aux bornes du moteur en appliquant la loi des mailles. 2. Si l'intensité mesurée dans le circuit est $I = 250\\text{ mA}$, calcule la charge électrique qui traverse le moteur en 1 heure.",
+      "type": "Approfondissement",
+      "titre": "Application de la loi des nœuds dans un circuit mixte",
+      "enonce": "Un circuit électrique alimenté par une batterie de $12\\text{ V}$ comporte un générateur débitant un courant principal d’intensité $I = 1,8\\text{ A}$ qui traverse d’abord une lampe $L_1$, puis arrive à un nœud $A$ où le circuit se divise en trois branches dérivées contenant respectivement les lampes $L_2$, $L_3$ et $L_4$. Les intensités dans les branches de $L_2$ et $L_3$ valent respectivement $I_2 = 0,55\\text{ A}$ et $I_3 = 0,45\\text{ A}$. Les trois branches se rejoignent au nœud $B$ avant de retourner à la borne négative de la batterie. 1. Quelle est l’intensité $I_1$ du courant traversant la lampe $L_1$ ? Justifier. 2. Appliquer la loi des nœuds en $A$ pour calculer l’intensité $I_4$ traversant $L_4$. 3. Quelle est l’intensité du courant qui repart du nœud $B$ vers la batterie ? 4. Calculer le nombre d’électrons qui sortent de la borne négative de la batterie chaque seconde.",
       "corrige_etapes": [
-        "1. Pour la question 1, appliquer la loi d'additivité des tensions (loi des mailles) : $U_G = U_1 + U_2$.",
-        "2. Isoler $U_2$ : $U_2 = U_G - U_1 = 12 - 4{,}5 = 7{,}5\\text{ V}$.",
-        "3. Pour la question 2, convertir l'intensité en ampères : $I = 250\\text{ mA} = 0{,}25\\text{ A}$.",
-        "4. Convertir la durée en secondes : $t = 1\\text{ h} = 3600\\text{ s}$.",
-        "5. Calculer la quantité d'électricité : $Q = I \\times t = 0{,}25 \\times 3600 = 900\\text{ C}$.",
-        "6. Conclure : La tension aux bornes du moteur est $7{,}5\\text{ V}$ et la charge transportée est $900\\text{ C}$."
+        "1. La lampe $L_1$ est placée dans la branche principale en série avec le générateur : d’après la loi d’unicité de l’intensité, $I_1 = I = 1,8\\text{ A}$.",
+        "2. Loi des nœuds au nœud $A$ : le courant entrant $I_1$ se partage en trois courants sortants $I_2$, $I_3$ et $I_4$, donc $I_1 = I_2 + I_3 + I_4$. Ainsi $I_4 = I_1 - (I_2 + I_3) = 1,8 - (0,55 + 0,45) = 1,8 - 1,0 = 0,80\\text{ A}$.",
+        "3. Au nœud $B$, les trois courants $I_2$, $I_3$ et $I_4$ arrivent et forment le courant sortant $I_B = I_2 + I_3 + I_4 = 1,8\\text{ A}$ (égal au courant principal $I$).",
+        "4. En $t = 1\\text{ s}$, la quantité d’électricité débitée par la batterie vaut $Q = I \\cdot t = 1,8 \\times 1 = 1,8\\text{ C}$. Le nombre d’électrons sortant par la borne négative chaque seconde est $n = \\frac{1,8}{1,6 \\times 10^{-19}} = 1,125 \\times 10^{19}\\text{ électrons}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'un circuit en série comprenant un générateur, une lampe L1 et un moteur M, avec des indications de tension."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Batterie solaire domestique et quantité d’électricité",
+      "enonce": "Dans une maison équipée de panneaux solaires à Fatick, une batterie porte l’indication « $12\\text{ V} \\; - \\; 60\\text{ Ah}$ ». Le soir, elle alimente en dérivation trois ampoules LED identiques absorbant chacune une intensité $I_L = 0,8\\text{ A}$ et un petit ventilateur absorbant une intensité $I_V = 1,6\\text{ A}$. 1. Que représente l’indication $60\\text{ Ah}$ ? Convertir cette quantité d’électricité maximale $Q_{\\max}$ en coulombs. 2. Calculer l’intensité totale $I$ débitée par la batterie lorsque les trois ampoules et le ventilateur fonctionnent simultanément. 3. Dans les fils en cuivre reliant la batterie aux appareils, indiquer la nature des porteurs de charges et comparer leur sens de déplacement au sens conventionnel du courant. 4. Calculer en heures la durée maximale $t_{\\max}$ pendant laquelle la batterie complètement chargée peut alimenter cet ensemble. 5. Calculer le nombre total $n$ d’électrons mis en circulation pendant une durée de fonctionnement de $30\\text{ minutes}$ ($e = 1,6 \\times 10^{-19}\\text{ C}$).",
+      "corrige_etapes": [
+        "1. L’indication $60\\text{ Ah}$ représente la capacité (quantité d’électricité maximale) stockable par la batterie. Conversion en coulombs : $Q_{\\max} = 60 \\times 3600 = 216\\,000\\text{ C} = 2,16 \\times 10^5\\text{ C}$.",
+        "2. Les appareils étant branchés en dérivation, la loi des nœuds donne : $I = 3 \\times I_L + I_V = 3 \\times 0,8 + 1,6 = 2,4 + 1,6 = 4,0\\text{ A}$.",
+        "3. Dans les fils de cuivre (métal), les porteurs de charges sont les électrons libres. Ils se déplacent de la borne négative ($-$) vers la borne positive ($+$) de la batterie à l’extérieur du générateur, soit en sens inverse du sens conventionnel du courant (qui va de $+$ vers $-$).",
+        "4. Durée maximale de fonctionnement : $t_{\\max} = \\frac{Q_{\\max}}{I} = \\frac{60\\text{ Ah}}{4,0\\text{ A}} = 15\\text{ heures}$ (ou en secondes : $\\frac{216\\,000}{4,0} = 54\\,000\\text{ s} = 15\\text{ h}$).",
+        "5. En $t = 30\\text{ min} = 1800\\text{ s}$, la quantité d’électricité vaut $Q = I \\cdot t = 4,0 \\times 1800 = 7200\\text{ C}$. Nombre d’électrons : $n = \\frac{7200}{1,6 \\times 10^{-19}} = 4,5 \\times 10^{22}\\text{ électrons}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Passage du courant dans un électrolyte et un métal",
+      "enonce": "On réalise un circuit en série comprenant un générateur de tension continue, un interrupteur, un ampèremètre et un électrolyseur contenant une solution aqueuse de sulfate de cuivre ($\\text{Cu}^{2+} + \\text{SO}_4^{2-}$) dans laquelle plongent deux électrodes en graphite $A$ (reliée à la borne $+$ du générateur) et $B$ (reliée à la borne $-$). On ferme l’interrupteur pendant $t = 16\\text{ min } 40\\text{ s}$ ; l’ampèremètre indique $I = 0,24\\text{ A}$. 1. Nommer les électrodes $A$ et $B$ (anode et cathode). 2. Quelle est la nature des porteurs de charges : a) dans les fils de connexion en cuivre ; b) dans la solution de sulfate de cuivre ? 3. Préciser vers quelle électrode ($A$ ou $B$) migre chacun des deux ions $\\text{Cu}^{2+}$ et $\\text{SO}_4^{2-}$. 4. Convertir la durée $t$ en secondes et calculer la quantité d’électricité $Q$ qui a traversé le circuit. 5. En déduire le nombre $n$ d’électrons qui ont traversé une section du fil de cuivre pendant cette expérience ($e = 1,6 \\times 10^{-19}\\text{ C}$).",
+      "corrige_etapes": [
+        "1. L’électrode $A$, reliée à la borne positive ($+$) du générateur, est l’anode. L’électrode $B$, reliée à la borne négative ($-$), est la cathode.",
+        "2. Porteurs de charges : a) dans les fils de cuivre, ce sont les électrons libres ; b) dans la solution aqueuse de sulfate de cuivre (électrolyte), ce sont les ions $\\text{Cu}^{2+}$ (cations) et $\\text{SO}_4^{2-}$ (anions).",
+        "3. Les cations positifs $\\text{Cu}^{2+}$ sont attirés par la cathode $B$ (négative) et se déplacent dans le sens conventionnel du courant. Les anions négatifs $\\text{SO}_4^{2-}$ sont attirés par l’anode $A$ (positive) et se déplacent en sens inverse.",
+        "4. Conversion de la durée : $t = 16 \\times 60 + 40 = 960 + 40 = 1000\\text{ s}$. Quantité d’électricité : $Q = I \\cdot t = 0,24 \\times 1000 = 240\\text{ C}$.",
+        "5. Nombre d’électrons traversant le fil de cuivre : $n = \\frac{Q}{e} = \\frac{240}{1,6 \\times 10^{-19}} = 1,5 \\times 10^{21}\\text{ électrons}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le signe de la charge acquise par une règle en plastique frottée avec de la laine ?",
+      "question": "Quel signe de charge électrique porte par convention une baguette de verre frottée sur de la soie ?",
       "options": [
-        "Positif",
-        "Négatif",
-        "Neutre",
-        "Alternatif"
+        "Négatif ($-$)",
+        "Positif ($+$)",
+        "Neutre ($0$)",
+        "Alternativement positif et négatif"
       ],
       "correctIndex": 1,
-      "explanation": "La règle en plastique arrache des électrons à la laine, elle possède donc un excès d'électrons et devient chargée négativement."
+      "explanation": "Par convention, le verre frotté porte une charge positive ($+$) et l’ébonite (ou PVC) frottée porte une charge négative ($-$)."
     },
     {
-      "question": "Quelle particule est responsable de l'électrisation par frottement ?",
+      "question": "Pourquoi un corps initialement neutre devient-il chargé positivement après frottement ?",
       "options": [
-        "Le proton",
-        "Le neutron",
-        "L'électron",
-        "Le noyau"
+        "Parce qu’il a gagné des protons",
+        "Parce qu’il a gagné des électrons",
+        "Parce qu’il a perdu des électrons",
+        "Parce que ses atomes ont disparu"
       ],
       "correctIndex": 2,
-      "explanation": "Seuls les électrons périphériques, mobiles, peuvent être arrachés ou ajoutés lors du frottement."
+      "explanation": "Un corps chargé positivement présente un défaut d’électrons : il a perdu des électrons au profit d’un autre corps."
     },
     {
-      "question": "Quel est le sens conventionnel du courant électrique dans un circuit ?",
+      "question": "Quelle est la valeur de la charge élémentaire $e$ ?",
       "options": [
-        "De la borne (-) vers la borne (+)",
-        "De la borne (+) vers la borne (-)",
-        "Du milieu vers l'extérieur",
-        "Aléatoire"
+        "$e = 1,6 \\times 10^{19}\\text{ C}$",
+        "$e = 1,6 \\times 10^{-19}\\text{ C}$",
+        "$e = 9,8\\text{ C}$",
+        "$e = 3600\\text{ C}$"
       ],
       "correctIndex": 1,
-      "explanation": "Par convention historique, le courant circule de la borne positive vers la borne négative à l'extérieur du générateur."
+      "explanation": "La charge élémentaire vaut $e = 1,6 \\times 10^{-19}\\text{ C}$. Un électron porte la charge $-e$."
     },
     {
-      "question": "Quel est le sens réel du déplacement des électrons libres dans un métal ?",
+      "question": "Deux corps électrisés portant tous les deux des charges négatives :",
       "options": [
-        "De la borne (+) vers la borne (-)",
-        "De la borne (-) vers la borne (+)",
-        "Dans le sens des aiguilles d'une montre uniquement",
-        "Ils ne se déplacent pas"
+        "S’attirent fortement",
+        "Se repoussent",
+        "N’exercent aucune force l’un sur l’autre",
+        "Deviennent immédiatement neutres à distance"
       ],
       "correctIndex": 1,
-      "explanation": "Les électrons étant chargés négativement, ils sont attirés par la borne positive et repoussés par la borne négative, se déplaçant ainsi de (-) vers (+)."
+      "explanation": "Deux charges électriques de même signe ($+$ et $+$, ou $-$ et $-$) se repoussent toujours."
     },
     {
-      "question": "Quelle est l'unité de la quantité d'électricité Q ?",
+      "question": "Quels sont les porteurs de charges responsables du courant électrique dans un fil de cuivre ?",
       "options": [
-        "L'ampère (A)",
-        "Le volt (V)",
-        "Le coulomb (C)",
-        "Le joule (J)"
+        "Les protons du noyau",
+        "Les ions positifs et négatifs",
+        "Les électrons libres",
+        "Les neutrons"
       ],
       "correctIndex": 2,
-      "explanation": "La quantité d'électricité (ou charge) se mesure en coulombs (C)."
+      "explanation": "Dans tous les conducteurs métalliques (cuivre, aluminium, fer), le courant électrique est dû au déplacement d’ensemble des électrons libres."
     },
     {
-      "question": "Que stipule la loi des nœuds ?",
+      "question": "À l’extérieur d’un générateur, quel est le sens réel de déplacement des électrons dans un fil métallique ?",
       "options": [
-        "La somme des tensions dans une maille est nulle.",
-        "La somme des intensités des courants arrivant à un nœud est égale à la somme des intensités qui en repartent.",
-        "L'intensité est la même en tout point d'un circuit en série.",
-        "La tension est la même dans toutes les branches."
+        "De la borne positive ($+$) vers la borne négative ($-$)",
+        "De la borne négative ($-$) vers la borne positive ($+$)",
+        "Dans les deux sens en même temps",
+        "Les électrons ne bougent pas"
       ],
       "correctIndex": 1,
-      "explanation": "La loi des nœuds exprime la conservation de la charge : ce qui arrive à un nœud doit obligatoirement en repartir."
+      "explanation": "Les électrons (négatifs) sont repoussés par la borne $-$ et attirés par la borne $+$ : ils vont de $-$ vers $+$, en sens opposé au sens conventionnel."
     },
     {
-      "question": "Si un courant de 2 A traverse un dipôle pendant 10 secondes, quelle est la quantité d'électricité transportée ?",
+      "question": "Dans une solution électrolytique traversée par un courant, vers quelle électrode migrent les cations (ions positifs) ?",
       "options": [
-        "5 C",
-        "12 C",
-        "20 C",
-        "200 C"
+        "Vers l’anode (reliée à la borne $+$)",
+        "Vers la cathode (reliée à la borne $-$)",
+        "Ils restent immobiles",
+        "Vers la surface libre uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cations (positifs) sont attirés par la cathode (reliée à la borne $-$ du générateur)."
+    },
+    {
+      "question": "Quelle relation relie la quantité d’électricité $Q$, l’intensité $I$ et la durée $t$ ?",
+      "options": [
+        "$Q = \\frac{I}{t}$",
+        "$Q = I \\cdot t$",
+        "$I = Q \\cdot t$",
+        "$Q = I + t$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La quantité d’électricité (en coulombs) vaut $Q = I \\cdot t$ (avec $I$ en ampères et $t$ en secondes)."
+    },
+    {
+      "question": "Un courant de $0,5\\text{ A}$ circule pendant $1\\text{ minute}$. Quelle quantité d’électricité a traversé le circuit ?",
+      "options": [
+        "$0,5\\text{ C}$",
+        "$30\\text{ C}$",
+        "$120\\text{ C}$",
+        "$300\\text{ C}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$t = 1\\text{ min} = 60\\text{ s}$, donc $Q = I \\cdot t = 0,5 \\times 60 = 30\\text{ C}$."
+    },
+    {
+      "question": "Combien de coulombs vaut $1\\text{ ampère-heure}$ ($1\\text{ Ah}$) ?",
+      "options": [
+        "$60\\text{ C}$",
+        "$1000\\text{ C}$",
+        "$3600\\text{ C}$",
+        "$1,6 \\times 10^{-19}\\text{ C}$"
       ],
       "correctIndex": 2,
-      "explanation": "Q = I * t = 2 A * 10 s = 20 C."
+      "explanation": "$1\\text{ Ah} = 1\\text{ A} \\times 3600\\text{ s} = 3600\\text{ C}$."
+    },
+    {
+      "question": "Dans un circuit en série comportant une pile et deux lampes différentes $L_1$ et $L_2$, comment sont les intensités $I_1$ et $I_2$ ?",
+      "options": [
+        "$I_1 > I_2$ car le courant s’use dans la première lampe",
+        "$I_1 = I_2$ (loi d’unicité de l’intensité)",
+        "$I_1 + I_2 = 0$",
+        "$I_2 = 2 \\cdot I_1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un circuit en série, l’intensité du courant est la même en tout point : le courant ne s’use pas."
+    },
+    {
+      "question": "Au nœud $A$ d’un circuit, un courant de $2,5\\text{ A}$ arrive et se divise en deux branches. Si la première branche reçoit $0,9\\text{ A}$, combien reçoit la seconde ?",
+      "options": [
+        "$3,4\\text{ A}$",
+        "$1,6\\text{ A}$",
+        "$2,5\\text{ A}$",
+        "$0,9\\text{ A}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D’après la loi des nœuds : $I_2 = 2,5 - 0,9 = 1,6\\text{ A}$."
     }
   ],
   "fiche_memo": [
-    "L'électrisation par frottement résulte d'un transfert d'électrons entre deux corps.",
-    "Il existe deux espèces d'électricité : positive (+) et négative (-).",
-    "Le sens conventionnel du courant va de (+) vers (-), tandis que le sens réel des électrons va de (-) vers (+).",
-    "La quantité d'électricité se calcule par la formule Q = I * t (Q en coulombs, I en ampères, t en secondes).",
-    "La charge élémentaire de l'électron vaut e = 1,6 * 10^-19 C.",
-    "Loi des nœuds : somme des courants entrants = somme des courants sortants.",
-    "Loi des mailles (additivité des tensions) : U_gen = U_1 + U_2 + ..."
+    "Trois modes d’électrisation : par frottement, par contact et par influence.",
+    "Deux espèces de charges : verre frotté ($+$), ébonite/PVC frotté ($-$). Même signe $\\rightarrow$ répulsion ; signes contraires $\\rightarrow$ attraction.",
+    "Charge élémentaire : $e = 1,6 \\times 10^{-19}\\text{ C}$. Excès de $n$ électrons $\\rightarrow q = -n \\cdot e$ ; défaut de $n$ électrons $\\rightarrow q = +n \\cdot e$.",
+    "Nature du courant : électrons libres dans les métaux ; double migration d’ions (cations vers cathode $-$, anions vers anode $+$) dans les électrolytes.",
+    "À l’extérieur du générateur : sens conventionnel du courant de $+$ vers $-$ ; sens réel des électrons de $-$ vers $+$.",
+    "Quantité d’électricité : $Q = I \\cdot t = n \\cdot e$ ($Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$) ; $1\\text{ Ah} = 3600\\text{ C}$.",
+    "Ampèremètre branché en série : lecture $I = \\frac{C \\times n}{N}$ ($C$ calibre, $n$ lecture, $N$ nombre total de divisions).",
+    "Lois des intensités : unicité en série ($I_1 = I_2$) ; loi des nœuds en dérivation ($\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$)."
   ],
   "lexique": [
     {
       "terme": "Électrisation",
-      "definition": "Phénomène par lequel un corps acquiert une charge électrique par gain ou perte d'électrons."
+      "definition": "Phénomène par lequel un corps neutre acquiert une charge électrique positive ou négative par transfert d’électrons."
     },
     {
-      "terme": "Électron libre",
-      "definition": "Électron de la couche externe d'un atome métallique qui peut se déplacer librement dans le réseau cristallin."
+      "terme": "Charge élémentaire ($e$)",
+      "definition": "Plus petite quantité de charge électrique libre dans la nature : $e = 1,6 \\times 10^{-19}\\text{ C}$."
     },
     {
-      "terme": "Sens conventionnel",
-      "definition": "Sens du courant choisi arbitrairement de la borne positive vers la borne négative."
+      "terme": "Électrons libres",
+      "definition": "Électrons faiblement liés aux atomes d’un métal qui peuvent se déplacer dans tout le conducteur pour assurer le passage du courant."
     },
     {
-      "terme": "Quantité d'électricité",
-      "definition": "Mesure de la charge électrique transportée par un courant, exprimée en coulombs (C)."
+      "terme": "Électrolyte",
+      "definition": "Solution aqueuse contenant des ions mobiles (cations et anions) capable de conduire le courant électrique."
     },
     {
-      "terme": "Nœud",
-      "definition": "Point d'un circuit électrique où sont connectés au moins trois fils conducteurs."
+      "terme": "Sens conventionnel du courant",
+      "definition": "Sens défini par convention de la borne positive ($+$) vers la borne négative ($-$) à l’extérieur du générateur."
     },
     {
-      "terme": "Maille",
-      "definition": "Chemin fermé constitué d'une succession de branches dans un circuit électrique."
+      "terme": "Intensité du courant ($I$)",
+      "definition": "Débit de charges électriques traversant une section d’un conducteur par seconde ($I = Q / t$), exprimé en ampères ($\\text{A}$)."
+    },
+    {
+      "terme": "Quantité d’électricité ($Q$)",
+      "definition": "Charge électrique totale transportée par un courant pendant une durée $t$ ($Q = I \\cdot t = n \\cdot e$), exprimée en coulombs ($\\text{C}$)."
+    },
+    {
+      "terme": "Ampèremètre",
+      "definition": "Appareil de mesure branché en série dans un circuit pour mesurer l’intensité du courant électrique."
+    },
+    {
+      "terme": "Nœud électrique",
+      "definition": "Point d’un circuit où se rejoignent au moins trois fils conducteurs."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Électrostatique",
+      "front": "Comment s’explique l’électrisation positive ou négative d’un corps au niveau microscopique ?",
+      "back": "Par un transfert d’électrons : un excès d’électrons donne une charge négative ($q = -ne$) et un défaut d’électrons donne une charge positive ($q = +ne$)."
+    },
+    {
+      "tag": "Constante",
+      "front": "Quelle est la valeur de la charge élémentaire $e$ ?",
+      "back": "$e = 1,6 \\times 10^{-19}\\text{ C}$ (coulombs)."
+    },
+    {
+      "tag": "Courant",
+      "front": "Quels sont le sens conventionnel du courant et le sens réel des électrons à l’extérieur du générateur ?",
+      "back": "Sens conventionnel : de la borne $+$ vers la borne $-$. Sens réel des électrons : de la borne $-$ vers la borne $+$ (sens opposé)."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle double relation relie la quantité d’électricité $Q$, l’intensité $I$, la durée $t$ et le nombre d’électrons $n$ ?",
+      "back": "$Q = I \\cdot t = n \\cdot e$ (avec $Q$ en $\\text{C}$, $I$ en $\\text{A}$, $t$ en $\\text{s}$)."
+    },
+    {
+      "tag": "Mesure",
+      "front": "Comment calcule-t-on l’intensité $I$ sur un ampèremètre à aiguille de calibre $C$, de $N$ divisions totales et de lecture $n$ ?",
+      "back": "$I = \\frac{C \\times n}{N}$ (en branchant toujours l’ampèremètre en série)."
+    },
+    {
+      "tag": "Loi des circuits",
+      "front": "Que dit la loi des nœuds dans un circuit électrique comportant des dérivations ?",
+      "back": "En tout nœud, la somme des intensités des courants qui entrent est égale à la somme des intensités des courants qui sortent : $\\sum I_{\\text{entrants}} = \\sum I_{\\text{sortants}}$."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Physique — Électricité",
-  "resume_court": "Étude de l'électrisation par frottement, de la nature microscopique du courant électrique dans les métaux (déplacement d'électrons), du calcul de la charge Q = I * t, ainsi que des lois des nœuds et des mailles."
+  }
 }

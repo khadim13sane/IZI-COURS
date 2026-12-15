@@ -1,94 +1,163 @@
 {
   "id": "3eme-pc-10-metaux-usuels",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 10,
   "titre_chapitre": "C3. Propriétés chimiques des métaux usuels (Al, Zn, Fe, Pb, Cu)",
   "duree_heures": 4,
+  "partie": "Partie 5 : Chimie",
+  "resume_court": "Étude des cinq métaux usuels (Al, Zn, Fe, Pb, Cu) : propriétés physiques, oxydation à froid (corrosion, rouille, couches protectrices) et à chaud (oxydes métalliques), action des acides dilués à froid et de l'acide nitrique, protection contre la corrosion.",
   "objectifs_pedagogiques": [
-    "Reconnaître les 5 métaux usuels (Al, Zn, Fe, Pb, Cu) par leurs propriétés physiques distinctes.",
-    "Comprendre l'action de l'air et du dioxygène sur les métaux usuels et l'oxydation.",
-    "Maîtriser l'action des acides dilués sur les métaux et identifier le dihydrogène.",
-    "Écrire et équilibrer les équations bilans et les équations ioniques simplifiées.",
-    "Réaliser les tests caractéristiques des ions métalliques à l'aide d'une solution d'hydroxyde de sodium."
+    "Reconnaître les cinq métaux usuels (Al, Zn, Fe, Pb, Cu) à partir de leurs propriétés physiques et de leurs usages au Sénégal",
+    "Comparer le comportement des métaux usuels face à l’air humide (oxydation à froid) et distinguer couche poreuse (rouille) et couche protectrice",
+    "Écrire et équilibrer les équations bilans des oxydations à chaud des métaux dans le dioxygène",
+    "Écrire et équilibrer les équations bilans de l’action des acides chlorhydrique et sulfurique dilués à froid sur Al, Zn, Fe, Pb et expliquer le cas particulier du cuivre",
+    "Identifier les ions métalliques formés, le test du dihydrogène et les moyens de protection contre la corrosion"
   ],
   "prerequis": [
-    "Notions de corps purs simples et de composés chimiques.",
-    "Connaissance des ions usuels et de leurs tests d'identification.",
-    "Manipulation de base des solutions acides et de la verrerie de laboratoire."
+    "Formules chimiques des ions usuels ($\\text{Fe}^{2+}$, $\\text{Al}^{3+}$, $\\text{Zn}^{2+}$, $\\text{Pb}^{2+}$, $\\text{Cu}^{2+}$, $\\text{H}^+$)",
+    "Notion de réaction chimique, réactifs, produits et conservation des atomes",
+    "Quantité de matière $n = m / M$ et volume molaire gazeux $V_m$"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Parmi les cinq métaux usuels (Al, Zn, Fe, Pb, Cu), lequel est reconnaissable immédiatement à sa couleur rouge orangé ?",
+      "options": [
+        "L'aluminium (Al)",
+        "Le zinc (Zn)",
+        "Le cuivre (Cu)",
+        "Le plomb (Pb)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le cuivre (Cu) est le seul métal usuel de couleur rouge saumon / rouge orangé, utilisé notamment dans les câbles électriques."
+    },
+    {
+      "question": "Quel métal est attiré par un aimant ?",
+      "options": [
+        "Le fer (Fe)",
+        "L'aluminium (Al)",
+        "Le cuivre (Cu)",
+        "Le plomb (Pb)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parmi les cinq métaux usuels du programme, seul le fer (et ses alliages comme l'acier) est ferromagnétique (attiré par un aimant)."
+    },
+    {
+      "question": "Quel gaz provoque une petite détonation (aboiement) à l'approche d'une flamme ?",
+      "options": [
+        "Le dioxygène ($\\text{O}_2$)",
+        "Le dioxyde de carbone ($\\text{CO}_2$)",
+        "Le dihydrogène ($\\text{H}_2$)",
+        "Le diazote ($\\text{N}_2$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le dihydrogène ($\\text{H}_2$) brûle vivement dans l'air en produisant une petite détonation caractéristique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Reconnaissance physique et action de l'air sur les métaux usuels",
+      "titre": "1. Propriétés physiques et usages des métaux usuels (Al, Zn, Fe, Pb, Cu)",
       "explication_complete": [
-        "Les métaux usuels étudiés au programme du BFEM sont au nombre de cinq : l'aluminium ($\text{Al}$), le zinc ($\text{Zn}$), le fer ($\text{Fe}$), le plomb ($\text{Pb}$) et le cuivre ($\text{Cu}$). Chacun d'eux possède des propriétés physiques macroscopiques et microscopiques qui permettent de les identifier sans équivoque en laboratoire.",
-        "Le cuivre se distingue immédiatement par sa couleur rouge orangé caractéristique et sa densité élevée. L'aluminium est un métal blanc, très léger, bon conducteur thermique et électrique. Le fer est un métal gris, magnétique, très sensible à la corrosion en milieu humide. Le zinc est un métal blanc bleuté, malléable à chaud. Le plomb est un métal gris terne, très lourd, facilement rayable à l'ongle en raison de sa grande tendreté.",
-        "Au contact de l'air, ces métaux subissent des modifications de surface plus ou moins prononcées sous l'action du dioxygène ($\text{O}_2$) et de l'humidité. L'aluminium s'oxyde rapidement en surface, mais la fine couche d'alumine ($\text{Al}_2\text{O}_3$) ainsi formée est imperméable et protège le métal sous-jacent d'une oxydation en profondeur. Le fer, en revanche, s'oxyde lentement à l'air humide pour donner de la rouille, un oxyde hydraté poreux ($\text{Fe}_2\text{O}_3, x\text{H}_2\text{O}$) qui ne protège pas le métal : la corrosion se poursuit jusqu'à la destruction complète de la pièce métallique."
+        "Les cinq métaux usuels étudiés en classe de 3ème sont le fer ($\\text{Fe}$), l'aluminium ($\\text{Al}$), le zinc ($\\text{Zn}$), le plomb ($\\text{Pb}$) et le cuivre ($\\text{Cu}$). Tous les métaux possèdent des propriétés communes : ils sont bons conducteurs de la chaleur et du courant électrique, possèdent un éclat métallique lorsqu'ils sont fraîchement décapés, et sont malléables ou ductiles.",
+        "On les distingue aisément par quelques propriétés physiques simples : la couleur (le cuivre est rouge orangé, les quatre autres sont gris plus ou moins brillants), l'action de l'aimant (seul le fer est attiré par un aimant), la dureté (le plomb est mou et se raye à l'ongle) et la masse volumique. L'aluminium est très léger ($\\rho = 2,7\\,\\text{g/cm}^3$), le zinc ($7,1\\,\\text{g/cm}^3$), le fer ($7,9\\,\\text{g/cm}^3$) et le cuivre ($8,9\\,\\text{g/cm}^3$) ont une densité moyenne, tandis que le plomb est très lourd ($11,3\\,\\text{g/cm}^3$).",
+        "Au Sénégal, chaque métal répond à des usages précis en fonction de ses propriétés : le fer et l'acier servent pour le fer à béton, les portails et les charpentes ; l'aluminium est utilisé pour les marmites locales, les menuiseries (fenêtres, portes) et les câbles aériens haute tension grâce à sa légèreté ; le cuivre équipe les fils électriques domestiques et la plomberie ; le zinc recouvre les tôles galvanisées des toitures ; le plomb sert dans les plaques de batteries automobiles et les plombs de pêche à Soumbédioune ou Saint-Louis.",
+        "Sur le plan chimique, ces métaux ne réagissent pas tous avec la même facilité : certains s'oxydent très vite et sont facilement attaqués par les acides (Al, Zn, Fe), tandis que d'autres sont beaucoup moins réactifs, en particulier le cuivre."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Couleur et aspect des métaux usuels",
-          "contenu": "Cuivre ($\text{Cu}$) : rouge orangé. Or et argent exclus du programme. Aluminium ($\text{Al}$) : gris argenté, très léger. Fer ($\text{Fe}$) : gris sombre, attiré par l'aimant. Zinc ($\text{Zn}$) : blanc bleuté. Plomb ($\text{Pb}$) : gris terne, mou et très dense."
+          "titre": "Clé d’identification rapide des 5 métaux",
+          "contenu": "Cuivre (Cu) : rouge orangé. Fer (Fe) : gris, attiré par un aimant. Aluminium (Al) : gris blanc, très léger ($2,7\\,\\text{g/cm}^3$). Plomb (Pb) : gris bleu, très lourd ($11,3\\,\\text{g/cm}^3$) et mou. Zinc (Zn) : gris bleuâtre, densité moyenne ($7,1\\,\\text{g/cm}^3$)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Protection de l'aluminium vs Corrosion du fer",
-          "contenu": "La couche d'oxyde sur l'aluminium est protectrice (passivation). La rouille sur le fer est poreuse et laisse pénétrer l'humidité, ce qui provoque la destruction continue du matériau."
+          "titre": "Toxicité du plomb",
+          "contenu": "Le plomb et ses composés sont toxiques pour le système nerveux (saturnisme). C'est pourquoi on ne l'utilise plus dans les canalisations d'eau potable ni dans les peintures modernes."
         }
       ],
       "formules": [
-        "4\\text{Al} + 3\\text{O}_2 \\rightarrow 2\\text{Al}_2\\text{O}_3",
-        "4\\text{Fe} + 3\\text{O}_2 + x\\text{H}_2\\text{O} \\rightarrow 2\\text{Fe}_2\\text{O}_3, x\\text{H}_2\\text{O}"
+        "\\rho(\\text{Al}) = 2,7\\,\\text{g/cm}^3 < \\rho(\\text{Zn}) < \\rho(\\text{Fe}) < \\rho(\\text{Cu}) < \\rho(\\text{Pb}) = 11,3\\,\\text{g/cm}^3"
       ]
     },
     {
-      "titre": "2. Action de l'acide chlorhydrique dilué sur les métaux",
+      "titre": "2. Oxydation à froid (air humide) et protection contre la corrosion",
       "explication_complete": [
-        "L'action d'une solution d'acide chlorhydrique dilué ($\text{H}^+_(\text{aq}) + \text{Cl}^-_(\text{aq})$) sur les métaux usuels met en évidence leur réactivité chimique. Lorsque l'on plonge de l'aluminium, du zinc, du fer ou du plomb dans l'acide chlorhydrique dilué, on observe une effervescence due au dégagement d'un gaz incolore et inodore.",
-        "Ce gaz produit une détonation caractéristique (« aboiement ») lorsqu'on approche une allumette enflammée de l'embouchure du tube à essai : il s'agit du dihydrogène ($\text{H}_2$). En revanche, le cuivre placé dans l'acide chlorhydrique dilué ne manifeste aucune réaction visible ; il n'y a ni effervescence ni dissolution du métal. Le cuivre est donc classé parmi les métaux non réactifs vis-à-vis des acides non oxydants.",
-        "Les réactions chimiques s'accompagnent de la formation d'ions métalliques en solution. Par exemple, l'attaque du fer par l'acide chlorhydrique produit des ions ferreux ou fer (II) ($\text{Fe}^{2+}$) et du dihydrogène. L'équation-bilan globale et l'équation ionique simplifiée traduisent rigoureusement ces transferts."
+        "Exposés à l'air libre et humide (notamment dans les zones côtières salines comme Dakar, Saint-Louis ou Rufisque), les métaux usuels subissent une oxydation lente appelée oxydation à froid ou corrosion atmosphérique.",
+        "Le cas du fer est particulièrement destructeur : en présence de dioxygène ($\\text{O}_2$) et d'humidité ($\\text{H}_2\\text{O}$), le fer se recouvre d'une couche brun-rougeâtre friable appelée rouille, constituée essentiellement d'oxyde ferrique hydraté ($\\text{Fe}_2\\text{O}_3$). Comme la rouille est poreuse, elle laisse passer l'air et l'eau : l'attaque se poursuit en profondeur jusqu'à la destruction complète de l'objet en fer. L'équation simplifiée de formation de l'oxyde ferrique est : $$4\\text{Fe} + 3\\text{O}_2 \\longrightarrow 2\\text{Fe}_2\\text{O}_3$$.",
+        "À l'inverse, l'aluminium, le zinc, le plomb et le cuivre se protègent eux-mêmes ! À l'air libre, l'aluminium se recouvre instantanément d'une fine couche imperméable et adhérente d'alumine ($\\text{Al}_2\\text{O}_3$) qui empêche l'oxydation en profondeur. Le zinc et le plomb se recouvrent d'une couche grise imperméable d'hydrocarbonate de zinc ou de plomb. Le cuivre se recouvre lentement d'une couche verte protectrice appelée vert-de-gris.",
+        "Pour protéger le fer et l'acier contre la rouille, il faut empêcher le contact du métal avec l'air humide : on applique une couche de peinture antirouille, de graisse ou de vernis ; on recouvre le fer d'une fine couche de zinc (galvanisation des tôles et seaux) ou d'étain ; ou on fabrique des alliages résistants comme l'acier inoxydable (fer + chrome + nickel)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Réactivité face aux acides",
-          "contenu": "Les métaux $\text{Al}$, $\text{Zn}$, $\text{Fe}$ et $\text{Pb}$ réagissent avec l'acide chlorhydrique dilué en libérant du dihydrogène ($\text{H}_2$) et en formant des ions métalliques. Le cuivre ($\text{Cu}$) ne réagit pas."
+          "titre": "Couche poreuse vs couche protectrice",
+          "contenu": "Le fer forme de la rouille ($\\text{Fe}_2\\text{O}_3$) poreuse : la corrosion continue jusqu'à destruction. Al ($\\text{Al}_2\\text{O}_3$), Zn, Pb et Cu forment une couche imperméable qui protège le métal en profondeur."
         },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Équation de la réaction du fer avec l'acide chlorhydrique",
-          "contenu": "Équation bilan : $\\text{Fe}_{(\\text{s})} + 2\\text{HCl}_{(\\text{aq})} \\rightarrow \\text{FeCl}_{2(\\text{aq})} + \\text{H}_{2(\\text{g})}$\nÉquation ionique simplifiée : $\\text{Fe}_{(\\text{s})} + 2\\text{H}^+_{(\\text{aq})} \\rightarrow \\text{Fe}^{2+}_{(\\text{aq})} + \\text{H}_{2(\\text{g})}$"
-        }
-      ],
-      "formules": [
-        "\\text{Zn}_{(\\text{s})} + 2\\text{H}^+_{(\\text{aq})} \\rightarrow \\text{Zn}^{2+}_{(\\text{aq})} + \\text{H}_{2(\\text{g})}",
-        "2\\text{Al}_{(\\text{s})} + 6\\text{H}^+_{(\\text{aq})} \\rightarrow 2\\text{Al}^{3+}_{(\\text{aq})} + 3\\text{H}_{2(\\text{g})}"
-      ]
-    },
-    {
-      "titre": "3. Tests d'identification des ions métalliques à la soude",
-      "explication_complete": [
-        "Pour identifier les ions métalliques formés lors de l'attaque des métaux par les acides, on utilise une solution aqueuse d'hydroxyde de sodium ($\text{Na}^+_(\text{aq})} + \text{HO}^-_(\text{aq})$), communément appelée soude caustique. L'ajout de quelques gouttes de cette solution dans le filtrat ou la solution contenant les ions métalliques provoque l'apparition de précipités caractéristiques par leur couleur et leur consistance.",
-        "Les ions cuivre ($\text{Cu}^{2+}$) réagissent avec les ions hydroxyde ($\text{HO}^-$) pour former un précipité gélatineux de couleur bleu clair (ou bleu turquin). Les ions fer (II) ($\text{Fe}^{2+}$) donnent un précipité vert sombre (ou vert gel). Les ions fer (III) ($\text{Fe}^{3+}$), souvent présents par oxydation secondaire, forment un précipité rouille ou brun-rouge. Les ions zinc ($\text{Zn}^{2+}$) et aluminium ($\text{Al}^{3+}$) forment des précipités gélatineux blancs, solubles dans un excès de soude.",
-        "Ces tests constituent des outils indispensables en chimie analytique qualitative pour caractériser la nature du métal initialement dissout."
-      ],
-      "encadres": [
         {
           "type": "METHODE",
-          "titre": "Identification par la soude",
-          "contenu": "1. Prélever 2 mL de solution ionique dans un tube à essai.\n2. Ajouter 2 à 3 gouttes de solution d'hydroxyde de sodium.\n3. Observer la couleur du précipité formé.\n4. Tester l'excès de soude si le précipité est blanc pour différencier $\\text{Zn}^{2+}$ et $\\text{Al}^{3+}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Précipités blancs amphotères",
-          "contenu": "Les hydroxydes de zinc et d'aluminium sont amphotères : ils se dissolvent en présence d'un excès d'ions $\\text{HO}^-$, contrairement aux hydroxydes de fer et de cuivre."
+          "titre": "Protéger un objet en fer contre la rouille",
+          "contenu": "Citer toujours au moins deux moyens concrets au BFEM : 1) peinture antirouille ou vernis ; 2) galvanisation (dépôt de zinc) ; 3) graissage/huilage (pièces mécaniques) ; 4) utilisation d'acier inoxydable."
         }
       ],
       "formules": [
-        "\\text{Cu}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Cu(OH)}_{2(\\text{s})} \\quad \\text{(Précipité bleu)}",
-        "\\text{Fe}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Fe(OH)}_{2(\\text{s})} \\quad \\text{(Précipité vert)}"
+        "4\\text{Fe} + 3\\text{O}_2 \\longrightarrow 2\\text{Fe}_2\\text{O}_3 \\quad (\\text{rouille})",
+        "4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3 \\quad (\\text{alumine})"
+      ]
+    },
+    {
+      "titre": "3. Oxydation à chaud des métaux dans le dioxygène",
+      "explication_complete": [
+        "Lorsqu'on chauffe fortement un métal usuel dans l'air ou dans du dioxygène pur ($\\text{O}_2$), il subit une oxydation vive (combustion) qui conduit à la formation d'un oxyde métallique solide. Ces réactions dégagent de la chaleur et parfois une lumière vive.",
+        "Le fer (en paille de fer ou limaille) brûle dans le dioxygène avec de vives étincelles en formant de l'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$), solide gris-noir attiré par un aimant : $$3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$$. L'aluminium (en poudre) brûle avec une flamme blanche éblouissante en donnant de l'oxyde d'aluminium ou alumine ($\\text{Al}_2\\text{O}_3$), poudre blanche : $$4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$$.",
+        "Le zinc brûle avec une flamme blanc-bleuâtre en produisant une fumée blanche d'oxyde de zinc ($\\text{ZnO}$) : $$2\\text{Zn} + \\text{O}_2 \\longrightarrow 2\\text{ZnO}$$. Le plomb chauffé dans l'air s'oxyde en surface et forme de l'oxyde de plomb jaune appelé massicot ou litharge ($\\text{PbO}$) : $$2\\text{Pb} + \\text{O}_2 \\longrightarrow 2\\text{PbO}$$.",
+        "Enfin, le cuivre chauffé à la flamme ne brûle pas avec flamme mais noircit rapidement en surface en se recouvrant d'une pellicule noire d'oxyde de cuivre II ($\\text{CuO}$) : $$2\\text{Cu} + \\text{O}_2 \\longrightarrow 2\\text{CuO}$$. Toutes ces équations doivent être parfaitement équilibrées en conservant le nombre d'atomes de chaque élément."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 5 équations d’oxydation à chaud à maîtriser",
+          "contenu": "$3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$ (oxyde magnétique) ; $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$ (alumine) ; $2\\text{Zn} + \\text{O}_2 \\to 2\\text{ZnO}$ ; $2\\text{Pb} + \\text{O}_2 \\to 2\\text{PbO}$ (massicot) ; $2\\text{Cu} + \\text{O}_2 \\to 2\\text{CuO}$ (noir)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Fe2O3 et Fe3O4",
+          "contenu": "À froid (rouille), le fer forme l'oxyde ferrique $\\text{Fe}_2\\text{O}_3$ (brun-rouge). À chaud (combustion vive dans $\\text{O}_2$), le fer forme l'oxyde magnétique $\\text{Fe}_3\\text{O}_4$ (gris-noir)."
+        }
+      ],
+      "formules": [
+        "3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4",
+        "4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3",
+        "2\\text{Zn} + \\text{O}_2 \\longrightarrow 2\\text{ZnO}",
+        "2\\text{Pb} + \\text{O}_2 \\longrightarrow 2\\text{PbO}",
+        "2\\text{Cu} + \\text{O}_2 \\longrightarrow 2\\text{CuO}"
+      ]
+    },
+    {
+      "titre": "4. Action des acides dilués à froid et de l’acide nitrique sur les métaux",
+      "explication_complete": [
+        "Lorsqu'on verse de l'acide chlorhydrique dilué ($\\text{H}^+ + \\text{Cl}^-$) ou de l'acide sulfurique dilué ($2\\text{H}^+ + \\text{SO}_4^{2-}$) à froid sur les cinq métaux usuels, quatre d'entre eux sont attaqués : l'aluminium (réaction très vive), le zinc (vive), le fer (modérée) et le plomb (très lente, rapidement stoppée par un dépôt peu soluble de chlorure ou sulfate de plomb). Le cuivre ($\\text{Cu}$), lui, n'est PAS attaqué par les acides chlorhydrique et sulfurique dilués à froid.",
+        "Dans chaque réaction d'attaque, on observe une effervescence (dégagement gazeux) et la disparition progressive du métal. Le gaz dégagé est du dihydrogène ($\\text{H}_2$), mis en évidence par une petite détonation à l'approche d'une flamme. Le métal se transforme en ions métalliques en solution : $\\text{Al}^{3+}$ (incolore), $\\text{Zn}^{2+}$ (incolore), $\\text{Fe}^{2+}$ (vert pâle) ou $\\text{Pb}^{2+}$ (incolore).",
+        "Les équations bilans ioniques (valables avec $\\text{HCl}$ ou $\\text{H}_2\\text{SO}_4$ dilués) sont :\n- Aluminium : $$2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2$$\n- Zinc : $$\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$$\n- Fer : $$\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2$$\n- Plomb : $$\\text{Pb} + 2\\text{H}^+ \\longrightarrow \\text{Pb}^{2+} + \\text{H}_2$$. Avec l'acide chlorhydrique, les équations moléculaires correspondantes donnent les chlorures métalliques ($\\text{AlCl}_3$, $\\text{ZnCl}_2$, $\\text{FeCl}_2$, $\\text{PbCl}_2$).",
+        "Cas particulier de l'acide nitrique ($\\text{HNO}_3$) : contrairement aux acides précédents, l'acide nitrique concentré attaque violemment le cuivre ! Il se forme une solution bleue contenant des ions cuivre II ($\\text{Cu}^{2+}$) et un dégagement de vapeurs rousses toxiques de dioxyde d'azote ($\\text{NO}_2$). Il n'y a pas de dégagement de dihydrogène. Ce test permet d'identifier ou d'attaquer le cuivre au laboratoire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Action de HCl dilué sur les 5 métaux",
+          "contenu": "Al, Zn, Fe et Pb réagissent avec $\\text{HCl}$ dilué en formant du dihydrogène $\\text{H}_2$ et des ions métalliques ($\\text{Al}^{3+}$, $\\text{Zn}^{2+}$, $\\text{Fe}^{2+}$, $\\text{Pb}^{2+}$). Le cuivre ($\\text{Cu}$) ne réagit PAS avec $\\text{HCl}$ ni $\\text{H}_2\\text{SO}_4$ dilués à froid."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Test des ions métalliques à la soude (NaOH)",
+          "contenu": "En ajoutant quelques gouttes de soude ($\\text{NaOH}$) dans la solution obtenue : précipité vert pour $\\text{Fe}^{2+}$ ; précipité bleu pour $\\text{Cu}^{2+}$ ; précipité blanc pour $\\text{Zn}^{2+}$ et $\\text{Al}^{3+}$ ; précipité rouille pour $\\text{Fe}^{3+}$."
+        }
+      ],
+      "formules": [
+        "2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2",
+        "\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2",
+        "\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2",
+        "\\text{Cu} + \\text{HCl}_{\\text{(dilué)}} \\longrightarrow \\text{Pas de réaction}"
       ]
     }
   ],
@@ -96,163 +165,293 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance d'un métal inconnu à Dakar",
-      "enonce": "Un élève de troisième dans un collège à Dakar trouve un clou métallique brillant dans la cour de l'école. Intrigué, il réalise des tests au laboratoire. Le clou est attiré par un aimant. Lorsqu'il ajoute quelques millilitres d'acide chlorhydrique dilué sur un morceau de ce clou, il observe un dégagement gazeux qui fait « pop » à l'approche d'une flamme. Enfin, l'ajout de soude sur la solution obtenue produit un précipité vert. Quel est ce métal ?",
+      "titre": "Équilibrage d’équations et identification de métaux",
+      "enonce": "1. Compléter et équilibrer les équations bilans suivantes :\n   a) $\\dots \\text{Fe} + \\dots \\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$\n   b) $\\dots \\text{Al} + \\dots \\text{O}_2 \\longrightarrow \\dots \\text{Al}_2\\text{O}_3$\n   c) $\\dots \\text{Al} + \\dots \\text{HCl} \\longrightarrow \\dots \\text{AlCl}_3 + \\dots \\text{H}_2$\n   d) $\\text{Zn} + \\dots \\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\dots$\n2. On dispose de trois plaques métalliques non étiquetées : fer, aluminium et cuivre. Proposer deux tests simples (sans acide) permettant de les distinguer sans ambiguïté.",
       "corrige_etapes": [
-        "Étape 1 : L'attraction par l'aimant indique qu'il s'agit très probablement du fer.",
-        "Étape 2 : Le dégagement gazeux faisant 'pop' confirme qu'il y a production de dihydrogène par action de l'acide chlorhydrique.",
-        "Étape 3 : Le précipité vert obtenu avec la soude caractérise la présence d'ions fer II ($\\text{Fe}^{2+}$).",
-        "Conclusion : Le métal analysé est bien le fer (\\text{Fe})."
+        "1. Équations équilibrées :\n- a) $3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$\n- b) $4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$\n- c) $2\\text{Al} + 6\\text{HCl} \\longrightarrow 2\\text{AlCl}_3 + 3\\text{H}_2$\n- d) $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$",
+        "2. Test 1 (couleur) : la plaque de couleur rouge orangé est le cuivre ($\\text{Cu}$).",
+        "3. Test 2 (aimant) : parmi les deux plaques grises restantes, celle qui est attirée par un aimant est le fer ($\\text{Fe}$) ; l'autre, non attirée et beaucoup plus légère, est l'aluminium ($\\text{Al}$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Action de l'acide sur le zinc",
-      "enonce": "On introduit une masse $m = 1,3\\text{ g}$ de poudre de zinc ($\\text{Zn}$) dans un tube à essai contenant un volume excédentaire d'acide chlorhydrique dilué. 1) Écrire l'équation-bilan de la réaction chimique. 2) Calculer le volume de dihydrogène dégagé dans les conditions normales de température et de pression, sachant que le volume molaire gazeux est $V_m = 24\\text{ L/mol}$ (Masse molaire du zinc : $M(\\text{Zn}) = 65\\text{ g/mol}$).",
+      "titre": "Action de l’acide chlorhydrique sur le zinc",
+      "enonce": "On introduit une masse $m = 6,5\\,\\text{g}$ de grenaille de zinc ($\\text{Zn}$) dans un excès d'acide chlorhydrique dilué.\nDonnées : $M(\\text{Zn}) = 65\\,\\text{g/mol}$ ; volume molaire des gaz $V_m = 24\\,\\text{L/mol}$.\n1. Écrire l'équation bilan ionique et l'équation moléculaire de la réaction.\n2. Comment identifie-t-on le gaz dégagé ?\n3. Calculer la quantité de matière $n(\\text{Zn})$ de zinc consommé.\n4. Calculer le volume $V(\\text{H}_2)$ de dihydrogène dégagé.",
       "corrige_etapes": [
-        "Étape 1 : Écriture de l'équation bilan : $\\text{Zn}_{(\\text{s})} + 2\\text{HCl}_{(\\text{aq})} \\rightarrow \\text{ZnCl}_{2(\\text{aq})} + \\text{H}_{2(\\text{g})}$.",
-        "Étape 2 : Calcul du nombre de moles de zinc : $n(\\text{Zn}) = \\frac{m}{M} = \\frac{1,3}{65} = 0,02\\text{ mol}$.",
-        "Étape 3 : D'après les coefficients stœchiométriques, $n(\\text{H}_2) = n(\\text{Zn}) = 0,02\\text{ mol}$.",
-        "Étape 4 : Calcul du volume de dihydrogène : $V(\\text{H}_2) = n(\\text{H}_2) \\times V_m = 0,02 \\times 24 = 0,48\\text{ L} = 480\\text{ mL}$."
+        "1. Équation ionique : $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$. Équation moléculaire : $\\text{Zn} + 2\\text{HCl} \\longrightarrow \\text{ZnCl}_2 + \\text{H}_2$.",
+        "2. Le gaz dégagé est le dihydrogène ($\\text{H}_2$), identifié par une petite détonation à l'approche d'une flamme.",
+        "3. Quantité de matière de zinc : $n(\\text{Zn}) = \\frac{m}{M(\\text{Zn})} = \\frac{6,5}{65} = 0,1\\,\\text{mol}$.",
+        "4. D'après l'équation bilan, $n(\\text{H}_2) = n(\\text{Zn}) = 0,1\\,\\text{mol}$. Volume de dihydrogène : $V(\\text{H}_2) = n(\\text{H}_2) \\cdot V_m = 0,1 \\times 24 = 2,4\\,\\text{L}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'un échantillon à Thiès",
-      "enonce": "Dans une entreprise métallurgique à Thiès, on dispose de trois plaques métalliques non étiquetées : l'une en aluminium, l'autre en cuivre et la troisième en plomb. Propose un protocole expérimental rigoureux permettant d'identifier sans ambiguïté chaque plaque en utilisant uniquement de l'acide chlorhydrique dilué et de l'eau savonneuse ou de la soude.",
+      "titre": "Combustion de la paille de fer dans le dioxygène",
+      "enonce": "On réalise la combustion complète d'une masse $m = 8,4\\,\\text{g}$ de fer dans un flacon contenant un excès de dioxygène pur.\nDonnées : $M(\\text{Fe}) = 56\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Nommer le produit formé et écrire l'équation bilan équilibrée de la réaction.\n2. Calculer la quantité de matière de fer brûlé.\n3. Calculer le volume de dioxygène $V(\\text{O}_2)$ consommé.\n4. Calculer la masse d'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$) obtenue.",
       "corrige_etapes": [
-        "Étape 1 : Observer l'aspect physique. La plaque rouge orangé est immédiatement identifiée comme étant le cuivre.",
-        "Étape 2 : Pour départager l'aluminium et le plomb, ajouter quelques gouttes d'acide chlorhydrique dilué sur les deux plaques restantes.",
-        "Étape 3 : L'aluminium réagit beaucoup plus vigoureusement que le plomb en dégageant du dihydrogène.",
-        "Étape 4 : Confirmer par le test à la soude : la solution issue de l'aluminium forme un précipité blanc gélatineux soluble en excès de soude."
+        "1. Le produit formé est l'oxyde magnétique de fer ($\\text{Fe}_3\\text{O}_4$). Équation bilan : $3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$.",
+        "2. Quantité de matière de fer : $n(\\text{Fe}) = \\frac{8,4}{56} = 0,15\\,\\text{mol}$.",
+        "3. D'après les coefficients stœchiométriques : $\\frac{n(\\text{Fe})}{3} = \\frac{n(\\text{O}_2)}{2} \\Rightarrow n(\\text{O}_2) = \\frac{2}{3} \\times 0,15 = 0,10\\,\\text{mol}$. Volume : $V(\\text{O}_2) = 0,10 \\times 24 = 2,4\\,\\text{L}$.",
+        "4. Quantité d'oxyde : $n(\\text{Fe}_3\\text{O}_4) = \\frac{n(\\text{Fe})}{3} = \\frac{0,15}{3} = 0,05\\,\\text{mol}$. Masse molaire : $M(\\text{Fe}_3\\text{O}_4) = 3 \\times 56 + 4 \\times 16 = 168 + 64 = 232\\,\\text{g/mol}$. Masse formée : $m = 0,05 \\times 232 = 11,6\\,\\text{g}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté de trois tubes à essai contenant respectivement de l'aluminium, du plomb et du cuivre avec de l'acide chlorhydrique."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse BFEM - Propriétés des métaux",
-      "enonce": "Un tube contenant une solution aqueuse $S$ issue de l'attaque d'un métal par l'acide chlorhydrique donne un précipité bleu lorsqu'on y verse de la solution de soude. 1) Quel est l'ion présent dans la solution $S$ ? 2) Quel est le métal à l'origine de cette solution ? 3) Écrire l'équation ionique de la formation du précipité. 4) Que se passerait-il si l'on mettait ce même métal directement en contact avec l'acide chlorhydrique ?",
+      "type": "Approfondissement",
+      "titre": "Action de l’acide chlorhydrique sur l’aluminium",
+      "enonce": "On fait réagir complètement $m = 5,4\\,\\text{g}$ de poudre d'aluminium ($\\text{Al}$) avec un volume $V = 200\\,\\text{mL}$ d'acide chlorhydrique en excès.\nDonnées : $M(\\text{Al}) = 27\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$ ; $V_m = 22,4\\,\\text{L/mol}$.\n1. Écrire l'équation bilan de la réaction.\n2. Calculer la quantité de matière d'aluminium consommé.\n3. Calculer le volume de dihydrogène dégagé.\n4. Calculer la masse de chlorure d'aluminium ($\\text{AlCl}_3$) formée.",
       "corrige_etapes": [
-        "Étape 1 : Le précipité bleu caractérise la présence d'ions cuivre $\\text{Cu}^{2+}$.",
-        "Étape 2 : Le métal à l'origine de ces ions est le cuivre $\\text{Cu}$.",
-        "Étape 3 : Équation ionique du précipité : $\\text{Cu}^{2+}_{(\\text{aq})} + 2\\text{HO}^-_{(\\text{aq})} \\rightarrow \\text{Cu(OH)}_{2(\\text{s})}$.",
-        "Étape 4 : Le cuivre ne réagit pas avec l'acide chlorhydrique dilué ; il n'y aurait aucune réaction chimique ni dégagement de dihydrogène."
+        "1. Équation bilan : $2\\text{Al} + 6\\text{HCl} \\longrightarrow 2\\text{AlCl}_3 + 3\\text{H}_2$ (ou $2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$).",
+        "2. Quantité d'aluminium : $n(\\text{Al}) = \\frac{5,4}{27} = 0,2\\,\\text{mol}$.",
+        "3. Bilan molaire : $\\frac{n(\\text{Al})}{2} = \\frac{n(\\text{H}_2)}{3} \\Rightarrow n(\\text{H}_2) = \\frac{3}{2} \\times 0,2 = 0,3\\,\\text{mol}$. Volume dégagé : $V(\\text{H}_2) = 0,3 \\times 22,4 = 6,72\\,\\text{L}$.",
+        "4. Quantité de chlorure d'aluminium : $n(\\text{AlCl}_3) = n(\\text{Al}) = 0,2\\,\\text{mol}$. Masse molaire : $M(\\text{AlCl}_3) = 27 + 3 \\times 35,5 = 133,5\\,\\text{g/mol}$. Masse : $m(\\text{AlCl}_3) = 0,2 \\times 133,5 = 26,7\\,\\text{g}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Analyse d’un mélange de poudre de fer et de cuivre",
+      "enonce": "On dispose d'un mélange de poudres de fer ($\\text{Fe}$) et de cuivre ($\\text{Cu}$) de masse totale $m = 10\\,\\text{g}$. On verse sur ce mélange un excès d'acide chlorhydrique dilué à froid. Un gaz se dégage et on recueille un volume $V = 2,4\\,\\text{L}$ de ce gaz. Après réaction, un résidu solide rouge reste au fond du bécher.\nDonnées : $M(\\text{Fe}) = 56\\,\\text{g/mol}$ ; $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Quel métal est attaqué par l'acide chlorhydrique ? Quel est le résidu solide rouge ?\n2. Écrire l'équation bilan de la réaction qui se produit.\n3. Calculer la quantité de matière de dihydrogène dégagé, puis la masse de fer contenue dans le mélange.\n4. En déduire la masse de cuivre et le pourcentage massique de chaque métal dans le mélange.\n5. Comment caractériser les ions métalliques présents dans la solution verte obtenue ?",
+      "corrige_etapes": [
+        "1. Seul le fer ($\\text{Fe}$) est attaqué par l'acide chlorhydrique dilué à froid. Le cuivre ne réagit pas : le résidu solide rouge est donc le cuivre ($\\text{Cu}$).",
+        "2. Équation bilan : $\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2$ (ou $\\text{Fe} + 2\\text{HCl} \\to \\text{FeCl}_2 + \\text{H}_2$).",
+        "3. Quantité de dihydrogène : $n(\\text{H}_2) = \\frac{V}{V_m} = \\frac{2,4}{24} = 0,1\\,\\text{mol}$. D'après l'équation, $n(\\text{Fe}) = n(\\text{H}_2) = 0,1\\,\\text{mol}$. Masse de fer : $m(\\text{Fe}) = 0,1 \\times 56 = 5,6\\,\\text{g}$.",
+        "4. Masse de cuivre : $m(\\text{Cu}) = 10 - 5,6 = 4,4\\,\\text{g}$. Pourcentages massiques : $\\%\\text{Fe} = \\frac{5,6}{10} \\times 100 = 56\\%$ et $\\%\\text{Cu} = \\frac{4,4}{10} \\times 100 = 44\\%$.",
+        "5. En ajoutant quelques gouttes de soude ($\\text{NaOH}$) dans la solution verte, on obtient un précipité vert d'hydroxyde de fer II ($\\text{Fe(OH)}_2$), caractérisant les ions $\\text{Fe}^{2+}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Corrosion d’une tôle galvanisée et réaction avec un acide",
+      "enonce": "Sur le littoral de Dakar, les artisans utilisent des tôles en fer recouvertes de zinc (tôles galvanisées) pour les toitures afin d'éviter la rouille.\n1. Pourquoi le fer non protégé rouille-t-il rapidement à Dakar ? Citer les deux facteurs indispensables à la formation de la rouille.\n2. Pourquoi le zinc protège-t-il efficacement le fer contre la corrosion atmosphérique ?\n3. On verse $V_a = 100\\,\\text{mL}$ d'une solution d'acide chlorhydrique de concentration $C_a = 1\\,\\text{mol/L}$ sur $m = 3,9\\,\\text{g}$ de zinc pur.\nDonnées : $M(\\text{Zn}) = 65\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n   a) Écrire l'équation bilan de la réaction.\n   b) Calculer les quantités de matière initiales de zinc et d'ions $\\text{H}^+$. Quel est le réactif limitant ?\n   c) Calculer le volume de dihydrogène dégagé et la masse de zinc restant éventuellement à la fin de la réaction.",
+      "corrige_etapes": [
+        "1. La rouille se forme par oxydation du fer en présence de deux facteurs indispensables : le dioxygène de l'air ($\\text{O}_2$) et l'eau/humidité ($\\text{H}_2\\text{O}$), accélérée par le sel marin sur la côte.",
+        "2. Le zinc forme à l'air humide une couche imperméable et adhérente d'hydrocarbonate de zinc qui isole le métal de l'air et empêche la corrosion en profondeur.",
+        "3. a) Équation bilan : $\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2$.",
+        "3. b) Quantités initiales : $n_0(\\text{Zn}) = \\frac{3,9}{65} = 0,06\\,\\text{mol}$ ; $n_0(\\text{H}^+) = C_a \\cdot V_a = 1 \\times 0,100 = 0,10\\,\\text{mol}$. D'après l'équation, pour consommer $0,06\\,\\text{mol}$ de $\\text{Zn}$, il faudrait $2 \\times 0,06 = 0,12\\,\\text{mol}$ de $\\text{H}^+$. Or on ne dispose que de $0,10\\,\\text{mol}$ de $\\text{H}^+$ : l'acide ($\\text{H}^+$) est donc le réactif limitant.",
+        "3. c) Quantité de $\\text{H}_2$ formée : $n(\\text{H}_2) = \\frac{n_0(\\text{H}^+)}{2} = \\frac{0,10}{2} = 0,05\\,\\text{mol}$, soit $V(\\text{H}_2) = 0,05 \\times 24 = 1,2\\,\\text{L}$. Quantité de zinc consommée : $0,05\\,\\text{mol}$, donc il reste $0,06 - 0,05 = 0,01\\,\\text{mol}$ de zinc, soit $m_{\\text{restante}} = 0,01 \\times 65 = 0,65\\,\\text{g}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la couleur caractéristique du cuivre solide ?",
-      "options": [
-        "Gris argenté",
-        "Rouge orangé",
-        "Blanc bleuté",
-        "Vert sombre"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le cuivre est un métal facilement identifiable par sa couleur rouge orangé unique parmi les métaux usuels."
-    },
-    {
-      "question": "Quel métal usuel ne réagit pas avec l'acide chlorhydrique dilué ?",
+      "question": "Quel est le métal le plus léger parmi les cinq métaux usuels (Al, Zn, Fe, Pb, Cu) ?",
       "options": [
         "Le fer",
         "L'aluminium",
+        "Le zinc",
+        "Le plomb"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aluminium a une masse volumique de $2,7\\,\\text{g/cm}^3$, bien inférieure aux quatre autres métaux."
+    },
+    {
+      "question": "Quel est le métal le plus lourd (plus dense) parmi les cinq métaux usuels ?",
+      "options": [
         "Le cuivre",
+        "Le fer",
+        "Le plomb",
         "Le zinc"
       ],
       "correctIndex": 2,
-      "explanation": "Le cuivre ne possède pas un potentiel électrochimique permettant de réduire les ions $\\text{H}^+$ de l'acide chlorhydrique dilué."
+      "explanation": "Le plomb a une masse volumique très élevée : $11,3\\,\\text{g/cm}^3$."
     },
     {
-      "question": "Quel gaz est libéré lors de l'action de l'acide chlorhydrique sur le zinc ?",
+      "question": "Quelle est la formule chimique principale de la rouille (oxyde ferrique) ?",
       "options": [
-        "Le dioxygène",
-        "Le dihydrogène",
-        "Le dioxyde de carbone",
-        "Le dichlore"
+        "$\\text{Fe}_3\\text{O}_4$",
+        "$\\text{Fe}_2\\text{O}_3$",
+        "$\\text{FeO}$",
+        "$\\text{FeCl}_2$"
       ],
       "correctIndex": 1,
-      "explanation": "L'action des acides sur les métaux non nobles produit toujours du dihydrogène $\\text{H}_2$ caractérisé par la détonation 'pop'."
+      "explanation": "La rouille est constituée principalement d'oxyde ferrique hydraté de formule $\\text{Fe}_2\\text{O}_3$."
     },
     {
-      "question": "Quel est le résultat du test à la soude sur une solution contenant des ions fer II (\\text{Fe}^{2+}) ?",
+      "question": "Pourquoi la rouille détruit-elle le fer jusqu'au cœur ?",
       "options": [
-        "Un précipité bleu",
-        "Un précipité blanc",
-        "Un précipité vert",
-        "Un précipité rouge brique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les ions $\\text{Fe}^{2+}$ forment un hydroxyde de fer (II) qui se présente sous la forme d'un précipité vert."
-    },
-    {
-      "question": "L'oxyde formé à la surface de l'aluminium (l'alumine) a pour propriété :",
-      "options": [
-        "D'être poreux et de détruire le métal",
-        "D'être imperméable et de protéger le métal",
-        "De s'enflammer spontanément à l'air",
-        "De se dissoudre dans l'eau pure"
+        "Parce qu’elle est imperméable",
+        "Parce qu’elle est poreuse et laisse passer l’air et l’eau",
+        "Parce qu’elle est attirée par les aimants",
+        "Parce qu’elle fond au soleil"
       ],
       "correctIndex": 1,
-      "explanation": "L'alumine forme une couche protectrice et étanche qui protège l'aluminium de la corrosion en profondeur."
+      "explanation": "La rouille est une couche poreuse et friable : elle n'isole pas le fer de l'air humide."
     },
     {
-      "question": "Quel ion donne un précipité bleu en présence d'hydroxyde de sodium ?",
+      "question": "Quel oxyde se forme lors de la combustion vive du fer dans le dioxygène ?",
       "options": [
-        "\\text{Al}^{3+}",
-        "\\text{Fe}^{3+}",
-        "\\text{Cu}^{2+}",
-        "\\text{Zn}^{2+}"
+        "$\\text{Fe}_2\\text{O}_3$",
+        "$\\text{Fe}_3\\text{O}_4$",
+        "$\\text{Fe(OH)}_2$",
+        "$\\text{FeS}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "À chaud dans $\\text{O}_2$, le fer forme l'oxyde magnétique de fer : $3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$."
+    },
+    {
+      "question": "Quelle est la formule de l'alumine, couche protectrice qui se forme sur l'aluminium ?",
+      "options": [
+        "$\\text{AlO}$",
+        "$\\text{AlO}_2$",
+        "$\\text{Al}_2\\text{O}_3$",
+        "$\\text{Al}_3\\text{O}_2$"
       ],
       "correctIndex": 2,
-      "explanation": "L'hydroxyde de cuivre (II) formé est un précipité gélatineux de couleur bleue."
+      "explanation": "L'oxydation de l'aluminium donne l'alumine de formule $\\text{Al}_2\\text{O}_3$ : $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$."
+    },
+    {
+      "question": "Quelle couleur prend le cuivre lorsqu'il est fortement chauffé dans l'air ?",
+      "options": [
+        "Blanc",
+        "Noir",
+        "Jaune",
+        "Vert"
+      ],
+      "correctIndex": 1,
+      "explanation": "À chaud, le cuivre s'oxyde en oxyde de cuivre II ($\\text{CuO}$) de couleur noire."
+    },
+    {
+      "question": "Lequel de ces métaux n'est PAS attaqué par l'acide chlorhydrique dilué à froid ?",
+      "options": [
+        "Le fer (Fe)",
+        "Le zinc (Zn)",
+        "L'aluminium (Al)",
+        "Le cuivre (Cu)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le cuivre ne réagit ni avec l'acide chlorhydrique dilué ni avec l'acide sulfurique dilué à froid."
+    },
+    {
+      "question": "Quel gaz se dégage lorsqu'on verse de l'acide chlorhydrique sur du zinc ou du fer ?",
+      "options": [
+        "Du dioxygène ($\\text{O}_2$)",
+        "Du dihydrogène ($\\text{H}_2$)",
+        "Du dichlore ($\\text{Cl}_2$)",
+        "Du dioxyde de carbone ($\\text{CO}_2$)"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'action des acides dilués sur Al, Zn, Fe et Pb dégage du dihydrogène $\\text{H}_2$."
+    },
+    {
+      "question": "Quels coefficients équilibrent l'équation : $a\\text{Al} + b\\text{H}^+ \\to c\\text{Al}^{3+} + d\\text{H}_2$ ?",
+      "options": [
+        "$1, 2, 1, 1$",
+        "$2, 6, 2, 3$",
+        "$2, 3, 2, 3$",
+        "$1, 3, 1, 2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$ assure la conservation des atomes ($2$ Al, $6$ H) et des charges ($+6$ de chaque côté)."
+    },
+    {
+      "question": "Qu'observe-t-on lorsqu'on verse de l'acide nitrique concentré sur du cuivre ?",
+      "options": [
+        "Aucune réaction",
+        "Une solution bleue et des vapeurs rousses toxiques ($\\text{NO}_2$)",
+        "Une solution verte et du dihydrogène",
+        "Un dépôt blanc"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'acide nitrique attaque le cuivre en donnant des ions $\\text{Cu}^{2+}$ (solution bleue) et du dioxyde d'azote $\\text{NO}_2$ (vapeurs rousses)."
+    },
+    {
+      "question": "En quoi consiste la galvanisation d'une tôle en fer ?",
+      "options": [
+        "À la recouvrir d’une fine couche de zinc",
+        "À la chauffer au rouge",
+        "À la tremper dans l’acide chlorhydrique",
+        "À la peindre en rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "La galvanisation consiste à déposer une couche protectrice de zinc sur le fer ou l'acier pour empêcher la rouille."
     }
   ],
   "fiche_memo": [
-    "Les cinq métaux usuels au programme sont l'aluminium, le zinc, le fer, le plomb et le cuivre.",
-    "Le cuivre est rouge orangé, l'aluminium est léger et gris argenté, le fer est magnétique.",
-    "L'action de l'acide chlorhydrique dilué sur Al, Zn, Fe et Pb produit du dihydrogène ($\\text{H}_2$).",
-    "Le cuivre ($\\text{Cu}$) ne réagit pas avec l'acide chlorhydrique dilué.",
-    "Test des ions fer II ($\\text{Fe}^{2+}$) : précipité vert avec la soude.",
-    "Test des ions cuivre II ($\\text{Cu}^{2+}$) : précipité bleu avec la soude.",
-    "Test des ions zinc ($\\text{Zn}^{2+}$) et aluminium ($\\text{Al}^{3+}$) : précipité blanc soluble en excès de soude."
+    "Reconnaissance physique : Cu (rouge), Fe (attiré par aimant), Al (très léger, $2,7\\,\\text{g/cm}^3$), Pb (très lourd, $11,3\\,\\text{g/cm}^3$, mou), Zn (gris bleu, $7,1\\,\\text{g/cm}^3$).",
+    "Oxydation à froid : le fer forme de la rouille poreuse ($\\text{Fe}_2\\text{O}_3$) ; Al ($\\text{Al}_2\\text{O}_3$), Zn, Pb et Cu (vert-de-gris) forment une couche protectrice imperméable.",
+    "Oxydations à chaud : $3\\text{Fe} + 2\\text{O}_2 \\to \\text{Fe}_3\\text{O}_4$ ; $4\\text{Al} + 3\\text{O}_2 \\to 2\\text{Al}_2\\text{O}_3$ ; $2\\text{Zn} + \\text{O}_2 \\to 2\\text{ZnO}$ ; $2\\text{Pb} + \\text{O}_2 \\to 2\\text{PbO}$ ; $2\\text{Cu} + \\text{O}_2 \\to 2\\text{CuO}$.",
+    "Action de $\\text{HCl}$ ou $\\text{H}_2\\text{SO}_4$ dilués à froid : attaque de Al, Zn, Fe et Pb avec dégagement de $\\text{H}_2$ (détonation à la flamme).",
+    "Équations ioniques : $2\\text{Al} + 6\\text{H}^+ \\to 2\\text{Al}^{3+} + 3\\text{H}_2$ ; $\\text{Zn} + 2\\text{H}^+ \\to \\text{Zn}^{2+} + \\text{H}_2$ ; $\\text{Fe} + 2\\text{H}^+ \\to \\text{Fe}^{2+} + \\text{H}_2$.",
+    "Le cuivre ($\\text{Cu}$) n’est PAS attaqué par $\\text{HCl}$ ni $\\text{H}_2\\text{SO}_4$ dilués à froid, mais il est attaqué par l’acide nitrique ($\\text{HNO}_3$) en donnant une solution bleue ($\\text{Cu}^{2+}$) et des vapeurs rousses ($\\text{NO}_2$).",
+    "Protection du fer : peinture antirouille, graissage, galvanisation (zinc), étamage ou alliage inoxydable."
   ],
   "lexique": [
     {
-      "terme": "Effervescence",
-      "definition": "Dégagement bouillonnant de bulles de gaz au sein d'un liquide lors d'une réaction chimique."
+      "terme": "Corrosion",
+      "definition": "Altération lente d'un métal sous l'action chimique de son environnement (air humide, eau salée, acides)."
     },
     {
-      "terme": "Oxydation",
-      "definition": "Réaction chimique d'un corps avec le dioxygène de l'air."
+      "terme": "Rouille",
+      "definition": "Couche brun-rougeâtre poreuse d'oxyde ferrique hydraté ($\\text{Fe}_2\\text{O}_3$) qui se forme sur le fer à l'air humide."
     },
     {
-      "terme": "Précipité",
-      "definition": "Formation de particules solides en suspension dans un liquide lors d'une réaction chimique en solution."
+      "terme": "Alumine ($\\text{Al}_2\\text{O}_3$)",
+      "definition": "Fine couche imperméable d'oxyde d'aluminium qui protège naturellement l'aluminium contre la corrosion en profondeur."
     },
     {
-      "terme": "Amphotère",
-      "definition": "Qualifie un hydroxyde métallique capable de se dissoudre à la fois dans les acides et dans les bases fortes en excès."
+      "terme": "Oxyde magnétique ($\\text{Fe}_3\\text{O}_4$)",
+      "definition": "Oxyde gris-noir attiré par l'aimant, formé lors de la combustion vive du fer dans le dioxygène."
     },
     {
-      "terme": "Dihydrogène",
-      "definition": "Gaz diatomique $\\text{H}_2$, inflammable, produisant une détonation au contact d'une flamme."
+      "terme": "Vert-de-gris",
+      "definition": "Couche verte protectrice qui se forme lentement sur le cuivre exposé à l'air humide."
     },
     {
-      "terme": "Passivation",
-      "definition": "Phénomène par lequel un métal se recouverte d'une couche d'oxyde protectrice qui bloque l'oxydation ultérieure."
+      "terme": "Galvanisation",
+      "definition": "Procédé industriel consistant à recouvrir le fer ou l'acier d'une couche de zinc pour le protéger de la rouille."
+    },
+    {
+      "terme": "Dihydrogène ($\\text{H}_2$)",
+      "definition": "Gaz incolore très léger dégagé lors de l'action d'un acide dilué sur Al, Zn, Fe ou Pb ; il détone à l'approche d'une flamme."
+    },
+    {
+      "terme": "Alliage",
+      "definition": "Matériau métallique obtenu en mélangeant un métal majoritaire avec d'autres éléments (ex. acier = fer + carbone)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Oxydation à chaud",
+      "front": "Écrire l'équation bilan de la combustion du fer dans le dioxygène.",
+      "back": "$3\\text{Fe} + 2\\text{O}_2 \\longrightarrow \\text{Fe}_3\\text{O}_4$ (oxyde magnétique de fer)."
+    },
+    {
+      "tag": "Oxydation à chaud",
+      "front": "Écrire l'équation bilan de l'oxydation de l'aluminium.",
+      "back": "$4\\text{Al} + 3\\text{O}_2 \\longrightarrow 2\\text{Al}_2\\text{O}_3$ (alumine, poudre blanche)."
+    },
+    {
+      "tag": "Acides",
+      "front": "Écrire l'équation bilan ionique de l'action de HCl sur l'aluminium.",
+      "back": "$2\\text{Al} + 6\\text{H}^+ \\longrightarrow 2\\text{Al}^{3+} + 3\\text{H}_2$."
+    },
+    {
+      "tag": "Acides",
+      "front": "Comment se comporte le cuivre face à HCl dilué ? Et face à l'acide nitrique ?",
+      "back": "Il ne réagit pas avec $\\text{HCl}$ dilué à froid. Avec $\\text{HNO}_3$, il donne une solution bleue ($\\text{Cu}^{2+}$) et des vapeurs rousses ($\\text{NO}_2$)."
+    },
+    {
+      "tag": "Corrosion",
+      "front": "Quelle différence entre l'oxydation à froid du fer et celle de l'aluminium ?",
+      "back": "La rouille ($\\text{Fe}_2\\text{O}_3$) est poreuse et détruit le fer en profondeur ; l'alumine ($\\text{Al}_2\\text{O}_3$) est imperméable et protège l'aluminium."
+    },
+    {
+      "tag": "Identification",
+      "front": "Comment identifier le gaz dégagé par réaction entre le zinc et un acide ?",
+      "back": "C'est le dihydrogène ($\\text{H}_2$) : il produit une petite détonation caractéristique à l'approche d'une flamme."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 5 : Chimie",
-  "resume_court": "Étude approfondie des propriétés physiques et chimiques des métaux usuels (Al, Zn, Fe, Pb, Cu), de leur oxydation à l'air, de leur réaction avec l'acide chlorhydrique et des tests d'identification des ions par la soude."
+  }
 }

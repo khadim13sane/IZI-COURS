@@ -1,255 +1,462 @@
 {
   "id": "3eme-pc-02-dispersion-lumiere",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 2,
   "titre_chapitre": "P2. Dispersion de la lumière blanche",
   "duree_heures": 3,
+  "partie": "Partie 1 : Physique — Optique",
+  "resume_court": "Décomposition de la lumière blanche par un prisme, étude du spectre continu visible, explication de l’arc-en-ciel, recomposition de la lumière blanche, filtres colorés, synthèse additive et synthèse soustractive des couleurs.",
   "objectifs_pedagogiques": [
-    "Expliquer le phénomène de dispersion de la lumière blanche par un prisme.",
-    "Distinguer lumière monochromatique et polychromatique.",
-    "Expliquer la formation de l'arc-en-ciel et la couleur des objets."
+    "Décrire l’expérience de dispersion de la lumière blanche par un prisme et ordonner les sept radiations principales du spectre continu visible.",
+    "Distinguer une lumière polychromatique (complexe) d’une lumière monochromatique (simple).",
+    "Expliquer la formation naturelle de l’arc-en-ciel ainsi que la recomposition de la lumière blanche (disque de Newton, second prisme).",
+    "Appliquer les lois de la synthèse additive (lumières colorées : Rouge, Vert, Bleu) et prévoir l’action d’un filtre coloré.",
+    "Expliquer la synthèse soustractive (pigments : Cyan, Magenta, Jaune) et déterminer la couleur perçue d’un objet selon la lumière qui l’éclaire."
   ],
   "prerequis": [
-    "Propagation rectiligne de la lumière",
-    "Notion de rayon lumineux",
-    "Lois de la réflexion et de la réfraction"
+    "Propagation rectiligne de la lumière dans un milieu homogène et transparent.",
+    "Notion qualitative de réfraction (changement de direction d’un rayon lumineux au passage air-verre ou air-eau).",
+    "Distinction entre source primaire de lumière (Soleil, lampe) et objet diffusant (feuille, tissu, mur)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "De quoi est composée la lumière blanche issue du Soleil ou d’une lampe à incandescence ?",
+      "options": [
+        "D’une seule couleur pure, le blanc",
+        "D’une infinité de radiations lumineuses colorées allant du rouge au violet",
+        "Uniquement de lumière jaune et bleue",
+        "Uniquement de rayons invisibles"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lumière blanche est polychromatique : elle est composée d’un spectre continu de radiations colorées allant du rouge au violet."
+    },
+    {
+      "question": "Quel instrument optique simple permet de décomposer la lumière blanche au laboratoire ?",
+      "options": [
+        "Un miroir plan",
+        "Un prisme en verre",
+        "Un écran noir mat",
+        "Un dynamomètre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un prisme en verre (ou un réseau) dévie différemment chaque radiation colorée et sépare les composantes de la lumière blanche."
+    },
+    {
+      "question": "Dans quelles conditions météorologiques observe-t-on un arc-en-ciel ?",
+      "options": [
+        "Par nuit noire sans nuages",
+        "Lorsque le Soleil éclaire un rideau de gouttes de pluie en face de l’observateur",
+        "Uniquement en pleine sécheresse sans humidité",
+        "Lorsque le Soleil se trouve directement devant l’observateur derrière un mur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’arc-en-ciel apparaît lorsque le Soleil, situé dans le dos de l’observateur, éclaire des gouttes d’eau en suspension qui dispersent la lumière."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Décomposition de la lumière blanche par un prisme",
+      "titre": "1. Dispersion de la lumière blanche par un prisme et spectre continu",
       "explication_complete": [
-        "La lumière blanche, telle que celle émise par le Soleil ou par une lampe à incandescence classique, apparaît incolore à l'œil humain. Pourtant, elle recèle en son sein une infinité de nuances colorées que l'on peut mettre en évidence grâce à un dispositif optique approprié : le prisme.",
-        "Un prisme est un milieu transparent et homogène, limité par deux faces planes non parallèles appelées faces dièdres. L'intersection de ces deux faces forme l'arête du prisme, et l'angle formé par ces faces est l'angle au sommet du prisme, noté $A$.",
-        "Lorsqu'un faisceau étroit de lumière blanche traverse un prisme, il subit deux réfractions successives : une première en entrant dans le prisme (de l'air vers le verre) et une seconde en sortant (du verre vers l'air). À la sortie du prisme, on observe sur un écran blanc placé à distance une bande multicolore étalée qui reproduit les couleurs de l'arc-en-ciel dans un ordre immuable : du rouge au violet, en passant par l'orange, le jaune, le vert, le bleu et l'indigo.",
-        "Ce phénomène de mise en évidence des différentes radiations constituant la lumière blanche est appelé la dispersion de la lumière. La figure colorée ainsi obtenue sur l'écran est le spectre de la lumière blanche. C'est un spectre continu, car toutes les couleurs se fondent les unes dans les autres sans interruption.",
-        "L'explication physique de ce phénomène repose sur la nature de la lumière et sur les propriétés du verre. La lumière blanche est dite polychromatique car elle est constituée de la superposition de plusieurs lumières colorées simples, appelées lumières monochromatiques. Chaque radiation monochromatique possède sa propre longueur d'onde dans le vide (ou dans l'air). Lorsque ces différentes radiations pénètrent dans le verre du prisme, elles ne se propagent pas à la même vitesse : l'indice de refration du verre $n$ dépend de la longueur d'onde de la lumière. Les radiations les plus déviées sont les radiations violettes (plus courte longueur d'onde), tandis que les moins déviées sont les radiations rouges (plus grande longueur d'onde). C'est cette différence de déviation qui sépare les couleurs et produit le spectre."
+        "Un prisme optique est un bloc transparent (généralement en verre ou en plexiglas) limité par deux faces planes non parallèles qui se coupent suivant une arête. Lorsqu’un faisceau fin de lumière blanche (émis par le Soleil ou une lampe halogène) traverse un prisme dans une salle sombre, on observe sur un écran placé derrière le prisme non pas une tache blanche, mais une bande lumineuse multicolore continue : c’est le spectre de la lumière blanche. Ce phénomène de séparation des différentes radiations qui composent la lumière est appelé la dispersion.",
+        "L’analyse de ce spectre montre une transition continue et progressive entre sept couleurs principales que l’on retient dans l’ordre de déviation croissante : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet. Le prisme ne crée pas ces couleurs ; comme l’a démontré Isaac Newton en 1666, il ne fait que séparer les radiations colorées déjà présentes dans la lumière blanche. En traversant le verre du prisme, la lumière subit deux réfractions successives (entrée air-verre puis sortie verre-air) qui la dévient vers la base du prisme.",
+        "La séparation des couleurs s’explique par le fait que l’indice de réfraction du verre dépend de la couleur (c’est-à-dire de la longueur d’onde $\\lambda$) de la radiation lumineuse. La radiation rouge (grande longueur d’onde, $\\lambda \\approx 700\\text{ nm}$) est la moins déviée par le prisme, tandis que la radiation violette (petite longueur d’onde, $\\lambda \\approx 400\\text{ nm}$) est la plus fortement déviée.",
+        "Cette expérience permet de distinguer deux types de lumières. Une lumière est dite polychromatique (ou complexe) lorsqu’elle est composée de plusieurs radiations et peut être dispersée par un prisme : c’est le cas de la lumière blanche du Soleil. Une lumière est dite monochromatique (ou simple) lorsqu’elle n’est constituée que d’une seule radiation et ne peut donc pas être décomposée par un prisme : un faisceau laser rouge, par exemple, est dévié par un prisme sans être étalé en plusieurs couleurs."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Ordre des couleurs dans le spectre",
-          "contenu": "Dans le spectre de la lumière blanche obtenu par un prisme, les couleurs se classent toujours dans le même ordre de la base du prisme vers le sommet (ou du moins dévié au plus dévié) : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet (souvent retenu par l'acronyme ROYGBIV)."
+          "titre": "Ordre des couleurs du spectre continu et déviation",
+          "contenu": "Du moins dévié au plus dévié par le prisme, le spectre visible de la lumière blanche s’étend continûment du Rouge au Violet : Rouge – Orange – Jaune – Vert – Bleu – Indigo – Violet ($\\lambda$ de $700\\text{ nm}$ à $400\\text{ nm}$). La lumière blanche est polychromatique ; un faisceau laser est monochromatique."
         },
         {
           "type": "ATTENTION",
-          "titre": "Nature du prisme et de la source",
-          "contenu": "Le prisme ne \"crée\" pas les couleurs : il se contente de séparer des composantes qui existaient déjà à l'état mélangé dans la lumière blanche incidente. Une lumière monochromatique (comme celle d'un laser) traversant un prisme est déviée mais ne subit aucune dispersion."
+          "titre": "Ne pas confondre déviation et dispersion",
+          "contenu": "Un prisme dévie toute lumière (même monochromatique comme un laser) vers sa base. En revanche, il ne disperse que les lumières polychromatiques (composées de plusieurs radiations). Si un faisceau n’est que dévié sans s’étaler en bande colorée, il est monochromatique."
         }
       ],
       "formules": [
-        "n = \\frac{\\sin(i)}{\\sin(r)}"
+        "400\\text{ nm (violet)} \\le \\lambda_{\\text{visible}} \\le 700\\text{ nm (rouge)}",
+        "D_{\\text{rouge}} < D_{\\text{jaune}} < D_{\\text{vert}} < D_{\\text{bleu}} < D_{\\text{violet}}"
       ]
     },
     {
-      "titre": "2. L’arc-en-ciel et la synthèse des lumières",
+      "titre": "2. L’arc-en-ciel et la recomposition de la lumière blanche",
       "explication_complete": [
-        "L'arc-en-ciel est l'un des spectacles optiques naturels les plus grandioses et les plus fréquents après une averse dans des régions comme le Sénégal méridional en saison des pluies. Il se manifeste lorsque le Soleil brille pendant ou juste après la pluie.",
-        "Le mécanisme physique à l'origine de l'arc-en-ciel combine la réfraction, la réflexion totale interne et la dispersion de la lumière du Soleil par des millions de petites gouttes d'eau sphériques en suspension dans l'atmosphère. Chaque goutte d'eau joue exactement le rôle d'un miniprisme : la lumière du Soleil pénètre dans la goutte, subit une première réfraction et une décomposition en ses différentes couleurs, se réfléchit sur la face interne de la goutte, puis ressort par la face avant en subissant une seconde réfraction.",
-        "L'observateur positionné dos au Soleil et face à la pluie voit converger vers ses yeux les rayons lumineux d'une couleur déterminée provenant d'un arc de cercle de gouttes d'eau. C'est pourquoi l'arc-en-ciel apparaît toujours sous la forme d'un arc circulaire dont le centre est l'anti-hélie (le point diamétralement opposé au Soleil par rapport à l'observateur).",
-        "Pour comprendre comment notre œil perçoit ces couleurs et comment on peut reconstituer de la lumière blanche ou d'autres teintes, on étudie la synthèse des lumières. La synthèse additive concerne le mélange de lumières colorées. Les trois couleurs primaires en synthèse additive sont le Rouge, le Vert et le Bleu (RVB).",
-        "En superposant des faisceaux de ces trois couleurs primaires avec des intensités bien réglées, on peut obtenir toutes les autres couleurs, y compris le blanc par la superposition des trois à intensité maximale. Le mélange de deux couleurs primaires donne une couleur secondaire : Rouge + Vert = Jaune ; Rouge + Bleu = Magenta ; Vert + Bleu = Cyan."
+        "L’arc-en-ciel est l’illustration naturelle la plus spectaculaire de la dispersion de la lumière blanche du Soleil. Au Sénégal, on l’observe fréquemment pendant l’hivernage, lorsqu’une averse s’éloigne alors que le Soleil perce les nuages. Pour observer un arc-en-ciel, l’observateur doit tourner le dos au Soleil et regarder en direction du rideau de gouttes d’eau.",
+        "Chaque goutte d’eau sphérique en suspension dans l’atmosphère joue simultanément le rôle d’un minuscule prisme et d’un miroir. Un rayon de lumière solaire pénètre dans la goutte en subissant une première réfraction qui commence à disperser les couleurs, subit ensuite une réflexion sur la face interne arrière de la goutte, puis ressort vers l’observateur en subissant une seconde réfraction qui accentue encore la séparation des radiations. L’arc principal présente ainsi le rouge à l’extérieur de l’arc (angle d’environ $42^{\\circ}$) et le violet à l’intérieur (angle d’environ $40^{\\circ}$).",
+        "Réciproquement, il est possible de réaliser la synthèse (ou recomposition) de la lumière blanche à partir des radiations colorées du spectre. Une première méthode consiste à placer une lentille convergente sur le trajet du faisceau dispersé par un premier prisme : les différentes radiations convergent sur un écran placé dans le plan focal et y reforment une tache de lumière blanche. On obtient le même résultat en plaçant un second prisme identique, mais inversé (tête-bêche), juste derrière le premier.",
+        "Une deuxième expérience historique est celle du disque de Newton : un disque divisé en secteurs peints aux couleurs du spectre (rouge, orange, jaune, vert, bleu, indigo, violet) est mis en rotation rapide. En raison de la persistance rétinienne (l’œil garde une impression lumineuse pendant environ $0,1\\text{ s}$), le cerveau superpose toutes les sensations colorées reçues successivement et perçoit le disque comme blanc (ou gris très clair)."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Interprétation de l'arc-en-ciel",
-          "contenu": "Pour expliquer la formation de l'arc-en-ciel lors d'un examen, il faut impérativement mentionner trois étapes clés pour une goutte d'eau : 1. Entrée de la lumière avec réfraction et dispersion ; 2. Réflexion sur la paroi interne de la goutte ; 3. Sortie avec réfraction finale vers l'observateur."
+          "titre": "Expliquer l’arc-en-ciel en trois étapes au BFEM",
+          "contenu": "1. Réfraction à l’entrée de la goutte d’eau (début de dispersion de la lumière solaire). 2. Réflexion interne sur la paroi arrière de la goutte. 3. Deuxième réfraction à la sortie de la goutte (accentuation de la dispersion). Le rouge sort à l’extérieur de l’arc et le violet à l’intérieur."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Synthèse additive des couleurs",
-          "contenu": "Un projecteur émet une lumière rouge et un autre une lumière verte sur un écran blanc. Quelle couleur perçoit-on sur la zone de chevauchement ? \\nCorrection : D'après les lois de la synthèse additive, le mélange de la lumière rouge et de la lumière verte produit du jaune."
+          "titre": "Interprétation du disque de Newton",
+          "contenu": "Pourquoi un disque de Newton immobile apparaît-il multicolore, alors qu’il paraît blanc lorsqu’il tourne très vite ?",
+          "conclusion": "À l’arrêt, l’œil distingue séparément la lumière diffusée par chaque secteur coloré. En rotation rapide, les secteurs défilent devant l’œil en moins de $0,1\\text{ s}$. Grâce à la persistance rétinienne, les sensations lumineuses des sept couleurs se superposent sur la rétine et recomposent la sensation de lumière blanche."
         }
       ],
       "formules": [
-        "\\text{Rouge} + \\text{Vert} = \\text{Jaune}",
-        "\\text{Rouge} + \\text{Bleu} = \\text{Magenta}",
-        "\\text{Vert} + \\text{Bleu} = \\text{Cyan}",
-        "\\text{Rouge} + \\text{Vert} + \\text{Bleu} = \\text{Blanc}"
+        "\\text{Lumière blanche} \\xrightarrow{\\text{prisme}} \\text{Spectre continu (R, O, J, V, B, I, V)}",
+        "\\text{Spectre continu} \\xrightarrow{\\text{lentille ou disque de Newton}} \\text{Lumière blanche}"
       ]
     },
     {
-      "titre": "3. Lumière monochromatique, lumière polychromatique et couleur des objets",
+      "titre": "3. Synthèse additive des lumières colorées et filtres colorés",
       "explication_complete": [
-        "Une lumière est dite monochromatique lorsqu'elle est constituée d'une seule radiation colorée caractérisée par une seule longueur d'onde bien déterminée. La lumière émise par un stylo laser rouge ou par une lampe à vapeur de sodium (lumière jaune orangé) constitue de bons exemples de lumières monochromatiques. Elles ne peuvent pas être décomposées davantage par un prisme.",
-        "À l'inverse, une lumière polychromatique est un rayonnement composé de plusieurs lumières monochromatiques. La lumière blanche en est l'exemple le plus parfait. Le passage par un prisme permet de trancher immédiatement entre ces deux types de lumière.",
-        "La couleur d'un objet éclairé dépend à la fois de la nature de la lumière qui l'éclaire (lumière incidente) et de la nature chimique de sa surface qui absorbe ou diffuse certaines radiations.",
-        "Un objet opaque éclairé en lumière blanche absorbe certaines radiations de son spectre et diffuse (renvoie) les autres vers l'œil de l'observateur. La couleur propre (ou couleur apparente) d'un objet éclairé en lumière blanche est celle de la lumière qu'il diffuse. Par exemple, un tissu rouge éclairé par la lumière du Soleil diffuse la lumière rouge et absorbe toutes les autres composantes (bleu, vert, etc.).",
-        "Si l'on éclaire ce même objet rouge avec une lumière monochromatique bleue, l'objet ne peut diffuser aucune lumière (car il ne contient pas de rouge dans l'éclairage et ne sait pas diffuser le bleu). L'objet apparaît alors noir. Un objet noir absorbe toutes les radiations qu'il reçoit, tandis qu'un objet blanc diffuse toutes les radiations de la lumière blanche."
+        "L’œil humain possède sur sa rétine trois types de cellules sensibles aux couleurs, appelées cônes : des cônes sensibles principalement au Rouge ($R$), au Vert ($V$) et au Bleu ($B$). Grâce à cette propriété physiologique, il n’est pas nécessaire de superposer les sept couleurs du spectre pour obtenir de la lumière blanche : la superposition de seulement trois faisceaux lumineux rouge, vert et bleu suffit. Ces trois couleurs sont appelées les couleurs primaires de la synthèse additive.",
+        "La synthèse additive consiste à superposer sur un écran blanc diffusant plusieurs faisceaux de lumières colorées (comme sur un écran de télévision, de smartphone ou d’ordinateur composé de pixels RVB). En additionnant deux à deux les lumières primaires à intensités égales, on obtient trois lumières secondaires : Rouge + Vert = Jaune ($R + V = J$) ; Rouge + Bleu = Magenta ($R + B = M$) ; Vert + Bleu = Cyan ($V + B = C$). La superposition des trois primaires donne la lumière blanche ($R + V + B = \\text{Blanc}$).",
+        "Deux lumières colorées sont dites complémentaires lorsque leur superposition (synthèse additive) redonne de la lumière blanche. Ainsi, le Jaune ($R + V$) est complémentaire du Bleu ($B$) car $J + B = (R + V) + B = \\text{Blanc}$. De même, le Magenta ($R + B$) est complémentaire du Vert ($V$), et le Cyan ($V + B$) est complémentaire du Rouge ($R$).",
+        "Un filtre coloré est une lame transparente qui ne laisse passer que certaines radiations lumineuses et absorbe toutes les autres. Un filtre idéal de couleur primaire (par exemple un filtre rouge) éclairé en lumière blanche absorbe le vert et le bleu et ne transmet que la lumière rouge. Un filtre de couleur secondaire (par exemple un filtre jaune) absorbe uniquement sa couleur complémentaire (le bleu) et laisse passer le rouge et le vert, dont l’addition donne du jaune. Si l’on place deux filtres primaires différents (par exemple un filtre rouge suivi d’un filtre vert) sur le trajet de la lumière blanche, aucune lumière ne passe : on obtient du noir."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Couleur d'un objet en lumière colorée",
-          "contenu": "Un objet coloré éclairé par une lumière monochromatique autre que sa couleur propre apparaîtra noir s'il ne contient pas la radiation incidente dans son spectre de diffusion."
+          "titre": "Équations de la synthèse additive (lumières)",
+          "contenu": "Couleurs primaires : Rouge ($R$), Vert ($V$), Bleu ($B$). Équations fondamentales : $$R + V = \\text{Jaune} \\quad ; \\quad R + B = \\text{Magenta} \\quad ; \\quad V + B = \\text{Cyan}$$ $$R + V + B = \\text{Blanc}$$ Couleurs complémentaires : Jaune et Bleu ; Magenta et Vert ; Cyan et Rouge."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre couleur apparente et couleur pigmentaire",
-          "contenu": "Ne pas confondre la synthèse additive (lumières) et la synthèse soustractive (peintures, filtres). En optique géométrique au BFEM, on étudie principalement la lumière et la vision des objets par diffusion."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Lumière transmise par une succession de deux filtres",
+          "contenu": "Un faisceau de lumière blanche ($R + V + B$) traverse successivement un filtre jaune puis un filtre cyan. Quelle est la couleur de la lumière transmise ?",
+          "conclusion": "Le filtre jaune laisse passer le Rouge et le Vert ($R + V$) et absorbe le Bleu. Ce faisceau ($R + V$) arrive ensuite sur le filtre cyan, qui ne laisse passer que le Vert et le Bleu ($V + B$) et absorbe le Rouge. Seule la radiation commune, le Vert ($V$), traverse les deux filtres : la lumière émergente est verte."
         }
       ],
-      "formules": []
+      "formules": [
+        "R + V = \\text{Jaune}",
+        "R + B = \\text{Magenta}",
+        "V + B = \\text{Cyan}",
+        "R + V + B = \\text{Blanc}"
+      ]
+    },
+    {
+      "titre": "4. Synthèse soustractive et couleur des objets éclairés",
+      "explication_complete": [
+        "Contrairement aux écrans qui émettent et additionnent de la lumière, les encres d’imprimante, les peintures et les teintures fonctionnent par absorption partielle de la lumière blanche : c’est la synthèse soustractive. Chaque pigment soustrait (absorbe) une partie du spectre de la lumière blanche et diffuse le reste vers notre œil. Les trois couleurs primaires de la synthèse soustractive sont le Cyan ($C$), le Magenta ($M$) et le Jaune ($J$).",
+        "En mélangeant deux pigments primaires sur une feuille blanche éclairée en lumière blanche, on additionne leurs absorptions : le Cyan absorbe le Rouge, le Magenta absorbe le Vert, et le Jaune absorbe le Bleu. Par conséquent : le mélange Cyan + Jaune absorbe le Rouge et le Bleu et ne diffuse que le Vert ; le mélange Magenta + Jaune absorbe le Vert et le Bleu et ne diffuse que le Rouge ; le mélange Cyan + Magenta absorbe le Rouge et le Vert et ne diffuse que le Bleu. Le mélange des trois pigments ($C + M + J$) absorbe les trois composantes ($R, V, B$) et donne du Noir.",
+        "La couleur apparente d’un objet opaque (comme un maillot de sport, un fruit ou un cahier) ne dépend pas uniquement de sa propre nature, mais de deux facteurs : les radiations qu’il est capable de diffuser (et celles qu’il absorbe) ET la composition de la lumière qui l’éclaire. Un objet apparaît blanc en lumière blanche lorsqu’il diffuse toutes les radiations ($R, V, B$) ; il apparaît noir lorsqu’il absorbe toutes les radiations reçues.",
+        "Pour prévoir la couleur apparente d’un objet éclairé par une lumière colorée, on écrit la décomposition RVB de la lumière incidente et celle que l’objet peut diffuser. L’objet ne renvoie vers l’œil que les radiations présentes À LA FOIS dans la lumière incidente et dans ce que l’objet sait diffuser. Par exemple, un drapeau jaune (qui diffuse $R + V$ et absorbe $B$) éclairé en lumière rouge ($R$) apparaît rouge ; éclairé en lumière verte ($V$), il apparaît vert ; éclairé en lumière bleue ($B$), il absorbe le bleu et apparaît noir !"
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Déterminer la couleur perçue d’un objet éclairé",
+          "contenu": "1. Décomposer la lumière qui éclaire l’objet en composantes primaires ($R, V, B$). 2. Identifier les composantes que l’objet est capable de diffuser (sa couleur en lumière blanche). 3. Prendre l’intersection (les composantes communes). S’il n’y a aucune composante commune, l’objet absorbe toute la lumière reçue et apparaît noir."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Synthèse soustractive (peinture, imprimerie)",
+          "contenu": "Couleurs primaires soustractives : Cyan ($C$), Magenta ($M$), Jaune ($J$). Mélanges : $C + J \\rightarrow \\text{Vert}$ ; $M + J \\rightarrow \\text{Rouge}$ ; $C + M \\rightarrow \\text{Bleu}$ ; $C + M + J \\rightarrow \\text{Noir}$."
+        }
+      ],
+      "formules": [
+        "\\text{Cyan} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Vert}",
+        "\\text{Magenta} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Rouge}",
+        "\\text{Cyan} + \\text{Magenta} \\xrightarrow{\\text{soustractive}} \\text{Bleu}",
+        "\\text{Cyan} + \\text{Magenta} + \\text{Jaune} \\xrightarrow{\\text{soustractive}} \\text{Noir}"
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse d'un faisceau lumineux",
-      "enonce": "Un élève de troisième à Dakar dispose de deux sources lumineuses : une lampe à incandescence ordinaire et un pointeur laser émettant une lumière verte. Il fait traverser chaque faisceau par un prisme en verre. \\n1. Qu'observe-t-on sur l'écran placé après le prisme pour la lampe à incandescence ? Nommer le phénomène observé. \\n2. Qu'observe-t-on pour le faisceau du pointeur laser ? En déduire la nature de chacune des deux lumières.",
+      "titre": "Analyse du spectre d’un prisme et nature de la lumière",
+      "enonce": "Au laboratoire du CEM de Mbour, un professeur envoie d’abord un faisceau de lumière blanche, puis un faisceau laser vert sur un prisme en verre placé devant un écran blanc. 1. Qu’observe-t-on sur l’écran avec la lumière blanche ? Nommer le phénomène physique observé. 2. Citer dans l’ordre, de la moins déviée à la plus déviée, les sept couleurs principales obtenues. 3. Qu’observe-t-on avec le faisceau laser vert ? Justifier en utilisant les termes « polychromatique » et « monochromatique ».",
       "corrige_etapes": [
-        "1. Pour la lampe à incandescence, on observe une bande multicolore étalée allant du rouge au violet. C'est le spectre continu de la lumière blanche. Le phénomène mis en jeu est la dispersion de la lumière.",
-        "2. Pour le pointeur laser, le faisceau est simplement dévié mais ne se décompose pas : on observe une unique tache verte sur l'écran.",
-        "3. Conclusion : La lumière de la lampe à incandescence est polychromatique, tandis que la lumière du laser est monochromatique."
+        "1. Avec la lumière blanche, on observe sur l’écran une bande lumineuse multicolore continue appelée spectre de la lumière blanche. Ce phénomène est la dispersion de la lumière.",
+        "2. Dans l’ordre de déviation croissante (de la moins déviée à la plus déviée vers la base du prisme) : Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet.",
+        "3. Avec le laser vert, on observe sur l’écran une unique tache verte déviée vers la base du prisme, sans étalement coloré. En effet, la lumière blanche est polychromatique (composée d’une infinité de radiations), alors que la lumière d’un laser est monochromatique (constituée d’une seule radiation qui ne peut pas être décomposée)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Couleur d'un habit sous un éclairage spécial",
-      "enonce": "Fatou porte une jupe bleue et un corsage rouge lors d'une fête de quartier à Saint-Louis. Elle entre dans une salle éclairée uniquement par une lampe à vapeur de sodium (qui émet une lumière jaune monochromatique). \\n1. Quelle est la couleur apparente de sa jupe bleue sous cet éclairage ? Justifier. \\n2. Quelle est la couleur apparente de son corsage rouge ? Justifier.",
+      "titre": "Superposition de projecteurs de spectacle (synthèse additive)",
+      "enonce": "Lors d’un concert au Grand Théâtre de Dakar, un technicien éclaire un fond de scène blanc avec trois projecteurs : un projecteur Rouge ($R$), un projecteur Vert ($V$) et un projecteur Bleu ($B$). 1. De quelle synthèse des couleurs s’agit-il ? 2. Quelle couleur observe-t-on sur la zone éclairée uniquement par : a) $R$ et $V$ ; b) $V$ et $B$ ; c) $R$ et $B$ ; d) $R$, $V$ et $B$ simultanément ? 3. Quelle couleur complémentaire faut-il ajouter à la lumière jaune pour obtenir de la lumière blanche ?",
       "corrige_etapes": [
-        "1. La jupe est bleue, ce qui signifie qu'en lumière blanche elle diffuse la lumière bleue et absorbe les autres. Éclairée par une lumière jaune (qui ne contient aucune composante bleue), la jupe ne peut rien diffuser : elle apparaît noire.",
-        "2. Le corsage est rouge, il absorbe la lumière jaune émise par la lampe à sodium sans la diffuser. Le corsage apparaît donc également noir."
+        "1. On superpose des faisceaux lumineux sur un écran blanc : il s’agit de la synthèse additive des couleurs.",
+        "2. Couleurs obtenues par superposition : a) $R + V = \\text{Jaune}$ ; b) $V + B = \\text{Cyan}$ ; c) $R + B = \\text{Magenta}$ ; d) $R + V + B = \\text{Blanc}$.",
+        "3. Comme $\\text{Jaune} = R + V$, il manque la composante bleue pour reformer $R + V + B = \\text{Blanc}$. La couleur complémentaire du jaune est donc le Bleu."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Synthèse additive et projecteurs de scène",
-      "enonce": "Dans le cadre de la fête de l'indépendance, un metteur en scène utilise trois projecteurs de théâtre réglables émettant respectivement les trois couleurs primaires de la synthèse additive : un projecteur Rouge (R), un projecteur Vert (V) et un projecteur Bleu (B). \\n1. Le régisseur allume simultanément les projecteurs R et V sur un panneau blanc. Quelle couleur obtient-on ? \\n2. Il superpose ensuite les faisceaux R, V et B à pleine puissance. Quelle est la couleur résultante sur le panneau ? \\n3. Pour simuler une ambiance mystérieuse, il souhaite obtenir du cyan. Quels projecteurs doit-il allumer ?",
+      "titre": "Action de filtres colorés en cascade",
+      "enonce": "Une lampe de poche émet de la lumière blanche ($R + V + B$). On interpose sur le trajet du faisceau différents filtres idéaux. 1. Quelle couleur obtient-on après un filtre magenta ? Quelle radiation est absorbée ? 2. On place derrière le filtre magenta un filtre jaune. Quelle couleur émerge de l’ensemble des deux filtres ? Justifier étape par étape. 3. On remplace le filtre jaune par un filtre vert derrière le filtre magenta. Qu’observe-t-on sur l’écran ? Justifier.",
       "corrige_etapes": [
-        "1. D'après les règles de la synthèse additive, le mélange du Rouge et du Vert produit du Jaune.",
-        "2. La superposition des trois couleurs primaires (Rouge + Vert + Bleu) à intensité égale donne du Blanc.",
-        "3. Le cyan étant une couleur secondaire issue du mélange du vert et du bleu, le régisseur doit allumer simultanément le projecteur Vert et le projecteur Bleu."
+        "1. Un filtre magenta laisse passer le Rouge et le Bleu ($R + B$) et absorbe la radiation verte ($V$). La lumière transmise est donc magenta.",
+        "2. Le faisceau issu du filtre magenta contient $R + B$. Il arrive sur le filtre jaune qui ne transmet que le Rouge et le Vert ($R + V$) et absorbe le Bleu. La seule radiation commune transmise par les deux filtres est le Rouge ($R$). La lumière émergente est rouge.",
+        "3. Le filtre magenta ne transmet que $R + B$. Le filtre vert ne transmet que $V$ (il absorbe $R$ et $B$). Aucune radiation n’est commune aux deux filtres : aucune lumière ne sort et l’écran reste noir."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude complète d'un dispositif de dispersion au BFEM",
-      "enonce": "Un faisceau de lumière solaire arrive sur la face d'un prisme en flint sous un angle d'incidence i. Un écran placé à la sortie permet d'observer le spectre lumineux. \\n1. Reproduire schématiquement le trajet d'un rayon de lumière blanche traversant le prisme et indiquer la position des radiations rouge et violette sur l'écran. \\n2. Lequel des deux rayons (rouge ou violet) est le plus dévié par le prisme ? Quel est le lien avec la vitesse de propagation de ces lumières dans le verre ? \\n3. Expliquer brièvement pourquoi le ciel sénégalais offre parfois un arc-en-ciel splendide après une forte pluie orageuse.",
+      "type": "Approfondissement",
+      "titre": "Le drapeau du Sénégal sous différents éclairages",
+      "enonce": "Le drapeau du Sénégal est composé de trois bandes verticales : une bande verte (à gauche), une bande jaune frappée d’une étoile verte (au centre) et une bande rouge (à droite). On l’observe successivement sous trois éclairages différents dans une salle obscure. 1. Quelles radiations primaires ($R, V, B$) diffuse chaque partie du drapeau lorsqu’il est éclairé en lumière blanche ? 2. Comment apparaît le drapeau (couleur de chaque bande et visibilité de l’étoile) lorsqu’il est éclairé en lumière rouge ? 3. Comment apparaît-il lorsqu’il est éclairé en lumière verte ? 4. Comment apparaît-il lorsqu’il est éclairé en lumière bleue ?",
       "corrige_etapes": [
-        "1. Schéma avec un triangle représentant le prisme. Le rayon blanc arrive sur la première face, se décompose et émerge par la deuxième face en s'étalant. Le rouge est dévié vers le haut (proche de la direction incidente) et le violet vers le bas (plus grand angle de déviation).",
-        "2. Le rayon violet est le plus dévié. Cela s'explique par le fait que l'indice de réfraction du verre est plus grand pour le violet que pour le rouge, ce qui signifie que la lumière violette se propage un peu moins vite dans le verre que la lumière rouge.",
-        "3. L'arc-en-ciel est dû à la dispersion de la lumière solaire par les gouttes de pluie agissant comme des prismes microscopiques combinant réfraction, réflexion interne et réfraction finale."
+        "1. En lumière blanche ($R + V + B$) : la bande verte diffuse $V$ ; la bande jaune diffuse $R + V$ ; l’étoile verte diffuse $V$ ; la bande rouge diffuse $R$.",
+        "2. Sous un éclairage rouge ($R$ uniquement) : la bande verte absorbe $R$ et apparaît noire ; la bande jaune diffuse $R$ et apparaît rouge ; l’étoile verte absorbe $R$ et apparaît noire (donc visible en noir sur fond rouge) ; la bande rouge diffuse $R$ et apparaît rouge. Les bandes centrale et droite se confondent en rouge.",
+        "3. Sous un éclairage vert ($V$ uniquement) : la bande verte diffuse $V$ (verte) ; la bande jaune diffuse $V$ (verte) ; l’étoile verte diffuse $V$ (verte, donc invisible car fondue dans la bande centrale devenue verte) ; la bande rouge absorbe $V$ et apparaît noire.",
+        "4. Sous un éclairage bleu ($B$ uniquement) : aucune partie du drapeau ne diffuse le bleu ($V$, $R + V$, $R$ ne contiennent pas $B$). Toutes les bandes et l’étoile absorbent la lumière bleue : le drapeau apparaît entièrement noir."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'un prisme triangulaire d'angle A recevant un rayon de lumière blanche, montrant le spectre émergent étalé entre le rouge (en haut) et le violet (en bas)."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Prisme, arc-en-ciel et recomposition",
+      "enonce": "Après une pluie d’hivernage à Ziguinchor, Fatou observe un magnifique arc-en-ciel à l’horizon alors que le Soleil brille derrière elle. De retour en classe, son professeur reproduit le phénomène à l’aide d’un faisceau de lumière blanche, d’un prisme en verre $P_1$ et d’un écran. 1. Quel élément naturel joue le rôle du prisme dans la formation de l’arc-en-ciel ? 2. Citer les trois phénomènes optiques successifs subis par un rayon solaire dans cet élément naturel. 3. Entre le rouge et le violet, quelle radiation est la plus déviée par le prisme $P_1$ ? En déduire la position du rouge dans l’arc-en-ciel principal. 4. Proposer deux méthodes expérimentales permettant de recomposer la lumière blanche à partir de ses radiations colorées. 5. Si l’on éclaire le prisme $P_1$ avec une lumière jaune issue d’un mélange de lumière rouge et de lumière verte ($R + V$), qu’observe-t-on sur l’écran ? Comparer avec une lumière jaune monochromatique (lampe au sodium).",
+      "corrige_etapes": [
+        "1. Dans la nature, ce sont les gouttes d’eau de pluie en suspension dans l’air qui jouent le rôle de prismes dispersifs.",
+        "2. Un rayon solaire subit successivement : une première réfraction à l’entrée de la goutte d’eau, une réflexion interne sur la paroi arrière de la goutte, puis une seconde réfraction à la sortie de la goutte.",
+        "3. Le violet est plus dévié que le rouge par le verre (et par l’eau). Dans l’arc-en-ciel principal, le rouge se situe à l’extérieur de l’arc et le violet à l’intérieur.",
+        "4. Deux méthodes de recomposition : (a) placer une lentille convergente (ou un second prisme inversé tête-bêche) à la sortie du prisme $P_1$ pour superposer les radiations sur un écran ; (b) faire tourner rapidement un disque de Newton peint aux sept couleurs du spectre (effet de la persistance rétinienne).",
+        "5. Le jaune obtenu par superposition $R + V$ est polychromatique : le prisme $P_1$ sépare ses deux composantes et donne deux taches distinctes sur l’écran, une rouge et une verte. En revanche, la lumière jaune d’une lampe au sodium est monochromatique : elle est déviée sans être décomposée et donne une unique tache jaune."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Imprimerie, écrans et vision des couleurs",
+      "enonce": "Dans un atelier de sérigraphie à Dakar, un graphiste conçoit une affiche sur son ordinateur avant de l’imprimer sur papier blanc. 1. Sur l’écran de son ordinateur, quelles sont les trois couleurs primaires utilisées pour afficher toutes les teintes ? Nommer le type de synthèse correspondant. 2. Dans son imprimante couleur, les cartouches d’encre sont Cyan, Magenta et Jaune. Nommer le type de synthèse utilisé sur papier et expliquer comment l’imprimante obtient : a) du vert ; b) du rouge ; c) du bleu ; d) du noir. 3. L’affiche terminée comporte un titre écrit en bleu sur un fond cyan. Un commerçant éclaire cette affiche la nuit avec un projecteur diffusant uniquement une lumière jaune ($R + V$). De quelle couleur apparaissent le fond et le titre ? Le titre reste-t-il lisible ?",
+      "corrige_etapes": [
+        "1. Un écran d’ordinateur utilise la synthèse additive à partir des trois couleurs primaires : Rouge ($R$), Vert ($V$) et Bleu ($B$).",
+        "2. Sur papier blanc, l’imprimante utilise la synthèse soustractive (par absorption de lumière blanche). On obtient : a) Vert = Cyan + Jaune ; b) Rouge = Magenta + Jaune ; c) Bleu = Cyan + Magenta ; d) Noir = Cyan + Magenta + Jaune.",
+        "3. Analyse sous éclairage jaune ($R + V$) : le fond cyan diffuse normalement $V + B$ (il absorbe $R$). Sous lumière jaune ($R + V$), seule la composante verte ($V$) est commune : le fond apparaît donc vert.",
+        "Le titre bleu ne diffuse normalement que $B$ (il absorbe $R$ et $V$). Sous lumière jaune ($R + V$), aucune radiation n’est diffusée : le titre apparaît noir.",
+        "Conclusion : on lit un titre noir sur un fond vert ; le contraste étant fort, le titre reste parfaitement lisible."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'appelle-t-on lumière polychromatique ?",
+      "question": "Comment appelle-t-on le phénomène de séparation des couleurs de la lumière blanche par un prisme ?",
       "options": [
-        "Une lumière constituée d'une seule couleur",
-        "Une lumière composée de plusieurs radiations colorées",
-        "Une lumière invisible à l'œil nu",
-        "Une lumière émise uniquement par les lasers"
+        "La réflexion totale",
+        "La dispersion",
+        "La diffraction acoustique",
+        "L’électrisation"
       ],
       "correctIndex": 1,
-      "explanation": "Une lumière polychromatique est formée de la superposition de plusieurs lumières monochromatiques."
+      "explanation": "Un prisme sépare les différentes radiations constituant la lumière blanche : ce phénomène est la dispersion."
     },
     {
-      "question": "Quel est l'ordre des couleurs dans le spectre de la lumière blanche, de la moins déviée à la plus déviée ?",
+      "question": "Dans le spectre de la lumière blanche obtenu par un prisme, quelle radiation est la moins déviée ?",
       "options": [
-        "Violet, Indigo, Bleu, Vert, Jaune, Orange, Rouge",
-        "Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet",
-        "Vert, Rouge, Bleu, Jaune, Violet, Orange, Indigo",
-        "Blanc, Gris, Noir, Rouge, Vert, Bleu, Jaune"
+        "Le violet",
+        "Le bleu",
+        "Le vert",
+        "Le rouge"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le rouge est la radiation visible la moins déviée par le prisme, et le violet est la plus déviée."
+    },
+    {
+      "question": "Quelle affirmation définit correctement une lumière monochromatique ?",
+      "options": [
+        "Une lumière composée de sept couleurs",
+        "Une lumière composée d’une seule radiation qui ne peut pas être décomposée par un prisme",
+        "Une lumière qui apparaît blanche à l’œil nu",
+        "Une lumière émise uniquement par le Soleil"
       ],
       "correctIndex": 1,
-      "explanation": "Le rouge est le moins dévié et le violet est le plus dévié (ROYGBIV)."
+      "explanation": "Une lumière monochromatique (comme un laser) ne contient qu’une seule radiation et n’est pas dispersée par un prisme."
     },
     {
-      "question": "Que donne la synthèse additive des lumières rouge et verte ?",
+      "question": "Quelle est la couleur située à l’extérieur de l’arc-en-ciel principal ?",
+      "options": [
+        "Le violet",
+        "Le bleu",
+        "Le rouge",
+        "Le vert"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans l’arc-en-ciel principal, le rouge est à l’extérieur et le violet à l’intérieur."
+    },
+    {
+      "question": "Quel phénomène physiologique explique que le disque de Newton en rotation rapide apparaisse blanc ?",
+      "options": [
+        "La myopie",
+        "La persistance rétinienne",
+        "L’effet Joule",
+        "La poussée d’Archimède"
+      ],
+      "correctIndex": 1,
+      "explanation": "La persistance rétinienne superpose sur la rétine les impressions colorées reçues en moins de $0,1\\text{ s}$, ce qui recompose le blanc."
+    },
+    {
+      "question": "Quelles sont les trois couleurs primaires de la synthèse additive (lumières colorées) ?",
+      "options": [
+        "Cyan, Magenta, Jaune",
+        "Rouge, Jaune, Bleu",
+        "Rouge, Vert, Bleu",
+        "Rouge, Blanc, Noir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les trois couleurs primaires de la synthèse additive sont le Rouge ($R$), le Vert ($V$) et le Bleu ($B$)."
+    },
+    {
+      "question": "En synthèse additive, quelle couleur obtient-on en superposant une lumière rouge et une lumière verte ?",
       "options": [
         "Du cyan",
         "Du magenta",
         "Du jaune",
-        "Du blanc"
+        "Du noir"
       ],
       "correctIndex": 2,
-      "explanation": "Rouge + Vert = Jaune en synthèse additive."
+      "explanation": "En synthèse additive : Rouge + Vert = Jaune ($R + V = J$)."
     },
     {
-      "question": "Quelle est la couleur apparente d'un objet vert éclairé par une lumière rouge monochromatique ?",
+      "question": "Quelle est la couleur complémentaire de la lumière cyan ($V + B$) ?",
       "options": [
+        "Le vert",
+        "Le rouge",
+        "Le bleu",
+        "Le jaune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cyan ($V + B$) + Rouge ($R$) = $R + V + B$ = Blanc. Le rouge est donc complémentaire du cyan."
+    },
+    {
+      "question": "Un faisceau de lumière blanche traverse un filtre bleu puis un filtre rouge. Qu’observe-t-on à la sortie ?",
+      "options": [
+        "De la lumière magenta",
+        "De la lumière blanche",
+        "Aucune lumière (noir)",
+        "De la lumière jaune"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le filtre bleu ne laisse passer que le bleu, qui est ensuite totalement absorbé par le filtre rouge : on obtient du noir."
+    },
+    {
+      "question": "Quelles sont les trois couleurs primaires de la synthèse soustractive (imprimerie, peinture) ?",
+      "options": [
+        "Rouge, Vert, Bleu",
+        "Cyan, Magenta, Jaune",
+        "Orange, Vert, Violet",
+        "Blanc, Gris, Noir"
+      ],
+      "correctIndex": 1,
+      "explanation": "La synthèse soustractive repose sur les trois pigments primaires Cyan, Magenta et Jaune."
+    },
+    {
+      "question": "En peinture (synthèse soustractive), quelle couleur obtient-on en mélangeant du cyan et du jaune ?",
+      "options": [
+        "Du rouge",
+        "Du vert",
+        "Du bleu",
+        "Du blanc"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cyan absorbe le rouge et le jaune absorbe le bleu : seule la radiation verte est diffusée."
+    },
+    {
+      "question": "De quelle couleur apparaît un citron jaune (qui diffuse $R + V$) lorsqu’on l’éclaire uniquement en lumière bleue ?",
+      "options": [
+        "Jaune",
         "Vert",
         "Blanc",
-        "Rouge",
         "Noir"
       ],
       "correctIndex": 3,
-      "explanation": "L'objet vert absorbe le rouge et ne diffusant rien, il apparaît noir."
-    },
-    {
-      "question": "Quel est le rôle principal d'un prisme en optique ?",
-      "options": [
-        "Amplifier l'intensité lumineuse",
-        "Décomposer la lumière blanche par réfraction",
-        "Réfléchir totalement la lumière comme un miroir",
-        "Changer la température de la source lumineuse"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le prisme sépare les différentes radiations d'une lumière polychromatique grâce à la réfraction."
-    },
-    {
-      "question": "Quelles sont les trois couleurs primaires en synthèse additive ?",
-      "options": [
-        "Cyan, Magenta, Jaune",
-        "Rouge, Vert, Bleu",
-        "Noir, Blanc, Gris",
-        "Orange, Violet, Vert"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les couleurs primaires de la synthèse additive sont le Rouge, le Vert et le Bleu."
+      "explanation": "Un objet jaune absorbe la lumière bleue. Éclairé uniquement en bleu, il ne diffuse aucune lumière et apparaît noir."
     }
   ],
   "fiche_memo": [
-    "La lumière blanche est une lumière polychromatique composée d'une infinité de radiations monochromatiques.",
-    "Le prisme décompose la lumière blanche en un spectre continu allant du rouge au violet.",
-    "Le rayonnement rouge est le moins dévié par le prisme, le violet est le plus dévié.",
-    "L'arc-en-ciel résulte de la dispersion, de la réfraction et de la réflexion de la lumière solaire par les gouttes d'eau de pluie.",
-    "Synthèse additive : Rouge + Vert = Jaune ; Rouge + Bleu = Magenta ; Vert + Bleu = Cyan.",
-    "La couleur d'un objet opaque dépend de la lumière qu'il diffuse lorsqu'il est éclairé.",
-    "Un objet éclairé par une lumière colorée qui ne correspond pas à sa couleur propre apparaît noir."
+    "La lumière blanche est polychromatique : un prisme la disperse en un spectre continu de 7 couleurs principales (Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet).",
+    "Le rouge est la radiation la moins déviée par le prisme ; le violet est la plus déviée.",
+    "Une lumière monochromatique (ex. laser) ne contient qu’une seule radiation et n’est pas dispersée par un prisme.",
+    "L’arc-en-ciel résulte de la dispersion de la lumière solaire par les gouttes de pluie (réfraction $\\rightarrow$ réflexion interne $\\rightarrow$ réfraction).",
+    "Recomposition de la lumière blanche : second prisme inversé, lentille convergente ou disque de Newton (persistance rétinienne).",
+    "Synthèse additive (lumières, écrans) : primaires $R, V, B$ ; $R+V=\\text{Jaune}$, $R+B=\\text{Magenta}$, $V+B=\\text{Cyan}$, $R+V+B=\\text{Blanc}$.",
+    "Synthèse soustractive (encres, filtres) : primaires $C, M, J$ ; $C+J=\\text{Vert}$, $M+J=\\text{Rouge}$, $C+M=\\text{Bleu}$, $C+M+J=\\text{Noir}$.",
+    "Un objet éclairé ne renvoie que les radiations présentes à la fois dans la lumière incidente et dans ce qu’il est capable de diffuser."
   ],
   "lexique": [
     {
-      "terme": "Prisme",
-      "definition": "Milieu transparent et homogène limité par deux faces planes non parallèles, servant à dévier et décomposer la lumière."
-    },
-    {
       "terme": "Dispersion",
-      "definition": "Phénomène de séparation des différentes radiations constituant une lumière polychromatique."
-    },
-    {
-      "terme": "Lumière monochromatique",
-      "definition": "Lumière constituée d'une seule radiation et caractérisée par une seule longueur d'onde."
-    },
-    {
-      "terme": "Lumière polychromatique",
-      "definition": "Lumière formée de la superposition de plusieurs lumières monochromatiques."
+      "definition": "Phénomène de séparation des différentes radiations colorées constituant une lumière polychromatique (par exemple à travers un prisme)."
     },
     {
       "terme": "Spectre continu",
-      "definition": "Ensemble des radiations colorées obtenu sans interruption, caractéristique de la lumière blanche dispersive."
+      "definition": "Ensemble continu et sans interruption des radiations colorées obtenues lors de la dispersion de la lumière blanche, du rouge au violet."
+    },
+    {
+      "terme": "Lumière polychromatique",
+      "definition": "Lumière composée de plusieurs radiations de couleurs différentes et décomposable par un prisme (ex. lumière blanche)."
+    },
+    {
+      "terme": "Lumière monochromatique",
+      "definition": "Lumière constituée d’une seule radiation lumineuse, non décomposable par un prisme (ex. faisceau laser)."
+    },
+    {
+      "terme": "Disque de Newton",
+      "definition": "Disque peint aux couleurs du spectre qui, mis en rotation rapide, paraît blanc grâce à la persistance rétinienne."
     },
     {
       "terme": "Synthèse additive",
-      "definition": "Procédé consistant à superposer des faisceaux de lumières colorées pour obtenir de nouvelles teintes."
+      "definition": "Superposition de plusieurs faisceaux de lumières colorées (primaires Rouge, Vert, Bleu) permettant de reconstituer toutes les teintes dont le blanc."
+    },
+    {
+      "terme": "Synthèse soustractive",
+      "definition": "Mélange de pigments ou superposition de filtres (primaires Cyan, Magenta, Jaune) qui absorbent chacun une partie de la lumière blanche."
+    },
+    {
+      "terme": "Couleurs complémentaires",
+      "definition": "Deux lumières colorées dont la superposition en synthèse additive donne de la lumière blanche (ex. Jaune et Bleu)."
+    },
+    {
+      "terme": "Filtre coloré",
+      "definition": "Milieu transparent qui absorbe certaines radiations lumineuses et ne transmet que celles correspondant à sa propre couleur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Spectre",
+      "front": "Dans quel ordre apparaissent les 7 couleurs du spectre de la lumière blanche, de la moins déviée à la plus déviée ?",
+      "back": "Rouge, Orange, Jaune, Vert, Bleu, Indigo, Violet (le rouge est le moins dévié, le violet est le plus dévié)."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle est la différence entre une lumière polychromatique et une lumière monochromatique ?",
+      "back": "Une lumière polychromatique est composée de plusieurs radiations (décomposable par un prisme) ; une lumière monochromatique ne contient qu’une seule radiation (non décomposable)."
+    },
+    {
+      "tag": "Nature",
+      "front": "Quelles sont les 3 étapes subies par un rayon solaire dans une goutte d’eau pour former un arc-en-ciel ?",
+      "back": "1. Réfraction à l’entrée de la goutte. 2. Réflexion interne sur la paroi arrière. 3. Seconde réfraction à la sortie."
+    },
+    {
+      "tag": "Synthèse additive",
+      "front": "Quelles sont les couleurs secondaires obtenues par $R+V$, $R+B$ et $V+B$ ?",
+      "back": "$R + V = \\text{Jaune}$ ; $R + B = \\text{Magenta}$ ; $V + B = \\text{Cyan}$ (et $R + V + B = \\text{Blanc}$)."
+    },
+    {
+      "tag": "Synthèse soustractive",
+      "front": "Quelles sont les trois couleurs primaires en imprimerie/peinture et que donne leur mélange total ?",
+      "back": "Cyan, Magenta et Jaune. Le mélange des trois absorbe toutes les radiations et donne du Noir."
+    },
+    {
+      "tag": "Couleur des objets",
+      "front": "De quelle couleur apparaît une feuille verte éclairée uniquement par une lumière rouge ?",
+      "back": "Elle apparaît noire, car une feuille verte ne diffuse que le vert et absorbe totalement la lumière rouge."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Physique — Optique",
-  "resume_court": "Étude de la décomposition de la lumière blanche par un prisme, distinction entre lumières monochromatiques et polychromatiques, formation de l'arc-en-ciel et vision des couleurs des objets."
+  }
 }

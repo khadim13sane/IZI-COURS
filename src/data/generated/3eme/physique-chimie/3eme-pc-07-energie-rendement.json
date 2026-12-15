@@ -1,101 +1,164 @@
 {
   "id": "3eme-pc-07-energie-rendement",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 7,
   "titre_chapitre": "P7. Énergie et rendement",
   "duree_heures": 4.5,
+  "partie": "Partie 4 : Physique — Énergie",
+  "resume_court": "Étude complète de l'énergie mécanique (cinétique, potentielle de pesanteur et conservation), de l'énergie électrique (E = P·t, effet Joule E = R·I²·t, facture Senelec en kWh et FCFA) et du rendement énergétique des convertisseurs.",
   "objectifs_pedagogiques": [
-    "Calculer une énergie électrique E = P * t en joules et en wattheures ou kilowattheures",
-    "Comprendre le fonctionnement et les applications de l'effet Joule dans le contexte domestique",
-    "Calculer le rendement énergétique d'un appareil ou d'un système de conversion d'énergie"
+    "Calculer l'énergie cinétique $E_c = \\frac{1}{2} m v^2$, l'énergie potentielle de pesanteur $E_p = m g h$ et l'énergie mécanique $E_m = E_c + E_p$ d'un solide",
+    "Expliquer les transformations mutuelles entre énergie cinétique et énergie potentielle ainsi que la conservation de l'énergie mécanique en l'absence de frottements",
+    "Calculer l'énergie électrique $E = P \\cdot t = U \\cdot I \\cdot t$ en joules (J), wattheures (Wh) et kilowattheures (kWh) et établir une facture Senelec en FCFA",
+    "Appliquer la loi de Joule $E_J = R \\cdot I^2 \\cdot t$ et identifier ses applications utiles et ses pertes dans les installations électriques",
+    "Déterminer le rendement énergétique $\\eta = E_u / E_a = P_u / P_a$ d'un appareil ou d'une chaîne énergétique"
   ],
   "prerequis": [
-    "Notion de puissance électrique P = U * I",
-    "Unités légales du Système International (Joule, Watt, Seconde)",
-    "Loi d'ohm et résistances électriques"
+    "Expression du travail mécanique $W = F \\cdot d$ et de la puissance mécanique $P = W / t$",
+    "Puissance électrique $P = U \\cdot I$ et loi d'Ohm $U = R \\cdot I$",
+    "Conversions d’unités de vitesse ($\\text{km/h}$ en $\\text{m/s}$), de temps (heures, minutes, secondes) et de masse ($\\text{g}$ en $\\text{kg}$)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l'unité légale (Système International) de toute forme d'énergie ?",
+      "options": [
+        "Le watt (W)",
+        "Le joule (J)",
+        "Le kilowattheure (kWh)",
+        "Le newton (N)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans le Système International (SI), toute énergie (mécanique, électrique, thermique) s'exprime en joules (J). Le watt est l'unité de puissance et le kWh est une unité pratique d'énergie."
+    },
+    {
+      "question": "Un appareil électrique de puissance $P = 1000\\,\\text{W}$ fonctionne pendant $2\\,\\text{h}$. Quelle énergie consomme-t-il ?",
+      "options": [
+        "$2000\\,\\text{J}$",
+        "$2\\,\\text{kWh}$",
+        "$500\\,\\text{Wh}$",
+        "$2\\,\\text{W}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P = 1000\\,\\text{W} = 1\\,\\text{kW}$. Donc $E = P \\cdot t = 1\\,\\text{kW} \\times 2\\,\\text{h} = 2\\,\\text{kWh} = 2000\\,\\text{Wh}$."
+    },
+    {
+      "question": "Comment convertit-on une vitesse de $72\\,\\text{km/h}$ en $\\text{m/s}$ ?",
+      "options": [
+        "On multiplie par $3,6$ : $259,2\\,\\text{m/s}$",
+        "On divise par $3,6$ : $20\\,\\text{m/s}$",
+        "On divise par $60$ : $1,2\\,\\text{m/s}$",
+        "On multiplie par $1000$ : $72000\\,\\text{m/s}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comme $1\\,\\text{km} = 1000\\,\\text{m}$ et $1\\,\\text{h} = 3600\\,\\text{s}$, on divise par $3,6$ : $72 / 3,6 = 20\\,\\text{m/s}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Puissance et énergie électrique",
+      "titre": "1. Énergie cinétique, énergie potentielle de pesanteur et énergie mécanique",
       "explication_complete": [
-        "L'énergie électrique consommée par un appareil dépend à la fois de sa puissance nominale et de la durée pendant laquelle il fonctionne. La puissance électrique $P$ représente la vitesse à laquelle l'énergie est consommée ou transférée.",
-        "Pour exprimer l'énergie électrique $E$ reçue ou fournie par un appareil de puissance $P$ pendant un intervalle de temps $t$, on utilise la relation fondamentale : $E = P \\times t$. Si la puissance est exprimée en watts ($W$) et le temps en secondes ($s$), l'énergie est obtenue en joules ($J$).",
-        "Dans la vie quotidienne, notamment pour la facturation de l'électricité par la Senelec, l'utilisation du joule est peu pratique en raison de sa trop petite valeur. On utilise alors le kilowattheure ($kWh$), qui correspond à l'énergie consommée par un appareil d'une puissance de $1\\,kW$ fonctionnant pendant $1\\,heure$."
+        "Un corps possède de l'énergie lorsqu'il est capable d'effectuer un travail mécanique, de produire de la chaleur ou de déformer un autre objet. En mécanique, on distingue deux formes fondamentales : l'énergie cinétique, liée au mouvement, et l'énergie potentielle de pesanteur, liée à la position en altitude par rapport à un niveau de référence (généralement le sol).",
+        "L'énergie cinétique $E_c$ d'un solide de masse $m$ (en kilogrammes, $\\text{kg}$) animé d'une vitesse $v$ (en mètres par seconde, $\\text{m/s}$) est donnée par la relation $$E_c = \\frac{1}{2} m v^2$$. Elle est proportionnelle à la masse et au carré de la vitesse : si la vitesse d'un véhicule sur l'autoroute à péage Dakar-Diamniadio double, son énergie cinétique est multipliée par $4$, ce qui explique pourquoi la distance de freinage augmente très rapidement avec la vitesse.",
+        "L'énergie potentielle de pesanteur $E_p$ d'un corps de masse $m$ situé à une altitude $h$ (en mètres, $\\text{m}$) au-dessus du niveau de référence où $E_p = 0$ vaut $$E_p = m \\cdot g \\cdot h = P \\cdot h$$ où $g$ est l'intensité de la pesanteur ($g \\approx 9,8\\,\\text{N/kg}$ ou $10\\,\\text{N/kg}$ au Sénégal) et $P = m \\cdot g$ le poids du corps. Par exemple, l'eau stockée dans un château d'eau à Thiès possède une grande énergie potentielle de pesanteur.",
+        "L'énergie mécanique totale $E_m$ d'un solide est la somme de son énergie cinétique et de son énergie potentielle de pesanteur : $$E_m = E_c + E_p$$. Lors d'une chute libre sans frottements (ou sur un plan incliné parfaitement lisse), l'énergie mécanique se conserve : $E_m = \\text{constante}$. L'énergie potentielle diminue au fur et à mesure que l'objet descend et se transforme intégralement en énergie cinétique. En présence de frottements (air, sol), une partie de l'énergie mécanique se transforme en énergie thermique (chaleur) et $E_m$ diminue."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Expression de l'énergie électrique",
-          "contenu": "L'énergie électrique $E$ consommée par un appareil s'écrit : $E = P \\times t = U \\times I \\times t$. Avec $E$ en joules ($J$), $P$ en watts ($W$), $U$ en volts ($V$), $I$ en ampères ($A$) et $t$ en secondes ($s$). Si $P$ est en kilowatts ($kW$) et $t$ en heures ($h$), $E$ est en kilowattheures ($kWh$)."
+          "titre": "Formules et conservation de l’énergie mécanique",
+          "contenu": "Pour un solide de masse $m$ (en $\\text{kg}$), de vitesse $v$ (en $\\text{m/s}$) à l'altitude $h$ (en $\\text{m}$) : $E_c = \\frac{1}{2} m v^2$, $E_p = m g h$ et $E_m = E_c + E_p$ (en joules, $\\text{J}$). Sans frottements, $E_m$ reste constante : $E_{c1} + E_{p1} = E_{c2} + E_{p2}$."
         },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Chute d’une mangue dans un verger à Ziguinchor",
+          "contenu": "Une mangue de masse $m = 400\\,\\text{g}$ se détache sans vitesse initiale d'une branche située à $h = 5\\,\\text{m}$ du sol. On néglige la résistance de l'air et on prend $g = 10\\,\\text{N/kg}$. Calculer son énergie mécanique au départ, puis sa vitesse juste avant de toucher le sol.",
+          "conclusion": "Conversion : $m = 400\\,\\text{g} = 0,4\\,\\text{kg}$. Au sommet : $v_1 = 0$ donc $E_{c1} = 0\\,\\text{J}$ et $E_{p1} = m g h = 0,4 \\times 10 \\times 5 = 20\\,\\text{J}$, d'où $E_m = 20\\,\\text{J}$. Au sol ($h_2 = 0$) : $E_{p2} = 0\\,\\text{J}$, et par conservation $E_{c2} = E_m = 20\\,\\text{J}$. Or $\\frac{1}{2} m v_2^2 = 20 \\Rightarrow v_2^2 = \\frac{2 \\times 20}{0,4} = 100 \\Rightarrow v_2 = \\sqrt{100} = 10\\,\\text{m/s}$."
+        }
+      ],
+      "formules": [
+        "E_c = \\frac{1}{2} m v^2",
+        "E_p = m \\cdot g \\cdot h",
+        "E_m = E_c + E_p"
+      ]
+    },
+    {
+      "titre": "2. Énergie électrique et facturation Senelec",
+      "explication_complete": [
+        "Lorsqu'un appareil électrique de puissance nominale $P$ fonctionne pendant une durée $t$, il consomme une énergie électrique $E$ proportionnelle à $P$ et à $t$ : $$E = P \\cdot t$$. En courant continu ou pour un appareil purement résistif (lampe à incandescence, fer à repasser, bouilloire) soumis à une tension $U$ et traversé par une intensité $I$, la puissance vaut $P = U \\cdot I$, ce qui donne $$E = U \\cdot I \\cdot t$$.",
+        "Le choix des unités est essentiel dans les calculs du BFEM. Si $P$ est exprimée en watts ($\\text{W}$) et $t$ en secondes ($\\text{s}$), l'énergie $E$ est obtenue en joules ($\\text{J}$). Dans la vie courante et sur les compteurs électriques (classiques ou prépayés Woyofal de la Senelec), le joule est une unité trop petite : on utilise le wattheure ($\\text{Wh}$) ou le kilowattheure ($\\text{kWh}$). Si $P$ est en $\\text{kW}$ et $t$ en heures ($\\text{h}$), alors $E$ est directement en $\\text{kWh}$.",
+        "Les relations de conversion entre ces unités doivent être maîtrisées sans hésitation : $1\\,\\text{Wh} = 1\\,\\text{W} \\times 3600\\,\\text{s} = 3600\\,\\text{J}$, et comme $1\\,\\text{kWh} = 1000\\,\\text{Wh}$, on obtient $$1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J} = 3,6 \\times 10^6\\,\\text{J}$$. Sur un compteur électrique à disque ou numérique, l'énergie consommée sur une période correspond à la différence entre le nouvel index et l'ancien index : $E = \\text{Index}_{\\text{nouveau}} - \\text{Index}_{\\text{ancien}}$.",
+        "Pour calculer le coût d'une consommation d'électricité au Sénégal (facture Senelec), on multiplie l'énergie totale consommée en $\\text{kWh}$ par le prix unitaire du kilowattheure en francs CFA (par exemple autour de $95$ à $120\\,\\text{FCFA/kWh}$ selon la tranche sociale ou domestique), puis on ajoute éventuellement la redevance fixe et les taxes (TVA, taxe communale) si l'énoncé les précise. L'utilisation de lampes LED basse consommation ($10\\,\\text{W}$ au lieu de $60\\,\\text{W}$) permet de réduire fortement cette facture."
+      ],
+      "encadres": [
         {
           "type": "METHODE",
-          "titre": "Conversion entre Joules et kilowattheures",
-          "contenu": "Pour convertir des kilowattheures en joules, on se rappelle que $1\\,kWh = 1000\\,W \\times 3600\\,s = 3\\,600\\,000\\,J = 3,6 \\times 10^6\\,J$. Inversement, pour passer des joules aux kilowattheures, on divise par $3\\,600\\,000$."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de la consommation d'un climatiseur à Dakar",
-          "contenu": "Un climatiseur de puissance $P = 1500\\,W$ fonctionne pendant $4\\,h$ par jour dans une maison à Ouakam. 1) Calculer l'énergie consommée en wattheures ($Wh$). 2) Calculer cette même énergie en joules ($J$).",
-          "conclusion": "1) $E = P \\times t = 1500\\,W \\times 4\\,h = 6000\\,Wh = 6\\,kWh$. 2) $E = 6000\\,Wh \\times 3600\\,s = 21\\,600\\,000\\,J = 2,16 \\times 10^7\\,J$."
+          "titre": "Choisir les bonnes unités pour E = P · t",
+          "contenu": "Pour obtenir $E$ en joules ($\\text{J}$), convertir $P$ en $\\text{W}$ et $t$ en $\\text{s}$ ($1\\,\\text{min} = 60\\,\\text{s}$, $1\\,\\text{h} = 3600\\,\\text{s}$). Pour obtenir $E$ en $\\text{kWh}$, convertir $P$ en $\\text{kW}$ (diviser par $1000$) et $t$ en $\\text{h}$ (diviser les minutes par $60$). Retenir : $1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}$."
         },
         {
           "type": "ATTENTION",
-          "titre": "Attention aux unités de temps",
-          "contenu": "Ne jamais multiplier directement des watts par des heures pour obtenir des joules. Les watts doivent impérativement être multipliés par des secondes, ou les kilowatts par des heures."
+          "titre": "Ne pas confondre puissance (W) et énergie (Wh ou J)",
+          "contenu": "Une plaque signalétique indiquant « $220\\,\\text{V} - 1200\\,\\text{W}$ » donne la tension nominale et la puissance nominale, jamais l'énergie. De même, ne multipliez jamais des watts par des minutes ou des heures pour prétendre obtenir des joules."
         }
       ],
       "formules": [
-        "E = P \\times t",
-        "E = U \\times I \\times t",
-        "1\\,kWh = 3,6 \\times 10^6\\,J"
+        "E = P \\cdot t = U \\cdot I \\cdot t",
+        "1\\,\\text{Wh} = 3600\\,\\text{J}",
+        "1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}"
       ]
     },
     {
-      "titre": "2. Effet Joule et énergie thermique",
+      "titre": "3. Effet Joule et énergie thermique",
       "explication_complete": [
-        "Lorsqu'un courant électrique traverse un conducteur ohmique de résistance $R$, une partie de l'énergie électrique est intégralement convertie en énergie thermique (chaleur). Ce phénomène physique universel est appelé l'effet Joule.",
-        "L'énergie thermique dégagée par effet Joule s'exprime par la relation : $E_j = R \\times I^2 \\times t$. Cette conversion peut être souhaitée (dans le cas des radiateurs, fers à repasser, bouilloires électriques) ou redoutée (pertes d'énergie dans les lignes à haute tension de transport de l'électricité)."
+        "Lorsqu'un courant électrique d'intensité $I$ traverse un conducteur ohmique (résistor) de résistance $R$, celui-ci s'échauffe : l'énergie électrique reçue est intégralement transformée en énergie thermique (chaleur). Ce phénomène physique est appelé effet Joule.",
+        "En combinant la relation de l'énergie électrique $E = U \\cdot I \\cdot t$ avec la loi d'Ohm $U = R \\cdot I$, on obtient l'expression de la loi de Joule : $$E_J = R \\cdot I^2 \\cdot t$$ où $E_J$ est l'énergie thermique dégagée en joules ($\\text{J}$), $R$ la résistance en ohms ($\\Omega$), $I$ l'intensité en ampères ($\\text{A}$) et $t$ la durée en secondes ($\\text{s}$). On peut également exprimer la puissance thermique dissipée par effet Joule : $P_J = R \\cdot I^2 = \\frac{U^2}{R}$.",
+        "L'effet Joule présente des applications utiles très répandues dans les foyers sénégalais : le fer à repasser, la bouilloire électrique, le chauffe-eau, le four électrique, le sèche-cheveux ou encore le fusible de protection (qui fond lorsque l'intensité dépasse une valeur limite afin d'éviter un incendie). Dans tous ces appareils chauffants, l'énergie thermique est l'énergie utile recherchée.",
+        "En revanche, dans d'autres dispositifs, l'effet Joule est un effet nuisible qui entraîne des pertes d'énergie et un risque d'échauffement dangereux : moteurs électriques (ventilateurs, pompes à eau), transformateurs, ordinateurs et lignes de transport haute tension reliant les centrales (Cap des Biches, Sendou, centrale solaire de Bokhol) aux villes. Comme $P_J = R \\cdot I^2$ dépend du carré de l'intensité, la Senelec transporte l'électricité sous très haute tension afin de diminuer $I$ et réduire drastiquement les pertes en ligne."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Loi de Joule",
-          "contenu": "L'énergie thermique $E_j$ dissipée par effet Joule dans un conducteur de résistance $R$ parcouru par un courant d'intensité $I$ pendant une durée $t$ est : $E_j = R \\times I^2 \\times t$, exprimée en joules ($J$)."
+          "titre": "Loi de Joule dans un conducteur ohmique",
+          "contenu": "L'énergie thermique dégagée par effet Joule dans un conducteur de résistance $R$ parcouru par un courant d'intensité $I$ pendant une durée $t$ vaut : $E_J = R \\cdot I^2 \\cdot t$ (ou $E_J = \\frac{U^2}{R} \\cdot t$), avec $R$ en $\\Omega$, $I$ en $\\text{A}$, $t$ en $\\text{s}$ et $E_J$ en $\\text{J}$."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Effets indésirables",
-          "contenu": "Dans les transformateurs et les câbles de transport d'énergie, l'effet Joule provoque un échauffement excessif qui peut détériorer les isolants et constitue une perte d'énergie financière et technique."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Énergie dissipée par un thermo-plongeur",
+          "contenu": "Un thermo-plongeur de résistance $R = 44\\,\\Omega$ est branché sous une tension $U = 220\\,\\text{V}$ pendant $5\\,\\text{min}$. Calculer l'intensité $I$ qui le traverse puis l'énergie thermique $E_J$ dégagée.",
+          "conclusion": "D'après la loi d'Ohm, $I = \\frac{U}{R} = \\frac{220}{44} = 5\\,\\text{A}$. La durée vaut $t = 5 \\times 60 = 300\\,\\text{s}$. L'énergie thermique est $E_J = R \\cdot I^2 \\cdot t = 44 \\times 5^2 \\times 300 = 44 \\times 25 \\times 300 = 330\\,000\\,\\text{J} = 330\\,\\text{kJ}$."
         }
       ],
       "formules": [
-        "E_j = R \\times I^2 \\times t"
+        "E_J = R \\cdot I^2 \\cdot t",
+        "P_J = R \\cdot I^2 = \\frac{U^2}{R}"
       ]
     },
     {
-      "titre": "3. Rendement d’une conversion énergétique",
+      "titre": "4. Chaînes énergétiques et rendement d’une conversion",
       "explication_complete": [
-        "Aucun système de conversion d'énergie n'est parfait. Lorsqu'un appareil reçoit une énergie totale $E_{\\text{reçue}}$ (ou énergie absorbée), il la restitue partiellement sous forme d'énergie utile $E_{\\text{utile}}$, le reste étant généralement dissipé sous forme d'énergie thermique par frottement ou par effet Joule ($E_{\\text{perdue}}$).",
-        "Le rendement énergétique, noté $\\eta$ (lettre grecque êta), est le rapport entre l'énergie utile et l'énergie reçue. Étant un rapport de deux grandeurs de même nature, il s'exprime sans unité ou en pourcentage (%) et est toujours inférieur à $1$ (ou $100\\%$)."
+        "Un convertisseur d'énergie est un dispositif qui transforme une forme d'énergie reçue (dite énergie absorbée $E_a$) en une autre forme d'énergie souhaitée (dite énergie utile $E_u$). Par exemple, un moteur électrique convertit l'énergie électrique en énergie mécanique ; un panneau solaire photovoltaïque convertit l'énergie lumineuse (rayonnante) en énergie électrique ; un alternateur convertit l'énergie mécanique en énergie électrique.",
+        "D'après le principe de conservation de l'énergie, l'énergie ne se crée pas et ne se détruit pas : elle se transforme. Lors de toute conversion réelle, une partie de l'énergie absorbée est dissipée sous forme de pertes $E_p$ (généralement de la chaleur due aux frottements mécaniques ou à l'effet Joule). On écrit le bilan énergétique : $$E_a = E_u + E_{\\text{perdue}}$$ et de même pour les puissances : $P_a = P_u + P_{\\text{perdue}}$.",
+        "Pour évaluer l'efficacité d'un convertisseur, on définit son rendement énergétique, noté $\\eta$ (lettre grecque « êta ») ou $r$, comme le rapport de l'énergie utile sur l'énergie absorbée pendant la même durée : $$\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$$. Le rendement est un nombre sans unité, toujours strictement inférieur à $1$ (ou à $100\\%$) pour un appareil réel, car les pertes ne sont jamais totalement nulles.",
+        "Dans le cas d'une chaîne comprenant plusieurs convertisseurs en série (par exemple une pompe solaire dans les Niayes : panneau solaire de rendement $\\eta_1$ suivi d'une motopompe de rendement $\\eta_2$), le rendement global de la chaîne est le produit des rendements individuels : $$\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2$$. Cette relation montre pourquoi il est important de choisir des équipements performants à chaque maillon d'une installation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Formule du rendement énergétique",
-          "contenu": "Le rendement $\\eta$ est défini par la relation : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{P_{\\text{utile}}}{P_{\\text{reçue}}}$. Sa valeur est comprise entre $0$ et $1$ (ou entre $0\\%$ et $100\\%$)."
+          "titre": "Rendement énergétique et bilan",
+          "contenu": "Le rendement d'un convertisseur vaut $\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$ (avec $E_u$ et $E_a$ dans la même unité). Il s'exprime en nombre décimal ($0 < \\eta < 1$) ou en pourcentage ($\\eta_{\\%} = \\frac{E_u}{E_a} \\times 100$). Les pertes valent $E_{\\text{perdue}} = E_a - E_u$."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du rendement d'un chauffe-eau électrique",
-          "contenu": "Un chauffe-eau électrique à Saint-Louis reçoit une énergie électrique de $5\\,kWh$ de la part du réseau. Il restitue effectivement $4\\,kWh$ sous forme d'énergie thermique pour chauffer l'eau. Déterminer son rendement énergétique.",
-          "conclusion": "$\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{4\\,kWh}{5\\,kWh} = 0,8$. Le rendement est de $80\\%$."
+          "type": "ATTENTION",
+          "titre": "Vérifier la cohérence du résultat",
+          "contenu": "Si votre calcul donne un rendement supérieur à $1$ (ou à $100\\%$), vous avez inversé le numérateur et le dénominateur ! L'énergie utile $E_u$ est toujours plus petite que l'énergie absorbée $E_a$."
         }
       ],
       "formules": [
-        "\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}}"
+        "E_a = E_u + E_{\\text{perdue}}",
+        "\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}",
+        "\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2"
       ]
     }
   ],
@@ -103,157 +166,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Facturation Senelec d'un foyer à Thiès",
-      "enonce": "Dans une maison à Thiès, on utilise chaque jour un réfrigérateur de puissance moyenne $200\\,W$ (fonctionnement continu $24h/24$) et un fer à repasser de $1200\\,W$ pendant $30\\,min$. Calculer l'énergie totale consommée par ces deux appareils en kilowattheures sur un mois de $30$ jours.",
+      "titre": "Énergie cinétique et potentielle d’un camion sur la RN1",
+      "enonce": "Un camion de masse $m = 4\\,\\text{tonnes}$ roule sur une route horizontale entre Dakar et Thiès à la vitesse constante de $72\\,\\text{km/h}$.\n1. Convertir la masse en kilogrammes et la vitesse en mètres par seconde.\n2. Calculer son énergie cinétique $E_c$ en joules, puis en kilojoules ($\\text{kJ}$).\n3. Le camion aborde ensuite une côte et atteint une altitude $h = 25\\,\\text{m}$ au-dessus de la plaine de départ. Calculer son énergie potentielle de pesanteur $E_p$ par rapport à la plaine (on donne $g = 10\\,\\text{N/kg}$).",
       "corrige_etapes": [
-        "1. Calculer l'énergie journalière du réfrigérateur : $E_1 = P_1 \\times t_1 = 0,2\\,kW \\times 24\\,h = 4,8\\,kWh$.",
-        "2. Calculer l'énergie journalière du fer à repasser : $E_2 = P_2 \\times t_2 = 1,2\\,kW \\times 0,5\\,h = 0,6\\,kWh$.",
-        "3. Calculer l'énergie journalière totale : $E_{\\text{jour}} = 4,8 + 0,6 = 5,4\\,kWh$.",
-        "4. Calculer l'énergie mensuelle pour $30$ jours : $E_{\\text{mois}} = 5,4 \\times 30 = 162\\,kWh$."
+        "1. Conversions : $m = 4\\,\\text{t} = 4000\\,\\text{kg}$ ; $v = \\frac{72}{3,6} = 20\\,\\text{m/s}$.",
+        "2. Calcul de l'énergie cinétique : $E_c = \\frac{1}{2} m v^2 = \\frac{1}{2} \\times 4000 \\times 20^2 = 2000 \\times 400 = 800\\,000\\,\\text{J} = 800\\,\\text{kJ}$.",
+        "3. Calcul de l'énergie potentielle de pesanteur : $E_p = m \\cdot g \\cdot h = 4000 \\times 10 \\times 25 = 1\\,000\\,000\\,\\text{J} = 1000\\,\\text{kJ}$ (soit $1\\,\\text{MJ}$).",
+        "Résultats : $E_c = 800\\,\\text{kJ}$ et $E_p = 1000\\,\\text{kJ}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Dissipation thermique dans un radiateur",
-      "enonce": "Un radiateur électrique de résistance $R = 50\\,\\Omega$ est traversé par un courant d'intensité $I = 4\\,A$ pendant une durée de $2\\,h$. Calculer l'énergie thermique dissipée par effet Joule en joules, puis en kilowattheures.",
+      "titre": "Effet Joule dans un fer à repasser",
+      "enonce": "Un fer à repasser portant les indications nominales ($220\\,\\text{V} - 1100\\,\\text{W}$) fonctionne normalement pendant $45\\,\\text{min}$.\n1. Calculer l'intensité $I$ du courant qui le traverse.\n2. Calculer la résistance électrique $R$ de son élément chauffant.\n3. Calculer l'énergie thermique $E_J$ dégagée par effet Joule en joules, puis en kilowattheures ($\\text{kWh}$).",
       "corrige_etapes": [
-        "1. Convertir le temps en secondes : $t = 2 \\times 3600 = 7200\\,s$.",
-        "2. Appliquer la formule de l'effet Joule : $E_j = R \\times I^2 \\times t = 50 \\times (4)^2 \\times 7200$.",
-        "3. Calculer la valeur en joules : $E_j = 50 \\times 16 \\times 7200 = 5\\,760\\,000\\,J$.",
-        "4. Convertir en kilowattheures : $E_j = \\frac{5\\,760\\,000}{3\\,600\\,000} = 1,6\\,kWh$."
+        "1. Intensité du courant : $P = U \\cdot I \\Rightarrow I = \\frac{P}{U} = \\frac{1100}{220} = 5\\,\\text{A}$.",
+        "2. Résistance électrique (loi d'Ohm) : $R = \\frac{U}{I} = \\frac{220}{5} = 44\\,\\Omega$.",
+        "3. Durée en secondes : $t = 45 \\times 60 = 2700\\,\\text{s}$. Par la loi de Joule : $E_J = R \\cdot I^2 \\cdot t = 44 \\times 5^2 \\times 2700 = 44 \\times 25 \\times 2700 = 2\\,970\\,000\\,\\text{J} = 2,97 \\times 10^6\\,\\text{J}$.",
+        "4. Conversion en kilowattheures : $E_J = \\frac{2\\,970\\,000}{3\\,600\\,000} = 0,825\\,\\text{kWh}$ (vérification : $1,1\\,\\text{kW} \\times 0,75\\,\\text{h} = 0,825\\,\\text{kWh}$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Rendement d'un moteur électrique de pompe",
-      "enonce": "Une pompe à eau électrique installée dans un champ maraîcher à Mboro est alimentée sous une tension de $220\\,V$ et est parcourue par un courant de $5\\,A$. Pendant $1\\,h$ de fonctionnement, elle fournit une énergie mécanique utile de $2,5 \\times 10^6\\,J$. 1) Calculer l'énergie électrique reçue par la pompe en joules. 2) Déterminer le rendement énergétique de cette pompe.",
+      "titre": "Consommation mensuelle et facture Senelec d’une famille à Kaolack",
+      "enonce": "Dans une maison à Kaolack, le compteur électrique alimente quotidiennement :\n- $6$ lampes LED de $12\\,\\text{W}$ chacune fonctionnant $5\\,\\text{h}$ par jour ;\n- $1$ réfrigérateur de puissance moyenne $150\\,\\text{W}$ fonctionnant $24\\,\\text{h}$ sur $24$ ;\n- $2$ ventilateurs de $60\\,\\text{W}$ chacun fonctionnant $8\\,\\text{h}$ par jour ;\n- $1$ téléviseur de $90\\,\\text{W}$ fonctionnant $4\\,\\text{h}$ par jour.\n1. Calculer en $\\text{Wh}$ puis en $\\text{kWh}$ l'énergie journalière totale consommée par la maison.\n2. En déduire l'énergie consommée sur un bimestre de $60$ jours.\n3. Le prix moyen du kilowattheure est de $110\\,\\text{FCFA}$ et la redevance fixe bimestrielle s'élève à $2\\,500\\,\\text{FCFA}$. Calculer le montant total de la facture Senelec.",
       "corrige_etapes": [
-        "1. Calculer la puissance électrique reçue : $P = U \\times I = 220 \\times 5 = 1100\\,W$.",
-        "2. Calculer l'énergie électrique reçue pendant $1\\,h$ ($3600\\,s$) : $E_{\\text{reçue}} = 1100 \\times 3600 = 3\\,960\\,000\\,J$.",
-        "3. Appliquer la formule du rendement : $\\eta = \\frac{E_{\\text{utile}}}{E_{\\text{reçue}}} = \\frac{2,5 \\times 10^6}{3,960\\,000}$.",
-        "4. Calculer le résultat final : $\\eta \\approx 0,6313$ soit environ $63,1\\%$."
+        "1. Calcul des énergies journalières en $\\text{Wh}$ :\n- Lampes : $E_1 = 6 \\times 12\\,\\text{W} \\times 5\\,\\text{h} = 360\\,\\text{Wh}$.\n- Réfrigérateur : $E_2 = 150\\,\\text{W} \\times 24\\,\\text{h} = 3600\\,\\text{Wh}$.\n- Ventilateurs : $E_3 = 2 \\times 60\\,\\text{W} \\times 8\\,\\text{h} = 960\\,\\text{Wh}$.\n- Téléviseur : $E_4 = 90\\,\\text{W} \\times 4\\,\\text{h} = 360\\,\\text{Wh}$.",
+        "Énergie journalière totale : $E_{\\text{jour}} = 360 + 3600 + 960 + 360 = 5280\\,\\text{Wh} = 5,28\\,\\text{kWh}$.",
+        "2. Énergie sur $60$ jours : $E_{60} = 5,28 \\times 60 = 316,8\\,\\text{kWh}$.",
+        "3. Coût de la consommation : $316,8 \\times 110 = 34\\,848\\,\\text{FCFA}$. Montant total de la facture : $34\\,848 + 2\\,500 = 37\\,348\\,\\text{FCFA}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel du moteur de pompe montrant l'énergie électrique reçue, l'énergie utile sur l'arbre et les pertes thermiques."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Problème de synthèse BFEM : Facture et pertes",
-      "enonce": "Un atelier de menuiserie à Dakar utilise une machine à bois de puissance $3\\,kW$ durant $2\\,h$ chaque jour ouvrable ($20$ jours par mois). La Senelec facture le kilowattheure à $100\\,FCFA$. 1) Quelle est l'énergie mensuelle consommée par cette machine en $kWh$ ? 2) Calculer le montant de la facture correspondante hors taxes. 3) En réalité, en raison des frottements mécaniques, le rendement de la machine est de $75\\%$. Quelle est l'énergie utile réellement convertie par la machine en un mois ?",
+      "type": "Approfondissement",
+      "titre": "Rendement d’une bouilloire électrique",
+      "enonce": "Pour préparer le thé (ataya) dans un atelier à Rufisque, on chauffe $1\\,\\text{L}$ d'eau (masse $m = 1\\,\\text{kg}$) de la température initiale $25\\,^{\\circ}\\text{C}$ à $100\\,^{\\circ}\\text{C}$ à l'aide d'une bouilloire électrique de puissance $P = 2000\\,\\text{W}$. On rappelle que l'énergie thermique utile nécessaire pour élever de $1\\,^{\\circ}\\text{C}$ la température de $1\\,\\text{kg}$ d'eau est $c = 4180\\,\\text{J/(kg}\\cdot^{\\circ}\\text{C)}$. Le chauffage dure $3\\,\\text{min}\\,15\\,\\text{s}$.\n1. Calculer l'énergie thermique utile $E_u = m \\cdot c \\cdot (\\theta_f - \\theta_i)$ reçue par l'eau.\n2. Calculer l'énergie électrique absorbée $E_a$ par la bouilloire pendant la durée du chauffage.\n3. En déduire le rendement $\\eta$ de la bouilloire en pourcentage et l'énergie perdue dans l'air et les parois.",
       "corrige_etapes": [
-        "1. Calculer l'énergie mensuelle : $E = P \\times t = 3\\,kW \\times (2\\,h \\times 20) = 3 \\times 40 = 120\\,kWh$.",
-        "2. Calculer le montant de la facture : $\\text{Montant} = 120\\,kWh \\times 100\\,FCFA/kWh = 12\\,000\\,FCFA$.",
-        "3. Calculer l'énergie utile à partir du rendement : $E_{\\text{utile}} = \\eta \\times E_{\\text{reçue}} = 0,75 \\times 120\\,kWh = 90\\,kWh$."
+        "1. Énergie utile reçue par l'eau : $E_u = 1 \\times 4180 \\times (100 - 25) = 4180 \\times 75 = 313\\,500\\,\\text{J}$.",
+        "2. Durée en secondes : $t = 3 \\times 60 + 15 = 195\\,\\text{s}$. Énergie électrique absorbée : $E_a = P \\cdot t = 2000 \\times 195 = 390\\,000\\,\\text{J}$.",
+        "3. Rendement de la bouilloire : $\\eta = \\frac{E_u}{E_a} = \\frac{313\\,500}{390\\,000} \\approx 0,8038$, soit $\\eta \\approx 80,4\\%$.",
+        "4. Énergie perdue : $E_{\\text{perdue}} = E_a - E_u = 390\\,000 - 313\\,500 = 76\\,500\\,\\text{J} = 76,5\\,\\text{kJ}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Pompe électrique d’irrigation dans les Niayes",
+      "enonce": "Un maraîcher de la zone des Niayes utilise une pompe électrique alimentée sous une tension $U = 220\\,\\text{V}$ et traversée par un courant d'intensité $I = 5\\,\\text{A}$ pour remonter de l'eau d'un puits de profondeur $h = 12\\,\\text{m}$ vers un bassin de stockage. En $10\\,\\text{min}$ de fonctionnement, la pompe remonte un volume de $4000\\,\\text{L}$ d'eau (masse volumique de l'eau : $1\\,\\text{kg/L}$). On prend $g = 10\\,\\text{N/kg}$.\n1. Calculer la puissance électrique absorbée $P_a$ par la pompe et l'énergie électrique absorbée $E_a$ en $10\\,\\text{min}$ (en joules).\n2. Calculer la masse $m$ et le poids $P$ de l'eau remontée.\n3. Calculer l'énergie mécanique utile $E_u$ (travail du poids pour élever l'eau de $h = 12\\,\\text{m}$).\n4. Déterminer le rendement $\\eta$ de la pompe électrique.\n5. Calculer l'énergie perdue par effet Joule et frottements durant ces $10\\,\\text{min}$.",
+      "corrige_etapes": [
+        "1. Puissance absorbée : $P_a = U \\cdot I = 220 \\times 5 = 1100\\,\\text{W}$. Durée : $t = 10 \\times 60 = 600\\,\\text{s}$. Énergie absorbée : $E_a = P_a \\cdot t = 1100 \\times 600 = 660\\,000\\,\\text{J} = 660\\,\\text{kJ}$.",
+        "2. Masse d'eau : $m = 4000\\,\\text{L} \\times 1\\,\\text{kg/L} = 4000\\,\\text{kg}$. Poids de l'eau : $P = m \\cdot g = 4000 \\times 10 = 40\\,000\\,\\text{N}$.",
+        "3. Énergie mécanique utile : $E_u = m \\cdot g \\cdot h = P \\cdot h = 40\\,000 \\times 12 = 480\\,000\\,\\text{J} = 480\\,\\text{kJ}$.",
+        "4. Rendement de la pompe : $\\eta = \\frac{E_u}{E_a} = \\frac{480\\,000}{660\\,000} = \\frac{8}{11} \\approx 0,727$, soit $\\eta \\approx 72,7\\%$.",
+        "5. Énergie perdue : $E_{\\text{perdue}} = E_a - E_u = 660\\,000 - 480\\,000 = 180\\,000\\,\\text{J} = 180\\,\\text{kJ}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Grue de chantier à Diamniadio et conservation mécanique",
+      "enonce": "Sur un chantier à Diamniadio, une grue électrique soulève une charge de ciment de masse $m = 500\\,\\text{kg}$ d'une hauteur $h = 18\\,\\text{m}$ à vitesse constante en $30\\,\\text{s}$. Le moteur de la grue a un rendement $\\eta = 75\\%$ et fonctionne sous $U = 400\\,\\text{V}$. On donne $g = 10\\,\\text{N/kg}$.\n1. Calculer le travail mécanique utile $E_u$ effectué par la grue pour soulever la charge.\n2. En déduire la puissance mécanique utile $P_u$ développée par la grue.\n3. Calculer la puissance électrique absorbée $P_a$ par le moteur et l'énergie électrique $E_a$ consommée pendant l'opération.\n4. Calculer l'intensité $I$ du courant absorbé par le moteur.\n5. Une fois à $h = 18\\,\\text{m}$, un sac de $50\\,\\text{kg}$ se détache accidentellement sans vitesse initiale. En négligeant les frottements de l'air, calculer son énergie mécanique et sa vitesse lorsqu'il passe à $h' = 5,2\\,\\text{m}$ du sol.",
+      "corrige_etapes": [
+        "1. Énergie utile (augmentation d'énergie potentielle) : $E_u = m \\cdot g \\cdot h = 500 \\times 10 \\times 18 = 90\\,000\\,\\text{J} = 90\\,\\text{kJ}$.",
+        "2. Puissance mécanique utile : $P_u = \\frac{E_u}{t} = \\frac{90\\,000}{30} = 3000\\,\\text{W} = 3\\,\\text{kW}$.",
+        "3. Puissance électrique absorbée : $\\eta = \\frac{P_u}{P_a} \\Rightarrow P_a = \\frac{P_u}{\\eta} = \\frac{3000}{0,75} = 4000\\,\\text{W} = 4\\,\\text{kW}$. Énergie absorbée : $E_a = P_a \\cdot t = 4000 \\times 30 = 120\\,000\\,\\text{J} = 120\\,\\text{kJ}$.",
+        "4. Intensité du courant : $I = \\frac{P_a}{U} = \\frac{4000}{400} = 10\\,\\text{A}$.",
+        "5. Pour le sac ($m_s = 50\\,\\text{kg}$) au départ ($h = 18\\,\\text{m}, v = 0$) : $E_m = E_p = 50 \\times 10 \\times 18 = 9000\\,\\text{J}$. À $h' = 5,2\\,\\text{m}$ : $E_p' = 50 \\times 10 \\times 5,2 = 2600\\,\\text{J}$. Par conservation : $E_c' = E_m - E_p' = 9000 - 2600 = 6400\\,\\text{J}$. Or $\\frac{1}{2} m_s v'^2 = 6400 \\Rightarrow v'^2 = \\frac{2 \\times 6400}{50} = 256 \\Rightarrow v' = \\sqrt{256} = 16\\,\\text{m/s}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'unité légale de l'énergie dans le Système International ?",
+      "question": "Quelle est l'expression de l'énergie cinétique d'un corps de masse $m$ se déplaçant à la vitesse $v$ ?",
       "options": [
-        "Le Watt (W)",
-        "Le Joule (J)",
-        "Le Kilowattheure (kWh)",
-        "Le Volt (V)"
+        "$E_c = m \\cdot v^2$",
+        "$E_c = \\frac{1}{2} m v^2$",
+        "$E_c = \\frac{1}{2} m v$",
+        "$E_c = m \\cdot g \\cdot v$"
       ],
       "correctIndex": 1,
-      "explanation": "L'unité légale internationale de l'énergie est le Joule (J)."
+      "explanation": "L'énergie cinétique vaut $E_c = \\frac{1}{2} m v^2$, avec $m$ en $\\text{kg}$ et $v$ en $\\text{m/s}$."
     },
     {
-      "question": "À combien de joules équivaut un kilowattheure (1 kWh) ?",
+      "question": "Si la vitesse d'une voiture est multipliée par $3$, par combien est multipliée son énergie cinétique ?",
       "options": [
-        "3 600 J",
-        "1 000 J",
-        "3 600 000 J",
-        "60 000 J"
+        "Par $3$",
+        "Par $6$",
+        "Par $9$",
+        "Elle ne change pas"
       ],
       "correctIndex": 2,
-      "explanation": "1 kWh = 1000 W * 3600 s = 3 600 000 J = 3,6 * 10^6 J."
+      "explanation": "$E_c$ est proportionnelle au carré de la vitesse ($v^2$). Si $v$ est multipliée par $3$, $v^2$ est multipliée par $3^2 = 9$."
     },
     {
-      "question": "L'expression mathématique de l'effet Joule dans un conducteur de résistance R est :",
+      "question": "Un objet de masse $2\\,\\text{kg}$ est placé à $3\\,\\text{m}$ du sol ($g = 10\\,\\text{N/kg}$). Quelle est son énergie potentielle de pesanteur ?",
       "options": [
-        "E = R * I * t",
-        "E = R * I^2 * t",
-        "E = U^2 / R",
-        "E = P / t"
+        "$6\\,\\text{J}$",
+        "$60\\,\\text{J}$",
+        "$30\\,\\text{J}$",
+        "$180\\,\\text{J}$"
       ],
       "correctIndex": 1,
-      "explanation": "L'énergie thermique dissipée par effet Joule est donnée par la relation E = R * I^2 * t."
+      "explanation": "$E_p = m \\cdot g \\cdot h = 2 \\times 10 \\times 3 = 60\\,\\text{J}$."
     },
     {
-      "question": "Le rendement énergétique d'un système réel peut-il être supérieur à 1 (ou 100 %) ?",
+      "question": "Lors d'une chute libre sans frottements, comment évoluent $E_p$, $E_c$ et $E_m$ ?",
       "options": [
-        "Oui, si l'appareil est très performant",
-        "Oui, en l'absence de frottements",
-        "Non, l'énergie utile est toujours inférieure à l'énergie reçue",
-        "Cela dépend de la tension du secteur"
+        "$E_p$ augmente, $E_c$ diminue, $E_m$ augmente",
+        "$E_p$ diminue, $E_c$ augmente, $E_m$ reste constante",
+        "$E_p$ et $E_c$ diminuent toutes les deux",
+        "$E_p$ reste constante et $E_c$ augmente"
+      ],
+      "correctIndex": 1,
+      "explanation": "En l'absence de frottements, $E_p$ se convertit intégralement en $E_c$ et la somme $E_m = E_c + E_p$ reste constante."
+    },
+    {
+      "question": "Combien de joules vaut $1\\,\\text{kWh}$ ?",
+      "options": [
+        "$3600\\,\\text{J}$",
+        "$3,6 \\times 10^5\\,\\text{J}$",
+        "$3,6 \\times 10^6\\,\\text{J}$",
+        "$1000\\,\\text{J}$"
       ],
       "correctIndex": 2,
-      "explanation": "En raison des pertes inévitables (chaleur, frottements), l'énergie utile est toujours inférieure à l'énergie reçue, donc le rendement est toujours inférieur à 1."
+      "explanation": "$1\\,\\text{kWh} = 1000\\,\\text{W} \\times 3600\\,\\text{s} = 3\\,600\\,000\\,\\text{J} = 3,6 \\times 10^6\\,\\text{J}$."
     },
     {
-      "question": "Un appareil de 2 kW fonctionne pendant 3 heures. Quelle est l'énergie consommée ?",
+      "question": "Un climatiseur de $1,5\\,\\text{kW}$ fonctionne pendant $4\\,\\text{h}$. Quelle énergie électrique consomme-t-il ?",
       "options": [
-        "6 kWh",
-        "0,66 kWh",
-        "6000 Wh",
-        "Les réponses A et C sont correctes"
-      ],
-      "correctIndex": 3,
-      "explanation": "E = 2 kW * 3 h = 6 kWh. Sachant que 1 kWh = 1000 Wh, 6 kWh = 6000 Wh. Les réponses A et C sont donc toutes les deux exactes."
-    },
-    {
-      "question": "Si l'énergie reçue par un moteur est de 500 J et son énergie utile de 400 J, quel est son rendement ?",
-      "options": [
-        "0,8",
-        "1,25",
-        "0,2",
-        "80 J"
+        "$6\\,\\text{kWh}$",
+        "$6000\\,\\text{J}$",
+        "$0,375\\,\\text{kWh}$",
+        "$60\\,\\text{kWh}$"
       ],
       "correctIndex": 0,
-      "explanation": "Le rendement est η = 400 / 500 = 0,8 (soit 80 %)."
+      "explanation": "$E = P \\cdot t = 1,5\\,\\text{kW} \\times 4\\,\\text{h} = 6\\,\\text{kWh}$."
+    },
+    {
+      "question": "Quelle formule exprime la loi de Joule dans un conducteur ohmique de résistance $R$ ?",
+      "options": [
+        "$E_J = R \\cdot I \\cdot t$",
+        "$E_J = R \\cdot I^2 \\cdot t$",
+        "$E_J = R^2 \\cdot I \\cdot t$",
+        "$E_J = \\frac{I^2}{R} \\cdot t$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après la loi de Joule, l'énergie thermique dégagée vaut $E_J = R \\cdot I^2 \\cdot t$."
+    },
+    {
+      "question": "Pourquoi transporte-t-on l'électricité sur de longues distances sous très haute tension ?",
+      "options": [
+        "Pour augmenter l’intensité dans les câbles",
+        "Pour diminuer l’intensité et réduire les pertes par effet Joule",
+        "Pour augmenter la résistance des câbles",
+        "Pour que les lampes brillent plus fort"
+      ],
+      "correctIndex": 1,
+      "explanation": "À puissance transportée $P = U \\cdot I$ constante, augmenter $U$ diminue $I$, ce qui réduit fortement les pertes $P_J = R \\cdot I^2$."
+    },
+    {
+      "question": "Un moteur absorbe une puissance de $500\\,\\text{W}$ et fournit une puissance mécanique utile de $400\\,\\text{W}$. Quel est son rendement ?",
+      "options": [
+        "$125\\%$",
+        "$20\\%$",
+        "$80\\%$",
+        "$40\\%$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\eta = \\frac{P_u}{P_a} = \\frac{400}{500} = 0,80 = 80\\%$."
+    },
+    {
+      "question": "Dans un appareil réel, le rendement énergétique $\\eta$ vérifie toujours :",
+      "options": [
+        "$\\eta > 1$",
+        "$\\eta = 1$",
+        "$0 < \\eta < 1$",
+        "$\\eta < 0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "En raison des pertes inévitables (chaleur, frottements), $E_u < E_a$, donc $0 < \\eta < 1$ (entre $0\\%$ et $100\\%$)."
+    },
+    {
+      "question": "Sur une facture Senelec, l'ancien index est $1420\\,\\text{kWh}$ et le nouvel index est $1670\\,\\text{kWh}$. Au tarif de $100\\,\\text{FCFA/kWh}$, combien coûte la consommation (hors redevance) ?",
+      "options": [
+        "$16\\,700\\,\\text{FCFA}$",
+        "$25\\,000\\,\\text{FCFA}$",
+        "$30\\,900\\,\\text{FCFA}$",
+        "$2\\,500\\,\\text{FCFA}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$E = 1670 - 1420 = 250\\,\\text{kWh}$. Coût : $250 \\times 100 = 25\\,000\\,\\text{FCFA}$."
+    },
+    {
+      "question": "Une chaîne énergétique comporte deux convertisseurs en série de rendements $\\eta_1 = 80\\%$ et $\\eta_2 = 50\\%$. Quel est le rendement global ?",
+      "options": [
+        "$130\\%$",
+        "$65\\%$",
+        "$40\\%$",
+        "$30\\%$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2 = 0,80 \\times 0,50 = 0,40 = 40\\%$."
     }
   ],
   "fiche_memo": [
-    "L'énergie électrique se calcule par la formule E = P * t ou E = U * I * t.",
-    "1 kWh correspond à l'énergie consommée par un appareil de 1 kW pendant 1 heure.",
-    "La conversion standard est : 1 kWh = 3,6 * 10^6 J.",
-    "L'effet Joule correspond à la conversion de l'énergie électrique en énergie thermique : E_j = R * I^2 * t.",
-    "Le rendement énergétique η est le rapport sans unité entre l'énergie utile et l'énergie reçue : η = E_utile / E_reçue.",
-    "Le rendement est toujours strictement inférieur à 1 (ou 100 %) dans les systèmes réels."
+    "Énergie cinétique : $E_c = \\frac{1}{2} m v^2$ ($m$ en $\\text{kg}$, $v$ en $\\text{m/s}$, $E_c$ en $\\text{J}$). Conversion : $v(\\text{m/s}) = v(\\text{km/h}) / 3,6$.",
+    "Énergie potentielle de pesanteur : $E_p = m \\cdot g \\cdot h$ ($h$ en $\\text{m}$, $g \\approx 10\\,\\text{N/kg}$).",
+    "Énergie mécanique : $E_m = E_c + E_p$. Sans frottements, $E_m$ se conserve.",
+    "Énergie électrique : $E = P \\cdot t = U \\cdot I \\cdot t$ (en $\\text{J}$ si $P$ en $\\text{W}$ et $t$ en $\\text{s}$ ; en $\\text{kWh}$ si $P$ en $\\text{kW}$ et $t$ en $\\text{h}$).",
+    "Conversions indispensables : $1\\,\\text{Wh} = 3600\\,\\text{J}$ et $1\\,\\text{kWh} = 3,6 \\times 10^6\\,\\text{J}$.",
+    "Loi de Joule : $E_J = R \\cdot I^2 \\cdot t$ et puissance dissipée $P_J = R \\cdot I^2 = U^2 / R$.",
+    "Rendement énergétique : $\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$ (toujours inférieur à $1$ ou $100\\%$), avec $E_a = E_u + E_{\\text{perdue}}$.",
+    "Chaîne de convertisseurs en série : $\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2 \\times \\dots$"
   ],
   "lexique": [
     {
-      "terme": "Énergie électrique",
-      "definition": "Énergie fournie par un courant électrique ou consommée par un appareil électrique."
+      "terme": "Énergie cinétique ($E_c$)",
+      "definition": "Énergie que possède un corps du fait de sa vitesse, égale à $\\frac{1}{2} m v^2$."
     },
     {
-      "terme": "Effet Joule",
-      "definition": "Phénomène d'échauffement d'un conducteur ohmique traversé par un courant électrique."
+      "terme": "Énergie potentielle de pesanteur ($E_p$)",
+      "definition": "Énergie que possède un corps du fait de son altitude $h$ par rapport à un niveau de référence, égale à $m g h$."
     },
     {
-      "terme": "Rendement énergétique",
-      "definition": "Rapport entre l'énergie utile restituée par un système et l'énergie totale qui lui est fournie."
+      "terme": "Énergie mécanique ($E_m$)",
+      "definition": "Somme de l'énergie cinétique et de l'énergie potentielle d'un système : $E_m = E_c + E_p$."
+    },
+    {
+      "terme": "Joule (J)",
+      "definition": "Unité légale du Système International pour toute forme d'énergie et de travail."
     },
     {
       "terme": "Kilowattheure (kWh)",
-      "definition": "Unité pratique d'énergie électrique équivalente à un kilowatt de puissance pendant une heure."
+      "definition": "Unité usuelle d'énergie électrique facturée par la Senelec, valant $3,6 \\times 10^6\\,\\text{J}$."
     },
     {
-      "terme": "Puissance nominale",
-      "definition": "Puissance électrique indiquée par le fabricant sur un appareil lorsqu'il fonctionne dans des conditions normales."
+      "terme": "Effet Joule",
+      "definition": "Transformation intégrale de l'énergie électrique en énergie thermique (chaleur) lors du passage du courant dans une résistance."
+    },
+    {
+      "terme": "Convertisseur d’énergie",
+      "definition": "Dispositif qui transforme une forme d'énergie reçue en une autre forme d'énergie utile (moteur, alternateur, panneau solaire, lampe)."
+    },
+    {
+      "terme": "Rendement énergétique ($\\eta$)",
+      "definition": "Rapport sans unité entre l'énergie utile restituée par un système et l'énergie totale absorbée : $\\eta = E_u / E_a$."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mécanique",
+      "front": "Quelle est la formule de l'énergie cinétique et quelles sont les unités SI ?",
+      "back": "$E_c = \\frac{1}{2} m v^2$, avec $m$ en $\\text{kg}$, $v$ en $\\text{m/s}$ et $E_c$ en joules ($\\text{J}$)."
+    },
+    {
+      "tag": "Mécanique",
+      "front": "Que vaut l'énergie mécanique $E_m$ et quand se conserve-t-elle ?",
+      "back": "$E_m = E_c + E_p = \\frac{1}{2} m v^2 + m g h$. Elle se conserve lorsqu'il n'y a aucun frottement."
+    },
+    {
+      "tag": "Électricité",
+      "front": "Comment convertir des $\\text{kWh}$ en joules ($\\text{J}$) ?",
+      "back": "On multiplie par $3,6 \\times 10^6$ car $1\\,\\text{kWh} = 1000\\,\\text{W} \\times 3600\\,\\text{s} = 3,6 \\times 10^6\\,\\text{J}$."
+    },
+    {
+      "tag": "Effet Joule",
+      "front": "Énoncer la loi de Joule et donner deux applications utiles.",
+      "back": "$E_J = R \\cdot I^2 \\cdot t$ (en $\\text{J}$). Applications utiles : fer à repasser, bouilloire électrique, fusible, four électrique."
+    },
+    {
+      "tag": "Rendement",
+      "front": "Comment calcule-t-on le rendement $\\eta$ d'un convertisseur ?",
+      "back": "$\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}$. Il est sans unité (ou en $\\%$) et toujours compris entre $0$ et $1$."
+    },
+    {
+      "tag": "Senelec",
+      "front": "Comment calcule-t-on le coût d'une consommation électrique sur un compteur ?",
+      "back": "On calcule $E = \\text{Index}_{\\text{nouveau}} - \\text{Index}_{\\text{ancien}}$ (en $\\text{kWh}$), puis on multiplie $E$ par le prix unitaire en $\\text{FCFA/kWh}$."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 4 : Physique — Énergie",
-  "resume_court": "Étude quantitative de l'énergie électrique (E = P * t, conversion J et kWh), de l'effet Joule et du calcul du rendement énergétique des systèmes."
+  }
 }

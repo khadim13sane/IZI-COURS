@@ -1,106 +1,161 @@
 {
   "id": "3eme-pc-03-forces",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 3,
   "titre_chapitre": "P3. Forces",
   "duree_heures": 4,
+  "partie": "Partie 2 : Physique — Mécanique",
+  "resume_court": "Modélisation vectorielle des forces, caractéristiques et mesure au dynamomètre, étude du poids ($P = mg$), de la tension, de la réaction et de la poussée d’Archimède, et conditions d’équilibre d’un solide soumis à deux ou trois forces.",
   "objectifs_pedagogiques": [
-    "Modéliser une action mécanique par une force et donner ses quatre caractéristiques.",
-    "Représenter une force par un vecteur à une échelle donnée.",
-    "Énoncer et exploiter la condition d'équilibre d'un solide soumis à deux forces.",
-    "Identifier et caractériser les forces usuelles : poids, tension d'un fil, réaction du support et poussée d'Archimède."
+    "Identifier une action mécanique (de contact ou à distance) et la modéliser par un vecteur force $\\vec{F}$ défini par ses quatre caractéristiques.",
+    "Représenter graphiquement une force à une échelle donnée et mesurer son intensité en newtons ($\\text{N}$) à l’aide d’un dynamomètre.",
+    "Calculer le poids d’un corps ($P = m \\cdot g$), la tension d’un ressort ($T = k \\cdot \\Delta l$) et identifier la réaction d’un support.",
+    "Déterminer l’intensité de la poussée d’Archimède ($P_A = P - P_{\\text{app}} = \\rho \\cdot V_i \\cdot g$) et prévoir si un solide flotte ou coule.",
+    "Énoncer et appliquer les conditions d’équilibre d’un solide soumis à deux forces, puis à trois forces coplanaires non parallèles."
   ],
   "prerequis": [
-    "Notion d'action mécanique (contact et distance)",
-    "Distinction entre masse et poids",
-    "Repérage dans l'espace et notions élémentaires sur les vecteurs"
+    "Notion de masse ($\\text{kg}$), de volume ($\\text{m}^3$, $\\text{L}$) et de masse volumique ($\\rho = m / V$).",
+    "Opérations élémentaires sur les vecteurs du plan (représentation, somme graphique par la règle du parallélogramme ou du polygone).",
+    "Utilisation d’une échelle de proportionnalité en géométrie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l’unité légale d’intensité d’une force dans le Système International ?",
+      "options": [
+        "Le kilogramme ($\\text{kg}$)",
+        "Le newton ($\\text{N}$)",
+        "Le joule ($\\text{J}$)",
+        "Le watt ($\\text{W}$)"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’intensité d’une force se mesure en newtons (symbole $\\text{N}$) à l’aide d’un dynamomètre."
+    },
+    {
+      "question": "Quelle différence fondamentale existe-t-il entre la masse $m$ et le poids $P$ d’un objet ?",
+      "options": [
+        "Ce sont deux noms différents pour exactement la même grandeur",
+        "La masse dépend du lieu alors que le poids est invariable",
+        "La masse (en $\\text{kg}$) est invariable alors que le poids (en $\\text{N}$) est une force qui dépend du lieu",
+        "La masse se mesure au dynamomètre et le poids à la balance"
+      ],
+      "correctIndex": 2,
+      "explanation": "La masse $m$ (mesurée à la balance en $\\text{kg}$) est invariable ; le poids $P = m \\cdot g$ (mesuré au dynamomètre en $\\text{N}$) varie selon l’intensité de la pesanteur $g$."
+    },
+    {
+      "question": "Lorsqu’un solide immobile est posé sur une table horizontale, quelles sont les deux forces principales qui s’exercent sur lui ?",
+      "options": [
+        "Uniquement son poids",
+        "Son poids (vers le bas) et la réaction de la table (vers le haut)",
+        "La poussée d’Archimède et la force magnétique",
+        "Aucune force ne s’exerce sur lui"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le solide est soumis à son poids $\\vec{P}$ (dirigé vers le bas) compensé par la réaction normale $\\vec{R}$ exercée par la table (dirigée vers le haut)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Modéliser une action mécanique par une force",
+      "titre": "1. Notion de force, actions mécaniques et modélisation vectorielle",
       "explication_complete": [
-        "En physique, une action mécanique exercée par un objet A sur un objet B est modélisée par une grandeur physique vectorielle appelée force. On la note généralement par une lettre surmontée d'une flèche, par exemple $\\vec{F}_{A/B}$.",
-        "Une force n'est pas directement visible, mais on observe ses effets sur le corps qui la subit : elle peut modifier son état de mouvement (mise en mouvement, modification de la vitesse, arrêt) ou provoquer sa déformation (élastique ou plastique).",
-        "Les actions mécaniques se classent en deux catégories principales : les actions de contact, où les deux objets se touchent (comme un joueur de football qui frappe un ballon sur un terrain à Dakar), et les actions à distance, où les objets ne sont pas en contact direct (comme l'attraction gravitationnelle ou magnétique)."
+        "En mécanique, on appelle force toute cause capable de mettre un corps en mouvement, de modifier son mouvement (accélération, freinage ou changement de trajectoire : effet dynamique) ou de le déformer ou le maintenir en équilibre (effet statique). Une force modélise toujours une action mécanique exercée par un objet (l’acteur) sur un autre objet (le receveur).",
+        "On classe les actions mécaniques en deux grandes catégories. Les actions de contact nécessitent un contact direct entre l’acteur et le receveur : elles peuvent être localisées en un point (fil qui tire une charge, pointe d’un clou) ou réparties sur une surface (action du vent sur la voile d’une pirogue à Mbour, pression de l’eau sur une coque). Les actions à distance s’exercent sans contact matériel et sont toujours réparties dans tout le volume du corps : c’est le cas du poids (attraction gravitationnelle terrestre), des forces magnétiques (aimant sur du fer) et des forces électriques.",
+        "Une force est une grandeur vectorielle notée $\\vec{F}$ et entièrement définie par quatre caractéristiques : (1) son point d’application (point où la force s’exerce, par exemple le centre de gravité $G$ pour le poids) ; (2) sa direction ou droite d’action (droite suivant laquelle elle agit : verticale, horizontale ou oblique) ; (3) son sens (orientation sur la droite d’action : vers le haut, vers le bas, vers la droite...) ; (4) son intensité (ou norme), notée $F$ (sans flèche), qui est un nombre positif exprimé en newtons ($\\text{N}$) et mesuré à l’aide d’un dynamomètre.",
+        "Pour représenter une force $\\vec{F}$ sur un schéma, on trace un segment fléché ayant pour origine le point d’application, porté par la droite d’action, orienté dans le sens de la force, et dont la longueur $l$ (en $\\text{cm}$) est proportionnelle à son intensité $F$ selon une échelle choisie ou imposée (par exemple $1\\text{ cm} \\leftrightarrow 10\\text{ N}$)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les quatre caractéristiques d'une force",
-          "contenu": "Une force $\\vec{F}$ est caractérisée par : \\n1. Son point d'application : l'endroit précis où la force s'exerce. \\n2. Sa droite d'action (ou ligne d'action) : la direction (horizontale, verticale, inclinée) suivant laquelle la force s'exerce. \\n3. Son sens : l'orientation de l'action (vers le haut, vers le bas, vers la gauche, vers la droite). \\n4. Son intensité (ou norme) : la grandeur de la force, mesurée en newtons ($\\text{N}$) à l'aide d'un dynamomètre."
+          "titre": "Les quatre caractéristiques d’une force $\\vec{F}$",
+          "contenu": "Toute force $\\vec{F}$ est caractérisée par : 1. Point d’application ; 2. Direction (droite d’action) ; 3. Sens ; 4. Intensité $F$ en newtons ($\\text{N}$). Sa représentation graphique utilise une échelle de force : si $1\\text{ cm}$ représente $E$ newtons, la longueur de la flèche vaut $$l = \\frac{F}{E}$$"
         },
         {
           "type": "METHODE",
-          "titre": "Représentation graphique d'une force",
-          "contenu": "Pour représenter une force par un vecteur, on choisit une échelle adaptée (par exemple $1\\text{ cm}$ pour $10\\text{ N}$). Le vecteur a pour origine le point d'application, pour direction la droite d'action, pour sens celui de la force, et pour longueur la valeur de l'intensité divisée par l'échelle."
+          "titre": "Faire le bilan des forces extérieures sur un système",
+          "contenu": "1. Délimiter clairement le système étudié (ex. « le seau d’eau »). 2. Recenser d’abord les forces à distance (en 3ème, presque toujours le poids $\\vec{P}$). 3. Faire le tour complet du système pour repérer tous les objets en contact direct avec lui (fil, support, fluide...) : chaque contact correspond à une force de contact."
         }
       ],
       "formules": [
-        "\\vec{F}",
-        "1\\text{ cm} \\leftrightarrow x\\text{ N}"
+        "F \\text{ en newtons (N)}",
+        "l_{\\text{flèche}} = \\frac{F}{\\text{échelle}}"
       ]
     },
     {
-      "titre": "2. Exemples de forces usuelles",
+      "titre": "2. Forces usuelles : poids, tension et réaction d’un support",
       "explication_complete": [
-        "Parmi les forces rencontrées au quotidien dans notre environnement, certaines jouent un rôle fondamental en mécanique. Le poids d'un corps, noté $\\vec{P}$, est l'action exercée par la Terre sur ce corps. C'est une action à distance, verticale, dirigée vers le centre de la Terre, dont le point d'application est le centre de gravité du corps et dont l'intensité est $P = m \\times g$ (avec $m$ la masse en $\\text{kg}$ et $g$ l'intensité de la pesanteur, environ $9{,}8\\text{ N/kg}$ au Sénégal).",
-        "La tension d'un fil ou d'un ressort, notée $\\vec{T}$, est une force de contact exercée par un fil tendu sur un objet accroché à son extrémité. Sa direction est celle du fil, son sens va de l'objet vers le point d'attache.",
-        "La réaction d'un support, notée $\\vec{R}$, est l'action exercée par une surface (comme une table ou le sol de la classe) sur un objet posé. Si le contact est sans frottement, la réaction est perpendiculaire au plan de contact."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du poids d'un sac de riz",
-          "contenu": "Un sac de riz de la région de la Casamance a une masse $m = 50\\text{ kg}$. Sachant que l'intensité de la pesanteur est $g = 9{,}8\\text{ N/kg}$, calculons son poids $\\mathbf{P}$. \\n\\n**Résolution :** \\nOn applique la formule du poids : \\n$$P = m \\times g$$ \\n$$P = 50\\text{ kg} \\times 9{,}8\\text{ N/kg} = 490\\text{ N}$$ \\nLe poids de ce sac de riz est donc de $490\\text{ N}$.",
-          "conclusion": "Le poids dépend directement de la masse et du lieu (valeur de g)."
-        }
-      ],
-      "formules": [
-        "P = m \\times g"
-      ]
-    },
-    {
-      "titre": "3. Équilibre d’un solide soumis à deux forces",
-      "explication_complete": [
-        "Un solide est en équilibre lorsqu'il reste au repos ou poursuit un mouvement de translation rectiligne uniforme dans un référentiel galiléen. L'étude de l'équilibre des solides soumis à l'action de deux forces est un cas fondamental en physique.",
-        "Imaginons un casier de pêche suspendu à un fil vertical ou une bille immobile sur une table horizontale plane. Dans ces situations, le solide est soumis à deux forces distinctes.",
-        "L'expérience montre que pour qu'un tel solide soit en équilibre, les deux forces doivent nécessairement posséder certaines propriétés vectorielles très strictes."
+        "Le poids d’un corps, noté $\\vec{P}$, est la force d’attraction gravitationnelle exercée par la Terre sur ce corps. Ses quatre caractéristiques sont toujours les suivantes : point d’application au centre de gravité $G$ du corps ; direction verticale (donnée par le fil à plomb) ; sens du haut vers le bas (vers le centre de la Terre) ; intensité proportionnelle à la masse $m$ du corps selon la relation $P = m \\cdot g$, où $m$ s’exprime en kilogrammes ($\\text{kg}$) et $g$ est l’intensité de la pesanteur en newtons par kilogramme ($\\text{N/kg}$, soit environ $9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$ au Sénégal).",
+        "Il ne faut jamais confondre la masse et le poids. La masse $m$ mesure la quantité de matière d’un objet : elle est invariable quel que soit le lieu (sur Terre ou sur la Lune) et se mesure avec une balance en kilogrammes. Le poids $P$ est une force qui dépend de l’astre et de l’altitude : sur la Lune, où $g_L \\approx 1,6\\text{ N/kg}$, un objet garde la même masse mais son poids est environ six fois plus faible que sur Terre.",
+        "La tension d’un fil ou d’un ressort, notée $\\vec{T}$, est la force de contact exercée par le fil (tendu) ou le ressort sur le solide qui y est attaché. Son point d’application est le point d’attache $A$, sa direction est celle du fil ou de l’axe du ressort, et son sens est toujours dirigé vers le fil ou le ressort (le fil tire le solide). Pour un ressort à spires non jointives dans son domaine élastique, l’intensité de la tension est proportionnelle à son allongement $\\Delta l = l - l_0$ : $T = k \\cdot \\Delta l$, où $k$ est la constante de raideur du ressort en $\\text{N/m}$ (ou $\\text{N/cm}$).",
+        "La réaction d’un support (table, sol, plan incliné), notée $\\vec{R}$, est la force de contact répartie exercée par le support qui empêche le solide de s’enfoncer. En l’absence de frottement (contact lisse), la réaction $\\vec{R}$ est perpendiculaire au support et dirigée vers le solide : on parle de réaction normale. En présence de frottements, $\\vec{R}$ est inclinée en sens opposé au mouvement (ou à la tendance au mouvement) et se décompose en une composante normale $\\vec{R}_N$ et une force de frottement $\\vec{f}$ parallèle au support."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Condition d'équilibre d'un solide soumis à deux forces",
-          "contenu": "Si un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ est en équilibre, alors ces deux forces ont : \\n1. La même droite d'action (opposées le long de la même ligne). \\n2. Des sens contraires. \\n3. La même intensité : $F_1 = F_2$. \\n\\nVectoriellement, cette condition s'écrit : \\n$$\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$$"
+          "titre": "Formules du poids et de la tension d’un ressort",
+          "contenu": "Poids d’un corps : $$P = m \\cdot g$$ avec $P$ en $\\text{N}$, $m$ en $\\text{kg}$ et $g$ en $\\text{N/kg}$ ($g \\approx 9,8\\text{ N/kg}$ ou $10\\text{ N/kg}$). Tension d’un ressort de raideur $k$ : $$T = k \\cdot (l - l_0) = k \\cdot \\Delta l$$ avec $k$ en $\\text{N/m}$ et $\\Delta l$ en $\\text{m}$."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Allongement d’un ressort portant une masse marquée",
+          "contenu": "Un ressort de longueur à vide $l_0 = 15\\text{ cm}$ et de raideur $k = 50\\text{ N/m}$ soutient verticalement un solide de masse $m = 400\\text{ g}$ ($g = 10\\text{ N/kg}$). Calculer la longueur finale $l$ du ressort à l’équilibre.",
+          "conclusion": "1. Conversion : $m = 400\\text{ g} = 0,4\\text{ kg}$. Poids : $P = m \\cdot g = 0,4 \\times 10 = 4\\text{ N}$. 2. À l’équilibre, $T = P = 4\\text{ N}$. 3. Allongement : $\\Delta l = \\frac{T}{k} = \\frac{4}{50} = 0,08\\text{ m} = 8\\text{ cm}$. 4. Longueur finale : $l = l_0 + \\Delta l = 15 + 8 = 23\\text{ cm}$."
+        }
+      ],
+      "formules": [
+        "P = m \\cdot g",
+        "T = k \\cdot \\Delta l = k \\cdot (l - l_0)"
+      ]
+    },
+    {
+      "titre": "3. La poussée d’Archimède dans les fluides",
+      "explication_complete": [
+        "Tout corps plongé (partiellement ou totalement) dans un fluide au repos (liquide comme l’eau, l’huile, l’alcool, ou gaz comme l’air) subit de la part de ce fluide une force verticale dirigée vers le haut appelée poussée d’Archimède, notée $\\vec{P}_A$ (ou $\\vec{F}_A$). C’est cette force qui explique pourquoi un navire en acier flotte au port de Dakar, pourquoi un seau rempli d’eau semble plus léger tant qu’il reste immergé dans un puits, ou pourquoi une montgolfière s’élève dans l’air.",
+        "D’après le principe d’Archimède, l’intensité de la poussée d’Archimède est égale au poids du volume de fluide déplacé par le corps. Elle s’exprime par la relation fondamentale : $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$, où $\\rho_{\\text{fluide}}$ est la masse volumique du fluide (en $\\text{kg/m}^3$), $V_i$ est le volume immergé du solide (en $\\text{m}^3$) et $g$ est l’intensité de la pesanteur (en $\\text{N/kg}$). Le point d’application de $\\vec{P}_A$ est le centre de poussée $C$ (centre géométrique de la partie immergée), sa direction est verticale et son sens est du bas vers le haut.",
+        "Expérimentalement, pour mesurer la poussée d’Archimède sur un solide totalement immergé, on mesure d’abord son poids réel $P$ dans l’air à l’aide d’un dynamomètre, puis on immerge le solide dans le liquide tout en le laissant suspendu au dynamomètre : celui-ci indique alors une valeur plus petite appelée poids apparent, noté $P_{\\text{app}}$. La poussée d’Archimède est simplement égale à la différence : $P_A = P - P_{\\text{app}}$.",
+        "La comparaison entre le poids réel $P = \\rho_s \\cdot V \\cdot g$ d’un solide homogène et la poussée d’Archimède maximale $P_{A,\\max} = \\rho_f \\cdot V \\cdot g$ permet de prévoir son comportement dans le liquide. Si $\\rho_s > \\rho_f$ (donc $P > P_{A,\\max}$), le solide coule au fond du récipient. Si $\\rho_s = \\rho_f$, le solide reste en équilibre entre deux eaux. Si $\\rho_s < \\rho_f$, le solide remonte à la surface et flotte en équilibre partiellement immergé : à la flottaison, le poids est exactement compensé par la poussée d’Archimède ($P = P_A$), ce qui donne $\\frac{V_i}{V} = \\frac{\\rho_s}{\\rho_f}$."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Expressions de la poussée d’Archimède",
+          "contenu": "1. Formule théorique : $$P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$$ avec $\\rho_{\\text{fluide}}$ en $\\text{kg/m}^3$, $V_i$ (volume immergé) en $\\text{m}^3$ et $g$ en $\\text{N/kg}$. 2. Formule expérimentale (dynamomètre) : $$P_A = P - P_{\\text{app}}$$ 3. Pour un corps flottant librement à la surface : $P_A = P$."
         },
         {
           "type": "ATTENTION",
-          "titre": "Erreurs fréquentes sur l'équilibre",
-          "contenu": "Ne pas confondre 'même droite d'action' et 'même point d'application'. Les deux forces agissent sur le même solide mais n'ont pas forcément le même point d'application."
+          "titre": "Conversions des volumes et masses volumiques",
+          "contenu": "Rappels indispensables au BFEM : $1\\text{ m}^3 = 1000\\text{ L} = 1000\\text{ dm}^3 = 10^6\\text{ cm}^3$. Donc $1\\text{ L} = 10^{-3}\\text{ m}^3$ et $1\\text{ cm}^3 = 10^{-6}\\text{ m}^3$. Pour l’eau douce, $\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3 = 1\\text{ kg/L} = 1\\text{ g/cm}^3$. Vérifier que $\\rho$ et $V_i$ utilisent des unités cohérentes !"
         }
       ],
       "formules": [
-        "\\vec{F}_1 + \\vec{F}_2 = \\vec{0}",
-        "F_1 = F_2"
+        "P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g",
+        "P_A = P - P_{\\text{app}}",
+        "\\text{Flottaison : } P_A = P \\implies \\frac{V_i}{V} = \\frac{\\rho_{\\text{solide}}}{\\rho_{\\text{fluide}}}"
       ]
     },
     {
-      "titre": "4. Poussée d'Archimède",
+      "titre": "4. Équilibre d’un solide soumis à deux ou trois forces",
       "explication_complete": [
-        "La poussée d'Archimède, notée $\\vec{\\Pi}$ ou $\\vec{F}_{a}$, est une force verticale, dirigée vers le haut, exercée par un fluide (liquide ou gaz) sur un objet immergé en tout ou en partie.",
-        "Cette force trouve son origine dans la différence de pression exercée par le fluide entre la partie inférieure et la partie supérieure de l'objet immergé. C'est grâce à cette poussée que les pirogues traditionnelles flottent sur les fleuves Sénégal et Casamance, ou que les navires naviguent dans le port autonome de Dakar.",
-        "L'intensité de la poussée d'Archimède est égale au poids du volume de fluide déplacé par l'objet immergé."
+        "Un solide est en équilibre (par rapport à un référentiel terrestre) lorsqu’il reste immobile au cours du temps. L’étude des conditions d’équilibre permet de déterminer graphiquement ou par le calcul les caractéristiques d’une force inconnue (comme une tension de câble ou une réaction de support).",
+        "Condition d’équilibre d’un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ : un solide soumis uniquement à deux forces est en équilibre si et seulement si ces deux forces ont : (1) la même droite d’action (même direction) ; (2) des sens opposés ; (3) la même intensité ($F_1 = F_2$). Ces trois conditions se résument par l’équation vectorielle $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$, soit $\\vec{F}_1 = -\\vec{F}_2$. C’est le cas d’un lustre suspendu à un fil vertical ($\\vec{P} + \\vec{T} = \\vec{0}$) ou d’une caisse posée sur un sol horizontal ($\\vec{P} + \\vec{R} = \\vec{0}$).",
+        "Condition d’équilibre d’un solide soumis à trois forces non parallèles $\\vec{F}_1$, $\\vec{F}_2$ et $\\vec{F}_3$ : un solide soumis à trois forces non parallèles est en équilibre si et seulement si : (1) les trois forces sont coplanaires (situées dans un même plan) ; (2) leurs droites d’action sont concourantes en un même point $I$ ; (3) la somme vectorielle des trois forces est nulle : $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$.",
+        "Géométriquement, la relation $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ signifie que lorsqu’on trace les trois vecteurs forces bout à bout à la même échelle, ils forment un triangle fermé (appelé dynamique des forces ou polygone fermé). On peut aussi utiliser la méthode de la résultante : la somme de deux forces $\\vec{F}_1 + \\vec{F}_2$ (construite par la règle du parallélogramme) est directement opposée à la troisième force $\\vec{F}_3$, soit $\\vec{F}_1 + \\vec{F}_2 = -\\vec{F}_3$. En classe de 3ème, cette méthode graphique (ou trigonométrique dans un triangle rectangle) est un grand classique du BFEM."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Expression de la poussée d'Archimède",
-          "contenu": "L'intensité de la poussée d'Archimède est donnée par la relation : \\n$$\\Pi = \\rho_{\\text{fluide}} \\times V_{\\text{immerge}} \\times g$$ \\nOù : \\n- $\\rho_{\\text{fluide}}$ est la masse volumique du fluide (en $\\text{kg/m}^3$). \\n- $V_{\\text{immerge}}$ est le volume de la partie immergée du corps (en $\\text{m}^3$). \\n- $g$ est l'intensité de la pesanteur (en $\\text{N/kg}$)."
+          "titre": "Conditions d’équilibre (2 forces et 3 forces)",
+          "contenu": "Deux forces : même droite d’action, sens opposés, même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$). Trois forces non parallèles : coplanaires, droites d’action concourantes en un point $I$, et somme vectorielle nulle ($\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$, dynamique triangulaire fermé)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Résoudre un problème d’équilibre à 3 forces au BFEM",
+          "contenu": "1. Faire le bilan des 3 forces appliquées au solide (souvent $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$). 2. Repérer la force entièrement connue (en général le poids $\\vec{P}$) et les directions connues des deux autres. 3. Tracer $\\vec{P}$ à l’échelle, puis fermer le triangle dynamique en traçant par l’origine et l’extrémité de $\\vec{P}$ deux droites parallèles aux directions de $\\vec{T}$ et $\\vec{R}$. 4. Mesurer les côtés du triangle et reconvertir en newtons (ou utiliser $\\sin$, $\\cos$, $\\tan$ si le triangle est rectangle)."
         }
       ],
       "formules": [
-        "\\Pi = \\rho_{\\text{fluide}} \\cdot V_{\\text{immerge}} \\cdot g"
+        "\\vec{F}_1 + \\vec{F}_2 = \\vec{0} \\implies F_1 = F_2",
+        "\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}"
       ]
     }
   ],
@@ -108,160 +163,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Caractérisation et représentation d'une force",
-      "enonce": "Un câble métallique soutient une lanterne suspendue dans une salle de classe à Saint-Louis. La tension exercée par le câble sur la lanterne vaut $T = 30\\text{ N}$. La direction est verticale et le sens est dirigé vers le haut. 1. Donner les quatre caractéristiques de cette force. 2. Représenter cette force en utilisant l'échelle $1\\text{ cm}$ pour $10\\text{ N}$.",
+      "titre": "Poids d’un sac de riz sur Terre et sur la Lune",
+      "enonce": "Un commerçant du marché Tilène à Dakar soulève un sac de riz brisé de masse $m = 50\\text{ kg}$. On donne l’intensité de la pesanteur à Dakar $g_T = 9,8\\text{ N/kg}$ et sur la Lune $g_L = 1,6\\text{ N/kg}$. 1. Donner les quatre caractéristiques du poids $\\vec{P}$ de ce sac de riz à Dakar. 2. Calculer son intensité $P_T$ à Dakar. 3. Quelle serait la longueur de la flèche représentant $\\vec{P}$ à l’échelle $1\\text{ cm}$ pour $100\\text{ N}$ ? 4. Si ce sac était transporté sur la Lune, que deviendraient sa masse et son poids $P_L$ ?",
       "corrige_etapes": [
-        "1. Identification des caractéristiques : Point d'application : point de contact entre le câble et la lanterne. Droite d'action : verticale. Sens : vers le haut. Intensité : $30\\text{ N}$.",
-        "2. Calcul de la longueur du vecteur : Avec l'échelle $1\\text{ cm} \\leftrightarrow 10\\text{ N}$, la longueur du vecteur représentant $30\\text{ N}$ est $L = \\frac{30}{10} = 3\\text{ cm}$.",
-        "3. Tracé : On trace un segment orienté vertical vers le haut de $3\\text{ cm}$ de long à partir du point d'attache."
+        "1. Caractéristiques du poids $\\vec{P}$ : point d’application = centre de gravité $G$ du sac ; direction = verticale ; sens = du haut vers le bas ; intensité = $P_T = 490\\text{ N}$.",
+        "2. Calcul de l’intensité à Dakar : $P_T = m \\cdot g_T = 50 \\times 9,8 = 490\\text{ N}$.",
+        "3. Longueur du vecteur à l’échelle $1\\text{ cm} \\leftrightarrow 100\\text{ N}$ : $l = \\frac{490}{100} = 4,9\\text{ cm}$.",
+        "4. Sur la Lune, la masse est une grandeur invariable : elle reste égale à $m = 50\\text{ kg}$. En revanche, le poids devient $P_L = m \\cdot g_L = 50 \\times 1,6 = 80\\text{ N}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma montrant un point d'accroche avec un vecteur vertical orienté vers le haut, longueur 3 cm."
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Poids d'un objet et masse",
-      "enonce": "Sur un marché de Thiès, un vendeur utilise une balance pour peser un régime de bananes de masse $m = 12\\text{ kg}$. On prend $g = 9{,}8\\text{ N/kg}$. 1. Calculer l'intensité du poids de ce régime de bananes. 2. Quelles sont les caractéristiques de ce poids ?",
+      "titre": "Étalonnage d’un ressort et équilibre à deux forces",
+      "enonce": "Un ressort vertical a une longueur à vide $l_0 = 12\\text{ cm}$. Lorsqu’on accroche à son extrémité inférieure une boule métallique de masse $m = 250\\text{ g}$, il s’allonge et sa longueur à l’équilibre devient $l = 17\\text{ cm}$. On prend $g = 10\\text{ N/kg}$. 1. Faire le bilan des deux forces exercées sur la boule à l’équilibre. 2. Écrire la condition d’équilibre et en déduire l’intensité de la tension $T$ du ressort. 3. Calculer la constante de raideur $k$ du ressort en $\\text{N/m}$. 4. Quelle serait la longueur $l'$ du ressort si l’on remplaçait la boule par une masse de $400\\text{ g}$ ?",
       "corrige_etapes": [
-        "1. Calcul du poids : $P = m \\times g = 12 \\times 9{,}8 = 117{,}6\\text{ N}$.",
-        "2. Caractéristiques du poids : Point d'application : centre de gravité du régime. Droite d'action : verticale (passant par le centre de la Terre). Sens : vers le bas. Intensité : $117{,}6\\text{ N}$."
+        "1. La boule est soumise à deux forces : son poids $\\vec{P}$ (force à distance, verticale vers le bas) et la tension $\\vec{T}$ du ressort (force de contact, verticale vers le haut).",
+        "2. Condition d’équilibre à deux forces : $\\vec{P} + \\vec{T} = \\vec{0}$, donc $T = P$. Calcul de $P$ : $m = 250\\text{ g} = 0,25\\text{ kg}$, d’où $T = P = 0,25 \\times 10 = 2,5\\text{ N}$.",
+        "3. Allongement : $\\Delta l = l - l_0 = 17 - 12 = 5\\text{ cm} = 0,05\\text{ m}$. Raideur : $k = \\frac{T}{\\Delta l} = \\frac{2,5}{0,05} = 50\\text{ N/m}$.",
+        "4. Pour $m' = 400\\text{ g} = 0,4\\text{ kg}$, on a $T' = P' = 0,4 \\times 10 = 4\\text{ N}$. Le nouvel allongement vaut $\\Delta l' = \\frac{T'}{k} = \\frac{4}{50} = 0,08\\text{ m} = 8\\text{ cm}$. La nouvelle longueur est $l' = l_0 + \\Delta l' = 12 + 8 = 20\\text{ cm}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Équilibre d'une bille sur un plan",
-      "enonce": "Une bille en acier de masse $m = 200\\text{ g}$ est posée sur une table horizontale parfaitement lisse. Elle est immobile. On prend $g = 10\\text{ N/kg}$. 1. Identifier les forces qui s'exercent sur la bille. 2. Écrire la condition d'équilibre de la bille. 3. Calculer l'intensité de chacune de ces forces.",
+      "titre": "Poussée d’Archimède et identification d’un métal",
+      "enonce": "Un cylindre métallique homogène suspendu à un dynamomètre indique $P = 5,4\\text{ N}$ dans l’air. Lorsqu’on l’immerge totalement dans l’eau douce ($\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$), le dynamomètre n’indique plus que $P_{\\text{app}} = 3,4\\text{ N}$. On prend $g = 10\\text{ N/kg}$. 1. Calculer l’intensité de la poussée d’Archimède $P_A$ subie par le cylindre. 2. En déduire le volume $V$ du cylindre en $\\text{m}^3$ puis en $\\text{cm}^3$. 3. Calculer la masse $m$ puis la masse volumique $\\rho$ de ce métal en $\\text{kg/m}^3$ et en $\\text{g/cm}^3$. 4. Sachant que $\\rho_{\\text{aluminium}} = 2700\\text{ kg/m}^3$ et $\\rho_{\\text{fer}} = 7800\\text{ kg/m}^3$, identifier ce métal.",
       "corrige_etapes": [
-        "1. Les forces s'exerçant sur la bille sont : son poids $\\vec{P}$ et la réaction de la table $\\vec{R}$.",
-        "2. La bille étant en équilibre sous l'action de deux forces, on a : $\\vec{P} + \\vec{R} = \\vec{0}$, ce qui implique $P = R$ et des directions opposées sur la même verticale.",
-        "3. Calcul du poids : $P = m \\times g = 0{,}2\\text{ kg} \\times 10\\text{ N/kg} = 2\\text{ N}$. Par conséquent, $R = P = 2\\text{ N}$."
+        "1. Poussée d’Archimède : $P_A = P - P_{\\text{app}} = 5,4 - 3,4 = 2,0\\text{ N}$.",
+        "2. Comme le cylindre est totalement immergé ($V_i = V$), on a $P_A = \\rho_{\\text{eau}} \\cdot V \\cdot g$, d’où $V = \\frac{P_A}{\\rho_{\\text{eau}} \\cdot g} = \\frac{2,0}{1000 \\times 10} = 2,0 \\times 10^{-4}\\text{ m}^3$.",
+        "Conversion en $\\text{cm}^3$ : $V = 2,0 \\times 10^{-4} \\times 10^6 = 200\\text{ cm}^3$.",
+        "3. Masse du cylindre : $m = \\frac{P}{g} = \\frac{5,4}{10} = 0,54\\text{ kg} = 540\\text{ g}$. Masse volumique : $\\rho = \\frac{m}{V} = \\frac{0,54}{2,0 \\times 10^{-4}} = 2700\\text{ kg/m}^3 = 2,7\\text{ g/cm}^3$.",
+        "4. Cette masse volumique correspond exactement à celle de l’aluminium : le cylindre est en aluminium."
       ],
-      "necessite_schema": true,
-      "description_schema": "Bille posée sur une table plane avec un vecteur poids vers le bas et un vecteur réaction vers le haut."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Flottaison d'un corps et poussée d'Archimède",
-      "enonce": "Un morceau de bois cubique de volume $V = 0{,}002\\text{ m}^3$ flotte sur l'eau douce d'un bassin. La masse volumique de l'eau est $\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$ et $g = 10\\text{ N/kg}$. Le cube est entièrement immergé par une force extérieure ou flotte partiellement en équilibre. Supposons ici que le volume immergé est $V_{\\text{immerge}} = 0{,}0015\\text{ m}^3$. 1. Calculer l'intensité de la poussée d'Archimède s'exerçant sur ce bloc de bois. 2. Sachant que le bloc est en équilibre, quelle est la valeur de son poids ?",
+      "type": "Approfondissement",
+      "titre": "Flottaison d’un bloc de bois sur le fleuve Sénégal",
+      "enonce": "Un bloc parallélépipédique de bois sec de volume total $V = 40\\text{ dm}^3$ et de masse volumique $\\rho_b = 650\\text{ kg/m}^3$ est posé délicatement à la surface de l’eau douce du fleuve Sénégal ($\\rho_e = 1000\\text{ kg/m}^3$, $g = 10\\text{ N/kg}$). 1. Justifier sans calcul que ce bloc flotte. 2. Calculer la masse $m$ et le poids $P$ du bloc de bois. 3. Quelle est l’intensité de la poussée d’Archimède $P_A$ à l’équilibre de flottaison ? 4. Calculer le volume immergé $V_i$ (en $\\text{dm}^3$) et le pourcentage du volume du bloc qui dépasse au-dessus de l’eau (volume émergé).",
       "corrige_etapes": [
-        "1. Application de la formule de la poussée d'Archimède : $\\Pi = \\rho_{\\text{eau}} \\times V_{\\text{immerge}} \\times g$.",
-        "A.N. : $\\Pi = 1000 \\times 0{,}0015 \\times 10 = 15\\text{ N}$.",
-        "2. Le bloc de bois flotte en équilibre sous l'action de deux forces verticales : son poids $\\vec{P}$ vers le bas et la poussée d'Archimède $\\vec{\\Pi}$ vers le haut. Donc $\\vec{P} + \\vec{\\Pi} = \\vec{0}$, soit $P = \\Pi = 15\\text{ N}$."
+        "1. Comme la masse volumique du bois est inférieure à celle de l’eau ($\\rho_b = 650\\text{ kg/m}^3 < \\rho_e = 1000\\text{ kg/m}^3$), le bloc de bois flotte à la surface de l’eau.",
+        "2. Conversion : $V = 40\\text{ dm}^3 = 0,040\\text{ m}^3$. Masse : $m = \\rho_b \\cdot V = 650 \\times 0,040 = 26\\text{ kg}$. Poids : $P = m \\cdot g = 26 \\times 10 = 260\\text{ N}$.",
+        "3. Le bloc flottant librement est en équilibre sous l’action de deux forces ($\\vec{P}$ et $\\vec{P}_A$) : donc $\\vec{P} + \\vec{P}_A = \\vec{0}$, soit $P_A = P = 260\\text{ N}$.",
+        "4. Volume immergé : $V_i = \\frac{P_A}{\\rho_e \\cdot g} = \\frac{260}{1000 \\times 10} = 0,026\\text{ m}^3 = 26\\text{ dm}^3$ (soit $65\\%$ du volume total). Le volume émergé vaut $V_e = V - V_i = 40 - 26 = 14\\text{ dm}^3$, soit $\\frac{14}{40} \\times 100 = 35\\%$ du volume total."
       ],
-      "necessite_schema": true,
-      "description_schema": "Cube partiellement immergé dans un liquide avec vecteur poids vers le bas et poussée d'Archimède vers le haut."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Équilibre d’un chariot sur un plan incliné lisse",
+      "enonce": "Sur un chantier de construction à Diamniadio, un chariot de masse $m = 40\\text{ kg}$ est maintenu immobile sur une rampe parfaitement lisse (frottements négligeables) inclinée d’un angle $\\alpha = 30^{\\circ}$ par rapport à l’horizontale, grâce à un câble tendu parallèlement à la rampe. On prend $g = 10\\text{ N/kg}$, $\\sin 30^{\\circ} = 0,5$ et $\\cos 30^{\\circ} \\approx 0,866$. 1. Faire le bilan des trois forces extérieures qui s’exercent sur le chariot et préciser leur direction. 2. Calculer l’intensité du poids $P$ du chariot. 3. Écrire la condition vectorielle d’équilibre du chariot et justifier que le dynamique des trois forces forme un triangle rectangle. 4. Déterminer par le calcul (trigonométrie dans le triangle rectangle) l’intensité de la tension $T$ du câble et celle de la réaction normale $R$ de la rampe.",
+      "corrige_etapes": [
+        "1. Bilan des trois forces : le poids $\\vec{P}$ (vertical, vers le bas), la tension $\\vec{T}$ du câble (parallèle à la rampe, vers le haut) et la réaction normale $\\vec{R}$ de la rampe (perpendiculaire à la rampe, vers le haut car il n’y a pas de frottement).",
+        "2. Intensité du poids : $P = m \\cdot g = 40 \\times 10 = 400\\text{ N}$.",
+        "3. Condition d’équilibre à trois forces non parallèles : $\\vec{P} + \\vec{T} + \\vec{R} = \\vec{0}$ (forces coplanaires et concourantes). Comme $\\vec{T}$ est parallèle à la rampe et $\\vec{R}$ est perpendiculaire à la rampe, les directions de $\\vec{T}$ et $\\vec{R}$ sont perpendiculaires entre elles : le triangle dynamique fermé formé par $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$ est donc rectangle (d’hypoténuse $P$), et l’angle entre la verticale ($\\vec{P}$) et la normale ($\\vec{R}$) vaut $\\alpha = 30^{\\circ}$.",
+        "4. Calcul de $T$ et $R$ dans ce triangle rectangle : $T = P \\cdot \\sin \\alpha = 400 \\times 0,5 = 200\\text{ N}$ ; $R = P \\cdot \\cos \\alpha = 400 \\times 0,866 = 346,4\\text{ N}$.",
+        "Vérification par Pythagore : $\\sqrt{T^2 + R^2} = \\sqrt{200^2 + 346,4^2} \\approx \\sqrt{40000 + 120000} = 400\\text{ N} = P$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Solide immergé et poussée d’Archimède dans deux liquides",
+      "enonce": "Une boule pleine en acier de masse $m = 1,56\\text{ kg}$ et de masse volumique $\\rho_a = 7800\\text{ kg/m}^3$ est suspendue à un dynamomètre. On prend $g = 10\\text{ N/kg}$. 1. Calculer le poids réel $P$ de la boule dans l’air et son volume $V$ en $\\text{m}^3$ puis en $\\text{cm}^3$. 2. On immerge entièrement la boule dans l’eau douce ($\\rho_{\\text{eau}} = 1000\\text{ kg/m}^3$). Calculer la poussée d’Archimède $P_{A1}$ et l’indication $P_{\\text{app1}}$ du dynamomètre. 3. On immerge ensuite la même boule entièrement dans l’eau de mer du port de Dakar dont le dynamomètre indique alors $P_{\\text{app2}} = 13,54\\text{ N}$. Calculer la nouvelle poussée d’Archimède $P_{A2}$ et en déduire la masse volumique $\\rho_{\\text{mer}}$ de cette eau de mer en $\\text{kg/m}^3$. 4. Pourquoi un nageur flotte-t-il plus facilement dans l’eau de mer (et encore plus dans le Lac Rose) que dans l’eau douce ?",
+      "corrige_etapes": [
+        "1. Poids réel : $P = m \\cdot g = 1,56 \\times 10 = 15,6\\text{ N}$. Volume : $V = \\frac{m}{\\rho_a} = \\frac{1,56}{7800} = 2,0 \\times 10^{-4}\\text{ m}^3 = 200\\text{ cm}^3$.",
+        "2. Dans l’eau douce : $P_{A1} = \\rho_{\\text{eau}} \\cdot V \\cdot g = 1000 \\times 2,0 \\times 10^{-4} \\times 10 = 2,0\\text{ N}$. Indication du dynamomètre : $P_{\\text{app1}} = P - P_{A1} = 15,6 - 2,0 = 13,6\\text{ N}$.",
+        "3. Dans l’eau de mer : $P_{A2} = P - P_{\\text{app2}} = 15,6 - 13,54 = 2,06\\text{ N}$. Or $P_{A2} = \\rho_{\\text{mer}} \\cdot V \\cdot g$, donc $\\rho_{\\text{mer}} = \\frac{P_{A2}}{V \\cdot g} = \\frac{2,06}{2,0 \\times 10^{-4} \\times 10} = 1030\\text{ kg/m}^3$.",
+        "4. L’eau salée (eau de mer ou eau très salée du Lac Rose) a une masse volumique $\\rho$ supérieure à celle de l’eau douce. Pour un même volume immergé, la poussée d’Archimède $P_A = \\rho \\cdot V_i \\cdot g$ est donc plus grande, ce qui facilite la flottaison."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qui caractérise une action mécanique ?",
+      "question": "Combien de caractéristiques définissent entièrement une force $\\vec{F}$ ?",
       "options": [
-        "Une vitesse constante",
-        "Une force modélisant cette action",
-        "Une masse en mouvement",
-        "Une température élevée"
+        "Deux (direction et intensité)",
+        "Trois (direction, sens et intensité)",
+        "Quatre (point d’application, direction, sens et intensité)",
+        "Cinq (point, direction, sens, masse et volume)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une force est définie par 4 caractéristiques : son point d’application, sa direction (droite d’action), son sens et son intensité en newtons."
+    },
+    {
+      "question": "Quel appareil sert à mesurer l’intensité d’une force ?",
+      "options": [
+        "Une balance de Roberval",
+        "Un dynamomètre",
+        "Un ampèremètre",
+        "Un thermomètre"
       ],
       "correctIndex": 1,
-      "explanation": "Une action mécanique est modélisée par une grandeur vectorielle appelée force."
+      "explanation": "Le dynamomètre mesure l’intensité d’une force en newtons ($\\text{N}$)."
     },
     {
-      "question": "Combien de caractéristiques possède une force ?",
+      "question": "Quelle force est une action mécanique à distance ?",
       "options": [
-        "2",
-        "3",
-        "4",
-        "5"
+        "La tension d’un fil",
+        "La réaction d’une table",
+        "Le poids d’un corps",
+        "La force de frottement d’un pneu"
       ],
       "correctIndex": 2,
-      "explanation": "Une force possède 4 caractéristiques : point d'application, droite d'action, sens et intensité."
+      "explanation": "Le poids est une force d’attraction gravitationnelle qui s’exerce à distance, sans contact matériel."
     },
     {
-      "question": "Quelle est l'unité légale de l'intensité d'une force dans le système international ?",
+      "question": "Quel est le poids d’un élève de masse $m = 52\\text{ kg}$ dans un lieu où $g = 10\\text{ N/kg}$ ?",
       "options": [
-        "Le kilogramme (kg)",
-        "Le joule (J)",
-        "Le newton (N)",
-        "Le mètre par seconde (m/s)"
+        "$5,2\\text{ N}$",
+        "$52\\text{ N}$",
+        "$520\\text{ N}$",
+        "$5200\\text{ N}$"
       ],
       "correctIndex": 2,
-      "explanation": "L'intensité d'une force se mesure en newtons (N)."
+      "explanation": "$P = m \\cdot g = 52 \\times 10 = 520\\text{ N}$."
     },
     {
-      "question": "Quelle est la relation correcte entre le poids P et la masse m ?",
+      "question": "Un ressort de raideur $k = 40\\text{ N/m}$ s’allonge de $\\Delta l = 10\\text{ cm}$. Quelle est l’intensité de sa tension $T$ ?",
       "options": [
-        "P = m + g",
-        "P = m / g",
-        "P = g / m",
-        "P = m * g"
+        "$400\\text{ N}$",
+        "$4\\text{ N}$",
+        "$0,4\\text{ N}$",
+        "$40\\text{ N}$"
       ],
-      "correctIndex": 3,
-      "explanation": "Le poids est égal au produit de la masse par l'intensité de la pesanteur : P = m * g."
+      "correctIndex": 1,
+      "explanation": "On convertit $\\Delta l = 10\\text{ cm} = 0,10\\text{ m}$, puis $T = k \\cdot \\Delta l = 40 \\times 0,10 = 4\\text{ N}$."
     },
     {
-      "question": "Quelle est la condition d'équilibre d'un solide soumis à deux forces F1 et F2 ?",
+      "question": "Quel est le sens de la poussée d’Archimède exercée par un liquide sur un objet immergé ?",
       "options": [
-        "F1 + F2 = 0 (en vecteur)",
-        "F1 = 2 * F2",
-        "F1 et F2 ont le même sens",
-        "F1 - F2 = 1"
+        "Verticale, du haut vers le bas",
+        "Verticale, du bas vers le haut",
+        "Horizontale, vers la droite",
+        "Oblique vers le fond du récipient"
       ],
-      "correctIndex": 0,
-      "explanation": "La somme vectorielle des deux forces doit être nulle : F1 + F2 = 0."
+      "correctIndex": 1,
+      "explanation": "La poussée d’Archimède est toujours verticale et dirigée du bas vers le haut."
     },
     {
-      "question": "Vers où est dirigée la poussée d'Archimède exercée par un fluide sur un objet immergé ?",
+      "question": "Un objet pèse $8\\text{ N}$ dans l’air et son poids apparent dans l’eau est de $5,5\\text{ N}$. Que vaut la poussée d’Archimède ?",
       "options": [
-        "Vers le bas",
-        "Horizontalement vers la droite",
-        "Vers le haut",
-        "Dans le sens du courant"
+        "$13,5\\text{ N}$",
+        "$2,5\\text{ N}$",
+        "$5,5\\text{ N}$",
+        "$44\\text{ N}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P_A = P - P_{\\text{app}} = 8 - 5,5 = 2,5\\text{ N}$."
+    },
+    {
+      "question": "Quelle est la poussée d’Archimède subie par un objet de volume $V = 2\\text{ L}$ totalement immergé dans l’eau ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ N/kg}$) ?",
+      "options": [
+        "$2\\text{ N}$",
+        "$20\\text{ N}$",
+        "$200\\text{ N}$",
+        "$2000\\text{ N}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V = 2\\text{ L} = 2 \\times 10^{-3}\\text{ m}^3$, donc $P_A = 1000 \\times 2 \\times 10^{-3} \\times 10 = 20\\text{ N}$."
+    },
+    {
+      "question": "Un solide homogène de masse volumique $\\rho_s$ flotte à la surface d’un liquide de masse volumique $\\rho_f$ lorsque :",
+      "options": [
+        "$\\rho_s > \\rho_f$",
+        "$\\rho_s < \\rho_f$",
+        "$\\rho_s = 2 \\cdot \\rho_f$",
+        "Son poids est supérieur à la poussée d’Archimède maximale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un solide homogène flotte lorsque sa masse volumique est strictement inférieure à celle du liquide ($\\rho_s < \\rho_f$)."
+    },
+    {
+      "question": "Un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ est en équilibre si et seulement si :",
+      "options": [
+        "Les deux forces sont perpendiculaires et égales",
+        "Elles ont même droite d’action, même sens et même intensité",
+        "Elles ont même droite d’action, des sens opposés et même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$)",
+        "L’une des deux forces est toujours nulle"
       ],
       "correctIndex": 2,
-      "explanation": "La poussée d'Archimède est toujours une force verticale dirigée vers le haut."
+      "explanation": "À l’équilibre sous deux forces, $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$ : même droite d’action, sens opposés et même intensité."
+    },
+    {
+      "question": "Pour qu’un solide soumis à trois forces non parallèles soit en équilibre, comment doivent être leurs droites d’action ?",
+      "options": [
+        "Parallèles entre elles",
+        "Coplanaires et concourantes en un même point",
+        "Situées dans trois plans perpendiculaires",
+        "Aucune condition sur les droites d’action n’est nécessaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour un équilibre à trois forces non parallèles, les forces doivent être coplanaires, concourantes en un même point et de somme vectorielle nulle."
+    },
+    {
+      "question": "Sur un dynamique graphique fermé représentant l’équilibre d’un solide soumis à trois forces $\\vec{P}$, $\\vec{T}$ et $\\vec{R}$, quelle figure géométrique obtient-on ?",
+      "options": [
+        "Un cercle",
+        "Un triangle fermé",
+        "Deux segments parallèles",
+        "Un carré ouvert"
+      ],
+      "correctIndex": 1,
+      "explanation": "La condition $\\vec{P} + \\vec{T} + \\vec{R} = \\vec{0}$ se traduit graphiquement par un triangle fermé lorsque les trois vecteurs sont tracés bout à bout."
     }
   ],
   "fiche_memo": [
-    "Une action mécanique est modélisée par une force notée par un vecteur.",
-    "Les 4 caractéristiques d'une force sont : point d'application, droite d'action, sens et intensité.",
-    "L'unité d'une force est le newton (N), mesurée avec un dynamomètre.",
-    "Le poids d'un corps se calcule par la formule P = m * g.",
-    "Condition d'équilibre à deux forces : même droite d'action, sens contraires, même intensité (vect(F1) + vect(F2) = vect(0)).",
-    "La poussée d'Archimède est verticale, dirigée vers le haut, et son intensité dépend du volume de fluide déplacé."
+    "Une force $\\vec{F}$ a 4 caractéristiques : point d’application, direction, sens, intensité $F$ en newtons ($\\text{N}$).",
+    "Poids : $P = m \\cdot g$ ($m$ en $\\text{kg}$, $g \\approx 9,8$ ou $10\\text{ N/kg}$). Appliqué au centre de gravité $G$, vertical vers le bas.",
+    "Tension d’un ressort élastique : $T = k \\cdot \\Delta l = k \\cdot (l - l_0)$ ($k$ en $\\text{N/m}$, $\\Delta l$ en $\\text{m}$).",
+    "Réaction normale $\\vec{R}$ d’un support lisse : perpendiculaire au support, dirigée vers le solide.",
+    "Poussée d’Archimède : $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g = P - P_{\\text{app}}$ (verticale vers le haut).",
+    "Condition de flottaison : $\\rho_{\\text{solide}} < \\rho_{\\text{fluide}}$ ; à l’équilibre flottant, $P_A = P$.",
+    "Équilibre à 2 forces : même droite d’action, sens opposés, même intensité ($\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$).",
+    "Équilibre à 3 forces non parallèles : coplanaires, droites d’action concourantes, et $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ (triangle dynamique fermé)."
   ],
   "lexique": [
     {
       "terme": "Force",
-      "definition": "Grandeur physique vectorielle modélisant une action mécanique capable de modifier le mouvement d'un corps ou de le déformer."
+      "definition": "Action mécanique exercée par un corps sur un autre, capable de le déformer, de le mettre en mouvement ou de modifier son mouvement."
     },
     {
       "terme": "Dynamomètre",
-      "definition": "Instrument de mesure servant à déterminer l'intensité d'une force, exprimée en newtons."
+      "definition": "Instrument de mesure comportant un ressort étalonné permettant de mesurer l’intensité d’une force en newtons ($\\text{N}$)."
     },
     {
-      "terme": "Poids",
-      "definition": "Force d'attraction gravitationnelle exercée par la Terre sur tout corps situé à proximité de sa surface."
+      "terme": "Poids ($\\vec{P}$)",
+      "definition": "Force d’attraction gravitationnelle exercée par la Terre sur tout corps possédant une masse ($P = m \\cdot g$)."
     },
     {
-      "terme": "Centre de gravité",
-      "definition": "Point d'application du poids d'un corps."
+      "terme": "Centre de gravité ($G$)",
+      "definition": "Point d’application du poids d’un solide ; pour un solide homogène et symétrique, il coïncide avec son centre géométrique."
     },
     {
-      "terme": "Équilibre",
-      "definition": "État d'un solide au repos ou en mouvement rectiligne uniforme dans un référentiel donné."
+      "terme": "Constante de raideur ($k$)",
+      "definition": "Coefficient de proportionnalité reliant la tension d’un ressort à son allongement ($k = T / \\Delta l$), exprimé en $\\text{N/m}$."
     },
     {
-      "terme": "Poussée d'Archimède",
-      "definition": "Force verticale exercée par un fluide sur un corps immergé, dirigée de bas en haut."
+      "terme": "Réaction d’un support ($\\vec{R}$)",
+      "definition": "Force de contact exercée par un support (table, sol, plan incliné) sur un solide qui repose dessus."
+    },
+    {
+      "terme": "Poussée d’Archimède ($\\vec{P}_A$)",
+      "definition": "Force verticale dirigée vers le haut exercée par un fluide sur tout corps qui y est immergé, égale au poids du volume de fluide déplacé."
+    },
+    {
+      "terme": "Poids apparent ($P_{\\text{app}}$)",
+      "definition": "Intensité indiquée par un dynamomètre lorsqu’un solide suspendu est immergé dans un fluide ($P_{\\text{app}} = P - P_A$)."
+    },
+    {
+      "terme": "Forces concourantes",
+      "definition": "Forces dont les droites d’action se coupent en un même point."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quelles sont les 4 caractéristiques d’une force $\\vec{F}$ ?",
+      "back": "1. Point d’application ; 2. Direction (droite d’action) ; 3. Sens ; 4. Intensité $F$ en newtons ($\\text{N}$)."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle formule relie le poids $P$ à la masse $m$ et quelles sont les unités SI ?",
+      "back": "$P = m \\cdot g$ avec $P$ en newtons ($\\text{N}$), $m$ en kilogrammes ($\\text{kg}$) et $g$ en $\\text{N/kg}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelles sont les deux formules permettant de calculer la poussée d’Archimède $P_A$ ?",
+      "back": "1. $P_A = \\rho_{\\text{fluide}} \\cdot V_i \\cdot g$ (poids du fluide déplacé). 2. $P_A = P - P_{\\text{app}}$ (différence entre poids réel et poids apparent)."
+    },
+    {
+      "tag": "Ressort",
+      "front": "Comment calcule-t-on la tension $T$ d’un ressort de raideur $k$ ?",
+      "back": "$T = k \\cdot \\Delta l = k \\cdot (l - l_0)$ avec $k$ en $\\text{N/m}$ et l’allongement $\\Delta l$ en mètres."
+    },
+    {
+      "tag": "Équilibre",
+      "front": "Quelle est la condition d’équilibre d’un solide soumis à deux forces $\\vec{F}_1$ et $\\vec{F}_2$ ?",
+      "back": "Même droite d’action, sens opposés et même intensité : $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$ (soit $F_1 = F_2$)."
+    },
+    {
+      "tag": "Équilibre",
+      "front": "Quelles sont les conditions d’équilibre d’un solide soumis à trois forces non parallèles ?",
+      "back": "Les trois forces doivent être coplanaires, leurs droites d’action doivent être concourantes en un point, et $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ (triangle fermé)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Physique — Mécanique",
-  "resume_court": "Étude des actions mécaniques modélisées par des forces, leurs caractéristiques, les exemples usuels (poids, tension, réaction, poussée d'Archimède) et la condition d'équilibre d'un solide soumis à deux forces."
+  }
 }

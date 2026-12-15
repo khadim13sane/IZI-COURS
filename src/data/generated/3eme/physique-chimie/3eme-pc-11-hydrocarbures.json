@@ -1,88 +1,159 @@
 {
   "id": "3eme-pc-11-hydrocarbures",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 11,
   "titre_chapitre": "C4. Les hydrocarbures",
   "duree_heures": 4,
+  "partie": "Partie 5 : Chimie",
+  "resume_court": "Étude des hydrocarbures (alcanes CnH2n+2, alcènes CnH2n, alcynes CnH2n-2), de leurs formules et nomenclatures de base, des combustions complètes et incomplètes, et de leurs enjeux énergétiques et sécuritaires au Sénégal (butane, SAR, Sangomar, GTA).",
   "objectifs_pedagogiques": [
-    "Identifier la formule generale et le nom des premiers alcanes, alcènes et alcynes.",
-    "Ecrire et equilibrer l’equation de combustion complete d’un alcane.",
-    "Expliquer les dangers d’une combustion incomplete (monoxyde de carbone CO et suies)."
+    "Définir un hydrocarbure et reconnaître ses trois grandes familles : alcanes ($\\text{C}_n\\text{H}_{2n+2}$), alcènes ($\\text{C}_n\\text{H}_{2n}$) et alcynes ($\\text{C}_n\\text{H}_{2n-2}$)",
+    "Nommer et écrire les formules brutes et développées des premiers alcanes (méthane, éthane, propane, butane), de l’éthylène ($\\text{C}_2\\text{H}_4$) et de l’acétylène ($\\text{C}_2\\text{H}_2$)",
+    "Écrire et équilibrer l’équation bilan de la combustion complète d’un hydrocarbure et réaliser les calculs stœchiométriques associés",
+    "Distinguer combustion complète (flamme bleue) et combustion incomplète (flamme jaune fuligineuse, formation de $\\text{C}$ et de $\\text{CO}$ toxique)",
+    "Relier le cours aux usages et enjeux au Sénégal : gaz butane domestique, raffinage (SAR), pétrole de Sangomar, gaz GTA et règles de sécurité"
   ],
   "prerequis": [
-    "Notions d'atome et de molecule",
-    "Conservation de la matiere lors d'une reaction chimique",
-    "Equilibrage des equations bilan"
+    "Représentation des molécules et valence des atomes de carbone ($4$ liaisons) et d’hydrogène ($1$ liaison)",
+    "Tests d’identification du dioxyde de carbone (eau de chaux) et de l’eau (buée, sulfate de cuivre anhydre)",
+    "Quantité de matière $n = m / M = V / V_m$ et équilibrage d’équations chimiques"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "De quels éléments chimiques est exclusivement constitué un hydrocarbure ?",
+      "options": [
+        "Carbone et oxygène",
+        "Carbone et hydrogène",
+        "Hydrogène et oxygène",
+        "Carbone, hydrogène et oxygène"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un hydrocarbure est un composé organique formé uniquement d'atomes de carbone (C) et d'hydrogène (H), de formule générale $\\text{C}_x\\text{H}_y$."
+    },
+    {
+      "question": "Quel test permet d'identifier le dioxyde de carbone ($\\text{CO}_2$) produit lors d'une combustion ?",
+      "options": [
+        "Il rallume une bûchette incandescente",
+        "Il trouble l’eau de chaux",
+        "Il provoque une détonation à la flamme",
+        "Il bleuit le BBT"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dioxyde de carbone ($\\text{CO}_2$) réagit avec l'eau de chaux limpide en la troublant (formation d'un précipité blanc de carbonate de calcium)."
+    },
+    {
+      "question": "Quel gaz remplit principalement les bouteilles de gaz domestique de $6\\,\\text{kg}$ ou $9\\,\\text{kg}$ utilisées dans les cuisines au Sénégal ?",
+      "options": [
+        "Le méthane",
+        "Le butane",
+        "Le dioxygène",
+        "L'acétylène"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les bouteilles de gaz domestique vendues au Sénégal contiennent principalement du butane ($\\text{C}_4\\text{H}_{10}$) liquéfié sous pression."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les familles d’hydrocarbures (Carbone et Hydrogène uniquement)",
+      "titre": "1. Définition des hydrocarbures et famille des alcanes",
       "explication_complete": [
-        "Un hydrocarbure est un compose organique constitue exclusivement de deux elements chimiques : le carbone ($C$) et l'hydrogene ($H$). Ces molecules jouent un role central dans notre vie quotidienne, que ce soit comme sources d'energie (combustibles domestiques et industriels) ou comme matieres premieres pour la synthese de materiaux plastiques.",
-        "Selon la nature des liaisons chimiques qui relient les atomes de carbone entre eux, on distingue trois grandes familles principales d'hydrocarbures aliphatiques : les alcanes, les alcenes et les alcynes. Chacune de ces familles possede une formule generale propre qui permet de determiner le nombre d'atomes d'hydrogene connaissant le nombre d'atomes de carbone."
+        "Les hydrocarbures sont des composés organiques constitués exclusivement d'atomes de carbone ($\\text{C}$) et d'hydrogène ($\\text{H}$), de formule brute générale $\\text{C}_x\\text{H}_y$. Dans toutes les molécules organiques, chaque atome de carbone est tétravalent (il forme exactement $4$ liaisons covalentes) et chaque atome d'hydrogène est monovalent (il forme exactement $1$ liaison covalente).",
+        "La première grande famille d'hydrocarbures est celle des alcanes : ce sont des hydrocarbures saturés à chaîne ouverte, c'est-à-dire que tous les atomes de carbone y sont reliés uniquement par des liaisons covalentes simples ($\\text{C}-\\text{C}$). Leur formule générale est : $$\\text{C}_n\\text{H}_{2n+2} \\quad (n \\ge 1)$$ où $n$ est le nombre d'atomes de carbone.",
+        "Il faut connaître parfaitement les noms et formules des quatre premiers alcanes (qui sont tous gazeux à température ordinaire) :\n- $n = 1$ : le méthane ($\\text{CH}_4$), principal constituant du gaz naturel ;\n- $n = 2$ : l'éthane ($\\text{C}_2\\text{H}_6$) ;\n- $n = 3$ : le propane ($\\text{C}_3\\text{H}_8$) ;\n- $n = 4$ : le butane ($\\text{C}_4\\text{H}_{10}$), gaz de cuisine très utilisé au Sénégal.",
+        "À partir de $n = 4$ (butane $\\text{C}_4\\text{H}_{10}$), plusieurs arrangements différents des atomes sont possibles pour une même formule brute : on parle d'isomérie. Le butane possède ainsi deux isomères : le butane normal (chaîne linéaire $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_3$) et l'isobutane ou méthylpropane (chaîne ramifiée). Les alcanes de $n = 5$ (pentane) à $n = 16$ sont liquides (constituants de l'essence, du kérosène et du gasoil) ; au-delà, ils sont solides (paraffine des bougies)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Formules generales des hydrocarbures",
-          "contenu": "Les alcanes sont des hydrocarbures satures de formule generale $C_nH_{2n+2}$ (avec $n \\ge 1$). Les alcenes possedent une double liaison carbone-carbone et ont pour formule $C_nH_{2n}$ (avec $n \\ge 2$). Les alcynes possedent une triple liaison carbone-carbone et ont pour formule $C_nH_{2n-2}$ (avec $n \\ge 2$)."
+          "titre": "Formule générale et premiers alcanes",
+          "contenu": "Les alcanes sont des hydrocarbures saturés de formule générale $\\text{C}_n\\text{H}_{2n+2}$ : méthane ($\\text{CH}_4$), éthane ($\\text{C}_2\\text{H}_6$), propane ($\\text{C}_3\\text{H}_8$), butane ($\\text{C}_4\\text{H}_{10}$). Leur nom se termine toujours par le suffixe « -ane »."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Nommer et ecrire les molecules de base",
-          "contenu": "Pour $n=1$, l'alcane correspondant est le methane de formule $CH_4$. Pour $n=2$, l'alcane est l'ethane $C_2H_6$, le propane pour $n=3$ ($C_3H_8$) et le butane pour $n=4$ ($C_4H_{10}$). Pour les alcenes, le premier representant est l'ethylene (ou ethene) de formule $C_2H_4$. Pour les alcynes, il s'agit de l' acetylene (ou ethyne) de formule $C_2H_2$."
+          "type": "METHODE",
+          "titre": "Retrouver n à partir de la masse molaire d’un alcane",
+          "contenu": "La masse molaire d'un alcane $\\text{C}_n\\text{H}_{2n+2}$ vaut $M = 12n + 1(2n+2) = 14n + 2$ (en $\\text{g/mol}$). Exemple : si $M = 58\\,\\text{g/mol}$, alors $14n + 2 = 58 \\Rightarrow 14n = 56 \\Rightarrow n = 4$ (butane $\\text{C}_4\\text{H}_{10}$)."
         }
       ],
       "formules": [
-        "C_n H_{2n+2}",
-        "C_n H_{2n}",
-        "C_n H_{2n-2}"
+        "\\text{Alcanes} : \\text{C}_n\\text{H}_{2n+2} \\quad (M = 14n + 2)",
+        "\\text{CH}_4,\\; \\text{C}_2\\text{H}_6,\\; \\text{C}_3\\text{H}_8,\\; \\text{C}_4\\text{H}_{10}"
       ]
     },
     {
-      "titre": "2. Combustion complète des hydrocarbures",
+      "titre": "2. Hydrocarbures insaturés : alcènes et alcynes",
       "explication_complete": [
-        "La combustion est une reaction chimique exothermique au cours de laquelle un combustible (ici, l'hydrocarbure) reagit avec un comburant (le dioxygene $O_2$ de l'air). On parle de combustion complete lorsque le dioxygene est en exces ou apporte en quantite suffisante pour oxyder totalement le carbone en dioxyde de carbone ($CO_2$) et l'hydrogene en eau ($H_2O$).",
-        "Dans les foyers au Senegal, la bouteille de gaz butane utilisee pour la cuisson est un exemple typique de combustion complete lorsque le bruleur est bien regle (la flamme est alors bleue et chaude). L'equation bilan de la combustion complete d'un alcane s'ecrit de maniere generale en respectant la loi de conservation des atomes."
+        "Contrairement aux alcanes qui ne comportent que des liaisons simples, les hydrocarbures insaturés possèdent au moins une liaison multiple (double ou triple) entre deux atomes de carbone. On distingue principalement les alcènes et les alcynes.",
+        "Les alcènes sont des hydrocarbures insaturés possédant une double liaison carbone-carbone ($\\text{C}=\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n$. Leur nom se termine par « -ène ». Le plus simple des alcènes ($n = 2$) est l'éthène (appelé couramment éthylène), de formule $\\text{C}_2\\text{H}_4$ ($\\text{CH}_2=\\text{CH}_2$). L'éthylène est une matière première majeure de l'industrie pétrochimique permettant de fabriquer le polyéthylène (sachets, bidons, tuyaux plastiques). Pour $n = 3$, on a le propène ($\\text{C}_3\\text{H}_6$).",
+        "Les alcynes sont des hydrocarbures insaturés possédant une triple liaison carbone-carbone ($\\text{C}\\equiv\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n-2} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n - 2$. Leur nom se termine par « -yne ». Le plus simple ($n = 2$) est l'éthyne, universellement connu sous le nom d'acétylène, de formule $\\text{C}_2\\text{H}_2$ ($\\text{CH}\\equiv\\text{CH}$).",
+        "Au Sénégal, l'acétylène est très utilisé par les soudeurs métalliques dans les ateliers (chalumeau oxyacétylénique) car sa combustion dans le dioxygène atteint une température très élevée (plus de $3000\\,^{\\circ}\\text{C}$), suffisante pour couper ou souder le fer et l'acier. On peut aussi produire de l'acétylène en versant de l'eau sur du carbure de calcium ($\\text{CaC}_2$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Tableau comparatif des trois familles d’hydrocarbures",
+          "contenu": "Alcanes (liaisons simples) : $\\text{C}_n\\text{H}_{2n+2}$ ($M = 14n+2$). Alcènes (1 double liaison $\\text{C}=\\text{C}$) : $\\text{C}_n\\text{H}_{2n}$ ($M = 14n$, ex. éthylène $\\text{C}_2\\text{H}_4$). Alcynes (1 triple liaison $\\text{C}\\equiv\\text{C}$) : $\\text{C}_n\\text{H}_{2n-2}$ ($M = 14n-2$, ex. acétylène $\\text{C}_2\\text{H}_2$)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pas d’alcène ni d’alcyne pour n = 1",
+          "contenu": "Pour former une double ou une triple liaison entre deux atomes de carbone, il faut au minimum $2$ atomes de carbone ($n \\ge 2$). Le méthène et le méthyne n'existent donc pas."
+        }
+      ],
+      "formules": [
+        "\\text{Alcènes} : \\text{C}_n\\text{H}_{2n} \\quad (\\text{ex. } \\text{C}_2\\text{H}_4)",
+        "\\text{Alcynes} : \\text{C}_n\\text{H}_{2n-2} \\quad (\\text{ex. } \\text{C}_2\\text{H}_2)"
+      ]
+    },
+    {
+      "titre": "3. Combustions complète et incomplète des hydrocarbures",
+      "explication_complete": [
+        "Les hydrocarbures sont d'excellents combustibles : leur combustion dans le dioxygène de l'air est fortement exothermique (elle dégage une grande quantité de chaleur). Selon la quantité de dioxygène disponible, la combustion peut être complète ou incomplète.",
+        "Lorsque le dioxygène est en quantité suffisante (en excès), la combustion est complète : la flamme est BLEUE, très chaude et ne produit pas de fumée noire. Les seuls produits formés sont le dioxyde de carbone ($\\text{CO}_2$, qui trouble l'eau de chaux) et la vapeur d'eau ($\\text{H}_2\\text{O}$, qui forme de la buée sur une paroi froide). L'équation générale de la combustion complète d'un hydrocarbure $\\text{C}_x\\text{H}_y$ s'écrit : $$\\text{C}_x\\text{H}_y + \\left(x + \\frac{y}{4}\\right)\\text{O}_2 \\longrightarrow x\\text{CO}_2 + \\frac{y}{2}\\text{H}_2\\text{O}$$.",
+        "Exemples fondamentaux à savoir équilibrer pour le BFEM :\n- Méthane : $\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$\n- Propane : $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\longrightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$\n- Butane : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$\n- Acétylène : $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
+        "Lorsque le dioxygène est en défaut (brûleur encrassé, pièce mal aérée), la combustion devient incomplète : la flamme est JAUNE, éclairante et fuligineuse (elle noircit le fond des marmites). En plus de $\\text{CO}_2$ et $\\text{H}_2\\text{O}$, il se forme du carbone solide ($\\text{C}$, suie noire) et surtout du monoxyde de carbone ($\\text{CO}$), un gaz incolore, inodore et extrêmement TOXIQUE pouvant entraîner l'asphyxie mortelle."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Equilibrer une equation de combustion complete",
-          "contenu": "1. Ecrire les reactifs ($C_nH_{2n+2} + O_2$) et les produits ($CO_2 + H_2O$). 2. Equilibrer le nombre de carbones en placant un coefficient $n$ devant $CO_2$. 3. Equilibrer le nombre d'hydrogenes en placant $(n+1)$ devant $H_2O$. 4. Ajuster le nombre de molecules de $O_2$ en fonction du nombre total d'atomes d'oxygene dans les produits."
+          "titre": "Équilibrer rapidement une combustion complète",
+          "contenu": "Respecter toujours l'ordre C, puis H, puis O : 1) Placer $x$ devant $\\text{CO}_2$. 2) Placer $y/2$ devant $\\text{H}_2\\text{O}$. 3) Compter les atomes d'oxygène à droite et diviser par $2$ pour trouver le coefficient de $\\text{O}_2$. Si ce coefficient est fractionnaire (ex. $13/2$ pour le butane), multiplier toute l'équation par $2$."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas du propane ($C_3H_8$)",
-          "contenu": "L'equation bilan de la combustion complete du propane s'etablit ainsi : $$C_3H_8 + 5O_2 \\rightarrow 3CO_2 + 4H_2O$$. Verifions : 3 atomes de $C$ de chaque cote, 8 atomes de $H$ de chaque cote, et $(3 \\times 2) + (4 \\times 1) = 10$ atomes d'oxygene du cote des reactifs ($5 \\times 2 = 10$) comme des produits."
+          "type": "ATTENTION",
+          "titre": "Danger mortel du monoxyde de carbone (CO)",
+          "contenu": "Une flamme jaune sur une gazinière indique un manque d'air (combustion incomplète) : il faut nettoyer le brûleur et aérer la cuisine pour éviter toute intoxication au monoxyde de carbone ($\\text{CO}$)."
         }
       ],
       "formules": [
-        "C_n H_{2n+2} + \\frac{3n+1}{2} O_2 \\rightarrow n CO_2 + (n+1) H_2O"
+        "\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}",
+        "2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}",
+        "2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}"
       ]
     },
     {
-      "titre": "3. Danger de la combustion incomplète",
+      "titre": "4. Pétrole, gaz naturel et enjeux énergétiques au Sénégal",
       "explication_complete": [
-        "Lorsque l'arrivee d'air (ou de dioxygene) est insuffisante, la combustion devient incomplete. Cela se traduit visuellement par une flamme jaune, eclairante mais peu chaude, qui produit de la suie (carbone pur $C$) et un gaz extremement toxique, le monoxyde de carbone ($CO$).",
-        "Le monoxyde de carbone est un gaz insipide, inodore et invisible, ce qui le rend particuliere dangereux. Inhale, il se fixe sur l'hemoglobine du sang a la place du dioxygénée, empechant l'oxygénation des tissus et entrainant l'asphyxie (maux de tete, vertiges, perte de connaissance, voire la mort en quelques minutes). C'est pourquoi il est imperatif d'assurer une bonne ventilation des pieces d'habitation lors de l'utilisation de rechauds a gaz ou de charbon."
+        "Dans la nature, les hydrocarbures proviennent essentiellement du pétrole brut et du gaz naturel, formés il y a des millions d'années par la décomposition lente de matière organique enfouie dans les roches sédimentaires : ce sont des énergies fossiles non renouvelables.",
+        "Le pétrole brut est un mélange complexe de nombreux hydrocarbures. Pour le valoriser, on le soumet à une distillation fractionnée dans une raffinerie — au Sénégal, la Société Africaine de Raffinage (SAR) située à Mbao (Dakar). Cette séparation, basée sur les différences de température d'ébullition, permet d'obtenir par ordre croissant de température : les gaz (butane, propane), l'essence, le kérosène (aviation), le gasoil (transports et centrales électriques), le fioul lourd et le bitume (routes).",
+        "Le Sénégal est entré dans une nouvelle ère énergétique avec l'exploitation des gisements offshore de pétrole de Sangomar (au large de Mbour/Dakar) et de gaz naturel de Grand Tortue Ahmeyim (GTA, à la frontière maritime Sénégal-Mauritanie) ainsi que Yakaar-Teranga. Le gaz naturel (riche en méthane $\\text{CH}_4$) est utilisé pour produire de l'électricité à moindre coût et développer l'industrie locale.",
+        "Sur le plan environnemental, la combustion massive des hydrocarbures libère d'importantes quantités de dioxyde de carbone ($\\text{CO}_2$), un gaz à effet de serre responsable du réchauffement climatique. D'où l'importance, au Sénégal comme ailleurs, de combiner l'exploitation responsable des hydrocarbures avec le développement des énergies renouvelables (centrales solaires de Bokhol, Malicounda, Kahone, et parc éolien de Taïba Ndiaye) et les gestes d'économie d'énergie."
       ],
       "encadres": [
         {
-          "type": "ATTENTION",
-          "titre": "Risque d'intoxication au monoxyde de carbone",
-          "contenu": "Ne jamais utiliser un appareil a combustion (rechaud, generateur) dans une piece confineé et sans aeration. Les flammes jaunes ou l'apparition de depots noirs de suie sur les ustensiles de cuisine signalent un danger imminent."
+          "type": "REGLE",
+          "titre": "Raffinage du pétrole brut (distillation fractionnée)",
+          "contenu": "La distillation fractionnée sépare les hydrocarbures du pétrole selon leur température d'ébullition : des plus légers en haut de la colonne (gaz butane, essence) aux plus lourds en bas (gasoil, fioul, bitume)."
         },
         {
-          "type": "REGLE",
-          "titre": "Equation d'une combustion incomplete",
-          "contenu": "Exemple pour le methane avec defaut de dioxygene : $$2CH_4 + 3O_2 \\rightarrow 2CO + 4H_2O$$ ou avec formation de carbone solide : $$CH_4 + O_2 \\rightarrow C + 2H_2O$$."
+          "type": "ATTENTION",
+          "titre": "Sécurité domestique avec le gaz butane",
+          "contenu": "Le gaz butane est plus lourd que l'air : en cas de fuite, il s'accumule au ras du sol. En cas d'odeur de gaz (due au mercaptan ajouté par sécurité), fermer immédiatement le robinet de la bouteille, ouvrir portes et fenêtres, et ne jamais allumer d'interrupteur ni d'allumette."
         }
       ],
       "formules": [
-        "2CH_4 + 3O_2 \\rightarrow 2CO + 4H_2O"
+        "V_{\\text{air}} = 5 \\times V(\\text{O}_2) \\quad (\\text{l'air contient } 20\\% \\text{ de } \\text{O}_2)"
       ]
     }
   ],
@@ -90,162 +161,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification et classification d'hydrocarbures",
-      "enonce": "On considere les especes chimiques suivantes : $C_4H_{10}$, $C_3H_6$, $C_2H_2$, $C_5H_{12}$. 1. Donner le nom de chacune de ces molecules. 2. A quelle famille d'hydrocarbures appartient chacune d'elles ?",
+      "titre": "Identification de familles d’hydrocarbures",
+      "enonce": "On considère les hydrocarbures de formules brutes suivantes : $\\text{C}_3\\text{H}_8$, $\\text{C}_2\\text{H}_4$, $\\text{C}_4\\text{H}_{10}$, $\\text{C}_2\\text{H}_2$, $\\text{C}_5\\text{H}_{10}$, $\\text{CH}_4$, $\\text{C}_3\\text{H}_4$.\n1. Classer ces molécules en alcanes, alcènes et alcynes en justifiant à l'aide des formules générales.\n2. Donner le nom des quatre molécules suivantes : $\\text{CH}_4$, $\\text{C}_3\\text{H}_8$, $\\text{C}_2\\text{H}_4$ et $\\text{C}_2\\text{H}_2$.\n3. Déterminer la formule brute et le nom de l'alcane possédant $4$ atomes de carbone.",
       "corrige_etapes": [
-        "Identifier la formule generale pour chaque compose.",
-        "$C_4H_{10}$ est de la forme $C_nH_{2n+2}$ avec $n=4$, il s'agit du butane (Alcane).",
-        "$C_3H_6$ est de la forme $C_nH_{2n}$ avec $n=3$, il s'agit du propene (Alcene).",
-        "$C_2H_2$ est de la forme $C_nH_{2n-2}$ avec $n=2$, il s'agit de l' acetylene (Alcyne).",
-        "$C_5H_{12}$ est de la forme $C_nH_{2n+2}$ avec $n=5$, il s'agit du pentane (Alcane)."
+        "1. Classement :\n- Alcanes ($\\text{C}_n\\text{H}_{2n+2}$) : $\\text{CH}_4$ ($n=1$), $\\text{C}_3\\text{H}_8$ ($n=3$), $\\text{C}_4\\text{H}_{10}$ ($n=4$).\n- Alcènes ($\\text{C}_n\\text{H}_{2n}$) : $\\text{C}_2\\text{H}_4$ ($n=2$), $\\text{C}_5\\text{H}_{10}$ ($n=5$).\n- Alcynes ($\\text{C}_n\\text{H}_{2n-2}$) : $\\text{C}_2\\text{H}_2$ ($n=2$), $\\text{C}_3\\text{H}_4$ ($n=3$).",
+        "2. Noms : $\\text{CH}_4$ : méthane ; $\\text{C}_3\\text{H}_8$ : propane ; $\\text{C}_2\\text{H}_4$ : éthène (ou éthylène) ; $\\text{C}_2\\text{H}_2$ : éthyne (ou acétylène).",
+        "3. Pour $n = 4$, un alcane a pour formule $\\text{C}_4\\text{H}_{2(4)+2} = \\text{C}_4\\text{H}_{10}$ : c'est le butane."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Combustion d'une bouteille de butane a Dakar",
-      "enonce": "Dans un foyer a Dakar, on utilise une bouteille de butane ($C_4H_{10}$). 1. Ecrire l'equation bilan de la combustion complete du butane. 2. Sachant qu'on brule 2 moles de butane, calculer le nombre de moles de dioxygene necessaire.",
+      "titre": "Combustion complète du propane",
+      "enonce": "On réalise la combustion complète de $V = 10\\,\\text{L}$ de propane ($\\text{C}_3\\text{H}_8$) dans le dioxygène.\nDonnées : volume molaire $V_m = 24\\,\\text{L/mol}$ ; l'air contient en volume $20\\%$ de dioxygène.\n1. Écrire l'équation bilan équilibrée de la combustion complète du propane.\n2. Calculer le volume de dioxygène $V(\\text{O}_2)$ nécessaire à cette combustion.\n3. En déduire le volume d'air $V_{\\text{air}}$ nécessaire.\n4. Calculer le volume de dioxyde de carbone $V(\\text{CO}_2)$ dégagé.",
       "corrige_etapes": [
-        "Ecrire l'equation non equilibree : $C_4H_{10} + O_2 \\rightarrow CO_2 + H_2O$.",
-        "Equilibrer l'equation : $2C_4H_{10} + 13O_2 \\rightarrow 8CO_2 + 10H_2O$.",
-        "D'apres les coefficients stoechiometriques, 2 moles de $C_4H_{10}$ reagissent exactement avec 13 moles de $O_2$.",
-        "Conclusion : Il faut 13 moles de dioxygene."
+        "1. Équation bilan équilibrée : $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\longrightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$.",
+        "2. Pour des gaz mesurés dans les mêmes conditions, les volumes sont proportionnels aux coefficients stœchiométriques : $V(\\text{O}_2) = 5 \\times V(\\text{C}_3\\text{H}_8) = 5 \\times 10 = 50\\,\\text{L}$.",
+        "3. Comme l'air contient $20\\%$ (soit $1/5$) de dioxygène : $V_{\\text{air}} = 5 \\times V(\\text{O}_2) = 5 \\times 50 = 250\\,\\text{L}$.",
+        "4. Volume de dioxyde de carbone dégagé : $V(\\text{CO}_2) = 3 \\times V(\\text{C}_3\\text{H}_8) = 3 \\times 10 = 30\\,\\text{L}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'une combustion dans un local mal-aere",
-      "enonce": "Fatou prepare du attaya dans sa cuisine a Saint-Louis. La fenetre est fermee et le bruleur produit une flamme jaune avec des depot de suie noire sur la theiere. 1. Quel type de combustion se produit-il ? Justifier. 2. Quels sont les gaz toxiques potentiellement liberes dans la piece ? 3. Quel conseil de securite donneriez-vous a Fatou ?",
+      "titre": "Détermination de la formule d’un alcane par sa masse molaire",
+      "enonce": "Un alcane $A$ a une masse molaire moléculaire $M = 58\\,\\text{g/mol}$.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. Rappeler la formule générale d'un alcane et exprimer sa masse molaire $M$ en fonction de $n$.\n2. Déterminer la valeur de $n$, la formule brute et le nom de l'alcane $A$.\n3. Écrire l'équation bilan de sa combustion complète.\n4. On brûle complètement une masse $m = 116\\,\\text{g}$ de cet alcane. Calculer le volume de dioxyde de carbone dégagé et la masse d'eau formée.",
       "corrige_etapes": [
-        "Il s'agit d'une combustion incomplete car la flamme est jaune et il y a formation de suie (carbone).",
-        "Les produits toxiques liberes sont le monoxyde de carbone ($CO$) et eventuellement des suies irritantes pour les voies respiratoires.",
-        "Conseil : Ouvrir immediatement la fenetre pour aerer la piece, nettoyer le bruleur du rechaud pour ameliorer l'entree d'air."
+        "1. Formule générale : $\\text{C}_n\\text{H}_{2n+2}$. Masse molaire : $M = 12n + 2n + 2 = 14n + 2$.",
+        "2. $14n + 2 = 58 \\Rightarrow 14n = 56 \\Rightarrow n = 4$. La formule brute est $\\text{C}_4\\text{H}_{10}$ : c'est le butane.",
+        "3. Équation bilan : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+        "4. Quantité de butane : $n(\\text{C}_4\\text{H}_{10}) = \\frac{116}{58} = 2\\,\\text{mol}$. D'après l'équation bilan :\n- $n(\\text{CO}_2) = 4 \\times n(\\text{C}_4\\text{H}_{10}) = 8\\,\\text{mol}$, soit $V(\\text{CO}_2) = 8 \\times 24 = 192\\,\\text{L}$.\n- $n(\\text{H}_2\\text{O}) = 5 \\times n(\\text{C}_4\\text{H}_{10}) = 10\\,\\text{mol}$. Avec $M(\\text{H}_2\\text{O}) = 18\\,\\text{g/mol}$, la masse d'eau vaut $m(\\text{H}_2\\text{O}) = 10 \\times 18 = 180\\,\\text{g}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Etude complete d'un alcane au BFEM",
-      "enonce": "Un alcane de formule brute $C_nHI_{2n+2}$ a une masse molaire moleculaire $M = 58\\text{ g/mol}$. On donne les masses molaires atomiques : $M(C) = 12\\text{ g/mol}$ et $M(H) = 1\\text{ g/mol}$. 1. Determiner la valeur de l'entier $n$. 2. En deduire la formule brute et le nom de cet alcane. 3. Ecrire l'equation de sa combustion complete. 4. Quel volume de dioxyde de carbone (en conditions normales) est libere par la combustion de 0,5 mole de cet alcane ?",
+      "type": "Approfondissement",
+      "titre": "Soudure au chalumeau oxyacétylénique dans un atelier à Thiès",
+      "enonce": "Un ferronnier à Thiès utilise un chalumeau fonctionnant à l'acétylène ($\\text{C}_2\\text{H}_2$) et au dioxygène pur. Pour souder un portail, il consomme une masse $m = 130\\,\\text{g}$ d'acétylène.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. À quelle famille d'hydrocarbures appartient l'acétylène ? Justifier.\n2. Écrire l'équation bilan de la combustion complète de l'acétylène.\n3. Calculer la quantité de matière d'acétylène brûlé.\n4. Calculer le volume de dioxygène consommé et la masse de dioxyde de carbone produite.",
       "corrige_etapes": [
-        "Exprimer la masse molaire en fonction de $n$ : $M = 12n + 1(2n+2) = 14n + 2$.",
-        "Resoudre l'equation $14n + 2 = 58 \\implies 14n = 56 \\implies n = 4$.",
-        "La formule brute est $C_4H_{10}$ (butane).",
-        "Equation : $2C_4H_{10} + 13O_2 \\rightarrow 8CO_2 + 10H_2O$.",
-        "D'apres l'equation, 2 moles de butane donnent 8 moles de $CO_2$ (soit 4 moles de $CO_2$ par mole de butane). Pour 0,5 mole de butane, on obtient $0,5 \\times 4 = 2$ moles de $CO_2$."
+        "1. L'acétylène ($\\text{C}_2\\text{H}_2$) vérifie la formule $\\text{C}_n\\text{H}_{2n-2}$ pour $n = 2$ : c'est un alcyne (hydrocarbure insaturé à triple liaison).",
+        "2. Équation bilan : $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
+        "3. Masse molaire : $M(\\text{C}_2\\text{H}_2) = 2 \\times 12 + 2 \\times 1 = 26\\,\\text{g/mol}$. Quantité : $n(\\text{C}_2\\text{H}_2) = \\frac{130}{26} = 5\\,\\text{mol}$.",
+        "4. Bilan molaire :\n- $n(\\text{O}_2) = \\frac{5}{2} \\times n(\\text{C}_2\\text{H}_2) = 2,5 \\times 5 = 12,5\\,\\text{mol}$, soit $V(\\text{O}_2) = 12,5 \\times 24 = 300\\,\\text{L}$.\n- $n(\\text{CO}_2) = 2 \\times n(\\text{C}_2\\text{H}_2) = 10\\,\\text{mol}$. Avec $M(\\text{CO}_2) = 44\\,\\text{g/mol}$, $m(\\text{CO}_2) = 10 \\times 44 = 440\\,\\text{g}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Bouteille de gaz butane domestique au Sénégal",
+      "enonce": "Une famille à Dakar utilise une bouteille de gaz butane ($\\text{C}_4\\text{H}_{10}$) de masse utile $m = 6\\,\\text{kg}$ pour la cuisine. La combustion est supposée complète.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $V_m = 24\\,\\text{L/mol}$.\n1. À quelle famille appartient le butane ? Quelle doit être la couleur de la flamme pour que la combustion soit complète ?\n2. Écrire l'équation bilan de la combustion complète du butane.\n3. Calculer la quantité de matière de butane contenue dans $580\\,\\text{g}$ de gaz (consommation de quelques jours).\n4. Calculer pour ces $580\\,\\text{g}$ de butane brûlés :\n   a) le volume de dioxygène consommé et le volume d'air correspondant ;\n   b) la masse de dioxyde de carbone ($\\text{CO}_2$) rejetée dans l'atmosphère.\n5. Un jour, le fond de la marmite devient noir et la flamme devient jaune. Expliquer ce phénomène et nommer le gaz très toxique susceptible de se former.",
+      "corrige_etapes": [
+        "1. Le butane ($\\text{C}_4\\text{H}_{10}$) est un alcane ($\\text{C}_n\\text{H}_{2n+2}$ avec $n=4$). Pour une combustion complète, la flamme doit être bleue.",
+        "2. Équation bilan : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+        "3. Masse molaire : $M(\\text{C}_4\\text{H}_{10}) = 4 \\times 12 + 10 \\times 1 = 58\\,\\text{g/mol}$. Quantité : $n(\\text{C}_4\\text{H}_{10}) = \\frac{580}{58} = 10\\,\\text{mol}$.",
+        "4. a) $n(\\text{O}_2) = \\frac{13}{2} \\times 10 = 65\\,\\text{mol}$. Volume de dioxygène : $V(\\text{O}_2) = 65 \\times 24 = 1560\\,\\text{L}$. Volume d'air : $V_{\\text{air}} = 5 \\times 1560 = 7800\\,\\text{L}$ (soit $7,8\\,\\text{m}^3$).",
+        "4. b) $n(\\text{CO}_2) = 4 \\times 10 = 40\\,\\text{mol}$. Masse de $\\text{CO}_2$ ($M = 44\\,\\text{g/mol}$) : $m(\\text{CO}_2) = 40 \\times 44 = 1760\\,\\text{g} = 1,76\\,\\text{kg}$.",
+        "5. La flamme jaune et le dépôt noir (suie de carbone $\\text{C}$) indiquent une combustion incomplète due à un manque de dioxygène (brûleur encrassé ou cuisine mal aérée). Le gaz très toxique qui se forme est le monoxyde de carbone ($\\text{CO}$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Identification d’un alcane par sa combustion complète",
+      "enonce": "La combustion complète de $0,5\\,\\text{mol}$ d'un alcane $A$ de formule $\\text{C}_n\\text{H}_{2n+2}$ dans le dioxygène produit $36\\,\\text{L}$ de dioxyde de carbone ($\\text{CO}_2$), volume mesuré dans des conditions où $V_m = 24\\,\\text{L/mol}$.\nDonnées : $M(\\text{C}) = 12\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Écrire l'équation bilan générale de la combustion complète d'un alcane $\\text{C}_n\\text{H}_{2n+2}$ en fonction de $n$.\n2. Calculer la quantité de matière de dioxyde de carbone produite.\n3. En utilisant l'équation bilan, montrer que $n = 3$. En déduire la formule brute et le nom de l'alcane $A$.\n4. Calculer la masse d'alcane $A$ brûlée ainsi que la masse d'eau formée lors de cette combustion.",
+      "corrige_etapes": [
+        "1. Équation bilan générale : $\\text{C}_n\\text{H}_{2n+2} + \\frac{3n+1}{2}\\text{O}_2 \\longrightarrow n\\text{CO}_2 + (n+1)\\text{H}_2\\text{O}$.",
+        "2. Quantité de dioxyde de carbone produite : $n(\\text{CO}_2) = \\frac{V(\\text{CO}_2)}{V_m} = \\frac{36}{24} = 1,5\\,\\text{mol}$.",
+        "3. D'après l'équation bilan, $1\\,\\text{mol}$ d'alcane donne $n\\,\\text{mol}$ de $\\text{CO}_2$, donc $n(\\text{CO}_2) = n \\times n(\\text{alcane}) \\Rightarrow 1,5 = n \\times 0,5 \\Rightarrow n = \\frac{1,5}{0,5} = 3$. Formule brute : $\\text{C}_3\\text{H}_8$ (propane).",
+        "4. Masse molaire du propane : $M(\\text{C}_3\\text{H}_8) = 3 \\times 12 + 8 \\times 1 = 44\\,\\text{g/mol}$. Masse brûlée : $m = 0,5 \\times 44 = 22\\,\\text{g}$.",
+        "5. Quantité d'eau formée : $n(\\text{H}_2\\text{O}) = (n+1) \\times 0,5 = 4 \\times 0,5 = 2\\,\\text{mol}$. Masse d'eau ($M = 18\\,\\text{g/mol}$) : $m(\\text{H}_2\\text{O}) = 2 \\times 18 = 36\\,\\text{g}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la formule generale des alcanes ?",
+      "question": "Quelle est la formule générale des alcanes ?",
       "options": [
-        "C_n H_{2n}",
-        "C_n H_{2n+2}",
-        "C_n H_{2n-2}",
-        "C_n H_{n+2}"
+        "$\\text{C}_n\\text{H}_{2n}$",
+        "$\\text{C}_n\\text{H}_{2n+2}$",
+        "$\\text{C}_n\\text{H}_{2n-2}$",
+        "$\\text{C}_n\\text{H}_n$"
       ],
       "correctIndex": 1,
-      "explanation": "Les alcanes sont des hydrocarbures satures dont la formule generale est C_n H_{2n+2}."
+      "explanation": "Les alcanes sont des hydrocarbures saturés de formule générale $\\text{C}_n\\text{H}_{2n+2}$."
     },
     {
-      "question": "Quel est le nom de l'alcane possedant un seul atome de carbone ?",
+      "question": "Quelle est la formule brute du butane ?",
       "options": [
-        "Ethane",
-        "Propane",
-        "Methane",
-        "Butane"
+        "$\\text{CH}_4$",
+        "$\\text{C}_2\\text{H}_6$",
+        "$\\text{C}_3\\text{H}_8$",
+        "$\\text{C}_4\\text{H}_{10}$"
       ],
-      "correctIndex": 2,
-      "explanation": "Pour n=1, l'alcane est le methane de formule CH_4."
+      "correctIndex": 3,
+      "explanation": "Le butane est l'alcane à $4$ atomes de carbone : $\\text{C}_4\\text{H}_{2(4)+2} = \\text{C}_4\\text{H}_{10}$."
     },
     {
-      "question": "Quels sont les produits d'une combustion complete d'un hydrocarbure ?",
+      "question": "À quelle famille appartient l'éthylène ($\\text{C}_2\\text{H}_4$) ?",
       "options": [
-        "Monoxyde de carbone et eau",
-        "Carbone et dioxyde de carbone",
-        "Dioxyde de carbone et eau",
-        "Carbone et monoxyde de carbone"
-      ],
-      "correctIndex": 2,
-      "explanation": "Une combustion complete produit exclusivement du dioxyde de carbone (CO_2) et de l'eau (H_2O)."
-    },
-    {
-      "question": "Pourquoi la combustion incomplete est-elle dangereuse ?",
-      "options": [
-        "Elle produit trop de chaleur",
-        "Elle libere du monoxyde de carbone (CO) toxique",
-        "Elle consomme trop de dioxygene",
-        "Elle eteint immediatement le feu"
+        "Les alcanes",
+        "Les alcènes",
+        "Les alcynes",
+        "Les alcools"
       ],
       "correctIndex": 1,
-      "explanation": "Le monoxyde de carbone est un gaz mortel qui se fixe sur l'hemoglobine du sang."
+      "explanation": "$\\text{C}_2\\text{H}_4$ suit la formule $\\text{C}_n\\text{H}_{2n}$ (avec une double liaison $\\text{C}=\\text{C}$) : c'est un alcène."
     },
     {
-      "question": "Quelle est la couleur caracteristique d'une flamme de combustion incomplete ?",
+      "question": "Quelle est la formule brute de l'acétylène (éthyne), utilisé dans les chalumeaux ?",
       "options": [
+        "$\\text{C}_2\\text{H}_6$",
+        "$\\text{C}_2\\text{H}_4$",
+        "$\\text{C}_2\\text{H}_2$",
+        "$\\text{CH}_4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'acétylène est le premier alcyne ($\\text{C}_n\\text{H}_{2n-2}$ pour $n = 2$), de formule $\\text{C}_2\\text{H}_2$."
+    },
+    {
+      "question": "Combien de liaisons covalentes forme toujours un atome de carbone dans un hydrocarbure ?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctIndex": 3,
+      "explanation": "L'atome de carbone est tétravalent : il établit toujours $4$ liaisons covalentes."
+    },
+    {
+      "question": "Quelle est la couleur de la flamme lors d'une combustion complète d'un hydrocarbure ?",
+      "options": [
+        "Jaune fuligineuse",
         "Bleue",
-        "Transparente",
-        "Jaune",
-        "Verte"
-      ],
-      "correctIndex": 2,
-      "explanation": "La flamme jaune temoigne d'un manque de dioxygene et d'une combustion incomplete."
-    },
-    {
-      "question": "Quel compose est un alcene ?",
-      "options": [
-        "C_2H_6",
-        "C_2H_4",
-        "C_2H_2",
-        "CH_4"
+        "Verte",
+        "Rouge sombre"
       ],
       "correctIndex": 1,
-      "explanation": "L'ethylene C_2H_4 respecte la formule generale C_n H_{2n} des alcenes."
+      "explanation": "En présence d'un excès de dioxygène, la combustion complète donne une flamme bleue et chaude."
+    },
+    {
+      "question": "Quels sont les deux seuls produits de la combustion complète d'un hydrocarbure ?",
+      "options": [
+        "$\\text{CO}$ et $\\text{H}_2\\text{O}$",
+        "$\\text{CO}_2$ et $\\text{H}_2\\text{O}$",
+        "$\\text{C}$ et $\\text{H}_2\\text{O}$",
+        "$\\text{CO}_2$ et $\\text{H}_2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La combustion complète de tout hydrocarbure produit uniquement du dioxyde de carbone ($\\text{CO}_2$) et de l'eau ($\\text{H}_2\\text{O}$)."
+    },
+    {
+      "question": "Quel gaz incolore, inodore et mortel se forme lors d'une combustion incomplète ?",
+      "options": [
+        "Le dioxygène ($\\text{O}_2$)",
+        "Le monoxyde de carbone ($\\text{CO}$)",
+        "Le diazote ($\\text{N}_2$)",
+        "Le méthane ($\\text{CH}_4$)"
+      ],
+      "correctIndex": 1,
+      "explanation": "En manque de dioxygène, la combustion incomplète produit du carbone (suie) et du monoxyde de carbone ($\\text{CO}$), gaz très toxique."
+    },
+    {
+      "question": "Dans l'équation équilibrée de la combustion complète du butane : $2\\text{C}_4\\text{H}_{10} + a\\text{O}_2 \\to 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$, que vaut $a$ ?",
+      "options": [
+        "$8$",
+        "$10$",
+        "$13$",
+        "$26$"
+      ],
+      "correctIndex": 2,
+      "explanation": "À droite, il y a $8 \\times 2 + 10 \\times 1 = 26$ atomes d'oxygène, soit $13$ molécules de $\\text{O}_2$ ($a = 13$)."
+    },
+    {
+      "question": "Un alcane a une masse molaire de $44\\,\\text{g/mol}$. De quel alcane s'agit-il ?",
+      "options": [
+        "Méthane ($\\text{CH}_4$)",
+        "Éthane ($\\text{C}_2\\text{H}_6$)",
+        "Propane ($\\text{C}_3\\text{H}_8$)",
+        "Butane ($\\text{C}_4\\text{H}_{10}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "$14n + 2 = 44 \\Rightarrow 14n = 42 \\Rightarrow n = 3$, soit le propane $\\text{C}_3\\text{H}_8$."
+    },
+    {
+      "question": "Quel procédé permet de séparer les différents hydrocarbures du pétrole brut à la raffinerie SAR de Mbao ?",
+      "options": [
+        "La filtration",
+        "La distillation fractionnée",
+        "La décantation simple",
+        "Le dosage"
+      ],
+      "correctIndex": 1,
+      "explanation": "La distillation fractionnée sépare les constituants du pétrole brut selon leurs températures d'ébullition."
+    },
+    {
+      "question": "Sachant que l'air contient $20\\%$ de dioxygène, quel volume d'air faut-il pour apporter $40\\,\\text{L}$ de dioxygène ?",
+      "options": [
+        "$8\\,\\text{L}$",
+        "$80\\,\\text{L}$",
+        "$200\\,\\text{L}$",
+        "$400\\,\\text{L}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$V_{\\text{air}} = 5 \\times V(\\text{O}_2) = 5 \\times 40 = 200\\,\\text{L}$."
     }
   ],
   "fiche_memo": [
-    "Un hydrocarbure ne contient que des atomes de carbone (C) et d'hydrogene (H).",
-    "Alcanes (C_n H_{2n+2}) : liaisons simples ; Alcenes (C_n H_{2n}) : une double liaison ; Alcynes (C_n H_{2n-2}) : une triple liaison.",
-    "Combustion complete : necessite un exces de dioxygene, flamme bleue, produits = CO_2 + H_2O.",
-    "Combustion incomplete : defaut de dioxygene, flamme jaune, produits = C (suie) + CO + H_2O.",
-    "Le monoxyde de carbone (CO) est un gaz inodore, insipide et extremement toxique.",
-    "Toujours verifier l'egalite du nombre d'atomes de chaque element chimique lors de l'equilibrage d'une equation."
+    "Un hydrocarbure ne contient que du carbone ($\\text{C}$, $4$ liaisons) et de l’hydrogène ($\\text{H}$, $1$ liaison) : formule $\\text{C}_x\\text{H}_y$.",
+    "Alcanes (saturés, liaisons simples) : $\\text{C}_n\\text{H}_{2n+2}$, masse molaire $M = 14n + 2$ ($\\text{CH}_4$, $\\text{C}_2\\text{H}_6$, $\\text{C}_3\\text{H}_8$, $\\text{C}_4\\text{H}_{10}$).",
+    "Alcènes (1 double liaison $\\text{C}=\\text{C}$) : $\\text{C}_n\\text{H}_{2n}$, $M = 14n$ (ex. éthylène $\\text{C}_2\\text{H}_4$).",
+    "Alcynes (1 triple liaison $\\text{C}\\equiv\\text{C}$) : $\\text{C}_n\\text{H}_{2n-2}$, $M = 14n - 2$ (ex. acétylène $\\text{C}_2\\text{H}_2$).",
+    "Combustion complète (excès de $\\text{O}_2$, flamme bleue) : produit uniquement $\\text{CO}_2$ (trouble l’eau de chaux) et $\\text{H}_2\\text{O}$.",
+    "Équations clés : $\\text{CH}_4 + 2\\text{O}_2 \\to \\text{CO}_2 + 2\\text{H}_2\\text{O}$ ; $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\to 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$ ; $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\to 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$.",
+    "Combustion incomplète (manque de $\\text{O}_2$, flamme jaune fuligineuse) : forme de la suie ($\\text{C}$) et du monoxyde de carbone ($\\text{CO}$) mortel.",
+    "Volume d’air nécessaire : $V_{\\text{air}} = 5 \\times V(\\text{O}_2)$ car l’air contient $20\\%$ de dioxygène."
   ],
   "lexique": [
     {
       "terme": "Hydrocarbure",
-      "definition": "Compose organique forme exclusivement d'atomes de carbone et d'hydrogene."
+      "definition": "Composé organique constitué uniquement d'atomes de carbone et d'hydrogène ($\\text{C}_x\\text{H}_y$)."
     },
     {
       "terme": "Alcane",
-      "definition": "Hydrocarbure sature ne comportant que des liaisons simples carbone-carbone."
+      "definition": "Hydrocarbure saturé ne comportant que des liaisons simples carbone-carbone, de formule $\\text{C}_n\\text{H}_{2n+2}$."
     },
     {
-      "terme": "Combustion",
-      "definition": "Reaction chimique exothermique d'oxydation d'un combustible par un comburant."
+      "terme": "Alcène",
+      "definition": "Hydrocarbure insaturé comportant une double liaison carbone-carbone ($\\text{C}=\\text{C}$), de formule $\\text{C}_n\\text{H}_{2n}$."
     },
     {
-      "terme": "Monoxyde de carbone",
-      "definition": "Gaz toxique (CO) issu des combustions incompletes, empechant l'oxygénation du sang."
+      "terme": "Alcyne",
+      "definition": "Hydrocarbure insaturé comportant une triple liaison carbone-carbone ($\\text{C}\\equiv\\text{C}$), de formule $\\text{C}_n\\text{H}_{2n-2}$."
     },
     {
-      "terme": "Stoechiometrie",
-      "definition": "Etude des proportions quantitatives des reactifs et des produits dans une reaction chimique."
+      "terme": "Isomères",
+      "definition": "Molécules ayant la même formule brute mais des formules développées (arrangements des atomes) différentes."
     },
     {
-      "terme": "Alcene",
-      "definition": "Hydrocarbure insature possedant une double liaison carbone-carbone."
+      "terme": "Combustion complète",
+      "definition": "Combustion d'un hydrocarbure dans un excès de dioxygène, à flamme bleue, produisant uniquement $\\text{CO}_2$ et $\\text{H}_2\\text{O}$."
+    },
+    {
+      "terme": "Combustion incomplète",
+      "definition": "Combustion en défaut de dioxygène, à flamme jaune fuligineuse, produisant du carbone ($\\text{C}$) et du monoxyde de carbone ($\\text{CO}$) toxique."
+    },
+    {
+      "terme": "Distillation fractionnée",
+      "definition": "Technique de raffinage permettant de séparer les hydrocarbures du pétrole brut selon leurs températures d'ébullition."
+    },
+    {
+      "terme": "Gaz à effet de serre",
+      "definition": "Gaz (tel que $\\text{CO}_2$ ou $\\text{CH}_4$) retenant la chaleur dans l'atmosphère et contribuant au réchauffement climatique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Familles",
+      "front": "Quelles sont les formules générales des alcanes, alcènes et alcynes ?",
+      "back": "Alcanes : $\\text{C}_n\\text{H}_{2n+2}$ ; Alcènes : $\\text{C}_n\\text{H}_{2n}$ ; Alcynes : $\\text{C}_n\\text{H}_{2n-2}$."
+    },
+    {
+      "tag": "Nomenclature",
+      "front": "Citer les quatre premiers alcanes et leurs formules brutes.",
+      "back": "Méthane ($\\text{CH}_4$), éthane ($\\text{C}_2\\text{H}_6$), propane ($\\text{C}_3\\text{H}_8$), butane ($\\text{C}_4\\text{H}_{10}$)."
+    },
+    {
+      "tag": "Insaturés",
+      "front": "Quelles sont les formules de l'éthylène et de l'acétylène ?",
+      "back": "Éthylène (éthène) : $\\text{C}_2\\text{H}_4$ (double liaison) ; Acétylène (éthyne) : $\\text{C}_2\\text{H}_2$ (triple liaison)."
+    },
+    {
+      "tag": "Combustion",
+      "front": "Écrire l'équation bilan de la combustion complète du butane.",
+      "back": "$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$."
+    },
+    {
+      "tag": "Sécurité",
+      "front": "Comment reconnaît-on une combustion incomplète et quel est son principal danger ?",
+      "back": "Flamme jaune fuligineuse qui noircit les marmites. Danger : formation de monoxyde de carbone ($\\text{CO}$), gaz inodore et mortel."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on le volume d’air à partir du volume de dioxygène ?",
+      "back": "$V_{\\text{air}} = 5 \\times V(\\text{O}_2)$ car l'air contient environ $20\\%$ (soit $1/5$) de dioxygène."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 5 : Chimie",
-  "resume_court": "Etude des familles d'hydrocarbures (alcanes, alcenes, alcynes), de leurs formules generales et analyse detaillee des combustions completes et incompletes avec leurs impacts securitaires."
+  }
 }

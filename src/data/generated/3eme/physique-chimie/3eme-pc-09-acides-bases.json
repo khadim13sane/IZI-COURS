@@ -1,128 +1,162 @@
 {
   "id": "3eme-pc-09-acides-bases",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "physique-chimie",
   "numero_chapitre": 9,
   "titre_chapitre": "C2. Acides et bases",
   "duree_heures": 4,
+  "partie": "Partie 5 : Chimie",
+  "resume_court": "Étude des solutions acides, basiques et neutres : échelle de pH, indicateurs colorés (BBT), ions H+ et OH-, dilution, réaction de neutralisation acide-base (H+ + OH- -> H2O) et dosage volumétrique (Ca·Va = Cb·Vb).",
   "objectifs_pedagogiques": [
-    "Classer une solution aqueuse selon son pH (acide, neutre, basique)",
-    "Associer la nature de la solution aux concentrations en ions $H^+$ et $OH^-$",
-    "Connaître les zones de virements des indicateurs colorés usuels",
-    "Écrire l'équation ionique de la neutralisation acido-basique",
-    "Exploiter la relation d'équivalence $C_a \\cdot V_a = C_b \\cdot V_b$ lors d'un dosage",
-    "Appliquer les règles de sécurité lors de la dilution d'un acide fort"
+    "Classer une solution aqueuse (acide, neutre, basique) à partir de son pH et de la teinte du bleu de bromothymol (BBT)",
+    "Identifier les ions responsables du caractère acide ($\\text{H}^+$ ou $\\text{H}_3\\text{O}^+$) et du caractère basique ($\\text{OH}^-$)",
+    "Prévoir le sens de variation du pH lors de la dilution d’une solution acide ou basique",
+    "Écrire l’équation bilan de la réaction acide-base ($\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$) et reconnaître le sel formé",
+    "Réaliser les calculs d’un dosage acido-basique à l’équivalence grâce à la relation $C_a V_a = C_b V_b$"
   ],
   "prerequis": [
-    "Notions de solution aqueuse, de soluté et de solvant",
-    "Test d'identification de quelques ions (ions hydrogène et hydroxyde)",
-    "Manipulation de la verrerie jaugée et des balances de laboratoire"
+    "Concentration molaire $C = n / V$ et préparation de solutions par dilution",
+    "Notion d’ion positif (cation) et d’ion négatif (anion) en solution aqueuse",
+    "Équilibrage d’équations chimiques simples"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Sur l'échelle de pH (à $25\\,^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
+      "options": [
+        "Entre $7$ et $14$",
+        "Entre $0$ et $7$ (strictement inférieur à $7$)",
+        "Égal à $7$",
+        "Supérieur à $14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une solution aqueuse est acide si $0 \\le \\text{pH} < 7$, neutre si $\\text{pH} = 7$, et basique si $7 < \\text{pH} \\le 14$."
+    },
+    {
+      "question": "Parmi les liquides du quotidien au Sénégal suivants, lequel est acide ?",
+      "options": [
+        "L'eau distillée",
+        "Le jus de citron ou de tamarin",
+        "L'eau de Javel",
+        "Une solution de soude"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jus de citron (pH $\\approx 2,3$) et le jus de tamarin (dakar) sont riches en acides organiques, donc acides."
+    },
+    {
+      "question": "Quel ion est présent dans toutes les solutions acides ?",
+      "options": [
+        "L'ion sodium $\\text{Na}^+$",
+        "L'ion chlorure $\\text{Cl}^-$",
+        "L'ion hydrogène $\\text{H}^+$",
+        "L'ion hydroxyde $\\text{OH}^-$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le caractère acide d'une solution aqueuse est dû à la présence majoritaire d'ions hydrogène $\\text{H}^+$ (notés aussi ions hydronium $\\text{H}_3\\text{O}^+$)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Échelle de pH et nature des solutions aqueuses",
+      "titre": "1. Solutions acides, basiques et neutres : ions et échelle de pH",
       "explication_complete": [
-        "Dans la vie courante et dans l'industrie, nous sommes fréquemment en contact avec des solutions chimiques dont le caractère peut être acide, neutre ou basique. Pour caractériser quantitativement ce comportement, on utilise une grandeur sans dimension appelée le potentiel hydrogène, notée pH. L'échelle de pH s'étend de $0$ à $14$ à la température de $25\\,^{\\circ}\\text{C}$.",
-        "Une solution est dite acide si son pH est strictement inférieur à $7$ ($pH < 7$). Plus le pH est faible, plus la solution est fortement acide. Inversement, une solution est dite basique (ou alcaline) si son pH est strictement supérieur à $7$ ($pH > 7$). Plus le pH se rapproche de $14$, plus la solution est fortement basique. Enfin, une solution dont le pH est exactement égal à $7$ à $25\\,^{\\circ}\\text{C}$ est qualifiée de neutre, comme c'est le cas de l'eau pure.",
-        "Au niveau microscopique, le caractère acide d'une solution aqueuse est dû à la présence majoritaire d'ions oxonium, notés simplement ions hydrogène $H^+_{(aq)}$ (ou plus rigoureusement $H_3O^+$). En revanche, le caractère basique est lié à la prédominance des ions hydroxyde $OH^-_{(aq)}$. Dans une solution neutre, les concentrations de ces deux entités ioniques sont rigoureusement égales."
+        "Toutes les solutions aqueuses contiennent des ions hydrogène $\\text{H}^+$ (également notés ions hydronium $\\text{H}_3\\text{O}^+$) et des ions hydroxyde $\\text{OH}^-$. C'est la proportion relative de ces deux ions qui détermine la nature acide, neutre ou basique de la solution.",
+        "Une solution est acide lorsqu'elle contient plus d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$. Exemples courants : acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$), acide sulfurique ($2\\text{H}^+ + \\text{SO}_4^{2-}$), jus de citron, vinaigre, jus de bissap. Une solution est basique lorsqu'elle contient plus d'ions $\\text{OH}^-$ que d'ions $\\text{H}^+$. Exemples : soude ou hydroxyde de sodium ($\\text{Na}^+ + \\text{OH}^-$), potasse ($\\text{K}^+ + \\text{OH}^-$), eau de Javel, eau de chaux, eau savonneuse. Une solution est neutre lorsqu'elle contient autant d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$ (eau pure, eau salée $\\text{NaCl}$).",
+        "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
+        "Au laboratoire, on mesure le pH de deux façons : à l'aide de papier pH (qui prend une couleur comparée à un nuancier, donnant une valeur approchée à l'unité près) ou à l'aide d'un pH-mètre électronique (qui donne une mesure précise au dixième ou au centième près). Les acides et bases concentrés sont corrosifs : il faut porter blouse, gants et lunettes de protection lors de leur manipulation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Classification selon l'échelle de pH",
-          "contenu": "À $25\\,^{\\circ}\\text{C}$ : \\n- Si $0 \\le pH < 7$ : la solution est acide ($[H^+] > [OH^-]$). \\n- Si $pH = 7$ : la solution est neutre ($[H^+] = [OH^-]$). \\n- Si $7 < pH \\le 14$ : la solution est basique ($[H^+] < [OH^-]$)."
+          "titre": "Classification selon le pH (à 25 °C)",
+          "contenu": "Acide : $0 \\le \\text{pH} < 7$ (majorité d'ions $\\text{H}^+$). Neutre : $\\text{pH} = 7$ (autant de $\\text{H}^+$ que de $\\text{OH}^-$). Basique : $7 < \\text{pH} \\le 14$ (majorité d'ions $\\text{OH}^-$)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Sens de variation de l’acidité",
+          "contenu": "Attention : plus un acide est fort ou concentré, plus son pH est PETIT (proche de $0$). Une solution de $\\text{pH} = 1$ est beaucoup plus acide qu'une solution de $\\text{pH} = 5$."
+        }
+      ],
+      "formules": [
+        "\\text{Acide} : \\text{pH} < 7 \\quad (\\text{ions } \\text{H}^+)",
+        "\\text{Neutre} : \\text{pH} = 7",
+        "\\text{Basique} : \\text{pH} > 7 \\quad (\\text{ions } \\text{OH}^-)"
+      ]
+    },
+    {
+      "titre": "2. Indicateurs colorés (BBT) et effet de la dilution sur le pH",
+      "explication_complete": [
+        "Un indicateur coloré acido-basique est une substance chimique qui change de couleur selon la nature acide, neutre ou basique du milieu dans lequel on verse quelques gouttes. Il permet de reconnaître rapidement le caractère d'une solution sans appareil électrique.",
+        "L'indicateur le plus étudié au programme du BFEM Sénégal est le bleu de bromothymol (BBT). Ses trois teintes caractéristiques doivent être connues par cœur : le BBT est JAUNE en milieu acide ($\\text{pH} < 6$), VERT en milieu neutre (autour de $\\text{pH} = 7$) et BLEU en milieu basique ($\\text{pH} > 7,6$). D'autres indicateurs existent, comme la phénolphtaléine (incolore en milieu acide ou neutre, rose violacé en milieu basique) ou l'hélianthine (rouge en milieu acide, jaune en milieu basique).",
+        "Lorsqu'on dilue une solution acide en ajoutant de l'eau distillée, la concentration en ions $\\text{H}^+$ diminue : la solution devient moins acide, donc son pH AUGMENTE en se rapprochant de $7$, sans jamais dépasser $7$ (une solution acide diluée reste toujours acide).",
+        "Inversement, lorsqu'on dilue une solution basique en ajoutant de l'eau distillée, la concentration en ions $\\text{OH}^-$ diminue : la solution devient moins basique, donc son pH DIMINUE en se rapprochant de $7$, sans jamais descendre en dessous de $7$. Dans les deux cas, la dilution rapproche le pH de la neutralité ($7$)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Couleurs du Bleu de Bromothymol (BBT)",
+          "contenu": "Milieu acide : BBT JAUNE. Milieu neutre : BBT VERT. Milieu basique : BBT BLEU. Retenir l'ordre : Jaune (acide) - Vert (neutre) - Bleu (basique)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Prévoir l’évolution du pH lors d’une dilution",
+          "contenu": "La dilution rapproche toujours le pH de $7$ sans jamais franchir la frontière $\\text{pH} = 7$ : pour un acide, le pH augmente vers $7$ ; pour une base, le pH diminue vers $7$."
+        }
+      ],
+      "formules": [
+        "\\text{Dilution acide} : \\text{pH} \\nearrow 7",
+        "\\text{Dilution base} : \\text{pH} \\searrow 7"
+      ]
+    },
+    {
+      "titre": "3. Réaction entre un acide et une base (neutralisation)",
+      "explication_complete": [
+        "Lorsqu'on mélange une solution d'acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$) et une solution d'hydroxyde de sodium ou soude ($\\text{Na}^+ + \\text{OH}^-$), on observe une élévation de température du mélange : la réaction acido-basique est exothermique (elle dégage de la chaleur).",
+        "Si l'on suit la réaction à l'aide de quelques gouttes de BBT, la couleur passe progressivement du jaune au vert (neutralité exacte) puis au bleu si l'on continue à verser de la soude. Lorsque le mélange devient neutre (BBT vert, $\\text{pH} = 7$), tous les ions $\\text{H}^+$ apportés par l'acide ont réagi avec tous les ions $\\text{OH}^-$ apportés par la base pour former des molécules d'eau.",
+        "L'équation bilan ionique simplifiée de toute réaction entre un acide fort et une base forte s'écrit : $$\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$$ (ou avec les ions hydronium : $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\text{H}_2\\text{O}$). Les ions $\\text{Na}^+$ et $\\text{Cl}^-$ ne participent pas à la réaction : ce sont des ions spectateurs (ou indifférents).",
+        "Si l'on fait évaporer l'eau de la solution neutre obtenue, il reste au fond du récipient un dépôt solide blanc de chlorure de sodium ($\\text{NaCl}$), qui n'est autre que le sel de cuisine. L'équation globale de la réaction s'écrit : $$\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$$. Plus généralement, la réaction entre un acide et une base produit un sel et de l'eau."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Équation de la réaction acide-base",
+          "contenu": "Équation ionique essentielle : $\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$. Équation globale avec $\\text{HCl}$ et $\\text{NaOH}$ : $(\\text{H}^+ + \\text{Cl}^-) + (\\text{Na}^+ + \\text{OH}^-) \\to (\\text{Na}^+ + \\text{Cl}^-) + \\text{H}_2\\text{O}$. La réaction est totale, rapide et exothermique."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Identification du pH d'un produit domestique",
-          "contenu": "Un berlingot d'acide chlorhydrique utilisé pour détartrer les sanitaires au Sénégal présente un pH égal à $1$. Du jus de citron fraîchement pressé à Dakar a un pH d'environ $2{,}5$. De l'eau de Javel commerciale possède un pH voisin de $12$.",
-          "conclusion": "L'acide chlorhydrique et le jus de citron sont des solutions acides (pH < 7), l'eau de Javel est une solution basique (pH > 7)."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Limites de l'échelle de pH",
-          "contenu": "L'échelle de pH de $0$ à $14$ n'est valable qu'à la température ordinaire de $25\\,^{\\circ}\\text{C}$. Pour des solutions extrêmement concentrées, le pH peut théoriquement devenir négatif ou dépasser $14$."
+          "titre": "Nature d’un mélange acide-base hors équivalence",
+          "contenu": "On mélange $20\\,\\text{mL}$ d'acide chlorhydrique de concentration $0,1\\,\\text{mol/L}$ avec $30\\,\\text{mL}$ de soude de concentration $0,1\\,\\text{mol/L}$. Quelle est la nature du mélange final et quelle couleur prend le BBT ?",
+          "conclusion": "Quantités initiales : $n(\\text{H}^+) = 0,1 \\times 0,020 = 0,002\\,\\text{mol}$ et $n(\\text{OH}^-) = 0,1 \\times 0,030 = 0,003\\,\\text{mol}$. Comme $n(\\text{OH}^-) > n(\\text{H}^+)$, les ions $\\text{OH}^-$ sont en excès ($0,001\\,\\text{mol}$ restant). Le mélange final est donc basique ($\\text{pH} > 7$) et le BBT prend une teinte BLEUE."
         }
       ],
       "formules": [
-        "pH < 7 \\implies [H^+] > [OH^-]",
-        "pH = 7 \\implies [H^+] = [OH^-]",
-        "pH > 7 \\implies [H^+] < [OH^-]"
+        "\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}",
+        "\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}"
       ]
     },
     {
-      "titre": "2. Indicateurs colorés usuels",
+      "titre": "4. Dosage (titrage) acido-basique et relation à l’équivalence",
       "explication_complete": [
-        "Pour mesurer de manière précise le pH d'une solution, on utilise un pH-mètre ou du papier pH. Cependant, en milieu scolaire ou lors d'expériences qualitatives, on emploie souvent des indicateurs colorés. Un indicateur coloré acido-basique est une substance organique dont la couleur dépend du pH de la solution dans laquelle elle est introduite.",
-        "Chaque indicateur change de couleur dans une zone de pH spécifique appelée zone de virage. Parmi les indicateurs les plus couramment utilisés dans les laboratoires des collèges et lycées du Sénégal, on trouve le Bleu de Bromothymol (BBT), l'hélianthine et la phénolphtaléine.",
-        "Le BBT est jaune en milieu acide, vert à la neutralité (autour de pH 7) et bleu en milieu basique. L'hélianthine est rouge en milieu fortement acide et jaune en milieu basique. Quant à la phénolphtaléine, elle est incolore en milieu acide ou neutre, et prend une teinte rose fuchsia en milieu basique."
+        "Le dosage (ou titrage) acido-basique est une technique expérimentale permettant de déterminer la concentration molaire inconnue d'une solution acide (ou basique) en la faisant réagir avec une solution basique (ou acide) de concentration connue, appelée solution titrante.",
+        "Dans le dispositif classique du dosage de l'acide chlorhydrique par la soude, on place un volume précis $V_a$ de solution acide (mesuré à la pipette jaugée) dans un bécher ou un erlenmeyer, et on y ajoute quelques gouttes de BBT (la solution devient jaune). On remplit une burette graduée avec la solution de soude de concentration connue $C_b$, puis on verse la soude goutte à goutte tout en agitant.",
+        "L'équivalence acido-basique est atteinte à la goutte près lorsque le BBT vire au VERT (neutralisation exacte). On lit alors sur la burette le volume $V_b$ de base versé. À l'équivalence, les quantités de matière d'ions $\\text{H}^+$ et d'ions $\\text{OH}^-$ sont exactement égales : $$n(\\text{H}^+) = n(\\text{OH}^-)$$.",
+        "Pour un monoacide ($\\text{HCl}$, $\\text{HNO}_3$) dosé par une monobase ($\\text{NaOH}$, $\\text{KOH}$), on a $n(\\text{H}^+) = C_a \\cdot V_a$ et $n(\\text{OH}^-) = C_b \\cdot V_b$, d'où la relation fondamentale à l'équivalence : $$C_a \\cdot V_a = C_b \\cdot V_b$$. Cette relation permet de calculer directement la concentration inconnue : $C_a = \\frac{C_b \\cdot V_b}{V_a}$. Remarque : dans le cas d'un diacide comme l'acide sulfurique $\\text{H}_2\\text{SO}_4$ (qui libère $2$ ions $\\text{H}^+$ par molécule), la relation devient $2 C_a V_a = C_b V_b$."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Teintes des indicateurs colorés usuels",
-          "contenu": "1. Bleu de Bromothymol (BBT) : Jaune ($pH < 6{,}0$) | Vert ($6{,}0 \\le pH \\le 7{,}6$) | Bleu ($pH > 7{,}6$). \\n2. Hélianthine : Rouge ($pH < 3{,}1$) | Orange ($3{,}1 \\le pH \\le 4{,}4$) | Jaune ($pH > 4{,}4$). \\n3. Phénolphtaléine : Incolore ($pH < 8{,}2$) | Rose ($8{,}2 \\le pH \\le 10{,}0$) | Fuchsia ($pH > 10{,}0$)."
+          "titre": "Relation à l’équivalence d’un dosage",
+          "contenu": "Pour un monoacide ($\\text{HCl}$) et une monobase ($\\text{NaOH}$), à l'équivalence : $n_a = n_b \\Rightarrow C_a \\cdot V_a = C_b \\cdot V_b$. Les volumes $V_a$ et $V_b$ peuvent être laissés tous les deux en $\\text{mL}$ (ou tous les deux en $\\text{L}$) dans le rapport."
         },
         {
           "type": "METHODE",
-          "titre": "Choisir un indicateur coloré pour un titrage",
-          "contenu": "Pour qu'un indicateur coloré permette de repérer précisément l'équivalence lors d'un dosage acido-basique, il faut impérativement que sa zone de virage contienne le pH à l'équivalence de la réaction étudiée."
+          "titre": "Réussir un exercice de dosage au BFEM",
+          "contenu": "1) Identifier la solution dosée et la solution titrante. 2) Écrire l'équation bilan $\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$. 3) Écrire la relation à l'équivalence $C_a V_a = C_b V_b$. 4) Isoler l'inconnue, vérifier l'homogénéité des unités et calculer la concentration massique $C_m = C \\cdot M$ si demandée."
         }
       ],
       "formules": [
-        "BBT : \\text{Jaune} \\xrightarrow{6{,}0 - 7{,}6} \\text{Bleu}",
-        "Phénolphtaléine : \\text{Incolore} \\xrightarrow{8{,}2 - 10{,}0} \\text{Rose}"
-      ]
-    },
-    {
-      "titre": "3. Réaction acido-basique et principe du dosage",
-      "explication_complete": [
-        "Mettre en contact une solution acide et une solution basique provoque une réaction chimique appelée réaction acido-basique ou neutralisation. Au cours de cette transformation, les ions hydrogène $H^+_{(aq)}$ fournis par l'acide réagissent avec les ions hydroxyde $OH^-_{(aq)}$ fournis par la base pour former des molécules d'eau neutres.",
-        "L'équation ionique bilan simplifiée de cette réaction exprime l'essentiel du phénomène : $$H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}$$",
-        "Le dosage (ou titrage) acido-basique est une technique expérimentale qui permet de déterminer la concentration molaire inconnue d'une solution en réagissant un volume mesuré de cette solution avec une autre solution de concentration parfaitement connue, appelée solution titrante. On atteint le point d'équivalence lorsque les réactifs ont été mélangés dans des proportions stœchiométriques exactes.",
-        "À l'équivalence pour un monoacide et une monobase, la quantité de matière d'ions $H^+$ introduite est égale à la quantité de matière d'ions $OH^-$ apportée : $n(H^াইভ) = n(OH^-)$. Cela se traduit par la relation fondamentale des dosages : $$C_a \\cdot V_a = C_b \\cdot V_b$$ où $C_a$ et $V_a$ représentent respectivement la concentration molaire et le volume de la solution acide, et $C_b, V_b$ ceux de la solution basique."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Relation d'équivalence acido-basique",
-          "contenu": "À l'équivalence d'un dosage entre un acide fort et une base forte (monobase et monoacide) : $$C_a \\cdot V_a = C_b \\cdot V_b$$"
-        },
-        {
-          "type": "METHODE",
-          "titre": "Conduite pratique d'un titrage colorimétrique",
-          "contenu": "1. Remplir la burette graduée avec la solution titrante. \\n2. Prélever un volume précis $V_a$ (ou $V_b$) de la solution à doser à l'aide d'une pipette jaugée et le verser dans un Erlenmeyer. \\n3. Ajouter quelques gouttes d'indicateur coloré adapté. \\n4. Verser progressivement la solution titrante jusqu'au virage de l'indicateur (point d'équivalence)."
-        }
-      ],
-      "formules": [
-        "H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}",
+        "n(\\text{H}^+) = n(\\text{OH}^-)",
         "C_a \\cdot V_a = C_b \\cdot V_b",
         "C_a = \\frac{C_b \\cdot V_b}{V_a}"
-      ]
-    },
-    {
-      "titre": "4. Sécurité au laboratoire et dilution d'un acide",
-      "explication_complete": [
-        "Les solutions acides et basiques concentrées manipulées dans les laboratoires de chimie présentent des risques majeurs de brûlures chimiques graves pour la peau et les yeux. Le port de la blouse en coton, des lunettes de protection et des gants est donc strictement obligatoire.",
-        "La règle d'or indérogeable en matière de dilution est de toujours verser l'acide concentré dans l'eau, et JAMAIS l'eau dans l'acide. En effet, la dissolution d'un acide fort dans l'eau est un phénomène fortement exothermique (qui dégage beaucoup de chaleur). Verser de l'eau dans l'acide provoquerait une ébullition brutale locale et des projections d'acide corrosif.",
-        "Lors de la dilution d'une solution, la quantité de matière de soluté se conserve : $n_{\\text{initiale}} = n_{\\text{finale}}$. Par conséquent, si on prélève un volume $V_0$ d'une solution mère de concentration $C_0$ pour obtenir un volume $V_1$ de solution fille, on a la relation : $C_0 \\cdot V_0 = C_1 \\cdot V_1$."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Règle absolue de sécurité",
-          "contenu": "J'ajoute TOUJOURS l'acide dans l'eau (AAAA : Asperger l'Acide dans l'Eau est Absurde ? Non : Toujours Verser l'Acide dans l'Eau)."
-        },
-        {
-          "type": "REGLE",
-          "titre": "Conservation de la quantité de matière lors d'une dilution",
-          "contenu": "$$C_0 \\cdot V_0 = C_1 \\cdot V_1$$"
-        }
-      ],
-      "formules": [
-        "n_{\\text{initiale}} = n_{\\text{finale}}",
-        "C_0 \\cdot V_0 = C_1 \\cdot V_1"
       ]
     }
   ],
@@ -130,164 +164,294 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Classification de solutions usuelles à Dakar",
-      "enonce": "Au cours d'une séance de travaux pratiques au lycée de Grand Yoff à Dakar, un groupe d'élèves mesure le pH de trois solutions prélevées dans l'environnement quotidien : Solution A (eau de source du Fouta) : pH = 6,5 ; Solution B (vinaigre blanc) : pH = 2,8 ; Solution C (lait de chaux) : pH = 11,5. Classer ces solutions en acides, neutres ou basiques et indiquer la nature des ions prédominants dans chacune d'elles.",
+      "titre": "Classement de solutions et teinte du BBT",
+      "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
       "corrige_etapes": [
-        "Solution A (pH = 6,5) : Le pH est inférieur à 7, donc la solution A est acide. Les ions majoritaires sont les ions hydrogène $H^+$.",
-        "Solution B (pH = 2,8) : Le pH est inférieur à 7, donc la solution B est acide. Les ions majoritaires sont les ions hydrogène $H^+$.",
-        "Solution C (pH = 11,5) : Le pH est supérieur à 7, donc la solution C est basique. Les ions majoritaires sont les ions hydroxyde $OH^-$."
+        "1. Classement : solutions acides : A ($\\text{pH} = 3,2$) et D ($\\text{pH} = 1,0$) ; solution neutre : C ($\\text{pH} = 7,0$) ; solutions basiques : B ($\\text{pH} = 10,8$) et E ($\\text{pH} = 13,0$).",
+        "2. La solution la plus acide est celle dont le pH est le plus petit : solution D ($\\text{pH} = 1,0$). La solution la plus basique est celle dont le pH est le plus grand : solution E ($\\text{pH} = 13,0$).",
+        "3. Teinte du BBT : jaune dans A (acide), bleu dans B (basique), vert dans C (neutre).",
+        "4. En diluant la solution acide D, son pH augmente et se rapproche de $7$ sans jamais atteindre ni dépasser $7$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Virage d'un indicateur coloré",
-      "enonce": "On ajoute quelques gouttes de Bleu de Bromothymol (BBT) dans un bécher contenant une solution d'acide chlorhydrique de pH = 2. Quelle est la couleur observée ? On verse ensuite progressivement de la soude (hydroxyde de sodium) jusqu'à obtenir un pH de 8,5. Quelle est la nouvelle couleur observée ?",
+      "titre": "Dosage direct d’un acide chlorhydrique par la soude",
+      "enonce": "Pour déterminer la concentration molaire $C_a$ d'une solution d'acide chlorhydrique, on en prélève un volume $V_a = 20\\,\\text{mL}$ auquel on ajoute quelques gouttes de BBT. On verse ensuite une solution d'hydroxyde de sodium (soude) de concentration $C_b = 0,2\\,\\text{mol/L}$. Le BBT vire au vert lorsqu'on a versé un volume $V_b = 15\\,\\text{mL}$ de soude.\n1. Quelle était la couleur du BBT avant le début du versement ?\n2. Écrire l'équation bilan ionique de la réaction qui se produit.\n3. Calculer la concentration molaire $C_a$ de la solution d'acide chlorhydrique.\n4. Calculer sa concentration massique $C_{ma}$ (on donne $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$).",
       "corrige_etapes": [
-        "À pH = 2, la solution est acide. Le BBT en milieu acide (pH < 6,0) prend une teinte jaune.",
-        "Après addition de soude, le pH passe à 8,5. À ce pH supérieur à 7,6, le BBT vire au bleu."
+        "1. Avant le versement de soude, la solution est acide : le BBT est jaune.",
+        "2. Équation bilan ionique : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$.",
+        "3. À l'équivalence : $C_a \\cdot V_a = C_b \\cdot V_b \\Rightarrow C_a = \\frac{C_b \\cdot V_b}{V_a} = \\frac{0,2 \\times 15}{20} = 0,15\\,\\text{mol/L}$.",
+        "4. Masse molaire : $M(\\text{HCl}) = 1 + 35,5 = 36,5\\,\\text{g/mol}$. Concentration massique : $C_{ma} = C_a \\cdot M(\\text{HCl}) = 0,15 \\times 36,5 = 5,475\\,\\text{g/L}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Dosage d'un détartrant ménager",
-      "enonce": "Un laboratoire de contrôle qualité à Thiès souhaite déterminer la concentration molaire $C_a$ en ions $H^+$ d'un détartrant liquide. Pour cela, on prélève un volume $V_a = 10\\,\\text{mL}$ de ce détartrant que l'on dose par une solution aqueuse d'hydroxyde de sodium (soude) de concentration molaire $C_b = 0{,}10\\,\\text{mol/L}$. L'équivalence acido-basique est atteinte lorsqu'on a versé un volume de soude $V_b = 15\\,\\text{mL}$. 1. Écrire l'équation ionique de la réaction. 2. Calculer la concentration $C_a$ du détartrant.",
+      "titre": "Mélange acide-base non équivalent et recherche de la neutralité",
+      "enonce": "On mélange un volume $V_a = 40\\,\\text{mL}$ d'acide chlorhydrique de concentration $C_a = 0,25\\,\\text{mol/L}$ avec un volume $V_b = 30\\,\\text{mL}$ de soude de concentration $C_b = 0,2\\,\\text{mol/L}$.\n1. Calculer les quantités de matière initiales $n_a$ d'ions $\\text{H}^+$ et $n_b$ d'ions $\\text{OH}^-$ mises en présence.\n2. Le mélange obtenu est-il acide, neutre ou basique ? Justifier.\n3. Quelle couleur prend le BBT dans ce mélange ?\n4. Quel volume supplémentaire $V'_b$ de la même solution de soude ($C_b = 0,2\\,\\text{mol/L}$) faut-il ajouter pour atteindre exactement la neutralité ?",
       "corrige_etapes": [
-        "1. Équation de la neutralisation : $$H^+_{(aq)} + OH^-_{(aq)} \\rightarrow H_2O_{(l)}$$",
-        "2. À l'équivalence : $C_a \\cdot V_a = C_b \\cdot V_b$.",
-        "On isole $C_a$ : $$C_a = \\frac{C_b \\cdot V_b}{V_a}$$",
-        "A.N. : $C_a = \\frac{0{,}10 \\times 15}{10} = 0{,}15\\,\\text{mol/L}$."
+        "1. Conversions : $V_a = 0,040\\,\\text{L}$ et $V_b = 0,030\\,\\text{L}$.\n- $n_a = C_a \\cdot V_a = 0,25 \\times 0,040 = 0,010\\,\\text{mol}$.\n- $n_b = C_b \\cdot V_b = 0,2 \\times 0,030 = 0,006\\,\\text{mol}$.",
+        "2. Comme $n_a > n_b$ ($0,010 > 0,006$), les ions $\\text{H}^+$ sont en excès : il reste $n(\\text{H}^+)_{\\text{excès}} = 0,010 - 0,006 = 0,004\\,\\text{mol}$. Le mélange est donc acide.",
+        "3. En milieu acide, le BBT prend une coloration jaune.",
+        "4. Pour neutraliser les $0,004\\,\\text{mol}$ d'ions $\\text{H}^+$ en excès, il faut apporter $n'_b = 0,004\\,\\text{mol}$ d'ions $\\text{OH}^-$ : $V'_b = \\frac{n'_b}{C_b} = \\frac{0,004}{0,2} = 0,020\\,\\text{L} = 20\\,\\text{mL}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'un dispositif de dosage acido-basique comportant une burette graduée contenant la soude, un agitateur magnétique, un erlenmeyer contenant le détartrant et le BBT."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Préparation d'une solution diluée pour analyse (BFEM)",
-      "enonce": "Dans une industrie chimique à Rufisque, on dispose d'une solution mère d'acide sulfurique de concentration $C_0 = 2{,}0\\,\\text{mol/L}$. On désire préparer $V_1 = 500\\,\\text{mL}$ d'une solution fille de concentration $C_1 = 0{,}05\\,\\text{mol/L}$. 1. Calculer le volume $V_0$ de solution mère à prélever. 2. Décrire brièvement le mode opératoire en insistant sur la règle de sécurité à respecter lors de la manipulation de cet acide.",
+      "type": "Approfondissement",
+      "titre": "Masse de sel formé après neutralisation",
+      "enonce": "On neutralise exactement $V_a = 50\\,\\text{mL}$ d'une solution d'acide chlorhydrique de concentration $C_a = 0,4\\,\\text{mol/L}$ par une solution d'hydroxyde de sodium ($\\text{NaOH}$) de concentration $C_b = 0,5\\,\\text{mol/L}$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer le volume $V_b$ de solution de soude nécessaire à la neutralisation.\n2. Écrire l'équation bilan globale de la réaction et nommer le sel formé.\n3. Calculer la quantité de matière de sel formé, puis la masse $m$ de sel que l'on recueille après évaporation complète de l'eau.",
       "corrige_etapes": [
-        "1. Conservation de la quantité de matière : $C_0 \\cdot V_0 = C_1 \\cdot V_1$.",
-        "On tire $V_0$ : $$V_0 = \\frac{C_1 \\cdot V_1}{C_0}$$",
-        "A.N. : $V_0 = \\frac{0{,}05 \\times 500}{2{,}0} = 12{,}5\\,\\text{mL}$.",
-        "2. Mode opératoire et sécurité : À l'aide d'une pipette jaugée munie d'une propipette, prélever $12{,}5\\,\\text{mL}$ de solution mère. Les verser lentement et avec agitation dans une fiole jaugée de $500\\,\\text{mL}$ contenant déjà un peu d'eau distillée, en respectant la règle de sécurité fondamentale : toujours verser l'acide dans l'eau et jamais l'inverse. Compléter ensuite jusqu'au trait de jauge."
+        "1. À l'équivalence : $C_a V_a = C_b V_b \\Rightarrow V_b = \\frac{C_a \\cdot V_a}{C_b} = \\frac{0,4 \\times 50}{0,5} = 40\\,\\text{mL}$.",
+        "2. Équation bilan : $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$. Le sel formé est le chlorure de sodium ($\\text{NaCl}$).",
+        "3. D'après la stœchiométrie, $1\\,\\text{mol}$ de $\\text{HCl}$ donne $1\\,\\text{mol}$ de $\\text{NaCl}$. Donc $n(\\text{NaCl}) = n_a = C_a \\cdot V_a = 0,4 \\times 0,050 = 0,02\\,\\text{mol}$.",
+        "4. Masse molaire : $M(\\text{NaCl}) = 23 + 35,5 = 58,5\\,\\text{g/mol}$. Masse de sel recueillie : $m = n \\cdot M = 0,02 \\times 58,5 = 1,17\\,\\text{g}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Préparation d’une solution de soude et dosage",
+      "enonce": "Un laborantin du lycée Blaise Diagne de Dakar dissout une masse $m = 2\\,\\text{g}$ de pastilles d'hydroxyde de sodium ($\\text{NaOH}$) dans de l'eau distillée pour obtenir un volume $V = 250\\,\\text{mL}$ d'une solution basique $S_b$.\nDonnées : $M(\\text{Na}) = 23\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$ ; $M(\\text{H}) = 1\\,\\text{g/mol}$ ; $M(\\text{Cl}) = 35,5\\,\\text{g/mol}$.\n1. Calculer la masse molaire $M(\\text{NaOH})$.\n2. Calculer la concentration massique $C_{mb}$ et la concentration molaire $C_b$ de la solution $S_b$.\n3. On utilise $S_b$ pour doser $V_a = 25\\,\\text{mL}$ d'une solution d'acide chlorhydrique $S_a$ de concentration inconnue $C_a$ en présence de BBT. Le virage au vert est observé pour un volume versé $V_b = 15\\,\\text{mL}$.\n   a) Écrire l'équation bilan de la réaction de dosage.\n   b) Calculer la concentration molaire $C_a$ puis la concentration massique $C_{ma}$ de $S_a$.\n4. Si l'on verse $2\\,\\text{mL}$ de soude en plus après l'équivalence, quelle couleur prend la solution ? Pourquoi ?",
+      "corrige_etapes": [
+        "1. Masse molaire : $M(\\text{NaOH}) = 23 + 16 + 1 = 40\\,\\text{g/mol}$.",
+        "2. Volume $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Concentration massique : $C_{mb} = \\frac{2}{0,25} = 8\\,\\text{g/L}$. Concentration molaire : $C_b = \\frac{C_{mb}}{M} = \\frac{8}{40} = 0,2\\,\\text{mol/L}$.",
+        "3. a) Équation bilan : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (ou $\\text{HCl} + \\text{NaOH} \\to \\text{NaCl} + \\text{H}_2\\text{O}$).",
+        "3. b) À l'équivalence : $C_a V_a = C_b V_b \\Rightarrow C_a = \\frac{0,2 \\times 15}{25} = 0,12\\,\\text{mol/L}$. Avec $M(\\text{HCl}) = 36,5\\,\\text{g/mol}$ : $C_{ma} = 0,12 \\times 36,5 = 4,38\\,\\text{g/L}$.",
+        "4. En ajoutant $2\\,\\text{mL}$ de soude supplémentaires, les ions $\\text{OH}^-$ deviennent majoritaires : la solution devient basique et le BBT vire au bleu."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Contrôle d’un acide chlorhydrique commercial après dilution",
+      "enonce": "Une bouteille d'acide chlorhydrique commercial $S_0$ ne porte plus d'étiquette lisible. Pour déterminer sa concentration $C_0$, on dilue $10$ fois cette solution afin d'obtenir une solution diluée $S_1$ de concentration $C_1 = C_0 / 10$.\n1. Comment procéder pour préparer $V_1 = 200\\,\\text{mL}$ de la solution diluée $S_1$ à partir de $S_0$ ? Calculer le volume $V_0$ à prélever et rappeler la consigne de sécurité essentielle.\n2. On dose $V_a = 20\\,\\text{mL}$ de la solution diluée $S_1$ par une solution d'hydroxyde de potassium ($\\text{KOH}$) de concentration $C_b = 0,25\\,\\text{mol/L}$. L'équivalence est obtenue pour $V_b = 24\\,\\text{mL}$.\n   a) Calculer la concentration molaire $C_1$ de la solution diluée $S_1$.\n   b) En déduire la concentration molaire $C_0$ et la concentration massique $C_{m0}$ de l'acide commercial $S_0$.\n3. Quelle est la masse de chlorure de potassium ($\\text{KCl}$) formée dans le bécher à l'équivalence ? Données : $M(\\text{H}) = 1$, $M(\\text{Cl}) = 35,5$, $M(\\text{K}) = 39\\,\\text{g/mol}$.",
+      "corrige_etapes": [
+        "1. Facteur de dilution $F = 10$ : $V_0 = \\frac{V_1}{10} = \\frac{200}{10} = 20\\,\\text{mL}$. On prélève $20\\,\\text{mL}$ de $S_0$ à la pipette jaugée et on les verse lentement dans une fiole jaugée de $200\\,\\text{mL}$ contenant déjà un fond d'eau distillée, puis on complète jusqu'au trait de jauge. Sécurité : toujours verser l'acide dans l'eau, jamais l'inverse.",
+        "2. a) À l'équivalence : $C_1 V_a = C_b V_b \\Rightarrow C_1 = \\frac{0,25 \\times 24}{20} = 0,30\\,\\text{mol/L}$.",
+        "2. b) Concentration de l'acide commercial : $C_0 = 10 \\times C_1 = 3,0\\,\\text{mol/L}$. Concentration massique : $C_{m0} = C_0 \\cdot M(\\text{HCl}) = 3,0 \\times 36,5 = 109,5\\,\\text{g/L}$.",
+        "3. Quantité de $\\text{KCl}$ formée à l'équivalence : $n(\\text{KCl}) = C_b \\cdot V_b = 0,25 \\times 0,024 = 0,006\\,\\text{mol}$. Masse molaire : $M(\\text{KCl}) = 39 + 35,5 = 74,5\\,\\text{g/mol}$. Masse de sel : $m(\\text{KCl}) = 0,006 \\times 74,5 = 0,447\\,\\text{g}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la valeur du pH d'une solution neutre à 25 °C ?",
+      "question": "Quelle est la couleur du bleu de bromothymol (BBT) dans une solution basique ?",
       "options": [
-        "0",
-        "7",
-        "14",
-        "1"
-      ],
-      "correctIndex": 1,
-      "explanation": "À 25 °C, le pH d'une solution neutre est exactement égal à 7."
-    },
-    {
-      "question": "Quels sont les ions majoritaires dans une solution basique ?",
-      "options": [
-        "Les ions hydrogène H⁺",
-        "Les ions chlorure Cl⁻",
-        "Les ions hydroxyde OH⁻",
-        "Les ions sodium Na⁺"
+        "Jaune",
+        "Vert",
+        "Bleu",
+        "Incolore"
       ],
       "correctIndex": 2,
-      "explanation": "Les solutions basiques se caractérisent par une concentration en ions hydroxyde OH⁻ supérieure à celle des ions H⁺."
+      "explanation": "Le BBT est jaune en milieu acide, vert en milieu neutre et bleu en milieu basique."
     },
     {
-      "question": "Quelle est la couleur du Bleu de Bromothymol (BBT) en milieu acide ?",
+      "question": "Quelle est la couleur du BBT dans une solution acide ?",
       "options": [
         "Bleu",
-        "Incolore",
+        "Vert",
         "Jaune",
-        "Rose fuchsia"
+        "Rouge"
       ],
       "correctIndex": 2,
-      "explanation": "Le BBT est jaune en milieu acide (pH < 6,0), vert à la neutralité et bleu en milieu basique."
+      "explanation": "En milieu acide ($\\text{pH} < 6$), le BBT prend une coloration jaune."
     },
     {
-      "question": "Quelle est l'équation ionique simplifiée d'une réaction acido-basique ?",
+      "question": "Quel ion est responsable du caractère basique d'une solution aqueuse ?",
       "options": [
-        "H⁺ + OH⁻ → H₂O",
-        "Na⁺ + Cl⁻ → NaCl",
-        "2 H₂ + O₂ → 2 H₂O",
-        "CO₂ + H₂O → H₂CO₃"
-      ],
-      "correctIndex": 0,
-      "explanation": "La neutralisation met en jeu la combinaison des ions H⁺ et OH⁻ pour donner de l'eau."
-    },
-    {
-      "question": "À l'équivalence d'un dosage entre un monoacide et une monobase, quelle relation est exacte ?",
-      "options": [
-        "Ca + Va = Cb + Vb",
-        "Ca / Va = Cb / Vb",
-        "Ca · Va = Cb · Vb",
-        "Ca · Vb = Cb · Va"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'égalité des quantités de matière à l'équivalence s'écrit Ca · Va = Cb · Vb."
-    },
-    {
-      "question": "Quelle règle de sécurité impérative doit-on respecter lors de la dilution d'un acide fort ?",
-      "options": [
-        "Verser l'eau dans l'acide",
-        "Verser l'acide dans l'eau",
-        "Travailler sans gants",
-        "Chauffer le mélange à ébullition"
+        "L'ion hydrogène $\\text{H}^+$",
+        "L'ion hydroxyde $\\text{OH}^-$",
+        "L'ion chlorure $\\text{Cl}^-$",
+        "L'ion sodium $\\text{Na}^+$"
       ],
       "correctIndex": 1,
-      "explanation": "Il faut toujours verser l'acide dans l'eau pour éviter les projections dues au dégagement de chaleur."
+      "explanation": "Les solutions basiques contiennent un excès d'ions hydroxyde $\\text{OH}^-$."
+    },
+    {
+      "question": "Une solution aqueuse a un $\\text{pH} = 11,5$. Cette solution est :",
+      "options": [
+        "Acide",
+        "Neutre",
+        "Basique",
+        "Impossible à classer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Comme $\\text{pH} > 7$, la solution est basique."
+    },
+    {
+      "question": "Lorsqu'on dilue une solution de soude ($\\text{pH} = 12$) avec de l'eau distillée, son pH :",
+      "options": [
+        "Augmente vers $14$",
+        "Diminue vers $7$",
+        "Passe en dessous de $7$",
+        "Reste exactement égal à $12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dilution d'une base diminue sa basicité : le pH diminue et tend vers $7$ sans jamais devenir inférieur à $7$."
+    },
+    {
+      "question": "Lorsqu'on dilue une solution d'acide chlorhydrique ($\\text{pH} = 2$) avec de l'eau distillée, son pH :",
+      "options": [
+        "Diminue vers $0$",
+        "Augmente vers $7$",
+        "Dépasse $7$",
+        "Ne change pas"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dilution d'un acide diminue son acidité : le pH augmente et se rapproche de $7$ sans jamais dépasser $7$."
+    },
+    {
+      "question": "Quelle est l'équation bilan ionique simplifiée de la réaction entre un acide et une base ?",
+      "options": [
+        "$\\text{Na}^+ + \\text{Cl}^- \\to \\text{NaCl}$",
+        "$\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$",
+        "$\\text{H}_2 + \\text{O}_2 \\to \\text{H}_2\\text{O}$",
+        "$\\text{H}^+ + \\text{Cl}^- \\to \\text{HCl}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La neutralisation acide-base correspond à la réaction entre les ions $\\text{H}^+$ et les ions $\\text{OH}^-$ formant de l'eau $\\text{H}_2\\text{O}$."
+    },
+    {
+      "question": "La réaction entre l'acide chlorhydrique et la soude dégage de la chaleur. On dit qu'elle est :",
+      "options": [
+        "Endothermique",
+        "Exothermique",
+        "Athermique",
+        "Lente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une réaction chimique qui libère de la chaleur (élévation de température) est dite exothermique."
+    },
+    {
+      "question": "Quel sel obtient-on en évaporant l'eau après neutralisation exacte de $\\text{HCl}$ par $\\text{NaOH}$ ?",
+      "options": [
+        "Du sulfate de sodium",
+        "Du chlorure de sodium ($\\text{NaCl}$)",
+        "De la soude solide",
+        "Du chlorure de potassium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ions spectateurs $\\text{Na}^+$ et $\\text{Cl}^-$ s'associent lors de l'évaporation pour former des cristaux de chlorure de sodium $\\text{NaCl}$."
+    },
+    {
+      "question": "À l'équivalence du dosage de $\\text{HCl}$ par $\\text{NaOH}$, quelle relation est vérifiée ?",
+      "options": [
+        "$C_a / V_a = C_b / V_b$",
+        "$C_a \\cdot V_a = C_b \\cdot V_b$",
+        "$C_a + V_a = C_b + V_b$",
+        "$C_a \\cdot V_b = C_b \\cdot V_a$"
+      ],
+      "correctIndex": 1,
+      "explanation": "À l'équivalence, $n(\\text{H}^+) = n(\\text{OH}^-)$, soit $C_a \\cdot V_a = C_b \\cdot V_b$."
+    },
+    {
+      "question": "On dose $10\\,\\text{mL}$ d'acide chlorhydrique par de la soude à $0,1\\,\\text{mol/L}$. L'équivalence a lieu pour $V_b = 20\\,\\text{mL}$. Que vaut $C_a$ ?",
+      "options": [
+        "$0,05\\,\\text{mol/L}$",
+        "$0,2\\,\\text{mol/L}$",
+        "$0,1\\,\\text{mol/L}$",
+        "$2\\,\\text{mol/L}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$C_a = C_b \\cdot V_b / V_a = (0,1 \\times 20) / 10 = 0,2\\,\\text{mol/L}$."
+    },
+    {
+      "question": "Quel instrument permet de mesurer le pH d'une solution avec la meilleure précision ?",
+      "options": [
+        "Le BBT",
+        "Le papier pH",
+        "Le pH-mètre",
+        "Le thermomètre"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le pH-mètre électronique fournit une mesure numérique précise (au dixième ou au centième près), contrairement au papier pH."
     }
   ],
   "fiche_memo": [
-    "L'échelle de pH varie de 0 à 14 à 25 °C : acide si pH < 7, neutre si pH = 7, basique si pH > 7.",
-    "Les solutions acides contiennent plus d'ions H⁺ que d'ions OH⁻.",
-    "Les solutions basiques contiennent plus d'ions OH⁻ que d'ions H⁺.",
-    "Indicateurs colorés : BBT (jaune/vert/bleu), Hélianthine (rouge/jaune), Phénolphtaléine (incolore/rose).",
-    "Équation de neutralisation : H⁺ + OH⁻ → H₂O.",
-    "Relation de dosage : Ca · Va = Cb · Vb.",
-    "Sécurité : Toujours verser l'acide dans l'eau."
+    "Échelle de pH (à $25\\,^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
+    "Ions caractéristiques : les acides contiennent des ions $\\text{H}^+$ (ou $\\text{H}_3\\text{O}^+$) ; les bases contiennent des ions $\\text{OH}^-$.",
+    "Couleurs du BBT : Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique.",
+    "Effet de la dilution : le pH se rapproche toujours de $7$ sans jamais le traverser (il augmente pour un acide, il diminue pour une base).",
+    "Équation bilan ionique de neutralisation : $\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (réaction totale, rapide et exothermique).",
+    "Neutralisation $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$ : formation de sel et d’eau.",
+    "Relation à l’équivalence d’un dosage (monoacide / monobase) : $C_a \\cdot V_a = C_b \\cdot V_b$.",
+    "Pour un diacide ($\\text{H}_2\\text{SO}_4$) dosé par une monobase ($\\text{NaOH}$) : $2 C_a \\cdot V_a = C_b \\cdot V_b$."
   ],
   "lexique": [
     {
-      "terme": "Acide",
-      "definition": "Espèce chimique ou solution aqueuse dont le pH est inférieur à 7 et qui libère des ions H⁺."
+      "terme": "pH (potentiel hydrogène)",
+      "definition": "Grandeur sans unité comprise entre $0$ et $14$ permettant de mesurer l'acidité ou la basicité d'une solution aqueuse."
     },
     {
-      "terme": "Base",
-      "definition": "Espèce chimique ou solution aqueuse dont le pH est supérieur à 7 et qui libère ou capte des ions OH⁻."
+      "terme": "Solution acide",
+      "definition": "Solution aqueuse de $\\text{pH} < 7$ contenant davantage d'ions hydrogène $\\text{H}^+$ que d'ions hydroxyde $\\text{OH}^-$."
     },
     {
-      "terme": "pH",
-      "definition": "Potentiel hydrogène, grandeur sans dimension mesurant l'acidité ou la basicité d'une solution."
+      "terme": "Solution basique",
+      "definition": "Solution aqueuse de $\\text{pH} > 7$ contenant davantage d'ions hydroxyde $\\text{OH}^-$ que d'ions hydrogène $\\text{H}^+$."
     },
     {
-      "terme": "Indicateur coloré",
-      "definition": "Substance dont la couleur change selon le pH du milieu dans lequel elle se trouve."
+      "terme": "Bleu de bromothymol (BBT)",
+      "definition": "Indicateur coloré acido-basique : jaune en milieu acide, vert en milieu neutre et bleu en milieu basique."
+    },
+    {
+      "terme": "Réaction exothermique",
+      "definition": "Transformation chimique qui libère de la chaleur dans le milieu extérieur."
+    },
+    {
+      "terme": "Ions spectateurs",
+      "definition": "Ions présents dans le mélange réactionnel qui ne participent pas à la réaction chimique (ex. $\\text{Na}^+$ et $\\text{Cl}^-$)."
+    },
+    {
+      "terme": "Dosage (titrage)",
+      "definition": "Technique expérimentale permettant de déterminer la concentration inconnue d'une solution grâce à une réaction chimique."
     },
     {
       "terme": "Équivalence",
-      "definition": "État d'un système chimique lors d'un dosage où les réactifs ont été mélangés dans les proportions stœchiométriques."
+      "definition": "Instant précis du dosage où les réactifs ont été mélangés dans les proportions exactes de l'équation bilan ($n_a = n_b$)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "pH",
+      "front": "Comment classer une solution selon son pH à $25\\,^{\\circ}\\text{C}$ ?",
+      "back": "Acide si $\\text{pH} < 7$, neutre si $\\text{pH} = 7$, basique si $\\text{pH} > 7$."
     },
     {
-      "terme": "Neutralisation",
-      "definition": "Réaction chimique entre un acide et une base conduisant à la formation d'eau et d'un sel."
+      "tag": "Indicateur",
+      "front": "Quelles sont les trois couleurs du BBT ?",
+      "back": "Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique."
     },
     {
-      "terme": "Dilution",
-      "definition": "Opération consistant à ajouter de l'eau à une solution pour en diminuer la concentration."
+      "tag": "Dilution",
+      "front": "Comment évolue le pH quand on dilue un acide ? Et une base ?",
+      "back": "Le pH se rapproche toujours de $7$ : il augmente pour un acide et diminue pour une base, sans jamais franchir $7$."
+    },
+    {
+      "tag": "Réaction",
+      "front": "Quelle est l'équation ionique de la réaction acide-base ?",
+      "back": "$\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$ (réaction rapide, totale et exothermique)."
+    },
+    {
+      "tag": "Dosage",
+      "front": "Quelle relation s'applique à l'équivalence du dosage de $\\text{HCl}$ par $\\text{NaOH}$ ?",
+      "back": "$C_a \\cdot V_a = C_b \\cdot V_b$, traduisant l’égalité $n(\\text{H}^+) = n(\\text{OH}^-)$."
+    },
+    {
+      "tag": "Expérience",
+      "front": "Qu'obtient-on si l'on évapore l'eau d'un mélange neutre de $\\text{HCl}$ et $\\text{NaOH}$ ?",
+      "back": "Un solide blanc cristallisé : le chlorure de sodium $\\text{NaCl}$ (sel de cuisine)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 5 : Chimie",
-  "resume_court": "Étude complète de l'échelle de pH, des indicateurs colorés, de la réaction de neutralisation acido-basique et des techniques de dosage et de dilution sécurisée."
+  }
 }
