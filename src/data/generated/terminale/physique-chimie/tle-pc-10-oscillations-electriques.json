@@ -1,114 +1,171 @@
 {
   "id": "tle-pc-10-oscillations-electriques",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 3 : Oscillations & Ondes",
   "numero_chapitre": 10,
   "titre_chapitre": "Oscillations électriques libres et forcées",
+  "resume_court": "Circuit $(L, C)$ idéal (équation différentielle $\\ddot{u}_C + \\omega_0^2 u_C = 0$, période propre $T_0 = 2\\pi\\sqrt{LC}$, conservation de l’énergie totale), amortissement dans $(R, L, C)$ libre (régimes pseudo-périodique, critique, apériodique), et circuit $(R, L, C)$ série en régime sinusoïdal forcé (impédance $Z$, déphasage $\\varphi$, résonance d’intensité, bande passante et facteur de qualité $Q$).",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Établir l’équation différentielle d’un oscillateur LC et calculer sa période propre T0",
-    "Expliquer les régimes d’amortissement d’un circuit RLC libre et le rôle d’un dispositif d’entretien",
-    "Calculer l’impédance Z, le déphasage phi et la fréquence de résonance d’un circuit RLC série en régime forcé"
+    "Établir et résoudre l’équation différentielle d’un oscillateur $(L, C)$ idéal, calculer sa période propre $T_0 = 2\\pi\\sqrt{LC}$ (formule de Thomson) et prouver la conservation de l’énergie totale.",
+    "Expliquer les trois régimes d’amortissement d’un circuit $(R, L, C)$ libre et le rôle d’un dispositif d’entretien des oscillations.",
+    "Calculer l’impédance $Z = \\sqrt{R^2 + (L\\omega - \\frac{1}{C\\omega})^2}$, le déphasage $\\varphi$ et la puissance moyenne $P = U I \\cos\\varphi$ en régime sinusoïdal forcé.",
+    "Caractériser le phénomène de résonance d’intensité ($\\omega_0 = \\frac{1}{\\sqrt{LC}}$, $Z = R$, $\\varphi = 0$), la bande passante $\\Delta N$ et le facteur de qualité $Q$."
   ],
   "prerequis": [
-    "Lois générales de l'électricité (loi des mailles, loi d'Ohm)",
-    "Relations fondamentales entre tension, intensité et charge dans le condensateur et la bobine",
-    "Résolution d'équations différentielles linéaires du premier et du second ordre à coefficients constants"
+    "Dipôle $(R, L)$ (Chapitre 8) et dipôle $(R, C)$ (Chapitre 9).",
+    "Équation différentielle de l’oscillateur harmonique $y'' + \\omega_0^2 y = 0$ (Maths Chapitre 8).",
+    "Construction de Fresnel (vecteurs tournants) et valeurs efficaces $U = U_m/\\sqrt{2}$."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la formule de Thomson donnant la période propre $T_0$ d’un circuit $(L, C)$ idéal ?",
+      "options": ["$T_0 = 2\\pi LC$", "$T_0 = 2\\pi\\sqrt{LC}$", "$T_0 = \\frac{1}{2\\pi\\sqrt{LC}}$", "$T_0 = 2\\pi\\sqrt{\\frac{L}{C}}$"],
+      "correctIndex": 1,
+      "explanation": "$\\omega_0 = \\frac{1}{\\sqrt{LC}} \\implies T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{LC}$."
+    },
+    {
+      "question": "En régime sinusoïdal, quel lien existe entre l’amplitude $U_m$ et la valeur efficace $U$ ?",
+      "options": ["$U = U_m \\sqrt{2}$", "$U = \\frac{U_m}{\\sqrt{2}}$", "$U = 2 U_m$", "$U = \\frac{U_m}{2}$"],
+      "correctIndex": 1,
+      "explanation": "Pour tout signal sinusoïdal, $U = \\frac{U_m}{\\sqrt{2}}$ (et $I = \\frac{I_m}{\\sqrt{2}}$)."
+    },
+    {
+      "question": "À la résonance d’intensité d’un circuit $(R, L, C)$ série, que vaut l’impédance totale $Z$ ?",
+      "options": ["$0$", "$R$ (minimale !)", "$L\\omega_0$", "Infinie"],
+      "correctIndex": 1,
+      "explanation": "À la résonance, $L\\omega_0 = \\frac{1}{C\\omega_0}$, donc $Z = \\sqrt{R^2 + 0} = R$ (minimum d’impédance $\\implies$ maximum d’intensité)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Oscillations libres non amorties (circuit LC)",
-      "explication_complete": [
-        "Un circuit idéal LC série est constitué d'un condensateur initialement chargé de capacité $C$ et d'une bobine parfaite (purement inductive) d'inductance $L$ et de résistance nulle $r = 0$.",
-        "Lorsque l'on bascule l'interrupteur pour connecter le condensateur à la bobine, le système est le siège d'échanges énergétiques périodiques et permanents entre le champ électrostatique emmagasiné dans le condensateur et le champ magnétostatique créé par la bobine.",
-        "En appliquant la loi d'additivité des tensions (loi des mailles) dans le circuit fermé, la tension aux bornes du condensateur $u_C$ et la tension aux bornes de la bobine $u_L$ vérifient la relation $u_C + u_L = 0$. Sachant que l'intensité du courant électrique est $i = \frac{dq}{dt} = C \frac{du_C}{dt}$ et que pour une bobine idéale $u_L = L \frac{di}{dt} = LC \frac{d^2u_C}{dt^2}$, on obtient l'équation différentielle régissant les variations de la charge $q(t)$ ou de la tension $u_C(t)$.",
-        "La résolution mathématique de cette équation différentielle du second ordre sans second membre conduit à une solution sinusoïdale de type harmonique. La grandeur caractéristique de ce mouvement est la période propre $T_0$, qui dépend exclusivement des paramètres intrinsèques du circuit $L$ et $C$."
+      "titre": "1. Oscillations électriques libres non amorties : circuit $(L, C)$ idéal",
+      "introduction": [
+        "Lorsqu’on relie un condensateur $C$ préalablement chargé sous $U_0$ aux bornes d’une bobine idéale ($r = 0$, inductance $L$), l’énergie s’échange périodiquement et sans perte entre le condensateur (énergie électrique) et la bobine (énergie magnétique)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Équation différentielle du circuit LC idéal",
-          "contenu": "La charge $q(t)$ du condensateur et la tension $u_C(t)$ vérifient respectivement les équations différentielles suivantes :\n$$\\frac{d^2q}{dt^2} + \\frac{1}{LC}q = 0$$\n$$\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0$$",
-          "conclusion": "Ces équations traduisent l'absence d'amortissement et la conservation de l'énergie totale du système oscillant."
+          "numero": "1.1",
+          "titre": "Équation différentielle et période propre $T_0$ (formule de Thomson)",
+          "contenu": [
+            "Loi des mailles : $u_L + u_C = 0 \\iff L\\frac{di}{dt} + u_C = 0$. Comme $i = C\\frac{du_C}{dt}$, on obtient $LC\\frac{d^2 u_C}{dt^2} + u_C = 0$, soit $\\ddot{u}_C + \\omega_0^2 u_C = 0$ avec $\\omega_0 = \\frac{1}{\\sqrt{LC}}$.",
+            "Avec $u_C(0) = U_0$ et $i(0) = 0$ (donc $\\dot{u}_C(0) = 0$), la solution est $u_C(t) = U_0 \\cos(\\omega_0 t)$ et $i(t) = -C U_0 \\omega_0 \\sin(\\omega_0 t) = -I_m \\sin(\\omega_0 t)$ (en quadrature de phase !)."
+          ],
+          "formules": [
+            "\\frac{d^2 u_C}{dt^2} + \\frac{1}{LC} u_C = 0, \\qquad \\omega_0 = \\frac{1}{\\sqrt{LC}}, \\qquad T_0 = 2\\pi\\sqrt{LC}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul de la période propre $T_0$ et de la pulsation propre $\\omega_0$",
-          "contenu": "Par identification avec l'équation générale d'un oscillateur harmonique $\\frac{d^2x}{dt^2} + \\omega_0^2 x = 0$, on pose $\\omega_0^2 = \\frac{1}{LC}$.\n- La pulsation propre s'exprime en rad/s par : $\\omega_0 = \\frac{1}{\\sqrt{LC}}$\n- La période propre $T_0$ s'exprime en secondes (s) par : $T_0 = 2\\pi\\sqrt{LC}$",
-          "conclusion": "Veiller à convertir systématiquement $L$ en henrys (H) et $C$ en farads (F) avant tout calcul."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Détermination de la capacité d'un condensateur",
-          "contenu": "Soit un circuit LC comportant une bobine d'inductance $L = 0{,}2\\text{ H}$ et de résistance négligeable. La mesure de la période propre des oscillations donne $T_0 = 2{,}0\\text{ ms}$. Calculer la valeur de la capacité $C$.",
-          "enonce": "Données : $L = 0{,}2\\text{ H}$, $T_0 = 2{,}0 \\times 10^{-3}\\text{ s}$. À partir de la formule $T_0 = 2\\pi\\sqrt{LC}$, on élève au carré : $T_0^2 = 4\\pi^2 L C$. D'où $C = \\frac{T_0^2}{4\\pi^2 L}$. A.N. : $C = \\frac{(2{,}0 \\times 10^{-3})^2}{4 \\times \\pi^2 \\times 0{,}2} \\approx 5{,}07 \\times 10^{-7}\\text{ F} = 507\\text{ nF}$.\nLa valeur de la capacité est donc de $507\\text{ nF}$."
+          "numero": "1.2",
+          "titre": "Conservation de l’énergie totale $E_T$",
+          "contenu": [
+            "L’énergie totale du circuit $(L, C)$ idéal vaut $E_T = E_e + E_m = \\frac{1}{2}Cu_C^2 + \\frac{1}{2}Li^2$. En dérivant par rapport au temps : $\\frac{dE_T}{dt} = C u_C \\dot{u}_C + L i \\frac{di}{dt} = i\\left(u_C + L\\frac{di}{dt}\\right) = 0$.",
+            "Ainsi $E_T = \\frac{1}{2} C U_0^2 = \\frac{1}{2} L I_m^2 = \\text{cste}$ (d’où $I_m = U_0\\sqrt{\\frac{C}{L}}$)."
+          ],
+          "formules": [
+            "E_T = \\frac{1}{2} C u_C^2 + \\frac{1}{2} L i^2 = \\frac{1}{2} C U_0^2 = \\frac{1}{2} L I_m^2 = \\text{cste}"
+          ]
         }
-      ],
-      "formules": [
-        "u_C + u_L = 0",
-        "\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0",
-        "T_0 = 2\\pi\\sqrt{LC}",
-        "E = E_e + E_m = \\frac{1}{2}q^2/C + \\frac{1}{2}Li^2 = \\text{Cte}"
       ]
     },
     {
-      "titre": "2. Amortissement RLC libre et régimes d'oscillations",
-      "explication_complete": [
-        "Dans la réalité, tout circuit électrique possède une résistance électrique propre, qu'elle soit due au fil conducteur de la bobine ou à un résistor inséré intentionnellement. Le circuit devient alors un circuit RLC série réel de résistance globale $R$.",
-        "L'effet Joule au sein de la résistance entraîne une dissipation progressive de l'énergie électrique sous forme thermique. Les oscillations de la tension ou de l'intensité ne sont plus permanentes : elles s'amortissent au cours du temps.",
-        "L'application de la loi des mailles donne $u_R + u_L + u_C = 0$, soit $Ri + L\\frac{di}{dt} + u_C = 0$. En exprimant les grandeurs en fonction de la charge $q(t)$, on établit l'équation différentielle du second ordre avec amortissement : $\\frac{d^2q}{dt^2} + \\frac{R}{L}\\frac{dq}{dt} + \\frac{1}{LC}q = 0$.",
-        "Suivant la valeur de la résistance $R$ par rapport à une valeur critique $R_c = 2\\sqrt{\\frac{L}{C}}$, on distingue trois régimes d'amortissement : le régime pseudo-périodique, le régime apériodique et le régime critique."
+      "titre": "2. Oscillations libres amorties : circuit $(R, L, C)$",
+      "introduction": [
+        "En réalité, la bobine et les fils possèdent toujours une résistance totale $R_t = R + r > 0$ qui dissipe de l’énergie par effet Joule."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Les trois régimes d'oscillations libres d'un circuit RLC",
-          "contenu": "1. Régime pseudo-périodique ($R < R_c$) : Le système oscille avec une amplitude qui décroît au cours du temps. La pseudo-période $T$ est très voisine de la période propre $T_0$.\n2. Régime critique ($R = R_c$) : Le retour à l'équilibre s'effectue le plus rapidement possible sans aucune oscillation.\n3. Régime apériodique ($R > R_c$) : Le retour à l'équilibre est lent, le système ne présente aucune oscillation.",
-          "conclusion": "La résistance est le paramètre responsable de l'amortissement et de la dissipation d'énergie par effet Joule."
+          "numero": "2.1",
+          "titre": "Équation différentielle, perte d’énergie et 3 régimes d’amortissement",
+          "contenu": [
+            "Loi des mailles : $L C\\ddot{u}_C + R_t C \\dot{u}_C + u_C = 0$. La dérivée de l’énergie totale donne $\\frac{dE_T}{dt} = -R_t i^2 \\le 0$ : l’énergie décroît par effet Joule.",
+            "Selon la valeur de $R_t$ par rapport à la résistance critique $R_c = 2\\sqrt{\\frac{L}{C}}$, on observe 3 régimes :",
+            "- Régime PSEUDO-PÉRIODIQUE ($R_t < R_c$) : oscillations d’amplitude décroissante de pseudo-période $T \\approx T_0$ (si $R_t$ est faible).",
+            "- Régime CRITIQUE ($R_t = R_c$) : retour le plus rapide à $0$ sans aucune oscillation.",
+            "- Régime APÉRIODIQUE ($R_t > R_c$) : retour lent à $0$ sans oscillation."
+          ]
         },
         {
-          "type": "ATTENTION",
+          "numero": "2.2",
           "titre": "Entretien des oscillations",
-          "contenu": "Pour compenser les pertes énergétiques par effet Joule dans un circuit RLC et obtenir des oscillations entretenues (amplitude constante), on associe en série un dispositif d'entretien (ou résistance négative simulée par un montage électronique à AIL). Ce dispositif insère une tension qui compense exactement les pertes de la résistance $R$.",
-          "conclusion": "Sans dispositif d'entretien, les oscillations libres d'un circuit RLC réel s'amortissent inévitablement jusqu'à l'annulation totale."
+          "contenu": [
+            "Pour obtenir des oscillations sinusoïdales entretenues, on ajoute un générateur auxiliaire (à amplificateur opérationnel) qui délivre une tension $u_g = R_0 i$ compensant exactement les pertes Joule ($R_0 = R_t$) : le terme dissipatif disparaît et on retrouve $\\ddot{u}_C + \\omega_0^2 u_C = 0$ !"
+          ]
         }
-      ],
-      "formules": [
-        "\\frac{d^2q}{dt^2} + \\frac{R}{L}\\frac{dq}{dt} + \\frac{1}{LC}q = 0",
-        "R_c = 2\\sqrt{\\frac{L}{C}}",
-        "E(t) = E_e(t) + E_m(t)",
-        "\\frac{dE}{dt} = -Ri^2 \\le 0"
       ]
     },
     {
-      "titre": "3. Régime sinusoïdal forcé et résonance électrique",
-      "explication_complete": [
-        "On soumet un circuit RLC série à une tension alternative sinusoïdale extérieure imposée par un générateur basse fréquence (GBF) : $u(t) = U_{max} \\cos(\\omega t)$. Le circuit est alors le siège d'un régime sinusoïdal forcé à la pulsation $\\omega$ du générateur.",
-        "Après un régime transitoire initial, l'intensité du courant dans le circuit devient elle aussi sinusoïdale et de même pulsation : $i(t) = I_{max} \\cos(\\omega t + \\varphi)$. La grandeur $\\varphi$ représente le déphasage de l'intensité par rapport à la tension totale du circuit.",
-        "L'impédance complexe du circuit, notée $Z$, traduit l'opposition globale du circuit RLC au passage du courant alternatif. Elle se calcule à l'aide de la construction de Fresnel ou de la notation complexe : $Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}$.",
-        "La résonance d'intensité est obtenue lorsque la fréquence (ou la pulsation) du générateur permet d'atteindre l'intensité maximale dans le circuit. Cela se produit lorsque la réactance totale s'annule : $L\\omega - \\frac{1}{C\\omega} = 0$, ce qui définit la pulsation de résonance $\\omega_r = \\frac{1}{\\sqrt{LC}} = \\omega_0$."
+      "titre": "3. Circuit $(R, L, C)$ série en régime sinusoïdal forcé",
+      "introduction": [
+        "On alimente un dipôle $(R, L, C)$ série (de résistance totale $R$) par un générateur basse fréquence (GBF) imposant une tension sinusoïdale $u(t) = U\\sqrt{2}\\cos(\\omega t + \\varphi_u)$ de pulsation $\\omega = 2\\pi N$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Calcul de l'impédance et du déphasage",
-          "contenu": "- L'impédance $Z$ (en ohms $\\Omega$) est donnée par : $Z = \\frac{U_{max}}{I_{max}} = \\sqrt{R^2 + (L\\omega - \\frac{1}{C\\omega})^2}$\n- Le déphasage $\\varphi = \\varphi_i - \\varphi_u$ se calcule par : $\\tan\\varphi = \\frac{L\\omega - \\frac{1}{C\\omega}}{R}$",
-          "conclusion": "Si $L\\omega > \\frac{1}{C\\omega}$, le circuit est inductif ($\\varphi > 0$). Si $L\\omega < \\frac{1}{C\\omega}$, le circuit est capacitif ($\\varphi < 0$)."
+          "numero": "3.1",
+          "titre": "Impédance $Z$ et déphasage $\\varphi = \\varphi_u - \\varphi_i$ (construction de Fresnel)",
+          "contenu": [
+            "En régime forcé permanent, l’intensité est sinusoïdale de même pulsation $\\omega$ : $i(t) = I\\sqrt{2}\\cos(\\omega t)$ (en prenant $i$ comme origine des phases, $\\varphi_i = 0$ et $\\varphi_u = \\varphi$).",
+            "D’après la construction de Fresnel : $u_R$ est en phase avec $i$ ($R I$), $u_L$ est en AVANCE de $\\frac{\\pi}{2}$ ($L\\omega I$), et $u_C$ est en RETARD de $\\frac{\\pi}{2}$ ($\\frac{I}{C\\omega}$)."
+          ],
+          "formules": [
+            "U = Z I \\quad \\text{avec } Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}",
+            "\\cos\\varphi = \\frac{R}{Z}, \\qquad \\tan\\varphi = \\frac{L\\omega - \\frac{1}{C\\omega}}{R}"
+          ]
         },
         {
-          "type": "REGLE",
-          "titre": "Conditions de la résonance d'intensité",
-          "contenu": "À la résonance, l'impédance du circuit est minimale et vaut $Z_{min} = R$. L'intensité efficace atteint sa valeur maximale $I_{max} = \\frac{U_{max}}{R}$. Le déphasage $\\varphi$ est nul, la tension et l'intensité sont en phase.",
-          "conclusion": "La pulsation de résonance $\\omega_r$ est rigoureusement égale à la pulsation propre $\\omega_0$ du circuit LC associé."
+          "numero": "3.2",
+          "titre": "Puissance moyenne $P$ et facteur de puissance $\\cos\\varphi$",
+          "contenu": [
+            "La puissance électrique moyenne (active, en watts $\\text{W}$) consommée par le circuit vaut $P = U I \\cos\\varphi = R I^2$ (seules les résistances consomment de la puissance active moyenne ; la bobine idéale et le condensateur ont une puissance moyenne nulle)."
+          ],
+          "formules": [
+            "P = U I \\cos\\varphi = R I^2"
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Résonance d’intensité, bande passante et facteur de qualité $Q$",
+      "introduction": [
+        "Lorsque l’on fait varier la fréquence $N$ du GBF à tension efficace $U$ constante, l’intensité efficace $I(N) = \\frac{U}{Z(N)}$ passe par un MAXIMUM très net : c’est la résonance d’intensité, utilisée pour capter une station radio précise !"
       ],
-      "formules": [
-        "u(t) = U_{max} \\cos(\\omega t)",
-        "i(t) = I_{max} \\cos(\\omega t + \\varphi)",
-        "Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}",
-        "\\tan\\varphi = \\frac{L\\omega - \\frac{1}{C\\omega}}{R}",
-        "\\omega_r = \\frac{1}{\\sqrt{LC}}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Conditions à la résonance d’intensité",
+          "contenu": [
+            "L’intensité $I = \\frac{U}{Z}$ est maximale lorsque $Z$ est minimale, c’est-à-dire quand $L\\omega_0 - \\frac{1}{C\\omega_0} = 0 \\iff L C \\omega_0^2 = 1 \\iff N_0 = \\frac{1}{2\\pi\\sqrt{LC}}$.",
+            "À la résonance : $Z = R$ (circuit purement résistif), $I_0 = \\frac{U}{R}$ (maximale), $\\varphi = 0$ ($u$ et $i$ sont en phase), $\\cos\\varphi = 1$ et $P = \\frac{U^2}{R}$ (maximale)."
+          ],
+          "formules": [
+            "N_0 = \\frac{1}{2\\pi\\sqrt{LC}}, \\qquad Z_0 = R, \\qquad I_0 = \\frac{U}{R}, \\qquad \\varphi = 0"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Bande passante $\\Delta N$, facteur de qualité $Q$ et surtension",
+          "contenu": [
+            "La bande passante à $-3\\text{ dB}$ est l’intervalle $[N_1 ; N_2]$ des fréquences pour lesquelles $I \\ge \\frac{I_0}{\\sqrt{2}}$ (soit $Z \\le R\\sqrt{2}$). Sa largeur vaut $\\Delta N = N_2 - N_1 = \\frac{R}{2\\pi L}$.",
+            "Le facteur de qualité (sans unité) mesure l’acuité de la résonance : $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R} = \\frac{1}{R C \\omega_0} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$. À la résonance, $U_C = U_L = Q \\cdot U$ : si $Q > 1$, il y a SURTENSION aux bornes de $C$ et de $L$ !"
+          ],
+          "formules": [
+            "\\Delta N = N_2 - N_1 = \\frac{R}{2\\pi L}, \\qquad Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R} = \\frac{U_C}{U}"
+          ],
+          "exemple_resolu": {
+            "titre": "Étude complète d’un circuit $(R, L, C)$ série à la résonance (type BAC S2)",
+            "enonce": "Un circuit série ($R = 20\\,\\Omega$, $L = 0,10\\text{ H}$, $C = 10\\,\\mu\\text{F}$) est alimenté sous $U = 10\\text{ V}$. Calculer $N_0$, $I_0$, $\\Delta N$, $Q$ et la tension $U_C$ à la résonance.",
+            "etapes": [
+              "Pulsation propre : $\\omega_0 = \\frac{1}{\\sqrt{0,10 \\times 10\\times 10^{-6}}} = \\frac{1}{10^{-3}} = 1\\,000\\text{ rad}\\cdot\\text{s}^{-1}$, donc $N_0 = \\frac{1\\,000}{2\\pi} \\approx 159\\text{ Hz}$.",
+              "Intensité à la résonance : $I_0 = \\frac{U}{R} = \\frac{10}{20} = 0,50\\text{ A}$.",
+              "Facteur de qualité : $Q = \\frac{L\\omega_0}{R} = \\frac{0,10 \\times 1\\,000}{20} = 5$.",
+              "Bande passante : $\\Delta N = \\frac{N_0}{Q} = \\frac{159}{5} \\approx 31,8\\text{ Hz}$.",
+              "Tension aux bornes du condensateur : $U_C = Q U = 5 \\times 10 = 50\\text{ V}$ (surtension dangereuse : $5$ fois la tension du GBF !)."
+            ],
+            "verification": "$U_C = \\frac{I_0}{C\\omega_0} = \\frac{0,50}{10^{-5} \\times 10^3} = 50\\text{ V}$."
+          }
+        }
       ]
     }
   ],
@@ -116,159 +173,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Étude d'un oscillateur LC à Dakar",
-      "enonce": "Dans un laboratoire de physique à Dakar, un lycéen étudie un circuit LC constitué d'un condensateur de capacité $C = 100\\text{ nF}$ et d'une bobine idéale d'inductance $L$. 1. Établir l'équation différentielle en tension aux bornes du condensateur. 2. Sachant que la période propre mesurée est $T_0 = 2{,}0\\text{ ms}$, calculer l'inductance $L$ de la bobine.",
+      "titre": "Oscillateur $(L, C)$ idéal : $T_0$, $I_m$ et énergie",
+      "enonce": "Un condensateur $C = 4\\,\\mu\\text{F}$ chargé sous $U_0 = 12\\text{ V}$ se décharge dans une bobine idéale $L = 0,10\\text{ H}$. Calculer $T_0$, $N_0$, l’énergie totale $E_T$ et l’intensité maximale $I_m$.",
       "corrige_etapes": [
-        "1. D'après la loi des mailles : $u_C + u_L = 0$. Or $u_L = L \\frac{di}{dt}$ et $i = C \\frac{du_C}{dt}$, donc $u_L = LC \\frac{d^2u_C}{dt^2}$. On obtient : $\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0$.",
-        "2. On a la relation de la période propre : $T_0 = 2\\pi\\sqrt{LC}$. En élevant au carré : $T_0^2 = 4\\pi^2 L C$, d'où $L = \\frac{T_0^2}{4\\pi^2 C}$.",
-        "3. Application numérique : $L = \\frac{(2{,}0 \\times 10^{-3})^2}{4 \\times \\pi^2 \\times 100 \\times 10^{-9}} = \\frac{4{,}0 \\times 10^{-6}}{39{,}478 \\times 10^{-7}} \\approx 1{,}01\\text{ H}$."
+        "$T_0 = 2\\pi\\sqrt{0,10 \\times 4\\times 10^{-6}} = 2\\pi \\times 2\\times 10^{-3} \\approx 12,6\\text{ ms}$, $N_0 \\approx 79,6\\text{ Hz}$.",
+        "$E_T = \\frac{1}{2} C U_0^2 = 0,5 \\times 4\\times 10^{-6} \\times 144 = 2,88\\times 10^{-4}\\text{ J}$.",
+        "$I_m = U_0\\sqrt{\\frac{C}{L}} = 12\\sqrt{\\frac{4\\times 10^{-6}}{0,10}} = 12 \\times 6,32\\times 10^{-3} \\approx 75,9\\text{ mA}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Amortissement dans un circuit RLC à Thiès",
-      "enonce": "Un circuit RLC série comporte un résistor de résistance $R = 20\\Omega$, une bobine d'inductance $L = 0{,}5\\text{ H}$ et de résistance négligeable, et un condensateur de capacité $C = 2{,}0\\mu\\text{F}$. 1. Calculer la résistance critique $R_c$ pour laquelle le régime devient critique. 2. Préciser la nature du régime d'oscillations observé dans ce circuit.",
+      "titre": "Calcul d’impédance $Z$, intensité $I$ et déphasage $\\varphi$",
+      "enonce": "Un circuit série ($R = 40\\,\\Omega$, $L = 0,15\\text{ H}$, $C = 50\\,\\mu\\text{F}$) est alimenté par $u(t) = 20\\sqrt{2}\\cos(100\\pi t)$ ($50\\text{ Hz}$). Calculer $Z$, $I$, $\\varphi$ et la puissance moyenne $P$.",
       "corrige_etapes": [
-        "1. Expression de la résistance critique : $R_c = 2\\sqrt{\\frac{L}{C}}.$",
-        "2. A.N. : $R_c = 2\\sqrt{\\frac{0{,}5}{2{,}0 \\times 10^{-6}}} = 2\\sqrt{250000} = 2 \\times 500 = 1000\\Omega.$",
-        "3. Comparaison : La résistance du circuit est $R = 20\\Omega$. On constate que $R < R_c$. Le régime d'oscillations est donc pseudo-périodique."
+        "$L\\omega = 0,15 \\times 100\\pi \\approx 47,1\\,\\Omega$ ; $\\frac{1}{C\\omega} = \\frac{1}{50\\times 10^{-6} \\times 100\\pi} \\approx 63,7\\,\\Omega$.",
+        "$L\\omega - \\frac{1}{C\\omega} = -16,6\\,\\Omega$ (circuit capacitif). $Z = \\sqrt{40^2 + (-16,6)^2} \\approx 43,3\\,\\Omega$.",
+        "$I = \\frac{U}{Z} = \\frac{20}{43,3} \\approx 0,462\\text{ A}$. $\\tan\\varphi = \\frac{-16,6}{40} = -0,415 \\implies \\varphi \\approx -0,39\\text{ rad}$ ($u$ en retard sur $i$).",
+        "$P = R I^2 = 40 \\times (0,462)^2 \\approx 8,53\\text{ W}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Étude énergétique d'un oscillateur LC",
-      "enonce": "Un condensateur de capacité $C = 0{,}5\\mu\\text{F}$, préalablement chargé sous une tension continue $E = 12\\text{ V}$, est déchargé dans une bobine d'inductance $L = 0{,}2\\text{ H}$ et de résistance nulle. 1. Calculer l'énergie totale du circuit à l'instant $t = 0$. 2. Déterminer l'expression de l'intensité maximale $I_{max}$ du courant circulant dans le circuit. 3. Calculer la valeur de $I_{max}$.",
+      "type": "Application",
+      "titre": "Déterminer la capacité $C$ pour obtenir la résonance",
+      "enonce": "Quelle capacité $C$ faut-il associer en série à une bobine $L = 0,25\\text{ H}$ pour obtenir la résonance à $N_0 = 50\\text{ Hz}$ ?",
       "corrige_etapes": [
-        "1. À $t = 0$, le condensateur est totalement chargé et l'intensité est nulle. L'énergie totale est uniquement électrostatique : $E = \\frac{1}{2} C E^2$.",
-        "2. A.N. : $E = \\frac{1}{2} \\times 0{,}5 \\times 10^{-6} \times 12^2 = 3{,}6 \\times 10^{-5}\\text{ J}$.",
-        "3. L'énergie totale se conserve. Lorsque l'intensité est maximale, l'énergie est purement magnétique : $E = \\frac{1}{2} L I_{max}^2$.",
-        "4. On en déduit $I_{max} = \\sqrt{\\frac{2E}{L}} = \\sqrt{\\frac{2 \\times 3{,}6 \\times 10^{-5}}{0{,}2}} = \\sqrt{3{,}6 \\times 10^{-4}} = 0{,}019\\text{ A} = 19\\text{ mA}$."
+        "$L C (2\\pi N_0)^2 = 1 \\implies C = \\frac{1}{4\\pi^2 N_0^2 L} = \\frac{1}{4\\pi^2 (2500)(0,25)} \\approx 4,05\\times 10^{-5}\\text{ F} = 40,5\\,\\mu\\text{F}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Circuit RLC en régime sinusoïdal forcé (Sσ - Sénégal)",
-      "enonce": "On alimente un circuit RLC série par un GBF délivrant une tension sinusoïdale $u(t) = U_{max} \\cos(2\\pi f t)$ avec $U_{max} = 5{,}0\\text{ V}$. Le circuit comprend un résistor $R = 50\\Omega$, une bobine d'inductance $L = 0{,}40\\text{ H}$ et de résistance $r = 10\\Omega$, et un condensateur de capacité $C = 10\\mu\\text{F}$. La fréquence $f$ est réglée sur la valeur de résonance $f_r$. 1. Calculer la fréquence de résonance $f_r$. 2. Déterminer l'impédance totale $Z$ du circuit à la résonance. 3. Calculer l'intensité maximale $I_{max}$ du courant à la résonance.",
+      "type": "Approfondissement",
+      "titre": "Exploitation d’un oscillogramme bicourbe ($u(t)$ et $u_R(t)$)",
+      "enonce": "On visualise $u(t)$ et $u_R(t)$ ($R = 50\\,\\Omega$) : $U_m = 10\\text{ V}$, $U_{Rm} = 5\\text{ V}$, période $T = 4\\text{ ms}$, et $u(t)$ est en avance sur $u_R(t)$ d’un décalage horaire $\\Delta t = 0,5\\text{ ms}$. Calculer $I_m$, $Z$, $\\varphi$ et la résistance interne $r$ de la bobine.",
       "corrige_etapes": [
-        "1. La fréquence de résonance correspond à $f_r = \\frac{1}{2\\pi\\sqrt{LC}}$. A.N. : $f_r = \\frac{1}{2\\pi\\sqrt{0{,}40 \\times 10 \\times 10^{-6}}} = \\frac{1}{2\\pi \\times 2\\cdot 10^{-3}} \\approx 79{,}6\\text{ Hz}$.",
-        "2. À la résonance, l'impédance est minimale et vaut $Z = R + r$ (puisque la bobine possède une résistance interne $r$). A.N. : $Z = 50 + 10 = 60\\Omega$.",
-        "3. L'intensité maximale à la résonance est $I_{max} = \\frac{U_{max}}{Z} = \\frac{5{,}0}{60} \\approx 0{,}083\\text{ A} = 83\\text{ mA}$."
+        "$I_m = \\frac{U_{Rm}}{R} = \\frac{5}{50} = 0,10\\text{ A}$ ; $Z = \\frac{U_m}{I_m} = \\frac{10}{0,10} = 100\\,\\Omega$.",
+        "$|\\varphi| = 2\\pi\\frac{\\Delta t}{T} = 2\\pi\\frac{0,5}{4} = \\frac{\\pi}{4}\\text{ rad}$ (et $\\varphi = +\\frac{\\pi}{4}$ car $u$ en avance sur $i$).",
+        "$R + r = Z\\cos\\varphi = 100 \\times \\frac{\\sqrt{2}}{2} \\approx 70,7\\,\\Omega \\implies r \\approx 20,7\\,\\Omega$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma normalisé d'un circuit RLC série comprenant un générateur sinusoïdal, un résistor R, une bobine (L, r) et un condensateur C."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Circuit d’accord d’un récepteur radio (type BAC S2)",
+      "enonce": "Un récepteur radio capte une station FM de Dakar à $N_0 = 100\\text{ MHz}$ grâce à un circuit $(R, L, C)$ avec $L = 0,25\\,\\mu\\text{H}$ et $R = 2\\,\\Omega$. Calculer $C$, le facteur de qualité $Q$ et la bande passante $\\Delta N$.",
+      "corrige_etapes": [
+        "$C = \\frac{1}{4\\pi^2 (10^8)^2 (0,25\\times 10^{-6})} \\approx 1,01\\times 10^{-11}\\text{ F} = 10,1\\text{ pF}$.",
+        "$Q = \\frac{2\\pi N_0 L}{R} = \\frac{2\\pi \\times 10^8 \\times 0,25\\times 10^{-6}}{2} \\approx 78,5$.",
+        "$\\Delta N = \\frac{N_0}{Q} \\approx 1,27\\text{ MHz}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Énergie dans un circuit $(L, C)$ libre à un instant quelconque (type BAC S1)",
+      "enonce": "Dans un circuit $(L, C)$ idéal ($L = 0,20\\text{ H}$, $C = 5\\,\\mu\\text{F}$), à $t = 0$, $u_C(0) = 6\\text{ V}$ et $i(0) = 40\\text{ mA}$. Calculer l’énergie totale $E_T$, la tension maximale $U_m$ et l’intensité maximale $I_m$.",
+      "corrige_etapes": [
+        "$E_T = \\frac{1}{2}Cu_C(0)^2 + \\frac{1}{2}Li(0)^2 = 0,5(5\\times 10^{-6})(36) + 0,5(0,20)(1,6\\times 10^{-3}) = 9\\times 10^{-5} + 1,6\\times 10^{-4} = 2,5\\times 10^{-4}\\text{ J}$.",
+        "$U_m = \\sqrt{\\frac{2 E_T}{C}} = \\sqrt{\\frac{5\\times 10^{-4}}{5\\times 10^{-6}}} = 10\\text{ V}$ ; $I_m = \\sqrt{\\frac{2 E_T}{L}} = \\sqrt{\\frac{5\\times 10^{-4}}{0,20}} = 0,050\\text{ A} = 50\\text{ mA}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'expression correcte de la pulsation propre d'un circuit LC idéal ?",
-      "options": [
-        "\\omega_0 = 2\\pi \\sqrt{LC}",
-        "\\omega_0 = \\frac{1}{\\sqrt{LC}}",
-        "\\omega_0 = \\sqrt{\\frac{L}{C}}",
-        "\\omega_0 = LC"
-      ],
+      "question": "Dans un circuit $(L, C)$ idéal, quelle est la relation entre $u_C$ et $i$ ?",
+      "options": ["En phase", "En opposition de phase", "En quadrature de phase ($\\pm\\frac{\\pi}{2}$)", "Déphasés de $\\frac{\\pi}{4}$"],
+      "correctIndex": 2,
+      "explanation": "$i = C\\dot{u}_C$ : lorsque $u_C$ est maximale, $i = 0$, et inversement (quadrature)."
+    },
+    {
+      "question": "Si on multiplie la capacité $C$ par $4$ dans un circuit $(L, C)$, la période propre $T_0$ est :",
+      "options": ["Multipliée par $4$", "Multipliée par $2$", "Divisée par $2$", "Inchangée"],
       "correctIndex": 1,
-      "explanation": "La pulsation propre s'obtient par identification de l'équation différentielle du circuit LC et vaut \\omega_0 = 1 / \\sqrt{LC}."
+      "explanation": "$T_0 = 2\\pi\\sqrt{LC} \\implies \\sqrt{4} = 2$."
     },
     {
-      "question": "Dans quel régime d'oscillations observe-t-on un retour rapide à l'équilibre sans aucune oscillation ?",
-      "options": [
-        "Régime pseudo-périodique",
-        "Régime périodique",
-        "Régime critique",
-        "Régime forcé"
-      ],
+      "question": "Qu’est-ce qui cause l’amortissement des oscillations dans un circuit $(R, L, C)$ libre ?",
+      "options": ["La capacité $C$", "L’inductance $L$", "La dissipation d’énergie par effet Joule dans les résistances", "Le champ magnétique terrestre"],
       "correctIndex": 2,
-      "explanation": "Le régime critique est caractérisé par une résistance égale à la résistance critique R_c, assurant un retour à l'équilibre le plus rapide possible sans oscillation."
+      "explanation": "$\\frac{dE_T}{dt} = -R_t i^2 \\le 0$ : l’effet Joule dissipe l’énergie."
     },
     {
-      "question": "Que vaut le déphasage \\varphi entre la tension et l'intensité à la résonance d'un circuit RLC série ?",
-      "options": [
-        "\\pi / 2 rad",
-        "-\\pi / 2 rad",
-        "0 rad",
-        "\\pi rad"
-      ],
-      "correctIndex": 2,
-      "explanation": "À la résonance, les effets inductifs et capacitifs se compensent exactement, l'impédance est purement résistive et la tension est en phase avec l'intensité (\\varphi = 0)."
-    },
-    {
-      "question": "Quel est le rôle d'un dispositif d'entretien dans un circuit RLC libre ?",
-      "options": [
-        "Augmenter la résistance du circuit",
-        "Compenser les pertes d'énergie par effet Joule",
-        "Diminuer la capacité du condensateur",
-        "Modifier la fréquence propre du circuit"
-      ],
+      "question": "Dans un circuit $(R, L, C)$ forcé, lorsque $L\\omega > \\frac{1}{C\\omega}$, le circuit est dit :",
+      "options": ["Capacitif ($\\varphi < 0$)", "Inductif ($\\varphi > 0$, $u$ en avance sur $i$)", "Résistif ($\\varphi = 0$)", "En court-circuit"],
       "correctIndex": 1,
-      "explanation": "Le dispositif d'entretien apporte l'énergie nécessaire pour compenser la dissipation par effet Joule due à la résistance du circuit et maintenir des oscillations d'amplitude constante."
+      "explanation": "$\\tan\\varphi = \\frac{L\\omega - 1/(C\\omega)}{R} > 0 \\implies \\varphi > 0$ (circuit inductif)."
     },
     {
-      "question": "Comment varie l'impédance Z d'un circuit RLC série lorsque l'on se trouve à la résonance ?",
-      "options": [
-        "Elle est maximale",
-        "Elle est nulle",
-        "Elle est minimale et égale à la résistance totale",
-        "Elle dépend uniquement de la capacité C"
-      ],
+      "question": "À la résonance d’intensité, quel est le déphasage $\\varphi$ entre $u(t)$ et $i(t)$ ?",
+      "options": ["$\\frac{\\pi}{2}$", "$-\\frac{\\pi}{2}$", "$0$ (en phase)", "$\\pi$"],
       "correctIndex": 2,
-      "explanation": "À la résonance, la réactance (L\\omega - 1 / C\\omega) s'annule, l'impédance Z atteint sa valeur minimale Z = R (ou R+r)."
+      "explanation": "À la résonance, $L\\omega_0 = \\frac{1}{C\\omega_0} \\implies \\tan\\varphi = 0 \\implies \\varphi = 0$."
     },
     {
-      "question": "Quelle est l'unité légale de l'inductance L d'une bobine ?",
-      "options": [
-        "Le farad (F)",
-        "L'ohm (\\Omega)",
-        "Le henry (H)",
-        "Le coulomb (C)"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'inductance d'une bobine s'exprime en henrys (H)."
+      "question": "À la résonance, que vaut le rapport $\\frac{U_C}{U}$ ?",
+      "options": ["$1$", "$Q$ (facteur de qualité)", "$R$", "$1/Q$"],
+      "correctIndex": 1,
+      "explanation": "$U_C = \\frac{I_0}{C\\omega_0} = \\frac{U}{R C \\omega_0} = Q \\cdot U$ (phénomène de surtension si $Q > 1$)."
+    },
+    {
+      "question": "Aux fréquences limites $N_1$ et $N_2$ de la bande passante à $-3\\text{ dB}$, l’intensité efficace vaut :",
+      "options": ["$\\frac{I_0}{2}$", "$\\frac{I_0}{\\sqrt{2}}$", "$0,63\\,I_0$", "$I_0$"],
+      "correctIndex": 1,
+      "explanation": "La bande passante correspond à $I \\ge \\frac{I_0}{\\sqrt{2}}$ (puissance moyenne $\\ge \\frac{P_{\\max}}{2}$)."
+    },
+    {
+      "question": "Comment varie la largeur de la bande passante $\\Delta N = \\frac{R}{2\\pi L}$ si l’on diminue $R$ ?",
+      "options": ["Elle augmente", "Elle diminue (la résonance devient plus aiguë / sélective)", "Elle reste constante", "Elle devient infinie"],
+      "correctIndex": 1,
+      "explanation": "Plus $R$ est petite, plus $\\Delta N$ est étroite et plus le facteur de qualité $Q$ est élevé."
+    },
+    {
+      "question": "Quelle est l’expression de la puissance active moyenne $P$ consommée par un circuit $(R, L, C)$ ?",
+      "options": ["$U I$", "$U I \\cos\\varphi = R I^2$", "$Z I^2$", "$U I \\sin\\varphi$"],
+      "correctIndex": 1,
+      "explanation": "$P = U I \\cos\\varphi = R I^2$ (en watts)."
+    },
+    {
+      "question": "Dans un circuit $(L, C)$ idéal, lorsque $u_C = 0$, où se trouve toute l’énergie du circuit ?",
+      "options": ["Dans le condensateur", "Sous forme magnétique dans la bobine ($E_m = \\frac{1}{2} L I_m^2$)", "Elle est nulle", "Dissipée en chaleur"],
+      "correctIndex": 1,
+      "explanation": "À $u_C = 0$, $E_e = 0$ et $i = \\pm I_m$, donc $E_T = E_m = \\frac{1}{2} L I_m^2$."
+    },
+    {
+      "question": "Quelle est la période des oscillations de l’ÉNERGIE $E_e(t)$ par rapport à $T_0$ ?",
+      "options": ["$T_0$", "$\\frac{T_0}{2}$", "$2 T_0$", "$\\frac{T_0}{4}$"],
+      "correctIndex": 1,
+      "explanation": "$\\cos^2(\\omega_0 t) = \\frac{1 + \\cos(2\\omega_0 t)}{2}$ oscille à la pulsation $2\\omega_0$, donc de période $\\frac{T_0}{2}$ !"
+    },
+    {
+      "question": "Comment calcule-t-on $|\\varphi|$ à partir d’un décalage horaire $\\Delta t$ lu sur un oscilloscope de période $T$ ?",
+      "options": ["$\\frac{\\Delta t}{T}$", "$2\\pi \\frac{\\Delta t}{T}$", "$\\pi \\frac{\\Delta t}{T}$", "$2\\pi \\frac{T}{\\Delta t}$"],
+      "correctIndex": 1,
+      "explanation": "Une période $T$ correspond à $2\\pi\\text{ rad}$, donc $|\\varphi| = 2\\pi\\frac{\\Delta t}{T}$."
     }
   ],
   "fiche_memo": [
-    "Circuit LC idéal : Équation différentielle d'un oscillateur harmonique : d²u_C/dt² + (1/LC)u_C = 0.",
-    "Pulsation propre et période propre : \\omega_0 = 1 / \\sqrt{LC} et T_0 = 2\\pi\\sqrt{LC}.",
-    "Circuit RLC libre : Résistance critique R_c = 2\\sqrt{L/C} séparant le régime pseudo-périodique du régime apériodique.",
-    "Conservation et dissipation : L'énergie totale d'un circuit RLC diminue au cours du temps en raison de l'effet Joule (dE/dt = -Ri²).",
-    "Régime sinusoïdal forcé : Impédance Z = \\sqrt{R^2 + (L\\omega - 1/C\\omega)^2}.",
-    "Résonance d'intensité : Atteinte lorsque \\omega = \\omega_0 = 1 / \\sqrt{LC} ; l'intensité est maximale et le déphasage est nul."
+    "Circuit $(L, C)$ idéal : $\\ddot{u}_C + \\frac{1}{LC}u_C = 0$, $T_0 = 2\\pi\\sqrt{LC}$, $E_T = \\frac{1}{2}Cu_C^2 + \\frac{1}{2}Li^2 = \\text{cste}$.",
+    "Circuit $(R, L, C)$ libre : $\\frac{dE_T}{dt} = -R_t i^2 \\le 0$ (pseudo-périodique, critique, apériodique).",
+    "Forcé $(R, L, C)$ : $Z = \\sqrt{R^2 + (L\\omega - \\frac{1}{C\\omega})^2}$, $U = ZI$, $\\cos\\varphi = \\frac{R}{Z}$, $\\tan\\varphi = \\frac{L\\omega - 1/(C\\omega)}{R}$.",
+    "Puissance active : $P = U I \\cos\\varphi = R I^2$.",
+    "Résonance ($N_0 = \\frac{1}{2\\pi\\sqrt{LC}}$) : $Z = R$ (min), $I_0 = \\frac{U}{R}$ (max), $\\varphi = 0$.",
+    "Sélectivité : $\\Delta N = \\frac{R}{2\\pi L}$, $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R} = \\frac{U_C}{U}$ (surtension si $Q > 1$)."
   ],
   "lexique": [
-    {
-      "terme": "Inductance",
-      "definition": "Grandeur caractéristique d'une bobine, notée L, traduisant sa capacité à s'opposer aux variations de l'intensité du courant qui la traverse. Unité : le henry (H)."
-    },
-    {
-      "terme": "Période propre",
-      "definition": "Durée d'une oscillation complète non amortie d'un système physique oscillant. Notée T_0, elle dépend des caractéristiques inertielles et de rappel du système."
-    },
-    {
-      "terme": "Régime pseudo-périodique",
-      "definition": "Régime d'oscillations libres d'un système amorti dont l'amplitude décroît progressivement au cours du temps en raison des pertes énergétiques."
-    },
-    {
-      "terme": "Impédance",
-      "definition": "Grandeur caractérisant l'opposition d'un dipôle ou d'un circuit en régime alternatif sinusoïdal au passage du courant électrique. Notée Z, elle s'exprime en ohms (\\Omega)."
-    },
-    {
-      "terme": "Résonance électrique",
-      "definition": "Phénomène observé dans un circuit RLC en régime forcé lorsque la fréquence de l'excitateur permet d'obtenir une intensité efficace maximale dans le circuit."
-    },
-    {
-      "terme": "Déphasage",
-      "definition": "Différence de phase entre deux grandeurs sinusoïdales de même pulsation (par exemple la tension et l'intensité), notée \\varphi."
-    }
+    { "terme": "Formule de Thomson", "definition": "Expression de la période propre d’un oscillateur $(L, C)$ : $T_0 = 2\\pi\\sqrt{LC}$." },
+    { "terme": "Impédance $Z$", "definition": "Rapport $Z = \\frac{U}{I}$ (en ohms $\\Omega$) généralisant la résistance en régime sinusoïdal." },
+    { "terme": "Déphasage $\\varphi$", "definition": "Avance de phase de la tension $u(t)$ par rapport à l’intensité $i(t)$ ($\\varphi = \\varphi_u - \\varphi_i$)." },
+    { "terme": "Résonance d’intensité", "definition": "Maximum de $I$ obtenu pour $N = N_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ ($Z = R$, $\\varphi = 0$)." },
+    { "terme": "Bande passante $\\Delta N$", "definition": "Largeur de l’intervalle des fréquences où $I \\ge \\frac{I_0}{\\sqrt{2}}$ : $\\Delta N = \\frac{R}{2\\pi L}$." },
+    { "terme": "Facteur de qualité $Q$", "definition": "Grandeur sans unité $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R}$ mesurant la sélectivité et la surtension." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Électricité",
-  "resume_court": "Étude approfondie des oscillations électriques libres non amorties (circuit LC), amorties (circuit RLC) et du régime sinusoïdal forcé avec la mise en evidence du phénomène de résonance."
+  "flashcards": [
+    { "tag": "Thomson", "front": "Quelles sont $\\omega_0$ et $T_0$ pour un circuit $(L, C)$ idéal ?", "back": "$\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et $T_0 = 2\\pi\\sqrt{LC}$." },
+    { "tag": "Impédance", "front": "Quelle est la formule de l’impédance $Z$ d’un circuit $(R, L, C)$ série ?", "back": "$Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}$." },
+    { "tag": "Résonance", "front": "Que valent $Z$, $I_0$ et $\\varphi$ à la résonance d’intensité ?", "back": "$Z = R$, $I_0 = \\frac{U}{R}$ et $\\varphi = 0$." },
+    { "tag": "Surtension", "front": "Comment s’exprime $U_C$ à la résonance en fonction de $Q$ et $U$ ?", "back": "$U_C = U_L = Q \\cdot U$ (avec $Q = \\frac{L\\omega_0}{R}$)." },
+    { "tag": "Énergie", "front": "Quelle est la période de l’énergie électrique $E_e(t)$ dans un circuit $(L, C)$ ?", "back": "$\\frac{T_0}{2}$ (elle atteint son maximum $2$ fois par période $T_0$ !)." },
+    { "tag": "Puissance", "front": "Quelle formule relie $P$, $U$, $I$ et $\\cos\\varphi$ ?", "back": "$P = U I \\cos\\varphi = R I^2$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

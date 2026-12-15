@@ -1,92 +1,177 @@
 {
   "id": "tle-pc-16-alcools",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 5 : Chimie organique & Cinétique",
   "numero_chapitre": 16,
   "titre_chapitre": "Les alcools",
+  "resume_court": "Formule générale $\\text{C}_n\\text{H}_{2n+2}\\text{O}$, nomenclature IUPAC, classes d’alcools (primaire, secondaire, tertiaire), hydratation des alcènes (Markovnikov), oxydation ménagée ($\\text{Cr}_2\\text{O}_7^{2-}$, $\\text{MnO}_4^-$), tests d’identification des aldéhydes et cétones (2,4-DNPH, Fehling, Tollens, Schiff) et déshydratation.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Nommer un alcool et identifier sa classe (primaire, secondaire ou tertiaire)",
-    "Prevoir les produits de l'oxydation menagee d'un alcool selon sa classe et l'exces d'oxydant",
-    "Identifier les aldehydes et les cetones par des tests chimiques (DNPH, Fehling, Tollens)"
+    "Nommer un alcool selon les règles IUPAC, déterminer sa formule brute par analyse élémentaire et identifier sa classe (primaire, secondaire ou tertiaire).",
+    "Prévoir et écrire les équations d’obtention des alcools par hydratation des alcènes (règle de Markovnikov) et de déshydratation (alcène / éther-oxyde).",
+    "Écrire et équilibrer les équations d’oxydation ménagée des alcools en solution acide ($\\text{Cr}_2\\text{O}_7^{2-}/\\text{Cr}^{3+}$, $\\text{MnO}_4^-/\\text{Mn}^{2+}$) selon la classe et l’excès d’oxydant.",
+    "Identifier un aldéhyde ou une cétone grâce aux tests caractéristiques (2,4-DNPH, liqueur de Fehling, réactif de Tollens, réactif de Schiff)."
   ],
   "prerequis": [
-    "Notions de nomenclature en chimie organique (chaines carbonees, groupes fonctionnels)",
-    "Notion de polarite des liaisons et d'effet inductif",
-    "Equilibres chimiques et equations d'oxydoreduction en solution aqueuse"
+    "Nomenclature des alcanes et alcènes, notion d’isomérie de chaîne et de position.",
+    "Équilibrage des demi-équations d’oxydoréduction en milieu acide ($\\text{H}_3\\text{O}^+$ ou $\\text{H}^+$).",
+    "Masses molaires atomiques ($\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16\\text{ g}\\cdot\\text{mol}^{-1}$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la formule brute générale d’un monoalcool saturé non cyclique à $n$ atomes de carbone ?",
+      "options": ["$\\text{C}_n\\text{H}_{2n}\\text{O}$", "$\\text{C}_n\\text{H}_{2n+2}\\text{O}$", "$\\text{C}_n\\text{H}_{2n}\\text{O}_2$", "$\\text{C}_n\\text{H}_{2n+1}\\text{O}$"],
+      "correctIndex": 1,
+      "explanation": "Un monoalcool saturé s’écrit $\\text{C}_n\\text{H}_{2n+1}\\text{—OH}$, soit $\\text{C}_n\\text{H}_{2n+2}\\text{O}$ (masse molaire $M = 14n + 18$)."
+    },
+    {
+      "question": "Quelle est la classe de l’alcool $\\text{CH}_3\\text{—CH(OH)—CH}_3$ (propan-2-ol) ?",
+      "options": ["Primaire (I)", "Secondaire (II)", "Tertiaire (III)", "Quaternaire"],
+      "correctIndex": 1,
+      "explanation": "Le carbone fonctionnel (lié à $\\text{—OH}$) est lié à $2$ autres atomes de carbone : c’est un alcool secondaire."
+    },
+    {
+      "question": "Quel alcool ne subit PAS d’oxydation ménagée par le dichromate de potassium en milieu acide ?",
+      "options": ["L’alcool primaire", "L’alcool secondaire", "L’alcool tertiaire", "L’éthanol"],
+      "correctIndex": 2,
+      "explanation": "Le carbone fonctionnel d’un alcool tertiaire ne porte aucun atome d’hydrogène : il résiste à l’oxydation ménagée."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure, nomenclature et classes d'alcools",
-      "explication_complete": [
-        "Le groupe caracteristique des alcools est le groupe hydroxyle $-OH$ lie a un atome de carbone tetraedrique $sp^3$. La formule generale brute d'un alcool sature monovalent est $C_nH_{2n+2}O$ ou $R-OH$ ou $R$ designe un groupe alkyle de formule $C_nH_{2n+1}$.",
-        "La nomenclature officielle UICPA consiste a choisir la chaine carbonee la plus longue contenant l'atome de carbone porte-goutte $-OH$. Cette chaine donne son nom a l'alcane correspondant, dont on remplace le suffixe $-e$ par le suffixe $-ol$. Le numero de position du groupe $-OH$ doit etre le plus petit possible et est place soit avant le suffixe, soit avant le nom de l'alcane.",
-        "La classification des alcools repose sur le nombre d'atomes de carbone lies au carbone fonctionnel (porte-goutte du groupe hydroxyle). On distingue trois classes : les alcools primaires, secondaires et tertiaires."
+      "titre": "1. Structure, nomenclature et classes des alcools",
+      "introduction": [
+        "Un alcool est un composé organique possédant un groupe hydroxyle $\\text{—OH}$ fixé sur un atome de carbone tétragonal (lié par quatre liaisons simples). L’éthanol, le méthanol ou le glycérol sont omniprésents en pharmacie, en parfumerie et dans l’industrie."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Classes d'alcools",
-          "contenu": "Un alcool est dit primaire si le carbone fonctionnel est lie a un seul autre atome de carbone (ou a zero pour le methanol). Il est secondaire si le carbone fonctionnel est lie a deux atomes de carbone. Il est tertiaire si le carbone fonctionnel est lie a trois atomes de carbone.",
-          "conclusion": "La classe determine directement le comportement chimique lors des oxydations menagees."
+          "numero": "1.1",
+          "titre": "Formule générale, masse molaire et nomenclature IUPAC",
+          "contenu": [
+            "Pour un monoalcool saturé acyclique $\\text{C}_n\\text{H}_{2n+2}\\text{O}$, la masse molaire vaut $M = 14n + 18$ (en $\\text{g}\\cdot\\text{mol}^{-1}$), ce qui permet de trouver immédiatement $n$ dès que $M$ est connue !",
+            "Règles de nomenclature : (1) choisir la chaîne carbonée la plus longue contenant le carbone fonctionnel ; (2) numéroter pour donner au carbone portant $\\text{—OH}$ le PLUS PETIT indice ; (3) remplacer le « e » final de l’alcane par « -indice-ol » (ex. 2-méthylpropan-1-ol)."
+          ],
+          "formules": [
+            "\\text{C}_n\\text{H}_{2n+2}\\text{O} \\implies M = 14n + 18\\text{ g}\\cdot\\text{mol}^{-1}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Nomenclature et determination de la classe",
-          "contenu": "Soit la molecule de formule semi-developpee : $(CH_3)_2CH-CH_2-OH$. Nommons cette molecule et precisons sa classe.",
-          "enonce": "1. Identifier la chaine principale. 2. Numeroter. 3. Determiner la classe du carbone fonctionnel."
+          "numero": "1.2",
+          "titre": "Les trois classes d’alcools",
+          "contenu": [
+            "La classe d’un alcool est le nombre d’atomes de carbone liés au carbone fonctionnel (ou de façon équivalente, le nombre d’atomes d’hydrogène portés par ce carbone) :"
+          ],
+          "tableau": {
+            "headers": ["Classe", "Structure autour du carbone fonctionnel", "Exemple (formule $\\text{C}_4\\text{H}_{10}\\text{O}$)", "Oxydation ménagée"],
+            "rows": [
+              ["Primaire (I)", "$\\text{R—CH}_2\\text{—OH}$ ($2$ H)", "Butan-1-ol / 2-méthylpropan-1-ol", "Aldéhyde puis acide carboxylique"],
+              ["Secondaire (II)", "$\\text{R—CH(OH)—R'}$ ($1$ H)", "Butan-2-ol", "Cétone uniquement"],
+              ["Tertiaire (III)", "$\\text{R}_1\\text{R}_2\\text{R}_3\\text{C—OH}$ ($0$ H)", "2-méthylpropan-2-ol", "Aucune oxydation ménagée"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "R-OH",
-        "C_n H_{2n+2} O"
       ]
     },
     {
-      "titre": "2. Reactivite et oxydation menagee des alcools",
-      "explication_complete": [
-        "L'oxydation menagee d'un alcool implique la transformation du groupe hydroxyle et du carbone fonctionnel sans rupture de la chaine carbonee principale, contrairement a la combustion qui detruit le squelette carbonee.",
-        "Les oxydants classiques utilises au laboratoire ou dans l'industrie sont les ions permanganate $MnO_4^-$ en milieu acide ou les ions dichromate $Cr_2O_7^{2-}$ en milieu acide.",
-        "L'oxydation menagee depend strictement de la classe de l'alcool considere. Les alcools primaires s'oxydent en deux etapes : d'abord en aldehyde, puis en acide carboxylique si l'oxydant est en exces. Les alcools secondaires s'oxydent en cetones. Les alcools tertiaires resistent a l'oxydation menagee dans les conditions usuelles en raison de l'absence d'hydrogene sur le carbone fonctionnel."
+      "titre": "2. Synthèse par hydratation d’un alcène et déshydratation",
+      "introduction": [
+        "L’hydratation d’un alcène en milieu acide ($\\text{H}_2\\text{SO}_4$) permet de préparer un alcool, tandis que la déshydratation réalise la réaction inverse."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Ecriture des equations d'oxydoreduction",
-          "contenu": "Pour ecrire l'equation bilan d'une oxydation menagee, on associe le couple oxydant/eductant (ex: $Cr_2O_7^{2-}/Cr^{3+}$) et le couple organique correspondant (ex: acide/alcool ou cetone/alcool).",
-          "conclusion": "Toujours verifier la conservation des elements $C$, $H$, $O$ et de la charge electrique."
+          "numero": "2.1",
+          "titre": "Hydratation d’un alcène et règle de Markovnikov",
+          "contenu": [
+            "$\\text{Alcène} + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}^+} \\text{Alcool}$. Si l’alcène est dissymétrique (ex. propène $\\text{CH}_3\\text{—CH=CH}_2$), on obtient un mélange de deux alcools dont le produit MAJORITAIRE suit la règle de Markovnikov : l’atome d’hydrogène $\\text{H}$ se fixe préférentiellement sur le carbone de la double liaison le PLUS HYDROGÉNÉ (donc $\\text{—OH}$ se fixe sur le carbone le plus substitué $\\implies$ alcool de classe supérieure !)."
+          ],
+          "formules": [
+            "\\text{CH}_3\\text{—CH=CH}_2 + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}^+} \\text{CH}_3\\text{—CH(OH)—CH}_3 \\; (\\text{majoritaire}) + \\text{CH}_3\\text{—CH}_2\\text{—CH}_2\\text{OH}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Oxydant en exces",
-          "contenu": "Avec un alcool primaire, si l'oxydant est en defaut, on obtient l'aldehyde. Si l'oxydant est en exces, la reaction se poursuit jusqu'a l'acide carboxylique correspondant.",
-          "conclusion": "Toujours preciser les proportions stoechiometriques ou les conditions experimentales dans les enonces."
+          "numero": "2.2",
+          "titre": "Déshydratation des alcools et action du sodium",
+          "contenu": [
+            "- Déshydratation intramoléculaire (alumine $\\text{Al}_2\\text{O}_3$ vers $350\\,^\\circ\\text{C}$) : élimination d’une molécule d’eau $\\to$ ALCÈNE (ex. $\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$).",
+            "- Déshydratation intermoléculaire (vers $140\\,^\\circ\\text{C}$) : $2\\,\\text{R—OH} \\to \\text{R—O—R} + \\text{H}_2\\text{O}$ (éther-oxyde).",
+            "- Réaction avec le sodium métallique $\\text{Na}$ : $\\text{R—OH} + \\text{Na} \\to (\\text{R—O}^- + \\text{Na}^+) + \\frac{1}{2}\\text{H}_2\\uparrow$ (dégagement de dihydrogène)."
+          ]
         }
-      ],
-      "formules": [
-        "R-CH_2-OH + [O] \\rightarrow R-CHO + H_2O",
-        "R-CHO + [O] \\rightarrow R-COOH",
-        "R_1-CH(OH)-R_2 + [O] \\rightarrow R_1-CO-R_2 + H_2O"
       ]
     },
     {
-      "titre": "3. Identification des composes oxygenes formes",
-      "explication_complete": [
-        "Les aldehydes et les cetones issus de l'oxydation des alcools possedent un groupe carbonyle $C=O$. On les appelle de maniere generale des composes carbonyles.",
-        "Pour identifier la fonction carbonylée commune, on utilise la 2,4-dinitrophenylhydrazine (DNPH) qui donne un precipite jaune-orange caracteristique avec tous les aldehydes et cetones.",
-        "Pour differencier un aldehyde d'une cetone, on utilise des tests specifiques fondés sur le pouvoir reducteur de la fonction aldehyde : le reactif de Tollens (miroir d'argent) et la liqueur de Fehling (precipite rouge brique a chaud). Les cetones donnent des resultats negatifs a ces deux tests."
+      "titre": "3. Oxydation ménagée des alcools",
+      "introduction": [
+        "Contrairement à la combustion complète (qui détruit la chaîne carbonée en $\\text{CO}_2$ et $\\text{H}_2\\text{O}$), l’oxydation MÉNAGÉE conserve le squelette carboné et transforme uniquement le groupe fonctionnel."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Caracterisation par la DNPH",
-          "contenu": "Tout aldehyde ou cetone mis en presence de DNPH conduit a la formation d'un precipite jaune-orange appele 2,4-dinitrophenylhydrazone.",
-          "conclusion": "Ce test est positif pour tous les composes carbonyles."
+          "numero": "3.1",
+          "titre": "Équations bilan avec $\\text{Cr}_2\\text{O}_7^{2-}$ et $\\text{MnO}_4^-$ en milieu acide",
+          "contenu": [
+            "Couples oxydants usuels en milieu acide : $\\text{Cr}_2\\text{O}_7^{2-}$ (orangé) $/ \\text{Cr}^{3+}$ (vert) et $\\text{MnO}_4^-$ (violet) $/ \\text{Mn}^{2+}$ (incolore).",
+            "- Alcool primaire (oxydant en DÉFAUT) $\\to$ ALDÉHYDE : $\\text{R—CH}_2\\text{OH} = \\text{R—CHO} + 2\\text{H}^+ + 2e^-$.",
+            "- Alcool primaire (oxydant en EXCÈS) $\\to$ ACIDE CARBOXYLIQUE : $\\text{R—CH}_2\\text{OH} + \\text{H}_2\\text{O} = \\text{R—COOH} + 4\\text{H}^+ + 4e^-$.",
+            "- Alcool secondaire $\\to$ CÉTONE : $\\text{R—CH(OH)—R'} = \\text{R—CO—R'} + 2\\text{H}^+ + 2e^-$."
+          ],
+          "formules": [
+            "3\\,\\text{R—CH}_2\\text{OH} + \\text{Cr}_2\\text{O}_7^{2-} + 8\\text{H}^+ \\to 3\\,\\text{R—CHO} + 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}",
+            "3\\,\\text{R—CH}_2\\text{OH} + 2\\text{Cr}_2\\text{O}_7^{2-} + 16\\text{H}^+ \\to 3\\,\\text{R—COOH} + 4\\text{Cr}^{3+} + 11\\text{H}_2\\text{O}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Exemple résolu : dosage de l’éthanol par le dichromate (alcootest)",
+          "contenu": [
+            "Le principe de l’alcootest repose sur le virage de l’ion dichromate orangé $\\text{Cr}_2\\text{O}_7^{2-}$ à l’ion chrome(III) vert $\\text{Cr}^{3+}$."
+          ],
+          "exemple_resolu": {
+            "titre": "Oxydation de l’éthanol en acide éthanoïque par $\\text{Cr}_2\\text{O}_7^{2-}$",
+            "enonce": "On oxyde totalement $n_1 = 0,030\\text{ mol}$ d’éthanol en acide éthanoïque par une solution acidifiée de dichromate de potassium de concentration $C_2 = 0,20\\text{ mol}\\cdot\\text{L}^{-1}$. Quel volume minimal $V_2$ de solution oxydante faut-il ?",
+            "etapes": [
+              "Équation bilan : $3\\,\\text{CH}_3\\text{CH}_2\\text{OH} + 2\\,\\text{Cr}_2\\text{O}_7^{2-} + 16\\text{H}^+ \\to 3\\,\\text{CH}_3\\text{COOH} + 4\\,\\text{Cr}^{3+} + 11\\text{H}_2\\text{O}$.",
+              "Relation stœchiométrique : $\\frac{n(\\text{éthanol})}{3} = \\frac{n(\\text{Cr}_2\\text{O}_7^{2-})}{2} \\implies n_2 = \\frac{2}{3} n_1 = \\frac{2}{3}(0,030) = 0,020\\text{ mol}$.",
+              "Volume : $V_2 = \\frac{n_2}{C_2} = \\frac{0,020}{0,20} = 0,10\\text{ L} = 100\\text{ mL}$."
+            ],
+            "verification": "Les électrons échangés coïncident : $3 \\times 4 e^- = 12 e^-$ cédés par l’éthanol $= 2 \\times 6 e^-$ captés par $\\text{Cr}_2\\text{O}_7^{2-}$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Tests d’identification des composés carbonylés (aldéhydes et cétones)",
+      "introduction": [
+        "En TP comme au Baccalauréat S1/S2, on identifie la classe d’un alcool inconnu en l’oxydant puis en testant le produit obtenu avec les 4 réactifs classiques."
       ],
-      "formules": [
-        "R-CHO + 2 Cu^{2+} + 5 OH^- \\rightarrow R-COO^- + Cu_2O_{\\text{precipite rouge brique}} + 3 H_2O"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Tableau des 4 tests caractéristiques (2,4-DNPH, Fehling, Tollens, Schiff)",
+          "contenu": [
+            "Apprenez ce tableau par cœur : il tombe dans presque tous les exercices de chimie organique !"
+          ],
+          "tableau": {
+            "headers": ["Réactif", "Aldéhyde ($\\text{R—CHO}$)", "Cétone ($\\text{R—CO—R'}$)", "Conclusion"],
+            "rows": [
+              ["2,4-DNPH", "Précipité JAUNE-ORANGÉ (+)", "Précipité JAUNE-ORANGÉ (+)", "Prouve la présence d’un groupe carbonyle $\\text{C=O}$"],
+              ["Liqueur de Fehling (à chaud)", "Précipité ROUGE BRIQUE de $\\text{Cu}_2\\text{O}$ (+)", "Rien (reste bleue) ($-$)", "Caractéristique des ALDÉHYDES (réducteurs)"],
+              ["Réactif de Tollens (à chaud)", "MIROIR D’ARGENT $\\text{Ag}$ (+)", "Rien ($-$)", "Caractéristique des ALDÉHYDES"],
+              ["Réactif de Schiff (à froid)", "Coloration ROSE-VIOLETTE (+)", "Rien ($-$)", "Caractéristique des ALDÉHYDES"]
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Arbre de décision pour identifier la classe d’un alcool inconnu $A$",
+          "contenu": [
+            "On oxyde $A$ par $\\text{Cr}_2\\text{O}_7^{2-}$ en milieu acide :",
+            "- Pas de décoloration (reste orangé) $\\implies A$ est un alcool TERTIAIRE.",
+            "- Virage au vert + test positif à la 2,4-DNPH + test NÉGATIF à Fehling/Tollens $\\implies$ produit = CÉTONE $\\implies A$ est un alcool SECONDAIRE.",
+            "- Virage au vert + test positif à la 2,4-DNPH + test POSITIF à Fehling/Tollens $\\implies$ produit = ALDÉHYDE $\\implies A$ est un alcool PRIMAIRE."
+          ]
+        }
       ]
     }
   ],
@@ -94,149 +179,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification et nomenclature d'alcools au laboratoire de Dakar",
-      "enonce": "Un professeur de physique-chimie dispose de trois flacons etiquetes A, B et C contenant des mono-alcools satures de formule brute $C_4H_{10}O$. L'analyse montre que A est lineaire et donne un aldehyde par oxydation menagee. B donne une cetone par oxydation menagee. C ne reagit pas avec les oxydants menages. Donner les formules semi-developpees et les noms de ces trois alcools.",
+      "titre": "Isomères et classes des alcools de formule $\\text{C}_4\\text{H}_{10}\\text{O}$",
+      "enonce": "Écrire les formules semi-développées, les noms IUPAC et les classes des $4$ alcools isomères de formule brute $\\text{C}_4\\text{H}_{10}\\text{O}$.",
       "corrige_etapes": [
-        "Etape 1 : Analyser la formule brute $C_4H_{10}O$ qui correspond a des butanols.",
-        "Etape 2 : L'alcool A donne un aldehyde, il est donc primaire et lineaire : le butan-1-ol de formule $CH_3-CH_2-CH_2-CH_2-OH$.",
-        "Etape 3 : L'alcool B donne une cetone, il est donc secondaire : le butan-2-ol de formule $CH_3-CH_2-CH(OH)-CH_3$.",
-        "Etape 4 : L'alcool C ne reagit pas aux oxydants menages, il est donc tertiaire : le 2-methylpropan-2-ol de formule $(CH_3)_3C-OH$."
+        "1) $\\text{CH}_3\\text{—CH}_2\\text{—CH}_2\\text{—CH}_2\\text{OH}$ : butan-1-ol (primaire).",
+        "2) $\\text{CH}_3\\text{—CH}_2\\text{—CH(OH)—CH}_3$ : butan-2-ol (secondaire).",
+        "3) $\\text{CH}_3\\text{—CH(CH}_3\\text{)—CH}_2\\text{OH}$ : 2-méthylpropan-1-ol (primaire).",
+        "4) $(\\text{CH}_3)_3\\text{C—OH}$ : 2-méthylpropan-2-ol (tertiaire)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Oxydation menagee du propan-1-ol dans une industrie chimique a Thies",
-      "enonce": "Dans une unite de synthese chimique a Thies, on oxyde une masse $m = 6,0\\text{ g}$ de propan-1-ol par une solution acidifiee de dichromate de potassium de concentration molaire $C = 0,50\\text{ mol}\\cdot\\text{L}^{-1}$. Le volume de solution d'oxydant verse est $V = 80\\text{ mL}$. 1. Calculer la quantite de matiere initiale d'alcool. 2. Calculer la quantite de matiere d'ions dichromate introduite. 3. Determiner si l'oxydant est en exces et deduire le produit organique final majorant.",
+      "type": "Application",
+      "titre": "Identifier un alcool par sa masse molaire et ses tests",
+      "enonce": "Un monoalcool saturé $A$ a une masse molaire $M = 74\\text{ g}\\cdot\\text{mol}^{-1}$. Son oxydation ménagée donne un composé $B$ qui précipite en jaune avec la 2,4-DNPH mais ne réagit pas avec la liqueur de Fehling. Identifier $A$ et $B$.",
       "corrige_etapes": [
-        "Etape 1 : Masse molaire du propan-1-ol $M = 3\\times 12 + 8\\times 1 + 16 = 60\\text{ g}\\cdot\\text{mol}^{-1}$. Quantite initiale $n_i(\\text{alcool}) = m/M = 6,0 / 60 = 0,10\\text{ mol}$.",
-        "Etape 2 : Quantite d'ions dichromate $n_i(Cr_2O_7^{2-}) = C \\times V = 0,50 \\times 0,080 = 0,040\\text{ mol}$.",
-        "Etape 3 : L'equation bilan pour l'oxydation totale en acide propanoique s'ecrit : $3 CH_3CH_2CH_2OH + 2 Cr_2O_7^{2-} + 16 H^+ \\rightarrow 3 CH_3CH_2COOH + 4 Cr^{3+} + 11 H_2O$.",
-        "Etape 4 : Verification stoechiometrique : pour 0,10 mol d'alcool, il faudrait $0,10 \\times (2/3) = 0,067\\text{ mol}$ de dichromate. Or on n'a que $0,040\\text{ mol}$, l'alcool est donc en exces par rapport au dichromate disponible, ou l'oxydant est en defaut."
+        "$14n + 18 = 74 \\implies 14n = 56 \\implies n = 4$, donc formule brute $\\text{C}_4\\text{H}_{10}\\text{O}$.",
+        "$B$ positif à la 2,4-DNPH et négatif à Fehling $\\implies B$ est une CÉTONE, donc $A$ est un alcool SECONDAIRE.",
+        "Le seul alcool secondaire en $\\text{C}_4\\text{H}_{10}\\text{O}$ est le butan-2-ol ($A$), et $B$ est la butanone ($\\text{CH}_3\\text{—CO—CH}_2\\text{—CH}_3$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Identification d'un compose par tests chimiques au Baccalaureat S1-S2",
-      "enonce": "Un lot de produits chimiques recupere dans un lycee de Saint-Louis comporte un liquide organique $X$ de formule $C_3H_8O$. 1. Ecrire les formules semi-developpees possibles pour $X$. 2. On effectue l'oxydation menagee de $X$ par les ions permanganate en milieu acide : on obtient un compose $Y$ qui reagit positivement avec la liqueur de Fehling. Quel est l'alcool $X$ et quel est le compose $Y$ ? 3. Quel test permettrait de confirmer la nature chimique de $X$ avant oxydation ?",
+      "type": "Application",
+      "titre": "Équilibrer l’oxydation d’un alcool secondaire par $\\text{MnO}_4^-$",
+      "enonce": "Écrire l’équation bilan de l’oxydation du propan-2-ol en propanone par les ions permanganate $\\text{MnO}_4^-$ en milieu acide ($\\text{MnO}_4^-/\\text{Mn}^{2+}$).",
       "corrige_etapes": [
-        "Etape 1 : Les formules possibles pour $C_3H_8O$ sont le propan-1-ol ($CH_3-CH_2-CH_2-OH$) et le propan-2-ol ($CH_3-CH(OH)-CH_3$).",
-        "Etape 2 : Le compose $Y$ issu de l'oxydation donne un test positif avec la liqueur de Fehling, c'est donc un aldehyde. L'alcool $X$ de depart est donc un alcool primaire, c'est le propan-1-ol. Le compose $Y$ est le propanal.",
-        "Etape 3 : Pour identifier l'alcool primaire ou secondaire, on peut realiser une oxydation menagee et identifier le produit final, ou utiliser des methodes spectroscopiques (IR, RMN)."
+        "Demi-équations : $\\text{CH}_3\\text{CH(OH)CH}_3 = \\text{CH}_3\\text{COCH}_3 + 2\\text{H}^+ + 2e^-$ ($\\times 5$) et $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- = \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$ ($\\times 2$).",
+        "Bilan : $5\\,\\text{CH}_3\\text{CH(OH)CH}_3 + 2\\,\\text{MnO}_4^- + 6\\text{H}^+ \\to 5\\,\\text{CH}_3\\text{COCH}_3 + 2\\,\\text{Mn}^{2+} + 8\\text{H}_2\\text{O}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Hydratation du but-1-ène et identification des deux alcools",
+      "enonce": "L’hydratation du but-1-ène donne deux alcools $A_1$ (majoritaire) et $A_2$ (minoritaire). Donner leurs noms, leurs classes et les produits de leur oxydation ménagée (oxydant en excès).",
+      "corrige_etapes": [
+        "Par Markovnikov, $A_1$ est le butan-2-ol (secondaire, majoritaire) et $A_2$ est le butan-1-ol (primaire, minoritaire).",
+        "Oxydation (excès) : $A_1$ donne la butanone ; $A_2$ donne l’acide butanoïque."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Détermination de formule brute par combustion complète (type BAC S2)",
+      "enonce": "La combustion complète de $m = 3,0\\text{ g}$ d’un monoalcool saturé $A$ produit $V = 3,6\\text{ L}$ de $\\text{CO}_2$ (volume molaire $V_m = 24\\text{ L}\\cdot\\text{mol}^{-1}$). Déterminer la formule brute de $A$ et ses isomères.",
+      "corrige_etapes": [
+        "Équation : $\\text{C}_n\\text{H}_{2n+2}\\text{O} + \\frac{3n}{2}\\text{O}_2 \\to n\\,\\text{CO}_2 + (n + 1)\\text{H}_2\\text{O}$.",
+        "$n(\\text{CO}_2) = \\frac{3,6}{24} = 0,15\\text{ mol} = n \\cdot \\frac{m}{14n + 18} \\implies 0,15(14n + 18) = 3,0n \\implies 2,1n + 2,7 = 3,0n \\implies 0,9n = 2,7 \\implies n = 3$.",
+        "Formule brute : $\\text{C}_3\\text{H}_8\\text{O}$ (propan-1-ol et propan-2-ol)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Alcool à carbone asymétrique (chiralité, type BAC S1)",
+      "enonce": "Parmi les 4 alcools isomères de formule $\\text{C}_4\\text{H}_{10}\\text{O}$, lequel possède un atome de carbone asymétrique ? Expliquer.",
+      "corrige_etapes": [
+        "Un carbone asymétrique $\\text{C}^*$ est lié à $4$ atomes ou groupes d’atomes TOUS DIFFÉRENTS.",
+        "Dans le butan-2-ol $\\text{CH}_3\\text{—}\\text{C}^*\\text{H(OH)—CH}_2\\text{CH}_3$, le carbone $n^\\circ 2$ porte $\\text{—H}$, $\\text{—OH}$, $\\text{—CH}_3$ et $\\text{—C}_2\\text{H}_5$ : c’est le seul alcool chiral de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ !"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le groupe caracteristique des alcools ?",
-      "options": [
-        "Le groupe carboxyle $-COOH$",
-        "Le groupe hydroxyle $-OH$",
-        "Le groupe carbonyle $C=O$",
-        "Le groupe amine $-NH_2$"
-      ],
+      "question": "Quel est le nom IUPAC de $(\\text{CH}_3)_3\\text{C—OH}$ ?",
+      "options": ["Butan-2-ol", "2-méthylpropan-2-ol", "2-méthylpropan-1-ol", "Triméthylméthanol"],
       "correctIndex": 1,
-      "explanation": "Le groupe caracteristique des alcools est le groupe hydroxyle $-OH$ lie a un carbone tetraedrique."
+      "explanation": "Chaîne principale à $3$ carbones (propane), $\\text{—OH}$ et $\\text{—CH}_3$ en position $2$ : 2-méthylpropan-2-ol."
     },
     {
-      "question": "Quelle est la formule brute generale d'un alcool sature monovalent ?",
-      "options": [
-        "C_n H_{2n} O",
-        "C_n H_{2n+2} O",
-        "C_n H_{2n-2} O",
-        "C_n H_{2n+1} OH"
-      ],
+      "question": "Quel produit obtient-on par oxydation ménagée d’un alcool SECONDAIRE ?",
+      "options": ["Un aldéhyde", "Une cétone", "Un acide carboxylique", "Aucun produit"],
       "correctIndex": 1,
-      "explanation": "La formule generale d'un alcool sature ouvert est C_n H_{2n+2} O."
+      "explanation": "L’oxydation ménagée d’un alcool secondaire conduit uniquement à une cétone."
     },
     {
-      "question": "Un alcool tertiaire possede combien de carbones lies au carbone fonctionnel ?",
-      "options": [
-        "Zero",
-        "Un",
-        "Deux",
-        "Trois"
-      ],
-      "correctIndex": 3,
-      "explanation": "Un alcool tertiaire a son carbone fonctionnel lie a trois autres atomes de carbone."
-    },
-    {
-      "question": "Que donne l'oxydation menagee d'un alcool secondaire par un oxydant en exces ?",
-      "options": [
-        "Un aldehyde",
-        "Une cetone",
-        "Un acide carboxylique",
-        "Un ether-oxyde"
-      ],
+      "question": "Un composé donne un précipité jaune avec la 2,4-DNPH et un miroir d’argent avec le réactif de Tollens. C’est :",
+      "options": ["Une cétone", "Un aldéhyde", "Un alcool primaire", "Un acide carboxylique"],
       "correctIndex": 1,
-      "explanation": "L'oxydation menagee d'un alcool secondaire conduit toujours a une cetone, quelle que soit la quantite d'oxydant."
+      "explanation": "2,4-DNPH (+) = carbonyle ; Tollens (+) = aldéhyde."
     },
     {
-      "question": "Quel reactif caracterise la fonction carbonylée (aldehyde ou cetone) ?",
-      "options": [
-        "La liqueur de Fehling",
-        "Le reactif de Tollens",
-        "La 2,4-DNPH",
-        "L'eau de bromure"
-      ],
+      "question": "Un composé donne un précipité jaune avec la 2,4-DNPH mais NE réagit PAS avec la liqueur de Fehling. C’est :",
+      "options": ["Un aldéhyde", "Une cétone", "Un alcool tertiaire", "Un ester"],
+      "correctIndex": 1,
+      "explanation": "Seules les cétones sont positives à la 2,4-DNPH et négatives à la liqueur de Fehling."
+    },
+    {
+      "question": "Quelle est la masse molaire du propan-1-ol ($\\text{C}_3\\text{H}_8\\text{O}$) ?",
+      "options": ["$46\\text{ g}\\cdot\\text{mol}^{-1}$", "$60\\text{ g}\\cdot\\text{mol}^{-1}$", "$74\\text{ g}\\cdot\\text{mol}^{-1}$", "$58\\text{ g}\\cdot\\text{mol}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "$M = 14(3) + 18 = 60\\text{ g}\\cdot\\text{mol}^{-1}$."
+    },
+    {
+      "question": "Lors de l’hydratation du propène ($\\text{CH}_3\\text{—CH=CH}_2$), quel alcool est formé MAJORITAIREMENT ?",
+      "options": ["Le propan-1-ol", "Le propan-2-ol", "Le méthanol", "Le propanal"],
+      "correctIndex": 1,
+      "explanation": "Par Markovnikov, $\\text{H}$ se fixe sur $\\text{CH}_2$ et $\\text{OH}$ sur $\\text{CH}$, donnant majoritairement le propan-2-ol."
+    },
+    {
+      "question": "Quel gaz se dégage lorsqu’on fait réagir du sodium métallique $\\text{Na}$ sur un alcool ?",
+      "options": ["$\\text{CO}_2$", "$\\text{O}_2$", "$\\text{H}_2$ (dihydrogène)", "$\\text{CH}_4$"],
       "correctIndex": 2,
-      "explanation": "La 2,4-dinitrophenylhydrazine (DNPH) reagit avec tous les aldehydes et cetones en donnant un precipite jaune-orange."
+      "explanation": "$\\text{R—OH} + \\text{Na} \\to (\\text{R—O}^- + \\text{Na}^+) + \\frac{1}{2}\\text{H}_2\\uparrow$."
     },
     {
-      "question": "Quel test permet de differencier un aldehyde d'une cetone ?",
-      "options": [
-        "Le test a la DNPH",
-        "Le test a la liqueur de Fehling",
-        "Le test au papier pH",
-        "Le test de solubilite dans l'eau"
-      ],
+      "question": "Quelle couleur prend une solution de dichromate de potassium ($\\text{Cr}_2\\text{O}_7^{2-}$) lorsqu’elle oxyde un alcool ?",
+      "options": ["Elle passe du vert à l’orangé", "Elle passe de l’orangé au vert ($\\text{Cr}^{3+}$)", "Elle devient rose", "Elle reste incolore"],
       "correctIndex": 1,
-      "explanation": "La liqueur de Fehling reagit positivement (precipite rouge brique a chaud) avec les aldehydes et donne un resultat negatif avec les cetones."
+      "explanation": "$\\text{Cr}_2\\text{O}_7^{2-}$ (orangé) est réduit en $\\text{Cr}^{3+}$ (vert)."
+    },
+    {
+      "question": "La déshydratation intramoléculaire de l’éthanol à $350\\,^\\circ\\text{C}$ sur alumine produit :",
+      "options": ["De l’éthanal", "De l’éthène (éthylène) + eau", "De l’acide éthanoïque", "Du méthane"],
+      "correctIndex": 1,
+      "explanation": "$\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$."
+    },
+    {
+      "question": "Quelle est la formule générale d’un aldéhyde ou d’une cétone saturés ?",
+      "options": ["$\\text{C}_n\\text{H}_{2n+2}\\text{O}$", "$\\text{C}_n\\text{H}_{2n}\\text{O}$", "$\\text{C}_n\\text{H}_{2n}\\text{O}_2$", "$\\text{C}_n\\text{H}_{2n-2}\\text{O}$"],
+      "correctIndex": 1,
+      "explanation": "La double liaison $\\text{C=O}$ retire $2$ atomes d’hydrogène : $\\text{C}_n\\text{H}_{2n}\\text{O}$."
+    },
+    {
+      "question": "Que donne l’oxydation ménagée d’un alcool primaire avec un oxydant en EXCÈS ?",
+      "options": ["Une cétone", "Un acide carboxylique", "Un alcène", "Un ester"],
+      "correctIndex": 1,
+      "explanation": "L’aldéhyde intermédiaire est à son tour oxydé en acide carboxylique $\\text{R—COOH}$."
+    },
+    {
+      "question": "Quel réactif colore en ROSE-VIOLET à froid les aldéhydes (et non les cétones) ?",
+      "options": ["La 2,4-DNPH", "Le réactif de Schiff", "La liqueur de Fehling", "Le BBT"],
+      "correctIndex": 1,
+      "explanation": "Le réactif de Schiff (incolore) rosit à froid en présence d’un aldéhyde."
     }
   ],
   "fiche_memo": [
-    "Groupe fonctionnel des alcools : hydroxyle $-OH$ lie a un carbone $sp^3$.",
-    "Formule generale des alcools satures : $C_nH_{2n+2}O$.",
-    "Classe des alcools : primaire (1 carbone lie), secondaire (2 carbones lies), tertiaire (3 carbones lies).",
-    "Oxydation d'un alcool primaire : aldehyde puis acide carboxylique si l'oxydant est en exces.",
-    "Oxydation d'un alcool secondaire : cetone uniquement.",
-    "Oxydation d'un alcool tertiaire : pas de reaction d'oxydation menagee.",
-    "Test de reconnaissance des composes carbonyles : DNPH (precipite jaune-orange).",
-    "Test de specificite des aldehydes : liqueur de Fehling (rouge brique) ou reactif de Tollens (miroir d'argent)."
+    "Monoalcool saturé : $\\text{C}_n\\text{H}_{2n+2}\\text{O}$, $M = 14n + 18$. Classes I ($\\text{—CH}_2\\text{OH}$), II ($\\text{—CH(OH)—}$), III ($\\text{—C(OH)—}$).",
+    "Hydratation d’un alcène : règle de Markovnikov ($\\text{H}$ sur le C le plus hydrogéné $\\implies$ alcool de classe supérieure majoritaire).",
+    "Oxydation ménagée : I $\\to$ aldéhyde (défaut) puis acide carboxylique (excès) ; II $\\to$ cétone ; III $\\to$ rien.",
+    "Tests : 2,4-DNPH (+) pour aldéhyde ET cétone ; Fehling (rouge brique), Tollens (miroir Ag), Schiff (rose) (+) UNIQUEMENT pour aldéhyde.",
+    "Couples oxydants : $\\text{Cr}_2\\text{O}_7^{2-}$ (orangé) $/ \\text{Cr}^{3+}$ (vert) ; $\\text{MnO}_4^-$ (violet) $/ \\text{Mn}^{2+}$ (incolore).",
+    "Déshydratation : intramoléculaire $\\to$ alcène ; intermoléculaire $\\to$ éther-oxyde."
   ],
   "lexique": [
-    {
-      "terme": "Alcool",
-      "definition": "Compose organique oxygene dont le groupe caracteristique est le groupe hydroxyle $-OH$ lie a un carbone tetraedrique."
-    },
-    {
-      "terme": "Carbone fonctionnel",
-      "definition": "Atome de carbone de la chaine carbonee qui porte le groupe caracteristique."
-    },
-    {
-      "terme": "Oxydation menagee",
-      "definition": "Transformation chimique organique qui modifie le groupe fonctionnel sans briser le squelette carbonee principal."
-    },
-    {
-      "terme": "Aldehyde",
-      "definition": "Compose organique possedant un groupe carbonyle terminal lie a au moins un atome d'hydrogene."
-    },
-    {
-      "terme": "Cetone",
-      "definition": "Compose organique possedant un groupe carbonyle non terminal lie a deux atomes de carbone."
-    },
-    {
-      "terme": "DNPH",
-      "definition": "2,4-dinitrophenylhydrazine, reactif chimique permettant de caracteriser la fonction carbonyle."
-    }
+    { "terme": "Carbone fonctionnel", "definition": "Atome de carbone tétragonal portant le groupe hydroxyle $\\text{—OH}$." },
+    { "terme": "Règle de Markovnikov", "definition": "Lors de l’addition de $\\text{H}_2\\text{O}$ sur un alcène dissymétrique, $\\text{H}$ se fixe majoritairement sur le carbone le plus hydrogéné." },
+    { "terme": "Oxydation ménagée", "definition": "Oxydation qui modifie uniquement le groupe fonctionnel sans casser la chaîne carbonée." },
+    { "terme": "2,4-DNPH", "definition": "Réactif donnant un précipité jaune-orangé avec tout composé carbonylé (aldéhyde ou cétone)." },
+    { "terme": "Liqueur de Fehling", "definition": "Réactif bleu donnant à chaud un précipité rouge brique de $\\text{Cu}_2\\text{O}$ uniquement avec les aldéhydes." },
+    { "terme": "Carbone asymétrique", "definition": "Carbone tétragonal lié à $4$ atomes ou groupes d’atomes tous distincts." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie organique",
-  "resume_court": "Etude approfondie des alcools : structure, nomenclature UICPA, classification (primaire, secondaire, tertiaire), reactions d'oxydation menagee et methodes d'identification par tests chimiques."
+  "flashcards": [
+    { "tag": "Classes", "front": "Comment distinguer un alcool I, II ou III par oxydation ménagée ?", "back": "III : aucune réaction ; II : cétone (DNPH+, Fehling$-$) ; I : aldéhyde (DNPH+, Fehling+) puis acide." },
+    { "tag": "Masse molaire", "front": "Comment trouver $n$ à partir de la masse molaire $M$ d’un alcool saturé ?", "back": "$M = 14n + 18 \\implies n = \\frac{M - 18}{14}$." },
+    { "tag": "Tests", "front": "Quels tests distinguent un aldéhyde d’une cétone ?", "back": "Liqueur de Fehling (rouge brique), réactif de Tollens (miroir d’argent) et réactif de Schiff (rose) : positifs pour l’aldéhyde seul !" },
+    { "tag": "Markovnikov", "front": "Quel alcool obtient-on majoritairement par hydratation du 2-méthylpropène ?", "back": "Le 2-méthylpropan-2-ol (alcool tertiaire)." },
+    { "tag": "Alcootest", "front": "Quels sont les coefficients de l’oxydation de l’éthanol en acide éthanoïque par $\\text{Cr}_2\\text{O}_7^{2-}$ ?", "back": "$3$ alcools $+ 2\\,\\text{Cr}_2\\text{O}_7^{2-} + 16\\text{H}^+ \\to 3$ acides $+ 4\\,\\text{Cr}^{3+} + 11\\text{H}_2\\text{O}$." },
+    { "tag": "Sodium", "front": "Que produit la réaction d’un alcool avec le sodium métallique $\\text{Na}$ ?", "back": "Un alcoolate de sodium ($\\text{R—O}^- + \\text{Na}^+$) et un dégagement de dihydrogène $\\text{H}_2$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -1,96 +1,164 @@
 {
   "id": "tle-pc-17-amines",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 5 : Chimie organique & Cinétique",
   "numero_chapitre": 17,
   "titre_chapitre": "Les amines",
+  "resume_court": "Formule générale $\\text{C}_n\\text{H}_{2n+3}\\text{N}$, classes d’amines (primaire, secondaire, tertiaire) et nomenclature IUPAC, structure pyramidale et doublet non liant de l’azote, caractère basique dans l’eau ($\\text{RNH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{RNH}_3^+ + \\text{OH}^-$), dosage acido-basique et caractère nucléophile (alkylation d’Hofmann par un halogénoalcane).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Distinguer les amines primaires, secondaires et tertiaires et les nommer selon la nomenclature officielle",
-    "Expliquer les propriétés basiques des amines en relation avec le doublet non liant de l'atome d'azote",
-    "Écrire et exploiter la réaction d'une amine avec un dérivé halogéné (réaction d'alkylation ou d'Hoffmann)"
+    "Identifier la classe d’une amine (primaire, secondaire, tertiaire), déterminer sa formule brute $\\text{C}_n\\text{H}_{2n+3}\\text{N}$ et la nommer selon les règles IUPAC.",
+    "Expliquer les propriétés basiques des amines par la présence du doublet non liant sur l’atome d’azote et écrire leur équation de réaction avec l’eau et avec un acide fort.",
+    "Expliquer le caractère nucléophile des amines et écrire les étapes successives de la réaction d’alkylation d’Hofmann avec un dérivé halogéné $\\text{R'—X}$.",
+    "Résoudre un problème d’identification d’amine par dosage acido-basique ou par analyse élémentaire."
   ],
   "prerequis": [
-    "Notions de liaisons covalentes et d'électronégativité",
-    "Effets inductifs donneurs et attracteurs",
-    "Notions de base de Bronsted et d'équilibre chimique"
+    "Structure de Lewis de l’ammoniac $\\text{NH}_3$ (doublet non liant, géométrie pyramidale).",
+    "Nomenclature des alcanes et groupes alkyles ($\\text{—CH}_3$, $\\text{—C}_2\\text{H}_5$…).",
+    "Notions d’acide et de base de Brønsted et de dosage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la formule brute générale d’une monoamine aliphatique saturée à $n$ atomes de carbone ?",
+      "options": ["$\\text{C}_n\\text{H}_{2n+1}\\text{N}$", "$\\text{C}_n\\text{H}_{2n+3}\\text{N}$", "$\\text{C}_n\\text{H}_{2n+2}\\text{N}$", "$\\text{C}_n\\text{H}_{2n}\\text{N}$"],
+      "correctIndex": 1,
+      "explanation": "L’amine dérive de $\\text{NH}_3$ par remplacement de H par des groupes alkyles : $\\text{C}_n\\text{H}_{2n+3}\\text{N}$ ($M = 14n + 17$)."
+    },
+    {
+      "question": "Quelle est la classe de l’amine $\\text{CH}_3\\text{—NH—CH}_2\\text{—CH}_3$ ?",
+      "options": ["Primaire", "Secondaire", "Tertiaire", "Ion ammonium"],
+      "correctIndex": 1,
+      "explanation": "L’atome d’azote est lié directement à $2$ atomes de carbone (un méthyle et un éthyle) : c’est une amine SECONDAIRE."
+    },
+    {
+      "question": "À quoi sont dues les propriétés basique et nucléophile des amines ?",
+      "options": ["Aux atomes d’hydrogène", "Au doublet non liant porté par l’atome d’azote", "À la chaîne carbonée uniquement", "À une double liaison"],
+      "correctIndex": 1,
+      "explanation": "Le doublet non liant de l’azote peut capter un proton $\\text{H}^+$ (basicité) ou attaquer un carbone $\\delta^+$ (nucléophilie)."
+    }
   ],
   "sections": [
     {
       "titre": "1. Structure, classes et nomenclature des amines",
-      "explication_complete": [
-        "Une amine est un composé organique azoté dérivé de l'ammoniac $\\text{NH}_3$ dans lequel un ou plusieurs atomes d'hydrogène sont remplacés par des groupements alkyle ou aryle. La structure générale découle de la géométrie tétraédrique de l'azote trivalent, qui possède un doublet non liant.",
-        "On classe les amines selon le nombre de groupes carbonés liés directement à l'atome d'azote : amine primaire ($R-\\text{NH}_2$), amine secondaire ($R-\\text{NH}-R'$) et amine tertiaire ($R-\\text{NR}'R''$).",
-        "La nomenclature officielle IUPAC consiste à utiliser le suffixe -amine précédé du nom de la chaîne carbonée principale, ou le préfixe amino- si un groupe prioritaire est présent. Pour les amines secondaires et tertiaires, le groupe alkyle le plus grand constitue la chaîne principale, les autres substituants portés par l'azote étant préfixés par la lettre N."
+      "introduction": [
+        "Les amines dérivent de l’ammoniac $\\text{NH}_3$ par substitution d’un, deux ou trois atomes d’hydrogène par des groupes alkyles (ou aryles). Elles sont essentielles en biologie (acides aminés, adrénaline, neurotransmetteurs) et en pharmacie."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Classification des amines",
-          "contenu": "Soit $R$, $R'$ et $R''$ des groupements alkyle : Amine primaire : $R-\\text{NH}_2$ (un carbone lié à N). Amine secondaire : $R-\\text{NH}-R'$ (deux carbones liés à N). Amine tertiaire : $R-\\text{NR}'R''$ (trois carbones liés à N)."
+          "numero": "1.1",
+          "titre": "Les trois classes d’amines et formule $\\text{C}_n\\text{H}_{2n+3}\\text{N}$",
+          "contenu": [
+            "Attention à ne PAS confondre la règle de classe des alcools (qui regarde le CARBONE) et celle des amines (qui regarde l’AZOTE) !",
+            "Pour une amine aliphatique saturée, la formule brute est $\\text{C}_n\\text{H}_{2n+3}\\text{N}$, de masse molaire $M = 14n + 17\\text{ g}\\cdot\\text{mol}^{-1}$ (le pourcentage massique d’azote vaut $\\%\\text{N} = \\frac{1400}{14n + 17}$)."
+          ],
+          "tableau": {
+            "headers": ["Classe d’amine", "Formule générale", "Nombre de C liés à N", "Exemple et nom IUPAC"],
+            "rows": [
+              ["Primaire (I)", "$\\text{R—NH}_2$", "$1$", "$\\text{CH}_3\\text{CH}_2\\text{NH}_2$ : éthanamine"],
+              ["Secondaire (II)", "$\\text{R}_1\\text{—NH—R}_2$", "$2$", "$\\text{CH}_3\\text{—NH—C}_2\\text{H}_5$ : $N$-méthyléthanamine"],
+              ["Tertiaire (III)", "$\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$", "$3$", "$(\\text{CH}_3)_3\\text{N}$ : $N,N$-diméthylméthanamine"]
+            ]
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Nomenclature d'une amine secondaire",
-          "contenu": "1. Identifier la chaîne carbonée la plus longue fixée sur l'azote pour nommer la racine de l'amine.\n2. Nommer les groupements alkyles restants liés à l'azote en les précédant de la mention N."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Nommer la N-methylethanamine",
-          "contenu": "La molécule a pour formule semi-développée $\\text{CH}_3-\\text{CH}_2-\\text{NH}-\\text{CH}_3$. La chaîne principale comporte deux carbones (éthanamine). Le groupe méthyle est porté par l'azote, d'où le nom officiel : N-méthyléthanamine."
+          "numero": "1.2",
+          "titre": "Règles de nomenclature IUPAC et géométrie pyramidale",
+          "contenu": [
+            "- Amine primaire : on remplace le « e » final de l’alcane le plus long par « -indice-amine » (ex. propan-2-amine).",
+            "- Amine secondaire ou tertiaire : la chaîne la plus longue donne le nom principal, et les autres groupes alkyles liés à l’azote sont placés en préfixe précédés de la lettre $N$- par ordre alphabétique (ex. $N$-éthyl-$N$-méthylpropan-1-amine).",
+            "- Géométrie : autour de l’azote (3 liaisons simples + 1 doublet non liant), la géométrie est PYRAMIDALE à base triangulaire (angles $\\approx 107^\\circ$)."
+          ],
+          "attention": "Piège classique : le 2-méthylpropan-2-amine $(\\text{CH}_3)_3\\text{C—NH}_2$ est une amine PRIMAIRE (l’azote n’est lié qu’à $1$ seul carbone !), alors que l’alcool correspondant $(\\text{CH}_3)_3\\text{C—OH}$ est un alcool TERTIAIRE !"
         }
-      ],
-      "formules": [
-        "R-\\text{NH}_2",
-        "R-\\text{NH}-R'",
-        "R-\\text{NR}'R''"
       ]
     },
     {
-      "titre": "2. Propriétés basiques et nucléophiles des amines",
-      "explication_complete": [
-        "La présence du doublet non liant sur l'atome d'azote confère aux amines des propriétés de base de Bronsted et de nucléophile. En solution aqueuse, une amine réagit avec l'eau selon un équilibre acido-basique.",
-        "La force de la base est mesurée par le pKa du couple acide-base $\\text{R-NH}_3^+ / \\text{R-NH}_2$. Plus le pKa est élevé, plus l'amine est basique. Les effets inductifs des groupes alkyles (effets $+I$) augmentent la densité électronique sur l'azote et renforcent la basicité.",
-        "En tant que nucléophiles, les amines possèdent un site riche en électrons capable d'attaquer les centres électrophiles, comme les carbones portés par des halogènes dans les dérivés halogénés."
+      "titre": "2. Caractère basique des amines",
+      "introduction": [
+        "Grâce au doublet non liant de l’azote, toute amine peut capter un proton $\\text{H}^+$ : c’est une BASE FAIBLE au sens de Brønsted."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Réaction avec l'eau",
-          "contenu": "$$\\text{R}-\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{R}-\\text{NH}_3^+ + \\text{OH}^-$$"
+          "numero": "2.1",
+          "titre": "Réaction avec l’eau et couple acide/base $\\text{RNH}_3^+ / \\text{RNH}_2$",
+          "contenu": [
+            "En solution aqueuse, une amine réagit de façon LIMITÉE (réversible) avec l’eau en libérant des ions hydroxyde $\\text{OH}^-$, ce qui rend la solution BASIQUE ($\\text{pH} > 7$, bleuit le BBT) : $\\text{R—NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{R—NH}_3^+ + \\text{OH}^-$.",
+            "L’acide conjugué est l’ion alkylammonium $\\text{R—NH}_3^+$ (ou $\\text{R}_1\\text{R}_2\\text{NH}_2^+$, $\\text{R}_1\\text{R}_2\\text{R}_3\\text{NH}^+$). Les amines aliphatiques ont des $\\text{p}K_A$ voisins de $10\\text{ à } 11$ (plus basiques que l’ammoniac $\\text{p}K_A = 9,2$ grâce à l’effet inductif donneur des groupes alkyles)."
+          ],
+          "formules": [
+            "\\text{R—NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{R—NH}_3^+ + \\text{OH}^-"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Influence des effets électroniques",
-          "contenu": "Un groupement donneur d'électrons augmente la basicité de l'amine par effet $+I$. À l'inverse, un groupement attracteur (comme un groupe aryle ou phényle) diminue la basicité en délocalisant le doublet non liant de l'azote."
+          "numero": "2.2",
+          "titre": "Réaction totale avec un acide fort (dosage d’une amine)",
+          "contenu": [
+            "Avec une solution d’acide chlorhydrique ($\\text{H}_3\\text{O}^+ + \\text{Cl}^-$), la réaction est TOTALE et rapide : $\\text{R—NH}_2 + \\text{H}_3\\text{O}^+ \\to \\text{R—NH}_3^+ + \\text{H}_2\\text{O}$. À l’équivalence, $n(\\text{amine}) = C_a V_{aE}$, ce qui permet de déterminer la masse molaire $M = \\frac{m}{C_a V_{aE}}$ et la formule brute !"
+          ],
+          "exemple_resolu": {
+            "titre": "Identification d’une amine par dosage acido-basique (type BAC S2)",
+            "enonce": "On dissout $m = 1,46\\text{ g}$ d’une amine aliphatique $B$ dans $200\\text{ mL}$ d’eau. On dose $V_b = 20,0\\text{ mL}$ de cette solution par de l’acide chlorhydrique de concentration $C_a = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$ : l’équivalence est atteinte à $V_{aE} = 20,0\\text{ mL}$. Déterminer la formule brute de $B$.",
+            "etapes": [
+              "Concentration de la solution d’amine : $C_b V_b = C_a V_{aE} \\implies C_b = \\frac{0,10 \\times 20,0}{20,0} = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$.",
+              "Quantité d’amine dans $V = 0,200\\text{ L}$ : $n = C_b V = 0,10 \\times 0,200 = 0,020\\text{ mol}$.",
+              "Masse molaire : $M = \\frac{m}{n} = \\frac{1,46}{0,020} = 73\\text{ g}\\cdot\\text{mol}^{-1}$.",
+              "Formule brute : $14n + 17 = 73 \\implies 14n = 56 \\implies n = 4$, soit $\\text{C}_4\\text{H}_{11}\\text{N}$."
+            ],
+            "verification": "$M(\\text{C}_4\\text{H}_{11}\\text{N}) = 4(12) + 11(1) + 14 = 48 + 11 + 14 = 73\\text{ g}\\cdot\\text{mol}^{-1}$."
+          }
         }
-      ],
-      "formules": [
-        "K_b = \\frac{[R-\\text{NH}_3^+][\\text{OH}^-]}{[R-\\text{NH}_2]}",
-        "pK_a + pK_b = 14"
       ]
     },
     {
-      "titre": "3. Réaction des amines avec les dérivés halogénés (Alkylation)",
-      "explication_complete": [
-        "L'action d'un dérivé halogéné $R'-X$ ($X$ étant un atome d'halogène) sur une amine primaire conduit à la formation d'une amine secondaire par substitution nucléophile. Cette réaction se poursuit souvent pour donner une amine tertiaire, voire un sel d'ammonium quaternaire.",
-        "Cette suite de réactions d'alkylation, historiquement liée aux travaux d'Auguste von Hofmann, est appelée alkylation exhaustive des amines. Elle montre la réactivité croissante ou décroissante selon la stœchiométrie des réactifs introduits."
+      "titre": "3. Caractère nucléophile : réaction d’alkylation d’Hofmann",
+      "introduction": [
+        "Dans un dérivé halogéné $\\text{R'—X}$ ($\\text{X} = \\text{I}, \\text{Br}, \\text{Cl}$), l’halogène est plus électronégatif que le carbone : la liaison est polarisée $\\text{R'}^{\\delta+}\\text{—X}^{\\delta-}$. Le doublet non liant de l’azote (site riche en électrons = NUCLÉOPHILE) attaque le carbone électrophile $\\delta^+$ !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Équation bilan générale de l'alkylation",
-          "contenu": "$$\\text{R}-\\text{NH}_2 + R'-X \\longrightarrow \\text{R}-\\text{NH}-R' + HX$$"
+          "numero": "3.1",
+          "titre": "Mécanisme et alkylations successives (Hofmann)",
+          "contenu": [
+            "L’attaque d’une amine tertiaire $\\text{R}_3\\text{N}$ sur l’iodométhane $\\text{CH}_3\\text{—I}$ s’arrête en une seule étape en donnant un sel d’ammonium quaternaire cristallisé (ex. iodure de tétraméthylammonium) : $\\text{R}_3\\text{N} + \\text{R'—I} \\to (\\text{R}_3\\text{R'N}^+ + \\text{I}^-)$.",
+            "En revanche, avec une amine PRIMAIRE $\\text{R—NH}_2$ et un dérivé halogéné $\\text{R'—I}$ en excès, la réaction se poursuit en cascade jusqu’au sel d’ammonium quaternaire (on passe successivement de l’amine I $\\to$ II $\\to$ III $\\to$ sel IV) !"
+          ],
+          "formules": [
+            "\\text{R—NH}_2 + \\text{R'—I} \\to \\text{R—NH}_2^+\\text{—R'} + \\text{I}^- \\xrightarrow{\\text{R—NH}_2} \\text{R—NH—R'} + (\\text{R—NH}_3^+ + \\text{I}^-)",
+            "\\text{R}_3\\text{N} + \\text{R'—I} \\to (\\text{R}_3\\text{N}^+\\text{—R'} + \\text{I}^-) \\quad (\\text{sel d’ammonium quaternaire})"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Action de la méthylamine sur le chloroéthane",
-          "contenu": "La réaction entre la méthylamine $\\text{CH}_3\\text{NH}_2$ et le chloroéthane $\\text{CH}_3\\text{CH}_2\\text{Cl}$ conduit à la N-méthyléthanamine et au chlorure d'hydrogène."
+          "numero": "3.2",
+          "titre": "Réaction avec les chlorures d’acyle et anhydrides (synthèse d’amides)",
+          "contenu": [
+            "Le caractère nucléophile des amines permet aussi de préparer des AMIDES (Chapitre 18) par réaction rapide et totale avec un chlorure d’acyle $\\text{R—COCl}$ ou un anhydride d’acide (ex. synthèse du paracétamol !)."
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Synthèse et méthode de résolution au BAC",
+      "introduction": [
+        "Pour réussir à coup sûr un exercice sur les amines au Baccalauréat, combinez formule brute (par $M$ ou $\\%\\text{N}$) et indices sur la classe (nombre d’étapes d’Hofmann ou chiralité)."
       ],
-      "formules": [
-        "R-\\text{NH}_2 + R'X \\longrightarrow \\text{R}-\\text{NH}-R' + \\text{HX}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Comment déterminer la classe d’une amine à partir de la réaction d’Hofmann ?",
+          "contenu": [
+            "- Si l’amine réagit en UNE SEULE étape avec $\\text{CH}_3\\text{I}$ pour donner directement un sel d’ammonium quaternaire (précipité blanc), c’est une amine TERTIAIRE.",
+            "- Si elle donne une amine tertiaire après une seule substitution (puis un sel quaternaire), c’est une amine SECONDAIRE."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Rappel sur l’analyse élémentaire",
+          "contenu": [
+            "Dans $\\text{C}_n\\text{H}_{2n+3}\\text{N}$ : $\\%\\text{N} = \\frac{14}{M}\\times 100 \\implies M = \\frac{1400}{\\%\\text{N}}$, puis $n = \\frac{M - 17}{14}$."
+          ]
+        }
       ]
     }
   ],
@@ -98,134 +166,170 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification et nomenclature",
-      "enonce": "Donner la formule semi-développée et la classe des composés suivants : A) La propan-2-amine. B) La N,N-diméthyléthylamine. C) La butan-1-amine.",
+      "titre": "Isomères et classes des amines de formule $\\text{C}_3\\text{H}_9\\text{N}$",
+      "enonce": "Écrire les formules semi-développées, les noms IUPAC et les classes des $4$ amines isomères de formule brute $\\text{C}_3\\text{H}_9\\text{N}$.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le nom et le suffixe pour identifier la chaîne carbonée principale.",
-        "Étape 2 : Placer l'atome d'azote et les groupements alkyles correspondants.",
-        "Résultat A : $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{CH}_3$, amine primaire.",
-        "Résultat B : $\\text{CH}_3-\\text{CH}_2-\\text{N}(\\text{CH}_3)_2$, amine tertiaire.",
-        "Résultat C : $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{NH}_2$, amine primaire."
+        "1) $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$ : propan-1-amine (I).",
+        "2) $\\text{CH}_3\\text{CH(NH}_2\\text{)CH}_3$ : propan-2-amine (I).",
+        "3) $\\text{CH}_3\\text{—NH—CH}_2\\text{CH}_3$ : $N$-méthyléthanamine (II).",
+        "4) $(\\text{CH}_3)_3\\text{N}$ : $N,N$-diméthylméthanamine ou triméthylamine (III)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Étude de la basicité en solution à Dakar",
-      "enonce": "Dans un laboratoire de chimie à Dakar, un élève de Terminale S1 étudie une solution aqueuse d'éthylamine de concentration $C = 1,0 \\times 10^{-2} \\text{ mol/L}$. Le pH de la solution mesuré à 25°C vaut 11,3. 1) Écrire l'équation de la réaction de l'éthylamine avec l'eau. 2) Calculer les concentrations de toutes les espèces en solution. 3) Déterminer le pKa du couple associé.",
+      "type": "Application",
+      "titre": "Détermination par pourcentage massique d’azote",
+      "enonce": "Une amine aliphatique saturée contient $23,73\\,\\%$ d’azote en masse. Déterminer sa masse molaire $M$ et sa formule brute.",
       "corrige_etapes": [
-        "Étape 1 : Écriture de la réaction : $\\text{CH}_3\\text{CH}_2\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{CH}_2\\text{NH}_3^+ + \\text{OH}^-$.",
-        "Étape 2 : Calcul de $[\\text{OH}^-]$ à partir du pH : $\\text{pOH} = 14 - 11,3 = 2,7$, donc $[\\text{OH}^-] = 10^{-2,7} = 2,0 \\times 10^{-3} \\text{ mol/L}$.",
-        "Étape 3 : Par conservation de la matière et électroneutralité, $[\\text{CH}_3\\text{CH}_2\\text{NH}_3^+] = [\\text{OH}^-] = 2,0 \\times 10^{-3} \\text{ mol/L}$ et $[\\text{CH}_3\\text{CH}_2\\text{NH}_2] = C - [\\text{OH}^-] = 8,0 \\times 10^{-3} \\text{ mol/L}$.",
-        "Étape 4 : Calcul de la constante d'acidité $K_a$ et du $pK_a$ : $K_b = \\frac{([\\text{OH}^-])^2}{C - [\\text{OH}^-]} = 5,0 \\times 10^{-4}$, d'où $pK_a = 14 - pK_b = 10,7$."
+        "$M = \\frac{14 \\times 100}{23,73} \\approx 59,0\\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "$14n + 17 = 59 \\implies 14n = 42 \\implies n = 3$, donc formule brute $\\text{C}_3\\text{H}_9\\text{N}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse d'une amine par alkylation à Thiès",
-      "enonce": "Dans une usine pilote chimique près de Thiès, on réalise la synthèse d'une amine secondaire par action de la butylamine sur le bromométhane. 1) Écrire l'équation bilan de la réaction. 2) Calculer la masse d'amine secondaire obtenue sachant que le rendement de la synthèse est de 85% et qu'on utilise 7,3 g de butylamine avec un excès de bromométhane.",
+      "type": "Application",
+      "titre": "Réaction d’Hofmann de la triméthylamine avec l’iodométhane",
+      "enonce": "On fait réagir $n = 0,050\\text{ mol}$ de triméthylamine $(\\text{CH}_3)_3\\text{N}$ avec un excès d’iodométhane $\\text{CH}_3\\text{I}$. Écrire l’équation, nommer le sel obtenu et calculer sa masse ($M(\\text{I}) = 127\\text{ g}\\cdot\\text{mol}^{-1}$).",
       "corrige_etapes": [
-        "Étape 1 : Écrire l'équation de la réaction : $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{NH}_2 + \\text{CH}_3\\text{Br} \\longrightarrow \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{NHCH}_3 + \\text{HBr}$.",
-        "Étape 2 : Calculer la quantité de matière initiale de butylamine : $M(\\text{C}_4\\text{H}_{11}\\text{N}) = 73 \\text{ g/mol}$, $n_0 = \\frac{7,3}{73} = 0,10 \\text{ mol}$.",
-        "Étape 3 : Déterminer la quantité théorique d'amine secondaire formée : $n_{th} = 0,10 \\text{ mol}$.",
-        "Étape 4 : Calculer la masse réelle obtenue avec le rendement de 85% : $m_{reelle} = 0,85 \\times n_{th} \\times M(\\text{produit})$. Masse molaire du produit = $87 \\text{ g/mol}$, $m_{reelle} = 0,85 \\times 0,10 \\times 87 = 7,395 \\text{ g}$."
+        "Équation : $(\\text{CH}_3)_3\\text{N} + \\text{CH}_3\\text{I} \\to ((\\text{CH}_3)_4\\text{N}^+ + \\text{I}^-)$ (iodure de tétraméthylammonium).",
+        "$M(\\text{sel}) = 4(15) + 14 + 127 = 201\\text{ g}\\cdot\\text{mol}^{-1}$, donc $m = 0,050 \\times 201 = 10,05\\text{ g}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "pH et réaction basique de l’éthanamine",
+      "enonce": "Une solution d’éthanamine de concentration $C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,^\\circ\\text{C}$.\n1) Écrire son équation avec l’eau.\n2) Calculer $[\\text{OH}^-]$ et montrer que c’est une base faible.",
+      "corrige_etapes": [
+        "1) $\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_2\\text{H}_5\\text{NH}_3^+ + \\text{OH}^-$.",
+        "2) $[\\text{OH}^-] = 10^{\\text{pH} - 14} = 10^{-2,7} \\approx 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} < C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ : la réaction est limitée (taux d’avancement $20\\,\\%$), c’est donc une base faible."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Identification complète d’une amine tertiaire par Hofmann (type BAC S2)",
+      "enonce": "Une amine saturée $A$ de masse molaire $M = 73\\text{ g}\\cdot\\text{mol}^{-1}$ réagit en une seule étape avec l’iodoéthane $\\text{C}_2\\text{H}_5\\text{I}$ pour former un sel d’ammonium quaternaire. Identifier $A$, la nommer et écrire l’équation.",
+      "corrige_etapes": [
+        "$14n + 17 = 73 \\implies n = 4$ ($\\text{C}_4\\text{H}_{11}\\text{N}$). Réaction directe en sel quaternaire $\\implies A$ est TERTIAIRE.",
+        "La seule amine tertiaire en $\\text{C}_4\\text{H}_{11}\\text{N}$ est la $N,N$-diméthyléthanamine : $\\text{C}_2\\text{H}_5\\text{—N(CH}_3)_2$.",
+        "Équation : $\\text{C}_2\\text{H}_5\\text{—N(CH}_3)_2 + \\text{C}_2\\text{H}_5\\text{I} \\to ((\\text{C}_2\\text{H}_5)_2\\text{N}^+(\\text{CH}_3)_2 + \\text{I}^-)$ (iodure de diéthyldiméthylammonium)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Amine chirale de formule $\\text{C}_4\\text{H}_{11}\\text{N}$ (type BAC S1)",
+      "enonce": "Parmi les amines primaires de formule $\\text{C}_4\\text{H}_{11}\\text{N}$, identifier celle qui possède un carbone asymétrique et écrire son équation de réaction avec l’acide chlorhydrique.",
+      "corrige_etapes": [
+        "C’est la butan-2-amine : $\\text{CH}_3\\text{—C}^*\\text{H(NH}_2\\text{)—CH}_2\\text{CH}_3$ (le carbone $n^\\circ 2$ porte $\\text{H}, \\text{NH}_2, \\text{CH}_3, \\text{C}_2\\text{H}_5$).",
+        "Avec $\\text{H}_3\\text{O}^+$ : $\\text{CH}_3\\text{CH(NH}_2\\text{)C}_2\\text{H}_5 + \\text{H}_3\\text{O}^+ \\to \\text{CH}_3\\text{CH(NH}_3^+\\text{)C}_2\\text{H}_5 + \\text{H}_2\\text{O}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la formule générale d'une amine secondaire ?",
-      "options": [
-        "R-NH2",
-        "R-NH-R'",
-        "R-NR'R''",
-        "R-CO-NH2"
-      ],
+      "question": "Quelle est la masse molaire d’une monoamine aliphatique saturée à $n$ carbones ?",
+      "options": ["$14n + 18$", "$14n + 17$", "$14n + 14$", "$12n + 17$"],
       "correctIndex": 1,
-      "explanation": "Une amine secondaire possède deux groupements alkyles liés à l'atome d'azote, soit R-NH-R'."
+      "explanation": "$\\text{C}_n\\text{H}_{2n+3}\\text{N} \\implies 12n + (2n + 3) + 14 = 14n + 17$."
     },
     {
-      "question": "Quel est le rôle du doublet non liant de l'azote dans une amine ?",
-      "options": [
-        "Il assure une liaison peptidique",
-        "Il confère un caractère acide fort",
-        "Il confère un caractère basique et nucléophile",
-        "Il inactive la molécule"
-      ],
+      "question": "Quelle est la classe de $(\\text{CH}_3)_3\\text{C—NH}_2$ ?",
+      "options": ["Tertiaire", "Primaire", "Secondaire", "Quaternaire"],
+      "correctIndex": 1,
+      "explanation": "L’atome d’azote n’est lié qu’à $1$ seul carbone : c’est une amine PRIMAIRE !"
+    },
+    {
+      "question": "Quelle est la géométrie autour de l’atome d’azote dans une amine ?",
+      "options": ["Plane triangulaire", "Linéaire", "Pyramidale à base triangulaire", "Octaédrique"],
       "correctIndex": 2,
-      "explanation": "Le doublet non liant de l'azote peut capter un proton (basicité) ou attaquer un site électrophile (nucléophilie)."
+      "explanation": "Comme dans $\\text{NH}_3$, les $3$ liaisons et le doublet non liant forment une pyramide (angles $\\approx 107^\\circ$)."
     },
     {
-      "question": "Comment nomme-t-on le composé CH3-NH-CH2-CH3 ?",
-      "options": [
-        "Éthylméthylamine",
-        "N-méthyléthanamine",
-        "N-éthylméthanamine",
-        "Diméthyléthylamine"
-      ],
+      "question": "En solution aqueuse, une amine est :",
+      "options": ["Un acide fort", "Une base faible ($\\text{pH} > 7$)", "Une base forte", "Neutre"],
       "correctIndex": 1,
-      "explanation": "La chaîne principale comporte deux carbones (éthanamine) et l'azote porte un groupe méthyle (N-méthyl)."
+      "explanation": "Elle capte partiellement un proton de l’eau en libérant $\\text{OH}^-$ : base faible."
     },
     {
-      "question": "Quel effet inductif augmente la basicité d'une amine aliphatique ?",
-      "options": [
-        "Effet -I",
-        "Effet +I",
-        "Effet -M",
-        "Effet +M"
-      ],
+      "question": "Quel est l’acide conjugué de la méthanamine $\\text{CH}_3\\text{NH}_2$ ?",
+      "options": ["$\\text{CH}_3\\text{NH}^-$", "$\\text{CH}_3\\text{NH}_3^+$ (ion méthylammonium)", "$\\text{NH}_4^+$", "$\\text{CH}_3\\text{OH}$"],
       "correctIndex": 1,
-      "explanation": "Les groupements alkyles exercent un effet inductif donneur (+I) qui renforce la densité électronique sur l'azote."
+      "explanation": "En captant $\\text{H}^+$, $\\text{CH}_3\\text{NH}_2$ donne l’ion méthylammonium $\\text{CH}_3\\text{NH}_3^+$."
     },
     {
-      "question": "L'action d'un dérivé halogéné sur une amine primaire conduit principalement à :",
-      "options": [
-        "Un alcool",
-        "Un aldéhyde",
-        "Une amine secondaire",
-        "Un acide carboxylique"
-      ],
+      "question": "Lors de la réaction d’Hofmann entre $\\text{R}_3\\text{N}$ et $\\text{CH}_3\\text{I}$, quel rôle joue l’amine ?",
+      "options": ["Électrophile", "Nucléophile (donneur de doublet)", "Oxydant", "Acide"],
+      "correctIndex": 1,
+      "explanation": "Son doublet non liant attaque le carbone $\\delta^+$ de $\\text{CH}_3\\text{I}$ : elle agit comme nucléophile."
+    },
+    {
+      "question": "Quel est le nom IUPAC de $\\text{CH}_3\\text{—NH—CH}_3$ ?",
+      "options": ["Éthanamine", "$N$-méthylméthanamine", "Diméthylamide", "Propanamine"],
+      "correctIndex": 1,
+      "explanation": "Chaîne principale : méthanamine, substituant méthyle sur N : $N$-méthylméthanamine."
+    },
+    {
+      "question": "Une solution aqueuse d’amine fait virer le bleu de bromothymol (BBT) au :",
+      "options": ["Jaune", "Vert", "Bleu", "Rouge"],
       "correctIndex": 2,
-      "explanation": "C'est la réaction d'alkylation qui transforme l'amine primaire en amine secondaire."
+      "explanation": "En milieu basique ($\\text{pH} > 7,6$), le BBT est bleu."
+    },
+    {
+      "question": "Comment appelle-t-on le produit final $(\\text{R}_4\\text{N}^+ + \\text{I}^-)$ d’une alkylation poussée d’Hofmann ?",
+      "options": ["Un amide", "Un sel d’ammonium quaternaire", "Un ester", "Un nitrile"],
+      "correctIndex": 1,
+      "explanation": "L’azote lié à $4$ groupes alkyles porte une charge $+$ : c’est un sel d’ammonium quaternaire."
+    },
+    {
+      "question": "La réaction d’une amine avec l’acide chlorhydrique ($\\text{H}_3\\text{O}^+$) est :",
+      "options": ["Très lente et limitée", "Rapide et TOTALE", "Impossible", "Endothermique et équilibrée"],
+      "correctIndex": 1,
+      "explanation": "Toute réaction entre une base faible et un acide fort $\\text{H}_3\\text{O}^+$ est rapide et totale."
+    },
+    {
+      "question": "Combien existe-t-il d’amines isomères de formule $\\text{C}_3\\text{H}_9\\text{N}$ ?",
+      "options": ["$2$", "$3$", "$4$", "$5$"],
+      "correctIndex": 2,
+      "explanation": "$2$ primaires, $1$ secondaire et $1$ tertiaire, soit $4$ isomères."
+    },
+    {
+      "question": "Dans la liaison $\\text{C—I}$ de l’iodométhane $\\text{CH}_3\\text{I}$, quel atome porte la charge partielle positive $\\delta^+$ ?",
+      "options": ["L’iode $\\text{I}$", "Le carbone $\\text{C}$", "Aucun", "Les deux"],
+      "correctIndex": 1,
+      "explanation": "L’iode étant plus électronégatif, la liaison est polarisée $\\text{C}^{\\delta+}\\text{—I}^{\\delta-}$."
     }
   ],
   "fiche_memo": [
-    "Une amine est un dérivé organique de l'ammoniac NH3.",
-    "Classification : primaire (R-NH2), secondaire (R-NH-R'), tertiaire (R-NR'R'').",
-    "Les amines sont des bases de Bronsted faibles en raison du doublet non liant de l'azote.",
-    "L'effet inductif donneur (+I) des groupes alkyles augmente la basicité des amines.",
-    "L'action des dérivés halogénés sur les amines permet leur alkylation (réaction d'Hoffmann).",
-    "La nomenclature IUPAC utilise le suffixe -amine ou le préfixe amino-."
+    "Monoamine saturée : $\\text{C}_n\\text{H}_{2n+3}\\text{N}$, $M = 14n + 17$ ; $\\%\\text{N} = \\frac{1400}{M}$.",
+    "Classes (selon le nombre de C liés à N) : I ($\\text{RNH}_2$), II ($\\text{R}_1\\text{NHR}_2$), III ($\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$).",
+    "Structure : géométrie pyramidale autour de N, présence d’un doublet non liant.",
+    "Basicité : base faible dans l’eau ($\\text{RNH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{RNH}_3^+ + \\text{OH}^-$, $\\text{pH} > 7$) ; réaction totale avec $\\text{H}_3\\text{O}^+$ (dosage).",
+    "Nucléophilie (alkylation d’Hofmann) : attaque sur $\\text{R'}^{\\delta+}\\text{—X}^{\\delta-}$ menant jusqu’au sel d’ammonium quaternaire ($\\text{R}_4\\text{N}^+ + \\text{X}^-$).",
+    "Nomenclature : suffixes « -amine » et préfixes « $N$-alkyl » pour les substituants fixés sur l’azote."
   ],
   "lexique": [
-    {
-      "terme": "Amine",
-      "definition": "Composé organique dérivé de l'ammoniac par substitution d'hydrogènes par des groupements alkyles ou aryles."
-    },
-    {
-      "terme": "Doublet non liant",
-      "definition": "Paire d'électrons de valence non engagée dans une liaison chimique, portée ici par l'azote."
-    },
-    {
-      "terme": "Basicité",
-      "definition": "Aptitude d'une espèce chimique à capter un ou plusieurs protons H+."
-    },
-    {
-      "terme": "Nucléophile",
-      "definition": "Espèce riche en électrons attirée par les centres pauvres en électrons (électrophiles)."
-    },
-    {
-      "terme": "Alkylation",
-      "definition": "Réaction chimique consistant à introduire un groupement alkyle sur une molécule."
-    }
+    { "terme": "Amine", "definition": "Composé azoté dérivant de $\\text{NH}_3$ par substitution d’un à trois hydrogènes par des groupes alkyles." },
+    { "terme": "Doublet non liant", "definition": "Paire d’électrons de valence de l’azote non engagée dans une liaison, responsable de la basicité et de la nucléophilie." },
+    { "terme": "Ion alkylammonium", "definition": "Acide conjugué d’une amine (ex. $\\text{R—NH}_3^+$)." },
+    { "terme": "Nucléophile", "definition": "Espèce riche en électrons attirée par les sites déficitaires en électrons ($\\delta^+$)." },
+    { "terme": "Alkylation d’Hofmann", "definition": "Substitution nucléophile d’un halogénoalcane $\\text{R'—X}$ par une amine." },
+    { "terme": "Sel d’ammonium quaternaire", "definition": "Composé ionique $(\\text{R}_4\\text{N}^+ + \\text{X}^-)$ obtenu en fin d’alkylation." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie organique",
-  "resume_court": "Étude complète des amines, de leur classification, de leur nomenclature officielle, de leurs propriétés basiques et de leurs réactions d'alkylation."
+  "flashcards": [
+    { "tag": "Piège classe", "front": "Quelle est la classe de $(\\text{CH}_3)_3\\text{C—NH}_2$ ?", "back": "Amine PRIMAIRE (car l’azote n’est lié qu’à $1$ seul carbone !)." },
+    { "tag": "Masse molaire", "front": "Comment relier $M$ et $n$ pour une amine aliphatique saturée ?", "back": "$M = 14n + 17$ (et $M = \\frac{1400}{\\%\\text{N}}$)." },
+    { "tag": "Basicité", "front": "Quelle est l’équation d’une amine $\\text{RNH}_2$ dans l’eau ?", "back": "$\\text{RNH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{RNH}_3^+ + \\text{OH}^-$ (base faible, $\\text{pH} > 7$)." },
+    { "tag": "Hofmann", "front": "Que donne une amine tertiaire $\\text{R}_3\\text{N}$ avec $\\text{R'—I}$ ?", "back": "En une seule étape, un sel d’ammonium quaternaire $(\\text{R}_3\\text{R'N}^+ + \\text{I}^-)$." },
+    { "tag": "Origine", "front": "Pourquoi les amines sont-elles à la fois basiques et nucléophiles ?", "back": "Grâce au doublet non liant porté par l’atome d’azote." },
+    { "tag": "Dosage", "front": "Comment déterminer $M$ d’une amine par dosage avec $\\text{HCl}$ ?", "back": "À l’équivalence $n = C_a V_{aE}$, d’où $M = \\frac{m}{C_a V_{aE}}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

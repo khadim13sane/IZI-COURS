@@ -1,103 +1,164 @@
 {
   "id": "tle-pc-21-acide-fort-base-forte",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 6 : Acides-Bases & Biomolécules",
   "numero_chapitre": 21,
   "titre_chapitre": "Acide fort, base forte et dosage",
+  "resume_court": "Acides forts ($\\text{HCl}, \\text{HNO}_3, \\text{H}_2\\text{SO}_4$) et bases fortes ($\\text{NaOH}, \\text{KOH}$) : réaction totale avec l’eau, formules $\\text{pH} = -\\log C_a$ et $\\text{pH} = 14 + \\log C_b$ (domaine de validité), effet d’une dilution d’un facteur $10$, réaction acide fort / base forte ($\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$), courbe de dosage pH-métrique ($\\text{pH}_E = 7$) et méthode des tangentes.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Calculer le pH d'une solution d'acide fort ou de base forte",
-    "Ecrire l'equation de la reaction entre un acide fort et une base forte",
-    "Exploiter une courbe de dosage pH-metrique",
-    "Determiner graphiquement le point d'equivalence par la methode des tangentes"
+    "Définir un acide fort et une base forte (dissociation totale dans l’eau) et calculer leur $\\text{pH}$ ($-\\log C_a$, $14 + \\log C_b$, cas d’un diacide fort $\\text{H}_2\\text{SO}_4$).",
+    "Connaître les limites de validité des formules de $\\text{pH}$ ($C \\ge 10^{-6}\\text{ mol}\\cdot\\text{L}^{-1}$) et l’effet d’une dilution d’un facteur $10$ ($\\Delta\\text{pH} = \\pm 1$).",
+    "Écrire l’équation bilan de la réaction acide fort / base forte et calculer le $\\text{pH}$ d’un mélange quelconque avant, à et après l’équivalence.",
+    "Exploiter une courbe de dosage pH-métrique ($\\text{pH}_E = 7$, un seul point d’inflexion, méthode des tangentes parallèles, choix du BBT)."
   ],
   "prerequis": [
-    "Notion de mole, concentration molaire et concentration massique",
-    "Produit ionique de l'eau $K_e$ et definition du pH",
-    "Reactions acido-basiques et notions de transfert de protons"
+    "Autoprotolyse de l’eau, $K_e = 10^{-14}$, $\\text{pH}$ et électroneutralité (Chapitre 20).",
+    "Calculs de concentrations molaires lors d’une dilution ou d’un mélange.",
+    "Tableau d’avancement et réactif limitant."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "options": ["$12$", "$2$", "$7$", "$1$"],
+      "correctIndex": 1,
+      "explanation": "$\\text{HCl}$ est un monoacide fort : $\\text{pH} = -\\log(10^{-2}) = 2,0$."
+    },
+    {
+      "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "options": ["$3$", "$11$", "$14$", "$7$"],
+      "correctIndex": 1,
+      "explanation": "$\\text{NaOH}$ est une monobase forte : $\\text{pH} = 14 + \\log(10^{-3}) = 14 - 3 = 11,0$."
+    },
+    {
+      "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,^\\circ\\text{C}$ ?",
+      "options": ["$\\text{pH}_E < 7$", "$\\text{pH}_E = 7,0$ (neutre)", "$\\text{pH}_E > 7$", "Dépend de $C_a$"],
+      "correctIndex": 1,
+      "explanation": "À l’équivalence, il ne reste que de l’eau et des ions spectateurs (ex. $\\text{Na}^+, \\text{Cl}^-$) : la solution est neutre ($\\text{pH}_E = 7,0$)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Acides forts et bases fortes en solution aqueuse",
-      "explication_complete": [
-        "Un acide fort est un acide qui se dissocie totalement en solution aqueuse. Autrement dit, la reaction entre l'acide fort et l'eau est totale. La concentration en ions oxonium $[H_3O^+]$ dans la solution est egale a la concentration apporteuse de l'acide $C_a$, hors contribution de l'auto-protolyse de l'eau si $C_a > 10^{-6} \\text{ mol/L}$.",
-        "De maniere analogue, une base forte est une espece chimique qui reagit totalement avec l'eau en liberant des ions hydroxyde $OH^-$. Pour une solution de base forte de concentration apporteuse $C_b$, la concentration en ions hydroxyde $[OH^-]$ est egale a $C_b$, en negligeant l'auto-protolyse de l'eau pour $C_b > 10^{-6} \\text{ mol/L}$.",
-        "Le calcul du pH s'appuie directement sur les relations fondamentales de la chimie en solution aqueuse, notamment le produit ionique de l'eau $K_e = [H_3O^+][OH^-] = 10^{-14}$ a $25^{\\circ}\\text{C}$. Le pH est defini par la relation mathematique $pH = -\\log([H_3O^+])$. Pour une base forte, la connaissance de $[OH^-]$ permet de determiner $[H_3O^+]$ grace au produit ionique, puis d'acceder au pH par la relation $pH = 14 + \\log([OH^-])$.",
-        "Ces notions trouvent de nombreuses applications pratiques, notamment dans le controle de la qualite de l'eau dans les stations de traitement de la SDE a Dakar ou dans les laboratoires industriels de la zone agroalimentaire."
+      "titre": "1. Acide fort et base forte en solution aqueuse",
+      "introduction": [
+        "Un acide fort (ou une base forte) réagit TOTALEMENT avec l’eau : il ne subsiste plus aucune molécule non dissociée en solution."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Dissociation totale et pH",
-          "contenu": "Pour un acide fort de concentration $C_a$ : $[H_3O^+] = C_a$ et $pH = -\\log(C_a)$. Pour une base forte de concentration $C_b$ : $[OH^-] = C_b$, $[H_3O^+] = \\frac{K_e}{C_b}$ et $pH = 14 + \\log(C_b)$ a $25^{\\circ}\\text{C}$."
+          "numero": "1.1",
+          "titre": "Monoacide fort, diacide fort et monobase forte : formules de $\\text{pH}$",
+          "contenu": [
+            "- Monoacide fort (ex. $\\text{HCl}$, $\\text{HNO}_3$) : $\\text{AH} + \\text{H}_2\\text{O} \\to \\text{A}^- + \\text{H}_3\\text{O}^+$ (totale). Pour $10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$, les ions $\\text{H}_3\\text{O}^+$ issus de l’eau sont négligeables : $[\\text{H}_3\\text{O}^+] = C_a \\implies \\text{pH} = -\\log C_a$.",
+            "- Diacide fort (ex. acide sulfurique $\\text{H}_2\\text{SO}_4$) : libère $2$ ions $\\text{H}_3\\text{O}^+$ par molécule, donc $[\\text{H}_3\\text{O}^+] = 2 C_a \\implies \\text{pH} = -\\log(2 C_a)$.",
+            "- Monobase forte (ex. $\\text{NaOH}$, $\\text{KOH}$, alcoolate $\\text{C}_2\\text{H}_5\\text{O}^-$) : $[\\text{OH}^-] = C_b \\implies \\text{pH} = \\text{p}K_e + \\log C_b = 14 + \\log C_b$ à $25\\,^\\circ\\text{C}$ (pour $10^{-6} \\le C_b \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$)."
+          ],
+          "formules": [
+            "\\text{Monoacide fort : } \\text{pH} = -\\log C_a, \\qquad \\text{Monobase forte : } \\text{pH} = 14 + \\log C_b \\quad (10^{-6} \\le C \\le 10^{-1})"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Domaine de validite des approximations",
-          "contenu": "Les formules simplifiees $pH = -\\log(C_a)$ et $pH = 14 + \\log(C_b)$ ne sont valables que pour des concentrations comprises entre $10^{-6} \\text{ mol/L}$ et $1 \\text{ mol/L}$. En dessous de $10^{-6} \\text{ mol/L}$, l'autolyse de l'eau ne peut plus etre negligeee."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du pH d'une solution d'acide nitrique",
-          "contenu": "Calculer le pH d'une solution d'acide nitrique $HNO_3$ de concentration $C_a = 2,0 \\times 10^{-3} \\text{ mol/L}$ a $25^{\\circ}\\text{C}$.",
-          "conclusion": "$HNO_3$ est un acide fort. $[H_3O^+] = C_a = 2,0 \\times 10^{-3} \\text{ mol/L}$. $pH = -\\log(2,0 \\times 10^{-3}) \\approx 2,70$."
+          "numero": "1.2",
+          "titre": "Effet d’une dilution d’un facteur $10$ et cas des solutions très diluées",
+          "contenu": [
+            "- Si on dilue $10$ fois un acide fort (dans son domaine de validité), son $\\text{pH}$ AUGMENTE de $+1$ unité ; si on dilue $10$ fois une base forte, son $\\text{pH}$ DIMINUE de $-1$ unité (dans tous les cas, le $\\text{pH}$ se rapproche de $7$ !).",
+            "- Attention au piège : une solution de $\\text{HCl}$ à $C_a = 10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ n’a PAS un $\\text{pH} = 8$ (un acide ne devient jamais basique par dilution !). Il faut alors tenir compte de l’autoprotolyse de l’eau ($[\\text{H}_3\\text{O}^+] = C_a + \\frac{K_e}{[\\text{H}_3\\text{O}^+]}$, équation du 2nd degré donnant $\\text{pH} \\approx 6,98$)."
+          ],
+          "attention": "Ne JAMAIS appliquer $\\text{pH} = -\\log C_a$ si $C_a < 10^{-6}\\text{ mol}\\cdot\\text{L}^{-1}$ : la dilution d’un acide tend vers $7^-$ sans jamais dépasser $7$ !"
         }
-      ],
-      "formules": [
-        "pH = -\\log([H_3O^+])",
-        "K_e = [H_3O^+][OH^-] = 10^{-14}",
-        "pH = 14 + \\log([OH^-])"
       ]
     },
     {
-      "titre": "2. Reaction entre un acide fort et une base forte",
-      "explication_complete": [
-        "La reaction entre une solution d'acide fort (fournissant des ions $H_3O^+$) et une solution de base forte (fournissant des ions $OH^-$) est une reaction de neutralization acido-basique.",
-        "L'equation bilan de cette reaction s'ecrit sous sa forme ionique simplifiee : $$H_3O^+_{(aq)} + OH^-_{(aq)} \\rightarrow 2 H_2O_{(l)}$$",
-        "Cette reaction est totale et exothermique. Sa constante d'equilibre vaut $K = \\frac{1}{K_e} = 10^{14}$. Cette valeur tres elevee confirme le caractere quantitatif et total de la transformation.",
-        "Lorsqu'on verse progressivement une solution de base forte dans un becher contenant une solution d'acide fort, le pH augmente lentement au debut, subit une variation brutale au voisinage de l'equivalence, puis augmente de nouveau lentement pour tendre vers la valeur du pH de la solution basique ajoutee."
+      "titre": "2. Réaction acide fort / base forte",
+      "introduction": [
+        "Lorsqu’on mélange un acide fort (ex. $\\text{H}_3\\text{O}^+ + \\text{Cl}^-$) et une base forte (ex. $\\text{Na}^+ + \\text{OH}^-$), les ions $\\text{Na}^+$ et $\\text{Cl}^-$ sont SPECTATEURS."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Equation bilan et caractere quantitatif",
-          "contenu": "La reaction entre un acide fort et une base forte est une reaction exothermique, rapide et totale. L'equation bilan mise en jeu est $H_3O^+ + OH^- \\rightarrow 2 H_2O$."
+          "numero": "2.1",
+          "titre": "Équation bilan universelle et caractéristiques",
+          "contenu": [
+            "L’équation bilan réduite de TOUTE réaction entre un acide fort et une base forte est : $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$.",
+            "Cette réaction est RAPIDE, TOTALE et EXOTHERMIQUE (elle dégage de la chaleur)."
+          ],
+          "formules": [
+            "\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O} \\qquad (\\text{rapide, totale, exothermique})"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Exploitation d'un melange stoechiometrique",
-          "contenu": "A l'equivalence d'un dosage acido-basique, les reactifs ont ete melanges dans les proportions stoechiometriques de l'equation bilan. On a la relation fondamentale : $n_\\text{initial}(H_3O^+) = n_\\text{initial}(OH^-)$, soit $C_a V_a = C_b V_{bE}$."
+          "numero": "2.2",
+          "titre": "Calcul du $\\text{pH}$ d’un mélange quelconque $(C_a, V_a)$ + $(C_b, V_b)$",
+          "contenu": [
+            "On compare les quantités de matière $n_a = C_a V_a$ et $n_b = C_b V_b$ dans le volume total $V_t = V_a + V_b$ :",
+            "- Si $n_a > n_b$ (excès d’acide) : $[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b} \\implies \\text{pH} = -\\log\\left(\\frac{C_a V_a - C_b V_b}{V_a + V_b}\\right)$.",
+            "- Si $n_a = n_b$ (équivalence) : $\\text{pH} = 7,0$ à $25\\,^\\circ\\text{C}$.",
+            "- Si $n_b > n_a$ (excès de base) : $[\\text{OH}^-] = \\frac{n_b - n_a}{V_a + V_b} \\implies \\text{pH} = 14 + \\log\\left(\\frac{C_b V_b - C_a V_a}{V_a + V_b}\\right)$."
+          ],
+          "exemple_resolu": {
+            "titre": "pH d’un mélange $\\text{HCl} + \\text{NaOH}$ avant et après équivalence",
+            "enonce": "On ajoute à $V_a = 20\\text{ mL}$ de $\\text{HCl}$ ($C_a = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$) un volume $V_b$ de $\\text{NaOH}$ ($C_b = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$). Calculer le $\\text{pH}$ pour $V_b = 10\\text{ mL}$, $V_b = 20\\text{ mL}$ et $V_b = 30\\text{ mL}$.",
+            "etapes": [
+              "$n_a = 0,10 \\times 20\\times 10^{-3} = 2,0\\text{ mmol}$.",
+              "Pour $V_b = 10\\text{ mL}$ ($n_b = 1,0\\text{ mmol} < n_a$) : $[\\text{H}_3\\text{O}^+] = \\frac{2,0 - 1,0}{20 + 10} = \\frac{1}{30} \\approx 0,0333\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} \\approx 1,48$.",
+              "Pour $V_b = 20\\text{ mL}$ ($n_b = n_a = 2,0\\text{ mmol}$) : équivalence, $\\text{pH} = 7,0$.",
+              "Pour $V_b = 30\\text{ mL}$ ($n_b = 3,0\\text{ mmol} > n_a$) : $[\\text{OH}^-] = \\frac{3,0 - 2,0}{20 + 30} = \\frac{1}{50} = 0,020\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 14 + \\log(0,020) \\approx 12,30$."
+            ],
+            "verification": "Le volume total $V_a + V_b$ est bien pris en compte à chaque étape !"
+          }
         }
-      ],
-      "formules": [
-        "H_3O^+_{(aq)} + OH^-_{(aq)} \\rightarrow 2 H_2O_{(l)}",
-        "C_a V_a = C_b V_{bE}"
       ]
     },
     {
-      "titre": "3. Dosage pH-metrique et determination de l'equivalence",
-      "explication_complete": [
-        "Le dosage pH-metrique d'un acide fort par une base forte consiste a mesurer le pH du melange reactionnel au cours de l'ajout graduel de la solution titrante (la base forte) a l'aide d'une burette graduee dans une solution titree (l'acide fort).",
-        "La courbe de dosage represente les variations du pH en fonction du volume $V_b$ de solution basique verse : $pH = f(V_b)$. Cette courbe presente un point d'inflexion caracteristique appele point d'equivalence $E$.",
-        "Pour determiner les coordonnees du point d'equivalence $(V_{bE}, pH_E)$, on utilise la methode des tangentes. Cette methode consiste a tracer deux tangentes a la courbe de dosage paralleles entre elles et situees de part et d'autre du saut de pH. On trace ensuite une droite equidistante de ces deux tangentes, et l'intersection de cette droite avec la courbe donne le point d'equivalence.",
-        "A l'equivalence de la neutralisation d'un acide fort par une base forte, le milieu reactionnel est neutre, ce qui se traduit par un pH egal a $7$ a $25^{\\circ}\\text{C}$. Les ions spectateurs, tels que $Na^+$ et $Cl^-$ si l'on titre l'acide chlorhydrique par la soude, ne participent pas a la reaction."
+      "titre": "3. Dosage pH-métrique acide fort / base forte",
+      "introduction": [
+        "Suivre le $\\text{pH}$ au cours de l’ajout progressif de soude dans un acide fort (ou inversement) permet de déterminer avec précision la concentration inconnue de la solution titrée."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Methode des tangentes",
-          "contenu": "1. Tracer deux tangentes paralleles a la courbe de part et d'autre du saut de pH. 2. Tracer la perpendiculaire a ces tangentes. 3. Tracer le segment joignant les points de contact ou delimiter le segment median. 4. Le milieu de ce segment donne le point d'equivalence $E$."
+          "numero": "3.1",
+          "titre": "Allure de la courbe $\\text{pH} = f(V_b)$ et méthode des tangentes parallèles",
+          "contenu": [
+            "La courbe $\\text{pH} = f(V_b)$ (dosage de $\\text{HCl}$ par $\\text{NaOH}$) présente $3$ parties distinctes : une montée lente initiale, un SAUT DE pH très brutal (de $\\approx 3$ à $\\approx 11$) comportant UN SEUL point d’inflexion $E(V_{bE} ; 7,0)$, puis un palier asymptotique tendant vers $14 + \\log C_b$.",
+            "Méthode graphique des tangentes parallèles : on trace deux tangentes parallèles $T_1$ et $T_2$ de part et d’autre du saut, on trace la droite médiane équidistante parallèle à $T_1$ et $T_2$ : son intersection avec la courbe donne exactement le point d’équivalence $E(V_{bE} ; \\text{pH}_E)$ !"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Etalonnage du pH-metre",
-          "contenu": "Avant tout dosage pH-metrique precis en laboratoire, le pH-metre doit imperativement etre rince a l'eau distillee et etalonne a l'aide de solutions tampons de reference (generalement pH 4,0 et pH 7,0 ou 10,0)."
+          "numero": "3.2",
+          "titre": "Relation à l’équivalence et choix de l’indicateur coloré",
+          "contenu": [
+            "À l’équivalence : $C_a V_a = C_b V_{bE}$ (pour un monoacide fort et une monobase forte ; pour $\\text{H}_2\\text{SO}_4$, $2 C_a V_a = C_b V_{bE}$).",
+            "L’indicateur coloré idéal est le BLEU DE BROMOTHYMOL (BBT, zone $6,0\\text{–}7,6$ centrée sur $7,0$), qui vire brutalement du jaune au bleu (en passant par le vert) à la goutte près !"
+          ],
+          "formules": [
+            "\\text{Équivalence (monoacide / monobase) : } C_a V_a = C_b V_{bE}, \\qquad \\text{pH}_E = 7,0"
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Inventaire complet des espèces chimiques",
+      "introduction": [
+        "Savoir faire le bilan quantitatif de toutes les espèces présentes en solution est une compétence systématiquement évaluée au Baccalauréat."
       ],
-      "formules": [
-        "pH_E = 7 \\text{ a } 25^\\circ\\text{C}",
-        "V_{bE} \\text{ lu graphiquement par la methode des tangentes}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Méthode systématique d’inventaire",
+          "contenu": [
+            "1) Lister toutes les espèces (ions + molécules) présentes dans le mélange.",
+            "2) Calculer $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$ et $[\\text{OH}^-] = 10^{\\text{pH} - 14}$.",
+            "3) Calculer les concentrations des ions spectateurs par dilution : $[\\text{Cl}^-] = \\frac{C_a V_a}{V_a + V_b}$, $[\\text{Na}^+] = \\frac{C_b V_b}{V_a + V_b}$.",
+            "4) Vérifier l’électroneutralité : $[\\text{H}_3\\text{O}^+] + [\\text{Na}^+] = [\\text{OH}^-] + [\\text{Cl}^-]$."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Vérification rapide de l’absence d’erreur",
+          "contenu": [
+            "À l’équivalence d’un dosage $\\text{HCl} + \\text{NaOH}$, on vérifie immédiatement que $[\\text{Na}^+] = [\\text{Cl}^-]$ et $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$."
+          ]
+        }
       ]
     }
   ],
@@ -105,168 +166,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Preparation et verification d'une solution de soude",
-      "enonce": "On dissout une masse $m = 0,40 \\text{ g}$ de pastilles d'hydroxyde de sodium $NaOH$ (solide) dans de l'eau distillee pour obtenir un volume $V = 1,0 \\text{ L}$ de solution a $25^{\\circ}\\text{C}$. 1. Calculer la concentration molaire $C_b$ de la solution obtenue. 2. En deduire la concentration en ions oxonium $[H_3O^+]$ et le pH de cette solution. Donnees : Masses molaires en g/mol : $M(Na) = 23,0$, $M(O) = 16,0$, $M(H) = 1,0$.",
+      "titre": "pH d’un diacide fort ($\\text{H}_2\\text{SO}_4$) et d’une dibase forte ($\\text{Ca(OH)}_2$)",
+      "enonce": "Calculer à $25\\,^\\circ\\text{C}$ le $\\text{pH}$ de :\n1) Une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ de concentration $C_1 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Une solution d’hydroxyde de calcium $\\text{Ca(OH)}_2$ de concentration $C_2 = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
       "corrige_etapes": [
-        "Calcul de la masse molaire de $NaOH$ : $M(NaOH) = 23,0 + 16,0 + 1,0 = 40,0 \\text{ g/mol}$.",
-        "Calcul du nombre de moles $n$ : $n = \\frac{m}{M} = \\frac{0,40}{40,0} = 0,010 \\text{ mol}$.",
-        "Calcul de la concentration molaire $C_b$ : $C_b = \\frac{n}{V} = \\frac{0,010}{1,0} = 0,010 \\text{ mol/L} = 1,0 \\times 10^{-2} \\text{ mol/L}$.",
-        "Calcul de $[OH^-]$ : $NaOH$ etant une base forte, $[OH^-] = C_b = 1,0 \\times 10^{-2} \\text{ mol/L}$.",
-        "Calcul de $[H_3O^+]$ : $[H_3O^+] = \\frac{K_e}{[OH^-]} = \\frac{10^{-14}}{10^{-2}} = 10^{-12} \\text{ mol/L}$.",
-        "Calcul du pH : $pH = -\\log(10^{-12}) = 12,0$ (ou $pH = 14 + \\log(10^{-2}) = 12,0$)."
+        "1) $[\\text{H}_3\\text{O}^+] = 2 C_1 = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 2,0$.",
+        "2) $[\\text{OH}^-] = 2 C_2 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 14 + \\log(5,0\\times 10^{-3}) \\approx 11,70$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Dosage d'un detartrant menager a base d'acide chlorhydrique",
-      "enonce": "Un laboratoire de controle de qualite a Dakar souhaite determiner la concentration d'un detartrant commercial contenant de l'acide chlorhydrique $HCl$. On preleve un volume $V_a = 10,0 \\text{ mL}$ de detartrant que l'on dilue 10 fois pour obtenir une solution $S_a$. On dose un volume $V'_a = 20,0 \\text{ mL}$ de la solution diluee $S_a$ par une solution d'hydroxyde de sodium (soude) de concentration $C_b = 0,10 \\text{ mol/L}$. L'equivalence est atteinte lorsqu'on a verse un volume de soude $V_{bE} = 15,0 \\text{ mL}$. 1. Ecrire l'equation bilan de la reaction de dosage. 2. Definir l'equivalence acido-basique et determiner la concentration $C_a$ de la solution commerciale de detartrant.",
+      "type": "Application",
+      "titre": "Préparation par dilution d’une solution de $\\text{pH}$ donné",
+      "enonce": "Quel volume $V_e$ d’eau distillée faut-il ajouter à $V_0 = 25\\text{ mL}$ d’acide chlorhydrique de $\\text{pH}_0 = 1,5$ pour obtenir une solution de $\\text{pH}_1 = 2,5$ ?",
       "corrige_etapes": [
-        "Equation bilan : $H_3O^+_{(aq)} + OH^-_{(aq)} \\rightarrow 2 H_2O_{(l)}$.",
-        "A l'equivalence, les reactifs sont dans les proportions stoechiometriques : $n_0(H_3O^+) = n_vers(OH^-)$.",
-        "Soit $C'_a$ la concentration de la solution diluee $S_a$ : $C'_a \\times V'_a = C_b \\times V_{bE}$.",
-        "Application numerique pour $C'_a$ : $C'_a = \\frac{0,10 \\times 15,0}{20,0} = 0,075 \\text{ mol/L}$.",
-        "Compte tenu de la dilution par 10, la concentration de la solution commerciale est $C_a = 10 \\times C'_a = 0,75 \\text{ mol/L}$."
+        "Le $\\text{pH}$ augmente de $+1$, donc il faut diluer $10$ fois : $V_1 = 10 V_0 = 250\\text{ mL}$.",
+        "Volume d’eau à ajouter : $V_e = V_1 - V_0 = 250 - 25 = 225\\text{ mL}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe de dosage pH-metrique representant le pH en fonction du volume de soude ajoute, avec mise en evidence du saut de pH et application de la methode des tangentes."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Etude cinetique et stoechiometrique d'un melange reactionnel",
-      "enonce": "Dans un erlenmeyer, on melange un volume $V_1 = 50,0 \\text{ mL}$ d'une solution d'acide chlorhydrique de concentration $C_1 = 0,040 \\text{ mol/L}$ avec un volume $V_2 = 50,0 \\text{ mL}$ d'une solution d'hydroxyde de sodium de concentration $C_2 = 0,060 \\text{ mol/L}$. 1. Determiner les quantites de matiere initiales des reactifs en presence. 2. Identifier le reactif limitant. 3. Calculer la concentration molaire de tous les ions presents dans le melange final et en deduire le pH de la solution obtenue a $25^{\\circ}\\text{C}$.",
+      "type": "Application",
+      "titre": "Dosage d’un déboucheur commercial à la soude",
+      "enonce": "On dilue $100$ fois une solution commerciale de soude. On dose $V_b = 20,0\\text{ mL}$ de la solution diluée par $\\text{HCl}$ ($C_a = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$) : $V_{aE} = 16,0\\text{ mL}$. Calculer la concentration $C_0$ de la solution commerciale.",
       "corrige_etapes": [
-        "Quantite initiale d'ions oxonium : $n_1(H_3O^+) = C_1 \\times V_1 = 0,040 \\times 0,050 = 2,0 \\times 10^{-3} \\text{ mol}$.",
-        "Quantite initiale d'ions hydroxyde : $n_2(OH^-) = C_2 \\times V_2 = 0,060 \\text{ m/L} \\times 0,050 \\text{ L} = 3,0 \\times 10^{-3} \\text{ mol}$.",
-        "Le reactif limitant est l'acide chlorhydrique car $n_1 < n_2$. Les ions $H_3O^+$ sont totalement consommes.",
-        "Quantite d'ions $OH^-$ restants : $n_f(OH^-) = 3,0 \\times 10^{-3} - 2,0 \\times 10^{-3} = 1,0 \\times 10^{-3} \\text{ mol}$.",
-        "Volume total du melange : $V_t = V_1 + V_2 = 100,0 \\text{ mL} = 0,100 \\text{ L}$.",
-        "Concentration en ions hydroxyde : $[OH^-] = \\frac{1,0 \\times 10^{-3}}{0,100} = 1,0 \\times 10^{-2} \\text{ mol/L}$.",
-        "Calcul du pH : $[H_3O^+] = \\frac{10^{-14}}{1,0 \\times 10^{-2}} = 10^{-12} \\text{ mol/L}$, donc $pH = 12,0$."
+        "$C_b = \\frac{C_a V_{aE}}{V_b} = \\frac{0,10 \\times 16,0}{20,0} = 0,080\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "Solution commerciale ($100\\times$ plus concentrée) : $C_0 = 100 C_b = 8,0\\text{ mol}\\cdot\\text{L}^{-1}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Melange d'acides forts et conservation de la charge",
-      "enonce": "On prepare une solution aqueuse en melangeant $V_A = 100 \\text{ mL}$ d'une solution d'acide chlorhydrique a $C_A = 0,020 \\text{ mol/L}$ et $V_B = 400 \\text{ mL}$ d'une solution d'acide nitrique a $C_B = 0,010 \\text{ mol/L}$. Determiner le pH de la solution resultante.",
+      "type": "Approfondissement",
+      "titre": "Mélange de deux solutions d’acides forts",
+      "enonce": "On mélange $40\\text{ mL}$ de $\\text{HCl}$ ($0,05\\text{ mol}\\cdot\\text{L}^{-1}$) et $60\\text{ mL}$ de $\\text{HNO}_3$ ($0,10\\text{ mol}\\cdot\\text{L}^{-1}$). Calculer le $\\text{pH}$ du mélange.",
       "corrige_etapes": [
-        "Calculer la quantite d'ions $H_3O^+$ apportée par chaque acide : $n_A = C_A \\times V_A = 0,020 \\times 0,100 = 2,0 \\times 10^{-3} \\text{ mol}$ et $n_B = C_B \\times V_B = 0,010 \\text{ m/L} \\times 0,400 \\text{ L} = 4,0 \\times 10^{-3} \\text{ mol}$.",
-        "Volume total de la solution : $V_{tot} = V_A + V_B = 100 + 400 = 500 \\text{ mL} = 0,500 \\text{ L}$.",
-        "Concentration totale en ions oxonium : $[H_3O^+] = \\frac{n_A + n_B}{V_{tot}} = \\frac{2,0 \\times 10^{-3} + 4,0 \\times 10^{-3}}{0,500} = \\frac{6,0 \\times 10^{-3}}{0,500} = 1,2 \\times 10^{-2} \\text{ mol/L}$.",
-        "Calcul du pH : $pH = -\\log(1,2 \\times 10^{-2}) \\approx 1,92$."
+        "$n(\\text{H}_3\\text{O}^+) = 0,05(0,040) + 0,10(0,060) = 0,002 + 0,006 = 0,008\\text{ mol}$ dans $V_t = 0,100\\text{ L}$.",
+        "$[\\text{H}_3\\text{O}^+] = \\frac{0,008}{0,100} = 0,080\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = -\\log(0,080) \\approx 1,10$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Mélange $\\text{H}_2\\text{SO}_4 + \\text{NaOH}$ et bilan des espèces (type BAC S2)",
+      "enonce": "On mélange $V_a = 50\\text{ mL}$ de $\\text{H}_2\\text{SO}_4$ ($C_a = 0,04\\text{ mol}\\cdot\\text{L}^{-1}$) et $V_b = 50\\text{ mL}$ de $\\text{NaOH}$ ($C_b = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$).\n1) Le mélange est-il acide ou basique ? Calculer son $\\text{pH}$.\n2) Calculer la concentration de toutes les espèces ioniques présentes.",
+      "corrige_etapes": [
+        "1) $n(\\text{H}_3\\text{O}^+) = 2 C_a V_a = 2(0,04)(0,05) = 4,0\\text{ mmol}$ ; $n(\\text{OH}^-) = C_b V_b = 5,0\\text{ mmol} > 4,0\\text{ mmol}$ $\\implies$ mélange BASIQUE.",
+        "$[\\text{OH}^-] = \\frac{5,0 - 4,0}{100} = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 14 + \\log(10^{-2}) = 12,0$.",
+        "2) $[\\text{H}_3\\text{O}^+] = 10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$, $[\\text{Na}^+] = \\frac{5,0}{100} = 0,050\\text{ mol}\\cdot\\text{L}^{-1}$, $[\\text{SO}_4^{2-}] = \\frac{2,0}{100} = 0,020\\text{ mol}\\cdot\\text{L}^{-1}$. Vérif EEN : $0,050 = 0,010 + 2(0,020)$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Solution très diluée de $\\text{HCl}$ à $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$ (type BAC S1)",
+      "enonce": "Calculer exactement le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de $\\text{HCl}$ de concentration $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+      "corrige_etapes": [
+        "Électroneutralité : $[\\text{H}_3\\text{O}^+] = [\\text{Cl}^-] + [\\text{OH}^-] = C_a + \\frac{K_e}{[\\text{H}_3\\text{O}^+]}$.",
+        "Posons $h = [\\text{H}_3\\text{O}^+] > 0$ : $h^2 - 10^{-7} h - 10^{-14} = 0 \\implies h = \\frac{10^{-7} + \\sqrt{5}\\times 10^{-7}}{2} \\approx 1,618\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "$\\text{pH} = -\\log(1,618\\times 10^{-7}) \\approx 6,79 < 7$ (bien acide !)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un acide fort en solution aqueuse ?",
-      "options": [
-        "Un acide qui ne se dissocie que partiellement",
-        "Un acide qui reagit totalement avec l'eau",
-        "Un acide dont le pH est toujours inferieur a 1",
-        "Un acide qui ne conduit pas le courant electrique"
-      ],
+      "question": "Quel est le $\\text{pH}$ d’une solution d’acide nitrique $\\text{HNO}_3$ à $C_a = 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "options": ["$10$", "$4$", "$7$", "$3$"],
       "correctIndex": 1,
-      "explanation": "Un acide fort est caracterise par une dissociation totale dans l'eau."
+      "explanation": "$\\text{HNO}_3$ est un monoacide fort : $\\text{pH} = -\\log(10^{-4}) = 4,0$."
     },
     {
-      "question": "Quelle est la valeur du pH a l'equivalence lors d'un dosage d'un acide fort par une base forte a 25 C ?",
-      "options": [
-        "pH = 1",
-        "pH = 7",
-        "pH = 14",
-        "Depend des concentrations initiales"
-      ],
+      "question": "Si on dilue $10$ fois une solution de soude de $\\text{pH} = 12,0$, quel est le nouveau $\\text{pH}$ ?",
+      "options": ["$13,0$", "$11,0$", "$1,2$", "$6,0$"],
       "correctIndex": 1,
-      "explanation": "A l'equivalence d'un dosage acide fort - base forte, le milieu est neutre, soit pH = 7 a 25 degres Celsius."
+      "explanation": "Diluer $10$ fois une base forte diminue son $\\text{pH}$ de $1$ unité : $12,0 - 1 = 11,0$."
     },
     {
-      "question": "Quelle relation stoechiometrique est verifiee a l'equivalence d'un titrage acido-basique ?",
-      "options": [
-        "C_a = C_b",
-        "V_a = V_b",
-        "n_a(initial) = n_b(verse)",
-        "pH = pKa"
-      ],
+      "question": "Quelle est l’équation bilan réduite du dosage de $\\text{HCl}$ par $\\text{NaOH}$ ?",
+      "options": ["$\\text{Na}^+ + \\text{Cl}^- \\to \\text{NaCl}$", "$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$", "$\\text{HCl} + \\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{Cl}^-$", "$2\\,\\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{OH}^-$"],
+      "correctIndex": 1,
+      "explanation": "$\\text{Na}^+$ et $\\text{Cl}^-$ sont spectateurs : seule se produit $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$."
+    },
+    {
+      "question": "Combien de points d’inflexion possède la courbe de dosage d’un acide fort par une base forte ?",
+      "options": ["$0$", "$1$ (le point d’équivalence $E$)", "$2$", "$3$"],
+      "correctIndex": 1,
+      "explanation": "Contrairement au dosage d’un acide faible (2 points d’inflexion), il n’y a qu’UN seul point d’inflexion en $E$."
+    },
+    {
+      "question": "Quel est le meilleur indicateur coloré pour le dosage $\\text{HCl} + \\text{NaOH}$ ?",
+      "options": ["Hélianthine ($3,1\\text{–}4,4$)", "BBT ($6,0\\text{–}7,6$)", "Aucun", "Amidon"],
+      "correctIndex": 1,
+      "explanation": "Le BBT encadre exactement $\\text{pH}_E = 7,0$."
+    },
+    {
+      "question": "Quel est le $\\text{pH}$ d’une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ à $C = 5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "options": ["$2,3$", "$2,0$", "$3,0$", "$12,0$"],
+      "correctIndex": 1,
+      "explanation": "Diacide fort : $[\\text{H}_3\\text{O}^+] = 2C = 10^{-2} \\implies \\text{pH} = 2,0$."
+    },
+    {
+      "question": "Dans quel domaine de concentration la formule $\\text{pH} = -\\log C_a$ est-elle valable pour un monoacide fort ?",
+      "options": ["$C_a \\le 10^{-7}$", "$10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$", "Toutes les concentrations", "$C_a > 1\\text{ mol}\\cdot\\text{L}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "En dessous de $10^{-6}$, l’eau n’est plus négligeable ; au-dessus de $10^{-1}$, les interactions ioniques modifient l’activité."
+    },
+    {
+      "question": "Une solution de $\\text{HCl}$ à $C_a = 10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH}$ :",
+      "options": ["Égal à $8,0$", "Légèrement inférieur à $7,0$ ($\\approx 6,98$)", "Égal à $6,0$", "Égal à $14,0$"],
+      "correctIndex": 1,
+      "explanation": "Une solution acide ne devient jamais basique par dilution : son $\\text{pH}$ tend vers $7^-$."
+    },
+    {
+      "question": "Lors du dosage de $20\\text{ mL}$ de $\\text{HCl}$ par $\\text{NaOH}$ à $0,1\\text{ mol}\\cdot\\text{L}^{-1}$, l’équivalence a lieu à $V_{bE} = 10\\text{ mL}$. Quelle est $C_a$ ?",
+      "options": ["$0,20\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,05\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,10\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,02\\text{ mol}\\cdot\\text{L}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "$C_a = \\frac{C_b V_{bE}}{V_a} = \\frac{0,1 \\times 10}{20} = 0,05\\text{ mol}\\cdot\\text{L}^{-1}$."
+    },
+    {
+      "question": "Laquelle de ces espèces est une base forte ?",
+      "options": ["$\\text{NH}_3$", "$\\text{NaOH}$ (hydroxyde de sodium)", "$\\text{CH}_3\\text{COOH}$", "$\\text{HCl}$"],
+      "correctIndex": 1,
+      "explanation": "$\\text{NaOH}$ et $\\text{KOH}$ sont des bases fortes totalement dissociées en $\\text{OH}^-$."
+    },
+    {
+      "question": "Lorsqu’on dose $\\text{HCl}$ par $\\text{NaOH}$ ($C_b$), vers quelle asymptote tend la courbe $\\text{pH} = f(V_b)$ quand $V_b \\to +\\infty$ ?",
+      "options": ["$7$", "$14$", "$14 + \\log C_b$", "$-\\log C_a$"],
       "correctIndex": 2,
-      "explanation": "A l'equivalence, les reactifs ont ete melanges dans les proportions stoechiometriques, donc les quantites de matiere initiales de reactifs titrant et titre sont egales."
+      "explanation": "Quand $V_b$ est très grand, le mélange tend vers la solution titrante de soude seule : $\\text{pH} \\to 14 + \\log C_b$."
     },
     {
-      "question": "Quel est le pH d'une solution d'hydroxyde de sodium de concentration 0,01 mol/L a 25 C ?",
-      "options": [
-        "2",
-        "10",
-        "12",
-        "14"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour $[OH^-] = 10^{-2} \\text{ mol/L}$, on a $pOH = 2$, d'ou $pH = 14 - 2 = 12$."
-    },
-    {
-      "question": "Que vaut le produit ionique de l'eau Ke a 25 C ?",
-      "options": [
-        "10^{-7}",
-        "10^{-14}",
-        "1",
-        "10^{14}"
-      ],
+      "question": "Par quelle méthode graphique détermine-t-on précisément le point d’équivalence $E$ sur $\\text{pH} = f(V_b)$ ?",
+      "options": ["Méthode de Mayer", "Méthode des tangentes parallèles (ou dérivée $d\\text{pH}/dV_b$)", "Méthode des trapèzes", "Règle de la main droite"],
       "correctIndex": 1,
-      "explanation": "Le produit ionique de l'eau Ke est egal a 10^{-14} a 25 degres Celsius."
-    },
-    {
-      "question": "Quelle methode graphique utilise-t-on pour reperer l'equivalence sur une courbe pH-metrique ?",
-      "options": [
-        "La methode des tangentes",
-        "La methode des moindres carres",
-        "La regression lineaire",
-        "L'intersection des asymptotes"
-      ],
-      "correctIndex": 0,
-      "explanation": "La methode des tangentes permet de determiner graphiquement les coordonnees du point d'equivalence."
+      "explanation": "La méthode des tangentes parallèles (ou le pic de la dérivée) localise précisément le point d’inflexion $E$."
     }
   ],
   "fiche_memo": [
-    "Un acide fort se dissocie totalement dans l'eau : $[H_3O^+] = C_a$ et $pH = -\\log(C_a)$.",
-    "Une base forte se dissocie totalement dans l'eau : $[OH^-] = C_b$ et $pH = 14 + \\log(C_b)$.",
-    "Produit ionique de l'eau : $K_e = [H_3O^+][OH^-] = 10^{-14}$ a $25^{\\circ}\\text{C}$.",
-    "Equation bilan de la neutralisation : $H_3O^+_{(aq)} + OH^-_{(aq)} \\rightarrow 2 H_2O_{(l)}$.",
-    "Relation d'equivalence : $C_a V_a = C_b V_{bE}$.",
-    "A l'equivalence d'un dosage acide fort - base forte, le pH vaut exactement $7$ a $25^{\\circ}\\text{C}$."
+    "Monoacide fort : $\\text{pH} = -\\log C_a$ ($10^{-6} \\le C_a \\le 10^{-1}$) ; diacide fort ($\\text{H}_2\\text{SO}_4$) : $\\text{pH} = -\\log(2C_a)$.",
+    "Monobase forte : $\\text{pH} = 14 + \\log C_b$ ($10^{-6} \\le C_b \\le 10^{-1}$).",
+    "Dilution d’un facteur $10$ : $\\Delta\\text{pH} = +1$ (acide fort) ou $-1$ (base forte) ; jamais au-delà de $7$ !",
+    "Réaction acide fort / base forte : $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$ (rapide, totale, exothermique).",
+    "Dosage : un seul point d’inflexion $E(V_{bE} ; 7,0)$, relation $C_a V_a = C_b V_{bE}$, indicateur idéal = BBT.",
+    "Mélange quelconque : comparer $n_a = C_a V_a$ et $n_b = C_b V_b$ et diviser l’excès par le volume total $V_a + V_b$."
   ],
   "lexique": [
-    {
-      "terme": "Acide fort",
-      "definition": "Espece chimique qui se dissocie totalement en solution aqueuse en liberant des ions oxonium."
-    },
-    {
-      "terme": "Base forte",
-      "definition": "Espece chimique qui reagit totalement avec l'eau en liberant des ions hydroxyde."
-    },
-    {
-      "terme": "Equivalence acido-basique",
-      "definition": "Etat du systeme pour lequel les reactifs ont ete melanges dans les proportions stoechiometriques."
-    },
-    {
-      "terme": "Dosage pH-metrique",
-      "definition": "Methode experimentale de determination de concentration basee sur la mesure du pH au cours d'une reaction acido-basique."
-    },
-    {
-      "terme": "Produit ionique de l'eau",
-      "definition": "Constante d'equilibre associee a l'auto-protolyse de l'eau, note_e Ke."
-    },
-    {
-      "terme": "Methode des tangentes",
-      "definition": "Procedure graphique permettant d'acceder aux coordonnees du point d'equivalence d'un titrage."
-    }
+    { "terme": "Acide fort", "definition": "Acide dont la réaction avec l’eau est totale ($[\\text{H}_3\\text{O}^+] = C_a$ pour un monoacide)." },
+    { "terme": "Base forte", "definition": "Base dont la réaction avec l’eau est totale ($[\\text{OH}^-] = C_b$ pour une monobase)." },
+    { "terme": "Ions spectateurs", "definition": "Ions présents en solution mais ne participant pas à la réaction chimique (ex. $\\text{Na}^+, \\text{Cl}^-$)." },
+    { "terme": "Point d’équivalence $E$", "definition": "Instant où les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques." },
+    { "terme": "Méthode des tangentes parallèles", "definition": "Construction géométrique permettant de repérer précisément le point d’inflexion $E$." },
+    { "terme": "Saut de pH", "definition": "Variation très brutale du $\\text{pH}$ au voisinage immédiat du volume équivalent." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie en solution aqueuse",
-  "resume_court": "Etude approfondie des acides forts et des bases fortes, de leur dissociation totale et du calcul de leur pH. Analyse theorique et pratique du dosage pH-metrique d'un acide fort par une base forte avec determination de l'equivalence."
+  "flashcards": [
+    { "tag": "Formules", "front": "Quelles sont les formules de $\\text{pH}$ d’un monoacide fort et d’une monobase forte ?", "back": "Acide fort : $\\text{pH} = -\\log C_a$ ; Base forte : $\\text{pH} = 14 + \\log C_b$ (pour $10^{-6} \\le C \\le 10^{-1}$)." },
+    { "tag": "Dilution", "front": "Que devient le $\\text{pH}$ d’un acide fort (ou base forte) dilué $10$ fois ?", "back": "Acide fort : $+1$ ; Base forte : $-1$ (se rapproche toujours de $7$)." },
+    { "tag": "Piège", "front": "Quel est le $\\text{pH}$ de $\\text{HCl}$ à $10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ ?", "back": "Environ $6,98$ (et NON $8$ ! Un acide ne devient jamais basique)." },
+    { "tag": "Dosage", "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,^\\circ\\text{C}$ et quel indicateur choisir ?", "back": "$\\text{pH}_E = 7,0$ ; indicateur idéal : BBT ($6,0\\text{–}7,6$)." },
+    { "tag": "Diacide", "front": "Quelle est la relation d’équivalence entre $\\text{H}_2\\text{SO}_4$ et $\\text{NaOH}$ ?", "back": "$2 C_a V_a = C_b V_{bE}$ (car $1\\text{ mol}$ de $\\text{H}_2\\text{SO}_4$ libère $2\\text{ mol}$ de $\\text{H}_3\\text{O}^+$)." },
+    { "tag": "Mélange", "front": "Comment calculer le $\\text{pH}$ après mélange de $n_a > n_b$ ?", "back": "$[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b}$, puis $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

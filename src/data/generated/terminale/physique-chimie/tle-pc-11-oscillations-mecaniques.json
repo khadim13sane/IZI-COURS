@@ -1,81 +1,183 @@
 {
   "id": "tle-pc-11-oscillations-mecaniques",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 3 : Oscillations & Ondes",
   "numero_chapitre": 11,
   "titre_chapitre": "Oscillations mécaniques libres",
+  "resume_court": "Pendule élastique horizontal et vertical (équation différentielle $\\ddot{x} + \\frac{k}{m}x = 0$, période propre $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$), conservation de l’énergie mécanique ($E_m = \\frac{1}{2}m\\dot{x}^2 + \\frac{1}{2}kx^2$), pendule simple aux petits angles ($T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$), pendule de torsion et analogie électromécanique $(R, L, C)$.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Établir l'équation différentielle d'un pendule élastique horizontal ou vertical sans frottement.",
-    "Calculer la pulsation propre $\\omega_0$, la période propre $T_0$ et la fréquence propre $N_0$.",
-    "Utiliser la conservation de l'énergie mécanique pour déterminer la vitesse maximale et l'amplitude."
+    "Établir l’équation différentielle d’un pendule élastique horizontal ou vertical sans frottement (par le TCI et par la conservation de l’énergie mécanique).",
+    "Calculer la pulsation propre $\\omega_0 = \\sqrt{\\frac{k}{m}}$, la période propre $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ et déterminer les constantes $X_m$ et $\\varphi$ par les conditions initiales.",
+    "Étudier les échanges entre énergie cinétique $E_c$ et énergie potentielle élastique $E_{pe} = \\frac{1}{2}kx^2$, ainsi que l’effet des frottements.",
+    "Connaître la période propre du pendule simple aux petits angles ($T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$) et l’analogie électromécanique avec le circuit $(L, C)$."
   ],
   "prerequis": [
-    "Lois de Newton (deuxième loi de Newton ou principe fondamental de la dynamique).",
-    "Notions sur les forces élastiques et les ressorts.",
-    "Énergies cinétique et potentielle élastique.",
-    "Résolution d'équations différentielles linéaires du second ordre à coefficients constants."
+    "Lois de Newton (TCI) et loi de Hooke ($\\vec{T} = -kx\\vec{i}$) (Chapitre 2).",
+    "Équation différentielle de l’oscillateur harmonique $\\ddot{x} + \\omega_0^2 x = 0$ (Maths Chapitre 8).",
+    "Oscillateur électrique $(L, C)$ pour l’analogie (Chapitre 10)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l’expression de la force de rappel d’un ressort de raideur $k$ allongé de $x$ ?",
+      "options": ["$\\vec{T} = +kx\\vec{i}$", "$\\vec{T} = -kx\\vec{i}$", "$\\vec{T} = -\\frac{k}{x}\\vec{i}$", "$\\vec{T} = -\\frac{1}{2}kx^2\\vec{i}$"],
+      "correctIndex": 1,
+      "explanation": "La force de rappel s’oppose toujours à la déformation : $\\vec{T} = -k x \\vec{i}$ (loi de Hooke)."
+    },
+    {
+      "question": "Quelle est la période propre $T_0$ d’un pendule élastique de masse $m$ et raideur $k$ ?",
+      "options": ["$2\\pi\\sqrt{\\frac{k}{m}}$", "$2\\pi\\sqrt{\\frac{m}{k}}$", "$2\\pi\\sqrt{mk}$", "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$"],
+      "correctIndex": 1,
+      "explanation": "$\\omega_0 = \\sqrt{\\frac{k}{m}} \\implies T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{\\frac{m}{k}}$."
+    },
+    {
+      "question": "Pour un pendule simple de longueur $\\ell$ aux petits angles, la période $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ dépend-elle de la masse $m$ ?",
+      "options": ["Oui, en $\\sqrt{m}$", "Non, elle est indépendante de $m$ et de l’amplitude (isochronisme)", "Oui, en $1/m$", "Oui, en $m$"],
+      "correctIndex": 1,
+      "explanation": "Aux petits angles ($\\theta_m < 10^\\circ$), $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ ne dépend ni de $m$ ni de $\\theta_m$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Étude dynamique du pendule élastique",
-      "explication_complete": [
-        "Un pendule élastique est constitué d'un solide de masse $m$ (assimilé à un point matériel) attaché à l'extrémité d'un ressort de masse négligeable, de raideur $k$ et de longueur à vide $l_0$. L'autre extrémité du ressort est fixe.",
-        "Dans le cas d'un pendule horizontal, le solide se déplace sur un plan horizontal sans frottement. Dans le cas d'un pendule vertical, le solide oscille le long d'une verticale. L'étude dynamique consiste à appliquer la deuxième loi de Newton dans un référentiel galiléen (lié au laboratoire par exemple) afin d'établir l'équation différentielle régissant le mouvement du système."
+      "titre": "1. Pendule élastique horizontal non amorti",
+      "introduction": [
+        "Un solide $S$ de masse $m$ glisse sans frottement sur un banc à coussin d’air horizontal, accroché à un ressort de raideur $k$ (en $\\text{N}\\cdot\\text{m}^{-1}$) et de masse négligeable. On repère son abscisse $x(t)$ par rapport à sa position d’équilibre $O$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi de Hooke et force de rappel élastique",
-          "contenu": "La force de rappel exercée par un ressort idéal sur un solide s'exprime par $\\vec{F} = -k (l - l_0) \\vec{u}$, où $k$ est la raideur du ressort (en $\\text{N}\\cdot\\text{m}^{-1}$), $l$ la longueur instantanée, $l_0$ la longueur à vide et $\\vec{u}$ le vecteur unitaire orienté de l'origine du ressort vers son extrémité libre."
+          "numero": "1.1",
+          "titre": "Équation différentielle, solution horaire et période propre $T_0$",
+          "contenu": [
+            "Système : solide $S$ ($m$). Référentiel : terrestre supposé galiléen. Forces : $\\vec{P}$, $\\vec{R}_N$ (qui se compensent verticalement) et tension du ressort $\\vec{T} = -kx\\vec{i}$.",
+            "TCI projeté sur $(Ox)$ : $-kx = m\\ddot{x} \\iff \\ddot{x} + \\frac{k}{m}x = 0$. On reconnaît l’équation d’un oscillateur harmonique de pulsation propre $\\omega_0 = \\sqrt{\\frac{k}{m}}$ et de période propre $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$."
+          ],
+          "formules": [
+            "\\ddot{x} + \\frac{k}{m}x = 0 \\implies x(t) = X_m \\cos(\\omega_0 t + \\varphi), \\qquad \\omega_0 = \\sqrt{\\frac{k}{m}}, \\qquad T_0 = 2\\pi\\sqrt{\\frac{m}{k}}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Établissement de l'équation différentielle (Pendule horizontal)",
-          "contenu": "1. Choisir un repère adapté (axe $(O, \\vec{i})$ confondu avec l'axe du ressort).\n2. Définir le système étudié : le solide de masse $m$.\n3. Identifier les forces extérieures agissant sur le système : le poids $\\vec{P}$, la réaction normale du support $\\vec{R}$ et la force de rappel élastique $\\vec{F}$.\n4. Appliquer la deuxième loi de Newton : $\\sum \\vec{F}_{ext} = m \\vec{a}$.\n5. Projeter la relation vectorielle sur l'axe $(O, \\vec{i})$ en tenant compte de la position $x$ du centre d'inertie à l'équilibre et hors équilibre."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Équation différentielle du pendule élastique horizontal",
-          "contenu": "À l'équilibre, $\\vec{P} + \\vec{R} + \\vec{F}_0 = \\vec{0}$, ce qui donne $x_{eq} = 0$ si l'origine est choisie à la position d'équilibre. Hors équilibre, la projection de $\\sum \\vec{F} = m \\vec{a}$ donne $-k x = m \\ddot{x}$, soit l'équation différentielle : $\\ddot{x} + \\frac{k}{m} x = 0$ ou $\\ddot{x} + \\omega_0^2 x = 0$ avec $\\omega_0 = \\sqrt{\\frac{k}{m}}$."
+          "numero": "1.2",
+          "titre": "Cas du pendule élastique VERTICAL (même équation autour de l’équilibre !)",
+          "contenu": [
+            "Lorsque le ressort est suspendu verticalement, à l’équilibre statique le ressort s’allonge de $\\Delta\\ell_0$ tel que $mg = k\\Delta\\ell_0$.",
+            "En prenant l’origine $x = 0$ à cette POSITION D’ÉQUILIBRE (axe vertical descendant), l’allongement total vaut $\\Delta\\ell_0 + x$. Le TCI donne $mg - k(\\Delta\\ell_0 + x) = m\\ddot{x}$. Comme $mg - k\\Delta\\ell_0 = 0$, le poids s’élimine et on retrouve EXACTEMENT $\\ddot{x} + \\frac{k}{m}x = 0$ avec la même période $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ !"
+          ],
+          "formules": [
+            "\\text{Équilibre vertical : } k\\Delta\\ell_0 = mg \\implies T_0 = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{\\Delta\\ell_0}{g}}"
+          ]
         }
-      ],
-      "formules": [
-        "\\vec{F} = -k x \\vec{i}",
-        "\\ddot{x} + \\omega_0^2 x = 0",
-        "\\omega_0 = \\sqrt{\\frac{k}{m}}",
-        "T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi \\sqrt{\\frac{m}{k}}"
       ]
     },
     {
-      "titre": "2. Étude énergétique et analogie électromécanique",
-      "explication_complete": [
-        "L'étude énergétique d'un système conservatif permet d'obtenir rapidement l'équation différentielle du mouvement par dérivation par rapport au temps, mais aussi d'accéder aux grandeurs cinématiques (vitesse maximale) sans passer par l'intégration complète de l'équation différentielle.",
-        "L'énergie mécanique $E_m$ d'un pendule élastique sans frottement est la somme de son énergie cinétique $E_c$ et de son énergie potentielle élastique $E_{pe}$ (auxquelles s'ajoute l'énergie potentielle de pesanteur pour le pendule vertical, qui se simplifie avec le terme dû à l'allongement statique)."
+      "titre": "2. Étude énergétique du pendule élastique",
+      "introduction": [
+        "En l’absence de frottement, l’énergie mécanique totale du système {solide + ressort} se conserve au cours du mouvement."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Conservation de l'énergie mécanique",
-          "contenu": "En l'absence de forces non conservatives (frottements négligeables), l'énergie mécanique $E_m$ du système (masse + ressort) se conserve au cours du temps : $E_m = E_c + E_{pe} = \\text{constante}$."
+          "numero": "2.1",
+          "titre": "Conservation de $E_m$ et nouvelle démonstration de l’équation différentielle",
+          "contenu": [
+            "Pour le pendule élastique horizontal ($E_{pp} = 0$) : $E_m = E_c + E_{pe} = \\frac{1}{2}m\\dot{x}^2 + \\frac{1}{2}k x^2$.",
+            "À l’élongation maximale ($x = \\pm X_m$, $\\dot{x} = 0$) : $E_m = \\frac{1}{2}k X_m^2$. Au passage par l’équilibre ($x = 0$, $|\\dot{x}| = v_{\\max}$) : $E_m = \\frac{1}{2}m v_{\\max}^2$. D’où $v_{\\max} = \\omega_0 X_m = X_m\\sqrt{\\frac{k}{m}}$."
+          ],
+          "formules": [
+            "E_m = \\frac{1}{2}m\\dot{x}^2 + \\frac{1}{2}k x^2 = \\frac{1}{2}k X_m^2 = \\frac{1}{2}m v_{\\max}^2 = \\text{cste}"
+          ],
+          "demonstration": {
+            "titre": "Retrouver $\\ddot{x} + \\frac{k}{m}x = 0$ par dérivation de l’énergie mécanique",
+            "etapes": [
+              "En l’absence de frottement, $E_m = \\frac{1}{2}m\\dot{x}^2 + \\frac{1}{2}k x^2$ est constante, donc $\\frac{dE_m}{dt} = 0$.",
+              "En dérivant : $\\frac{dE_m}{dt} = m\\dot{x}\\ddot{x} + k x\\dot{x} = \\dot{x}(m\\ddot{x} + kx) = 0$.",
+              "Comme la vitesse $\\dot{x}(t)$ n’est pas identiquement nulle, le facteur $m\\ddot{x} + kx$ est nul à tout instant."
+            ],
+            "conclusion": "On retrouve directement $\\ddot{x} + \\frac{k}{m}x = 0$."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Choix des références énergétiques",
-          "contenu": "Il est impératif de bien choisir l'origine des énergies potentielles. Pour l'énergie potentielle élastique, on pose généralement $E_{pe} = 0$ lorsque le ressort est non déformé ou à la position d'équilibre selon la convention adoptée dans l'énoncé."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Détermination de la vitesse maximale",
-          "contenu": "Puisque l'énergie mécanique se conserve, sa dérivée par rapport au temps est nulle : $\\frac{dE_m}{dt} = 0$. Cela conduit directement à l'équation différentielle. Par ailleurs, la vitesse est maximale lorsque l'énergie potentielle est minimale, c'est-à-dire au passage par la position d'équilibre ($x = 0$), où $E_c = E_{m,max} = \\frac{1}{2} m v_{max}^2 = \\frac{1}{2} k X_m^2$."
+          "numero": "2.2",
+          "titre": "Exemple résolu : conditions initiales, équation horaire et énergie",
+          "contenu": [
+            "Attention au signe de la vitesse initiale $v_0$ pour déterminer la phase $\\varphi$ !"
+          ],
+          "exemple_resolu": {
+            "titre": "Pendule élastique horizontal avec vitesse initiale",
+            "enonce": "Un solide $m = 200\\text{ g}$ est attaché à un ressort $k = 20\\text{ N}\\cdot\\text{m}^{-1}$. À $t = 0$, on l’écarte de $x_0 = +4\\text{ cm}$ et on le lâche sans vitesse initiale ($v_0 = 0$). Calculer $\\omega_0$, $T_0$, $x(t)$, $E_m$ et $v_{\\max}$.",
+            "etapes": [
+              "$\\omega_0 = \\sqrt{\\frac{20}{0,20}} = \\sqrt{100} = 10\\text{ rad}\\cdot\\text{s}^{-1}$, $T_0 = \\frac{2\\pi}{10} \\approx 0,628\\text{ s}$.",
+              "$x(0) = X_m\\cos\\varphi = 0,04\\text{ m}$ et $\\dot{x}(0) = -\\omega_0 X_m\\sin\\varphi = 0 \\implies \\sin\\varphi = 0$. Comme $X_m > 0$ et $x(0) > 0$, $\\varphi = 0$ et $X_m = 0,04\\text{ m}$.",
+              "Équation horaire : $x(t) = 0,04\\cos(10t)$ (en mètres).",
+              "Énergie mécanique : $E_m = \\frac{1}{2} k X_m^2 = 0,5 \\times 20 \\times (0,04)^2 = 0,016\\text{ J} = 16\\text{ mJ}$.",
+              "Vitesse maximale : $v_{\\max} = \\omega_0 X_m = 10 \\times 0,04 = 0,40\\text{ m}\\cdot\\text{s}^{-1}$."
+            ],
+            "verification": "$\\frac{1}{2} m v_{\\max}^2 = 0,5 \\times 0,20 \\times 0,16 = 0,016\\text{ J} = E_m$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "3. Pendule simple et pendule de torsion",
+      "introduction": [
+        "Deux autres oscillateurs mécaniques classiques suivent exactement la même équation différentielle harmonique."
       ],
-      "formules": [
-        "E_c = \\frac{1}{2} m \\dot{x}^2",
-        "E_{pe} = \\frac{1}{2} k x^2 + \\text{constante}",
-        "E_m = \\frac{1}{2} m \\dot{x}^2 + \\frac{1}{2} k x^2 = \\text{Cte}",
-        "v_{max} = X_m \\omega_0 = X_m \\sqrt{\\frac{k}{m}}"
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Pendule simple aux petits angles ($\\theta_m < 10^\\circ$)",
+          "contenu": [
+            "Une masse ponctuelle $m$ suspendue à un fil inextensible de longueur $\\ell$ vérifie l’équation exacte $\\ddot{\\theta} + \\frac{g}{\\ell}\\sin\\theta = 0$.",
+            "Dans l’approximation des petits angles ($\\theta$ en radians, $\\sin\\theta \\approx \\theta$), elle devient $\\ddot{\\theta} + \\frac{g}{\\ell}\\theta = 0$ : c’est un oscillateur harmonique de période propre $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ (isochronisme des petites oscillations)."
+          ],
+          "formules": [
+            "\\ddot{\\theta} + \\frac{g}{\\ell}\\theta = 0 \\quad (\\text{petits angles}) \\implies T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pendule de torsion",
+          "contenu": [
+            "Une barre de moment d’inertie $J_\\Delta$ suspendue à un fil de torsion de constante $C$ (couple de rappel $\\mathcal{M} = -C\\theta$) vérifie $J_\\Delta \\ddot{\\theta} + C\\theta = 0$, d’où $T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$."
+          ],
+          "formules": [
+            "\\ddot{\\theta} + \\frac{C}{J_\\Delta}\\theta = 0 \\implies T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "4. Analogie électromécanique $(R, L, C) \\leftrightarrow (h, m, k)$",
+      "introduction": [
+        "Les équations différentielles de la mécanique et de l’électricité sont rigoureusement IDENTIQUES : comprendre l’une permet de maîtriser l’autre sans effort !"
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Tableau complet de correspondance électromécanique",
+          "contenu": [
+            "Comparons l’équation mécanique $m\\ddot{x} + h\\dot{x} + kx = 0$ (avec frottement fluide $-h\\dot{x}$) et l’équation électrique $L\\ddot{q} + R\\dot{q} + \\frac{1}{C}q = 0$ :"
+          ],
+          "tableau": {
+            "headers": ["Grandeur mécanique (pendule élastique)", "Grandeur électrique (circuit RLC)"],
+            "rows": [
+              ["Abscisse $x$", "Charge $q$"],
+              ["Vitesse $v = \\dot{x}$", "Intensité $i = \\dot{q}$"],
+              ["Masse $m$ (inertie)", "Inductance $L$ (inertie électrique)"],
+              ["Raideur $k$", "Inverse de la capacité $1/C$"],
+              ["Frottement fluide $h$", "Résistance $R$"],
+              ["Énergie cinétique $\\frac{1}{2}mv^2$", "Énergie magnétique $\\frac{1}{2}Li^2$"],
+              ["Énergie potentielle $\\frac{1}{2}kx^2$", "Énergie électrostatique $\\frac{q^2}{2C}$"]
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Amortissement par frottements",
+          "contenu": [
+            "En présence de frottements fluides ($\\vec{f} = -h\\vec{v}$) ou solides, l’énergie mécanique décroît : on retrouve exactement les mêmes trois régimes qu’en électricité (pseudo-périodique, critique et apériodique)."
+          ]
+        }
       ]
     }
   ],
@@ -83,153 +185,168 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Détermination de la raideur d'un ressort à Dakar",
-      "enonce": "Un laboratoire de physique à Dakar étudie un pendule élastique horizontal constitué d'un solide de masse $m = 200\\text{ g}$ et d'un ressort de masse négligeable. Le système oscille librement sans frottement et l'on mesure une période propre $T_0 = 0{,}40\\text{ s}$. Calculer la raideur $k$ du ressort et la pulsation propre $\\omega_0$. On prendra $\\pi^2 \\approx 10$.",
+      "titre": "Pendule élastique vertical : allongement statique et période",
+      "enonce": "Un ressort vertical s’allonge de $\\Delta\\ell_0 = 10\\text{ cm}$ lorsqu’on y accroche une masse $m = 250\\text{ g}$ ($g = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer la raideur $k$ et la période propre $T_0$ des oscillations verticales.",
       "corrige_etapes": [
-        "1. Rappeler l'expression de la période propre du pendule élastique : $T_0 = 2\\pi \\sqrt{\\frac{m}{k}}$.",
-        "2. Isoler la raideur $k$ en élevant au carré : $T_0^2 = 4\\pi^2 \\frac{m}{k} \\implies k = \\frac{4\\pi^2 m}{T_0^2}$.",
-        "3. Convertir la masse en kg : $m = 200\\text{ g} = 0{,}200\\text{ kg}$.",
-        "4. Effectuer l'application numérique : $k = \\frac{4 \\times 10 \\times 0{,}200}{(0{,}40)^2} = \\frac{8}{0{,}16} = 50\\text{ N}\\cdot\\text{m}^{-1}$.",
-        "5. Calculer la pulsation propre : $\\omega_0 = \\frac{2\\pi}{T_0} = \\frac{2 \\times \\pi}{0{,}40} = 5\\pi \\approx 15{,}71\\text{ rad}\\cdot\\text{s}^{-1}$."
+        "À l’équilibre : $k = \\frac{mg}{\\Delta\\ell_0} = \\frac{0,25 \\times 9,8}{0,10} = 24,5\\text{ N}\\cdot\\text{m}^{-1}$.",
+        "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{\\Delta\\ell_0}{g}} = 2\\pi\\sqrt{\\frac{0,10}{9,8}} \\approx 0,635\\text{ s}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Énergétique d'un oscillateur élastique à Thiès",
-      "enonce": "Un solide de masse $m = 0{,}50\\text{ kg}$ est accroché à un ressort horizontal de raideur $k = 80\\text{ N}\\cdot\\text{m}^{-1}$. On écarte le solide de sa position d'équilibre d'une distance $X_m = 5{,}0\\text{ cm}$ et on le lâche sans vitesse initiale à l'instant $t = 0$. 1. Exprimer et calculer l'énergie mécanique du système. 2. En déduire la vitesse maximale du solide. 3. Calculer la vitesse du solide lorsque son élongation est $x = 3{,}0\\text{ cm}$.",
+      "type": "Application",
+      "titre": "Pendule simple qui bat la seconde",
+      "enonce": "Quelle doit être la longueur $\\ell$ d’un pendule simple qui bat la seconde (une demi-oscillation dure $1\\text{ s}$, donc $T_0 = 2\\text{ s}$) à Dakar où $g = 9,78\\text{ m}\\cdot\\text{s}^{-2}$ ?",
       "corrige_etapes": [
-        "1. Calcul de l'énergie mécanique : $E_m = \\frac{1}{2} k X_m^2$. Avec $X_m = 0{,}05\\text{ m}$, $E_m = \\frac{1}{2} \\times 80 \\times (0{,}05)^2 = 40 \\times 0{,}0025 = 0{,}10\\text{ J}$.",
-        "2. Expression de la vitesse maximale : $E_m = \\frac{1}{2} m v_{max}^2 \\implies v_{max} = \\sqrt{\\frac{2 E_m}{m}} = \\sqrt{\\frac{2 \\times 0{,}10}{0{,}50}} = \\sqrt{0{,}40} \\approx 0{,}632\\text{ m}\\cdot\\text{s}^{-1}$.",
-        "3. Calcul de la vitesse pour $x = 3{,}0\\text{ cm} = 0{,}03\\text{ m}$ par conservation de l'énergie mécanique : $\\frac{1}{2} m v^2 + \\frac{1}{2} k x^2 = E_m \\implies v = \\sqrt{\\frac{2}{m} (E_m - \\frac{1}{2} k x^2)}$.",
-        "4. $E_{pe} = \\frac{1}{2} \\times 80 \\times (0{,}03)^2 = 40 \\times 0{,}0009 = 0{,}036\\text{ J}$.",
-        "5. $v = \\sqrt{\\frac{2 (0{,}10 - 0{,}036)}{0{,}50}} = \\sqrt{\\frac{0{,}128}{0{,}50}} = \\sqrt{0{,}256} = 0{,}506\\text{ m}\\cdot\\text{s}^{-1}$."
+        "$T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}} \\implies \\ell = \\frac{g T_0^2}{4\\pi^2} = \\frac{9,78 \\times 4}{4\\pi^2} = \\frac{9,78}{\\pi^2} \\approx 0,991\\text{ m} = 99,1\\text{ cm}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Étude complète d'un pendule vertical (Session Bac Sénégal)",
-      "enonce": "Un pendule élastique vertical est constitué d'un ressort à spires non jointives, de masse négligeable, de raideur $k$ et d'un solide de masse $m = 100\\text{ g}$. À l'équilibre, le ressort s'allonge de $\\Delta l_0 = 4{,}0\\text{ cm}$. On prend $g = 10\\text{ m}\\cdot\\text{s}^{-2}$. 1. Établir la relation entre $m$, $g$, $k$ et $\\Delta l_0$ à l'équilibre, puis calculer $k$. 2. On tire verticalement vers le bas sur le solide à partir de sa position d'équilibre sur une distance de $2{,}0\\text{ cm}$ et on le libère à $t = 0$. Établir l'équation différentielle du mouvement en choisissant un axe vertical orienté vers le bas dont l'origine coïncide avec la position d'équilibre.",
+      "type": "Application",
+      "titre": "Détermination de $X_m$ et $\\varphi$ avec vitesse initiale non nulle",
+      "enonce": "Un oscillateur ($\\omega_0 = 5\\text{ rad}\\cdot\\text{s}^{-1}$) passe à $t = 0$ par $x_0 = 0$ avec une vitesse $v_0 = +0,20\\text{ m}\\cdot\\text{s}^{-1}$. Déterminer $X_m$, $\\varphi$ et $x(t)$.",
       "corrige_etapes": [
-        "1. À l'équilibre, la somme des forces est nulle : $\\vec{P} + \\vec{F}_{e0} = \\vec{0}$. En projection sur l'axe vertical orienté vers le bas : $mg - k \\Delta l_0 = 0 \\implies k = \\frac{mg}{\\Delta l_0}$.",
-        "2. A.N. : $k = \\frac{0{,}100 \\times 10}{0{,}04} = \\frac{1}{0{,}04} = 25\\text{ N}\\cdot\\text{m}^{-1}$.",
-        "3. Hors équilibre, à une cote $x$, les forces sont le poids $\\vec{P}$ et la force de rappel $\\vec{F} = -k(\\Delta l_0 + x)\\vec{u}$.",
-        "4. Application de la deuxième loi de Newton : $mg - k(\\Delta l_0 + x) = m \\ddot{x}$.",
-        "5. Comme $mg = k \\Delta l_0$, l'équation se simplifie en : $-k x = m \\ddot{x} \\implies \\ddot{x} + \\frac{k}{m} x = 0$."
+        "$x(0) = X_m\\cos\\varphi = 0 \\implies \\varphi = \\pm\\frac{\\pi}{2}$.",
+        "$\\dot{x}(0) = -\\omega_0 X_m\\sin\\varphi = +0,20 > 0 \\implies \\sin\\varphi = -1 \\implies \\varphi = -\\frac{\\pi}{2}$ et $X_m = \\frac{0,20}{5} = 0,04\\text{ m}$.",
+        "Donc $x(t) = 0,04\\cos\\left(5t - \\frac{\\pi}{2}\\right) = 0,04\\sin(5t)$ (en mètres)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Utilisation de la conservation de $E_m$ pour trouver une vitesse",
+      "enonce": "Un pendule élastique ($m = 0,10\\text{ kg}$, $k = 40\\text{ N}\\cdot\\text{m}^{-1}$) oscille avec l’amplitude $X_m = 5\\text{ cm}$. Calculer sa vitesse $v$ lorsqu’il passe par l’abscisse $x = 3\\text{ cm}$.",
+      "corrige_etapes": [
+        "Conservation de $E_m$ : $\\frac{1}{2}mv^2 + \\frac{1}{2}kx^2 = \\frac{1}{2}k X_m^2 \\implies v = \\sqrt{\\frac{k}{m}(X_m^2 - x^2)}$.",
+        "$v = \\sqrt{\\frac{40}{0,10}(0,05^2 - 0,03^2)} = \\sqrt{400 \\times 0,0016} = \\sqrt{0,64} = 0,80\\text{ m}\\cdot\\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Oscillateur élastique sur plan incliné sans frottement (type BAC S1/S2)",
+      "enonce": "Un solide $m$ est accroché à un ressort de raideur $k$ sur un plan incliné d’angle $\\alpha$ sans frottement.\n1) Exprimer l’allongement $\\Delta\\ell_0$ à l’équilibre.\n2) Montrer que l’équation du mouvement autour de l’équilibre est encore $\\ddot{x} + \\frac{k}{m}x = 0$.",
+      "corrige_etapes": [
+        "1) À l’équilibre le long du plan : $mg\\sin\\alpha - k\\Delta\\ell_0 = 0 \\implies \\Delta\\ell_0 = \\frac{mg\\sin\\alpha}{k}$.",
+        "2) En mouvement à l’abscisse $x$ par rapport à l’équilibre : $mg\\sin\\alpha - k(\\Delta\\ell_0 + x) = m\\ddot{x}$. En remplaçant $k\\Delta\\ell_0 = mg\\sin\\alpha$, il reste $-kx = m\\ddot{x} \\iff \\ddot{x} + \\frac{k}{m}x = 0$ (même $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$, indépendante de $\\alpha$ !)."
       ],
       "necessite_schema": true,
-      "description_schema": "Schéma représentant un ressort vertical suspendu à un support fixe, portant une masse m, avec un axe vertical orienté vers le bas Ox dont l'origine O correspond à la position d'équilibre."
+      "description_schema": "Solide accroché à un ressort sur un plan incliné d'angle alpha, repéré par x autour de sa position d'équilibre."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Pendule de torsion (type BAC S1)",
+      "enonce": "Une barre de moment d’inertie $J_\\Delta = 2,0\\times 10^{-3}\\text{ kg}\\cdot\\text{m}^2$ effectue $20$ oscillations en $16\\text{ s}$. Calculer sa période $T_0$ et la constante de torsion $C$ du fil.",
+      "corrige_etapes": [
+        "$T_0 = \\frac{16}{20} = 0,80\\text{ s}$.",
+        "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}} \\implies C = \\frac{4\\pi^2 J_\\Delta}{T_0^2} = \\frac{4\\pi^2 \\times 2,0\\times 10^{-3}}{0,64} \\approx 0,123\\text{ N}\\cdot\\text{m}\\cdot\\text{rad}^{-1}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'expression de la pulsation propre $\\omega_0$ d'un pendule élastique de masse $m$ et de raideur $k$ ?",
-      "options": [
-        "\\sqrt{\\frac{m}{k}}",
-        "\\sqrt{\\frac{k}{m}}",
-        "\\frac{k}{m}",
-        "2\\pi \\sqrt{\\frac{m}{k}}"
-      ],
+      "question": "Si l’on quadruple la masse $m$ d’un pendule élastique, sa période propre $T_0$ est :",
+      "options": ["Quadruplée", "Doublée", "Divisée par $2$", "Inchangée"],
       "correctIndex": 1,
-      "explanation": "La pulsation propre s'exprime par la relation $\\omega_0 = \\sqrt{\\frac{k}{m}}$ en rad/s."
+      "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}} \\implies \\sqrt{4} = 2$."
     },
     {
-      "question": "Comment varie la période propre $T_0$ d'un pendule élastique si on quadruple la masse $m$ du solide accroché ?",
-      "options": [
-        "Elle est divisée par 2",
-        "Elle est multipliée par 2",
-        "Elle est multipliée par 4",
-        "Elle reste inchangée"
-      ],
+      "question": "La période propre $T_0$ d’un pendule élastique dépend-elle de la pesanteur $g$ ?",
+      "options": ["Oui", "Non (elle serait identique sur la Lune !)", "Seulement s’il est vertical", "Oui en $1/\\sqrt{g}$"],
       "correctIndex": 1,
-      "explanation": "Puisque $T_0 = 2\\pi \\sqrt{\\frac{m}{k}}$, multiplier la masse par 4 introduit un facteur $\\sqrt{4} = 2$ sous la racine, ce qui double la période."
+      "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ ne dépend ni de $g$ ni de l’inclinaison du plan !"
     },
     {
-      "question": "À quelle position la vitesse d'un oscillateur élastique libre non amorti est-elle maximale en valeur absolue ?",
-      "options": [
-        "Aux amplitudes maximales ($x = \\pm X_m$)",
-        "À la position d'équilibre ($x = 0$)",
-        "À mi-chemin entre l'équilibre et l'amplitude",
-        "La vitesse est constante partout"
-      ],
+      "question": "Par contre, la période $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ d’un pendule simple sur la Lune ($g_L = g_T / 6$) serait :",
+      "options": ["Inchangée", "Plus grande (multipliée par $\\sqrt{6}$)", "Plus petite", "Nulle"],
       "correctIndex": 1,
-      "explanation": "À la position d'équilibre, l'énergie potentielle élastique est minimale (nulle) et l'énergie cinétique est maximale, ce qui correspond à une vitesse maximale."
+      "explanation": "$T_0$ est inversement proportionnelle à $\\sqrt{g}$, donc plus grande sur la Lune."
     },
     {
-      "question": "Quelle est l'unité légale (SI) de la raideur $k$ d'un ressort ?",
-      "options": [
-        "N.m",
-        "N/m",
-        "kg/s^2",
-        "J/m^2"
-      ],
+      "question": "Dans l’analogie électromécanique, à quelle grandeur électrique correspond la masse $m$ ?",
+      "options": ["La résistance $R$", "L’inductance $L$", "La capacité $C$", "La charge $q$"],
       "correctIndex": 1,
-      "explanation": "La raideur $k$ s'exprime en newtons par mètre ($\\text{N}\\cdot\\text{m}^{-1}$)."
+      "explanation": "La masse $m$ (inertie mécanique) correspond à l’inductance $L$ (inertie électrique)."
     },
     {
-      "question": "Dans un pendule élastique vertical sans frottement, quel est l'effet de l'allongement statique $\\Delta l_0$ sur l'équation différentielle par rapport au cas horizontal ?",
-      "options": [
-        "Il rajoute un terme constant non nul",
-        "Il modifie la valeur de la pulsation propre",
-        "Il se compense exactement avec le poids et l'équation différentielle reste identique",
-        "Il annule la force de rappel"
-      ],
-      "correctIndex": 2,
-      "explanation": "Grâce à la relation d'équilibre $mg = k \\Delta l_0$, le poids et la composante statique du ressort se neutralisent, menant à la même équation différentielle $\\ddot{x} + \\omega_0^2 x = 0$."
+      "question": "Dans l’analogie électromécanique, à quelle grandeur électrique correspond la raideur $k$ ?",
+      "options": ["$C$", "$\\frac{1}{C}$", "$L$", "$R$"],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{2}kx^2 \\leftrightarrow \\frac{1}{2}\\frac{1}{C}q^2$, donc $k \\leftrightarrow \\frac{1}{C}$."
     },
     {
-      "question": "L'énergie mécanique d'un pendule élastique sans frottement est :",
-      "options": [
-        "Toujours nulle",
-        "Proportionnelle au temps",
-        "Constante au cours du temps",
-        "Décroissante exponentiellement"
-      ],
-      "correctIndex": 2,
-      "explanation": "En l'absence de forces non conservatives (frottements), l'énergie mécanique se conserve et reste constante."
+      "question": "Où la vitesse du pendule élastique est-elle MAXIMALE ?",
+      "options": ["Aux extrémités $x = \\pm X_m$", "Au passage par la position d’équilibre $x = 0$", "À $x = X_m / 2$", "Elle est constante"],
+      "correctIndex": 1,
+      "explanation": "À $x = 0$, $E_{pe} = 0$, donc toute l’énergie est cinétique : $v = v_{\\max} = \\omega_0 X_m$."
+    },
+    {
+      "question": "Où l’accélération $|\\ddot{x}|$ est-elle MAXIMALE ?",
+      "options": ["À $x = 0$", "Aux extrémités $x = \\pm X_m$", "Nulle part", "Elle est constante"],
+      "correctIndex": 1,
+      "explanation": "$\\ddot{x} = -\\omega_0^2 x$, donc $|\\ddot{x}|$ est maximale là où $|x|$ est maximale ($a_{\\max} = \\omega_0^2 X_m$)."
+    },
+    {
+      "question": "Quelle est l’énergie potentielle élastique d’un ressort de raideur $k$ comprimé de $x$ ?",
+      "options": ["$-\\frac{1}{2}kx^2$", "$+\\frac{1}{2}kx^2$", "$kx$", "$\\frac{1}{2}k^2 x$"],
+      "correctIndex": 1,
+      "explanation": "$E_{pe} = \\frac{1}{2}kx^2 \\ge 0$ (toujours positive, en allongement comme en compression)."
+    },
+    {
+      "question": "Si on double l’amplitude $X_m$ d’un pendule élastique, son énergie mécanique $E_m$ est :",
+      "options": ["Doublée", "Multipliée par $4$", "Inchangée", "Divisée par $2$"],
+      "correctIndex": 1,
+      "explanation": "$E_m = \\frac{1}{2}k X_m^2$ est proportionnelle au carré de l’amplitude."
+    },
+    {
+      "question": "Si un oscillateur est lâché sans vitesse initiale depuis $x_0 = -X_m < 0$, que vaut la phase $\\varphi$ dans $X_m\\cos(\\omega_0 t + \\varphi)$ ?",
+      "options": ["$0$", "$\\pi$", "$\\frac{\\pi}{2}$", "$-\\frac{\\pi}{2}$"],
+      "correctIndex": 1,
+      "explanation": "$\\cos\\varphi = -1 \\implies \\varphi = \\pi$."
+    },
+    {
+      "question": "Quelle est l’unité SI de la constante de raideur $k$ ?",
+      "options": ["$\\text{N}\\cdot\\text{m}$", "$\\text{N}\\cdot\\text{m}^{-1}$", "$\\text{J}\\cdot\\text{m}$", "$\\text{kg}\\cdot\\text{s}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "$T = k|\\Delta\\ell| \\implies k$ est en $\\text{N}\\cdot\\text{m}^{-1}$."
+    },
+    {
+      "question": "Pour un pendule de torsion, quelle est la période propre $T_0$ ?",
+      "options": ["$2\\pi\\sqrt{\\frac{C}{J_\\Delta}}$", "$2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$", "$2\\pi\\sqrt{J_\\Delta C}$", "$2\\pi\\frac{J_\\Delta}{C}$"],
+      "correctIndex": 1,
+      "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$."
     }
   ],
   "fiche_memo": [
-    "Pulsation propre : $\\omega_0 = \\sqrt{\\frac{k}{m}}$ ($\\text{rad}\\cdot\\text{s}^{-1}$).",
-    "Période propre : $T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi \\sqrt{\\frac{m}{k}}$ ($\\text{s}$).",
-    "Fréquence propre : $N_0 = \\frac{1}{T_0} = \\frac{1}{2\\pi} \\sqrt{\\frac{k}{m}}$ ($\\text{Hz}$).",
-    "Équation différentielle : $\\ddot{x} + \\omega_0^2 x = 0$.",
-    "Solution générale : $x(t) = X_m \\cos(\\omega_0 t + \\varphi)$.",
-    "Conservation de l'énergie mécanique : $E_m = \\frac{1}{2} m \\dot{x}^2 + \\frac{1}{2} k x^2 = \\text{Constante}$.",
-    "Vitesse maximale : $v_{max} = X_m \\omega_0$."
+    "Pendule élastique (horizontal, vertical ou incliné autour de l’équilibre) : $\\ddot{x} + \\frac{k}{m}x = 0$, $\\omega_0 = \\sqrt{\\frac{k}{m}}$, $T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$.",
+    "Solution : $x(t) = X_m\\cos(\\omega_0 t + \\varphi)$, $v_{\\max} = \\omega_0 X_m$, $a_{\\max} = \\omega_0^2 X_m$.",
+    "Énergie mécanique (sans frottement) : $E_m = \\frac{1}{2}m\\dot{x}^2 + \\frac{1}{2}kx^2 = \\frac{1}{2}k X_m^2 = \\frac{1}{2}m v_{\\max}^2 = \\text{cste}$.",
+    "Pendule simple (petits angles) : $\\ddot{\\theta} + \\frac{g}{\\ell}\\theta = 0$, $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$.",
+    "Pendule de torsion : $\\ddot{\\theta} + \\frac{C}{J_\\Delta}\\theta = 0$, $T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$.",
+    "Analogie électromécanique : $x \\leftrightarrow q$, $v \\leftrightarrow i$, $m \\leftrightarrow L$, $k \\leftrightarrow 1/C$, $h \\leftrightarrow R$."
   ],
   "lexique": [
-    {
-      "terme": "Pendule élastique",
-      "definition": "Système mécanique constitué d'un solide attaché à un ressort, capable d'osciller autour de sa position d'équilibre."
-    },
-    {
-      "terme": "Raideur",
-      "definition": "Caractéristique physique d'un ressort traduisant sa résistance à l'allongement ou à la compression."
-    },
-    {
-      "terme": "Élongation",
-      "definition": "Position algébrique d'un oscillateur mesurée par rapport à sa position d'équilibre à un instant donné."
-    },
-    {
-      "terme": "Amplitude",
-      "definition": "Valeur maximale absolue de l'élongation au cours des oscillations."
-    },
-    {
-      "terme": "Période propre",
-      "definition": "Durée d'une oscillation complète du système lorsqu'il est laissé à lui-même sans frottement."
-    },
-    {
-      "terme": "Oscillations libres",
-      "definition": "Oscillations d'un système écarté de sa position d'équilibre puis abandonné à lui-même dans un mouvement non entretenu."
-    }
+    { "terme": "Loi de Hooke", "definition": "Relation linéaire $\\vec{T} = -kx\\vec{i}$ entre la force de rappel d’un ressort et son allongement $x$." },
+    { "terme": "Oscillateur harmonique", "definition": "Système régi par $\\ddot{x} + \\omega_0^2 x = 0$, oscillant sinusoïdalement sans amortissement." },
+    { "terme": "Isochronisme", "definition": "Propriété d’un oscillateur dont la période propre $T_0$ ne dépend pas de l’amplitude des oscillations." },
+    { "terme": "Énergie potentielle élastique", "definition": "Énergie $E_{pe} = \\frac{1}{2}kx^2$ stockée dans un ressort déformé de $x$." },
+    { "terme": "Pendule de torsion", "definition": "Solide oscillant en rotation autour d’un fil exerçant un couple de rappel $-C\\theta$." },
+    { "terme": "Analogie électromécanique", "definition": "Correspondance formelle exacte entre les équations du pendule élastique et du circuit $(R, L, C)$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude dynamique et énergétique des oscillations mécaniques libres d'un pendule élastique horizontal et vertical, établissement de l'équation différentielle et conservation de l'énergie mécanique."
+  "flashcards": [
+    { "tag": "Pendule élastique", "front": "Quelle est la période propre $T_0$ d’un pendule élastique ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ (identique à l’horizontale, à la verticale et sur plan incliné !)." },
+    { "tag": "Pendule simple", "front": "Quelle est la période propre d’un pendule simple aux petits angles ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ (indépendante de $m$)." },
+    { "tag": "Énergie", "front": "Comment calculer $v_{\\max}$ à partir de $X_m$, $k$ et $m$ ?", "back": "$v_{\\max} = \\omega_0 X_m = X_m\\sqrt{\\frac{k}{m}}$ (par $\\frac{1}{2}mv_{\\max}^2 = \\frac{1}{2}k X_m^2$)." },
+    { "tag": "Analogie", "front": "Dans l’analogie RLC / mécanique, à quoi correspondent $m$, $h$ et $k$ ?", "back": "$m \\leftrightarrow L$, $h \\leftrightarrow R$, $k \\leftrightarrow \\frac{1}{C}$." },
+    { "tag": "Vertical", "front": "Pourquoi le poids $mg$ disparaît-il de l’équation du pendule élastique vertical ?", "back": "Parce qu’à l’équilibre $mg = k\\Delta\\ell_0$, donc $mg - k(\\Delta\\ell_0 + x) = -kx$." },
+    { "tag": "Torsion", "front": "Quelle est la période propre d’un pendule de torsion $(J_\\Delta, C)$ ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -3,85 +3,167 @@
   "niveau": "terminale",
   "serie": "L2",
   "matiere": "physique-chimie",
+  "partie": "Partie 7 : Programme spécifique Série L2",
   "numero_chapitre": 25,
   "titre_chapitre": "Production, transport et utilisation de l’énergie électrique",
+  "resume_court": "Production d’électricité par alternateur (centrales thermiques, hydroélectriques comme Manantali, éoliennes comme Taïba Ndiaye et solaires photovoltaïques), transformateurs élévateurs/abaisseurs ($m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1}$), transport en haute tension pour réduire les pertes Joule ($P_J = R\\frac{P^2}{U^2}$), et sécurité électrique domestique (facture Senelec en kWh, disjoncteur, prise de terre).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer le principe de production d’électricité par un alternateur (hydroélectricité, thermique, solaire)",
-    "Justifier le transport de l’électricité sous haute tension grâce aux transformateurs",
-    "Calculer la puissance électrique et les pertes par effet Joule sur une ligne"
+    "Expliquer le principe de production d’électricité par un alternateur (induction électromagnétique) et comparer les filières énergétiques (thermique, hydraulique, éolienne, solaire photovoltaïque).",
+    "Utiliser les relations du transformateur idéal ($\\frac{U_2}{U_1} = \\frac{N_2}{N_1} = \\frac{I_1}{I_2}$) et justifier le transport de l’énergie électrique sous Haute Tension.",
+    "Calculer la puissance transportée, les pertes par effet Joule en ligne ($P_J = R I^2 = R\\frac{P^2}{U^2}$) et le rendement de transport.",
+    "Calculer l’énergie consommée (en $\\text{J}$ et en $\\text{kWh}$), estimer une facture d’électricité et expliquer les règles de sécurité électrique domestique."
   ],
   "prerequis": [
-    "Notions de tension, d'intensité et de puissance en régime alternatif sinusoïdal",
-    "Effet Joule dans un conducteur ohmique",
-    "Loi d'ohm et lois de Kirchhoff"
+    "Tension efficace $U$, intensité efficace $I$, fréquence $f = 50\\text{ Hz}$.",
+    "Puissance électrique ($P = U I$ en continu, $P = U I \\cos\\varphi$ en alternatif) et loi de Joule ($P_J = R I^2$).",
+    "Conversions d’unités ($1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$, $\\text{kV}$, $\\text{MW}$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel élément commun transforme l’énergie mécanique en énergie électrique dans les centrales thermiques, hydroélectriques et éoliennes ?",
+      "options": ["Le transformateur", "L’alternateur", "Le panneau photovoltaïque", "Le disjoncteur"],
+      "correctIndex": 1,
+      "explanation": "L’alternateur (rotor aimanté + stator bobiné) convertit la rotation mécanique d’une turbine en tension alternative."
+    },
+    {
+      "question": "Pourquoi transporte-t-on l’électricité sur de longues distances sous HAUTE TENSION (ex. $225\\text{ kV}$) ?",
+      "options": ["Pour faire tourner les compteurs plus vite", "Pour diminuer l’intensité $I$ et réduire fortement les pertes par effet Joule $R I^2$", "Pour augmenter la résistance des câbles", "Pour éviter d’utiliser des transformateurs"],
+      "correctIndex": 1,
+      "explanation": "À puissance $P$ constante, augmenter $U$ diminue $I = P/U$, ce qui divise les pertes Joule $P_J = R I^2$ par $k^2$ !"
+    },
+    {
+      "question": "Combien de joules vaut $1\\text{ kWh}$ (kilowattheure) ?",
+      "options": ["$1\\,000\\text{ J}$", "$3\\,600\\text{ J}$", "$3,6\\times 10^6\\text{ J}$", "$60\\,000\\text{ J}$"],
+      "correctIndex": 2,
+      "explanation": "$1\\text{ kWh} = 1\\,000\\text{ W} \\times 3\\,600\\text{ s} = 3,6\\times 10^6\\text{ J}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Production d’électricité et mix énergétique au Sénégal",
-      "explication_complete": [
-        "La production d’énergie électrique à grande échelle repose essentiellement sur le phénomène de l'induction électromagnétique, découvert par Michael Faraday. Un alternateur est constitué d'un inducteur (qui crée un champ magnétique tournant) et d'un induit (bobines fixes où naît une force électromotrice induite).",
-        "Au Sénégal, la production est assurée majoritairement par des centrales thermiques fonctionnant aux combustibles fossiles (fioul lourd ou diesel) gérées par la Senelec, ainsi que par des parcs de production d'énergies renouvelables (centrales solaires photovoltaïques et parcs éoliens). Les aménagements hydroélectriques, souvent partagés dans le cadre de l'OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal), contribuent également de manière significative à travers les barrages de Manantali et de Diama.",
-        "Le mix énergétique sénégalais tend à intégrer de plus en plus les énergies renouvelables afin de réduire la dépendance aux hydrocarbures, de diminuer les coûts de production et de respecter les engagements environnementaux internationaux."
+      "titre": "1. Production de l’énergie électrique : sources et alternateurs",
+      "introduction": [
+        "L’électricité est une énergie secondaire qui doit être produite en permanence à partir d’une source primaire (combustible fossile, eau, vent, Soleil). Au Sénégal, le mix énergétique de la Senelec associe centrales thermiques, hydroélectricité (barrage de Manantali sur le fleuve Sénégal), parc éolien de Taïba Ndiaye ($158\\text{ MW}$) et centrales solaires photovoltaïques (Bokhol, Malicounda, Kahone)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe de l'alternateur",
-          "contenu": "La conversion d'énergie mécanique en énergie électrique s'effectue par rotation d'un aimant ou d'un électroaimant (rotor) à l'intérieur de bobines conductrices fixes (stator). La variation du flux magnétique à travers les spires induit une tension alternative sinusoïdale."
+          "numero": "1.1",
+          "titre": "Principe de l’alternateur (induction électromagnétique)",
+          "contenu": [
+            "Un alternateur est composé d’un électroaimant tournant (le ROTOR, entraîné par une turbine) placé devant des bobines fixes de cuivre (le STATOR). La rotation du rotor fait varier le flux magnétique à travers les bobines fixes, ce qui induit une tension alternative sinusoïdale de fréquence $f = 50\\text{ Hz}$ (réseau sénégalais).",
+            "Seule la filière solaire PHOTOVOLTAÏQUE produit directement du courant CONTINU sans aucune pièce mécanique tournante (on utilise ensuite un onduleur pour injecter du courant alternatif $50\\text{ Hz}$ sur le réseau)."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de la fréquence d'un réseau",
-          "contenu": "Un alternateur à $p$ paires de pôles tournant à une fréquence de rotation $n$ (exprimée en tours par seconde) génère une tension alternative de fréquence $f = p \times n$. Pour une fréquence de réseau $f = 50\\text{ Hz}$ et une machine bipolaire ($p = 1$), la vitesse de rotation est $n = 50\\text{ tr/s}$, soit $3000\\text{ tr/min}$."
+          "numero": "1.2",
+          "titre": "Comparaison des principales filières de production",
+          "contenu": [
+            "Chaque filière présente des avantages et des contraintes environnementales :"
+          ],
+          "tableau": {
+            "headers": ["Type de centrale", "Source primaire", "Renouvelable ?", "Impact environnemental"],
+            "rows": [
+              ["Thermique (fioul, gaz, charbon)", "Combustion fossile", "Non", "Émissions de $\\text{CO}_2$ (effet de serre)"],
+              ["Hydroélectrique (ex. Manantali)", "Chute d’eau", "Oui", "Zéro $\\text{CO}_2$ en fonctionnement ; impact barrage"],
+              ["Éolienne (ex. Taïba Ndiaye)", "Vent", "Oui", "Zéro $\\text{CO}_2$ ; production intermittente"],
+              ["Solaire photovoltaïque (ex. Bokhol)", "Rayonnement solaire", "Oui", "Zéro $\\text{CO}_2$ ; production diurne intermittente"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "f = p \\times n",
-        "e(t) = E_{\\max} \\sin(\\omega t + \\varphi)"
       ]
     },
     {
-      "titre": "2. Transport haute tension et transformateurs",
-      "explication_complete": [
-        "L'acheminement de l'énergie électrique depuis les centres de production (souvent éloignés des grands centres urbains de consommation comme Dakar ou Thiès) jusqu'aux consommateurs pose le problème crucial des pertes d'énergie par effet Joule dans les lignes de transport.",
-        "La puissance transportée le long d'une ligne de résistance totale $R_{\\text{ligne}}$ sous une tension efficace $U$ et traversée par un courant d'intensité efficace $I$ est donnée par $P = U \\cdot I \\cdot \\cos(\\varphi)$. Pour une puissance $P$ et un facteur de puissance $\\cos(\\varphi)$ donnés, si l'on augmente la tension $U$, l'intensité $I$ diminue d'autant.",
-        "Les pertes par effet Joule dans la ligne s'expriment par la relation $P_{\\text{pertes}} = R_{\\text{ligne}} \\cdot I^2$. En élevant considérablement la tension (haute tension ou très haute tension) à la sortie des centrales grâce à des transformateurs élévateurs, on réduit drastiquement l'intensité du courant dans les câbles, ce qui minimise les pertes énergétiques sous forme de chaleur.",
-        "À l'approche des zones de consommation, des transformateurs abaisseurs réduisent la tension à des valeurs sécuritaires pour l'industrie et les ménages ($380\\text{ V}$ triphasé ou $220\\text{ V}$ monophasé)."
+      "titre": "2. Transformateurs et transport de l’énergie électrique",
+      "introduction": [
+        "Les centrales sont souvent éloignées des villes (ex. Manantali au Mali vers Dakar). Pour acheminer l’électricité sans perdre la majeure partie de l’énergie en chaleur dans les câbles, on utilise des transformateurs."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Rôle du transformateur parfait",
-          "contenu": "Un transformateur élève ou abaisse la tension alternative sinusoïdale. Pour un transformateur parfait, le rapport des tensions est égal au rapport du nombre de spires : $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} = m$, où $m$ est le rapport de transformation."
+          "numero": "2.1",
+          "titre": "Le transformateur idéal : rapport de transformation $m$",
+          "contenu": [
+            "Un transformateur ne fonctionne qu’en COURANT ALTERNATIF. Il est formé de deux bobines (primaire $N_1$ spires, secondaire $N_2$ spires) enroulées sur un même circuit magnétique feuilleté en fer doux.",
+            "Pour un transformateur idéal (rendement $100\\,\\%$, $P_1 = P_2$) : $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} = m$ (rapport de transformation) et $\\frac{I_2}{I_1} = \\frac{1}{m} = \\frac{N_1}{N_2}$.",
+            "- Si $m > 1$ ($N_2 > N_1$) : transformateur ÉLÉVATEUR de tension (placé en sortie de centrale, ex. $20\\text{ kV} \\to 225\\text{ kV}$).",
+            "- Si $m < 1$ ($N_2 < N_1$) : transformateur ABAISSEUR de tension (postes de quartier, ex. $30\\text{ kV} \\to 220\\text{ V}$)."
+          ],
+          "formules": [
+            "m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1} = \\frac{I_1}{I_2}, \\qquad P_1 = P_2 \\; (\\text{idéal})"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Pertes par effet Joule",
-          "contenu": "L'élévation de la tension n'annule pas les pertes, elle les réduit quadratiquement. Si l'on multiplie la tension par 10, l'intensité est divisée par 10 et les pertes par effet Joule sont divisées par $10^2 = 100$."
+          "numero": "2.2",
+          "titre": "Pertes en ligne par effet Joule et rendement de transport",
+          "contenu": [
+            "Une ligne électrique de résistance totale $R$ transportant une puissance $P$ sous une tension $U$ (avec $\\cos\\varphi \\approx 1$) est parcourue par l’intensité $I = \\frac{P}{U}$.",
+            "La puissance perdue en chaleur par effet Joule vaut $P_J = R I^2 = R\\frac{P^2}{U^2}$ !",
+            "Résultat fondamental : si l’on multiplie la tension $U$ par $10$, l’intensité $I$ est divisée par $10$ et les pertes Joule $P_J$ sont divisées par $10^2 = 100$ ! Le rendement de transport vaut $\\eta = \\frac{P - P_J}{P} = 1 - \\frac{P_J}{P}$."
+          ],
+          "formules": [
+            "I = \\frac{P}{U}, \\qquad P_J = R I^2 = R\\frac{P^2}{U^2}, \\qquad \\eta = \\frac{P_{\\text{reçue}}}{P_{\\text{émise}}} = 1 - \\frac{P_J}{P}"
+          ],
+          "exemple_resolu": {
+            "titre": "Intérêt de la Haute Tension sur une ligne de $100\\text{ km}$ (type BAC L2)",
+            "enonce": "Une centrale fournit $P = 20\\text{ MW}$ à une ville via une ligne de résistance totale $R = 10\\,\\Omega$ ($\\cos\\varphi = 1$). Comparer les pertes Joule $P_J$ et le rendement $\\eta$ si le transport se fait sous $U_1 = 20\\text{ kV}$ puis sous $U_2 = 200\\text{ kV}$.",
+            "etapes": [
+              "1) Sous $U_1 = 20\\text{ kV} = 2\\times 10^4\\text{ V}$ : $I_1 = \\frac{20\\times 10^6}{2\\times 10^4} = 1\\,000\\text{ A}$. Pertes : $P_{J1} = 10 \\times (10^3)^2 = 10\\text{ MW}$ ! Rendement catastrophique : $\\eta_1 = \\frac{20 - 10}{20} = 50\\,\\%$.",
+              "2) Sous $U_2 = 200\\text{ kV} = 2\\times 10^5\\text{ V}$ ($10\\times$ plus élevée) : $I_2 = 100\\text{ A}$. Pertes : $P_{J2} = 10 \\times 100^2 = 10^5\\text{ W} = 0,10\\text{ MW}$ ($100\\times$ moins !).",
+              "Rendement : $\\eta_2 = \\frac{20 - 0,10}{20} = 99,5\\,\\%$ !"
+            ],
+            "verification": "Multiplier $U$ par $10$ a bien divisé les pertes par $100$ ($10\\text{ MW} \\to 0,1\\text{ MW}$)."
+          }
         }
-      ],
-      "formules": [
-        "P_{\\text{pertes}} = R_{\\text{ligne}} I^2",
-        "m = \\frac{U_2}{U_1} = \\frac{N_2}{N_1} \\approx \\frac{I_1}{I_2}"
       ]
     },
     {
-      "titre": "3. Puissance et bilan énergétique dans une installation",
-      "explication_complete": [
-        "Dans une installation domestique ou industrielle, la gestion de l'énergie électrique nécessite le calcul de la puissance active $P$, réactive $Q$ et apparente $S$. Le facteur de puissance $\\cos(\\varphi) = \\frac{P}{S}$ traduit le déphasage entre la tension et l'intensité.",
-        "Une mauvaise maîtrise du facteur de puissance entraîne des surintensités dans les installations, augmentant les pertes dans les câbles internes et nécessitant une facturation plus lourde par le fournisseur d'électricité."
+      "titre": "3. Utilisation domestique et facture d’électricité",
+      "introduction": [
+        "À l’arrivée chez l’usager au Sénégal, la tension du secteur (Senelec) est une tension alternative sinusoïdale de valeur efficace $U = 220\\text{ V}$ (à $230\\text{ V}$) et de fréquence $f = 50\\text{ Hz}$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Calcul du coût de l'énergie",
-          "contenu": "L'énergie électrique consommée $E$ se calcule par le produit de la puissance active $P$ par la durée d'utilisation $t$ : $E = P \\cdot t$. L'énergie s'exprime en kilowattheures (kWh) lorsque la puissance est en kilowatts (kW) et le temps en heures (h)."
+          "numero": "3.1",
+          "titre": "Énergie consommée, kilowattheure et compteur Woyofal",
+          "contenu": [
+            "L’énergie électrique consommée par un appareil de puissance $P$ pendant une durée $t$ vaut $E = P \\cdot t$. En unités SI : $P$ en watts ($\text{W}$), $t$ en secondes ($\text{s}$), $E$ en joules ($\text{J}$).",
+            "Pour la facturation domestique (compteur Senelec / Woyofal), on utilise le kilowattheure ($\\text{kWh}$) : $E(\\text{kWh}) = P(\\text{kW}) \\times t(\\text{h})$, avec $1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$."
+          ],
+          "formules": [
+            "E = P \\cdot t, \\qquad 1\\text{ kWh} = 3,6\\times 10^6\\text{ J}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Branchement en dérivation et économies d’énergie",
+          "contenu": [
+            "Tous les appareils domestiques sont branchés en DÉRIVATION (parallèle) afin qu’ils reçoivent tous $220\\text{ V}$ et fonctionnent indépendamment les uns des autres. Les puissances s’additionnent : $P_{\\text{tot}} = \\sum P_i$ et $I_{\\text{tot}} = \\sum I_i$.",
+            "Pour réduire sa facture : remplacer les lampes à incandescence ($60\\text{ W}$) par des ampoules LED ($7\\text{ W}$, près de $9\\times$ moins énergivores !), éviter les appareils en veille et régler les climatiseurs à $25\\,^\\circ\\text{C}$."
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Dangers du courant électrique et dispositifs de protection",
+      "introduction": [
+        "Au-delà de $24\\text{ V}$ en milieu humide ($50\\text{ V}$ en milieu sec), le courant alternatif est potentiellement mortel pour l’être humain (risque de fibrillation cardiaque dès $30\\text{ mA}$)."
       ],
-      "formules": [
-        "P = U I \\cos(\\varphi)",
-        "E = P \\cdot t"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Les trois fils du secteur et les dispositifs de sécurité",
+          "contenu": [
+            "Une prise domestique comporte $3$ bornes : la PHASE (fil rouge/marron, potentiel $220\\text{ V}$ par rapport à la terre — DANGEREUX !), le NEUTRE (fil bleu, potentiel $\\approx 0\\text{ V}$) et la TERRE (fil vert/jaune).",
+            "- Fusible et disjoncteur magnétothermique : protègent l’INSTALLATION contre les surintensités et les courts-circuits (risque d’incendie).",
+            "- Disjoncteur DIFFÉRENTIEL ($30\\text{ mA}$) + PRISE DE TERRE : protègent les PERSONNES contre l’électrocution en coupant instantanément le courant dès qu’une fuite dépasse $30\\text{ mA}$ vers la terre."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Règles élémentaires de sécurité",
+          "contenu": [
+            "Ne jamais manipuler un appareil électrique les mains mouillées ou pieds nus sur un sol humide (la résistance du corps humain chute de $5\\,000\\,\\Omega$ à moins de $1\\,000\\,\\Omega$), ne jamais surcharger une multiprise, et toujours couper le disjoncteur général avant toute intervention."
+          ]
+        }
       ]
     }
   ],
@@ -89,158 +171,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul des pertes en ligne",
-      "enonce": "Une centrale thermique située près de Cap des Biches transporte une puissance électrique $P = 50\\text{ MW}$ sous une tension $U = 225\\text{ kV}$ à destination d'un poste de transformation à Dakar. La résistance totale des câbles de la ligne est $R = 15\\;\\Omega$. On suppose $\\cos(\\varphi) = 1$. Calculer l'intensité du courant dans la ligne, puis la puissance perdue par effet Joule.",
+      "titre": "Transformateur abaisseur d’un chargeur",
+      "enonce": "Un transformateur idéal possède $N_1 = 2\\,200$ spires au primaire ($U_1 = 220\\text{ V}$) et $N_2 = 120$ spires au secondaire. Calculer le rapport $m$, la tension $U_2$ et l’intensité $I_1$ si le secondaire débite $I_2 = 2,2\\text{ A}$.",
       "corrige_etapes": [
-        "1. Expression de la puissance transportée : $P = U \\cdot I$.",
-        "2. Calcul de l'intensité $I$ : $I = \\frac{P}{U} = \\frac{50 \\times 10^6}{225 \\times 10^3} \\approx 222,22\\text{ A}$.",
-        "3. Calcul des pertes par effet Joule : $P_{\\text{pertes}} = R \\cdot I^2 = 15 \\times (222,22)^2 \\approx 740\\ 740,7\\text{ W}$, soit environ $740,7\\text{ kW}$."
+        "$m = \\frac{120}{2\\,200} = \\frac{6}{110} \\approx 0,0545 < 1$ (abaisseur). $U_2 = m U_1 = 12\\text{ V}$.",
+        "$I_1 = m I_2 = \\frac{12}{220} \\times 2,2 = 0,12\\text{ A}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Impact d'un changement de tension",
-      "enonce": "Reprenant les données de l'exercice 1 ($P = 50\\text{ MW}$, $R = 15\\;\\Omega$, $\\cos(\\varphi) = 1$), on envisage de transporter cette même puissance sous une tension de $63\\text{ kV}$ au lieu de $225\\text{ kV}$. 1. Calculer la nouvelle intensité du courant. 2. Calculer les nouvelles pertes par effet Joule et comparer avec le cas précédent.",
+      "type": "Application",
+      "titre": "Calcul d’une facture Woyofal (Senelec)",
+      "enonce": "Un foyer utilise chaque jour : $4$ ampoules LED de $10\\text{ W}$ pendant $5\\text{ h}$, un réfrigérateur de $150\\text{ W}$ pendant $10\\text{ h}$ et un téléviseur de $100\\text{ W}$ pendant $4\\text{ h}$. Calculer l’énergie consommée en $30\\text{ jours}$ (en $\\text{kWh}$) et son coût à $110\\text{ FCFA/kWh}$.",
       "corrige_etapes": [
-        "1. Nouvelle intensité : $I' = \\frac{50 \\times 10^6}{63 \\times 10^3} \\approx 793,65\\text{ A}$.",
-        "2. Nouvelles pertes : $P'_{\\text{pertes}} = R \\cdot (I')^2 = 15 \\times (793,65)^2 \\approx 9\\ 447\\ 515\\text{ W}$, soit environ $9,45\\text{ MW}$.",
-        "3. Comparaison : Les pertes sont multipliées par un facteur $\\left(\\frac{225}{63}\\right)^2 \\approx 12,75$, ce qui rend le transport à $63\\text{ kV}$ économiquement et techniquement non viable pour une telle puissance."
+        "Énergie quotidienne : $E_j = 4(0,010)(5) + 0,150(10) + 0,100(4) = 0,20 + 1,50 + 0,40 = 2,10\\text{ kWh/jour}$.",
+        "Sur $30\\text{ jours}$ : $E = 30 \\times 2,10 = 63\\text{ kWh}$. Coût : $63 \\times 110 = 6\\,930\\text{ FCFA}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Étude d'un transformateur élévateur et de son réseau",
-      "enonce": "Un alternateur délivre une tension alternative sinusoïdale de valeur efficace $U_1 = 20\\text{ kV}$ et de fréquence $f = 50\\text{ Hz}$. Un transformateur parfait élève cette tension à $U_2 = 225\\text{ kV}$. Le primaire comporte $N_1 = 500$ spires. 1. Calculer le rapport de transformation $m$. 2. Déterminer le nombre de spires $N_2$ du secondaire. 3. Le transformateur alimente un réseau transmettant une puissance de $100\\text{ MW}$ avec un facteur de puissance $\\cos(\\varphi) = 0,85$. Calculer l'intensité du courant $I_2$ dans la ligne secondaire.",
+      "type": "Application",
+      "titre": "Puissance souscrite et déclenchement du disjoncteur",
+      "enonce": "Un appartement sous $220\\text{ V}$ possède un disjoncteur réglé à $I_{\\max} = 15\\text{ A}$. Peut-on faire fonctionner en même temps un fer à repasser ($1\\,500\\text{ W}$), un climatiseur ($1\\,200\\text{ W}$) et une bouilloire ($1\\,000\\text{ W}$) ?",
       "corrige_etapes": [
-        "1. Rapport de transformation : $m = \\frac{U_2}{U_1} = \\frac{225}{20} = 11,25$.",
-        "2. Nombre de spires au secondaire : $N_2 = m \\cdot N_1 = 11,25 \\times 500 = 5625$ spires.",
-        "3. Intensité $I_2$ dans la ligne : $P = U_2 \\cdot I_2 \\cdot \\cos(\\varphi) \\implies I_2 = \\frac{P}{U_2 \\cdot \\cos(\\varphi)} = \\frac{100 \\times 10^6}{225 \\times 10^3 \\times 0,85} \\approx 522,94\\text{ A}$."
+        "Puissance maximale autorisée : $P_{\\max} = U I_{\\max} = 220 \\times 15 = 3\\,300\\text{ W}$.",
+        "Puissance totale demandée : $1\\,500 + 1\\,200 + 1\\,000 = 3\\,700\\text{ W} > 3\\,300\\text{ W}$ : le disjoncteur va sauter !"
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'un transformateur monophasé idéal raccordé à un alternateur d'un côté et à une ligne de transport de l'autre."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Facture d'électricité et consommation",
-      "enonce": "Dans un atelier de menuiserie à Thiès, un moteur électrique consomme une puissance active moyenne de $4,5\\text{ kW}$ avec un facteur de puissance $\\cos(\\varphi) = 0,80$ sous une tension de $380\\text{ V}$. L'atelier fonctionne 8 heures par jour pendant 30 jours. 1. Calculer l'énergie électrique consommée en kWh. 2. Sachant que le kWh est facturé à $110\\text{ FCFA}$, calculer le montant total de la facture pour ce mois.",
+      "type": "Approfondissement",
+      "titre": "Rendement d’une ligne haute tension",
+      "enonce": "Une ligne de résistance $R = 8\\,\\Omega$ transporte $P = 10\\text{ MW}$ sous $U = 100\\text{ kV}$ ($\\cos\\varphi = 1$). Calculer $I$, les pertes Joule $P_J$ et le rendement $\\eta$.",
       "corrige_etapes": [
-        "1. Durée totale de fonctionnement : $t = 8 \\times 30 = 240\\text{ h}$.",
-        "2. Énergie consommée : $E = P \\cdot t = 4,5\\text{ kW} \\times 240\\text{ h} = 1080\\text{ kWh}$.",
-        "3. Montant de la facture : $M = 1080 \\times 110 = 118\\ 800\\text{ FCFA}$."
+        "$I = \\frac{10\\times 10^6}{100\\times 10^3} = 100\\text{ A}$.",
+        "$P_J = R I^2 = 8 \\times 10^4 = 80\\text{ kW} = 0,08\\text{ MW}$.",
+        "$\\eta = \\frac{10 - 0,08}{10} = 0,992 = 99,2\\,\\%$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Centrale solaire photovoltaïque au Sénégal (type BAC L2)",
+      "enonce": "Une centrale solaire reçoit un éclairement moyen de $800\\text{ W}\\cdot\\text{m}^{-2}$ sur une surface totale $S = 20\\,000\\text{ m}^2$ avec un rendement de conversion $\\eta = 15\\,\\%$. Calculer la puissance électrique produite (en $\\text{MW}$) et l’énergie produite en $6\\text{ h}$ d’ensoleillement (en $\\text{MWh}$).",
+      "corrige_etapes": [
+        "Puissance solaire reçue : $P_{\\text{sol}} = 800 \\times 20\\,000 = 16\\times 10^6\\text{ W} = 16\\text{ MW}$.",
+        "Puissance électrique : $P_{\\text{él}} = 0,15 \\times 16 = 2,4\\text{ MW}$.",
+        "Énergie en $6\\text{ h}$ : $E = 2,4 \\times 6 = 14,4\\text{ MWh}$ ($14\\,400\\text{ kWh}$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Électrisation et loi d’Ohm sur le corps humain (type BAC L2)",
+      "enonce": "Une personne pieds nus sur un sol humide ($R_{\\text{corps}} = 1\\,100\\,\\Omega$) touche accidentellement la phase ($220\\text{ V}$). Calculer l’intensité $I$ qui la traverse et expliquer pourquoi un disjoncteur différentiel $30\\text{ mA}$ lui sauve la vie.",
+      "corrige_etapes": [
+        "$I = \\frac{U}{R} = \\frac{220}{1\\,100} = 0,20\\text{ A} = 200\\text{ mA}$ (largement au-dessus du seuil mortel de $30\\text{–}50\\text{ mA}$ !).",
+        "Le disjoncteur différentiel détecte la fuite vers la terre dès $30\\text{ mA}$ et ouvre le circuit en moins de $30\\text{ ms}$, évitant l’électrocution."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principe physique fondamental sur lequel repose la production d'électricité par un alternateur ?",
-      "options": [
-        "L'effet Joule",
-        "L'induction électromagnétique",
-        "L'effet photoélectrique",
-        "L'effet thermoelectric"
-      ],
+      "question": "Un transformateur fonctionne-t-il avec un courant CONTINU ?",
+      "options": ["Oui", "Non, uniquement en courant ALTERNATIF (variation de flux magnétique)", "Seulement si $N_2 > N_1$", "Seulement en haute tension"],
       "correctIndex": 1,
-      "explanation": "L'alternateur convertit l'énergie mécanique en énergie électrique grâce au phénomène d'induction électromagnétique découvert par Faraday."
+      "explanation": "Sans variation de flux ($\\frac{d\\Phi}{dt} = 0$), aucune tension n’est induite au secondaire."
     },
     {
-      "question": "Pourquoi transporte-t-on l'électricité sous haute tension ?",
-      "options": [
-        "Pour augmenter la vitesse des électrons dans les câbles",
-        "Pour réduire l'intensité du courant et ainsi minimiser les pertes par effet Joule",
-        "Pour simplifier la fabrication des pylônes électriques",
-        "Pour éliminer complètement la résistance des conducteurs"
-      ],
+      "question": "Si l’on multiplie la tension de transport $U$ par $5$ (à puissance $P$ constante), les pertes Joule $P_J$ sont :",
+      "options": ["Divisées par $5$", "Divisées par $25$", "Multipliées par $5$", "Inchangées"],
       "correctIndex": 1,
-      "explanation": "Élever la tension permet de baisser l'intensité du courant pour une même puissance transportée, ce qui réduit considérablement les pertes par effet Joule ($P = R I^2$)."
+      "explanation": "$P_J = R\\frac{P^2}{U^2}$ est inversement proportionnelle à $U^2$ ($5^2 = 25$)."
     },
     {
-      "question": "Qu'est-ce qu'un transformateur parfait élévateur ?",
-      "options": [
-        "Un dispositif qui augmente la tension et diminue l'intensité sans pertes de puissance",
-        "Un dispositif qui augmente à la fois la tension et la puissance",
-        "Un dispositif fonctionnant uniquement en courant continu",
-        "Un appareil qui transforme l'énergie thermique en énergie électrique"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le transformateur parfait conserve la puissance ($P_1 = P_2$) tout en modifiant les valeurs efficaces de la tension et de l'intensité."
+      "question": "Quelle est la fréquence du réseau électrique domestique au Sénégal (Senelec) ?",
+      "options": ["$60\\text{ Hz}$", "$50\\text{ Hz}$", "$220\\text{ Hz}$", "$100\\text{ Hz}$"],
+      "correctIndex": 1,
+      "explanation": "Le réseau sénégalais est en $220\\text{–}230\\text{ V}$ et $50\\text{ Hz}$."
     },
     {
-      "question": "Quelle est l'unité légale des pertes par effet Joule dans une ligne électrique ?",
-      "options": [
-        "Le Volt (V)",
-        "L'Ampère (A)",
-        "Le Watt (W)",
-        "Le Joule par seconde au carré ($\\text{J}/\\text{s}^2$)"
-      ],
+      "question": "Quel dispositif protège spécifiquement les PERSONNES contre l’électrocution par défaut d’isolement ?",
+      "options": ["Le fusible seul", "Le disjoncteur différentiel $30\\text{ mA}$ associé à la prise de terre", "Le compteur", "L’interrupteur"],
+      "correctIndex": 1,
+      "explanation": "Le différentiel compare $I_{\\text{phase}}$ et $I_{\\text{neutre}}$ et coupe dès qu’une fuite $\\ge 30\\text{ mA}$ passe vers la terre."
+    },
+    {
+      "question": "Un transformateur ayant $N_1 = 500$ spires et $N_2 = 2\\,500$ spires est :",
+      "options": ["Abaisseur ($m = 0,2$)", "Élévateur de tension ($m = 5$)", "Un alternateur", "Un moteur"],
+      "correctIndex": 1,
+      "explanation": "$m = \\frac{N_2}{N_1} = 5 > 1$ : il multiplie la tension par $5$."
+    },
+    {
+      "question": "Quelle filière produit de l’électricité SANS alternateur ?",
+      "options": ["Hydraulique", "Éolienne", "Solaire photovoltaïque", "Thermique à gaz"],
       "correctIndex": 2,
-      "explanation": "Les pertes par effet Joule représentent une puissance thermique dissipée, elles s'expriment donc en Watts (W)."
+      "explanation": "Les panneaux photovoltaïques convertissent directement la lumière en courant continu."
     },
     {
-      "question": "Si la tension de transport est multipliée par 4, que deviennent les pertes par effet Joule pour une puissance transportée identique ?",
-      "options": [
-        "Elles sont divisées par 4",
-        "Elles sont multipliées par 4",
-        "Elles sont divisées par 16",
-        "Elles restent inchangées"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les pertes varient en $I^2$. Si la tension est multipliée par 4, l'intensité est divisée par 4, et les pertes sont divisées par $4^2 = 16$."
-    },
-    {
-      "question": "Au Sénégal, quel organisme gère principalement la production, le transport et la distribution de l'électricité ?",
-      "options": [
-        "La Senelec",
-        "L'OMVS",
-        "La Sones",
-        "L'Aser"
-      ],
+      "question": "Quelle énergie consomme un fer à repasser de $2\\,000\\text{ W}$ fonctionnant pendant $30\\text{ minutes}$ ?",
+      "options": ["$1\\text{ kWh}$", "$2\\text{ kWh}$", "$60\\text{ kWh}$", "$0,5\\text{ kWh}$"],
       "correctIndex": 0,
-      "explanation": "La Société Nationale d'Électricité du Sénégal (Senelec) est l'acteur central du secteur électrique national."
+      "explanation": "$2\\text{ kW} \\times 0,5\\text{ h} = 1\\text{ kWh}$."
+    },
+    {
+      "question": "Comment sont branchés les appareils électroménagers dans une maison ?",
+      "options": ["En série", "En dérivation (parallèle)", "En cascade", "En triangle"],
+      "correctIndex": 1,
+      "explanation": "En dérivation, chaque appareil reçoit $220\\text{ V}$ et fonctionne indépendamment."
+    },
+    {
+      "question": "Quel fil d’une prise domestique est au potentiel dangereux de $220\\text{ V}$ par rapport au sol ?",
+      "options": ["Le neutre (bleu)", "La phase (rouge/marron)", "La terre (vert/jaune)", "Aucun"],
+      "correctIndex": 1,
+      "explanation": "Seul le fil de phase est à $220\\text{ V}$ par rapport à la terre."
+    },
+    {
+      "question": "Dans un transformateur idéal élévateur ($U_2 > U_1$), comment varie l’intensité $I_2$ par rapport à $I_1$ ?",
+      "options": ["$I_2 > I_1$", "$I_2 < I_1$ (car $U_1 I_1 = U_2 I_2$)", "$I_2 = I_1$", "$I_2 = 0$"],
+      "correctIndex": 1,
+      "explanation": "Par conservation de la puissance, élever la tension diminue proportionnellement l’intensité."
+    },
+    {
+      "question": "Quel est le rôle principal d’un fusible ?",
+      "options": ["Protéger les personnes à $30\\text{ mA}$", "Protéger le circuit contre les surintensités et les incendies", "Élever la tension", "Mesurer les kWh"],
+      "correctIndex": 1,
+      "explanation": "Le fusible fond si $I$ dépasse son calibre, protégeant les câbles contre l’échauffement."
+    },
+    {
+      "question": "Quelle est la puissance maximale d’une installation $220\\text{ V}$ protégée par un disjoncteur $10\\text{ A}$ ?",
+      "options": ["$22\\text{ W}$", "$2\\,200\\text{ W}$", "$220\\text{ W}$", "$22\\,000\\text{ W}$"],
+      "correctIndex": 1,
+      "explanation": "$P_{\\max} = U I_{\\max} = 220 \\times 10 = 2\\,200\\text{ W}$."
     }
   ],
   "fiche_memo": [
-    "Un alternateur produit de l'électricité par induction électromagnétique grâce à la rotation d'un rotor magnétique devant un stator bobiné.",
-    "Le transport de l'électricité sur de grandes distances s'effectue sous haute et très haute tension pour limiter les pertes énergétiques.",
-    "Les pertes par effet Joule dans une ligne de résistance $R$ parcourue par un courant $I$ valent $P_{\\text{pertes}} = R \\cdot I^2$.",
-    "Le transformateur ne fonctionne qu'en régime alternatif sinusoïdal et permet de modifier les valeurs de tension selon le rapport $m = \\frac{U_2}{U_1} = \\frac{N_2}{N_1}$.",
-    "Pour un transformateur parfait, la puissance transmise au secondaire est égale à la puissance absorbée au primaire : $P_1 = P_2$.",
-    "L'énergie électrique consommée se calcule par la relation $E = P \\cdot t$ et s'exprime généralement en kilowattheures (kWh)."
+    "Alternateur : convertit énergie mécanique (turbine thermique, hydraulique, éolienne) $\\to$ électricité alternative $50\\text{ Hz}$. Photovoltaïque : lumière $\\to$ courant continu.",
+    "Transformateur idéal (alternatif seul) : $m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1} = \\frac{I_1}{I_2}$ ($m > 1$ élévateur, $m < 1$ abaisseur).",
+    "Transport Haute Tension : $I = \\frac{P}{U}$, pertes Joule $P_J = R I^2 = R\\frac{P^2}{U^2}$, rendement $\\eta = 1 - \\frac{P_J}{P}$.",
+    "Facturation domestique : $E = P \\cdot t$, $1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$. Appareils branchés en dérivation sous $220\\text{ V}$.",
+    "Sécurité : Phase ($220\\text{ V}$), Neutre ($0\\text{ V}$), Terre ; fusible/disjoncteur protègent les biens ; différentiel $30\\text{ mA}$ + terre protègent les personnes.",
+    "Économies d’énergie : lampes LED, suppression des veilles, énergie solaire renouvelable."
   ],
   "lexique": [
-    {
-      "terme": "Alternateur",
-      "definition": "Machine synchrone convertissant l'énergie mécanique de rotation en énergie électrique alternative."
-    },
-    {
-      "terme": "Induction électromagnétique",
-      "definition": "Phénomène physique par lequel une force électromotrice est induite dans un circuit électrique soumis à un flux magnétique variable."
-    },
-    {
-      "terme": "Effet Joule",
-      "definition": "Dégagement de chaleur provoqué par le passage d'un courant électrique à travers un conducteur muni d'une résistance."
-    },
-    {
-      "terme": "Transformateur",
-      "definition": "Appareil statique à induction magnétique destiné à modifier les valeurs de tension et d'intensité d'un courant alternatif."
-    },
-    {
-      "terme": "Facteur de puissance",
-      "definition": "Rapport de la puissance active sur la puissance apparente, noté $\\cos(\\varphi)$."
-    },
-    {
-      "terme": "Mix énergétique",
-      "definition": "Répartition des différentes sources d'énergie primaire utilisées pour satisfaire la demande d'électricité d'une région ou d'un pays."
-    }
+    { "terme": "Alternateur", "definition": "Machine électromagnétique (rotor + stator) produisant une tension alternative sinusoïdale." },
+    { "terme": "Transformateur", "definition": "Appareil statique modifiant la valeur efficace d’une tension alternative sans changer sa fréquence." },
+    { "terme": "Pertes en ligne (effet Joule)", "definition": "Énergie dissipée en chaleur dans les câbles de transport : $P_J = R I^2 = R\\frac{P^2}{U^2}$." },
+    { "terme": "Kilowattheure (kWh)", "definition": "Unité usuelle d’énergie électrique valant $3,6\\times 10^6\\text{ J}$." },
+    { "terme": "Disjoncteur différentiel", "definition": "Dispositif de sécurité coupant le courant dès qu’une fuite vers la terre dépasse $30\\text{ mA}$." },
+    { "terme": "Onduleur", "definition": "Convertisseur transformant le courant continu (panneaux solaires) en courant alternatif $50\\text{ Hz}$." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de la production d'électricité par alternateur, des principes de transport haute tension et de la minimisation des pertes par effet Joule à l'aide des transformateurs."
+  "flashcards": [
+    { "tag": "Haute Tension", "front": "Pourquoi transporter l’électricité en Haute Tension ($225\\text{ kV}$) ?", "back": "Parce que $P_J = R\\frac{P^2}{U^2}$ : multiplier $U$ par $10$ divise les pertes Joule par $100$ !" },
+    { "tag": "Transformateur", "front": "Quelles sont les relations d’un transformateur idéal ?", "back": "$m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1} = \\frac{I_1}{I_2}$ (ne fonctionne qu’en alternatif !)." },
+    { "tag": "Conversion", "front": "Combien de joules vaut $1\\text{ kWh}$ ?", "back": "$1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$." },
+    { "tag": "Sécurité", "front": "Quelle est la différence entre un fusible et un disjoncteur différentiel $30\\text{ mA}$ ?", "back": "Le fusible protège l’installation contre les surintensités/incendies ; le différentiel + terre protègent les PERSONNES contre l’électrocution." },
+    { "tag": "Photovoltaïque", "front": "Quelle particularité distingue le solaire photovoltaïque des autres centrales ?", "back": "Il produit directement du courant continu sans turbine ni alternateur." },
+    { "tag": "Secteur", "front": "Quels sont les $3$ fils d’une prise domestique ?", "back": "Phase (rouge/marron, $220\\text{ V}$), Neutre (bleu, $0\\text{ V}$) et Terre (vert/jaune)." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

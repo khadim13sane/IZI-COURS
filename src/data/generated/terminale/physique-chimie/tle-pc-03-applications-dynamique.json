@@ -1,98 +1,181 @@
 {
   "id": "tle-pc-03-applications-dynamique",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 1 : Mécanique",
   "numero_chapitre": 3,
   "titre_chapitre": "Applications des bases de la dynamique",
+  "resume_court": "Applications majeures du TCI au Baccalauréat S1/S2 : mouvement sur plan incliné (avec/sans frottements), chute libre parabolique d’un projectile dans le champ de pesanteur uniforme (équations horaires, trajectoire, flèche, portée), mouvement d’une particule chargée dans $\\vec{E}$ uniforme et pendule conique.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Determiner l'acceleration et la reaction du support sur un plan incline avec ou sans frottements",
-    "Etablir les equations horaires, l'equation de la trajectoire, la fleche et la portee d'un projectile",
-    "Etudier la tension du fil d'un pendule simple ou conique"
+    "Déterminer l’accélération et la réaction du support d’un solide glissant sur un plan incliné d’angle $\\alpha$, avec ou sans frottements.",
+    "Établir les équations horaires, l’équation de la trajectoire parabolique, la flèche (altitude maximale) et la portée d’un projectile dans $\\vec{g}$ uniforme.",
+    "Transposer l’étude parabolique à une particule chargée $q$ dans un champ électrostatique uniforme $\\vec{E}$ (déviation électrique).",
+    "Étudier le mouvement circulaire uniforme d’un pendule conique (tension du fil, angle d’inclinaison et vitesse angulaire critique)."
   ],
   "prerequis": [
-    "Lois de Newton et application au centre d'inertie",
-    "Cinematique du point materiel (vecteur position, vitesse, acceleration)",
-    "Calcul vectoriel et trigonometrie de base"
+    "Cinématique du point : MRUV, MCU et repère de Frenet (Chapitre 1).",
+    "Théorème du centre d’inertie (TCI) et méthode des projections (Chapitre 2).",
+    "Trigonométrie ($\u005csin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Sur un plan incliné d’angle $\\alpha$ par rapport à l’horizontale, quelle est la composante du poids $\\vec{P}$ parallèle à la ligne de plus grande pente ?",
+      "options": ["$mg\\cos\\alpha$", "$mg\\sin\\alpha$", "$mg\\tan\\alpha$", "$\\frac{mg}{\\sin\\alpha}$"],
+      "correctIndex": 1,
+      "explanation": "Lorsque $\\alpha = 0$ (plan horizontal), la composante le long du plan est nulle : c’est donc bien $mg\\sin\\alpha$ (et $mg\\cos\\alpha$ selon la normale)."
+    },
+    {
+      "question": "Pour un projectile en chute libre (sans frottement de l’air), que vaut son vecteur accélération $\\vec{a}$ ?",
+      "options": ["$\\vec{a} = \\vec{0}$", "$\\vec{a} = \\vec{g}$ (constant)", "$\\vec{a} = m\\vec{g}$", "$\\vec{a}$ dépend de la masse $m$"],
+      "correctIndex": 1,
+      "explanation": "$m\\vec{a} = m\\vec{g} \\implies \\vec{a} = \\vec{g}$, indépendant de la masse $m$."
+    },
+    {
+      "question": "Au sommet $S$ de la trajectoire parabolique d’un projectile, quelle composante de la vitesse s’annule ?",
+      "options": ["$v_x = 0$", "$v_y = 0$", "$v_x = v_y = 0$", "Aucune"],
+      "correctIndex": 1,
+      "explanation": "Au sommet, la tangente est horizontale : $v_y = 0$, mais $v_x = v_0\\cos\\alpha \\neq 0$ !"
+    }
   ],
   "sections": [
     {
-      "titre": "1. Mouvement d'un solide sur un plan incline",
-      "explication_complete": [
-        "L'etude du mouvement d'un solide sur un plan incline constitue l'une des applications directes de la deuxieme loi de Newton (theoreme du centre d'inertie). Le systeme etudie est generalement un solide modelise par un point materiel de masse $m$, se deplacant sur un plan incline d'un angle $\\alpha$ par rapport a l'horizontale.",
-        "Le repere d'etude est choisi de maniere judicieuse : l'axe $(Ox)$ est pris selon la ligne de plus grande pente du plan incline, dirige vers le bas ou vers le haut selon le sens du mouvement, et l'axe $(Oy)$ est perpendiculaire au plan, dirige vers l'exterieur. Les forces exercees sur le systeme sont le poids $\\vec{P} = m\\vec{g}$, la reaction du support $\\vec{R}$ et eventuellement une force de frottement $\\vec{f}$ colineaire au vecteur vitesse et de sens contraire.",
-        "En l'absence de frottements, la reaction $\\vec{R}$ est strictement perpendiculaire au plan incline ($\\vec{R} = \\vec{N}$). En presence de frottements, la reaction se decompose en une composante normale $\\vec{N}$ et une composante tangentielle $\\vec{f}$ liees par le coefficient de frottement dynamique."
+      "titre": "1. Mouvement sur un plan incliné (avec ou sans frottements)",
+      "introduction": [
+        "L’étude d’un solide glissant sur un plan incliné d’angle $\\alpha$ par rapport à l’horizontale est l’exercice de base le plus fréquent au BAC. La clé est le choix du repère $(O ; \\vec{i}, \\vec{j})$ lié au plan incliné."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Theoreme du centre d'inertie sur un plan incline",
-          "contenu": "Dans un referentiel galileen, la somme vectorielle des forces exterieures appliquees au solide est egale au produit de sa masse par son acceleration : $\\sum \\vec{F}_{ext} = m\\vec{a}$. En projetant cette relation sur les axes $(Ox)$ et $(Oy)$, on obtient un systeme d'equations scalaires permettant de determiner l'acceleration du mouvement et les caracteristiques de la reaction du support."
+          "numero": "1.1",
+          "titre": "Projections du poids et expression de l’accélération $a$",
+          "contenu": [
+            "On choisit l’axe $(Ox)$ parallèle à la ligne de plus grande pente (orienté dans le sens du mouvement) et $(Oy)$ perpendiculaire au plan (orienté vers le haut). Comme le solide reste sur le plan, $a_y = 0$.",
+            "En DESCENTE avec frottements $\\vec{f}$ : sur $(Ox)$, $mg\\sin\\alpha - f = ma$, soit $a = g\\sin\\alpha - \\frac{f}{m}$ ; sur $(Oy)$, $R_N - mg\\cos\\alpha = 0$, soit $R_N = mg\\cos\\alpha$.",
+            "En MONTÉE (solide lancé vers le haut) : le poids ET les frottements s’opposent au mouvement : $-mg\\sin\\alpha - f = ma$, soit $a = -g\\sin\\alpha - \\frac{f}{m} < 0$ (mouvement uniformément retardé)."
+          ],
+          "formules": [
+            "\\text{Descente : } a = g\\sin\\alpha - \\frac{f}{m}, \\qquad \\text{Montée : } a = -g\\sin\\alpha - \\frac{f}{m}, \\qquad R_N = mg\\cos\\alpha"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Demarche pour etudier le mouvement sur un plan incline",
-          "contenu": "1. Definir le systeme etudie et le referentiel galileen (lie a la Terre). 2. Faire l'inventaire des forces exterieures (Poids, Reaction, frottements). 3. Choisir un repere cartesien adapte $(Ox, Oy)$. 4. Exprimer les coordonnees de chaque force dans ce repere en fonction de l'angle $\\alpha$. 5. Appliquer la deuxieme loi de Newton et projeter vectoriellement. 6. Resoudre le systeme d'equations pour trouver l'acceleration puis integrer pour obtenir les equations horaires."
+          "numero": "1.2",
+          "titre": "Astuce pour ne jamais confondre $\\sin\\alpha$ et $\\cos\\alpha$",
+          "contenu": [
+            "Faites le test limite $\\alpha \\to 0$ (plan horizontal) : sur un plan horizontal, la composante du poids le long du plan doit être NULLE ($\\sin 0 = 0$) et la réaction normale doit valoir $mg$ ($\\cos 0 = 1$). Donc c’est toujours $mg\\sin\\alpha$ selon le plan et $mg\\cos\\alpha$ perpendiculairement au plan !"
+          ],
+          "attention": "Ne jamais inverser $\\sin\\alpha$ et $\\cos\\alpha$ ! Le test mental $\\alpha = 0$ prend 2 secondes et évite 100 % des erreurs de projection."
         }
-      ],
-      "formules": [
-        "\\sum \\vec{F}_{ext} = m\\vec{a}",
-        "P_x = m g \\sin(\\alpha), \\quad P_y = -m g \\cos(\\alpha)",
-        "a_x = g \\sin(\\alpha) \\quad (\\text{sans frottement})"
       ]
     },
     {
-      "titre": "2. Mouvement d'un projectile dans le champ de pesanteur uniforme",
-      "explication_complete": [
-        "Un projectile est un corps lance dans le champ de pesanteur terrestre avec une vitesse initiale $\\vec{v}_0$. Si l'on neglige l'action de l'air (resistance de l'air), la seule force qui s'exerce sur le projectile apres son lancement est son poids $\\vec{P} = m\\vec{g}$. Le referentiel d'etude est le referentiel terrestre considere comme galileen.",
-        "L'application de la deuxieme loi de Newton conduit immediatement a l'egalite entre l'acceleration du centre d'inertie et le champ de pesanteur : $\\vec{a} = \\vec{g}$. En choisissant un repere cartesien $(Ox, Oz)$ ou l'axe $(Oz)$ est vertical ascendant et l'axe $(Ox)$ est horizontal, les projetees de l'acceleration sont $a_x = 0$ et $a_z = -g$.",
-        "Par des integrations successives en tenant compte des conditions initiales a l'instant $t = 0$ (position initiale $(x_0, z_0)$ et vecteur vitesse initiale faisant un angle $\\alpha$ avec l'horizontale), on etablit les equations horaires du mouvement, l'equation de la trajectoire parabolique, ainsi que des parametres caracteristiques tels que la fleche (altitude maximale) et la portee (distance horizontale maximale)."
+      "titre": "2. Mouvement d’un projectile dans un champ de pesanteur uniforme $\\vec{g}$",
+      "introduction": [
+        "Un projectile lancé depuis un point $O(0 ; 0)$ avec une vitesse initiale $\\vec{v}_0$ faisant un angle $\\alpha$ avec l’horizontale (dans le vide ou en négligeant les frottements de l’air) n’est soumis qu’à son poids $\\vec{P} = m\\vec{g}$ : c’est une chute libre."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Equation de la trajectoire d'un projectile",
-          "contenu": "Avec un lancement depuis l'origine $(0,0)$ avec une vitesse $v_0$ et un angle $\\alpha$, les equations horaires sont $x(t) = (v_0 \\cos\\alpha) t$ et $z(t) = -\\frac{1}{2}gt^2 + (v_0 \\sin\\alpha) t$. En eliminant le temps $t$, on obtient l'equation de la trajectoire : $z(x) = -\\frac{g}{2v_0^2 \\cos^2\\alpha} x^2 + x \\tan\\alpha$."
+          "numero": "2.1",
+          "titre": "Équations horaires et équation cartésienne de la trajectoire",
+          "contenu": [
+            "Dans le repère $(O ; \\vec{i}, \\vec{j})$ (axe $(Ox)$ horizontal, $(Oy)$ vertical ASCENDANT), le TCI donne $m\\vec{a} = m\\vec{g} \\implies \\vec{a} = \\vec{g}$, soit $a_x = 0$ et $a_y = -g$.",
+            "Conditions initiales en $t = 0$ : $x_0 = 0, y_0 = 0$ ; $v_{0x} = v_0\\cos\\alpha$ et $v_{0y} = v_0\\sin\\alpha$.",
+            "Par intégrations successives : $v_x(t) = v_0\\cos\\alpha$ (MRU horizontal) et $v_y(t) = -gt + v_0\\sin\\alpha$ (MRUV vertical) ; puis $x(t) = (v_0\\cos\\alpha)t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)t$.",
+            "En éliminant $t = \\frac{x}{v_0\\cos\\alpha}$, on obtient l’équation de la parabole : $y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + (\\tan\\alpha)x$."
+          ],
+          "formules": [
+            "\\begin{cases} x(t) = (v_0\\cos\\alpha)t \\\\ y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)t \\end{cases} \\implies y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + (\\tan\\alpha)x"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Homogeneite et unites",
-          "contenu": "Veiller a convertir systematiquement tous les angles en radians lors des calculs trigonometriques si necessaire, ou a configurer correctement la calculatrice en mode degres selon l'expression utilisee. Verifier l'homogeneite des formules pour la fleche $H = \\frac{v_0^2 \\sin^2\\alpha}{2g}$."
+          "numero": "2.2",
+          "titre": "Flèche (sommet $S$) et portée horizontale $OP$",
+          "contenu": [
+            "- Flèche $h_S = y_S$ (altitude maximale atteinte au sommet $S$) : au sommet, $v_y(t_S) = 0 \\implies t_S = \\frac{v_0\\sin\\alpha}{g}$. On en déduit $x_S = \\frac{v_0^2\\sin(2\\alpha)}{2g}$ et $y_S = \\frac{v_0^2\\sin^2\\alpha}{2g}$.",
+            "- Portée horizontale $OP = x_P$ (point de retombée à l’altitude $y_P = 0$, $x_P > 0$) : on trouve $x_P = \\frac{v_0^2\\sin(2\\alpha)}{g} = 2x_S$ (et $t_P = 2t_S$).",
+            "La portée est MAXIMALE lorsque $\\sin(2\\alpha) = 1$, c’est-à-dire pour l’angle de tir $\\alpha = 45^\\circ$ ($x_{P,\\max} = \\frac{v_0^2}{g}$)."
+          ],
+          "formules": [
+            "\\text{Flèche : } y_S = \\frac{v_0^2\\sin^2\\alpha}{2g}, \\qquad \\text{Portée : } x_P = \\frac{v_0^2\\sin(2\\alpha)}{g} \\quad (\\text{max pour } \\alpha = 45^\\circ)"
+          ],
+          "demonstration": {
+            "titre": "Calcul de la portée $x_P$ à partir de l’équation de la trajectoire",
+            "etapes": [
+              "Le projectile touche le sol horizontal $y = 0$ pour $x\\left(-\\frac{g}{2v_0^2\\cos^2\\alpha}x + \\tan\\alpha\\right) = 0$.",
+              "Pour $x_P > 0$ : $\\frac{g}{2v_0^2\\cos^2\\alpha}x_P = \\frac{\\sin\\alpha}{\\cos\\alpha} \\implies x_P = \\frac{2v_0^2\\sin\\alpha\\cos\\alpha}{g}$.",
+              "En utilisant $\\sin(2\\alpha) = 2\\sin\\alpha\\cos\\alpha$, on obtient $x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$."
+            ],
+            "conclusion": "Deux angles complémentaires $\\alpha$ et $90^\\circ - \\alpha$ donnent exactement la même portée !"
+          }
         }
-      ],
-      "formules": [
-        "x(t) = (v_0 \\cos\\alpha) t + x_0",
-        "z(t) = -\\frac{1}{2}gt^2 + (v_0 \\sin\\alpha) t + z_0",
-        "z(x) = -\\frac{g}{2v_0^2 \\cos^2\\alpha} x^2 + x \\tan\\alpha + z_0",
-        "H = \\frac{v_0^2 \\sin^2\\alpha}{2g}",
-        "L = \\frac{v_0^2 \\sin(2\\alpha)}{g}"
       ]
     },
     {
-      "titre": "3. Etude de la tension du fil : pendule simple et pendule conique",
-      "explication_complete": [
-        "Le pendule simple est constitue d'un corps de masse $m$ accroche a un fil inextensible et de masse negligeable, dont l'autre extremite est fixe. Ecarte de sa position d'equilibre stable d'un angle maximal $\\theta_m$ et lache sans vitesse initiale, il oscille dans un plan vertical.",
-        "Le pendule conique differe par la nature de son mouvement : le corps de masse $m$ decrit un cercle horizontal a vitesse angulaire constante, tandis que le fil decrit une surface conique d'axe vertical. L'etude dynamique dans ce cas fait intervenir la force centrifuge dans un referentiel non galileen ou l'application directe de la deuxieme loi de Newton dans le referentiel terrestre galileen.",
-        "Pour le pendule conique, l'acceleration centripete est exprimee par $a = \\frac{v^2}{r} = r \\omega^2$. La projection des forces (poids et tension du fil) permet d'exprimer la tension $T$ du fil ainsi que la vitesse ou la periode du mouvement en fonction de l'angle d'ouverture du cone."
+      "titre": "3. Particule chargée dans un champ électrostatique uniforme $\\vec{E}$",
+      "introduction": [
+        "Entre les deux armatures planes parallèles d’un condensateur distantes de $d$ soumises à une tension $U$, règne un champ électrostatique uniforme de norme $E = \\frac{U}{d}$. Pour une particule microscopique (électron, proton, ion), le poids $mg$ est totalement négligeable devant la force électrique $qE$ !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Dinamique du pendule conique",
-          "contenu": "Dans le plan vertical contenant le fil, la somme vectorielle du poids $\\vec{P}$ et de la tension $\\vec{T}$ est egale a la masse multipliee par l'acceleration centripete $\\vec{a}_n$ dirigée vers le centre de la trajectoire circulaire : $\\vec{T} + \\vec{P} = m\\vec{a}_n$."
+          "numero": "3.1",
+          "titre": "Équation de la trajectoire parabolique entre les armatures",
+          "contenu": [
+            "Une particule de charge $q$ et de masse $m$ entre en $O(0 ; 0)$ avec une vitesse horizontale $\\vec{v}_0$ (selon $(Ox)$) dans une région de longueur $\\ell$ où règne $\\vec{E}$ vertical.",
+            "Le TCI donne $m\\vec{a} = q\\vec{E} \\implies \\vec{a} = \\frac{q}{m}\\vec{E}$. Si $q\\vec{E}$ est dirigé selon $+\\vec{j}$, alors $a_x = 0$ et $a_y = \\frac{|q|E}{m} = \\frac{|q|U}{md}$.",
+            "Équations horaires : $x(t) = v_0 t$ et $y(t) = \\frac{|q|U}{2md}t^2$, d’où la trajectoire parabolique $y(x) = \\frac{|q|U}{2md v_0^2}x^2$ (pour $0 \\le x \\le \\ell$)."
+          ],
+          "formules": [
+            "\\vec{a} = \\frac{q}{m}\\vec{E}, \\qquad y(x) = \\frac{|q|U}{2md v_0^2}x^2 \\quad (0 \\le x \\le \\ell)"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul de la tension d'un pendule conique",
-          "contenu": "Projecter la relation fondamentale de la dynamique sur l'axe vertical (somme des forces nulle car pas de mouvement vertical) : $T \\cos\\theta - mg = 0$, soit $T = \\frac{mg}{\\cos\\theta}$. Projeter sur l'axe horizontal oriente vers le centre du cercle : $T \\sin\\theta = m \\frac{v^2}{r} = m l \\sin\\theta \\omega^2$, ce qui permet de simplifier par $\\sin\\theta$ si $\\theta \\neq 0$."
+          "numero": "3.2",
+          "titre": "Déviation angulaire $\\alpha$ et déflexion $Y$ sur un écran (oscilloscope)",
+          "contenu": [
+            "À la sortie $S$ des armatures ($x_S = \\ell$), la particule n’est plus soumise à aucune force : son mouvement devient RECTILIGNE UNIFORME suivant la tangente en $S$ !",
+            "On montre que la tangente en $S$ coupe l’axe $(Ox)$ exactement au MILIEU $I\\left(\\frac{\\ell}{2} ; 0\\right)$ des plaques. Si l’écran est situé à la distance $D$ du centre $I$ des plaques, la déflexion verticale sur l’écran est $Y = D\\tan\\alpha = \\frac{|q|\\ell D}{md v_0^2}U$ (proportionnelle à la tension $U$ !)."
+          ],
+          "formules": [
+            "\\tan\\alpha = \\frac{v_{Sy}}{v_{Sx}} = \\frac{|q|U\\ell}{md v_0^2}, \\qquad Y = D\\tan\\alpha = \\frac{|q|\\ell D}{md v_0^2}U"
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Pendule conique et virage relevé (applications en Frenet)",
+      "introduction": [
+        "Dans le mouvement circulaire uniforme horizontal (pendule conique ou véhicule en virage), le TCI projeté dans la base de Frenet relie directement la vitesse angulaire $\\omega$ à l’angle d’inclinaison $\\theta$."
       ],
-      "formules": [
-        "T \\cos\\theta = mg",
-        "T \\sin\\theta = \\frac{m v^2}{l \\sin\\theta}",
-        "T = \\frac{mg}{\\cos\\theta}",
-        "\\omega = \\sqrt{\\frac{g}{l \\cos\\theta}}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Étude complète du pendule conique",
+          "contenu": [
+            "Une bille de masse $m$ suspendue à un fil inextensible de longueur $L$ tourne autour d’un axe vertical à vitesse angulaire constante $\\omega$ ; le fil s’écarte de la verticale d’un angle $\\theta$. Le rayon du cercle horizontal décrit par la bille est $R = L\\sin\\theta$.",
+            "Forces : poids $\\vec{P}$ et tension $\\vec{T}$. TCI projeté sur la verticale ascendante : $T\\cos\\theta - mg = 0 \\implies T = \\frac{mg}{\\cos\\theta}$.",
+            "TCI projeté sur l’axe radial centripète $\\vec{u}_n$ : $T\\sin\\theta = m R\\omega^2 = m(L\\sin\\theta)\\omega^2$. Si $\\theta \\neq 0$, on divise par $\\sin\\theta$ : $T = m L \\omega^2$ !"
+          ],
+          "formules": [
+            "T = \\frac{mg}{\\cos\\theta} = m L \\omega^2 \\implies \\cos\\theta = \\frac{g}{L\\omega^2} \\quad \\left(\\text{si } \\omega > \\sqrt{\\frac{g}{L}}\\right)"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Vitesse angulaire critique $\\omega_0$ et exemple résolu",
+          "contenu": [
+            "Comme $\\cos\\theta \\le 1$, le fil ne s’écarte de la verticale ($\\theta > 0$) que lorsque $\\frac{g}{L\\omega^2} < 1$, c’est-à-dire lorsque la vitesse angulaire dépasse la valeur critique $\\omega_0 = \\sqrt{\\frac{g}{L}}$."
+          ],
+          "exemple_resolu": {
+            "titre": "Pendule conique : angle $\\theta$ et tension $T$",
+            "enonce": "Un pendule conique de masse $m = 0,2\\text{ kg}$ et de longueur $L = 0,5\\text{ m}$ tourne à $\\omega = 6\\text{ rad}\\cdot\\text{s}^{-1}$ ($g = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer $\\omega_0$, l’angle $\\theta$ et la tension $T$.",
+            "etapes": [
+              "Vitesse angulaire critique : $\\omega_0 = \\sqrt{\\frac{9,8}{0,5}} = \\sqrt{19,6} \\approx 4,43\\text{ rad}\\cdot\\text{s}^{-1}$.",
+              "Comme $\\omega = 6 > \\omega_0$, le pendule s’écarte : $\\cos\\theta = \\frac{9,8}{0,5 \\times 36} = \\frac{9,8}{18} \\approx 0,544 \\implies \\theta \\approx 57^\\circ$.",
+              "Tension du fil : $T = m L \\omega^2 = 0,2 \\times 0,5 \\times 36 = 3,6\\text{ N}$."
+            ],
+            "verification": "$\\frac{mg}{\\cos\\theta} = \\frac{0,2 \\times 9,8}{0,5444} = 3,6\\text{ N}$."
+          }
+        }
       ]
     }
   ],
@@ -100,169 +183,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Glissement sur un plan incline sans frottement",
-      "enonce": "Un solide de masse m = 500 g est lache sans vitesse initiale sur un plan incline d'un angle alpha = 30 degres par rapport a l'horizontale. On prend g = 9,8 m/s^2. Determiner l'acceleration du solide et la valeur de la reaction du support.",
+      "titre": "Glissement sur un plan incliné avec frottements",
+      "enonce": "Un bloc de masse $m = 4\\text{ kg}$ est lâché sans vitesse initiale sur un plan incliné d’angle $\\alpha = 30^\\circ$ ($g = 10\\text{ m}\\cdot\\text{s}^{-2}$). Les frottements valent $f = 8\\text{ N}$.\n1) Calculer l’accélération $a$ et la réaction normale $R_N$.\n2) Quelle vitesse atteint-il après avoir glissé de $d = 3\\text{ m}$ ?",
       "corrige_etapes": [
-        "1. Inventaire des forces : le poids P et la reaction normale R.",
-        "2. Application de la 2eme loi de Newton : P + R = m a.",
-        "3. Projection sur l'axe du plan incline (Ox) : m g sin(alpha) = m a_x, d'ou a_x = g sin(30) = 9,8 * 0,5 = 4,9 m/s^2.",
-        "4. Projection sur l'axe perpendiculaire (Oy) : R - m g cos(alpha) = 0, d'ou R = m g cos(30) = 0,5 * 9,8 * (root(3)/2) approx 4,24 N."
+        "1) $a = g\\sin 30^\\circ - \\frac{f}{m} = 10(0,5) - \\frac{8}{4} = 5 - 2 = 3\\text{ m}\\cdot\\text{s}^{-2}$. $R_N = mg\\cos 30^\\circ = 40 \\times \\frac{\\sqrt{3}}{2} \\approx 34,6\\text{ N}$.",
+        "2) $v^2 - 0 = 2ad = 2(3)(3) = 18 \\implies v = \\sqrt{18} \\approx 4,24\\text{ m}\\cdot\\text{s}^{-1}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema d'un plan incline avec un solide, les axes (Ox) et (Oy), et les vecteurs P, R, P_x, P_y."
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Lancement d'un projectile a Dakar",
-      "enonce": "Dans le cadre d'un entrainement sportif a Dakar, un lanceur propulse un boulet avec une vitesse initiale v_0 = 15 m/s sous un angle alpha = 40 degres par rapport a l'horizontale. Calculer la fleche H et la portee L du tir. On prend g = 9,81 m/s^2.",
+      "titre": "Coup franc de football (projectile parabolique)",
+      "enonce": "Un footballeur tire un ballon depuis le sol ($O$) avec $v_0 = 20\\text{ m}\\cdot\\text{s}^{-1}$ sous un angle $\\alpha = 30^\\circ$ ($g = 10\\text{ m}\\cdot\\text{s}^{-2}$).\n1) Calculer la flèche $y_S$ et la portée $x_P$.\n2) Un mur de joueurs de hauteur $1,80\\text{ m}$ se trouve à $x = 9\\text{ m}$. Le ballon passe-t-il au-dessus du mur ?",
       "corrige_etapes": [
-        "1. Rappel de la formule de la fleche : H = (v_0^2 sin^2(alpha)) / (2 g).",
-        "2. A.N. : H = (15^2 * sin^2(40)) / (2 * 9,81) = (225 * 0,413) / 19,62 approx 4,74 m.",
-        "3. Rappel de la formule de la portee : L = (v_0^2 sin(2alpha)) / g.",
-        "4. A.N. : L = (225 * sin(80)) / 9,81 = (225 * 0,9848) / 9,81 approx 22,58 m."
+        "1) $y_S = \\frac{400 \\times (0,5)^2}{20} = 5\\text{ m}$ ; $x_P = \\frac{400 \\times \\sin 60^\\circ}{10} = 40 \\times 0,866 \\approx 34,6\\text{ m}$.",
+        "2) $y(9) = -\\frac{10}{2(400)(0,75)}(81) + \\frac{1}{\\sqrt{3}}(9) = -\\frac{81}{60} + 3\\sqrt{3} = -1,35 + 5,20 = 3,85\\text{ m} > 1,80\\text{ m}$ : le ballon passe largement au-dessus !"
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": true,
+      "description_schema": "Trajectoire parabolique du ballon passant au-dessus du mur à x = 9 m, avec flèche y_S = 5 m et portée x_P = 34,6 m."
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Plan incline avec forces de frottement",
-      "enonce": "Un caisse en bois de masse m = 20 kg descend a vitesse constante le long d'une rampe inclinee de alpha = 20 degres par rapport a l'horizontale a Saint-Louis. Determiner l'intensite de la force de frottement f exercee par la rampe sur la caisse, puis deduire le coefficient de frottement dynamique.",
+      "type": "Application",
+      "titre": "Électron accéléré puis dévié dans un condensateur",
+      "enonce": "Un électron ($m = 9,1\\times 10^{-31}\\text{ kg}$, $e = 1,6\\times 10^{-19}\\text{ C}$) entre à $v_0 = 2\\times 10^7\\text{ m}\\cdot\\text{s}^{-1}$ dans un condensateur plan ($\\ell = 4\\text{ cm}$, $d = 2\\text{ cm}$, $U = 100\\text{ V}$). Calculer la déviation verticale $y_S$ à la sortie des plaques.",
       "corrige_etapes": [
-        "1. Le mouvement est rectiligne uniforme, donc l'acceleration est nulle : a = 0.",
-        "2. D'apres la 2eme loi de Newton : P + R + f = 0.",
-        "3. En projection sur l'axe du mouvement (Ox) : m g sin(alpha) - f = 0, soit f = m g sin(20).",
-        "4. A.N. : f = 20 * 9,8 * sin(20) approx 66,99 N.",
-        "5. En projection sur l'axe normal (Oy) : N - m g cos(alpha) = 0, soit N = m g cos(20) approx 184,33 N.",
-        "6. Le coefficient de frottement est mu = f / N = tan(20) approx 0,36."
+        "$y_S = \\frac{e U \\ell^2}{2 m d v_0^2} = \\frac{1,6\\times 10^{-19} \\times 100 \\times (0,04)^2}{2 \\times 9,1\\times 10^{-31} \\times 0,02 \\times (2\\times 10^7)^2}$.",
+        "Numérateur $= 2,56\\times 10^{-20}$ ; dénominateur $= 1,456\\times 10^{-17}$, donc $y_S \\approx 1,76\\times 10^{-3}\\text{ m} = 1,76\\text{ mm} < \\frac{d}{2} = 10\\text{ mm}$ (il sort sans heurter la plaque)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema d'une caisse sur un plan incline avec representation de la force de frottement f opposee au mouvement."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Etude cinematique et dynamique d'un pendule conique",
-      "enonce": "Un pendule conique est forme d'une bille de masse m = 100 g attachee a un fil inextensible de longueur l = 60 cm. La bille decrit un mouvement circulaire horizontal uniforme a la vitesse angulaire omega = 5 rad/s. Calculer l'angle d'inclinaison theta du fil par rapport a la verticale et la tension T du fil.",
+      "type": "Approfondissement",
+      "titre": "Tir depuis une hauteur initiale $h > 0$",
+      "enonce": "Un objet est lancé horizontalement ($\\alpha = 0$) d’une falaise de hauteur $h = 20\\text{ m}$ (Les Mamelles, Dakar) avec $v_0 = 15\\text{ m}\\cdot\\text{s}^{-1}$ ($g = 10\\text{ m}\\cdot\\text{s}^{-2}$). Calculer la durée de chute, la portée horizontale et la norme de la vitesse à l’impact.",
       "corrige_etapes": [
-        "1. Relations etablies : T cos(theta) = m g et T sin(theta) = m l sin(theta) omega^2.",
-        "2. En simplifiant par sin(theta) (theta != 0), on obtient cos(theta) = g / (l omega^2).",
-        "3. A.N. : cos(theta) = 9,8 / (0,6 * 5^2) = 9,8 / 15 = 0,6533.",
-        "4. On en deduit l'angle : theta = arccos(0,6533) approx 49,2 degres.",
-        "5. Calcul de la tension T : T = m g / cos(theta) = (0,1 * 9,8) / 0,6533 approx 1,50 N."
+        "$x(t) = 15t$ et $y(t) = -5t^2 + 20$. Impact au sol ($y = 0$) : $5t^2 = 20 \\implies t = 2\\text{ s}$.",
+        "Portée : $x(2) = 15 \\times 2 = 30\\text{ m}$.",
+        "Vitesse à l’impact : $v_x = 15\\text{ m}\\cdot\\text{s}^{-1}$, $v_y = -10(2) = -20\\text{ m}\\cdot\\text{s}^{-1} \\implies v = \\sqrt{15^2 + (-20)^2} = 25\\text{ m}\\cdot\\text{s}^{-1}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema d'un pendule conique montrant le cone decrit par le fil, l'angle theta, le rayon r du cercle et la bille."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Plan incliné suivi d’un saut parabolique (type BAC S2)",
+      "enonce": "Un skieur glisse sans frottement sur un plan incliné de $L = 10\\text{ m}$ d’angle $\\alpha = 30^\\circ$ en partant du repos ($A$), puis quitte le tremplin horizontalement en $B$ situé à $h = 5\\text{ m}$ du sol ($g = 10\\text{ m}\\cdot\\text{s}^{-2}$).\n1) Calculer la vitesse $v_B$ au bout du plan incliné.\n2) Calculer la distance horizontale parcourue dans l’air avant de toucher le sol.",
+      "corrige_etapes": [
+        "1) Sans frottement, $a = g\\sin 30^\\circ = 5\\text{ m}\\cdot\\text{s}^{-2}$ ; $v_B = \\sqrt{2aL} = \\sqrt{2(5)(10)} = 10\\text{ m}\\cdot\\text{s}^{-1}$ (ou par TEC : $\\sqrt{2gL\\sin 30^\\circ} = 10\\text{ m}\\cdot\\text{s}^{-1}$).",
+        "2) Chute horizontale de $h = 5\\text{ m}$ : $\\frac{1}{2}gt^2 = 5 \\implies t = 1\\text{ s}$, d’où la portée $d = v_B t = 10\\text{ m}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Condition de sortie d’un condensateur (tension maximale $U_{\\max}$, type BAC S1)",
+      "enonce": "Un proton entre à mi-distance ($y_0 = 0$) entre deux armatures de longueur $\\ell = 10\\text{ cm}$ espacées de $d = 4\\text{ cm}$ avec $v_0 = 10^6\\text{ m}\\cdot\\text{s}^{-1}$ ($m = 1,67\\times 10^{-27}\\text{ kg}$, $e = 1,6\\times 10^{-19}\\text{ C}$). Quelle est la tension maximale $U_{\\max}$ pour que le proton sorte sans heurter une armature ?",
+      "corrige_etapes": [
+        "Condition de sortie : $y_S < \\frac{d}{2} \\iff \\frac{e U \\ell^2}{2 m d v_0^2} < \\frac{d}{2} \\iff U < \\frac{m d^2 v_0^2}{e \\ell^2}$.",
+        "$U_{\\max} = \\frac{1,67\\times 10^{-27} \\times (0,04)^2 \\times 10^{12}}{1,6\\times 10^{-19} \\times (0,10)^2} = \\frac{2,672\\times 10^{-18}}{1,6\\times 10^{-21}} = 1\\,670\\text{ V}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Sur un plan incline sans frottement, l'acceleration d'un solide lache sans vitesse initiale depend-elle de sa masse ?",
-      "options": [
-        "Oui, elle est proportionnelle a la masse",
-        "Oui, elle est inversement proportionnelle a la masse",
-        "Non, l'acceleration ne depend pas de la masse",
-        "Non, elle depend uniquement de la vitesse initiale"
-      ],
+      "question": "Sans frottement sur un plan incliné d’angle $\\alpha$, quelle est l’accélération $a$ d’un solide en descente ?",
+      "options": ["$g\\cos\\alpha$", "$g\\sin\\alpha$", "$mg\\sin\\alpha$", "$g\\tan\\alpha$"],
+      "correctIndex": 1,
+      "explanation": "$ma = mg\\sin\\alpha \\implies a = g\\sin\\alpha$ (indépendant de la masse $m$)."
+    },
+    {
+      "question": "Pour un projectile lancé depuis le sol, quel angle $\\alpha$ maximise la portée horizontale ?",
+      "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+      "correctIndex": 1,
+      "explanation": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$ est maximal pour $\\sin(2\\alpha) = 1 \\iff 2\\alpha = 90^\\circ \\iff \\alpha = 45^\\circ$."
+    },
+    {
+      "question": "La trajectoire d’un projectile en chute libre ($\u005cvec{v}_0$ non vertical) est :",
+      "options": ["Une droite", "Un arc de cercle", "Un arc de parabole", "Une sinusoïde"],
       "correctIndex": 2,
-      "explanation": "D'apres la projection de la 2eme loi de Newton, m g sin(alpha) = m a, la masse m se simplifie des deux cotes, l'acceleration a = g sin(alpha) est independante de la masse."
+      "explanation": "$y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + (\\tan\\alpha)x$ est une équation de parabole."
     },
     {
-      "question": "Quelle est la nature de la trajectoire d'un projectile lance dans le champ de pesanteur uniforme sans frottement ?",
-      "options": [
-        "Rectiligne",
-        "Parabolique",
-        "Circulaire",
-        "Elliptique"
-      ],
+      "question": "Quelle est la vitesse du projectile au sommet $S$ de sa trajectoire ?",
+      "options": ["$0$", "$v_0\\cos\\alpha$", "$v_0\\sin\\alpha$", "$v_0$"],
       "correctIndex": 1,
-      "explanation": "L'elimination du temps t entre les equations horaires x(t) et z(t) conduit a une equation de la forme z(x) = A x^2 + B x + C, qui est l'equation d'une parabole."
+      "explanation": "Au sommet, $v_y = 0$, mais la composante horizontale reste constante : $v_S = v_x = v_0\\cos\\alpha$."
     },
     {
-      "question": "Au sommet de la trajectoire d'un projectile lance avec un angle alpha, quelle est la composante verticale de sa vitesse ?",
-      "options": [
-        "Nulle",
-        "Egale a v_0",
-        "Egale a v_0 cos(alpha)",
-        "Maximale"
-      ],
-      "correctIndex": 0,
-      "explanation": "Au sommet de la trajectoire (fleche), le projectile atteint son altitude maximale, ce qui correspond a l'annulation de sa vitesse verticale v_z = 0."
+      "question": "Dans un condensateur plan, quel est le mouvement d’une particule chargée APRÈS la sortie des armatures ?",
+      "options": ["Parabolique", "Circulaire", "Rectiligne uniforme", "Rectiligne uniformément accéléré"],
+      "correctIndex": 2,
+      "explanation": "En dehors des plaques, $\\vec{E} = \\vec{0}$ (et poids négligeable) : le système est pseudo-isolé, donc MRU."
     },
     {
-      "question": "Comment s'exprime la reaction R d'un plan incline parfaitement lisse (sans frottement) ?",
-      "options": [
-        "Colineaire au plan incline",
-        "Perpendiculaire au plan incline",
-        "Verticale dirigée vers le haut",
-        "Horizontale"
-      ],
+      "question": "Pour un électron ($q = -e < 0$) dans un champ $\\vec{E}$ dirigé vers le bas, la force électrique $q\\vec{E}$ est dirigée :",
+      "options": ["Vers le bas", "Vers le haut (vers l’armature positive)", "Horizontalement", "Est nulle"],
       "correctIndex": 1,
-      "explanation": "En l'absence de frottement, la force de contact exercee par le support ne possede pas de composante tangentielle, elle est donc strictement normale (perpendiculaire) au plan."
+      "explanation": "Comme $q < 0$, $\\vec{F} = q\\vec{E}$ est de sens contraire à $\\vec{E}$, donc attirée par l’armature positive."
     },
     {
-      "question": "Pour un pendule conique en rotation uniforme, que vaut la somme des forces projetees sur l'axe vertical ?",
-      "options": [
-        "m g",
-        "Zero",
-        "m a_n",
-        "T sin(theta)"
-      ],
+      "question": "Pour un pendule conique de longueur $L$, quelle est la vitesse angulaire critique $\\omega_0$ de décollement ?",
+      "options": ["$\\sqrt{gL}$", "$\\sqrt{\\frac{g}{L}}$", "$\\frac{g}{L}$", "$2\\pi\\sqrt{\\frac{L}{g}}$"],
       "correctIndex": 1,
-      "explanation": "Le mouvement etant contenu dans un plan horizontal, il n'y a aucun deplacement vertical, donc la somme des forces sur l'axe vertical est nulle (T cos(theta) - m g = 0)."
+      "explanation": "$\\cos\\theta = \\frac{g}{L\\omega^2} < 1 \\iff \\omega > \\sqrt{\\frac{g}{L}}$."
     },
     {
-      "question": "Quelle expression represente la portee L d'un projectile lance depuis l'origine avec une vitesse v_0 et un angle alpha ?",
-      "options": [
-        "L = (v_0^2 sin(alpha)) / g",
-        "L = (v_0^2 sin(2alpha)) / g",
-        "L = (2 v_0^2 sin^2(alpha)) / g",
-        "L = (v_0 cos(alpha)) / g"
-      ],
+      "question": "Si on double la vitesse initiale $v_0$ d’un projectile (à même angle $\\alpha$), la portée $x_P$ est multipliée par :",
+      "options": ["$2$", "$4$", "$\\sqrt{2}$", "$8$"],
       "correctIndex": 1,
-      "explanation": "La portee correspond a la distance horizontale lorsque z = 0, soit L = (v_0^2 sin(2alpha)) / g en utilisant les proprietes trigonometriques."
+      "explanation": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$ est proportionnelle à $v_0^2$ : $2^2 = 4$."
+    },
+    {
+      "question": "La déflexion $Y$ d’un faisceau d’électrons sur l’écran d’un oscilloscope est proportionnelle à :",
+      "options": ["$U^2$", "$U$", "$1/U$", "$\\sqrt{U}$"],
+      "correctIndex": 1,
+      "explanation": "$Y = \\frac{e\\ell D}{md v_0^2} U$ : c’est pourquoi l’oscilloscope mesure directement les tensions !"
+    },
+    {
+      "question": "Sur un plan incliné d’angle $\\alpha$, la réaction normale $R_N$ (sans force extérieure verticale autre que $\\vec{P}$) vaut :",
+      "options": ["$mg$", "$mg\\cos\\alpha$", "$mg\\sin\\alpha$", "$0$"],
+      "correctIndex": 1,
+      "explanation": "Projection sur la normale au plan : $R_N - mg\\cos\\alpha = 0 \\implies R_N = mg\\cos\\alpha$."
+    },
+    {
+      "question": "Deux projectiles lancés avec la même vitesse $v_0$ sous des angles $30^\\circ$ et $60^\\circ$ ont :",
+      "options": ["La même flèche", "La même portée horizontale", "La même durée de vol", "La même trajectoire"],
+      "correctIndex": 1,
+      "explanation": "$\\sin(60^\\circ) = \\sin(120^\\circ)$, donc ils retombent exactement au même point $x_P$ !"
+    },
+    {
+      "question": "Dans un pendule conique en rotation ($\\theta > 0$), la tension du fil vaut :",
+      "options": ["$T = mg$", "$T = mg\\cos\\theta$", "$T = mL\\omega^2$", "$T = mg\\sin\\theta$"],
+      "correctIndex": 2,
+      "explanation": "$T\\sin\\theta = m(L\\sin\\theta)\\omega^2 \\implies T = mL\\omega^2$."
     }
   ],
   "fiche_memo": [
-    "Plan incline sans frottement : a = g sin(alpha) et R = m g cos(alpha).",
-    "Plan incline avec frottements : m g sin(alpha) - f = m a et f = mu N.",
-    "Projectiles - Equations horaires : x(t) = (v_0 cos(alpha)) t et z(t) = -0,5 g t^2 + (v_0 sin(alpha)) t.",
-    "Equation de la trajectoire : z(x) = - (g / (2 v_0^2 cos^2(alpha))) x^2 + x tan(alpha).",
-    "Fleche H : H = (v_0^2 sin^2(alpha)) / (2 g).",
-    "Portee L : L = (v_0^2 sin(2alpha)) / g.",
-    "Pendule conique : T cos(theta) = m g et T sin(theta) = m l omega^2 sin(theta)."
+    "Plan incliné : descente $a = g\\sin\\alpha - \\frac{f}{m}$ ; montée $a = -g\\sin\\alpha - \\frac{f}{m}$ ; $R_N = mg\\cos\\alpha$.",
+    "Projectile : $x = (v_0\\cos\\alpha)t$, $y = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)t$, $y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + (\\tan\\alpha)x$.",
+    "Flèche ($v_y = 0$) : $y_S = \\frac{v_0^2\\sin^2\\alpha}{2g}$ ; Portée ($y = 0$) : $x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$ (max à $45^\\circ$).",
+    "Particule dans $\\vec{E}$ uniforme : $\\vec{a} = \\frac{q}{m}\\vec{E}$, parabole $y = \\frac{|q|U}{2md v_0^2}x^2$, puis MRU hors des plaques.",
+    "Déflexion sur écran : $Y = \\frac{|q|\\ell D}{md v_0^2}U$ (proportionnelle à $U$).",
+    "Pendule conique : $T = \\frac{mg}{\\cos\\theta} = mL\\omega^2$, $\\cos\\theta = \\frac{g}{L\\omega^2}$ pour $\\omega > \\omega_0 = \\sqrt{\\frac{g}{L}}$."
   ],
   "lexique": [
-    {
-      "terme": "Plan incline",
-      "definition": "Surface plane formant un angle non nul avec l'horizontale, utilisee pour etudier la decomposition des forces de pesanteur."
-    },
-    {
-      "terme": "Projectile",
-      "definition": "Corps lance dans l'espace et soumis uniquement a son propre poids dans l'hypothese ou l'on neglige l'air."
-    },
-    {
-      "terme": "Fleche",
-      "definition": "Altitude maximale atteinte par un projectile au cours de son mouvement parabolique."
-    },
-    {
-      "terme": "Portee",
-      "definition": "Distance horizontale maximale parcourue par un projectile entre son point de lancement et son point de retombee a la meme altitude."
-    },
-    {
-      "terme": "Pendule conique",
-      "definition": "Systeme mecanique ou une masse suspendue a un fil decrit un mouvement circulaire horizontal tandis que le fil decrit un cone."
-    },
-    {
-      "terme": "Coefficient de frottement",
-      "definition": "Rapport sans dimension entre la norme de la force de frottement tangentiel et la norme de la reaction normale du support."
-    }
+    { "terme": "Flèche d’un projectile", "definition": "Altitude maximale $y_S$ atteinte au sommet de la trajectoire parabolique (où $v_y = 0$)." },
+    { "terme": "Portée horizontale", "definition": "Distance horizontale $x_P$ parcourue par le projectile avant de retomber à son altitude de départ." },
+    { "terme": "Champ électrostatique uniforme", "definition": "Champ $\\vec{E}$ constant en direction, sens et norme $E = \\frac{U}{d}$ entre deux plaques parallèles." },
+    { "terme": "Déflexion électrostatique $Y$", "definition": "Déplacement vertical du spot lumineux sur l’écran d’un oscilloscope proportionnel à $U$." },
+    { "terme": "Pendule conique", "definition": "Pendule simple tournant à vitesse angulaire constante $\\omega$ autour d’un axe vertical en décrivant un cône." },
+    { "terme": "Vitesse angulaire critique", "definition": "Seuil $\\omega_0 = \\sqrt{\\frac{g}{L}}$ au-delà duquel le pendule conique s’écarte de la verticale." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des applications des lois de Newton au mouvement sur un plan incline, au mouvement de projectiles dans le champ de pesanteur et a la dynamique des pendules simple et conique."
+  "flashcards": [
+    { "tag": "Plan incliné", "front": "Comment retenir quelle composante du poids prend $\\sin\\alpha$ et laquelle prend $\\cos\\alpha$ ?", "back": "Tester $\\alpha = 0$ : sur le plan horizontal, la composante le long du plan est $0$ ($\\sin 0 = 0$) et la normale vaut $mg$ ($\\cos 0 = 1$)." },
+    { "tag": "Projectile", "front": "Quelle est la formule de la portée horizontale $x_P$ et pour quel angle est-elle maximale ?", "back": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$, maximale pour $\\alpha = 45^\\circ$." },
+    { "tag": "Sommet", "front": "Que vaut la vitesse au sommet $S$ de la trajectoire parabolique ?", "back": "$v_S = v_0\\cos\\alpha$ (car $v_y = 0$ mais $v_x$ reste constante !)." },
+    { "tag": "Condensateur", "front": "Quelle est la condition pour qu’une particule sorte sans toucher une plaque d’espacement $d$ ?", "back": "$|y_S| < \\frac{d}{2}$ à $x = \\ell$." },
+    { "tag": "Pendule conique", "front": "Quelle relation lie $\\cos\\theta$, $g$, $L$ et $\\omega$ dans un pendule conique ?", "back": "$\\cos\\theta = \\frac{g}{L\\omega^2}$ (avec $T = mL\\omega^2$)." },
+    { "tag": "Poids négligeable", "front": "Pourquoi néglige-t-on le poids d’un électron dans un condensateur ?", "back": "Parce que $mg \\sim 10^{-29}\\text{ N}$ est minuscule devant $eE \\sim 10^{-15}\\text{ N}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -1,108 +1,180 @@
 {
   "id": "tle-pc-08-induction-rl",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 2 : Électromagnétisme",
   "numero_chapitre": 8,
   "titre_chapitre": "Induction magnétique et dipôle (R, L)",
+  "resume_court": "Flux magnétique $\\Phi = NBS\\cos\\theta$, lois de Lenz et de Faraday ($e = -\\frac{d\\Phi}{dt}$), auto-induction et inductance propre $L$ d’une bobine ($u_L = r i + L\\frac{di}{dt}$), établissement et rupture du courant dans un dipôle $(R, L)$ (constante de temps $\\tau = \\frac{L}{R_{\\text{tot}}}$) et énergie magnétique $E_m = \\frac{1}{2}Li^2$.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Calculer le flux magnétique à travers une spire et une bobine",
-    "Appliquer la loi de Faraday et la loi de Lenz pour déterminer le sens et l'intensité du courant induit",
-    "Définir l'auto-induction et le coefficient d'inductance propre d'une bobine",
-    "Établir et résoudre l'équation différentielle régissant l'évolution de l'intensité dans un dipôle (R, L)",
-    "Exploiter les régimes transitoire et permanent ainsi que l'énergie emmagasinée par la bobine"
+    "Calculer le flux magnétique $\\Phi = N B S \\cos\\theta$ (en weber $\\text{Wb}$) à travers une spire ou une bobine.",
+    "Appliquer la loi de Lenz (sens du courant induit) et la loi de Faraday ($e = -\\frac{d\\Phi}{dt}$) pour calculer la f.é.m. induite et l’intensité induite.",
+    "Définir l’auto-induction, l’inductance propre $L$ (en henry $\\text{H}$), la tension $u_L = r i + L\\frac{di}{dt}$ et l’énergie magnétique $E_m = \\frac{1}{2}Li^2$.",
+    "Établir et résoudre l’équation différentielle du dipôle $(R, L)$ lors de l’établissement et de la rupture du courant, et exploiter graphiquement $\\tau = \\frac{L}{R_{\\text{tot}}}$."
   ],
   "prerequis": [
-    "Champ magnétique créé par un courant (Oersted, bobine plate, solénoïde)",
-    "Résolution d'équations différentielles linéaires du premier ordre à coefficients constants",
-    "Lois générales de l'électricité en régime variable (loi d'additivité des tensions, loi d'Ohm)"
+    "Champ magnétique d’un solénoïde $B = \\mu_0 \\frac{N}{\\ell} I$ (Chapitre 5).",
+    "Équations différentielles linéaires du premier ordre $y' + ay = b$ (Maths Chapitre 8).",
+    "Loi des mailles et loi d’Ohm en régime variable."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l’unité SI du flux magnétique $\\Phi$ ?",
+      "options": ["Le tesla ($\\text{T}$)", "Le weber ($\\text{Wb}$)", "Le henry ($\\text{H}$)", "Le volt ($\\text{V}$)"],
+      "correctIndex": 1,
+      "explanation": "Le flux magnétique $\\Phi = BS\\cos\\theta$ s’exprime en weber ($1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$)."
+    },
+    {
+      "question": "Quelle est l’unité SI de l’inductance propre $L$ d’une bobine ?",
+      "options": ["Le farad ($\\text{F}$)", "Le henry ($\\text{H}$)", "L’ohm ($\\Omega$)", "Le weber ($\\text{Wb}$)"],
+      "correctIndex": 1,
+      "explanation": "L’inductance $L$ s’exprime en henry ($\\text{H}$)."
+    },
+    {
+      "question": "Dans un circuit $(R, L)$ alimenté par une tension continue $E$, quelle est la tension aux bornes d’une bobine IDÉALE ($r = 0$) en régime PERMANENT ($i = \\text{cste}$) ?",
+      "options": ["$E$", "$0\\text{ V}$ (elle se comporte comme un fil)", "$L I$", "$R I$"],
+      "correctIndex": 1,
+      "explanation": "En régime permanent, $\\frac{di}{dt} = 0$, donc $u_L = L\\frac{di}{dt} = 0\\text{ V}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Flux magnétique et phénomènes d'induction électromagnétique",
-      "explication_complete": [
-        "Le flux magnétique à travers une surface plane s'apparente à une mesure du nombre de lignes de champ magnétique qui traversent cette surface. Soit un vecteur champ magnétique uniform $\\vec{B}$ et une surface plane de vecteur surface $\\vec{S}$, orienté tel que sa norme soit égale à l'aire $S$ de la surface et que son sens soit défini par le choix d'un contour orienté associé à la règle du bonhomme d'Ampère ou du tire-bouchon.",
-        "Le flux magnétique $\\Phi$, exprimé en webers (Wb), à travers une spire unique est donné par le produit scalaire du vecteur $\\vec{B}$ et du vecteur $\\vec{S}$ : $\\Phi = \\vec{B} \\cdot \\vec{S} = B \\cdot S \\cdot \\cos(\\alpha)$, où $\\alpha$ est l'angle orienté entre les vecteurs $\\vec{B}$ et $\\vec{S}$. Dans le cas d'une bobine comportant $N$ spires identiques et jointives, le flux total embrassé par l'ensemble de la bobine est la somme des flux à travers chaque spire, soit $\\Phi_{\\text{total}} = N \\cdot \\Phi = N \\cdot B \\cdot S \\cdot \\cos(\\alpha)$.",
-        "Toute variation du flux magnétique au cours du temps à travers le circuit électrique conducteur est à l'origine de la naissance d'une force électromotrice induite, dite f.e.m. induite, notée $e(t)$. Cette variation peut résulter soit d'une modification de la valeur du champ magnétique $\\vec{B}$ (par exemple par déplacement d'un aimant au voisinage de la bobine), soit d'une modification de l'aire $S$ du circuit, soit d'une variation de l'orientation relative entre le vecteur champ et le vecteur surface (rotation du cadre).",
-        "La loi de Faraday quantifie cette f.e.m. induite par la relation mathématique $e(t) = -\\frac{d\\Phi_{\\text{total}}}{dt}$. Le signe moins présent dans cette expression traduit la loi de Lenz, fondamentale en électromagnétisme, qui énonce que le courant induit dans un circuit fermé prend un sens tel que, par ses effets, il s'oppose à la cause qui lui a donné naissance. Ainsi, si le flux extérieur augmente, le courant induit crée son propre champ magnétique tendant à diminuer ce flux, et inversement."
+      "titre": "1. Flux magnétique, loi de Lenz et loi de Faraday",
+      "introduction": [
+        "Découverte par Michael Faraday en 1831, l’induction électromagnétique est le phénomène par lequel toute VARIATION du flux magnétique à travers un circuit y fait naître une force électromotrice (f.é.m.) induite — c’est le principe des alternateurs qui produisent presque toute l’électricité mondiale !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi de Faraday et Loi de Lenz",
-          "contenu": "La force électromotrice induite $e$ dans un circuit de $N$ spires soumis à un flux magnétique variable $\\Phi(t)$ est : $$e = -\\frac{d(N\\Phi)}{dt}$$. Le signe moins (Loi de Lenz) exprime l'opposition du phénomène induit à sa propre cause."
+          "numero": "1.1",
+          "titre": "Flux magnétique $\\Phi$ à travers un circuit",
+          "contenu": [
+            "On oriente le contour d’une spire plane en choisissant un sens positif arbitraire ; la règle de la main droite associe alors à la surface $S$ un vecteur normal unitaire $\\vec{n}$.",
+            "Dans un champ magnétique uniforme $\\vec{B}$, le flux magnétique à travers une bobine de $N$ spires identiques d’aire $S$ est $\\Phi = N\\,(\\vec{B} \\cdot \\vec{S}) = N B S \\cos\\theta$ (en weber $\\text{Wb}$), où $\\theta = (\\vec{n} ; \\vec{B})$."
+          ],
+          "formules": [
+            "\\Phi = N B S \\cos\\theta \\qquad (\\text{en Wb})"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calcul du flux et détermination du sens du courant induit",
-          "contenu": "1. Définir le repère et l'orientation du vecteur surface $\\vec{S}$.\n2. Exprimer le champ magnétique $\\vec{B}$ en fonction du temps ou de la position.\n3. Calculer le flux $\\Phi(t) = NBS\\cos(\\alpha)$.\n4. Dériver par rapport au temps pour trouver $e(t)$.\n5. Appliquer la loi de Lenz : si $\\frac{d\\Phi}{dt} > 0$, le courant induit crée un champ de sens opposé à $\\vec{B}$ ; si $\\frac{d\\Phi}{dt} < 0$, il renforce $\\vec{B}$."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Spire circulaire dans un champ variable",
-          "contenu": "Une spire circulaire de rayon $r = 10\\text{ cm}$ est placée perpendiculairement à un champ magnétique uniforme dont l'intensité varie selon la loi $B(t) = 0{,}2 + 0{,}5t$ (en teslas et secondes). Calculer la f.e.m. induite dans la spire.",
-          "conclusion": "L'aire de la spire est $S = \\pi r^2 = \\pi (0{,}1)^2 = 0{,}01\\pi\\text{ m}^2$. Le champ et la surface sont colinéaires et de même sens ($\\alpha = 0^\\circ$), d'où $\\Phi(t) = B(t) \\cdot S = (0{,}2 + 0{,}5t) \\times 0{,}01\\pi$. En appliquant la loi de Faraday : $e = -\\frac{d\\Phi}{dt} = -0{,}01\\pi \\times 0{,}5 = -5\\pi \\times 10^{-3}\\text{ V} \\approx -0{,}0157\\text{ V}$."
+          "numero": "1.2",
+          "titre": "Lois de Lenz et de Faraday",
+          "contenu": [
+            "- Loi de Lenz (sens qualitatif) : le sens du courant induit est toujours tel que, par ses effets électromagnétiques (champ induit $\\vec{B}_i$ ou force de Laplace), il S’OPPOSE À LA CAUSE qui lui a donné naissance (si $\\Phi$ augmente, $\\vec{B}_i$ s’oppose à $\\vec{B}$ ; si $\\Phi$ diminue, $\\vec{B}_i$ renforce $\\vec{B}$).",
+            "- Loi de Faraday (valeur quantitative) : la f.é.m. induite instantanée vaut $e = -\\frac{d\\Phi}{dt}$ (en volts $\\text{V}$). Si le circuit fermé a une résistance totale $R$, l’intensité induite est $i = \\frac{e}{R} = -\\frac{1}{R}\\frac{d\\Phi}{dt}$, et la quantité d’électricité induite entre $t_1$ et $t_2$ est $|q| = \\frac{|\\Delta\\Phi|}{R}$."
+          ],
+          "formules": [
+            "e = -\\frac{d\\Phi}{dt}, \\qquad i = \\frac{e}{R} = -\\frac{1}{R}\\frac{d\\Phi}{dt}, \\qquad |q| = \\frac{|\\Phi_2 - \\Phi_1|}{R}"
+          ]
         }
-      ],
-      "formules": [
-        "\\Phi = B \\cdot S \\cdot \\cos(\\alpha)",
-        "\\Phi_{\\text{total}} = N \\cdot B \\cdot S \\cdot \\cos(\\alpha)",
-        "e = -\\frac{d\\Phi_{\\text{total}}}{dt}"
       ]
     },
     {
-      "titre": "2. Auto-induction et étude dynamique du dipôle (R, L)",
-      "explication_complete": [
-        "Lorsqu'un courant variable d'intensité $i(t)$ traverse un circuit conducteur, notamment une bobine constituée de spires serrées, il crée un champ magnétique proportionnel à cette intensité. Ce champ magnétique variable engendre à son tour un flux magnétique à travers les spires de la bobine elle-même. Ce phénomène est l'auto-induction.",
-        "Le flux propre $\\Phi$ embrassé par la bobine est directement proportionnel à l'intensité $i$ du courant qui la parcourt : $\\Phi = L \\cdot i$, où $L$ représente l'inductance propre de la bobine, exprimée en henrys (H). La constante $L$ dépend exclusivement des caractéristiques géométriques et physiques de la bobine (nombre de spires, section, longueur, présence ou non d'un noyau en fer doux).",
-        "En raison de l'auto-induction, une bobine parcourue par un courant variable aux bornes duquel s'établit une f.e.m. d'auto-induction $e = -\\frac{d\\Phi}{dt} = -L \\frac{di}{dt}$. Aux bornes de la bobine réelle, qui possède également une résistance interne $R$, la tension instantanée $u_B(t)$ s'exprime par la relation fondamentale : $u_B(t) = R \\cdot i(t) + L \\frac{di}{dt}$. Si la bobine est idéale, sa résistance interne est nulle ($R = 0$) et la tension se réduit à $u_B(t) = L \\frac{di}{dt}$.",
-        "L'association en série d'une résistance ohmique $R$ et d'une bobine d'inductance $L$ et de résistance négligeable (ou globale) constitue le dipôle (R, L). L'étude de ce dipôle soumis à un échelon de tension (lors de la fermeture ou de l'ouverture d'un interrupteur) met en évidence l'inertie électrique de la bobine : l'intensité du courant ne peut pas subir de discontinuité brutale au cours du temps."
+      "titre": "2. Auto-induction et inductance propre $L$ d’une bobine",
+      "introduction": [
+        "Lorsqu’un courant variable $i(t)$ parcourt une bobine, il crée un champ magnétique propre qui varie lui aussi : la bobine est alors le siège de sa propre induction, appelée AUTO-INDUCTION."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Tension aux bornes d'une bobine réelle",
-          "contenu": "Aux bornes d'une bobine réelle de résistance $r$ et d'inductance $L$, la convention récepteur impose : $$u(t) = r \\cdot i(t) + L \\frac{di}{dt}$$. Si la bobine est idéale ($r = 0$), alors $u(t) = L \\frac{di}{dt}$."
+          "numero": "2.1",
+          "titre": "Flux propre $\\Phi_p = L i$ et inductance d’un solénoïde long",
+          "contenu": [
+            "Le flux propre $\\Phi_p$ créé par la bobine à travers elle-même est proportionnel à l’intensité $i$ qui la traverse : $\\Phi_p = L i$, où $L > 0$ est l’inductance propre de la bobine (en henry $\\text{H}$).",
+            "Pour un solénoïde long ($N$ spires, longueur $\\ell$, section $S$) : $\\Phi_p = N B S = N\\left(\\mu_0\\frac{N}{\\ell} i\\right) S = \\left(\\mu_0\\frac{N^2 S}{\\ell}\\right)i$, d’où $L = \\mu_0 \\frac{N^2 S}{\\ell}$."
+          ],
+          "formules": [
+            "\\Phi_p = L i, \\qquad e = -L\\frac{di}{dt}, \\qquad L_{\\text{solénoïde}} = \\mu_0 \\frac{N^2 S}{\\ell}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Continuité de l'intensité",
-          "contenu": "L'intensité du courant $i(t)$ traversant une bobine est une fonction continue du temps. En particulier, juste après la fermeture ou l'ouverture d'un interrupteur à l'instant $t = 0$, la valeur du courant reste égale à celle de l'instant précédent : $i(0^+) = i(0^-)$."
+          "numero": "2.2",
+          "titre": "Tension aux bornes d’une bobine réelle et énergie magnétique",
+          "contenu": [
+            "En convention récepteur, une bobine réelle d’inductance $L$ et de résistance interne $r$ vérifie $u_L(t) = r i(t) + L\\frac{di}{dt}$.",
+            "Une bobine s’oppose à toute variation brutale du courant : la fonction $i(t)$ est TOUJOURS CONTINUE aux bornes d’une bobine ! Elle emmagasine une énergie magnétique $E_m = \\frac{1}{2} L i^2$ (en joules $\\text{J}$)."
+          ],
+          "formules": [
+            "u_L(t) = r i(t) + L\\frac{di}{dt}, \\qquad E_m = \\frac{1}{2} L i^2"
+          ]
         }
-      ],
-      "formules": [
-        "\\Phi = L \\cdot i",
-        "u_B = r \\cdot i + L \\frac{di}{dt}",
-        "E = \\frac{1}{2} L i^2"
       ]
     },
     {
-      "titre": "3. Établissement et rupture du courant dans un dipôle (R, L)",
-      "explication_complete": [
-        "Considérons un circuit série comprenant un générateur idéal de tension de f.e.m. $E$, un conducteur ohmique de résistance $R$, une bobine d'inductance $L$ et de résistance interne $r$, et un interrupteur. On pose la résistance totale du circuit $R_{\\text{tot}} = R + r$.",
-        "Lors de la fermeture de l'interrupteur à l'instant $t = 0$, la loi d'additivité des tensions s'écrit : $E = u_R(t) + u_B(t)$, soit $E = R \\cdot i + r \\cdot i + L \\frac{di}{dt}$, ce qui se simplifie en $E = R_{\\text{tot}} \\cdot i + L \\frac{di}{dt}$. En divisant par $R_{\\text{tot}}$, on obtient l'équation différentielle standard : $\\frac{L}{R_{\\text{tot}}} \\frac{di}{dt} + i = \\frac{E}{R_{\\text{tot}}} $. Le rapport $\\tau = \\frac{L}{R_{\\text{tot}}}$ est une grandeur homogène à un temps, appelée constante de temps du dipôle (R, L).",
-        "La solution générale de cette équation différentielle avec la condition initiale d'ouverture préalable ($i(0) = 0$) s'écrit sous la forme : $i(t) = \\frac{E}{R_{\\text{tot}}} \\left( 1 - e^{-\\frac{t}{\\tau}} \\right)$. Lorsque le temps tend vers l'infini, l'intensité atteint une valeur maximale stationnaire $I_0 = \\frac{E}{R_{\\text{tot}}}$, appelée intensité du régime permanent.",
-        "Lors de la rupture du courant (ouverture de l'interrupteur après un établissement prolongé), l'équation différentielle devient $R_{\\text{tot}} \\cdot i + L \\frac{di}{dt} = 0$, dont la solution est $i(t) = I_0 \\cdot e^{-\\frac{t}{\\tau}}$. La bobine restitue alors l'énergie magnétique qu'elle avait emmagasinée sous la forme $E_m = \\frac{1}{2} L I_0^2$."
+      "titre": "3. Établissement du courant dans un dipôle $(R, L)$",
+      "introduction": [
+        "À $t = 0$, on ferme l’interrupteur d’un circuit série comportant un générateur idéal de f.é.m. $E$, un résistor $R$ et une bobine $(L, r)$. Notons $R_t = R + r$ la résistance totale."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Résolution de l'équation différentielle pour l'établissement du courant",
-          "contenu": "1. Écrire la loi des mailles : $E = u_R + u_B$.\n2. Remplacer $u_R$ par $R i$ et $u_B$ par $r i + L \\frac{di}{dt}$.\n3. Mettre sous la forme canonique : $\\tau \\frac{di}{dt} + i = I_0$ avec $\\tau = \\frac{L}{R+r}$ et $I_0 = \\frac{E}{R+r}$.\n4. Proposer une solution de la forme $i(t) = A + B e^{-t/\\tau}$ et déterminer les constantes $A$ et $B$ à l'aide de la condition initiale $i(0) = 0$."
+          "numero": "3.1",
+          "titre": "Équation différentielle, solution $i(t)$ et constante de temps $\\tau$",
+          "contenu": [
+            "Par la loi des mailles : $u_R + u_L = E \\iff R i + r i + L\\frac{di}{dt} = E \\iff \\frac{di}{dt} + \\frac{R_t}{L} i = \\frac{E}{L}$.",
+            "On définit la constante de temps $\\tau = \\frac{L}{R_t}$ (en secondes $\\text{s}$, homogène à un temps car $[L]/[R] = \\text{s}$) et l’intensité permanente $I_p = \\frac{E}{R_t}$."
+          ],
+          "formules": [
+            "\\tau \\frac{di}{dt} + i = I_p \\quad \\text{avec } \\tau = \\frac{L}{R + r},\\; I_p = \\frac{E}{R + r}",
+            "i(t) = I_p\\left(1 - e^{-t/\\tau}\\right)"
+          ],
+          "demonstration": {
+            "titre": "Résolution complète de $\\frac{di}{dt} + \\frac{1}{\\tau} i = \\frac{I_p}{\\tau}$ avec $i(0) = 0$",
+            "etapes": [
+              "L’équation différentielle $i' = -\\frac{1}{\\tau}i + \\frac{I_p}{\\tau}$ a pour solution générale $i(t) = C e^{-t/\\tau} + I_p$ (Chapitre 8 de Maths).",
+              "Par continuité du courant dans une bobine : $i(0^+) = i(0^-) = 0$.",
+              "Condition initiale : $C e^0 + I_p = 0 \\implies C = -I_p$, d’où $i(t) = I_p\\left(1 - e^{-t/\\tau}\\right)$."
+            ],
+            "conclusion": "À $t = \\tau$, $i(\\tau) = I_p(1 - e^{-1}) \\approx 0,63\\,I_p$ ; le régime permanent est atteint à $99\\,\\%$ au bout de $5\\tau$."
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Détermination de la constante de temps",
-          "contenu": "Un dipôle (R, L) comporte une bobine de résistance $r = 10\\;\\Omega$, d'inductance $L = 0{,}5\\;\\text{H}$ et un conducteur ohmique de résistance $R = 90\\;\\Omega$. Le tout est alimenté sous une tension constante $E = 12\\;\\text{V}$. Calculer la constante de temps $\\tau$ et l'intensité en régime permanent $I_0$.",
-          "conclusion": "La résistance totale est $R_{\\text{tot}} = R + r = 90 + 10 = 100\\;\\Omega$. La constante de temps vaut $\\tau = \\frac{L}{R_{\\text{tot}}} = \\frac{0{,}5}{100} = 5 \\times 10^{-3}\\;\\text{s} = 5\\;\\text{ms}$. L'intensité en régime permanent est $I_0 = \\frac{E}{R_{\\text{tot}}} = \\frac{12}{100} = 0{,}12\\;\\text{A} = 120\\;\\text{mA}$."
+          "numero": "3.2",
+          "titre": "Détermination graphique de $\\tau$ et tension $u_L(t)$",
+          "contenu": [
+            "Deux méthodes graphiques permettent de lire $\\tau$ sur la courbe $i(t)$ :",
+            "1) La tangente à l’origine ($t = 0$) coupe l’asymptote horizontale $i = I_p$ au point d’abscisse $t = \\tau$.",
+            "2) L’abscisse du point d’ordonnée $0,63\\,I_p$ vaut exactement $\\tau$.",
+            "Tension aux bornes de la bobine : $u_L(t) = r i(t) + L\\frac{di}{dt} = r I_p + R I_p e^{-t/\\tau}$ (si $r = 0$, $u_L(t) = E e^{-t/\\tau}$ décroît de $E$ à $0$)."
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Rupture du courant et diode de roue libre",
+      "introduction": [
+        "À l’ouverture d’un circuit contenant une bobine, la brusque coupure de $i$ peut provoquer une surtension dangereuse ($|L\\frac{di}{dt}|$ très grand) et des étincelles : on protège le circuit par une diode de roue libre."
       ],
-      "formules": [
-        "\\tau = \\frac{L}{R + r}",
-        "i(t) = \\frac{E}{R+r} \\left(1 - e^{-\\frac{t}{\\tau}}\\right)",
-        "i(t) = I_0 e^{-\\frac{t}{\\tau}}",
-        "E_m = \\frac{1}{2} L i^2"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Équation de rupture et décroissance exponentielle",
+          "contenu": [
+            "En basculant l’interrupteur (ou grâce à la diode de roue libre), la bobine se décharge dans la résistance $R_t = R + r$ sans générateur : $L\\frac{di}{dt} + R_t i = 0$, avec $i(0) = I_p$.",
+            "La solution est $i(t) = I_p e^{-t/\\tau}$ : à $t = \\tau$, $i(\\tau) = I_p e^{-1} \\approx 0,37\\,I_p$, et l’énergie magnétique $\\frac{1}{2}L I_p^2$ est intégralement dissipée par effet Joule dans les résistances."
+          ],
+          "formules": [
+            "\\tau\\frac{di}{dt} + i = 0 \\implies i(t) = I_p e^{-t/\\tau}, \\qquad i(\\tau) = 0,37\\,I_p"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Exemple résolu complet sur le dipôle $(R, L)$",
+          "contenu": [
+            "Vérifions tous les calculs numériques sur un circuit typique du BAC S1/S2."
+          ],
+          "exemple_resolu": {
+            "titre": "Établissement du courant dans un dipôle $(R, L)$",
+            "enonce": "Un circuit série comporte $E = 12\\text{ V}$, $R = 50\\,\\Omega$ et une bobine ($L = 0,60\\text{ H}$, $r = 10\\,\\Omega$). Calculer $I_p$, $\\tau$, $i(10\\text{ ms})$ et l’énergie magnétique emmagasinée en régime permanent.",
+            "etapes": [
+              "Résistance totale : $R_t = R + r = 60\\,\\Omega$.",
+              "Intensité permanente : $I_p = \\frac{E}{R_t} = \\frac{12}{60} = 0,20\\text{ A}$.",
+              "Constante de temps : $\\tau = \\frac{L}{R_t} = \\frac{0,60}{60} = 0,010\\text{ s} = 10\\text{ ms}$.",
+              "À $t = 10\\text{ ms} = \\tau$ : $i(\\tau) = 0,20(1 - e^{-1}) \\approx 0,126\\text{ A}$.",
+              "Énergie magnétique permanente : $E_m = \\frac{1}{2} L I_p^2 = 0,5 \\times 0,60 \\times (0,20)^2 = 0,012\\text{ J} = 12\\text{ mJ}$."
+            ],
+            "verification": "Tension permanente aux bornes de la bobine : $u_L(\\infty) = r I_p = 10 \\times 0,20 = 2,0\\text{ V}$, et $u_R(\\infty) = 50 \\times 0,20 = 10\\text{ V}$ ($2 + 10 = 12\\text{ V} = E$)."
+          }
+        }
       ]
     }
   ],
@@ -110,166 +182,171 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul de flux et f.e.m. induite dans un laboratoire à Dakar",
-      "enonce": "Une bobine plate comportant $N = 200$ spires circulaires de rayon $r = 5\\text{ cm}$ est placée dans un champ magnétique uniforme perpendiculaire au plan des spires. Le module du champ magnétique varie uniformément de $B_1 = 0{,}0\\text{ T}$ à $B_2 = 0{,}4\\text{ T}$ en une durée $\\Delta t = 0{,}02\\text{ s}$. 1. Calculer le flux magnétique initial et final à travers la bobine. 2. En déduire la valeur absolue de la force électromotrice induite moyenne dans la bobine.",
+      "titre": "Calcul de flux et f.é.m. induite (loi de Faraday)",
+      "enonce": "Une bobine plate ($N = 200$ spires, $S = 25\\text{ cm}^2$, $R = 10\\,\\Omega$) est placée perpendiculairement à $\\vec{B}$. En $\\Delta t = 0,05\\text{ s}$, $B$ passe linéairement de $0,40\\text{ T}$ à $0,10\\text{ T}$. Calculer la f.é.m. induite $e$ et l’intensité $i$.",
       "corrige_etapes": [
-        "Calcul de l'aire d'une spire : $S = \\pi r^2 = \\pi \\times (0{,}05)^2 = 2{,}5 \\pi \\times 10^{-3}\\text{ m}^2$.",
-        "Calcul du flux initial $\\Phi_1 = N \\cdot B_1 \\cdot S = 200 \\times 0 \\times 2{,}5\\pi \\times 10^{-3} = 0\\text{ Wb}$.",
-        "Calcul du flux final $\\Phi_2 = N \\cdot B_2 \\cdot S = 200 \\times 0{,}4 \\times 2{,}5\\pi \\times 10^{-3} = 0{,}2\\pi\\text{ Wb} \\approx 0{,}628\\text{ Wb}$.",
-        "Calcul de la f.e.m. induite moyenne par application de la loi de Faraday : $|e| = \\frac{|\\Phi_2 - \\Phi_1|}{\\Delta t} = \\frac{0{,}2\\pi}{0{,}02} = 10\\pi\\text{ V} \\approx 31{,}4\\text{ V}$."
+        "$S = 25\\times 10^{-4}\\text{ m}^2$. $\\Delta\\Phi = N S (B_2 - B_1) = 200 \\times 25\\times 10^{-4} \\times (0,10 - 0,40) = -0,15\\text{ Wb}$.",
+        "$e = -\\frac{\\Delta\\Phi}{\\Delta t} = -\\frac{-0,15}{0,05} = +3,0\\text{ V}$.",
+        "$i = \\frac{e}{R} = \\frac{3,0}{10} = 0,30\\text{ A}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Identification des caractéristiques d'une bobine réelle",
-      "enonce": "Aux bornes d'une bobine réelle, on applique un générateur de tension continue. En régime permanent sous une tension continue de $U = 6{,}0\\text{ V}$, l'intensité mesurée par un ampermètre est $I = 0{,}30\\text{ A}$. 1. Déterminer la résistance interne $r$ de la bobine. 2. Lorsque le courant est établi, la bobine emmagasine une énergie magnétique $E_m = 0{,}040\\text{ J}$. Calculer son inductance $L$.",
+      "titre": "Inductance propre d’un solénoïde long",
+      "enonce": "Un solénoïde long de longueur $\\ell = 50\\text{ cm}$ et de rayon $R = 2\\text{ cm}$ comporte $N = 1\\,000$ spires. Calculer son inductance propre $L$.",
       "corrige_etapes": [
-        "En régime permanent, la bobine se comporte comme un simple conducteur ohmique de résistance $r$ car la dérivée $\\frac{di}{dt}$ est nulle. D'où la loi d'Ohm : $U = r \\cdot I$.",
-        "On en déduit la résistance interne : $r = \\frac{U}{I} = \\frac{6{,}0}{0{,}30} = 20\\;\\Omega$.",
-        "L'expression de l'énergie magnétique emmagasinée en régime permanent est $E_m = \\frac{1}{2} L I^2$.",
-        "On isole l'inductance $L$ : $L = \\frac{2 E_m}{I^2} = \\frac{2 \\times 0{,}040}{(0{,}30)^2} = \\frac{0{,}080}{0{,}090} \\approx 0{,}89\\text{ H}$."
+        "$S = \\pi R^2 = \\pi (0,02)^2 = 4\\pi\\times 10^{-4}\\text{ m}^2$.",
+        "$L = \\mu_0 \\frac{N^2 S}{\\ell} = 4\\pi\\times 10^{-7} \\times \\frac{10^6 \\times 4\\pi\\times 10^{-4}}{0,50} \\approx 3,16\\times 10^{-3}\\text{ H} = 3,16\\text{ mH}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Établissement du courant dans un circuit (R, L) à Thiès",
-      "enonce": "On associe en série un générateur de f.e.m. $E = 12\\text{ V}$ et de résistance interne négligeable, un conducteur ohmique de résistance $R = 50\\;\\Omega$ et une bobine d'inductance $L = 0{,}20\\text{ H}$ et de résistance interne $r = 10\\;\\Omega$. 1. Établir l'équation différentielle régissant l'intensité $i(t)$ du courant lors de la fermeture du circuit. 2. Préciser l'expression de la constante de temps $\\tau$ et calculer sa valeur numérique. 3. Calculer l'intensité du courant à l'instant $t = \\tau$.",
+      "type": "Application",
+      "titre": "Exploitation graphique de la courbe $i(t)$ d’un dipôle $(R, L)$",
+      "enonce": "Sur un oscillogramme d’établissement du courant ($E = 6\\text{ V}$, $R = 100\\,\\Omega$), on lit $I_p = 50\\text{ mA}$ et la tangente à l’origine coupe l’asymptote à $t = 2,5\\text{ ms}$. En déduire la résistance interne $r$ et l’inductance $L$ de la bobine.",
       "corrige_etapes": [
-        "Loi d'additivité des tensions : $E = u_R + u_B = R i + (r i + L \\frac{di}{dt}) = (R+r)i + L \\frac{di}{dt}$.",
-        "Équation différentielle : $\\frac{L}{R+r} \\frac{di}{dt} + i = \\frac{E}{R+r}$.",
-        "Résistance totale $R_{\\text{tot}} = 50 + 10 = 60\\;\\Omega$. Constante de temps $\\tau = \\frac{0{,}20}{60} = \\frac{1}{300}\\text{ s} \\approx 3{,}33\\text{ ms}$.",
-        "Expression de l'intensité : $i(t) = \\frac{E}{R+r} (1 - e^{-t/\\tau})$. Pour $t = \\tau$, $i(\\tau) = \\frac{12}{60} (1 - e^{-1}) = 0{,}20 \\times (1 - 0{,}368) = 0{,}20 \\times 0{,}632 = 0{,}1264\\text{ A} \\approx 126\\text{ mA}$."
+        "$R_t = R + r = \\frac{E}{I_p} = \\frac{6}{0,050} = 120\\,\\Omega \\implies r = 120 - 100 = 20\\,\\Omega$.",
+        "$\\tau = 2,5\\text{ ms} = 2,5\\times 10^{-3}\\text{ s} \\implies L = R_t \\tau = 120 \\times 2,5\\times 10^{-3} = 0,30\\text{ H}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma du montage en série comprenant un générateur de tension E, un interrupteur K, un conducteur ohmique R et une bobine (L, r)."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Exploitation d'un enregistrement d'oscilloscope au baccalauréat sénégalais",
-      "enonce": "Dans le cadre d'une séance de travaux pratiques à Saint-Louis, un groupe d'élèves visualise à l'oscilloscope la tension aux bornes d'un conducteur ohmique lors de l'établissement du courant dans un dipôle (R, L). La sensibilité horizontale est de $2\\text{ ms/division}$ et la tension maximale lue sur l'écran correspond à $4\\text{ divisions}$ pour une tension totale de $8\\text{ V}$. 1. Déterminer graphiquement la constante de temps $\\tau$ du dipôle sachant que pour $t = \\tau$, la tension atteint $63\\%$ de sa valeur maximale. 2. Sachant que la résistance totale vaut $R_{\\text{tot}} = 80\\;\\Omega$, calculer l'inductance $L$ de la bobine. 3. Calculer l'énergie maximale emmagasinée par la bobine.",
+      "type": "Approfondissement",
+      "titre": "Barre mobile sur rails de Laplace (générateur induit)",
+      "enonce": "Une tige $MN$ de longueur $\\ell = 20\\text{ cm}$ glisse à vitesse constante $v = 4\\text{ m}\\cdot\\text{s}^{-1}$ sur deux rails fermés par $R = 2\\,\\Omega$, dans un champ vertical $B = 0,5\\text{ T}$. Calculer la f.é.m. induite $|e|$, le courant $i$ et la force de Laplace freinatrice $F$.",
       "corrige_etapes": [
-        "La tension maximale est $U_{\\max} = 8\\text{ V}$. La valeur à $63\\%$ est $0{,}63 \\times 8\\text{ V} = 5{,}04\\text{ V}$.",
-        "En reportant cette valeur sur la courbe expérimentale visualisée, on trouve l'abscisse correspondante : $2{,}5\\text{ divisions}$.",
-        "La constante de temps vaut donc $\\tau = 2{,}5 \\text{ div} \\times 2\\text{ ms/div} = 5\\text{ ms} = 5 \\times 10^{-3}\\text{ s}$.",
-        "L'inductance est $L = \\tau \\cdot R_{\\text{tot}} = 5 \\times 10^{-3} \\times 80 = 0{,}40\\text{ H}$.",
-        "L'intensité maximale est $I_0 = \\frac{U_{\\max}}{R} = \\frac{8}{80} = 0{,}10\\text{ A}$. L'énergie maximale est $E_{m,\\max} = \\frac{1}{2} L I_0^2 = \\frac{1}{2} \\times 0{,}40 \\times (0{,}10)^2 = 0{,}20 \\times 0{,}01 = 2 \\times 10^{-3}\\text{ J} = 2\\text{ mJ}$."
+        "En un temps $dt$, la surface balayée varie de $dS = \\ell v\\,dt$, donc $|e| = \\left|\\frac{d\\Phi}{dt}\\right| = B\\ell v = 0,5 \\times 0,20 \\times 4 = 0,40\\text{ V}$.",
+        "$i = \\frac{|e|}{R} = \\frac{0,40}{2} = 0,20\\text{ A}$.",
+        "Par la loi de Lenz, la force de Laplace s’oppose au mouvement : $F = i\\ell B = 0,20 \\times 0,20 \\times 0,5 = 0,020\\text{ N}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Représentation graphique de la tension aux bornes du conducteur ohmique en fonction du temps montrant une courbe croissante asymptotique."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Spire en rotation uniforme dans $\\vec{B}$ (principe de l’alternateur, type BAC S1)",
+      "enonce": "Une bobine ($N = 100$ spires, $S = 40\\text{ cm}^2$) tourne à $\\omega = 100\\pi\\text{ rad}\\cdot\\text{s}^{-1}$ dans $B = 0,25\\text{ T}$ ($\\theta(t) = \\omega t$). Exprimer $\\Phi(t)$, $e(t)$ et la valeur maximale $E_m$ de la f.é.m. sinusoïdale.",
+      "corrige_etapes": [
+        "$\\Phi(t) = N B S \\cos(\\omega t) = 0,10\\cos(100\\pi t)$ (en $\\text{Wb}$).",
+        "$e(t) = -\\frac{d\\Phi}{dt} = N B S \\omega \\sin(\\omega t) = 10\\pi\\sin(100\\pi t) \\approx 31,4\\sin(100\\pi t)\\text{ V}$.",
+        "Amplitude : $E_m = 10\\pi \\approx 31,4\\text{ V}$ (et fréquence $f = 50\\text{ Hz}$, fréquence du réseau Senelec !)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rupture du courant et bilan énergétique (type BAC S2)",
+      "enonce": "Une bobine ($L = 0,40\\text{ H}$, $r = 10\\,\\Omega$) parcourue par $I_p = 0,50\\text{ A}$ se décharge à travers $R = 30\\,\\Omega$.\n1) Donner $i(t)$ et calculer l’instant $t_1$ où $i(t_1) = 0,10\\text{ A}$ ($\\ln 5 \\approx 1,609$).\n2) Calculer l’énergie totale dissipée par effet Joule.",
+      "corrige_etapes": [
+        "1) $R_t = 40\\,\\Omega$, $\\tau = \\frac{0,40}{40} = 0,010\\text{ s} = 10\\text{ ms}$. $i(t) = 0,50 e^{-100t}$.",
+        "$0,50 e^{-100 t_1} = 0,10 \\iff e^{-100 t_1} = \\frac{1}{5} \\iff t_1 = \\frac{\\ln 5}{100} \\approx 0,0161\\text{ s} = 16,1\\text{ ms}$.",
+        "2) Toute l’énergie magnétique initiale est convertie en chaleur : $W_J = E_m(0) = \\frac{1}{2} L I_p^2 = 0,5 \\times 0,40 \\times 0,25 = 0,050\\text{ J} = 50\\text{ mJ}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'unité légale du flux magnétique dans le Système International ?",
-      "options": [
-        "Le tesla (T)",
-        "Le weber (Wb)",
-        "Le henry (H)",
-        "Levolt (V)"
-      ],
+      "question": "D’après la loi de Faraday, la f.é.m. induite $e$ vaut :",
+      "options": ["$e = +\\frac{d\\Phi}{dt}$", "$e = -\\frac{d\\Phi}{dt}$", "$e = -L i$", "$e = R i$"],
       "correctIndex": 1,
-      "explanation": "Le flux magnétique s'exprime en webers (Wb), tandis que le champ magnétique s'exprime en teslas (T)."
+      "explanation": "$e = -\\frac{d\\Phi}{dt}$ (le signe $-$ traduit la loi de Lenz)."
     },
     {
-      "question": "Que traduit le signe moins présent dans l'expression de la loi de Faraday $e = -\\frac{d\\Phi}{dt}$ ?",
-      "options": [
-        "La loi de Lenz, indiquant que le courant induit s'oppose par ses effets à la variation de flux qui lui donne naissance",
-        "La diminution inéluctable de l'énergie thermique par effet Joule",
-        "Le sens conventionnel du courant électrique du pôle positif vers le pôle négatif",
-        "La perte de charge progressive du condensateur associé"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le signe moins est l'expression mathématique de la loi de Lenz, traduisant le principe d'opposition électromagnétique."
-    },
-    {
-      "question": "Aux bornes d'une bobine idéale d'inductance L, quelle est l'expression de la tension instantanée u(t) ?",
-      "options": [
-        "u(t) = R \\cdot i(t)",
-        "u(t) = L \\cdot \\frac{di}{dt}",
-        "u(t) = \\frac{1}{C} \\int i dt",
-        "u(t) = -L \\cdot i(t)"
-      ],
+      "question": "Si le flux $\\Phi$ à travers un circuit reste CONSTANT dans le temps, la f.é.m. induite vaut :",
+      "options": ["$NBS$", "$0\\text{ V}$", "$-\\Phi$", "$L i$"],
       "correctIndex": 1,
-      "explanation": "Pour une bobine idéale (résistance interne nulle), la tension est égale à $L \\frac{di}{dt}$ en convention récepteur."
+      "explanation": "Il n’y a induction que si le flux VARIE : $\\frac{d\\Phi}{dt} = 0 \\implies e = 0$."
     },
     {
-      "question": "Quelle est l'expression correcte de la constante de temps $\\tau$ d'un dipôle (R, L) série comprenant une bobine (L, r) et un conducteur ohmique R ?",
-      "options": [
-        "\\tau = R \\cdot L",
-        "\\tau = \\frac{R+r}{L}",
-        "\\tau = \\frac{L}{R+r}",
-        "\\tau = \\frac{L}{R - r}"
-      ],
-      "correctIndex": 2,
-      "explanation": "La constante de temps est homogène à un temps et s'exprime par le rapport de l'inductance sur la résistance totale du circuit : $\\tau = \\frac{L}{R+r}$."
-    },
-    {
-      "question": "Peut-on observer une discontinuité brusque de l'intensité du courant traversant une bobine ?",
-      "options": [
-        "Oui, l'intensité saute instantanément d'une valeur à une autre lors de la commutation",
-        "Non, l'intensité du courant dans une bobine est une fonction continue du temps",
-        "Oui, uniquement si le circuit comporte un condensateur en parallèle",
-        "Non, sauf si la résistance est infinie"
-      ],
+      "question": "Quelle grandeur physique est toujours CONTINUE aux bornes d’une bobine ?",
+      "options": ["La tension $u_L(t)$", "L’intensité $i(t)$", "La dérivée $\\frac{di}{dt}$", "La puissance"],
       "correctIndex": 1,
-      "explanation": "L'inertie magnétique de la bobine empêche toute variation discontinue de l'intensité du courant."
+      "explanation": "Une bobine s’oppose aux variations brutales du courant : $i(t)$ est toujours continue."
     },
     {
-      "question": "Quelle est l'expression de l'énergie magnétique emmagasinée par une bobine d'inductance L parcourue par un courant I ?",
-      "options": [
-        "E_m = \\frac{1}{2} C U^2",
-        "E_m = L \\cdot I",
-        "E_m = \\frac{1}{2} L I^2",
-        "E_m = R \\cdot I^2 \\cdot t"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'énergie emmagasinée sous forme magnétique par une bobine est donnée par la formule classique $E_m = \\frac{1}{2} L I^2$."
+      "question": "Quelle est la constante de temps $\\tau$ d’un circuit $(R, L)$ de résistance totale $R_t = R + r$ ?",
+      "options": ["$\\tau = R_t L$", "$\\tau = \\frac{L}{R_t}$", "$\\tau = \\frac{R_t}{L}$", "$\\tau = \\sqrt{L R_t}$"],
+      "correctIndex": 1,
+      "explanation": "$\\tau = \\frac{L}{R + r}$ (en secondes)."
+    },
+    {
+      "question": "Lors de l’établissement du courant dans $(R, L)$, que vaut $i(\\tau)$ ?",
+      "options": ["$0,37\\,I_p$", "$0,63\\,I_p$", "$0,50\\,I_p$", "$I_p$"],
+      "correctIndex": 1,
+      "explanation": "$i(\\tau) = I_p(1 - e^{-1}) \\approx 0,63\\,I_p$."
+    },
+    {
+      "question": "Lors de la rupture du courant dans $(R, L)$, que vaut $i(\\tau)$ ?",
+      "options": ["$0,63\\,I_p$", "$0,37\\,I_p$", "$0$", "$0,50\\,I_p$"],
+      "correctIndex": 1,
+      "explanation": "$i(\\tau) = I_p e^{-1} \\approx 0,37\\,I_p$."
+    },
+    {
+      "question": "Quelle est l’énergie magnétique emmagasinée dans une bobine d’inductance $L$ parcourue par $i$ ?",
+      "options": ["$L i^2$", "$\\frac{1}{2} L i^2$", "$\\frac{1}{2} L^2 i$", "$L \\frac{di}{dt}$"],
+      "correctIndex": 1,
+      "explanation": "$E_m = \\frac{1}{2} L i^2$ (en joules)."
+    },
+    {
+      "question": "À quoi sert une diode de roue libre montée en parallèle d’une bobine ?",
+      "options": ["À augmenter $I_p$", "À éviter la surtension et l’étincelle à l’ouverture de l’interrupteur", "À redresser le courant alternatif", "À charger la bobine plus vite"],
+      "correctIndex": 1,
+      "explanation": "Elle offre un chemin fermé au courant lors de l’ouverture, évitant une rupture brutale ($\\frac{di}{dt} \\to -\\infty$)."
+    },
+    {
+      "question": "En convention récepteur, la tension aux bornes d’une bobine réelle $(L, r)$ s’écrit :",
+      "options": ["$u_L = r i - L\\frac{di}{dt}$", "$u_L = r i + L\\frac{di}{dt}$", "$u_L = L i + r\\frac{di}{dt}$", "$u_L = -L\\frac{di}{dt}$"],
+      "correctIndex": 1,
+      "explanation": "En convention récepteur : $u_L = r i + L\\frac{di}{dt}$."
+    },
+    {
+      "question": "Comment varie l’inductance $L = \\mu_0 \\frac{N^2 S}{\\ell}$ d’un solénoïde si on double le nombre de spires $N$ (à $S, \\ell$ fixés) ?",
+      "options": ["Doublée", "Multipliée par $4$", "Divisée par $2$", "Inchangée"],
+      "correctIndex": 1,
+      "explanation": "$L$ est proportionnelle à $N^2$, donc $2^2 = 4$."
+    },
+    {
+      "question": "Une tige de longueur $\\ell$ glisse à vitesse $v$ perpendiculairement à $\\vec{B}$. Quelle est la f.é.m. induite $|e|$ ?",
+      "options": ["$B\\ell / v$", "$B\\ell v$", "$\\frac{1}{2} B\\ell v^2$", "$B v / \\ell$"],
+      "correctIndex": 1,
+      "explanation": "$|e| = \\frac{d\\Phi}{dt} = B\\ell\\frac{dx}{dt} = B\\ell v$."
+    },
+    {
+      "question": "Que vaut la tension $u_L(0^+)$ juste après la fermeture de l’interrupteur ($i(0^+) = 0$) ?",
+      "options": ["$0\\text{ V}$", "$E$", "$r I_p$", "$E / 2$"],
+      "correctIndex": 1,
+      "explanation": "Comme $i(0^+) = 0$, $u_R(0^+) = 0$, donc par la loi des mailles $u_L(0^+) = E$."
     }
   ],
   "fiche_memo": [
-    "Flux magnétique à travers une spire : $\\Phi = B \\cdot S \\cdot \\cos(\\alpha)$ en webers (Wb).",
-    "Loi de Faraday et Lenz : $e = -\\frac{d\\Phi_{\\text{total}}}{dt}$.",
-    "Tension aux bornes d'une bobine réelle : $u_B = r \\cdot i + L \\frac{di}{dt}$.",
-    "Constante de temps d'un dipôle (R, L) : $\\tau = \\frac{L}{R+r}$, exprimée en secondes (s).",
-    "Évolution de l'intensité lors de l'établissement du courant : $i(t) = I_0 \\left(1 - e^{-t/\\tau}\\right)$.",
-    "Énergie magnétique emmagasinée : $E_m = \\frac{1}{2} L I^2$ en joules (J)."
+    "Flux magnétique : $\\Phi = NBS\\cos\\theta$ (en $\\text{Wb}$). Loi de Faraday : $e = -\\frac{d\\Phi}{dt}$, $i = \\frac{e}{R}$, $|q| = \\frac{|\\Delta\\Phi|}{R}$.",
+    "Loi de Lenz : le courant induit s’oppose par ses effets à la cause qui lui a donné naissance.",
+    "Bobine réelle $(L, r)$ : $\\Phi_p = Li$, $L_{\\text{sol}} = \\mu_0\\frac{N^2 S}{\\ell}$, $u_L = ri + L\\frac{di}{dt}$, $E_m = \\frac{1}{2}Li^2$.",
+    "Dipôle $(R, L)$ : $\\tau = \\frac{L}{R + r}$, $I_p = \\frac{E}{R + r}$, $i(t)$ toujours continue.",
+    "Établissement : $i(t) = I_p(1 - e^{-t/\\tau})$ ($i(\\tau) = 0,63\\,I_p$).",
+    "Rupture : $i(t) = I_p e^{-t/\\tau}$ ($i(\\tau) = 0,37\\,I_p$)."
   ],
   "lexique": [
-    {
-      "terme": "Flux magnétique",
-      "definition": "Grandeur physique traduisant le nombre de lignes de champ magnétique qui traversent une surface donnée."
-    },
-    {
-      "terme": "Induction électromagnétique",
-      "definition": "Phénomène physique conduisant à l'apparition d'une force électromotrice dans un circuit soumis à un flux magnétique variable."
-    },
-    {
-      "terme": "Loi de Lenz",
-      "definition": "Principe selon lequel les effets du courant induit s'opposent aux causes qui lui ont donné naissance."
-    },
-    {
-      "terme": "Auto-induction",
-      "definition": "Phénomène par lequel un circuit parcouru par un courant variable crée un flux propre induisant en son sein une f.e.m."
-    },
-    {
-      "terme": "Inductance propre",
-      "definition": "Caractéristique propre d'une bobine, notée L et exprimée en henrys, traduisant son inertie magnétique."
-    },
-    {
-      "terme": "Constante de temps",
-      "definition": "Paramètre temporel caractérisant la rapidité d'établissement ou de rupture du régime transitoire d'un dipôle (R, L)."
-    }
+    { "terme": "Flux magnétique $\\Phi$", "definition": "Grandeur algébrique $\\Phi = NBS\\cos\\theta$ (en weber) mesurant le champ traversant une surface." },
+    { "terme": "Loi de Lenz", "definition": "Loi de modération : les effets de l’induction s’opposent toujours à la cause qui la produit." },
+    { "terme": "Auto-induction", "definition": "Induction créée dans une bobine par la variation de son propre courant $i(t)$." },
+    { "terme": "Inductance propre $L$", "definition": "Coefficient positif (en henry $\\text{H}$) liant le flux propre au courant : $\\Phi_p = Li$." },
+    { "terme": "Constante de temps $\\tau$", "definition": "Durée caractéristique $\\tau = \\frac{L}{R + r}$ du régime transitoire d’un dipôle $(R, L)$." },
+    { "terme": "Diode de roue libre", "definition": "Diode protégeant un circuit inductif contre les surtensions lors de l’ouverture." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Électricité",
-  "resume_court": "Étude approfondie du flux magnétique, des lois de Faraday et de Lenz, du phénomène d'auto-induction ainsi que de la dynamique du dipôle (R, L) en régime transitoire et permanent."
+  "flashcards": [
+    { "tag": "Faraday", "front": "Quelle est la formule de la loi de Faraday ?", "back": "$e = -\\frac{d\\Phi}{dt}$ (et $e = -L\\frac{di}{dt}$ en auto-induction)." },
+    { "tag": "Continuité", "front": "Quelle grandeur ne peut pas subir de discontinuité dans un dipôle $(R, L)$ ?", "back": "L’intensité $i(t)$ (tandis que $u_L(t)$ peut sauter brusquement !)." },
+    { "tag": "Constante de temps", "front": "Quelle est l’expression de $\\tau$ dans un circuit $(R, L, r)$ ?", "back": "$\\tau = \\frac{L}{R + r}$ (ne jamais oublier la résistance interne $r$ de la bobine !)." },
+    { "tag": "Établissement", "front": "Quelle est l’expression de $i(t)$ lors de l’établissement du courant ?", "back": "$i(t) = I_p(1 - e^{-t/\\tau})$ avec $I_p = \\frac{E}{R + r}$." },
+    { "tag": "Énergie", "front": "Quelle est l’énergie emmagasinée par une bobine ?", "back": "$E_m = \\frac{1}{2} L i^2$ (en joules)." },
+    { "tag": "Graphique", "front": "Comment lire $\\tau$ sur la courbe $i(t)$ d’établissement ?", "back": "Intersection de la tangente en $t = 0$ avec l’asymptote $I_p$, ou abscisse correspondant à $0,63\\,I_p$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

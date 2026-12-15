@@ -3,239 +3,331 @@
   "niveau": "terminale",
   "serie": "L2",
   "matiere": "physique-chimie",
+  "partie": "Partie 7 : Programme spécifique Série L2",
   "numero_chapitre": 26,
   "titre_chapitre": "Matières plastiques et textiles",
+  "resume_court": "Polymères, monomères, motif et degré de polymérisation $n = M_{\\text{polymère}} / M_{\\text{monomère}}$, polyaddition (PE, PP, PVC, PS) vs polycondensation (PET, Nylon), thermoplastiques vs thermodurcissables, tests d’identification et recyclage des plastiques, et classification des fibres textiles (naturelles, artificielles, synthétiques).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Définir un polymère, un monomère et le degré de polymérisation",
-    "Distinguer polyaddition et polycondensation ainsi que thermoplastiques et thermodurcissables",
-    "Identifier les principales matières plastiques (PE, PVC, PET, PS)",
-    "Distinguer fibres textiles naturelles, artificielles et synthétiques"
+    "Définir un monomère, un polymère, le motif de répétition et calculer le degré de polymérisation $n = \\frac{M_{\\text{polymère}}}{M_{\\text{monomère}}}$.",
+    "Distinguer une polyaddition (PE, PVC, PS) d’une polycondensation (PET, polyamides/Nylon) et écrire les équations de polymérisation.",
+    "Différencier les thermoplastiques (recyclables à chaud) des thermodurcissables et identifier les plastiques usuels par des tests simples (densité, test de Belstein).",
+    "Classer les fibres textiles (naturelles comme le coton sénégalais, artificielles comme la viscose, synthétiques comme le polyester et le Nylon) et discuter les enjeux du recyclage."
   ],
   "prerequis": [
-    "Notions de liaison covalente et de chimie organique de base",
-    "Notions de mole et de masse molaire moléculaire"
+    "Liaisons covalentes simples et doubles ($\\text{C=C}$).",
+    "Masses molaires moléculaires et fonctions ester / amide.",
+    "Notions de densité par rapport à l’eau."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment appelle-t-on la petite molécule de départ qui s’enchaîne $n$ fois pour former un polymère ?",
+      "options": ["Un isomère", "Un monomère", "Un catalyseur", "Un solvant"],
+      "correctIndex": 1,
+      "explanation": "Un polymère (macromolécule) est formé par l’enchaînement d’un très grand nombre $n$ de monomères."
+    },
+    {
+      "question": "Lequel de ces plastiques est formé par POLYADDITION de l’éthylène $\\text{CH}_2\\text{=CH}_2$ ?",
+      "options": ["Le PVC", "Le polyéthylène (PE)", "Le polystyrène (PS)", "Le Nylon"],
+      "correctIndex": 1,
+      "explanation": "$n\\,\\text{CH}_2\\text{=CH}_2 \\to -(\\text{CH}_2\\text{—CH}_2)_n-$ : c’est le polyéthylène (PE)."
+    },
+    {
+      "question": "Parmi les familles suivantes, laquelle peut être fondue et remoulée plusieurs fois (recyclable mécaniquement) ?",
+      "options": ["Les thermodurcissables", "Les thermoplastiques", "La bakélite", "Les cendres"],
+      "correctIndex": 1,
+      "explanation": "Les thermoplastiques (chaînes linéaires non réticulées) ramollissent à la chaleur et sont recyclables."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Généralités sur les polymères et les matières plastiques",
-      "explication_complete": [
-        "Un polymère est une macromolécule constituée par la répétition d'un grand nombre de motifs structuraux élémentaires appelés monomères, reliés entre eux par des liaisons covalentes. Le nombre moyen de motifs monomères constituant la macromolécule est appelé le degré de polymérisation, noté $n$.",
-        "La réaction chimique conduisant à la formation d'un polymère à partir de monomères est la polymérisation. On distingue principalement deux types de réactions de polymérisation : la polyaddition et la polycondensation.",
-        "La polyaddition est une réaction d'addition successive de monomères insaturés (comportant généralement une double liaison carbone-carbone $C=C$) sans élimination de sous-produit. Par exemple, la formation du polyéthylène à partir de l'éthylène.",
-        "La polycondensation est une réaction d'addition entre des monomères portant des groupes fonctionnels réactifs, accompagnée de l'élimination de petites molécules telles que l'eau ($H_2O$) ou le chlorure d'hydrogène ($HCl$)."
+      "titre": "1. Polymères, monomères et degré de polymérisation",
+      "introduction": [
+        "Les matières plastiques sont constituées de macromolécules géantes appelées POLYMÈRES, issues de la pétrochimie (craquage du pétrole). Elles sont partout : bouteilles, tuyaux, emballages, textiles, matériel médical."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Degré de polymérisation et masse molaire",
-          "contenu": "La masse molaire moyenne $M$ d'un polymère s'exprime en fonction de la masse molaire du motif monomère $M_m$ et du degré de polymérisation $n$ par la relation : $M = n \times M_m$. Pour les polymères commerciaux, $n$ varie généralement entre 100 et 10 000."
+          "numero": "1.1",
+          "titre": "Monomère, motif et degré de polymérisation $n$",
+          "contenu": [
+            "Une polymérisation associe un très grand nombre $n$ ($n$ de quelques centaines à plusieurs dizaines de milliers) de petites molécules appelées MONOMÈRES.",
+            "En POLYADDITION (sans perte de petite molécule), le motif qui se répète a exactement la même masse molaire que le monomère : le degré de polymérisation moyen vaut $n = \\frac{M_{\\text{polymère}}}{M_{\\text{monomère}}}$."
+          ],
+          "formules": [
+            "n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de la masse molaire d'un PVC",
-          "contenu": "Considérons le polychlorure de vinyle (PVC) de degré de polymérisation $n = 1000$. Le motif monomère est le chlorure de vinyle de formule $C_2H_3Cl$. Calculons la masse molaire du polymère.",
-          "conclusion": "Masse molaire du motif $M_m = 2 \times 12 + 3 \times 1 + 35,5 = 62,5 \\text{ g/mol}$. La masse molaire du polymère est $M = 1000 \times 62,5 = 62 500 \\text{ g/mol}$."
+          "numero": "1.2",
+          "titre": "Polyaddition vs Polycondensation",
+          "contenu": [
+            "- POLYADDITION : ouverture d’une double liaison $\\text{C=C}$ d’un monomère insaturé sans aucune élimination de sous-produit : $n\\,\\text{CH}_2\\text{=CH—X} \\to -(\\text{CH}_2\\text{—CHX})_n-$.",
+            "- POLYCONDENSATION : réaction entre deux molécules bifonctionnelles (diacide + dialcool $\\to$ polyester PET ; diacide + diamine $\\to$ polyamide Nylon) avec ÉLIMINATION d’une petite molécule (souvent $\\text{H}_2\\text{O}$ ou $\\text{HCl}$)."
+          ]
         }
-      ],
-      "formules": [
-        "M = n \\times M_m",
-        "n = \\frac{M}{M_m}"
       ]
     },
     {
-      "titre": "2. Classification des matières plastiques : Thermoplastiques et Thermodurcissables",
-      "explication_complete": [
-        "Les matières plastiques sont des matériaux organiques synthétiques ou artificiels constitués de polymères auxquels on ajoute souvent des additifs (plastifiants, colorants, stabilisants) pour améliorer leurs propriétés mécaniques ou thermiques.",
-        "Les polymères thermoplastiques sont constitués de macromolécules linéaires ou ramifiées, reliées entre elles uniquement par des liaisons intermoléculaires faibles (liaisons de Van der Waals ou liaisons hydrogène). Sous l'action de la chaleur, ils se ramollissent, fondent et peuvent être moulés plusieurs fois sans altération chimique majeure de leur structure. Exemples : le polyéthylène (PE), le polychlorure de vinyle (PVC), le polytéréphtalate d'éthylène (PET), le polystyrène (PS).",
-        "Les polymères thermodurcissables sont constitués de macromolécules tridimensionnelles reliées par un réseau de liaisons covalentes fortes (réticulation). Lors du premier chauffage (durant leur mise en forme), ils durcissent de manière irréversible. Un chauffage ultérieur ne les fait pas fondre mais provoque leur dégradation thermique. Exemples : les résines époxydes, les polyuréthanes, la bakélite."
+      "titre": "2. Les grandes matières plastiques et leurs tests d’identification",
+      "introduction": [
+        "Connaître les $5$ grands plastiques courants, leurs codes de recyclage et leurs tests simples permet de trier efficacement les déchets."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Comportement thermique",
-          "contenu": "Ne pas confondre la fusion d'un thermoplastique (processus physique réversible) avec la dégradation thermique d'un thermodurcissable (rupture irréversible des liaisons covalentes du réseau tridimensionnel)."
+          "numero": "2.1",
+          "titre": "Tableau des principaux plastiques (PE, PP, PVC, PS, PET)",
+          "contenu": [
+            "Voici les caractéristiques essentielles à retenir pour le BAC L2 :"
+          ],
+          "tableau": {
+            "headers": ["Plastique (Code)", "Monomère", "Test caractéristique", "Usages courants"],
+            "rows": [
+              ["PET (1)", "Diacide + éthylène glycol", "Coule dans l’eau ($d \\approx 1,38$)", "Bouteilles d’eau minérale, fibres polaires"],
+              ["PE (2 / 4)", "Éthylène $\\text{CH}_2\\text{=CH}_2$", "FLOTTE sur l’eau douce ($d \\approx 0,92\\text{–}0,96$)", "Sacs, bidons, flacons, bouchons"],
+              ["PVC (3)", "Chlorure de vinyle $\\text{CH}_2\\text{=CHCl}$", "Test de BELSTEIN (+) : flamme VERTE (présence de $\\text{Cl}$)", "Tuyaux de plomberie, gaines de câbles"],
+              ["PP (5)", "Propène $\\text{CH}_2\\text{=CH—CH}_3$", "Flotte sur l’eau ($d \\approx 0,90$)", "Pare-chocs, pots de yaourt, cordages"],
+              ["PS (6)", "Styrène $\\text{CH}_2\\text{=CH—C}_6\\text{H}_5$", "Soluble dans l’acétone ; coule en eau douce ($d \\approx 1,05$)", "Gobelets, isolant expansé, boîtiers"]
+            ]
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Identification pratique des plastiques courants",
-          "contenu": "Pour identifier les matières plastiques dans l'industrie ou au laboratoire (par exemple dans le cadre de la gestion des déchets plastiques à Dakar), on utilise des tests simples : test de flottaison dans l'eau (le PE et le PP flottent, le PVC et le PET coulent) et test de comportement au feu."
+          "numero": "2.2",
+          "titre": "Thermoplastiques vs Thermodurcissables et gestion environnementale",
+          "contenu": [
+            "- THERMOPLASTIQUES (PE, PP, PVC, PS, PET) : chaînes linéaires ou ramifiées, ramollissent à chaud et durcissent au froid de façon réversible $\\implies$ RECYCLABLES.",
+            "- THERMODURCISSABLES (bakélite, résines époxy) : chaînes fortement réticulées en réseau 3D, ne fondent pas à chaud (carbonisent directement) $\\implies$ non recyclables par fusion.",
+            "- Enjeu au Sénégal : les sacs plastiques non biodégradables (durée de vie $100\\text{ à } 400\\text{ ans}$) polluent les sols, les plages et tuent le bétail ; d’où la loi sénégalaise interdisant les plastiques à usage unique et favorisant le tri/recyclage."
+          ]
         }
-      ],
-      "formules": []
+      ]
     },
     {
-      "titre": "3. Fibres textiles naturelles, artificielles et synthétiques",
-      "explication_complete": [
-        "Une fibre textile est un filament ou un fil utilisé pour la confection de tissus et d'ouvrages textiles. Les fibres textiles sont classées en trois grandes catégories selon leur origine et leur mode de fabrication.",
-        "Les fibres naturelles proviennent directement de la nature : règne végétal (coton, lin, chanvre, jute), règne animal (laine, soie) ou règne minéral (amiante, bien que son usage soit interdit pour des raisons sanitaires). Le coton, très cultivé dans les zones rurales du Sénégal, est constitué essentiellement de cellulose.",
-        "Les fibres artificielles sont obtenues par modification chimique d'un polymère naturel existant, généralement la cellulose extraite du bois ou du coton. La plus connue est la viscose (ou rayonne).",
-        "Les fibres synthétiques sont issues de la synthèse chimique à partir de petites molécules dérivées du pétrole (pétrochimie). Les plus importantes sont les polyamides (comme le nylon) et les polyesters (comme le t的时éron)."
+      "titre": "3. Les fibres textiles : naturelles, artificielles et synthétiques",
+      "introduction": [
+        "L’industrie textile (du coton de la région de Tambacounda/Kolda aux tissus synthétiques modernes) repose sur trois grandes catégories de fibres macromoléculaires."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Propriétés comparées des fibres",
-          "contenu": "Les fibres naturelles absorbent généralement bien l'humidité (confortables sous le climat tropical sénégalais), tandis que les fibres synthétiques sèchent rapidement, sont infroissables mais possèdent une faible reprise d'humidité et une sensibilité à la chaleur (risque de fusion au repassage)."
+          "numero": "3.1",
+          "titre": "Classification des fibres textiles",
+          "contenu": [
+            "- Fibres NATURELLES : directement issues de la nature sans transformation chimique de la macromolécule : origine végétale (coton, lin, chanvre $\\to$ cellulose) ou animale (laine, soie $\\to$ protéines).",
+            "- Fibres ARTIFICIELLES : obtenues par transformation chimique d’un polymère NATUREL (ex. la viscose / rayonne et l’acétate de cellulose obtenus à partir de la cellulose du bois).",
+            "- Fibres SYNTHÉTIQUES : fabriquées entièrement par synthèse chimique à partir du pétrole (ex. polyamides comme le Nylon 6,6 ; polyesters comme le Tergal/PET ; acryliques)."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Exemple résolu : calcul de degré de polymérisation et combustion du PVC",
+          "contenu": [
+            "Appliquons les calculs de masse molaire sur le polychlorure de vinyle (PVC)."
+          ],
+          "exemple_resolu": {
+            "titre": "Degré de polymérisation et pourcentage de chlore dans le PVC",
+            "enonce": "Un échantillon de PVC ($-(\\text{CH}_2\\text{—CHCl})_n-$) a une masse molaire moyenne $M = 75\\,000\\text{ g}\\cdot\\text{mol}^{-1}$ ($\\text{C}=12, \\text{H}=1, \\text{Cl}=35,5\\text{ g}\\cdot\\text{mol}^{-1}$).\n1) Calculer la masse molaire du monomère et le degré de polymérisation $n$.\n2) Calculer le pourcentage massique en chlore et expliquer le danger de brûler du PVC à l’air libre.",
+            "etapes": [
+              "1) Monomère $\\text{C}_2\\text{H}_3\\text{Cl}$ : $M_0 = 2(12) + 3(1) + 35,5 = 62,5\\text{ g}\\cdot\\text{mol}^{-1}$.",
+              "Degré de polymérisation : $n = \\frac{75\\,000}{62,5} = 1\\,200$.",
+              "2) $\\%\\text{Cl} = \\frac{35,5}{62,5} \\times 100 = 56,8\\,\\%$. La combustion du PVC libère du chlorure d’hydrogène $\\text{HCl}$ gazeux très toxique et corrosif (et des dioxines) : il ne faut JAMAIS brûler de PVC à l’air libre !"
+            ],
+            "verification": "$1\\,200 \\times 62,5 = 75\\,000\\text{ g}\\cdot\\text{mol}^{-1}$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Valorisation des déchets plastiques (les 3 R)",
+      "introduction": [
+        "Face à l’accumulation mondiale des déchets plastiques, trois voies de valorisation existent : réduction à la source, recyclage matière et valorisation énergétique contrôlée."
       ],
-      "formules": []
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Recyclage mécanique, chimique et bioplastiques",
+          "contenu": [
+            "- Recyclage mécanique : tri par densité/optique, lavage, broyage en paillettes et refonte (ex. bouteilles PET transformées en fibres textiles ou pavés écologiques au Sénégal).",
+            "- Recyclage chimique : dépolymérisation pour retrouver les monomères de départ.",
+            "- Bioplastiques biodégradables (ex. PLA issu d’amidon végétal) : alternative prometteuse aux emballages pétrosourcés."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Synthèse des tests de tri des plastiques au laboratoire",
+          "contenu": [
+            "1) Test de flottaison dans l’eau douce ($d = 1$) : PE et PP flottent ; PVC, PS et PET coulent. 2) Test à l’acétone : le PS se dissout. 3) Test de Belstein (fil de cuivre chauffé) : le PVC colore la flamme en VERT."
+          ]
+        }
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Synthèse du polyéthylène",
-      "enonce": "L'éthylène (ou ethene) de formule $C_2H_4$ subit une réaction de polymérisation pour donner le polyéthylène (PE). 1. Ecrire l'équation bilan de la réaction de polymérisation sachant qu'il s'agit d'une polyaddition. 2. Calculer la masse molaire moyenne d'un échantillon de polyéthylène dont le degré de polymérisation moyen est $n = 2500$.",
+      "titre": "Degré de polymérisation du polyéthylène (PE)",
+      "enonce": "Un polyéthylène a une masse molaire moyenne $M = 42\\,000\\text{ g}\\cdot\\text{mol}^{-1}$. Écrire l’équation de polyaddition de l’éthylène et calculer le degré de polymérisation $n$.",
       "corrige_etapes": [
-        "1. L'équation de la polyaddition s'écrit : $n \\, CH_2=CH_2 \\xrightarrow{\\text{catalyseur}} -[CH_2-CH_2]_n-$",
-        "2. Calcul de la masse molaire du motif monomère $M_m(C_2H_4) = 2 \\times 12,0 + 4 \\times 1,0 = 28,0 \\text{ g/mol}$.",
-        "3. Calcul de la masse molaire du polymère : $M = n \\times M_m = 2500 \\times 28,0 = 70 000 \\text{ g/mol}$ soit $70 \\text{ kg/mol}$."
+        "$n\\,\\text{CH}_2\\text{=CH}_2 \\to -(\\text{CH}_2\\text{—CH}_2)_n-$.",
+        "$M(\\text{C}_2\\text{H}_4) = 28\\text{ g}\\cdot\\text{mol}^{-1} \\implies n = \\frac{42\\,000}{28} = 1\\,500$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Reconnaissance de matières plastiques à Pikine",
-      "enonce": "Dans un centre de tri de déchets plastiques à Pikine (Dakar), un opérateur souhaite identifier un échantillon de plastique rigide issu de bouteilles d'eau minérale. Il mesure sa densité et constate qu'elle est supérieure à 1 ($d \\approx 1,38$). 1. S'agit-il d'un polyéthylène (PE) ou d'un polytéréphtalate d'éthylène (PET) sachant que la densité du PE est d'environ 0,95 ? 2. Cette matière plastique est-elle thermoplastique ou thermodurcissable ?",
+      "titre": "Identifier trois plastiques inconnus $A, B, C$",
+      "enonce": "On teste 3 échantillons : $A$ flotte sur l’eau douce ; $B$ coule dans l’eau et colore en vert la flamme au test de Belstein ; $C$ coule dans l’eau, ne donne pas de flamme verte et se ramollit/dissout dans l’acétone. Identifier $A, B, C$ parmi PE, PVC et PS.",
       "corrige_etapes": [
-        "1. La densité mesurée est 1,38, ce qui est supérieur à 1 et supérieur à celle du PE (0,95). Il s'agit donc du polytéréphtalate d'éthylène (PET).",
-        "2. Le PET est un polymère linéaire obtenu par polycondensation, il appartient à la famille des thermoplastiques (il peut être fondu et recyclé)."
+        "$A$ flotte $\\implies$ PE (polyéthylène).",
+        "$B$ positif à Belstein (chlore) $\\implies$ PVC.",
+        "$C$ soluble dans l’acétone $\\implies$ PS (polystyrène)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Étude d'un polyester",
-      "enonce": "Un polyester thermoplastique courant est préparé par la réaction entre l'acide téréphtalique ($C_8H_6O_4$) et l'éthylène glycol ($C_2H_6O_2$). La réaction est une polycondensation avec élimination d'eau. 1. Quel est le nom usuel de ce polymère largement utilisé dans l'industrie textile et l'emballage ? 2. Ecrire le bilan molaire de formation d'une chaîne macromoléculaire comportant $n$ motifs.",
+      "type": "Application",
+      "titre": "Classer des fibres textiles",
+      "enonce": "Classer les fibres suivantes en naturelles, artificielles ou synthétiques : coton, Nylon, viscose, laine, polyester (Tergal), soie, acétate de cellulose.",
       "corrige_etapes": [
-        "1. Le polyester issu de l'acide téréphtalique et de l'éthylène glycol est le PET (polytéréphtalate d'éthylène) ou polyester saturé.",
-        "2. L'équation de polycondensation s'écrit : $n \\, C_8H_6O_4 + n \\, C_2H_6O_2 \\rightarrow -[OC-C_6H_4-COO-CH_2-CH_2-O]_n- + 2n \\, H_2O$"
+        "Naturelles : coton (végétale), laine et soie (animales).",
+        "Artificielles : viscose, acétate de cellulose (cellulose modifiée).",
+        "Synthétiques : Nylon (polyamide), polyester / Tergal."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse comparative des fibres textiles au Sénégal",
-      "enonce": "Sur les marchés de Saint-Louis, on trouve des tissus en coton local et des tissus en nylon importé. Un couturier réalise un test de combustion pour identifier des chutes de tissu anonymes. 1. Le premier tissu brûle avec une odeur de papier brûlé et laisse un résidu cendreux. 2. Le second tissu fond en formant une gouttelette dure et dégage une odeur caractéristique avant de s'enflammer. Identifiez la nature chimique de chaque fibre et expliquez leur comportement thermique.",
+      "type": "Approfondissement",
+      "titre": "Polystyrène : monomère et degré de polymérisation",
+      "enonce": "Le styrène a pour formule $\\text{C}_6\\text{H}_5\\text{—CH=CH}_2$. Calculer sa masse molaire $M_0$ et la masse molaire d’un polystyrène de degré de polymérisation $n = 2\\,500$.",
       "corrige_etapes": [
-        "1. Le premier tissu dégage une odeur de papier brûlé et donne des cendres : il s'agit du coton, fibre naturelle cellulosique.",
-        "2. Le second tissu fond et forme une perle dure : il s'agit d'une fibre synthétique polyamide (nylon), qui est un polymère thermoplastique.",
-        "3. Explication : Le coton (cellulose) se décompose thermiquement sans fusion préalable notable, tandis que le nylon (thermoplastique) possède une température de fusion nette avant de se dégrader."
+        "Formule brute du styrène : $\\text{C}_8\\text{H}_8 \\implies M_0 = 8(12) + 8(1) = 104\\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "$M = n \\cdot M_0 = 2\\,500 \\times 104 = 260\\,000\\text{ g}\\cdot\\text{mol}^{-1}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Polycondensation du Nylon 6,6 (type BAC L2)",
+      "enonce": "Le Nylon 6,6 est obtenu par polycondensation d’un diacide carboxylique (acide adipique) et d’une diamine (hexaméthylènediamine).\n1) Quelle petite molécule est éliminée lors de la réaction ?\n2) Quelle fonction chimique relie les motifs dans le Nylon ?",
+      "corrige_etapes": [
+        "1) Une molécule d’EAU ($\\text{H}_2\\text{O}$) est éliminée à chaque liaison formée.",
+        "2) Il se forme une fonction AMIDE ($\\text{—CO—NH—}$) : le Nylon est un polyamide."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Combustion du polyéthylène et impact climatique (type BAC L2)",
+      "enonce": "On incinère $m = 2,8\\text{ kg}$ de polyéthylène $-(\\text{CH}_2\\text{—CH}_2)_n-$ (motif $\\text{C}_2\\text{H}_4$, $M_0 = 28\\text{ g}\\cdot\\text{mol}^{-1}$). Calculer la masse de $\\text{CO}_2$ rejetée dans l’atmosphère ($M(\\text{CO}_2) = 44\\text{ g}\\cdot\\text{mol}^{-1}$).",
+      "corrige_etapes": [
+        "$\\text{C}_2\\text{H}_4 + 3\\,\\text{O}_2 \\to 2\\,\\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$.",
+        "$n(\\text{motif}) = \\frac{2\\,800}{28} = 100\\text{ mol} \\implies n(\\text{CO}_2) = 200\\text{ mol}$.",
+        "$m(\\text{CO}_2) = 200 \\times 44 = 8\\,800\\text{ g} = 8,8\\text{ kg}$ de $\\text{CO}_2$ (plus de $3\\times$ la masse du plastique !)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un monomère ?",
-      "options": [
-        "Une macromolécule complexe",
-        "Une petite molécule susceptible de se lier pour former un polymère",
-        "Un additif stabilisant du plastique",
-        "Une fibre textile naturelle"
-      ],
+      "question": "Comment calcule-t-on le degré de polymérisation $n$ ?",
+      "options": ["$M_{\\text{monomère}} / M_{\\text{polymère}}$", "$M_{\\text{polymère}} / M_{\\text{motif}}$", "$M_{\\text{polymère}} \\times M_{\\text{motif}}$", "$M_{\\text{polymère}} - M_{\\text{motif}}$"],
       "correctIndex": 1,
-      "explanation": "Le monomère est l'unité chimique de base qui, par polymérisation, forme le polymère."
+      "explanation": "$n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$ (nombre de motifs dans la chaîne)."
     },
     {
-      "question": "Quelle est la caractéristique principale d'un polymère thermoplastique ?",
-      "options": [
-        "Il se décompose à la chaleur sans fondre",
-        "Il est insoluble dans tous les solvants",
-        "Il ramollit et fond sous l'action de la chaleur de façon réversible",
-        "Il possède un réseau tridimensionnel réticulé"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les thermoplastiques fondent à chaud et peuvent être remodelés plusieurs fois."
-    },
-    {
-      "question": "Au cours d'une réaction de polycondensation, il y a formation de polymère et :",
-      "options": [
-        "Élimination d'un sous-produit (ex. eau)",
-        "Absorbtion totale de dioxygène",
-        "Augmentation instantanée de la masse molaire à zéro",
-        "Aucune modification moléculaire"
-      ],
-      "correctIndex": 0,
-      "explanation": "La polycondensation s'accompagne toujours de l'élimination de petites molécules (eau, méthanol, etc.)."
-    },
-    {
-      "question": "Le coton est une fibre textile :",
-      "options": [
-        "Synthétique issue du pétrole",
-        "Artificielle modifiée chimiquement",
-        "Naturelle d'origine végétale",
-        "Minérale incombustible"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le coton est une fibre naturelle végétale composée essentiellement de cellulose."
-    },
-    {
-      "question": "Le PVC (polychlorure de vinyle) est un polymère issu de :",
-      "options": [
-        "La polycondensation de l'éthylène",
-        "La polyaddition du chlorure de vinyle",
-        "La vulcanisation du caoutchouc",
-        "L'hydrolyse de la cellulose"
-      ],
+      "question": "Quelle est la différence majeure entre polyaddition et polycondensation ?",
+      "options": ["La polyaddition élimine de l’eau", "La polycondensation élimine une petite molécule (souvent $\\text{H}_2\\text{O}$), pas la polyaddition", "Il n’y a aucune différence", "La polyaddition ne produit pas de polymère"],
       "correctIndex": 1,
-      "explanation": "Le PVC est obtenu par polyaddition du monomère chlorure de vinyle ($C_2H_3Cl$)."
+      "explanation": "Polyaddition = ouverture de double liaison sans perte ; Polycondensation = réaction entre deux fonctions avec élimination de $\\text{H}_2\\text{O}$ (ou $\\text{HCl}$)."
     },
     {
-      "question": "Que représente l'indice $n$ dans la formule d'un polymère $-[M]_n-$ ?",
-      "options": [
-        "Le degré de polymérisation",
-        "Le nombre de liaisons doubles",
-        "La masse volumique du matériau",
-        "La température de fusion"
-      ],
+      "question": "Quel test identifie la présence de chlore dans le PVC par une flamme VERTE ?",
+      "options": ["Le test à la 2,4-DNPH", "Le test de Belstein", "La liqueur de Fehling", "Le test de flottaison"],
+      "correctIndex": 1,
+      "explanation": "En chauffant du PVC sur un fil de cuivre, il se forme du chlorure de cuivre colorant la flamme en vert (Belstein)."
+    },
+    {
+      "question": "Quel plastique courant FLOTTE sur l’eau douce ($d < 1$) ?",
+      "options": ["Le PVC", "Le polyéthylène (PE) et le polypropylène (PP)", "Le PET", "Le polystyrène (PS)"],
+      "correctIndex": 1,
+      "explanation": "PE ($d \\approx 0,94$) et PP ($d \\approx 0,90$) sont moins denses que l’eau et flottent."
+    },
+    {
+      "question": "La bakélite est un plastique qui ne fond pas à la chaleur et carbonise directement. C’est un :",
+      "options": ["Thermoplastique", "Thermodurcissable", "Élastomère naturel", "Textile artificiel"],
+      "correctIndex": 1,
+      "explanation": "Les thermodurcissables ont une structure tridimensionnelle rigide qui ne peut pas fondre."
+    },
+    {
+      "question": "La viscose (obtenue à partir de cellulose de bois modifiée chimiquement) est une fibre :",
+      "options": ["Naturelle", "Artificielle", "Synthétique", "Minérale"],
+      "correctIndex": 1,
+      "explanation": "Polymère naturel (cellulose) transformé chimiquement = fibre ARTIFICIELLE."
+    },
+    {
+      "question": "Le Nylon (polyamide) et le Tergal (polyester) sont des fibres :",
+      "options": ["Naturelles", "Artificielles", "Synthétiques", "Végétales"],
+      "correctIndex": 2,
+      "explanation": "Elles sont entièrement synthétisées à partir de dérivés du pétrole."
+    },
+    {
+      "question": "Quel gaz très toxique et corrosif dégage la combustion du PVC ?",
+      "options": ["$\\text{O}_2$", "$\\text{HCl}$ (chlorure d’hydrogène)", "$\\text{N}_2$", "$\\text{H}_2$"],
+      "correctIndex": 1,
+      "explanation": "Le PVC contient $56,8\\,\\%$ de chlore, libérant du gaz $\\text{HCl}$ acide et toxique en brûlant."
+    },
+    {
+      "question": "Quel plastique se dissout facilement dans l’acétone ?",
+      "options": ["Le PE", "Le polystyrène (PS)", "Le PP", "Le PET"],
+      "correctIndex": 1,
+      "explanation": "Le polystyrène (gobelets, polystyrène expansé) se dissout instantanément dans l’acétone."
+    },
+    {
+      "question": "De quelle macromolécule naturelle est principalement composé le coton ?",
+      "options": ["D’amidon", "De cellulose", "De kératine", "De nylon"],
+      "correctIndex": 1,
+      "explanation": "Le coton est composé à plus de $90\\,\\%$ de cellulose pure."
+    },
+    {
+      "question": "Quel est le code de recyclage inscrit sous les bouteilles d’eau minérale en PET ?",
+      "options": ["$1$", "$3$", "$6$", "$7$"],
       "correctIndex": 0,
-      "explanation": "L'indice $n$ est le degré de polymérisation, c'est-à-dire le nombre moyen de motifs monomères dans la chaîne."
+      "explanation": "PET = code $1$ (très facilement recyclable)."
+    },
+    {
+      "question": "Quel monomère donne le PVC par polyaddition ?",
+      "options": ["$\\text{CH}_2\\text{=CH}_2$", "$\\text{CH}_2\\text{=CHCl}$ (chlorure de vinyle)", "$\\text{CH}_2\\text{=CH—CH}_3$", "$\\text{CF}_2\\text{=CF}_2$"],
+      "correctIndex": 1,
+      "explanation": "PVC = Polychlorure de vinyle, issu du chlorure de vinyle $\\text{CH}_2\\text{=CHCl}$."
     }
   ],
   "fiche_memo": [
-    "Un polymère est une macromolécule formée par l'enchaînement de motifs monomères.",
-    "Degré de polymérisation $n$ : nombre de motifs dans la chaîne macromoléculaire ($M = n \\times M_m$).",
-    "Polyaddition : addition de monomères insaturés sans sous-produit.",
-    "Polycondensation : réaction entre monomères fonctionnels avec élimination d'une petite molécule ($H_2O$).",
-    "Thermoplastiques : polymères linéaires ou ramifiés, fusibles et recyclables.",
-    "Thermodurcissables : polymères tridimensionnels réticulés, infusibles et indissolubles.",
-    "Fibres textiles : classées en naturelles (coton, laine), artificielles (viscose) et synthétiques (nylon, polyester)."
+    "Degré de polymérisation : $n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$.",
+    "Polyaddition (sans perte) : PE ($\\text{CH}_2\\text{=CH}_2$), PP, PVC ($\\text{CH}_2\\text{=CHCl}$), PS (styrène).",
+    "Polycondensation (avec élimination de $\\text{H}_2\\text{O}$) : polyesters (PET), polyamides (Nylon).",
+    "Thermoplastiques (chaînes linéaires, fondent à chaud, recyclables) vs Thermodurcissables (réseau 3D, ne fondent pas).",
+    "Tests : PE/PP flottent ($d < 1$) ; PVC $\\to$ flamme verte (Belstein) ; PS $\\to$ soluble dans l’acétone.",
+    "Textiles : Naturels (coton, laine, soie), Artificiels (viscose = cellulose modifiée), Synthétiques (Nylon, polyester)."
   ],
   "lexique": [
-    {
-      "terme": "Polymère",
-      "definition": "Macromolécule constituée de la répétition d'un grand nombre de motifs monomères."
-    },
-    {
-      "terme": "Monomère",
-      "definition": "Petite molécule réactive pouvant donner un polymère par polymérisation."
-    },
-    {
-      "terme": "Degré de polymérisation",
-      "definition": "Nombre moyen de motifs monomères constituant une macromolécule de polymère."
-    },
-    {
-      "terme": "Thermoplastique",
-      "definition": "Matière plastique qui ramollit sous l'action de la chaleur et se solidifie en refroidissant de manière réversible."
-    },
-    {
-      "terme": "Thermodurcissable",
-      "definition": "Matière plastique qui durcit de façon irréversible lors d'un premier chauffage par formation d'un réseau tridimensionnel."
-    },
-    {
-      "terme": "Fibre textile",
-      "definition": "Filament souple et résistant utilisé pour la fabrication des tissus."
-    }
+    { "terme": "Polymère", "definition": "Macromolécule formée par l’enchaînement d’un grand nombre $n$ de motifs identiques." },
+    { "terme": "Degré de polymérisation $n$", "definition": "Nombre moyen de motifs monomères constituant une chaîne polymère." },
+    { "terme": "Thermoplastique", "definition": "Matière plastique qui ramollit à la chaleur de façon réversible et peut être recyclée." },
+    { "terme": "Thermodurcissable", "definition": "Matière plastique réticulée qui ne fond pas à chaud et se décompose avant de fondre." },
+    { "terme": "Test de Belstein", "definition": "Test à la flamme sur fil de cuivre révélant la présence de chlore (flamme verte pour le PVC)." },
+    { "terme": "Fibre artificielle", "definition": "Fibre obtenue par transformation chimique d’un polymère naturel comme la cellulose." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie organique",
-  "resume_court": "Étude des polymères, des matières plastiques (thermoplastiques et thermodurcissables) et des fibres textiles naturelles, artificielles et synthétiques."
+  "flashcards": [
+    { "tag": "Calcul", "front": "Comment calculer le degré de polymérisation $n$ ?", "back": "$n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$." },
+    { "tag": "Tests", "front": "Comment identifier PE, PVC et PS en 3 tests simples ?", "back": "PE : flotte sur l’eau ; PVC : flamme verte (Belstein) ; PS : soluble dans l’acétone." },
+    { "tag": "Thermoplastique", "front": "Quelle est la différence entre un thermoplastique et un thermodurcissable ?", "back": "Thermoplastique fond à chaud (recyclable) ; thermodurcissable ne fond pas (carbonise)." },
+    { "tag": "Textiles", "front": "Citer $1$ fibre naturelle, $1$ artificielle et $1$ synthétique.", "back": "Naturelle : coton (ou laine/soie) ; Artificielle : viscose ; Synthétique : Nylon (ou polyester)." },
+    { "tag": "Polycondensation", "front": "Quelle petite molécule s’élimine lors de la synthèse du PET ou du Nylon ?", "back": "De l’eau ($\\text{H}_2\\text{O}$)." },
+    { "tag": "Environnement", "front": "Pourquoi est-il dangereux de brûler du PVC à l’air libre ?", "back": "Il dégage du chlorure d’hydrogène ($\\text{HCl}$) gazeux très toxique et des dioxines." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -1,106 +1,179 @@
 {
   "id": "tle-pc-06-force-lorentz",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 2 : Électromagnétisme",
   "numero_chapitre": 6,
   "titre_chapitre": "Mouvement d’une particule chargée dans B uniforme",
+  "resume_court": "Force magnétique de Lorentz $\\vec{F} = q\\vec{v} \\wedge \\vec{B}$, puissance nulle et conservation de la vitesse, démonstration complète du mouvement circulaire uniforme ($R = \\frac{mv}{|q|B}$, période cyclotron $T = \\frac{2\\pi m}{|q|B}$), déflexion magnétique, filtre de Wien, spectrographe de masse et cyclotron.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Exprimer la force magnétique de Lorentz et déterminer son sens",
-    "Démontrer que le mouvement d'une particule pénétrant orthogonalement à B est circulaire uniforme",
-    "Expliquer le principe du spectrographe de masse et du cyclotron"
+    "Exprimer la force magnétique de Lorentz $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ et déterminer sa direction, son sens (attention au signe de $q$ !) et sa norme.",
+    "Démontrer rigoureusement que le mouvement d’une particule entrant avec $\\vec{v}_0 \\perp \\vec{B}$ dans un champ magnétique uniforme est plan, circulaire et uniforme.",
+    "Calculer le rayon de courbure $R = \\frac{mv}{|q|B}$, la période $T = \\frac{2\\pi m}{|q|B}$ et la déviation magnétique.",
+    "Expliquer et mettre en équation les applications majeures : filtre de vitesse (Wien), spectrographe de masse (séparation d’isotopes) et cyclotron."
   ],
   "prerequis": [
-    "Notion de champ magnétique et vecteur induction magnétique",
-    "Lois de Newton en cinématique (repère de Frenet)",
-    "Produit vectoriel de deux vecteurs"
+    "Repère de Frenet et mouvement circulaire uniforme (Chapitre 1).",
+    "Théorème du centre d’inertie et TEC (Chapitre 2).",
+    "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$ et champ magnétique uniforme (Chapitre 5)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que vaut la puissance instantanée $\\mathcal{P} = \\vec{F}_m \\cdot \\vec{v}$ de la force magnétique de Lorentz ?",
+      "options": ["$qvB$", "$-qvB$", "$0\\text{ W}$ (elle ne travaille jamais !)", "$\\frac{1}{2}mv^2$"],
+      "correctIndex": 2,
+      "explanation": "Comme $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ est toujours perpendiculaire à $\\vec{v}$, $\\vec{F}_m \\cdot \\vec{v} = 0$ : la force magnétique ne modifie jamais la norme de la vitesse !"
+    },
+    {
+      "question": "Que vaut la force magnétique si la particule est immobile ($v = 0$) ou se déplace parallèlement à $\\vec{B}$ ?",
+      "options": ["$qB$", "$\\vec{0}$", "$mg$", "Infini"],
+      "correctIndex": 1,
+      "explanation": "$F_m = |q| v B |\\sin(\\vec{v}, \\vec{B})| = 0$ si $v = 0$ ou si $\\vec{v} \\parallel \\vec{B}$."
+    },
+    {
+      "question": "La période $T = \\frac{2\\pi m}{|q|B}$ dans un champ magnétique uniforme dépend-elle de la vitesse $v$ de la particule ?",
+      "options": ["Oui, proportionnelle à $v$", "Oui, en $1/v$", "NON, elle est totalement indépendante de $v$ !", "Seulement pour les électrons"],
+      "correctIndex": 2,
+      "explanation": "Si $v$ double, le rayon $R = \\frac{mv}{|q|B}$ double aussi, donc $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{|q|B}$ reste constante (principe du cyclotron)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Caractéristiques de la force de Lorentz",
-      "explication_complete": [
-        "Lorsqu'une particule portant une charge électrique $q$ (exprimée en coulombs, C) se déplace avec une vitesse $\\vec{v}$ dans une région où règne un champ magnétique $\\bmath{B}$ (exprimé en teslas, T), elle est soumise à une force électromagnétique appelée force magnétique de Lorentz. Cette force trouve son origine dans l'interaction fondamentale entre charges en mouvement et champs magnétiques.",
-        "D'un point de vue vectoriel, la force magnétique de Lorentz $\\vec{F}$ s'exprime par la relation mathématique $\\vec{F} = q \\, \\vec{v} \\wedge \\vec{B}$. Cette expression montre que la force dépend directement de la charge de la particule, de sa vitesse de déplacement et de l'induction magnétique du champ.",
-        "Analysons en détail les quatre caractéristiques fondamentales de cette force :",
-        "1. **Point d'application** : Le centre de la particule chargée, assimilée à un point matériel.",
-        "2. **Direction** : La force $\\vec{F}$ est perpendiculaire au plan formé par les vecteurs $\\vec{v}$ et $\\vec{B}$.",
-        "3. **Sens** : Il est donné par la règle du trièdre direct (ou la règle de la main droite pour une charge positive, inversée pour une charge négative).",
-        "4. **Intensité (ou norme)** : Exprimée par la relation $F = |q| \\cdot v \\cdot B \\cdot \\sin(\\alpha)$, où $\\alpha$ représente l'angle entre les vecteurs $\\vec{v}$ et $\\vec{B}$."
+      "titre": "1. Force magnétique de Lorentz $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$",
+      "introduction": [
+        "Lorsqu’une particule de charge $q$ animée d’une vitesse $\\vec{v}$ pénètre dans un champ magnétique $\\vec{B}$, elle subit une force perpendiculaire à sa vitesse qui dévie sa trajectoire sans jamais l’accélérer ni la freiner."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Expression de la force de Lorentz",
-          "contenu": "La force magnétique de Lorentz s'écrit vectoriellement : $$\\vec{F} = q \\vec{v} \\wedge \\vec{B}$$ Sa norme est $F = |q| v B \\sin\\theta$, avec $\\theta = (\\vec{v}, \\vec{B})$.",
-          "conclusion": "La force de Lorentz est toujours orthogonale au vecteur vitesse $\\vec{v}$, ce qui implique qu'elle ne travaille pas."
+          "numero": "1.1",
+          "titre": "Expression vectorielle, sens et norme",
+          "contenu": [
+            "La force magnétique de Lorentz s’écrit $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ (s’il existe aussi un champ électrique $\\vec{E}$, la force de Lorentz complète est $\\vec{F} = q(\\vec{E} + \\vec{v} \\wedge \\vec{B})$).",
+            "- Direction : perpendiculaire au plan formé par $\\vec{v}$ et $\\vec{B}$.",
+            "- Sens : tel que le trièdre $(q\\vec{v},\\; \\vec{B},\\; \\vec{F}_m)$ soit DIRECT (règle des trois doigts de la main droite : pouce sur $q\\vec{v}$, index sur $\\vec{B}$, majeur donne $\\vec{F}_m$).",
+            "- Norme : $F_m = |q|\\,v\\,B\\,|\\sin(\\vec{v}, \\vec{B})|$ (en newtons $\\text{N}$)."
+          ],
+          "formules": [
+            "\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}, \\qquad F_m = |q|\\,v\\,B\\,|\\sin(\\vec{v}, \\vec{B})|"
+          ],
+          "attention": "PIÈGE MORTEL au BAC : si la particule est un ÉLECTRON ou un ANION ($q < 0$), le vecteur $q\\vec{v}$ est de SENS CONTRAIRE à $\\vec{v}$ ! Pensez toujours à retourner votre pouce (ou à inverser le sens trouvé pour une charge positive)."
         },
         {
-          "type": "METHODE",
-          "titre": "Détermination du sens de la force de Lorentz",
-          "contenu": "Pour déterminer le sens de $\\vec{F} = q \\vec{v} \\wedge \\vec{B}$ : 1. Orienter le pouce dans le sens du vecteur $q\\vec{v}$ (attention au signe de $q$). 2. Orienter l'index dans le sens du champ $\\vec{B}$. 3. Le majeur tendu perpendiculairement indique le sens de la force $\\vec{F}$.",
-          "conclusion": "Si la charge $q$ est négative (comme l'électron), le sens de $q\\vec{v}$ est opposé à celui de la vitesse $\\vec{v}$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Travail de la force magnétique",
-          "contenu": "Le travail élémentaire de la force de Lorentz le long d'un déplacement élémentaire $d\\vec{OM}$ est $dW = \\vec{F} \\cdot d\\vec{OM} = \\vec{F} \\cdot \\vec{v} \\, dt$. Or, $\\vec{F}$ est orthogonal à $\\vec{v}$, donc $\\vec{F} \\cdot \\vec{v} = 0$.",
-          "conclusion": "Le travail de la force magnétique est constamment nul. Par conséquent, l'énergie cinétique de la particule reste constante au cours du mouvement."
+          "numero": "1.2",
+          "titre": "Travail nul de la force magnétique",
+          "contenu": [
+            "La puissance instantanée de $\\vec{F}_m$ est $\\mathcal{P} = \\vec{F}_m \\cdot \\vec{v} = (q\\vec{v} \\wedge \\vec{B}) \\cdot \\vec{v} = 0$. Par conséquent, le travail de la force magnétique est toujours NUL : un champ magnétique seul ne peut jamais faire varier l’énergie cinétique d’une particule !"
+          ]
         }
-      ],
-      "formules": [
-        "\\vec{F} = q \\vec{v} \\wedge \\vec{B}",
-        "F = |q| v B \\sin(\\alpha)",
-        "W_{AB}(\\vec{F}) = 0 \\implies E_c = \\text{constante}"
       ]
     },
     {
-      "titre": "2. Trajectoire circulaire uniforme et applications",
-      "explication_complete": [
-        "Considérons une particule de masse $m$ et de charge $q$, pénétrant en un point $O$ avec une vitesse initiale $\\vec{v}_0$ orthogonale à un champ magnétique uniforme $\\bmath{B}$. L'angle $\\alpha$ entre $\\vec{v}_0$ et $\\bmath{B}$ vaut $\\frac{\\pi}{2}$ radians.",
-        "Dans ce référentiel galiléen, appliquons la deuxième loi de Newton (théorème du centre d'inertie) : $\\sum \\vec{F} = m \\vec{a}$. La seule force extérieure agissant sur la particule (en négligeant son poids devant les forces électromagnétiques) est la force de Lorentz $\\vec{F} = q \\vec{v} \\wedge \\vec{B}$.",
-        "On obtient l'équation vectorielle fondamentale : $q \\vec{v} \\wedge \\vec{B} = m \\vec{a}$. En projetant cette relation dans le repère de Frenet $(\\vec{u}_N, \\vec{u}_T)$, on démontre que l'accélération tangentielle est nulle ($a_T = 1$), ce qui confirme que la vitesse est constante en norme ($v = v_0$).",
-        "L'accélération normale s'exprime par $a_N = \\frac{v^2}{R}$, où $R$ est le rayon de courbure de la trajectoire. En identifiant les termes, on obtient l'expression du rayon de la trajectoire circulaire : $R = \\frac{m v}{|q| B}$.",
-        "Le mouvement est donc plan, circulaire et uniforme. La période du mouvement, appelée période cyclotron, est donnée par la relation $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{|q| B}$. Il est remarquable de constater que cette période est indépendante de la vitesse de la particule et du rayon de sa trajectoire."
+      "titre": "2. Mouvement circulaire uniforme quand $\\vec{v}_0 \\perp \\vec{B}$",
+      "introduction": [
+        "Voici l’une des démonstrations les plus classiques et les plus rentables du Baccalauréat S1/S2 : montrer en 3 étapes que le mouvement est plan, uniforme et circulaire."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Rayon de la trajectoire circulaire",
-          "contenu": "Le rayon $R$ de la trajectoire d'une particule de masse $m$ et de charge $q$, animée d'une vitesse $v$ dans un champ $\\bmath{B}$ perpendiculaire, est : $$R = \\frac{m v}{|q| B}$$",
-          "conclusion": "Le rayon est directement proportionnel à la quantité de mouvement $mv$ et inversement proportionnel à la charge et à l'intensité du champ magnétique."
+          "numero": "2.1",
+          "titre": "Démonstration complète (plan, uniforme, circulaire) et formules de $R$, $\\omega$, $T$",
+          "contenu": [
+            "Une particule de charge $q$ et de masse $m$ pénètre en $O$ dans une région où règne un champ magnétique uniforme $\\vec{B}$ avec une vitesse $\\vec{v}_0 \\perp \\vec{B}$ (poids négligeable devant $F_m$).",
+            "On obtient un mouvement circulaire uniforme de rayon $R = \\frac{mv_0}{|q|B}$, de vitesse angulaire $\\omega = \\frac{|q|B}{m}$ et de période $T = \\frac{2\\pi m}{|q|B}$ (période cyclotron)."
+          ],
+          "formules": [
+            "R = \\frac{m v_0}{|q| B}, \\qquad \\omega = \\frac{|q| B}{m}, \\qquad T = \\frac{2\\pi m}{|q| B}"
+          ],
+          "demonstration": {
+            "titre": "Preuve en 3 étapes : mouvement PLAN, UNIFORME et CIRCULAIRE",
+            "etapes": [
+              "Système : particule ($m, q$). Référentiel : terrestre supposé galiléen. Unique force : $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ (poids négligeable). TCI : $\\vec{a} = \\frac{q}{m}(\\vec{v} \\wedge \\vec{B})$.",
+              "1) Mouvement PLAN : choisissons l’axe $(Oz)$ parallèle à $\\vec{B}$. Comme $\\vec{a} \\perp \\vec{B}$, on a $a_z = 0 \\implies v_z(t) = v_{0z} = 0$ (car $\\vec{v}_0 \\perp \\vec{B}$) $\\implies z(t) = z_0 = 0$. Le mouvement reste dans le plan $(Oxy)$ orthogonal à $\\vec{B}$.",
+              "2) Mouvement UNIFORME : dans la base de Frenet, $\\vec{a} \\perp \\vec{v} \\implies a_t = \\frac{dv}{dt} = 0 \\implies v(t) = v_0 = \\text{cste}$.",
+              "3) Mouvement CIRCULAIRE : en projection sur la normale $\\vec{u}_n$, $a_n = \\frac{v_0^2}{R} = \\frac{|q| v_0 B}{m}$, d’où le rayon de courbure constant $R = \\frac{m v_0}{|q| B} = \\text{cste}$."
+            ],
+            "conclusion": "La trajectoire plane à rayon de courbure constant parcourue à vitesse constante est un CERCLE de rayon $R = \\frac{m v_0}{|q| B}$."
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du rayon pour un ion dans un spectrographe",
-          "contenu": "Un ion $\\text{Li}^+$ de masse $m = 1,16 \\times 10^{-26} \\text{ kg}$ et de charge $q = 1,6 \times 10^{-19} \\text{ C}$ pénètre dans un champ $\\bmath{B} = 0,20 \\text{ T}$ avec une vitesse $v = 1,0 \\times 10^5 \\text{ m/s}$. Calculons $R$.",
-          "conclusion": "Application numérique : $R = \\frac{1,16 \\times 10^{-26} \\times 1,0 \\times 10^5}{1,6 \\times 10^{-19} \\times 0,20} = 3,625 \\times 10^{-2} \\text{ m} = 3,63 \\text{ cm}$."
+          "numero": "2.2",
+          "titre": "Déviation angulaire $\\alpha$ et déflexion $Y$ sur un écran",
+          "contenu": [
+            "Si le champ magnétique $\\vec{B}$ ne règne que sur une largeur $\\ell$ (avec $\\ell < R$), la particule décrit un arc de cercle d’angle au centre $\\alpha$ tel que $\\sin\\alpha = \\frac{\\ell}{R} = \\frac{|q| B \\ell}{m v_0}$, puis ressort en mouvement rectiligne uniforme.",
+            "Pour de petits angles ($\\ell \\ll R$), la déflexion sur un écran situé à distance $D$ du centre de la zone magnétique est $Y \\approx D\\tan\\alpha \\approx D\\sin\\alpha = \\frac{|q| \\ell D}{m v_0} B$."
+          ],
+          "formules": [
+            "\\sin\\alpha = \\frac{\\ell}{R} = \\frac{|q| B \\ell}{m v_0}"
+          ]
         }
-      ],
-      "formules": [
-        "R = \\frac{m v}{|q| B}",
-        "T = \\frac{2\\pi m}{|q| B}",
-        "a_N = \\frac{v^2}{R}"
       ]
     },
     {
-      "titre": "3. Applications industrielles et scientifiques : Spectrographe de masse et cyclotron",
-      "explication_complete": [
-        "Le principe du mouvement des particules chargées dans un champ magnétique trouve des applications fondamentales en physique nucléaire et en chimie analytique. Deux dispositifs illustrent parfaitement ce cours : le spectrographe de masse et le cyclotron.",
-        "**Le spectrographe de masse** : Cet appareil permet de séparer des isotopes d'un même élément chimique en fonction de leur masse. Les ions sont d'abord accélérés par une tension électrique $U$ entre deux plaques, acquérant une énergie cinétique $\\frac{1}{2}mv^2 = |q|U$. Ils pénètrent ensuite dans une chambre de déviation où règne un champ magnétique uniforme $\\bmath{B}$. Grâce à la relation du rayon $R = \\frac{m v}{|q| B}$, les ions de masses différentes décrivent des cercles de rayons différents et frappent une plaque photographique ou un détecteur en des points distincts.",
-        "**Le cyclotron** : C'est un accélérateur de particules circulaires. Il est constitué de deux électrodes creuses en forme de D, appelées « dees », plongées dans un champ magnétique uniforme $\\bmath{B}$ perpendiculaire au plan des D. Une tension alternative haute fréquence est appliquée entre les deux D. Lorsque la particule traverse l'intervalle entre les D, elle est accélérée par le champ électrique. À l'intérieur de chaque D, soumise au champ magnétique, elle décrit un demi-cercle. La constance de la période cyclotron $T$ permet de synchroniser la fréquence du champ alternatif avec la circulation de la particule, lui permettant d'acquérir de grandes énergies cinétiques au fil de ses tours."
+      "titre": "3. Filtre de vitesses (Wien) et spectrographe de masse",
+      "introduction": [
+        "Le spectrographe de masse (Bainbridge / Dempster) est un grand classique du Baccalauréat S1/S2 : il permet d’identifier des isotopes chimiques (ex. $^{20}\\text{Ne}$ et $^{22}\\text{Ne}$, ou $^{235}\\text{U}$ et $^{238}\\text{U}$) en les séparant selon leur masse."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Vitesse d'accélération dans un spectrographe",
-          "contenu": "Un ion initialement au repos et accéléré par une tension $U$ acquiert une vitesse : $$v = \\sqrt{\\frac{2 |q| U}{m}}$$",
-          "conclusion": "En combinant cette vitesse avec l'expression du rayon, on obtient : $R = \\frac{1}{B} \\sqrt{\\frac{2 m U}{|q|}}$, ce qui montre que le rayon dépend directement de la racine carrée de la masse."
+          "numero": "3.1",
+          "titre": "Chambre d’accélération et filtre de Wien",
+          "contenu": [
+            "- Chambre d’accélération (tension $U_0$) : les ions partent sans vitesse initiale et acquièrent, d’après le TEC, une vitesse $v_0 = \\sqrt{\\frac{2|q|U_0}{m}}$.",
+            "- Filtre de vitesses de Wien : on superpose $\\vec{E}$ et $\\vec{B}$ orthogonaux à $\\vec{v}_0$ de sorte que $\\vec{F}_e + \\vec{F}_m = \\vec{0}$. Seuls les ions de vitesse exactement égale à $v_0 = \\frac{E}{B}$ passent en ligne droite sans être déviés !"
+          ],
+          "formules": [
+            "\\text{Accélération : } v_0 = \\sqrt{\\frac{2|q| U_0}{m}}, \\qquad \\text{Filtre de Wien : } qE = q v_0 B \\implies v_0 = \\frac{E}{B}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Chambre de déviation du spectrographe de masse",
+          "contenu": [
+            "Dans la chambre de déviation ($\\vec{B}$ uniforme), chaque ion décrit un demi-cercle de diamètre $D = 2R$ avant de frapper une plaque photographique :",
+            "- Avec chambre d’accélération ($U_0$ commune) : $R = \\frac{1}{B}\\sqrt{\\frac{2 m U_0}{|q|}}$ ($R \\propto \\sqrt{m}$).",
+            "- Avec filtre de Wien ($v_0$ commune) : $R = \\frac{m v_0}{|q| B}$ ($R \\propto m$).",
+            "Dans les deux cas, deux isotopes de même charge $q$ et de masses $m_1 < m_2$ frappent la plaque en deux points distincts séparés par $\\Delta D = 2(R_2 - R_1)$ !"
+          ],
+          "exemple_resolu": {
+            "titre": "Séparation des isotopes $^{20}\\text{Ne}^+$ et $^{22}\\text{Ne}^+$ (type BAC S2)",
+            "enonce": "Des ions $^{20}\\text{Ne}^+$ ($m_1 = 20\\text{ u}$) et $^{22}\\text{Ne}^+$ ($m_2 = 22\\text{ u}$, $1\\text{ u} = 1,66\\times 10^{-27}\\text{ kg}$, $q = +e = 1,6\\times 10^{-19}\\text{ C}$) sont accélérés sous $U_0 = 2\\,000\\text{ V}$, puis entrent dans $B = 0,20\\text{ T}$. Calculer $R_1$, $R_2$ et la distance $d = 2(R_2 - R_1)$ entre les deux impacts.",
+            "etapes": [
+              "Formule du rayon : $R = \\frac{1}{B}\\sqrt{\\frac{2 m U_0}{e}}$.",
+              "Pour $^{20}\\text{Ne}^+$ : $R_1 = \\frac{1}{0,20}\\sqrt{\\frac{2 \\times 20 \\times 1,66\\times 10^{-27} \\times 2000}{1,6\\times 10^{-19}}} = 5\\sqrt{8,3\\times 10^{-4}} \\approx 0,144\\text{ m} = 14,4\\text{ cm}$.",
+              "Rapport des rayons : $\\frac{R_2}{R_1} = \\sqrt{\\frac{m_2}{m_1}} = \\sqrt{\\frac{22}{20}} \\approx 1,0488 \\implies R_2 \\approx 15,1\\text{ cm}$.",
+              "Distance entre impacts : $d = 2(R_2 - R_1) = 2(15,1 - 14,4) = 1,4\\text{ cm}$."
+            ],
+            "verification": "L’isotope le plus lourd ($^{22}\\text{Ne}^+$) a bien le plus grand rayon de courbure."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Principe du cyclotron (accélérateur circulaire)",
+      "introduction": [
+        "Le cyclotron combine un champ électrique alternatif (pour accélérer la particule) et un champ magnétique uniforme (pour la ramener en spirale vers la zone accélératrice)."
       ],
-      "formules": [
-        "v = \\sqrt{\\frac{2 |q| U}{m}}",
-        "R = \\frac{1}{B} \\sqrt{\\frac{2 m U}{|q|}}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Condition de synchronisme et énergie cinétique de sortie",
+          "contenu": [
+            "Dans les deux « dés » métalliques où règne $\\vec{B}$ uniforme, la particule parcourt chaque demi-cercle en une durée constante $\\frac{T}{2} = \\frac{\\pi m}{|q|B}$, INDÉPENDANTE de sa vitesse !",
+            "Pour que la tension alternative entre les dés accélère la particule à chaque passage, sa fréquence $f$ doit être égale à la fréquence cyclotron : $f = \\frac{1}{T} = \\frac{|q|B}{2\\pi m}$.",
+            "Lorsque le rayon atteint le rayon maximal $R_{\\max}$ des dés, la particule sort avec la vitesse $v_{\\max} = \\frac{|q|B R_{\\max}}{m}$ et l’énergie cinétique $E_{c,\\max} = \\frac{q^2 B^2 R_{\\max}^2}{2m}$."
+          ],
+          "formules": [
+            "f_{\\text{cyclotron}} = \\frac{|q| B}{2\\pi m}, \\qquad E_{c,\\max} = \\frac{q^2 B^2 R_{\\max}^2}{2m}"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Limite relativiste",
+          "contenu": [
+            "Le cyclotron classique fonctionne tant que la vitesse reste très inférieure à la célérité de la lumière ($v \\ll c = 3\\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$) ; au-delà, les effets relativistes augmentent l’inertie de la particule et rompent le synchronisme."
+          ]
+        }
       ]
     }
   ],
@@ -108,163 +181,167 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Déviation d'un faisceau d'électrons à Dakar",
-      "enonce": "Un canon à électrons émet un faisceau d'électrons avec une vitesse horizontale $v_0 = 2,0 \\times 10^6 \\text{ m/s}$. Les électrons pénètrent dans une zone où règne un champ magnétique uniforme, horizontal et dirigé vers l'avant, de norme $B = 5,0 \\times 10^{-3} \\text{ T}$. La masse d'un électron est $m = 9,1 \\times 10^{-31} \\text{ kg}$ et sa charge est $q = -1,6 \\times 10^{-19} \\text{ C}$. Calculer l'intensité de la force de Lorentz subie par un électron à son entrée dans le champ.",
+      "titre": "Rayon et période d’un électron dans $\\vec{B}$ uniforme",
+      "enonce": "Un électron ($m = 9,1\\times 10^{-31}\\text{ kg}$, $e = 1,6\\times 10^{-19}\\text{ C}$) entre à $v_0 = 1,6\\times 10^7\\text{ m}\\cdot\\text{s}^{-1}$ orthogonalement dans $B = 2\\text{ mT}$. Calculer $R$ et $T$.",
       "corrige_etapes": [
-        "1. Rappeler l'expression de la norme de la force de Lorentz : $F = |q| v B \\sin(\\alpha)$.",
-        "2. Identifier l'angle $\\alpha$ entre $\\vec{v}$ et $\\bmath{B}$. Si le texte précise que le faisceau est orthogonal au champ, $\\alpha = 90^\\circ$ et $\\sin(90^\\circ) = 1$.",
-        "3. Effectuer l'application numérique : $F = 1,6 \\times 10^{-19} \\times 2,0 \\times 10^6 \\times 5,0 \\times 10^{-3} \\times 1$.",
-        "4. Conclure : $F = 1,6 \\times 10^{-15} \\text{ N}$."
+        "$R = \\frac{mv_0}{eB} = \\frac{9,1\\times 10^{-31} \\times 1,6\\times 10^7}{1,6\\times 10^{-19} \\times 2\\times 10^{-3}} = 4,55\\times 10^{-2}\\text{ m} = 4,55\\text{ cm}$.",
+        "$T = \\frac{2\\pi R}{v_0} = \\frac{2\\pi \\times 4,55\\times 10^{-2}}{1,6\\times 10^7} \\approx 1,79\\times 10^{-8}\\text{ s} = 17,9\\text{ ns}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rayon de courbure d'un ion oxygène",
-      "enonce": "Dans un laboratoire de physique à Thiès, un ion oxygène $\\text{O}^{2-}$ de masse $m = 2,66 \\times 10^{-26} \\text{ kg}$ pénètre dans un champ magnétique uniforme de valeur $B = 0,15 \\text{ T}$ avec une vitesse $v = 3,0 \\times 10^5 \\text{ m/s}$. Déterminer le rayon de la trajectoire circulaire de cet ion.",
+      "titre": "Filtre de vitesses de Wien",
+      "enonce": "Dans un sélecteur de Wien, $E = 5\\times 10^4\\text{ V}\\cdot\\text{m}^{-1}$ et $B = 0,25\\text{ T}$. Quelle vitesse $v_0$ possèdent les ions qui traversent le filtre sans déviation ? Cette vitesse dépend-elle de leur masse ou de leur charge ?",
       "corrige_etapes": [
-        "1. Rappeler la formule du rayon de la trajectoire : $R = \\frac{m v}{|q| B}$.",
-        "2. Attention à la charge de l'ion : l'ion porte deux charges élémentaires en excès, donc $|q| = 2 e = 2 \\times 1,6 \\times 10^{-19} \\text{ C} = 3,2 \\times 10^{-19} \\text{ C}$.",
-        "3. Calculer numériquement : $R = \\frac{2,66 \\times 10^{-26} \\times 3,0 \\times 10^5}{3,2 \\times 10^{-19} \\times 0,15}$.",
-        "4. Résultat : $R = 1,66 \\times 10^{-1} \\text{ m} = 16,6 \\text{ cm}$."
+        "$v_0 = \\frac{E}{B} = \\frac{5\\times 10^4}{0,25} = 2,0\\times 10^5\\text{ m}\\cdot\\text{s}^{-1}$.",
+        "Non : $q$ se simplifie dans $qE = qv_0 B$ et $m$ n’apparaît pas."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Analyse d'isotopes de carbone au spectrographe",
-      "enonce": "Un spectrographe de masse est utilisé pour séparer les isotopes ${}^{12}\\text{C}$ et ${}^{13}\\text{C}$. Les ions mono-ionisés ${}^{12}\\text{C}^+$ et ${}^{13}\\text{C}^+$ sont d'abord accélérés par une tension $U = 1000 \\text{ V}$, puis pénètrent dans un champ magnétique uniforme $\\bmath{B} = 0,20 \\text{ T}$. On donne la masse d'un nucléon $m_n \\approx 1,67 \\times 10^{-27} \\text{ kg}$. Calculer les rayons $R_{12}$ et $R_{13}$ des trajectoires des deux isotopes.",
+      "type": "Application",
+      "titre": "Déviation angulaire dans une zone magnétique de largeur $\\ell$",
+      "enonce": "Un faisceau d’ions de rayon de courbure $R = 20\\text{ cm}$ traverse une zone magnétique de largeur $\\ell = 10\\text{ cm}$. Calculer l’angle de déviation $\\alpha$ à la sortie.",
       "corrige_etapes": [
-        "1. Exprimer la vitesse acquise après accélération : $v = \\sqrt{\\frac{2 e U}{m}}$.",
-        "2. Exprimer le rayon de la trajectoire : $R = \\frac{m v}{e B} = \\frac{1}{B} \\sqrt{\\frac{2 m U}{e}}$.",
-        "3. Calculer la masse de chaque ion : $m_{12} \\approx 12 \\times 1,67 \\times 10^{-27} \\text{ kg} = 2,004 \\times 10^{-26} \\text{ kg}$, et $m_{13} \\approx 13 \\times 1,67 \\times 10^{-27} \\text{ kg} = 2,171 \\times 10^{-26} \\text{ kg}$.",
-        "4. Calculer $R_{12} = \\frac{1}{0,20} \\sqrt{\\frac{2 \\times 2,004 \\times 10^{-26} \\times 1000}{1,6 \\times 10^{-19}}} \\approx 0,0791 \\text{ m} = 7,91 \\text{ cm}$.",
-        "5. Calculer $R_{13} = \\frac{1}{0,20} \\sqrt{\\frac{2 \\times 2,171 \\times 10^{-26} \\times 1000}{1,6 \\times 10^{-19}}} \\approx 0,0823 \\text{ m} = 8,23 \\text{ cm}$."
+        "$\\sin\\alpha = \\frac{\\ell}{R} = \\frac{10}{20} = 0,5 \\implies \\alpha = 30^\\circ$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'un spectrographe de masse montrant la chambre d'ionisation, les plaques d'accélération sous tension U, et la chambre de déviation circulaire dans le champ B."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse : Étude énergétique et cinématique au BAC",
-      "enonce": "Un faisceau d'ions $\\text{Na}^+$ (masse $m = 3,82 \\times 10^{-26} \\text{ kg}$) est injecté en $O$ dans une région où règne un champ magnétique uniforme $\\bmath{B}$ perpendiculaire au plan de la feuille. La vitesse d'injection est $v_0 = 5,0 \\times 10^5 \\text{ m/s}$. 1. Montrer que le travail de la force de Lorentz est nul et en déduire la nature du mouvement. 2. Établir l'expression littérale du rayon $R$ et calculer sa valeur sachant que $B = 0,10 \\text{ T}$. 3. Calculer la période cyclotron de cet ion.",
+      "type": "Approfondissement",
+      "titre": "Identifier un ion inconnu au spectrographe de masse",
+      "enonce": "Un ion $X^{2+}$ accéléré sous $U_0 = 1\\,000\\text{ V}$ décrit un demi-cercle de rayon $R = 12,8\\text{ cm}$ dans $B = 0,20\\text{ T}$. Calculer son nombre de masse $A$ ($1\\text{ u} = 1,66\\times 10^{-27}\\text{ kg}$, $e = 1,6\\times 10^{-19}\\text{ C}$).",
       "corrige_etapes": [
-        "1. Le travail élémentaire est $dW = \\vec{F} \\cdot \\vec{v} \\, dt = 0$ car $\\vec{F} \\perp \\v$. L'énergie cinétique est constante, donc la norme de la vitesse est constante. Le mouvement est uniforme.",
-        "2. Par application de la 2e loi de Newton projetée dans Frenet : $q v B = m \\frac{v^2}{R} \\implies R = \\frac{m v}{q B}$. AN : $R = \\frac{3,82 \\times 10^{-26} \\times 5,0 \\times 10^5}{1,6 \\times 10^{-19} \\times 0,10} = 1,19 \\text{ m}$.",
-        "3. La période cyclotron est $T = \\frac{2\\pi m}{q B} = \\frac{2 \\pi \\times 3,82 \\times 10^{-26}}{1,6 \\times 10^{-19} \\times 0,10} = 1,50 \\times 10^{-5} \\text{ s}$."
+        "$R^2 = \\frac{2 m U_0}{q B^2}$ avec $q = 2e$, donc $m = \\frac{q B^2 R^2}{2 U_0} = \\frac{3,2\\times 10^{-19} \\times 0,04 \\times (0,128)^2}{2\\,000} \\approx 1,049\\times 10^{-25}\\text{ kg}$.",
+        "$A = \\frac{m}{1\\text{ u}} = \\frac{1,049\\times 10^{-25}}{1,66\\times 10^{-27}} \\approx 63,2 \\implies A = 63$ (ion cuivre $^{63}\\text{Cu}^{2+}$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Cyclotron à protons (type BAC S1)",
+      "enonce": "Un cyclotron accélère des protons ($m = 1,67\\times 10^{-27}\\text{ kg}$, $q = e = 1,6\\times 10^{-19}\\text{ C}$) dans $B = 1,5\\text{ T}$ jusqu’au rayon $R_{\\max} = 0,50\\text{ m}$.\n1) Calculer la fréquence $f$ de la tension alternative.\n2) Calculer l’énergie cinétique maximale de sortie en joules puis en $\\text{MeV}$ ($1\\text{ MeV} = 1,6\\times 10^{-13}\\text{ J}$).",
+      "corrige_etapes": [
+        "1) $f = \\frac{eB}{2\\pi m} = \\frac{1,6\\times 10^{-19} \\times 1,5}{2\\pi \\times 1,67\\times 10^{-27}} \\approx 2,29\\times 10^7\\text{ Hz} = 22,9\\text{ MHz}$.",
+        "2) $E_{c,\\max} = \\frac{e^2 B^2 R_{\\max}^2}{2m} = \\frac{(1,6\\times 10^{-19})^2 \\times 2,25 \\times 0,25}{2 \\times 1,67\\times 10^{-27}} \\approx 4,31\\times 10^{-12}\\text{ J} \\approx 26,9\\text{ MeV}$."
       ],
       "necessite_schema": true,
-      "description_schema": "Trajectoire circulaire d'un ion positif dans un champ B sortant de la feuille, avec indication du vecteur vitesse et de la force centripète."
+      "description_schema": "Schéma d'un cyclotron : deux dés semi-circulaires dans un champ B entrant et trajectoire en spirale croissante."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Comparaison de deux isotopes dans un spectrographe avec filtre de Wien (type BAC S2)",
+      "enonce": "Des ions $^{35}\\text{Cl}^-$ et $^{37}\\text{Cl}^-$ sortent d’un filtre de Wien avec la même vitesse $v_0 = 2\\times 10^5\\text{ m}\\cdot\\text{s}^{-1}$ et entrent dans $B = 0,5\\text{ T}$. Calculer la distance $\\Delta D$ séparant leurs impacts sur le détecteur.",
+      "corrige_etapes": [
+        "$R = \\frac{m v_0}{e B}$, donc $\\Delta D = 2(R_2 - R_1) = \\frac{2 (m_2 - m_1) v_0}{e B}$ avec $m_2 - m_1 = 2\\text{ u} = 3,32\\times 10^{-27}\\text{ kg}$.",
+        "$\\Delta D = \\frac{2 \\times 3,32\\times 10^{-27} \\times 2\\times 10^5}{1,6\\times 10^{-19} \\times 0,5} = 1,66\\times 10^{-2}\\text{ m} = 1,66\\text{ cm}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la direction de la force magnétique de Lorentz par rapport au vecteur vitesse et au vecteur champ magnétique ?",
-      "options": [
-        "Parallèle à la vitesse et perpendiculaire au champ",
-        "Perpendiculaire au plan formé par la vitesse et le champ",
-        "Parallèle au champ magnétique",
-        "Colinéaire au vecteur vitesse"
-      ],
+      "question": "Quelle est l’expression vectorielle de la force magnétique de Lorentz ?",
+      "options": ["$q\\vec{B} \\wedge \\vec{v}$", "$q\\vec{v} \\wedge \\vec{B}$", "$q\\vec{v} \\cdot \\vec{B}$", "$\\frac{q\\vec{v}}{B}$"],
       "correctIndex": 1,
-      "explanation": "La force de Lorentz est définie par un produit vectoriel, elle est donc orthogonale au plan contenant les vecteurs vitesse et induction magnétique."
+      "explanation": "L’ordre du produit vectoriel est essentiel : $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$."
     },
     {
-      "question": "Quel est le travail de la force magnétique de Lorentz au cours du mouvement d'une particule chargée ?",
-      "options": [
-        "Toujours positif",
-        "Toujours négatif",
-        "Constant et non nul",
-        "Toujours nul"
-      ],
-      "correctIndex": 3,
-      "explanation": "Puisque la force de Lorentz est toujours orthogonale au vecteur vitesse, son produit scalaire avec le déplacement est nul, son travail est donc toujours nul."
-    },
-    {
-      "question": "Comment varie l'énergie cinétique d'une particule chargée soumise uniquement à un champ magnétique uniforme ?",
-      "options": [
-        "Elle augmente proportionnellement au temps",
-        "Elle diminue à cause des pertes magnétiques",
-        "Elle reste constante",
-        "Elle s'annule rapidement"
-      ],
-      "correctIndex": 2,
-      "explanation": "D'après le théorème de l'énergie cinétique, la variation d'énergie cinétique est égale au travail de la force. Le travail étant nul, l'énergie cinétique reste constante."
-    },
-    {
-      "question": "Quelle est l'expression correcte du rayon de la trajectoire circulaire d'une particule dans un champ magnétique ?",
-      "options": [
-        "R = (q B) / (m v)",
-        "R = (m v) / (|q| B)",
-        "R = (m B) / (q v)",
-        "R = |q| m v B"
-      ],
+      "question": "Le travail de la force magnétique de Lorentz entre deux points $A$ et $B$ vaut toujours :",
+      "options": ["$qvB \\cdot AB$", "$0\\text{ J}$", "$qU$", "$\\frac{1}{2}mv^2$"],
       "correctIndex": 1,
-      "explanation": "En égalisant la force de Lorentz et la force centrifuge qvB = mv²/R, on isole R = mv / (|q|B)."
+      "explanation": "$\\vec{F}_m \\perp \\vec{v}$ en tout point, donc $W(\\vec{F}_m) = 0\\text{ J}$."
     },
     {
-      "question": "La période cyclotron d'une particule chargée dans un champ magnétique dépend-elle de sa vitesse ?",
-      "options": [
-        "Oui, elle est proportionnelle à la vitesse",
-        "Oui, elle est inversement proportionnelle à la vitesse",
-        "Non, elle est indépendante de la vitesse",
-        "Non, elle dépend uniquement de la masse"
-      ],
-      "correctIndex": 2,
-      "explanation": "La formule T = 2πm / (|q|B) ne contient pas le terme de la vitesse, ce qui montre son indifférence face à la vitesse de la particule."
-    },
-    {
-      "question": "Dans un spectrographe de masse, à quoi sert le champ électrique initial ?",
-      "options": [
-        "À dévier la trajectoire des ions",
-        "À accélérer les ions pour leur donner une vitesse initiale",
-        "À neutraliser les ions",
-        "À freiner les ions"
-      ],
+      "question": "Quelle est la formule du rayon de courbure $R$ d’une particule de charge $q$ entrant avec $\\vec{v}_0 \\perp \\vec{B}$ ?",
+      "options": ["$R = \\frac{|q|B}{m v_0}$", "$R = \\frac{m v_0}{|q| B}$", "$R = \\frac{m v_0^2}{|q| B}$", "$R = \\frac{2\\pi m}{|q| B}$"],
       "correctIndex": 1,
-      "explanation": "Le champ électrique applique une tension U qui accélère les ions au repos pour leur conférer une énergie cinétique et une vitesse initiale avant d'entrer dans le champ magnétique."
+      "explanation": "$\\frac{m v_0^2}{R} = |q| v_0 B \\implies R = \\frac{m v_0}{|q| B}$."
+    },
+    {
+      "question": "Si on double la valeur de $B$, le rayon $R$ de la trajectoire circulaire est :",
+      "options": ["Doublé", "Divisé par $2$", "Multiplié par $4$", "Inchangé"],
+      "correctIndex": 1,
+      "explanation": "$R = \\frac{m v_0}{|q| B}$ est inversement proportionnel à $B$."
+    },
+    {
+      "question": "Un électron ($q < 0$) et un proton ($q > 0$) entrent avec la même vitesse $\\vec{v}_0$ dans $\\vec{B}$. Leurs déviations sont :",
+      "options": ["Dans le même sens", "De sens opposés", "Nulles", "Identiques en rayon"],
+      "correctIndex": 1,
+      "explanation": "Leurs charges étant de signes contraires, $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ a des sens opposés."
+    },
+    {
+      "question": "Dans un filtre de vitesses de Wien, quelle vitesse $v_0$ traverse sans déviation ?",
+      "options": ["$v_0 = E \\cdot B$", "$v_0 = \\frac{E}{B}$", "$v_0 = \\frac{B}{E}$", "$v_0 = \\sqrt{\\frac{E}{B}}$"],
+      "correctIndex": 1,
+      "explanation": "$|q|E = |q|v_0 B \\implies v_0 = \\frac{E}{B}$."
+    },
+    {
+      "question": "Deux isotopes de même charge sortent d’une chambre d’accélération ($U_0$ identique) et entrent dans $\\vec{B}$. Lequel a le plus grand rayon $R$ ?",
+      "options": ["Le plus léger", "Le plus lourd", "Ils ont le même rayon", "Impossible à savoir"],
+      "correctIndex": 1,
+      "explanation": "$R = \\frac{1}{B}\\sqrt{\\frac{2 m U_0}{|q|}}$ croît avec la masse $m$."
+    },
+    {
+      "question": "Quelle est la fréquence cyclotron $f$ d’un ion de masse $m$ et de charge $q$ dans un champ $B$ ?",
+      "options": ["$f = \\frac{2\\pi m}{|q| B}$", "$f = \\frac{|q| B}{2\\pi m}$", "$f = \\frac{m v}{|q| B}$", "$f = \\frac{|q| B}{m}$"],
+      "correctIndex": 1,
+      "explanation": "$T = \\frac{2\\pi m}{|q|B} \\implies f = \\frac{1}{T} = \\frac{|q|B}{2\\pi m}$."
+    },
+    {
+      "question": "Dans un cyclotron, quel champ augmente l’énergie cinétique des ions ?",
+      "options": ["Le champ magnétique $\\vec{B}$", "Le champ électrique alternatif $\\vec{E}$ entre les dés", "Le champ de pesanteur", "Aucun"],
+      "correctIndex": 1,
+      "explanation": "$\\vec{B}$ ne travaille pas (il ne fait que courber la trajectoire) ; seul $\\vec{E}$ accélère les ions !"
+    },
+    {
+      "question": "Si $\\vec{v}_0$ est colinéaire à $\\vec{B}$, quel est le mouvement de la particule ?",
+      "options": ["Circulaire uniforme", "Rectiligne uniforme", "Parabolique", "Immobile"],
+      "correctIndex": 1,
+      "explanation": "$\\vec{v}_0 \\wedge \\vec{B} = \\vec{0} \\implies \\vec{F}_m = \\vec{0} \\implies$ mouvement rectiligne uniforme."
+    },
+    {
+      "question": "La vitesse $v_0$ acquise par un ion parti du repos sous une tension accélératrice $U_0$ vaut :",
+      "options": ["$\\frac{2|q|U_0}{m}$", "$\\sqrt{\\frac{2|q|U_0}{m}}$", "$\\sqrt{\\frac{|q|U_0}{m}}$", "$\\frac{|q|U_0}{2m}$"],
+      "correctIndex": 1,
+      "explanation": "Par le TEC : $\\frac{1}{2}mv_0^2 = |q|U_0 \\implies v_0 = \\sqrt{\\frac{2|q|U_0}{m}}$."
+    },
+    {
+      "question": "Comment s’exprime $\\sin\\alpha$ pour une déviation dans une zone de largeur $\\ell < R$ ?",
+      "options": ["$\\frac{R}{\\ell}$", "$\\frac{\\ell}{R}$", "$\\ell \\cdot R$", "$\\frac{\\ell}{2R}$"],
+      "correctIndex": 1,
+      "explanation": "Dans le triangle rectangle formé par le centre de courbure et le point de sortie, $\\sin\\alpha = \\frac{\\ell}{R}$."
     }
   ],
   "fiche_memo": [
-    "La force magnétique de Lorentz s'exprime par $\\vec{F} = q \\vec{v} \\wedge \\bmath{B}$.",
-    "La force de Lorentz est toujours orthogonale au vecteur vitesse : son travail est nul ($W = 0$).",
-    "L'énergie cinétique et la norme de la vitesse d'une particule dans un champ magnétique constant restent constantes.",
-    "Le rayon de la trajectoire circulaire uniforme est donné par $R = \\frac{m v}{|q| B}$.",
-    "La période cyclotron $T = \\frac{2\\pi m}{|q| B}$ est indépendante de la vitesse de la particule.",
-    "Dans un spectrographe de masse, les ions sont d'abord accélérés par une tension électrique puis déviés par un champ magnétique."
+    "Lorentz : $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ ; $F_m = |q|vB|\\sin(\\vec{v},\\vec{B})|$ ; travail toujours NUL ($v = \\text{cste}$).",
+    "Preuve BAC ($\\vec{v}_0 \\perp \\vec{B}$) : plan ($a_z = 0$), uniforme ($a_t = 0$), circulaire ($R = \\frac{mv_0}{|q|B} = \\text{cste}$).",
+    "Période et fréquence cyclotron : $T = \\frac{2\\pi m}{|q|B}$, $f = \\frac{|q|B}{2\\pi m}$ (indépendantes de $v_0$ !).",
+    "Filtre de Wien : $v_0 = \\frac{E}{B}$. Accélération sous $U_0$ : $v_0 = \\sqrt{\\frac{2|q|U_0}{m}}$.",
+    "Spectrographe de masse : $R = \\frac{1}{B}\\sqrt{\\frac{2m U_0}{|q|}}$ (avec $U_0$) ou $R = \\frac{mv_0}{|q|B}$ (avec Wien) ; distance entre impacts $\\Delta D = 2(R_2 - R_1)$.",
+    "Cyclotron : $E_{c,\\max} = \\frac{q^2 B^2 R_{\\max}^2}{2m}$."
   ],
   "lexique": [
-    {
-      "terme": "Force de Lorentz",
-      "definition": "Force subie par une particule chargée en mouvement dans un champ électromagnétique."
-    },
-    {
-      "terme": "Induction magnétique",
-      "definition": "Grandeur vectorielle caractérisant un champ magnétique, notée $\\bmath{B}$ et exprimée en teslas (T)."
-    },
-    {
-      "terme": "Période cyclotron",
-      "definition": "Durée nécessaire pour qu'une particule chargée effectue un tour complet sur sa trajectoire circulaire dans un champ magnétique."
-    },
-    {
-      "terme": "Spectrographe de masse",
-      "definition": "Appareil permettant de séparer des isotopes en fonction de leur rapport masse/charge grâce à des champs électriques et magnétiques."
-    },
-    {
-      "terme": "Répère de Frenet",
-      "definition": "Repère local mobile constitué d'un vecteur tangent et d'un vecteur normal, très utile pour l'étude des mouvements circulaires."
-    },
-    {
-      "terme": "Isotope",
-      "definition": "Atomes ayant le même nombre de protons (même numéro atomique) mais un nombre de neutrons différent."
-    }
+    { "terme": "Force de Lorentz", "definition": "Force électromagnétique $\\vec{F} = q(\\vec{E} + \\vec{v} \\wedge \\vec{B})$ subie par une charge $q$ en mouvement." },
+    { "terme": "Rayon de Larmor (courbure)", "definition": "Rayon $R = \\frac{mv_0}{|q|B}$ de la trajectoire circulaire d’une particule chargée dans $\\vec{B}$ uniforme." },
+    { "terme": "Période cyclotron", "definition": "Durée constante $T = \\frac{2\\pi m}{|q|B}$ d’un tour complet, indépendante de la vitesse." },
+    { "terme": "Filtre de Wien", "definition": "Dispositif à champs $\\vec{E}$ et $\\vec{B}$ croisés ne laissant passer en ligne droite que la vitesse $v_0 = \\frac{E}{B}$." },
+    { "terme": "Spectrographe de masse", "definition": "Appareil séparant des ions de masses différentes (isotopes) par déviation magnétique." },
+    { "terme": "Cyclotron", "definition": "Accélérateur circulaire combinant $\\vec{E}$ alternatif et $\\vec{B}$ uniforme." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude détaillée de la force magnétique de Lorentz, de la cinématique et de la nature circulaire uniforme du mouvement d'une particule chargée dans un champ magnétique uniforme, ainsi que ses applications technologiques."
+  "flashcards": [
+    { "tag": "Travail", "front": "Un champ magnétique peut-il accélérer (augmenter la norme de $v$) une particule ?", "back": "NON ! $\\vec{F}_m \\perp \\vec{v} \\implies \\mathcal{P} = 0$ : il ne peut que courber la trajectoire." },
+    { "tag": "Rayon", "front": "Quelle est la formule du rayon $R$ dans $\\vec{B}$ uniforme ?", "back": "$R = \\frac{m v_0}{|q| B}$." },
+    { "tag": "Wien", "front": "Quelle vitesse est sélectionnée par un filtre de Wien ($\\vec{E} \\perp \\vec{B}$) ?", "back": "$v_0 = \\frac{E}{B}$." },
+    { "tag": "Piège", "front": "Quelle erreur fréquente faut-il éviter avec la règle de la main droite pour un électron ?", "back": "Oublier que $q = -e < 0$ : le vecteur $q\\vec{v}$ est de sens OPPOSÉ à $\\vec{v}$ !" },
+    { "tag": "Cyclotron", "front": "Pourquoi le cyclotron fonctionne-t-il à fréquence fixe $f = \\frac{|q|B}{2\\pi m}$ ?", "back": "Parce que la période $T = \\frac{2\\pi m}{|q|B}$ ne dépend pas de la vitesse $v$ ni du rayon $R$." },
+    { "tag": "Spectrographe", "front": "Comment varie le rayon $R$ avec la masse $m$ après accélération sous $U_0$ ?", "back": "$R = \\frac{1}{B}\\sqrt{\\frac{2m U_0}{|q|}}$, donc $R$ est proportionnel à $\\sqrt{m}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

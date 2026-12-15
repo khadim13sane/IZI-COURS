@@ -1,83 +1,181 @@
 {
   "id": "tle-pc-04-gravitation",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 1 : Mécanique",
   "numero_chapitre": 4,
   "titre_chapitre": "Gravitation universelle et satellites",
+  "resume_court": "Loi de gravitation universelle de Newton, champ de gravitation $\\vec{G}(h)$ et variation avec l’altitude, étude dynamique d’un satellite en orbite circulaire (uniformité, vitesse $v$, période $T$), les trois lois de Kepler, satellite géostationnaire (ex. télécommunications Afrique) et énergie mécanique satellitaire.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Exprimer la force d'interaction gravitationnelle et le vecteur champ de gravitation.",
-    "Montrer que le mouvement circulaire d'un satellite est uniforme et calculer sa vitesse et sa période.",
-    "Appliquer les trois lois de Kepler et définir un satellite géostationnaire."
+    "Exprimer la force d’interaction gravitationnelle et le vecteur champ de gravitation $\\vec{G}(h)$ en fonction de l’altitude $h$ et de $g_0$.",
+    "Démontrer à l’aide du TCI en repère de Frenet que le mouvement circulaire d’un satellite est uniforme, puis établir les expressions de sa vitesse $v$ et de sa période $T$.",
+    "Énoncer et appliquer les trois lois de Kepler (en particulier $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM}$ pour calculer la masse d’un astre).",
+    "Définir un satellite géostationnaire, calculer son altitude ($h \\approx 35\\,800\\text{ km}$) et exploiter l’énergie mécanique $E_m = -\\frac{GMm}{2r}$."
   ],
   "prerequis": [
-    "Lois de Newton sur le mouvement (cinématique et dynamique du point matériel).",
-    "Notion de vecteur force et de champ vectoriel.",
-    "Calculs trigonométriques et géométrie dans l'espace."
+    "Mouvement circulaire uniforme et repère de Frenet (Chapitre 1).",
+    "Théorème du centre d’inertie (TCI) et référentiels géocentrique / héliocentrique (Chapitre 2).",
+    "Puissances de $10$ et calculs numériques en unités SI."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel référentiel étudie-t-on le mouvement d’un satellite artificiel autour de la Terre ?",
+      "options": ["Référentiel terrestre", "Référentiel géocentrique", "Référentiel héliocentrique", "Référentiel du satellite"],
+      "correctIndex": 1,
+      "explanation": "Le référentiel géocentrique (centre de la Terre, axes vers 3 étoiles fixes) est galiléen pour les satellites terrestres."
+    },
+    {
+      "question": "Si l’on double la distance $r$ séparant deux astres, la force gravitationnelle entre eux est :",
+      "options": ["Divisée par $2$", "Divisée par $4$", "Multipliée par $2$", "Inchangée"],
+      "correctIndex": 1,
+      "explanation": "$F = G\\frac{M m}{r^2}$ est inversement proportionnelle à $r^2$, donc divisée par $2^2 = 4$."
+    },
+    {
+      "question": "Quelle est la période de révolution d’un satellite géostationnaire ?",
+      "options": ["$1\\text{ heure}$", "$12\\text{ heures}$", "$23\\text{ h } 56\\text{ min } 4\\text{ s} \\approx 24\\text{ h}$", "$365,25\\text{ jours}$"],
+      "correctIndex": 2,
+      "explanation": "Un satellite géostationnaire a exactement la même période de révolution que la rotation sidérale de la Terre ($T \\approx 86\\,164\\text{ s}$)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Interaction gravitationnelle et champ de gravitation",
-      "explication_complete": [
-        "La gravitation universelle, formalisée par Isaac Newton, stipule que deux corps ponctuels de masses respectives $m_A$ et $m_B$, distants de $r$, s'attirent mutuellement par des forces colinéaires à la droite qui les joint. Cette interaction est attractive et universelle, s'appliquant à toutes les échelles de l'univers.",
-        "Le vecteur force d'interaction gravitationnelle exercée par le corps $A$ sur le corps $B$ s'exprime par la relation vectorielle : $\\vec{F}_{A/B} = -G \\frac{m_A m_B}{r^3} \\vec{AB} = -G \\frac{m_A m_B}{r^2} \\vec{u}_{AB}$, où $G$ est la constante de gravitation universelle ($G \\approx 6{,}67 \\times 10^{-11} \\text{ N}\\cdot\\text{m}^2\\cdot\\text{kg}^{-2}$), $r = AB$ est la distance séparant les deux centres de masse, et $\\vec{u}_{AB}$ est le vecteur unitaire dirigé de $A$ vers $B$.",
-        "Pour s'affranchir de l'action directe d'une masse sur une autre à distance, la physique moderne introduit la notion de champ. Autour d'un corps de masse $M$, l'espace est modifié de telle sorte qu'une masse témoin $m$ placée en un point subit une force gravitationnelle $\\vec{F}$. Le champ de gravitation $\\vec{g}$ créé par la masse $M$ en ce point est défini comme la force gravitationnelle subie par une masse témoin divisée par cette masse : $\\vec{g} = \\frac{\\vec{F}}{m}$.",
-        "En considérant un astre sphérique de masse $M$ et de centre $O$, le vecteur champ de gravitation à une distance $r$ du centre (avec $r \\geq R$, où $R$ est le rayon de l'astre) est donné par la formule : $\\vec{g}(M) = -G \\frac{M}{r^2} \\vec{u}_r$, où $\\vec{u}_r$ est le vecteur unitaire dirigé du centre de l'astre vers le point considéré. Les lignes de champ sont des demi-droites concourantes au centre de l'astre, orientées vers celui-ci."
+      "titre": "1. Loi de gravitation universelle et champ de gravitation",
+      "introduction": [
+        "Deux corps à répartition sphérique de masse s’attirent mutuellement à distance : c’est l’interaction gravitationnelle, responsable de la cohésion du système solaire et de la mise en orbite des satellites (comme le premier satellite sénégalais GAINDESAT-1A en orbite basse !)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Expression de la force et du champ",
-          "contenu": "La force d'interaction gravitationnelle est toujours attractive. Le champ de gravitation $\\vec{g}$ créé par une masse $M$ ne dépend pas de la masse témoin $m$ placée dans ce champ."
+          "numero": "1.1",
+          "titre": "Loi de Newton et champ de gravitation $\\vec{\\mathcal{G}}$",
+          "contenu": [
+            "Deux corps ponctuels (ou à répartition sphérique) de masses $M$ et $m$, séparés par une distance $r$, exercent l’un sur l’autre des forces attractives de même norme $F = G\\frac{M m}{r^2}$, avec la constante universelle de gravitation $G = 6,67\\times 10^{-11}\\text{ N}\\cdot\\text{m}^2\\cdot\\text{kg}^{-2}$.",
+            "L’astre de masse $M$ crée autour de lui un champ de gravitation radial centripète $\\vec{\\mathcal{G}} = \\frac{\\vec{F}}{m} = \\frac{GM}{r^2}\\vec{u}_n$ (en $\\text{m}\\cdot\\text{s}^{-2}$ ou $\\text{N}\\cdot\\text{kg}^{-1}$)."
+          ],
+          "formules": [
+            "\\vec{F}_{T/S} = G\\frac{M_T m}{r^2}\\vec{u}_n, \\qquad \\mathcal{G}(r) = \\frac{GM_T}{r^2}"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Calculer le champ de gravitation à la surface d'un astre",
-          "contenu": "Pour calculer l'intensité du champ de pesanteur ou de gravitation $g_0$ à la surface d'un astre de masse $M$ et de rayon $R$, on applique la formule en posant $r = R$ : $g_0 = G \\frac{M}{R^2}$. Veiller à convertir toutes les distances en mètres (m) et les masses en kilogrammes (kg)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Champ de gravitation à Dakar",
-          "contenu": "Calculer l'intensité du champ de gravitation à la surface de la Terre sachant que $M_T = 5{,}97 \\times 10^{24} \\text{ kg}$ et $R_T = 6378 \\text{ km}$.\nSolution :\n$g_0 = 6{,}67 \\times 10^{-11} \\times \\frac{5{,}97 \\times 10^{24}}{(6378 \\times 10^3)^2} = 9{,}79 \\text{ N}\\cdot\\text{kg}^{-1}$.",
-          "conclusion": "L'intensité du champ de gravitation terrestre calculée est en accord parfait avec la valeur usuelle mesurée à la surface du globe."
+          "numero": "1.2",
+          "titre": "Variation du champ de gravitation $g(h)$ avec l’altitude $h$",
+          "contenu": [
+            "Pour un corps situé à l’altitude $h$ au-dessus de la surface terrestre (rayon $R_T \\approx 6\\,370\\text{ km}$), la distance au centre de la Terre est $r = R_T + h$.",
+            "Au sol ($h = 0$), on assimile le champ de pesanteur au champ de gravitation : $g_0 = \\frac{GM_T}{R_T^2} \\approx 9,8\\text{ m}\\cdot\\text{s}^{-2}$, d’où la relation très utile $GM_T = g_0 R_T^2$ et $g(h) = g_0\\left(\\frac{R_T}{R_T + h}\\right)^2$."
+          ],
+          "formules": [
+            "GM_T = g_0 R_T^2, \\qquad g(h) = \\frac{GM_T}{(R_T + h)^2} = g_0\\left(\\frac{R_T}{R_T + h}\\right)^2"
+          ]
         }
-      ],
-      "formules": [
-        "\\vec{F}_{A/B} = -G \\frac{m_A m_B}{r^2} \\vec{u}_{AB}",
-        "\\vec{g} = -G \\frac{M}{r^2} \\vec{u}_r",
-        "g_0 = \\frac{G M}{R^2}"
       ]
     },
     {
-      "titre": "2. Mouvement des satellites et lois de Kepler",
-      "explication_complete": [
-        "Un satellite est un corps solide en orbite autour d'un astre attractif (planète ou étoile). Dans le cadre du programme, on étudie le mouvement d'un satellite artificiel ou naturel dans le référentiel géocentrique, supposé galiléen pour la durée de l'étude.",
-        "En appliquant la deuxième loi de Newton (théorème du centre d'inertie) au satellite de masse $m$ en orbite à une distance $r$ du centre de la Terre de masse $M$ : $\\sum \\vec{F} = \\vec{F}_{T/S} = m \\vec{a}$. Soit $-G \\frac{M m}{r^2} \\vec{u}_r = m \\vec{a}$. En projetant dans le repère de Frenet $(\\vec{u}_t, \\vec{u}_n)$, on montre que l'accélération tangentielle est nulle ($a_t = 0$), ce qui prouve que la vitesse du satellite est constante en norme : le mouvement est uniforme. L'accélération normale est $a_n = \\frac{v^2}{r}$, d'où l'on déduit l'expression de la vitesse orbitale : $v = \\sqrt{\\frac{G M}{r}} = \\sqrt{\\frac{g_0 R^2}{r}}.",
-        "La période orbitale $T$, durée d'un tour complet, s'exprime par le rapport de la circonférence de l'orbite sur la vitesse : $T = \\frac{2 \\pi r}{v} = 2 \\pi \\sqrt{\\frac{r^3}{G M}}$. En élevant au carré, on obtient la relation : $\\frac{T^2}{r^3} = \\frac{4 \\pi^2}{G M}$, ce qui constitue l'illustration analytique de la troisième loi de Kepler.",
-        "Les lois de Kepler, établies empiriquement par Johannes Kepler, régissent le mouvement des planètes et des satellites : 1ère loi (loi des orbites) : Les orbites des planètes sont des ellipses dont le Soleil occupe l'un des foyers (cas particulier du cercle pour les satellites usuels). 2ème loi (loi des aires) : Le segment de droite reliant le centre de l'astre attractif au satellite balaie des aires égales pendant des intervalles de temps égaux. 3ème loi (loi des périodes) : Le carré de la période de révolution $T$ d'une planète est proportionnel au cube du demi-grand axe de son orbite ($T^2/a^3 = \\text{cte}$). Enfin, un satellite géostationnaire est un satellite qui possède une période propre égale à celle de rotation de la Terre sur elle-même ($T = 86164 \\text{ s}$), fixe par rapport à un observateur terrestre, et situé dans le plan de l'équateur à une altitude d'environ $35786 \\text{ km}$."
+      "titre": "2. Mouvement circulaire d’un satellite",
+      "introduction": [
+        "Appliquons le théorème du centre d’inertie dans le repère de Frenet pour démontrer toutes les propriétés fondamentales d’une orbite circulaire de rayon $r = R_T + h$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Nature du mouvement d'un satellite",
-          "contenu": "Le champ de gravitation étant purement centripète, le travail de la force exercée par l'astre attractif est nul sur une orbite circulaire. La vitesse du satellite est donc constante en norme : le mouvement est circulaire uniforme."
+          "numero": "2.1",
+          "titre": "Démonstration de l’uniformité, vitesse orbitale $v$ et période $T$",
+          "contenu": [
+            "Système : satellite $S$ de masse $m$. Référentiel : géocentrique supposé galiléen. Unique force : l’attraction gravitationnelle terrestre $\\vec{F} = G\\frac{M_T m}{r^2}\\vec{u}_n$.",
+            "Résultat fondamental : la vitesse orbitale $v = \\sqrt{\\frac{GM_T}{r}}$ et la période $T = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}$ sont totalement INDÉPENDANTES de la masse $m$ du satellite ! Plus le satellite est haut ($r$ grand), plus il tourne LENTEMENT."
+          ],
+          "formules": [
+            "v = \\sqrt{\\frac{GM_T}{r}} = R_T\\sqrt{\\frac{g_0}{R_T + h}}, \\qquad T = \\frac{2\\pi r}{v} = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}"
+          ],
+          "demonstration": {
+            "titre": "Preuve complète (TCI + Frenet) que le mouvement circulaire est uniforme",
+            "etapes": [
+              "D’après le TCI dans le référentiel géocentrique galiléen : $m\\vec{a} = \\vec{F} = G\\frac{M_T m}{r^2}\\vec{u}_n$, soit $\\vec{a} = \\frac{GM_T}{r^2}\\vec{u}_n$.",
+              "En projetant sur la tangente $\\vec{u}_t$ : $a_t = \\frac{dv}{dt} = 0$, donc la vitesse $v$ est CONSTANTE : le mouvement circulaire est UNIFORME.",
+              "En projetant sur la normale $\\vec{u}_n$ : $a_n = \\frac{v^2}{r} = \\frac{GM_T}{r^2}$, d’où $v^2 = \\frac{GM_T}{r}$ et $v = \\sqrt{\\frac{GM_T}{r}}$.",
+              "La période vaut alors $T = \\frac{2\\pi r}{v} = 2\\pi r\\sqrt{\\frac{r}{GM_T}} = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}$."
+            ],
+            "conclusion": "En élevant $T$ au carré, on retrouve directement la 3e loi de Kepler : $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM_T}$."
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Détermination de l'altitude d'un satellite géostationnaire",
-          "contenu": "Pour trouver l'altitude $h$ d'un satellite géostationnaire, on part de la troisième loi de Kepler : $T^2 = \\frac{4 \\pi^2}{G M} (R + h)^3$. On isole $R + h = \\left( \\frac{T^2 G M}{4 \\pi^2} \\right)^{1/3}$, puis on soustrait le rayon terrestre $R$."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Attention aux unités de distance",
-          "contenu": "Dans l'expression de la force et du champ, la distance $r$ est mesurée par rapport au CENTRE de l'astre attractif, et non par rapport à sa surface. Ne pas oublier d'ajouter le rayon de la planète $R$ à l'altitude $h$ : $r = R + h$."
+          "numero": "2.2",
+          "titre": "Exemple résolu : satellite d’observation en orbite basse (type GAINDESAT-1A)",
+          "contenu": [
+            "Les satellites d’observation de la Terre (météorologie, hydrologie, surveillance agricole au Sénégal) évoluent en orbite basse vers $h \\approx 500\\text{ km}$."
+          ],
+          "exemple_resolu": {
+            "titre": "Vitesse et période d’un nanosatellite à $h = 500\\text{ km}$",
+            "enonce": "Un satellite évolue sur une orbite circulaire à $h = 500\\text{ km}$ ($R_T = 6\\,370\\text{ km}$, $g_0 = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer sa vitesse $v$ et sa période $T$.",
+            "etapes": [
+              "Rayon orbital : $r = R_T + h = 6\\,870\\text{ km} = 6,87\\times 10^6\\text{ m}$ ($R_T = 6,37\\times 10^6\\text{ m}$).",
+              "Vitesse : $v = R_T\\sqrt{\\frac{g_0}{r}} = 6,37\\times 10^6\\sqrt{\\frac{9,8}{6,87\\times 10^6}} \\approx 7\\,610\\text{ m}\\cdot\\text{s}^{-1} \\approx 7,61\\text{ km}\\cdot\\text{s}^{-1}$.",
+              "Période : $T = \\frac{2\\pi r}{v} = \\frac{2\\pi \\times 6,87\\times 10^6}{7\\,610} \\approx 5\\,672\\text{ s} \\approx 1\\text{ h } 34\\text{ min } 30\\text{ s}$."
+            ],
+            "verification": "Un satellite en orbite basse fait environ $15$ tours de Terre par jour !"
+          }
         }
+      ]
+    },
+    {
+      "titre": "3. Les trois lois de Kepler et satellites géostationnaires",
+      "introduction": [
+        "Établies empiriquement par Johannes Kepler pour les planètes autour du Soleil, ces trois lois sont universelles et permettent notamment de « peser » un astre à distance."
       ],
-      "formules": [
-        "v = \\sqrt{\\frac{G M}{r}}",
-        "T = 2 \\pi \\sqrt{\\frac{r^3}{G M}}",
-        "\\frac{T^2}{r^3} = \\frac{4 \\pi^2}{G M}"
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Énoncé des trois lois de Kepler",
+          "contenu": [
+            "- 1re loi (Loi des orbites) : dans le référentiel héliocentrique, la trajectoire de chaque planète est une ellipse dont le Soleil occupe l’un des foyers.",
+            "- 2e loi (Loi des aires) : le segment Soleil–Planète balaie des aires égales pendant des durées égales (la planète va donc plus vite au périhélie qu’à l’aphélie).",
+            "- 3e loi (Loi des périodes) : le rapport $\\frac{T^2}{a^3}$ (où $a$ est le demi-grand axe, ou le rayon $r$ pour un cercle) est une constante qui ne dépend QUE de la masse $M$ de l’astre attracteur : $\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM}$."
+          ],
+          "formules": [
+            "\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM} \\implies M = \\frac{4\\pi^2 r^3}{G T^2}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les 3 conditions d’un satellite géostationnaire",
+          "contenu": [
+            "Un satellite géostationnaire reste en permanence à la verticale d’un même point de l’équateur terrestre (télécommunications, télévision, météo Météosat). Il doit impérativement vérifier TROIS conditions :",
+            "1) Son orbite est circulaire et située dans le PLAN ÉQUATORIAL.",
+            "2) Il tourne dans le MÊME SENS que la rotation de la Terre (d’Ouest en Est).",
+            "3) Sa période de révolution est égale à la période de rotation sidérale de la Terre ($T = 86\\,164\\text{ s} \\approx 23\\text{ h } 56\\text{ min}$).",
+            "Son altitude est alors imposée de façon unique : $r = \\left(\\frac{GM_T T^2}{4\\pi^2}\\right)^{1/3} \\approx 42\\,164\\text{ km}$, soit $h = r - R_T \\approx 35\\,800\\text{ km}$."
+          ],
+          "attention": "Un satellite géostationnaire ne peut JAMAIS rester fixe au-dessus de Dakar (latitude $14,7^\\circ$ N) : son orbite est obligatoirement dans le plan de l’ÉQUATEUR (car le centre de son orbite doit être le centre $O$ de la Terre) !"
+        }
+      ]
+    },
+    {
+      "titre": "4. Énergie mécanique d’un satellite (S1/S2)",
+      "introduction": [
+        "L’étude énergétique d’un satellite permet de comprendre l’énergie nécessaire pour le placer en orbite ou pour le libérer totalement de l’attraction terrestre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Énergie potentielle, cinétique et mécanique en orbite circulaire",
+          "contenu": [
+            "En choisissant l’origine de l’énergie potentielle gravitationnelle à l’infini ($E_p(\\infty) = 0$), on a $E_p(r) = -\\frac{GMm}{r} < 0$.",
+            "Comme $v^2 = \\frac{GM}{r}$, l’énergie cinétique vaut $E_c = \\frac{1}{2}mv^2 = +\\frac{GMm}{2r}$.",
+            "L’énergie mécanique totale est donc négative (état lié) : $E_m = E_c + E_p = -\\frac{GMm}{2r} = -E_c = \\frac{1}{2}E_p$."
+          ],
+          "formules": [
+            "E_p = -\\frac{GMm}{r}, \\qquad E_c = +\\frac{GMm}{2r}, \\qquad E_m = -\\frac{GMm}{2r} < 0"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Vitesse de libération $v_L$",
+          "contenu": [
+            "La vitesse de libération $v_L$ depuis la surface d’un astre est la vitesse minimale à communiquer pour que le corps s’échappe à l’infini avec une vitesse nulle ($E_m = 0$) : $\\frac{1}{2}mv_L^2 - \\frac{GMm}{R} = 0 \\implies v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R}$ (sur Terre, $v_L \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1}$)."
+          ],
+          "formules": [
+            "v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R} \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1} \\text{ (sur Terre)}"
+          ]
+        }
       ]
     }
   ],
@@ -85,161 +183,167 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Mise en orbite d'un satellite météorologique sénégalais",
-      "enonce": "Un satellite météorologique national de masse $m = 350 \\text{ kg}$ est placé sur une orbite circulaire à une altitude $h = 800 \\text{ km}$ au-dessus de la surface terrestre. On donne $M_T = 5{,}97 \\times 10^{24} \\text{ kg}$, $R_T = 6378 \\text{ km}$ et $G = 6{,}67 \\times 10^{-11} \\text{ N}\\cdot\\text{m}^2\\cdot\\text{kg}^{-2}$. 1. Calculer l'intensité de la force d'attraction gravitationnelle exercée par la Terre sur ce satellite. 2. Établir l'expression de la vitesse orbitale du satellite et calculer sa valeur. 3. En déduire la période de révolution du satellite en heures.",
+      "titre": "Variation de $g(h)$ avec l’altitude",
+      "enonce": "À quelle altitude $h$ au-dessus de la Terre le champ de gravitation $g(h)$ vaut-il le quart de sa valeur au sol $g_0$ ? ($R_T = 6\\,370\\text{ km}$)",
       "corrige_etapes": [
-        "1. Calcul de la distance au centre de la Terre : $r = R_T + h = 6378 + 800 = 7178 \\text{ km} = 7{,}178 \\times 10^6 \\text{ m}$. La force s'exprime par $F = G \\frac{M_T m}{r^2} = 6{,}67 \\times 10^{-11} \\times \\frac{5{,}97 \\times 10^{24} \\times 350}{(7{,}178 \\times 10^6)^2} \\approx 2686 \\text{ N}$.",
-        "2. Application de la deuxième loi de Newton projetée sur la normale : $\\frac{m v^2}{r} = G \\frac{M_T m}{r^2} \\implies v = \\fls\\sqrt{\\frac{G M_T}{r}}$. A.N. : $v = \\sqrt{\\frac{6{,}67 \\times 10^{-11} \\times 5{,}97 \\times 10^{24}}{7{,}178 \\times 10^6}} \\approx 7453 \\text{ m}\\cdot\\text{s}^{-1}$ soit $7{,}45 \\text{ km}\\cdot\\text{s}^{-1}$.",
-        "3. Calcul de la période : $T = \\frac{2 \\pi r}{v} = \\frac{2 \\pi \\times 7{,}178 \\times 10^6}{7453} \\approx 6049 \\text{ s}$, soit $T \\approx 1{,}68 \\text{ heures}$ (environ 1 h 40 min)."
+        "$g(h) = \\frac{g_0}{4} \\iff \\left(\\frac{R_T}{R_T + h}\\right)^2 = \\frac{1}{4} \\iff \\frac{R_T}{R_T + h} = \\frac{1}{2}$.",
+        "Donc $R_T + h = 2R_T \\implies h = R_T = 6\\,370\\text{ km}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Étude dynamique dans le champ de pesanteur local",
-      "enonce": "Un projectile est lancé depuis le sol à Dakar avec une vitesse initiale $\\vec{v}_0$ faisant un angle $\\alpha$ avec l'horizontale. En négligeant les frottements de l'air, établir les équations horaires du mouvement dans un repère cartésien lié à la Terre. Montrer que la trajectoire est une parabole.",
+      "type": "Application",
+      "titre": "Déterminer la masse de la Terre grâce à la Lune (3e loi de Kepler)",
+      "enonce": "La Lune décrit autour de la Terre une orbite quasi circulaire de rayon $r = 3,84\\times 10^8\\text{ m}$ en $T = 27,3\\text{ jours}$. Calculer la masse $M_T$ de la Terre ($G = 6,67\\times 10^{-11}\\text{ SI}$).",
       "corrige_etapes": [
-        "1. Choix du repère $(O, \\vec{i}, \\vec{j})$ orthonormé, origine au point de lancement. Le système étudié est le projectile de masse $m$. Le référentiel terrestre est supposé galiléen.",
-        "2. Bilan des forces : seule la force de gravitation (assimilée au poids $\\vec{P} = m\\vec{g}$) agit sur le système. D'après la 2ème loi de Newton : $m\\vec{g} = m\\vec{a} \\implies \\vec{a} = \\vec{g}$.",
-        "3. Projection sur les axes : $a_x = 0$ et $a_y = -g$. Par intégration avec les conditions initiales ($v_{0x} = v_0 \\cos\\alpha$, $v_{0y} = v_0 \\sin\\alpha$, $x_0 = 0$, $y_0 = 0$), on obtient les vitesses : $v_x(t) = v_0 \\cos\\alpha$ et $v_y(t) = -gt + v_0 \\sin\\alpha$.",
-        "4. Intégration pour les positions : $x(t) = (v_0 \\cos\\alpha) t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0 \\sin\\alpha) t$. En éliminant le temps $t$, on obtient l'équation de la trajectoire : $y(x) = -\\frac{g}{2v_0^2 \\cos^2\\alpha} x^2 + (\\tan\\alpha) x$, qui est bien l'équation d'une parabole."
+        "Conversion en secondes : $T = 27,3 \\times 86\\,400 = 2,359\\times 10^6\\text{ s}$.",
+        "3e loi de Kepler : $M_T = \\frac{4\\pi^2 r^3}{G T^2} = \\frac{4\\pi^2 (3,84\\times 10^8)^3}{6,67\\times 10^{-11} \\times (2,359\\times 10^6)^2} \\approx 6,0\\times 10^{24}\\text{ kg}$."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma montrant la trajectoire parabolique d'un projectile lancé depuis l'origine avec un vecteur vitesse initiale inclinée d'un angle alpha, et le vecteur champ de pesanteur g dirigé vers le bas."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Caractérisation d'un satellite de télécommunication",
-      "enonce": "Dans le cadre de l'amarrage de futurs satellites pour les télécommunications au Sénégal, un ingénieur étudie un satellite géostationnaire terrestre. 1. Rappeler les conditions pour qu'un satellite soit qualifié de géostationnaire. 2. Démontrer l'expression de son altitude $h$ en fonction de $G, M_T, R_T$ et la période propre de rotation de la Terre $T$. 3. Calculer numériquement cette altitude $h$ en kilomètres. Application numérique : $G = 6{,}67 \\times 10^{-11} \\text{ SI}$, $M_T = 5{,}98 \\times 10^{24} \\text{ kg}$, $R_T = 6380 \\text{ km}$, $T = 86164 \\text{ s}$.",
+      "type": "Application",
+      "titre": "Altitude et vitesse d’un satellite géostationnaire",
+      "enonce": "Calculer l’altitude $h$ et la vitesse $v$ d’un satellite géostationnaire ($T = 86\\,164\\text{ s}$, $G = 6,67\\times 10^{-11}\\text{ SI}$, $M_T = 5,97\\times 10^{24}\\text{ kg}$, $R_T = 6\\,370\\text{ km}$).",
       "corrige_etapes": [
-        "1. Conditions d'un satellite géostationnaire : il doit être en orbite équatoriale, tourner dans le sens de rotation de la Terre d'Ouest en Est, et avoir une période de révolution égale à la période de rotation propre de la Terre ($T \\approx 86164 \\text{ s}$).",
-        "2. À partir de la troisième loi de Kepler : $\\frac{T^2}{(R_T + h)^3} = \\frac{4 \\pi^2}{G M_T}$, on isole $R_T + h = \\left( \\frac{G M_T T^2}{4 \\pi^2} \\right)^{1/3}$. On en déduit l'altitude : $h = \\left( \\frac{G M_T T^2}{4 \\pi^2} \\right)^{1/3} - R_T$.",
-        "3. Application numérique : $G M_T T^2 = 6{,}67 \\times 10^{-11} \\times 5{,}98 \\times 10^{24} \\times (86164)^2 \\approx 2{,}968 \\times 10^{22} \\text{ m}^3$. On divise par $4 \\pi^2 \\approx 39{,}478$ : $\\frac{2{,}968 \\times 10^{22}}{39{,}478} \\approx 7{,}518 \\times 10^{20} \\text{ m}^3$. La racine cubique donne $R_T + h = \\left( 7{,}518 \\times 10^{20} \\right)^{1/3} \\approx 42164 \\times 10^3 \\text{ m} = 42164 \\text{ km}$. Enfin, $h = 42164 - 6380 = 35784 \\text{ km}$."
+        "$r^3 = \\frac{GM_T T^2}{4\\pi^2} \\approx 7,496\\times 10^{22}\\text{ m}^3 \\implies r \\approx 4,216\\times 10^7\\text{ m} = 42\\,160\\text{ km}$.",
+        "Altitude : $h = r - R_T = 42\\,160 - 6\\,370 = 35\\,790\\text{ km} \\approx 35\\,800\\text{ km}$.",
+        "Vitesse : $v = \\frac{2\\pi r}{T} \\approx 3\\,074\\text{ m}\\cdot\\text{s}^{-1} \\approx 3,07\\text{ km}\\cdot\\text{s}^{-1}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Vérification de la troisième loi de Kepler sur les satellites de Jupiter",
-      "enonce": "On étudie quatre satellites galiléens de Jupiter. Les observations donnent pour Io une période $T_1 = 1{,}77 \\text{ jours}$ et un rayon orbital $r_1 = 4{,}22 \\times 10^5 \\text{ km}$. Pour Ganymède, le rayon orbital est $r_3 = 1{,}07 \\times 10^6 \\text{ km}$. 1. Calculer le rapport $\\frac{T^2}{r^3}$ pour Io. 2. En déduire la période de révolution de Ganymède.",
+      "type": "Approfondissement",
+      "titre": "Comparer deux satellites de Jupiter par la 3e loi de Kepler",
+      "enonce": "Io tourne autour de Jupiter à $r_1 = 4,22\\times 10^5\\text{ km}$ en $T_1 = 1,77\\text{ j}$. Europe tourne en $T_2 = 3,55\\text{ j}$. Sans utiliser $G$ ni $M_J$, calculer le rayon orbital $r_2$ d’Europe.",
       "corrige_etapes": [
-        "1. Conversion des unités pour Io : $T_1 = 1{,}77 \\text{ jours} = 1{,}77 \\times 24 \\times 3600 = 152928 \\text{ s}$. $r_1 = 4{,}22 \\times 10^8 \\text{ m}$. Le rapport vaut $\\frac{T_1^2}{r_1^3} = \\frac{(152928)^2}{(4{,}22 \\times 10^8)^3} = \\frac{2{,}338 \\times 10^{10}}{7{,}515 \\times 10^{25}} \\approx 3{,}11 \\times 10^{-15} \\text{ s}^2\\cdot\\text{m}^{-3}$.",
-        "2. D'après la troisième loi de Kepler, ce rapport est constant pour tous les satellites d'un même astre attractif. On a donc $\\frac{T_3^2}{r_3^3} = \\frac{T_1^2}{r_1^3}$. On calcule $T_3 = \\sqrt{ \\frac{T_1^2}{r_1^3} \\times r_3^3 } = \\sqrt{3{,}11 \\times 10^{-15} \\times (1{,}07 \\times 10^9)^3} = \\sqrt{3{,}11 \\times 10^{-15} \\times 1{,}225 \\times 10^{27}} = \\sqrt{3{,}81 \\times 10^{12}} = 1{,}95 \\times 10^6 \\text{ s}$. En jours : $T_3 = \\frac{1{,}95 \\times 10^6}{86400} \\approx 22{,}6 \\text{ jours}$."
+        "Par la 3e loi de Kepler autour du même astre (Jupiter) : $\\frac{T_2^2}{r_2^3} = \\frac{T_1^2}{r_1^3}$.",
+        "$r_2 = r_1 \\left(\\frac{T_2}{T_1}\\right)^{2/3} = 4,22\\times 10^5 \\times \\left(\\frac{3,55}{1,77}\\right)^{2/3} \\approx 6,71\\times 10^5\\text{ km}$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Énergie nécessaire pour changer d’orbite (type BAC S1)",
+      "enonce": "Un satellite de masse $m = 500\\text{ kg}$ passe d’une orbite circulaire basse $r_1 = 7\\,000\\text{ km}$ à une orbite $r_2 = 14\\,000\\text{ km}$ ($GM_T = 3,98\\times 10^{14}\\text{ SI}$).\nCalculer la variation d’énergie mécanique $\\Delta E_m$ à fournir par ses propulseurs.",
+      "corrige_etapes": [
+        "$E_m(r) = -\\frac{GM_T m}{2r}$. Donc $\\Delta E_m = E_m(r_2) - E_m(r_1) = \\frac{GM_T m}{2}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$.",
+        "$\\Delta E_m = \\frac{3,98\\times 10^{14} \\times 500}{2}\\left(\\frac{1}{7\\times 10^6} - \\frac{1}{14\\times 10^6}\\right) = 9,95\\times 10^{16} \\times \\frac{1}{14\\times 10^6} \\approx 7,11\\times 10^9\\text{ J} = 7,11\\text{ GJ}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Vitesse de libération sur la Lune (type BAC S2)",
+      "enonce": "Calculer la vitesse de libération $v_L$ à la surface de la Lune ($M_L = 7,35\\times 10^{22}\\text{ kg}$, $R_L = 1\\,740\\text{ km}$, $G = 6,67\\times 10^{-11}\\text{ SI}$).",
+      "corrige_etapes": [
+        "$v_L = \\sqrt{\\frac{2 G M_L}{R_L}} = \\sqrt{\\frac{2 \\times 6,67\\times 10^{-11} \\times 7,35\\times 10^{22}}{1,74\\times 10^6}} = \\sqrt{5,635\\times 10^6} \\approx 2\\,374\\text{ m}\\cdot\\text{s}^{-1} \\approx 2,37\\text{ km}\\cdot\\text{s}^{-1}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la nature du mouvement d'un satellite en orbite circulaire uniforme autour de la Terre ?",
-      "options": [
-        "Rectiligne uniformément varié",
-        "Circulaire uniforme",
-        "Circulaire accéléré",
-        "Elliptique non uniforme"
-      ],
+      "question": "La vitesse orbitale d’un satellite en orbite circulaire de rayon $r$ autour de la Terre vaut :",
+      "options": ["$v = \\frac{GM_T}{r}$", "$v = \\sqrt{\\frac{GM_T}{r}}$", "$v = \\sqrt{\\frac{GM_T m}{r}}$", "$v = \\sqrt{GM_T r}$"],
       "correctIndex": 1,
-      "explanation": "La force d'attraction gravitationnelle est orthogonale au vecteur vitesse à tout instant, ce qui annule l'accélération tangentielle et maintient une norme de vitesse constante."
+      "explanation": "$\\frac{v^2}{r} = \\frac{GM_T}{r^2} \\implies v = \\sqrt{\\frac{GM_T}{r}}$ (indépendant de la masse $m$ du satellite)."
     },
     {
-      "question": "Comment s'exprime l'intensité du champ de gravitation à la surface d'un astre de masse M et de rayon R ?",
-      "options": [
-        "G M / R",
-        "G M / R^2",
-        "G M^2 / R",
-        "G M / R^3"
-      ],
+      "question": "Plus un satellite est placé à une altitude élevée, plus sa vitesse orbitale est :",
+      "options": ["Grande", "Petite", "Inchangée", "Nulle"],
       "correctIndex": 1,
-      "explanation": "En remplaçant la distance r par le rayon R de l'astre dans l'expression générale du champ de gravitation, on obtient g = G M / R^2."
+      "explanation": "$v = \\sqrt{\\frac{GM_T}{R_T + h}}$ décroît quand $h$ augmente."
     },
     {
-      "question": "Que stipule la troisième loi de Kepler ?",
-      "options": [
-        "Le rapport T^2 / r^3 est constant pour tous les satellites d'un même astre attractif.",
-        "Les orbites sont des cercles parfaits.",
-        "La vitesse du satellite est maximale à l'apogée.",
-        "Le vecteur champ de gravitation est constant en tout point."
-      ],
-      "correctIndex": 0,
-      "explanation": "La troisième loi de Kepler (loi des périodes) établit que le carré de la période de révolution est proportionnel au cube du rayon de l'orbite (ou du demi-grand axe)."
+      "question": "Dans la 3e loi de Kepler $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM}$, $M$ désigne la masse de :",
+      "options": ["Le satellite", "L’astre attracteur central", "La somme des deux masses", "La Lune"],
+      "correctIndex": 1,
+      "explanation": "C’est la masse $M$ de l’astre attracteur (Soleil pour les planètes, Terre pour les satellites terrestres)."
     },
     {
-      "question": "Quelle est la principale caractéristique d'un satellite géostationnaire ?",
-      "options": [
-        "Il se déplace d'Est en Ouest à une altitude variable.",
-        "Il est immobile par rapport à un observateur terrestre.",
-        "Sa période est de 24 heures et son orbite est située dans le plan de l'équateur.",
-        "Il n'est soumis à aucune force extérieure."
-      ],
+      "question": "Quelle est l’altitude approximative de tout satellite géostationnaire ?",
+      "options": ["$500\\text{ km}$", "$6\\,370\\text{ km}$", "$35\\,800\\text{ km}$", "$384\\,000\\text{ km}$"],
       "correctIndex": 2,
-      "explanation": "Un satellite géostationnaire possède une période égale à celle de la Terre et se trouve dans le plan équatorial, apparaissant fixe pour un observateur terrestre."
+      "explanation": "$r \\approx 42\\,160\\text{ km}$, donc $h = r - R_T \\approx 35\\,800\\text{ km}$."
     },
     {
-      "question": "Quelle est l'unité légale (SI) de la constante de gravitation universelle G ?",
-      "options": [
-        "N.m.kg^-2",
-        "N.m^2.kg^-2",
-        "m^3.kg^-1.s^-2",
-        "kg.m.s^-2"
-      ],
+      "question": "Dans quel plan se situe obligatoirement l’orbite d’un satellite géostationnaire ?",
+      "options": ["Le plan méridien de Dakar", "Le plan équatorial", "Un plan polaire", "N’importe quel plan"],
       "correctIndex": 1,
-      "explanation": "À partir de F = G m1 m2 / r^2, on déduit que G s'exprime en N.m^2.kg^-2 (ou m^3.kg^-1.s^-2)."
+      "explanation": "L’orbite doit être dans le plan de l’équateur pour que le satellite reste fixe à la verticale d’un point de la Terre."
     },
     {
-      "question": "Si la distance entre deux corps est doublée, que devient la force d'interaction gravitationnelle ?",
-      "options": [
-        "Elle est divisée par 2",
-        "Elle est divisée par 4",
-        "Elle est multipliée par 4",
-        "Elle reste inchangée"
-      ],
+      "question": "Que vaut le produit $G M_T$ en fonction de $g_0$ et $R_T$ ?",
+      "options": ["$g_0 R_T$", "$g_0 R_T^2$", "$\\frac{g_0}{R_T^2}$", "$2 g_0 R_T$"],
       "correctIndex": 1,
-      "explanation": "La force est inversement proportionnelle au carré de la distance (1/r^2). Si r est multiplié par 2, la force est divisée par 2^2 = 4."
+      "explanation": "Au sol, $g_0 = \\frac{GM_T}{R_T^2} \\implies GM_T = g_0 R_T^2$."
+    },
+    {
+      "question": "Pour un satellite en orbite circulaire, quel est le signe de son énergie mécanique $E_m$ (avec $E_p(\\infty) = 0$) ?",
+      "options": ["Positif", "Négatif ($E_m = -\\frac{GMm}{2r}$)", "Nul", "Dépend de $r$"],
+      "correctIndex": 1,
+      "explanation": "Un système lié gravitationnellement a toujours une énergie mécanique négative : $E_m = -E_c = -\\frac{GMm}{2r}$."
+    },
+    {
+      "question": "Quelle est la vitesse de libération à la surface de la Terre ?",
+      "options": ["$7,9\\text{ km}\\cdot\\text{s}^{-1}$", "$11,2\\text{ km}\\cdot\\text{s}^{-1}$", "$3,1\\text{ km}\\cdot\\text{s}^{-1}$", "$300\\,000\\text{ km}\\cdot\\text{s}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "$v_L = \\sqrt{2g_0 R_T} \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1}$."
+    },
+    {
+      "question": "Que dit la 2e loi de Kepler (loi des aires) pour une planète sur son orbite elliptique ?",
+      "options": ["Sa vitesse est constante", "Elle va plus vite près du Soleil (périhélie) que loin du Soleil (aphélie)", "Son orbite est circulaire", "$T^2 = a^3$"],
+      "correctIndex": 1,
+      "explanation": "Pour balayer des aires égales en des temps égaux, la planète accélère lorsqu’elle se rapproche du Soleil."
+    },
+    {
+      "question": "Si on double la masse $m$ d’un satellite sur la même orbite $r$, sa période $T$ est :",
+      "options": ["Doublée", "Divisée par $2$", "Inchangée", "Multipliée par $\\sqrt{2}$"],
+      "correctIndex": 2,
+      "explanation": "$T = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}$ ne dépend pas de $m$."
+    },
+    {
+      "question": "Le vecteur champ de gravitation $\\vec{\\mathcal{G}}$ créé par la Terre est toujours dirigé :",
+      "options": ["Vers l’extérieur", "Vers le centre de la Terre (centripète)", "Tangent à l’orbite", "Vers le Soleil"],
+      "correctIndex": 1,
+      "explanation": "La gravitation est toujours attractive, donc $\\vec{\\mathcal{G}}$ est radial et centripète."
+    },
+    {
+      "question": "Si un satellite passe d’une orbite basse $r_1$ à une orbite haute $r_2 > r_1$, son énergie mécanique $E_m$ :",
+      "options": ["Diminue", "Augmente (il faut fournir de l’énergie)", "Reste constante", "Devient positive"],
+      "correctIndex": 1,
+      "explanation": "Comme $E_m = -\\frac{GMm}{2r}$ est négative, quand $r$ augmente, $E_m$ se rapproche de $0$ donc augmente."
     }
   ],
   "fiche_memo": [
-    "La force gravitationnelle est attractive et s'exprime par F = G (m1 m2) / r^2.",
-    "Le champ de gravitation g créé par une masse M à la distance r a pour norme g = G M / r^2.",
-    "Le mouvement d'un satellite sur une orbite circulaire est uniforme : sa vitesse est v = sqrt(G M / r).",
-    "La période de révolution T d'un satellite s'écrit T = 2 pi sqrt(r^3 / (G M)).",
-    "La troisième loi de Kepler donne la relation T^2 / r^3 = 4 pi^2 / (G M).",
-    "Un satellite géostationnaire est fixe dans le référentiel terrestre, situé dans le plan de l'équateur à environ 35786 km d'altitude."
+    "Force et champ : $F = G\\frac{M m}{r^2}$ ; $g(h) = \\frac{GM_T}{(R_T + h)^2} = g_0\\left(\\frac{R_T}{R_T + h}\\right)^2$ ; $GM_T = g_0 R_T^2$.",
+    "Satellite en orbite circulaire ($r = R_T + h$) : mouvement uniforme ($a_t = 0$), $v = \\sqrt{\\frac{GM_T}{r}}$, $T = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}$.",
+    "3e loi de Kepler : $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM}$ (permet de calculer la masse $M$ de l’astre central).",
+    "Géostationnaire : plan équatorial, sens Ouest $\\to$ Est, $T = 86\\,164\\text{ s}$ $\\implies h \\approx 35\\,800\\text{ km}$.",
+    "Énergies : $E_p = -\\frac{GMm}{r}$, $E_c = +\\frac{GMm}{2r}$, $E_m = -\\frac{GMm}{2r} = -E_c$.",
+    "Vitesse de libération : $v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R} \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1}$ sur Terre."
   ],
   "lexique": [
-    {
-      "terme": "Gravitation universelle",
-      "definition": "Interaction attractive qui s'exerce entre tous les corps possédant une masse."
-    },
-    {
-      "terme": "Champ de gravitation",
-      "definition": "Modification de l'espace par une masse M, exercée sur toute masse témoin placée dans son voisinage."
-    },
-    {
-      "terme": "Référentiel géocentrique",
-      "definition": "Référentiel dont l'origine est le centre de la Terre et dont les axes sont orientés vers des étoiles fixes."
-    },
-    {
-      "terme": "Vitesse orbitale",
-      "definition": "Vitesse à laquelle un satellite se déplace sur son orbite autour d'un astre."
-    },
-    {
-      "terme": "Période de révolution",
-      "definition": "Durée nécessaire pour qu'un satellite effectue un tour complet sur son orbite."
-    },
-    {
-      "terme": "Satellite géostationnaire",
-      "definition": "Satellite artificiel dont la position apparente est fixe dans le ciel pour un observateur terrestre."
-    }
+    { "terme": "Champ de gravitation $\\vec{\\mathcal{G}}$", "definition": "Force gravitationnelle par unité de masse créée par un astre : $\\mathcal{G}(r) = \\frac{GM}{r^2}$." },
+    { "terme": "Vitesse orbitale", "definition": "Vitesse constante $v = \\sqrt{\\frac{GM}{r}}$ d’un satellite en orbite circulaire de rayon $r$." },
+    { "terme": "3e loi de Kepler", "definition": "Constance du rapport $\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM}$ pour tous les satellites d’un même astre." },
+    { "terme": "Satellite géostationnaire", "definition": "Satellite équatorial de période $23\\text{ h } 56\\text{ min}$ paraissant immobile dans le ciel ($h \\approx 35\\,800\\text{ km}$)." },
+    { "terme": "Périhélie / Aphélie", "definition": "Points d’une orbite elliptique respectivement le plus proche et le plus éloigné du Soleil." },
+    { "terme": "Vitesse de libération", "definition": "Vitesse minimale $v_L = \\sqrt{2g_0 R}$ permettant d’échapper définitivement à l’attraction d’un astre." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de la gravitation universelle, du champ de gravitation, de la dynamique du mouvement circulaire des satellites et application des lois de Kepler."
+  "flashcards": [
+    { "tag": "Astuce", "front": "Comment remplacer $GM_T$ si l’énoncé donne $g_0$ et $R_T$ mais pas $M_T$ ?", "back": "Utiliser $GM_T = g_0 R_T^2$." },
+    { "tag": "Preuve BAC", "front": "Comment prouver qu’un satellite en orbite circulaire a un mouvement uniforme ?", "back": "TCI en Frenet : $\\vec{a} = \\frac{GM}{r^2}\\vec{u}_n \\implies a_t = \\frac{dv}{dt} = 0 \\implies v = \\text{cste}$." },
+    { "tag": "Kepler", "front": "Comment calculer la masse $M$ d’une planète à partir d’un de ses satellites ($r, T$) ?", "back": "$M = \\frac{4\\pi^2 r^3}{G T^2}$." },
+    { "tag": "Géostationnaire", "front": "Quelles sont les $3$ conditions pour qu’un satellite soit géostationnaire ?", "back": "1) Orbite circulaire dans le plan équatorial ; 2) Sens Ouest $\\to$ Est ; 3) $T = 23\\text{ h } 56\\text{ min}$." },
+    { "tag": "Énergie", "front": "Quelle relation lie $E_m$, $E_c$ et $E_p$ pour un satellite en orbite circulaire ?", "back": "$E_m = -E_c = \\frac{1}{2}E_p = -\\frac{GMm}{2r}$." },
+    { "tag": "Libération", "front": "Quelle est la formule de la vitesse de libération $v_L$ ?", "back": "$v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -3,61 +3,155 @@
   "niveau": "terminale",
   "serie": "L2",
   "matiere": "physique-chimie",
+  "partie": "Partie 7 : Programme spécifique Série L2",
   "numero_chapitre": 28,
   "titre_chapitre": "Pollution de l’air et de l’eau",
+  "resume_court": "Principaux polluants atmosphériques (gaz à effet de serre $\\text{CO}_2, \\text{CH}_4$, pluies acides $\\text{SO}_2, \\text{NO}_x$, trou de la couche d’ozone par les CFC, particules fines PM2.5/PM10 à Dakar), pollutions de l’eau (eutrophisation par nitrates/phosphates, métaux lourds, hydrocarbures), potabilisation (lac de Guiers / Keur Momar Sarr) et épuration des eaux usées (Cambérène).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Identifier les principaux polluants atmosphériques et leurs effets (effet de serre, pluies acides, ozone).",
-    "Expliquer les causes et conséquences de la pollution des eaux (eutrophisation, nitrates, métaux lourds).",
-    "Décrire les étapes du traitement de l’eau potable et de l’épuration des eaux usées."
+    "Identifier les principaux polluants atmosphériques, leurs sources et leurs impacts globaux (réchauffement climatique, pluies acides, destruction de l’ozone stratosphérique, pollution urbaine).",
+    "Expliquer les causes et les mécanismes des pollutions des eaux (eutrophisation, nitrates, pesticides, métaux lourds, marées noires).",
+    "Décrire les principales étapes de production d’eau potable (dégrillage, coagulation-floculation, décantation, filtration, désinfection) et d’épuration des eaux usées.",
+    "Proposer des gestes citoyens et solutions technologiques durables pour préserver l’air et les ressources en eau au Sénégal."
   ],
   "prerequis": [
-    "Notions de réactions chimiques acido-basiques et d'oxydoréduction.",
-    "Connaissance des principales espèces chimiques de l'atmosphère et de l'hydrosphère.",
-    "Notions de mole et de concentration molaire."
+    "Composition de l’air sec ($78\\,\\%\\;\\text{N}_2$, $21\\,\\%\\;\\text{O}_2$, $1\\,\\%$ autres gaz).",
+    "Notions de $\\text{pH}$ (pluies acides), de combustion et d’oxydoréduction.",
+    "Notions d’écosystèmes aquatiques (SVT)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le principal gaz à effet de serre d’origine humaine responsable du réchauffement climatique ?",
+      "options": ["Le diazote $\\text{N}_2$", "Le dioxyde de carbone $\\text{CO}_2$", "Le dioxygène $\\text{O}_2$", "L’argon $\\text{Ar}$"],
+      "correctIndex": 1,
+      "explanation": "La combustion des énergies fossiles (charbon, pétrole, gaz) libère massivement du $\\text{CO}_2$ qui piège le rayonnement infrarouge."
+    },
+    {
+      "question": "Quels gaz sont principalement responsables des PLUIES ACIDES ($\\text{pH} < 5,6$) ?",
+      "options": ["$\\text{O}_2$ et $\\text{N}_2$", "$\\text{SO}_2$ (dioxyde de soufre) et $\\text{NO}_x$ (oxydes d’azote)", "$\\text{CH}_4$ et $\\text{H}_2$", "Les CFC"],
+      "correctIndex": 1,
+      "explanation": "$\\text{SO}_2$ et $\\text{NO}_x$ réagissent avec l’eau atmosphérique pour former les acides sulfurique ($\\text{H}_2\\text{SO}_4$) et nitrique ($\\text{HNO}_3$)."
+    },
+    {
+      "question": "Qu’est-ce que l’EUTROPHISATION d’un lac ou d’un fleuve ?",
+      "options": ["La congélation de l’eau", "La prolifération excessive d’algues (due aux nitrates/phosphates) qui épuise le dioxygène et asphyxie la faune", "La filtration naturelle sur sable", "La désalinisation"],
+      "correctIndex": 1,
+      "explanation": "L’excès d’engrais ($\\text{NO}_3^-, \\text{PO}_4^{3-}$) fait proliférer les algues ; leur décomposition consomme tout l’$\\text{O}_2$ dissous."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Pollution atmosphérique et grands équilibres",
-      "explication_complete": [
-        "L'atmosphère terrestre est une enveloppe gazeuse fragile dont la composition chimique naturelle garantit la vie sur Terre. On y trouve principalement du diazote ($\\$78\\%\\$) et du dioxygène ($\\$21\\%\\$), ainsi que des traces de gaz rares et de dioxyde de carbone ($\\$CO_2\\$). Cependant, les activités anthropiques, notamment l'industrialisation, la combustion massive des énergies fossiles et l'urbanisation rapide (comme dans la région de Dakar), rejettent des quantités considérables de polluants primaires dans la troposphère.",
-        "Parmi ces polluants, le dioxyde de soufre ($\\$SO_2\\$) et les oxydes d'azote ($\\$NO_x\\$) jouent un rôle majeur dans la formation des pluies acides. Lorsqu'ils sont émis par les pots d'échappement ou les centrales thermiques, ils réagissent avec l'humidité de l'air pour former des acides forts tels que l'acide sulfurique ($\\$H_2SO_4\\$) et l'acide nitrique ($\\$HNO_3\\$). Ces précipitations abaissent le pH des sols et des écosystèmes aquatiques, détruisant la flore et la faune.",
-        "Un autre phénomène crucial est l'effet de serre additionnel. Des gaz dits à effet de serre (GES), tels que la vapeur d'eau ($\\$H_2O\\$), le dioxyde de carbone ($\\$CO_2\\$), le méthane ($\\$CH_4\\$) et le protoxyde d'azote ($\\$N_2O\\$), absorbent et réémettent le rayonnement infrarouge émis par la surface terrestre. Bien que l'effet de serre naturel maintienne une température moyenne viable de $\\$+15\\,^\\circ\\text{C}\\$, son intensification par l'homme provoque le réchauffement climatique global.",
-        "Enfin, la pollution photochimique (ou smog) met en jeu l'ozone troposphérique ($\\$O_3\\$). Contrairement à l'ozone stratosphérique qui protège la Terre des rayons ultraviolets, l'ozone de basse altitude est un polluant secondaire toxique, formé par l'action du rayonnement solaire sur les oxydes d'azote et les composés organiques volatils (COV)."
+      "titre": "1. Pollution atmosphérique : mécanismes et enjeux mondiaux",
+      "introduction": [
+        "L’atmosphère terrestre est une fine enveloppe indispensable à la vie. Les activités industrielles, les transports urbains (trafic routier à Dakar) et la déforestation y injectent des polluants aux effets locaux et planétaires."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formation des pluies acides",
-          "contenu": "Le dioxyde de soufre réagit avec l'eau selon la réaction globale : $$SO_{2(g)} + \\frac{1}{2}O_{2(g)} + H_2O_{(l)} \\rightarrow 2H^+_{(aq)} + SO_{4}^{2-}_{(aq)}$$ Cette augmentation de la concentration en ions oxonium $H^+$ acidifie les milieux naturels."
+          "numero": "1.1",
+          "titre": "Tableau des 4 grands phénomènes de pollution de l’air",
+          "contenu": [
+            "Attention à ne JAMAIS confondre l’effet de serre, le trou de la couche d’ozone et les pluies acides : chaque phénomène a ses propres polluants et conséquences !"
+          ],
+          "tableau": {
+            "headers": ["Phénomène", "Polluants responsables", "Sources principales", "Conséquences"],
+            "rows": [
+              ["Effet de serre additionnel", "$\\text{CO}_2$, $\\text{CH}_4$ (méthane), $\\text{N}_2\\text{O}$", "Combustibles fossiles, élevage, déforestation", "Réchauffement climatique, montée des océans (érosion côtière à Saint-Louis et Rufisque)"],
+              ["Pluies acides ($\\text{pH} < 5,6$)", "$\\text{SO}_2$, $\\text{NO}_x$", "Centrales thermiques, industries, véhicules", "Acidification des lacs, dépérissement des forêts, corrosion des monuments"],
+              ["Destruction de l’ozone stratosphérique ($\\text{O}_3$)", "CFC (chlorofluorocarbures)", "Anciens réfrigérateurs, climatiseurs, aérosols", "Passage accru des rayons UV nocifs (cancers de la peau, cataractes)"],
+              ["Pollution urbaine / Smog", "Particules fines (PM2.5/PM10), $\\text{CO}$, $\\text{O}_3$ troposphérique", "Vieux véhicules diesel, poussières désertiques (Harmattan), brûlage de déchets", "Maladies respiratoires (asthme) et cardiovasculaires"]
+            ]
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre les deux types d'ozone",
-          "contenu": "Ne pas confondre l'ozone de la stratosphère (couche d'ozone protectrice) et l'ozone de la troposphère (polluant irritant pour les voies respiratoires issu de la pollution urbaine)."
+          "numero": "1.2",
+          "titre": "Distinction « bon ozone » vs « mauvais ozone »",
+          "contenu": [
+            "- Dans la STRATOSPHÈRE (vers $25\\text{ km}$ d’altitude), l’ozone $\\text{O}_3$ absorbe les rayons UV solaires dangereux : c’est le « bon ozone » (protégé par le Protocole de Montréal de 1987 interdisant les CFC).",
+            "- Dans la TROPOSPHÈRE (au niveau du sol, dans les villes), l’ozone $\\text{O}_3$ formé sous l’effet du soleil à partir des $\\text{NO}_x$ est un polluant irritant pour les poumons : c’est le « mauvais ozone » !"
+          ]
         }
-      ],
-      "formules": [
-        "$$SO_{2(g)} + H_2O_{(l)} \\rightleftharpoons H_2SO_{3(aq)}$$",
-        "$$NO_{(g)} + \\frac{1}{2}O_{2(g)} \\rightarrow NO_{2(g)}$$"
       ]
     },
     {
-      "titre": "2. Pollution et traitement de l’eau",
-      "explication_complete": [
-        "L'eau douce est une ressource vitale mais menacée par les rejets domestiques, industriels et agricoles. Les principales sources de pollution aquatique comprennent les nitrates et les phosphates issus des engrais chimiques. Entraînés par le ruissellement, ces nutriments provoquent l'eutrophisation des plans d'eau (comme le lac de Guiers ou les marécages) : la prolifération excessive d'algues consomme tout le dioxyde dissous, entraînant l'asphyxie de la faune aquatique.",
-        "Les métaux lourds (plomb $\\$Pb^{2+}\\$, cadmium $\\$Cd^{2+}\\$, mercure $\\$Hg^{2+}\\$) constituent une autre menace redoutable. Non biodégradables, ils s'accumulent dans les chaînes trophiques par bioamplification. De plus, les agents pathogènes (bactéries, virus) issus des eaux usées non traitées menacent la santé publique en provoquant des maladies hydriques.",
-        "Pour rendre l'eau naturelle propre à la consommation, elle subit une série de traitements dans une station de potabilisation. Les étapes principales sont la coagulation-floculation (ajout de sulfate d'aluminium pour agglomérer les impuretés), la décantation, la filtration sur sable et enfin la désinfection par chloration ou ozonation. Inversement, les eaux usées collectées doivent passer par une station d'épuration avant d'être rejetées dans le milieu naturel."
+      "titre": "2. Pollution des eaux douces et marines",
+      "introduction": [
+        "L’eau douce potable représente moins de $1\\,\\%$ de l’eau sur Terre. Elle est menacée par les rejets domestiques, agricoles et industriels."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Étapes de potabilisation de l'eau",
-          "contenu": "1. Captage : prélèvement de l'eau brute.\n2. Grillage et tamisage : élimination des gros débris.\n3. Coagulation-Floculation : neutralisation des colloïdes en suspension.\n4. Décantation : dépôt des flocs formés.\n5. Filtration : passage à travers des lit de sable.\n6. Désinfection : élimination des germes pathogènes par le chlore."
+          "numero": "2.1",
+          "titre": "Types de polluants aquatiques et eutrophisation",
+          "contenu": [
+            "- Pollution agricole : excès d’engrais azotés (nitrates $\\text{NO}_3^-$), phosphates ($\\text{PO}_4^{3-}$) et pesticides lessivés vers les nappes phréatiques et les lacs $\\implies$ EUTROPHISATION (prolifération d’algues, manque d’$\\text{O}_2$, mort des poissons).",
+            "- Pollution industrielle et minière : métaux lourds toxiques non biodégradables (mercure $\\text{Hg}$ dans l’orpaillage, plomb $\\text{Pb}$, cadmium $\\text{Cd}$) qui s’accumulent dans la chaîne alimentaire (bioaccumulation), ainsi que les hydrocarbures (marées noires).",
+            "- Pollution biologique/domestique : eaux usées non traitées apportant bactéries pathogènes (choléra, typhoïde) et matières organiques fermentescibles (mesurées par la DBO5 et la DCO)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Normes de potabilité de l’OMS",
+          "contenu": [
+            "Une eau potable doit être limpide, inodore, sans germes pathogènes, de $\\text{pH}$ compris entre $6,5$ et $8,5$, et respecter des seuils stricts (ex. nitrates $[\\text{NO}_3^-] < 50\\text{ mg}\\cdot\\text{L}^{-1}$, plomb $< 10\\,\\mu\\text{g}\\cdot\\text{L}^{-1}$)."
+          ]
         }
+      ]
+    },
+    {
+      "titre": "3. Traitement de l’eau potable et épuration des eaux usées",
+      "introduction": [
+        "Au Sénégal, une grande partie de l’eau potable de Dakar provient du lac de Guiers après traitement dans les usines de Keur Momar Sarr (KMS), tandis que les eaux usées sont traitées dans des stations d’épuration comme celle de Cambérène (ONAS)."
       ],
-      "formules": [
-        "$$\\text{Al}^{3+}_{(aq)} + 3\\text{OH}^-_{(aq)} \\rightarrow \\text{Al(OH)}_{3(s)}$$"
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les 5 étapes de la potabilisation d’une eau de surface (ex. Keur Momar Sarr)",
+          "contenu": [
+            "1) DÉGRILLAGE / TAMISAGE : élimination des gros déchets flottants (branches, plastiques).",
+            "2) COAGULATION–FLOCULATION : ajout d’un coagulant (sulfate d’aluminium) qui agglomère les fines particules d’argile en gros flocons.",
+            "3) DÉCANTATION : les flocons lourds tombent au fond du bassin sous l’effet de la gravité.",
+            "4) FILTRATION (sur sable puis charbon actif) : retient les dernières particules fines, les pesticides et les mauvaises odeurs.",
+            "5) DÉSINFECTION (ozonation ou chloration par eau de Javel / $\\text{Cl}_2$) : détruit les bactéries et virus et maintient une protection dans les canalisations."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Épuration des eaux usées (station d’épuration / STEP)",
+          "contenu": [
+            "Une station d’épuration (ex. Cambérène) nettoie les eaux usées avant leur rejet dans le milieu naturel (ou réutilisation agricole) en 3 phases : (1) Prétraitement physique (dégrillage, dessablage, déshuilage) ; (2) Traitement BIOLOGIQUE (des bactéries aérobies digèrent la matière organique dissoute dans des bassins aérés) ; (3) Clarification finale (séparation des boues activées et de l’eau épurée)."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "4. Lutte contre la pollution et développement durable",
+      "introduction": [
+        "La chimie verte et les énergies propres permettent de concilier développement économique et protection de l’environnement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Solutions technologiques et citoyennes",
+          "contenu": [
+            "- Pour l’air : pots catalytiques (transformant $\\text{CO}$ et $\\text{NO}_x$ en $\\text{CO}_2$ et $\\text{N}_2$), transports collectifs propres (TER et BRT électriques à Dakar), développement du solaire et de l’éolien, reboisement (Grande Muraille Verte).",
+            "- Pour l’eau : agriculture raisonnée (réduire les engrais/pesticides), interdiction du mercure en orpaillage, raccordement au tout-à-l’égout et économie d’eau potable."
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Exemple résolu : vérification de potabilité d’une eau de puits",
+          "contenu": [
+            "Vérifions si une eau de puits respecte la norme OMS sur les nitrates ($50\\text{ mg}\\cdot\\text{L}^{-1}$)."
+          ],
+          "exemple_resolu": {
+            "titre": "Contrôle de la teneur en ions nitrate $\\text{NO}_3^-$ d’un puits",
+            "enonce": "L’analyse d’une eau de puits près d’une zone maraîchère révèle une concentration molaire $[\\text{NO}_3^-] = 1,2\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ($M(\\text{NO}_3^-) = 62\\text{ g}\\cdot\\text{mol}^{-1}$). Cette eau est-elle potable vis-à-vis des nitrates (norme OMS : $50\\text{ mg}\\cdot\\text{L}^{-1}$) ?",
+            "etapes": [
+              "Concentration massique : $C_m = C \\times M = 1,2\\times 10^{-3} \\times 62 = 0,0744\\text{ g}\\cdot\\text{L}^{-1} = 74,4\\text{ mg}\\cdot\\text{L}^{-1}$.",
+              "Comparaison : $74,4\\text{ mg}\\cdot\\text{L}^{-1} > 50\\text{ mg}\\cdot\\text{L}^{-1}$ : cette eau dépasse la norme OMS et N’EST PAS POTABLE (risque pour les nourrissons)."
+            ],
+            "verification": "La concentration molaire limite est $\\frac{0,050}{62} \\approx 8,1\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$."
+          }
+        }
       ]
     }
   ],
@@ -65,159 +159,165 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse d'une eau de puits polluée aux nitrates",
-      "enonce": "Dans une zone agricole des environs de Thiès, un prélèvement d'eau de puits montre une concentration massique en ions nitrates $\\$NO_3^-\\text{ de } 120\\,\\text{mg/L}$. La norme OMS pour l'eau potable est de $\\$50\\,\\text{mg/L}$.\n1. Calculer la concentration molaire en ions nitrates dans cette eau.\n2. Cette eau est-elle potable au regard de ce critère ? Justifier.\nDonnées : Masses molaires atomiques en $\\text{g/mol} : M(N) = 14,0 ; M(O) = 16,0$.",
+      "titre": "Associer chaque polluant à son impact environnemental",
+      "enonce": "Associer chacun des polluants suivants au phénomène correspondant : $\\text{CO}_2$, $\\text{SO}_2$, CFC, $\\text{NO}_3^-$, $\\text{Hg}$ (mercure).",
       "corrige_etapes": [
-        "Calcul de la masse molaire moléculaire de l'ion nitrate $NO_3^-$ : $M(NO_3^-) = 14,0 + (3 \\times 16,0) = 62,0\\,\\text{g/mol}$.",
-        "Calcul de la concentration molaire $C$ : $C = \\frac{C_m}{M} = \\frac{120}{62,0} \\approx 1,94\\,\\text{mol/L}$.",
-        "Comparaison : La concentration massique ($120\\,\\text{mg/L}$) dépasse largement la norme maximale autorisée ($50\\,\\text{mg/L}$). L'eau n'est donc pas potable."
+        "$\\text{CO}_2 \\to$ effet de serre additionnel ; $\\text{SO}_2 \\to$ pluies acides ; CFC $\\to$ destruction de la couche d’ozone ; $\\text{NO}_3^- \\to$ eutrophisation / pollution des nappes ; $\\text{Hg} \\to$ toxicité par métaux lourds (bioaccumulation)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Neutralisation des pluies acides par le calcaire",
-      "enonce": "Les pluies acides tombant sur une région calcaire contiennent de l'acide sulfurique $\\$H_2SO_4$. Le carbonate de calcium $\\$CaCO_3$ du sol réagit avec l'acide.\n1. Écrire l'équation bilan de la réaction chimique acido-basique.\n2. Quel est l'effet de cette réaction sur le pH du sol ?",
+      "type": "Application",
+      "titre": "Équation de formation d’une pluie acide à partir de $\\text{SO}_2$",
+      "enonce": "Le dioxyde de soufre $\\text{SO}_2$ s’oxyde dans l’air en trioxyde de soufre $\\text{SO}_3$, qui réagit ensuite avec l’eau de pluie pour donner de l’acide sulfurique $\\text{H}_2\\text{SO}_4$. Écrire les deux équations chimiques équilibrées.",
       "corrige_etapes": [
-        "Écriture de l'équation : $CaCO_{3(s)} + 2H^+_{(aq)} \\rightarrow Ca^{2+}_{(aq)} + CO_{2(g)} + H_2O_{(l)}$.",
-        "Analyse de l'effet sur le pH : La consommation des ions $H^+$ par le carbonate de calcium tend à limiter la baisse brutale du pH, jouant ainsi un rôle de tampon naturel."
+        "1) $2\\,\\text{SO}_2 + \\text{O}_2 \\to 2\\,\\text{SO}_3$.",
+        "2) $\\text{SO}_3 + \\text{H}_2\\text{O} \\to \\text{H}_2\\text{SO}_4$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Traitement des eaux usées d'une unité industrielle à Dakar",
-      "enonce": "Une usine de transformation chimique rejette des effluents contenant des ions zinc $\\$Zn^{2+}$ toxiques. Pour dépolluer ces eaux, on procède à une précipitation par addition de soude ($\\$Na^+ + OH^-$).\n1. Écrire l'équation bilan de la précipitation de l'hydroxyde de zinc $\\$Zn(OH)_2$.\n2. Sachant que le volume d'effluent traité est de $\\$10\\,\\text{m}^3$ et que la concentration en ions $Zn^{2+}$ est de $\\$2,5\\,\\text{mol/m}^3$, calculer la masse de précipité d'hydroxyde de zinc obtenue.\nDonnées : $M(Zn) = 65,4\\,\\text{g/mol} ; M(O) = 16,0\\,\\text{g/mol} ; M(H) = 1,0\\,\\text{g/mol}$.",
+      "type": "Application",
+      "titre": "Ordonner les étapes de la potabilisation de l’eau",
+      "enonce": "Remettre dans l’ordre chronologique les étapes suivantes d’une usine d’eau potable : filtration sur sable, désinfection au chlore, dégrillage, décantation, coagulation-floculation.",
       "corrige_etapes": [
-        "Écriture de l'équation de précipitation : $Zn^{2+}_{(aq)} + 2OH^-_{(aq)} \\rightarrow Zn(OH)_{2(s)}$.",
-        "Calcul de la quantité de matière d'ions zinc : $n(Zn^{2+}) = C \\times V = 2,5 \\times 10 = 25\\,\\text{mol}$.",
-        "D'après la stœchiométrie, $n(Zn(OH)_2) = n(Zn^{2+}) = 25\\,\\text{mol}$.",
-        "Calcul de la masse molaire de $Zn(OH)_2$ : $M = 65,4 + 2 \\times (16,0 + 1,0) = 99,4\\,\\text{g/mol}$.",
-        "Calcul de la masse du précipité : $m = n \\times M = 25 \\times 99,4 = 2485\\,\\text{g} = 2,485\\,\\text{kg}$."
+        "1) Dégrillage $\\to$ 2) Coagulation-floculation $\\to$ 3) Décantation $\\to$ 4) Filtration sur sable $\\to$ 5) Désinfection au chlore."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'un bac de décantation d'une station d'épuration montrant l'arrivée des effluents, l'injection de réactifs, le dépôt des boues au fond et l'évacuation de l'eau clarifiée en surface."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Bilan radiatif et effet de serre",
-      "enonce": "Expliquer brièvement pourquoi l'augmentation de la concentration en dioxyde de carbone $\\$CO_2$ dans l'atmosphère contribue à l'élévation de la température moyenne terrestre.",
+      "type": "Approfondissement",
+      "titre": "Émissions de $\\text{CO}_2$ d’un trajet automobile",
+      "enonce": "Une voiture consomme $7,0\\text{ L}$ d’essence (assimilée à l’octane $\\text{C}_8\\text{H}_{18}$, $\\rho = 0,75\\text{ kg}\\cdot\\text{L}^{-1}$, $M = 114\\text{ g}\\cdot\\text{mol}^{-1}$) pour faire $100\\text{ km}$. Calculer la masse de $\\text{CO}_2$ ($M = 44\\text{ g}\\cdot\\text{mol}^{-1}$) émise sur $100\\text{ km}$.",
       "corrige_etapes": [
-        "Le rayonnement solaire traverse l'atmosphère et réchauffe la surface de la Terre.",
-        "La Terre réémet cette énergie sous forme de rayonnements infrarouges.",
-        "Les molécules de $CO_2$ absorbent une partie de ces infrarouges et les renvoient vers la surface terrestre, piégeant ainsi la chaleur."
+        "$m(\\text{octane}) = 7,0 \\times 750 = 5\\,250\\text{ g} \\implies n = \\frac{5\\,250}{114} \\approx 46,05\\text{ mol}$.",
+        "$\\text{C}_8\\text{H}_{18} + \\frac{25}{2}\\text{O}_2 \\to 8\\,\\text{CO}_2 + 9\\,\\text{H}_2\\text{O} \\implies n(\\text{CO}_2) = 8 \\times 46,05 = 368,4\\text{ mol}$.",
+        "$m(\\text{CO}_2) = 368,4 \\times 44 \\approx 16\\,210\\text{ g} = 16,2\\text{ kg}$ de $\\text{CO}_2$ (soit $162\\text{ g/km}$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Rôle du pot catalytique dans les automobiles (type BAC L2)",
+      "enonce": "Dans un pot catalytique, le monoxyde de carbone $\\text{CO}$ (très toxique) et le monoxyde d’azote $\\text{NO}$ réagissent ensemble pour former deux gaz moins nocifs : le diazote $\\text{N}_2$ et le dioxyde de carbone $\\text{CO}_2$. Écrire l’équation équilibrée et préciser le type de catalyse.",
+      "corrige_etapes": [
+        "Équation : $2\\,\\text{CO} + 2\\,\\text{NO} \\xrightarrow{\\text{Pt/Rh}} \\text{N}_2 + 2\\,\\text{CO}_2$.",
+        "Les métaux précieux (platine, rhodium) sont solides et les gaz d’échappement gazeux : c’est une catalyse HÉTÉROGÈNE."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Acidité d’une pluie acide (type BAC L2)",
+      "enonce": "Une pluie naturelle (en équilibre avec le $\\text{CO}_2$ de l’air) a un $\\text{pH} = 5,6$. Dans une zone industrielle, on recueille une pluie acide de $\\text{pH} = 3,6$. Par combien la concentration en ions $\\text{H}_3\\text{O}^+$ a-t-elle été multipliée ?",
+      "corrige_etapes": [
+        "$\\frac{[\\text{H}_3\\text{O}^+]_{\\text{acide}}}{[\\text{H}_3\\text{O}^+]_{\\text{normale}}} = \\frac{10^{-3,6}}{10^{-5,6}} = 10^{2} = 100$ : cette pluie est $100$ fois plus acide qu’une pluie normale !"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel gaz est principalement responsable des pluies acides lorsqu'il est rejeté dans l'atmosphère ?",
-      "options": [
-        "Le diazote",
-        "Le dioxyde de soufre",
-        "L'argon",
-        "Le monoxyde de carbone"
-      ],
+      "question": "Quel rôle joue l’effet de serre NATUREL sur Terre ?",
+      "options": ["Il est entièrement néfaste", "Il maintient une température moyenne vivable ($+15\\,^\\circ\\text{C}$ au lieu de $-18\\,^\\circ\\text{C}$)", "Il détruit la couche d’ozone", "Il provoque les pluies acides"],
       "correctIndex": 1,
-      "explanation": "Le dioxyde de soufre (SO2) réagit avec l'humidité de l'air pour former de l'acide sulfurique, principale cause des pluies acides."
+      "explanation": "L’effet de serre naturel est indispensable à la vie ; c’est son RENFORCEMENT par l’homme qui cause le réchauffement."
     },
     {
-      "question": "Quel phénomène conduit à l'asphyxie de la faune aquatique suite à un excès de nitrates ?",
-      "options": [
-        "L'eutrophisation",
-        "La salinisation",
-        "La décantation",
-        "La chloration"
-      ],
-      "correctIndex": 0,
-      "explanation": "L'eutrophisation provoque une prolifération d'algues dont la décomposition consomme tout l'oxygène dissous dans l'eau."
+      "question": "Quelles molécules ont été interdites par le Protocole de Montréal (1987) pour sauver la couche d’ozone ?",
+      "options": ["Le $\\text{CO}_2$", "Les CFC (chlorofluorocarbures)", "Les nitrates", "Le méthane"],
+      "correctIndex": 1,
+      "explanation": "Les radicaux chlore issus des CFC détruisent catalytiquement l’ozone stratosphérique $\\text{O}_3$."
     },
     {
-      "question": "Quelle étape de potabilisation permet de détruire les micro-organismes pathogènes ?",
-      "options": [
-        "La filtration sur sable",
-        "La décantation",
-        "La désinfection au chlore",
-        "Le tamisage"
-      ],
+      "question": "Quel est le seuil maximal de nitrates $\\text{NO}_3^-$ toléré par l’OMS dans l’eau potable ?",
+      "options": ["$5\\text{ mg}\\cdot\\text{L}^{-1}$", "$50\\text{ mg}\\cdot\\text{L}^{-1}$", "$500\\text{ mg}\\cdot\\text{L}^{-1}$", "$1\\text{ g}\\cdot\\text{L}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "La norme OMS pour l’eau potable est $[\\text{NO}_3^-] \\le 50\\text{ mg}\\cdot\\text{L}^{-1}$."
+    },
+    {
+      "question": "Quelle étape de potabilisation permet d’éliminer les bactéries et virus ?",
+      "options": ["Le dégrillage", "La décantation", "La désinfection (chloration ou ozonation)", "Le dessablage"],
       "correctIndex": 2,
-      "explanation": "La désinfection (souvent par chloration ou ozonation) élimine les bactéries et virus pathogènes présents dans l'eau."
+      "explanation": "La chloration ou l’ozonation détruit les micro-organismes pathogènes."
     },
     {
-      "question": "Où se situe l'ozone troposphérique considéré comme polluant ?",
-      "options": [
-        "Dans la stratosphère",
-        "Dans la basse atmosphère",
-        "Dans la mésosphère",
-        "Dans la thermosphère"
-      ],
+      "question": "Quel gaz incolore, inodore et mortel se forme lors d’une combustion INCOMPLÈTE (manque d’$\\text{O}_2$) ?",
+      "options": ["$\\text{CO}_2$", "$\\text{CO}$ (monoxyde de carbone)", "$\\text{N}_2$", "$\\text{O}_3$"],
       "correctIndex": 1,
-      "explanation": "L'ozone troposphérique se trouve dans la basse atmosphère (troposphère) où il constitue un polluant irritant."
+      "explanation": "Le monoxyde de carbone $\\text{CO}$ se fixe sur l’hémoglobine à la place de l’$\\text{O}_2$ et provoque l’asphyxie."
     },
     {
-      "question": "Quelle est la formule chimique de l'ion nitrate ?",
-      "options": [
-        "NO2-",
-        "NO3-",
-        "SO42-",
-        "CO32-"
-      ],
+      "question": "Dans une station d’épuration des eaux usées, qui dégrade la matière organique dissoute lors du traitement biologique ?",
+      "options": ["Le chlore", "Des bactéries aérobies (boues activées)", "Le sable", "Les CFC"],
       "correctIndex": 1,
-      "explanation": "L'ion nitrate a pour formule chimique NO3-."
+      "explanation": "On injecte de l’air pour que des bactéries aérobies digèrent les matières organiques polluantes."
     },
     {
-      "question": "Quel métal lourd est particulièrement connu pour sa toxicité et sa bioaccumulation dans les écosystèmes aquatiques ?",
-      "options": [
-        "Le sodium",
-        "Le calcium",
-        "Le mercure",
-        "Le potassium"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le mercure est un métal lourd hautement toxique qui s'accumule le long des chaînes trophiques."
+      "question": "Pourquoi le mercure ($\\text{Hg}$) rejeté par l’orpaillage est-il extrêmement dangereux ?",
+      "options": ["Il s’évapore sans risque", "C’est un métal lourd non biodégradable qui se bioaccumule dans les poissons et le corps humain", "Il rend l’eau douce", "Il détruit l’ozone"],
+      "correctIndex": 1,
+      "explanation": "Les métaux lourds (Hg, Pb, Cd) sont neurotoxiques et s’accumulent le long de la chaîne alimentaire."
+    },
+    {
+      "question": "Quelle est la principale conséquence directe de l’eutrophisation d’un lac ?",
+      "options": ["L’augmentation du dioxygène dissous", "L’effondrement du dioxygène dissous (asphyxie des poissons)", "La baisse de la température", "La potabilisation naturelle"],
+      "correctIndex": 1,
+      "explanation": "La décomposition des algues proliférantes consomme tout l’oxygène dissous."
+    },
+    {
+      "question": "Quel est le rôle du charbon actif dans une usine d’eau potable ?",
+      "options": ["Tuer les virus", "Adsorber les pesticides, micropolluants organiques et mauvaises odeurs", "Apporter du calcium", "Augmenter la turbidité"],
+      "correctIndex": 1,
+      "explanation": "Le charbon actif très poreux piège (adsorbe) les molécules organiques indésirables."
+    },
+    {
+      "question": "L’ozone $\\text{O}_3$ présent au niveau du sol dans une grande ville polluée est :",
+      "options": ["Bénéfique pour la respiration", "Un polluant irritant pour les voies respiratoires (« mauvais ozone »)", "Un engrais", "Un métal lourd"],
+      "correctIndex": 1,
+      "explanation": "Utile en haute altitude (stratosphère), l’ozone est toxique et irritant au niveau du sol (troposphère)."
+    },
+    {
+      "question": "En dessous de quel $\\text{pH}$ qualifie-t-on une pluie de « pluie acide » ?",
+      "options": ["$7,0$", "$5,6$", "$8,5$", "$2,0$"],
+      "correctIndex": 1,
+      "explanation": "Une pluie naturelle dissout du $\\text{CO}_2$ et a $\\text{pH} \\approx 5,6$ ; en dessous, elle est anormalement acide."
+    },
+    {
+      "question": "Quel paramètre mesure la quantité d’oxygène consommée par les bactéries en $5$ jours pour dégrader la matière organique d’une eau usée ?",
+      "options": ["Le $\\text{pH}$", "La $\\text{DBO}_5$", "Le degré chlorométrique", "La densité"],
+      "correctIndex": 1,
+      "explanation": "La Demande Biochimique en Oxygène sur 5 jours ($\\text{DBO}_5$) mesure la charge organique polluante."
     }
   ],
   "fiche_memo": [
-    "Les polluants primaires de l'air (SO2, NOx) engendrent les pluies acides par formation d'acides forts.",
-    "L'effet de serre additionnel est accentué par les émissions massives de gaz à effet de serre (CO2, CH4, N2O).",
-    "L'eutrophisation résulte de l'enrichissement excessif des eaux en nutriments (nitrates et phosphates).",
-    "Les étapes clés de potabilisation de l'eau : Coagulation, Floculation, Décantation, Filtration, Désinfection.",
-    "La concentration molaire se calcule par la relation : C = n / V ou C = C_m / M.",
-    "Le traitement des eaux usées industrielles utilise souvent la précipitation chimique pour éliminer les ions métalliques toxiques."
+    "Air : Effet de serre ($\\text{CO}_2, \\text{CH}_4$) ; Pluies acides ($\\text{SO}_2, \\text{NO}_x \\to \\text{H}_2\\text{SO}_4, \\text{HNO}_3$) ; Couche d’ozone (CFC) ; Smog (PM2.5/PM10, $\\text{CO}, \\text{O}_3$).",
+    "Ozone : « bon » dans la stratosphère (bloque les UV) ; « mauvais » dans la troposphère (irritant respiratoire).",
+    "Eau : Eutrophisation (nitrates $\\text{NO}_3^-$, phosphates $\\text{PO}_4^{3-}$ $\\to$ algues $\\to$ asphyxie) ; métaux lourds ($\\text{Hg}, \\text{Pb}$) bioaccumulables.",
+    "Potabilisation (ex. Keur Momar Sarr) : Dégrillage $\\to$ Coagulation-floculation $\\to$ Décantation $\\to$ Filtration (sable/charbon) $\\to$ Désinfection (chlore/ozone).",
+    "Épuration des eaux usées (ex. Cambérène) : Prétraitement physique $\\to$ Traitement biologique (bactéries aérobies) $\\to$ Clarification.",
+    "Normes OMS eau potable : $6,5 \\le \\text{pH} \\le 8,5$, $[\\text{NO}_3^-] < 50\\text{ mg}\\cdot\\text{L}^{-1}$, absence de germes pathogènes."
   ],
   "lexique": [
-    {
-      "terme": "Anthropique",
-      "definition": "Qui est causé par les activités humaines."
-    },
-    {
-      "terme": "Eutrophisation",
-      "definition": "Appauvrissement en oxygène d'un milieu aquatique dû à la prolifération excessive d'algues nourries par des nitrates et phosphates."
-    },
-    {
-      "terme": "Pluie acide",
-      "definition": "Précipitation dont le pH est anormalement bas en raison de la présence d'acides dissous issus de polluants atmosphériques."
-    },
-    {
-      "terme": "Polluant primaire",
-      "definition": "Substance polluante émise directement dans l'atmosphère par une source identifiable."
-    },
-    {
-      "terme": "Potabilisation",
-      "definition": "Ensemble des traitements subis par une eau brute pour la rendre propre à la consommation humaine."
-    },
-    {
-      "terme": "Bioamplification",
-      "definition": "Processus d'accumulation croissante d'une substance polluante au fil des maillons d'une chaîne trophique."
-    }
+    { "terme": "Effet de serre additionnel", "definition": "Réchauffement climatique dû à l’accumulation de gaz ($\\text{CO}_2, \\text{CH}_4$) piégeant les infrarouges." },
+    { "terme": "Pluies acides", "definition": "Précipitations de $\\text{pH} < 5,6$ dues à la dissolution de $\\text{SO}_2$ et $\\text{NO}_x$." },
+    { "terme": "Eutrophisation", "definition": "Asphyxie d’un milieu aquatique provoquée par la prolifération d’algues nourries par nitrates et phosphates." },
+    { "terme": "Bioaccumulation", "definition": "Concentration progressive de polluants non biodégradables (métaux lourds) le long de la chaîne alimentaire." },
+    { "terme": "Coagulation-floculation", "definition": "Étape de potabilisation agglomérant les particules en suspension en flocons décantables." },
+    { "terme": "DBO5", "definition": "Demande Biochimique en Oxygène sur $5$ jours, indicateur de la pollution organique d’une eau." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude des causes et conséquences de la pollution de l'air (pluies acides, effet de serre) et de l'eau (eutrophisation, métaux lourds), ainsi que des procédés de traitement et d'épuration."
+  "flashcards": [
+    { "tag": "Polluants air", "front": "Quels gaz causent respectivement : (1) effet de serre ; (2) pluies acides ; (3) trou d’ozone ?", "back": "(1) $\\text{CO}_2, \\text{CH}_4$ ; (2) $\\text{SO}_2, \\text{NO}_x$ ; (3) CFC." },
+    { "tag": "Ozone", "front": "Pourquoi parle-t-on de « bon » et de « mauvais » ozone ?", "back": "Stratosphère : protège contre les UV (bon) ; Troposphère au sol : gaz polluant irritant (mauvais)." },
+    { "tag": "Eutrophisation", "front": "Quelles espèces chimiques déclenchent l’eutrophisation des eaux ?", "back": "Les nitrates ($\\text{NO}_3^-$) et les phosphates ($\\text{PO}_4^{3-}$) issus des engrais et lessives." },
+    { "tag": "Potabilisation", "front": "Quelles sont les $5$ étapes de production d’eau potable ?", "back": "Dégrillage $\\to$ Coagulation-floculation $\\to$ Décantation $\\to$ Filtration $\\to$ Désinfection." },
+    { "tag": "Norme OMS", "front": "Quelle est la concentration maximale autorisée en nitrates dans l’eau potable ?", "back": "$50\\text{ mg}\\cdot\\text{L}^{-1}$." },
+    { "tag": "Combustion", "front": "Quel gaz mortel inodore se forme lors d’une combustion incomplète ?", "back": "Le monoxyde de carbone $\\text{CO}$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

@@ -1,92 +1,174 @@
 {
   "id": "tle-pc-23-dosage-faible-tampon",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 6 : Acides-Bases & Biomolécules",
   "numero_chapitre": 23,
   "titre_chapitre": "Réaction acide faible / base forte et effet tampon",
+  "resume_court": "Dosage d’un acide faible par une base forte (courbe à 2 points d’inflexion, demi-équivalence $\\text{pH} = \\text{p}K_a$, équivalence basique $\\text{pH}_E > 7$, choix de la phénolphtaléine), dosage symétrique d’une base faible par un acide fort ($\\text{pH}_E < 7$, hélianthine), solutions tampons (propriétés et 3 modes de préparation).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer l'allure de la courbe de dosage d'un acide faible par une base forte avec mise en evidence de deux points d'inflexion",
-    "Determiner graphiquement ou par le calcul le pKa d'un couple acide/base à la demi-equivalence",
-    "Definir une solution tampon, analyser ses proprietes d'invariance du pH et decrire ses modes de preparation"
+    "Expliquer l’allure complète de la courbe de dosage d’un acide faible par une base forte (concavité initiale, zone tampon, deux points d’inflexion $E_{1/2}$ et $E$, $\\text{pH}_E > 7$).",
+    "Déterminer graphiquement le $\\text{p}K_a$ d’un couple grâce à la demi-équivalence ($V_b = \\frac{V_{bE}}{2} \\implies \\text{pH} = \\text{p}K_a$).",
+    "Comparer le dosage d’une base faible par un acide fort ($\\text{pH}_E < 7$) à celui d’un acide faible par une base forte ($\\text{pH}_E > 7$) et choisir le bon indicateur coloré.",
+    "Définir une solution tampon, expliquer ses propriétés d’invariance du $\\text{pH}$ et savoir la préparer par les 3 méthodes classiques."
   ],
   "prerequis": [
-    "Notions d'acide et de base au sens de Brönsted",
-    "Produit ionique de l'eau et constante d'acidite $K_a$",
-    "Technique generale des dosages acido-basiques colorimetriques et pH-metriques"
+    "Dosage acide fort / base forte et méthode des tangentes (Chapitre 21).",
+    "Constante $K_a$, $\\text{p}K_a$ et relation de Henderson $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$ (Chapitre 22).",
+    "Zones de virage des indicateurs colorés (Chapitre 20)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
+      "options": ["Inférieur à $7$", "Égal à $7$", "Supérieur à $7$ (milieu basique)", "Égal au $\\text{p}K_a$"],
+      "correctIndex": 2,
+      "explanation": "À l’équivalence, tout l’acide $\\text{AH}$ est transformé en sa base faible conjuguée $\\text{A}^-$, qui rend le milieu BASIQUE ($\\text{pH}_E > 7$)."
+    },
+    {
+      "question": "À la demi-équivalence ($V_b = \\frac{V_{bE}}{2}$) du dosage d’un acide faible par une base forte, que vaut le $\\text{pH}$ ?",
+      "options": ["$7,0$", "$\\text{p}K_a$", "$\\frac{1}{2}\\text{p}K_a$", "$14 - \\text{p}K_a$"],
+      "correctIndex": 1,
+      "explanation": "À la demi-équivalence, $[\\text{AH}] = [\\text{A}^-]$, donc $\\text{pH} = \\text{p}K_a + \\log(1) = \\text{p}K_a$ !"
+    },
+    {
+      "question": "Quel indicateur coloré convient le mieux pour doser de l’acide éthanoïque par de la soude ($\\text{pH}_E \\approx 8,7$) ?",
+      "options": ["L’hélianthine ($3,1\\text{–}4,4$)", "La phénolphtaléine ($8,2\\text{–}10,0$)", "Le BBT ($6,0\\text{–}7,6$)", "Aucun"],
+      "correctIndex": 1,
+      "explanation": "La phénolphtaléine ($8,2\\text{–}10,0$) encadre parfaitement $\\text{pH}_E \\approx 8,7$."
+    }
   ],
   "sections": [
     {
-      "titre": "Titrage d'un acide faible par une base forte",
-      "explication_complete": [
-        "Le titrage d'un acide faible par une base forte met en jeu une reaction chimique totale et rapide entre l'espece acide faible $AH$ (presente dans le beaker) et les ions hydroxyde $OH^-$ apportés par la solution titrante de base forte (soude $Na^+ + OH^-$). L'equation bilan de la reaction de titrage s'ecrit : $$AH_{(aq)} + OH^-_{(aq)} \\rightarrow A^-_{(aq)} + H_2O_{(l)}$$",
-        "Contrairement au titrage d'un acide fort, la courbe de variation du pH en fonction du volume de base versé $V_b$ presente des caracteristiques remarquables liees a la presence simultanée de l'acide faible $AH$ et de sa base conjuguee $A^-$ dans le milieu reactionnel.",
-        "On observe caracteristiquement une zone de pH tampon au debut du dosage, puis une variation rapide au voisinage du point d'equivalence $E$. L'identification precise de l'equivalence se fait par les methodes habituelles (tangentes ou derivee) et permet de determiner la concentration inconnue de l'acide initial."
+      "titre": "1. Dosage d’un acide faible $\\text{AH}$ par une base forte ($\\text{NaOH}$)",
+      "introduction": [
+        "C’est l’un des sujets les plus fréquents au Baccalauréat S1/S2. La réaction support du dosage est $\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$ (rapide et TOTALE car $K_r = 10^{14 - \\text{p}K_a} \\gg 10^4$)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Equation bilan et constante de reaction",
-          "contenu": "La reaction de titrage d'un acide faible par une base forte est consideree comme totale si sa constante d'equilibre $K$ est superieure a $10^4$. On demontre que $K = \\frac{1}{K_a} = 10^{pK_a}$. Comme les acides faibles usuels ont un $pK_a$ compris entre $0$ et $14$, la condition est largement verifiee."
+          "numero": "1.1",
+          "titre": "Les 4 zones caractéristiques de la courbe $\\text{pH} = f(V_b)$",
+          "contenu": [
+            "1) En $V_b = 0$ : acide faible seul ($\\text{pH}_0 = \\frac{1}{2}(\\text{p}K_a - \\log C_a)$). Dès les premières gouttes de soude, la concavité est tournée vers le BAS (brusque montée puis aplatissement).",
+            "2) Zone tampon autour de la DEMI-ÉQUIVALENCE ($V_b = \\frac{V_{bE}}{2}$) : premier point d’inflexion $E_{1/2}$ où la pente est minimale (courbe quasi horizontale). La moitié de $\\text{AH}$ est transformée en $\\text{A}^-$, donc $[\\text{AH}] = [\\text{A}^-] \\implies \\text{pH}_{1/2} = \\text{p}K_a$ !",
+            "3) À l’ÉQUIVALENCE ($V_b = V_{bE}$, $C_a V_a = C_b V_{bE}$) : second point d’inflexion $E$ au milieu du saut de $\\text{pH}$. Le mélange est une solution de la base faible $\\text{A}^-$ seule (de concentration $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$), donc $\\text{pH}_E > 7$ (ex. $\\approx 8,7$ pour l’acide éthanoïque) !",
+            "4) Après l’équivalence ($V_b > V_{bE}$) : les ions $\\text{OH}^-$ en excès imposent le $\\text{pH}$ ; la courbe tend vers l’asymptote $14 + \\log C_b$."
+          ],
+          "formules": [
+            "\\text{Demi-équivalence } \\left(V_b = \\frac{V_{bE}}{2}\\right) : \\; \\text{pH} = \\text{p}K_a, \\qquad \\text{Équivalence } (C_a V_a = C_b V_{bE}) : \\; \\text{pH}_E > 7"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Determination du pKa à la demi-equivalence",
-          "contenu": "A la demi-equivalence, c'est-a-dire lorsque le volume de base versé vaut $V_E / 2$, la moitie de la quantite initiale d'acide faible a ete transformee en sa base conjuguee $A^-$. On a alors $[AH] = [A^-]$. D'apres la formule d'Henderson-Hasselbalch : $pH = pK_a + \\log\\left(\\frac{[A^-]}{[AH]}\\right) = pK_a + \\log(1) = pK_a$. Ainsi, le pH du melange a la demi-equivalence est directement egal au $pK_a$ du couple."
+          "numero": "1.2",
+          "titre": "Démonstration de $\\text{pH} = \\text{p}K_a$ à la demi-équivalence",
+          "contenu": [
+            "Cette démonstration très courte rapporte des points faciles à chaque épreuve de chimie."
+          ],
+          "demonstration": {
+            "titre": "Preuve que $\\text{pH} = \\text{p}K_a$ pour $V_b = \\frac{V_{bE}}{2}$",
+            "etapes": [
+              "La réaction $\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$ étant totale, pour $V_b < V_{bE}$ on a $n(\\text{A}^-) = C_b V_b$ et $n(\\text{AH}) = C_a V_a - C_b V_b$.",
+              "À la demi-équivalence, $C_b V_b = \\frac{1}{2} C_b V_{bE} = \\frac{1}{2} C_a V_a$.",
+              "Donc $n(\\text{A}^-) = n(\\text{AH}) = \\frac{1}{2} C_a V_a$, soit dans le même volume $[\\text{A}^-] = [\\text{AH}]$."
+            ],
+            "conclusion": "Par la relation de Henderson : $\\text{pH} = \\text{p}K_a + \\log(1) = \\text{p}K_a$."
+          }
         }
-      ],
-      "formules": [
-        "$$K = \\frac{[A^-]}{[AH][OH^-]} = \\frac{K_a}{K_e}$$",
-        "$$pH = pK_a + \\log\\left(\\frac{[A^-]}{[AH]}\\right)$$"
       ]
     },
     {
-      "titre": "Allure de la courbe de dosage et points remarquables",
-      "explication_complete": [
-        "L'etude detaillee de la courbe $pH = f(V_b)$ lors du dosage d'un acide faible par une base forte revele l'existence de points et de zones caracteristiques indispensables a identifier pour toute exploitation rigoureuse.",
-        "Avant tout versement de base ($V_b = 0$), le pH est superieur a celui d'un acide fort de meme concentration, car l'acide faible ne se dissocie que partiellement dans l'eau. Au cours de l'addition progressive de la base forte, le pH augmente d'abord rapidement, puis subit un ralentissement d'evolution : c'est la zone tampon où le pH varie peu malgre les ajouts de base.",
-        "La courbe presente une inflection marquee correspondant a la demi-equivalence ($V_b = V_E / 2$), un point d'inflexion correspondant au point d'equivalence $E$ (où la pente de la courbe est maximale), et enfin une zone finale où le pH tend vers la valeur du pH de la solution de base forte pure."
+      "titre": "2. Dosage d’une base faible $\\text{B}$ par un acide fort ($\\text{HCl}$)",
+      "introduction": [
+        "La situation est parfaitement symétrique lorsqu’on dose une base faible (ammoniac $\\text{NH}_3$ ou amine $\\text{RNH}_2$) par de l’acide chlorhydrique."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Nature du melange au point d'equivalence",
-          "contenu": "Au point d'equivalence $E$, tous les ions $OH^-$ ajoutes ont reagi avec l'acide faible $AH$. Le milieu contient des ions $A^-$ (base conjuguee). Le pH au point d'equivalence n'est donc pas neutre ($pH = 7$), mais il est necessairement basique ($pH > 7$), car la base faible $A^-}$ réagit avec l'eau selon : $A^- + H_2O \\rightleftharpoons AH + OH^-$."
+          "numero": "2.1",
+          "titre": "Tableau comparatif des 3 dosages acido-basiques au BAC",
+          "contenu": [
+            "Ce tableau de synthèse vous permet de reconnaître instantanément le type de dosage à partir d’une courbe :"
+          ],
+          "tableau": {
+            "headers": ["Type de dosage", "Points d’inflexion", "$\\text{pH}_E$ à $25\\,^\\circ\\text{C}$", "Indicateur coloré adapté"],
+            "rows": [
+              ["Acide fort + Base forte", "$1$ seul ($E$)", "$\\text{pH}_E = 7,0$", "BBT ($6,0\\text{–}7,6$)"],
+              ["Acide faible + Base forte", "$2$ ($E_{1/2}$ et $E$)", "$\\text{pH}_E > 7$ (basique)", "Phénolphtaléine ($8,2\\text{–}10,0$)"],
+              ["Base faible + Acide fort", "$2$ ($E_{1/2}$ et $E$)", "$\\text{pH}_E < 7$ (acide)", "Hélianthine ($3,1\\text{–}4,4$) ou rouge de méthyle"]
+            ]
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Identification des zones sur un profil type",
-          "contenu": "Pour un acide ethanoique ($CH_3COOH$) titre par de la soude, le pH initial est voisin de $2,9$. A la demi-equivalence ($V_b = V_E / 2$), le pH mesure est exactement de $4,8$, ce qui permet d'identifier immediatement $pK_a = 4,8$. A l'equivalence, le pH se situe generalement autour de $8,7$."
+          "numero": "2.2",
+          "titre": "Demi-équivalence et équivalence d’une base faible dosée par $\\text{HCl}$",
+          "contenu": [
+            "Réaction totale : $\\text{B} + \\text{H}_3\\text{O}^+ \\to \\text{BH}^+ + \\text{H}_2\\text{O}$. À $V_a = \\frac{V_{aE}}{2}$, $[\\text{B}] = [\\text{BH}^+] \\implies \\text{pH} = \\text{p}K_a(\\text{BH}^+/\\text{B})$. À $V_a = V_{aE}$, la solution contient l’acide faible $\\text{BH}^+$ seul, donc $\\text{pH}_E < 7$ (ex. $\\approx 5,3$ pour $\\text{NH}_3$)."
+          ]
         }
-      ],
-      "formules": [
-        "$$pH_E > 7$$",
-        "$$V_{b, \\text{demi-eq}} = \\frac{V_E}{2} \\implies pH = pK_a$$"
       ]
     },
     {
-      "titre": "Solution tampon : proprietes et preparation",
-      "explication_complete": [
-        "Une solution tampon est une solution aqueuse dont le pH varie tres peu lors de l'ajout de petites quantites d'un acide fort, d'une base forte, ou lors d'une dilution moderee. Cette propriete fondamentale trouve des applications cruciales dans les milieux biologiques (le sang humain est un systeme tampon rigoureusement regule) et en chimie analytique.",
-        "Une solution tampon est composee d'un melange equimolaire ou voisin d'un acide faible et de sa base conjuguee, ou d'une base faible et de son acide conjugue. La capacite tampon est maximale lorsque les concentrations de l'acide faible et de sa base conjuguee sont egales, c'est-a-dire lorsque $pH = pK_a$.",
-        "Pour preparer une solution tampon de pH desire, on choisit un couple acide/base dont le $pK_a$ est le plus proche possible du pH souhaite, puis on ajuste les proportions molaires de l'acide et de sa base conjuguee en utilisant la relation d'Henderson-Hasselbalch."
+      "titre": "3. Solutions tampons : définition, propriétés et préparation",
+      "introduction": [
+        "Les solutions tampons sont vitales en chimie (étalonnage des pH-mètres) et en biologie (le sang humain est tamponné à $\\text{pH} = 7,4$ par le couple $\\text{CO}_2, \\text{H}_2\\text{O} / \\text{HCO}_3^-$ : sans effet tampon, une variation de $0,4$ unité serait mortelle !)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Propriete d'invariance du pH",
-          "contenu": "L'ajout d'ions $H_3O^+$ est consomme par la base conjuguee $A^-$ presente en reserve dans le tampon ($A^- + H_3O^+ \\rightarrow AH + H_2O$). L'ajout d'ions $OH^-$ est consomme par l'acide faible $AH$ ($AH + OH^- \\rightarrow A^- + H_2O$). Ainsi, les rapports des concentrations restent stables et le pH varie de facon negligeable."
+          "numero": "3.1",
+          "titre": "Définition et propriétés d’une solution tampon",
+          "contenu": [
+            "Une solution tampon est un mélange équimolaire (ou voisin de l’équimolarité) d’un acide faible $\\text{AH}$ et de sa base conjuguée $\\text{A}^-$ : son $\\text{pH}$ est égal au $\\text{p}K_a$ du couple.",
+            "Propriétés remarquables : son $\\text{pH}$ varie TRÈS PEU lors d’une addition modérée d’acide fort (neutralisé par $\\text{A}^-$), lors d’une addition modérée de base forte (neutralisée par $\\text{AH}$), ou lors d’une dilution modérée (car le rapport $\\frac{[\\text{A}^-]}{[\\text{AH}]}$ est inchangé par dilution !)."
+          ],
+          "formules": [
+            "\\text{Solution tampon} : \\; [\\text{AH}] = [\\text{A}^-] \\implies \\text{pH} = \\text{p}K_a"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Protocole de preparation d'un tampon",
-          "contenu": "1. Identifier le pH cible. 2. Choisir un couple dont le $pK_a$ encadre ou egale ce pH. 3. Calculer le rapport $n(A^-)/n(AH)$ necessaire via la formule du pH. 4. Melanger les volumes adequats de solutions meres d'acide faible et de sel de sa base conjuguee."
+          "numero": "3.2",
+          "titre": "Les 3 méthodes de préparation d’une solution tampon au laboratoire",
+          "contenu": [
+            "Pour préparer une solution tampon de $\\text{pH}$ fixé, on choisit un couple dont le $\\text{p}K_a$ est le plus proche possible du $\\text{pH}$ souhaité, puis on dispose de $3$ méthodes :",
+            "1) Mélanger directement des quantités égales d’acide faible $\\text{AH}$ et de sa base conjuguée $\\text{A}^-$ (ex. $\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONa}$).",
+            "2) Mélanger un acide faible $\\text{AH}$ avec une base forte $\\text{NaOH}$ en quantité moitié ($n(\\text{OH}^-) = \\frac{1}{2}n(\\text{AH})$, exactement la demi-équivalence !).",
+            "3) Mélanger une base faible $\\text{B}$ avec un acide fort $\\text{HCl}$ en quantité moitié ($n(\\text{H}_3\\text{O}^+) = \\frac{1}{2}n(\\text{B})$)."
+          ],
+          "exemple_resolu": {
+            "titre": "Préparation de $150\\text{ mL}$ de solution tampon de $\\text{pH} = 4,8$ par la méthode 2",
+            "enonce": "On dispose d’acide éthanoïque ($\\text{p}K_a = 4,8$, $C_a = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$) et de soude ($C_b = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$). Quels volumes $V_a$ et $V_b$ mélanger pour obtenir $V = 150\\text{ mL}$ de solution tampon de $\\text{pH} = 4,8$ ?",
+            "etapes": [
+              "Pour avoir $\\text{pH} = \\text{p}K_a = 4,8$, il faut être à la demi-équivalence : $n_b = \\frac{1}{2}n_a \\iff C_b V_b = \\frac{1}{2} C_a V_a$.",
+              "Comme $C_a = C_b$, cela impose $V_a = 2 V_b$.",
+              "Avec $V_a + V_b = 150\\text{ mL}$ : $3 V_b = 150 \\implies V_b = 50\\text{ mL}$ de soude et $V_a = 100\\text{ mL}$ d’acide éthanoïque."
+            ],
+            "verification": "$n_a = 10\\text{ mmol}$, $n_b = 5\\text{ mmol}$ $\\implies$ après réaction totale, il reste $5\\text{ mmol}$ de $\\text{CH}_3\\text{COOH}$ et il s’est formé $5\\text{ mmol}$ de $\\text{CH}_3\\text{COO}^-$."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Synthèse et vérification du $\\text{pH}_E$ par le calcul",
+      "introduction": [
+        "À l’équivalence d’un dosage acide faible / base forte, on peut calculer théoriquement $\\text{pH}_E$ grâce à la formule de la base faible."
       ],
-      "formules": [
-        "$$\\Delta pH \\approx 0 \\text{ lors d'une dilution ou d'un ajout modere}$$",
-        "$$\\frac{n(A^-)}{n(AH)} = 10^{pH - pK_a}$$"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Calcul de $\\text{pH}_E$ à l’équivalence",
+          "contenu": [
+            "À l’équivalence, la concentration en base faible $\\text{A}^-$ vaut $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$ (ne pas oublier la dilution par $V_a + V_{bE}$ !), d’où $\\text{pH}_E = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_E) > 7$."
+          ],
+          "formules": [
+            "\\text{pH}_E = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_E) \\quad \\text{avec } C_E = \\frac{C_a V_a}{V_a + V_{bE}}"
+          ]
+        },
+        {
+          "numero": "4.2",
+          "titre": "Piège à éviter lors du calcul de $C_E$",
+          "contenu": [
+            "Ne jamais prendre $C_E = C_a$ ! À l’équivalence, le volume total est $V_a + V_{bE}$ : si $C_a = C_b$, alors $V_{bE} = V_a$, donc $C_E = \\frac{C_a}{2}$."
+          ]
+        }
       ]
     }
   ],
@@ -94,147 +176,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Titrage de l'acide methanoique par la soude à Dakar",
-      "enonce": "Dans un laboratoire de lycee a Dakar, on souhaite controler la concentration d'une solution d'acide methanoique $HCOOH$ de volume $V_a = 20\\text{ mL}$. On verse progressivement une solution d'hydroxyde de sodium ($Na^+ + OH^-$) de concentration $C_b = 0,10\\text{ mol/L}$. L'equivalence est atteinte pour un volume verse $V_{bE} = 15\\text{ mL}$. 1. Ecrire l'equation de la reaction de titrage. 2. Calculer la concentration $C_a$ de la solution d'acide methanoique. 3. Determiner le pH a la demi-equivalence sachant que le $pK_a$ du couple $HCOOH/HCOO^-$ vaut $3,8$.",
+      "titre": "Exploitation complète d’une courbe de dosage acide faible / base forte",
+      "enonce": "On dose $V_a = 20,0\\text{ mL}$ d’un acide faible $\\text{AH}$ par $\\text{NaOH}$ ($C_b = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$). La courbe donne $E(16,0\\text{ mL} ; 8,6)$ et pour $V_b = 8,0\\text{ mL}$, $\\text{pH} = 4,2$.\n1) Calculer $C_a$.\n2) Identifier le $\\text{p}K_a$ de l’acide (acide benzoïque) et choisir l’indicateur coloré.",
       "corrige_etapes": [
-        "1. Equation bilan : $HCOOH_{(aq)} + OH^-_{(aq)} \\rightarrow HCOO^-_{(aq)} + H_2O_{(l)}$",
-        "2. A l'equivalence, les reactifs sont introduits dans les proportions stoechiometriques : $C_a \\cdot V_a = C_b \\cdot V_{bE}$. On en deduit $C_a = \\frac{C_b \\cdot V_{bE}}{V_a} = \\frac{0,10 \\times 15}{20} = 0,075\\text{ mol/L}$.",
-        "3. A la demi-equivalence ($V_{b} = V_{bE} / 2 = 7,5\\text{ mL}$), la moitie de l'acide a reagi, d'où $[HCOOH] = [HCOO^-]$. Par consequent, $pH = pK_a = 3,8$."
+        "1) $C_a = \\frac{C_b V_{bE}}{V_a} = \\frac{0,10 \\times 16,0}{20,0} = 0,080\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "2) $V_b = 8,0\\text{ mL} = \\frac{V_{bE}}{2}$ (demi-équivalence) $\\implies \\text{p}K_a = \\text{pH}_{1/2} = 4,2$. Indicateur adapté : phénolphtaléine ($8,2\\text{–}10,0$)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Etude de la courbe et caracterisation d'un acide faible",
-      "enonce": "On dispose de la courbe de titrage d'un volume $V_a = 25\\text{ mL}$ d'une solution d'acide ethanoique par de la soude a $0,05\\text{ mol/L}$. La lecture graphique donne un volume a l'equivalence $V_{bE} = 20\\text{ mL}$ et un pH de $4,8$ au point de demi-equivalence. 1. Verifier la valeur de la concentration molaire de l'acide ethanoique. 2. Calculer le taux d'avancement final de la reaction de l'acide dans l'eau pure avant le titrage si le pH initial mesure est $2,9$. Conclure.",
+      "type": "Application",
+      "titre": "Préparation d’une solution tampon par les 3 méthodes ($\\text{pH} = 9,2$)",
+      "enonce": "On dispose de solutions à $0,10\\text{ mol}\\cdot\\text{L}^{-1}$ de $\\text{NH}_3$ ($\\text{p}K_a = 9,2$), $\\text{NH}_4\\text{Cl}$, $\\text{HCl}$ et $\\text{NaOH}$. Proposer $2$ façons de préparer $120\\text{ mL}$ de solution tampon de $\\text{pH} = 9,2$.",
       "corrige_etapes": [
-        "1. Calcul de la concentration : $C_a \\cdot V_a = C_b \\cdot V_{bE} \\implies C_a = \\frac{0,05 \\times 20}{25} = 0,040\\text{ mol/L}$.",
-        "2. Definition du taux d'avancement : $\\tau = \\frac{x_f}{x_{max}}$. Pour l'acide dans l'eau : $x_{max} = C_a \\cdot V_a$. L'avancement final $x_f = [H_3O^+]_f \\cdot V_a = 10^{-pH} \\cdot V_a = 10^{-2,9} \\cdot V_a$.",
-        "Calcul numerique : $\\tau = \\frac{10^{-2,9}}{0,040} = \\frac{1,26 \\times 10^{-3}}{0,040} = 0,0315$ soit $3,15\\%$. Comme $\\tau < 1$, la transformation est bien limitee : l'acide ethanoique est un acide faible."
+        "Méthode 1 : mélanger $60\\text{ mL}$ de $\\text{NH}_3$ et $60\\text{ mL}$ de $\\text{NH}_4\\text{Cl}$.",
+        "Méthode 3 : mélanger $80\\text{ mL}$ de $\\text{NH}_3$ et $40\\text{ mL}$ de $\\text{HCl}$ ($V(\\text{NH}_3) = 2 V(\\text{HCl})$ et somme $= 120\\text{ mL}$)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe pH-metrique representant l'evolution du pH en fonction du volume de soude verse, mettant en evidence le saut de pH, le point d'equivalence et le palier tampon."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Preparation et utilisation d'une solution tampon en biochimie",
-      "enonce": "Pour realiser une experience de biochimie dans un institut de recherche a Saint-Louis, un etudiant souhaite preparer un volume $V = 500\\text{ mL}$ de solution tampon de pH $= 5,2$ en utilisant l'acide ethanoique et de l'ethanoate de sodium solide ($CH_3COONa$). Le $pK_a$ du couple est $4,8$. 1. Calculer le rapport molaire $\\frac{[CH_3COO^-]}{[CH_3COOH]}$ necessaire dans la solution tampon. 2. Determiner la quantite de matiere d'ethanoate de sodium qu'il faut dissoudre si l'on introduit $0,05\\text{ mol}$ d'acide ethanoique dans les $500\\text{ mL}$ de solution.",
+      "type": "Application",
+      "titre": "Calcul du $\\text{pH}$ pour un volume quelconque $V_b < V_{bE}$",
+      "enonce": "Lors du dosage de $20\\text{ mL}$ de $\\text{CH}_3\\text{COOH}$ ($0,10\\text{ mol}\\cdot\\text{L}^{-1}$, $\\text{p}K_a = 4,8$) par $\\text{NaOH}$ ($0,10\\text{ mol}\\cdot\\text{L}^{-1}$), calculer le $\\text{pH}$ pour $V_b = 5,0\\text{ mL}$ puis $V_b = 15,0\\text{ mL}$.",
       "corrige_etapes": [
-        "1. Utilisation de la relation d'Henderson-Hasselbalch : $pH = pK_a + \\log\\left(\\frac{[CH_3COO^-]}{[CH_3COOH]}\\right)$. On isole le rapport : $\\log\\left(\\frac{[CH_3COO^-]}{[CH_3COOH]}\\right) = pH - pK_a = 5,2 - 4,8 = 0,4$.",
-        "Calcul de la valeur : $\\frac{[CH_3COO^-]}{[CH_3COOH]} = 10^{0,4} \\approx 2,51$.",
-        "2. Les concentrations etant dans le meme volume, le rapport des quantites de matiere est egal au rapport des concentrations : $\\frac{n(CH_3COO^-)}{n(CH_3COOH)} = 2,51$.",
-        "Application numerique : $n(CH_3COO^-) = 2,51 \\times n(CH_3COOH) = 2,51 \\times 0,05 = 0,1255\\text{ mol}$. On pese alors la masse correspondante de sel d'ethanoate de sodium."
+        "$n_a = 2,0\\text{ mmol}$. Pour $V_b = 5,0\\text{ mL}$ ($n_b = 0,5\\text{ mmol}$) : $n(\\text{A}^-) = 0,5$, $n(\\text{AH}) = 1,5 \\implies \\text{pH} = 4,8 + \\log\\left(\\frac{0,5}{1,5}\\right) = 4,8 - \\log 3 \\approx 4,32$.",
+        "Pour $V_b = 15,0\\text{ mL}$ ($n_b = 1,5\\text{ mmol}$) : $\\text{pH} = 4,8 + \\log\\left(\\frac{1,5}{0,5}\\right) = 4,8 + \\log 3 \\approx 5,28$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calcul théorique de $\\text{pH}_E$ à l’équivalence",
+      "enonce": "Dans l’exercice 3 ($V_a = V_{bE} = 20\\text{ mL}$, $C_a = C_b = 0,10\\text{ mol}\\cdot\\text{L}^{-1}$, $\\text{p}K_a = 4,8$), calculer théoriquement $\\text{pH}_E$.",
+      "corrige_etapes": [
+        "$C_E = \\frac{0,10 \\times 20}{20 + 20} = 0,050\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "$\\text{pH}_E = 7 + \\frac{1}{2}(4,8 + \\log 0,050) = 7 + \\frac{1}{2}(4,8 - 1,30) = 7 + 1,75 = 8,75$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dosage d’une base faible ($\\text{NH}_3$) par $\\text{HCl}$ (type BAC S2)",
+      "enonce": "On dose $V_b = 25,0\\text{ mL}$ d’ammoniac par $\\text{HCl}$ ($C_a = 0,080\\text{ mol}\\cdot\\text{L}^{-1}$). L’équivalence est atteinte à $V_{aE} = 20,0\\text{ mL}$ avec $\\text{pH}_E = 5,3$.\n1) Écrire l’équation du dosage et calculer $C_b$.\n2) Quel est le $\\text{pH}$ pour $V_a = 10,0\\text{ mL}$ ($\\text{p}K_a = 9,2$) ?\n3) Pourquoi $\\text{pH}_E < 7$ ?",
+      "corrige_etapes": [
+        "1) $\\text{NH}_3 + \\text{H}_3\\text{O}^+ \\to \\text{NH}_4^+ + \\text{H}_2\\text{O}$. $C_b = \\frac{0,080 \\times 20,0}{25,0} = 0,064\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "2) $V_a = 10,0\\text{ mL} = \\frac{V_{aE}}{2} \\implies \\text{pH} = \\text{p}K_a = 9,2$.",
+        "3) À l’équivalence, la solution contient uniquement l’acide faible $\\text{NH}_4^+$ (et $\\text{Cl}^-$ spectateur), donc le milieu est ACIDE ($\\text{pH}_E < 7$)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Vérification quantitative de l’effet tampon (type BAC S1)",
+      "enonce": "On ajoute $1,0\\text{ mmol}$ de $\\text{HCl}$ à $100\\text{ mL}$ d’une solution tampon contenant $10\\text{ mmol}$ de $\\text{CH}_3\\text{COOH}$ et $10\\text{ mmol}$ de $\\text{CH}_3\\text{COO}^-$ ($\\text{p}K_a = 4,8$, volume supposé constant). Calculer le nouveau $\\text{pH}$ et le comparer au $\\text{pH}$ si on ajoutait $1,0\\text{ mmol}$ de $\\text{HCl}$ à $100\\text{ mL}$ d’eau pure.",
+      "corrige_etapes": [
+        "Dans la solution tampon : $\\text{CH}_3\\text{COO}^- + \\text{H}_3\\text{O}^+ \\to \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$ donne $n(\\text{A}^-) = 9\\text{ mmol}$ et $n(\\text{AH}) = 11\\text{ mmol}$.",
+        "$\\text{pH} = 4,8 + \\log\\left(\\frac{9}{11}\\right) \\approx 4,8 - 0,09 = 4,71$ (variation minuscule de $-0,09$ !).",
+        "Dans $100\\text{ mL}$ d’eau pure : $[\\text{H}_3\\text{O}^+] = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH}$ chute de $7,0$ à $2,0$ ($-5,0$ unités !)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'etat du milieu reactionnel au point d'equivalence lors du titrage d'un acide faible par une base forte ?",
-      "options": [
-        "Le pH est exactement neutre (pH = 7)",
-        "Le pH est acide (pH < 7)",
-        "Le pH est basique (pH > 7) en raison de la presence de la base conjuguee",
-        "Le milieu ne contient que de l'eau et du sel neutre"
-      ],
+      "question": "Combien de points d’inflexion possède la courbe de dosage d’un acide faible par une base forte ?",
+      "options": ["$1$", "$2$ (demi-équivalence et équivalence)", "$3$", "$0$"],
+      "correctIndex": 1,
+      "explanation": "La courbe présente un point d’inflexion en $E_{1/2}$ (zone tampon) et un second en $E$ (saut de pH)."
+    },
+    {
+      "question": "Lors du dosage d’une base FAIBLE par un acide FORT, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
+      "options": ["Supérieur à $7$", "Égal à $7$", "Inférieur à $7$ (milieu acide)", "Égal à $14$"],
       "correctIndex": 2,
-      "explanation": "Au point d'equivalence, tout l'acide faible a ete converti en sa base conjuguee. Cette derniere reagit legerement avec l'eau pour donner un pH basique (pH > 7)."
+      "explanation": "À l’équivalence, il reste l’acide faible conjugué $\\text{BH}^+$, donc $\\text{pH}_E < 7$."
     },
     {
-      "question": "Comment determine-t-on graphiquement le pKa d'un couple acide faible / base conjuguee sur une courbe de dosage pH-metrique ?",
-      "options": [
-        "A l'equivalence exacte",
-        "A la demi-equivalence (pour V = VE / 2)",
-        "Au point initial du dosage (V = 0)",
-        "Au point de pH maximal"
-      ],
+      "question": "À la demi-équivalence d’un dosage acide faible / base forte, quel rapport vaut $1$ ?",
+      "options": ["$\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$", "$\\frac{[\\text{A}^-]}{[\\text{AH}]}$", "$\\frac{V_b}{V_a}$", "$\\frac{C_b}{C_a}$"],
       "correctIndex": 1,
-      "explanation": "A la demi-equivalence, la concentration en acide faible est egale a celle de sa base conjuguee, ce qui entraine pH = pKa d'apres la loi d'Henderson-Hasselbalch."
+      "explanation": "La moitié de $\\text{AH}$ est convertie en $\\text{A}^-$, donc $[\\text{A}^-] = [\\text{AH}]$ et $\\text{pH} = \\text{p}K_a$."
     },
     {
-      "question": "Qu'est-ce qu'une solution tampon ?",
-      "options": [
-        "Une solution qui absorbe les chocs mecaniques",
-        "Une solution dont le pH varie tres peu lors de l'ajout de faibles quantites d'acide ou de base",
-        "Une solution de pH strictement egal a 7,0",
-        "Une solution hautement concentree en acide fort"
-      ],
-      "correctIndex": 1,
-      "explanation": "Une solution tampon possede la propriete remarquable de maintenir son pH quasi constant malgre l'ajout de quantites moderees d'acide fort ou de base forte."
-    },
-    {
-      "question": "Quelle est la composition chimique minimale d'une solution tampon ?",
-      "options": [
-        "Un acide fort et sa base conjuguee",
-        "Une base forte et son acide conjugue",
-        "Un acide faible et sa base conjuguee",
-        "Un sel dissous dans de l'eau pure"
-      ],
+      "question": "Que devient le $\\text{pH}$ d’une solution tampon lorsqu’on la dilue modérément (par exemple $2$ fois) ?",
+      "options": ["Il augmente de $+0,3$", "Il diminue de $-0,3$", "Il reste pratiquement INCHANGÉ", "Il devient égal à $7$"],
       "correctIndex": 2,
-      "explanation": "Une solution tampon associe un acide faible et sa base conjuguee en proportions voisines."
+      "explanation": "Le rapport $\\frac{[\\text{A}^-]}{[\\text{AH}]}$ ne change pas lors d’une dilution modérée, donc $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$ reste constant."
     },
     {
-      "question": "Lorsqu'on ajoute quelques gouttes d'acide fort dans une solution tampon, que se passe-t-il ?",
-      "options": [
-        "Le pH chute brutalement de plusieurs unites",
-        "Les ions H3O+ ajoutes sont consommes par la base conjuguee presente dans le tampon",
-        "L'acide fort precipite immediatement",
-        "La solution devient neutre"
-      ],
+      "question": "Pour préparer une solution tampon de $\\text{pH} = 4,8$ à partir de $\\text{CH}_3\\text{COOH}$ ($C$) et de $\\text{NaOH}$ ($C$), quel rapport des volumes faut-il ?",
+      "options": ["$V_a = V_b$", "$V_a = 2 V_b$", "$V_b = 2 V_a$", "$V_a = 10 V_b$"],
       "correctIndex": 1,
-      "explanation": "La base conjuguee du tampon neutralise les ions H3O+ ajoutes en se transformant en acide faible, ce qui preserve la valeur du pH."
+      "explanation": "Il faut se placer à la demi-équivalence : $n_b = \\frac{1}{2}n_a \\implies V_a = 2 V_b$."
     },
     {
-      "question": "Dans quelles conditions la capacite tampon d'une solution est-elle maximale ?",
-      "options": [
-        "Lorsque le pH est egal au pKa du couple",
-        "Lorsque la solution est infiniment diluee",
-        "Lorsqu'il n'y a que de l'acide faible sans base conjuguee",
-        "Lorsque le pH est egal a 14"
-      ],
+      "question": "Quelle est l’équation de la réaction de dosage d’un acide faible $\\text{AH}$ par la soude ?",
+      "options": ["$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$", "$\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$", "$\\text{AH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{A}^- + \\text{H}_3\\text{O}^+$", "$\\text{A}^- + \\text{H}_3\\text{O}^+ \\to \\text{AH} + \\text{H}_2\\text{O}$"],
+      "correctIndex": 1,
+      "explanation": "L’espèce majoritaire en solution est $\\text{AH}$ : elle réagit totalement avec $\\text{OH}^-$."
+    },
+    {
+      "question": "Si l’on dose $20\\text{ mL}$ d’acide faible ($C_a$) par $\\text{NaOH}$ ($C_b$), la relation à l’équivalence est :",
+      "options": ["$C_a V_a = 2 C_b V_{bE}$", "$C_a V_a = C_b V_{bE}$", "$C_a V_a = \\frac{1}{2} C_b V_{bE}$", "$C_a + V_a = C_b + V_{bE}$"],
+      "correctIndex": 1,
+      "explanation": "La stœchiométrie étant $1:1$, on a toujours $C_a V_a = C_b V_{bE}$ (comme pour un acide fort !)."
+    },
+    {
+      "question": "Quel est le rôle principal d’une solution tampon en laboratoire ?",
+      "options": ["Colorer les solutions", "Maintenir un $\\text{pH}$ constant et étalonner les pH-mètres", "Accélérer les réactions", "Précipiter les ions"],
+      "correctIndex": 1,
+      "explanation": "Les solutions tampons servent à étalonner les pH-mètres et à maintenir le $\\text{pH}$ constant dans un milieu réactionnel."
+    },
+    {
+      "question": "Dans quel intervalle de $\\text{pH}$ autour de $\\text{p}K_a$ un couple $\\text{AH}/\\text{A}^-$ exerce-t-il un bon effet tampon ?",
+      "options": ["$[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$", "$[0 ; 14]$", "$[6 ; 8]$ uniquement", "$\\text{pH} > 10$"],
       "correctIndex": 0,
-      "explanation": "La capacite tampon est maximale lorsque les concentrations de l'acide faible et de sa base conjuguee sont egales, c'est-a-dire quand pH = pKa."
+      "explanation": "L’effet tampon est efficace tant que les deux espèces coexistent notablement, soit $\\text{p}K_a - 1 \\le \\text{pH} \\le \\text{p}K_a + 1$."
+    },
+    {
+      "question": "Pourquoi le saut de $\\text{pH}$ à l’équivalence est-il moins grand pour un acide faible que pour un acide fort ?",
+      "options": ["Parce que la réaction est lente", "Parce que le $\\text{pH}$ avant l’équivalence est plus élevé (zone tampon)", "Parce que $V_{bE}$ est différent", "Parce que $\\text{pH}_E = 7$"],
+      "correctIndex": 1,
+      "explanation": "Le $\\text{pH}$ démarre plus haut (autour de $\\text{p}K_a$) avant le saut, donc l’amplitude du saut est réduite."
+    },
+    {
+      "question": "Lequel de ces couples choisir pour préparer un tampon à $\\text{pH} = 9,0$ ?",
+      "options": ["$\\text{HCOOH}/\\text{HCOO}^-$ ($\\text{p}K_a = 3,8$)", "$\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-$ ($\\text{p}K_a = 4,8$)", "$\\text{NH}_4^+/\\text{NH}_3$ ($\\text{p}K_a = 9,2$)", "$\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}$ ($0$)"],
+      "correctIndex": 2,
+      "explanation": "On choisit toujours le couple dont le $\\text{p}K_a$ est le plus proche du $\\text{pH}$ visé ($9,2 \\approx 9,0$)."
+    },
+    {
+      "question": "Peut-on préparer une solution tampon en mélangeant un acide FORT ($\\text{HCl}$) et une base FORTE ($\\text{NaOH}$) ?",
+      "options": ["Oui", "Non, jamais (il faut obligatoirement un couple acide/base FAIBLE)", "Seulement à $0\\,^\\circ\\text{C}$", "Seulement si $V_a = 2 V_b$"],
+      "correctIndex": 1,
+      "explanation": "Un mélange acide fort + base forte ne possède aucune réserve d’acide ou de base faible conjuguée."
     }
   ],
   "fiche_memo": [
-    "Reaction de titrage d'un acide faible AH par une base forte OH- : AH + OH- -> A- + H2O",
-    "A la demi-equivalence (V = VE / 2), le pH du melange est egal au pKa du couple acide/base.",
-    "Au point d'equivalence d'un titrage acide faible / base forte, le pH est toujours superieur a 7.",
-    "Une solution tampon est constituee d'un melange d'un acide faible et de sa base conjuguee.",
-    "Relation d'Henderson-Hasselbalch : pH = pKa + log([A-] / [AH]).",
-    "Une solution tampon resiste aux variations de pH lors d'ajouts modestes d'acides ou de bases, ou lors d'une dilution."
+    "Dosage acide faible + base forte : $\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$ (totale), 2 points d’inflexion ($E_{1/2}$ et $E$).",
+    "Demi-équivalence ($V_b = V_{bE}/2$) : $[\\text{AH}] = [\\text{A}^-] \\implies \\text{pH}_{1/2} = \\text{p}K_a$ (zone tampon).",
+    "Équivalence ($C_a V_a = C_b V_{bE}$) : $\\text{pH}_E > 7$ (phénolphtaléine) pour acide faible + base forte ; $\\text{pH}_E < 7$ (hélianthine) pour base faible + acide fort.",
+    "Solution tampon : $[\\text{AH}] = [\\text{A}^-] \\implies \\text{pH} = \\text{p}K_a$ ; pH quasi invariant par dilution ou ajout modéré d’acide/base fort.",
+    "3 préparations de tampon : (1) $\\text{AH} + \\text{A}^-$ équimolaire ; (2) $\\text{AH} + \\frac{1}{2}\\text{OH}^-$ ; (3) $\\text{B} + \\frac{1}{2}\\text{H}_3\\text{O}^+$.",
+    "Calcul théorique de $\\text{pH}_E$ (acide faible) : $\\text{pH}_E = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_E)$ avec $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$."
   ],
   "lexique": [
-    {
-      "terme": "Acide faible",
-      "definition": "Espece chimique susceptible de ceder un proton H+ de maniere partielle et limitee dans l'eau."
-    },
-    {
-      "terme": "Base forte",
-      "definition": "Espece chimique qui reagit de facon totale et quantitative avec l'eau pour liberer des ions hydroxyde OH-."
-    },
-    {
-      "terme": "Point d'equivalence",
-      "definition": "Instant du titrage ou les reactifs sont mis en presence dans les proportions stoechiometriques."
-    },
-    {
-      "terme": "Demi-equivalence",
-      "definition": "Point particulier du dosage ou l'on a verse exactement la moitie du volume de reactif necessaire pour atteindre l'equivalence."
-    },
-    {
-      "terme": "Solution tampon",
-      "definition": "Solution aqueuse dont le pH subit de tres faibles variations lors de l'ajout d'acides, de bases ou lors d'une dilution."
-    },
-    {
-      "terme": "Constante d'acidite (Ka)",
-      "definition": "Grandeur sans dimension caracterisant la force d'un couple acide/base en solution aqueuse."
-    }
+    { "terme": "Demi-équivalence", "definition": "Point du dosage où $V_{\\text{versé}} = \\frac{V_E}{2}$, vérifiant $[\\text{AH}] = [\\text{A}^-]$ et $\\text{pH} = \\text{p}K_a$." },
+    { "terme": "Solution tampon", "definition": "Solution contenant un acide faible et sa base conjuguée en quantités voisines, dont le $\\text{pH}$ résiste aux perturbations." },
+    { "terme": "Effet tampon", "definition": "Quasi-invariance du $\\text{pH}$ lors d’une dilution modérée ou d’un ajout modéré d’acide ou de base fort." },
+    { "terme": "Zone tampon", "definition": "Domaine $[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$ autour de la demi-équivalence où la courbe $\\text{pH} = f(V)$ est presque plate." },
+    { "terme": "Point d’inflexion", "definition": "Point où la courbe change de concavité (il y en a $2$ pour le dosage d’un faible)." },
+    { "terme": "Réaction support de dosage", "definition": "Réaction rapide, totale et unique utilisée pour déterminer une concentration inconnue." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie en solution aqueuse",
-  "resume_court": "Ce chapitre traite du titrage d'un acide faible par une base forte, de l'analyse detaillee de la courbe pH-metrique associee (points d'inflexion et demi-equivalence permettant d'acceder au pKa), ainsi que de l'etude des solutions tampon, de leurs proprietes d'invariance du pH et de leurs modes de preparation."
+  "flashcards": [
+    { "tag": "Demi-équivalence", "front": "Comment lire le $\\text{p}K_a$ sur une courbe de dosage acide faible / base forte ?", "back": "C’est l’ordonnée $\\text{pH}$ correspondant à l’abscisse $V_b = \\frac{V_{bE}}{2}$." },
+    { "tag": "Indicateurs", "front": "Quels indicateurs choisir pour : (1) fort+fort ; (2) acide faible+base forte ; (3) base faible+acide fort ?", "back": "(1) BBT ($\\text{pH}_E = 7$) ; (2) Phénolphtaléine ($\\text{pH}_E > 7$) ; (3) Hélianthine ($\\text{pH}_E < 7$)." },
+    { "tag": "Tampon", "front": "Quelles sont les $3$ façons de préparer une solution tampon ?", "back": "1) $\\text{AH} + \\text{A}^-$ (1:1) ; 2) $\\text{AH} + \\text{OH}^-$ (2:1) ; 3) $\\text{B} + \\text{H}_3\\text{O}^+$ (2:1)." },
+    { "tag": "Propriétés", "front": "Quelles sont les $3$ propriétés d’une solution tampon ?", "back": "Son $\\text{pH}$ varie très peu par : 1) ajout modéré d’acide fort ; 2) ajout modéré de base forte ; 3) dilution modérée." },
+    { "tag": "Équivalence", "front": "Pourquoi $\\text{pH}_E > 7$ lors du dosage de $\\text{CH}_3\\text{COOH}$ par $\\text{NaOH}$ ?", "back": "Parce qu’à l’équivalence la solution contient la base faible $\\text{CH}_3\\text{COO}^-$." },
+    { "tag": "Piège", "front": "Dans $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$, que ne faut-il jamais oublier au dénominateur ?", "back": "La somme des DEUX volumes $V_a + V_{bE}$ !" }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

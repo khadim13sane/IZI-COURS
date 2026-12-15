@@ -1,94 +1,170 @@
 {
   "id": "tle-pc-24-acides-amines-stereochimie",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 6 : Acides-Bases & Biomolécules",
   "numero_chapitre": 24,
   "titre_chapitre": "Les acides alpha-aminés et stéréochimie",
+  "resume_court": "Formule générale des acides $\\alpha$-aminés ($\\text{R—CH(NH}_2\\text{)—COOH}$), chiralité (carbone asymétrique, énantiomères, activité optique), projection de Fischer et configurations D / L, propriétés acido-basiques (zwitterion / amphion, $\\text{p}K_{a1}, \\text{p}K_{a2}$, $\\text{pH}_i$), liaison peptidique et synthèse sélective d’un dipeptide (blocage / activation / déblocage).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Identifier un acide alpha-aminé et ses trois formes acido-basiques (cation, amphion, anion)",
-    "Reconnaître un carbone asymétrique (chiralité) et représenter les énantiomères D et L en projection de Fischer",
-    "Écrire la formation d'un dipeptide par liaison peptidique et expliquer le blocage des fonctions"
+    "Reconnaître et nommer les acides $\\alpha$-aminés usuels (glycine, alanine, valine, leucine, isoleucine) et identifier leur caractère chiral (carbone asymétrique $\\text{C}^*$).",
+    "Représenter les deux énantiomères d’un acide $\\alpha$-aminé en projection de Fischer et attribuer les configurations D et L.",
+    "Identifier les trois formes acido-basiques en solution (cation, amphion/zwitterion, anion), tracer leur diagramme de prédominance et calculer le point isoélectrique $\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$.",
+    "Écrire l’équation de formation d’un dipeptide (liaison peptidique $\\text{—CO—NH—}$) et expliquer le principe de la synthèse sélective (blocage, activation, déblocage)."
   ],
   "prerequis": [
-    "Notions de chimie organique (groupes caractéristiques)",
-    "Réactions acido-basiques en solution aqueuse",
-    "Stéréochimie de base et stéréoisomérie de configuration"
+    "Amines (Chapitre 17) et acides carboxyliques / amides (Chapitre 18).",
+    "Couples acide/base et diagramme de prédominance (Chapitre 22).",
+    "Représentation spatiale de Cram d’un carbone tétraédrique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Lequel des acides $\\alpha$-aminés suivants est ACHIRAL (ne possède pas de carbone asymétrique) ?",
+      "options": ["L’alanine ($\\text{R} = \\text{—CH}_3$)", "La glycine ($\\text{R} = \\text{—H}$)", "La valine ($\\text{R} = \\text{—CH(CH}_3)_2$)", "La leucine"],
+      "correctIndex": 1,
+      "explanation": "Dans la glycine $\\text{H}_2\\text{N—CH}_2\\text{—COOH}$, le carbone $\\alpha$ porte DEUX atomes $\\text{H}$ identiques : c’est le seul acide $\\alpha$-aminé naturel achiral !"
+    },
+    {
+      "question": "Comment appelle-t-on l’ion dipolaire neutre $\\text{R—CH(NH}_3^+\\text{)—COO}^-$ présent en solution aqueuse neutre ?",
+      "options": ["Un cation", "Un amphion (ou zwitterion)", "Un ester", "Un alcène"],
+      "correctIndex": 1,
+      "explanation": "Il porte simultanément une charge $+$ et une charge $-$ (globalement neutre) : c’est un amphion ou zwitterion."
+    },
+    {
+      "question": "En projection de Fischer (chaîne verticale, $\\text{—COOH}$ en haut), où se situe le groupe $\\text{—NH}_2$ pour la configuration L ?",
+      "options": ["À droite", "À gauche (Left = L)", "En haut", "En bas"],
+      "correctIndex": 1,
+      "explanation": "Moyen mnémotechnique parfait : $\\text{—NH}_2$ à DROITE $\\to$ D ; $\\text{—NH}_2$ à GAUCHE (Left) $\\to$ L !"
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure générale et propriétés acido-basiques des acides $\\alpha$-aminés",
-      "explication_complete": [
-        "Un acide $\\alpha$-aminé est un composé organique possédant à la fois un groupe carboxyle $-\\text{COOH}$ et un groupe amine $-\\text{NH}_2$ portés par le même atome de carbone, appelé carbone $\\alpha$.",
-        "La formule générale de ces molécules, en dehors de la proline, est $R-\\text{CH}(\\text{NH}_2)-\\text{COOH}$, où $R$ représente une chaîne carbonée ou un groupe fonctionnel latéral appelé chaîne latérale ou résidu.",
-        "En solution aqueuse, la fonction amine basique capte un proton cédé par la fonction acide carboxylique. Il se forme un ion dipolaire ou zwitterion, également appelé amphion, caractérisé par une charge globale nulle tout en possédant des charges partielles opposées.",
-        "Selon le pH de la solution, l'acide $\\alpha$-aminé peut exister sous trois formes principales en équilibre : la forme cationique en milieu très acide, la forme amphion (zwitterion) au voisinage du point isoionique, et la forme anionique en milieu basique."
+      "titre": "1. Structure, nomenclature et chiralité des acides $\\alpha$-aminés",
+      "introduction": [
+        "Les acides $\\alpha$-aminés sont les briques élémentaires qui constituent toutes les protéines du vivant. Ils possèdent sur le MÊME atome de carbone (le carbone $\\alpha$, $n^\\circ 2$) une fonction acide carboxylique $\\text{—COOH}$ et une fonction amine primaire $\\text{—NH}_2$."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formes acido-basiques d'un acide $\\alpha$-aminé",
-          "contenu": "En milieu acide ($pH < pK_{a1}$), l'espèce prédominante est le cation $\\text{R-CH}(\\text{NH}_3^+)-\\text{COOH}$. En milieu basique ($pH > pK_{a2}$), c'est l'anion $\\text{R-CH}(\\text{NH}_2)-\\text{COO}^-$ qui domine. Entre les deux $pK_a$, l'amphion $\\text{R-CH}(\\text{NH}_3^+)-\\text{COO}^-$ est majoritaire."
+          "numero": "1.1",
+          "titre": "Formule générale et principaux acides $\\alpha$-aminés du programme",
+          "contenu": [
+            "Formule générale : $\\text{R—CH(NH}_2\\text{)—COOH}$ (nom IUPAC : acide 2-amino…oïque)."
+          ],
+          "tableau": {
+            "headers": ["Nom usuel (code)", "Groupe latéral $\\text{R}$", "Nom IUPAC", "Chiral ?"],
+            "rows": [
+              ["Glycine (Gly)", "$\\text{—H}$", "Acide 2-aminoéthanoïque", "Non (achiral)"],
+              ["Alanine (Ala)", "$\\text{—CH}_3$", "Acide 2-aminopropanoïque", "Oui ($1\\;\\text{C}^*$)"],
+              ["Valine (Val)", "$\\text{—CH(CH}_3)_2$", "Acide 2-amino-3-méthylbutanoïque", "Oui ($1\\;\\text{C}^*$)"],
+              ["Leucine (Leu)", "$\\text{—CH}_2\\text{—CH(CH}_3)_2$", "Acide 2-amino-4-méthylpentanoïque", "Oui ($1\\;\\text{C}^*$)"]
+            ]
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas de l'alanine",
-          "contenu": "L'alanine a pour formule brute $\\text{C}_3\\text{H}_7\\text{NO}_2$ et $R = -\\text{CH}_3$. Ses $pK_a$ sont $2{,}4$ et $9{,}9$. À pH = 6,0, l'alanine se trouve principalement sous forme d'amphion $\\text{CH}_3-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^-$."
+          "numero": "1.2",
+          "titre": "Chiralité, énantiomères et projection de Fischer (configurations D et L)",
+          "contenu": [
+            "Dès que $\\text{R} \\neq \\text{H}$, le carbone $\\alpha$ est ASYMÉTRIQUE ($\\text{C}^*$) : la molécule est CHIRALE (non superposable à son image dans un miroir plan). Les deux stéréoisomères images l’un de l’autre sont des ÉNANTIOMÈRES ; ils sont optiquement actifs (ils font tourner le plan de polarisation de la lumière d’angles opposés ; un mélange équimolaire $50/50$ est appelé mélange RACÉMIQUE et est optiquement inactif).",
+            "Règles de Fischer : (1) la chaîne carbonée principale est VERTICALE avec le carbone le plus oxydé ($\\text{—COOH}$, $n^\\circ 1$) en HAUT et $\\text{R}$ en BAS (liaisons pointant vers l’arrière) ; (2) les groupes $\\text{—H}$ et $\\text{—NH}_2$ sont HORIZONTAUX (pointant vers l’avant). Si $\\text{—NH}_2$ est à GAUCHE : configuration L (tous les acides aminés des protéines naturelles sont de série L !) ; s’il est à DROITE : configuration D."
+          ]
         }
-      ],
-      "formules": [
-        "R-\\text{CH}(\\text{NH}_2)-\\text{COOH}",
-        "R-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^-",
-        "pH = \\frac{pK_{a1} + pK_{a2}}{2}"
       ]
     },
     {
-      "titre": "2. Stéréochimie et chiralité : carbone asymétrique et séries D et L",
-      "explication_complete": [
-        "À l'exception de la glycine (où $R = -\\text{H}$), tous les acides $\\alpha$-aminés naturels possèdent un atome de carbone $\\alpha$ lié à quatre groupes d'atomes différents : un groupe $-\\text{COOH}$, un groupe $-\\text{NH}_2$, un atome d'hydrogène $-\\text{H}$ et un groupe latéral $R$. Ce carbone est dit asymétrique, noté $\\text{C}^*$.",
-        "La présence de ce centre chiral confère à la molécule une chiralité : elle existe sous la forme de deux stéréoisomères de configuration dits énantiomères, images l'un de l'autre dans un miroir plan et non superposables.",
-        "Pour représenter ces énantiomères sur une feuille de papier, on utilise la projection de Fischer. La chaîne carbonée principale est disposée verticalement, le carbone le plus oxydé ($-\\text{COOH}$) étant placé en haut.",
-        "Par convention historique propre aux acides aminés biologiques, la configuration est qualifiée de série L si le groupe $-\\text{NH}_2$ est à gauche sur la projection de Fischer, et de série D s'il est à droite."
+      "titre": "2. Propriétés acido-basiques : l’amphion (zwitterion)",
+      "introduction": [
+        "Portant à la fois un groupe acide ($\\text{—COOH}$) et un groupe basique ($\\text{—NH}_2$), un acide $\\alpha$-aminé subit un transfert de proton intramoléculaire en solution aqueuse !"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Représentation de Fischer d'un acide $\\alpha$-aminé",
-          "contenu": "1. Orienter la molécule avec le squelette carboné vertical, $-\\text{COOH}$ en haut.\n2. Placer le groupe latéral $R$ en bas.\n3. Le groupe $-\\text{NH}_2$ et l'atome $-\\text{H}$ se trouvent sur l'axe horizontal. S'ils avancent vers l'observateur, la règle L/D s'applique directement lorsque $-\\text{NH}_2$ est respectivement à gauche ou à droite."
+          "numero": "2.1",
+          "titre": "Les trois formes ioniques et les deux couples ($\\text{p}K_{a1} \\approx 2,3$ ; $\\text{p}K_{a2} \\approx 9,7$)",
+          "contenu": [
+            "En solution aqueuse, on trouve trois espèces selon le $\\text{pH}$ :",
+            "- Milieu très acide ($\\text{pH} < \\text{p}K_{a1} \\approx 2,3$) : CATION $A^+$ : $\\text{R—CH(NH}_3^+\\text{)—COOH}$.",
+            "- Milieu intermédiaire ($\\text{p}K_{a1} < \\text{pH} < \\text{p}K_{a2}$) : AMPHION (zwitterion) $A^\\pm$ : $\\text{R—CH(NH}_3^+\\text{)—COO}^-$ (globalement neutre).",
+            "- Milieu très basique ($\\text{pH} > \\text{p}K_{a2} \\approx 9,7$) : ANION $A^-$ : $\\text{R—CH(NH}_2\\text{)—COO}^-$."
+          ],
+          "formules": [
+            "\\underbrace{\\text{R—CH(NH}_3^+\\text{)—COOH}}_{A^+ \\; (\\text{pH} < \\text{p}K_{a1})} \\xrightleftharpoons{\\text{p}K_{a1}} \\underbrace{\\text{R—CH(NH}_3^+\\text{)—COO}^-}_{A^\\pm \\; (\\text{amphion})} \\xrightleftharpoons{\\text{p}K_{a2}} \\underbrace{\\text{R—CH(NH}_2\\text{)—COO}^-}_{A^- \\; (\\text{pH} > \\text{p}K_{a2})}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Activité optique et configuration",
-          "contenu": "La configuration L ou D (liée à la projection de Fischer) ne doit pas être confondue avec le signe de la déviation de la lumière polarisée ($(+)$ ou $(-)$). La nature dextrogyre ou lévogyre se détermine uniquement par l'expérience à l'aide d'un polarimètre."
+          "numero": "2.2",
+          "titre": "Point isoélectrique $\\text{pH}_i$ (ou $\\text{pI}$)",
+          "contenu": [
+            "Le point isoélectrique $\\text{pH}_i$ est le $\\text{pH}$ pour lequel la concentration de l’amphion $A^\\pm$ est MAXIMALE ($[A^+] = [A^-]$) et la charge électrique moyenne est nulle : $\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$ (ex. pour l’alanine : $\\frac{2,3 + 9,7}{2} = 6,0$)."
+          ],
+          "formules": [
+            "\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}"
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Configuration L} \\rightarrow -\\text{NH}_2 \\text{ à gauche}",
-        "\\text{Configuration D} \\rightarrow -\\text{NH}_2 \\text{ à droite}"
       ]
     },
     {
-      "titre": "3. Liaison peptidique et synthèse des peptides",
-      "explication_complete": [
-        "Les acides $\\alpha$-aminés peuvent se lier entre eux par une liaison amide appelée liaison peptidique. Cette liaison résulte de la réaction de condensation entre le groupe carboxyle d'un acide aminé et le groupe amine d'un autre.",
-        "La condensation de deux acides $\\alpha$-aminés conduit à la formation d'un dipeptide et d'une molécule d'eau. Par convention, le dipeptide est écrit de gauche à droite en partant de l'acide aminé possédant la fonction amine libre (extrêmité N-terminale) vers celui possédant la fonction carboxyle libre (extrêmité C-terminale).",
-        "Pour synthétiser sélectivement un dipeptide donné sans obtenir un mélange complexe de polymères ou de dipeptides isomères, il est indispensable de protéger les fonctions réactives non concernées par la liaison souhaitée (blocage de la fonction amine d'un réactif et de la fonction carboxyle de l'autre) avant d'activer la réaction de couplage."
+      "titre": "3. Liaison peptidique et formation d’un dipeptide",
+      "introduction": [
+        "La condensation entre le groupe carboxyle $\\text{—COOH}$ d’un premier acide aminé $A_1$ et le groupe amine $\\text{—NH}_2$ d’un second acide aminé $A_2$ élimine une molécule d’eau et forme une fonction amide appelée LIAISON PEPTIDIQUE."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formation de la liaison peptidique",
-          "contenu": "Équation bilan générale : \\text{R}_1-\\text{CH}(\\text{NH}_2)-\\text{COOH} + \\text{R}_2-\\text{CH}(\\text{NH}_2)-\\text{COOH} \\rightarrow \\text{R}_1-\\text{CH}(\\text{NH}_2)-\\text{CO}-\\text{NH}-\\text{CH}(\\text{R}_2)-\\text{COOH} + \\text{H}_2\\text{O}."
+          "numero": "3.1",
+          "titre": "Équation de formation d’un dipeptide et conventions N-terminal / C-terminal",
+          "contenu": [
+            "$\\text{H}_2\\text{N—CH(R}_1\\text{)—COOH} + \\text{H}_2\\text{N—CH(R}_2\\text{)—COOH} \\to \\text{H}_2\\text{N—CH(R}_1\\text{)—CO—NH—CH(R}_2\\text{)—COOH} + \\text{H}_2\\text{O}$.",
+            "Par convention, on écrit toujours l’acide aminé $N$-terminal ($\\text{—NH}_2$ libre) à GAUCHE et l’acide aminé $C$-terminal ($\\text{—COOH}$ libre) à DROITE : ainsi le dipeptide $\\text{Ala—Gly}$ est DIFFÉRENT de $\\text{Gly—Ala}$ !"
+          ],
+          "formules": [
+            "\\text{Liaison peptidique : } \\text{—CO—NH—} \\qquad (\\text{Ala—Gly} \\neq \\text{Gly—Ala})"
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Synthèse du glycyl-alanine",
-          "contenu": "En faisant réagir la glycine (protégée ou activée de manière adéquate) avec l'alanine, on obtient le dipeptide glycyl-alanine dont la formule semi-développée est $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH}$."
+          "numero": "3.2",
+          "titre": "Synthèse sélective d’un dipeptide unique (blocage, activation, déblocage)",
+          "contenu": [
+            "Si l’on mélange directement Ala et Gly, on obtient un mélange inutilisable de $4$ dipeptides ($\\text{Ala—Ala}$, $\\text{Gly—Gly}$, $\\text{Ala—Gly}$, $\\text{Gly—Ala}$) !",
+            "Pour synthétiser UNIQUEMENT $\\text{Ala—Gly}$ :",
+            "1) BLOCAGE (protection) de $\\text{—NH}_2$ de Ala et de $\\text{—COOH}$ de Gly (par estérification).",
+            "2) ACTIVATION du groupe $\\text{—COOH}$ libre de Ala (en chlorure d’acyle) pour rendre la réaction rapide et totale.",
+            "3) COUPLAGE : formation de la liaison peptidique unique entre Ala et Gly.",
+            "4) DÉBLOCAGE (déprotection) douce des fonctions bloquées (sans casser la liaison peptidique) pour libérer $\\text{Ala—Gly}$ pur !"
+          ]
         }
+      ]
+    },
+    {
+      "titre": "4. Méthode de résolution des exercices BAC sur les acides $\\alpha$-aminés",
+      "introduction": [
+        "Au Baccalauréat S1/S2, les exercices sur les acides $\\alpha$-aminés combinent souvent décarboxylation, masse molaire, chiralité et dipeptide."
       ],
-      "formules": [
-        "-\\text{CO}-\\text{NH}- \\text{ (Liaison peptidique)}"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Formule brute et réaction de décarboxylation",
+          "contenu": [
+            "Un acide $\\alpha$-aminé aliphatique saturé a pour formule $\\text{C}_n\\text{H}_{2n+1}\\text{NO}_2$, de masse molaire $M = 14n + 47\\text{ g}\\cdot\\text{mol}^{-1}$.",
+            "Décarboxylation thermique : perte de $\\text{CO}_2$ formant une amine primaire : $\\text{R—CH(NH}_2\\text{)—COOH} \\to \\text{R—CH}_2\\text{—NH}_2 + \\text{CO}_2\\uparrow$."
+          ],
+          "exemple_resolu": {
+            "titre": "Identifier un acide $\\alpha$-aminé par sa masse molaire et écrire son dipeptide",
+            "enonce": "Un acide $\\alpha$-aminé saturé $A$ a pour masse molaire $M = 89\\text{ g}\\cdot\\text{mol}^{-1}$. Identifier $A$, calculer son $\\text{pH}_i$ ($\\text{p}K_{a1} = 2,3 ; \\text{p}K_{a2} = 9,7$) et écrire le dipeptide $\\text{A—Gly}$.",
+            "etapes": [
+              "$14n + 47 = 89 \\implies 14n = 42 \\implies n = 3$ ($\\text{C}_3\\text{H}_7\\text{NO}_2$) : c’est l’ALANINE $\\text{CH}_3\\text{—CH(NH}_2\\text{)—COOH}$.",
+              "$\\text{pH}_i = \\frac{2,3 + 9,7}{2} = 6,0$.",
+              "Dipeptide $\\text{Ala—Gly}$ : $\\text{H}_2\\text{N—CH(CH}_3\\text{)—CO—NH—CH}_2\\text{—COOH}$."
+            ],
+            "verification": "$M(\\text{Ala}) = 36 + 7 + 14 + 32 = 89\\text{ g}\\cdot\\text{mol}^{-1}$."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Pièges fréquents à éviter",
+          "contenu": [
+            "Ne jamais oublier d’éliminer $\\text{H}_2\\text{O}$ dans l’équation de formation d’un dipeptide, et ne jamais oublier que pour obtenir $\\text{A}_1\\text{—A}_2$, c’est le $\\text{—NH}_2$ de $A_1$ et le $\\text{—COOH}$ de $A_2$ qu’on bloque !"
+          ]
+        }
       ]
     }
   ],
@@ -96,158 +172,169 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des formes acido-basiques",
-      "enonce": "La valine est un acide $\\alpha$-aminé dont les constantes d'acidité sont $pK_{a1} = 2{,}3$ et $pK_{a2} = 9{,}6$. 1. Écrire la formule topologique de la valine sachant que son groupe latéral est $R = -\\text{CH}(\\text{CH}_3)_2$. 2. Préciser la forme prédominante de la valine dans une solution tampon préparée à Dakar à pH = 6,0.",
+      "titre": "Formule brute et identification de la valine",
+      "enonce": "Un acide $\\alpha$-aminé aliphatique saturé $A$ a pour masse molaire $M = 117\\text{ g}\\cdot\\text{mol}^{-1}$ et sa chaîne carbonée est ramifiée. Identifier $A$ et donner son nom IUPAC.",
       "corrige_etapes": [
-        "1. La formule de la valine est $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$.",
-        "2. Le pH de la solution ($6{,}0$) est compris entre $pK_{a1}$ ($2{,}3$) et $pK_{a2}$ ($9{,}6$).",
-        "3. L'espèce prédominante est donc l'amphion (zwitterion) : $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^-$."
+        "$14n + 47 = 117 \\implies 14n = 70 \\implies n = 5$ ($\\text{C}_5\\text{H}_{11}\\text{NO}_2$).",
+        "Chaîne ramifiée à $5$ carbones : groupe latéral isopropyle $\\text{—CH(CH}_3)_2$ $\\implies$ VALINE (acide 2-amino-3-méthylbutanoïque)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Représentation spatiale de la L-sérine",
-      "enonce": "La sérine possède la formule latérale $R = -\\text{CH}_2\\text{OH}$. 1. Identifier le carbone asymétrique. 2. Représenter la L-sérine en projection de Fischer.",
+      "titre": "Décarboxylation de l’alanine",
+      "enonce": "Écrire l’équation de décarboxylation de l’alanine ($\\text{CH}_3\\text{—CH(NH}_2\\text{)—COOH}$) et nommer l’amine obtenue.",
       "corrige_etapes": [
-        "1. Le carbone $\\alpha$ lié à $-\\text{COOH}$, $-\\text{NH}_2$, $-\\text{H}$ et $-\\text{CH}_2\\text{OH}$ est asymétrique.",
-        "2. En projection de Fischer, le groupe $-\\text{COOH}$ est en haut, $-\\text{CH}_2\\text{OH}$ en bas.",
-        "3. Pour la série L, le groupe $-\\text{NH}_2$ est placé à gauche et l'atome $-\\text{H}$ à droite."
+        "$\\text{CH}_3\\text{—CH(NH}_2\\text{)—COOH} \\to \\text{CH}_3\\text{—CH}_2\\text{—NH}_2 + \\text{CO}_2\\uparrow$.",
+        "On obtient l’éthanamine (amine primaire)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma de la projection de Fischer de la L-sérine avec les quatre substituants autour du carbone central."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Synthèse orientée d'un dipeptide",
-      "enonce": "Un laboratoire pharmaceutique à Thiès souhaite synthétiser le dipeptide phénylalanil-glycine. 1. Écrire les formules semi-développées des deux réactifs de départ. 2. Expliquer pourquoi un mélange direct sans protection des fonctions conduirait à un mélange de quatre dipeptides différents. 3. Proposer une stratégie de blocage.",
+      "type": "Application",
+      "titre": "Forme prédominante d’un acide aminé selon le $\\text{pH}$",
+      "enonce": "Pour la glycine ($\\text{p}K_{a1} = 2,3$ et $\\text{p}K_{a2} = 9,6$), indiquer l’espèce prédominante à $\\text{pH} = 1,0$, $\\text{pH} = 6,0$ et $\\text{pH} = 11,5$.",
       "corrige_etapes": [
-        "1. Phénylalanine : $R = -\\text{CH}_2-\\text{C}_6\\text{H}_5$ ; Glycine : $R = -\\text{H}$.",
-        "2. Sans protection, la fonction amine de A peut réagir avec le carboxyle de A (auto-condensation), de même pour B, ce qui donne Gly-Gly, Phe-Phe, Gly-Phe et Phe-Gly.",
-        "3. Il faut bloquer la fonction amine de la phénylalanine et la fonction carboxyle de la glycine avant le couplage peptidique."
+        "À $\\text{pH} = 1,0 < 2,3$ : cation $\\text{H}_3\\text{N}^+\\text{—CH}_2\\text{—COOH}$.",
+        "À $\\text{pH} = 6,0 \\in ]2,3 ; 9,6[$ : amphion $\\text{H}_3\\text{N}^+\\text{—CH}_2\\text{—COO}^-$.",
+        "À $\\text{pH} = 11,5 > 9,6$ : anion $\\text{H}_2\\text{N—CH}_2\\text{—COO}^-$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse complète d'un acide aminé naturel",
-      "enonce": "Au cours d'une séance de travaux pratiques au lycée de Saint-Louis, on étudie un échantillon d'acide $\\alpha$-aminé inconnu $X$ de masse molaire $M = 89\\text{ g}\\cdot\\text{mol}^{-1}$. 1. Identifier le groupe $R$ et nommer l'acide aminé sachant qu'il s'agit de l'alanine. 2. Écrire l'équation de la réaction de mise en solution aqueuse de cet acide aminé. 3. Calculer le point isoélectrique de l'alanine si $pK_{a1} = 2{,}4$ et $pK_{a2} = 9{,}9$.",
+      "type": "Approfondissement",
+      "titre": "Synthèse sélective de $\\text{Gly—Val}$",
+      "enonce": "On veut synthétiser uniquement le dipeptide $\\text{Gly—Val}$.\n1) Quelles fonctions faut-il bloquer ?\n2) Quelle fonction faut-il activer ?\n3) Écrire la formule semi-développée de $\\text{Gly—Val}$.",
       "corrige_etapes": [
-        "1. L'alanine a pour masse molaire $M = 12\\times 3 + 7 + 14 + 32 = 89\\text{ g}\\cdot\\text{mol}^{-1}$. Son groupe latéral est $R = -\\text{CH}_3$.",
-        "2. $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^- + \\text{H}_2\\text{O}$.",
-        "3. $pH_i = \\frac{2{,}4 + 9{,}9}{2} = 6{,}15$."
+        "1) Bloquer $\\text{—NH}_2$ de Gly et $\\text{—COOH}$ de Val.",
+        "2) Activer $\\text{—COOH}$ de Gly (ex. en chlorure d’acyle).",
+        "3) $\\text{H}_2\\text{N—CH}_2\\text{—CO—NH—CH(CH(CH}_3)_2\\text{)—COOH}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Combien de stéréoisomères pour l’isoleucine ? (type BAC S1)",
+      "enonce": "L’isoleucine a pour formule $\\text{CH}_3\\text{—CH}_2\\text{—CH(CH}_3\\text{)—CH(NH}_2\\text{)—COOH}$. Combien possède-t-elle d’atomes de carbone asymétriques et combien de stéréoisomères de configuration existe-t-il ?",
+      "corrige_etapes": [
+        "Elle possède $2$ carbones asymétriques : $\\text{C}_2$ (porte $\\text{H}, \\text{NH}_2, \\text{COOH}, \\text{sec-butyle}$) et $\\text{C}_3$ (porte $\\text{H}, \\text{CH}_3, \\text{C}_2\\text{H}_5, \\text{—CH(NH}_2\\text{)COOH}$).",
+        "Nombre de stéréoisomères : $2^2 = 4$ (deux couples d’énantiomères, diastéréoisomères entre eux)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Masse molaire d’un dipeptide (type BAC S2)",
+      "enonce": "Calculer la masse molaire du dipeptide $\\text{Ala—Val}$ sachant que $M(\\text{Ala}) = 89\\text{ g}\\cdot\\text{mol}^{-1}$ et $M(\\text{Val}) = 117\\text{ g}\\cdot\\text{mol}^{-1}$.",
+      "corrige_etapes": [
+        "La condensation élimine $1$ molécule d’eau ($M(\\text{H}_2\\text{O}) = 18\\text{ g}\\cdot\\text{mol}^{-1}$).",
+        "$M(\\text{Ala—Val}) = 89 + 117 - 18 = 188\\text{ g}\\cdot\\text{mol}^{-1}$."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'appelle-t-on carbone alpha d'un acide aminé ?",
-      "options": [
-        "Le carbone du groupe carboxyle",
-        "Le carbone lié à la fois au groupe carboxyle et au groupe amine",
-        "Le dernier carbone de la chaîne carbonée",
-        "Le carbone lié au groupe phényle"
-      ],
+      "question": "Quel est le seul acide $\\alpha$-aminé naturel qui n’est PAS chiral ?",
+      "options": ["L’alanine", "La glycine", "La valine", "La leucine"],
       "correctIndex": 1,
-      "explanation": "Le carbone alpha est le carbone central qui porte les fonctions amine et carboxyle."
+      "explanation": "La glycine ($\\text{R} = \\text{H}$) n’a pas de carbone asymétrique."
     },
     {
-      "question": "Sous quelle forme se trouve principalement un acide aminé à un pH très supérieur à ses pKa ?",
-      "options": [
-        "Forme cationique",
-        "Forme amphion (zwitterion)",
-        "Forme anionique",
-        "Forme non dissociée"
-      ],
+      "question": "En projection de Fischer ($\\text{—COOH}$ en haut), la configuration D place le groupe $\\text{—NH}_2$ :",
+      "options": ["À gauche", "À droite", "En haut", "En bas"],
+      "correctIndex": 1,
+      "explanation": "D = Droite ; L = Gauche (Left)."
+    },
+    {
+      "question": "Quelle est la formule de l’amphion (zwitterion) d’un acide $\\alpha$-aminé ?",
+      "options": ["$\\text{R—CH(NH}_3^+\\text{)—COOH}$", "$\\text{R—CH(NH}_3^+\\text{)—COO}^-$", "$\\text{R—CH(NH}_2\\text{)—COO}^-$", "$\\text{R—CH(NH}_2\\text{)—COOH}$"],
+      "correctIndex": 1,
+      "explanation": "Le proton passe de $\\text{—COOH}$ vers $\\text{—NH}_2$ : $\\text{R—CH(NH}_3^+\\text{)—COO}^-$."
+    },
+    {
+      "question": "Quelle est la formule du point isoélectrique $\\text{pH}_i$ ?",
+      "options": ["$\\text{p}K_{a1} + \\text{p}K_{a2}$", "$\\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$", "$\\text{p}K_{a2} - \\text{p}K_{a1}$", "$7,0$"],
+      "correctIndex": 1,
+      "explanation": "$\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$."
+    },
+    {
+      "question": "Quelle fonction chimique caractérise la liaison peptidique $\\text{—CO—NH—}$ ?",
+      "options": ["Une fonction ester", "Une fonction amide", "Une fonction amine", "Une fonction cétone"],
+      "correctIndex": 1,
+      "explanation": "La liaison peptidique est une liaison amide secondaire $\\text{—CO—NH—}$."
+    },
+    {
+      "question": "Combien de dipeptides différents obtient-on si l’on fait réagir directement un mélange de $2$ acides aminés $A$ et $B$ sans blocage ?",
+      "options": ["$1$", "$2$", "$4$ ($AA, BB, AB, BA$)", "$6$"],
       "correctIndex": 2,
-      "explanation": "En milieu très basique, les protons labiles sont arrachés, la molécule devient un anion."
+      "explanation": "$4$ dipeptides différents : $A\\text{—}A$, $B\\text{—}B$, $A\\text{—}B$ et $B\\text{—}A$."
     },
     {
-      "question": "Quel acide aminé ne possède pas de stéréoisomère ?",
-      "options": [
-        "L'alanine",
-        "La glycine",
-        "La valine",
-        "La sérine"
-      ],
+      "question": "Qu’est-ce qu’un mélange racémique ?",
+      "options": ["Un mélange de $2$ acides aminés différents", "Un mélange équimolaire ($50/50$) de deux énantiomères (optiquement inactif)", "Un énantiomère pur", "Une solution tampon"],
       "correctIndex": 1,
-      "explanation": "La glycine possède deux atomes d'hydrogène sur son carbone alpha, elle n'a donc pas de carbone asymétrique."
+      "explanation": "Les pouvoirs rotatoires opposés des deux énantiomères en quantités égales se compensent exactement."
     },
     {
-      "question": "En projection de Fischer, la série L correspond à :",
-      "options": [
-        "Le groupe amine à gauche",
-        "Le groupe amine à droite",
-        "Le carboxyle à gauche",
-        "Le radical en haut"
-      ],
-      "correctIndex": 0,
-      "explanation": "Par convention, la configuration L est définie par la position du groupe $-\\text{NH}_2$ à gauche."
+      "question": "Pour synthétiser sélectivement le dipeptide $\\text{Val—Ala}$, quelles fonctions doit-on bloquer ?",
+      "options": ["$\\text{—COOH}$ de Val et $\\text{—NH}_2$ de Ala", "$\\text{—NH}_2$ de Val et $\\text{—COOH}$ de Ala", "Les deux $\\text{—NH}_2$", "Les deux $\\text{—COOH}$"],
+      "correctIndex": 1,
+      "explanation": "Val est $N$-terminal (on bloque son $\\text{—NH}_2$) et Ala est $C$-terminal (on bloque son $\\text{—COOH}$)."
     },
     {
-      "question": "Quelle est la nature chimique de la liaison peptidique ?",
-      "options": [
-        "Une liaison ester",
-        "Une liaison éther",
-        "Une liaison amide",
-        "Une liaison anhydride"
-      ],
+      "question": "Quelle est la masse molaire générale d’un acide $\\alpha$-aminé saturé à $n$ carbones ($\\text{C}_n\\text{H}_{2n+1}\\text{NO}_2$) ?",
+      "options": ["$14n + 17$", "$14n + 32$", "$14n + 47$", "$14n + 18$"],
       "correctIndex": 2,
-      "explanation": "La liaison peptidique est un groupe amide résultant de l'union d'un acide et d'une amine."
+      "explanation": "$12n + (2n + 1) + 14 + 32 = 14n + 47$."
     },
     {
-      "question": "Que libère la condensation de deux acides alpha-aminés pour former un dipeptide ?",
-      "options": [
-        "Une molécule de dihydrogène",
-        "Une molécule d'eau",
-        "Une molécule de dioxyde de carbone",
-        "Une molécule d'ammoniac"
-      ],
+      "question": "À $\\text{pH} = 1$ (milieu très acide), quelle forme de l’acide $\\alpha$-aminé prédomine ?",
+      "options": ["L’anion $A^-$", "L’amphion $A^\\pm$", "Le cation $A^+$", "La molécule neutre"],
+      "correctIndex": 2,
+      "explanation": "À $\\text{pH} < \\text{p}K_{a1} \\approx 2,3$, le cation $\\text{R—CH(NH}_3^+\\text{)—COOH}$ prédomine."
+    },
+    {
+      "question": "Que produit la décarboxylation d’un acide $\\alpha$-aminé ?",
+      "options": ["Un alcool $+ \\text{CO}_2$", "Une amine primaire $+ \\text{CO}_2$", "Un ester $+ \\text{H}_2\\text{O}$", "Un aldéhyde"],
       "correctIndex": 1,
-      "explanation": "La réaction de condensation élimine une molécule d'eau $\\text{H}_2\\text{O}$."
+      "explanation": "$\\text{R—CH(NH}_2\\text{)—COOH} \\to \\text{R—CH}_2\\text{—NH}_2 + \\text{CO}_2\\uparrow$."
+    },
+    {
+      "question": "De quelle série (D ou L) sont presque tous les acides $\\alpha$-aminés des protéines naturelles ?",
+      "options": ["Série D", "Série L", "Mélange racémique", "Aucune"],
+      "correctIndex": 1,
+      "explanation": "La nature utilise quasi exclusivement des acides $\\alpha$-aminés de configuration L."
     }
   ],
   "fiche_memo": [
-    "Un acide alpha-aminé possède un groupe $-\\text{COOH}$ et un groupe $-\\text{NH}_2$ sur le même carbone.",
-    "À pH intermédiaire, l'acide aminé existe sous forme d'amphion (zwitterion) de charge globale nulle.",
-    "Le carbone alpha (sauf pour la glycine) est un centre chiral (asymétrique).",
-    "La configuration L des acides aminés naturels se repère en Fischer avec le $-\\text{NH}_2$ à gauche.",
-    "La liaison peptidique de formule $-\\text{CO}-\\text{NH}-$ relie deux acides aminés.",
-    "Le blocage des fonctions chimiques est nécessaire pour réaliser une synthèse peptidique orientée."
+    "Acide $\\alpha$-aminé : $\\text{R—CH(NH}_2\\text{)—COOH}$ ($\\text{C}_n\\text{H}_{2n+1}\\text{NO}_2$, $M = 14n + 47$). Glycine ($\\text{R} = \\text{H}$) = seul achiral.",
+    "Chiralité : $1\\;\\text{C}^* \\implies 2$ énantiomères optiquement actifs ; mélange $50/50 =$ racémique (inactif).",
+    "Fischer ($\\text{—COOH}$ en haut, $\\text{R}$ en bas) : $\\text{—NH}_2$ à gauche $\\to$ L ; à droite $\\to$ D.",
+    "3 formes : Cation $A^+$ ($< \\text{p}K_{a1}$) $\\rightleftharpoons$ Amphion $A^\\pm$ ($\\text{R—CH(NH}_3^+\\text{)—COO}^-$) $\\rightleftharpoons$ Anion $A^-$ ($> \\text{p}K_{a2}$).",
+    "Point isoélectrique : $\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$.",
+    "Dipeptide $A_1\\text{—}A_2$ : liaison peptidique $\\text{—CO—NH—}$ ($+ \\text{H}_2\\text{O}$). Synthèse sélective : bloquer $\\text{NH}_2(A_1)$ et $\\text{COOH}(A_2)$, activer $\\text{COOH}(A_1)$, coupler, débloquer."
   ],
   "lexique": [
-    {
-      "terme": "Acide alpha-aminé",
-      "definition": "Composé organique portant un groupe amine et un groupe carboxyle sur le même atome de carbone."
-    },
-    {
-      "terme": "Amphion",
-      "definition": "Ion dipolaire possédant à la fois des charges positives et négatives et une charge globale nulle."
-    },
-    {
-      "terme": "Carbone asymétrique",
-      "definition": "Atome de carbone lié à quatre groupements chimiques tous différents."
-    },
-    {
-      "terme": "Énantiomère",
-      "definition": "Stéréoisomère image d'un autre dans un miroir plan et non superposable à celui-ci."
-    },
-    {
-      "terme": "Liaison peptidique",
-      "definition": "Liaison amide formée par condensation entre un groupe carboxyle et un groupe amine."
-    },
-    {
-      "terme": "Point isoélectrique",
-      "definition": "Valeur du pH pour laquelle la charge électrique globale de l'acide aminé est nulle."
-    }
+    { "terme": "Amphion (zwitterion)", "definition": "Ion dipolaire globalement neutre $\\text{R—CH(NH}_3^+\\text{)—COO}^-$ prédominant autour de $\\text{pH}_i$." },
+    { "terme": "Point isoélectrique $\\text{pH}_i$", "definition": "Valeur $\\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$ où la forme amphion est maximale." },
+    { "terme": "Énantiomères", "definition": "Deux stéréoisomères images l’un de l’autre dans un miroir et non superposables." },
+    { "terme": "Mélange racémique", "definition": "Mélange équimolaire de deux énantiomères, optiquement inactif." },
+    { "terme": "Projection de Fischer", "definition": "Représentation plane normalisée permettant d’attribuer les configurations D (droite) et L (gauche)." },
+    { "terme": "Liaison peptidique", "definition": "Liaison amide $\\text{—CO—NH—}$ reliant deux résidus d’acides aminés dans un peptide ou une protéine." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Chimie organique",
-  "resume_court": "Étude des acides alpha-aminés, de leur structure ionique, de leur chiralité et de la formation des liaisons peptidiques."
+  "flashcards": [
+    { "tag": "Fischer", "front": "Comment distinguer la configuration D de la configuration L en projection de Fischer ?", "back": "Chaîne verticale avec $\\text{—COOH}$ en haut : $\\text{—NH}_2$ à GAUCHE $\\to$ L ; $\\text{—NH}_2$ à DROITE $\\to$ D." },
+    { "tag": "Achiral", "front": "Pourquoi la glycine est-elle le seul acide $\\alpha$-aminé naturel achiral ?", "back": "Parce que son carbone $\\alpha$ porte deux atomes $\\text{H}$ identiques (aucun carbone asymétrique)." },
+    { "tag": "Amphion", "front": "Quelles sont les $3$ formes d’un acide $\\alpha$-aminé en solution selon le $\\text{pH}$ ?", "back": "Cation $A^+$ ($< \\text{p}K_{a1}$), Amphion $A^\\pm$ (entre $\\text{p}K_{a1}$ et $\\text{p}K_{a2}$), Anion $A^-$ ($> \\text{p}K_{a2}$)." },
+    { "tag": "pHi", "front": "Comment calculer le point isoélectrique $\\text{pH}_i$ ?", "back": "$\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$." },
+    { "tag": "Synthèse sélective", "front": "Quelles sont les $4$ étapes pour synthétiser uniquement $\\text{Ala—Gly}$ ?", "back": "1) Bloquer $\\text{NH}_2$(Ala) et $\\text{COOH}$(Gly) ; 2) Activer $\\text{COOH}$(Ala) ; 3) Coupler ; 4) Débloquer." },
+    { "tag": "Masse molaire", "front": "Que vaut la masse molaire du dipeptide $A_1\\text{—}A_2$ ?", "back": "$M(A_1) + M(A_2) - 18\\text{ g}\\cdot\\text{mol}^{-1}$ (perte d’une molécule d’eau $\\text{H}_2\\text{O}$)." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

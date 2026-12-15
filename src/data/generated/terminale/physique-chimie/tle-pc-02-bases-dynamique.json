@@ -1,90 +1,191 @@
 {
   "id": "tle-pc-02-bases-dynamique",
   "niveau": "terminale",
-  "serie": "S1-S2",
+  "serie": "S1 / S2",
   "matiere": "physique-chimie",
+  "partie": "Partie 1 : Mécanique",
   "numero_chapitre": 2,
   "titre_chapitre": "Bases de la dynamique : lois de Newton",
+  "resume_court": "Quantité de mouvement $\\vec{p} = m\\vec{v}$, référentiels galiléens, les trois lois de Newton (principe d’inertie, théorème du centre d’inertie $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$, principe des actions réciproques), méthode universelle de résolution et théorème de l’énergie cinétique (TEC).",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Énoncer les trois lois de Newton et identifier le domaine de validité d'un référentiel galiléen.",
-    "Appliquer le théorème du centre d'inertie pour trouver l'accélération ou une force inconnue.",
-    "Utiliser le théorème de l'énergie cinétique dans un problème mécanique."
+    "Définir le vecteur quantité de mouvement $\\vec{p} = m\\vec{v}$ d’un système et identifier les référentiels galiléens usuels.",
+    "Énoncer et appliquer les trois lois de Newton, en particulier le théorème du centre d’inertie (TCI) $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$.",
+    "Appliquer la démarche méthodologique rigoureuse en dynamique (système, référentiel galiléen, bilan des forces, projection sur les axes).",
+    "Utiliser le théorème de l’énergie cinétique (TEC) et la conservation de l’énergie mécanique pour calculer une vitesse ou une force de frottement."
   ],
   "prerequis": [
-    "Notions de cinématique du point matériel (vecteur position, vecteur vitesse, vecteur accélération).",
-    "Représentation des forces usuelles (poids, réaction du support, tension, forces de frottement).",
-    "Calcul vectoriel de base dans un repère cartésien."
+    "Cinématique du point : $\\vec{v}$ et $\\vec{a}$ en repères cartésien et de Frenet (Chapitre 1).",
+    "Travail d’une force constante ($W_{AB}(\\vec{F}) = \\vec{F} \\cdot \\overrightarrow{AB}$) et énergie cinétique $E_c = \\frac{1}{2}mv^2$ (Première S).",
+    "Projection orthogonale d’un vecteur sur des axes perpendiculaires."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si la somme des forces extérieures appliquées à un solide est nulle, son centre d’inertie $G$ :",
+      "options": ["Est forcément immobile", "Est au repos ou en mouvement rectiligne uniforme", "Décrit un cercle uniforme", "Accélère uniformément"],
+      "correctIndex": 1,
+      "explanation": "C’est la 1re loi de Newton (principe d’inertie) : $\\vec{v}_G = \\overrightarrow{\\text{cste}}$ (repos ou MRU)."
+    },
+    {
+      "question": "Quelle est l’unité SI de la quantité de mouvement $p = mv$ ?",
+      "options": ["$\\text{J}$", "$\\text{N}$", "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$"],
+      "correctIndex": 2,
+      "explanation": "Masse ($\\text{kg}$) $\\times$ vitesse ($\\text{m}\\cdot\\text{s}^{-1}$) $= \\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
+    },
+    {
+      "question": "Si une force $\\vec{R}_N$ est perpendiculaire à la trajectoire en tout point, que vaut son travail $W_{AB}(\\vec{R}_N)$ ?",
+      "options": ["$R_N \\cdot AB$", "$-R_N \\cdot AB$", "$0\\text{ J}$", "$\\frac{1}{2}mv^2$"],
+      "correctIndex": 2,
+      "explanation": "Une force toujours orthogonale au déplacement ne travaille pas : $W_{AB}(\\vec{R}_N) = 0\\text{ J}$."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Référentiels galiléens et cinématique vectorielle",
-      "explication_complete": [
-        "L'étude du mouvement d'un système matériel nécessite le choix préalable d'un solide de référence auquel est attaché un repère d'espace et une échelle de temps : c'est le référentiel. Cependant, les lois fondamentales de la dynamique ne s'appliquent pas de manière universelle dans n'importe quel référentiel.",
-        "Un référentiel galiléen (ou inertiel) est un référentiel dans lequel le principe d'inertie (première loi de Newton) est vérifié. En pratique, pour les expériences menées à la surface de la Terre, on utilise des référentiels approchés que sont le référentiel terrestre (lié à la Terre, supposé galiléen pour des durées d'expériences courtes devant la période de rotation terrestre), le référentiel géocentrique (centre au centre de la Terre et axes orientés vers des étoiles fixes, utilisé pour les satellites) et le référentiel héliocentrique (centre au centre du Soleil, utilisé pour les mouvements des planètes)."
+      "titre": "1. Quantité de mouvement et référentiels galiléens",
+      "introduction": [
+        "La dynamique relie le mouvement d’un système matériel (son accélération) aux interactions mécaniques (forces) qu’il subit de la part du milieu extérieur."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Référentiel galiléen",
-          "contenu": "Un référentiel est dit galiléen si tout corps sur lequel aucune force ne s'exerce (ou sur lequel la somme vectorielle des forces est nulle) y poursuit un mouvement rectiligne uniforme ou reste au repos."
+          "numero": "1.1",
+          "titre": "Centre d’inertie $G$ et vecteur quantité de mouvement $\\vec{p}$",
+          "contenu": [
+            "Tout système matériel de masse totale $M = \\sum m_i$ possède un point privilégié appelé centre d’inertie $G$ (barycentre des masses). La quantité de mouvement totale du système est $\\vec{p} = M\\vec{v}_G$ (en $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$).",
+            "Pour un système isolé ou pseudo-isolé ($\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$), le vecteur quantité de mouvement se CONSERVE : $\\vec{p} = \\overrightarrow{\\text{cste}}$ (fondamental dans les chocs et explosions)."
+          ],
+          "formules": [
+            "\\vec{p} = m\\vec{v}_G, \\qquad \\text{Système isolé} \\implies \\vec{p}_{\\text{avant}} = \\vec{p}_{\\text{après}}"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Choix du référentiel",
-          "contenu": "Le référentiel terrestre ne peut être considéré comme rigoureusement galiléen que si la durée du phénomène étudié est très inférieure à 24 heures. Pour l'étude du mouvement de la Lune ou d'un satellite géostationnaire, le référentiel terrestre doit impérativement être abandonné au profit du référentiel géocentrique."
+          "numero": "1.2",
+          "titre": "Les trois référentiels galiléens usuels",
+          "contenu": [
+            "Les lois de Newton ne sont valables que dans un RÉFÉRENTIEL GALILÉEN (où le principe d’inertie est vérifié). Tout référentiel en translation rectiligne uniforme par rapport à un référentiel galiléen est lui-même galiléen."
+          ],
+          "tableau": {
+            "headers": ["Référentiel", "Origine et axes", "Domaine de validité galiléenne"],
+            "rows": [
+              ["Héliocentrique (Copernic)", "Centre du Soleil + 3 étoiles fixes", "Mouvement des planètes et sondes spatiales"],
+              ["Géocentrique", "Centre de la Terre + 3 étoiles fixes", "Mouvement des satellites terrestres et de la Lune"],
+              ["Terrestre (laboratoire)", "Lié à la surface de la Terre", "Expériences brèves (quelques secondes/minutes) sur Terre"]
+            ]
+          }
         }
-      ],
-      "formules": [
-        "\\sum \\vec{F}_{ext} = \\vec{0} \\iff \\vec{v} = \\text{constante}"
       ]
     },
     {
       "titre": "2. Les trois lois de Newton",
-      "explication_complete": [
-        "Établies par Sir Isaac Newton en 1687 dans ses *Philosophiae Naturalis Principia Mathematica*, les lois de la dynamique constituent le socle de la mécanique classique. La première loi, ou principe d'inertie, pose les bases de l'existence des référentiels galiléens en affirmant qu'en l'absence de forces extérieures, un système conserve sa vitesse.",
-        "La deuxième loi de Newton, ou principe fondamental de la dynamique (PFD), quantifie l'effet d'une force sur un corps. Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système ponctuel de masse $m$ est égale au produit de sa masse par le vecteur accélération de son centre d'inertie.",
-        "La troisième loi de Newton, ou principe des actions réciproques, énonce que lorsque deux corps A et B interagissent, la force $\\vec{F}_{A/B}$ exercée par A sur B et la force $\\vec{F}_{B/A}$ exercée par B sur A sont opposées, c'est-à-dire qu'elles ont même droite d'action, même intensité et des sens contraires."
+      "introduction": [
+        "Énoncées par Isaac Newton en 1687, ces trois lois fondent toute la mécanique classique."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Deuxième loi de Newton (PFD)",
-          "contenu": "Dans un référentiel galiléen, la somme vectorielle des forces extérieures s'exerçant sur un système matériel ponctuel de masse constante $m$ est proportionnelle à l'accélération $\\vec{a}_G$ de son centre d'inertie G : $$\\sum \\vec{F}_{ext} = m \\vec{a}_G$$"
+          "numero": "2.1",
+          "titre": "1re loi (Inertie), 2e loi (TCI) et 3e loi (Actions réciproques)",
+          "contenu": [
+            "- 1re loi (Principe d’inertie) : dans un référentiel galiléen, si la somme vectorielle des forces extérieures est nulle ($\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$), alors le centre d’inertie $G$ est immobile ou en mouvement rectiligne uniforme ($\\vec{v}_G = \\overrightarrow{\\text{cste}}$).",
+            "- 2e loi (Relation fondamentale de la dynamique / TCI) : dans un référentiel galiléen, la dérivée par rapport au temps de la quantité de mouvement est égale à la somme des forces extérieures : $\\sum \\vec{F}_{\\text{ext}} = \\frac{d\\vec{p}}{dt}$. Pour un système de masse $m$ constante, c’est le Théorème du Centre d’Inertie : $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$.",
+            "- 3e loi (Actions réciproques) : si un corps $A$ exerce une force $\\vec{F}_{A/B}$ sur un corps $B$, alors $B$ exerce simultanément sur $A$ une force $\\vec{F}_{B/A} = -\\vec{F}_{A/B}$ (même droite d’action, même norme, sens opposés)."
+          ],
+          "formules": [
+            "\\sum \\vec{F}_{\\text{ext}} = \\frac{d\\vec{p}}{dt} = m\\vec{a}_G \\quad (m = \\text{cste}), \\qquad \\vec{F}_{A/B} = -\\vec{F}_{B/A}"
+          ]
         },
         {
-          "type": "REGLE",
-          "titre": "Troisième loi de Newton",
-          "contenu": "Quels que soient les corps A et B en interaction, la force d'interaction $\\vec{F}_{A/B}$ et la force d'interaction $\\vec{F}_{B/A}$ sont liées par la relation vectorielle : $$\\vec{F}_{A/B} = - \\vec{F}_{B/A}$$"
+          "numero": "2.2",
+          "titre": "Démarche obligatoire en 5 étapes pour tout exercice de dynamique",
+          "contenu": [
+            "Au Baccalauréat S1/S2, la rédaction est notée avec une grande rigueur : chaque étape manquante coûte des points !"
+          ],
+          "methode": {
+            "titre": "Les 5 étapes incontournables du TCI au BAC",
+            "etapes": [
+              "Définir précisément le SYSTÈME étudié (ex. « le solide $S$ de masse $m$ »).",
+              "Préciser le RÉFÉRENTIEL choisi (ex. « référentiel terrestre supposé galiléen »).",
+              "Faire le BILAN DES FORCES EXTÉRIEURES (les nommer et les représenter clairement sur un schéma !).",
+              "Écrire la relation vectorielle du TCI : $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$.",
+              "PROJETER cette relation vectorielle sur les axes d’un repère adapté (cartésien ou Frenet) en faisant très attention aux signes et aux angles ($\\cos\\alpha, \\sin\\alpha$)."
+            ]
+          }
         }
-      ],
-      "formules": [
-        "\\sum \\vec{F}_{ext} = m \\vec{a}_G",
-        "\\vec{F}_{A/B} = - \\vec{F}_{B/A}"
       ]
     },
     {
-      "titre": "3. Théorème du centre d'inertie et théorème de l'énergie cinétique",
-      "explication_complete": [
-        "Le théorème du centre d'inertie (TCI) est l'exploitation directe de la deuxième loi de Newton. En projetant la relation vectorielle $\\sum \\vec{F}_{ext} = m \\vec{a}_G$ dans un système d'axes cartésiens du repère d'étude, on obtient un système d'équations scalaires permettant de déterminer les composantes de l'accélération, puis par intégration temporelle, les équations horaires du mouvement.",
-        "Une autre approche puissante en dynamique est l'utilisation des méthodes énergétiques, notamment le théorème de l'énergie cinétique (TEC). Ce théorème relie la variation de l'énergie cinétique d'un système entre deux instants au travail des forces extérieures et intérieures qui s'exercent sur lui au cours du déplacement."
+      "titre": "3. Bilan des forces usuelles et réactions de contact",
+      "introduction": [
+        "Bien identifier et décomposer les forces extérieures est la clé pour éviter toute erreur de projection."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Application du TCI pour trouver une accélération ou une force",
-          "contenu": "1. Définir le système étudié et choisir un référentiel galiléen adapté.\n2. Faire le bilan rigoureux de toutes les forces extérieures s'exerçant sur le système.\n3. Appliquer la deuxième loi de Newton en écrivant la somme vectorielle des forces.\n4. Projeter cette relation vectorielle sur les axes du repère (souvent un axe tangentiel et un axe normal, ou un repère cartésien).\n5. Exploiter les équations scalaires obtenues pour isoler l'inconnue."
+          "numero": "3.1",
+          "titre": "Poids, réaction du support (avec frottements) et tension d’un fil",
+          "contenu": [
+            "- Poids : $\\vec{P} = m\\vec{g}$, vertical dirigé vers le bas ($g \\approx 9,8\\text{ m}\\cdot\\text{s}^{-2}$ au Sénégal).",
+            "- Réaction du support $\\vec{R} = \\vec{R}_N + \\vec{f}$ : composante normale $\\vec{R}_N$ perpendiculaire au support (empêche l’enfoncement) et force de frottement $\\vec{f}$ tangente au support, toujours OPPOSÉE au sens du mouvement ($f = 0$ si le contact est sans frottement).",
+            "- Tension d’un fil tendu $\\vec{T}$ : dirigée suivant le fil, du solide vers le point d’attache."
+          ],
+          "formules": [
+            "\\vec{P} = m\\vec{g}, \\qquad \\vec{R} = \\vec{R}_N + \\vec{f}, \\qquad R = \\sqrt{R_N^2 + f^2}"
+          ]
         },
         {
-          "type": "REGLE",
-          "titre": "Théorème de l'énergie cinétique",
-          "contenu": "Dans un référentiel galiléen, la variation de l'énergie cinétique $\\Delta E_c$ d'un système entre une position initiale (A) et une position finale (B) est égale à la somme des travaux de toutes les forces extérieures s'exerçant sur le système au cours de ce déplacement : $$\\Delta E_c = E_{c,B} - E_{c,A} = \\sum W_{AB}(\\vec{F}_{ext})$$"
+          "numero": "3.2",
+          "titre": "Exemple résolu : traction d’une caisse avec frottements",
+          "contenu": [
+            "Appliquons la démarche complète en 5 étapes sur un solide tiré sur un sol horizontal."
+          ],
+          "exemple_resolu": {
+            "titre": "Solide tiré sur un plan horizontal avec frottements",
+            "enonce": "On tire une caisse de masse $m = 20\\text{ kg}$ sur un sol horizontal par une force constante $F = 100\\text{ N}$ faisant un angle $\\alpha = 30^\\circ$ au-dessus de l’horizontale. La force de frottement vaut $f = 26,6\\text{ N}$ ($g = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer l’accélération $a$ et la réaction normale $R_N$.",
+            "etapes": [
+              "Système : caisse ($m = 20\\text{ kg}$). Référentiel : terrestre supposé galiléen.",
+              "Forces extérieures : $\\vec{P}$, $\\vec{R}_N$, $\\vec{f}$ et $\\vec{F}$. TCI : $\\vec{P} + \\vec{R}_N + \\vec{f} + \\vec{F} = m\\vec{a}$.",
+              "Projection sur $(Ox)$ (sens du mouvement) : $F\\cos\\alpha - f = ma \\implies a = \\frac{100\\cos 30^\\circ - 26,6}{20} \\approx \\frac{86,6 - 26,6}{20} = 3,0\\text{ m}\\cdot\\text{s}^{-2}$.",
+              "Projection sur $(Oy)$ (vertical ascendant, $a_y = 0$) : $R_N + F\\sin\\alpha - mg = 0 \\implies R_N = mg - F\\sin\\alpha = 20(9,8) - 100(0,5) = 196 - 50 = 146\\text{ N}$."
+            ],
+            "verification": "$R_N = 146\\text{ N} > 0$ : la caisse reste bien en contact avec le sol."
+          }
         }
+      ]
+    },
+    {
+      "titre": "4. Approche énergétique : TEC et énergie mécanique",
+      "introduction": [
+        "Lorsqu’on cherche une vitesse à une position donnée ou l’intensité d’une force de frottement sans avoir besoin du temps $t$, le Théorème de l’Énergie Cinétique (TEC) est souvent plus rapide que le TCI !"
       ],
-      "formules": [
-        "E_c = \\frac{1}{2} m v^2",
-        "W_{AB}(\\vec{F}) = \\int_{A}^{B} \\vec{F} \\cdot d\\vec{l}",
-        "W_{AB}(\\vec{P}) = m g (z_A - z_B)"
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Théorème de l’énergie cinétique (TEC) et démonstration",
+          "contenu": [
+            "Dans un référentiel galiléen, la variation de l’énergie cinétique d’un solide entre deux positions $A$ et $B$ est égale à la somme des travaux de TOUTES les forces extérieures agissant sur lui entre $A$ et $B$ : $\\Delta E_c = E_c(B) - E_c(A) = \\sum W_{AB}(\\vec{F}_{\\text{ext}})$."
+          ],
+          "formules": [
+            "\\frac{1}{2}mv_B^2 - \\frac{1}{2}mv_A^2 = \\sum W_{AB}(\\vec{F}_{\\text{ext}})",
+            "W_{AB}(\\vec{P}) = mg(z_A - z_B), \\qquad W_{AB}(\\vec{f}) = -f \\cdot AB"
+          ],
+          "demonstration": {
+            "titre": "Démonstration du TEC à partir du TCI (cas d’une translation)",
+            "etapes": [
+              "Partons du TCI : $\\sum \\vec{F}_{\\text{ext}} = m\\frac{d\\vec{v}}{dt}$.",
+              "Effectuons le produit scalaire par le déplacement élémentaire $d\\overrightarrow{OM} = \\vec{v}\\,dt$ : $\\sum \\vec{F}_{\\text{ext}} \\cdot d\\overrightarrow{OM} = m\\vec{v} \\cdot d\\vec{v} = d\\left(\\frac{1}{2}mv^2\\right) = dE_c$.",
+              "En intégrant entre l’état initial $A$ et l’état final $B$ : $\\int_A^B dE_c = \\sum \\int_A^B \\vec{F}_{\\text{ext}} \\cdot d\\overrightarrow{OM}$."
+            ],
+            "conclusion": "On obtient exactement $E_c(B) - E_c(A) = \\sum W_{AB}(\\vec{F}_{\\text{ext}})$."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Variation et conservation de l’énergie mécanique $E_m$",
+          "contenu": [
+            "L’énergie mécanique vaut $E_m = E_c + E_{pp}$ (avec $E_{pp} = mgz$ sur un axe vertical ascendant). Sa variation entre $A$ et $B$ est égale au travail des forces NON CONSERVATIVES (essentiellement les frottements $\\vec{f}$) : $\\Delta E_m = W_{AB}(\\vec{f}) = -f \\cdot d \\le 0$.",
+            "En l’absence de frottements ($W(\\vec{F}_{\\text{nc}}) = 0$), l’énergie mécanique se CONSERVE : $E_m(A) = E_m(B)$."
+          ],
+          "formules": [
+            "E_m = \\frac{1}{2}mv^2 + mgz, \\qquad \\Delta E_m = E_m(B) - E_m(A) = W_{AB}(\\vec{F}_{\\text{non conserv.}})"
+          ]
+        }
       ]
     }
   ],
@@ -92,176 +193,173 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Chute libre verticale d'une bille à Dakar",
-      "enonce": "On laisse tomber sans vitesse initiale une bille d'acier de masse $m = 100 \\text{ g}$ depuis le sommet de la canopée d'un parc à Dakar. On néglige les forces de frottement de l'air. On prend $g = 9{,}8 \\text{ m/s}^2$. Déterminer l'accélération de la bille, son expression de la vitesse à l'instant $t$ et la vitesse atteinte après une chute de hauteur $h = 5{,}0 \\text{ m}$.",
+      "titre": "Choc mou et conservation de la quantité de mouvement",
+      "enonce": "Un chariot $A$ de masse $m_1 = 2\\text{ kg}$ roulant à $v_1 = 3\\text{ m}\\cdot\\text{s}^{-1}$ heurte sur un rail sans frottement un chariot $B$ immobile de masse $m_2 = 4\\text{ kg}$. Après le choc, ils restent accrochés. Calculer leur vitesse commune $V$.",
       "corrige_etapes": [
-        "1. Choix du référentiel : Le référentiel terrestre est supposé galiléen pour la durée de l'expérience.",
-        "2. Système étudié : La bille d'acier de masse $m$.",
-        "3. Bilan des forces : La bille est soumise à son poids $\\vec{P} = m\\vec{g}$ (les frottements de l'air étant négligés).",
-        "4. Application de la 2ème loi de Newton : $\\sum \\vec{F}_{ext} = \\vec{P} = m\\vec{a}_G \\implies m\\vec{g} = m\\vec{a}_G \\implies \\vec{a}_G = \\vec{g}$.",
-        "5. Projection sur un axe vertical Ox orienté vers le bas : $a_x = g$.",
-        "6. Vitesse : Comme $a_x = \\frac{dv_x}{dt} = g$ et $v_x(0) = 0$, on obtient $v_x(t) = gt$.",
-        "7. Vitesse pour $h = 5{,}0 \\text{ m}$ par le TEC ou cinématique : $v^2 - 0 = 2gh \\implies v = \\sqrt{2 \\times 9{,}8 \\times 5{,}0} = 9{,}9 \\text{ m/s}$."
+        "Le système $\\{A + B\\}$ est pseudo-isolé horizontalement : $\\vec{p}_{\\text{avant}} = \\vec{p}_{\\text{après}}$.",
+        "En projection sur l’axe du mouvement : $m_1 v_1 + 0 = (m_1 + m_2)V \\implies V = \\frac{2 \\times 3}{2 + 4} = 1\\text{ m}\\cdot\\text{s}^{-1}$."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Caisse de marchandises sur un plan incliné à l'port de Thiès",
-      "enonce": "Une caisse de masse $m = 50 \\text{ kg}$ glisse le long d'un plan incliné d'un angle $\\alpha = 30^{\\circ}$ par rapport à l'horizontale. Le plan est supposé parfaitement lisse (sans frottement). Calculer l'accélération de la caisse et la norme de la force de réaction exercée par le plan.",
+      "titre": "Machine d’Atwood (deux masses reliées par un fil)",
+      "enonce": "Deux masses $m_1 = 3\\text{ kg}$ et $m_2 = 5\\text{ kg}$ sont suspendues aux extrémités d’un fil inextensible de masse négligeable passant sur une poulie idéale ($g = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer l’accélération $a$ et la tension $T$ du fil.",
       "corrige_etapes": [
-        "1. Référentiel terrestre galiléen.",
-        "2. Système : la caisse de masse $m$.",
-        "3. Forces : Poids $\\vec{P}$ et réaction normale du plan $\\vec{R}$ (pas de frottement).",
-        "4. PFD : $\\vec{P} + \\vec{R} = m\\vec{a}$.",
-        "5. Projection sur l'axe Ox dirigé vers le bas de la pente : $P \\sin(\\alpha) = m a \\implies mg \\sin(\\alpha) = m a \\implies a = g \\sin(\\alpha)$.",
-        "6. Application numérique : $a = 9{,}8 \\times \\sin(30^{\\circ}) = 4{,}9 \\text{ m/s}^2$.",
-        "7. Projection sur l'axe Oy perpendiculaire au plan : $R - P \\cos(\\alpha) = 0 \\implies R = mg \\cos(\\alpha) = 50 \\times 9{,}8 \\times \\cos(30^{\\circ}) = 424{,}35 \\text{ N}$."
+        "$m_2 > m_1$ : $m_2$ descend et $m_1$ monte avec la même accélération $a$.",
+        "TCI sur $m_1$ (vers le haut) : $T - m_1 g = m_1 a$. TCI sur $m_2$ (vers le bas) : $m_2 g - T = m_2 a$.",
+        "Par addition : $(m_2 - m_1)g = (m_1 + m_2)a \\implies a = \\frac{5 - 3}{5 + 3} \\times 9,8 = 2,45\\text{ m}\\cdot\\text{s}^{-2}$.",
+        "Tension : $T = m_1(g + a) = 3(9,8 + 2,45) = 36,75\\text{ N}$."
       ],
       "necessite_schema": true,
-      "description_schema": "Schéma représentant un plan incliné d'un angle alpha, une caisse dessus, avec les vecteurs Poids vertical vers le bas, Réaction perpendiculaire au plan, et les axes Ox et Oy."
+      "description_schema": "Poulie fixe avec deux masses m1 et m2 suspendues, poids P1, P2 et tensions T1, T2."
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Véhicule transportant des arachides sur une route de Saint-Louis",
-      "enonce": "Un camion vide de masse totale $M = 2000 \\text{ kg}$ roule sur une route horizontale rectiligne à Saint-Louis à la vitesse constante de $72 \\text{ km/h}$. Le conducteur freine brusquement, entraînant une force de freinage constante de valeur $F = 6000 \\text{ N}$. Déterminer la distance de freinage parcourue par le camion avant son arrêt complet.",
+      "type": "Application",
+      "titre": "Calcul d’une vitesse par le TEC sur piste courbe sans frottement",
+      "enonce": "Une bille de masse $m = 50\\text{ g}$ est lâchée sans vitesse initiale du sommet $A$ d’une piste circulaire de rayon $r = 0,8\\text{ m}$ ($z_A = 0,8\\text{ m}$, $z_B = 0$) sans frottement ($g = 10\\text{ m}\\cdot\\text{s}^{-2}$). Calculer sa vitesse $v_B$ au point le plus bas $B$.",
       "corrige_etapes": [
-        "1. Conversion de la vitesse initiale : $v_0 = 72 \\text{ km/h} = \\frac{72}{3{,}6} = 20 \\text{ m/s}$.",
-        "2. Système : Le camion. Référentiel terrestre galiléen.",
-        "3. Forces exercées : Poids $\\vec{P}$, réaction normale $\\vec{R}$, et force de freinage $\\vec{f}$ (opposée au mouvement).",
-        "4. Application du théorème de l'énergie cinétique entre l'instant du freinage (A) et l'arrêt (B) : $\\Delta E_c = E_{c,B} - E_{c,A} = \\sum W_{AB}(\\vec{F})$.",
-        "5. Calculs des travaux : $W_{AB}(\\vec{P}) = 0$, $W_{AB}(\\vec{R}) = 0$, et $W_{AB}(\\vec{f}) = -f \\times d$, où $d$ est la distance de freinage.",
-        "6. Équation énergétique : $0 - \\frac{1}{2} M v_0^2 = -f \\times d$.",
-        "7. Isolation de $d$ : $d = \\frac{M v_0^2}{2f} = \\frac{2000 \\times (20)^2}{2 \\times 6000} = \\frac{800000}{12000} = 66{,}67 \\text{ m}$."
+        "TEC entre $A$ et $B$ : $\\frac{1}{2}mv_B^2 - 0 = W_{AB}(\\vec{P}) + W_{AB}(\\vec{R}_N) = mgr + 0$.",
+        "$v_B = \\sqrt{2gr} = \\sqrt{2 \\times 10 \\times 0,8} = \\sqrt{16} = 4\\text{ m}\\cdot\\text{s}^{-1}$ (indépendant de $m$ !)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Mouvement sur piste circulaire et raccordement rectiligne",
-      "enonce": "Un mobile autoporteur assimilé à un point matériel de masse $m = 200 \\text{ g}$ aborde une portion rectiligne horizontale avec une vitesse $v_A = 4{,}0 \\text{ m/s}$. Il aborde ensuite une portion de piste circulaire de rayon $R = 1{,}5 \\text{ m}$ dans un plan vertical. En utilisant le théorème de l'énergie cinétique, calculer la vitesse du mobile au sommet S de la trajectoire circulaire située à une hauteur $h = 0{,}8 \\text{ m}$ au-dessus du point d'entrée A.",
+      "type": "Approfondissement",
+      "titre": "Réaction au point le plus bas d’une piste circulaire",
+      "enonce": "Pour la bille de l’exercice 3 ($m = 0,05\\text{ kg}$, $r = 0,8\\text{ m}$, $v_B = 4\\text{ m}\\cdot\\text{s}^{-1}$, $g = 10\\text{ m}\\cdot\\text{s}^{-2}$), calculer l’intensité de la réaction normale $R_N$ de la piste au point le plus bas $B$.",
       "corrige_etapes": [
-        "1. Système : le mobile autoporteur. Référentiel terrestre galiléen.",
-        "2. Bilan des forces entre A et S : Le poids $\\vec{P}$ et la réaction de la piste $\\vec{R}$.",
-        "3. Remarque importante : La force de réaction de la piste $\\vec{R}$ est à tout instant perpendiculaire au déplacement (frottements négligés), son travail est donc nul : $W_{AS}(\\vec{R}) = 0$.",
-        "4. Application du théorème de l'énergie cinétique entre A et S : $\\frac{1}{2} m v_S^2 - \\frac{1}{2} m v_A^2 = W_{AS}(\\vec{P}) + W_{AS}(\\vec{R})$.",
-        "5. Expression du travail du poids : $W_{AS}(\\vec{P}) = -mg(z_S - z_A) = -mgh$.",
-        "6. Simplification par la masse $m$ : $\\frac{1}{2} v_S^2 - \\frac{1}{2} v_A^2 = -gh \\implies v_S^2 = v_A^2 - 2gh$.",
-        "7. Application numérique : $v_S^2 = (4{,}0)^2 - 2 \\times 9{,}8 \\times 0{,}8 = 16 - 15{,}68 = 0{,}32$. Donc $v_S = \\sqrt{0{,}32} \\approx 0{,}57 \\text{ m/s}$."
+        "Au point $B$, le vecteur unitaire normal $\\vec{u}_n$ de Frenet est dirigé vers le HAUT (centre du cercle).",
+        "TCI projeté sur $\\vec{u}_n$ : $R_N - mg = m\\frac{v_B^2}{r} \\implies R_N = m\\left(g + \\frac{v_B^2}{r}\\right)$.",
+        "$R_N = 0,05\\left(10 + \\frac{16}{0,8}\\right) = 0,05(10 + 20) = 1,5\\text{ N}$ (soit $3$ fois le poids $P = 0,5\\text{ N}$ !)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'une piste montrant un point de départ A horizontal et une portion de boucle circulaire menant à un sommet S surélevé de h."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Ascenseur et poids apparent (type BAC S2)",
+      "enonce": "Un élève de masse $m = 60\\text{ kg}$ monte sur un pèse-personne dans un ascenseur ($g = 9,8\\text{ m}\\cdot\\text{s}^{-2}$). Calculer la force normale $R$ exercée par le pèse-personne (poids apparent) lorsque l’ascenseur :\n1) monte à vitesse constante ;\n2) démarre vers le haut avec $a = 2\\text{ m}\\cdot\\text{s}^{-2}$ ;\n3) freine en montant avec $|a| = 2\\text{ m}\\cdot\\text{s}^{-2}$.",
+      "corrige_etapes": [
+        "TCI projeté vers le haut : $R - mg = ma_z \\implies R = m(g + a_z)$.",
+        "1) $a_z = 0 \\implies R = 60 \\times 9,8 = 588\\text{ N}$.",
+        "2) $a_z = +2\\text{ m}\\cdot\\text{s}^{-2} \\implies R = 60(9,8 + 2) = 708\\text{ N}$ (sensation de lourdeur).",
+        "3) $a_z = -2\\text{ m}\\cdot\\text{s}^{-2} \\implies R = 60(9,8 - 2) = 468\\text{ N}$ (sensation de légèreté)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Détermination d’une force de frottement par le TEC (type BAC S1/S2)",
+      "enonce": "Un skieur (ou cycliste) de masse $m = 70\\text{ kg}$ arrive au bas d’une pente à $v_A = 10\\text{ m}\\cdot\\text{s}^{-1}$ et s’arrête sur un tronçon horizontal $AB = 50\\text{ m}$ sous l’effet d’une force de frottement constante $\\vec{f}$. Calculer $f$ par le TEC puis retrouver la décélération $a$ par le TCI.",
+      "corrige_etapes": [
+        "TEC entre $A$ et $B$ ($v_B = 0$) : $0 - \\frac{1}{2}mv_A^2 = -f \\cdot AB \\implies f = \\frac{mv_A^2}{2\\,AB} = \\frac{70 \\times 100}{2 \\times 50} = 70\\text{ N}$.",
+        "TCI projeté sur l’axe du mouvement : $-f = ma \\implies a = -\\frac{f}{m} = -\\frac{70}{70} = -1\\text{ m}\\cdot\\text{s}^{-2}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un référentiel galiléen ?",
-      "options": [
-        "Un référentiel lié au Soleil obligatoirement",
-        "Un référentiel dans lequel le principe d'inertie est vérifié",
-        "Un référentiel en mouvement accéléré par rapport aux étoiles",
-        "Un référentiel où la force de pesanteur est nulle"
-      ],
+      "question": "Quel est l’énoncé vectoriel du théorème du centre d’inertie (masse constante) ?",
+      "options": ["$\\sum \\vec{F}_{\\text{ext}} = m\\vec{v}_G$", "$\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$", "$\\sum \\vec{F}_{\\text{ext}} = \\frac{1}{2}mv_G^2$", "$\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$"],
       "correctIndex": 1,
-      "explanation": "Par définition, un référentiel galiléen est un référentiel dans lequel la première loi de Newton (principe d'inertie) est vérifiée."
+      "explanation": "La 2e loi de Newton (TCI) s’écrit $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$ dans un référentiel galiléen."
     },
     {
-      "question": "Quelle est l'expression mathématique de la deuxième loi de Newton pour un point matériel de masse constante ?",
-      "options": [
-        "\\sum \\vec{F}_{ext} = m \\vec{v}",
-        "\\sum \\vec{F}_{ext} = \\frac{1}{2} m \\vec{a}",
-        "\\sum \\vec{F}_{ext} = m \\vec{a}",
-        "\\sum \\vec{F}_{ext} = \\vec{0}"
-      ],
-      "correctIndex": 2,
-      "explanation": "La relation fondamentale de la dynamique énonce que la somme des forces extérieures est égale au produit de la masse par le vecteur accélération."
-    },
-    {
-      "question": "Que stipule la troisième loi de Newton (principe des actions réciproques) ?",
-      "options": [
-        "Les forces d'action et de réaction ont même sens.",
-        "Les forces d'action et de réaction s'exercent sur le même corps.",
-        "Les forces d'action et de réaction sont opposées : \\vec{F}_{A/B} = -\\vec{F}_{B/A}",
-        "La force d'action est toujours supérieure à la force de réaction."
-      ],
-      "correctIndex": 2,
-      "explanation": "Les forces d'interaction entre deux corps A et B sont égales en norme, colinéaires et de sens opposés."
-    },
-    {
-      "question": "Le théorème de l'énergie cinétique relie la variation d'énergie cinétique à :",
-      "options": [
-        "La somme des travaux des forces extérieures",
-        "La somme des forces exercées uniquement",
-        "La puissance mécanique totale",
-        "L'énergie potentielle du système"
-      ],
-      "correctIndex": 0,
-      "explanation": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux de toutes les forces extérieures appliquées au système."
-    },
-    {
-      "question": "Quel référentiel est le plus adapté pour étudier le mouvement d'un satellite artificiel autour de la Terre ?",
-      "options": [
-        "Le référentiel terrestre",
-        "Le référentiel géocentrique",
-        "Le référentiel héliocentrique",
-        "Le référentiel galactique"
-      ],
+      "question": "Dans quel référentiel étudie-t-on le mouvement d’un satellite autour de la Terre ?",
+      "options": ["Terrestre", "Géocentrique", "Héliocentrique", "De Frenet"],
       "correctIndex": 1,
-      "explanation": "Le référentiel géocentrique, dont l'origine est au centre de la Terre, est idéal pour l'étude des satellites terrestres."
+      "explanation": "Le référentiel géocentrique (centre de la Terre + 3 étoiles fixes) est galiléen pour les satellites terrestres."
     },
     {
-      "question": "Le travail du poids d'un corps de masse m se déplaçant d'une altitude z_A à une altitude z_B est donné par :",
-      "options": [
-        "mg(z_A - z_B)",
-        "mg(z_B - z_A)",
-        "\\frac{1}{2}mg(z_A - z_B)^2",
-        "-mgz_A"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le travail du poids ne dépend que de la différence d'altitude : W = mg(z_A - z_B)."
+      "question": "Que dit la 3e loi de Newton (principe des actions réciproques) ?",
+      "options": ["$\\vec{F}_{A/B} = \\vec{F}_{B/A}$", "$\\vec{F}_{A/B} = -\\vec{F}_{B/A}$", "$\\vec{F}_{A/B} = m\\vec{a}$", "$\\vec{F}_{A/B} = \\vec{0}$"],
+      "correctIndex": 1,
+      "explanation": "Les deux forces d’interaction sont toujours opposées : $\\vec{F}_{A/B} = -\\vec{F}_{B/A}$."
+    },
+    {
+      "question": "Quel est le travail du poids $\\vec{P}$ lors d’une DESCENTE de dénivelé $h = z_A - z_B > 0$ ?",
+      "options": ["$-mgh$", "$+mgh$", "$0$", "$\\frac{1}{2}mgh$"],
+      "correctIndex": 1,
+      "explanation": "En descente, le poids est moteur : $W_{AB}(\\vec{P}) = mg(z_A - z_B) = +mgh > 0$."
+    },
+    {
+      "question": "Une force de frottement constante $f$ sur une distance $L$ effectue un travail :",
+      "options": ["$+fL$", "$-fL$", "$0$", "$\\frac{1}{2}fL^2$"],
+      "correctIndex": 1,
+      "explanation": "$\\vec{f}$ est toujours opposée au déplacement : $W(\\vec{f}) = -f \\cdot L < 0$ (travail résistant)."
+    },
+    {
+      "question": "L’énergie mécanique $E_m = E_c + E_{pp}$ se conserve lorsque :",
+      "options": ["La vitesse est constante", "Aucune force non conservative (frottement) ne travaille", "Le poids ne travaille pas", "La masse est nulle"],
+      "correctIndex": 1,
+      "explanation": "$\\Delta E_m = W(\\vec{F}_{\\text{nc}}) = 0 \\implies E_m = \\text{cste}$."
+    },
+    {
+      "question": "Un solide de $2\\text{ kg}$ subit une force résultante de $10\\text{ N}$. Quelle est son accélération ?",
+      "options": ["$20\\text{ m}\\cdot\\text{s}^{-2}$", "$5\\text{ m}\\cdot\\text{s}^{-2}$", "$0,2\\text{ m}\\cdot\\text{s}^{-2}$", "$8\\text{ m}\\cdot\\text{s}^{-2}$"],
+      "correctIndex": 1,
+      "explanation": "$a = \\frac{F}{m} = \\frac{10}{2} = 5\\text{ m}\\cdot\\text{s}^{-2}$."
+    },
+    {
+      "question": "Si la vitesse d’un mobile double, son énergie cinétique $E_c$ est multipliée par :",
+      "options": ["$2$", "$4$", "$8$", "$\\sqrt{2}$"],
+      "correctIndex": 1,
+      "explanation": "$E_c = \\frac{1}{2}mv^2$ est proportionnelle au carré de la vitesse : $2^2 = 4$."
+    },
+    {
+      "question": "Dans un choc isolé entre deux mobiles, quelle grandeur se conserve TOUJOURS ?",
+      "options": ["L’énergie cinétique totale", "Le vecteur quantité de mouvement totale $\\vec{p}$", "La vitesse de chaque mobile", "L’accélération"],
+      "correctIndex": 1,
+      "explanation": "Pour tout système isolé, $\\vec{p}_{\\text{totale}}$ se conserve (même lors d’un choc mou où $E_c$ diminue)."
+    },
+    {
+      "question": "Une bille lâchée sans vitesse initiale d’une hauteur $h$ sans frottement arrive en bas avec la vitesse :",
+      "options": ["$v = 2gh$", "$v = \\sqrt{2gh}$", "$v = \\sqrt{gh}$", "$v = m\\sqrt{2gh}$"],
+      "correctIndex": 1,
+      "explanation": "Par le TEC, $\\frac{1}{2}mv^2 = mgh \\implies v = \\sqrt{2gh}$."
+    },
+    {
+      "question": "Lors d’un mouvement circulaire uniforme dans le plan horizontal, la somme des forces extérieures est :",
+      "options": ["Nulle", "Centripète de norme $m\\frac{v^2}{R}$", "Tangente au cercle", "Verticale"],
+      "correctIndex": 1,
+      "explanation": "D’après le TCI, $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a} = m\\frac{v^2}{R}\\vec{u}_n$."
+    },
+    {
+      "question": "Que vaut $\\vec{p}$ pour un objet de $500\\text{ g}$ se déplaçant à $4\\text{ m}\\cdot\\text{s}^{-1}$ ?",
+      "options": ["$2\\,000\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$2\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$8\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$4\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$"],
+      "correctIndex": 1,
+      "explanation": "$m = 0,5\\text{ kg}$, donc $p = 0,5 \\times 4 = 2\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
     }
   ],
   "fiche_memo": [
-    "Un référentiel galiléen est un repère où le principe d'inertie est vérifié.",
-    "Première loi de Newton (Principe d'inertie) : si \\sum \\vec{F}_{ext} = \\vec{0}, alors \\vec{v} = \\text{constante}.",
-    "Deuxième loi de Newton (PFD) : \\sum \\vec{F}_{ext} = m \\vec{a}_G dans un référentiel galiléen.",
-    "Troisième loi de Newton : \\vec{F}_{A/B} = -\\vec{F}_{B/A}.",
-    "Énergie cinétique : E_c = \\frac{1}{2} m v^2.",
-    "Théorème de l'énergie cinétique : \\Delta E_c = \\sum W_{AB}(\\vec{F}_{ext}).",
-    "Travail du poids : W_{AB}(\\vec{P}) = mg(z_A - z_B)."
+    "1re loi (Inertie) : $\\sum \\vec{F}_{\\text{ext}} = \\vec{0} \\iff \\vec{v}_G = \\overrightarrow{\\text{cste}}$ (en référentiel galiléen).",
+    "2e loi (TCI) : $\\sum \\vec{F}_{\\text{ext}} = \\frac{d\\vec{p}}{dt} = m\\vec{a}_G$ (si $m = \\text{cste}$).",
+    "3e loi (Actions réciproques) : $\\vec{F}_{A/B} = -\\vec{F}_{B/A}$.",
+    "Méthode BAC : Système $\\to$ Référentiel galiléen $\\to$ Bilan + Schéma $\\to$ TCI vectoriel $\\to$ Projections.",
+    "TEC : $\\frac{1}{2}mv_B^2 - \\frac{1}{2}mv_A^2 = \\sum W_{AB}(\\vec{F}_{\\text{ext}})$, avec $W(\\vec{P}) = mg(z_A - z_B)$, $W(\\vec{R}_N) = 0$, $W(\\vec{f}) = -f \\cdot AB$.",
+    "Énergie mécanique : $E_m = E_c + E_{pp}$ ; $\\Delta E_m = W(\\vec{F}_{\\text{nc}})$."
   ],
   "lexique": [
-    {
-      "terme": "Référentiel galiléen",
-      "definition": "Solide de référence muni d'un repère d'espace et de temps dans lequel la première loi de Newton est vérifiée."
-    },
-    {
-      "terme": "Centre d'inertie",
-      "definition": "Point géométrique moyen d'un système matériel, noté G, dont le mouvement est régi par le PFD."
-    },
-    {
-      "terme": "Accélération",
-      "definition": "Grandeur vectorielle caractérisant la variation du vecteur vitesse par unité de temps."
-    },
-    {
-      "terme": "Principe des actions réciproques",
-      "definition": "Loi physique selon laquelle toute action s'accompagne d'une réaction égale et opposée."
-    },
-    {
-      "terme": "Travail d'une force",
-      "definition": "Grandeur énergétique mesurant l'effet d'une force lors du déplacement de son point d'application."
-    },
-    {
-      "terme": "Énergie cinétique",
-      "definition": "Forme d'énergie liée à la vitesse et à la masse d'un système en mouvement."
-    }
+    { "terme": "Référentiel galiléen", "definition": "Référentiel dans lequel le principe d’inertie et les lois de Newton sont vérifiés." },
+    { "terme": "Quantité de mouvement $\\vec{p}$", "definition": "Vecteur $\\vec{p} = m\\vec{v}_G$ exprimé en $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$." },
+    { "terme": "Théorème du centre d’inertie (TCI)", "definition": "Relation $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$ reliant forces extérieures et accélération." },
+    { "terme": "Réaction normale $\\vec{R}_N$", "definition": "Composante de la réaction du support perpendiculaire à la surface de contact (travail nul)." },
+    { "terme": "Théorème de l’énergie cinétique", "definition": "La variation $\\Delta E_c$ entre deux positions égale la somme des travaux des forces extérieures." },
+    { "terme": "Force conservative", "definition": "Force dont le travail ne dépend pas du chemin suivi (ex. le poids $\\vec{P}$)." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Dynamique du point matériel",
-  "resume_court": "Ce chapitre introduit les fondements de la dynamique classique à travers l'étude rigoureuse des référentiels galiléens, des trois lois de Newton et des outils méthodologiques majeurs que sont le théorème du centre d'inertie et le théorème de l'énergie cinétique."
+  "flashcards": [
+    { "tag": "TCI", "front": "Quelles sont les 5 étapes obligatoires pour appliquer le TCI au BAC ?", "back": "1) Système ; 2) Référentiel galiléen ; 3) Bilan des forces + schéma ; 4) Relation vectorielle ; 5) Projections." },
+    { "tag": "TEC", "front": "Quand privilégier le TEC plutôt que le TCI ?", "back": "Lorsqu’on cherche une vitesse ou une force de frottement sur un trajet sans que le temps $t$ n’intervienne." },
+    { "tag": "Poids", "front": "Quelle est la formule du travail du poids entre $A$ et $B$ ?", "back": "$W_{AB}(\\vec{P}) = mg(z_A - z_B)$ (positif en descente, négatif en montée)." },
+    { "tag": "Frottements", "front": "Comment varie l’énergie mécanique en présence de frottements $f$ ?", "back": "Elle diminue : $\\Delta E_m = W_{AB}(\\vec{f}) = -f \\cdot d < 0$." },
+    { "tag": "Conservation", "front": "Que se conserve-t-il dans un choc isolé ?", "back": "Le vecteur quantité de mouvement totale $\\vec{p}_{\\text{avant}} = \\vec{p}_{\\text{après}}$." },
+    { "tag": "Frenet", "front": "Au bas d’une piste circulaire, quelle est la relation donnant $R_N$ ?", "back": "$R_N - mg = m\\frac{v^2}{r}$, donc $R_N = m\\left(g + \\frac{v^2}{r}\\right)$." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }
